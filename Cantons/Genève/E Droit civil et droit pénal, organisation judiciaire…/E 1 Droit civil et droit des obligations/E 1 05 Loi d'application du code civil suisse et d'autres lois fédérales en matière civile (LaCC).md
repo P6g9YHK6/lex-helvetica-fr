@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2011-01-01"
+version_date: "2011-08-04"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -550,7 +550,9 @@ Le service cantonal d'avance et de recouvrement des pensions alimentaires est l'
 
 #### Art. 100 Département de l'instruction publique, de la culture et du sport <a id="art-100"></a>
 
-1 Le département de l'instruction publique, de la culture et du sport est compétent pour délivrer l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1, du code civil). 2 Le département de l'instruction publique,de la culture et du sport est l'autorité cantonale unique en matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, du code civil). 3 Le département est l'office approprié chargé de conseiller l'enfant à sa demande (art. 268c, al. 3, du code civil).
+1 Le département de l'instruction publique, de la culture et du sport est compétent pour délivrer l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1, du code civil). 2 Le département de l'instruction publique,de la culture et du sport est l'autorité cantonale unique en matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, du code
+
+3 Le département est l'office approprié chargé de conseiller l'enfant à sa demande (art. 268c, al. 3, du code civil).
 
 #### Art. 101 Privation de liberté à des fins d'assistance <a id="art-101"></a>
 
@@ -942,6 +944,19 @@ Les règles applicables à la tenue du registre foncier fédéral sont valables,
 
 1 Conformément à l'article 970 du code civil, chacun a le droit d'apprendre qui est inscrit comme propriétaire d'un immeuble au registre foncier. 2 En outre, celui qui justifie de son intérêt a le droit de consulter le registre foncier ou de s'en faire délivrer des extraits. Le conservateur détermine quels sont les renseignements qui peuvent être communiqués en fonction de l'intérêt invoqué.
 
+###### Art. 171A(1) Publication des transactions immobilières <a id="art-171a"></a>
+
+1 Les acquisitions de propriété immobilière sont publiées dans un délai approprié. 2 La publication porte sur :
+
+- a) le numéro de l’immeuble, sa surface, sa nature et son lieu de situation ainsi que sur la nature des bâtiments mentionnés dans l’état descriptif;
+- b) les noms et le domicile ou le siège des personnes morales qui aliènent la propriété et de celles qui l’acquièrent;
+- c) la date de l’acquisition de la propriété par l’aliénateur;
+- d) les parts de copropriété et de propriété par étage;
+- e) la cause de l’acquisition;
+- f) la contre-prestation exprimée en francs dans l’acte. Si des prestations accessoires ou en nature sont prévues dans le contrat, leur existence est indiquée dans la publication sans autres informations sur leur contenu.
+
+3 En cas de transfert de propriété entre époux, entre partenaires enregistrés ou entre parents en ligne directe ascendante ou descendante, de partage successoral, d’avancement d’hoirie, de contrat de mariage ou de liquidation de régime, la contre-prestation n’est pas publiée. 4 Les requérants fournissent au registre foncier toutes les informations nécessaires à la publication des transactions immobilières.
+
 ###### Art. 172 Réquisition pour le registre foncier <a id="art-172"></a>
 
 1 Les notaires du canton peuvent requérir l'inscription des actes reçus par eux (art. 963, al. 3, du code civil). 2 Les dispositions du droit fédéral demeurant réservées, le Conseil d'Etat arrête les normes fixant le contenu et la présentation des réquisitions donnant lieu à une inscription au registre foncier. 3 Seules les requêtes figurant sur la réquisition sont exécutées au registre foncier.
@@ -1019,7 +1034,7 @@ Les règles applicables à la tenue du registre foncier fédéral sont valables,
 
 ###### Art. 186 Rectification judiciaire <a id="art-186"></a>
 
-1 Le Tribunal de première instance est la juridiction compétente pour statuer sur les actions en libération judiciaire en matière de servitudes (art. 736 du code civil), en réinscription de droits radiés (art. 975 et 976 du code civil) et en rectification d'inscriptions inexactes (art. 977 du code civil). Procédure 2 Le tribunal est saisi par requête écrite motivée émanant soit de l'un des intéressés (art. 736, 975, 976 et 977 du code civil), soit du conservateur du registre foncier (art. 977 du code civil).
+1 Le Tribunal de première instance est la juridiction compétente pour statuer sur les actions en libération judiciaire en matière de servitudes (art. 736 du code civil), en réinscription de droits radiés (art. 975 et 976 du code civil) et en rectification d'inscriptions inexactes (art. 977 du code civil). Procédure 2 Le tribunal est saisi par requête écrite motivée émanant soit de l'un des intéressés (art. 736, 975, 976 et 977 du code civil), soit du conservateur du registre foncier (art. 977 du code
 
 ###### Art. 187 Avis aux propriétaires <a id="art-187"></a>
 
@@ -1351,4 +1366,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 #### L d'application du code civil suisse et autres lois fédérales en matière civile
 
-Modification : néant
+Modification :
+
+| 1. n. : 171A | 27.05.2011 | 04.08.2011 |
+|---|---|---|
