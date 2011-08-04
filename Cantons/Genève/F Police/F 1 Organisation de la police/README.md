@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [F 1 07.01](F%201%2007.01%20R%C3%A8glement%20sur%20les%20agents%20de%20la%20police%20municipale%20%28RAPM%29.md) | Règlement sur les agents de la police municipale | RAPM | 2010-01-01 | 2010-06-01 |
 | [F 1 10](F%201%2010%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande%20%28CCPSR%29.md) | Concordat du 3 avril 2014 réglant la coopération en matière de police en Suisse romande | CCPSR | 1993-08-11 | 1993-08-11 |
 | [F 1 10.0](F%201%2010.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%E2%80%A6%20%28L-CCPSR%29.md) | Loi autorisant le Conseil d'Etat à adhérer au concordat du 3 avril 2014 réglant la coopération en matière de police en Suisse romande | L-CCPSR | 1993-08-12 | 1993-08-12 |
+| [F 1 12](F%201%2012%20Accord%20%28concordat%29%20intercantonal%20sur%20la%20coop%C3%A9ration%20assist%C3%A9e%20par%20ordinateur%20des%20cantons%20lors%E2%80%A6%20%28ViCLAS%29.md) | Accord (concordat) intercantonal du 2 avril 2009 sur la coopération assistée par ordinateur des cantons lors de l'élucidation des délits de violence | ViCLAS | 2011-08-05 | 2011-08-05 |
 | [F 1 12.0](F%201%2012.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20%28concordat%29%20intercantonal%E2%80%A6%20%28L-ViCLAS%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord (concordat) intercantonal sur la coopération assistée par ordinateur des cantons lors de l'élucidation des délits de violence | L-ViCLAS | 2011-08-04 | 2011-08-04 |
 | [F 1 15](F%201%2015%20Convention%20relative%20aux%20transports%20de%20police%20%28CTPol%29.md) | Convention relative aux transports de police | CTPol | 1965-03-23 | 1965-03-23 |
 | [F 1 15.0](F%201%2015.0%20Loi%20approuvant%20la%20convention%20relative%20aux%20transports%20de%20police%20%28L-CTPol%29.md) | Loi approuvant la convention relative aux transports de police | L-CTPol | 1960-05-06 | 1960-05-06 |
