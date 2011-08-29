@@ -4,7 +4,7 @@ nr: "I 2 24"
 title: "Loi sur la vente à l’emporter des boissons alcooliques"
 short: "LVEBA"
 link: "https://www.lexfind.ch/fe/de/tol/31564"
-version_date: "2010-05-18"
+version_date: "2011-08-30"
 type: "Loi"
 in_force_since: "2005-02-01"
 source_format: "pdf"
@@ -48,6 +48,10 @@ Sont expressément réservées :
 ## Art. 5 Autorisation <a id="art-5"></a>
 
 1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département des affaires régionales, de l'économie et de la santé(4) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
+
+## Art. 5A(5) Exception <a id="art-5a"></a>
+
+Les producteurs de boissons fermentées du canton peuvent vendre le produit de leur récolte sans être soumis à l’obtention d’une autorisation au sens de l’article 5.
 
 ## Art. 6 Conditions personnelles <a id="art-6"></a>
 
@@ -131,3 +135,4 @@ Modifications :
 | 2. n.t. : 15 | 17.11.2006 | 27.01.2007 |
 | 3. n.t. : 11/1 | 13.03.2009 | 01.07.2009 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (5/1) | 18.05.2010 | 18.05.2010 |
+| 5. n. : 5A | 10.06.2011 | 30.08.2011 |
