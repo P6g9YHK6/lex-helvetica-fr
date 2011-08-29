@@ -2,14 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
+![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2011-01-18 |
-| [K 1 03.04](K%201%2003.04%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20d%C3%A9partement%20charg%C3%A9%20de%20la%20sant%C3%A9%20%28REmSant%C3%A9%29.md) | Règlement fixant les émoluments perçus par le département chargé de la santé | REmSanté | 2006-09-01 | 2011-01-01 |
+| [K 1 03.04](K%201%2003.04%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20d%C3%A9partement%20charg%C3%A9%20de%20la%20sant%C3%A9%20%28REmSant%C3%A9%29.md) | Règlement fixant les émoluments perçus par le département chargé de la santé | REmSanté | 2006-09-01 | 2011-08-30 |
 | [K 1 06](K%201%2006%20Loi%20sur%20le%20r%C3%A9seau%20de%20soins%20et%20le%20maintien%20%C3%A0%20domicile%20%28LSDom%29.md) | Loi sur le réseau de soins et le maintien à domicile | LSDom | 2010-02-01 | 2011-02-08 |
 | [K 1 06.01](K%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20r%C3%A9seau%20de%20soins%20et%20le%20maintien%20%C3%A0%20domicile%20%28RSDom%29.md) | Règlement d'application de la loi sur le réseau de soins et le maintien à domicile | RSDom | 2010-02-01 | 2010-02-01 |
 | [K 1 07](K%201%2007%20Loi%20sur%20l%E2%80%99Institution%20genevoise%20de%20maintien%20%C3%A0%20domicile%20%28LIMAD%29.md) | Loi sur l’Institution genevoise de maintien à domicile | LIMAD | 2005-01-01 | 2008-11-11 |
@@ -28,6 +28,7 @@
 | [K 1 21.01](K%201%2021.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20transports%20sanitaires%20urgents%20et%20l%27aide%20sanitaire%E2%80%A6%20%28RTSU%29.md) | Règlement d'application de la loi sur les transports sanitaires urgents et l'aide sanitaire associée | RTSU | 2001-07-01 | 2010-06-01 |
 | [K 1 21.03](K%201%2021.03%20R%C3%A8glement%20fixant%20le%20tarif%20relatif%20au%20renforcement%20m%C3%A9dical%20des%20services%20d%E2%80%99ambulances%20effectu%C3%A9%E2%80%A6%20%28RTRSA%29.md) | Règlement fixant le tarif relatif au renforcement médical des services d’ambulances effectué par les services mobiles d’urgence et de réanimation de la brigade sanitaire cantonale | RTRSA | 2005-01-01 | 2005-01-01 |
 | [K 1 22](K%201%2022%20Convention%20de%20coop%C3%A9ration%20transfrontali%C3%A8re%20dans%20le%20domaine%20de%20la%20prise%20en%20charge%20des%20urgences%20%28CTPU%29.md) | Convention de coopération transfrontalière dans le domaine de la prise en charge des urgences | CTPU | 2011-01-27 | 2011-01-27 |
+| [K 1 22.0](K%201%2022.0%20Loi%20approuvant%20la%20convention%20de%20coop%C3%A9ration%20transfrontali%C3%A8re%20dans%20le%20domaine%20de%20la%20prise%E2%80%A6%20%28L-CTPU%29.md) | Loi approuvant la convention de coopération transfrontalière dans le domaine de la prise en charge des urgences | L-CTPU | 2011-08-30 | 2011-08-30 |
 | [K 1 24](K%201%2024%20Loi%20concernant%20la%20privation%20de%20libert%C3%A9%20%C3%A0%20des%20fins%20d%E2%80%99assistance%20%28LPLA%29.md) | Loi concernant la privation de liberté à des fins d’assistance | LPLA | 2006-09-01 | 2011-01-01 |
 | [K 1 36](K%201%2036%20Loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28LIPH%29.md) | Loi sur l’intégration des personnes handicapées | LIPH | 2005-01-01 | 2011-01-01 |
 | [K 1 36.01](K%201%2036.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28RIPH%29.md) | Règlement d’application de la loi sur l’intégration des personnes handicapées | RIPH | 2004-01-01 | 2010-06-01 |
@@ -37,7 +38,7 @@
 | [K 1 55.04](K%201%2055.04%20R%C3%A8glement%20du%20Centre%20universitaire%20romand%20de%20m%C3%A9decine%20l%C3%A9gale%2C%20site%20de%20Gen%C3%A8ve%20%28RCURML%29.md) | Règlement du Centre universitaire romand de médecine légale, site de Genève | RCURML | 1999-01-01 | 2011-01-01 |
 | [K 1 55.08](K%201%2055.08%20R%C3%A8glement%20sur%20le%20sort%20du%20cadavre%20et%20la%20s%C3%A9pulture%20%28RS%C3%A9p%29.md) | Règlement sur le sort du cadavre et la sépulture | RSép | 2006-09-01 | 2011-01-01 |
 | [K 1 65](K%201%2065%20Loi%20sur%20les%20cimeti%C3%A8res%20%28LCim%29.md) | Loi sur les cimetières | LCim | 1999-03-20 | 2010-05-18 |
-| [K 1 65.01](K%201%2065.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20cimeti%C3%A8res%20%28RCim%29.md) | Règlement d’exécution de la loi sur les cimetières | RCim | 2005-02-03 | 2010-05-18 |
+| [K 1 65.01](K%201%2065.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20cimeti%C3%A8res%20%28RCim%29.md) | Règlement d’exécution de la loi sur les cimetières | RCim | 2005-02-03 | 2011-08-30 |
 | [K 1 70](K%201%2070%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20l%E2%80%99environnement%20%28LaLPE%29.md) | Loi d’application de la loi fédérale sur la protection de l’environnement | LaLPE | 2002-03-01 | 2011-01-01 |
 | [K 1 70.03](K%201%2070.03%20R%C3%A8glement%20du%20comit%C3%A9%20interd%C3%A9partemental%20de%20coordination%20%28RCIC%29.md) | Règlement du comité interdépartemental de coordination | RCIC | 1999-05-20 | 2010-05-18 |
 | [K 1 70.04](K%201%2070.04%20R%C3%A8glement%20du%20conseil%20du%20d%C3%A9veloppement%20durable%20%28RCDD%29.md) | Règlement du conseil du développement durable | RCDD | 2002-07-04 | 2010-06-01 |
