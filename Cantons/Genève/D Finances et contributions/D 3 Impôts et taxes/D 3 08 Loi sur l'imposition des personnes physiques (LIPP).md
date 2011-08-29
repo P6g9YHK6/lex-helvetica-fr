@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2011-01-01"
+version_date: "2011-08-30"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -273,7 +273,7 @@ Sont déduits du revenu les versements dans un but de prévoyance et les revenus
 - a) les cotisations versées par le contribuable aux caisses de compensation en vertu de la réglementation sur les assurances-vieillesse et survivants, invalidité, perte de gain, maternité, et aux caisses d'assurances contre le chômage, ainsi que celles versées en vertu des dispositions sur l’assurance-accidents obligatoire, en totalité;
 - b) les versements du contribuable à une institution de prévoyance professionnelle, au sens et dans les limites du droit fédéral;
 - c) les versements du contribuable en vue d'acquérir des droits contractuels dans une institution reconnue de prévoyance individuelle liée, au sens et dans les limites du droit fédéral;
-- d) 1° les primes d'assurances sur la vie et les intérêts échus des capitaux d'épargne, à concurrence de 3 300 Fpour les époux vivant en ménage commun, respectivement 2 200 F pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait. Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour les époux est portée à une fois et demie; 2° cette déduction est augmentée de 900 F pour chaque charge de famille au sens de l'article 39, alinéa 2. Lorsque le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait et qui tient ménage indépendant avec ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l'article 39, alinéa 2, n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle institution, cette déduction est doublée. La déduction pour charge de famille est portée à 1 350 F lorsque, au sein du couple, un seul des deux conjoints est affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée.
+- d) 1° les primes d'assurances sur la vie et les intérêts échus des capitaux d'épargne, à concurrence de 3 300 F pour les époux vivant en ménage commun, respectivement 2 200 F pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait. Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour les époux est portée à une fois et demie; 2° cette déduction est augmentée de 900 F pour chaque charge de famille au sens de l'article 39, alinéa 2. Lorsque le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait et qui tient ménage indépendant avec ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l'article 39, alinéa 2, n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle institution, cette déduction est doublée. La déduction pour charge de famille est portée à 1 350 F lorsque, au sein du couple, un seul des deux conjoints est affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée.
 
 #### Art. 32 Déductions de santé <a id="art-32"></a>
 
@@ -307,7 +307,11 @@ Lorsque les époux vivent en ménage commun, un montant de 500 F est déduit du 
 
 #### Art. 37 Déduction des dons <a id="art-37"></a>
 
-Sont déduits du revenu les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% des revenus diminués des déductions prévues aux articles 29 à 36. Les dons en faveur de la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure.
+1 Sont déduits du revenu les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% des revenus diminués des déductions prévues aux articles 29 à 36. Les dons en faveur de la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure. 2 Sont déduits du revenu les cotisations et les versements à concurrence d’un montant de 10 000 F en faveur d’un parti politique, pour autant alternativement que ce parti :
+
+- a) soit inscrit au registre des partis conformément à l’article 76a de la loi fédérale sur les droits politiques, du 17 décembre 1976;
+- b) soit représenté au Grand Conseil;
+- c) ait obtenu au moins 3% des voix lors de la dernière élection du Grand Conseil. (2)
 
 #### Art. 38 Frais et dépenses non déductibles <a id="art-38"></a>
 
@@ -317,7 +321,7 @@ Ne peuvent pas être déduits les autres frais et dépenses, en particulier :
 - b) les frais de formation professionnelle;
 - c) les sommes affectées au remboursement des dettes;
 - d) les frais d'acquisition, de production ou d'amélioration d'éléments de fortune, y compris les intérêts sur crédit de construction;
-- e) les impôts de la Confédération, des cantons et des communes sur le revenu, sur les gains immobiliers et sur la fortune, ainsi que les impôts fonciers et les impôts étrangers analogues;
+- e) les impôts de la Confédération, des cantons et des communes sur le revenu, sur les gains immobiliers et sur la fortune, ainsi que les impôts étrangers analogues; (3)
 - f) les commissions non justifiées nominativement, qui ne sont pas conformes à l'usage commercial, ainsi que les intérêts de dettes chirographaires non justifiés;
 - g) les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou étrangers.
 
@@ -371,11 +375,10 @@ Revenu déterminant Déduction
 
 1 L’impôt de base dû pour une année fiscale est calculé, par tranche, selon le barème ci-après :
 
-Revenu déterminant Taux de la tranche
+Revenu déterminant Taux de la tranche %
 
-| F | F | % |
-|---|---|---|
 | 0 à | 17 493 | 0,00 |
+|---|---|---|
 | 17 494 à | 21 076 | 8,00 |
 | 21 077 à | 23 184 | 9,00 |
 | 23 185 à | 25 291 | 10,00 |
@@ -627,7 +630,7 @@ Impôts pour les périodes fiscales antérieures à 2010 1 La présente loi s’
 - a) à raison de 80%, si le contribuable a versé au moins 20% des cotisations sur lesquelles se fonde sa prétention;
 - b) entièrement, dans les autres cas. Assurances de capitaux acquittées au moyen d’une prime unique conclues avant le 1 er janvier 1999
 
-3 Les rendements des assurances de capitaux susceptibles de rachat acquittées au moyen d'une prime unique, au sens de l’article 22, alinéa 1, lettre a, et conclues avant le 1 er janvier 1999 demeurent exonérés de l'impôt sur le revenu. Adaptation au renchérissement des barèmes et des montants 4 Pour l’indexation des barèmes et l'adaptation des montants telles que prévues à l'article 67, alinéas 1 et 2, l'indice de renchérissement pour l'année de référence est celui pour l'année 2009, soit 102,9 (base décembre 2005 = 100). Cette valeur correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre 2007 à août 2008. 5 La première adaptation des montants suivant l'entrée en vigueur de la présente loi a lieu pour la période fiscale 2013.
+3 Les rendements des assurances de capitaux susceptibles de rachat acquittées au moyen d'une prime unique, au sens de l’article 22, alinéa 1, lettre a, et conclues avant le 1 er janvier 1999 demeurent exonérés de l'impôt sur le revenu. Adaptation au renchérissement des barèmes et des montants 4 Pour l’indexation des barèmes et l'adaptation des montants telles que prévues à l'article 67, alinéas 1 et 2, l'indice de renchérissement pour l'année de référence est celui pour l'année 2009, soit 102,9 (base décembre 2005 = 100). Cette valeur correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre 2007 à août 2008. 5 La première adaptation des montants suivant l'entrée en vigueur de la présente loi a lieu pour la période fiscale 2013. Modification du 15 mai 2011 6 La déduction prévue à l’article 37, alinéa 2, est autorisée à compter de la période fiscale 2011. (2)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -640,3 +643,5 @@ Modifications et commentaires :
 | a. ad 19A, 21, 22/3, 44A, 49/3, 60 : (autre date d’entrée en vigueur) | 27.09.2009 | 01.01.2011 |
 |---|---|---|
 | 1. n.t. : 34/d | 07.03.2010 | 05.08.2010 |
+| 2. n. : 37/2, 72/6 | 15.05.2011 | 30.08.2011 |
+| 3. n.t. : 38/e | 15.05.2011 | 30.08.2011 |

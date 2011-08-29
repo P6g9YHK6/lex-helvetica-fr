@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [F 3 10](F%203%2010%20Loi%20sur%20les%20manifestations%20sur%20le%20domaine%20public%20%28LMDPu%29.md) | Loi sur les manifestations sur le domaine public | LMDPu | 2008-11-01 | 2010-05-18 |
 | [F 3 10.01](F%203%2010.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20manifestations%20sur%20le%20domaine%20public%20%28RMDPu%29.md) | Règlement d'exécution de la loi sur les manifestations sur le domaine public | RMDPu | 2008-11-01 | 2010-05-18 |
-| [F 3 10.03](F%203%2010.03%20R%C3%A8glement%20concernant%20la%20tranquillit%C3%A9%20publique%20%28RTP%29.md) | Règlement concernant la tranquillité publique | RTP | 2001-10-01 | 2010-05-18 |
+| [F 3 10.03](F%203%2010.03%20R%C3%A8glement%20concernant%20la%20tranquillit%C3%A9%20publique%20%28RTP%29.md) | Règlement concernant la tranquillité publique | RTP | 2001-10-01 | 2011-08-30 |
 | [F 3 15.04](F%203%2015.04%20R%C3%A8glement%20sur%20la%20propret%C3%A9%2C%20la%20salubrit%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20publiques%20%28RPSS%29.md) | Règlement sur la propreté, la salubrité et la sécurité publiques | RPSS | 2004-12-14 | 2010-08-31 |
 | [F 3 18](F%203%2018%20Concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%20de%20manifestations%20sportives%20%28CMVMS%29.md) | Concordat instituant des mesures contre la violence lors de manifestations sportives | CMVMS | 2010-01-01 | 2010-01-01 |
 | [F 3 18.0](F%203%2018.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%20instituant%20des%20mesures%20contre%E2%80%A6%20%28L-CMVMS%29.md) | Loi autorisant le Conseil d'Etat à adhérer au concordat instituant des mesures contre la violence lors de manifestations sportives | L-CMVMS | 2008-12-15 | 2010-05-18 |
