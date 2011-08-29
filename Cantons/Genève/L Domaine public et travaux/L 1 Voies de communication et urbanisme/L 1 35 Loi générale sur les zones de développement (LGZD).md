@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2011-01-18"
+version_date: "2011-08-30"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -39,7 +39,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 - d) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
 - e) pour des projets de constructions ou installations conformes au 1 er prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la base d’un cahier des charges accepté par le département chargé de l’aménagement.(27)
 
-3 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent notamment fixer tout ou partie des éléments visés à l’article 3, alinéas 1 et 2, de la présente loi.(27)
+3 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent notamment fixer tout ou partie des éléments visés à l’article 3, alinéas 1 et 2, de la présente loi.(27) 4 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, dans le secteur dit le quartier « Praille-Acacias-Vernets », selon le plan N° 29712A, visé à l'article 1 de celle-ci.(31)
 
 ## Art. 3(20) Plans localisés de quartier <a id="art-3"></a>
 
@@ -90,6 +90,10 @@ Contenu 1 Les plans localisés de quartier prévoient notamment :
 - b) la cession à l’Etat, à une commune ou à un autre organisme sans but lucratif, à titre onéreux et au prix admis par l’Etat dans les plans financiers, de 25% du périmètre pour la construction de logements d'utilité publique.
 
 3 Dans les périmètres sis en zone de développement et dont la zone primaire est la zone agricole, ainsi que dans le périmètre des communaux d'Ambilly (commune de Thônex), il est réalisé des logements d'utilité publique pour au moins un quart du programme et des logements soumis au régime HM, HLM ou en coopérative d'habitation pour au moins un quart du programme. Pour permettre la réalisation de ces objectifs, celui qui réalise des logements dans un tel périmètre peut être contraint de céder à l’Etat, à une commune ou à un autre organisme sans but lucratif, à titre onéreux et au prix admis par l’Etat dans les plans financiers, 25% du périmètre pour la construction de logements d'utilité publique. 4 La présente disposition est applicable à toute demande déposée dans les 10 ans à compter de son l'entrée en vigueur. A l'issue de cette période, le Conseil d'Etat présente un rapport au Grand Conseil. 5 Si les circonstances l'exigent, le département des constructions et des technologies de l'information peut accepter de déroger aux proportions énoncées dans le présent article. Dans de tels cas, celui qui réalise des logements doit offrir des compensations équivalentes, de manière à ce que les proportions soient respectées à l'échelle du plan localisé de quartier, du plan de zone, voire de la région considérée. Dans des cas de peu d'importance, le département peut exceptionnellement renoncer à cette exigence.
+
+## Art. 4B(31) Catégories de logements dans le quartier « Praille-Acacias-Vernets » <a id="art-4b"></a>
+
+1 Les logements construits dans le périmètre du quartier « Praille-Acacias-Vernets » sur toutes les parcelles propriété d'une collectivité publique, au sens de l'article 80A de la constitution de la République et canton de Genève, du 24 mai 1847, sont des appartements à louer. 2 A l'échelle de l'ensemble du périmètre, deux tiers des logements réalisés sur des parcelles propriété d'une collectivité publique sont des logements d'utilité publique au sens de la loi pour la construction de logements d'utilité publique, du 24 mai 2007. 3 A l'échelle de l'ensemble du périmètre, la moitié des logements réalisés sur des parcelles propriété d'une collectivité publique sont soumis au régime de l'article 16 de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, étant précisé que 22% de l'ensemble des logements réalisés sur des parcelles propriété d'une collectivité publique sont des logements de la catégorie HBM (article 16, alinéa 1, lettre a). 4 Afin de réaliser un aménagement du territoire équilibré et de qualité, les échanges entre, d'une part, des parcelles propriété d'une collectivité publique dans le périmètre « Praille- Acacias-Vernets » et, d'autre part, des parcelles privées hors du périmètre « Praille-Acacias-Vernets » sont admis. Les terrains acquis hors du périmètre « Praille-Acacias-Vernets » par ce biais doivent être affectés à des logements d'utilité publique ou à des équipements publics.
 
 ## Art. 5(10) Besoins d’intérêt général <a id="art-5"></a>
 
@@ -195,3 +199,4 @@ n.t. : (d. : 6/11 >> 6/13), 6/4-12
 | 28. n. : 3/1f; n.t. : 3/5 | 07.03.2010 | 05.08.2010 |
 | 29. n.t. : rectification selon 7C/1, B 2 05 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12) | 18.05.2010 | 18.05.2010 |
 | 30. n.t. : 2/1b | 19.11.2010 | 18.01.2011 |
+| 31. n. : 2/4, 4B | 23.06.2011 | 30.08.2011 |
