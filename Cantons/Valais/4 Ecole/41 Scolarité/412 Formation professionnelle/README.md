@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [412.1](412.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%20professionnelle%20%28LALFPr%29.md) | Loi d'application de la loi fédérale sur la formation professionnelle | LALFPr | 1996-05-01 | 2008-09-01 |
 | [412.100](412.100%20Ordonnance%20concernant%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20formation%E2%80%A6%20%28OLALFPr%29.md) | Ordonnance concernant la loi d'application de la loi fédérale sur la formation professionnelle | OLALFPr | 1996-07-01 | 2011-09-01 |
 | [412.101](412.101%20Ordonnance%20concernant%20le%20statut%20et%20le%20traitement%20des%20ma%C3%AEtres%20professionnels%20des%20cours%E2%80%A6.md) | Ordonnance concernant le statut et le traitement des maîtres professionnels des cours interentreprises organisés dans les écoles professionnelles cantonales |  | 2005-08-01 | 2005-08-01 |
+| [412.102](412.102%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20des%20commissaires%20de%20branche%20et%20des%20experts%20aux%20proc%C3%A9dures%20de%20qualification.md) | Arrêté sur les indemnités des commissaires de branche et des experts aux procédures de qualification |  | 2011-09-01 | 2011-09-01 |
 | [412.106](412.106%20Ordonnance%20sur%20l%27organisation%20de%20la%20maturit%C3%A9%20professionnelle%20%28OOMP%29.md) | Ordonnance sur l'organisation de la maturité professionnelle | OOMP | 2001-05-01 | 2001-05-01 |
 | [412.112](412.112%20R%C3%A8glement%20concernant%20la%20formation%20de%20chef%20d%27%C3%A9quipe%20installateur%20sanitaire%20ou%20ferblantier.md) | Règlement concernant la formation de chef d'équipe installateur sanitaire ou ferblantier |  | 2004-07-01 | 2004-07-01 |
 | [412.113](412.113%20R%C3%A8glement%20concernant%20la%20formation%20de%20chef%20d%27%C3%A9quipe%20peintre%20en%20b%C3%A2timents.md) | Règlement concernant la formation de chef d'équipe peintre en bâtiments |  | 1997-03-01 | 1997-03-01 |
