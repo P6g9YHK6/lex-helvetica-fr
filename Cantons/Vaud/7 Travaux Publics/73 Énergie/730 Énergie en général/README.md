@@ -11,7 +11,7 @@
 | [730.01](730.01%20Loi%20sur%20l%27%C3%A9nergie%20%28LVLEne%29.md) | Loi sur l'énergie | LVLEne | 2006-09-01 | 2006-09-01 |
 | [730.01.1](730.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9nergie%20%28RLVLEne%29.md) | Règlement d'application de la loi du 16 mai 2006 sur l'énergie | RLVLEne | 2006-11-01 | 2006-11-01 |
 | [730.01.5](730.01.5%20R%C3%A8glement%20sur%20le%20Fonds%20pour%20l%27%C3%A9nergie%20%28RF-Ene%29.md) | Règlement sur le Fonds pour l'énergie | RF-Ene | 2006-11-01 | 2006-11-01 |
-| [730.05.1](730.05.1%20R%C3%A8glement%20sur%20l%27utilisation%20des%20pompes%20%C3%A0%20chaleur%20%28RPCL%29.md) | Règlement sur l'utilisation des pompes à chaleur | RPCL | 1999-05-26 | 1999-05-26 |
+| [730.05.1](730.05.1%20R%C3%A8glement%20sur%20l%27utilisation%20des%20pompes%20%C3%A0%20chaleur%20%28RPCL%29.md) | Règlement sur l'utilisation des pompes à chaleur | RPCL | 1999-05-26 | 2011-09-01 |
 | [730.11](730.11%20Loi%20sur%20le%20secteur%20%C3%A9lectrique%20%28LSecEl%29.md) | Loi sur le secteur électrique | LSecEl | 2009-10-01 | 2009-10-01 |
 | [730.115.5](730.115.5%20R%C3%A8glement%20sur%20la%20Commission%20cantonale%20de%20surveillance%20du%20secteur%20%C3%A9lectrique%20%28RCSecEl%29.md) | Règlement sur la Commission cantonale de surveillance du secteur électrique | RCSecEl | 2006-11-01 | 2009-10-01 |
 | [730.115.6](730.115.6%20R%C3%A8glement%20sur%20l%27%C3%A9molument%20cantonal%20li%C3%A9%20%C3%A0%20la%20distribution%20d%27%C3%A9lectricit%C3%A9%20%28RE-DFEl%29.md) | Règlement sur l'émolument cantonal lié à la distribution d'électricité | RE-DFEl | 2006-11-01 | 2009-10-01 |
