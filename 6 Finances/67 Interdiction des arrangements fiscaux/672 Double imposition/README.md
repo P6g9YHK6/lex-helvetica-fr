@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [672.916.3](672.916.3%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20Convention%20avec%20l%27Autriche%20contre%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un protocole modifiant la Convention entre la Suisse et l'Autriche contre les doubles impositions |  | 2011-03-01 | 2011-03-01 ([RO 2011 821](https://fedlex.data.admin.ch/eli/oc/2011/121)) |
 | [672.916.31](672.916.31%20Ordonnance%20relative%20%C3%A0%20la%20convention%20conclue%20avec%20la%20R%C3%A9publique%20d%27Autriche%E2%80%A6%20%28Imposition%20des%20frontaliers%29.md) | Ordonnance du 18 décembre 1974 relative à la convention conclue entre la Confédération suisse et la République d'Autriche en vue d'éviter les doubles impositions dans le domaine des impôts sur le revenu et sur la fortune (Imposition des frontaliers) |  | 1975-01-01 | 1975-01-01 ([RO 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
 | [672.924.51](672.924.51%20Ordonnance%20relative%20%C3%A0%20la%20convention%20contre%20les%20doubles%20impositions%20conclue%20avec%20le%20Chili.md) | Ordonnance du 29 octobre 2008 relative à la convention contre les doubles impositions conclue entre la Suisse et le Chili |  | 2010-05-05 | 2010-05-05 ([RO 2010 2213](https://fedlex.data.admin.ch/eli/oc/2010/314)) |
+| [672.926.31](672.926.31%20Ordonnance%20relative%20%C3%A0%20la%20convention%20contre%20les%20doubles%20impositions%20conclue%20avec%20la%20Colombie.md) | Ordonnance du 21 mai 2008 relative à la convention contre les doubles impositions conclue entre la Suisse et la Colombie |  | 2011-09-11 | 2011-09-11 ([RO 2011 3899](https://fedlex.data.admin.ch/eli/oc/2011/552)) |
 | [672.931.4](672.931.4%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20Convention%20avec%20le%20Danemark%20contre%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un protocole modifiant la Convention entre la Suisse et le Danemark contre les doubles impositions |  | 2010-11-22 | 2010-11-22 ([RO 2010 5937](https://fedlex.data.admin.ch/eli/oc/2010/850)) |
 | [672.931.40](672.931.40%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20un%20compl%C3%A9ment%20%C3%A0%20la%20convention%20contre%20les%20doubles%20impositions%20avec%E2%80%A6.md) | Arrêté fédéral du 23 décembre 2011 concernant un complément à la convention contre les doubles impositions entre la Suisse et le Danemark |  | 2010-11-22 | 2010-11-22 ([RO 2012 6529](https://fedlex.data.admin.ch/eli/oc/2012/779)) |
 | [672.931.41](672.931.41%20Ordonnance%20relative%20%C3%A0%20la%20convention%20de%20double%20imposition%20conclue%E2%80%A6%20%28Imp%C3%B4ts%20sur%20le%20revenu%20et%20la%20fortune%29.md) | Ordonnance du 18 décembre 1974 relative à la convention de double imposition conclue entre la Suisse et le Danemark (Impôts sur le revenu et la fortune) |  | 1975-01-01 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
