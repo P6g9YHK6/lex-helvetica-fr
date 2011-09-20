@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -38,3 +38,4 @@
 | [766.396](766.396%20Arr%C3%AAt%C3%A9%20interdisant%20le%20stationnement%20des%20bateaux%20au%20ponton%20situ%C3%A9%20dans%20le%20prolongement%20et%20%C3%A0%20l%27ouest%E2%80%A6.md) | Arrêté interdisant le stationnement des bateaux au ponton situé dans le prolongement et à l'ouest de la rampe de mise à l'eau du port de Cortaillod |  | 2004-11-10 | 2004-11-10 |
 | [766.397](766.397%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20la%20navigation%20devant%20les%20rives%2C%20territoire%20de%20la%20commune%20d%27Hauterive.md) | Arrêté réglant la navigation devant les rives, territoire de la commune d'Hauterive |  | 2005-09-26 | 2005-09-26 |
 | [766.398](766.398%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20neuch%C3%A2teloises%20aux%20alentours%20des%20%C3%AElots%20de%20Vaumarcus.md) | Arrêté interdisant la navigation dans les eaux neuchâteloises aux alentours des îlots de Vaumarcus |  | 2007-05-16 | 2007-05-16 |
+| [766.399](766.399%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20au%20large%20de%20la%20plage%20du%20Quai%20Jeanrenaud%2C%20%C3%A0%20Neuch%C3%A2tel%20Serri%C3%A8res.md) | Arrêté interdisant la navigation au large de la plage du Quai Jeanrenaud, à Neuchâtel Serrières |  | 2011-09-21 | 2011-09-21 |
