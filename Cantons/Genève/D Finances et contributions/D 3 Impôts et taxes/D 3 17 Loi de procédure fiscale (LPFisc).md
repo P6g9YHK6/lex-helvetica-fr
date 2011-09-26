@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2011-01-01"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -108,7 +108,7 @@ En faveur des autorités cantonales 1 Le département est autorisé à communiqu
 - q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
 - r) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales du 19 mai 2005; (1)
 - s) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006;(8)
-- t) au personnel de l'autorité compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (11)
+- t) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (21)
 - u) au personnel de l’office cantonal de la population. (14)
 
 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article. En cas de poursuite pénale 3 Le département fournit au Ministère public (20) tous les renseignements utiles à la constatation d’infractions et à la recherche de leurs auteurs dans le cadre d’une poursuite pénale. 4 Les demandes de renseignements sont adressées par écrit au département. (14) Elles précisent la nature des renseignements demandés. 5 Tout document qui s’avère inutile est restitué immédiatement au département. En faveur de tiers 6 Des renseignements peuvent être communiqués à des tiers, par le département, uniquement si le contribuable délivre une autorisation écrite, ou si une base légale fédérale ou cantonale le prévoit expressément et que le demandeur fait une requête écrite accompagnée du texte de la disposition légale formelle dont il entend se prévaloir.
@@ -553,7 +553,7 @@ Les amendes et les frais résultant de la procédure pénale sont perçus selon 
 
 #### Art. 80(4) Procédure <a id="art-80"></a>
 
-1 Le département dénonce le délit fiscal au Ministère public. (18) 2 Les dispositions du code de procédure pénale s'appliquent.
+1 Le département dénonce le délit fiscal au Ministère public. (18) 2 Les dispositions du code de procédure pénale suisse, du 5 octobre 2007, s’appliquent. (22)
 
 #### Art. 81(4) Prescription de la poursuite pénale <a id="art-81"></a>
 
@@ -638,3 +638,7 @@ Modifications :
 19\. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 » : 12/1 phr. 1;
 
 20\. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2 e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V 01.01.2011 01.01.2011 de la 2e partie, 53 (note), 53, 54 (note), 54)
+
+21\. n.t. : 12/1t 18.03.2011 01.01.2012
+
+22\. n.t. : 80/2 27.05.2011 27.09.2011

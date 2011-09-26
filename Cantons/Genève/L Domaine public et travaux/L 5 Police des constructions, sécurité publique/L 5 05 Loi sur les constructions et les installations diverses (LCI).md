@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2011-03-29"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -171,7 +171,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ### Art. 17 Champ d’application <a id="art-17"></a>
 
-Les dispositions du présent titre sont applicables aux autorisations prévues à l’article 1 de la présente loi, conformément aux différentes zones instituées en vertu de l’article 19 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
+1 Les dispositions du présent titre sont applicables aux autorisations prévues à l’article 1 de la présente loi, conformément aux différentes zones instituées en vertu de l’article 19 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. Secteur « Praille-Acacias-Vernets » 2 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille- Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci, au périmètre duquel les articles 22 à 25 et 36 à 48 de la présente loi ne sont pas applicables.(51)
 
 ### Chapitre I Première zone
 
@@ -183,7 +183,9 @@ Les dispositions du présent titre sont applicables aux autorisations prévues �
 
 ##### Art. 19 Dimensions du gabarit <a id="art-19"></a>
 
-1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les 5 quarts de la distance fixée entre alignements 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 21 (H ≤ 5 D + 3). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).(7) 4 Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m
+1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les 5 quarts de la distance fixée entre alignements
+
+2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 21 (H ≤ 5 D + 3). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).(7) 4 Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -246,9 +248,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### (41)
 
-3 Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.(41) 4 Pour les quartiers de Sécheron-est, Grand-Pré/Servette/Prairie, Saint-Jean/Les Délices, La Jonction, Arve/Acacias, Carouge-est, Malagnou, Les Vollandes et avenue de la Roseraie/avenue de Champel, le département établit, après consultation de la commune et de la commission des monuments, de la nature et des sites, des cartes indicatives des immeubles susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble concerné.(41) 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m les trois quarts de la distance fixée entre alignements
-
-La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 2
+3 Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.(41) 4 Pour les quartiers de Sécheron-est, Grand-Pré/Servette/Prairie, Saint-Jean/Les Délices, La Jonction, Arve/Acacias, Carouge-est, Malagnou, Les Vollandes et avenue de la Roseraie/avenue de Champel, le département établit, après consultation de la commune et de la commission des monuments, de la nature et des sites, des cartes indicatives des immeubles susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble concerné.(41) 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m les trois quarts de la distance fixée entre alignements La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 2
 
 ##### (41)
 
@@ -289,9 +289,7 @@ La hauteur du gabarit est calculée, par rapport aux limites de propriétés pri
 
 ##### Art. 32 Dimensions du gabarit <a id="art-32"></a>
 
-1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée entre alignements
-
-2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 34 (H ≤ D). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone rurale; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 15 ou H ≤ 10).(7)
+1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée entre alignements 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 34 (H ≤ D). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone rurale; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 15 ou H ≤ 10).(7)
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -901,15 +899,13 @@ Lorsqu’il a ordonné une des mesures prévues au présent titre V, le départe
 
 Lorsqu’il est compétent pour statuer en matière de constructions, le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de deux juges assesseurs spécialisés en matière de construction, d’urbanisme et d’hygiène publique.
 
-##### Art. 144 Fonctionnement <a id="art-144"></a>
-
-1 Les 2 sections exercent les mêmes compétences. Elles se répartissent entre elles l’instruction des recours. 2 Chaque section rend sa décision au nom du Tribunal administratif de première instance(48).
+##### Art. 144(50) <a id="art-144"></a>
 
 #### Section 2 Recours au Tribunal administratif de première instance(48)
 
 ##### Art. 145 Recours <a id="art-145"></a>
 
-en général 1 Toute décision prise par le département en application de la présente loi ou des règlements prévus à l’article 151 peut être déférée au Tribunal administratif de première instance(48); l’article 150 est réservé. 2 La commune du lieu de situation peut recourir contre la délivrance d’une autorisation. Elle peut également intervenir en procédure dans un délai de 30 jours dès réception de l’avis du dépôt d’un recours contre le refus d’une autorisation. des associations 3 Les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(26) 4 La qualité pour recourir contre une autorisation de construire ou de transformer consacrant une inégalité qui affecte un nombre important de personnes handicapées appartient, en outre, aux associations d'importance nationale d'aide aux personnes handicapées qui existent depuis 10 ans au moins, selon la liste établie par le Conseil fédéral en annexe de l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes handicapées, du 19 novembre 2003.(49) Composition du Tribunal administratif de première instance(48) 5 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal administratif de première instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(49)
+en général 1 Toute décision prise par le département en application de la présente loi ou des règlements prévus à l’article 151 peut être déférée au Tribunal administratif de première instance(48); l’article 150 est réservé. de la commune 2 La commune du lieu de situation peut recourir contre la délivrance d’une autorisation. Elle peut également intervenir en procédure dans un délai de 30 jours dès réception de l’avis du dépôt d’un recours contre le refus d’une autorisation. des associations 3 Les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(26) 4 La qualité pour recourir contre une autorisation de construire ou de transformer consacrant une inégalité qui affecte un nombre important de personnes handicapées appartient, en outre, aux associations d'importance nationale d'aide aux personnes handicapées qui existent depuis 10 ans au moins, selon la liste établie par le Conseil fédéral en annexe de l’ordonnance fédérale sur l’élimination des inégalités frappant les personnes handicapées, du 19 novembre 2003.(49) Composition du Tribunal administratif de première instance(48) 5 En cas de recours formé contre les décisions rendues en vertu de la présente loi et de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996, le Tribunal administratif de première instance(48) siège dans la composition prévue à l’article 45, alinéa 3, de cette dernière loi.(49)
 
 ##### Art. 146 Moyens <a id="art-146"></a>
 
@@ -1066,3 +1062,7 @@ du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du 
 |---|---|---|
 
 (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6
+
+| 50. a. : 144 | 27.05.2011 | 27.09.2011 |
+|---|---|---|
+| 51. n. : 17/2 | 23.06.2011 | 30.08.2011 |
