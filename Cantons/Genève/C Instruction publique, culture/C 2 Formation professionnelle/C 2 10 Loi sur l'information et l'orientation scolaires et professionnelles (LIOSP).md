@@ -4,7 +4,7 @@ nr: "C 2 10"
 title: "Loi sur l'information et l'orientation scolaires et professionnelles"
 short: "LIOSP"
 link: "https://www.lexfind.ch/fe/de/tol/31772"
-version_date: "2010-05-18"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -80,7 +80,7 @@ L’office collabore notamment avec :
 
 #### Art. 8 Principes <a id="art-8"></a>
 
-1 L’orientation offre au public des prestations d’information, de conseil et de préparation au choix en matière scolaire et professionnelle. 2 Les prestations d’information et d’orientation sont offertes dans le respect du choix de la personne concernée et favorisent une gestion autonome de la formation, du parcours professionnel et de la carrière. 3 L’information et l’orientation adaptent leurs prestations aux besoins du public tout en tenant compte de l’évolution du marché du travail, des systèmes de formation ainsi que des exigences liées aux professions. 4 L’office s’assure que l’information sur les formations, les métiers et leurs débouchés répondent à des critères d’objectivité définis au niveau réglementaire. 5 La confidentialité des prestations de l’orientation est garantie. Des informations peuvent être transmises à des tiers avec l’accord de la personne concernée. Les dispositions légales en matière de levée du secret de fonction demeurent applicables ainsi que l’article 16 de la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973.
+1 L’orientation offre au public des prestations d’information, de conseil et de préparation au choix en matière scolaire et professionnelle. 2 Les prestations d’information et d’orientation sont offertes dans le respect du choix de la personne concernée et favorisent une gestion autonome de la formation, du parcours professionnel et de la carrière. 3 L’information et l’orientation adaptent leurs prestations aux besoins du public tout en tenant compte de l’évolution du marché du travail, des systèmes de formation ainsi que des exigences liées aux professions. 4 L’office s’assure que l’information sur les formations, les métiers et leurs débouchés répondent à des critères d’objectivité définis au niveau réglementaire. 5 La confidentialité des prestations de l’orientation est garantie. Des informations peuvent être transmises à des tiers avec l’accord de la personne concernée. Les dispositions légales en matière de levée du secret de fonction demeurent applicables ainsi que l’article 31 de la loi fédérale sur la procédure pénale applicable aux mineurs, du 20 mars 2009.(2)
 
 #### Art. 9 Information <a id="art-9"></a>
 
@@ -140,7 +140,8 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### L sur l’information et l’orientation scolaires et professionnelles
 
-Modification :
+Modifications :
 
 | 1. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 18.05.2010 | 18.05.2010 |
 |---|---|---|
+| 2. n.t. : 8/5 | 27.05.2011 | 27.09.2011 |

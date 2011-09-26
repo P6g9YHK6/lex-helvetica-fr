@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -17,7 +17,6 @@
 | [E 1 21.02](E%201%2021.02%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99ordonnance%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99activit%C3%A9%20%C3%A0%20titre%20professionnel%E2%80%A6%20%28ROAMCM%29.md) | Règlement d’application de l’ordonnance fédérale sur l’activité à titre professionnel de mandataire visant à la conclusion d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de l’étranger ou s’y rendant | ROAMCM | 2000-01-01 | 2011-04-14 |
 | [E 1 25](E%201%2025%20Loi%20sur%20l%E2%80%99avance%20et%20le%20recouvrement%20des%20pensions%20alimentaires%20%28LARPA%29.md) | Loi sur l’avance et le recouvrement des pensions alimentaires | LARPA | 2002-01-01 | 2008-07-01 |
 | [E 1 25.01](E%201%2025.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99avance%20et%20le%20recouvrement%20des%20pensions%20alimentaires%20%28RARPA%29.md) | Règlement d’application de la loi sur l’avance et le recouvrement des pensions alimentaires | RARPA | 1993-01-01 | 2009-09-15 |
-| [E 1 26](E%201%2026%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20partenariat%20enregistr%C3%A9%20%28LaLPart%29.md) | Loi d'application de la loi fédérale sur le partenariat enregistré | LaLPart | 2008-07-01 | 2011-01-01 |
 | [E 1 26.01](E%201%2026.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20sur%20le%20partenariat%20enregistr%C3%A9%20%28RaLPart%29.md) | Règlement d'exécution de la loi d'application sur le partenariat enregistré | RaLPart | 2007-01-01 | 2007-01-01 |
 | [E 1 27](E%201%2027%20Loi%20sur%20le%20partenariat%20%28LPart-GE%29.md) | Loi sur le partenariat | LPart-GE | 2001-05-05 | 2008-07-01 |
 | [E 1 27.01](E%201%2027.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20le%20partenariat%20%28RPart-GE%29.md) | Règlement d’application de la loi sur le partenariat | RPart-GE | 2001-05-05 | 2007-01-18 |

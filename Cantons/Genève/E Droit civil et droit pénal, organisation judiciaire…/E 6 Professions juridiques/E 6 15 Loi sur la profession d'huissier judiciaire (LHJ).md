@@ -4,7 +4,7 @@ nr: "E 6 15"
 title: "Loi sur la profession d'huissier judiciaire"
 short: "LHJ"
 link: "https://www.lexfind.ch/fe/de/tol/31871"
-version_date: "2011-01-01"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2011-01-01"
 source_format: "pdf"
@@ -79,7 +79,7 @@ Avant d’entrer en fonction, les huissiers font devant le Conseil d’Etat la p
 
 ### Art. 10 Compétences <a id="art-10"></a>
 
-1 La commission statue sur tout manquement aux devoirs professionnels. 2 Elle organise et évalue l’examen prévu à l’article 4, lettre d. 3 Elle statue sur toute contestation portant sur les émoluments, honoraires et débours des huissiers. La commission se borne à en fixer le montant. Les questions relatives à l’existence et au montant de la créance, notamment celles qui ont trait à l’exécution du mandat ou au règlement des comptes entre les parties, sont du ressort du juge ordinaire.
+1 La commission statue sur tout manquement aux devoirs professionnels. 2 Elle organise et évalue l’examen prévu à l’article 4, lettre d. 3 Tout différend relatif au montant des émoluments, honoraires et débours d’huissier judiciaire peut faire l’objet, sur requête de la partie la plus diligente, d’une tentative de règlement amiable et d’un préavis par la commission.(1)
 
 ### Art. 11 Sanctions <a id="art-11"></a>
 
@@ -87,7 +87,7 @@ Avant d’entrer en fonction, les huissiers font devant le Conseil d’Etat la p
 
 ### Art. 12 Délibération <a id="art-12"></a>
 
-1 La commission siège à huis clos. Elle délibère valablement lorsque 5 au moins de ses membres sont présents. 2 Les contestations en matière d’émoluments et d’honoraires sont tranchées par une délégation de 3 membres issus de chacune des catégories visées à l’article 8, alinéa 1, lettres b, c et d.
+1 La commission siège à huis clos. Elle délibère valablement lorsque 5 au moins de ses membres sont présents. 2 La commission exerce les compétences visées à l’article 10, alinéa 3, en délégation de 3 membres, issus de chacune des catégories visées à l’article 8, alinéa 1, lettres b, c et d. (1)
 
 ## Chapitre IV Dispositions finales et transitoires
 
@@ -105,4 +105,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### L sur la profession d'huissier judiciaire
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : 10/3, 12/2 | 27.05.2011 | 27.09.2011 |
+|---|---|---|

@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
+![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
 
 ## Actes
 
@@ -24,7 +24,7 @@
 | [D 3 10](D%203%2010%20Loi%20sur%20les%20estimations%20fiscales%20de%20certains%20immeubles%20%28LEFI%29.md) | Loi sur les estimations fiscales de certains immeubles | LEFI | 2005-01-01 | 2010-01-01 |
 | [D 3 11](D%203%2011%20Loi%20relative%20%C3%A0%20la%20pr%C3%A9paration%20de%20l%27estimation%20des%20immeubles%20%28LPEI%29.md) | Loi relative à la préparation de l'estimation des immeubles | LPEI | 2006-01-01 | 2009-01-01 |
 | [D 3 15](D%203%2015%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20morales%20%28LIPM%29.md) | Loi sur l’imposition des personnes morales | LIPM | 2004-12-16 | 2011-01-01 |
-| [D 3 17](D%203%2017%20Loi%20de%20proc%C3%A9dure%20fiscale%20%28LPFisc%29.md) | Loi de procédure fiscale | LPFisc | 2002-01-01 | 2011-01-01 |
+| [D 3 17](D%203%2017%20Loi%20de%20proc%C3%A9dure%20fiscale%20%28LPFisc%29.md) | Loi de procédure fiscale | LPFisc | 2002-01-01 | 2011-09-27 |
 | [D 3 17.03](D%203%2017.03%20R%C3%A8glement%20relatif%20aux%20d%C3%A9clarations%20d%27imp%C3%B4t%20%C3%A9tablies%20%C3%A0%20l%27aide%20d%27outils%20informatiques%20%28RDIOI%29.md) | Règlement relatif aux déclarations d'impôt établies à l'aide d'outils informatiques | RDIOI | 2006-10-05 | 2010-01-01 |
 | [D 3 18](D%203%2018%20Loi%20relative%20%C3%A0%20la%20perception%20et%20aux%20garanties%20des%20imp%C3%B4ts%20des%20personnes%20physiques%E2%80%A6%20%28LPGIP%29.md) | Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales | LPGIP | 2009-01-01 | 2011-01-01 |
 | [D 3 18.01](D%203%2018.01%20R%C3%A8glement%20relatif%20%C3%A0%20la%20perception%20et%20aux%20garanties%20des%20imp%C3%B4ts%20des%20personnes%20physiques%E2%80%A6%20%28RPGIP%29.md) | Règlement relatif à la perception et aux garanties des impôts des personnes physiques et des personnes morales | RPGIP | 2009-01-01 | 2009-01-01 |
@@ -47,8 +47,6 @@
 | [D 3 50](D%203%2050%20Loi%20sur%20les%20all%C3%A9gements%20fiscaux%20pour%20les%20r%C3%A9serves%20de%20crise%20%28LAFRC%29.md) | Loi sur les allégements fiscaux pour les réserves de crise | LAFRC | 2002-01-01 | 2002-01-01 |
 | [D 3 60](D%203%2060%20Concordat%20entre%20les%20cantons%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20sur%20l%E2%80%99interdiction%20des%20arrangements%E2%80%A6%20%28CIAF%29.md) | Concordat entre les cantons de la Confédération suisse sur l’interdiction des arrangements fiscaux | CIAF | 1960-01-08 | 1960-01-08 |
 | [D 3 60.0](D%203%2060.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%2C%20au%20nom%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%E2%80%A6%20%28L-CIAF%29.md) | Loi autorisant le Conseil d'Etat à adhérer, au nom de la République et canton de Genève, au concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux | L-CIAF | 1959-11-27 | 1959-11-27 |
-| [D 3 65](D%203%2065%20Concordat%20sur%20l%27entraide%20judiciaire%20pour%20l%27ex%C3%A9cution%20des%20pr%C3%A9tentions%20de%20droit%20public%20%28CEJDP%29.md) | Concordat sur l'entraide judiciaire pour l'exécution des prétentions de droit public | CEJDP | 1977-03-28 | 1977-03-28 |
-| [D 3 65.0](D%203%2065.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%C3%A0%20adh%C3%A9rer%20au%20concordat%E2%80%A6%20%28L-CEJDP%29.md) | Loi autorisant le Conseil d'Etat de la République et canton de Genève à adhérer au concordat sur l'entraide judiciaire pour l'exécution des prétentions de droit public | L-CEJDP | 1977-03-05 | 1977-03-05 |
 | [D 3 70](D%203%2070%20Loi%20%C3%A9tablissant%20le%20budget%20administratif%20de%20l%E2%80%99Etat%20de%20Gen%C3%A8ve%20pour%20l%E2%80%99exercice%202025%20%28LBu-2025%29.md) | Loi établissant le budget administratif de l’Etat de Genève pour l’exercice 2025 | LBu-2025 | 2005-01-01 | 2011-01-01 |
 | [D 3 75](D%203%2075%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20percevoir%20pour%20les%20Eglises%20reconnues%20qui%20lui%20en%20font%E2%80%A6%20%28LCEccl%29.md) | Loi autorisant le Conseil d’Etat à percevoir pour les Eglises reconnues qui lui en font la demande une contribution ecclésiastique | LCEccl | 1959-04-01 | 1959-04-01 |
 | [D 3 75.03](D%203%2075.03%20R%C3%A8glement%20relatif%20aux%20frais%20de%20perception%20de%20la%20contribution%20eccl%C3%A9siastique%20%28RFCEccl%29.md) | Règlement relatif aux frais de perception de la contribution ecclésiastique | RFCEccl | 1958-01-01 | 1958-01-01 |
