@@ -4,7 +4,7 @@ nr: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 short: "LIPAD"
 link: "https://www.lexfind.ch/fe/de/tol/31380"
-version_date: "2011-01-01"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -556,7 +556,7 @@ La juridiction compétente a accès aux documents concernés par le recours, y c
 
 #### Art. 64(2) Sanctions <a id="art-64"></a>
 
-1 Celui qui, au sein d’une institution soumise à la présente loi, traite des données personnelles à des fins étrangères à l’accomplissement des tâches légales qui lui sont confiées est passible de l’amende, sans préjudice des peines plus fortes prévues par le droit fédéral. 2 La procédure est régie par les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977. 3 L’amende est prononcée :
+1 Celui qui, au sein d’une institution soumise à la présente loi, traite des données personnelles à des fins étrangères à l’accomplissement des tâches légales qui lui sont confiées est passible de l’amende, sans préjudice des peines plus fortes prévues par le droit fédéral. 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5) 3 L’amende est prononcée :
 
 - a) pour le contrevenant relevant du pouvoir législatif, par le bureau du Grand Conseil;
 - b) pour le contrevenant relevant du pouvoir judiciaire, par la commission de gestion du pouvoir judiciaire;
@@ -630,3 +630,5 @@ Modifications :
 3\. n. : 69 24.09.2010 23.11.2010
 
 4\. n.t. : 60, 61/1 26.09.2010 01.01.2011
+
+5\. n.t. : 64/2 27.05.2011 27.09.2011

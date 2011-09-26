@@ -4,7 +4,7 @@ nr: "E 6 05"
 title: "Loi sur le notariat"
 short: "LNot"
 link: "https://www.lexfind.ch/fe/de/tol/31674"
-version_date: "2011-01-01"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -177,7 +177,7 @@ Les droits du fisc, du registre du commerce et du registre foncier sont cédés 
 
 ### Art. 36 Fixation <a id="art-36"></a>
 
-1 Les émoluments des notaires sont fixés conformément à un règlement édicté par le Conseil d’Etat. 2 Les honoraires, s’il y a lieu, sont fixés à l’amiable, compte tenu de la complexité, de l’importance de l’activité déployée, de la responsabilité assumée, ainsi que de la situation du client. 3 Tout litige relatif aux émoluments et honoraires est, sur requête de la partie la plus diligente, tranché par le président du Tribunal civil. Le président de la Cour de justice est compétent pour connaître des recours.(12)
+1 Les émoluments des notaires sont fixés conformément à un règlement édicté par le Conseil d’Etat. 2 Les honoraires, s’il y a lieu, sont fixés à l’amiable, compte tenu de la complexité, de l’importance de l’activité déployée, de la responsabilité assumée, ainsi que de la situation du client. Commission en matière d’émoluments et d’honoraires 3 Tout différend relatif aux émoluments et honoraires peut faire l’objet, sur requête de la partie la plus diligente, d’une tentative de règlement amiable et d’un préavis par une commission.(13) 4 Cette commission, dont le secrétariat est assuré par le département, est composée de 3 membres de formation juridique, dont un notaire, et de 3 suppléants répondant aux qualités du membre qu’ils suppléent, nommés par le Conseil d’Etat pour une période de 6 ans, après consultation des organisations professionnelles de notaires.(13) 5 La commission siège à huis clos et sans frais. Ses membres sont soumis au secret de fonction. Si nécessaire, le Conseil d’Etat fixe par voie réglementaire les autres modalités de fonctionnement de la commission.(13)
 
 ### Art. 37 Dépôt préalable <a id="art-37"></a>
 
@@ -331,3 +331,4 @@ n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
 | 11. n. : 41A; n.t. : 51/3 | 02.07.2010 | 31.08.2010 |
 |---|---|---|
 | 12. n.t. : 36/3 | 28.11.2010 | 01.01.2011 |
+| 13. n. : 36/4, 36/5; n.t. : 36/3 | 27.05.2011 | 27.09.2011 |

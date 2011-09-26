@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2011-01-01"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -612,9 +612,9 @@ Sous réserve des cas dans lesquels des dispositions de droit public de la Conf�
 
 2 Les dispositions pénales de la loi fédérale contre la concurrence déloyale, du 19 décembre 1986, sont réservées. 3 Dans les cas visés aux lettres a et b de l'alinéa 1, l’amende peut être remplacée par un avertissement en cas de faute légère. Le département peut le prononcer.
 
-#### Art. 86 Compétences pénales <a id="art-86"></a>
+#### Art. 86(11) Compétences pénales <a id="art-86"></a>
 
-1 Le Tribunal de police connaît des infractions à la loi fédérale sur la formation professionnelle, à son ordonnance d’exécution, aux dispositions de la présente loi et de son règlement d’application. 2 La compétence du Tribunal de la jeunesse est réservée.
+1 Le département prononce l'amende et l'avertissement prévus à l'article 85 de la présente loi; il peut déléguer cette compétence à l'un de ses services. 2 L'article 357 du code de procédure pénale suisse, du 5 octobre 2007, s'applique.
 
 #### Art. 87 Compétence disciplinaire <a id="art-87"></a>
 
@@ -942,3 +942,4 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 | 9. n.t. : 66/1 | 26.09.2010 | 01.01.2011 |
 |---|---|---|
 | 10. n.t. : rectification selon 7C/1, B 2 05 (71) | 01.01.2011 | 01.01.2011 |
+| 11. n.t. : 86 | 27.05.2011 | 27.09.2011 |
