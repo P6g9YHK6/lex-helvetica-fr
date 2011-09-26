@@ -4,7 +4,7 @@ nr: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 short: "LaLP"
 link: "https://www.lexfind.ch/fe/de/tol/31399"
-version_date: "2011-01-01"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2002-06-19"
 source_format: "pdf"
@@ -46,7 +46,7 @@ Le Conseil d'Etat édicte les dispositions relatives à l'organisation des offic
 
 ### Art. 6 Autorité de surveillance <a id="art-6"></a>
 
-1 La fonction d’autorité cantonale de surveillance au sens de l'article 13 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1899 (ci‑après : la loi fédérale), est exercée par l’autorité de surveillance instituée par l’article 125 de la loi sur l’organisation judiciaire, du 26 septembre 2010. 2 L’autorité de surveillance est chargée des tâches d’inspection et de contrôle des offices et prononce les mesures disciplinaires prévues à l’article 14 de la loi fédérale. Elle ordonne toutes les mesures imposées par ses tâches d’inspection et de contrôle et les offices sont tenus d’exécuter ses décisions. 3 Elle statue sur les plaintes prévues à l’article 17 de la loi fédérale.
+1 La fonction d’autorité cantonale de surveillance (ci-après : l’autorité de surveillance) au sens de l'article 13 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889 (ci-après : la loi fédérale), est exercée par la chambre de surveillance de la Cour de justice.(1) 2 L’autorité de surveillance est chargée des tâches d’inspection et de contrôle des offices et prononce les mesures disciplinaires prévues à l’article 14 de la loi fédérale. Elle ordonne toutes les mesures imposées par ses tâches d’inspection et de contrôle et les offices sont tenus d’exécuter ses décisions. 3 Elle statue sur les plaintes prévues à l’article 17 de la loi fédérale.
 
 ### Art. 7 Composition <a id="art-7"></a>
 
@@ -76,8 +76,7 @@ Le Conseil d'Etat édicte les dispositions relatives à l'organisation des offic
 - e) de vérifier la régularité des procédures ainsi que l'adéquation qualitative et quantitative des ressources humaines mises à disposition des offices pour accomplir leur mission;
 - f) d'assurer la haute surveillance sur les comptes des faillites;
 - g) de s'entretenir régulièrement avec les préposés des offices et leurs substituts;
-- h) de proposer toutes mesures nécessaires pour le bon fonctionnement des offices;
-- i) en cas de changement de mandataire, de sélectionner, sur la base d'appels d'offres, les gérants légaux.
+- h) de proposer toutes mesures nécessaires pour le bon fonctionnement des offices.
 
 2 L’autorité de surveillance a accès à tous les locaux, documents et registres des offices. Le personnel des offices est tenu de collaborer avec l’autorité de surveillance et de donner suite avec célérité à ses demandes. L’autorité de surveillance ordonne s'il y a lieu les mesures et rectifications propres à assurer l'application des législations fédérales et cantonales pertinentes et fixe un bref délai aux offices pour s'exécuter. Ceux-ci sont tenus de se conformer aux directives et aux décisions de l’autorité de surveillance. 3 L’autorité de surveillance porte immédiatement à la connaissance de toutes les autorités concernées, le cas échéant au Ministère public, les faits qui relèvent de leur compétence.
 
@@ -145,4 +144,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### L d’application de la loi fédérale sur la poursuite pour dettes et la faillite
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : 6/1; a. : 8/1i | 27.05.2011 | 27.09.2011 |
+|---|---|---|
