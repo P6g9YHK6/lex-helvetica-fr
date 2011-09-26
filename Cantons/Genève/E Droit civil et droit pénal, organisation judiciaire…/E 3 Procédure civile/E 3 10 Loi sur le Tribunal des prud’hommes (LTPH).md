@@ -4,7 +4,7 @@ nr: "E 3 10"
 title: "Loi sur le Tribunal des prud’hommes"
 short: "LTPH"
 link: "https://www.lexfind.ch/fe/de/tol/31369"
-version_date: "2011-01-01"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -31,7 +31,10 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi sur l’organ
 - a) les litiges découlant d'un contrat de travail, au sens du titre dixième du code des obligations;
 - b) les litiges impliquant des caisses de compensation lorsque ces dernières sont appelées à appliquer les dispositions de conventions collectives de travail, y compris celles ayant fait l’objet d’une décision d’extension. Si la caisse n’a pas la personnalité juridique, la présente disposition s’applique aux associations dont dépend cet organisme;
 - c) les actions en constatation de l’existence ou de l’inexistence d’un rapport de droit en une matière pour laquelle le tribunal est compétent en application du présent article;
-- d) les litiges qu’une autre loi lui attribue.
+- d) les litiges relatifs à l’interprétation ou à l’application d’une convention collective de travail, à la demande des parties contractantes ou de l’une d’entre elles; (2)
+- e) les litiges entre les parties à une convention collective de travail et un employeur ou un travailleur, au sens de l’article 357b CO (exécution commune); (2) (2)
+- f) les litiges qui lui sont soumis par une organisation professionnelle, lorsque celle-ci a la qualité pour agir selon le droit fédéral et que le litige concerne les rapports de travail;
+- g) les litiges qu’une autre loi lui attribue. (2)
 
 2 Ne sont pas du ressort du tribunal :
 
@@ -63,9 +66,9 @@ L’élection des juges prud’hommes est réglée par la loi sur l’exercice d
 
 Avant d’entrer en fonction, les juges prud’hommes prêtent, devant le Conseil d’Etat, le serment prévu à l’article 12 de la loi sur l’organisation judiciaire.
 
-#### Art. 5 Désignation des membres de la Chambre des relations collectives de travail <a id="art-5"></a>
+#### Art. 5(2) Désignation des membres de la Chambre des relations collectives de travail <a id="art-5"></a>
 
-Les juges assesseurs de la Chambre des relations collectives de travail sont élus parmi les juges prud'hommes conformément à l'article 4 de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999.
+Les assesseurs de la Chambre des relations collectives de travail sont élus parmi les juges prud’hommes conformément à l’article 4 de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999.
 
 #### Art. 6 Réunion constitutive <a id="art-6"></a>
 
@@ -91,11 +94,11 @@ Les juges assesseurs de la Chambre des relations collectives de travail sont él
 
 #### Art. 11 Conciliation <a id="art-11"></a>
 
-1 Les conciliateurs et les conciliateurs-assesseurs exercent les fonctions que le code de procédure civile suisse attribue à l’autorité de conciliation. (1) 2 Les conciliateurs siègent seuls. Ils se suppléent entre eux. 3 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, l’autorité de conciliation est composée d’un conciliateur qui la préside et de 2 conciliateurs-assesseurs, un homme et une femme. Lorsque l’homme est employeur, la femme doit être salariée et inversement.(1)
+1 Les conciliateurs et les conciliateurs-assesseurs exercent les fonctions que le code de procédure civile suisse attribue à l’autorité de conciliation. (1) 2 Les conciliateurs siègent seuls. Ils se suppléent entre eux. 3 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, l’autorité de conciliation est composée d’un conciliateur qui la préside et de 2 conciliateurs-assesseurs, un homme et une femme. Lorsque l’homme est employeur, la femme doit être salariée et inversement.(1) 4 Lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettres d, e ou f, la Chambre des relations collectives de travail est l’autorité de conciliation. Si la tentative de conciliation échoue, la Chambre des relations collectives de travail propose aux parties de s’ériger en tribunal arbitral.(2)
 
 #### Art. 12 Tribunal <a id="art-12"></a>
 
-1 Le tribunal est composé du président ou du vice-président du groupe, ou d’un président de tribunal désigné par le groupe, d'un juge prud’homme employeur et d'un juge prud’homme salarié. 2 Dans la mesure du possible, les causes sont attribuées alternativement à un tribunal présidé par un employeur et à un tribunal présidé par un salarié. 3 En cas de besoin, un président de tribunal peut assurer, à titre exceptionnel, la présidence d’un tribunal d’un autre groupe que le sien. 4 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, le tribunal comprend au moins une personne de chaque sexe.
+1 Le tribunal est composé du président ou du vice-président du groupe, ou d’un président de tribunal désigné par le groupe, d'un juge prud’homme employeur et d'un juge prud’homme salarié. 2 Dans la mesure du possible, les causes sont attribuées alternativement à un tribunal présidé par un employeur et à un tribunal présidé par un salarié. 3 En cas de besoin, un président de tribunal peut assurer, à titre exceptionnel, la présidence d’un tribunal d’un autre groupe que le sien. 4 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, le tribunal comprend au moins une personne de chaque sexe. 5 Lorsque sa compétence est fondée sur l’article 1, alinéa 1, lettres d, e ou f, le tribunal est composé du président ou du vice-président du tribunal, de 2 juges prud’hommes employeurs et de 2 juges prud’hommes salariés. Les juges prud’hommes employeurs et salariés sont pris parmi les assesseurs de la Chambre des relations collectives de travail, au sens de l’article 5.(2)
 
 ## Titre II Procédure
 
@@ -111,9 +114,9 @@ Les juges assesseurs de la Chambre des relations collectives de travail sont él
 
 1 Le tribunal, dans sa composition ordinaire, statue sur les mesures provisionnelles. 2 Le président du tribunal statue seul sur les mesures superprovisionnelles.
 
-### Art. 16 Ordonnances d'instruction <a id="art-16"></a>
+### Art. 16(2) Ordonnances d'instruction <a id="art-16"></a>
 
-Le président du tribunal prend seul les ordonnances nécessaires à la conduite de la procédure.
+Le président de tribunal prend seul les ordonnances nécessaires à la conduite de la procédure.
 
 ## Titre III Fonctionnement du tribunal
 
@@ -144,7 +147,7 @@ Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent
 
 #### Art. 21 Greffe <a id="art-21"></a>
 
-1 Le tribunal dispose d’un greffe en charge de l’autorité de conciliation et du tribunal. 2 Le greffe assume le secrétariat de la chambre des relations collectives de travail instituée par la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999. (1) 3 Les articles 35 à 37 de la loi sur l’organisation judiciaire sont applicables.
+1 Le tribunal dispose d’un greffe en charge de l’autorité de conciliation et du tribunal. 2 Les articles 35 à 37 de la loi sur l’organisation judiciaire sont applicables. (2)
 
 #### Art. 22 Tâches du greffe <a id="art-22"></a>
 
@@ -172,7 +175,7 @@ Nonobstant la gratuité de la procédure, les parties sont tenues de rembourser 
 
 ### Art. 27 Dispositions transitoires <a id="art-27"></a>
 
-1 Dans les causes pour lesquelles il a déjà tenu audience, le tribunal siège dans la composition prévue par la loi sur la juridiction des prud’hommes (juridiction du travail), du 25 février 1999. 2 La composition du tribunal prévue par la présente loi s’applique, dès l’entrée en vigueur de cette dernière, à toutes les autres causes. 3 L’article 6, alinéa 4, ne s’applique pas aux présidents en fonction lors de l’entrée en vigueur de la présente loi.
+1 Dans les causes pour lesquelles il a déjà tenu audience, le tribunal siège dans la composition prévue par la loi sur la juridiction des prud’hommes (juridiction du travail), du 25 février 1999. 2 La composition du tribunal prévue par la présente loi s’applique, dès l’entrée en vigueur de cette dernière, à toutes les autres causes. 3 L’article 6, alinéa 4, ne s’applique pas aux présidents en fonction lors de l’entrée en vigueur de la présente loi. 4 L’article 7, alinéa 3, ne s’applique pas aux conciliateurs en fonction lors de l’entrée en vigueur de la présente loi. (2)
 
 ### Art. 28 Clause abrogatoire <a id="art-28"></a>
 
@@ -192,3 +195,6 @@ Modifications :
 
 | 1. n.t. : 7, 11/1, 11/3, 21/2 | 28.11.2010 | 01.01.2011 |
 |---|---|---|
+| 2. n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f, 11/4, 12/5, 27/4; | 27.05.2011 | 27.09.2011 |
+
+n.t. : 5, 16; a. : 21/2 (d. : 21/3 >> 21/2)

@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2011-01-01"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -665,7 +665,7 @@ Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont soli
 
 ### Art. 128 Poursuites <a id="art-128"></a>
 
-1 Les décisions définitives infligeant une amende ainsi que les bordereaux définitifs relatifs aux émoluments administratifs, aux frais des travaux d’office ou exécutés directement par l’autorité compétente et aux contributions des particuliers sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite. 2 Les dispositions de l’article 40 de la loi d’application dans le canton de Genève de la loi fédérale sur la poursuite pour dettes et la faillite relatives à l’opposition ne sont pas applicables. 3 Le recouvrement est poursuivi à la requête du conseiller d’Etat chargé du département de l’intérieur et de la mobilité ou du département de la sécurité, de la police et de l’environnement(28), pour les créances de l’Etat, et à la requête du maire pour les communes, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite. 4 Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur.
+1 Les décisions définitives infligeant une amende ainsi que les bordereaux définitifs relatifs aux émoluments administratifs, aux frais des travaux d’office ou exécutés directement par l’autorité compétente et aux contributions des particuliers sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite. 2 (31) 3 Le recouvrement est poursuivi à la requête du conseiller d’Etat chargé du département de l’intérieur et de la mobilité ou du département de la sécurité, de la police et de l’environnement(28), pour les créances de l’Etat, et à la requête du maire pour les communes, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite. 4 Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur.
 
 ### Art. 129 Hypothèque légale <a id="art-129"></a>
 
@@ -832,3 +832,5 @@ Modifications :
 29\. a. : 137 26.09.2010 01.01.2011
 
 30\. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. IV du titre VI, 130); 01.01.2011 01.01.2011 a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI)
+
+31\. a. : 128/2 27.05.2011 27.09.2011
