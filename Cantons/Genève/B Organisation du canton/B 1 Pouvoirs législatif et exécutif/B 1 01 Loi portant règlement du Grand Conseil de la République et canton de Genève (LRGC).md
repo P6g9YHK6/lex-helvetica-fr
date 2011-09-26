@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2011-06-16"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -726,7 +726,7 @@ Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 
 
 #### Art. 97(47) Maîtrise du Grand Conseil <a id="art-97"></a>
 
-1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d’un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l’ordre du jour ou de traiter en urgence un objet qui n’y figure pas. 3 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(89) 4 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion à l’ordre du jour depuis plus d’une année.(89) 5 Le bureau peut fixer l’heure du débat.(89)
+1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député, décider en tout temps de modifier l'ordre du jour, à la majorité des deux tiers des membres présents. (99) 3 Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes formées par un député au nom du bureau ou d'une commission unanime.(99) 4 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(99) 5 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion à l’ordre du jour depuis plus d’une année.(99) 6 Le bureau peut fixer l’heure du débat.(99)
 
 #### Art. 98 Regroupement <a id="art-98"></a>
 
@@ -780,14 +780,15 @@ Les élections ont lieu au scrutin secret.
 
 1 Les candidatures aux diverses élections doivent être accompagnées d’un curriculum vitae. 2 Les candidats au pouvoir judiciaire, non membres de ce pouvoir, doivent joindre en plus à leur candidature les documents permettant d’établir les conditions de leur éligibilité, au sens de l’article 5 de la loi sur l’organisation judiciaire, du 26 septembre 2010, soit notamment :(91) a) un certificat de bonne vie et mœurs;
 
-- b) une attestation de l’office des poursuites et faillites;
-- c) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite.
+- b) une attestation de l’office des poursuites;(98)
+- c) une attestation de l’office des faillites;(98)
+- d) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite. (98)
 
-3 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, la candidature est irrecevable.
+3 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter son dossier.(98) 4 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (98)
 
 #### Art. 107A(19) Cas particuliers <a id="art-107a"></a>
 
-1 Pour l’élection du bureau, les articles 106 et 107, alinéa 1, ne sont pas applicables. 2 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.
+1 Pour l’élection du bureau, les articles 106 et 107 ne sont pas applicables. (98) 2 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.
 
 #### Art. 108(19) Renvoi d’une élection <a id="art-108"></a>
 
@@ -945,7 +946,7 @@ Premier débat 1 Le premier débat porte sur la prise en considération de la lo
 
 ###### Art. 138(88) Débat sur les comptes <a id="art-138"></a>
 
-Premier débat 1 Le premier débat porte sur la prise en considération de la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Deuxième débat 2 Lors du deuxième débat, chaque chapitre du compte de fonctionnement est appelé. Les députés peuvent poser leurs questions en indiquant quel sous-chapitre est concerné. Le chapitre est ensuite mis aux voix. Il en va de même pour le compte d’investissement et les autres composantes des états financiers. 3 Le Grand Conseil examine ensuite en deuxième débat la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. 4 A la fin du troisième débat, l'assemblée vote la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat dans son ensemble.
+1 Le premier débat porte sur la prise en considération de la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Deuxième débat 2 Lors du deuxième débat, chaque chapitre du compte de fonctionnement est appelé. Les députés peuvent poser leurs questions en indiquant quel sous-chapitre est concerné. Le chapitre est ensuite mis aux voix. Il en va de même pour le compte d’investissement et les autres composantes des états financiers. 3 Le Grand Conseil examine ensuite en deuxième débat la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Troisième débat 4 A la fin du troisième débat, l'assemblée vote la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat dans son ensemble.
 
 ###### Art. 139(88) <a id="art-139"></a>
 
@@ -1231,7 +1232,9 @@ Le Grand Conseil publie sur son site Internet les décisions de l’autorité ju
 - d) des jurys;
 - e) des droits politiques et du règlement;(19)
 - f) des visiteurs officiels;
-- g) législative,(17) le Grand Conseil peut, en tout temps, dessaisir une commission d’un objet et le renvoyer à une autre. 2 Le nombre des membres d’une commission précédemment nommée peut être augmenté par décision du Grand Conseil.
+- g) législative,(17)
+
+le Grand Conseil peut, en tout temps, dessaisir une commission d’un objet et le renvoyer à une autre. 2 Le nombre des membres d’une commission précédemment nommée peut être augmenté par décision du Grand Conseil.
 
 #### Art. 181 Participation des auteurs <a id="art-181"></a>
 
@@ -1909,3 +1912,7 @@ Modifications :
 96\. n. : 26A, 32B, 91/5; n.t. : 32A; a. : 92 10.02.2011 12.04.2011
 
 97\. n. : 2/n; n.t. : 230A/6 14.04.2011 16.06.2011
+
+98\. n. : (d. : 107/2c >> 107/2d) 107/2c, 107/4; 27.05.2011 27.09.2011 n.t. : 107/2b, 107/3, 107A/1
+
+99\. n. : (d. : 97/3-5 >> 97/4-6) 97/3; n.t. : 97/2 23.06.2011 30.08.2011

@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2011-01-01"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -146,7 +146,7 @@ L'office veille à ce que les entreprises utilisent des installations et apparei
 
 #### Art. 18 Autorité compétente <a id="art-18"></a>
 
-Le conseil de surveillance du marché de l'emploi institué par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992 (ci-après : le conseil de surveillance) est l'autorité compétente en matière de politique générale du marché du travail.
+Le conseil de surveillance du marché de l'emploi institué par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992 (ci‑après : conseil de surveillance) est l'autorité compétente en matière de politique générale du marché du travail.
 
 #### Art. 19 Observatoire du marché du travail <a id="art-19"></a>
 
@@ -186,7 +186,7 @@ Le conseil de surveillance du marché de l'emploi institué par la loi sur le se
 
 #### Art. 23 Constatation des usages <a id="art-23"></a>
 
-1 L'office est l'autorité compétente chargée d'établir les documents qui reflètent les conditions de travail et prestations sociales en usage à Genève (ci-après : les usages), sur la base des directives émises par le conseil de surveillance. 2 Pour constater les usages, l'office se base notamment sur les conventions collectives de travail, les contrats-type de travail, les résultats de données recueillies ou d'enquêtes menées auprès des entreprises, les travaux de l'observatoire, ainsi que sur les statistiques disponibles en la matière. 3 Sauf exception reconnue par le conseil de surveillance, les conventions collectives de travail qui ont fait l'objet d'une décision d'extension sont réputées constituer les usages du secteur concerné. 4 L'office met ces informations à disposition du public intéressé par tout moyen approprié, notamment par le biais de l'Internet.
+1 L'office est l'autorité compétente chargée d'établir les documents qui reflètent les conditions de travail et prestations sociales en usage à Genève (ci-après : usages), sur la base des directives émises par le conseil de surveillance. 2 Pour constater les usages, l'office se base notamment sur les conventions collectives de travail, les contrats-type de travail, les résultats de données recueillies ou d'enquêtes menées auprès des entreprises, les travaux de l'observatoire, ainsi que sur les statistiques disponibles en la matière. 3 Sauf exception reconnue par le conseil de surveillance, les conventions collectives de travail qui ont fait l'objet d'une décision d'extension sont réputées constituer les usages du secteur concerné. 4 L'office met ces informations à disposition du public intéressé par tout moyen approprié, notamment par le biais de l'Internet.
 
 #### Art. 24 Devoir de renseigner <a id="art-24"></a>
 
@@ -264,9 +264,11 @@ Conformément à l'accord entre la Confédération suisse, d'une part, et la Com
 
 Sur requête de l'office ou des commissions paritaires, les prestataires de services indépendants doivent, par pièces, fournir la preuve de leur statut d'indépendant.
 
-#### Section 6(7)
+#### Section 6(9) Secrétariat de la chambre des relations collectives de travail
 
-##### Art. 39(7) <a id="art-39"></a>
+##### Art. 39(9) Compétences de l’office <a id="art-39"></a>
+
+1 L’office assure le secrétariat de la chambre des relations collectives de travail. 2 La loi concernant la Chambre des relations collectives de travail, du 29 avril 1999, est applicable.
 
 #### Chapitre IVA(4) Lutte contre le travail au noir
 
@@ -427,3 +429,5 @@ Modifications :
 7\. a. : section 6 du chap. IV, 39 28.11.2010 01.01.2011
 
 8\. n.t. : rectification selon 7C/1, B 2 05 (47/1) 01.01.2011 01.01.2011
+
+9\. n. : section 6 du chap. IV, 39 27.05.2011 27.09.2011

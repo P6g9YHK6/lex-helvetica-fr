@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2011-01-25"
+version_date: "2011-09-27"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -681,9 +681,7 @@ Si les autorités d’une commune ne peuvent pas être régulièrement constitu�
 
 ## Titre VI Recours
 
-### Art. 85(15) En général <a id="art-85"></a>
-
-Les recours contre les décisions administratives des autorités communales sont régis par les articles 56A et suivants de la loi d’organisation judiciaire, du 22 novembre 1941, et la loi sur la procédure administrative, du 12 septembre 1985.
+### Art. 85(37) <a id="art-85"></a>
 
 ### Art. 86(15) Délibérations <a id="art-86"></a>
 
@@ -769,3 +767,4 @@ n.t. : titre IV
 
 | 36. n.t. : rectification selon 7C/1, B 2 05 (70/5, 86/1, 86/2) | 01.01.2011 | 01.01.2011 |
 |---|---|---|
+| 37. a. : 85 | 27.05.2011 | 27.09.2011 |
