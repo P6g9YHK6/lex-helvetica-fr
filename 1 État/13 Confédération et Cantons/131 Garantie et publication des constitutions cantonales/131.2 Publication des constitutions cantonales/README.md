@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [131.212](131.212%20Constitution%20du%20canton%20de%20Berne%20%28ConstC%29.md) | Constitution du canton de Berne, du 6 juin 1993 (ConstC) | ConstC | 1995-01-01 | 2009-12-10 |
 | [131.213](131.213%20Constitution%20du%20canton%20de%20Lucerne.md) | Constitution du canton de Lucerne, du 17 juin 2007 |  | 2008-01-01 | 2008-01-01 ([fga/2008/359](https://fedlex.data.admin.ch/eli/fga/2008/359)) |
-| [131.214](131.214%20Constitution%20du%20canton%20d%27Uri.md) | Constitution du canton d'Uri, du 28 octobre 1984 |  | 1985-01-01 | 2008-03-06 |
+| [131.214](131.214%20Constitution%20du%20canton%20d%27Uri.md) | Constitution du canton d'Uri, du 28 octobre 1984 |  | 1985-01-01 | 2011-09-29 |
 | [131.216.1](131.216.1%20Constitution%20du%20canton%20d%27Obwald.md) | Constitution du canton d'Obwald, du 19 mai 1968 |  | 1969-04-27 | 2011-09-29 |
 | [131.216.2](131.216.2%20Constitution%20du%20canton%20de%20Nidwald.md) | Constitution du canton de Nidwald, du 10 octobre 1965 |  | 1965-10-10 | 2011-03-02 |
 | [131.217](131.217%20Constitution%20du%20canton%20de%20Glaris.md) | Constitution du canton de Glaris, du 1<sup>er</sup> mai 1988 |  | 1988-05-01 | 2010-06-08 |
