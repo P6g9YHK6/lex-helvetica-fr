@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [131.211](131.211%20Constitution%20du%20canton%20de%20Zurich.md) | Constitution du canton de Zurich, du 27 février 2005 |  | 2006-01-01 | 2011-09-29 |
 | [131.212](131.212%20Constitution%20du%20canton%20de%20Berne%20%28ConstC%29.md) | Constitution du canton de Berne, du 6 juin 1993 (ConstC) | ConstC | 1995-01-01 | 2009-12-10 |
 | [131.213](131.213%20Constitution%20du%20canton%20de%20Lucerne.md) | Constitution du canton de Lucerne, du 17 juin 2007 |  | 2008-01-01 | 2008-01-01 ([fga/2008/359](https://fedlex.data.admin.ch/eli/fga/2008/359)) |
 | [131.214](131.214%20Constitution%20du%20canton%20d%27Uri.md) | Constitution du canton d'Uri, du 28 octobre 1984 |  | 1985-01-01 | 2011-09-29 |
