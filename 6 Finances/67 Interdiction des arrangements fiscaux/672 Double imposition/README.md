@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -31,6 +31,7 @@
 | [672.934.9](672.934.9%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20nouvel%20avenant%20%C3%A0%20la%20Convention%20avec%20la%20France%20contre%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un nouvel avenant à la Convention entre la Suisse et la France contre les doubles impositions |  | 2010-11-04 | 2010-11-04 ([RO 2010 5681](https://fedlex.data.admin.ch/eli/oc/2010/804)) |
 | [672.936.7](672.936.7%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20convention%20avec%20le%20Royaume-Uni%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un protocole modifiant la convention entre la Suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord contre les doubles impositions |  | 2010-12-15 | 2010-12-15 ([RO 2011 51](https://fedlex.data.admin.ch/eli/oc/2011/11)) |
 | [672.936.71](672.936.71%20Ordonnance%20relative%20%C3%A0%20la%20convention%20de%20double%20imposition%20conclue%20avec%20la%20Grande-Bretagne.md) | Ordonnance du 15 octobre 2008 relative à la convention de double imposition conclue entre la Suisse et la Grande-Bretagne |  | 2008-12-22 | 2008-12-22 ([RO 2009 831](https://fedlex.data.admin.ch/eli/oc/2009/137)) |
+| [672.942.3](672.942.3%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20convention%20contre%20les%20doubles%E2%80%A6.md) | Arrêté fédéral du 17 juin 2011 portant approbation d'un protocole modifiant la convention contre les doubles impositions entre la Suisse et l'Inde |  | 2011-10-07 | 2011-10-07 ([RO 2011 4615](https://fedlex.data.admin.ch/eli/oc/2011/660)) |
 | [672.951.8](672.951.8%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20avenant%20modifiant%20la%20Convention%20avec%20le%20Grand-Duch%C3%A9%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un avenant modifiant la Convention entre la Suisse et le Grand-Duché de Luxembourg contre les doubles impositions |  | 2010-11-19 | 2010-11-19 ([RO 2010 5691](https://fedlex.data.admin.ch/eli/oc/2010/806)) |
 | [672.956.3](672.956.3%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20Convention%20avec%20le%20Mexique%20contre%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un protocole modifiant la Convention entre la Suisse et le Mexique contre les doubles impositions |  | 2010-12-23 | 2010-12-23 ([RO 2010 6367](https://fedlex.data.admin.ch/eli/oc/2010/891)) |
 | [672.959.8](672.959.8%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20Convention%20avec%20la%20Norv%C3%A8ge%20contre%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un protocole modifiant la Convention entre la Suisse et la Norvège contre les doubles impositions et de l'échange de lettres y afférent |  | 2010-12-22 | 2010-12-22 ([RO 2011 195](https://fedlex.data.admin.ch/eli/oc/2011/31)) |
