@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Domaines
 
@@ -20,3 +20,4 @@
 | [431.62](431.62%20Ordonnance%20concernant%20la%20capacit%C3%A9%20d%27accueil%20et%20le%20test%20d%27aptitudes%20pour%20les%20voies%20d%27%C3%A9tudes%E2%80%A6.md) | Ordonnance concernant la capacité d'accueil et le test d'aptitudes pour les voies d'études de médecine humaine et dentaire à l'Université de Fribourg pour l'année académique 2015/16 --> 431.1.13 |  | 2006-03-13 | 2011-03-15 |
 | [431.63](431.63%20Ordonnance%20concernant%20l%27admission%20des%20candidats%20et%20candidates%20%C3%A9trangers%20aux%20%C3%A9tudes%20de%20m%C3%A9decine%E2%80%A6.md) | Ordonnance concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg pour l'année académique 2015/16 --> 431.1.14 |  | 2008-04-01 | 2010-12-01 |
 | [431.71](431.71%20Ordonnance%20limitant%20le%20nombre%20de%20places%20d%27%C3%A9tudes%20pour%20l%27ann%C3%A9e%20pilote%202010-11%20du%20Master%20of%20Science%E2%80%A6.md) | Ordonnance limitant le nombre de places d'études pour l'année pilote 2010/11 du Master of Science en sciences du sport, option « Enseignement », à l'Université de Fribourg |  | 2010-03-15 | 2010-03-15 |
+| [431.72](431.72%20Ordonnance%20limitant%20le%20nombre%20de%20places%20d%E2%80%99%C3%A9tudes%20au%20niveau%20bachelor%20en%20sciences%20du%20sport%E2%80%A6.md) | Ordonnance limitant le nombre de places d’études au niveau bachelor en sciences du sport et de la motricité à l’Université de Fribourg pour l’année académique 2015/16 --> 431.1.15 |  | 2011-10-11 | 2011-10-11 |
