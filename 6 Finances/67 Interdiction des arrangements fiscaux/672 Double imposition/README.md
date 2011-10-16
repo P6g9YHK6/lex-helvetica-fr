@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -37,4 +37,5 @@
 | [672.959.8](672.959.8%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20Convention%20avec%20la%20Norv%C3%A8ge%20contre%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un protocole modifiant la Convention entre la Suisse et la Norvège contre les doubles impositions et de l'échange de lettres y afférent |  | 2010-12-22 | 2010-12-22 ([RO 2011 195](https://fedlex.data.admin.ch/eli/oc/2011/31)) |
 | [672.959.81](672.959.81%20Ordonnance%20relative%20%C3%A0%20la%20convention%20de%20double%20imposition%20conclue%20avec%20la%20Norv%C3%A8ge.md) | Ordonnance du 19 octobre 2005 relative à la convention de double imposition conclue entre la Suisse et la Norvège |  | 2006-01-01 | 2007-01-01 ([RO 2005 4915](https://fedlex.data.admin.ch/eli/oc/2005/662)) |
 | [672.963.61](672.963.61%20Arr%C3%AAt%C3%A9%20du%20Conseil%20f%C3%A9d%C3%A9ral%20concernant%20l%27ex%C3%A9cution%20de%20la%20convention%20avec%20le%20Royaume%20des%20Pays-Bas%E2%80%A6.md) | Arrêté du Conseil fédéral du 28 mars 1952 concernant l'exécution de la convention entre la Confédération suisse et le Royaume des Pays-Bas en vue d'éviter les doubles impositions dans le domaine des impôts sur le revenu et sur la fortune (Remboursement des impôts à la source sur les rendements de capitaux) |  | 1952-04-10 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
+| [672.964.9](672.964.9%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20convention%20contre%20les%20doubles%E2%80%A6.md) | Arrêté fédéral du 17 juin 2011 portant approbation d'un protocole modifiant la convention contre les doubles impositions entre la Suisse et la Pologne |  | 2011-10-17 | 2011-10-17 ([RO 2011 4891](https://fedlex.data.admin.ch/eli/oc/2011/698)) |
 | [672.965.6](672.965.6%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27une%20convention%20avec%20le%20Qatar%20contre%20les%20doubles%20impositions.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'une convention entre la Suisse et le Qatar contre les doubles impositions |  | 2010-12-15 | 2010-12-15 ([RO 2011 61](https://fedlex.data.admin.ch/eli/oc/2011/13)) |
