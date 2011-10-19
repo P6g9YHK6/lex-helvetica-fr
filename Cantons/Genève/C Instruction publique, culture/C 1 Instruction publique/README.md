@@ -26,7 +26,7 @@
 | [C 1 10.18](C%201%2010.18%20R%C3%A8glement%20relatif%20aux%20dispenses%20d%E2%80%99%C3%A2ge%20%28RDAge%29.md) | Règlement relatif aux dispenses d’âge | RDAge | 2005-08-22 | 2011-01-01 |
 | [C 1 10.19](C%201%2010.19%20R%C3%A8glement%20sur%20les%20conseils%20d%27%C3%A9tablissement%20%28RCEt%29.md) | Règlement sur les conseils d'établissement | RCEt | 2007-12-29 | 2010-05-18 |
 | [C 1 10.21](C%201%2010.21%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20primaire%20%28REP%29.md) | Règlement de l’enseignement primaire | REP | 2005-08-22 | 2011-01-01 |
-| [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20secondaire%20%28RES%29.md) | Règlement de l’enseignement secondaire | RES | 2005-04-02 | 2011-01-01 |
+| [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20secondaire%20%28RES%29.md) | Règlement de l’enseignement secondaire | RES | 2005-04-02 | 2011-10-20 |
 | [C 1 10.26](C%201%2010.26%20R%C3%A8glement%20du%20cycle%20d%27orientation%20%28RCO%29.md) | Règlement du cycle d'orientation | RCO | 2010-08-30 | 2011-01-01 |
 | [C 1 10.27](C%201%2010.27%20R%C3%A8glement%20du%20cycle%20d%27orientation%202001%20%28RCO-2001%29.md) | Règlement du cycle d'orientation 2001 | RCO-2001 | 2005-08-22 | 2011-01-01 |
 | [C 1 10.40](C%201%2010.40%20R%C3%A8glement%20concernant%20les%20prestations%20fournies%20%C3%A0%20des%20tiers%2C%20les%20ventes%20et%20l%27octroi%20de%20dons%20par%E2%80%A6%20%28RPTEP%29.md) | Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles | RPTEP | 2005-08-06 | 2010-05-18 |
