@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
+![Actes: 79](https://img.shields.io/badge/Actes-79-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [173.11](173.11%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20%28LPer%29.md) | Loi sur le personnel de l'Etat | LPer | 2001-01-01 | 2011-01-01 |
+| [173.111.01](173.111.01%20Arr%C3%AAt%C3%A9%20concernant%20le%20cong%C3%A9%20de%20paternit%C3%A9%20en%20cas%20de%20naissance%20ou%20d%27adoption%20d%27un%20enfant.md) | Arrêté concernant le congé de paternité en cas de naissance ou d'adoption d'un enfant |  | 2011-10-25 | 2011-10-25 |
 | [173.111.1](173.111.1%20Ordonnance%20relative%20%C3%A0%20l%27autorit%C3%A9%20de%20conciliation%20en%20mati%C3%A8re%20de%20personnel%20de%20l%27Etat%20%282011%29.md) | Ordonnance relative à l'autorité de conciliation en matière de personnel de l'Etat |  | 2011-08-01 | 2011-08-01 |
 | [173.111.2](173.111.2%20Ordonnance%20concernant%20les%20traitements%2C%20les%20vacances%20et%20les%20fonctions%20accessoires%20autoris%C3%A9es%E2%80%A6%20%282000%29.md) | Ordonnance concernant les traitements, les vacances et les fonctions accessoires autorisées du personnel de l'Etat |  | 2000-01-01 | 2000-01-01 |
 | [173.111.21](173.111.21%20Directive%20relative%20aux%20cong%C3%A9s%20pay%C3%A9s%20octroy%C3%A9s%20aux%20magistrats%2C%20fonctionnaires%20et%20employ%C3%A9s%20assumant%20une%E2%80%A6.md) | Directive relative aux congés payés octroyés aux magistrats, fonctionnaires et employés assumant une charge publique autre que celle de parlementaire fédéral ou cantonal |  | 1999-02-09 | 1999-02-09 |
