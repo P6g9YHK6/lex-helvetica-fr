@@ -4,7 +4,7 @@ nr: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 short: "LFCA"
 link: "https://www.lexfind.ch/fe/de/tol/31105"
-version_date: "2011-01-01"
+version_date: "2011-11-01"
 type: "Loi"
 in_force_since: "2002-07-27"
 source_format: "pdf"
@@ -81,7 +81,12 @@ L’Etat assure une information systématique à la population sur les mesures d
 
 ### Art. 9 Nature et montant du chèque annuel de formation <a id="art-9"></a>
 
-1 Le chèque annuel de formation correspond au coût de 40 heures de cours de formation continue dispensées à Genève dans tous les domaines d’activités. 2 Il est octroyé en vue de l’acquisition de connaissances de base, y compris la culture générale, et de connaissances professionnelles qualifiées, le développement des possibilités de perfectionnement et de recyclage professionnels, ainsi que l’acquisition de nouvelles formations. 3 Le montant du chèque annuel de formation ne peut être supérieur à 750 F.
+1 Le chèque annuel de formation correspond au coût de 40 heures de cours de formation continue dispensées à Genève dans tous les domaines d’activités. 2 Il est octroyé en vue de l’acquisition de connaissances de base, y compris la culture générale, et de connaissances professionnelles qualifiées, le développement des possibilités de perfectionnement et de recyclage professionnels, ainsi que l’acquisition de nouvelles formations. 3 Le montant du chèque annuel de formation ne peut être supérieur à 750 F. 4 Afin d'encourager durablement la formation continue des adultes, il est possible, en dérogation à l'alinéa 3 du présent article, de financer une formation jusqu'à concurrence de 2 250 F par période de 3 ans (soit 3 fois 750 F) dans les 2 cas suivants :
+
+- a) le cours proposé fait partie intégrante d'une formation qualifiante conduisant à l'obtention d'un titre reconnu officiellement;
+- b) le cours proposé concerne les formations de base.
+
+Dans ce cas, le montant du chèque est calculé au prorata du nombre d'heures de formation prévues sur la base de 2 250 F maximum par période de 3 ans pour 120 heures de formation.(7)
 
 ### Art. 10 Bénéficiaires <a id="art-10"></a>
 
@@ -121,7 +126,7 @@ La personne au bénéfice du chèque de formation doit déclarer au service tout
 
 ### Art. 15 Prestation indûment reçue <a id="art-15"></a>
 
-1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement. 2 La décision appartient au département de l’instruction publique, de la culture et du sport (7) (ci-après : département) qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation. 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
+1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement. 2 La décision appartient au département de l’instruction publique, de la culture et du sport (8) (ci-après : département) qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation. 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
 
 ### Art. 16(2) Sanctions pénales <a id="art-16"></a>
 
@@ -129,7 +134,7 @@ La personne au bénéfice du chèque de formation doit déclarer au service tout
 
 ### Art. 17 Recours contre les décisions du service <a id="art-17"></a>
 
-1 Les décisions prises par le service, en application du présent chapitre, peuvent faire l’objet d’une réclamation qui doit être formée dans les 30 jours dès la notification de la décision. 2 La chambre administrative de la Cour de justice (8) connaît des recours contre les décisions prises sur réclamation par le service. 3 Le délai de recours est de 30 jours à compter de la notification de la décision.
+1 Les décisions prises par le service, en application du présent chapitre, peuvent faire l’objet d’une réclamation qui doit être formée dans les 30 jours dès la notification de la décision. 2 La chambre administrative de la Cour de justice (9) connaît des recours contre les décisions prises sur réclamation par le service. 3 Le délai de recours est de 30 jours à compter de la notification de la décision.
 
 ### Art. 18 Entrée en vigueur <a id="art-18"></a>
 
@@ -150,5 +155,6 @@ Modifications :
 | 4. n.t. : 11/1b, 11/3a | 24.01.2008 | 01.07.2008 |
 | 5. n.t. : 8 | 18.12.2008 | 01.05.2009 |
 | 6. n.t. : 16/3 | 27.08.2009 | 01.01.2011 |
-| 7. n.t. : rectification selon 7C/1, B 2 05 (15/2) | 18.05.2010 | 18.05.2010 |
-| 8. n.t. : rectification selon 7C/1, B 2 05 (17/2) | 01.01.2011 | 01.01.2011 |
+| 7. n. : 9/4 | 17.12.2009 | 01.11.2011 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (15/2) | 18.05.2010 | 18.05.2010 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (17/2) | 01.01.2011 | 01.01.2011 |
