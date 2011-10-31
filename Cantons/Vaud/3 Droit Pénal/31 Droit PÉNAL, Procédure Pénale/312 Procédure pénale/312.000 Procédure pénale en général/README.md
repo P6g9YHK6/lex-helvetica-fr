@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [312.01](312.01%20Loi%20d%27introduction%20du%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20suisse%20%28LVCPP%29.md) | Loi d'introduction du Code de procédure pénale suisse | LVCPP | 2006-01-01 | 2011-01-01 |
+| [312.01.5](312.01.5%20R%C3%A8glement%20du%20Tribunal%20des%20mesures%20de%20contrainte%20et%20d%27application%20des%20peines%20%28RTMC%29.md) | Règlement du Tribunal des mesures de contrainte et d'application des peines | RTMC | 2011-11-01 | 2011-11-01 |
 | [312.03.1](312.03.1%20Tarif%20des%20frais%20de%20proc%C3%A9dure%20et%20indemnit%C3%A9s%20en%20mati%C3%A8re%20p%C3%A9nale%20%28TFIP%29.md) | Tarif des frais de procédure et indemnités en matière pénale | TFIP | 2003-11-01 | 2011-01-01 |
 | [312.03.3](312.03.3%20Tarif%20des%20frais%20de%20proc%C3%A9dure%20pour%20le%20Minist%C3%A8re%20public%20et%20les%20autorit%C3%A9s%20administratives%E2%80%A6%20%28TFPContr%29.md) | Tarif des frais de procédure pour le Ministère public et les autorités administratives compétentes en matière de contraventions | TFPContr | 2011-01-01 | 2011-01-01 |
 | [312.05](312.05%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20proc%C3%A9dure%20p%C3%A9nale%20applicable%20aux%20mineurs%20%28LVPPMin%29.md) | Loi d'introduction de la loi fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs | LVPPMin | 2005-06-15 | 2011-01-01 |
