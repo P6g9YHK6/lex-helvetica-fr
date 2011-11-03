@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [340.200](340.200%20R%C3%A8glement%20sur%20les%20%C3%A9tablissements%20de%20d%C3%A9tention%20du%20canton%20du%20Valais.md) | Règlement sur les établissements de détention du canton du Valais |  | 1993-12-10 | 1993-12-10 |
+| [340.200](340.200%20R%C3%A8glement%20sur%20les%20%C3%A9tablissements%20de%20d%C3%A9tention%20du%20canton%20du%20Valais.md) | Règlement sur les établissements de détention du canton du Valais |  | 1993-12-10 | 2011-11-04 |
 | [343.3](343.3%20Concordat%20sur%20l%27ex%C3%A9cution%20des%20peines%20privatives%E2%80%A6%20%28Concordat%20latin%20sur%20la%20d%C3%A9tention%20p%C3%A9nale%20des%20adultes%29.md) | Concordat sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins | Concordat latin sur la détention pénale des adultes | 1989-01-01 | 2007-11-01 |
 | [343.300](343.300%20R%C3%A8glement%20concernant%20l%27octroi%20d%27autorisations%20de%20sortie%20aux%20personnes%20condamn%C3%A9es%20adultes%20et%20jeunes%E2%80%A6.md) | Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées adultes et jeunes adultes |  | 2008-12-26 | 2008-12-26 |
 | [343.301](343.301%20R%C3%A8glement%20concernant%20la%20Fondation%20latine%20Projets%20pilotes%20-%20Addictions.md) | Règlement concernant la Fondation latine Projets pilotes - Addictions |  | 1989-01-01 | 1989-01-01 |
