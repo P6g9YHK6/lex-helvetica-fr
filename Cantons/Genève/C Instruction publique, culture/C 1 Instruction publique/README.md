@@ -31,7 +31,7 @@
 | [C 1 10.27](C%201%2010.27%20R%C3%A8glement%20du%20cycle%20d%27orientation%202001%20%28RCO-2001%29.md) | Règlement du cycle d'orientation 2001 | RCO-2001 | 2005-08-22 | 2011-01-01 |
 | [C 1 10.40](C%201%2010.40%20R%C3%A8glement%20concernant%20les%20prestations%20fournies%20%C3%A0%20des%20tiers%2C%20les%20ventes%20et%20l%27octroi%20de%20dons%20par%E2%80%A6%20%28RPTEP%29.md) | Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles | RPTEP | 2005-08-06 | 2010-05-18 |
 | [C 1 10.44](C%201%2010.44%20R%C3%A8glement%20de%20l%E2%80%99%C3%A9cole%20d%E2%80%99ing%C3%A9nieurs%20de%20Gen%C3%A8ve%20%28REIG%29.md) | Règlement de l’école d’ingénieurs de Genève | REIG | 2005-10-15 | 2010-08-30 |
-| [C 1 10.50](C%201%2010.50%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20sant%C3%A9%20%28RCFPSa%29.md) | Règlement du centre de formation professionnelle santé | RCFPSa | 2005-05-26 | 2010-08-30 |
+| [C 1 10.50](C%201%2010.50%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20sant%C3%A9%20%28RCFPSa%29.md) | Règlement du centre de formation professionnelle santé | RCFPSa | 2005-05-26 | 2011-11-10 |
 | [C 1 10.53](C%201%2010.53%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20social%20%28RCFPSo%29.md) | Règlement du centre de formation professionnelle social | RCFPSo | 2005-05-26 | 2010-08-30 |
 | [C 1 10.56](C%201%2010.56%20R%C3%A8glement%20des%20%C3%A9coles%20d%E2%80%99art%20%28REA%29.md) | Règlement des écoles d’art | REA | 1986-07-31 | 2010-05-18 |
 | [C 1 10.62](C%201%2010.62%20R%C3%A8glement%20de%20l%E2%80%99%C3%A9cole%20des%20arts%20d%C3%A9coratifs%20%28READ%29.md) | Règlement de l’école des arts décoratifs | READ | 2005-10-15 | 2010-08-30 |
