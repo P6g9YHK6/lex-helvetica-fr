@@ -4,7 +4,7 @@ nr: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 short: "LDTR"
 link: "https://www.lexfind.ch/fe/de/tol/31561"
-version_date: "2011-01-01"
+version_date: "2011-11-15"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -285,7 +285,7 @@ La mesure d’expropriation est temporaire. Elle prend fin lorsqu’elle n’est
 
 #### Art. 38 Dispositions sur l’expropriation <a id="art-38"></a>
 
-Les dispositions de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, relative à la commission cantonale de conciliation et d’estimation ne sont pas applicables aux mesures prises en vertu du présent chapitre.
+Les dispositions de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, relatives au Tribunal administratif de première instance (16) ne sont pas applicables aux mesures prises en vertu du présent chapitre.
 
 ### Section 3 Aliénation des appartements destinés à la location
 
@@ -399,3 +399,4 @@ n.t. : 6/3 paragraphe 4; a. : 9/5b, 9/5c
 | 14. n. : 45/4; n.t. : 45/3; a. : 46 | 26.09.2010 | 01.01.2011 |
 |---|---|---|
 | 15. n.t. : rectification selon 7C/1, B 2 05 (45 (note), 45/1, 45/2, 45/5) | 01.01.2011 | 01.01.2011 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (38) | 15.11.2011 | 15.11.2011 |
