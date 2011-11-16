@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 69](https://img.shields.io/badge/Actes-69-A3261F)
+![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
 
 ## Actes
 
@@ -44,6 +44,7 @@
 | [C 1 10.78](C%201%2010.78%20R%C3%A8glement%20des%20formations%20professionnelles%20commerciales%20%C3%A0%20l%27%C3%A9cole%20de%20commerce%20de%20Gen%C3%A8ve%20%28RFPC%29.md) | Règlement des formations professionnelles commerciales à l'école de commerce de Genève | RFPC | 2005-04-02 | 2010-05-18 |
 | [C 1 10.83](C%201%2010.83%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99enseignement%20priv%C3%A9%20%28REPriv%29.md) | Règlement relatif à l’enseignement privé | REPriv | 2005-04-02 | 2010-11-11 |
 | [C 1 12](C%201%2012%20Loi%20sur%20l%27int%C3%A9gration%20des%20enfants%20et%20des%20jeunes%20%C3%A0%20besoins%20%C3%A9ducatifs%20particuliers%20ou%20handicap%C3%A9s%20%28LIJBEP%29.md) | Loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés | LIJBEP | 2010-01-01 | 2011-01-01 |
+| [C 1 12.01](C%201%2012.01%20R%C3%A8glement%20sur%20l%27int%C3%A9gration%20des%20enfants%20et%20des%20jeunes%20%C3%A0%20besoins%20%C3%A9ducatifs%20particuliers%E2%80%A6%20%28RIJBEP%29.md) | Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés | RIJBEP | 2011-11-17 | 2011-11-17 |
 | [C 1 15](C%201%2015%20Accord%20intercantonal%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%E2%80%99%C3%A9tudes%20%28AIRD%29.md) | Accord intercantonal sur la reconnaissance des diplômes de fin d’études | AIRD | 1997-04-01 | 2008-01-01 |
 | [C 1 15.0](C%201%2015.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%E2%80%99accord%20intercantonal%20sur%20la%20reconnaissance%E2%80%A6%20%28L-AIRD%29.md) | Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études | L-AIRD | 1995-01-01 | 2011-01-01 |
 | [C 1 15.06](C%201%2015.06%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20en%20art%20visuel%20%28RRAV%29.md) | Règlement concernant la reconnaissance des diplômes en art visuel | RRAV | 1997-01-01 | 1997-01-01 |
