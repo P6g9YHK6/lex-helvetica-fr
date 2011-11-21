@@ -4,7 +4,7 @@ nr: "J 6 11"
 title: "Loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle"
 short: "LCLFASe"
 link: "https://www.lexfind.ch/fe/de/tol/31640"
-version_date: "2010-05-18"
+version_date: "2011-11-22"
 type: "Loi"
 in_force_since: "2002-08-24"
 source_format: "pdf"
@@ -58,6 +58,10 @@ Dans le cadre des centres et du travail social « hors murs », le canton veille
 ### Art. 7 Création, dénomination, autonomie <a id="art-7"></a>
 
 1 Sous la dénomination de « Fondation genevoise pour l’animation socioculturelle », il est créé une fondation de droit public dotée de la personnalité juridique. 2 Autonome dans les limites de la loi, elle est placée sous l’autorité du Conseil d’Etat.
+
+### Art. 7A(4) Approbation des statuts <a id="art-7a"></a>
+
+Les nouveaux statuts de la Fondation genevoise pour l'animation socioculturelle, adoptés par le conseil de fondation en date du 18 octobre 2010 et abrogeant les statuts du 15 mai 1998, sont approuvés.
 
 ### Art. 8 Mission de la Fondation <a id="art-8"></a>
 
@@ -131,3 +135,4 @@ n.t. : 1, 4, 6/4, 14/2
 | 2. n. : 15; n.t. : 1/1, 11/2, 11/5, 12/2 | 05.12.2008 | 10.02.2009 |
 |---|---|---|
 | 3. n.t. : rectification selon 7C/1, B 2 05 (11/2) | 18.05.2010 | 18.05.2010 |
+| 4. n. : 7A | 23.09.2011 | 22.11.2011 |
