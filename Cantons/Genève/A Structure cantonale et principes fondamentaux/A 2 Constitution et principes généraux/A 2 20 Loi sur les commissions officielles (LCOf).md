@@ -4,7 +4,7 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2011-01-01"
+version_date: "2011-11-22"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -54,7 +54,7 @@ Autorités compétentes 1 Les autorités chargées de la nomination des membres 
 1 Les commissions entrant dans le champ d’application de la présente loi ne doivent pas comporter plus de 20 membres titulaires. 2 Font exception les commissions suivantes :
 
 - a) la conférence de l’instruction publique, instituée par la loi sur l’instruction publique, du 6 novembre 1940;
-- b) la commission consultative de l’intégration scolaire des handicapés, instituée par la loi sur l’instruction publique, du 6 novembre 1940;
+- b) la commission consultative de l’intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés, instituée par la loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008;
 - c) le conseil interprofessionnel pour la formation, ainsi que les commissions de formation professionnelle, institués par la loi sur la formation professionnelle, du 15 juin 2007;
 - d) la commission consultative cantonale pour l’aménagement du territoire, instituée par la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
 
@@ -73,7 +73,7 @@ Conditions et qualités 1 Pour être susceptible d’être nommée en tant que m
 
 1 La qualité de membre d’une commission est incompatible avec celles :
 
-- a) de magistrat du pouvoir judiciaire ou de la Cour des comptes, sauf lorsque la loi prévoit que l’un d’eux est membre de droit d’une commission;
+- a) de magistrat du pouvoir judiciaire ou de la Cour des comptes, sauf lorsque la loi prévoit que l’un d’eux est membre de droit d’une commission. Cette règle ne s’applique pas aux juges prud’hommes et aux juges assesseurs;(3)
 - b) du personnel administratif ou technique hiérarchiquement subordonné aux personnes visées à la lettre a.
 
 2 Tout membre du personnel de l’administration cantonale peut être membre d’une commission officielle, après autorisation préalable du Conseil d’Etat ou sur désignation de celui-ci. 3 Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre de la commission avec effet au jour de la survenance du cas d’incompatibilité.
@@ -90,7 +90,7 @@ Les commissaires doivent veiller à assister assidûment aux travaux de la commi
 
 ### Art. 11 Secret de fonction <a id="art-11"></a>
 
-1 Les commissaires sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leur mandat. 2 Cette obligation est rappelée dans l’arrêté de nomination, avec la précision que sa violation est sanctionnée par l’article 320 du code pénal. 3 A moins qu’une disposition légale n’en dispose autrement, l’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, qui peut déléguer cette compétence à l’un de ses membres. 4 Les dispositions légales relatives au secret fiscal et à ses exceptions sont réservées. 5 L’article 11 du code de procédure pénale, du 29 septembre 1977, est réservé. 6 Les alinéas 1 et 3 s’appliquent également à toute personne participant aux travaux de la commission, de ses sous-commissions ou des groupes de travail en dépendant, y compris les personnes auditionnées qui doivent en être informées au préalable.
+1 Les commissaires sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leur mandat. 2 Cette obligation est rappelée dans l’arrêté de nomination, avec la précision que sa violation est sanctionnée par l’article 320 du code pénal. 3 A moins qu’une disposition légale n’en dispose autrement, l’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, qui peut déléguer cette compétence à l’un de ses membres. 4 Les dispositions légales relatives au secret fiscal et à ses exceptions sont réservées. 5 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (3) 6 Les alinéas 1 et 3 s’appliquent également à toute personne participant aux travaux de la commission, de ses sous-commissions ou des groupes de travail en dépendant, y compris les personnes auditionnées qui doivent en être informées au préalable.
 
 ### Art. 12 Récusation <a id="art-12"></a>
 
@@ -154,7 +154,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Art. 23 Dispositions transitoires <a id="art-23"></a>
 
-1 Les commissions soumises à la loi concernant les membres des commissions officielles, du 24 septembre 1965, demeurent régies par l’ancien droit jusqu’au terme du mandat en cours au moment de l’entrée en vigueur de la présente loi. 2 Si le renouvellement des membres des commissions n’a pu avoir lieu au moment de l’expiration du mandat accompli en vertu de l’ancien droit, ledit mandat est prorogé de plein droit jusqu’à la désignation opérée en vertu de la présente loi. 3 Les commissions visées à l’alinéa 1 qui sortent du champ d’application de la présente loi se voient reconduites dans leur composition, sans nouvelle élection, jusqu’à l’entrée en vigueur de dispositions spéciales, avec effet rétroactif à l’échéance de leur mandat précédent, mais au plus pour une durée de 2 ans dès l’entrée en vigueur de la présente loi.
+1 Les commissions soumises à la loi concernant les membres des commissions officielles, du 24 septembre 1965, demeurent régies par l’ancien droit jusqu’au terme du mandat en cours au moment de l’entrée en vigueur de la présente loi. 2 Si le renouvellement des membres des commissions n’a pu avoir lieu au moment de l’expiration du mandat accompli en vertu de l’ancien droit, ledit mandat est prorogé de plein droit jusqu’à la désignation opérée en vertu de la présente loi. 3 Les commissions visées à l’alinéa 1 qui sortent du champ d’application de la présente loi se voient reconduites dans leur composition, sans nouvelle élection, jusqu’à l’entrée en vigueur de dispositions spéciales, avec effet rétroactif à l’échéance de leur mandat précédent, mais au plus pour une durée de 2 ans dès l’entrée en vigueur de la présente loi. Modification du 23 septembre 2011 4 Le délai de 2 ans visé à l’alinéa 3 est prorogé au 28 février 2012 pour les entités visées par cette disposition légale. (4)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -167,3 +167,5 @@ Modifications :
 | 1. n.t. : rectification selon 7C/1, B 2 05 (14/4) | 31.08.2010 | 31.08.2010 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (19) | 01.01.2011 | 01.01.2011 |
+| 3. n.t. : 8/1a, 11/5 | 27.05.2011 | 27.09.2011 |
+| 4. n. : 23/4 | 23.09.2011 | 22.11.2011 |
