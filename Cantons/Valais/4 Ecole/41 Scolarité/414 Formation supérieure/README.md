@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [414.3](414.3%20Accord%20intercantonal%20universitaire.md) | Accord intercantonal universitaire |  | 1999-03-01 | 1999-03-01 |
+| [414.3](414.3%20Accord%20intercantonal%20universitaire.md) | Accord intercantonal universitaire |  | 1999-03-01 | 2011-12-01 |
 | [414.30](414.30%20Accord%20intercantonal%20sur%20les%20%C3%A9coles%20sup%C3%A9rieures%20%28AESS%29.md) | Accord intercantonal sur les écoles supérieures | AESS | 2002-10-21 | 2002-10-21 |
 | [414.71](414.71%20Accord%20intercantonal%20sur%20les%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%C3%A0%20partir%20de%202005%20%28AHES%29.md) | Accord intercantonal sur les hautes écoles spécialisées à partir de 2005 | AHES | 2005-01-01 | 2005-01-01 |
 | [414.72](414.72%20Loi%20d%27adh%C3%A9sion%20au%20concordat%20intercantonal%20cr%C3%A9ant%20la%20Haute%20Ecole%20Sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale.md) | Loi d'adhésion au concordat intercantonal créant la Haute Ecole Spécialisée de Suisse occidentale |  | 1998-10-01 | 1998-10-01 |
