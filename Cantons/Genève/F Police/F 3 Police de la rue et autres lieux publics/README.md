@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,5 +18,4 @@
 | [F 3 20](F%203%2020%20Loi%20sur%20les%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28LPR%29.md) | Loi sur les procédés de réclame | LPR | 2000-10-20 | 2011-01-01 |
 | [F 3 20.01](F%203%2020.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28RPR%29.md) | Règlement d'application de la loi sur les procédés de réclame | RPR | 2000-10-20 | 2010-08-31 |
 | [F 3 20.03](F%203%2020.03%20R%C3%A8glement%20fixant%20le%20tarif%20des%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28RTPR%29.md) | Règlement fixant le tarif des procédés de réclame | RTPR | 2000-10-20 | 2000-10-20 |
-| [F 3 25.04](F%203%2025.04%20R%C3%A8glement%20sur%20le%20vagabondage%20et%20la%20mendicit%C3%A9%20%28RVM%29.md) | Règlement sur le vagabondage et la mendicité | RVM | 1959-04-01 | 1959-04-01 |
 | [F 3 30.03](F%203%2030.03%20R%C3%A8glement%20sur%20les%20bains%20publics%20%28RBains%29.md) | Règlement sur les bains publics | RBains | 1994-08-04 | 2010-05-18 |
