@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 194](https://img.shields.io/badge/Actes-194-A3261F)
+![Actes: 195](https://img.shields.io/badge/Actes-195-A3261F)
 
 ## Domaines
 
@@ -195,6 +195,7 @@
 | [0.142.117.437](0.142.117.437%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20tch%C3%A8que%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281997%29.md) | Accord du 19 mai 1997 entre le Conseil fédéral suisse et le Gouvernement de la République tchèque relatif à l'échange de stagiaires |  | 1997-06-06 | 1997-06-06 ([RO 2000 2038](https://fedlex.data.admin.ch/eli/oc/2000/307)) |
 | [0.142.117.439](0.142.117.439%20Accord%20avec%20la%20R%C3%A9publique%20tch%C3%A8que%20relatif%20%C3%A0%20la%20r%C3%A9admission%20de%20personnes%20s%C3%A9journant%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 17 septembre 2009 entre la Confédération suisse et la République tchèque relatif à la réadmission de personnes séjournant sur leur territoire sans autorisation (avec prot.) |  | 2011-06-01 | 2011-06-01 ([RO 2011 2203](https://fedlex.data.admin.ch/eli/oc/2011/299)) |
 | [0.142.117.452](0.142.117.452%20%C3%89change%20de%20lettres%20avec%20la%20Tha%C3%AFlande%20concernant%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%E2%80%A6%20%281990%29.md) | Échange de lettres du 30 juillet 1990 entre la Suisse et la Thaïlande concernant la suppression réciproque de l'obligation du visa pour les titulaires de passeports diplomatiques, de services ou spéciaux |  | 1990-08-29 | 1990-08-29 ([RO 1991 1892](https://fedlex.data.admin.ch/eli/oc/1991/1892_1892_1892)) |
+| [0.142.117.542](0.142.117.542%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Trinit%C3%A9-et-Tobago%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282011%29.md) | Accord du 4 novembre 2011 entre le Conseil fédéral suisse et le Gouvernement de la République de Trinité-et-Tobago sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, officiel ou de service |  | 2011-12-04 | 2011-12-04 ([RO 2011 6289](https://fedlex.data.admin.ch/eli/oc/2011/886)) |
 | [0.142.117.631](0.142.117.631%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20Turquie%20%281925%29.md) | Traité d'amitié du 19 septembre 1925 entre la Suisse et la Turquie |  | 1927-04-23 | 1927-04-23 ([RO 43 106](https://fedlex.data.admin.ch/eli/oc/43/98_106_102)) |
 | [0.142.117.632](0.142.117.632%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Turquie%20%28avec%20prot.%20de%20signature%29.md) | Convention d'établissement du 13 décembre 1930 entre la Suisse et la Turquie (avec prot. de signature) |  | 1932-04-16 | 1932-04-16 ([RO 48 216](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
 | [0.142.117.635](0.142.117.635%20%C3%89change%20de%20lettres%20avec%20la%20Turquie%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%20%281954%29.md) | Échange de lettres du 11 juin 1954 entre la Suisse et la Turquie concernant la suppression réciproque du visa |  | 1954-07-11 | 1992-04-21 ([RO 1992 918](https://fedlex.data.admin.ch/eli/oc/1992/918_918_918)) |
