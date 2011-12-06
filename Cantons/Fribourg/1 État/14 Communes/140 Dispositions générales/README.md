@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -11,5 +11,3 @@
 | [140.1](140.1%20Loi%20sur%20les%20communes%20%28LCo%29.md) | Loi sur les communes | LCo | 1982-01-01 | 2011-01-01 ([FR 2009_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/595/pdf_file)) |
 | [140.11](140.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20communes%20%28RELCo%29.md) | Règlement d'exécution de la loi sur les communes | RELCo | 1982-03-01 | 2011-01-01 ([FR 2010_146](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1141/pdf_file)) |
 | [140.2](140.2%20Loi%20sur%20les%20agglom%C3%A9rations%20%28LAgg%29.md) | Loi sur les agglomérations | LAgg | 1997-01-01 | 2011-01-01 ([FR 2009_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/595/pdf_file)) |
-| [140.61](140.61%20Application%20du%20crit%C3%A8re%20de%20la%20population%20dite%20l%C3%A9gale%20lors%20du%20calcul%20des%20participations%20financi%C3%A8res%E2%80%A6%20%282006%29.md) | Application du critère de la population dite légale lors du calcul des participations financières à la charge des communes |  | 2006-05-11 | 2006-05-11 |
-| [140.8](140.8%20Elections%20communales%20anticip%C3%A9es.md) | Elections communales anticipées |  | 2006-05-11 | 2006-05-11 |

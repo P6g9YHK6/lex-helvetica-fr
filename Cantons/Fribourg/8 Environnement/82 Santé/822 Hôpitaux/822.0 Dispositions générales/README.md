@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,7 +14,4 @@
 | [822.0.21](822.0.21%20Ordonnance%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20et%20des%20maisons%20de%20naissance.md) | Ordonnance fixant la liste des hôpitaux et des maisons de naissance |  | 2005-08-01 | 2008-04-01 ([FR 2008_037](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/829/pdf_file)) |
 | [822.0.22](822.0.22%20Ordonnance%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20situ%C3%A9s%20hors%20du%20canton%20de%20Fribourg.md) | Ordonnance fixant la liste des hôpitaux situés hors du canton de Fribourg |  | 2005-01-01 | 2005-01-01 |
 | [822.0.42](822.0.42%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20des%20m%C3%A9decins%20assistants%20et%20assistantes%20des%20h%C3%B4pitaux%20et%20services%20cantonaux.md) | Arrêté fixant le statut des médecins assistants et assistantes des hôpitaux et services cantonaux |  | 2003-01-01 | 2007-01-01 |
-| [822.0.5](822.0.5%20Etablissements%20pour%20personnes%20%C3%A2g%C3%A9es.md) | Etablissements pour personnes âgées |  | 2006-05-11 | 2006-05-11 |
-| [822.0.62](822.0.62%20Incidences%20fiscales%20de%20la%20mise%20en%20place%20du%20R%C3%A9seau%20hospitalier%20fribourgeois.md) | Incidences fiscales de la mise en place du Réseau hospitalier fribourgeois |  | 2007-02-13 | 2007-02-13 |
 | [822.0.7](822.0.7%20Convention%20intercantonale%20sur%20l%E2%80%99H%C3%B4pital%20intercantonal%20de%20la%20Broye%20%28HIB%29%20Vaud-Fribourg.md) | Convention intercantonale sur l’Hôpital intercantonal de la Broye (HIB) Vaud-Fribourg |  | 1999-04-01 | 1999-04-01 |
-| [822.0.9](822.0.9%20Tarifs%20et%20conventions%20LAMal.md) | Tarifs et conventions LAMal |  | 2006-05-11 | 2006-05-11 |

@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -18,4 +18,3 @@
 | [411.0.6](411.0.6%20D%C3%A9cret%20relatif%20%C3%A0%20la%20contribution%20financi%C3%A8re%20de%20l%27Etat%20en%20faveur%20des%20communes%20en%20vue%E2%80%A6.md) | Décret relatif à la contribution financière de l'Etat en faveur des communes en vue de l'introduction de la deuxième année d'école enfantine |  | 2009-08-01 | 2009-08-01 |
 | [411.0.61](411.0.61%20Ordonnance%20concernant%20la%20r%C3%A9partition%20de%20la%20contribution%20financi%C3%A8re%20de%20l%27Etat%20en%20faveur%20des%20communes%E2%80%A6.md) | Ordonnance concernant la répartition de la contribution financière de l'Etat en faveur des communes en vue de l'introduction de la deuxième année d'école enfantine |  | 2009-08-01 | 2009-08-01 |
 | [411.0.71](411.0.71%20Arr%C3%AAt%C3%A9%20sur%20l%27%C3%A9ducation%20routi%C3%A8re%20%C3%A0%20l%27%C3%A9cole.md) | Arrêté sur l'éducation routière à l'école |  | 1996-07-01 | 2007-01-01 ([FR 2006_146](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2091/pdf_file)) |
-| [411.0.81](411.0.81%20Organisation%20de%20la%20m%C3%A9decine%20scolaire.md) | Organisation de la médecine scolaire |  | 2006-05-11 | 2006-05-11 |
