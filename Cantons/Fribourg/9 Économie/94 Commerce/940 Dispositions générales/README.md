@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,6 +13,5 @@
 | [940.2](940.2%20Loi%20sur%20l%27exercice%20de%20la%20prostitution.md) | Loi sur l'exercice de la prostitution |  | 2011-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
 | [940.21](940.21%20Ordonnance%20sur%20l%27exercice%20de%20la%20prostitution.md) | Ordonnance sur l'exercice de la prostitution |  | 2011-01-01 | 2011-01-01 ([FR 2010_129](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/515/pdf_file)) |
 | [940.3](940.3%20Convention%20administrative%20sur%20les%20activit%C3%A9s%20industrielles%20et%20artisanales%E2%80%A6%20%28Espace%20Mittelland%29.md) | Convention administrative sur les activités industrielles et artisanales réglementées (Espace Mittelland) |  | 1999-07-01 | 1999-07-01 ([FR BL/AGS 1999 f 88 / d 90](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9931/pdf_file)) |
-| [940.5](940.5%20R%C3%A9glementation%20concernant%20les%20jours%20f%C3%A9ri%C3%A9s.md) | Réglementation concernant les jours fériés |  | 2006-05-11 | 2006-05-11 |
 | [940.72](940.72%20Arr%C3%AAt%C3%A9%20relatif%20aux%20collectes.md) | Arrêté relatif aux collectes |  | 1946-09-20 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [940.8](940.8%20Accord%20intercantonal%20sur%20l%E2%80%99%C3%A9limination%20des%20entraves%20techniques%20au%20commerce%20%28AIETC%29.md) | Accord intercantonal sur l’élimination des entraves techniques au commerce | AIETC | 2003-02-04 | 2003-02-04 ([FR BL/AGS 1999 f 478 / d 489](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/10007/pdf_file)) |

@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -23,4 +23,3 @@
 | [631.421](631.421%20Ordonnance%20DFIN%20sur%20la%20d%C3%A9duction%20des%20frais%20relatifs%20aux%20immeubles%20priv%C3%A9s%20ainsi%20que%E2%80%A6.md) | Ordonnance DFIN sur la déduction des frais relatifs aux immeubles privés ainsi que des investissements destinés à économiser l'énergie et à ménager l'environnement |  | 2001-01-01 | 2010-01-01 ([FR 2010_010](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/91/pdf_file)) |
 | [631.48](631.48%20Ordonnance%20concernant%20la%20d%C3%A9duction%20des%20primes%20d%27assurance-maladie%20et%20accidents.md) | Ordonnance concernant la déduction des primes d'assurance-maladie et accidents |  | 2006-01-01 | 2011-01-01 ([FR 2010_113](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/481/pdf_file)) |
 | [631.62](631.62%20Ordonnance%20d%C3%A9terminant%20les%20incidences%20fiscales%20de%20la%20mise%20en%20place%20du%20R%C3%A9seau%20hospitalier%E2%80%A6.md) | Ordonnance déterminant les incidences fiscales de la mise en place du Réseau hospitalier fribourgeois |  | 2007-01-01 | 2007-01-01 ([FR 2006_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1673/pdf_file)) |
-| [631.8](631.8%20All%C3%A9gements%20fiscaux%20pour%20la%20constitution%20de%20r%C3%A9serves%20de%20crise.md) | Allégements fiscaux pour la constitution de réserves de crise |  | 2006-05-12 | 2006-05-12 |
