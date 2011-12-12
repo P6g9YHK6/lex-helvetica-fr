@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
+![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
 
 ## Actes
 
@@ -64,3 +64,4 @@
 | [0.362.380.047](0.362.380.047%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 4 janvier 2011 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 1211/2010 modifiant le règlement (CE) n<sup>o</sup> 539/2001 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa (Développement de l'acquis Schengen) |  | 2011-01-04 | 2011-01-04 ([RO 2011 525](https://fedlex.data.admin.ch/eli/oc/2011/77)) |
 | [0.362.380.048](0.362.380.048%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 31 mars 2011 entre la Suisse et l'Union européenne concernant la reprise de la décision 2011/148/UE modifiant la décision 2008/456/CE fixant les modalités de mise en uvre du Fonds pour les frontières extérieures (Développement de l'acquis Schengen) |  | 2011-03-31 | 2011-03-31 ([RO 2011 1709](https://fedlex.data.admin.ch/eli/oc/2011/256)) |
 | [0.362.380.049](0.362.380.049%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 16 mai 2011 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 493/2011 modifiant le règlement (CE) n<sup>o</sup> 377/2004 relatif à la création d'un réseau d'officiers de liaison «immigration» (Développement de l'acquis Schengen) |  | 2011-05-16 | 2011-05-16 ([RO 2011 2341](https://fedlex.data.admin.ch/eli/oc/2011/328)) |
+| [0.362.380.050](0.362.380.050%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 13 décembre 2011 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 1168/2011 modifiant le règlement (CE) n<sup>o</sup> 2007/2004 portant création de FRONTEX (Développement de l'acquis Schengen) |  | 2011-12-13 | 2011-12-13 ([RO 2012 905](https://fedlex.data.admin.ch/eli/oc/2012/148)) |
