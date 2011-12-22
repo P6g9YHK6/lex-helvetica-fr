@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [122.0.1](122.0.1%20Loi%20sur%20l%27organisation%20du%20Conseil%20d%27Etat%20et%20de%20l%27administration%20%28LOCEA%29.md) | Loi sur l'organisation du Conseil d'Etat et de l'administration | LOCEA | 2002-01-01 | 2011-01-01 ([FR 2009_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/595/pdf_file)) |
+| [122.0.11](122.0.11%20Arr%C3%AAt%C3%A9%20r%C3%A9partissant%20les%20Directions%20du%20Conseil%20d%27Etat%20et%20formant%20ses%20d%C3%A9l%C3%A9gations.md) | Arrêté répartissant les Directions du Conseil d'Etat et formant ses délégations |  | 2011-12-23 | 2011-12-23 ([FR 2011_156](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3323/pdf_file)) |
 | [122.0.12](122.0.12%20Ordonnance%20fixant%20les%20attributions%20des%20Directions%20du%20Conseil%20d%27Etat%20et%20de%20la%20Chancellerie%E2%80%A6%20%28OADir%29.md) | Ordonnance fixant les attributions des Directions du Conseil d'Etat et de la Chancellerie d'Etat | OADir | 2003-01-01 | 2011-10-01 ([FR 2011_090](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3191/pdf_file)) |
 | [122.0.13](122.0.13%20Ordonnance%20d%C3%A9signant%20les%20unit%C3%A9s%20administratives%20des%20Directions%20du%20Conseil%20d%27Etat%E2%80%A6.md) | Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat |  | 2003-01-01 | 2011-01-01 ([FR 2010_138](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1125/pdf_file)) |
 | [122.0.17](122.0.17%20Ordonnance%20sur%20la%20gestion%20des%20s%C3%A9ances%20du%20Conseil%20d%27Etat%20%28OGSCE%29.md) | Ordonnance sur la gestion des séances du Conseil d'Etat | OGSCE | 1996-07-01 | 2006-01-01 ([FR 2005_053](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2015/pdf_file)) |
