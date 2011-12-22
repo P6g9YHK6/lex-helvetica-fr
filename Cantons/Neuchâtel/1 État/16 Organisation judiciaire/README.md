@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Domaines
 
@@ -12,4 +12,4 @@
 | [162](162%20Autorit%C3%A9s%20judiciaires/) | Autorités judiciaires | <details><summary>6 actes, voir le contenu</summary>📂 <a href="162%20Autorit%C3%A9s%20judiciaires/162.1%20Tribunal%20cantonal/">162.1</a> Tribunal cantonal (3)<br>📂 <a href="162%20Autorit%C3%A9s%20judiciaires/162.6%20Statut%20des%20magistrats%20et%20fonctionnaires%20judiciaires/">162.6</a> Statut des magistrats et fonctionnaires judiciaires (1)<br>📄 <a href="162%20Autorit%C3%A9s%20judiciaires/162.7%20Loi%20sur%20la%20magistrature%20de%20l%27ordre%20judiciaire%20et%20la%20surveillance%20des%20autorit%C3%A9s%20judiciaires%20%28LMSA%29.md">162.7</a> Loi sur la magistrature de l&#x27;ordre judiciaire et la surveillance des autorités judiciaires<br>📄 <a href="162%20Autorit%C3%A9s%20judiciaires/162.70%20R%C3%A8glement%20organique%20du%20Conseil%20de%20la%20magistrature.md">162.70</a> Règlement organique du Conseil de la magistrature</details> |
 | [164](164%20Frais%20de%20justice/) | Frais de justice | <details><summary>2 actes, voir le contenu</summary>📄 <a href="164%20Frais%20de%20justice/164.1%20Loi%20fixant%20le%20tarif%20des%20frais%2C%20des%20%C3%A9moluments%20de%20chancellerie%20et%20des%20d%C3%A9pens%20en%20mati%C3%A8re%E2%80%A6%20%28LTFrais%29.md">164.1</a> Loi fixant le tarif des frais, des émoluments de chancellerie et des dépens en matière civile, pénale et administrative<br>📄 <a href="164%20Frais%20de%20justice/164.11%20Arr%C3%AAt%C3%A9%20temporaire%20fixant%20les%20tarifs%20des%20frais%2C%20des%20%C3%A9moluments%20de%20chancellerie%20et%20des%20d%C3%A9pens%E2%80%A6.md">164.11</a> Arrêté temporaire fixant les tarifs des frais, des émoluments de chancellerie et des dépens en matière civile, pénale et administrative</details> |
 | [165](165%20Avocats/) | Avocats | <details><summary>4 actes, voir le contenu</summary>📂 <a href="165%20Avocats/165.1%20Dispositions%20g%C3%A9n%C3%A9rales/">165.1</a> Dispositions générales (4)</details> |
-| [166](166%20Notaires/) | Notaires | <details><summary>8 actes, voir le contenu</summary>📂 <a href="166%20Notaires/166.1%20Dispositions%20g%C3%A9n%C3%A9rales/">166.1</a> Dispositions générales (7)<br>📂 <a href="166%20Notaires/166.3%20%C3%89moluments/">166.3</a> Émoluments (1)</details> |
+| [166](166%20Notaires/) | Notaires | <details><summary>7 actes, voir le contenu</summary>📂 <a href="166%20Notaires/166.1%20Dispositions%20g%C3%A9n%C3%A9rales/">166.1</a> Dispositions générales (6)<br>📂 <a href="166%20Notaires/166.3%20%C3%89moluments/">166.3</a> Émoluments (1)</details> |
