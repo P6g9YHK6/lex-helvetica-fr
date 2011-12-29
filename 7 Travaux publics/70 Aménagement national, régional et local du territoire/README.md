@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [700](700%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28Loi%20sur%20l%27am%C3%A9nagement%20du%20territoire%2C%20LAT%29.md) | Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT) | LAT | 1980-01-01 | 2011-07-01 ([RO 2011 2913](https://fedlex.data.admin.ch/eli/oc/2011/377)) |
 | [700.1](700.1%20Ordonnance%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28OAT%29.md) | Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT) | OAT | 2000-09-01 | 2009-09-01 ([RO 2009 3507](https://fedlex.data.admin.ch/eli/oc/2009/429)) |
+| [701](701%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20ainsi%20que%20les%20villes%20et%20communes%20relative%E2%80%A6%20%28CTA%29%20%282011%29.md) | Convention du 30 décembre 2011 entre la Confédération et les cantons ainsi que les villes et communes relative à la reconduction de la Conférence tripartite sur les agglomérations (CTA) |  | 2011-12-30 | 2011-12-30 ([RO 2012 601](https://fedlex.data.admin.ch/eli/oc/2012/87)) |
 | [704](704%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%20et%20les%20chemins%20de%20randonn%C3%A9e%20p%C3%A9destre%20%28LCPR%29.md) | Loi fédérale du 4 octobre 1985 sur les chemins pour piétons et les chemins de randonnée pédestre (LCPR) | LCPR | 1987-01-01 | 1996-02-01 ([RO 1996 214](https://fedlex.data.admin.ch/eli/oc/1996/214_214_214)) |
 | [704.1](704.1%20Ordonnance%20sur%20les%20chemins%20pour%20pi%C3%A9tons%20et%20les%20chemins%20de%20randonn%C3%A9e%20p%C3%A9destre%20%28OCPR%29.md) | Ordonnance du 26 novembre 1986 sur les chemins pour piétons et les chemins de randonnée pédestre (OCPR) | OCPR | 1987-01-01 | 2008-07-01 |
 | [704.5](704.5%20Ordonnance%20relative%20%C3%A0%20la%20d%C3%A9signation%20des%20organisations%20sp%C3%A9cialis%C3%A9es%20pour%20les%20chemins%20pour%20pi%C3%A9tons%E2%80%A6.md) | Ordonnance du 16 avril 1993 relative à la désignation des organisations spécialisées pour les chemins pour piétons et les chemins de randonnée pédestre habilitées à recourir |  | 1993-07-01 | 1993-07-01 ([RO 1993 1702](https://fedlex.data.admin.ch/eli/oc/1993/1702_1702_1702)) |
