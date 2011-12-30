@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
@@ -44,4 +44,3 @@
 | [817.190.4](817.190.4%20Ordonnance%20du%20DFI%20sur%20le%20pesage%20des%20animaux%20abattus%20%28OPeA%29.md) | Ordonnance du DFI du 3 mars 1995 sur le pesage des animaux abattus (OPeA) | OPeA | 1995-07-01 | 2011-01-01 ([RO 2010 5511](https://fedlex.data.admin.ch/eli/oc/2010/788)) |
 | [817.45](817.45%20Ordonnance%20concernant%20le%20contr%C3%B4le%20des%20denr%C3%A9es%20alimentaires%20%C3%A0%20l%27arm%C3%A9e%20%28OCDA%29.md) | Ordonnance du 8 décembre 1997 concernant le contrôle des denrées alimentaires à l'armée (OCDA) | OCDA | 1998-01-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [817.451](817.451%20Ordonnance%20concernant%20le%20contr%C3%B4le%20personnel%20en%20mati%C3%A8re%20de%20denr%C3%A9es%20alimentaires%20%C3%A0%20l%27arm%C3%A9e%20et%20son%E2%80%A6.md) | Ordonnance du 22 janvier 1998 concernant le contrôle personnel en matière de denrées alimentaires à l'armée et son examen |  | 1998-02-01 | 1998-02-01 ([RO 1998 748](https://fedlex.data.admin.ch/eli/oc/1998/748_748_748)) |
-| [817.49](817.49%20Ordonnance%20du%20DFI%20sur%20les%20qualifications%20des%20experts%20en%20champignons%20%28Ordonnance%20sur%20les%20experts%E2%80%A6.md) | Ordonnance du DFI du 26 juin 1995 sur les qualifications des experts en champignons (Ordonnance sur les experts en champignons) |  | 1995-07-01 | 2006-01-01 ([RO 2005 6641](https://fedlex.data.admin.ch/eli/oc/2005/817)) |
