@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
 
 ## Actes
 
@@ -48,3 +48,4 @@
 | [172.220.141](172.220.141%20Ordonnance%20sur%20l%27organe%20paritaire%20de%20la%20caisse%20de%20pr%C3%A9voyance%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28OOPC%29.md) | Ordonnance du 2 mai 2007 sur l'organe paritaire de la caisse de prévoyance de la Confédération (OOPC) | OOPC | 2007-05-01 | 2008-07-01 ([RO 2008 2923](https://fedlex.data.admin.ch/eli/oc/2008/404)) |
 | [172.220.141.1](172.220.141.1%20R%C3%A8glement%20de%20pr%C3%A9voyance%20pour%20les%20personnes%20employ%C3%A9es%20et%20les%20b%C3%A9n%C3%A9ficiaires%20de%20rentes%20de%20la%20Caisse%E2%80%A6%20%28RPEC%29.md) | Règlement de prévoyance du 15 juin 2007 pour les personnes employées et les bénéficiaires de rentes de la Caisse de prévoyance de la Confédération (RPEC) | RPEC | 2012-01-01 | 2012-01-01 ([RO 2012 1281](https://fedlex.data.admin.ch/eli/oc/2012/190)) |
 | [172.220.142](172.220.142%20Ordonnance%20sur%20l%27organe%20paritaire%20de%20la%20caisse%20de%20pr%C3%A9voyance%20du%20domaine%20des%20EPF%20%28OOP%20EPF%29.md) | Ordonnance du 4 juillet 2007 sur l'organe paritaire de la caisse de prévoyance du domaine des EPF (OOP EPF) | OOP EPF | 2007-09-01 | 2009-01-01 ([RO 2008 2923](https://fedlex.data.admin.ch/eli/oc/2008/404)) |
+| [172.220.142.1](172.220.142.1%20R%C3%A8glement%20de%20pr%C3%A9voyance%20de%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20domaine%20des%20EPF%20pour%20le%20personnel%E2%80%A6%20%28RP-EPF%201%29.md) | Règlement de prévoyance du 3 décembre 2007 de la Caisse de prévoyance du domaine des EPF pour le personnel du domaine des EPF (RP-EPF 1) | RP-EPF 1 | 2012-01-01 | 2012-01-01 ([RO 2012 1347](https://fedlex.data.admin.ch/eli/oc/2012/191)) |
