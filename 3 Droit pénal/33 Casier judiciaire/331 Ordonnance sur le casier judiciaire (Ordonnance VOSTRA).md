@@ -2,10 +2,8 @@
 sr: "331"
 title: "Ordonnance du 29 septembre 2006 sur le casier judiciaire (Ordonnance VOSTRA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20100101/fr"
-version_date: "2010-01-01"
-stale: true
-current_version_date: "2011-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20120101/fr"
+version_date: "2012-01-01"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -16,7 +14,7 @@ source_format: "pdf-a"
 
 ## (Ordonnance VOSTRA)
 
-du 29 septembre 2006 (Etat le 1<sup>er</sup> janvier 2010)
+du 29 septembre 2006 (Etat le 1<sup>er</sup> janvier 2012)
 
 Le Conseil fédéral suisse,
 
@@ -313,11 +311,11 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 
 [^art_21-1]: Nouvelle teneur selon le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305). 
 [^art_21-2]: RS 120 
-[^art_21-3]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe 2 ch. I]. Voir actuellement «la LF du 16 déc. 2005 sur les étrangers (RS 142.20)». 
+[^art_21-3]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe 2 ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20). 
 [^art_21-4]: RS 101 
 [^art_21-5]: Abrogée par le ch. 13 de l’annexe à l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305). 
 [^art_21-6]: Introduit par le ch. I de l’O du 14 déc. 2007, en vigueur depuis le 15 fév. 2008 (RO 2008 51). 
-[^art_21-7]: Nouvelle teneur selon le ch. II 13 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1). 
+[^art_21-7]: Nouvelle teneur selon le ch. II 13 de l'annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937). 
 [^art_21-8]: Introduit par le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305). 
 
 ### Art. 22 Extraits établis à la demande écrite destinés aux autorités suisses <a id="art-22"></a>
@@ -335,10 +333,16 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 | h.  ...[^art_22-2] |  |
 | i.  le service de la Confédération compétent pour la protection des personnes au sens de l’art. 22, al. 1 LMSI: | en vue de l’appréciation du risque émanant de personnes susceptibles de représenter un danger pour des personnes à protéger au sens de l’art. 22, al. 1, LMSI. |
 
-<sup>2</sup> Elles adressent leur demande écrite à l’OFJ ou au service de coordination du canton.
+<sup>1bis</sup> L’autorité cantonale au sens de l’art. 316, al. 1<sup>bis</sup>, du code civil[^art_22-3] peut demander un extrait de données relatives à des jugements et des procédures pénales en cours à des fins de vérification de l’aptitude des requérants conformément à l’art. 5, al. 6, de l’ordonnance du 29 juin 2011 sur l’adoption[^art_22-4].[^art_22-5]
+
+<sup>2</sup> Les autorités adressent leur demande écrite à l’OFJ ou au service de coordination du canton.[^art_22-6]
 
 [^art_22-1]: RS 120 
 [^art_22-2]: Abrogée par le ch. I de l’O du 14 déc. 2007, avec effet au 15 fév. 2008 (RO 2008 51). 
+[^art_22-3]: RS 210 
+[^art_22-4]: RS 211.221.36 
+[^art_22-5]: Introduit par le ch. II 2 de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637). 
+[^art_22-6]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637). 
 
 ### Art. 23 Extraits destinés aux autorités étrangères <a id="art-23"></a>
 
@@ -359,7 +363,8 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 <sup>1</sup> L’extrait destiné à des particuliers contient en tout cas celles des données concernant les personnes (annexe 1, ch. 1), qui sont énumérées ci-après:
 
 - 1. nom, nom de naissance, prénom (ch. 1.2);
-- 2. date de naissance (ch. 1.4); 3. lieu d’origine, nationalité (ch. 1.6);
+- 2. date de naissance (ch. 1.4);
+- 3. lieu d’origine, nationalité (ch. 1.6);
 - 4. adresse (ch. 1.10).
 
 <sup>2</sup> Si le casier judiciaire contient un jugement qui, conformément à l’art. 371 CP, est mentionné dans l’extrait destiné à un particulier, doivent figurer dans cet extrait celles des données concernant les jugements (annexe 1, ch. 4) ou celles des données concernant les décisions ultérieures et les décisions d’exécution (annexe 1, ch. 5) qui sont mentionnées ci-après:
@@ -414,7 +419,8 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 
 <sup>1</sup> En matière de sécurité des données, sont applicables:
 
-- a. l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale[^art_27-1]; b. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^art_27-2].
+- a. l’ordonnance du 26 septembre 2003 sur l’informatique dans l’administration fédérale[^art_27-1];
+- b. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^art_27-2].
 
 <sup>2</sup> Les autorités raccordées adoptent, chacune dans leur ressort, les mesures organisationnelles et techniques nécessaires qui découlent de ces textes.
 
@@ -852,18 +858,15 @@ Annexe 3[^autorisations_de_traitement_des_données_-1] (art. 8, al. 3 et 10, al.
 
 Ordonnance VOSTRA
 
-| Nom du champ de données | avec accès direct (en ligne) | par la voie écrite | | | | | | | | |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Service | Autorité | Autorité | Autorités | Autorités | Office | Autorités | Autorités | Autorités | Autorités | Autorités |
-| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
-| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
-
-LMSI<sup>32</sup> pour
-
-| pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie | | | | |
+| Nom du champ de données | avec accès direct (en ligne) | par la voie écrite | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| Service | Autorité | Autorité | Autorités | Autorités | Office | Autorités | Autorités | Autorités | Autorités | Autorités |
+| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle et | compétentes  compétentes  compétentes | compétentes |
+| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | autorités | pour la | en vertu de la | en matière | en matière |
+| pénale | des peines | questions | tions au | circulation | d’adoption | privation | LMSI pour | de grâce | d’amnistie |
 | relatives aux  niveau du | routière | de liberté | les contrôles |
 |  |  |  |  | étrangers | canton |  |  | à des fins d’assistance | de sécurité relatifs aux personnes |  |  |
+| Date, lieu, pays de naissance | E | E | C | C | C | C | C | C | C | C | – |
 | Sexe | E | E | C | C | C | C | C | C | C | C | – |
 | Lieu d’origine, nationalité | E | E | C | C | C | C | C | C | C | C | – |
 | Parents | E | E | C | C | C | C | C | C | C | C | – |
@@ -877,13 +880,9 @@ LMSI<sup>32</sup> pour
 | Mention d’une éventuelle demande en suspens auprès d’un casier judiciaire à l’étranger | C | C | C | C | C |  | – C | C | C | C | – |
 | Nom du champ de données | avec accès direct (en ligne) | par la voie écrite |
 | Service | Autorité | Autorité | Autorités | Autorités | Office | Autorités | Autorités | Autorités | Autorités | Autorités |
-| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
-| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
-
-LMSI<sup>32</sup> pour
-
-| pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie | | | | |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle et | compétentes  compétentes  compétentes | compétentes |
+| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | autorités | pour la | en vertu de la | en matière | en matière |
+| pénale | des peines | questions | tions au | circulation | d’adoption | privation | LMSI pour | de grâce | d’amnistie |
 | relatives aux  niveau du | routière | de liberté | les contrôles |
 |  |  |  |  | étrangers | canton |  |  | à des fins d’assistance | de sécurité relatifs aux personnes |  |  |
 | Dates de la première inscription et de la dernière mutation | C | C | C | C | C | C | C | C | C | C | – |
@@ -908,13 +907,9 @@ Ordonnance VOSTRA
 | Nom du champ de données | avec accès direct (en ligne) | par la voie écrite | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Service | Autorité | Autorité | Autorités | Autorités | Office | Autorités | Autorités | Autorités | Autorités | Autorités |
-| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
-| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
-
-LMSI<sup>32</sup> pour
-
-| pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie |
-|---|---|---|---|---|---|---|---|
+| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle et | compétentes  compétentes  compétentes | compétentes |
+| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | autorités | pour la | en vertu de la | en matière | en matière |
+| pénale | des peines | questions | tions au | circulation | d’adoption | privation | LMSI pour | de grâce | d’amnistie |
 | relatives aux  niveau du | routière | de liberté | les contrôles |
 | étrangers | canton | à des fins d’assistance | de sécurité relatifs aux personnes |
 
@@ -933,13 +928,9 @@ LMSI<sup>32</sup> pour
 | Infraction et mode de commission | E | E | C | C | C | C | C | C | C | C | – |
 | Nom du champ de données | avec accès direct (en ligne) | par la voie écrite |
 | Service | Autorité | Autorité | Autorités | Autorités | Office | Autorités | Autorités | Autorités | Autorités | Autorités |
-| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
-| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
-
-LMSI<sup>32</sup> pour
-
-| pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie | | | | |
-|---|---|---|---|---|---|---|---|---|---|---|---|
+| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle et | compétentes  compétentes  compétentes | compétentes |
+| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | autorités | pour la | en vertu de la | en matière | en matière |
+| pénale | des peines | questions | tions au | circulation | d’adoption | privation | LMSI pour | de grâce | d’amnistie |
 | relatives aux  niveau du | routière | de liberté | les contrôles |
 |  |  |  |  | étrangers | canton |  |  | à des fins d’assistance | de sécurité relatifs aux personnes |  |  |
 | Taux d’alcoolémie | E | E | C | C | C | C | C | C | C | C | – |
@@ -955,16 +946,12 @@ LMSI<sup>32</sup> pour
 
 Ordonnance VOSTRA
 
-| Nom du champ de données | avec accès direct (en ligne) | par la voie écrite | | | | | | | | |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Service | Autorité | Autorité | Autorités | Autorités | Office | Autorités | Autorités | Autorités | Autorités | Autorités |
-| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
-| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
-
-LMSI<sup>32</sup> pour
-
-| pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie | | | | |
+| Nom du champ de données | avec accès direct (en ligne) | par la voie écrite | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| Service | Autorité | Autorité | Autorités | Autorités | Office | Autorités | Autorités | Autorités | Autorités | Autorités |
+| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle et | compétentes  compétentes  compétentes | compétentes |
+| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | autorités | pour la | en vertu de la | en matière | en matière |
+| pénale | des peines | questions | tions au | circulation | d’adoption | privation | LMSI pour | de grâce | d’amnistie |
 | relatives aux  niveau du | routière | de liberté | les contrôles |
 |  |  |  |  | étrangers | canton |  |  | à des fins d’assistance | de sécurité relatifs aux personnes |  |  |
 | En cas d’interdiction d’exercer une profession, la durée et l’espèce de l’activité interdite ainsi que l’étendue de l’interdiction (interdiction d’exercer l’activité de façon indépendante ou interdiction complète) | E | E | C | C | C | C | C | C | C | C |  |
@@ -974,13 +961,9 @@ LMSI<sup>32</sup> pour
 | Règles de la fixation de la peine | E | E | C | C | C | C | C | C | C | C | – |
 | Nom du champ de données | avec accès direct (en ligne) | par la voie écrite |
 | Service | Autorité | Autorité | Autorités | Autorités | Office | Autorités | Autorités | Autorités | Autorités | Autorités |
-| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
-| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
-
-LMSI<sup>32</sup> pour
-
-| pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie |
-|---|---|---|---|---|---|---|---|
+| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle et | compétentes  compétentes  compétentes | compétentes |
+| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | autorités | pour la | en vertu de la | en matière | en matière |
+| pénale | des peines | questions | tions au | circulation | d’adoption | privation | LMSI pour | de grâce | d’amnistie |
 | relatives aux  niveau du | routière | de liberté | les contrôles |
 | étrangers | canton | à des fins d’assistance | de sécurité relatifs aux personnes |
 
@@ -1002,16 +985,12 @@ LMSI<sup>32</sup> pour
 
 Ordonnance VOSTRA
 
-| Nom du champ de données | avec accès direct (en ligne) | par la voie écrite | | | | | | | | |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Service | Autorité | Autorité | Autorités | Autorités | Office | Autorités | Autorités | Autorités | Autorités | Autorités |
-| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle | compétentes  compétentes  compétentes | compétentes |
-| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | pour la | en vertu de la | en matière | en matière |
-
-LMSI<sup>32</sup> pour
-
-| pénale | des peines | questions | tions au | circulation | privation | de grâce | d’amnistie | | | | |
+| Nom du champ de données | avec accès direct (en ligne) | par la voie écrite | | | | | | | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|
+| Service | Autorité | Autorité | Autorités | Autorités | Office | Autorités | Autorités | Autorités | Autorités | Autorités |
+| de coordina- | cantonale | cantonale de  cantonales | chargées des  cantonal | de tutelle et | compétentes  compétentes  compétentes | compétentes |
+| tion | de la justice | l’exécution | chargées des  naturalisa- | de la | autorités | pour la | en vertu de la | en matière | en matière |
+| pénale | des peines | questions | tions au | circulation | d’adoption | privation | LMSI pour | de grâce | d’amnistie |
 | relatives aux  niveau du | routière | de liberté | les contrôles |
 |  |  |  |  | étrangers | canton |  |  | à des fins d’assistance | de sécurité relatifs aux personnes |  |  |
 | Réintégration, pas de réintégration | E | E | E | C | C | C | C | C | C | E | N |
@@ -1027,3 +1006,5 @@ LMSI<sup>32</sup> pour
 | Mention d’une éventuelle détention | E | E | E | E |  | – – |  | – – |  | – – | – |
 | Autorité requérante, date de la demande | E | E | E | E |  | – – |  | – – |  | – – | – |
 | Autorité étrangère sollicitée | E | E | E | E |  | – – |  | – – |  | – – | – |
+
+<sup>36</sup> Nouvelle expression selon le ch. II 2 de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637). Il a été tenu compte de cette mod. dans tout le présent texte. 
