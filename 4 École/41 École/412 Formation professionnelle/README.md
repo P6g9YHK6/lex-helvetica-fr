@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 177](https://img.shields.io/badge/Actes-177-A3261F)
+![Actes: 178](https://img.shields.io/badge/Actes-178-A3261F)
 
 ## Actes
 
@@ -177,6 +177,7 @@
 | [412.101.221.72](412.101.221.72%20Ordonnance%20de%20l%E2%80%99OFFT%20sur%20la%20formation%20professionnelle%20initiale%20peintre%20en%20d%C3%A9cors%20de%20th%C3%A9%C3%A2tre%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance de l’OFFT sur la formation professionnelle initiale peintre en décors de théâtre avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 5867](https://fedlex.data.admin.ch/eli/oc/2011/810)) |
 | [412.101.221.73](412.101.221.73%20Ordonnance%20de%20l%E2%80%99OFFT%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99employ%C3%A9e%20de%20commerce-employ%C3%A9%E2%80%A6%20%28CFC%29.md) | Ordonnance de l’OFFT sur la formation professionnelle initiale d’employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 5869](https://fedlex.data.admin.ch/eli/oc/2011/811)) |
 | [412.101.221.74](412.101.221.74%20Ordonnance%20de%20l%E2%80%99OFFT%20sur%20la%20formation%20professionnelle%20initiale%20projeteuse%20frigoriste-projeteur%E2%80%A6%20%28CFC%29.md) | Ordonnance de l’OFFT sur la formation professionnelle initiale projeteuse frigoriste/projeteur frigoriste avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 6113](https://fedlex.data.admin.ch/eli/oc/2011/847)) |
+| [412.101.221.75](412.101.221.75%20Ordonnance%20de%20l%E2%80%99OFFT%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99aide-monteuse%E2%80%A6%20%28AFP%29.md) | Ordonnance de l’OFFT sur la formation professionnelle initiale d’aide-monteuse frigoriste/aide-monteur frigoriste avec attestation fédérale de formation professionnelle (AFP) |  | 2012-01-01 | 2012-01-01 ([RO 2011 6115](https://fedlex.data.admin.ch/eli/oc/2011/848)) |
 | [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) |  | 2005-04-01 | 2010-11-01 ([RO 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2009-08-01 ([RO 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
