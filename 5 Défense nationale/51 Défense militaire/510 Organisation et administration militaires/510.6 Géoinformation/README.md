@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -14,7 +14,6 @@
 | [510.620.2](510.620.2%20Ordonnance%20du%20DDPS%20sur%20les%20%C3%A9moluments%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20topographie%20%28OEmol-swisstopo%29%20%282009%29.md) | Ordonnance du DDPS du 20 novembre 2009 sur les émoluments de l'Office fédéral de topographie (OEmol-swisstopo) | OEmol-swisstopo | 2010-01-01 | 2010-01-01 ([RO 2009 6195](https://fedlex.data.admin.ch/eli/oc/2009/760)) |
 | [510.622.4](510.622.4%20Ordonnance%20sur%20le%20cadastre%20des%20restrictions%20de%20droit%20public%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20fonci%C3%A8re%20%28OCRDP%29.md) | Ordonnance du 2 septembre 2009 sur le cadastre des restrictions de droit public à la propriété foncière (OCRDP) | OCRDP | 2009-10-01 | 2009-10-01 ([RO 2009 4723](https://fedlex.data.admin.ch/eli/oc/2009/553)) |
 | [510.624](510.624%20Ordonnance%20sur%20la%20g%C3%A9ologie%20nationale%20%28OGN%29.md) | Ordonnance du 21 mai 2008 sur la géologie nationale (OGN) | OGN | 2008-07-01 | 2012-01-01 ([RO 2011 5227](https://fedlex.data.admin.ch/eli/oc/2011/752)) |
-| [510.624.1](510.624.1%20Ordonnance%20du%20DDPS%20sur%20la%20Commission%20f%C3%A9d%C3%A9rale%20de%20g%C3%A9ologie%20%28OCFG%29.md) | Ordonnance du DDPS du 5 juin 2008 sur la Commission fédérale de géologie (OCFG) | OCFG | 2008-07-01 | 2008-07-01 ([RO 2008 2857](https://fedlex.data.admin.ch/eli/oc/2008/392)) |
 | [510.625](510.625%20Ordonnance%20sur%20les%20noms%20g%C3%A9ographiques%20%28ONG%C3%A9o%29.md) | Ordonnance du 21 mai 2008 sur les noms géographiques (ONGéo) | ONGéo | 2008-07-01 | 2008-07-01 ([RO 2008 2861](https://fedlex.data.admin.ch/eli/oc/2008/393)) |
 | [510.626](510.626%20Ordonnance%20sur%20la%20mensuration%20nationale%20%28OMN%29.md) | Ordonnance du 21 mai 2008 sur la mensuration nationale (OMN) | OMN | 2008-07-01 | 2008-07-01 ([RO 2008 2871](https://fedlex.data.admin.ch/eli/oc/2008/394)) |
 | [510.626.1](510.626.1%20Ordonnance%20du%20DDPS%20sur%20la%20mensuration%20nationale%20%28OMN-DDPS%29.md) | Ordonnance du DDPS du 5 juin 2008 sur la mensuration nationale (OMN-DDPS) | OMN-DDPS | 2008-07-01 | 2008-07-01 ([RO 2008 2883](https://fedlex.data.admin.ch/eli/oc/2008/395)) |
