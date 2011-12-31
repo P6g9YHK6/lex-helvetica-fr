@@ -3,8 +3,8 @@ sr: "120"
 title: "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20110101/fr"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20120101/fr"
+version_date: "2012-01-01"
 type: "Loi fédérale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LMSI)
 
-du 21 mars 1997 (Etat le 1er janvier 2011)
+du 21 mars 1997 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -88,7 +88,7 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 
 [^art_5t-1]: Nouvelle teneur selon le ch. II 1 de l’annexe à la loi du 22 juin 2007 sur l’Etat hôte, en vigueur depuis le 1er janv. 2008 (RO 2007 6637; FF 2006 7603).
 [^art_5t-2]: RS 192.12
-[^art_5t-3]: Nouvelle expression selon le ch. I 1 de l’O du 4 déc. 2009 concernant l’adaptation de dispositions légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6921). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_5t-3]: Nouvelle expression selon le ch. I 1 de l’O du 4 déc. 2009 concernant l’adaptation de dispositions légales à la suite de la création du Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6921). Il a été tenu compte de cette mod. dans tout le texte.
 [^art_5t-4]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 [^art_5t-5]: Nouvelle teneur selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
@@ -143,7 +143,7 @@ Le SRC et fedpol informent les autres organes de sûreté de la Confédération 
 
 <sup>3</sup> Le DDPS soumet la liste une fois par an à l’approbation du Conseil fédéral, puis à la Délégation des commissions de gestion pour qu’elle en prenne connaissance.
 
-[^art_11mission-1]: Nouvelle expression selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_11mission-1]: Nouvelle expression selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). Il a été tenu compte de cette mod. dans tout le texte.
 
 ### Art. 12 Devoir d’information des cantons <a id="art-12"></a>
 
@@ -279,7 +279,7 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 
 <sup>6</sup> Les personnes recensées ayant déposé une demande de renseignements seront renseignées dès lors que les intérêts liés au maintien de la sûreté intérieure n’exigent plus le secret, au plus tard lors de l’expiration de l’obligation de conserver les données, conformément à la LPD, pour autant que cela n’entraîne pas un volume de travail excessif.
 
-[^art_18droit-1]: Nouvelle dénomination selon le ch. 1 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur depuis le 1er juillet 2006 (RO 2006 2319; FF 2003 1807). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_18droit-1]: Nouvelle dénomination selon le ch. 1 de l’annexe à la loi du 17 déc. 2004 sur la transparence, en vigueur depuis le 1er juillet 2006 (RO 2006 2319; FF 2003 1807). Il a été tenu compte de cette mod. dans tout le texte.
 [^art_18droit-2]: Nouvelle teneur des 2e et 3e phrases selon le ch. 1 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 [^art_18droit-3]: RS 235.1
 
@@ -287,22 +287,24 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 
 ### Art. 19 Personnes assujetties aux contrôles <a id="art-19"></a>
 
-<sup>1</sup> Le Conseil fédéral peut prévoir des contrôles de sécurité à l’égard d’agents de la Confédération, de militaires et de tiers collaborant à des projets classifiés relatifs à la sûreté intérieure ou extérieure qui, dans leur activité:
+<sup>1</sup> Le Conseil fédéral peut prévoir des contrôles de sécurité à l’égard d’agents de la Confédération, de militaires, de membres de la protection civile et de tiers collaborant à des projets classifiés relatifs à la sûreté intérieure ou extérieure qui, dans leur activité:[^art_19personnes-1]
 
 - a. ont connaissance, de manière régulière et approfondie, de l’activité gouvernementale ou d’importants dossiers de la politique de sécurité sur lesquels ils peuvent exercer une influence;
 - b. ont régulièrement accès à des secrets relevant de la sûreté intérieure ou extérieure ou à des informations dont la révélation pourrait menacer l’accomplissement de tâches importantes de la Confédération;
-- c. ont, en tant que militaires, accès à des informations, à des matériels ou à des installations classifiés;
+- c. [^art_19personnes-2] ont, en tant que militaires ou membres de la protection civile, accès à des informations, à du matériel ou à des installations classifiés;
 - d. collaborent, en tant que partenaires contractuels ou employés de ces derniers, à des projets classifiés de la Confédération ou doivent faire l’objet d’un contrôle en vertu de conventions sur la protection de secrets;
 - e. ont régulièrement accès à des données personnelles sensibles, dont la révélation pourrait porter gravement atteinte aux droits individuels des personnes concernées.
 
 <sup>2</sup> Les cantons peuvent également assujettir leurs agents à un contrôle de sécurité lorsque ceux-ci coopèrent directement à des tâches de la Confédération définies par la présente loi. Ils peuvent solliciter le concours du SRC.
 
-<sup>3</sup> Le contrôle de sécurité est effectué avant la nomination à la fonction ou l’attribution du mandat. La personne assujettie au contrôle doit consentir à l’exécution de celui-ci; l’art. 113, al. 1, let. d, de la loi du 3 février 1995 sur l’armée et l’administration militaire[^art_19personnes-1] reste réservé. Le Conseil fédéral peut, dans certains cas, prévoir une répétition périodique du contrôle.[^art_19personnes-2]
+<sup>3</sup> Le contrôle de sécurité est effectué avant la nomination à la fonction ou l’attribution du mandat. La personne assujettie au contrôle doit consentir à l’exécution de celui-ci; l’art. 113, al. 1, let. d, de la loi du 3 février 1995 sur l’armée et l’administration militaire[^art_19personnes-3] reste réservé. Le Conseil fédéral peut, dans certains cas, prévoir une répétition périodique du contrôle.[^art_19personnes-4]
 
 <sup>4</sup> Le Conseil fédéral arrête la liste des fonctions qui, au sein de l’administration fédérale et de l’armée, impliquent l’assujettissement de leur titulaire à un contrôle de sécurité. Les chefs des départements et le chancelier de la Confédération peuvent exceptionnellement faire contrôler des personnes dont la fonction correspond à la définition de l’al. 1, même si elle ne figure pas encore sur la liste.
 
-[^art_19personnes-1]: RS 510.10
-[^art_19personnes-2]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
+[^art_19personnes-1]: Nouvelle teneur selon le ch. II 1 de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+[^art_19personnes-2]: Nouvelle teneur selon le ch. II 1 de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+[^art_19personnes-3]: RS 510.10
+[^art_19personnes-4]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 
 ### Art. 20 Teneur du contrôle de sécurité <a id="art-20"></a>
 
@@ -345,7 +347,7 @@ Les cantons communiquent spontanément des renseignements au SRC lorsqu’ils d�
 
 <sup>4</sup> Les personnes chargées de la protection des personnes, des autorités et des bâtiments en vertu de la présente loi peuvent, si leur mandat l’exige et dans la mesure où les intérêts à protéger le justifient, faire usage de la contrainte et de mesures policières. La loi du 20 mars 2008 sur l’usage de la contrainte[^art_22principes-2] est applicable.[^art_22principes-3]
 
-[^art_22principes-1]: Nouvelle expression selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_22principes-1]: Nouvelle expression selon le ch. I 1 de l’O du 12 déc. 2008 sur l’adaptation des dispositions légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). Il a été tenu compte de cette mod. dans tout le présent texte.
 [^art_22principes-2]: RS 364
 [^art_22principes-3]: Introduit par le ch. 1 de l’annexe à la loi du 20 mars 2008 sur l’usage de la contrainte, en vigueur depuis le 1er janv. 2009 (RO 2008 5463; FF 2006 2429).
 
@@ -496,7 +498,7 @@ Le Conseil fédéral est chargé de l’application de la présente loi. Il édi
 
 …[^art_31modification-1]
 
-[^art_31modification-1]: La modification peut être consultée au RO 1998 1546.
+[^art_31modification-1]: La mod. peut être consultée au RO 1998 1546.
 
 ### Art. 32 Référendum et entrée en vigueur <a id="art-32"></a>
 
