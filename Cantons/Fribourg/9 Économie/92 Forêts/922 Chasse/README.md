@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [922.1](922.1%20Loi%20sur%20la%20chasse%20et%20la%20protection%20des%20mammif%C3%A8res%2C%20des%20oiseaux%20sauvages%20et%20de%20leurs%20biotopes%20%28LCha%29.md) | Loi sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes | LCha | 1997-07-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [922.1](922.1%20Loi%20sur%20la%20chasse%20et%20la%20protection%20des%20mammif%C3%A8res%2C%20des%20oiseaux%20sauvages%20et%20de%20leurs%20biotopes%20%28LCha%29.md) | Loi sur la chasse et la protection des mammifères, des oiseaux sauvages et de leurs biotopes | LCha | 1997-07-01 | 2012-01-01 ([FR 2011_112](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3235/pdf_file)) |
 | [922.11](922.11%20Ordonnance%20concernant%20la%20chasse%20%28OCha%29.md) | Ordonnance concernant la chasse | OCha | 2000-08-01 | 2008-01-01 ([FR 2008_030](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/731/pdf_file)) |
 | [922.112](922.112%20Ordonnance%20DIAF%20concernant%20les%20limites%20des%20secteurs%20de%20faune.md) | Ordonnance DIAF concernant les limites des secteurs de faune |  | 2004-01-01 | 2004-01-01 ([FR 2004_034](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2389/pdf_file)) |
 | [922.113](922.113%20Ordonnance%20concernant%20la%20pr%C3%A9vention%20et%20l%27indemnisation%20des%20dommages%20caus%C3%A9s%20par%20les%20sangliers.md) | Ordonnance concernant la prévention et l'indemnisation des dommages causés par les sangliers |  | 2007-04-01 | 2007-04-01 |
