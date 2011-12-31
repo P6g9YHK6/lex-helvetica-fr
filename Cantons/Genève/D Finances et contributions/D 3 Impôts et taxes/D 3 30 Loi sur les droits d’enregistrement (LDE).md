@@ -4,7 +4,7 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -920,7 +920,7 @@ Les préposés aux offices des poursuites et des faillites sont tenus de faire e
 
 ### Art. 137 Dispositions relatives au service de surveillance des fondations et des institutions de prévoyance <a id="art-137"></a>
 
-1 Le service de l’Etat chargé de la surveillance des fondations et des institutions de prévoyance est tenu d’informer l’administration de l’enregistrement et du timbre de toute libéralité faite aux institutions placées sous sa surveillance et ce dans le délai de 10 jours à compter de la date où il en a eu connaissance. 2 Ne font pas l’objet de cette communication, les versements et donations visés à l’article 29, alinéa 5.
+1 L'autorité cantonale de surveillance des fondations et des institutions de prévoyance est tenue d'informer l'administration de l'enregistrement et du timbre de toute libéralité faite aux institutions placées sous sa surveillance et ce dans le délai de 10 jours à compter de la date où elle en a eu connaissance.(57) 2 Ne font pas l’objet de cette communication, les versements et donations visés à l’article 29, alinéa 5.
 
 ### Art. 138 Dispositions relatives aux parties <a id="art-138"></a>
 
@@ -1346,3 +1346,5 @@ n.t. : 168, 174/1, 174/2b-c, 182/1 phr. 1; a. : 167/2, 174/3-4, 174/6-7, 178/5, 
 55\. n.t. : 6/h, 6/n, 10/3, 121/o, 125/c, 125/g, 128/g, 133, 163/6, 173, 183/5; 28.11.2010 01.01.2011 a. : 125/d, 180/3
 
 56\. n.t. : rectification selon 7C/1, B 2 05 (chap. III du titre XIX, 134/2, 149/5b, 179 (note), 179/1, 179/2, 179/3, 179/5, 180 (note), 180/1, 184/4) 01.01.2011 01.01.2011
+
+57\. n.t. : 137/1 14.10.2011 01.01.2012

@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2011-08-04"
+version_date: "2012-01-01"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -91,13 +91,17 @@ Le Ministère public est l’autorité compétente pour intenter l’action en e
 
 Le Tribunal de première instance, siégeant à huis clos, statue sur les actions en exécution du droit d’accès aux données personnelles (art. 15, al. 4, de la loi fédérale sur la protection des données, du 19 juin 1992).
 
+##### Art. 7A(2) Partenariat enregistré <a id="art-7a"></a>
+
+1 Le Tribunal tutélaire est l’autorité compétente pour accorder à un partenaire enregistré le droit d’entretenir des relations personnelles avec l’enfant d’un autre partenaire (art. 27, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004). 2 Le Ministère public est l’autorité compétente pour intenter l’action en annulation du partenariat enregistré (art. 9, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004). 3 L’expression « partenariat enregistré » ou « partenaire enregistré » s’entend dans l’ensemble de la législation cantonale comme se rapportant à la loi fédérale, sauf si le texte légal en dispose autrement. 4 Dans tous les domaines où le droit fédéral impose le traitement identique des partenaires enregistrés et des conjoints, les dispositions de la législation cantonale relatives aux personnes mariées s’appliquent par analogie aux partenaires enregistrés.
+
 ### Chapitre II Procédures
 
 #### Section 1 Procédures soumises au code de procédure civile
 
 ##### Art. 8 Récusations <a id="art-8"></a>
 
-1 Le Tribunal tutélaire statue sur les demandes de récusation dirigées contre l’un de ses juges ou l’un de ses fonctionnaires. L'autorité de surveillance de la Cour de justice est compétente pour connaître des recours. 2 Les demandes de récusation visant un juge ou un fonctionnaire du Tribunal civil sont tranchées par une délégation de 5 juges, dont le président ou le vice-président et 4 juges titulaires. La chambre civile de la Cour de justice est compétente pour connaître des recours. 3 Les demandes de récusation visant un juge ou un fonctionnaire de la Cour de justice sont tranchées par une délégation de 5 juges, dont le président ou un vice-président et 4 juges titulaires.
+1 Le Tribunal tutélaire statue sur les demandes de récusation dirigées contre l’un de ses juges ou l’un de ses fonctionnaires. La chambre de surveillance de la Cour de justice est compétente pour connaître des recours.(2) 2 Les demandes de récusation visant un juge ou un fonctionnaire du Tribunal civil sont tranchées par une délégation de 5 juges, dont le président ou un vice-président et 4 juges titulaires. La chambre civile de la Cour de justice est compétente pour connaître des recours.(2) 3 Les demandes de récusation visant un juge ou un fonctionnaire de la Cour de justice sont tranchées par une délégation de 5 juges, dont le président ou un vice-président et 4 juges titulaires.
 
 ##### Art. 9 Publicité <a id="art-9"></a>
 
@@ -128,7 +132,7 @@ L’autorité de conciliation et le tribunal informent les parties sur l’exist
 - a) entre 200 F et 5 000 F pour la juridiction gracieuse;
 - b) entre 100 F et 200 F pour l'émolument de conciliation;
 - c) entre 200 F et 10 000 F pour l'émolument de décision dans les causes soumises à la juridiction des prud'hommes, lorsque la valeur litigieuse excède 75 000 F devant le Tribunal des prud’hommes et 50 000 F devant la chambre des prud’hommes de la Cour de justice;
-- d) entre 200 F et 100 000 F pour l'émolument de décision dans les autres causes.
+- d) entre 200 F et 100 000 F pour l’émolument de décision dans les autres causes lorsque la valeur litigieuse n’excède pas 10 000 000 F, respectivement entre 100 000 F et 200 000 F lorsque la valeur litigieuse excède ce montant.(2)
 
 4 Si des motifs particuliers le justifient, ces émoluments peuvent être majorés, mais au plus jusqu'au double de leurs montants. 5 Une fois calculés, ces émoluments peuvent être supprimés ou réduits pour tenir compte des efforts des parties de régler leur différend à l'amiable ou si d'autres motifs particuliers le justifient. 6 Le Conseil d'Etat établit et publie un tarif des frais et émoluments perçus pour les opérations conduites devant les juridictions.
 
@@ -138,7 +142,10 @@ L’autorité de conciliation et le tribunal informent les parties sur l’exist
 
 ##### Art. 17 Gratuité <a id="art-17"></a>
 
-1 Il n’est pas prélevé de frais dans les causes soumises à la juridiction des baux et loyers. 2 Il n’est pas alloué de dépens ni d’indemnité pour la représentation en justice dans les causes soumises à la juridiction des prud’hommes.
+1 Il n’est pas prélevé de frais dans les causes soumises à la juridiction des baux et loyers. 2 Il n’est pas alloué de dépens ni d’indemnité pour la représentation en justice dans les causes soumises à la juridiction des prud’hommes. 3 Il n’est pas prélevé de frais judiciaires, ni alloué de dépens à la charge de l’assuré, dans les causes :
+
+- a) portant sur les assurances complémentaires à l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mai 1981, y compris celles servies par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004;
+- b) portant sur les assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994, y compris celles servies par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004.(2)
 
 ##### Art. 18 Cas spéciaux <a id="art-18"></a>
 
@@ -170,11 +177,21 @@ Les huissiers judiciaires peuvent être requis pour procéder à la notification
 
 ##### Art. 25 Exécution des jugements <a id="art-25"></a>
 
-1 L’autorité compétente pour exécuter les jugements peut recourir aux services d’un huissier judiciaire ou d’un notaire. 2 Elle peut également ordonner le recours à la force publique.
+1 L’autorité compétente pour exécuter les jugements peut recourir aux services d’un huissier judiciaire ou d’un notaire. 2 Elle peut également ordonner le recours à la force publique. 3 Lorsque l’évacuation porte sur un logement, l’exécution du jugement par la force publique est précédée de l’intervention d’un huissier judiciaire. (2)
 
 ##### Art. 26 Procédure en cas d’évacuation d’un logement <a id="art-26"></a>
 
 1 Lorsqu’il connaît d’une requête en évacuation d’un locataire, le Tribunal des baux et loyers ordonne, dans les limites de l’article 254 du code de procédure civile, du 19 décembre 2008, la comparution personnelle des parties. Il entreprend toute démarche utile de conciliation, notamment pour favoriser la conclusion d’accords de rattrapage de l’arriéré et de mise à l’épreuve du locataire en vue du retrait du congé. 2 Il peut, avec l’accord des parties, les reconvoquer en présence de représentants du département chargé du logement et de représentants des services sociaux. 3 Lorsqu’il est appelé à statuer sur l’exécution d’un jugement d’évacuation d’un logement, il siège en présence de ces représentants. 4 Après leur audition et l’audition des parties, il peut, pour des motifs humanitaires, surseoir à l’exécution du jugement d’évacuation dans la mesure nécessaire pour permettre le relogement du locataire ou du fermier. 5 Dans ce dernier cas, la loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, est applicable. Est réservé le recours de l’Etat contre le locataire ou le fermier à raison des sommes qu’il a payées.
+
+##### Section 1A(2) Egalité entre femmes et hommes
+
+###### Art. 26A(2) Voie de droit <a id="art-26a"></a>
+
+Les litiges en matière d’égalité au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont régis par la loi sur le Tribunal des prud’hommes, du 11 février 2010.
+
+###### Art. 26B(2) Conciliation hors procédure <a id="art-26b"></a>
+
+1 Indépendamment de toute procédure, toute personne qui subit ou risque de subir une discrimination au sens des articles 3 et 4 de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, peut saisir l’autorité de conciliation instaurée par l’article 11, alinéa 3, LTPH. 2 Les parties comparaissent en personne. Elles peuvent se faire assister par un avocat, un mandataire professionnellement qualifié ou une personne de confiance. 3 L’autorité de conciliation s’efforce d’amener les parties à un accord. Elle peut proposer toute solution propre à prévenir ou à régler un litige. 4 Lorsque la tentative de conciliation aboutit, l’autorité de conciliation consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des parties. Chaque partie en reçoit une copie. La transaction a les effets d’une décision entrée en force. 5 La procédure est gratuite.
 
 #### Section 2 Relations personnelles et autorité parentale conjointe (art. 273, 274a et 298a du code civil)
 
@@ -188,7 +205,7 @@ Le Tribunal tutélaire est saisi de l’action concernant l’enfant mineur par 
 
 ##### Art. 29 Recours <a id="art-29"></a>
 
-1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à l’autorité de surveillance dans les 10 jours dès la notification aux parties. 2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
+1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification aux parties. (2) 2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
 
 #### Section 3 Mesures de protection de l’enfant (art. 134, al. 3 et 4, 307 à 313 et 324 du code civil)
 
@@ -214,7 +231,7 @@ Le Tribunal tutélaire convoque les témoins dont il estime la déposition néce
 
 ##### Art. 35 Recours <a id="art-35"></a>
 
-1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à l’autorité de surveillance dans les 10 jours dès la notification aux parties. 2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
+1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification aux parties. (2) 2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
 
 ##### Art. 36 Mesures provisoires <a id="art-36"></a>
 
@@ -240,7 +257,7 @@ Les dispositions de la présente section s’appliquent par analogie à l’exer
 
 ##### Art. 41 Appel <a id="art-41"></a>
 
-1 Le délai d’appel est de 30 jours. 2 Le greffier de l'autorité de surveillance en informe le Tribunal tutélaire qui transmet d’office le dossier complet avec le jugement attaqué. 3 La procédure est la même que devant le Tribunal tutélaire.
+1 Le délai d’appel est de 30 jours. 2 Le greffier de la chambre de surveillance de la Cour de justice en informe le Tribunal tutélaire qui transmet d’office le dossier complet avec le jugement attaqué. (2) 3 La procédure est la même que devant le Tribunal tutélaire.
 
 ##### Art. 42 Mainlevée de l’interdiction <a id="art-42"></a>
 
@@ -532,13 +549,11 @@ Dans la mesure nécessaire, les dispositions du code de procédure civile et les
 
 3 Le département des affaires régionales, de l’économie et de la santé est compétent, en collaboration avec le département de la sécurité, de la police et de l’environnement, pour recevoir les déclarations relatives aux chiens errants (art. 720a du code civil). 4 Le Conseil d'Etat fixe par règlement les modalités selon lesquelles s'effectue, entre les mains de la police, le dépôt des choses trouvées. Il peut notamment ordonner ce dépôt pour les choses dont la valeur excède manifestement 10 F, ainsi que régler la procédure à suivre à l'expiration du délai de 5 ans prévu à l'article 722 du code civil.
 
-#### Art. 96 Surveillance des fondations et des institutions de prévoyance <a id="art-96"></a>
+#### Art. 96(3) Surveillance des fondations et des institutions de prévoyance <a id="art-96"></a>
 
-1 L'autorité de surveillance des fondations et des institutions de prévoyance dépend du département des finances. 2 Le Conseil d'Etat fixe par règlement les modalités de cette surveillance. 3 Le Conseil d'Etat est compétent pour modifier l'organisation ou le but des fondations de droit privé (art. 85, 86 et 86a du code civil), ainsi que pour prononcer leur dissolution (art. 88 du code civil). Il peut déléguer sa compétence au conseiller d'Etat chargé du département des finances.
+L'autorité compétente en matière de surveillance des fondations et des institutions de prévoyance est désignée par la loi sur la surveillance des fondations de droit civil et des institutions de prévoyance, du 14 octobre 2011.
 
-#### Art. 97 Emoluments <a id="art-97"></a>
-
-1 L'autorité de surveillance perçoit des émoluments, de 30 F à 5 000 F au maximum par opération, fixés par le Conseil d'Etat selon l'importance du travail accompli et de la fortune des fondations ou institutions de prévoyance, pour les opérations usuelles ou extraordinaires de contrôle, pour celles relatives au registre de la prévoyance professionnelle et pour toutes les autres opérations relatives aux fondations ou institutions de prévoyance, telles que modifications de statuts, transferts de capitaux, fusions, liquidations. 2 Le montant des frais extraordinaires, tels que frais d'expertise, d'enquête, de publications ou de procédure, est perçu en sus. 3 En règle générale, les émoluments et les frais sont supportés par la fondation ou l'institution de prévoyance. Ils peuvent toutefois être mis à la charge des membres d'un organe, de l'un d'entre eux ou d'une autre personne déterminée, lorsque ces derniers ont rendu nécessaire l'intervention de l'autorité de surveillance par leur faute ou leur négligence ou qu'ils ont déposé une plainte ou formé un recours manifestement téméraires ou abusifs. 4 Le recouvrement des bordereaux d'émoluments et de frais a lieu conformément aux dispositions de l'article 36 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008.
+#### Art. 97(3) <a id="art-97"></a>
 
 #### Art. 98 Office de la jeunesse <a id="art-98"></a>
 
@@ -550,9 +565,7 @@ Le service cantonal d'avance et de recouvrement des pensions alimentaires est l'
 
 #### Art. 100 Département de l'instruction publique, de la culture et du sport <a id="art-100"></a>
 
-1 Le département de l'instruction publique, de la culture et du sport est compétent pour délivrer l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1, du code civil). 2 Le département de l'instruction publique,de la culture et du sport est l'autorité cantonale unique en matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, du code
-
-3 Le département est l'office approprié chargé de conseiller l'enfant à sa demande (art. 268c, al. 3, du code civil).
+1 Le département de l'instruction publique, de la culture et du sport est compétent pour délivrer l'autorisation et exercer la surveillance des lieux de placement d'enfants (art. 316, al. 1, du code civil). 2 Le département de l'instruction publique,de la culture et du sport est l'autorité cantonale unique en matière de placement d'enfants en vue de leur adoption (art. 316, al. 1bis, du code civil). 3 Le département est l'office approprié chargé de conseiller l'enfant à sa demande (art. 268c, al. 3, du code civil).
 
 #### Art. 101 Privation de liberté à des fins d'assistance <a id="art-101"></a>
 
@@ -642,9 +655,9 @@ Lors de la reddition de son compte de tutelle (art. 413 du code civil), le tuteu
 
 Si l'autorité tutélaire refuse son approbation, elle en avise directement le tuteur par écrit en indiquant les motifs de son refus; elle procède conformément aux articles 423, alinéa 2, et 445 du code civil.
 
-#### Art. 118 Recours <a id="art-118"></a>
+#### Art. 118(2) Recours <a id="art-118"></a>
 
-Les intéressés peuvent adresser contre la décision de l'autorité tutélaire un recours à l'autorité de surveillance, en conformité de l'article 420 du code civil.
+Les intéressés peuvent adresser contre la décision de l'autorité tutélaire un recours à la chambre de surveillance de la Cour de justice, en conformité de l'article 420 du code civil.
 
 #### Art. 119 Conservation des documents <a id="art-119"></a>
 
@@ -798,7 +811,7 @@ Demeurent réservées les dispositions relatives à la protection du patrimoine.
 - b) l'écimage des plantations qui ne respectent pas les prescriptions de hauteur fixées aux articles 142 et 143.
 - b) déchéance du droit
 
-2 Ces facultés cessent toutefois si le propriétaire a laissé s'écouler 30 ans après l'établissement des plantations, sous réserve des alinéas 4 et 5. 3 Mention de la déchéance peut être faite au registre foncier sur le vu de la reconnaissance écrite du propriétaire ou d'un jugement définitif. c) précarité du droit 4 Celui qui tolère à bien plaire les plantations qui dérogent aux prescriptions de distance et de hauteur peut exiger du propriétaire voisin qu'il reconnaisse la précarité du droit. 5 Mention de la précarité du droit peut être faite au registre foncier sur le vu de la reconnaissance écrite du propriétaire ou d'un jugement définitif.
+2 Ces facultés cessent toutefois si le propriétaire a laissé s'écouler 30 ans après l'établissement des plantations, sous réserve des alinéas 4 et 5. 3 Mention de la déchéance peut être faite au registre foncier sur le vu de la reconnaissance écrite du propriétaire ou d'un jugement définitif. 4 Celui qui tolère à bien plaire les plantations qui dérogent aux prescriptions de distance et de hauteur peut exiger du propriétaire voisin qu'il reconnaisse la précarité du droit. 5 Mention de la précarité du droit peut être faite au registre foncier sur le vu de la reconnaissance écrite du propriétaire ou d'un jugement définitif.
 
 ###### Art. 146 d)renonciation tacite <a id="art-146"></a>
 
@@ -987,7 +1000,7 @@ Les règles applicables à la tenue du registre foncier fédéral sont valables,
 
 ###### Art. 177 Réclamation <a id="art-177"></a>
 
-1 Après l'enquête, le conservateur instruit chaque réclamation, au besoin contradictoirement avec les tiers, et statue en notifiant sa décision à chaque intéressé. 2 Cette décision est susceptible de recours auprès de l'autorité de surveillance dans un délai de 30 jours.
+1 Après l'enquête, le conservateur instruit chaque réclamation, au besoin contradictoirement avec les tiers, et statue en notifiant sa décision à chaque intéressé. 2 Cette décision est susceptible de recours auprès de la chambre de surveillance de la Cour de justice dans un délai de 30 jours. (2)
 
 ###### Art. 178 Mise en vigueur <a id="art-178"></a>
 
@@ -1034,7 +1047,7 @@ Les règles applicables à la tenue du registre foncier fédéral sont valables,
 
 ###### Art. 186 Rectification judiciaire <a id="art-186"></a>
 
-1 Le Tribunal de première instance est la juridiction compétente pour statuer sur les actions en libération judiciaire en matière de servitudes (art. 736 du code civil), en réinscription de droits radiés (art. 975 et 976 du code civil) et en rectification d'inscriptions inexactes (art. 977 du code civil). Procédure 2 Le tribunal est saisi par requête écrite motivée émanant soit de l'un des intéressés (art. 736, 975, 976 et 977 du code civil), soit du conservateur du registre foncier (art. 977 du code
+1 Le Tribunal de première instance est la juridiction compétente pour statuer sur les actions en libération judiciaire en matière de servitudes (art. 736 du code civil), en réinscription de droits radiés (art. 975 et 976 du code civil) et en rectification d'inscriptions inexactes (art. 977 du code civil). Procédure 2 Le tribunal est saisi par requête écrite motivée émanant soit de l'un des intéressés (art. 736, 975, 976 et 977 du code civil), soit du conservateur du registre foncier (art. 977 du code civil).
 
 ###### Art. 187 Avis aux propriétaires <a id="art-187"></a>
 
@@ -1354,7 +1367,8 @@ Sont abrogées :
 - a) la loi d’application du code civil et du code des obligations, du 7 mai 1981;
 - b) la loi de procédure civile, du 10 avril 1987;
 - c) la loi d’application de la loi fédérale sur les fonds de placement, du 28 juin 1968;
-- d) la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998.
+- d) la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998;
+- e) la loi d’application de la loi fédérale sur le partenariat enregistré, du 24 janvier 2008. (2)
 
 #### Art. 237 Entrée en vigueur <a id="art-237"></a>
 
@@ -1366,7 +1380,13 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 #### L d'application du code civil suisse et autres lois fédérales en matière civile
 
-Modification :
+Modifications :
 
 | 1. n. : 171A | 27.05.2011 | 04.08.2011 |
+|---|---|---|
+| 2. n. : 7A, 17/3, 25/3, section 1A du chap. II du titre I, 26A, 26B, 236/e; | 27.05.2011 | 27.09.2011 |
+
+n.t. : 8/1, 8/2, 15/3d, 29/1, 35/1, 41/2, 118, 177/2
+
+| 3. n.t. : 96; a. : 97 | 14.10.2011 | 01.01.2012 |
 |---|---|---|
