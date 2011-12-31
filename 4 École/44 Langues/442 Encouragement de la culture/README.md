@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [442.122](442.122%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20de%20la%20formation%20musicale%20pour%20les%20ann%C3%A9es%202012%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement de la formation musicale pour les années 2012 à 2015 |  | 2012-01-01 | 2012-01-01 ([RO 2011 6155](https://fedlex.data.admin.ch/eli/oc/2011/857)) |
 | [442.123](442.123%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20en%20mati%C3%A8re%20de%20prix%2C%20de%20distinctions%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement en matière de prix, de distinctions et d'acquisitions pour les années 2012 à 2015 |  | 2012-01-01 | 2012-01-01 ([RO 2011 6159](https://fedlex.data.admin.ch/eli/oc/2011/858)) |
 | [442.124](442.124%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27acteurs%20culturels%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement des organisations d'acteurs culturels professionnels pour les années 2012 à 2015 |  | 2012-01-01 | 2012-01-01 ([RO 2011 6163](https://fedlex.data.admin.ch/eli/oc/2011/859)) |
+| [442.125](442.125%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27amateurs%20actifs%20dans%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement des organisations d'amateurs actifs dans le domaine culturel pour les années 2012 à 2015 |  | 2012-01-01 | 2012-01-01 ([RO 2011 6167](https://fedlex.data.admin.ch/eli/oc/2011/860)) |
 | [442.13](442.13%20R%C3%A8glement%20de%20la%20Fondation%20Gottfried%20Keller.md) | Règlement de la Fondation Gottfried Keller, du 1<sup>er</sup> juin 1948 |  | 1948-06-05 | 2007-09-01 ([RO 2007 3989](https://fedlex.data.admin.ch/eli/oc/2007/534)) |
 | [442.132.1](442.132.1%20R%C3%A8glement%20d%27organisation%20de%20la%20fondation%20Pro%20Helvetia%20%282011%29.md) | Règlement d'organisation du 23 novembre 2011 de la fondation Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RO 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
 | [442.132.2](442.132.2%20Ordonnance%20sur%20les%20subventions%20de%20la%20fondation%20Pro%20Helvetia%20%282011%29.md) | Ordonnance du 23 novembre 2011 sur les subventions de la fondation Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RO 2011 5883](https://fedlex.data.admin.ch/eli/oc/2011/815)) |
