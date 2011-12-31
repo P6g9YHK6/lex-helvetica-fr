@@ -4,7 +4,7 @@ nr: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l’hébergement"
 short: "LRDBH"
 link: "https://www.lexfind.ch/fe/de/tol/31228"
-version_date: "2011-06-16"
+version_date: "2012-01-01"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -41,31 +41,31 @@ La présente loi régit :
 
 - a) dans les établissements médicaux privés et publics ou autres établissements analogues soumis à la loi sur les établissements publics médicaux, du 19 septembre 1980, ou à la loi sur la santé, du 7 avril 2006, conformément à la vocation de ces établissements et en faveur des personnes hospitalisées ou en traitement dans ces derniers;(10)
 - b) dans les établissements publics pour l’intégration soumis à la loi sur l’intégration des personnes handicapées, du 16 mai 2003, conformément à la vocation de ces établissements et en faveur des personnes qui y sont reçues ainsi que du personnel de ces établissements;(13)
-- c) dans des maisons et foyers d’accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur le placement de mineurs hors du foyer familial, du 27 janvier 1989, conformément à la vocation de ces établissements et en faveur des enfants et adolescents qui y sont reçus ainsi que du personnel de ces établissements;(1)
+- c) dans des maisons et foyers d'accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989, conformément à la vocation de ces établissements et en faveur des enfants et adolescents qui y sont reçus ainsi que du personnel de ces établissements;(17)
 - d) dans des établissements médico-sociaux soumis à la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997, ainsi que dans des immeubles avec encadrement médico-social destinés aux personnes âgées, conformément à la vocation de ces établissements;(7)
 - e) dans des établissements de détention préventive et d’exécution de peines et mesures, conformément à la vocation de ces établissements et en faveur des personnes qui y sont détenues ainsi que du personnel de ces établissements.
 
-2 Les pensions et les pensions de famille ne sont soumises à la présente loi que si leur capacité d’accueil est supérieure à 10 pensionnaires.
+2 Les pensions et les pensions de famille ne sont soumises à la présente loi que si leur capacité d’accueil est supérieure à 10 pensionnaires. 3 Les producteurs du canton qui vendent exclusivement les boissons fermentées ou non alcoolisées issues de leur propre récolte ne sont pas soumis à la présente loi. (18)
 
 ### Chapitre II Autorisation d’exploiter
 
 #### Art. 4 Principe <a id="art-4"></a>
 
-1 L’exploitation de tout établissement régi par la présente loi est soumise à l’obtention préalable d’une autorisation d’exploiter délivrée par le département des affaires régionales, de l'économie et de la santé(16) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d’établissement, changement d’exploitant ou modification des conditions de l’autorisation antérieure. 3 L'exploitation, sur domaine public ou privé, d'une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un établissement, nécessite l'accord de la commune concernée pour les terrasses situées sur domaine public, respectivement l'accord du propriétaire du terrain pour les terrasses situées sur domaine privé. Les communes fixent les horaires des terrasses dans le respect des horaires prévus par la présente loi.(17)
+1 L'exploitation de tout établissement régi par la présente loi est soumise à l'obtention préalable d'une autorisation d'exploiter délivrée par le département compétent (ci-après : département).(17) 2 Cette autorisation doit être requise lors de chaque création, changement de catégorie, agrandissement et transformation d'établissement, changement d'exploitant ou de propriétaire de l'établissement, ou modification des conditions de l'autorisation antérieure.(17) 3 L'exploitation, sur domaine public ou privé, d'une terrasse saisonnière ou permanente, en plein air, couverte ou fermée, accessoire à un établissement, nécessite l'accord de la commune concernée pour les terrasses situées sur domaine public, respectivement l'accord du propriétaire du terrain pour les terrasses situées sur domaine privé. Les communes fixent les horaires des terrasses dans le respect des horaires prévus par la présente loi.(17)
 
 #### Art. 5 Conditions relatives à l’exploitant <a id="art-5"></a>
 
-1 L’autorisation d’exploiter est délivrée à condition que le requérant :
+1 L'autorisation d'exploiter est délivrée à condition que l'exploitant : (17) a) soit de nationalité suisse, ressortissant d’un Etat avec lequel la Confédération a conclu un accord sur la libre circulation des personnes, ou considéré comme travailleur en Suisse au sens de la loi fédérale sur les étrangers, du 16 décembre 2005;(17)
 
-- a) soit de nationalité suisse ou bénéficie d’un permis d’établissement;
 - b) ait l’exercice des droits civils;
-- c) soit titulaire, sous réserve de dispense, d’un certificat de capacité attestant de son aptitude à gérer un établissement soumis à la présente loi;
+- c) soit titulaire, sous réserve de dispense, du titre de formation requis attestant de son aptitude à gérer un établissement soumis à la présente loi; (17)
 - d) offre, par ses antécédents et son comportement, toute garantie que l’établissement soit exploité conformément aux dispositions de la présente loi et aux prescriptions en matière de police des étrangers, de sécurité sociale et de droit du travail;
 - e) offre toute garantie, compte tenu notamment de son lieu de domicile ou de résidence et de sa disponibilité, d’une exploitation personnelle et effective de l’établissement;
 - f) soit désigné par le propriétaire de l’établissement, s’il n’a lui-même cette qualité;
-- g) produise l’accord du bailleur des locaux de l’établissement, s’il n’en est lui même propriétaire.
+- g) produise l’accord du bailleur des locaux de l’établissement, s’il n’en est lui même propriétaire;
+- h) produise un extrait du registre du commerce attestant qu'il est doté d'un pouvoir de signature. (17)
 
-2 La condition de l’alinéa 1, lettre d, doit également être remplie par le conjoint du requérant ou son partenaire enregistré ainsi que par les autres personnes faisant ménage commun avec lui, dans la mesure où ils sont appelés à exercer des responsabilités dans l’exploitation de l’établissement.(14)
+2 La condition de l'alinéa 1, lettre d, doit également être remplie par le conjoint de l'exploitant ou son partenaire enregistré ainsi que par les autres personnes faisant ménage commun avec lui, dans la mesure où ils sont appelés à exercer des responsabilités dans l'exploitation de l'établissement.(17)
 
 #### Art. 6 Conditions relatives à l’établissement <a id="art-6"></a>
 
@@ -82,7 +82,7 @@ La présente loi régit :
 1 Lorsque l’exploitant décède ou est empêché durablement, par la maladie ou d’autres motifs semblables, d’exploiter son établissement de façon personnelle et effective, le département peut autoriser la poursuite de l’exploitation, à titre précaire, pour une durée d’une année, renouvelable pour de justes motifs. 2 Cette autorisation est subordonnée aux conditions que l’exploitant temporaire :
 
 - a) soit le conjoint, le partenaire enregistré ou un proche parent participant à l’exploitation de l’établissement ou encore un employé expérimenté; (14)
-- b) remplisse les conditions prévues à l’article 5, alinéa 1, lettres d et e.
+- b) remplisse les conditions prévues à l'article 5, alinéa 1, lettres a, b, d et e. (17)
 
 #### Art. 8 Caducité <a id="art-8"></a>
 
@@ -98,29 +98,29 @@ La présente loi régit :
 
 1 Tout créateur d’un établissement justifiant d’un intérêt digne de protection peut demander au département de se prononcer sur le principe même de la création d’un établissement d’une catégorie et d’une superficie déterminées à l’endroit d’implantation prévu. 2 Le département statue sous forme d’accord de principe de création limité dans le temps et précisant la catégorie et la superficie de l’établissement, ainsi que, le cas échéant, d’autres charges et conditions.
 
-### Chapitre III Certificat de capacité
+#### Chapitre III(17) Titre de formation requis
 
-#### Art. 9 Principe <a id="art-9"></a>
+##### Art. 9(17) Principe <a id="art-9"></a>
 
-1 L’obtention du certificat de capacité prévue à l’article 5, alinéa 1, lettre c, est subordonnée à la réussite d’examens organisés par le département, aux fins de vérifier que les candidats à l’exploitation d’établissements possèdent les connaissances nécessaires au regard des buts poursuivis par la loi. 2 L’exigence du certificat de capacité peut être supprimée pour certaines catégories d’établissements.
+1 L'obtention du titre de formation requis prévue à l'article 5, alinéa 1, lettre c, est subordonnée à la réussite d'examens organisés par le département, aux fins de vérifier que les candidats à l'exploitation d'établissements possèdent les connaissances nécessaires au regard des buts poursuivis par la loi. 2 L'exigence de ce titre peut être supprimée pour certaines catégories d'établissements.
 
-#### Art. 10 Dispenses <a id="art-10"></a>
+##### Art. 10(17) Dispenses <a id="art-10"></a>
 
-Les titulaires d’un diplôme délivré par des écoles professionnelles reconnues ou d’un certificat de capacité délivré par les autorités d’autres cantons peuvent être dispensés de passer tout ou partie des examens.
+Les titulaires d'un diplôme délivré par des écoles professionnelles reconnues ou d'un titre de formation délivré par les autorités d'autres cantons peuvent être dispensés de passer tout ou partie des examens.
 
-#### Art. 11 Cours <a id="art-11"></a>
+##### Art. 11(17) Cours <a id="art-11"></a>
 
-Le département peut organiser ou confier aux groupements professionnels intéressés l’organisation de cours facultatifs.
+Le département peut confier l'organisation de cours facultatifs aux groupements professionnels intéressés ou à toute autre entité intéressée qu'il juge compétente en la matière.
 
-#### Art. 12 Prête-nom <a id="art-12"></a>
+##### Art. 12(17) Prête-nom <a id="art-12"></a>
 
-Il est interdit au titulaire d’un certificat de capacité de servir de prête-nom pour l’exploitation d’un établissement.
+Il est interdit à tout titulaire du titre de formation requis de servir de prête-nom pour l'exploitation d'un établissement.
 
 ### Chapitre IV Procédure
 
-#### Art. 13 Requête <a id="art-13"></a>
+#### Art. 13(17) Requête <a id="art-13"></a>
 
-1 Toute requête tendant à l’octroi d’une autorisation prévue par la présente loi est adressée au département, accompagnée des pièces nécessaires à son examen. 2 Son dépôt ne dispense pas le requérant ou toute autre personne intéressée à l’aménagement ou à l’exploitation d’un établissement, de solliciter d’autres départements ou services de l’administration les autorisations nécessaires à la réalisation de leur projet en vertu d’autres textes législatifs ou réglementaires.
+1 Toute requête tendant à l'octroi d'une autorisation prévue par la présente loi est adressée par l'exploitant propriétaire de l'établissement au département, accompagnée des pièces nécessaires à son examen. Lorsque l’exploitant n’est pas le propriétaire de l'établissement, la requête doit être adressée au département conjointement par l’exploitant et le propriétaire. 2 Son dépôt ne dispense pas le requérant, respectivement les requérants, ou toute autre personne intéressée à l'aménagement ou à l'exploitation d'un établissement, de solliciter d'autres départements ou services de l'administration les autorisations nécessaires à la réalisation de leur projet en vertu d'autres textes législatifs ou réglementaires.
 
 #### Art. 14 Examen de la requête <a id="art-14"></a>
 
@@ -184,13 +184,13 @@ I Les buvettes temporaires sont des débits de boissons exploités occasionnelle
 
 #### Art. 18 Horaire d’exploitation maximal <a id="art-18"></a>
 
-L’horaire d’exploitation maximal des établissements énumérés à l’article 16 est fixé comme suit :
+L’horaire d’exploitation maximal des établissements énumérés à l’article 16 est fixé comme suit : A Les cafés-restaurants peuvent être ouverts de 4 h à 24 h. Sur demande de l'exploitant propriétaire de l'établissement, respectivement de l'exploitant et du propriétaire de l'établissement, le département ou, sur délégation, les autorités de police peuvent prolonger l'horaire d'exploitation jusqu'à 2 h dans les nuits du vendredi au samedi et du samedi au dimanche, et jusqu'à 1 h dans les autres nuits.
 
-A Les cafés-restaurants peuvent être ouverts de 4 h à 24 h. Sur demande de l’exploitant, le département ou, sur délégation, les autorités de police peuvent prolonger l’horaire d’exploitation jusqu’à 2 h dans les nuits du vendredi au samedi et du samedi au dimanche, et jusqu’à 1 h dans les autres nuits.
+Sur demande de l'exploitant propriétaire de l'établissement, respectivement de l'exploitant et du propriétaire de l'établissement, le département peut prolonger l'horaire d'exploitation jusqu'à 2 h, quel que soit le jour de la semaine, pour autant que l'établissement assure un service de restauration chaude.
 
-Sur demande de l’exploitant, le département peut prolonger l’horaire d’exploitation jusqu’à 2 h, quel que soit le jour de la semaine, pour autant que l’établissement assure un service de restauration chaude.
+Les autorisations de prolongation d'horaire sont annuelles, trimestrielles, mensuelles ou ponctuelles. (17)
 
-Les autorisations de prolongation d’horaire sont annuelles, trimestrielles, mensuelles ou ponctuelles. B Les cantines sont soumises à un horaire d’exploitation fixé de cas en cas par le département en fonction des périodes d’activité de l’entreprise ou de la collectivité dont elles dépendent.
+B Les cantines sont soumises à un horaire d’exploitation fixé de cas en cas par le département en fonction des périodes d’activité de l’entreprise ou de la collectivité dont elles dépendent.
 
 C Les cercles sont soumis à un horaire fixé de cas en cas par le département en fonction du but de l’association et des intérêts de ses membres.
 
@@ -232,7 +232,7 @@ Lorsque l’établissement est propriété d’une société commerciale ou d’
 
 #### Art. 23 Respect des heures de fermeture <a id="art-23"></a>
 
-1 L’exploitant est tenu de respecter les heures de fermeture propres à la catégorie à laquelle appartient son établissement. 2 Sur demande, l’exploitant d’un café-restaurant peut être autorisé de cas en cas par le département à poursuivre l’exploitation de son établissement au-delà des heures de fermeture légales en faveur exclusivement des participants à un banquet ou à l’occasion d’événements exceptionnels.
+1 L’exploitant est tenu de respecter les heures de fermeture propres à la catégorie à laquelle appartient son établissement. 2 Sur demande, l'exploitant propriétaire d'un café-restaurant, respectivement l'exploitant et le propriétaire de l'établissement, peut ou peuvent être autorisé(s) de cas en cas par le département à poursuivre l'exploitation de l'établissement au-delà des heures de fermeture légales en faveur exclusivement des participants à un banquet ou à l'occasion d'événements exceptionnels.(17)
 
 #### Art. 24 Indication des prix <a id="art-24"></a>
 
@@ -259,7 +259,7 @@ L’exploitant est tenu d’informer le département :
 
 #### Art. 29 Restrictions d’accès fondées sur l’âge <a id="art-29"></a>
 
-1 Les mineurs de moins de 16 ans ne peuvent être admis dans les cafés-restaurants après 24 h que s’ils sont accompagnés d’une personne adulte ayant autorité sur eux. Les articles 61, 64 et 66 sont réservés. 2 Les mineurs de moins de 16 ans n’ont pas accès aux dancings. L’exploitant peut toutefois élever occasionnellement ou durablement à 18 ans l’âge d’admission dans son établissement. Lorsque les mineurs sont admis dès 16 ans, le département est habilité à limiter l’heure de fermeture de l’établissement et, au besoin, assortir sa décision de charges et conditions.(3) 3 Les mineurs n’ont pas accès aux cabarets-dancings. Toutefois, si la nature des attractions présentées le permet, le département peut fixer une limite d’âge inférieure à l’âge de la majorité, limiter l’heure de fermeture de l’établissement et, au besoin, assortir sa décision de charges et conditions.(6)
+1 Les mineurs de moins de 16 ans ne peuvent être admis dans les cafés-restaurants après 24 h que s’ils sont accompagnés d’une personne adulte ayant autorité sur eux. Les articles 61, 64 et 66 sont réservés. 2 Les mineurs de moins de 16 ans n'ont pas accès aux dancings. L'exploitant propriétaire de l'établissement, respectivement l'exploitant et le propriétaire de l'établissement, peut ou peuvent toutefois élever occasionnellement ou durablement à 18 ans l'âge d'admission dans l'établissement. Lorsque les mineurs sont admis dès 16 ans, le département est habilité à limiter l'heure de fermeture de l'établissement et, au besoin, assortir sa décision de charges et conditions.(17) 3 Les mineurs n’ont pas accès aux cabarets-dancings. Toutefois, si la nature des attractions présentées le permet, le département peut fixer une limite d’âge inférieure à l’âge de la majorité, limiter l’heure de fermeture de l’établissement et, au besoin, assortir sa décision de charges et conditions.(6)
 
 #### Art. 30 Restrictions d’accès fondées sur la vocation de l’établissement <a id="art-30"></a>
 
@@ -305,18 +305,18 @@ Les cabarets-dancings et, en règle générale, les dancings offrant des product
 
 ##### Art. 48(4) Boissons sans alcool <a id="art-48"></a>
 
-1 Les établissements dans lesquels des boissons alcooliques sont servies doivent offrir, en verre ou en bouteille, un choix de trois boissons au moins, comprenant une eau minérale naturelle, un jus de fruit et une boisson lactée au sens de l’ordonnance fédérale sur les denrées alimentaires et les objets usuels, du 26 mai 1936, à un prix inférieur, à quantité égale, à celui de la boisson alcoolique la moins chère. 2 L’attention des consommateurs doit être attirée sur cette offre de boissons sans alcool.
+1 Les établissements dans lesquels des boissons alcooliques sont servies doivent offrir, en verre ou en bouteille, un choix de 3 boissons au moins, comprenant une eau minérale naturelle, un jus de fruit régional ou une boisson lactée, à un prix inférieur, à quantité égale, à celui de la boisson alcoolique la moins chère.(17) 2 L’attention des consommateurs doit être attirée sur cette offre de boissons sans alcool.
 
 ##### Art. 49 Interdiction de servir des boissons alcooliques <a id="art-49"></a>
 
 1 Il est interdit de servir des boissons alcooliques :
 
-- a) aux adolescents de moins de 16 ans, à moins qu’ils ne soient accompagnés d’une personne ayant autorité sur eux;
+- a) aux jeunes, conformément aux dispositions de protection prévues par la législation fédérale en matière d'alcool; (17)
 - b) aux personnes en état d’ébriété;
-- c) (15)
+- c) aux personnes qui, souffrant d'addiction à l'alcool, suivent un traitement ambulatoire en application de l'article 63 du code pénal suisse, du 21 décembre 1937; (17)
 - d) aux personnes mises sous tutelle pour cause d’ivrognerie en application de l’article 370 du code civil suisse, du 10 décembre 1907.
 
-2 L’exploitant ainsi que toute personne participant à l’exploitation ou à l’animation de l’établissement ne doivent pas inciter le personnel à faire usage de boissons alcooliques. 3 Le département prend les mesures adéquates pour assurer, à l’attention des exploitants, la publicité à donner aux interdictions prévues à l’alinéa 1, lettres c et d, ainsi qu’à leur levée.
+2 L’exploitant ainsi que toute personne participant à l’exploitation ou à l’animation de l’établissement ne doivent pas inciter le personnel à faire usage de boissons alcooliques. 3 Le département prend les mesures adéquates pour assurer la publicité à donner aux interdictions prévues à l'alinéa 1, lettres c et d, ainsi qu'à leur levée. (17)
 
 ##### Art. 49A(2) <a id="art-49a"></a>
 
@@ -394,7 +394,7 @@ L’exploitant est tenu de respecter les conditions relatives à la capacité d�
 
 #### Art. 59 Autorisation <a id="art-59"></a>
 
-1 Sauf dans les dancings et les cabarets-dancings, la danse est subordonnée à l’obtention préalable d’une autorisation du département. 2 L’autorisation peut être annuelle, trimestrielle, mensuelle ou ponctuelle. 3 Les dispositions sur la perception du droit des pauvres sont réservées.
+1 Sauf dans les dancings et les cabarets-dancings, la danse est subordonnée à l’obtention préalable d’une autorisation du département. 2 L’autorisation peut être annuelle, trimestrielle, mensuelle ou ponctuelle.
 
 #### Art. 60 Conditions d’octroi <a id="art-60"></a>
 
@@ -408,7 +408,7 @@ L’exploitant est tenu de respecter les conditions relatives à la capacité d�
 
 #### Art. 62 Autorisation <a id="art-62"></a>
 
-1 Sauf dans les cabarets-dancings, l’animation et la présentation de spectacles sont subordonnés à l’obtention préalable d’une autorisation du département. 2 L’autorisation est délivrée pour un genre d’animation ou un spectacle et une durée déterminés. 3 Les dispositions sur la perception du droit des pauvres sont réservées.
+1 Sauf dans les cabarets-dancings, l’animation et la présentation de spectacles sont subordonnés à l’obtention préalable d’une autorisation du département. 2 L’autorisation est délivrée pour un genre d’animation ou un spectacle et une durée déterminés.
 
 #### Art. 63 Conditions d’octroi <a id="art-63"></a>
 
@@ -471,9 +471,9 @@ L’usage des jeux électriques à prépaiement est réservé aux personnes de p
 
 Le département peut prononcer une interdiction de débiter des boissons alcooliques pour une durée de 10 jours à 6 mois en cas d’infraction, grave ou réitérée, à la législation, qui soit en rapport avec le service de boissons alcooliques.
 
-#### Art. 73 Sanction du prête-nom <a id="art-73"></a>
+#### Art. 73(17) Sanction du prête-nom <a id="art-73"></a>
 
-Le département peut prononcer la suspension, pour une durée de 6 à 24 mois, de la validité du certificat de capacité dont le titulaire sert de prête-nom pour l’exploitation d’un établissement.
+Le département peut prononcer la suspension, pour une durée de 6 à 24 mois, de la validité du titre de formation requis dont le titulaire sert de prête-nom pour l'exploitation d'un établissement.
 
 #### Art. 74 Amende administrative <a id="art-74"></a>
 
@@ -483,9 +483,9 @@ Le département peut prononcer la suspension, pour une durée de 6 à 24 mois, d
 
 ### Chapitre I Emoluments
 
-#### Art. 75 Principe <a id="art-75"></a>
+#### Art. 75(17) Principe <a id="art-75"></a>
 
-1 L’examen des demandes d’autorisations prévues par la présente loi donne lieu à perception d’émoluments, mis à la charge des requérants. 2 Le candidat à l’obtention du certificat de capacité doit également acquitter un émolument.
+1 L'examen des demandes d'autorisations prévues par la présente loi donne lieu à perception d'émoluments, mis à la charge de l'exploitant propriétaire de l'établissement. Lorsque l'exploitant n'est pas le propriétaire de l'établissement, tous deux répondent solidairement du paiement des émoluments. 2 Le candidat à l'obtention du titre de formation requis doit également acquitter un émolument.
 
 #### Art. 76 Montant <a id="art-76"></a>
 
@@ -502,33 +502,34 @@ d) autorisation de prolongation de l’horaire d’exploitation (art. 18) 10 à 
 e) autorisation de danse (art. 59) 50 à 150 F
 
 - f) autorisation d’animation et de présentation de spectacles (art. 62) 50 à 150 F
-- g) certificat de capacité (art. 9) 200 à 600 F
+- g) titre de formation requis (art. 9) 200 à 600 F (17)
+- h) réclamation, opposition ou demande en reconsidération en rapport avec les examens du titre de formation requis 200 à 400 F (17)
 
 2 La limite maximale fixée à l’alinéa 1 est adaptée à l’évolution du coût de la vie, calculée à partir de la date d’entrée en vigueur de la présente loi, selon l’indice genevois des prix à la consommation.
 
 #### Art. 77 Perception <a id="art-77"></a>
 
-1 Le département est habilité à percevoir les émoluments dès le dépôt de la requête et à différer l’examen de celle-ci en cas de non-paiement. 2 L’émolument dû en vue de l’obtention du certificat de capacité peut être perçu lors de l’inscription aux examens. 3 Les émoluments restent acquis ou dus au département en cas de refus de l’autorisation, ou de retrait de la requête, en cas d’échec aux examens du certificat de capacité ou de désistement tardif.
+1 Le département est habilité à percevoir les émoluments dès le dépôt de la requête et à différer l’examen de celle-ci en cas de non-paiement. 2 L'émolument dû en vue de l'obtention du titre de formation requis peut être perçu lors de l'inscription aux examens. (17) 3 Les émoluments restent acquis ou dus au département en cas de refus de l'autorisation, ou de retrait de la requête, en cas d'échec aux examens du titre de formation requis ou de désistement tardif.(17)
 
 ### Chapitre II Taxes
 
 #### Art. 78 Principe <a id="art-78"></a>
 
-1 L’exploitant d’un café-restaurant, d’une cantine, d’un cercle, d’un club sportif, d’un dancing, d’un cabaret-dancing, d’une buvette permanente, d’un hôtel, d’une résidence ou d’un camping est tenu de payer une taxe annuelle au département. 2 La taxe est exigible dès le 1 er janvier pour l’année civile en cours. Elle est perçue auprès de la personne autorisée à exploiter l’établissement à cette date. Toutefois, lorsque l’exploitant est salarié du propriétaire du fonds de commerce, ce dernier répond solidairement du paiement de la taxe.(4) 3 En cas d’ouverture d’un nouvel établissement en cours d’année, la taxe est calculée au prorata du nombre de mois entiers restant à courir depuis le commencement de l’exploitation jusqu’à la fin de l’année civile en cours. Elle est exigible dès le premier jour du mois suivant l’ouverture de l’établissement, et est perçue auprès de la personne autorisée à l’exploiter à cette date. 4 En cas de fermeture définitive d’un établissement en cours d’année, le département rembourse la part de la taxe calculée au prorata du nombre de mois entiers courus depuis la fermeture de l’établissement jusqu’à la fin de l’année civile à la personne qui a payé la taxe. Le remboursement intervient sans intérêts.
+1 L'exploitant propriétaire d'un café-restaurant, d'une cantine, d'un cercle, d'un club sportif, d'un dancing, d'un cabaret-dancing, d'une buvette permanente, d'un hôtel, d'une résidence ou d'un camping est tenu de payer une taxe annuelle au département. Lorsque l'exploitant n'est pas le propriétaire de l'établissement, tous deux répondent solidairement du paiement de la taxe.(17) 2 La taxe est exigible dès le 1 er janvier pour l'année civile en cours.(17) 3 En cas d'ouverture d'un nouvel établissement en cours d'année, la taxe est calculée au prorata du nombre de mois entiers restant à courir depuis le commencement de l'exploitation jusqu'à la fin de l'année civile en cours. Elle est exigible dès le premier jour du mois suivant l'ouverture de l'établissement.(17) 4 En cas de fermeture définitive d’un établissement en cours d’année, le département rembourse la part de la taxe calculée au prorata du nombre de mois entiers courus depuis la fermeture de l’établissement jusqu’à la fin de l’année civile à la personne qui a payé la taxe. Le remboursement intervient sans intérêts.
 
 #### Art. 79 Montant <a id="art-79"></a>
 
-1 Le montant de la taxe annuelle est fixé par le règlement d’exécution dans les limites suivantes en fonction de la surface utile des établissements voués à la restauration et au débit de boissons et de la capacité d’hébergement des établissements voués à l’hébergement :
-
-A Cafés-restaurants 400 à 4 000 F
+1 Le montant de la taxe annuelle est fixé par le règlement d’exécution dans les limites suivantes en fonction de la surface utile des établissements voués à la restauration et au débit de boissons et de la capacité d’hébergement des établissements voués à l’hébergement : A Cafés-restaurants
 
 B Cantines 100 à 2 000 F
 
-C Cercles 200 à 2 000 F D Clubs sportifs 400 à 4 000 F
+C Cercles 200 à 2 000 F
 
-F Dancings
+D Clubs sportifs
 
-G Cabarets-dancings
+F Dancings 600 à 6 000 F
+
+G Cabarets-dancings 600 à 6 000 F
 
 H Buvettes permanentes 200 à 2 000 F
 
@@ -565,7 +566,7 @@ Le Conseil d’Etat fixe la date de l’entrée en vigueur de la présente loi.
 
 1 Dès l’entrée en vigueur de la présente loi, le département examine le statut de tous les établissements existants soumis à celle-ci. Il est habilité à édicter les directives propres à régulariser leur situation. 2 Il renouvelle les autorisations d’exploiter sur la base des dispositions de la présente loi. Si les conditions d’octroi de l’autorisation d’exploiter ne sont pas remplies, il impartit un délai raisonnable à l’exploitant et, au besoin, au propriétaire de l’établissement, pour qu’il soit remédié à cette situation. Il statue à l’expiration du délai fixé, qui peut toutefois être prolongé si les circonstances le justifient. 3 Dans l’intervalle, les personnes au bénéfice d’une autorisation d’exploiter délivrée sur la base de l’ancienne législation peuvent poursuivre l’exploitation de leur établissement. Elles sont néanmoins tenues de respecter les obligations imposées par la présente loi pour l’exploitation de leur établissement. 4 (4) 5 (4) 6 Il peut être introduit une réclamation auprès du département contre les décisions que ce dernier prend en application des présentes dispositions transitoires. La réclamation est formée par écrit, avec indication des motifs ainsi que des moyens de preuves éventuels, dans le délai de 30 jours dès la notification de la décision. L’article 80 est applicable à la décision prise par le département. 7 Le département accorde la licence d’alcool aux dancings sans alcool qui existaient le 1 er janvier 1989 et qui sont toujours exploités.(4)
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+## Historique
 
 17.12.1987 01.01.1989
 
@@ -598,4 +599,10 @@ n.t. : 43, 48; n. : 4/3, 8A, 20A; 01.01.1997 n.t. : 2, 6/1, 15/3, 27, 54, 67/1, 
 | 14. n.t. : 5/2, 7/2a | 24.01.2008 | 01.07.2008 |
 | 15. a. : 49/1c | 27.08.2009 | 01.01.2011 |
 | 16. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 18.05.2010 | 18.05.2010 |
-| 17. n.t. : 4/3 | 18.03.2011 | 16.06.2011 |
+| 17. n.t. : 4/3; | 18.03.2011 | 16.06.2011 |
+| n. : 5/1h, 49/1c, 76/1h; | 01.01.2012 |
+
+n.t. : 3/1c, 4/1, 4/2, 5/1 phr. 1, 5/1a, 5/1c, 5/2, 7/2b, chap. III du titre I, 9, 10, 11, 12, 13, 18/A, 23/2, 29/2, 48/1, 49/1a, 49/3, 73, 75, 76/1g, 77/2, 77/3, 78/1, 78/2, 78/3; a. : 59/3, 62/3
+
+| 18. n. : 3/3 | 10.06.2011 | 30.08.2011 |
+|---|---|---|
