@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [413.10](413.10%20Loi%20fixant%20la%20contribution%20des%20communes%20du%20si%C3%A8ge%20des%20coll%C3%A8ges%20et%20%C3%A9tablissements%20cantonaux.md) | Loi fixant la contribution des communes du siège des collèges et établissements cantonaux |  | 1965-11-12 | 1965-11-12 |
+| [413.10](413.10%20Loi%20fixant%20la%20contribution%20des%20communes%20du%20si%C3%A8ge%20des%20coll%C3%A8ges%20et%20%C3%A9tablissements%20cantonaux.md) | Loi fixant la contribution des communes du siège des collèges et établissements cantonaux |  | 1965-11-12 | 2012-01-01 |
 | [413.100](413.100%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20concernant%20les%20%C3%A9tablissements%20de%20l%27enseignement%20secondaire%20du%20deuxi%C3%A8me%20degr%C3%A9.md) | Règlement général concernant les établissements de l'enseignement secondaire du deuxième degré |  | 2003-01-01 | 2003-01-01 |
 | [413.101](413.101%20R%C3%A8glement%20concernant%20l%27organisation%20des%20coll%C3%A8ges%20cantonaux.md) | Règlement concernant l'organisation des collèges cantonaux |  | 1974-09-01 | 1974-09-01 |
 | [413.105](413.105%20R%C3%A8glement%20de%20la%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%20option%20p%C3%A9dagogie%20du%20canton%20du%20Valais%20%28RMSOP%29.md) | Règlement de la maturité spécialisée option pédagogie du canton du Valais | RMSOP | 2011-08-01 | 2011-08-01 |
