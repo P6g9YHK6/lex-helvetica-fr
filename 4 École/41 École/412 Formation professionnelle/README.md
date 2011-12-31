@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 181](https://img.shields.io/badge/Actes-181-A3261F)
+![Actes: 182](https://img.shields.io/badge/Actes-182-A3261F)
 
 ## Actes
 
@@ -181,6 +181,7 @@
 | [412.101.221.75](412.101.221.75%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-monteuse%E2%80%A6%20%28AFP%29%20%282011%29.md) | Ordonnance du SEFRI du 4 novembre 2011 sur la formation professionnelle initiale d'aide-monteuse frigoriste/aide-monteur frigoriste avec attestation fédérale de formation professionnelle (AFP) |  | 2012-01-01 | 2012-01-01 ([RO 2011 6115](https://fedlex.data.admin.ch/eli/oc/2011/848)) |
 | [412.101.221.76](412.101.221.76%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27horticultrice-horticulteur%20avec%E2%80%A6%20%28CFC%29%20%282011%29.md) | Ordonnance du SEFRI du 31 octobre 2011 sur la formation professionnelle initiale d'horticultrice/horticulteur avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 6117](https://fedlex.data.admin.ch/eli/oc/2011/849)) |
 | [412.101.221.77](412.101.221.77%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27horticultrice-horticulteur%20avec%E2%80%A6%20%28AFP%29%20%282011%29.md) | Ordonnance du SEFRI du 31 octobre 2011 sur la formation professionnelle initiale d'horticultrice/horticulteur avec attestation fédérale de formation professionnelle (AFP) |  | 2012-01-01 | 2012-01-01 ([RO 2011 6119](https://fedlex.data.admin.ch/eli/oc/2011/850)) |
+| [412.101.221.78](412.101.221.78%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20monteuse%20frigoriste-monteur%E2%80%A6%20%28CFC%29%20%282011%29.md) | Ordonnance du SEFRI du 4 novembre 2011 sur la formation professionnelle initiale de monteuse frigoriste/monteur frigoriste avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 6121](https://fedlex.data.admin.ch/eli/oc/2011/851)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6%20%282006%29.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29%20%282005%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2010-11-01 ([RO 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29%20%282009%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2009-08-01 ([RO 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
