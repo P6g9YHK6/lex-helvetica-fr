@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [832.71](832.71%20Loi%20cantonale%20sur%20les%20allocations%20familiales%20%28LCAFam%29.md) | Loi cantonale sur les allocations familiales | LCAFam | 2006-04-01 | 2009-01-01 |
+| [832.71](832.71%20Loi%20cantonale%20sur%20les%20allocations%20familiales%20%28LCAFam%29.md) | Loi cantonale sur les allocations familiales | LCAFam | 2006-04-01 | 2012-01-01 |
 | [832.711](832.711%20Ordonnance%20cantonale%20sur%20les%20allocations%20familiales%20%28OCAFam%29.md) | Ordonnance cantonale sur les allocations familiales | OCAFam | 2006-01-01 | 2011-01-01 |

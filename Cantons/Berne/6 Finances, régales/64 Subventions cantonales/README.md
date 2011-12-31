@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [641.1](641.1%20Loi%20sur%20les%20subventions%20cantonales%20%28LCSu%29.md) | Loi sur les subventions cantonales | LCSu | 2006-08-01 | 2010-01-01 |
+| [641.1](641.1%20Loi%20sur%20les%20subventions%20cantonales%20%28LCSu%29.md) | Loi sur les subventions cantonales | LCSu | 2006-08-01 | 2012-01-01 |
 | [641.111](641.111%20Ordonnance%20sur%20les%20subventions%20cantonales%20%28OCSu%29.md) | Ordonnance sur les subventions cantonales | OCSu | 2005-01-01 | 2005-01-01 |
