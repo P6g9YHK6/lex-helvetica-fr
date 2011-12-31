@@ -3,23 +3,19 @@ sr: "711"
 title: "Loi fédérale du 20 juin 1930 sur l'expropriation (LEx)"
 short: "LEx"
 eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723/20080801/fr"
-version_date: "2008-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/47/689_701_723/20120101/fr"
+version_date: "2012-01-01"
 type: "Loi fédérale"
 adopted: "1930-06-20"
 in_force_since: "1932-01-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶
-
-<br>
-
 # Loi fédérale <br>sur l’expropriation
 
-(LEx[^preface-2])
+(LEx[^preface-1])
 
-du 20 juin 1930 (Etat le 1er août 2008)
+du 20 juin 1930 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -27,10 +23,9 @@ vu les art. 22ter et 23 de la constitution[^preamble-1],[^preamble-2] <br>vu le 
 
 arrête:
 
-[^preface-1]: ¶ RO 47 701 et RS 4 1173
-[^preface-2]: Abréviation introduite par le ch. I 5 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF 1998 2221).
+[^preface-1]: Abréviation introduite par le ch. I 5 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^preamble-1]: [RS 1 3; RO 1969 1265]. Aux dispositions mentionnées correspondent actuellement les art. 26, 36 et 81 de la Constitution du 18 avril 1999 (RS 101).
-[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 [^preamble-3]: FF 1926 II 1
 
 ## Chapitre I Le droit d’expropriation
@@ -64,7 +59,7 @@ La Confédération peut exercer elle-même le droit d’expropriation ou le conf
 
 <sup>3</sup> Si, dans le cas prévu à l’al. 2, le droit d’expropriation doit être expressément conféré à des tiers, le département compétent en l’espèce décide. Est réservée, lorsqu’il s’agit de concessions, l’attribution du droit d’expropriation par l’autorité accordant la concession.[^art_3-1]
 
-[^art_3-1]: Introduit par le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_3-1]: Introduit par le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 ### III. Etendue
 
@@ -78,7 +73,7 @@ Le droit d’expropriation peut être exercé:
 - d. [^art_4-1] pour la mise en oeuvre des mesures de protection, de reconstitution ou de remplacement prises dans le cadre de la réalisation d’un ouvrage conformément aux dispositions fédérales sur la protection de l’environnement, de la nature et du paysage;
 - e. [^art_4-2] pour l’exécution des mesures nécessaires au remplacement en nature de droits expropriés ou à la sauvegarde d’intérêts publics.
 
-[^art_4-1]: Nouvelle teneur selon le ch. I 5 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF 1998 2221).
+[^art_4-1]: Nouvelle teneur selon le ch. I 5 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^art_4-2]: Anciennement let. d.
 
 ### IV. Objet
@@ -159,7 +154,7 @@ Les droits sur les fontaines, sources et cours d’eau indispensables à un imme
 
 <sup>2</sup> Il doit former la demande d’extension aux débats sur l’estimation en exigeant une double estimation (art. 71); en cas de recours devant le Tribunal administratif fédéral contre la décision de la commission d’estimation relative à l’expropriation partielle, la demande d’extension peut aussi être formée conjointement. L’expropriant est tenu de déclarer, dans le délai de 20 jours à compter de la fixation définitive de l’indemnité, s’il opte pour l’expropriation partielle ou pour l’expropriation totale.[^art_13-1]
 
-[^art_13-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_13-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 ### VII. Renonciation à l’expropriation
 
@@ -179,8 +174,8 @@ Les droits sur les fontaines, sources et cours d’eau indispensables à un imme
 
 <sup>2</sup> Le dommage résultant de ces actes préparatoires donne lieu à une indemnité pleine et entière que l’autorité désignée par le gouvernement cantonal fixe souverainement, aux frais de l’expropriant. Le Conseil fédéral règle la procédure.[^art_15-2]
 
-[^art_15-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
-[^art_15-2]: Nouvelle teneur de la phrase selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_15-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
+[^art_15-2]: Nouvelle teneur de la phrase selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 ## Chapitre II Indemnité
 
@@ -232,8 +227,8 @@ Doivent être pris en considération, pour la fixation de l’indemnité, tous p
 
 <sup>4</sup> Si l’indemnité définitive dépasse le montant déjà versé, la différence portera intérêt au taux usuel dès l’acquisition de la propriété jusqu’au moment du paiement. Un montant perçu en trop devra être remboursé.
 
-[^art_19bis-1]: Introduit par le ch. I de la LF du 18 mars l971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022). Voir aussi le ch. II de cette dernière loi (RS 711 in fine, disp. fin. mod. 18 mars 1971).
-[^art_19bis-2]: Nouvelle teneur de la phrase selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_19bis-1]: Introduit par le ch. I de la LF du 18 mars l971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022). Voir aussi le ch. II de cette dernière loi (RS 711 in fine, disp. fin. mod. 18 mars 1971).
+[^art_19bis-2]: Nouvelle teneur de la phrase selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 #### 1bis Estimation en général
 
@@ -333,7 +328,7 @@ Les modifications de l’état des lieux nécessitées par l’ouvrage sont marq
 
 <sup>5</sup> Lorsqu’il s’agit d’installations électriques à fort courant, le président de la commission d’estimation communique à l’Inspectorat fédéral des installations à fort courant[^art_29-1] les plans destinés à être déposés dans les communes.
 
-[^art_29-1]: Actuellement «Inspection fédérale des installations à courant fort» [art. 35 ch. VII de la LF du 26 mars 1914 sur l’organisation de l’administration fédérale, dans la teneur du 14 déc. 1962 – RS 1 243; RO 1963 383 let. A].
+[^art_29-1]: Actuellement «Inspection fédérale des installations à courant fort».
 
 ### IV. Avis
 
@@ -461,7 +456,7 @@ Si l’exproprié a été, sans faute de sa part, empêché de produire dans le 
 - a. dans le cas de l’al. 1, let. a, dans le délai de trente jours depuis la cessation de l’empêchement ou dès la date où l’intéressé a eu connaissance de l’existence de son droit, et,
 - b. dans le cas de l’al. 1, let. b, dans le délai de six mois dès la date où l’intéressé a eu connaissance de la prétention élevée à son égard, de l’atteinte portée à son droit ou du dommage qu’il subit.
 
-[^art_41-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_41-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 ### VII. Ban d’expropriation
 
@@ -471,19 +466,21 @@ Si l’exproprié a été, sans faute de sa part, empêché de produire dans le 
 
 A partir du dépôt public des plans et, dans la procédure abrégée, dès la remise de l’avis à l’exproprié, il n’est plus permis à celui-ci de faire, sans le consentement de l’expropriant, des actes de disposition, de droit ou de fait, susceptibles de rendre l’expropriation plus onéreuse.
 
-#### 2. Annotation de la restriction
+#### 2. Mention d’une restriction du droit d’aliéner
 
 ##### Art. 43 <a id="art-43"></a>
 
-<sup>1</sup> Moyennant production d’une attestation de la municipalité constatant que les plans ont été déposés, l’expropriant peut faire annoter au registre foncier une restriction du droit de disposition.
+<sup>1</sup> Moyennant production d’une attestation de la municipalité constatant que les plans ont été déposés, l’expropriant peut faire annoter au registre foncier une restriction du droit de disposition.[^art_43-1]
 
 <sup>2</sup> Dans la procédure abrégée, il suffit de l’attestation que l’exproprié a été avisé.
+
+[^art_43-1]: Nouvelle teneur selon le ch. II 5 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
 
 #### 3. Obligation de réparer le <br>dommage
 
 ##### Art. 44 <a id="art-44"></a>
 
-<sup>1</sup> L’expropriant est tenu de réparer intégralement le dommage résultant du ban d’expropriation.
+<sup>1</sup> Moyennant la production d’une attestation de la municipalité constatant que les plans ont été déposés, l’expropriant peut faire mentionner au registre foncier une restriction du droit d’aliéner.
 
 <sup>2</sup> Il est statué sur l’existence et l’importance du dommage en même temps que sur l’indemnité d’expropriation.
 
@@ -505,7 +502,7 @@ A partir du dépôt public des plans et, dans la procédure abrégée, dès la r
 
 <sup>4</sup> …[^art_45-2]
 
-[^art_45-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_45-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 [^art_45-2]: Abrogé par le ch. I de la LF du 18 mars 1971 (RO 1972 916; FF 1970 I 1022).
 
 #### 2. ...
@@ -544,7 +541,7 @@ Il est dressé un procès-verbal de l’audience de conciliation. Ce procès-ver
 
 Le président de la commission d’estimation renvoie au département compétent en l’espèce, le cas échéant avec son préavis, les oppositions et les réclamations fondées sur les art. 7 à 10, qui demeurent litigieuses.
 
-[^art_50-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_50-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 #### 2. Modifications du plan
 
@@ -558,7 +555,7 @@ Lorsqu’il est à prévoir que certaines oppositions amèneront de notables mod
 
 Si la procédure de conciliation n’aboutit pas à la liquidation amiable d’une opposition ou d’une réclamation fondée sur les art. 7 à 10, la commission d’estimation continue, dans la mesure du possible, la procédure sur les indemnités y relatives.
 
-[^art_52-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_52-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 #### 4. Effets
 
@@ -578,7 +575,7 @@ Si la procédure de conciliation n’aboutit pas à la liquidation amiable d’u
 
 ## Chapitre V Prononcé rendu sur opposition[^chapitre_vprononcé_rendu_sur_opposition-1]
 
-[^chapitre_vprononcé_rendu_sur_opposition-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^chapitre_vprononcé_rendu_sur_opposition-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 ### I. Prononcé
 
@@ -588,7 +585,7 @@ Si la procédure de conciliation n’aboutit pas à la liquidation amiable d’u
 
 <sup>2</sup> Dans l’expropriation au profit d’ouvrages hydrauliques, il appartient à l’autorité cantonale compétente en vertu de l’art. 46, al. 2, de la loi fédérale du 22 décembre 1916 sur l’utilisation des forces hydrauliques[^art_55-2], ou au département fédéral compétent en l’espèce de statuer.
 
-[^art_55-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_55-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 [^art_55-2]: RS 721.80
 
 ### II. Nouvelle production de plans
@@ -597,7 +594,7 @@ Si la procédure de conciliation n’aboutit pas à la liquidation amiable d’u
 
 Si la liquidation des oppositions par une décision passée en force a pour effet que les plans doivent être modifiés, l’expropriant est tenu soit de déposer immédiatement les plans, soit de les porter sans retard à la connaissance des intéressés conformément à l’art. 34, à moins qu’il ne s’agisse que de modifications n’imposant pas de nouvelles charges aux expropriés ou à des tiers.
 
-[^art_56-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_56-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 ## Chapitre VI Estimation
 
@@ -613,7 +610,7 @@ A défaut d’entente sur les indemnités, la procédure d’estimation est ouve
 
 Par voie d’ordonnance, le Conseil fédéral répartit le territoire de la Confédération en arrondissements d’estimation.
 
-[^art_58-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_58-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 ### III. Commissions d’estimation
 
@@ -630,8 +627,8 @@ Par voie d’ordonnance, le Conseil fédéral répartit le territoire de la Conf
 <sup>2</sup> Les membres de la commission nommés par le Conseil fédéral et par les gouvernements des cantons doivent appartenir à différents groupes de professions et avoir les connaissances nécessaires en matière d’estimation.
 
 [^art_59-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
-[^art_59-2]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-[^art_59-3]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_59-2]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^art_59-3]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 #### 2. Formation
 
@@ -646,7 +643,7 @@ Par voie d’ordonnance, le Conseil fédéral répartit le territoire de la Conf
 <sup>4</sup> Si les parties se déclarent d’accord, le président de la commission d’estimation ou le suppléant qu’il a désigné statue à la suite de l’audience de conciliation sans la participation des autres membres. Le recours (art. 77 ss) est réservé.[^art_60-2]
 
 [^art_60-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
-[^art_60-2]: Nouvelle teneur de la phrase selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_60-2]: Nouvelle teneur de la phrase selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 #### 3. Durée des fonctions; <br>responsabilité
 
@@ -654,8 +651,8 @@ Par voie d’ordonnance, le Conseil fédéral répartit le territoire de la Conf
 
 Les présidents, leurs suppléants et les membres des commissions d’estimation sont nommés pour une période de fonction de six ans, qui coïncide avec celle des membres du Tribunal administratif fédéral.[^art_61-2] Les dispositions de la législation fédérale sur la responsabilité civile et pénale des autorités et fonctionnaires de la Confédération leur sont applicables, ainsi qu’au secrétaire auquel fait appel la commission.
 
-[^art_61-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
-[^art_61-2]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_61-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
+[^art_61-2]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 #### 4. Récusation
 
@@ -663,7 +660,7 @@ Les présidents, leurs suppléants et les membres des commissions d’estimation
 
 Les présidents, leurs suppléants et les membres des commissions sont soumis, quant à la récusation, aux mêmes règles que les membres du Tribunal fédéral. Les contestations sont tranchées en première instance par la commission, en l’absence des membres touchés.
 
-[^art_62-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_62-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 #### 5. Surveillance
 
@@ -673,7 +670,7 @@ Les présidents, leurs suppléants et les membres des commissions sont soumis, q
 
 <sup>2</sup> Le Conseil fédéral édicte les dispositions d’exécution sur la procédure à suivre.
 
-[^art_63-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_63-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 #### 6. Compétence
 
@@ -696,9 +693,9 @@ Les présidents, leurs suppléants et les membres des commissions sont soumis, q
 
 <sup>2</sup> La commission statue elle-même sur sa compétence[^art_64-3]
 
-[^art_64-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
-[^art_64-2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
-[^art_64-3]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_64-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
+[^art_64-2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
+[^art_64-3]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 ##### b. Territoriale
 
@@ -708,7 +705,7 @@ Les présidents, leurs suppléants et les membres des commissions sont soumis, q
 
 <sup>2</sup> A la requête de l’une des parties ou du président d’une commission d’estimation, le Tribunal administratif fédéral peut exceptionnellement charger une commission de statuer sur des expropriations hors de son arrondissement, lorsque cette extension de compétence permet d’obtenir une estimation uniforme ou d’éviter des frais.[^art_65-1]
 
-[^art_65-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_65-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 ### IV. Procédure
 
@@ -739,7 +736,7 @@ La commission d’estimation est convoquée par son président:
 
 <sup>2</sup> Avant que des décisions particulièrement difficiles ne soient prises, le président peut ordonner un nouvel échange d’écritures.[^art_68-1]
 
-[^art_68-1]: Introduit par le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_68-1]: Introduit par le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 #### 4. Droits <br>contestés
 
@@ -749,7 +746,7 @@ La commission d’estimation est convoquée par son président:
 
 <sup>2</sup> Les parties peuvent toutefois, par une déclaration expresse, attribuer le jugement de la contestation à la commission. Le recours contre la décision de celle-ci est réservé (art. 77 ss).[^art_69-1]
 
-[^art_69-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_69-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 #### 5. Double <br>estimation
 
@@ -808,11 +805,11 @@ Lorsque l’extension de l’expropriation est demandée, la commission d’esti
 
 En tant que la décision de la commission d’estimation ne fait pas l’objet d’un recours, elle a le même effet qu’un arrêt entré en force du Tribunal administratif fédéral; elle peut être attaquée par les mêmes voies de droit.
 
-[^art_75-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_75-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 ## Chapitre VIbis Envoi en possession anticipé[^chapitre_vibisenvoi_en_possession_antici-1]
 
-[^chapitre_vibisenvoi_en_possession_antici-1]: Introduit par le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^chapitre_vibisenvoi_en_possession_antici-1]: Introduit par le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 ### Conditions, compétence, procédure
 
@@ -830,13 +827,13 @@ En tant que la décision de la commission d’estimation ne fait pas l’objet d
 
 <sup>6</sup> …[^art_76-3]
 
-[^art_76-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
-[^art_76-2]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-[^art_76-3]: Abrogé par le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+[^art_76-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
+[^art_76-2]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^art_76-3]: Abrogé par le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 ## Chapitre VII Recours[^chapitre_viirecours-1]
 
-[^chapitre_viirecours-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^chapitre_viirecours-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 ### I. Principe
 
@@ -848,7 +845,7 @@ En tant que la décision de la commission d’estimation ne fait pas l’objet d
 
 <sup>3</sup> De nouvelles conclusions sont recevables dans la procédure devant le Tribunal administratif fédéral contre des décisions relatives à la fixation de l’indemnité s’il est établi qu’elles ne pouvaient être prises devant la commission.
 
-[^art_77-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_77-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^art_77-2]: RS 173.32
 
 ### II. Qualité pour recourir; recours joint
@@ -859,14 +856,14 @@ En tant que la décision de la commission d’estimation ne fait pas l’objet d
 
 <sup>2</sup> La partie adverse peut, dans le délai de dix jours à compter de la réception du recours par le Tribunal administratif fédéral, se joindre à ce recours et prendre des conclusions comme si elle avait formé un recours indépendant.[^art_78-1] Ces conclusions doivent être motivées. Lorsque le recours principal est retiré ou qu’il est déclaré irrecevable, le recours joint devient caduc.[^art_78-2]
 
-[^art_78-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-[^art_78-2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_78-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^art_78-2]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 ### III. ...
 
 #### Art. 79[^art_79-1] <a id="art-79"></a>
 
-[^art_79-1]: Abrogé par le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+[^art_79-1]: Abrogé par le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 ### IV. Commission supérieure d’estimation
 
@@ -878,8 +875,8 @@ En tant que la décision de la commission d’estimation ne fait pas l’objet d
 
 <sup>2</sup> Les art. 61 et 62 sont applicables aux membres de la Commission supérieure d’estimation. En cas de contestation, la compétence de statuer sur la demande de récusation appartient au Tribunal administratif fédéral ou, pour la procédure de recours devant le Tribunal fédéral, à ce dernier.[^art_80-2]
 
-[^art_80-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-[^art_80-2]: Nouvelle teneur de la phrase selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_80-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^art_80-2]: Nouvelle teneur de la phrase selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 #### 2. Séances <br>plénières
 
@@ -887,7 +884,7 @@ En tant que la décision de la commission d’estimation ne fait pas l’objet d
 
 Le Tribunal administratif fédéral peut, sous la présidence de l’un de ses juges, convoquer la Commission supérieure d’estimation en séance plénière en vue de la discussion de principes généraux applicables aux estimations.
 
-[^art_81-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_81-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 #### 3. Coopération en cas de recours
 
@@ -921,7 +918,7 @@ Le Tribunal administratif fédéral peut, sous la présidence de l’un de ses j
 
 <sup>2</sup> La qualité pour recourir est régie par l’art. 78, al. 1. Au surplus, la procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral.
 
-[^art_87-1]: Abrogé par le ch. I de la LF du 18 mars 1971 (RO 1972 916; FF 1970 I 1022). Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_87-1]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^art_87-2]: RS 173.110
 
 ## Chapitre VIII Exécution
@@ -962,7 +959,7 @@ Le Tribunal administratif fédéral peut, sous la présidence de l’un de ses j
 
 <sup>2</sup> Le paiement a les mêmes effets dans les cas où l’indemnité a été fixée par un accord après l’ouverture de la procédure d’expropriation.
 
-[^art_91-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_91-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 ### III. Impôts et émoluments
 
@@ -977,6 +974,10 @@ Il ne peut être réclamé des droits de mutation pour le transfert de la propri
 <sup>1</sup> L’expropriant peut exiger que l’acquisition de propriété résultant de l’expropriation soit inscrite au registre foncier immédiatement après le versement reconnu valable de l’indemnité et la mensuration nécessaire.
 
 <sup>2</sup> A la requête de l’expropriant et à la condition que celui-ci justifie d’un intérêt et fournisse des sûretés suffisantes pour l’exécution de ses prestations, le président de la commission d’estimation peut autoriser l’inscription avant la mensuration définitive.
+
+<sup>3</sup> A la requête de l’expropriant, la commission d’estimation ordonne que le versement d’une indemnité résultant de l’expropriation de droits de voisinage soit mentionné au registre foncier.[^art_93-1]
+
+[^art_93-1]: Introduit par le ch. II 5 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015).
 
 ### V. Répartition
 
@@ -1002,7 +1003,7 @@ Il ne peut être réclamé des droits de mutation pour le transfert de la propri
 
 <sup>4</sup> Les cantons répondent vis-à-vis des lésés, en conformité de l’art. 955 du code civil suisse[^art_95-2], du dommage résultant de la violation des prescriptions légales.
 
-[^art_95-1]: Nouvelle teneur selon le ch. II 28 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
+[^art_95-1]: Nouvelle teneur selon le ch. II 28 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
 [^art_95-2]: RS 210
 
 ##### b. Sommation de produire
@@ -1071,7 +1072,7 @@ Les indemnités payées pour l’extinction de servitudes sont attribuées aux t
 
 <sup>2</sup> En cas d’extension de l’expropriation conformément aux art. 12 et 13, le droit d’exiger la rétrocession n’existe que si ses conditions sont remplies à l’égard de l’objet exproprié en son entier et il ne peut s’exercer que pour la totalité.
 
-[^art_102-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_102-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 ### II. Ayants droit
 
@@ -1115,8 +1116,8 @@ Celui qui exige la rétrocession est tenu de s’acquitter dans le délai de tro
 
 Lorsque le droit d’exiger la rétrocession est contesté ou que les parties ne peuvent s’entendre sur le montant de la contreprestation, la commission d’estimation tranche. ...[^art_108-2]
 
-[^art_108-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
-[^art_108-2]: Phrase abrogée par le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+[^art_108-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
+[^art_108-2]: Phrase abrogée par le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 ## Chapitre X Dispositions diverses
 
@@ -1130,7 +1131,7 @@ Lorsque le droit d’exiger la rétrocession est contesté ou que les parties ne
 
 <sup>3</sup> Lorsqu’elles concernent des organisations ayant qualité pour recourir en vertu de la législation sur la protection de la nature et du paysage, sur les chemins pour piétons et les chemins de randonnée pédestre ou sur la protection de l’environnement, les publications sont insérées dans la Feuille fédérale ou dans la Feuille officielle cantonale.[^art_109-1]
 
-[^art_109-1]: Introduit par le ch. II 3 de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214 224; FF 1991 III 1137).
+[^art_109-1]: Introduit par le ch. II 3 de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214; FF 1991 III 1137).
 
 ### II. Délais
 
@@ -1138,7 +1139,7 @@ Lorsque le droit d’exiger la rétrocession est contesté ou que les parties ne
 
 Les délais prévus dans la procédure devant les commissions d’estimation se déterminent selon les art. 20 à 24 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_110-2].
 
-[^art_110-1]: Abrogé par le ch. II al. 1 ch. 10 de la LF du 20 déc. 1968 modifiant l’OJ [RS 3 521 in fine, disp. fin. mod. 20 déc. 1968). Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_110-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 [^art_110-2]: RS 172.021
 
 ### III. Ecritures des parties
@@ -1147,7 +1148,7 @@ Les délais prévus dans la procédure devant les commissions d’estimation se 
 
 Les écritures destinées à la commission d’estimation, que prescrit la présente loi, doivent être pour le moins accompagnées du nombre de doubles à remettre aux parties adverses.
 
-[^art_111-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_111-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 ### IV. Dispense du timbre
 
@@ -1165,7 +1166,7 @@ Les pièces produites par les parties et celles émanant de la commission d’es
 
 <sup>2</sup> …[^art_113-1]
 
-[^art_113-1]: Abrogé par le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+[^art_113-1]: Abrogé par le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 #### 2. Répartition, compétence
 
@@ -1179,7 +1180,7 @@ Les pièces produites par les parties et celles émanant de la commission d’es
 
 <sup>4</sup> Dans la procédure d’opposition (art. 55), c’est le département compétent en l’espèce ou l’autorité cantonale compétente en vertu de l’art. 46, al. 2, de la loi fédérale du 22 décembre 1916 sur l’utilisation des forces hydrauliques[^art_114-3] qui statue. Lorsque la procédure de conciliation aboutit à la liquidation de l’opposition ou lorsque le président décide seul, il statue sur les frais; dans les autres cas, il appartient à la commission d’estimation de statuer.
 
-[^art_114-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_114-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 [^art_114-2]: RS 273
 [^art_114-3]: RS 721.80
 
@@ -1195,7 +1196,7 @@ Les pièces produites par les parties et celles émanant de la commission d’es
 
 <sup>4</sup> L’art. 114, al. 3 et 4, est applicable par analogie.
 
-[^art_115-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_115-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 
 #### 4. Dans la procédure devant le Tribunal administratif fédéral et le Tribunal fédéral
 
@@ -1207,11 +1208,11 @@ Les pièces produites par les parties et celles émanant de la commission d’es
 
 <sup>3</sup> Dans la procédure devant le Tribunal fédéral, la répartition des frais est régie par la loi du 17 juin 2005 sur le Tribunal fédéral[^art_116-4].[^art_116-5]
 
-[^art_116-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
-[^art_116-2]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_116-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
+[^art_116-2]: Nouvelle teneur selon le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^art_116-3]: RS 273
 [^art_116-4]: RS 173.110
-[^art_116-5]: Introduit par le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_116-5]: Introduit par le ch. 65 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 ### VI. Sûretés
 
@@ -1225,7 +1226,7 @@ Lorsque la partie expropriante est la Confédération, un canton ou une commune,
 
 Quiconque enlève, endommage ou déplace les signaux, jalons ou autres signes employés pour une mensuration, un piquetage ou un profilement établis en vue de l’expropriation d’après la présente loi, est passible d’une amende de 300 francs au maximum, à moins que l’acte commis ne soit frappé d’une peine plus sévère en vertu du code pénal suisse[^art_118-2].
 
-[^art_118-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916 926; FF 1970 I 1022).
+[^art_118-1]: Nouvelle teneur selon le ch. I de la LF du 18 mars 1971, en vigueur depuis le 1er août 1972 (RO 1972 916; FF 1970 I 1022).
 [^art_118-2]: RS 311.0
 
 ## Chapitre XI Dispositions transitoires et finales
@@ -1257,24 +1258,9 @@ Sont abrogés à partir de l’entrée en vigueur de la présente loi:
 
 #### Art. 121 <a id="art-121"></a>
 
-Dès l’entrée en vigueur de la présente loi, la loi fédérale du 24 juin 1902 concernant les installations électriques à faible et à fort courant[^art_121-1] est modifiée comme il suit:
+…[^art_121-1]
 
-- a. l’art. 43 est ainsi complété:[^art_121-2]
-- 2 ...
-- b. les art. 48, al. 2, dernière phr., 49 et 50, al. 2, auront la teneur suivante:[^art_121-3]
-- 2 ...
-- c. les art. 51 et 52 sont abrogés;
-- d. l’art. 53 aura la teneur suivante:[^art_121-4]
-- .. .
-- e. il est inséré un nouvel art. 53bis:[^art_121-5]
-- .. .
-- f. l’art. 54 est abrogé.
-
-[^art_121-1]: RS 734.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[^art_121-2]: Cet article a actuellement une nouvelle teneur.
-[^art_121-3]: Ces articles sont actuellement abrogés
-[^art_121-4]: Cet article est actuellement abrogé.
-[^art_121-5]: Cet article est actuellement abrogé.
+[^art_121-1]: Les mod. peuvent être consultés au RO 47 701
 
 ### IV. Entrée en vigueur
 
@@ -1288,7 +1274,7 @@ Dès l’entrée en vigueur de la présente loi, la loi fédérale du 24 juin 19
 
 Date de l’entrée en vigueur: 1er janvier 1932[^art_122-1]
 
-[^art_122-1]: ACF du 3 nov. 1931 (RO 47 734)
+[^art_122-1]: ACF du 3 nov. 1931
 
 ### Dispositions finales de la modification du 18 mars 1971[^dispositions_finales_de_la_modification_-1]
 
