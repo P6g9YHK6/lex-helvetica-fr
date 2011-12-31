@@ -4,7 +4,7 @@ nr: "J 4 06"
 title: "Loi sur le revenu déterminant le droit aux prestations sociales cantonales"
 short: "LRD"
 link: "https://www.lexfind.ch/fe/de/tol/31752"
-version_date: "2010-01-01"
+version_date: "2012-01-01"
 type: "Loi"
 in_force_since: "2007-01-01"
 source_format: "pdf"
@@ -123,16 +123,16 @@ Au sens de la présente loi, les termes ci-après ont la signification suivante 
 
 1 Les prestations catégorielles et de comblement doivent être demandées dans l'ordre suivant :
 
-- a) Les prestations catégorielles: 1° les subsides de l'assurance-maladie; 2° les allocations de logement et les subventions personnalisées HM (habitations mixtes); 3° les allocations familiales pour cas spéciaux.
-- b) Les prestations de comblement : 1° le revenu minimum cantonal d'aide sociale; 2° l'aide sociale.
+- a) les prestations catégorielles : 1° les subsides de l'assurance-maladie, 2° les allocations de logement et les subventions personnalisées HM (habitations mixtes), 3° les allocations familiales pour cas spéciaux, 4° les bourses et prêts d’études;(2)
+- b) les prestations de comblement : 1° le revenu minimum cantonal d'aide sociale, 2° l'aide sociale.
 
-2 Les prestations tarifaires comprennent notamment l'accès à un logement subventionné, la surtaxe, l'assistance juridique gratuite, les prestations de la clinique dentaire de la jeunesse, de l'école de médecine dentaire, de la fondation des services d'aide et de soins à domicile ou du service des loisirs. Elles sont calculées, respectivement attribuées, sur la base du revenu déterminant de l'intéressé, tel que défini par la présente loi, additionné des prestations catégorielles et de comblement obtenues, ainsi que, le cas échéant, des prestations fédérales et cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité. Elles peuvent être demandées en fonction de la situation et n'entrent pas dans le calcul du revenu déterminant.
+2 Les prestations tarifaires comprennent notamment l'accès à un logement subventionné, la surtaxe, l'assistance juridique gratuite, les prestations de la clinique dentaire de la jeunesse, de l'école de médecine dentaire, de l'Institution de maintien, d'aide et de soins à domicile ou du service des loisirs. Elles sont calculées, respectivement attribuées, sur la base du revenu déterminant de l'intéressé, tel que défini par la présente loi, additionné des prestations catégorielles et de comblement obtenues, ainsi que, le cas échéant, des prestations fédérales et cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité. Elles peuvent être demandées en fonction de la situation et n'entrent pas dans le calcul du revenu déterminant.(3)
 
 ## Chapitre IV Dispositions finales et transitoires
 
 ### Art. 14 Evaluation <a id="art-14"></a>
 
-1 Les effets de la présente loi sont évalués deux ans après son entrée en vigueur, puis tous les cinq ans par une instance extérieure désignée par le Conseil d’Etat. 2 L’évaluation porte notamment sur la possibilité d’étendre le champ d’application de la loi aux prestations provisoirement exclues en vertu de l’article 2 de la présente loi. Elle porte aussi sur les conséquences organisationnelles et financières d’une automatisation complète de l’octroi des prestations. 3 Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
+1 Les effets de la présente loi sont évalués deux ans après son entrée en vigueur, puis tous les 5 ans par une instance extérieure désignée par le Conseil d’Etat. 2 L’évaluation porte notamment sur la possibilité d’étendre le champ d’application de la loi aux prestations provisoirement exclues en vertu de l’article 2 de la présente loi. Elle porte aussi sur les conséquences organisationnelles et financières d’une automatisation complète de l’octroi des prestations. 3 Le Conseil d’Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
 
 ### Art. 15 Dispositions d'application <a id="art-15"></a>
 
@@ -158,3 +158,7 @@ Modifications :
 |---|---|---|
 
 n.t. : 3/1, 4/a, 4/b, 4/d, 4/e, 4/f, 4/g, 4/i, 4/j, 4/k, 4/l, 4/m, 4/n, 4/o, 4/p, 4/q, 5/a, 5/c, 5/d, 5/e, 5/f, 6 phr.1, 6/g, 7 phr. 1; a. : 7/a
+
+| 2. n. : 13/1a 4° | 17.12.2009 | 01.06.2012 |
+|---|---|---|
+| 3. n.t. : 13/2 | 18.03.2011 | 01.01.2012 |
