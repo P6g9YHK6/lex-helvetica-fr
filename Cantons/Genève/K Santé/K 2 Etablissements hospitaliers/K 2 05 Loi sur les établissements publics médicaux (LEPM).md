@@ -4,7 +4,7 @@ nr: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 short: "LEPM"
 link: "https://www.lexfind.ch/fe/de/tol/31598"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Loi"
 in_force_since: "2006-02-14"
 source_format: "pdf"
@@ -40,6 +40,10 @@ Les établissements publics médicaux (ci-après : établissements) sont les sui
 - c) prévention;
 - d) aide aux malades sur le plan social;
 - e) soins palliatifs dispensés aux patients selon une approche globale, intégrant notamment les aspects sociaux et psychologiques dans les soins. (23)
+
+#### Art. 2A(37) Contrats de prestations <a id="art-2a"></a>
+
+1 Chaque établissement conclut avec l’Etat un contrat de prestations d’une durée de 4 ans. 2 Ce contrat confère à l’établissement une autonomie de gestion accrue et assure des prestations de qualité au meilleur prix. Il contient notamment les prestations fournies par l'établissement, le plan financier pluriannuel et le montant des indemnités annuelles de fonctionnement et d'investissement de l'Etat. 3 L’indemnité annuelle d’investissement comprend le renouvellement et les nouveaux objets en matière d’équipements, d’équipements médicaux, d’équipements informatiques et d’entretien des bâtiments, à l’exclusion des nouvelles constructions immobilières qui font l’objet de projets de loi spécifiques. 4 Un projet de loi de financement pluriannuel, auquel est annexé le contrat de prestations entre l’Etat et l’établissement, y compris le montant des contributions financières de l’Etat qui sont fixées par tranche annuelle pour la durée totale du contrat, est soumis au Grand Conseil. L’adoption de la loi par le Grand Conseil porte ratification du contrat de prestations. 5 Le Conseil d’Etat peut décider de ne présenter qu’un seul projet de loi de financement pluriannuel pour les deux établissements.
 
 #### Art. 3(8) Fonctionnement des établissements <a id="art-3"></a>
 
@@ -136,7 +140,7 @@ Bénéficiaires(22) 1 En dérogation au principe énoncé à l’article 10, ali
 - a) du produit de la facturation des frais relatifs aux services dispensés;
 - b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (34);
 - c) des revenus du patrimoine;
-- d) d’une subvention d’exploitation et d’une subvention d’investissement fixées chaque année par le Grand Conseil dans le cadre de la loi sur les dépenses et les recettes du canton de Genève.
+- d) d’une indemnité de fonctionnement et d’une indemnité d’investissement déterminées par les contrats de prestations et octroyées par le Grand Conseil dans le cadre du vote du budget annuel.(37)
 
 ### Chapitre V Facturation et contentieux
 
@@ -218,11 +222,11 @@ La responsabilité des questions médicales incombe, sous l’autorité du direc
 - c) le responsable de l’administration;
 - d) un membre du personnel élu.
 
-#### Art. 21A bis(26) Médecins chefs de service <a id="art-21abis"></a>
+#### Art. 21B(36) Médecins chefs de service <a id="art-21b"></a>
 
-1 Les médecins chefs de service sont engagés par le conseil d'administration avec l'approbation du Conseil d'Etat, sous réserve des alinéas 3, 4, 5 et 6 ci-dessous. 2 Le règlement des services médicaux règle les modalités d'engagement en cas de promotion interne. 3 Les médecins chefs de service exerçant simultanément une fonction universitaire sont également soumis aux dispositions de la loi sur l’université, du 13 juin 2008; le règlement du Conseil d’Etat prévu par l’article 38 de cette loi institue une commission de coordination et d’arbitrage en cas de divergence entre le rectorat et le conseil d’administration.(31) 4 A titre exceptionnel et sur proposition du conseil d'administration des Hôpitaux universitaires de Genève, le Conseil d'Etat peut ratifier la nomination d'un chef de service hospitalier n'exerçant pas simultanément une fonction professorale lorsque, d'une part, la spécificité et le bon fonctionnement d'un service médical le requièrent et que, d'autre part, l'université n'envisage pas la création d'un poste professoral. 5 Les médecins chefs de service sont engagés pour un premier mandat de 3 ans. Durant cette période, chacune des parties peut mettre fin aux rapports de service, moyennant un préavis de 6 mois pour la fin d'un mois. La loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(35), du 4 décembre 1997, est applicable pour le surplus. 6 Les prestations des médecins chefs de service exerçant simultanément une fonction universitaire sont soumises à une procédure d'appréciation hospitalo-universitaire définie conjointement par les Hôpitaux universitaires de Genève et par l'université. 7 L'appréciation porte sur les aptitudes cliniques, pédagogiques, scientifiques, d'organisation et de gestion. 8 L'université est consultée par les Hôpitaux universitaires de Genève avant toute résiliation de rapports de service d'un médecin chef de service exerçant simultanément une fonction universitaire. 9 La cessation de l'activité professorale entraîne d'office celle de l'exercice des fonctions hospitalières correspondantes. 10 La cessation des fonctions hospitalières entraîne d'office celle de l'exercice des fonctions professorales correspondantes.
+1 Les médecins chefs de service sont engagés par le conseil d'administration des Hôpitaux universitaires de Genève et le recteur de l'Université de Genève. Le règlement sur la collaboration hospitalo-universitaire et le statut du corps professoral, du 19 janvier 2011, règle leur statut. 2 A titre exceptionnel, le conseil d'administration des Hôpitaux universitaires de Genève peut procéder seul à la nomination d'un chef de service hospitalier n'exerçant pas simultanément une fonction professorale lorsque, d'une part, la spécificité et le bon fonctionnement d'un service médical le requièrent et que, d'autre part, l'Université de Genève n'envisage pas la création d'un poste professoral.
 
-#### Art. 21B(19) Services d’appui <a id="art-21b"></a>
+#### Art. 21C(36) Services d’appui <a id="art-21c"></a>
 
 1 Les services d’appui assurent les prestations nécessaires au fonctionnement des départements médicaux. 2 Ils sont placés sous l’autorité de la direction générale au sens de l’article 20A, alinéa 1. 3 Dans leur organisation, les services d’appui comprennent un membre élu du personnel.
 
@@ -355,3 +359,9 @@ n.t. : 9/1, 9/9, 10A, 17; a. : chap. VIII, 17A-17E
 | 33. n. : (d. : 11/2 >> 11/3) 11/2 | 07.05.2010 | 06.07.2010 |
 | 34. n.t. : rectification selon 7C/1, B 2 05 (5/3, 12/2b) | 18.05.2010 | 18.05.2010 |
 | 35. n.t. : rectification selon 7C/1, B 2 05 (9/2, 21A bis/5) | 31.08.2010 | 31.08.2010 |
+| 36. n.t. : 21B (nouvelle numérotation de | 23.06.2011 | 30.08.2011 |
+
+21A bis, 21B >> 21C)
+
+| 37. n. : 2A; n.t. : 12/2d | 23.09.2011 | 01.01.2012 |
+|---|---|---|
