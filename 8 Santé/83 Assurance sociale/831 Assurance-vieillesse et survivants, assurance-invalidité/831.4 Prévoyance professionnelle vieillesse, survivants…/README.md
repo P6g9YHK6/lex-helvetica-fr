@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -16,7 +16,6 @@
 | [831.425.4](831.425.4%20Ordonnance%20du%20DFI%20concernant%20les%20tableaux%20de%20calcul%20de%20la%20prestation%20de%20sortie%20au%20sens%20de%20l%27art.%2022b%E2%80%A6.md) | Ordonnance du DFI du 24 novembre 1999 concernant les tableaux de calcul de la prestation de sortie au sens de l'art. 22<i>b</i> de la loi sur le libre passage |  | 2000-01-01 | 2000-01-01 ([RO 1999 3605](https://fedlex.data.admin.ch/eli/oc/1999/521)) |
 | [831.426.3](831.426.3%20Ordonnance%20sur%20l%27adaptation%20des%20rentes%20de%20survivants%20et%20d%27invalidit%C3%A9%20en%20cours%20%C3%A0%20l%27%C3%A9volution%20des%20prix.md) | Ordonnance du 16 septembre 1987 sur l'adaptation des rentes de survivants et d'invalidité en cours à l'évolution des prix |  | 1988-01-01 | 1992-01-01 ([RO 1992 1289](https://fedlex.data.admin.ch/eli/oc/1992/1289_1289_1289)) |
 | [831.432.1](831.432.1%20Ordonnance%20sur%20le%20%C2%ABfonds%20de%20garantie%20LPP%C2%BB%20%28OFG%29.md) | Ordonnance du 22 juin 1998 sur le «fonds de garantie LPP» (OFG) | OFG | 1998-07-01 | 2012-01-01 ([RO 2011 3435](https://fedlex.data.admin.ch/eli/oc/2011/461)) |
-| [831.432.2](831.432.2%20R%C3%A8glement%20sur%20l%27organisation%20de%20la%20fondation%20du%20%C2%ABfonds%20de%20garantie%20LPP%C2%BB.md) | Règlement du 17 mai 1985 sur l'organisation de la fondation du «fonds de garantie LPP» |  | 1986-01-15 | 1999-11-03 ([RO 1999 3045](https://fedlex.data.admin.ch/eli/oc/1999/466)) |
 | [831.434](831.434%20Ordonnance%20sur%20les%20droits%20de%20l%27institution%20suppl%C3%A9tive%20en%20mati%C3%A8re%20de%20pr%C3%A9voyance%20professionnelle.md) | Ordonnance du 28 août 1985 sur les droits de l'institution supplétive en matière de prévoyance professionnelle |  | 1985-01-01 | 1985-01-01 ([RO 1985 1256](https://fedlex.data.admin.ch/eli/oc/1985/1256_1256_1256)) |
 | [831.435.1](831.435.1%20Ordonnance%20sur%20la%20surveillance%20dans%20la%20pr%C3%A9voyance%20professionnelle%20%28OPP%201%29.md) | Ordonnance du 22 juin 2011 sur la surveillance dans la prévoyance professionnelle (OPP 1) | OPP 1 | 2012-01-01 | 2012-01-01 ([RO 2011 3425](https://fedlex.data.admin.ch/eli/oc/2011/460)) |
 | [831.435.2](831.435.2%20Ordonnance%20instituant%20des%20%C3%A9moluments%20pour%20la%20surveillance%20des%20institutions%20de%20pr%C3%A9voyance%E2%80%A6%20%28OEPP%29.md) | Ordonnance du 17 octobre 1984 instituant des émoluments pour la surveillance des institutions de prévoyance professionnelle (OEPP) | OEPP | 1984-10-17 | 2005-01-01 ([RO 2004 4279](https://fedlex.data.admin.ch/eli/oc/2004/644)) |
