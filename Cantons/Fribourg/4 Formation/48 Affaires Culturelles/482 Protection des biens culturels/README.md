@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [482.1](482.1%20Loi%20sur%20la%20protection%20des%20biens%20culturels%20%28LPBC%29.md) | Loi sur la protection des biens culturels | LPBC | 1993-09-01 | 2011-01-01 ([FR 2009_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/595/pdf_file)) |
+| [482.1](482.1%20Loi%20sur%20la%20protection%20des%20biens%20culturels%20%28LPBC%29.md) | Loi sur la protection des biens culturels | LPBC | 1993-09-01 | 2012-01-01 ([FR 2011_107](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3225/pdf_file)) |
 | [482.11](482.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20protection%20des%20biens%20culturels%20%28RELPBC%29.md) | Règlement d'exécution de la loi sur la protection des biens culturels | RELPBC | 1993-09-01 | 2010-07-01 ([FR 2010_075](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/341/pdf_file)) |
 | [482.42](482.42%20Arr%C3%AAt%C3%A9%20instituant%20une%20commission%20du%20recensement%20du%20patrimoine%20artistique.md) | Arrêté instituant une commission du recensement du patrimoine artistique |  | 1984-01-01 | 2003-01-01 ([FR 2003_029](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2741/pdf_file)) |
 | [482.43](482.43%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20conservation%20du%20patrimoine%20architectural%20alpestre.md) | Arrêté relatif à la conservation du patrimoine architectural alpestre |  | 1990-06-01 | 2010-01-01 ([FR 2009_133](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/681/pdf_file)) |

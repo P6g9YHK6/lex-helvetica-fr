@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [921.1](921.1%20Loi%20sur%20les%20for%C3%AAts%20et%20la%20protection%20contre%20les%20catastrophes%20naturelles%20%28LFCN%29.md) | Loi sur les forêts et la protection contre les catastrophes naturelles | LFCN | 1999-11-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [921.1](921.1%20Loi%20sur%20les%20for%C3%AAts%20et%20la%20protection%20contre%20les%20catastrophes%20naturelles%20%28LFCN%29.md) | Loi sur les forêts et la protection contre les catastrophes naturelles | LFCN | 1999-11-01 | 2012-01-01 ([FR 2011_107](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3225/pdf_file)) |
 | [921.11](921.11%20R%C3%A8glement%20sur%20les%20for%C3%AAts%20et%20la%20protection%20contre%20les%20catastrophes%20naturelles%20%28RFCN%29.md) | Règlement sur les forêts et la protection contre les catastrophes naturelles | RFCN | 2002-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [921.12](921.12%20Ordonnance%20concernant%20la%20lutte%20contre%20le%20bostryche.md) | Ordonnance concernant la lutte contre le bostryche |  | 2005-03-01 | 2005-03-01 ([FR 2005_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1955/pdf_file)) |
 | [921.16](921.16%20Ordonnance%20concernant%20les%20subventions%20cantonales%20aux%20for%C3%AAts%20et%20%C3%A0%20la%20protection%20contre%E2%80%A6.md) | Ordonnance concernant les subventions cantonales aux forêts et à la protection contre les catastrophes naturelles |  | 2004-04-01 | 2012-01-01 ([FR 2011_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3143/pdf_file)) |
