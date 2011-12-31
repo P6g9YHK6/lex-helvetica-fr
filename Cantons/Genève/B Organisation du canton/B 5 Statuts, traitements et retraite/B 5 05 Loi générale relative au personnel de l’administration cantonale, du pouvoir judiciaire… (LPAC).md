@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -31,7 +31,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - c) aux fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
 - d) aux membres du personnel du pouvoir judiciaire;
 - e) au personnel des établissements publics médicaux, sous réserve des dispositions particulières applicables au personnel médical énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux;
-- f) au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général.
+- f) au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général;
+- g) au personnel de l'Institution de maintien, d'aide et de soins à domicile. (22)
 
 2 Les fonctions qui relèvent des lois :
 
@@ -180,7 +181,7 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 ##### Art. 24 Résiliation <a id="art-24"></a>
 
-1 Les rapports de service prennent fin à l’échéance ducontrat conclu pour une durée déterminée. 2 Lorsque le contrat est conclu pour une durée indéterminée, chacune des parties peut mettre fin aux rapports de service en respectant le délai de congé. L’intéressé est entendu par l’autorité compétente; il peut demander que le motif de la résiliation lui soit communiqué.
+1 Les rapports de service prennent fin à l’échéance du contrat conclu pour une durée déterminée. 2 Lorsque le contrat est conclu pour une durée indéterminée, chacune des parties peut mettre fin aux rapports de service en respectant le délai de congé. L’intéressé est entendu par l’autorité compétente; il peut demander que le motif de la résiliation lui soit communiqué.
 
 #### Section 4 Retraite et invalidité
 
@@ -282,3 +283,4 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du t
 | 19. n.t. : rectification selon 216A/3a, B 1 01 (27/2) | 02.09.2010 | 02.09.2010 |
 | 20. a. : 2C | 28.11.2010 | 01.01.2011 |
 | 21. n.t. : rectification selon 7C/1, B 2 05 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) | 01.01.2011 | 01.01.2011 |
+| 22. n. : 1/1g | 18.03.2011 | 01.01.2012 |
