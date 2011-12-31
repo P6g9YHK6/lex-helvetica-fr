@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [212.223.4](212.223.4%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27approbation%20de%20la%20convention%20entre%20le%20canton%20de%20Berne%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'approbation de la convention entre le canton de Berne et le canton de Fribourg relative à la surveillance des institutions de prévoyance professionnelle ayant leur siège dans le canton de Fribourg |  | 2012-01-01 | 2012-01-01 |
 | [212.225.1](212.225.1%20Loi%20sur%20les%20caisses%20et%20les%20fondations%20de%20famille.md) | Loi sur les caisses et les fondations de famille |  | 1837-05-06 | 1837-05-06 |
 | [212.225.11](212.225.11%20D%C3%A9cret%20sur%20la%20ratification%20des%20legs.md) | Décret sur la ratification des legs |  | 1994-01-01 | 1994-01-01 |
+| [212.223.4-1](212.223.4-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20le%20canton%20de%20Fribourg%20relative%20%C3%A0%20la%20surveillance%E2%80%A6.md) | Convention entre le canton de Berne et le canton de Fribourg relative à la surveillance des institutions de prévoyance professionnelle ayant leur siège dans le canton de Fribourg |  | 2012-01-01 | 2012-01-01 |
