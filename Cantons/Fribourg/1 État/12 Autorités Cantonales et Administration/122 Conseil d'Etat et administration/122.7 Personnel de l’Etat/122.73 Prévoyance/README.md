@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [122.73.1](122.73.1%20Loi%20sur%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20personnel%20de%20l%27Etat%20%28LCP%29.md) | Loi sur la Caisse de prévoyance du personnel de l'Etat | LCP | 1994-01-01 | 2011-08-01 ([FR 2011_041](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2683/pdf_file)) |
+| [122.73.1](122.73.1%20Loi%20sur%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20personnel%20de%20l%27Etat%20%28LCP%29.md) | Loi sur la Caisse de prévoyance du personnel de l'Etat | LCP | 1994-01-01 | 2012-01-01 ([FR 2011_041](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2683/pdf_file)) |
 | [122.73.10](122.73.10%20Ordonnance%20concernant%20l%27adaptation%20de%20la%20loi%20sur%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20personnel%20de%20l%27Etat%E2%80%A6.md) | Ordonnance concernant l'adaptation de la loi sur la Caisse de prévoyance du personnel de l'Etat aux modifications de la LPP, de la LFLP et de leurs ordonnances |  | 2005-01-01 | 2005-01-01 |
 | [122.73.12](122.73.12%20Ordonnance%20concernant%20l%27affiliation%20des%20institutions%20externes%20%C3%A0%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20personnel%E2%80%A6.md) | Ordonnance concernant l'affiliation des institutions externes à la Caisse de prévoyance du personnel de l'Etat |  | 2005-01-01 | 2005-01-01 |
 | [122.73.13](122.73.13%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20fonctionnement%20du%20comit%C3%A9%20de%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20personnel%E2%80%A6.md) | Arrêté fixant les modalités de fonctionnement du comité de la Caisse de prévoyance du personnel de l'Etat |  | 1994-01-01 | 1994-01-01 |
