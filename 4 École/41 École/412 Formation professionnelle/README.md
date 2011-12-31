@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 167](https://img.shields.io/badge/Actes-167-A3261F)
+![Actes: 168](https://img.shields.io/badge/Actes-168-A3261F)
 
 ## Actes
 
@@ -166,6 +166,7 @@
 | [412.101.221.60](412.101.221.60%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20matelote%20de%20la%20navigation%E2%80%A6%20%28CFC%29%20%282011%29.md) | Ordonnance du SEFRI du 21 avril 2011 sur la formation professionnelle initiale de matelote de la navigation intérieure/matelot de la navigation intérieure avec certificat fédéral de capacité (CFC) |  | 2011-06-01 | 2011-06-01 ([RO 2011 1943](https://fedlex.data.admin.ch/eli/oc/2011/286)) |
 | [412.101.221.61](412.101.221.61%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20en%20m%C3%A9dias%E2%80%A6%20%28AFP%29%20%282011%29.md) | Ordonnance du SEFRI du 3 mai 2011 sur la formation professionnelle initiale d'assistante en médias imprimés/assistant en médias imprimés avec attestation fédérale de formation professionnelle (AFP) |  | 2012-01-01 | 2012-01-01 ([RO 2011 3649](https://fedlex.data.admin.ch/eli/oc/2011/506)) |
 | [412.101.221.62](412.101.221.62%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27artisane%20du%20cuir%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 mai 2011 sur la formation professionnelle initiale d'artisane du cuir et du textile/artisan du cuir et du textile avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 3561](https://fedlex.data.admin.ch/eli/oc/2011/489)) |
+| [412.101.221.63](412.101.221.63%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technologue%20du%20lait%20avec%E2%80%A6%20%28CFC%29%20%282011%29.md) | Ordonnance du SEFRI du 24 août 2011 sur la formation professionnelle initiale de technologue du lait avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 4785](https://fedlex.data.admin.ch/eli/oc/2011/681)) |
 | [412.101.221.64](412.101.221.64%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20papeti%C3%A8re-papetier%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 17 août 2011 sur la formation professionnelle initiale de papetière/papetier avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 4567](https://fedlex.data.admin.ch/eli/oc/2011/645)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6%20%282006%29.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29%20%282005%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2010-11-01 ([RO 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
