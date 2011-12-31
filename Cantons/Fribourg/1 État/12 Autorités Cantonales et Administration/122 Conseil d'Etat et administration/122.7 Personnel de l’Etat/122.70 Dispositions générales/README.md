@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -18,4 +18,5 @@
 | [122.70.72](122.70.72%20Ordonnance%20relative%20%C3%A0%20l%27adoption%20de%20mesures%20favorisant%20la%20cr%C3%A9ation%20de%20places%20de%20stages%20dans%E2%80%A6.md) | Ordonnance relative à l'adoption de mesures favorisant la création de places de stages dans l'administration cantonale et l'intégration des jeunes demandeurs d'emploi dans le monde du travail |  | 2005-02-01 | 2009-09-01 ([FR 2009_094](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/591/pdf_file)) |
 | [122.70.81](122.70.81%20Ordonnance%20relative%20%C3%A0%20l%27encouragement%20%C3%A0%20la%20prise%20de%20la%20retraite%20du%20personnel%20de%20l%27Etat.md) | Ordonnance relative à l'encouragement à la prise de la retraite du personnel de l'Etat |  | 2004-01-01 | 2011-01-01 |
 | [122.70.82](122.70.82%20Arr%C3%AAt%C3%A9%20concernant%20le%20subventionnement%20de%20programmes%20d%27encouragement%20%C3%A0%20la%20prise%20de%20la%20retraite%20dans%E2%80%A6.md) | Arrêté concernant le subventionnement de programmes d'encouragement à la prise de la retraite dans les institutions subventionnées par l'Etat |  | 2003-01-01 | 2003-01-01 |
+| [122.70.83](122.70.83%20Ordonnance%20concernant%20les%20conditions%20de%20retraite%20des%20agents%20et%20agentes%20de%20la%20force%20publique.md) | Ordonnance concernant les conditions de retraite des agents et agentes de la force publique |  | 2012-01-01 | 2012-01-01 ([FR 2011_134](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3279/pdf_file)) |
 | [122.70.9](122.70.9%20Dispositions%20particuli%C3%A8res%20relatives%20au%20personnel%20de%20certains%20secteurs%20et%20%C3%A9tablissements%2C%20voir%E2%80%A6.md) | Dispositions particulières relatives au personnel de certains secteurs et établissements, voir les parties concernées |  | 2006-05-12 | 2006-05-12 |
