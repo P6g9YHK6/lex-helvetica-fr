@@ -19,4 +19,4 @@
 | [M 3 45](M%203%2045%20Loi%20sur%20les%20chiens%20%28LChiens%29.md) | Loi sur les chiens | LChiens | 2003-11-29 | 2011-08-30 |
 | [M 3 45.01](M%203%2045.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20chiens%20%28RChiens%29.md) | Règlement d'application de la loi sur les chiens | RChiens | 2004-12-14 | 2011-08-30 |
 | [M 3 50.02](M%203%2050.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28RaLPA%29.md) | Règlement d'application de la loi fédérale sur la protection des animaux | RaLPA | 2002-10-17 | 2011-06-23 |
-| [M 3 50.07](M%203%2050.07%20R%C3%A8glement%20de%20la%20fourri%C3%A8re%20cantonale%20%28RFour%29.md) | Règlement de la fourrière cantonale | RFour | 1991-01-31 | 2011-08-30 |
+| [M 3 50.07](M%203%2050.07%20R%C3%A8glement%20de%20la%20fourri%C3%A8re%20cantonale%20%28RFour%29.md) | Règlement de la fourrière cantonale | RFour | 1991-01-31 | 2012-01-01 |

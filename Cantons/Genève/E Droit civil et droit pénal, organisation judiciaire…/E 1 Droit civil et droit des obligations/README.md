@@ -2,17 +2,18 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [E 1 05](E%201%2005%20Loi%20d%27application%20du%20code%20civil%20suisse%20et%20autres%20lois%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20civile%20%28LaCC%29.md) | Loi d'application du code civil suisse et autres lois fédérales en matière civile | LaCC | 2005-01-18 | 2011-08-04 |
+| [E 1 05](E%201%2005%20Loi%20d%27application%20du%20code%20civil%20suisse%20et%20autres%20lois%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20civile%20%28LaCC%29.md) | Loi d'application du code civil suisse et autres lois fédérales en matière civile | LaCC | 2005-01-18 | 2012-01-01 |
 | [E 1 05.10](E%201%2005.10%20R%C3%A8glement%20fixant%20le%20tarif%20des%20frais%20en%20mati%C3%A8re%20civile%20%28RTFMC%29.md) | Règlement fixant le tarif des frais en matière civile | RTFMC | 2011-01-01 | 2011-01-01 |
 | [E 1 13](E%201%2013%20Loi%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28LEC%29.md) | Loi sur l’état civil | LEC | 2000-01-01 | 2011-01-01 |
 | [E 1 13.03](E%201%2013.03%20R%C3%A8glement%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28REC%29.md) | Règlement sur l’état civil | REC | 2004-12-07 | 2011-12-29 |
 | [E 1 13.09](E%201%2013.09%20R%C3%A8glement%20fixant%20le%20tarif%20des%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20changement%20de%20nom%20%28REmNom%29.md) | Règlement fixant le tarif des émoluments en matière de changement de nom | REmNom | 2001-09-27 | 2010-05-18 |
+| [E 1 16](E%201%2016%20Loi%20sur%20la%20surveillance%20des%20fondations%20de%20droit%20civil%20et%20des%20institutions%20de%20pr%C3%A9voyance%20%28LSFIP%29.md) | Loi sur la surveillance des fondations de droit civil et des institutions de prévoyance | LSFIP | 2012-01-01 | 2012-01-01 |
 | [E 1 16.03](E%201%2016.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20surveillance%20des%20fondations%20de%20droit%20civil%20et%20des%20institutions%E2%80%A6%20%28RSFIP%29.md) | Règlement relatif à la surveillance des fondations de droit civil et des institutions de prévoyance | RSFIP | 2004-01-01 | 2011-01-01 |
 | [E 1 21.02](E%201%2021.02%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99ordonnance%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99activit%C3%A9%20%C3%A0%20titre%20professionnel%E2%80%A6%20%28ROAMCM%29.md) | Règlement d’application de l’ordonnance fédérale sur l’activité à titre professionnel de mandataire visant à la conclusion d’un mariage ou à l’établissement d’un partenariat stable entre des personnes venant de l’étranger ou s’y rendant | ROAMCM | 2000-01-01 | 2011-04-14 |
 | [E 1 25](E%201%2025%20Loi%20sur%20l%E2%80%99avance%20et%20le%20recouvrement%20des%20pensions%20alimentaires%20%28LARPA%29.md) | Loi sur l’avance et le recouvrement des pensions alimentaires | LARPA | 2002-01-01 | 2008-07-01 |
