@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.5.11](211.5.11%20R%C3%A8glement%20sur%20la%20surveillance%20des%20fondations%20de%20droit%20priv%C3%A9%20%28OSF%29.md) | Règlement sur la surveillance des fondations de droit privé | OSF | 1944-12-01 | 2003-01-01 ([FR 2002_132](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1827/pdf_file)) |
+| [211.5.11](211.5.11%20Ordonnance%20concernant%20la%20surveillance%20des%20fondations%20%28OSF%29.md) | Ordonnance concernant la surveillance des fondations | OSF | 1944-12-01 | 2012-01-01 ([FR 2011_148](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3307/pdf_file)) |
