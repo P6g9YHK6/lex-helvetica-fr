@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [442.11](442.11%20Ordonnance%20sur%20la%20protection%20des%20beaux-arts%20par%20la%20Conf%C3%A9d%C3%A9ration%20%281924%29.md) | Ordonnance du 29 septembre 1924 sur la protection des beaux-arts par la Confédération |  | 1924-10-01 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [442.13](442.13%20R%C3%A8glement%20de%20la%20Fondation%20Gottfried%20Keller.md) | Règlement de la Fondation Gottfried Keller, du 1<sup>er</sup> juin 1948 |  | 1948-06-05 | 2007-09-01 ([RO 2007 3989](https://fedlex.data.admin.ch/eli/oc/2007/534)) |
+| [442.132.3](442.132.3%20Ordonnance%20du%20Conseil%20de%20fondation%20sur%20le%20personnel%20de%20la%20fondation%20Pro%20Helvetia%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 27 octobre 2011 du Conseil de fondation sur le personnel de la fondation Pro Helvetia (Ordonnance sur le personnel de Pro Helvetia) |  | 2012-01-01 | 2012-01-01 ([RO 2011 5629](https://fedlex.data.admin.ch/eli/oc/2011/790)) |
 | [442.21](442.21%20Ordonnance%20sur%20l%27encouragement%20du%20design%E2%80%A6%20%28Ordonnance%20sur%20l%27encouragement%20du%20design%29.md) | Ordonnance du 7 décembre 2007 sur l'encouragement du design et de la photographie (Ordonnance sur l'encouragement du design) |  | 2008-01-01 | 2008-01-01 ([RO 2007 7043](https://fedlex.data.admin.ch/eli/oc/2007/919)) |
