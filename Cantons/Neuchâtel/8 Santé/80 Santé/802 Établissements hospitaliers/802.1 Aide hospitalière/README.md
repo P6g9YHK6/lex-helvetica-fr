@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [802.10](802.10%20Loi%20sur%20l%27aide%20aux%20institutions%20de%20sant%C3%A9%20%28LAIS%29.md) | Loi sur l'aide aux institutions de santé | LAIS | 2005-01-01 | 2011-01-01 |
 | [802.101](802.101%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20les%20%C3%A9tablissements%20hospitaliers%20au%20sens%20de%20la%20loi%20sur%20l%27aide%20hospitali%C3%A8re.md) | Arrêté désignant les établissements hospitaliers au sens de la loi sur l'aide hospitalière |  | 1993-12-06 | 2006-05-24 |
 | [802.101.2](802.101.2%20Arr%C3%AAt%C3%A9%20subordonnant%20le%20subventionnement%20des%20institutions%20reconnues%20d%27utilit%C3%A9%20publique%E2%80%A6.md) | Arrêté subordonnant le subventionnement des institutions reconnues d'utilité publique à l'application de normes en matière d'engagement et de rémunération des médecins-cadres et des médecins externes |  | 2005-05-25 | 2005-05-25 |
 | [802.105](802.105%20R%C3%A8glement%20concernant%20les%20transports%20de%20patients%20et%20le%20service%20mobile%20d%27urgence%E2%80%A6%20%28RSPTP%29.md) | Règlement concernant les transports de patients et le service mobile d'urgence et de réanimation | RSPTP | 1999-01-01 | 2006-06-01 |
