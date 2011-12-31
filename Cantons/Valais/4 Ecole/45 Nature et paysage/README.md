@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [451.1](451.1%20Loi%20sur%20la%20protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20sites%20%28LcPN%29.md) | Loi sur la protection de la nature, du paysage et des sites | LcPN | 2000-10-01 | 2011-04-26 |
+| [451.1](451.1%20Loi%20sur%20la%20protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20sites%20%28LcPN%29.md) | Loi sur la protection de la nature, du paysage et des sites | LcPN | 2000-10-01 | 2012-01-01 |
 | [451.100](451.100%20Ordonnance%20sur%20la%20protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20sites%20%28OcPN%29.md) | Ordonnance sur la protection de la nature, du paysage et des sites | OcPN | 2000-10-01 | 2000-10-01 |
 | [451.102](451.102%20Ordonnance%20sur%20l%27octroi%20de%20contributions%20%C3%A0%20l%27exploitation%20agricole%20du%20sol%20pour%20des%20prestations%E2%80%A6.md) | Ordonnance sur l'octroi de contributions à l'exploitation agricole du sol pour des prestations en faveur de la nature et du paysage |  | 2000-10-01 | 2000-10-01 |
 | [451.111](451.111%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20for%C3%AAt%20d%27Aletsch%2C%20commune%20de%20Riederalp.md) | Décision concernant la protection de la forêt d'Aletsch, commune de Riederalp |  | 1933-05-05 | 2011-06-17 |
@@ -57,4 +57,4 @@
 | [451.350](451.350%20D%C3%A9cision%20concernant%20la%20protection%20du%20haut-marais%20d%27importance%20nationale%20Barme%3B%20commune%20de%20Champ%C3%A9ry.md) | Décision concernant la protection du haut-marais d'importance nationale Barme; commune de Champéry |  | 2011-08-19 | 2011-08-19 |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
-| [455.1](455.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LALPA%29.md) | Loi d'application de la loi fédérale sur la protection des animaux | LALPA | 2004-01-01 | 2004-01-01 |
+| [455.1](455.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LALPA%29.md) | Loi d'application de la loi fédérale sur la protection des animaux | LALPA | 2004-01-01 | 2012-01-01 |
