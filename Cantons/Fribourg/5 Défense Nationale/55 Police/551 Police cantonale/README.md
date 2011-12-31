@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -17,7 +17,6 @@
 | [551.23](551.23%20Arr%C3%AAt%C3%A9%20sur%20les%20agents%20auxiliaires%20de%20la%20Police%20cantonale.md) | Arrêté sur les agents auxiliaires de la Police cantonale |  | 1996-07-01 | 2007-01-01 ([FR 2007_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/773/pdf_file)) |
 | [551.24](551.24%20R%C3%A8glement%20concernant%20l%27habillement%2C%20l%27%C3%A9quipement%20et%20l%27armement%20des%20agents%20de%20la%20Police%20cantonale.md) | Règlement concernant l'habillement, l'équipement et l'armement des agents de la Police cantonale |  | 1992-01-01 | 1992-01-01 ([FR BL/AGS 1991 f 585 / d 596](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9949/pdf_file)) |
 | [551.32](551.32%20Ordonnance%20relative%20%C3%A0%20l%27indemnit%C3%A9%20de%20service%20vers%C3%A9e%20aux%20agents%20et%20agentes%20de%20police.md) | Ordonnance relative à l'indemnité de service versée aux agents et agentes de police |  | 2003-02-01 | 2008-01-01 ([FR 2007_145](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1909/pdf_file)) |
-| [551.33](551.33%20R%C3%A8glement%20relatif%20%C3%A0%20la%20retraite%20des%20agents%20de%20la%20Police%20cantonale.md) | Règlement relatif à la retraite des agents de la Police cantonale |  | 2005-01-01 | 2011-01-01 |
 | [551.34](551.34%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20pour%20l%27achat%20et%20l%27entretien%20de%20chiens%20de%20police.md) | Ordonnance concernant les indemnités pour l'achat et l'entretien de chiens de police |  | 2004-01-01 | 2010-01-01 ([FR 2009_145](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/705/pdf_file)) |
 | [551.38](551.38%20Ordonnance%20relative%20%C3%A0%20la%20prestation%20li%C3%A9e%20au%20march%C3%A9%20du%20travail%20vers%C3%A9e%20aux%20agents%20et%20agentes%20de%20police.md) | Ordonnance relative à la prestation liée au marché du travail versée aux agents et agentes de police |  | 2003-02-01 | 2008-01-01 |
 | [551.61](551.61%20Ordonnance%20concernant%20les%20%C3%A9moluments%20de%20la%20Police%20cantonale.md) | Ordonnance concernant les émoluments de la Police cantonale |  | 2003-01-01 | 2010-01-01 ([FR 2009_146](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/707/pdf_file)) |
