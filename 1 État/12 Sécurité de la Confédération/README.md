@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [121.1](121.1%20Ordonnance%20sur%20le%20Service%20de%20renseignement%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28OSRC%29%20%282009%29.md) | Ordonnance du 4 décembre 2009 sur le Service de renseignement de la Confédération (OSRC) | OSRC | 2010-01-01 | 2011-04-01 ([RO 2011 1031](https://fedlex.data.admin.ch/eli/oc/2011/155)) |
 | [121.2](121.2%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%27information%20du%20Service%20de%20renseignement%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28OSI-SRC%29%20%282009%29.md) | Ordonnance du 4 décembre 2009 sur les systèmes d'information du Service de renseignement de la Confédération (OSI-SRC) | OSI-SRC | 2010-01-01 | 2012-01-01 ([RO 2011 6081](https://fedlex.data.admin.ch/eli/oc/2011/839)) |
 | [121.22](121.22%20Ordonnance%20du%20DDPS%20sur%20les%20champs%20de%20donn%C3%A9es%20et%20les%20droits%20d%27acc%C3%A8s%20aux%20syst%C3%A8mes%20d%27information%20ISAS%E2%80%A6%20%282010%29.md) | Ordonnance du DDPS du 27 septembre 2010 sur les champs de données et les droits d'accès aux systèmes d'information ISAS et ISIS |  | 2010-11-01 | 2012-01-01 ([RO 2011 6085](https://fedlex.data.admin.ch/eli/oc/2011/840)) |
+| [122](122%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20interdisant%20le%20groupe%20Al-Qa%C3%AFda%20et%20les%20organisations%20apparent%C3%A9es%20%282011%29.md) | Ordonnance de l'Assemblée fédérale du 23 décembre 2011 interdisant le groupe Al-Qaïda et les organisations apparentées |  | 2012-01-01 | 2012-01-01 ([RO 2012 1](https://fedlex.data.admin.ch/eli/oc/2012/1)) |
 | [122](122%20Ordonnance%20interdisant%20le%20groupe%20%C2%ABAl-Qa%C3%AFda%C2%BB%20et%20les%20organisations%20apparent%C3%A9es%20%282001%29.md) | Ordonnance du 7 novembre 2001 interdisant le groupe «Al-Qaïda» et les organisations apparentées |  | 2001-11-08 | 2010-01-01 ([RO 2009 6937](https://fedlex.data.admin.ch/eli/oc/2009/848)) |
 | [124](124%20Ordonnance%20sur%20l%27engagement%20d%27entreprises%20de%20s%C3%A9curit%C3%A9%20priv%C3%A9es%20par%20la%20Conf%C3%A9d%C3%A9ration%20%28Ordonnance%E2%80%A6%20%282007%29.md) | Ordonnance du 31 octobre 2007 sur l'engagement d'entreprises de sécurité privées par la Confédération (Ordonnance sur l'engagement d'entreprises de sécurité, OESS) | OESS | 2007-12-01 | 2007-12-01 ([RO 2007 5225](https://fedlex.data.admin.ch/eli/oc/2007/739)) |
 | [125](125%20Ordonnance%20concernant%20le%20port%20d%27uniformes%20%C3%A9trangers%20en%20Suisse%20et%20de%20l%27uniforme%20militaire%20suisse%E2%80%A6.md) | Ordonnance du 4 novembre 1970 concernant le port d'uniformes étrangers en Suisse et de l'uniforme militaire suisse à l'étranger |  | 1971-01-01 | 2001-10-01 ([RO 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
