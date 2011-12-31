@@ -3,8 +3,8 @@ sr: "272"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20110101/fr"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20120101/fr"
+version_date: "2012-01-01"
 type: "Loi fédérale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (CPC)
 
-du 19 décembre 2008 (Etat le 1<sup>er</sup> janvier 2011)
+du 19 décembre 2008 (Etat le 1<sup>er</sup> janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1656,8 +1656,7 @@ Droit de refus absolu
 
 - a. le conjoint d’une partie, son ex-conjoint ou la personne qui mène de fait une vie de couple avec elle;
 - b. la personne qui a des enfants communs avec une partie;
-- c. les parents et alliés en ligne directe d’une partie et, jusqu’au troisième degré, ses parents et alliés en ligne collatérale;
-- d. les parents nourriciers, les enfants recueillis et les enfants élevés comme frères et sœurs d’une partie;
+- c. les parents et alliés en ligne directe d’une partie et, jusqu’au troisième degré, ses parents et alliés en ligne collatérale; d. les parents nourriciers, les enfants recueillis et les enfants élevés comme frères et sœurs d’une partie;
 - e. la personne désignée comme tuteur, conseil légal ou curateur d’une partie.
 
 <sup>2</sup> Le partenariat enregistré est assimilé au mariage.
@@ -2011,8 +2010,7 @@ Renonciation à la procédure de conciliation
 
 <sup>2</sup> Le demandeur peut décider unilatéralement de renoncer à la procédure de conciliation:
 
-- a. lorsque le domicile ou le siège du défendeur se trouve à l’étranger;
-- b. lorsque le lieu de résidence du défendeur est inconnu;
+- a. lorsque le domicile ou le siège du défendeur se trouve à l’étranger; b. lorsque le lieu de résidence du défendeur est inconnu;
 - c. dans les litiges relevant de la loi du 24 mars 1995 sur l’égalité[^art_199-1].
 
 [^art_199-1]: RS 151.1 
@@ -2398,7 +2396,8 @@ Défaut à l’audience des débats principaux
 
 <sup>1</sup> Le tribunal tient un procès-verbal de toutes les audiences. Sont indiqués en particulier:
 
-- a. le lieu et la date de l’audience; b. la composition du tribunal;
+- a. le lieu et la date de l’audience;
+- b. la composition du tribunal;
 - c. la présence des parties et des personnes qui les représentent à l’audience;
 - d. les conclusions prises, les requêtes déposées et les actes effectués par les parties à l’audience;
 - e. les ordonnances du tribunal;
@@ -2592,12 +2591,14 @@ La procédure sommaire s’applique notamment dans les affaires suivantes:
 - 6. fixation à l’usufruitier d’un délai pour la fourniture des sûretés et retrait de la possession (art. 760 et 762 CC),
 - 7. ordre de liquidation des dettes grevant des biens sujets à usufruit (art. 766 CC),
 - 8. mesures en faveur du créancier gagiste (art. 808, al. 1 et 2, et 809 à 811 CC),
-- 9. mesures relatives aux fonctions du fondé de pouvoir constitué à la création de la cédule hypothécaire (art. 860, al. 3, CC),
-- 10. annulation de la cédule hypothécaire (art. 870 et 871 CC),
+- 9.[^art_249-2] mesures relatives aux fonctions du fondé de pouvoir constitué à la création de la cédule hypothécaire (art. 850, al. 3, CC),
+- 10.[^art_249-3]annulation de la cédule hypothécaire (art. 856 et 865 CC),
 - 11. annotation de restrictions au droit d’aliéner et inscriptions provisoires en cas de contestation (art. 960, al. 1, ch. 1, 961, al. 1, ch. 1, et 966,
 - al. 2, CC).
 
 [^art_249-1]: RS 210 
+[^art_249-2]: Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015) 
+[^art_249-3]: Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015) 
 
 ##### Art. 250 <a id="art-250"></a>
 
@@ -2614,16 +2615,18 @@ La procédure sommaire s’applique notamment dans les affaires suivantes:
 - b. partie spéciale: 1. désignation de l’expert chargé de calculer la participation ou la provision du travailleur (art. 322a, al. 2, et 322c, al. 2, CO),
 - 2. fixation d’un délai pour la garantie des prétentions découlant des rapports de travail (art. 337a CO),
 - 3. fixation d’un délai en cas d’exécution imparfaite d’un contrat d’entreprise (art. 366, al. 2, CO),
-- 4. désignation d’un expert pour examen de l’ouvrage (art. 367 CO),
-- 5. fixation d’un délai pour la publication d’une édition nouvelle d’une œuvre littéraire ou artistique (art. 383, al. 3, CO),
+- 4. désignation d’un expert pour examen de l’ouvrage (art. 367 CO), 5. fixation d’un délai pour la publication d’une édition nouvelle d’une œuvre littéraire ou artistique (art. 383, al. 3, CO),
 - 6. restitution de l’objet d’un séquestre (art. 480 CO),
 - 7. couverture par gage d’une créance garantie par cautionnement solidaire (art. 496, al. 2, CO),
 - 8. suspension de la poursuite contre la caution moyennant sûretés (art. 501, al. 2, CO),
 - 9. fourniture de sûretés par le débiteur et libération de la caution (art. 506 CO);
-- c. droit des sociétés: 1. retrait provisoire du pouvoir de représenter la société (art. 565, al. 2, 603 et 767, al. 1, CO),
+
+c. droit des sociétés: 1. retrait provisoire du pouvoir de représenter la société (art. 565, al. 2, 603 et 767, al. 1, CO),
+
 - 2. désignation d’un représentant commun (art. 690, al. 1, 764, al. 2, 792, ch. 1, et 847, al. 4, CO),
 - 3. désignation, révocation et remplacement de liquidateurs (art. 583, al. 2, 619, 740, 741, 770, 826, al. 2, et 913 CO),
-- 4. vente en bloc et mode adopté pour l’aliénation d’immeubles (art. 585, al. 3, et 619 CO), 5. désignation d’un expert aux fins de contrôler l’exactitude du compte de pertes et profits et du bilan de la société en commandite (art. 600, al. 3, CO),
+- 4. vente en bloc et mode adopté pour l’aliénation d’immeubles (art. 585, al. 3, et 619 CO),
+- 5. désignation d’un expert aux fins de contrôler l’exactitude du compte de pertes et profits et du bilan de la société en commandite (art. 600, al. 3, CO),
 - 6. fixation d’un délai lorsque le nombre des membres est insuffisant ou que des organes requis font défaut (art. 731b, 819 et 908 CO),
 - 7. obligation de renseigner les actionnaires et les créanciers d’une société anonyme, les associés de la société à responsabilité limitée et les membres de la société coopérative (art. 697, al. 4, 697h, al. 2, 802, al. 4, et 857, al. 3, CO),
 - 8. contrôle spécial de la société anonyme (art. 697a à 697g CO),
@@ -2632,7 +2635,9 @@ La procédure sommaire s’applique notamment dans les affaires suivantes:
 - 11. désignation et révocation de l’organe de révision (art. 731b CO),
 - 12. consignation du montant de créances en cas de liquidation (art. 744, 770, 826, al. 2, et 913 CO),
 - 13. révocation des administrateurs et des contrôleurs de la société coopérative (art. 890, al. 2, CO);
-- d. papiers-valeurs: 1. annulation de papiers-valeurs (art. 981 CO),
+
+d. papiers-valeurs: 1. annulation de papiers-valeurs (art. 981 CO),
+
 - 2. interdiction de payer une lettre de change et consignation du montant de la lettre de change (art. 1072 CO),
 - 3. extinction des pouvoirs conférés par l’assemblée des créanciers au représentant de la communauté d’un emprunt par obligations (art. 1162,
 - al. 4, CO),
@@ -2839,7 +2844,7 @@ Sont réservées les dispositions:
 <sup>3</sup> Le mémoire est caduc six mois après son dépôt.
 
 [^art_270-1]: RS 281.1 
-[^art_270-2]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_270-2]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
 
 ### Titre 6 Procédures spéciales en droit matrimonial
 
@@ -2853,8 +2858,7 @@ Sous réserve des art. 272 et 273, la procédure sommaire s’applique aux mesur
 
 - a. aux mesures prévues aux art. 172 à 179 CC[^art_271-1];
 - b. à l’extension de la faculté d’un époux de représenter l’union conjugale (art. 166, al. 2, ch. 1, CC);
-- c. à l’octroi à un époux du pouvoir de disposer du logement familial (art. 169, al. 2, CC);
-- d. à l’injonction adressée à l’un des conjoints de renseigner l’autre sur ses revenus, ses biens et ses dettes (art. 170, al. 2, CC);
+- c. à l’octroi à un époux du pouvoir de disposer du logement familial (art. 169, al. 2, CC); d. à l’injonction adressée à l’un des conjoints de renseigner l’autre sur ses revenus, ses biens et ses dettes (art. 170, al. 2, CC);
 - e. au prononcé de la séparation de biens et au rétablissement du régime antérieur (art. 185, 187, al. 2, 189 et 191 CC);
 - f. à l’obligation des époux de collaborer à l’établissement d’un inventaire (art. 195a CC);
 - g. à la fixation de délais de paiement et à la fourniture de sûretés entre les époux hors procès concernant le régime matrimonial (art. 203, al. 2, 218, 235, al. 2 et 250, al. 2, CC);
@@ -2951,8 +2955,9 @@ Désaccord sur le partage des prestations de sortie
 
 <sup>2</sup> L’art. 280, al. 2 est applicable par analogie.
 
-<sup>3</sup> Dans les autres cas, le tribunal, à l’entrée en force de la décision sur le partage, défère d’office l’affaire au tribunal compétent en vertu de la loi du 17 décembre 1993 sur le libre passage et lui communique en particulier: a. la décision relative au partage;
+<sup>3</sup> Dans les autres cas, le tribunal, à l’entrée en force de la décision sur le partage, défère d’office l’affaire au tribunal compétent en vertu de la loi du 17 décembre 1993 sur le libre passage et lui communique en particulier:
 
+- a. la décision relative au partage;
 - b. la date du mariage et celle du divorce;
 - c. le nom des institutions de prévoyance professionnelle auprès desquelles les conjoints ont vraisemblablement des avoirs;
 - d. le montant des avoirs des époux déclarés par ces institutions.
@@ -3024,7 +3029,7 @@ Audition des parties
 
 Si la requête est complète, le tribunal convoque les parties à une audition. Celle-ci est régie par le CC[^art_287-2].
 
-[^art_287-1]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783). 
+[^art_287-1]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783). 
 [^art_287-2]: RS 210 
 
 ###### Art. 288 <a id="art-288"></a>
@@ -3037,8 +3042,8 @@ Suite de la procédure et décision
 
 <sup>3</sup> Si les conditions du divorce sur requête commune ne sont pas remplies, le tribunal rejette la requête commune de divorce et impartit à chaque époux un délai pour introduire une action en divorce.[^art_288-2] La litispendance et, le cas échéant, les mesures provisionnelles sont maintenues pendant ce délai.
 
-[^art_288-1]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783). 
-[^art_288-2]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783). 
+[^art_288-1]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783). 
+[^art_288-2]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783). 
 
 ###### Art. 289 <a id="art-289"></a>
 
@@ -3203,8 +3208,7 @@ Mesures provisionnelles
 
 <sup>2</sup> Lorsque la demande d’aliments est introduite avec l’action en paternité, le défendeur doit, sur requête du demandeur:
 
-- a. consigner les frais d’accouchement et des contributions équitables pour l’entretien de la mère et de l’enfant, lorsque la paternité est vraisemblable;
-- b. contribuer de manière équitable à l’entretien de l’enfant, lorsque la paternité est présumée et que cette présomption n’est pas infirmée par les preuves immédiatement disponibles.
+- a. consigner les frais d’accouchement et des contributions équitables pour l’entretien de la mère et de l’enfant, lorsque la paternité est vraisemblable; b. contribuer de manière équitable à l’entretien de l’enfant, lorsque la paternité est présumée et que cette présomption n’est pas infirmée par les preuves immédiatement disponibles.
 
 ##### Art. 304 <a id="art-304"></a>
 
@@ -3277,10 +3281,10 @@ L’appel n’est pas recevable:[^art_309-1]
 - 6.[^art_309-3] le séquestre (art. 272 et 278 LP),
 - 7.[^art_309-4] les décisions pour lesquelles le tribunal de la faillite ou du concordat est compétent selon la LP.
 
-[^art_309-1]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_309-1]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
 [^art_309-2]: RS 281.1 
-[^art_309-3]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
-[^art_309-4]: Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_309-3]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_309-4]: Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
 
 ###### Art. 310 <a id="art-310"></a>
 
@@ -3486,7 +3490,7 @@ Constatation de la force exécutoire selon la Convention de Lugano
 
 <sup>3</sup> En cas de recours contre la déclaration constatant la force exécutoire, le délai est régi par l’art. 43, par. 5, de la Convention de Lugano.
 
-[^art_327a-1]: Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_327a-1]: Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
 [^art_327a-2]: RS 0.275.12 
 [^art_327a-3]: RS 281.1 
 
@@ -3622,7 +3626,7 @@ Mesures conservatoires
 
 Le tribunal de l’exécution peut ordonner des mesures conservatoires, si nécessaire sans entendre préalablement la partie adverse.
 
-[^art_340-1]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_340-1]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
 
 ##### Art. 341 <a id="art-341"></a>
 
@@ -4329,7 +4333,7 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 
 ...[^ii_modification_du_droit_en_vigueur-1] Annexe 2 (art. 403)
 
-[^ii_modification_du_droit_en_vigueur-1]: Les modifications peuvent être consultées au RO 2010 1739.
+[^ii_modification_du_droit_en_vigueur-1]: Les mod. peuvent être consultées au RO 2010 1739.
 
 #### Dispositions de coordination
 
@@ -5384,7 +5388,9 @@ Assistance judiciaire ..........................................................
 
 ### Titre 6 Sentence
 
-Droit applicable .......................................................................... Art. 381 Délibération et sentence ............................................................. Art. 382
+Droit applicable ......................................................................... Art. 381
+
+Délibération et sentence ............................................................. Art. 382
 
 Sentences incidentes et partielles ............................................... Art. 383
 
@@ -5442,13 +5448,13 @@ Dispositions de coordination ...................................................
 
 ### Titre 3 Dispositions transitoires
 
-Application de l’ancien droit ..................................................... Art. 404
+Application de l’ancien droit ...................................................... Art. 404
 
-Recours ...................................................................................... Art. 405
+Recours ....................................................................................... Art. 405
 
 Election de for ............................................................................ Art. 406
 
-Convention d’arbitrage .............................................................. Art. 407
+Convention d’arbitrage ............................................................... Art. 407
 
 ### Titre 4 Référendum et entrée en vigueur
 
