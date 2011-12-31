@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [641.111.08](641.111.08%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%27imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d'impôt aux effets de la fluctuation de l'indice des prix |  | 2009-01-01 | 2009-01-01 |
 | [641.111.09](641.111.09%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%27imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d'impôt aux effets de la fluctuation de l'indice des prix pour l'année fiscale 2010 |  | 2010-01-01 | 2010-01-01 |
 | [641.111.10](641.111.10%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%27imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d'impôt aux effets de la fluctuation de l'indice des prix pour l'année fiscale 2011 |  | 2011-01-01 | 2011-01-01 |
+| [641.111.11](641.111.11%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%27imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d'impôt aux effets de la fluctuation de l'indice des prix pour l'année fiscale 2012 |  | 2012-01-01 | 2012-01-01 |
 | [641.261](641.261%20Ordonnance%20relative%20aux%20exon%C3%A9rations%20de%20l%E2%80%99imp%C3%B4t.md) | Ordonnance relative aux exonérations de l’impôt |  | 1989-01-01 | 1989-01-01 |
 | [641.262](641.262%20Ordonnance%20relative%20au%20traitement%20fiscal%20de%20la%20pr%C3%A9voyance%20professionnelle.md) | Ordonnance relative au traitement fiscal de la prévoyance professionnelle |  | 1989-01-01 | 1989-01-01 |
 | [641.263](641.263%20Ordonnance%20concernant%20l%27amnistie%20fiscale.md) | Ordonnance concernant l'amnistie fiscale |  | 2010-01-01 | 2010-01-01 |
