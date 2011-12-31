@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2011-05-01"
+version_date: "2012-01-01"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ se donne la Constitution qui suit:
 
 ### Dispositions générales
 
-#### 1er mai 2011
+#### 1er janvier 2012
 
 #### La République et Canton de Neuchâtel
 
@@ -333,6 +333,14 @@ Toute personne dont la cause doit être traitée dans une procédure judiciaire 
 
 <sup>2</sup> L’Etat et les communes tiennent compte des intérêts de la famille. Ils veillent en particulier à la création de conditions qui favorisent la maternité et la paternité et qui permettent notamment de concilier la vie familiale et la vie professionnelle.
 
+##### Salaire minimum
+
+###### Art. 34a[^art_34a-1] <a id="art-34a"></a>
+
+L'Etat institue un salaire minimum cantonal dans tous les domaines d'activité économique, en tenant compte des secteurs économiques ainsi que des salaires fixés dans les conventions collectives, afin que toute personne exerçant une activité salariée puisse disposer d'un salaire lui garantissant des conditions de vie décentes.
+
+[^art_34a-1]: Introduit par D accepté en votation populaire le 27 novembre 2011, promulgué le 18 janvier 2012 (FO 2011 N° 27) avec effet rétroactif au 1er janvier 2012  
+
 ##### Réalisation de l'égalité entre les femmes et les hommes
 
 ###### Art. 35 <a id="art-35"></a>
@@ -361,7 +369,7 @@ L'Etat et les communes prennent des mesures en vue de compenser les inégalités
 
 <sup>2</sup> La loi peut prévoir une procédure qui permette à la personne interdite d’obtenir, en prouvant qu’elle est capable de discernement, sa réintégration dans le corps électoral.
 
-#### Election du Grand Conseil et du
+#### Election du Grand Conseil et du Conseil d’Etat
 
 ##### Art. 38 <a id="art-38"></a>
 
@@ -525,6 +533,8 @@ Les autorités cantonales sont tenues de donner au public des informations suffi
 
 Le Grand Conseil est élu pour quatre ans et renouvelé intégralement. Ses membres sont rééligibles. La législature prend fin quand le Grand Conseil nouvellement élu est constitué.
 
+##### Indépendance des membres
+
 ###### Art. 54 <a id="art-54"></a>
 
 Les membres du Grand Conseil délibèrent et votent sans instructions.
@@ -640,7 +650,7 @@ Les délibérations du Grand Conseil sont publiques. La loi règle les exception
 
 #### A. Composition
 
-##### Nombre de membres et mode d’élection
+##### Nombre de membres et mode
 
 ###### Art. 66 <a id="art-66"></a>
 
@@ -776,7 +786,7 @@ La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses co
 
 <sup>2</sup> Par la recommandation, le Grand Conseil peut inviter le Conseil d'Etat à prendre une mesure qui relève de la compétence législative de celui-ci. La proposition de recommandation doit être signée par vingt membres du Grand Conseil.
 
-##### Participation du Conseil d’Etat aux séances du Grand
+##### Participation du Conseil d’Etat aux séances du Grand Conseil et de ses commissions
 
 ###### Art. 82 <a id="art-82"></a>
 
@@ -1039,9 +1049,7 @@ Sont abrogés:
 
 <sup>2</sup> Le Grand Conseil fixe la date de son entrée en vigueur.
 
-Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les 23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre 2001.
-
-Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en vigueur est fixée au 1<sup>er</sup> janvier 2002.
+Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les 23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre 2001. Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en vigueur est fixée au 1<sup>er</sup> janvier 2002.
 
 ### Disposition transitoire à la modification du 26 janvier 2010[^disposition_transitoire_à_la_modificatio-1]
 
