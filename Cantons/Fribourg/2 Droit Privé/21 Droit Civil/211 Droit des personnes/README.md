@@ -9,4 +9,4 @@
 | RS | Domaine | Actes |
 |---|---|---|
 | [211.2](211.2%20Etat%20civil/) | Etat civil | <details><summary>2 actes, voir le contenu</summary>📄 <a href="211.2%20Etat%20civil/211.2.1%20Loi%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28LEC%29.md">211.2.1</a> Loi sur l’état civil<br>📄 <a href="211.2%20Etat%20civil/211.2.11%20R%C3%A8glement%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28REC%29.md">211.2.11</a> Règlement sur l’état civil</details> |
-| [211.5](211.5%20Fondations/) | Fondations | <details><summary>1 actes, voir le contenu</summary>📄 <a href="211.5%20Fondations/211.5.11%20R%C3%A8glement%20sur%20la%20surveillance%20des%20fondations%20de%20droit%20priv%C3%A9%20%28OSF%29.md">211.5.11</a> Règlement sur la surveillance des fondations de droit privé</details> |
+| [211.5](211.5%20Fondations/) | Fondations | <details><summary>1 actes, voir le contenu</summary>📄 <a href="211.5%20Fondations/211.5.11%20Ordonnance%20concernant%20la%20surveillance%20des%20fondations%20%28OSF%29.md">211.5.11</a> Ordonnance concernant la surveillance des fondations</details> |
