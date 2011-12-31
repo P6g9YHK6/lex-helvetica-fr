@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -29,8 +29,7 @@
 | [172.431](172.431%20R%C3%A8glement%20sur%20les%20indemnit%C3%A9s%20de%20d%C3%A9placements.md) | Règlement sur les indemnités de déplacements |  | 2005-08-01 | 2011-01-01 |
 | [172.432](172.432%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20diverses%20et%20de%20d%C3%A9placement%20%C3%A0%20verser%20au%20personnel%20ouvrier%E2%80%A6.md) | Règlement fixant les indemnités diverses et de déplacement à verser au personnel ouvrier et aux cantonniers du Service des routes et des cours d'eau |  | 2005-01-01 | 2011-01-01 |
 | [172.433](172.433%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20de%20commissions.md) | Arrêté sur les indemnités de commissions |  | 1999-07-01 | 2008-01-01 |
-| [172.5](172.5%20Loi%20r%C3%A9gissant%20les%20institutions%20%C3%A9tatiques%20de%20pr%C3%A9voyance.md) | Loi régissant les institutions étatiques de prévoyance |  | 2007-01-01 | 2011-01-01 |
-| [172.500](172.500%20R%C3%A8glement%20de%20base%20de%20CPVAL.md) | Règlement de base de CPVAL |  | 2010-01-01 | 2010-01-01 |
+| [172.5](172.5%20Loi%20r%C3%A9gissant%20les%20institutions%20%C3%A9tatiques%20de%20pr%C3%A9voyance.md) | Loi régissant les institutions étatiques de prévoyance |  | 2007-01-01 | 2012-01-01 |
 | [172.510](172.510%20R%C3%A8glement%20concernant%20l%27assembl%C3%A9e%20des%20d%C3%A9l%C3%A9gu%C3%A9s%20de%20CPVAL.md) | Règlement concernant l'assemblée des délégués de CPVAL |  | 2010-01-01 | 2010-01-01 |
 | [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2011-01-01 |
 | [172.61](172.61%20Loi%20supprimant%20une%20instance%20de%20recours%20administratif.md) | Loi supprimant une instance de recours administratif |  | 1996-03-15 | 1996-03-15 |
