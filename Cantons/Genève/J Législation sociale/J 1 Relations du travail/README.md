@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -14,12 +14,13 @@
 | [J 1 15.01](J%201%2015.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28RCRCT%29.md) | Règlement d’application de la loi concernant la Chambre des relations collectives de travail | RCRCT | 2005-03-03 | 2011-04-14 |
 | [J 1 20](J%201%2020%20Loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20employ%C3%A9s%20%28LPGFE%29.md) | Loi protégeant les garanties fournies par les employés | LPGFE | 1959-04-01 | 2007-01-27 |
 | [J 1 45](J%201%2045%20Loi%20sur%20les%20jours%20f%C3%A9ri%C3%A9s%20%28LJF%29.md) | Loi sur les jours fériés | LJF | 1991-01-01 | 1991-01-01 |
-| [J 1 50.03](J%201%2050.03%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20de%20l%E2%80%99%C3%A9conomie%20domestique%20%28CTT-EDom%29.md) | Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique | CTT-EDom | 2005-05-03 | 2011-05-03 |
-| [J 1 50.09](J%201%2050.09%20Contrat-type%20de%20travail%20de%20l%E2%80%99agriculture%20%28CTT-Agri%29.md) | Contrat-type de travail de l’agriculture | CTT-Agri | 2004-07-01 | 2011-01-01 |
-| [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20de%20la%20floriculture%20%28CTT-Flor%29.md) | Contrat-type de travail de la floriculture | CTT-Flor | 2004-07-01 | 2011-01-01 |
-| [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20majeurs%20%28CTT-TPMaj%29.md) | Contrat-type de travail des jeunes gens au pair majeurs | CTT-TPMaj | 2004-07-01 | 2011-01-01 |
-| [J 1 50.15](J%201%2050.15%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20mineurs%20%28CTT-TPMin%29.md) | Contrat-type de travail des jeunes gens au pair mineurs | CTT-TPMin | 2004-07-01 | 2011-01-01 |
-| [J 1 50.16](J%201%2050.16%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20des%20esth%C3%A9ticiennes%20%28CTT-Esth%C3%A9%29.md) | Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes | CTT-Esthé | 2007-10-01 | 2010-01-01 |
+| [J 1 50.03](J%201%2050.03%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20de%20l%E2%80%99%C3%A9conomie%20domestique%20%28CTT-EDom%29.md) | Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique | CTT-EDom | 2005-05-03 | 2012-01-01 |
+| [J 1 50.09](J%201%2050.09%20Contrat-type%20de%20travail%20de%20l%E2%80%99agriculture%20%28CTT-Agri%29.md) | Contrat-type de travail de l’agriculture | CTT-Agri | 2004-07-01 | 2012-01-01 |
+| [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20de%20la%20floriculture%20%28CTT-Flor%29.md) | Contrat-type de travail de la floriculture | CTT-Flor | 2004-07-01 | 2012-01-01 |
+| [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20majeurs%20%28CTT-TPMaj%29.md) | Contrat-type de travail des jeunes gens au pair majeurs | CTT-TPMaj | 2004-07-01 | 2012-01-01 |
+| [J 1 50.15](J%201%2050.15%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20mineurs%20%28CTT-TPMin%29.md) | Contrat-type de travail des jeunes gens au pair mineurs | CTT-TPMin | 2004-07-01 | 2012-01-01 |
+| [J 1 50.16](J%201%2050.16%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20des%20esth%C3%A9ticiennes%20%28CTT-Esth%C3%A9%29.md) | Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes | CTT-Esthé | 2007-10-01 | 2012-01-01 |
+| [J 1 50.21](J%201%2050.21%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20de%20travail%20des%20bureaux%E2%80%A6%20%28ArCCT-BIC%29.md) | Arrêté étendant le champ d'application de la convention collective de travail des bureaux d'ingénieurs de la construction et des techniques du bâtiment conclue à Genève le 28 septembre 2006 | ArCCT-BIC | 2012-01-01 | 2012-01-01 |
 | [J 1 50.22](J%201%2050.22%20Convention%20collective%20de%20travail%20des%20bureaux%20d%E2%80%99ing%C3%A9nieurs%20de%20la%20construction%E2%80%A6%20%28CCT-BIC%29.md) | Convention collective de travail des bureaux d’ingénieurs de la construction et des techniques du bâtiment conclue à Genève le 28 septembre 2006 | CCT-BIC | 2011-06-01 | 2011-06-01 |
 | [J 1 50.23](J%201%2050.23%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20pour%20la%20retraite%E2%80%A6%20%28ArCCRAMB%29.md) | Arrêté étendant le champ d'application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève conclue à Genève le 3 mai 2004 | ArCCRAMB | 2005-07-01 | 2011-09-01 |
 | [J 1 50.24](J%201%2050.24%20Convention%20collective%20pour%20la%20retraite%20anticip%C3%A9e%20dans%20la%20m%C3%A9tallurgie%20du%20b%C3%A2timent%20%28CCRAMB%29.md) | Convention collective pour la retraite anticipée dans la métallurgie du bâtiment | CCRAMB | 2005-07-01 | 2011-09-01 |

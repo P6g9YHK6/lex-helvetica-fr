@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2011-01-18"
+version_date: "2012-01-01"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -172,7 +172,7 @@ L’Etat soutient les mesures d’information et d’éducation sexuelles ainsi 
 
 ### Art. 28 Principe <a id="art-28"></a>
 
-1 Sur la base d’une évaluation de la santé de la population, la planification sanitaire cantonale a pour buts de déterminer les besoins en soins compte tenu de l’évolution démographique, de définir les moyens de les satisfaire de la façon la plus rationnelle et la plus économique et de garantir des soins appropriés de qualité. 2 Le Conseil d’Etat présente au Grand Conseil tous les 4 ans une planification sanitaire cantonale comportant notamment les objectifs, les activités, les organismes responsables et les modes de financement. Le Grand Conseil se prononce dans les 6 mois sous forme de résolution. 3 La planification sanitaire comprend notamment le plan cantonal de promotion de la santé et de prévention ainsi que le plan cantonal d’accès aux soins 4 La réalisation, l’exécution et le financement de la planification sanitaire sont fixés dans des dispositions légales spécifiques.
+1 Sur la base d’une évaluation de la santé de la population, la planification sanitaire cantonale a pour buts de déterminer les besoins en soins compte tenu de l’évolution démographique, de définir les moyens de les satisfaire de la façon la plus rationnelle et la plus économique et de garantir des soins appropriés de qualité. 2 La planification sanitaire cantonale est évaluée tous les 4 ans. (10) 3 Le Conseil d’Etat procède à l’évaluation de la planification sanitaire cantonale tous les 4 ans. Sur cette base, il présente au Grand Conseil une planification sanitaire cantonale comportant notamment les objectifs, les activités, les organismes responsables et les modes de financement. Le Grand Conseil se prononce dans les 6 mois sous forme de résolution.(10) 4 La planification sanitaire comprend notamment le plan cantonal de promotion de la santé et de prévention ainsi que le plan cantonal d’accès aux soins. (10) 5 La réalisation, l’exécution et le financement de la planification sanitaire sont fixés dans des dispositions légales spécifiques. (10)
 
 ### Art. 29 Plan cantonal de promotion de la santé et de prévention <a id="art-29"></a>
 
@@ -778,7 +778,7 @@ Les dispositions prévues à l’article 46 de la loi fédérale sur les profess
 - l) aura, sans droit, proposé à la vente, administré ou remis des produits thérapeutiques, ou prescrit ceux dont la vente est soumise à ordonnance médicale;
 - m) aura contrevenu aux injonctions et interdictions fixées par le Conseil d’Etat en application de l’article 124.
 
-2 La tentative et la complicité sont punissables.(4) 3 Les dispositions pénales de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont réservées. (4) 4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale.
+2 La tentative et la complicité sont punissables.(4) 3 Les dispositions pénales de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont réservées. (4) 4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale suisse, du 5 octobre 2007. (9)
 
 ### Art. 135(6) Voies de droit <a id="art-135"></a>
 
@@ -826,3 +826,5 @@ n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 1
 | 6. n.t. : 135 | 26.09.2010 | 01.01.2011 |
 | 7. n.t. : 78 phr. 2, 124/4, 135/2 | 19.11.2010 | 18.01.2011 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (12/5, 35/2) | 01.01.2011 | 01.01.2011 |
+| 9. n.t. : 134/4 | 27.05.2011 | 27.09.2011 |
+| 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 28/3 | 23.09.2011 | 01.01.2012 |
