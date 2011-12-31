@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -11,11 +11,12 @@
 | [410.210](410.210%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20au%20concordat%20intercantonal%E2%80%A6%20%28HEP-BEJUNE%29.md) | Arrêté portant adhésion de la République et Canton du Jura au concordat intercantonal créant une Haute école pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEP-BEJUNE) | HEP-BEJUNE | 2001-02-01 | 2001-02-01 |
 | [410.210.1](410.210.1%20Loi%20sur%20la%20Haute%20Ecole%20p%C3%A9dagogique%20%28HEP-BEJUNE%29.md) | Loi sur la Haute Ecole pédagogique (HEP-BEJUNE) |  | 2001-03-01 | 2001-03-01 |
 | [410.210.10](410.210.10%20Ordonnance%20r%C3%A9glant%20la%20formation%20professionnelle%20pour%20l%27enseignement%20secondaire%20durant%20la%20p%C3%A9riode%E2%80%A6.md) | Ordonnance réglant la formation professionnelle pour l'enseignement secondaire durant la période transitoire d'introduction de la loi sur la Haute Ecole pédagogique |  | 2001-04-01 | 2001-04-01 |
-| [410.210.11](410.210.11%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20sur%20la%20formation%20du%20corps%20enseignant.md) | Ordonnance portant exécution de la loi sur la formation du corps enseignant |  | 1993-08-01 | 1993-08-01 |
+| [410.210.11](410.210.11%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20sur%20la%20formation%20du%20corps%20enseignant.md) | Ordonnance portant exécution de la loi sur la formation du corps enseignant |  | 1993-08-01 | 2012-01-01 |
 | [410.210.114](410.210.114%20R%C3%A8glement%20concernant%20la%20participation%20des%20adultes%20aux%20cours%20et%20manifestations%20de%20l%E2%80%99Institut%E2%80%A6.md) | Règlement concernant la participation des adultes aux cours et manifestations de l’Institut pédagogique |  | 1985-11-01 | 1985-11-01 |
 | [410.210.12](410.210.12%20Ordonnance%20sur%20la%20formation%20p%C3%A9dagogique%20des%20candidats%20%C3%A0%20l%E2%80%99enseignement%20dans%20les%20%C3%A9coles%20moyennes.md) | Ordonnance sur la formation pédagogique des candidats à l’enseignement dans les écoles moyennes |  | 1995-08-01 | 1995-08-01 |
 | [410.210.13](410.210.13%20Ordonnance%20instituant%20un%20concours%20d%E2%80%99entr%C3%A9e%20%C3%A0%20l%E2%80%99Institut%20p%C3%A9dagogique.md) | Ordonnance instituant un concours d’entrée à l’Institut pédagogique |  | 1984-01-01 | 1984-01-01 |
 | [410.210.14](410.210.14%20Ordonnance%20concernant%20le%20passage%20de%20ma%C3%AEtres%20primaires%20dans%20l%E2%80%99enseignement%20secondaire%20et%20vice-versa%E2%80%A6.md) | Ordonnance concernant le passage de maîtres primaires dans l’enseignement secondaire et vice-versa et l’accès des maîtresses ACT à l’enseignement des activités manuelles |  | 1992-08-01 | 1992-08-01 |
+| [410.210.15](410.210.15%20Ordonnance%20sur%20la%20reconnaissance%20des%20titres%20d%27enseignement.md) | Ordonnance sur la reconnaissance des titres d'enseignement |  | 2012-01-01 | 2012-01-01 |
 | [410.210.16](410.210.16%20Directives%20concernant%20les%20honoraires%2C%20indemnit%C3%A9s%20et%20autres%20prestations%20accord%C3%A9s%20dans%20le%20cadre%E2%80%A6.md) | Directives concernant les honoraires, indemnités et autres prestations accordés dans le cadre des cours de perfectionnement et de formation continue du corps enseignant |  | 1997-01-01 | 1997-01-01 |
 | [410.251](410.251%20Loi%20sur%20les%20traitements%20des%20membres%20du%20corps%20enseignant.md) | Loi sur les traitements des membres du corps enseignant |  | 1995-01-01 | 2007-01-01 |
 | [410.251.1](410.251.1%20D%C3%A9cret%20sur%20les%20traitements%20des%20membres%20du%20corps%20enseignant.md) | Décret sur les traitements des membres du corps enseignant |  | 2000-01-01 | 2009-01-01 |
