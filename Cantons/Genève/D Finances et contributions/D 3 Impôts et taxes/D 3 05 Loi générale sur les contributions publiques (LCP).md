@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1718,91 +1718,73 @@ La taxe est recouvrée par l'administration fiscale.
 
 #### [Art. 386, 387, 388, 389, 390](159) <a id="art-386"></a> <a id="art-387"></a> <a id="art-388"></a> <a id="art-389"></a> <a id="art-390"></a>
 
-### Titre IV Impôt sur les chiens et assurance-responsabilité civile
+#### Titre IV(237) Impôt sur les chiens
 
-#### Chapitre I Impôt sur les chiens
+##### Art. 391(237) Autorité de taxation et de perception <a id="art-391"></a>
 
-##### Art. 391 Principe <a id="art-391"></a>
+L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département des finances, soit pour lui l'administration fiscale cantonale.
 
-1 Tout propriétaire ou détenteur de chiens dans le canton est soumis à un impôt dont les montants sont les suivants :
+##### Art. 392(237) Principes <a id="art-392"></a>
+
+1 Le détenteur de chien (ci-après : détenteur) au sens de la loi sur les chiens, du 18 mars 2011, domicilié dans le canton, est soumis à un impôt annuel. 2 L'impôt est dû à compter du trimestre dans lequel le chien atteint l'âge de 6 mois et pour autant que la détention ait duré au moins un trimestre durant l'année. 3 Lorsque la détention du chien prend fin en cours d'exercice, il est accordé un remboursement correspondant aux trimestres restant à courir, tout trimestre entamé restant dû. 4 Les centimes additionnels communaux, ainsi que les taxes destinées à lutter contre les épizooties, au sens de la loi sur le fonds cantonal des épizooties, du 18 juin 1938, et à la couverture des dommages provoqués par les chiens errants, au sens de la loi sur les chiens, du 18 mars 2011, sont prélevés en même temps que l'impôt cantonal. 5 Il ne peut être perçu sur cet impôt aucun centime additionnel au profit de l'Etat. 6 L'impôt sur les chiens ne peut faire l'objet d'aucune remise.
+
+##### Art. 393(237) Montant de l'impôt <a id="art-393"></a>
+
+L'impôt sur les chiens s'élève à :
 
 - a) 50 F pour le premier chien;
 - b) 70 F pour le deuxième chien;
-- c) 100 F dès le troisième chien. (220)
+- c) 100 F pour le troisième chien et les suivants.
 
-2 L’impôt est dû dès le trimestre dans lequel le chien atteint l’âge de 6 mois. 3 Pour toute marque rendue dans le courant de l’exercice, il est accordé sur présentation du reçu un remboursement correspondant aux trimestres restant à courir, tout trimestre entamé restant dû. 4 Les propriétaires, possesseurs ou gardiens de chiens sont responsables du paiement de l’impôt. 5 Les chiens d’aveugles sont exonérés de l’impôt. 6 Il ne peut être perçu sur cet impôt aucun centime additionnel au profit de l’Etat. 7 L'Etat peut déléguer la perception de l'impôt aux communes. (220)
+##### Art. 394(237) Exonérations <a id="art-394"></a>
 
-##### Art. 392 Marque de contrôle <a id="art-392"></a>
+1 Sont exonérés de l'impôt :
 
-1 Tout chien doit porter à son collier une marque officielle de contrôle, annuelle et numérotée. Cette marque est délivrée par le département des finances (184). Elle est distincte d’une année à l’autre. 2 Tout propriétaire ou tout détenteur de chien a l’obligation de le munir de cette marque, même lorsque la propriété ou la détention ne commence qu’au cours de l’année. 3 Tout contrevenant au présent article est passible des pénalités prévues à l’article 395.
+- a) les détenteurs de chiens d'assistance aux handicapés;
+- b) les personnes morales, reconnues d'utilité publique, actives dans la protection des animaux et ayant pour but l'accueil de chiens momentanément sans détenteur en vue de leur placement;
+- c) les détenteurs de chiens utilitaires affectés à des tâches militaires, de police, de douanes, de garde des frontières, de garde de l'environnement et de sauvetage.
 
-##### Art. 393(220) Date du paiement <a id="art-393"></a>
+2 Sont réservés les privilèges fiscaux accordés en vertu de l'article 2, alinéa 2, de la loi fédérale sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu’Etat hôte, du 22 juin 2007. 3 Pour bénéficier de l'exonération, le détenteur doit présenter les documents justifiant l'exonération au service de la consommation et des affaires vétérinaires.
 
-La date du paiement de l'impôt est fixée par voie réglementaire.
+##### Art. 395(237) Collaboration entre autorités <a id="art-395"></a>
 
-##### Art. 394(212) Puce électronique <a id="art-394"></a>
+1 Le département chargé du service de la consommation et des affaires vétérinaires transmet au département des finances les données nécessaires à la taxation et à la perception de l'impôt. 2 Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données visée à l'article 34 de la loi sur les chiens, du 18 mars 2011. 3 Les départements concernés se communiquent toute information nécessaire à la mise à jour du fichier mentionné à l'alinéa 2 et au prélèvement correct de l'impôt.
 
-Tout chien doit être porteur, pour être identifié, d'une puce électronique compatible avec les systèmes de lecture en vigueur en Suisse.
+##### Art. 396(237) Autres dispositions applicables <a id="art-396"></a>
 
-##### Art. 395 Fourrière <a id="art-395"></a>
+Les articles 11, 17 à 22, 24, 39 à 57, 59 à 61, 69, 75, 77 et 78 de la loi de procédure fiscale, du 4 octobre 2001, et les articles 21 à 30, 32 et 33, 36, 38 et 39, 42 et 43 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, sont applicables directement ou par analogie à l'impôt sur les chiens, sauf dérogations prévues par le présent titre.
 
-1 Tout chien qui n'est pas porteur, à l'expiration du délai de paiement, de la puce électronique et de la marque est saisi, mis en fourrière et séquestré si, dans un délai de 6 jours, son propriétaire ne le réclame pas.(212) 2 Le Conseil d’Etat est autorisé à réduire ce délai de réclamation si les circonstances l’exigent. 3 La restitution du chien n’a lieu que sur le vu du récépissé de l’impôt et du paiement d’une amende qui peut s’élever à trois fois le montant de l’impôt. 4 Cette amende est perçue par le département de la sécurité, de la police et de l’environnement (233).
+#### [Art. 397, 398, 399](237) <a id="art-397"></a> <a id="art-398"></a> <a id="art-399"></a>
 
-##### Art. 396 Sanctions <a id="art-396"></a>
+#### Titre V(59) Impôts sur les cyclomoteurs(166)
 
-1 Le propriétaire ou le détenteur dont le chien porte une marque appartenant à un tiers sera puni de l'amende. (218) Disparition de la marque 2 Le propriétaire ou le détenteur du chien a l’obligation de déclarer au département des finances (184) toute disparition de la marque, dans un délai de 3 jours, sous peine d’amende de 10 à 250 F. Remplacement de la marque 3 Les marques disparues sont annulées et ne sont remplacées gratuitement, sous réserve d’un émolument administratif pour formalités, que sur le vu du reçu de l’impôt. L’avis d’annulation de la marque est publié 2 fois dans la Feuille d’avis officielle, à 8 jours d’intervalle, aux frais du propriétaire ou du détenteur du chien.
-
-##### Art. 397 Allocation <a id="art-397"></a>
-
-Sur le produit de l’impôt, il est alloué à la maison de retraite du Petit-Saconnex une somme de 25 000 F inscrite chaque année au budget.
-
-#### Chapitre II Assurance-responsabilité civile
-
-##### Art. 398 Principe <a id="art-398"></a>
-
-1 Tout propriétaire ou tout détenteur de chien dans le canton est dans l’obligation de s’assurer contre les conséquences de la responsabilité civile auprès d’une compagnie d’assurances autorisée à travailler en Suisse, pour les sommes minimums suivantes :
-
-100 000 F par sinistre, sans dépasser,
-
-30 000 F par victime,
-
-10 000 F pour dégâts matériels.
-
-2 Aucune marque ne peut être délivrée sans présentation d’une attestation d’assurance indiquant que le propriétaire ou le détenteur est assuré, conformément à la loi, pour toute la durée de la validité de la marque et que la prime d’assurance est dûment acquittée. 3 Il n’est pas accordé de dispense.
-
-##### Art. 399 Modalités d’assurance <a id="art-399"></a>
-
-1 Dans la limite des montants minimums d’assurance prévus à l’article 398 ci-dessus, l’Etat couvre les dommages-intérêts résultant de lésions corporelles ou dégâts matériels provoqués par des chiens errant sur le territoire du canton et dont l’identité des propriétaires ou des détenteurs ne peut pas être établie par les services compétents de l’Etat. Si le responsable est identifié ultérieurement, l’Etat peut exercer le droit de recours contre lui et contre son assureur. 2 Le Conseil d’Etat est autorisé à conclure une police d’assurance pour l’exécution du présent article. La prime de cette assurance est fixée par le Conseil d’Etat et perçue en même temps que l’impôt auquel elle s’ajoute. Elle est indivisible et n’est restituée en aucun cas. 3 L’assureur a le même droit de recours que l’Etat contre le responsable. 4 Les personnes lésées qui sont assurées par la loi fédérale sur l’assurance-maladie, du 18 mars 1994, ou par la loi fédérale sur l’assurance-accident, du 20 mars 1981, ou par une autre assurance, ne peuvent faire valoir des prétentions contre l’Etat que dans la mesure où les dommages subis ne sont pas ou sont insuffisamment couverts par ces assurances (garantie subsidiaire).(197)
-
-##### Titre V(59) Impôts sur les cyclomoteurs(166)
-
-###### Art. 400(166) Assiette <a id="art-400"></a>
+##### Art. 400(166) Assiette <a id="art-400"></a>
 
 Il est perçu un impôt annuel sur les cyclomoteurs qui utilisent la voie publique.
 
-###### Art. 401(166) <a id="art-401"></a>
+##### Art. 401(166) <a id="art-401"></a>
 
-###### Art. 402(166) Débiteur <a id="art-402"></a>
+##### Art. 402(166) Débiteur <a id="art-402"></a>
 
 L’impôt est dû par le détenteur du cyclomoteur.
 
-###### Art. 403 Exclusion des centimes additionnels <a id="art-403"></a>
+##### Art. 403 Exclusion des centimes additionnels <a id="art-403"></a>
 
 Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présent titre.
 
-###### Art. 404(166) Perception <a id="art-404"></a>
+##### Art. 404(166) Perception <a id="art-404"></a>
 
 L’impôt est perçu par le département de la sécurité, de la police et de l’environnement (233) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 
-###### Art. 405(166) Montant <a id="art-405"></a>
+##### Art. 405(166) Montant <a id="art-405"></a>
 
 Le montant de l’impôt est de 10 F.
 
-###### Art. 406(166) Dégrèvement <a id="art-406"></a>
+##### Art. 406(166) Dégrèvement <a id="art-406"></a>
 
 Le montant de l’impôt est réduit de moitié lorsque le signe distinctif et le permis pour cyclomoteur sont délivrés après le 31 août.
 
-###### Art. 407(166) Exonération <a id="art-407"></a>
+##### Art. 407(166) Exonération <a id="art-407"></a>
 
 L’impôt n’est pas perçu :
 
@@ -1810,17 +1792,17 @@ L’impôt n’est pas perçu :
 - b) pour les cyclomoteurs munis d’un signe distinctif valable délivré par un autre canton;
 - c) pour les cyclomoteurs étrangers qui ne sont pas employés régulièrement pour se rendre en Suisse.
 
-###### Art. 408(159) Assurance collective <a id="art-408"></a>
+##### Art. 408(159) Assurance collective <a id="art-408"></a>
 
 Le Conseil d’Etat est chargé de conclure l’assurance collective prévue à l’article 35 de l’ordonnance du Conseil fédéral sur l’assurance des véhicules, du 20 novembre 1959.
 
-###### Art. 409(225) Autres dispositions applicables <a id="art-409"></a>
+##### Art. 409(225) Autres dispositions applicables <a id="art-409"></a>
 
 Les dispositions pertinentes de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, et de la loi de procédure fiscale, du 4 octobre 2001 (articles 4, 11 et 12, 22, 39 à 54, 59 à 61, 69, 75, 77 à 79), sont applicables directement ou par analogie à l'impôt sur les cyclomoteurs, sauf dérogations prévues par le présent titre.
 
-###### Art. 410(60) <a id="art-410"></a>
+##### Art. 410(60) <a id="art-410"></a>
 
-##### Titre VI(60) Impôts sur les véhicules à moteur et sur leurs remorques
+#### Titre VI(60) Impôts sur les véhicules à moteur et sur leurs remorques
 
 #### Chapitre I Principe
 
@@ -1846,7 +1828,7 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 | a) | jusqu’à 31 kW | 165 F |
 |---|---|---|
-| b) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW | 5 F |
+| b) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW |
 | c) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW | 20 F |
 | d) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW | 30 F |
 | e) | en sus, par tranche ou fraction de tranche de 5 kW | 40 F |
@@ -2000,15 +1982,13 @@ Le barème est le suivant :
 
 2° plus de 5 mètres et jusqu’à 8,5 mètres 85 F
 
-3° plus de 8,5 mètres et jusqu’à 10,5 mètres 125 F
-
-4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre 35 F
+3° plus de 8,5 mètres et jusqu’à 10,5 mètres 125 F 4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre 35 F
 
 - e) chaland, barques à marchandises, engins de travail et assimilés :
 
 1° jusqu’à 10 tonnes 95 F
 
-2° en sus par tonne ou fraction de tonne 5 F
+2° en sus par tonne ou fraction de tonne
 
 - f) plaque professionnelle 150 F
 
@@ -2597,6 +2577,8 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 
 234\. n. : 5e partie, 459; 02.07.2010 31.08.2010 n.t. : 312/6
 
-235\. n.t. : 175/b, 198/r, 212/3. 220/1, 276/h; 28.11.2010 01.01.2011 a. : 189
+235\. n.t. : 175/b, 198/r, 212/3, 220/1, 276/h; 28.11.2010 01.01.2011 a. : 189
 
 236\. n.t. : rectification selon 7C/1, B 2 05 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2) 01.01.2011 01.01.2011
+
+237\. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396; 27.11.2011 01.01.2012 a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399

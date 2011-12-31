@@ -4,7 +4,7 @@ nr: "K 1 06"
 title: "Loi sur le réseau de soins et le maintien à domicile"
 short: "LSDom"
 link: "https://www.lexfind.ch/fe/de/tol/31845"
-version_date: "2011-02-08"
+version_date: "2012-01-01"
 type: "Loi"
 in_force_since: "2010-02-01"
 source_format: "pdf"
@@ -100,7 +100,7 @@ La formation continue et permanente des professionnels de la santé au sens de l
 
 ### Art. 12 Communication <a id="art-12"></a>
 
-1 Afin de favoriser l'orientation et le suivi adéquats des bénéficiaires dans le cadre du réseau de soins, la communication de données personnelles, y compris par voie électronique, est autorisée, avec le consentement du bénéficiaire, entre les différents partenaires publics et/ou privés lorsqu'elles sont nécessaires à l'accomplissement des tâches prévues par la présente loi. 2 L'autorité compétente en matière d'orientation peut obtenir, y compris par voie électronique, d'autres institutions publiques ou privées les données personnelles nécessaires à l'évaluation des ressources des bénéficiaires, et ce de manière à permettre une orientation adéquate.
+1 Afin de favoriser l'orientation et le suivi adéquats des bénéficiaires dans le cadre du réseau de soins, la communication de données personnelles, y compris par voie électronique, est autorisée, avec le consentement du bénéficiaire, entre les différents partenaires publics et/ou privés lorsqu'elles sont nécessaires à l'accomplissement des tâches prévues par la présente loi. 2 L'institution compétente en matière d'orientation peut obtenir, y compris par voie électronique, d'autres institutions publiques ou privées les données personnelles nécessaires à l'évaluation des ressources des bénéficiaires, et ce de manière à permettre une orientation adéquate.(3)
 
 ## Titre IV Maintien à domicile
 
@@ -129,7 +129,7 @@ Les prestations favorisant le maintien à domicile s'effectuent :
 
 - a) en priorité au domicile des personnes ainsi qu'au cabinet médical du médecin traitant;
 - b) dans les services de soins ambulatoires, publics et privés;
-- c) dans les centres de maintien à domicile de la fondation de droit privé des services d'aide et de soins à domicile (FSASD);
+- c) dans les centres de maintien à domicile de l'Institution de maintien, d'aide et de soins à domicile, et dans leurs antennes; (3)
 - d) dans les structures intermédiaires.
 
 ### Chapitre II Organisation d'aide et de soins à domicile
@@ -227,3 +227,6 @@ Modifications :
 | 2. n. : (d. : 14/b-c >> 14/c-d) 14/b; | 19.11.2010 | 08.02.2011 |
 
 n.t. : 22 phr. 1, 22/c, 22/d, 22/g, 23
+
+| 3. n.t. : 12/2, 16/c | 18.03.2011 | 01.01.2012 |
+|---|---|---|
