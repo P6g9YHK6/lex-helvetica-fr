@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [900.64](900.64%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20plan%20cantonal%20de%20soutien%20en%20vue%20de%20contrer%20les%20effets%20de%20la%20crise%20dans%E2%80%A6.md) | Règlement d'exécution du plan cantonal de soutien en vue de contrer les effets de la crise dans le canton de Fribourg (insertion professionnelle des jeunes ayant terminé leur formation) |  | 2009-08-01 | 2010-07-01 |
 | [900.65](900.65%20R%C3%A8glement%20relatif%20%C3%A0%20la%20structure%20Seed%20capital.md) | Règlement relatif à la structure Seed capital |  | 2010-04-01 | 2010-04-01 |
 | [900.66](900.66%20R%C3%A8glement%20fixant%20les%20conditions%20d%27utilisation%20du%20Fonds%20de%20soutien%20%C3%A0%20l%27innovation.md) | Règlement fixant les conditions d'utilisation du Fonds de soutien à l'innovation |  | 2011-01-01 | 2011-01-01 |
+| [900.67](900.67%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20plan%20cantonal%20de%20soutien%20en%20vue%20de%20contrer%20les%20effets%20de%20la%20crise%20dans%E2%80%A6.md) | Règlement d'exécution du plan cantonal de soutien en vue de contrer les effets de la crise dans le canton de Fribourg (encouragement à l'engagement de demandeurs ou demandeuses d'emploi âgés de 55 ans et plus) |  | 2012-01-01 | 2012-01-01 |
