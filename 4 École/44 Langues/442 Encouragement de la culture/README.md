@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [442.124](442.124%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27acteurs%20culturels%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement des organisations d'acteurs culturels professionnels pour les années 2012 à 2015 |  | 2012-01-01 | 2012-01-01 ([RO 2011 6163](https://fedlex.data.admin.ch/eli/oc/2011/859)) |
 | [442.125](442.125%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27amateurs%20actifs%20dans%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement des organisations d'amateurs actifs dans le domaine culturel pour les années 2012 à 2015 |  | 2012-01-01 | 2012-01-01 ([RO 2011 6167](https://fedlex.data.admin.ch/eli/oc/2011/860)) |
 | [442.126](442.126%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20%C3%A0%20la%20lutte%20contre%20l%27illettrisme%20pour%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement relatif à la lutte contre l'illettrisme pour les années 2012 à 2015 |  | 2012-01-01 | 2012-01-01 ([RO 2011 6171](https://fedlex.data.admin.ch/eli/oc/2011/861)) |
+| [442.127](442.127%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20de%20promotion%20de%20la%20lecture%20pour%20les%20ann%C3%A9es%202012%20%C3%A0%202015%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime de promotion de la lecture pour les années 2012 à 2015 |  | 2012-01-01 | 2012-01-01 ([RO 2011 6175](https://fedlex.data.admin.ch/eli/oc/2011/862)) |
 | [442.13](442.13%20R%C3%A8glement%20de%20la%20Fondation%20Gottfried%20Keller.md) | Règlement de la Fondation Gottfried Keller, du 1<sup>er</sup> juin 1948 |  | 1948-06-05 | 2007-09-01 ([RO 2007 3989](https://fedlex.data.admin.ch/eli/oc/2007/534)) |
 | [442.132.1](442.132.1%20R%C3%A8glement%20d%27organisation%20de%20la%20fondation%20Pro%20Helvetia%20%282011%29.md) | Règlement d'organisation du 23 novembre 2011 de la fondation Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RO 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
 | [442.132.2](442.132.2%20Ordonnance%20sur%20les%20subventions%20de%20la%20fondation%20Pro%20Helvetia%20%282011%29.md) | Ordonnance du 23 novembre 2011 sur les subventions de la fondation Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RO 2011 5883](https://fedlex.data.admin.ch/eli/oc/2011/815)) |
