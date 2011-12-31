@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -115,6 +115,67 @@ Les fournisseurs de prestations et leurs associations ont l’obligation de comm
 ### Art. 16 Garantie de traitement <a id="art-16"></a>
 
 1 Lorsqu’aucun arrangement n’est trouvé avec les fournisseurs de prestations qui se sont récusés, le Conseil d’Etat prend les mesures nécessaires pour garantir le traitement de tous les assurés conformément à la LAMal. 2 Il peut arrêter à cette fin que tout ou partie des fournisseurs de prestations qui se sont récusés sont tenus de traiter les assurés conformément au tarif conventionnel ou officiel en vigueur. 3 Lorsqu’une convention tarifaire avec une ou plusieurs associations de médecins a expiré, la protection tarifaire est garantie au tarif de base du tarif-cadre. 4 Seuls les assurés soumis à la LAMal bénéficient de la protection tarifaire. Dans les autres cas, le fournisseur de prestations peut appliquer un tarif privé.
+
+### Chapitre IVA(25) Planification et financement des établissements hospitaliers
+
+#### Art. 16A(25) Principes <a id="art-16a"></a>
+
+1 La planification hospitalière cantonale vise à couvrir les besoins en soins hospitaliers des habitants du canton, indépendamment de leur couverture d’assurance en la matière. Elle est réexaminée régulièrement. 2 Pour déterminer ces besoins, le département chargé de la santé se fondenotamment sur des statistiques médicales, des éventuels déséquilibres existant entre l'offre et la demande de prestations hospitalières, des scénarios démographiques et sur toute autre donnée utile. 3 Dans ce cadre, il peut faire appel à la commission consultative en matière de planification hospitalière. Cette dernière émet des recommandations concernant les besoins en soins hospitaliers des habitants du canton et la mise en œuvre de ladite planification.
+
+#### Art. 16B(25) Liste hospitalière <a id="art-16b"></a>
+
+1 Le Conseil d'Etat établit la liste hospitalière conformément à la législation fédérale et cantonale. 2 Tout établissement hospitalier, qu’il soit public ou privé, y compris les maisons de naissance, remplissant les exigences posées par l’article 39, alinéa 1, lettres a à c, LAMal, est susceptible d’être pris en considération lors de l’établissement de la liste hospitalière. 3 La liste hospitalière garantit une offre suffisante de prestations par rapport aux besoins des habitants du canton en matière d'hospitalisation. Elle tient compte :
+
+- a) des besoins couverts par l'offre des hôpitaux ne figurant pas sur la liste;
+- b) des besoins couverts par l'offre des hôpitaux hors canton;
+- c) des besoins couverts dans le cadre d'éventuels projets pilotes permettant la prise en charge de prestations dans des zones frontières, au sens de l'article 36a de l’ordonnance fédérale sur l’assurance-maladie, du 27 juin 1995.
+
+4 La liste hospitalière doit être rendue publique. Elle mentionnepour chaque établissement l'éventail de prestations pour lequel il est mandaté. 5 Pour figurer sur la liste hospitalière, un établissement doit répondre aux critères suivants :
+
+- a) être reconnu comme indispensable à la couverture des besoins des habitants du canton dans le domaine hospitalier, conformément à la planification cantonale;
+- b) s'engager à développer et à exploiter des synergies entre hôpitaux en instaurant des collaborations transversales, notamment en matière d'utilisation des infrastructures, des compétences, des équipements et en matière d'échange électronique de données sur les patients;
+- c) garantir une qualité dans la fourniture de ses prestations et répondre aux recommandations en la matière, notamment traiter un nombre suffisant de cas par discipline médicale;
+- d) assurer le caractère économique et l'efficience des prestations qu'il fournit;
+- e) assurer la sécurité des patients;
+- f) conclure avec l'Etat un mandat de prestations.
+
+#### Art. 16C(25) Mandats de prestations <a id="art-16c"></a>
+
+1 Le Conseil d'Etat conclut des mandats de prestations avec les établissements sélectionnés pour figurer sur la liste hospitalière. 2 Ces mandats fixent les engagements de l'Etat et ceux des établissements répertoriés. Ils mentionnent notamment le nombre de cas par établissement et les modalités de révision des mandats. 3 Pour pouvoir conclure un mandat de prestations, un établissement doit s'engager à remplir les exigences suivantes :
+
+- a) assurer l'accès des patients au traitement dans un délai utile;
+- b) garantir une couverture des besoins prioritaires de la population, notamment en cas d'épidémies et de catastrophes;
+- c) accepter tout malade en fonction des volumes planifiés et attribués;
+- d) transmettre au département chargé de la santé les statistiques et autres instruments de mesure de son activité médicale dans le domaine de la LAMal;
+- e) fournir, annuellement, pour la part définie par le mandat de prestations, et conformément aux exigences des organismes financeurs, un décompte détaillé des recettes et dépenses d’exploitation et les états financiers y relatifs;
+- f) disposer d'un service d'urgence et/ou d'une permanence médicale, selon la planification des besoins le cas échéant, et appliquer la charte du réseau des urgences genevois (RUG);
+- g) respecter les conditions de travail telles que prévues dans les lois, les règlements et/ou les conventions collectives de travail applicables en la matière, s'agissant notamment du salaire, de l'horaire de travail ou des prestations sociales;
+- h) former du personnel de santé en fonction de ses capacités;
+- i) disposer d'un outil de surveillance de la qualité.
+
+#### Art. 16D(25) Contrôles et sanctions <a id="art-16d"></a>
+
+1 Les établissements au bénéfice d'un mandat de prestations font l'objet de contrôles par le département chargé de la santé portant notamment sur le respect de la planification et de l'affectation de la participation cantonale. 2 Sur proposition du département chargé de la santé, le Conseil d'Etat peut résilier le mandat de prestations, réduire le montant de la participation financière octroyée et/ou en exiger la restitution totale ou partielle lorsque :
+
+- a) la participation financière n'est pas utilisée en conformité au mandat de prestations;
+- b) l'établissement ne remplit pas ou remplit incorrectement son mandat;
+- c) la participation financière a été indûment versée notamment sur la base d'un état de fait inexact ou incomplet.
+
+#### Art. 16E(25) Coûts d'utilisation des immobilisations et investissements <a id="art-16e"></a>
+
+1 La part des forfaits dévolue au financement des coûts d'utilisation des immobilisations doit faire l'objet d'un décompte détaillé. 2 Les éventuels montants mis en réserve en vue de l'acquisition d'investissements futurs doivent apparaître séparément au bilan. Ils ne peuvent être utilisés par l'établissement que pour financer des équipements conformes au but et aux objectifs visés par le mandat de prestations. 3 Tout investissement structurel et/ou lié à l’acquisition de grands appareils, projeté et qui est en rapport avec l'activité définie par les mandats de prestations, doit préalablement faire l'objet d’un rapport soumis au département chargé de la santé pour approbation de la prise en compte de cet investissement dans le calcul du coût de la prestation.
+
+#### Art. 16F(25) Prise en charge des coûts <a id="art-16f"></a>
+
+1 Les prestations hospitalières faisant l'objet d'un mandat de prestations sont rémunérées selon les structures tarifaires uniformes instaurées à l'échelon national. 2 Le canton cofinance les prestations réalisées. A cette fin, le Conseil d'Etat fixe, au plus tard 9 mois avant le début de l'année civile, la part cantonale de financement au sens de l'article 49a LAMal.
+
+#### Art. 16G(25) Prestations d'intérêt général <a id="art-16g"></a>
+
+1 Pour des raisons de santé publique, le Conseil d'Etat peut confier à certains établissements l'exécution de prestations relevant de l'intérêt général et non couvertes par une assurance en application de la législation fédérale, comme notamment la formation universitaire, la recherche, le service d'urgence, ou encore le maintien de capacités hospitalières pour des raisons de politique régionale. 2 Il détermine sa participation en fonction notamment du coût des prestations concernées et d'autres sources de financement.
+
+#### Art. 16H(25) Evaluation intermédiaire <a id="art-16h"></a>
+
+Une évaluation intermédiaire de la planification hospitalière est effectuée une première fois 2 ans après l’entrée en vigueur de la présente loi.
 
 ## Chapitre V Conventions tarifaires
 
@@ -325,7 +386,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Art. 51 Dispositions transitoires <a id="art-51"></a>
 
-1 Ont droit aux subsides, les assurés qui étaient au bénéfice des prestations complémentaires au 31 décembre 1995 et qui ont perdu ce bénéfice au 1 er janvier 1996. Modification du 24 juin 2004 2 Le Conseil d'Etat fixe par règlement le revenu déterminant le droit aux subsides. (9) 3 Les attestations ouvrant un droit aux subsides jusqu'au 31 décembre 2001 sont caduques.(7) Modification du 17 décembre 2004 4 En dérogation à l'article 23, alinéa 2, de la présente loi, le subside octroyé aux assurés visés par l'article 20, alinéa 3, prend fin dès l'entrée en vigueur de cette disposition. Lorsque leur situation économique justifie l'octroi de subsides, ils peuvent présenter une demande conformément à l'article 23, alinéa 5, de la présente loi.(10)
+1 Ont droit aux subsides, les assurés qui étaient au bénéfice des prestations complémentaires au 31 décembre 1995 et qui ont perdu ce bénéfice au 1 er janvier 1996. Modification du 24 juin 2004 2 Le Conseil d'Etat fixe par règlement le revenu déterminant le droit aux subsides. (9) 3 Les attestations ouvrant un droit aux subsides jusqu'au 31 décembre 2001 sont caduques.(7) Modification du 17 décembre 2004 4 En dérogation à l'article 23, alinéa 2, de la présente loi, le subside octroyé aux assurés visés par l'article 20, alinéa 3, prend fin dès l'entrée en vigueur de cette disposition. Lorsque leur situation économique justifie l'octroi de subsides, ils peuvent présenter une demande conformément à l'article 23, alinéa 5, de la présente loi.(10) Modification du 23 septembre 2011 5 Dans le cadre du financement hospitalier et afin d'assurer une couverture suffisante des besoins, le Conseil d'Etat peut inscrire en tout temps sur la liste, à partir de l'entrée en vigueur de la modification du 23 septembre 2011 et jusqu'au 31 décembre 2014 au plus tard, un établissement hospitalier qui n'aurait pas été pris en compte lors de la planification.(25) 6 Dans l'attente des structures tarifaires communes à l'échelon national pour la psychiatrie, la réadaptation et la gériatrie, les prestations sont rémunérées selon le mode de financement valable à l'entrée en vigueur de la modification du 23 septembre 2011.(25)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -384,3 +445,4 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 | 22. a. : 3/2b | 07.05.2010 | 06.07.2010 |
 | 23. a. : 40/2 phr. 2 | 02.07.2010 | 31.08.2010 |
 | 24. n.t. : 36, 38/3, 40/1a, 45/1 | 26.09.2010 | 01.01.2011 |
+| 25. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E, 16F, 16G, 16H, 51/5, 51/6 | 23.09.2011 | 01.01.2012 |

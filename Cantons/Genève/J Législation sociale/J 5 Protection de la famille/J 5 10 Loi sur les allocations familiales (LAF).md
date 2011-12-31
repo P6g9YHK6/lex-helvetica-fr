@@ -4,7 +4,7 @@ nr: "J 5 10"
 title: "Loi sur les allocations familiales"
 short: "LAF"
 link: "https://www.lexfind.ch/fe/de/tol/30966"
-version_date: "2011-01-01"
+version_date: "2012-01-01"
 type: "Loi"
 in_force_since: "2004-10-01"
 source_format: "pdf"
@@ -115,19 +115,19 @@ L'allocation d'accueil est une prestation unique accordée pour l'enfant mineur 
 
 L'allocation de formation professionnelle est une prestation mensuelle; elle est octroyée à partir du mois qui suit celui au cours duquel l'enfant atteint l'âge de 16 ans jusqu'à la fin de sa formation, mais au plus tard jusqu'à la fin du mois au cours duquel il atteint l'âge de 25 ans.
 
-### Art. 8(13) Montants des allocations <a id="art-8"></a>
+### Art. 8(18) Montants des allocations <a id="art-8"></a>
 
-1 L'allocation de naissance ou d'accueil est de 1 000 F. 2 L'allocation pour enfant est de :
+1 L'allocation de naissance ou d'accueil est de 2 000 F. 2 L'allocation pour enfant est de :
 
-- a) 200 F par mois pour l'enfant jusqu'à 16 ans;
-- b) 250 F par mois pour l'enfant de 16 à 20 ans.
+- a) 300 F par mois pour l'enfant jusqu'à 16 ans;
+- b) 400 F par mois pour l'enfant de 16 à 20 ans.
 
-3 L'allocation de formation professionnelle est de 250 F par mois. 4 Pour le troisième enfant donnant droit aux allocations et chacun des enfants suivants :
+3 L'allocation de formation professionnelle est de 400 F par mois. 4 Pour le troisième enfant donnant droit aux allocations et chacun des enfants suivants :
 
 - a) le montant figurant à l'alinéa 1 est augmenté de 1 000 F;
 - b) les montants figurant aux alinéas 2 et 3 sont augmentés de 100 F.
 
-5 Le Conseil d'Etat précise par règlement la prise en considération des enfants donnant droit aux augmentations prévues à l'alinéa 4. 6 En application de l'article 5, alinéa 3, de la loi fédérale, le Conseil d'Etat indexe par règlement les montants des alinéas 2 et 3 au même terme que le Conseil fédéral adapte les rentes de l'assurance-vieillesse et survivants (AVS), à condition que l'indice suisse des prix à la consommation ait augmenté d'au moins 5 points depuis la date à laquelle les montants ont été fixés pour la dernière fois.
+5 Le Conseil d'Etat précise par règlement la prise en considération des enfants donnant droit aux augmentations prévues à l'alinéa 4. 6 Les montants des alinéas 1, 2 et 3 sont indexés chaque année en fonction de l’indice genevois des prix à la consommation.
 
 ### Art. 9(13) <a id="art-9"></a>
 
@@ -258,7 +258,7 @@ Dans la mesure où l’article 24 n’en dispose pas autrement, le changement de
 
 ### Art. 27(6) Contributions <a id="art-27"></a>
 
-1 Les employeurs visés à l’article 23, alinéa 1, paient la contribution fixée en pour-cent des salaires soumis à cotisations dans l’assurance-vieillesse et survivants fédérale, versés aux personnes dépendantes de l’établissement stable qu’ils possèdent dans le canton. 2 Les personnes de condition indépendante et les salariés d’un employeur non tenu de cotiser à l’assurance-vieillesse et survivants paient la contribution fixée en pour-cent des revenus soumis à cotisations dans l’assurance-vieillesse et survivants jusqu’à un montant maximum de 243 000 F par année. 3 Le taux de contribution est identique pour les employeurs, les indépendants et les salariés d'un employeur exempt de l'AVS, qu'ils soient affiliés auprès d'une caisse d'allocations familiales privée ou publique. Ce taux est fixé chaque année, en novembre, par le Conseil d'Etat, de manièreà couvrir, l'année suivante, les frais découlant de l'application de la présente loi. Il correspond au moins à 1,3% et au plus à 2,5% des revenus soumis à cotisation.(13) 4 Les contributions versées aux caisses d'allocations familiales sont affectées exclusivement :
+1 Les employeurs visés à l’article 23, alinéa 1, paient la contribution fixée en pour-cent des salaires soumis à cotisations dans l’assurance-vieillesse et survivants fédérale, versés aux personnes dépendantes de l’établissement stable qu’ils possèdent dans le canton. 2 Les personnes de condition indépendante et les salariés d’un employeur non tenu de cotiser à l’assurance-vieillesse et survivants paient la contribution fixée en pour-cent des revenus soumis à cotisations dans l’assurance-vieillesse et survivants jusqu’à un montant maximum de 243 000 F par année. 3 Le taux de contribution est identique pour les employeurs, les indépendants et les salariés d’un employeur exempt de l’AVS, qu’ils soient affiliés auprès d’une caisse d’allocations familiales privée ou publique. Ce taux est fixé chaque année, en novembre, par le Conseil d’Etat, de manière à couvrir l’année suivante, les frais découlant de l’application de la présente loi. Il correspond au moins à 1,3% et au plus à 3% des revenus soumis à cotisation.(18) 4 Les contributions versées aux caisses d'allocations familiales sont affectées exclusivement :
 
 - a) au paiement des allocations familiales, à l'exception des prestations versées aux personnes sans activité lucrative et aux personnes dans le besoin;
 - b) à la compensation des charges effectuée par le fonds cantonal de compensation des allocations familiales;
@@ -428,3 +428,4 @@ n.t. : 2, 3, 5, 6, 7, 8, 10, 12, 12A, 16, 18, 21, 22/1, 22/3, 23, 24/1, 24/2, 26
 | 15. n.t. : 15, 16/1, 16/2, 17/3 | 02.07.2010 | 31.08.2010 |
 | 16. n.t. : 38A, 38D/3 | 26.09.2010 | 01.01.2011 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (15/2, 16/2) | 01.01.2011 | 01.01.2011 |
+| 18. n.t. : 8, 27/3 | 23.06.2011 | 01.01.2012 |
