@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [173.413.1](173.413.1%20R%C3%A8glement%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20des%20brevets%20%28RTFB%29.md) | Règlement du 28 septembre 2011 du Tribunal fédéral des brevets (RTFB) | RTFB | 2012-01-01 | 2012-01-01 ([RO 2011 6411](https://fedlex.data.admin.ch/eli/oc/2011/892)) |
 | [173.413.2](173.413.2%20R%C3%A8glement%20concernant%20les%20frais%20de%20proc%C3%A8s%20fix%C3%A9s%20par%20le%20Tribunal%20f%C3%A9d%C3%A9ral%20des%20brevets%20%28FP-TFB%29.md) | Règlement du 28 septembre 2011 concernant les frais de procès fixés par le Tribunal fédéral des brevets (FP-TFB) | FP-TFB | 2012-01-01 | 2012-01-01 ([RO 2011 6417](https://fedlex.data.admin.ch/eli/oc/2011/893)) |
 | [173.413.3](173.413.3%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20administratifs%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20des%20brevets%20%28REmol-TFB%29.md) | Règlement du 28 septembre 2011 sur les émoluments administratifs du Tribunal fédéral des brevets (REmol-TFB) | REmol-TFB | 2012-01-01 | 2012-01-01 ([RO 2011 6423](https://fedlex.data.admin.ch/eli/oc/2011/894)) |
+| [173.413.4](173.413.4%20R%C3%A8glement%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20des%20brevets%20relatif%20%C3%A0%20l%27information%20%28RInfo-TFB%29.md) | Règlement du 28 septembre 2011 du Tribunal fédéral des brevets relatif à l'information (RInfo-TFB) | RInfo-TFB | 2012-01-01 | 2012-01-01 ([RO 2011 6427](https://fedlex.data.admin.ch/eli/oc/2011/895)) |
