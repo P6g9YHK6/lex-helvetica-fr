@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 164](https://img.shields.io/badge/Actes-164-A3261F)
+![Actes: 165](https://img.shields.io/badge/Actes-165-A3261F)
 
 ## Actes
 
@@ -164,6 +164,7 @@
 | [412.101.221.58](412.101.221.58%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technisc%C3%A9niste%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> février 2011 sur la formation professionnelle initiale de techniscéniste avec certificat fédéral de capacité (CFC) |  | 2011-03-01 | 2011-03-01 ([RO 2011 647](https://fedlex.data.admin.ch/eli/oc/2011/102)) |
 | [412.101.221.59](412.101.221.59%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 19 janvier 2011 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de Conducteur d'appareils dans l'industrie chimique et du programme d'enseignement professionnel correspondant |  | 2011-02-01 | 2011-02-01 ([RO 2011 835](https://fedlex.data.admin.ch/eli/oc/2011/125)) |
 | [412.101.221.60](412.101.221.60%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20matelote%20de%20la%20navigation%E2%80%A6%20%28CFC%29%20%282011%29.md) | Ordonnance du SEFRI du 21 avril 2011 sur la formation professionnelle initiale de matelote de la navigation intérieure/matelot de la navigation intérieure avec certificat fédéral de capacité (CFC) |  | 2011-06-01 | 2011-06-01 ([RO 2011 1943](https://fedlex.data.admin.ch/eli/oc/2011/286)) |
+| [412.101.221.62](412.101.221.62%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27artisane%20du%20cuir%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 mai 2011 sur la formation professionnelle initiale d'artisane du cuir et du textile/artisan du cuir et du textile avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 3561](https://fedlex.data.admin.ch/eli/oc/2011/489)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6%20%282006%29.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29%20%282005%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2010-11-01 ([RO 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29%20%282009%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2009-08-01 ([RO 2009 3447](https://fedlex.data.admin.ch/eli/oc/2009/423)) |
