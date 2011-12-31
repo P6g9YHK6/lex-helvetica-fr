@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 169](https://img.shields.io/badge/Actes-169-A3261F)
+![Actes: 170](https://img.shields.io/badge/Actes-170-A3261F)
 
 ## Actes
 
@@ -168,6 +168,7 @@
 | [412.101.221.63](412.101.221.63%20Ordonnance%20de%20l%E2%80%99OFFT%20sur%20la%20formation%20professionnelle%20initiale%20technologue%20du%20lait%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance de l’OFFT sur la formation professionnelle initiale technologue du lait avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 4785](https://fedlex.data.admin.ch/eli/oc/2011/681)) |
 | [412.101.221.64](412.101.221.64%20Ordonnance%20de%20l%E2%80%99OFFT%20sur%20la%20formation%20professionnelle%20initiale%20papeti%C3%A8re-papetier%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance de l’OFFT sur la formation professionnelle initiale papetière/papetier avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 4567](https://fedlex.data.admin.ch/eli/oc/2011/645)) |
 | [412.101.221.65](412.101.221.65%20Ordonnance%20de%20l%E2%80%99OFFT%20sur%20la%20formation%20professionnelle%20initiale%20vitri%C3%A8re-vitrier%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance de l’OFFT sur la formation professionnelle initiale vitrière/vitrier avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 4915](https://fedlex.data.admin.ch/eli/oc/2011/705)) |
+| [412.101.221.66](412.101.221.66%20Ordonnance%20de%20l%E2%80%99OFFT%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99opticienne-opticien%E2%80%A6%20%28CFC%29.md) | Ordonnance de l’OFFT sur la formation professionnelle initiale d’opticienne/opticien en instruments de précision avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 4917](https://fedlex.data.admin.ch/eli/oc/2011/706)) |
 | [412.101.221.67](412.101.221.67%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante-assistant%20en%20promotion%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 16 août 2011 sur la formation professionnelle initiale d'assistante/assistant en promotion de l'activité physique et de la santé avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2012-01-01 ([RO 2011 4787](https://fedlex.data.admin.ch/eli/oc/2011/682)) |
 | [412.101.241](412.101.241%20Ordonnance%20de%20l%E2%80%99OFFT%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance de l’OFFT concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2006-05-01 ([RO 2006 3301](https://fedlex.data.admin.ch/eli/oc/2006/510)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DFE%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29.md) | Ordonnance du DFE concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) |  | 2005-04-01 | 2010-11-01 ([RO 2010 4555](https://fedlex.data.admin.ch/eli/oc/2010/653)) |
