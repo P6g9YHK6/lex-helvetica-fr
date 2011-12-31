@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [832.20](832.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-accidents%20%28LAA%29.md) | Loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA) | LAA | 1984-01-01 | 2009-06-01 ([RO 2009 2411](https://fedlex.data.admin.ch/eli/oc/2009/296)) |
+| [832.20](832.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-accidents%20%28LAA%29.md) | Loi fédérale du 20 mars 1981 sur l'assurance-accidents (LAA) | LAA | 1984-01-01 | 2012-01-01 ([RO 2011 4745](https://fedlex.data.admin.ch/eli/oc/2011/673)) |
 | [832.202](832.202%20Ordonnance%20sur%20l%27assurance-accidents%20%28OLAA%29.md) | Ordonnance du 20 décembre 1982 sur l'assurance-accidents (OLAA) | OLAA | 1984-01-01 | 2008-01-01 ([RO 2007 3667](https://fedlex.data.admin.ch/eli/oc/2007/457)) |
 | [832.205.12](832.205.12%20Ordonnance%20sur%20la%20remise%20de%20moyens%20auxiliaires%20par%20l%27assurance-accidents%20%28OMAA%29.md) | Ordonnance du 18 octobre 1984 sur la remise de moyens auxiliaires par l'assurance-accidents (OMAA) | OMAA | 1984-01-01 | 1984-01-01 ([RO 1984 1227](https://fedlex.data.admin.ch/eli/oc/1984/1227_1227_1227)) |
 | [832.205.27](832.205.27%20Ordonnance%2009%20sur%20les%20allocations%20de%20rench%C3%A9rissement%20aux%20rentiers%20de%20l%27assurance-accidents%E2%80%A6%20%282008%29.md) | Ordonnance 09 du 29 octobre 2008 sur les allocations de renchérissement aux rentiers de l'assurance-accidents obligatoire |  | 2009-01-01 | 2009-01-01 ([RO 2008 5191](https://fedlex.data.admin.ch/eli/oc/2008/729)) |
