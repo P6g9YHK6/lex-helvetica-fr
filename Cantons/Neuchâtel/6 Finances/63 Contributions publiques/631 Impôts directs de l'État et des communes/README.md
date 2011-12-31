@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [631.0](631.0%20Loi%20sur%20les%20contributions%20directes%20%28LCdir%29.md) | Loi sur les contributions directes | LCdir | 2005-01-01 | 2011-01-01 |
+| [631.0](631.0%20Loi%20sur%20les%20contributions%20directes%20%28LCdir%29.md) | Loi sur les contributions directes | LCdir | 2005-01-01 | 2012-01-01 |
 | [631.00](631.00%20D%C3%A9cret%20fixant%20les%20coefficients%20de%20l%27imp%C3%B4t%20cantonal%20direct%20et%20de%20l%27imp%C3%B4t%20communal%20direct%20dus%20par%E2%80%A6.md) | Décret fixant les coefficients de l'impôt cantonal direct et de l'impôt communal direct dus par les personnes physiques |  | 2005-01-01 | 2005-01-01 |
 | [631.01](631.01%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27application%20de%20la%20loi%20sur%20les%20contributions%20directes%20%28RELCdir%29.md) | Règlement général d'application de la loi sur les contributions directes | RELCdir | 2006-01-01 | 2009-01-01 |
 | [631.010](631.010%20Arr%C3%AAt%C3%A9%20fixant%20les%20taux%20d%27int%C3%A9r%C3%AAts%20pour%20la%20perception%20de%20l%27imp%C3%B4t%20cantonal%20direct%2C%20de%20l%27imp%C3%B4t%20communal%E2%80%A6.md) | Arrêté fixant les taux d'intérêts pour la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes |  | 2006-01-01 | 2009-01-01 |
@@ -22,4 +22,4 @@
 | [631.09](631.09%20D%C3%A9cret%20concernant%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20par%20l%27%C3%A9conomie%20priv%C3%A9e%20%28DRCri%29.md) | Décret concernant la constitution de réserves de crise par l'économie privée | DRCri | 2005-05-31 | 2011-01-01 |
 | [631.1](631.1%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20b%C3%A9n%C3%A9ficiant%E2%80%A6.md) | Loi d'introduction de la loi fédérale sur la constitution de réserves de crise bénéficiant d'allégements fiscaux |  | 2001-01-01 | 2001-01-01 |
 | [631.10](631.10%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20constitution%20de%20r%C3%A9serves%E2%80%A6.md) | Arrêté d'exécution de la loi d'introduction de la loi fédérale sur la constitution de réserves de crise bénéficiant d'allégements fiscaux |  | 1988-10-01 | 1988-10-01 |
-| [631.31](631.31%20R%C3%A8glement%20concernant%20l%27imp%C3%B4t%20%C3%A0%20la%20source.md) | Règlement concernant l'impôt à la source |  | 2001-01-01 | 2006-05-24 |
+| [631.31](631.31%20R%C3%A8glement%20concernant%20l%27imp%C3%B4t%20%C3%A0%20la%20source.md) | Règlement concernant l'impôt à la source |  | 2001-01-01 | 2012-01-01 |
