@@ -4,7 +4,7 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2012-01-01"
+version_date: "2012-01-28"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -578,6 +578,10 @@ Ne sont soumis qu’à un droit fixe de 5 F :
 - a) les reconnaissances de biens propres, d’apports et de biens réservés ou de leur emploi faites entre futurs époux et entre époux en dehors du cas de liquidation du régime matrimonial; l’administration de l’enregistrement et du timbre peut exiger la justification que les biens ont effectivement la qualité de biens propres, d’apports et de biens réservés ou de remploi;(19)
 - b) les reconnaissances faites par les parents, tuteurs, curateurs et conseils légaux, de biens dont ils sont redevables en raison de leurs fonctions.
 
+### Art. 90A(59) Titres authentiques exécutoires <a id="art-90a"></a>
+
+1 Sont exempts de tous droits les titres authentiques exécutoires portant sur des prestations qui découlent d’actes, écrits et pièces obligatoirement soumis à l’enregistrement. 2 Il est perçu un droit de 1‰ sur les titres authentiques exécutoires portant sur des prestations en argent qui découlent d’autres actes, écrits et pièces. Si plusieurs prestations y sont prévues dans un rapport de réciprocité ou de subsidiarité entre elles, le droit n’est perçu que sur la prestation du plus haut montant. Si le titre porte aussi sur des prestations autres qu’en argent, aucun droit n’est perçu sur celles-ci. 3 Sont soumis au droit fixe de 50 F les titres authentiques exécutoires ne portant que sur des prestations autres qu’en argent, quel que soit le nombre de ces prestations. 4 Dans le cas des alinéas 2 et 3, les conventions de base et leurs annexes éventuelles ne sont soumises elles-mêmes à aucun droit.
+
 ### Titre XI(14) Cessions de créances
 
 #### Art. 91(14) Taux <a id="art-91"></a>
@@ -873,7 +877,7 @@ Sont exempts de la formalité de l’enregistrement, les expéditions, copies ce
 - b) les décisions rendues en application de la législation sur le relèvement et l’internement des alcooliques;
 - c) les jugements et arrêts en matière d’assurance militaire et ceux rendus en application de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, de la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;(33)
 - d) les arrêts, jugements et décisions rendus dans les cas où le Ministère public intente une action;
-- e) les arrêts rendus dans les cas visés aux lettres d et e de l’article 125 de la présente loi et aux articles 25 et 28 de la loi pour l’application dans le canton de Genève de la loi fédérale sur la poursuite pour dettes et la faillite;
+- e) les arrêts rendus dans les cas visés à la lettre e de l’article 125 de la présente loi; (59)
 - f) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, objets et valeurs;
 - g) les actes de signification, d’ajournement et d’appel, de même que les citations faits par le ministère d’un huissier ou par voie postale; (55)
 - h) les procès-verbaux de non-conciliation;
@@ -1119,9 +1123,9 @@ En général 1 Les droits afférents à tous actes et opérations comportant tra
 
 2 Tout paiement fait au mépris de cette défense n’est pas opposable à l’administration de l’enregistrement et du timbre et rend ceux qui l’ont fait solidairement responsables des droits. Le recouvrement des droits s’opère comme à l’égard de tout débiteur de droits d’enregistrement.
 
-### Art. 173(55) Hypothèque légale <a id="art-173"></a>
+### Art. 173(58) Hypothèque légale <a id="art-173"></a>
 
-Les droits d'enregistrement sont au bénéfice d'une hypothèque légale sans inscription dans les termes prévus par l'article 160 de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
+1 La part des droits d’enregistrement, qui se rapporte à des immeubles, est au bénéfice d'une hypothèque légale sans inscription au sens de l'article 836 du code civil suisse et dans les termes prévus par l’article 160 de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. 2 L’hypothèque légale ne peut viser que des immeubles qui sont ou ont été la propriété du contribuable.
 
 ## Titre XXIII Pénalités
 
@@ -1348,3 +1352,7 @@ n.t. : 168, 174/1, 174/2b-c, 182/1 phr. 1; a. : 167/2, 174/3-4, 174/6-7, 178/5, 
 56\. n.t. : rectification selon 7C/1, B 2 05 (chap. III du titre XIX, 134/2, 149/5b, 179 (note), 179/1, 179/2, 179/3, 179/5, 180 (note), 180/1, 184/4) 01.01.2011 01.01.2011
 
 57\. n.t. : 137/1 14.10.2011 01.01.2012
+
+58\. n.t. : 173 18.11.2011 01.01.2012
+
+59\. n. : 90A; n.t. : 128/e 27.11.2011 28.01.2012
