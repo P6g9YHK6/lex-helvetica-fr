@@ -4,7 +4,7 @@ nr: "J 2 20"
 title: "Loi en matière de chômage"
 short: "LMC"
 link: "https://www.lexfind.ch/fe/de/tol/31187"
-version_date: "2011-01-01"
+version_date: "2012-02-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 La présente loi :
 
-- a) règle l’application dans le canton de Genève de la législation fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982 (ci-après : loi fédérale);
+- a) règle l’application dans le canton de Genève de la législation fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982 (ci-après : la loi fédérale);
 - b) vise à favoriser le placement rapide et durable des chômeurs dans le marché de l’emploi; (12)
 - c) vise à renforcer les compétences des chômeurs par l’octroi de mesures d’emploi, de formation et de soutien à la réinsertion; (12)
 - d) institue pour les chômeurs des prestations cantonales complémentaires à celles prévues par l’assurance-chômage fédérale; (12)
@@ -96,19 +96,24 @@ Sont réputées mesures d’insertion toutes les mesures destinées à favoriser
 - a) l’ensemble des mesures de formation validées dans le cadre de l’assurance-chômage fédérale;
 - b) l’ensemble des mesures de formation agréées en vertu de la loi sur la formation continue des adultes, du 18 mai 2000;
 - c) les conseils en matière d’orientation professionnelle délivrés en application de la loi sur l’information et l’orientation scolaires et professionnelles, du 15 juin 2007;
-- d) la reconnaissance et la validation des acquis, conformément au règlement d’application de la loi sur la formation continue des adultes, du 13 décembre 2000.
+- d) la reconnaissance et la validation des acquis, conformément au règlement d’application de la loi sur la formation continue des adultes, du 13 décembre 2000;
+- e) la possibilité de suivre une formation qualifiante et certifiante, telle que définie à l’article 6F. (17)
 
 ## Chapitre II(12) Autres mesures
 
-### Art. 6F(12) Traitement des offres d’emploi <a id="art-6f"></a>
+### Art. 6F(17) Formation qualifiante et certifiante <a id="art-6f"></a>
+
+1 En complément à l’article 66a de la loi fédérale, le canton de Genève peut octroyer aux chômeurs au bénéfice des indemnités fédérales la possibilité de suivre une formation professionnelle qualifiante et certifiante lorsqu’il s’avère que celle-ci leur facilitera un retour sur le marché de l’emploi. 2 Pour autant qu’elles émargent à l’aide sociale pendant la durée de la formation prévue par le plan de réinsertion, mais au maximum durant 4 ans, les personnes concernées touchent une allocation de formation dont le montant est fixé selon les règles figurant à l’article 90a de l’ordonnance sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 31 août 1983.
+
+### Art. 6G(17) Traitement des offres d’emploi <a id="art-6g"></a>
 
 Afin de répondre aux besoins des entreprises et renforcer l’efficacité du placement, les offres d’emploi annoncées font l’objet d’une réponse dans un délai de 48 heures.
 
-### Art. 6G(12) Mesures de soutien à l’engagement <a id="art-6g"></a>
+### Art. 6H(17) Mesures de soutien à l’engagement <a id="art-6h"></a>
 
 Les mesures destinées à faciliter l’engagement d’un chômeur au titre des dispositions fédérales et cantonales font l’objet d’une promotion et valorisation auprès des entreprises.
 
-### Art. 6H(12) Encouragement à la collaboration interinstitutionnelle <a id="art-6h"></a>
+### Art. 6I(17) Encouragement à la collaboration interinstitutionnelle <a id="art-6i"></a>
 
 Les organes chargés du suivi des chômeurs travaillent en étroite collaboration avec :
 
@@ -119,7 +124,7 @@ Les organes chargés du suivi des chômeurs travaillent en étroite collaboratio
 - e) les institutions d’aide sociale, notamment pour assurer une continuité dans le suivi des chômeurs au bénéfice de leurs prestations;
 - f) les institutions publiques et privées œuvrant pour l’intégration des chômeurs.
 
-### Art. 6I(12) Projets-pilotes <a id="art-6i"></a>
+### Art. 6J(17) Projets-pilotes <a id="art-6j"></a>
 
 1 Des projets-pilotes de durée limitée peuvent être proposés, destinés à favoriser la réinsertion rapide et durable des chômeurs. 2 Les projets-pilotes sont soumis au Conseil d’Etat pour approbation. 3 Les projets-pilotes font l’objet d’une évaluation de leurs effets offrant toutes les garanties de qualité. 4 Sur la base de cette évaluation, portée à la connaissance du Grand Conseil, le Conseil d’Etat décide de leur poursuite.
 
@@ -235,7 +240,7 @@ Les prestations sont servies au bénéficiaire dès la fin du droit aux indemnit
 
 ###### Art. 33(12) Inscription et dépôt de la demande <a id="art-33"></a>
 
-1 Le chômeur doit s’inscrire auprès de l’autorité compétente au plus tard dans le mois qui suit la fin de son droit aux indemnités fédérales de chômage; les cas de rigueur demeurent réservés. 2 Le chômeur peut solliciter ou se voir assigner la mesure dans les 6 mois suivant son inscription auprès de l'autorité compétente. 3 Le chômeur au bénéfice d'un programme cantonal d'emploi et de formation peut solliciter ou se voir assigner la mesure pendant toute la durée du programme.
+1 Le chômeur doit s'inscrire auprès de l'autorité compétente au plus tard dans le mois qui suit la fin de son droit aux indemnités fédérales de chômage; les cas de rigueur demeurent réservés. Les bénéficiaires de prestations d'aide sociale qui sont adressés par l'Hospice général à l'autorité compétente dans le cadre de l'application de l'article 42A, alinéa 2, de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007, pour une allocation de retour en emploi ou un emploi de solidarité, ne doivent pas s'inscrire au chômage pour bénéficier immédiatement de ces prestations.(17) 2 Le chômeur peut solliciter ou se voir assigner la mesure dans les 6 mois suivant son inscription auprès de l'autorité compétente. 3 Le chômeur au bénéfice d'un programme cantonal d'emploi et de formation peut solliciter ou se voir assigner la mesure pendant toute la durée du programme.
 
 ###### Art. 34(12) Lieu d'exécution de la mesure <a id="art-34"></a>
 
@@ -332,7 +337,7 @@ La charge financière des programmes cantonaux d'emploi et de formation est assu
 
 ##### Art. 45G(12) Modalités et compensation financière <a id="art-45g"></a>
 
-1 Les bénéficiaires perçoivent de la part des institutions partenaires un salaire dont le montant est au moins équivalent aux normes prévues par la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994, ou celles découlant de la loi sur l’aide sociale individuelle, du 22 mars 2007. 2 Le Conseil d'Etat détermine des salaires minimaux sur préavis du Conseil de surveillance du marché de l’emploi. 3 Les relations contractuelles entre les bénéficiaires et les institutions partenaires sont régies pour le surplus par le contrat de travail signé par ces derniers et, à titre supplétif, par les dispositions du titre dixième du code des obligations. 4 Le contrat de travail est à durée indéterminée et donne lieu au prélèvement des cotisations sociales usuelles. 5 L'Etat contribue au paiement du salaire versé par l'institution partenaire. Cette contribution est déterminée par le département en tenant compte des moyens financiers que l'institution dégage par son activité, conformément à l'article 45E, alinéa 2, ainsi que de la situation personnelle de l'intéressé, conformément à l'alinéa 1 du présent article. 6 La contribution de l'Etat fait l'objet d'une convention entre celui-ci et l'institution concernée, qui précise les droits et obligations de chaque partie. Cette contribution n'est pas soumise à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
+1 Les bénéficiaires perçoivent de la part des institutions partenaires un salaire dont le montant est au moins équivalent aux normes prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007.(17) 2 Le Conseil d'Etat détermine des salaires minimaux sur préavis du Conseil de surveillance du marché de l’emploi. 3 Les relations contractuelles entre les bénéficiaires et les institutions partenaires sont régies pour le surplus par le contrat de travail signé par ces derniers et, à titre supplétif, par les dispositions du titre dixième du code des obligations. 4 Le contrat de travail est à durée indéterminée et donne lieu au prélèvement des cotisations sociales usuelles. 5 L'Etat contribue au paiement du salaire versé par l'institution partenaire. Cette contribution est déterminée par le département en tenant compte des moyens financiers que l'institution dégage par son activité, conformément à l'article 45E, alinéa 2, ainsi que de la situation personnelle de l'intéressé, conformément à l'alinéa 1 du présent article. 6 La contribution de l'Etat fait l'objet d'une convention entre celui-ci et l'institution concernée, qui précise les droits et obligations de chaque partie. Cette contribution n'est pas soumise à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 
 ## Titre IV Dispositions pénales et sanctions administratives et disciplinaires(12)
 
@@ -462,3 +467,6 @@ n.t. : 30/1, 32/2b-c, 42/1c
 
 | 16. n.t. : 49/3 | 26.09.2010 | 01.01.2011 |
 |---|---|---|
+| 17. n. : 6E/5e, (d. : 6F-6I >> 6G-6J) 6F; | 11.02.2011 | 01.02.2012 |
+
+n.t. : 33/1, 45G/1
