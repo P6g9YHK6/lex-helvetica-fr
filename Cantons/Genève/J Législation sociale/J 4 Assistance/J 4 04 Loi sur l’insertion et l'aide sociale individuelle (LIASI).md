@@ -1,16 +1,16 @@
 ---
 canton: "GE"
 nr: "J 4 04"
-title: "Loi sur l'aide sociale individuelle"
-short: "LASI"
+title: "Loi sur l’insertion et l'aide sociale individuelle"
+short: "LIASI"
 link: "https://www.lexfind.ch/fe/de/tol/31759"
-version_date: "2011-01-01"
+version_date: "2012-02-01"
 type: "Loi"
 in_force_since: "2007-06-19"
 source_format: "pdf"
 ---
 
-# Loi sur l'aide sociale individuelle (LASI)
+# Loi sur l’insertion et l'aide sociale individuelle(6) (LIASI)
 
 Tableau historique
 
@@ -31,7 +31,8 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 12 et 1
 Les prestations de l'aide sociale individuelle sont les suivantes :
 
 - a) accompagnement social;
-- b) prestations financières.
+- b) prestations financières;
+- c) insertion professionnelle.(6)
 
 ### Art. 3 Organes d'exécution <a id="art-3"></a>
 
@@ -92,18 +93,24 @@ L'accompagnement social implique la collaboration active du bénéficiaire. Ce d
 - b) ne sont pas en mesure de subvenir à leur entretien et
 - c) répondent aux autres conditions de la présente loi.
 
-2 L’aide financière accordée aux requérants d’asile est régie par les dispositions d’application de la loi fédérale sur l’asile. 3 Le Conseil d’Etat fixe par règlement les conditions d’une aide financière exceptionnelle, qui peut être inférieure à l'aide financière ordinaire et/ou limitée dans le temps, en faveur des catégories de personnes suivantes qui n'ont pas droit aux prestations ordinaires prévues par l'article 2, lettre b, de la présente loi :
+2 L’aide financière accordée aux requérants d’asile est régie par les dispositions d’application de la loi fédérale sur l’asile. 3 En dérogation à l'alinéa 2, les personnes admises à titre provisoire ont droit aux prestations d'aide financière prévues par la présente loi si, cumulativement :
+
+- a) elles ont épuisé leurs droits aux prestations de l'assurance-chômage;
+- b) elles ont été domiciliées dans le canton de Genève et y ont résidé effectivement, sans interruption, durant les 7 années précédant la demande prévue par l'article 31. (6)
+
+4 Le Conseil d’Etat fixe par règlement les conditions d’une aide financière exceptionnelle, qui peut être inférieure à l'aide financière ordinaire et/ou limitée dans le temps, en faveur des catégories de personnes suivantes qui n'ont pas droit aux prestations ordinaires prévues par l'article 2, lettre b, de la présente loi :
 
 - a) les étudiants et les personnes en formation;
 - b) les jeunes adultes sans formation, âgés entre 18 et 25 ans révolus, lorsqu'ils ne suivent aucune formation;
 - c) les personnes qui ont le droit de se rendre à Genève pour y chercher un emploi et celles qui ont le droit d’y rester après la fin d’un emploi d’une durée inférieure à une année en vertu de l’Accord entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres d'autre part, sur la libre circulation des personnes ainsi que de la convention instituant l’Association européenne de libre échange;
 - d) les personnes exerçant une activité lucrative indépendante;
 - e) les personnes étrangères sans autorisation de séjour;
-- f) les personnes de passage.
+- f) les personnes de passage;
+- g) les personnes au bénéfice d'une allocation destinée à la création d'une activité indépendante au sens de l'article 42C, alinéa 8. (6)
 
 ##### Art. 12 Cas exceptionnels <a id="art-12"></a>
 
-Personnes séjournant en établissement 1 Les personnes majeures qui séjournent dans un établissement reconnu par l'Hospice général en dehors de ceux visés par l'article 3, alinéa 2, de la présente loi, ainsi que les mineurs séjournant dans une famille d’accueil ou dans un établissement spécialisé peuvent également bénéficier d’une aide financière de l’Hospice général. Le Conseil d’Etat fixe les modalités par règlement. Biens immobiliers 2 Exceptionnellement, une aide financière peut être accordée à une personne propriétaire d’un bien immobilier, si ce bien lui sert de demeure permanente. Dans ce cas, l'aide financière accordée est remboursable. L'immeuble peut être grevé d'une hypothèque au profit de l'Hospice général. 3 Il est accordé à l’Hospice général en garantie du remboursement des prestations accordées une hypothèque légale qui, en application de l’article 836 du code civil, doit être inscrite au registre foncier; l’intéressé en est informé préalablement. 4 Peuvent être grevés de cette hypothèque les immeubles inscrits au registre foncier au nom de l’intéressé ou au nom de son conjoint ou partenaire enregistré vivant en ménage commun avec lui. 5 Cette hypothèque prend rang après celles qui sont inscrites antérieurement; elle profite des cases libres. 6 Conformément à l’article 807 du code civil, l’inscription d’une hypothèque rend la dette d'assistance imprescriptible.
+Personnes séjournant en établissement 1 Les personnes majeures qui séjournent dans un établissement reconnu par l'Hospice général en dehors de ceux visés par l'article 3, alinéa 2, peuvent également bénéficier d'une aide financière. Le Conseil d'Etat fixe les modalités par règlement.(6) Biens immobiliers 2 Exceptionnellement, une aide financière peut être accordée à une personne propriétaire d’un bien immobilier, si ce bien lui sert de demeure permanente. Dans ce cas, l'aide financière accordée est remboursable. L'immeuble peut être grevé d'une hypothèque au profit de l'Hospice général. 3 Il est accordé à l’Hospice général en garantie du remboursement des prestations accordées une hypothèque légale qui, en application de l’article 836 du code civil, doit être inscrite au registre foncier; l’intéressé en est informé préalablement. 4 Peuvent être grevés de cette hypothèque les immeubles inscrits au registre foncier au nom de l’intéressé ou au nom de son conjoint ou partenaire enregistré vivant en ménage commun avec lui. 5 Cette hypothèque prend rang après celles qui sont inscrites antérieurement; elle profite des cases libres. 6 Conformément à l’article 807 du code civil, l’inscription d’une hypothèque rend la dette d'assistance imprescriptible.
 
 ##### Art. 13 Unité économique de référence <a id="art-13"></a>
 
@@ -120,8 +127,8 @@ Personnes séjournant en établissement 1 Les personnes majeures qui séjournent
 Le contrat d’aide sociale individuel poursuit un ou plusieurs des objectifs suivants :
 
 - a) restauration de la dignité de la personne, soit l’acquisition d’un savoir-être et d’un savoir-faire de base destiné à rendre la vie quotidienne la moins problématique possible;
-- b) socialisation de la personne, soit la reprise de contact progressive avec la vie sociale;
-- c) insertion socioprofessionnelle, soit l’exercice d’une activité d’utilité sociale, culturelle ou environnementale, ou l’acquisition d’une formation en vue d'une insertion professionnelle;
+- b) socialisation de la personne, soit la reprise de contact progressive avec la vie sociale et professionnelle, notamment à travers l'exercice d'une activité d'utilité sociale, culturelle ou environnementale;(6)
+- c) insertion professionnelle, soit la recherche ou la reprise d'un emploi par le biais de mesures telles que bilan de compétences et orientation professionnelle, formation professionnelle qualifiante et certifiante, stage et placement;(6)
 - d) amélioration de la situation matérielle lorsque la personne réalise des revenus insuffisants.
 
 ##### Art. 16 Forme du contrat <a id="art-16"></a>
@@ -147,9 +154,7 @@ Le contrat d’aide sociale individuel poursuit un ou plusieurs des objectifs su
 
 3 Le contrat est réadapté en fonction de l’évolution de la situation, et doit tenir compte des objectifs atteints.
 
-##### Art. 19 Mesures d'intégration sociale et d'insertion professionnelle <a id="art-19"></a>
-
-1 Le bénéficiaire de l'aide sociale bénéficie des mesures d'intégration sociale et/ou d'insertion professionnelle mises en place par l'Etat dans le cadre des dispositifs prévus par la loi en matière de chômage. 2 En lien avec les dispositions légales en matière de formation et de chômage, il s'agit notamment de chercher à renforcer les compétences du bénéficiaire par l'octroi de mesures d'emploi, de formation et de soutien à la réinsertion. 3 La situation personnelle de l'intéressé détermine les mesures à mettre en œuvre. 4 Le présent article ne consacre toutefois pas un droit pour le bénéficiaire d'obtenir une mesure déterminée.
+##### Art. 19(6) <a id="art-19"></a>
 
 ##### Art. 20 Collaboration du bénéficiaire <a id="art-20"></a>
 
@@ -179,11 +184,16 @@ Le bénéficiaire de prestations d'aide financière est tenu de participer activ
 - e) le 50% du produit de l'exercice d'une activité lucrative du mineur, membre du groupe familial;
 - f) une franchise sur le revenu provenant d'une activité lucrative, variant en fonction du taux d'activité lucrative, définie par règlement du Conseil d'Etat, à titre de prestation à caractère incitatif.
 
-3 Ne sont pas prises en compte à titre de déductions sur le revenu, la pension alimentaire versée au conjoint divorcé, séparé judiciairement ou de fait, ou au partenaire enregistré dont le partenariat est dissous ou qui vit séparé, ainsi que les contributions d'entretien versées à l'un des parents pour les enfants sur lesquels il a l'autorité parentale. 4 Sont assimilées aux ressources de l'intéressé celles des membres du groupe familial.
+3 Sont prises en compte à titre de déductions sur le revenu la pension alimentaire effectivement versée au conjoint divorcé, séparé judiciairement ou de fait, ou au partenaire enregistré dont le partenariat est dissous ou qui vit séparé, ainsi que les contributions d’entretien versées à l’un des parents pour les enfants sur lesquels il a l’autorité parentale.(6) 4 Sont assimilées aux ressources de l'intéressé celles des membres du groupe familial.
 
 ##### Art. 23 Fortune prise en compte <a id="art-23"></a>
 
-1 Sont prises en compte la fortune et les déductions sur la fortune prévues aux articles 6 et 7 de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. 2 Est assimilée à la fortune de l’intéressé celle des membres du groupe familial. 3 Les biens grevés d'un usufruit ne sont pas considérés comme fortune ni pour le propriétaire, ni pour le nu-propriétaire. 4 Le Conseil d'Etat fixe par règlement les limites de fortune permettant de bénéficier des prestations d'aide financière.
+1 Sont prises en compte la fortune et les déductions sur la fortune prévues aux articles 6 et 7 de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. 2 Est assimilée à la fortune de l’intéressé celle des membres du groupe familial. 3 Ne sont pas considérés comme fortune :
+
+- a) les biens grevés d'un usufruit; ni pour l'usufruitier, ni pour le nu-propriétaire; (6)
+- b) l'allocation destinée à la création d'une activité indépendante au sens de l'article 42C, alinéa 8, ainsi que les autres aides obtenues pour la création d'une telle activité.
+
+4 Le Conseil d'Etat fixe par règlement les limites de fortune permettant de bénéficier des prestations d'aide financière.
 
 ##### Art. 24 Calcul du revenu déterminant <a id="art-24"></a>
 
@@ -288,13 +298,50 @@ L’Hospice général peut demander au bénéficiaire de se soumettre à l’exa
 
 1 Le bénéficiaire qui était de bonne foi n'est tenu au remboursement, total ou partiel, que dans la mesure où il ne serait pas mis, de ce fait, dans une situation difficile. 2 Dans ce cas, il doit formuler par écrit une demande de remise dans un délai de 30 jours dès la notification de la demande de remboursement. Cette demande de remise est adressée à l'Hospice général.
 
-### Chapitre III Prestations d'aide d'urgence accordées aux personnes qui, en application de la législation fédérale sur l'asile, sont frappées d'une décision de renvoi exécutoire et auxquelles un délai de départ a été imparti
+##### Chapitre III(6) Insertion professionnelle
 
-#### Art. 43 Principe <a id="art-43"></a>
+###### Art. 42A(6) Principe <a id="art-42a"></a>
+
+1 Toute personne majeure bénéficiant de prestations d'aide financière met tout en œuvre pour retrouver un emploi. 2 A cette fin, elle peut bénéficier des mesures d'insertion professionnelle mises en place par l'Etat dans le cadre des dispositifs prévus par la présente loi ainsi que de l'allocation de retour en emploi et du programme d'emplois de solidarité sur le marché complémentaire prévus par la loi en matière de chômage, du 11 novembre 1983. 3 Dans la mise en place des mesures d'insertion professionnelle, l'Etat veille à éviter toute concurrence tant avec les entreprises commerciales genevoises, en particulier celles régies par des conventions collectives de travail, qu'au sein du secteur public ou subventionné. 4 Les bénéficiaires de prestations complémentaires familiales, au sens de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 25 octobre 1968, peuvent bénéficier, à leur demande, des prestations prévues par le présent chapitre. 5 Le présent article ne consacre toutefois pas un droit pour le bénéficiaire d'obtenir une mesure déterminée.
+
+###### Art. 42B(6) Stage d'évaluation à l'emploi <a id="art-42b"></a>
+
+1 Le stage d'évaluation à l'emploi a pour objectif de déterminer la capacité des bénéficiaires à se réinsérer sur le marché de l'emploi et d'établir un plan de réinsertion. Son résultat ne peut être considéré comme une évaluation définitive de la capacité des bénéficiaires à se réinsérer sur le marché de l’emploi. Le stage d’évaluation précède l'octroi de toute mesure d'insertion professionnelle. 2 En cas d’évolution significative de sa situation, une personne au bénéfice de l’aide sociale peut demander ou se voir proposer la participation à un nouveau stage. Les modalités et la durée de ce dernier tiennent compte de ce qui a été précédemment effectué et évalué. 3 Pour toute personne venant d'épuiser ses droits en matière d'assurance-chômage fédérale ou cantonale, le stage d'évaluation à l'emploi est prescrit dès l'ouverture du droit aux prestations d'aide financière. 4 Pour toute autre personne nouvellement bénéficiaire de prestations d'aide financière, une décision quant à l'octroi du stage d'évaluation à l'emploi est prise dans un délai de 4 semaines dès l'ouverture du droit. 5 Pour toute personne déjà bénéficiaire de prestations d'aide financière, le stage d'évaluation à l’emploi est systématiquement prescrit :
+
+- a) avant l'octroi de toute mesure d'insertion professionnelle;
+- b) à la signature d'un contrat d'aide sociale individuel, au sens de l'article 15, lettre c, de la présente loi, dont l'objectif est l'insertion professionnelle.
+
+###### Art. 42C(6) Mesures d’insertion professionnelle <a id="art-42c"></a>
+
+1 Des mesures d'insertion professionnelle sont octroyées en conformité avec le plan de réinsertion déterminé à l'issue du stage d'évaluation à l'emploi. 2 Les mesures d'insertion professionnelle tiennent compte, notamment du marché de l'emploi et, dans leur durée, des besoins individuels des bénéficiaires; elles font l’objet d’un suivi régulier. 3 Les mesures d'insertion professionnelle se déclinent selon les catégories suivantes :
+
+- a) bilan de compétence et orientation professionnelle;
+- b) formation professionnelle qualifiante et certifiante;
+- c) validation des acquis et de l'expérience;
+- d) stage en entreprise, en milieu protégé ou associatif;
+- e) placement sur le marché ordinaire du travail.
+
+4 Pour les personnes de moins de 30 ans, une attention particulière est portée à la possibilité d'une formation professionnelle qualifiante et certifiante . 5 Les frais jugés nécessaires pour la réalisation de plans de réinsertion mais sortant du cadre habituel des mesures peuvent également être pris en charge. 6 Pendant la durée d’une formation professionnelle qualifiante et certifiante agréée dans le cadre du plan de réinsertion, les personnes bénéficient d'une prestation circonstancielle au sens de l'article 25, au maximum durant 4 ans. 7 Ces mesures, ainsi que leur suivi, sont mises en place et coordonnées par un service de l’Hospice général, composé de spécialistes formés dans les domaines de l’aide sociale, de l’orientation et de la formation professionnelle et continue, ainsi que du placement. La subvention accordée à l’Hospice général tient compte des moyens nécessaires au fonctionnement de ce service. 8 Une allocation unique et remboursable peut être octroyée à toute personne présentant un projet de création d'une activité indépendante, pour autant que cette dernière soit jugée viable dans la durée. 9 Le service de l'Hospice général chargé de ces mesures collabore avec les partenaires sociaux, notamment pour l'attribution de formations professionnelles en adéquation avec les besoins du marché de l’emploi. Il collabore avec les structures publiques ou privées œuvrant pour l’intégration socio-professionnelle des personnes sans emploi.
+
+###### Art. 42D(6) Collaboration et communication des données avec l'assurance-invalidité <a id="art-42d"></a>
+
+1 Pour les dossiers qui relèvent à la fois de l'aide sociale et de l'assurance-invalidité, il est fait application de la collaboration interinstitutionnelle au sens de l'article 68bis de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959. Dans ces cas, l'Hospice général est autorisé à communiquer à l'office compétent de l'assurance-invalidité des données personnelles pertinentes, si aucun intérêt privé prépondérant ne s'y oppose, et si les renseignements et documents transmis servent à déterminer les mesures d'insertion appropriées pour les personnes concernées ou à clarifier les prétentions de ces dernières envers l'assurance ou l'aide sociale. 2 L'Hospice général collabore avec l'office compétent de l'assurance-invalidité afin d'établir une stratégie concertée de réinsertion dans le cadre des dispositions légales en vigueur.
+
+###### Art. 42E(6) Collaboration et communication des données avec l'assurance-chômage <a id="art-42e"></a>
+
+1 Dans le cadre de l'application de l'article 42A, alinéa 2, l'Hospice général est autorisé à transmettre à l'autorité compétente en matière de mesures cantonales de chômage, si aucun intérêt privé prépondérant ne s'y oppose, les informations nécessaires servant à l'octroi d'une allocation de retour en emploi ou d'un placement en emploi de solidarité. 2 Dans le cadre de l'application de l'article 42B, alinéa 2, s'agissant des informations relevant du régime fédéral, l'Hospice général demande à l'autorité compétente en matière de chômage, selon les formes prévues par l'article 97a de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982, les informations nécessaires à déterminer la mesure la plus appropriée. Pour les informations relevant des mesures cantonales en matière de chômage, l'autorité compétente est autorisée à transmettre à l'Hospice général, si aucun intérêt privé prépondérant ne s'y oppose, les informations nécessaires à déterminer la mesure la plus appropriée.
+
+###### Art. 42F(6) Organisation <a id="art-42f"></a>
+
+1 Le stage d'évaluation à l'emploi est confié à des organismes sans but lucratif. 2 Le Conseil d'Etat fixe par règlement le cadre contractuel avec les organismes concernés, la procédure d'octroi des mesures ainsi que celle des allocations pour la création d'une activité indépendante et les conditions de remboursement de ces allocations.
+
+##### Chapitre IV(6) Prestations d'aide d'urgence accordées aux personnes qui, en application de la législation fédérale sur l'asile, sont frappées d'une décision de renvoi exécutoire et auxquelles un délai de départ a été imparti
+
+###### Art. 43 Principe <a id="art-43"></a>
 
 Les personnes qui, en application de la législation fédérale sur l'asile, sont frappées d'une décision de renvoi exécutoire et auxquelles un délai de départ a été imparti, ont droit aux prestations d'aide d'urgence en application de l'article 12 de la Constitution fédérale, lorsqu'elles se trouvent dans une situation de détresse et ne sont pas en mesure de subvenir à leurs besoins vitaux par leurs propres moyens.
 
-#### Art. 44 Prestations d'aide d'urgence <a id="art-44"></a>
+###### Art. 44 Prestations d'aide d'urgence <a id="art-44"></a>
 
 1 Les prestations d'aide d'urgence sont, en principe et en tenant compte des situations personnelles notamment de la durée du séjour et du comportement, fournies en nature. Elles comprennent :
 
@@ -306,15 +353,15 @@ Les personnes qui, en application de la législation fédérale sur l'asile, son
 
 2 Le règlement d'exécution précise la nature et l'étendue des prestations d'aide d'urgence.
 
-#### Art. 45 Subsidiarité des prestations et procédure <a id="art-45"></a>
+###### Art. 45 Subsidiarité des prestations et procédure <a id="art-45"></a>
 
 1 Les prestations d'aide d'urgence sont subsidiaires à toute autre prestation ou source de revenu. 2 Le demandeur doit collaborer à l'établissement des faits nécessaires au traitement de sa demande. 3 Le demandeur obtient l'aide d'urgence sur présentation d'un document de contrôle établi par l'office cantonal de la population attestant de son identité et de sa situation juridique. L'office cantonal est tenu d'établir ce document séance tenante, le cas échéant à titre provisoire. 4 Le règlement d'exécution fixe la procédure.
 
-#### Art. 46 Information <a id="art-46"></a>
+###### Art. 46 Information <a id="art-46"></a>
 
 Les organes d'application veillent à ce que les personnes concernées disposent de l'information sur l'obtention et la nature de ces prestations d'aide.
 
-#### Art. 47 Décisions et voies de droit <a id="art-47"></a>
+###### Art. 47 Décisions et voies de droit <a id="art-47"></a>
 
 Les décisions rendues en application des dispositions du présent chapitre sont écrites et motivées. Elles indiquent les voies de droit, sont notifiées sans délai et remises en mains propres du destinataire.
 
@@ -366,7 +413,7 @@ Celui qui, par des indications fausses ou incomplètes, ou de toute autre maniè
 
 ### Art. 56 Evaluation <a id="art-56"></a>
 
-1 Les effets de la présente loi sont évalués par une instance extérieure et indépendante 3 ans après son entrée en vigueur. 2 Une évaluation ultérieure sera décidée par le Conseil d'Etat en cas de besoin. 3 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats des évaluations.
+1 Les effets de la présente loi sont évalués par une instance extérieure et indépendante 3 ans après son entrée en vigueur. 2 Une évaluation ultérieure sera décidée par le Conseil d'Etat en cas de besoin, ainsi que lors de modifications significatives de la présente loi. (6) 3 Quatre ans après l’entrée en vigueur des modifications de la présente loi concernant l’insertion professionnelle, une instance extérieure évalue l’impact des mesures d’insertion sur le retour à l’emploi des personnes concernées, notamment en fonction de leur profil, ainsi que sur leurs conditions de vie.(6) 4 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats des évaluations. (6)
 
 ### Art. 57 Dispositions d'application <a id="art-57"></a>
 
@@ -374,7 +421,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 
 ### Art. 58 Clause abrogatoire <a id="art-58"></a>
 
-La loi sur l'assistance publique, du 19 septembre 1980, est abrogée.
+1 La loi sur l'assistance publique, du 19 septembre 1980, est abrogée. Modification du 11 février 2011 2 La loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994, est abrogée. (6)
 
 ### Art. 59 Entrée en vigueur <a id="art-59"></a>
 
@@ -382,23 +429,32 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Art. 60 Dispositions transitoires <a id="art-60"></a>
 
-1 La présente loi s'applique dès son entrée en vigueur à toutes les personnes bénéficiant des prestations prévues par la loi sur l'assistance publique, du 19 septembre 1980, ainsi qu'à toutes les personnes présentant une nouvelle demande. 2 Avant le 1er janvier 2008, les articles 43 à 47 ne seront applicables qu'aux personnes dont la demande d'asile a fait l'objet d'une décision de non-entrée en matière passée en force, à l'exclusion des personnes dont la demande d'asile a été rejetée sur le fond.
+1 La présente loi s'applique dès son entrée en vigueur à toutes les personnes bénéficiant des prestations prévues par la loi sur l'assistance publique, du 19 septembre 1980, ainsi qu'à toutes les personnes présentant une nouvelle demande. 2 Avant le 1er janvier 2008, les articles 43 à 47 ne seront applicables qu'aux personnes dont la demande d'asile a fait l'objet d'une décision de non-entrée en matière passée en force, à l'exclusion des personnes dont la demande d'asile a été rejetée sur le fond. Modifications du 11 février 2011 – Maintien du droit aux prestations des anciens bénéficiaires de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 3 Les personnes qui ont bénéficié de prestations d'aide sociale prévues par la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (ciaprès : l’ancienne loi), au cours des 6 mois précédant l'entrée en vigueur de l'article 58, alinéa 2, de la présente loi, peuvent bénéficier, pendant une durée de 36 mois dès l'entrée en vigueur des présentes modifications, des prestations d'aide sociale prévues par l'ancienne loi dans la mesure où elles en remplissent les conditions et si l'interruption du droit aux prestations n'a pas duré plus de 6 mois.(6) 4 Les personnes dont la demande de prestations est pendante au moment de l'entrée en vigueur de l'article 58, alinéa 2, de la présente loi, peuvent également bénéficier des prestations prévues par l'ancienne loi, dans la mesure où elles remplissent les conditions de son article 2.(6) 5 Peuvent également bénéficier de ces prestations les personnes qui ont épuisé leurs droits aux prestations de chômage (régime fédéral et cantonal) avant l'entrée en vigueur de l'article 58, alinéa 2, de la présente loi, sans avoir pu déposer une demande de prestations, et qui cumulativement :
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+- a) remplissent les conditions de l'article 2 de l'ancienne loi;
+- b) déposent leur demande dans un délai de 30 jours dès l'entrée en vigueur de l'article 58, alinéa 2, de la présente loi. (6) Droit applicable
+
+6 Les prestations des personnes visées par l'article 60, alinéas 3 à 5, de la présente loi sont calculées en application des articles 3 à 8 de l'ancienne loi. (6) 7 Pour le surplus, les dispositions de la présente loi s'appliquent aux personnes visées par l'article 60, alinéas 3 à 5, à l'exception des dispositions qui induiraient un cumul de prestations et qui sont définies par règlement du Conseil d'Etat.(6) 8 En cas d'interruption du droit aux prestations calculées en application de l'alinéa 6, pour une durée supérieure à 6 mois, toute nouvelle demande de prestations d'aide financière est traitée en application des dispositions figurant aux titres I à III de la présente loi.(6) Obligation de rembourser 9 Les articles 36 à 38 et 42 de la présente loi s'appliquent aux prestations d'aide sociale versées en application de l'ancienne loi, dans la mesure où elles auraient donné lieu à restitution selon cette loi et si l’action en restitution n'est pas prescrite au moment de l'abrogation de ladite loi.(6) 10 Les prestations accordées à un propriétaire d'immeuble garanties par une hypothèque légale en application des articles 8 et 25 de l'ancienne loi sont remboursables en cas de décès du bénéficiaire ou en cas d'aliénation de l'immeuble.(6) Hypothèques légales 11 Les hypothèques légales constituées en application des articles 8 et 25 de l'ancienne loi sont maintenues et garantissent la créance de l'Hospice général pour les prestations accordées sur la base de ladite loi.(6) Principe et calcul des prestations d’aide financière 12 Dans le règlement d’application, le Conseil d’Etat aligne les montants maximaux prévus sur ceux figurant, au moment de l’adoption de la présente loi, dans l’ancienne loi, ou son règlement d’application, pour :
+
+- a) le loyer et les charges ou, si le demandeur est propriétaire de sa demeure permanente, les intérêts hypothécaires;
+- b) la franchise mensuelle déduite sur le revenu d’une activité lucrative. (6)
+
+### Date Entrée en RSG Intitulé d'adoption vigueur
 
 22.03.2007 19.06.2007
 
-### Lsur l’aide sociale individuelle
+### Lsur l’insertion et l’aide sociale individuelle
 
 Modifications :
 
-| 1. n. : 4/4; a. : 5°cons. | 26.06.2008 | 01.02.2010 |
-|---|---|---|
-| 2. n.t. : rectification selon 7C/1, B 2 05 (3/2) | 11.11.2008 | 11.11.2008 |
-| 3. n. : 10/4; n.t. : 10/2, 10/3 | 14.11.2008 | 01.03.2009 |
-| 4. n. : (d. : 21/3 >> 21/4) 21/3; | 14.11.2008 | 01.07.2009 |
+1\. n. : 4/4; a. : 5°cons. 26.06.2008 01.02.2010
 
-n.t. : 22, 25 (note), 25/1
+2\. n.t. : rectification selon 7C/1, B 2 05 (3/2) 11.11.2008 11.11.2008
 
-| 5. n.t. : rectification selon 7C/1, B 2 05 (52) | 01.01.2011 | 01.01.2011 |
-|---|---|---|
+3\. n. : 10/4; n.t. : 10/2, 10/3 14.11.2008 01.03.2009
+
+4\. n. : (d. : 21/3 >> 21/4) 21/3; 14.11.2008 01.07.2009 n.t. : 22, 25 (note), 25/1
+
+5\. n.t. : rectification selon 7C/1, B 2 05 (52) 01.01.2011 01.01.2011
+
+6\. n. : 2/c, (d. : 11/3 >> 11/4) 11/3, 11/4g, ( d. : chap. III du titre II >> chap. IV du titre II) chap. III du titre II, 42A, 42B, 42C, 42D, 42E, 42F, ( d. : 56/3 >> 56/4) 56/3, 58/2, 11.02.2011 01.02.2012 60/3, 60/4, 60/5, 60/6, 60/7, 60/8, 60/9, 60/10, 60/11, 60/12; n.t. : intitulé de la loi, 12/1, 15/b, 15/c, 22/3, 23/3, 56/2; a. : 19

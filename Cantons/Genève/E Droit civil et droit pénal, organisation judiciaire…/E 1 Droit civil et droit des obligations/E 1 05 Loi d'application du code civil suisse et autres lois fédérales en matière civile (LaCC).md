@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2012-01-01"
+version_date: "2012-02-01"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -91,7 +91,7 @@ Le Ministère public est l’autorité compétente pour intenter l’action en e
 
 Le Tribunal de première instance, siégeant à huis clos, statue sur les actions en exécution du droit d’accès aux données personnelles (art. 15, al. 4, de la loi fédérale sur la protection des données, du 19 juin 1992).
 
-##### Art. 7A(2) Partenariat enregistré <a id="art-7a"></a>
+##### Art. 7A(3) Partenariat enregistré <a id="art-7a"></a>
 
 1 Le Tribunal tutélaire est l’autorité compétente pour accorder à un partenaire enregistré le droit d’entretenir des relations personnelles avec l’enfant d’un autre partenaire (art. 27, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004). 2 Le Ministère public est l’autorité compétente pour intenter l’action en annulation du partenariat enregistré (art. 9, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004). 3 L’expression « partenariat enregistré » ou « partenaire enregistré » s’entend dans l’ensemble de la législation cantonale comme se rapportant à la loi fédérale, sauf si le texte légal en dispose autrement. 4 Dans tous les domaines où le droit fédéral impose le traitement identique des partenaires enregistrés et des conjoints, les dispositions de la législation cantonale relatives aux personnes mariées s’appliquent par analogie aux partenaires enregistrés.
 
@@ -101,7 +101,7 @@ Le Tribunal de première instance, siégeant à huis clos, statue sur les action
 
 ##### Art. 8 Récusations <a id="art-8"></a>
 
-1 Le Tribunal tutélaire statue sur les demandes de récusation dirigées contre l’un de ses juges ou l’un de ses fonctionnaires. La chambre de surveillance de la Cour de justice est compétente pour connaître des recours.(2) 2 Les demandes de récusation visant un juge ou un fonctionnaire du Tribunal civil sont tranchées par une délégation de 5 juges, dont le président ou un vice-président et 4 juges titulaires. La chambre civile de la Cour de justice est compétente pour connaître des recours.(2) 3 Les demandes de récusation visant un juge ou un fonctionnaire de la Cour de justice sont tranchées par une délégation de 5 juges, dont le président ou un vice-président et 4 juges titulaires.
+1 Le Tribunal tutélaire statue sur les demandes de récusation dirigées contre l’un de ses juges ou l’un de ses fonctionnaires. La chambre de surveillance de la Cour de justice est compétente pour connaître des recours.(3) 2 Les demandes de récusation visant un juge ou un fonctionnaire du Tribunal civil sont tranchées par une délégation de 5 juges, dont le président ou un vice-président et 4 juges titulaires. La chambre civile de la Cour de justice est compétente pour connaître des recours.(3) 3 Les demandes de récusation visant un juge ou un fonctionnaire de la Cour de justice sont tranchées par une délégation de 5 juges, dont le président ou un vice-président et 4 juges titulaires.
 
 ##### Art. 9 Publicité <a id="art-9"></a>
 
@@ -132,7 +132,7 @@ L’autorité de conciliation et le tribunal informent les parties sur l’exist
 - a) entre 200 F et 5 000 F pour la juridiction gracieuse;
 - b) entre 100 F et 200 F pour l'émolument de conciliation;
 - c) entre 200 F et 10 000 F pour l'émolument de décision dans les causes soumises à la juridiction des prud'hommes, lorsque la valeur litigieuse excède 75 000 F devant le Tribunal des prud’hommes et 50 000 F devant la chambre des prud’hommes de la Cour de justice;
-- d) entre 200 F et 100 000 F pour l’émolument de décision dans les autres causes lorsque la valeur litigieuse n’excède pas 10 000 000 F, respectivement entre 100 000 F et 200 000 F lorsque la valeur litigieuse excède ce montant.(2)
+- d) entre 200 F et 100 000 F pour l’émolument de décision dans les autres causes lorsque la valeur litigieuse n’excède pas 10 000 000 F, respectivement entre 100 000 F et 200 000 F lorsque la valeur litigieuse excède ce montant.(3)
 
 4 Si des motifs particuliers le justifient, ces émoluments peuvent être majorés, mais au plus jusqu'au double de leurs montants. 5 Une fois calculés, ces émoluments peuvent être supprimés ou réduits pour tenir compte des efforts des parties de régler leur différend à l'amiable ou si d'autres motifs particuliers le justifient. 6 Le Conseil d'Etat établit et publie un tarif des frais et émoluments perçus pour les opérations conduites devant les juridictions.
 
@@ -145,7 +145,7 @@ L’autorité de conciliation et le tribunal informent les parties sur l’exist
 1 Il n’est pas prélevé de frais dans les causes soumises à la juridiction des baux et loyers. 2 Il n’est pas alloué de dépens ni d’indemnité pour la représentation en justice dans les causes soumises à la juridiction des prud’hommes. 3 Il n’est pas prélevé de frais judiciaires, ni alloué de dépens à la charge de l’assuré, dans les causes :
 
 - a) portant sur les assurances complémentaires à l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mai 1981, y compris celles servies par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004;
-- b) portant sur les assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994, y compris celles servies par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004.(2)
+- b) portant sur les assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994, y compris celles servies par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004.(3)
 
 ##### Art. 18 Cas spéciaux <a id="art-18"></a>
 
@@ -177,19 +177,19 @@ Les huissiers judiciaires peuvent être requis pour procéder à la notification
 
 ##### Art. 25 Exécution des jugements <a id="art-25"></a>
 
-1 L’autorité compétente pour exécuter les jugements peut recourir aux services d’un huissier judiciaire ou d’un notaire. 2 Elle peut également ordonner le recours à la force publique. 3 Lorsque l’évacuation porte sur un logement, l’exécution du jugement par la force publique est précédée de l’intervention d’un huissier judiciaire. (2)
+1 L’autorité compétente pour exécuter les jugements peut recourir aux services d’un huissier judiciaire ou d’un notaire. 2 Elle peut également ordonner le recours à la force publique. 3 Lorsque l’évacuation porte sur un logement, l’exécution du jugement par la force publique est précédée de l’intervention d’un huissier judiciaire. (3)
 
 ##### Art. 26 Procédure en cas d’évacuation d’un logement <a id="art-26"></a>
 
 1 Lorsqu’il connaît d’une requête en évacuation d’un locataire, le Tribunal des baux et loyers ordonne, dans les limites de l’article 254 du code de procédure civile, du 19 décembre 2008, la comparution personnelle des parties. Il entreprend toute démarche utile de conciliation, notamment pour favoriser la conclusion d’accords de rattrapage de l’arriéré et de mise à l’épreuve du locataire en vue du retrait du congé. 2 Il peut, avec l’accord des parties, les reconvoquer en présence de représentants du département chargé du logement et de représentants des services sociaux. 3 Lorsqu’il est appelé à statuer sur l’exécution d’un jugement d’évacuation d’un logement, il siège en présence de ces représentants. 4 Après leur audition et l’audition des parties, il peut, pour des motifs humanitaires, surseoir à l’exécution du jugement d’évacuation dans la mesure nécessaire pour permettre le relogement du locataire ou du fermier. 5 Dans ce dernier cas, la loi sur la responsabilité de l’Etat et des communes, du 24 février 1989, est applicable. Est réservé le recours de l’Etat contre le locataire ou le fermier à raison des sommes qu’il a payées.
 
-##### Section 1A(2) Egalité entre femmes et hommes
+##### Section 1A(3) Egalité entre femmes et hommes
 
-###### Art. 26A(2) Voie de droit <a id="art-26a"></a>
+###### Art. 26A(3) Voie de droit <a id="art-26a"></a>
 
 Les litiges en matière d’égalité au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont régis par la loi sur le Tribunal des prud’hommes, du 11 février 2010.
 
-###### Art. 26B(2) Conciliation hors procédure <a id="art-26b"></a>
+###### Art. 26B(3) Conciliation hors procédure <a id="art-26b"></a>
 
 1 Indépendamment de toute procédure, toute personne qui subit ou risque de subir une discrimination au sens des articles 3 et 4 de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, peut saisir l’autorité de conciliation instaurée par l’article 11, alinéa 3, LTPH. 2 Les parties comparaissent en personne. Elles peuvent se faire assister par un avocat, un mandataire professionnellement qualifié ou une personne de confiance. 3 L’autorité de conciliation s’efforce d’amener les parties à un accord. Elle peut proposer toute solution propre à prévenir ou à régler un litige. 4 Lorsque la tentative de conciliation aboutit, l’autorité de conciliation consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des parties. Chaque partie en reçoit une copie. La transaction a les effets d’une décision entrée en force. 5 La procédure est gratuite.
 
@@ -205,7 +205,7 @@ Le Tribunal tutélaire est saisi de l’action concernant l’enfant mineur par 
 
 ##### Art. 29 Recours <a id="art-29"></a>
 
-1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification aux parties. (2) 2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
+1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification aux parties. (3) 2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
 
 #### Section 3 Mesures de protection de l’enfant (art. 134, al. 3 et 4, 307 à 313 et 324 du code civil)
 
@@ -231,7 +231,7 @@ Le Tribunal tutélaire convoque les témoins dont il estime la déposition néce
 
 ##### Art. 35 Recours <a id="art-35"></a>
 
-1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification aux parties. (2) 2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
+1 Les décisions du Tribunal tutélaire peuvent faire l’objet d’un recours à la chambre de surveillance de la Cour de justice dans les 10 jours dès la notification aux parties. (3) 2 Le recours suspend l’exécution de la décision, à moins que le Tribunal tutélaire n’en ait ordonné l’exécution provisoire.
 
 ##### Art. 36 Mesures provisoires <a id="art-36"></a>
 
@@ -257,7 +257,7 @@ Les dispositions de la présente section s’appliquent par analogie à l’exer
 
 ##### Art. 41 Appel <a id="art-41"></a>
 
-1 Le délai d’appel est de 30 jours. 2 Le greffier de la chambre de surveillance de la Cour de justice en informe le Tribunal tutélaire qui transmet d’office le dossier complet avec le jugement attaqué. (2) 3 La procédure est la même que devant le Tribunal tutélaire.
+1 Le délai d’appel est de 30 jours. 2 Le greffier de la chambre de surveillance de la Cour de justice en informe le Tribunal tutélaire qui transmet d’office le dossier complet avec le jugement attaqué. (3) 3 La procédure est la même que devant le Tribunal tutélaire.
 
 ##### Art. 42 Mainlevée de l’interdiction <a id="art-42"></a>
 
@@ -549,11 +549,11 @@ Dans la mesure nécessaire, les dispositions du code de procédure civile et les
 
 3 Le département des affaires régionales, de l’économie et de la santé est compétent, en collaboration avec le département de la sécurité, de la police et de l’environnement, pour recevoir les déclarations relatives aux chiens errants (art. 720a du code civil). 4 Le Conseil d'Etat fixe par règlement les modalités selon lesquelles s'effectue, entre les mains de la police, le dépôt des choses trouvées. Il peut notamment ordonner ce dépôt pour les choses dont la valeur excède manifestement 10 F, ainsi que régler la procédure à suivre à l'expiration du délai de 5 ans prévu à l'article 722 du code civil.
 
-#### Art. 96(3) Surveillance des fondations et des institutions de prévoyance <a id="art-96"></a>
+#### Art. 96(4) Surveillance des fondations et des institutions de prévoyance <a id="art-96"></a>
 
 L'autorité compétente en matière de surveillance des fondations et des institutions de prévoyance est désignée par la loi sur la surveillance des fondations de droit civil et des institutions de prévoyance, du 14 octobre 2011.
 
-#### Art. 97(3) <a id="art-97"></a>
+#### Art. 97(4) <a id="art-97"></a>
 
 #### Art. 98 Office de la jeunesse <a id="art-98"></a>
 
@@ -655,7 +655,7 @@ Lors de la reddition de son compte de tutelle (art. 413 du code civil), le tuteu
 
 Si l'autorité tutélaire refuse son approbation, elle en avise directement le tuteur par écrit en indiquant les motifs de son refus; elle procède conformément aux articles 423, alinéa 2, et 445 du code civil.
 
-#### Art. 118(2) Recours <a id="art-118"></a>
+#### Art. 118(3) Recours <a id="art-118"></a>
 
 Les intéressés peuvent adresser contre la décision de l'autorité tutélaire un recours à la chambre de surveillance de la Cour de justice, en conformité de l'article 420 du code civil.
 
@@ -895,7 +895,7 @@ Il en est de même des relais que forme l'eau courante qui se retire insensiblem
 - a) les impôts désignés à l'article 41 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008;
 - b) les droits de timbre et d'enregistrement;
 - c) les droits de succession;
-- d) les créances résultant, au profit de l'Etat, des communes et des particuliers : 1° de la loi sur les routes, du 28 avril 1967 (art. 91), 2° de la loi sur le remembrement foncier urbain, du 11 juin 1965 (art. 49 à 54, 59, 105 à 108, 122 et 126), 3° de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929 (art. 21), 4° de la loi générale sur les zones de développement, du 29 juin 1957 (art. 8), 5° de la loi sur les eaux, du 5 juillet 1961 (art. 129), 6° de la loi sur les constructions et les installations diverses, du 14 avril 1988 (art. 142), 7° de la loi sur l'expropriation pour cause d'utilité publique, du 10 juin 1933 (art. 22A), 8° de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (art. 21 et 61), 9° de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82), 10° de la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979, 11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25), 12° de la loi sur l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6), 13° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25), 14° de la loi sur la gestion des déchets, du 20 mai 1999, 15° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003, 16° de la loi sur l'intégration des personnes handicapées du 16 mai 2003 (art. 24);
+- d) les créances résultant, au profit de l'Etat, des communes et des particuliers : 1° de la loi sur les routes, du 28 avril 1967 (art. 91), 2° de la loi sur le remembrement foncier urbain, du 11 juin 1965 (art. 49 à 54, 59, 105 à 108, 122 et 126), 3° de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929 (art. 21), 4° de la loi générale sur les zones de développement, du 29 juin 1957 (art. 8), 5° de la loi sur les eaux, du 5 juillet 1961 (art. 129), 6° de la loi sur les constructions et les installations diverses, du 14 avril 1988 (art. 142), 7° de la loi sur l'expropriation pour cause d'utilité publique, du 10 juin 1933 (art. 22A), 8° de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (art. 21 et 61), 9° de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82), 10° de la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979, 11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25), 12° de la loi sur l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6), 13° (1) 14° de la loi sur la gestion des déchets, du 20 mai 1999, 15° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003, 16° de la loi sur l'intégration des personnes handicapées du 16 mai 2003 (art. 24);
 - e) les émoluments et débours du registre foncier et du service de la mensuration officielle;
 - f) les frais résultant des travaux d'office ordonnés par le géomètre cantonal.
 
@@ -957,7 +957,7 @@ Les règles applicables à la tenue du registre foncier fédéral sont valables,
 
 1 Conformément à l'article 970 du code civil, chacun a le droit d'apprendre qui est inscrit comme propriétaire d'un immeuble au registre foncier. 2 En outre, celui qui justifie de son intérêt a le droit de consulter le registre foncier ou de s'en faire délivrer des extraits. Le conservateur détermine quels sont les renseignements qui peuvent être communiqués en fonction de l'intérêt invoqué.
 
-###### Art. 171A(1) Publication des transactions immobilières <a id="art-171a"></a>
+###### Art. 171A(2) Publication des transactions immobilières <a id="art-171a"></a>
 
 1 Les acquisitions de propriété immobilière sont publiées dans un délai approprié. 2 La publication porte sur :
 
@@ -1000,7 +1000,7 @@ Les règles applicables à la tenue du registre foncier fédéral sont valables,
 
 ###### Art. 177 Réclamation <a id="art-177"></a>
 
-1 Après l'enquête, le conservateur instruit chaque réclamation, au besoin contradictoirement avec les tiers, et statue en notifiant sa décision à chaque intéressé. 2 Cette décision est susceptible de recours auprès de la chambre de surveillance de la Cour de justice dans un délai de 30 jours. (2)
+1 Après l'enquête, le conservateur instruit chaque réclamation, au besoin contradictoirement avec les tiers, et statue en notifiant sa décision à chaque intéressé. 2 Cette décision est susceptible de recours auprès de la chambre de surveillance de la Cour de justice dans un délai de 30 jours. (3)
 
 ###### Art. 178 Mise en vigueur <a id="art-178"></a>
 
@@ -1368,7 +1368,7 @@ Sont abrogées :
 - b) la loi de procédure civile, du 10 avril 1987;
 - c) la loi d’application de la loi fédérale sur les fonds de placement, du 28 juin 1968;
 - d) la loi d’application de la loi fédérale sur l’égalité entre femmes et hommes, du 28 mai 1998;
-- e) la loi d’application de la loi fédérale sur le partenariat enregistré, du 24 janvier 2008. (2)
+- e) la loi d’application de la loi fédérale sur le partenariat enregistré, du 24 janvier 2008. (3)
 
 #### Art. 237 Entrée en vigueur <a id="art-237"></a>
 
@@ -1382,11 +1382,12 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 Modifications :
 
-| 1. n. : 171A | 27.05.2011 | 04.08.2011 |
+| 1. a. : 160/1d 13° | 11.02.2011 | 01.02.2012 |
 |---|---|---|
-| 2. n. : 7A, 17/3, 25/3, section 1A du chap. II du titre I, 26A, 26B, 236/e; | 27.05.2011 | 27.09.2011 |
+| 2. n. : 171A | 27.05.2011 | 04.08.2011 |
+| 3. n. : 7A, 17/3, 25/3, section 1A du chap. II du titre I, 26A, 26B, 236/e; | 27.05.2011 | 27.09.2011 |
 
 n.t. : 8/1, 8/2, 15/3d, 29/1, 35/1, 41/2, 118, 177/2
 
-| 3. n.t. : 96; a. : 97 | 14.10.2011 | 01.01.2012 |
+| 4. n.t. : 96; a. : 97 | 14.10.2011 | 01.01.2012 |
 |---|---|---|

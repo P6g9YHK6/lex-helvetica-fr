@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2011-09-27"
+version_date: "2012-02-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -88,7 +88,7 @@ L’inventaire est établi et les scellés apposés par l’autorité compétent
 
 ##### Art. 12(2) Exceptions au secret fiscal <a id="art-12"></a>
 
-En faveur des autorités cantonales 1 Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur l'encouragement aux études, du 4 octobre 1989; de la loi sur l'orientation, la formation professionnelle, et le travail des jeunes gens, du 21 juin 1985 (3e partie, titre I, chapitre II); de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010(19); de la loi sur la statistique publique cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994; de la loi sur l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1er mars 1996; de la loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale, du 28 juillet 2010(20); de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008(11); de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(14) a) au personnel du service des allocations d’études et d’apprentissage du département de l’instruction publique, de la culture et du sport (16);
+En faveur des autorités cantonales 1 Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur l'encouragement aux études, du 4 octobre 1989; de la loi sur l'orientation, la formation professionnelle, et le travail des jeunes gens, du 21 juin 1985 (3e partie, titre I, chapitre II); de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010(19); de la loi sur la statistique publique cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1er mars 1996; de la loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale, du 28 juillet 2010(20); de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008 (11); de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(14) a) au personnel du service des allocations d’études et d’apprentissage du département de l’instruction publique, de la culture et du sport (16);
 
 - b) au personnel du service de l’assurance-maladie;
 - c) à la commission des allocations spéciales, à la chambre des assurances sociales et à la chambre administrative de la Cour de justice pour l'instruction des cas dont ils sont saisis;(19)
@@ -97,7 +97,7 @@ En faveur des autorités cantonales 1 Le département est autorisé à communiqu
 - f) au personnel du registre foncier et du service de la mensuration officielle (13);
 - g) au personnel de l’office cantonal de la statistique chargé de l'élaboration des statistiques fiscales cantonales; (1)
 - h) au Tribunal administratif de première instance(20) pour l'instruction des cas en matière fiscale dont elle est saisie; (12)
-- i) au personnel de l’Hospice général chargé de l’application de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994, et de la loi sur l’aide sociale individuelle, du 22 mars 2007;(6)
+- i) au personnel de l'Hospice général chargé de l'application de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007; (21)
 - j) au personnel des caisses d’allocations familiales;
 - k) aux magistrats communaux qui ont accès au rôle des contribuables domiciliés ou exerçant une activité sur le territoire de leur commune ainsi qu’au personnel désigné par eux;
 - l) (8)
@@ -108,7 +108,7 @@ En faveur des autorités cantonales 1 Le département est autorisé à communiqu
 - q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
 - r) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales du 19 mai 2005; (1)
 - s) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006;(8)
-- t) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (21)
+- t) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (22)
 - u) au personnel de l’office cantonal de la population. (14)
 
 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article. En cas de poursuite pénale 3 Le département fournit au Ministère public (20) tous les renseignements utiles à la constatation d’infractions et à la recherche de leurs auteurs dans le cadre d’une poursuite pénale. 4 Les demandes de renseignements sont adressées par écrit au département. (14) Elles précisent la nature des renseignements demandés. 5 Tout document qui s’avère inutile est restitué immédiatement au département. En faveur de tiers 6 Des renseignements peuvent être communiqués à des tiers, par le département, uniquement si le contribuable délivre une autorisation écrite, ou si une base légale fédérale ou cantonale le prévoit expressément et que le demandeur fait une requête écrite accompagnée du texte de la disposition légale formelle dont il entend se prévaloir.
@@ -553,7 +553,7 @@ Les amendes et les frais résultant de la procédure pénale sont perçus selon 
 
 #### Art. 80(4) Procédure <a id="art-80"></a>
 
-1 Le département dénonce le délit fiscal au Ministère public. (18) 2 Les dispositions du code de procédure pénale suisse, du 5 octobre 2007, s’appliquent. (22)
+1 Le département dénonce le délit fiscal au Ministère public. (18) 2 Les dispositions du code de procédure pénale suisse, du 5 octobre 2007, s’appliquent. (23)
 
 #### Art. 81(4) Prescription de la poursuite pénale <a id="art-81"></a>
 
@@ -639,6 +639,8 @@ Modifications :
 
 20\. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2 e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V 01.01.2011 01.01.2011 de la 2e partie, 53 (note), 53, 54 (note), 54)
 
-21\. n.t. : 12/1t 18.03.2011 01.01.2012
+21\. n.t. : 12/1 phr. 1, 12/1i 11.02.2011 01.02.2012
 
-22\. n.t. : 80/2 27.05.2011 27.09.2011
+22\. n.t. : 12/1t 18.03.2011 01.01.2012
+
+23\. n.t. : 80/2 27.05.2011 27.09.2011
