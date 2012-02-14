@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 68](https://img.shields.io/badge/Actes-68-A3261F)
+![Actes: 67](https://img.shields.io/badge/Actes-67-A3261F)
 
 ## Actes
 
@@ -24,7 +24,7 @@
 | [C 1 10.11](C%201%2010.11%20R%C3%A8glement%20relatif%20%C3%A0%20la%20construction%2C%20%C3%A0%20la%20r%C3%A9novation%20et%20%C3%A0%20la%20transformation%20des%20locaux%E2%80%A6%20%28RCLSP%29.md) | Règlement relatif à la construction, à la rénovation et à la transformation des locaux scolaires de l’enseignement primaire | RCLSP | 1994-01-01 | 2010-05-18 |
 | [C 1 10.14](C%201%2010.14%20R%C3%A8glement%20concernant%20la%20formation%20des%20ma%C3%AEtresses%20et%20ma%C3%AEtres%20de%20disciplines%20sp%C3%A9ciales%E2%80%A6%20%28RFMDS%29.md) | Règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l'enseignement primaire | RFMDS | 2002-09-01 | 2011-12-29 |
 | [C 1 10.18](C%201%2010.18%20R%C3%A8glement%20relatif%20aux%20dispenses%20d%E2%80%99%C3%A2ge%20%28RDAge%29.md) | Règlement relatif aux dispenses d’âge | RDAge | 2005-08-22 | 2011-12-29 |
-| [C 1 10.19](C%201%2010.19%20R%C3%A8glement%20sur%20les%20conseils%20d%27%C3%A9tablissement%20%28RCEt%29.md) | Règlement sur les conseils d'établissement | RCEt | 2007-12-29 | 2010-05-18 |
+| [C 1 10.19](C%201%2010.19%20R%C3%A8glement%20sur%20les%20conseils%20d%27%C3%A9tablissement%20%28RCEt%29.md) | Règlement sur les conseils d'établissement | RCEt | 2007-12-29 | 2012-02-15 |
 | [C 1 10.21](C%201%2010.21%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20primaire%20%28REP%29.md) | Règlement de l’enseignement primaire | REP | 2005-08-22 | 2011-12-29 |
 | [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20secondaire%20%28RES%29.md) | Règlement de l’enseignement secondaire | RES | 2005-04-02 | 2011-10-20 |
 | [C 1 10.26](C%201%2010.26%20R%C3%A8glement%20du%20cycle%20d%27orientation%20%28RCO%29.md) | Règlement du cycle d'orientation | RCO | 2010-08-30 | 2011-12-29 |
@@ -60,7 +60,6 @@
 | [C 1 23.0](C%201%2023.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20Convention%20intercantonale%20relative%E2%80%A6%20%28L-CHETSR%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la Convention intercantonale relative à la Haute école de théâtre de Suisse romande | L-CHETSR | 2004-08-01 | 2010-05-18 |
 | [C 1 26](C%201%2026%20Loi%20cantonale%20sur%20les%20Hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%28LHES-GE%29.md) | Loi cantonale sur les Hautes écoles spécialisées | LHES-GE | 2005-01-01 | 2011-01-01 |
 | [C 1 26.01](C%201%2026.01%20R%C3%A8glement%20cantonal%20sur%20les%20Hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%28RHES-GE%29.md) | Règlement cantonal sur les Hautes écoles spécialisées | RHES-GE | 2005-10-15 | 2011-01-01 |
-| [C 1 26.04](C%201%2026.04%20R%C3%A8glement%20d%27admission%20HES-SO%20%28RAdmHES-SO%29.md) | Règlement d'admission HES-SO | RAdmHES-SO | 1999-03-01 | 1999-03-01 |
 | [C 1 27](C%201%2027%20Concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28CHES-SO%29.md) | Concordat intercantonal créant une Haute école spécialisée de Suisse occidentale | CHES-SO | 1999-10-19 | 1999-10-19 |
 | [C 1 27.0](C%201%2027.0%20Loi%20d%27approbation%20du%20concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-SO%2C%20L-CHES-SO%29.md) | Loi d'approbation du concordat intercantonal créant une Haute école spécialisée de Suisse occidentale (HES-SO) | L-CHES-SO | 1998-05-16 | 1998-05-16 |
 | [C 1 28](C%201%2028%20Convention%20intercantonale%20relative%20au%20contr%C3%B4le%20parlementaire%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28CCPHES-SO%29.md) | Convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale | CCPHES-SO | 2005-01-01 | 2005-01-01 |
