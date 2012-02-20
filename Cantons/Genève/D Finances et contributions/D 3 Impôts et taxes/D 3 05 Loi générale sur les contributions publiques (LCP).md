@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2012-01-01"
+version_date: "2012-02-21"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -245,25 +245,19 @@ La valeur de la propriété, de l’usufruit et de la jouissance des biens immeu
 
 Dans les constitutions de rentes viagères et pensions créées à titre gratuit, le capital est évalué à raison de :
 
-17 fois la rente annuelle jusqu’à l’âge  de 39 ans
+17 fois la rente annuelle jusqu’à l’âge de 39 ans
 
-15 » de 40 à 44 ans
-
-13 » de 45 à 49 ans
-
-11½ » de 50 à 54 ans
-
-» de 55 à 59 ans
-
-8½ » de 60 à 64 ans
-
-» de 65 à 69 ans
-
-5½ » de 70 à 74 ans
-
-» de 75 à 79 ans 3 » de 80 à 84 ans
-
-2 » dès 85 ans et au-dessus.
+| 15 | » | de 40 à 44 ans |
+|---|---|---|
+| 13 | » | de 45 à 49 ans |
+| 11½ | » | de 50 à 54 ans |
+| » | de 55 à 59 ans |
+| 8½ | de 60 à 64 ans |
+| 7 | de 65 à 69 ans |
+| 5½ | de 70 à 74 ans |
+| 4 | de 75 à 79 ans |
+| 3 | » | de 80 à 84 ans |
+| 2 | » | dès 85 ans et au-dessus. |
 
 ###### Art. 98 Déclaration estimative <a id="art-98"></a>
 
@@ -309,55 +303,56 @@ Les droits de mutation sont dus sur tous les biens et sommes donnés de son viva
 
 - a) entre parents en ligne directe au premier degré, entre époux lorsqu’il existe à l’ouverture de la succession des enfants ou descendants provenant de leur mariage :
 
-| à | 1,50% de | 501 à | 2 000 F |
-|---|---|---|---|
-| à | 2,50% de | 2 001 à | 5 000 F |
-| à | 3,00% de | 5 001 à | 50 000 F |
-| à | 3,50% de | 50 001 à | 100 000 F |
-| à | 4,00% de | 100 001 à | 200 000 F |
-| à | 4,50% de | 200 001 à | 500 000 F |
-| à | 5,00% de | 500 001 à | 1 000 000 F |
-| à | 6,00% de 1 000 001à | et au-dessus |
+| à 1,50% de | 501 à | 2 000 F |
+|---|---|---|
+| à 2,50% de | 2 001 à | 5 000 F |
+| à 3,00% de | 5 001 à | 50 000 F |
+| à 3,50% de | 50 001 à | 100 000 F |
+| à 4,00% de | 100 001 à | 200 000 F |
+| à 4,50% de | 200 001 à | 500 000 F |
+| à 5,00% de | 500 001 à 1 000 000 F |
+
+à 6,00% de 1 000 001à et au-dessus
 
 Pour les héritiers en ligne directe descendante et ascendante au deuxième degré, les droits sont majorés de 20%. Pour les héritiers en ligne directe au-delà du deuxième degré, les droits sont majorés de 30%; Epoux sans enfants
 
 - b) entre époux, lorsqu’il n’existe à l’ouverture de la succession aucun enfant ou descendant provenant du mariage :
 
-| à | 5,00% de | 501 | à | 2 000 F |
-|---|---|---|---|---|
-| à | 6,00% de | 2 001 | à | 5 000 F |
-| à | 8,00% de | 5 001 | à 100 000 F |
-| à | 9,00% de 100 001 | et au-dessus |
+| à 5,00% de | 501 à | 2 000 F |
+|---|---|---|
+| à 6,00% de | 2 001 à | 5 000 F |
+| à 8,00% de | 5 001 à 100 000 F |
 
-Frères et soeurs
+à 9,00% de 100 001 et au-dessus c) entre frères et soeurs :
 
-- c) entre frères et soeurs :
+| à 6,00% de | 501 à | 2 000 F |
+|---|---|---|
+| à 7,50% de | 2 001 à | 5 000 F |
+| à 8,50% de | 5 001 à 100 000 F |
 
-| à | 6,00% de | 501 | à | 2 000 F |
-|---|---|---|---|---|
-| à | 7,50% de | 2 001 | à | 5 000 F |
-| à | 8,50% de | 5 001 | à 100 000 F |
-| à | 10,00% de 100 001 | et au-dessus |
+à 10,00% de 100 001 et au-dessus
 
 Oncles, tantes, grands-oncles, grands-tantes, neveux, nièces, petits-neveux, petites-nièces
 
 - d) entre oncle et tante, grands-oncles ou grands-tantes et neveux ou nièces ou petits-neveux ou petites-nièces :
 
-| 8,00% de | 501 | 2 000 F |
+| à 8,00% de | 501 à | 2 000 F |
 |---|---|---|
-| 9,50% de | 2 001 | 5 000 F |
-| 10,50% de | 5 001 | à 100 000 F |
-| 12,00% de 100 001 | et au-dessus |
+| à 9,50% de | 2 001 à | 5 000 F |
+| à 10,50% de | 5 001 à 100 000 F |
+
+à 12,00% de 100 001 et au-dessus
 
 Autres cas
 
 - e) dans tous les autres cas :
 
-| à | 18,00% de | 501 | à | 2 000 F |
-|---|---|---|---|---|
-| à | 20,00% de | 2 001 | à | 5 000 F |
-| à | 22,00% de | 5 001 | à 100 000 F |
-| à | 24,00% de 100 001 | et au-dessus |
+| à 18,00% de | 501 à | 2 000 F |
+|---|---|---|
+| à 20,00% de | 2 001 à | 5 000 F |
+| à 22,00% de | 5 001 à 100 000 F |
+
+à 24,00% de 100 001 et au-dessus
 
 2 Pour les successibles des première, troisième et quatrième catégories (lettres a, c et d), les alliés sont assimilés aux parents du sang, mais le droit est doublé. 3 Le droit est perçu sur les parts nettes ou legs. 4 Les parts nettes ou legs supérieurs à 2 000 F bénéficient du taux des catégories inférieures pour la part afférente à ces dernières. 5 Ainsi qu’il est dit à l’article 110, les legs et les parts héréditaires d’une valeur n’excédant pas 500 F sont exempts de tous droits. 6 Il n’est perçu, au profit exclusif de l’Etat, aucun centime additionnel sur les droits de succession en ligne directe.
 
@@ -1189,7 +1184,7 @@ La même prescription a lieu :
 
 ###### Art. 265 Recours <a id="art-265"></a>
 
-Le débiteur des droits de succession et d’enregistrement peut recourir à la commission cantonale de recours en matière d’impôts contre la décision du département dans le délai de 30 jours dès la notification qui lui en est faite par lettre ordinaire.
+Le débiteur des droits de succession et d’enregistrement peut recourir au Tribunal administratif de première instance(238) contre la décision du département dans le délai de 30 jours dès la notification qui lui en est faite par lettre ordinaire.
 
 ##### Section 4 Avances et recouvrement des frais de justice et des amendes
 
@@ -1499,7 +1494,7 @@ Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une
 
 ##### Art. 307B(150) Calcul des coefficients sur le chiffre des affaires <a id="art-307b"></a>
 
-1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. Règlement 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
+Principes 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. Règlement 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
 
 ##### Art. 308(150) Arrondi <a id="art-308"></a>
 
@@ -1511,7 +1506,7 @@ Après fixation du montant annuel arrondi, il est procédé sur chaque taxe à u
 
 ##### Art. 308B(150) Taxe minimum <a id="art-308b"></a>
 
-1 Lorsque le montant fixé en application des articles 308 et 308A est inférieur à 30F, une taxe annuelle minimum allant jusqu’à ce montant peut être perçue. 2 Le montant de la taxe minimum doit être le même pour tous les contribuables de la commune. Il doit être soumis à l’approbation du Conseil d’Etat.
+1 Lorsque le montant fixé en application des articles 308 et 308A est inférieur à 30 F, une taxe annuelle minimum allant jusqu’à ce montant peut être perçue. 2 Le montant de la taxe minimum doit être le même pour tous les contribuables de la commune. Il doit être soumis à l’approbation du Conseil d’Etat.
 
 ##### Art. 308C(150) Dégrèvement linéaire <a id="art-308c"></a>
 
@@ -1701,7 +1696,7 @@ Sont exemptés du paiement de la taxe personnelle :
 - a) les enfants mineurs;
 - b) (161)
 - c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 F ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 F;(231)
-- d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l'aide sociale individuelle, du 22 mars 2007; (219)
+- d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (238);(219)
 - e) (103)
 - f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 - h) les catégories de chômeurs désignées par le Conseil d’Etat.
@@ -1826,12 +1821,11 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d'après la puissance effective de leur moteur calculée en kilowatts (kW) et d'après leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230) 2 Le barème est le suivant :
 
-| a) | jusqu’à 31 kW | 165 F |
-|---|---|---|
-| b) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW |
-| c) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW | 20 F |
-| d) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW | 30 F |
-| e) | en sus, par tranche ou fraction de tranche de 5 kW | 40 F |
+- a) jusqu’à 31 kW 165 F
+- b) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW 5 F
+- c) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW 20 F
+- d) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW 30 F
+- e) en sus, par tranche ou fraction de tranche de 5 kW 40 F
 
 3 Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant. 4 Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première mise en circulation est postérieure à l'entrée en vigueur du présent alinéa – un coefficient multiplicateur selon le barème suivant :
 
@@ -1867,10 +1861,9 @@ Les véhicules automobiles destinés au transport des personnes et comportant 10
 
 1 Les motocycles, tricycles et quadricycles sont taxés d’après la puissance effective de leur moteur calculée en kW. 2 Le barème est le suivant :
 
-| a) | jusqu’à 2 kW | 25 F |
-|---|---|---|
-| b) | en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW | 4 F |
-| c) | en sus, par tranche ou fraction de tranche de 5 kW | 4 F |
+- a) jusqu’à 2 kW 25 F
+- b) en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW 4 F
+- c) en sus, par tranche ou fraction de tranche de 5 kW 4 F
 
 3 Pour les motocycles, tricycles et quadricycles dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant.
 
@@ -1975,22 +1968,25 @@ Le barème est le suivant :
 
 2° en sus par kW ou fraction de kW 6 F
 
-- c) bateau à voile jusqu’à 15 m 2 de surface vélique 35 F
-- d) bateau à voile de plus de 15 m 2 de surface vélique :
+c) bateau à voile jusqu’à 15 m 2 de surface vélique 35 F
+
+d) bateau à voile de plus de 15 m 2 de surface vélique :
 
 1° jusqu’à 5 mètres de longueur 50 F
 
 2° plus de 5 mètres et jusqu’à 8,5 mètres 85 F
 
-3° plus de 8,5 mètres et jusqu’à 10,5 mètres 125 F 4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre 35 F
+3° plus de 8,5 mètres et jusqu’à 10,5 mètres 125 F
 
-- e) chaland, barques à marchandises, engins de travail et assimilés :
+4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre 35 F
+
+e) chaland, barques à marchandises, engins de travail et assimilés :
 
 1° jusqu’à 10 tonnes 95 F
 
-2° en sus par tonne ou fraction de tonne
+2° en sus par tonne ou fraction de tonne 5 F
 
-- f) plaque professionnelle 150 F
+f) plaque professionnelle 150 F
 
 ###### Art. 435(115) Exemption, réduction de l’impôt <a id="art-435"></a>
 
@@ -2582,3 +2578,5 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 236\. n.t. : rectification selon 7C/1, B 2 05 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2) 01.01.2011 01.01.2011
 
 237\. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396; 27.11.2011 01.01.2012 a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399
+
+238\. n.t. : rectification selon 7C/1, B 2 05 (265, 377/d) 21.02.2012 21.02.2012
