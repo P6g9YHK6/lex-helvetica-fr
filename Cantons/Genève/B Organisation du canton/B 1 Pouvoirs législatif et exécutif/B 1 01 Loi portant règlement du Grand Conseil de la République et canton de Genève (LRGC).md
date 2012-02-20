@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2011-09-27"
+version_date: "2012-02-21"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -1399,7 +1399,7 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 1 Dès le début de la législature, le Grand Conseil nomme une commission des affaires sociales composée de 15 membres. 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment :
 
 - a) aux assurances sociales fédérales et cantonales, y compris l’ensemble du régime des allocations familiales;
-- b) à l'aide sociale individuelle sous toutes les formes prévues par la loi sur l'aide sociale individuelle, du 22 mars 2007; (67)
+- b) à l'aide sociale individuelle sous toutes les formes prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (100);(67)
 - c) (78)
 - d) aux activités et au financement des établissements publics et des institutions privées qui concourent à la réalisation de la politique sociale du canton. (12)
 
@@ -1916,3 +1916,5 @@ Modifications :
 98\. n. : (d. : 107/2c >> 107/2d) 107/2c, 107/4; 27.05.2011 27.09.2011 n.t. : 107/2b, 107/3, 107A/1
 
 99\. n. : (d. : 97/3-5 >> 97/4-6) 97/3; n.t. : 97/2 23.06.2011 30.08.2011
+
+100\. n.t. : rectification selon 7C/1, B 2 05 (200B/2b) 21.02.2012 21.02.2012
