@@ -4,7 +4,7 @@ nr: "D 3 25"
 title: "Loi sur les droits de succession"
 short: "LDS"
 link: "https://www.lexfind.ch/fe/de/tol/31275"
-version_date: "2011-01-01"
+version_date: "2012-02-21"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
@@ -385,9 +385,9 @@ Lorsque la déclaration de succession a été remise ou que les délais impartis
 
 2 Les dispositions du présent article sont également applicables aux assurances et rentes passibles de droits en vertu de la présente loi. 3 Tout paiement fait au mépris de cette défense n’est pas opposable à l’administration de l’enregistrement et du timbre et rend ceux qui l’ont fait solidairement responsables des droits, intérêts, amendes, frais et émoluments dont le recouvrement s’opère comme à l’égard de tout débiteur de droits de succession.(4)
 
-### Art. 48(35) Hypothèque légale <a id="art-48"></a>
+### Art. 48(37) Hypothèque légale <a id="art-48"></a>
 
-Les droits de succession sont au bénéfice d'une hypothèque légale sans inscription (art. 836 du code civil) dans les termes prévus par l'article 160 de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
+1 La part des droits de succession, qui se rapporte à des immeubles, est au bénéfice d'une hypothèque légale sans inscription au sens de l'article 836 du code civil suisse et dans les termes prévus par l’article 160 de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. 2 L’hypothèque légale ne peut viser que des immeubles dont le défunt était propriétaire.
 
 ## Titre VIII Pénalités
 
@@ -516,16 +516,16 @@ Lieu 1 Les droits de succession sont payables à la caisse de l’Etat de Genèv
 
 ### Art. 72 Prolongation de délais <a id="art-72"></a>
 
-1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur ou l’ayant droit établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les dix jours après la disparition de l’empêchement. 2 (32) 3 Le conseiller d’Etat chargé du département des finances (21) statue sur la prolongation du délai en matière de réclamation tardive. 4 La commission de recours en matière administrative statue sur la prolongation du délai en matière de recours tardif. (32) 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 67 et 68.
+1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur ou l’ayant droit établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement. 2 (32) 3 Le conseiller d’Etat chargé du département des finances (21) statue sur la prolongation du délai en matière de réclamation tardive. 4 Le Tribunal administratif de première instance(38) statue sur la prolongation du délai en matière de recours tardif. (32) 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 67 et 68.
 
 ### Art. 73 Prescription en matière fiscale <a id="art-73"></a>
 
 1 Les droits de l’Etat résultant de l’assujettissement aux droits de succession se prescrivent par :
 
-- a) deux ans et trois mois à compter du jour du décès, en cas de perception insuffisante à la suite d’une estimation erronée d’un élément de la succession, d’une erreur de calcul ou de taxation ou de fausse indication sur les qualités et degrés de parenté des ayants droit;(14)
-- b) deux ans à compter du jour de la cessation d’exploitation en cas de reprise conformément à l’article 10A, alinéa 2; (13)
-- c) cinq ans à compter du jour du dépôt de la déclaration de succession à l’administration de l’enregistrement et du timbre, en cas d’omission ou de fausse déclaration des biens;(13)
-- d) dix ans à compter de la première présentation à l’administration de l’enregistrement et du timbre d’un acte constatant le décès, pour les successions non déclarées. (13)
+- a) 2 ans et 3 mois à compter du jour du décès, en cas de perception insuffisante à la suite d’une estimation erronée d’un élément de la succession, d’une erreur de calcul ou de taxation ou de fausse indication sur les qualités et degrés de parenté des ayants droit;(14)
+- b) 2 ans à compter du jour de la cessation d’exploitation en cas de reprise conformément à l’article 10A, alinéa 2; (13) (13)
+- c) 5 ans à compter du jour du dépôt de la déclaration de succession à l’administration de l’enregistrement et du timbre, en cas d’omission ou de fausse déclaration des biens;
+- d) 10 ans à compter de la première présentation à l’administration de l’enregistrement et du timbre d’un acte constatant le décès, pour les successions non déclarées. (13)
 
 2 Sans préjudice des dispositions ci-dessus, les droits de succession, intérêts, amendes, frais, débours et émoluments se prescrivent par 5 ans à compter de l’envoi du bordereau. (4) 3 Les articles 129 à 142 du code des obligations sont applicables par analogie. (4)
 
@@ -627,5 +627,9 @@ a. ad 6/1e : nouvelle teneur selon statuts approuvés par le Conseil d’Etat 20
 35\. n.t. : 45/2, 48, 71/5; a. : 68/3 28.11.2010 01.01.2011
 
 36\. n.t. : rectification selon 7C/1, B 2 05 (67 (note), 67/1, 68 (note), 68/1) 01.01.2011 01.01.2011
+
+37\. n.t. : 48 18.11.2011 01.01.2012
+
+38\. n.t. : rectification selon 7C/1, B 2 05 (72/4) 21.02.2012 21.02.2012
 
 Capitalisation des rentes viagères et des pensions

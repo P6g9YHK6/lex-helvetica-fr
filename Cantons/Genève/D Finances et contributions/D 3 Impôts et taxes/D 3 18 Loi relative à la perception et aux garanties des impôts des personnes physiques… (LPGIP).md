@@ -4,7 +4,7 @@ nr: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 short: "LPGIP"
 link: "https://www.lexfind.ch/fe/de/tol/31808"
-version_date: "2011-01-01"
+version_date: "2012-02-21"
 type: "Loi"
 in_force_since: "2009-01-01"
 source_format: "pdf"
@@ -244,7 +244,7 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 ### Art. 38 Sûretés <a id="art-38"></a>
 
-1 Si le contribuable n'a pas de domicile en Suisse ou que les droits du fisc paraissent menacés, le département peut exiger des sûretés en tout temps et même avant que le montant de l'impôt ne soit fixé par une décision entrée en force; la demande de sûretés, sommairement motivée, indique le montant à garantir; elle est immédiatement exécutoire; dans la procédure de poursuite, elle est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. 2 Les sûretés doivent être fournies en argent, en titres sûrs et négociables, sous la forme d'une garantie bancaire ou d'une consignation à la caisse de consignation de l'Etat. 3 La demande de sûretés est notifiée au contribuable par pli recommandé. 4 Le contribuable peut s'opposer à la demande de sûretés en interjetant un recours auprès de la commission cantonale de recours en matière d’impôts dans les 30 jours à compter de la notification de la demande. L’article 53 de la loi de procédure fiscale est applicable. 5 Le recours contre la demande de sûretés n’a pas d’effet suspensif. L’article 66, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985, est réservé.
+1 Si le contribuable n'a pas de domicile en Suisse ou que les droits du fisc paraissent menacés, le département peut exiger des sûretés en tout temps et même avant que le montant de l'impôt ne soit fixé par une décision entrée en force; la demande de sûretés, sommairement motivée, indique le montant à garantir; elle est immédiatement exécutoire; dans la procédure de poursuite, elle est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. 2 Les sûretés doivent être fournies en argent, en titres sûrs et négociables, sous la forme d'une garantie bancaire ou d'une consignation à la caisse de consignation de l'Etat. 3 La demande de sûretés est notifiée au contribuable par pli recommandé. 4 Le contribuable peut s'opposer à la demande de sûretés en interjetant un recours auprès du Tribunal administratif de première instance (5) dans les 30 jours à compter de la notification de la demande. L’article 53 de la loi de procédure fiscale est applicable. 5 Le recours contre la demande de sûretés n’a pas d’effet suspensif. L’article 66, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985, est réservé.
 
 ### Art. 39 Séquestre <a id="art-39"></a>
 
@@ -254,15 +254,15 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 1 Une personne morale ne peut être radiée du registre du commerce que lorsque le département communique au registre du commerce que les impôts sont payés ou qu'ils font l'objet de sûretés. 2 Toute réquisition de la radiation d'une personne morale ou d'une succursale d'entreprise étrangère doit être communiquée par le préposé au registre du commerce, au plus tard le lendemain de son dépôt, au département qui est invité à déclarer s'il s'y oppose. 3 S'il n'est pas fait opposition dans les 30 jours dès l'invitation, suite est donnée à la réquisition de radiation. 4 En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être retirée dès que l'impôt est acquitté, que des sûretés sont fournies ou qu'une décision ou un jugement entrés en force établit que la créance fiscale contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice(3) contre le refus du département de retirer son opposition, dans les 30 jours dès la notification de la décision.
 
-### Art. 41(2) Hypothèque légale <a id="art-41"></a>
+### Art. 41(4) Hypothèque légale <a id="art-41"></a>
 
-La part des impôts sur le revenu, la fortune et le bénéfice qui se rapporte à des immeubles, de même que l'impôt immobilier complémentaire et l'impôt sur les bénéfices et gains immobiliers sont au bénéfice d'une hypothèque légale sans inscription au sens de l'article 836 du code civil suisse et dans les termes prévus par l'article 160 de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
+1 La part des impôts cantonaux et communaux sur le revenu et le bénéfice relative au bénéfice provenant de l’aliénation de tout ou partie d’un immeuble sis dans le canton, de même que l’impôt immobilier complémentaire et l’impôt sur les bénéfices et gains immobiliers, sont garantis par une hypothèque légale sans inscription au sens de l’article 836 du code civil suisse et dans les termes prévus par l’article 160 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. 2 Cette hypothèque légale ne peut grever que des immeubles qui sont ou ont été la propriété du contribuable ou sont ou ont été grevés d’un usufruit en sa faveur.
 
 ## Titre VI Prescription, réclamation et recours
 
 ### Art. 42 Prescription du droit de percevoir l'impôt <a id="art-42"></a>
 
-1 Les créances relatives aux impôts, rappels d'impôt, amendes, intérêts et frais, de l'Etat et des communes, se prescrivent par cinq ans à compter de l'entrée en force de la décision, du prononcé ou du jugement. 2 Pour la suspension et l'interruption de la prescription, l'article 22, alinéas 2 et 3, de la loi de procédure fiscale s'applique par analogie. 3 La prescription est acquise dans tous les cas dix ans à compter de la fin de l'année au cours de laquelle la décision, le prononcé ou le jugement sont entrés en force.
+1 Les créances relatives aux impôts, rappels d'impôt, amendes, intérêts et frais, de l'Etat et des communes, se prescrivent par 5 ans à compter de l'entrée en force de la décision, du prononcé ou du jugement. 2 Pour la suspension et l'interruption de la prescription, l'article 22, alinéas 2 et 3, de la loi de procédure fiscale s'applique par analogie. 3 La prescription est acquise dans tous les cas 10 ans à compter de la fin de l'année au cours de laquelle la décision, le prononcé ou le jugement sont entrés en force.
 
 ### Art. 43 Réclamation et recours <a id="art-43"></a>
 
@@ -298,3 +298,5 @@ a. : 1/c-e, 1/g (d. : 1/f-h >> 1/c-d)
 | 2. n.t. : 41 | 28.11.2010 | 01.01.2011 |
 |---|---|---|
 | 3. n.t. : rectification selon 7C/1, B 2 05 (40/4) | 01.01.2011 | 01.01.2011 |
+| 4. n.t. : 41 | 18.11.2011 | 01.01.2012 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (38/4) | 21.02.2012 | 21.02.2012 |
