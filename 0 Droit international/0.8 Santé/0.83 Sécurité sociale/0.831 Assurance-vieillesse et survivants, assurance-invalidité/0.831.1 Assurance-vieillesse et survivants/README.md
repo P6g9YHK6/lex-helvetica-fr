@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 100](https://img.shields.io/badge/Actes-100-A3261F)
+![Actes: 101](https://img.shields.io/badge/Actes-101-A3261F)
 
 ## Actes
 
@@ -73,6 +73,7 @@
 | [0.831.109.454.23](0.831.109.454.23%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20convention%20relative%E2%80%A6%20%281963%29.md) | Arrangement administratif du 18 décembre 1963 concernant les modalités d'application de la convention relative à la sécurité sociale entre la Confédération suisse et la République italienne |  | 1964-09-01 | 1982-02-01 ([RO 1982 547](https://fedlex.data.admin.ch/eli/oc/1982/547_547_547)) |
 | [0.831.109.454.24](0.831.109.454.24%20Deuxi%C3%A8me%20Avenant%20%C3%A0%20la%20Convention%20relative%20%C3%A0%20la%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20italienne%20%281980%29.md) | Deuxième Avenant du 2 avril 1980 à la Convention relative à la sécurité sociale entre la Confédération suisse et la République italienne, du 14 décembre 1962 |  | 1982-02-01 | 1982-02-01 ([RO 1982 97](https://fedlex.data.admin.ch/eli/oc/1982/97_97_97)) |
 | [0.831.109.454.241](0.831.109.454.241%20Arrangement%20administratif%20concernant%20l%27application%20du%20Deuxi%C3%A8me%20Avenant%20de%20s%C3%A9curit%C3%A9%20sociale%E2%80%A6%20%281982%29.md) | Arrangement administratif du 30 janvier 1982 concernant l'application du Deuxième Avenant de sécurité sociale du 2 avril 1980 et la révision de l'Arrangement administratif du 18 décembre 1963 |  | 1982-02-01 | 1982-02-01 ([RO 1982 547](https://fedlex.data.admin.ch/eli/oc/1982/547_547_547)) |
+| [0.831.109.463.1](0.831.109.463.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Japon%20%282010%29.md) | Convention de sécurité sociale du 22 octobre 2010 entre la Confédération suisse et le Japon |  | 2012-03-01 | 2012-03-01 ([RO 2012 1577](https://fedlex.data.admin.ch/eli/oc/2012/227)) |
 | [0.831.109.514.1](0.831.109.514.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 8 mars 1989 entre la Confédération suisse et la Principauté de Liechtenstein (avec protocole final) |  | 1990-05-01 | 2002-08-14 ([RO 1990 637](https://fedlex.data.admin.ch/eli/oc/1990/637_637_637)) |
 | [0.831.109.514.11](0.831.109.514.11%20Premi%C3%A8re%20Convention%20compl%C3%A9mentaire%20%C3%A0%20la%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20Principaut%C3%A9%E2%80%A6%20%281996%29.md) | Première Convention complémentaire du 9 février 1996 à la Convention de sécurité sociale du 8 mars 1989 entre la Confédération suisse et la Principauté de Liechtenstein |  | 1996-11-01 | 2002-08-14 ([RO 1997 1569](https://fedlex.data.admin.ch/eli/oc/1997/1569_1569_1569)) |
 | [0.831.109.514.12](0.831.109.514.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281990%29.md) | Arrangement administratif du 16 mars 1990 concernant les modalités d'application de la Convention de sécurité sociale du 8 mars 1989 entre la Confédération suisse et la Principauté de Liechtenstein |  | 1990-05-01 | 1990-05-01 ([RO 1990 656](https://fedlex.data.admin.ch/eli/oc/1990/656_656_656)) |
