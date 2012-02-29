@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 190](https://img.shields.io/badge/Actes-190-A3261F)
+![Actes: 191](https://img.shields.io/badge/Actes-191-A3261F)
 
 ## Domaines
 
@@ -143,6 +143,7 @@
 | [0.142.115.659](0.142.115.659%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Moldova%20concernant%E2%80%A6%20%28avec%20prot.%20et%20annexes%29.md) | Accord du 19 mai 2010 entre le Conseil fédéral suisse et le Gouvernement de la République de Moldova concernant la réadmission des personnes en séjour irrégulier (avec prot. et annexes) |  | 2011-02-01 | 2011-02-01 ([RO 2011 665](https://fedlex.data.admin.ch/eli/oc/2011/108)) |
 | [0.142.115.677](0.142.115.677%20Accord%20avec%20le%20Gouvernement%20de%20S.A.S.%20le%20Prince%20Souverain%20de%20Monaco%20r%C3%A9glant%20l%27%C3%A9change%E2%80%A6%20%281996%29.md) | Accord du 25 mars 1996 entre le Conseil fédéral suisse et le Gouvernement de S.A.S. le Prince Souverain de Monaco réglant l'échange de stagiaires |  | 1996-03-25 | 1996-03-25 ([RO 1996 1236](https://fedlex.data.admin.ch/eli/oc/1996/1236_1236_1236)) |
 | [0.142.115.731](0.142.115.731%20%C3%89change%20de%20notes%20confirmant%20la%20validit%C3%A9%20avec%20le%20Mont%C3%A9n%C3%A9gro%20de%20la%20convention%20d%27%C3%A9tablissement%E2%80%A6%20%282007%29.md) | Échange de notes des 29 juin/10 juillet 2007 confirmant la validité entre la Suisse et le Monténégro de la convention d'établissement et consulaire du 16 février 1888 entre la Suisse et la Serbie |  | 2007-07-10 | 2007-07-10 ([RO 2008 1735](https://fedlex.data.admin.ch/eli/oc/2008/249)) |
+| [0.142.115.732](0.142.115.732%20Accord%20avec%20le%20Mont%C3%A9n%C3%A9gro%20visant%20%C3%A0%20faciliter%20la%20d%C3%A9livrance%20de%20visas%20%282011%29.md) | Accord du 4 mars 2011 entre la Confédération suisse et le Monténégro visant à faciliter la délivrance de visas |  | 2012-03-01 | 2012-03-01 ([RO 2025 158](https://fedlex.data.admin.ch/eli/oc/2025/158)) |
 | [0.142.115.739](0.142.115.739%20Accord%20avec%20le%20Mont%C3%A9n%C3%A9gro%20concernant%20la%20r%C3%A9admission%20des%20personnes%20en%20s%C3%A9jour%E2%80%A6%20%28avec%20prot.%20d%27application%29.md) | Accord du 4 mars 2011 entre la Confédération suisse et le Monténégro concernant la réadmission des personnes en séjour irrégulier (avec prot. d'application) |  | 2011-12-01 | 2011-12-01 ([RO 2011 6033](https://fedlex.data.admin.ch/eli/oc/2011/829)) |
 | [0.142.115.772](0.142.115.772%20%C3%89change%20de%20notes%20avec%20la%20Namibie%20concernant%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%E2%80%A6%20%281995%29.md) | Échange de notes des 31 août/18 septembre 1995 entre la Suisse et la Namibie concernant la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 1995-10-18 | 1995-10-18 ([RO 1995 5035](https://fedlex.data.admin.ch/eli/oc/1995/5035_5035_5035)) |
 | [0.142.115.981](0.142.115.981%20Trait%C3%A9%20concernant%20le%20Spitzberg%20%28Norv%C3%A8ge%29.md) | Traité du 9 février 1920 concernant le Spitzberg (Norvège) (avec annexe) |  | 1925-06-30 | 2010-05-25 ([RO 2010 2257](https://fedlex.data.admin.ch/eli/oc/2010/318)) |
