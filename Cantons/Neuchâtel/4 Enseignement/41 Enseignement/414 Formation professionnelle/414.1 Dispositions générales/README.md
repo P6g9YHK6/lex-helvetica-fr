@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [414.110.1](414.110.1%20R%C3%A8glement%20organique%20des%20lyc%C3%A9es%20d%27enseignement%20professionnel.md) | Règlement organique des lycées d'enseignement professionnel |  | 1999-08-16 | 2006-05-24 |
 | [414.110.12](414.110.12%20R%C3%A8glement%20des%20centres%20neuch%C3%A2telois%20de%20formation%20pour%20adultes%20%28CEFNA%29.md) | Règlement des centres neuchâtelois de formation pour adultes (CEFNA) |  | 2008-10-01 | 2011-08-01 |
 | [414.110.14](414.110.14%20R%C3%A8glement%20organique%20du%20Centre%20interr%C3%A9gional%20de%20formation%20des%20Montagnes%20neuch%C3%A2teloises%20%28CIFOM%29.md) | Règlement organique du Centre interrégional de formation des Montagnes neuchâteloises (CIFOM) |  | 2007-08-01 | 2010-09-29 |
+| [414.110.14.1](414.110.14.1%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20de%20pr%C3%A9apprentissage%20de%20l%27Ecole%20du%20secteur%20tertiaire%E2%80%A6%20%28Ester-CIFOM%29.md) | Règlement concernant la filière de préapprentissage de l'Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises (Ester-CIFOM) |  | 2012-03-26 | 2012-03-26 |
 | [414.110.15](414.110.15%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20CFC%20de%20commerce%20mod%C3%A8le%20i%20%28int%C3%A9gr%C3%A9%29%20en%20%C3%A9cole%20%C3%A0%20plein%20temps.md) | Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps |  | 2005-08-01 | 2012-02-08 |
 | [414.110.15.1](414.110.15.1%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20maturit%C3%A9%20professionnelle%20CFC-MPC%20de%20commerce%20mod%C3%A8le%20i%20%28int%C3%A9gr%C3%A9%29%E2%80%A6.md) | Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle i (intégré) en école à plein temps |  | 2011-08-01 | 2012-02-08 |
 | [414.110.15.2](414.110.15.2%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20maturit%C3%A9%20professionnelle%20CFC-MPC%20de%20commerce%20mod%C3%A8le%203%20%2B%201%20en%20%C3%A9cole%E2%80%A6.md) | Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle 3 + 1 en école à plein temps |  | 2011-08-01 | 2012-02-08 |
