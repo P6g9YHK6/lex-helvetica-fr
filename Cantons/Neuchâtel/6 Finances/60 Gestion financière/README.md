@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [601.00](601.00%20Loi%20concernant%20l%27affectation%20des%20cr%C3%A9dits%20inscrits%20au%20budget%20des%20investissements.md) | Loi concernant l'affectation des crédits inscrits au budget des investissements |  | 2011-01-01 | 2011-01-01 |
 | [601.01](601.01%20Arr%C3%AAt%C3%A9%20fixant%20des%20conditions%20pour%20le%20calcul%20des%20subsides%20d%27exploitation%20accord%C3%A9s%20par%20l%27Etat.md) | Arrêté fixant des conditions pour le calcul des subsides d'exploitation accordés par l'Etat |  | 1994-01-01 | 2006-05-24 |
 | [601.02](601.02%20Arr%C3%AAt%C3%A9%20fixant%20provisoirement%20des%20conditions%20pour%20le%20calcul%20des%20subsides%20d%27exploitations%20accord%C3%A9s%20par%E2%80%A6.md) | Arrêté fixant provisoirement des conditions pour le calcul des subsides d'exploitations accordés par l'Etat |  | 1994-01-01 | 2006-05-24 |
+| [601.03](601.03%20Arr%C3%AAt%C3%A9%20concernant%20le%20pilotage%20des%20investissements%20de%20l%27Etat.md) | Arrêté concernant le pilotage des investissements de l'Etat |  | 2012-03-26 | 2012-03-26 |
 | [601.05](601.05%20Arr%C3%AAt%C3%A9%20concernant%20l%27engagement%20des%20d%C3%A9penses%20et%20les%20demandes%20de%20cr%C3%A9dits%20suppl%C3%A9mentaires%20et%20de%20cr%C3%A9dits%E2%80%A6.md) | Arrêté concernant l'engagement des dépenses et les demandes de crédits supplémentaires et de crédits complémentaires |  | 1992-01-01 | 2011-01-01 |
 | [601.08](601.08%20Arr%C3%AAt%C3%A9%20concernant%20le%20placement%20des%20disponibilit%C3%A9s%20des%20fonds%20qui%20appartiennent%20%C3%A0%20l%27Etat%20ou%20qui%20sont%E2%80%A6.md) | Arrêté concernant le placement des disponibilités des fonds qui appartiennent à l'Etat ou qui sont gérés par l'Etat |  | 2004-01-01 | 2006-12-13 |
 | [601.10](601.10%20D%C3%A9cret%20concernant%20l%27amortissement%20des%20diff%C3%A9rents%20postes%20de%20l%27actif%20des%20bilans%20de%20l%27Etat%E2%80%A6.md) | Décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes |  | 1980-10-21 | 1980-10-21 |
