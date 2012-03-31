@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -21,3 +21,4 @@
 | [561.161](561.161%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20pr%C3%A9vention%20de%20la%20violence%20%C3%A0%20l%27occasion%E2%80%A6%20%28RELViSpo%29.md) | Règlement d'exécution de la loi sur la prévention de la violence à l'occasion de manifestations sportives | RELViSpo | 2008-07-01 | 2011-01-01 |
 | [561.162](561.162%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20les%20p%C3%A9rim%C3%A8tres%20des%20zones%20sujettes%20%C3%A0%20interdiction.md) | Arrêté définissant les périmètres des zones sujettes à interdiction |  | 2007-07-04 | 2007-07-04 |
 | [561.3](561.3%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande.md) | Concordat réglant la coopération en matière de police en Suisse romande |  | 1989-03-20 | 1989-03-20 |
+| [561.4](561.4%20Concordat%20intercantonal%20sur%20la%20coop%C3%A9ration%20assist%C3%A9e%20par%20ordinateur%20des%20cantons%20lors%E2%80%A6%20%28concordat%20ViCLAS%29.md) | Concordat intercantonal sur la coopération assistée par ordinateur des cantons lors de l'élucidation des délits de violence | concordat ViCLAS | 2012-04-01 | 2012-04-01 |
