@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
+![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
 
 ## Domaines
 
@@ -61,5 +61,6 @@
 | [0.974.273.2](0.974.273.2%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20unie%E2%80%A6%20%281966%29.md) | Accord de coopération technique et scientifique du 21 octobre 1966 entre la Confédération suisse et le Gouvernement de la République unie de Tanzanie |  | 1966-10-21 | 1966-10-21 ([RO 1967 1195](https://fedlex.data.admin.ch/eli/oc/1967/1155_1195_1189)) |
 | [0.974.275.8](0.974.275.8%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20tunisienne%20%281972%29.md) | Accord de coopération technique et scientifique du 27 octobre 1972 entre la Confédération suisse et la République tunisienne |  | 1973-09-11 | 1973-09-11 ([RO 1973 1722](https://fedlex.data.admin.ch/eli/oc/1973/1722_1722_1722)) |
 | [0.974.278.9](0.974.278.9%20Accord-cadre%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20socialiste%20du%20Vi%C3%AAtnam%20concernant%E2%80%A6%20%282002%29.md) | Accord-cadre du 7 juin 2002 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République socialiste du Viêtnam concernant la coopération au développement |  | 2002-09-12 | 2002-09-12 ([RO 2003 3300](https://fedlex.data.admin.ch/eli/oc/2003/457)) |
+| [0.974.279.8](0.974.279.8%20Accord-cadre%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Y%C3%A9men%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282012%29.md) | Accord-cadre du 28 avril 2012 entre le Conseil fédéral suisse et le Gouvernement de la République du Yémen concernant la coopération technique et financière |  | 2012-04-28 | 2012-04-28 ([RO 2012 3929](https://fedlex.data.admin.ch/eli/oc/2012/455)) |
 | [0.974.281.81](0.974.281.81%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20Socialiste%20F%C3%A9d%C3%A9rative%20de%20Yougoslavie%20%281966%29.md) | Accord de coopération technique du 1<sup>er</sup> décembre 1966 entre la Confédération suisse et la République Socialiste Fédérative de Yougoslavie |  | 1966-12-01 | 2003-08-15 ([RO 2004 2599](https://fedlex.data.admin.ch/eli/oc/2004/315)) |
 | [0.974.281.82](0.974.281.82%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20de%20Yougoslavie%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282003%29.md) | Accord du 21 février 2003 entre la Confédération suisse et la République fédérale de Yougoslavie concernant la coopération technique et financière |  | 2003-08-15 | 2003-08-15 ([RO 2004 2599](https://fedlex.data.admin.ch/eli/oc/2004/315)) |
