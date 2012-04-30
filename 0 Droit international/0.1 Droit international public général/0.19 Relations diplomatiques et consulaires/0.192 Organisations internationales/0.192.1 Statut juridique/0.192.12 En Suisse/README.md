@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 87](https://img.shields.io/badge/Actes-87-A3261F)
+![Actes: 88](https://img.shields.io/badge/Actes-88-A3261F)
 
 ## Actes
 
@@ -91,6 +91,7 @@
 | [0.192.122.971.1](0.192.122.971.1%20Protocole%20relatif%20aux%20immunit%C3%A9s%20de%20la%20Banque%20des%20r%C3%A8glements%20internationaux%20%281936%29.md) | Protocole du 30 juillet 1936 relatif aux immunités de la Banque des règlements internationaux |  | 1937-05-24 | 2008-04-30 ([RO 2008 3699](https://fedlex.data.admin.ch/eli/oc/2008/487)) |
 | [0.192.122.971.3](0.192.122.971.3%20Accord%20avec%20la%20Banque%20des%20r%C3%A8glements%20internationaux%20en%20vue%20de%20d%C3%A9terminer%20le%20statut%20juridique%E2%80%A6%20%281987%29.md) | Accord du 10 février 1987 entre le Conseil fédéral suisse et la Banque des règlements internationaux en vue de déterminer le statut juridique de la Banque en Suisse |  | 1987-02-10 | 2003-01-13 ([RO 2004 763](https://fedlex.data.admin.ch/eli/oc/2004/79)) |
 | [0.192.122.971.4](0.192.122.971.4%20%C3%89change%20de%20lettres%20avec%20la%20Banque%20des%20R%C3%A8glements%20internationaux%20concernant%20le%20statut%E2%80%A6%20%28AVS-AI-APG%20et%20AC%29.md) | Échange de lettres des 26 octobre/12 décembre 1994 entre la Confédération suisse et la Banque des Règlements internationaux concernant le statut des fonctionnaires internationaux de nationalité suisse à l'égard des assurances sociales suisses (AVS/AI/APG et AC) |  | 1996-07-03 | 1996-07-03 ([RO 1997 609](https://fedlex.data.admin.ch/eli/oc/1997/609_609_609)) |
+| [0.192.122.972.0](0.192.122.972.0%20%C3%89change%20de%20lettres%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20affaires%20%C3%A9trang%C3%A8res%20et%20le%20Fonds%E2%80%A6%20%281979%29.md) | Échange de lettres des 13/26 juillet 1979 entre le Département fédéral des affaires étrangères et le Fonds international de développement agricole sur les privilèges et immunités du Fonds en Suisse |  | 1977-11-30 | 2012-05-01 ([RO 2012 2025](https://fedlex.data.admin.ch/eli/oc/2012/270)) |
 | [0.192.122.972.11](0.192.122.972.11%20Accord%20avec%20le%20Centre%20Sud%20en%20vue%20de%20d%C3%A9terminer%20le%20statut%20juridique%20du%20Centre%20en%20Suisse%20%281997%29.md) | Accord du 20 mars 1997 entre la Confédération suisse et le Centre Sud en vue de déterminer le statut juridique du Centre en Suisse |  | 1997-03-20 | 1997-03-20 ([RO 2001 2594](https://fedlex.data.admin.ch/eli/oc/2001/390)) |
 | [0.192.122.972.111](0.192.122.972.111%20%C3%89change%20de%20lettres%20avec%20le%20Centre%20Sud%20concernant%20le%20statut%20des%20fonctionnaires%E2%80%A6%20%28AVS-AI-APG%20et%20AC%29.md) | Échange de lettres du 20 mars 1997 entre le Conseil fédéral suisse et le Centre Sud concernant le statut des fonctionnaires internationaux de nationalité suisse à l'égard des assurances sociales suisses (AVS/AI/APG et AC) |  | 1997-03-20 | 1997-03-20 ([RO 2001 2606](https://fedlex.data.admin.ch/eli/oc/2001/391)) |
 | [0.192.122.974](0.192.122.974%20Accord%20sur%20le%20statut%20juridique%20en%20Suisse%20de%20la%20Banque%20Europ%C3%A9enne%20d%27investissement%20%281972%29.md) | Accord du 24 mars 1972 sur le statut juridique en Suisse de la Banque Européenne d'investissement |  | 1971-08-01 | 1974-07-01 ([RO 1972 2820](https://fedlex.data.admin.ch/eli/oc/1972/2764_2820_2600)) |
