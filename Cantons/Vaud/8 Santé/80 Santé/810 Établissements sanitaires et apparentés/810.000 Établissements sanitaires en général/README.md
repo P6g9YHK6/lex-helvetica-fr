@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [810.01.5](810.01.5%20R%C3%A8glement%20sur%20les%20investissements%20des%20%C3%A9tablissements%20hospitaliers%20figurant%20sur%20la%20liste%20vaudoise%20%28RIEH%29.md) | Règlement sur les investissements des établissements hospitaliers figurant sur la liste vaudoise | RIEH | 1998-10-01 | 2012-01-01 |
 | [810.02](810.02%20Loi%20sur%20les%20r%C3%A9seaux%20de%20soins%20%28LRS%29.md) | Loi sur les réseaux de soins | LRS | 2008-01-01 | 2008-01-01 |
 | [810.03.1](810.03.1%20R%C3%A8glement%20sur%20les%20%C3%A9tablissements%20sanitaires%20et%20les%20%C3%A9tablissements%20apparent%C3%A9s%20de%20droit%20priv%C3%A9%20dans%E2%80%A6.md) | Règlement sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud | RES | 2004-07-01 | 2011-01-01 |
+| [810.04](810.04%20Loi%20sur%20le%20financement%20r%C3%A9siduel%20des%20soins%20de%20longue%20dur%C3%A9e%20en%20EMS%20%28LFR-EMS%29.md) | Loi sur le financement résiduel des soins de longue durée en EMS | LFR-EMS | 2012-05-01 | 2012-05-01 |
 | [810.05.1](810.05.1%20R%C3%A8glement%20fixant%20les%20normes%20relatives%20%C3%A0%20la%20comptabilit%C3%A9%2C%20au%20syst%C3%A8me%20d%27information%2C%20%C3%A0%20la%20r%C3%A9vision%E2%80%A6%20%28RCCI%29.md) | Règlement fixant les normes relatives à la comptabilité, au système d'information, à la révision du reporting annuel et au système de contrôle interne des hôpitaux reconnus d'intérêt public | RCCI | 2005-07-01 | 2012-01-01 |
