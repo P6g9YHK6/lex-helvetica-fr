@@ -4,7 +4,7 @@ nr: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 short: "LIF"
 link: "https://www.lexfind.ch/fe/de/tol/31826"
-version_date: "2009-10-31"
+version_date: "2012-05-01"
 type: "Loi"
 in_force_since: "2009-10-31"
 source_format: "pdf"
@@ -53,7 +53,7 @@ Lieux privatifs 1 Des exceptions à l'interdiction de fumer peuvent être prévu
 - c) les chambres d'hôtels et d’autres lieux d'hébergement;
 - d) les chambres d'hôpitaux, de cliniques et d’autres lieux de soins, dans lesquels les patients séjournent de manière prolongée et dont ils ne peuvent aisément sortir compte tenu de leur état de santé.
 
-2 L'exploitant ou le responsable de ces lieux soumet pour approbation au département chargé de la santé (ci-après : département) les modalités d'application des exceptions qu'il entend prévoir. Cercles 3 Les cercles ne sont pas soumis à l'interdiction de fumer, pour autant qu'ils remplissent les conditions du droit fédéral. Commerces spécialisés dans la vente de tabac 4 L'exploitant d'un lieu de vente spécialisé dans le domaine du tabac est autorisé à aménager un local de dégustation réservé aux clients consommateurs de tabac, à la condition qu'il soit isolé, ventilé de manière adéquate et désigné comme tel. Aéroport international de Genève 5 L'Aéroport international de Genève est autorisé à exploiter un fumoir isolé dans la zone de transit, à la condition que le local soit ventilé de manière adéquate et désigné comme tel.
+2 L'exploitant ou le responsable de ces lieux soumet pour approbation au département chargé de l’économie (1) (ci-après : département) les modalités d'application des exceptions qu'il entend prévoir. Cercles 3 Les cercles ne sont pas soumis à l'interdiction de fumer, pour autant qu'ils remplissent les conditions du droit fédéral. Commerces spécialisés dans la vente de tabac 4 L'exploitant d'un lieu de vente spécialisé dans le domaine du tabac est autorisé à aménager un local de dégustation réservé aux clients consommateurs de tabac, à la condition qu'il soit isolé, ventilé de manière adéquate et désigné comme tel. Aéroport international de Genève 5 L'Aéroport international de Genève est autorisé à exploiter un fumoir isolé dans la zone de transit, à la condition que le local soit ventilé de manière adéquate et désigné comme tel.
 
 ### Art. 5 Produits visés par l'interdiction de fumer <a id="art-5"></a>
 
@@ -63,7 +63,7 @@ Sont visés par l'interdiction de fumer de la présente loi les produits fabriqu
 
 ### Art. 6 Rôle de l'exploitant ou du responsable <a id="art-6"></a>
 
-1 L'exploitant ou le responsable des lieux publics signale de façon visible l'interdiction de fumer par voie d'affichage,notamment à l'entrée. 2 Il enjoint aux usagers de ne pas fumer. 3 En cas de non-respect, il peut faire appel aux forces de l'ordre. 4 Il est tenu de laisser libre accès à ses locaux aux agents chargés des inspections et prend toute mesure utile à cet effet.
+1 L'exploitant ou le responsable des lieux publics signale de façon visible l'interdiction de fumer par voie d'affichage, notamment à l'entrée. 2 Il enjoint aux usagers de ne pas fumer. 3 En cas de non-respect, il peut faire appel aux forces de l'ordre. 4 Il est tenu de laisser libre accès à ses locaux aux agents chargés des inspections et prend toute mesure utile à cet effet.
 
 ## Chapitre III Autorités compétentes et sanctions
 
@@ -76,7 +76,7 @@ Sont visés par l'interdiction de fumer de la présente loi les produits fabriqu
 1 Est passible d'une amende de 100 à 1 000 F :
 
 - a) celui qui contrevient à l'interdiction de fumer;
-- b) l'exploitant ou le responsable des lieux publics qui viole ses obligations de signaler l'interdiction de fumer et /ou de laisser libre accès à ses locaux, telles que définies par la présente loi;
+- b) l'exploitant ou le responsable des lieux publics qui viole ses obligations de signaler l'interdiction de fumer et/ou de laisser libre accès à ses locaux, telles que définies par la présente loi;
 - c) l'exploitant ou le responsable des lieux publics qui aménage des lieux ou des locaux fumeurs qui ne remplissent pas les conditions définies par la présente loi.
 
 2 Le service des contraventions est compétent pour prononcer l'amende. 3 Les jugements pénaux rendus en vertu de la présente loi sont communiqués au département. 4 Le département informe le propriétaire des lieux publics des injonctions adressées à l'exploitant ou au responsable ainsi que des sanctions prononcées en application de la présente loi.
@@ -101,4 +101,7 @@ L'exploitant ou le responsable de lieux à caractère privatif visés à l'artic
 
 ### Lsur l’interdiction de fumer dans les lieux publics
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 01.05.2012 | 01.05.2012 |
+|---|---|---|
