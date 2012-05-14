@@ -4,7 +4,7 @@ nr: "L 1 50"
 title: "Loi sur le remembrement foncier urbain"
 short: "LRFU"
 link: "https://www.lexfind.ch/fe/de/tol/31562"
-version_date: "2011-09-27"
+version_date: "2012-05-15"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -209,7 +209,7 @@ Dès l’approbation du projet par les propriétaires ou, le cas échéant, dès
 
 ##### Art. 35 Recours <a id="art-35"></a>
 
-1 Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier peut recourir contre les décisions prises par le Conseil d’Etat, en application de l’article 33, auprès du Tribunal administratif de première instance (ci-après : tribunal), siégeant dans la composition prévue par l’article 36, alinéa 1, de la loi sur l’expropriation.(12) 2 Les dispositions du présent article ne sont pas applicables aux propriétaires qui ont adhéré à l’ensemble du projet de remembrement. (1)
+1 Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier peut recourir contre les décisions prises par le Conseil d’Etat, en application de l’article 33, auprès du Tribunal administratif de première instance (ci-après : tribunal), siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation(13).(12) 2 Les dispositions du présent article ne sont pas applicables aux propriétaires qui ont adhéré à l’ensemble du projet de remembrement. (1)
 
 ##### Art. 36 Compétence du tribunal(12) <a id="art-36"></a>
 
@@ -760,3 +760,5 @@ Modifications :
 11\. n.t. : rectification selon 7C/1, B 2 05 (paragraphe 2 de la section 2 du chap. II du titre II, 39, 40 (note), 40, 41, 42/2, 66/d, 79/2, 79/3, 81/1, 83, paragraphe 2 de la 01.01.2011 01.01.2011 section 3 du chap. III du titre III, 86, 87/1, 87/2, 87/3, 89)
 
 12\. n.t. : rectification selon 216A/3a, B 1 01 (35/1); 22.09.2011 27.09.2011 n.t. : rectification selon 7C/1, B 2 05 (paragraphe 1 de la section 2 du chap. II du titre II, 36 (note), 36/1, 37, 38/1, 39, 40, 65, 66/c, 78/2, 78/4, 79/2, 80, 81/1, 83, paragraphe 1 de la section 3 du chap. III du titre III, 84, 85/1, 86, 87/1, 116, 118/2) 27.09.2011 27.09.2011
+
+13\. n.t. : rectification selon 7C/1, B 2 05 (35/1) 15.05.2012 15.05.2012
