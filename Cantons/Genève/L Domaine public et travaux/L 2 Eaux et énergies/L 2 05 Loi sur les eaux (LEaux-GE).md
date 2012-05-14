@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2011-09-27"
+version_date: "2012-05-15"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -125,7 +125,11 @@ Le canton assure la protection contre les crues au sens de l'article 6 de la loi
 
 ### Art. 14(21) Zones de danger dû aux crues <a id="art-14"></a>
 
-1 Les zones de danger dû aux crues au sens de l'article 21 de l'ordonnance sur l'aménagement des cours d'eau, du 2 novembre 1994, se répartissent en trois catégories, à savoir : les zones de danger élevé, où toute construction doit être interdite à l’exception d’ouvrages dont l’emplacement est imposé par leur destination, sous réserve de l'agrandissement de peu d'importance de l'adaptation ou de la transformation qui peuvent être autorisés sous certaines conditions; les zones de danger moyen, où seuls peuvent être autorisés les ouvrages qui ne mettent pas en danger des biens ou des personnes et qui ne sont pas de nature à polluer les eaux; les zones de danger faible, où les constructions peuvent faire l'objet de restrictions particulières, seules les constructions particulièrement vulnérables étant interdites.
+1 Les zones de danger dû aux crues au sens de l'article 21 de l'ordonnance sur l'aménagement des cours d'eau, du 2 novembre 1994, se répartissent en trois catégories, à savoir :
+
+- a) les zones de danger élevé, où toute construction doit être interdite à l’exception d’ouvrages dont l’emplacement est imposé par leur destination, sous réserve de l'agrandissement de peu d'importance de l'adaptation ou de la transformation qui peuvent être autorisés sous certaines conditions;
+- b) les zones de danger moyen, où seuls peuvent être autorisés les ouvrages qui ne mettent pas en danger des biens ou des personnes et qui ne sont pas de nature à polluer les eaux;
+- c) les zones de danger faible, où les constructions peuvent faire l'objet de restrictions particulières, seules les constructions particulièrement vulnérables étant interdites.
 
 ### Art. 15(21) Surfaces inconstructibles <a id="art-15"></a>
 
@@ -163,7 +167,7 @@ Le canton assure la protection contre les crues au sens de l'article 6 de la loi
 - b) pour le domaine public communal par les communes;
 - c) pour les cours d’eau privés par les propriétaires.
 
-2 Ils sont exécutés à leurs frais et sous leur direction après l’octroi d’une autorisation au sens de l’article 7 de la présente loi. 3 L'aliénation des immeubles et des droits nécessaires à l'exécution de ces travaux approuvés par le Conseil d'Etat est déclarée d'utilité publique au sens de l'article 3, lettre b, de la loi sur l'expropriation pour cause d'utilité publique, du 10 juin 1933. En conséquence, toute acquisition ou toute fixation d'indemnité qui n'a pas lieu de gré à gré est soumise aux dispositions relatives à l'expropriation pour cause d'utilité publique.
+2 Ils sont exécutés à leurs frais et sous leur direction après l’octroi d’une autorisation au sens de l’article 7 de la présente loi. 3 L'aliénation des immeubles et des droits nécessaires à l'exécution de ces travaux approuvés par le Conseil d'Etat est déclarée d'utilité publique au sens de l'article 3, alinéa 1, lettre b, de la loi sur l'expropriation pour cause d'utilité publique, du 10 juin 1933(32). En conséquence, toute acquisition ou toute fixation d'indemnité qui n'a pas lieu de gré à gré est soumise aux dispositions relatives à l'expropriation pour cause d'utilité publique.
 
 ### Art. 20(21) Demande d’indemnité <a id="art-20"></a>
 
@@ -306,7 +310,7 @@ L’extraction de matériaux du lit des cours d’eau au moyen d’installations
 
 ### Art. 45(21) Déclaration d’utilité publique <a id="art-45"></a>
 
-1 L’aliénation d’emprises et de droits nécessaires à l’exécution des travaux de renaturation approuvés par le Grand Conseil peut être déclarée d’utilité publique au sens de l’article 3, lettre a, de la loi sur l’expropriation pour cause d’utilité publique. En conséquence, toute acquisition ou toute fixation d’indemnité qui n’a pas lieu de gré à gré est soumise aux dispositions relatives à l’expropriation pour cause d’utilité publique. 2 Les propriétaires des terrains bordant les cours d’eau doivent permettre l’accès aux rives aux services de l’Etat chargés de l’application des articles 109 et 110 et aux personnes affectées aux interventions décidées par ces services.
+1 L’aliénation d’emprises et de droits nécessaires à l’exécution des travaux de renaturation approuvés par le Grand Conseil peut être déclarée d’utilité publique au sens de l’article 3, alinéa 1, lettre a, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(32). En conséquence, toute acquisition ou toute fixation d’indemnité qui n’a pas lieu de gré à gré est soumise aux dispositions relatives à l’expropriation pour cause d’utilité publique. 2 Les propriétaires des terrains bordant les cours d’eau doivent permettre l’accès aux rives aux services de l’Etat chargés de l’application des articles 109 et 110 et aux personnes affectées aux interventions décidées par ces services.
 
 ### § 2 Financement (fonds cantonal de renaturation)(21) <a id="art-2-2"></a>
 
@@ -834,3 +838,5 @@ Modifications :
 30\. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. IV du titre VI, 130); 01.01.2011 01.01.2011 a. : rectification selon 7C/1, B 2 05 (section 2 du chap. IV du titre VI)
 
 31\. a. : 128/2 27.05.2011 27.09.2011
+
+32\. n.t. : rectification selon 7C/1, B 2 05 (19/3, 45/1) 15.05.2012 15.05.2012
