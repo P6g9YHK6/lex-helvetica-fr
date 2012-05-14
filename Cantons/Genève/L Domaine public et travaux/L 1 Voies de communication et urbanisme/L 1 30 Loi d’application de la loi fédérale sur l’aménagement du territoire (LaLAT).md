@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2011-09-27"
+version_date: "2012-05-15"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -238,7 +238,7 @@ En conformité de l’article 12, alinéa 2, lettre a, le territoire du canton e
 
 ##### Art. 26(36) Dérogations en zone à bâtir <a id="art-26"></a>
 
-1 Lorsque les circonstances le justifient et s’il n’en résulte pas d’inconvénients graves pour le voisinage, le département (43) peut déroger aux dispositions des articles 18 et 19 quant à la nature des constructions. Constructions en limite de zones 2 Lorsque l’implantation d’une construction est prévue à proximité immédiate ou lorsqu’elle chevauche une limite de zones sur un terrain situé dans une zone à bâtir, limitrophe d’une zone à bâtir 3 ou 4, le département(43) peut, après consultation de la commission d’urbanisme, faire bénéficier la construction prévue des normes applicables à cette dernière zone. 3 Cette dérogation n’entraîne pas de modification des limites de zones.
+1 Lorsque les circonstances le justifient et s’il n’en résulte pas d’inconvénients graves pour le voisinage, le département peut déroger aux dispositions des articles 18 et 19 quant à la nature des constructions. En zone industrielle et artisanale, des activités culturelles ou festives peuvent être autorisées à ces conditions.(57) Constructions en limite de zones 2 Lorsque l’implantation d’une construction est prévue à proximité immédiate ou lorsqu’elle chevauche une limite de zones sur un terrain situé dans une zone à bâtir, limitrophe d’une zone à bâtir 3 ou 4, le département(43) peut, après consultation de la commission d’urbanisme, faire bénéficier la construction prévue des normes applicables à cette dernière zone. 3 Cette dérogation n’entraîne pas de modification des limites de zones.
 
 ##### Art. 27(36) Dérogations hors des zones à bâtir <a id="art-27"></a>
 
@@ -310,14 +310,16 @@ Avis 1 Le propriétaire qui aliène ou promet d’aliéner avec octroi d’un dr
 - a) soit la décision de renoncer à l’exercice du droit de préemption, celui de la collectivité publique qui en bénéficie à titre subsidiaire étant réservé;
 - b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 - c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par lui, ou à défaut d’acceptation de cette offre;
-- d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique. Si l’avis et la copie de l’acte visés à l’alinéa 1 parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte au registre foncier, le délai de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte.
+- d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
+- 1933. Si l’avis et la copie de l’acte visés à l’alinéa 1 parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte au registre foncier, le délai de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte.
 
 5 Dans le cas prévu à l’alinéa 4, lettre a, le préempteur avise la collectivité publique intéressée à titre subsidiaire en même temps que les intéressés. Celle-ci, dans un délai de 30 jours suivant cette notification, notifie à son tour aux parties liées par l’acte :
 
 - a) soit sa décision de renoncer à l’exercice du droit de préemption;
 - b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 - c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle ou, à défaut, d’acceptation de cette offre;
-- d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique. Remboursement des frais
+- d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
+- 1933. Remboursement des frais
 
 6 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si l’équité l’exige. Intérêts courus 7 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé et le paiement effectif du prix de vente par le préempteur, au taux usuel d’une hypothèque en premier rang. Voie de recours 8 Le recours à la chambre administrative de la Cour de justice (53) contre la décision de l’Etat ou de la commune d’exercer son droit de préemption est réservé. (27)
 
@@ -407,7 +409,7 @@ Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir e
 
 ##### Art. 35A(56) Demandes d'indemnité <a id="art-35a"></a>
 
-Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées au Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36, alinéa 1, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement considérée. Une transaction judiciaire peut intervenir pendant la procédure à tous les stades de celle-ci.
+Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées au Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(58), dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement considérée. Une transaction judiciaire peut intervenir pendant la procédure à tous les stades de celle-ci.
 
 ##### Art. 36(35) Dispositions transitoires <a id="art-36"></a>
 
@@ -502,3 +504,5 @@ n.t. : 22/1, 26, 27; a. : 26A
 | 54. n. : 10/11, 13/1m | 23.06.2011 | 30.08.2011 |
 | 55. n.t. : rectification selon 7C/1, B 2 05 (34/2) | 06.09.2011 | 06.09.2011 |
 | 56. n.t. : rectification selon 216A/3a, B 1 01 (35A) | 22.09.2011 | 27.09.2011 |
+| 57. n.t. : 26/1 | 16.03.2012 | 12.05.2012 |
+| 58. n.t. : rectification selon 7C/1, B 2 05 (35A) | 15.05.2012 | 15.05.2012 |
