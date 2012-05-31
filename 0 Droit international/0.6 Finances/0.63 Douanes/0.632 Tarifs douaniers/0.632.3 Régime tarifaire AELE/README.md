@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
+![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
 
 ## Actes
 
@@ -53,3 +53,4 @@
 | [0.632.317.631](0.632.317.631%20Accord%20entre%20les%20pays%20de%20l%27AELE%20et%20la%20Turquie%20%28avec%20prot.%2C%20d%27entente%2C%20prot.%20et%20annexes%29%20%281991%29.md) | Accord du 10 décembre 1991 entre les pays de l'AELE et la Turquie (avec prot., d'entente, prot. et annexes) |  | 1992-04-01 | 2011-08-15 ([RO 2011 4963](https://fedlex.data.admin.ch/eli/oc/2011/722)) |
 | [0.632.317.631.1](0.632.317.631.1%20Arrangement%20sous%20forme%20d%27un%20%C3%A9change%20de%20lettres%20avec%20la%20Turquie%20relatif%20au%20commerce%20des%20produits%E2%80%A6%20%281991%29.md) | Arrangement sous forme d'un échange de lettres du 10 décembre 1991 entre la Confédération suisse et la Turquie relatif au commerce des produits agricoles (avec annexes) |  | 1992-04-01 | 1992-04-01 ([RO 1993 171](https://fedlex.data.admin.ch/eli/oc/1993/171_171_170)) |
 | [0.632.317.671](0.632.317.671%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20l%27Ukraine%20t%20de%20proc%C3%A9dure%29%20%282010%29.md) | Accord de libre-échange du 24 juin 2010 entre les États de l'AELE et l'Ukraine (avec annexes et règlement de procédure) |  | 2012-06-01 | 2012-06-01 ([RO 2012 3009](https://fedlex.data.admin.ch/eli/oc/2012/354)) |
+| [0.632.317.671.1](0.632.317.671.1%20Accord%20agricole%20avec%20l%27Ukraine%20%282010%29.md) | Accord agricole du 24 juin 2010 entre la Confédération suisse et l'Ukraine (avec annexes) |  | 2012-06-01 | 2012-06-01 ([RO 2012 3007](https://fedlex.data.admin.ch/eli/oc/2012/353)) |
