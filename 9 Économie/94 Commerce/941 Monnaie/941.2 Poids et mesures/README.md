@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [941.20](941.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20m%C3%A9trologie%20%281977%29.md) | Loi fédérale du 9 juin 1977 sur la métrologie |  | 1978-01-01 | 2011-01-01 ([RO 2010 5003](https://fedlex.data.admin.ch/eli/oc/2010/708)) |
 | [941.201](941.201%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20longueur%20%28OIMLo%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de longueur (OIMLo) | OIMLo | 2006-10-30 | 2006-10-30 ([RO 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
-| [941.210](941.210%20Ordonnance%20sur%20les%20instruments%20de%20mesure%20%28OIMes%29.md) | Ordonnance du 15 février 2006 sur les instruments de mesure (OIMes) | OIMes | 2006-10-30 | 2011-01-01 ([RO 2010 4489](https://fedlex.data.admin.ch/eli/oc/2010/635)) |
+| [941.210](941.210%20Ordonnance%20sur%20les%20instruments%20de%20mesure%20%28OIMes%29.md) | Ordonnance du 15 février 2006 sur les instruments de mesure (OIMes) | OIMes | 2006-10-30 | 2012-06-01 ([RO 2012 2887](https://fedlex.data.admin.ch/eli/oc/2012/343)) |
 | [941.210.1](941.210.1%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20des%20%C3%A9missions%20sonores.md) | Ordonnance du DFJP du 24 septembre 2010 sur les instruments de mesure des émissions sonores |  | 2011-01-01 | 2012-03-15 ([RO 2012 929](https://fedlex.data.admin.ch/eli/oc/2012/154)) |
 | [941.210.2](941.210.2%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20utilis%C3%A9s%20pour%20d%C3%A9terminer%20la%20teneur%20en%20alcool%E2%80%A6.md) | Ordonnance du DFJP du 5 octobre 2010 sur les instruments de mesure utilisés pour déterminer la teneur en alcool et la quantité d'alcool (Ordonnance sur la détermination d'alcool, OdA) | OdA | 2011-01-01 | 2011-01-01 ([RO 2010 4595](https://fedlex.data.admin.ch/eli/oc/2010/664)) |
 | [941.210.3](941.210.3%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20des%20effluents%20par%20les%20installations%E2%80%A6%20%28OIMEC%29.md) | Ordonnance du DFJP du 22 avril 2011 sur les instruments de mesure des effluents par les installations de chauffage (OIMEC) | OIMEC | 2011-07-01 | 2011-07-01 ([RO 2011 2177](https://fedlex.data.admin.ch/eli/oc/2011/296)) |
@@ -31,7 +31,6 @@
 | [941.271](941.271%20Ordonnance%20sur%20la%20pr%C3%A9paration%20de%20la%20phase%20initiale%20d%27exploitation%20de%20l%27Institut%20f%C3%A9d%C3%A9ral%E2%80%A6.md) | Ordonnance du 16 décembre 2011 sur la préparation de la phase initiale d'exploitation de l'Institut fédéral de métrologie |  | 2012-01-01 | 2012-01-01 ([RO 2011 6525](https://fedlex.data.admin.ch/eli/oc/2011/903)) |
 | [941.281](941.281%20Ordonnance%20sur%20le%20mesurage%20et%20la%20d%C3%A9claration%20de%20quantit%C3%A9%E2%80%A6%20%28Ordonnance%20sur%20les%20d%C3%A9clarations%29.md) | Ordonnance du 8 juin 1998 sur le mesurage et la déclaration de quantité des marchandises mesurables dans les transactions commerciales (Ordonnance sur les déclarations) |  | 1998-07-01 | 2010-07-01 ([RO 2010 2631](https://fedlex.data.admin.ch/eli/oc/2010/350)) |
 | [941.281.1](941.281.1%20Ordonnance%20sur%20les%20prescriptions%20techniques%20concernant%20les%20d%C3%A9clarations%20de%20quantit%C3%A9%20figurant%E2%80%A6.md) | Ordonnance du 12 juin 1998 sur les prescriptions techniques concernant les déclarations de quantité figurant sur les préemballages industriels |  | 1998-07-01 | 2003-08-03 ([RO 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
-| [941.291.4](941.291.4%20Ordonnance%20du%20DFE%20sur%20la%20Commission%20f%C3%A9d%C3%A9rale%20d%27accr%C3%A9ditation.md) | Ordonnance du DFE du 27 février 1992 sur la Commission fédérale d'accréditation |  | 1992-03-01 | 2006-04-01 ([RO 2006 1089](https://fedlex.data.admin.ch/eli/oc/2006/194)) |
 | [941.292](941.292%20Ordonnance%20sur%20les%20t%C3%A2ches%20et%20les%20comp%C3%A9tences%20des%20cantons%20en%20mati%C3%A8re%20de%20m%C3%A9trologie.md) | Ordonnance du 15 février 2006 sur les tâches et les compétences des cantons en matière de métrologie |  | 2006-10-30 | 2006-10-30 ([RO 2006 1637](https://fedlex.data.admin.ch/eli/oc/2006/253)) |
 | [941.293](941.293%20Ordonnance%20sur%20les%20laboratoires%20de%20v%C3%A9rification.md) | Ordonnance du 15 février 2006 sur les laboratoires de vérification |  | 2006-10-30 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [941.298.1](941.298.1%20Ordonnance%20sur%20les%20%C3%A9moluments%20de%20v%C3%A9rification%20et%20de%20contr%C3%B4le%20en%20m%C3%A9trologie%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 23 novembre 2005 sur les émoluments de vérification et de contrôle en métrologie (Ordonnance sur les émoluments de vérification, OEmV) | OEmV | 2006-01-01 | 2011-07-01 ([RO 2011 2191](https://fedlex.data.admin.ch/eli/oc/2011/297)) |
