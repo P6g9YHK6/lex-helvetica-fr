@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
@@ -10,4 +10,3 @@
 |---|---|---|---|---|
 | [915.03.1](915.03.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20pour%20le%20financement%20des%20prix%20en%20faveur%20de%20la%20formation%E2%80%A6%20%28AF-FPAgr%29.md) | Arrêté instituant un Fonds pour le financement des prix en faveur de la formation professionnelle agricole et en économie familiale | AF-FPAgr | 2000-12-18 | 2000-12-18 |
 | [915.13.1](915.13.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20d%27encouragement%20en%20faveur%20des%20%C3%A9coles%20d%27agriculture%20de%20Marcelin%E2%80%A6%20%28AF-Marcelin%29.md) | Arrêté instituant un Fonds d'encouragement en faveur des écoles d'agriculture de Marcelin et de Grange-Verney, de l'Ecole ménagère rurale, de l'Ecole de fromagerie et d'industrie laitière de Moudon et de l'Ecole professionnelle supérieure technico-agricole de Marcelin | AF-Marcelin | 2000-12-18 | 2000-12-18 |
-| [915.15.1](915.15.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20de%20roulement%20%C2%AB%20Machines%20et%20mat%C3%A9riel%20pour%20les%20domaines%20agricoles%E2%80%A6%20%28AF-Moudon%29.md) | Arrêté instituant un Fonds de roulement « Machines et matériel pour les domaines agricoles ateliers et exploitation laitière des écoles et stations agricoles cantonales de Marcelin et de Grange-Verney et de l'Ecole de fromagerie et d'industrie laitière de Moudon » | AF-Moudon | 2000-12-18 | 2000-12-18 |
