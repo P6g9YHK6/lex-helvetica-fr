@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.420.118](0.420.118%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Afrique%20du%20Sud%20relatif%20%C3%A0%20la%20coop%C3%A9ration%E2%80%A6%20%282007%29.md) | Accord du 7 décembre 2007 entre le Conseil fédéral suisse et le Gouvernement de la République d'Afrique du Sud relatif à la coopération scientifique et technologique |  | 2007-12-07 | 2007-12-07 ([RO 2008 15](https://fedlex.data.admin.ch/eli/oc/2008/7)) |
+| [0.420.198.1](0.420.198.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20F%C3%A9d%C3%A9rative%20du%20Br%C3%A9sil%20relatif%20%C3%A0%20la%20coop%C3%A9ration%E2%80%A6%20%282009%29.md) | Accord du 29 septembre 2009 entre le Conseil fédéral suisse et le Gouvernement de la République Fédérative du Brésil relatif à la coopération scientifique et technologique |  | 2012-06-15 | 2012-06-15 ([RO 2012 3693](https://fedlex.data.admin.ch/eli/oc/2012/423)) |
 | [0.420.281.1](0.420.281.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Cor%C3%A9e%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%E2%80%A6%20%282008%29.md) | Accord du 6 mai 2008 entre le Conseil fédéral suisse et le Gouvernement de la République de Corée relatif à la coopération scientifique et technologique |  | 2008-05-26 | 2008-05-26 ([RO 2008 3671](https://fedlex.data.admin.ch/eli/oc/2008/478)) |
 | [0.420.336.1](0.420.336.1%20Accord%20avec%20le%20Gouvernement%20des%20%C3%89tats-Unis%20d%27Am%C3%A9rique%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%E2%80%A6%20%282009%29.md) | Accord du 1<sup>er</sup> avril 2009 entre le Conseil fédéral suisse et le Gouvernement des États-Unis d'Amérique relatif à la coopération scientifique et technologique (avec annexes) |  | 2009-07-24 | 2009-07-24 ([RO 2009 5049](https://fedlex.data.admin.ch/eli/oc/2009/587)) |
 | [0.420.341.1](0.420.341.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20et%20d%C3%A9mocratique%20d%27%C3%89thiopie%20relatif%E2%80%A6%20%282008%29.md) | Accord du 27 novembre 2008 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale et démocratique d'Éthiopie relatif au renforcement des capacités et aux partenariats de recherche entre institutions suisses et éthiopiennes dans le champ de la science et de la technologie |  | 2008-12-27 | 2008-12-27 ([RO 2009 291](https://fedlex.data.admin.ch/eli/oc/2009/50)) |
