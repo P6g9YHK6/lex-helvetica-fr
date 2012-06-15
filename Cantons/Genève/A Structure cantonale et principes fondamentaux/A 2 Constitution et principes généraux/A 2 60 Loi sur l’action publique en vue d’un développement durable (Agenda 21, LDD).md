@@ -4,7 +4,7 @@ nr: "A 2 60"
 title: "Loi sur l’action publique en vue d’un développement durable (Agenda 21)"
 short: "LDD"
 link: "https://www.lexfind.ch/fe/de/tol/31248"
-version_date: "2011-01-18"
+version_date: "2012-06-16"
 type: "Loi"
 in_force_since: "2003-01-11"
 source_format: "pdf"
@@ -32,7 +32,7 @@ Le Grand Conseil et le Conseil d’Etat veillent à la cohérence des objectifs 
 
 ### Art. 3 Orientation pluriannuelle <a id="art-3"></a>
 
-Le Grand Conseil détermine les objectifs spécifiques de l’Etat en vue d’un développement durable (chapitre 2 de la présente loi). Ils sont revus et actualisés au moins tous les quatre ans, durant la première année de chaque législature.
+Le Grand Conseil détermine les objectifs spécifiques de l’Etat en vue d’un développement durable (chapitre II de la présente loi). Ils sont revus et actualisés au moins tous les 4 ans, durant la première année de chaque législature.
 
 ### Art. 4(3) Calendrier de législature <a id="art-4"></a>
 
@@ -67,6 +67,10 @@ L'Etat soutient et encourage la mise en œuvre par les communes de programmes sp
 1 L’Etat soutient et encourage la réalisation de projets spécifiques en vue d’un développement durable par des personnes physiques ou morales. 2 A cette fin, il institue notamment un prix annuel distinguant un projet dont la réalisation a été particulièrement significative, et un concours annuel octroyant une ou plusieurs bourses en vue de la réalisation d'actions sur un thème précis. Le conseil du développement durable peut être chargé d'attribuer le prix et de mettre sur pied le concours.(2)
 
 ## Chapitre II Objectifs 2014(3)
+
+### Art. 8A(4) Plan climat cantonal <a id="art-8a"></a>
+
+L’Etat élabore un plan climat cantonal décrivant les mesures à entreprendre pour réduire les émissions de gaz à effet de serre.
 
 ### Art. 9(3) Système de management environnemental <a id="art-9"></a>
 
@@ -144,3 +148,6 @@ n.t. : 1°-4°cons., 6/1-2, 6A phr. 2, 6A/b, 6A/e, 7, 8/2, chap. II (note), 10, 
 |---|---|---|
 
 n.t. : 1/2, 4, chap. II, 9, 9A/2, 11, 12, 17; a. : 6A/d (d. : 6A/e >> 6A/d)
+
+| 4. n. : 8A | 19.04.2012 | 16.06.2012 |
+|---|---|---|

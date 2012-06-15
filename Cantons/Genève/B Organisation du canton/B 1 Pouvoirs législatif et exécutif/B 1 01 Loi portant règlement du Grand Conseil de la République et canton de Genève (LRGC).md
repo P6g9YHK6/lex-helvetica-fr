@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2012-02-21"
+version_date: "2012-06-16"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -938,17 +938,21 @@ Approbation Lorsqu’un projet de loi porte :
 - a) approbation d’un texte annexé, l’assemblée vote séparément sur chacun des articles de ce texte avant de statuer sur l’article approuvant l’annexe; Ratification
 - b) ratification d’un texte annexé, l’assemblée vote exclusivement sur les articles de la loi de ratification.
 
-##### Section 2(88) Budget et comptes
+##### Section 2(101) Budget
 
-###### Art. 137(88) Débat sur le budget <a id="art-137"></a>
+###### Art. 137(101) Débat sur le budget <a id="art-137"></a>
 
-Premier débat 1 Le premier débat porte sur la prise en considération de la loi établissant le budget administratif de l’Etat de Genève. Deuxième débat 2 Lors du deuxième débat, chaque chapitre et chaque sous-chapitre du projet de budget sont appelés, puis l’ensemble du chapitre est mis aux voix, ainsi que les annexes. 3 Les amendements présentés sont discutés dans l'ordre des postes qu'ils concernent. 4 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève. Troisième débat 5 Lors du troisième débat, chaque chapitre du projet de budget est appelé, ainsi que les annexes. 6 Seuls les chapitres faisant l’objet d’un amendement sont mis aux voix. Les autres sont considérés comme adoptés sans opposition. Il en va de même pour les annexes. 7 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève , dont le total des charges et des revenus correspond au projet de budget tel qu’il résulte du débat visé aux alinéas 5 et 6. 8 Le Grand Conseil vote la loi établissant le budget administratif de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la majorité absolue des membres composant le Grand Conseil.
+Premier débat 1 Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève. Deuxième débat 2 Lors du deuxième débat, chaque politique publique et chaque programme du projet de budget sont appelés, puis l’ensemble de la politique publique est mise aux voix, ainsi que les annexes. 3 Les amendements présentés sont discutés dans l'ordre des postes qu'ils concernent. 4 Le Grand Conseil examine ensuite la loi établissant le budget de l'Etat de Genève. Troisième débat 5 Lors du troisième débat, chaque politique publique du projet de budget est appelée, ainsi que les annexes. 6 Seules les politiques publiques faisant l’objet d’un amendement sont mises aux voix. Les autres sont considérées comme adoptées sans opposition. Il en va de même pour les annexes. 7 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève , dont le total des charges et des revenus correspond au projet de budget tel qu’il résulte du débat visé aux alinéas 5 et 6. 8 Le Grand Conseil vote la loi établissant le budget de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la majorité absolue des membres composant le Grand Conseil.
 
-###### Art. 138(88) Débat sur les comptes <a id="art-138"></a>
+##### Section 2A(101) Rapport de gestion et états financiers
 
-1 Le premier débat porte sur la prise en considération de la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Deuxième débat 2 Lors du deuxième débat, chaque chapitre du compte de fonctionnement est appelé. Les députés peuvent poser leurs questions en indiquant quel sous-chapitre est concerné. Le chapitre est ensuite mis aux voix. Il en va de même pour le compte d’investissement et les autres composantes des états financiers. 3 Le Grand Conseil examine ensuite en deuxième débat la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat. Troisième débat 4 A la fin du troisième débat, l'assemblée vote la loi approuvant les états financiers de l’Etat de Genève et la gestion du Conseil d’Etat dans son ensemble.
+###### Art. 138(101) Débat sur le rapport de gestion du Conseil d’Etat <a id="art-138"></a>
 
-###### Art. 139(88) <a id="art-139"></a>
+1 Le Conseil d’Etat présente au Grand Conseil un projet de loi approuvant sa gestion. 2 Le premier débat porte sur l’entrée en matière de la loi approuvant la gestion du Conseil d’Etat. 3 En deuxième débat, chaque politique publique de l’exposé des motifs est appelée. Les députés peuvent poser leurs questions touchant la gestion du Conseil d’Etat en indiquant quel programme est concerné. Ensuite, la gestion de chaque politique publique est mise aux voix. 4 Le Grand Conseil examine ensuite, en deuxième débat, la loi approuvant la gestion du Conseil d’Etat. L’éventuel refus de la gestion du Conseil d’Etat se fait par voie d’amendement au projet de loi. 5 A la fin du troisième débat, l'assemblée vote la loi sur la gestion du Conseil d’Etat.
+
+###### Art. 139(101) Débat sur les états financiers individuels et consolidés <a id="art-139"></a>
+
+1 Préalablement au débat sur les états financiers de l'Etat de Genève, le Grand Conseil examine les états financiers des établissements de droit public qui, de par la loi, sont soumis à son approbation. Examen et vote des états financiers individuels 2 Le premier débat porte sur l’entrée en matière de la loi approuvant les états financiers individuels de l’Etat de Genève. 3 Lors du deuxième débat, chaque politique publique du compte de fonctionnement et du compte d’investissement est appelée. Les députés peuvent poser leurs questions en indiquant quel programme est concerné. 4 Le Grand Conseil examine ensuite en deuxième débat la loi approuvant les états financiers de l’Etat de Genève. 5 A la fin du troisième débat, l'assemblée vote la loi approuvant les états financiers de l’Etat de Genève. Examen et vote des états financiers consolidés 6 Le Grand Conseil examine ensuite le projet de loi sur les états financiers consolidés de l’Etat de Genève comme une loi ordinaire.
 
 #### Section 3 Projet préparé sans l’intermédiaire du Conseil d’Etat
 
@@ -1918,3 +1922,5 @@ Modifications :
 99\. n. : (d. : 97/3-5 >> 97/4-6) 97/3; n.t. : 97/2 23.06.2011 30.08.2011
 
 100\. n.t. : rectification selon 7C/1, B 2 05 (200B/2b) 21.02.2012 21.02.2012
+
+101\. n. : section 2A du chap. VII du titre III, 139; 20.04.2012 16.06.2012 n.t. : section 2 du chap. VII du titre III, 137, 138
