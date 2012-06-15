@@ -1,10 +1,10 @@
 ---
 canton: "GE"
 nr: "J 7 04"
-title: "Loi relative à l'office cantonal des assurances sociales"
+title: "Loi relative à l'office cantonal des assurances sociales --> J 4 18"
 short: "LOCAS"
 link: "https://www.lexfind.ch/fe/de/tol/30875"
-version_date: "2011-01-01"
+version_date: "2012-06-16"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -78,7 +78,7 @@ Le conseil d’administration est investi des pouvoirs les plus étendus pour la
 
 ### Art. 7 Séances <a id="art-7"></a>
 
-1 Le conseil d’administration se réunit aussi souvent que l’exige l’intérêt de l’OCAS, mais au moins quatre fois par année. 2 Il est convoqué par le président ou, à défaut, par le vice-président. 3 Il est aussi convoqué si 3 administrateurs au moins ou le Conseil d’Etat le demandent. 4 La présence de la majorité des administrateurs est nécessaire pour la validité des délibérations. A défaut, une nouvelle séance est convoquée. Le conseil d’administration peut alors délibérer valablement, quel que soit le nombre des administrateurs présents. 5 Les décisions sont prises à la majorité des administrateurs présents, le président ne prenant pas part au vote. En cas d’égalité, le président départage. 6 Les délibérations du conseil d’administration sont constatées par des procès-verbaux, avec mention des administrateurs présents. 7 Le bureau se réunit aussi souvent que nécessaire pour la bonne marche de l'OCAS et l'exécution des affaires dont il est chargé.
+1 Le conseil d’administration se réunit aussi souvent que l’exige l’intérêt de l’OCAS, mais au moins 4 fois par année. 2 Il est convoqué par le président ou, à défaut, par le vice-président. 3 Il est aussi convoqué si 3 administrateurs au moins ou le Conseil d’Etat le demandent. 4 La présence de la majorité des administrateurs est nécessaire pour la validité des délibérations. A défaut, une nouvelle séance est convoquée. Le conseil d’administration peut alors délibérer valablement, quel que soit le nombre des administrateurs présents. 5 Les décisions sont prises à la majorité des administrateurs présents, le président ne prenant pas part au vote. En cas d’égalité, le président départage. 6 Les délibérations du conseil d’administration sont constatées par des procès-verbaux, avec mention des administrateurs présents. 7 Le bureau se réunit aussi souvent que nécessaire pour la bonne marche de l'OCAS et l'exécution des affaires dont il est chargé.
 
 ### Art. 8 Direction de l'OCAS <a id="art-8"></a>
 
@@ -125,11 +125,11 @@ La caisse groupe toutes les personnes soumises à cotisations domiciliées dans 
 
 ### Art. 15 Direction <a id="art-15"></a>
 
-1 La caisse est dirigée par un directeur ou une directrice (ci-après : le directeur), nommé par le conseil d'administration de l’OCAS. Cette nomination est approuvée par le Conseil d'Etat. 2 Le directeur est responsable de la bonne exécution des tâches confiées à la caisse par les législations fédérale et cantonale. Il engage la caisse et la représente vis-à-vis des tiers. Il traite avec les administrations fédérales et cantonales, et les autres caisses publiques et privées. 3 Il établit le budget qu’il soumet à l’approbation de l’OCAS. 4 Il présente les comptes de la caisse et le rapport d’activités qu’il soumet à l’approbation de la Confédération et de l’OCAS.
+1 La caisse est dirigée par un directeur ou une directrice (ci-après : directeur), nommé par le conseil d'administration de l’OCAS. Cette nomination est approuvée par le Conseil d'Etat. 2 Le directeur est responsable de la bonne exécution des tâches confiées à la caisse par les législations fédérale et cantonale. Il engage la caisse et la représente vis-à-vis des tiers. Il traite avec les administrations fédérales et cantonales, et les autres caisses publiques et privées. 3 Il établit le budget qu’il soumet à l’approbation de l’OCAS. 4 Il présente les comptes de la caisse et le rapport d’activités qu’il soumet à l’approbation de la Confédération et de l’OCAS.
 
 ### Art. 16 Couverture des frais d'administration <a id="art-16"></a>
 
-1 Pour couvrir ses frais d’administration découlant de l’application de l’assurance-vieillesse et survivants, y compris ceux qui résultent des révisions et des contrôles, la caisse – indépendamment des subsides qui lui reviennent en vertu de l’article 69, alinéa 2 LAVS – perçoit de ses affiliés (employeurs, personnes exerçant une activité lucrative indépendante et personnes n’exerçant aucune activité lucrative) des contributions dont le taux, en pour-cent des cotisations, est fixé périodiquement, sur proposition de la caisse par le conseil d’administration selon les normes établies par le Conseil fédéral et, compte tenu des subsides, calculé de manière à éviter tout déficit. 2 Les contributions aux frais d'administration doivent aussi être prélevées sur les contributions des employeurs agricoles au sens de l'article 18, alinéa 1, de la loi fédérale sur les allocations familiales dans l'agriculture, du 20 juin 1952. Le taux, en pour-cent des cotisations, est fixé périodiquement, sur proposition de la caisse, par le conseil d'administration selon les normes établies par le Conseil fédéral.(7) 3 Les contributions sont échues et exigibles en même temps que les cotisations. (7)
+1 Pour couvrir ses frais d’administration découlant de l’application de l’assurance-vieillesse et survivants, y compris ceux qui résultent des révisions et des contrôles, la caisse – indépendamment des subsides qui lui reviennent en vertu de l’article 69, alinéa 2, LAVS – perçoit de ses affiliés (employeurs, personnes exerçant une activité indépendante, salariés dont l’employeur n’est pas tenu de payer des cotisations et personnes n’exerçant aucune activité lucrative) des contributions dont le taux, en pour-cent des cotisations, est fixé périodiquement, sur proposition de la caisse par le conseil d’administration selon les normes établies par le Conseil fédéral et, compte tenu des subsides, calculé de manière à éviter tout déficit.(11) 2 Les contributions aux frais d'administration doivent aussi être prélevées sur les contributions des employeurs agricoles au sens de l'article 18, alinéa 1, de la loi fédérale sur les allocations familiales dans l'agriculture, du 20 juin 1952. Le taux, en pour-cent des cotisations, est fixé périodiquement, sur proposition de la caisse, par le conseil d'administration selon les normes établies par le Conseil fédéral.(7) 3 Les contributions sont échues et exigibles en même temps que les cotisations. (7)
 
 ### Art. 17 Contrôle des employeurs <a id="art-17"></a>
 
@@ -208,7 +208,7 @@ Les délais en jours ou en mois fixés par la loi, par la caisse ou l'office ne 
 
 ### Art. 28 Tribunal arbitral <a id="art-28"></a>
 
-La composition du tribunal arbitral prévu par l’article 26, alinéa 4, LAI, et sa procédure sont réglées par les articles 39 et suivants de la loi d'application de la loi fédérale sur l'assurance-maladie du 29 mai 1997.
+La composition du tribunal arbitral prévu par l’article 26, alinéa 4, LAI, et sa procédure sont réglées par les articles 39 et suivants de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997.
 
 ### Art. 29 Procédure pénale <a id="art-29"></a>
 
@@ -278,3 +278,4 @@ n.t. : 11/1, 21, 25, 27, 29/2-3, 30/2, 31; a. : 20
 |---|---|---|
 | 9. n.t. : rectification selon 7C/1, B 2 05 (6/h, 11/3) | 31.08.2010 | 31.08.2010 |
 | 10. n.t. : 27A, 27D/3 | 26.09.2010 | 01.01.2011 |
+| 11. n.t. : 16/1 | 20.04.2012 | 16.06.2012 |
