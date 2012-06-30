@@ -3,8 +3,8 @@ sr: "241"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120401/fr"
-version_date: "2012-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120701/fr"
+version_date: "2012-07-01"
 type: "Loi fédérale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LCD)
 
-du 19 décembre 1986 (Etat le 1er avril 2012)
+du 19 décembre 1986 (Etat le 1er juillet 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -97,7 +97,7 @@ Est déloyal et illicite tout comportement ou pratique commercial qui est trompe
 Agit de façon déloyale celui qui, notamment:
 
 - a. incite un client à rompre un contrat en vue d’en conclure un autre avec lui;
-- b. …[^art_4incitation-1]
+- b. ...[^art_4incitation-1]
 - c. incite des travailleurs, mandataires ou auxiliaires à trahir ou à surprendre des secrets de fabrication ou d’affaires de leur employeur ou mandant;
 - d. [^art_4incitation-2] incite un acheteur ou un preneur qui a conclu une vente avec paiements préalables ou un contrat de crédit à la consommation à révoquer ce contrat, ou un acheteur qui a conclu une vente avec paiements préalables à dénoncer celle-ci, pour conclure de son côté un tel contrat avec lui.
 
@@ -131,12 +131,11 @@ Agit de façon déloyale celui qui, notamment, exploite ou divulgue des secrets 
 
 Agit de façon déloyale celui qui, notamment, n’observe pas les conditions de travail légales ou contractuelles qui sont également imposées à la concurrence ou qui sont conformes aux usages professionnels ou locaux.
 
-#### Art. 8 Utilisation de conditions commerciales abusives <a id="art-8"></a>
+#### Art. 8[^art_8utilisation-1] Utilisation de conditions commerciales abusives <a id="art-8"></a>
 
-Agit de façon déloyale celui qui, notamment, utilise des conditions générales préalablement formulées, qui sont de nature à provoquer une erreur au détriment d’une partie contractante et qui:
+Agit de façon déloyale celui qui, notamment, utilise des conditions générales qui, en contradiction avec les règles de la bonne foi prévoient, au détriment du consommateur, une disproportion notable et injustifiée entre les droits et les obligations découlant du contrat.
 
-- a. dérogent notablement au régime légal applicable directement ou par analogie, ou
-- b. prévoient une répartition des droits et des obligations s’écartant notablement de celle qui découle de la nature du contrat.
+[^art_8utilisation-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er juillet 2012 (RO 2011 4909; FF 2009 5539).
 
 ### Section 2 Dispositions de procédure[^section_2dispositions_de_procédure-1]
 
@@ -165,7 +164,7 @@ Agit de façon déloyale celui qui, notamment, utilise des conditions générale
 
 - a. les associations professionnelles et les associations économiques que leurs statuts autorisent à défendre les intérêts économiques de leurs membres;
 - b. les organisations d’importance nationale ou régionale qui se consacrent statutairement à la protection des consommateurs;
-- c. …[^art_10qualit-2].
+- c. ...[^art_10qualit-2].
 
 <sup>3</sup> Les actions prévues à l’art. 9, al. 1 et 2, peuvent également être intentées par la Confédération si elle le juge nécessaire à la protection de l’intérêt public, notamment dans les cas suivants:
 
@@ -187,7 +186,7 @@ Agit de façon déloyale celui qui, notamment, utilise des conditions générale
 
 Lorsque l’acte de concurrence déloyale a été commis par un travailleur ou par un autre auxiliaire dans l’accomplissement de son travail, les actions prévues à l’art. 9, al. 1 et 2, peuvent également être intentées contre l’employeur.
 
-### …[^x-1]
+### ...[^x-1]
 
 [^x-1]: Abrogé par le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
