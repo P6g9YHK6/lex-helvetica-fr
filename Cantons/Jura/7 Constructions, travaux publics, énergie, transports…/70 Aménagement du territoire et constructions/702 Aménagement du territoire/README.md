@@ -9,6 +9,6 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [702.1](702.1%20Arr%C3%AAt%C3%A9%20fixant%20les%20principes%20directeurs%20et%20les%20objectifs%20d%27am%C3%A9nagement%20du%20territoire%20applicables%E2%80%A6.md) | Arrêté fixant les principes directeurs et les objectifs d'aménagement du territoire applicables à la révision du plan directeur cantonal |  | 2002-05-22 | 2002-05-22 |
-| [702.2](702.2%20Ordonnance%20instituant%20la%20commission%20du%20d%C3%A9veloppement%20durable.md) | Ordonnance instituant la commission du développement durable |  | 2004-06-01 | 2004-06-01 |
+| [702.2](702.2%20Ordonnance%20instituant%20la%20commission%20du%20d%C3%A9veloppement%20durable.md) | Ordonnance instituant la commission du développement durable |  | 2004-06-01 | 2012-07-01 |
 | [702.21](702.21%20Arr%C3%AAt%C3%A9%20instituant%20le%20prix%20du%20d%C3%A9veloppement%20durable.md) | Arrêté instituant le "prix du développement durable" |  | 2009-06-30 | 2009-06-30 |
 | [702.611](702.611%20D%C3%A9cret%20concernant%20le%20financement%20de%20l%27am%C3%A9nagement.md) | Décret concernant le financement de l'aménagement |  | 2005-03-01 | 2005-03-01 |
