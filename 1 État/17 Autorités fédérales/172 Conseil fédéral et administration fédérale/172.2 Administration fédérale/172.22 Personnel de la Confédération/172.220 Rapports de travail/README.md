@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
+![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
 
 ## Actes
 
@@ -57,3 +57,4 @@
 | [172.220.143.4](172.220.143.4%20R%C3%A8glement%20de%20pr%C3%A9voyance%20pour%20les%20personnes%20employ%C3%A9es%20et%20les%20b%C3%A9n%C3%A9ficiaires%20de%20rentes%E2%80%A6%20%28RP-IFFP%29.md) | Règlement de prévoyance du 20 novembre 2007 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance de l'Institut fédéral des hautes études en formation professionnelle IFFP (RP-IFFP) | RP-IFFP | 2008-07-01 | 2012-07-01 ([RO 2012 885](https://fedlex.data.admin.ch/eli/oc/2012/139)) |
 | [172.220.143.5](172.220.143.5%20R%C3%A8glement%20de%20pr%C3%A9voyance%20pour%20les%20personnes%20employ%C3%A9es%20et%20les%20b%C3%A9n%C3%A9ficiaires%20de%20rentes%E2%80%A6%20%28RP-FINMA%29.md) | Règlement de prévoyance du 12 décembre 2008 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance de l'Autorité fédérale de surveillance des marchés financiers FINMA (RP-FINMA) | RP-FINMA | 2009-01-01 | 2012-07-01 ([RO 2012 887](https://fedlex.data.admin.ch/eli/oc/2012/140)) |
 | [172.220.143.6](172.220.143.6%20R%C3%A8glement%20de%20pr%C3%A9voyance%20pour%20les%20personnes%20employ%C3%A9es%20et%20les%20b%C3%A9n%C3%A9ficiaires%20de%20rentes%E2%80%A6%20%28RP-IFSN%29.md) | Règlement de prévoyance du 29 octobre 2008 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance de l'Inspection fédérale de la sécurité nucléaire (IFSN) (RP-IFSN) | RP-IFSN | 2009-01-01 | 2012-07-01 ([RO 2012 889](https://fedlex.data.admin.ch/eli/oc/2012/141)) |
+| [172.220.143.7](172.220.143.7%20R%C3%A8glement%20de%20pr%C3%A9voyance%20pour%20les%20personnes%20employ%C3%A9es%20et%20les%20b%C3%A9n%C3%A9ficiaires%20de%20rentes%E2%80%A6%20%28RP-PUBLICA%29.md) | Règlement de prévoyance du 27 novembre 2008 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance PUBLICA (RP-PUBLICA) | RP-PUBLICA | 2010-01-01 | 2012-07-01 ([RO 2012 891](https://fedlex.data.admin.ch/eli/oc/2012/142)) |
