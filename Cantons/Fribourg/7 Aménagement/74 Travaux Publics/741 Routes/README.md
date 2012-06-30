@@ -8,8 +8,8 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [741.1](741.1%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2004-02-01 | 2012-01-01 |
-| [741.11](741.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20routes%20%28RELR%29.md) | Règlement d'exécution de la loi sur les routes | RELR | 2003-01-01 | 2003-01-01 |
+| [741.1](741.1%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2004-02-01 | 2012-07-01 |
+| [741.11](741.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20routes%20%28RELR%29.md) | Règlement d'exécution de la loi sur les routes | RELR | 2003-01-01 | 2012-07-01 |
 | [741.16](741.16%20Tarif%20concernant%20l%E2%80%99utilisation%20des%20canalisations%20des%20routes%20cantonales%20pour%20l%E2%80%99%C3%A9vacuation%20des%20eaux.md) | Tarif concernant l’utilisation des canalisations des routes cantonales pour l’évacuation des eaux |  | 1993-01-01 | 1993-01-01 |
 | [741.17](741.17%20Ordonnance%20d%C3%A9l%C3%A9guant%20%C3%A0%20la%20commune%20de%20Fribourg%20des%20comp%C3%A9tences%20en%20mati%C3%A8re%20routi%C3%A8re.md) | Ordonnance déléguant à la commune de Fribourg des compétences en matière routière |  | 2012-06-01 | 2012-06-01 ([FR 2012_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3419/pdf_file)) |
 | [741.22](741.22%20Ordonnance%20concernant%20le%20personnel%20d%E2%80%99entretien%20des%20routes.md) | Ordonnance concernant le personnel d’entretien des routes |  | 2004-06-01 | 2011-01-01 ([FR 2010_142](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1133/pdf_file)) |
