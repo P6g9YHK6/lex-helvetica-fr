@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Actes
 
@@ -51,3 +51,4 @@
 | [172.220.142](172.220.142%20Ordonnance%20sur%20l%27organe%20paritaire%20de%20la%20caisse%20de%20pr%C3%A9voyance%20du%20domaine%20des%20EPF%20%28OOP%20EPF%29.md) | Ordonnance du 4 juillet 2007 sur l'organe paritaire de la caisse de prévoyance du domaine des EPF (OOP EPF) | OOP EPF | 2007-09-01 | 2009-01-01 ([RO 2008 2923](https://fedlex.data.admin.ch/eli/oc/2008/404)) |
 | [172.220.142.1](172.220.142.1%20R%C3%A8glement%20de%20pr%C3%A9voyance%20de%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20domaine%20des%20EPF%20pour%20le%20personnel%E2%80%A6%20%28RP-EPF%201%29.md) | Règlement de prévoyance du 3 décembre 2007 de la Caisse de prévoyance du domaine des EPF pour le personnel du domaine des EPF (RP-EPF 1) | RP-EPF 1 | 2012-01-01 | 2012-01-01 ([RO 2012 1347](https://fedlex.data.admin.ch/eli/oc/2012/191)) |
 | [172.220.142.2](172.220.142.2%20R%C3%A8glement%20de%20pr%C3%A9voyance%20de%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20domaine%20des%20EPF%20pour%20les%20professeurs%E2%80%A6%20%28RP-EPF%202%29.md) | Règlement de prévoyance du 3 décembre 2007 de la Caisse de prévoyance du domaine des EPF pour les professeurs des EPF (RP-EPF 2) | RP-EPF 2 | 2012-01-01 | 2012-01-01 ([RO 2012 1405](https://fedlex.data.admin.ch/eli/oc/2012/192)) |
+| [172.220.143.1](172.220.143.1%20R%C3%A8glement%20de%20pr%C3%A9voyance%20pour%20les%20personnes%20employ%C3%A9es%20et%20les%20b%C3%A9n%C3%A9ficiaires%20de%20rentes%E2%80%A6%20%28RP-Swissmedic%29%20%282007%29.md) | Règlement de prévoyance du 26 septembre 2007 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance Swissmedic (RP-Swissmedic) | RP-Swissmedic | 2008-07-01 | 2012-07-01 ([RO 2012 879](https://fedlex.data.admin.ch/eli/oc/2012/136)) |
