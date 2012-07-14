@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [431.01](431.01%20Loi%20sur%20la%20statistique%20f%C3%A9d%C3%A9rale%20%28LSF%29.md) | Loi du 9 octobre 1992 sur la statistique fédérale (LSF) | LSF | 1993-08-01 | 2010-01-01 ([RO 2009 5597](https://fedlex.data.admin.ch/eli/oc/2009/679)) |
+| [431.01](431.01%20Loi%20sur%20la%20statistique%20f%C3%A9d%C3%A9rale%20%28LSF%29.md) | Loi du 9 octobre 1992 sur la statistique fédérale (LSF) | LSF | 1993-08-01 | 2012-07-15 ([RO 2012 3131](https://fedlex.data.admin.ch/eli/oc/2012/358)) |
 | [431.011](431.011%20Ordonnance%20concernant%20l%27organisation%20de%20la%20statistique%20f%C3%A9d%C3%A9rale%20%281993%29.md) | Ordonnance du 30 juin 1993 concernant l'organisation de la statistique fédérale |  | 1993-08-01 | 2008-08-01 ([RO 2008 3463](https://fedlex.data.admin.ch/eli/oc/2008/451)) |
 | [431.012.1](431.012.1%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20des%20relev%C3%A9s%20statistiques%E2%80%A6%20%28Ordonnance%20sur%20les%20relev%C3%A9s%20statistiques%29.md) | Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques) |  | 1993-08-01 | 2012-01-01 ([RO 2011 4921](https://fedlex.data.admin.ch/eli/oc/2011/708)) |
 | [431.02](431.02%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27harmonisation%20des%20registres%20des%20habitants%20et%20d%27autres%20registres%20officiels%E2%80%A6.md) | Loi fédérale du 23 juin 2006 sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes (Loi sur l'harmonisation de registres, LHR) | LHR | 2006-11-01 | 2012-01-01 ([RO 2011 4745](https://fedlex.data.admin.ch/eli/oc/2011/673)) |
