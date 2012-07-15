@@ -3,8 +3,8 @@ sr: "121"
 title: "Loi fédérale du 3 octobre 2008 sur le renseignement civil (LFRC)"
 short: "LFRC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/809"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2009/809/20100101/fr"
-version_date: "2010-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2009/809/20120716/fr"
+version_date: "2012-07-16"
 type: "Loi fédérale"
 adopted: "2008-10-03"
 in_force_since: "2010-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LFRC)
 
-du 3 octobre 2008 (Etat le 1<sup>er</sup> janvier 2010)
+du 3 octobre 2008 (Etat le 16    juillet 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -78,9 +78,15 @@ Les dispositions de la LMSI[^art_6-1] sont applicables au traitement et notammen
 
 [^art_6-1]: RS 120 
 
-### Art. 7 Protection des sources <a id="art-7"></a>
+### Art. 7 Protection des sources, indemnisation et primes[^art_7-1] <a id="art-7"></a>
 
-Le Conseil fédéral règle les modalités de la protection des sources en fonction de leurs besoins de protection. Les personnes qui sont en danger en raison de leurs activités de renseignement sur l’étranger doivent être protégées dans tous les cas.
+<sup>1</sup> Le Conseil fédéral règle les modalités de la protection des sources en fonction de leurs besoins de protection. Les personnes qui sont en danger en raison de leurs activités de renseignement sur l’étranger doivent être protégées dans tous les cas.
+
+<sup>2</sup> L’art. 14a, al. 2 et 3, de la LMSI[^art_7-2] s’applique aux indemnités et primes versées aux informateurs pour l’acquisition de renseignements selon l’art. 1, let. a.[^art_7-3]
+
+[^art_7-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juillet 2012 (RO 2012 3745; FF 2007 4473, 2010 7147). 
+[^art_7-2]: RS 120 
+[^art_7-3]: Introduit par le ch. 1 de l’annexe à la LF du 23 déc. 2011, en vigueur depuis le 16 juillet 2012 (RO 2012 3745; FF 2007 4473, 2010 7147). 
 
 ### Art. 8 Contrôle <a id="art-8"></a>
 
@@ -102,40 +108,8 @@ La modification du droit en vigueur est réglée en annexe.
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-### 1. Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure[^1_loi_fédérale_du_21_mars_1997_instituan-1] 
+Date de l'entrée en vigueur: 1er janvier 201010
 
-Remplacement d’un terme
+<sup>10</sup> ACF du 4 déc. 2009 
 
-Aux art. 6, al. 1, 7, al. 2 à 4, 10, 11, al. 2, let. a, 12, 13, al. 1 et 2, 15, al. 3 et 6, 17, al. 1 et 3, et 18, al. 1 et 5, le terme «office fédéral» est remplacé par l’expression «service fédéral compétent».
-
-[^1_loi_fédérale_du_21_mars_1997_instituan-1]: RS 120 
-
-#### Art. 5, al. 2 et 3 <a id="art-5-2"></a>
-
-<sup>2</sup> Le Conseil fédéral désigne par voie d’ordonnance les départements et les services fédéraux compétents qui remplissent les missions visées par la présente loi. L’office fédéral désigné par le Conseil fédéral (office fédéral) rend les décisions qui se rapportent à la présente loi. Le Conseil fédéral règle la répartition des tâches entre les services civils et les organes de la sécurité militaire en période de service d’appui ou de service actif.
-
-<sup>3</sup> Abrogé
-
-#### Art. 7, al. 1 <a id="art-7-2"></a>
-
-<sup>1</sup> Le département compétent (département) communique avec les gouvernements cantonaux et collabore avec les conférences gouvernementales intercantonales.
-
-#### Art. 17, al. 7 <a id="art-17"></a>
-
-Abrogé
-
-### 2. Loi fédérale du 3 février 1995 sur l’armée et l’administration militaire[^2_loi_fédérale_du_3_février_1995_sur_l_a-1] 
-
-[^2_loi_fédérale_du_3_février_1995_sur_l_a-1]: RS 510.10. Les modifications mentionnées ci-dessous sont insérées dans ladite loi. 
-
-#### Art. 99, al. 1, 2<sup>bis</sup>, 3, let. c, 4 et 5 <a id="art-99"></a>
-
-…
-
-Date de l'entrée en vigueur:7 1er janvier 2010
-
-ch. 1 de l’annexe (remplacement d’un terme, art. 5, al. 2 et 3, art. 7, al. 1):
-
-ces modications ne sont pas mises en vigueur
-
-<sup>7</sup> ACF du 4 déc. 2009 (RO 2009 6568) 
+<sup>11</sup> Les mod. peuvent être consultées au RO 2009 6565. 
