@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [832.10](832.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LAMal%29.md) | Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) | LAMal | 1996-01-01 | 2012-01-01 ([RO 2009 4755](https://fedlex.data.admin.ch/eli/oc/2009/559)) |
+| [832.10](832.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LAMal%29.md) | Loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) | LAMal | 1996-01-01 | 2012-07-16 ([RO 2012 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)) |
 | [832.102](832.102%20Ordonnance%20sur%20l%27assurance-maladie%20%28OAMal%29.md) | Ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal) | OAMal | 1996-01-01 | 2012-05-01 ([RO 2012 1767](https://fedlex.data.admin.ch/eli/oc/2012/246)) |
 | [832.102.15](832.102.15%20Ordonnance%20du%20DFI%20sur%20les%20r%C3%A9serves%20dans%20l%27assurance-maladie%20sociale%20%28ORe-DFI%29.md) | Ordonnance du DFI du 18 octobre 2011 sur les réserves dans l'assurance-maladie sociale (ORe-DFI) | ORe-DFI | 2012-01-01 | 2012-01-01 ([RO 2011 4767](https://fedlex.data.admin.ch/eli/oc/2011/676)) |
 | [832.102.4](832.102.4%20Ordonnance%20sur%20la%20garantie%20de%20la%20qualit%C3%A9%20des%20programmes%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%20r%C3%A9alis%C3%A9%20par%E2%80%A6.md) | Ordonnance du 23 juin 1999 sur la garantie de la qualité des programmes de dépistage du cancer du sein réalisé par mammographie |  | 1999-07-01 | 1999-07-01 ([RO 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
