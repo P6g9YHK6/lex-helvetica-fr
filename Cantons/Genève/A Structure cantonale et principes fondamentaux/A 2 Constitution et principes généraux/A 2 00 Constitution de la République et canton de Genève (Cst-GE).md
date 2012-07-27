@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2011-08-30"
+version_date: "2012-07-28"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -873,6 +873,12 @@ Pour garantir la volonté populaire et les effets du droit d’initiative exerc�
 - e) la loi sur les plans d’utilisation du sol, à savoir les articles 15A à 15G de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 26 juin 1983;
 - f) les articles 10, 17, alinéa 1, et 26 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. (130)
 
+#### Titre XF(131) Petite enfance
+
+##### Art. 160G(131) Accueil de jour <a id="art-160g"></a>
+
+Principe 1 L’offre de places d’accueil de jourpour les enfants en âge préscolaire est adaptée aux besoins. Organisation 2 L’Etat et les communes organisent l’accueil préscolaire des enfants. 3 Ils évaluent les besoins, planifient, coordonnent et favorisent la création de places d’accueil. 4 L’Etat est responsable de la surveillance des lieux d’accueil de jour. Financements publics 5 Les communes ou groupements de communes financent la construction et l’entretien des structures d’accueil de jour. 6 L’Etat et les communes ou groupements de communes en financent l’exploitation après déduction de la participation des parents et d’éventuelles autres recettes. Partenariat public-privé 7 L’Etat et les communes encouragent la création et l’exploitation de structures d’accueil de jour privées, en particulier les crèches d’entreprise. 8 L’Etat et les communes favorisent le développement du partenariat public-privé. Délai 9 L’Etat et les communes adaptent l’offre de places d’accueil de jour aux besoins, dans un délai de 5 ans à compter de l’entrée en vigueur des présentes dispositions.
+
 ## Titre XI Instruction publique
 
 ### Art. 161 Généralités <a id="art-161"></a>
@@ -1357,3 +1363,5 @@ aa. ad 141/3 : suppression du mot « laïques » en raison du refus de la garant
 129\. n. : (d. : 10A >> 10B) 10A 28.11.2010 21.12.2010
 
 130\. n. : 160F/f; n.t. : 160F/a, 160F/b 15.05.2011 30.08.2011
+
+131\. n. : titre XF, 160G 17.06.2012 28.07.2012
