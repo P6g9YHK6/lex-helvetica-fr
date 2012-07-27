@@ -4,7 +4,7 @@ nr: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 short: "LaLEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31431"
-version_date: "2012-02-21"
+version_date: "2012-07-28"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -50,7 +50,7 @@ Lorsqu’il est compétent en matière de police des étrangers, le Tribunal adm
 
 #### Art. 6(4) Mise en détention, assignation territoriale et mise en rétention (13) <a id="art-6"></a>
 
-1 Afin d'assurer l'exécution d'une procédure de renvoi ou d'expulsion, l'étranger peut être mis en détention pendant la préparation de la décision sur son droit de séjour, aux conditions prévues à l'article 75 de la loi fédérale. L'étranger peut être mis en rétention aux conditions de l'article 73 de la loi fédérale pour garantir sa collaboration ou pour permettre son interrogatoire.(13) 2 Si une décision de renvoi ou d'expulsion de première instance a été notifiée, l'étranger peut être mis ou maintenu en détention aux fins d'en assurer l'exécution, aux conditions prévues aux articles 76, 77 ou 78 de la loi fédérale. En cas de maintien en détention, une nouvelle décision doit être prise.(13) 3 L'étranger peut également être contraint à ne pas quitter le territoire qui lui est assigné ou à ne pas pénétrer dans une région déterminée, aux conditions prévues à l'article 74 de la loi fédérale.(13) 4 En principe, les familles avec mineurs ne sont pas détenues et bénéficient du régime prévu à l’alinéa 3. 5 Les mesures de détention ne sont pas applicables aux mineurs. Quand leurs parents doivent être mis en détention, les mineurs restent libres de leurs mouvements.
+1 Afin d'assurer l'exécution d'une procédure de renvoi ou d'expulsion, l'étranger peut être mis en détention pendant la préparation de la décision sur son droit de séjour, aux conditions prévues à l'article 75 de la loi fédérale. L'étranger peut être mis en rétention aux conditions de l'article 73 de la loi fédérale pour garantir sa collaboration ou pour permettre son interrogatoire.(13) 2 Si une décision de renvoi ou d'expulsion de première instance a été notifiée, l'étranger peut être mis ou maintenu en détention aux fins d'en assurer l'exécution, aux conditions prévues aux articles 76, 77 ou 78 de la loi fédérale. En cas de maintien en détention, une nouvelle décision doit être prise.(13) 3 L’étranger peut également être contraint à ne pas quitter le territoire qui lui est assigné ou à ne pas pénétrer dans une région déterminée, aux conditions prévues à l’article 74 de la loi fédérale. Tel est notamment le cas suite à une condamnation pour vol, brigandage, lésions corporelles intentionnelles, dommage à la propriété ou pour une infraction à la loi fédérale sur les stupéfiants.(21) 4 En principe, les familles avec mineurs ne sont pas détenues et bénéficient du régime prévu à l’alinéa 3. 5 Les mesures de détention ne sont pas applicables aux mineurs. Quand leurs parents doivent être mis en détention, les mineurs restent libres de leurs mouvements.
 
 #### Art. 6A(4) Fouille et perquisition <a id="art-6a"></a>
 
@@ -60,7 +60,7 @@ Lorsqu’il est compétent en matière de police des étrangers, le Tribunal adm
 
 1 L'office cantonal de la population est compétent pour :
 
-- a) proposer à l'officier de police d'ordonner l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale) pour une durée de 6 mois au maximum;
+- a) proposer à l’officier de police d’ordonner l’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale); (21)
 - b) demander au Tribunal administratif de première instance(20) de prolonger à chaque fois de 6 mois au plus l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée;
 - c) proposer à l'officier de police d'ordonner la mise en rétention, la mise en détention en phase préparatoire, en vue d'un renvoi ou expulsion, en cas de non-collaboration à l'obtention des documents de voyage ou pour insoumission (art. 73, 75 à 79 de la loi fédérale);
 - d) demander au Tribunal administratif de première instance(20) de prolonger au-delà de 3 mois la détention en vue de renvoi ou d'expulsion (art. 76, al. 3, de la loi fédérale);
@@ -69,7 +69,7 @@ Lorsqu’il est compétent en matière de police des étrangers, le Tribunal adm
 
 2 L'officier de police est compétent pour :
 
-- a) ordonner l'interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale) pour une durée de 6 mois au maximum;
+- a) ordonner l’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée (art. 74 de la loi fédérale); (21)
 - b) ordonner la mise en rétention, la mise en détention en phase préparatoire, en vue de renvoi ou d'expulsion pour non-collaboration à l'obtention des documents de voyage ou pour insoumission (art. 73, 75, 76, 77 et 78 de la loi fédérale);
 - c) soumettre un étranger à la fouille et à la saisie de ses biens au dehors de son domicile (art. 70, al. 1, de la loi fédérale; art. 9 de la loi sur l'asile);
 - d) demander au président du Tribunal administratif de première instance (20) d'ordonner la fouille, à son domicile, d'un étranger et la saisie de ses biens, (art. 70, al. 1, de la loi fédérale; art. 9 de la loi sur l'asile) ou la perquisition d'un appartement ou d'autres locaux (art. 70, al. 2, de la loi fédérale).(13)
@@ -204,3 +204,4 @@ n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/
 | 18. n.t. : 4, 12/3; a. : 3/3 | 26.09.2010 | 01.01.2011 |
 | 19. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/2, 10 (note), 10/1, 10/2) | 01.01.2011 | 01.01.2011 |
 | 20. n.t. : rectification selon 7C/1, B 2 05 (7/1b, 7/1d, 7/1e, 7/2d, 7/3, 7/4, 7A/3, 7B (note), 7B/1, 7B/2, 8 (note), 8/1, 8/2, 8/3, 8/4, 8/5, 9 (note), 9/1) | 21.02.2012 | 21.02.2012 |
+| 21. n.t. : 6/3, 7/1a, 7/2a | 10.05.2012 | 28.07.2012 |
