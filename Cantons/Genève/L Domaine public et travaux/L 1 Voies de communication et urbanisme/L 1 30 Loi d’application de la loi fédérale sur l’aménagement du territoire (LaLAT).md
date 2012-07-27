@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2012-05-15"
+version_date: "2012-07-28"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -103,7 +103,7 @@ Objet 1 Le plan directeur localisé fixe les orientations futures de l’aménag
 - b) les zones de développement;
 - c) les zones protégées.
 
-3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent. Zones de développement 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. A l’intérieur de ces périmètres, le Conseil d’Etat peut, en vue de la délivrance d’une autorisation de construire, autoriser le département(43) à faire application des normes résultant de la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue. Zones protégées 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du caractère architectural des quartiers et localités considérés.
+3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent. Zones de développement 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. Le Grand Conseil peut créer des zones de développement vouées à des affectations spécifiques qui précisent celles visées aux articles 19, 30 et 30A ou au besoin s’en écartent. A l’intérieur de ces périmètres, le Conseil d’Etat peut, en vue de la délivrance d’une autorisation de construire, autoriser le département à faire application des normes résultant de la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue.(58) Zones protégées 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du caractère architectural des quartiers et localités considérés.
 
 #### Art. 13(24) Autres plans d’affectation <a id="art-13"></a>
 
@@ -409,7 +409,7 @@ Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir e
 
 ##### Art. 35A(56) Demandes d'indemnité <a id="art-35a"></a>
 
-Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées au Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(58), dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement considérée. Une transaction judiciaire peut intervenir pendant la procédure à tous les stades de celle-ci.
+Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées au Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(59), dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement considérée. Une transaction judiciaire peut intervenir pendant la procédure à tous les stades de celle-ci.
 
 ##### Art. 36(35) Dispositions transitoires <a id="art-36"></a>
 
@@ -505,4 +505,5 @@ n.t. : 22/1, 26, 27; a. : 26A
 | 55. n.t. : rectification selon 7C/1, B 2 05 (34/2) | 06.09.2011 | 06.09.2011 |
 | 56. n.t. : rectification selon 216A/3a, B 1 01 (35A) | 22.09.2011 | 27.09.2011 |
 | 57. n.t. : 26/1 | 16.03.2012 | 12.05.2012 |
-| 58. n.t. : rectification selon 7C/1, B 2 05 (35A) | 15.05.2012 | 15.05.2012 |
+| 58. n.t. : 12/4 | 11.05.2012 | 28.07.2012 |
+| 59. n.t. : rectification selon 7C/1, B 2 05 (35A) | 15.05.2012 | 15.05.2012 |
