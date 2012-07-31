@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [430.171.1](430.171.1%20Ordonnance%20sur%20les%20%C3%A9colages%20%28OE%29.md) | Ordonnance sur les écolages | OE | 2004-08-01 | 2012-01-01 |
+| [430.171.1](430.171.1%20Ordonnance%20sur%20les%20%C3%A9colages%20%28OE%29.md) | Ordonnance sur les écolages | OE | 2004-08-01 | 2012-08-01 |
