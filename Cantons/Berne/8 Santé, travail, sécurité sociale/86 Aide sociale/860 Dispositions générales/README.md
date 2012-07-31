@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [860.1](860.1%20Loi%20sur%20l%E2%80%99aide%20sociale%20%28LASoc%29.md) | Loi sur l’aide sociale | LASoc | 2006-01-01 | 2012-01-01 |
 | [860.111](860.111%20Ordonnance%20sur%20l%E2%80%99aide%20sociale%20%28OASoc%29.md) | Ordonnance sur l’aide sociale | OASoc | 2006-01-01 | 2012-04-01 |
-| [860.113](860.113%20Ordonnance%20sur%20les%20prestations%20d%E2%80%99insertion%20sociale%20%28OPIS%29.md) | Ordonnance sur les prestations d’insertion sociale | OPIS | 2005-08-01 | 2012-01-01 |
+| [860.113](860.113%20Ordonnance%20sur%20les%20prestations%20d%E2%80%99insertion%20sociale%20%28OPIS%29.md) | Ordonnance sur les prestations d’insertion sociale | OPIS | 2005-08-01 | 2012-08-01 |
 | [860.611.1](860.611.1%20Ordonnance%20de%20Direction%20sur%20le%20calcul%20de%20l%27aide%20sociale%20pour%20les%20personnes%20relevant%20du%20domaine%E2%80%A6.md) | Ordonnance de Direction sur le calcul de l'aide sociale pour les personnes relevant du domaine de l'asile |  | 2010-07-01 | 2010-07-01 |
