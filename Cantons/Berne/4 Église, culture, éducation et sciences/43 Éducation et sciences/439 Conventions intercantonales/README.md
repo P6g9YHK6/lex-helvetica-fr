@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
+![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
 
 ## Domaines
 
@@ -21,6 +21,7 @@
 | [439.15](439.15%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20Convention%20entre%20Berne%2C%20Jura%20et%20Neuch%C3%A2tel%E2%80%A6%20%28Convention%20BEJUNE%29.md) | Arrêté du Conseil-exécutif concernant la Convention entre Berne, Jura et Neuchâtel sur les contributions des cantons aux frais d'enseignement | Convention BEJUNE | 2001-08-01 | 2012-08-01 |
 | [439.16](439.16%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20contributions%20dans%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'adhésion à l'accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles, AEPr) |  | 2002-08-01 | 2007-08-01 |
 | [439.17](439.17%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27Accord%20intercantonal%20sur%20les%20%C3%A9coles%E2%80%A6%20%28AESS%29.md) | Arrêté du Conseil-exécutif concernant l'adhésion à l'Accord intercantonal sur les écoles supérieures spécialisées (AESS) |  | 2000-09-01 | 2012-08-01 |
+| [439.179](439.179%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20relatif%20%C3%A0%20la%20H%C3%B6here%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'adhésion à l'accord intercantonal relatif à la Höhere Fachschule für Technik Mittelland (HFTM-AG) conclu entre les cantons de Berne et de Soleure |  | 2012-08-01 | 2012-08-01 |
 | [439.18](439.18%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20l%E2%80%99accord%20intercantonal%E2%80%A6.md) | Arrêté du Grand Conseil concernant l’adhésion du canton de Berne à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études (Accord sur la reconnaissance des diplômes) |  | 1994-03-17 | 2007-01-01 |
 | [439.181.1](439.181.1%20Convention%20administrative%20pass%C3%A9e%20avec%20la%20Conf%C3%A9rence%20suisse%20des%20directeurs%20cantonaux%20de%20l%27instruction%E2%80%A6%20%281995%29.md) | Convention administrative passée entre le Conseil fédéral suisse et la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) concernant la reconnaissance des certificats de maturité |  | 1995-01-16 | 2011-04-01 |
 | [439.181.10](439.181.10%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20certificats%20d%C3%A9livr%C3%A9s%20par%20les%20%C3%A9coles%20de%20culture%20g%C3%A9n%C3%A9rale.md) | Règlement concernant la reconnaissance des certificats délivrés par les écoles de culture générale |  | 2004-08-01 | 2004-08-01 |
