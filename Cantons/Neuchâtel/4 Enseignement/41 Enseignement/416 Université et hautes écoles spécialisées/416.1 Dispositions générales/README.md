@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [416.105](416.105%20R%C3%A8glement%20concernant%20le%20personnel%20engag%C3%A9%20par%20contrat%20de%20travail%20de%20droit%20priv%C3%A9%20financ%C3%A9%20par%20des%20fonds%E2%80%A6.md) | Règlement concernant le personnel engagé par contrat de travail de droit privé financé par des fonds de tiers |  | 2004-10-01 | 2004-10-01 |
 | [416.106](416.106%20R%C3%A8glement%20concernant%20les%20activit%C3%A9s%20annexes%20des%20membres%20du%20corps%20professoral%20et%20du%20corps%E2%80%A6.md) | Règlement concernant les activités annexes des membres du corps professoral et du corps intermédiaire |  | 2009-03-01 | 2009-03-01 |
 | [416.107](416.107%20Arr%C3%AAt%C3%A9%20sur%20la%20r%C3%A9trocession%20partielle%20des%20gains%20annexes%20importants%20des%20membres%20du%20corps%20professoral%E2%80%A6.md) | Arrêté sur la rétrocession partielle des gains annexes importants des membres du corps professoral de l'Université |  | 2009-03-01 | 2009-03-01 |
+| [416.108](416.108%20R%C3%A8glement%20concernant%20la%20valorisation%20de%20la%20recherche.md) | Règlement concernant la valorisation de la recherche |  | 2012-08-01 | 2012-08-01 |
 | [416.182](416.182%20Arr%C3%AAt%C3%A9%20I%20du%20rectorat%20concernant%20les%20mesures%20transitoires%20dues%20%C3%A0%20l%27introduction%20du%20syst%C3%A8me%20de%20Bologne.md) | Arrêté I du rectorat concernant les mesures transitoires dues à l'introduction du système de Bologne |  | 2003-10-15 | 2003-10-15 |
 | [416.183](416.183%20Arr%C3%AAt%C3%A9%20II%20du%20rectorat%20concernant%20les%20mesures%20transitoires%20dues%20%C3%A0%20l%27introduction%20du%20syst%C3%A8me%E2%80%A6.md) | Arrêté II du rectorat concernant les mesures transitoires dues à l'introduction du système de Bologne (délivrance de titres de bachelor et master dès la fin de l'année académique 2003-2004) |  | 2004-07-01 | 2004-07-01 |
 | [416.192](416.192%20R%C3%A8glement%20de%20la%20Cit%C3%A9%20des%20%C3%A9tudiants.md) | Règlement de la Cité des étudiants |  | 2004-05-05 | 2011-01-01 |
