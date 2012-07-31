@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [438.31](438.31%20Loi%20sur%20l%27octroi%20de%20subsides%20de%20formation%20%28LSF%29.md) | Loi sur l'octroi de subsides de formation | LSF | 2006-08-01 | 2009-01-01 |
-| [438.312](438.312%20Ordonnance%20sur%20l%27octroi%20de%20subsides%20de%20formation%20%28OSF%29.md) | Ordonnance sur l'octroi de subsides de formation | OSF | 2006-08-01 | 2008-08-01 |
+| [438.312](438.312%20Ordonnance%20sur%20l%27octroi%20de%20subsides%20de%20formation%20%28OSF%29.md) | Ordonnance sur l'octroi de subsides de formation | OSF | 2006-08-01 | 2012-08-01 |
