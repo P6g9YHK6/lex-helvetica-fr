@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Actes
 
@@ -50,5 +50,6 @@
 | [672.965.6](672.965.6%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27une%20convention%20avec%20le%20Qatar%20contre%20les%20doubles%20impositions.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'une convention entre la Suisse et le Qatar contre les doubles impositions |  | 2010-12-15 | 2010-12-15 ([RO 2011 61](https://fedlex.data.admin.ch/eli/oc/2011/13)) |
 | [672.966.3](672.966.3%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20du%20protocole%20modifiant%20la%20Convention%20contre%20les%20doubles%E2%80%A6.md) | Arrêté fédéral du 16 mars 2012 portant approbation du protocole modifiant la Convention contre les doubles impositions entre la Suisse et la Roumanie |  | 2012-07-06 | 2012-07-06 ([RO 2012 4131](https://fedlex.data.admin.ch/eli/oc/2012/482)) |
 | [672.968.9](672.968.9%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27une%20convention%20contre%20les%20doubles%20impositions%20avec%20Singapour.md) | Arrêté fédéral du 16 mars 2012 portant approbation d'une convention contre les doubles impositions entre la Suisse et Singapour |  | 2012-08-01 | 2012-08-01 ([RO 2012 4507](https://fedlex.data.admin.ch/eli/oc/2012/534)) |
+| [672.971.4](672.971.4%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20Convention%20contre%20les%20doubles%E2%80%A6.md) | Arrêté fédéral du 16 mars 2012 portant approbation d'un protocole modifiant la Convention contre les doubles impositions entre la Suisse et la Suède |  | 2012-08-05 | 2012-08-05 ([RO 2012 4153](https://fedlex.data.admin.ch/eli/oc/2012/487)) |
 | [672.976.3](672.976.3%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27une%20convention%20contre%20les%20doubles%20impositions%20avec%20la%20Turquie.md) | Arrêté fédéral du 17 juin 2011 portant approbation d'une convention contre les doubles impositions entre la Suisse et la Turquie |  | 2012-02-08 | 2012-02-08 ([RO 2012 1249](https://fedlex.data.admin.ch/eli/oc/2012/184)) |
 | [672.977.6](672.977.6%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27une%20convention%20contre%20les%20doubles%20impositions%20avec%20l%27Uruguay.md) | Arrêté fédéral du 17 juin 2011 portant approbation d'une convention contre les doubles impositions entre la Suisse et l'Uruguay |  | 2011-12-28 | 2011-12-28 ([RO 2012 645](https://fedlex.data.admin.ch/eli/oc/2012/99)) |
