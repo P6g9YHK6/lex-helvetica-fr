@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 194](https://img.shields.io/badge/Actes-194-A3261F)
+![Actes: 195](https://img.shields.io/badge/Actes-195-A3261F)
 
 ## Domaines
 
@@ -55,6 +55,7 @@
 | [0.142.111.727](0.142.111.727%20Arrangement%20relatif%20%C3%A0%20l%27admission%20de%20stagiaires%20avec%20la%20Belgique%20%281935%29.md) | Arrangement du 30 mars 1935 relatif à l'admission de stagiaires entre la Suisse et la Belgique |  | 1935-03-30 | 1935-03-30 ([RO 1985 1640](https://fedlex.data.admin.ch/eli/oc/1985/1640_1640_1640)) |
 | [0.142.111.729](0.142.111.729%20Accord%20avec%20les%20%C3%89tats%20du%20Benelux%20%28le%20Royaume%20de%20Belgique%2C%20le%20Grand-Duch%C3%A9%E2%80%A6%20%28avec%20prot.%20et%20annexes%29.md) | Accord du 12 décembre 2003 entre la Confédération suisse et les États du Benelux (le Royaume de Belgique, le Grand-Duché de Luxembourg, le Royaume des Pays-Bas) relatif à la réadmission des personnes en situation irrégulière (avec prot. et annexes) |  | 2007-03-01 | 2007-03-01 ([RO 2007 1877](https://fedlex.data.admin.ch/eli/oc/2007/270)) |
 | [0.142.111.742](0.142.111.742%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20B%C3%A9nin%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282010%29.md) | Accord du 22 octobre 2010 entre le Conseil fédéral suisse et le Gouvernement de la République du Bénin sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique ou de service |  | 2012-08-11 | 2012-08-11 ([RO 2012 4189](https://fedlex.data.admin.ch/eli/oc/2012/495)) |
+| [0.142.111.749](0.142.111.749%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20B%C3%A9nin%20sur%20l%27entr%C3%A9e%2C%20le%20s%C3%A9jour%20et%20le%20retour%E2%80%A6%20%282010%29.md) | Accord du 22 octobre 2010 entre le Conseil fédéral suisse et le Gouvernement de la République du Bénin sur l'entrée, le séjour et le retour de personnes (avec annexes) |  | 2012-08-11 | 2012-08-11 ([RO 2012 4193](https://fedlex.data.admin.ch/eli/oc/2012/496)) |
 | [0.142.111.912](0.142.111.912%20Accord%20avec%20la%20Bosnie%20et%20Herz%C3%A9govine%20visant%20%C3%A0%20faciliter%20la%20d%C3%A9livrance%20de%20visas%20%282008%29.md) | Accord du 3 novembre 2008 entre la Suisse et la Bosnie et Herzégovine visant à faciliter la délivrance de visas |  | 2009-07-01 | 2009-07-01 ([RO 2009 3595](https://fedlex.data.admin.ch/eli/oc/2009/451)) |
 | [0.142.111.919](0.142.111.919%20Accord%20avec%20la%20Bosnie%20et%20Herz%C3%A9govine%20concernant%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%20d%27application%20et%20annexes%29.md) | Accord du 3 novembre 2008 entre la Suisse et la Bosnie et Herzégovine concernant la réadmission de personnes en situation irrégulière (avec prot. d'application et annexes) |  | 2009-07-01 | 2009-07-01 ([RO 2009 3607](https://fedlex.data.admin.ch/eli/oc/2009/452)) |
 | [0.142.112.142](0.142.112.142%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Bulgarie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282003%29.md) | Accord du 30 octobre 2003 entre le Conseil fédéral suisse et le Gouvernement de la République de Bulgarie sur la suppression réciproque de l'obligation du visa (avec annexe) |  | 2003-11-29 | 2003-11-29 ([RO 2004 757](https://fedlex.data.admin.ch/eli/oc/2004/78)) |
