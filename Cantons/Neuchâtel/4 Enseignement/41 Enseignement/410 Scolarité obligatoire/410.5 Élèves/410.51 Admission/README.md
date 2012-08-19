@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -17,4 +17,5 @@
 | [410.515.2](410.515.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20classes%20de%20transition%20%281990%29.md) | Arrêté concernant les classes de transition |  | 1990-12-19 | 2006-05-24 |
 | [410.515.3](410.515.3%20Arr%C3%AAt%C3%A9%20concernant%20le%20programme%20d%27aide%20socio-p%C3%A9dagogique%20%C3%A0%20l%27%C3%A9l%C3%A8ve%20en%20difficult%C3%A9%20des%20ann%C3%A9es%209%E2%80%A6%20%28ASPEDI%29.md) | Arrêté concernant le programme d'aide socio-pédagogique à l'élève en difficulté des années 9 et 10 de la scolarité obligatoire | ASPEDI | 2009-08-01 | 2009-08-01 |
 | [410.515.4](410.515.4%20Arr%C3%AAt%C3%A9%20concernant%20une%20g%C3%A9n%C3%A9ralisation%20au%20niveau%20cantonal%20du%20projet%20pilote%20de%20rem%C3%A9dier%20%C3%A0%20une%E2%80%A6.md) | Arrêté concernant une généralisation au niveau cantonal du projet pilote de remédier à une non-promotion au niveau secondaire 1 |  | 2010-07-01 | 2011-07-01 |
+| [410.515.7](410.515.7%20Arr%C3%AAt%C3%A9%20concernant%20une%20troisi%C3%A8me%20ann%C3%A9e%20d%27exp%C3%A9rimentation%20g%C3%A9n%C3%A9ralis%C3%A9e%20au%20niveau%20cantonal%20du%20projet%E2%80%A6.md) | Arrêté concernant une troisième année d'expérimentation généralisée au niveau cantonal du projet pilote ASPEDI permettant de remédier à une non-promotion au niveau des années 9 et 10 |  | 2012-08-20 | 2012-08-20 |
 | [410.517.1](410.517.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20lib%C3%A9ration%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant la libération de la scolarité obligatoire |  | 1990-08-01 | 2006-05-24 |
