@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [481.4.11](481.4.11%20Ordonnance%20concernant%20le%20Conservatoire.md) | Ordonnance concernant le Conservatoire |  | 2004-09-01 | 2009-09-01 |
-| [481.4.12](481.4.12%20Ordonnance%20concernant%20les%20examens%20au%20Conservatoire.md) | Ordonnance concernant les examens au Conservatoire |  | 2005-05-01 | 2009-09-01 ([FR 2009_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/577/pdf_file)) |
+| [481.4.12](481.4.12%20Ordonnance%20concernant%20les%20examens%20au%20Conservatoire.md) | Ordonnance concernant les examens au Conservatoire |  | 2005-05-01 | 2012-09-01 ([FR 2012_064](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3471/pdf_file)) |
 | [481.4.16](481.4.16%20Ordonnance%20fixant%20les%20taxes%20de%20cours%20du%20Conservatoire.md) | Ordonnance fixant les taxes de cours du Conservatoire |  | 2005-09-01 | 2009-09-01 ([FR 2009_062](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/411/pdf_file)) |
