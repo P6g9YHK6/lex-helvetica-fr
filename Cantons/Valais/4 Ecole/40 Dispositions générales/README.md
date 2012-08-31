@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [400.109](400.109%20R%C3%A8glement%20concernant%20le%20Conseil%20de%20l%27instruction%20publique.md) | Règlement concernant le Conseil de l'instruction publique |  | 1985-12-27 | 2008-08-15 |
 | [400.120](400.120%20R%C3%A9glement%20concernant%20les%20modalit%C3%A9s%20de%20prise%20en%20charge%20des%20frais%20de%20transport%20pour%20les%20apprentis%E2%80%A6%20%28RMFTP%29.md) | Réglement concernant les modalités de prise en charge des frais de transport pour les apprentis et étudiants du secondaire du deuxième degré général | RMFTP | 2012-09-01 | 2012-09-01 |
 | [400.2](400.2%20Loi%20sur%20le%20personnel%20de%20la%20scolarit%C3%A9%20obligatoire%20et%20de%20l%27enseignement%20secondaire%20du%20deuxi%C3%A8me%E2%80%A6%20%28LPSO%29.md) | Loi sur le personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel | LPSO | 2012-09-01 | 2012-09-01 |
+| [400.20](400.20%20Ordonnance%20sur%20le%20personnel%20de%20la%20scolarit%C3%A9%20obligatoire%20et%20de%20l%27enseignement%20secondaire%E2%80%A6%20%28OPSO%29.md) | Ordonnance sur le personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel | OPSO | 2012-09-01 | 2012-09-01 |
 | [400.200](400.200%20R%C3%A8glement%20fixant%20les%20normes%20et%20directives%20concernant%20les%20constructions%20scolaires%20%28RCS%29.md) | Règlement fixant les normes et directives concernant les constructions scolaires | RCS | 2006-01-01 | 2012-01-01 |
 | [400.9](400.9%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1971-05-12 | 1972-05-01 |
 | [400.90](400.90%20Loi%20sur%20la%20coordination%20scolaire.md) | Loi sur la coordination scolaire |  | 1991-09-01 | 1991-09-01 |
