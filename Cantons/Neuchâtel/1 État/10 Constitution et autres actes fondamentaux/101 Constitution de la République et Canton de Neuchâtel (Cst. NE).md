@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2012-01-01"
+version_date: "2012-09-01"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ TITRE PREMIER
 
 ## Dispositions générales
 
-### 1er janvier 2012
+### 1er septembre 2012
 
 ### La République et Canton de Neuchâtel
 
@@ -573,9 +573,11 @@ Le Grand Conseil adopte les lois.
 
 <sup>3</sup> Doivent être votés à la majorité de trois cinquièmes des membres du Grand Conseil les lois et décrets qui entraînent de nouvelles dépenses importantes pour le canton, une diminution ou une augmentation importante de ses recettes fiscales. La loi définit les notions de dépense nouvelle importante, de diminution et d'augmentation importantes des recettes fiscales.
 
+<sup>3bis</sup> Doivent de même être votés à la majorité de trois cinquièmes des membres du Grand Conseil les lois et décrets qui entraînent des économies importantes pour le canton, lorsqu'ils sont adoptés en vue de respecter les dispositions prévues par la loi en matière de limite de l'endettement. La loi définit la notion d'économies importantes.
+
 <sup>4</sup> La même majorité est requise pour l'adoption de tout budget annuel dérogeant aux dispositions prévues par la loi en matière de limite de l'endettement.
 
-[^art_57-1]: Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1er juillet 2005 (FO 2005 N° 34) 
+[^art_57-1]: Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1er juillet 2005 (FO 2005 N° 34) et contre-projet du D accepté en votation populaire le 17 juin 2012 (FO 2012 N° 15) avec effet au 1er septembre 2012 
 
 ### Planification
 
@@ -592,8 +594,6 @@ Le Grand Conseil exerce les compétences de planification que la loi lui attribu
 <sup>2</sup> Il exerce également la haute surveillance sur la gestion des autorités judiciaires.
 
 [^art_59-1]: Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007 (FO 2007 N° 86) 
-
-### Elections
 
 #### Art. 60 <a id="art-60"></a>
 
@@ -650,15 +650,13 @@ Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les exceptio
 
 #### Art. 65 <a id="art-65"></a>
 
-Les délibérations du Grand Conseil sont publiques. La loi règle les exceptions.
-
-CHAPITRE 3
+Les délibérations du Grand Conseil sont publiques. La loi règle les exceptions. CHAPITRE 3
 
 ## Le Conseil d’Etat
 
 ## A. Composition
 
-### Nombre de membres et mode
+### Nombre de membres et mode d’élection
 
 #### Art. 66 <a id="art-66"></a>
 
@@ -786,8 +784,6 @@ CHAPITRE 4
 
 <sup>2</sup> Le Grand Conseil prend connaissance du programme et du plan. Il en fait l’objet d’un débat.
 
-### Motion et recommandation
-
 #### Art. 81 <a id="art-81"></a>
 
 <sup>1</sup> Par la motion, le Grand Conseil peut enjoindre au Conseil d’Etat de lui adresser un rapport ou un projet.
@@ -856,9 +852,7 @@ CHAPITRE PREMIER
 
 #### Art. 88 <a id="art-88"></a>
 
-La loi fixe le nombre des districts et les énumère. Elle en définit le territoire en désignant les communes qui les composent.
-
-CHAPITRE 2
+La loi fixe le nombre des districts et les énumère. Elle en définit le territoire en désignant les communes qui les composent. CHAPITRE 2
 
 ## Communes
 
@@ -936,7 +930,9 @@ L’autonomie des communes est garantie dans les limites de la législation cant
 
 <sup>2</sup> La surveillance de l’Etat a pour objet de contrôler que l’activité des autorités communales est conforme au droit. La loi peut, dans certains domaines, étendre la surveillance de l’Etat au contrôle de l’opportunité des actes communaux.
 
-<sup>3</sup> L’Etat peut se substituer aux autorités communales qui, après y avoir été dûment invitées, ne prendraient pas les mesures que la législation leur impose. TITRE VI
+<sup>3</sup> L’Etat peut se substituer aux autorités communales qui, après y avoir été dûment invitées, ne prendraient pas les mesures que la législation leur impose.
+
+TITRE VI
 
 ## Etat, Eglises reconnues et autres communautés religieuses
 
@@ -1047,15 +1043,15 @@ Sont abrogés:
 
 <sup>3</sup> Le décret y relatif n'est pas soumis au référendum.
 
-### Entrée en vigueur
-
 #### Art. 107 <a id="art-107"></a>
 
 <sup>1</sup> La présente Constitution est soumise au vote du peuple.
 
 <sup>2</sup> Le Grand Conseil fixe la date de son entrée en vigueur.
 
-Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les 23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre 2001. Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en vigueur est fixée au 1<sup>er</sup> janvier 2002.
+Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les 23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre 2001.
+
+Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en vigueur est fixée au 1<sup>er</sup> janvier 2002.
 
 ## Disposition transitoire à la modification du 26 janvier 2010[^disposition_transitoire_à_la_modificatio-1]
 
@@ -1077,11 +1073,11 @@ La République et Canton de Neuchâtel  ............................. 1 Capitale
 
 ## CHAPITRE 1 Droits fondamentaux
 
-Dignité humaine  ................................................................ 7 Egalité et interdiction des discriminations  .......................... 8 Protection de la bonne foi, interdiction de l'arbitraire, nonrétroactivité des lois  ........................................................... 9 Liberté personnelle  ............................................................ 10 Droit au respect de la vie privée et familiale, du domicile, de la correspondance et des télécommunications .............. 11 Droit au mariage, autres formes de vie en commun  .......... 12 Droit à des conditions minimales d'existence  .................... 13 Droits de l'enfant  ............................................................... 14 Liberté d'établissement  ...................................................... 15 Liberté religieuse  ............................................................... 16 Libertés de communication et d'information  ....................... 17 Droit à l'information ............................................................ 18 Liberté d'association  .......................................................... 19 Libertés de réunion et de manifestation .............................. 20 Droit de pétition  ................................................................. 21 Libertés de l'enseignement et de la recherche 22 scientifique  ........................................................................ Liberté de l'art .................................................................... 23 Liberté de la langue  ........................................................... 24 Propriété  ........................................................................... 25 Liberté économique  ........................................................... 26 Liberté syndicale  ............................................................... 27 Garanties générales de procédure  .................................... 28 Garanties de procédure judiciaire  ...................................... 29 Garanties en cas de privation de liberté  ............................ 30 Garanties pénales  ............................................................. 31 Champ d'application des droits fondamentaux  .................. 32 Restrictions aux droits fondamentaux  ................................ 33
+Dignité humaine  ................................................................ 7 Egalité et interdiction des discriminations  .......................... 8 Protection de la bonne foi, interdiction de l'arbitraire, nonrétroactivité des lois  ........................................................... 9 Liberté personnelle  ............................................................ 10 Droit au respect de la vie privée et familiale, du domicile, de la correspondance et des télécommunications .............. 11 Droit au mariage, autres formes de vie en commun  .......... 12 Droit à des conditions minimales d'existence ..................... 13 Droits de l'enfant  ............................................................... 14 Liberté d'établissement  ...................................................... 15 Liberté religieuse  ............................................................... 16 Libertés de communication et d'information  ....................... 17 Droit à l'information ............................................................ 18 Liberté d'association  .......................................................... 19 Libertés de réunion et de manifestation .............................. 20 Droit de pétition  ................................................................. 21 Libertés de l'enseignement et de la recherche 22 scientifique  ........................................................................ Liberté de l'art .................................................................... 23 Liberté de la langue  ........................................................... 24 Propriété  ........................................................................... 25 Liberté économique  ........................................................... 26 Liberté syndicale  ............................................................... 27 Garanties générales de procédure  .................................... 28 Garanties de procédure judiciaire  ...................................... 29 Garanties en cas de privation de liberté  ............................ 30 Garanties pénales  ............................................................. 31 Champ d'application des droits fondamentaux  .................. 32 Restrictions aux droits fondamentaux  ................................ 33
 
 ## CHAPITRE 2 Buts et mandats sociaux
 
-Formation, travail, logement, protection sociale, famille  ................................................................................ 34 Salaire minimum ................................................................ 34a Réalisation de l'égalité entre les femmes et les hommes  ... 35 Intégration des personnes handicapées  ............................ 36
+Formation, travail, logement, protection sociale, famille  ................................................................................ 34 Salaire minimum................................................................. 34a Réalisation de l'égalité entre les femmes et les hommes  ... 35 Intégration des personnes handicapées  ............................ 36
 
 ## TITRE III Le peuple
 
@@ -1095,7 +1091,7 @@ Séparation des pouvoirs  .................................................... 4
 
 ## CHAPITRE 2 Le Grand Conseil A. Composition 
 
-Nombre de membres et mode d’élection  ........................... 52 Durée de la législature  ...................................................... 53 Indépendance des membres  ............................................. 54
+Nombre de membres et mode d’élection  ........................... 52 Durée de la législature ....................................................... 53 Indépendance des membres  ............................................. 54
 
 ## B. Compétences
 
@@ -1123,13 +1119,13 @@ Informations  ..................................................................
 
 ## CHAPITRE 5 Les autorités judiciaires
 
-Organisation judiciaire et tribunaux  ................................... 83 Magistrats de l’ordre judiciaire  ........................................... 84 Publicité des audiences, motivation des jugements  ........... 85 Droit applicable  ................................................................. 86
+Organisation judiciaire et tribunaux .................................... 83 Magistrats de l’ordre judiciaire  ........................................... 84 Publicité des audiences, motivation des jugements  ........... 85 Droit applicable  ................................................................. 86
 
 ## TITRE V Districts et communes
 
 CHAPITRE 1 Districts
 
-Fonctions  .......................................................................... 87 Nombre et territoire  ........................................................... 88
+Fonctions ........................................................................... 87 Nombre et territoire  ........................................................... 88
 
 CHAPITRE 2 Communes
 
