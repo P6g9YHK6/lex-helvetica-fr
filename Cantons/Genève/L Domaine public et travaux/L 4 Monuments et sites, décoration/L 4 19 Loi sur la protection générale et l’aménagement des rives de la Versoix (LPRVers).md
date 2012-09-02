@@ -4,7 +4,7 @@ nr: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 short: "LPRVers"
 link: "https://www.lexfind.ch/fe/de/tol/30977"
-version_date: "2011-01-01"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -68,7 +68,7 @@ Les requêtes en autorisation de construire font l'objet d'un préavis, notammen
 
 ## Art. 8 Terres agricoles <a id="art-8"></a>
 
-Sauf dérogation accordée par le département de l’intérieur et de la mobilité (3) ou convention particulière conclue entre ce département et les exploitants, les terrains sis en zone agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
+Sauf dérogation accordée par le département de l’intérieur, de la mobilité et de l’environnement (5) ou convention particulière conclue entre ce département et les exploitants, les terrains sis en zone agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
 
 ## Art. 9 Frondaisons <a id="art-9"></a>
 
@@ -88,7 +88,7 @@ Les restrictions du droit de propriété résultant de l'application de la prés
 
 ## Art. 13 Recours <a id="art-13"></a>
 
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département des constructions et des technologies de l'information(1) prises en application de la présente loi et de ses dispositions d'exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département des constructions et des technologies de l'information (1). Ont également qualité pour recourir les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
+1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département de l’urbanisme(5) prises en application de la présente loi et de ses dispositions d'exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’urbanisme (5). Ont également qualité pour recourir les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
 
 ## Art. 14 Oppositions <a id="art-14"></a>
 
@@ -106,8 +106,9 @@ Un exemplaire du plan No 29206-A-514-541 visé à l'article 2, certifié conform
 
 Modifications :
 
-| 1. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 13) | 30.05.2006 | 30.05.2006 |
+| 1. n.t. : rectification selon 7C/1, B 2 05 (8, 9, 13/1, 13/2) | 30.05.2006 | 30.05.2006 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (9) | 11.11.2008 | 11.11.2008 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (8) | 18.05.2010 | 18.05.2010 |
 | 4. n.t. : 11/2 | 28.11.2010 | 01.01.2011 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (8, 13/1, 13/2) | 03.09.2012 | 03.09.2012 |
