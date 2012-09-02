@@ -4,7 +4,7 @@ nr: "F 1 30"
 title: "Loi sur les violences domestiques"
 short: "LVD"
 link: "https://www.lexfind.ch/fe/de/tol/31721"
-version_date: "2011-01-01"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2005-11-22"
 source_format: "pdf"
@@ -48,7 +48,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 #### Art. 6 Organisation <a id="art-6"></a>
 
-1 Le Conseil d’Etat confie à un délégué aux violences domestiques qui lui est directement subordonné, le soin de remplir des tâches de coordination, d’évaluation et d’information. 2 Ce délégué est rattaché administrativement au département de la sécurité, de la police et de l’environnement (2). 3 Il travaille en collaboration avec une commission consultative sur les violences domestiques, constituée par le Conseil d'Etat et composée de représentants des pouvoirs publics, dont des magistrats du pouvoir judiciaire, et de personnes expérimentées provenant de milieux privés.(4) 4 Le délégué et la commission consultative adressent annuellement un rapport unique d’activité au Conseil d’Etat. 5 Le délégué développe un concept d’intervention et de prévention, lequel, une fois adopté par le Conseil d’Etat, fait l’objet d’une mise en œuvre au plan cantonal.
+1 Le Conseil d’Etat confie à un délégué aux violences domestiques qui lui est directement subordonné, le soin de remplir des tâches de coordination, d’évaluation et d’information. 2 Ce délégué est rattaché administrativement au département de la sécurité (6). 3 Il travaille en collaboration avec une commission consultative sur les violences domestiques, constituée par le Conseil d'Etat et composée de représentants des pouvoirs publics, dont des magistrats du pouvoir judiciaire, et de personnes expérimentées provenant de milieux privés.(4) 4 Le délégué et la commission consultative adressent annuellement un rapport unique d’activité au Conseil d’Etat. 5 Le délégué développe un concept d’intervention et de prévention, lequel, une fois adopté par le Conseil d’Etat, fait l’objet d’une mise en œuvre au plan cantonal.
 
 #### Art. 7 Mesures d’information par la police <a id="art-7"></a>
 
@@ -105,3 +105,4 @@ n.t. : 8, 9, 10
 | 4. n.t. : 6/3 | 02.07.2010 | 31.08.2010 |
 |---|---|---|
 | 5. n.t. : rectification selon 7C/1, B 2 05 (11/1, 11/2, 11/3) | 01.01.2011 | 01.01.2011 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (6/2) | 03.09.2012 | 03.09.2012 |

@@ -4,7 +4,7 @@ nr: "L 7 05"
 title: "Loi sur l’expropriation pour cause d’utilité publique"
 short: "LEx-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31630"
-version_date: "2011-09-27"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2003-01-25"
 source_format: "pdf"
@@ -162,7 +162,7 @@ Est déterminante la valeur au jour de l’arrêté d’expropriation.
 
 1 Le projet est soumis au Conseil d’Etat :
 
-- a) par le département des constructions et des technologies de l'information(20) (ci-après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt de l’Etat;
+- a) par le département de l’urbanisme(26) (ci-après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt de l’Etat;
 - b) par le département, en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt d’une commune, à la requête de la commune intéressée, à moins qu’une loi n’en dispose autrement;
 - c) par le cessionnaire, dans le cas prévu par l’article 5.
 
@@ -237,7 +237,7 @@ L’expropriant, l’exproprié ou tout autre ayant droit peut, par requête dé
 
 ### Art. 46 Conciliation <a id="art-46"></a>
 
-Essai préalable 1 Après avoir pris connaissance du dossier, le tribunal (25) convoque les parties en audience de conciliation. En tout temps 2 Le tribunal(25) doit, en outre, s’efforcer de concilier les parties en tout état de la procédure, pourvu qu’il n’en résulte aucun retard préjudiciable à leurs intérêts.
+1 Après avoir pris connaissance du dossier, le tribunal (25) convoque les parties en audience de conciliation. En tout temps 2 Le tribunal(25) doit, en outre, s’efforcer de concilier les parties en tout état de la procédure, pourvu qu’il n’en résulte aucun retard préjudiciable à leurs intérêts.
 
 ### Art. 47 Transactions conciliatoires <a id="art-47"></a>
 
@@ -455,3 +455,6 @@ n.t. : 38, 39/1, 39/3, 40/1, 40/3, 42, 45, titre VI, 81/1, 81B/b, 81C/1 phr. 2, 
 | 25. n. : 89; | 27.05.2011 | 27.09.2011 |
 
 n.t. : 36/1; Remplacement de « commission cantonale de conciliation et d’estimation » par « Tribunal administratif de première instance » : 11/3, 22A/4, 31/2b, 32/1, 34/2, titre IV, titre V, 81/1, 81B/b, 81C/1, 81C/2; Remplacement de « commission » par « tribunal » : 43/1, 43/2, 44/1, 44/2, 45, 45A/2, 46/1, 46/2, 47/1, 50/3, 51/2, 51/3, 52/1, 53/1, 54/1, 55/1, 57/1, 58/1, 58/3, 59, 60/2, 60/3; a. : 35, 36/2, 36/3, 36/4, 37, 38, 39, 40, 41, 42, 48, 49, 56, 61
+
+| 26. n.t. : rectification selon 7C/1, B 2 05 (25/1a) | 03.09.2012 | 03.09.2012 |
+|---|---|---|

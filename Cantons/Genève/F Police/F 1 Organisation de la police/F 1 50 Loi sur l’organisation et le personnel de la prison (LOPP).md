@@ -4,7 +4,7 @@ nr: "F 1 50"
 title: "Loi sur l’organisation et le personnel de la prison"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2011-07-01"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
@@ -39,7 +39,7 @@ La direction et le personnel de la prison sont placés sous l’autorité du dir
 - a) les fonctionnaires de la prison, soit au maximum : 1° 1 directeur, 2° 1 directeur adjoint, 1 gardien-chef et 2 gardiens-chefs adjoints, 3° 7 gardiens sous-chefs, 4° 1 surveillante-chef, 5° 190 gardiens principaux, gardiens principaux adjoints et gardiens, 6° 25 surveillantes principales, surveillantes principales adjointes et surveillantes;
 - b) ainsi que le nombre nécessaire de fonctionnaires chargés de tâches administratives.
 
-2 Lorsque les circonstances le justifient, le Conseil d’Etat est habilité à augmenter l’effectif des fonctionnaires de la prison d’un dixième au plus. 3 Le nombre des personnes gradées est fixé par le département de la sécurité, de la police et de l’environnement (19) (ci-après : département), compte tenu des besoins. Il ne peut dépasser le tiers de l’effectif total des fonctionnaires de la prison.
+2 Lorsque les circonstances le justifient, le Conseil d’Etat est habilité à augmenter l’effectif des fonctionnaires de la prison d’un dixième au plus. 3 Le nombre des personnes gradées est fixé par le département de la sécurité (24) (ci-après : département), compte tenu des besoins. Il ne peut dépasser le tiers de l’effectif total des fonctionnaires de la prison.
 
 ### Art. 4 Attributions du directeur <a id="art-4"></a>
 
@@ -255,3 +255,4 @@ n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2; a. : 30, 31
 | 21. n.t. : 16 | 03.12.2010 | 01.01.2011 |
 | 22. n.t. : rectification selon 7C/1, B 2 05 (20A (note), 20A/1, 20A/2, 20A/3) | 01.01.2011 | 01.01.2011 |
 | 23. n.t. : 16/1 | 15.04.2011 | 01.07.2011 |
+| 24. n.t. : rectification selon 7C/1, B 2 05 (3/3) | 03.09.2012 | 03.09.2012 |

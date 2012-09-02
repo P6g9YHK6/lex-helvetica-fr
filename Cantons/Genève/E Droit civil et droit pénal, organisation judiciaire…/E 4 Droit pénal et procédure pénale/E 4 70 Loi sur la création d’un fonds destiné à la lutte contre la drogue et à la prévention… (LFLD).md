@@ -4,7 +4,7 @@ nr: "E 4 70"
 title: "Loi sur la création d’un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie"
 short: "LFLD"
 link: "https://www.lexfind.ch/fe/de/tol/31703"
-version_date: "2010-05-18"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "1999-11-20"
 source_format: "pdf"
@@ -34,7 +34,7 @@ Ce fonds est alimenté annuellement par la moitié des sommes :
 
 ## Art. 3 Affectation et utilisation <a id="art-3"></a>
 
-1 Le département de la solidarité et de l'emploi (3) est chargé de la gestion de la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention de la toxicomanie et dont l’utilité concerne la population genevoise. 2 Le département de la sécurité, de la police et de l’environnement (4) est chargé de la gestion de l’autre moitié du fonds qui doit être affectée à des organisations non gouvernementales œuvrant dans le cadre de la coopération au développement dans le tiers monde.(1)
+1 Le département de la solidarité et de l'emploi (3) est chargé de la gestion de la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention de la toxicomanie et dont l’utilité concerne la population genevoise. 2 Le département de la sécurité(5) est chargé de la gestion de l’autre moitié du fonds qui doit être affectée à des organisations non gouvernementales œuvrant dans le cadre de la coopération au développement dans le tiers monde.(1)
 
 ## Art. 4 Surveillance <a id="art-4"></a>
 
@@ -54,6 +54,7 @@ Modifications :
 
 | 1. n.t. : 3/2 | 24.09.1999 | 20.11.1999 |
 |---|---|---|
-| 2. n.t. : rectification selon 7C/1, B 2 05 (3) | 28.02.2006 | 28.02.2006 |
-| 3. n.t. : rectification selon 7C/1, B 2 05 (3) | 30.05.2006 | 30.05.2006 |
+| 2. n.t. : rectification selon 7C/1, B 2 05 (3/2) | 28.02.2006 | 28.02.2006 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (3/1) | 30.05.2006 | 30.05.2006 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (3/2) | 18.05.2010 | 18.05.2010 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (3/2) | 03.09.2012 | 03.09.2012 |

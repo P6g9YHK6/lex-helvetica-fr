@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2012-02-21"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -312,7 +312,7 @@ Les droits de mutation sont dus sur tous les biens et sommes donnés de son viva
 | à 4,50% de | 200 001 à | 500 000 F |
 | à 5,00% de | 500 001 à 1 000 000 F |
 
-à 6,00% de 1 000 001à et au-dessus
+à 6,00% de 1 000 001 et au-dessus
 
 Pour les héritiers en ligne directe descendante et ascendante au deuxième degré, les droits sont majorés de 20%. Pour les héritiers en ligne directe au-delà du deuxième degré, les droits sont majorés de 30%; Epoux sans enfants
 
@@ -1152,7 +1152,7 @@ Celui qui, sans le ministère d'un officier judiciaire, fait une vente de meuble
 
 ###### Art. 261 Deux ans <a id="art-261"></a>
 
-1 Après deux années, à compter du jour de l’enregistrement de l’acte ou de celui du dépôt de la déclaration de succession, il y a prescription pour la demande des droits s’il s’agit d’un droit non perçu sur une disposition particulière dans un acte ou d’un supplément de perception insuffisamment faite, ou d’une fausse évaluation dans une déclaration de succession. 2 L’action de l’ayant droit en restitution des droits de succession et d’enregistrement perçus se prescrit par deux années dès le jour du dépôt de la déclaration de succession ou de l’enregistrement. 3 L’ayant droit doit justifier qu’au moment du paiement des droits, il était en état d’erreur essentielle telle qu’elle est définie aux articles 23 et suivants du code des obligations.
+1 Après 2 années, à compter du jour de l’enregistrement de l’acte ou de celui du dépôt de la déclaration de succession, il y a prescription pour la demande des droits s’il s’agit d’un droit non perçu sur une disposition particulière dans un acte ou d’un supplément de perception insuffisamment faite, ou d’une fausse évaluation dans une déclaration de succession. 2 L’action de l’ayant droit en restitution des droits de succession et d’enregistrement perçus se prescrit par deux années dès le jour du dépôt de la déclaration de succession ou de l’enregistrement. 3 L’ayant droit doit justifier qu’au moment du paiement des droits, il était en état d’erreur essentielle telle qu’elle est définie aux articles 23 et suivants du code des obligations.
 
 ###### Art. 262 Cinq ans <a id="art-262"></a>
 
@@ -1190,7 +1190,7 @@ Le débiteur des droits de succession et d’enregistrement peut recourir au Tri
 
 ###### Art. 266 Avance des frais <a id="art-266"></a>
 
-Le département de la sécurité, de la police et de l’environnement (233) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité(239) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 
 ###### Art. 267 Recouvrement <a id="art-267"></a>
 
@@ -1218,11 +1218,10 @@ La contribution du timbre est établie sur les papiers destinés aux actes civil
 
 Les droits sur le timbre fixe sont, en règle générale, déterminés d’après les diverses dimensions du papier, comme suit :
 
-Droit du timbre Désignation du papier Hauteur Largeur Superficie
-
-| 1,50 F | Petit papier (la demi-feuille) | 24 cm | 18 cm | 432 cm2 |
+| Droit du timbre | Désignation du papier | Hauteur | Largeur | Superficie |
 |---|---|---|---|---|
-| 2,50 F | Moyen papier (la demi-feuille) 29,7 cm 21 cm | 623,7 cm2 |
+| 1,50 F | Petit papier (la demi-feuille) | 24 cm | 18 cm | 432 cm2 |
+| 2,50 F | Moyen papier (la demi-feuille) | 29,7 cm | 21 cm | 623,7 cm2 |
 | 3,00 F | Petit papier (la feuille) | 24 cm | 36 cm | 864 cm2 |
 | 4,50 F | Moyen papier (la feuille) | 30 cm | 42 cm | 1260 cm2 |
 | 6,00 F | Grand papier (la feuille) | 36 cm | 48 cm | 1728 cm2 |
@@ -1769,7 +1768,7 @@ Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présen
 
 ##### Art. 404(166) Perception <a id="art-404"></a>
 
-L’impôt est perçu par le département de la sécurité, de la police et de l’environnement (233) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département de la sécurité(239) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 
 ##### Art. 405(166) Montant <a id="art-405"></a>
 
@@ -1821,11 +1820,12 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d'après la puissance effective de leur moteur calculée en kilowatts (kW) et d'après leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230) 2 Le barème est le suivant :
 
-- a) jusqu’à 31 kW 165 F
-- b) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW 5 F
-- c) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW 20 F
-- d) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW 30 F
-- e) en sus, par tranche ou fraction de tranche de 5 kW 40 F
+| a) | jusqu’à 31 kW | 165 F |
+|---|---|---|
+| b) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW | 5 F |
+| c) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW | 20 F |
+| d) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW | 30 F |
+| e) | en sus, par tranche ou fraction de tranche de 5 kW | 40 F |
 
 3 Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant. 4 Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première mise en circulation est postérieure à l'entrée en vigueur du présent alinéa – un coefficient multiplicateur selon le barème suivant :
 
@@ -1861,9 +1861,10 @@ Les véhicules automobiles destinés au transport des personnes et comportant 10
 
 1 Les motocycles, tricycles et quadricycles sont taxés d’après la puissance effective de leur moteur calculée en kW. 2 Le barème est le suivant :
 
-- a) jusqu’à 2 kW 25 F
-- b) en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW 4 F
-- c) en sus, par tranche ou fraction de tranche de 5 kW 4 F
+| a) | jusqu’à 2 kW | 25 F |
+|---|---|---|
+| b) | en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW | 4 F |
+| c) | en sus, par tranche ou fraction de tranche de 5 kW | 4 F |
 
 3 Pour les motocycles, tricycles et quadricycles dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant.
 
@@ -1871,15 +1872,17 @@ Les véhicules automobiles destinés au transport des personnes et comportant 10
 
 1 L’impôt sur les tracteurs et les véhicules automobiles agricoles ainsi que les monoaxes est de 96 F. 2 L’impôt sur les tracteurs industriels et les tracteurs à sellette est de :
 
-- a) pour un poids total jusqu’à 3 500 kg 300 F
-- b) pour un poids total supérieur à 3 500 kg 750 F
+| a) | pour un poids total jusqu’à 3 500 kg | 300 F |
+|---|---|---|
+| b) | pour un poids total supérieur à 3 500 kg | 750 F |
 
 ##### Art. 420 Chariots et machines de travail <a id="art-420"></a>
 
 1 Les chariots et machines de travail sont taxés d’après leur poids total. (209) 2 Le barème est le suivant :
 
-- a) jusqu’à 3 500 kg 77 F
-- b) plus de 3 500 kg 153 F(95)
+| a) | jusqu’à 3 500 kg | 77 F |
+|---|---|---|
+| b) | plus de 3 500 kg | 153 F(95) |
 
 ##### Art. 421(95) Taxis, ambulances <a id="art-421"></a>
 
@@ -2580,3 +2583,5 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 237\. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396; 27.11.2011 01.01.2012 a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399
 
 238\. n.t. : rectification selon 7C/1, B 2 05 (265, 377/d) 21.02.2012 21.02.2012
+
+239\. n.t. : rectification selon 7C/1, B 2 05 (266, 404) 03.09.2012 03.09.2012

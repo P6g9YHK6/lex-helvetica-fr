@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2012-06-16"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -284,7 +284,7 @@ Les citoyens candidats à une élection et les membres de la commission élector
 
 #### Art. 45 Police du local <a id="art-45"></a>
 
-1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité, de la police et de l’environnement (40).(9)
+1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité (49).(9)
 
 #### [Art. 46, 47](9) <a id="art-46"></a> <a id="art-47"></a>
 
@@ -842,7 +842,7 @@ Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant
 - a) lorsque le titulaire employeur ou salarié : 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur, 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
 - b) lorsque le titulaire employeur devient salarié ou inversement.
 
-2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité, de la police et de l’environnement (40). 3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité, de la police et de l’environnement (40) les cas de fin de fonction dont il a connaissance. 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
+2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité (49). 3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité (49) les cas de fin de fonction dont il a connaissance. 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
 
 ##### § 7(31) Cour des comptes <a id="art-7-2"></a>
 
@@ -1172,3 +1172,5 @@ Modifications :
 47\. n.t. : 141 18.11.2011 14.01.2012
 
 48\. n.t. : 53/2 phr. 2, 53/3 phr. 2 20.04.2012 16.06.2012
+
+49\. n.t. : rectification selon 7C/1, B 2 05 (45/3, 140/2, 140/3) 03.09.2012 03.09.2012
