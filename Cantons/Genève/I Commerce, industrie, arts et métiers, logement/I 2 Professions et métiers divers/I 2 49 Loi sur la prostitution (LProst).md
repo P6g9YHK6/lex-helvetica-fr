@@ -4,7 +4,7 @@ nr: "I 2 49"
 title: "Loi sur la prostitution"
 short: "LProst"
 link: "https://www.lexfind.ch/fe/de/tol/31854"
-version_date: "2011-04-12"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2010-05-01"
 source_format: "pdf"
@@ -231,3 +231,8 @@ n.t. : cons., 2/1, 3/3, 14/1, 20/2, 26, 30; a. : 32, 35
 | 11. n. : (d. : 5°-6°cons. >> 6°-7°cons.) 5°cons.; | 29.06.2011 | 07.07.2011 |
 
 n.t. : 29/1, 36; a. : 2/1a 4° (d. : 2/1a 5° >> 2/1a 4°), 37A
+
+| 12. n.t. : rectification selon 7C/1, B 2 05 | 03.09.2012 | 03.09.2012 |
+|---|---|---|
+
+(2/1a 1°, 2/1a 3°, 34/3)

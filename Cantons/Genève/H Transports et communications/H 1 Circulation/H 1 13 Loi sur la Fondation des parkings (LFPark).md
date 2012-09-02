@@ -4,7 +4,7 @@ nr: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 short: "LFPark"
 link: "https://www.lexfind.ch/fe/de/tol/31059"
-version_date: "2011-01-01"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2004-03-13"
 source_format: "pdf"
@@ -95,7 +95,7 @@ Les organes de la fondation sont :
 
 La fondation est gérée par un conseil de fondation formé de :
 
-- a) 3 représentants de l’Etat, dont le conseiller d’Etat chargé du département de l’intérieur et de la mobilité (5), désignés par le Conseil d’Etat;
+- a) 3 représentants de l’Etat, dont le conseiller d’Etat chargé du département de l’intérieur, de la mobilité et de l’environnement (8), désignés par le Conseil d’Etat;
 - b) 2 représentants du Conseil administratif de la Ville de Genève, désignés par ce conseil;
 - c) 1 représentant de l’Association des communes genevoises, désigné par celle-ci;
 - d) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
@@ -186,3 +186,4 @@ n.t. : intitulé de la loi; a. : 13/2
 | 5. n.t. : rectification selon 7C/1, B 2 05 (13/a) | 18.05.2010 | 18.05.2010 |
 | 6. a. : 14/3 (d. : 14/4 >> 14/3) | 02.07.2010 | 31.08.2010 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (21/3) | 01.01.2011 | 01.01.2011 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (13/a) | 03.09.2012 | 03.09.2012 |
