@@ -4,7 +4,7 @@ nr: "K 1 65"
 title: "Loi sur les cimetières"
 short: "LCim"
 link: "https://www.lexfind.ch/fe/de/tol/31386"
-version_date: "2010-05-18"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "1999-03-20"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 2 <a id="art-2"></a>
 
-Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité, de la police et de l’environnement (7) (ci-après : département), pour tout ce qui concerne la police des inhumations.
+Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité (8) (ci-après : département), pour tout ce qui concerne la police des inhumations.
 
 ## Art. 3 <a id="art-3"></a>
 
@@ -124,3 +124,4 @@ Création du RSG
 | 5. n.t. : rectification selon 7C/1, B 2 05 (2) | 28.02.2006 | 28.02.2006 |
 | 6. n. : 7, 8/2c, 8/3; n.t. : 1/3 | 25.05.2007 | 31.07.2007 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (2) | 18.05.2010 | 18.05.2010 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (2) | 03.09.2012 | 03.09.2012 |

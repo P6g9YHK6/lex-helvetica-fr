@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2012-07-28"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -31,7 +31,7 @@ La présente loi règle la procédure d’élaboration :
 
 ### Art. 2 Compétence <a id="art-2"></a>
 
-1 Les autorités cantonales et communales veillent, dans les limites de leurs compétences, à coordonner leurs efforts pour atteindre les buts fixés par la législation fédérale et cantonale sur l’aménagement du territoire. 2 Elles tiennent compte, d’une part, des données naturelles et géographiques propres au canton de Genève, ainsi que des besoins spécifiques de sa population et de son économie et, d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions fédérales et les besoins du canton, il en est également tenu compte. 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale. 4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département des constructions et des technologies de l’information (50) (ci‑après : département) est chargé de l’application de la présente loi.
+1 Les autorités cantonales et communales veillent, dans les limites de leurs compétences, à coordonner leurs efforts pour atteindre les buts fixés par la législation fédérale et cantonale sur l’aménagement du territoire. 2 Elles tiennent compte, d’une part, des données naturelles et géographiques propres au canton de Genève, ainsi que des besoins spécifiques de sa population et de son économie et, d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions fédérales et les besoins du canton, il en est également tenu compte. 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale. 4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’urbanisme (60) (ci-après : département) est chargé de l’application de la présente loi.
 
 ### Titre II(35) Planification directrice
 
@@ -101,9 +101,9 @@ Objet 1 Le plan directeur localisé fixe les orientations futures de l’aménag
 
 - a) les zones ordinaires;
 - b) les zones de développement;
-- c) les zones protégées. Zones ordinaires 3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent. Zones de développement
+- c) les zones protégées. Zones ordinaires
 
-4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. Le Grand Conseil peut créer des zones de développement vouées à des affectations spécifiques qui précisent celles visées aux articles 19, 30 et 30A ou au besoin s’en écartent. A l’intérieur de ces périmètres, le Conseil d’Etat peut, en vue de la délivrance d’une autorisation de construire, autoriser le département à faire application des normes résultant de la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue.(58) Zones protégées 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du caractère architectural des quartiers et localités considérés.
+3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent. Zones de développement 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. Le Grand Conseil peut créer des zones de développement vouées à des affectations spécifiques qui précisent celles visées aux articles 19, 30 et 30A ou au besoin s’en écartent. A l’intérieur de ces périmètres, le Conseil d’Etat peut, en vue de la délivrance d’une autorisation de construire, autoriser le département à faire application des normes résultant de la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue.(58) Zones protégées 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du caractère architectural des quartiers et localités considérés.
 
 #### Art. 13(24) Autres plans d’affectation <a id="art-13"></a>
 
@@ -373,7 +373,7 @@ Au cas où, postérieurement à la décision de taxation, l’un des éléments 
 
 ##### Art. 30M(51) Hypothèque légale <a id="art-30m"></a>
 
-1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier. 2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département des constructions et des technologies de l’information, accompagnée du bordereau de taxation. 3 L'hypothèque est radiée d'office au paiement complet de la taxe.
+1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier. 2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (60), accompagnée du bordereau de taxation. 3 L'hypothèque est radiée d'office au paiement complet de la taxe.
 
 ##### Art. 30N(51) Recouvrement <a id="art-30n"></a>
 
@@ -491,3 +491,4 @@ Modifications et commentaire :
 | 57. n.t. : 26/1 | 16.03.2012 | 12.05.2012 |
 | 58. n.t. : 12/4 | 11.05.2012 | 28.07.2012 |
 | 59. n.t. : rectification selon 7C/1, B 2 05 (35A) | 15.05.2012 | 15.05.2012 |
+| 60. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2) | 03.09.2012 | 03.09.2012 |

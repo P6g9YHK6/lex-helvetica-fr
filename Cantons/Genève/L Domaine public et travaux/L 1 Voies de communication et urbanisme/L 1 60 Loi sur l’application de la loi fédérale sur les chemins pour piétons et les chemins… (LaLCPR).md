@@ -4,7 +4,7 @@ nr: "L 1 60"
 title: "Loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 short: "LaLCPR"
 link: "https://www.lexfind.ch/fe/de/tol/31136"
-version_date: "2011-01-01"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2004-05-29"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 4 décembre 1998
 
 (Entrée en vigueur : 6 février 1999)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 4 octobre 1985; vu l’ordonnance sur les chemins pour piétons et les chemins de randonnée pédestre, du 26 novembre 1986, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 4 octobre 1985; vu l’ordonnance fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 26 novembre 1986, décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ### Art. 2 Autorité compétente <a id="art-2"></a>
 
-Le département de l’intérieur et de la mobilité(3) (ci-après : département) est chargé de l’application de la présente loi.
+Le département de l’intérieur, de la mobilité et de l’environnement(5) (ci‑après : département) est chargé de l’application de la présente loi.
 
 ### Art. 3 Définitions <a id="art-3"></a>
 
@@ -88,7 +88,7 @@ Le département de l’intérieur et de la mobilité(3) (ci-après : départemen
 
 #### Art. 14 Effets juridiques <a id="art-14"></a>
 
-1 Les plans localisés de chemin pédestre, fixant le tracé d’un chemin pour piétons ou de randonnée pédestre, ont force obligatoire pour chacun. 2 Les chemins pour piétons ou de randonnée pédestre, à créer ou dont l’accès n’est pas garanti au public, figurant dans un plan localisé de chemin pédestre ou un autre plan d’affectation au sens de l’article 13 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont déclarés d’utilité publique et leur établissement, maintien et remplacement peuvent être assurés par voie d’expropriation selon la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. Lorsque la commune concernée entend exercer son droit d’expropriation, elle soumet le projet d’expropriation au département des constructions et des technologies de l'information(2) qui procède conformément aux articles 32 et suivants de cette loi. 3 L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, est applicable. (1) 4 Les restrictions à la propriété foncière en faveur du public peuvent faire l’objet de mentions au registre foncier à la demande du département des constructions et des technologies de l'information.(2)
+1 Les plans localisés de chemin pédestre, fixant le tracé d’un chemin pour piétons ou de randonnée pédestre, ont force obligatoire pour chacun. 2 Les chemins pour piétons ou de randonnée pédestre, à créer ou dont l’accès n’est pas garanti au public, figurant dans un plan localisé de chemin pédestre ou un autre plan d’affectation au sens de l’article 13 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont déclarés d’utilité publique et leur établissement, maintien et remplacement peuvent être assurés par voie d’expropriation selon la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. Lorsque la commune concernée entend exercer son droit d’expropriation, elle soumet le projet d’expropriation au département de l’urbanisme(5) qui procède conformément aux articles 32 et suivants de cette loi. 3 L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, est applicable. (1) 4 Les restrictions à la propriété foncière en faveur du public peuvent faire l’objet de mentions au registre foncier à la demande du département de l’urbanisme (5).
 
 ## Titre III Réalisation, entretien, signalisation des chemins, coordination avec les mesures de circulation et remplacement
 
@@ -124,6 +124,7 @@ Modifications :
 
 | 1. n.t. : 14/3 | 01.04.2004 | 29.05.2004 |
 |---|---|---|
-| 2. n.t. : rectification selon 7C/1, B 2 05 (2, 14, 16) | 30.05.2006 | 30.05.2006 |
+| 2. n.t. : rectification selon 7C/1, B 2 05 (2, 14/2, 14/4, 16) | 30.05.2006 | 30.05.2006 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (2) | 18.05.2010 | 18.05.2010 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (13/2) | 01.01.2011 | 01.01.2011 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (2, 14/2, 14/4) | 03.09.2012 | 03.09.2012 |
