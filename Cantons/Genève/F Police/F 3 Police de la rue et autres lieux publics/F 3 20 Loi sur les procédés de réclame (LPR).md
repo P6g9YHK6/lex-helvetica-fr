@@ -4,7 +4,7 @@ nr: "F 3 20"
 title: "Loi sur les procédés de réclame"
 short: "LPR"
 link: "https://www.lexfind.ch/fe/de/tol/31230"
-version_date: "2011-01-01"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2000-10-20"
 source_format: "pdf"
@@ -53,7 +53,7 @@ L’apposition, l’installation, l’utilisation ou la modification d’un proc
 
 ### Art. 6 Sécurité routière et signalisation <a id="art-6"></a>
 
-1 Tout procédé de réclame doit être placé de manière à ne pas masquer ou limiter la perception de plaques indicatrices de rue, numéros de bâtiment, signaux routiers, plaques de signalisation, et à ne pas gêner la pose éventuelle de toute nouvelle signalisation. 2 Sont réservées les dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, et ses ordonnances d’application. 3 La commune peut solliciter un préavis du département de la sécurité, de la police et de l’environnement (6) pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la signalisation. 4 Dans tous les cas la commune notifie sa décision au département de la sécurité, de la police et de l’environnement (6), qui a qualité pour recourir.
+1 Tout procédé de réclame doit être placé de manière à ne pas masquer ou limiter la perception de plaques indicatrices de rue, numéros de bâtiment, signaux routiers, plaques de signalisation, et à ne pas gêner la pose éventuelle de toute nouvelle signalisation. 2 Sont réservées les dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, et ses ordonnances d’application. 3 La commune peut solliciter un préavis du département de la sécurité (9) pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la signalisation. 4 Dans tous les cas, la commune notifie sa décision au département de la sécurité (9), qui a qualité pour recourir.
 
 ### Art. 7 Protection du patrimoine et des sites <a id="art-7"></a>
 
@@ -62,7 +62,7 @@ L’apposition, l’installation, l’utilisation ou la modification d’un proc
 - b) immeubles situés dans les zones protégées et à protéger mentionnées aux articles 28 et 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, ainsi que dans la zone agricole et la zone des bois et forêts au sens des articles 20 et 23 de ladite loi;
 - c) immeubles situés dans les périmètres délimités par les règlements spéciaux au sens de l’article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
-2 Si malgré un préavis défavorable, la commune approuve la demande d’autorisation, elle notifie sa décision au département des constructions et des technologies de l’information (1), qui a qualité pour recourir. 3 Demeurent réservées les prescriptions particulières en matière de procédés de réclame figurant dans les plans de site et leurs règlements ou dans les règlements spéciaux édictés en application de l’article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+2 Si malgré un préavis défavorable, la commune approuve la demande d’autorisation, elle notifie sa décision au département de l’urbanisme (9), qui a qualité pour recourir. 3 Demeurent réservées les prescriptions particulières en matière de procédés de réclame figurant dans les plans de site et leurs règlements ou dans les règlements spéciaux édictés en application de l’article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
 ### Art. 8 Procédés interdits du fait de l’emplacement ou du support utilisé <a id="art-8"></a>
 
@@ -235,7 +235,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Art. 42 Dispositions transitoires <a id="art-42"></a>
 
-1 Les procédés de réclame installés selon la législation antérieure, mais non conformes à la présente loi, doivent être supprimés dans un délai maximum de deux ans, sous réserve de l’obtention d’une autorisation. 2 Les procédés de réclame non conformes à la présente loi, mais au bénéfice d’un contrat d’une durée supérieure à deux ans au moment de l’adoption de la présente loi peuvent être maintenus jusqu’à l’échéance du contrat, mais pour cinq ans au plus.
+1 Les procédés de réclame installés selon la législation antérieure, mais non conformes à la présente loi, doivent être supprimés dans un délai maximum de 2 ans, sous réserve de l’obtention d’une autorisation. 2 Les procédés de réclame non conformes à la présente loi, mais au bénéfice d’un contrat d’une durée supérieure à 2 ans au moment de l’adoption de la présente loi peuvent être maintenus jusqu’à l’échéance du contrat, mais pour 5 ans au plus.
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -245,7 +245,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 Modifications :
 
-| 1. n.t. : rectification selon 7C/1, B 2 05 (6, 7) | 28.02.2006 | 28.02.2006 |
+| 1. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2) | 28.02.2006 | 28.02.2006 |
 |---|---|---|
 | 2. n. : 23A, 29/2; | 11.03.2007 | 12.04.2007 |
 
@@ -258,3 +258,4 @@ n.t. : 23/2, 32, 34/1, 35, 36
 | 6. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4) | 18.05.2010 | 18.05.2010 |
 | 7. a. : 39 | 26.09.2010 | 01.01.2011 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (38) | 01.01.2011 | 01.01.2011 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2) | 03.09.2012 | 03.09.2012 |
