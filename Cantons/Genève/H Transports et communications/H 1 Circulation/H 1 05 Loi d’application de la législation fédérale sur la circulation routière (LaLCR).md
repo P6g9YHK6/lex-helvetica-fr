@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2012-05-23"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -32,7 +32,7 @@ La présente loi régit l’application de la loi fédérale sur la circulation 
 
 #### Art. 2 Autorité compétente <a id="art-2"></a>
 
-1 Le département de l’intérieur et de la mobilité(19) (ci-après : département) est compétent en matière de gestion de la circulation, notamment pour interdire, restreindre ou régler la circulation sur certaines routes. 2 La compétence de la police ou du Département fédéral de justice et police stipulée par la législation fédérale est réservée.
+1 Le département de l’intérieur, de la mobilité et de l’environnement(22) (ci‑après : département) est compétent en matière de gestion de la circulation, notamment pour interdire, restreindre ou régler la circulation sur certaines routes. 2 La compétence de la police ou du Département fédéral de justice et police stipulée par la législation fédérale est réservée.
 
 ### Section 2 Réglementation locale du trafic
 
@@ -98,7 +98,7 @@ La signalisation routière placée pour des tiers, en particulier les indicateur
 
 ### Art. 9(17) Compétence <a id="art-9"></a>
 
-Le département de la sécurité, de la police et de l’environnement (19) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre autorité.
+Le département de la sécurité(22) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre autorité.
 
 ### Art. 9A(8) Obligation de renseigner <a id="art-9a"></a>
 
@@ -121,7 +121,7 @@ Le département de la sécurité, de la police et de l’environnement (19) pren
 
 ### Art. 12 Gendarmerie <a id="art-12"></a>
 
-1 La gendarmerie est compétente pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9) Contrôleurs du stationnement et autres agents en uniforme 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d’ordre. Il en est de même pour les autres agents du corps de police dotés de pouvoirs d’autorité et portant l’uniforme. Le Conseil d’Etat désigne dans le règlement d’exécution les catégories d’agents en uniforme habilités à infliger les amendes d’ordre; il fixe les prescriptions que ces agents ainsi que les contrôleurs du stationnement sont habilités à faire appliquer.(9) Agents de la police municipale et contrôleurs municipaux du stationnement 3 Les agents de la police municipale et les contrôleurs municipaux du stationnement sont également compétents pour infliger des amendes d'ordre, dans les limites fixées par la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, et ses dispositions d'exécution.(17) Fondation des parkings 4 Les employés de la Fondation des parkings, dûment assermentés et dans les limites fixées par convention entre le Conseil d’Etat et ladite fondation, sont également compétents pour infliger des amendes d’ordre, en matière de stationnement.(10) Coordination 5 Une commission présidée par un représentant du département de la sécurité, de la police et de l’environnement (19) et composée d’un responsable de chacun des corps d’agents habilités à infliger des amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
+1 La gendarmerie est compétente pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9) Contrôleurs du stationnement et autres agents en uniforme 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d’ordre. Il en est de même pour les autres agents du corps de police dotés de pouvoirs d’autorité et portant l’uniforme. Le Conseil d’Etat désigne dans le règlement d’exécution les catégories d’agents en uniforme habilités à infliger les amendes d’ordre; il fixe les prescriptions que ces agents ainsi que les contrôleurs du stationnement sont habilités à faire appliquer.(9) Agents de la police municipale et contrôleurs municipaux du stationnement 3 Les agents de la police municipale et les contrôleurs municipaux du stationnement sont également compétents pour infliger des amendes d'ordre, dans les limites fixées par la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, et ses dispositions d'exécution.(17) Fondation des parkings 4 Les employés de la Fondation des parkings, dûment assermentés et dans les limites fixées par convention entre le Conseil d’Etat et ladite fondation, sont également compétents pour infliger des amendes d’ordre, en matière de stationnement.(10) Coordination 5 Une commission présidée par un représentant du département de la sécurité (22) et composée d’un responsable de chacun des corps d’agents habilités à infliger des amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
 
 ## Chapitre V Organismes consultatifs
 
@@ -129,7 +129,7 @@ Le département de la sécurité, de la police et de l’environnement (19) pren
 
 #### Art. 13 Composition <a id="art-13"></a>
 
-Le groupe de travail interdépartemental est composé de représentants désignés par les départements de l’intérieur et de la mobilité (19), des constructions et des technologies de l’information(13) et de la sécurité, de la police et de l’environnement (19), la Ville de Genève et les Transports publics genevois. Il peut s’adjoindre d’autres personnes, en particulier des représentants d’autres communes.
+Le groupe de travail interdépartemental est composé de représentants désignés par les départements de l’intérieur, de la mobilité et de l’environnement (22), de l’urbanisme(22) et de la sécurité(22), la Ville de Genève et les Transports publics genevois. Il peut s’adjoindre d’autres personnes, en particulier des représentants d’autres communes.
 
 #### Art. 14 Rôle <a id="art-14"></a>
 
@@ -210,3 +210,6 @@ Modifications et commentaire :
 | 21. n. : (d. : section 3 du chap. II >> section 4 du chap. II) section 3 du chap. II, | 22.03.2012 | 23.05.2012 |
 
 (d. : 7 >> 7C) 7, ( d. : 7A >> 7D) 7A, 7B
+
+| 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 9, 12/5, 13) | 03.09.2012 | 03.09.2012 |
+|---|---|---|
