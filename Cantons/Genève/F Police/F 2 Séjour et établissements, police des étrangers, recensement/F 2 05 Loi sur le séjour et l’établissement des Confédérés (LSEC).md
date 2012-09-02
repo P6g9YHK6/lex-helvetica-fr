@@ -4,7 +4,7 @@ nr: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 short: "LSEC"
 link: "https://www.lexfind.ch/fe/de/tol/30906"
-version_date: "2011-01-01"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -43,7 +43,7 @@ Sont dispensés de l'obligation de s'annoncer :
 
 ## Art. 4 Office cantonal de la population <a id="art-4"></a>
 
-1 Le département de la sécurité, de la police et de l’environnement (3), par l'office cantonal de la population, est l'autorité supérieure de surveillance. 2 L'office agit par voie de directives et d'instructions particulières. 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes. 4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
+1 Le département de la sécurité(4), par l'office cantonal de la population, est l'autorité supérieure de surveillance. 2 L'office agit par voie de directives et d'instructions particulières. 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes. 4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
 
 - a) de veiller à ce que toutes les personnes concernées remplissent les obligations que leur impose la présente loi;
 - b) de procéder aux contrôles nécessaires;
@@ -90,7 +90,7 @@ Les certificats de domicile, de séjour et professionnels sont personnels; un ce
 - b) celui qui refuse de fournir aux communes ou à l'office les renseignements utiles pour déterminer son statut ou leur fournit des renseignements inexacts ou erronés;
 - c) celui qui omet de demander le renouvellement de son certificat de séjour, alors qu'il avait l'obligation de le faire;
 - d) celui qui ne communique pas aux communes ou à l'office un changement d'adresse;
-- e) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante. 2 Le département de la sécurité, de la police et de l’environnement (3) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (2)
+- e) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante. 2 Le département de la sécurité(4) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (2)
 
 ## Art. 13 Dispositions d'exécution et émoluments <a id="art-13"></a>
 
@@ -102,7 +102,7 @@ La loi sur le séjour et l'établissement des Confédérés, du 16 septembre 198
 
 ## Art. 15 Evaluation <a id="art-15"></a>
 
-Le Conseil d'Etat, en collaboration avec l'Association des communes genevoises, établit une évaluation deux ans après l'entrée en vigueur de la présente loi et adresse un rapport au Grand Conseil.
+Le Conseil d'Etat, en collaboration avec l'Association des communes genevoises, établit une évaluation 2 ans après l'entrée en vigueur de la présente loi et adresse un rapport au Grand Conseil.
 
 ## Art. 16 Entrée en vigueur <a id="art-16"></a>
 
@@ -120,3 +120,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 12/3 | 27.08.2009 | 01.01.2011 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2) | 18.05.2010 | 18.05.2010 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2) | 03.09.2012 | 03.09.2012 |
