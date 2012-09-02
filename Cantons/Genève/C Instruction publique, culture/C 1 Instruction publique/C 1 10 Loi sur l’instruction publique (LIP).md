@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2012-06-01"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -185,7 +185,7 @@ Les parents, les tuteurs et les tiers chez qui demeurent les enfants sont tenus,
 
 #### Art. 14A(49) Ecole privée : autorisation préalable <a id="art-14a"></a>
 
-1 L’exploitation d’une école privée, pour quelque enseignement que ce soit, ainsi que l’organisation de cours par correspondance, doivent faire l’objet d’une autorisation préalable du département. 2 Cette autorisation, qui n’est accordée que si l’enseignement projeté et les conditions dans lesquelles il doit être donné ne sont pas contraires à l’ordre public, aux bonnes moeurs et à l’hygiène, est révocable en tout temps. 3 Le règlement fixe la procédure et les conditions de l’autorisation.
+1 L’exploitation d’une école privée, pour quelque enseignement que ce soit, ainsi que l’organisation de cours par correspondance doivent faire l’objet d’une autorisation préalable du département. 2 Cette autorisation, qui n’est accordée que si l’enseignement projeté et les conditions dans lesquelles il doit être donné ne sont pas contraires à l’ordre public, aux bonnes moeurs et à l’hygiène, est révocable en tout temps. 3 Le règlement fixe la procédure et les conditions de l’autorisation.
 
 #### Art. 15(49) Instruction obligatoire <a id="art-15"></a>
 
@@ -218,7 +218,7 @@ L’enseignement religieux donné dans les locaux scolaires est facultatif. Il e
 
 #### Art. 19(21) Cours agricoles(47) <a id="art-19"></a>
 
-Le département de l’intérieur et de la mobilité(125) peut organiser des cours agricoles.
+Le département de l’intérieur, de la mobilité et de l’environnement(133) peut organiser des cours agricoles.
 
 #### Art. 20(47) Education routière <a id="art-20"></a>
 
@@ -232,7 +232,7 @@ Le département de l’intérieur et de la mobilité(125) peut organiser des cou
 - b) la directrice générale ou le directeur général de l’enseignement primaire ou sa représentante ou son représentant;
 - c) la directrice générale ou le directeur général de l’enseignement secondaire I ou sa représentante ou son représentant;
 - d) 4 membres du corps enseignant, soit 2 appartenant à l’enseignement primaire, 1 à l’enseignement secondaire I, et 1 à l’enseignement secondaire II, chaque corps enseignant désignant son délégué;
-- e) 4 représentantes ou représentants du département de la sécurité, de la police et de l’environnement;
+- e) 4 représentantes ou représentants du département de la sécurité (133);
 - f) 1 représentante ou 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 - g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
 - h) 3 représentantes ou représentants des associations de parents à raison de : 1° 1 parent d’élève du degré primaire, 2° 1 parent d’élève du degré secondaire I, 3° 1 parent d’élève du degré secondaire II. (132)
@@ -525,7 +525,7 @@ Les connaissances et compétences scolaires de chaque élève font l'objet d'une
 
 ##### Art. 54(119) Orientation <a id="art-54"></a>
 
-1 L'orientation des élèves est continue au cours des 3 années du cycle d'orientation. Elle est notamment assurée par une information scolaire et professionnelle adéquate dès lapremière année, l'observation directe, les notes scolaires, les épreuves communes, les tests de raisonnement, ainsi que par des entretiens avec l'élève et ses parents ou ses responsables légaux. 2 Une réorientation de l'élève d'un regroupement à un autre ou d'une section à une autre peut avoir lieu à la fin de chaque année ou au cours de celle-ci, aux conditions fixées par le règlement. 3 A l’issue de chacune des 3 périodes de l’année scolaire se tiennent des conseils d’orientation présidés par un membre de la direction de l'établissement et regroupant les maîtresses et maîtres qui enseignent aux élèves concernés et, en principe, également lesmembres de l’équipe médico-psycho-sociale qui les connaissent. 4 Les décisions d'orientation, y compris le redoublement, sont prises par la directriceou le directeur de l'établissement après consultation du conseil d'orientation et des responsables légaux de l'élève.
+1 L'orientation desélèvesest continue au cours des 3 années du cycle d'orientation. Elle est notamment assurée par une information scolaire et professionnelle adéquate dès la première année, l'observation directe, les notes scolaires, les épreuves communes, les tests de raisonnement, ainsi que par des entretiens avec l'élève et ses parents ou ses responsables légaux. 2 Une réorientation de l'élève d'un regroupement à un autre ou d'une section à une autre peut avoir lieu à la fin de chaque année ou au cours de celle-ci, aux conditions fixées par le règlement. 3 A l’issue de chacune des 3 périodes de l’année scolaire se tiennent des conseils d’orientation présidés par un membre de la direction de l'établissement et regroupant les maîtresses et maîtres qui enseignent aux élèves concernés et, en principe, également lesmembres de l’équipe médico-psycho-sociale qui les connaissent. 4 Les décisions d'orientation, y compris le redoublement, sont prises par la directriceou le directeur de l'établissement après consultation du conseil d'orientation et des responsables légaux de l'élève.
 
 ##### Art. 54A(119) Soutien pédagogique et passerelles <a id="art-54a"></a>
 
@@ -543,13 +543,13 @@ L'office pour l'orientation, la formation professionnelle et continue assure, pa
 
 ##### Art. 54D(119) Conditions <a id="art-54d"></a>
 
-1 Dans le cadre fixé par l'article 53F, les conditions de promotion à la fin de chaque année du cycle d'orientation et les tolérances par rapport à ces conditions sont définies par le règlement. 2 Les normes d'admission dans chacune des sections de l'année suivante sont définies par le règlement, sous réserve des dispositions suivantes :
+1 Dans le cadre fixé par l'article 53F, les conditions de promotionàla fin de chaque année du cycle d'orientation et les tolérances par rapport à ces conditions sont définies par le règlement. 2 Les normes d'admission dans chacune des sections de l'année suivante sont définies par le règlement, sous réserve des dispositions suivantes :
 
 - a) un élève promu peut demander à redoubler son année dans un autre regroupement ou dans une autre section, à condition qu'il n'ait pas déjà redoublé une année au cycle d'orientation;
 - b) un élève qui ne remplit pas les conditions de promotion peut être admis, au degré suivant, dans une section dont il remplit les normes d'admission;
 - c) un élève qui ne remplit pas les conditions de promotion peut demander à redoubler son année.
 
-3 Un élève ne peut redoubler qu'une fois au cours des 3 années du cycle d'orientation, à condition qu'il n'atteigne pas l'âge de 18 ans au cours de la dernière année du cycle d'orientation.
+3 Un élève ne peutredoubler qu'une fois au cours des 3 années du cycle d'orientation, à condition qu'il n'atteigne pas l'âge de 18 ans au cours de la dernière année du cycle d'orientation.
 
 #### Section 5(132) Transition entre le cycle d'orientation et le degré secondaire II
 
@@ -728,7 +728,7 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 
 #### Art. 120A(97) Secret de fonction <a id="art-120a"></a>
 
-1 Les membres du personnel de l’instruction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(128), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (131) 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2 du code pénal est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat chargé du département.
+1 Les membres du personnel de l’instruction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(128), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (131) 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat chargé du département.
 
 #### Art 120B(109) Protection de la personnalité <a id="art-120b"></a>
 
@@ -786,7 +786,7 @@ Afin de conserver la collaboration d'un membre de son personnel difficilement re
 
 #### Art. 129A(109) Résiliation des rapports de service pour motif fondé <a id="art-129a"></a>
 
-1 Le Conseil d'Etat peut, pour motif fondé, résilier les rapports de service d'un fonctionnaire ou d'une fonctionnaire. Il peut déléguer cette compétence à la conseillère ou au conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat. La décision est motivée. 2 L'autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein de l'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont définies par règlement. 3 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration scolaire, soit notamment en raison de :
+1 Le Conseil d'Etat peut, pour motif fondé, résilier les rapports de service d'un fonctionnaire ou d'une fonctionnaire. Il peut déléguer cette compétence à la conseillère ou au conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat. La décision est motivée. 2 L'autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement et de réinsertion professionnels et de rechercher si un autre poste au sein del'administration cantonale correspond aux capacités de l'intéressé. Les modalités sont définies par règlement. 3 Il y a motif fondé lorsque la continuation des rapports de service n'est plus compatible avec le bon fonctionnement de l'administration scolaire, soit notamment en raison de :
 
 - a) l'insuffisance des prestations;
 - b) l'inaptitude à remplir les exigences du poste;
@@ -1222,3 +1222,5 @@ Modifications :
 131\. n.t. : 120A/4 27.05.2011 27.09.2011
 
 132\. n. : 11A, 11B, 36 (note), 37 (note), 38 (note), 39 (note), 167; 10.06.2011 29.08.2011 n.t. : 3A/1, 3B, 4/f, 7, 7B, 7D/2, 7D/3a, 8A/1, 9, 11, 20/1, 20A/2, 20B/2 phr. 2, 20C/1, titre II, 21, 22, 23, 26, 27, 29, 34, 35, titre III, 44, 44A (note), 44A/1 phr. 1, 44A/1a, 44A/1b phr. 1, 45, 47, 49 (note), 49/1 phr. 1, 50/2a, 51, chap. II du titre III, 52, 53D, section 5 du chap. II du titre III, 55, 55A, chap. III du titre III, 56/2, 63/2, 74D, 74E/1, 74F/1, 143, 144; a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du titre II >> chap. II et III du titre II), 25
+
+133\. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e) 03.09.2012 03.09.2012
