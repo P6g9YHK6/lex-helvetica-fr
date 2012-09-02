@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2012-05-15"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -64,7 +64,7 @@ La classification des voies publiques peut être révisée en tout temps, mais d
 
 ##### Art. 5(16) Déclassement et désaffectation <a id="art-5"></a>
 
-1 Toute voie publique cantonale doublée par une autre voie publique cantonale peut être désaffectée par le Grand Conseil ou classée route communale. Dans ce dernier cas, la décision n’est prise qu’après consultation de la commune intéressée. 2 Toute voie publique communale doublée par une autre voie publique communale peut être désaffectée par la loi sur préavis de la commune intéressée et du département des constructions et des technologies de l'information(28) (ci-après : le département).
+1 Toute voie publique cantonale doublée par une autre voie publique cantonale peut être désaffectée par le Grand Conseil ou classée route communale. Dans ce dernier cas, la décision n’est prise qu’après consultation de la commune intéressée. 2 Toute voie publique communale doublée par une autre voie publique communale peut être désaffectée par la loi sur préavis de la commune intéressée et du département de l’urbanisme(37) (ci-après : département).
 
 ##### Art. 6 Droits des riverains <a id="art-6"></a>
 
@@ -176,7 +176,7 @@ Le département contrôle l’emploi des sommes allouées aux communes à titre 
 
 1 L'éclairage des voies publiques communales est à la charge des communes. 2 Les frais de signalisation des voies publiques communales sont à la charge de l'Etat, à l'exclusion des dépenses relatives :
 
-- a) à l'acquisition et à la pose des installations de signalisation verticale non lumineuse demandées par les communes; la fourniture et la pose de la signalisation doivent être confiées à des mandataires agréés par le département de l’intérieur et de la mobilité(32); l'entretien et le remplacement de ces installations sont à la charge de la collectivité publique qui en a assumé les frais de fourniture et de pose;
+- a) à l'acquisition et à la pose des installations de signalisation verticale non lumineuse demandées par les communes; la fourniture et la pose de la signalisation doivent être confiées à des mandataires agréés par le département de l’intérieur, de la mobilité et de l’environnement(37); l'entretien et le remplacement de ces installations sont à la charge de la collectivité publique qui en a assumé les frais de fourniture et de pose;
 - b) à l'entretien et à la consommation d'énergie des signaux éclairés et des bornes lumineuses;
 - c) au marquage des chaussées;
 - d) à l'établissement et à l'entretien des refuges.
@@ -430,7 +430,7 @@ Les clôtures, murs de soutènement et talus bordant la voie publique doivent ê
 
 #### Art. 75(16) Enlèvement d’arbres <a id="art-75"></a>
 
-L’enlèvement des arbres dont les racines empiètent sur le domaine public et provoquent une gêne peut être ordonné moyennant l’accord du département de l’intérieur et de la mobilité(32).
+L’enlèvement des arbres dont les racines empiètent sur le domaine public et provoquent une gêne peut être ordonné moyennant l’accord du département de l’intérieur, de la mobilité et de l’environnement(37).
 
 #### Art. 76 Taille des arbres et haies <a id="art-76"></a>
 
@@ -509,7 +509,7 @@ Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont soli
 
 #### Art. 90(16) Poursuites <a id="art-90"></a>
 
-1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions relatives aux participations aux frais d’établissement de trottoirs ou infligeant une amende ainsi que des bordereaux définitifs relatifs aux frais de travaux d’office, aux émoluments, aux taxes et redevances, sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. 2 Le recouvrement est poursuivi à la requête du conseiller d’Etat chargé du département des constructions et des technologies de l'information (28) et à la requête du maire pour les communes, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite. 3 Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur.
+1 Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions relatives aux participations aux frais d’établissement de trottoirs ou infligeant une amende ainsi que des bordereaux définitifs relatifs aux frais de travaux d’office, aux émoluments, aux taxes et redevances, sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. 2 Le recouvrement est poursuivi à la requête du conseiller d’Etat chargé du département (37) et à la requête du maire pour les communes, conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. 3 Les poursuites sont exercées dans le canton, quel que soit le domicile du débiteur.
 
 #### Art. 91 Hypothèque légale <a id="art-91"></a>
 
@@ -619,3 +619,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 | 34. n.t. : rectification selon 7C/1, B 2 05 (93/1) | 01.01.2011 | 01.01.2011 |
 | 35. n.t. : rectification selon 216A/3a, B 1 01 (13/2, 46/2, 68/2) | 22.09.2011 | 27.09.2011 |
 | 36. n.t. : rectification selon 7C/1, B 2 05 (13/2, 46/2, 68/2) | 15.05.2012 | 15.05.2012 |
+| 37. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75, 90/2) | 03.09.2012 | 03.09.2012 |

@@ -4,7 +4,7 @@ nr: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 short: "LFCA"
 link: "https://www.lexfind.ch/fe/de/tol/31105"
-version_date: "2012-05-12"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2002-07-27"
 source_format: "pdf"
@@ -98,7 +98,7 @@ Dans ce cas, le montant du chèque est calculé au prorata du nombre d'heures de
 
 ### Art. 10 Bénéficiaires <a id="art-10"></a>
 
-1 Le service des allocations d'études et d'apprentissage (ci-après : service) délivre un chèque annuel de formation :
+1 Le service des bourses et prêts d’études (11) (ci-après : service) délivre un chèque annuel de formation :
 
 - a) aux personnes majeures domiciliées et contribuables dans le canton depuis 1 an au moins au moment de la demande;
 - b) aux personnes majeures qui sont au bénéfice d'un permis de travailleur frontalier depuis 1 an au moins au moment de la demande;
@@ -169,3 +169,6 @@ Modifications :
 | 10. n. : 12/4; | 16.03.2012 | 12.05.2012 |
 
 n.t. : 4/1d, 9(note), 9/1, 9/3, 11, 12/1, 13/1; a. : 3/1a, 3/2, 4/1c
+
+| 11. n.t. : rectification selon 7C/1, B 2 05 (10/1 phr. 1) | 03.09.2012 | 03.09.2012 |
+|---|---|---|
