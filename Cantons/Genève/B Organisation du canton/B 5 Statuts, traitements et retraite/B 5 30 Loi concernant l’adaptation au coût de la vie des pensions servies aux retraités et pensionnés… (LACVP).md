@@ -4,7 +4,7 @@ nr: "B 5 30"
 title: "Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance"
 short: "LACVP"
 link: "https://www.lexfind.ch/fe/de/tol/30987"
-version_date: "2010-08-31"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 La présente loi s’applique aux retraités, pensionnés et ayants droit (ci-après : pensionnés) :
 
-- a) de l’Etat (y compris les anciens ouvriers du département des constructions et des technologies de l’information (3));
+- a) de l’Etat (y compris les anciens ouvriers du département de l’urbanisme (6));
 - b) de la caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève (CIA);
 - c) de la caisse de prévoyance des fonctionnaires de police et de la prison (CP);
 - d) de la caisse de prévoyance du personnel des établissements hospitaliers du canton de Genève (CEH);
@@ -82,8 +82,8 @@ pension de base)
 
 | 37% | — | — |
 |---|---|---|
-
-- 1) jusqu’à 24 615,40 F de pension de base : 260%
+| 8 | 1) jusqu’à 24 615,40 F de pension de base : |
+| 4 800 F | 260% |
 
 moins 18% de la pension de base
 
@@ -91,7 +91,10 @@ moins 18% de la pension de base
 
 1,5%
 
-9 et 10 255% moins 22% de la pension de base, jusqu’à 21 818 F
+| 9 et 10 | — | 4 800 F | 255% |
+|---|---|---|---|
+
+moins 22% de la pension de base, jusqu’à 21 818 F
 
 - b) Bénéficiaires de pensions de conjoint ou partenaire enregistré survivant (4)
 
@@ -203,6 +206,7 @@ Modifications :
 | 1. n.t. : 1/e | 09.11.1990 | 12.01.1991 |
 |---|---|---|
 | 2. n.t. : dénomination du département (1/a) | 28.04.1994 | 25.06.1994 |
-| 3. n.t. : rectification selon 7C/1, B 2 05 (1) | 28.02.2006 | 28.02.2006 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (1/a) | 28.02.2006 | 28.02.2006 |
 | 4. n.t. : 5/2b phr. 1 | 24.01.2008 | 01.07.2008 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (2) | 31.08.2010 | 31.08.2010 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (1/a) | 03.09.2012 | 03.09.2012 |

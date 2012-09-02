@@ -4,7 +4,7 @@ nr: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 short: "LaLEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31431"
-version_date: "2012-07-28"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ### Art. 1(3) Compétences(6) <a id="art-1"></a>
 
-1 Le département de la sécurité, de la police et de l’environnement (17) (ci‑après : département) est l’autorité cantonale de police des étrangers. 2 Il exerce à ce titre toutes les fonctions relatives à la police des étrangers qui ne sont pas dévolues à une autorité fédérale ou que la législation cantonale n'attribue pas à une autre autorité (art. 97 et 98 de la loi fédérale).(13) 3 Sont réservées les compétences du département de la solidarité et de l'emploi :
+1 Le département de la sécurité(22) (ci-après : département) est l’autorité cantonale de police des étrangers. 2 Il exerce à ce titre toutes les fonctions relatives à la police des étrangers qui ne sont pas dévolues à une autorité fédérale ou que la législation cantonale n'attribue pas à une autre autorité (art. 97 et 98 de la loi fédérale).(13) 3 Sont réservées les compétences du département de la solidarité et de l'emploi :
 
 - a) en matière de marché du travail;
 - b) relatives au contrôle du respect de la loi fédérale et de ses ordonnances d'exécution en matière d'exercice d'une activité économique;
@@ -205,3 +205,4 @@ n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/
 | 19. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/2, 10 (note), 10/1, 10/2) | 01.01.2011 | 01.01.2011 |
 | 20. n.t. : rectification selon 7C/1, B 2 05 (7/1b, 7/1d, 7/1e, 7/2d, 7/3, 7/4, 7A/3, 7B (note), 7B/1, 7B/2, 8 (note), 8/1, 8/2, 8/3, 8/4, 8/5, 9 (note), 9/1) | 21.02.2012 | 21.02.2012 |
 | 21. n.t. : 6/3, 7/1a, 7/2a | 10.05.2012 | 28.07.2012 |
+| 22. n.t. : rectification selon 7C/1, B 2 05 (1/1) | 03.09.2012 | 03.09.2012 |

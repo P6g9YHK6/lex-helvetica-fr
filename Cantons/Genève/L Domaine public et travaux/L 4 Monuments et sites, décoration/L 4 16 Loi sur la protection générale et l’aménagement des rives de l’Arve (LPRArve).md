@@ -4,7 +4,7 @@ nr: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 short: "LPRArve"
 link: "https://www.lexfind.ch/fe/de/tol/31479"
-version_date: "2008-11-11"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -58,7 +58,7 @@ Les restrictions du droit de propriété résultant de l’application de la pr�
 
 ## Art. 10 Recours <a id="art-10"></a>
 
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département des constructions et des technologies de l'information(2) prises en application de la présente loi et de ses dispositions d’exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département des constructions et des technologies de l'information. (2) Ont également qualité pour recourir les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude des questions relatives à l’aménagement du territoire et à la protection de l’environnement, des monuments, de la nature et des sites.
+1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département de l’urbanisme(4) prises en application de la présente loi et de ses dispositions d’exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’urbanisme (4). Ont également qualité pour recourir les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude des questions relatives à l’aménagement du territoire et à la protection de l’environnement, des monuments, de la nature et des sites.
 
 ## Art. 11 <a id="art-11"></a>
 
@@ -78,5 +78,6 @@ Modifications :
 
 | 1. n.t. : 5, 7 phr. 2, 8 | 20.05.1999 | 01.01.2000 |
 |---|---|---|
-| 2. n.t. : rectification selon 7C/1, B 2 05 (5, 7, 10) | 30.05.2006 | 30.05.2006 |
+| 2. n.t. : rectification selon 7C/1, B 2 05 (5, 7, 10/1) | 30.05.2006 | 30.05.2006 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (5, 7) | 11.11.2008 | 11.11.2008 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2) | 03.09.2012 | 03.09.2012 |
