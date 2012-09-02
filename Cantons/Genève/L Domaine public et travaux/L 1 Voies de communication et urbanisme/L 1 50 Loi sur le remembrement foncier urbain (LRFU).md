@@ -4,7 +4,7 @@ nr: "L 1 50"
 title: "Loi sur le remembrement foncier urbain"
 short: "LRFU"
 link: "https://www.lexfind.ch/fe/de/tol/31562"
-version_date: "2012-05-15"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -78,7 +78,7 @@ Dès l’ouverture de l’enquête publique ou, si elle n’a pas lieu, dès la 
 
 #### Art. 10 Mesure de sauvegarde <a id="art-10"></a>
 
-1 Lorsqu’une opération de remembrement foncier se révèle désirable, le département des constructions et des technologies de l'information (9) (ci‑après : département) peut refuser toute autorisation tant qu’un projet de remembrement foncier n’a pas été approuvé. 2 Dans ce cas, les intéressés peuvent eux-mêmes soumettre un projet de remembrement foncier au département, conformément aux dispositions de l’article 28.
+1 Lorsqu’une opération de remembrement foncier se révèle désirable, le département de l’urbanisme (14) (ci-après : département) peut refuser toute autorisation tant qu’un projet de remembrement foncier n’a pas été approuvé. 2 Dans ce cas, les intéressés peuvent eux-mêmes soumettre un projet de remembrement foncier au département, conformément aux dispositions de l’article 28.
 
 #### Art. 11 Actes préparatoires <a id="art-11"></a>
 
@@ -110,7 +110,7 @@ Les propriétaires qui reçoivent, en échange des immeubles qu’ils cèdent, d
 
 ##### Art. 16 Valeur d’échange <a id="art-16"></a>
 
-Des anciens immeubles 1 La valeur d’échange des anciens immeubles est fixée selon les règles de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933 (ci‑après : loi sur l’expropriation). 2 Toutefois, il n’est tenu compte ni de la possibilité d’utilisation plus lucrative résultant du plan d’aménagement joint au projet de remembrement, ni des servitudes qui ne donnent pas droit à indemnité.
+Des anciens immeubles 1 La valeur d’échange des anciens immeubles est fixée selon les règles de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933 (ci‑après : la loi sur l’expropriation). 2 Toutefois, il n’est tenu compte ni de la possibilité d’utilisation plus lucrative résultant du plan d’aménagement joint au projet de remembrement, ni des servitudes qui ne donnent pas droit à indemnité.
 
 ##### Art. 17 Des nouveaux immeubles <a id="art-17"></a>
 
@@ -762,3 +762,5 @@ Modifications :
 12\. n.t. : rectification selon 216A/3a, B 1 01 (35/1); 22.09.2011 27.09.2011 n.t. : rectification selon 7C/1, B 2 05 (paragraphe 1 de la section 2 du chap. II du titre II, 36 (note), 36/1, 37, 38/1, 39, 40, 65, 66/c, 78/2, 78/4, 79/2, 80, 81/1, 83, paragraphe 1 de la section 3 du chap. III du titre III, 84, 85/1, 86, 87/1, 116, 118/2) 27.09.2011 27.09.2011
 
 13\. n.t. : rectification selon 7C/1, B 2 05 (35/1) 15.05.2012 15.05.2012
+
+14\. n.t. : rectification selon 7C/1, B 2 05 (10/1) 03.09.2012 03.09.2012

@@ -4,7 +4,7 @@ nr: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 short: "LDTR"
 link: "https://www.lexfind.ch/fe/de/tol/31561"
-version_date: "2011-11-15"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -59,7 +59,7 @@ Transformation 1 Par transformation, on entend tous les travaux qui ont pour obj
 
 ### Art. 4 Compétence <a id="art-4"></a>
 
-Le département des constructions et des technologies de l’information (9) (ci‑après : département) est l’autorité compétente pour l’application de la présente loi.
+Le département de l’urbanisme(17) (ci-après : département) est l’autorité compétente pour l’application de la présente loi.
 
 ## Chapitre II Démolitions
 
@@ -336,7 +336,7 @@ Si les logements reconstruits ou rénovés bénéficient de prestations au sens 
 
 ### Art. 45(11) Recours au Tribunal administratif de première instance (15) <a id="art-45"></a>
 
-1 Les décisions prises et autorisations délivrées par le département en application de la présente loi doivent être publiées dans la Feuille d’avis officielle et sont susceptibles d’un recours, dans les 30 jours, auprès du Tribunal administratif de première instance(15). La publication mentionne l’application de la présente loi. 2 Les décisions prises par le département ou le Conseil d'Etat en vertu des articles 26 à 38 de la présente loi sont susceptibles d'un recours dans le délai de 30 jours auprès de la chambre administrative de la Cour de justice(15). Dans le cas d'application des articles 26 à 38 de la présente loi, le recours n'a pas d'effet suspensif, sauf s'il est restitué à la requête du recourant. Composition du Tribunal administratif de première instance 3 Pour les causes relevant de l’application de la présente loi, le Tribunal administratif de première instancesiège dans la composition d’un juge, qui le préside, et des juges assesseurs suivants :
+1 Les décisions prises et autorisations délivrées par le département en application de la présente loi doivent être publiées dans la Feuille d’avis officielle et sont susceptibles d’un recours, dans les 30 jours, auprès du Tribunal administratif de première instance(15). La publication mentionne l’application de la présente loi. 2 Les décisions prises par le département ou le Conseil d'Etat en vertu des articles 26 à 38 de la présente loi sont susceptibles d'un recours dans le délai de 30 jours auprès de la chambre administrative de la Cour de justice(15). Dans le cas d'application des articles 26 à 38 de la présente loi, le recours n'a pas d'effet suspensif, sauf s'il est restitué à la requête du recourant. Composition du Tribunal administratif de première instance 3 Pour les causes relevant de l’application de la présente loi, le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et des juges assesseurs suivants :
 
 - a) 1 architecte représentant les milieux professionnels de sa branche;
 - b) 1 représentant d’organisation de sauvegarde du patrimoine et de l’environnement;
@@ -400,3 +400,4 @@ n.t. : 6/3 paragraphe 4; a. : 9/5b, 9/5c
 |---|---|---|
 | 15. n.t. : rectification selon 7C/1, B 2 05 (45 (note), 45/1, 45/2, 45/5) | 01.01.2011 | 01.01.2011 |
 | 16. n.t. : rectification selon 7C/1, B 2 05 (38) | 15.11.2011 | 15.11.2011 |
+| 17. n.t. : rectification selon 7C/1, B 2 05 (4) | 03.09.2012 | 03.09.2012 |

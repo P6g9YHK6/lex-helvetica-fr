@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2011-07-01"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Autorité supérieure <a id="art-1"></a>
 
-Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité, de la police et de l’environnement (58) (ci‑après : département).
+Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité (62) (ci-après : département).
 
 ### Art. 2 Attributions du secrétaire général du département <a id="art-2"></a>
 
@@ -182,7 +182,7 @@ La décision écrite est immédiatement exécutoire nonobstant recours. L’arti
 
 #### Art. 22D(54) Droit à une décision <a id="art-22d"></a>
 
-1 Toute intervention de la police, sauf si elle est soumise au code de procédure pénale suisse, du 5 octobre 2007, peut faire l’objet d’une demande de décision écrite. 2 L'article 4A de la loi sur la procédure administrative, du 12 septembre 1985, est applicable. 3 La demande est formée auprès du département de la sécurité, de la police et de l’environnement. Celui-ci peut allouer une indemnité équitable au plaignant à titre de réparation.
+1 Toute intervention de la police, sauf si elle est soumise au code de procédure pénale suisse, du 5 octobre 2007, peut faire l’objet d’une demande de décision écrite. 2 L'article 4A de la loi sur la procédure administrative, du 12 septembre 1985, est applicable. 3 La demande est formée auprès du département (62). Celui-ci peut allouer une indemnité équitable au plaignant à titre de réparation.
 
 ### Chapitre V(28) Rétention policière
 
@@ -522,3 +522,4 @@ n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49; n.t. : 28
 
 | 61. n.t. : 28/1 | 15.04.2011 | 01.07.2011 |
 |---|---|---|
+| 62. n.t. : rectification selon 7C/1, B 2 05 (1, 22D/3) | 03.09.2012 | 03.09.2012 |

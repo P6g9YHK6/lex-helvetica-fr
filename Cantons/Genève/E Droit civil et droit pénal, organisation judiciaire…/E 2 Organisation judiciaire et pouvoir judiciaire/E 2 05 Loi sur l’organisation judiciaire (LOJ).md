@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2012-02-01"
+version_date: "2012-09-03"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -466,7 +466,7 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 #### Art. 56 Procédure <a id="art-56"></a>
 
-1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité, de la police et de l’environnement. 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité (11). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
 ### Titre VI Levée du secret de fonction
 
@@ -554,7 +554,7 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 
-- a) d’un représentant du département de la sécurité, de la police et de l’environnement, désigné par le Conseil d’Etat;
+- a) d’un représentant du département de la sécurité (11), désigné par le Conseil d’Etat;
 - b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 - c) de 4 médiateurs, désignés par le Conseil d’Etat.
 
@@ -1166,3 +1166,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 9\. a. : 134/3d 11.02.2011 01.02.2012
 
 10\. n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; 27.05.2011 27.09.2011 n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2e partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2 e partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2e partie, 129/2, 129/3, chap. IV du titre VIII de la 2 e partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3; a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5
+
+11\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 03.09.2012 03.09.2012
