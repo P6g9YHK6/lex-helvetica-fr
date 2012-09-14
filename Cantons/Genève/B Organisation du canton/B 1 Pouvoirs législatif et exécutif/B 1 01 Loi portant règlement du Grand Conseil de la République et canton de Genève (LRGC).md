@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2012-06-16"
+version_date: "2012-09-15"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -707,8 +707,8 @@ Le président rappelle à l’ordre le député, le conseiller d’Etat ou le fo
 - 11. Remarques sur la liste des objets en suspens devant le Grand Conseil
 - 12. Nomination des scrutateurs
 - 13. Elections et nominations de commissions
-- 14. Interpellations urgentes
-- 15. Réponses du Conseil d’Etat aux interpellations urgentes
+- 14. (102)
+- 15. (102)
 - 16. Projets de lois portant sur des aliénations de biens immobiliers par la Fondation de valorisation des actifs de la Banque cantonale de Genève et rapports de commission sur ces projets de lois.(47)
 - b) objets non traités lors de la précédente séance et objets nouveaux, ordonnés par département : (19) 1. Initiatives : – initiatives, – rapports de commissions sur les initiatives;
 - 2. Projets de lois : – projets de lois, – rapports de commissions sur les projets de lois;
@@ -1031,7 +1031,7 @@ Le bureau achemine la résolution adoptée par le Grand Conseil à son destinata
 
 #### Art. 156 Initiative en matière fédérale <a id="art-156"></a>
 
-Compétence 1 Le Grand Conseil exerce au nom du canton et concurremment avec le Conseil d’Etat les droits réservés par l’article 160, alinéa 1, de la constitution fédérale du 18 avril 1999. (39) Mode 2 Lorsque le Grand Conseil veut faire usage de ce droit, il adopte une résolution. Réserve 3 La voie de la motion est réservée.
+Compétence 1 Le Grand Conseil exerce au nom du canton et concurremment avec le Conseil d’Etat les droits réservés par l’article 160, alinéa 1, de la constitution fédérale, du 18 avril 1999. (39) Mode 2 Lorsque le Grand Conseil veut faire usage de ce droit, il adopte une résolution. Réserve 3 La voie de la motion est réservée.
 
 ### Chapitre X Interpellation
 
@@ -1064,43 +1064,31 @@ L’auteur d’une demande d’interpellation peut en tout temps la retirer.
 
 Le président peut donner la parole à un député qui estime avoir été pris à partie.
 
-#### Chapitre XA(19) Interpellation urgente
+#### Chapitre XA(102)
 
-##### Art. 162A(55) Définition <a id="art-162a"></a>
-
-L’interpellation urgente est une question posée par écrit au Conseil d’Etat sur un événement ou un objet d’actualité.
-
-##### Art. 162B(55) Forme <a id="art-162b"></a>
-
-1 L’interpellation est rédigée d’une manière concise et elle est signée par son auteur. Elle doit porter un titre et doit être remise au sautier le premier jour de la session, avant 19 h pour qu’elle soit enregistrée, numérotée et transmise au Conseil d’Etat. 2 Lors de la première séance du deuxième jour de session, les interpellations urgentes sont distribuées aux députés. Elles ne sont pas lues.
+#### [Art. 162A, 162B](102) <a id="art-162a"></a>
 
 ##### Art. 162C(55) <a id="art-162c"></a>
 
-##### Art. 162D(55) Réponse <a id="art-162d"></a>
-
-Le Conseil d’Etat, respectivement le conseiller d’Etat interpellé, répond par écrit, au plus tard lors de la session suivante.
-
-##### Art. 162E(55) Clôture <a id="art-162e"></a>
-
-Sitôt après la réponse du Conseil d’Etat, le président déclare l’interpellation urgente close.
+#### [Art. 162D, 162E] (102) <a id="art-162d"></a>
 
 ### Chapitre XI Question écrite
 
-#### Art. 163 Définition <a id="art-163"></a>
+#### Art. 163(102) Définition <a id="art-163"></a>
 
-La question est une demande de renseignement posée par écrit au Conseil d’Etat sur un objet déterminé d’intérêt général.
+1 La question écrite est une demande de renseignements adressée au Conseil d’Etat. Elle est soit ordinaire, soit urgente. 2 La question écrite ordinaire porte sur un objet déterminé d’intérêt général. 3 La question écrite urgente porte sur un événement ou un objet d’actualité.
 
-#### Art. 164 Forme de la question <a id="art-164"></a>
+#### Art. 164(102) Forme <a id="art-164"></a>
 
-La question, rédigée sur la formule ad hoc d’une manière concise, doit être signée par son auteur. Elle doit porter un titre et peut être succinctement motivée.
+1 La question écrite porte un titre et est signée; elle peut être succinctement motivée et ne comporte pas d’annexe. 2 Si elle contient plusieurs questions ou sous-questions, celles-ci doivent avoir un lien de connexité entre elles. 3 L’article 102, alinéa 2, s’applique par analogie.
 
-#### Art. 165 Procédure <a id="art-165"></a>
+#### Art. 165(102) Dépôt <a id="art-165"></a>
 
-1 La question peut être remise en tout temps au sautier. Le président donne connaissance du titre de celle-ci au Grand Conseil. 2 Elle est enregistrée et numérotée et le texte est ensuite transmis au Conseil d’Etat ainsi qu’aux chefs de groupes. 3 Le Conseil d’Etat doit répondre dans les 2 mois qui suivent le dépôt de la question. 4 Le texte de la question et de la réponse est envoyé en priorité à chaque député, puis inséré au Mémorial. 5 Le président donne connaissance au Grand Conseil du nom de l’auteur et du numéro des questions auxquelles le Conseil d’Etat a répondu.
+1 La question écrite doit être déposée le premier jour de la session, avant 19 h, pour être enregistrée, numérotée et transmise au Conseil d’Etat. 2 Lors de la première séance du deuxième jour de la session, les questions écrites sont distribuées aux députés et annoncées par le président. Elles ne sont pas lues. 3 L’auteur d’une question écrite peut en tout temps la retirer.
 
-#### Art. 166 Retrait <a id="art-166"></a>
+#### Art. 166(102) Réponse <a id="art-166"></a>
 
-L’auteur d’une question peut en tout temps la retirer.
+1 Le Conseil d’Etat répond par écrit à la question écrite urgente au plus tard lors de la session suivante et à la question écrite ordinaire au plus tard lors de la deuxième session qui suit son dépôt. 2 Les questions écrites accompagnées de la réponse sont remises aux députés lors de la première séance du deuxième jour de la session qui suit le dépôt de la réponse. Elles ne sont pas lues. 3 Les questions écrites sont ensuite insérées avec la réponse du Conseil d’Etat au Mémorial.
 
 ### Chapitre XII Pétition
 
@@ -1139,7 +1127,7 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 - c) dépôt pour information sur le bureau;
 - d) classement.(60)
 
-2 La proposition de classement qui n’est pas assortie d’un rapport de minorité ne donne pas lieu à un débat à moins que dix députés ne proposent l’un des trois autres modes de traitement de la pétition.(60) Rapport du Conseil d’Etat 3 Dans le cas de l’alinéa 1, lettre b, le Conseil d’Etat ou l’autorité compétente sont tenus de faire connaître au Grand Conseil, dans un délai de 6 mois à compter de la date de la décision de celui-ci, la suite qu’ils ont donnée à la pétition.(60) 4 Le Grand Conseil prend acte de ce rapport. (60) 5 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat ou à l’autorité compétente de lui fournir un rapport complémentaire. (60)
+2 La proposition de classement qui n’est pas assortie d’un rapport de minorité ne donne pas lieu à un débat à moins que 10 députés ne proposent l’un des trois autres modes de traitement de la pétition.(60) Rapport du Conseil d’Etat 3 Dans le cas de l’alinéa 1, lettre b, le Conseil d’Etat ou l’autorité compétente sont tenus de faire connaître au Grand Conseil, dans un délai de 6 mois à compter de la date de la décision de celui-ci, la suite qu’ils ont donnée à la pétition.(60) 4 Le Grand Conseil prend acte de ce rapport. (60) 5 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat ou à l’autorité compétente de lui fournir un rapport complémentaire. (60)
 
 ### Chapitre XIII Rapports divers
 
@@ -1291,7 +1279,7 @@ La présence aux séances est constatée par la signature des députés sur la f
 - a) l’auteur du projet ou de la proposition;
 - b) le président.
 
-2 Le projet ou la proposition ne peut faire l’objet que d’un seul rapport de majorité. 3 Les minorités peuvent désigner des rapporteurs. Les rapports de minorité doivent être annoncés en commission à l’issue du vote final et déposés dans le délai imparti par la commission. 4 La commission détermine l’ordre des rapports de minorité. 5 Les votes d’abstention ne peuvent donner lieu à un rapport
+2 Le projet ou la proposition ne peut faire l’objet que d’un seul rapport de majorité. 3 Les minorités peuvent désigner des rapporteurs. Les rapports de minorité doivent être annoncés en commission à l’issue du vote final et déposés dans le délai imparti par la commission. 4 La commission détermine l’ordre des rapports de minorité. 5 Les votes d’abstention ne peuvent donner lieu à un rapport .
 
 #### Art. 189(46) Procès-verbaux <a id="art-189"></a>
 
@@ -1330,7 +1318,7 @@ La présence aux séances est constatée par la signature des députés sur la f
 - b) une proposition de motion en un projet de loi ou une proposition de résolution;
 - c) une proposition de résolution en un projet de loi ou une proposition de motion.
 
-3 Au cours de ses travaux, la commission suit régulièrement l’évolution des affaires relatives à son domaine d’activité et, lorsqu’elle l’estime utile, peut faire rapport au Grand Conseil sur ses constations et ses conclusions notamment quant au suivi des mandats donnés par le Grand Conseil au Conseil d’Etat (art. 92 de la constitution).(28) 4 Au terme de ses travaux sur un objet qui lui a été soumis, la commission peut en outre adresser au Grand Conseil un projet de loi, une proposition de motion ou de résolution en complément de son rapport; dans ce cas, ces propositions comportent également le nom des députés qui les appuient.(47)
+3 Au cours de ses travaux, la commission suit régulièrement l’évolution des affaires relatives à son domaine d’activité et, lorsqu’elle l’estime utile, peut faire rapport au Grand Conseil sur ses constatations et ses conclusions notamment quant au suivi des mandats donnés par le Grand Conseil au Conseil d’Etat (art. 92 de la constitution).(28) 4 Au terme de ses travaux sur un objet qui lui a été soumis, la commission peut en outre adresser au Grand Conseil un projet de loi, une proposition de motion ou de résolution en complément de son rapport; dans ce cas, ces propositions comportent également le nom des députés qui les appuient.(47)
 
 #### Art. 191 Sous-commissions <a id="art-191"></a>
 
@@ -1368,9 +1356,9 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 1 Dès le début de la législature, le Grand Conseil nomme une commission de l’aménagement du canton composée de 15 membres. (28) 2 Cette commission examine :
 
-- a) les projets de loi portant sur la modification des limites de zones au sens des articles 15 et suivants de la loi d’application de la loi fédérale sur l’aménagement du territoire;
-- b) les motions demandant une modification des limites de zones en vertu de l’article 15 A de la loi d’application de la loi fédérale sur l’aménagement du territoire;
-- c) les oppositions formées par les communes au sens des articles 6 de la loi sur les zones de développement, 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités et 40 de la loi sur la protection des monuments, de la nature et des sites;
+- a) les projets de loi portant sur la modification des limites de zones au sens des articles 15 et suivants de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;
+- b) les motions demandant une modification des limites de zones en vertu de l’article 15A de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;
+- c) les oppositions formées par les communes au sens des articles 6 de la loi générale sur les zones de développement, du 29 juin 1957, 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et 40 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
 - d) les objets que le Grand Conseil décide de lui envoyer, touchant notamment l’urbanisme et l’aménagement du territoire. (28)
 
 #### Section 2 Commission de l’économie
@@ -1924,3 +1912,5 @@ Modifications :
 100\. n.t. : rectification selon 7C/1, B 2 05 (200B/2b) 21.02.2012 21.02.2012
 
 101\. n. : section 2A du chap. VII du titre III, 139; 20.04.2012 16.06.2012 n.t. : section 2 du chap. VII du titre III, 137, 138
+
+102\. n.t. : 163, 164, 165, 166; 29.06.2012 15.09.2012 a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E
