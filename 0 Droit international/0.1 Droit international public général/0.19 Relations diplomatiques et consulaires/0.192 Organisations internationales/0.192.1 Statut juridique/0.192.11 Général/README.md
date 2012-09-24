@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.192.110.01](0.192.110.01%20Convention%20sur%20la%20s%C3%A9curit%C3%A9%20du%20personnel%20des%20Nations%20Unies%20et%20du%20personnel%20associ%C3%A9%20%281994%29.md) | Convention du 9 décembre 1994 sur la sécurité du personnel des Nations Unies et du personnel associé |  | 2007-12-09 | 2012-03-15 ([RO 2012 1553](https://fedlex.data.admin.ch/eli/oc/2012/216)) |
 | [0.192.110.011](0.192.110.011%20Protocole%20facultatif%20relatif%20%C3%A0%20la%20Convention%20sur%20la%20s%C3%A9curit%C3%A9%20du%20personnel%20des%20Nations%20Unies%E2%80%A6%20%282005%29.md) | Protocole facultatif du 8 décembre 2005 relatif à la Convention sur la sécurité du personnel des Nations Unies et du personnel associé |  | 2010-08-19 | 2012-08-10 ([RO 2012 4493](https://fedlex.data.admin.ch/eli/oc/2012/528)) |
+| [0.192.110.02](0.192.110.02%20Convention%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20des%20Nations%20Unies%20%281946%29.md) | Convention du 13 février 1946 sur les privilèges et immunités des Nations Unies |  | 2012-09-25 | 2012-09-25 ([RO 2012 5683](https://fedlex.data.admin.ch/eli/oc/2012/663)) |
 | [0.192.110.127.32](0.192.110.127.32%20Accord%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20de%20l%27Agence%20internationale%20de%20l%27%C3%A9nergie%20atomique%20%281959%29.md) | Accord du 1<sup>er</sup> juillet 1959 sur les privilèges et immunités de l'Agence internationale de l'énergie atomique |  | 1969-09-16 | 2011-10-05 ([RO 2011 4883](https://fedlex.data.admin.ch/eli/oc/2011/694)) |
 | [0.192.110.3](0.192.110.3%20Accord%20g%C3%A9n%C3%A9ral%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20du%20Conseil%20de%20l%27Europe%20%281949%29.md) | Accord général du 2 septembre 1949 sur les privilèges et immunités du Conseil de l'Europe |  | 1965-11-29 | 2012-08-10 ([RO 1966 803](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
 | [0.192.110.31](0.192.110.31%20Protocole%20additionnel%20%C3%A0%20l%27accord%20g%C3%A9n%C3%A9ral%20sur%20les%20privil%C3%A8ges%20et%20immunit%C3%A9s%20du%20Conseil%20de%20l%27Europe%20%281952%29.md) | Protocole additionnel du 6 novembre 1952 à l'accord général sur les privilèges et immunités du Conseil de l'Europe |  | 1965-11-29 | 2006-06-22 ([RO 1966 803](https://fedlex.data.admin.ch/eli/oc/1966/777_803_795)) |
