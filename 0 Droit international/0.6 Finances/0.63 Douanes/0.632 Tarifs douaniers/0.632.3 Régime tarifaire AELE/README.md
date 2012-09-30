@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
+![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [0.632.313.211.1](0.632.313.211.1%20Arrangement%20sur%20le%20commerce%20de%20produits%20agricoles%20avec%20l%27%C3%89gypte%20%282007%29.md) | Arrangement du 27 janvier 2007 sur le commerce de produits agricoles entre la Suisse et l'Égypte (avec annexes) |  | 2007-08-01 | 2007-08-01 ([RO 2007 4579](https://fedlex.data.admin.ch/eli/oc/2007/645)) |
 | [0.632.314.161](0.632.314.161%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20Hong%20Kong%2C%20Chine%20%282011%29.md) | Accord du 21 juin 2011 de libre-échange entre les États de l'AELE et Hong Kong, Chine (avec annexes) |  | 2012-10-01 | 2012-10-01 ([RO 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
 | [0.632.314.161.1](0.632.314.161.1%20Accord%20agricole%20avec%20Hong%20Kong%2C%20Chine%20%282011%29.md) | Accord agricole du 21 juin 2011 entre la Confédération suisse et Hong Kong, Chine (avec annexes) |  | 2012-10-01 | 2012-10-01 ([RO 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
+| [0.632.314.161.2](0.632.314.161.2%20Accord%20sur%20les%20standards%20de%20travail%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20Hong%20Kong%2C%20Chine%20%282011%29.md) | Accord du 21 juin 2011 sur les standards de travail entre les États de l'AELE et Hong Kong, Chine |  | 2012-10-01 | 2012-10-01 ([RO 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
 | [0.632.314.451](0.632.314.451%20Adh%C3%A9sion%20de%20l%27Islande%20%C3%A0%20la%20convention%20instituant%20l%27Association%20europ%C3%A9enne%20de%20libre-%C3%A9change%20%281969%29.md) | Adhésion de l'Islande du 4 décembre 1969 à la convention instituant l'Association européenne de libre-échange |  | 1970-03-01 | 1970-03-01 ([RO 1970 247](https://fedlex.data.admin.ch/eli/oc/1970/243_247_251)) |
 | [0.632.314.452](0.632.314.452%20Accord%20avec%20l%27Islande%20sur%20l%27%C3%A9change%20de%20produits%20agricoles%2C%20de%20poissons%20et%20d%27autres%20produits%E2%80%A6%20%281981%29.md) | Accord du 26 novembre 1981 entre la Suisse et l'Islande sur l'échange de produits agricoles, de poissons et d'autres produits de la mer |  | 1982-07-21 | 1982-07-21 ([RO 1982 1490](https://fedlex.data.admin.ch/eli/oc/1982/1490_1490_1490)) |
 | [0.632.314.491](0.632.314.491%20Accord%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20Isra%C3%ABl%20%28avec%20prot.%2C%20conclusions%29.md) | Accord du 17 septembre 1992 entre les États de l'AELE et Israël (avec prot., conclusions) |  | 1993-07-01 | 2010-07-05 ([RO 1993 2476](https://fedlex.data.admin.ch/eli/oc/1993/2476_2476_2476)) |
