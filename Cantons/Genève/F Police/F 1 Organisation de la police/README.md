@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -38,6 +38,7 @@
 | [F 1 50.04](F%201%2050.04%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20int%C3%A9rieur%20de%20la%20prison%20et%20le%20statut%20des%20personnes%20incarc%C3%A9r%C3%A9es%20%28RRIP%29.md) | Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées | RRIP | 2005-08-06 | 2011-04-14 |
 | [F 1 50.06](F%201%2050.06%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99identification%20des%20d%C3%A9tenus%20%28RID%29.md) | Règlement relatif à l’identification des détenus | RID | 1994-01-01 | 2012-09-03 |
 | [F 1 50.08](F%201%2050.08%20R%C3%A8glement%20relatif%20aux%20%C3%A9tablissements%20ouverts%20ou%20ferm%C3%A9s%20d%E2%80%99ex%C3%A9cution%20des%20peines%20et%20des%20sanctions%E2%80%A6%20%28REPSD%29.md) | Règlement relatif aux établissements ouverts ou fermés d’exécution des peines et des sanctions disciplinaires | REPSD | 1996-06-06 | 2012-09-03 |
+| [F 1 50.09](F%201%2050.09%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20pour%20la%20direction%20et%20le%20personnel%20de%20surveillance%E2%80%A6%20%28RIED%29.md) | Règlement fixant les indemnités pour la direction et le personnel de surveillance des établissements de détention | RIED | 2012-10-01 | 2012-10-01 |
 | [F 1 50.16](F%201%2050.16%20R%C3%A8glement%20du%20quartier%20carc%C3%A9ral%20psychiatrique%20%28RQCP%29.md) | Règlement du quartier carcéral psychiatrique | RQCP | 1994-01-01 | 2012-09-03 |
 | [F 1 50.20](F%201%2050.20%20R%C3%A8glement%20du%20centre%20de%20socioth%C3%A9rapie%20%C2%AB%20La%20P%C3%A2querette%20%C2%BB%20%28RP%C3%A2querette%29.md) | Règlement du centre de sociothérapie « La Pâquerette » | RPâquerette | 1994-01-01 | 2012-09-03 |
 | [F 1 50.24](F%201%2050.24%20R%C3%A8glement%20du%20centre%20%C3%A9ducatif%20de%20d%C3%A9tention%20et%20d%27observation%20de%20la%20Clairi%C3%A8re%20%28RClairi%C3%A8re%29.md) | Règlement du centre éducatif de détention et d'observation de la Clairière | RClairière | 2004-11-11 | 2011-04-14 |
