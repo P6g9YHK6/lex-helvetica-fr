@@ -4,7 +4,7 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2012-02-29"
+version_date: "2012-10-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -154,7 +154,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Art. 23 Dispositions transitoires <a id="art-23"></a>
 
-1 Les commissions soumises à la loi concernant les membres des commissions officielles, du 24 septembre 1965, demeurent régies par l’ancien droit jusqu’au terme du mandat en cours au moment de l’entrée en vigueur de la présente loi. 2 Si le renouvellement des membres des commissions n’a pu avoir lieu au moment de l’expiration du mandat accompli en vertu de l’ancien droit, ledit mandat est prorogé de plein droit jusqu’à la désignation opérée en vertu de la présente loi. 3 Les commissions visées à l’alinéa 1 qui sortent du champ d’application de la présente loi se voient reconduites dans leur composition, sans nouvelle élection, jusqu’à l’entrée en vigueur de dispositions spéciales, avec effet rétroactif à l’échéance de leur mandat précédent, mais au plus pour une durée de 2 ans dès l’entrée en vigueur de la présente loi. Modification du 23 septembre 2011 4 Le délai de 2 ans visé à l’alinéa 3 est prorogé au 28 février 2012 pour les entités visées par cette disposition légale. (4) Modification du 24 février 2012 5 Le délai visé à l’alinéa 4 est prorogé à l’entrée en vigueur de la loi 10679, mais au plus tard au 30 septembre 2012. (5)
+1 Les commissions soumises à la loi concernant les membres des commissions officielles, du 24 septembre 1965, demeurent régies par l’ancien droit jusqu’au terme du mandat en cours au moment de l’entrée en vigueur de la présente loi. 2 Si le renouvellement des membres des commissions n’a pu avoir lieu au moment de l’expiration du mandat accompli en vertu de l’ancien droit, ledit mandat est prorogé de plein droit jusqu’à la désignation opérée en vertu de la présente loi. 3 Les commissions visées à l’alinéa 1 qui sortent du champ d’application de la présente loi se voient reconduites dans leur composition, sans nouvelle élection, jusqu’à l’entrée en vigueur de dispositions spéciales, avec effet rétroactif à l’échéance de leur mandat précédent, mais au plus pour une durée de 2 ans dès l’entrée en vigueur de la présente loi. Modification du 23 septembre 2011 4 Le délai de 2 ans visé à l’alinéa 3 est prorogé au 28 février 2012 pour les entités visées par cette disposition légale. (4) Modification du 24 février 2012 5 Le délai visé à l’alinéa 4 est prorogé à l’entrée en vigueur de la loi 10679, mais au plus tard au 30 septembre 2012. (5) Modification du 13 septembre 2012 6 Les organes des entités dont le mandat a été prorogé en application des alinéas 3 à 5 sont renouvelés. Le mandat issu de ce renouvellement dure du 1 er octobre 2012 au 31 mai 2014. Le mandat du conseil de la Fondation genevoise pour l'animation socioculturelle (FASe) et du conseil de la Fondation en faveur de la formation professionnelle et continue dure jusqu'au 31 mai 2014.(6) 7 L'alinéa 6 prime toute disposition légale contraire. (6)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -170,3 +170,4 @@ Modifications :
 | 3. n.t. : 8/1a, 11/5 | 27.05.2011 | 27.09.2011 |
 | 4. n. : 23/4 | 23.09.2011 | 22.11.2011 |
 | 5. n. : 23/5 | 24.02.2012 | 29.02.2012 |
+| 6. n. : 23/6, 23/7 | 13.09.2012 | 01.10.2012 |
