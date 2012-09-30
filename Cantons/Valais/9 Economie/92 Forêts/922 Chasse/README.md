@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [922.1](922.1%20Loi%20sur%20la%20chasse%20et%20la%20protection%20des%20mammif%C3%A8res%20et%20oiseaux%20sauvages%20%28Loi%20sur%20la%20chasse%2C%20LcChP%29.md) | Loi sur la chasse et la protection des mammifères et oiseaux sauvages | Loi sur la chasse, LcChP | 1996-05-01 | 1996-05-01 |
 | [922.100](922.100%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20chasse%20%28RexChP%29.md) | Règlement d'exécution de la loi sur la chasse | RexChP | 2002-07-15 | 2011-07-01 |
+| [922.150](922.150%20R%C3%A8glement%20sur%20l%27administration%20et%20l%27utilisation%20du%20fond%20cantonal%20relatif%20au%20financement%20des%20dommages%E2%80%A6.md) | Règlement sur l'administration et l'utilisation du fond cantonal relatif au financement des dommages causés par la faune sauvage |  | 2012-10-01 | 2012-10-01 |
