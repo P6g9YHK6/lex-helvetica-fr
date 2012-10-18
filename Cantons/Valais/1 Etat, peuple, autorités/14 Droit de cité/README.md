@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -17,6 +17,5 @@
 | [142.310](142.310%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9partition%20dans%20le%20canton%20des%20personnes%20relevant%20du%20droit%20d%27asile%20assign%C3%A9es%E2%80%A6.md) | Arrêté concernant la répartition dans le canton des personnes relevant du droit d'asile assignées par la Confédération |  | 2000-05-01 | 2000-05-01 |
 | [142.4](142.4%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20mesures%20de%20contrainte%20en%20mati%C3%A8re%20de%20droit%E2%80%A6%20%28LALMC%29.md) | Loi d'application de la loi fédérale sur les mesures de contrainte en matière de droit des étrangers | LALMC | 1997-07-15 | 2011-01-01 |
 | [142.400](142.400%20Ordonnance%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20mesures%E2%80%A6%20%28OLALMC%29.md) | Ordonnance d'exécution de la loi d'application de la loi fédérale sur les mesures de contrainte en matière de droit des étrangers | OLALMC | 1997-07-15 | 1997-07-15 |
-| [143.100](143.100%20R%C3%A8glement%20concernant%20la%20d%C3%A9livrance%20des%20actes%20d%27origine.md) | Règlement concernant la délivrance des actes d'origine |  | 1996-03-06 | 1996-03-06 |
 | [143.102](143.102%20Arr%C3%AAt%C3%A9%20concernant%20la%20carte%20de%20l%C3%A9gitimation%20pour%20le%20retrait%20de%20billets%20d%27indig%C3%A8ne.md) | Arrêté concernant la carte de légitimation pour le retrait de billets d'indigène |  | 1994-12-01 | 1994-12-01 |
 | [143.300](143.300%20Ordonnance%20d%27application%20sur%20les%20documents%20d%27identit%C3%A9.md) | Ordonnance d'application sur les documents d'identité |  | 2003-01-01 | 2010-03-01 |
