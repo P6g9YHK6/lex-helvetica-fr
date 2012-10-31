@@ -2,12 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [510.10](510.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27arm%C3%A9e%20et%20l%27administration%20militaire%20%28Loi%20sur%20l%27arm%C3%A9e%2C%20LAAM%29.md) | Loi fédérale du 3 février 1995 sur l'armée et l'administration militaire (Loi sur l'armée, LAAM) | LAAM | 1996-01-01 | 2011-01-01 ([RO 2010 6015](https://fedlex.data.admin.ch/eli/oc/2010/869)) |
-| [510.102](510.102%20Ordonnance%20sur%20l%27escadre%20de%20surveillance%20%28O%20esca%20surv%29.md) | Ordonnance du 29 octobre 2003 sur l'escadre de surveillance (O esca surv) | O esca sur | 2004-01-01 | 2004-01-01 ([RO 2003 3995](https://fedlex.data.admin.ch/eli/oc/2003/579)) |
 | [510.107.0](510.107.0%20R%C3%A8glement%20de%20service%20de%20l%27arm%C3%A9e%20%28RSA%29.md) | Règlement de service de l'armée du 22 juin 1994 (RSA) | RSA | 1995-01-01 | 2012-07-01 ([RO 2012 3415](https://fedlex.data.admin.ch/eli/oc/2012/383)) |
