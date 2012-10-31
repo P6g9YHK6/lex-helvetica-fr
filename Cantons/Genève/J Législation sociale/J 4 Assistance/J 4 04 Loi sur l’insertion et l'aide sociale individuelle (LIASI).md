@@ -4,7 +4,7 @@ nr: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 short: "LIASI"
 link: "https://www.lexfind.ch/fe/de/tol/31759"
-version_date: "2012-02-01"
+version_date: "2012-11-01"
 type: "Loi"
 in_force_since: "2007-06-19"
 source_format: "pdf"
@@ -36,7 +36,13 @@ Les prestations de l'aide sociale individuelle sont les suivantes :
 
 ### Art. 3 Organes d'exécution <a id="art-3"></a>
 
-1 L'Hospice général est l'organe d'exécution de la présente loi sous la surveillance du département de la solidarité et de l'emploi (ci-après : département). 2 Le service des prestations complémentaires (2) gère et verse, pour le compte de l'Hospice général, les prestations d'aide sociale pour les personnes en âge AVS ou au bénéfice d’une rente AI qui séjournent durablement dans un établissement médico-social ou dans un établissement accueillant des personnes handicapées. Les modalités de la gestion et les conditions spécifiques de l’aide financière font l’objet d’un règlement du Conseil d’Etat. 3 Le département peut désigner d’autres organes d’exécution.
+1 L'Hospice général est l'organe d'exécution de la présente loi sous la surveillance du département de la solidarité et de l'emploi (ci-après : département). 2 Le service des prestations complémentaires gère et verse les prestations d'aide sociale pour les personnes :
+
+- a) en âge AVS;
+- b) au bénéfice d'une rente de l'assurance-invalidité, au sens de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959;
+- c) au bénéfice de prestations complémentaires familiales.(7)
+
+3 Le département peut désigner d’autres organes d’exécution.
 
 ### Art. 4 Collaboration interinstitutionnelle <a id="art-4"></a>
 
@@ -150,7 +156,7 @@ Le contrat d’aide sociale individuel poursuit un ou plusieurs des objectifs su
 2 Une évaluation doit être effectuée :
 
 - a) à l’échéance des délais fixés à l’alinéa 1, lettre b, du présent article; ou
-- b) six mois au plus tard après le dépôt de la demande au sens de l’article 31 de la présente loi, si les délais fixés à l’alinéa 1, lettre b, du présent article, dépassent cette durée.
+- b) 6 mois au plus tard après le dépôt de la demande au sens de l’article 31 de la présente loi, si les délais fixés à l’alinéa 1, lettre b, du présent article, dépassent cette durée.
 
 3 Le contrat est réadapté en fonction de l’évolution de la situation, et doit tenir compte des objectifs atteints.
 
@@ -458,3 +464,5 @@ Modifications :
 5\. n.t. : rectification selon 7C/1, B 2 05 (52) 01.01.2011 01.01.2011
 
 6\. n. : 2/c, (d. : 11/3 >> 11/4) 11/3, 11/4g, ( d. : chap. III du titre II >> chap. IV du titre II) chap. III du titre II, 42A, 42B, 42C, 42D, 42E, 42F, ( d. : 56/3 >> 56/4) 56/3, 58/2, 11.02.2011 01.02.2012 60/3, 60/4, 60/5, 60/6, 60/7, 60/8, 60/9, 60/10, 60/11, 60/12; n.t. : intitulé de la loi, 12/1, 15/b, 15/c, 22/3, 23/3, 56/2; a. : 19
+
+7\. n.t. : 3/2 11.02.2011 01.11.2012
