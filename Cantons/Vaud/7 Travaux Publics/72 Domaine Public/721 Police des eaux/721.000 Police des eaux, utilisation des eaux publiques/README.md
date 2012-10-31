@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [721.01](721.01%20Loi%20sur%20la%20police%20des%20eaux%20d%C3%A9pendant%20du%20domaine%20public%20%28LPDP%29.md) | Loi sur la police des eaux dépendant du domaine public | LPDP | 2004-01-01 | 2011-01-01 |
+| [721.01](721.01%20Loi%20sur%20la%20police%20des%20eaux%20d%C3%A9pendant%20du%20domaine%20public%20%28LPDP%29.md) | Loi sur la police des eaux dépendant du domaine public | LPDP | 2004-01-01 | 2012-11-01 |
 | [721.01.1](721.01.1%20R%C3%A8glement%20sur%20la%20police%20des%20eaux%20d%C3%A9pendant%20du%20domaine%20public%20%28RLPDP%29.md) | Règlement sur la police des eaux dépendant du domaine public | RLPDP | 2004-01-01 | 2004-01-01 |
 | [721.01.2](721.01.2%20Arr%C3%AAt%C3%A9%20relatif%20au%20personnel%20d%27entretien%20des%20corrections%20fluviales%20%28APECF%29.md) | Arrêté relatif au personnel d'entretien des corrections fluviales | APECF | 1966-04-22 | 1966-04-22 |
 | [721.01.3](721.01.3%20Arr%C3%AAt%C3%A9%20sur%20l%27acc%C3%A8s%20aux%20surfaces%20gel%C3%A9es%20des%20lacs%20et%20cours%20d%27eau%20d%C3%A9pendant%20du%20domaine%20public%20%28ASGDP%29.md) | Arrêté sur l'accès aux surfaces gelées des lacs et cours d'eau dépendant du domaine public | ASGDP | 1991-07-01 | 1991-07-01 |
