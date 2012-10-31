@@ -3,8 +3,8 @@ sr: "700"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20110701/fr"
-version_date: "2011-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20121101/fr"
+version_date: "2012-11-01"
 type: "Loi fédérale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Loi sur l’aménagement du territoire, LAT)[^preface-1]
 
-du 22 juin 1979 (Etat le 1er juillet 2011)
+du 22 juin 1979 (Etat le 1er novembre 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -137,8 +137,8 @@ arrête:
 - c. améliorer le taux d’occupation des résidences secondaires.[^art_8contenu-3]
 
 [^art_8contenu-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juillet 2011 (RO 2011 2913; FF 2007 5477).
-[^art_8contenu-2]: Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juillet 2011 (RO 2011 2913; FF 2007 5477).
-[^art_8contenu-3]: Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juillet 2011 (RO 2011 2913; FF 2007 5477).
+[^art_8contenu-2]: Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juil. 2011 (RO 2011 2913; FF 2007 5477).
+[^art_8contenu-3]: Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juil. 2011 (RO 2011 2913; FF 2007 5477).
 
 #### Art. 9 Force obligatoire et adaptation <a id="art-9"></a>
 
@@ -156,7 +156,7 @@ arrête:
 
 [^art_10comp-1]: RS 814.01
 [^art_10comp-2]: RS 451
-[^art_10comp-3]: Nouvelle teneur selon le ch. II 2 de la LF du 20 déc. 2006, en vigueur depuis le 1er juillet 2007 (RO 2007 2701; FF 2005 5041 5081).
+[^art_10comp-3]: Nouvelle teneur selon le ch. II 2 de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
 
 #### Art. 11 Approbation par le Conseil fédéral <a id="art-11"></a>
 
@@ -348,9 +348,19 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 <sup>1</sup> Hors de la zone à bâtir, les constructions et installations qui peuvent être utilisées conformément à leur destination mais qui ne sont plus conformes à l’affectation de la zone bénéficient en principe de la garantie de la situation acquise.
 
-<sup>2</sup> L’autorité compétente peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction, pour autant que les bâtiments aient été érigés ou transformés légalement. Dans tous les cas, les exigences majeures de l’aménagement du territoire doivent être satisfaites.
+<sup>2</sup> L’autorité compétente peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction, pour autant que les bâtiments aient été érigés ou transformés légalement.[^art_24cconstructions-2]
+
+<sup>3</sup> Il en va de même des bâtiments d’habitation agricoles et des bâtiments d’exploitation agricole qui leur sont contigus et ont été érigés ou transformés légalement avant l’attribution du bien-fonds à un territoire non constructible au sens du droit fédéral. Le Conseil fédéral édicte des dispositions pour éviter les conséquences négatives pour l’agriculture.[^art_24cconstructions-3]
+
+<sup>4</sup> Les modifications apportées à l’aspect extérieur du bâtiment doivent être nécessaires à un usage d’habitation répondant aux normes usuelles ou à un assainissement énergétique ou encore viser à une meilleure intégration dans le paysage.[^art_24cconstructions-4]
+
+<sup>5</sup> Dans tous les cas, les exigences majeures de l’aménagement du territoire doivent être remplies.[^art_24cconstructions-5]
 
 [^art_24cconstructions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
+[^art_24cconstructions-2]: Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
+[^art_24cconstructions-3]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
+[^art_24cconstructions-4]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547)
+[^art_24cconstructions-5]: Introduit par le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1er nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
 
 ##### Art. 24*d*[^art_24dhabitations-1] Habitations sans rapport avec l’agriculture, détention d’animaux à titre de loisir, constructions et installations dignes de protection[^art_24dhabitations-2] <a id="art-24d"></a>
 
@@ -424,15 +434,15 @@ En dérogation à l’art. 22, al. 2, let. a, des autorisations peuvent être d�
 
 ##### Art. 27*a*[^art_27arestrictions-1] Restrictions des cantons concernant les constructions <br>hors de la zone à bâtir <a id="art-27a"></a>
 
-La législation cantonale peut prévoir des restrictions aux art.16*a*, al. 2, 24*b*, 24*c*, al. 2, et 24*d*.
+La législation cantonale peut prévoir des restrictions aux art. 16*a*, al. 2, 24*b*, 24*c* et 24*d*.
 
-[^art_27arestrictions-1]: Introduit par le ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_27arestrictions-1]: Introduit par le ch. I de la LF du 23 mars 2007 (RO 2007 3637; FF 2005 6629). Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1<sup>er</sup> nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
 
 ### Titre 3 Contributions fédérales
 
 #### Art. 28[^art_28-1] <a id="art-28"></a>
 
-[^art_28-1]: Abrogé par le ch. I de la LF du 13 déc. 2002 (RO 2003 1021; FF 2002 6482).
+[^art_28-1]: Abrogé par le ch. I de la LF du 13 déc. 2002, avec effet au 1<sup>er</sup> juin 2003 (RO 2003 1021; FF 2002 6482).
 
 #### Art. 29 Contribution aux indemnisations pour des mesures de protection <a id="art-29"></a>
 
@@ -469,7 +479,7 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 <sup>4</sup> Les recours contre les décisions rendues par les autorités cantonales doivent être portés devant une autorité de recours unique lorsque l’art. 25*a*, al. 1, est applicable.[^art_33droit-2]
 
-[^art_33droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^art_33droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^art_33droit-2]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059)
 
 #### Art. 34[^art_34droit-1] Droit fédéral <a id="art-34"></a>
@@ -482,7 +492,7 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 - b. la reconnaissance de la conformité à l’affectation de la zone de constructions et d’installations sises hors de la zone à bâtir;
 - c. des autorisations visées aux art. 24 à 24*d* et 37*a*.[^art_34droit-2]
 
-[^art_34droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^art_34droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^art_34droit-2]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
 
 ### Titre 6 Dispositions finales
