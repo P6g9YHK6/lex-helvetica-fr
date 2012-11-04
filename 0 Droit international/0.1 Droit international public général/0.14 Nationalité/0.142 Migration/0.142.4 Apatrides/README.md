@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.142.40](0.142.40%20Convention%20relative%20au%20statut%20des%20apatrides%20%281954%29.md) | Convention du 28 septembre 1954 relative au statut des apatrides (avec annexe et modèle) |  | 1972-10-01 | 2012-03-16 ([RO 2012 1551](https://fedlex.data.admin.ch/eli/oc/2012/215)) |
+| [0.142.40](0.142.40%20Convention%20relative%20au%20statut%20des%20apatrides%20%281954%29.md) | Convention du 28 septembre 1954 relative au statut des apatrides (avec annexe et modèle) |  | 1972-10-01 | 2012-11-05 ([RO 2013 271](https://fedlex.data.admin.ch/eli/oc/2013/36)) |
