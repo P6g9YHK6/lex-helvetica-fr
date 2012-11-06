@@ -4,7 +4,7 @@ nr: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 short: "LaLSC"
 link: "https://www.lexfind.ch/fe/de/tol/31134"
-version_date: "2011-01-01"
+version_date: "2012-11-07"
 type: "Loi"
 in_force_since: "2003-03-27"
 source_format: "pdf"
@@ -121,7 +121,7 @@ L'exécution des ordres ou des travaux ne dégage en rien la responsabilité de 
 - b) au règlement d'application édicté en vertu de la présente loi;
 - c) aux décisions édictées par le département dans les limites de la présente loi et de son règlement d'application.
 
-2 L'action pénale se prescrit par 7 ans. (1)
+2 Les amendes peuvent être infligées tant à des personnes morales qu'à des personnes physiques. (7) 3 Le délai de prescription est de 7 ans. (7)
 
 ### Art. 15 Procès-verbaux <a id="art-15"></a>
 
@@ -192,3 +192,4 @@ Modifications :
 | 4. n. : 7A; n.t. : 1°cons., 5/3, 5/4, 16/1 phr. 2 | 18.06.2010 | 31.08.2010 |
 | 5. a. : 23 | 26.09.2010 | 01.01.2011 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (22 (note), 22) | 01.01.2011 | 01.01.2011 |
+| 7. n. : 14/3; n.t. : 14/2 | 13.10.2011 | 07.11.2012 |
