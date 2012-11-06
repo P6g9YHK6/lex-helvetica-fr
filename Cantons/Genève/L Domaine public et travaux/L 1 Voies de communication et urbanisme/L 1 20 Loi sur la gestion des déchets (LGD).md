@@ -4,7 +4,7 @@ nr: "L 1 20"
 title: "Loi sur la gestion des déchets"
 short: "LGD"
 link: "https://www.lexfind.ch/fe/de/tol/31108"
-version_date: "2011-01-01"
+version_date: "2012-11-07"
 type: "Loi"
 in_force_since: "2002-06-22"
 source_format: "pdf"
@@ -46,7 +46,7 @@ La présente loi a pour but de régler la gestion de l’ensemble des déchets r
 - b) déchets spéciaux, tous les déchets définis comme tels par l’ordonnance fédérale sur les mouvements de déchets spéciaux, du 12 novembre 1986 (ODS, ci-après : ordonnance sur les mouvements de déchets spéciaux);
 - c) déchets organiques, déchets végétaux, déchets de cuisine, déchets de jardin et autres déchets compostables ou bioconvertibles (biomasse).
 
-4 On entend par élimination des déchets leur tri, leur recyclage, leur valorisation, leur neutralisation ou leur traitement. Les stockages provisoires et définitifs sont assimilés à l’élimination. Ne sont pas considérés comme élimination la collecte et le transport. 5 On entend par installations d’élimination des déchets toutes choses immobilières ou mobilières, ainsi que leurs parties intégrantes et accessoires, destinées à l’élimination des déchets, à l’exclusion des décharges.
+4 On entend par élimination des déchets leur tri, leur recyclage, leur valorisation, leur neutralisation ou leur traitement. Les stockages provisoires et définitifs sont assimilés à l’élimination. Ne sont pas considérés comme élimination la collecte et le transport. 5 On entend par installations d'élimination de déchets toutes choses mobilières ou immobilières ainsi que leurs parties intégrantes et accessoires destinées à l'élimination des déchets.(11) 6 Sont des matériaux terreux les matériaux qui proviennent de la couche supérieure du sol – dite horizon A ou terre végétale – ainsi que de la couche inférieure de ce dernier, dite horizon B ou sous-couche arable.(11) 7 Par matériaux d'excavation, l'on entend les matériaux excavés lors de travaux de génie civil ou de construction tels que graviers, sables, limons, argiles et rochers concassés, qui ne sont pas des matériaux terreux.(11)
 
 ### Art. 4 Surveillance générale <a id="art-4"></a>
 
@@ -202,41 +202,63 @@ Le transfert partiel ou total de l’autorisation d’exploiter une installation
 
 1 Les détenteurs des installations sont responsables, à l’égard des pouvoirs publics et des tiers, de tout dommage consécutif à un vice de construction, à un défaut d’entretien, à une exploitation déficiente ou à l’inobservation des prescriptions légales ou réglementaires ou de décisions. 2 L’exécution des ordres ou des travaux exigés par le département, même entrepris d’office en cas de carence du détenteur, ne dégage en rien ce dernier de sa responsabilité, ni ne le libère des conséquences civiles, pénales et administratives de l’inobservation des prescriptions légales ou réglementaires.
 
-## Chapitre IV Décharges contrôlées
+#### Section 3(11) Décharges contrôlées
 
-### Art. 28 Décharges contrôlées <a id="art-28"></a>
+##### Art. 28 Décharges contrôlées <a id="art-28"></a>
 
 L’aménagement, l’agrandissement ou l’exploitation d’une décharge contrôlée sont soumis à autorisation délivrée par le département. La législation fédérale sur les études d’impact et la législation cantonale sur les constructions et l’aménagement du territoire ainsi que la loi sur les gravières et exploitations assimilées sont réservées.
 
-### Art. 29 Types de décharges contrôlées <a id="art-29"></a>
+##### Art. 29 Types de décharges contrôlées <a id="art-29"></a>
 
 Seuls sont autorisés les types de décharges suivants :
 
 - a) décharges contrôlées pour matériaux inertes;
-- b) décharges contrôlées pour résidus stabilisés.
+- b) décharges contrôlées pour résidus stabilisés;
+- c) décharges contrôlées bioactives.(11)
 
-### Art. 30 Procédure <a id="art-30"></a>
+##### Art. 30 Procédure <a id="art-30"></a>
 
-1 Les demandes d’autorisation pour l’aménagement et l’exploitation de décharges contrôlées sont présentées au département. 2 Les autorisations d’aménager et d’exploiter une décharge contrôlée sont délivrées si l’aménagement et l’exploitation répondent aux exigences de la législation fédérale et cantonale en la matière, notamment aux dispositions de l’ordonnance fédérale sur le traitement des déchets. 3 La procédure, les documents à présenter et les émoluments sont déterminés dans le règlement d’application. 4 Sous réserve des dispositions du présent chapitre, les décharges pour matériaux inertes sont régies par la loi sur les gravières et exploitations assimilées.
+1 Les demandes d’autorisation pour l’aménagement et l’exploitation de décharges contrôlées sont présentées au département. 2 Les autorisations d’aménager et d’exploiter une décharge contrôlée sont délivrées si l’aménagement et l’exploitation répondent aux exigences de la législation fédérale et cantonale en la matière, notamment aux dispositions de l’ordonnance fédérale sur le traitement des déchets. 3 La procédure, les documents à présenter et les émoluments sont déterminés dans le règlement d’application. 4 Pour le surplus, l'article 21 n'est pas applicable aux décharges contrôlées. (11) 5 Les décharges contrôlées pour matériaux inertes qui entrent dans le champ d'application de la loi sur les gravières et exploitations assimilées, du 28 octobre 1999, sont régies, sous réserve de l'application du droit fédéral, par ladite loi.(11)
 
-### Art. 31 Garanties financières et assurances <a id="art-31"></a>
+##### Art. 30A(11) Plans et procédures relatifs aux décharges contrôlées pour matériaux inertes n'accueillant que des matériaux d'excavation non pollués <a id="art-30a"></a>
+
+Plan directeur 1 Les décharges contrôlées pour matériaux inertes créées pour accueillir exclusivement des matériaux d'excavation non pollués (ci-après : décharges pour matériaux d'excavation non pollués) font l'objet d'un plan directeur qui délimite leurs périmètres admissibles. 2 Ce plan est adopté conformément à la procédure prévue par la loi sur les gravières et exploitations assimilées, du 28 octobre 1999, pour l'adoption du plan directeur des gravières. 3 Avant son adoption par le Conseil d'Etat, ce plan est présenté au Grand Conseil sous forme d'un rapport. Ce rapport démontre le besoin avéré en capacités de stockage définitif supplémentaire. Le Grand Conseil peut formuler des recommandations par voie de résolution dans un délai de 3 mois. 4 A l'issue de ce délai, il est procédé conformément à l'article 5, alinéa 5, de la loi sur les gravières et exploitations assimilées, du 28 octobre 1999. Plan de zones 5 L'adoption d'un plan de zones des décharges contrôlées pour matériaux inertes n’accueillant que des matériaux d’excavation non pollués est nécessaire avant la délivrance des autorisations d'aménager et d'exploiter. La procédure est la même que celle prévue par la loi sur les gravières et exploitations assimilées, du 28 octobre 1999, pour l'adoption d'un plan d'extraction. 6 Le plan de zones des décharges pour matériaux d'excavation non pollués répartit les sites sur le territoire cantonal de manière équilibrée. Il n'est adopté par le Conseil d'Etat que s'il y a un besoin en capacités de stockage définitif supplémentaire. 7 Le plan de zones des décharges contrôlées pour matériaux inertes n’accueillant que des matériaux d’excavation non pollués, qui permet d'effectuer une pesée globale de tous les intérêts concernant l'aménagement du territoire, l'agriculture, la protection de l'environnement et la protection de la nature et du paysage, comprend principalement :
+
+- a) la délimitation du périmètre de la zone d'affectation en décharge pour matériaux d'excavation non pollués;
+- b) la description des éléments naturels et semi-naturels de valeur existants;
+- c) les données relatives aux modifications paysagères projetées;
+- d) l'occupation du sol (habitats, routes, etc.);
+- e) les données relatives aux eaux de surface ou souterraines, y compris les dangers d'inondation;
+- f) les étapes prévues et les modalités d'exploitation;
+- g) le plan général de circulation;
+- h) la localisation des installations nécessaires;
+- i) le rapport pédologique définissant les différentes couches et précisant les aspects qualitatifs et quantitatifs du sol ainsi que les précautions à prendre en vue de la préservation de la qualité des matériaux terreux lors du décapage, de leur entreposage, de la remise en état du site et de la remise en culture des parcelles concernées;
+- j) les précautions particulières à observer, s'agissant notamment de la protection des espèces animales ou végétales durant l'exploitation ou les mesures à prendre afin de limiter au maximum les nuisances dues à l'exploitation;
+- k) les mesures à prendre, si nécessaire, en vue du remplacement de chemins pédestres, conformément à la législation sur les chemins pour piétons et les chemins de randonnées pédestres;
+- l) le programme d'exploitation et sa durée probable;
+- m) l'affectation future du site;
+- n) un document mentionnant l'état final des terrains, y compris les différences de niveau par rapport au terrain initial, l'emplacement des éléments naturels et semi-naturels restitués en compensation de ceux qui ont été détruits par l'exploitation, et les travaux de remise en état, y compris la phase de remise en culture.
+
+8 Le plan de zones des décharges contrôlées pour matériaux inertes n’accueillant que des matériaux d’excavation non pollués est accompagné d'une étude de l'impact sur l'environnement lorsque la loi fédérale sur la protection de l'environnement, du 7 octobre 1983, le prescrit. Si tel n'est pas le cas, un rapport visant à démontrer la compatibilité du projet avec la législation en matière de protection de l'environnement (notice d'impact) est fourni. Modalités d'exploitation 9 En principe, seule la part non valorisable des matériaux d'excavation non pollués est admise en décharge pour matériaux d'excavation non pollués. 10 Le stockage provisoire de matériaux terreux peut être autorisé pendant l'exploitation de la décharge pour matériaux d'excavation non pollués. Coordination des procédures 11 Lorsque la création d'une décharge pour matériaux d'excavation non pollués fait l'objet d'une autorisation de construire au sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, l'article 22 de la présente loi est applicable au stade de la délivrance d'une autorisation d'exploiter une décharge pour matériaux d'excavation non pollués au sens de l'article 28 de la présente loi. Modalités financières 12 Un montant – fixé dans le règlement d'application de la présente loi – est prélevé auprès de l'exploitant en fonction du volume global d'exploitation afin de couvrir les frais de prospection et de remédier aux impacts liés à la décharge pour matériaux d'excavation non pollués. Il est affecté à raison de 40% à l'Etat de Genève et de 60% à la commune sur le territoire de laquelle se trouve ladite décharge. Si cette dernière est exploitée sur le territoire de plusieurs communes, le montant est réparti entre elles proportionnellement à la surface de la décharge pour matériaux d'excavation non pollués sur chacune d'entre elles. Accessibilité 13 Une fois autorisée, la décharge pour matériaux d'excavation non pollués est accessible à toute entreprise souhaitant mettre en décharge de tels matériaux, dans la limite des volumes disponibles.
+
+##### Art. 31 Garanties financières et assurances <a id="art-31"></a>
 
 Le requérant d’une autorisation d’aménager et d’exploiter une décharge contrôlée doit :
 
 - a) fournir des garanties financières pour couvrir les coûts engendrés par l’aménagement final de la décharge et par d’éventuelles interventions ultérieures;
 - b) conclure une assurance responsabilité civile couvrant les risques durant l’exploitation.
 
-### Art. 32 Cadastre des décharges <a id="art-32"></a>
+##### Art. 32 Cadastre des décharges <a id="art-32"></a>
 
 Le département établit un cadastre des décharges contrôlées et des autres sites pollués.
 
-### Chapitre IVA(2) Usine des Cheneviers
+#### Chapitre IV(11) Usine des Cheneviers
 
-#### Art. 32A(5) Propriété de l’usine des Cheneviers <a id="art-32a"></a>
+##### Art. 32A(5) Propriété de l’usine des Cheneviers <a id="art-32a"></a>
 
 Les Services industriels de Genève (ci-après : Services industriels) sont propriétaires de l'usine d'incinération des ordures ménagères, du centre de traitement des déchets spéciaux situés aux Cheneviers, commune d'Aire-la-Ville (ci-après : usine des Cheneviers) et de la halle du Bois-de-Bay, à l'exception des terrains qui restent la propriété de l'Etat.
 
-#### Art. 32B(2) But <a id="art-32b"></a>
+##### Art. 32B(2) But <a id="art-32b"></a>
 
 1 L’usine des Cheneviers assure le traitement des déchets consistant en ordures ménagères, en déchets industriels assimilables aux ordures ménagères et en déchets spéciaux (ciaprès : les déchets) ainsi que la valorisation dudit traitement, des installations et du savoir-faire du personnel de l’usine. 2 L’usine des Cheneviers remplit des tâches, relevant d’un service public, exécutées dans le respect :
 
@@ -247,7 +269,7 @@ Les Services industriels de Genève (ci-après : Services industriels) sont prop
 
 3 Les déchets sont acheminés à l’usine des Cheneviers par voie fluviale, par le chemin de fer ou par la route. Les transports sont organisés de la manière la plus respectueuse de l’environnement. 4 Le traitement de déchets provenant de l’extérieur du canton est soumis à l’approbation du Conseil d’Etat qui en fixe les conditions. 5 Le centre de traitement des déchets spéciaux de l'usine des Cheneviers doit traiter durablement les déchets spéciaux produits en petites quantités par les ménages et l'artisanat du canton.(5)
 
-#### Art. 32C(2) Autorisation d’exploiter <a id="art-32c"></a>
+##### Art. 32C(2) Autorisation d’exploiter <a id="art-32c"></a>
 
 1 Les conditions d’exploitation de l’usine des Cheneviers sont fixées dans l’autorisation d’exploiter délivrée pour une durée de 5 ans, renouvelable de 5 ans en 5 ans. 2 Outre les exigences énumérées aux articles 19 et suivants de la présente loi, l’autorisation d’exploiter l’usine des Cheneviers fixe notamment :
 
@@ -268,11 +290,11 @@ Les Services industriels de Genève (ci-après : Services industriels) sont prop
 
 Le directeur de l’usine des Cheneviers assiste aux séances. 5 La commission consultative fait rapport au Conseil d’Etat et au conseil d’administration des Services industriels. Ce rapport est joint au rapport de gestion des Services industriels.
 
-#### Art. 32D(2) Exploitation <a id="art-32d"></a>
+##### Art. 32D(2) Exploitation <a id="art-32d"></a>
 
 1 L’autorisation d’exploiter est délivrée aux Services industriels, qui exploitent l’usine des Cheneviers sous leur responsabilité et dans le cadre de leur organisation. 2 L'exploitation de l'usine des Cheneviers comporte également celle des bâtiments et installations de chargement de la Jonction, des engins de transport fluvial et de la halle de traitement des déchets encombrants du Bois-de-Bay.(5) 3 L'Etat met à la disposition des Services industriels, contre rémunération, les volumes d'entreposage en décharge nécessaires à l'exploitation de l'usine des Cheneviers. (5) 4 Par le biais de leur comptabilité analytique, les Services industriels mettent en évidence notamment les recettes et les coûts afférents aux différentes catégories de déchets ou de prestations. 5 Les Services industriels soumettent chaque année au Conseil d’Etat un rapport d’exploitation de l’usine des Cheneviers comprenant un bilan environnemental, lequel est inclus dans le rapport de gestion des Services industriels. 6 Il est institué une commission interne sur les questions d’exploitation, qui comprend notamment cinq représentants du personnel élus au scrutin proportionnel. Elle se réunit en fonction des besoins ou sur demande des représentants du personnel, mais au moins dix fois par an.
 
-#### Art. 32E(2) Tarifs <a id="art-32e"></a>
+##### Art. 32E(2) Tarifs <a id="art-32e"></a>
 
 1 Les tarifs de traitement des déchets sont fixés par l’exploitant et doivent être approuvés par le Conseil d’Etat. Pour l’usine des Cheneviers et les activités qui y sont rattachées, en particulier celles mentionnées à l’article 32D, alinéa 2, de la présente loi, ils sont calculés de manière à couvrir notamment :
 
@@ -283,15 +305,15 @@ Le directeur de l’usine des Cheneviers assiste aux séances. 5 La commission c
 
 2 Les tarifs de traitement des déchets spéciaux sont fixés par l'exploitant. Les tarifs de traitement des déchets spéciaux produits en petites quantités par les ménages et l'artisanat du canton sont soumis à la surveillance du département.(5) 3 Pour ce qui concerne les tarifs applicables au traitement des ordures ménagères, l’exploitant doit soumettre préalablement ses propositions de modification à l’Association des communes genevoises et rechercher un accord avec celle-ci.(5)
 
-#### Art. 32F(5) <a id="art-32f"></a>
+##### Art. 32F(5) <a id="art-32f"></a>
 
-#### Art. 32G(2) Personnel <a id="art-32g"></a>
+##### Art. 32G(2) Personnel <a id="art-32g"></a>
 
 Le personnel de l’usine des Cheneviers et des activités qui lui sont rattachées au moment de l’entrée en vigueur de la présente loi est transféré de plein droit aux Services industriels avec les droits économiques et les conditions de travail acquis au moment du transfert.
 
-#### Art. 32H(5) <a id="art-32h"></a>
+##### Art. 32H(5) <a id="art-32h"></a>
 
-#### Art. 32I(2) Droit supplétif <a id="art-32i"></a>
+##### Art. 32I(2) Droit supplétif <a id="art-32i"></a>
 
 La loi sur l’organisation des Services industriels de Genève, du 5 octobre 1973, est applicable à titre supplétif à l’usine des Cheneviers.
 
@@ -364,7 +386,7 @@ L’exécution des ordres ou des travaux ne dégage en rien la responsabilité d
 - b) aux règlements et arrêtés édictés en vertu de la présente loi;
 - c) aux ordres donnés par l’autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
 
-2 L'action pénale se prescrit par 7 ans. (4)
+2 Les amendes peuvent être infligées tant à des personnes morales qu'à des personnes physiques. (12) 3 Le délai de prescription est de 7 ans. (12)
 
 #### Art. 44 Procès-verbaux <a id="art-44"></a>
 
@@ -432,6 +454,10 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 2 Le personnel de l’usine des Cheneviers et des activités qui lui sont rattachées au moment de l’entrée en vigueur de la loi 8214 est assujetti au statut du personnel de l’Etat et affilié à la caisse de retraite de celui-ci. Si la majorité dudit personnel le décide lors d’un vote au bulletin secret, et avec l’accord du Conseil d’Etat, il est soumis au statut des Services industriels et affilié à la caisse de pension de cet établissement.
 
+### Art. 58(11) Dispositions transitoires de la modification du 13 octobre 2011 <a id="art-58"></a>
+
+La modification du 13 octobre 2011 est directement applicable aux procédures en cours.
+
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
 20.05.1999 05.08.1999
@@ -455,3 +481,9 @@ n.t. : 32A, 32B/2a, 32D/2, 32D/3; a. : 32F, 32H
 | 8. n.t. : 5/1 | 02.07.2010 | 31.08.2010 |
 | 9. a. : 51 | 26.09.2010 | 01.01.2011 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (50 (note), 50) | 01.01.2011 | 01.01.2011 |
+| 11. n. : 3/6, 3/7, section 3 du chap. III, 29/c, 30/5, 30A, 58; | 13.10.2011 | 07.11.2012 |
+
+n.t. : 3/5, 30/4; a. : chap. IV (d. : chap. IVA >> chap. IV)
+
+| 12. n. : 43/3; n.t. : 43/2 | 13.10.2011 | 07.11.2012 |
+|---|---|---|

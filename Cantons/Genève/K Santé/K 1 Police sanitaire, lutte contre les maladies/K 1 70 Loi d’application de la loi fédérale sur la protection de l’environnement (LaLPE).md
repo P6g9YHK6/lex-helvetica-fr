@@ -4,7 +4,7 @@ nr: "K 1 70"
 title: "Loi d’application de la loi fédérale sur la protection de l’environnement"
 short: "LaLPE"
 link: "https://www.lexfind.ch/fe/de/tol/31197"
-version_date: "2011-01-01"
+version_date: "2012-11-07"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -50,7 +50,7 @@ Dans les limites du droit fédéral, l’action du canton dans le domaine de la 
 
 ### Art. 4 Compétences <a id="art-4"></a>
 
-1 Le Conseil d’Etat élabore et met en œuvre la politique cantonale de l’environnement, qu’il s’agisse de projets nouveaux ou de mesures et assainissements courants. 2 L’application de la loi fédérale, de ses ordonnances d’exécution et de la présente loi est du ressort du département chargé de l’environnement (ci-après : département), dans la mesure où la présente loi ou d’autres lois n’en disposent pas autrement. 3 Le département peut confier certaines tâches d'exécution à des tiers, notamment aux communes, à des organisations économiques, instituts de recherche et laboratoires reconnus. (6) 4 Le Conseil d’Etat désigne le service spécialisé, au sens de l’article 42 de la loi fédérale. (6)
+1 Le Conseil d’Etat élabore et met en œuvre la politique cantonale de l’environnement, qu’il s’agisse de projets nouveaux ou de mesures et assainissements courants. 2 L’application de la loi fédérale, de ses ordonnances d’exécution et de la présente loi est du ressort du département chargé de l’environnement (ci‑après : département), dans la mesure où la présente loi ou d’autres lois n’en disposent pas autrement. 3 Le département peut confier certaines tâches d'exécution à des tiers, notamment aux communes, à des organisations économiques, instituts de recherche et laboratoires reconnus. (6) 4 Le Conseil d’Etat désigne le service spécialisé, au sens de l’article 42 de la loi fédérale. (6)
 
 ### Art. 5 Comité interdépartemental de coordination <a id="art-5"></a>
 
@@ -146,11 +146,13 @@ A moins que des lois spéciales n'en disposent autrement, le département peut o
 
 #### Art. 18(6) Amendes administratives <a id="art-18"></a>
 
-A moins que des lois spéciales n'en disposent autrement, est passible d'une amende administrative de 200 F à 400 000 F tout contrevenant :
+1 A moins que des lois spéciales n'en disposent autrement, est passible d'une amende administrative de 200 F à 400 000 F tout contrevenant :
 
 - a) à la présente loi;
 - b) aux règlements et arrêtés édictés en vertu de la présente loi;
 - c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
+
+2 Les amendes peuvent être infligées tant à des personnes morales qu'à des personnes physiques. (10) 3 Le délai de prescription est de 7 ans. (10)
 
 #### Art. 19(6) Poursuite pénale <a id="art-19"></a>
 
@@ -220,3 +222,4 @@ Modifications :
 |---|---|---|
 | 8. n.t. : rectification selon 7C/1, B 2 05 (7/3) | 31.08.2010 | 31.08.2010 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (25) | 01.01.2011 | 01.01.2011 |
+| 10. n. : 18/2, 18/3 | 13.10.2011 | 07.11.2012 |
