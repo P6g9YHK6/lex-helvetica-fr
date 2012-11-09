@@ -4,7 +4,7 @@ nr: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 short: "LCCDB"
 link: "https://www.lexfind.ch/fe/de/tol/31691"
-version_date: "2010-08-31"
+version_date: "2012-11-10"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -34,7 +34,8 @@ La présente loi a pour but d’instituer une commission consultative de la dive
 
 - a) donner des avis et formuler des propositions sur toutes les questions relatives à la flore, à la faune, ainsi qu’aux sites et biotopes favorables à la diversité biologique;
 - b) favoriser la concertation entre les milieux intéressés;
-- c) promouvoir la sensibilisation du public et la diffusion de l’information.
+- c) promouvoir la sensibilisation du public et la diffusion de l’information;
+- d) assister le département chargé de la protection de la nature et du paysage dans l'application de la loi sur la biodiversité, du 14 septembre 2012. (4)
 
 2 Elle préavise notamment :
 
@@ -82,7 +83,7 @@ La présente loi entre en vigueur le 1 er janvier 2000.
 
 ## Art. 9 Dispositions transitoires <a id="art-9"></a>
 
-1 La modification de l’article 37, alinéa 2, de la loi sur la faune, du 7 octobre 1993, entrera en vigueur après le 28 février 2002. Jusqu’à cette date, les quatre membres de la commission constitutionnelle de la faune font partie de la commission. 2 Les membres désignés par le Grand Conseil, au sens des articles 35, alinéa 3, de la loi sur la faune, du 7 octobre 1993 et 6, alinéa 2, de la loi sur les forêts, du 2 juillet 1954, restent en fonction jusqu’au 28 février 2002 et constituent les représentants des partis, au sens de l’article 4, alinéa 2, de la présente loi.
+1 La modification de l’article 37, alinéa 2, de la loi sur la faune, du 7 octobre 1993, entrera en vigueur après le 28 février 2002. Jusqu’à cette date, les quatre membres de la commission constitutionnelle de la faune font partie de la commission. 2 Les membres désignés par le Grand Conseil, au sens des articles 35, alinéa 3, de la loi sur la faune, du 7 octobre 1993, et 6, alinéa 2, de la loi sur les forêts, du 2 juillet 1954, restent en fonction jusqu’au 28 février 2002 et constituent les représentants des partis, au sens de l’article 4, alinéa 2, de la présente loi.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -96,3 +97,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (5/3) | 11.11.2008 | 11.11.2008 |
 | 3. n.t. : 4/2, 4/3b, 4/3c | 02.07.2010 | 31.08.2010 |
+| 4. n. : 3/1d | 14.09.2012 | 10.11.2012 |
