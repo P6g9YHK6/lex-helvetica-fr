@@ -4,7 +4,7 @@ nr: "I 1 60"
 title: "Loi sur le tourisme"
 short: "LTour"
 link: "https://www.lexfind.ch/fe/de/tol/31512"
-version_date: "2011-01-01"
+version_date: "2012-11-12"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -37,7 +37,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 Les organismes en charge du tourisme sont :
 
 - a) la Fondation pour le tourisme (ci-après : la fondation);
-- b) Genève Tourisme & Bureau des congrès (9).(5)
+- b) Genève Tourisme & Congrès (11).(5)
 
 ### Chapitre II Fondation pour le tourisme
 
@@ -51,8 +51,8 @@ Les organismes en charge du tourisme sont :
 
 - a) recevoir et gérer le produit des taxes de séjour et de tourisme après déduction des frais de perception, ainsi que les subventions des collectivités publiques;
 - b) recevoir et gérer tous les dons, legs ou autres contributions volontaires;
-- c) conclure avec Genève Tourisme & Bureau des congrès (9) un contrat de prestations précisant les tâches et les objectifs à réaliser, ainsi que les droits et obligations de chacune des parties; lui attribuer, sur cette base, les fonds nécessaires à son activité après examen et approbation du concept touristique, de son budget et de ses résultats.(5)
-- d) décider, après consultation de Genève Tourisme & Bureau des congrès (9), de l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du tourisme.(5)
+- c) conclure avec Genève Tourisme & Congrès (11) un contrat de prestations précisant les tâches et les objectifs à réaliser, ainsi que les droits et obligations de chacune des parties; lui attribuer, sur cette base, les fonds nécessaires à son activité après examen et approbation du concept touristique, de son budget et de ses résultats.(5)
+- d) décider, après consultation de Genève Tourisme & Congrès (11), de l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du tourisme. (5)
 
 2 Les décisions de la fondation prises en application de l’alinéa 1, lettres c et d, sont définitives. (3)
 
@@ -65,17 +65,17 @@ Les organismes en charge du tourisme sont :
 - c) le produit des taxes de tourisme;
 - d) les dons, legs, contributions volontaires et autres ressources propres.
 
-2 Ces différentes ressources sont en priorité affectées au financement des tâches de Genève Tourisme & Bureau des congrès (9).(5)
+2 Ces différentes ressources sont en priorité affectées au financement des tâches de Genève Tourisme & Congrès (11).(5)
 
-### Chapitre III Genève Tourisme & Bureau des congrès(9)
+### Chapitre III Genève Tourisme & Congrès(11)
 
 #### Art. 6(5) Principes <a id="art-6"></a>
 
-1 Genève Tourisme & Bureau des congrès (9) est une association au sens des articles 60 à 79 du code civil suisse. Elle est déclarée d’utilité publique. 2 Ses statuts sont soumis à l’approbation du Conseil d’Etat. 3 Genève Tourisme & Bureau des congrès (9) soumet chaque année à l'approbation de la fondation son budget, ses comptes et son rapport d'activité, sous la forme prévue par le contrat de prestations conclu avec cette dernière. Genève Tourisme & Bureau des congrès(9) est soumise au contrôle de l’inspection cantonale des finances (ICF). 4 Indépendamment des revenus que Genève Tourisme & Bureau des congrès (9) se constitue par sa propre activité, elle reçoit de la fondation les fonds nécessaires à l’exécution de ses tâches, conformément au contrat de prestations visé à l’article 4, alinéa 1, lettre c. 5 Genève Tourisme & Bureau des congrès (9) veille à une utilisation rationnelle et efficace des ressources mises à sa disposition.
+1 Genève Tourisme & Congrès (11)est une association au sens des articles 60 à 79 du code civil suisse. Elle est déclarée d’utilité publique. 2 Ses statuts sont soumis à l’approbation du Conseil d’Etat. 3 Genève Tourisme & Congrès (11) soumet chaque année à l'approbation de la fondation son budget, ses comptes et son rapport d'activité, sous la forme prévue par le contrat de prestations conclu avec cette dernière. Genève Tourisme & Congrès(11) est soumise au contrôle de l’inspection cantonale des finances (ICF). 4 Indépendamment des revenus que Genève Tourisme & Congrès (11) se constitue par sa propre activité, elle reçoit de la fondation les fonds nécessaires à l’exécution de ses tâches, conformément au contrat de prestations visé à l’article 4, alinéa 1, lettre c. 5 Genève Tourisme & Congrès (11)veille à une utilisation rationnelle et efficace des ressources mises à sa disposition.
 
 #### Art. 7(5) Tâches <a id="art-7"></a>
 
-1 Genève Tourisme & Bureau des congrès (9) est chargée de promouvoir et développer le tourisme pour Genève. 2 A cet effet, elle a notamment pour tâche :
+1 Genève Tourisme & Congrès (11) est chargée de promouvoir et développer le tourisme pour Genève. 2 A cet effet, elle a notamment pour tâche :
 
 - a) de proposer à la fondation le concept touristique de Genève, de l’appliquer et de l’actualiser si nécessaire;
 - b) d’assurer l’accueil, l’information et l’assistance touristiques;
@@ -85,7 +85,7 @@ Les organismes en charge du tourisme sont :
 - f) de veiller au développement coordonné des activités et de la promotion touristique à l’échelle régionale, nationale et internationale;
 - g) de donner son préavis à la fondation sur l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du tourisme.
 
-3 Genève Tourisme & Bureau des congrès (9) tient compte, dans l'accomplissement de ses tâches, des exigences liées au développement durable. (5)
+3 Genève Tourisme & Congrès (11) tient compte, dans l'accomplissement de ses tâches, des exigences liées au développement durable. (5)
 
 ## Titre II Taxe de séjour
 
@@ -272,3 +272,4 @@ n.t. : 2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6, 7, 12, 14, 17/1d, 18, 19, 
 | 8. n.t. : 10/a | 27.09.2009 | 01.01.2010 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3) | 31.08.2010 | 31.08.2010 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (36) | 01.01.2011 | 01.01.2011 |
+| 11. n.t. : rectification selon 7C/1, B 2 05 (2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3) | 12.11.2012 | 12.11.2012 |
