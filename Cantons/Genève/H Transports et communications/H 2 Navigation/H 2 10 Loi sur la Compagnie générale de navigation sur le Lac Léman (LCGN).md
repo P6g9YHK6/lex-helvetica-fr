@@ -4,7 +4,7 @@ nr: "H 2 10"
 title: "Loi sur la Compagnie générale de navigation sur le Lac Léman"
 short: "LCGN"
 link: "https://www.lexfind.ch/fe/de/tol/31878"
-version_date: "2011-02-01"
+version_date: "2012-11-12"
 type: "Loi"
 in_force_since: "2011-02-01"
 source_format: "pdf"
@@ -34,7 +34,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ## Art. 4 Commission consultative <a id="art-4"></a>
 
-1 Une commission consultative CGN présidée par le département chargé de la compagnie se réunit en principe 2 fois par année pour discuter des prestations commandées pour le compte du canton de Genève au titre de l'offre de base. 2 Siègent dans cette commission consultative un représentant de la Ville de Genève, un représentant pour les communes de la rive gauche, un représentant pour les communes de la rive droite, un représentant de Genève Tourisme & Bureau des congrès et un représentant des usagers de la compagnie.
+1 Une commission consultative CGN présidée par le département chargé de la compagnie se réunit en principe 2 fois par année pour discuter des prestations commandées pour le compte du canton de Genève au titre de l'offre de base. 2 Siègent dans cette commission consultative un représentant de la Ville de Genève, un représentant pour les communes de la rive gauche, un représentant pour les communes de la rive droite, un représentant de Genève Tourisme & Congrès(1) et un représentant des usagers de la compagnie.
 
 ## Art. 5 Entrée en vigueur <a id="art-5"></a>
 
@@ -46,4 +46,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ## Lsur la Compagnie générale de navigation sur le Lac Léman
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 12.11.2012 | 12.11.2012 |
+|---|---|---|
