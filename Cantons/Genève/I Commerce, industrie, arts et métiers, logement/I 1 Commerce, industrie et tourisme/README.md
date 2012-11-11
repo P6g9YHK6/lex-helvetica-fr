@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [I 1 05](I%201%2005%20Loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28LHOM%29.md) | Loi sur les heures d’ouverture des magasins | LHOM | 2002-12-01 | 2011-01-01 |
-| [I 1 05.01](I%201%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28RHOM%29.md) | Règlement d’exécution de la loi sur les heures d’ouverture des magasins | RHOM | 2002-12-01 | 2010-08-31 |
+| [I 1 05.01](I%201%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28RHOM%29.md) | Règlement d’exécution de la loi sur les heures d’ouverture des magasins | RHOM | 2002-12-01 | 2012-11-12 |
 | [I 1 10](I%201%2010%20Loi%20sur%20la%20concurrence%20d%C3%A9loyale%2C%20l%E2%80%99indication%20et%20la%20surveillance%20des%20prix%E2%80%A6%20%28LCDIPJ%29.md) | Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires | LCDIPJ | 2000-01-01 | 2011-01-01 |
 | [I 1 15.04](I%201%2015.04%20R%C3%A8glement%20sur%20le%20secteur%20de%20la%20m%C3%A9trologie%20du%20service%20du%20commerce%20%28RSMSC%29.md) | Règlement sur le secteur de la métrologie du service du commerce | RSMSC | 2002-02-14 | 2010-05-18 |
 | [I 1 25](I%201%2025%20Loi%20relative%20au%20Laboratoire%20d%E2%80%99horlogerie%20et%20de%20microtechnique%20de%20Gen%C3%A8ve%20%28LLHM%29.md) | Loi relative au Laboratoire d’horlogerie et de microtechnique de Genève | LLHM | 1959-10-23 | 2010-05-18 |
@@ -23,5 +23,5 @@
 | [I 1 50](I%201%2050%20Convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse%20%28CISel%29.md) | Convention intercantonale sur la vente du sel en Suisse | CISel | 1975-10-01 | 1975-10-01 |
 | [I 1 50.0](I%201%2050.0%20Loi%20concernant%20la%20convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse%20%28L-CISel%29.md) | Loi concernant la convention intercantonale sur la vente du sel en Suisse | L-CISel | 1975-02-01 | 1975-02-01 |
 | [I 1 51](I%201%2051%20Loi%20sur%20la%20vente%20du%20sel%20%28LVS%29.md) | Loi sur la vente du sel | LVS | 1978-12-23 | 2011-01-01 |
-| [I 1 60](I%201%2060%20Loi%20sur%20le%20tourisme%20%28LTour%29.md) | Loi sur le tourisme | LTour | 2001-01-01 | 2011-01-01 |
-| [I 1 60.01](I%201%2060.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20le%20tourisme%20%28RTour%29.md) | Règlement d’application de la loi sur le tourisme | RTour | 2002-01-01 | 2012-01-01 |
+| [I 1 60](I%201%2060%20Loi%20sur%20le%20tourisme%20%28LTour%29.md) | Loi sur le tourisme | LTour | 2001-01-01 | 2012-11-12 |
+| [I 1 60.01](I%201%2060.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20le%20tourisme%20%28RTour%29.md) | Règlement d’application de la loi sur le tourisme | RTour | 2002-01-01 | 2012-11-12 |
