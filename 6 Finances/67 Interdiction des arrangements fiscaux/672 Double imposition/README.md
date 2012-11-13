@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
+![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [672.913.6](672.913.6%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20Convention%20avec%20l%27Allemagne%20contre%E2%80%A6.md) | Arrêté fédéral du 17 juin 2011 portant approbation d'un protocole modifiant la Convention entre la Suisse et l'Allemagne contre les doubles impositions en matière d'impôts sur le revenu et sur la fortune |  | 2011-12-21 | 2011-12-21 ([RO 2012 823](https://fedlex.data.admin.ch/eli/oc/2012/128)) |
 | [672.913.610](672.913.610%20Ordonnance%20relative%20%C3%A0%20la%20convention%20germano-suisse%20de%20double%20imposition.md) | Ordonnance du 30 avril 2003 relative à la convention germano-suisse de double imposition |  | 2003-07-01 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [672.916.3](672.916.3%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20Convention%20avec%20l%27Autriche%20contre%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un protocole modifiant la Convention entre la Suisse et l'Autriche contre les doubles impositions |  | 2011-03-01 | 2011-03-01 ([RO 2011 821](https://fedlex.data.admin.ch/eli/oc/2011/121)) |
+| [672.916.30](672.916.30%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20un%20compl%C3%A9ment%20%C3%A0%20la%20convention%20contre%20les%20doubles%20impositions%20avec%E2%80%A6.md) | Arrêté fédéral du 23 décembre 2011 concernant un complément à la convention contre les doubles impositions entre la Suisse et l'Autriche |  | 2012-11-14 | 2012-11-14 ([RO 2012 6939](https://fedlex.data.admin.ch/eli/oc/2012/837)) |
 | [672.916.31](672.916.31%20Ordonnance%20relative%20%C3%A0%20la%20convention%20conclue%20avec%20la%20R%C3%A9publique%20d%27Autriche%E2%80%A6%20%28Imposition%20des%20frontaliers%29.md) | Ordonnance du 18 décembre 1974 relative à la convention conclue entre la Confédération suisse et la République d'Autriche en vue d'éviter les doubles impositions dans le domaine des impôts sur le revenu et sur la fortune (Imposition des frontaliers) |  | 1975-01-01 | 1975-01-01 ([RO 1974 2131](https://fedlex.data.admin.ch/eli/oc/1974/2131_2131_2131)) |
 | [672.923.2](672.923.2%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20convention%20contre%20les%20doubles%E2%80%A6.md) | Arrêté fédéral du 17 juin 2011 portant approbation d'un protocole modifiant la convention contre les doubles impositions entre la Suisse et le Canada |  | 2011-12-16 | 2011-12-16 ([RO 2012 415](https://fedlex.data.admin.ch/eli/oc/2012/46)) |
 | [672.924.51](672.924.51%20Ordonnance%20relative%20%C3%A0%20la%20convention%20contre%20les%20doubles%20impositions%20conclue%20avec%20le%20Chili.md) | Ordonnance du 29 octobre 2008 relative à la convention contre les doubles impositions conclue entre la Suisse et le Chili |  | 2010-05-05 | 2010-05-05 ([RO 2010 2213](https://fedlex.data.admin.ch/eli/oc/2010/314)) |
