@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -22,3 +22,4 @@
 | [561.162](561.162%20Arr%C3%AAt%C3%A9%20concernant%20le%20p%C3%A9rim%C3%A8tre%20des%20zones%20sujettes%20%C3%A0%20interdiction.md) | Arrêté concernant le périmètre des zones sujettes à interdiction |  | 2007-07-04 | 2007-07-04 |
 | [561.3](561.3%20D%C3%A9cret%20portant%20adh%C3%A9sion%20au%20concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande.md) | Décret portant adhésion au concordat réglant la coopération en matière de police en Suisse romande |  | 1989-03-20 | 1989-03-20 |
 | [561.4](561.4%20Concordat%20intercantonal%20sur%20la%20coop%C3%A9ration%20assist%C3%A9e%20par%20ordinateur%20des%20cantons%20lors%E2%80%A6%20%28concordat%20ViCLAS%29.md) | Concordat intercantonal sur la coopération assistée par ordinateur des cantons lors de l'élucidation des délits de violence | concordat ViCLAS | 2012-04-01 | 2012-04-01 |
+| [561.5](561.5%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20visant%20%C3%A0%20harmoniser%20l%E2%80%99informatique%20polici%C3%A8re%E2%80%A6%20%28HIP%29.md) | Convention entre la Confédération et les cantons visant à harmoniser l’informatique policière en Suisse | HIP | 2012-11-21 | 2012-11-21 |
