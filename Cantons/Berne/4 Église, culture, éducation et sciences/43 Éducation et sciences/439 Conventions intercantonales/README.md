@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
+![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
 
 ## Domaines
 
@@ -34,12 +34,11 @@
 | [439.181.6](439.181.6%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20pour%20les%20%C3%A9coles%20de%20maturit%C3%A9.md) | Règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité |  | 1998-08-01 | 1998-08-01 |
 | [439.181.7](439.181.7%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20formateur%20et%20formatrice%20d%27adultes.md) | Règlement concernant la reconnaissance des diplômes de formateur et formatrice d'adultes |  | 1998-08-01 | 1998-08-01 |
 | [439.181.8](439.181.8%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20sp%C3%A9cialis%C3%A9.md) | Règlement concernant la reconnaissance des diplômes d'enseignement spécialisé |  | 1999-01-01 | 1999-01-01 |
-| [439.182.1](439.182.1%20Ordonnance%20de%20la%20Conf%C3%A9rence%20des%20directeurs%20cantonaux%20des%20affaires%20sanitaires%20%28CDS%29%20concernant%E2%80%A6%20%28ORDE%29.md) | Ordonnance de la Conférence des directeurs cantonaux des affaires sanitaires (CDS) concernant la reconnaissance des diplômes étrangers | ORDE | 1998-01-01 | 2008-01-01 |
 | [439.182.2](439.182.2%20R%C3%A8glement%20de%20la%20Croix-Rouge%20suisse%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20%C3%A9trangers.md) | Règlement de la Croix-Rouge suisse concernant la reconnaissance des diplômes étrangers |  | 1999-05-20 | 1999-05-20 |
-| [439.182.3](439.182.3%20Ordonnance%20de%20la%20Conf%C3%A9rence%20des%20directeurs%20cantonaux%20des%20affaires%20sanitaires%20%28CDS%29%20concernant%E2%80%A6.md) | Ordonnance de la Conférence des directeurs cantonaux des affaires sanitaires (CDS) concernant la reconnaissance des diplômes cantonaux sanctionnant des formations de la santé publique en Suisse | Ordonnance de reconnaissance des diplômes suisses, ORDS | 1999-07-01 | 2008-01-01 |
 | [439.182.4](439.182.4%20R%C3%A8glement%20de%20la%20Croix-Rouge%20suisse%20%28CRS%29%20concernant%20la%20reconnaissance%20des%20titres%20cantonaux%20%28RRTC%29.md) | Règlement de la Croix-Rouge suisse (CRS) concernant la reconnaissance des titres cantonaux | RRTC | 1999-07-01 | 1999-07-01 |
 | [439.182.5](439.182.5%20Ordonnance%20fixant%20les%20%C3%A9moluments%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directrices%20et%20directeurs%20cantonaux%E2%80%A6%20%28CDS%29.md) | Ordonnance fixant les émoluments de la Conférence suisse des directrices et directeurs cantonaux de la santé | CDS | 2007-01-01 | 2009-05-14 |
 | [439.182.6](439.182.6%20R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directrices%20et%20directeurs%20cantonaux%20de%20la%20sant%C3%A9%20%28CDS%29%E2%80%A6.md) | Règlement de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) concernant l'examen intercantonal pour ostéopathes en Suisse |  | 2007-01-01 | 2007-01-01 |
+| [439.182.61](439.182.61%20Ordonnance%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directrices%20et%20directeurs%20cantonaux%20de%20la%20sant%C3%A9%20%28CDS%29%E2%80%A6%20%28ORDE%29.md) | Ordonnance de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) concernant la reconnaissance et la vérification des qualifications professionnelles étrangères en ostéopathie | ORDE | 2012-11-22 | 2012-11-22 |
 | [439.182.7](439.182.7%20R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directrices%20et%20directeurs%20cantonaux%20de%20la%20sant%C3%A9%20%28CDS%29%E2%80%A6.md) | Règlement de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) concernant les émoluments pour l'examen intercantonal des ostéopathes |  | 2008-02-14 | 2008-02-14 |
 | [439.182.8](439.182.8%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27Accord%20intercantonal%20sur%20l%27harmonisation%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion à l'Accord intercantonal sur l'harmonisation des régimes de bourses d'études |  | 2011-08-01 | 2011-08-01 |
 | [439.20](439.20%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20l%27Accord%20intercantonal%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion du canton de Berne à l'Accord intercantonal universitaire du 20 février 1997 |  | 1998-01-01 | 1998-01-01 |
