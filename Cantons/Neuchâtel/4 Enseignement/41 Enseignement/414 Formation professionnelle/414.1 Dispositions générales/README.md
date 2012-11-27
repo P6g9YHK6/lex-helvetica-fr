@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -40,6 +40,3 @@
 | [414.183](414.183%20R%C3%A8glement%20concernant%20la%20formation%20pour%20adultes%20de%20m%C3%A9capraticien-m%C3%A9capraticienne%E2%80%A6.md) | Règlement concernant la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire |  | 2003-05-01 | 2011-01-01 |
 | [414.184](414.184%20R%C3%A8glement%20concernant%20le%20programme%20d%27enseignement%20professionnel%20de%20la%20formation%20pour%20adultes%E2%80%A6.md) | Règlement concernant le programme d'enseignement professionnel de la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire |  | 2003-05-01 | 2007-08-20 |
 | [414.195](414.195%20Arr%C3%AAt%C3%A9%20concernant%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC) |  | 1997-02-19 | 2011-08-01 |
-| [414.196](414.196%20Arr%C3%AAt%C3%A9%20concernant%20l%27apprentissage%20et%20l%27examen%20d%27apprentissage%20de%20la%20profession%20d%27agriculteur.md) | Arrêté concernant l'apprentissage et l'examen d'apprentissage de la profession d'agriculteur |  | 1998-04-29 | 2011-01-01 |
-| [414.197](414.197%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20de%20la%20profession%E2%80%A6.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de viticulteur |  | 1999-04-14 | 2011-01-01 |
-| [414.198](414.198%20R%C3%A8glement%20concernant%20l%27apprentissage%20et%20l%27examen%20de%20fin%20d%27apprentissage%20de%20la%20profession%20de%20caviste.md) | Règlement concernant l'apprentissage et l'examen de fin d'apprentissage de la profession de caviste |  | 1999-04-14 | 2011-01-01 |
