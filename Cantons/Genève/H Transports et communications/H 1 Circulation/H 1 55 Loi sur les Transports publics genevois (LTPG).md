@@ -4,7 +4,7 @@ nr: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 short: "LTPG"
 link: "https://www.lexfind.ch/fe/de/tol/31083"
-version_date: "2010-08-31"
+version_date: "2012-12-08"
 type: "Loi"
 in_force_since: "2002-05-18"
 source_format: "pdf"
@@ -71,9 +71,9 @@ Les organes administratifs des TPG sont :
 
 1 L’administration des TPG est confiée à un conseil d’administration formé de : (4) a) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier; (4)
 
-- b) 6 membres, dont au moins un conseiller d’Etat, désignés par le Conseil d’Etat;
-- c) 1 membre, choisi en son sein, par le conseil administratif de la Ville de Genève;
-- d) 1 membre, choisi en son sein, par l’Association des communes genevoises;
+- b) 6 membres désignés par le Conseil d’Etat;(11)
+- c) 1 membre désigné par le Conseil administratif de la Ville de Genève; (11)
+- d) 1 membre désigné par l’Association des communes genevoises;(11)
 - e) 1 membre pour la région frontalière française, nommé par le Conseil d’Etat;
 - f) 3 membres faisant partie du personnel des TPG, dont : 1° 1 agent gradé ou appartenant à l’administration, élu au bulletin secret, à la majorité simple, par les agents gradés et le personnel de l’administration; 2° 2 agents non gradés, élus au bulletin secret par le personnel non gradé, selon le système proportionnel appliqué à l’élection du Conseil national, à l’exception de la disposition concernant le cumul.
 
@@ -85,11 +85,11 @@ Les organes administratifs des TPG sont :
 
 #### Art. 11 Incompatibilité <a id="art-11"></a>
 
-1 Les membres du conseil d’administration, quel que soit leur mode de nomination, ne doivent être ni directement, ni indirectement fournisseurs des TPG. 2 Ils ne doivent pas être chargés, directement ou indirectement, de travaux pour le compte des TPG.
+1 Les membres du conseil d’administration, quel que soit leur mode de nomination, ne doivent être ni directement, ni indirectement fournisseurs des TPG. 2 Ils ne doivent pas être chargés, directement ou indirectement, de travaux pour le compte des TPG. 3 Les membres du conseil d’administration ne peuvent siéger dans un exécutif cantonal ou communal, à l’exception du membre visé à l’article 9, lettre d. (11)
 
-#### Art. 12 Magistrats délégués <a id="art-12"></a>
+#### Art. 12(11) Rapport aux autorités <a id="art-12"></a>
 
-Le conseiller d’Etat délégué et le conseiller administratif de la Ville de Genève, membres du conseil d’administration, sont notamment chargés de faire rapport à leurs autorités cantonale ou municipale, sur la gestion des TPG et l’activité du conseil d’administration.
+Les membres du conseil d’administration, désignés par le Conseil d’Etat, l’Association des communes genevoises et le Conseil administratif de la Ville de Genève, sont notamment chargés de faire rapport à leurs autorités cantonale ou municipale sur la gestion des TPG et l’activité du conseil d’administration.
 
 #### Art. 13 Durée des fonctions <a id="art-13"></a>
 
@@ -306,3 +306,4 @@ Modifications :
 | 8. n.t. : 3 | 17.11.2006 | 05.07.2007 |
 | 9. n.t. : 38/1 | 14.03.2008 | 15.05.2008 |
 | 10. a. : 13/4 | 02.07.2010 | 31.08.2010 |
+| 11. n. : 11/3; n.t. : 9/1b, 9/1c, 9/1d, 12 | 12.10.2012 | 08.12.2012 |
