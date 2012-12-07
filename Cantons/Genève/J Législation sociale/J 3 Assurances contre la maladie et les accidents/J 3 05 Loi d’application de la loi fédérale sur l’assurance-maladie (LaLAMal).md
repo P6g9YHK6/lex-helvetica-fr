@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2012-11-01"
+version_date: "2012-12-08"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -323,7 +323,7 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 
 #### Art. 39 Compétences, nominations <a id="art-39"></a>
 
-1 Un Tribunal arbitral (ci-après : tribunal) est chargé aux termes de l'article 26, alinéa 4, de la loi fédérale sur l'assurance-invalidité, de l'article 89 de la loi fédérale sur l'assurance-maladie et de l'article 57 de la loi fédérale sur l'assurance-accidents de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 4 ans par le Conseil d'Etat, sur proposition des organismes et groupements intéressés.(4) 2 La compétence de ce tribunal s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
+1 Un Tribunal arbitral (ci-après : tribunal) est chargé aux termes de l'article 27bis de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, de l'article 89 de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, de l'article 57 de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, et de l'article 27 de la loi fédérale sur l'assurance militaire, du 19 juin 1992, de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 4 ans par le Conseil d'Etat, sur proposition des organismes et groupements intéressés.(28) 2 La compétence de ce tribunal s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
 
 #### Art. 40 Membres <a id="art-40"></a>
 
@@ -346,7 +346,10 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 - o) 3 représentants des autres assureurs au sens de l’article 13 LAMal et de l’article 68 de la loi fédérale sur l’assurance-accidents;
 - p) 3 représentants des organisations d’aide et de soins à domicile;
 - q) 3 représentants des organisations d’ergothérapie;
-- r) 3 représentants des logopédistes-orthophonistes.
+- r) 3 représentants des logopédistes-orthophonistes;
+- s) 3 représentants de l'assurance-invalidité;(28)
+- t) 3 représentants des techniciens ou d'autres professionnels des métiers du domaine médical en fonction des besoins de la cause; (28)
+- u) 3 représentants de l'assurance militaire.(28)
 
 2 Ses membres doivent être de nationalité suisse et domiciliés dans le canton de Genève. (23)
 
@@ -467,3 +470,6 @@ n.t. : 20/1b, 22/6, 23A
 | 27. n. : 10A, 19/3, 33/3, 51/7; | 15.12.2011 | 15.02.2012 |
 
 n.t. : section 5 du chap. III, 10, 11, 31; a. : 23A/5
+
+| 28. n. : 40/1s, 40/1t, 40/1u; n.t. : 39/1 | 12.10.2012 | 08.12.2012 |
+|---|---|---|
