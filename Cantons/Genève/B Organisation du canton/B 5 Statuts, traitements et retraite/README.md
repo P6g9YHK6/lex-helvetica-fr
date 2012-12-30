@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -32,7 +32,6 @@
 | [B 5 15.30](B%205%2015.30%20R%C3%A8glement%20instituant%20des%20commissions%20du%20personnel%20au%20sein%20de%20l%27administration%20cantonale%20%28RComPers%29.md) | Règlement instituant des commissions du personnel au sein de l'administration cantonale | RComPers | 1996-06-20 | 2006-02-28 |
 | [B 5 15.34](B%205%2015.34%20R%C3%A8glement%20instituant%20une%20commission%20paritaire%20charg%C3%A9e%20d%E2%80%99examiner%20l%E2%80%99am%C3%A9lioration%20g%C3%A9n%C3%A9rale%E2%80%A6%20%28RComPrest%29.md) | Règlement instituant une commission paritaire chargée d’examiner l’amélioration générale des prestations offertes aux usagers des établissements publics médicaux | RComPrest | 1994-01-01 | 2010-05-18 |
 | [B 5 16](B%205%2016%20Loi%20sur%20les%20augmentations%20annuelles%20dues%20aux%20membres%20du%20personnel%20de%20l%27Etat%20%28LAMPE%29.md) | Loi sur les augmentations annuelles dues aux membres du personnel de l'Etat | LAMPE | 2009-08-25 | 2010-08-31 |
-| [B 5 17](B%205%2017%20Loi%20sur%20la%20suspension%20temporaire%20des%20augmentations%20annuelles%20dues%20aux%20membres%20du%20personnel%E2%80%A6%20%28LAMPE%29.md) | Loi sur la suspension temporaire des augmentations annuelles dues aux membres du personnel de l'Etat | LAMPE | 2005-01-01 | 2012-01-01 |
 | [B 5 20](B%205%2020%20Loi%20instaurant%20des%20mesures%20d%E2%80%99encouragement%20%C3%A0%20la%20retraite%20anticip%C3%A9e%20%28LERA%29.md) | Loi instaurant des mesures d’encouragement à la retraite anticipée | LERA | 2000-01-01 | 2010-08-31 |
 | [B 5 30](B%205%2030%20Loi%20concernant%20l%E2%80%99adaptation%20au%20co%C3%BBt%20de%20la%20vie%20des%20pensions%20servies%20aux%20retrait%C3%A9s%20et%20pensionn%C3%A9s%E2%80%A6%20%28LACVP%29.md) | Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance | LACVP | 1994-06-25 | 2012-09-03 |
 | [B 5 35](B%205%2035%20Loi%20concernant%20un%20pont-retraite%20en%20faveur%20du%20personnel%20assur%C3%A9%20par%20la%20Caisse%20de%20pr%C3%A9voyance%E2%80%A6%20%28LPRCP%29.md) | Loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et de la prison | LPRCP | 2011-01-01 | 2011-01-01 |
