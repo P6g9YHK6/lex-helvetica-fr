@@ -4,7 +4,7 @@ nr: "E 6 10"
 title: "Loi sur la profession d’avocat"
 short: "LPAv"
 link: "https://www.lexfind.ch/fe/de/tol/31362"
-version_date: "2012-09-03"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -384,7 +384,9 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 26\. Art. 156 ch. 2 (extorsion et chantage par métier)
 
-27\. Art. 156 ch. 3 (extorsion et chantage aggravés) 28. Art. 156 ch. 4 (extorsion et chantage aggravés)
+27\. Art. 156 ch. 3 (extorsion et chantage aggravés)
+
+28\. Art. 156 ch. 4 (extorsion et chantage aggravés)
 
 29\. Art. 158 ch. 1 al. 3 (gestion déloyale aggravée)
 
@@ -422,9 +424,7 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 46\. Art. 193 (abus de la détresse)
 
-47\. Art. 195 (encouragement à la prostitution)
-
-48\. Art. 221 al. 1 (incendie intentionnel)
+47\. Art. 195 (encouragement à la prostitution) 48. Art. 221 al. 1 (incendie intentionnel)
 
 49\. Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
 
@@ -474,7 +474,9 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 72\. Art. 266 bis (entreprises et menées de l’étranger contre la sécurité de la Suisse)
 
-73\. Art. 267 ch. 1 (trahison diplomatique) 74. Art. 271 ch. 1 in fine et ch. 2 (actes exécutés sans droit pour un Etat étranger)
+73\. Art. 267 ch. 1 (trahison diplomatique)
+
+74\. Art. 271 ch. 1 in fine et ch. 2 (actes exécutés sans droit pour un Etat étranger)
 
 75\. Art. 272 ch. 2 (service de renseignements politiques)
 
@@ -514,6 +516,8 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 93\. LCD (violation de la loi sur la concurrence déloyale avec plancher de 100 000 F)
 
+94\. 90 al. 3 LCR (violation intentionnelle des règles fondamentales de la circulation) (10)
+
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
 26.04.2002 01.06.2002
@@ -535,9 +539,10 @@ n.t. : chap. IV, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33
 | 5. n. : 32/1 phr. 3 | 02.07.2010 | 31.08.2010 |
 | 6. n.t. : 7/a, 8 | 26.09.2010 | 01.01.2011 |
 | 7. n.t. : 18, 37/4, 38/2, 39/2, 40/3; a. : 50 | 28.11.2010 | 01.01.2011 |
-| 8. n. : 8A/4; | 27.05.2011 | 27.09.2011 |
+| 8. n. : 8A/4, liste des infractions; | 27.05.2011 | 27.09.2011 |
 
 n.t. : 8A/1, 8A/2, 33/1, 34, 36, 37, 39, 40; a. : 33/2, 38, 41
 
 | 9. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
+| 10. n. : ch. 94 (liste des infractions) | 13.12.2012 | 01.01.2013 |
