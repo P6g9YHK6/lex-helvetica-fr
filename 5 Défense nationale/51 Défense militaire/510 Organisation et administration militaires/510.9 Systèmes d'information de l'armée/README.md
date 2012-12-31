@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [510.91](510.91%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20syst%C3%A8mes%20d%E2%80%99information%20de%20l%E2%80%99arm%C3%A9e%20et%20du%20DDPS%20%28LSIA%29.md) | Loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS (LSIA) | LSIA | 2010-01-01 | 2012-07-16 ([RO 2012 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)) |
+| [510.91](510.91%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20syst%C3%A8mes%20d%E2%80%99information%20de%20l%E2%80%99arm%C3%A9e%20et%20du%20DDPS%20%28LSIA%29.md) | Loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS (LSIA) | LSIA | 2010-01-01 | 2013-01-01 ([RO 2012 6775](https://fedlex.data.admin.ch/eli/oc/2012/818)) |
 | [510.911](510.911%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%27information%20de%20l%27arm%C3%A9e%20et%20du%20DDPS%20%28OSIAr%29.md) | Ordonnance du 16 décembre 2009 sur les systèmes d'information de l'armée et du DDPS (OSIAr) | OSIAr | 2010-01-01 | 2012-01-01 ([RO 2011 5589](https://fedlex.data.admin.ch/eli/oc/2011/786)) |
