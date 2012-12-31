@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [214.431.1](214.431.1%20Ordonnance%20sur%20l%27%C3%A9tablissement%20d%27inventaires.md) | Ordonnance sur l'établissement d'inventaires |  | 2005-01-01 | 2009-01-01 |
+| [214.431.1](214.431.1%20Ordonnance%20sur%20l%27%C3%A9tablissement%20d%27inventaires.md) | Ordonnance sur l'établissement d'inventaires |  | 2005-01-01 | 2013-01-01 |
