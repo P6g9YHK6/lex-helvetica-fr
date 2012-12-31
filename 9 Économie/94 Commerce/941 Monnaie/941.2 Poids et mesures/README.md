@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -30,6 +30,7 @@
 | [941.261](941.261%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20utilis%C3%A9s%20pour%20le%20contr%C3%B4le%20de%20la%20vitesse%E2%80%A6.md) | Ordonnance du DFJP du 28 novembre 2008 sur les instruments de mesure utilisés pour le contrôle de la vitesse et la surveillance de la circulation routière aux feux rouges (Ordonnance sur les instruments de mesure de vitesse) |  | 2009-03-31 | 2009-03-31 ([RO 2009 183](https://fedlex.data.admin.ch/eli/oc/2009/29)) |
 | [941.27](941.27%20Loi%20sur%20l%27Institut%20f%C3%A9d%C3%A9ral%20de%20m%C3%A9trologie%20%28LIFM%29.md) | Loi du 17 juin 2011 sur l'Institut fédéral de métrologie (LIFM) | LIFM | 2012-01-01 | 2013-01-01 ([RO 2011 6515](https://fedlex.data.admin.ch/eli/oc/2011/902)) |
 | [941.271](941.271%20Ordonnance%20sur%20la%20pr%C3%A9paration%20de%20la%20phase%20initiale%20d%27exploitation%20de%20l%27Institut%20f%C3%A9d%C3%A9ral%E2%80%A6.md) | Ordonnance du 16 décembre 2011 sur la préparation de la phase initiale d'exploitation de l'Institut fédéral de métrologie |  | 2012-01-01 | 2012-01-01 ([RO 2011 6525](https://fedlex.data.admin.ch/eli/oc/2011/903)) |
+| [941.272](941.272%20Ordonnance%20sur%20l%27Institut%20f%C3%A9d%C3%A9ral%20de%20m%C3%A9trologie%20%28OIFM%29.md) | Ordonnance du 21 novembre 2012 sur l'Institut fédéral de métrologie (OIFM) | OIFM | 2013-01-01 | 2013-01-01 ([RO 2012 6887](https://fedlex.data.admin.ch/eli/oc/2012/832)) |
 | [941.292](941.292%20Ordonnance%20sur%20les%20t%C3%A2ches%20et%20les%20comp%C3%A9tences%20des%20cantons%20en%20mati%C3%A8re%20de%20m%C3%A9trologie.md) | Ordonnance du 15 février 2006 sur les tâches et les compétences des cantons en matière de métrologie |  | 2006-10-30 | 2006-10-30 ([RO 2006 1637](https://fedlex.data.admin.ch/eli/oc/2006/253)) |
 | [941.293](941.293%20Ordonnance%20sur%20les%20laboratoires%20de%20v%C3%A9rification.md) | Ordonnance du 15 février 2006 sur les laboratoires de vérification |  | 2006-10-30 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [941.298.1](941.298.1%20Ordonnance%20sur%20les%20%C3%A9moluments%20de%20v%C3%A9rification%20et%20de%20contr%C3%B4le%20en%20m%C3%A9trologie%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 23 novembre 2005 sur les émoluments de vérification et de contrôle en métrologie (Ordonnance sur les émoluments de vérification, OEmV) | OEmV | 2006-01-01 | 2011-07-01 ([RO 2011 2191](https://fedlex.data.admin.ch/eli/oc/2011/297)) |
