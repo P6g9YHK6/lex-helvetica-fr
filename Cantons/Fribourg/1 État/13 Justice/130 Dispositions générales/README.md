@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [130.1](130.1%20Loi%20sur%20la%20justice%20%28LJ%29.md) | Loi sur la justice | LJ | 2007-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [130.1](130.1%20Loi%20sur%20la%20justice%20%28LJ%29.md) | Loi sur la justice | LJ | 2007-01-01 | 2013-01-01 ([FR 2012_016](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3359/pdf_file)) |
 | [130.11](130.11%20R%C3%A8glement%20sur%20la%20justice%20%28RJ%29.md) | Règlement sur la justice | RJ | 2008-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [130.21](130.21%20R%C3%A8glement%20du%20Conseil%20de%20la%20magistrature%20%28RCM%29.md) | Règlement du Conseil de la magistrature | RCM | 2008-01-01 | 2011-01-01 ([FR 2011_035](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/71/pdf_file)) |
 | [130.41](130.41%20Ordonnance%20du%20Conseil%20de%20la%20magistrature%20concernant%20la%20publication%20des%20r%C3%A8glements%20internes%E2%80%A6.md) | Ordonnance du Conseil de la magistrature concernant la publication des règlements internes des autorités judiciaires |  | 2012-10-01 | 2012-10-01 ([FR 2013_031](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3677/pdf_file)) |
