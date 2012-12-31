@@ -4,7 +4,7 @@ nr: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 short: "LComPS"
 link: "https://www.lexfind.ch/fe/de/tol/31732"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -27,9 +27,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 1 Il est institué une commission de surveillance des professions de la santé et des droits des patients (ci-après : la commission de surveillance). 2 Cette commission est chargée de veiller :
 
 - a) au respect des prescriptions légales régissant les professions de la santé et les institutions de santé visées par la loi sur la santé, du 7 avril 2006;
-- b) à la protection des personnes atteintes de troubles psychiques et de déficience mentale, conformément à la loi sur la santé et à la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006.
-
-3 Dans tous les cas, elle veille au respect du droit des patients.
+- b) au respect du droit des patients.(6)
 
 ### Art. 2 Rattachement <a id="art-2"></a>
 
@@ -37,34 +35,35 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Titre II Organisation et compétences
 
-### Art. 3 Composition <a id="art-3"></a>
+### Art. 3(6) Composition <a id="art-3"></a>
 
-1 La commission de surveillance est constituée d'un président ayant une formation juridique adéquate et de 25 membres titulaires. Elle élit en son sein un vice-président. 2 Les membres titulaires de la commission de surveillance ayant le droit de vote sont :
+1 La commission de surveillance est constituée d'un président ayant une formation juridique adéquate et de 19 membres titulaires. Elle élit en son sein un vice-président. 2 Le président peut déléguer les tâches que l'article 15 du règlement sur les commissions officielles, du 10 mars 2010, lui confie. 3 Les membres titulaires de la commission de surveillance ayant le droit de vote sont :
 
 - a) 2 médecins spécialistes en médecine générale ou interne;
 - b) 1 médecin pratiquant des interventions de type chirurgical ou diagnostique;
-- c) 4 médecins spécialistes en psychiatrie;
+- c) 1 médecin spécialiste en psychiatrie;
 - d) 2 infirmiers;
 - e) 1 médecin-dentiste;
 - f) 1 médecin spécialiste en pharmaco-toxicologie;
-- g) 2 membres d'organisations se vouant statutairement à la défense des droits des patients;
-- h) 1 magistrat ou un ancien magistrat du pouvoir judiciaire et deux avocats;
+- g) 1 membre d'une organisation se vouant statutairement à la défense des droits des patients;
+- h) 1 avocat;
 - i) 2 représentants de partis politiques n'appartenant pas à l'une des professions de la santé visées par la loi sur la santé, du 7 avril 2006;
 - j) 1 pharmacien;
-- k) 1 travailleur social.
+- k) 1 travailleur social;
+- l) 1 ophtalmologue;
+- m) 1 gynécologue.
 
-3 Les membres titulaires sans droit de vote sont :
+4 Les membres titulaires sans droit de vote sont :
 
 - a) le directeur de la direction générale de la santé;
 - b) le médecin cantonal;
-- c) le pharmacien cantonal;
-- d) le procureur général et le président du tribunal tutélaire, et les suppléants désignés par eux parmi des magistrats du pouvoir judiciaire. Ils assistent de droit aux séances de la commission de surveillance pour tous les dossiers concernant l'application de l'article 1, alinéa 2, lettre b, de la présente loi. A ce titre, ils peuvent s'adresser aux institutions de santé pour s'informer des dossiers dont ils sont saisis.
+- c) le pharmacien cantonal.
 
-4 Lorsque la nature de l'affaire le justifie, la commission de surveillance peut, de cas en cas, associer à ses travaux, avec droit de vote, tout autre praticien ou spécialiste de la branche concernée par l'affaire en cause. 5 Lorsque la commission de surveillance est saisie conformément à l’article 7, alinéa 1, lettres c à f, de la présente loi, elle peut faire appel à un psychiatre figurant sur la liste établie à cet effet par le Conseil d’Etat, lequel a droit de vote. 6 Pour les affaires vétérinaires, le vétérinaire cantonal assiste aux séances, sans droit de vote.
+5 Lorsque la nature de l'affaire le justifie, la commission de surveillance peut, de cas en cas, associer à ses travaux, avec droit de vote, tout autre praticien ou spécialiste de la branche concernée par l'affaire en cause. 6 Pour les affaires vétérinaires, le vétérinaire cantonal assiste aux séances, sans droit de vote.
 
 ### Art. 4 Nomination <a id="art-4"></a>
 
-1 La commission de surveillance est nommée pour une période de 4 ans. 2 Le président et les membres visés à l'article 3, alinéas 2 à 5 de la présente loi sont nommés par le Conseil d'Etat, à l'exception des membres visés à l'article 3, alinéa 2, lettre i, qui sont nommés par le Grand Conseil, et des membres visés à l'article 3, alinéa 3, lettre d, qui siègent de droit. 3 Trois des membres visés à l'article 3, alinéa 2, lettres a à c, doivent être choisis hors des établissements publics médicaux. 4 Simultanément à la nomination des membres, il est procédé à la désignation d'un nombre égal de suppléants, choisis selon les mêmes règles.
+1 Les membres de la commission de surveillance sont nommés pour une période de 4 ans. (6) 2 Le président et les membres visés par l'article 3, alinéas 3 et 4, de la présente loi sont nommés par le Conseil d'Etat, à l'exception des membres visés à l'article 3, alinéa 3, lettre i, qui sont nommés par le Grand Conseil.(6) 3 Deux des membres visés à l'article 3, alinéa 3, lettres a à c, doivent être choisis hors des établissements publics médicaux. (6) 4 Simultanément à la nomination des membres, il est procédé à la désignation d'un nombre égal de suppléants, choisis selon les mêmes règles.
 
 ### Art. 5 Suppléance <a id="art-5"></a>
 
@@ -78,15 +77,11 @@ En cas d'empêchement durable ou de récusation, les membres titulaires de la co
 
 1 Dans le cadre de son mandat, la commission de surveillance exerce d'office ou sur requête les attributions suivantes :
 
-- a) elle instruit en vue d’un préavis ou d’une décision les cas de violation des dispositions de la loi sur la santé ou de la loi sur la privation de liberté à des fins d’assistance, du 7 avril 2006, concernant les professionnels de la santé et les institutions de santé, ainsi que les cas de violation des droits des patients;
+- a) elle instruit en vue d'un préavis ou d'une décision les cas de violation des dispositions de la loi sur la santé, du 7 avril 2006, concernant les professionnels de la santé et les institutions de santé, ainsi que les cas de violation des droits des patients;(6)
 - b) elle fonctionne comme organe de recours contre les amendes infligées par le médecin cantonal et le pharmacien cantonal concernant les professionnels de la santé et les institutions de santé;(1)
-- c) elle peut faire examiner toute personne qui lui est signalée comme atteinte de troubles psychiques ou de déficience mentale par sa famille, ses proches, un médecin, les autorités ou tout autre personne;
-- d) elle statue d'office ou sur recours sur les décisions d'admissions non volontaires de personnes présentant des troubles psychiques ou une déficience mentale;
-- e) elle statue d'office lors de sorties refusées par le médecin responsable du service;
-- f) elle statue sur les demandes d’interdiction ou de levée des mesures de contraintes;
-- g) elle peut émettre les directives et les instructions nécessaires au respect des dispositions de la loi sur la santé et de la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006.
+- c) elle peut émettre les directives et les instructions nécessaires au respect des dispositions de la loi sur la santé, du 7 avril 2006. (6)
 
-2 En cas de concours d’application entre les prescriptions légales régissant les professions de la santé et les institutions de la santé et la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, la commission de surveillance statue sur l’ensemble des griefs et prétentions fondés sur l’une ou l’autre de ces lois selon les dispositions de procédure de la présente loi. Les compétences de la commission du secret professionnel, instituée par la loi sur la santé, du 7 avril 2006, sont réservées. La chambre administrative de la Cour de justice(5) doit cependant inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.(2) 3 La commission de surveillance n'a pas compétence pour modifier ou annuler les notes d'honoraires ou factures des praticiens et des institutions de santé. Elle n’est pas compétente pour statuer sur les actions en responsabilité civile ni pour allouer des dommages-intérêts.(2) 4 La commission de surveillance adresse chaque année un rapport d'activité au Conseil d'Etat. (2)
+2 En cas de concours d'application entre les prescriptions légales régissant les professions de la santé et les institutions de la santé et la loi sur l'information du public, l'accès aux documents et la protection des données personnelles, du 5 octobre 2001, le président de la commission de surveillance statue sur l'ensemble des griefs et prétentions fondés sur l'une ou l'autre de ces lois selon les dispositions de procédure de la présente loi. Les compétences de la commission chargée de statuer sur les demandes de levée du secret professionnel, instituée par la loi sur la santé, du 7 avril 2006, sont réservées. La chambre administrative de la Cour de justice doit cependant inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.(6) 3 La commission de surveillance n'a pas compétence pour modifier ou annuler les notes d'honoraires ou factures des praticiens et des institutions de santé. Elle n’est pas compétente pour statuer sur les actions en responsabilité civile ni pour allouer des dommages-intérêts.(2) 4 La commission de surveillance adresse chaque année un rapport d'activité au Conseil d'Etat qui le rend public. (6)
 
 ## Titre III Procédure
 
@@ -106,8 +101,7 @@ Le patient qui saisit la commission de surveillance, la personne habilitée à d
 
 - a) d'un classement immédiat;
 - b) de l'envoi du dossier en médiation;
-- c) de l'envoi du dossier pour instruction à une sous-commission conformément au chapitre IV du titre III de la présente loi;
-- d) de l'envoi du dossier pour instruction à une délégation conformément au chapitre V du titre III de la présente loi.
+- c) de l'envoi du dossier pour instruction à une sous-commission conformément au chapitre IV du titre III de la présente loi.
 
 3 Il informe le médecin cantonal, le pharmacien cantonal ou le vétérinaire cantonal de l’ouverture d’une procédure et leur transmet copie de la plainte ou de la dénonciation. 4 Si un intérêt public le justifie, il peut également informer la direction d’une institution de santé de l’ouverture d’une procédure concernant l’un de ses employés et lui transmettre copie de la plainte ou de la dénonciation.
 
@@ -115,13 +109,13 @@ Le patient qui saisit la commission de surveillance, la personne habilitée à d
 
 1 La procédure devant la commission de surveillance ainsi que la médiation sont gratuites. 2 La commission de surveillance peut toutefois mettre un émolument à charge de la partie qui agit de manière téméraire ou de celui ou celle qui fait un emploi abusif des procédures.
 
-#### Art. 12 Huis clos <a id="art-12"></a>
+#### Art. 12(6) Huis clos <a id="art-12"></a>
 
-La commission de surveillance, son bureau, ses sous-commissions, ses délégations et l'instance de médiation siègent à huis clos.
+La commission de surveillance, son bureau, ses sous-commissions et l'instance de médiation siègent à huis clos.
 
 #### Art. 13 Autres règles de procédure <a id="art-13"></a>
 
-1 Un règlement particulier détermine le fonctionnement de la commission de surveillance et de son instance de médiation. 2 L’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985. (4) 3 Pour le surplus, la loi sur la procédure administrative, du 12 septembre 1985, est applicable.
+1 Un règlement particulier détermine le fonctionnement de la commission de surveillance et de son instance de médiation. 2 La commission de surveillance peut édicter un règlement de fonctionnement interne. (6) 3 L’assistance juridique gratuite est accordée au demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985. (6) 4 Pour le surplus, la loi sur la procédure administrative, du 12 septembre 1985, est applicable. (6)
 
 ### Chapitre II Classement
 
@@ -137,7 +131,7 @@ Le bureau peut également classer les dénonciations manifestement mal fondées,
 
 #### Art. 16 Instance de médiation <a id="art-16"></a>
 
-1 A moins qu’un intérêt public prépondérant ne justifie l’instruction de l’affaire par la commission de surveillance, le bureau peut proposer aux parties de résoudre à l'amiable leur litige grâce au concours d'un médiateur figurant sur la liste des médiateurs agréés par le Conseil d'Etat. 2 Le médiateur communique au mis en cause copie de la plainte et convoque les parties qui sont tenues de comparaître personnellement. Il les informe qu'elles ont un délai de 3 mois pour négocier un protocole d'accord. 3 En cas d'accord, les parties signent un protocole qui en atteste, lequel est communiqué pour information au bureau. Dans le cas contraire, le médiateur informe le bureau de l'échec de la médiation. 4 Le médiateur est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l'exercice de la médiation. Quelle que soit l'issue de celle-ci, aucune des parties ne peut se prévaloir de ce qui a été déclaré devant le médiateur. Les autorités judiciaires et administratives ne sont pas autorisées à ordonner l'apport de son dossier. 5 Si l'intérêt public l'exige, le bureau peut mettre un terme à la médiation et instruire le dossier conformément aux chapitres IV et V du titre III de la présente loi.
+1 A moins qu’un intérêt public prépondérant ne justifie l’instruction de l’affaire par la commission de surveillance, le bureau peut proposer aux parties de résoudre à l'amiable leur litige grâce au concours d'un médiateur figurant sur la liste des médiateurs agréés par le Conseil d'Etat. 2 Le médiateur communique au mis en cause copie de la plainte et convoque les parties qui sont tenues de comparaître personnellement. Il les informe qu'elles ont un délai de 3 mois pour négocier un protocole d'accord. 3 En cas d'accord, les parties signent un protocole qui en atteste, lequel est communiqué pour information au bureau. Dans le cas contraire, le médiateur informe le bureau de l'échec de la médiation. 4 Le médiateur est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l'exercice de la médiation. Quelle que soit l'issue de celle-ci, aucune des parties ne peut se prévaloir de ce qui a été déclaré devant le médiateur. Les autorités judiciaires et administratives ne sont pas autorisées à ordonner l'apport de son dossier. 5 Si l'intérêt public l'exige, le bureau peut mettre un terme à la médiation et instruire le dossier conformément au chapitre IV du titre III de la présente loi. (6)
 
 ### Chapitre IV Sous-commissions et commission plénière
 
@@ -147,14 +141,13 @@ Le bureau peut également classer les dénonciations manifestement mal fondées,
 
 #### Art. 18 Commission plénière <a id="art-18"></a>
 
-1 La commission de surveillance ne peut délibérer valablement en séance plénière qu'en présence de 7 de ses membres ayant le droit de vote, comprenant au moins un homme et une femme. 2 Parmi ces membres doivent figurer nécessairement :
+1 La commission de surveillance ne peut délibérer valablement en séance plénière qu'en présence de 5 de ses membres ayant le droit de vote, comprenant au moins un homme et une femme.(6) 2 Parmi ces membres doivent figurer nécessairement :
 
 - a) le président ou le vice-président;
 - b) un membre non professionnel de la santé;
-- c) deux médecins dont l'un choisi hors des établissements publics médicaux;
-- d) un magistrat ou un avocat.
+- c) deux médecins dont l'un choisi hors des établissements publics médicaux.
 
-3 Pour les cas où l'affaire concerne une profession non représentée dans les membres visés à l'alinéa 2, il doit également être fait appel à son représentant. 4 Lorsque la commission de surveillance se prononce sur une question de principe ou change de jurisprudence, sa décision doit être entérinée par 13 de ses membres au moins.
+3 Pour les cas où l'affaire concerne une profession non représentée dans les membres visés à l'alinéa 2, il doit également être fait appel à son représentant. 4 Lorsque la commission de surveillance se prononce sur une question de principe ou change de jurisprudence, sa décision doit être entérinée par 7 de ses membres au moins. (6)
 
 #### Art. 19(1) Préavis <a id="art-19"></a>
 
@@ -162,7 +155,7 @@ La commission de surveillance émet un préavis à l’intention du département
 
 #### Art. 20 Décision <a id="art-20"></a>
 
-1 En cas de violation des droits des patients, la commission de surveillance peut émettre une injonction impérative au praticien concerné sous menace des peines prévues à l'article 292 du code pénal ou une décision constatatoire. 2 En cas de violation des dispositions de la loi sur la santé, du 7 avril 2006, ou de la loi sur la privation de liberté à des fins d’assistance, du 7 avril 2006, elle est également compétente pour prononcer un avertissement, un blâme et/ou une amende jusqu'à 50 000 F. 3 Si aucune violation n’est constatée, elle procède au classement de la procédure.
+1 En cas de violation des droits des patients, la commission de surveillance peut émettre une injonction impérative au praticien concerné sous menace des peines prévues à l'article 292 du code pénal ou une décision constatatoire. 2 En cas de violation des dispositions de la loi sur la santé, du 7 avril 2006, la commission de surveillance est également compétente pour prononcer un avertissement, un blâme et/ou une amende jusqu'à 20 000 F.(6) 3 Si aucune violation n’est constatée, elle procède au classement de la procédure.
 
 #### Art. 21 Notification de la décision <a id="art-21"></a>
 
@@ -172,45 +165,7 @@ La commission de surveillance émet un préavis à l’intention du département
 
 1 Les décisions prises en vertu de l’article 7, alinéas 1, lettres a et b, et 2, peuvent faire l’objet, dans un délai de 30 jours, d’un recours à la chambre administrative de la Cour de justice(5), laquelle a accès au dossier médical du patient concerné. Il lui appartient de prendre les mesures nécessaires au maintien de la confidentialité des données auxquelles elle a ainsi accès.(2) 2 Le plaignant, au sens de l’article 8, alinéa 1 de la présente loi, ne peut pas recourir contre les sanctions administratives prononcées par la commission de surveillance. 3 Lorsque la commission de surveillance a statué dans le cadre d’un concours d’application entre les prescriptions légales régissant les professions de la santé et les institutions de santé et la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, la chambre administrative de la Cour de justice(5) doit inviter le préposé cantonal à la protection des données et à la transparence à participer à la procédure de recours.(2)
 
-### Chapitre V Délégations
-
-#### Art. 23 Composition <a id="art-23"></a>
-
-1 Dans les cas visés à l’article 7, alinéa 1, lettres c et f, l’instruction du dossier est confiée à une délégation composée de 3 membres de la commission de surveillance, dont un psychiatre et un membre d’organisation se vouant statutairement à la défense des droits des patients. 2 Dans les cas visés à l’article 7, alinéa 1, lettres d et e, l’instruction du dossier est confiée à une délégation composée de 4 membres de la commission de surveillance, dont deux psychiatres et un membre d’organisation se vouant statutairement à la défense des droits des patients.
-
-#### Art. 24 Accès aux dossiers médicaux <a id="art-24"></a>
-
-Les dossiers médicaux des patients concernés doivent être présentés sur toute réquisition de la délégation.
-
-#### Art. 25 Visite <a id="art-25"></a>
-
-Les délégations peuvent visiter dans toute institution de santé les personnes qui lui sont signalées comme atteintes d’affections mentales.
-
-#### Art. 26 Appel à la force publique <a id="art-26"></a>
-
-1 Les délégations font appel au besoin à des personnes qualifiées ou à la force publique pour faire procéder à l'examen du patient ou pour le faire hospitaliser. 2 Un médecin, qui répond aux conditions de l'article 4 de la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006, doit, sauf circonstances exceptionnelles, être présent lors de l'intervention.
-
-#### Art. 27 Décision <a id="art-27"></a>
-
-1 Au terme de l’instruction, les délégations rendent une décision succinctement motivée qui est immédiatement exécutoire. 2 Cette décision doit être rapportée à la commission plénière.
-
-#### Art. 28 Notification de la décision <a id="art-28"></a>
-
-En sus des parties, la décision est notifiée le cas échéant aux proches de la personne concernée.
-
-#### Art. 29 Procédure spécifique en matière de privation de liberté à des fins d’assistance et de mesures de contraintes <a id="art-29"></a>
-
-1 Pour autant que son état de santé le permette, le patient est entendu oralement lorsque :
-
-- a) la commission de surveillance statue sur recours sur les décisions d'admissions non volontaires;
-- b) la commission de surveillance statue d'office sur les décisions refusant la sortie;
-- c) la commission de surveillance statue sur les demandes d'interdiction ou de levée des mesures de contrainte.
-
-De même, la commission de surveillance procède à l'audition du médecin qui a refusé la sortie et de celui qui a imposé les mesures de contraintes. 2 Les recours interjetés en vertu de l’article 7, alinéa 1, lettre d, de la présente loi se font sous forme de simples requêtes. 3 Lorsque les délégations statuent sur le maintien de l’admission non volontaire en vertu de l'article 10 de la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006, ou en tant qu’organe de recours en vertu des articles 9, alinéa 1, et 12, alinéa 3, de ladite loi ou encore lorsqu’elle statue sur une demande d’interdiction ou de levée des mesures de contrainte en vertu de l’article 51, alinéa 2, de la loi sur la santé, du 7 avril 2006, elle doit se prononcer dans les 3 jours ouvrables. Dès réception de la demande, la délégation décide si elle a effet suspensif.
-
-#### Art. 30 Recours <a id="art-30"></a>
-
-1 Les décisions de la délégation prises dans le cadre de l’article 7, alinéa 1, lettres c à e, de la présente loi peuvent faire l'objet d'un recours à la chambre civile de la Cour de justice (5) dans un délai de 10 jours, laquelle a accès au dossier médical du patient concerné. 2 Les décisions de la délégation prises dans le cadre de l’article 7, alinéa 1, lettre f, de la présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice(5) dans un délai de 10 jours, laquelle a accès au dossier médical du patient concerné. 3 Les proches de la personne concernée ont également qualité pour recourir. 4 Lorsqu'elle est saisie d'un recours fondé sur l'article 7, alinéa 1, lettres d à f, de la présente loi, la Cour de justice (5) doit convoquer les parties dans les 3 jours ouvrables et statuer à bref délai. Dans les autres cas, le délai de convocation est porté à 30 jours au plus. 5 Le recours n'a pas d'effet suspensif, sauf décision contraire de la Cour de justice (5). En cas de demande d'effet suspensif, la Cour de justice (5) doit statuer dans les 3 jours ouvrables sur cette requête lorsqu'elle est saisie d'un recours fondé sur l'article 7, alinéa 1, lettres d à f, de la présente loi. Dans les autres cas, la Cour de justice(5) doit statuer dans les 30 jours.
+#### [Art. 23, 24, 25, 26, 27, 28, 29, 30] (6)
 
 ## Titre IV Dispositions finales et transitoires
 
@@ -248,3 +203,6 @@ n.t. : 22/1
 |---|---|---|
 | 4. n.t. : 13/2 | 26.09.2010 | 01.01.2011 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (7/2, 22/1, 22/3, 30/1, 30/2, 30/4, 30/5) | 01.01.2011 | 01.01.2011 |
+| 6. n. : (d. : 13/2-3 >> 13/3-4) 13/2; | 12.10.2012 | 01.01.2013 |
+
+n.t. : 1/2b, 3, 4/1, 4/2, 4/3, 7/1a, 7/1c, 7/2, 7/4, 12, 16/5, 18/1, 18/4, 20/2; a. : 1/3, 7/1c, 7/1d, 7/1e, 7/1f ( d. : 7/1g >> 7/1c), 10/2d, 18/2d, chap. V du titre III, 23, 24, 25, 26, 27, 28, 29, 30
