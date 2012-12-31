@@ -3,8 +3,8 @@ sr: "843"
 title: "Loi fédérale du 4 octobre 1974 encourageant la construction et l'accession à la propriété de logements (LCAP)"
 short: "LCAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20090321/fr"
-version_date: "2009-03-21"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1975/498_498_498/20130101/fr"
+version_date: "2013-01-01"
 type: "Loi fédérale"
 adopted: "1974-10-04"
 in_force_since: "1975-01-01"
@@ -15,17 +15,17 @@ source_format: "xml"
 
 (LCAP)[^preface-1]
 
-du 4 octobre 1974 (Etat le 21 mars 2009)
+du 4 octobre 1974 (État le 1<sup>er</sup> janvier 2013)
 
 [^preface-1]: Abréviation introduite par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 ([RO **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 3054).
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 34<sup>sexies</sup> de la constitution fédérale[^preamble-1];[^preamble-2]<br>vu le message du Conseil fédéral du 17 septembre 1973[^preamble-3],
+vu l’art. 34<sup>sexies</sup> de la constitution fédérale[^preamble-1],[^preamble-2]<br>vu le message du Conseil fédéral du 17 septembre 1973[^preamble-3],
 
 arrête:
 
-[^preamble-1]: [RS **1** 3; [RO **1972** 1509](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681)]. A la disposition mentionnée correspond actuellement l’art. 108 de la cst. du 18 avril 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-1]: [RS **1** 3; [RO **1972** 1509](https://fedlex.data.admin.ch/eli/oc/1972/1481_1509_1681)]. À la disposition mentionnée correspond actuellement l’art. 108 de la cst. du 18 avril 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
 [^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 15 mars 2000 ([RO **2000** 618](https://fedlex.data.admin.ch/eli/oc/2000/106)619; FF **1999** 3054).
 [^preamble-3]: [FF **1973** II 663](https://fedlex.data.admin.ch/eli/fga/1973/2_679_663_533)
 
@@ -51,7 +51,7 @@ arrête:
 
 ## Partie 1 Encouragement de la construction de logements en général
 
-### Titre 1 Equipement et mise à disposition de terrains pour la construction de logements
+### Titre 1 Équipement et mise à disposition de terrains pour la construction de logements
 
 #### Art. 3 Relation avec l’aménagement du territoire et la protection de l’environnement <a id="art-3"></a>
 
@@ -125,7 +125,7 @@ La Confédération peut procurer aux collectivités de droit public ainsi qu’�
 
 [^art_12-1]: Nouvelle teneur selon le ch. 22 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1<sup>er</sup> avril 1991 ([RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)).
 
-##### Section 2 Etendue de l’aide
+##### Section 2 Étendue de l’aide
 
 ###### Art. 13 <a id="art-13"></a>
 
@@ -217,9 +217,9 @@ L’aide de la Confédération pour l’acquisition de réserves de terrain peut
 
 <sup>7</sup> Le Conseil fédéral règle au surplus le détail.
 
-### Titre 2 Etude du marché, recherche et rationalisation dans le secteur de la construction de logements
+### Titre 2 Étude du marché, recherche et rationalisation dans le secteur de la construction de logements
 
-#### Chapitre 1 Etude du marché dans le domaine du logement
+#### Chapitre 1 Étude du marché dans le domaine du logement
 
 ##### Art. 25 Principe <a id="art-25"></a>
 
@@ -260,7 +260,7 @@ Chacun est tenu de mettre à disposition les données nécessaires pour les rech
 
 <sup>2</sup> Pour accorder son encouragement, la Confédération confie des mandats de recherche et de développement à des institutions publiques ou privées qualifiées et à des experts ou participe financièrement à des travaux de tiers.
 
-###### Art. 30 Etendue de la participation <a id="art-30"></a>
+###### Art. 30 Étendue de la participation <a id="art-30"></a>
 
 Lorsqu’elle ne donne pas de mandats directs, la Confédération participe en règle générale jusqu’à concurrence de 40 pour cent au coût de travaux de recherche et de développement.
 
@@ -351,7 +351,7 @@ L’aide pour le financement complémentaire est accordée au propriétaire qui 
 
 <sup>2bis</sup> Une remise avant l’expiration de la période de 30 ans est possible si les conditions du marché l’exigent et que des pertes au titre des cautionnements ou des engagements peuvent être réduites ou évitées, ou en cas de réalisation forcée de biens immobiliers.[^art_40-2]
 
-<sup>2ter</sup> Une remise avant l’expiration de la période de 30 ans est également possible en cas d’assainissement énergétique substantiel de bâtiments de plus de 20 ans.[^art_40-3]
+<sup>2ter</sup> …[^art_40-3]
 
 <sup>3</sup> Le Conseil fédéral règle le détail.
 
@@ -569,9 +569,9 @@ Les mentions au registre foncier que prévoit la présente loi sont exemptes de 
 
 <sup>3</sup> Jusqu’à l’entrée en vigueur de la loi fédérale du 22 juin 1979 sur l’aménagement du territoire[^art_65-2], la Confédération accorde en vertu de la présente loi des contributions aux frais de l’aménagement du territoire sur le plan national ainsi qu’à ceux des planifications régionales et locales dans la mesure où elles favorisent une urbanisation judicieuse à longue échéance.
 
-<sup>4</sup> Une aide fédérale pourra être assurée en vertu de la loi fédérale du 19 mars 1965 concernant l’encouragement à la construction de logements aussi longtemps que les cantons disposeront de fonds destinés à l’encouragement de la construction de logements dans le cadre de cette loi, mais au plus tard jusqu’au 31 décembre 1976. A cet effet, un montant supplémentaire de 50 millions de francs sera mis à disposition pour des contributions selon les art. 7, al. 1, 2 et 3, et 9, al. 3, de ladite loi.
+<sup>4</sup> Une aide fédérale pourra être assurée en vertu de la loi fédérale du 19 mars 1965 concernant l’encouragement à la construction de logements aussi longtemps que les cantons disposeront de fonds destinés à l’encouragement de la construction de logements dans le cadre de cette loi, mais au plus tard jusqu’au 31 décembre 1976. À cet effet, un montant supplémentaire de 50 millions de francs sera mis à disposition pour des contributions selon les art. 7, al. 1, 2 et 3, et 9, al. 3, de ladite loi.
 
-<sup>5</sup> A l’entrée en vigueur de la loi du 21 mars 2003 sur le logement[^art_65-3], l’aide fédérale ne sera plus accordée que conformément au nouveau droit.[^art_65-4]
+<sup>5</sup> À l’entrée en vigueur de la loi du 21 mars 2003 sur le logement[^art_65-3], l’aide fédérale ne sera plus accordée que conformément au nouveau droit.[^art_65-4]
 
 [^art_65-1]: [[RO **1966** 449](https://fedlex.data.admin.ch/eli/oc/1966/433_449_449), [**1970** 891](https://fedlex.data.admin.ch/eli/oc/1970/891_891_891), [**1973** 448](https://fedlex.data.admin.ch/eli/oc/1973/448_448_448)[1116](https://fedlex.data.admin.ch/eli/oc/1973/1116_1116_1115), [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)ch. I 622, [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)ch. 2 415, [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 40. [RO **2003** 3083](https://fedlex.data.admin.ch/eli/oc/2003/423)art. 58 ch. 1]. Voir actuellement la loi du 21 mars 2003 sur le logement ([RS **842**](https://fedlex.data.admin.ch/eli/cc/2003/423)).
 [^art_65-2]: [RS **700**](https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573)
