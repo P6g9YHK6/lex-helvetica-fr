@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [952.1](952.1%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20et%20la%20danse%20%28LED%29.md) | Loi sur les établissements publics et la danse | LED | 1996-07-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [952.1](952.1%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20%28LEPu%29.md) | Loi sur les établissements publics | LEPu | 1996-07-01 | 2013-01-01 ([FR 2012_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3535/pdf_file)) |
 | [952.11](952.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20%C3%A9tablissements%20publics%20et%20la%20danse%20%28RELED%29.md) | Règlement d’exécution de la loi sur les établissements publics et la danse | RELED | 1993-01-01 | 2011-01-01 ([FR 2010_129](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/515/pdf_file)) |
 | [952.171](952.171%20Directives%20pour%20la%20construction%20et%20l%E2%80%99am%C3%A9nagement%20des%20%C3%A9tablissements%20publics.md) | Directives pour la construction et l’aménagement des établissements publics |  | 1998-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [952.81](952.81%20Arr%C3%AAt%C3%A9%20fixant%20d%C3%A9finitivement%20la%20dur%C3%A9e%20des%20mascarades.md) | Arrêté fixant définitivement la durée des mascarades |  | 1929-01-18 | 1929-01-18 ([FR BL/AGS 1929 f 12 / d 12](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11353/pdf_file)) |
