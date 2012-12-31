@@ -4,7 +4,7 @@ nr: "I 2 21"
 title: "Loi sur la restauration, le débit de boissons et l’hébergement"
 short: "LRDBH"
 link: "https://www.lexfind.ch/fe/de/tol/31228"
-version_date: "2012-01-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -313,8 +313,7 @@ Les cabarets-dancings et, en règle générale, les dancings offrant des product
 
 - a) aux jeunes, conformément aux dispositions de protection prévues par la législation fédérale en matière d'alcool; (17)
 - b) aux personnes en état d’ébriété;
-- c) aux personnes qui, souffrant d'addiction à l'alcool, suivent un traitement ambulatoire en application de l'article 63 du code pénal suisse, du 21 décembre 1937; (17)
-- d) aux personnes mises sous tutelle pour cause d’ivrognerie en application de l’article 370 du code civil suisse, du 10 décembre 1907.
+- c) aux personnes qui, souffrant d'addiction à l'alcool, suivent un traitement ambulatoire en application de l'article 63 du code pénal suisse, du 21 décembre 1937. (17)
 
 2 L’exploitant ainsi que toute personne participant à l’exploitation ou à l’animation de l’établissement ne doivent pas inciter le personnel à faire usage de boissons alcooliques. 3 Le département prend les mesures adéquates pour assurer la publicité à donner aux interdictions prévues à l'alinéa 1, lettres c et d, ainsi qu'à leur levée. (17)
 
@@ -606,3 +605,4 @@ n.t. : 3/1c, 4/1, 4/2, 5/1 phr. 1, 5/1a, 5/1c, 5/2, 7/2b, chap. III du titre I, 
 
 | 18. n. : 3/3 | 10.06.2011 | 30.08.2011 |
 |---|---|---|
+| 19. a. : 49/1d | 11.10.2012 | 01.01.2013 |

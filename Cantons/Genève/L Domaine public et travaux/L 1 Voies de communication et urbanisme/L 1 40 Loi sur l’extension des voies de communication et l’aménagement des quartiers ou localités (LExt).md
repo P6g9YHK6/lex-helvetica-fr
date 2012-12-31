@@ -4,7 +4,7 @@ nr: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 short: "LExt"
 link: "https://www.lexfind.ch/fe/de/tol/31245"
-version_date: "2012-09-03"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -163,7 +163,7 @@ Les rues et les routes prévues par les plans localisés de quartier et d’exte
 
 #### Art. 21 <a id="art-21"></a>
 
-1 L’Etat est au bénéfice d’une hypothèque légale grevant jusqu’à entier paiement les immeubles astreints à contribution en vertu des articles 19 et 20. 2 L’inscription de cette hypothèque légale au registre foncier est requise par le département. Cette hypothèque est en premier rang conformément à l’article 160 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.(36)
+1 L’Etat est au bénéfice d’une hypothèque légale grevant jusqu’à entier paiement les immeubles astreints à contribution en vertu des articles 19 et 20. 2 L'inscription de cette hypothèque légale au registre foncier est requise par le département. Cette hypothèque est en premier rang conformément à l'article 147 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(41)
 
 #### Art. 22 <a id="art-22"></a>
 
@@ -317,3 +317,4 @@ n.t. : 3/3, 3/11-12
 
 | 40. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
+| 41. n.t. : 21/2 | 11.10.2012 | 01.01.2013 |
