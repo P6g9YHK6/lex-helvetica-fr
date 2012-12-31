@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -35,7 +35,6 @@
 | [941.271](941.271%20Ordonnance%20sur%20la%20pr%C3%A9paration%20de%20la%20phase%20initiale%20d%27exploitation%20de%20l%27Institut%20f%C3%A9d%C3%A9ral%E2%80%A6.md) | Ordonnance du 16 décembre 2011 sur la préparation de la phase initiale d'exploitation de l'Institut fédéral de métrologie |  | 2012-01-01 | 2012-01-01 ([RO 2011 6525](https://fedlex.data.admin.ch/eli/oc/2011/903)) |
 | [941.272](941.272%20Ordonnance%20sur%20l%27Institut%20f%C3%A9d%C3%A9ral%20de%20m%C3%A9trologie%20%28OIFM%29.md) | Ordonnance du 21 novembre 2012 sur l'Institut fédéral de métrologie (OIFM) | OIFM | 2013-01-01 | 2013-01-01 ([RO 2012 6887](https://fedlex.data.admin.ch/eli/oc/2012/832)) |
 | [941.273](941.273%20Ordonnance%20du%20METAS%20relative%20%C3%A0%20son%20personnel%20%28OPers-METAS%29.md) | Ordonnance du METAS du 24 octobre 2012 relative à son personnel (OPers-METAS) | OPers-METAS | 2013-01-01 | 2013-01-01 ([RO 2012 6893](https://fedlex.data.admin.ch/eli/oc/2012/833)) |
-| [941.281.1](941.281.1%20Ordonnance%20sur%20les%20prescriptions%20techniques%20concernant%20les%20d%C3%A9clarations%20de%20quantit%C3%A9%20figurant%E2%80%A6.md) | Ordonnance du 12 juin 1998 sur les prescriptions techniques concernant les déclarations de quantité figurant sur les préemballages industriels |  | 1998-07-01 | 2003-08-03 ([RO 2003 1762](https://fedlex.data.admin.ch/eli/oc/2003/265)) |
 | [941.298.1](941.298.1%20Ordonnance%20sur%20les%20%C3%A9moluments%20de%20v%C3%A9rification%20et%20de%20contr%C3%B4le%20en%20m%C3%A9trologie%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 23 novembre 2005 sur les émoluments de vérification et de contrôle en métrologie (Ordonnance sur les émoluments de vérification, OEmV) | OEmV | 2006-01-01 | 2013-01-01 ([RO 2012 7243](https://fedlex.data.admin.ch/eli/oc/2012/879)) |
 | [941.298.2](941.298.2%20Ordonnance%20sur%20les%20%C3%A9moluments%20de%20l%27Institut%20f%C3%A9d%C3%A9ral%20de%20m%C3%A9trologie%20%28OEm-METAS%29.md) | Ordonnance du 5 juillet 2006 sur les émoluments de l'Institut fédéral de métrologie (OEm-METAS) | OEm-METAS | 2007-01-01 | 2013-01-01 ([RO 2012 7245](https://fedlex.data.admin.ch/eli/oc/2012/880)) |
 | [941.299.1](941.299.1%20Ordonnance%20sur%20l%27heure%20d%27%C3%A9t%C3%A9.md) | Ordonnance du 24 septembre 1984 sur l'heure d'été |  | 1985-01-01 | 2013-01-01 ([RO 2012 7247](https://fedlex.data.admin.ch/eli/oc/2012/881)) |
