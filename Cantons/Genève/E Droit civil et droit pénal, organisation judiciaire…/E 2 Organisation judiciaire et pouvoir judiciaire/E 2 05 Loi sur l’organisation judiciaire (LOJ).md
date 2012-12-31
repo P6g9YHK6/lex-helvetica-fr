@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2012-11-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -31,7 +31,7 @@ Dans la République et canton de Genève, le pouvoir judiciaire est exercé par 
 - a) le Ministère public;
 - b) le Tribunal civil, comprenant : 1° le Tribunal de première instance, 2° le Tribunal des baux et loyers, 3° la commission de conciliation en matière de baux et loyers;(6)
 - c) le Tribunal pénal, comprenant : 1° le Tribunal des mesures de contrainte, 2° le Tribunal de police, 3° le Tribunal correctionnel, 4° le Tribunal criminel, 5° le Tribunal d’application des peines et des mesures;(11)
-- d) le Tribunal tutélaire et Justice de paix;
+- d) le Tribunal de protection de l’adulte et de l’enfant;(12)
 - e) le Tribunal des prud’hommes;
 - f) le Tribunal des mineurs;
 - g) le Tribunal administratif de première instance;
@@ -63,7 +63,7 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 
 Les abréviations utilisées dans la présente loi pour faire référence au droit cantonal ont la signification suivante :
 
-- a) LaCC : loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010;
+- a) LaCC : loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012; (14)
 - b) LTPH : loi sur le Tribunal des prud’hommes, du 11 février 2010;
 - c) LaLP : loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite, du 29 janvier 2010;
 - d) LaCP : loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009;
@@ -122,7 +122,8 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 - c) membre d’une autorité administrative, lorsque la loi le prévoit;
 - d) enseignant dans un établissement supérieur, à concurrence de 2 heures hebdomadaires de cours;
 - e) expert, médiateur ou enquêteur, à titre individuel ou comme membre d’une commission, si le mandat répond à un intérêt public;
-- f) arbitre.
+- f) arbitre;
+- g) titulaire d'un mandat de protection confié par le Tribunal de protection de l’adulte et de l’enfant, à condition qu’ils n'appartiennent pas à cette juridiction. (12)
 
 2 L’autorisation est donnée de cas en cas par le président de la juridiction.
 
@@ -363,7 +364,8 @@ Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux ter
 - g) établit le rapport annuel de gestion du pouvoir judiciaire et le transmet au Conseil d’Etat et au Grand Conseil;
 - h) valide l’élection du président et du vice-président des tribunaux ainsi que celle des premiers procureurs, puis en communique le résultat au Conseil d’Etat et au Grand Conseil;
 - i) approuve les règlements des juridictions;
-- j) édite les règlements nécessaires à l’exercice des compétences du pouvoir judiciaire, notamment en matière de personnel.
+- j) édite les règlements nécessaires à l’exercice des compétences du pouvoir judiciaire, notamment en matière de personnel;
+- k) convient, sur demande des juridictions, d’une activité et d’une rémunération garanties pour tout ou partie des juges suppléants et des juges assesseurs. (14)
 
 2 En outre, la commission de gestion :
 
@@ -383,7 +385,7 @@ Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux ter
 - a) du procureur général;
 - b) du président du Tribunal civil;
 - c) du président du Tribunal pénal;
-- d) du président du Tribunal tutélaire et de la Justice de paix;
+- d) du président du Tribunal de protection de l’adulte et de l’enfant; (12)
 - e) du président du Tribunal des prud’hommes;
 - f) du président du Tribunal des mineurs;
 - g) du président du Tribunal administratif de première instance;
@@ -466,7 +468,7 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 #### Art. 56 Procédure <a id="art-56"></a>
 
-1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité (12). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité (13). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
 ### Titre VI Levée du secret de fonction
 
@@ -481,11 +483,10 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 3 Les articles 58 et 58A sont réservés. (11)
 
-#### Art. 58 Compétence du Tribunal tutélaire et Justice de paix <a id="art-58"></a>
+#### Art. 58 Compétence du Tribunal de protection de l’adulte et de l’enfant (12) <a id="art-58"></a>
 
-Le Tribunal tutélaire et Justice de paix est compétent pour statuer sur la levée du secret de fonction auquel sont tenus :
+Le Tribunal de protection de l’adulte et de l’enfant est compétent pour statuer sur la levée du secret de fonction auquel sont tenus : (12) a) les curateurs et tuteurs;(12)
 
-- a) les tuteurs, conseils légaux et curateurs;
 - b) les administrateurs d’office de la succession et les représentants de la communauté héréditaire.
 
 #### Art. 58A(11) Compétence de la Cour d’appel du pouvoir judiciaire <a id="art-58a"></a>
@@ -554,7 +555,7 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 
-- a) d’un représentant du département de la sécurité (12), désigné par le Conseil d’Etat;
+- a) d’un représentant du département de la sécurité (13), désigné par le Conseil d’Etat;
 - b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 - c) de 4 médiateurs, désignés par le Conseil d’Etat.
 
@@ -803,27 +804,34 @@ Le Tribunal criminel connaît des infractions à propos desquelles le Ministère
 
 Le Tribunal d’application des peines et des mesures exerce les compétences que la LaCP lui attribue.
 
-### Titre IV Tribunal tutélaire et Justice de paix
+###### Titre IV(12) Tribunal de protection de l’adulte et de l’enfant
 
-#### Chapitre I Tribunal tutélaire
+###### Chapitre I(12) Tribunal de protection de l’adulte et de l’enfant
 
-##### Art. 103 Dotation <a id="art-103"></a>
+###### Art. 103(12) Dotation <a id="art-103"></a>
 
-1 Le Tribunal tutélaire est doté de 5 postes de juge titulaire. 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal tutélaire.
+1 Le Tribunal de protection de l’adulte et de l’enfant est doté de 8 postes de juge titulaire. 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal de protection de l’adulte et de l’enfant. 3 Des juges assesseurs sont rattachés au Tribunal de protection de l'adulte et de l'enfant. Ils sont :
 
-##### Art. 104 Composition <a id="art-104"></a>
+- a) psychiatres;
+- b) psychologues;
+- c) travailleurs sociaux ou autres spécialistes du domaine social;
+- d) membres d'organisations se vouant statutairement depuis 5 ans au moins à la défense des droits des patients.
 
-Le Tribunal tutélaire siège dans la composition d’un juge unique.
+4 Les juges assesseurs sont pris en dehors de l’administration. Le Conseil d’Etat en fixe le nombre, après consultation de la commission de gestion. Les exigences de qualification professionnelle et d'expérience des juges assesseurs sont fixées par voie réglementaire.
 
-##### Art. 105 Compétence <a id="art-105"></a>
+###### Art. 104(12) Composition <a id="art-104"></a>
 
-1 Le Tribunal tutélaire exerce les compétences que le code civil suisse attribue à l’autorité tutélaire. 2 La loi peut attribuer d’autres compétences au Tribunal tutélaire.
+1 Le Tribunal de protection de l’adulte et de l’enfant siège dans la composition d'un juge, qui le préside, d'un juge assesseur psychiatre et d'un juge assesseur psychologue ou d'un juge assesseur travailleur social ou autre spécialiste du domaine social. 2 Lorsqu’il traite de causes portant sur des mineurs, le Tribunal de protection de l’adulte et de l’enfant siège dans la composition prévue à l'alinéa 1 ou dans la composition d'un juge, qui le préside, d'un juge assesseur psychologue et d'un juge assesseur travailleur social ou autre spécialiste du domaine social. 3 Lorsqu’il traite de causes portant exclusivement sur la limitation de la liberté de mouvement des personnes et sur le placement à des fins d’assistance de personnes majeures ordonné par un médecin, le Tribunal de protection de l’adulte et de l’enfant siège dans la composition d'un juge, qui le préside, d’un juge assesseur psychiatre et d’un juge assesseur membre d’une organisation se vouant statutairement à la défense des droits des patients.
+
+###### Art. 105(12) Compétence <a id="art-105"></a>
+
+1 Le Tribunal de protection de l’adulte et de l’enfant exerce les compétences que le code civil suisse attribue à l’autorité de protection de l’adulte et de l’enfant. 2 La loi peut attribuer d’autres compétences au Tribunal de protection de l’adulte et de l’enfant.
 
 #### Chapitre II Justice de paix
 
-##### Art. 106 Fonction <a id="art-106"></a>
+##### Art. 106(12) Fonction <a id="art-106"></a>
 
-Les juges du Tribunal tutélaire exercent les fonctions de juge de paix.
+Les juges du Tribunal de protection de l’adulte et de l’enfant exercent les fonctions de juge de paix.
 
 ##### Art. 107 Composition <a id="art-107"></a>
 
@@ -944,7 +952,7 @@ La chambre des prud’hommes connaît :
 
 1 La chambre de surveillance exerce la surveillance sur : (11) a) les offices des poursuites et des faillites;
 
-- b) le Tribunal tutélaire;
+- b) le Tribunal de protection de l’adulte et de l’enfant;(12)
 - c) le registre foncier;
 - d) le registre du commerce.
 
@@ -954,7 +962,7 @@ La chambre des prud’hommes connaît :
 - b) de prononcer les mesures disciplinaires prévues à l’article 14, alinéa 2, LP;
 - c) de statuer sur les plaintes prévues à l’article 17 LP.
 
-3 Elle connaît des appels et des recours dirigés contre les décisions du Tribunal tutélaire.
+3 Elle connaît des recours dirigés contre les décisions du Tribunal de protection de l’adulte et de l’enfant. (12)
 
 ###### Chapitre III(11) Cour pénale
 
@@ -1098,7 +1106,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Art. 143 Dispositions transitoires générales <a id="art-143"></a>
 
-1 En matière civile, les dispositions transitoires prévues aux articles 404 à 407 CPC s’appliquent. 2 Les procédures pendantes devant la commission de surveillance des offices des poursuites et des faillites au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre de surveillance de la Cour de justice.(11) 3 En matière pénale, les dispositions transitoires prévues aux articles 448 à 456 CPP et 47 à 53 PPMin s’appliquent. 4 Les procédures pendantes devant la commission cantonale de recours en matière administrative au moment de l’entrée en vigueur de la présente loi sont reprises par le Tribunal administratif de première instance. 5 Les procédures pendantes devant le Tribunal administratif au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre administrative de la Cour de justice. 6 Les procédures pendantes devant le Tribunal cantonal des assurances sociales au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre des assurances sociales de la Cour de justice. 7 Les procédures pendantes devant le Tribunal des conflits au moment de l’entrée en vigueur de la présente loi restent inscrites à son rôle. Le tribunal est dissous une fois son rôle épuisé. 8 Les procédures pendantes devant la Cour d’appel de la magistrature au moment de l’entrée en vigueur de la présente loi sont reprises par la Cour d’appel du pouvoir judiciaire. 9 La Cour de justice dispose d’un délai au 1 er janvier 2013 pour respecter les articles 35, 36 et 61.
+1 En matière civile, les dispositions transitoires prévues aux articles 404 à 407 CPC s’appliquent. 2 Les procédures pendantes devant la commission de surveillance des offices des poursuites et des faillites au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre de surveillance de la Cour de justice.(11) 3 En matière pénale, les dispositions transitoires prévues aux articles 448 à 456 CPP et 47 à 53 PPMin s’appliquent. 4 Les procédures pendantes devant la commission cantonale de recours en matière administrative au moment de l’entrée en vigueur de la présente loi sont reprises par le Tribunal administratif de première instance. 5 Les procédures pendantes devant le Tribunal administratif au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre administrative de la Cour de justice. 6 Les procédures pendantes devant le Tribunal cantonal des assurances sociales au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre des assurances sociales de la Cour de justice. 7 Les procédures pendantes devant le Tribunal des conflits au moment de l’entrée en vigueur de la présente loi restent inscrites à son rôle. Le tribunal est dissous une fois son rôle épuisé. 8 Les procédures pendantes devant la Cour d’appel de la magistrature au moment de l’entrée en vigueur de la présente loi sont reprises par la Cour d’appel du pouvoir judiciaire. 9 La Cour de justice dispose d’un délai au 1 er janvier 2013 pour respecter les articles 35, 36 et 61. Modification du 29 juin 2012 10 Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant.(12)
 
 ### Art. 144 Dispositions transitoires relatives aux magistrats <a id="art-144"></a>
 
@@ -1125,7 +1133,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 - l) les juges titulaires, les juges assesseurs et les juges suppléants du Tribunal cantonal des assurances sociales sont transférés de plein droit à la chambre des assurances sociales de la Cour de justice;
 - m) les juges titulaires et les juges suppléants de la Cour d’appel de la magistrature sont transférés de plein droit à la Cour d’appel du pouvoir judiciaire.
 
-3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la présente loi. Toutefois, les juges d’instruction dont la fonction immédiatement précédente était celle de magistrat du Ministère public retrouvent le rang qui était le leur dans cette dernière juridiction. De même, les magistrats de la Cour de justice dont la fonction immédiatement précédente était celle de juge au Tribunal administratif, au Tribunal cantonal des assurances sociales ou à la commission de surveillance des offices des poursuites et faillites conservent le rang qui était le leur au sein de ces dernières juridictions.(11) 4 A l'entrée en vigueur de la présente loi, les présidents et vice-présidents des tribunaux sont maintenus de plein droit dans leurs précédentes fonctions. Par exception, le président et les vice-présidents de la Cour de justice sont ceux qui ont été désignés conformément à l'article 162, alinéas 19 à 24, de la loi sur l'organisation judiciaire, du 22 novembre 1941.(5) 5 Les alinéas 1 à 4 ne s’appliquent pas aux magistrats démissionnaires avec effet la veille de l’entrée en vigueur de la présente loi. 6 Les postes à pourvoir le sont par le Grand Conseil. Il n’y a pas d’élection par le Conseil général. (a) 7 Les juges d’instruction transférés de plein droit au Ministère public prêtent devant le Grand Conseil le serment visé à l’article 11. 8 Les magistrats déjà en fonction au moment de l’entrée en vigueur de la présente loi et ne remplissant pas la condition à l’article 5, alinéa 1, lettre c, n’y sont pas soumis.
+3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la présente loi. Toutefois, les juges d’instruction dont la fonction immédiatement précédente était celle de magistrat du Ministère public retrouvent le rang qui était le leur dans cette dernière juridiction. De même, les magistrats de la Cour de justice dont la fonction immédiatement précédente était celle de juge au Tribunal administratif, au Tribunal cantonal des assurances sociales ou à la commission de surveillance des offices des poursuites et faillites conservent le rang qui était le leur au sein de ces dernières juridictions.(11) 4 A l'entrée en vigueur de la présente loi, les présidents et vice-présidents des tribunaux sont maintenus de plein droit dans leurs précédentes fonctions. Par exception, le président et les vice-présidents de la Cour de justice sont ceux qui ont été désignés conformément à l'article 162, alinéas 19 à 24, de la loi sur l'organisation judiciaire, du 22 novembre 1941.(5) 5 Les alinéas 1 à 4 ne s’appliquent pas aux magistrats démissionnaires avec effet la veille de l’entrée en vigueur de la présente loi. 6 Les postes à pourvoir le sont par le Grand Conseil. Il n’y a pas d’élection par le Conseil général. (a) 7 Les juges d’instruction transférés de plein droit au Ministère public prêtent devant le Grand Conseil le serment visé à l’article 11. 8 Les magistrats déjà en fonction au moment de l’entrée en vigueur de la présente loi et ne remplissant pas la condition à l’article 5, alinéa 1, lettre c, n’y sont pas soumis. Modification du 29 juin 2012 9 A l’entrée en vigueur de la loi modifiant la loi sur l’organisation judiciaire, du 29 juin 2012, les juges titulaires et les juges suppléants du Tribunal tutélaire sont transférés de plein droit au Tribunal de protection de l’adulte et de l’enfant.(12)
 
 ### Art. 145 Autres dispositions transitoires <a id="art-145"></a>
 
@@ -1169,4 +1177,8 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 
 11\. n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; 27.05.2011 27.09.2011 n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2e partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2 e partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2e partie, 129/2, 129/3, chap. IV du titre VIII de la 2 e partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3; a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5
 
-12\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 03.09.2012 03.09.2012
+12\. n. : 7/1g, 41/1k, 143/10, 144/9; 29.06.2012 01.01.2013 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2 e partie, chap. I du titre IV de la 2 e partie, 103, 104, 105, 106, 126/1b, 126/3
+
+13\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 03.09.2012 03.09.2012
+
+14\. n.t. : 4/a, 41/1k 11.10.2012 01.01.2013

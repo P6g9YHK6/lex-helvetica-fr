@@ -4,7 +4,7 @@ nr: "J 4 07"
 title: "Loi sur l'Hospice général"
 short: "LHG"
 link: "https://www.lexfind.ch/fe/de/tol/31723"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2006-05-16"
 source_format: "pdf"
@@ -16,7 +16,7 @@ Tableau historique
 
 du 17 mars 2006
 
-(Entrée en vigueur :16 mai 2006)
+(Entrée en vigueur : 16 mai 2006)
 
 Le GRAND CONSEIL de la République et canton de Genève, vu les articles 168 à 170B de la constitution de la République et canton de Genève, du 24 mai 1847 (ci-après : la constitution), décrète ce qui suit :
 
@@ -49,7 +49,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 168 à 
 - a) du produit de ses biens propres;
 - b) des subventions fédérales et cantonales;
 - c) des dons et legs sans affectation spéciale;
-- d) de la part du produit du droit des pauvres revenant à l’Hospice général à teneur de l’article 443 de la loi générale sur les contributions publiques, du 9 novembre 1887;
+- d) (3)
 - e) de toutes autres prestations en sa faveur prévues par les lois et règlements.
 
 3 Les biens immobiliers de l’Hospice général peuvent être aliénés conformément aux dispositions de l’article 80A de la constitution et de l’article 41, alinéa 1, de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.
@@ -76,13 +76,13 @@ Les organes de l'Hospice général sont :
 
 1 Le conseil d’administration de l’Hospice général est composé de la manière suivante :
 
-- a) un président, nommé par le Conseil d’Etat, qui ne peut être ni un Conseiller d'Etat, ni un fonctionnaire de l'Etat;
-- b) deux membres désignés par le Grand Conseil;
-- c) trois membres désignés par le Conseil d’Etat;
-- d) deux membres désignés par les communes genevoises;
-- e) un membre élu par le personnel.
+- a) 1 président, nommé par le Conseil d’Etat, qui ne peut être ni un Conseiller d'Etat, ni un fonctionnaire de l'Etat;
+- b) 2 membres désignés par le Grand Conseil;
+- c) 3 membres désignés par le Conseil d’Etat;
+- d) 2 membres désignés par les communes genevoises;
+- e) 1 membre élu par le personnel.
 
-2 L'administrateur désigné par le personnel est élu au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le Conseil national, à l’exception de la disposition concernant le cumul. Il doit être choisi au sein du personnel ayant droit de vote. 3 Ont droit de vote pour élire cet administrateur, les membres du personnel nommés ou qui ont, au 31 décembre de l'année qui précède l'élection, accompli sans discontinuer leur période probatoire et qui doivent au moins la moitié de leur temps à leur fonction. 4 Le membre élu par le personnel perd sa qualité d’administrateur s’il cesse son activité à l’Hospice général. 5 Les députés au Grand Conseil ne peuvent pas être membres du conseil d'administration.
+2 L'administrateur désigné par le personnel est élu au bulletin secret selon le système de la représentation proportionnelle appliqué aux élections fédérales pour le Conseil national, à l’exception de la disposition concernant le cumul. Il doit être choisi au sein du personnel ayant droit de vote. 3 Ont droit de vote pour élire cet administrateur les membres du personnel nommés ou qui ont, au 31 décembre de l'année qui précède l'élection, accompli sans discontinuer leur période probatoire et qui doivent au moins la moitié de leur temps à leur fonction. 4 Le membre élu par le personnel perd sa qualité d’administrateur s’il cesse son activité à l’Hospice général. 5 Les députés au Grand Conseil ne peuvent pas être membres du conseil d'administration.
 
 #### Art. 10 Représentant du département <a id="art-10"></a>
 
@@ -255,3 +255,4 @@ Modifications :
 | 1. n.t. : 24/7 | 27.08.2009 | 01.01.2011 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (24/1) | 31.08.2010 | 31.08.2010 |
+| 3. a. : 6/2d | 27.11.2011 | 01.01.2013 |

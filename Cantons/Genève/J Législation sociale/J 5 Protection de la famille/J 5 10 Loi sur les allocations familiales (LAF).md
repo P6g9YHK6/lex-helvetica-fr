@@ -4,7 +4,7 @@ nr: "J 5 10"
 title: "Loi sur les allocations familiales"
 short: "LAF"
 link: "https://www.lexfind.ch/fe/de/tol/30966"
-version_date: "2012-01-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2004-10-01"
 source_format: "pdf"
@@ -32,8 +32,8 @@ Sont soumis à la présente loi :
 
 - a) les employeurs tenus de payer des cotisations au titre de l'article 12 de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et qui doivent s'affilier à une caisse d'allocations familiales en application de l'article 23, alinéa 1, de la présente loi;
 - b) les salariés au service d'un employeur tenu de s'affilier à une caisse d'allocations familiales en application de l'article 23, alinéa 1, de la présente loi;
-- c) les salariés domiciliés dans le canton dont l'employeur n'est pas tenu de payer des cotisations selon l'article 6 de la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946;
-- d) les personnes, domiciliées dans le canton, qui exercent une activité indépendante;
+- c) les personnes qui paient des cotisations à l’AVS en tant que salariés dont l’employeur n’est pas tenu de cotiser, qui ont leur domicile dans le canton ou, à défaut de domicile en Suisse, qui exercent leur activité dans le canton;(19) (19)
+- d) les personnes de condition indépendante dont l’entreprise a un siège dans le canton ou, à défaut d’un tel siège, qui sont domiciliées dans le canton;
 - e) les personnes sans activité lucrative, domiciliées dans le canton et assujetties à la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946.
 
 ### Art. 2A(13) Définitions <a id="art-2a"></a>
@@ -258,7 +258,7 @@ Dans la mesure où l’article 24 n’en dispose pas autrement, le changement de
 
 ### Art. 27(6) Contributions <a id="art-27"></a>
 
-1 Les employeurs visés à l’article 23, alinéa 1, paient la contribution fixée en pour-cent des salaires soumis à cotisations dans l’assurance-vieillesse et survivants fédérale, versés aux personnes dépendantes de l’établissement stable qu’ils possèdent dans le canton. 2 Les personnes de condition indépendante et les salariés d’un employeur non tenu de cotiser à l’assurance-vieillesse et survivants paient la contribution fixée en pour-cent des revenus soumis à cotisations dans l’assurance-vieillesse et survivants jusqu’à un montant maximum de 243 000 F par année. 3 Le taux de contribution est identique pour les employeurs, les indépendants et les salariés d’un employeur exempt de l’AVS, qu’ils soient affiliés auprès d’une caisse d’allocations familiales privée ou publique. Ce taux est fixé chaque année, en novembre, par le Conseil d’Etat, de manière à couvrir l’année suivante, les frais découlant de l’application de la présente loi. Il correspond au moins à 1,3% et au plus à 3% des revenus soumis à cotisation.(18) 4 Les contributions versées aux caisses d'allocations familiales sont affectées exclusivement :
+1 Les employeurs visés à l’article 23, alinéa 1, paient la contribution fixée en pour-cent des salaires soumis à cotisations dans l’assurance-vieillesse et survivants fédérale, versés aux personnes dépendantes de l’établissement stable qu’ils possèdent dans le canton. 2 Les personnes de condition indépendante paient la contribution fixée en pour-cent des revenus soumis à cotisations dans l’assurance-vieillesse et survivants sur la part de revenu à concurrencedu montant maximal du gain assuré dans l’assurance-accidents obligatoire.(19) 3 Le taux de contribution est identique pour les employeurs, les indépendants et les salariés d’un employeur exempt de l’AVS, qu’ils soient affiliés auprès d’une caisse d’allocations familiales privée ou publique. Ce taux est fixé chaque année, en novembre, par le Conseil d’Etat, de manière à couvrir l’année suivante, les frais découlant de l’application de la présente loi. Il correspond au moins à 1,3% et au plus à 3% des revenus soumis à cotisation.(18) 4 Les contributions versées aux caisses d'allocations familiales sont affectées exclusivement :
 
 - a) au paiement des allocations familiales, à l'exception des prestations versées aux personnes sans activité lucrative et aux personnes dans le besoin;
 - b) à la compensation des charges effectuée par le fonds cantonal de compensation des allocations familiales;
@@ -429,3 +429,4 @@ n.t. : 2, 3, 5, 6, 7, 8, 10, 12, 12A, 16, 18, 21, 22/1, 22/3, 23, 24/1, 24/2, 26
 | 16. n.t. : 38A, 38D/3 | 26.09.2010 | 01.01.2011 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (15/2, 16/2) | 01.01.2011 | 01.01.2011 |
 | 18. n.t. : 8, 27/3 | 23.06.2011 | 01.01.2012 |
+| 19. n.t. : 2/c, 2/d, 27/2 | 16.11.2012 | 01.01.2013 |

@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2012-09-03"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -312,7 +312,7 @@ Les droits de mutation sont dus sur tous les biens et sommes donnés de son viva
 | à 4,50% de | 200 001 à | 500 000 F |
 | à 5,00% de | 500 001 à 1 000 000 F |
 
-à 6,00% de 1 000 001 et au-dessus
+à 6,00% de 1 000 001à et au-dessus
 
 Pour les héritiers en ligne directe descendante et ascendante au deuxième degré, les droits sont majorés de 20%. Pour les héritiers en ligne directe au-delà du deuxième degré, les droits sont majorés de 30%; Epoux sans enfants
 
@@ -706,7 +706,7 @@ Pour les décharges pures et simples et les récépissés de pièces, il n’est
 Sont soumis au droit fixe de 1 F :
 
 - a) les contrats de mariage soumis à l’inscription dans un registre des régimes matrimoniaux suisses;
-- b) les inventaires faits par les notaires, les greffiers de la Justice de paix et les autorités tutélaires (art. 197, lettre h). Le droit est perçu sur chaque vacation; (235)
+- b) les inventaires faits par les notaires et le Tribunal de protection de l’adulte et de l’enfant (art. 197, lettre h). Le droit est perçu sur chaque vacation; (241)
 - c) les polices d’assurances visées dans l’article 174;
 - d) tous titres, pièces et autres actes civils, qui, par une disposition spéciale, ne sont pas soumis à un autre droit ou exemptés de tous droits.
 
@@ -819,7 +819,7 @@ Sont soumis à l’enregistrement gratuit :
 - e) les contrats d’apprentissage donnés par les établissements de bienfaisance;
 - f) les exploits, ordonnances, jugements et procès-verbaux pour arriver à l’expropriation forcée pour cause d’utilité publique;
 - g) les procès-verbaux d’apposition et de levée de scellés;
-- h) les inventaires des biens de mineurs ou d’interdits, lorsque l’actif net est inférieur à 1 000 F;
+- h) les inventaires des biens de mineurs ou de personnes sous curatelle de portée générale, lorsque l’actif net est inférieur à 1 000 F; (241)
 - i) les actes mentionnés sous lettres b, c, d, f, g, i, j et k de l’article 198, lorsque leur enregistrement est requis.
 
 ###### Sous-section 3 Actes exemptés de l’enregistrement
@@ -837,15 +837,15 @@ Sont exemptés de la formalité de l’enregistrement, les actes, titres et piè
 - g) les actes émanant des autorités législatives et administratives du canton ou d’autorités étrangères;
 - h) les actes ayant une date certaine antérieure au 20 novembre 1816;
 - i) les ventes publiques de meubles faites par les établissements de charité;
-- j) les actes de nomination des tuteurs et des autres préposés sur les tutelles;
-- k) les règlements de comptes, reconnaissances, papiers, comptes et autres documents servant à établir la comptabilité des tuteurs et curateurs;
+- j) les actes de nomination des tuteurs d’enfants et des curateurs;(241)
+- k) les règlements de comptes, reconnaissances, papiers, comptes et autres documents servant à établir la comptabilité des tuteurs d’enfants et des curateurs; (241)
 - l) les actes, titres, pièces et documents décrits dans un inventaire;
 - m) les titres et obligations des sociétés par actions, les cédules hypothécaires, les lettres de change et les billets à ordre;
 - n) les certificats de vie, même ceux délivrés par les notaires;
 - o) les procès-verbaux de non-conciliation délivrés par les juges;
 - p) les reconnaissances et les quittances délivrées par la caisse des consignations;
 - q) les cautionnements pour mise en liberté provisoire de prévenus;
-- r) les procès-verbaux d'apposition d'affiches mentionnés à l'article 84, alinéa 2, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010;(235)
+- r) les procès-verbaux d'apposition d'affiches mentionnés à l'article 218, alinéa 2, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012;(241)
 - s) les certificats délivrés par les greffiers constatant le dépôt au greffe d’actes, extraits d’actes ou autres pièces dans les cas prévus par la loi;
 - t) les pièces officielles concernant la poursuite pour dettes et la faillite;
 - u) les actes de signification, actes d’ajournement et d’appel, citations et assignations, faits par le ministère d’un huissier ou par voie postale;
@@ -917,7 +917,7 @@ Il n’est perçu qu’un demi-droit pour chaque cocréancier intervenant dans u
 
 ###### Art. 212 Inventaire <a id="art-212"></a>
 
-1 A l’ouverture de toute succession, l’officier d’état civil en avise le département et le juge de paix. 2 Le département fait procéder, par un juge de paix ou par un notaire commis par ce dernier, dans les huit jours du décès, à l’inventaire de la succession. Si un inventaire est requis par les héritiers ou s’il est exigé par la loi civile, l’inventaire est valable pour le département, à la condition que ce département soit appelé à son ouverture et à toutes vacations ultérieures. 3 Le juge de paix ou le notaire procèdent conformément aux articles 70 à 73 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, et consignent toutes observations faites par le représentant du département. L'Etat peut toujours faire compléter l'inventaire.(235) 4 La signature de l’inventaire officiel par les héritiers ne comporte pas pour eux l’acceptation de la succession. 5 L’inventaire doit être clos dans le mois du décès; ce délai peut être prolongé par le juge de paix. 6 Les dispositions ci-dessus sont applicables aux successions de personnes ayant leur domicile à Genève qui décèdent à l’étranger. 7 Au cas où le défunt est notoirement sans fortune, le département peut renoncer à l’inventaire; dans ce cas, il en avise le juge de paix. 8 Le Conseil d’Etat édicte par un règlement toute mesure d’exécution.
+1 A l’ouverture de toute succession, l’officier d’état civil en avise le département et le juge de paix. 2 Le département fait procéder, par un juge de paix ou par un notaire commis par ce dernier, dans les huit jours du décès, à l’inventaire de la succession. Si un inventaire est requis par les héritiers ou s’il est exigé par la loi civile, l’inventaire est valable pour le département, à la condition que ce département soit appelé à son ouverture et à toutes vacations ultérieures. 3 Le juge de paix ou le notaire procèdent conformément aux articles 106 à 109 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, et consignent toutes observations faites par le représentant du département. L'Etat peut toujours faire compléter l'inventaire.(241) 4 La signature de l’inventaire officiel par les héritiers ne comporte pas pour eux l’acceptation de la succession. 5 L’inventaire doit être clos dans le mois du décès; ce délai peut être prolongé par le juge de paix. 6 Les dispositions ci-dessus sont applicables aux successions de personnes ayant leur domicile à Genève qui décèdent à l’étranger. 7 Au cas où le défunt est notoirement sans fortune, le département peut renoncer à l’inventaire; dans ce cas, il en avise le juge de paix. 8 Le Conseil d’Etat édicte par un règlement toute mesure d’exécution.
 
 ###### Art. 213 Formules de déclarations <a id="art-213"></a>
 
@@ -953,7 +953,7 @@ Le délai pour effectuer le paiement des droits est d’un mois en sus des déla
 
 ###### Art. 221 Personnes devant acquitter les droits <a id="art-221"></a>
 
-1 Les héritiers légaux et institués, les usufruitiers, les légataires, les bénéficiaires d’assurances, de rentes et de libéralités, les tuteurs et curateurs, sont tenus d’acquitter les droits de succession, intérêts, amendes, frais et émoluments. 2 Les exécuteurs testamentaires, administrateurs d’office, liquidateurs officiels sont tenus d’acquitter sur les biens de la succession les droits de succession, intérêts, amendes, frais et émoluments. Solidarité 3 Dans tous les cas, les héritiers légaux et institués sont tenus solidairement du paiement des droits, intérêts, frais et émoluments, dus sur les parts héréditaires, legs, rentes et autres libéralités leur revenant.
+1 Les héritiers légaux et institués, les usufruitiers, les légataires, les bénéficiaires d’assurances, de rentes et de libéralités, les tuteurs d’enfants et les curateurs, sont tenus d’acquitter les droits de succession, intérêts, amendes, frais et émoluments.(241) 2 Les exécuteurs testamentaires, administrateurs d’office, liquidateurs officiels sont tenus d’acquitter sur les biens de la succession les droits de succession, intérêts, amendes, frais et émoluments. Solidarité 3 Dans tous les cas, les héritiers légaux et institués sont tenus solidairement du paiement des droits, intérêts, frais et émoluments, dus sur les parts héréditaires, legs, rentes et autres libéralités leur revenant.
 
 ###### Art. 222 Legs particuliers <a id="art-222"></a>
 
@@ -977,7 +977,7 @@ Lorsque le résultat de l’expertise prévue par l’article 100 donne une vale
 
 ###### Art. 227 Responsabilité <a id="art-227"></a>
 
-1 Les héritiers, usufruitiers, légataires, bénéficiaires d’assurances, de rentes et de libéralités, les tuteurs et curateurs, administrateurs d’office et liquidateurs officiels par le fait desquels les contraventions ont eu lieu, en sont personnellement responsables. 2 Ils ne peuvent, en aucun cas, exercer de recours pour les peines qu’ils ont encourues en vertu des articles précédents.
+1 Les héritiers, usufruitiers, légataires, bénéficiaires d’assurances, de rentes et de libéralités, les tuteurs d’enfants et curateurs, administrateurs d’office et liquidateurs officiels par le fait desquels les contraventions ont eu lieu, en sont personnellement responsables.(241) 2 Ils ne peuvent, en aucun cas, exercer de recours pour les peines qu’ils ont encourues en vertu des articles précédents.
 
 ###### Art. 228 Prolongation des délais <a id="art-228"></a>
 
@@ -1184,13 +1184,13 @@ La même prescription a lieu :
 
 ###### Art. 265 Recours <a id="art-265"></a>
 
-Le débiteur des droits de succession et d’enregistrement peut recourir au Tribunal administratif de première instance(238) contre la décision du département dans le délai de 30 jours dès la notification qui lui en est faite par lettre ordinaire.
+Le débiteur des droits de succession et d’enregistrement peut recourir au Tribunal administratif de première instance(239) contre la décision du département dans le délai de 30 jours dès la notification qui lui en est faite par lettre ordinaire.
 
 ##### Section 4 Avances et recouvrement des frais de justice et des amendes
 
 ###### Art. 266 Avance des frais <a id="art-266"></a>
 
-Le département de la sécurité(239) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité(240) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 
 ###### Art. 267 Recouvrement <a id="art-267"></a>
 
@@ -1218,10 +1218,11 @@ La contribution du timbre est établie sur les papiers destinés aux actes civil
 
 Les droits sur le timbre fixe sont, en règle générale, déterminés d’après les diverses dimensions du papier, comme suit :
 
-| Droit du timbre | Désignation du papier | Hauteur | Largeur | Superficie |
-|---|---|---|---|---|
+Droit du timbre Désignation du papier Hauteur Largeur Superficie
+
 | 1,50 F | Petit papier (la demi-feuille) | 24 cm | 18 cm | 432 cm2 |
-| 2,50 F | Moyen papier (la demi-feuille) | 29,7 cm | 21 cm | 623,7 cm2 |
+|---|---|---|---|---|
+| 2,50 F | Moyen papier (la demi-feuille) 29,7 cm 21 cm | 623,7 cm2 |
 | 3,00 F | Petit papier (la feuille) | 24 cm | 36 cm | 864 cm2 |
 | 4,50 F | Moyen papier (la feuille) | 30 cm | 42 cm | 1260 cm2 |
 | 6,00 F | Grand papier (la feuille) | 36 cm | 48 cm | 1728 cm2 |
@@ -1459,7 +1460,7 @@ Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une
 3 Ne sont pas compris dans le chiffre des affaires pour autant qu’ils ressortent clairement de la comptabilité :
 
 - a) les rabais et escomptes accordés aux clients;
-- b) les impôts à la consommation, tels que l’ICHA, les taxes à l’importation sur les carburants et les combustibles, les impôts spéciaux sur les boissons et sur le tabac, ainsi que le droit des pauvres;
+- b) les impôts à la consommation, tels que la TVA, les taxes à l’importation sur les carburants et les combustibles, ainsi que les impôts spéciaux sur les boissons et sur le tabac;(238)
 - c) les droits de douane;
 - d) les émoluments administratifs, pour autant qu’ils constituent des frais directs d’exploitation;
 - e) les bénéfices en capital, sauf s’ils constituent le produit d’une activité lucrative, même accessoire;
@@ -1695,7 +1696,7 @@ Sont exemptés du paiement de la taxe personnelle :
 - a) les enfants mineurs;
 - b) (161)
 - c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 F ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 F;(231)
-- d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (238);(219)
+- d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (239);(219)
 - e) (103)
 - f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 - h) les catégories de chômeurs désignées par le Conseil d’Etat.
@@ -1768,7 +1769,7 @@ Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présen
 
 ##### Art. 404(166) Perception <a id="art-404"></a>
 
-L’impôt est perçu par le département de la sécurité(239) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département de la sécurité(240) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 
 ##### Art. 405(166) Montant <a id="art-405"></a>
 
@@ -1820,12 +1821,11 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d'après la puissance effective de leur moteur calculée en kilowatts (kW) et d'après leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230) 2 Le barème est le suivant :
 
-| a) | jusqu’à 31 kW | 165 F |
-|---|---|---|
-| b) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW | 5 F |
-| c) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW | 20 F |
-| d) | en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW | 30 F |
-| e) | en sus, par tranche ou fraction de tranche de 5 kW | 40 F |
+- a) jusqu’à 31 kW 165 F
+- b) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW 5 F
+- c) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW 20 F
+- d) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW 30 F
+- e) en sus, par tranche ou fraction de tranche de 5 kW 40 F
 
 3 Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant. 4 Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première mise en circulation est postérieure à l'entrée en vigueur du présent alinéa – un coefficient multiplicateur selon le barème suivant :
 
@@ -1861,10 +1861,9 @@ Les véhicules automobiles destinés au transport des personnes et comportant 10
 
 1 Les motocycles, tricycles et quadricycles sont taxés d’après la puissance effective de leur moteur calculée en kW. 2 Le barème est le suivant :
 
-| a) | jusqu’à 2 kW | 25 F |
-|---|---|---|
-| b) | en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW | 4 F |
-| c) | en sus, par tranche ou fraction de tranche de 5 kW | 4 F |
+- a) jusqu’à 2 kW 25 F
+- b) en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW 4 F
+- c) en sus, par tranche ou fraction de tranche de 5 kW 4 F
 
 3 Pour les motocycles, tricycles et quadricycles dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant.
 
@@ -1872,17 +1871,15 @@ Les véhicules automobiles destinés au transport des personnes et comportant 10
 
 1 L’impôt sur les tracteurs et les véhicules automobiles agricoles ainsi que les monoaxes est de 96 F. 2 L’impôt sur les tracteurs industriels et les tracteurs à sellette est de :
 
-| a) | pour un poids total jusqu’à 3 500 kg | 300 F |
-|---|---|---|
-| b) | pour un poids total supérieur à 3 500 kg | 750 F |
+- a) pour un poids total jusqu’à 3 500 kg 300 F
+- b) pour un poids total supérieur à 3 500 kg 750 F
 
 ##### Art. 420 Chariots et machines de travail <a id="art-420"></a>
 
 1 Les chariots et machines de travail sont taxés d’après leur poids total. (209) 2 Le barème est le suivant :
 
-| a) | jusqu’à 3 500 kg | 77 F |
-|---|---|---|
-| b) | plus de 3 500 kg | 153 F(95) |
+- a) jusqu’à 3 500 kg 77 F
+- b) plus de 3 500 kg 153 F(95)
 
 ##### Art. 421(95) Taxis, ambulances <a id="art-421"></a>
 
@@ -2017,46 +2014,25 @@ Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du 
 
 ##### [Art. 438, 439, 440, 441, 442](159)
 
-### Titre IX Droit des pauvres
+##### Titre IX(238)
 
-#### Art. 443 Principe <a id="art-443"></a>
+##### [Art. 443, 444, 445](238)
 
-1 Il est institué une taxe dite « droit des pauvres » dont le produit, sous déduction des frais de perception et de contrôle, est versé à raison de :
+##### [Art. 446, 447](208)
 
-- a) 70% à l’Hospice général; (130)
-- b) 30% à l’Etat, pour être affecté à des activités et à des entreprises en faveur de la santé publique et du bien-être social;
+###### Art. 448(238) <a id="art-448"></a>
 
-2 Toute allocation prise sur la part attribuée à l’Etat doit faire l’objet d’une loi si elle atteint ou dépasse la somme de 10 000 F pour la même œuvre et dans la même année. (56)
+###### Art. 449(201) <a id="art-449"></a>
 
-#### Art. 444 Objet et perception <a id="art-444"></a>
+###### Art. 450(238) <a id="art-450"></a>
 
-1 Cette taxe est due sur les loteries et les tombolas de tout genre ainsi que sur les jeux divers, à l'exclusion des jeux provenant de l'exploitation des casinos B. (215) 2 Elle est perçue par l’entreprise ou les organisateurs responsables pour le compte de l’Etat; elle est immédiatement exigible. 3 Le département des affaires régionales, de l'économie et de la santé (233) surveille et dirige la perception de la taxe. Il prend toutes mesures nécessaires pour le contrôle des recettes.(159) 4 Cette taxe n’est pas perçue lorsque les loteries et tombolas de tous genres ainsi que les jeux divers sont organisés par des sociétés locales, sans but lucratif, ou caritatives constituées, en principe, depuis 2 ans. Le règlement d’application fixe le détail.(208) 5 Elle n’est pas non plus perçue sur la part dont le produit net est versé à des oeuvres de bienfaisance. (208)
+###### Art. 451(218) <a id="art-451"></a>
 
-#### Art. 445(215) Taux <a id="art-445"></a>
+###### Art. 452(238) <a id="art-452"></a>
 
-La taxe s'élève à 13% de la recette brute versée par l'ensemble des joueurs ou autres participants.
+###### Art. 453(159) <a id="art-453"></a>
 
-#### [Art. 446, 447](208)
-
-##### Art. 448(159) Autorisation <a id="art-448"></a>
-
-1 Quiconque organise pour son compte ou pour le compte d’autrui une activité soumise au droit des pauvres est tenu de se munir préalablement d’une autorisation du département des affaires régionales, de l'économie et de la santé(233), de faire contrôler par ce dernier tous les billets, de lui fournir les renseignements ou justifications jugés nécessaires, notamment en ce qui concerne les requêtes, de percevoir le droit des pauvres légalement dû et d’en opérer le versement au département des affaires régionales, de l'économie et de la santé(233) dans le délai fixé.(208) 2 Si les organisateurs n’ont pas accompli ces formalités dans le délai fixé, s’ils ne les ont accomplies qu’en partie ou s’ils ont refusé de fournir les renseignements et justifications demandés, ils peuvent être taxés d’office par le département des affaires régionales, de l'économie et de la santé(233), d’après les indications dont il dispose, cela sans préjudice des mesures administratives ou pénales dont ils peuvent être l’objet. 3 S’il le juge nécessaire, le département peut exiger le dépôt préalable de sûretés.
-
-##### Art. 449(201) <a id="art-449"></a>
-
-##### Art. 450(218) Sanctions <a id="art-450"></a>
-
-1 Les contrevenants aux dispositions du présent titre ou de ses règlements d’exécution et ceux qui, de quelque manière que ce soit, entravent ou tentent d’entraver le contrôle du droit des pauvres, notamment en refusant de fournir au département des affaires régionales, de l'économie et de la santé(233) ou à ses représentants les renseignements nécessaires, ou fournissent des renseignements incomplets ou inexacts, seront punis de l'amende. 2 Celui qui frustre en totalité ou en partie le droit des pauvres sera puni d'une peine privative de liberté d'un an au plus ou d'une peine pécuniaire, sans préjudice du paiement des droits éludés.
-
-##### Art. 451(218) <a id="art-451"></a>
-
-##### Art. 452(159) Mesures administratives <a id="art-452"></a>
-
-Indépendamment des sanctions pénales ci-dessus, le département des affaires régionales, de l'économie et de la santé (233) peut ordonner la fermeture temporaire ou définitive de tout établissement qui refuse, soit de percevoir le droit des pauvres, soit de le verser dans sa totalité au département des affaires régionales, de l'économie et de la santé(233) dans le délai fixé, ou qui a contrevenu à réitérées reprises aux dispositions du présent titre ou de ses règlements d’exécution.
-
-##### Art. 453(159) <a id="art-453"></a>
-
-##### Art. 454(208) <a id="art-454"></a>
+###### Art. 454(208) <a id="art-454"></a>
 
 ### Titre X Taxes sur les compagnies d’assurance contre l’incendie
 
@@ -2580,8 +2556,10 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 
 236\. n.t. : rectification selon 7C/1, B 2 05 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2) 01.01.2011 01.01.2011
 
-237\. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396; 27.11.2011 01.01.2012 a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399
+237\. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396; 27.11.2011 01.01.2012 a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399 238. n.t. : 304/3b; 27.11.2011 01.01.2013 a. : titre IX de la 4 e partie, 443, 444, 445, 448, 450, 452
 
-238\. n.t. : rectification selon 7C/1, B 2 05 (265, 377/d) 21.02.2012 21.02.2012
+239\. n.t. : rectification selon 7C/1, B 2 05 (265, 377/d) 21.02.2012 21.02.2012
 
-239\. n.t. : rectification selon 7C/1, B 2 05 (266, 404) 03.09.2012 03.09.2012
+240\. n.t. : rectification selon 7C/1, B 2 05 (266, 404) 03.09.2012 03.09.2012
+
+241\. n.t. : 175/b, 197/h, 198/j, 198/k, 198/r, 212/3, 221/1, 227/1 11.10.2012 01.01.2013

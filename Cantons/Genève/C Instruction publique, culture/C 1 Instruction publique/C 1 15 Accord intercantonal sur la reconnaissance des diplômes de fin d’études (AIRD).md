@@ -4,7 +4,7 @@ nr: "C 1 15"
 title: "Accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 short: "AIRD"
 link: "https://www.lexfind.ch/fe/de/tol/31558"
-version_date: "2008-01-01"
+version_date: "2013-01-01"
 type: "Concordat"
 in_force_since: "1997-04-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ Tableau historique
 
 du 18 février 1993
 
-(Entrée en vigueur  : 1er janvier 1995)(a)
+(Entrée en vigueur : 1er janvier 1995)(a)
 
 ## Comportant les modifications (en italique) adoptées par la Conférence suisse des directrices et directeurs cantonaux de la santé, le 19 mai 2005, et par la Conférence des directeurs cantonaux de l’instruction publique, le 16 juin 2005.(b)
 
@@ -92,21 +92,29 @@ Quiconque porte un titre protégé au sens de l'article 8, alinéa 4, du présen
 
 1 Les coûts découlant du présent accord sont à la charge des cantons signataires au prorata du nombre d’habitants . Sont réservées les dispositions de l’alinéa 2 et de l’alinéa 3. 2 Pour les décisions concernant la reconnaissance rétroactive, à l’échelon national, d’un diplôme cantonal ou la reconnaissance de diplômes professionnels étrangers, ainsi que pour les décisions de recours, des émoluments allant d’un montant minimum de 100 francs à un montant maximum de 2000 francs peuvent être perçus. Le montant de l’émolument dépend du temps et du travail que nécessite le traitement de la demande de reconnaissance. 3 Le comité de la conférence compétente fixe dans un règlement les montants des différents émoluments.
 
-### Art. 12A Liste intercantonale des enseignants auxquels a été retiré le droit d’enseigner <a id="art-12a"></a>
+### Art. 12bis Liste intercantonale des enseignants auxquels a été retiré le droit d’enseigner <a id="art-12bis"></a>
 
 1 La CDIP tient une liste des enseignants auxquels a été retiré, par décision cantonale, le droit d’enseigner. Les cantons ont l’obligation de communiquer au Secrétariat général de la CDIP les données personnelles stipulées à l’alinéa 2 dès que la décision est exécutoire. 2 La liste contient le nom de l’enseignant, la date de l’octroi du diplôme ou de l’autorisation d’exercer la profession, la date du retrait du droit d’enseigner, le nom de l’autorité compétente, la durée du retrait du droit d’enseigner ainsi que, le cas échéant, la date du retrait du diplôme. Les autorités cantonales et communales peuvent, sur demande écrite, obtenir ces renseignements à condition qu’elles prouvent leur intérêt légitime et que la demande concerne une personne précise. 3 Tout enseignant figurant sur la liste intercantonale est informé de son inscription ou de la suppression de cette dernière. Il a, en tout temps, le droit de consulter les informations le concernant. 4 L’inscription est effacée lorsque le droit d’enseigner est restitué à la fin de la période de retrait ou lorsque la personne concernée a 70 ans révolus. 5 Tout enseignant inscrit dans la liste peut, dans un délai de 30 jours après notification, interjeter contre cette décision un recours écrit et dûment motivé auprès de la commission de recours, comme le prévoit l’article 10, alinéa 2, du présent accord. 6 Dans tout autre cas, les principes du droit du canton de Berne sur la protection des données s’appliquent mutatis mutandis.
 
-### Art. 12B Registre des professionnels de la santé <a id="art-12b"></a>
+### Art. 12ter Registre des professionnels de la santé <a id="art-12ter"></a>
 
 1 La CDS tient un registre des titulaires de diplômes suisses et étrangers de fin d’études pour les professions de la santé énumérées dans une annexe à l’accord. Elle peut déléguer cette tâche à des tiers. 2 Le secrétariat central de la CDS tient à jour cette annexe. 3 Le registre sert à la protection et à l’information des patients, comme à renseigner les services suisses et étrangers, à assurer la qualité et à établir des statistiques. 4 Le registre contient les données personnelles des titulaires de diplômes (nom, nom de jeune fille, date et lieu de naissance, nationalité). Il recense également des informations sur le type de diplôme obtenu, sur la date et le lieu de son émission ainsi que sur toute autorisation de pratiquer délivrée par les autorités compétentes ou sur toute révocation de cette autorisation. Le retrait, la révocation ou la modification de ladite autorisation ainsi que toute autre mesure exécutoire relevant du droit de surveillance sont également inscrits dans le registre, avec mention de l’autorité décisionnaire et de la date de la décision. 5 La responsabilité de la transmission immédiate de ces données incombe aux services compétents pour l’octroi des diplômes et aux services chargés de contrôler les professions de la santé dans les cantons. 6 Si l’existence d’un intérêt légitime est prouvée, des renseignements sur les données précisées à l’alinéa 4, phrases 1 et 2, peuvent être communiqués sur demande écrite à des tiers, en particulier aux autorités cantonales et étrangères, aux assureurs-maladie et aux employeurs. Les informations au sujet des mesures relevant du droit de surveillance ne sont communiquées qu’aux autorités compétentes pour l’octroi des autorisations de pratiquer. 7 La transmission d’informations à des personnes privées ou à des services extracantonaux est assujettie à une taxe de chancellerie. 8 Toute inscription dans le registre est effacée lorsque la personne concernée a 70 ans révolus ou lorsque son décès est déclaré par une autorité compétente. Cinq ans après leur prescription, les avertissements, blâmes et amendes sont signalés dans le registre par la mention « annulé » ; il en va de même pour l’inscription de restrictions de l’autorisation de pratiquer cinq ans après la suspension de cette dernière. Lorsque les interdictions d’exercer inscrites dans le registre ont une durée limitée, la mention « annulé » est apportée dix ans après leur levée. 9 Les professionnels de la santé concernés ont, en tout temps, le droit de consulter les informations les concernant personnellement. 10 Dans tout autre cas, les principes du droit du canton de Berne sur la protection des données s’appliquent mutatis mutandis.
 
 ### Art. 13 Adhésion/dénonciation <a id="art-13"></a>
 
-1 Les déclarations d'adhésion au présent accord sont adressées au comité de la conférence suisse des directeurs de l'instruction publique. Celui-ci les communique au Conseil fédéral. 2 L'accord peut être dénoncé pour la fin de chaque année civile moyennant un délai de résiliation de trois ans.
+1 Les déclarations d'adhésion au présent accord sont adressées au comité de la conférence suisse des directeurs de l'instruction publique. Celui-ci les communique au Conseil fédéral. 2 L'accord peut être dénoncé pour la fin de chaque année civile moyennant un délai de résiliation de 3 ans.
 
 ### Art. 14 Entrée en vigueur <a id="art-14"></a>
 
 1 Le comité de la conférence des directeurs de l’instruction publique décide de l’entrée en vigueur de l’accord lorsque 17 cantons au moins ont fait acte d’adhésion et après que l’accord a été approuvé par la Confédération. Modifications du 16 juin 2005 2 Le comité de la Conférence suisse des directeurs cantonaux de l'instruction publique décide l'entrée en vigueur du nouvel accord lorsque tous les cantons signataires de l’accord de 1993 l’ont approuvé. Le nouvel accord est porté à la connaissance de la Confédération.
+
+## Annexe(c)
+
+Annexe conformément à l’article 12ter, alinéa 1
+
+– ostéopathe diplômé CDS – logopédiste diplômé (CDIP) – diététicienne et diététicien HES* – ergothérapeute HES* – sage-femme HES* – physiothérapeute HES* – infirmière et infirmier (ES/HES*) – spécialiste en activation ES – technicienne et technicien en analyses biomédicales ES – hygiéniste dentaire ES – droguiste ES – technicienne et technicien en radiologie médicale ES/Bachelor of Science HES-SO en technique en radiologie médicale* ** – technicienne et technicien en salle d’opération ES – orthoptiste ES – podologue ES – ambulancière et ambulancier ES – masseuse et masseur médical (brevet fédéral) – opticienne et opticien CFC – infirmière et infirmier de santé publique* ***
+
+\* Inscription actuellement uniquement dans le Registre de la Croix-Rouge suisse (CRS). ** Filière d'études autorisée jusqu’au début du semestre d'hiver 2014/15, actuellement offerte exclusivement par la Haute école spécialisée de Suisse occidentale (HES-SO). *** La délivrance de diplômes cesse fin 2013.
 
 ## Historique
 
@@ -119,13 +127,14 @@ Quiconque porte un titre protégé au sens de l'article 8, alinéa 4, du présen
 
 Modifications :
 
-| b. modifications adoptées par la Conférence des directrices et directeurs cantonaux de la santé, le 19 mai 2005, et par la Conférence des directeurs cantonaux de | — | 01.01.2008 |
+| b. modifications adoptées par la Conférence suisse des directrices et directeurs cantonaux de la santé, le 19 mai 2005, et par la Conférence des directeurs cantonaux | — | 01.01.2008 |
 |---|---|---|
 
-l’instruction publique, le 16 juin 2005
+de l’instruction publique, le 16 juin 2005
 
+| c. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé | 08.03.2012 | 01.01.2013 |
+|---|---|---|
 | 1.  Neuchâtel | 12.05.1993 | 01.01.1995 |
-|---|---|---|
 | 2.  Bâle-Ville | 24.08.1993 | 01.01.1995 |
 | 3.  Appenzell Rhodes-Intérieures | 16.10.1993 | 01.01.1995 |
 | 4.  Bâle-Campagne | 18.10.1993 | 01.01.1995 |
