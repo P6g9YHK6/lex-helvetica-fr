@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [941.20](941.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20m%C3%A9trologie.md) | Loi fédérale du 9 juin 1977 sur la métrologie |  | 1978-01-01 | 2011-01-01 ([RO 2010 5003](https://fedlex.data.admin.ch/eli/oc/2010/708)) |
+| [941.20](941.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20m%C3%A9trologie%20%28LM%C3%A9tr%29.md) | Loi fédérale du 17 juin 2011 sur la métrologie (LMétr) | LMétr | 2013-01-01 | 2013-01-01 ([RO 2012 6235](https://fedlex.data.admin.ch/eli/oc/2012/734)) |
 | [941.201](941.201%20Ordonnance%20du%20DFJP%20sur%20les%20instruments%20de%20mesure%20de%20longueur%20%28OIMLo%29.md) | Ordonnance du DFJP du 19 mars 2006 sur les instruments de mesure de longueur (OIMLo) | OIMLo | 2006-10-30 | 2006-10-30 ([RO 2006 1433](https://fedlex.data.admin.ch/eli/oc/2006/244)) |
 | [941.204.1](941.204.1%20Ordonnance%20du%20DFJP%20sur%20les%20d%C3%A9clarations%20de%20quantit%C3%A9%20dans%20la%20vente%20en%20vrac%E2%80%A6%20%28ODqua-DFJP%29.md) | Ordonnance du DFJP du 10 septembre 2012 sur les déclarations de quantité dans la vente en vrac et sur les préemballages (ODqua-DFJP) | ODqua-DFJP | 2013-01-01 | 2013-01-01 ([RO 2012 5301](https://fedlex.data.admin.ch/eli/oc/2012/608)) |
 | [941.210](941.210%20Ordonnance%20sur%20les%20instruments%20de%20mesure%20%28OIMes%29.md) | Ordonnance du 15 février 2006 sur les instruments de mesure (OIMes) | OIMes | 2006-10-30 | 2012-06-01 ([RO 2012 2887](https://fedlex.data.admin.ch/eli/oc/2012/343)) |
