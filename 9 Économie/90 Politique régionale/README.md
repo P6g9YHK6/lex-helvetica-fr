@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [901.0](901.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20politique%20r%C3%A9gionale.md) | Loi fédérale du 6 octobre 2006 sur la politique régionale |  | 2007-03-15 | 2008-01-01 ([RO 2007 6861](https://fedlex.data.admin.ch/eli/oc/2007/884)) |
+| [901.0](901.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20politique%20r%C3%A9gionale.md) | Loi fédérale du 6 octobre 2006 sur la politique régionale |  | 2007-03-15 | 2013-01-01 ([RO 2012 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)) |
 | [901.021](901.021%20Ordonnance%20sur%20la%20politique%20r%C3%A9gionale%20%28OPR%29.md) | Ordonnance du 28 novembre 2007 sur la politique régionale (OPR) | OPR | 2008-01-01 | 2008-01-01 ([RO 2007 6863](https://fedlex.data.admin.ch/eli/oc/2007/885)) |
 | [901.022](901.022%20Ordonnance%20concernant%20l%27octroi%20d%27all%C3%A9gements%20fiscaux%20en%20application%20de%20la%20politique%20r%C3%A9gionale%20%282007%29.md) | Ordonnance du 28 novembre 2007 concernant l'octroi d'allégements fiscaux en application de la politique régionale |  | 2008-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [901.022.1](901.022.1%20Ordonnance%20concernant%20la%20d%C3%A9termination%20des%20zones%20d%27application%20en%20mati%C3%A8re%20d%27all%C3%A9gements%20fiscaux%20%282007%29.md) | Ordonnance du 28 novembre 2007 concernant la détermination des zones d'application en matière d'allégements fiscaux |  | 2008-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
