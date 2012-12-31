@@ -3,8 +3,8 @@ sr: "241"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20120701/fr"
-version_date: "2012-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/fr"
+version_date: "2013-01-01"
 type: "Loi fédérale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LCD)
 
-du 19 décembre 1986 (Etat le 1er juillet 2012)
+du 19 décembre 1986 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -97,11 +97,11 @@ Est déloyal et illicite tout comportement ou pratique commercial qui est trompe
 Agit de façon déloyale celui qui, notamment:
 
 - a. incite un client à rompre un contrat en vue d’en conclure un autre avec lui;
-- b. ...[^art_4incitation-1]
+- b. …[^art_4incitation-1]
 - c. incite des travailleurs, mandataires ou auxiliaires à trahir ou à surprendre des secrets de fabrication ou d’affaires de leur employeur ou mandant;
 - d. [^art_4incitation-2] incite un acheteur ou un preneur qui a conclu une vente avec paiements préalables ou un contrat de crédit à la consommation à révoquer ce contrat, ou un acheteur qui a conclu une vente avec paiements préalables à dénoncer celle-ci, pour conclure de son côté un tel contrat avec lui.
 
-[^art_4incitation-1]: Abrogée l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv., avec effet au 1er juillet 2006 (RO 2006 2371; FF 2004 6549).
+[^art_4incitation-1]: Abrogée l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., avec effet au 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
 [^art_4incitation-2]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 
 #### Art. 4*a*[^art_4acorruption-1] Corruption active et passive <a id="art-4a"></a>
@@ -113,7 +113,7 @@ Agit de façon déloyale celui qui, notamment:
 
 <sup>2</sup> Ne constituent pas des avantages indus ceux qui sont convenus par contrat de même que ceux qui, de faible importance, sont conformes aux usages sociaux.
 
-[^art_4acorruption-1]: Introduit par l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371; FF 2004 6549).
+[^art_4acorruption-1]: Introduit par l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
 
 #### Art. 5 Exploitation d’une prestation d’autrui <a id="art-5"></a>
 
@@ -135,11 +135,11 @@ Agit de façon déloyale celui qui, notamment, n’observe pas les conditions de
 
 Agit de façon déloyale celui qui, notamment, utilise des conditions générales qui, en contradiction avec les règles de la bonne foi prévoient, au détriment du consommateur, une disproportion notable et injustifiée entre les droits et les obligations découlant du contrat.
 
-[^art_8utilisation-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er juillet 2012 (RO 2011 4909; FF 2009 5539).
+[^art_8utilisation-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er juil. 2012 (RO 2011 4909; FF 2009 5539).
 
 ### Section 2 Dispositions de procédure[^section_2dispositions_de_procédure-1]
 
-[^section_2dispositions_de_procédure-1]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^section_2dispositions_de_procédure-1]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 #### Art. 9 Qualité pour agir[^art_9qualit-1] <a id="art-9"></a>
 
@@ -153,7 +153,7 @@ Agit de façon déloyale celui qui, notamment, utilise des conditions générale
 
 <sup>3</sup> Il peut en outre, conformément au code des obligations[^art_9qualit-2], intenter des actions en dommages-intérêts et en réparation du tort moral, ainsi qu’exiger la remise du gain selon les dispositions sur la gestion d’affaires.
 
-[^art_9qualit-1]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_9qualit-1]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 [^art_9qualit-2]: RS 220
 
 #### Art. 10 Qualité pour agir des clients, des organisations et de la Confédération[^art_10qualit-1] <a id="art-10"></a>
@@ -175,7 +175,7 @@ Agit de façon déloyale celui qui, notamment, utilise des conditions générale
 
 <sup>5</sup> Lorsqu’une action est intentée par la Confédération, la présente loi est applicable de manière impérative conformément à l’art. 18 de la loi fédérale du 18 décembre 1987 sur le droit international privé[^art_10qualit-5].[^art_10qualit-6]
 
-[^art_10qualit-1]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_10qualit-1]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 [^art_10qualit-2]: Introduite par le ch. I de la LF du 20 mars 1992 (RO 1992 1514; FF 1992 I 339). Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er avril 2012 (RO 2011 4909; FF 2009 5539).
 [^art_10qualit-3]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
 [^art_10qualit-4]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
@@ -186,13 +186,9 @@ Agit de façon déloyale celui qui, notamment, utilise des conditions générale
 
 Lorsque l’acte de concurrence déloyale a été commis par un travailleur ou par un autre auxiliaire dans l’accomplissement de son travail, les actions prévues à l’art. 9, al. 1 et 2, peuvent également être intentées contre l’employeur.
 
-### ...[^x-1]
-
-[^x-1]: Abrogé par le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-
 #### Art. 12 et 13[^art_12-1] <a id="art-12"></a>
 
-[^art_12-1]: Abrogés par le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_12-1]: Abrogés par le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 #### Art. 13*a*[^art_13arenversement-1] Renversement du fardeau de la preuve <a id="art-13a"></a>
 
@@ -201,7 +197,7 @@ Lorsque l’acte de concurrence déloyale a été commis par un travailleur ou p
 <sup>2</sup> …[^art_13arenversement-2]
 
 [^art_13arenversement-1]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avril 1994 (RO 1994 375; FF 1993 I 757).
-[^art_13arenversement-2]: Abrogé par le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_13arenversement-2]: Abrogé par le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ## Chapitre 3 Dispositions de droit administratif[^chapitre_3dispositions_de_droit_administ-1]
 
@@ -209,17 +205,26 @@ Lorsque l’acte de concurrence déloyale a été commis par un travailleur ou p
 
 ### Art. 14 et 15[^art_14-1] <a id="art-14"></a>
 
-[^art_14-1]: Abrogés par le ch. II 15 de l’annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_14-1]: Abrogés par le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ### Art. 16 Obligation d’indiquer les prix <a id="art-16"></a>
 
-<sup>1</sup> Sauf exceptions prévues par le Conseil fédéral, le prix à payer effectivement pour les marchandises offertes au consommateur doit être indiqué. Des exceptions sont notamment admissibles pour des raisons techniques ou de sécurité. La même obligation s’applique aux prestations de services désignées par le Conseil fédéral.
+<sup>1</sup> Sauf exception prévue par le Conseil fédéral, le prix à payer effectivement pour les marchandises offertes au consommateur doit être indiqué.[^art_16obligation-1] Des exceptions sont notamment admissibles pour des raisons techniques ou de sécurité. La même obligation s’applique aux prestations de services désignées par le Conseil fédéral.
 
 <sup>2</sup> Le Conseil fédéral règle l’indication des prix et des pourboires.
 
-<sup>3</sup> En outre, les dispositions de l’art. 11 de la loi fédérale du 9 juin 1977 sur la métrologie[^art_16obligation-1] s’appliquent aux biens et services mesurables.
+<sup>3</sup> …[^art_16obligation-2]
 
-[^art_16obligation-1]: RS 941.20
+[^art_16obligation-1]: Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+[^art_16obligation-2]: Abrogé par l’art. 26 de la LF du 17 juin 2011 sur la métrologie, avec effet au 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+
+### Art. 16*a*[^art_16aindication-1] Indication du prix unitaire pour les marchandises et les services mesurables <a id="art-16a"></a>
+
+<sup>1</sup> La quantité et le prix doivent être indiqués pour les marchandises et les services mesurables offerts au consommateur, ainsi que le prix unitaire afin de permettre la comparaison.
+
+<sup>2</sup> Le Conseil fédéral peut édicter des prescriptions qui, si elles sont appliquées, dispensent d’indiquer le prix unitaire.
+
+[^art_16aindication-1]: Introduit par l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
 
 ### Art. 17 Indication des prix dans la publicité <a id="art-17"></a>
 
@@ -250,7 +255,7 @@ Il est interdit d’user de procédés propres à induire en erreur pour:
 
 [^art_19obligation-1]: RS 273
 [^art_19obligation-2]: RS 312.0
-[^art_19obligation-3]: Nouvelle teneur selon le ch. II 7 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^art_19obligation-3]: Nouvelle teneur selon le ch. II 7 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 
 ### Art. 20 Exécution <a id="art-20"></a>
 
@@ -299,29 +304,31 @@ Il est interdit d’user de procédés propres à induire en erreur pour:
 
 <sup>3</sup> Dans la procédure, la Confédération a les mêmes droits qu’une partie plaignante.[^art_23concurrence-3]
 
-[^art_23concurrence-1]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en oeuvre de la conv. pénale du Conseil de l’Europe sur la corruption et du prot. add. à ladite conv., en vigueur depuis le 1er juillet 2006 (RO 2006 2371; FF 2004 6549).
-[^art_23concurrence-2]: Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^art_23concurrence-1]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
+[^art_23concurrence-2]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 [^art_23concurrence-3]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
 
 ### Art. 24 Violation de l’obligation d’indiquer les prix au consommateur <a id="art-24"></a>
 
 <sup>1</sup> Quiconque, intentionnellement:
 
-- a. viole l’obligation d’indiquer les prix (art. 16);
+- a. [^art_24violation-1] viole l’obligation d’indiquer les prix (art. 16) et le prix unitaire (art. 16*a*);
 - b. contrevient aux prescriptions sur l’indication des prix dans la publicité (art. 17);
 - c. indique des prix de manière fallacieuse (art. 18);
 - d. ne satisfait pas à l’obligation de renseigner en vue de l’établissement des faits (art. 19);
-- e. contrevient aux dispositions d’exécution édictées par le Conseil fédéral au sujet de l’indication des prix (art. 16 et 20),
+- e. [^art_24violation-2] contrevient aux dispositions d’exécution du Conseil fédéral relatives à l’indication du prix et à l’indication du prix unitaire (art. 16, 16*a* et 20);
 
-est puni de l’amende jusqu’à 20 000 francs.[^art_24violation-1]
+est puni de l’amende jusqu’à 20 000 francs.[^art_24violation-3]
 
 <sup>2</sup> Si l’auteur a agi par négligence, la peine sera l’amende.
 
-[^art_24violation-1]: Nouvelle teneur selon l'art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^art_24violation-1]: Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+[^art_24violation-2]: Nouvelle teneur selon l’art. 26 de la LF du 17 juin 2011 sur la métrologie, en vigueur depuis le 1er janv. 2013 (RO 2012 6235; FF 2010 7305).
+[^art_24violation-3]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
 ### Art. 25[^art_25-1] <a id="art-25"></a>
 
-[^art_25-1]: Abrogé par le ch. I de la LF du 24 mars 1995 (RO 1995 4086; FF 1994 III 449).
+[^art_25-1]: Abrogé par le ch. I de la LF du 24 mars 1995, avec effet au 1er nov. 1995 (RO 1995 4086; FF 1994 III 449).
 
 ### Art. 26 Infractions commises dans une entreprise <a id="art-26"></a>
 
@@ -333,9 +340,10 @@ Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal adminis
 
 <sup>1</sup> La poursuite pénale incombe aux cantons.
 
-<sup>2</sup> Les autorités cantonales communiquent en expédition intégrale, immédiatement et sans frais, les jugements, les prononcés administratifs et les ordonnances de non-lieu au Ministère public de la Confédération et au Département fédéral de l’économie.[^art_27poursuite-1]
+<sup>2</sup> Les autorités cantonales communiquent en expédition intégrale, immédiatement et sans frais, les jugements, les prononcés administratifs et les ordonnances de non-lieu au Ministère public de la Confédération et au Département fédéral de l’économie, de la formation et de la recherche[^art_27poursuite-1].[^art_27poursuite-2]
 
-[^art_27poursuite-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
+[^art_27poursuite-1]: Nouvelle expression selon le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+[^art_27poursuite-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
 
 ## Chapitre 5 Dispositions finales
 
