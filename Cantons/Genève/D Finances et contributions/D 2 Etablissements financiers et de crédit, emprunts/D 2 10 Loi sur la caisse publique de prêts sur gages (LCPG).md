@@ -4,7 +4,7 @@ nr: "D 2 10"
 title: "Loi sur la caisse publique de prêts sur gages"
 short: "LCPG"
 link: "https://www.lexfind.ch/fe/de/tol/31697"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "1994-01-01"
 source_format: "pdf"
@@ -61,7 +61,7 @@ Toutes les opérations de la caisse sont exemptes des droits cantonaux de timbre
 
 ### Art. 7 Vente aux enchères <a id="art-7"></a>
 
-1 La vente des gages non retirés dans les délais indiqués sur les reconnaissances se fait aux enchères publiques, en conformité avec les dispositions spéciales de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, et d'après un état sommaire rendu exécutoire sans frais par une simple ordonnance du président du Tribunal civil.(2) 2 Cette ordonnance et les numéros des reconnaissances sont publiés à deux reprises dans la Feuille d’avis officielle. 3 La vente ne peut avoir lieu que huit jours après la seconde de ces publications. 4 Les valeurs cotées (pièces, lingots, papiers-valeurs) peuvent être réalisées en banque; les bijoux détériorés ou de faible valeur peuvent être vendus à la fonte. Ces opérations ne peuvent toutefois avoir lieu avant la date fixée pour les enchères, sauf en cas de chute imminente des cours.
+1 La vente des gages non retirés dans les délais indiqués sur les reconnaissances se fait aux enchères publiques, en conformité avec les dispositions spéciales de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, et d'après un état sommaire rendu exécutoire sans frais par une simple ordonnance du président du Tribunal civil.(3) 2 Cette ordonnance et les numéros des reconnaissances sont publiés à deux reprises dans la Feuille d’avis officielle. 3 La vente ne peut avoir lieu que huit jours après la seconde de ces publications. 4 Les valeurs cotées (pièces, lingots, papiers-valeurs) peuvent être réalisées en banque; les bijoux détériorés ou de faible valeur peuvent être vendus à la fonte. Ces opérations ne peuvent toutefois avoir lieu avant la date fixée pour les enchères, sauf en cas de chute imminente des cours.
 
 ### Art. 8 Excédent de vente <a id="art-8"></a>
 
@@ -152,3 +152,4 @@ Modifications :
 | 1. n.t. : 20 | 17.11.2006 | 27.01.2007 |
 |---|---|---|
 | 2. n.t. : 7/1 | 28.11.2010 | 01.01.2011 |
+| 3. n.t. : 7/1 | 11.10.2012 | 01.01.2013 |

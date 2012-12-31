@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -127,9 +127,9 @@ Le préavis communal est requis selon les modalités prescrites à l’article 8
 
 1 Lorsque le propriétaire d’un immeuble classé lui a porté atteinte sans autorisation, il est tenu de le rétablir dans son état antérieur. L’autorité compétente lui fixe un délai convenable à cet effet. 2 S’il ne s’exécute pas, l’autorité compétente effectue les travaux aux frais du propriétaire.
 
-#### Art. 21(34) Garantie <a id="art-21"></a>
+#### Art. 21(36) Garantie <a id="art-21"></a>
 
-Les frais engagés par l’Etat, en application des articles 19, alinéa 3, et 20, alinéa 2, sont garantis par une hypothèque légale, conformément aux articles 836 du code civil et 160 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
+Les frais engagés par l'Etat, en application des articles 19, alinéa 3, et 20, alinéa 2, sont garantis par une hypothèque légale, conformément aux articles 836 du code civil et 147 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.
 
 #### Art. 22 Participation financière de l’Etat <a id="art-22"></a>
 
@@ -547,3 +547,4 @@ n.t. : 7/2, 10/3, 62/3, 63; a. : 39A
 | 33. a. : 62/1 | 26.09.2010 | 01.01.2011 |
 | 34. n.t. : 21 | 28.11.2010 | 01.01.2011 |
 | 35. n.t. : rectification selon 7C/1, B 2 05 (7/4, 12/4, 62/2, 62/3, 62/5) | 01.01.2011 | 01.01.2011 |
+| 36. n.t. : 21 | 11.10.2012 | 01.01.2013 |

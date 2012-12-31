@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2012-09-03"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -67,11 +67,9 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 - g) le service des affaires militaires cantonal en exécution des prescriptions légales fédérales;
 - h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des institutions publiques;
 - i) les communes genevoises pour les naturalisations;
-- j) l'autorité tutélaire, l'office de la jeunesse et le service des tutelles d'adultes, en vue de l'application du code civil, de la loi sur l'office de la jeunesse, du 28 juin 1958, de la loi sur l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989, et de la loi sur les violences domestiques, du 16 septembre 2005;(21)
+- j) le Tribunal de protection de l’adulte et de l’enfant, l'office de la jeunesse et le service des tutelles d'adultes, en vue de l'application du code civil, de la loi sur l'office de la jeunesse, du 28 juin 1958, de la loi sur l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989, et de la loi sur les violences domestiques, du 16 septembre 2005;(23)
 - k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005; (17)
-- l) le service de la consommation et des affaires vétérinaires. (20)
-
-2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi. (2) 3 La fiche de renseignements doit rester au dossier ouvert par l’administration qui a sollicité la communication de renseignements. (2)
+- l) le service de la consommation et des affaires vétérinaires. (20) 2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi. (2) 3 La fiche de renseignements doit rester au dossier ouvert par l’administration qui a sollicité la communication de renseignements. (2)
 
 ### Art. 5 Demande de renseignements <a id="art-5"></a>
 
@@ -184,3 +182,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 | 20. n. : 4/1l | 18.03.2011 | 30.08.2011 |
 | 21. n.t. : 4/1j | 27.05.2011 | 04.08.2011 |
 | 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 03.09.2012 | 03.09.2012 |
+| 23. n.t. : 4/1j | 11.10.2012 | 01.01.2013 |
