@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2011-05-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er mai 2011
+### 1er janvier 2013
 
 ### Champ d'application
 
@@ -64,13 +64,13 @@ Sont électrices et électeurs en matière communale, s'ils sont âgés de 18 an
 
 ##### Art. 4[^art_4-1] <a id="art-4"></a>
 
-<sup>1</sup> Les personnes interdites pour cause de maladie mentale ou de faiblesse d'esprit ne sont pas électrices.
+<sup>1</sup> Les personnes qui, en raison d’une incapacité durable de discernement, sont protégées par une curatelle de portée générale ou par un mandat pour cause d’inaptitude ne sont pas électrices.
 
-<sup>2</sup> Elles peuvent toutefois être réintégrées dans le corps électoral, par décision du département désigné par le Conseil d'Etat, en prouvant qu'elles sont capables de discernement.
+<sup>2</sup> Abrogé.
 
-<sup>3</sup> Le Conseil d'Etat règle la procédure.
+<sup>3</sup> Abrogé.
 
-[^art_4-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+[^art_4-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier 2013 
 
 #### Domicile politique
 
@@ -82,12 +82,12 @@ Sont électrices et électeurs en matière communale, s'ils sont âgés de 18 an
 
 <sup>3</sup> Peuvent se constituer un domicile politique qui ne correspond pas au domicile tel que le définit le droit civil:
 
-- a) les personnes sous tutelle;
+- a) les personnes sous curatelle de portée générale;
 - b) les époux qui, avec l'accord de leur conjoint, parce que le juge le leur a ordonné ou que la loi les y autorise directement, résident, avec l'intention de s'y établir, ailleurs qu'au domicile du ménage commun;
 - c) les partenaires enregistrés au sens de la loi fédérale sur le partenariat, qui, avec l’accord de leur partenaire, parce que le juge le leur a ordonné ou que la loi les y autorise directement, résident, avec l’intention de s’y établir, ailleurs qu’au domicile du ménage commun;
 - d) les personnes séjournant à leur lieu de travail durant la semaine, notamment les étudiants.
 
-[^art_5-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 31 octobre 2006 (FO 2006 N° 85) 
+[^art_5-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 31 octobre 2006 (FO 2006 N° 85) et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier 2013 
 
 #### Registre des électrices et des électeurs
 
@@ -136,7 +136,7 @@ C. Pour les élections au Conseil général et au Conseil communal et les votati
 
 [^art_6b-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié par L du 25 mars 2003 (FO 2003 No 27) 
 
-#### 3. Etablissement
+#### 3. Établissement
 
 ##### Art. 6c[^art_6c-1] <a id="art-6c"></a>
 
@@ -508,7 +508,7 @@ Ne sont pas prises en compte les enveloppes de vote non timbrées découvertes d
 
 La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feuille officielle. Elle rappelle la teneur de l'article 136, alinéa 1.
 
-##### Validation du résultat des scrutins
+##### Validation du résultat des
 
 ###### Art. 29[^art_29-1] <a id="art-29"></a>
 
@@ -727,8 +727,6 @@ La chancellerie d'Etat répartit les sièges du Grand Conseil entre les district
 
 <sup>3</sup> Toute signature annulée peut être remplacée dans les quarante-huit heures.
 
-#### Retrait de signature
-
 ##### Art. 48 <a id="art-48"></a>
 
 Aucun électeur ne peut retirer sa signature après le dépôt de la liste.
@@ -888,13 +886,13 @@ Après la clôture du scrutin, les bureaux de dépouillement établissent et com
 
 Si une liste obtient plus de sièges qu'elle n'a de candidats, il est procédé à une élection complémentaire.
 
-#### Election tacite
+#### Élection tacite
 
 ##### Art. 63 <a id="art-63"></a>
 
 Si les candidats ne sont pas plus nombreux que les sièges à pourvoir, ils sont élus sans vote.
 
-#### Election des député-e-s suppléant-e-s:
+#### Élection des député-e-s suppléant-e-s:
 
 #### 1. Principe
 
@@ -944,7 +942,7 @@ Les dispositions des chapitres premier et deux du titre deuxième de la présent
 
 [^art_64-1]: Teneur selon L du 25 mai 2004 (FO 2004 N° 42)
 
-##### Election complémentaire
+##### Élection complémentaire
 
 ###### Art. 65 <a id="art-65"></a>
 
@@ -962,7 +960,7 @@ La chancellerie d'Etat publie le nom du nouveau député dans la Feuille officie
 
 ### Chapitre 3 Election du Conseil d'Etat 
 
-#### Système majoritaire à deux tours
+#### Système majoritaire à deux
 
 ##### Art. 67 <a id="art-67"></a>
 
@@ -1170,7 +1168,7 @@ Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que le
 
 <sup>2</sup> Le remplaçant est élu pour la fin de la période législative.
 
-### Chapitre 4 Election des députés au Conseil des Etats 
+### Chapitre 4 Élection des députés au Conseil des Etats 
 
 #### Système électoral
 
@@ -1278,7 +1276,7 @@ La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle dépu
 
 [^art_89-1]: Abrogé par L du 30 mai 2006 (FO 2006 N° 42)
 
-### Chapitre 5 Elections communales 
+### Chapitre 5 Élections communales 
 
 #### Composition du Conseil général
 
@@ -1313,7 +1311,7 @@ La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle dépu
 
 <sup>4</sup> Le système électoral peut être changé jusqu'à la fin du mois de décembre précédant les élections communales, la votation sur cet objet devant intervenir au plus tard jusqu'au 31 décembre.
 
-[^art_91-1]: Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 4 novembre 2003 (FO 2003 N° 
+[^art_91-1]: Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 4 novembre 2003 (FO 2003 N° 87) 
 
 #### Système de la représentation proportionnelle
 
@@ -1363,7 +1361,7 @@ Les dispositions qui régissent l'élection du Grand Conseil sont applicables pa
 
 [^art_95-1]: Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991 et L du 30 septembre 1996 (FO 1996 No 75) 
 
-#### Election du Conseil communal
+#### Élection du Conseil communal
 
 ##### Art. 95a[^art_95a-1] <a id="art-95a"></a>
 
@@ -1451,7 +1449,9 @@ Les dispositions communes prévues à l'article 94 de la présente loi s'appliqu
 
 [^art_95h-1]: Introduit par L du 30 août 2005 (FO 2005 N° 70)
 
-###### Art. 95i[^art_95i-1] <a id="art-95i"></a>
+#### 2. Système majoritaire à un tour
+
+##### Art. 95i[^art_95i-1] <a id="art-95i"></a>
 
 <sup>1</sup> Si une ancienne commune n'est représentée par aucune des personnes élues, c'est la personne qui a obtenu le plus grand nombre de suffrages dans cette commune qui est élue.
 
@@ -2002,9 +2002,7 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 #### Art. 134[^art_134-1] <a id="art-134"></a>
 
-<sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat:
-
-– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
+<sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat: – par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
 
 – par la voie du recours dans les autres cas.
 
@@ -2174,7 +2172,7 @@ Champ d'application 1
 
 ### Chapitre 1 Qualité d'électeur
 
-Electeurs en matière cantonale 2 Electeurs en matière communale 3 Perte de la qualité d'électeur 4 Domicile politique 5 Registre des électrices et des électeurs 6 Registre électoral communal 1. Création 6a 2. Contenu 6b 3. Etablissement 6c Délai d'envoi 6d Création du registre central des électrices et des électeurs 6e Carte de vote 6f Votation communale 6g
+Électeurs en matière cantonale 2 Électeurs en matière communale 3 Perte de la qualité d'électeur 4 Domicile politique 5 Registre des électrices et des électeurs 6 Registre électoral communal 1. Création 6a 2. Contenu 6b 3. Établissement 6c Délai d'envoi 6d Création du registre central des électrices et des électeurs 6e Carte de vote 6f Votation communale 6g
 
 ### Chapitre 2 Organisation des scrutins
 
@@ -2188,29 +2186,29 @@ Lieu du scrutin 17 Jour du scrutin 18 Heures d'ouverture du scrutin 19 Formalit�
 
 Bulletins blancs et bulletins nuls 26 Non-prise en compte d'un vote 1. En général 26a 2. Dans le vote par correspondance 26b 3. Dans le vote au bureau de vote 26c Procès-verbal du scrutin 27 Publication du résultat des scrutins 28 Validation du résultat des scrutins 29
 
-## Titre II Elections
+## Titre II Élections
 
 ### Chapitre 1 Dispositions générales
 
-Durée des mandats 30 Eligibilité 31 Domicile des élus 32 Incompatibilités de fonction a) généralités 33 b) propres au Grand Conseil 33a Incompatibilités tenant à la parenté 34 Membre du Conseil d'Etat à l'Assemblée fédérale 35 Incompatibilités en matière communale 36 Calendrier des élections 37 Circonscription électorale 38 Dénomination des groupes politiques 39 Armoiries et couleurs des collectivités publiques 40 Tirage au sort 41 Affichage 42
+Durée des mandats 30 Éligibilité 31 Domicile des élus 32 Incompatibilités de fonction a) généralités 33 b) propres au Grand Conseil 33a Incompatibilités tenant à la parenté 34 Membre du Conseil d'Etat à l'Assemblée fédérale 35 Incompatibilités en matière communale 36 Calendrier des élections 37 Circonscription électorale 38 Dénomination des groupes politiques 39 Armoiries et couleurs des collectivités publiques 40 Tirage au sort 41 Affichage 42
 
-### Chapitre 2 Election du Grand Conseil
+### Chapitre 2 Élection du Grand Conseil
 
-Système électoral 43 Répartition des sièges entre les districts 44 Dépôt des listes des candidates et des candidats 45 Contenu de la liste 46 Signatures multiples 47 Retrait de signature 48 Consultation des listes 49 Apparentement 50 Candidatures multiples 51 Candidature déclinée 52 Mise au point des listes 53 Publication des listes définitives 54 Forme des bulletins électoraux 55 Manière de voter 56 Suffrages de liste 57 Suffrages multiples, suffrages en surnombre 58 Procès-verbal du scrutin 59 Répartition des sièges entre les listes 60 Désignation des élu-e-s 61 Sièges en surnombre 62 Election tacite 63 Election des député-e-s suppléant-e-s 1. Principe 63a 2. Désignation des député-e-s suppléant-e-s 63b 3. Renonciation 63c 4. Renvoi 63d Vacance de siège pendant la législature 64 Election complémentaire 65 Publication 66
+Système électoral 43 Répartition des sièges entre les districts 44 Dépôt des listes des candidates et des candidats 45 Contenu de la liste 46 Signatures multiples 47 Retrait de signature 48 Consultation des listes 49 Apparentement 50 Candidatures multiples 51 Candidature déclinée 52 Mise au point des listes 53 Publication des listes définitives 54 Forme des bulletins électoraux 55 Manière de voter 56 Suffrages de liste 57 Suffrages multiples, suffrages en surnombre 58 Procès-verbal du scrutin 59 Répartition des sièges entre les listes 60 Désignation des élu-e-s 61 Sièges en surnombre 62 Élection tacite 63 Élection des député-e-s suppléant-e-s 1. Principe 63a 2. Désignation des député-e-s suppléant-e-s 63b 3. Renonciation 63c 4. Renvoi 63d Vacance de siège pendant la législature 64 Election complémentaire 65 Publication 66
 
-### Chapitre 3 Election du Conseil d'Etat
+### Chapitre 3 Élection du Conseil d'Etat
 
 Système majoritaire à deux tours 67 Dépôt des listes de candidats 68 Contenu de la liste 69 Signatures multiples 70 Retrait de signature 71 Consultation des listes 72 Candidature déclinée 73 Mise au point des listes 74 Report de l'élection 75 Publication des listes définitives 76 Bulletin 77 Forme des bulletins électoraux 77a Manière de voter 78 Procès-verbal du scrutin 79 Désignation des élus 80 Ballottage 81 Candidature pour le second tour 82 Manière de voter 83 Désignation des élus au second tour 84 Election tacite 85 Vacance de siège pendant la période législative 86
 
-### Chapitre 4 Election des députés au Conseil des Etats
+### Chapitre 4 Élection des députés au Conseil des Etats
 
 Système électoral 87 Dépôt des listes des candidates et des candidats 88 Contenu de la liste 88a Mise au point des listes 88b Report de l'élection 88c Manière de voter 88d Vacance de siège pendant la législature 88e Publication 88f Renvoi 88g Abrogé 89
 
-### Chapitre 5 Elections communales
+### Chapitre 5 Élections communales
 
 Composition du Conseil général 90 Système électoral 91 Système de la représentation proportionnelle 92 Système majoritaire à un tour 93 Dispositions communes 94 Suppléants 95 Election du Conseil communal 95a Système de la représentation proportionnelle 95b Système majoritaire à deux tours 95c Dispositions communes 95d
 
-### Chapitre 6 Elections dans les communes issues d'une fusion 
+### Chapitre 6 Élections dans les communes issues d'une fusion 
 
 Règles générales 95e Garantie d'un siège aux anciennes communes 95f Attribution des sièges garantis 1. Système de la représentation proportionnelle a) en général 95g b) cas particulier 95h 2. Système majoritaire à un tour 95i Vacance dans les deux systèmes 95j
 
@@ -2272,8 +2270,8 @@ Code pénal neuchâtelois 139 Loi sur les communes 142
 
 ### Chapitre 2 Abrogation du droit antérieur 145
 
-### Chapitre 3 146 Entrée en vigueur 
+### Chapitre 3 Entrée en vigueur 146
 
-### Chapitre 4 147 Référendum, promulgation et exécution 
+### Chapitre 4 Référendum, promulgation et exécution 147
 
 #### ANNEXE Liste des fonctions de l'administration cantonale incompatibles avec la qualité de député-e ou de député-e suppléant-e du Grand Conseil (art. 33, al. 3) 
