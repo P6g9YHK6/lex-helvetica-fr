@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [411.100](411.100%20Ordonnance%20fixant%20le%20statut%20de%20la%20commission%20scolaire.md) | Ordonnance fixant le statut de la commission scolaire |  | 2013-01-01 | 2013-01-01 |
 | [411.101](411.101%20R%C3%A8glement%20concernant%20les%20cong%C3%A9s%20et%20les%20mesures%20disciplinaires%20applicables%20dans%20les%20limites%E2%80%A6.md) | Règlement concernant les congés et les mesures disciplinaires applicables dans les limites de la scolarité obligatoire |  | 2004-08-01 | 2004-08-01 |
 | [411.102](411.102%20R%C3%A8glement%20fixant%20l%27organisation%20et%20les%20attributions%20de%20la%20commission%20cantonale%20de%20l%27enseignement%E2%80%A6.md) | Règlement fixant l'organisation et les attributions de la commission cantonale de l'enseignement secondaire |  | 1989-10-11 | 1989-10-11 |
 | [411.106](411.106%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9valuation%20du%20travail%20des%20%C3%A9l%C3%A8ves%20de%20la%20scolarit%C3%A9%20obligatoire%20et%20de%20l%27%C3%A9cole%E2%80%A6%20%28O%C3%89val%29.md) | Arrêté concernant l'évaluation du travail des élèves de la scolarité obligatoire et de l'école enfantine | OÉval | 1976-09-01 | 2011-08-01 |
