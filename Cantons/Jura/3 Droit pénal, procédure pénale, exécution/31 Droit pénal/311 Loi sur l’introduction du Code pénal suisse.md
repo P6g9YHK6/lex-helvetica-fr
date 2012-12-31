@@ -3,7 +3,7 @@ canton: "JU"
 nr: "311"
 title: "Loi sur l’introduction du Code pénal suisse"
 link: "https://www.lexfind.ch/fe/de/tol/8450"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2003-03-01"
 source_format: "pdf"
@@ -207,11 +207,11 @@ par voie d'arrêté, les cabinets et les établissements hospitaliers selon l'ar
 [^art_24-1]: Dès l’entrée en vigueur de la modification du Code pénal suisse du 13 décembre 2002, seule l’amende peut encore être prononcée pour les infractions du droit cantonal (art. 335, al. 1, CP) prévoyant la sanction des arrêts, des arrêts ou de l’amende ou des arrêts et de l’amende. 
 [^art_24-2]: Dès l’entrée en vigueur de la modification du Code pénal suisse du 13 décembre 2002, seule l’amende peut encore être prononcée pour les infractions du droit cantonal (art. 335, al. 1, CP) prévoyant la sanction des arrêts, des arrêts ou de l’amende ou des arrêts et de l’amende. 
 
-##### Autorités d'aide sociale et de tutelle
+##### Autorités de l'action sociale et de la protection de l'enfant et de l'adulte
 
-###### Art. 25<sup>5)</sup> <a id="art-25"></a>
+###### Art. 25<sup>5)15)</sup> <a id="art-25"></a>
 
-Les autorités cantonales (notamment : le Service de l'aide sociale) et communales chargées de l'aide sociale, qui fournissent des secours à l'intéressé, ainsi que les autorités de tutelle, ont qualité pour porter plainte en cas de violation d'une obligation d'entretien (art. 217 CP).
+Les autorités chargées de l'action sociale (notamment : le Service de l'action sociale), qui fournissent des secours à l'intéressé, ainsi que l'autorité de protection de l'enfant et de l'adulte, ont qualité pour porter plainte en cas de violation d'une obligation d'entretien (art. 217 CP).
 
 ###### Art. 26 à 26b<sup>13)</sup> <a id="art-26"></a>
 
@@ -241,7 +241,7 @@ Le président : François Lachat Le secrétaire général : Joseph Boinay 1)<sup
 
 <sup>2007</sup> 12) <sup>Abrogé par le ch. l de la loi du 22 novembre 2006 modifiant les actes législatifs liés à</sup> la réforme du Code pénal suisse, en vigueur depuis le 1<sup>er</sup><sup>janvier 2007</sup> 13) <sup>Abrogé(s) par l'article 58, alinéa 2, de la loi d'introduction du Code de procédure</sup> pénale suisse du 16 juin 2010 (RSJU 321.1), en vigueur depuis le 1<sup>er</sup><sup>janvier 2011</sup> 14) <sup>Nouvelle teneur selon l'article 58, alinéa 2, de la loi d'introduction du Code de</sup> procédure pénale suisse du 16 juin 2010 (RSJU 321.1), en vigueur depuis le
 
-<sup>1</sup> <sup>er</sup><sup>janvier 2011</sup>
+<sup>1</sup> <sup>er</sup><sup>janvier 2011</sup> 15) <sup>Nouvelle teneur selon le ch. XIl de la loi du 23 mai 2012 portant modification des</sup> actes législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de l'enfant et de l'adulte, en vigueur depuis le 1<sup>er</sup><sup>janvier 2013</sup>
 
 Approuvée par le Conseil fédéral le 28 février 1980.
 

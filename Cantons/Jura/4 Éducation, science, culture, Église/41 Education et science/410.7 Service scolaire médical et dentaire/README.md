@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [410.71](410.71%20Ordonnance%20concernant%20le%20service%20de%20sant%C3%A9%20scolaire.md) | Ordonnance concernant le service de santé scolaire |  | 2001-01-01 | 2012-07-01 |
+| [410.71](410.71%20Ordonnance%20concernant%20le%20service%20de%20sant%C3%A9%20scolaire.md) | Ordonnance concernant le service de santé scolaire |  | 2001-01-01 | 2013-01-01 |
 | [410.72](410.72%20D%C3%A9cret%20concernant%20le%20service%20dentaire%20scolaire.md) | Décret concernant le service dentaire scolaire |  | 2005-01-01 | 2010-12-01 |
 | [410.721](410.721%20Ordonnance%20concernant%20le%20service%20dentaire%20scolaire.md) | Ordonnance concernant le service dentaire scolaire |  | 1979-01-01 | 2007-04-01 |
 | [410.726](410.726%20Ordonnance%20fixant%20le%20tarif%20pour%20les%20soins%20dentaires%20scolaires.md) | Ordonnance fixant le tarif pour les soins dentaires scolaires |  | 1994-08-01 | 1994-08-01 |
