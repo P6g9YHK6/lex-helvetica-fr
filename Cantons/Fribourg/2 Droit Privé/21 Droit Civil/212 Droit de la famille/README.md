@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
@@ -10,4 +10,4 @@
 |---|---|---|
 | [212.0](212.0%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="212.0%20Dispositions%20g%C3%A9n%C3%A9rales/212.0.22%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20du%20recouvrement%20des%20cr%C3%A9ances%20d%27entretien%20et%20du%20versement%20d%27avances%E2%80%A6%20%28ARCE%29.md">212.0.22</a> Arrêté fixant les modalités du recouvrement des créances d&#x27;entretien et du versement d&#x27;avances pour l&#x27;entretien des enfants, des conjoints ou des ex-conjoints</details> |
 | [212.3](212.3%20Filiation/) | Filiation | <details><summary>1 actes, voir le contenu</summary>📄 <a href="212.3%20Filiation/212.3.85%20Arr%C3%AAt%C3%A9%20sur%20le%20placement%20d%E2%80%99enfants.md">212.3.85</a> Arrêté sur le placement d’enfants</details> |
-| [212.5](212.5%20Protection%20de%20l%27enfant%20et%20de%20l%27adulte/) | Protection de l'enfant et de l'adulte | <details><summary>1 actes, voir le contenu</summary>📄 <a href="212.5%20Protection%20de%20l%27enfant%20et%20de%20l%27adulte/212.5.1%20Loi%20concernant%20la%20protection%20de%20l%27enfant%20et%20de%20l%27adulte%20%28LPEA%29.md">212.5.1</a> Loi concernant la protection de l&#x27;enfant et de l&#x27;adulte</details> |
+| [212.5](212.5%20Protection%20de%20l%27enfant%20et%20de%20l%27adulte/) | Protection de l'enfant et de l'adulte | <details><summary>2 actes, voir le contenu</summary>📄 <a href="212.5%20Protection%20de%20l%27enfant%20et%20de%20l%27adulte/212.5.1%20Loi%20concernant%20la%20protection%20de%20l%27enfant%20et%20de%20l%27adulte%20%28LPEA%29.md">212.5.1</a> Loi concernant la protection de l&#x27;enfant et de l&#x27;adulte<br>📄 <a href="212.5%20Protection%20de%20l%27enfant%20et%20de%20l%27adulte/212.5.11%20Ordonnance%20concernant%20la%20protection%20de%20l%E2%80%99enfant%20et%20de%20l%E2%80%99adulte%20%28OPEA%29.md">212.5.11</a> Ordonnance concernant la protection de l’enfant et de l’adulte</details> |
