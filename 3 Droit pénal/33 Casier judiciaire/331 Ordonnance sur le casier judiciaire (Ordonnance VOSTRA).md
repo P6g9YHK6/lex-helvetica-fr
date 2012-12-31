@@ -2,8 +2,8 @@
 sr: "331"
 title: "Ordonnance du 29 septembre 2006 sur le casier judiciaire (Ordonnance VOSTRA)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20121201/fr"
-version_date: "2012-12-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2006/694/20130101/fr"
+version_date: "2013-01-01"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2006-09-29"
 in_force_since: "2007-01-01"
@@ -14,7 +14,7 @@ source_format: "pdf-a"
 
 ## (Ordonnance VOSTRA)
 
-du 29 septembre 2006 (Etat le 1<sup>er</sup> décembre 2012)
+du 29 septembre 2006 (Etat le 1<sup>er</sup> janvier 2013)
 
 Le Conseil fédéral suisse,
 
@@ -147,10 +147,16 @@ Ne sont pas enregistrés au casier judiciaire:
 - d. les contraventions, à l’exception de celles qui sont visées à l’art. 3, al. 1, let. c et d;
 - e. les décisions: 1. convertissant une peine pécuniaire ou une amende en travail d’intérêt général ou en peine privative de liberté,
 - 2. convertissant un travail d’intérêt général en peine pécuniaire, en amende ou en peine privative de liberté;
+- 3.[^art_9-2] convertissant une prestation personnelle en amende ou en privation de liberté,
+- 4.[^art_9-3] convertissant une amende en prestation personnelle ou en privation de liberté,
+- 5.[^art_9-4] convertissant une privation de liberté en prestation personnelle;
 - f. les peines d’ordre et les peines disciplinaires;
 - g. les frais résultant d’un jugement.
 
 [^art_9-1]: RS 321.0 
+[^art_9-2]: Introduit par le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971). 
+[^art_9-3]: Introduit par le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971). 
+[^art_9-4]: Introduit par le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971). 
 
 ### Art. 10 Types de données et droit de traiter des données <a id="art-10"></a>
 
@@ -188,8 +194,7 @@ Ne sont pas enregistrés au casier judiciaire:
 
 <sup>1</sup> L’OFJ enregistre dans VOSTRA les données suivantes:
 
-- a. celles qui sont communiquées par des autorités fédérales non raccordées;
-- b. les jugements prononcés à l’étranger au sens de l’art. 3, al. 1, let. e.
+- a. celles qui sont communiquées par des autorités fédérales non raccordées; b. les jugements prononcés à l’étranger au sens de l’art. 3, al. 1, let. e.
 
 <sup>2</sup> Il traite les demandes d’extraits de VOSTRA énumérées ci-après:
 
@@ -284,43 +289,44 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 
 ### Art. 21 Consultation en ligne <a id="art-21"></a>
 
-<sup>1</sup> La consultation en ligne est régie par l’art. 367, al. 2 et 4, CP.
+<sup>1</sup> La consultation en ligne est régie par les art. 367, al. 2, 2<sup>bis</sup> et 4, CP.[^art_21-1]
 
-<sup>2</sup> Au surplus, l’Office fédéral de la police peut consulter en ligne les données relatives à des jugements et des procédures pénales en cours, pour autant que cela soit nécessaire à l’accomplissement des tâches suivantes (art. 367, al. 3, CP):
+<sup>2</sup> Au surplus, l’Office fédéral de la police peut consulter en ligne les données relatives aux jugements selon l’art. 366, al. 1, 2 et 3, let. a et b, CP ainsi qu’à des procédures pénales en cours pour autant que cela soit nécessaire à l’accomplissement des tâches suivantes (art. 367, al. 3, CP):[^art_21-2]
 
-- a.[^art_21-1] prévention d’infractions selon art. 2, al. 1 et 2, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)[^art_21-2], pour autant qu’elle relève de son domaine de compétence;
+- a.[^art_21-3] prévention d’infractions selon art. 2, al. 1 et 2, de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)[^art_21-4], pour autant qu’elle relève de son domaine de compétence;
 - b. enquêtes préliminaires concernant des infractions au sens des art. 336 et 337 CP;
 - c. exécution de procédures pénales (investigations de police judiciaire) concernant des infractions au sens des art. 336 et 337 CP;
 - d. transmission d’informations à Interpol: 1. dans le cadre d’enquêtes pénales en cours,
 - 2. dans le cadre d’enquêtes préliminaires concernant des infractions au sens des art. 336 et 337 CP,
 - 3. en vue de la prévention d’infractions au sens de l’art. 2, al. 1 et 2, LMSI;
 - e. contrôle légal du système informatisé de la police judiciaire fédérale (Janus);
-- f. gestion du Bureau de communication en matière de blanchiment d’argent;
-- g. adoption et levée de mesures d’éloignement à l’encontre d’étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_21-3] et préparation des décisions d’expulsion en vertu de l’art. 121, al. 2, de la Constitution[^art_21-4];
+- f. gestion du Bureau de communication en matière de blanchiment d’argent; g. adoption et levée de mesures d’éloignement à l’encontre d’étrangers en vertu de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^art_21-5] et préparation des décisions d’expulsion en vertu de l’art. 121, al. 2, de la Constitution[^art_21-6];
 - h. transmission d’informations à l’Office européen de police en vertu de l’art. 355a CP, dans la mesure où Europol doit pouvoir disposer de ces données à des fins prévues aux let. a et b;
-- i. ...[^art_21-5]
+- i. …[^art_21-7]
 
-<sup>3</sup> Au surplus, les autorités cantonales chargées des naturalisations au niveau du canton peuvent consulter en ligne les données relatives à des jugements et à des procédures pénales en cours pour autant que cela soit nécessaire à l’accomplissement d’une procédure de naturalisation (art. 367, al. 3, CP).[^art_21-6]
+<sup>3</sup> Au surplus, les autorités cantonales chargées des naturalisations au niveau du canton peuvent consulter en ligne les données relatives aux jugements selon l’art. 366, al. 1, 2 et 3, let. a et b, CP ainsi qu’à des procédures pénales en cours pour autant que cela soit nécessaire à l’accomplissement d’une procédure de naturalisation (art. 367, al. 3, CP).[^art_21-8]
 
-<sup>4</sup> Au surplus, le Service de renseignement de la Confédération peut consulter en ligne les données relatives à des jugements et à des procédures pénales en cours pour autant que cela soit nécessaire à l’accomplissement des tâches suivantes (art. 367, al. 3, CP):[^art_21-7]
+<sup>4</sup> En outre, le Service de renseignement de la Confédération peut consulter en ligne les données relatives aux jugements selon l’art. 366, al. 1, 2 et 3, let. a et b, CP ainsi qu’à des procédures pénales en cours pour autant que cela soit nécessaire à l’accomplissement des tâches suivantes (art. 367, al. 3, CP):[^art_21-9]
 
 - a. prévention d’infractions selon l’art. 2, al. 1 et 2, LMSI, pour autant qu’elle relève de son domaine de compétence;
 - b. transmission d’informations à l’Office européen de police (Europol) au sens de l’art. 355a CP, pour autant que ces données soient nécessaires à Europol pour les buts définis à la let. a;
 - c. examen de mesures d’éloignement à l’encontre d’étrangers conformément à la loi fédérale du 16 décembre 2005 sur les étrangers ainsi que préparation de décisions d’expulsion selon l’art. 121, al. 2, de la Constitution;
-- d. transmission d’informations à des autorités étrangères responsables de la sécurité dans le cadre de demandes de conformité (demandes de clearing); les données dont la transmission ne répond pas à l’intérêt de la personne concernée ne peuvent être communiquées à d’autres destinataires qu’avec le consentement de cette personne.[^art_21-8]
+- d. transmission d’informations à des autorités étrangères responsables de la sécurité dans le cadre de demandes de conformité (demandes de clearing); les données dont la transmission ne répond pas à l’intérêt de la personne concernée ne peuvent être communiquées à d’autres destinataires qu’avec le consentement de cette personne.[^art_21-10]
 
-[^art_21-1]: Nouvelle teneur selon le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305). 
-[^art_21-2]: RS 120 
-[^art_21-3]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe 2 ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20). 
-[^art_21-4]: RS 101 
-[^art_21-5]: Abrogée par le ch. 13 de l’annexe à l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305). 
-[^art_21-6]: Introduit par le ch. I de l’O du 14 déc. 2007, en vigueur depuis le 15 fév. 2008 (RO 2008 51). 
-[^art_21-7]: Nouvelle teneur selon le ch. II 13 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937). 
-[^art_21-8]: Introduit par le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305). 
+[^art_21-1]: Nouvelle teneur selon le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971). 
+[^art_21-2]: Nouvelle teneur selon le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971). 
+[^art_21-3]: Nouvelle teneur selon le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305). 
+[^art_21-4]: RS 120 
+[^art_21-5]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe 2 ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers (RS 142.20). 
+[^art_21-6]: RS 101 
+[^art_21-7]: Abrogée par le ch. 13 de l’annexe à l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305). 
+[^art_21-8]: Introduit par le ch. I de l’O du 14 déc. 2007 (RO 2008 51). Nouvelle teneur selon le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971). 
+[^art_21-9]: Nouvelle teneur selon le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971). 
+[^art_21-10]: Introduit par le ch. 13 de l’annexe à l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 6305). 
 
 ### Art. 22 Extraits établis à la demande écrite destinés aux autorités suisses <a id="art-22"></a>
 
-<sup>1</sup> Les autorités suivantes, non raccordées à VOSTRA, peuvent demander par écrit un extrait de données relatives à des jugements, aux fins mentionnées ci-après:
+<sup>1</sup> Les autorités suivantes non raccordées à VOSTRA peuvent obtenir de VOSTRA un extrait des données nécessaires à l’accomplissement des tâches ci-après, relatives aux jugements selon l’art. 366, al. 1, 2 et 3, let. a et b, CP:[^art_22-1]
 
 | a.  les autorités visées à l’art. 367, al. 2, CP: | dans l’accomplissement de leurs tâches légales au sens de l’art. 365, al. 2 CP; |
 |---|---|
@@ -328,23 +334,27 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 | c.  le service de l’OFJ, compétent en matière d’entraide judiciaire internationale: | aux fins des procédures internationales d’entraide judiciaire et d’extradition; |
 | d.  les autorités tutélaires cantonales et communales: | en vue de l’adoption et de la levée de mesures tutélaires; |
 | e.  les autorités cantonales compétentes en matière de privation de liberté à des fins d’assistance: | en vue de l’adoption et de la levée de mesures de privation de liberté à des fins d’assistance; |
-| f.  les autorités cantonales compétentes pour effectuer les contrôles de sécurité relatifs à des personnes: | aux fins des contrôles de sécurité civils et militaires au sens de l’art. 2, al. 4, let. c, LMSI[^art_22-1]; |
+| f.  les autorités cantonales compétentes pour effectuer les contrôles de sécurité relatifs à des personnes: | aux fins des contrôles de sécurité civils et militaires au sens de l’art. 2, al. 4, let. c, LMSI[^art_22-2]; |
 | g.  les autorités fédérales ou cantonales compétentes pour exercer le droit de grâce: | en vue de la conduite de procédures de grâce; |
-| h.  ...[^art_22-2] |  |
+| h.  …[^art_22-3] |  |
 | i.  le service de la Confédération compétent pour la protection des personnes au sens de l’art. 22, al. 1 LMSI: | en vue de l’appréciation du risque émanant de personnes susceptibles de représenter un danger pour des personnes à protéger au sens de l’art. 22, al. 1, LMSI. |
-| j.[^art_22-3] l’Autorité fédérale de surveillance en matière de révision: | aux fins d’octroi ou de retrait de l’agrément à des réviseurs, experts-réviseurs ainsi qu’aux fins de prononcé de mesures à l’encontre de personnes physiques qui travaillent pour des entreprises de révision soumises à la surveillance de l’Etat. |
+| j.[^art_22-4] l’Autorité fédérale de surveillance en matière de révision: | aux fins d’octroi ou de retrait de l’agrément à des réviseurs, experts-réviseurs ainsi qu’aux fins de prononcé de mesures à l’encontre de personnes physiques qui travaillent pour des entreprises de révision soumises à la surveillance de l’Etat. |
 
-<sup>1bis</sup> L’autorité cantonale au sens de l’art. 316, al. 1<sup>bis</sup>, du code civil[^art_22-4] peut demander un extrait de données relatives à des jugements et des procédures pénales en cours à des fins de vérification de l’aptitude des requérants conformément à l’art. 5, al. 6, de l’ordonnance du 29 juin 2011 sur l’adoption[^art_22-5].[^art_22-6]
+<sup>1bis</sup> L’autorité cantonale au sens de l’art. 316, al. 1<sup>bis</sup>, du code civil[^art_22-5]peut demander un extrait de données relatives à des jugements selon l’art. 366, al. 1, 2 et 3, let. a et b, CP et des procédures pénales en cours à des fins de vérification de l’aptitude des requérants conformément à l’art. 5, al. 6, de l’ordonnance du 29 juin 2011 sur l’adoption[^art_22-6]<sup>.</sup>[^art_22-7]
 
-<sup>2</sup> Les autorités adressent leur demande écrite à l’OFJ ou au service de coordination du canton.[^art_22-7]
+<sup>1ter</sup> Les autorités non raccordées à VOSTRA peuvent obtenir, pour l’accomplissement des tâches figurant à l’art. 367, al. 2<sup>bis</sup>, CP, un extrait des jugements selon l’art. 366, al. 1, 2 et 3, let. a et b, CP.[^art_22-8]
 
-[^art_22-1]: RS 120 
-[^art_22-2]: Abrogée par le ch. I de l’O du 14 déc. 2007, avec effet au 15 fév. 2008 (RO 2008 51). 
-[^art_22-3]: Introduite par le ch. II de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6071). 
-[^art_22-4]: RS 210 
-[^art_22-5]: RS 211.221.36 
-[^art_22-6]: Introduit par le ch. II 2 de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637). 
-[^art_22-7]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637). 
+<sup>2</sup> Les autorités adressent leur demande écrite à l’OFJ ou au service de coordination du canton.[^art_22-9]
+
+[^art_22-1]: Nouvelle teneur selon le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971). 
+[^art_22-2]: RS 120 
+[^art_22-3]: Abrogée par le ch. I de l’O du 14 déc. 2007, avec effet au 15 fév. 2008 (RO 2008 51). 
+[^art_22-4]: Introduite par le ch. II de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6071). 
+[^art_22-5]: RS 210 
+[^art_22-6]: RS 211.221.36 
+[^art_22-7]: Introduit par le ch. II 2 de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637 5195) 
+[^art_22-8]: Introduit par le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971, 2011 5195). 
+[^art_22-9]: Nouvelle teneur selon le ch. II 2 de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637). 
 
 ### Art. 23 Extraits destinés aux autorités étrangères <a id="art-23"></a>
 
@@ -392,8 +402,7 @@ Les offices de l’état civil et les services de contrôle des habitants sont t
 - 19. mesure (levée, changement ou nouvelle mesure) (ch. 5.7);
 - 20. durée du délai d’épreuve (ch. 5.8);
 - 21. mention d’une éventuelle règle de conduite ou d’une assistance de probation (ch. 5.9);
-- 22. avertissement (ch. 5.10);
-- 23. sursis révoqué, non révoqué (ch. 5.11);
+- 22. avertissement (ch. 5.10); 23. sursis révoqué, non révoqué (ch. 5.11);
 - 24. réintégration, pas de réintégration (ch. 5.12);
 - 25. reste de la peine (ch. 5.13);
 - 26. sursis à l’exécution de la peine prononcé ultérieurement (ch. 5.14);
@@ -569,7 +578,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2007. Annexe 
 
 Annexe 2[^types_de_données_et_champs_de_données-1] (art. 8, al. 3 et 10, al. 2)
 
-[^types_de_données_et_champs_de_données-1]: Nouvelle teneur selon le ch. II 13 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération (RO 2009 6937). Mise à jour selon le le ch. II de l’O du 14 nov. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6071). 
+[^types_de_données_et_champs_de_données-1]: Nouvelle teneur selon le ch. II 13 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération (RO 2009 6937). Mise à jour selon le II de l’O du 14 nov. 2012 (RO 2012 6071) et le ch. I 2 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2013 (RO 2010 5971). 
 
 ### Autorisations de traitement des données dans le casier judiciaire accordées aux autorités fédérales
 
@@ -580,16 +589,19 @@ C = Consultation E = Enregistrement (enregistrement initial ou mutation) y compr
 
 de données
 
-| Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | Autorités administratives de la Confédération, qui rendent des décisions pénales | Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+| Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | Autorités administratives de la Confédération, qui rendent des décisions pénales | Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
 1\. Données concernant les personnes
 
-| Numéro attribué aux données concernant les personnes | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
+| Numéro | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| (n<sup>o</sup> de système successif) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+attribué aux données concernant les personnes (n<sup>o</sup> de système successif)
+
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Nom, nom de naissance, prénom | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | Anciens noms E |  | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
 | Date, lieu, pays de naissance | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Sexe | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
@@ -597,61 +609,66 @@ de données
 | Parents | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Etat civil, conjoint ou conjointe | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Adresse, domicile inconnu, sans domicile fixe | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | Note à usage interne (informations supplémentaires destinées à l’identification de personnes) | E | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | Titre de séjour | E | E | C | E |  | – C | C | C | C | C |  | – C | C | C | C | – |
 | (ressortissants étrangers) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Mention d’un éventuel jugement | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
 | Mention d’une éventuelle procédure pénale en cours | C | C | C | C | C | C | C | C |  | – C |  | – C | C |  | – – | – |
 | Mention d’une éventuelle demande en suspens auprès d’un casier judiciaire à l’étranger | C | C | C | C |  | – C | C | C | C | C |  | – C | C | C | C | – |
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | Dates de la première inscription et de la dernière mutation | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 
 2\. Données concernant les fausses identités
 
-| Nom, prénom | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
+| Nom, prénom E |  | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Date de naissance | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 
 3\. Données concernant les procédures pénales en cours
 
-| Numéro attribué aux données concernant les personnes selon ch. 1.1 | C | C | C | C | C | C | C | C | – C | – C | C | – – | – | | | |
+| Numéro attribué aux données concernant les personnes selon | C | C | C | C | C | C | C | C | – C | – C | C | – – | – | | | |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ch. 1.1 |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de l’ouverture de la procédure | E | E | C | E | C | C | C | C | – C | – E | C | – – | – |
-| Direction de la procédure compétente | E | E | C | E | C | C | C | C | – C | – E | C | – – | – |
-| Numéro de référence utilisé par la direction de la procédure compétente | E | E | C | E | C | C | C | C | – C | – E | C | – – | – |
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+| Direction de la procédure compétente | E | E | C | E | C | C | C | C |  | – C |  | – E | C |  | – – | – |
+| Numéro de référence utilisé par la direction de la procédure compétente | E | E | C | E | C | C | C | C |  | – C |  | – E | C |  | – – | – |
 | Infractions reprochées au prévenu | E | E | C | E | C | C | C | C |  | – C |  | – E | C |  | – – | – |
 
 4\. Données concernant les jugements
 
-| Numéro du jugement | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
+| Numéro du | C | C | C | C | C | C | C | C | C | C | C | C | C | C | C | – |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| (n<sup>o</sup> de système successif) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+jugement (n<sup>o</sup> de système successif)
+
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Date du jugement, date de la notification et de l’entrée en force, autorité qui a statué | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Date du jugement de l’instance précédente, instance précédente | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | Numéro de référence utilisé par l’autorité qui a rendu le jugement | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Canton d’exécution (jugements militaires) | E | C | C | E | C | C | C | C | C | C | C | C | C | C | C | – |
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | Contradictoire, par défaut, mandat pénal | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Jugement initial, jugement complémentaire, jugement partiellement complémentaire, peine d’ensemble | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Infraction et mode de commission | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | Taux d’alcoolémie | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Date de l’infraction (date ou période) | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | Genre, durée ou montant et forme de l’exécution (sans ou avec sursis ou sursis partiel) de la peine principale | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Pour les peines pécuniaires, nombre de jours-amendes ainsi que montant et monnaie du jour-amende | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | En cas de peine avec sursis partiel, durée totale de la peine, ainsi que durée de la partie de la peine avec sursis | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Montant de l’amende, monnaie, peine privative de liberté de substitution | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Durée du délai d’épreuve | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
-| Sorte de mesure E |  | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+| Sorte de mesure | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | En cas d’inter-diction d’exercer une profession, la durée de l’interdiction et l’espèce de l’activité inter-dite ainsi que l’étendue de l’interdiction | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | (interdiction d’exercer l’activité de façon indépendante ou interdiction complète) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Durée | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | (en jours) de la détention préventive imputée sur la peine |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | Mention d’une éventuelle règle de conduite, d’une assistance de probation | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Peines accessoires | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
 | Règles de la fixation de la peine | E | E | C | E | C | C | C | C | C | C | C | E | C | C | C | – |
@@ -662,7 +679,7 @@ de données
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | (n<sup>o</sup> de système successif) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | Date de la décision, date de la notification et de l’entrée en force | E | E | C | E | C | C | C | C | C | C | C | E | C | C | E | N |
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | Autorité qui a statué | E | E | C | E | C | C | C | C | C | C | C | E | C | C | E | N |
 | Type de la décision | E | E | C | E | C | C | C | C | C | C | C | E | C | C | E | N |
 | Date de la libération | E | E | C | E | C | C | C | C | C | C | C | E | C | C | E | N |
@@ -670,7 +687,7 @@ de données
 | Mesure (levée, changement ou nouvelle mesure) | E | E | C | E | C | C | C | C | C | C | C | E | C | C | E | N |
 | Durée du délai d’épreuve prolongé | E | E | C | E | C | C | C | C | C | C | C | E | C | C | E | N |
 | Mention d’une éventuelle règle de conduite ou d’une assistance de probation | E | E | C | E | C | C | C | C | C | C | C | E | C | C | E | N |
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 | Avertissement |  |  | C |  |  |  | C |  |  |  |  |  |  |  |  |  |
 | Sursis révoqué, non révoqué |  |  | C |  |  |  | C |  |  |  |  |  |  |  |  |  |
 | Réintégration, pas de réintégration |  |  | C |  |  |  | C |  |  |  |  |  |  |  |  |  |
@@ -685,7 +702,7 @@ de données
 
 concernant les personnes selon ch. 1
 
-| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (J1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécutio n du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+| Nom du champ de données | avec accès direct (en ligne) Office fédéral de la justice Casier judiciaire | Autorités de justice pénale | Office fédéral de la police | Justice militaire | Personnel de l’armée (DBC 1) | Service compétent du DDPS pour les contrôles de sécurité relatifs aux personnes | Service de renseignement de la Confédération | Office fédéral des Migrations Asile | Office fédéral des Migrations Etrangers | Office fédéral des Migrations Naturalisation | Organe d’exécution du service civil | par la voie Autorités administratives de la Confédération, qui rendent des décisions pénales | écrite Office fédéral de la justice Entraide judiciaire | Service fédéral de sécurité (SFS) et Autorité fédérale de surveillance en matière de révision (ASR) | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Motif de la demande | E | E |  | – E |  | – – |  | E | E |  | – – |  | – – |  | – – | – |
 | Mention d’une éventuelle détention | E | E |  | – E |  | – – |  | E | E |  | – – |  | – – |  | – – | – |
@@ -703,7 +720,7 @@ Annexe 3[^autorisations_de_traitement_des_données_-1] (art. 8, al. 3 et 10, al.
 | E | = Enregistrement (enregistrement initial ou mutation) y compris consultation |  |  |  |  |  |  |  |  |  |  |  |
 | N | = Notification sans consultation |  |  |  |  |  |  |  |  |  |  |  |
 | Nom | du champ de données | avec accès direct | (en ligne) |  |  |  |  | par la voie écrite |  |  |  |  |
-|  |  | Service de coordination | Autorité cantonale de la justice pénale | Autorité cantonale de l’exécution des peines | Autorités cantonales chargées des questions relatives aux étrangers | Autorités chargées des naturalisations au niveau du canton | Office cantonal de la circulation routière | Autorités de tutelle et autorités d’adoption[^autorisations_de_traitement_des_données_-2] | Autorités compétentes pour la privation de liberté à des fins d’assistance | Autorités compétentes en vertu de la LMSI[^autorisations_de_traitement_des_données_-3] pour les contrôles de sécurité relatifs aux personnes | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
+|  |  | Service de coordination | Autorité cantonale de la justice pénale | Autorité cantonale de l’exécution des peines | Autorités cantonales chargées des questions relatives aux étrangers | Autorités chargées des naturalisations au niveau du canton | Office cantonal de la circulation routière | Autorités de tutelle et autorités d’adoption44 | Autorités compétentes pour la privation de liberté à des fins d’assistance | Autorités compétentes en vertu de la LMSI[^autorisations_de_traitement_des_données_-2] pour les contrôles de sécurité relatifs aux personnes | Autorités compétentes en matière de grâce | Autorités compétentes en matière d’amnistie |
 
 1\. Données concernant les personnes
 
@@ -812,5 +829,6 @@ Annexe 3[^autorisations_de_traitement_des_données_-1] (art. 8, al. 3 et 10, al.
 | Autorité requérante, date de la demande | E | E | E | E |  | – – |  | – – |  | – – | – |
 | Autorité étrangère sollicitée | E | E | E | E |  | – – |  | – – |  | – – | – |
 
-[^autorisations_de_traitement_des_données_-2]: Nouvelle expression selon le ch. II 2 de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637). Il a été tenu compte de cette mod. dans tout le présent texte. 
-[^autorisations_de_traitement_des_données_-3]: RS 120 
+[^autorisations_de_traitement_des_données_-2]: RS 120 
+
+<sup>44</sup> Nouvelle expression selon le ch. II de l’annexe à l’O du 29 juin 2011 (O sur l’adoption), en vigueur depuis le 1er janv. 2012 (RO 2011 3637). Il a été tenu compte de cette mod. dans tout le présent texte. 
