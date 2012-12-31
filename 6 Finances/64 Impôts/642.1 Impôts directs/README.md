@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [642.110.8](642.110.8%20Ordonnance%20sur%20l%27imposition%20des%20personnes%20physiques%20domicili%C3%A9es%20%C3%A0%20l%27%C3%A9tranger%20et%20exer%C3%A7ant%20une%E2%80%A6.md) | Ordonnance du 20 octobre 1993 sur l'imposition des personnes physiques domiciliées à l'étranger et exerçant une activité pour le compte de la Confédération ou d'autres corporations ou établissements de droit public suisses |  | 1995-01-01 | 2002-01-01 ([RO 2002 207](https://fedlex.data.admin.ch/eli/oc/2002/40)) |
 | [642.113](642.113%20Ordonnance%20sur%20l%27%C3%A9tablissement%20de%20l%27inventaire%20de%20la%20succession%20en%20vue%20de%20l%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%20direct%20%28Oinv%29.md) | Ordonnance du 16 novembre 1994 sur l'établissement de l'inventaire de la succession en vue de l'impôt fédéral direct (Oinv) | Oinv | 1995-01-01 | 1995-01-01 ([RO 1994 2997](https://fedlex.data.admin.ch/eli/oc/1994/2997_2997_2997)) |
 | [642.114](642.114%20Ordonnance%20sur%20l%27imposition%20des%20b%C3%A9n%C3%A9fices%20de%20liquidation%20en%20cas%20de%20cessation%20d%C3%A9finitive%E2%80%A6%20%28OIBL%29.md) | Ordonnance du 17 février 2010 sur l'imposition des bénéfices de liquidation en cas de cessation définitive de l'activité lucrative indépendante (OIBL) | OIBL | 2011-01-01 | 2011-01-01 ([RO 2010 717](https://fedlex.data.admin.ch/eli/oc/2010/111)) |
+| [642.115.325.1](642.115.325.1%20Ordonnance%20sur%20l%27obligation%20de%20d%C3%A9livrer%20des%20attestations%20pour%20les%20participations%20de%20collaborateur%E2%80%A6.md) | Ordonnance du 27 juin 2012 sur l'obligation de délivrer des attestations pour les participations de collaborateur (Ordonnance sur les participations de collaborateur, OPart) | OPart | 2013-01-01 | 2013-01-01 ([RO 2012 3847](https://fedlex.data.admin.ch/eli/oc/2012/449)) |
 | [642.116](642.116%20Ordonnance%20sur%20la%20d%C3%A9duction%20des%20frais%20relatifs%20aux%20immeubles%20priv%C3%A9s%20dans%20le%20cadre%20de%20l%27imp%C3%B4t%20f%C3%A9d%C3%A9ral%E2%80%A6.md) | Ordonnance du 24 août 1992 sur la déduction des frais relatifs aux immeubles privés dans le cadre de l'impôt fédéral direct (Ordonnance sur les frais relatifs aux immeubles) |  | 1995-01-01 | 2010-01-01 ([RO 2009 1517](https://fedlex.data.admin.ch/eli/oc/2009/219)) |
 | [642.116.1](642.116.1%20Ordonnance%20sur%20les%20mesures%20en%20faveur%20de%20l%27utilisation%20rationnelle%20de%20l%27%C3%A9nergie%20et%20du%20recours%E2%80%A6.md) | Ordonnance du 24 août 1992 sur les mesures en faveur de l'utilisation rationnelle de l'énergie et du recours aux énergies renouvelables |  | 1995-01-01 | 1995-01-01 ([RO 1992 1795](https://fedlex.data.admin.ch/eli/oc/1992/1795_1795_1793)) |
 | [642.116.2](642.116.2%20Ordonnance%20de%20l%27AFC%20sur%20les%20frais%20relatifs%20aux%20immeubles%20priv%C3%A9s%20d%C3%A9ductibles%20dans%20le%20cadre%20de%20l%27imp%C3%B4t%E2%80%A6.md) | Ordonnance de l'AFC du 24 août 1992 sur les frais relatifs aux immeubles privés déductibles dans le cadre de l'impôt fédéral direct (Ordonnance de l'AFC sur les frais relatifs aux immeubles) |  | 1995-01-01 | 2010-01-01 ([RO 2009 1519](https://fedlex.data.admin.ch/eli/oc/2009/220)) |
