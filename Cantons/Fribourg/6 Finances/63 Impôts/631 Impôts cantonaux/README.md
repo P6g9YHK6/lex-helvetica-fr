@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [631.1](631.1%20Loi%20sur%20les%20imp%C3%B4ts%20cantonaux%20directs%20%28LICD%29.md) | Loi sur les impôts cantonaux directs | LICD | 2001-01-01 | 2012-01-01 ([FR 2011_107](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3225/pdf_file)) |
+| [631.1](631.1%20Loi%20sur%20les%20imp%C3%B4ts%20cantonaux%20directs%20%28LICD%29.md) | Loi sur les impôts cantonaux directs | LICD | 2001-01-01 | 2013-01-01 ([FR 2012_016](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3359/pdf_file)) |
 | [631.12](631.12%20Loi%20fixant%20le%20coefficient%20annuel%20des%20imp%C3%B4ts%20cantonaux%20directs%20de%20la%20p%C3%A9riode%20fiscale%202012.md) | Loi fixant le coefficient annuel des impôts cantonaux directs de la période fiscale 2012 |  | 2006-01-01 | 2012-01-01 ([FR 2011_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3241/pdf_file)) |
 | [631.13](631.13%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99%C3%A9ch%C3%A9ance%20et%20la%20perception%20des%20cr%C3%A9ances%20fiscales.md) | Arrêté concernant l’échéance et la perception des créances fiscales |  | 2001-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [631.131](631.131%20Ordonnance%20relative%20%C3%A0%20la%20perception%20des%20cr%C3%A9ances%20fiscales%20pour%20l%E2%80%99ann%C3%A9e%202013.md) | Ordonnance relative à la perception des créances fiscales pour l’année 2013 |  | 2006-01-01 | 2013-01-01 ([FR 2012_101](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3545/pdf_file)) |
