@@ -4,7 +4,7 @@ nr: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 short: "LEP"
 link: "https://www.lexfind.ch/fe/de/tol/31330"
-version_date: "2010-05-18"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -100,13 +100,13 @@ Lorsqu’un liquidateur, déballeur ou étalagiste occupe dans le canton plusieu
 
 #### Art. 12 <a id="art-12"></a>
 
-1 N’est pas soumis à l’obligation d’une patente le commerce des produits agricoles amenés sur le marché. 2 Peuvent également être spécialement autorisés sans patente, les ventes temporaires, l’exercice de professions artistiques ambulantes et les expositions temporaires ou ambulantes lorsqu’elles sont faites dans un but purement artistique, scientifique ou de bienfaisance. Restent réservées les dispositions concernant les taxes sur les spectacles, les concerts et les exhibitions (droit des pauvres).
+1 N’est pas soumis à l’obligation d’une patente le commerce des produits agricoles amenés sur le marché. 2 Peuvent également être spécialement autorisés sans patente les ventes temporaires, l’exercice de professions artistiques ambulantes et les expositions temporaires ou ambulantes lorsqu’elles sont faites dans un but purement artistique, scientifique ou de bienfaisance.(15)
 
 ### Section 6 Patente spéciale pour fête
 
 #### Art. 13(4) <a id="art-13"></a>
 
-1 Par arrêté spécial, le département peut, en cas de fête, accorder des patentes temporaires de colportage, d’étalage et de déballage à prix réduit et fixer les conditions de celles-ci. 2 Cette taxe est proportionnée à l’importance du commerce à imposer; elle ne peut en aucun cas être inférieure à 5 F (sous réserve d’une réduction de 50% pour les personnes domiciliées dans le canton depuis trois ans au moins).
+1 Par arrêté spécial, le département peut, en cas de fête, accorder des patentes temporaires de colportage, d’étalage et de déballage à prix réduit et fixer les conditions de celles-ci. 2 Cette taxe est proportionnée à l’importance du commerce à imposer; elle ne peut en aucun cas être inférieure à 5 F (sous réserve d’une réduction de 50% pour les personnes domiciliées dans le canton depuis 3 ans au moins).
 
 ### Section 7 Refus et retrait de la patente
 
@@ -116,7 +116,7 @@ Lorsqu’un liquidateur, déballeur ou étalagiste occupe dans le canton plusieu
 
 - a) à ceux qui ne se conforment pas aux lois et règlements et notamment à ceux qui ne remplissent pas les conditions prévues par la présente loi et par les règlements spéciaux sur l’exercice de certains commerces et industries;
 - b) à ceux qui, n’étant pas genevois, ne sont pas porteurs d’une attestation ou d’un permis de séjour ou d’établissement ou encore d’une autorisation régulière de séjour temporaire.(8) L’obligation préalable de prendre un permis ne peut cependant être imposée pour la délivrance des patentes exigées pour l’exercice des professions prévues à l’article 6, alinéa 1, 2e phrase, et alinéa 2, lettre a, de cet article;
-- c) à ceux qui ont encouru, dans les cinq ans qui précèdent leur demande, une condamnation pour crime, délit, contravention de mendicité ou de vagabondage;
+- c) à ceux qui ont encouru, dans les 5 ans qui précèdent leur demande, une condamnation pour crime, délit, contravention de mendicité ou de vagabondage;
 - d) à ceux qui, majeurs, ne jouissent pas de leur capacité civile;
 - e) lorsque l’exercice de la profession ou du métier, pour lequel la patente est demandée, est contraire à l’ordre public, aux bonnes moeurs, à l’hygiène, à la santé ou à la sécurité publique. Sont, dans tous les cas, interdites les professions de somnambule, tireur de cartes, diseur de bonne aventure et autres analogues, le colportage des titres, valeurs à lots, bons-primes du système dit boule de neige et autres analogues, ainsi que les distributeurs automatiques basés sur le jeu d’argent. Toutefois, de tels distributeurs peuvent être autorisés, si leur exploitation est assurée par une société au bénéfice d’une autorisation d’exploiter un kursaal au sens de la loi fédérale sur les maisons de jeu, du 5 octobre 1929, et de l’ordonnance concernant l’exploitation des jeux dans les kursaals, du 1er mars 1929 (ci-après : l’ordonnance). Le Conseil d’Etat est habilité à fixer, par règlement, une limite d’âge d’admission correspondant à celle prévue par l’ordonnance.(9)
 
@@ -365,3 +365,4 @@ Création du RSG
 | 12. n.t. : rectification selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
 | 13. n.t. : 3/1, 22/2 phr. 2, 38/1 | 17.11.2006 | 27.01.2007 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (4) | 18.05.2010 | 18.05.2010 |
+| 15. a. : 12/2 phr. 2 | 27.11.2011 | 01.01.2013 |

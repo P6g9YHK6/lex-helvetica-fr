@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [L 7 05](L%207%2005%20Loi%20sur%20l%E2%80%99expropriation%20pour%20cause%20d%E2%80%99utilit%C3%A9%20publique%20%28LEx-GE%29.md) | Loi sur l’expropriation pour cause d’utilité publique | LEx-GE | 2003-01-25 | 2012-09-03 |
+| [L 7 05](L%207%2005%20Loi%20sur%20l%E2%80%99expropriation%20pour%20cause%20d%E2%80%99utilit%C3%A9%20publique%20%28LEx-GE%29.md) | Loi sur l’expropriation pour cause d’utilité publique | LEx-GE | 2003-01-25 | 2013-01-01 |

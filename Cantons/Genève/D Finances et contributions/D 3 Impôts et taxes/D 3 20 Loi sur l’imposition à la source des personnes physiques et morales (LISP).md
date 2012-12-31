@@ -4,7 +4,7 @@ nr: "D 3 20"
 title: "Loi sur l’imposition à la source des personnes physiques et morales"
 short: "LISP"
 link: "https://www.lexfind.ch/fe/de/tol/31309"
-version_date: "2010-12-07"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -118,7 +118,7 @@ L’impôt à la source se substitue aux impôts fédéral, cantonal et communal
 - b) de remettre au contribuable un relevé ou une attestation indiquant le montant de l’impôt retenu;
 - c) de verser périodiquement les impôts à l’autorité fiscale compétente, d’établir à son intention les relevés y relatifs et de lui permettre de consulter tous les documents utiles au contrôle de la perception de l’impôt.
 
-2 L’impôt doit également être retenu lorsque le contribuable est assujetti à l’impôt dans un autre canton. 3 Le débiteur de la prestation imposable est responsable du paiement de l’impôt à la source. 4 Il reçoit une commission de perception de 3% des montants perçus pour l’impôt fédéral, cantonal et communal.
+2 L’impôt doit également être retenu lorsque le contribuable est assujetti à l’impôt dans un autre canton. 3 Le débiteur de la prestation imposable est responsable du paiement de l’impôt à la source. 4 Il reçoit une commission de perception calculée, par liste récapitulative annuelle au sens de l’article 18A, sur les montants perçus pour l’impôt fédéral, cantonal et communal. La commission s’élève à 2%.(8)
 
 ### Art. 18A(5) Facture sur listes récapitulatives <a id="art-18a"></a>
 
@@ -213,5 +213,6 @@ Modifications :
 
 n.t. : 10/3, 11/3
 
-| 7. n. :27A/2 | 23.09.2010 | 07.12.2010 |
+| 7. n. : 27A/2 | 23.09.2010 | 07.12.2010 |
 |---|---|---|
+| 8. n.t. : 18/4 | 15.09.2012 | 01.01.2013 |
