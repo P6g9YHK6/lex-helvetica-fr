@@ -4,7 +4,7 @@ nr: "F 1 12"
 title: "Accord (concordat) intercantonal du 2 avril 2009 sur la coopération assistée par ordinateur des cantons lors de l'élucidation des délits de violence"
 short: "ViCLAS"
 link: "https://www.lexfind.ch/fe/de/tol/31896"
-version_date: "2011-08-05"
+version_date: "2013-01-01"
 type: "Concordat"
 in_force_since: "2011-08-05"
 source_format: "pdf"
@@ -187,3 +187,6 @@ Modification : néant
 | 21.  Genève | — | 05.08.2011 |
 | 22.  Principauté du Liechtenstein | — | 01.09.2011 |
 | 23.  Appenzell Rhodes-Extérieures | — | 01.10.2011 |
+| 24.  Tessin | — | 20.01.2012 |
+| 25.  Schaffhouse | — | 01.11.2012 |
+| 26.  Jura | — | 01.01.2013 |

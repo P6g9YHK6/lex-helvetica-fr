@@ -4,7 +4,7 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2012-10-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -108,7 +108,7 @@ Lors de l’entrée en fonction des commissaires, le président de la commission
 
 ### Art. 15 Procès-verbaux <a id="art-15"></a>
 
-1 Toutes les séances de commission et de sous-commissions font l’objet de procès-verbaux, qui ne sont pas publics. 2 Le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département concerné, en reçoit systématiquement copie.
+1 Toutes les séances de commission et de sous-commissions font l’objet de procès-verbaux, qui ne sont pas publics. 2 Le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département concerné, en reçoit systématiquement copie. 3 Sont réservées les dispositions en matière de secret professionnel.(7)
 
 ### Art. 16 Rémunération <a id="art-16"></a>
 
@@ -171,3 +171,4 @@ Modifications :
 | 4. n. : 23/4 | 23.09.2011 | 22.11.2011 |
 | 5. n. : 23/5 | 24.02.2012 | 29.02.2012 |
 | 6. n. : 23/6, 23/7 | 13.09.2012 | 01.10.2012 |
+| 7. n. : 15/3 | 12.10.2012 | 01.01.2013 |

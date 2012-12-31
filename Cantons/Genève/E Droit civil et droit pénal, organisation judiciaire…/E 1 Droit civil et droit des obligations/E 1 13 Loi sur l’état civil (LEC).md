@@ -4,7 +4,7 @@ nr: "E 1 13"
 title: "Loi sur l’état civil"
 short: "LEC"
 link: "https://www.lexfind.ch/fe/de/tol/30948"
-version_date: "2012-09-03"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -42,9 +42,9 @@ Les autorités communales doivent mettre à la disposition des officiers de l’
 
 Le département de la sécurité(13) (ci-après : département) constitue l’autorité de surveillance de l’état civil.
 
-### Art. 6(12) Délégation de compétence <a id="art-6"></a>
+### Art. 6(14) Délégation de compétence <a id="art-6"></a>
 
-La compétence attribuée au Conseil d’Etat par l’article 103, alinéa 1, lettre c, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (autorisations pour la célébration du mariage d’un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987), peut être déléguée à l’un des départements.
+La compétence attribuée au Conseil d'Etat par l'article 234, alinéa 1, lettre c, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (autorisations pour la célébration du mariage d'un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987), peut être déléguée à l'un des départements.
 
 ### Art. 7(3) Attributions du département de la sécurité(13) <a id="art-7"></a>
 
@@ -127,3 +127,4 @@ n.t. : 2°cons., 5, 7-9, 12, 14-15; a. : 3/2
 | 11. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note)) | 18.05.2010 | 18.05.2010 |
 | 12. n.t. : 6 | 28.11.2010 | 01.01.2011 |
 | 13. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note)) | 03.09.2012 | 03.09.2012 |
+| 14. n.t. : 6 | 11.10.2012 | 01.01.2013 |

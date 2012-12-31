@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2012-09-03"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -60,9 +60,9 @@ Sont électeurs et électrices en matière communale les citoyens et citoyennes 
 
 En cas de changement de domicile politique, l’électeur et l’électrice sont inscrits d’office sur les rôles électoraux de l’arrondissement électoral de leur nouveau domicile. Ils sont avisés de cette inscription.
 
-#### Art. 9(9) Citoyens et citoyennes ne pouvant être inscrits <a id="art-9"></a>
+#### Art. 9(50) Citoyens et citoyennes ne pouvant être inscrits <a id="art-9"></a>
 
-Les interdits pour cause de maladie mentale ou de faiblesse d’esprit (art. 369 code civil) ne peuvent être inscrits sur les rôles électoraux.
+Les personnes qui, en raison d’une incapacité durable de discernement, sont protégées par une curatelle de portée générale ou par un mandat pour cause d’inaptitude ne peuvent être inscrites sur les rôles électoraux.
 
 #### Art. 10(9) Radiation d’office <a id="art-10"></a>
 
@@ -1174,3 +1174,5 @@ Modifications :
 48\. n.t. : 53/2 phr. 2, 53/3 phr. 2 20.04.2012 16.06.2012
 
 49\. n.t. : rectification selon 7C/1, B 2 05 (45/3, 140/2, 140/3) 03.09.2012 03.09.2012
+
+50\. n.t. : 9 11.10.2012 01.01.2013
