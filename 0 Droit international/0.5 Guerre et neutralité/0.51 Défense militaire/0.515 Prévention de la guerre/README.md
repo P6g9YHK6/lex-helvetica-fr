@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [0.515.091.3](0.515.091.3%20Amendement%20de%20l%27article%201%20de%20la%20Convention%20sur%20l%27interdiction%20ou%20la%20limitation%20de%20l%27emploi%E2%80%A6%20%282001%29.md) | Amendement du 21 décembre 2001 de l'article 1 de la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination |  | 2004-07-19 | 2009-07-14 ([RO 2009 3879](https://fedlex.data.admin.ch/eli/oc/2009/487)) |
 | [0.515.091.4](0.515.091.4%20Protocole%20relatif%20aux%20restes%20explosifs%20de%20guerre%20%C3%A0%20la%20Convention%20sur%20l%27interdiction%E2%80%A6%20%28Protocole%20V%29.md) | Protocole du 28 novembre 2003 relatif aux restes explosifs de guerre à la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V) (avec annexe) |  | 2006-11-12 | 2012-08-06 ([RO 2012 4217](https://fedlex.data.admin.ch/eli/oc/2012/499)) |
 | [0.515.092](0.515.092%20Convention%20sur%20l%27interdiction%20de%20l%27emploi%2C%20du%20stockage%2C%20de%20la%20production%20et%20du%20transfert%E2%80%A6%20%281997%29.md) | Convention du 18 septembre 1997 sur l'interdiction de l'emploi, du stockage, de la production et du transfert des mines antipersonnel et sur leur destruction |  | 1999-03-01 | 2010-08-26 ([RO 2010 3985](https://fedlex.data.admin.ch/eli/oc/2010/567)) |
+| [0.515.093](0.515.093%20Convention%20sur%20les%20armes%20%C3%A0%20sous-munitions%20%282008%29.md) | Convention du 30 mai 2008 sur les armes à sous-munitions |  | 2013-01-01 | 2013-01-01 ([RO 2012 5383](https://fedlex.data.admin.ch/eli/oc/2012/616)) |
 | [0.515.10](0.515.10%20Convention%20relative%20%C3%A0%20l%27ouverture%20des%20hostilit%C3%A9s%20%281907%29.md) | Convention du 18 octobre 1907 relative à l'ouverture des hostilités |  | 1910-07-11 | 1979-06-01 ([RO 1979 957](https://fedlex.data.admin.ch/eli/oc/1979/957_957_957)) |
 | [0.515.102](0.515.102%20D%C3%A9claration%20concernant%20l%27emploi%20de%20projectiles%20qui%20r%C3%A9pandent%20des%20gaz%20asphyxiants%20ou%20d%C3%A9l%C3%A9t%C3%A8res%20%281899%29.md) | Déclaration du 29 juillet 1899 concernant l'emploi de projectiles qui répandent des gaz asphyxiants ou délétères |  | 1900-12-29 | 2009-10-12 ([RO 2009 5379](https://fedlex.data.admin.ch/eli/oc/2009/644)) |
 | [0.515.103](0.515.103%20D%C3%A9claration%20concernant%20l%27emploi%20de%20balles%20qui%20s%27%C3%A9panouissent%20ou%20s%27aplatissent%20facilement%20dans%E2%80%A6%20%281899%29.md) | Déclaration du 29 juillet 1899 concernant l'emploi de balles qui s'épanouissent ou s'aplatissent facilement dans le corps humain |  | 1900-12-29 | 2009-10-12 ([RO 2010 25](https://fedlex.data.admin.ch/eli/oc/2010/9)) |
