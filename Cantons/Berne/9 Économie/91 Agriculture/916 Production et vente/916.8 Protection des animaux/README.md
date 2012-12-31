@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.812](916.812%20Ordonnance%20sur%20la%20protection%20des%20animaux%20et%20les%20chiens%20%28OPAC%29.md) | Ordonnance sur la protection des animaux et les chiens | OPAC | 1997-01-01 | 2011-01-01 |
+| [916.812](916.812%20Ordonnance%20sur%20la%20protection%20des%20animaux%20et%20les%20chiens%20%28OPAC%29.md) | Ordonnance sur la protection des animaux et les chiens | OPAC | 1997-01-01 | 2013-01-01 |
