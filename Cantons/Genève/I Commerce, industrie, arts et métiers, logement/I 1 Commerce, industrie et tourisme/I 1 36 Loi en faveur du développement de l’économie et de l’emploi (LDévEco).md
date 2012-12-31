@@ -4,7 +4,7 @@ nr: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 short: "LDévEco"
 link: "https://www.lexfind.ch/fe/de/tol/31223"
-version_date: "2010-08-31"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2005-03-01"
 source_format: "pdf"
@@ -55,7 +55,7 @@ La présente loi ne confère aucun droit automatique à une aide financière, à
 
 ### Art. 5(5) Missions <a id="art-5"></a>
 
-Missions générales 1 Le Conseil d’Etat confie au département chargé de l’économie la mise en œuvre de l'ensemble des actions destinées à faire connaître et promouvoir l'économie genevoise à l'intérieur et à l'extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l'image de Genève sur le plan économique et touristique, pour ce dernier point, en concertation avec la Fondation pour le tourisme. Il tient compte des impératifs liés au développement durable. 2 Ces missions générales sont notamment : de favoriser la création de nouvelles entreprises dans le canton; de faciliter le développement des entreprises qui y sont installées; d’inciter les entreprises extérieures à s'y implanter. Missions particulières 3 Le département chargé de l’économie a notamment pour missions particulières :
+Missions générales 1 Le Conseil d’Etat confie au département chargé de l’économie la mise en œuvre de l’ensemble des actions destinées à faire connaître et promouvoir l’économie genevoise à l’intérieur et à l’extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l’image de Genève sur le plan économique et touristique, pour ce dernier point, en concertation avec la fondation Genève Tourisme & Congrès. Il tient compte des impératifs liés au développement durable.(9) 2 Ces missions générales sont notamment : de favoriser la création de nouvelles entreprises dans le canton; de faciliter le développement des entreprises qui y sont installées; d’inciter les entreprises extérieures à s'y implanter. Missions particulières 3 Le département chargé de l’économie a notamment pour missions particulières :
 
 - a) d'assurer la concertation avec les organismes publics et privés actifs dans le domaine de la promotion économique;
 - b) de développer des actions de promotion de la place économique genevoise, notamment à l’étranger;
@@ -154,3 +154,4 @@ n.t. : 4/2, 5, 7/1c; a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
 |---|---|---|
 | 7. n.t. : rectification selon 7C/1, B 2 05 (6/5) | 18.05.2010 | 18.05.2010 |
 | 8. n.t. : 6/2 phr.1; a. : 6/3 (d. : 6/4-5 >> 6/3-4) | 02.07.2010 | 31.08.2010 |
+| 9. n.t. : 5/1 | 29.06.2012 | 01.01.2013 |
