@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2007-01-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er janvier 2007
+### 1er janvier 2013
 
 ### Champ d'application
 
@@ -103,6 +103,16 @@ Les lois et les décrets qui entraînent des dépenses sont soumis au vote du pe
 <sup>2</sup> Les biens qui ne sont plus utilisés à des fins d'utilité publique sont transférés du patrimoine administratif dans le patrimoine financier à leur valeur résiduelle.
 
 <sup>3</sup> La vente de biens à des tiers est effectuée à leur valeur marchande, sauf si un intérêt public manifeste exige le contraire.
+
+### Vente de biens immobiliers
+
+#### Art. 8a[^art_8a-1] <a id="art-8a"></a>
+
+<sup>1</sup> Le Conseil d'Etat consulte la commission de gestion et des finances du Grand Conseil avant toute vente d'un bien immobilier du patrimoine financier dont la valeur marchande est supérieure à 400.000 francs.
+
+<sup>2</sup> Il la renseigne périodiquement sur les ventes de biens immobiliers du patrimoine financier d'une valeur marchande égale ou inférieure à 400.000 francs.
+
+[^art_8a-1]: Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2013
 
 ### Fonds spéciaux
 
@@ -233,8 +243,6 @@ En vue d'obtenir une facturation plus précise à l'égard des tiers et des fond
 
 Le budget de fonctionnement comprend les charges (dépenses courantes, attributions aux fonds spéciaux et amortissements) et les revenus destinés à leur couverture.
 
-### Budget des investissements
-
 #### Art. 23 <a id="art-23"></a>
 
 Le budget des investissements comprend les dépenses et les recettes pour la constitution de biens durables appartenant au patrimoine administratif.
@@ -251,12 +259,7 @@ Les crédits doivent être évalués sur la base d'un calcul rigoureux des besoi
 
 <sup>1</sup> Le budget ne peut présenter un excédent de charges supérieur à 2% des revenus hors subventions à redistribuer et imputations internes. Il ne peut pas non plus présenter un degré d'autofinancement des investissements inférieur à 70%.
 
-<sup>2</sup> Si les comptes des deux derniers exercices budgétaires clos présentent
-
-| chacun | un | excédent | de | charges | supérieur | à | 2% | ou | un | degré |
-|---|---|---|---|---|---|---|---|---|---|---|
-
-d'autofinancement des investissements inférieur à 70%, la valeur-limite pour l'excédent de charges est réduite à 1% et celle pour le degré d'autofinancement des investissements est portée à 80% pour les budgets des deux prochains exercices.
+<sup>2</sup> Si les comptes des deux derniers exercices budgétaires clos présentent chacun un excédent de charges supérieur à 2% ou un degré d'autofinancement des investissements inférieur à 70%, la valeur-limite pour l'excédent de charges est réduite à 1% et celle pour le degré d'autofinancement des investissements est portée à 80% pour les budgets des deux prochains exercices.
 
 <sup>3</sup> Le Grand Conseil peut, à la majorité des trois cinquièmes de ses membres, arrêter un budget qui n'est pas conforme aux valeurs limites fixées aux alinéas précédents s'il adopte simultanément une augmentation du coefficient de l'impôt cantonal direct dû par les personnes physiques dans la mesure nécessaire pour que la prise en compte de ces revenus supplémentaires permette le respect de ces valeurs-limites.
 
@@ -303,6 +306,8 @@ Les crédits non utilisés sont périmés à la fin de l'exercice budgétaire.
 <sup>3</sup> Le Grand Conseil approuve le compte administratif et le bilan et donne décharge au Conseil d'Etat.
 
 [^art_28-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5 novembre 2002 (FO 2002 N° 86) 
+
+### Excédent de dépenses
 
 #### Art. 29[^art_29-1] <a id="art-29"></a>
 
@@ -504,8 +509,6 @@ Le Département de la justice, de la sécurité et des finances a notamment les 
 
 [^art_48-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
-### Critères de contrôle
-
 #### Art. 49[^art_49-1] <a id="art-49"></a>
 
 [^art_49-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
@@ -533,6 +536,8 @@ Le Département de la justice, de la sécurité et des finances a notamment les 
 #### Art. 53[^art_53-1] <a id="art-53"></a>
 
 [^art_53-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+
+### Rapports de contrôle
 
 #### Art. 54[^art_54-1] <a id="art-54"></a>
 
@@ -566,7 +571,7 @@ a) Loi sur l'organisation du Conseil d'Etat:
 
 L'article 44 de la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924[^art_58-1], est abrogé et remplacé par la disposition suivante:
 
-Art. 44<sup>31</sup><sup>)</sup>
+Art. 44<sup>32</sup><sup>)</sup>
 
 [^art_58-1]: RSN 152.100; actuellement L du 22 mars 1983
 
@@ -574,9 +579,7 @@ Art. 44<sup>31</sup><sup>)</sup>
 
 b) Loi portant création d'un fonds de réserve destiné à parer aux fluctuations de diverses recettes fiscales:
 
-L'article 3 de la loi portant création d'un fonds de réserve destiné à parer aux fluctuations de diverses recettes fiscales, du 11 décembre 1962[^art_59-1], révisé notamment le 19 novembre 1975, est abrogé et remplacé par la disposition suivante:
-
-Art. 3<sup>33</sup><sup>)</sup>
+L'article 3 de la loi portant création d'un fonds de réserve destiné à parer aux fluctuations de diverses recettes fiscales, du 11 décembre 1962[^art_59-1], révisé notamment le 19 novembre 1975, est abrogé et remplacé par la disposition suivante: Art. 3<sup>34</sup><sup>)</sup>
 
 [^art_59-1]: RSN 603
 
@@ -626,50 +629,52 @@ Loi promulguée par le Conseil d'Etat le 22 décembre 1980, avec effet immédiat
 
 ### Loi sur les finances
 
-## Titre premier Article
+Article
+
+## Titre premier
 
 ### Dispositions générales
 
-Champ d'application .............................................................................. 1 Collaboration ......................................................................................... 2 Principes de la gestion financière .......................................................... 3 Légalité de la dépense .......................................................................... 4 Référendum financier ............................................................................ 5 Patrimoine administratif et patrimoine financier ..................................... 6 Amortissement du patrimoine ................................................................ 7 Valeur de transfert ................................................................................. 8 Fonds spéciaux ..................................................................................... 9 Subventions ........................................................................................... 10 Comptabilité ........................................................................................... 11 Passation des écritures ......................................................................... 12 Échéance .............................................................................................. 13 Prestations entre services de l'administration cantonale ....................... 14 Marchés publics .................................................................................... 15
+Champ d'application  ............................................................................ 1 Collaboration  ....................................................................................... 2 Principes de la gestion financière  ........................................................ 3 Légalité de la dépense  ........................................................................ 4 Référendum financier  .......................................................................... 5 Patrimoine administratif et patrimoine financier  ................................... 6 Amortissement du patrimoine  .............................................................. 7 Valeur de transfert  ............................................................................... 8 Vente de biens immobiliers  .................................................................. 8a Fonds spéciaux  ................................................................................... 9 Subventions  ......................................................................................... 10 Comptabilité  ......................................................................................... 11 Passation des écritures  ....................................................................... 12 Échéance ............................................................................................. 13 Prestations entre services de l'administration cantonale  ..................... 14 Marchés publics  ................................................................................... 15
 
 ## Titre II
 
 ### Planification financière
 
-Plan financier ......................................................................................... 16
+Plan financier  ....................................................................................... 16
 
 ## Titre III
 
 ### Budget
 
-Objet ...................................................................................................... 17 Présentation .......................................................................................... 18 Adoption ................................................................................................ 19 Principes ................................................................................................ 20 Etablissement et structure ..................................................................... 21 Budget de fonctionnement ..................................................................... 22 Budget des investissements .................................................................. 23 Evaluation des crédits budgétaires ....................................................... 24 Limite de l'endettement ......................................................................... 24a Crédit supplémentaire ........................................................................... 25 Crédit urgent .......................................................................................... 26 Péremption ............................................................................................ 27
+Objet  .................................................................................................... 17 Présentation  ........................................................................................ 18 Adoption  .............................................................................................. 19 Principes  .............................................................................................. 20 Etablissement et structure  ................................................................... 21 Budget de fonctionnement ................................................................... 22 Budget des investissements  ................................................................ 23 Evaluation des crédits budgétaires  ...................................................... 24 Limite de l'endettement  ........................................................................ 24a Crédit supplémentaire  .......................................................................... 25 Crédit urgent  ........................................................................................ 26 Péremption  .......................................................................................... 27
 
 ## Titre IV
 
 ### Compte administratif et bilan
 
-Présentation et approbation .................................................................. 28 Excédent de dépenses .......................................................................... 29 Complément au compte administratif et au bilan .................................. 30 Structure et principes du compte administratif ...................................... 31 Bilan ...................................................................................................... 32 Actif ....................................................................................................... 33 Passif ..................................................................................................... 34 Principes d'évaluation ............................................................................ 35
+Présentation et approbation  ................................................................ 28 Excédent de dépenses  ........................................................................ 29 Complément au compte administratif et au bilan  ................................. 30 Structure et principes du compte administratif  ..................................... 31 Bilan ..................................................................................................... 32 Actif  ..................................................................................................... 33 Passif  ................................................................................................... 34 Principes d'évaluation  .......................................................................... 35
 
 ## Titre V
 
 ### Crédits d'engagement
 
-Définition ............................................................................................... 36 Demandes ............................................................................................. 37 Evaluation .............................................................................................. 38 Crédit d'étude ........................................................................................ 39 Crédit complémentaire .......................................................................... 40 Crédit urgent .......................................................................................... 41 Tranche annuelle de crédit .................................................................... 42 Contrôle des engagements ................................................................... 43 Péremption et annulation ....................................................................... 44
+Définition .............................................................................................. 36 Demandes  ........................................................................................... 37 Evaluation  ............................................................................................ 38 Crédit d'étude  ...................................................................................... 39 Crédit complémentaire  ......................................................................... 40 Crédit urgent  ........................................................................................ 41 Tranche annuelle de crédit  .................................................................. 42 Contrôle des engagements .................................................................. 43 Péremption et annulation  ..................................................................... 44
 
 ## Titre VI
 
 ### Organes administratifs de gestion
 
-Conseil d'Etat ........................................................................................ 45 Département de la justice, de la sécurité et des finances ..................... 46 Départements ........................................................................................ 47
+Conseil d'Etat ....................................................................................... 45 Département de la justice, de la sécurité et des finances  .................... 46 Départements  ...................................................................................... 47
 
 ## Titre VII
 
 ### Organe administratif de contrôle
 
-Abrogés ................................................................................................. 48 à 57
+Abrogés  ............................................................................................... 48 à 57
 
 ## Titre VIII
 
 ### Dispositions transitoires et finales
 
-Dispositions modifiées ..................................................................... 58, 59, 60 Dispositions abrogées ............................................................................ 61 Promulgation et exécution ...................................................................... 62
+Dispositions modifiées  ................................................................... 58, 59, 60 Dispositions abrogées  .......................................................................... 61 Promulgation et exécution  .................................................................... 62
