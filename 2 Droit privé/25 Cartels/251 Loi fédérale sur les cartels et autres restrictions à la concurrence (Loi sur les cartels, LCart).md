@@ -3,8 +3,8 @@ sr: "251"
 title: "Loi fédérale du 6 octobre 1995 sur les cartels et autres restrictions à la concurrence (Loi sur les cartels, LCart)"
 short: "LCart"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20110101/fr"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130101/fr"
+version_date: "2013-01-01"
 type: "Loi fédérale"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Loi sur les cartels, LCart)
 
-du 6 octobre 1995 (Etat le 1<sup>er</sup> janvier 2011)
+du 6 octobre 1995 (Etat le 1<sup>er</sup> janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,8 +23,8 @@ vu les art. 27, al. 1, 96[^loi_sur_les_cartels_lcart-1], 97, al. 2, et 122[^loi_
 
 arrête:
 
-[^loi_sur_les_cartels_lcart-1]: Cette disposition correspond à l’art. 31bis de la Constitution du 29 mai 1874 (RS 1 3). 
-[^loi_sur_les_cartels_lcart-2]: Cette disposition correspond à l’art. 64 de la Constitution du 29 mai 1874 (RS 1 3). 
+[^loi_sur_les_cartels_lcart-1]: Cette disp. correspond à l’art. 31bis de la Constitution du 29 mai 1874 (RS 1 3). 
+[^loi_sur_les_cartels_lcart-2]: Cette disp. correspond à l’art. 64 de la Constitution du 29 mai 1874 (RS 1 3). 
 [^loi_sur_les_cartels_lcart-3]: RS 101 
 [^loi_sur_les_cartels_lcart-4]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 [^loi_sur_les_cartels_lcart-5]: FF 1995 I 472 
@@ -257,9 +257,9 @@ Organisation
 
 <sup>1</sup> La commission est indépendante des autorités administratives. Elle peut se composer de chambres dotées chacune du pouvoir de décision. Elle peut, dans des cas particuliers, charger un membre de sa présidence de régler des affaires urgentes ou d’importance mineure.
 
-<sup>2</sup> La commission est rattachée administrativement au Département fédéral de l’économie[^art_19-1] (ci-après «le département»).
+<sup>2</sup> La commission est rattachée administrativement au Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^art_19-1].
 
-[^art_19-1]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). 
+[^art_19-1]: Nouvelle expression selon le ch. I 6 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte. 
 
 ### Art. 20 <a id="art-20"></a>
 
@@ -333,7 +333,7 @@ Enquêtes préalables
 
 Ouverture d’une enquête
 
-<sup>1</sup> S’il existe des indices d’une restriction illicite à la concurrence, le secrétariat ouvre une enquête, d’entente avec un membre de la présidence de la commission. Il le fait dans tous les cas s’il y est invité par la commission ou par le département.
+<sup>1</sup> S’il existe des indices d’une restriction illicite à la concurrence, le secrétariat ouvre une enquête, d’entente avec un membre de la présidence de la commission. Il le fait dans tous les cas s’il y est invité par la commission ou par le DEFR.
 
 <sup>2</sup> La commission arrête l’ordre dans lequel les enquêtes qui ont été ouvertes doivent être traitées.
 
@@ -369,7 +369,7 @@ Décision
 
 Autorisation exceptionnelle
 
-<sup>1</sup> Lorsque la commission a rendu une décision reconnaissant le caractère illicite d’une restriction à la concurrence, les intéressés peuvent présenter dans les 30 jours au département une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil fédéral.[^art_31-1]
+<sup>1</sup> Lorsque la commission a rendu une décision reconnaissant le caractère illicite d’une restriction à la concurrence, les intéressés peuvent présenter dans les 30 jours au DEFR une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil fédéral.[^art_31-1]
 
 <sup>2</sup> La demande d’autorisation exceptionnelle du Conseil fédéral peut également être présentée dans les 30 jours à compter de l’entrée en force d’une décision du Tribunal administratif fédéral ou du Tribunal fédéral.[^art_31-2]
 
@@ -416,14 +416,14 @@ Lorsqu’une concentration d’entreprises a été réalisée sans la notificati
 
 Procédure d’autorisation exceptionnelle
 
-<sup>1</sup> Si la commission a interdit la concentration, les entreprises participantes peuvent présenter dans les 30 jours au département une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil fédéral.[^art_36-1]
+<sup>1</sup> Si la commission a interdit la concentration, les entreprises participantes peuvent présenter dans les 30 jours au DEFR une demande d’autorisation exceptionnelle du Conseil fédéral fondée sur des intérêts publics prépondérants. Si une telle demande est présentée, le délai pour former un recours devant le Tribunal administratif fédéral ne commence à courir qu’après la notification de la décision du Conseil fédéral.[^art_36-1]
 
 <sup>2</sup> La demande d’autorisation exceptionnelle du Conseil fédéral peut également être présentée dans les 30 jours à compter de l’entrée en force d’une décision du Tribunal administratif fédéral ou du Tribunal fédéral.[^art_36-2]
 
 <sup>3</sup> Le Conseil fédéral prend sa décision si possible dans les quatre mois suivant la réception de la demande.
 
 [^art_36-1]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
-[^art_36-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_36-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
 
 ### Art. 37 <a id="art-37"></a>
 
@@ -520,7 +520,7 @@ Participation de tiers à l’enquête
 
 ### Art. 44[^art_44-1] <a id="art-44"></a>
 
-[^art_44-1]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_44-1]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
 
 ## Section 5 Autres tâches et compétences des autorités en matière de concurrence 
 
@@ -584,7 +584,7 @@ Sanction en cas de restrictions illicites à la concurrence
 - b. la restriction à la concurrence a cessé de déployer ses effets plus de cinq ans avant l’ouverture de l’enquête;
 - c. le Conseil fédéral a autorisé une restriction à la concurrence en vertu de l’art. 8.
 
-[^art_49a-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128).Voir aussi les disp. fin. de cette modification, à la fin du présent texte. 
+[^art_49a-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128).Voir aussi les disp. fin. de cette mod., à la fin du texte. 
 [^art_49a-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10). 
 
 ### Art. 50[^art_50-1] <a id="art-50"></a>
@@ -617,8 +617,8 @@ Procédure[^art_53-1]
 
 <sup>2</sup> …[^art_53-2]
 
-[^art_53-1]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
-[^art_53-2]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_53-1]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_53-2]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
 
 ## Section 7[^section_744_emoluments-1] Emoluments
 
@@ -674,17 +674,17 @@ Procédure et voies de droit
 
 Etablissement des faits
 
-<sup>1</sup> Lorsqu’une partie à un accord international fait valoir qu’une restriction à la concurrence est incompatible avec l’accord, le département peut charger le secrétariat de procéder à une enquête préalable.
+<sup>1</sup> Lorsqu’une partie à un accord international fait valoir qu’une restriction à la concurrence est incompatible avec l’accord, le DEFR peut charger le secrétariat de procéder à une enquête préalable.
 
-<sup>2</sup> Sur proposition du secrétariat, le département décide de la suite à donner à l’affaire. Il entend auparavant les intéressés.
+<sup>2</sup> Sur proposition du secrétariat, le DEFR décide de la suite à donner à l’affaire. Il entend auparavant les intéressés.
 
 ### Art. 59 <a id="art-59"></a>
 
 Suppression des incompatibilités
 
-<sup>1</sup> Si, dans l’exécution d’un accord international, il est constaté qu’une restriction à la concurrence est incompatible avec l’accord, le département peut, d’entente avec le Département fédéral des affaires étrangères, proposer aux parties concernées un accord amiable en vue de la suppression de l’incompatibilité.
+<sup>1</sup> Si, dans l’exécution d’un accord international, il est constaté qu’une restriction à la concurrence est incompatible avec l’accord, le DEFR peut, d’entente avec le Département fédéral des affaires étrangères, proposer aux parties concernées un accord amiable en vue de la suppression de l’incompatibilité.
 
-<sup>2</sup> Si un accord amiable ne peut être réalisé à temps et qu’une partie à l’accord international menace de prendre des mesures à l’encontre de la Suisse, le département peut, d’entente avec le Département fédéral des affaires étrangères, ordonner les mesures nécessaires à la suppression de la restriction à la concurrence.
+<sup>2</sup> Si un accord amiable ne peut être réalisé à temps et qu’une partie à l’accord international menace de prendre des mesures à l’encontre de la Suisse, le DEFR peut, d’entente avec le Département fédéral des affaires étrangères, ordonner les mesures nécessaires à la suppression de la restriction à la concurrence.
 
 ## Chapitre 6a[^chapitre_6a46_evaluation-1] Evaluation
 
@@ -749,4 +749,4 @@ Aucune sanction prévue à l’art. 49a n’est prise lorsqu’une restriction �
 
 …<sup>52</sup>
 
-<sup>52</sup> Les modifications peuvent être consultées au RO 1996 546.
+<sup>52</sup> Les mod. peuvent être consultées au RO 1996 546.

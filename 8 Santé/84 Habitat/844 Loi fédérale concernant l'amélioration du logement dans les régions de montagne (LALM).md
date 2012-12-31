@@ -3,19 +3,17 @@ sr: "844"
 title: "Loi fédérale du 20 mars 1970 concernant l'amélioration du logement dans les régions de montagne"
 short: "LALM"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1971/172_176_176/20130101/fr"
+version_date: "2013-01-01"
 type: "Loi fédérale"
 adopted: "1970-03-20"
 in_force_since: "1971-01-01"
 source_format: "doc"
 ---
 
-[^preface-1]¶
-
 # Loi fédérale <br>concernant l’amélioration du logement <br>dans les régions de montagne
 
-du 20 mars 1970 (Etat le 13 juin 2006)
+du 20 mars 1970 (Etat le 1er janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,9 +21,8 @@ vu l’art. 34sexies, al. 2, let. b, de la constitution[^preamble-1],[^preamble-
 
 arrête:
 
-[^preface-1]: ¶ RO 1971 176
-[^preamble-1]: [RS 1 3; RO 1972 1509]. A la disposition mentionnée correspond actuellement l’art. 108 de la Constitution du 18 avril 1999 (RS 101).
-[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 15 mai 2001 (RO 2001 1406 1407; FF 2000 4589).
+[^preamble-1]: [RS 1 3; RO 1972 1509]. A la disp. mentionnée correspond actuellement l’art. 108 de la Cst. du 18 avril 1999 (RS 101).
+[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 15 déc. 2000, en vigueur depuis le 15 mai 2001 (RO 2001 1406; FF 2000 4589).
 [^preamble-3]: FF 1969 I 1118
 
 ## I. Dispositions générales
@@ -40,7 +37,7 @@ arrête:
 
 <sup>3</sup> La Confédération accorde l’aide financière même si un logement amélioré ou supplémentaire ne sera occupé par une famille ou des personnes à ressources modestes qu’au moment du décompte de construction.
 
-[^art_1-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202 204; FF 1989 III 405).
+[^art_1-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202; FF 1989 III 405).
 
 ### Délimitation des régions de <br>montagne
 
@@ -50,11 +47,11 @@ arrête:
 
 <sup>2</sup> Les communes ou parties de commune de caractère urbain ne sont pas comprises dans les régions de montagne au sens de la présente loi.[^art_2-1]
 
-[^art_2-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96 98; FF 1980 II 225).
+[^art_2-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96; FF 1980 II 225).
 
 ## II. Aides financières[^ii_aides_financières-1]
 
-[^ii_aides_financières-1]: Nouveaux termes selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202 204; FF 1989 III 405). Il a été tenu compte de cette modification dans tout le présent texte.
+[^ii_aides_financières-1]: Nouveaux termes selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202; FF 1989 III 405). Il a été tenu compte de cette mod. dans tout le texte.
 
 ### Ouvrages <br>donnant droit à subvention
 
@@ -81,11 +78,11 @@ arrête:
 - e. les projets dont le financement est prévu à des taux d’intérêt dépassant les taux usuels;
 - f. [^art_3-5] les projets d’assainissement touchant une habitation qui a donné droit à une subvention lors d’une nouvelle construction (al. 1, let. d).
 
-[^art_3-1]: Introduite par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202 204; FF 1989 III 405).
-[^art_3-2]: Introduite par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202 204; FF 1989 III 405).
+[^art_3-1]: Introduite par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202; FF 1989 III 405).
+[^art_3-2]: Introduite par le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202; FF 1989 III 405).
 [^art_3-3]: [RO 1962 1315, 1967 812, 1972 2749, 1977 2249 ch. I 961, 1991 362 ch. II 52 857 appendice ch. 27, 1992 288 annexe ch. 47 2104. RO 1998 3033 annexe let. f]. Voir actuellement la loi du 29 avril 1998 sur l’agriculture (RS 910.1).
-[^art_3-4]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202 204; FF 1989 III 405).
-[^art_3-5]: Introduite par le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96 98; FF 1980 II 225).
+[^art_3-4]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202; FF 1989 III 405).
+[^art_3-5]: Introduite par le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96; FF 1980 II 225).
 
 ### Octroi de <br>subventions
 
@@ -93,7 +90,7 @@ arrête:
 
 L’Assemblée fédérale fixe dans le budget le volume maximal des subventions qui peuvent être allouées durant l’exercice.
 
-[^art_3a-1]: Introduit par le ch. 23 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
+[^art_3a-1]: Introduit par le ch. 23 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RO 1991 857; FF 1987 I 369).
 
 ### Exigences en matière de <br>construction
 
@@ -101,7 +98,7 @@ L’Assemblée fédérale fixe dans le budget le volume maximal des subventions 
 
 La Confédération n’accorde d’aide financière que si les travaux répondent aux exigences de l’aménagement du territoire, de la protection de la nature et du paysage et de la protection de l’environnement.
 
-[^art_4-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202 204; FF 1989 III 405).
+[^art_4-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202; FF 1989 III 405).
 
 ### Montant de la subvention <br>fédérale
 
@@ -113,7 +110,7 @@ La Confédération n’accorde d’aide financière que si les travaux réponden
 
 <sup>3</sup> L’octroi de l’aide financière peut être subordonné à la preuve que le financement des frais non couverts par cette aide est assuré, compte tenu des propres prestations du maître de l’ouvrage.
 
-[^art_5-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96 98; FF 1980 II 225).
+[^art_5-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96; FF 1980 II 225).
 
 ### Aide financière majorée
 
@@ -121,7 +118,7 @@ La Confédération n’accorde d’aide financière que si les travaux réponden
 
 Selon la capacité financière du canton, l’aide financière peut être majorée de 5 à 15 % des frais pouvant être pris en considération si, malgré les aides financières ordinaires de la Confédération et du canton, les travaux d’amélioration du logement imposent au requérant une charge excessive.
 
-[^art_6-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202 204; FF 1989 III 405).
+[^art_6-1]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 1990, en vigueur depuis le 1er fév. 1991 (RO 1991 202; FF 1989 III 405).
 
 ### Prestation <br>cantonale
 
@@ -131,7 +128,7 @@ Selon la capacité financière du canton, l’aide financière peut être major�
 
 <sup>2</sup> La prestation du canton est déterminée par le droit cantonal dans les limites de la présente loi.
 
-[^art_7-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96 98; FF 1980 II 225).
+[^art_7-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96; FF 1980 II 225).
 
 ### Montant des prestations <br>cantonales
 
@@ -143,7 +140,7 @@ Selon la capacité financière du canton, l’aide financière peut être major�
 
 <sup>3</sup> Le canton peut subordonner sa prestation à la condition que la commune en prenne une part à sa charge.
 
-[^art_8-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96 98; FF 1980 II 225).
+[^art_8-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96; FF 1980 II 225).
 
 ### Prestations <br>de tiers
 
@@ -153,7 +150,7 @@ Selon la capacité financière du canton, l’aide financière peut être major�
 
 <sup>2</sup> Les prestations de tiers, au sens de l’al. 1, ne seront imputées sur le montant de la prestation cantonale que si le tiers permet en tout temps aux organes de contrôles fédéraux et cantonaux de vérifier, comme bon leur semble, si sa prestation a effectivement été fournie et si elle n’a pas été restituée ultérieurement.
 
-[^art_9-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96 98; FF 1980 II 225).
+[^art_9-1]: Nouvelle teneur selon le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96; FF 1980 II 225).
 
 ### Caractère de la prestation <br>cantonale
 
@@ -195,11 +192,11 @@ L’aide financière promise ou déjà allouée en vertu de la présente loi ne 
 
 <sup>6</sup> L’autorité fédérale compétente statue sur les contestations relatives à la restitution de subventions fédérales. Est réservée l’action de droit administratif prévue à l’art. 116, let. a, de la loi fédérale d’organisation judiciaire, du 16 décembre 1943[^art_13-4] pour les contestations opposant la Confédération et des cantons.[^art_13-5]
 
-[^art_13-1]: Nouvelle teneur selon le ch. I de la LF du 9 mars 1978, en vigueur depuis le 1er fév. 1979 (RO 1979 149 151; FF 1977 III 73).
-[^art_13-2]: Nouvelle teneur selon le ch. I de la LF du 9 mars 1978, en vigueur depuis le 1er fév. 1979 (RO 1979 149 151; FF 1977 III 73).
+[^art_13-1]: Nouvelle teneur selon le ch. I de la LF du 9 mars 1978, en vigueur depuis le 1er fév. 1979 (RO 1979 149; FF 1977 III 73).
+[^art_13-2]: Nouvelle teneur selon le ch. I de la LF du 9 mars 1978, en vigueur depuis le 1er fév. 1979 (RO 1979 149; FF 1977 III 73).
 [^art_13-3]: RS 210
-[^art_13-4]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le Tribunal fédéral (RS 173.110).
-[^art_13-5]: Introduit par le ch. I de la LF du 9 mars 1978 (RO 1979 149; FF 1977 III 73). Nouvelle teneur selon le ch. 23 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances, en vigueur depuis le 1er janv. 1994 (RS 173.51).
+[^art_13-4]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la loi du 17 juin 2005 sur le TF (RS 173.110).
+[^art_13-5]: Introduit par le ch. I de la LF du 9 mars 1978 (RO 1979 149; FF 1977 III 73). Nouvelle teneur selon le ch. 23 de l’annexe à l’O du 3 fév. 1993 sur les autorités dont les décisions peuvent être déférées au TF ou au Tribunal fédéral des assurances, en vigueur depuis le 1er janv. 1994 (RO 1993 901).
 
 ### Prescription
 
@@ -235,7 +232,7 @@ Lorsque plusieurs droits de gage selon l’art. 15, al. 1 à 4, sont invoqués e
 
 ## IV. Obligation de renseigner, sanctions, dispositions pénales et voies de recours[^iv_obligation_de_renseigner_sanctions_di-1]
 
-[^iv_obligation_de_renseigner_sanctions_di-1]: Nouvelle teneur selon le ch. 42 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288; RS 173.110.01 art. 2 al. 1; FF 1991 II 461).
+[^iv_obligation_de_renseigner_sanctions_di-1]: Nouvelle teneur selon le ch. 42 de l’annexe à la LF du 4 oct. 1991, en vigueur depuis le 1er janv. 1994 (RO 1992 288, 1993 877 art. 2 al. 1; FF 1991 II 461).
 
 ### Obligation de renseigner
 
@@ -257,19 +254,19 @@ Lorsque plusieurs droits de gage selon l’art. 15, al. 1 à 4, sont invoqués e
 
 <sup>2</sup> La poursuite pénale est réservée.
 
-[^art_18-1]: Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RS 616.1).
+[^art_18-1]: Nouvelle teneur selon le ch. 23 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur depuis le 1er avril 1991 (RO 1991 857; FF 1987 I 369).
 
 ## V. Financement
 
 ### Art. 18*a*[^art_18a-1] <a id="art-18a"></a>
 
-[^art_18a-1]: Introduit par le ch. 42 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par le ch. 118 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+[^art_18a-1]: Introduit par le ch. 42 de l’annexe à la LF du 4 oct. 1991 (RO 1992 288; FF 1991 II 461). Abrogé par le ch. 118 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 
 ## VI. Dispositions transitoires et finales
 
 ### Art. 19[^art_19-1] <a id="art-19"></a>
 
-[^art_19-1]: Abrogé par le ch. I de la LF du 10 oct. 1980 (RO 1981 96; FF 1980 II 225).
+[^art_19-1]: Abrogé par le ch. I de la LF du 10 oct. 1980, en vigueur depuis le 15 fév. 1981 (RO 1981 96; FF 1980 II 225).
 
 ### Contrôle
 
@@ -285,21 +282,22 @@ Lorsque plusieurs droits de gage selon l’art. 15, al. 1 à 4, sont invoqués e
 
 Les aides financières accordées en vertu de la présente loi peuvent être allouées jusqu’à l’entrée en vigueur de l’arrêté fédéral du 3 octobre 2003 concernant la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons[^art_21-2].
 
-[^art_21-1]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 18 avril 2006 (RO 2006 1259 1260; FF 2005 4973).
+[^art_21-1]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 18 avril 2006 (RO 2006 1259; FF 2005 4973).
 [^art_21-2]: FF 2003 6035
 
 ### Exécution
 
 #### Art. 22 <a id="art-22"></a>
 
-<sup>1</sup> Le Conseil fédéral est chargé de l’exécution et édicte les dispositions nécessaires à cet effet. Il peut déléguer ses attributions au Département fédéral de l’économie et aux services subordonnés à ce département.
+<sup>1</sup> Le Conseil fédéral est chargé de l’exécution et édicte les dispositions nécessaires à cet effet. Il peut déléguer ses attributions au Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^art_22-1].
 
-<sup>2</sup> Les cantons édictent les prescriptions d’application dans les limites du droit fédéral. Ils les communiquent au Département fédéral de l’économie.[^art_22-1]
+<sup>2</sup> Les cantons édictent les prescriptions d’application dans les limites du droit fédéral. Ils les communiquent au DEFR.[^art_22-2]
 
-<sup>3</sup> à 5[^art_22-2]
+<sup>3</sup> à 5[^art_22-3]
 
-[^art_22-1]: Nouvelle teneur de la 2e phrase selon le ch. II 417 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
-[^art_22-2]: Abrogés par le ch. I de la LF du 9 mars 1978 (RO 1979 149; FF 1977 III 73).
+[^art_22-1]: Nouvelle expression selon le ch. I 25 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte.
+[^art_22-2]: Nouvelle teneur de la 2e phrase selon le ch. II 417 de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362; FF 1988 II 1293).
+[^art_22-3]: Abrogés par le ch. I de la LF du 9 mars 1978, avec effet au 1er fév. 1979 (RO 1979 149; FF 1977 III 73).
 
 ### Entrée <br>en vigueur
 
@@ -307,6 +305,6 @@ Les aides financières accordées en vertu de la présente loi peuvent être all
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur, 1er janvier 1971.[^art_23-1]
+Date de l’entrée en vigueur: 1er janvier 1971.[^art_23-1]
 
-[^art_23-1]: ACF du 13 janv. 1971 (RO 1971 185).
+[^art_23-1]: ACF du 13 janv. 1971
