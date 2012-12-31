@@ -4,7 +4,7 @@ nr: "L 1 05"
 title: "Loi sur le domaine public"
 short: "LDPu"
 link: "https://www.lexfind.ch/fe/de/tol/30891"
-version_date: "2011-01-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2003-01-11"
 source_format: "pdf"
@@ -68,7 +68,7 @@ L’état de fait prime les indications cadastrales pour délimiter le lac et le
 
 ### Art. 10 Incorporation au domaine public <a id="art-10"></a>
 
-1 Les biens-fonds acquis par les pouvoirs publics pour être affectés à l’usage commun sont incorporés au domaine public à la requête de l’Etat ou de la commune intéressée. 2 Les actes de mutation y relatifs sont inscrits par le conservateur du registre foncier au recueil des titres, en conformité des articles 948, alinéa 3, et 972, alinéa 3, du code civil et des articles 107, alinéa 3, lettre b, et 170 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.(9)
+1 Les biens-fonds acquis par les pouvoirs publics pour être affectés à l’usage commun sont incorporés au domaine public à la requête de l’Etat ou de la commune intéressée. 2 Les actes de mutation y relatifs sont inscrits par le conservateur du registre foncier au recueil des titres, en conformité des articles 948, alinéa 3, et 972, alinéa 3, du code civil et des articles 205, alinéa 3, lettre b, et 155 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(10)
 
 ### Art. 11(3) Désaffectation <a id="art-11"></a>
 
@@ -172,3 +172,4 @@ a. : 14
 | 7. n.t. : 26/3 | 17.03.2006 | 16.05.2006 |
 | 8. n.t. : 13/1, 26/1; a. : 26/2, 26/3 | 19.09.2008 | 25.11.2008 |
 | 9. n.t. : 10/2 | 28.11.2010 | 01.01.2011 |
+| 10. n.t. : 10/2 | 11.10.2012 | 01.01.2013 |

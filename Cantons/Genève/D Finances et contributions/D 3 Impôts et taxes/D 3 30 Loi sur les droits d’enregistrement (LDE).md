@@ -4,7 +4,7 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2012-01-28"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -78,7 +78,7 @@ Sont exempts de la formalité de l’enregistrement obligatoire :
 - e) les reconnaissances et les quittances délivrées par la caisse des consignations;
 - f) les cautionnements pour mise en liberté provisoire de prévenus;
 - g) les pièces officielles concernant la poursuite pour dettes et la faillite, autres que les procès-verbaux d’adjudication de biens immobiliers;
-- h) les déclarations d’apposition des affiches mentionnées à l’article 84 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010;(55)
+- h) les déclarations d'apposition des affiches mentionnées à l'article 218 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012;(60)
 - i) les extraits ou attestations délivrés par le registre foncier;
 - j) les actes et pièces administratifs faits à l’occasion de l’établissement du registre foncier fédéral et de la révision du cadastre;
 - k) les actes dressés par le registre foncier en vue de la suppression des anciens droits d’étage, ainsi que ceux destinés à adapter ces anciens droits d’étage aux dispositions du chapitre 3 du titre XIX du code civil;
@@ -392,11 +392,11 @@ L'exemption prévue à l'article 42, alinéas 1 et 3, est applicable aux actes �
 
 ### Art. 54 Ventes volontaires aux enchères publiques de biens mobiliers <a id="art-54"></a>
 
-1 Les ventes volontaires aux enchères publiques de biens mobiliers sont soumises au droit de 5%. 2 Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du département des finances,(27) 10 jours au moins avant le début de la vente. 3 Ces droits sont perçus sur le produit brut des ventes. 4 Le conseiller d’Etat chargé du département des finances (27) a la faculté d’exonérer les intéressés de tout ou partie des droits indiqués ci-dessus. 5 Le quart des droits est attribué à la commune où les ventes ont eu lieu; la répartition est faite à la fin de chaque année. (29) 6 Sont exemptes des droits les ventes volontaires aux enchères publiques des produits des biens-fonds communaux et des récoltes sur pied, ainsi que celles que fait un particulier de son bétail ou de son matériel de ferme, à la condition qu’il en soit le réel propriétaire et que la vente ait lieu dans les locaux de ferme dont il est propriétaire ou fermier.
+1 Les ventes volontaires aux enchères publiques de biens mobiliers sont soumises au droit de 5%. 2 Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du département des finances(27), 10 jours au moins avant le début de la vente. 3 Ces droits sont perçus sur le produit brut des ventes. 4 Le conseiller d’Etat chargé du département des finances (27) a la faculté d’exonérer les intéressés de tout ou partie des droits indiqués ci-dessus. 5 Le quart des droits est attribué à la commune où les ventes ont eu lieu; la répartition est faite à la fin de chaque année. (29) 6 Sont exemptes des droits les ventes volontaires aux enchères publiques des produits des biens-fonds communaux et des récoltes sur pied, ainsi que celles que fait un particulier de son bétail ou de son matériel de ferme, à la condition qu’il en soit le réel propriétaire et que la vente ait lieu dans les locaux de ferme dont il est propriétaire ou fermier.
 
-### Art. 55 Ventes aux enchères ordonnées par autorité de justice <a id="art-55"></a>
+### Art. 55(60) Ventes aux enchères ordonnées par autorité de justice <a id="art-55"></a>
 
-Les ventes aux enchères publiques de biens mobiliers ordonnées par autorité de justice dans les cas de tutelle, de curatelle et d’administration d’office sont soumises au droit de 1%.
+Les ventes aux enchères publiques de biens mobiliers ordonnées par autorité de justice dans les cas de tutelle d’enfants, de curatelle et d’administration d’office sont soumises au droit de 1%.
 
 ### Art. 56 Ventes aux enchères privées <a id="art-56"></a>
 
@@ -576,7 +576,7 @@ Communes Les emprunts contractés par les communes du canton de Genève sont exe
 Ne sont soumis qu’à un droit fixe de 5 F :
 
 - a) les reconnaissances de biens propres, d’apports et de biens réservés ou de leur emploi faites entre futurs époux et entre époux en dehors du cas de liquidation du régime matrimonial; l’administration de l’enregistrement et du timbre peut exiger la justification que les biens ont effectivement la qualité de biens propres, d’apports et de biens réservés ou de remploi;(19)
-- b) les reconnaissances faites par les parents, tuteurs, curateurs et conseils légaux, de biens dont ils sont redevables en raison de leurs fonctions.
+- b) les reconnaissances faites par les parents, tuteurs d’enfants, curateurs et conseils légaux, de biens dont ils sont redevables en raison de leurs fonctions. (60)
 
 ### Art. 90A(59) Titres authentiques exécutoires <a id="art-90a"></a>
 
@@ -736,7 +736,7 @@ Sont soumis au droit fixe de 2 F :
 - d) les procès-verbaux autres que ceux afférents aux ventes aux enchères, dressés par les huissiers;
 - e) le consentement du conjoint à l’adoption;
 - f) les souscriptions d’actions de sociétés anonymes, et de parts de sociétés à responsabilité limitée; le droit est perçu pour chaque souscripteur;
-- g) les inventaires dressés par les notaires, les juges de paix, les autorités tutélaires et communales; le droit est perçu sur chaque vacation, sous réserve des dispositions mentionnées aux articles 120 et 121;
+- g) les inventaires dressés par les notaires, le Tribunal de protection de l’adulte et de l’enfant et les autorités communales; le droit est perçu sur chaque vacation, sous réserve des dispositions mentionnées aux articles 120 et 121;(60)
 - h) les réquisitions de radiation au registre foncier; si celles-ci donnent lieu à un prix ou à une prestation quelconque, le droit de vente prévu à l’article 33 est exigible. Dans les autres cas, les droits prévus par la présente loi selon la nature de l’acte ou de l’opération sont exigibles. Les parties sont tenues de donner dans l’acte ou dans une annexe toutes précisions nécessaires à la perception des droits;
 - i) tous titres, pièces et autres actes qui, par une disposition spéciale, ne sont pas soumis à un autre droit ou exemptés de tout droit.
 
@@ -748,24 +748,24 @@ Sont soumis au droit fixe de 2 F :
 
 Tous les actes ou opérations que la présente loi assujettit obligatoirement à l’enregistrement, mais qui n’ont pas été soumis à cette formalité, doivent être enregistrés, dès que ces actes ou opérations sont mentionnés dans un jugement ou dans un acte établi ou reçu en dépôt par une autorité judiciaire.
 
-### Chapitre II Actes judiciaires et civils de la Justice de paix et du Tribunal tutélaire(31)
+#### Chapitre II(60) Actes judiciaires et civils du Tribunal de protection de l’adulte et de l’enfant
 
-#### Art. 118 Objet <a id="art-118"></a>
+##### Art. 118 Objet <a id="art-118"></a>
 
 Sont soumis obligatoirement à l’enregistrement en matière civile :
 
 - a) les procès-verbaux de conciliation, les jugements, décisions et ordonnances au fond, dont il est demandé une expédition;
-- b) les actes établis ou reçus en dépôt par la Justice de paix et le Tribunal tutélaire; (31)
+- b) les actes établis ou reçus en dépôt par le Tribunal de protection de l’adulte et de l’enfant; (60)
 - c) les copies certifiées conformes, les attestations, les certificats, les extraits de jugements, de décisions et d’ordonnances délivrés par leur greffe, si l’acte original n’a pas été enregistré;
 - d) les ordonnances relatives aux ventes aux enchères publiques;
 - e) les ordonnances relatives au bénéfice d’inventaire, à l’administration d’office et à la liquidation officielle de successions;
-- f) les actes de nomination de tuteurs, curateurs, conseils légaux et conseils de famille, quand ces nominations ont lieu en raison de l’ouverture de successions.
+- f) les actes de nomination de tuteurs d’enfants et de curateurs, quand ces nominations ont lieu en raison de l’ouverture de successions. (60)
 
-#### Art. 119 Tarif <a id="art-119"></a>
+##### Art. 119 Tarif <a id="art-119"></a>
 
 1 Indépendamment des droits prévus par la présente loi pour les actes et opérations qui y sont qualifiés, il est perçu un droit fixe de 2 F sur les actes et documents visés à l’article 118, sous réserve des exceptions prévues aux articles 120 et 121. 2 Ce droit fixe n’est pas perçu si l’acte est soumis à l’un des droits prévus aux articles 115 et 116.
 
-#### Art. 120 Actes enregistrés gratuitement <a id="art-120"></a>
+##### Art. 120 Actes enregistrés gratuitement <a id="art-120"></a>
 
 Sont enregistrés gratuitement :
 
@@ -773,22 +773,22 @@ Sont enregistrés gratuitement :
 - b) les procès-verbaux d’apposition, de reconnaissance et de levée de scellés;
 - c) les testaments lorsqu’il est établi que le disposant ne possédait aucun bien.
 
-#### Art. 121 Actes exempts de l’enregistrement <a id="art-121"></a>
+##### Art. 121 Actes exempts de l’enregistrement <a id="art-121"></a>
 
 Sont exempts de la formalité de l’enregistrement :
 
 - a) les jugements et ordonnances préparatoires, provisoires ou provisionnels et les expéditions qui en sont délivrées;
-- b) les procès-verbaux de non-conciliation;
-- c) les ordonnances relatives à la puissance paternelle, au droit de garde et à la surveillance des mineurs et interdits;
+- b) les procès-verbaux de non-conciliation; (60)
+- c) les ordonnances relatives à la puissance paternelle, au droit de garde et à la surveillance des mineurs et des personnes sous curatelle de portée générale;
 - d) les actes de reconnaissance d’un enfant naturel dressés par un juge de paix;
 - e) les ordonnances commettant un notaire pour procéder à l’inventaire de biens dépendant d’une succession, à l’exception de celles relatives au bénéfice d’inventaire, à l’administration d’office et à la liquidation officielle;
 - f) les ordonnances rendues en application de la législation sur le relèvement et l’internement des alcooliques;
 - g) les inventaires dressés par le juge de paix à la réquisition du directeur de l’administration de l’enregistrement et du timbre;
-- h) les procès-verbaux de répudiation et d’acceptation de successions, les ordonnances relatives à l’administration de tutelles et de curatelles, le tout lorsqu’il n’est pas demandé d’expédition;
-- i) les actes de nomination de tuteurs, curateurs, conseils légaux et conseils de famille, sauf quand ces nominations ont lieu en raison de l’ouverture de successions;
+- h) les procès-verbaux de répudiation et d’acceptation de successions, les ordonnances relatives à l’administration de tutelles d’enfant et de curatelles, le tout lorsqu’il n’est pas demandé d’expédition;(60)
+- i) les actes de nomination de tuteurs d’enfants et de curateurs, sauf quand ces nominations ont lieu en raison de l’ouverture de successions; (60)
 - j) (19)
 - k) les sommations faites par les juges de paix;
-- l) les comptes, les reconnaissances et tous autres documents servant à établir la comptabilité des tuteurs et curateurs, à moins que lesdites pièces ne soient par elles-mêmes soumises obligatoirement à l’enregistrement;
+- l) les comptes, les reconnaissances et tous autres documents servant à établir la comptabilité des tuteurs d’enfants et des curateurs, à moins que lesdites pièces ne soient par elles-mêmes soumises obligatoirement à l’enregistrement;(60)
 - m) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, d’objets et de valeurs;
 - n) les certificats relatifs à la capacité civile et à l’exercice de la puissance paternelle;
 - o) les actes de signification et les citations faits par le ministère d’un huissier ou par voie postale; (55)
@@ -912,7 +912,7 @@ Les huissiers judiciaires sont tenus de faire enregistrer tous les actes de leur
 
 ### Art. 134 Dispositions relatives aux greffiers <a id="art-134"></a>
 
-1 Le greffier de la Justice de paix et du Tribunal tutélaire(31) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 118, 120, 129 et 130. 2 Le greffier du Tribunal civil(56) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 122, 124, 129 et 130. 3 Le greffier de la Cour de justice est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 126, 129 et 130.
+1 Le greffier du Tribunal de protection de l’adulte et de l’enfant est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 118, 120, 129 et 130. (60) 2 Le greffier du Tribunal civil(56) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 122, 124, 129 et 130. 3 Le greffier de la Cour de justice est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 126, 129 et 130.
 
 ### Art. 135 Dispositions relatives aux préposés aux offices des poursuites et des faillites <a id="art-135"></a>
 
@@ -970,7 +970,7 @@ Les notaires et les huissiers judiciaires sont tenus de présenter leurs répert
 
 ### Art. 147 Obligations et responsabilité des notaires <a id="art-147"></a>
 
-1 Les notaires ne doivent recevoir aucun acte de mutation immobilière ou de transfert d’immeubles, sans qu’ils se soient préalablement assurés du paiement des droits de succession afférents à l’immeuble dont ils requièrent la mutation ou le transfert, sous réserve des dispositions de l’article 73 de la loi sur les droits de succession. 2 En cas d’infraction à l’alinéa 1, les notaires sont personnellement responsables des droits dus à l’Etat.
+1 Les notaires ne doivent recevoir aucun acte de mutation immobilière ou de transfert d’immeubles, sans qu’ils se soient préalablement assurés du paiement des droits de succession afférents à l’immeuble dont ils requièrent la mutation ou le transfert, sous réserve des dispositions de l’article 73 de la loi sur les droits de succession, du 26 novembre 1960. 2 En cas d’infraction à l’alinéa 1, les notaires sont personnellement responsables des droits dus à l’Etat.
 
 ### Art. 148 Obligations des huissiers judiciaires <a id="art-148"></a>
 
@@ -986,7 +986,7 @@ L’huissier judiciaire chargé de la vente aux enchères de biens meubles doit 
 tout renseignement utile à leurs services, à condition qu’une disposition légale oblige les fonctionnaires de l’administration de l’enregistrement et du timbre à cette communication. 4 Les requérants doivent produire le texte légal applicable et justifier de leurs qualités et pouvoirs. 5 Le directeur de l’administration de l’enregistrement et du timbre communique tout renseignement ou extrait concernant les actes et opérations enregistrés par cette administration :
 
 - a) sur leur demande et à condition qu’ils justifient de leurs qualités, aux parties à l’acte ou à l’opération, ou à leurs ayants cause;
-- b) en vertu d’une ordonnance motivée, aux juges de paix, aux présidents du Tribunal tutélaire, (31) du Tribunal civil(56) et de la Cour de justice du canton de Genève, pour les causes portées devant eux.
+- b) en vertu d’une ordonnance motivée, aux juges du Tribunal de protection de l’adulte et de l’enfant, du Tribunal civil et de la Cour de justice du canton de Genève, pour les causes portées devant eux.(60)
 
 ### Art. 150 Renseignements à fournir par les administrations et par les autorités judiciaires <a id="art-150"></a>
 
@@ -994,7 +994,7 @@ tout renseignement utile à leurs services, à condition qu’une disposition l�
 
 ### Art. 151 Attributions de l’administration de l’enregistrement et du timbre <a id="art-151"></a>
 
-Toutes les décisions et opérations incombant à l’administration de l’enregistrement et du timbre en vertu de la présente loi sont prises et exécutées sous la signature de son directeur ou du remplaçant de celui-ci et sous l’autorité du conseiller d’Etat chargé du département des finances.(27)
+Toutes les décisions et opérations incombant à l’administration de l’enregistrement et du timbre en vertu de la présente loi sont prises et exécutées sous la signature de son directeur ou du remplaçant de celui-ci et sous l’autorité du conseiller d’Etat chargé du département des finances(27).
 
 ### Art. 152 Dispositions relatives au préposé à l’enregistrement <a id="art-152"></a>
 
@@ -1029,7 +1029,7 @@ Les actes des huissiers judiciaires doivent être déposés, en vue de leur enre
 
 - a) pour les expéditions, les copies certifiées conformes, les attestations, les certificats, les extraits de jugements, de procès-verbaux de conciliation, de décisions et d’ordonnances, dès la date de leur établissement par le greffe;
 - b) pour les actes établis ou reçus en dépôt, dès la date de leur établissement ou de leur dépôt, à l’exception des dispositions à cause de mort;
-- c) pour les inventaires dressés par la Justice de paix et le Tribunal tutélaire(31) en application de la loi civile, dès la date de leur clôture; ils doivent être déposés, en vue de leur enregistrement, en tout cas dans les 3 mois de la date de leur ouverture;
+- c) pour les inventaires dressés par le Tribunal de protection de l’adulte et de l’enfant en application de la loi civile, dès la date de leur clôture; ils doivent être déposés, en vue de leur enregistrement, en tout cas dans les 3 mois de la date de leur ouverture;(60)
 - d) pour les jugements et arrêts faisant apparaître l’existence d’un contrat, d’un acte ou d’une opération obligatoirement soumis à l’enregistrement, dès la date où ils sont rendus exécutoires; Arbitrages
 - e) pour les conventions valant compromis d’arbitrage et pour les jugements arbitraux qualifiés à l’article 124, dès la date où le jugement est rendu exécutoire.
 
@@ -1070,7 +1070,7 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 
 ### Art. 163 Personnes devant supporter les droits <a id="art-163"></a>
 
-En général 1 Les droits afférents à tous actes et opérations comportant translation de la propriété, de la nue-propriété ou de l’exercice de l’usufruit de biens meubles ou immeubles sont supportés par les nouveaux propriétaires ou titulaires. Les droits afférents à une soulte dans les actes d’échange sont à la charge du débiteur de celle-ci. 2 Les droits afférents à tous les autres actes et opérations sont supportés par les parties auxquelles ces actes et opérations profitent. 3 Aucune stipulation contraire n’est opposable à l’administration de l’enregistrement et du timbre. Cas particuliers – Actes judiciaires 4 Les droits afférents aux actes judiciaires énoncés aux articles 118, 119, 122, 123, 126, 127, 129 et 130 sont supportés par les parties qui ont demandé les expéditions, les copies certifiées conformes, les attestations, les certificats et les extraits de jugement, de décisions, d’arrêts ou d’ordonnances. 5 Dans les cas autres que ceux visés à l’alinéa 4, notamment pour les actes établis par la Justice de paix et le Tribunal tutélaire, (31) ainsi que pour les actes et opérations mentionnés à l’article 117 et les jugements, arrêts, ordonnances, décisions et expéditions qualifiés à l’article 129, les droits sont supportés par les personnes mentionnées aux alinéas 1 et 2 ci-dessus. 6 Les droits peuvent être inclus dans les dépens au sens de l’article 95, alinéa 3, du code de procédure civile suisse. (55) Compromis et jugements arbitraux 7 Les droits afférents à toute convention valant compromis d’arbitrage défini à l’article 124, alinéa 1, sont supportés par les parties signataires de la convention. 8 Les droits afférents aux jugements arbitraux rendus exécutoires, définis à l’article 124, alinéa 3, sont supportés en ce qui concerne les droits fixes et proportionnels visés audit article par les personnes condamnées au paiement de sommes ou de prestations. 9 Toutefois, les droits prévus à l’article 124, alinéa 4, lettre c, sont supportés par les personnes mentionnées aux alinéas 1 et 2 du présent article.
+En général 1 Les droits afférents à tous actes et opérations comportant translation de la propriété, de la nue-propriété ou de l’exercice de l’usufruit de biens meubles ou immeubles sont supportés par les nouveaux propriétaires ou titulaires. Les droits afférents à une soulte dans les actes d’échange sont à la charge du débiteur de celle-ci. 2 Les droits afférents à tous les autres actes et opérations sont supportés par les parties auxquelles ces actes et opérations profitent. 3 Aucune stipulation contraire n’est opposable à l’administration de l’enregistrement et du timbre. Cas particuliers – Actes judiciaires 4 Les droits afférents aux actes judiciaires énoncés aux articles 118, 119, 122, 123, 126, 127, 129 et 130 sont supportés par les parties qui ont demandé les expéditions, les copies certifiées conformes, les attestations, les certificats et les extraits de jugement, de décisions, d’arrêts ou d’ordonnances. 5 Dans les cas autres que ceux visés à l’alinéa 4, notamment pour les actes établis par le Tribunal de protection de l’adulte et de l’enfant, ainsi que pour les actes et opérations mentionnés à l’article 117 et les jugements, arrêts, ordonnances, décisions et expéditions qualifiés à l’article 129, les droits sont supportés par les personnes mentionnées aux alinéas 1 et 2.(60) 6 Les droits peuvent être inclus dans les dépens au sens de l’article 95, alinéa 3, du code de procédure civile suisse. (55) 7 Les droits afférents à toute convention valant compromis d’arbitrage défini à l’article 124, alinéa 1, sont supportés par les parties signataires de la convention. 8 Les droits afférents aux jugements arbitraux rendus exécutoires, définis à l’article 124, alinéa 3, sont supportés en ce qui concerne les droits fixes et proportionnels visés audit article par les personnes condamnées au paiement de sommes ou de prestations. 9 Toutefois, les droits prévus à l’article 124, alinéa 4, lettre c, sont supportés par les personnes mentionnées aux alinéas 1 et 2 du présent article.
 
 ### Art. 164 Assistance judiciaire <a id="art-164"></a>
 
@@ -1094,11 +1094,11 @@ En général 1 Les droits afférents à tous actes et opérations comportant tra
 
 ### Art. 168(23) Sommation de payer avec surtaxe <a id="art-168"></a>
 
-1 Les débiteurs qui ne se sont pas acquittés des droits, intérêts, amendes, pénalités, frais et débours selon décision entrée en force dans le délai de paiement imparti sont astreints à une surtaxe d’un vingtième du montant dû, sans qu’il soit besoin d’un rappel préalable. 2 Le directeur de l’administration de l’enregistrement et du timbre leur adresse une sommation de payer les montants dus, y compris la surtaxe, dans un délai de 10 jours, précisant qu’à défaut de paiement l’administration de l’enregistrement et du timbre procède au recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite. 3 Cette sommation est assimilée à un jugement exécutoire selon ladite loi fédérale.
+1 Les débiteurs qui ne se sont pas acquittés des droits, intérêts, amendes, pénalités, frais et débours selon décision entrée en force dans le délai de paiement imparti sont astreints à une surtaxe d’un vingtième du montant dû, sans qu’il soit besoin d’un rappel préalable. 2 Le directeur de l’administration de l’enregistrement et du timbre leur adresse une sommation de payer les montants dus, y compris la surtaxe, dans un délai de 10 jours, précisant qu’à défaut de paiement l’administration de l’enregistrement et du timbre procède au recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. 3 Cette sommation est assimilée à un jugement exécutoire selon ladite loi fédérale.
 
 ### Art. 169 Recouvrement <a id="art-169"></a>
 
-1 Si les droits, intérêts, amendes, pénalités, frais et débours ne sont pas payés à l’expiration du délai imparti dans la sommation, l’administration de l’enregistrement et du timbre procède à leur recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite. 2 Les poursuites en matière de droits d’enregistrement sont faites à la requête du conseiller d’Etat chargé du département des finances, (27) au nom de l’Etat.
+1 Si les droits, intérêts, amendes, pénalités, frais et débours ne sont pas payés à l’expiration du délai imparti dans la sommation, l’administration de l’enregistrement et du timbre procède à leur recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. 2 Les poursuites en matière de droits d’enregistrement sont faites à la requête du conseiller d’Etat chargé du département des finances (27), au nom de l’Etat.
 
 ### Art. 170 Taxation d’office <a id="art-170"></a>
 
@@ -1106,7 +1106,7 @@ En général 1 Les droits afférents à tous actes et opérations comportant tra
 
 ### Art. 171 Mesures de sûreté <a id="art-171"></a>
 
-1 Les mesures de sûreté sont, outre les mesures conservatoires prévues par la loi fédérale sur la poursuite pour dettes et la faillite :
+1 Les mesures de sûreté sont, outre les mesures conservatoires prévues par la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889 :
 
 - a) la mainmise;
 - b) l’hypothèque légale.
@@ -1125,7 +1125,7 @@ En général 1 Les droits afférents à tous actes et opérations comportant tra
 
 ### Art. 173(58) Hypothèque légale <a id="art-173"></a>
 
-1 La part des droits d’enregistrement, qui se rapporte à des immeubles, est au bénéfice d'une hypothèque légale sans inscription au sens de l'article 836 du code civil suisse et dans les termes prévus par l’article 160 de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. 2 L’hypothèque légale ne peut viser que des immeubles qui sont ou ont été la propriété du contribuable.
+1 La part des droits d'enregistrement, qui se rapporte à des immeubles, est au bénéfice d'une hypothèque légale sans inscription au sens de l'article 836 du code civil suisse et dans les termes prévus par l'article 147 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(60) 2 L’hypothèque légale ne peut viser que des immeubles qui sont ou ont été la propriété du contribuable.
 
 ## Titre XXIII Pénalités
 
@@ -1356,3 +1356,5 @@ n.t. : 168, 174/1, 174/2b-c, 182/1 phr. 1; a. : 167/2, 174/3-4, 174/6-7, 178/5, 
 58\. n.t. : 173 18.11.2011 01.01.2012
 
 59\. n. : 90A; n.t. : 128/e 27.11.2011 28.01.2012
+
+60\. n.t. : 6/h, 55, 90/b, 116/g, chap. II du titre XIX, 118/b, 118/f, 121/c, 121/h, 121/i, 121/l, 134/1, 149/5b, 156/2c, 163/5, 173/1 11.10.2012 01.01.2013

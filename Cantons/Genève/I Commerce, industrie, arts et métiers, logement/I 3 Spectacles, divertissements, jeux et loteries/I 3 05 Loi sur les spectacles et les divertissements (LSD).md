@@ -4,7 +4,7 @@ nr: "I 3 05"
 title: "Loi sur les spectacles et les divertissements"
 short: "LSD"
 link: "https://www.lexfind.ch/fe/de/tol/31460"
-version_date: "2012-09-03"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2003-08-23"
 source_format: "pdf"
@@ -24,12 +24,10 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Principe <a id="art-1"></a>
 
-1 La présente loi régit :
+La présente loi régit :
 
 - a) l’exploitation de salles de spectacles et de divertissements publics, soit notamment les salles de théâtre, d’opéra, de concert et de cinéma, ainsi que les salons de jeux;
 - b) l’organisation de spectacles et de divertissements publics, soit notamment les représentations de théâtre et d’opéra, les concerts, les projections de films, les bals et les soirées dansantes, ainsi que les fêtes champêtres et les fêtes foraines.
-
-2 Les dispositions des articles 443 à 454 de la loi générale sur les contributions publiques, du 9 novembre 1887, sont réservées.
 
 ### Art. 2 Exceptions <a id="art-2"></a>
 
@@ -120,7 +118,7 @@ Le département procède à l’examen de la requête dans un délai de 2 mois �
 
 #### Art. 19 Lieu de déroulement <a id="art-19"></a>
 
-1 Les spectacles et les divertissements se déroulent dans une salle autorisée, au sens de la présente loi, ou, à défaut, dans une salle agréée par le département de l’urbanisme (8). 2 Les spectacles peuvent également avoir lieu dans des installations particulières, telles que stades, chapiteaux ou estrades élevées en plein air, à condition qu’elles aient été agréées par le département de l’urbanisme(8). 3 Le département peut exiger que les lieux de spectacles ou de divertissements disposent d’une dotation en personnel suffisante pour assurer une prévention efficace des incendies et soient au bénéfice d’une assurance-responsabilité civile offrant une couverture adéquate.
+1 Les spectacles et les divertissements se déroulent dans une salle autorisée, au sens de la présente loi, ou, à défaut, dans une salle agréée par le département de l’urbanisme (9). 2 Les spectacles peuvent également avoir lieu dans des installations particulières, telles que stades, chapiteaux ou estrades élevées en plein air, à condition qu’elles aient été agréées par le département de l’urbanisme(9). 3 Le département peut exiger que les lieux de spectacles ou de divertissements disposent d’une dotation en personnel suffisante pour assurer une prévention efficace des incendies et soient au bénéfice d’une assurance-responsabilité civile offrant une couverture adéquate.
 
 #### Art. 20 Heures d’exploitation <a id="art-20"></a>
 
@@ -257,4 +255,5 @@ n.t. : 9/a, 17, 22/1, 33/1, 38, 41; a. : chap. III du titre II, 16, 32
 | 5. n.t. : 6/2; a. : 6/2 (d. : 6/3 >> 6/2) | 22.01.2009 | 31.10.2009 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (8/1, 18/2, 21/2, 25/2, 25/3, 26, 27/1, 27/5, 27/6, 28/1, 28/3, 37/1) | 18.05.2010 | 18.05.2010 |
 | 7. n.t. : 27/3 | 02.07.2010 | 31.08.2010 |
-| 8. n.t. : rectification selon 7C/1, B 2 05 (19/1, 19/2) | 03.09.2012 | 03.09.2012 |
+| 8. a. : 1/2 | 27.11.2011 | 01.01.2013 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (19/1, 19/2) | 03.09.2012 | 03.09.2012 |

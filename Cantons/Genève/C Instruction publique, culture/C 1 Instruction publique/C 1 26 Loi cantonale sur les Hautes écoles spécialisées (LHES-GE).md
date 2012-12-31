@@ -4,7 +4,7 @@ nr: "C 1 26"
 title: "Loi cantonale sur les Hautes écoles spécialisées"
 short: "LHES-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31032"
-version_date: "2012-06-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -82,13 +82,11 @@ Les écoles de formation HES proposent des possibilités de perfectionnement pro
 
 3 Elles prennent des mesures visant à augmenter, parmi les étudiantes et étudiants, la proportion du sexe sous-représenté. 4 Elles prennent des mesures visant à éliminer les inégalités frappant les personnes handicapées. 5 L’organisation des programmes d’enseignements et de recherche, de même que la promotion de la relève, prennent en compte les spécificités de la condition féminine.
 
-## Chapitre II Adhésion au Concordat HES-SO
+### Chapitre II(16) Participation à la HES-SO
 
-### Art. 7 Autorisation <a id="art-7"></a>
+#### Art. 7(16) <a id="art-7"></a>
 
-1 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, au Concordat intercantonal créant une HES-SO, du 9 janvier 1997 (ci-après : concordat). 2 Le Conseil d'Etat est autorisé à approuver l'adhésion du canton de Berne au concordat créant une HES-SO, du 9 janvier 1997, formulée par avenant, du 29 novembre 2002, dont le texte est joint à la présente loi.(3)
-
-### Art. 8(2) Ecoles participant à la HES-SO <a id="art-8"></a>
+#### Art. 8(2) Ecoles participant à la HES-SO <a id="art-8"></a>
 
 1 La HES-SO comprend à Genève :
 
@@ -98,7 +96,7 @@ Les écoles de formation HES proposent des possibilités de perfectionnement pro
 
 2 Pour tout ce qui a trait à l’enseignement et à la recherche dans leurs filières HES, ainsi qu’aux relations avec les organes de la HES-SO, ces écoles sont subordonnées à la direction générale HES.
 
-### Art. 9(2) Comité stratégique de la HES-SO <a id="art-9"></a>
+#### Art. 9(2) Comité stratégique de la HES-SO <a id="art-9"></a>
 
 La conseillère ou le conseiller d’Etat chargé du département de l’instruction publique, de la culture et du sport (14) représente le canton de Genève au comité stratégique de la HES-SO.
 
@@ -478,3 +476,4 @@ a. : 8/1b (d. : 8/1c-d >> 8/1b-c), 9D/2, 9E/3, 12/1d, 20D
 | 13. n.t. : 23A | 07.05.2010 | 06.07.2010 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (9, 9C, 11/4b, 11/4j, 12A/1, 12A/3c, 21A/2, 22A/1, 23/1, 23/4, 28/3, 28/5, 31 (note), 31/1, 38/2, 39A/1) | 18.05.2010 | 18.05.2010 |
 | 15. n.t. : rectification selon 7C/1, B 2 05 (21/2, 21/3, 21/4) | 31.08.2010 | 31.08.2010 |
+| 16. n.t. : chap. II; a. : 7 | 16.03.2012 | 01.01.2013 |

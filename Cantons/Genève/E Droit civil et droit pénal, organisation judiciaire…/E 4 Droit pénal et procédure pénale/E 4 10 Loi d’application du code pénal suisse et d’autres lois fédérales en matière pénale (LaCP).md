@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2012-09-03"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -70,7 +70,7 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 - g) prolonger le délai d’épreuve fixé lors de la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle (art. 62, al. 4, et 62d CP);
 - h) ordonner la réintégration de la personne libérée conditionnellement de l’exécution d’une mesure thérapeutique institutionnelle (art. 62a, al. 3, CP);
 - i) renoncer à ordonner la réintégration ou une nouvelle mesure à l’encontre de la personne libérée conditionnellement de l’exécution d’une mesure thérapeutique institutionnelle et lui adresser un avertissement, ordonner un traitement ambulatoire, ordonner une assistance de probation, lui imposer des règles de conduite et prolonger le délai d’épreuve (art. 62a, al. 5, CP);
-- j) lever la mesure thérapeutique institutionnelle, ordonner l’exécution du reste de la peine privative de liberté suspendue, suspendre l’exécution du reste de la peine privative de liberté, ordonner une nouvelle mesure, ordonner l’internement et proposer une mesure tutélaire (art. 62c, al. 1 à 5, et 62d CP);
+- j) lever la mesure thérapeutique institutionnelle, ordonner l’exécution du reste de la peine privative de liberté suspendue, suspendre l’exécution du reste de la peine privative de liberté, ordonner une nouvelle mesure, ordonner l’internement et proposer une mesure de protection (art. 62c, al. 1 à 5, et 62d CP);(3)
 - k) remplacer une mesure thérapeutique institutionnelle par une autre (art. 62c, al. 6, et 62d CP);
 - l) ordonner le traitement institutionnel initial temporaire de l’auteur astreint à un traitement ambulatoire (art. 63, al. 3, CP) lorsque la juridiction de jugement ne l’a pas prescrit;
 - m) prolonger le traitement ambulatoire (art. 63, al. 4, phr. 2, CP);
@@ -747,3 +747,4 @@ n.t. : 42, 79/3, 80/3, 83, 85; a. : 3/ze, 11/5
 
 | 2. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
+| 3. n.t. : 3/j | 11.10.2012 | 01.01.2013 |

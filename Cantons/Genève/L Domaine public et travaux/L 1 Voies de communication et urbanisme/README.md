@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [L 1 05](L%201%2005%20Loi%20sur%20le%20domaine%20public%20%28LDPu%29.md) | Loi sur le domaine public | LDPu | 2003-01-11 | 2011-01-01 |
+| [L 1 05](L%201%2005%20Loi%20sur%20le%20domaine%20public%20%28LDPu%29.md) | Loi sur le domaine public | LDPu | 2003-01-11 | 2013-01-01 |
 | [L 1 10](L%201%2010%20Loi%20sur%20les%20routes%20%28LRoutes%29.md) | Loi sur les routes | LRoutes | 2003-10-25 | 2012-09-03 |
 | [L 1 10.03](L%201%2010.03%20R%C3%A8glement%20concernant%20la%20classification%20des%20voies%20publiques%20%28RCVP%29.md) | Règlement concernant la classification des voies publiques | RCVP | 1999-11-04 | 2012-08-29 |
 | [L 1 10.04](L%201%2010.04%20R%C3%A8glement%20portant%20sur%20l%27organisation%20du%20r%C3%A9seau%20routier%20%28RORR%29.md) | Règlement portant sur l'organisation du réseau routier | RORR | 2004-10-23 | 2012-09-03 |
@@ -20,13 +20,13 @@
 | [L 1 11](L%201%2011%20Loi%20sur%20les%20zones%2030%20et%20les%20zones%20de%20rencontre%20%28LZ30%29.md) | Loi sur les zones 30 et les zones de rencontre | LZ30 | 2007-11-20 | 2007-11-20 |
 | [L 1 15](L%201%2015%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20routes%20nationales%20%28LaLRN%29.md) | Loi d'application de la loi fédérale sur les routes nationales | LaLRN | 1994-06-25 | 2012-09-03 |
 | [L 1 20](L%201%2020%20Loi%20sur%20la%20gestion%20des%20d%C3%A9chets%20%28LGD%29.md) | Loi sur la gestion des déchets | LGD | 2002-06-22 | 2012-11-07 |
-| [L 1 20.01](L%201%2020.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20gestion%20des%20d%C3%A9chets%20%28RGD%29.md) | Règlement d’application de la loi sur la gestion des déchets | RGD | 2005-09-22 | 2012-11-14 |
+| [L 1 20.01](L%201%2020.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20gestion%20des%20d%C3%A9chets%20%28RGD%29.md) | Règlement d’application de la loi sur la gestion des déchets | RGD | 2005-09-22 | 2013-01-01 |
 | [L 1 30](L%201%2030%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99am%C3%A9nagement%20du%20territoire%20%28LaLAT%29.md) | Loi d’application de la loi fédérale sur l’aménagement du territoire | LaLAT | 2005-06-28 | 2012-11-07 |
 | [L 1 30.01](L%201%2030.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99am%C3%A9nagement%E2%80%A6%20%28RaLAT%29.md) | Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire | RaLAT | 1994-01-01 | 2012-12-29 |
 | [L 1 35](L%201%2035%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20zones%20de%20d%C3%A9veloppement%20%28LGZD%29.md) | Loi générale sur les zones de développement | LGZD | 2004-10-26 | 2012-09-03 |
 | [L 1 35.01](L%201%2035.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20zones%20de%20d%C3%A9veloppement%20%28RGZD%29.md) | Règlement d’application de la loi générale sur les zones de développement | RGZD | 2004-04-01 | 2012-09-03 |
 | [L 1 35.04](L%201%2035.04%20Annexe%20au%20r%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20zones%20de%20d%C3%A9veloppement%20%28RGZD2%29.md) | Annexe au règlement d’application de la loi générale sur les zones de développement | RGZD2 | 2004-04-01 | 2012-09-03 |
-| [L 1 40](L%201%2040%20Loi%20sur%20l%E2%80%99extension%20des%20voies%20de%20communication%20et%20l%E2%80%99am%C3%A9nagement%20des%20quartiers%20ou%20localit%C3%A9s%20%28LExt%29.md) | Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités | LExt | 2004-10-26 | 2012-09-03 |
+| [L 1 40](L%201%2040%20Loi%20sur%20l%E2%80%99extension%20des%20voies%20de%20communication%20et%20l%E2%80%99am%C3%A9nagement%20des%20quartiers%20ou%20localit%C3%A9s%20%28LExt%29.md) | Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités | LExt | 2004-10-26 | 2013-01-01 |
 | [L 1 40.01](L%201%2040.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99extension%20des%20voies%20de%20communication%20et%20l%E2%80%99am%C3%A9nagement%E2%80%A6%20%28RExt%29.md) | Règlement d’application de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités | RExt | 1995-11-23 | 2012-09-03 |
 | [L 1 45](L%201%2045%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20zones%20de%20d%C3%A9veloppement%20industriel%20%28LGZDI%29.md) | Loi générale sur les zones de développement industriel | LGZDI | 2001-06-02 | 2012-09-03 |
 | [L 1 50](L%201%2050%20Loi%20sur%20le%20remembrement%20foncier%20urbain%20%28LRFU%29.md) | Loi sur le remembrement foncier urbain | LRFU | 1994-06-25 | 2012-09-03 |
