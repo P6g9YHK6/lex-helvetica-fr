@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [923.1](923.1%20Loi%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | Loi sur la pêche | LPêche | 1979-11-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [923.1](923.1%20Loi%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | Loi sur la pêche | LPêche | 1979-11-01 | 2013-01-01 ([FR 2012_052](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3437/pdf_file)) |
 | [923.12](923.12%20R%C3%A8glement%20concernant%20l%E2%80%99exercice%20de%20la%20p%C3%AAche%20conc%C3%A9d%C3%A9%20par%20permis%20en%202010%2C%202011%20et%202012%20%28OP%C3%AAche%29.md) | Règlement concernant l’exercice de la pêche concédé par permis en 2010, 2011 et 2012 | OPêche | 2004-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [923.15](923.15%20Ordonnance%20fixant%20les%20conditions%20de%20mise%20aux%20ench%C3%A8res%20et%20d%E2%80%99affermage%20des%20lots%20de%20p%C3%AAche%20pour%E2%80%A6%20%28OAff%29.md) | Ordonnance fixant les conditions de mise aux enchères et d’affermage des lots de pêche pour la période 2004–2009 | OAff | 2004-01-01 | 2010-01-01 ([FR 2009_128](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/665/pdf_file)) |
 | [923.17](923.17%20Ordonnance%20d%C3%A9terminant%20les%20cours%20d%E2%80%99eau%20affect%C3%A9s%20%C3%A0%20l%E2%80%99%C3%A9levage%20pour%20la%20p%C3%A9riode%202010%E2%80%932015%20%28OElevage%29.md) | Ordonnance déterminant les cours d’eau affectés à l’élevage pour la période 2010–2015 | OElevage | 2004-01-01 | 2010-01-01 ([FR 2010_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/119/pdf_file)) |
