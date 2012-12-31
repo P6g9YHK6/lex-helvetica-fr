@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [141.1](141.1%20Loi%20sur%20le%20droit%20de%20cit%C3%A9%20valaisan.md) | Loi sur le droit de cité valaisan |  | 1995-05-01 | 2008-01-01 |
+| [141.1](141.1%20Loi%20sur%20le%20droit%20de%20cit%C3%A9%20valaisan.md) | Loi sur le droit de cité valaisan |  | 1995-05-01 | 2013-01-01 |
 | [141.100](141.100%20R%C3%A8glement%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20droit%20de%20cit%C3%A9%20valaisan.md) | Règlement concernant l'exécution de la loi sur le droit de cité valaisan |  | 1995-05-01 | 2008-01-01 |
 | [142.10](142.10%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20s%C3%A9jour%20et%20l%27%C3%A9tablissement%20des%20%C3%A9trangers.md) | Loi d'application de la loi fédérale sur le séjour et l'établissement des étrangers |  | 2005-01-01 | 2005-01-01 |
 | [142.102](142.102%20Ordonnance%20sur%20l%27int%C3%A9gration%20des%20%C3%A9trangers%20et%20la%20lutte%20contre%20le%20racisme.md) | Ordonnance sur l'intégration des étrangers et la lutte contre le racisme |  | 2005-01-01 | 2005-01-01 |
