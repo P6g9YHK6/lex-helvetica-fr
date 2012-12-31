@@ -3,8 +3,8 @@ sr: "272"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20120101/fr"
-version_date: "2012-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20130101/fr"
+version_date: "2013-01-01"
 type: "Loi fédérale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (CPC)
 
-du 19 décembre 2008 (Etat le 1<sup>er</sup> janvier 2012)
+du 19 décembre 2008 (Etat le 1<sup>er</sup> janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -686,7 +686,9 @@ Incapacité de procéder
 
 <sup>1</sup> Si une partie est manifestement incapable de procéder elle-même, le tribunal peut l’inviter à commettre un représentant. Si la partie ne donne pas suite à cette injonction dans le délai imparti, le tribunal en désigne un.
 
-<sup>2</sup> Le tribunal avise l’autorité compétente lorsque des mesures tutélaires lui paraissent indiquées.
+<sup>2</sup> Le tribunal avise l’autorité compétente lorsque des mesures de protection lui paraissent indiquées.[^art_69-1]
+
+[^art_69-1]: Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635). 
 
 ## Chapitre 3 Consorité
 
@@ -971,8 +973,7 @@ Sûretés en garantie des dépens
 
 <sup>3</sup> Il n’y a pas lieu de fournir des sûretés:
 
-- a. dans la procédure simplifiée, à l’exception des affaires patrimoniales visées à l’art. 243, al. 1;
-- b. dans la procédure de divorce;
+- a. dans la procédure simplifiée, à l’exception des affaires patrimoniales visées à l’art. 243, al. 1; b. dans la procédure de divorce;
 - c. dans la procédure sommaire, à l’exception de la procédure applicable dans les cas clairs (art. 257).
 
 ### Art. 100 <a id="art-100"></a>
@@ -1070,8 +1071,7 @@ Répartition en cas de transaction
 
 <sup>2</sup> Les art. 106 à 108 sont applicables dans les cas suivants:
 
-- a. la transaction ne règle pas la répartition des frais;
-- b. elle défavorise de manière unilatérale la partie au bénéfice de l’assistance judiciaire.
+- a. la transaction ne règle pas la répartition des frais; b. elle défavorise de manière unilatérale la partie au bénéfice de l’assistance judiciaire.
 
 ### Art. 110 <a id="art-110"></a>
 
@@ -1630,12 +1630,15 @@ Droit de refus absolu
 
 - a. le conjoint d’une partie, son ex-conjoint ou la personne qui mène de fait une vie de couple avec elle;
 - b. la personne qui a des enfants communs avec une partie;
-- c. les parents et alliés en ligne directe d’une partie et, jusqu’au troisième degré, ses parents et alliés en ligne collatérale; d. les parents nourriciers, les enfants recueillis et les enfants élevés comme frères et sœurs d’une partie;
-- e. la personne désignée comme tuteur, conseil légal ou curateur d’une partie.
+- c. les parents et alliés en ligne directe d’une partie et, jusqu’au troisième degré, ses parents et alliés en ligne collatérale;
+- d. les parents nourriciers, les enfants recueillis et les enfants élevés comme frères et sœurs d’une partie;
+- e.[^art_165-1] la personne désignée comme tuteur, ou curateur d’une partie.
 
 <sup>2</sup> Le partenariat enregistré est assimilé au mariage.
 
 <sup>3</sup> Les demi-frères et les demi-sœurs sont assimilés aux frères et sœurs.
+
+[^art_165-1]: Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635). 
 
 ### Art. 166 <a id="art-166"></a>
 
@@ -1920,7 +1923,9 @@ Principe
 
 <sup>1</sup> Les tribunaux ont l’obligation de s’entraider.
 
-<sup>2</sup> Ils correspondent directement entre eux.
+<sup>2</sup> Ils correspondent directement entre eux[^art_194-1].
+
+[^art_194-1]: L’autorité judiciaire suisse territorialement compétente en matière de commissions rogatoires se trouve en ligne à l’adresse suivante: www.elorge.admin.ch 
 
 ### Art. 195 <a id="art-195"></a>
 
@@ -2540,10 +2545,11 @@ Code civil
 
 La procédure sommaire s’applique notamment dans les affaires suivantes:
 
-- a. droit des personnes: 1. exercice du droit de réponse (art. 28l CC[^art_249-1]),
-- 2. déclaration d’absence (art. 35 à 38 CC),
-- 3. modification d’une inscription dans les registres de l’état civil (art. 42 CC);
-- b. droit de la famille: fixation d’un délai pour la ratification des actes du pupille (art. 410 CC);
+- a.[^art_249-1] droit des personnes: 1. fixation du délai de ratification des actes du mineur ou de la personne sous curatelle de portée générale (art. 19a CC[^art_249-2]),
+- 2. exercice du droit de réponse (art. 28l CC),
+- 3. déclaration d’absence (art. 35 à 38 CC),
+- 4. modification d’une inscription dans les registres de l’état civil (art. 42 CC);
+- b. ...[^art_249-3]
 - c. droit des successions: 1. consignation d’un testament oral (art. 507 CC),
 - 2. dépôt de sûretés en cas de succession d’une personne déclarée absente (art. 546 CC),
 - 3. sursis au partage et mesures conservatoires visant à protéger les droits des cohéritiers d’un insolvable (art. 604, al. 2 et 3, CC);
@@ -2555,14 +2561,16 @@ La procédure sommaire s’applique notamment dans les affaires suivantes:
 - 6. fixation à l’usufruitier d’un délai pour la fourniture des sûretés et retrait de la possession (art. 760 et 762 CC),
 - 7. ordre de liquidation des dettes grevant des biens sujets à usufruit (art. 766 CC),
 - 8. mesures en faveur du créancier gagiste (art. 808, al. 1 et 2, et 809 à 811 CC),
-- 9.[^art_249-2] mesures relatives aux fonctions du fondé de pouvoir constitué à la création de la cédule hypothécaire (art. 850, al. 3, CC),
-- 10.[^art_249-3]annulation de la cédule hypothécaire (art. 856 et 865 CC),
+- 9.[^art_249-4] mesures relatives aux fonctions du fondé de pouvoir constitué à la création de la cédule hypothécaire (art. 850, al. 3, CC),
+- 10.[^art_249-5] annulation de la cédule hypothécaire (art. 856 et 865 CC),
 - 11. annotation de restrictions au droit d’aliéner et inscriptions provisoires en cas de contestation (art. 960, al. 1, ch. 1, 961, al. 1, ch. 1, et 966,
 - al. 2, CC).
 
-[^art_249-1]: RS 210 
-[^art_249-2]: Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015) 
-[^art_249-3]: Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015) 
+[^art_249-1]: Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635). 
+[^art_249-2]: RS 210 
+[^art_249-3]: Abrogée par le ch. 3 de l’annexe 2, avec effet au 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635). 
+[^art_249-4]: Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015) 
+[^art_249-5]: Nouvelle teneur selon le ch. II 3 de la LF du 11 déc. 2009 (Cédule hypothécaire de registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637; FF 2007 5015) 
 
 ### Art. 250 <a id="art-250"></a>
 
@@ -2577,9 +2585,9 @@ La procédure sommaire s’applique notamment dans les affaires suivantes:
 - 5. fixation d’un délai en cas d’inexécution d’un contrat (art. 107, al. 1[^art_250-2], CO),
 - 6. consignation du montant d’une créance dont la propriété est contestée (art. 168, al. 1, CO);
 - b. partie spéciale: 1. désignation de l’expert chargé de calculer la participation ou la provision du travailleur (art. 322a, al. 2, et 322c, al. 2, CO),
-- 2. fixation d’un délai pour la garantie des prétentions découlant des rapports de travail (art. 337a CO),
-- 3. fixation d’un délai en cas d’exécution imparfaite d’un contrat d’entreprise (art. 366, al. 2, CO),
-- 4. désignation d’un expert pour examen de l’ouvrage (art. 367 CO), 5. fixation d’un délai pour la publication d’une édition nouvelle d’une œuvre littéraire ou artistique (art. 383, al. 3, CO),
+- 2. fixation d’un délai pour la garantie des prétentions découlant des rapports de travail (art. 337a CO), 3. fixation d’un délai en cas d’exécution imparfaite d’un contrat d’entreprise (art. 366, al. 2, CO),
+- 4. désignation d’un expert pour examen de l’ouvrage (art. 367 CO),
+- 5. fixation d’un délai pour la publication d’une édition nouvelle d’une œuvre littéraire ou artistique (art. 383, al. 3, CO),
 - 6. restitution de l’objet d’un séquestre (art. 480 CO),
 - 7. couverture par gage d’une créance garantie par cautionnement solidaire (art. 496, al. 2, CO),
 - 8. suspension de la poursuite contre la caution moyennant sûretés (art. 501, al. 2, CO),
@@ -2599,9 +2607,7 @@ c. droit des sociétés: 1. retrait provisoire du pouvoir de représenter la soc
 - 11. désignation et révocation de l’organe de révision (art. 731b CO),
 - 12. consignation du montant de créances en cas de liquidation (art. 744, 770, 826, al. 2, et 913 CO),
 - 13. révocation des administrateurs et des contrôleurs de la société coopérative (art. 890, al. 2, CO);
-
-d. papiers-valeurs: 1. annulation de papiers-valeurs (art. 981 CO),
-
+- d. papiers-valeurs: 1. annulation de papiers-valeurs (art. 981 CO),
 - 2. interdiction de payer une lettre de change et consignation du montant de la lettre de change (art. 1072 CO),
 - 3. extinction des pouvoirs conférés par l’assemblée des créanciers au représentant de la communauté d’un emprunt par obligations (art. 1162,
 - al. 4, CO),
@@ -2648,8 +2654,7 @@ Moyens de preuve
 
 <sup>2</sup> D’autres moyens de preuve sont admissibles dans les cas suivants:
 
-- a. leur administration ne retarde pas sensiblement la procédure;
-- b. le but de la procédure l’exige;
+- a. leur administration ne retarde pas sensiblement la procédure; b. le but de la procédure l’exige;
 - c. le tribunal établit les faits d’office.
 
 ### Art. 255 <a id="art-255"></a>
@@ -3108,12 +3113,14 @@ Représentation de l’enfant
 <sup>2</sup> Le tribunal examine s’il doit instituer une curatelle, en particulier dans les cas suivants:
 
 - a. les parents déposent des conclusions différentes relatives à l’attribution de l’autorité parentale ou du droit de garde ou à des questions importantes concernant leurs relations personnelles avec l’enfant;
-- b. l’autorité tutélaire ou l’un des parents le requièrent;
+- b.[^art_299-1] l’autorité de protection de l’enfant ou le père ou la mère le requièrent;
 - c. le tribunal, sur la base de l’audition des parents ou de l’enfant ou pour d’autres raisons:
 - 1. doute sérieusement du bien-fondé des conclusions communes des parents concernant l’attribution de l’autorité parentale ou du droit de garde ou la façon dont les relations personnelles sont réglées,
 - 2. envisage d’ordonner une mesure de protection de l’enfant.
 
 <sup>3</sup> Sur demande de l’enfant capable de discernement, le tribunal désigne un représentant. L’enfant peut former un recours contre le rejet de sa demande.
+
+[^art_299-1]: Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635). 
 
 ### Art. 300 <a id="art-300"></a>
 
@@ -3164,7 +3171,8 @@ Mesures provisionnelles
 
 <sup>2</sup> Lorsque la demande d’aliments est introduite avec l’action en paternité, le défendeur doit, sur requête du demandeur:
 
-- a. consigner les frais d’accouchement et des contributions équitables pour l’entretien de la mère et de l’enfant, lorsque la paternité est vraisemblable; b. contribuer de manière équitable à l’entretien de l’enfant, lorsque la paternité est présumée et que cette présomption n’est pas infirmée par les preuves immédiatement disponibles.
+- a. consigner les frais d’accouchement et des contributions équitables pour l’entretien de la mère et de l’enfant, lorsque la paternité est vraisemblable;
+- b. contribuer de manière équitable à l’entretien de l’enfant, lorsque la paternité est présumée et que cette présomption n’est pas infirmée par les preuves immédiatement disponibles.
 
 ### Art. 304 <a id="art-304"></a>
 
@@ -3227,8 +3235,7 @@ L’appel n’est pas recevable:[^art_309-1]
 - 2. la recevabilité d’une opposition tardive (art. 77 LP),
 - 3. la mainlevée (art. 80 à 84 LP),
 - 4. l’annulation ou la suspension de la poursuite (art. 85 LP),
-- 5. la recevabilité de l’opposition dans la poursuite pour effet de change (art. 185 LP),
-- 6.[^art_309-3] le séquestre (art. 272 et 278 LP),
+- 5. la recevabilité de l’opposition dans la poursuite pour effet de change (art. 185 LP), 6.[^art_309-3] le séquestre (art. 272 et 278 LP),
 - 7.[^art_309-4] les décisions pour lesquelles le tribunal de la faillite ou du concordat est compétent selon la LP.
 
 [^art_309-1]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
@@ -3624,7 +3631,8 @@ Dommages-intérêts et prestation en argent
 
 <sup>1</sup> La partie qui a obtenu gain de cause peut exiger:
 
-- a. des dommages-intérêts, si la partie succombante n’exécute pas les mesures prescrites par le tribunal; b. la conversion de la prestation due en une prestation en argent.
+- a. des dommages-intérêts, si la partie succombante n’exécute pas les mesures prescrites par le tribunal;
+- b. la conversion de la prestation due en une prestation en argent.
 
 <sup>2</sup> Le tribunal de l’exécution détermine le montant de la prestation en argent.
 
@@ -3661,8 +3669,8 @@ Ne sont pas directement exécutoires les titres relatifs à des prestations:
 - e. découlant de contrats conclus avec des consommateurs (art. 32).
 
 [^art_348-1]: RS 151.1 
-[^art_348-2]: RS 822.14 
-[^art_348-3]: RS 823.11 
+[^art_348-2]: RS 822.14
+[^art_348-3]: RS 823.11
 
 ### Art. 349 <a id="art-349"></a>
 
@@ -3670,7 +3678,7 @@ Titre portant sur une prestation en argent
 
 Le titre exécutoire portant sur une prestation en argent vaut titre de mainlevée définitive au sens des art. 80 et 81 LP[^art_349-1].
 
-[^art_349-1]: RS 281.1 
+[^art_349-1]: RS 281.1
 
 ### Art. 350 <a id="art-350"></a>
 
@@ -3704,7 +3712,7 @@ Champ d’application
 
 <sup>2</sup> Les parties peuvent, par une déclaration expresse dans la convention d’arbitrage ou dans une convention conclue ultérieurement, exclure l’application du présent titre et convenir que les dispositions du chapitre 12 de la LDIP sont applicables. La déclaration est soumise à la forme prévue à l’art. 358.
 
-[^art_353-1]: RS 291 
+[^art_353-1]: RS 291
 
 ### Art. 354 <a id="art-354"></a>
 
@@ -3957,8 +3965,7 @@ Consorité, cumul d’actions et participation de tiers
 
 <sup>1</sup> La procédure d’arbitrage peut être introduite par ou contre des consorts aux conditions suivantes:
 
-- a. toutes les parties sont liées entre elles par une ou plusieurs conventions d’arbitrage concordantes;
-- b. les prétentions élevées par ou contre elles sont identiques ou connexes.
+- a. toutes les parties sont liées entre elles par une ou plusieurs conventions d’arbitrage concordantes; b. les prétentions élevées par ou contre elles sont identiques ou connexes.
 
 <sup>2</sup> Les prétentions connexes entre les mêmes parties peuvent être jointes dans un même arbitrage pour autant qu’elles fassent l’objet de conventions d’arbitrage concordantes entre ces parties.
 
@@ -4085,7 +4092,7 @@ Recours au Tribunal fédéral
 
 <sup>2</sup> La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral[^art_389-1] sauf disposition contraire du présent chapitre.
 
-[^art_389-1]: RS 173.110 
+[^art_389-1]: RS 173.110
 
 ### Art. 390 <a id="art-390"></a>
 
@@ -4159,7 +4166,7 @@ Motifs de révision
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
-[^art_396-1]: RS 0.101 
+[^art_396-1]: RS 0.101
 
 ### Art. 397 <a id="art-397"></a>
 
@@ -4312,37 +4319,10 @@ Quel que soit l’ordre dans lequel le CPC et la nouvelle LRCN[^2_coordination_d
 
 Quel que soit l’ordre dans lequel le CPC et la modification du CC du 19 décembre 2008 (Protection de l’adulte, droit des personnes et droit de la filiation)[^3_coordination_du_code_de_procédure_civi-1] entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, le CPC est modifié comme suit:
 
-Art. 69, al. 2
+…[^3_coordination_du_code_de_procédure_civi-2]
 
-<sup>2</sup> Le tribunal avise l’autorité compétente lorsque des mesures de protection lui paraissent indiquées.
-
-Art. 160, al. 2, 1<sup>re</sup> phrase
-
-Ne concerne que le texte allemand.
-
-Art. 165, al. 1, let. e
-
-<sup>1</sup> Ont le droit de refuser de collaborer:
-
-- e. la personne désignée comme tuteur ou curateur d’une partie.
-
-Art. 249, let. a et b
-
-La procédure sommaire s’applique notamment dans les affaires suivantes:
-
-- a. droit des personnes: 1. fixation du délai de ratification des actes du mineur ou de la personne sous curatelle de portée générale (art. 19a CC),
-- 2. exercice du droit de réponse (art. 28l CC),
-- 3. déclaration d’absence (art. 35 à 38 CC),
-- 4. modification d’une inscription dans les registres de l’état civil (art. 42 CC);
-- b. abrogée
-
-Art. 299, al. 2, let. b
-
-<sup>2</sup> Le tribunal examine s’il doit instituer une curatelle, en particulier dans les cas suivants:
-
-- b. l’autorité de protection de l’enfant ou le père ou la mère le requièrent;
-
-[^3_coordination_du_code_de_procédure_civi-1]: RS 210; FF 2009 139
+[^3_coordination_du_code_de_procédure_civi-1]: RS 210
+[^3_coordination_du_code_de_procédure_civi-2]: Les mod. peuvent être consultées au RO 2010 1739.
 
 ## Table des matières
 
@@ -5172,9 +5152,9 @@ Avis de l’instance précédente ..............................................
 
 Effet suspensif ............................................................................ Art. 325
 
-Conclusions, allégations de faits et preuves nouvelles ............... Art. 326
+Conclusions, allégations de faits et preuves nouvelles ............... Art. 326 Procédure et décision ................................................................. Art. 327
 
-Procédure et décision .................................................................. Art. 327 Constatation de la force exécutoire selon la Convention de Lugano ..................................................................................... Art. 327a
+Constatation de la force exécutoire selon la Convention de Lugano ..................................................................................... Art. 327a
 
 ## Chapitre 3 Révision
 
