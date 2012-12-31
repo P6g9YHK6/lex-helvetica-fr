@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [313.0](313.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20droit%20p%C3%A9nal%20administratif%20%28DPA%29.md) | Loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA) | DPA | 1975-01-01 | 2011-01-01 ([RO 2010 1573](https://fedlex.data.admin.ch/eli/oc/2010/226)) |
+| [313.0](313.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20droit%20p%C3%A9nal%20administratif%20%28DPA%29.md) | Loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA) | DPA | 1975-01-01 | 2013-01-01 ([RO 2011 725](https://fedlex.data.admin.ch/eli/oc/2011/114)) |
 | [313.041](313.041%20Ordonnance%20relative%20au%20syst%C3%A8me%20d%27information%20de%20l%27Administration%20f%C3%A9d%C3%A9rale%20des%20douanes%20en%20mati%C3%A8re%E2%80%A6.md) | Ordonnance du 6 mars 2000 relative au système d'information de l'Administration fédérale des douanes en matière d'affaires pénales |  | 2000-04-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
 | [313.32](313.32%20Ordonnance%20sur%20les%20frais%20et%20indemnit%C3%A9s%20en%20proc%C3%A9dure%20p%C3%A9nale%20administrative.md) | Ordonnance du 25 novembre 1974 sur les frais et indemnités en procédure pénale administrative |  | 1975-01-01 | 2004-04-01 ([RO 2003 3669](https://fedlex.data.admin.ch/eli/oc/2003/518)) |
