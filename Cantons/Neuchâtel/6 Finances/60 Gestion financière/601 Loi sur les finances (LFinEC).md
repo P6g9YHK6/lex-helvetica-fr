@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2007-01-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er janvier 2007
+### 1er janvier 2013
 
 ### Champ d'application
 
@@ -103,6 +103,16 @@ Les lois et les décrets qui entraînent des dépenses sont soumis au vote du pe
 <sup>2</sup> Les biens qui ne sont plus utilisés à des fins d'utilité publique sont transférés du patrimoine administratif dans le patrimoine financier à leur valeur résiduelle.
 
 <sup>3</sup> La vente de biens à des tiers est effectuée à leur valeur marchande, sauf si un intérêt public manifeste exige le contraire.
+
+### Vente de biens immobiliers
+
+#### Art. 8a[^art_8a-1] <a id="art-8a"></a>
+
+<sup>1</sup> Le Conseil d'Etat consulte la commission de gestion et des finances du Grand Conseil avant toute vente d'un bien immobilier du patrimoine financier dont la valeur marchande est supérieure à 400.000 francs.
+
+<sup>2</sup> Il la renseigne périodiquement sur les ventes de biens immobiliers du patrimoine financier d'une valeur marchande égale ou inférieure à 400.000 francs.
+
+[^art_8a-1]: Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2013
 
 ### Fonds spéciaux
 
@@ -233,8 +243,6 @@ En vue d'obtenir une facturation plus précise à l'égard des tiers et des fond
 
 Le budget de fonctionnement comprend les charges (dépenses courantes, attributions aux fonds spéciaux et amortissements) et les revenus destinés à leur couverture.
 
-### Budget des investissements
-
 #### Art. 23 <a id="art-23"></a>
 
 Le budget des investissements comprend les dépenses et les recettes pour la constitution de biens durables appartenant au patrimoine administratif.
@@ -298,6 +306,8 @@ Les crédits non utilisés sont périmés à la fin de l'exercice budgétaire.
 <sup>3</sup> Le Grand Conseil approuve le compte administratif et le bilan et donne décharge au Conseil d'Etat.
 
 [^art_28-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 5 novembre 2002 (FO 2002 N° 86) 
+
+### Excédent de dépenses
 
 #### Art. 29[^art_29-1] <a id="art-29"></a>
 
@@ -499,8 +509,6 @@ Le Département de la justice, de la sécurité et des finances a notamment les 
 
 [^art_48-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
 
-### Critères de contrôle
-
 #### Art. 49[^art_49-1] <a id="art-49"></a>
 
 [^art_49-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
@@ -528,6 +536,8 @@ Le Département de la justice, de la sécurité et des finances a notamment les 
 #### Art. 53[^art_53-1] <a id="art-53"></a>
 
 [^art_53-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+
+### Rapports de contrôle
 
 #### Art. 54[^art_54-1] <a id="art-54"></a>
 
@@ -637,7 +647,9 @@ Loi promulguée par le Conseil d'Etat le 22 décembre 1980, avec effet immédiat
 
 ### Loi sur les finances
 
-## Titre premier Article
+Article
+
+## Titre premier
 
 ### Dispositions générales
 
@@ -665,7 +677,7 @@ Loi promulguée par le Conseil d'Etat le 22 décembre 1980, avec effet immédiat
 
 ### Organe administratif de contrôle
 
-Abrogés ................................................................................................. 48 à 57
+Abrogés  ............................................................................................... 48 à 57
 
 ## Titre VIII
 
