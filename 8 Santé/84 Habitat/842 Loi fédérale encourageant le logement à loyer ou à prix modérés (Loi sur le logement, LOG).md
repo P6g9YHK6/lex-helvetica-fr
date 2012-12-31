@@ -3,28 +3,28 @@ sr: "842"
 title: "Loi fédérale du 21 mars 2003 encourageant le logement à loyer ou à prix modérés (Loi sur le logement, LOG)"
 short: "LOG"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/423"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/423/20130101/fr"
+version_date: "2013-01-01"
 type: "Loi fédérale"
 adopted: "2003-03-21"
 in_force_since: "2003-10-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Loi fédérale encourageant le logement à loyer ou à prix modérés 
+# Loi fédérale encourageant le logement à loyer ou à prix modérés
 
-## (Loi sur le logement, LOG)
+(Loi sur le logement, LOG)
 
-du 21 mars 2003 (Etat le 13    juin 2006)
+du 21 mars 2003 (État le 1<sup>er</sup> janvier 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 108 de la Constitution[^loi_sur_le_logement_log-1], vu le message du Conseil fédéral du 27 février 2002[^loi_sur_le_logement_log-2],
+vu l’art. 108 de la Constitution[^preamble-1], vu le message du Conseil fédéral du 27 février 2002[^preamble-2],
 
 arrête:
 
-[^loi_sur_le_logement_log-1]: RS 101 
-[^loi_sur_le_logement_log-2]: FF 2002 2649 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2002** 2649](https://fedlex.data.admin.ch/eli/fga/2002/399)
 
 ## Section 1 Dispositions générales
 
@@ -67,7 +67,9 @@ Les mesures d’encouragement sont régies par les principes suivants:
 
 <sup>1</sup> Les aides fédérales sont accordées dans la limite des crédits ouverts en fonction du besoin avéré en logements à loyer ou à prix modérés.
 
-<sup>2</sup> Le département fédéral de l’économie (département) peut fixer des priorités en fonction des exigences du marché du logement.
+<sup>2</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^art_6-1] peut fixer des priorités en fonction des exigences du marché du logement.
+
+[^art_6-1]: Nouvelle expression selon le ch. I 24 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)). Il a été tenu compte de cette mod. dans tout le texte.
 
 ### Art. 7 Rénovation de logements existants <a id="art-7"></a>
 
@@ -85,7 +87,7 @@ Le Conseil fédéral fixe les conditions auxquelles l’aide fédérale est acco
 
 <sup>2</sup> Les sanctions de droit administratif prévues à l’art. 40 de la loi du 5 octobre 1990 sur les subventions s’appliquent aux infractions à l’obligation de fournir des renseignements.
 
-[^art_9-1]: RS 616.1 
+[^art_9-1]: [RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
 ## Section 2 Logements à loyer modéré
 
@@ -100,9 +102,7 @@ Les instruments mis en œuvre au titre des mesures d’encouragement sont:
 - a. les prêts sans intérêt ou à taux préférentiel;
 - b. les cautionnements.
 
-### Art. 12[^art_12-1] <a id="art-12"></a>
-
-Prêts sans intérêt ou à taux préférentiel
+### Art. 12[^art_12-1] Prêts sans intérêt ou à taux préférentiel <a id="art-12"></a>
 
 <sup>1</sup> L’office peut accorder des prêts aux propriétaires de logements locatifs et aux titulaires d’un droit de superficie sur des logements locatifs si:
 
@@ -125,7 +125,7 @@ Prêts sans intérêt ou à taux préférentiel
 
 <sup>5</sup> Ils doivent être amortis.
 
-[^art_12-1]: L’application de cet art. est suspendue jusqu’au 31 décembre 2008 avec effet au 1er janv. 2005 selon le ch. I 14 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003 (RO 2004 1633 1647; FF 2003 5091). 
+[^art_12-1]: L’application de cet art. est suspendue jusqu’au 31 déc. 2008 avec effet au 1<sup>er</sup> janv. 2005 selon le ch. I 14 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003 ([RO **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [FF **2003** 5091](https://fedlex.data.admin.ch/eli/fga/2003/887)).
 
 ### Art. 13 Frais accessoires <a id="art-13"></a>
 
@@ -147,7 +147,7 @@ Les propriétaires et les titulaires d’un droit de superficie sont tenus de r�
 
 <sup>2</sup> L’office fixe les montants forfaitaires.
 
-<sup>3</sup> Pour les logements existants, il est tenu compte de l’importance de la rénovation. Les limites maximales sont fixées en fonction des montants forfaitaires, conformément à l’al. 1.
+<sup>3</sup> Pour les logements existants, il est tenu compte de l’importance de la rénovation. Les limites maximales sont fixées en fonction des montants forfaitaires, confor-mément à l’al. 1.
 
 ### Art. 17 Détermination de la réduction d’intérêts <a id="art-17"></a>
 
@@ -196,9 +196,7 @@ Les instruments mis en œuvre au titre des mesures d’encouragement sont:
 - a. les prêts sans intérêt ou à taux préférentiel;
 - b. les arrière-cautionnements.
 
-### Art. 24[^art_24-1] <a id="art-24"></a>
-
-Prêts sans intérêt ou à taux préférentiel
+### Art. 24[^art_24-1] Prêts sans intérêt ou à taux préférentiel <a id="art-24"></a>
 
 <sup>1</sup> L’office peut accorder des prêts garantis par gage immobilier pour des logements en propriété.
 
@@ -208,7 +206,7 @@ Prêts sans intérêt ou à taux préférentiel
 
 <sup>4</sup> L’office fixe les montants forfaitaires.
 
-[^art_24-1]: L’application de cet art. est suspendue jusqu’au 31 décembre 2008 avec effet au 1er janv. 2005 selon le ch. I 14 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003 (RO 2004 1633 1647; FF 2003 5091). 
+[^art_24-1]: L’application de cet art. est suspendue jusqu’au 31 déc. 2008 avec effet au 1<sup>er</sup> janv. 2005 selon le ch. I 14 de la LF du 19 déc. 2003 sur le programme d’allégement budgétaire 2003 ([RO **2004** 1633](https://fedlex.data.admin.ch/eli/oc/2004/200); [FF **2003** 5091](https://fedlex.data.admin.ch/eli/fga/2003/887)).
 
 ### Art. 25 Détermination de la réduction d’intérêts <a id="art-25"></a>
 
@@ -270,7 +268,7 @@ Prêts sans intérêt ou à taux préférentiel
 
 La réalisation forcée d’un logement en propriété faisant l’objet d’un prêt ou d’un arrière-cautionnement met fin à l’aide fédérale.
 
-## Section 4 Organisations œuvrant à la construction de logements d’utilité publique 
+## Section 4 Organisations œuvrant à la construction de logements d’utilité publique
 
 ### Art. 33 Principe <a id="art-33"></a>
 
@@ -338,7 +336,7 @@ L’encouragement de l’activité d’une organisation œuvrant à la construct
 
 ### Art. 42 Obligation de fournir des renseignements <a id="art-42"></a>
 
-<sup>1</sup> Pour autant que la recherche l’exige et qu’aucun intérêt privé ou public prépondérant ne s’y oppose, les personnes physiques et morales de droit privé ou de droit public sont tenues de fournir gratuitement et dans des délais raisonnables des renseignements véridiques.
+<sup>1</sup> Pour autant que la recherche l’exige et qu’aucun intérêt privé ou public prépon-dérant ne s’y oppose, les personnes physiques et morales de droit privé ou de droit public sont tenues de fournir gratuitement et dans des délais raisonnables des renseignements véridiques.
 
 <sup>2</sup> L’office veille à ce que la collecte d’informations entraîne le moins de contraintes possible pour les personnes soumises à l’obligation de renseigner.
 
@@ -348,8 +346,8 @@ L’encouragement de l’activité d’une organisation œuvrant à la construct
 
 L’Assemblée fédérale adopte par arrêté fédéral simple les crédits d’engagement limités dans le temps qui visent à garantir:
 
-- a. les prêts sans intérêt ou à taux préférentiel visés aux art. 11, let. a,  23, let. a, et 34, let. c, ainsi que les participations au capital visées à l’art. 34, let. d;
-- b. les cautionnements et arrière-cautionnements visés aux art. 11, let. b,  23, let. b, et 34, let. a et b.
+- a. les prêts sans intérêt ou à taux préférentiel visés aux art. 11, let. a, 23, let. a, et 34, let. c, ainsi que les participations au capital visées à l’art. 34, let. d;
+- b. les cautionnements et arrière-cautionnements visés aux art. 11, let. b, 23, let. b, et 34, let. a et b.
 
 ### Art. 44 Emoluments <a id="art-44"></a>
 
@@ -386,7 +384,7 @@ L’Assemblée fédérale adopte par arrêté fédéral simple les crédits d’
 
 ### Art. 48 Evaluation <a id="art-48"></a>
 
-Le Conseil fédéral veille à ce que les mesures prises en vertu de la présente loi fassent l’objet d’une évaluation scientifique. Une fois celle-ci achevée, le département présente un rapport au Conseil fédéral et lui soumet des propositions pour la suite des travaux.
+Le Conseil fédéral veille à ce que les mesures prises en vertu de la présente loi fassent l’objet d’une évaluation scientifique. Une fois celle-ci achevée, le DEFR présente un rapport au Conseil fédéral et lui soumet des propositions pour la suite des travaux.
 
 ### Art. 49 Commission fédérale du logement <a id="art-49"></a>
 
@@ -397,7 +395,7 @@ Le Conseil fédéral veille à ce que les mesures prises en vertu de la présent
 - a. conseille le Conseil fédéral sur les questions relatives au logement;
 - b. observe les effets de la présente loi;
 - c. observe l’évolution du marché du logement;
-- d. soumet au Conseil fédéral et au département des propositions de modification de la loi ou des mesures d’exécution.
+- d. soumet au Conseil fédéral et au DEFR des propositions de modification de la loi ou des mesures d’exécution.
 
 <sup>3</sup> Le secrétariat de la commission est assuré par l’office.
 
@@ -417,13 +415,13 @@ Le Conseil fédéral veille à ce que les mesures prises en vertu de la présent
 
 <sup>2</sup> Les personnes coupables d’une infraction visée à l’al. 1 ou aux art. 37 et 38 de la loi du 5 octobre 1990 sur les subventions[^art_51-1] peuvent être exclues des aides fédérales accordées en vertu de la présente loi ou d’autres dispositions, ou encore écartées de l’adjudication de travaux de la Confédération.
 
-[^art_51-1]: RS 616.1 
+[^art_51-1]: [RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
 ### Art. 52 Dispositions pénales <a id="art-52"></a>
 
 Les art. 37 à 39 de la loi du 5 octobre 1990 sur les subventions[^art_52-1] s’appliquent aux délits, à l’obtention frauduleuse d’un avantage et aux poursuites pénales.
 
-[^art_52-1]: RS 616.1 
+[^art_52-1]: [RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
 ### Art. 53 Mesures extraordinaires <a id="art-53"></a>
 
@@ -441,13 +439,13 @@ Lorsque le bénéficiaire de l’aide fédérale n’est plus en mesure d’hono
 
 <sup>4</sup> Les autorités de conciliation prévues par le code des obligations[^art_54-1] sont compétentes pour contrôler les frais accessoires.
 
-[^art_54-1]: RS 220 
+[^art_54-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ### Art. 55 Traitement des demandes par des tiers mandatés <a id="art-55"></a>
 
 Si les demandes visées aux art. 24, 26, 36 et 37 sont traitées par des tiers mandatés, la procédure est régie par les dispositions de la loi du 5 octobre 1990 sur les subventions[^art_55-1].
 
-[^art_55-1]: RS 616.1 
+[^art_55-1]: [RS **616.1**](https://fedlex.data.admin.ch/eli/cc/1991/857_857_857)
 
 ### Art. 56 Voies de droit <a id="art-56"></a>
 
@@ -457,11 +455,11 @@ Si les demandes visées aux art. 24, 26, 36 et 37 sont traitées par des tiers m
 
 <sup>3</sup> Pour le reste, les dispositions générales de la procédure fédérale s’appliquent.
 
-[^art_56-1]: Abrogé par le ch. 116 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32). 
+[^art_56-1]: Abrogé par le ch. 116 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au 1<sup>er</sup> janv. 2007 ([RO **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### Art. 57[^art_57-1] <a id="art-57"></a>
 
-[^art_57-1]: Abrogé par le ch. 116 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32). 
+[^art_57-1]: Abrogé par le ch. 116 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au 1<sup>er</sup> janv. 2007 ([RO **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352), [1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ## Section 9 Dispositions finales
 
@@ -472,8 +470,8 @@ Sont abrogés:
 - 1. la loi fédérale du 19 mars 1965 concernant l’encouragement à la construction de logements[^art_58-1];
 - 2. l’arrêté fédéral du 11 mars 1971 relatif à de nouvelles mesures visant à encourager la construction de logements[^art_58-2].
 
-[^art_58-1]: [RO 1966 449, 1970 891, 1973 448 1116, 1977 2249 ch. I 622, 1991 362 ch. 2 415, 1992 288 annexe ch. 40] 
-[^art_58-2]: [RO 1971 348] 
+[^art_58-1]: [[RO **1966** 449](https://fedlex.data.admin.ch/eli/oc/1966/433_449_449); [**1970** 891](https://fedlex.data.admin.ch/eli/oc/1970/891_891_891); [**1973** 448](https://fedlex.data.admin.ch/eli/oc/1973/448_448_448), [1116](https://fedlex.data.admin.ch/eli/oc/1973/1116_1116_1115); [**1977** 2249](https://fedlex.data.admin.ch/eli/oc/1977/2249_2249_2249)ch. I 622; [**1991** 362](https://fedlex.data.admin.ch/eli/oc/1991/362_362_362)ch. 2, 415; [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 40]
+[^art_58-2]: [[RO **1971** 348](https://fedlex.data.admin.ch/eli/oc/1971/347_348_348)]
 
 ### Art. 59 Dispositions transitoires <a id="art-59"></a>
 
@@ -493,13 +491,13 @@ Sont abrogés:
 - b. les autres créanciers impliqués déclarent un abandon de créance substantiel;
 - c. le propriétaire investit de nouveaux moyens pour le financement.
 
-[^art_59-1]: RS 843 
+[^art_59-1]: [RS **843**](https://fedlex.data.admin.ch/eli/cc/1975/498_498_498)
 
 ### Art. 60 Prêts accordés en vertu de l’ancien droit <a id="art-60"></a>
 
 Dès l’entrée en vigueur de la présente loi, l’office gère les prêts accordés conformément à l’arrêté fédéral du 7 octobre 1947 tendant à encourager la construction de logements pour le personnel de la Confédération[^art_60-1].
 
-[^art_60-1]: [RS 10 936; RO 1958 93. FF 1994 III 884 ch. I 1] 
+[^art_60-1]: [RS **10** 936; [RO **1958** 93](https://fedlex.data.admin.ch/eli/oc/1958/93_93_97). [FF **1994** III 884](https://fedlex.data.admin.ch/eli/fga/1994/3_895_884_821)ch. I 1]
 
 ### Art. 61 Référendum et entrée en vigueur <a id="art-61"></a>
 
@@ -507,6 +505,6 @@ Dès l’entrée en vigueur de la présente loi, l’office gère les prêts acc
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er octobre 200316
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2003[^art_61-1]
 
-<sup>16</sup> ACF du 19 août 2003 (RO 2003 3096). 
+[^art_61-1]: ACF du 19 août 2003
