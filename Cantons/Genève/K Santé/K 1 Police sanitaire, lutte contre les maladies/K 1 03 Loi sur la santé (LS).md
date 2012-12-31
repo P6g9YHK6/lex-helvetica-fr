@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2012-01-01"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ Tableau historique
 
 du 7 avril 2006
 
-(Entrée en vigueur : 1 er septembre 2006)
+(Entrée en vigueur : 1er septembre 2006)
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
@@ -180,7 +180,7 @@ L’Etat soutient les mesures d’information et d’éducation sexuelles ainsi 
 
 ### Art. 30 Plan cantonal d’accès aux soins <a id="art-30"></a>
 
-1 Le plan cantonal d’accès aux soins comprend l’organisation du réseau de soins stationnaires et ambulatoires en veillant à une couverture des soins conforme aux besoins de la population, tant sur le plan quantitatif que qualitatif. 2 Le plan cantonal d’accès aux soins a pour but de garantir l’accès aux soins pour tous. A cet effet, il établit les bases d’une collaboration et d’une coordination des prestataires de soins publics et privés. 3 Le plan cantonal stationnaire comprend l’organisation du réseau de soins stationnaires, les mandats de prestations de chaque établissement et les collaborations intercantonales et régionales, conformément à l’art. 39 de la loi fédérale sur l’assurance-maladie, du 18 mars 1994 (LAMal). 4 Le plan cantonal ambulatoire vise à assurer une couverture des soins ambulatoires conforme aux besoins de la population.
+1 Le plan cantonal d’accès aux soins comprend l’organisation du réseau de soins stationnaires et ambulatoires en veillant à une couverture des soins conforme aux besoins de la population, tant sur le plan quantitatif que qualitatif. 2 Le plan cantonal d’accès aux soins a pour but de garantir l’accès aux soins pour tous. A cet effet, il établit les bases d’une collaboration et d’une coordination des prestataires de soins publics et privés. 3 Le plan cantonal stationnaire comprend l’organisation du réseau de soins stationnaires, les mandats de prestations de chaque établissement et les collaborations intercantonales et régionales, conformément à l’article 39 de la loi fédérale sur l’assurance-maladie, du 18 mars 1994. 4 Le plan cantonal ambulatoire vise à assurer une couverture des soins ambulatoires conforme aux besoins de la population.
 
 ### Art. 31 Statistiques et autres moyens de mesures <a id="art-31"></a>
 
@@ -202,9 +202,9 @@ L’Etat soutient les mesures d’information et d’éducation sexuelles ainsi 
 
 Le présent chapitre règle les relations entre patients, professionnels de la santé et institutions de santé lors de soins prodigués tant dans le secteur public que dans le secteur privé.
 
-#### Art. 35 Admission des patients dans les institutions de santé <a id="art-35"></a>
+#### Art. 35(11) Admission des patients dans les institutions de santé <a id="art-35"></a>
 
-1 Nul ne peut être admis contre son gré dans une institution de santé, sauf sur la base d’une décision de privation de liberté à des fins d’assistance ou d’une mesure thérapeutique ou d’internement selon le code pénal suisse. 2 La privation de liberté à des fins d’assistance est réglée par le code civil et par la loi concernant la privation de liberté à des fins d'assistance, du 7 avril 2006. L’admission des personnes faisant l’objet d’une mesure thérapeutique ou d’un internement est régie par le code pénal suisse et la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009(8).
+1 Nul ne peut être admis contre son gré dans une institution de santé, sauf sur la base d'une décision de placement à des fins d'assistance ou d'une mesure thérapeutique ou d'internement selon le code pénal suisse. 2 Le placement à des fins d'assistance est réglé par le code civil suisse et la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. L'admission des personnes faisant l'objet d'une mesure thérapeutique ou d'un internement est régie par le code pénal suisse et la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 27 août 2009.
 
 #### Art. 36 Sortie d’une institution de santé <a id="art-36"></a>
 
@@ -216,7 +216,7 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 #### Art. 38 Accompagnement des patients en institution de santé <a id="art-38"></a>
 
-1 Le patient suivi par une institution de santé a droit à une assistance et à des conseils. Il a droit en particulier au soutien de ses proches. 2 Le patient séjournant dans une institution de santé a le droit de demander un accompagnement par un représentant d’organisme ou une personne reconnue à cette fin par le département. Il a également droit à cet accompagnement pendant la durée de toutes les procédures découlant de la présente loi ou de la loi sur la privation de liberté à des fins d'assistance, du 7 avril 2006. 3 Les institutions tiennent à disposition des patients une liste des organismes et individus admis à accompagner les patients.
+1 Le patient suivi par une institution de santé a droit à une assistance et à des conseils. Il a droit en particulier au soutien de ses proches. 2 Le patient séjournant dans une institution de santé a le droit de demander un accompagnement par un représentant d'organisme ou une personne reconnue à cette fin par le département. Il a également droit à cet accompagnement pendant la durée de toutes les procédures découlant de la présente loi ou des dispositions du code civil suisse relatives au placement à des fins d'assistance.(11) 3 Les institutions tiennent à disposition des patients une liste des organismes et individus admis à accompagner les patients.
 
 #### Art. 39 Accompagnement des patients en fin de vie <a id="art-39"></a>
 
@@ -258,30 +258,30 @@ Toute personne a droit aux soins qu’exige son état de santé à toutes les é
 
 1 Aucun soin ne peut être fourni sans le consentement libre et éclairé du patient capable de discernement, qu’il soit majeur ou mineur. 2 Le patient peut retirer son consentement en tout temps.
 
-#### Art. 47 Choix libre et éclairé – Directives anticipées <a id="art-47"></a>
+#### Art. 47(11) Directives anticipées <a id="art-47"></a>
 
-Principes 1 Toute personne informée, capable de discernement, peut rédiger des directives anticipées sur le type de soins qu’elle désire recevoir ou non dans des situations données où elle ne serait plus en mesure d’exprimer sa volonté. 2 De même, toute personne peut par avance désigner un représentant thérapeutique pour prendre en son nom les décisions de soins si elle venait à perdre le discernement. Le représentant thérapeutique choisi doit alors recevoir les informations nécessaires conformément à l’article 45 et pouvoir accéder au dossier du patient aux conditions de l’article 55 de la présente loi. 3 Les directives anticipées peuvent être modifiées ou annulées à tout moment par leur auteur.
+1 Toute personne capable de discernement peut déterminer, dans des directives anticipées, les traitements médicaux auxquels elle consent ou non au cas où elle deviendrait incapable de discernement. 2 Elle peut également désigner une personne physique qui sera appelée à s'entretenir avec le médecin sur les soins à lui administrer et à décider en son nom au cas où elle deviendrait incapable de discernement. Elle peut donner des instructions à cette personne. 3 Les dispositions du code civil suisse sur les directives anticipées du patient s'appliquent pour le surplus.
 
-#### Art. 48 Choix libre et éclairé – Directives anticipées <a id="art-48"></a>
+#### Art. 48(11) Représentation dans le domaine médical <a id="art-48"></a>
 
-Effets 1 Le professionnel de la santé doit respecter la volonté que le patient a exprimée dans des directives anticipées, pour autant que ce dernier se trouve dans une situation qu’elles prévoient. 2 Lorsque le professionnel de la santé a des raisons de penser que les directives anticipées ne correspondent plus à la volonté actuelle du patient ou qu’il existe un conflit d’intérêt entre le patient et le représentant qu’il a désigné, il doit saisir l’autorité tutélaire.
+1 Lorsqu'une personne incapable de discernement doit recevoir des soins médicaux sur lesquels elle ne s'est pas déterminée dans des directives anticipées, le médecin traitant établit le traitement avec la personne habilitée à la représenter dans le domaine médical. 2 Les personnes habilitées à représenter la personne incapable de discernement dans le domaine médical sont celles désignées par le code civil suisse, dont les dispositions en la matière s'appliquent pour le surplus.
 
-#### Art. 49 Choix libre et éclairé – Personne incapable de discernement <a id="art-49"></a>
+#### Art. 49(11) Cas d'urgence <a id="art-49"></a>
 
-1 Si le patient est incapable de discernement, le professionnel de la santé doit rechercher s’il a rédigé des directives anticipées ou désigné un représentant. A défaut, le professionnel de la santé doit obtenir l’accord du représentant légal après lui avoir fourni les informations nécessaires conformément à l’article 45 et lui avoir permis d’accéder au dossier médical. En l’absence de représentant légal, le professionnel de la santé s’adresse aux proches afin de déterminer la volonté présumée du patient. 2 Lorsque la décision du représentant choisi par le patient ou du représentant légal met en danger la santé du patient, le professionnel de la santé peut saisir l’autorité tutélaire. 3 A titre exceptionnel, soit en cas d’urgence ou dans l’attente de la désignation d’un représentant légal, le professionnel de la santé doit agir conformément aux intérêts objectifs du patient, en tenant compte de la volonté présumée de celui‑ci.
+1 En cas d'urgence, le médecin administre les soins médicaux conformément à la volonté présumée et aux intérêts de la personne incapable de discernement. 2 Les dispositions du code civil suisse s'appliquent pour le surplus.
 
 #### Art. 50 Mesures de contrainte – En général <a id="art-50"></a>
 
-1 Par principe, toute mesure de contrainte à l’égard des patients est interdite. Le droit pénal et civil en matière de mesures thérapeutiques et d’internement et de privation de liberté à des fins d’assistance est réservé, de même que la législation en matière de lutte contre les maladies transmissibles de l'homme. 2 A titre exceptionnel et, dans la mesure du possible, après en avoir discuté avec le patient, respectivement le représentant qu’il a désigné, le représentant légal ou ses proches, le médecin responsable d’une institution de santé peut, après consultation de l’équipe soignante, imposer pour une durée limitée des mesures de contrainte strictement nécessaires à la prise en charge du patient :
+1 Par principe, toute mesure de contrainte à l'égard des patients est interdite. Le droit pénal et civil en matière de mesures thérapeutique et d'internement ainsi que la réglementation en matière de placement à des fins d'assistance sont réservés, de même que la législation en matière de lutte contre les maladies transmissibles de l'homme.(11) 2 A titre exceptionnel, et dans la mesure du possible, après en avoir discuté avec le patient, respectivement la personne habilitée à le représenter, le médecin responsable d'une institution de santé peut, après consultation de l'équipe soignante, imposer pour une durée limitée des mesures de contrainte strictement nécessaires à la prise en charge du patient :
 
-- a) si d’autres mesures moins restrictives de la liberté personnelle ont échoué ou n’existent pas et
-- b) si le comportement du patient présente un danger grave pour la sécurité ou la santé de lui-même ou d’autrui.
+- a) si d'autres mesures moins restrictives de la liberté personnelle ont échoué ou n'existent pas;
+- b) si le comportement du patient présente un grave danger menaçant sa vie ou son intégrité corporelle ou celles d'un tiers. (11)
 
 3 Le médecin responsable d’une institution de santé peut déléguer cette prérogative à un autre professionnel de la santé compétent. 4 La mise en cellule d'isolement à caractère carcéral est interdite.
 
 #### Art. 51 Mesures de contrainte – Modalités et protection des patients <a id="art-51"></a>
 
-1 La surveillance du patient est renforcée pendant toute la durée de la mesure de contrainte, dont le maintien fait l’objet d’évaluations régulières et fréquentes. Un protocole comprenant le but et le type de chaque mesure utilisée, ainsi que le nom de la personne responsable et le résultat des évaluations est inséré dans le dossier du patient. 2 Le patient, le représentant qu’il a désigné pour prendre en son nom les décisions de soins, son représentant légal et ses proches peuvent s’adresser à la commission de surveillance pour demander l’interdiction ou la levée des mesures de contrainte.
+1 La surveillance du patient est renforcée pendant toute la durée de la mesure de contrainte, dont le maintien fait l’objet d’évaluations régulières et fréquentes. Un protocole comprenant le but et le type de chaque mesure utilisée, ainsi que le nom de la personne responsable et le résultat des évaluations est inséré dans le dossier du patient. 2 Le patient ou la personne habilitée à le représenter peut s'adresser au Tribunal de protection de l'adulte et de l'enfant pour demander l'interdiction ou la levée des mesures de contrainte. Les dispositions du code civil suisse régissant la procédure en matière de mesures limitant la liberté de mouvement s'appliquent par analogie.(11)
 
 ### Section 3 Traitement des données relatives à la santé du patient
 
@@ -319,9 +319,9 @@ Le dossier du patient peut être tenu sous forme informatisée, pour autant que 
 
 L'autorité compétente pour appliquer la loi fédérale sur la transplantation d'organes, de tissus et de cellules (ci-après : la loi sur la transplantation), du 8 octobre 2004, est le médecin cantonal.
 
-#### Art. 59(3) Prélèvement et transplantation – Prélèvement sur une personne mineure ou incapable de discernement <a id="art-59"></a>
+#### Art. 59(11) Prélèvement et transplantation – Prélèvement sur une personne mineure ou incapable de discernement <a id="art-59"></a>
 
-L'autorité indépendante pour autoriser à titre exceptionnel le prélèvement de tissus ou de cellules régénérables sur une personne mineure ou incapable de discernement, selon l'article 13 de la loi sur la transplantation, est le Tribunal tutélaire.
+L'autorité indépendante pour autoriser à titre exceptionnel le prélèvement de tissus ou de cellules régénérables sur une personne mineure ou incapable de discernement, selon l'article 13 de la loi fédérale sur la transplantation d'organes, de tissus et de cellules, du 8 octobre 2004, est le Tribunal de protection de l'adulte et de l'enfant.
 
 #### Art. 60 Prélèvement et transplantation – Prélèvement à des fins étrangères à la transplantation <a id="art-60"></a>
 
@@ -360,9 +360,9 @@ Le prélèvement d’organes, de tissus ou de cellules sur une personne décéd�
 
 Le Conseil d’Etat fixe les modalités d’application des dispositions du code pénal suisse en matière d’interruption de grossesse. Il désigne en particulier les autorités compétentes.
 
-#### Art. 67 Stérilisation des personnes incapables de discernement <a id="art-67"></a>
+#### Art. 67(11) Stérilisation des personnes incapables de discernement <a id="art-67"></a>
 
-Avant de procéder à toute intervention sur une personne incapable de discernement provoquant une interruption permanente de la fécondité, le médecin concerné doit le signaler à l’autorité tutélaire de surveillance, les cas d’urgence étant réservés.
+Avant de procéder à toute intervention sur une personne incapable de discernement provoquant une interruption permanente de la fécondité, le médecin concerné doit le signaler au Tribunal de protection de l'adulte et de l'enfant.
 
 #### Art. 68 Constatation de la mort <a id="art-68"></a>
 
@@ -828,3 +828,4 @@ n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 1
 | 8. n.t. : rectification selon 7C/1, B 2 05 (12/5, 35/2) | 01.01.2011 | 01.01.2011 |
 | 9. n.t. : 134/4 | 27.05.2011 | 27.09.2011 |
 | 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 28/3 | 23.09.2011 | 01.01.2012 |
+| 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 51/2, 59, 67 | 12.10.2012 | 01.01.2013 |
