@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [851.1](851.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20comp%C3%A9tence%20en%20mati%C3%A8re%20d%27assistance%20des%20personnes%20dans%20le%20besoin%20%28Loi%20f%C3%A9d%C3%A9rale%E2%80%A6.md) | Loi fédérale du 24 juin 1977 sur la compétence en matière d'assistance des personnes dans le besoin (Loi fédérale en matière d'assistance, LAS) | LAS | 1979-01-01 | 2007-01-01 ([RO 2005 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)) |
+| [851.1](851.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20comp%C3%A9tence%20en%20mati%C3%A8re%20d%27assistance%20des%20personnes%20dans%20le%20besoin%20%28Loi%20f%C3%A9d%C3%A9rale%E2%80%A6.md) | Loi fédérale du 24 juin 1977 sur la compétence en matière d'assistance des personnes dans le besoin (Loi fédérale en matière d'assistance, LAS) | LAS | 1979-01-01 | 2013-01-01 ([RO 2011 725](https://fedlex.data.admin.ch/eli/oc/2011/114)) |
