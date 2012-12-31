@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Actes
 
@@ -51,3 +51,4 @@
 | [172.220.143.6](172.220.143.6%20R%C3%A8glement%20de%20pr%C3%A9voyance%20pour%20les%20personnes%20employ%C3%A9es%20et%20les%20b%C3%A9n%C3%A9ficiaires%20de%20rentes%E2%80%A6%20%28RP-IFSN%29.md) | Règlement de prévoyance du 29 octobre 2008 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance de l'Inspection fédérale de la sécurité nucléaire (IFSN) (RP-IFSN) | RP-IFSN | 2009-01-01 | 2012-07-01 ([RO 2012 889](https://fedlex.data.admin.ch/eli/oc/2012/141)) |
 | [172.220.143.7](172.220.143.7%20R%C3%A8glement%20de%20pr%C3%A9voyance%20pour%20les%20personnes%20employ%C3%A9es%20et%20les%20b%C3%A9n%C3%A9ficiaires%20de%20rentes%E2%80%A6%20%28RP-PUBLICA%29.md) | Règlement de prévoyance du 27 novembre 2008 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance PUBLICA (RP-PUBLICA) | RP-PUBLICA | 2010-01-01 | 2012-07-01 ([RO 2012 891](https://fedlex.data.admin.ch/eli/oc/2012/142)) |
 | [172.220.143.8](172.220.143.8%20R%C3%A8glement%20de%20pr%C3%A9voyance%20pour%20les%20personnes%20employ%C3%A9es%20et%20les%20b%C3%A9n%C3%A9ficiaires%20de%20rentes%E2%80%A6%20%28RP-MNS%29.md) | Règlement de prévoyance du 22 juin 2010 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance du Musée national suisse (MNS) (RP-MNS) | RP-MNS | 2012-07-01 | 2012-07-01 ([RO 2012 893](https://fedlex.data.admin.ch/eli/oc/2012/143)) |
+| [172.220.143.9](172.220.143.9%20R%C3%A8glement%20de%20pr%C3%A9voyance%20pour%20les%20personnes%20employ%C3%A9es%20et%20les%20b%C3%A9n%C3%A9ficiaires%20de%20rentes%E2%80%A6%20%28RP-METAS%29.md) | Règlement de prévoyance du 17 septembre 2012 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance METAS (RP-METAS) | RP-METAS | 2013-01-01 | 2013-01-01 ([RO 2012 6975](https://fedlex.data.admin.ch/eli/oc/2012/848)) |
