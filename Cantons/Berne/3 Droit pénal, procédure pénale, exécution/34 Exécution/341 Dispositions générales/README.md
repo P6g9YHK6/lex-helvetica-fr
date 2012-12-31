@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [341.1](341.1%20Loi%20sur%20l%27ex%C3%A9cution%20judiciaire%20%28LEJ%29.md) | Loi sur l'exécution judiciaire | LEJ | 2004-07-01 | 2011-01-01 |
+| [341.1](341.1%20Loi%20sur%20l%27ex%C3%A9cution%20judiciaire%20%28LEJ%29.md) | Loi sur l'exécution judiciaire | LEJ | 2004-07-01 | 2013-01-01 |
 | [341.11](341.11%20Ordonnance%20sur%20l%27ex%C3%A9cution%20judiciaire%20%28OEJ%29.md) | Ordonnance sur l'exécution judiciaire | OEJ | 2004-07-01 | 2011-01-01 |
 | [341.12](341.12%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20de%20peines%20privatives%20de%20libert%C3%A9%20sous%20forme%20des%20arr%C3%AAts%E2%80%A6%20%282005%29.md) | Ordonnance concernant l'exécution de peines privatives de liberté sous forme des arrêts domiciliaires sous surveillance électronique | Ordonnance sur les arrêts domiciliaires, OAD | 2005-09-01 | - |
 | [341.12](341.12%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20de%20peines%20privatives%20de%20libert%C3%A9%20sous%20forme%20des%20arr%C3%AAts%E2%80%A6.md) | Ordonnance concernant l'exécution de peines privatives de liberté sous forme des arrêts domiciliaires sous surveillance électronique | Ordonnance sur les arrêts domiciliaires, OAD | 2011-01-01 | 2011-01-01 |
