@@ -4,7 +4,7 @@ nr: "E 3 10"
 title: "Loi sur le Tribunal des prud’hommes"
 short: "LTPH"
 link: "https://www.lexfind.ch/fe/de/tol/31369"
-version_date: "2011-09-27"
+version_date: "2013-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -104,7 +104,7 @@ Les assesseurs de la Chambre des relations collectives de travail sont élus par
 
 ### Art. 13 Dispositions applicables <a id="art-13"></a>
 
-1 La procédure est soumise au code de procédure civile suisse. 2 Les dispositions de la loi sur l’organisation judiciaire et les articles 8 à 26 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, sont applicables dans la mesure où il n'y est pas dérogé par la présente loi.
+1 La procédure est soumise au code de procédure civile suisse. 2 Les dispositions de la loi sur l'organisation judiciaire et les articles 13 à 30 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, sont applicables dans la mesure où il n'y est pas dérogé par la présente loi.(3)
 
 ### Art. 14 Demandes de récusation <a id="art-14"></a>
 
@@ -161,7 +161,7 @@ Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent
 
 #### Art. 24 Frais <a id="art-24"></a>
 
-1 La procédure de conciliation est gratuite. 2 L’article 15 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, règle les frais dans la procédure au fond. 3 Les parties sont dispensées de faire enregistrer les pièces produites devant le tribunal des prud’hommes.
+1 La procédure de conciliation est gratuite. 2 L'article 19 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, règle les frais dans la procédure au fond. (3) 3 Les parties sont dispensées de faire enregistrer les pièces produites devant le tribunal des prud’hommes.
 
 #### Art. 25 Délivrance de copies et d'attestations <a id="art-25"></a>
 
@@ -198,3 +198,6 @@ Modifications :
 | 2. n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f, 11/4, 12/5, 27/4; | 27.05.2011 | 27.09.2011 |
 
 n.t. : 5, 16; a. : 21/2 (d. : 21/3 >> 21/2)
+
+| 3. n.t. : 13/2, 24/2 | 11.10.2012 | 01.01.2013 |
+|---|---|---|
