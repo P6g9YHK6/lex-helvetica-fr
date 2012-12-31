@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [141.1](141.1%20Loi%20sur%20le%20droit%20de%20cit%C3%A9%20valaisan.md) | Loi sur le droit de cité valaisan |  | 1995-05-01 | 2013-01-01 |
 | [141.100](141.100%20R%C3%A8glement%20concernant%20l%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20droit%20de%20cit%C3%A9%20valaisan.md) | Règlement concernant l'exécution de la loi sur le droit de cité valaisan |  | 1995-05-01 | 2008-01-01 |
 | [142.1](142.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9trangers%20%28LALEtr%29.md) | Loi d'application de la loi fédérale sur les étrangers | LALEtr | 2013-01-01 | 2013-01-01 |
+| [142.100](142.100%20Ordonnance%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9trangers%20%28OLALEtr%29.md) | Ordonnance de la loi d'application de la loi fédérale sur les étrangers | OLALEtr | 2013-01-01 | 2013-01-01 |
 | [142.102](142.102%20Ordonnance%20sur%20l%27int%C3%A9gration%20des%20%C3%A9trangers%20et%20la%20lutte%20contre%20le%20racisme.md) | Ordonnance sur l'intégration des étrangers et la lutte contre le racisme |  | 2005-01-01 | 2005-01-01 |
 | [142.104](142.104%20R%C3%A8glement%20fixant%20les%20taxes%20de%20police%20des%20%C3%A9trangers%20et%20leur%20mode%20de%20r%C3%A9partition%20entre%20l%27Etat%E2%80%A6.md) | Règlement fixant les taxes de police des étrangers et leur mode de répartition entre l'Etat et les communes |  | 2003-01-01 | 2011-01-24 |
 | [142.250](142.250%20Arr%C3%AAt%C3%A9%20sur%20la%20Commission%20consultative%20en%20mati%C3%A8re%20de%20cas%20de%20rigueur%20dans%20le%20domaine%20des%20%C3%A9trangers.md) | Arrêté sur la Commission consultative en matière de cas de rigueur dans le domaine des étrangers |  | 2010-12-24 | 2010-12-24 |
