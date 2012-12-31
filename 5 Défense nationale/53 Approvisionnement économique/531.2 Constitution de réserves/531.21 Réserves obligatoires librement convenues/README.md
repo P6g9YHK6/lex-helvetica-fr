@@ -14,4 +14,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [531.211](531.211%20Ordonnance%20sur%20les%20principes%20g%C3%A9n%C3%A9raux%20de%20la%20constitution%20de%20r%C3%A9serves%20%28Ordonnance%20sur%20la%20constitution%E2%80%A6.md) | Ordonnance du 6 juillet 1983 sur les principes généraux de la constitution de réserves (Ordonnance sur la constitution de réserves) |  | 1983-09-01 | 2012-06-01 ([RO 2012 2579](https://fedlex.data.admin.ch/eli/oc/2012/311)) |
+| [531.211](531.211%20Ordonnance%20sur%20les%20principes%20g%C3%A9n%C3%A9raux%20de%20la%20constitution%20de%20r%C3%A9serves%20%28Ordonnance%20sur%20la%20constitution%E2%80%A6.md) | Ordonnance du 6 juillet 1983 sur les principes généraux de la constitution de réserves (Ordonnance sur la constitution de réserves) |  | 1983-09-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
