@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [933.10](933.10%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20%28LEP%29.md) | Loi sur les établissements publics | LEP | 2001-05-01 | 2011-01-01 |
+| [933.10](933.10%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20%28LEP%29.md) | Loi sur les établissements publics | LEP | 2001-05-01 | 2013-01-01 |
 | [933.101](933.101%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20%C3%A9tablissements%20publics%20%28RLEP%29.md) | Règlement d'exécution de la loi sur les établissements publics | RLEP | 1999-01-01 | 2011-12-01 |
 | [933.102](933.102%20R%C3%A8glement%20concernant%20l%27obtention%20du%20certificat%20neuch%C3%A2telois%20de%20capacit%C3%A9%20pour%20chef-fe%20d%27%C3%A9tablissement.md) | Règlement concernant l'obtention du certificat neuchâtelois de capacité pour chef-fe d'établissement |  | 2001-06-01 | 2011-08-01 |
 | [933.103](933.103%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20contre%20les%20nuisances%20sonores%E2%80%A6%20%28AOSLa%29.md) | Arrêté d'exécution de l'ordonnance fédérale sur la protection contre les nuisances sonores et les rayons laser lors de manifestations, OSLa | AOSLa | 1999-12-01 | 2010-03-01 |
