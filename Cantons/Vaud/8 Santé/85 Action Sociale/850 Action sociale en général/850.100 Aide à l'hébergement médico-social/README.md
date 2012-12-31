@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [850.11](850.11%20Loi%20d%27aide%20aux%20personnes%20recourant%20%C3%A0%20l%27action%20m%C3%A9dico-sociale%20%28LAPRAMS%29.md) | Loi d'aide aux personnes recourant à l'action médico-sociale | LAPRAMS | 2006-05-01 | 2012-05-01 |
-| [850.11.1](850.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27aide%20aux%20personnes%20recourant%20%C3%A0%20l%27action%20m%C3%A9dico-sociale%20%28RLAPRAMS%29.md) | Règlement d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale | RLAPRAMS | 1992-01-01 | 2011-11-01 |
+| [850.11](850.11%20Loi%20d%27aide%20aux%20personnes%20recourant%20%C3%A0%20l%27action%20m%C3%A9dico-sociale%20%28LAPRAMS%29.md) | Loi d'aide aux personnes recourant à l'action médico-sociale | LAPRAMS | 2006-05-01 | 2013-01-01 |
+| [850.11.1](850.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27aide%20aux%20personnes%20recourant%20%C3%A0%20l%27action%20m%C3%A9dico-sociale%20%28RLAPRAMS%29.md) | Règlement d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale | RLAPRAMS | 1992-01-01 | 2013-01-01 |
