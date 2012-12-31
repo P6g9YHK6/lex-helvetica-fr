@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -11,7 +11,7 @@
 | [641.5](641.5%20Loi%20sur%20l%27imposition%20des%20v%C3%A9hicules%20automobiles.md) | Loi sur l'imposition des véhicules automobiles |  | 2005-01-01 | 2012-01-01 |
 | [641.52](641.52%20Loi%20sur%20l%27imposition%20des%20bateaux.md) | Loi sur l'imposition des bateaux |  | 1996-01-01 | 1996-01-01 |
 | [642.034](642.034%20Accord%20avec%20le%20gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20relatif%20%C3%A0%20l%27imposition%20des%20r%C3%A9mun%C3%A9rations%E2%80%A6.md) | Accord entre le Conseil fédéral suisse et le gouvernement de la République française relatif à l'imposition des rémunérations des travailleurs frontaliers |  | 1986-06-24 | 1986-06-24 |
-| [642.1](642.1%20Loi%20fiscale%20%28LF%29.md) | Loi fiscale | LF | 2006-01-01 | 2012-01-01 |
+| [642.1](642.1%20Loi%20fiscale%20%28LF%29.md) | Loi fiscale | LF | 2006-01-01 | 2013-01-01 |
 | [642.100](642.100%20R%C3%A8glement%20d%27application%20de%20la%20loi%20fiscale%20%28RALF%29.md) | Règlement d'application de la loi fiscale | RALF | 2001-01-01 | 2011-01-01 ([VS 2020-065](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/894/pdf_file)) |
 | [642.101](642.101%20R%C3%A8glement%20d%27organisation%20et%20de%20fonctionnement%20de%20la%20Commission%20cantonale%20de%20recours%20en%20mati%C3%A8re%E2%80%A6.md) | Règlement d'organisation et de fonctionnement de la Commission cantonale de recours en matière fiscale |  | 2000-03-31 | 2000-03-31 |
 | [642.102](642.102%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20de%20la%20Commission%20cantonale%20de%20recours%20en%20mati%C3%A8re%E2%80%A6.md) | Arrêté fixant les indemnités dues aux membres de la Commission cantonale de recours en matière d'impôt |  | 1999-01-01 | 2011-01-01 |
@@ -24,7 +24,6 @@
 | [642.110](642.110%20Arr%C3%AAt%C3%A9%20sur%20les%20frais%20et%20les%20investissements%20en%20mati%C3%A8re%20d%27%C3%A9conomie%20d%27%C3%A9nergie%20d%C3%A9ductibles.md) | Arrêté sur les frais et les investissements en matière d'économie d'énergie déductibles |  | 1997-01-01 | 1997-01-01 |
 | [642.200](642.200%20Ordonnance%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imp%C3%B4t%20anticip%C3%A9%20et%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28OALIA%29.md) | Ordonnance d'application de la loi fédérale sur l'impôt anticipé et de l'ordonnance fédérale relative à l'imputation forfaitaire d'impôt | OALIA | 2003-01-01 | 2012-07-20 |
 | [643.1](643.1%20Loi%20sur%20le%20timbre%20%28LDM%29.md) | Loi sur le timbre | LDM | 1999-01-01 | 1999-01-01 |
-| [643.100](643.100%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20timbre.md) | Règlement d'exécution de la loi sur le timbre |  | 1987-01-01 | 1987-01-01 |
 | [645.100](645.100%20R%C3%A8glement%20concernant%20les%20taxes%20cadastrales.md) | Règlement concernant les taxes cadastrales |  | 2006-01-01 | 2011-01-01 |
 | [645.102](645.102%20R%C3%A8glement%20concernant%20les%20teneurs%20des%20registres%20d%27imp%C3%B4ts%20dans%20les%20communes.md) | Règlement concernant les teneurs des registres d'impôts dans les communes |  | 1996-05-01 | 2012-01-01 |
 | [645.104](645.104%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20registres%20d%27imp%C3%B4ts.md) | Arrêté fixant le tarif des émoluments en matière de registres d'impôts |  | 2002-01-01 | 2009-01-01 |
