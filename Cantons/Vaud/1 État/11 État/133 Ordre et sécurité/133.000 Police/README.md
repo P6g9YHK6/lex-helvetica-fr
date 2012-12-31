@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [133.05](133.05%20Loi%20sur%20l%27organisation%20polici%C3%A8re%20vaudoise%20%28LOPV%29.md) | Loi sur l'organisation policière vaudoise | LOPV | 2012-01-01 | 2012-01-01 |
-| [133.05.2](133.05.2%20R%C3%A8glement%20d%27organisation%20de%20la%20conduite%20de%20l%27organisation%20polici%C3%A8re%20vaudoise%20%28ROCPol%29.md) | Règlement d'organisation de la conduite de l'organisation policière vaudoise | ROCPol | 2012-01-01 | 2012-01-01 |
+| [133.05.2](133.05.2%20R%C3%A8glement%20d%27organisation%20de%20la%20conduite%20de%20l%27organisation%20polici%C3%A8re%20vaudoise%20%28ROCPol%29.md) | Règlement d'organisation de la conduite de l'organisation policière vaudoise | ROCPol | 2012-01-01 | 2013-01-01 |
 | [133.05.3](133.05.3%20R%C3%A8glement%20sur%20les%20comp%C3%A9tences%2C%20l%27organisation%20et%20les%20moyens%20des%20assistants%20de%20s%C3%A9curit%C3%A9%20publique%20%28RASP%29.md) | Règlement sur les compétences, l'organisation et les moyens des assistants de sécurité publique | RASP | 2012-01-01 | 2012-01-01 |
 | [133.055](133.055%20D%C3%A9cret%20sur%20le%20financement%20de%20la%20r%C3%A9forme%20polici%C3%A8re%20%28DFinPol%29.md) | Décret sur le financement de la réforme policière | DFinPol | 2012-01-01 | 2012-01-01 |
 | [133.11](133.11%20Loi%20sur%20la%20police%20cantonale%20%28LPol%29.md) | Loi sur la police cantonale | LPol | 2005-06-15 | 2012-05-01 |
