@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -25,6 +25,7 @@
 | [172.218](172.218%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20et%20honoraires%20servis%20dans%20le%20domaine%20agricole%20%28RIHDA%29.md) | Règlement fixant les indemnités et honoraires servis dans le domaine agricole | RIHDA | 2007-05-01 | 2011-05-01 |
 | [172.220](172.220%20R%C3%A8glement%20sur%20la%20formation%20continue%20pour%20le%20personnel%20de%20l%27Administration%20cantonale.md) | Règlement sur la formation continue pour le personnel de l'Administration cantonale | Règlement sur la formation | 2012-01-01 | 2012-01-01 |
 | [172.230](172.230%20Ordonnance%20concernant%20la%20reconnaissance%20de%20la%20fid%C3%A9lit%C3%A9%2C%20de%20la%20formation%20de%20base%20et%20les%20d%C3%A9parts%E2%80%A6.md) | Ordonnance concernant la reconnaissance de la fidélité, de la formation de base et les départs à la retraite |  | 2012-01-01 | 2012-01-01 |
+| [172.240](172.240%20R%C3%A8glement%20sur%20la%20politique%20de%20gestion%20des%20conflits%20et%20de%20la%20violence%20au%20travail.md) | Règlement sur la politique de gestion des conflits et de la violence au travail |  | 2013-01-01 | 2013-01-01 |
 | [172.4](172.4%20Loi%20fixant%20le%20traitement%20des%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais.md) | Loi fixant le traitement des employés de l'Etat du Valais |  | 1999-01-01 | 2011-07-01 |
 | [172.410](172.410%20Ordonnance%20concernant%20le%20traitement%20des%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais%20%28OTrait%29.md) | Ordonnance concernant le traitement des employés de l'Etat du Valais | OTrait | 2005-08-01 | 2012-01-01 |
 | [172.415](172.415%20R%C3%A8glement%20d%27ex%C3%A9cution%20concernant%20l%27introduction%20et%20l%27application%20du%20treizi%C3%A8me%20salaire.md) | Règlement d'exécution concernant l'introduction et l'application du treizième salaire |  | 1990-01-01 | 1990-01-01 |
