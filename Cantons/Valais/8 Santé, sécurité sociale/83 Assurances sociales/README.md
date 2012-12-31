@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Domaines
 
@@ -29,5 +29,4 @@
 | [832.105](832.105%20Ordonnance%20concernant%20l%27assurance-maladie%20obligatoire%20et%20les%20r%C3%A9ductions%20individuelles%E2%80%A6%20%28OcRIP%29.md) | Ordonnance concernant l'assurance-maladie obligatoire et les réductions individuelles des primes | OcRIP | 2006-01-01 | 2012-01-01 |
 | [832.106](832.106%20Arr%C3%AAt%C3%A9%20concernant%20l%27affiliation%20obligatoire%20%C3%A0%20l%27assurance-maladie%20de%20certaines%20cat%C3%A9gories%E2%80%A6.md) | Arrêté concernant l'affiliation obligatoire à l'assurance-maladie de certaines catégories d'étrangers |  | 1994-03-02 | 1994-03-02 |
 | [832.110](832.110%20Arr%C3%AAt%C3%A9%20fixant%20la%20part%20cantonale%20pour%20les%20prestations%20hospitali%C3%A8res.md) | Arrêté fixant la part cantonale pour les prestations hospitalières |  | 2012-01-01 | 2012-01-01 |
-| [832.111](832.111%20Arr%C3%AAt%C3%A9%20fixant%20la%20part%20cantonale%20pour%20les%20soins%20aigus%20et%20de%20transition.md) | Arrêté fixant la part cantonale pour les soins aigus et de transition |  | 2012-01-01 | 2012-01-01 |
 | [832.310](832.310%20Arr%C3%AAt%C3%A9%20concernant%20l%27application%20des%20prescriptions%20f%C3%A9d%C3%A9rales%20relatives%20%C3%A0%20l%27inscription%20du%20poids%E2%80%A6.md) | Arrêté concernant l'application des prescriptions fédérales relatives à l'inscription du poids sur les gros colis destinés à être transportés par bateau |  | 1936-08-25 | 1936-08-25 |
