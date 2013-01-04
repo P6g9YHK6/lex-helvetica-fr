@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 66](https://img.shields.io/badge/Actes-66-A3261F)
+![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
 
 ## Actes
 
@@ -47,10 +47,6 @@
 | [C 1 12.01](C%201%2012.01%20R%C3%A8glement%20sur%20l%27int%C3%A9gration%20des%20enfants%20et%20des%20jeunes%20%C3%A0%20besoins%20%C3%A9ducatifs%20particuliers%E2%80%A6%20%28RIJBEP%29.md) | Règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés | RIJBEP | 2011-11-17 | 2011-11-17 |
 | [C 1 15](C%201%2015%20Accord%20intercantonal%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%E2%80%99%C3%A9tudes%20%28AIRD%29.md) | Accord intercantonal sur la reconnaissance des diplômes de fin d’études | AIRD | 1997-04-01 | 2013-01-01 |
 | [C 1 15.0](C%201%2015.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%E2%80%99accord%20intercantonal%20sur%20la%20reconnaissance%E2%80%A6%20%28L-AIRD%29.md) | Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études | L-AIRD | 1995-01-01 | 2011-01-01 |
-| [C 1 15.06](C%201%2015.06%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20en%20art%20visuel%20%28RRAV%29.md) | Règlement concernant la reconnaissance des diplômes en art visuel | RRAV | 1997-01-01 | 1997-01-01 |
-| [C 1 15.09](C%201%2015.09%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20des%20%C3%A9coles%20sup%C3%A9rieures%20de%20travail%20social%20%28RRTS%29.md) | Règlement concernant la reconnaissance des diplômes des écoles supérieures de travail social | RRTS | 1997-07-01 | 1997-07-01 |
-| [C 1 15.12](C%201%2015.12%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20formation%20sup%C3%A9rieure%20dans%20le%20domaine%E2%80%A6%20%28RRDM%29.md) | Règlement concernant la reconnaissance des diplômes de formation supérieure dans le domaine musical | RRDM | 1997-09-01 | 1997-09-01 |
-| [C 1 15.15](C%201%2015.15%20R%C3%A8glement%20concernant%20la%20reconnaissance%20des%20dipl%C3%B4mes%20d%27enseignement%20pour%20les%20%C3%A9coles%20de%20maturit%C3%A9%20%28RREM%29.md) | Règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité | RREM | 1998-08-30 | 1998-08-30 |
 | [C 1 19.0](C%201%2019.0%20Loi%20autorisant%20le%20Conseil%20d%E2%80%99Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%E2%80%99accord%E2%80%A6%20%28Concordat%20sur%20les%20bourses%20d%E2%80%99%C3%A9tudes%2C%20L-CBE%29.md) | Loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur l’harmonisation des régimes de bourses d’études (Concordat sur les bourses d’études) | L-CBE | 2012-06-01 | 2012-06-01 |
 | [C 1 20](C%201%2020%20Loi%20sur%20les%20bourses%20et%20pr%C3%AAts%20d%27%C3%A9tudes%20%28LBPE%29.md) | Loi sur les bourses et prêts d'études | LBPE | 2004-08-24 | 2012-06-01 |
 | [C 1 20.01](C%201%2020.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20bourses%20et%20pr%C3%AAts%20d%27%C3%A9tudes%20%28RBPE%29.md) | Règlement d'application de la loi sur les bourses et prêts d'études | RBPE | 2005-05-26 | 2012-06-01 |
