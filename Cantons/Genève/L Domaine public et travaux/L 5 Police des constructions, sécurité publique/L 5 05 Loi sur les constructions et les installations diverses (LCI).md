@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2012-09-03"
+version_date: "2013-01-12"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -575,7 +575,7 @@ Sous réserve des murs de soutènement et des murets de 80 cm de hauteur au maxi
 
 ##### Art. 83 Principe <a id="art-83"></a>
 
-1 L’aménagement et le caractère architectural original des quartiers de la Vieille-Ville et du secteur sud des anciennes fortifications doivent être préservés. Dérogations 2 A cet effet, les bâtiments existants sont maintenus. Le département peut toutefois autoriser exceptionnellement leur reconstruction lorsqu’il s’agit de constructions qui ne méritent pas d’être protégées en raison de leur caractère ou d’un motif prépondérant d’intérêt général. 3 Dans les quartiers de la Vieille-Ville, en cas de rénovation ou de transformation, les structures intérieures de même que les autres éléments dignes de protection doivent, en règle générale, être sauvegardés. 4 Dans le secteur sud des anciennes fortifications, en cas de rénovation ou de transformation, les structures porteuses de même que les éléments particulièrement dignes de protection doivent, en règle générale, être sauvegardés. 5 Dans tous les cas, l’architecture notamment le volume, l’échelle, les matériaux et la couleur des constructions doivent s’harmoniser avec le caractère des quartiers. 6 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à la vue du public.
+1 L’aménagement et le caractère architectural original des quartiers de la Vieille-Ville et du secteur sud des anciennes fortifications doivent être préservés. Les dispositions de la loi sur l’énergie, du 18 septembre 1986, demeurent réservées.(53) Dérogations 2 A cet effet, les bâtiments existants sont maintenus. Le département peut toutefois autoriser exceptionnellement leur reconstruction lorsqu’il s’agit de constructions qui ne méritent pas d’être protégées en raison de leur caractère ou d’un motif prépondérant d’intérêt général. 3 Dans les quartiers de la Vieille-Ville, en cas de rénovation ou de transformation, les structures intérieures de même que les autres éléments dignes de protection doivent, en règle générale, être sauvegardés. 4 Dans le secteur sud des anciennes fortifications, en cas de rénovation ou de transformation, les structures porteuses de même que les éléments particulièrement dignes de protection doivent, en règle générale, être sauvegardés. 5 Dans tous les cas, l’architecture notamment le volume, l’échelle, les matériaux et la couleur des constructions doivent s’harmoniser avec le caractère des quartiers. 6 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à la vue du public. 7 En cas de transformation ou de rénovation, des mesures de rationalisation énergétique doivent être entreprises. Des panneaux solaires thermiques ou photovoltaïques peuvent être autorisés.(53)
 
 ##### Art. 84 Dispositions applicables <a id="art-84"></a>
 
@@ -606,11 +606,11 @@ En vue d’assainir un îlot ou d’améliorer l’aménagement des cours et jar
 - a) de la Vieille-Ville et du secteur sud des anciennes fortifications;
 - b) du vieux Carouge,
 
-doit être préservée. 2 Sont considérés comme ensemble les groupes de 2 immeubles ou plus en ordre contigu, d’architecture identique ou analogue, ainsi que les immeubles séparés dont l’emplacement, le gabarit et le style ont été conçus dans le cadre d’une composition d’ensemble dans le quartier ou dans la rue.
+doit être préservée. Les dispositions de la loi sur l’énergie, du 18 septembre 1986, demeurent réservées.(53) 2 Sont considérés comme ensemble les groupes de 2 immeubles ou plus en ordre contigu, d’architecture identique ou analogue, ainsi que les immeubles séparés dont l’emplacement, le gabarit et le style ont été conçus dans le cadre d’une composition d’ensemble dans le quartier ou dans la rue.
 
 ##### Art. 90 Mesures de protection <a id="art-90"></a>
 
-1 Les ensembles dont l’unité architecturale et urbanistique est complète sont maintenus. En cas de rénovation ou de transformation, les structures porteuses, de même que les autres éléments particulièrement dignes de protection doivent, en règle générale, être sauvegardés. L’article 12 est en outre applicable. 2 Le département peut aussi ouvrir la procédure d’adoption d’un plan de site des ensembles considérés comme dignes de protection en application de la loi sur la protection des monuments, de la nature et des sites. 3 Le département établit et publie sans tarder une liste indicative des ensembles visés à l’alinéa 1.
+1 Les ensembles dont l’unité architecturale et urbanistique est complète sont maintenus. En cas de rénovation ou de transformation, les structures porteuses, de même que les autres éléments particulièrement dignes de protection doivent, en règle générale, être sauvegardés. L’article 12 est en outre applicable. 2 En cas de transformation ou de rénovation, des mesures de rationalisation énergétique doivent être entreprises. Des dérogations sont accordées lorsque le maintien d’éléments patrimoniaux de valeur l’exige. Des panneaux solaires thermiques ou photovoltaïques peuvent être autorisés en toiture.(53) 3 Le département peut aussi ouvrir la procédure d’adoption d’un plan de site des ensembles considérés comme dignes de protection en application de la loi sur la protection des monuments, de la nature et des sites.(53) 4 Le département établit et publie sans tarder une liste indicative des ensembles visés à l’alinéa 1.(53)
 
 ##### Art. 91 Dispositions applicables <a id="art-91"></a>
 
@@ -640,7 +640,7 @@ Sous réserve de l’article 93A, les dispositions des articles 18 à 21 et 35 �
 
 ##### Art. 94 Principes et buts <a id="art-94"></a>
 
-1 L’aménagement et le caractère architectural historique du centre de la ville de Carouge (vieux Carouge) doivent être préservés. 2 L’architecture, notamment le volume, l’échelle, les matériaux et la couleur des constructions doivent s’harmoniser avec le caractère du vieux Carouge. 3 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à la vue du public.
+1 L’aménagement et le caractère architectural historique du centre de la ville de Carouge (vieux Carouge) doivent être préservés. Les dispositions de la loi sur l’énergie, du 18 septembre 1986, demeurent réservées.(53) 2 L’architecture, notamment le volume, l’échelle, les matériaux et la couleur des constructions doivent s’harmoniser avec le caractère du vieux Carouge. 3 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à la vue du public.
 
 ##### Art. 95 Plan de site <a id="art-95"></a>
 
@@ -700,7 +700,7 @@ Sous réserve des dispositions de l’article 15 de la loi d’application de la
 
 ##### Art. 106 Dispositions spéciales <a id="art-106"></a>
 
-1 Dans les villages protégés, le département, sur préavis de la commune et de la commission des monuments, de la nature et des sites, fixe dans chaque cas particulier l’implantation, le gabarit, le volume et le style des constructions à édifier, de manière à sauvegarder le caractère architectural et l’échelle de ces agglomérations ainsi que le site environnant. Le département peut en conséquence, à titre exceptionnel, déroger aux dispositions régissant les distances entre bâtiments, les distances aux limites de propriétés et les vues droites. Lors de travaux de réfection de façades ou de toitures, la commune et la commission des monuments, de la nature et des sites sont également consultées. 2 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à la vue du public. Plan localisé de quartier 3 Le département peut également subordonner l’autorisation de construire à l’adoption préalable d’un plan localisé de quartier; dans ce cas, la procédure applicable est celle prévue par l’article 2 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929.
+1 Dans les villages protégés, le département, sur préavis de la commune et de la commission des monuments, de la nature et des sites, fixe dans chaque cas particulier l’implantation, le gabarit, le volume et le style des constructions à édifier, de manière à sauvegarder le caractère architectural et l’échelle de ces agglomérations ainsi que le site environnant. Le département peut en conséquence, à titre exceptionnel, déroger aux dispositions régissant les distances entre bâtiments, les distances aux limites de propriétés et les vues droites. Lors de travaux de réfection de façades ou de toitures, la commune et la commission des monuments, de la nature et des sites sont également consultées. 2 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à la vue du public. 3 La pose de panneaux solaires thermiques et photovoltaïques peut être autorisée.(53) Plan localisé de quartier 4 Le département peut également subordonner l’autorisation de construire à l’adoption préalable d’un plan localisé de quartier; dans ce cas, la procédure applicable est celle prévue par l’article 2 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929.(53)
 
 ##### Art. 107 Dispositions applicables <a id="art-107"></a>
 
@@ -1065,3 +1065,6 @@ du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du 
 |---|---|---|
 | 51. n. : 17/2 | 23.06.2011 | 30.08.2011 |
 | 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5) | 03.09.2012 | 03.09.2012 |
+| 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3; | 16.11.2012 | 12.01.2013 |
+
+n.t. : 83/1, 94/1

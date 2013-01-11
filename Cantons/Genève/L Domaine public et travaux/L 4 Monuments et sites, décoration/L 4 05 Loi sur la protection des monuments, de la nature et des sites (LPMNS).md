@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2013-01-01"
+version_date: "2013-01-12"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -30,7 +30,8 @@ La présente loi a pour but :
 - b) de préserver l’aspect caractéristique du paysage et des localités, les immeubles et les sites dignes d’intérêt, ainsi que les beautés naturelles; (17)
 - c) d’assurer la sauvegarde de la nature, en ménageant l’espace vital nécessaire à la flore et à la faune, et en maintenant les milieux naturels;
 - d) de favoriser l’accès du public à un site ou à son point de vue;
-- e) d’encourager toutes mesures éducatives et de soutenir les efforts entrepris en faveur de la protection des monuments, de la nature et des sites.
+- e) d’encourager toutes mesures éducatives et de soutenir les efforts entrepris en faveur de la protection des monuments, de la nature et des sites;
+- f) d’encourager les économies d’énergie et la production d’énergies renouvelables lors de la rénovation d’immeubles au bénéfice d’une mesure de protection patrimoniale. (37)
 
 ### Art. 2 Nature des restrictions <a id="art-2"></a>
 
@@ -218,7 +219,7 @@ L’Etat prend les dispositions nécessaires à la conservation et à l’étude
 - f) (19) Tentes, véhicules et habitations mobiles
 - g) l’installation de tentes, de véhicules habitables ou d’habitations mobiles, ainsi que l’aménagement d’emplacements destinés à les recevoir; Circulation
 - h) la circulation et le stationnement des véhicules; Aspect, caractère et accès
-- i) tout acte ayant pour effet de modifier l’aspect, le caractère ou l’accessibilité d’un site, d’un point de vue ou secteur de vue. Contribution de remplacement
+- i) tout acte ayant pour effet de modifier l’aspect, le caractère ou l’accessibilité d’un site, d’un point de vue ou secteur de vue.
 
 3 Lorsque les circonstances le justifient, l’autorité compétente peut substituer aux conditions prévues une contribution de remplacement conformément à un tarif fixé par voie réglementaire.
 
@@ -548,3 +549,4 @@ n.t. : 7/2, 10/3, 62/3, 63; a. : 39A
 | 34. n.t. : 21 | 28.11.2010 | 01.01.2011 |
 | 35. n.t. : rectification selon 7C/1, B 2 05 (7/4, 12/4, 62/2, 62/3, 62/5) | 01.01.2011 | 01.01.2011 |
 | 36. n.t. : 21 | 11.10.2012 | 01.01.2013 |
+| 37. n. : 1/f | 16.11.2012 | 12.01.2013 |
