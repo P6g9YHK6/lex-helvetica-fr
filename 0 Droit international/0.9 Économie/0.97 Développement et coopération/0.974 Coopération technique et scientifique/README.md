@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 51](https://img.shields.io/badge/Actes-51-A3261F)
+![Actes: 52](https://img.shields.io/badge/Actes-52-A3261F)
 
 ## Domaines
 
@@ -30,6 +30,7 @@
 | [0.974.219.1](0.974.219.1%20Accord%20avec%20le%20Conseil%20des%20ministres%20de%20Bosnie%20et%20Herz%C3%A9govine%20concernant%20la%20coop%C3%A9ration%E2%80%A6%20%282003%29.md) | Accord du 28 mars 2003 entre le Conseil fédéral suisse et le Conseil des ministres de Bosnie et Herzégovine concernant la coopération technique, économique, financière et humanitaire |  | 2004-02-06 | 2004-02-06 ([RO 2005 473](https://fedlex.data.admin.ch/eli/oc/2005/54)) |
 | [0.974.219.8](0.974.219.8%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20F%C3%A9d%C3%A9rative%20du%20Br%C3%A9sil%20%281968%29.md) | Accord de coopération technique et scientifique du 26 avril 1968 entre la Confédération suisse et la République Fédérative du Brésil |  | 1969-08-26 | 1969-08-26 ([RO 1969 1101](https://fedlex.data.admin.ch/eli/oc/1969/1077_1101_1099)) |
 | [0.974.221.61](0.974.221.61%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20de%20Haute-Volta%20%281978%29.md) | Accord de coopération technique des 20 juin/22 septembre 1978 entre la Confédération suisse et la République de Haute-Volta |  | 1981-02-25 | 1981-02-25 ([RO 1981 440](https://fedlex.data.admin.ch/eli/oc/1981/440_440_440)) |
+| [0.974.221.8](0.974.221.8%20Accord-cadre%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Burundi%20concernant%20la%20coop%C3%A9ration%E2%80%A6%20%282012%29.md) | Accord-cadre du 20 avril 2012 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République du Burundi concernant la coopération au développement et l'aide humanitaire |  | 2013-01-17 | 2013-01-17 ([RO 2013 417](https://fedlex.data.admin.ch/eli/oc/2013/79)) |
 | [0.974.223.4](0.974.223.4%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20du%20Cap-Vert%20%281987%29.md) | Accord de coopération technique du 24 février 1987 entre la Confédération suisse et la République du Cap-Vert |  | 1987-02-24 | 1987-02-24 ([RO 1988 786](https://fedlex.data.admin.ch/eli/oc/1988/786_786_786)) |
 | [0.974.224.5](0.974.224.5%20Accord-cadre%20de%20coop%C3%A9ration%20scientifique%20et%20technique%20avec%20la%20R%C3%A9publique%20du%20Chili%20%281968%29.md) | Accord-cadre de coopération scientifique et technique du 5 décembre 1968 entre la Confédération suisse et la République du Chili |  | 1969-10-02 | 1969-10-02 ([RO 1969 1111](https://fedlex.data.admin.ch/eli/oc/1969/1087_1111_1109)) |
 | [0.974.224.9](0.974.224.9%20Accord%20de%20coop%C3%A9ration%20scientifique%20et%20technique%20avec%20la%20R%C3%A9publique%20populaire%20de%20Chine%20%281989%29.md) | Accord de coopération scientifique et technique du 24 février 1989 entre la Confédération suisse et la République populaire de Chine |  | 1989-02-24 | 1989-02-24 ([RO 1989 637](https://fedlex.data.admin.ch/eli/oc/1989/637_637_637)) |
