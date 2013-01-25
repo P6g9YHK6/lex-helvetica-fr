@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2012-09-03"
+version_date: "2013-01-26"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -234,7 +234,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - h) la garantie financière accordée à des entreprises privées ou à des personnes morales de droit public;
 - i) les comptes annuels des institutions dont l’administration ou la surveillance incombe à la commune;
 - j) l’acceptation des donations et les legs à la commune avec ou sans destination mais avec charges et conditions sous réserve de l’article 48, lettre i;
-- k) les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels; toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de passer tous les actes authentiques concernant : 1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines, 2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement, 3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci, (21) 4° les changements d’assiettes de voies publiques communales, à condition que les opérations visées sous chiffres 1°, 2°, 3° et 4° résultent de plans adoptés par les autorités compétentes et n’impliquent comme prestations, à la charge de la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(9)
+- k) les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels; toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de passer tous les actes authentiques concernant : 1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines, 2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement, 3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci, (21) 4° les changements d’assiettes de voies publiques communales, à condition que les opérations visées sous chiffres 1, 2, 3 et 4 résultent de plans adoptés par les autorités compétentes et n’impliquent comme prestations, à la charge de la commune, que des dépenses prélevées sur les crédits budgétaires ou d’engagement;(9)
 - l) les baux relatifs aux biens communaux, sous réserve de l’article 48, lettre l;
 - m) les projets de construction, de transformation ou de démolition d’immeubles communaux, d’ouverture ou de suppression de voies publiques communales, de travaux publics, à l’exception des changements d’assiettes visés à la lettre k, chiffre 4, ci-dessus;(9)
 - n) l’expropriation pour cause d’utilité publique communale;
@@ -242,7 +242,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - p) les plans d’utilisation du sol et leurs règlements d’application;(3)
 - q) le préavis à donner sur la modification des limites de zones de constructions de la commune; (16)
 - r) le préavis à donner sur des projets de plans localisés de quartier, de plans de sites et leurs règlements, ainsi que sur les projets de plans d’extraction;
-- s) l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu en cinquième zone dont la surface de plancher habitable excède 25% de la surface du terrain;
+- s) l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu ou sous forme d’habitat groupé en cinquième zone dont la surface de plancher habitable excède 48% de la surface du terrain, en application de l’article 59, alinéa 4, lettre b, de la loi sur les constructions et les installations diverses, du 14 avril 1988;(39)
 - t) la création de fondations d’intérêt public communal, de fondations de droit privé ou de sociétés au capital desquelles la commune veut participer;
 - u) la création de groupements intercommunaux, l’adhésion de la commune et son retrait;
 - v) les traitements, les indemnités allouées aux conseillers administratifs, maires et adjoints, ainsi que les jetons de présence et indemnités alloués aux conseillers municipaux;
@@ -284,7 +284,7 @@ Lorsque le conseil municipal prend des décisions qui impliquent des charges fin
 
 #### Art. 33 Référendum <a id="art-33"></a>
 
-1 Le référendum municipal s’exerce conformément aux articles 59 et suivants de la constitution et 85 et suivants de la loi sur l’exercice des droits politiques. Exception 2 Un projet de délibération rejeté par le conseil municipal ne peut faire l’objet d’un référendum.
+1 Le référendum municipal s’exerce conformément aux articles 59 et suivants de la constitution et 85 et suivants de la loi sur l’exercice des droits politiques, du 15 octobre 1982. Exception 2 Un projet de délibération rejeté par le conseil municipal ne peut faire l’objet d’un référendum.
 
 #### Art. 34 Droit de préemption en faveur de l’Etat <a id="art-34"></a>
 
@@ -307,7 +307,7 @@ Lorsque le conseil municipal prend des décisions qui impliquent des charges fin
 - e) la constitution de fondations d’intérêt communal de droit public ou privé;
 - f) les activités sociales, culturelles, sportives et récréatives, ainsi que leurs aménagements et installations. Procédure
 
-2 L’initiative municipale s’exerce conformément aux articles 68A à 69 de la constitution et aux articles 85 à 94 de la loi sur l’exercice des droits politiques.
+2 L’initiative municipale s’exerce conformément aux articles 68A à 69 de la constitution et aux articles 85 à 94 de la loi sur l’exercice des droits politiques, du 15 octobre 1982.
 
 #### Art. 36A(5) Préconsultation <a id="art-36a"></a>
 
@@ -769,3 +769,4 @@ n.t. : titre IV
 |---|---|---|
 | 37. a. : 85 | 27.05.2011 | 27.09.2011 |
 | 38. n.t. : rectification selon 7C/1, B 2 05 (49) | 03.09.2012 | 03.09.2012 |
+| 39. n.t. : 30/1s | 30.11.2012 | 26.01.2013 |
