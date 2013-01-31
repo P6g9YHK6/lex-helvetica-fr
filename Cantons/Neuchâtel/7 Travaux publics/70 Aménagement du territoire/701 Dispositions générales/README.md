@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [701.0](701.0%20Loi%20cantonale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28LCAT%29.md) | Loi cantonale sur l'aménagement du territoire | LCAT | 2006-01-01 | 2011-01-01 |
+| [701.0](701.0%20Loi%20cantonale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28LCAT%29.md) | Loi cantonale sur l'aménagement du territoire | LCAT | 2006-01-01 | 2013-02-01 |
 | [701.01](701.01%20D%C3%A9cret%20sur%20la%20conception%20directrice%20cantonale%20de%20l%27am%C3%A9nagement%20du%20territoire%202004.md) | Décret sur la conception directrice cantonale de l'aménagement du territoire 2004 |  | 2005-03-21 | 2005-03-21 |
 | [701.011](701.011%20Arr%C3%AAt%C3%A9%20concernant%20l%27adoption%20du%20plan%20directeur%20cantonal%20de%20l%27am%C3%A9nagement%20du%20territoire%E2%80%A6.md) | Arrêté concernant l'adoption du plan directeur cantonal de l'aménagement du territoire et les modifications apportées ultérieurement à ce plan |  | 1987-08-26 | 2007-07-04 |
 | [701.02](701.02%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28RELCAT%29.md) | Règlement d'exécution de la loi cantonale sur l'aménagement du territoire | RELCAT | 2006-03-01 | 2011-06-08 |
