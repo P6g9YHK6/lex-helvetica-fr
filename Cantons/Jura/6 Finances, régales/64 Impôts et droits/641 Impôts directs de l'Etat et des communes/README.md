@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [641.11](641.11%20Loi%20d%27imp%C3%B4t%20%28LI%29.md) | Loi d'impôt | LI | 2006-01-01 | 2013-01-01 |
+| [641.11](641.11%20Loi%20d%27imp%C3%B4t%20%28LI%29.md) | Loi d'impôt | LI | 2006-01-01 | 2013-02-01 |
 | [641.111.01](641.111.01%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%E2%80%99imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d’impôt aux effets de la fluctuation de l’indice des prix |  | 1991-01-01 | 1991-01-01 |
 | [641.111.02](641.111.02%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%E2%80%99imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d’impôt aux effets de la fluctuation de l’indice des prix |  | 1992-01-01 | 1992-01-01 |
 | [641.111.03](641.111.03%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%E2%80%99imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d’impôt aux effets de la fluctuation de l’indice des prix |  | 1993-01-01 | 1993-01-01 |
