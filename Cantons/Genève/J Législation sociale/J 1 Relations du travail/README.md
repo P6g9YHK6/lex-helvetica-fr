@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20des%20travailleurs%20au%20pair%20%28CTT-TP%29.md) | Contrat-type de travail des travailleurs au pair | CTT-TP | 2004-07-01 | 2013-01-01 |
 | [J 1 50.15](J%201%2050.15%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20mineurs%20%28CTT-TPM%29.md) | Contrat-type de travail des jeunes gens au pair mineurs | CTT-TPM | 2004-07-01 | 2013-01-01 |
 | [J 1 50.16](J%201%2050.16%20Contrat-type%20de%20travail%20des%20esth%C3%A9ticiennes%20%28CTT-Esth%C3%A9%29.md) | Contrat-type de travail des esthéticiennes | CTT-Esthé | 2007-10-01 | 2013-01-01 |
+| [J 1 50.17](J%201%2050.17%20Contrat-type%20de%20travail%20du%20commerce%20de%20d%C3%A9tail%20%28CTT-CD%29.md) | Contrat-type de travail du commerce de détail | CTT-CD | 2013-02-01 | 2013-02-01 |
 | [J 1 50.21](J%201%2050.21%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20de%20travail%20des%20bureaux%E2%80%A6%20%28ArCCT-BIC%29.md) | Arrêté étendant le champ d'application de la convention collective de travail des bureaux d'ingénieurs de la construction et des techniques du bâtiment conclue à Genève le 28 septembre 2006 | ArCCT-BIC | 2012-01-01 | 2012-01-01 |
 | [J 1 50.22](J%201%2050.22%20Convention%20collective%20de%20travail%20des%20bureaux%20d%E2%80%99ing%C3%A9nieurs%20de%20la%20construction%E2%80%A6%20%28CCT-BIC%29.md) | Convention collective de travail des bureaux d’ingénieurs de la construction et des techniques du bâtiment conclue à Genève le 28 septembre 2006 | CCT-BIC | 2011-06-01 | 2011-06-01 |
 | [J 1 50.23](J%201%2050.23%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20pour%20la%20retraite%E2%80%A6%20%28ArCCRAMB%29.md) | Arrêté étendant le champ d'application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève conclue à Genève le 3 mai 2004 | ArCCRAMB | 2005-07-01 | 2012-08-01 |
