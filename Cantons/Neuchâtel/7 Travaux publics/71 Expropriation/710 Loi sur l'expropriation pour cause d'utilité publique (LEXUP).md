@@ -4,7 +4,7 @@ nr: "710"
 title: "Loi sur l'expropriation pour cause d'utilité publique"
 short: "LEXUP"
 link: "https://www.lexfind.ch/fe/de/tol/10209"
-version_date: "2011-01-01"
+version_date: "2013-02-01"
 type: "Loi"
 in_force_since: "1997-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ décrète:
 
 ## Chapitre premier Généralités 
 
-### 1er janvier 2011
+### 1er février 2013
 
 ### Définitions
 
@@ -953,8 +953,6 @@ Dans sa décision, la commission fixe:
 
 L'indemnité produit intérêt dès le jour où la prétention a été formulée par l'exproprié à la collectivité publique.
 
-### Versement de l'indemnité
-
 #### Art. 105 <a id="art-105"></a>
 
 <sup>1</sup> L'indemnité est versée directement aux intéressés.
@@ -982,15 +980,16 @@ L'indemnité versée à la suite d'une expropriation matérielle peut faire l'ob
 
 ### Suppression de la restriction légale
 
-#### Art. 108 <a id="art-108"></a>
+#### Art. 108[^art_108-1] <a id="art-108"></a>
 
 <sup>1</sup> Lorsque la restriction légale ayant donné lieu à une indemnité est supprimée ou atténuée dans les dix ans à compter de la date du versement de cette dernière, la collectivité de droit public intéressée peut en demander le remboursement total ou partiel au titulaire du droit immobilier.
 
 <sup>2</sup> La demande est portée devant la commission et se prescrit par dix ans dès la réalisation des conditions prévues à l'alinéa 1.
 
-<sup>3</sup> L'ayant droit au remboursement peut requérir en tout temps sur l'immeuble concerné l'inscription d'une hypothèque légale de rang privilégié au sens de l'article 99 de la loi concernant l'introduction du code civil suisse, du 22 mars 1910[^art_108-1].
+<sup>3</sup> L'ayant droit au remboursement peut requérir en tout temps sur l'immeuble concerné l'inscription d'une hypothèque légale de rang privilégié au sens des articles 836 du code civil suisse et 99 de la loi concernant l'introduction du code civil suisse (LI-CC), du 22 mars 1910[^art_108-2].
 
-[^art_108-1]: RSN 211.1
+[^art_108-1]: Teneur selon L du 12 octobre 2012 (FO 2012 N° 42) avec effet au 1er février 2013
+[^art_108-2]: RSN 211.1
 
 ## Chapitre 8 Dispositions finales 
 
@@ -1097,4 +1096,6 @@ CHAPITRE PREMIER Article
 
 ## Chapitre 7 Expropriation matérielle 
 
-## Chapitre 8 Dispositions finales 
+## Chapitre 8
+
+### Dispositions finales
