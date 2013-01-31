@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
+![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [672.1](672.1%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20autorisant%20le%20Conseil%20f%C3%A9d%C3%A9ral%20%C3%A0%20%C3%A9changer%20des%20d%C3%A9clarations%20de%20r%C3%A9ciprocit%C3%A9%E2%80%A6.md) | Arrêté fédéral du 1<sup>er</sup> octobre 1952 autorisant le Conseil fédéral à échanger des déclarations de réciprocité sur l'imposition des entreprises de navigation maritime, intérieure ou aérienne |  | 1953-01-10 | 1953-01-10 ([RO 1953 1](https://fedlex.data.admin.ch/eli/oc/1953/1_1_1)) |
+| [672.2](672.2%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20l%27ex%C3%A9cution%20des%20conventions%20internationales%20conclues%20par%20la%20Conf%C3%A9d%C3%A9ration%E2%80%A6%20%281951%29.md) | Loi fédérale du 22 juin 1951 concernant l'exécution des conventions internationales conclues par la Confédération en vue d'éviter les doubles impositions |  | 1951-01-01 | 2013-02-01 ([RO 2013 231](https://fedlex.data.admin.ch/eli/oc/2013/31)) |
 | [672.201](672.201%20Ordonnance%20relative%20%C3%A0%20l%27imputation%20d%27imp%C3%B4ts%20%C3%A9trangers%20pr%C3%A9lev%C3%A9s%20%C3%A0%20la%20source.md) | Ordonnance du 22 août 1967 relative à l'imputation d'impôts étrangers prélevés à la source |  | 1967-09-01 | 2009-01-01 ([RO 2008 5073](https://fedlex.data.admin.ch/eli/oc/2008/703)) |
 | [672.201.1](672.201.1%20Ordonnance%201%20du%20DFF%20relative%20%C3%A0%20l%27imputation%20forfaitaire%20d%27imp%C3%B4t%20%281967%29.md) | Ordonnance 1 du DFF du 6 décembre 1967 relative à l'imputation forfaitaire d'impôt |  | 1968-01-01 | 2013-01-01 ([RO 2012 5983](https://fedlex.data.admin.ch/eli/oc/2012/702)) |
 | [672.201.3](672.201.3%20Ordonnance%202%20relative%20%C3%A0%20l%27imputation%20forfaitaire%20d%27imp%C3%B4t.md) | Ordonnance 2 du 12 février 1973 relative à l'imputation forfaitaire d'impôt |  | 1973-03-01 | 1982-01-01 ([RO 1981 1999](https://fedlex.data.admin.ch/eli/oc/1981/1999_1999_1999)) |
