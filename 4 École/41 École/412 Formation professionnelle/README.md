@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 201](https://img.shields.io/badge/Actes-201-A3261F)
+![Actes: 202](https://img.shields.io/badge/Actes-202-A3261F)
 
 ## Actes
 
@@ -200,6 +200,7 @@
 | [412.101.221.89](412.101.221.89%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20constructrice-constructeur%E2%80%A6%20%28CFC%29%20%282012%29.md) | Ordonnance du SEFRI du 5 novembre 2012 sur la formation professionnelle initiale de constructrice/constructeur d'appareils industriels avec certificat fédéral de capacité (CFC) |  | 2013-01-01 | 2013-01-01 ([RO 2012 6981](https://fedlex.data.admin.ch/eli/oc/2012/851)) |
 | [412.101.221.90](412.101.221.90%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29%20%282012%29.md) | Ordonnance du SEFRI du 13 novembre 2012 sur la formation professionnelle initiale de micromécanicienne/micromécanicien avec certificat fédéral de capacité (CFC) |  | 2013-01-01 | 2013-01-01 ([RO 2012 6773](https://fedlex.data.admin.ch/eli/oc/2012/817)) |
 | [412.101.221.91](412.101.221.91%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20mouleuse%20de%20fonderie-mouleur%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 27 novembre 2012 sur la formation professionnelle initiale de mouleuse de fonderie/mouleur de fonderie avec certificat fédéral de capacité (CFC) |  | 2013-02-01 | 2013-02-01 ([RO 2013 23](https://fedlex.data.admin.ch/eli/oc/2013/4)) |
+| [412.101.221.92](412.101.221.92%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 3 décembre 2012 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de photographe de laboratoire et du programme d'enseignement professionnel correspondant |  | 2013-02-01 | 2013-02-01 ([RO 2013 289](https://fedlex.data.admin.ch/eli/oc/2013/45)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6%20%282006%29.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29%20%282005%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29%20%282009%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
