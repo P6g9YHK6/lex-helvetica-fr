@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2013-01-01"
+version_date: "2013-02-09"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -361,7 +361,7 @@ Le vote ne peut être exercé que par l’utilisation :
 
 #### Art. 57(38) Manière d’exprimer sa volonté <a id="art-57"></a>
 
-1 Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune des questions posées. 2 Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée.
+1 Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune des questions posées. 2 Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée. Assainissement financier 3 Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 53B de la constitution de la République et canton de Genève, du 24 mai 1847, l’électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée.(51)
 
 #### Art. 58 Choix des candidats <a id="art-58"></a>
 
@@ -405,9 +405,7 @@ Le vote par procuration est interdit.
 1 Les suffrages nominatifs ou de liste sont déclarés nuls :
 
 - a) s’ils figurent au verso du bulletin;
-- b) s’ils indiquent le nom d’une personne qui n’est pas candidate, hormis le cas visé par l’article 58, alinéa 2. (5) Cumul
-
-2 A l’exception de l’élection au Conseil national, les suffrages cumulés pour un candidat ne comptent que pour un seul. (9)
+- b) s’ils indiquent le nom d’une personne qui n’est pas candidate, hormis le cas visé par l’article 58, alinéa 2. (5) 2 A l’exception de l’élection au Conseil national, les suffrages cumulés pour un candidat ne comptent que pour un seul. (9)
 
 #### Art. 65A(38) Bulletins et votes blancs <a id="art-65a"></a>
 
@@ -415,7 +413,8 @@ Le vote par procuration est interdit.
 
 - a) lorsqu’aucune case n'est cochée sur le bulletin ou le bulletin électronique relativement à la question posée;
 - b) lorsque la case « oui » et la case « non » sont cochées;
-- c) lorsque les deux cases concernant la question subsidiaire sont cochées. (46)
+- c) lorsque les deux cases concernant la question subsidiaire sont cochées; (46)
+- d) lorsque les deux cases concernant le choix de la variante en matière d’assainissement financier sont cochées. (51)
 
 4 Les bulletins et votes blancs ne sont pas valables et ne participent pas au décompte des suffrages. 5 Lors d’une votation fédérale sur une initiative populaire et un contreprojet direct, le vote blanc est considéré comme « sans réponse » au sens de l’article 76, alinéa 2, de la loi fédérale sur les droits politiques, du 17 décembre 1976.(46)
 
@@ -562,7 +561,9 @@ Canton 1 La publication des lois et des dispositions budgétaires qui sont soumi
 - a) informer par écrit le Conseil d’Etat de leur décision ou, en matière communale, le maire de leur commune;
 - b) désigner un mandataire chargé d’agir en leur nom et auquel les communications officielles sont adressées valablement;
 - c) soumettre à l’approbation préalable du service des votations et élections un spécimen des listes destinées à recevoir les signatures; (16)
-- d) pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins : 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale, 2° 5 électeurs autorisés à la retirer lors d’une initiative municipale. (7) 2 Dans le cas d’une initiative, la liste peut contenir un bref exposé des motifs.
+- d) pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins : 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale, 2° 5 électeurs autorisés à la retirer lors d’une initiative municipale. (7)
+
+2 Dans le cas d’une initiative, la liste peut contenir un bref exposé des motifs.
 
 ##### Art. 86A(39) Nombre de signatures <a id="art-86a"></a>
 
@@ -640,7 +641,7 @@ La majorité qualifiée est la majorité relative exprimée par au moins le tier
 
 ##### Art. 99 Absence de liste <a id="art-99"></a>
 
-1 En cas d’absence de liste, les citoyens éligibles qui ont obtenu le plus grand nombre de suffrages sont déclarés élus. Egalité des suffrages 2 En cas d’égalité des suffrages, le citoyen éligible le plus âgé est élu. Candidats de même âge 3 En cas d’égalité des suffrages entre candidats du même âge, il est procédé au tirage au sort par les soins de la chancellerie d’Etat.
+1 En cas d’absence de liste, les citoyens éligibles qui ont obtenu le plus grand nombre de suffrages sont déclarés élus. 2 En cas d’égalité des suffrages, le citoyen éligible le plus âgé est élu. Candidats de même âge 3 En cas d’égalité des suffrages entre candidats du même âge, il est procédé au tirage au sort par les soins de la chancellerie d’Etat.
 
 ##### Art. 100(9) Second tour <a id="art-100"></a>
 
@@ -784,8 +785,6 @@ Le dépouillement s’opère par les scrutateurs désignés conformément à la 
 ##### Art. 129(17) Publication des résultats <a id="art-129"></a>
 
 Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de l’élection.
-
-Election complémentaire par les employeurs et salariés (17)
 
 ##### Art. 130(17) Second tour de scrutin <a id="art-130"></a>
 
@@ -1176,3 +1175,9 @@ Modifications :
 49\. n.t. : rectification selon 7C/1, B 2 05 (45/3, 140/2, 140/3) 03.09.2012 03.09.2012
 
 50\. n.t. : 9 11.10.2012 01.01.2013
+
+51\. n. : 57/3, 65A/3d 13.12.2012 09.02.2013
+
+Egalité des suffrages
+
+Election complémentaire par les employeurs et salariés (17)
