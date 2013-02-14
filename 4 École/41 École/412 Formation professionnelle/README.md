@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 200](https://img.shields.io/badge/Actes-200-A3261F)
+![Actes: 201](https://img.shields.io/badge/Actes-201-A3261F)
 
 ## Actes
 
@@ -207,4 +207,5 @@
 | [412.106.141](412.106.141%20R%C3%A8glement%20du%20conseil%20de%20l%27IFFP%20sur%20le%20personnel%20de%20l%27Institut%E2%80%A6%20%28R%C3%A8glement%20du%20personnel%20de%20l%27IFFP%29.md) | Règlement du conseil de l'IFFP du 22 septembre 2006 sur le personnel de l'Institut fédéral des hautes études en formation professionnelle (Règlement du personnel de l'IFFP) |  | 2007-01-01 | 2007-01-01 ([RO 2006 5689](https://fedlex.data.admin.ch/eli/oc/2006/845)) |
 | [412.106.16](412.106.16%20R%C3%A8glement%20du%20conseil%20de%20l%E2%80%99institut%20sur%20les%20%C3%A9moluments%E2%80%A6%20%28R%C3%A8glement%20sur%20les%20%C3%A9moluments%20de%20l%E2%80%99IFFP%29.md) | Règlement du conseil de l’institut sur les émoluments de l’Institut fédéral des hautes études en formation professionnelle (Règlement sur les émoluments de l’IFFP) |  | 2011-08-01 | 2011-08-01 ([RO 2011 3255](https://fedlex.data.admin.ch/eli/oc/2011/426)) |
 | [412.109.3](412.109.3%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20dans%20le%20domaine%20du%20Secr%C3%A9tariat%20d%27%C3%89tat%20%C3%A0%20la%20formation%E2%80%A6.md) | Ordonnance du 16 juin 2006 sur les émoluments perçus dans le domaine du Secrétariat d'État à la formation, à la recherche et à l'innovation (Ordonnance sur les émoluments du SEFRI, OEmol-SEFRI) | OEmol-SEFRI | 2006-08-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [412.11](412.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20soutien%20des%20associations%20fa%C3%AEti%C3%A8res%20du%20domaine%20de%20la%20formation%20continue.md) | Loi fédérale du 16 mars 2012 sur le soutien des associations faîtières du domaine de la formation continue |  | 2012-03-17 | 2012-03-17 ([RO 2012 1469](https://fedlex.data.admin.ch/eli/oc/2012/195)) |
+| [412.11](412.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20soutien%20des%20associations%20fa%C3%AEti%C3%A8res%20de%20la%20formation%20continue.md) | Loi fédérale du 28 septembre 2012 sur le soutien des associations faîtières de la formation continue |  | 2013-02-15 | 2013-02-15 ([RO 2013 385](https://fedlex.data.admin.ch/eli/oc/2013/65)) |
+| [412.11](412.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20soutien%20des%20associations%20fa%C3%AEti%C3%A8res%20du%20domaine%20de%20la%20formation%20continue%20%282012-195%29.md) | Loi fédérale du 16 mars 2012 sur le soutien des associations faîtières du domaine de la formation continue |  | 2012-03-17 | - |
