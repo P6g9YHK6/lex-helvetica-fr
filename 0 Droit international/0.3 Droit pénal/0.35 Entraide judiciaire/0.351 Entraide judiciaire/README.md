@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Domaines
 
@@ -21,6 +21,7 @@
 | [0.351.6](0.351.6%20Accord%20avec%20Eurojust%20%282008%29.md) | Accord du 27 novembre 2008 entre la Suisse et Eurojust |  | 2011-07-22 | 2011-07-22 ([RO 2011 3667](https://fedlex.data.admin.ch/eli/oc/2011/514)) |
 | [0.351.912.7](0.351.912.7%20Accord%20d%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20alg%C3%A9rienne%E2%80%A6%20%282006%29.md) | Accord du 3 juin 2006 d'entraide judiciaire en matière pénale entre le gouvernement de la Confédération suisse et le Gouvernement de la République algérienne démocratique et populaire |  | 2007-12-16 | 2007-12-16 ([RO 2007 6933](https://fedlex.data.admin.ch/eli/oc/2007/897)) |
 | [0.351.913.61](0.351.913.61%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20d%27Allemagne%20en%20vue%20de%20compl%C3%A9ter%E2%80%A6%20%28avec%20observations%20et%20liste%29.md) | Accord du 13 novembre 1969 entre la Confédération suisse et la République fédérale d'Allemagne en vue de compléter la Convention européenne d'entraide judiciaire en matière pénale du 20 avril 1959 et de faciliter son application (avec observations et liste) |  | 1977-01-01 | 2013-01-01 ([RO 1977 85](https://fedlex.data.admin.ch/eli/oc/1977/85_85_85)) |
+| [0.351.915.4](0.351.915.4%20Trait%C3%A9%20d%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20la%20R%C3%A9publique%20argentine%20%282009%29.md) | Traité d'entraide judiciaire en matière pénale du 10 novembre 2009 entre la Confédération suisse et la République argentine |  | 2013-02-16 | 2013-02-16 ([RO 2013 501](https://fedlex.data.admin.ch/eli/oc/2013/95)) |
 | [0.351.915.8](0.351.915.8%20Trait%C3%A9%20avec%20l%27Australie%20sur%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20%281991%29.md) | Traité du 25 novembre 1991 entre la Suisse et l'Australie sur l'entraide judiciaire en matière pénale |  | 1994-07-31 | 1994-07-31 ([RO 1994 849](https://fedlex.data.admin.ch/eli/oc/1994/849_849_849)) |
 | [0.351.916.32](0.351.916.32%20Accord%20avec%20la%20R%C3%A9publique%20d%27Autriche%20en%20vue%20de%20compl%C3%A9ter%20la%20Convention%20europ%C3%A9enne%E2%80%A6%20%28avec%20liste%29.md) | Accord du 13 juin 1972 entre la Confédération suisse et la République d'Autriche en vue de compléter la Convention européenne d'entraide judiciaire en matière pénale du 20 avril 1959 et de faciliter son application (avec liste) |  | 1974-12-14 | 2013-01-01 ([RO 1974 1996](https://fedlex.data.admin.ch/eli/oc/1974/1996_1996_1996)) |
 | [0.351.919.81](0.351.919.81%20Trait%C3%A9%20d%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rative%20du%20Br%C3%A9sil%20%282004%29.md) | Traité d'entraide judiciaire en matière pénale du 12 mai 2004 entre la Confédération suisse et la République fédérative du Brésil |  | 2009-07-27 | 2009-07-27 ([RO 2009 3643](https://fedlex.data.admin.ch/eli/oc/2009/457)) |
