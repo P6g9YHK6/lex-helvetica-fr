@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2013-01-01"
+version_date: "2013-02-21"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -75,7 +75,7 @@ Le Tribunal de protection de l'adulte et de l'enfant (ci-après : Tribunal de pr
 - d) accorder le consentement aux actes du curateur (art. 416 et 417 CC);
 - e) procéder au changement de tuteur ou de curateur désigné au sein d’un service officiel;
 - f) accorder des dispenses à des parents ou à des proches dans le cadre de la curatelle (ou de la tutelle d’un mineur) qui leur est confiée (art. 420 CC);
-- g) constater ou prononcer la libération du curateur de ses fonctions (art.  421, 422 et 423 CC);
+- g) constater ou prononcer la libération du curateur de ses fonctions (art. 421, 422 et 423 CC);
 - h) dispenser le curateur professionnel de l’obligation d’établir un rapport final, le cas échéant les comptes finaux, en cas de fin des rapports de travail (art. 425, al. 1, CC);
 - i) déléguer à l'institution la compétence de libérer la personne placée à des fins d'assistance (art. 428, al. 2, CC);
 - j) intervenir pour demander toute information ou rapport en vue d’un examen périodique d’une mesure de placement à des fins d’assistance (art. 431 CC);
@@ -1398,9 +1398,9 @@ Lorsque la créance résultant du contrat d'assurance est exigible, l'assureur, 
 
 3 Le département des affaires régionales, de l’économie et de la santé est compétent, en collaboration avec le département de la sécurité, pour recevoir les déclarations relatives aux chiens errants (art. 720a CC). 4 Le Conseil d'Etat fixe par règlement les modalités selon lesquelles s'effectue, entre les mains de la police, le dépôt des choses trouvées. Il peut notamment ordonner ce dépôt pour les choses dont la valeur excède manifestement 10 F, ainsi que régler la procédure à suivre à l'expiration du délai de 5 ans prévu à l'article 722 CC.
 
-### Art. 230 Surveillance des fondations et des institutions de prévoyance <a id="art-230"></a>
+### Art. 230(1) Surveillance des fondations et des institutions de prévoyance <a id="art-230"></a>
 
-1 L'autorité de surveillance des fondations et des institutions de prévoyance dépend du département des finances. 2 Le Conseil d'Etat fixe par règlement les modalités de cette surveillance. 3 Le Conseil d'Etat est compétent pour modifier l'organisation ou le but des fondations de droit privé (art. 85, 86 et 86a CC), ainsi que pour prononcer leur dissolution (art. 88 CC). Il peut déléguer sa compétence au conseiller d'Etat chargé du département des finances.
+L'autorité compétente en matière de surveillance des fondations et des institutions de prévoyance est désignée par la loi sur la surveillance des fondations de droit civil et des institutions de prévoyance, du 14 octobre 2011.
 
 ### Art. 231 Office de la jeunesse <a id="art-231"></a>
 
@@ -1525,4 +1525,7 @@ La présente loi entre en vigueur le 1 er janvier 2013.
 
 ### L d’application du code civil suisse et d’autres lois fédérales en matière civile
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 216A/3a, B 1 01 (230) | 21.02.2013 | 21.02.2013 |
+|---|---|---|
