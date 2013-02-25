@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [474.11](474.11%20Ordonnance%20sur%20les%20imp%C3%B4ts%20eccl%C3%A9siastiques.md) | Ordonnance sur les impôts ecclésiastiques |  | 1979-01-01 | 1979-01-01 |
+| [474.11](474.11%20Ordonnance%20sur%20les%20imp%C3%B4ts%20eccl%C3%A9siastiques.md) | Ordonnance sur les impôts ecclésiastiques |  | 1979-01-01 | 2013-02-26 |
