@@ -24,7 +24,7 @@
 | [C 1 10.11](C%201%2010.11%20R%C3%A8glement%20relatif%20%C3%A0%20la%20construction%2C%20%C3%A0%20la%20r%C3%A9novation%20et%20%C3%A0%20la%20transformation%20des%20locaux%E2%80%A6%20%28RCLSP%29.md) | Règlement relatif à la construction, à la rénovation et à la transformation des locaux scolaires de l’enseignement primaire | RCLSP | 1994-01-01 | 2012-09-03 |
 | [C 1 10.14](C%201%2010.14%20R%C3%A8glement%20concernant%20la%20formation%20des%20ma%C3%AEtresses%20et%20ma%C3%AEtres%20de%20disciplines%20sp%C3%A9ciales%E2%80%A6%20%28RFMDS%29.md) | Règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l'enseignement primaire | RFMDS | 2002-09-01 | 2011-12-29 |
 | [C 1 10.18](C%201%2010.18%20R%C3%A8glement%20relatif%20aux%20dispenses%20d%E2%80%99%C3%A2ge%20%28RDAge%29.md) | Règlement relatif aux dispenses d’âge | RDAge | 2005-08-22 | 2011-12-29 |
-| [C 1 10.19](C%201%2010.19%20R%C3%A8glement%20sur%20les%20conseils%20d%27%C3%A9tablissement%20%28RCEt%29.md) | Règlement sur les conseils d'établissement | RCEt | 2007-12-29 | 2012-02-15 |
+| [C 1 10.19](C%201%2010.19%20R%C3%A8glement%20sur%20les%20conseils%20d%27%C3%A9tablissement%20%28RCEt%29.md) | Règlement sur les conseils d'établissement | RCEt | 2007-12-29 | 2013-02-27 |
 | [C 1 10.21](C%201%2010.21%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20primaire%20%28REP%29.md) | Règlement de l’enseignement primaire | REP | 2005-08-22 | 2012-06-06 |
 | [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20secondaire%20%28RES%29.md) | Règlement de l’enseignement secondaire | RES | 2005-04-02 | 2011-10-20 |
 | [C 1 10.26](C%201%2010.26%20R%C3%A8glement%20du%20cycle%20d%27orientation%20%28RCO%29.md) | Règlement du cycle d'orientation | RCO | 2010-08-30 | 2011-12-29 |
