@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [866.2.12](866.2.12%20Ordonnance%20concernant%20l%27attribution%20de%20la%20main-d%27oeuvre%20%C3%A9trang%C3%A8re.md) | Ordonnance concernant l'attribution de la main-d'oeuvre étrangère |  | 2003-01-01 | 2012-08-01 ([FR 2012_058](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3459/pdf_file)) |
-| [866.2.16](866.2.16%20Ordonnance%20fixant%20les%20%C3%A9moluments%20pour%20l%E2%80%99octroi%20d%E2%80%99autorisations%20de%20travail%20%C3%A0%20des%20%C3%A9trangers.md) | Ordonnance fixant les émoluments pour l’octroi d’autorisations de travail à des étrangers |  | 2004-06-01 | 2008-01-01 ([FR 2007_124](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1115/pdf_file)) |
+| [866.2.16](866.2.16%20Ordonnance%20fixant%20les%20%C3%A9moluments%20pour%20l%27octroi%20d%27autorisations%20de%20travail%20%C3%A0%20des%20%C3%A9trangers.md) | Ordonnance fixant les émoluments pour l'octroi d'autorisations de travail à des étrangers |  | 2004-06-01 | 2013-03-01 ([FR 2013_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3631/pdf_file)) |
