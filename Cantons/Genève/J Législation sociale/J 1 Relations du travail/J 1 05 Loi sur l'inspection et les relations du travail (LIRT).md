@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2011-09-27"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 12 mars 2004
 
 (Entrée en vigueur : 15 mai 2004)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l'arrêté fédéral concernant la convention internationale sur l'inspection du travail dans l'industrie et le commerce, du 16 juin 1949; vu l'arrêté fédéral modifiant et complétant l'arrêté qui concerne la convention internationale sur l'inspection du travail dans l'industrie et le commerce, du 8 mars 1971; vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964 (ci-après : la loi sur le travail) et ses ordonnances d'application; vu l'ordonnance du département fédéral de l'économie sur les activités dangereuses ou pénibles en cas de grossesse et de maternité, du 20 mars 2001; vu le titre sixième de la loi fédérale sur l'assurance-accidents, du 20 mars 1981; vu l'ordonnance fédérale sur la prévention des accidents et des maladies professionnelles, du 19 décembre 1983; vu la loi fédérale sur le travail à domicile, du 20 mars 1981; vu la loi fédérale sur la sécurité d'installations et d'appareils techniques, du 19 mars 1976; vu la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956; vu les articles 359 et suivants du code des obligations; vu la loi fédérale sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement, du 8 octobre 1999 (ciaprès : la loi sur les travailleurs détachés) et son ordonnance d'application, du 21 mai 2003 (ci-après : l’ordonnance sur les travailleurs détachés);(4) vu la loi fédérale sur les étrangers, du 16 décembre 2005 (ci-après : la loi sur les étrangers) et l'ordonnance relative à l’admission, au séjour et à l’exercice d’une activité lucrative, du 24 octobre 2007;(4) vu la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005 (ci-après : la loi fédérale sur le travail au noir) et son ordonnance d'application, du 6 septembre 2006 (ci-après : l’ordonnance sur le travail au noir),(4) décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l'arrêté fédéral concernant la convention internationale sur l'inspection du travail dans l'industrie et le commerce, du 16 juin 1949; vu l'arrêté fédéral modifiant et complétant l'arrêté qui concerne la convention internationale sur l'inspection du travail dans l'industrie et le commerce, du 8 mars 1971; vu la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964 (ci-après : la loi sur le travail) et ses ordonnances d'application; vu l'ordonnance du Département fédéral de l'économie, de la formation et de la recherche (10) sur les activités dangereuses ou pénibles en cas de grossesse et de maternité, du 20 mars 2001; vu le titre sixième de la loi fédérale sur l'assurance-accidents, du 20 mars 1981; vu l'ordonnance fédérale sur la prévention des accidents et des maladies professionnelles, du 19 décembre 1983; vu la loi fédérale sur le travail à domicile, du 20 mars 1981; vu la loi fédérale sur la sécurité d'installations et d'appareils techniques, du 19 mars 1976; vu la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956; vu les articles 359 et suivants du code des obligations; vu la loi fédérale sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement, du 8 octobre 1999 (ciaprès : la loi sur les travailleurs détachés) et son ordonnance d'application, du 21 mai 2003 (ci-après : l’ordonnance sur les travailleurs détachés);(4) vu la loi fédérale sur les étrangers, du 16 décembre 2005 (ci-après : la loi sur les étrangers) et l'ordonnance relative à l’admission, au séjour et à l’exercice d’une activité lucrative, du 24 octobre 2007;(4) vu la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005 (ci-après : la loi fédérale sur le travail au noir) et son ordonnance d'application, du 6 septembre 2006 (ci-après : l’ordonnance sur le travail au noir),(4) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -431,3 +431,5 @@ Modifications :
 8\. n.t. : rectification selon 7C/1, B 2 05 (47/1) 01.01.2011 01.01.2011
 
 9\. n. : section 6 du chap. IV, 39 27.05.2011 27.09.2011
+
+10\. n.t. : rectification selon 7C/1, B 2 05 (4°cons.) 04.03.2013 04.03.2013
