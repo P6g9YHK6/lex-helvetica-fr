@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2012-09-15"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -369,7 +369,7 @@ Si l’un des sièges du bureau devient vacant, le Grand Conseil le pourvoit d�
 
 - a) de la garde et de l’apposition du sceau du Grand Conseil;
 - b) de la tenue des registres;
-- c) de la gestion active des archives du Grand Conseil et de leur bonne transmission aux Archives d’Etat;
+- c) de la gestion active des archives du Grand Conseil et de leur bonne transmission aux Archives d’Etat de Genève (103);
 - d) de la rédaction et de la distribution rapide du procès-verbal des séances du Grand Conseil qu’il contresigne;
 - e) de l'établissement, selon les instructions du bureau, du projet de budget et de la préparation du compte rendu administratif et financier du Grand Conseil et du secrétariat général du Grand Conseil;(76)
 - f) de la réception et de l’acheminement (le cas échéant de la multiplication et de l’impression) des textes déposés par les députés ou par le Conseil d’Etat, ainsi que des documents nécessaires au bon fonctionnement du Grand Conseil et du Conseil d’Etat dans le cadre de leurs attributions constitutionnelles et de leurs relations parlementaires réciproques;
@@ -760,7 +760,7 @@ Après que le procès-verbal a été approuvé, la minute en est signée par le 
 
 #### Art. 103(47) Procédure <a id="art-103"></a>
 
-1 La liste de la correspondance reçue, indiquant son acheminement, est distribuée aux députés au début de chaque session, ainsi qu’aux journalistes accrédités. Copie de la correspondance est remise à chaque chef de groupe. 2 Chaque député peut demander copie de la correspondance. 3 Un député, appuyé par 10 collègues, peut demander qu’une lettre figure intégralement au Mémorial. 4 Si cette correspondance concerne un point précis de l’ordre du jour, elle figurera à ce point du Mémorial. 5 Un député, appuyé par 20 collègues, peut demander la lecture d’une lettre. Si celle-ci concerne un point précis de l’ordre du jour, elle sera lue à ce point. Aucun débat ne peut être ouvert à la suite de cette lecture. 6 Après 10 ans, la correspondance est déposée aux Archives d’Etat.
+1 La liste de la correspondance reçue, indiquant son acheminement, est distribuée aux députés au début de chaque session, ainsi qu’aux journalistes accrédités. Copie de la correspondance est remise à chaque chef de groupe. 2 Chaque député peut demander copie de la correspondance. 3 Un député, appuyé par 10 collègues, peut demander qu’une lettre figure intégralement au Mémorial. 4 Si cette correspondance concerne un point précis de l’ordre du jour, elle figurera à ce point du Mémorial. 5 Un député, appuyé par 20 collègues, peut demander la lecture d’une lettre. Si celle-ci concerne un point précis de l’ordre du jour, elle sera lue à ce point. Aucun débat ne peut être ouvert à la suite de cette lecture. 6 Après 10 ans, la correspondance est déposée aux Archives d’Etat de Genève (103).
 
 ### Chapitre V Elections
 
@@ -1204,7 +1204,7 @@ Le Grand Conseil publie sur son site Internet les décisions de l’autorité ju
 - a) par les originaux des textes adoptés par le Grand Conseil;
 - b) par toutes autres pièces dignes d’être conservées.
 
-2 Après 10 ans, ces registres sont déposés aux Archives d’Etat. (19)
+2 Après 10 ans, ces registres sont déposés aux Archives d’Etat de Genève (103).(19)
 
 ## Titre IV Commissions
 
@@ -1279,7 +1279,7 @@ La présence aux séances est constatée par la signature des députés sur la f
 - a) l’auteur du projet ou de la proposition;
 - b) le président.
 
-2 Le projet ou la proposition ne peut faire l’objet que d’un seul rapport de majorité. 3 Les minorités peuvent désigner des rapporteurs. Les rapports de minorité doivent être annoncés en commission à l’issue du vote final et déposés dans le délai imparti par la commission. 4 La commission détermine l’ordre des rapports de minorité. 5 Les votes d’abstention ne peuvent donner lieu à un rapport .
+2 Le projet ou la proposition ne peut faire l’objet que d’un seul rapport de majorité. 3 Les minorités peuvent désigner des rapporteurs. Les rapports de minorité doivent être annoncés en commission à l’issue du vote final et déposés dans le délai imparti par la commission. 4 La commission détermine l’ordre des rapports de minorité. 5 Les votes d’abstention ne peuvent donner lieu à un rapport.
 
 #### Art. 189(46) Procès-verbaux <a id="art-189"></a>
 
@@ -1291,7 +1291,7 @@ La présence aux séances est constatée par la signature des députés sur la f
 - d) sauf décision contraire de la commission, aux personnes qui assistent régulièrement à ses séances et travaux;
 - e) sur décision de la commission, aux personnes auditionnées, sous la forme d’extraits comportant les passages relatant leur propos.
 
-3 Les propositions de corrections doivent être soumises à la commission lors de sa prochaine séance, sauf dérogation accordée par la commission. 4 Les corrections reconnues justifiées par la commission sont incorporées à la version définitive du procès-verbal, qui doit alors comporter une mention adéquate relative à son approbation. 5 Le procès-verbal approuvé est diffusé aux personnes mentionnées à l'alinéa 2, lettres a à d, ainsi que, sauf décision contraire de la commission, aux autres députés et autres conseillers d'Etat et aux assistants politiques qui en font la demande.(48) 6 Il ne peut être communiqué à d'autres personnes que sur décision prise souverainement par la commission ou, pour les commissions dissoutes, par le bureau. Cette décision peut être assortie de charges et conditions. Elle n'est pas sujette à recours.(48) 7 Après 10 ans, les procès-verbaux sont déposés aux Archives d’Etat.
+3 Les propositions de corrections doivent être soumises à la commission lors de sa prochaine séance, sauf dérogation accordée par la commission. 4 Les corrections reconnues justifiées par la commission sont incorporées à la version définitive du procès-verbal, qui doit alors comporter une mention adéquate relative à son approbation. 5 Le procès-verbal approuvé est diffusé aux personnes mentionnées à l'alinéa 2, lettres a à d, ainsi que, sauf décision contraire de la commission, aux autres députés et autres conseillers d'Etat et aux assistants politiques qui en font la demande.(48) 6 Il ne peut être communiqué à d'autres personnes que sur décision prise souverainement par la commission ou, pour les commissions dissoutes, par le bureau. Cette décision peut être assortie de charges et conditions. Elle n'est pas sujette à recours.(48) 7 Après 10 ans, les procès-verbaux sont déposés aux Archives d’Etat de Genève (103).
 
 #### Art. 189A(56) Secrétaires de commissions <a id="art-189a"></a>
 
@@ -1619,7 +1619,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 ###### Art. 230A(28) Composition et attributions <a id="art-230a"></a>
 
-1 Dès le début de la législature, le Grand Conseil nomme une commission des affaires communales, régionales et internationales , composée de 15 membres. 2 La commission est compétente pour étudier et approfondir les objets que le Grand Conseil décide de lui envoyer touchant notamment :
+1 Dès le début de la législature, le Grand Conseil nomme une commission des affaires communales, régionales et internationales, composée de 15 membres. 2 La commission est compétente pour étudier et approfondir les objets que le Grand Conseil décide de lui envoyer touchant notamment :
 
 - a) les objets cités à l’article 173, alinéa 2, lettre b, de la loi;
 - b) les objets relatifs à la Genève internationale, à l’aide humanitaire et au développement ainsi qu’aux prises de position sur un sujet international;
@@ -1914,3 +1914,5 @@ Modifications :
 101\. n. : section 2A du chap. VII du titre III, 139; 20.04.2012 16.06.2012 n.t. : section 2 du chap. VII du titre III, 137, 138
 
 102\. n.t. : 163, 164, 165, 166; 29.06.2012 15.09.2012 a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E
+
+103\. n.t. : rectification selon 7C/1, B 2 05 (41/3c, 103/6, 178/2, 189/7) 04.03.2013 04.03.2013
