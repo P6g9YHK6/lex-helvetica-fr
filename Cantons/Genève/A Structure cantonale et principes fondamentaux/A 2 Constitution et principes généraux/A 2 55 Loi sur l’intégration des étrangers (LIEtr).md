@@ -4,7 +4,7 @@ nr: "A 2 55"
 title: "Loi sur l’intégration des étrangers"
 short: "LIEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31236"
-version_date: "2008-11-11"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2001-09-15"
 source_format: "pdf"
@@ -52,7 +52,7 @@ Pour mettre en œuvre la politique d’intégration dont il détermine les ligne
 - b) la connaissance et l’accès au tissu social genevois, notamment par l’apprentissage de la langue et la participation aux manifestations culturelles, sportives et de loisirs;
 - c) l’accès aux associations et institutions compétentes en matière d’assurances, d’aides sociales, de garde d’enfants, de soins, d’emploi, de logement;
 - d) l’accès aux associations d’étrangers et à celles qui ont pour but l’accueil et l’intégration des étrangers;
-- e) la connaissance de leurs droits, notamment en collaboration avec le service pour la promotion de l’égalité entre homme et femme;
+- e) la connaissance de leurs droits, notamment en collaboration avec le bureau de la promotion de l’égalité entre femmes et hommes (2);
 - f) la connaissance et, le cas échéant, la mise en œuvre des dispositions pénales sur le racisme.
 
 3 Il apporte son soutien aux partenaires publics et privés concernés par l’intégration et favorise leurs contacts, leur collaboration et leur coordination. 4 Il cherche également à sensibiliser la population résidente du canton à la diversité culturelle et informe régulièrement sur l’ensemble des activités en cours et sur les changements réalisés.
@@ -140,3 +140,4 @@ Modifications :
 
 | 1. n.t. : rectification selon 7C/1, B 2 05 (2/a, chap. II) | 11.11.2008 | 11.11.2008 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (4/2e) | 04.03.2013 | 04.03.2013 |

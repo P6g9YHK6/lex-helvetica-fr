@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2012-09-03"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -142,7 +142,7 @@ Le Conseil d’Etat édicte, par voie réglementaire, les dispositions d’exéc
 
 ## Art. 11(8) Disposition finale <a id="art-11"></a>
 
-1 La zone de développement 3 formant le « périmètre de développement de l’agglomération urbaine genevoise », créée par la loi du 29 juin 1957, demeure inchangée. 2 Sous réserve des dispositions de la présente loi, les normes de la 3 e zone de construction, au sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux terrains compris dans cette zone, dont les limites sont fixées par le plan ci-annexé, qui est déposé aux archives d’Etat.(11)
+1 La zone de développement 3 formant le « périmètre de développement de l’agglomération urbaine genevoise », créée par la loi du 29 juin 1957, demeure inchangée. 2 Sous réserve des dispositions de la présente loi, les normes de la 3 e zone de construction, au sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux terrains compris dans cette zone, dont les limites sont fixées par le plan ci-annexé, qui est déposé aux Archives d’Etat de Genève(34).(11)
 
 ## Art. 12(20) Disposition transitoire <a id="art-12"></a>
 
@@ -202,3 +202,4 @@ n.t. : (d. : 6/11 >> 6/13), 6/4-12
 | 31. n. : 2/4, 4B | 23.06.2011 | 30.08.2011 |
 | 32. n.t. : rectification selon 7C/1, B 2 05 (3/6) | 15.05.2012 | 15.05.2012 |
 | 33. n.t. : rectification selon 7C/1, B 2 05 (3/4, 3/7, 3/8, 3/10, 4A/5, 5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7) | 03.09.2012 | 03.09.2012 |
+| 34. n.t. : rectification selon 7C/1, B 2 05 (11/2) | 04.03.2013 | 04.03.2013 |
