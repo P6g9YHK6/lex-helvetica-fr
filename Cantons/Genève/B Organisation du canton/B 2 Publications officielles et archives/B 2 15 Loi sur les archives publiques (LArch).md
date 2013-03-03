@@ -4,7 +4,7 @@ nr: "B 2 15"
 title: "Loi sur les archives publiques"
 short: "LArch"
 link: "https://www.lexfind.ch/fe/de/tol/31656"
-version_date: "2011-01-01"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 La présente loi s’applique à l’ensemble des archives publiques genevoises, qui sont formées :
 
-- a) des fonds d’archives et collections réunis aux Archives d’Etat, de provenance publique ou privée;
+- a) des fonds d’archives et collections réunis aux Archives d’Etat de Genève (5) (ci-après : Archives d’Etat), de provenance publique ou privée;
 - b) des archives des institutions publiques suivantes (ci-après : institutions publiques) : 1° des institutions dépendant de l'ancienne République de Genève ou aux droits desquelles cette dernière a succédé, 2° des pouvoirs exécutif, législatif et judiciaire cantonaux, ainsi que de leurs administrations et des commissions qui en ont dépendu ou en dépendent, 3° des communes, ainsi que de leurs administrations et des commissions qui en ont dépendu ou en dépendent, 4° des établissements et corporations de droit public cantonaux et communaux, ainsi que de leurs administrations et des commissions qui en ont dépendu ou en dépendent, 5° des groupements formés d’institutions publiques visées aux chiffres 1 à 4, 6° des personnes physiques ou morales et organismes chargés de remplir des tâches de droit public cantonal ou communal, dans les limites de l’accomplissement desdites tâches.(2)
 
 2 Les archives privées historiques qui méritent d’être protégées peuvent faire l’objet d’un classement conformément à la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976. 3 La présente loi s’applique aux archives privées déposées aux Archives d’Etat dans la mesure où une convention de dépôt n’y déroge pas. 4 La présente loi est appliquée de façon coordonnée avec la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. (2)
@@ -135,7 +135,7 @@ Dans le cadre de l’instruction du recours, la chambre administrative de la Cou
 
 ### Art. 21 Dispositions d’application <a id="art-21"></a>
 
-1 Le Conseil d’Etat édicte les dispositions relatives à l’application de la présente loi. 2 Il arrête le tarif de l’émolument prévu à l’article 11, alinéa 5, de la présente loi.
+1 Le Conseil d’Etat édicte les dispositions relatives à l’application de la présente loi. 2 Il arrête le tarif de l’émolument prévu à l’article 11, alinéa 2, de la présente loi.
 
 ### Art. 22 Clause abrogatoire <a id="art-22"></a>
 
@@ -162,3 +162,4 @@ n.t. : 1/1b, 4, 9/2, 11, 12; a. : 14/2, 14/3, 14/4
 | 3. n.t. : 12/6, 18/2 | 26.09.2010 | 01.01.2011 |
 |---|---|---|
 | 4. n.t. : rectification selon 7C/1, B 2 05 (20) | 01.01.2011 | 01.01.2011 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (1/1a) | 04.03.2013 | 04.03.2013 |

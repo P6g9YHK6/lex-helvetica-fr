@@ -4,7 +4,7 @@ nr: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 short: "LPRVers"
 link: "https://www.lexfind.ch/fe/de/tol/30977"
-version_date: "2013-01-01"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -26,7 +26,7 @@ La présente loi a pour but la protection du cours d’eau de la Versoix, de ses
 
 ## Art. 2 Périmètres et contenu <a id="art-2"></a>
 
-1 Le périmètre du territoire à protéger, délimité par le plan N o 29206-A-514-541 dressé par le département de l'aménagement, de l'équipement et du logement le 26 janvier 2001, modifié le 11 juin 2003, est régi par les dispositions de la présente loi. Il constitue une zone à protéger au sens de l’article 17 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et de l’article 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. 2 Le plan visé à l'alinéa 1 contient des mesures spécifiques complémentaires ou dérogatoires aux normes générales applicables à cette zone à protéger; ce plan fixe ou indique notamment :
+1 Le périmètre du territoire à protéger, délimité par le plan N° 29206-A-514-541 dressé par le département de l'aménagement, de l'équipement et du logement le 26 janvier 2001, modifié le 11 juin 2003, est régi par les dispositions de la présente loi. Il constitue une zone à protéger au sens de l’article 17 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et de l’article 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. 2 Le plan visé à l'alinéa 1 contient des mesures spécifiques complémentaires ou dérogatoires aux normes générales applicables à cette zone à protéger; ce plan fixe ou indique notamment :
 
 - a) les limites de la zone alluviale d'importance nationale ainsi que les limites des zones dignes d'une protection cantonale;
 - b) les limites des zones dangereuses dues aux crues et les zones d'instabilité et de glissement;
@@ -96,7 +96,7 @@ Les oppositions à la création d'une zone à protéger formées par : la commun
 
 ## Art. 15 Plan <a id="art-15"></a>
 
-Un exemplaire du plan No 29206-A-514-541 visé à l'article 2, certifié conforme par la présidence du Grand Conseil est déposé en annexe, aux Archives d'Etat.
+Un exemplaire du plan N° 29206-A-514-541 visé à l'article 2, certifié conforme par la présidence du Grand Conseil est déposé en annexe, aux Archives d'Etat de Genève (7).
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -113,3 +113,4 @@ Modifications :
 | 4. n.t. : 11/2 | 28.11.2010 | 01.01.2011 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (8, 13/1, 13/2) | 03.09.2012 | 03.09.2012 |
 | 6. n.t. : 11/2 | 11.10.2012 | 01.01.2013 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (15) | 04.03.2013 | 04.03.2013 |
