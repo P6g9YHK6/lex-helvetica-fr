@@ -4,7 +4,7 @@ nr: "L 4 13"
 title: "Loi sur la protection générale des rives du Rhône"
 short: "LPRRhône"
 link: "https://www.lexfind.ch/fe/de/tol/31315"
-version_date: "2012-09-03"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -26,11 +26,11 @@ La présente loi a pour but de protéger le site du Rhône, de ses rives et de l
 
 ## Art. 2 Périmètre <a id="art-2"></a>
 
-1 Le périmètre du territoire protégé, délimité par les plans n os 27850-600 et 27851-600 ci-annexés, est régi par les dispositions des articles 3 à 6 ci-après. Il constitue une zone à protéger au sens de l’article 17 de la loi fédérale sur l’aménagement du territoire et de l’article 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. 2 Un exemplaire des plans susvisés, certifié conforme par le président du Grand Conseil, est déposé en annexe aux archives d’Etat.
+1 Le périmètre du territoire protégé, délimité par les plans n os 27850-600 et 27851-600 ci-annexés, est régi par les dispositions des articles 3 à 6 ci-après. Il constitue une zone à protéger au sens de l’article 17 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et de l’article 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. 2 Un exemplaire des plans susvisés, certifié conforme par le président du Grand Conseil, est déposé en annexe aux Archives d’Etat de Genève (6).
 
 ## Art. 3 Restriction de bâtir <a id="art-3"></a>
 
-1 Aucune construction nouvelle, sous réserve de constructions d’utilité publique imposées par leur destination, ne peut être érigée à l’intérieur du périmètre délimité par les plans visés à l’article 2. L’agrandissement de peu d’importance, l’adaptation, la transformation, voire la reconstruction de bâtiments et d’installations existants, demeurent réservés. 2 Les constructions indispensables à l’activité agricole et horticole peuvent être autorisées pour autant qu’elles n’entrent pas en contradiction avec le but de la présente loi et ne portent pas atteinte au site. L’article 20 de la loi d’application de la loi fédérale sur l’aménagement du territoire est applicable pour le surplus.
+1 Aucune construction nouvelle, sous réserve de constructions d’utilité publique imposées par leur destination, ne peut être érigée à l’intérieur du périmètre délimité par les plans visés à l’article 2. L’agrandissement de peu d’importance, l’adaptation, la transformation, voire la reconstruction de bâtiments et d’installations existants, demeurent réservés. 2 Les constructions indispensables à l’activité agricole et horticole peuvent être autorisées pour autant qu’elles n’entrent pas en contradiction avec le but de la présente loi et ne portent pas atteinte au site. L’article 20 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, est applicable pour le surplus.
 
 ## Art. 4 Routes, chemins et autres aménagements <a id="art-4"></a>
 
@@ -62,3 +62,4 @@ Modifications :
 | 3. n.t. : 5 | 17.03.2006 | 16.05.2006 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2) | 30.05.2006 | 30.05.2006 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 03.09.2012 | 03.09.2012 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (2/2) | 04.03.2013 | 04.03.2013 |

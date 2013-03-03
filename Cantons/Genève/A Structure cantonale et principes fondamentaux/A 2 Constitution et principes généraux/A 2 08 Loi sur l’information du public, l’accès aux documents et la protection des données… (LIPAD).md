@@ -4,7 +4,7 @@ nr: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 short: "LIPAD"
 link: "https://www.lexfind.ch/fe/de/tol/31380"
-version_date: "2011-09-27"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -222,7 +222,7 @@ Les autres institutions soumises à la présente loi prennent les mesures néces
 
 #### Art. 29 Documents archivés <a id="art-29"></a>
 
-1 La conservation et l’archivage des documents sont régis par la loi sur les archives publiques, du 1 er décembre 2000. 2 L'accès aux documents versés aux Archives d'Etat ou que des institutions sont chargées d'archiver elles-mêmes en lieu et place des Archives d'Etat est régi par la loi sur les archives publiques, du 1er décembre 2000.(2) 3 L’alinéa 2 s’applique également aux documents archivés avant l’entrée en vigueur de la présente loi.
+1 La conservation et l’archivage des documents sont régis par la loi sur les archives publiques, du 1 er décembre 2000. 2 L'accès aux documents versés aux Archives d'Etat de Genève(6) ou que des institutions sont chargées d'archiver elles-mêmes en lieu et place des Archives d'Etat de Genève (6) est régi par la loi sur les archives publiques, du 1er décembre 2000.(2) 3 L’alinéa 2 s’applique également aux documents archivés avant l’entrée en vigueur de la présente loi.
 
 ### Chapitre IV(2) Médiation
 
@@ -632,3 +632,5 @@ Modifications :
 4\. n.t. : 60, 61/1 26.09.2010 01.01.2011
 
 5\. n.t. : 64/2 27.05.2011 27.09.2011
+
+6\. n.t. : rectification selon 7C/1, B 2 05 (29/2) 04.03.2013 04.03.2013
