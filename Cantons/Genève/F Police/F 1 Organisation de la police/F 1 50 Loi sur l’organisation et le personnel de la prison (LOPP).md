@@ -4,7 +4,7 @@ nr: "F 1 50"
 title: "Loi sur l’organisation et le personnel de la prison"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2012-09-03"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
@@ -30,7 +30,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2(11) Autorité supérieure <a id="art-2"></a>
 
-La direction et le personnel de la prison sont placés sous l’autorité du directeur de l’office pénitentiaire.
+La direction et le personnel de la prison sont placés sous l’autorité du directeur général de l’office cantonal de la détention (25).
 
 ### Art. 3 Etat du personnel <a id="art-3"></a>
 
@@ -256,3 +256,4 @@ n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2; a. : 30, 31
 | 22. n.t. : rectification selon 7C/1, B 2 05 (20A (note), 20A/1, 20A/2, 20A/3) | 01.01.2011 | 01.01.2011 |
 | 23. n.t. : 16/1 | 15.04.2011 | 01.07.2011 |
 | 24. n.t. : rectification selon 7C/1, B 2 05 (3/3) | 03.09.2012 | 03.09.2012 |
+| 25. n.t. : rectification selon 7C/1, B 2 05 (2) | 04.03.2013 | 04.03.2013 |
