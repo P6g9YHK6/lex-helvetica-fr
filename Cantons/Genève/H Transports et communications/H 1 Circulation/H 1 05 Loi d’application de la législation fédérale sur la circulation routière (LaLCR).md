@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2012-09-03"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -149,7 +149,7 @@ Le Conseil des déplacements est associé aux travaux stratégiques liés au dom
 
 ##### Art. 17(16) Compétence <a id="art-17"></a>
 
-Le Tribunal administratif de première instance(20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par l'office cantonal des automobiles et de la navigation en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
+Le Tribunal administratif de première instance(20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par l'office cantonal des véhicules (23) en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
 
 #### [Art. 18, 19](6)
 
@@ -213,3 +213,4 @@ Modifications et commentaire :
 
 | 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 9, 12/5, 13) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
+| 23. n.t. : rectification selon 7C/1, B 2 05 (17) | 04.03.2013 | 04.03.2013 |
