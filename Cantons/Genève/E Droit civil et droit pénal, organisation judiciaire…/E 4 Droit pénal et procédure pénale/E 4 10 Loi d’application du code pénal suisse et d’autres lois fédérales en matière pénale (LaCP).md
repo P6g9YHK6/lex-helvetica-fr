@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2013-01-01"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -106,10 +106,10 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 2 La commission entend le condamné. Elle peut toutefois renoncer à son audition en motivant ce choix. 3 La commission est composée :
 
 - a) de 3 magistrats du Ministère public, désignés par le procureur général;
-- b) de 3 fonctionnaires rattachés à l’office pénitentiaire, nommés par le Conseil d’Etat;
+- b) de 3 fonctionnaires rattachés à l’office cantonal de la détention (4), nommés par le Conseil d’Etat;
 - c) de 3 psychiatres, nommés par le Conseil d’Etat.
 
-4 Elle siège dans la composition d’un magistrat du Ministère public, d’un fonctionnaire rattaché à l’office pénitentiaire et d’un psychiatre. 5 En cas d’empêchement ou de récusation de l’ensemble des commissaires titulaires issus du même corps, leur autorité de nomination désigne un suppléant. 6 Siégeant en séance plénière, la commission adopte un règlement de fonctionnement. Ce dernier est publié au recueil systématique de la législation genevoise. (1)
+4 Elle siège dans la composition d’un magistrat du Ministère public, d’un fonctionnaire rattaché à l’office cantonal de la détention (4) et d’un psychiatre. 5 En cas d’empêchement ou de récusation de l’ensemble des commissaires titulaires issus du même corps, leur autorité de nomination désigne un suppléant. 6 Siégeant en séance plénière, la commission adopte un règlement de fonctionnement. Ce dernier est publié au recueil systématique de la législation genevoise. (1)
 
 #### Art. 5 Département de la sécurité(2) <a id="art-5"></a>
 
@@ -748,3 +748,4 @@ n.t. : 42, 79/3, 80/3, 83, 85; a. : 3/ze, 11/5
 | 2. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
 | 3. n.t. : 3/j | 11.10.2012 | 01.01.2013 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (4/3b, 4/4) | 04.03.2013 | 04.03.2013 |

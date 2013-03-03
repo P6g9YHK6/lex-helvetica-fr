@@ -4,7 +4,7 @@ nr: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 short: "LPRArve"
 link: "https://www.lexfind.ch/fe/de/tol/31479"
-version_date: "2012-09-03"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -66,7 +66,7 @@ Les oppositions à la création de la zone à protéger formées par : – la No
 
 ## Art. 12 <a id="art-12"></a>
 
-Un exemplaire du plan n° 28616A-610-544-511-537-541 visé à l’article 2, certifié conforme par la présidente du Grand Conseil, est déposé, en annexe, aux Archives d’Etat.
+Un exemplaire du plan n° 28616A-610-544-511-537-541 visé à l’article 2, certifié conforme par la présidente du Grand Conseil, est déposé, en annexe, aux Archives d’Etat de Genève(5).
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -81,3 +81,4 @@ Modifications :
 | 2. n.t. : rectification selon 7C/1, B 2 05 (5, 7, 10/1) | 30.05.2006 | 30.05.2006 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (5, 7) | 11.11.2008 | 11.11.2008 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2) | 03.09.2012 | 03.09.2012 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (12) | 04.03.2013 | 04.03.2013 |

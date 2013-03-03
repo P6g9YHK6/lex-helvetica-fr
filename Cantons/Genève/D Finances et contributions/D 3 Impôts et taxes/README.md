@@ -8,8 +8,8 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2013-01-01 |
-| [D 3 05.04](D%203%2005.04%20R%C3%A8glement%20d%E2%80%99application%20de%20diverses%20dispositions%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%E2%80%A6%20%28RDLCP%29.md) | Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques | RDLCP | 2005-01-01 | 2013-01-01 |
+| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2013-03-04 |
+| [D 3 05.04](D%203%2005.04%20R%C3%A8glement%20d%E2%80%99application%20de%20diverses%20dispositions%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%E2%80%A6%20%28RDLCP%29.md) | Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques | RDLCP | 2005-01-01 | 2013-03-04 |
 | [D 3 05.12](D%203%2005.12%20R%C3%A8glement%20d%27application%20de%20l%27article%20110A%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28RCP-110A%29.md) | Règlement d'application de l'article 110A de la loi générale sur les contributions publiques | RCP-110A | 1964-03-06 | 1964-03-06 |
 | [D 3 05.16](D%203%2005.16%20R%C3%A8glement%20concernant%20l%E2%80%99adaptation%20de%20certaines%20contributions%20au%20co%C3%BBt%20de%20la%20vie%20%28RACV%29.md) | Règlement concernant l’adaptation de certaines contributions au coût de la vie | RACV | 1999-11-04 | 2011-10-27 |
 | [D 3 05.20](D%203%2005.20%20R%C3%A8glement%20concernant%20le%20calcul%20de%20la%20capacit%C3%A9%20financi%C3%A8re%20des%20communes%20%28RCFC%29.md) | Règlement concernant le calcul de la capacité financière des communes | RCFC | 2005-01-01 | 2012-09-03 |

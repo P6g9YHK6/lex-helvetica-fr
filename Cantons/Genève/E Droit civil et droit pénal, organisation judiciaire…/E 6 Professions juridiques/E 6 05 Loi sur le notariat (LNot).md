@@ -4,7 +4,7 @@ nr: "E 6 05"
 title: "Loi sur le notariat"
 short: "LNot"
 link: "https://www.lexfind.ch/fe/de/tol/31674"
-version_date: "2013-01-01"
+version_date: "2013-03-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -149,7 +149,7 @@ Quand, par suite de décès, de démission ou pour tout autre motif, un notaire 
 
 ### Art. 30 Dépôt aux archives <a id="art-30"></a>
 
-Les gardiens des minutaires doivent les déposer aux Archives d’Etat 50 ans après la cessation des fonctions du notaire, auteur des minutes, contre décharge donnée par l’archiviste.
+Les gardiens des minutaires doivent les déposer aux Archives d’Etat de Genève (16) 50 ans après la cessation des fonctions du notaire, auteur des minutes, contre décharge donnée par l’archiviste.
 
 ### Art. 31 Répertoire des dispositions de dernière volonté <a id="art-31"></a>
 
@@ -334,3 +334,4 @@ n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
 | 13. n. : 36/4, 36/5; n.t. : 36/3 | 27.05.2011 | 27.09.2011 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 03.09.2012 | 03.09.2012 |
 | 15. n.t. : 40 | 11.10.2012 | 01.01.2013 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (30) | 04.03.2013 | 04.03.2013 |
