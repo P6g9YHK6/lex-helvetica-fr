@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2013-02-09"
+version_date: "2013-03-23"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -192,25 +192,28 @@ Obligations en cas de dépôt de listes de candidats 1 Tout parti politique, ass
 
 ### Chapitre VI Affichage et propagande
 
-#### Art. 30 Emplacements d’affichage en votation <a id="art-30"></a>
+#### Art. 30(52) Emplacements d’affichage en votation <a id="art-30"></a>
 
-1 Les pouvoirs publics mettent gratuitement à la disposition des partis politiques, autres associations ou groupements ayant déposé une prise de position, au moins 3 000 emplacements d’affichage de mêmes formes et surfaces, à partir du 28e jour précédant le dernier jour du scrutin. (26) 2 Les emplacements d’affichage gratuit sont répartis en deux catégories, les emplacements regroupés sur panneaux temporaires comportant 21 affiches et les emplacements modulés sur panneaux fixes.(26) 3 Les emplacements d’affichage regroupés sur panneaux temporaires sont attribués dans l’ordre suivant :
+1 Les communes mettent gratuitement à la disposition des partis politiques, autres associations ou groupements ayant déposé une prise de position des emplacements d’affichage de mêmes formes et surfaces, à partir du 28e jour précédant le dernier jour du scrutin. 2 Le territoire cantonal comprend au moins 3 000 emplacements d’affichage. Le Conseil d’Etat fixe, par voie réglementaire, le format et le nombre minimal d’emplacements pour chaque commune. 3 L’autorité compétente en matière de droits politiques (ci-après : l’autorité compétente) peut fixer les emplacements d’affichage, après consultation de la commune. 4 Les emplacements d’affichage sont attribués dans l’ordre suivant :
 
 - a) les affiches des partis politiques siégeant au Grand Conseil (pour les votations fédérales et cantonales) et au Conseil municipal pour les votations communales, dans l’ordre du nombre de leurs sièges respectifs dans chacun de ces conseils. Lorsque 2 partis ont le même nombre de sièges, l’ordre alphabétique s’applique;
 - b) les affiches des comités d’initiative et référendaire;
-- c) le solde de ces emplacements disponibles est réparti entre les autres associations ou groupements, chacun ne pouvant disposer que d’une seule affiche par emplacement. (26)
+- c) le solde de ces emplacements disponibles est réparti entre les autres partis politiques, associations ou groupements, chacun ne pouvant disposer que d’une seule affiche par emplacement.
 
-4 Les emplacements d’affichage modulé sur panneaux fixes sont attribués comme suit :
+5 La demande de pouvoir disposer de panneaux officiels doit être faite par écrit simultanément avec le dépôt de prises de position. Il n’y a pas de droit à l’affichage à un emplacement déterminé. 6 L’autorité compétente fixe les modalités de dépôt des affiches. 7 L’autorité compétente peut mandater un tiers pour procéder à la répartition, au collage et à l’entretien de l’affichage. Elle prend en charge les frais y relatifs.
 
-- a) ⅔ pour les affiches des partis politiques siégeant au Grand Conseil (pour les votations fédérales et cantonales) ou au Conseil municipal pour les votations communales et des comités d’initiative et référendaire;
-- b) ⅓ pour les affiches des autres associations ou groupements. (26) Emplacements d’affichage en élection
+#### Art. 30A(52) Emplacements d’affichage en élection <a id="art-30a"></a>
 
-5 Les pouvoirs publics mettent gratuitement à la disposition de chaque parti politique, autre association ou groupement ayant déposé une liste de candidats, un nombre égal d’emplacements d’affichage de mêmes formes et surfaces, à partir du :
+1 Les communes mettent gratuitement à la disposition de chaque parti politique, autre association ou groupement ayant déposé une liste de candidats, un nombre égal d’emplacements d’affichage de mêmes formes et surfaces, à partir du :
 
 - a) 28e jour précédant le dernier jour du scrutin pour les élections des Chambres fédérales, du Grand Conseil et des Conseils municipaux;
-- b) 14e jour précédant le dernier jour du scrutin pour les autres élections cantonales et communales. (26)
+- b) 14e jour précédant le dernier jour du scrutin pour les autres élections cantonales et communales.
 
-6 La demande de pouvoir disposer de panneaux officiels doit être faite par écrit simultanément avec le dépôt de listes de candidats ou de prises de position. (26)
+2 Le Conseil d’Etat fixe, par voie réglementaire, le format et le nombre minimal d’emplacements pour chaque commune. 3 L’autorité compétente peut fixer les emplacements d’affichage, après consultation de la commune. 4 La demande de pouvoir disposer de panneaux officiels doit être faite par écrit simultanément avec le dépôt de listes de candidats. Il n’y a pas de droit à l’affichage à un emplacement déterminé. 5 L’autorité compétente fixe les modalités de dépôt des affiches. 6 L’autorité compétente peut mandater un tiers pour procéder à la répartition, au collage et à l’entretien de l’affichage. Elle prend en charge les frais y relatifs.
+
+#### Art. 30B(52) Affichage en cas de proximité entre votation et élection <a id="art-30b"></a>
+
+Lorsque les périodes d’affichage pour une votation et une élection sont, au moins partiellement, simultanées, l’autorité compétente peut déroger aux règles fixées aux articles 30 et 30A en matière de nombres, d’emplacements et de durée d’affichage.
 
 #### Art. 31 Imprimé <a id="art-31"></a>
 
@@ -405,7 +408,9 @@ Le vote par procuration est interdit.
 1 Les suffrages nominatifs ou de liste sont déclarés nuls :
 
 - a) s’ils figurent au verso du bulletin;
-- b) s’ils indiquent le nom d’une personne qui n’est pas candidate, hormis le cas visé par l’article 58, alinéa 2. (5) 2 A l’exception de l’élection au Conseil national, les suffrages cumulés pour un candidat ne comptent que pour un seul. (9)
+- b) s’ils indiquent le nom d’une personne qui n’est pas candidate, hormis le cas visé par l’article 58, alinéa 2. (5) Cumul
+
+2 A l’exception de l’élection au Conseil national, les suffrages cumulés pour un candidat ne comptent que pour un seul. (9)
 
 #### Art. 65A(38) Bulletins et votes blancs <a id="art-65a"></a>
 
@@ -468,7 +473,9 @@ Si une irrégularité viciant le résultat général d’une opération élector
 
 ##### Art. 75B(38) Pouvoirs de contrôle <a id="art-75b"></a>
 
-1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations électorales. 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations électorales. 3 La commission électorale centrale peut en outre procéder à des contrôles, en tout temps, indépendamment d'une opération électorale. 4 Toute irrégularité constatée par un membre de la commission électorale centrale doit être aussitôt rapportée à son président, qui transmet l'information à la chancellerie d'Etat ou, avant les opérations de dépouillement, au service des votations et élections. 5 Tout membre de la commission électorale centrale peut faire constater ses observations dans les procès-verbaux prévus aux articles 71 et 73, alinéa 2.
+1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations
+
+3 La commission électorale centrale peut en outre procéder à des contrôles, en tout temps, indépendamment d'une opération électorale. 4 Toute irrégularité constatée par un membre de la commission électorale centrale doit être aussitôt rapportée à son président, qui transmet l'information à la chancellerie d'Etat ou, avant les opérations de dépouillement, au service des votations et élections. 5 Tout membre de la commission électorale centrale peut faire constater ses observations dans les procès-verbaux prévus aux articles 71 et 73, alinéa 2.
 
 ##### Art. 75C(38) Délégation législative <a id="art-75c"></a>
 
@@ -641,7 +648,7 @@ La majorité qualifiée est la majorité relative exprimée par au moins le tier
 
 ##### Art. 99 Absence de liste <a id="art-99"></a>
 
-1 En cas d’absence de liste, les citoyens éligibles qui ont obtenu le plus grand nombre de suffrages sont déclarés élus. 2 En cas d’égalité des suffrages, le citoyen éligible le plus âgé est élu. Candidats de même âge 3 En cas d’égalité des suffrages entre candidats du même âge, il est procédé au tirage au sort par les soins de la chancellerie d’Etat.
+1 En cas d’absence de liste, les citoyens éligibles qui ont obtenu le plus grand nombre de suffrages sont déclarés élus. Egalité des suffrages 2 En cas d’égalité des suffrages, le citoyen éligible le plus âgé est élu. Candidats de même âge 3 En cas d’égalité des suffrages entre candidats du même âge, il est procédé au tirage au sort par les soins de la chancellerie d’Etat.
 
 ##### Art. 100(9) Second tour <a id="art-100"></a>
 
@@ -785,6 +792,8 @@ Le dépouillement s’opère par les scrutateurs désignés conformément à la 
 ##### Art. 129(17) Publication des résultats <a id="art-129"></a>
 
 Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de l’élection.
+
+Election complémentaire par les employeurs et salariés (17)
 
 ##### Art. 130(17) Second tour de scrutin <a id="art-130"></a>
 
@@ -1178,6 +1187,4 @@ Modifications :
 
 51\. n. : 57/3, 65A/3d 13.12.2012 09.02.2013
 
-Egalité des suffrages
-
-Election complémentaire par les employeurs et salariés (17)
+52\. n. : 30A, 30B; n.t. : 30 25.01.2013 23.03.2013

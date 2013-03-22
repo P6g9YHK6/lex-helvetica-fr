@@ -4,7 +4,7 @@ nr: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 short: "LFPark"
 link: "https://www.lexfind.ch/fe/de/tol/31059"
-version_date: "2012-12-08"
+version_date: "2013-03-23"
 type: "Loi"
 in_force_since: "2004-03-13"
 source_format: "pdf"
@@ -95,7 +95,7 @@ Les organes de la fondation sont :
 
 La fondation est gérée par un conseil de fondation formé de :
 
-- a) 3 représentants de l’Etat, désignés par le Conseil d’Etat;(9)
+- a) 3 représentants de l’Etat, désignés par le Conseil d’Etat;(10)
 - b) 2 représentants du Conseil administratif de la Ville de Genève, désignés par ce conseil;
 - c) 1 représentant de l’Association des communes genevoises, désigné par celle-ci;
 - d) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
@@ -103,15 +103,15 @@ La fondation est gérée par un conseil de fondation formé de :
 
 ## Art. 13A(1) Présidence et vice-présidence <a id="art-13a"></a>
 
-1 Le Conseil d’Etat désigne le président du conseil de fondation, lequel ne peut être un maire, conseiller administratif ou adjoint. Il le choisit pour une durée de 4 ans et peut le reconduire 2 fois.(9) 2 Le conseil de fondation élit son vice-président.
+1 Le Conseil d’Etat désigne le président du conseil de fondation, lequel ne peut être un maire, conseiller administratif ou adjoint. Il le choisit pour une durée de 4 ans et peut le reconduire 2 fois.(10) 2 Le conseil de fondation élit son vice-président.
 
-## Art. 13B(9) Rapport aux autorités <a id="art-13b"></a>
+## Art. 13B(10) Rapport aux autorités <a id="art-13b"></a>
 
 Les membres du conseil de fondation, désignés par le Conseil d’Etat, l’Association des communes genevoises et le Conseil administratif de la Ville de Genève, sont notamment chargés de faire rapport à leurs autorités de désignation sur la gestion de la Fondation des parkings et l’activité du conseil de fondation.
 
 ## Art. 14 Durée du mandat <a id="art-14"></a>
 
-1 Quel que soit leur mode de nomination les membres du conseil de fondation sont nommés pour 4 ans et sont immédiatement rééligibles. Ils demeurent toutefois en fonction jusqu’à la première séance du nouveau conseil de fondation, convoqué par le Conseil d’Etat. 2 Le mandat des maires, conseillers administratifs ou adjoints cas échéant désignés prend fin à l’expiration de leur charge publique. (9) 3 En cas de décès, de démission ou d’exclusion d’un membre du conseil de fondation, il est pourvu à son remplacement pour la période restant en cours jusqu’au renouvellement du conseil.(6)
+1 Quel que soit leur mode de nomination les membres du conseil de fondation sont nommés pour 4 ans et sont immédiatement rééligibles. Ils demeurent toutefois en fonction jusqu’à la première séance du nouveau conseil de fondation, convoqué par le Conseil d’Etat. 2 Le mandat des maires, conseillers administratifs ou adjoints cas échéant désignés prend fin à l’expiration de leur charge publique. (10) 3 En cas de décès, de démission ou d’exclusion d’un membre du conseil de fondation, il est pourvu à son remplacement pour la période restant en cours jusqu’au renouvellement du conseil.(6)
 
 ## Art. 15 Indemnités <a id="art-15"></a>
 
@@ -144,7 +144,7 @@ Le Conseil d’Etat soumet à l’approbation du Grand Conseil, chaque année, a
 
 ## Art. 21 Personnel <a id="art-21"></a>
 
-1 Les employés sont liés à la fondation par un rapport de droit public. 2 Le conseil de fondation établit le statut du personnel et fixe les traitements, après consultation dudit personnel. 3 En cas de litige concernant les relations de travail, l’organe de recours est la chambre administrative de la Cour de justice (7). 4 Le personnel de la fondation est affilié à la Caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève (CIA).
+1 Les employés sont liés à la fondation par un rapport de droit public. 2 Le conseil de fondation établit le statut du personnel et fixe les traitements, après consultation dudit personnel. 3 En cas de litige concernant les relations de travail, l’organe de recours est la chambre administrative de la Cour de justice (7). 4 Le personnel de la fondation est affilié à la Caisse de prévoyance de l'Etat de Genève. (9)
 
 ## Art. 22 Approbation des statuts <a id="art-22"></a>
 
@@ -187,4 +187,5 @@ n.t. : intitulé de la loi; a. : 13/2
 | 6. a. : 14/3 (d. : 14/4 >> 14/3) | 02.07.2010 | 31.08.2010 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (21/3) | 01.01.2011 | 01.01.2011 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (13/a) | 03.09.2012 | 03.09.2012 |
-| 9. n.t. : 13/a, 13A/1, 13B, 14/2 | 12.10.2012 | 08.12.2012 |
+| 9. n.t. : 21/4 | 14.09.2012 | 23.03.2013 |
+| 10. n.t. : 13/a, 13A/1, 13B, 14/2 | 12.10.2012 | 08.12.2012 |
