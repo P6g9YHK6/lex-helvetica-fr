@@ -1,16 +1,16 @@
 ---
 canton: "GE"
 nr: "H 3 25"
-title: "Loi sur l’aéroport international de Genève"
+title: "Loi sur l’Aéroport international de Genève"
 short: "LAIG"
 link: "https://www.lexfind.ch/fe/de/tol/31358"
-version_date: "2012-09-03"
+version_date: "2013-03-23"
 type: "Loi"
 in_force_since: "1999-07-31"
 source_format: "pdf"
 ---
 
-# Loi sur l’aéroport international de Genève (LAIG)
+# Loi sur l’Aéroport international de Genève (LAIG)
 
 Tableau historique
 
@@ -156,7 +156,7 @@ L’établissement est exempt des impôts cantonaux et communaux.
 
 ### Art. 22 Principe <a id="art-22"></a>
 
-Il est institué une commission consultative pour la lutte contre les nuisances dues au trafic aérien (ci-après : commission consultative).
+Il est institué une commission consultative pour la lutte contre les nuisances dues au trafic aérien (ci-après : la commission consultative).
 
 ### Art. 23 Buts en général <a id="art-23"></a>
 
@@ -164,20 +164,20 @@ Il est institué une commission consultative pour la lutte contre les nuisances 
 
 ### Art. 24 Lutte contre le bruit <a id="art-24"></a>
 
-La commission consultative doit en particulier donner des avis sur toutes questions concernant le bruit provoqué par les aéronefs utilisant l’aéroport international de Genève ou survolant le canton, conformément à l’article 93 de l’ordonnance fédérale sur la navigation aérienne, du 14 novembre 1973 (ONA).
+La commission consultative doit en particulier donner des avis sur toutes questions concernant le bruit provoqué par les aéronefs utilisant l’Aéroport international de Genève ou survolant le canton, conformément à l’article 93 de l’ordonnance fédérale sur la navigation aérienne, du 14 novembre 1973 (ONA).
 
 ### Art. 25 Composition <a id="art-25"></a>
 
-1 La commission se compose :
+1 La commission consultative se compose :
 
 - a) du directeur général de l’aéroport et du chef de service chargé des questions d’environnement;
 - b) d’un représentant du département de la solidarité et de l’emploi (5);
 - c) d’un représentant du département de l’urbanisme(10);
 - d) d’un représentant du département chargé de l’environnement (9);
-- e) de 5 représentants des communes genevoises sur le territoire desquelles s’étendent les zones de bruit de l’aéroport international de Genève, proposés par l’Association des communes genevoises;
+- e) de 5 représentants des communes genevoises sur le territoire desquelles s’étendent les zones de bruit de l’Aéroport international de Genève, proposés par l’Association des communes genevoises;
 - f) d’un représentant des communes françaises concernées, proposé par la sous-préfecture de Gex;
 - g) de 2 représentants des associations de protection de l’environnement;
-- h) d’un représentant des riverains de l’aéroport international de Genève;
+- h) d’un représentant des riverains de l’Aéroport international de Genève;
 - i) du représentant des services de la navigation aérienne(5);
 - j) d’un représentant des compagnies aériennes utilisant l'aéroport(5);
 - k) d’un professionnel de la navigation aérienne (pilote de ligne);
@@ -192,15 +192,15 @@ Les membres sont nommés par le Conseil d’Etat pour une période de 4 ans; leu
 
 ### Art. 27 Présidence <a id="art-27"></a>
 
-1 La commission est présidée par le directeur général de l’aéroport ou, en son absence, par le chef de service chargé de l’environnement. Secrétariat 2 Le secrétariat de la commission est assuré par la direction de l’aéroport.
+1 La commission consultative est présidée par le directeur général de l’aéroport ou, en son absence, par le chef de service chargé de l’environnement. Secrétariat 2 Le secrétariat de la commission consultative est assuré par la direction de l’aéroport.
 
 ### Art. 28 Sous-commissions <a id="art-28"></a>
 
-1 La commission peut se subdiviser en sous-commissions pour l’étude de certaines questions spécifiques. 2 Les sous-commissions font rapport à la commission plénière qui est seule habilitée à exprimer les avis prévus aux articles 23 et 24.
+1 La commission consultative peut se subdiviser en sous-commissions pour l’étude de certaines questions spécifiques. 2 Les sous-commissions font rapport à la commission plénière qui est seule habilitée à exprimer les avis prévus aux articles 23 et 24.
 
 ### Art. 29 Experts <a id="art-29"></a>
 
-1 La commission peut s’adjoindre le concours d’experts permanents ou pour l’étude des questions spécifiques. 2 Le conseil de direction détermine les conditions de leur collaboration. 3 La commission peut également entendre des représentants des groupements intéressés.
+1 La commission consultative peut s’adjoindre le concours d’experts permanents ou pour l’étude des questions spécifiques. 2 Le conseil de direction détermine les conditions de leur collaboration. 3 La commission consultative peut également entendre des représentants des groupements intéressés.
 
 ## Chapitre V Exploitation
 
@@ -257,7 +257,7 @@ Les budgets, approuvés par le conseil d'administration, sont transmis au Consei
 
 ### Art. 41 Transfert du personnel <a id="art-41"></a>
 
-Droits acquis du personnel 1 Le personnel travaillant à l’aéroport de Cointrin au sein du département de l’économie, de l’emploi et des affaires extérieures au moment de l’entrée en vigueur de la présente loi est transféré de plein droit à l’établissement, avec les droits économiques et les conditions de travail acquis au moment du transfert. Opposition au transfert 2 Si un membre du personnel s’oppose expressément à son transfert, pour un motif reconnu valable, l’office du personnel de l’Etat s’efforce de le replacer aux meilleures conditions possibles, notamment au sein de l’administration cantonale ou d’autres établissements publics du canton. Caisse de pension 3 Le personnel transféré à l’établissement peut rester affilié à la Caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève (CIA). Le personnel engagé ultérieurement par l’établissement peut également y être affilié.
+Droits acquis du personnel 1 Le personnel travaillant à l’aéroport de Cointrin au sein du département de l’économie, de l’emploi et des affaires extérieures au moment de l’entrée en vigueur de la présente loi est transféré de plein droit à l’établissement, avec les droits économiques et les conditions de travail acquis au moment du transfert. Opposition au transfert 2 Si un membre du personnel s’oppose expressément à son transfert, pour un motif reconnu valable, l’office du personnel de l’Etat s’efforce de le replacer aux meilleures conditions possibles, notamment au sein de l’administration cantonale ou d’autres établissements publics du canton.
 
 ### Art. 42 Clause abrogatoire <a id="art-42"></a>
 
@@ -267,7 +267,7 @@ La loi du 10 mars 1956, instituant une commission consultative de l’aéroport 
 
 10.06.1993 01.01.1994
 
-### Lsur l’aéroport international de Genève
+### Lsur l’Aéroport international de Genève
 
 Modifications :
 
@@ -282,3 +282,4 @@ Modifications :
 | 8. n.t. : rectification selon 7C/1, B 2 05 (25/1c, 25/1d) | 18.05.2010 | 18.05.2010 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (25/1d) | 06.09.2011 | 06.09.2011 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (25/1c) | 03.09.2012 | 03.09.2012 |
+| 11. a. : 41/3 | 14.09.2012 | 23.03.2013 |
