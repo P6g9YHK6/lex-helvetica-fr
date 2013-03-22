@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2012-09-03"
+version_date: "2013-03-23"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -762,15 +762,15 @@ Lorsque les fonctionnaires de l’instruction publique sont convoqués pour des 
 
 1 Pour les membres du corps enseignant non nommés ou non stabilisés, les conditions de non-renouvellement de l'engagement ainsi que les conditions de résiliation des rapports de service au cours de l'année scolaire sont fixées par règlement du Conseil d'Etat.(109) 2 Le Conseil d'Etat peut déléguer la compétence de non-renouvellement aux directions d'établissement scolaire agissant d'entente avec le service du personnel compétent du département. Le Conseil d'Etat peut déléguer la compétence de résilier les rapports de service au cours de l'année scolaire à la conseillère ou au conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat. Il peut autoriser la sous-délégation de cette compétence aux directions d’établissement scolaire agissant d'entente avec le service du personnel compétent du département.(109) 3 Le contrat de remplacement cesse dès qu'il arrive à échéance; il est toutefois révocable en tout temps par les deux parties avec effet immédiat. (109)
 
-#### Art. 127 Limite d’âge <a id="art-127"></a>
+#### Art. 127(134) Limite d’âge <a id="art-127"></a>
 
 1 La limite d’âge est fixée :
 
-- a) à 62 ans pour l’enseignement primaire;(53)
+- a) à 62 ans pour l’enseignement primaire;
 - b) à 65 ans pour les directeurs et inspecteurs primaires de l’un ou l’autre sexe;
 - c) à 65 ans pour l’enseignement secondaire.
 
-2 Les fonctionnaires qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire. 3 Pour le corps enseignant primaire, l'Etat de Genève verse une pension complémentaire, non remboursable, dès le mois où le membre du corps enseignant prend sa retraite et jusqu'au moment où il atteint l'âge ordinaire donnant droit à une rente de l'AVS. Cette pension complémentaire est égale à la rente simple maximale de l'AVS; elle ne peut être cumulée avec les rentes complémentaires qui peuvent être versées dans le cadre du plan d'encouragement à la retraite anticipée (PLEND) en vertu de la loi instaurant des mesures d'encouragement à la retraite anticipée, du 15 décembre 1994. Le présent alinéa s'applique aux enseignantes en activité le 31 août 2002 et aux enseignantes et enseignants engagés depuis le 1 er septembre 2002; les enseignants en activité le 31 août 2002 ne bénéficient pas de cette disposition et conservent le droit à une pension de retraite complémentaire financée dans le cadre de la CIA.(99) 4 Un fonctionnaire qui occupe dans l’enseignement ou ailleurs diverses fonctions à limites d’âge différentes doit abandonner la ou les fonctions où la limite est atteinte. (99) 5 S’il perd de ce fait plus du quart de son traitement total, il reçoit jusqu’à sa retraite définitive une compensation lui assurant les trois quarts de son traitement antérieur total. (99)
+2 Les fonctionnaires qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire. Les enseignantes et enseignants de l'enseignement primaire dont le montant de la prestation de retraite de la caisse de prévoyance est inférieur à 60% du traitement assuré par la caisse de prévoyance peuvent demander à rester en fonction pour une année scolaire supplémentaire. Cette demande peut être renouvelée tant que l’objectif de 60% n’est pas atteint, mais au plus tard jusqu’à la limite d’âge de 65 ans. 3 Pour le corps enseignant primaire, l'Etat de Genève verse une pension complémentaire, non remboursable, dès le mois où le membre du corps enseignant prend sa retraite, mais au plus tôt à 62 ans révolus, et jusqu'au moment où il atteint l'âge ordinaire donnant droit à une rente de l'AVS. Cette pension complémentaire est égale à la rente simple maximale de l'AVS. Toutefois, si l'enseignante ou l'enseignant a été mis préalablement au bénéfice des rentes complémentaires qui peuvent être versées dans le cadre du plan d'encouragement à la retraite anticipée (PLEND) en vertu de la loi instaurant des mesures d'encouragement à la retraite anticipée, du 15 décembre 1994, le montant cumulé des pensions complémentaires en vertu de la présente loi et du PLEND ne peut dépasser le montant qui serait versé à une enseignante ou un enseignant du secondaire dans le cadre du PLEND pour une situation analogue. 4 Pour les enseignants du primaire en activité le 31 août 2002, qui disposaient sous l’ancien droit d'une pension de la CIA majorée, le droit à une pension complémentaire prévu par l’alinéa 3 est limité à 1 mois de rente maximale de l’AVS s’ils prennent leur retraite entre le 1er janvier et le 31 décembre 2014. Cette limite est relevée d’un mois chaque année subséquente, de sorte que le droit s’élève à 2 mois de rente maximale de l’AVS en cas de retraite entre le 1er janvier et le 31 décembre 2015, à 3 mois en cas de retraite entre le 1er janvier et le 31 décembre 2016, et ainsi de suite. En tout état de cause, le nombre de mois de rente maximale AVS payé à ce titre n’excédera pas le nombre de mois séparant la prise de la retraite effective de l’âge de 65 ans. En outre, si l'enseignant a été mis préalablement au bénéfice des rentes complémentaires qui peuvent être versées dans le cadre du plan d'encouragement à la retraite anticipée (PLEND) en vertu de la loi instaurant des mesures d'encouragement à la retraite anticipée, du 15 décembre 1994, le montant cumulé des pensions additionnelles en vertu du présent alinéa et du PLEND ne peut dépasser le montant qui serait versé à une enseignante ou un enseignant du secondaire dans le cadre du PLEND pour une situation analogue. 5 La pension additionnelle est payable mensuellement. 6 Un fonctionnaire qui occupe dans l’enseignement ou ailleurs diverses fonctions à limites d’âge différentes doit, sous réserve de l'alinéa 2, abandonner la ou les fonctions où la limite est atteinte. 7 S’il perd de ce fait plus du quart de son traitement total, il reçoit jusqu’à sa retraite définitive une compensation lui assurant les trois quarts de son traitement antérieur total.
 
 #### Art. 127A(124) <a id="art-127a"></a>
 
@@ -820,9 +820,7 @@ Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les d�
 
 1 La chambre administrative de la Cour de justice (129) qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (129) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est non nommé ou non stabilisé fonctionnaire, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque la chambre administrative de la Cour de justice (129) a constaté l'absence de violation des devoirs de service ou de fonction.
 
-#### Art. 132 Droit à la retraite(40) <a id="art-132"></a>
-
-1 Le fonctionnaire mis à la retraite d’office, congédié ou révoqué garde ses droits statutaires vis-à-vis de la Caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève (CIA). 2 Jusqu’à ce que l’intéressé ait droit à une pension de la CIA, le Conseil d’Etat peut, en cas de mise à la retraite d’office, et exceptionnellement en cas de congé ou de révocation, accorder au fonctionnaire une pension qui est au maximum l’équivalent de celle qu’il aurait reçue pour invalidité.
+#### Art. 132(134) <a id="art-132"></a>
 
 ### Chapitre II Fonctionnaires de l’enseignement primaire
 
@@ -1224,3 +1222,5 @@ Modifications :
 132\. n. : 11A, 11B, 36 (note), 37 (note), 38 (note), 39 (note), 167; 10.06.2011 29.08.2011 n.t. : 3A/1, 3B, 4/f, 7, 7B, 7D/2, 7D/3a, 8A/1, 9, 11, 20/1, 20A/2, 20B/2 phr. 2, 20C/1, titre II, 21, 22, 23, 26, 27, 29, 34, 35, titre III, 44, 44A (note), 44A/1 phr. 1, 44A/1a, 44A/1b phr. 1, 45, 47, 49 (note), 49/1 phr. 1, 50/2a, 51, chap. II du titre III, 52, 53D, section 5 du chap. II du titre III, 55, 55A, chap. III du titre III, 56/2, 63/2, 74D, 74E/1, 74F/1, 143, 144; a. : chap. II du titre II, 24, chap. III du titre II ( d. : chap. IV et VI du titre II >> chap. II et III du titre II), 25
 
 133\. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e) 03.09.2012 03.09.2012
+
+134\. n.t. : 127; a. : 132 14.09.2012 23.03.2013
