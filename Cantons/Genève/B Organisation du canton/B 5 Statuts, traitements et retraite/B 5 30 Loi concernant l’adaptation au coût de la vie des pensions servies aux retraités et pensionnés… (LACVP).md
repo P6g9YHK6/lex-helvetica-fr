@@ -4,7 +4,7 @@ nr: "B 5 30"
 title: "Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance"
 short: "LACVP"
 link: "https://www.lexfind.ch/fe/de/tol/30987"
-version_date: "2012-09-03"
+version_date: "2013-03-23"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -22,15 +22,12 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Chapitre I Principe
 
-### Art. 1 Champ d’application <a id="art-1"></a>
+### Art. 1(7) Champ d’application <a id="art-1"></a>
 
-La présente loi s’applique aux retraités, pensionnés et ayants droit (ci-après : pensionnés) :
+La présente loi s'applique aux retraités, pensionnés et ayants droit (ci-après : pensionnés) :
 
-- a) de l’Etat (y compris les anciens ouvriers du département de l’urbanisme (6));
-- b) de la caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration du canton de Genève (CIA);
-- c) de la caisse de prévoyance des fonctionnaires de police et de la prison (CP);
-- d) de la caisse de prévoyance du personnel des établissements hospitaliers du canton de Genève (CEH);
-- e) des établissements dépendant de l’assistance médicale (Hôpitaux universitaires de Genève, institutions universitaires de gériatrie, hôpital de Loëx, cliniques genevoises de Joli-Mont et de Montana, institutions universitaires de psychiatrie).(1)
+- a) de l’Etat (y compris les anciens ouvriers du département de l’urbanisme);
+- b) des établissements dépendant de l’assistance médicale (Hôpitaux universitaires de Genève, institutions universitaires de gériatrie, hôpital de Loëx, cliniques genevoises de Joli-Mont et de Montana, institutions universitaires de psychiatrie).
 
 ### Art. 2 Adaptation au coût de la vie <a id="art-2"></a>
 
@@ -82,8 +79,8 @@ pension de base)
 
 | 37% | — | — |
 |---|---|---|
-| 8 | 1) jusqu’à 24 615,40 F de pension de base : |
-| 4 800 F | 260% |
+
+- 1) jusqu’à 24 615,40 F de pension de base : 260%
 
 moins 18% de la pension de base
 
@@ -91,10 +88,7 @@ moins 18% de la pension de base
 
 1,5%
 
-| 9 et 10 | — | 4 800 F | 255% |
-|---|---|---|---|
-
-moins 22% de la pension de base, jusqu’à 21 818 F
+9 et 10 255% moins 22% de la pension de base, jusqu’à 21 818 F
 
 - b) Bénéficiaires de pensions de conjoint ou partenaire enregistré survivant (4)
 
@@ -210,3 +204,4 @@ Modifications :
 | 4. n.t. : 5/2b phr. 1 | 24.01.2008 | 01.07.2008 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (2) | 31.08.2010 | 31.08.2010 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (1/a) | 03.09.2012 | 03.09.2012 |
+| 7. n.t. : 1 | 14.09.2012 | 23.03.2013 |
