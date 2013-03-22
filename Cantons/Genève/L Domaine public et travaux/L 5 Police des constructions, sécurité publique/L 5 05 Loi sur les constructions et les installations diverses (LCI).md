@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2013-01-26"
+version_date: "2013-03-23"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -557,7 +557,7 @@ Sous réserve des murs de soutènement et des murets de 80 cm de hauteur au maxi
 
 ###### Art. 80(13) Dispositions applicables <a id="art-80"></a>
 
-1 Les constructions édifiées dans la zone industrielle, artisanale ou ferroviaire au sens de l’article 19, alinéas 4 et 5, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont soumises aux dispositions applicables à la 3e zone, sous réserve, en zone ferroviaire, des exceptions prévues par l’article 19, alinéa 5, dernière phrase, de ladite loi. 2 Des logements ne peuvent être établis dans les zones industrielles ou artisanales que lorsqu’ils sont nécessaires pour assurer la garde ou la surveillance des installations.
+1 Les constructions édifiées dans la zone industrielle, artisanale ou ferroviaire au sens de l’article 19, alinéas 4 et 5, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont soumises aux dispositions applicables à la 2e zone, sous réserve, en zone ferroviaire, des exceptions prévues par l’article 19, alinéa 5, dernière phrase, de ladite loi.(55) 2 Des logements ne peuvent être établis dans les zones industrielles ou artisanales que lorsqu’ils sont nécessaires pour assurer la garde ou la surveillance des installations.
 
 ###### Art. 81 Dérogations <a id="art-81"></a>
 
@@ -1044,7 +1044,7 @@ a. : 150
 
 n.t. : 7, 137/1, 137/5
 
-| 44. n. :114A; n.t. : 59/1, 59/4 | 07.03.2010 | 05.08.2010 |
+| 44. n. : 114A; n.t. : 59/1, 59/4 | 07.03.2010 | 05.08.2010 |
 |---|---|---|
 | 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 |
 
@@ -1073,3 +1073,6 @@ n.t. : 83/1, 94/1
 |---|---|---|
 
 n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
+
+| 55. n.t. : 80/1 | 25.01.2013 | 23.03.2013 |
+|---|---|---|
