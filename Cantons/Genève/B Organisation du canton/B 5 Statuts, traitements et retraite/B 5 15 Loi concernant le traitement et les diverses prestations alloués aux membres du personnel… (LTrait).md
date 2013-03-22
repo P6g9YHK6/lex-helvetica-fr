@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2011-07-01"
+version_date: "2013-03-23"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -44,57 +44,69 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Classe 4 5 6 7
 
-Pos. Augmentations
+Pos.
 
 | 1 à 3 et | 564 | 562 | 566 | 591 |
 |---|---|---|---|---|
 
-annuelles 12 à 22
-
-Pos.
-
-| 1'493 | 1'490 | 1'498 | 1'565 |
-|---|---|---|---|
-
-4 à 11
+Augmentations 12 à 22 annuelles Pos. 1'493 1'490 1'498 1'565 4 à 11
 
 Position
 
-| 0 | 50'734 | 53'016 | 55'402 | 57'896 |
-|---|---|---|---|---|
-| 1 | 51'298 | 53'578 | 55'968 | 58'487 |
-| 2 | 51'862 | 54'140 | 56'534 | 59'078 |
-| 3 | 52'426 | 54'702 | 57'100 | 59'669 |
-| 4 | 53'919 | 56'192 | 58'598 | 61'234 |
-| 5 | 55'412 | 57'682 | 60'096 | 62'799 |
-| 6 | 56'905 | 59'172 | 61'594 | 64'364 |
-| 7 | 58'398 | 60'662 | 63'092 | 65'929 |
-| 8 | 59'891 | 62'152 | 64'590 | 67'494 |
-| 9 | 61'384 | 63'642 | 66'088 | 69'059 |
-| 10 | 62'877 | 65'132 | 67'586 | 70'624 |
-| 11 | 64'370 | 66'622 | 69'084 | 72'189 |
-| 12 | 64'934 | 67'184 | 69'650 | 72'780 |
-| 13 | 65'498 | 67'746 | 70'216 | 73'371 |
-| 14 | 66'062 | 68'308 | 70'782 | 73'962 |
-| 15 | 66'626 | 68'870 | 71'348 | 74'553 |
-| 16 | 67'190 | 69'432 | 71'914 | 75'144 |
-| 17 | 67'754 | 69'994 | 72'480 | 75'735 |
-| 18 | 68'318 | 70'556 | 73'046 | 76'326 |
-| 19 | 68'882 | 71'118 | 73'612 | 76'917 |
-| 20 | 69'446 | 71'680 | 74'178 | 77'508 |
-| 21 | 70'010 | 72'242 | 74'744 | 78'099 |
-| 22 | 70'574 | 72'804 | 75'310 | 78'690 |
+0 50'734 53'016 55'402 57'896
+
+1 51'298 53'578 55'968 58'487
+
+2 51'862 54'140 56'534 59'078
+
+3 52'426 54'702 57'100 59'669
+
+4 53'919 56'192 58'598 61'234
+
+5 55'412 57'682 60'096 62'799
+
+6 56'905 59'172 61'594 64'364
+
+7 58'398 60'662 63'092 65'929
+
+8 59'891 62'152 64'590 67'494
+
+9 61'384 63'642 66'088 69'059
+
+10 62'877 65'132 67'586 70'624
+
+11 64'370 66'622 69'084 72'189
+
+12 64'934 67'184 69'650 72'780
+
+13 65'498 67'746 70'216 73'371
+
+14 66'062 68'308 70'782 73'962
+
+15 66'626 68'870 71'348 74'553
+
+16 67'190 69'432 71'914 75'144
+
+17 67'754 69'994 72'480 75'735
+
+18 68'318 70'556 73'046 76'326
+
+19 68'882 71'118 73'612 76'917
+
+20 69'446 71'680 74'178 77'508
+
+21 70'010 72'242 74'744 78'099
+
+22 70'574 72'804 75'310 78'690
 
 ### Classe 8 9 10 11 12 13 14
 
-Pos. Augmentations
+Pos.
 
 | 1 à 3 et | 618 | 633 | 661 | 691 | 722 | 754 | 788 |
 |---|---|---|---|---|---|---|---|
 
-annuelles 12 à 22
-
-Pos.
+Augmentations 12 à 22 annuelles Pos.
 
 | 1'636 1'676 1'751 1'830 1'912 | 1'998 | 2'088 |
 |---|---|---|
@@ -115,7 +127,7 @@ Position
 
 5 65'627 68'475 71'553 74'773 78'138 81'652 85'327
 
-6 67'263 70'151 73'304 76'603 80'050 83'650 87'415
+67'263 70'151 73'304 76'603 80'050 83'650 87'415
 
 68'899 71'827 75'055 78'433 81'962 85'648 89'503
 
@@ -123,9 +135,9 @@ Position
 
 72'171 75'179 78'557 82'093 85'786 89'644 93'679
 
-73'807 76'855 80'308 83'923 87'698 91'642 95'767
+73'807 76'855 80'308 83'923 87'698 91'642 95'767 11 75'443 78'531 82'059 85'753 89'610 93'640 97'855
 
-75'443 78'531 82'059 85'753 89'610 93'640 97'855 12 76'061 79'164 82'720 86'444 90'332 94'394 98'643
+12 76'061 79'164 82'720 86'444 90'332 94'394 98'643
 
 13 76'679 79'797 83'381 87'135 91'054 95'148 99'431
 
@@ -149,14 +161,12 @@ Position
 
 ### Classe 15 16 17 18 19 20 21
 
-Pos. Augmentations
+Pos.
 
 | 1 à 3 et | 824 | 861 | 900 | 940 | 982 | 1'027 | 1'073 |
 |---|---|---|---|---|---|---|---|
 
-annuelles 12 à 22
-
-Pos. 2'182 2'280 2'383 2'490 2'602 2'719 2'842 4 à 11
+Augmentations 12 à 22 annuelles Pos. 2'182 2'280 2'383 2'490 2'602 2'719 2'842 4 à 11
 
 Position
 
@@ -208,14 +218,12 @@ Position
 
 ### Classe 22 23 24 25 26 27
 
-Pos. Augmentations
+Pos.
 
 | 1 à 3 et | 1'121 | 1'171 | 1'224 | 1'279 | 1'337 | 1'397 |
 |---|---|---|---|---|---|---|
 
-annuelles 12 à 22
-
-Pos. 2'970 3'103 3'243 3'389 3'541 3'701 4 à 11
+Augmentations 12 à 22 annuelles Pos. 2'970 3'103 3'243 3'389 3'541 3'701 4 à 11
 
 Position
 
@@ -267,12 +275,12 @@ Position
 
 ### Classe
 
-Pos. Augmentations
+Pos.
 
 | 1 à 3 et | 1'460 | 1'525 | 1'594 | 1'666 | 1'740 | 1'819 |
 |---|---|---|---|---|---|---|
 
-annuelles 12 à 22 Pos. 3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
+Augmentations 12 à 22 annuelles Pos. 3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
 
 Position
 
@@ -391,9 +399,7 @@ L'autorité d'engagement et de nomination est le Conseil d'Etat, respectivement,
 
 de l'échelle des traitements à l'exclusion de toute indemnité. (29) 5 Les membres du personnel situés dans les classes 4 à 13 de l'échelle des traitements, mais dont le traitement annuel à plein temps dépasse l'une des classes et positions définies ci-dessus, reçoivent une allocation unique de vie chère, au début de l'année suivant la période de calcul, plafonnée à la position maximum de leur classe fixée à l'alinéa 4.(29) 6 L’allocation unique de vie chère correspond à la différence entre le traitement que les membres du personnel ont effectivement touché durant l’année écoulée et celui dont ils auraient bénéficié si les traitements avaient été adaptés chaque mois en fonction de l’évolution mensuelle de l’indice genevois des prix à la consommation, le paiement étant effectué au début de l’année suivante, sans intérêts.(15) 7 L’allocation unique de vie chère est versée prorata temporis en fonction de la date de la fin des rapports de service aux membres du personnel ayant quitté l’administration en cours d’année après avoir été en fonction pendant au moins 1 an.(15) 8 Si, en raison de la situation économique générale ou pour des raisons budgétaires impérieuses, le Conseil d’Etat ne peut pas assurer la compensation du renchérissement conformément aux alinéas 1 à 7, il doit, au préalable, consulter les organisations du personnel ainsi que les autres administrations publiques genevoises.(15)
 
-#### Art. 14A(15) Pensionnés <a id="art-14a"></a>
-
-1 Les pensions des membres du personnel ou leurs ayants droit sont indexées selon les mêmes règles que pour les membres du personnel en activité. 2 L’allocation unique de vie chère n’est cependant pas soumise aux limites fixées à l’article 14, alinéa 4, mais versée intégralement à tous les pensionnés. La pension différée est indexée à partir du moment où elle est exigible.
+#### Art. 14A(39) <a id="art-14a"></a>
 
 ### Titre III(2) Diverses prestations
 
@@ -517,7 +523,7 @@ La présente loi entre en vigueur le 1 er janvier 1974.
 
 #### Art. 46(29) Dispositions transitoires <a id="art-46"></a>
 
-1 Le traitement des collaborateurs qui sont déjà membres de la fonction publique cantonale au 31 décembre 2008 est fixé selon l'échelle prévue par la présente loi. 2 Toutefois, dans l'hypothèse où le montant du traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant du traitement calculé sur la base de l'échelle 2008 indexée, part de la prime fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel. 3 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. 4 Lorsqu'une institution de prévoyance de droit public cantonale fixe le traitement déterminant de ses assurés en référence à l'échelle des traitements des membres du personnel de l'Etat, celui-ci s'élève à 12,26/13 du traitement défini à l'article 2 de la présente loi. 5 L'année de l'entrée en vigueur de la modification du 28 mai 2010, l'indexation annuelle est calculée sur la base de la différence entre l'indice du mois de novembre de l'année précédente et celui du mois d’octobre de l'année en cours.(36)
+1 Le traitement des collaborateurs qui sont déjà membres de la fonction publique cantonale au 31 décembre 2008 est fixé selon l'échelle prévue par la présente loi. 2 Toutefois, dans l'hypothèse où le montant du traitement mensuel ainsi déterminé, part du 13 e salaire incluse, serait moins élevé que le montant du traitement calculé sur la base de l'échelle 2008 indexée, part de la prime fidélité incluse, la différence ainsi calculée et indexée sera versée en sus du traitement mensuel. 3 Les modalités de calcul de la différence de traitement sont définies par voie réglementaire. 4 (39) 5 L'année de l'entrée en vigueur de la modification du 28 mai 2010, l'indexation annuelle est calculée sur la base de la différence entre l'indice du mois de novembre de l'année précédente et celui du mois d’octobre de l'année en cours.(36)
 
 ## Historique
 
@@ -595,3 +601,4 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | 36. n. : 46/5; n.t. : 14/2 | 28.05.2010 | 21.09.2010 |
 | 37. n.t. : 16/1 | 18.03.2011 | 17.05.2011 |
 | 38. n.t. : 24/1 | 23.06.2011 | 01.07.2011 |
+| 39. a. : 14A, 46/4 | 14.09.2012 | 23.03.2013 |
