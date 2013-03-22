@@ -4,7 +4,7 @@ nr: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 short: "LGEPA"
 link: "https://www.lexfind.ch/fe/de/tol/30983"
-version_date: "2011-01-01"
+version_date: "2013-03-23"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -43,7 +43,7 @@ La présente loi a pour but de définir :
 
 #### Art. 4 Définition <a id="art-4"></a>
 
-1 Les établissements médico-sociaux (ci-après : établissements) sont des institutions qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en âge de bénéficier des prestations selon la loi fédérale sur l'assurance vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et des soins sans justifier un traitement hospitalier. 2 Les établissements peuvent, moyennant une dérogation du département de la solidarité et de l'emploi (ci-après : département), accueillir des personnes plus jeunes, dont l'état de santé physique et psychique nécessite un encadrement médico-social.
+1 Les établissements médico-sociaux (ci-après : établissements) sont des institutions qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en âge de bénéficier des prestations selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et des soins sans justifier un traitement hospitalier. 2 Les établissements peuvent, moyennant une dérogation du département de la solidarité et de l'emploi (ci-après : département), accueillir des personnes plus jeunes, dont l'état de santé physique et psychique nécessite un encadrement médico-social.
 
 #### Art. 5 Compétences cantonales <a id="art-5"></a>
 
@@ -136,7 +136,7 @@ L'établissement affecte à la prise en charge des résidants le personnel néce
 
 #### Art. 17 Rapports de travail et rémunération du personnel <a id="art-17"></a>
 
-1 Les rapports de travail entre les établissements et leur personnel sont régis par le droit privé. 2 L'échelle des traitements de l'ensemble du personnel suit les mêmes principes que ceux appliqués aux membres du personnel de l'Etat et des établissements hospitaliers. 3 Une convention collective de travail règle les autres questions relatives aux rapports de travail.
+1 Les rapports de travail entre les établissements et leur personnel sont régis par le droit privé. 2 L'échelle des traitements de l'ensemble du personnel suit les mêmes principes que ceux appliqués aux membres du personnel de l'Etat et des établissements hospitaliers. 3 Le personnel des établissements est affilié à la Caisse de prévoyance de l'Etat de Genève. Sont réservés les droits du personnel, ou, si elle existe, de la représentation des travailleurs au choix de leur institution de prévoyance conformément à l’article 11 de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin 1982.(2) 4 Une convention collective de travail règle les autres questions relatives aux rapports de travail. (2)
 
 #### Art. 18 Formation du personnel <a id="art-18"></a>
 
@@ -305,7 +305,8 @@ Remboursement des subventions d'investissement accordées 1 Le département peut
 
 ### Lsur la gestion des établissements pour personnes âgées
 
-Modification :
+Modifications :
 
 | 1. n.t. : rectification selon 7C/1, B 2 05 (38/2) | 01.01.2011 | 01.01.2011 |
 |---|---|---|
+| 2. n. : (d. : 17/3 >> 17/4) 17/3 | 14.09.2012 | 23.03.2013 |

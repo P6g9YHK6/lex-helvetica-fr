@@ -4,7 +4,7 @@ nr: "F 3 20"
 title: "Loi sur les procédés de réclame"
 short: "LPR"
 link: "https://www.lexfind.ch/fe/de/tol/31230"
-version_date: "2012-09-15"
+version_date: "2013-03-23"
 type: "Loi"
 in_force_since: "2000-10-20"
 source_format: "pdf"
@@ -39,7 +39,8 @@ Sont considérés comme des procédés de réclame au sens de la présente loi t
 - c) les procédés de réclame dans les galeries marchandes situées à l’intérieur d’un bâtiment;
 - d) les plaques professionnelles de petites dimensions;
 - e) les procédés de réclame utilisés durant et sur les lieux des manifestations temporaires de nature culturelle ou sportive;
-- f) les procédés de réclame sur les véhicules, remorques et autres moyens de transports, à moins que ceux-ci ne soient utilisés dans un but exclusivement publicitaire.
+- f) les procédés de réclame sur les véhicules, remorques et autres moyens de transports, à moins que ceux-ci ne soient utilisés dans un but exclusivement publicitaire;
+- g) l’affichage politique gratuit soumis à la législation sur l’exercice des droits politiques. (11)
 
 3 La signalisation touristique, agri-touristique et la signalisation directionnelle en faveur des hôtels, accueils et vente à la ferme, restaurants et autres établissements publics, ainsi que des entreprises, sont régies par l’ordonnance fédérale du 5 septembre 1979 sur la signalisation routière.
 
@@ -66,7 +67,7 @@ L’apposition, l’installation, l’utilisation ou la modification d’un proc
 
 ### Art. 8 Procédés interdits du fait de l’emplacement ou du support utilisé <a id="art-8"></a>
 
-1 Sont interdits tous les procédés de réclame qui, par leur emplacement, leur dimension, leur forme, leur couleur, leur éclairage, leur luminosité ou leur diffusion, nuisent à l’esthétique ou à la tranquillité d’un site, d’un point de vue, d’un bâtiment, d’un quartier, d’une voie publique, d’une localité, d’un lac, d’un élément de végétation ou d’un cours d’eau, ou qui peuvent porter atteinte à la sécurité routière ou àl’ordre public. 2 Les procédés de réclame sur les façades borgnes des bâtiments sont en principe interdits. 3 L’autorité compétente tient compte dans sa décision des différents intérêts en présence; elle peut accorder des dérogations à l’occasion de manifestations temporaires d’intérêt général.
+1 Sont interdits tous les procédés de réclame qui, par leur emplacement, leur dimension, leur forme, leur couleur, leur éclairage, leur luminosité ou leur diffusion, nuisent à l’esthétique ou à la tranquillité d’un site, d’un point de vue, d’un bâtiment, d’un quartier, d’une voie publique, d’une localité, d’un lac, d’un élément de végétation ou d’un cours d’eau, ou qui peuvent porter atteinte à la sécurité routière ou à l’ordre public. 2 Les procédés de réclame sur les façades borgnes des bâtiments sont en principe interdits. 3 L’autorité compétente tient compte dans sa décision des différents intérêts en présence; elle peut accorder des dérogations à l’occasion de manifestations temporaires d’intérêt général.
 
 ### Art. 9 Procédés interdits du fait de l’information diffusée <a id="art-9"></a>
 
@@ -269,3 +270,4 @@ n.t. : 23/2, 32, 34/1, 35, 36
 | 8. n.t. : rectification selon 7C/1, B 2 05 (38) | 01.01.2011 | 01.01.2011 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2) | 03.09.2012 | 03.09.2012 |
 | 10. n. : 32A | 29.06.2012 | 15.09.2012 |
+| 11. n. : 3/2g | 25.01.2013 | 23.03.2013 |
