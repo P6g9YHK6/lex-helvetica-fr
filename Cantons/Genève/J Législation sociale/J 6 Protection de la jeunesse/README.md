@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [J 6 05](J%206%2005%20Loi%20sur%20l%E2%80%99office%20de%20la%20jeunesse%20%28LOJeun%29.md) | Loi sur l’office de la jeunesse | LOJeun | 2000-01-01 | 2011-01-01 |
 | [J 6 11](J%206%2011%20Loi%20relative%20aux%20centres%20de%20loisirs%20et%20de%20rencontres%20et%20%C3%A0%20la%20Fondation%20genevoise%20pour%E2%80%A6%20%28LCLFASe%29.md) | Loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle | LCLFASe | 2002-08-24 | 2011-11-22 |
-| [J 6 15](J%206%2015%20Loi%20sur%20la%20fondation%20officielle%20de%20la%20jeunesse%20%28LFOJ%29.md) | Loi sur la fondation officielle de la jeunesse | LFOJ | 1994-01-01 | 2011-01-01 |
+| [J 6 15](J%206%2015%20Loi%20sur%20la%20fondation%20officielle%20de%20la%20jeunesse%20%28LFOJ%29.md) | Loi sur la fondation officielle de la jeunesse | LFOJ | 1994-01-01 | 2013-03-23 |
 | [J 6 20.04](J%206%2020.04%20R%C3%A8glement%20sur%20la%20surveillance%20des%20mineurs%20%28RSM%29.md) | Règlement sur la surveillance des mineurs | RSM | 1993-09-01 | 2007-12-01 |
 | [J 6 25](J%206%2025%20Loi%20sur%20l%27accueil%20et%20le%20placement%20d%E2%80%99enfants%20hors%20du%20foyer%20familial%20%28LAPEF%29.md) | Loi sur l'accueil et le placement d’enfants hors du foyer familial | LAPEF | 2005-01-18 | 2012-09-03 |
 | [J 6 25.01](J%206%2025.01%20R%C3%A8glement%20sur%20l%27accueil%20et%20le%20placement%20d%27enfants%20hors%20du%20foyer%20familial%20%28RAPEF%29.md) | Règlement sur l'accueil et le placement d'enfants hors du foyer familial | RAPEF | 2007-09-13 | 2011-04-14 |

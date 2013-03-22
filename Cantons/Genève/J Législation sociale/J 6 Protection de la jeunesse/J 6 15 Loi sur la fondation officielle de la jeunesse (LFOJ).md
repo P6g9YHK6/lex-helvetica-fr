@@ -4,7 +4,7 @@ nr: "J 6 15"
 title: "Loi sur la fondation officielle de la jeunesse"
 short: "LFOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31357"
-version_date: "2011-01-01"
+version_date: "2013-03-23"
 type: "Loi"
 in_force_since: "1994-01-01"
 source_format: "pdf"
@@ -59,7 +59,7 @@ Composition 1 La commission administrative de la fondation est composée comme s
 
 ## Art. 9 Personnel <a id="art-9"></a>
 
-1 La commission nomme, rétribue et révoque le personnel administratif et domestique qui lui est nécessaire. 2 Ce personnel fait partie de la caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de l’administration (CIA).
+1 La commission nomme, rétribue et révoque le personnel administratif et domestique qui lui est nécessaire. 2 Ce personnel est affilié à la Caisse de prévoyance de l'Etat de Genève. (5)
 
 ## Art. 10 Représentation <a id="art-10"></a>
 
@@ -112,3 +112,4 @@ Modifications :
 | 2. n.t. : 5/1 | 21.09.1973 | 01.01.1974 |
 | 3. n.t. : 5 | 15.10.1992 | 01.01.1994 |
 | 4. n.t. : 5/2 | 26.09.2010 | 01.01.2011 |
+| 5. n.t. : 9/2 | 14.09.2012 | 23.03.2013 |
