@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2012-09-03"
+version_date: "2013-03-23"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -122,11 +122,11 @@ A l’exception de l’officier de police préposé au service de la gendarmerie
 
 #### Art. 17(28) Contrôle d’identité <a id="art-17"></a>
 
-1 Les fonctionnaires de police ont le droit d'exiger de toute personne qu'ils interpellent dans l'exercice de leurs fonctions au sens de l'article 3, alinéa 1, lettres b à e, et alinéas 2 et 3, qu'elle justifie de son identité.(54) 2 A moins que la loi n’en autorise la conservation pour les besoins d’une autre procédure, le matériel photographique, dactyloscopique ou autre recueilli est détruit aussitôt que l’identité de la personne concernée est établie.
+1 Les fonctionnaires de police ont le droit d'exiger de toute personne qu'ils interpellent dans l'exercice de leurs fonctions au sens de l'article 3, alinéa 1, lettres b à e, et alinéas 2 et 3, qu'elle justifie de son identité.(54) 2 Si la personne n'est pas en mesure de justifier de son identité et qu'un contrôle supplémentaire se révèle nécessaire, elle peut être conduite dans un poste ou un bureau de police pour y être identifiée. 3 Cette identification doit être menée sans délai; une fois cette formalité accomplie, la personne quitte immédiatement les locaux de police. (30)
 
 #### Art. 18(54) Mesures sur la personne <a id="art-18"></a>
 
-1 Les personnes prévenues ou suspectes d’avoir commis un crime ou un délit peuvent être soumises à des mesures d’identification telles que prise de photographie ou d’empreintes, propres à établir leur identité ou leur culpabilité. 2 Il en est de même en cas de besoin et sur décision d’un officier de police pour les personnes dont l’identité est douteuse et ne peut être établie par aucun autre moyen, en particulier lorsque ces personnes sont soupçonnées de donner des indications inexactes. 3 Sur demande d’une personne mise hors de cause et lorsque l’enquête est terminée, le chef du département ordonne la destruction du matériel photographique, dactyloscopique ou autre recueilli. Elle est informée de son droit lors de la prise de l’une de ces mesures.
+1 Les fonctionnaires de police peuvent soumettre à des mesures d’identification telles que la prise de photographie ou le relevé d’empreintes les personnes retenues dans le cadre de l’article 17, si leur identité est douteuse et ne peut être établie par aucun autre moyen, en particulier lorsqu’elles sont soupçonnées de donner des indications inexactes. 2 A moins que la loi n’en autorise la conservation pour les besoins d’une autre procédure, le matériel photographique, dactyloscopique ou autre recueilli est détruit aussitôt que l’identité de la personne concernée est établie.
 
 #### Art. 19(54) Contrôle des véhicules et des contenants <a id="art-19"></a>
 
@@ -282,7 +282,7 @@ Tout fonctionnaire de police a le droit de résigner sa fonction moyennant un av
 - d) la dégradation;
 - e) la révocation.(44)
 
-2 Le chef de la police est compétent pour prononcer le blâme et les services hors tour. (44) 3 Le chef du département est compétent pour prononcer la réduction de traitement pour une durée déterminée; la dégradation et la révocation sont prononcées par le Conseil d'Etat.(44) 4 La dégradation entraîne une diminution de traitement, la révocation entraîne la suppression de ce dernier et de toute prestation à la charge de l'Etat. Les dispositions des statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration du canton de Genève (CIA) demeurent réservées.
+2 Le chef de la police est compétent pour prononcer le blâme et les services hors tour. (44) 3 Le chef du département est compétent pour prononcer la réduction de traitement pour une durée déterminée; la dégradation et la révocation sont prononcées par le Conseil d'Etat.(44) 4 La dégradation entraîne une diminution de traitement, la révocation entraîne la suppression de ce dernier et de toute prestation à la charge de l’Etat. Les dispositions des statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance de l'Etat de Genève demeurent réservées.(63)
 
 #### Art. 37(28) Procédure <a id="art-37"></a>
 
@@ -294,7 +294,7 @@ Composition 1 Le commissariat à la déontologie se compose du commissaire à la
 
 #### Art. 39(28) Suspension provisoire <a id="art-39"></a>
 
-1 Dans l’attente du résultat de l’enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement le fonctionnaire de police auquel il est reproché un manquement incompatible avec les devoirs d’un agent assermenté, ou susceptible de nuire à son autorité. 2 Cette décision est notifiée par lettre motivée. 3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l’Etat. 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine. 5 Les statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration du canton de Genève (CIA) sont réservés.(39)
+1 Dans l’attente du résultat de l’enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressé, suspendre provisoirement le fonctionnaire de police auquel il est reproché un manquement incompatible avec les devoirs d’un agent assermenté, ou susceptible de nuire à son autorité. 2 Cette décision est notifiée par lettre motivée. 3 La suspension provisoire entraîne, en règle générale, la suppression de tout ou partie des prestations à la charge de l’Etat. 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice pécuniaire réel autre que celui qui découle de la peine. 5 Les statuts de la Caisse de prévoyance des fonctionnaires de police et de la prison (CP) et de la Caisse de prévoyance de l'Etat de Genève sont réservés. (63)
 
 #### Art. 40(48) Recours <a id="art-40"></a>
 
@@ -332,7 +332,7 @@ Le Conseil d'Etat fixe par règlement les missions et l'organisation de la polic
 
 #### Art. 43D(39) Affiliation à la Caisse de pension <a id="art-43d"></a>
 
-1 Les agents de la police de la sécurité internationale sont affiliés à la Caisse de prévoyance du personnel enseignant de l'instruction publique et des fonctionnaires de l'administration du canton de Genève (CIA). 2 En cas de sanctions disciplinaires, les dispositions du statut de cette Caisse sont applicables.
+1 Les agents de la police de la sécurité internationale sont affiliés à la Caisse de prévoyance de l'Etat de Genève. (63) 2 En cas de sanctions disciplinaires, les dispositions du statut de cette Caisse sont applicables.
 
 ### Chapitre VII(28) Traitements et autres prestations
 
@@ -523,3 +523,4 @@ n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49; n.t. : 28
 | 61. n.t. : 28/1 | 15.04.2011 | 01.07.2011 |
 |---|---|---|
 | 62. n.t. : rectification selon 7C/1, B 2 05 (1, 22D/3) | 03.09.2012 | 03.09.2012 |
+| 63. n.t. : 36/4, 39/5, 43D/1 | 14.09.2012 | 23.03.2013 |
