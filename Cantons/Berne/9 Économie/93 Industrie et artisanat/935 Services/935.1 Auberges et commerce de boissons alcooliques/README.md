@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [935.11](935.11%20Loi%20sur%20l%27h%C3%B4tellerie%20et%20la%20restauration%20%28LHR%29.md) | Loi sur l'hôtellerie et la restauration | LHR | 2000-12-01 | 2010-01-01 |
+| [935.11](935.11%20Loi%20sur%20l%27h%C3%B4tellerie%20et%20la%20restauration%20%28LHR%29.md) | Loi sur l'hôtellerie et la restauration | LHR | 2000-12-01 | 2013-04-01 |
 | [935.111](935.111%20Ordonnance%20sur%20l%27h%C3%B4tellerie%20et%20la%20restauration%20%28OHR%29.md) | Ordonnance sur l'hôtellerie et la restauration | OHR | 2003-05-01 | 2009-07-01 |
