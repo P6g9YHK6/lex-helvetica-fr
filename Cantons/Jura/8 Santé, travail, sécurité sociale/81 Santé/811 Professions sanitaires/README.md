@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [811.923](811.923%20Ordonnance%20fixant%20les%20honoraires%20des%20m%C3%A9decins%20agissant%20pour%20le%20compte%20des%20autorit%C3%A9s%20d%E2%80%99assistance.md) | Ordonnance fixant les honoraires des médecins agissant pour le compte des autorités d’assistance |  | 1981-01-01 | 1981-01-01 |
 | [811.924](811.924%20Ordonnance%20concernant%20les%20tarifs%20du%20Centre%20m%C3%A9dico-psychologique.md) | Ordonnance concernant les tarifs du Centre médico-psychologique |  | 2009-01-01 | 2009-01-01 |
 | [811.941](811.941%20Ordonnance%20sur%20les%20honoraires%20des%20m%C3%A9decins-v%C3%A9t%C3%A9rinaires%20agissant%20%C3%A0%20la%20requ%C3%AAte%20des%20autorit%C3%A9s.md) | Ordonnance sur les honoraires des médecins-vétérinaires agissant à la requête des autorités |  | 2005-05-01 | 2010-02-01 |
+| [811.942](811.942%20Arr%C3%AAt%C3%A9%20fixant%20les%20tarifs%20des%20honoraires%20des%20v%C3%A9t%C3%A9rinaires%20charg%C3%A9s%20du%20contr%C3%B4le%20des%20viandes%E2%80%A6.md) | Arrêté fixant les tarifs des honoraires des vétérinaires chargés du contrôle des viandes et du contrôle des animaux avant abattage |  | 2013-04-01 | 2013-04-01 |
 | [811.981](811.981%20Ordonnance%20concernant%20les%20honoraires%20des%20sages-femmes.md) | Ordonnance concernant les honoraires des sages-femmes |  | 1979-01-01 | 1979-01-01 |
