@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [0.311.54](0.311.54%20Convention%20des%20Nations%20Unies%20contre%20la%20criminalit%C3%A9%20transnationale%20organis%C3%A9e%20%282000%29.md) | Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée |  | 2006-11-26 | 2012-10-03 ([RO 2012 5605](https://fedlex.data.admin.ch/eli/oc/2012/653)) |
 | [0.311.541](0.311.541%20Protocole%20contre%20le%20trafic%20illicite%20de%20migrants%20par%20terre%2C%20air%20et%20mer%2C%20additionnel%E2%80%A6%20%282000%29.md) | Protocole du 15 novembre 2000 contre le trafic illicite de migrants par terre, air et mer, additionnel à la Convention des Nations Unies contre la criminalité transnationale organisée |  | 2006-11-26 | 2012-11-09 ([RO 2013 273](https://fedlex.data.admin.ch/eli/oc/2013/37)) |
 | [0.311.542](0.311.542%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20des%20Nations%20Unies%20contre%20la%20criminalit%C3%A9%20transnationale%E2%80%A6%20%282000%29.md) | Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants |  | 2006-11-26 | 2012-07-24 ([RO 2012 4145](https://fedlex.data.admin.ch/eli/oc/2012/485)) |
+| [0.311.543](0.311.543%20Convention%20sur%20la%20lutte%20contre%20la%20traite%20des%20%C3%AAtres%20humains%20%282005%29.md) | Convention du 16 mai 2005 sur la lutte contre la traite des êtres humains |  | 2013-04-01 | 2013-04-01 ([RO 2013 475](https://fedlex.data.admin.ch/eli/oc/2013/94)) |
 | [0.311.544](0.311.544%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20des%20Nations%20Unies%20contre%20la%20criminalit%C3%A9%20transnationale%E2%80%A6%20%282001%29.md) | Protocole additionnel du 31 mai 2001 à la Convention des Nations Unies contre la criminalité transnationale organisée, contre la fabrication et le trafic illicites d'armes à feu, de leurs pièces, éléments et munitions |  | 2012-12-27 | 2012-12-27 ([RO 2013 65](https://fedlex.data.admin.ch/eli/oc/2013/14)) |
 | [0.311.55](0.311.55%20Convention%20p%C3%A9nale%20sur%20la%20corruption%20%281999%29.md) | Convention pénale du 27 janvier 1999 sur la corruption |  | 2006-07-01 | 2010-02-16 ([RO 2010 789](https://fedlex.data.admin.ch/eli/oc/2010/122)) |
 | [0.311.551](0.311.551%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20p%C3%A9nale%20sur%20la%20corruption%20%282003%29.md) | Protocole additionnel du 15 mai 2003 à la Convention pénale sur la corruption |  | 2006-07-01 | 2012-01-05 ([RO 2012 467](https://fedlex.data.admin.ch/eli/oc/2012/64)) |
