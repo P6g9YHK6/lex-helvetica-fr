@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [416.320](416.320%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20de%20la%20Facult%C3%A9%20des%20sciences.md) | Règlement d’études et d’examens de la Faculté des sciences |  | 2004-10-01 | 2012-09-18 |
-| [416.321](416.321%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20du%20Master%20of%20Advanced%20Studies%20%28MAS%29%20en%20hydrog%C3%A9ologie.md) | Règlement d'études et d'examens du Master of Advanced Studies (MAS) en hydrogéologie |  | 2008-03-17 | 2008-03-17 |
 | [416.322](416.322%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20de%20la%201%C3%A8re%20ann%C3%A9e%20du%20Baccalaur%C3%A9at%20universitaire%20en%20sciences%E2%80%A6.md) | Règlement d’études et d’examens de la 1ère année du Baccalauréat universitaire en sciences pharmaceutiques |  | 2010-09-01 | 2010-09-01 |
 | [416.323](416.323%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20de%20la%201%C3%A8re%20ann%C3%A9e%20du%20Baccalaur%C3%A9at%20universitaire%20en%20m%C3%A9decine.md) | Règlement d’études et d’examens de la 1ère année du Baccalauréat universitaire en médecine |  | 2010-09-21 | 2010-09-21 |
 | [416.324](416.324%20D%C3%A9cret%20concernant%20l%27admission%20des%20candidats%20en%20m%C3%A9decine%2C%20m%C3%A9decine%20dentaire%20et%20m%C3%A9decine%20v%C3%A9t%C3%A9rinaire%E2%80%A6.md) | Décret concernant l'admission des candidats en médecine, médecine dentaire et médecine vétérinaire à la faculté des sciences de l'Université de Neuchâtel |  | 1982-08-25 | 1982-08-25 |
