@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -16,7 +16,6 @@
 | [419.106](419.106%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20concernant%20les%20formations%20compl%C3%A9mentaires.md) | Règlement général concernant les formations complémentaires |  | 2004-08-02 | 2004-08-02 |
 | [419.107](419.107%20Ordonnance%20sur%20la%20formation%20%C3%A0%20l%27enseignement%20du%20degr%C3%A9%20secondaire%20I%20et-ou%20du%20degr%C3%A9%20secondaire%20II%20%28OFES%29.md) | Ordonnance sur la formation à l'enseignement du degré secondaire I et/ou du degré secondaire II | OFES | 2008-03-01 | 2009-08-01 |
 | [419.108](419.108%20R%C3%A8glement%20d%27%C3%A9tudes%20des%20fili%C3%A8res%20%C3%A0%20temps%20partiel%20pour%20l%27enseignement%20dans%20les%20%C3%A9coles%20du%20secondaire%E2%80%A6.md) | Règlement d'études des filières à temps partiel pour l'enseignement dans les écoles du secondaire du degré I et du degré II général (écoles de maturité) de la Haute école pédagogique du Valais |  | 2009-08-01 | 2010-08-01 |
-| [419.110](419.110%20R%C3%A8glement%20de%20la%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%20option%20p%C3%A9dagogie%20du%20canton%20du%20Valais%20--%20413.105.md) | Règlement de la maturité spécialisée option pédagogie du canton du Valais --> 413.105 |  | 2006-08-17 | 2011-08-01 |
 | [419.20](419.20%20Loi%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%28HEVs2%29.md) | Loi créant la Haute école spécialisée santé-social Valais (HEVs2) |  | 2002-10-01 | 2002-10-01 |
 | [419.200](419.200%20R%C3%A8glement%20concernant%20les%20fili%C3%A8res%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%282006%29.md) | Règlement concernant les filières de la Haute école spécialisée santé-social Valais |  | 2006-08-01 | 2011-09-19 |
 | [419.201](419.201%20R%C3%A8glement%20sur%20le%20statut%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%28HEVs2%29.md) | Règlement sur le statut du personnel de la Haute école spécialisée santé-social Valais (HEVs2) |  | 2004-10-01 | 2004-10-01 |
