@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2013-03-23"
+version_date: "2013-04-20"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -150,7 +150,31 @@ Dans l'exercice de leurs fonctions au sens de l'article 3, alinéa 1, lettres b 
 
 Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, elle peut être placée dans les locaux de la police sur ordre d’un officier, pour la durée la plus brève possible. Lorsqu’elle présente un danger, pour elle-même ou pour autrui, elle est examinée sans délai par un médecin.
 
-#### Art. 22(47) <a id="art-22"></a>
+#### Art. 21A(64) Observation préventive <a id="art-21a"></a>
+
+1 Avant l’ouverture d’une procédure pénale et afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut observer secrètement des personnes et des choses dans des lieux librement accessibles aux conditions suivantes :
+
+- a) il existe des indices sérieux qu’une infraction pourrait être commise;
+- b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
+
+2 Lors de l’observation, la police peut avoir recours à des enregistrements audio ou vidéo ou à d’autres moyens techniques. 3 Au-delà de 30 jours, l’autorisation du procureur de permanence est requise pour que l’observation se poursuive.
+
+#### Art. 21B(64) Recherches préventives secrètes <a id="art-21b"></a>
+
+Afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut engager un de ses membres, dont l’identité et la fonction ne sont pas décelables, au cours d’interventions brèves et sans utilisation d’une identité d’emprunt, aux conditions suivantes :
+
+- a) il existe des indices sérieux qu’une infraction pourrait être commise;
+- b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
+
+#### Art. 22(64) Enquête sous couverture <a id="art-22"></a>
+
+1 Avant l’ouverture d’une instruction pénale et afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut mener des enquêtes sous couverture aux conditions suivantes :
+
+- a) il existe des indices sérieux qu’une infraction pourrait être commise;
+- b) la gravité ou la particularité de l’infraction considérée le justifie;
+- c) d’autres mesures d’enquête n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
+
+2 Seul un membre de la police peut procéder à des actes d’enquête sous couverture. 3 Le chef de la police peut doter l’agent infiltré d’une identité d’emprunt. 4 La mise en œuvre d’actes d’enquête sous couverture est soumise à l’autorisation du chef du département. 5 L’article 151 du code de procédure pénale suisse, du 5 octobre 2007, s’applique par analogie.
 
 ### Section 2(54) Mesures d’éloignement
 
@@ -480,9 +504,9 @@ n.t. : 36/1, 45/a, 45/e
 | 36. n. : 30A; n.t. : 30/1 | 14.04.2000 | 10.06.2000 |
 | 37. n. : 5A; a. : 4/10 | 17.05.2001 | 14.07.2001 |
 | 38. n.t. : 33 | 05.10.2001 | 01.03.2002 |
-| 39. n. : 26A, chap. VIA, 43A-43D, | 27.08.2004 | 01.01.2005 |
+| 39. n. : 26A, chap. VIA, 43A-43D: | 27.08.2004 | 01.01.2005 |
 
-n.t. : 6, 7, 8, 13/1, 14/1, 25A/2, 25A/5, 27, 28/1, 30/1, 30/3, 30A/3, 31/2, 36, 37/2, 39/5, 40/1-2, 44, 45, a. : 26/4, 46
+n.t. : 6, 7, 8, 13/1, 14/1, 25A/2, 25A/5, 27, 28/1, 30/1, 30/3, 30A/3, 31/2, 36, 37/2, 39/5, 40/1-2, 44, 45; a. : 26/4, 46
 
 | 40. n. : 4/5bis; n.t. : 4/5d | 02.12.2004 | 05.02.2005 |
 |---|---|---|
@@ -524,3 +548,4 @@ n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49; n.t. : 28
 |---|---|---|
 | 62. n.t. : rectification selon 7C/1, B 2 05 (1, 22D/3) | 03.09.2012 | 03.09.2012 |
 | 63. n.t. : 36/4, 39/5, 43D/1 | 14.09.2012 | 23.03.2013 |
+| 64. n. : 21A, 21B, 22 | 21.02.2013 | 20.04.2013 |
