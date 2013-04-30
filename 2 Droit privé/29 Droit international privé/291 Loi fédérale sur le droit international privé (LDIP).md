@@ -3,8 +3,8 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130101/fr"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130501/fr"
+version_date: "2013-05-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LDIP)
 
-du 18 décembre 1987 (Etat le 1er janvier 2013)
+du 18 décembre 1987 (Etat le 1er mai 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -148,9 +148,9 @@ Sont compétents pour prononcer des mesures provisoires:
 
 [^art_10-1]: Nouvelle teneur selon le ch. II 18 de l'annexe 1 au code de procédure civile du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
-##### XIII. Actes d’entraide judiciaire 1. Transmission
+#### XIII. Actes d’entraide judiciaire 1. Transmission
 
-###### Art. 11[^art_11-1] <a id="art-11"></a>
+##### Art. 11[^art_11-1] <a id="art-11"></a>
 
 Les demandes d’entraide judiciaire émanant de la Suisse ou adressées à elle sont traitées par l’Office fédéral de la justice.
 
@@ -272,7 +272,7 @@ Sont réservées les dispositions impératives du droit suisse qui, en raison de
 
 <sup>4</sup> L’établissement d’une société ou d’un trust se trouve dans l’Etat dans lequel se trouve son siège ou dans un Etat dans lequel se trouve une de ses succursales.
 
-[^art_21-1]: Nouvelle teneur selon l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juillet 2007 (RO 2007 2849; FF 2006 561).
+[^art_21-1]: Nouvelle teneur selon l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juil. 2007 (RO 2007 2849; FF 2006 561).
 
 #### III. Nationalité
 
@@ -926,7 +926,7 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 <sup>4</sup> Les mesures ordonnées dans un Etat qui n’est pas partie aux conventions mentionnées aux al. 1 et 2 sont reconnues si elles ont été ordonnées ou reconnues dans l’Etat où l’enfant ou l’adulte concerné a sa résidence habituelle.
 
-[^art_85-1]: Nouvelle teneur selon l'art. 15 de la LF du 21 déc. 2007 sur l'enlèvement international d'enfants et les Conv. de la Haye sur la protection des enfants et des adultes, en vigueur depuis le 1er juillet 2009 (RO 2009 3078; FF 2007 2433).
+[^art_85-1]: Nouvelle teneur selon l'art. 15 de la LF du 21 déc. 2007 sur l'enlèvement international d'enfants et les Conv. de la Haye sur la protection des enfants et des adultes, en vigueur depuis le 1er juil. 2009 (RO 2009 3078; FF 2007 2433).
 [^art_85-2]: RS 0.211.231.011
 [^art_85-3]: RS 0.211.232.1
 
@@ -1201,7 +1201,7 @@ Les décisions étrangères rendues en relation avec une action relative à des 
 
 <sup>3</sup> …[^art_109-2]
 
-[^art_109-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juillet 2008 (RO 2008 2551; FF 2006 1).
+[^art_109-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^art_109-2]: Abrogé par l'art. 3 ch. 3 de l'AF du 11 déc. 2009 (approbation et mise en oeuvre de la conv. de Lugano), avec effet au 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
 
 ### II. Droit applicable
@@ -1225,7 +1225,7 @@ Les décisions étrangères rendues en relation avec une action relative à des 
 
 <sup>2</sup> Les décisions étrangères portant sur l’existence, la validité ou l’inscription de droits de propriété intellectuelle ne sont reconnues que si elles ont été rendues dans un Etat pour lequel la protection de la propriété intellectuelle est revendiquée ou si elles y sont reconnues.
 
-[^art_111-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juillet 2008 (RO 2008 2551; FF 2006 1).
+[^art_111-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 
 ## Chapitre 9 Droit des obligations
 
@@ -1400,7 +1400,7 @@ Les modalités d’exécution ou de vérification sont régies par le droit de l
 
 Les tribunaux suisses du domicile ou, à défaut de domicile, ceux de la résidence habituelle du défendeur sont compétents pour connaître des actions pour cause d’enrichissement illégitime. En outre, les tribunaux du lieu de l’établissement en Suisse sont compétents pour connaître des actions relatives à l’activité de l’établissement.
 
-[^art_127-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juillet 2008 (RO 2008 2551; FF 2006 1).
+[^art_127-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 
 #### II. Droit applicable
 
@@ -1422,7 +1422,7 @@ Les tribunaux suisses du domicile ou, à défaut de domicile, ceux de la réside
 
 <sup>2</sup> …[^art_129-2]
 
-[^art_129-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juillet 2008 (RO 2008 2551; FF 2006 1).
+[^art_129-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^art_129-2]: Abrogé par l'art. 3 ch. 3 de l'AF du 11 déc. 2009 (approbation et mise en oeuvre de la conv. de Lugano), avec effet au 1er janv. 2011 (RO 2010 5601; FF 2009 1497).
 
 ##### 2. En particulier
@@ -1438,7 +1438,7 @@ Les tribunaux suisses du domicile ou, à défaut de domicile, ceux de la réside
 
 <sup>3</sup> Les actions en exécution du droit d’accès dirigées contre le maître du fichier peuvent être intentées devant les tribunaux mentionnés à l’art. 129 ou devant les tribunaux suisses du lieu où le fichier est géré ou utilisé.[^art_130-1]
 
-[^art_130-1]: Introduit par le ch. 3 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juillet 1993 (RO 1993 1945; FF 1988 II 421).
+[^art_130-1]: Introduit par le ch. 3 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421).
 
 ##### 3. Action directe contre l’assureur
 
@@ -1525,7 +1525,7 @@ Les prétentions résultant des immissions dommageables provenant d’un immeubl
 
 <sup>3</sup> L’al. 1 s’applique également aux atteintes à la personnalité résultant du traitement de données personnelles ainsi qu’aux entraves mises à l’exercice du droit d’accès aux données personnelles.[^art_139-1]
 
-[^art_139-1]: Introduit par le ch. 3 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juillet 1993 (RO 1993 1945; FF 1988 II 421).
+[^art_139-1]: Introduit par le ch. 3 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421).
 
 ##### 3. Règles spéciales
 
@@ -1633,7 +1633,7 @@ Lorsque le créancier peut faire valoir sa créance contre plusieurs débiteurs,
 
 ## Chapitre 9*a*[^chapitre_9atrusts-1] Trusts
 
-[^chapitre_9atrusts-1]: Introduit par l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juillet 2007 (RO 2007 2849; FF 2006 561).
+[^chapitre_9atrusts-1]: Introduit par l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juil. 2007 (RO 2007 2849; FF 2006 561).
 
 ### I. Définition
 
@@ -1718,10 +1718,9 @@ On entend par trusts les trusts constitués par acte juridique au sens de la Con
 
 <sup>3</sup> Nonobstant une élection de for, les tribunaux suisses du lieu d’émission publique sont en outre compétents lorsque l’action en responsabilité est intentée pour cause d’émission de titres de participation et d’emprunts.
 
-<sup>4</sup> Les tribunaux suisses du siège de la société visée sont compétents pour connaître des actions en suspension de l’exercice du droit de vote fondées sur la loi du 24 mars 1995 sur les bourses et le commerce des valeurs mobilières[^art_151-1].[^art_151-2]
+<sup>4</sup> …[^art_151-1]
 
-[^art_151-1]: RS 954.1
-[^art_151-2]: Introduit par le ch. II 18 de l'annexe 1 au code de procédure civile du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
+[^art_151-1]: Introduit par le ch. II 18 de l'annexe 1 au code de procédure civile du 19 déc. 2008 (RO 2010 1739; FF 2006 6841). Abrogé par le ch. II 2 de la LF du 28 sept. 2012, avec effet au 1<sup>er</sup> mai 2013 (RO 2013 1103; FF 2011 6329).
 
 #### 2. Responsabilité pour une société étrangère
 
@@ -1837,7 +1836,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 <sup>3</sup> Sont réservées les dispositions relatives aux mesures conservatoires en cas de conflits internationaux au sens de l’art. 61 de la loi fédérale du 8 octobre 1982 sur l’approvisionnement du pays[^art_163-3].
 
-[^art_163-1]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RO 2004 2617; FF 2000 3995).
+[^art_163-1]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 [^art_163-2]: RS 221.301
 [^art_163-3]: RS 531
 
@@ -1851,7 +1850,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 <sup>2</sup> Pour le reste, la fusion est régie par le droit suisse.
 
-[^art_163a-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RO 2004 2617; FF 2000 3995).
+[^art_163a-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 ##### b. Fusion de la Suisse vers l’étranger
 
@@ -1868,7 +1867,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 <sup>4</sup> Pour le reste, la fusion est régie par le droit applicable à la société étrangère reprenante.
 
-[^art_163b-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RO 2004 2617; FF 2000 3995).
+[^art_163b-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 [^art_163b-2]: RS 221.301
 
 ##### c. Contrat de fusion
@@ -1879,7 +1878,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 <sup>2</sup> Pour le reste, le contrat de fusion est régi par le droit choisi par les parties. A défaut d’élection de droit, le contrat de fusion est régi par le droit de l’Etat avec lequel il présente les liens les plus étroits. Ces liens sont présumés exister avec l’Etat dont l’ordre juridique régit la société reprenante.
 
-[^art_163c-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RO 2004 2617; FF 2000 3995).
+[^art_163c-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 #### 4. Scission et transfert de patrimoine
 
@@ -1891,7 +1890,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 <sup>3</sup> Le droit applicable à la société qui se scinde est présumé s’appliquer au contrat de scission si les conditions fixées à l’art. 163*c*, al. 2, sont réunies. Ces règles valent par analogie pour le contrat de transfert.
 
-[^art_163d-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RO 2004 2617; FF 2000 3995).
+[^art_163d-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 #### 5. Dispositions communes
 
@@ -1906,7 +1905,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 - a. de prouver que la fusion ou la scission est devenue juridiquement valable en vertu du droit applicable à la société étrangère;
 - b. [^art_164-4] qu’un expert-réviseur agréé atteste que la société étrangère a attribué aux associés de la société suisse les parts sociales ou les droits de sociétariat auxquels ils ont droit, ou qu’elle a versé ou garanti une éventuelle soulte ou un éventuel dédommagement.
 
-[^art_164-1]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RO 2004 2617; FF 2000 3995).
+[^art_164-1]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 [^art_164-2]: RS 221.301
 [^art_164-3]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 [^art_164-4]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
@@ -1919,7 +1918,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 <sup>2</sup> Le lieu de la poursuite et le for en Suisse subsistent aussi longtemps que les créanciers ou les titulaires de parts n’ont pas été désintéressés ou que leurs créances n’ont pas été garanties.
 
-[^art_164a-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RO 2004 2617; FF 2000 3995).
+[^art_164a-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 [^art_164a-2]: RS 221.301
 
 ##### c. Transfert, fusion, scission et transfert de patrimoine à l’étranger
@@ -1928,7 +1927,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 La soumission d’une société étrangère à un autre ordre juridique étranger ainsi que la fusion, la scission et le transfert de patrimoine entre sociétés étrangères sont reconnues comme valables en Suisse si elles sont valables en vertu des ordres juridiques concernés.
 
-[^art_164b-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juillet 2004 (RO 2004 2617; FF 2000 3995).
+[^art_164b-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
 
 ### VII. Décisions étrangères
 
