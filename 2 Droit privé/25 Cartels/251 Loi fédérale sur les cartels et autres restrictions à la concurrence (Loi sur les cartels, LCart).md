@@ -3,8 +3,8 @@ sr: "251"
 title: "Loi fédérale du 6 octobre 1995 sur les cartels et autres restrictions à la concurrence (Loi sur les cartels, LCart)"
 short: "LCart"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130101/fr"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546/20130501/fr"
+version_date: "2013-05-01"
 type: "Loi fédérale"
 adopted: "1995-10-06"
 in_force_since: "1996-02-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Loi sur les cartels, LCart)
 
-du 6 octobre 1995 (Etat le 1<sup>er</sup> janvier 2013)
+du 6 octobre 1995 (Etat le 1<sup>er</sup> mai 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -23,8 +23,8 @@ vu les art. 27, al. 1, 96[^loi_sur_les_cartels_lcart-1], 97, al. 2, et 122[^loi_
 
 arrête:
 
-[^loi_sur_les_cartels_lcart-1]: Cette disp. correspond à l’art. 31bis de la Constitution du 29 mai 1874 (RS 1 3). 
-[^loi_sur_les_cartels_lcart-2]: Cette disp. correspond à l’art. 64 de la Constitution du 29 mai 1874 (RS 1 3). 
+[^loi_sur_les_cartels_lcart-1]: Cette disp. correspond à l’art. 31bis de la cst. du 29 mai 1874 (RS 1 3). 
+[^loi_sur_les_cartels_lcart-2]: Cette disp. correspond à l’art. 64 de la cst. du 29 mai 1874 (RS 1 3). 
 [^loi_sur_les_cartels_lcart-3]: RS 101 
 [^loi_sur_les_cartels_lcart-4]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 [^loi_sur_les_cartels_lcart-5]: FF 1995 I 472 
@@ -186,7 +186,7 @@ Appréciation des concentrations d’entreprises
 <sup>4</sup> En évaluant les effets d’une concentration d’entreprises sur l’efficacité de la concurrence, la Commission de la concurrence tient aussi compte de l’évolution du marché ainsi que de la position des entreprises dans la concurrence internationale.
 
 [^art_10-1]: RS 952.0 
-[^art_10-2]: Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741). 
+[^art_10-2]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741). 
 
 #### Art. 11 <a id="art-11"></a>
 
@@ -222,7 +222,7 @@ Afin d’assurer la suppression ou la cessation de l’entrave à la concurrence
 
 ### Art. 14[^art_14-1] <a id="art-14"></a>
 
-[^art_14-1]: Abrogé par le ch. II 16 de l'annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
+[^art_14-1]: Abrogé par le ch. II 16 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
 
 ### Art. 15 <a id="art-15"></a>
 
@@ -234,7 +234,7 @@ Appréciation du caractère licite d’une restriction à la concurrence
 
 ### Art. 16 et 17[^art_16-1] <a id="art-16"></a>
 
-[^art_16-1]: Abrogés par le ch. II 16 de l'annexe 1 au code de procédure civile du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
+[^art_16-1]: Abrogés par le ch. II 16 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
 
 ## Chapitre 4 Dispositions de procédure administrative
 
@@ -381,8 +381,8 @@ Autorisation exceptionnelle
 
 <sup>4</sup> Le Conseil fédéral peut, à la demande des intéressés, prolonger l’autorisation exceptionnelle lorsque les conditions de son octroi demeurent remplies.
 
-[^art_31-1]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
-[^art_31-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_31-1]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_31-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
 
 ### Section 3 Examen des concentrations d’entreprises
 
@@ -426,8 +426,8 @@ Procédure d’autorisation exceptionnelle
 
 <sup>3</sup> Le Conseil fédéral prend sa décision si possible dans les quatre mois suivant la réception de la demande.
 
-[^art_36-1]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
-[^art_36-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_36-1]: Nouvelle teneur de la phrase selon le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_36-2]: Nouvelle teneur selon le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
 
 #### Art. 37 <a id="art-37"></a>
 
@@ -471,9 +471,10 @@ La loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_39-
 
 Obligation de renseigner
 
-Les parties à des ententes, les entreprises puissantes sur le marché, celles qui participent à des concentrations d’entreprises ainsi que les tiers concernés sont tenus de fournir aux autorités en matière de concurrence tous les renseignements utiles et de produire toutes les pièces nécessaires. Le droit de refuser de fournir des renseignements est régi par l’art. 16 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_40-1].
+Les parties à des ententes, les entreprises puissantes sur le marché, celles qui participent à des concentrations d’entreprises ainsi que les tiers concernés sont tenus de fournir aux autorités en matière de concurrence tous les renseignements utiles et de produire toutes les pièces nécessaires. Le droit de refuser de fournir des renseignements est régi par les art. 16 et 17 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_40-1].[^art_40-2]
 
 [^art_40-1]: RS 172.021 
+[^art_40-2]: Nouvelle teneur de la phrase selon le ch. I 3 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509). 
 
 #### Art. 41 <a id="art-41"></a>
 
@@ -524,7 +525,7 @@ Participation de tiers à l’enquête
 
 #### Art. 44[^art_44-1] <a id="art-44"></a>
 
-[^art_44-1]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_44-1]: Abrogé par le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
 
 ### Section 5 Autres tâches et compétences des autorités en matière de concurrence 
 
@@ -570,9 +571,9 @@ Devoir d’informer
 
 <sup>2</sup> La commission établit à l’intention du Conseil fédéral un rapport annuel d’activité.
 
-### Section 6 Sanctions administratives[^section_6_sanctions_administratives38-1]
+### Section 6 Sanctions administratives[^section_6_sanctions_administratives39-1]
 
-[^section_6_sanctions_administratives38-1]: Anciennement avant art. 50. 
+[^section_6_sanctions_administratives39-1]: Anciennement avant art. 50. 
 
 #### Art. 49a[^art_49a-1] <a id="art-49a"></a>
 
@@ -588,8 +589,8 @@ Sanction en cas de restrictions illicites à la concurrence
 - b. la restriction à la concurrence a cessé de déployer ses effets plus de cinq ans avant l’ouverture de l’enquête;
 - c. le Conseil fédéral a autorisé une restriction à la concurrence en vertu de l’art. 8.
 
-[^art_49a-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128).Voir aussi les disp. fin. de cette mod., à la fin du texte. 
-[^art_49a-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10). 
+[^art_49a-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). Voir aussi les disp. fin. de cette mod. à la fin du texte. 
+[^art_49a-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl; RS 171.10). 
 
 #### Art. 50[^art_50-1] <a id="art-50"></a>
 
@@ -621,12 +622,12 @@ Procédure[^art_53-1]
 
 <sup>2</sup> …[^art_53-2]
 
-[^art_53-1]: Nouvelle teneur selon le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
-[^art_53-2]: Abrogé par le ch. 27 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_53-1]: Nouvelle teneur selon le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
+[^art_53-2]: Abrogé par le ch. 27 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000). 
 
-### Section 7[^section_744_emoluments-1] Emoluments
+### Section 7[^section_745_emoluments-1] Emoluments
 
-[^section_744_emoluments-1]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
+[^section_745_emoluments-1]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 #### Art. 53a <a id="art-53a"></a>
 
@@ -690,9 +691,9 @@ Suppression des incompatibilités
 
 <sup>2</sup> Si un accord amiable ne peut être réalisé à temps et qu’une partie à l’accord international menace de prendre des mesures à l’encontre de la Suisse, le DEFR peut, d’entente avec le Département fédéral des affaires étrangères, ordonner les mesures nécessaires à la suppression de la restriction à la concurrence.
 
-### Chapitre 6a[^chapitre_6a46_evaluation-1] Evaluation
+### Chapitre 6a[^chapitre_6a47_evaluation-1] Evaluation
 
-[^chapitre_6a46_evaluation-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
+[^chapitre_6a47_evaluation-1]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avril 2004 (RO 2004 1385; FF 2002 1911 5128). 
 
 #### Art. 59a <a id="art-59a"></a>
 
@@ -751,6 +752,6 @@ Aucune sanction prévue à l’art. 49a n’est prise lorsqu’une restriction �
 
 ### Modification du droit en vigueur
 
-…<sup>52</sup>
+…<sup>53</sup>
 
-<sup>52</sup> Les mod. peuvent être consultées au RO 1996 546.
+<sup>53</sup> Les mod. peuvent être consultées au RO 1996 546.
