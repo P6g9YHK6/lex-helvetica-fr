@@ -3,29 +3,29 @@ sr: "273"
 title: "Loi fédérale du 4 décembre 1947 de procédure civile fédérale"
 short: "PCF"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20100101/fr"
-version_date: "2010-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421/20130501/fr"
+version_date: "2013-05-01"
 type: "Loi fédérale"
 adopted: "1947-12-04"
 in_force_since: "1948-07-01"
-source_format: "doc"
+source_format: "xml"
 ---
 
-# Loi fédérale <br>de procédure civile fédérale
+# Loi fédérale de procédure civile fédérale
 
-du 4 décembre 1947 (Etat le 1er janvier 2010)
+du 4 décembre 1947 (Etat le 1<sup>er</sup> mai 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 106 à 114 de la constitution[^preamble-1],[^preamble-2] <br>vu le message du Conseil fédéral du 14 mars 1947[^preamble-3],
+vu les art. 106 à 114 de la constitution[^preamble-1],[^preamble-2]<br>vu le message du Conseil fédéral du 14 mars 1947[^preamble-3],
 
 arrête:
 
-[^preamble-1]: [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 143 à 145, 168, al. 1, et 188 à 191 (après l’entrée en vigueur de l’AF du 8 oct. 1999 sur la réforme de la justice [FF 1999 7831]: les art. 188 à 191*c* de la Constitution du 18 avril 1999 (RS 101).
-[^preamble-2]: Nouvelle teneur selon le ch. II 2 de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2719 2723; FF 1999 8857 8940).
-[^preamble-3]: FF 1947 I 1001
+[^preamble-1]: [RS **1** 3]. Aux dispositions mentionnées correspondent actuellement les art. 143 à 145, 168, al. 1, et 188 à 191 (après l’entrée en vigueur de l’AF du 8 oct. 1999 sur la réforme de la justice [[FF **1999** 7831](https://fedlex.data.admin.ch/eli/fga/1999/1_8633_7831_7454)]: les art. 188 à 191*c* de la Constitution du 18 avril 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-2]: Nouvelle teneur selon le ch. II 2 de la LF du 23 juin 2000, en vigueur depuis le 1<sup>er</sup> janv. 2001 ([RO **2000** 2719](https://fedlex.data.admin.ch/eli/oc/2000/453); [FF **1999** 8857](https://fedlex.data.admin.ch/eli/fga/1999/1_9518_8857_8431)[8940](https://fedlex.data.admin.ch/eli/fga/1999/1_9606_8940_8512)).
+[^preamble-3]: [FF **1947** I 1001](https://fedlex.data.admin.ch/eli/fga/1947/1_989_1001_767)
 
-## Titre premier: <br>Champ d’application de la loi et compétence
+## Titre premier: Champ d’application de la loi et compétence
 
 ### Champ d’application
 
@@ -35,8 +35,8 @@ arrête:
 
 <sup>2</sup> Elle est complétée par les chap. 1, 2 et 6 LTF, sauf disposition contraire de la présente loi.
 
-[^art_1-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
-[^art_1-2]: RS 173.110
+[^art_1-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_1-2]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ### Compétence
 
@@ -46,8 +46,8 @@ arrête:
 
 <sup>2</sup> La prorogation de for en faveur d’un tribunal suisse ne lie pas le Tribunal fédéral, qui peut d’office éconduire le demandeur. Le Tribunal fédéral doit cependant se saisir de la cause lorsqu’une des parties a son domicile, sa résidence habituelle ou un établissement en Suisse, ou lorsqu’en vertu de la loi fédérale du 18 décembre 1987 sur le droit international privé[^art_2-1], le droit suisse est applicable au litige.[^art_2-2]
 
-[^art_2-1]: RS 291
-[^art_2-2]: Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 18 déc. 1987 sur le droit international privé, en vigueur depuis le 1er janv. 1989 (RS 291).
+[^art_2-1]: [RS **291**](https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776)
+[^art_2-2]: Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 18 déc. 1987 sur le droit international privé, en vigueur depuis le 1<sup>er</sup> janv. 1989 ([RO **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776); [FF **1983** I 255](https://fedlex.data.admin.ch/eli/fga/1983/1_263_255_239)).
 
 ## Titre deuxième: Principes généraux de procédure
 
@@ -59,7 +59,7 @@ arrête:
 
 <sup>2</sup> Le juge ne peut aller au-delà des conclusions des parties, ni fonder son jugement sur d’autres faits que ceux qui ont été allégués dans l’instance. Toutefois il doit attirer l’attention des parties sur les lacunes de leurs conclusions et les engager à articuler complètement les faits et les preuves nécessaires à la manifestation de la vérité. A cet effet, il peut en tout état de cause interpeller les parties personnellement.
 
-### Langue du <br>procès
+### Langue du procès
 
 #### Art. 4 <a id="art-4"></a>
 
@@ -67,9 +67,9 @@ arrête:
 
 <sup>2</sup> Au besoin, le juge ordonne la traduction.
 
-[^art_4-1]: Nouvelle teneur selon le ch. II 2 de l'annexe à la loi du 5 oct. 2007 sur les langues, en vigueur depuis le 1er janv. 2010 (RS 441.1).
+[^art_4-1]: Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 5 oct. 2007 sur les langues, en vigueur depuis le 1<sup>er</sup> janv. 2010 ([RO **2009** 6605](https://fedlex.data.admin.ch/eli/oc/2009/821); [FF **2006** 8505](https://fedlex.data.admin.ch/eli/fga/2006/1175)[8575](https://fedlex.data.admin.ch/eli/fga/2006/1177)).
 
-### Juge délégué <br>à l’instruction
+### Juge délégué à l’instruction
 
 #### Art. 5 <a id="art-5"></a>
 
@@ -79,10 +79,10 @@ arrête:
 
 <sup>3</sup> Un second juge participe à l’audition des témoins, à l’inspection oculaire et à l’interrogatoire des parties.
 
-[^art_5-1]: RS 173.110
-[^art_5-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+[^art_5-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_5-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### Suspension <br>du procès
+### Suspension du procès
 
 #### Art. 6 <a id="art-6"></a>
 
@@ -104,7 +104,7 @@ arrête:
 
 <sup>3</sup> Des transcriptions certifiées conformes par le greffier sont jointes aux procès-verbaux sténographiés.
 
-### Pièces à rendre, <br>pièces à classer
+### Pièces à rendre, pièces à classer
 
 #### Art. 8 <a id="art-8"></a>
 
@@ -112,9 +112,9 @@ arrête:
 
 <sup>2</sup> Le dossier judiciaire est déposé aux archives; il contient les écritures des parties, les procurations de leurs mandataires, les ordonnances et les avis du juge, les procès-verbaux et l’expédition du jugement.
 
-## Titre troisième: <br>Délais, citations et communications, défaut et restitution
+## Titre troisième: Délais, citations et communications, défaut et restitution
 
-### Délais et <br>citations
+### Délais et citations
 
 #### Art. 9 <a id="art-9"></a>
 
@@ -140,7 +140,7 @@ Le juge fixe les délais qui ne sont pas prévus par la loi et procède aux cita
 
 <sup>3</sup> La publication se fait par insertion dans la *Feuille fédérale* et, si le juge l’estime utile, dans d’autres journaux. La notification est réputée faite le jour où paraît la *Feuille fédérale.*
 
-### Conséquences <br>de l’omission <br>et du défaut
+### Conséquences de l’omission et du défaut
 
 #### Art. 12 <a id="art-12"></a>
 
@@ -166,7 +166,7 @@ Le juge fixe les délais qui ne sont pas prévus par la loi et procède aux cita
 
 ## Titre quatrième: Parties et participation de tiers au procès
 
-### Capacité d’ester <br>en justice
+### Capacité d’ester en justice
 
 #### Art. 14 <a id="art-14"></a>
 
@@ -184,7 +184,7 @@ Toute personne est capable d’ester en justice dans la mesure où elle a l’ex
 
 <sup>4</sup> Le juge communique aussi ses ordonnances à l’intervenant; lorsque celui-ci procède de façon indépendante, toutes les notifications lui sont faites comme à la partie dont il soutient la cause.
 
-### Dénonciation <br>du litige
+### Dénonciation du litige
 
 #### Art. 16 <a id="art-16"></a>
 
@@ -194,7 +194,7 @@ Toute personne est capable d’ester en justice dans la mesure où elle a l’ex
 
 <sup>3</sup> Lorsque la dénonciation du litige est notifiée par le juge, il en indique les causes et l’état où se trouve le procès.
 
-### Substitution <br>de parties
+### Substitution de parties
 
 #### Art. 17 <a id="art-17"></a>
 
@@ -204,7 +204,7 @@ Toute personne est capable d’ester en justice dans la mesure où elle a l’ex
 
 <sup>3</sup> Le changement des personnes n’entraîne pas substitution de parties lorsqu’il s’opère par succession universelle ou en vertu de dispositions légales spéciales.
 
-### Représentation <br>des parties
+### Représentation des parties
 
 #### Art. 18 <a id="art-18"></a>
 
@@ -212,27 +212,27 @@ Toute personne est capable d’ester en justice dans la mesure où elle a l’ex
 
 <sup>2</sup> Les dispositions du code des obligations[^art_18-3] sur l’étendue et l’extinction des pouvoirs régissent aussi les effets de la procuration à l’égard du tribunal.
 
-<sup>3</sup> Le juge annule d’office les actes de procédure faits pas un mandataire sans pouvoirs et qui n’ont pas été ratifiés par le représenté. Les frais de l’instance sont mis à la charge du mandataire.
+<sup>3</sup> Le juge annule d’office les actes de procédure faits par un mandataire sans pouvoirs et qui n’ont pas été ratifiés par le représenté. Les frais de l’instance sont mis à la charge du mandataire.
 
-[^art_18-1]: RS 173.110
-[^art_18-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
-[^art_18-3]: RS 220
+[^art_18-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_18-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_18-3]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
 ## Titre cinquième: Echange des écritures
 
-### Production <br>des moyens <br>de demande <br>et de défense
+### Production des moyens de demande et de défense
 
 #### Art. 19 <a id="art-19"></a>
 
 <sup>1</sup> Les parties articulent à la fois tous leurs moyens de demande ou de défense. L’art. 30, al. 1, est réservé.
 
-<sup>2</sup> L’état de fait et les moyens de preuve peuvent encore être complétés au cours de l’échange ultérieur d’écritures, s’il a lieu, et oralement pendant les débats préparatoires jusqu’au début de l’administration des preuves. Ils ne peuvent l’être subséquemment que si le retard est excusable ou si de nouveaux moyens peuvent être pris d’office en considération conformément à l’art. 3, al. 2, 2e phrase. Ces mêmes conditions s’appliquent à la partie qui n’a pas produit un mémoire dans le délai fixé.
+<sup>2</sup> L’état de fait et les moyens de preuve peuvent encore être complétés au cours de l’échange ultérieur d’écritures, s’il a lieu, et oralement pendant les débats préparatoires jusqu’au début de l’administration des preuves. Ils ne peuvent l’être subséquemment que si le retard est excusable ou si de nouveaux moyens peuvent être pris d’office en considération conformément à l’art. 3, al. 2, 2<sup>e</sup> phrase. Ces mêmes conditions s’appliquent à la partie qui n’a pas produit un mémoire dans le délai fixé.
 
 <sup>3</sup> Les frais occasionnés par le retard sont à la charge de la partie qui aurait été en mesure de produire les nouveaux moyens en temps utile.
 
 #### Art. 20[^art_20-1] <a id="art-20"></a>
 
-[^art_20-1]: Abrogé par le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet au 1er janv. 2007 (RS 173.110).
+[^art_20-1]: Abrogé par le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, avec effet au 1<sup>er</sup> janv. 2007 ([RO **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### Litispendance
 
@@ -244,7 +244,7 @@ Toute personne est capable d’ester en justice dans la mesure où elle a l’ex
 
 <sup>3</sup> Pour le surplus, la litispendance n’a pas pour effet de fixer l’état de fait à l’époque du dépôt de la demande.
 
-### Causes <br>d’irrecevabilité
+### Causes d’irrecevabilité
 
 #### Art. 22 <a id="art-22"></a>
 
@@ -264,7 +264,7 @@ La demande doit contenir:
 - f. le bordereau numéroté des annexes;
 - g. la date de l’acte et la signature de l’auteur.
 
-### Cumul d’actions 1. Cumul <br>objectif <br>2. Cumul <br>subjectif (consorts)
+### Cumul d’actions 1. Cumul objectif 2. Cumul subjectif (consorts)
 
 #### Art. 24 <a id="art-24"></a>
 
@@ -283,7 +283,7 @@ La demande doit contenir:
 
 Une action peut être intentée à l’effet de faire constater l’existence ou l’inexistence d’un rapport de droit lorsque le demandeur a un intérêt juridique à une constatation immédiate.
 
-### Modification <br>de la demande
+### Modification de la demande
 
 #### Art. 26 <a id="art-26"></a>
 
@@ -291,7 +291,7 @@ Une action peut être intentée à l’effet de faire constater l’existence ou
 
 <sup>2</sup> L’allégation de faits nouveaux à l’appui des conclusions modifiées n’est possible que dans les limites de l’art. 19, al. 2 et 3.
 
-### Retrait <br>de la demande
+### Retrait de la demande
 
 #### Art. 27 <a id="art-27"></a>
 
@@ -301,7 +301,7 @@ Une action peut être intentée à l’effet de faire constater l’existence ou
 
 <sup>3</sup> Après que la demande a été notifiée, elle ne peut être retirée qu’avec le consentement du défendeur; à ce défaut, le retrait vaut désistement. L’art. 73, al. 3, est réservé.
 
-### Notification <br>de la demande
+### Notification de la demande
 
 #### Art. 28 <a id="art-28"></a>
 
@@ -309,10 +309,10 @@ Une action peut être intentée à l’effet de faire constater l’existence ou
 
 <sup>2</sup> Si le défendeur requiert des sûretés en garantie des dépens conformément à l’art. 62, al. 2, LTF[^art_28-1], le cours du délai pour la réponse est suspendu.[^art_28-2] Le juge fixe un nouveau délai pour la réponse dès qu’il a rejeté la requête ou que les sûretés ont été fournies.
 
-[^art_28-1]: RS 173.110
-[^art_28-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+[^art_28-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_28-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### Réponse <br>à la demande
+### Réponse à la demande
 
 #### Art. 29 <a id="art-29"></a>
 
@@ -326,7 +326,7 @@ La réponse à la demande doit contenir:
 - f. le bordereau numéroté des annexes;
 - g. la date de l’acte et la signature de l’auteur.
 
-### Limitation <br>de la réponse
+### Limitation de la réponse
 
 #### Art. 30 <a id="art-30"></a>
 
@@ -342,9 +342,9 @@ La réponse à la demande doit contenir:
 
 <sup>2</sup> La demande reconventionnelle demeure pendante même lorsque la demande principale devient caduque.
 
-[^art_31-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+[^art_31-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### Echange <br>ultérieur d’écritures
+### Echange ultérieur d’écritures
 
 #### Art. 32 <a id="art-32"></a>
 
@@ -352,7 +352,7 @@ La réponse à la demande doit contenir:
 
 <sup>2</sup> Le juge délégué ordonne une réplique s’il est indiqué que le demandeur se détermine par écrit sur les allégations de la réponse. Dans les mêmes conditions, un délai peut être imparti au défendeur pour présenter une duplique.
 
-### Pièces annexes, <br>désignation <br>de moyens <br>de preuve
+### Pièces annexes, désignation de moyens de preuve
 
 #### Art. 33 <a id="art-33"></a>
 
@@ -370,7 +370,7 @@ La réponse à la demande doit contenir:
 
 <sup>2</sup> Le juge délégué restreint la procédure en tant qu’une limitation de la réponse a été ordonnée en vertu de l’art. 30 ou qu’une telle mesure se révèle désormais opportune. Il peut aussi décider que l’instruction ne portera que sur une question de fond dont la solution est de nature à mettre fin au litige.
 
-### Débats <br>préparatoires
+### Débats préparatoires
 
 #### Art. 35 <a id="art-35"></a>
 
@@ -398,31 +398,31 @@ La réponse à la demande doit contenir:
 
 <sup>4</sup> Il décide de même jusqu’à quel point un aveu extrajudiciaire rend la preuve superflue.
 
-#### Décision sur <br>les preuves
+#### Décision sur les preuves
 
 ##### Art. 37 <a id="art-37"></a>
 
 Le juge n’est pas lié par les offres de preuves des parties; il ne retient que les preuves nécessaires. Il peut ordonner des preuves que les parties n’ont pas offertes.
 
-#### Administration <br>des preuves <br>en présence <br>des parties et <br>consultation <br>des pièces
+#### Administration des preuves en présence des parties et consultation des pièces
 
 ##### Art. 38 <a id="art-38"></a>
 
 Les parties ont le droit d’assister à l’administration des preuves et de prendre connaissance des pièces produites. Lorsque la sauvegarde de secrets d’affaires d’une partie ou d’un tiers l’exige, le juge doit prendre connaissance d’une preuve hors de la présence de la partie adverse ou des deux parties.
 
-#### Preuves à faire <br>à l’étranger
+#### Preuves à faire à l’étranger
 
 ##### Art. 39 <a id="art-39"></a>
 
 Si des preuves doivent être faites à l’étranger, il y est procédé par la voie de commission rogatoire. Dans le cas où la preuve peut être recueillie par un agent diplomatique ou consulaire suisse, la requête lui est adressée.
 
-#### Libre <br>appréciation des preuves
+#### Libre appréciation des preuves
 
 ##### Art. 40 <a id="art-40"></a>
 
 Le juge apprécie les preuves selon sa libre conviction. Il prend en considération l’attitude des parties au cours du procès, par exemple le défaut d’obtempérer à une convocation personnelle, le refus de répondre à une question du juge ou de produire des moyens de preuve requis.
 
-#### Conservation <br>de la preuve
+#### Conservation de la preuve
 
 ##### Art. 41 <a id="art-41"></a>
 
@@ -432,33 +432,34 @@ Le juge délégué prend les mesures nécessaires pour s’assurer les preuves q
 
 #### a. Témoins
 
-##### Droit de refuser <br>de témoigner
+##### Droit de refuser de témoigner
 
 ###### Art. 42 <a id="art-42"></a>
 
 <sup>1</sup> Peuvent refuser de déposer:
 
-- a. [^art_42-1] les personnes interrogées sur des faits dont la révélation les exposerait à des poursuites pénales, à un grave déshonneur ou à un dommage pécuniaire certain, ou y exposerait:
+  les personnes interrogées sur des faits dont la révélation les exposerait à des poursuites pénales, à un grave déshonneur ou à un dommage pécuniaire certain, ou y exposerait:
   - 1. leur conjoint, leur partenaire enregistré ou la personne avec laquelle elles mènent de fait une vie de couple,
   - 2. leurs parents ou alliés, en ligne directe et au deuxième degré en ligne collatérale;
-- abis. [^art_42-2] les personnes qui, en vertu de l’art. 27bis du code pénal suisse[^art_42-3], n’encourront aucune peine et ne feront l’objet d’aucune mesure de coercition fondée sur le droit de procédure si elles refusent de témoigner;
+- a.[^art_42-1]
+- a<sup>bis</sup>.[^art_42-2] les personnes qui, en vertu de l’art. 27<sup>bis</sup> du code pénal suisse[^art_42-3], n’encourront aucune peine et ne feront l’objet d’aucune mesure de coercition fondée sur le droit de procédure si elles refusent de témoigner;
 - b. les personnes visées par l’art. 321, ch. 1, du code pénal suisse, lorsqu’elles sont interrogées sur des faits qui, d’après cette disposition, rentrent dans le secret professionnel, à moins que l’intéressé n’ait consenti à la révélation du secret.
 
 <sup>2</sup> Le juge peut dispenser le témoin de révéler d’autres secrets professionnels, ainsi qu’un secret d’affaires, lorsque, malgré les mesures de précaution de l’art. 38, l’intérêt du témoin à garder le secret l’emporte sur l’intérêt d’une partie à le révéler.
 
 <sup>3</sup> Les fonctionnaires ne sont tenus de témoigner sur des faits dont ils ont eu connaissance dans l’exercice de leurs fonctions que dans les limites du droit administratif fédéral ou cantonal.
 
-[^art_42-1]: Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RS 211.231).
-[^art_42-2]: Introduite par le ch. I 2 de la LF du 23 juin 2000 sur l’adaptation de la législation fédérale à la garantie du secret de rédaction, en vigueur depuis le 1er fév. 2001 (RO 2001 118 120; FF 1999 7145).
-[^art_42-3]: RS 311.0. Actuellement "l’art. 28*a*".
+[^art_42-1]: Nouvelle teneur selon le ch. 15 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
+[^art_42-2]: Introduite par le ch. I 2 de la LF du 23 juin 2000 sur l’adaptation de la législation fédérale à la garantie du secret de rédaction, en vigueur depuis le 1<sup>er</sup> fév. 2001 ([RO **2001** 118](https://fedlex.data.admin.ch/eli/oc/2001/22); [FF **1999** 7145](https://fedlex.data.admin.ch/eli/fga/1999/1_7922_7145_6784)).
+[^art_42-3]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799). Actuellement "l’art. 28*a*".
 
-##### Citation <br>du témoin
+##### Citation du témoin
 
 ###### Art. 43 <a id="art-43"></a>
 
 La citation énonce sommairement les faits sur lesquels le témoin sera entendu. Mention est faite du droit du témoin à être indemnisé et des conséquences d’une absence injustifiée.
 
-##### Défaut <br>du témoin
+##### Défaut du témoin
 
 ###### Art. 44 <a id="art-44"></a>
 
@@ -470,7 +471,7 @@ La citation énonce sommairement les faits sur lesquels le témoin sera entendu.
 
 <sup>4</sup> Le juge délégué statue sur le droit de refuser de témoigner et prononce la peine pour insoumission; aux débats, ces pouvoirs appartiennent au tribunal.
 
-[^art_44-1]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
+[^art_44-1]: A partir du 1<sup>er</sup> janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal ([RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)), dans la teneur de la LF du 13 déc. 2002 ([RO **2006** 3459](https://fedlex.data.admin.ch/eli/oc/2006/549); FF **1999** 1787).
 
 ##### Audition
 
@@ -480,7 +481,7 @@ La citation énonce sommairement les faits sur lesquels le témoin sera entendu.
 
 <sup>2</sup> Le témoin est avisé, le cas échéant, de son droit de refuser de déposer; il est invité à dire la vérité et rendu attentif aux sanctions pénales que l’art. 307 du code pénal suisse[^art_45-1] attache au faux témoignage.
 
-[^art_45-1]: RS 311.0
+[^art_45-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ##### Droit d’interroger
 
@@ -488,13 +489,13 @@ La citation énonce sommairement les faits sur lesquels le témoin sera entendu.
 
 Le juge procède lui-même à l’audition du témoin. Il donne aux parties l’occasion de demander que le témoin précise et complète sa déposition; le juge prononce sur l’admissibilité des questions proposées.
 
-##### Audition par <br>commission rogatoire
+##### Audition par commission rogatoire
 
 ###### Art. 47 <a id="art-47"></a>
 
 Afin d’éviter des frais disproportionnés, le juge du domicile du témoin peut être requis de l’entendre. L’audition a lieu dans les formes prescrites par le droit cantonal.
 
-##### Indemnité <br>au témoin
+##### Indemnité au témoin
 
 ###### Art. 48 <a id="art-48"></a>
 
@@ -508,7 +509,7 @@ Le juge peut recueillir des renseignements écrits auprès d’autorités et, ex
 
 #### b. Titres
 
-##### Obligation des <br> parties de produire des titres
+##### Obligation des parties de produire des titres
 
 ###### Art. 50 <a id="art-50"></a>
 
@@ -528,7 +529,16 @@ Le juge peut recueillir des renseignements écrits auprès d’autorités et, ex
 
 <sup>4</sup> Les dispositions particulières qui régissent la production des titres d’administrations publiques de la Confédération et des cantons sont réservées.
 
-##### Mode de <br>procéder
+##### Correspondance d'avocat
+
+###### Art. 51*a*[^art_51a-1] <a id="art-51a"></a>
+
+L’obligation de produire des titres ne s’étend pas aux documents concernant des contacts entre une partie ou un tiers et son avocat si celui-ci est autorisé à pratiquer la représentation en justice en vertu de la loi du 23 juin 2000 sur les avocats[^art_51a-2].
+
+[^art_51a-1]: Introduit par le ch. I 5 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1<sup>er</sup> mai 2013 ([RO **2013** 847](https://fedlex.data.admin.ch/eli/oc/2013/177); [FF **2011** 7509](https://fedlex.data.admin.ch/eli/fga/2011/1435)).
+[^art_51a-2]: [RS **935.61**](https://fedlex.data.admin.ch/eli/cc/2002/153)
+
+##### Mode de procéder
 
 ###### Art. 52 <a id="art-52"></a>
 
@@ -536,15 +546,15 @@ Le juge peut recueillir des renseignements écrits auprès d’autorités et, ex
 
 <sup>2</sup> Avec l’autorisation du juge, les passages qui ne servent pas à la preuve peuvent être, par l’apposition de scellés ou d’une autre manière, soustraits à la vue du juge et des parties.
 
-[^art_52-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+[^art_52-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-##### Consultation <br>sur place
+##### Consultation sur place
 
 ###### Art. 53 <a id="art-53"></a>
 
 Les titres dont la production en justice n’est pas possible en raison de leur nature ou léserait des intérêts légitimes peuvent être consultés sur place.
 
-##### Contestation <br>de l’authenticité
+##### Contestation de l’authenticité
 
 ###### Art. 54 <a id="art-54"></a>
 
@@ -554,7 +564,7 @@ Les titres dont la production en justice n’est pas possible en raison de leur 
 
 #### c. Inspection oculaire
 
-##### Obligation de <br>se prêter <br>à l’inspection
+##### Obligation de se prêter à l’inspection
 
 ###### Art. 55 <a id="art-55"></a>
 
@@ -564,7 +574,7 @@ Les titres dont la production en justice n’est pas possible en raison de leur 
 
 <sup>3</sup> Si la chose à inspecter peut être apportée au tribunal, elle est produite de la même manière qu’un titre.
 
-##### Mode de <br>procéder
+##### Mode de procéder
 
 ###### Art. 56 <a id="art-56"></a>
 
@@ -572,7 +582,7 @@ Les titres dont la production en justice n’est pas possible en raison de leur 
 
 <sup>2</sup> S’il n’est pas nécessaire ou opportun que le juge ait une connaissance directe du fait, il peut ordonner que l’expert procède seul à l’inspection.
 
-<sup>3</sup> Les parties ne participent pas à l’inspection lorsque la sauvegarde d’un secret, conformément à l’art. 38, 2e phrase, ou la nature de la visite l’exige.
+<sup>3</sup> Les parties ne participent pas à l’inspection lorsque la sauvegarde d’un secret, conformément à l’art. 38, 2<sup>e</sup> phrase, ou la nature de la visite l’exige.
 
 #### d. Experts
 
@@ -592,8 +602,8 @@ Les titres dont la production en justice n’est pas possible en raison de leur 
 
 <sup>2</sup> Le juge donne aux parties l’occasion de faire leurs objections contre les personnes qu’il se propose de désigner comme experts.
 
-[^art_58-1]: RS 173.110
-[^art_58-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+[^art_58-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_58-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ##### Obligations
 
@@ -603,8 +613,8 @@ Les titres dont la production en justice n’est pas possible en raison de leur 
 
 <sup>2</sup> L’expert qui s’acquitte négligemment de sa mission est passible d’une amende d’ordre conformément à l’art. 33, al. 1, LTF[^art_59-1].[^art_59-2]
 
-[^art_59-1]: RS 173.110
-[^art_59-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+[^art_59-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_59-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ##### Rapport
 
@@ -622,7 +632,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 #### e. Interrogatoire des parties
 
-##### Mode de <br>procéder
+##### Mode de procéder
 
 ###### Art. 62 <a id="art-62"></a>
 
@@ -640,7 +650,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>3</sup> Dans le procès d’une masse en faillite, le juge peut interroger comme partie aussi bien l’administrateur que le failli.
 
-##### Affirmation <br>renouvelée
+##### Affirmation renouvelée
 
 ###### Art. 64 <a id="art-64"></a>
 
@@ -648,7 +658,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>2</sup> Avant de l’entendre, le juge l’exhorte derechef à dire la vérité et l’informe des sanctions pénales que l’art. 306 du code pénal suisse[^art_64-1] attache à la fausse déclaration d’une partie en justice.
 
-[^art_64-1]: RS 311.0
+[^art_64-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ##### Appréciation
 
@@ -670,7 +680,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>3</sup> L’art. 34, al. 2, est applicable par analogie.
 
-#### Mesures <br>d’instruction
+#### Mesures d’instruction
 
 ##### Art. 67 <a id="art-67"></a>
 
@@ -680,7 +690,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>3</sup> Le tribunal peut, sur requête ou d’office, renvoyer la cause au juge délégué pour complément d’instruction.
 
-#### Plaidoiries. <br>Jugement
+#### Plaidoiries. Jugement
 
 ##### Art. 68 <a id="art-68"></a>
 
@@ -696,14 +706,14 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>1</sup> Le tribunal statue d’office sur les frais du procès conformément aux art. 65, 66 et 68 LTF[^art_69-1].[^art_69-2]
 
-<sup>2</sup> Lorsqu’il y a plusieurs demandeurs ou plusieurs défendeurs, le tribunal décide selon sa libre appréciation si c’est solidairement qu’ils supportent les frais ou peuvent se les faire rembourser et dans quelle proportion entre eux, ou si c’est par tête ou proportionnelle ment à leur <br> <br> <br>participation au procès. Il décide de même dans quelle mesure l’intervenant contribue aux frais judiciaires et aux dépens de l’adversaire de la partie qu’il soutient, ou peut se faire rembourser par lui ses propres frais.
+<sup>2</sup> Lorsqu’il y a plusieurs demandeurs ou plusieurs défendeurs, le tribunal décide selon sa libre appréciation si c’est solidairement qu’ils supportent les frais ou peuvent se les faire rembourser et dans quelle proportion entre eux, ou si c’est par tête ou proportionnelle ment à leur<br><br><br>participation au procès. Il décide de même dans quelle mesure l’intervenant contribue aux frais judiciaires et aux dépens de l’adversaire de la partie qu’il soutient, ou peut se faire rembourser par lui ses propres frais.
 
 <sup>3</sup> Les parties produisent avant le jugement l’état détaillé de leurs frais.
 
-[^art_69-1]: RS 173.110
-[^art_69-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.110).
+[^art_69-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
+[^art_69-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-#### Prononcé <br>du jugement
+#### Prononcé du jugement
 
 ##### Art. 70 <a id="art-70"></a>
 
@@ -713,7 +723,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>3</sup> Le greffe communique immédiatement à la partie absente une copie du dispositif du jugement. Il n’y a pas lieu de lui notifier une expédition complète lorsque, suivant l’art. 11, la notification devrait se faire par publication. En ce cas, au lieu d’être notifiée, l’expédition complète est classée au dossier judiciaire; mention est faite de la date du classement.
 
-#### Force de chose <br>jugée
+#### Force de chose jugée
 
 ##### Art. 71 <a id="art-71"></a>
 
@@ -723,13 +733,13 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 ## Titre neuvième: Fin du procès sans jugement
 
-### Procès devenu <br>sans objet
+### Procès devenu sans objet
 
 #### Art. 72 <a id="art-72"></a>
 
 Lorsqu’un procès devient sans objet ou que les parties cessent d’y avoir un intérêt juridique, le tribunal, après avoir entendu les parties mais sans autres débats, déclare l’affaire terminée et statue sur les frais du procès par une décision sommairement motivée, en tenant compte de l’état de choses existant avant le fait qui met fin au litige.
 
-### Transaction <br>judiciaire et désistement
+### Transaction judiciaire et désistement
 
 #### Art. 73 <a id="art-73"></a>
 
@@ -751,15 +761,15 @@ Lorsqu’un procès devient sans objet ou que les parties cessent d’y avoir un
 
 <sup>2</sup> Si le jugement subordonne la condamnation d’une partie à une condition ou à une contre-prestation, il est exécutoire dès que le Tribunal fédéral a constaté que la condition est accomplie ou la contre-prestation fournie. Le tribunal fait cette constatation à la requête de l’ayant droit après avoir entendu l’obligé et procédé d’office aux enquêtes nécessaires, sans débats.
 
-### Condamnation <br>à une prestation pécuniaire
+### Condamnation à une prestation pécuniaire
 
 #### Art. 75 <a id="art-75"></a>
 
 Le jugement qui condamne une partie au paiement d’une somme d’argent ou à la prestation d’une sûreté pécuniaire est exécuté d’après les règles de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_75-1].
 
-[^art_75-1]: RS 281.1
+[^art_75-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
-### Condamnation <br>à faire ou <br> à s’abstenir
+### Condamnation à faire ou à s’abstenir
 
 #### Art. 76 <a id="art-76"></a>
 
@@ -769,10 +779,10 @@ Le jugement qui condamne une partie au paiement d’une somme d’argent ou à l
 
 <sup>3</sup> Au lieu de poursuivre de force l’exécution ou après y avoir échoué, l’ayant droit peut réclamer des dommages-intérêts pour inexécution.
 
-[^art_76-1]: RS 311.0
-[^art_76-2]: Actuellement "les art. 30 à 33".
+[^art_76-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_76-2]: Actuellement les art. 30 à 33.
 
-### Exécution <br>effective
+### Exécution effective
 
 #### Art. 77 <a id="art-77"></a>
 
@@ -782,7 +792,7 @@ Le jugement qui condamne une partie au paiement d’une somme d’argent ou à l
 
 <sup>3</sup> L’ayant droit avance les frais nécessaires à ces mesures; après l’exécution, le Conseil fédéral condamne l’obligé au remboursement de ces frais.
 
-### Déclaration <br>de volonté
+### Déclaration de volonté
 
 #### Art. 78 <a id="art-78"></a>
 
@@ -790,7 +800,7 @@ Le jugement qui condamne une partie au paiement d’une somme d’argent ou à l
 
 <sup>2</sup> Lorsque la déclaration de volonté concerne un droit qui doit être inscrit au registre foncier, le juge délivre dans le jugement l’autorisation d’opérer l’inscription, conformément aux art. 18 et 19 de l’ordonnance du 22 février 1910 sur le registre foncier[^art_78-1].
 
-[^art_78-1]: RS 211.432.1
+[^art_78-1]: [RS **211.432.1**](https://fedlex.data.admin.ch/eli/cc/2011/667)
 
 ## Titre onzième: Mesures provisionnelles
 
@@ -803,7 +813,7 @@ Le jugement qui condamne une partie au paiement d’une somme d’argent ou à l
 
 <sup>2</sup> Il ne peut être pris de mesures provisionnelles pour la sûreté de créances soumises à la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_79-1].
 
-[^art_79-1]: RS 281.1
+[^art_79-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ### Compétence
 
@@ -823,7 +833,7 @@ Le jugement qui condamne une partie au paiement d’une somme d’argent ou à l
 
 <sup>3</sup> Le juge donne à la partie adverse l’occasion d’être entendue. S’il y a péril en la demeure, il peut dès présentation de la requête prendre des mesures d’urgence.
 
-### Délai pour ouvrir une action et <br>sûretés à fournir
+### Délai pour ouvrir une action et sûretés à fournir
 
 #### Art. 82 <a id="art-82"></a>
 
@@ -831,7 +841,7 @@ Le jugement qui condamne une partie au paiement d’une somme d’argent ou à l
 
 <sup>2</sup> Le juge astreint le requérant à fournir des sûretés si les mesures provisionnelles ou les mesures d’urgence sont de nature à causer un préjudice à la partie adverse.
 
-### Exécution, <br>modification, <br>révocation
+### Exécution, modification, révocation
 
 #### Art. 83 <a id="art-83"></a>
 
@@ -843,7 +853,7 @@ Le jugement qui condamne une partie au paiement d’une somme d’argent ou à l
 
 <sup>4</sup> L’art. 80, al. 2, est applicable par analogie aux décisions en matière de modification ou d’annulation d’une mesure provisionnelle.
 
-### Dommages- <br>intérêts
+### Dommages- intérêts
 
 #### Art. 84 <a id="art-84"></a>
 
@@ -853,7 +863,7 @@ Le jugement qui condamne une partie au paiement d’une somme d’argent ou à l
 
 <sup>3</sup> Si le requérant a fourni une sûreté, elle ne lui est rendue qu’une fois la certitude acquise qu’une action en dommages-intérêts ne sera pas intentée. En cas d’incertitude, le juge peut assigner à l’intéressé un délai pour agir en justice.
 
-### Réserve des <br>dispositions <br>spéciales
+### Réserve des dispositions spéciales
 
 #### Art. 85 <a id="art-85"></a>
 
@@ -867,9 +877,9 @@ Sont réservées les dispositions spéciales d’autres lois fédérales en mati
 
 L’art. 139 de la loi fédérale d’organisation judiciaire du 16 décembre 1943[^art_86-1] est abrogé dans la mesure où il concerne la revision des arrêts du Tribunal fédéral statuant comme juridiction unique en matière civile.
 
-[^art_86-1]: [RS 3 521; RO 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]
+[^art_86-1]: [RS **3** 521; [RO **1955** 893](https://fedlex.data.admin.ch/eli/oc/1955/871_893_899)art. 118, [**1959** 931](https://fedlex.data.admin.ch/eli/oc/1959/902_931_921), [**1969** 757](https://fedlex.data.admin.ch/eli/oc/1969/737_757_755)art. 80 let. b [787](https://fedlex.data.admin.ch/eli/oc/1969/767_787_784), [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)ch. II 3 [862](https://fedlex.data.admin.ch/eli/oc/1977/862_862_862)art. 52 ch. 2 [1323](https://fedlex.data.admin.ch/eli/oc/1977/1323_1323_1323)ch. III, [**1978** 688](https://fedlex.data.admin.ch/eli/oc/1978/688_688_688)art. 88 ch. 3 [1450](https://fedlex.data.admin.ch/eli/oc/1978/1450_1450_1450), [**1979** 42](https://fedlex.data.admin.ch/eli/oc/1979/42_42_42), [**1980** 31](https://fedlex.data.admin.ch/eli/oc/1980/31_31_31)ch. IV [1718](https://fedlex.data.admin.ch/eli/oc/1980/1718_1718_1718)art. 52 ch. 2 [1819](https://fedlex.data.admin.ch/eli/oc/1980/1819_1819_1819)art. 12 al. 1, [**1982** 1676](https://fedlex.data.admin.ch/eli/oc/1982/1676_1676_1676)annexe ch. 13, [**1983** 1886](https://fedlex.data.admin.ch/eli/oc/1983/1886_1886_1886)art. 36 ch. 1, [**1986** 926](https://fedlex.data.admin.ch/eli/oc/1986/926_926_926)art. 59 ch. 1, [**1987** 226](https://fedlex.data.admin.ch/eli/oc/1987/226_226_226)ch. II 1 [1665](https://fedlex.data.admin.ch/eli/oc/1987/1665_1665_1665)ch. II, [**1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)annexe ch. II 1, [**1989** 504](https://fedlex.data.admin.ch/eli/oc/1989/504_504_504)art. 33 let. a, [**1990** 938](https://fedlex.data.admin.ch/eli/oc/1990/938_938_938)ch. III al. 5, [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288), [**1993** 274](https://fedlex.data.admin.ch/eli/oc/1993/274_274_274)art. 75 ch. 1 [1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945)annexe ch. 1, [**1995** 1227](https://fedlex.data.admin.ch/eli/oc/1995/1227_1227_1227)annexe ch. 3 [4093](https://fedlex.data.admin.ch/eli/oc/1995/4093_4093_4093)annexe ch. 4, [**1996** 508](https://fedlex.data.admin.ch/eli/oc/1996/508_508_508)art. 36 [750](https://fedlex.data.admin.ch/eli/oc/1996/750_750_750)art. 17 [1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445)annexe ch. 2 [1498](https://fedlex.data.admin.ch/eli/oc/1996/1498_1498_1498)annexe ch. 2, [**1997** 1155](https://fedlex.data.admin.ch/eli/oc/1997/1155_1155_1155)annexe ch. 6 [2465](https://fedlex.data.admin.ch/eli/oc/1997/2465_2465_2465)appendice ch. 5, [**1998** 2847](https://fedlex.data.admin.ch/eli/oc/1998/2847_2847_2847)annexe ch. 3 [3033](https://fedlex.data.admin.ch/eli/oc/1998/3033_3033_3033)annexe ch. 2, [**1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149)annexe ch. 1 [3071](https://fedlex.data.admin.ch/eli/oc/1999/472)ch. I 2, [**2000** 273](https://fedlex.data.admin.ch/eli/oc/2000/54)annexe ch. 6 [416](https://fedlex.data.admin.ch/eli/oc/2000/92)ch. I 2 [505](https://fedlex.data.admin.ch/eli/oc/2000/95)ch. I 1 [2355](https://fedlex.data.admin.ch/eli/oc/2000/374)annexe ch. 1 [2719](https://fedlex.data.admin.ch/eli/oc/2000/453), [**2001** 114](https://fedlex.data.admin.ch/eli/oc/2001/21)ch. I 4 [894](https://fedlex.data.admin.ch/eli/oc/2001/123)art. 40 ch. 3 [1029](https://fedlex.data.admin.ch/eli/oc/2001/150)art. 11 al. 2, [**2002** 863](https://fedlex.data.admin.ch/eli/oc/2002/153)art. 35 [1904](https://fedlex.data.admin.ch/eli/oc/2002/283)art. 36 ch. 1 [2767](https://fedlex.data.admin.ch/eli/oc/2002/408)ch. II [3988](https://fedlex.data.admin.ch/eli/oc/2002/639)annexe ch. 1, [**2003** 2133](https://fedlex.data.admin.ch/eli/oc/2003/314)annexe ch. 7 [3543](https://fedlex.data.admin.ch/eli/oc/2003/510)annexe ch. II 4 let. a [4557](https://fedlex.data.admin.ch/eli/oc/2003/674)annexe ch. II 1, [**2004** 1985](https://fedlex.data.admin.ch/eli/oc/2004/221)annexe ch. II 1 [4719](https://fedlex.data.admin.ch/eli/oc/2004/723)annexe ch. II 1, [**2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782)annexe ch. 7. [RO **2006** 1205](https://fedlex.data.admin.ch/eli/oc/2006/218)art. 131 al. 1]
 
-### Entrée en <br>vigueur
+### Entrée en vigueur
 
 #### Art. 87 <a id="art-87"></a>
 
@@ -879,7 +889,7 @@ L’art. 139 de la loi fédérale d’organisation judiciaire du 16 décembre 19
 
 <sup>3</sup> Les procès en cours seront terminés dans les formes de la loi ancienne. Les art. 3, 19 et 26 de la nouvelle loi s’appliquent toutefois par analogie.
 
-Date de l’entrée en vigueur: 1er juillet 1948[^art_87-2]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1948[^art_87-2]
 
-[^art_87-1]: [RO II 73, III 182 art. 2 ch. 10, 28 113 art. 227 al. 1 ch. 5; RS 3 521 art. 165]
-[^art_87-2]: ACF du 1er mai 1948 (RO 1948 494)
+[^art_87-1]: [RO **II** 73, **III** 182 art. 2 ch. 10, **28** 113 art. 227 al. 1 ch. 5; RS **3** 521 art. 165]
+[^art_87-2]: ACF du 1<sup>er</sup> mai 1948
