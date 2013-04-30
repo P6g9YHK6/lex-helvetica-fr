@@ -3,8 +3,8 @@ sr: "272"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20130101/fr"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20130501/fr"
+version_date: "2013-05-01"
 type: "Loi fédérale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (CPC)
 
-du 19 décembre 2008 (Etat le 1<sup>er</sup> janvier 2013)
+du 19 décembre 2008 (Etat le 1<sup>er</sup> mai 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -407,13 +407,9 @@ Droit des sociétés
 
 Le tribunal du domicile ou du siège du défendeur ou du siège de la société est compétent pour statuer sur les actions en responsabilité fondées sur le droit des sociétés.
 
-###### Art. 41 <a id="art-41"></a>
+###### Art. 41[^art_41-1] <a id="art-41"></a>
 
-Actions en suspension de l’exercice du droit de vote
-
-Le tribunal du siège de la société visée est compétent pour statuer sur les actions en suspension de l’exercice du droit de vote relevant de la loi du 24 mars 1995 sur les bourses et le commerce des valeurs mobilières[^art_41-1].
-
-[^art_41-1]: RS 954.1 
+[^art_41-1]: Abrogé par le ch. II 1 de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103; FF 2011 6329). 
 
 ###### Art. 42 <a id="art-42"></a>
 
@@ -1604,12 +1600,15 @@ Obligation de collaborer
 <sup>1</sup> Les parties et les tiers sont tenus de collaborer à l’administration des preuves. Ils ont en particulier l’obligation:
 
 - a. de faire une déposition conforme à la vérité en qualité de partie ou de témoin;
-- b. de produire les documents requis, à l’exception de la correspondance d’avocat, dans la mesure où elle concerne la représentation à titre professionnel d’une partie ou d’un tiers;
+- b.[^art_160-1] de produire les titres requis, à l’exception des documents concernant des contacts entre une partie ou un tiers et un avocat autorisé à les représenter à titre professionnel ou un conseil en brevets aus sens de l’art. 2 de la loi du 20 mars 2009 sur les conseils en brevets[^art_160-2];
 - c. de tolérer un examen de leur personne ou une inspection de leurs biens par un expert.
 
 <sup>2</sup> Le tribunal statue librement sur le devoir de collaborer des mineurs. Il tient compte du bien de l’enfant.
 
 <sup>3</sup> Les tiers qui ont l’obligation de collaborer ont droit à une indemnité équitable.
+
+[^art_160-1]: Nouvelle teneur selon le ch. I 4 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relataives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509). 
+[^art_160-2]: RS 935.62 
 
 ###### Art. 161 <a id="art-161"></a>
 
@@ -1783,9 +1782,14 @@ Lorsqu’un témoin possède des connaissances spéciales, le tribunal peut éga
 
 Procès-verbal
 
-<sup>1</sup> L’essentiel des dépositions est consigné au procès-verbal, signé par le témoin. Les questions complémentaires des parties qui ont été rejetées sont également portées au procès-verbal sur requête d’une partie.
+<sup>1</sup> L’essentiel des dépositions est consigné au procès-verbal, qui est lu ou remis pour lecture au témoin et signé par celui-ci. Les questions complémentaires des parties qui ont été rejetées sont également portées au procès-verbal sur requête d’une partie.[^art_176-1]
 
 <sup>2</sup> Les dépositions peuvent de plus être enregistrées sur bandes magnétiques, vidéo ou par tout autre moyen technique approprié.
+
+<sup>3</sup> Si, durant les débats, les dépositions sont enregistrées par des moyens techniques au sens de l’al. 2, le tribunal ou le membre du tribunal à qui l’administration des preuves est déléguée peut renoncer à lire le procès-verbal au témoin ou à le lui remettre pour lecture et à le lui faire signer. Les enregistrements doivent être versés au dossier et conservés avec le procès-verbal.[^art_176-2]
+
+[^art_176-1]: Nouvelle teneur selon le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procès-verbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293). 
+[^art_176-2]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293). 
 
 ##### Section 3 Titres
 
@@ -2001,8 +2005,7 @@ La procédure de conciliation n’a pas lieu:
 - 6. en contestation de l’état de collocation (art. 148 et 250 LP),
 - 7. en constatation de retour à meilleure fortune (art. 265a LP),
 - 8. en réintégration des biens soumis au droit de rétention (art. 284 LP);
-- f. dans les litiges qui sont de la compétence d’une instance cantonale unique en vertu des art. 5 et 6;
-- g. en cas d’intervention principale, de demande reconventionnelle ou d’appel en cause;
+- f. dans les litiges qui sont de la compétence d’une instance cantonale unique en vertu des art. 5 et 6; g. en cas d’intervention principale, de demande reconventionnelle ou d’appel en cause;
 - h. lorsque le tribunal a fixé un délai pour le dépôt de la demande.
 
 [^art_198-1]: RS 281.1 
@@ -2015,7 +2018,8 @@ Renonciation à la procédure de conciliation
 
 <sup>2</sup> Le demandeur peut décider unilatéralement de renoncer à la procédure de conciliation:
 
-- a. lorsque le domicile ou le siège du défendeur se trouve à l’étranger; b. lorsque le lieu de résidence du défendeur est inconnu;
+- a. lorsque le domicile ou le siège du défendeur se trouve à l’étranger;
+- b. lorsque le lieu de résidence du défendeur est inconnu;
 - c. dans les litiges relevant de la loi du 24 mars 1995 sur l’égalité[^art_199-1].
 
 [^art_199-1]: RS 151.1 
@@ -2585,7 +2589,7 @@ La procédure sommaire s’applique notamment dans les affaires suivantes:
 - 2. exercice du droit de réponse (art. 28l CC),
 - 3. déclaration d’absence (art. 35 à 38 CC),
 - 4. modification d’une inscription dans les registres de l’état civil (art. 42 CC);
-- b. ...[^art_249-3]
+- b.[^art_249-3] …
 - c. droit des successions: 1. consignation d’un testament oral (art. 507 CC),
 - 2. dépôt de sûretés en cas de succession d’une personne déclarée absente (art. 546 CC),
 - 3. sursis au partage et mesures conservatoires visant à protéger les droits des cohéritiers d’un insolvable (art. 604, al. 2 et 3, CC);
@@ -2616,12 +2620,14 @@ La procédure sommaire s’applique notamment dans les affaires suivantes:
 
 - a. partie générale: 1. dépôt en justice d’une procuration éteinte (art. 36, al. 1, CO[^art_250-1]),
 - 2. fixation d’un délai convenable pour la fourniture de sûretés (art. 83, al. 2, CO),
-- 3. consignation et vente de la chose due en cas de demeure du créancier (art. 92, al. 2, et 93, al. 2, CO),
-- 4. autorisation de l’exécution par un tiers (art. 98 CO),
+- 3. consignation et vente de la chose due en cas de demeure du créancier (art. 92, al. 2, et 93, al. 2, CO), 4. autorisation de l’exécution par un tiers (art. 98 CO),
 - 5. fixation d’un délai en cas d’inexécution d’un contrat (art. 107, al. 1[^art_250-2], CO),
 - 6. consignation du montant d’une créance dont la propriété est contestée (art. 168, al. 1, CO);
-- b. partie spéciale: 1. désignation de l’expert chargé de calculer la participation ou la provision du travailleur (art. 322a, al. 2, et 322c, al. 2, CO),
-- 2. fixation d’un délai pour la garantie des prétentions découlant des rapports de travail (art. 337a CO), 3. fixation d’un délai en cas d’exécution imparfaite d’un contrat d’entreprise (art. 366, al. 2, CO),
+
+b. partie spéciale: 1. désignation de l’expert chargé de calculer la participation ou la provision du travailleur (art. 322a, al. 2, et 322c, al. 2, CO),
+
+- 2. fixation d’un délai pour la garantie des prétentions découlant des rapports de travail (art. 337a CO),
+- 3. fixation d’un délai en cas d’exécution imparfaite d’un contrat d’entreprise (art. 366, al. 2, CO),
 - 4. désignation d’un expert pour examen de l’ouvrage (art. 367 CO),
 - 5. fixation d’un délai pour la publication d’une édition nouvelle d’une œuvre littéraire ou artistique (art. 383, al. 3, CO),
 - 6. restitution de l’objet d’un séquestre (art. 480 CO),
@@ -2690,7 +2696,8 @@ Moyens de preuve
 
 <sup>2</sup> D’autres moyens de preuve sont admissibles dans les cas suivants:
 
-- a. leur administration ne retarde pas sensiblement la procédure; b. le but de la procédure l’exige;
+- a. leur administration ne retarde pas sensiblement la procédure;
+- b. le but de la procédure l’exige;
 - c. le tribunal établit les faits d’office.
 
 ##### Art. 255 <a id="art-255"></a>
@@ -2769,8 +2776,7 @@ Objet
 Le tribunal peut ordonner toute mesure provisionnelle propre à prévenir ou à faire cesser le préjudice, notamment les mesures suivantes:
 
 - a. interdiction;
-- b. ordre de cessation d’un état de fait illicite;
-- c. ordre donné à une autorité qui tient un registre ou à un tiers;
+- b. ordre de cessation d’un état de fait illicite; c. ordre donné à une autorité qui tient un registre ou à un tiers;
 - d. fourniture d’une prestation en nature;
 - e. versement d’une prestation en argent, lorsque la loi le prévoit.
 
@@ -2859,11 +2865,11 @@ Sont réservées les dispositions:
 
 Champ d’application
 
-Sous réserve des art. 272 et 273, la procédure sommaire s’applique aux mesures protectrices de l’union conjugale, notamment:
+Sous réserve des art. 272 et 273, la procédure sommaire s’applique aux mesures protectrices de l’union conjugale, notamment: a. aux mesures prévues aux art. 172 à 179 CC[^art_271-1];
 
-- a. aux mesures prévues aux art. 172 à 179 CC[^art_271-1];
 - b. à l’extension de la faculté d’un époux de représenter l’union conjugale (art. 166, al. 2, ch. 1, CC);
-- c. à l’octroi à un époux du pouvoir de disposer du logement familial (art. 169, al. 2, CC); d. à l’injonction adressée à l’un des conjoints de renseigner l’autre sur ses revenus, ses biens et ses dettes (art. 170, al. 2, CC);
+- c. à l’octroi à un époux du pouvoir de disposer du logement familial (art. 169, al. 2, CC);
+- d. à l’injonction adressée à l’un des conjoints de renseigner l’autre sur ses revenus, ses biens et ses dettes (art. 170, al. 2, CC);
 - e. au prononcé de la séparation de biens et au rétablissement du régime antérieur (art. 185, 187, al. 2, 189 et 191 CC);
 - f. à l’obligation des époux de collaborer à l’établissement d’un inventaire (art. 195a CC);
 - g. à la fixation de délais de paiement et à la fourniture de sûretés entre les époux hors procès concernant le régime matrimonial (art. 203, al. 2, 218, 235, al. 2 et 250, al. 2, CC);
@@ -3284,8 +3290,8 @@ L’appel n’est pas recevable:[^art_309-1]
 - b. dans les affaires suivantes relevant de la LP[^art_309-2]: 1. la révocation de la suspension (art. 57d LP),
 - 2. la recevabilité d’une opposition tardive (art. 77 LP),
 - 3. la mainlevée (art. 80 à 84 LP),
-- 4. l’annulation ou la suspension de la poursuite (art. 85 LP),
-- 5. la recevabilité de l’opposition dans la poursuite pour effet de change (art. 185 LP), 6.[^art_309-3] le séquestre (art. 272 et 278 LP),
+- 4. l’annulation ou la suspension de la poursuite (art. 85 LP), 5. la recevabilité de l’opposition dans la poursuite pour effet de change (art. 185 LP),
+- 6.[^art_309-3] le séquestre (art. 272 et 278 LP),
 - 7.[^art_309-4] les décisions pour lesquelles le tribunal de la faillite ou du concordat est compétent selon la LP.
 
 [^art_309-1]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
@@ -3586,7 +3592,7 @@ Champ d’application
 <sup>3</sup> La reconnaissance, la déclaration de force exécutoire et l’exécution des décisions étrangères sont régies par le présent chapitre, à moins qu’un traité international ou la LDIP[^art_335-2] n’en dispose autrement.
 
 [^art_335-1]: RS 281.1 
-[^art_335-2]: RS 291 
+[^art_335-2]: RS 291
 
 ##### Art. 336 <a id="art-336"></a>
 
@@ -3667,7 +3673,7 @@ Obligation de faire, de s’abstenir ou de tolérer
 
 <sup>3</sup> La personne chargée de l’exécution peut requérir l’assistance de l’autorité compétente.
 
-[^art_343-1]: RS 311.0 
+[^art_343-1]: RS 311.0
 
 ##### Art. 344 <a id="art-344"></a>
 
@@ -3720,7 +3726,7 @@ Ne sont pas directement exécutoires les titres relatifs à des prestations:
 - d. découlant d’un contrat de travail ou relevant de la loi du 6 octobre 1989 sur le service de l’emploi et la location de services[^art_348-3];
 - e. découlant de contrats conclus avec des consommateurs (art. 32).
 
-[^art_348-1]: RS 151.1 
+[^art_348-1]: RS 151.1
 [^art_348-2]: RS 822.14
 [^art_348-3]: RS 823.11
 
@@ -4019,7 +4025,8 @@ Consorité, cumul d’actions et participation de tiers
 
 <sup>1</sup> La procédure d’arbitrage peut être introduite par ou contre des consorts aux conditions suivantes:
 
-- a. toutes les parties sont liées entre elles par une ou plusieurs conventions d’arbitrage concordantes; b. les prétentions élevées par ou contre elles sont identiques ou connexes.
+- a. toutes les parties sont liées entre elles par une ou plusieurs conventions d’arbitrage concordantes;
+- b. les prétentions élevées par ou contre elles sont identiques ou connexes.
 
 <sup>2</sup> Les prétentions connexes entre les mêmes parties peuvent être jointes dans un même arbitrage pour autant qu’elles fassent l’objet de conventions d’arbitrage concordantes entre ces parties.
 
@@ -4213,8 +4220,7 @@ Motifs de révision
 <sup>1</sup> Une partie peut, pour l’une des raisons suivantes, demander au tribunal compétent en vertu de l’art. 356, al. 1, la révision d’une sentence entrée en force:
 
 - a. elle découvre après coup des faits pertinents ou des moyens de preuve concluants qu’elle n’a pu invoquer dans la procédure précédente, à l’exclusion des faits ou moyens de preuve postérieurs à la sentence;
-- b. une procédure pénale établit que la sentence a été influencée au préjudice du recourant par un crime ou un délit, même si aucune condamnation n’est intervenue; si l’action pénale n’est pas possible, la preuve peut être administrée d’une autre manière;
-- c. elle fait valoir que le désistement d’action, l’acquiescement ou la transaction judiciaire n’est pas valable.
+- b. une procédure pénale établit que la sentence a été influencée au préjudice du recourant par un crime ou un délit, même si aucune condamnation n’est intervenue; si l’action pénale n’est pas possible, la preuve peut être administrée d’une autre manière; c. elle fait valoir que le désistement d’action, l’acquiescement ou la transaction judiciaire n’est pas valable.
 
 <sup>2</sup> La révision pour violation de la CEDH[^art_396-1] peut être demandée aux conditions suivantes:
 
@@ -4284,7 +4290,11 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 ### Titre 3 Dispositions transitoires
 
-#### Art. 404 <a id="art-404"></a>
+#### Chapitre 1 Dispositions transitoires du 19 décembre 2008[^chapitre_1_dispositions_transitoires_du_-1]
+
+[^chapitre_1_dispositions_transitoires_du_-1]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293). 
+
+##### Art. 404 <a id="art-404"></a>
 
 Application de l’ancien droit
 
@@ -4292,7 +4302,7 @@ Application de l’ancien droit
 
 <sup>2</sup> La compétence à raison du lieu est régie par le nouveau droit. Toutefois, la compétence conférée en application de l’ancien droit est maintenue.
 
-#### Art. 405 <a id="art-405"></a>
+##### Art. 405 <a id="art-405"></a>
 
 Recours
 
@@ -4300,13 +4310,13 @@ Recours
 
 <sup>2</sup> La révision de décisions communiquées en application de l’ancien droit est régie par le nouveau droit.
 
-#### Art. 406 <a id="art-406"></a>
+##### Art. 406 <a id="art-406"></a>
 
 Election de for
 
 La validité d’une clause d’élection de for est déterminée selon le droit en vigueur au moment de son adoption.
 
-#### Art. 407 <a id="art-407"></a>
+##### Art. 407 <a id="art-407"></a>
 
 Convention d’arbitrage
 
@@ -4317,6 +4327,16 @@ Convention d’arbitrage
 <sup>3</sup> Le droit en vigueur au moment de la communication de la sentence s’applique aux voies de recours.
 
 <sup>4</sup> Les procédures judiciaires visées à l’art. 356 qui sont pendantes à l’entrée en vigueur de la présente loi sont régies par l’ancien droit.
+
+#### Chapitre 2[^chapitre_2111-1]
+
+[^chapitre_2111-1]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293). 
+
+##### Disposition transitoire de la modification du 28 septembre 2012
+
+###### Art. 407a <a id="art-407a"></a>
+
+Les actes des procédures en cours accomplis après l’entrée en vigueur de la modification du 28 septembre 2012 sont régis par le nouveau droit.
 
 ### Titre 4 Référendum et entrée en vigueur
 
@@ -4335,8 +4355,6 @@ La loi du 24 mars 2000 sur les fors[^i_abrogation_du_droit_en_vigueur-1] est abr
 [^i_abrogation_du_droit_en_vigueur-1]: [RO 2000 2355, 2004 2617 annexe ch. 3, 2005 5685 annexe ch. 14, 2006 5379 annexe ch. II 2] 
 
 #### II. Modification du droit en vigueur
-
-Les lois mentionnées ci-après sont modifiées comme suit:
 
 ...[^ii_modification_du_droit_en_vigueur-1] Annexe 2 (art. 403)
 
@@ -4488,7 +4506,7 @@ Conclusions civiles ............................................................
 
 Droit des sociétés ......................................................................... Art. 40
 
-Actions en suspension de l’exercice du droit de vote .................. Art. 41
+Abrogé .......................................................................................... Art. 41
 
 Fusion, scission, transformation et transfert de patrimoine ......... Art. 42
 
@@ -5428,6 +5446,10 @@ Dispositions de coordination ...................................................
 
 ### Titre 3 Dispositions transitoires
 
+#### Chapitre 1 Dispositions transitoires de la modification du
+
+##### 19 décembre 2008
+
 Application de l’ancien droit ...................................................... Art. 404
 
 Recours ....................................................................................... Art. 405
@@ -5435,6 +5457,12 @@ Recours ........................................................................
 Election de for ............................................................................ Art. 406
 
 Convention d’arbitrage ............................................................... Art. 407
+
+#### Chapitre 2 Dispositions transitoires de la modification du
+
+##### 28 septembre 2012
+
+Application de l’ancien droit .................................................... Art. 407a
 
 ### Titre 4 Référendum et entrée en vigueur
 
