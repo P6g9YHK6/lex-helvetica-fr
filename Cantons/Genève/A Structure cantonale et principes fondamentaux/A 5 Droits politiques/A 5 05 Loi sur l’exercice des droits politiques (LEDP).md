@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2013-03-23"
+version_date: "2013-05-18"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -473,9 +473,7 @@ Si une irrégularité viciant le résultat général d’une opération élector
 
 ##### Art. 75B(38) Pouvoirs de contrôle <a id="art-75b"></a>
 
-1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations
-
-3 La commission électorale centrale peut en outre procéder à des contrôles, en tout temps, indépendamment d'une opération électorale. 4 Toute irrégularité constatée par un membre de la commission électorale centrale doit être aussitôt rapportée à son président, qui transmet l'information à la chancellerie d'Etat ou, avant les opérations de dépouillement, au service des votations et élections. 5 Tout membre de la commission électorale centrale peut faire constater ses observations dans les procès-verbaux prévus aux articles 71 et 73, alinéa 2.
+1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations électorales. 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations électorales. 3 La commission électorale centrale peut en outre procéder à des contrôles, en tout temps, indépendamment d'une opération électorale. 4 Toute irrégularité constatée par un membre de la commission électorale centrale doit être aussitôt rapportée à son président, qui transmet l'information à la chancellerie d'Etat ou, avant les opérations de dépouillement, au service des votations et élections. 5 Tout membre de la commission électorale centrale peut faire constater ses observations dans les procès-verbaux prévus aux articles 71 et 73, alinéa 2.
 
 ##### Art. 75C(38) Délégation législative <a id="art-75c"></a>
 
@@ -740,7 +738,7 @@ Les magistrats élus doivent faire connaître au Conseil d’Etat, dans les 8 jo
 
 ##### Art. 119 Remplacement <a id="art-119"></a>
 
-1 En cas de non-acceptation, de démission, de vacance, de décès ou d'augmentation légale de l'effectif d'une juridiction postérieurs à l'élection générale, le Grand Conseil pourvoit de titulaires les sièges vacants.(36) 2 Toutefois, si le nombre de vacances se trouve être de plus de 4 à la fois ou si une fonction est nouvellement créée, il est procédé à une élection pour pourvoir les postes vacants par l’ensemble des électeurs cantonaux réunis en conseil général, comme pour l’élection générale. 3 L’alinéa 2 n’est pas applicable aux juges assesseurs ou suppléants. (30) 4 Les postes qui deviennent vacants moins de 3 mois avant l’expiration du mandat ne sont pas repourvus avant l’élection générale. (30)
+1 En cas de non-acceptation, de démission, de vacance, de décès ou d'augmentation légale de l'effectif d'une juridiction postérieurs à l'élection générale, le Grand Conseil pourvoit de titulaires les sièges vacants.(36) 2 Toutefois, si une juridiction est nouvellement créée, il est procédé à une élection par l’ensemble des électeurs cantonaux réunis en Conseil général, comme pour l’élection générale.(53) 3 L’alinéa 2 n’est pas applicable aux juges assesseurs ou suppléants. (30) 4 Les postes qui deviennent vacants moins de 3 mois avant l’expiration du mandat ne sont pas repourvus avant l’élection générale. (30)
 
 ##### Art. 119A(43) Candidatures pour une demi-charge <a id="art-119a"></a>
 
@@ -1188,3 +1186,5 @@ Modifications :
 51\. n. : 57/3, 65A/3d 13.12.2012 09.02.2013
 
 52\. n. : 30A, 30B; n.t. : 30 25.01.2013 23.03.2013
+
+53\. n.t. : 119/2 21.03.2013 18.05.2013
