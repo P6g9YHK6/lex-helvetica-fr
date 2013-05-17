@@ -4,7 +4,7 @@ nr: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 short: "LNat"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2009-01-01"
+version_date: "2013-05-18"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
@@ -91,7 +91,7 @@ L’acquisition de la nationalité genevoise prend effet :
 
 ##### Art. 11 Conditions <a id="art-11"></a>
 
-1 L’étranger qui remplit les conditions du droit fédéral peut demander la nationalité genevoise s’il a résidé 2 ans dans le canton d’une manière effective, dont les 12 mois précédant l’introduction de sa demande. 2 Il peut présenter une demande de naturalisation quel que soit le titre de séjour dont il bénéficie. (6) 3 Il doit en outre résider effectivement en Suisse durant la procédure. 4 Il doit s’acquitter de l’émolument prévu à l’article 22 de la présente loi.
+1 L’étranger qui remplit les conditions du droit fédéral peut demander la nationalité genevoise s’il a résidé 2 ans dans le canton d’une manière effective, dont les 12 mois précédant l’introduction de sa demande. 2 Il peut présenter une demande de naturalisation quel que soit le titre de séjour dont il bénéficie. (6) 3 Il doit en outre résider effectivement en Suisse et être au bénéfice d’un titre de séjour valable pendant toute la durée de la procédure. Le Conseil d’Etat détermine les cas dans lesquels des exceptions à l’exigence du titre de séjour valable peuvent être admises.(9) 4 Il doit s’acquitter de l’émolument prévu à l’article 22 de la présente loi.
 
 ##### Art. 12 Aptitudes <a id="art-12"></a>
 
@@ -223,7 +223,7 @@ Le Conseil d’Etat peut, dans les 5 ans à partir de la date d’acquisition de
 
 ##### Art. 36 Procédure <a id="art-36"></a>
 
-1 Le citoyen genevois qui fait l’objet d’une procédure d’annulation ou de retrait de la nationalité genevoise doit en être informé par le Conseil d’Etat et être invité à faire valoir ses moyens. Les membres de la famille également concernés par cette procédure sont avisés individuellement. 2 Si le lieu de résidence de l’intéressé est inconnu, l’avis est publié dans la « Feuille d’avis officielle ». Personnes comprises dans le retrait de la nationalité 3 Les membres de la famille du Genevois auquel la nationalité genevoise est retirée en vertu des articles 35, 37 ou 38 de la présente loi, perdent avec lui la nationalité genevoise, s’ils l’ont acquise en même temps que lui, à moins qu’ils ne démontrent leur bonne foi. Publication 4 Le Conseil d’Etat fait publier dans la « Feuille d’avis officielle » le nom des personnes à qui la nationalité genevoise a été retirée.
+1 Le citoyen genevois qui fait l’objet d’une procédure d’annulation ou de retrait de la nationalité genevoise doit en être informé par le Conseil d’Etat et être invité à faire valoir ses moyens. Les membres de la famille également concernés par cette procédure sont avisés individuellement. 2 Si le lieu de résidence de l’intéressé est inconnu, l’avis est publié dans la Feuille d’avis officielle. Personnes comprises dans le retrait de la nationalité 3 Les membres de la famille du Genevois auquel la nationalité genevoise est retirée en vertu des articles 35, 37 ou 38 de la présente loi, perdent avec lui la nationalité genevoise, s’ils l’ont acquise en même temps que lui, à moins qu’ils ne démontrent leur bonne foi. Publication 4 Le Conseil d’Etat fait publier dans la Feuille d’avis officielle le nom des personnes à qui la nationalité genevoise a été retirée.
 
 #### Section 3 Annulation et retrait par décision de l’autorité fédérale
 
@@ -242,7 +242,7 @@ L’autorité fédérale peut en tout temps, avec l’assentiment du Conseil d�
 La perte de la nationalité genevoise prend effet :
 
 - a) à la date de l’arrêté du Conseil d’Etat, pour le Confédéré libéré des liens de la nationalité genevoise;
-- b) à la date de la notification ou, à défaut, de la publication dans la « Feuille fédérale » par l’autorité fédérale, pour l’étranger libéré des liens de la nationalité genevoise;
+- b) à la date de la notification ou, à défaut, de la publication dans la Feuille fédérale par l’autorité fédérale, pour l’étranger libéré des liens de la nationalité genevoise;
 - c) à la date de l’arrêté du Conseil d’Etat, pour le Confédéré ou l’étranger dont la naturalisation genevoise a été annulée en vertu de l’article 35 de la présente loi;
 - d) à la date de la décision de l’autorité fédérale, pour l’étranger à qui la nationalité genevoise a été retirée en vertu des articles 37 ou 38 de la présente loi.
 
@@ -372,3 +372,6 @@ n.t. : 5-7, 11/2, 22; a. : 9
 | 8. n.t. : 15, 18/1, 19, titre V; | 18.09.2008 | 01.01.2009 |
 
 a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
+
+| 9. n.t. : 11/3 | 21.03.2013 | 18.05.2013 |
+|---|---|---|
