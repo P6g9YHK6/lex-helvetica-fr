@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2013-01-01"
+version_date: "2013-05-18"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -614,7 +614,7 @@ Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l�
 Le Ministère public est doté :
 
 - a) d’un poste de procureur général;
-- b) de 35 postes de procureurs.
+- b) de 43 postes de procureur.(15)
 
 #### Art. 77 Compétence <a id="art-77"></a>
 
@@ -1161,7 +1161,7 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 
 3\. n. : 123/2; n.t. : 5/3, 117/4 phr. 2 11.02.2010 01.01.2011
 
-4\. n.t. : 68/2 phr. 1; 02.07.2010 31.08.2010 a. : 68/2 (d. : 68/3-4 >> 68/2-3), 68/5 (d. : 68/6 >> 68/4)
+4\. n.t. : 68/2 phr. 1; 02.07.2010 31.08.2010 a. : 68/2 (d. : 68/3-4 >> 68/2-3), 68/5 ( d. : 68/6 >> 68/4)
 
 5\. n.t. : 144/4 02.07.2010 31.08.2010
 
@@ -1182,3 +1182,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 13\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 03.09.2012 03.09.2012
 
 14\. n.t. : 4/a, 41/1k 11.10.2012 01.01.2013
+
+15\. n.t. : 76/b 21.03.2013 18.05.2013
