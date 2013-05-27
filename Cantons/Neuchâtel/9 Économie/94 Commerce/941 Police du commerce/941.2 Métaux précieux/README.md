@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [941.20](941.20%20R%C3%A8glement%20d%27administration%20des%20bureaux%20de%20contr%C3%B4le%20des%20ouvrages%20en%20m%C3%A9taux%20pr%C3%A9cieux.md) | Règlement d'administration des bureaux de contrôle des ouvrages en métaux précieux |  | 1936-02-11 | 2011-01-01 |
+| [941.20](941.20%20R%C3%A8glement%20d%27administration%20des%20bureaux%20de%20contr%C3%B4le%20des%20ouvrages%20en%20m%C3%A9taux%20pr%C3%A9cieux.md) | Règlement d'administration des bureaux de contrôle des ouvrages en métaux précieux |  | 1936-02-11 | 2013-05-28 |
