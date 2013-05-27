@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2012-09-01"
+version_date: "2013-05-28"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -25,8 +25,6 @@ se donne la Constitution qui suit:
 ## Titre premier
 
 ### Dispositions générales
-
-#### 1er septembre 2012
 
 #### La République et Canton de Neuchâtel
 
@@ -595,6 +593,8 @@ Le Grand Conseil exerce les compétences de planification que la loi lui attribu
 
 [^art_59-1]: Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007 (FO 2007 N° 86) 
 
+##### Elections
+
 ###### Art. 60 <a id="art-60"></a>
 
 Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les exceptions prévues par la loi.
@@ -628,13 +628,15 @@ Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les exceptio
 
 ##### Organes
 
-###### Art. 63 <a id="art-63"></a>
+###### Art. 63[^art_63-1] <a id="art-63"></a>
 
 <sup>1</sup> Le Grand Conseil élit chaque année sa présidente ou son président et forme un bureau.
 
 <sup>2</sup> Les membres du Grand Conseil peuvent se constituer en groupes politiques.
 
-<sup>3</sup> Le Grand Conseil crée, parmi ses membres et à proportion de l'effectif des groupes, des commissions, qui ont en particulier pour tâche de préparer ses délibérations.
+<sup>3</sup> Le Grand Conseil constitue parmi ses membres des commissions qui ont en particulier pour tâche de préparer ses délibérations; la loi en règle le cadre institutionnel.
+
+[^art_63-1]: Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO 2013 N° 13) 
 
 ##### Initiative
 
@@ -786,17 +788,23 @@ La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses co
 
 <sup>2</sup> Le Grand Conseil prend connaissance du programme et du plan. Il en fait l’objet d’un débat.
 
+##### Motion et recommandation
+
 ###### Art. 81 <a id="art-81"></a>
 
 <sup>1</sup> Par la motion, le Grand Conseil peut enjoindre au Conseil d’Etat de lui adresser un rapport ou un projet.
 
 <sup>2</sup> Par la recommandation, le Grand Conseil peut inviter le Conseil d'Etat à prendre une mesure qui relève de la compétence législative de celui-ci. La proposition de recommandation doit être signée par vingt membres du Grand Conseil.
 
-##### Participation du Conseil d’Etat aux séances du Grand Conseil et de ses commissions
+##### Participation du Conseil d’Etat aux séances du Grand Conseil et de ses organes
 
-###### Art. 82 <a id="art-82"></a>
+###### Art. 82[^art_82-1] <a id="art-82"></a>
 
-Les membres du Conseil d’Etat peuvent participer aux séances du Grand Conseil et à celles de ses commissions, y prendre la parole et y faire des propositions.
+<sup>1</sup> Les membres du Conseil d'Etat peuvent participer aux séances du Grand Conseil, y prendre la parole et y faire des propositions dans la mesure prévue par la loi.
+
+<sup>2</sup> La participation des membres du Conseil d'Etat aux séances des organes du Grand Conseil ainsi que son étendue sont régies par la loi.
+
+[^art_82-1]: Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO 2013 N° 13) 
 
 ### Chapitre 5
 
@@ -1047,6 +1055,8 @@ Sont abrogés:
 
 <sup>3</sup> Le décret y relatif n'est pas soumis au référendum.
 
+#### Entrée en vigueur
+
 ##### Art. 107 <a id="art-107"></a>
 
 <sup>1</sup> La présente Constitution est soumise au vote du peuple.
@@ -1077,11 +1087,11 @@ La République et Canton de Neuchâtel  ............................. 1 Capitale
 
 ### Chapitre 1 Droits fondamentaux
 
-Dignité humaine  ................................................................ 7 Egalité et interdiction des discriminations  .......................... 8 Protection de la bonne foi, interdiction de l'arbitraire, nonrétroactivité des lois  ........................................................... 9 Liberté personnelle  ............................................................ 10 Droit au respect de la vie privée et familiale, du domicile, de la correspondance et des télécommunications .............. 11 Droit au mariage, autres formes de vie en commun  .......... 12 Droit à des conditions minimales d'existence ..................... 13 Droits de l'enfant  ............................................................... 14 Liberté d'établissement  ...................................................... 15 Liberté religieuse  ............................................................... 16 Libertés de communication et d'information  ....................... 17 Droit à l'information ............................................................ 18 Liberté d'association  .......................................................... 19 Libertés de réunion et de manifestation .............................. 20 Droit de pétition  ................................................................. 21 Libertés de l'enseignement et de la recherche 22 scientifique  ........................................................................ Liberté de l'art .................................................................... 23 Liberté de la langue  ........................................................... 24 Propriété  ........................................................................... 25 Liberté économique  ........................................................... 26 Liberté syndicale  ............................................................... 27 Garanties générales de procédure  .................................... 28 Garanties de procédure judiciaire  ...................................... 29 Garanties en cas de privation de liberté  ............................ 30 Garanties pénales  ............................................................. 31 Champ d'application des droits fondamentaux  .................. 32 Restrictions aux droits fondamentaux  ................................ 33
+Dignité humaine  ................................................................ 7 Egalité et interdiction des discriminations  .......................... 8 Protection de la bonne foi, interdiction de l'arbitraire, nonrétroactivité des lois  ........................................................... 9 Liberté personnelle  ............................................................ 10 Droit au respect de la vie privée et familiale, du domicile, de la correspondance et des télécommunications .............. 11 Droit au mariage, autres formes de vie en commun  .......... 12 Droit à des conditions minimales d'existence  .................... 13 Droits de l'enfant  ............................................................... 14 Liberté d'établissement  ...................................................... 15 Liberté religieuse  ............................................................... 16 Libertés de communication et d'information  ....................... 17 Droit à l'information ............................................................ 18 Liberté d'association  .......................................................... 19 Libertés de réunion et de manifestation .............................. 20 Droit de pétition  ................................................................. 21 Libertés de l'enseignement et de la recherche 22 scientifique  ........................................................................ Liberté de l'art .................................................................... 23 Liberté de la langue  ........................................................... 24 Propriété  ........................................................................... 25 Liberté économique  ........................................................... 26 Liberté syndicale  ............................................................... 27 Garanties générales de procédure  .................................... 28 Garanties de procédure judiciaire  ...................................... 29 Garanties en cas de privation de liberté  ............................ 30 Garanties pénales  ............................................................. 31 Champ d'application des droits fondamentaux  .................. 32 Restrictions aux droits fondamentaux  ................................ 33
 
 ### Chapitre 2 Buts et mandats sociaux
 
-Formation, travail, logement, protection sociale, famille  ................................................................................ 34 Salaire minimum................................................................. 34a Réalisation de l'égalité entre les femmes et les hommes  ... 35 Intégration des personnes handicapées  ............................ 36
+Formation, travail, logement, protection sociale, famille  ................................................................................ 34 Salaire minimum ................................................................ 34a Réalisation de l'égalité entre les femmes et les hommes  ... 35 Intégration des personnes handicapées  ............................ 36
 
 ## Titre III Le peuple
 
@@ -1095,7 +1105,7 @@ Séparation des pouvoirs  .................................................... 4
 
 ### Chapitre 2 Le Grand Conseil A. Composition 
 
-Nombre de membres et mode d’élection  ........................... 52 Durée de la législature ....................................................... 53 Indépendance des membres  ............................................. 54
+Nombre de membres et mode d’élection  ........................... 52 Durée de la législature  ...................................................... 53 Indépendance des membres  ............................................. 54
 
 #### B. Compétences
 
@@ -1119,17 +1129,17 @@ Autonomie du Conseil d’Etat  ............................................. 76 
 
 ### Chapitre 4 Rapports entre le Grand Conseil et le Conseil d’Etat 
 
-Informations  ...................................................................... 79 Programme de législature et plan financier ........................ 80 Motion et recommandation  ................................................ 81 Participation du Conseil d’Etat aux séances du Grand Conseil et de ses commissions  ......................................... 82
+Informations  ...................................................................... 79 Programme de législature et plan financier ........................ 80 Motion et recommandation  ................................................ 81 Participation du Conseil d’Etat aux séances du Grand Conseil et de ses organes  ................................................. 82
 
 ### Chapitre 5 Les autorités judiciaires
 
-Organisation judiciaire et tribunaux .................................... 83 Magistrats de l’ordre judiciaire  ........................................... 84 Publicité des audiences, motivation des jugements  ........... 85 Droit applicable  ................................................................. 86
+Organisation judiciaire et tribunaux  ................................... 83 Magistrats de l’ordre judiciaire  ........................................... 84 Publicité des audiences, motivation des jugements  ........... 85 Droit applicable  ................................................................. 86
 
 ## Titre V Districts et communes
 
 CHAPITRE 1 Districts
 
-Fonctions ........................................................................... 87 Nombre et territoire  ........................................................... 88
+Fonctions  .......................................................................... 87 Nombre et territoire  ........................................................... 88
 
 CHAPITRE 2 Communes
 
