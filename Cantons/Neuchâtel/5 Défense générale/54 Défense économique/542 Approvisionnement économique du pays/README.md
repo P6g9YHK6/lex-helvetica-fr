@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [542.1](542.1%20Arr%C3%AAt%C3%A9%20sur%20l%27approvisionnement%20%C3%A9conomique%20du%20pays.md) | Arrêté sur l'approvisionnement économique du pays |  | 2005-12-05 | 2006-05-24 |
+| [542.1](542.1%20Arr%C3%AAt%C3%A9%20sur%20l%27approvisionnement%20%C3%A9conomique%20du%20pays.md) | Arrêté sur l'approvisionnement économique du pays |  | 2005-12-05 | 2013-05-28 |

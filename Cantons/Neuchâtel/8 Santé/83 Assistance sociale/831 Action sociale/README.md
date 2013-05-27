@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [831.0](831.0%20Loi%20sur%20l%27action%20sociale%20%28LASoc%29.md) | Loi sur l'action sociale | LASoc | 2001-01-01 | 2013-01-01 |
-| [831.01](831.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27action%20sociale%20%28RELASoc%29.md) | Règlement d'exécution de la loi sur l'action sociale | RELASoc | 1997-01-01 | 2006-01-01 |
+| [831.01](831.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27action%20sociale%20%28RELASoc%29.md) | Règlement d'exécution de la loi sur l'action sociale | RELASoc | 1997-01-01 | 2013-05-28 |
 | [831.02](831.02%20Arr%C3%AAt%C3%A9%20fixant%20les%20normes%20pour%20le%20calcul%20de%20l%27aide%20mat%C3%A9rielle%20%28ANCAM%29.md) | Arrêté fixant les normes pour le calcul de l'aide matérielle | ANCAM | 2006-01-01 | 2012-01-01 |
 | [831.03](831.03%20Arr%C3%AAt%C3%A9%20fixant%20les%20normes%20pour%20le%20calcul%20de%20l%27aide%20mat%C3%A9rielle%20vers%C3%A9e%20aux%20requ%C3%A9rants%20d%27asile%E2%80%A6.md) | Arrêté fixant les normes pour le calcul de l'aide matérielle versée aux requérants d'asile et personnes admises provisoirement |  | 2006-02-01 | 2007-02-01 |
 | [831.04](831.04%20Directive%20aux%20organismes%20priv%C3%A9s%20de%20l%27action%20sociale%20ambulatoire%20du%20canton%20de%20Neuch%C3%A2tel%20concernant%E2%80%A6.md) | Directive aux organismes privés de l'action sociale ambulatoire du canton de Neuchâtel concernant leurs organes de contrôle |  | 2009-03-24 | 2013-02-07 |
