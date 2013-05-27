@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2013-01-01"
+version_date: "2013-05-28"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -19,8 +19,6 @@ sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission l�
 décrète:
 
 ## Titre premier Dispositions générales 
-
-### 1er janvier 2013
 
 ### Champ d'application
 
@@ -572,9 +570,9 @@ Les élus doivent être domiciliés dans leur circonscription électorale, sinon
 
 ##### Art. 33a[^art_33a-1] <a id="art-33a"></a>
 
-Le traitement des cas d'incompatibilités de fonction propres au Grand Conseil relève de la loi d'organisation du Grand Conseil (OGC), du 22 mars 1993.
+Le traitement des cas d'incompatibilités de fonction propres au Grand Conseil relève de la loi d'organisation du Grand Conseil (OGC), du 30 octobre 2012.
 
-[^art_33a-1]: Introduit par L du 25 janvier 2005 (FO 2005 N° 10)
+[^art_33a-1]: Introduit par L du 25 janvier 2005 (FO 2005 N° 10) et modifié par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
 #### Incompatibilités tenant à la parenté
 
@@ -1747,11 +1745,11 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 
 <sup>1</sup> Cent électrices ou électeurs peuvent adresser une motion populaire au Grand Conseil.
 
-<sup>2</sup> La motion populaire est la demande faite au Grand Conseil d'enjoindre le Conseil d'Etat de lui adresser un rapport ou un projet.
+<sup>2</sup> La motion populaire est la demande faite au Grand Conseil d'enjoindre le Conseil d'Etat de lui adresser un rapport d'information ou un rapport accompagné d'un projet de loi ou de décret.
 
 <sup>3</sup> Elle peut demander l'urgence.
 
-[^art_117a-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002; et modifié par L du 28 mars 2006 (FO 2006 N° 26) 
+[^art_117a-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002; et modifié par L du 28 mars 2006 (FO 2006 N° 26) teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
 #### Listes de signatures
 
@@ -1778,30 +1776,31 @@ Les dispositions relatives à l'initiative populaire et concernant la manière d
 
 ##### Art. 117d[^art_117d-1] <a id="art-117d"></a>
 
-<sup>1</sup> Les listes de signatures attestées par le Conseil communal sont déposées à la chancellerie d'Etat.
+<sup>1</sup> Les listes de signatures attestées par le Conseil communal sont déposées au secrétariat général du Grand Conseil.
 
-<sup>2</sup> Celle-ci détermine si la motion a recueilli le nombre prescrit de signatures valables. Elle communique sa décision au premier signataire de la motion en indiquant le nombre de signatures valables et celui des signatures nulles.
+<sup>2</sup> Le secrétariat général du Grand Conseil transmet ces listes à la chancellerie d'Etat, laquelle détermine si la motion a recueilli le nombre prescrit de signatures valables.
 
-<sup>3</sup> Si la motion a recueilli le nombre prescrit de signatures valables, la chancellerie la transmet au bureau du Grand Conseil.
+<sup>3</sup> La chancellerie d'Etat communique sa décision au premier signataire de la motion en indiquant le nombre de signatures valables et celui des signatures nulles.
 
-[^art_117d-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+<sup>4</sup> Si la motion a recueilli le nombre prescrit de signatures valables, la chancellerie d'Etat la transmet au secrétariat général du Grand Conseil.
+
+[^art_117d-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
 #### Traitement
 
 ##### Art. 117e[^art_117e-1] <a id="art-117e"></a>
 
-Le Grand Conseil traite la motion populaire conformément aux articles 83 à 84b de la loi d'organisation du Grand Conseil (OGC), du 22 mars 1993[^art_117e-2].
+Le Grand Conseil traite la motion populaire conformément aux articles 248 à 253 OGC.
 
-[^art_117e-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
-[^art_117e-2]: RSN 151.10
+[^art_117e-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
 #### Retrait
 
 ##### Art. 117f[^art_117f-1] <a id="art-117f"></a>
 
-La motion populaire peut être retirée par son premier signataire jusqu'au début de la délibération au Grand Conseil par une déclaration écrite adressée au président.
+La motion populaire peut être retirée par sa première ou son premier signataire jusqu'à l'ouverture des débats au Grand Conseil par une déclaration écrite remise au secrétariat général du Grand Conseil.
 
-[^art_117f-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+[^art_117f-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
 ## Titre IV Référendum 
 
@@ -1884,13 +1883,9 @@ Les listes de signatures demandant le référendum doivent être établies par c
 
 Les dispositions relatives à l'initiative populaire et concernant la signature, l'attestation officielle et les causes de nullité, prévues aux articles 101 à 104 et 106 de la présente loi, sont applicables à la demande de référendum.
 
-##### Exclusion du retrait
-
 ###### Art. 123 <a id="art-123"></a>
 
 La demande de référendum ne peut être retirée.
-
-##### Aboutissement
 
 ###### Art. 124 <a id="art-124"></a>
 
@@ -2002,7 +1997,9 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 #### Art. 134[^art_134-1] <a id="art-134"></a>
 
-<sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat: – par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
+<sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat:
+
+– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
 
 – par la voie du recours dans les autres cas.
 

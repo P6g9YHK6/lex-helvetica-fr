@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2012-09-01"
+version_date: "2013-05-28"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -25,8 +25,6 @@ se donne la Constitution qui suit:
 ## Titre premier
 
 ### Dispositions générales
-
-#### 1er septembre 2012
 
 #### La République et Canton de Neuchâtel
 
@@ -587,6 +585,8 @@ Le Grand Conseil exerce les compétences de planification que la loi lui attribu
 
 [^art_59-1]: Modifié par D accepté en votation populaire le 17 juin 2007; promulgué le 14 novembre 2007 (FO 2007 N° 86) 
 
+##### Elections
+
 ###### Art. 60 <a id="art-60"></a>
 
 Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les exceptions prévues par la loi.
@@ -620,13 +620,15 @@ Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les exceptio
 
 ##### Organes
 
-###### Art. 63 <a id="art-63"></a>
+###### Art. 63[^art_63-1] <a id="art-63"></a>
 
 <sup>1</sup> Le Grand Conseil élit chaque année sa présidente ou son président et forme un bureau.
 
 <sup>2</sup> Les membres du Grand Conseil peuvent se constituer en groupes politiques.
 
-<sup>3</sup> Le Grand Conseil crée, parmi ses membres et à proportion de l'effectif des groupes, des commissions, qui ont en particulier pour tâche de préparer ses délibérations.
+<sup>3</sup> Le Grand Conseil constitue parmi ses membres des commissions qui ont en particulier pour tâche de préparer ses délibérations; la loi en règle le cadre institutionnel.
+
+[^art_63-1]: Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO 2013 N° 13) 
 
 ##### Initiative
 
@@ -778,17 +780,23 @@ La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses co
 
 <sup>2</sup> Le Grand Conseil prend connaissance du programme et du plan. Il en fait l’objet d’un débat.
 
+##### Motion et recommandation
+
 ###### Art. 81 <a id="art-81"></a>
 
 <sup>1</sup> Par la motion, le Grand Conseil peut enjoindre au Conseil d’Etat de lui adresser un rapport ou un projet.
 
 <sup>2</sup> Par la recommandation, le Grand Conseil peut inviter le Conseil d'Etat à prendre une mesure qui relève de la compétence législative de celui-ci. La proposition de recommandation doit être signée par vingt membres du Grand Conseil.
 
-##### Participation du Conseil d’Etat aux séances du Grand Conseil et de ses commissions
+##### Participation du Conseil d’Etat aux séances du Grand Conseil et de ses organes
 
-###### Art. 82 <a id="art-82"></a>
+###### Art. 82[^art_82-1] <a id="art-82"></a>
 
-Les membres du Conseil d’Etat peuvent participer aux séances du Grand Conseil et à celles de ses commissions, y prendre la parole et y faire des propositions.
+<sup>1</sup> Les membres du Conseil d'Etat peuvent participer aux séances du Grand Conseil, y prendre la parole et y faire des propositions dans la mesure prévue par la loi.
+
+<sup>2</sup> La participation des membres du Conseil d'Etat aux séances des organes du Grand Conseil ainsi que son étendue sont régies par la loi.
+
+[^art_82-1]: Modifié par D accepté en votation populaire du 3 mars 2013; promulgué le 25 mars 2013 (FO 2013 N° 13) 
 
 ### Chapitre 5
 
@@ -1038,6 +1046,8 @@ Sont abrogés:
 <sup>2</sup> Il adapte formellement à la présente Constitution les modifications constitutionnelles proposées après cette date.
 
 <sup>3</sup> Le décret y relatif n'est pas soumis au référendum.
+
+#### Entrée en vigueur
 
 ##### Art. 107 <a id="art-107"></a>
 
