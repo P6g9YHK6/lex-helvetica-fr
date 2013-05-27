@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2013-01-01"
+version_date: "2013-05-28"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -19,8 +19,6 @@ sur la proposition du Conseil d'Etat,
 décrète:
 
 ## Titre premier Dispositions générales 
-
-### 1er janvier 2013
 
 ### Champ d'application
 
@@ -279,13 +277,13 @@ Le Conseil d'Etat doit demander au Grand Conseil un crédit supplémentaire lors
 
 #### Art. 26[^art_26-1] <a id="art-26"></a>
 
-<sup>1</sup> Lorsque le Conseil d'Etat n'est pas compétent pour engager une dépense, mais que celle-ci ne peut être ajournée, il peut alors l'engager avant l'ouverture d'un crédit supplémentaire, moyennant l'accord préalable de la commission de gestion et des finances du Grand Conseil.
+<sup>1</sup> Lorsque le Conseil d'Etat n'est pas compétent pour engager une dépense, mais que celle-ci ne peut être ajournée, il peut alors l'engager avant l'ouverture d'un crédit supplémentaire, moyennant l'accord préalable de la commission des finances du Grand Conseil.
 
 <sup>2</sup> Le Conseil d'Etat soumet les dépenses urgentes à la ratification du Grand Conseil au cours de la première session qui suit leur engagement.
 
 <sup>3</sup> Il expose dans un rapport les raisons pour lesquelles il a adopté cette procédure.
 
-[^art_26-1]: Teneur selon L du 24 mars 1998 (FO 1998 N° 26)
+[^art_26-1]: Teneur selon L du 24 mars 1998 (FO 1998 N° 26) et L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013  
 
 ### Péremption
 
@@ -420,13 +418,13 @@ Toute demande de crédit d'engagement doit faire l'objet d'un projet de décret 
 
 #### Art. 41[^art_41-1] <a id="art-41"></a>
 
-<sup>1</sup> Lorsque l'exécution d'un projet ne souffre aucun délai et que le Conseil d'Etat n'est pas compétent pour prendre lui-même la décision, il peut néanmoins, moyennant l'autorisation préalable de la commission de gestion et des finances du Grand Conseil, autoriser sa mise en chantier ou sa poursuite avant qu'un crédit d'engagement initial ou complémentaire ne soit ouvert.
+<sup>1</sup> Lorsque l'exécution d'un projet ne souffre aucun délai et que le Conseil d'Etat n'est pas compétent pour prendre lui-même la décision, il peut néanmoins, moyennant l'autorisation préalable de la commission des finances du Grand Conseil, autoriser sa mise en chantier ou sa poursuite avant qu'un crédit d'engagement initial ou complémentaire ne soit ouvert.
 
 <sup>2</sup> Le Conseil d'Etat soumet le crédit urgent à la ratification du Grand Conseil au cours de la première session qui suit l'ouverture du crédit.
 
 <sup>3</sup> Il expose dans un rapport les raisons pour lesquelles il a adopté cette procédure.
 
-[^art_41-1]: Teneur selon L du 24 mars 1998 (FO 1998 N° 26)
+[^art_41-1]: Teneur selon L du 24 mars 1998 (FO 1998 N° 26) et L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
 ### Tranche annuelle de crédit
 
@@ -503,63 +501,9 @@ Le Département de la justice, de la sécurité et des finances a notamment les 
 
 ## Titre VII Organe administratif de contrôle 
 
-### Inspection des finances
+### Art. 48 à 57[^art_48-1] <a id="art-48"></a>
 
-#### Art. 48[^art_48-1] <a id="art-48"></a>
-
-[^art_48-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-
-#### Art. 49[^art_49-1] <a id="art-49"></a>
-
-[^art_49-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-
-### Appel à des experts
-
-#### Art. 50[^art_50-1] <a id="art-50"></a>
-
-[^art_50-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-
-### Champ d'activité
-
-#### Art. 51[^art_51-1] <a id="art-51"></a>
-
-[^art_51-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-
-### Attributions
-
-#### Art. 52[^art_52-1] <a id="art-52"></a>
-
-[^art_52-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-
-### Pouvoir d'investigation et obligation de renseigner
-
-#### Art. 53[^art_53-1] <a id="art-53"></a>
-
-[^art_53-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-
-### Rapports de contrôle
-
-#### Art. 54[^art_54-1] <a id="art-54"></a>
-
-[^art_54-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-
-### Découverte d'irrégularités
-
-#### Art. 55[^art_55-1] <a id="art-55"></a>
-
-[^art_55-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-
-### Commission financière du Grand Conseil
-
-#### Art. 56[^art_56-1] <a id="art-56"></a>
-
-[^art_56-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
-
-### Rapport annuel
-
-#### Art. 57[^art_57-1] <a id="art-57"></a>
-
-[^art_57-1]: Abrogé par L du 3 octobre 2006 (FO 2006 N° 79)
+[^art_48-1]: Abrogés par L du 3 octobre 2006 (RSN 601.3; FO 2006 N° 79)
 
 ## Titre VIII Dispositions transitoires et finales 
 
@@ -573,15 +517,17 @@ L'article 44 de la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924[^ar
 
 [^art_58-1]: RSN 152.100; actuellement L du 22 mars 1983
 
-### Art. 44<sup>32</sup><sup>)</sup> <a id="art-44-2"></a>
+### Art. 44<sup>23</sup><sup>)</sup> <a id="art-44-2"></a>
 
 ### Art. 59 <a id="art-59"></a>
 
 b) Loi portant création d'un fonds de réserve destiné à parer aux fluctuations de diverses recettes fiscales:
 
-L'article 3 de la loi portant création d'un fonds de réserve destiné à parer aux fluctuations de diverses recettes fiscales, du 11 décembre 1962[^art_59-1], révisé notamment le 19 novembre 1975, est abrogé et remplacé par la disposition suivante: Art. 3<sup>34</sup><sup>)</sup>
+L'article 3 de la loi portant création d'un fonds de réserve destiné à parer aux fluctuations de diverses recettes fiscales, du 11 décembre 1962[^art_59-1], révisé notamment le 19 novembre 1975, est abrogé et remplacé par la disposition suivante:
 
 [^art_59-1]: RSN 603
+
+### Art. 3<sup>25</sup><sup>)</sup> <a id="art-3-2"></a>
 
 ### Art. 60 <a id="art-60"></a>
 
@@ -598,7 +544,7 @@ Article premier[^art_60-2] Art. 2[^art_60-3] Art. 3a[^art_60-4] Art. 5[^art_60-5
 [^art_60-5]: Texte inséré dans ledit D
 [^art_60-6]: Texte inséré dans ledit D
 
-### Dispositions abrogées
+### Dispositions
 
 #### Art. 61 <a id="art-61"></a>
 
@@ -665,6 +611,6 @@ Abrogés  ......................................................................
 
 ### Dispositions transitoires et finales
 
-<sup>32</sup> Texte inséré dans ladite L
+<sup>23</sup> Texte inséré dans ladite L
 
-<sup>34</sup> Texte inséré dans ladite L
+<sup>25</sup> Texte inséré dans ladite L
