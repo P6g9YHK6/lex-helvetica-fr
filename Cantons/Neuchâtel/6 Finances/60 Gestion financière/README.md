@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [601](601%20Loi%20sur%20les%20finances%20%28LFinEC%29.md) | Loi sur les finances | LFinEC | 2005-07-01 | 2013-01-01 |
+| [601](601%20Loi%20sur%20les%20finances%20%28LFinEC%29.md) | Loi sur les finances | LFinEC | 2005-07-01 | 2013-05-28 |
 | [601.00](601.00%20Loi%20concernant%20l%27affectation%20des%20cr%C3%A9dits%20inscrits%20au%20budget%20des%20investissements.md) | Loi concernant l'affectation des crédits inscrits au budget des investissements |  | 2011-01-01 | 2011-01-01 |
 | [601.01](601.01%20Arr%C3%AAt%C3%A9%20fixant%20des%20conditions%20pour%20le%20calcul%20des%20subsides%20d%27exploitation%20accord%C3%A9s%20par%20l%27Etat.md) | Arrêté fixant des conditions pour le calcul des subsides d'exploitation accordés par l'Etat |  | 1994-01-01 | 2006-05-24 |
 | [601.02](601.02%20Arr%C3%AAt%C3%A9%20fixant%20provisoirement%20des%20conditions%20pour%20le%20calcul%20des%20subsides%20d%27exploitations%20accord%C3%A9s%20par%E2%80%A6.md) | Arrêté fixant provisoirement des conditions pour le calcul des subsides d'exploitations accordés par l'Etat |  | 1994-01-01 | 2006-05-24 |
@@ -16,9 +16,9 @@
 | [601.05](601.05%20Arr%C3%AAt%C3%A9%20concernant%20l%27engagement%20des%20d%C3%A9penses%20et%20les%20demandes%20de%20cr%C3%A9dits%20suppl%C3%A9mentaires%20et%20de%20cr%C3%A9dits%E2%80%A6.md) | Arrêté concernant l'engagement des dépenses et les demandes de crédits supplémentaires et de crédits complémentaires |  | 1992-01-01 | 2011-01-01 |
 | [601.08](601.08%20Arr%C3%AAt%C3%A9%20concernant%20le%20placement%20des%20disponibilit%C3%A9s%20des%20fonds%20qui%20appartiennent%20%C3%A0%20l%27Etat%20ou%20qui%20sont%E2%80%A6.md) | Arrêté concernant le placement des disponibilités des fonds qui appartiennent à l'Etat ou qui sont gérés par l'Etat |  | 2004-01-01 | 2013-01-01 |
 | [601.10](601.10%20D%C3%A9cret%20concernant%20l%27amortissement%20des%20diff%C3%A9rents%20postes%20de%20l%27actif%20des%20bilans%20de%20l%27Etat%E2%80%A6.md) | Décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes |  | 1980-10-21 | 1980-10-21 |
-| [601.21](601.21%20D%C3%A9cret%20sur%20le%20redressement%20durable%20des%20finances%20cantonales%20ainsi%20que%20l%E2%80%99adaptation%20en%20profondeur%E2%80%A6.md) | Décret sur le redressement durable des finances cantonales ainsi que l’adaptation en profondeur des structures et du fonctionnement de l’Etat |  | 2010-01-01 | 2010-01-01 |
-| [601.23](601.23%20D%C3%A9cret%20relatif%20%C3%A0%20l%E2%80%99utilisation%20du%20fonds%20destin%C3%A9%20aux%20r%C3%A9formes%20de%20structures%20de%20l%E2%80%99Etat.md) | Décret relatif à l’utilisation du fonds destiné aux réformes de structures de l’Etat |  | 2006-10-03 | 2010-01-01 |
-| [601.3](601.3%20Loi%20sur%20le%20contr%C3%B4le%20des%20finances%20%28LCCF%29.md) | Loi sur le contrôle des finances | LCCF | 2007-01-01 | 2011-01-01 |
+| [601.21](601.21%20D%C3%A9cret%20sur%20le%20redressement%20durable%20des%20finances%20cantonales%20ainsi%20que%20l%E2%80%99adaptation%20en%20profondeur%E2%80%A6.md) | Décret sur le redressement durable des finances cantonales ainsi que l’adaptation en profondeur des structures et du fonctionnement de l’Etat |  | 2010-01-01 | 2013-05-28 |
+| [601.23](601.23%20D%C3%A9cret%20relatif%20%C3%A0%20l%E2%80%99utilisation%20du%20fonds%20destin%C3%A9%20aux%20r%C3%A9formes%20de%20structures%20de%20l%E2%80%99Etat.md) | Décret relatif à l’utilisation du fonds destiné aux réformes de structures de l’Etat |  | 2006-10-03 | 2013-05-28 |
+| [601.3](601.3%20Loi%20sur%20le%20contr%C3%B4le%20des%20finances%20%28LCCF%29.md) | Loi sur le contrôle des finances | LCCF | 2007-01-01 | 2013-05-28 |
 | [601.30](601.30%20R%C3%A8glement%20du%20service%20financier.md) | Règlement du service financier |  | 2003-01-01 | 2011-01-01 |
 | [601.50](601.50%20R%C3%A8glement%20sur%20le%20contr%C3%B4le%20des%20finances.md) | Règlement sur le contrôle des finances |  | 2005-01-01 | 2011-01-01 |
 | [601.51](601.51%20Arr%C3%AAt%C3%A9%20sur%20la%20gestion%20des%20risques%20et%20le%20contr%C3%B4le%20interne%20au%20sens%20de%20l%27article%206%20du%20r%C3%A8glement%E2%80%A6.md) | Arrêté sur la gestion des risques et le contrôle interne au sens de l'article 6 du règlement sur le contrôle des finances |  | 2007-05-29 | 2007-05-29 |
