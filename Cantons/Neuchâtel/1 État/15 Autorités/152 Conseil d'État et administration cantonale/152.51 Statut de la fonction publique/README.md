@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2013-01-01 |
+| [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2013-05-28 |
 | [152.510.0](152.510.0%20Loi%20d%27encouragement%20temporaire%20%C3%A0%20la%20retraite%20anticip%C3%A9e%20pour%20le%20personnel%20soumis%20au%20statut%E2%80%A6.md) | Loi d'encouragement temporaire à la retraite anticipée pour le personnel soumis au statut de la fonction publique |  | 2007-01-01 | 2007-01-01 |
 | [152.510.01](152.510.01%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27allocation%20compl%C3%A9mentaire.md) | Arrêté fixant le montant de l'allocation complémentaire |  | 2002-01-01 | 2006-06-24 |
 | [152.510.03](152.510.03%20Loi%20fixant%20l%27%C3%A9volution%20du%20traitement%20du%20personnel%20soumis%20%C3%A0%20la%20loi%20sur%20le%20statut%20de%20la%20fonction%E2%80%A6.md) | Loi fixant l'évolution du traitement du personnel soumis à la loi sur le statut de la fonction publique pour les années 2007 à 2009 |  | 2007-01-01 | 2011-01-01 |

@@ -15,5 +15,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [162.7](162.7%20Loi%20sur%20la%20magistrature%20de%20l%27ordre%20judiciaire%20et%20la%20surveillance%20des%20autorit%C3%A9s%20judiciaires%20%28LMSA%29.md) | Loi sur la magistrature de l'ordre judiciaire et la surveillance des autorités judiciaires | LMSA | 2008-01-01 | 2013-01-01 |
+| [162.7](162.7%20Loi%20sur%20la%20magistrature%20de%20l%27ordre%20judiciaire%20et%20la%20surveillance%20des%20autorit%C3%A9s%20judiciaires%20%28LMSA%29.md) | Loi sur la magistrature de l'ordre judiciaire et la surveillance des autorités judiciaires | LMSA | 2008-01-01 | 2013-05-28 |
 | [162.70](162.70%20R%C3%A8glement%20organique%20du%20Conseil%20de%20la%20magistrature.md) | Règlement organique du Conseil de la magistrature |  | 2009-04-30 | 2009-04-30 |
