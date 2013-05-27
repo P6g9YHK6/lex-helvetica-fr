@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [101](101%20Constitution%20de%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel%20%28Cst.%20NE%29.md) | Constitution de la République et Canton de Neuchâtel | Cst. NE | 2005-07-01 | 2012-09-01 |
+| [101](101%20Constitution%20de%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel%20%28Cst.%20NE%29.md) | Constitution de la République et Canton de Neuchâtel | Cst. NE | 2005-07-01 | 2013-05-28 |
 | [102](102%20Trait%C3%A9%20concernant%20le%20r%C3%A8glement%20de%20l%27affaire%20de%20Neuch%C3%A2tel.md) | Traité concernant le règlement de l'affaire de Neuchâtel |  | 1857-06-16 | 1857-06-16 |
 | [104](104%20Convention%20entre%20les%20cantons%20de%20Berne%20et%20Neuch%C3%A2tel%20au%20sujet%20de%20la%20rectification%20des%20fronti%C3%A8res%E2%80%A6.md) | Convention entre les cantons de Berne et Neuchâtel au sujet de la rectification des frontières cantonales le long de la Thielle supérieure |  | 1895-10-18 | 1895-10-18 |
 | [104.0](104.0%20D%C3%A9cret%20portant%20adoption%20de%20la%20modification%20de%20la%20limite%20cantonale%20entre%20les%20cantons%20de%20Neuch%C3%A2tel%E2%80%A6.md) | Décret portant adoption de la modification de la limite cantonale entre les cantons de Neuchâtel et Berne dans le lit de la Thielle, entre les lacs de Neuchâtel et Bienne, et à La Cibourg, commune de La Chaux-de-Fonds |  | 1995-05-22 | 1995-05-22 |
