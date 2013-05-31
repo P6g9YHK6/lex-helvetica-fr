@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2013-01-26"
+version_date: "2013-06-01"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -60,9 +60,9 @@ La commune a pour organes :
 
 ### Chapitre I Election et composition
 
-#### Art. 4 Election <a id="art-4"></a>
+#### Art. 4(40) Election <a id="art-4"></a>
 
-Le conseil municipal est élu pour une durée de 4 ans, selon le mode et la procédure prévus par la loi sur l’exercice des droits politiques, du 15 octobre 1982.
+Le conseil municipal est élu selon le mode et la procédure prévus par les articles 54 et 140 de la constitution de la République et canton de Genève, du 14 octobre 2012, et par la loi sur l’exercice des droits politiques, du 15 octobre 1982.
 
 #### Art. 5 Composition <a id="art-5"></a>
 
@@ -218,7 +218,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 
 #### Art. 29 Fonctions délibératives et consultatives <a id="art-29"></a>
 
-1 Le conseil municipal exerce des fonctions délibératives et consultatives. 2 Les fonctions délibératives s’exercent par l’adoption de délibérations soumises à référendum conformément aux articles 59 à 63 de la constitution de la République et canton de Genève, du 24 mai 1847 (ci-après : la constitution), à l’exception des délibérations sur les naturalisations (art. 30, al. 1, lettre x), sur la validité des initiatives municipales (art. 30, al. 2, lettre y) et sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux (art. 30, al. 3).(23) 3 Les fonctions consultatives s’exercent sous la forme de résolutions, d’avis ou de propositions non soumis à référendum. (7)
+1 Le conseil municipal exerce des fonctions délibératives et consultatives. 2 Les fonctions délibératives s’exercent par l’adoption de délibérations soumises à référendum conformément aux articles 77 à 79 de la constitution de la République et canton de Genève, du 14 octobre 2012, à l’exception des délibérations sur les naturalisations (art. 30, al. 1, lettre x), et sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux (art. 30, al. 3).(40) 3 Les fonctions consultatives s’exercent sous la forme de résolutions, d’avis ou de propositions non soumis à référendum. (7)
 
 #### Art. 30 Fonctions délibératives <a id="art-30"></a>
 
@@ -248,7 +248,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - v) les traitements, les indemnités allouées aux conseillers administratifs, maires et adjoints, ainsi que les jetons de présence et indemnités alloués aux conseillers municipaux;
 - w) le statut du personnel communal et l’échelle des traitements et des salaires;
 - x) les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toutefois le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de préaviser sur ces demandes;(10)
-- y) la validité des initiatives municipales;(5)
+- y) (40)
 - z) le préavis à donner sur les plans localisés de chemin pédestre. (13)
 
 2 Le conseil municipal peutégalement adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des communes.(18) 3 Le conseil municipal se prononce à huis clos sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux. (23)
@@ -273,18 +273,13 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 
 Lorsque le conseil municipal prend des décisions qui impliquent des charges financières et que ces dernières ne sont pas couvertes par des crédits budgétaires, il doit ouvrir simultanément les crédits d’engagement nécessaires.(9)
 
-#### Art. 32 Clause d’urgence <a id="art-32"></a>
+#### Art. 32(40) Clause d’urgence <a id="art-32"></a>
 
-1 Le conseil municipal peut munir une délibération de la clause d’urgence, si l’une des conditions exceptionnelles suivantes est remplie :
-
-- a) la menace d’un dommage considérable pour la commune ne peut être écartée que par une intervention immédiate;
-- b) la mise en vigueur d’une délibération ne peut souffrir le retard dû à une éventuelle procédure référendaire.
-
-2 Les motifs invoqués à l’appui de la clause d’urgence doivent être suffisamment importants pour justifier la dérogation au principe des articles 59 à 63 de la constitution.
+Le conseil municipal peut munir une délibération de la clause d’urgence, si les conditions de l’article 79 de la constitution de la République et canton de Genève, du 14 octobre 2012, sont remplies.
 
 #### Art. 33 Référendum <a id="art-33"></a>
 
-1 Le référendum municipal s’exerce conformément aux articles 59 et suivants de la constitution et 85 et suivants de la loi sur l’exercice des droits politiques, du 15 octobre 1982. Exception 2 Un projet de délibération rejeté par le conseil municipal ne peut faire l’objet d’un référendum.
+1 Le référendum communal s’exerce conformément aux articles 77 à 79 de la constitution de la République et canton de Genève, du 14 octobre 2012, et 85 et suivants de la loi sur l’exercice des droits politiques, du 15 octobre 1982.(40) Exception 2 Un projet de délibération rejeté par le conseil municipal ne peut faire l’objet d’un référendum.
 
 #### Art. 34 Droit de préemption en faveur de l’Etat <a id="art-34"></a>
 
@@ -294,9 +289,9 @@ Lorsque le conseil municipal prend des décisions qui impliquent des charges fin
 
 1 La commune du lieu de situation a un droit de préemption sur tout immeuble propriété de l’Etat dont la vente ne sert pas un but d’intérêt public ou général. 2 Elle exerce son droit dès que la délibération y relative devient exécutoire. 3 Les échanges d’immeubles, les cessions de propriétés reçues à titre fiduciaire et la rectification de limites cadastrales sont exclus.
 
-### Chapitre V Initiative municipale
+#### Chapitre V(40) Initiative populaire communale
 
-#### Art. 36 Objets soumis au droit d’initiative <a id="art-36"></a>
+##### Art. 36 Objets soumis au droit d’initiative <a id="art-36"></a>
 
 1 Dans les limites des lois fédérales et cantonales, le droit d’initiative s’exerce sur les objets suivants :
 
@@ -307,37 +302,31 @@ Lorsque le conseil municipal prend des décisions qui impliquent des charges fin
 - e) la constitution de fondations d’intérêt communal de droit public ou privé;
 - f) les activités sociales, culturelles, sportives et récréatives, ainsi que leurs aménagements et installations. Procédure
 
-2 L’initiative municipale s’exerce conformément aux articles 68A à 69 de la constitution et aux articles 85 à 94 de la loi sur l’exercice des droits politiques, du 15 octobre 1982.
+2 L’initiative populaire communale s’exerce conformément aux articles 58, 59 et 71 à 76 de la constitution de la République et canton de Genève, du 14 octobre 2012, et à la loi sur l’exercice des droits politiques, du 15 octobre 1982.(40)
 
-#### Art. 36A(5) Préconsultation <a id="art-36a"></a>
+#### [Art. 36A, 36B](40)
 
-Au plus tard avant l’échéance d’un délai de 3 mois suivant la constatation de l’aboutissement de l’initiative, celle-ci est portée à l’ordre du jour du conseil municipal avec un rapport du maire ou du conseil administratif sur sa validité et sa prise en considération.
+##### Art. 36C(5) Décision sur la prise en considération <a id="art-36c"></a>
 
-#### Art. 36B(5) Décision sur la validité <a id="art-36b"></a>
+1 Au plus tard avant l’échéance d’un délai de 4 mois suivant la constatation de l’aboutissement de l’initiative valable, celle-ci est portée à l’ordre du jour du conseil municipal avec un rapport du maire ou du conseil administratif sur sa prise en considération.(40) 2 Le conseil municipal se prononce sur la prise en considération de l’initiative au plus tard 12 mois après la constatation de son aboutissement; ce délai est suspendu en cas de recours contre la décision sur la validité de l’initiative.(40) 3 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le conseil municipal décide immédiatement de préparer ou non un contreprojet qui peut, le cas échéant, être approuvé lors de la même séance.(40) 4 L’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 2 vaut décision de refus de l’initiative sans contreprojet. (40) 5 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement. (40)
 
-1 Le conseil municipal se prononce sur la validité de l’initiative au plus tard 9 mois après la constatation de son aboutissement. 2 Il déclare nulle l’initiative qui ne respecte pas l’unité de la forme ou du genre. 3 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare l’initiative nulle. 4 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare l’initiative nulle. 5 L’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 vaut décision déclarant l’initiative valide. 6 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement.
-
-#### Art. 36C(5) Décision sur la prise en considération <a id="art-36c"></a>
-
-1 Le conseil municipal se prononce sur la prise en considération de l’initiative au plus tard 18 mois après la constatation de son aboutissement; ce délai est suspendu en cas de recours au Tribunal fédéral contre la décision du conseil municipal sur la validité de l’initiative. 2 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le conseil municipal décide immédiatement de préparer ou non un contreprojet qui peut, le cas échéant, être approuvé lors de la même séance. 3 L’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 vaut décision de refus de l’initiative sans contreprojet. 4 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement.
-
-#### Art. 36D(5) Acceptation <a id="art-36d"></a>
+##### Art. 36D(5) Acceptation <a id="art-36d"></a>
 
 1 Le maire ou le conseil administratif présente un projet de délibération conforme à l’initiative au plus tard 3 mois après la décision sur la prise en considération. Le conseil municipal se prononce au plus tard 24 mois après la constatation de l’aboutissement de l’initiative. 2 Le refus du projet de délibération ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire sans contreprojet.
 
-#### Art. 36E(5) Refus <a id="art-36e"></a>
+##### Art. 36E(5) Refus <a id="art-36e"></a>
 
 Sans contreprojet L’initiative refusée par le conseil municipal sans contreprojet est soumise à la votation populaire.
 
-#### Art. 36F(5) Avec contreprojet <a id="art-36f"></a>
+##### Art. 36F(5) Avec contreprojet <a id="art-36f"></a>
 
 1 Le maire ou le conseil administratif présente un contreprojet au plus tard 3 mois après la décision sur la prise en considération. Le conseil municipal se prononce au plus tard 24 mois après la constatation de l’aboutissement de l’initiative. 2 Le refus du contreprojet ou l’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire sans contreprojet.
 
-#### Art. 36G(5) Initiative ou contreprojet approuvé par les électeurs <a id="art-36g"></a>
+##### Art. 36G(5) Initiative ou contreprojet approuvé par les électeurs <a id="art-36g"></a>
 
 Le maire ou le conseil administratif présente au plus tard 6 mois après la votation un projet de délibération conforme. Le conseil municipal l’approuve au plus tard 12 mois après la votation.
 
-#### Art. 37 Couverture financière <a id="art-37"></a>
+##### Art. 37 Couverture financière <a id="art-37"></a>
 
 1 Tout projet de délibération élaboré à la suite d’une initiative impliquant une incidence financière doit prévoir son coût ainsi qu’une proposition du mode de couverture. 2 L’étude financière peut être demandée au maire ou au conseil administratif.
 
@@ -351,17 +340,13 @@ Le maire ou le conseil administratif présente au plus tard 6 mois après la vot
 
 ### Chapitre I Organisation
 
-#### Art. 39 Composition <a id="art-39"></a>
+#### Art. 39(40) Composition <a id="art-39"></a>
 
-L’administration municipale est confiée :
+1 L’exécutif municipal est organisé et composé selon l’article 141 de la constitution de la République et canton de Genève, du 14 octobre 2012. 2 Le Conseil d’Etat arrête avant toute élection générale le nombre de magistrats communaux à élire dans chaque commune en se fondant sur l’état de la population au 31 décembre de l’année précédant l’élection.
 
-- a) pour la Ville de Genève à un conseil administratif de 5 membres;
-- b) dans les communes de plus de 3 000 habitants à un conseil administratif de 3 membres;
-- c) dans les autres communes, à un maire et 2 adjoints.
+#### Art. 40(40) Elections <a id="art-40"></a>
 
-#### Art. 40 Elections <a id="art-40"></a>
-
-Les conseillers administratifs, maires et adjoints sont élus tous les 4 ans, selon le mode et la procédure prévus par la loi sur l’exercice des droits politiques.
+Les conseillers administratifs, maires et adjoints sont élus tous les 5 ans, selon le mode et la procédure prévus par les articles 55 et 141 de la constitution de la République et canton de Genève, du 14 octobre 2012, et par la loi sur l’exercice des droits politiques, du 15 octobre 1982.
 
 #### Art. 41 Serment <a id="art-41"></a>
 
@@ -389,7 +374,7 @@ Le Conseil d’Etat révoque, par décision motivée, les conseillers administra
 
 #### Art. 47 Incompatibilités <a id="art-47"></a>
 
-Ville de Genève 1 Les conseillers administratifs de la Ville de Genève sont soumis aux incompatibilités prévues à l’article 155 de la constitution. La loi sur l’incompatibilité de fonctions des conseillers d’Etat, du 12 janvier 1963, leur est applicable par analogie.(19) Autres communes 2 Dans les autres communes, les conseillers administratifs ne doivent être, notamment par l’entreprise dont ils sont propriétaires ou dans laquelle ils exercent une influence sensible, ni directement ni indirectement fournisseurs de la commune ou chargés de travaux ou de mandats pour le compte de cette dernière et des institutions qui en dépendent. 3 Un employé de l’administration communale ne peut revêtir la charge de conseiller administratif, de maire ou d’adjoint, sauf si le statut du personnel n’en dispose autrement.
+1 Les incompatibilités sont régies par l’article 142 de la constitution de la République et canton de Genève, du 14 octobre 2012. (40) 2 Les conseillers administratifs, maires et adjoints ne doivent être, notamment par l’entreprise dont ils sont propriétaires ou dans laquelle ils exercent une influence sensible, ni fournisseurs de la commune ou chargés de travaux ou de mandats pour le compte de cette dernière et des institutions qui en dépendent.(40) 3 Un employé de l’administration communale ne peut revêtir la charge de conseiller administratif, de maire ou d’adjoint, sauf si le statut du personnel n’en dispose autrement.
 
 ### Chapitre II Attributions
 
@@ -770,3 +755,6 @@ n.t. : titre IV
 | 37. a. : 85 | 27.05.2011 | 27.09.2011 |
 | 38. n.t. : rectification selon 7C/1, B 2 05 (49) | 03.09.2012 | 03.09.2012 |
 | 39. n.t. : 30/1s | 30.11.2012 | 26.01.2013 |
+| 40. n. : 36C/5; | 21.03.2013 | 01.06.2013 |
+
+n.t. : 4, 29/2, 32, 33/1, chap. V du titre II, 36/2, 36C/1, 36C/2, 36C/3, 36C/4, 39, 40, 47/1, 47/2; a. : 30/1y, 36A, 36B
