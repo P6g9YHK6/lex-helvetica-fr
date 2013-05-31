@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [833.21](833.21%20Loi%20concernant%20la%20Chambre%20de%20conciliation%20%28LCC%29.md) | Loi concernant la Chambre de conciliation | LCC | 2004-01-01 | 2011-01-01 |
+| [833.21](833.21%20Loi%20concernant%20la%20Chambre%20de%20conciliation%20%28LCC%29.md) | Loi concernant la Chambre de conciliation | LCC | 2004-01-01 | 2013-06-01 |
