@@ -4,7 +4,7 @@ nr: "B 1 15"
 title: "Loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration"
 short: "LECO"
 link: "https://www.lexfind.ch/fe/de/tol/31365"
-version_date: "2010-08-31"
+version_date: "2013-06-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 16 septembre 1993
 
 (Entrée en vigueur : 13 novembre 1993)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 101, 119 et 122 de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 101 et 105 à 114 de la constitution de la République et canton de Genève, du 14 octobre 2012, (3) décrète ce qui suit :
 
 ## Art. 1(1) Principe <a id="art-1"></a>
 
@@ -47,6 +47,10 @@ L’autorité supérieure habilitée, au sens de l’article 320, chiffre 2, du 
 
 Le procès-verbal des séances du Conseil d’Etat n’est pas public.
 
+## Art. 6(3) Pouvoir provisionnel <a id="art-6"></a>
+
+1 Le président ou, en son absence, le vice-président, a le pouvoir provisionnel. Il doit en référer dans le plus bref délai au Conseil d’Etat. 2 Le Conseil d’Etat fixe par voie réglementaire les modalités et les limites du pouvoir provisionnel.
+
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
 16.09.1993 13.11.1993
@@ -62,3 +66,4 @@ n. : 4, 5
 
 | 2. n. : 2/3, 2/4, 2/5; n.t. : 3 | 02.07.2010 | 31.08.2010 |
 |---|---|---|
+| 3. n. : 6; n.t. : cons. | 26.04.2013 | 01.06.2013 |
