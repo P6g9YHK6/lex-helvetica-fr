@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2013-03-04"
+version_date: "2013-06-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -845,27 +845,23 @@ Si les opérations ne sont pas contestées, les bulletins sont détruits immédi
 
 ### Chapitre VI Initiative populaire
 
-#### Art. 119(68) Renvoi à la commission législative <a id="art-119"></a>
-
-1 Dès que le Conseil d'Etat a constaté l'aboutissement d'une initiative, celle-ci est portée à l'ordre du jour de la prochaine session utile du Grand Conseil et renvoyée sans débat à la commission législative pour l'examen de sa validité. 2 Au plus tard avant l'échéance d'un délai de 3 mois suivant la constatation de l'aboutissement de l'initiative, le Conseil d'Etat dépose au Grand Conseil un rapport sur la validité et la prise en considération de l'initiative; celui-ci est renvoyé sans débat à la commission législative.
+#### Art. 119(104) <a id="art-119"></a>
 
 #### [Art. 119A, 119B](68)
 
-##### Art. 120(17) Décision sur la validité <a id="art-120"></a>
+##### Art. 120(104) <a id="art-120"></a>
 
-1 Le rapport de la commission législative est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 9 mois après la constatation de l’aboutissement de l’initiative.(47) 2 Le Grand Conseil déclare nulle l’initiative qui ne respecte pas l’unité de la forme et du genre. 3 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas l’unité de la matière, selon que ses différentes parties sont en elles-mêmes valides ou non; à défaut, il déclare l’initiative nulle. 4 Il déclare partiellement nulle l’initiative dont une partie est manifestement non conforme au droit si la ou les parties qui subsistent sont en elles-mêmes valides; à défaut, il déclare l’initiative nulle. 5 L’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 vaut décision déclarant l’initiative valide. 6 La décision du Grand Conseil est publiée et ne peut être modifiée ultérieurement. Elle n’est pas sujette à recours cantonal. (83)
+##### Art. 120A(104) Renvoi en commission <a id="art-120a"></a>
 
-##### Art. 120A(68) Renvoi en commission <a id="art-120a"></a>
-
-L’initiative est renvoyée à une commission d’au moins 15 membres pour l’examen de sa prise en considération.
+1 Au plus tard 4 mois après la constatation de l’aboutissement d’une initiative populaire cantonale valable, le Conseil d’Etat présente au Grand Conseil un rapport sur la prise en considération de l’initiative. 2 Ce rapport est renvoyé à une commission d’au moins 15 membres pour l’examen de sa prise en considération. Le débat a lieu conformément à l’article 72C de la présente loi.
 
 ##### Art. 121(17) Décision sur la prise en considération <a id="art-121"></a>
 
-1 Le rapport de la commission chargée de l’examen au fond est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 18 mois après la constatation de l’aboutissement de l’initiative; ce délai est suspendu en cas de recours au Tribunal fédéral contre la décision du Grand Conseil sur la validité de l’initiative.(47) 2 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le Grand Conseil décide immédiatement de préparer ou non un contreprojet qui peut, le cas échéant, être approuvé lors de la même séance. 3 L’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 vaut décision de refus de l’initiative sans contreprojet. 4 La décision du Grand Conseil est publiée et ne peut être modifiée ultérieurement.
+1 Le rapport de la commission chargée de l’examen au fond est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 12 mois après la constatation de l’aboutissement de l’initiative; ce délai est suspendu en cas de recours contre la décision sur la validité de l’initiative.(104) 2 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le Grand Conseil décide immédiatement de préparer ou non un contreprojet qui peut, le cas échéant, être approuvé lors de la même séance. 3 L’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 vaut décision de refus de l’initiative sans contreprojet. 4 La décision du Grand Conseil est publiée et ne peut être modifiée ultérieurement.
 
 ##### Art. 122(17) Acceptation <a id="art-122"></a>
 
-Initiative non formulée 1 Lorsque le Grand Conseil approuve l’initiative non formulée, il renvoie celle-ci à une commission chargée de la formuler en un projet de loi ou de loi constitutionnelle. Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 30 mois après la constatation de l’aboutissement de l’initiative.(47) 2 Le refus du projet de loi ou de loi constitutionnelle ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire.
+Initiative non formulée 1 Lorsque le Grand Conseil accepte l’initiative non formulée, il renvoie celle-ci à une commission chargée de la formuler en un projet de loi ou de loi constitutionnelle, selon la volonté des initiants. Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.(104) 2 Le refus du projet de loi ou de loi constitutionnelle ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire.
 
 ##### Art. 122A(17) Initiative constitutionnelle <a id="art-122a"></a>
 
@@ -879,9 +875,9 @@ L’initiative législative approuvée par le Grand Conseil est une loi ordinair
 
 Sans contreprojet L’initiative refusée par le Grand Conseil sans contreprojet est soumise à la votation populaire.
 
-##### Art. 123A(17) Avec contreprojet <a id="art-123a"></a>
+##### Art. 123A(104) Avec contreprojet <a id="art-123a"></a>
 
-1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une commission chargée de préparer un contreprojet de même genre et de même forme que l’initiative. 2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 30 mois après la constatation de l’aboutissement de l’initiative.(47) 3 Le refus du contreprojet ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 2 a pour effet que l’initiative est soumise à la votation populaire sans contreprojet.
+1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une commission chargée de préparer un contreprojet formulé. 2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.
 
 ### Chapitre VII Projet de loi
 
@@ -1520,7 +1516,7 @@ Un tableau indiquant le nombre, la nature des recours en grâce et les décision
 
 ##### Art. 216 Composition et attributions <a id="art-216"></a>
 
-1 Dès le début de la législature, le Grand Conseil nomme une commission législative composée de 9 membres. 2 Cette commission examine la validité de toute initiative populaire dont le Conseil d’Etat a constaté l’aboutissement. Elle peut être chargée de vérifier la constitutionnalité d’un projet, de le faire concorder et de le coordonner avec la législation existante, de rectifier sa rédaction, d’en rédiger un sur un objet déterminé à la demande du Grand Conseil ou d’une de ses commissions. Elle peut aussi être consultée par le bureau du Grand Conseil sur l’interprétation du présent règlement.(17) 3 Tout objet peut lui être renvoyé par le Grand Conseil. 4 L’auteur du projet ou de la proposition en discussion est admis en surnombre dans la commission avec voix délibérative. 5 Lorsqu’une demande de levée d’immunité est adressée au Grand Conseil, elle est renvoyée par le bureau à la commission législative, sans passer par le plénum. La commission législative siège à huis clos pour examiner les demandes de levée d’immunité.(46) 6 L’alinéa 5 s’applique par analogie aux demandes de levée du secret qui sont du ressort du Grand Conseil. (46)
+1 Dès le début de la législature, le Grand Conseil nomme une commission législative composée de 9 membres. 2 Cette commission peut être chargée de vérifier la constitutionnalité d’un projet, de le faire concorder et de le coordonner avec la législation existante, de rectifier sa rédaction, d’en rédiger un sur un objet déterminé à la demande du Grand Conseil ou d’une de ses commissions. Elle peut aussi être consultée par le bureau du Grand Conseil sur l’interprétation du présent règlement.(104) 3 Tout objet peut lui être renvoyé par le Grand Conseil. 4 L’auteur du projet ou de la proposition en discussion est admis en surnombre dans la commission avec voix délibérative. 5 Lorsqu’une demande de levée d’immunité est adressée au Grand Conseil, elle est renvoyée par le bureau à la commission législative, sans passer par le plénum. La commission législative siège à huis clos pour examiner les demandes de levée d’immunité.(46) 6 L’alinéa 5 s’applique par analogie aux demandes de levée du secret qui sont du ressort du Grand Conseil. (46)
 
 ##### Art. 216A(59) Rectifications formelles et matérielles <a id="art-216a"></a>
 
@@ -1701,9 +1697,9 @@ Toute proposition ayant pour objet de modifier le présent règlement doit, si e
 
 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 9 octobre 1969, est abrogée.
 
-### Art. 234(79) Disposition transitoire <a id="art-234"></a>
+### Art. 234(79) Dispositions transitoires(104) <a id="art-234"></a>
 
-L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission après son entrée en vigueur.
+1 L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission après son entrée en vigueur. 2 Conformément à l’article 229, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012, l’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant le 1er juin 2013.(104)
 
 ### Date Entrée en RSG Intitulé d’adoption vigueur
 
@@ -1916,3 +1912,5 @@ Modifications :
 102\. n.t. : 163, 164, 165, 166; 29.06.2012 15.09.2012 a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E
 
 103\. n.t. : rectification selon 7C/1, B 2 05 (41/3c, 103/6, 178/2, 189/7) 04.03.2013 04.03.2013
+
+104\. n. : 234/2; 21.03.2013 01.06.2013 n.t. : 120A, 121/1, 122/1, 123A, 216/2, 234 (note); a. : 119, 120
