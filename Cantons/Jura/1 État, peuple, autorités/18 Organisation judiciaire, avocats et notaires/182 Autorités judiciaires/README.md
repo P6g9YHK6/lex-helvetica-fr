@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [182.11](182.11%20R%C3%A8glement%20du%20Tribunal%20cantonal.md) | Règlement du Tribunal cantonal |  | 2001-01-01 | 2012-01-01 |
+| [182.11](182.11%20R%C3%A8glement%20du%20Tribunal%20cantonal.md) | Règlement du Tribunal cantonal |  | 2001-01-01 | 2013-06-01 |
 | [182.12](182.12%20R%C3%A8glement%20sur%20les%20attributions%20des%20greffiers%20de%20cour%20du%20Tribunal%20cantonal.md) | Règlement sur les attributions des greffiers de cour du Tribunal cantonal |  | 2007-02-01 | 2007-02-01 |
 | [182.21](182.21%20R%C3%A8glement%20du%20Tribunal%20de%20premi%C3%A8re%20instance.md) | Règlement du Tribunal de première instance |  | 2001-10-18 | 2011-01-01 |
 | [182.34](182.34%20Loi%20instituant%20le%20Conseil%20de%20prud%E2%80%99hommes.md) | Loi instituant le Conseil de prud’hommes |  | 2001-01-01 | 2011-01-01 |
