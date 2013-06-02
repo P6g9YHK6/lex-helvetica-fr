@@ -4,7 +4,7 @@ nr: "B 6 15"
 title: "Loi sur l’encouragement aux sports"
 short: "LESports"
 link: "https://www.lexfind.ch/fe/de/tol/31688"
-version_date: "2012-09-03"
+version_date: "2013-06-03"
 type: "Loi"
 in_force_since: "1985-01-26"
 source_format: "pdf"
@@ -38,7 +38,7 @@ Le Conseil d’Etat désigne le département compétent dont les attributions so
 Composition 1 Le Conseil d’Etat nomme, au début de chaque législature, une commission cantonale des sports. 2 Cette commission est composée comme suit :
 
 - a) le conseiller d’Etat chargé du département compétent ou son remplaçant;
-- b) le directeur du service des loisirs du département de l’instruction publique, de la culture et du sport (2);
+- b) le directeur du service des loisirs éducatifs (5) du département de l’instruction publique, de la culture et du sport (2);
 - c) le maître des sports pour l’enseignement universitaire;
 - d) l’inspecteur de gymnastique pour l’enseignement secondaire;
 - e) le responsable du secteur de l’éducation physique pour l’enseignement primaire; (3)
@@ -88,3 +88,4 @@ Modifications :
 | 2. n.t. : rectification selon 7C/1, B 2 05 (3/2b, 3/2f) | 18.05.2010 | 18.05.2010 |
 | 3. n.t. : 3/2e | 02.07.2010 | 31.08.2010 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (3/2f) | 03.09.2012 | 03.09.2012 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (3/2b) | 03.06.2013 | 03.06.2013 |
