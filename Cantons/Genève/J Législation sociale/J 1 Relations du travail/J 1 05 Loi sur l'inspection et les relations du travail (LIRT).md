@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2013-03-04"
+version_date: "2013-06-03"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -90,7 +90,7 @@ Les jours fériés, au sens de l'article 20a, alinéa 1, de la loi sur le travai
 
 #### Art. 12A(3) Jeunes gens libérés de la scolarité obligatoire <a id="art-12a"></a>
 
-1 L’office accorde un permis au jeune homme ou à la jeune fille autorisé à prendre un emploi en application de l’article 11, alinéas 2 et 3, de la loi sur l’instruction publique, du 6 novembre 1940. 2 Le permis est délivré sur préavis de l’autorité scolaire et des services intéressés de l’office de la jeunesse à la suite d’une visite médicale. 3 Le permis peut être retiré en tout temps si l’intérêt du jeune homme ou de la jeune fille l’exige et si son emploi est préjudiciable à sa santé physique ou morale ou à son travail scolaire.
+1 L’office accorde un permis au jeune homme ou à la jeune fille autorisé à prendre un emploi en application de l’article 11, alinéas 2 et 3, de la loi sur l’instruction publique, du 6 novembre 1940. 2 Le permis est délivré sur préavis de l’autorité scolaire et des services intéressés de l’office de l’enfance et de la jeunesse (11) à la suite d’une visite médicale. 3 Le permis peut être retiré en tout temps si l’intérêt du jeune homme ou de la jeune fille l’exige et si son emploi est préjudiciable à sa santé physique ou morale ou à son travail scolaire.
 
 #### Art. 12B(3) Contrôle des conditions de travail des jeunes gens <a id="art-12b"></a>
 
@@ -433,3 +433,5 @@ Modifications :
 9\. n. : section 6 du chap. IV, 39 27.05.2011 27.09.2011
 
 10\. n.t. : rectification selon 7C/1, B 2 05 (4°cons.) 04.03.2013 04.03.2013
+
+11\. n.t. : rectification selon 7C/1, B 2 05 (12A/2) 03.06.2013 03.06.2013
