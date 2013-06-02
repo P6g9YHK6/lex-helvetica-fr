@@ -1,16 +1,16 @@
 ---
 canton: "GE"
 nr: "J 6 05"
-title: "Loi sur l’office de la jeunesse"
+title: "Loi sur l’office de l’enfance et de la jeunesse"
 short: "LOJeun"
 link: "https://www.lexfind.ch/fe/de/tol/31222"
-version_date: "2011-01-01"
+version_date: "2013-06-03"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur l’office de la jeunesse (LOJeun)
+# Loi sur l’office de l’enfance et de la jeunesse(19) (LOJeun)
 
 Tableau historique
 
@@ -24,11 +24,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Objet <a id="art-1"></a>
 
-L’office de la jeunesse a pour but de favoriser l’éducation des enfants et des adolescents. Il coordonne et encourage les efforts de la famille et des institutions publiques et privées. Il assure, par ses services, la protection de la santé physique et morale de la jeunesse.
+L’office de l’enfance et de la jeunesse (19) (ci-après : l’office(19)) a pour but de favoriser l’éducation des enfants et des adolescents. Il coordonne et encourage les efforts de la famille et des institutions publiques et privées. Il assure, par ses services, la protection de la santé physique et morale de la jeunesse.
 
 ### Art. 1A(3) Direction <a id="art-1a"></a>
 
-La direction générale de l’office de la jeunesse (14) est confiée à un directeur dont les fonctions consistent principalement :
+La direction générale de l’office(19) est confiée à un directeur dont les fonctions consistent principalement :
 
 - a) à étudier les problèmes intéressant l’ensemble de l’office ou plusieurs de ses services;
 - b) à coordonner et à encourager l’activité des divers services;
@@ -36,14 +36,14 @@ La direction générale de l’office de la jeunesse (14) est confiée à un dir
 
 ### Art. 2 Composition <a id="art-2"></a>
 
-1 L'office de la jeunesse comprend les services suivants :
+1 L'office(19) comprend les services suivants :
 
-- a) service de santé de la jeunesse;
+- a) service de santé de l’enfance et de la jeunesse(19);
 - b) service médico-pédagogique;
-- c) service des loisirs de la jeunesse;
+- c) service des loisirs éducatifs(19);
 - d) service de protection des mineurs.(15)
 
-2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office de la jeunesse.(12)
+2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office(19).(12)
 
 ### Art. 3 Appartenance <a id="art-3"></a>
 
@@ -55,7 +55,7 @@ La direction générale de l’office de la jeunesse (14) est confiée à un dir
 
 ### Art. 5 Nominations <a id="art-5"></a>
 
-1 Les fonctionnaires de l'office sont nommés par le Conseil d'Etat.(15) 2 Le médecin directeur et les médecins inspecteurs du service de santé de la jeunesse, le médecin-dentiste directeur et les médecins-dentistes de la clinique dentaire de la jeunesse, les médecins du service médico-pédagogique sont nommés pour une période de quatre ans; l’indemnité qui leur est allouée est fixée par le budget.
+1 Les fonctionnaires de l'office sont nommés par le Conseil d'Etat.(15) 2 Le médecin directeur et les médecins inspecteurs du service de santé de l’enfance et de la jeunesse (19), le médecin-dentiste directeur et les médecins-dentistes du service dentaire scolaire(19), les médecins du service médico-pédagogique sont nommés pour une période de 4 ans; l’indemnité qui leur est allouée est fixée par le budget.
 
 ### Art. 6 Qualification professionnelle <a id="art-6"></a>
 
@@ -67,9 +67,9 @@ La direction générale de l’office de la jeunesse (14) est confiée à un dir
 
 ## Chapitre II Les services
 
-### Art. 8 Service de santé de la jeunesse <a id="art-8"></a>
+### Art. 8 Service de santé de l’enfance et de la jeunesse (19) <a id="art-8"></a>
 
-1 Le service de santé de la jeunesse, sous la direction du médecin-chef, est compétent dans toutes les questions concernant l’hygiène et la santé des mineurs, en particulier de ceux qui fréquentent les écoles publiques et privées. Il ne pratique pas de traitements, à l’exception de sa section « clinique dentaire de la jeunesse », dirigée par un médecin-dentiste. 2 Le service de santé de la jeunesse constitue le service médical scolaire au sens de l'article 18, alinéas 2 et 3, de la loi sur la formation professionnelle, du 15 juin 2007. (12)
+1 Le service de santé de l’enfance et de la jeunesse (19), sous la direction du médecin-chef, est compétent dans toutes les questions concernant l’hygiène et la santé des mineurs, en particulier de ceux qui fréquentent les écoles publiques et privées. Il ne pratique pas de traitements, à l’exception de sa section « service dentaire scolaire »(19), dirigée par un médecindentiste. 2 Le service de santé de l’enfance et de la jeunesse (19) constitue le service médical scolaire au sens de l'article 18, alinéas 2 et 3, de la loi sur la formation professionnelle, du 15 juin 2007.(12)
 
 ### Art. 9 Service médico-pédagogique <a id="art-9"></a>
 
@@ -92,9 +92,9 @@ La direction générale de l’office de la jeunesse (14) est confiée à un dir
 
 ### Art. 13(15) <a id="art-13"></a>
 
-### Art. 13A(8) Service des loisirs(14) <a id="art-13a"></a>
+### Art. 13A(8) Service des loisirs éducatifs(19) <a id="art-13a"></a>
 
-1 Le service des loisirs (14) participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs. 2 En outre, il est chargé :
+1 Le service des loisirs éducatifs (19) participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs. 2 En outre, il est chargé :
 
 - a) de l’organisation des séjours prévus pour les élèves sur le temps scolaire en collaboration avec les ordres d’enseignement concernés;
 - b) de l’aide et du soutien aux mouvements de jeunesse, aux associations, aux clubs, aux colonies et organismes de centres de vacances dans leurs actions en faveur des mineurs;
@@ -132,7 +132,7 @@ La loi du 2 juillet 1937 sur l’office de l’enfance est abrogée.
 
 28.06.1958 07.08.1958
 
-### Lsur l’office de la jeunesse
+### Lsur l’office de l’enfance et de la jeunesse
 
 Modifications :
 
@@ -154,4 +154,5 @@ Modifications :
 | 15. n.t. : 2/1, 3/2, 5/1, 12; a. : 13 | 15.05.2009 | 14.07.2009 |
 | 16. n.t. : 17/3 | 27.08.2009 | 01.01.2011 |
 | 17. n.t. : 12/6; a. : 12/5 | 26.09.2010 | 01.01.2011 |
-| 18. n.t. :12/2 | 28.11.2010 | 01.01.2011 |
+| 18. n.t. : 12/2 | 28.11.2010 | 01.01.2011 |
+| 19. n.t. : rectification selon 7C/1, B 2 05 (intitulé de la loi, 1, 1A phr. 1, 2/1 phr. 1, 2/1a, 2/1c, 2/2, 5/2, 8 (note), 8/1, 8/2, 13A (note), 13A/1) | 03.06.2013 | 03.06.2013 |

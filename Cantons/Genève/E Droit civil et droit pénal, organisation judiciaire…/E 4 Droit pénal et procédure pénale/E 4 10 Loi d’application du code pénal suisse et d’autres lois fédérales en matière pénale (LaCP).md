@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2013-03-04"
+version_date: "2013-06-03"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -106,10 +106,10 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 2 La commission entend le condamné. Elle peut toutefois renoncer à son audition en motivant ce choix. 3 La commission est composée :
 
 - a) de 3 magistrats du Ministère public, désignés par le procureur général;
-- b) de 3 fonctionnaires rattachés à l’office cantonal de la détention (4), nommés par le Conseil d’Etat;
+- b) de 3 fonctionnaires rattachés à l’office cantonal de la détention (5), nommés par le Conseil d’Etat;
 - c) de 3 psychiatres, nommés par le Conseil d’Etat.
 
-4 Elle siège dans la composition d’un magistrat du Ministère public, d’un fonctionnaire rattaché à l’office cantonal de la détention (4) et d’un psychiatre. 5 En cas d’empêchement ou de récusation de l’ensemble des commissaires titulaires issus du même corps, leur autorité de nomination désigne un suppléant. 6 Siégeant en séance plénière, la commission adopte un règlement de fonctionnement. Ce dernier est publié au recueil systématique de la législation genevoise. (1)
+4 Elle siège dans la composition d’un magistrat du Ministère public, d’un fonctionnaire rattaché à l’office cantonal de la détention (5) et d’un psychiatre. 5 En cas d’empêchement ou de récusation de l’ensemble des commissaires titulaires issus du même corps, leur autorité de nomination désigne un suppléant. 6 Siégeant en séance plénière, la commission adopte un règlement de fonctionnement. Ce dernier est publié au recueil systématique de la législation genevoise. (1)
 
 #### Art. 5 Département de la sécurité(2) <a id="art-5"></a>
 
@@ -172,6 +172,14 @@ Les infractions prévues par la législation genevoise sont poursuivies et jugé
 #### Art. 10 Poursuites à raison d'infractions commises dans l'exercice d'une fonction <a id="art-10"></a>
 
 1 Pour les crimes et les délits commis dans l'exercice de leurs fonctions, les conseillers d'Etat et les magistrats du pouvoir judiciaire ne peuvent être poursuivis pénalement qu'avec l'autorisation préalable du Grand Conseil (art. 7, al. 2, lettre b, CPP). 2 Le Ministère public demande l'autorisation de poursuivre. 3 La décision du Grand Conseil est prise à la majorité absolue et sur présentation d'un rapport de la commission législative, qui aura notamment entendu celui qui fait l'objet de la demande d'autorisation de poursuivre. 4 Le Grand Conseil délibère à huis clos.
+
+#### Art. 10A(4) Activités de la police, des agents de la police municipale et des membres du Corps des gardes-frontière <a id="art-10a"></a>
+
+En matière de procédure pénale, sont régies par le code de procédure pénale les activités (art. 15 CPP) :
+
+- a) de la police, au sens de la loi sur la police, du 26 octobre 1957;
+- b) des agents de la police municipale, au sens et dans les limites de la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009;
+- c) des membres du Corps des gardes-frontière, dans les limites posées par un accord liant à cet effet le Conseil d'Etat, le Ministère public et l'administration fédérale des douanes.
 
 ### Chapitre II Dispositions générales de procédure
 
@@ -407,7 +415,7 @@ Les infractions prévues par la législation genevoise et commises par un mineur
 
 ### Art. 49 Frais d’exécution <a id="art-49"></a>
 
-1 L’office de la jeunesse fixe la participation des parents du prévenu mineur aux frais des mesures de protection et de l’observation (art. 45, al. 5, PPMin). 2 Il décide si et dans quelle mesure le prévenu mineur disposant d’un revenu régulier de par son travail ou d’une fortune doit participer aux frais d’exécution (art. 45, al. 6, PPMin). 3 La loi sur la procédure administrative, du 12 septembre 1985, s’applique.
+1 L’office de l’enfance et de la jeunesse(6) fixe la participation des parents du prévenu mineur aux frais des mesures de protection et de l’observation (art. 45, al. 5, PPMin). 2 Il décide si et dans quelle mesure le prévenu mineur disposant d’un revenu régulier de par son travail ou d’une fortune doit participer aux frais d’exécution (art. 45, al. 6, PPMin). 3 La loi sur la procédure administrative, du 12 septembre 1985, s’applique.
 
 ## Titre VI Application de la loi fédérale sur le droit pénal administratif (DPA)
 
@@ -509,6 +517,7 @@ La suspension et la reprise de l’action pénale à l’égard d’une personne
 
 Sous réserve de la compétence de l’office fédéral, le mandataire d’office est désigné (art. 21, al. 1, phr. 2, EIMP) par :
 
+- a) le Ministère public;
 - b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
 
 #### Art. 64 Recours de l’autorité cantonale <a id="art-64"></a>
@@ -637,6 +646,7 @@ Lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; ar
 
 La présentation à un Etat étranger d’une demande d’exécution d’une décision pénale suisse est requise auprès de l’office fédéral (art. 30, al. 2, EIMP) par :
 
+- a) le Ministère public;
 - b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs a été appliquée (art. 3, al. 1, DPMin; art. 1 PPMin).
 
 #### Section 2 Délégation à la Suisse
@@ -748,4 +758,6 @@ n.t. : 42, 79/3, 80/3, 83, 85; a. : 3/ze, 11/5
 | 2. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
 | 3. n.t. : 3/j | 11.10.2012 | 01.01.2013 |
-| 4. n.t. : rectification selon 7C/1, B 2 05 (4/3b, 4/4) | 04.03.2013 | 04.03.2013 |
+| 4. n. : 10A | 21.02.2013 | 01.06.2013 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (4/3b, 4/4) | 04.03.2013 | 04.03.2013 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (49/1) | 03.06.2013 | 03.06.2013 |
