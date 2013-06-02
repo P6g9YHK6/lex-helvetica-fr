@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2013-03-23"
+version_date: "2013-06-03"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -103,9 +103,9 @@ But 1 Le recyclage et la formation continue visent à permettre aux enseignants 
 - a) le degré primaire, composé du cycle élémentaire et du cycle moyen;
 - b) le degré secondaire I;
 - c) le degré secondaire II;
-- d) le degré tertiaire, soit : – l’université, régie par la loi sur l’université, du 13 juin 2008, – les hautes écoles spécialisées, régies par la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, – le tertiaire ne relevant pas des hautes écoles, régi par la présente loi.
+- d) le degré tertiaire, soit : 1° le tertiaire regroupant les hautes écoles genevoises régies par des législations spécifiques, 2° le tertiaire ne relevant pas des hautes écoles, régi par la présente loi. (135)
 
-2 Le degré primaire et le degré secondaire I constituent la scolarité obligatoire.
+2 Le degré primaire et le degré secondaire I constituent la scolarité obligatoire. 3 Le degré tertiaire regroupant les hautes écoles genevoises comprend l’Université de Genève, régie par la loi sur l’université, du 13 juin 2008, les Hautes écoles spécialisées, régies par la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, ainsi que l’Institut de hautes études internationales et du développement, institution universitaire reconnue par la Confédération, conformément à la loi fédérale sur l’aide aux universités et la coopération dans le domaine des hautes écoles, du 8 octobre 1999.(135)
 
 ##### Art. 7A(112) Fréquentation scolaire obligatoire <a id="art-7a"></a>
 
@@ -249,15 +249,15 @@ Le département de l’intérieur, de la mobilité et de l’environnement(133) 
 
 1 Il est institué un conseil de discipline qui prononce les renvois excédant 20 jours scolaires d'affilée dans le degré secondaire I et 30 jours scolaires d’affilée dans le degré secondaire II et le degré tertiaire ne relevant pas des hautes écoles.(132) 2 Le conseil de discipline est constitué d'une présidente ou d'un président au bénéfice d'une formation juridique complète, soit avocat ou juge. 3 Lorsqu'il statue à l'encontre d'un élève mineur, il est en outre composé, pour le niveau d'enseignement concerné de :
 
-- a) deux représentants de l'autorité scolaire dont un représentant de la direction générale;
-- b) un membre représentant le corps enseignant;
-- c) un membre représentant les parents d'élèves.
+- a) 2 représentants de l'autorité scolaire dont un représentant de la direction générale;
+- b) 1 membre représentant le corps enseignant;
+- c) 1 membre représentant les parents d'élèves.
 
 4 Lorsqu'il statue à l'encontre d'un élève majeur, il est en outre composé de :
 
-- a) deux représentants de l'autorité scolaire dont un représentant de la direction générale;
-- b) un membre représentant le corps enseignant;
-- c) un membre représentant les élèves majeurs.
+- a) 2 représentants de l'autorité scolaire dont un représentant de la direction générale;
+- b) 1 membre représentant le corps enseignant;
+- c) 1 membre représentant les élèves majeurs.
 
 5 Lorsqu'une situation identique concerne au moins un élève mineur et un ou plusieurs élèves majeurs, un membre représentant les parents d'élèves fait partie du conseil. 6 Les membres du conseil de discipline ainsi qu'un suppléant au moins pour chacun d'eux sont désignés par le Conseil d'Etat pour 3 ans. La désignation des représentantes ou représentants du corps enseignant, des parents et des élèves majeurs intervient sur proposition des associations représentatives d'enseignants, de parents et d'élèves reconnues par le département. 7 Le conseil de discipline est saisi par le secrétaire général du département ou son représentant. 8 La procédure fait pour le surplus l'objet d'un règlement interne au conseil de discipline.
 
@@ -267,7 +267,7 @@ En cas d'urgence et lorsque, indépendamment de toute violation d'une dispositio
 
 ##### Art. 20E(117) Mesures d'accompagnement – Responsabilité de l'autorité scolaire <a id="art-20e"></a>
 
-L'autorité scolaire décide les mesures éducatives adéquates qui accompagnent le cas échéant la suspension, le renvoi temporaire ou l'éloignement momentané de l'élève, avec la contribution des services de l'office de la jeunesse et au besoin avec l'appui d'institutions tierces. Elle en assure la coordination avec les parents ou les représentants légaux.
+L’autorité scolaire décide les mesures éducatives adéquates qui accompagnent le cas échéant la suspension, le renvoi temporaire ou l’éloignement momentané de l’élève, avec la contribution des services de l’office de l’enfance et de la jeunesse(136) et au besoin avec l'appui d'institutions tierces. Elle en assure la coordination avec les parents ou les représentants légaux.
 
 #### Chapitre VII(117) Voies de recours des élèves et étudiants
 
@@ -533,7 +533,7 @@ Les connaissances et compétences scolaires de chaque élève font l'objet d'une
 
 ##### Art. 54B(119) Aide psychologique et socio-éducative <a id="art-54b"></a>
 
-1 Afin de favoriser la scolarisation de tous les élèves, l'orientation continue est complétée notamment par des aides psychologique et socio-éducative assurées par des professionnels qualifiés dont l'action est coordonnée par la direction générale en collaboration avec l'office de la jeunesse. 2 Ces aides contribuent en outre à l'orientation des élèves et à la prévention en matière de difficultés liées à l'adolescence. 3 Chaque établissement du cycle d'orientation est doté du nombre de professionnels qualifiés nécessaires à l'accomplissement destâches d'aide psychologique et socio-éducative liées à l'apprentissage et à l'orientation des élèves.
+1 Afin de favoriser la scolarisation de tous les élèves, l’orientation continue est complétée notamment par des aides psychologique et socio-éducative assurées par des professionnels qualifiés dont l’action est coordonnée par la direction générale en collaboration avec l’office de l’enfance et de la jeunesse(136). 2 Ces aides contribuent en outre à l'orientation des élèves et à la prévention en matière de difficultés liées à l'adolescence. 3 Chaque établissement du cycle d'orientation est doté du nombre de professionnels qualifiés nécessaires à l'accomplissement destâches d'aide psychologique et socio-éducative liées à l'apprentissage et à l'orientation des élèves.
 
 ##### Art. 54C(119) Orientation scolaire et professionnelle <a id="art-54c"></a>
 
@@ -1224,3 +1224,7 @@ Modifications :
 133\. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e) 03.09.2012 03.09.2012
 
 134\. n.t. : 127; a. : 132 14.09.2012 23.03.2013
+
+135\. n. : 7/3; n.t. : 7/1 26.04.2013 22.06.2013
+
+136\. n.t. : rectification selon 7C/1, B 2 05 (20E, 54B/1) 03.06.2013 03.06.2013
