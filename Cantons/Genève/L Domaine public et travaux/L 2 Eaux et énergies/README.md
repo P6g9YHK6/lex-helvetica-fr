@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [L 2 05](L%202%2005%20Loi%20sur%20les%20eaux%20%28LEaux-GE%29.md) | Loi sur les eaux | LEaux-GE | 2004-01-31 | 2012-05-15 |
+| [L 2 05](L%202%2005%20Loi%20sur%20les%20eaux%20%28LEaux-GE%29.md) | Loi sur les eaux | LEaux-GE | 2004-01-31 | 2013-06-03 |
 | [L 2 05.01](L%202%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20eaux%20%28REaux-GE%29.md) | Règlement d’exécution de la loi sur les eaux | REaux-GE | 2004-12-28 | 2013-05-29 |
 | [L 2 05.04](L%202%2005.04%20R%C3%A8glement%20sur%20l%27utilisation%20des%20eaux%20superficielles%20et%20souterraines%20%28RUESS%29.md) | Règlement sur l'utilisation des eaux superficielles et souterraines | RUESS | 2003-03-13 | 2013-05-29 |
 | [L 2 05.21](L%202%2005.21%20R%C3%A8glement%20relatif%20aux%20taxes%20d%E2%80%99%C3%A9puration%20et%20d%E2%80%99%C3%A9coulement%20des%20eaux%20%28RTEpur%29.md) | Règlement relatif aux taxes d’épuration et d’écoulement des eaux | RTEpur | 2005-01-01 | 2012-09-03 |

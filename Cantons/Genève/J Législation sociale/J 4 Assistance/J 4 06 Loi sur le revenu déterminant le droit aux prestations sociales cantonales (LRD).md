@@ -4,7 +4,7 @@ nr: "J 4 06"
 title: "Loi sur le revenu déterminant le droit aux prestations sociales cantonales"
 short: "LRD"
 link: "https://www.lexfind.ch/fe/de/tol/31752"
-version_date: "2012-11-01"
+version_date: "2013-06-03"
 type: "Loi"
 in_force_since: "2007-01-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 La présente loi s’applique à toutes les prestations sociales cantonales soumises à condition de revenu. 2 Le Conseil d’Etat peut provisoirement exclure :
 
-- a) les prestations cantonales complémentaires à l'assurance vieillesse et survivants et à l'assurance invalidité;
+- a) les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité;
 - b) les prestations cantonales complémentaires familiales;(3)
 - c) les différentes prestations d'encouragement à la formation et aux études. (3)
 
@@ -127,7 +127,7 @@ Au sens de la présente loi, les termes ci-après ont la signification suivante 
 - a) les prestations catégorielles : 1° les subsides de l'assurance-maladie, 2° les allocations de logement et les subventions personnalisées HM (habitations mixtes), 3° les allocations familiales pour cas spéciaux, 4° les bourses et prêts d’études;(2)
 - b) les prestations de comblement : 1° le revenu minimum cantonal d'aide sociale, 2° l'aide sociale.
 
-2 Les prestations tarifaires comprennent notamment l'accès à un logement subventionné, la surtaxe, l'assistance juridique gratuite, les prestations de la clinique dentaire de la jeunesse, de l'école de médecine dentaire, de l'Institution de maintien, d'aide et de soins à domicile ou du service des loisirs. Elles sont calculées, respectivement attribuées, sur la base du revenu déterminant de l'intéressé, tel que défini par la présente loi, additionné des prestations catégorielles et de comblement obtenues, ainsi que, le cas échéant, des prestations fédérales et cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité. Elles peuvent être demandées en fonction de la situation et n'entrent pas dans le calcul du revenu déterminant.(4)
+2 Les prestations tarifaires comprennent notamment l'accès à un logement subventionné, la surtaxe, l'assistance juridique gratuite, les prestations du service dentaire scolaire (5), de l'école de médecine dentaire, de l'Institution de maintien, d'aide et de soins à domicile ou du service des loisirs éducatifs(5). Elles sont calculées, respectivement attribuées, sur la base du revenu déterminant de l'intéressé, tel que défini par la présente loi, additionné des prestations catégorielles et de comblement obtenues, ainsi que, le cas échéant, des prestations fédérales et cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité. Elles peuvent être demandées en fonction de la situation et n'entrent pas dans le calcul du revenu déterminant.(4)
 
 ## Chapitre IV Dispositions finales et transitoires
 
@@ -164,3 +164,4 @@ n.t. : 3/1, 4/a, 4/b, 4/d, 4/e, 4/f, 4/g, 4/i, 4/j, 4/k, 4/l, 4/m, 4/n, 4/o, 4/p
 |---|---|---|
 | 3. n. : (d. : 2/2b >> 2/2c) 2/2b; n.t. : 4/p | 11.02.2011 | 01.11.2012 |
 | 4. n.t. : 13/2 | 18.03.2011 | 01.01.2012 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (13/2) | 03.06.2013 | 03.06.2013 |
