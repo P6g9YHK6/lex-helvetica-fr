@@ -4,7 +4,7 @@ nr: "J 6 15"
 title: "Loi sur la fondation officielle de la jeunesse"
 short: "LFOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31357"
-version_date: "2013-03-23"
+version_date: "2013-06-03"
 type: "Loi"
 in_force_since: "1994-01-01"
 source_format: "pdf"
@@ -43,7 +43,7 @@ Composition 1 La commission administrative de la fondation est composée comme s
 - a) 1 membre par parti représenté au Grand Conseil et élu par lui;
 - b) 6 membres nommés par le Conseil d’Etat.
 
-2 Les chefs de service de l’office de la jeunesse et le président du Tribunal des mineurs assistent de droit aux séances avec voix consultative. (4) 3 3 membres au moins doivent être de sexe féminin. 4 Les membres sont nommés pour 5 ans et sont immédiatement rééligibles.
+2 Les chefs de service de l’office de l’enfance et de la jeunesse (6) et le président du Tribunal des mineurs assistent de droit aux séances avec voix consultative. (4) 3 3 membres au moins doivent être de sexe féminin. 4 Les membres sont nommés pour 5 ans et sont immédiatement rééligibles.
 
 ## Art. 6 Organisation <a id="art-6"></a>
 
@@ -113,3 +113,4 @@ Modifications :
 | 3. n.t. : 5 | 15.10.1992 | 01.01.1994 |
 | 4. n.t. : 5/2 | 26.09.2010 | 01.01.2011 |
 | 5. n.t. : 9/2 | 14.09.2012 | 23.03.2013 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (5/2) | 03.06.2013 | 03.06.2013 |
