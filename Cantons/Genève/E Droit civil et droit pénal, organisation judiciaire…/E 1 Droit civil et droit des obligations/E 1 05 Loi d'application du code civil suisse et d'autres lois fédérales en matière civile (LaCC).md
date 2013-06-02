@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2013-02-21"
+version_date: "2013-06-03"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -310,7 +310,7 @@ Sont parties à la procédure devant le Tribunal de protection :
 
 ##### Art. 36 Enquête – Etablissement des faits <a id="art-36"></a>
 
-1 Le juge du Tribunal de protection dirige la procédure. 2 Le Tribunal de protection procède à l’instruction complète du dossier. Il établit d’office les faits et procède à toutes mesures probatoires utiles, en particulier il auditionne la personne concernée et convoque les témoins dont il estime la déposition nécessaire. Il peut également requérir tout rapport des organes administratifs ou de police, pièces dont les parties peuvent prendre connaissance pour autant qu’aucun intérêt prépondérant ne s’y oppose. 3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service des tutelles d’adultes. 4 Les dépositions sont résumées au procès-verbal de l’audience dans ce qu’elles ont d’utile à retenir. Le procès-verbal est signé par le juge et par son greffier. 5 L’instruction a lieu indépendamment de la présence des parties. 6 Le Tribunal de protection peut en tout temps ordonner un complément d’enquête.
+1 Le juge du Tribunal de protection dirige la procédure. 2 Le Tribunal de protection procède à l’instruction complète du dossier. Il établit d’office les faits et procède à toutes mesures probatoires utiles, en particulier il auditionne la personne concernée et convoque les témoins dont il estime la déposition nécessaire. Il peut également requérir tout rapport des organes administratifs ou de police, pièces dont les parties peuvent prendre connaissance pour autant qu’aucun intérêt prépondérant ne s’y oppose. 3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service de protection de l’adulte (2). 4 Les dépositions sont résumées au procès-verbal de l’audience dans ce qu’elles ont d’utile à retenir. Le procès-verbal est signé par le juge et par son greffier. 5 L’instruction a lieu indépendamment de la présence des parties. 6 Le Tribunal de protection peut en tout temps ordonner un complément d’enquête.
 
 ##### Art. 37 Citation <a id="art-37"></a>
 
@@ -1402,9 +1402,9 @@ Lorsque la créance résultant du contrat d'assurance est exigible, l'assureur, 
 
 L'autorité compétente en matière de surveillance des fondations et des institutions de prévoyance est désignée par la loi sur la surveillance des fondations de droit civil et des institutions de prévoyance, du 14 octobre 2011.
 
-### Art. 231 Office de la jeunesse <a id="art-231"></a>
+### Art. 231 Office de l’enfance et de la jeunesse (2) <a id="art-231"></a>
 
-Le service compétent pour prendre les mesures de protection des mineurs est désigné par la loi sur l'office de la jeunesse, du 28 juin 1958.
+Le service compétent pour prendre les mesures de protection des mineurs est désigné par la loi sur l'office de l’enfance et de la jeunesse (2), du 28 juin 1958.
 
 ### Art. 232 Service cantonal d'avance et de recouvrement des pensions alimentaires <a id="art-232"></a>
 
@@ -1525,7 +1525,8 @@ La présente loi entre en vigueur le 1 er janvier 2013.
 
 ### L d’application du code civil suisse et d’autres lois fédérales en matière civile
 
-Modification :
+Modifications :
 
 | 1. n.t. : rectification selon 216A/3a, B 1 01 (230) | 21.02.2013 | 21.02.2013 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (36/3, 231 (note), 231) | 03.06.2013 | 03.06.2013 |
