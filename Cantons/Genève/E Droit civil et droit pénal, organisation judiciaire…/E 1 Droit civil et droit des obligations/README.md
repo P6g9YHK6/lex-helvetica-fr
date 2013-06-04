@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -30,7 +30,6 @@
 | [E 1 46.03](E%201%2046.03%20R%C3%A8glement%20sur%20le%20service%20de%20la%20mensuration%20officielle%20%28RSMO%29.md) | Règlement sur le service de la mensuration officielle | RSMO | 2000-04-27 | 2012-09-03 |
 | [E 1 47](E%201%2047%20Loi%20sur%20les%20frais%20d%E2%80%99abornement%20en%20cas%20de%20r%C3%A9vision%20cadastrale%20officielle%20%28LFARCO%29.md) | Loi sur les frais d’abornement en cas de révision cadastrale officielle | LFARCO | 2000-01-01 | 2012-09-03 |
 | [E 1 48.03](E%201%2048.03%20R%C3%A8glement%20sur%20l%E2%80%99%C3%A9tablissement%20des%20actes%20authentiques%20par%20un%20ing%C3%A9nieur%20g%C3%A9om%C3%A8tre%20officiel%20%28REAIGO%29.md) | Règlement sur l’établissement des actes authentiques par un ingénieur géomètre officiel | REAIGO | 1997-02-06 | 2011-01-01 |
-| [E 1 50.04](E%201%2050.04%20R%C3%A8glement%20sur%20le%20registre%20foncier%20%28RRF%29.md) | Règlement sur le registre foncier | RRF | 2000-01-01 | 2012-09-03 |
-| [E 1 50.06](E%201%2050.06%20R%C3%A8glement%20sur%20le%20tarif%20des%20%C3%A9moluments%20du%20registre%20foncier%20et%20de%20la%20mensuration%20officielle%20%28REmRFMO%29.md) | Règlement sur le tarif des émoluments du registre foncier et de la mensuration officielle | REmRFMO | 2011-07-01 | 2011-11-17 |
-| [E 1 50.08](E%201%2050.08%20R%C3%A8glement%20sur%20le%20registre%20foncier%20et%20la%20mensuration%20officielle%20informatis%C3%A9s%20%28RRFMOI%29.md) | Règlement sur le registre foncier et la mensuration officielle informatisés | RRFMOI | 1997-06-19 | 2011-01-01 |
+| [E 1 50.04](E%201%2050.04%20R%C3%A8glement%20sur%20le%20registre%20foncier%20%28RRF%29.md) | Règlement sur le registre foncier | RRF | 2000-01-01 | 2013-06-05 |
+| [E 1 50.06](E%201%2050.06%20R%C3%A8glement%20sur%20le%20tarif%20des%20%C3%A9moluments%20du%20registre%20foncier%20et%20de%20la%20mensuration%20officielle%20%28REmRFMO%29.md) | Règlement sur le tarif des émoluments du registre foncier et de la mensuration officielle | REmRFMO | 2011-07-01 | 2013-06-05 |
 | [E 1 50.13](E%201%2050.13%20R%C3%A8glement%20concernant%20les%20autorisations%20de%20construire%20dites%20%C2%AB%20%C3%A0%20bien%20plaire%20%C2%BB%20%28RACBP%29.md) | Règlement concernant les autorisations de construire dites « à bien plaire » | RACBP | 1959-04-01 | 1959-04-01 |
