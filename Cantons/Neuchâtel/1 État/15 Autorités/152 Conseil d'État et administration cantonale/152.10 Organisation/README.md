@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -30,3 +30,4 @@
 | [152.100.09](152.100.09%20Arr%C3%AAt%C3%A9%20instituant%20une%20Conf%C3%A9rence%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux.md) | Arrêté instituant une Conférence des secrétaires généraux |  | 1999-02-17 | 1999-02-17 |
 | [152.100.1](152.100.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9organisation%20et%20la%20gestion%20des%20achats%20effectu%C3%A9s%20par%E2%80%A6%20%28arr%C3%AAt%C3%A9%20sur%20les%20achats%29.md) | Arrêté concernant la réorganisation et la gestion des achats effectués par les unités de l’administration cantonale et les entités autonomes | arrêté sur les achats | 2010-03-10 | 2012-04-04 |
 | [152.100.2](152.100.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20impressions%20par%20les%20unit%C3%A9s%20de%20l%E2%80%99administration%20cantonale.md) | Arrêté concernant les impressions par les unités de l’administration cantonale |  | 2010-01-01 | 2012-04-04 |
+| [152.100.3](152.100.3%20Arr%C3%AAt%C3%A9%20fixant%20provisoirement%20les%20attributions%20et%20l%27organisation%20des%20d%C3%A9partements%E2%80%A6.md) | Arrêté fixant provisoirement les attributions et l'organisation des départements et de la chancellerie d'Etat |  | 2013-06-17 | 2013-06-17 |
