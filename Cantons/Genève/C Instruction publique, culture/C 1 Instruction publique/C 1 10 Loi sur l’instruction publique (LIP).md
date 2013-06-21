@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2013-06-03"
+version_date: "2013-06-22"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -435,7 +435,7 @@ La direction du degré secondaire II et du degré tertiaire ne relevant pas des 
 
 #### Art. 47(132) Conditions d'admission, de promotion et d'obtention des titres <a id="art-47"></a>
 
-1 Les conditions d'admission, de promotion et, aux degrés secondaire II et tertiaire, d’obtention des titres, sont fixées ou précisées par voie règlementaire. 2 La répétition d'une année scolaire ne constitue pas un droit au degré secondaire II et au degré tertiaire ne relevant pas des hautes écoles; pour le degré secondaire I, l’article 54D est applicable. Les conditions de son autorisation sont fixées par règlement.
+1 Les conditions d'admission, de promotion et, aux degrés secondaire II et tertiaire, d’obtention des titres, sont fixées ou précisées par voie réglementaire. 2 La répétition d'une année scolaire ne constitue pas un droit au degré secondaire II et au degré tertiaire ne relevant pas des hautes écoles; pour le degré secondaire I, l’article 54D est applicable. Les conditions de son autorisation sont fixées par règlement.
 
 #### Art. 48(53) Certificats annuels <a id="art-48"></a>
 
@@ -453,7 +453,7 @@ Les établissements peuvent décerner un certificat aux élèves qui le mériten
 - b) certificat fédéral de capacité;
 - c) certificat fédéral de maturité professionnelle délivré par les centres.
 
-3 Les centres de formation professionnelle peuvent délivrer des diplômes d’école supérieure au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002. Ils peuvent également assurer des cours préparatoires à un examen professionnel fédéral ou professionnel fédéral supérieur conduisant à un brevet ou à un diplôme. Ils peuvent être autorisés par voie règlementaire à offrir des formations reconnues par le canton conduisant à l'obtention d'un brevet cantonal.
+3 Les centres de formation professionnelle peuvent délivrer des diplômes d’école supérieure au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002. Ils peuvent également assurer des cours préparatoires à un examen professionnel fédéral ou professionnel fédéral supérieur conduisant à un brevet ou à un diplôme. Ils peuvent être autorisés par voie réglementaire à offrir des formations reconnues par le canton conduisant à l'obtention d'un brevet cantonal.
 
 #### Art. 49A(112) <a id="art-49a"></a>
 
