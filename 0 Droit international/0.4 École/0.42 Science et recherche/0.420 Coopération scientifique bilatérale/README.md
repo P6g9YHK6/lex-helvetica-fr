@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -25,4 +25,5 @@
 | [0.420.519.19](0.420.519.19%20Accord%20de%20coop%C3%A9ration%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20relatif%20%C3%A0%20un%20programme%E2%80%A6%20%28BCR%29.md) | Accord de coopération du 8 mai 1991 entre la Confédération suisse et la Communauté économique européenne relatif à un programme de recherche et développement pour la Communauté économique européenne dans le domaine de la métrologie appliquée et des analyses chimiques (BCR) (avec annexes) |  | 1991-05-08 | 1991-05-08 ([RO 1993 2582](https://fedlex.data.admin.ch/eli/oc/1993/2582_2582_2582)) |
 | [0.420.526.121](0.420.526.121%20Accord%20de%20coop%C3%A9ration%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20relatif%20%C3%A0%20la%20recherche%E2%80%A6%20%281988%29.md) | Accord de coopération du 30 novembre 1988 entre la Confédération suisse et la Communauté économique européenne relatif à la recherche et au développement dans le domaine du bois, y compris le liège, en tant que matière première renouvelable (avec annexes) |  | 1988-11-30 | 1988-11-30 ([RO 1989 2290](https://fedlex.data.admin.ch/eli/oc/1989/2290_2290_2290)) |
 | [0.420.527.121](0.420.527.121%20Accord%20de%20coop%C3%A9ration%20avec%20la%20Communaut%C3%A9%20%C3%A9conomique%20europ%C3%A9enne%20relatif%20%C3%A0%20la%20recherche%E2%80%A6%20%28EURAM%29.md) | Accord de coopération du 30 novembre 1988 entre la Confédération suisse et la Communauté économique européenne relatif à la recherche et au développement dans le domaine des matériaux avancés (EURAM) (avec annexes) |  | 1988-11-30 | 1988-11-30 ([RO 1989 2296](https://fedlex.data.admin.ch/eli/oc/1989/2296_2296_2296)) |
+| [0.420.665.1](0.420.665.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20F%C3%A9d%C3%A9ration%20de%20Russie%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%E2%80%A6%20%282012%29.md) | Accord du 17 décembre 2012 entre le Conseil fédéral suisse et le Gouvernement de la Fédération de Russie relatif à la coopération scientifique et technologique (avec annexe) |  | 2013-06-24 | 2013-06-24 ([RO 2013 3563](https://fedlex.data.admin.ch/eli/oc/2013/672)) |
 | [0.420.691.1](0.420.691.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Slov%C3%A9nie%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%E2%80%A6%20%282008%29.md) | Accord du 2 mars 2008 entre le Conseil fédéral suisse et le Gouvernement de la République de Slovénie relatif à la coopération scientifique et technologique |  | 2009-05-22 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
