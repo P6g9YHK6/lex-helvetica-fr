@@ -3,8 +3,8 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130501/fr"
-version_date: "2013-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20130701/fr"
+version_date: "2013-07-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LDIP)
 
-du 18 décembre 1987 (Etat le 1er mai 2013)
+du 18 décembre 1987 (Etat le 1er juillet 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -148,9 +148,9 @@ Sont compétents pour prononcer des mesures provisoires:
 
 [^art_10-1]: Nouvelle teneur selon le ch. II 18 de l'annexe 1 au code de procédure civile du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
-#### XIII. Actes d’entraide judiciaire 1. Transmission
+##### XIII. Actes d’entraide judiciaire 1. Transmission
 
-##### Art. 11[^art_11-1] <a id="art-11"></a>
+###### Art. 11[^art_11-1] <a id="art-11"></a>
 
 Les demandes d’entraide judiciaire émanant de la Suisse ou adressées à elle sont traitées par l’Office fédéral de la justice.
 
@@ -484,13 +484,11 @@ Une déclaration d’absence ou de décès prononcée à l’étranger est recon
 
 #### II. Droit applicable
 
-##### Art. 44 <a id="art-44"></a>
+##### Art. 44[^art_44-1] <a id="art-44"></a>
 
-<sup>1</sup> Les conditions de fond auxquelles est subordonnée la célébration du mariage en Suisse sont régies par le droit suisse.
+[^art_44-1]: Nouvelle teneur selon le ch. I 5 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
 
-<sup>2</sup> Si les conditions prévues par le droit suisse ne sont pas réunies, le mariage entre étrangers peut néanmoins être célébré pour autant qu’il satisfasse aux conditions prévues par le droit national de l’un des fiancés.
-
-<sup>3</sup> La forme de la célébration du mariage en Suisse est régie par le droit suisse.
+##### La célébration du mariage en Suisse est régie par le droit suisse.
 
 #### III. Mariage célébré à l’étranger
 
@@ -505,13 +503,19 @@ Une déclaration d’absence ou de décès prononcée à l’étranger est recon
 [^art_45-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
 [^art_45-2]: Introduit par le ch. 17 de l’annexe à la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 
-#### IV. Majorité
+#### IV. Annulation du mariage
 
 ##### Art. 45*a*[^art_45a-1] <a id="art-45a"></a>
 
-Les mineurs domiciliés en Suisse accèdent à la majorité par la célébration d’un mariage en Suisse ou par la reconnaissance d’un mariage célébré à l’étranger.
+<sup>1</sup> Les tribunaux suisses du domicile d’un époux ou, à défaut de domicile, ceux du lieu de conclusion du mariage ou du lieu d’origine d’un des époux sont compétents pour connaître d’une demande d’annulation du mariage.
 
-[^art_45a-1]: Introduit par le ch. II 2 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126; FF 1993 I 1093).
+<sup>2</sup> L’action est régie par le droit suisse.
+
+<sup>3</sup> Les art. 62 à 64 s’appliquent par analogie aux mesures provisoires et aux effets accessoires.
+
+<sup>4</sup> Les décisions étrangères d’annulation d’un mariage sont reconnues en Suisse lorsqu’elles ont été rendues dans l’Etat où le mariage a été conclu. L’art. 65 s’applique par analogie si le demandeur est l’un des époux.
+
+[^art_45a-1]: Introduit par le ch. II 2 de la LF du 7 oct. 1994 (RO 1995 1126; FF 1993 I 1093). Nouvelle teneur selon le ch. I 5 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
 
 ### Section 2 Effets généraux du mariage
 
@@ -714,9 +718,11 @@ Chapitre 3*a*[^art_65-1] Partenariat enregistré
 
 #### I. Application du chap. 3
 
-##### Art. 65*a* <a id="art-65a"></a>
+##### Art. 65*a*[^art_65a-1] <a id="art-65a"></a>
 
-Les dispositions du chap. 3 s’appliquent par analogie au partenariat enregistré, à l’exception des art. 43, al. 2, et 44, al. 2.
+Les dispositions du chap. 3 s’appliquent par analogie au partenariat enregistré, à l’exception de l’art. 43, al. 2.
+
+[^art_65a-1]: Nouvelle teneur selon le ch. I 5 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045).
 
 #### II. For en cas de dissolution du partenariat enregistré
 
@@ -1148,7 +1154,7 @@ Sont réservées celles des dispositions d’autres lois qui sont relatives aux 
 
 - a. lorsqu’elles ont été rendues dans l’Etat du domicile du défendeur;
 - b. lorsqu’elles ont été rendues dans l’Etat dans lequel les biens sont situés, pour autant que le défendeur y ait eu sa résidence habituelle.
-- c. …[^art_108-1]
+- c. [^art_108-1] …
 
 [^art_108-1]: Abrogée par l’art. 2 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre de la Convention de La Haye sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire, avec effet au 1er janv. 2010 (RO 2009 6579; FF 2006 8817).
 
@@ -2355,7 +2361,7 @@ sont résolus de conclure une Convention à cet effet et sont convenus des dispo
 [^art_200-7]: [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1992 288 annexe ch. 8. RO 1993 274 art. 74]
 [^art_200-8]: [RS 2 866; RO 1956 861 art. 1, 1962 479, 1988 1776 annexe ch. 1 let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3. RO 2002 1456 annexe ch. I]
 [^art_200-9]: RS 232.16
-[^art_200-10]: Les modifications peuvent être consultées au RO 1988 1776.
+[^art_200-10]: Les mod. peuvent être consultées au RO 1988 1776.
 [^art_200-11]: RO 2011 1771; FF 2006 8817
 [^art_200-12]: RO 2009 6579
 
