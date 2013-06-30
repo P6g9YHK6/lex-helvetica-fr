@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [561.13](561.13%20Arr%C3%AAt%C3%A9%20concernant%20les%20dispositifs%20d%27alarme%20contre%20les%20agressions%2C%20l%27effraction%20et%20le%20vol.md) | Arrêté concernant les dispositifs d'alarme contre les agressions, l'effraction et le vol |  | 2004-03-10 | 2011-01-01 |
 | [561.130](561.130%20Directives%20concernant%20l%27application%20de%20l%27arr%C3%AAt%C3%A9%20du%20Conseil%20d%27Etat%20concernant%20les%20dispositifs%E2%80%A6.md) | Directives concernant l'application de l'arrêté du Conseil d'Etat concernant les dispositifs d'alarme contre les agressions, l'effraction et le vol |  | 2004-03-10 | 2006-05-24 |
 | [561.14](561.14%20Arr%C3%AAt%C3%A9%20concernant%20les%20r%C3%A9unions%20mena%C3%A7ant%20l%27ordre%20public.md) | Arrêté concernant les réunions menaçant l'ordre public |  | 1998-03-23 | 2006-05-24 |
+| [561.15](561.15%20Loi%20sur%20la%20pr%C3%A9vention%20de%20la%20violence%20%C3%A0%20l%27occasion%20de%20manifestations%20sportives%20%28LViSpo%29.md) | Loi sur la prévention de la violence à l'occasion de manifestations sportives | LViSpo | 2013-07-01 | 2013-07-01 |
 | [561.160](561.160%20R%C3%A8glement%20d%27application%20du%20concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%E2%80%A6%20%28RE-CVMS%29.md) | Règlement d'application du concordat instituant des mesures contre la violence lors de manifestations sportives | RE-CVMS | 2008-03-01 | 2011-01-01 |
 | [561.160.0](561.160.0%20Concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%20de%20manifestations%20sportives%20%28CVMS%29.md) | Concordat instituant des mesures contre la violence lors de manifestations sportives | CVMS | 2009-04-01 | 2013-01-01 |
 | [561.160.1](561.160.1%20Loi%20d%27introduction%20du%20concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%E2%80%A6%20%28LI-CVMS%29.md) | Loi d'introduction du concordat instituant des mesures contre la violence lors de manifestations sportives | LI-CVMS | 2010-07-01 | 2011-01-01 |
