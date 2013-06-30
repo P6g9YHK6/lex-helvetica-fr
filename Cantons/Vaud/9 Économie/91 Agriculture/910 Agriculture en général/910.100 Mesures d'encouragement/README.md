@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [910.11.1](910.11.1%20R%C3%A8glement%20sur%20la%20promotion%20de%20l%27%C3%A9conomie%20agricole%20%28RPEAgr%29.md) | Règlement sur la promotion de l'économie agricole | RPEAgr | 1997-01-22 | 2011-01-01 |
+| [910.11.1](910.11.1%20R%C3%A8glement%20sur%20la%20promotion%20de%20l%27%C3%A9conomie%20agricole%20%28RPEAgr%29.md) | Règlement sur la promotion de l'économie agricole | RPEAgr | 1997-01-22 | 2013-07-01 |
