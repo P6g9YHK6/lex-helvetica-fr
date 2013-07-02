@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 63](https://img.shields.io/badge/Actes-63-A3261F)
+![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
 
 ## Actes
 
@@ -22,10 +22,9 @@
 | [C 1 10.06](C%201%2010.06%20R%C3%A8glement%20fixant%20l%E2%80%99%C3%A9molument%20pour%20l%E2%80%99%C3%A9tablissement%20d%E2%80%99attestations%20particuli%C3%A8res%20et%20de%20duplicatas.md) | Règlement fixant l’émolument pour l’établissement d’attestations particulières et de duplicatas |  | 1992-06-25 | 2010-05-18 |
 | [C 1 10.09](C%201%2010.09%20R%C3%A8glement%20relatif%20%C3%A0%20la%20simplification%20de%20l%E2%80%99enseignement%20de%20la%20syntaxe%20fran%C3%A7aise.md) | Règlement relatif à la simplification de l’enseignement de la syntaxe française |  | 1901-12-11 | 2010-05-18 |
 | [C 1 10.11](C%201%2010.11%20R%C3%A8glement%20relatif%20%C3%A0%20la%20construction%2C%20%C3%A0%20la%20r%C3%A9novation%20et%20%C3%A0%20la%20transformation%20des%20locaux%E2%80%A6%20%28RCLSP%29.md) | Règlement relatif à la construction, à la rénovation et à la transformation des locaux scolaires de l’enseignement primaire | RCLSP | 1994-01-01 | 2012-09-03 |
-| [C 1 10.14](C%201%2010.14%20R%C3%A8glement%20concernant%20la%20formation%20des%20ma%C3%AEtresses%20et%20ma%C3%AEtres%20de%20disciplines%20sp%C3%A9ciales%E2%80%A6%20%28RFMDS%29.md) | Règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l'enseignement primaire | RFMDS | 2002-09-01 | 2011-12-29 |
 | [C 1 10.18](C%201%2010.18%20R%C3%A8glement%20relatif%20aux%20dispenses%20d%E2%80%99%C3%A2ge%20%28RDAge%29.md) | Règlement relatif aux dispenses d’âge | RDAge | 2005-08-22 | 2013-05-01 |
 | [C 1 10.19](C%201%2010.19%20R%C3%A8glement%20sur%20les%20conseils%20d%27%C3%A9tablissement%20%28RCEt%29.md) | Règlement sur les conseils d'établissement | RCEt | 2007-12-29 | 2013-02-27 |
-| [C 1 10.21](C%201%2010.21%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20primaire%20%28REP%29.md) | Règlement de l’enseignement primaire | REP | 2005-08-22 | 2013-05-01 |
+| [C 1 10.21](C%201%2010.21%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20primaire%20%28REP%29.md) | Règlement de l’enseignement primaire | REP | 2005-08-22 | 2013-07-03 |
 | [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20secondaire%20%28RES%29.md) | Règlement de l’enseignement secondaire | RES | 2005-04-02 | 2013-06-03 |
 | [C 1 10.26](C%201%2010.26%20R%C3%A8glement%20du%20cycle%20d%27orientation%20%28RCO%29.md) | Règlement du cycle d'orientation | RCO | 2010-08-30 | 2013-05-01 |
 | [C 1 10.27](C%201%2010.27%20R%C3%A8glement%20du%20cycle%20d%27orientation%202001%20%28RCO-2001%29.md) | Règlement du cycle d'orientation 2001 | RCO-2001 | 2005-08-22 | 2013-05-01 |
