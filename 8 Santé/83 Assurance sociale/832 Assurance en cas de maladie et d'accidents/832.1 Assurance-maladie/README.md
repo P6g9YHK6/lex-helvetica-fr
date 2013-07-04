@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [832.102.15](832.102.15%20Ordonnance%20du%20DFI%20sur%20les%20r%C3%A9serves%20dans%20l%27assurance-maladie%20sociale%20%28ORe-DFI%29.md) | Ordonnance du DFI du 18 octobre 2011 sur les réserves dans l'assurance-maladie sociale (ORe-DFI) | ORe-DFI | 2012-01-01 | 2012-01-01 ([RO 2011 4767](https://fedlex.data.admin.ch/eli/oc/2011/676)) |
 | [832.102.2](832.102.2%20Ordonnance%20du%20DFI%20sur%20l%27%C3%A9change%20de%20donn%C3%A9es%20relatif%20%C3%A0%20la%20r%C3%A9duction%20des%20primes%20%28OEDRP-DFI%29.md) | Ordonnance du DFI du 13 novembre 2012 sur l'échange de données relatif à la réduction des primes (OEDRP-DFI) | OEDRP-DFI | 2013-01-01 | 2013-01-01 ([RO 2012 6853](https://fedlex.data.admin.ch/eli/oc/2012/828)) |
 | [832.102.4](832.102.4%20Ordonnance%20sur%20la%20garantie%20de%20la%20qualit%C3%A9%20des%20programmes%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%20r%C3%A9alis%C3%A9%20par%E2%80%A6.md) | Ordonnance du 23 juin 1999 sur la garantie de la qualité des programmes de dépistage du cancer du sein réalisé par mammographie |  | 1999-07-01 | 1999-07-01 ([RO 1999 2168](https://fedlex.data.admin.ch/eli/oc/1999/341)) |
+| [832.103](832.103%20Ordonnance%20sur%20la%20limitation%20de%20l%27admission%20des%20fournisseurs%20de%20prestations%20%C3%A0%20pratiquer%E2%80%A6%20%28OLAF%29.md) | Ordonnance du 3 juillet 2013 sur la limitation de l'admission des fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie obligatoire (OLAF) | OLAF | 2013-07-05 | 2013-07-05 ([RO 2013 2255](https://fedlex.data.admin.ch/eli/oc/2013/471)) |
 | [832.104](832.104%20Ordonnance%20sur%20le%20calcul%20des%20co%C3%BBts%20et%20le%20classement%20des%20prestations%20par%20les%20h%C3%B4pitaux%2C%20les%20maisons%E2%80%A6%20%28OCP%29.md) | Ordonnance du 3 juillet 2002 sur le calcul des coûts et le classement des prestations par les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l'assurance-maladie (OCP) | OCP | 2003-01-01 | 2009-01-01 ([RO 2008 5105](https://fedlex.data.admin.ch/eli/oc/2008/709)) |
 | [832.105](832.105%20Ordonnance%20sur%20la%20carte%20d%27assur%C3%A9%20pour%20l%27assurance%20obligatoire%20des%20soins%20%28OCA%29.md) | Ordonnance du 14 février 2007 sur la carte d'assuré pour l'assurance obligatoire des soins (OCA) | OCA | 2007-03-01 | 2009-01-01 ([RO 2007 497](https://fedlex.data.admin.ch/eli/oc/2007/101)) |
 | [832.105.1](832.105.1%20Ordonnance%20du%20DFI%20concernant%20les%20exigences%20techniques%20et%20graphiques%20relatives%20%C3%A0%20la%20carte%E2%80%A6%20%28OCA-DFI%29.md) | Ordonnance du DFI du 20 mars 2008 concernant les exigences techniques et graphiques relatives à la carte d'assuré pour l'assurance obligatoire des soins (OCA-DFI) | OCA-DFI | 2008-04-01 | 2008-04-01 ([RO 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
