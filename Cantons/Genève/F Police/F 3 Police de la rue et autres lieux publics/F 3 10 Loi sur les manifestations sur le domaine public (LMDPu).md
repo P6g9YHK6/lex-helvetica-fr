@@ -4,7 +4,7 @@ nr: "F 3 10"
 title: "Loi sur les manifestations sur le domaine public"
 short: "LMDPu"
 link: "https://www.lexfind.ch/fe/de/tol/31796"
-version_date: "2012-09-03"
+version_date: "2013-07-10"
 type: "Loi"
 in_force_since: "2008-11-01"
 source_format: "pdf"
@@ -66,9 +66,7 @@ L'organisation d'une manifestation sur le domaine public est soumise à une auto
 
 Celui qui a omis de requérir une autorisation de manifester, ne s’est pas conformé à sa teneur, a violé l’interdiction édictée à l’article 6, alinéa 1, ou ne s’est pas conformé aux injonctions de la police est puni de l’amende jusqu’à 100 000 F.
 
-## Art. 10A(2) Délai de carence <a id="art-10a"></a>
-
-1 Lorsque le bénéficiaire de l’autorisation de manifester ne respecte pas les conditions et charges posées par l’autorisation, ou lorsque, même sans sa faute, la manifestation donne lieu à des atteintes graves aux personnes ou aux biens, le département peut lui refuser toute nouvelle autorisation pendant une période de 1 à 5 ans. 2 La même mesure s’applique à tout organisateur de fait de la manifestation, même s’il n’est pas le bénéficiaire de l’autorisation de manifester.
+## Art. 10A(4) <a id="art-10a"></a>
 
 ## Art. 11 Règlement d’application <a id="art-11"></a>
 
@@ -94,3 +92,4 @@ Modifications :
 
 | 3. n.t. : rectification selon 7C/1, B 2 05 (3) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
+| 4. a. : 10A (Arrêt TF 1C_225/2012) | 10.07.2013 | 10.07.2013 |
