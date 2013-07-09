@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [F 3 10](F%203%2010%20Loi%20sur%20les%20manifestations%20sur%20le%20domaine%20public%20%28LMDPu%29.md) | Loi sur les manifestations sur le domaine public | LMDPu | 2008-11-01 | 2012-09-03 |
+| [F 3 10](F%203%2010%20Loi%20sur%20les%20manifestations%20sur%20le%20domaine%20public%20%28LMDPu%29.md) | Loi sur les manifestations sur le domaine public | LMDPu | 2008-11-01 | 2013-07-10 |
 | [F 3 10.01](F%203%2010.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20manifestations%20sur%20le%20domaine%20public%20%28RMDPu%29.md) | Règlement d'exécution de la loi sur les manifestations sur le domaine public | RMDPu | 2008-11-01 | 2012-09-03 |
 | [F 3 10.03](F%203%2010.03%20R%C3%A8glement%20concernant%20la%20tranquillit%C3%A9%20publique%20%28RTP%29.md) | Règlement concernant la tranquillité publique | RTP | 2001-10-01 | 2012-09-03 |
 | [F 3 15.04](F%203%2015.04%20R%C3%A8glement%20sur%20la%20propret%C3%A9%2C%20la%20salubrit%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20publiques%20%28RPSS%29.md) | Règlement sur la propreté, la salubrité et la sécurité publiques | RPSS | 2004-12-14 | 2012-04-25 |
