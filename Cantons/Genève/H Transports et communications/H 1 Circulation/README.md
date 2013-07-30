@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -16,7 +16,6 @@
 | [H 1 05.16](H%201%2005.16%20R%C3%A8glement%20sur%20les%20patrouilleurs%20et%20patrouilleuses%20scolaires%20adultes%20%28RPSA%29.md) | Règlement sur les patrouilleurs et patrouilleuses scolaires adultes | RPSA | 1994-01-01 | 2012-09-03 |
 | [H 1 10.03](H%201%2010.03%20R%C3%A8glement%20concernant%20la%20circulation%20et%20le%20stationnement%20des%20v%C3%A9hicules%20sur%20les%20terrains%20priv%C3%A9s%20%28RCSV%29.md) | Règlement concernant la circulation et le stationnement des véhicules sur les terrains privés | RCSV | 1994-01-01 | 2012-09-03 |
 | [H 1 13](H%201%2013%20Loi%20sur%20la%20Fondation%20des%20parkings%20%28LFPark%29.md) | Loi sur la Fondation des parkings | LFPark | 2004-03-13 | 2013-03-23 |
-| [H 1 15.03](H%201%2015.03%20R%C3%A8glement%20concernant%20les%20garages%20publics%20souterrains%20de%20l%E2%80%99Etat%20de%20Gen%C3%A8ve%20%28RGPS%29.md) | Règlement concernant les garages publics souterrains de l’Etat de Genève | RGPS | 1994-01-01 | 2012-09-03 |
 | [H 1 30](H%201%2030%20Loi%20sur%20les%20taxis%20et%20limousines%20%28transport%20professionnel%20de%20personnes%20au%20moyen%20de%20voitures%E2%80%A6%20%28LTaxis%29.md) | Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles) | LTaxis | 2005-05-15 | 2013-03-04 |
 | [H 1 30.01](H%201%2030.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20taxis%20et%20limousines%20%28transport%20professionnel%E2%80%A6%20%28RTaxis%29.md) | Règlement d’exécution de la loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles) | RTaxis | 2005-05-15 | 2013-03-04 |
 | [H 1 40.02](H%201%2040.02%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99ordonnance%20f%C3%A9d%C3%A9rale%20sur%20les%20concessions%20pour%20le%20transport%E2%80%A6%20%28RaOFCT%29.md) | Règlement d’application de l’ordonnance fédérale sur les concessions pour le transport des voyageurs | RaOFCT | 2001-10-01 | 2013-03-04 |
