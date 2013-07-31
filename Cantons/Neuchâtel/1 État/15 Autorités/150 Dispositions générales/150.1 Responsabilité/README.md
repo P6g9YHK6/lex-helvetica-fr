@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [150.10](150.10%20Loi%20sur%20la%20responsabilit%C3%A9%20des%20collectivit%C3%A9s%20publiques%20et%20de%20leurs%E2%80%A6%20%28loi%20sur%20la%20responsabilit%C3%A9%2C%20LResp%29.md) | Loi sur la responsabilité des collectivités publiques et de leurs agents | loi sur la responsabilité, LResp | 1991-01-01 | 2011-01-01 |
+| [150.10](150.10%20Loi%20sur%20la%20responsabilit%C3%A9%20des%20collectivit%C3%A9s%20publiques%20et%20de%20leurs%E2%80%A6%20%28loi%20sur%20la%20responsabilit%C3%A9%2C%20LResp%29.md) | Loi sur la responsabilité des collectivités publiques et de leurs agents | loi sur la responsabilité, LResp | 1991-01-01 | 2013-08-01 |
