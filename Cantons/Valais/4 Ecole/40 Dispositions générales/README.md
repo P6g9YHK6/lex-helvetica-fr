@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -26,7 +26,6 @@
 | [400.90](400.90%20Loi%20sur%20la%20coordination%20scolaire.md) | Loi sur la coordination scolaire |  | 1991-09-01 | 1991-09-01 |
 | [405.1](405.1%20Loi%20sur%20la%20contribution%20des%20communes%20au%20traitement%20du%20personnel%20de%20la%20scolarit%C3%A9%20obligatoire%E2%80%A6.md) | Loi sur la contribution des communes au traitement du personnel de la scolarité obligatoire et aux charges d'exploitation des institutions spécialisées |  | 1996-05-01 | 2012-01-01 |
 | [405.100](405.100%20R%C3%A8glement%20concernant%20la%20contribution%20des%20communes%20au%20traitement%20du%20personnel%20de%20la%20scolarit%C3%A9%E2%80%A6.md) | Règlement concernant la contribution des communes au traitement du personnel de la scolarité obligatoire et aux charges d'exploitation des institutions spécialisées |  | 2012-01-01 | 2012-01-01 |
-| [405.101](405.101%20R%C3%A8glement%20concernant%20les%20directions%20d%27%C3%A9cole%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Règlement concernant les directions d'école de la scolarité obligatoire |  | 2002-08-01 | 2012-01-01 |
 | [405.20](405.20%20Ordonnance%20concernant%20la%20direction%20des%20%C3%A9coles%20de%20la%20scolarit%C3%A9%20obligatoire%2C%20y%20compris%20l%27%C3%A9cole%E2%80%A6.md) | Ordonnance concernant la direction des écoles de la scolarité obligatoire, y compris l'école enfantine |  | 2012-09-01 | 2012-09-01 |
 | [405.3](405.3%20Loi%20sur%20le%20traitement%20du%20personnel%20de%20la%20scolarit%C3%A9%20obligatoire%20et%20de%20l%27enseignement%20secondaire%E2%80%A6%20%28LTSO%29.md) | Loi sur le traitement du personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel | LTSO | 1996-01-01 | 2012-08-01 |
 | [405.30](405.30%20Ordonnance%20concernant%20le%20traitement%20du%20personnel%20de%20la%20scolarit%C3%A9%20obligatoire%E2%80%A6%20%28OTSO%29.md) | Ordonnance concernant le traitement du personnel de la scolarité obligatoire et de l'enseignement secondaire du deuxième degré général et professionnel | OTSO | 2012-09-01 | 2012-09-01 |
