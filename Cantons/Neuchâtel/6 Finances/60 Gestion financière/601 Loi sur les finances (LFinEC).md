@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2013-05-28"
+version_date: "2013-08-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -19,6 +19,8 @@ sur la proposition du Conseil d'Etat,
 décrète:
 
 ## Titre premier Dispositions générales 
+
+### 1er août 2013
 
 ### Champ d'application
 
@@ -241,6 +243,8 @@ En vue d'obtenir une facturation plus précise à l'égard des tiers et des fond
 
 Le budget de fonctionnement comprend les charges (dépenses courantes, attributions aux fonds spéciaux et amortissements) et les revenus destinés à leur couverture.
 
+### Budget des investissements
+
 #### Art. 23 <a id="art-23"></a>
 
 Le budget des investissements comprend les dépenses et les recettes pour la constitution de biens durables appartenant au patrimoine administratif.
@@ -257,7 +261,12 @@ Les crédits doivent être évalués sur la base d'un calcul rigoureux des besoi
 
 <sup>1</sup> Le budget ne peut présenter un excédent de charges supérieur à 2% des revenus hors subventions à redistribuer et imputations internes. Il ne peut pas non plus présenter un degré d'autofinancement des investissements inférieur à 70%.
 
-<sup>2</sup> Si les comptes des deux derniers exercices budgétaires clos présentent chacun un excédent de charges supérieur à 2% ou un degré d'autofinancement des investissements inférieur à 70%, la valeur-limite pour l'excédent de charges est réduite à 1% et celle pour le degré d'autofinancement des investissements est portée à 80% pour les budgets des deux prochains exercices.
+<sup>2</sup> Si les comptes des deux derniers exercices budgétaires clos présentent
+
+| chacun | un | excédent | de | charges | supérieur | à | 2% | ou | un | degré |
+|---|---|---|---|---|---|---|---|---|---|---|
+
+d'autofinancement des investissements inférieur à 70%, la valeur-limite pour l'excédent de charges est réduite à 1% et celle pour le degré d'autofinancement des investissements est portée à 80% pour les budgets des deux prochains exercices.
 
 <sup>3</sup> Le Grand Conseil peut, à la majorité des trois cinquièmes de ses membres, arrêter un budget qui n'est pas conforme aux valeurs limites fixées aux alinéas précédents s'il adopte simultanément une augmentation du coefficient de l'impôt cantonal direct dû par les personnes physiques dans la mesure nécessaire pour que la prise en compte de ces revenus supplémentaires permette le respect de ces valeurs-limites.
 
@@ -462,11 +471,11 @@ Les crédits d'engagement inutilisés sont périmés dès que leur but est attei
 
 [^art_45-1]: Teneur selon L du 30 septembre 1991 (RLN XVI 180) avec effet au 1er janvier 1992 et L du 22 mai 1996 (FO 1996 No 39) avec effet au 1er janvier 1996  
 
-### Département de la justice, de la sécurité et des finances
+### Département des finances et de la santé
 
 #### Art. 46[^art_46-1] <a id="art-46"></a>
 
-Le Département de la justice, de la sécurité et des finances a notamment les compétences suivantes:
+Le Département des finances et de la santé (ci-après: le département) a notamment les compétences suivantes:
 
 - a) organiser la comptabilité et la conservation des documents comptables;
 - b) élaborer des directives pour administrer les finances de l'Etat et conseiller les autres départements de l'administration cantonale dans les questions financières;
@@ -480,24 +489,22 @@ Le Département de la justice, de la sécurité et des finances a notamment les 
 - j) procéder par la voie de l'exécution forcée au recouvrement des créances de l'Etat lorsqu'un autre département de l'administration cantonale ne peut les recouvrer autrement;
 - k) élaborer la statistique financière.
 
-[^art_46-1]: Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+[^art_46-1]: Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. Dans tout le texte, la désignation du département a été adaptée en application de l'article 2 de la L portant modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 25 juin 2013 (FO 2013 N° 27), avec effet au 1er août 2013. 
 
 ### Départements
 
-#### Art. 47[^art_47-1] <a id="art-47"></a>
+#### Art. 47 <a id="art-47"></a>
 
 <sup>1</sup> Les départements de l'administration cantonale ont les attributions suivantes:
 
 - a) évaluer avec soin les demandes de crédit qu'ils préparent;
 - b) employer de manière efficace et économe les crédits qui leur sont ouverts et les biens qui leur sont confiés;
 - c) respecter les règles relatives au contrôle des crédits d'engagement, à la tenue des livres et des inventaires;
-- d) tenir à la disposition du Département de la justice, de la sécurité et des finances tous les documents nécessaires à la gestion financière;
+- d) tenir à la disposition du département tous les documents nécessaires à la gestion financière;
 - e) avertir immédiatement l'inspection des finances lors de la découverte d'une irrégularité;
-- f) faire valoir leurs prétentions financières envers les tiers, sous réserve des compétences du Département de la justice, de la sécurité et des finances.
+- f) faire valoir leurs prétentions financières envers les tiers, sous réserve des compétences du département.
 
 <sup>2</sup> Ils ne peuvent assumer des engagements ou ordonner des paiements que dans les limites des crédits qui leur sont ouverts.
-
-[^art_47-1]: Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 
 ## Titre VII Organe administratif de contrôle 
 
@@ -515,17 +522,15 @@ a) Loi sur l'organisation du Conseil d'Etat:
 
 L'article 44 de la loi sur l'organisation du Conseil d'Etat, du 23 juin 1924[^art_58-1], est abrogé et remplacé par la disposition suivante:
 
-Art. 44<sup>23</sup><sup>)</sup>
+Art. 44<sup>22</sup><sup>)</sup>
 
 [^art_58-1]: RSN 152.100; actuellement L du 22 mars 1983
 
 ### Art. 59 <a id="art-59"></a>
 
-b) Loi portant création d'un fonds de réserve destiné à parer aux fluctuations de diverses recettes fiscales:
+b) Loi portant création d'un fonds de réserve destiné à parer aux fluctuations de diverses recettes fiscales: L'article 3 de la loi portant création d'un fonds de réserve destiné à parer aux fluctuations de diverses recettes fiscales, du 11 décembre 1962[^art_59-1], révisé notamment le 19 novembre 1975, est abrogé et remplacé par la disposition suivante:
 
-L'article 3 de la loi portant création d'un fonds de réserve destiné à parer aux fluctuations de diverses recettes fiscales, du 11 décembre 1962[^art_59-1], révisé notamment le 19 novembre 1975, est abrogé et remplacé par la disposition suivante:
-
-Art. 3<sup>25</sup><sup>)</sup>
+Art. 3<sup>24</sup><sup>)</sup>
 
 [^art_59-1]: RSN 603
 
@@ -544,7 +549,7 @@ Article premier[^art_60-2] Art. 2[^art_60-3] Art. 3a[^art_60-4] Art. 5[^art_60-5
 [^art_60-5]: Texte inséré dans ledit D
 [^art_60-6]: Texte inséré dans ledit D
 
-### Dispositions
+### Dispositions abrogées
 
 #### Art. 61 <a id="art-61"></a>
 
@@ -575,9 +580,7 @@ Loi promulguée par le Conseil d'Etat le 22 décembre 1980, avec effet immédiat
 
 ### Loi sur les finances
 
-Article
-
-## Titre premier
+## Titre premier Article
 
 ### Dispositions générales
 
