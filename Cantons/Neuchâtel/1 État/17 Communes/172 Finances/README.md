@@ -14,5 +14,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.16](172.16%20Arr%C3%AAt%C3%A9%20adoptant%20le%20plan%20comptable%20%C3%A0%20l%27usage%20des%20%C3%A9coles%20secondaires.md) | Arrêté adoptant le plan comptable à l'usage des écoles secondaires |  | 1991-01-09 | 2006-05-24 |
-| [172.53](172.53%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20forfaitaire%20annuel%20factur%C3%A9%20aux%20communes%20qui%20ne%20sont%20pas%20reli%C3%A9es%20%C3%A0%20SAP%20pour%E2%80%A6.md) | Arrêté fixant le montant forfaitaire annuel facturé aux communes qui ne sont pas reliées à SAP pour les prestations relatives à la gestion des traitements dans l'enseignement obligatoire |  | 2006-08-01 | 2006-08-01 |
+| [172.16](172.16%20Arr%C3%AAt%C3%A9%20adoptant%20le%20plan%20comptable%20%C3%A0%20l%27usage%20des%20%C3%A9coles%20secondaires.md) | Arrêté adoptant le plan comptable à l'usage des écoles secondaires |  | 1991-01-09 | 2013-08-01 |
+| [172.53](172.53%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20forfaitaire%20annuel%20factur%C3%A9%20aux%20communes%20qui%20ne%20sont%20pas%20reli%C3%A9es%20%C3%A0%20SAP%20pour%E2%80%A6.md) | Arrêté fixant le montant forfaitaire annuel facturé aux communes qui ne sont pas reliées à SAP pour les prestations relatives à la gestion des traitements dans l'enseignement obligatoire |  | 2006-08-01 | 2013-08-01 |

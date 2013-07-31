@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [340](340%20Arr%C3%AAt%C3%A9%20concernant%20le%20casier%20judiciaire%20et%20le%20contr%C3%B4le%20cantonal%20des%20condamnations.md) | Arrêté concernant le casier judiciaire et le contrôle cantonal des condamnations |  | 1996-02-01 | 2006-05-24 |
+| [340](340%20Arr%C3%AAt%C3%A9%20concernant%20le%20casier%20judiciaire%20et%20le%20contr%C3%B4le%20cantonal%20des%20condamnations.md) | Arrêté concernant le casier judiciaire et le contrôle cantonal des condamnations |  | 1996-02-01 | 2013-08-01 |
