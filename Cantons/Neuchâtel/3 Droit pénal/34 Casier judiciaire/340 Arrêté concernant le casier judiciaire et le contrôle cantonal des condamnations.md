@@ -3,7 +3,7 @@ canton: "NE"
 nr: "340"
 title: "Arrêté concernant le casier judiciaire et le contrôle cantonal des condamnations"
 link: "https://www.lexfind.ch/fe/de/tol/9982"
-version_date: "2006-05-24"
+version_date: "2013-08-01"
 type: "Autre"
 in_force_since: "1996-02-01"
 source_format: "pdf"
@@ -21,13 +21,15 @@ arrête:
 
 [^preamble-1]: RS 331
 
-## Art. 1[^art_1-1] <a id="art-1"></a>
+## 1er août 2013
 
-La tenue du casier judiciaire prévue par l'article premier de l'ordonnance fédérale du 21 décembre 1973 et la tenue du contrôle cantonal des condamnations institue en application de l'article 22 de la même ordonnance, sont placés sous la direction et la surveillance du Département de la justice, de la sécurité et des finances.
+### Art. 1[^art_1-1] <a id="art-1"></a>
 
-[^art_1-1]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La tenue du casier judiciaire prévue par l'article premier de l'ordonnance fédérale du 21 décembre 1973 et la tenue du contrôle cantonal des condamnations institue en application de l'article 22 de la même ordonnance, sont placés sous la direction et la surveillance du Département de la justice, de la sécurité et de la culture (ci-après: le département).
 
-## Art. 2[^art_2-1] <a id="art-2"></a>
+[^art_1-1]: Dans tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1er août 2013. 
+
+### Art. 2[^art_2-1] <a id="art-2"></a>
 
 En plus des peines, mesures et faits énumérés aux articles 9 à 11 de l'ordonnance fédérale, sont inscrits au contrôle cantonal:
 
@@ -37,15 +39,15 @@ En plus des peines, mesures et faits énumérés aux articles 9 à 11 de l'ordon
 
 [^art_2-1]: Teneur selon A du 21 février 1996 (FO 1996 N° 16)
 
-## Art. 3[^art_3-1] <a id="art-3"></a>
+### Art. 3[^art_3-1] <a id="art-3"></a>
 
-<sup>1</sup> Les tribunaux et les autorités administratives communiquent au Département de la justice, de la sécurité et des finances les jugements ou décisions devant faire l'objet d'une inscription au casier judiciaire ou au contrôle cantonal.
+<sup>1</sup> Les tribunaux et les autorités administratives communiquent au département les jugements ou décisions devant faire l'objet d'une inscription au casier judiciaire ou au contrôle cantonal.
 
-<sup>2</sup> La communication a lieu en la forme prescrite par les dispositions du code de procédure pénale neuchâtelois et les instructions du département de Justice.
+<sup>2</sup> La communication a lieu en la forme prescrite par les dispositions du code de procédure pénale neuchâtelois et les instructions du département.
 
 [^art_3-1]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
-## Art. 4 <a id="art-4"></a>
+### Art. 4 <a id="art-4"></a>
 
 <sup>1</sup> Les règles édictées par la législation fédérale pour la tenue du casier judiciaire, la procédure, les communications, les radiations et éliminations sont applicables par analogie au contrôle cantonal des condamnations.
 
@@ -55,7 +57,7 @@ En plus des peines, mesures et faits énumérés aux articles 9 à 11 de l'ordon
 
 <sup>4</sup> Les inscriptions radiées ne pourront figurer, avec mention de la radiation, que dans les extraits établis à l'intention des autorités pénales et administratives mentionnées à l'article 363, alinéa 4, du code pénal suisse, et selon les modalités arrêtées par cette disposition légale.
 
-## Art. 5 <a id="art-5"></a>
+### Art. 5 <a id="art-5"></a>
 
 <sup>1</sup> Des extraits du casier judiciaire neuchâtelois et du contrôle cantonal sont délivrés gratuitement dans un but officiel et sur demande motivée:
 
@@ -64,19 +66,19 @@ En plus des peines, mesures et faits énumérés aux articles 9 à 11 de l'ordon
 - c) aux tribunaux civils, lorsque l'extrait est requis dans une procédure d'instruction;
 - d) aux conseils communaux.
 
-<sup>2</sup> Seuls les extraits délivrés sous lettre a contiennent les inscriptions considérées comme radiées. Le département de Justice écarte d'office les demandes insuffisamment motivées.
+<sup>2</sup> Seuls les extraits délivrés sous lettre a contiennent les inscriptions considérées comme radiées. Le département écarte d'office les demandes insuffisamment motivées.
 
-## Art. 6[^art_6-1] <a id="art-6"></a>
+### Art. 6[^art_6-1] <a id="art-6"></a>
 
 Un particulier ne peut demander que l'extrait de son casier personnel, en justifiant de son identité, et contre un émolument de 15 francs.
 
 [^art_6-1]: Teneur selon A du 14 décembre 1992 (RLN XVI 638)
 
-## Art. 7 <a id="art-7"></a>
+### Art. 7 <a id="art-7"></a>
 
-Toute demande d'extrait du casier judiciaire ou du contrôle cantonal doit être établie sur formule officielle fournie par le département de Justice. Cette formule peut être obtenue auprès des préposés communaux à la police des habitants.
+Toute demande d'extrait du casier judiciaire ou du contrôle cantonal doit être établie sur formule officielle fournie par le département. Cette formule peut être obtenue auprès des préposés communaux à la police des habitants.
 
-## Art. 8 <a id="art-8"></a>
+### Art. 8 <a id="art-8"></a>
 
 Le présent arrêté entre en vigueur avec effet rétroactif au 1<sup>er</sup> janvier 1974. Il abroge et remplace l'arrêté concernant le casier judiciaire et le contrôle cantonal des condamnations, du 30 novembre 1954[^art_8-1]. Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
