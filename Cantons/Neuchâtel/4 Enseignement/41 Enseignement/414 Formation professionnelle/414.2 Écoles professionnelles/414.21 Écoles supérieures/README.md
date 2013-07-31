@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [414.211](414.211%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20%C3%A9coles%E2%80%A6%20%28AESS%29.md) | Arrêté portant adhésion du canton de Neuchâtel à l'accord intercantonal sur les écoles supérieures spécialisées (AESS) |  | 2001-08-01 | 2006-05-24 |
-| [414.211.5](414.211.5%20R%C3%A8glement%20de%20l%27Ecole%20sup%C3%A9rieure%20du%20canton%20de%20Neuch%C3%A2tel%20%28ESNE%29.md) | Règlement de l'Ecole supérieure du canton de Neuchâtel (ESNE) |  | 2008-07-02 | 2011-08-01 |
-| [414.212](414.212%20R%C3%A8glement%20concernant%20les%20formations%20ES%20offertes%20par%20l%27ESNE%20dans%20les%20domaines%20technique%2C%20%C3%A9conomie%E2%80%A6.md) | Règlement concernant les formations ES offertes par l'ESNE dans les domaines technique, économie d'entreprise et informatique de gestion |  | 1996-01-01 | 2009-08-01 |
+| [414.211](414.211%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20%C3%A9coles%E2%80%A6%20%28AESS%29.md) | Arrêté portant adhésion du canton de Neuchâtel à l'accord intercantonal sur les écoles supérieures spécialisées (AESS) |  | 2001-08-01 | 2013-08-01 |
+| [414.211.5](414.211.5%20R%C3%A8glement%20de%20l%27Ecole%20sup%C3%A9rieure%20du%20canton%20de%20Neuch%C3%A2tel%20%28ESNE%29.md) | Règlement de l'Ecole supérieure du canton de Neuchâtel (ESNE) |  | 2008-07-02 | 2013-08-01 |
+| [414.212](414.212%20R%C3%A8glement%20concernant%20les%20formations%20ES%20offertes%20par%20l%27ESNE%20dans%20les%20domaines%20technique%2C%20%C3%A9conomie%E2%80%A6.md) | Règlement concernant les formations ES offertes par l'ESNE dans les domaines technique, économie d'entreprise et informatique de gestion |  | 1996-01-01 | 2013-08-01 |

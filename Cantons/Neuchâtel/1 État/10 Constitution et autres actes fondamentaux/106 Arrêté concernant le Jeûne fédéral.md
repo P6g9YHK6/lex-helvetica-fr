@@ -3,7 +3,7 @@ canton: "NE"
 nr: "106"
 title: "Arrêté concernant le Jeûne fédéral"
 link: "https://www.lexfind.ch/fe/de/tol/11660"
-version_date: "2006-05-24"
+version_date: "2013-08-01"
 type: "Autre"
 in_force_since: "1992-11-04"
 source_format: "pdf"
@@ -35,6 +35,6 @@ arrête:
 
 ## Art. 4[^art_4-1] <a id="art-4"></a>
 
-Le Département de la justice, de la sécurité et des finances est chargé de veiller à l'exécution du présent arrêté qui entre immédiatement en vigueur, sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Le Département des finances et de la santé est chargé de veiller à l'exécution du présent arrêté qui entre immédiatement en vigueur, sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-[^art_4-1]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+[^art_4-1]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1er août 2013. 
