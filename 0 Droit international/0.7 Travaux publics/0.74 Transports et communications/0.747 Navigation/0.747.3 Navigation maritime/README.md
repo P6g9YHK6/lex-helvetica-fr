@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -29,7 +29,6 @@
 | [0.747.331.521](0.747.331.521%20Protocole%20portant%20modification%20de%20la%20Convention%20internationale%20sur%20la%20limitation%E2%80%A6%20%281979%29.md) | Protocole du 21 décembre 1979 portant modification de la Convention internationale sur la limitation de la responsabilité des propriétaires de navires de mer du 10 octobre 1957 |  | 1988-04-20 | 2008-02-12 ([RO 2008 627](https://fedlex.data.admin.ch/eli/oc/2008/144)) |
 | [0.747.331.53](0.747.331.53%20Convention%20de%201976%20sur%20la%20limitation%20de%20la%20responsabilit%C3%A9%20en%20mati%C3%A8re%20de%20cr%C3%A9ances%20maritimes%20%281976%29.md) | Convention de 1976 sur la limitation de la responsabilité en matière de créances maritimes, du 19 novembre 1976 |  | 1988-04-01 | 2013-07-25 ([RO 2013 2491](https://fedlex.data.admin.ch/eli/oc/2013/524)) |
 | [0.747.341.2](0.747.341.2%20Convention%20internationale%20de%201978%20sur%20les%20normes%20de%20formation%20des%20gens%20de%20mer%2C%20de%20d%C3%A9livrance%E2%80%A6%20%281978%29.md) | Convention internationale de 1978 sur les normes de formation des gens de mer, de délivrance des brevets et de veille, du 7 juillet 1978 (avec annexe) |  | 1988-03-15 | 2008-01-01 ([RO 2008 187](https://fedlex.data.admin.ch/eli/oc/2008/57)) |
-| [0.747.343.1](0.747.343.1%20Convention%20no%2023%20concernant%20le%20rapatriement%20des%20marins%20%281926%29.md) | Convention n<sup>o</sup> 23 du 23 juin 1926 concernant le rapatriement des marins |  | 1960-04-21 | 2009-09-28 ([RO 1960 493](https://fedlex.data.admin.ch/eli/oc/1960/461_493_479)) |
 | [0.747.354.11](0.747.354.11%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%20r%C3%A8gles%E2%80%A6%20%28avec%20protocole%20de%20signature%29.md) | Convention internationale du 25 août 1924 pour l'unification de certaines règles en matière de connaissement (avec protocole de signature) |  | 1954-11-28 | 2012-03-16 ([RO 1954 767](https://fedlex.data.admin.ch/eli/oc/1954/749_767_663)) |
 | [0.747.354.111](0.747.354.111%20Protocole%20portant%20modification%20de%20la%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%E2%80%A6%20%281968%29.md) | Protocole du 23 février 1968 portant modification de la Convention internationale pour l'unification de certaines règles en matière de connaissement, signée à Bruxelles le 25 août 1924 |  | 1977-06-23 | 2005-10-18 ([RO 2006 823](https://fedlex.data.admin.ch/eli/oc/2006/133)) |
 | [0.747.354.112](0.747.354.112%20Protocole%20portant%20modification%20de%20la%20Convention%20internationale%20pour%20l%27unification%20de%20certaines%E2%80%A6%20%281979%29.md) | Protocole du 21 décembre 1979 portant modification de la Convention internationale pour l'unification de certaines règles en matière de connaissement du 25 août 1924, telle qu'amendée par le protocole de modification du 23 février 1968 |  | 1988-04-20 | 2006-03-08 ([RO 2006 1883](https://fedlex.data.admin.ch/eli/oc/2006/294)) |
