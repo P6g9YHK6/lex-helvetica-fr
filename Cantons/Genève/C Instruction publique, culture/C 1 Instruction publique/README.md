@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
+![Actes: 61](https://img.shields.io/badge/Actes-61-A3261F)
 
 ## Actes
 
@@ -27,7 +27,6 @@
 | [C 1 10.21](C%201%2010.21%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20primaire%20%28REP%29.md) | Règlement de l’enseignement primaire | REP | 2005-08-22 | 2013-07-03 |
 | [C 1 10.24](C%201%2010.24%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20secondaire%20%28RES%29.md) | Règlement de l’enseignement secondaire | RES | 2005-04-02 | 2013-06-03 |
 | [C 1 10.26](C%201%2010.26%20R%C3%A8glement%20du%20cycle%20d%27orientation%20%28RCO%29.md) | Règlement du cycle d'orientation | RCO | 2010-08-30 | 2013-05-01 |
-| [C 1 10.27](C%201%2010.27%20R%C3%A8glement%20du%20cycle%20d%27orientation%202001%20%28RCO-2001%29.md) | Règlement du cycle d'orientation 2001 | RCO-2001 | 2005-08-22 | 2013-05-01 |
 | [C 1 10.40](C%201%2010.40%20R%C3%A8glement%20concernant%20les%20prestations%20fournies%20%C3%A0%20des%20tiers%2C%20les%20ventes%20et%20l%27octroi%20de%20dons%20par%E2%80%A6%20%28RPTEP%29.md) | Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles | RPTEP | 2005-08-06 | 2010-05-18 |
 | [C 1 10.44](C%201%2010.44%20R%C3%A8glement%20de%20l%E2%80%99%C3%A9cole%20d%E2%80%99ing%C3%A9nieurs%20de%20Gen%C3%A8ve%20%28REIG%29.md) | Règlement de l’école d’ingénieurs de Genève | REIG | 2005-10-15 | 2010-08-30 |
 | [C 1 10.50](C%201%2010.50%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20sant%C3%A9-social%20%28RCEFOPS%29.md) | Règlement du centre de formation professionnelle santé-social | RCEFOPS | 2005-05-26 | 2011-11-10 |
