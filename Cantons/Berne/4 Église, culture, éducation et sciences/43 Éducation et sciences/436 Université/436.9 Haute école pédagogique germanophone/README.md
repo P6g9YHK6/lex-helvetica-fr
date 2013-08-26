@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [436.911.11](436.911.11%20Studien-%20und%20Pr%C3%BCfungsreglement%20f%C3%BCr%20das%20Fachdiplomstudium%20Sekundarstufe%20I.md) | Studien- und Prüfungsreglement vom 22. November 2005 für das Fachdiplomstudium Sekundarstufe I |  | 2005-11-22 | 2013-08-01 |
 | [436.911.12](436.911.12%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20die%20Weiterbildungsangebote%20f%C3%BCr%20Lehrkr%C3%A4fte%20und%20Dritte.md) | Reglement vom 19. September 2006 über die Gebühren für die Weiterbildungsangebote für Lehrkräfte und Dritte |  | 2006-09-19 | 2011-08-01 |
 | [436.911.13](436.911.13%20Reglement%20%C3%BCber%20die%20Delegation%20von%20Personalbefugnissen%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement vom 26. September 2006 über die Delegation von Personalbefugnissen der deutschsprachigen Pädagogischen Hochschule |  | 2006-09-26 | 2007-01-01 |
+| [436.911.14](436.911.14%20Finanzreglement%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Finanzreglement der deutschsprachigen Pädagogischen Hochschule vom 27. August 2013 |  | 2013-08-27 | 2013-08-27 |
 | [436.911.15](436.911.15%20Studienreglement%20f%C3%BCr%20die%20Weiterbildungslehrg%C3%A4nge%20Certificates%20of%20Advanced%20Studies%20%28CAS%29%E2%80%A6%20%28DAS%29.md) | Studienreglement vom 1. Juni 2010 für die Weiterbildungslehrgänge Certificates of Advanced Studies (CAS) und Diplomas of Advanced Studies (DAS) |  | 2010-06-01 | 2011-08-01 |
 | [436.911.16](436.911.16%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20des%20Instituts%20f%C3%BCr%20Medienbildung.md) | Reglement vom 13. November 2012 über die Gebühren des Instituts für Medienbildung |  | 2012-11-13 | 2012-11-13 |
 | [436.911.17](436.911.17%20Reglement%20%C3%BCber%20die%20Geb%C3%BChren%20f%C3%BCr%20Dienstleistungen%20f%C3%BCr%20Dritte.md) | Reglement über die Gebühren für Dienstleistungen für Dritte |  | 2011-05-27 | 2011-08-01 |
