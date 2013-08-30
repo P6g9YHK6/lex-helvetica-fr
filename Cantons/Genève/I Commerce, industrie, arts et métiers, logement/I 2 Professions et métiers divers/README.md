@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [I 2 36.01](I%202%2036.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%20le%20d%C3%A9p%C3%B4t%20l%C3%A9gal%20%28RIDL%29.md) | Règlement d’application de la loi instituant le dépôt légal | RIDL | 1994-01-01 | 2012-09-03 |
 | [I 2 43](I%202%2043%20Loi%20sur%20les%20pr%C3%AAteurs%20professionnels%2C%20les%20pr%C3%AAts%20d%27argent%20et%20l%27octroi%20de%20cr%C3%A9dits%20%28LPr%C3%AAt%29.md) | Loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits | LPrêt | 2004-01-01 | 2007-01-27 |
 | [I 2 43.01](I%202%2043.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20pr%C3%AAteurs%20professionnels%2C%20les%20pr%C3%AAts%20d%27argent%20et%20l%27octroi%E2%80%A6%20%28RPr%C3%AAt%29.md) | Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits | RPrêt | 2004-06-03 | 2012-09-03 |
-| [I 2 46.03](I%202%2046.03%20R%C3%A8glement%20relatif%20aux%20traducteurs-jur%C3%A9s%20%28RTJ%29.md) | Règlement relatif aux traducteurs-jurés | RTJ | 2004-12-14 | 2011-04-07 |
+| [I 2 46](I%202%2046%20Loi%20sur%20les%20traducteurs-jur%C3%A9s%20%28LTJ%29.md) | Loi sur les traducteurs-jurés | LTJ | 2013-08-31 | 2013-08-31 |
+| [I 2 46.01](I%202%2046.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20traducteurs-jur%C3%A9s%20%28RTJ%29.md) | Règlement d’application de la loi sur les traducteurs-jurés | RTJ | 2013-08-31 | 2013-08-31 |
 | [I 2 49](I%202%2049%20Loi%20sur%20la%20prostitution%20%28LProst%29.md) | Loi sur la prostitution | LProst | 2010-05-01 | 2013-03-23 |
 | [I 2 49.01](I%202%2049.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20prostitution%20%28RProst%29.md) | Règlement d'exécution de la loi sur la prostitution | RProst | 2010-05-01 | 2013-04-17 |
