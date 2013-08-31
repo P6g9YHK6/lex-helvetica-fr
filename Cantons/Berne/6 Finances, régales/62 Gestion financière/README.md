@@ -16,7 +16,7 @@
 |---|---|---|---|---|
 | [620.0](620.0%20Loi%20sur%20les%20finances%20%28LFin%29.md) | Loi sur les finances | LFin | 2005-01-01 | 2013-06-01 |
 | [620.03](620.03%20D%C3%A9cret%20sur%20le%20compte%20sp%C3%A9cial%20du%20Bureau%20cantonal%20pour%20la%20surveillance%20de%20la%20protection%E2%80%A6%20%28DCSPD%29.md) | Décret sur le compte spécial du Bureau cantonal pour la surveillance de la protection des données | DCSPD | 2011-04-01 | 2011-04-01 |
-| [621.1](621.1%20Ordonnance%20sur%20les%20finances%20%28OFin%29.md) | Ordonnance sur les finances | OFin | 2006-01-01 | 2013-05-01 |
+| [621.1](621.1%20Ordonnance%20sur%20les%20finances%20%28OFin%29.md) | Ordonnance sur les finances | OFin | 2006-01-01 | 2013-09-01 |
 | [621.11](621.11%20Ordonnance%20sur%20le%20compte%20sp%C3%A9cial%20du%20Conseil-ex%C3%A9cutif.md) | Ordonnance sur le compte spécial du Conseil-exécutif |  | 2005-01-01 | 2005-01-01 |
 | [621.13](621.13%20Ordonnance%20sur%20le%20compte%20sp%C3%A9cial%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20bernoise.md) | Ordonnance sur le compte spécial de la Haute école spécialisée bernoise |  | 2006-01-01 | 2009-01-01 |
 | [621.15](621.15%20Ordonnance%20sur%20le%20compte%20sp%C3%A9cial%20des%20cliniques%20psychiatriques.md) | Ordonnance sur le compte spécial des cliniques psychiatriques |  | 2005-01-01 | 2005-01-01 |
