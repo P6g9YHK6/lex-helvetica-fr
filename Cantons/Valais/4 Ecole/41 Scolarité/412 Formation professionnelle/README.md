@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [412.106](412.106%20R%C3%A8glement%20sur%20l%27organisation%20de%20la%20maturit%C3%A9%20professionnelle%20%28OOMP%29.md) | Règlement sur l'organisation de la maturité professionnelle | OOMP | 2001-05-01 | 2001-05-01 |
 | [412.112](412.112%20R%C3%A8glement%20concernant%20la%20formation%20de%20chef%20d%27%C3%A9quipe%20installateur%20sanitaire%20ou%20ferblantier.md) | Règlement concernant la formation de chef d'équipe installateur sanitaire ou ferblantier |  | 2004-07-01 | 2004-07-01 |
 | [412.113](412.113%20R%C3%A8glement%20concernant%20la%20formation%20de%20chef%20d%27%C3%A9quipe%20peintre%20en%20b%C3%A2timents.md) | Règlement concernant la formation de chef d'équipe peintre en bâtiments |  | 1997-03-01 | 1997-03-01 |
+| [412.309](412.309%20Ordonnance%20concernant%20le%20fonctionnement%20des%20%C3%A9coles%20cantonales%20du%20secondaire%20du%20deuxi%C3%A8me%20degr%C3%A9%E2%80%A6.md) | Ordonnance concernant le fonctionnement des écoles cantonales du secondaire du deuxième degré professionnel |  | 2013-09-01 | 2013-09-01 |
 | [412.310](412.310%20Ordonnance%20concernant%20l%27organisation%20et%20les%20directions%20des%20%C3%A9coles%20cantonales%20du%20secondaire%E2%80%A6%20%28OODESP%29.md) | Ordonnance concernant l'organisation et les directions des écoles cantonales du secondaire du deuxième degré professionnel | OODESP | 2000-09-01 | 2012-09-01 |
 | [412.5](412.5%20Loi%20sur%20le%20fonds%20cantonal%20en%20faveur%20de%20la%20formation%20professionnelle%20%28LFFP%29.md) | Loi sur le fonds cantonal en faveur de la formation professionnelle | LFFP | 2006-01-01 | 2013-01-01 |
 | [412.500](412.500%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20fonds%20cantonal%20en%20faveur%20de%20la%20formation%20professionnelle.md) | Règlement d'exécution de la loi sur le fonds cantonal en faveur de la formation professionnelle |  | 2006-01-01 | 2013-01-01 |
