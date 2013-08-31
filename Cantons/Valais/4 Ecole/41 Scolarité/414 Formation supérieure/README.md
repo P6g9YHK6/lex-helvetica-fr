@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -10,6 +10,8 @@
 |---|---|---|---|---|
 | [414.3](414.3%20Accord%20intercantonal%20universitaire.md) | Accord intercantonal universitaire |  | 1999-03-01 | 2011-12-01 |
 | [414.30](414.30%20Accord%20intercantonal%20sur%20les%20%C3%A9coles%20sup%C3%A9rieures%20%28AESS%29.md) | Accord intercantonal sur les écoles supérieures | AESS | 2002-10-21 | 2002-10-21 |
+| [414.300](414.300%20Arr%C3%AAt%C3%A9%20concernant%20les%20taxes%20et%20contributions%20%C3%A0%20charge%20des%20%C3%A9tudiants%20des%20fili%C3%A8res%20ES%20%28%C3%A9cole%E2%80%A6.md) | Arrêté concernant les taxes et contributions à charge des étudiants des filières ES (école supérieure) du social Valais |  | 2013-09-01 | 2013-09-01 |
+| [414.310](414.310%20Arr%C3%AAt%C3%A9%20concernant%20les%20taxes%20et%20contributions%20%C3%A0%20charge%20des%20%C3%A9tudiants%20des%20fili%C3%A8res%20ES%20%28%C3%A9cole%E2%80%A6.md) | Arrêté concernant les taxes et contributions à charge des étudiants des filières ES (école supérieure) du social Valais |  | 2013-09-01 | 2013-09-01 |
 | [414.7](414.7%20Convention%20intercantonale%20sur%20la%20Haute%20Ecole%20Sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28HES-SO%29.md) | Convention intercantonale sur la Haute Ecole Spécialisée de Suisse occidentale | HES-SO | 2013-01-01 | 2013-01-01 |
 | [414.71](414.71%20Accord%20intercantonal%20sur%20les%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%C3%A0%20partir%20de%202005%20%28AHES%29.md) | Accord intercantonal sur les hautes écoles spécialisées à partir de 2005 | AHES | 2005-01-01 | 2005-01-01 |
 | [414.73](414.73%20Loi%20d%27application%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20Valais%20%28HES-Valais%29.md) | Loi d'application sur la Haute école spécialisée Valais (HES-Valais) |  | 2000-02-01 | 2012-09-01 |
