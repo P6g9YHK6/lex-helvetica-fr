@@ -4,7 +4,7 @@ nr: "C 1 20"
 title: "Loi sur les bourses et prêts d'études"
 short: "LBPE"
 link: "https://www.lexfind.ch/fe/de/tol/31007"
-version_date: "2012-06-01"
+version_date: "2013-09-09"
 type: "Loi"
 in_force_since: "2004-08-24"
 source_format: "pdf"
@@ -160,7 +160,7 @@ Une personne âgée de plus de 35 ans révolus au début de la formation ne peut
 
 ### Art. 18 Principe d'octroi des bourses et des prêts <a id="art-18"></a>
 
-1 Si les revenus de la personne en formation, de ses parents (père et mère), de son conjoint ou partenaire enregistré et des autres personnes qui sont tenus légalement au financement de la formation, ainsi que les prestations fournies par des tiers ne suffisent pas à couvrir les frais de formation, le canton finance, sur demande, les besoins reconnus par le biais de bourses ou de prêts. 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. 3 Les revenus des parents sont pris en compte partiellement lorsque la personne en formation a atteint l'âge de 25 ans révolus et a achevé une première formation ou si la personne en formation a exercé une activité lucrative à plein temps pendant 4 ans. La part des revenus des parents est déterminée dans le règlement d'application édicté par le Conseil d'Etat (ciaprès : règlement). 4 L'assistance apportée à des proches faisant ménage commun avec la personne en formation est considérée comme une activité lucrative.
+1 Si les revenus de la personne en formation, de ses parents (père et mère), de son conjoint ou partenaire enregistré et des autres personnes qui sont tenus légalement au financement de la formation, ainsi que les prestations fournies par des tiers ne suffisent pas à couvrir les frais de formation, le canton finance, sur demande, les besoins reconnus par le biais de bourses ou de prêts. 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. 3 Les revenus des parents sont pris en compte partiellement lorsque la personne en formation a atteint l'âge de 25 ans révolus et a achevé une première formation ou si la personne en formation a exercé une activité lucrative à plein temps pendant 4 ans. La part des revenus des parents est déterminée dans le règlement d'application édicté par le Conseil d'Etat (ci‑après : règlement). 4 L'assistance apportée à des proches faisant ménage commun avec la personne en formation est considérée comme une activité lucrative.
 
 ### Art. 19 Principes de calcul des aides financières <a id="art-19"></a>
 
@@ -213,7 +213,7 @@ Le règlement fixe les conditions de paiement des intérêts et les modalités d
 
 ### Art. 28 Voies de droit <a id="art-28"></a>
 
-1 Les décisions prises en application de la présente loi peuvent faire l’objet d’une réclamation écrite auprès du service, avec indication du motif et, s'il y a lieu, dépôt des pièces justificatives, dans un délai de 30 jours à compter de la notification. 2 Le service statue sur la réclamation dans les 30 jours dès son dépôt. 3 La décision sur réclamation rendue par le service peut faire l'objet d'un recours au Tribunal administratif dans un délai de 30 jours, dès sa notification.
+1 Les décisions prises en application de la présente loi peuvent faire l’objet d’une réclamation écrite auprès du service, avec indication du motif et, s'il y a lieu, dépôt des pièces justificatives, dans un délai de 30 jours à compter de la notification. 2 Le service statue sur la réclamation dans les 30 jours dès son dépôt. 3 La décision sur réclamation rendue par le service peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (1) dans un délai de 30 jours, dès sa notification.
 
 ### Art. 29 Sanctions pénales <a id="art-29"></a>
 
@@ -222,7 +222,7 @@ Le règlement fixe les conditions de paiement des intérêts et les modalités d
 - a) étant astreint à donner des renseignements, en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
 - b) par des renseignements faux ou incomplets ou de toute autre manière aura obtenu, pour lui-même ou pour autrui, une prestation indue.
 
-2 Le département de l’instruction publique, de la culture et du sport prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+2 Le département de l’instruction publique, de la culture et du sport prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007 (1), s'applique.
 
 ## Chapitre VI Dispositions finales et transitoires
 
@@ -257,4 +257,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Lsur les bourses et prêts d’études
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (28/3, 29/3) | 09.09.2013 | 09.09.2013 |
+|---|---|---|
