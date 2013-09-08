@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2013-01-01"
+version_date: "2013-09-09"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -99,7 +99,7 @@ Ont qualité de partie les personnes dont les droits ou les obligations pourraie
 
 ### Art. 10 Assistance juridique <a id="art-10"></a>
 
-1 Les avocats sont tenus, lorsqu’ils en sont requis, de représenter dans une procédure contentieuse portée devant une juridiction administrative une partie dont les revenus ou la fortune ne sont pas suffisants pour couvrir les frais d’une procédure.(22) 2 Le président du Tribunal civil accorde l’assistance juridique sur sa demande à toute personne physique dont la fortune ou les revenus ne sont pas suffisants pour couvrir les frais d’une procédure administrative ou pour lui assurer l’aide et les conseils d’un avocat ou d’un avocat stagiaire lorsque ceux-ci sont nécessaires. L’assistance juridique peut être refusée si les prétentions ou les moyens sont manifestement mal fondés.(19) 3 En cas de refus ou de retrait de l’assistance juridique, la personne qui l’a sollicitée peut recourir par écrit dans les 30 jours dès la notification de la décision auprès du président de la Cour de justice. En règle générale, le recourant est entendu.(19) 4 Les dispositions règlementaires édictées par le Conseil d’Etat en matière d’assistance juridique s’appliquent pour le surplus. (22)
+1 Les avocats sont tenus, lorsqu’ils en sont requis, de représenter dans une procédure contentieuse portée devant une juridiction administrative une partie dont les revenus ou la fortune ne sont pas suffisants pour couvrir les frais d’une procédure.(22) 2 Le président du Tribunal civil accorde l’assistance juridique sur sa demande à toute personne physique dont la fortune ou les revenus ne sont pas suffisants pour couvrir les frais d’une procédure administrative ou pour lui assurer l’aide et les conseils d’un avocat ou d’un avocat stagiaire lorsque ceux-ci sont nécessaires. L’assistance juridique peut être refusée si les prétentions ou les moyens sont manifestement mal fondés.(19) 3 En cas de refus ou de retrait de l’assistance juridique, la personne qui l’a sollicitée peut recourir par écrit dans les 30 jours dès la notification de la décision auprès du président de la Cour de justice. En règle générale, le recourant est entendu.(19) 4 Les dispositions réglementaires édictées par le Conseil d’Etat en matière d’assistance juridique s’appliquent pour le surplus. (22)
 
 ## Titre II Règles générales de procédure
 
@@ -255,7 +255,7 @@ Les parties dont l’interrogatoire a été ordonné comparaissent personnelleme
 
 ##### Art. 26 Comparution et témoignage des membres d’autorités et agents publics <a id="art-26"></a>
 
-1 Les membres d’autorités administratives ainsi que les agents publics sont tenus de déposer devant les juridictions administratives lorsqu’ils en sont requis. 2 L’autorité compétente dont ils dépendent peut toutefois les libérer de cette obligation et refuser de les délier du secret de fonction dans les cas où, à teneur de l’article 25, alinéa 3, elle est en droit de refuser son assistance.
+1 Les membres d’autorités administratives ainsi que les agents publics sont tenus de déposer devant les juridictions administratives lorsqu’ils en sont requis. 2 L’autorité compétente dont ils dépendent peut toutefois les libérer de cette obligation et refuser de les délier du secret de fonction dans les cas où, à teneur de l’article 25, alinéa 4 (24), elle est en droit de refuser son assistance.
 
 #### Section 4 Renseignements écrits et production de pièces par des tiers
 
@@ -590,8 +590,8 @@ L’instruction du recours est suspendue par :
 
 - a) la requête simultanée de toutes les parties;
 - b) le décès d’une partie;
-- c) sa mise sous curatelle de portée générale; (23)
-- d) son interdiction;
+- c) la faillite d’une partie;(24)
+- d) sa mise sous curatelle de portée générale;(24)
 - e) la cessation des fonctions en vertu desquelles l’une des parties agissait;
 - f) le décès, la démission, la suspension ou la destitution de l’avocat ou du mandataire qualifié constitué.
 
@@ -767,3 +767,4 @@ n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3; a. : 21A, 63, 89H/5
 
 | 23. n.t. : 78/c | 11.10.2012 | 01.01.2013 |
 |---|---|---|
+| 24. n.t. : rectification selon 7B/3, B 2 05 (26/2, 78/c, 78/d) | 09.09.2013 | 09.09.2013 |
