@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2013-04-20 |
+| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2013-09-09 |
 | [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20police%20%28RPol%29.md) | Règlement d'application de la loi sur la police | RPol | 2008-10-01 | 2012-09-03 |
 | [F 1 05.04](F%201%2005.04%20R%C3%A8glement%20instituant%20une%20commission%20paritaire%20des%20membres%20du%20corps%20de%20police%20%28RComPol%29.md) | Règlement instituant une commission paritaire des membres du corps de police | RComPol | 2005-06-07 | 2013-08-28 |
 | [F 1 05.05](F%201%2005.05%20R%C3%A8glement%20concernant%20l%27%C3%A9charpe%20du%20chef%20de%20la%20police%2C%20des%20commissaires%20et%20officiers%20de%20police.md) | Règlement concernant l'écharpe du chef de la police, des commissaires et officiers de police |  | 1993-12-09 | 1993-12-09 |
