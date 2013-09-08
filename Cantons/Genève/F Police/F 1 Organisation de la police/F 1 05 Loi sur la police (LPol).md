@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2013-04-20"
+version_date: "2013-09-09"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -224,7 +224,7 @@ Toute personne placée aux violons est inscrite dans un registre sur lequel figu
 
 #### Art. 25A(31) Rétention à l’aéroport <a id="art-25a"></a>
 
-1 Lorsqu’un étranger demande l’asile, sous quelque forme que ce soit, à la frontière de l’aéroport de Genève, son cas est immédiatement signalé à l’office fédéral des réfugiés. L’aide d’un traducteur est requise si nécessaire. S’il n’est pas autorisé à entrer immédiatement en Suisse, il est alors retenu dans la zone de transit de l’aéroport dans l’attente d’une décision. 2 L'étranger est informé qu'il a le droit de faire appel à un mandataire. Dans ce but la police met à sa disposition une liste de mandataires ou avocats, un appareil téléphonique et un fax et, en cas de besoin, un traducteur.(39) 3 Le mandataire pressenti ou confirmé doit pouvoir s’entretenir librement et sans délai avec son mandant, le cas échéant avec l’aide d’un traducteur. 4 L’audition du requérant se fait en présence de son mandataire et d’un traducteur, s’il est de langue étrangère. 5 Dès la rétention, l'étranger et ses biens peuvent faire l'objet de mesures de fouille aux conditions prévues à l'article 9 de la loi fédérale sur l'asile, du 26 juin 1998. La fouille n'est réitérée que si les circonstances le justifient.(39) 6 Aucun renvoi ne peut intervenir sans une décision écrite exécutoire de l'office fédéral des migrations ou du Tribunal administratif fédéral. Cette décision doit être notifiée à l'intéressé et à son mandataire.(48) 7 Le renvoi ne peut être exécuté que vers le pays désigné dans la décision de renvoi.
+1 Lorsqu’un étranger demande l’asile, sous quelque forme que ce soit, à la frontière de l’Aéroport international de Genève, son cas est immédiatement signalé à l’Office fédéral des migrations(65). L’aide d’un traducteur est requise si nécessaire. S’il n’est pas autorisé à entrer immédiatement en Suisse, il est alors retenu dans la zone de transit de l’aéroport dans l’attente d’une décision. 2 L'étranger est informé qu'il a le droit de faire appel à un mandataire. Dans ce but la police met à sa disposition une liste de mandataires ou avocats, un appareil téléphonique et un fax et, en cas de besoin, un traducteur.(39) 3 Le mandataire pressenti ou confirmé doit pouvoir s’entretenir librement et sans délai avec son mandant, le cas échéant avec l’aide d’un traducteur. 4 L’audition du requérant se fait en présence de son mandataire et d’un traducteur, s’il est de langue étrangère. 5 Dès la rétention, l'étranger et ses biens peuvent faire l'objet de mesures de fouille aux conditions prévues à l'article 9 de la loi fédérale sur l'asile, du 26 juin 1998. La fouille n'est réitérée que si les circonstances le justifient.(39) 6 Aucun renvoi ne peut intervenir sans une décision écrite exécutoire de l'Office fédéral des migrations ou du Tribunal administratif fédéral. Cette décision doit être notifiée à l'intéressé et à son mandataire.(48) 7 Le renvoi ne peut être exécuté que vers le pays désigné dans la décision de renvoi.
 
 ### Chapitre VI(28) Statut des fonctionnaires de police
 
@@ -504,7 +504,7 @@ n.t. : 36/1, 45/a, 45/e
 | 36. n. : 30A; n.t. : 30/1 | 14.04.2000 | 10.06.2000 |
 | 37. n. : 5A; a. : 4/10 | 17.05.2001 | 14.07.2001 |
 | 38. n.t. : 33 | 05.10.2001 | 01.03.2002 |
-| 39. n. : 26A, chap. VIA, 43A-43D: | 27.08.2004 | 01.01.2005 |
+| 39. n. : 26A, chap. VIA, 43A-43D; | 27.08.2004 | 01.01.2005 |
 
 n.t. : 6, 7, 8, 13/1, 14/1, 25A/2, 25A/5, 27, 28/1, 30/1, 30/3, 30A/3, 31/2, 36, 37/2, 39/5, 40/1-2, 44, 45; a. : 26/4, 46
 
@@ -533,7 +533,7 @@ n.t. : 3/1a, 17/1, 18, 19, 20/1; a. : 5, 13, 14, 20/2 (d. : 20/3-4 >> 20/2-3), c
 
 | 55. n. : 8A; n.t. : 6/1d phr. 1, 14/1; a. : 8/3 | 18.09.2009 | 01.06.2010 |
 |---|---|---|
-| 56. n.t. : 22A/b (ATF 1C_226/2009) | 16.12.2009 | 16.12.2009 |
+| 56. n.t. : 22A/b (Arrêt TF 1C_226/2009) | 16.12.2009 | 16.12.2009 |
 | 57. n. : (d. : 26-26C >> 26A-26D) 26, 57; | 18.03.2010 | 01.06.2010 |
 
 n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49; n.t. : 28
@@ -549,3 +549,4 @@ n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49; n.t. : 28
 | 62. n.t. : rectification selon 7C/1, B 2 05 (1, 22D/3) | 03.09.2012 | 03.09.2012 |
 | 63. n.t. : 36/4, 39/5, 43D/1 | 14.09.2012 | 23.03.2013 |
 | 64. n. : 21A, 21B, 22 | 21.02.2013 | 20.04.2013 |
+| 65. n.t. : rectification selon 7C/1, B 2 05 (25A/1) | 09.09.2013 | 09.09.2013 |
