@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2013-06-01"
+version_date: "2013-09-20"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -875,9 +875,9 @@ L’initiative législative approuvée par le Grand Conseil est une loi ordinair
 
 Sans contreprojet L’initiative refusée par le Grand Conseil sans contreprojet est soumise à la votation populaire.
 
-##### Art. 123A(104) Avec contreprojet <a id="art-123a"></a>
+##### Art. 123A(105) Avec contreprojet <a id="art-123a"></a>
 
-1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une commission chargée de préparer un contreprojet formulé. 2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.
+1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une commission chargée de préparer un contreprojet formulé. 2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 24 mois après la constatation de l’aboutissement de l’initiative. 3 Le refus du contreprojet ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 2 a pour effet que l’initiative est soumise à la votation populaire sans contreprojet.
 
 ### Chapitre VII Projet de loi
 
@@ -1914,3 +1914,5 @@ Modifications :
 103\. n.t. : rectification selon 7C/1, B 2 05 (41/3c, 103/6, 178/2, 189/7) 04.03.2013 04.03.2013
 
 104\. n. : 234/2; 21.03.2013 01.06.2013 n.t. : 120A, 121/1, 122/1, 123A, 216/2, 234 (note); a. : 119, 120
+
+105\. n.t. : rectification selon 216A/3a, B 1 01 (123A) 20.09.2013 20.09.2013
