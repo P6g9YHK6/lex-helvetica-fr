@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2013-06-01"
+version_date: "2013-09-28"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -427,7 +427,7 @@ Le vote par procuration est interdit.
 
 #### Art. 66(46) Dépouillement dans les locaux de vote <a id="art-66"></a>
 
-1 Après la clôture du scrutin, les jurés électoraux procèdent à l'ouverture des urnes. 2 Pour les votations, les jurés procèdent au dépouillement des bulletins des électeurs s’étant rendus au local de vote. 3 Pour les élections, les jurés procèdent au tri des bulletins en vue du dépouillement centralisé. 4 Ces opérations sont publiques. 5 Le service des votations et élections peut nommer un délégué pour assister la présidence. 6 Le Conseil d’Etat fixe par voie réglementaire la procédure du dépouillement.
+1 Après la clôture du scrutin, les jurés électoraux procèdent à l'ouverture des urnes. 2 Pour les votations, les jurés procèdent au dépouillement des bulletins des électeurs s’étant rendus au local de vote. 3 Pour les élections, les jurés procèdent, en vue du dépouillement centralisé, au tri des bulletins des électeurs s’étant rendus au local de vote. (56) 4 Ces opérations sont publiques. 5 Le service des votations et élections peut nommer un délégué pour assister la présidence. 6 Le Conseil d’Etat fixe par voie réglementaire la procédure du dépouillement.
 
 #### Art. 67(46) Dépouillement anticipé des votations <a id="art-67"></a>
 
@@ -1107,7 +1107,7 @@ Modifications :
 
 25\. n.t. : 72 05.10.2001 01.03.2002
 
-26\. n. : (d. : 30/2-3 >> 30/5-6) 30/2-4; n.t. : 30/1 29.11.2001 01.02.2002
+26\. n. : (d. : 30/2-3 >> 30/5-6) 30/2-4; 29.11.2001 01.02.2002 n.t. : 30/1
 
 27\. n.t. : 117/1 25.01.2002 23.03.2002
 
@@ -1166,3 +1166,5 @@ Modifications :
 54\. n.t. : 119/2 21.03.2013 18.05.2013
 
 55\. n.t. : 24/6 21.03.2013 01.06.2013
+
+56\. n.t. : 66/3 28.06.2013 28.09.2013
