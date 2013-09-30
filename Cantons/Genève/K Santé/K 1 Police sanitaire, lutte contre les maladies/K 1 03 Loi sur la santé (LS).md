@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2013-01-01"
+version_date: "2013-10-01"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -87,7 +87,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 12 Autorité supérieure de levée du secret professionnel <a id="art-12"></a>
 
-1 Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ci-après : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse. 2 Elle est composée de 3 membres dont un médecin de l’Institut universitaire de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé et un représentant d’organisations se vouant statutairement à la défense des droits des patients. 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux. 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président peut statuer à titre provisionnel. 5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès de la chambre administrative de la Cour de justice(8). 6 Cette commission du secret professionnel est rattachée administrativement au département. 7 Elle exerce en toute indépendance les compétences que la présente loi lui confère.
+1 Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ci-après : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse. 2 Elle est composée de 3 membres dont un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé et un représentant d’organisations se vouant statutairement à la défense des droits des patients.(12) 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux. 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président peut statuer à titre provisionnel. 5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès de la chambre administrative de la Cour de justice(8). 6 Cette commission du secret professionnel est rattachée administrativement au département. 7 Elle exerce en toute indépendance les compétences que la présente loi lui confère.
 
 ### Art. 13 Communes <a id="art-13"></a>
 
@@ -366,11 +366,11 @@ Avant de procéder à toute intervention sur une personne incapable de discernem
 
 #### Art. 68 Constatation de la mort <a id="art-68"></a>
 
-1 Le permis d’inhumation et d’incinération d’une personne décédée ne peut être délivré que sur la base d’un certificat de décès établi par un médecin. 2 En cas de mort suspecte, violente ou sur la voie publique et en cas de mort par maladie transmissible présentant un risque grave de santé publique, le médecin concerné doit refuser le certificat de décès. Il délivre alors un simple constat de décès et avise les autorités compétentes pour procéder à la levée de corps.
+1 La confirmation de l'annonce d'un décès par l'arrondissement de l'état civil ne peut être délivrée que sur la base d'un certificat de décès original établi par un médecin. (12) 2 En cas de mort suspecte, violente ou sur la voie publique et en cas de mort par maladie transmissible présentant un risque grave de santé publique, le médecin concerné doit refuser le certificat de décès. Il délivre alors un simple constat de décès et avise les autorités compétentes pour procéder à la levée de corps.
 
-#### Art. 69 Sort du cadavre et sépulture <a id="art-69"></a>
+#### Art. 69(12) Sort du cadavre et sépulture <a id="art-69"></a>
 
-Le Conseil d’Etat fixe les conditions de levée de corps, d’octroi du permis d’inhumation et d’incinération, de transport, d’inhumation et d’exhumation des cadavres ainsi que les interventions qui peuvent être pratiquées sur eux. Il fixe également les conditions auxquelles une personne peut faire don de son corps à la science, à des fins d’enseignement ou de recherche.
+1 Les autorisations d'incinérer, de transporter ou d'exhumer un corps sont délivrées conformément aux dispositions de la loi sur les cimetières, du 20 septembre 1876, et de son règlement d'exécution. 2 Le Conseil d'Etat fixe les conditions de levée de corps ainsi que les interventions qui peuvent être pratiquées sur des cadavres. Il fixe également les conditions auxquelles une personne peut faire don de son corps à la science, à des fins d'enseignement ou de recherche.
 
 #### Art. 70 Autopsie <a id="art-70"></a>
 
@@ -695,7 +695,7 @@ Professionnels de la santé 1 En cas de violation des dispositions de la présen
 - c) le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre définitif, pour tout ou partie du champ d’activité;
 - d) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 5 000 F.
 
-2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a ou d. Institutions de santé 3 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des institutions de santé sont les suivantes :
+2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a ou d. 3 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des institutions de santé sont les suivantes :
 
 - a) la commission de surveillance, s’agissant des avertissements, des blâmes et des amendes jusqu’à 50 000 F;
 - b) le département, s’agissant de la limitation ou du retrait de l’autorisation d’exploitation, de la limitation ou du retrait des autorisations en matière de produits thérapeutiques;
@@ -829,3 +829,4 @@ n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 1
 | 9. n.t. : 134/4 | 27.05.2011 | 27.09.2011 |
 | 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 28/3 | 23.09.2011 | 01.01.2012 |
 | 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 51/2, 59, 67 | 12.10.2012 | 01.01.2013 |
+| 12. n.t. : 12/2, 68/1, 69 | 26.04.2013 | 01.10.2013 |

@@ -4,7 +4,7 @@ nr: "E 1 13"
 title: "Loi sur l’état civil"
 short: "LEC"
 link: "https://www.lexfind.ch/fe/de/tol/30948"
-version_date: "2013-01-01"
+version_date: "2013-10-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -51,8 +51,7 @@ La compétence attribuée au Conseil d'Etat par l'article 234, alinéa 1, lettre
 Le département est l’autorité compétente dans les cas suivants :
 
 - a) demande de rectification (art. 50, al. 2, ordonnance fédérale); (9)
-- b) autorisation d’inhumation, d’incinération ou de transport d’un corps avant l’inscription du décès (art. 86, al. 2, ordonnance fédérale);
-- c) communication des changements de bourgeoisie et de nom (art. 131, ordonnance fédérale).
+- b) communication des changements de bourgeoisie et de nom (art. 131, ordonnance fédérale). (15)
 
 ### Art. 8(3) Autorité de police <a id="art-8"></a>
 
@@ -128,3 +127,4 @@ n.t. : 2°cons., 5, 7-9, 12, 14-15; a. : 3/2
 | 12. n.t. : 6 | 28.11.2010 | 01.01.2011 |
 | 13. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note)) | 03.09.2012 | 03.09.2012 |
 | 14. n.t. : 6 | 11.10.2012 | 01.01.2013 |
+| 15. a. : 7/b (d. : 7/c >> 7/b) | 26.04.2013 | 01.10.2013 |
