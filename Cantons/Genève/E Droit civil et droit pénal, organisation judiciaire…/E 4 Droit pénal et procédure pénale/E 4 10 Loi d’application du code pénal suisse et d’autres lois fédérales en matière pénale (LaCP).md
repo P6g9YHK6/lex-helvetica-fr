@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2013-06-03"
+version_date: "2013-10-01"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -250,7 +250,7 @@ Tout fonctionnaire de police est habilité à entendre des témoins sur mandat d
 
 Revêtent la qualité d’experts officiels (art. 183, al. 2, CPP) :
 
-- a) les spécialistes rattachés à l’institut universitaire de médecine légale;
+- a) les spécialistes rattachés au Centre universitaire romand de médecine légale; (6)
 - b) les spécialistes travaillant au sein d’un laboratoire reconnu par l’autorité compétente pour effectuer les analyses médicolégales du sang et des urines;
 - c) les experts reconnus par l’autorité compétente pour apprécier les résultats de l’analyse du sang et des urines;
 - d) les spécialistes travaillant au sein d’un laboratoire désigné par l’autorité compétente comme étant habilité à procéder à des analyses de l’ADN;
@@ -415,7 +415,7 @@ Les infractions prévues par la législation genevoise et commises par un mineur
 
 ### Art. 49 Frais d’exécution <a id="art-49"></a>
 
-1 L’office de l’enfance et de la jeunesse(6) fixe la participation des parents du prévenu mineur aux frais des mesures de protection et de l’observation (art. 45, al. 5, PPMin). 2 Il décide si et dans quelle mesure le prévenu mineur disposant d’un revenu régulier de par son travail ou d’une fortune doit participer aux frais d’exécution (art. 45, al. 6, PPMin). 3 La loi sur la procédure administrative, du 12 septembre 1985, s’applique.
+1 L’office de l’enfance et de la jeunesse(7) fixe la participation des parents du prévenu mineur aux frais des mesures de protection et de l’observation (art. 45, al. 5, PPMin). 2 Il décide si et dans quelle mesure le prévenu mineur disposant d’un revenu régulier de par son travail ou d’une fortune doit participer aux frais d’exécution (art. 45, al. 6, PPMin). 3 La loi sur la procédure administrative, du 12 septembre 1985, s’applique.
 
 ## Titre VI Application de la loi fédérale sur le droit pénal administratif (DPA)
 
@@ -760,4 +760,5 @@ n.t. : 42, 79/3, 80/3, 83, 85; a. : 3/ze, 11/5
 | 3. n.t. : 3/j | 11.10.2012 | 01.01.2013 |
 | 4. n. : 10A | 21.02.2013 | 01.06.2013 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (4/3b, 4/4) | 04.03.2013 | 04.03.2013 |
-| 6. n.t. : rectification selon 7C/1, B 2 05 (49/1) | 03.06.2013 | 03.06.2013 |
+| 6. n.t. : 25/a | 26.04.2013 | 01.10.2013 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (49/1) | 03.06.2013 | 03.06.2013 |
