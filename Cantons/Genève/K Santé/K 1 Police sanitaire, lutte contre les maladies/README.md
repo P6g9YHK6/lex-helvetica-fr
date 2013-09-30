@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2013-01-01 |
+| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2013-10-01 |
 | [K 1 03.04](K%201%2003.04%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20d%C3%A9partement%20des%20affaires%20r%C3%A9gionales%E2%80%A6%20%28REmDARES%29.md) | Règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé et ses services | REmDARES | 2006-09-01 | 2012-08-01 |
 | [K 1 06](K%201%2006%20Loi%20sur%20le%20r%C3%A9seau%20de%20soins%20et%20le%20maintien%20%C3%A0%20domicile%20%28LSDom%29.md) | Loi sur le réseau de soins et le maintien à domicile | LSDom | 2010-02-01 | 2012-01-01 |
 | [K 1 06.01](K%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20r%C3%A9seau%20de%20soins%20et%20le%20maintien%20%C3%A0%20domicile%20%28RSDom%29.md) | Règlement d'application de la loi sur le réseau de soins et le maintien à domicile | RSDom | 2010-02-01 | 2013-01-01 |
@@ -36,10 +36,10 @@
 | [K 1 37](K%201%2037%20Convention%20intercantonale%20relative%20aux%20institutions%20sociales%20%28CIIS%29.md) | Convention intercantonale relative aux institutions sociales | CIIS | 2008-01-01 | 2008-01-01 |
 | [K 1 37.0](K%201%2037.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20intercantonale%20relative%E2%80%A6%20%28L-CIIS%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative aux institutions sociales | L-CIIS | 2007-11-20 | 2010-05-15 |
 | [K 1 37.01](K%201%2037.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20convention%20intercantonale%20relative%20aux%20institutions%20sociales%20%28RaCIIS%29.md) | Règlement d'exécution de la convention intercantonale relative aux institutions sociales | RaCIIS | 2008-02-14 | 2013-05-01 |
-| [K 1 55.04](K%201%2055.04%20R%C3%A8glement%20de%20l%E2%80%99Institut%20universitaire%20de%20m%C3%A9decine%20l%C3%A9gale%20%28RIUML%29.md) | Règlement de l’Institut universitaire de médecine légale | RIUML | 1999-01-01 | 2012-09-03 |
-| [K 1 55.08](K%201%2055.08%20R%C3%A8glement%20sur%20le%20sort%20du%20cadavre%20et%20la%20s%C3%A9pulture%20%28RS%C3%A9p%29.md) | Règlement sur le sort du cadavre et la sépulture | RSép | 2006-09-01 | 2012-09-03 |
-| [K 1 65](K%201%2065%20Loi%20sur%20les%20cimeti%C3%A8res%20%28LCim%29.md) | Loi sur les cimetières | LCim | 1999-03-20 | 2012-09-03 |
-| [K 1 65.01](K%201%2065.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20cimeti%C3%A8res%20%28RCim%29.md) | Règlement d’exécution de la loi sur les cimetières | RCim | 2005-02-03 | 2012-09-03 |
+| [K 1 55.04](K%201%2055.04%20R%C3%A8glement%20du%20Centre%20universitaire%20romand%20de%20m%C3%A9decine%20l%C3%A9gale%2C%20site%20de%20Gen%C3%A8ve%20%28RCURML%29.md) | Règlement du Centre universitaire romand de médecine légale, site de Genève | RCURML | 1999-01-01 | 2013-10-01 |
+| [K 1 55.08](K%201%2055.08%20R%C3%A8glement%20sur%20le%20sort%20du%20cadavre%20et%20la%20s%C3%A9pulture%20%28RS%C3%A9p%29.md) | Règlement sur le sort du cadavre et la sépulture | RSép | 2006-09-01 | 2013-10-01 |
+| [K 1 65](K%201%2065%20Loi%20sur%20les%20cimeti%C3%A8res%20%28LCim%29.md) | Loi sur les cimetières | LCim | 1999-03-20 | 2013-10-01 |
+| [K 1 65.01](K%201%2065.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20cimeti%C3%A8res%20%28RCim%29.md) | Règlement d’exécution de la loi sur les cimetières | RCim | 2005-02-03 | 2013-10-01 |
 | [K 1 70](K%201%2070%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20l%E2%80%99environnement%20%28LaLPE%29.md) | Loi d’application de la loi fédérale sur la protection de l’environnement | LaLPE | 2002-03-01 | 2012-11-07 |
 | [K 1 70.03](K%201%2070.03%20R%C3%A8glement%20du%20comit%C3%A9%20interd%C3%A9partemental%20de%20coordination%20%28RCIC%29.md) | Règlement du comité interdépartemental de coordination | RCIC | 1999-05-20 | 2010-05-18 |
 | [K 1 70.04](K%201%2070.04%20R%C3%A8glement%20du%20conseil%20du%20d%C3%A9veloppement%20durable%20%28RCDD%29.md) | Règlement du conseil du développement durable | RCDD | 2002-07-04 | 2010-06-01 |
