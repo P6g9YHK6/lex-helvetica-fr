@@ -3,8 +3,8 @@ sr: "455"
 title: "Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)"
 short: "LPA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20130101/fr"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20131001/fr"
+version_date: "2013-10-01"
 type: "Loi fédérale"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPA)
 
-du 16 décembre 2005 (Etat le 1<sup>er</sup> janvier 2013)
+du 16 décembre 2005 (Etat le 1<sup>er</sup> octobre 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -166,12 +166,13 @@ Régimes de l’autorisation et de l’annonce
 
 #### Art. 14 Conditions, restrictions et interdictions[^art_14-1] <a id="art-14"></a>
 
-<sup>1</sup> Pour des raisons relevant de la protection des animaux et de la conservation des espèces, le Conseil fédéral peut subordonner à certaines conditions l’importation, l’exportation et le transit d’animaux et de produits d’origine animale, les limiter ou les interdire. L’importation de viande kascher et de viande halal pour assurer un approvisionnement suffisant des communautés juive et musulmane en viande de ce type est réservée. Le droit d’importer et le droit de se procurer de la viande kascher ou halal sont réservés aux membres de ces communautés ainsi qu’aux personnes morales et aux sociétés de personnes qui leur sont affiliées.
+<sup>1</sup> Le Conseil fédéral peut, pour des raisons relevant de la protection des animaux, soumettre l’importation, le transit et l’exportation d’animaux et de produits d’origine animale à certaines conditions, les limiter ou les interdire.[^art_14-2] L’importation de viande kascher et de viande halal pour assurer un approvisionnement suffisant des communautés juive et musulmane en viande de ce type est réservée. Le droit d’importer et le droit de se procurer de la viande kascher ou halal sont réservés aux membres de ces communautés ainsi qu’aux personnes morales et aux sociétés de personnes qui leur sont affiliées.
 
-<sup>2</sup> L’importation, le transit, l’exportation et le commerce de peaux de chat ou de chien et de produits fabriqués à partir de telles peaux sont interdits.[^art_14-2]
+<sup>2</sup> L’importation, le transit, l’exportation et le commerce de peaux de chat ou de chien et de produits fabriqués à partir de telles peaux sont interdits.[^art_14-3]
 
 [^art_14-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_14-2]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_14-2]: Nouvelle teneur selon le ch. 2 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).  
+[^art_14-3]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
 
 ### Section 4 Transports d’animaux
 
@@ -241,9 +242,9 @@ Les expériences qui peuvent causer aux animaux des douleurs, des maux ou des do
 
 [^art_20a-1]: Pas encore en vigueur.  
 
-#### Section 6a[^section_6a24-1]
+#### Section 6a[^section_6a25-1]
 
-[^section_6a24-1]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^section_6a25-1]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
 
 #### Système d’information dans le domaine de l’expérimentation animale
 
@@ -368,20 +369,18 @@ Droit de recours des autorités
 
 Infractions en matière de circulation d’animaux et de produits d’origine animale
 
-<sup>1</sup> Quiconque, intentionnellement, en violation de la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction[^art_27-2], importe, fait transiter ou exporte des animaux ou des produits d’origine animale mentionnés dans les annexes I à III de cette convention, ou en prend possession, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-amende au plus.
+<sup>1</sup> …
 
 <sup>2</sup> Quiconque, intentionnellement, contrevient à l’art. 14 soumettant à certaines conditions, limitant ou interdisant la circulation d’animaux ou de produits d’origine animale est puni d’une amende de 20 000 francs au plus. La tentative, la complicité et l’instigation sont punissables. Si l’auteur agit par négligence, il est puni de l’amende.
 
-[^art_27-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_27-2]: RS 0.453 
+[^art_27-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a. 
 
 ### Art. 28 Autres infractions <a id="art-28"></a>
 
 <sup>1</sup> Sous réserve de l’art. 26, est puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:[^art_28-1]
 
 - a. contrevient aux dispositions concernant la détention d’animaux;
-- b. contrevient aux dispositions concernant l’élevage ou la production d’animaux;
-- c. contrevient aux dispositions concernant la production, l’élevage, la détention, la commercialisation ou l’utilisation d’animaux génétiquement modifiés;
+- b. contrevient aux dispositions concernant l’élevage ou la production d’animaux; c. contrevient aux dispositions concernant la production, l’élevage, la détention, la commercialisation ou l’utilisation d’animaux génétiquement modifiés;
 - d. contrevient aux dispositions concernant le transport d’animaux;
 - e. contrevient aux dispositions concernant les interventions ou les expériences sur les animaux;
 - f. contrevient aux dispositions concernant l’abattage;
@@ -447,11 +446,11 @@ Poursuite pénale
 
 <sup>5</sup> L’exécution de la procédure d’autorisation visée à l’art. 7, al. 2, la surveillance de l’importation, du transit et de l’exportation d’animaux et de produits d’origine animale aux postes d’inspection frontaliers agréés et la surveillance de la circulation des animaux et des plantes d’espèces protégées en vertu de la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction[^art_32-4] incombent à la Confédération.[^art_32-5]
 
-[^art_32-1]: Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_32-1]: Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a. 
 [^art_32-2]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
 [^art_32-3]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
 [^art_32-4]: RS 0.453 
-[^art_32-5]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_32-5]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a. 
 
 #### Art. 32a[^art_32a-1] <a id="art-32a"></a>
 
@@ -565,7 +564,7 @@ La castration chirurgicale des porcelets sans anesthésie est interdite à compt
 
 Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs, jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^art_45-1], les voies de droit sont réglées comme suit: la commission de recours du Département fédéral de l’économie statue sur les recours contre les décisions de l’OVF.
 
-[^art_45-1]: RS 173.32. Cette loi est entrée en vigueur le 1er janv. 2007 
+[^art_45-1]: RS 173.32. Cette loi est entrée en vigueur le 1er janv. 2007. 
 
 #### Art. 45a[^art_45a-1] <a id="art-45a"></a>
 
@@ -573,34 +572,11 @@ Disposition de coordination
 
 Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les espèces protégées[^art_45a-2] ou la modification du 15 juin 2012 de la LPA entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, les art. 27, al. 1, 31 et 32, al. 5, LPA sont modifiés comme suit:
 
+…[^art_45a-3]
+
 [^art_45a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
 [^art_45a-2]: FF 2012 3227 
-
-#### Art. 27, al. 1 <a id="art-27-2"></a>
-
-Abrogé
-
-#### Art. 31 Poursuite pénale <a id="art-31-2"></a>
-
-<sup>1</sup> La poursuite et le jugement des infractions sont du ressort des cantons.
-
-<sup>2</sup> L’OVF poursuit et juge les infractions visées à l’art. 27, al. 2, qui sont constatées lors de l’importation, du transit ou de l’exportation d’animaux ou de produits d’origine animale aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^art_31-8] ou à la loi du 12 juin 2009 sur la TVA[^art_31-9], l’Administration fédérale des douanes poursuit et juge les infractions.
-
-<sup>3</sup> En cas d’importation, de transit ou d’exportation d’animaux ou de produits d’origine animale en dehors des postes d’inspection frontaliers agréés, l’Administration fédérale des douanes poursuit et juge les infractions s’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.
-
-<sup>4</sup> Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^art_31-10], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 9 octobre 1992 sur les denrées alimentaires[^art_31-11], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^art_31-12], à la loi du 20 juin 1986 sur la chasse[^art_31-13] ou à la loi fédérale du 21 juin 1991 sur la pêche[^art_31-14] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.
-
-[^art_31-8]: RS 631.0 
-[^art_31-9]: RS 641.20 
-[^art_31-10]: FF 2012 3227 
-[^art_31-11]: RS 817.0 
-[^art_31-12]: RS 916.40 
-[^art_31-13]: RS 922.0 
-[^art_31-14]: RS 923.0 
-
-#### Art. 32, al. 5 <a id="art-32-2"></a>
-
-<sup>5</sup> L’exécution de la procédure d’autorisation visée à l’art. 7, al. 2, et la surveillance de l’importation, du transit et de l’exportation d’animaux et de produits d’origine animale aux postes d’inspection frontaliers agréés sont du ressort de la Confédération.
+[^art_45a-3]: Les mod. peuvent être consultées au RO 2012 6279). 
 
 ### Section 3 Référendum et entrée en vigueur
 
@@ -614,6 +590,6 @@ Abrogé
 
 [^art_46-1]: L’initiative populaire a été retirée (voir FF 2006 377). 
 
-Date de l’entrée en vigueur: 1er septembre 200870
+Date de l’entrée en vigueur: 1er septembre 200864
 
-<sup>70</sup> ACF du 23 avril 2008 
+<sup>64</sup> ACF du 23 avril 2008 
