@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -25,8 +25,7 @@
 | [451.51](451.51%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20accordant%20une%20aide%20financi%C3%A8re%20en%20faveur%20de%20la%20sauvegarde%20et%20de%20la%20gestion%20de%20paysages%E2%80%A6.md) | Arrêté fédéral accordant une aide financière en faveur de la sauvegarde et de la gestion de paysages ruraux traditionnels |  | 1991-08-01 | 2011-08-01 ([RO 2010 4999](https://fedlex.data.admin.ch/eli/oc/2010/706)) |
 | [453](453%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20des%20esp%C3%A8ces%20de%20faune%E2%80%A6%20%28Loi%20sur%20les%20esp%C3%A8ces%20prot%C3%A9g%C3%A9es%2C%20LCITES%29.md) | Loi fédérale du 16 mars 2012 sur la circulation des espèces de faune et de flore protégées (Loi sur les espèces protégées, LCITES) | LCITES | 2013-10-01 | 2013-10-01 ([RO 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
 | [453.0](453.0%20Ordonnance%20sur%20la%20circulation%20des%20esp%C3%A8ces%20de%20faune%20et%20de%20flore%20prot%C3%A9g%C3%A9es%20%28OCITES%29.md) | Ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de flore protégées (OCITES) | OCITES | 2013-10-01 | 2013-10-01 ([RO 2013 3111](https://fedlex.data.admin.ch/eli/oc/2013/601)) |
-| [453.1](453.1%20Ordonnance%20du%20DFI%20sur%20les%20contr%C3%B4les%20%C3%A0%20effectuer%20en%20vertu%E2%80%A6%20%28Ordonnance%20sur%20les%20contr%C3%B4les%20CITES%29.md) | Ordonnance du DFI du 16 mai 2007 sur les contrôles à effectuer en vertu de la Convention sur la conservation des espèces (Ordonnance sur les contrôles CITES) |  | 2007-07-01 | 2013-09-01 ([RO 2013 2689](https://fedlex.data.admin.ch/eli/oc/2013/547)) |
-| [453.3](453.3%20Ordonnance%20concernant%20l%27agr%C3%A9ment%20d%27institutions%20scientifiques%20au%20titre%20de%20la%20Convention%E2%80%A6.md) | Ordonnance du 20 octobre 1980 concernant l'agrément d'institutions scientifiques au titre de la Convention sur la conservation des espèces |  | 1981-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [453.1](453.1%20Ordonnance%20du%20DFI%20sur%20le%20contr%C3%B4le%20de%20la%20circulation%20des%20esp%C3%A8ces%E2%80%A6%20%28Ordonnance%20sur%20les%20contr%C3%B4les%20CITES%29.md) | Ordonnance du DFI du 4 septembre 2013 sur le contrôle de la circulation des espèces de faune et de flore protégées (Ordonnance sur les contrôles CITES) |  | 2013-10-01 | 2013-10-01 ([RO 2013 3137](https://fedlex.data.admin.ch/eli/oc/2013/602)) |
 | [454](454%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20Parc%20national%20suisse%20dans%20le%20canton%20des%20Grisons%20%28Loi%20sur%20le%20Parc%20national%29.md) | Loi fédérale du 19 décembre 1980 sur le Parc national suisse dans le canton des Grisons (Loi sur le Parc national) |  | 1981-04-15 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [455](455%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LPA%29.md) | Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA) | LPA | 2008-09-01 | 2013-10-01 ([RO 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
 | [455.1](455.1%20Ordonnance%20sur%20la%20protection%20des%20animaux%20%28OPAn%29.md) | Ordonnance du 23 avril 2008 sur la protection des animaux (OPAn) | OPAn | 2008-09-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
