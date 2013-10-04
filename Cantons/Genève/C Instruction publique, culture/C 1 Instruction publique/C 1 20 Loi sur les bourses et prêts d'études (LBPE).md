@@ -4,7 +4,7 @@ nr: "C 1 20"
 title: "Loi sur les bourses et prêts d'études"
 short: "LBPE"
 link: "https://www.lexfind.ch/fe/de/tol/31007"
-version_date: "2013-09-09"
+version_date: "2013-10-05"
 type: "Loi"
 in_force_since: "2004-08-24"
 source_format: "pdf"
@@ -85,7 +85,7 @@ Des bourses et prêts peuvent être octroyés aux personnes qui remplissent les 
 1 Peuvent donner droit à des bourses :
 
 - a) les classes de préparation aux études du degré secondaire II et du degré tertiaire (y compris les programmes passerelles et les solutions transitoires);
-- b) les formations initiales (secondaire II) : 1° les formations générales menant au certificat de culture générale, à la maturité spécialisée et à la maturité gymnasiale, 2° les formations professionnelles menant à l'attestation fédérale en 2 ans, au certificat fédéral de capacité, à la maturité professionnelle fédérale;
+- b) les formations initiales (secondaire II) : 1° les formations menant à la maturité spécialisée (école de culture générale) et à la maturité gymnasiale, (1) 2° les formations professionnelles menant à l'attestation fédérale en 2 ans, au certificat fédéral de capacité, à la maturité professionnelle fédérale;
 - c) la formation professionnelle supérieure non universitaire (tertiaire B) : 1° les formations dispensées par les écoles supérieures menant à un diplôme supérieur reconnu par la Confédération (ES), 2° les formations préparant aux examens professionnels fédéraux et examens professionnels fédéraux supérieurs;
 - d) la formation professionnelle supérieure universitaire (tertiaire A) : 1° les formations dispensées par les universités et les écoles polytechniques fédérales aboutissant à un baccalauréat, 2° les formations dispensées par les hautes écoles spécialisées (HES) aboutissant à un baccalauréat;
 - e) la reconversion rendue nécessaire par la conjoncture économique ou pour des raisons de santé, pour autant qu'elle ne soit pas financée par une assurance sociale.
@@ -94,7 +94,7 @@ Des bourses et prêts peuvent être octroyés aux personnes qui remplissent les 
 
 - a) la deuxième formation initiale de niveau secondaire II;
 - b) les deuxièmes formations de niveau HES et universitaire aboutissant à un baccalauréat;
-- c) les études menant à la maîtrise;
+- c) les études menant à la première maîtrise;(1)
 - d) les études pour lesquelles les frais de formation dépassent largement les frais reconnus;
 - e) les formations de niveau secondaire II ou tertiaire lorsque la personne en formation n'a pas droit à une bourse.
 
@@ -113,7 +113,7 @@ Des bourses et prêts peuvent être octroyés aux personnes qui remplissent les 
 
 - a) les établissements de formation publics en Suisse et à l'étranger;
 - b) les entreprises publiques ou privées en Suisse qui sont autorisées à former des apprentis;
-- c) les établissements de formation privés sans but lucratif qui offrent des cours dans le cadre de professions ou de formations reconnues au plan fédéral, intercantonal ou cantonal, s'ils sont au bénéfice d'une autorisation.
+- c) les établissements de formation privés qui offrent des cours dans le cadre de professions ou de formations reconnues au plan fédéral, intercantonal ou cantonal, s'ils sont au bénéfice d'une autorisation.(1)
 
 2 Les établissements de formation ne sont reconnus que s'ils délivrent un diplôme reconnu par le canton ou la Confédération. 3 Sur proposition du département de l'instruction publique, de la culture et du sport, le Conseil d'Etat peut reconnaître d'autres établissements de formation, pour autant qu'ils puissent justifier d'une qualité de formation équivalente.
 
@@ -160,7 +160,7 @@ Une personne âgée de plus de 35 ans révolus au début de la formation ne peut
 
 ### Art. 18 Principe d'octroi des bourses et des prêts <a id="art-18"></a>
 
-1 Si les revenus de la personne en formation, de ses parents (père et mère), de son conjoint ou partenaire enregistré et des autres personnes qui sont tenus légalement au financement de la formation, ainsi que les prestations fournies par des tiers ne suffisent pas à couvrir les frais de formation, le canton finance, sur demande, les besoins reconnus par le biais de bourses ou de prêts. 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. 3 Les revenus des parents sont pris en compte partiellement lorsque la personne en formation a atteint l'âge de 25 ans révolus et a achevé une première formation ou si la personne en formation a exercé une activité lucrative à plein temps pendant 4 ans. La part des revenus des parents est déterminée dans le règlement d'application édicté par le Conseil d'Etat (ci‑après : règlement). 4 L'assistance apportée à des proches faisant ménage commun avec la personne en formation est considérée comme une activité lucrative.
+1 Si les revenus de la personne en formation, de ses parents (père et mère), de son conjoint ou partenaire enregistré et des autres personnes qui sont tenus légalement au financement de la formation, ainsi que les prestations fournies par des tiers ne suffisent pas à couvrir les frais de formation, le canton finance, sur demande, les besoins reconnus par le biais de bourses ou de prêts. 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. 3 Les revenus des parents sont pris en compte partiellement lorsque la personne en formation a atteint l'âge de 25 ans révolus et a achevé une première formation ou si la personne en formation a exercé une activité lucrative à plein temps pendant 4 ans. La part des revenus des parents est déterminée dans le règlement d'application édicté par le Conseil d'Etat (ci‑après : règlement). 4 Si l’un des parents est tenu de verser à la personne en formation une pension alimentaire fixée par décision judiciaire, aucun budget n’est établi pour le parent débiteur. (1) 5 L'assistance apportée à des proches faisant ménage commun avec la personne en formation est considérée comme une activité lucrative. (1)
 
 ### Art. 19 Principes de calcul des aides financières <a id="art-19"></a>
 
@@ -171,7 +171,7 @@ Une personne âgée de plus de 35 ans révolus au début de la formation ne peut
 1 Sont considérés comme frais résultant de l'entretien :
 
 - a) un montant de base défini par le règlement;
-- b) les frais de logement dans les limites des forfaits définis par le règlement;
+- b) les frais de logement dans les limites des forfaits majorés de 20% définis par le règlement; (1)
 - c) les primes d'assurance-maladie obligatoire dans les limites des forfaits définis par le règlement;
 - d) le supplément d'intégration par personne suivant une formation dans les limites des forfaits définis par le règlement;
 - e) les impôts cantonaux tels qu'ils figurent dans les bordereaux établis par l'administration fiscale cantonale;
@@ -213,7 +213,7 @@ Le règlement fixe les conditions de paiement des intérêts et les modalités d
 
 ### Art. 28 Voies de droit <a id="art-28"></a>
 
-1 Les décisions prises en application de la présente loi peuvent faire l’objet d’une réclamation écrite auprès du service, avec indication du motif et, s'il y a lieu, dépôt des pièces justificatives, dans un délai de 30 jours à compter de la notification. 2 Le service statue sur la réclamation dans les 30 jours dès son dépôt. 3 La décision sur réclamation rendue par le service peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (1) dans un délai de 30 jours, dès sa notification.
+1 Les décisions prises en application de la présente loi peuvent faire l’objet d’une réclamation écrite auprès du service, avec indication du motif et, s'il y a lieu, dépôt des pièces justificatives, dans un délai de 30 jours à compter de la notification. 2 Le service statue sur la réclamation dans les 30 jours dès son dépôt. 3 La décision sur réclamation rendue par le service peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (2) dans un délai de 30 jours, dès sa notification.
 
 ### Art. 29 Sanctions pénales <a id="art-29"></a>
 
@@ -222,7 +222,7 @@ Le règlement fixe les conditions de paiement des intérêts et les modalités d
 - a) étant astreint à donner des renseignements, en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
 - b) par des renseignements faux ou incomplets ou de toute autre manière aura obtenu, pour lui-même ou pour autrui, une prestation indue.
 
-2 Le département de l’instruction publique, de la culture et du sport prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007 (1), s'applique.
+2 Le département de l’instruction publique, de la culture et du sport prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007 (2), s'applique.
 
 ## Chapitre VI Dispositions finales et transitoires
 
@@ -259,5 +259,10 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 Modifications :
 
-| 1. n.t. : rectification selon 7C/1, B 2 05 (28/3, 29/3) | 09.09.2013 | 09.09.2013 |
+| 1. n. : (d. : 18/4 >> 18/5) 18/4; | 28.06.2013 | 05.10.2013 |
+|---|---|---|
+
+n.t. : 11/1b 1°, 11/2c, 12/1c, 20/1b
+
+| 2. n.t. : rectification selon 7C/1, B 2 05 (28/3, 29/3) | 09.09.2013 | 09.09.2013 |
 |---|---|---|
