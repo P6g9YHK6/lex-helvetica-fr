@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 63](https://img.shields.io/badge/Actes-63-A3261F)
+![Actes: 64](https://img.shields.io/badge/Actes-64-A3261F)
 
 ## Actes
 
@@ -71,3 +71,4 @@
 | [0.362.380.054](0.362.380.054%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 16 août 2012 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 977/2011 modifiant le code des visas (Développement de l'acquis Schengen) |  | 2012-08-16 | 2012-08-16 ([RO 2012 4565](https://fedlex.data.admin.ch/eli/oc/2012/548)) |
 | [0.362.380.055](0.362.380.055%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 20 juin 2013 entre la Suisse et l'Union européenne concernant la reprise de la décision n<sup>o</sup> 259/2013/UE modifiant la décision n<sup>o</sup> 574/2007/CE portant création du Fonds européen pour les frontières extérieures en vue d'augmenter le taux de cofinancement pour les États membres menacés quant à leur stabilité financière (Développement de l'acquis Schengen) |  | 2013-06-20 | 2013-06-20 ([RO 2013 2161](https://fedlex.data.admin.ch/eli/oc/2013/461)) |
 | [0.362.380.056](0.362.380.056%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 21 août 2013 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 610/2013 modifiant le code frontières Schengen (règlement [CE] n<sup>o</sup> 562/2006), la convention d'application de l'accord de Schengen ainsi que les règlements (CE) n<sup>o</sup> 1683/95, (CE) n<sup>o</sup> 539/2001, (CE) n<sup>o</sup> 767/2008 et (CE) n<sup>o</sup> 810/2009 (Développement de l'acquis Schengen) |  | 2013-08-21 | 2013-08-21 ([RO 2013 2827](https://fedlex.data.admin.ch/eli/oc/2013/582)) |
+| [0.362.380.057](0.362.380.057%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 31 octobre 2013 entre la Suisse et l'Union européenne concernant la reprise de la décision d'exécution 2013/493/UE déterminant la troisième et dernière série de régions pour le début des activités du système d'information sur les visas (VIS) (Développement de l'acquis Schengen) |  | 2013-10-31 | 2013-10-31 ([RO 2013 4029](https://fedlex.data.admin.ch/eli/oc/2013/736)) |
