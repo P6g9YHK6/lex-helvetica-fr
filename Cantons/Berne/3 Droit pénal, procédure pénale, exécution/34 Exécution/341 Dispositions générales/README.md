@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [341.1](341.1%20Loi%20sur%20l%27ex%C3%A9cution%20judiciaire%20%28LEJ%29.md) | Loi sur l'exécution judiciaire | LEJ | 2004-07-01 | 2013-01-01 |
+| [341.1](341.1%20Loi%20sur%20l%27ex%C3%A9cution%20des%20peines%20et%20mesures%20%28LEPM%29.md) | Loi sur l'exécution des peines et mesures | LEPM | 2004-07-01 | 2013-11-01 ([BE 18-074](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3263/pdf_file)) |
 | [341.11](341.11%20Ordonnance%20sur%20l%27ex%C3%A9cution%20des%20peines%20et%20mesures%20%28OEPM%29.md) | Ordonnance sur l'exécution des peines et mesures | OEPM | 2004-07-01 | 2013-01-01 |
 | [341.12](341.12%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20de%20peines%20privatives%20de%20libert%C3%A9%20sous%20forme%20des%20arr%C3%AAts%E2%80%A6%20%282005%29.md) | Ordonnance concernant l'exécution de peines privatives de liberté sous forme des arrêts domiciliaires sous surveillance électronique | Ordonnance sur les arrêts domiciliaires, OAD | 2005-09-01 | - |
 | [341.12](341.12%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20de%20peines%20privatives%20de%20libert%C3%A9%20sous%20forme%20des%20arr%C3%AAts%E2%80%A6.md) | Ordonnance concernant l'exécution de peines privatives de liberté sous forme des arrêts domiciliaires sous surveillance électronique | Ordonnance sur les arrêts domiciliaires, OAD | 2011-01-01 | 2011-01-01 |
