@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [432.211](432.211%20Ordonnance%20sur%20la%20Biblioth%C3%A8que%20nationale%20suisse%20%28Ordonnance%20sur%20la%20Biblioth%C3%A8que%20nationale%2C%20OBNS%29.md) | Ordonnance du 14 janvier 1998 sur la Bibliothèque nationale suisse (Ordonnance sur la Bibliothèque nationale, OBNS) | OBNS | 1998-02-01 | 2000-03-01 ([RO 2000 268](https://fedlex.data.admin.ch/eli/oc/2000/51)) |
 | [432.219](432.219%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20par%20la%20Biblioth%C3%A8que%20nationale%20suisse%20%28O%C3%A9m-BN%29.md) | Ordonnance du 31 janvier 2007 sur les émoluments perçus par la Bibliothèque nationale suisse (Oém-BN) | Oém-BN | 2007-03-01 | 2007-03-01 ([RO 2007 471](https://fedlex.data.admin.ch/eli/oc/2007/95)) |
 | [432.219.1](432.219.1%20Ordonnance%20du%20DFI%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20par%20la%20Biblioth%C3%A8que%20nationale%20suisse%20%28O%C3%A9m-DFI-BN%29.md) | Ordonnance du DFI du 17 janvier 2007 sur les émoluments perçus par la Bibliothèque nationale suisse (Oém-DFI-BN) | Oém-DFI-BN | 2007-03-01 | 2007-03-01 ([RO 2007 475](https://fedlex.data.admin.ch/eli/oc/2007/96)) |
+| [432.22](432.22%20Ordonnance%20sur%20la%20%C2%ABBiblioth%C3%A8que%20am%20Guisanplatz%C2%BB%20%28OBiG%29.md) | Ordonnance du 9 octobre 2013 sur la «Bibliothèque am Guisanplatz» (OBiG) | OBiG | 2013-11-01 | 2013-11-01 ([RO 2013 3377](https://fedlex.data.admin.ch/eli/oc/2013/641)) |
