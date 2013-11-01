@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2013-05-18"
+version_date: "2013-11-02"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -675,7 +675,7 @@ Le Ministère public est doté :
 
 ##### Art. 83 Dotation <a id="art-83"></a>
 
-1 Le Tribunal civil est doté de 25 postes de juge titulaire. (6) 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal civil. 3 30 juges assesseurs, soit 15 représentants des groupements de locataires et 15 représentants des bailleurs, sont rattachés au Tribunal des baux et loyers. 4 60 juges assesseurs, soit 30 représentants des groupements de locataires et 30 représentants des bailleurs, sont rattachés à la commission de conciliation en matière de baux et loyers.(6)
+1 Le Tribunal civil est doté de 25 postes de juge titulaire. (6) 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal civil. 3 36 juges assesseurs, soit 18 représentants des groupements de locataires et 18 représentants des bailleurs, sont rattachés au Tribunal des baux et loyers. (16) 4 60 juges assesseurs, soit 30 représentants des groupements de locataires et 30 représentants des bailleurs, sont rattachés à la commission de conciliation en matière de baux et loyers.(6)
 
 ##### Art. 84 Allocation des postes <a id="art-84"></a>
 
@@ -1179,3 +1179,4 @@ Modifications et commentaire :
 | 13. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) | 03.09.2012 03.09.2012 |
 | 14. n.t. : 4/a, 41/1k | 11.10.2012 01.01.2013 |
 | 15. n.t. : 76/b | 21.03.2013 18.05.2013 |
+| 16. n.t. : 83/3 | 22.09.2013 02.11.2013 |
