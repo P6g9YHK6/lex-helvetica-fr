@@ -4,7 +4,7 @@ nr: "L 1 50"
 title: "Loi sur le remembrement foncier urbain"
 short: "LRFU"
 link: "https://www.lexfind.ch/fe/de/tol/31562"
-version_date: "2012-09-03"
+version_date: "2013-11-11"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -189,7 +189,7 @@ Le projet de remembrement foncier doit comporter :
 
 ##### Art. 31 Approbation du projet <a id="art-31"></a>
 
-Par les propriétaires 1 A l’expiration du délai d’enquête publique, le département convoque les propriétaires en assemblée pour faire rapport sur les résultats de cette enquête. 2 Le plan de remembrement foncier est signé immédiatement par les propriétaires qui l’acceptent. 3 Les adhésions peuvent encore être reçues dans les 10 jours suivants. 4 A l’échéance de ce délai, le département procède au décompte des majorités conformément aux dispositions de l’article 6 et porte les résultats à la connaissance des propriétaires. 5 Les propriétaires peuvent en outre adhérer à l’ensemble du projet de remembrement; cette adhésion n’a pas d’autre conséquence que celle prévue à l’article 35, alinéa 3.
+Par les propriétaires 1 A l’expiration du délai d’enquête publique, le département convoque les propriétaires en assemblée pour faire rapport sur les résultats de cette enquête. 2 Le plan de remembrement foncier est signé immédiatement par les propriétaires qui l’acceptent. 3 Les adhésions peuvent encore être reçues dans les 10 jours suivants. 4 A l’échéance de ce délai, le département procède au décompte des majorités conformément aux dispositions de l’article 6 et porte les résultats à la connaissance des propriétaires. 5 Les propriétaires peuvent en outre adhérer à l’ensemble du projet de remembrement; cette adhésion n’a pas d’autre conséquence que celle prévue à l’article 35, alinéa 2 (15).
 
 ##### Art. 32 Par le Grand Conseil <a id="art-32"></a>
 
@@ -741,7 +741,7 @@ Modifications :
 
 2\. n.t. : 124/d, 126/g 09.10.1969 01.01.1970
 
-3\. n.t. : §2 de la section 2 du chap. II du 29.05.1970 21.06.1971 titre II; 39, 40-41, 42/1-2, 79/1-2, §2 de la section 3 du chap. III du titre III, 86, 87/1-3, 89
+3\. n.t. : §2 de la section 2 du chap. II du titre II; 39, 40-41, 42/1-2, 79/1-2, §2 de la section 3 du chap. III du titre III, 86, 87/1-3, 89 29.05.1970 21.06.1971
 
 4\. n.t. : 66/d, 79/1 30.04.1971 22.06.1971
 
@@ -764,3 +764,5 @@ Modifications :
 13\. n.t. : rectification selon 7C/1, B 2 05 (35/1) 15.05.2012 15.05.2012
 
 14\. n.t. : rectification selon 7C/1, B 2 05 (10/1) 03.09.2012 03.09.2012
+
+15\. n.t. : rectification selon 7C/1, B 2 05 (31/5) 11.11.2013 11.11.2013
