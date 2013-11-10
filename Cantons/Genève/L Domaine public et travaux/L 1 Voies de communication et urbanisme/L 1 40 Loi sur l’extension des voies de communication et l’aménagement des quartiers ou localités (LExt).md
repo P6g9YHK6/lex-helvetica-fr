@@ -4,7 +4,7 @@ nr: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 short: "LExt"
 link: "https://www.lexfind.ch/fe/de/tol/31245"
-version_date: "2013-01-01"
+version_date: "2013-11-11"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -224,7 +224,7 @@ Le département est chargé d’établir les plans localisés de quartier et d�
 
 ### Art. 35(28) Dispositions transitoires <a id="art-35"></a>
 
-1 L’article 3, alinéa 5, de la présente loi est également applicable aux plans localisés de quartier adoptés avant l’entrée en vigueur de la loi 8953. (32) 2 L’article 3, alinéa 5, de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(32) Modifications du 29 novembre 2002 3 La modification de l’article 15C survenue le 29 novembre 2002 n’est pas applicable aux plans d'utilisation du sol et leurs règlements adoptés avant cette date. (32)
+1 L’article 3, alinéa 5, de la présente loi est également applicable aux plans localisés de quartier adoptés avant l’entrée en vigueur de la loi 8953. (32) 2 L’article 3, alinéa 6(42), de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(32) Modifications du 29 novembre 2002 3 La modification de l’article 15C survenue le 29 novembre 2002 n’est pas applicable aux plans d'utilisation du sol et leurs règlements adoptés avant cette date. (32)
 
 ### Art. 36(6) <a id="art-36"></a>
 
@@ -318,3 +318,4 @@ n.t. : 3/3, 3/11-12
 | 40. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
 | 41. n.t. : 21/2 | 11.10.2012 | 01.01.2013 |
+| 42. n.t. : rectification selon 7C/1, B 2 05 (35/2) | 11.11.2013 | 11.11.2013 |
