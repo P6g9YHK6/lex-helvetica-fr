@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2013-03-04"
+version_date: "2013-11-11"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -146,7 +146,7 @@ Le Conseil d’Etat édicte, par voie réglementaire, les dispositions d’exéc
 
 ## Art. 12(20) Disposition transitoire <a id="art-12"></a>
 
-1 L’article 3, alinéa 5, de la présente loi est également applicable aux plans localisés de quartier adoptés avant l’entrée en vigueur de la loi 8953. (24) 2 L’article 3, alinéa 5, de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(24) 3 Dans les zones de développement 2 et 3, la surélévation d’immeubles en vue de permettre la construction de logements supplémentaires, en application des normes introduites le 22 février 2008 dans la loi sur les constructions et les installations diverses, du 14 avril 1988, est également constitutive d’un motif d’intérêt général justifiant que le projet de construction s'écarte d’un plan localisé de quartier adopté avant le 24 novembre 2009.(27)
+1 L’article 3, alinéa 5, de la présente loi est également applicable aux plans localisés de quartier adoptés avant l’entrée en vigueur de la loi 8953. (24) 2 L’article 3, alinéa 6(35), de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(24) 3 Dans les zones de développement 2 et 3, la surélévation d’immeubles en vue de permettre la construction de logements supplémentaires, en application des normes introduites le 22 février 2008 dans la loi sur les constructions et les installations diverses, du 14 avril 1988, est également constitutive d’un motif d’intérêt général justifiant que le projet de construction s'écarte d’un plan localisé de quartier adopté avant le 24 novembre 2009.(27)
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -203,3 +203,4 @@ n.t. : (d. : 6/11 >> 6/13), 6/4-12
 | 32. n.t. : rectification selon 7C/1, B 2 05 (3/6) | 15.05.2012 | 15.05.2012 |
 | 33. n.t. : rectification selon 7C/1, B 2 05 (3/4, 3/7, 3/8, 3/10, 4A/5, 5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7) | 03.09.2012 | 03.09.2012 |
 | 34. n.t. : rectification selon 7C/1, B 2 05 (11/2) | 04.03.2013 | 04.03.2013 |
+| 35. n.t. : rectification selon 7C/1, B 2 05 (12/2) | 11.11.2013 | 11.11.2013 |
