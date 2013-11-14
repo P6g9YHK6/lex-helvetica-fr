@@ -2,8 +2,8 @@
 sr: "702"
 title: "Ordonnance du 22 août 2012 sur les résidences secondaires"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/556"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2012/556/20130515/fr"
-version_date: "2013-05-15"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2012/556/20131115/fr"
+version_date: "2013-11-15"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2012-08-22"
 in_force_since: "2013-01-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Ordonnance sur les résidences secondaires 
 
-du 22 août 2012 (Etat le 15    mai 2013)
+du 22 août 2012 (Etat le 15    novembre 2013)
 
 Le Conseil fédéral suisse,
 
@@ -103,7 +103,7 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 
 <sup>2</sup> Elle a effet jusqu’à l’entrée en vigueur de la législation d’exécution de l’art. 75b Cst. Annexe[^art_9-1] (art. 1, al. 2)
 
-[^art_9-1]: Mise à jour selon le ch. I de l’O de l’ARE du 2 mai 2013, en vigueur depuis le 15 mai 2013 (RO 2013 1257). 
+[^art_9-1]: Mise à jour selon le ch. I de l’O de l’ARE du 2 mai 2013 (RO 2013 1257) et du 18 oct. 2013, en vigueur depuis le 15 nov. 2013 (RO 2013 3549). 
 
 ## Communes entrant dans le champ d’application de l’ordonnance 
 
@@ -113,16 +113,13 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | BE | 435 | La Ferrière |
 | BE | 438 | Orvin |
 | BE | 440 | Plagne |
-| BE | 441 | Renan (BE) |
 | BE | 445 | Sonvilier |
 | BE | 447 | Vauffelin |
 | BE | 497 | Lüscherz |
 | BE | 502 | Vinelz |
 | BE | 561 | Adelboden |
 | BE | 563 | Frutigen |
-| BE | 564 | Kandergrund |
 | BE | 565 | Kandersteg |
-| BE | 566 | Krattigen |
 | BE | 567 | Reichenbach im Kandertal |
 | BE | 571 | Beatenberg |
 | BE | 573 | Brienz (BE) |
@@ -135,15 +132,14 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | BE | 582 | Iseltwald |
 | BE | 584 | Lauterbrunnen |
 | BE | 585 | Leissigen |
-| BE | 586 | Lütschental |
 | BE | 588 | Niederried bei Interlaken |
 | BE | 589 | Oberried am Brienzersee |
 | BE | 590 | Ringgenberg (BE) |
-| Canton | Node la commune | Nom de la commune |
 | BE | 591 | Saxeten |
 | BE | 592 | Schwanden bei Brienz |
 | BE | 683 | Champoz |
 | BE | 691 | Crémines |
+| Canton | Node la commune | Nom de la commune |
 | BE | 702 | Pontenet |
 | BE | 704 | Roches (BE) |
 | BE | 707 | Saules (BE) |
@@ -178,11 +174,11 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | UR | 1202 | Andermatt |
 | UR | 1204 | Bauen |
 | UR | 1208 | Göschenen |
-| Canton | Node la commune | Nom de la commune |
 | UR | 1209 | Gurtnellen |
 | UR | 1210 | Hospental |
 | UR | 1211 | Isenthal |
 | UR | 1212 | Realp |
+| Canton | Node la commune | Nom de la commune |
 | UR | 1215 | Seelisberg |
 | UR | 1216 | Silenen |
 | UR | 1218 | Spiringen |
@@ -211,32 +207,24 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | FR | 2135 | Gruyères |
 | FR | 2137 | Hauteville |
 | FR | 2138 | Jaun |
-| FR | 2149 | La Roche |
-| FR | 2281 | Haut-Vully |
 | FR | 2299 | Planfayon |
 | SO | 2423 | Gänsbrunnen |
 | BL | 2790 | Roggenburg |
 | BL | 2889 | Lauwil |
-| Canton | Node la commune | Nom de la commune |
-| SH | 2936 | Merishausen |
 | AR | 3002 | Hundwil |
 | AR | 3003 | Schönengrund |
 | AR | 3025 | Trogen |
 | AR | 3035 | Reute (AR) |
-| AR | 3036 | Wald (AR) |
 | AR | 3037 | Walzenhausen |
 | SG | 3291 | Bad Ragaz |
+| Canton | Node la commune | Nom de la commune |
 | SG | 3292 | Flums |
 | SG | 3294 | Pfäfers |
 | SG | 3295 | Quarten |
 | SG | 3311 | Amden |
-| SG | 3314 | Rieden |
-| SG | 3333 | Goldingen |
-| SG | 3356 | Stein (SG) |
-| SG | 3358 | Nesslau-Krummenau |
 | SG | 3359 | Wildhaus-Alt St. Johann |
+| SG | 3360 | Nesslau |
 | SG | 3372 | Hemberg |
-| SG | 3373 | Krinau |
 | SG | 3378 | Neckertal |
 | GR | 3501 | Alvaschein |
 | GR | 3502 | Mon |
@@ -256,7 +244,6 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | GR | 3533 | Marmorera |
 | GR | 3534 | Mulegns |
 | GR | 3536 | Riom-Parsonz |
-| Canton | Node la commune | Nom de la commune |
 | GR | 3538 | Salouf |
 | GR | 3539 | Savognin |
 | GR | 3540 | Sur |
@@ -269,25 +256,16 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | GR | 3576 | Ladir |
 | GR | 3577 | Luven |
 | GR | 3578 | Pitasch |
+| Canton | Node la commune | Nom de la commune |
 | GR | 3579 | Riein |
 | GR | 3580 | Ruschein |
 | GR | 3581 | Sagogn |
 | GR | 3582 | Schluein |
 | GR | 3583 | Schnaus |
 | GR | 3584 | Sevgein |
-| GR | 3586 | Valendas |
-| GR | 3587 | Versam |
-| GR | 3592 | Cumbel |
 | GR | 3593 | Duvin |
-| GR | 3594 | Degen |
-| GR | 3595 | Lumbrein |
-| GR | 3596 | Morissen |
 | GR | 3598 | St. Martin |
-| GR | 3599 | Suraua |
 | GR | 3603 | Vals |
-| GR | 3604 | Vignogn |
-| GR | 3605 | Vella |
-| GR | 3606 | Vrin |
 | GR | 3611 | Andiast |
 | GR | 3612 | Obersaxen |
 | GR | 3613 | Pigniu |
@@ -295,15 +273,13 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | GR | 3615 | Siat |
 | GR | 3616 | Waltensburg/Vuorz |
 | GR | 3617 | Mundaun |
-| Canton | Node la commune | Nom de la commune |
-| GR | 3633 | Fürstenau |
-| GR | 3651 | Safien |
-| GR | 3652 | Tenna |
+| GR | 3618 | Lumnezia |
 | GR | 3661 | Cazis |
 | GR | 3662 | Flerden |
 | GR | 3669 | Tschappina |
 | GR | 3670 | Urmein |
 | GR | 3671 | Tomils |
+| GR | 3672 | Safiental |
 | GR | 3681 | Avers |
 | GR | 3691 | Hinterrhein |
 | GR | 3693 | Nufenen |
@@ -319,22 +295,21 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | GR | 3732 | Flims |
 | GR | 3733 | Tamins |
 | GR | 3734 | Trin |
+| Canton | Node la commune | Nom de la commune |
 | GR | 3741 | Ardez |
 | GR | 3742 | Guarda |
 | GR | 3743 | Lavin |
 | GR | 3744 | Susch |
 | GR | 3745 | Tarasp |
 | GR | 3746 | Zernez |
-| GR | 3751 | Ramosch |
 | GR | 3752 | Samnaun |
-| GR | 3753 | Tschlin |
 | GR | 3761 | Ftan |
 | GR | 3762 | Scuol |
 | GR | 3763 | Sent |
+| GR | 3764 | Valsot |
 | GR | 3781 | Bever |
 | GR | 3782 | Celerina/Schlarigna |
 | GR | 3783 | Madulain |
-| Canton | Node la commune | Nom de la commune |
 | GR | 3784 | Pontresina |
 | GR | 3785 | La Punt-Chamues-ch |
 | GR | 3786 | Samedan |
@@ -353,14 +328,13 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | GR | 3810 | Santa Maria in Calanca |
 | GR | 3811 | Selma |
 | GR | 3822 | Mesocco |
-| GR | 3823 | Soazza |
-| GR | 3831 | Cama |
 | GR | 3833 | Leggia |
 | GR | 3834 | Roveredo (GR) |
 | GR | 3835 | San Vittore |
 | GR | 3836 | Verdabbio |
 | GR | 3847 | Val Müstair |
 | GR | 3851 | Davos |
+| Canton | Node la commune | Nom de la commune |
 | GR | 3861 | Fideris |
 | GR | 3862 | Furna |
 | GR | 3871 | Klosters-Serneus |
@@ -371,13 +345,6 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | GR | 3893 | St. Antönien |
 | GR | 3911 | Churwalden |
 | GR | 3921 | Arosa |
-| GR | 3923 | Castiel |
-| GR | 3924 | Langwies |
-| Canton | Node la commune | Nom de la commune |
-| GR | 3925 | Lüen |
-| GR | 3927 | Molinis |
-| GR | 3929 | Peist |
-| GR | 3931 | St. Peter-Pagig |
 | GR | 3932 | Tschiertschen-Praden |
 | GR | 3961 | Grüsch |
 | GR | 3972 | Seewis im Prättigau |
@@ -392,7 +359,6 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | TI | 5007 | Gorduno |
 | TI | 5008 | Gudo |
 | TI | 5009 | Isone |
-| TI | 5010 | Lumino |
 | TI | 5012 | Moleno |
 | TI | 5013 | Monte Carasso |
 | TI | 5014 | Pianezzo |
@@ -407,17 +373,16 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | TI | 5071 | Dalpe |
 | TI | 5072 | Faido |
 | TI | 5073 | Giornico |
+| Canton | Node la commune | Nom de la commune |
 | TI | 5076 | Personico |
 | TI | 5077 | Pollegio |
 | TI | 5078 | Prato (Leventina) |
 | TI | 5079 | Quinto |
 | TI | 5081 | Sobrio |
-| Canton | Node la commune | Nom de la commune |
 | TI | 5091 | Ascona |
 | TI | 5095 | Brione (Verzasca) |
 | TI | 5096 | Brione sopra Minusio |
 | TI | 5097 | Brissago |
-| TI | 5099 | Cavigliano |
 | TI | 5102 | Corippo |
 | TI | 5105 | Frasco |
 | TI | 5108 | Gordola |
@@ -430,10 +395,7 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | TI | 5121 | Orselina |
 | TI | 5125 | Ronco sopra Ascona |
 | TI | 5129 | Sonogno |
-| TI | 5130 | Tegna |
-| TI | 5131 | Tenero-Contra |
 | TI | 5132 | Vergeletto |
-| TI | 5133 | Verscio |
 | TI | 5135 | Vogorno |
 | TI | 5136 | Onsernone |
 | TI | 5137 | Isorno |
@@ -443,42 +405,29 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | TI | 5146 | Astano |
 | TI | 5149 | Bedigliora |
 | TI | 5154 | Bissone |
-| TI | 5155 | Bogno |
 | TI | 5160 | Brusino Arsizio |
 | TI | 5161 | Cademario |
-| TI | 5170 | Carona |
 | TI | 5171 | Caslano |
-| TI | 5173 | Certara |
-| TI | 5174 | Cimadera |
 | TI | 5178 | Croglio |
-| Canton | Node la commune | Nom de la commune |
 | TI | 5195 | Maroggia |
 | TI | 5198 | Melide |
-| TI | 5199 | Mezzovico-Vira |
 | TI | 5200 | Miglieglia |
+| Canton | Node la commune | Nom de la commune |
 | TI | 5202 | Monteggio |
 | TI | 5203 | Morcote |
 | TI | 5206 | Neggio |
 | TI | 5207 | Novaggio |
-| TI | 5208 | Origlio |
-| TI | 5210 | Paradiso |
-| TI | 5212 | Ponte Capriasca |
 | TI | 5213 | Ponte Tresa |
 | TI | 5216 | Pura |
 | TI | 5219 | Rovio |
 | TI | 5222 | Sessa |
-| TI | 5224 | Sonvico |
 | TI | 5226 | Capriasca |
-| TI | 5229 | Valcolla |
 | TI | 5230 | Vernate |
 | TI | 5233 | Vico Morcote |
 | TI | 5236 | Collina d’Oro |
 | TI | 5237 | Alto Malcantone |
-| TI | 5238 | Monteceneri |
-| TI | 5255 | Meride |
 | TI | 5269 | Breggia |
 | TI | 5282 | Claro |
-| TI | 5284 | Iragna |
 | TI | 5304 | Bosco/Gurin |
 | TI | 5307 | Campo (Vallemaggia) |
 | TI | 5309 | Cerentino |
@@ -487,10 +436,10 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | TI | 5317 | Maggia |
 | TI | 5323 | Lavizzara |
 | TI | 5324 | Avegno Gordevio |
+| TI | 5396 | Terre di Pedemonte |
 | TI | 5397 | Centovalli |
 | TI | 5398 | Gambarogno |
 | VD | 5402 | Bex |
-| Canton | Node la commune | Nom de la commune |
 | VD | 5404 | Corbeyrier |
 | VD | 5405 | Gryon |
 | VD | 5406 | Lavey-Morcles |
@@ -501,8 +450,8 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | VD | 5429 | Longirod |
 | VD | 5434 | Saint-George |
 | VD | 5456 | Cudrefin |
-| VD | 5458 | Faoug |
 | VD | 5464 | Vully-les-Lacs |
+| Canton | Node la commune | Nom de la commune |
 | VD | 5552 | Bullet |
 | VD | 5554 | Concise |
 | VD | 5555 | Corcelles-près-Concise |
@@ -510,7 +459,6 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | VD | 5566 | Provence |
 | VD | 5568 | Sainte-Croix |
 | VD | 5610 | Saint-Saphorin (Lavaux) |
-| VD | 5670 | Denezy |
 | VD | 5727 | Saint-Cergue |
 | VD | 5765 | Vaulion |
 | VD | 5813 | Chevroux |
@@ -522,21 +470,17 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | VD | 5873 | Le Lieu |
 | VD | 5882 | Chardonne |
 | VD | 5886 | Montreux |
-| VS | 6001 | Birgisch |
 | VS | 6004 | Eggerberg |
-| VS | 6006 | Mund |
 | VS | 6007 | Naters |
 | VS | 6009 | Simplon |
 | VS | 6010 | Termen |
 | VS | 6011 | Zwischbergen |
-| Canton | Node la commune | Nom de la commune |
 | VS | 6022 | Chamoson |
 | VS | 6024 | Nendaz |
 | VS | 6031 | Bagnes |
 | VS | 6032 | Bourg-Saint-Pierre |
 | VS | 6033 | Liddes |
 | VS | 6034 | Orsières |
-| VS | 6035 | Sembrancher |
 | VS | 6036 | Vollèges |
 | VS | 6052 | Bellwald |
 | VS | 6054 | Binn |
@@ -546,6 +490,7 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | VS | 6058 | Fieschertal |
 | VS | 6061 | Lax |
 | VS | 6064 | Niederwald |
+| Canton | Node la commune | Nom de la commune |
 | VS | 6073 | Grafschaft |
 | VS | 6074 | Münster-Geschinen |
 | VS | 6075 | Reckingen-Gluringen |
@@ -559,16 +504,13 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | VS | 6090 | Mont-Noble |
 | VS | 6102 | Albinen |
 | VS | 6104 | Ergisch |
-| VS | 6105 | Erschmatt |
 | VS | 6109 | Inden |
 | VS | 6110 | Loèche |
 | VS | 6111 | Loèche-les-Bains |
 | VS | 6112 | Oberems |
-| VS | 6115 | Unterems |
 | VS | 6116 | Varen |
 | VS | 6117 | Guttet-Feschel |
 | VS | 6118 | Gampel-Bratsch |
-| Canton | Node la commune | Nom de la commune |
 | VS | 6131 | Bovernier |
 | VS | 6134 | Isérables |
 | VS | 6135 | Leytron |
@@ -582,12 +524,12 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | VS | 6156 | Troistorrents |
 | VS | 6157 | Val-d’Illiez |
 | VS | 6158 | Vionnaz |
-| VS | 6159 | Vouvry |
 | VS | 6171 | Betten |
 | VS | 6172 | Bister |
 | VS | 6173 | Bitsch |
 | VS | 6177 | Grengiols |
 | VS | 6178 | Martisberg |
+| Canton | Node la commune | Nom de la commune |
 | VS | 6181 | Riederalp |
 | VS | 6191 | Ausserberg |
 | VS | 6192 | Blatten |
@@ -603,13 +545,10 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | VS | 6211 | Collonges |
 | VS | 6212 | Dorénaz |
 | VS | 6214 | Finhaut |
-| VS | 6216 | Mex (VS) |
 | VS | 6218 | Salvan |
 | VS | 6220 | Vérossaz |
 | VS | 6232 | Chalais |
-| Canton | Node la commune | Nom de la commune |
 | VS | 6234 | Chermignon |
-| VS | 6238 | Grône |
 | VS | 6239 | Icogne |
 | VS | 6240 | Lens |
 | VS | 6242 | Mollens (VS) |
@@ -618,7 +557,6 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | VS | 6249 | Venthône |
 | VS | 6252 | Anniviers |
 | VS | 6261 | Arbaz |
-| VS | 6264 | Salins |
 | VS | 6267 | Veysonnaz |
 | VS | 6282 | Eisten |
 | VS | 6283 | Embd |
@@ -630,6 +568,7 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | VS | 6291 | Saas-Grund |
 | VS | 6292 | St. Niklaus |
 | VS | 6293 | Stalden (VS) |
+| Canton | Node la commune | Nom de la commune |
 | VS | 6294 | Staldenried |
 | VS | 6295 | Täsch |
 | VS | 6296 | Törbel |
@@ -642,16 +581,12 @@ Le fait que la proportion de 20 % de résidences secondaires est déjà atteinte
 | NE | 6422 | Les Planchettes |
 | NE | 6432 | La Brévine |
 | NE | 6433 | Brot-Plamboz |
-| NE | 6483 | Le Pâquier (NE) |
 | NE | 6504 | La Côte-aux-Fées |
 | NE | 6511 | Les Verrières |
 | JU | 6713 | Ederswiler |
-| Canton | Node la commune | Nom de la commune |
 | JU | 6716 | Mettembert |
 | JU | 6718 | Movelier |
 | JU | 6719 | Pleigne |
-| JU | 6725 | Undervelier |
-| JU | 6726 | Vermes |
 | JU | 6728 | Vellerat |
 | JU | 6741 | Le Bémont (JU) |
 | JU | 6742 | Les Bois |
