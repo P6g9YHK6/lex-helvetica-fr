@@ -4,7 +4,7 @@ nr: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 short: "LIF"
 link: "https://www.lexfind.ch/fe/de/tol/31826"
-version_date: "2012-05-01"
+version_date: "2013-11-16"
 type: "Loi"
 in_force_since: "2009-10-31"
 source_format: "pdf"
@@ -69,7 +69,7 @@ Sont visés par l'interdiction de fumer de la présente loi les produits fabriqu
 
 ### Art. 7 Contrôles <a id="art-7"></a>
 
-1 Le département est chargé de l'application de la présente loi. 2 Il peut procéder ou faire procéder aux contrôles et inspections nécessaires en requérant la collaboration des forces publiques et de tous les autres agents publics chargés d'appliquer les prescriptions de police relevant de la sécurité, de la propreté et de la salubrité publiques ainsi que de l'exploitation des établissements voués à la restauration et au débit de boissons au sens de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. 3 Ces agents publics sont habilités à dresser les rapports et constats de contraventions y relatifs. 4 Les rapports et constats établis sont transmis au département.
+1 Le département est chargé de l'application de la présente loi. 2 Il peut procéder ou faire procéder aux contrôles et inspections nécessaires en requérant la collaboration des forces publiques et de tous les autres agents publics chargés d'appliquer les prescriptions de police relevant de la sécurité, de la propreté et de la salubrité publiques ainsi que de l'exploitation des établissements voués à la restauration et au débit de boissons au sens de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. 3 Ces agents publics sont habilités à dresser les rapports et constats de contraventions y relatifs. 4 Les rapports et constats établis sont transmis au département. 5 La compétence de l’office cantonal de l’inspection et des relations du travail est réservée, en ce qui concerne la protection des travailleurs. (2)
 
 ### Art. 8 Sanctions pénales <a id="art-8"></a>
 
@@ -101,7 +101,8 @@ L'exploitant ou le responsable de lieux à caractère privatif visés à l'artic
 
 ### Lsur l’interdiction de fumer dans les lieux publics
 
-Modification :
+Modifications :
 
 | 1. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 01.05.2012 | 01.05.2012 |
 |---|---|---|
+| 2. n. : 7/5 | 20.09.2013 | 16.11.2013 |
