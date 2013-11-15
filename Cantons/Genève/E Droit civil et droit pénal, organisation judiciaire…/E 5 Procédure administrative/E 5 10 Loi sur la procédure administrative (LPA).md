@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2013-09-09"
+version_date: "2013-11-16"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -169,18 +169,7 @@ Lorsque plusieurs législations ayant entre elles un lien matériel étroit sont
 
 1 Les délais commencent à courir le lendemain de leur communication ou de l’événement qui les déclenche. 2 Le délai fixé par semaines, par mois ou par années expire le jour qui correspond par son nom ou son quantième à celui duquel il court; s’il n’y a pas de jour correspondant dans le dernier mois, le délai expire le dernier jour dudit mois. 3 Lorsque le dernier jour du délai tombe un samedi, un dimanche ou sur un jour légalement férié, le délai expire le premier jour utile. 4 Les écrits doivent parvenir à l’autorité ou être remis à son adresse à un bureau de poste suisse ou à une représentation diplomatique ou consulaire suisse au plus tard le dernier jour du délai avant minuit. 5 Les délais sont réputés observés lorsqu’une partie s’adresse par erreur en temps utile à une autorité incompétente.
 
-#### Art. 17A(22) Suspension des délais <a id="art-17a"></a>
-
-1 Les délais en jours ou en mois fixés par la loi ou par l’autorité ne courent pas :
-
-- a) du 7e jour avant Pâques au 7 e jour après Pâques inclusivement;
-- b) du 15 juillet au 15 août inclusivement;
-- c) du 18 décembre au 2 janvier inclusivement.
-
-2 Cette règle ne s’applique pas dans :
-
-- a) les procédures en matière de votations et d’élections;
-- b) les procédures en matière de marchés publics.
+#### Art. 17A(25) <a id="art-17a"></a>
 
 ### Chapitre III Etablissement des faits
 
@@ -409,7 +398,7 @@ Une notification irrégulière ne peut entraîner aucun préjudice pour les part
 
 ##### Art. 51 Procédure <a id="art-51"></a>
 
-1 La réclamation est formée par écrit avec indication des motifs ainsi que des moyens de preuves éventuels. 2 La réclamation a effet suspensif. Les dispositions de l’article 66, alinéa 2, sont réservées. 3 A qualité pour former réclamation celui qui a qualité pour recourir. 4 La réclamation doit être formée dans les 30 jours dès la notification de la décision. Les dispositions de l’article 62, alinéas 2 à 5, sont applicables par analogie. (22)
+1 La réclamation est formée par écrit avec indication des motifs ainsi que des moyens de preuves éventuels. 2 La réclamation a effet suspensif. Les dispositions de l’article 66, alinéa 2, sont réservées. 3 A qualité pour former réclamation celui qui a qualité pour recourir. 4 La réclamation doit être formée dans les 30 jours dès la notification de la décision. Les dispositions des articles 62, alinéas 2 à 5, et 63 sont applicables par analogie. (25)
 
 ##### Art. 52 Délais pour statuer <a id="art-52"></a>
 
@@ -500,7 +489,21 @@ Le recours n’est en outre pas recevable contre :
 
 2 Si la décision indique, par erreur, un délai supérieur au délai légal, le recours peut être formé jusqu’à l’expiration du délai indiqué. 3 Le délai court dès le lendemain de la notification de la décision. (15) 4 La décision qui n'est remise que contre la signature du destinataire ou d'un tiers habilité est réputée reçue au plus tard 7 jours après la première tentative infructueuse de distribution.(15) 5 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. (15) 6 Une partie peut recourir en tout temps pour déni de justice ou retard non justifié si l’autorité concernée ne donne pas suite rapidement à la mise en demeure prévue à l’article 4, alinéa 4.(10)
 
-#### Art. 63(22) <a id="art-63"></a>
+#### Art. 63(25) Suspension des délais <a id="art-63"></a>
+
+1 Les délais en jours fixés par la loi ou par l’autorité ne courent pas :
+
+- a) du 7e jour avant Pâques au 7 e jour après Pâques inclusivement;
+- b) du 15 juillet au 15 août inclusivement;
+- c) du 18 décembre au 2 janvier inclusivement.
+
+2 Cette règle ne s’applique pas dans :
+
+- a) les procédures en matière de votations et d’élections;
+- b) les procédures en matière de marchés publics;
+- c) les procédures de mises en détention, d’assignations territoriales, d’interdictions territoriales et de mises en rétention prévues par la loi d’application de la loi fédérale sur les étrangers, du 16 juin 1988;
+- d) les procédures en matière de violences domestiques;
+- e) les procédures soumises aux règles de la loi de procédure fiscale, du 4 octobre 2001.
 
 #### Art. 64 Acte de recours <a id="art-64"></a>
 
@@ -768,3 +771,4 @@ n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3; a. : 21A, 63, 89H/5
 | 23. n.t. : 78/c | 11.10.2012 | 01.01.2013 |
 |---|---|---|
 | 24. n.t. : rectification selon 7B/3, B 2 05 (26/2, 78/c, 78/d) | 09.09.2013 | 09.09.2013 |
+| 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A | 20.09.2013 | 16.11.2013 |
