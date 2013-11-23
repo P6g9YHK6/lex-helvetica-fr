@@ -3,7 +3,7 @@ canton: "JU"
 nr: "101"
 title: "Constitution de la République et Canton du Jura"
 link: "https://www.lexfind.ch/fe/de/tol/8442"
-version_date: "2011-01-01"
+version_date: "2013-11-24"
 type: "Constitution"
 in_force_since: "2004-09-26"
 source_format: "pdf"
@@ -31,33 +31,31 @@ En vertu de ces principes, la République et Canton du Jura, issue de l'acte de 
 
 ## I. LA SOUVERAINETE
 
-<sup>1</sup> La République jurassienne est un Etat démocratique et
-
 ### Etat
 
 #### Art. 1 <a id="art-1"></a>
 
-social fondé sur la fraternité.
+<sup>1</sup> La République jurassienne est un Etat démocratique et social fondé sur la fraternité.
 
 <sup>2</sup> Elle forme un canton souverain de la Confédération suisse.
 
 ### Exercice de la souveraineté
 
-#### Art. 2 La souveraineté appartient au peuple, qui l'exerce directement ou par <a id="art-2"></a>
+#### Art. 2 <a id="art-2"></a>
 
-ses représentants.
+La souveraineté appartient au peuple, qui l'exerce directement ou par ses représentants.
 
 ### Langue
 
-#### Art. 3 Le français est la langue nationale et officielle de la République et <a id="art-3"></a>
+#### Art. 3 <a id="art-3"></a>
 
-Canton du Jura.
+Le français est la langue nationale et officielle de la République et Canton du Jura.
 
 ### Coopération
 
-#### Art. 4 <sup>1</sup> La République et Canton du Jura collabore avec les autres cantons <a id="art-4"></a>
+#### Art. 4 <a id="art-4"></a>
 
-de la Confédération suisse.
+<sup>1</sup> La République et Canton du Jura collabore avec les autres cantons de la Confédération suisse.
 
 <sup>2</sup> Elle s'efforce d'assurer une coopération étroite avec ses voisins.
 
@@ -65,7 +63,9 @@ de la Confédération suisse.
 
 ### Armoiries
 
-#### Art. 5 Les armoiries de la République et Canton du Jura sont les suivantes : <a id="art-5"></a>
+#### Art. 5 <a id="art-5"></a>
+
+Les armoiries de la République et Canton du Jura sont les suivantes :
 
 "Parti d'argent à la crosse épiscopale de gueules et de gueules à trois fasces d'argent."
 
@@ -73,19 +73,25 @@ de la Confédération suisse.
 
 ### Egalité devant la loi
 
-#### Art. 6 <sup>1</sup> Hommes et femmes sont égaux en droit. <a id="art-6"></a>
+#### Art. 6 <a id="art-6"></a>
+
+<sup>1</sup> Hommes et femmes sont égaux en droit.
 
 <sup>2</sup> Nul ne doit subir préjudice ni tirer avantage du fait de sa naissance, de son origine, de sa race, de ses convictions, de ses opinions ou de sa situation sociale.
 
 ### Dignité humaine
 
-#### Art. 7 <sup>1</sup> La dignité humaine est intangible. <a id="art-7"></a>
+#### Art. 7 <a id="art-7"></a>
+
+<sup>1</sup> La dignité humaine est intangible.
 
 <sup>2</sup> Tout être humain a droit au libre développement de sa personnalité et à l'égalité des chances.
 
 ### Libertés
 
-#### Art. 8 La liberté individuelle est garantie. <a id="art-8"></a>
+#### Art. 8 <a id="art-8"></a>
+
+La liberté individuelle est garantie.
 
 Le sont notamment :
 
@@ -105,7 +111,9 @@ Le sont notamment :
 
 ### Protection juridique en général
 
-#### Art. 9 <sup>1</sup> Nul ne peut être soustrait à son juge naturel. <a id="art-9"></a>
+#### Art. 9 <a id="art-9"></a>
+
+<sup>1</sup> Nul ne peut être soustrait à son juge naturel.
 
 <sup>2</sup> Toute partie doit être entendue avant qu'il soit statué sur sa cause.
 
@@ -117,13 +125,15 @@ Le sont notamment :
 
 ### Censure
 
-#### Art. 11 La censure est interdite. <a id="art-11"></a>
+#### Art. 11 <a id="art-11"></a>
+
+La censure est interdite.
 
 ### Propriété
 
-#### Art. 12 <sup>1</sup> La propriété, reconnue dans sa fonction privée et dans sa fonction <a id="art-12"></a>
+#### Art. 12 <a id="art-12"></a>
 
-sociale, est garantie dans les limites de la loi.
+<sup>1</sup> La propriété, reconnue dans sa fonction privée et dans sa fonction sociale, est garantie dans les limites de la loi.
 
 <sup>2</sup> L'expropriation donne droit à une juste indemnité, si possible préalable.
 
@@ -135,27 +145,29 @@ sociale, est garantie dans les limites de la loi.
 
 ### Limites des droits fondamentaux
 
-#### Art. 13 Les droits fondamentaux ne peuvent être limités que par la loi et dans <a id="art-13"></a>
+#### Art. 13 <a id="art-13"></a>
 
-la seule mesure d'un intérêt public prépondérant.
+Les droits fondamentaux ne peuvent être limités que par la loi et dans la seule mesure d'un intérêt public prépondérant.
 
 ### Effets des droits fondamentaux
 
-#### Art. 14 <sup>1</sup> Tout pouvoir public est limité par les droits fondamentaux. <a id="art-14"></a>
+#### Art. 14 <a id="art-14"></a>
+
+<sup>1</sup> Tout pouvoir public est limité par les droits fondamentaux.
 
 <sup>2</sup> Chacun exerce ses droits fondamentaux en respectant ceux d'autrui.
 
 ### Devoirs
 
-#### Art. 15 Chacun est tenu d'accomplir ses devoirs légaux envers l'Etat et les <a id="art-15"></a>
+#### Art. 15 <a id="art-15"></a>
 
-communes.
+Chacun est tenu d'accomplir ses devoirs légaux envers l'Etat et les communes.
 
 ### Droit de cité
 
-#### Art. 16 <sup>1</sup> La loi règle les conditions et la procédure d'acquisition du droit de <a id="art-16"></a>
+#### Art. 16 <a id="art-16"></a>
 
-cité cantonal et communal.
+<sup>1</sup> La loi règle les conditions et la procédure d'acquisition du droit de cité cantonal et communal.
 
 <sup>2</sup> Le droit de cité communal fonde la citoyenneté cantonale.
 
@@ -165,9 +177,9 @@ cité cantonal et communal.
 
 #### La famille
 
-##### Art. 17 <sup>1</sup> L'Etat protège et soutient la famille, cellule naturelle et fondamentale <a id="art-17"></a>
+##### Art. 17 <a id="art-17"></a>
 
-de la société.
+<sup>1</sup> L'Etat protège et soutient la famille, cellule naturelle et fondamentale de la société.
 
 <sup>2</sup> Il en renforce le rôle dans la communauté.
 
@@ -175,9 +187,9 @@ de la société.
 
 #### Principe
 
-##### Art. 18 <sup>1</sup> L'Etat et les communes favorisent le bien-être général et la sécurité <a id="art-18"></a>
+##### Art. 18 <a id="art-18"></a>
 
-sociale.
+<sup>1</sup> L'Etat et les communes favorisent le bien-être général et la sécurité sociale.
 
 <sup>2</sup> Ils protègent en particulier les personnes qui ont besoin d'aide en raison de leur âge, de leur santé et de leur situation économique ou sociale.
 
@@ -185,7 +197,9 @@ sociale.
 
 #### Droit au travail
 
-##### Art. 19 <sup>1</sup> Le droit au travail est reconnu. <a id="art-19"></a>
+##### Art. 19 <a id="art-19"></a>
+
+<sup>1</sup> Le droit au travail est reconnu.
 
 <sup>2</sup> Avec le concours des communes, l'Etat s'efforce de promouvoir le plein emploi.
 
@@ -197,10 +211,11 @@ sociale.
 
 #### Protection des travailleurs
 
-##### Art. 20 Pour assurer la protection des travailleurs, l'Etat : <a id="art-20"></a>
+##### Art. 20 <a id="art-20"></a>
 
-a) organise l'assurance chômage obligatoire;
+Pour assurer la protection des travailleurs, l'Etat :
 
+- a) organise l'assurance chômage obligatoire;
 - b) institue la médecine du travail;
 - c) légifère sur les conditions de travail;
 - d) favorise la participation des travailleurs au sein des entreprises;
@@ -216,19 +231,19 @@ L'Etat instaure un organe cantonal de conciliation et d'arbitrage chargé d'inte
 
 #### Droit au logement
 
-##### Art. 22 <sup>1</sup> Le droit au logement est reconnu. <a id="art-22"></a>
+##### Art. 22 <a id="art-22"></a>
+
+<sup>1</sup> Le droit au logement est reconnu.
 
 <sup>2</sup> L'Etat et les communes veillent à ce que toute personne obtienne, à des conditions raisonnables, un logement approprié.
 
 <sup>3</sup> Ils prennent des mesures aux fins de protéger les locataires contre les abus.
 
-<sup>1</sup> L'Etat et les communes peuvent compléter les assurances et
-
 #### Assurances et prestations sociales
 
 ##### Art. 23 <a id="art-23"></a>
 
-prestations sociales de la Confédération et en créer d'autres.
+<sup>1</sup> L'Etat et les communes peuvent compléter les assurances et prestations sociales de la Confédération et en créer d'autres.
 
 <sup>2</sup> L'Etat généralise les allocations familiales.
 
@@ -238,25 +253,27 @@ prestations sociales de la Confédération et en créer d'autres.
 
 #### L'aide sociale
 
-##### Art. 24 L'aide sociale incombe à l'Etat et aux communes. <a id="art-24"></a>
+##### Art. 24 <a id="art-24"></a>
+
+L'aide sociale incombe à l'Etat et aux communes.
 
 ### 4. La santé publique
 
 #### Protection générale
 
-##### Art. 25 <sup>1</sup> L'Etat et les communes veillent à l'hygiène et à la santé publiques. <a id="art-25"></a>
+##### Art. 25 <a id="art-25"></a>
+
+<sup>1</sup> L'Etat et les communes veillent à l'hygiène et à la santé publiques.
 
 <sup>2</sup> Ils favorisent la médecine préventive et encouragent les activités visant à donner des soins aux malades et aux handicapés.
 
 <sup>3</sup> L'Etat règle et contrôle l'exercice des professions médicales et paramédicales.
 
-<sup>1</sup> L'Etat organise et coordonne l'ensemble du système hospitalier et
-
 #### Organisation du système hospitalier
 
-##### Art. 26[^n4] <a id="art-26"></a>
+##### Art. 26<sup>4)</sup> <a id="art-26"></a>
 
-des services médicaux annexes.
+<sup>1</sup> L'Etat organise et coordonne l'ensemble du système hospitalier et des services médicaux annexes.
 
 <sup>2</sup> Il pourvoit à leur entretien.[^n6]
 
@@ -264,27 +281,35 @@ des services médicaux annexes.
 
 #### Soins à domicile
 
-##### Art. 27 L'Etat favorise les soins à domicile. <a id="art-27"></a>
+##### Art. 27 <a id="art-27"></a>
+
+L'Etat favorise les soins à domicile.
 
 #### Police sanitaire
 
-##### Art. 28 L'Etat organise la police sanitaire. <a id="art-28"></a>
+##### Art. 28 <a id="art-28"></a>
+
+L'Etat organise la police sanitaire.
 
 #### Assurances
 
-##### Art. 29 <sup>1</sup> Sont obligatoires les assurances en cas de maladie, d'accident et de <a id="art-29"></a>
+##### Art. 29 <a id="art-29"></a>
 
-maternité.
+<sup>1</sup> Sont obligatoires les assurances en cas de maladie, d'accident et de maternité.
 
 <sup>2</sup> L'Etat favorise la prise en charge du coût des soins dentaires par l'assurance maladie.
 
 #### Sport
 
-##### Art. 30 L'Etat encourage la pratique générale du sport. <a id="art-30"></a>
+##### Art. 30 <a id="art-30"></a>
+
+L'Etat encourage la pratique générale du sport.
 
 #### Conseil de la santé publique
 
-##### Art. 31 <sup>1</sup> L'Etat institue le Conseil de la santé publique. <a id="art-31"></a>
+##### Art. 31 <a id="art-31"></a>
+
+<sup>1</sup> L'Etat institue le Conseil de la santé publique.
 
 <sup>2</sup> La loi en règle la composition, le fonctionnement et les compétences.
 
@@ -292,19 +317,23 @@ maternité.
 
 #### Mission
 
-##### Art. 32 <sup>1</sup> L'école a mission d'assurer aux enfants leur plein épanouissement. <a id="art-32"></a>
+##### Art. 32 <a id="art-32"></a>
+
+<sup>1</sup> L'école a mission d'assurer aux enfants leur plein épanouissement.
 
 <sup>2</sup> Elle assume, solidairement avec la famille, leur éducation et leur instruction.
 
 <sup>3</sup> Elle forme des êtres libres, conscients de leurs responsabilités et capables de prendre en charge leur propre destinée.
 
-#### Obligation
+##### Art. 33 <a id="art-33"></a>
 
-##### Art. 33 L'école est obligatoire. <a id="art-33"></a>
+L'école est obligatoire.
 
 #### Ecoles publiques
 
-##### Art. 34 <sup>1</sup> L'Etat organise et contrôle l'école publique. <a id="art-34"></a>
+##### Art. 34 <a id="art-34"></a>
+
+<sup>1</sup> L'Etat organise et contrôle l'école publique.
 
 <sup>2</sup> L'accès à l'école maternelle est garanti.
 
@@ -312,13 +341,11 @@ maternité.
 
 <sup>4</sup> L'école publique respecte la liberté de pensée, de conscience et de religion.
 
-<sup>1</sup> L'école maternelle et l'école obligatoire incombent à l'Etat et aux
-
 #### Répartition des tâches
 
 ##### Art. 35 <a id="art-35"></a>
 
-communes.
+<sup>1</sup> L'école maternelle et l'école obligatoire incombent à l'Etat et aux communes.
 
 <sup>2</sup> Les lycées, les écoles professionnelles, les écoles de métiers et les écoles de commerce sont du ressort de l'Etat.
 
@@ -328,37 +355,43 @@ communes.
 
 #### Formation des handicapés
 
-##### Art. 36 L'Etat entretient ou encourage les établissements spécialisés dans <a id="art-36"></a>
+##### Art. 36 <a id="art-36"></a>
 
-lesquels les handicapés reçoivent une formation adaptée à leur état.
+L'Etat entretient ou encourage les établissements spécialisés dans lesquels les handicapés reçoivent une formation adaptée à leur état.
 
 #### Formation hors du Canton
 
-##### Art. 37 L'Etat crée, au besoin par des conventions, la possibilité d'acquérir <a id="art-37"></a>
+##### Art. 37 <a id="art-37"></a>
 
-certaines formations qui ne sont pas dispensées dans le Canton.
+L'Etat crée, au besoin par des conventions, la possibilité d'acquérir certaines formations qui ne sont pas dispensées dans le Canton.
 
 #### Ecoles privées
 
-##### Art. 38 <sup>1</sup> Le droit d'ouvrir des écoles privées est garanti dans les limites de la <a id="art-38"></a>
+##### Art. 38 <a id="art-38"></a>
 
-loi.
+<sup>1</sup> Le droit d'ouvrir des écoles privées est garanti dans les limites de la loi.
 
 <sup>2</sup> L'Etat soutient les écoles privées aux conditions fixées par la loi.
 
 #### Surveillance
 
-##### Art. 39 Toutes les écoles sont placées sous la surveillance de l'Etat. <a id="art-39"></a>
+##### Art. 39 <a id="art-39"></a>
+
+Toutes les écoles sont placées sous la surveillance de l'Etat.
 
 #### Droit à la formation
 
-##### Art. 40 <sup>1</sup> Le droit à la formation est reconnu. <a id="art-40"></a>
+##### Art. 40 <a id="art-40"></a>
+
+<sup>1</sup> Le droit à la formation est reconnu.
 
 <sup>2</sup> L'Etat et les communes facilitent la fréquentation des écoles et des universités, ainsi que la formation professionnelle en général.
 
 #### Conseil scolaire
 
-##### Art. 41 <sup>1</sup> L'Etat institue le Conseil scolaire. <a id="art-41"></a>
+##### Art. 41 <a id="art-41"></a>
+
+<sup>1</sup> L'Etat institue le Conseil scolaire.
 
 <sup>2</sup> La loi en règle la composition, le fonctionnement et les compétences.
 
@@ -366,9 +399,9 @@ loi.
 
 #### Activités culturelles
 
-##### Art. 42 <sup>1</sup> L'Etat et les communes soutiennent les activités culturelles dans le <a id="art-42"></a>
+##### Art. 42 <a id="art-42"></a>
 
-domaine de la création, de la recherche, de l'animation et de la diffusion.
+<sup>1</sup> L'Etat et les communes soutiennent les activités culturelles dans le domaine de la création, de la recherche, de l'animation et de la diffusion.
 
 <sup>2</sup> Ils veillent et contribuent à la conservation, à l'enrichissement et à la mise en valeur du patrimoine jurassien, notamment du patois.
 
@@ -376,15 +409,17 @@ domaine de la création, de la recherche, de l'animation et de la diffusion.
 
 #### Education des adultes
 
-##### Art. 43 L'Etat et les communes encouragent l'éducation des adultes. <a id="art-43"></a>
+##### Art. 43 <a id="art-43"></a>
+
+L'Etat et les communes encouragent l'éducation des adultes.
 
 ### 7. Le Bureau de la condition féminine
 
 #### Le Bureau de la condition féminine
 
-##### Art. 44 L'Etat institue le Bureau de la condition féminine dont les tâches sont <a id="art-44"></a>
+##### Art. 44 <a id="art-44"></a>
 
-notamment :
+L'Etat institue le Bureau de la condition féminine dont les tâches sont notamment :
 
 - a) améliorer la condition féminine;
 - b) favoriser l'accès de la femme à tous les degrés de responsabilité;
@@ -394,21 +429,19 @@ notamment :
 
 ### Développement durable
 
-#### Art. 44a[^n11] <sup>1</sup> L'Etat et les communes veillent à l'équilibre entre la préservation <a id="art-44a"></a>
+#### Art. 44a[^n11] <a id="art-44a"></a>
 
-de l'environnement naturel et les exigences de la vie économique et sociale.
+<sup>1</sup> L'Etat et les communes veillent à l'équilibre entre la préservation de l'environnement naturel et les exigences de la vie économique et sociale.
 
 <sup>2</sup> Dans l'accomplissement de leurs tâches, ils respectent les principes du développement durable et prennent en compte les intérêts des générations futures.
 
 ### 8. L'environnement et le territoire
 
-<sup>1</sup> L'Etat et les communes protègent l'homme et son milieu naturel
-
 #### Protection de l'environnement
 
 ##### Art. 45 <a id="art-45"></a>
 
-contre les nuisances; ils combattent en particulier la pollution de l'air, du sol, de l'eau, ainsi que le bruit.
+<sup>1</sup> L'Etat et les communes protègent l'homme et son milieu naturel contre les nuisances; ils combattent en particulier la pollution de l'air, du sol, de l'eau, ainsi que le bruit.
 
 <sup>2</sup> Ils sauvegardent la beauté et l'originalité des paysages, de même que le patrimoine naturel et architectural.
 
@@ -418,9 +451,9 @@ contre les nuisances; ils combattent en particulier la pollution de l'air, du so
 
 #### Aménagement du territoire
 
-##### Art. 46 <sup>1</sup> L'Etat et les communes assurent une utilisation judicieuse du sol et <a id="art-46"></a>
+##### Art. 46 <a id="art-46"></a>
 
-une occupation rationnelle du territoire.
+<sup>1</sup> L'Etat et les communes assurent une utilisation judicieuse du sol et une occupation rationnelle du territoire.
 
 <sup>2</sup> Ils sauvegardent dans la mesure du possible l'aire forestière et l'aire agricole, où la sylviculture et l'agriculture demeurent prioritaires.
 
@@ -434,47 +467,53 @@ une occupation rationnelle du territoire.
 
 #### Développement de l'économie
 
-##### Art. 47 <sup>1</sup> L'Etat encourage le développement économique du Canton; il tient <a id="art-47"></a>
+##### Art. 47 <a id="art-47"></a>
 
-compte des besoins des régions et veille à la diversification des activités.
+<sup>1</sup> L'Etat encourage le développement économique du Canton; il tient compte des besoins des régions et veille à la diversification des activités.
 
 <sup>2</sup> Il peut, à cet effet, créer des services et soutenir des institutions, notamment un Conseil économique et social consultatif et un Office de développement économique.
 
-#### Constructions et
+##### Art. 48 <a id="art-48"></a>
 
-##### Art. 48 L'Etat légifère en matière de constructions et de routes. <a id="art-48"></a>
+L'Etat légifère en matière de constructions et de routes.
 
 #### Transports publics
 
-##### Art. 49 L'Etat favorise les transports publics. <a id="art-49"></a>
+##### Art. 49 <a id="art-49"></a>
+
+L'Etat favorise les transports publics.
 
 #### Ressources naturelles
 
-##### Art. 50 L'Etat contrôle l'exploitation des ressources naturelles. <a id="art-50"></a>
+##### Art. 50 <a id="art-50"></a>
 
-Politique agricole Art. 51 L'Etat définit une politique agricole.
+L'Etat contrôle l'exploitation des ressources naturelles.
+
+Politique agricole Art. 51  L'Etat définit une politique agricole.
 
 ### 10. La protection des consommateurs
 
 #### La protection des consommateurs
 
-##### Art. 52 L'Etat considère les intérêts des consommateurs. <a id="art-52"></a>
+##### Art. 52 <a id="art-52"></a>
+
+L'Etat considère les intérêts des consommateurs.
 
 ### 11. L'aide humanitaire
 
 #### L'aide humanitaire
 
-##### Art. 53 L'Etat encourage l'aide humanitaire et coopère au développement <a id="art-53"></a>
+##### Art. 53 <a id="art-53"></a>
 
-des peuples défavorisés.
+L'Etat encourage l'aide humanitaire et coopère au développement des peuples défavorisés.
 
 ### 12. L'ordre public
 
 #### L'ordre public
 
-##### Art. 54 L'Etat et les communes assurent l'ordre public, la sécurité et la <a id="art-54"></a>
+##### Art. 54 <a id="art-54"></a>
 
-tranquillité.
+L'Etat et les communes assurent l'ordre public, la sécurité et la tranquillité.
 
 ## IV. L'ORGANISATION DE L'ETAT
 
@@ -482,13 +521,15 @@ tranquillité.
 
 #### Séparation des pouvoirs
 
-##### Art. 55 Les pouvoirs législatif, exécutif et judiciaire sont séparés. <a id="art-55"></a>
+##### Art. 55 <a id="art-55"></a>
+
+Les pouvoirs législatif, exécutif et judiciaire sont séparés.
 
 #### Fondement des actes publics
 
-##### Art. 56 <sup>1</sup> Tout acte de l'autorité doit être fondé sur les principes du droit et de <a id="art-56"></a>
+##### Art. 56 <a id="art-56"></a>
 
-la bonne foi.
+<sup>1</sup> Tout acte de l'autorité doit être fondé sur les principes du droit et de la bonne foi.
 
 <sup>2</sup> Il doit être approprié à son but.
 
@@ -500,37 +541,37 @@ L'Etat et les communes répondent du dommage qu'autorités et fonctionnaires cau
 
 #### Rétroactivité des lois
 
-##### Art. 58 Les lois ne peuvent avoir d'effet rétroactif si elles imposent des <a id="art-58"></a>
+##### Art. 58 <a id="art-58"></a>
 
-charges ou obligations nouvelles aux particuliers ou aux communes.
+Les lois ne peuvent avoir d'effet rétroactif si elles imposent des charges ou obligations nouvelles aux particuliers ou aux communes.
 
 #### Délégation de compétences
 
-##### Art. 59 <sup>1</sup> Le peuple, le Parlement et le Gouvernement peuvent déléguer leurs <a id="art-59"></a>
+##### Art. 59 <a id="art-59"></a>
 
-compétences aux termes de la loi.
+<sup>1</sup> Le peuple, le Parlement et le Gouvernement peuvent déléguer leurs compétences aux termes de la loi.
 
 <sup>2</sup> S'agissant du peuple et du Parlement, la loi limite l'objet de chaque délégation et en précise le but et la portée.
 
 #### Droit de nécessité
 
-##### Art. 60 La loi prévoit que des compétences dérogeant à la Constitution <a id="art-60"></a>
+##### Art. 60 <a id="art-60"></a>
 
-peuvent, en cas de guerre ou de catastrophe, être conférées temporairement au Parlement ou au Gouvernement.
+La loi prévoit que des compétences dérogeant à la Constitution peuvent, en cas de guerre ou de catastrophe, être conférées temporairement au Parlement ou au Gouvernement.
 
 #### Renseignements juridiques et médiation
 
-##### Art. 61 <sup>1</sup> L'Etat organise un service de renseignements juridiques en principe <a id="art-61"></a>
+##### Art. 61 <a id="art-61"></a>
 
-gratuit.
+<sup>1</sup> L'Etat organise un service de renseignements juridiques en principe gratuit.
 
 <sup>2</sup> Il peut instituer un organe indépendant de médiation en matière administrative.
 
 #### Fonctions incompatibles
 
-##### Art. 62 <sup>1</sup> Nul ne peut exercer simultanément deux des fonctions suivantes : <a id="art-62"></a>
+##### Art. 62 <a id="art-62"></a>
 
-député au Parlement, membre du Gouvernement, juge permanent, procureur.
+<sup>1</sup> Nul ne peut exercer simultanément deux des fonctions suivantes : député au Parlement, membre du Gouvernement, juge permanent, procureur.
 
 <sup>2</sup> Les membres du Gouvernement ne peuvent appartenir à une autorité de district ou de commune.
 
@@ -542,23 +583,21 @@ député au Parlement, membre du Gouvernement, juge permanent, procureur.
 
 <sup>6</sup> La loi règle les cas d'incompatibilité s'agissant des juges non permanents et des fonctionnaires.
 
-#### Incompatibilité
+##### Art. 63 <a id="art-63"></a>
 
-##### Art. 63 La loi règle les incompatibilités de fonctions entre parents et alliés. <a id="art-63"></a>
+La loi règle les incompatibilités de fonctions entre parents et alliés.
 
 #### Double activité
 
-##### Art. 64 La charge de membre du Gouvernement ou de juge permanent est <a id="art-64"></a>
+##### Art. 64 <a id="art-64"></a>
 
-incompatible avec toute autre activité rétribuée.
-
-<sup>1</sup> Les députés, les membres du Gouvernement, les juges, les
+La charge de membre du Gouvernement ou de juge permanent est incompatible avec toute autre activité rétribuée.
 
 #### Durée des fonctions
 
 ##### Art. 65 <a id="art-65"></a>
 
-procureurs et les membres des autorités de district et de commune sont élus pour cinq ans.[^n8]
+<sup>1</sup> Les députés, les membres du Gouvernement, les juges, les procureurs et les membres des autorités de district et de commune sont élus pour cinq ans.[^n8]
 
 <sup>2</sup> Les présidents et vice-présidents du Parlement, du Gouvernement et du Tribunal cantonal sont élus pour un an.
 
@@ -566,9 +605,9 @@ procureurs et les membres des autorités de district et de commune sont élus po
 
 #### Réélection
 
-##### Art. 66 <sup>1</sup> Les députés au Conseil des Etats et les députés au Parlement ne <a id="art-66"></a>
+##### Art. 66 <a id="art-66"></a>
 
-sont rééligibles que deux fois consécutivement.
+<sup>1</sup> Les députés au Conseil des Etats et les députés au Parlement ne sont rééligibles que deux fois consécutivement.
 
 <sup>2</sup> Les membres du Gouvernement ne sont rééligibles que deux fois.[^n8]
 
@@ -578,19 +617,23 @@ sont rééligibles que deux fois consécutivement.
 
 #### Publicité des débats
 
-##### Art. 67 Les débats du Parlement et des conseils généraux sont publics. <a id="art-67"></a>
+##### Art. 67 <a id="art-67"></a>
+
+Les débats du Parlement et des conseils généraux sont publics.
 
 #### Information publique
 
-##### Art. 68 <sup>1</sup> Les autorités cantonales et communales informent le peuple sur leur <a id="art-68"></a>
+##### Art. 68 <a id="art-68"></a>
 
-activité.
+<sup>1</sup> Les autorités cantonales et communales informent le peuple sur leur activité.
 
 <sup>2</sup> Elles publient les projets importants de manière à permettre la discussion publique.
 
 #### Siège des autorités
 
-##### Art. 69 <sup>1</sup> Le Parlement et le Gouvernement ont leur siège à Delémont. <a id="art-69"></a>
+##### Art. 69 <a id="art-69"></a>
+
+<sup>1</sup> Le Parlement et le Gouvernement ont leur siège à Delémont.
 
 <sup>2</sup> Le Tribunal cantonal et le Tribunal de première instance ont leur siège à Porrentruy.[^n5]
 
@@ -598,13 +641,11 @@ activité.
 
 ### 2. Les droits politiques
 
-<sup>1</sup> Sont électeurs en matière cantonale tout homme et toute femme
-
 #### Electeurs
 
 ##### Art. 70 <a id="art-70"></a>
 
-possédant la citoyenneté suisse, âgés de dix-huit ans au moins et domiciliés dans le Canton.
+<sup>1</sup> Sont électeurs en matière cantonale tout homme et toute femme possédant la citoyenneté suisse, âgés de dix-huit ans au moins et domiciliés dans le Canton.
 
 <sup>2</sup> …[^n5]
 
@@ -614,31 +655,33 @@ possédant la citoyenneté suisse, âgés de dix-huit ans au moins et domicilié
 
 #### Contenu des droits politiques
 
-##### Art. 71 Tout électeur a le droit : <a id="art-71"></a>
+##### Art. 71 <a id="art-71"></a>
 
-a) de prendre part aux élections et votes populaires;
+Tout électeur a le droit :
 
+- a) de prendre part aux élections et votes populaires;
 - b) d'être élu à une fonction publique aux conditions prévues par la Constitution et la loi;
 - c) de signer les initiatives et les référendums.
 
 #### Jurassiens de l'extérieur
 
-##### Art. 72 La loi règle les droits politiques des Jurassiens établis à l'extérieur du <a id="art-72"></a>
+##### Art. 72 <a id="art-72"></a>
 
-Canton.
+La loi règle les droits politiques des Jurassiens établis à l'extérieur du Canton.
 
 #### Etrangers
 
-##### Art. 73 La loi définit et règle le droit de vote et les autres droits politiques des <a id="art-73"></a>
+##### Art. 73 <a id="art-73"></a>
 
-étrangers.
+La loi définit et règle le droit de vote et les autres droits politiques des étrangers.
 
 #### Elections populaires
 
-##### Art. 74 <sup>1</sup> Les électeurs du Canton élisent : <a id="art-74"></a>
+##### Art. 74 <a id="art-74"></a>
 
-a) les députés au Parlement et les suppléants;
+<sup>1</sup> Les électeurs du Canton élisent :
 
+- a) les députés au Parlement et les suppléants;
 - b) les membres du Gouvernement;
 - c) les députés au Conseil des Etats.
 
@@ -658,9 +701,9 @@ a) les députés au Parlement et les suppléants;
 
 #### Initiative populaire cantonale : conditions
 
-##### Art. 75 <sup>1</sup> Deux mille électeurs ou huit communes peuvent demander, par une <a id="art-75"></a>
+##### Art. 75 <a id="art-75"></a>
 
-initiative populaire conçue en termes généraux ou rédigée de toutes pièces, l'adoption, la modification ou l'abrogation de dispositions constitutionnelles ou de lois.[^n7]
+<sup>1</sup> Deux mille électeurs ou huit communes peuvent demander, par une initiative populaire conçue en termes généraux ou rédigée de toutes pièces, l'adoption, la modification ou l'abrogation de dispositions constitutionnelles ou de lois.[^n7]
 
 <sup>2</sup> Cinq mille électeurs peuvent demander en termes généraux que le Parlement exerce le droit d'initiative de l'Etat en matière fédérale.
 
@@ -670,9 +713,9 @@ initiative populaire conçue en termes généraux ou rédigée de toutes pièces
 
 #### Initiative populaire cantonale : procédure
 
-##### Art. 76 <sup>1</sup> Le Parlement décide si les dispositions qu'il adopte ou modifie à la <a id="art-76"></a>
+##### Art. 76 <a id="art-76"></a>
 
-suite d'une initiative conçue en termes généraux figurent dans la Constitution ou dans la loi.[^n7]
+<sup>1</sup> Le Parlement décide si les dispositions qu'il adopte ou modifie à la suite d'une initiative conçue en termes généraux figurent dans la Constitution ou dans la loi.[^n7]
 
 <sup>2</sup> Si le Parlement décide de ne pas donner suite à une initiative valable ou n'y satisfait pas dans un délai de deux ans, elle est présentée au vote populaire.
 
@@ -684,10 +727,11 @@ suite d'une initiative conçue en termes généraux figurent dans la Constitutio
 
 #### Référendum obligatoire
 
-##### Art. 77 Sont soumis au vote populaire : <a id="art-77"></a>
+##### Art. 77 <a id="art-77"></a>
 
-a) le principe d'une revision totale de la Constitution et, simultanément, l'additif constitutionnel qui en règle les modalités;
+Sont soumis au vote populaire :
 
+- a) le principe d'une revision totale de la Constitution et, simultanément, l'additif constitutionnel qui en règle les modalités;
 - b) les dispositions constitutionnelles;
 - c) les initiatives auxquelles le Parlement ne donne pas suite;
 - d) toute dépense non déterminée par une loi, s'il s'agit d'une dépense unique supérieure à cinq centièmes du montant des recettes portées au dernier budget ou d'une dépense périodique supérieure à cinq millièmes du même montant;
@@ -710,25 +754,29 @@ Sont soumis au vote populaire si deux mille électeurs ou huit communes le deman
 
 #### Référendum sur décision du Parlement
 
-##### Art. 79 Le Parlement peut soumettre au vote populaire toute décision qu'il a <a id="art-79"></a>
+##### Art. 79 <a id="art-79"></a>
 
-prise.
+Le Parlement peut soumettre au vote populaire toute décision qu'il a prise.
 
 #### Droit de pétition
 
-##### Art. 80 <sup>1</sup> Chacun a le droit d'adresser une pétition aux autorités. <a id="art-80"></a>
+##### Art. 80 <a id="art-80"></a>
+
+<sup>1</sup> Chacun a le droit d'adresser une pétition aux autorités.
 
 <sup>2</sup> Toute autorité saisie d'une pétition est tenue de la traiter et d'y répondre.
 
-#### Partis politiques
+##### Art. 81 <a id="art-81"></a>
 
-##### Art. 81 L'Etat reconnaît le rôle des partis politiques et favorise leur activité. <a id="art-81"></a>
+L'Etat reconnaît le rôle des partis politiques et favorise leur activité.
 
 ### 3. Le Parlement
 
 #### Rôle
 
-##### Art. 82 <sup>1</sup> Le Parlement est le principal représentant du peuple. <a id="art-82"></a>
+##### Art. 82 <a id="art-82"></a>
+
+<sup>1</sup> Le Parlement est le principal représentant du peuple.
 
 <sup>2</sup> Il détermine la politique du Canton.
 
@@ -738,10 +786,11 @@ prise.
 
 #### Compétence législative
 
-##### Art. 83 <sup>1</sup> Le Parlement : <a id="art-83"></a>
+##### Art. 83 <a id="art-83"></a>
 
-a) élabore les dispositions constitutionnelles en cas de revision partielle de la Constitution;
+<sup>1</sup> Le Parlement :
 
+- a) élabore les dispositions constitutionnelles en cas de revision partielle de la Constitution;
 - b) édicte les lois, notamment celles qui règlent l'introduction du droit fédéral.
 
 <sup>2</sup> Il édicte les décrets qui mettent en application les dispositions d'exécution importantes du droit fédéral et des lois cantonales.
@@ -750,10 +799,11 @@ a) élabore les dispositions constitutionnelles en cas de revision partielle de 
 
 #### Autres compétences
 
-##### Art. 84 Sous réserve des droits du peuple, le Parlement : <a id="art-84"></a>
+##### Art. 84 <a id="art-84"></a>
 
-a) élit les membres du Tribunal cantonal, le procureur et les membres des autres autorités désignées par la loi;
+Sous réserve des droits du peuple, le Parlement :
 
+- a) élit les membres du Tribunal cantonal, le procureur et les membres des autres autorités désignées par la loi;
 - b) approuve les traités, concordats et autres conventions de droit public qui ne sont pas du ressort exclusif du Gouvernement;
 - c) discute du programme gouvernemental et de sa réalisation;
 - d) approuve les plans cantonaux qui concernent l'économie, la construction, l'aménagement du territoire et en détermine le caractère obligatoire;
@@ -773,33 +823,36 @@ a) élit les membres du Tribunal cantonal, le procureur et les membres des autre
 
 #### Composition
 
-##### Art. 85 <sup>1</sup> Le Parlement compte soixante députés. <a id="art-85"></a>
+##### Art. 85 <a id="art-85"></a>
+
+<sup>1</sup> Le Parlement compte soixante députés.
 
 <sup>2</sup> La loi règle l'élection de suppléants.
-
-<sup>1</sup>
 
 #### Election
 
 ##### Art. 86 <a id="art-86"></a>
 
-Pour l'élection du Parlement, chaque district forme une circonscription.
+<sup>1</sup> Pour l'élection du Parlement, chaque district forme une circonscription.
 
 <sup>2</sup> Trois sièges sont attribués d'office à chaque circonscription, les autres étant ensuite répartis proportionnellement à la population.
 
 #### Convocation
 
-##### Art. 87 Le Parlement se réunit, sur convocation du président : <a id="art-87"></a>
+##### Art. 87 <a id="art-87"></a>
 
-a) dans les cas prévus par le règlement;
+Le Parlement se réunit, sur convocation du président :
 
+- a) dans les cas prévus par le règlement;
 - b) lorsqu'il le décide spécialement;
 - c) à la demande du Gouvernement;
 - d) quand douze députés le requièrent en indiquant les objets à traiter.
 
 #### Indépendance des parlementaires
 
-##### Art. 88 <sup>1</sup> Les députés remplissent librement leur mandat. <a id="art-88"></a>
+##### Art. 88 <a id="art-88"></a>
+
+<sup>1</sup> Les députés remplissent librement leur mandat.
 
 <sup>2</sup> Ils ne peuvent être poursuivis pour les propos qu'ils tiennent dans l'exercice de leur mandat.
 
@@ -807,7 +860,9 @@ a) dans les cas prévus par le règlement;
 
 ### 4. Le Gouvernement
 
-#### Art. 89 <sup>1</sup> Le Gouvernement conduit la politique du Canton. <a id="art-89"></a>
+#### Art. 89 <a id="art-89"></a>
+
+<sup>1</sup> Le Gouvernement conduit la politique du Canton.
 
 <sup>2</sup> Il exerce le pouvoir exécutif et dirige l'administration.
 
@@ -815,25 +870,25 @@ a) dans les cas prévus par le règlement;
 
 #### Législation
 
-##### Art. 90 <sup>1</sup> Le Gouvernement participe à l'élaboration de la législation et peut <a id="art-90"></a>
+##### Art. 90 <a id="art-90"></a>
 
-proposer au Parlement toute disposition constitutionnelle, loi ou décret.
+<sup>1</sup> Le Gouvernement participe à l'élaboration de la législation et peut proposer au Parlement toute disposition constitutionnelle, loi ou décret.
 
 <sup>2</sup> Sous réserve de la compétence du Parlement, il édicte les ordonnances qui mettent à exécution le droit fédéral, les lois et les décrets cantonaux.
 
 #### Droit d'urgence
 
-##### Art. 91 <sup>1</sup> En cas d'urgence, le Gouvernement peut édicter des ordonnances <a id="art-91"></a>
+##### Art. 91 <a id="art-91"></a>
 
-et prendre des mesures qui dérogent aux arrêtés, décrets ou lois.
+<sup>1</sup> En cas d'urgence, le Gouvernement peut édicter des ordonnances et prendre des mesures qui dérogent aux arrêtés, décrets ou lois.
 
 <sup>2</sup> Ces ordonnances et mesures restent en vigueur tant que les dispositions nécessaires n'ont pu être prises conformément à la Constitution, mais un an au plus.
 
 #### Autres compétences
 
-##### Art. 92 <sup>1</sup> Le Gouvernement, sous réserve des compétences du peuple et du <a id="art-92"></a>
+##### Art. 92 <a id="art-92"></a>
 
-Parlement :
+<sup>1</sup> Le Gouvernement, sous réserve des compétences du peuple et du Parlement :
 
 - a) nomme les fonctionnaires et toute autre personne chargée d'une fonction publique cantonale;
 - b) arrête toute dépense non déterminée par une loi;
@@ -860,33 +915,39 @@ Parlement :
 
 #### Composition et élection
 
-##### Art. 93 <sup>1</sup> Le Gouvernement se compose de cinq membres. <a id="art-93"></a>
+##### Art. 93 <a id="art-93"></a>
+
+<sup>1</sup> Le Gouvernement se compose de cinq membres.
 
 <sup>2</sup> Pour l'élection du Gouvernement, le Canton forme une seule circonscription.
 
 #### Président et vice-président
 
-##### Art. 94 Le président et le vice-président du Gouvernement sont élus par le <a id="art-94"></a>
+##### Art. 94 <a id="art-94"></a>
 
-Parlement.
+Le président et le vice-président du Gouvernement sont élus par le Parlement.
 
 #### Collège
 
-##### Art. 95 <sup>1</sup> Le Gouvernement agit en collège. <a id="art-95"></a>
+##### Art. 95 <a id="art-95"></a>
+
+<sup>1</sup> Le Gouvernement agit en collège.
 
 <sup>2</sup> Les affaires importantes restent toujours de sa compétence.
 
 #### Départements
 
-##### Art. 96 <sup>1</sup> Chaque membre du Gouvernement dirige un département dont la loi <a id="art-96"></a>
+##### Art. 96 <a id="art-96"></a>
 
-fixe les attributions.
+<sup>1</sup> Chaque membre du Gouvernement dirige un département dont la loi fixe les attributions.
 
 <sup>2</sup> La coordination entre les départements doit être assurée.
 
 #### Relations avec le Parlement
 
-##### Art. 97 <sup>1</sup> Le Gouvernement peut soumettre des propositions au Parlement. <a id="art-97"></a>
+##### Art. 97 <a id="art-97"></a>
+
+<sup>1</sup> Le Gouvernement peut soumettre des propositions au Parlement.
 
 <sup>2</sup> Il assiste aux séances du Parlement et peut intervenir sur chaque objet.
 
@@ -898,41 +959,41 @@ L'Etat institue le Conseil consultatif des Jurassiens domiciliés à l'extérieu
 
 #### Administration
 
-##### Art. 99 <sup>1</sup> Tout fonctionnaire est au service du peuple. <a id="art-99"></a>
+##### Art. 99 <a id="art-99"></a>
+
+<sup>1</sup> Tout fonctionnaire est au service du peuple.
 
 <sup>2</sup> L'administration doit être efficace et économe.
 
 #### Etablissements ou institutions
 
-##### Art. 100 La loi peut confier certaines tâches de l'Etat à des établissements ou <a id="art-100"></a>
+##### Art. 100 <a id="art-100"></a>
 
-institutions autonomes.
+La loi peut confier certaines tâches de l'Etat à des établissements ou institutions autonomes.
 
 ### 5. Les autorités judiciaires
 
 #### Indépendance
 
-##### Art. 101 Les tribunaux sont indépendants. <a id="art-101"></a>
+##### Art. 101 <a id="art-101"></a>
 
-<sup>1</sup> La justice de première instance est rendue sur l'ensemble du
+Les tribunaux sont indépendants.
 
 #### Tribunal de première instance
 
-#### Tribunal cantonal Art. 1039)
-
 ##### Art. 102[^n5] <a id="art-102"></a>
 
-territoire cantonal par le Tribunal de première instance.[^n9]
+<sup>1</sup> La justice de première instance est rendue sur l'ensemble du territoire cantonal par le Tribunal de première instance.[^n9]
 
 <sup>2</sup> Le Tribunal cantonal statue en première instance dans les cas prévus par la loi.
 
-La justice de deuxième instance est rendue par le Tribunal cantonal.
+Tribunal cantonal Art. 103[^n9]  La justice de deuxième instance est rendue par le Tribunal cantonal.
 
 #### Cour constitutionnelle
 
-##### Art. 104 <sup>1</sup> La Cour constitutionnelle du Tribunal cantonal contrôle, sur requête <a id="art-104"></a>
+##### Art. 104 <a id="art-104"></a>
 
-et avant mise en vigueur, la constitutionnalité des lois.[^n9]
+<sup>1</sup> La Cour constitutionnelle du Tribunal cantonal contrôle, sur requête et avant mise en vigueur, la constitutionnalité des lois.[^n9]
 
 <sup>2</sup> Elle juge dans les limites de la loi :
 
@@ -944,19 +1005,21 @@ et avant mise en vigueur, la constitutionnalité des lois.[^n9]
 
 #### Mineurs
 
-##### Art. 105 En matière pénale, la protection des mineurs relève d'une juridiction <a id="art-105"></a>
+##### Art. 105 <a id="art-105"></a>
 
-particulière.
+En matière pénale, la protection des mineurs relève d'une juridiction particulière.
 
 #### Ministère public
 
-##### Art. 106[^n9] L'action publique est exercée par le Ministère public. <a id="art-106"></a>
+##### Art. 106[^n9] <a id="art-106"></a>
+
+L'action publique est exercée par le Ministère public.
 
 #### Renvoi
 
-##### Art. 107[^n9] La loi règle les modalités d'élection des autorités judiciaires, leur <a id="art-107"></a>
+##### Art. 107[^n9] <a id="art-107"></a>
 
-organisation et leurs compétences, ainsi que la procédure dans les limites du droit fédéral.
+La loi règle les modalités d'élection des autorités judiciaires, leur organisation et leurs compétences, ainsi que la procédure dans les limites du droit fédéral.
 
 ## V. LES DISTRICTS ET LES COMMUNES
 
@@ -964,7 +1027,9 @@ organisation et leurs compétences, ainsi que la procédure dans les limites du 
 
 #### Statut
 
-##### Art. 108 <sup>1</sup> Les districts sont des circonscriptions administratives du Canton.[^n5] <a id="art-108"></a>
+##### Art. 108 <a id="art-108"></a>
+
+<sup>1</sup> Les districts sont des circonscriptions administratives du Canton.[^n5]
 
 <sup>2</sup> La loi en règle l'organisation.
 
@@ -974,9 +1039,9 @@ organisation et leurs compétences, ainsi que la procédure dans les limites du 
 
 #### Nombre et étendue
 
-##### Art. 109 <sup>1</sup> Le territoire du Canton est divisé en trois districts : Delémont, Les <a id="art-109"></a>
+##### Art. 109 <a id="art-109"></a>
 
-Franches-Montagnes, Porrentruy.
+<sup>1</sup> Le territoire du Canton est divisé en trois districts : Delémont, Les Franches-Montagnes, Porrentruy.
 
 <sup>2</sup> Les districts sont délimités par la loi.
 
@@ -984,23 +1049,19 @@ Franches-Montagnes, Porrentruy.
 
 ## a) Dispositions générales
 
-<sup>1</sup> Les communes et les syndicats de communes sont des
-
 ### Nature juridique et autonomie
 
 #### Art. 110 <a id="art-110"></a>
 
-collectivités de droit public.
+<sup>1</sup> Les communes et les syndicats de communes sont des collectivités de droit public.
 
 <sup>2</sup> Leur existence et leur autonomie sont garanties dans les limites de la Constitution et de la loi.
-
-<sup>1</sup>
 
 ### Surveillance
 
 #### Art. 111 <a id="art-111"></a>
 
-Les communes sont placées sous la surveillance du Gouvernement.
+<sup>1</sup> Les communes sont placées sous la surveillance du Gouvernement.
 
 <sup>2</sup> Le Gouvernement surveille en particulier leur gestion financière et l'exécution des tâches qui leur sont déférées par la Confédération et le Canton.
 
@@ -1010,13 +1071,11 @@ Les communes sont placées sous la surveillance du Gouvernement.
 
 <sup>5</sup> Lorsque les organes de la commune ne peuvent être constitués, le Gouvernement institue une administration extraordinaire.
 
-<sup>1</sup> Les communes ne peuvent modifier leurs limites, fusionner, se
-
 ### Fusion, division, modification de limites
 
 #### Art. 112 <a id="art-112"></a>
 
-diviser ou être rattachées à un autre district sans l'accord de leurs électeurs et l'approbation du Parlement.
+<sup>1</sup> Les communes ne peuvent modifier leurs limites, fusionner, se diviser ou être rattachées à un autre district sans l'accord de leurs électeurs et l'approbation du Parlement.
 
 <sup>2</sup> L'Etat facilite les fusions de communes.
 
@@ -1024,9 +1083,9 @@ diviser ou être rattachées à un autre district sans l'accord de leurs électe
 
 ### Syndicats de communes
 
-#### Art. 113 <sup>1</sup> Pour certaines tâches d'intérêt commun, les communes ont le droit <a id="art-113"></a>
+#### Art. 113 <a id="art-113"></a>
 
-de se grouper en syndicats qui peuvent comprendre des communes extérieures au Canton.
+<sup>1</sup> Pour certaines tâches d'intérêt commun, les communes ont le droit de se grouper en syndicats qui peuvent comprendre des communes extérieures au Canton.
 
 <sup>2</sup> L'acte constitutif et le règlement du syndicat doivent être adoptés par les communes en cause et approuvés par le Gouvernement.
 
@@ -1038,13 +1097,15 @@ de se grouper en syndicats qui peuvent comprendre des communes extérieures au C
 
 ### Tâches
 
-#### Art. 114 La commune municipale assume les tâches locales qui n'incombent <a id="art-114"></a>
+#### Art. 114 <a id="art-114"></a>
 
-ni à la Confédération ni au Canton.
+La commune municipale assume les tâches locales qui n'incombent ni à la Confédération ni au Canton.
 
 ### Organisation
 
-#### Art. 115 <sup>1</sup> La commune municipale se donne un règlement d'organisation. <a id="art-115"></a>
+#### Art. 115 <a id="art-115"></a>
+
+<sup>1</sup> La commune municipale se donne un règlement d'organisation.
 
 <sup>2</sup> Ce règlement doit être adopté par le corps électoral et approuvé par le Gouvernement.
 
@@ -1052,36 +1113,37 @@ ni à la Confédération ni au Canton.
 
 ### Organes
 
-#### Art. 116 La commune municipale doit avoir les organes suivants : <a id="art-116"></a>
+#### Art. 116 <a id="art-116"></a>
 
-a) le corps électoral;
+La commune municipale doit avoir les organes suivants :
 
+- a) le corps électoral;
 - b) le conseil communal;
 - c) les commissions permanentes prescrites par la loi.
 
 ### Corps électoral
 
-#### Art. 117 <sup>1</sup> La souveraineté communale appartient au corps électoral. <a id="art-117"></a>
+#### Art. 117 <a id="art-117"></a>
+
+<sup>1</sup> La souveraineté communale appartient au corps électoral.
 
 <sup>2</sup> Le corps électoral exprime sa volonté en assemblée communale ou par voie de scrutin.
 
 <sup>3</sup> Les compétences du corps électoral, l'organisation et le fonctionnement de l'assemblée communale, les scrutins et le droit d'initiative sont réglés par la loi, qui peut renvoyer au règlement communal.
 
-<sup>1</sup> L'assemblée communale peut être remplacée par un conseil
-
 ### Conseil général
 
 #### Art. 118 <a id="art-118"></a>
 
-général.
+<sup>1</sup> L'assemblée communale peut être remplacée par un conseil général.
 
 <sup>2</sup> L'élection, les compétences, l'organisation et le fonctionnement du conseil général, ainsi que le référendum contre ses décisions, sont réglés par la loi qui peut renvoyer au règlement communal.
 
 ### Conseil communal
 
-#### Art. 119 <sup>1</sup> Le conseil communal est l'autorité exécutive et administrative de la <a id="art-119"></a>
+#### Art. 119 <a id="art-119"></a>
 
-commune municipale.
+<sup>1</sup> Le conseil communal est l'autorité exécutive et administrative de la commune municipale.
 
 <sup>2</sup> Il est présidé par le maire.
 
@@ -1099,13 +1161,11 @@ Le Canton connaît, outre les communes municipales, des communes mixtes, des com
 
 ### 1. Les impôts et redevances
 
-<sup>1</sup> L'Etat et les communes perçoivent les impôts et autres
-
 #### Souveraineté fiscale
 
 ##### Art. 121 <a id="art-121"></a>
 
-contributions publiques nécessaires à l'exécution de leurs tâches.
+<sup>1</sup> L'Etat et les communes perçoivent les impôts et autres contributions publiques nécessaires à l'exécution de leurs tâches.
 
 <sup>2</sup> Les contributions publiques sont instituées et, pour l'essentiel, réglées par la loi.
 
@@ -1117,13 +1177,11 @@ Les contribuables participent solidairement, selon leur capacité économique, a
 
 ### 2. La gestion des finances publiques
 
-<sup>1</sup> L'Etat et les communes doivent être administrés dans un esprit
-
 #### Dispositions générales
 
 ##### Art. 123 <a id="art-123"></a>
 
-d'économie.
+<sup>1</sup> L'Etat et les communes doivent être administrés dans un esprit d'économie.
 
 <sup>2</sup> L'Etat gère ses finances en considérant les besoins de l'ensemble du Canton.
 
@@ -1133,13 +1191,11 @@ d'économie.
 
 <sup>5</sup> L'Etat organise le contrôle des finances cantonales et communales.
 
-<sup>1</sup> Le budget de l'Etat doit présenter un degré d'autofinancement
-
 #### Frein à l'endettement
 
 ##### Art. 123a[^n10] <a id="art-123a"></a>
 
-supérieur ou égal à 80%.
+<sup>1</sup> Le budget de l'Etat doit présenter un degré d'autofinancement supérieur ou égal à 80%.
 
 <sup>2</sup> En cas de découvert au bilan ou si la dette brute est supérieure à une fois et demie le montant budgétisé au titre des impôts cantonaux, le degré d'autofinancement doit être de 100% au moins.
 
@@ -1161,9 +1217,9 @@ Le budget et les comptes de l'Etat, ceux des communes, des syndicats de communes
 
 #### Financement
 
-##### Art. 125 Tout projet de loi, décret ou arrêté entraînant des dépenses est <a id="art-125"></a>
+##### Art. 125 <a id="art-125"></a>
 
-accompagné d'un plan de financement.
+Tout projet de loi, décret ou arrêté entraînant des dépenses est accompagné d'un plan de financement.
 
 ### 3. La péréquation financière
 
@@ -1177,7 +1233,9 @@ L'Etat prend des mesures pour atténuer les inégalités entre communes de capac
 
 #### Banque cantonale
 
-##### Art. 127 <sup>1</sup> L'Etat crée une banque cantonale placée sous sa surveillance. <a id="art-127"></a>
+##### Art. 127 <a id="art-127"></a>
+
+<sup>1</sup> L'Etat crée une banque cantonale placée sous sa surveillance.
 
 <sup>2</sup> Il en garantit les engagements.
 
@@ -1193,17 +1251,17 @@ L'Etat, les communes et les syndicats de communes peuvent participer à des entr
 
 #### Les régales
 
-##### Art. 129 La régale des mines et la régale des sels sont réservées à l'Etat. <a id="art-129"></a>
+##### Art. 129 <a id="art-129"></a>
+
+La régale des mines et la régale des sels sont réservées à l'Etat.
 
 ## VII. L'EGLISE ET L'ETAT
-
-<sup>1</sup> L'Eglise catholique romaine et l'Eglise réformée évangélique du
 
 ### Eglises reconnues
 
 #### Art. 130 <a id="art-130"></a>
 
-Canton sont reconnues collectivités de droit public.
+<sup>1</sup> L'Eglise catholique romaine et l'Eglise réformée évangélique du Canton sont reconnues collectivités de droit public.
 
 <sup>2</sup> Le Parlement peut reconnaître comme telles d'autres Eglises importantes et durables.
 
@@ -1211,7 +1269,9 @@ Canton sont reconnues collectivités de droit public.
 
 ### Autonomie
 
-#### Art. 131 <sup>1</sup> Les Eglises reconnues s'organisent de façon autonome. <a id="art-131"></a>
+#### Art. 131 <a id="art-131"></a>
+
+<sup>1</sup> Les Eglises reconnues s'organisent de façon autonome.
 
 <sup>2</sup> Chaque Eglise reconnue se donne une Constitution ecclésiastique, qui doit être adoptée par ses membres et approuvée par le Gouvernement.
 
@@ -1219,27 +1279,25 @@ Canton sont reconnues collectivités de droit public.
 
 ### Appartenance à une Eglise reconnue
 
-#### Art. 132 <sup>1</sup> Chaque habitant du Canton appartient à l'Eglise de sa confession <a id="art-132"></a>
+#### Art. 132 <a id="art-132"></a>
 
-s'il remplit les conditions qu'elle exige.
+<sup>1</sup> Chaque habitant du Canton appartient à l'Eglise de sa confession s'il remplit les conditions qu'elle exige.
 
 <sup>2</sup> Tout membre d'une Eglise reconnue peut en sortir par une déclaration écrite.
-
-<sup>1</sup> Les Eglises reconnues aménagent le territoire cantonal en
 
 ### Paroisses
 
 #### Art. 133 <a id="art-133"></a>
 
-paroisses, selon les dispositions de leur Constitution ecclésiastique.
+<sup>1</sup> Les Eglises reconnues aménagent le territoire cantonal en paroisses, selon les dispositions de leur Constitution ecclésiastique.
 
 <sup>2</sup> Les paroisses sont des collectivités de droit public.
 
 ### Finances
 
-#### Art. 134 <sup>1</sup> Les Eglises reconnues ou leurs paroisses peuvent percevoir des <a id="art-134"></a>
+#### Art. 134 <a id="art-134"></a>
 
-impôts sous forme de suppléments aux impôts spécifiés par la loi.
+<sup>1</sup> Les Eglises reconnues ou leurs paroisses peuvent percevoir des impôts sous forme de suppléments aux impôts spécifiés par la loi.
 
 <sup>2</sup> L'Etat et les communes collaborent à la perception de l'impôt ecclésiastique par l'entremise de leurs services administratifs.
 
@@ -1251,23 +1309,23 @@ impôts sous forme de suppléments aux impôts spécifiés par la loi.
 
 ### Principe
 
-#### Art. 135 <sup>1</sup> La Constitution peut être revisée en tout ou en partie. <a id="art-135"></a>
+#### Art. 135 <a id="art-135"></a>
+
+<sup>1</sup> La Constitution peut être revisée en tout ou en partie.
 
 <sup>2</sup> Toute revision doit être soumise au vote populaire.
 
-Revision partielle Art. 136 <sup>1</sup> La revision partielle suit la procédure législative ordinaire.
+Revision partielle Art. 136  <sup>1</sup> La revision partielle suit la procédure législative ordinaire.
 
 <sup>2</sup> Elle peut porter sur un ou plusieurs articles.
 
 <sup>3</sup> Elle ne doit concerner qu'une seule matière.
 
-<sup>1</sup> La revision totale de la Constitution est proposée au peuple par
-
 ### Revision totale
 
 #### Art. 137 <a id="art-137"></a>
 
-voie d'initiative populaire ou par le Parlement.
+<sup>1</sup> La revision totale de la Constitution est proposée au peuple par voie d'initiative populaire ou par le Parlement.
 
 <sup>2</sup> Un additif constitutionnel en règle les modalités.
 
@@ -1281,71 +1339,73 @@ La République et Canton du Jura peut accueillir toute partie du territoire jura
 
 [^art_138-1]: L'article 138 n'a pas obtenu la garantie fédérale. 
 
+### Processus tendant à la création d'un nouveau canton
+
+#### Art. 139[^n12] <a id="art-139"></a>
+
+Le Gouvernement est habilité à engager un processus tendant à la création d'un nouveau canton couvrant les territoires du Jura bernois et de la République et Canton du Jura, dans le respect du droit fédéral et des cantons concernés.
+
 ## DISPOSITIONS FINALES ET TRANSITOIRES
 
 ### Art. 1 <a id="art-1-2"></a>
 
 L'Assemblée constituante décrète l'entrée en vigueur simultanée ou successive des dispositions de la présente Constitution.
 
-### Art. 2 La Constitution jurassienne remplace celle du canton de Berne sur le <a id="art-2-2"></a>
+### Art. 2 <a id="art-2-2"></a>
 
-territoire de la République et Canton du Jura.
+La Constitution jurassienne remplace celle du canton de Berne sur le territoire de la République et Canton du Jura.
 
-### Art. 3 <sup>1</sup> La législation du canton de Berne est reçue en l'état qui est le sien le <a id="art-3-2"></a>
+### Art. 3 <a id="art-3-2"></a>
 
-jour qui précède l'entrée en vigueur de la Constitution, dans la mesure où elle n'y est pas contraire et pour autant qu'elle n'ait pas été modifiée selon une loi élaborée par l'Assemblée constituante et adoptée par le corps électoral.
+<sup>1</sup> La législation du canton de Berne est reçue en l'état qui est le sien le jour qui précède l'entrée en vigueur de la Constitution, dans la mesure où elle n'y est pas contraire et pour autant qu'elle n'ait pas été modifiée selon une loi élaborée par l'Assemblée constituante et adoptée par le corps électoral.
 
 <sup>2</sup> La législation devient celle de la République et Canton du Jura et le restera tant qu'elle n'aura pas été modifiée dans les formes prévues par la Constitution.
 
-### Art. 4 <sup>1</sup> L'Assemblée constituante tient lieu de parlement jusqu'au jour où le <a id="art-4-2"></a>
+### Art. 4 <a id="art-4-2"></a>
 
-parlement jurassien est constitué.
+<sup>1</sup> L'Assemblée constituante tient lieu de parlement jusqu'au jour où le parlement jurassien est constitué.
 
 <sup>2</sup> Elle en exerce les pouvoirs, à l'exception de ceux prévus à l'article 84, lettre a, de la Constitution.
 
-<sup>1</sup> Le Bureau de l'Assemblée constituante tient lieu de gouvernement
-
 ### Art. 5 <a id="art-5-2"></a>
 
-jusqu'au jour où le gouvernement jurassien est constitué.
+<sup>1</sup> Le Bureau de l'Assemblée constituante tient lieu de gouvernement jusqu'au jour où le gouvernement jurassien est constitué.
 
 <sup>2</sup> Il en exerce les pouvoirs, à l'exception de ceux prévus à l'article 92, lettre a, de la Constitution.
 
 <sup>3</sup> L'Assemblée constituante définit les tâches du Bureau.
 
-### Art. 6 <sup>1</sup> …[^n8] <a id="art-6-2"></a>
+### Art. 6 <a id="art-6-2"></a>
+
+<sup>1</sup> …[^n8]
 
 <sup>2</sup> Le Parlement se constitue le troisième lundi après son élection et le Gouvernement, le lendemain.
 
 <sup>3</sup> Les contestations sur l'exercice des droits politiques, l'organisation des élections et la constatation des résultats sont jugées par une commission de l'Assemblée constituante créée à cet effet.
 
-### Art. 7 Les députés au Conseil des Etats sont élus pour une période qui prend <a id="art-7-2"></a>
+### Art. 7 <a id="art-7-2"></a>
 
-fin en même temps que la législature du Conseil national.
+Les députés au Conseil des Etats sont élus pour une période qui prend fin en même temps que la législature du Conseil national.
 
-### Art. 8 En dérogation à l'article 62, alinéa 5, de la Constitution, aucun membre <a id="art-8-2"></a>
+### Art. 8 <a id="art-8-2"></a>
 
-du Gouvernement ne peut siéger à l'Assemblée fédérale dans les huit ans qui suivent l'élection du premier Gouvernement.
-
-<sup>1</sup> La loi facilite l'octroi de la citoyenneté jurassienne aux Confédérés
+En dérogation à l'article 62, alinéa 5, de la Constitution, aucun membre du Gouvernement ne peut siéger à l'Assemblée fédérale dans les huit ans qui suivent l'élection du premier Gouvernement.
 
 ### Art. 9 <a id="art-9-2"></a>
 
-établis le 23 juin 1974 sur le territoire du nouveau canton.
+<sup>1</sup> La loi facilite l'octroi de la citoyenneté jurassienne aux Confédérés établis le 23 juin 1974 sur le territoire du nouveau canton.
 
 <sup>2</sup> Ces dispositions légales resteront en vigueur cinq ans au plus.
 
-### Art. 10 <sup>1</sup> Toutes les affaires pendantes devant les autorités administratives et <a id="art-10-2"></a>
+### Art. 10 <a id="art-10-2"></a>
 
-judiciaires du canton de Berne passent aux autorités compétentes de la République et Canton du Jura lorsque celles-ci sont constituées.
+<sup>1</sup> Toutes les affaires pendantes devant les autorités administratives et judiciaires du canton de Berne passent aux autorités compétentes de la République et Canton du Jura lorsque celles-ci sont constituées.
 
 <sup>2</sup> Le Bureau de l'Assemblée constituante, puis le Gouvernement, peuvent passer des accords avec le canton de Berne pour que certaines affaires pendantes s'achèvent devant les autorités bernoises, le consentement des personnes en cause étant réservé.
 
-<sup>1</sup> Le Gouvernement fixe l'entrée en vigueur de la présente
-
 ### Art. 11[^n5] <a id="art-11-2"></a>
 
-modification.
+<sup>1</sup> Le Gouvernement fixe l'entrée en vigueur de la présente modification.
 
 <sup>2</sup> La loi peut prévoir une période transitoire pour la mise en place de la nouvelle organisation judiciaire.
 
@@ -1361,11 +1421,9 @@ Le Gouvernement fixe l'entrée en vigueur de la présente modification.
 
 Le Gouvernement fixe l'entrée en vigueur de la présente modification.
 
-<sup>1</sup> Le Gouvernement fixe l'entrée en vigueur de la présente
-
 ### Art. 14[^n8] <a id="art-14-2"></a>
 
-modification.
+<sup>1</sup> Le Gouvernement fixe l'entrée en vigueur de la présente modification.
 
 <sup>2</sup> Les députés, les membres du Gouvernement, les juges, les procureurs et les membres des autorités de district et de commune qui sont élus avant l'entrée en vigueur de la présente modification le restent jusqu'à la fin de la période de quatre ans pour laquelle ils ont été élus.
 
@@ -1383,7 +1441,11 @@ Acceptée en votation populaire le 5 avril 1987.
 
 Garantie fédérale accordée le 9 mars 1988.
 
-[^n4]: Modification de l'article 26 (Organisation du système hospitalier). Acceptée en votation populaire le 28 novembre 1993. Garantie fédérale accordée le 3 juin/16 septembre 1996.
+4)<sup>Modification de l'article 26 (Organisation du système hospitalier).</sup>
+
+Acceptée en votation populaire le 28 novembre 1993.
+
+Garantie fédérale accordée le 3 juin/16 septembre 1996.
 
 [^n5]: Modification des articles 69, 70, 74, 102 et 108; introduction de l'article 11 des dispositions finales et transitoires (Réforme de l'organisation judiciaire). Acceptée en votation populaire le 29 novembre 1998. Entrée en vigueur le 1 er janvier 2001 Garantie fédérale accordée le 5 juin/14 juin 2000.
 [^n6]: Modification de l'article 26, alinéa 2; introduction de l'article 12 des dispositions finales et transitoires (Transfert des charges de la santé à l'Etat). Acceptée en votation populaire le 26 septembre 2004. Entrée en vigueur le 1 er janvier 2005. Garantie fédérale accordée le 5 octobre/6 octobre 2005.
@@ -1396,6 +1458,7 @@ Garantie fédérale accordée le 9 mars 1988.
 [^n10]: Introduction des articles 77, lettre g, et 123a, nouvelle teneur de l'article 13 des dispositions finales et transitoires (Frein à l'endettement). Acceptée en votation populaire le 17 mai 2009. Entrée en vigueur le 1 er janvier 2011. Garantie fédérale accordée le 29 novembre/8 décembre 2010.
 
 [^n11]: Modification du texte introductif, du deuxième paragraphe du préambule, introduction de la section 7bis et de l'article 44a (Introduction des principes du développement durable). Acceptée en votation populaire le 28 novembre 2010. Garantie fédérale accordée le 29 février/6 mars 2012.
+[^n12]: Introduction de l'article 139 (Processus tendant à la création d'un nouveau canton). Acceptée en votation populaire le 24 novembre 2013. Garantie fédérale accordée le 5 mars/11 mars 2015.
 
 ## TABLE DES MATIERES
 
@@ -1447,7 +1510,7 @@ Développement de l'économie ..................................................
 
 ### 2. Les droits politiques
 
-Electeurs....................................................................................................... 70 Contenu des droits politiques........................................................................ 71 Jurassiens de l'extérieur ............................................................................... 72 Etrangers ...................................................................................................... 73 Elections populaires...................................................................................... 74 Initiative populaire cantonale : conditions ..................................................... 75 Article
+Electeurs ....................................................................................................... 70 Contenu des droits politiques ........................................................................ 71 Jurassiens de l'extérieur ............................................................................... 72 Etrangers ...................................................................................................... 73 Elections populaires ...................................................................................... 74 Initiative populaire cantonale : conditions ..................................................... 75 Article
 
 ### 3. Le Parlement
 
@@ -1455,7 +1518,7 @@ Electeurs.......................................................................
 
 ### 5. Les autorités judiciaires
 
-Indépendance.............................................................................................. 101 Tribunal de première instance..................................................................... 102 Tribunal cantonal......................................................................................... 103 Cour constitutionnelle.................................................................................. 104 Mineurs ....................................................................................................... 105 Ministère public ........................................................................................... 106 Renvoi ......................................................................................................... 107 Article
+Indépendance .............................................................................................. 101 Tribunal de première instance ..................................................................... 102 Tribunal cantonal ......................................................................................... 103 Cour constitutionnelle .................................................................................. 104 Mineurs ....................................................................................................... 105 Ministère public ........................................................................................... 106 Renvoi ......................................................................................................... 107 Article
 
 ## V. LES DISTRICTS ET LES COMMUNES
 
@@ -1475,7 +1538,7 @@ Indépendance...................................................................
 
 ### 2. La gestion des finances publiques
 
-Dispositions générales................................................................................ 123 Frein à l'endettement ................................................................................ 123a Publicité des comptes et du budget ............................................................ 124 Financement ............................................................................................... 125 Article
+Dispositions générales ................................................................................ 123 Frein à l'endettement ................................................................................ 123a Publicité des comptes et du budget ............................................................ 124 Financement ............................................................................................... 125 Article
 
 ### 3. La péréquation financière
 
