@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 52](https://img.shields.io/badge/Actes-52-A3261F)
+![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
 
 ## Domaines
 
@@ -35,6 +35,7 @@
 | [0.974.224.9](0.974.224.9%20Accord%20de%20coop%C3%A9ration%20scientifique%20et%20technique%20avec%20la%20R%C3%A9publique%20populaire%20de%20Chine%20%281989%29.md) | Accord de coopération scientifique et technique du 24 février 1989 entre la Confédération suisse et la République populaire de Chine |  | 1989-02-24 | 1989-02-24 ([RO 1989 637](https://fedlex.data.admin.ch/eli/oc/1989/637_637_637)) |
 | [0.974.226.3](0.974.226.3%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20de%20Colombie%20%281967%29.md) | Accord de coopération technique et scientifique du 1<sup>er</sup> février 1967 entre la Confédération suisse et la République de Colombie |  | 1969-11-15 | 1969-11-15 ([RO 1970 242](https://fedlex.data.admin.ch/eli/oc/1970/238_242_242)) |
 | [0.974.228.5](0.974.228.5%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20du%20Costa%20Rica%20%281971%29.md) | Accord de coopération technique et scientifique du 17 novembre 1971 entre la Confédération suisse et la République du Costa Rica |  | 1972-09-04 | 1972-09-04 ([RO 1972 3155](https://fedlex.data.admin.ch/eli/oc/1972/3101_3155_2937)) |
+| [0.974.232.1](0.974.232.1%20Accord-cadre%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20arabe%20d%27%C3%89gypte%20concernant%20la%20coop%C3%A9ration%E2%80%A6%20%282013%29.md) | Accord-cadre du 20 janvier 2013 entre le Conseil fédéral suisse et le Gouvernement de la République arabe d'Égypte concernant la coopération technique et financière et l'aide humanitaire |  | 2013-11-26 | 2013-11-26 ([RO 2014 147](https://fedlex.data.admin.ch/eli/oc/2014/18)) |
 | [0.974.232.3](0.974.232.3%20Accord%20cadre%20entre%20le%20Conseil%20f%C3%A9d%C3%A9ral%20et%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27El%20Salvador%20%281999%29.md) | Accord cadre du 23 juillet 1999 entre le Conseil fédéral et le Gouvernement de la République d'El Salvador |  | 1999-10-14 | 1999-10-14 ([RO 2001 60](https://fedlex.data.admin.ch/eli/oc/2001/12)) |
 | [0.974.232.7](0.974.232.7%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%E2%80%A6%20%281969%29.md) | Accord de coopération technique et scientifique du 4 juillet 1969 entre la Confédération suisse et le Gouvernement de la République de l'Équateur |  | 1970-01-02 | 1977-11-25 ([RO 1978 497](https://fedlex.data.admin.ch/eli/oc/1978/497_497_497)) |
 | [0.974.236.0](0.974.236.0%20Accord%20avec%20le%20Gouvernement%20de%20la%20G%C3%A9orgie%20concernant%20la%20coop%C3%A9ration%20technique%2C%20financi%C3%A8re%E2%80%A6%20%282005%29.md) | Accord du 17 janvier 2005 entre le Gouvernement de la Confédération suisse et le Gouvernement de la Géorgie concernant la coopération technique, financière et humanitaire |  | 2006-05-10 | 2006-05-10 ([RO 2006 3907](https://fedlex.data.admin.ch/eli/oc/2006/584)) |
