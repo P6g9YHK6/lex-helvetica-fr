@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2013-09-28"
+version_date: "2013-11-30"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -708,6 +708,10 @@ L’élection des maires et des adjoints se fait sur le même bulletin qui préc
 
 1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire, du 26 septembre 2010(44). L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des prud’hommes. 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le siège vacant.
 
+###### Art. 116A(57) Préavis <a id="art-116a"></a>
+
+1 Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature. 2 Lorsque le préavis est négatif, il en est fait mention dans la notice explicative.
+
 ###### Art. 117 Bulletin <a id="art-117"></a>
 
 1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire, du 26 septembre 2010 (44). Les candidats sont regroupés par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.(27) 2 Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas. 3 Si un candidat est porté pour deux fonctions différentes sur un même bulletin, les suffrages concernant ce candidat sont nuls. 4 Un candidat peut être porté à des fonctions différentes sur des bulletins différents et, s’il est élu à plusieurs fonctions à la fois, il doit opter.
@@ -1047,6 +1051,10 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode ordinaire de vote, l'utilisation et la mise en œuvre du vote électronique lors de votations fédérales doivent respecter les conditions posées par la législation fédérale sur les droits politiques.
 
+##### Art. 193(57) Dispositions transitoires <a id="art-193"></a>
+
+Modification du 4 octobre 2013 1 L’article 116A n’est applicable qu’à partir de l’élection des magistrats du pouvoir judiciaire du printemps 2014. 2 Lors de l’élection mentionnée à l’alinéa 1, seuls les candidats à un poste de juge titulaire sont tenus de joindre à leur candidature le préavis du conseil supérieur de la magistrature.
+
 #### Date Entrée en RSG Intitulé d'adoption vigueur
 
 15.10.1982 01.07.1983
@@ -1168,3 +1176,5 @@ Modifications :
 55\. n.t. : 24/6 21.03.2013 01.06.2013
 
 56\. n.t. : 66/3 28.06.2013 28.09.2013
+
+57\. n. : 116A, 193 04.10.2013 30.11.2013
