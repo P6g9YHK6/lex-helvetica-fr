@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2013-11-02"
+version_date: "2013-11-30"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -184,19 +184,18 @@ Lorsque l’ampleur de leur formation continue l’exige, les magistrats peuvent
 
 #### Chapitre III Surveillance
 
-##### Art. 15 Conseil supérieur de la magistrature <a id="art-15"></a>
+##### Art. 15(17) Conseil supérieur de la magistrature <a id="art-15"></a>
 
-Sans préjudice des règles du droit commun et des règles relatives à l’organisation intérieure et au fonctionnement des juridictions, les magistrats du pouvoir judiciaire sont soumis pendant la durée de leur fonction à la surveillance du conseil supérieur de la magistrature (ci-après : conseil).
+Les magistrats sont soumis à la surveillance du conseil supérieur de la magistrature (ci-après : conseil).
 
 ##### Art. 16 Fonction du conseil <a id="art-16"></a>
 
-1 Le conseil veille au bon fonctionnement des juridictions. 2 Il s’assure notamment que les magistrats exercent leur charge avec dignité, rigueur, assiduité, diligence et humanité.
+1 Le conseil veille au bon fonctionnement des juridictions. 2 Il s’assure notamment que les magistrats exercent leur charge avec dignité, rigueur, assiduité, diligence et humanité. 3 Il évalue en outre les compétences des candidats à un poste de magistrat et formule des préavis. (17)
 
 ##### Art. 17 Composition du conseil <a id="art-17"></a>
 
 1 Le conseil est composé :
 
-- a) du procureur général;
 - b) du président de la Cour de justice;
 - c) de 4 magistrats titulaires ou anciens magistrats titulaires du pouvoir judiciaire, élus par les magistrats titulaires en fonction;
 - d) de 3 membres désignés par le Conseil d’Etat, qui ne peuvent être magistrats ou avocats; (11)
@@ -208,9 +207,16 @@ Sans préjudice des règles du droit commun et des règles relatives à l’orga
 
 1 Le président de la Cour de justice préside le conseil. 2 Le conseil délibère valablement lorsque 7 de ses membres au moins sont présents. Il ne peut toutefois prononcer la destitution au sens de l’article 20, alinéa 1, lettre d, que si 9 de ses membres au moins sont présents. 3 Il statue à la majorité simple. En cas d’égalité, la voix du président est prépondérante. 4 Le président de juridiction à laquelle appartient le magistrat mis en cause participe à la délibération avec voix consultative, même lorsqu’il est par ailleurs membre du conseil. 5 Le conseil délibère à huis clos. 6 Le conseil adopte un règlement de fonctionnement. Ce dernier est publié au recueil systématique de la législation genevoise.
 
+##### Art. 18A(17) Convocation <a id="art-18a"></a>
+
+1 Le conseil se réunit sur convocation de son président ou lorsque 3 de ses membres le demandent. 2 Le président convoque le conseil notamment lorsque :
+
+- a) il prend connaissance de faits susceptibles, s’ils sont avérés, d’entraîner à l’égard du magistrat l’une des sanctions disciplinaires ou mesures prévues aux articles 20 et 21;
+- b) le conseil est saisi d’une demande de préavis selon l’article 22.
+
 ##### Art. 19 Procédure devant le conseil <a id="art-19"></a>
 
-1 Le conseil se réunit sur convocation de son président ou lorsque 3 de ses membres le demandent. 2 Le président doit convoquer le conseil lorsqu’il prend connaissance de faits susceptibles, s’ils sont avérés, d’entraîner à l’égard d’un magistrat l’une des sanctions disciplinaires ou mesures prévues aux articles 20 et 21. 3 Le président peut classer les plaintes qui lui apparaissent manifestement mal fondées et en informe alors les membres du conseil. Ce dernier doit se réunir si le plaignant persiste dans sa plainte. Si le conseil estime que la plainte est téméraire, il peut prononcer un avertissement et, en cas de récidive, infliger au plaignant une amende de 1000 F au plus. L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.(11) 4 Le conseil est libre d’ordonner dans chaque cas toutes les mesures préparatoires qui lui paraissent utiles. Il peut déléguer l’instruction d’un dossier à un ou plusieurs de ses membres. 5 Le conseil entend le plaignant et le magistrat mis en cause. Ces derniers peuvent se faire assister d’un avocat. 6 Les décisions sont communiquées au plaignant. 7 La loi sur la procédure administrative, du 12 septembre 1985, s’applique pour le surplus. 8 S’il l’estime opportun, le conseil peut ordonner la publication de ses décisions.
+1 Le président peut classer les plaintes qui lui apparaissent manifestement mal fondées et en informe alors les membres du conseil. Ce dernier doit se réunir si le plaignant persiste dans sa plainte. Si le conseil estime que la plainte est téméraire, il peut prononcer un avertissement et, en cas de récidive, infliger au plaignant une amende de 1000 F au plus. L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.(17) 2 Le conseil est libre d’ordonner dans chaque cas toutes les mesures préparatoires qui lui paraissent utiles. Il peut déléguer l’instruction d’un dossier à un ou plusieurs de ses membres.(17) 3 Le conseil entend le plaignant et le magistrat mis en cause. Ces derniers peuvent se faire assister d’un avocat. (17) 4 Les décisions sont communiquées au plaignant. (17) 5 La loi sur la procédure administrative, du 12 septembre 1985, s’applique pour le surplus. (17) 6 S’il l’estime opportun, le conseil peut ordonner la publication de ses décisions. (17)
 
 ##### Art. 20 Sanctions disciplinaires <a id="art-20"></a>
 
@@ -233,9 +239,9 @@ Sans préjudice des règles du droit commun et des règles relatives à l’orga
 
 2 Le conseil peut enjoindre un magistrat de compléter sa formation professionnelle.
 
-##### Art. 22 Information préalable à une élection judiciaire <a id="art-22"></a>
+##### Art. 22(17) Préavis <a id="art-22"></a>
 
-1 Chaque parti siégeant au Grand Conseil désigne un représentant que le président du conseil informe des sanctions rendues à l’encontre d’un magistrat appelé à changer de fonction au cours de sa carrière ou à être réélu à l’occasion de l’élection générale. 2 Si une procédure disciplinaire est en cours, le président du conseil en rend compte.
+1 Celui qui sollicite le préavis du conseil supérieur de la magistrature indique s’il entend briguer un poste de magistrat titulaire, de juge suppléant, de juge assesseur ou de juge prud’homme. 2 Le préavis porte sur les compétences du candidat et son aptitude à devenir magistrat ou à être élu ou réélu dans la catégorie de fonction concernée. Lorsque le préavis est négatif, il est sommairement motivé et mentionne la position du candidat. Lorsque le préavis porte sur un magistrat en fonction, il mentionne les sanctions disciplinaires prononcées contre lui et les procédures disciplinaires en cours. 3 Le conseil peut confier aux services centraux du pouvoir judiciaire la mission de réunir des informations sur le candidat et celle de l’assister dans sa tâche. En cas de préavis négatif, le conseil doit avoir préalablement entendu lui-même le candidat. 4 La participation d’un membre du conseil à une procédure de préavis ne constitue pas une cause ultérieure de récusation.
 
 ##### Art. 23 Rapport annuel <a id="art-23"></a>
 
@@ -654,7 +660,6 @@ Le Ministère public est doté :
 
 1 Les premiers procureurs sont élus parmi les procureurs par un collège composé :
 
-- a) du procureur général;
 - b) du vice-président de la Cour de justice en charge de la section pénale;
 - c) du président du Tribunal pénal;
 - d) de 2 procureurs élus par la séance plénière du Ministère public.
@@ -1186,3 +1191,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 15\. n.t. : 76/b 21.03.2013 18.05.2013
 
 16\. n.t. : 83/3 22.09.2013 02.11.2013
+
+17\. n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22; a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
