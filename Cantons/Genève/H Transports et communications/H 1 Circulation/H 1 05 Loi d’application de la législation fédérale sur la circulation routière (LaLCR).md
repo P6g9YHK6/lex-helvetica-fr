@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2013-03-04"
+version_date: "2013-11-30"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -93,6 +93,10 @@ Toute réglementation locale du trafic adoptée par le département fait l’obj
 ##### Art. 8 Signalisation particulière <a id="art-8"></a>
 
 La signalisation routière placée pour des tiers, en particulier les indicateurs de direction signalant un établissement industriel ou commercial ou un site d’intérêt touristique, est à la charge du bénéficiaire.
+
+##### Art. 8A(24) Transport professionnel de personnes handicapées <a id="art-8a"></a>
+
+Les véhicules sérigraphiés et spécialement équipés, affectés au transport professionnel de personnes handicapées, au bénéfice d’une concession délivrée par le département, sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI, à condition qu’ils transportent effectivement une ou plusieurs personnes handicapées.
 
 ## Chapitre III Conducteurs et véhicules
 
@@ -214,3 +218,4 @@ Modifications et commentaire :
 | 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 9, 12/5, 13) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
 | 23. n.t. : rectification selon 7C/1, B 2 05 (17) | 04.03.2013 | 04.03.2013 |
+| 24. n. : 8A | 04.10.2013 | 30.11.2013 |
