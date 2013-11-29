@@ -4,7 +4,7 @@ nr: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 short: "LTRPJ"
 link: "https://www.lexfind.ch/fe/de/tol/31475"
-version_date: "2012-01-01"
+version_date: "2013-11-30"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -42,13 +42,15 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 2 Il n’est pas tenu compte de ces indemnités dans le calcul de la pension de retraite. 3 L’indemnité prévue à l’alinéa 1, lettre c, est cumulée, le cas échéant, avec celles des lettres a et b. (41)
 
-### Art. 5(39) Indemnités aux juges de la Cour d’appel du pouvoir judiciaire, aux juges suppléants et aux juges assesseurs <a id="art-5"></a>
+### Art. 5(43) Autres indemnités <a id="art-5"></a>
 
-Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent :
+Un règlement du Conseil d'Etat fixe le montant des indemnités que reçoivent :
 
-- a) les juges de la Cour d’appel du pouvoir judiciaire;
+- a) les juges de la Cour d'appel du pouvoir judiciaire;
 - b) les juges suppléants;
-- c) les juges assesseurs.
+- c) les juges assesseurs;
+- d) les membres du Tribunal arbitral;
+- e) les membres du conseil supérieur de la magistrature.
 
 ## Chapitre II(26) Caisse de prévoyance
 
@@ -195,3 +197,4 @@ n.t. : 2/1a, 4/1, 9/2, 16/1, 16A/2
 | 40. n.t. : 10/6 | 10.06.2011 | 30.08.2011 |
 | 41. n. : 4/3, 13A, 18/8; n.t. : 2, 4/1; a. : 1/3 | 23.06.2011 | 01.07.2011 |
 | 42. n.t. : 6/4 | 14.10.2011 | 01.01.2012 |
+| 43. n.t. : 5 | 20.09.2013 | 30.11.2013 |
