@@ -4,7 +4,7 @@ nr: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 short: "LTaxis"
 link: "https://www.lexfind.ch/fe/de/tol/31348"
-version_date: "2013-03-04"
+version_date: "2013-11-30"
 type: "Loi"
 in_force_since: "2005-05-15"
 source_format: "pdf"
@@ -60,7 +60,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a) le transport par ambulance;
 - b) le transport de personnes en trafic de ligne exercé par l’octroi d’une concession;
 - c) le transport des travailleurs et auxiliaires d’une entreprise lorsque tant les personnes transportées que le chauffeur sont employés par l’entreprise ou le même groupe d’entreprises;
-- d) le transport occasionnel de personnes lorsque l’activité du chauffeur ne consiste pas en sa profession principale ou accessoire et qu’aucune rémunération n’est perçue par le chauffeur ou le détenteur du véhicule.
+- d) le transport occasionnel de personnes lorsque l’activité du chauffeur ne consiste pas en sa profession principale ou accessoire et qu’aucune rémunération n’est perçue par le chauffeur ou le détenteur du véhicule;
+- e) le transport professionnel de personnes handicapées au sens de l’article 8A de la loi d’application de la législation fédérale sur la circulation routière, du 18 décembre 1987, réalisé au moyen de véhicules sérigraphiés, spécialement équipés, et au bénéfice d’une concession y relative délivrée par le département compétent en matière de gestion de la circulation.(8)
 
 2 L’emploi d’un véhicule équipé pour le transport professionnel afin d’effectuer des courses privées n’est pas soumis à la loi, sous réserve des obligations découlant des articles 4, alinéa 3, 15, 16 et 23 de l’ordonnance fédérale sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de personnes et de voitures de tourisme lourdes (OTR 2).
 
@@ -497,3 +498,4 @@ a. : 22/8 (Arrêt TF 2P.83/2006)
 | 5. n.t. : rectification selon 7C/1, B 2 05 (48/1) | 11.11.2008 | 11.11.2008 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (2/2) | 18.05.2010 | 18.05.2010 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (48/1) | 04.03.2013 | 04.03.2013 |
+| 8. n. : 4/1e | 04.10.2013 | 30.11.2013 |
