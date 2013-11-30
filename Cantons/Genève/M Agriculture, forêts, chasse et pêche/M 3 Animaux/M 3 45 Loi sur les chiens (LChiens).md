@@ -4,7 +4,7 @@ nr: "M 3 45"
 title: "Loi sur les chiens"
 short: "LChiens"
 link: "https://www.lexfind.ch/fe/de/tol/31214"
-version_date: "2011-08-30"
+version_date: "2013-12-01"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -172,7 +172,7 @@ Sont considérés comme pouvant présenter un danger potentiel les chiens de gra
 
 #### Art. 28 Autorisation de détention <a id="art-28"></a>
 
-1 Les détenteurs de chiens de grande taille doivent annoncer leur animal, avant qu'il n'atteigne l'âge de 18 mois, à un éducateur canin en vue de passer et réussir le test de maîtrise et de comportement. 2 L'attestation de réussite du test de maîtrise et de comportement vaut autorisation de détention. 3 Tout changement d'adresse, de détenteur, de même que la mort, la cession, le vol ou la disparition du chien doivent être annoncés par le détenteur dans les 10 jours au département. 4 La personne souhaitant acquérir auprès d'un tiers un chien de grande taille autorisé et âgé de moins de 8 ans est tenue aux mêmes obligations.
+1 Les détenteurs de chiens de grande taille doivent annoncer leur animal, avant qu'il n'atteigne l'âge de 18 mois, à un éducateur canin en vue de passer et réussir le test de maîtrise et de comportement. 2 L'attestation de réussite du test de maîtrise et de comportement vaut autorisation de détention. 3 Tout changement d’adresse, de détenteur, de même que la mort, la cession, le vol ou la disparition du chien doivent être annoncés par le détenteur dans les 10 jours au département. Sur demande de ce dernier, l’office cantonal de la population lui communique tout changement d’adresse, conformément à l’article 34, alinéa 3.(1) 4 La personne souhaitant acquérir auprès d'un tiers un chien de grande taille autorisé et âgé de moins de 8 ans est tenue aux mêmes obligations.
 
 ### Section 4 Chiens d'intervention utilisés par la police et les entreprises de sécurité
 
@@ -202,16 +202,16 @@ Sont considérés comme errants les chiens non enregistrés dans la banque de do
 
 ### Art. 34 Contenu et utilisation <a id="art-34"></a>
 
-1 La banque de données visée par l'article 7 contient les informations relatives à l'ensemble des chiens dont les détenteurs sont domiciliés dans le canton. 2 Cette banque de données sert également de registre fiscal en vue de la perception des impôts cantonal et communal sur les chiens.
+1 La banque de données visée par l'article 7 contient les informations relatives à l'ensemble des chiens dont les détenteurs sont domiciliés dans le canton. 2 Cette banque de données sert également de base pour l’établissement du registre fiscal en vue de la perception des impôts cantonal et communal sur les chiens. A cette fin, les détenteurs de chiens sont identifiés au moyen d’un numéro d’identification personnel commun délivré par l’office cantonal de la population. Les dispositions de la loi instituant les numéros d’identification personnels communs, du 20 septembre 2013, sont applicables.(1) 3 Sur demande du département, les données actualisées relatives aux détenteurs lui sont communiquées par l’office cantonal de la population. (1)
 
 ### Art. 35 Accès aux données <a id="art-35"></a>
 
-1 Les autorités chargées de la taxation et de la délivrance de la marque de contrôle ainsi que les agents de la force publique, les gardes-faune et les agents de la police municipale peuvent obtenir la communication des données contenues dans la banque de données et exploiter celles-ci dans la mesure nécessaire à l'accomplissement de leurs tâches légales. 2 Par règlement, le Conseil d'Etat précise notamment :
+1 Les autorités chargées de la taxation et de la délivrance de la marque de contrôle ainsi que les agents de la force publique, les gardes-faune et les agents de la police municipale peuvent obtenir la communication des données contenues dans la banque de données et exploiter celles-ci dans la mesure nécessaire à l'accomplissement de leurs tâches légales. 2 Dans la même mesure, les autorités chargées de la taxation ainsi que le département sont en outre autorisés à utiliser un numéro d’identification personnel commun délivré par l’office cantonal de la population. Les dispositions de la loi instituant les numéros d’identification personnels communs, du 20 septembre 2013, sont applicables.(1) 3 Par règlement, le Conseil d'Etat précise notamment :
 
 - a) les données qui doivent être relevées au moment de l'identification du chien et le contenu de la banque de données;
 - b) les procédures d'identification et d'enregistrement;
 - c) l'accès et l'utilisation des données;
-- d) la répartition des responsabilités des autorités chargées d'exploiter les données.
+- d) la répartition des responsabilités des autorités chargées d'exploiter les données.(1)
 
 ## Chapitre VII Mesures et sanctions
 
@@ -286,4 +286,9 @@ Cours théorique 1 Ne sont pas soumises à l'obligation de suivre le cours théo
 
 ### Lsur les chiens
 
-Modification : néant
+Modifications :
+
+| 1. n. : 34/3, (d. : 35/2 >> 35/3) 35/2; | 20.09.2013 | 01.12.2013 |
+|---|---|---|
+
+n.t. : 28/3, 34/2
