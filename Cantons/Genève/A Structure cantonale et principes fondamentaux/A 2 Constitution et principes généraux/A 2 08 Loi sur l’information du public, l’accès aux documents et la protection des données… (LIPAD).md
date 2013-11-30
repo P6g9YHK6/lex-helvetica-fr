@@ -4,7 +4,7 @@ nr: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 short: "LIPAD"
 link: "https://www.lexfind.ch/fe/de/tol/31380"
-version_date: "2013-11-16"
+version_date: "2013-12-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -71,7 +71,8 @@ Dans la présente loi et ses règlements d’application, on entend par :
 - e) traitement, toute opération relative à des données personnelles – quels que soient les moyens et procédés utilisés – notamment la collecte, la conservation, l'exploitation, la modification, la communication, l'archivage ou la destruction de données;
 - f) communication, le fait de rendre accessibles des données personnelles ou un document, par exemple en autorisant leur consultation, en les transmettant ou en les diffusant;
 - g) personne concernée, la personne physique ou morale au sujet de laquelle des données sont traitées;
-- h) organe, tout membre ou tout mandataire d'une institutionvisée à l’article 3 et assumant, pour le compte de celle-ci, la diffusion active des informations prévue à l’article 18, le traitement des demandes d’accès aux documents régies par la présente loi, ou celui de données personnelles.
+- h) organe, tout membre ou tout mandataire d'une institutionvisée à l’article 3 et assumant, pour le compte de celle-ci, la diffusion active des informations prévue à l’article 18, le traitement des demandes d’accès aux documents régies par la présente loi, ou celui de données personnelles;
+- i) numéro d’identification personnel commun, le numéro commun à deux ou plusieurs institutions constitué d’une suite de chiffres, comprenant cas échéant des lettres et signes, qui est destiné à identifier des personnes physiques ou morales recensées auprès de ces institutions.(8)
 
 ## Titre II(2) Information du public et accès aux documents
 
@@ -639,3 +640,5 @@ Modifications :
 6\. n.t. : rectification selon 7C/1, B 2 05 (29/2) 04.03.2013 04.03.2013
 
 7\. n. : 53A, 68/6; n.t. : 53, 54/3 20.09.2013 16.11.2013
+
+8\. n. : 4/i 20.09.2013 01.12.2013
