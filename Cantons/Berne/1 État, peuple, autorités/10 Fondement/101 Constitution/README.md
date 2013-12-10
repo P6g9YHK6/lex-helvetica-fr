@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [101.1](101.1%20Constitution%20du%20canton%20de%20Berne%20%28ConstC%29.md) | Constitution du canton de Berne | ConstC | 2006-06-01 | 2013-01-01 |
+| [101.1](101.1%20Constitution%20du%20canton%20de%20Berne%20%28ConstC%20%5B1%5D%29.md) | Constitution du canton de Berne | ConstC [1] | 2006-06-01 | 2013-12-11 |
