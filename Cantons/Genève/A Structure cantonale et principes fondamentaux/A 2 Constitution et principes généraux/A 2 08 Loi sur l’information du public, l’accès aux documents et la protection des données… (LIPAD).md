@@ -4,7 +4,7 @@ nr: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 short: "LIPAD"
 link: "https://www.lexfind.ch/fe/de/tol/31380"
-version_date: "2013-12-01"
+version_date: "2013-12-11"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -481,11 +481,11 @@ Afin de garantir une application coordonnée des principes applicables en matiè
 
 #### Art. 54(2) Statut <a id="art-54"></a>
 
-Indépendance 1 Le préposé cantonal s'acquitte de ses tâches en toute indépendance et de manière autonome. Il est toutefois rattaché administrativement à la chancellerie d’Etat, aux fins de l’exercice des droits et de l’allocation des moyens garantis par la présente loi, en vue de l’accomplissement de ses tâches légales. Récusation 2 Il doit se récuser aux conditions fixées par l’article 15, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985. Rémunération 3 Le Conseil d’Etat fixe le mode de rémunération du préposé cantonal et du préposé adjoint. (7) 4 Ils peuvent être mis au bénéfice de la même protection sociale que celle accordée aux agents de la fonction publique cantonale.
+Indépendance et autonomie 1 Le préposé cantonal et le préposé adjoint s’acquittent de leurs tâches en toute indépendance et de manière autonome. Ils sont toutefois rattachés administrativement au département présidentiel, aux fins de l’exercice des droits et de l’allocation des moyens garantis par la présente loi, en vue de l’accomplissement de leurs tâches légales.(7) Récusation 2 Il doit se récuser aux conditions fixées par l’article 15, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985. Rémunération 3 Le Conseil d’Etat fixe le mode de rémunération du préposé cantonal et du préposé adjoint. (7) 4 Ils peuvent être mis au bénéfice de la même protection sociale que celle accordée aux agents de la fonction publique cantonale.
 
 #### Art. 55(2) Ressources <a id="art-55"></a>
 
-Budget spécifique 1 Les ressources mises à la disposition du préposé cantonal et de son secrétariat sont définies par la loi budgétaire annuelle et libellées sous un centre de responsabilité spécifique. 2 Elles sont gérées par le préposé cantonal conformément aux prescriptions en vigueur dans l'administration cantonale, sans préjudice des compétences dévolues aux organes de contrôle instaurés par la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995, et la loi instituant une Cour des comptes, du 10 juin 2005. Secrétariat permanent 3 Il dispose d’un secrétariat permanent rattaché administrativement à la chancellerie d’Etat, doté du personnel nécessaire. Imputation à des tiers 4 Le financement de l’activité du préposé cantonal peut être mis à la charge des institutions publiques ou des personnes morales et privées visées à l’article 3, alinéas 1 et 2. Le Conseil d’Etat détermine dans quelle mesure et à quelles conditions.
+Budget spécifique 1 Les ressources mises à la disposition du préposé cantonal et de son secrétariat sont définies par la loi budgétaire annuelle et libellées sous un centre de responsabilité spécifique. 2 Elles sont gérées par le préposé cantonal conformément aux prescriptions en vigueur dans l'administration cantonale, sans préjudice des compétences dévolues aux organes de contrôle instaurés par la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995, et la loi instituant une Cour des comptes, du 10 juin 2005. Secrétariat permanent 3 Il dispose d’un secrétariat permanent rattaché administrativement au département présidentiel et doté de personnel administratif et technique (PAT). (7) Imputation à des tiers 4 Le financement de l’activité du préposé cantonal peut être mis à la charge des institutions publiques ou des personnes morales et privées visées à l’article 3, alinéas 1 et 2. Le Conseil d’Etat détermine dans quelle mesure et à quelles conditions.
 
 #### Art. 56(2) Compétences <a id="art-56"></a>
 
@@ -639,6 +639,6 @@ Modifications :
 
 6\. n.t. : rectification selon 7C/1, B 2 05 (29/2) 04.03.2013 04.03.2013
 
-7\. n. : 53A, 68/6; n.t. : 53, 54/3 20.09.2013 16.11.2013
+7\. n. : 53A, 68/6; n.t. : 53, 54/3; 20.09.2013 16.11.2013 n.t. : 54/1, 55/3 11.12.2013
 
 8\. n. : 4/i 20.09.2013 01.12.2013
