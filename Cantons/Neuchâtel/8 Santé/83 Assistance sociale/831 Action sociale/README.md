@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [831.4](831.4%20Loi%20sur%20l%27harmonisation%20et%20la%20coordination%20des%20prestations%20sociales%20%28LHaCoPS%29.md) | Loi sur l'harmonisation et la coordination des prestations sociales | LHaCoPS | 2005-05-01 | 2007-01-01 |
 | [831.40](831.40%20R%C3%A8glement%20relatif%20%C3%A0%20l%27unit%C3%A9%20%C3%A9conomique%20de%20r%C3%A9f%C3%A9rence%20%28RELHaCoPS%29.md) | Règlement relatif à l'unité économique de référence | RELHaCoPS | 2008-04-02 | 2008-04-02 |
 | [831.41](831.41%20R%C3%A8glement%20relatif%20au%20revenu%20d%C3%A9terminant%20unifi%C3%A9.md) | Règlement relatif au revenu déterminant unifié |  | 2008-04-02 | 2008-04-02 |
+| [831.42](831.42%20Arr%C3%AAt%C3%A9%20portant%20sur%20la%20reconnaissance%2C%20la%20dotation%20initiale%20et%20le%20financement%20des%20guichets%20sociaux%E2%80%A6.md) | Arrêté portant sur la reconnaissance, la dotation initiale et le financement des guichets sociaux régionaux |  | 2013-12-18 | 2013-12-18 |
