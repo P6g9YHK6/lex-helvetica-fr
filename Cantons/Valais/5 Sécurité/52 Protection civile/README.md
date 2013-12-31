@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [520.1](520.1%20Loi%20sur%20la%20protection%20civile%20%28LPCi%29.md) | Loi sur la protection civile | LPCi | 2006-01-01 | 2012-01-01 |
+| [520.1](520.1%20Loi%20sur%20la%20protection%20civile%20%28LPCi%29.md) | Loi sur la protection civile | LPCi | 2006-01-01 | 2014-01-01 |
 | [520.100](520.100%20Ordonnance%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20protection%20civile%20%28OPCi%29.md) | Ordonnance d'exécution de la loi sur la protection civile | OPCi | 2006-01-01 | 2012-01-01 |
 | [520.101](520.101%20R%C3%A8glement%20concernant%20l%27administration%20durant%20le%20service%20de%20protection%20civile%20aux%20niveaux%E2%80%A6%20%28RASPCi%29.md) | Règlement concernant l'administration durant le service de protection civile aux niveaux communal et cantonal | RASPCi | 2006-06-09 | 2006-06-09 |
 | [520.110](520.110%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20des%20contributions%20de%20remplacement%20et%20de%20rachat%20pour%20les%20abris%E2%80%A6.md) | Arrêté fixant le montant des contributions de remplacement et de rachat pour les abris de la protection civile |  | 2007-01-01 | 2012-01-01 |
