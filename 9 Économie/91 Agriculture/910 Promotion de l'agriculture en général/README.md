@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -13,7 +13,6 @@
 | [910.12](910.12%20Ordonnance%20concernant%20la%20protection%20des%20appellations%20d%27origine%E2%80%A6%20%28Ordonnance%20sur%20les%20AOP%20et%20les%20IGP%29.md) | Ordonnance du 28 mai 1997 concernant la protection des appellations d'origine et des indications géographiques des produits agricoles, des produits agricoles transformés, des produits sylvicoles et des produits sylvicoles transformés (Ordonnance sur les AOP et les IGP) |  | 1997-07-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [910.124](910.124%20Ordonnance%20du%20DEFR%20sur%20les%20exigences%20minimales%20relatives%20au%20contr%C3%B4le%20des%20appellations%20d%27origine%E2%80%A6.md) | Ordonnance du DEFR du 11 juin 1999 sur les exigences minimales relatives au contrôle des appellations d'origine et des indications géographiques protégées (Ordonnance sur le contrôle des AOP et des IGP) |  | 1999-07-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [910.13](910.13%20Ordonnance%20sur%20les%20paiements%20directs%20vers%C3%A9s%20dans%20l%27agriculture%20%28Ordonnance%20sur%20les%20paiements%E2%80%A6.md) | Ordonnance du 7 décembre 1998 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD) | OPD | 1999-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [910.132.4](910.132.4%20Ordonnance%20du%20DEFR%20sur%20les%20programmes%20%C3%A9thologiques%20%28Ordonnance%20sur%20les%20%C3%A9thoprogrammes%29.md) | Ordonnance du DEFR du 25 juin 2008 sur les programmes éthologiques (Ordonnance sur les éthoprogrammes) |  | 2008-10-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [910.133](910.133%20Ordonnance%20sur%20les%20contributions%20d%27estivage%20%28OCest%29.md) | Ordonnance du 14 novembre 2007 sur les contributions d'estivage (OCest) | OCest | 2009-01-01 | 2012-01-01 ([RO 2011 5297](https://fedlex.data.admin.ch/eli/oc/2011/766)) |
 | [910.133.2](910.133.2%20Ordonnance%20de%20l%27OFAG%20sur%20la%20gestion%20des%20exploitations%20d%27estivage.md) | Ordonnance de l'OFAG du 29 mars 2000 sur la gestion des exploitations d'estivage |  | 2000-05-01 | 2004-05-01 ([RO 2004 2087](https://fedlex.data.admin.ch/eli/oc/2004/240)) |
 | [910.14](910.14%20Ordonnance%20sur%20la%20promotion%20r%C3%A9gionale%20de%20la%20qualit%C3%A9%20et%20de%20la%20mise%20en%20r%C3%A9seau%20des%20surfaces%E2%80%A6.md) | Ordonnance du 4 avril 2001 sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture (Ordonnance sur la qualité écologique, OQE) | OQE | 2001-05-01 | 2011-01-01 ([RO 2010 5855](https://fedlex.data.admin.ch/eli/oc/2010/835)) |
