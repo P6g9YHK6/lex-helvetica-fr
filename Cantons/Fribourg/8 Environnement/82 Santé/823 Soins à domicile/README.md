@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [823.1](823.1%20Loi%20sur%20l%27aide%20et%20les%20soins%20%C3%A0%20domicile%20%28LASD%29.md) | Loi sur l'aide et les soins à domicile | LASD | 2006-01-01 | 2011-01-01 |
+| [823.1](823.1%20Loi%20sur%20l%27aide%20et%20les%20soins%20%C3%A0%20domicile%20%28LASD%29.md) | Loi sur l'aide et les soins à domicile | LASD | 2006-01-01 | 2014-01-01 |
 | [823.11](823.11%20R%C3%A8glement%20sur%20l%27aide%20et%20les%20soins%20%C3%A0%20domicile%20%28RASD%29.md) | Règlement sur l'aide et les soins à domicile | RASD | 2006-01-01 | 2011-01-01 |
 | [823.112](823.112%20Ordonnance%20DSAS%20fixant%20l%27horaire%20d%27intervention%20des%20services%20d%27aide%20et%20de%20soins%20%C3%A0%20domicile.md) | Ordonnance DSAS fixant l'horaire d'intervention des services d'aide et de soins à domicile |  | 2006-04-01 | 2006-04-01 ([FR 2006_013](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1205/pdf_file)) |
 | [823.12](823.12%20Ordonnance%20fixant%20le%20montant%20de%20l%27indemnit%C3%A9%20forfaitaire%20en%20mati%C3%A8re%20d%27aide%20et%20de%20soins%20%C3%A0%20domicile.md) | Ordonnance fixant le montant de l'indemnité forfaitaire en matière d'aide et de soins à domicile |  | 2006-01-01 | 2008-01-01 ([FR 2008_108](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1245/pdf_file)) |
