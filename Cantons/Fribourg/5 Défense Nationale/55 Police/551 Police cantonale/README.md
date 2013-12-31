@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [551.1](551.1%20Loi%20sur%20la%20Police%20cantonale%20%28LPol%29.md) | Loi sur la Police cantonale | LPol | 1992-01-01 | 2011-01-01 ([FR 2009_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/595/pdf_file)) |
+| [551.1](551.1%20Loi%20sur%20la%20Police%20cantonale%20%28LPol%29.md) | Loi sur la Police cantonale | LPol | 1992-01-01 | 2014-01-01 ([FR 2013_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3757/pdf_file)) |
 | [551.12](551.12%20Ordonnance%20instituant%20un%20Conseil%20cantonal%20de%20pr%C3%A9vention%20et%20de%20s%C3%A9curit%C3%A9.md) | Ordonnance instituant un Conseil cantonal de prévention et de sécurité |  | 2009-07-01 | 2012-01-01 ([FR 2010_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/511/pdf_file)) |
 | [551.13](551.13%20Ordonnance%20concernant%20l%E2%80%99avancement%20et%20la%20promotion%20des%20agents%20et%20agentes%20de%20la%20Police%20cantonale.md) | Ordonnance concernant l’avancement et la promotion des agents et agentes de la Police cantonale |  | 2003-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [551.17](551.17%20Ordonnance%20concernant%20les%20profils%20d%27ADN.md) | Ordonnance concernant les profils d'ADN |  | 2005-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
