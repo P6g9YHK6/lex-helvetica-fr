@@ -4,7 +4,7 @@ nr: "D 1 12"
 title: "Loi instituant une Cour des comptes"
 short: "LICC"
 link: "https://www.lexfind.ch/fe/de/tol/31726"
-version_date: "2011-06-16"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2006-01-26"
 source_format: "pdf"
@@ -40,7 +40,7 @@ Sont soumises aux contrôles effectués par la Cour des comptes les entités sui
 - d) les institutions cantonales de droit public;
 - e) les autorités communales, les services et les institutions qui en dépendent;
 - f) les institutions privées dans lesquelles l’Etat possède une participation financière majoritaire ou une représentation majoritaire au sein des organes supérieurs de l’institution;
-- g) les organismes privés bénéficiant d’une subvention de l’Etat, au sens de l’article 35 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993;(1)
+- g) les organismes privés bénéficiant d’une subvention de l’Etat, au sens de l’article 44 de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013; (8)
 - h) le secrétariat général de l’Assemblée constituante.(4)
 
 ## Chapitre II Organisation
@@ -143,3 +143,4 @@ Modifications et commentaire :
 | 5. n.t. : rectification selon 7C/1, B 2 05 (6/4a, 6/5) | 31.08.2010 | 31.08.2010 |
 | 6. n.t. : 10/1 | 26.09.2010 | 01.01.2011 |
 | 7. n. : 7A | 14.04.2011 | 16.06.2011 |
+| 8. n.t. : 3/g | 04.10.2013 | 01.01.2014 |

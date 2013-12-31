@@ -4,7 +4,7 @@ nr: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 short: "LIPH"
 link: "https://www.lexfind.ch/fe/de/tol/31374"
-version_date: "2013-01-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -72,7 +72,7 @@ Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du
 
 #### Art. 9(6) Principe <a id="art-9"></a>
 
-1 Conformément à la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides, du 6 octobre 2006, (ci-après : loi fédérale), l'Etat garantit que les personnes invalides, domiciliées sur son territoire, ont à leur disposition des établissements répondant adéquatement à leurs besoins. 2 A cet effet, l'Etat encourage, dans le cadre de la politique du handicap et de la planification cantonale, la construction et l’exploitation d’établissements destinés à l’accueil et à l’hébergement des personnes handicapées (ci-après : établissements).
+1 Conformément à la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides, du 6 octobre 2006, (ci-après : la loi fédérale), l'Etat garantit que les personnes invalides, domiciliées sur son territoire, ont à leur disposition des établissements répondant adéquatement à leurs besoins. 2 A cet effet, l'Etat encourage, dans le cadre de la politique du handicap et de la planification cantonale, la construction et l’exploitation d’établissements destinés à l’accueil et à l’hébergement des personnes handicapées (ci-après : établissements).
 
 #### Art. 9A(6) Etablissements <a id="art-9a"></a>
 
@@ -166,7 +166,7 @@ Les assureurs-maladie participent à la prise en charge des soins et des frais m
 - a) des subventions d’investissement destinées à encourager la construction, la rénovation, l’agrandissement, l’aménagement ou l’équipement des lieux d’accueil des personnes handicapées;(4)
 - b) des subventions de fonctionnement destinées à contribuer au financement des frais d'exploitation des établissements.
 
-2 Sauf disposition contraire prévue par la présente loi, les subventions sont régies par la loi sur les indemnités et les aides financières, du 15 décembre 2005, en particulier son article 17, alinéa 1, ainsi que par la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993.(4)
+2 Sauf disposition contraire prévue par la présente loi, les subventions sont régies par la loi sur les indemnités et les aides financières, du 15 décembre 2005, en particulier son article 17, alinéa 1, ainsi que par la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013.(15)
 
 #### Art. 21 Conditions de subventionnement <a id="art-21"></a>
 
@@ -177,7 +177,7 @@ Pour bénéficier de l'aide financière de l'Etat, les titulaires de l'autorisat
 - c) accueillir dans l'établissement, dans la mesure des places disponibles et en conformité avec les objectifs qui lui sont reconnus, toutes les personnes handicapées, domiciliées en principe dans le canton, dont ils sont aptes à s’occuper, sans distinction de sexe, d’âge, de nationalité ou de religion et dont l'admission a fait l'objet d'une décision de la commission d'indication, validée préalablement par le département;(6)
 - d) exercer tous leurs droits en vue d'obtenir les subventions prévues par d'autres législations; (6)
 - e) soumettre annuellement au département leurs budgets, leurs comptes et leurs tableaux d'effectifs du personnel;
-- f) tenir leur comptabilité et leurs statistiques conformément aux directives du département;
+- f) établir leurs états financiers et leurs statistiques dans le respect des règlements et directives édictés par le Conseil d'Etat ou l'un de ses départements en application des lois mentionnées à l'article 20;(15)
 - g) (6)
 - h) appliquer les prix agréés par le département;
 - i) assurer aux personnes handicapées, occupées dans les ateliers de production, un statut et une rémunération conformes aux normes fixées par le département;
@@ -520,3 +520,4 @@ n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1,
 | 12. n.t. : rectification selon 7C/1, B 2 05 (44/1) | 31.08.2010 | 31.08.2010 |
 | 13. n.t. : 24/4 | 28.11.2010 | 01.01.2011 |
 | 14. n.t. : 24/4 | 11.10.2012 | 01.01.2013 |
+| 15. n.t. : 20/2, 21/f | 04.10.2013 | 01.01.2014 |

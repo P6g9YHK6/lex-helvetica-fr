@@ -4,7 +4,7 @@ nr: "J 6 35"
 title: "Loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes"
 short: "LCSIES"
 link: "https://www.lexfind.ch/fe/de/tol/31320"
-version_date: "2013-06-03"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "1994-08-06"
 source_format: "pdf"
@@ -36,19 +36,17 @@ L’Etat favorise le développement des institutions qui répondent aux besoins 
 
 ## Chapitre II Nature et étendue de l’intervention et de l’aide de l’Etat
 
-### Art. 4 Aide financière <a id="art-4"></a>
+### Art. 4(3) <a id="art-4"></a>
 
-Dans les limites des crédits budgétaires et selon les besoins de l’équipement du canton, l’Etat peut apporter une aide financière aux institutions.
+### Art. 5(3) Subventions <a id="art-5"></a>
 
-### Art. 5 Compétences <a id="art-5"></a>
-
-1 L’octroi de subventions à l’exploitation est du ressort du Conseil d’Etat qui prévoit, dans le budget, les crédits nécessaires. 2 L’attribution de subventions à la construction, à la transformation, à l’agrandissement ou à l’acquisition d’immeubles est de la compétence du Grand Conseil. Le Conseil d’Etat lui présente un projet de loi avec une proposition de financement.
+1 L'Etat peut attribuer aux institutions des subventions de fonctionnement en application de la loi sur les indemnités et les aides financières, du 15 décembre 2005. 2 L'octroi de subventions d'investissement destinées aux systèmes d'information, à la construction, à la transformation, à l'agrandissement ou à l'acquisition d'immeubles est soumis à la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.
 
 ## Chapitre III Conditions, charges et modalités d’octroi des subventions
 
 ### Art. 6 En général <a id="art-6"></a>
 
-1 La loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, est applicable. 2 En outre, le Conseil d’Etat fixe, par règlement, les conditions d’octroi, de versement et de restitution des subventions.
+1 La loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, est applicable. (3) 2 En outre, le Conseil d’Etat fixe, par règlement, les conditions d’octroi, de versement et de restitution des subventions.
 
 ### Art. 7 Charges et conditions <a id="art-7"></a>
 
@@ -63,7 +61,7 @@ Les institutions qui sollicitent l’aide financière de l’Etat doivent pour l
 
 ### Art. 8 Contrôle – Coordination <a id="art-8"></a>
 
-1 Les départements concernés se coordonnent et veillent à l’application de la présente loi. 2 Ils émettent, à l’intention des institutions qui sollicitent l’aide financière de l’Etat, des directives en matière de gestion et de présentation des budgets et des comptes. 3 Ils examinent la gestion, les budgets et les comptes des institutions qu’ils subventionnent. 4 Ils émettent, à l’intention du Conseil d’Etat, un préavis sur l’octroi de subventions.
+1 Les départements concernés se coordonnent et veillent à l’application de la présente loi. 2 (3) 3 Ils examinent la gestion, les budgets et les comptes des institutions qu’ils subventionnent. 4 Ils émettent, à l’intention du Conseil d’Etat, un préavis sur l’octroi de subventions.
 
 ### Art. 9 Commission de l’éducation spécialisée – Composition <a id="art-9"></a>
 
@@ -105,3 +103,4 @@ Modifications :
 | 1. n.t. : 9/2c | 26.09.2010 | 01.01.2011 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (9/2a, 9/2c, 9/4) | 03.06.2013 | 03.06.2013 |
+| 3. n.t. : 5, 6/1; a. : 4, 8/2 | 04.10.2013 | 01.01.2014 |

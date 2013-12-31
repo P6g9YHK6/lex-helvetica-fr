@@ -4,15 +4,13 @@ nr: "G 3 03"
 title: "Loi d'application des dispositions fédérales en matière de protection de la population"
 short: "LProPop"
 link: "https://www.lexfind.ch/fe/de/tol/31790"
-version_date: "2008-07-29"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2008-07-29"
 source_format: "pdf"
 ---
 
-# Loi d'application des dispositions fédérales en matière de protection de la population (LProPop)
-
-Tableau historique
+# Loi d'application des dispositions fédérales en matière de protection de la population (LProPop) 
 
 du 23 mai 2008
 
@@ -24,26 +22,28 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ### Art. 1 Objet <a id="art-1"></a>
 
-1 La protection de la population a pour but de protéger la population et ses bases d’existence en cas de catastrophe, de situation d’urgence ou de conflit armé, ainsi que de limiter et maîtriser les effets d’événements dommageables. 2 La présente loi désigne les autorités compétentes pour exécuter les dispositions fédérales en matière de protection de la population et définit leurs tâches.
+<sup>1</sup> La protection de la population a pour but de protéger la population et ses bases d’existence en cas de catastrophe, de situation d’urgence ou de conflit armé, ainsi que de limiter et maîtriser les effets d’événements dommageables.
+
+<sup>2</sup> La présente loi désigne les autorités compétentes pour exécuter les dispositions fédérales en matière de protection de la population et définit leurs tâches.
 
 ### Art. 2 Organisations partenaires <a id="art-2"></a>
 
 La protection de la population repose sur un système coordonné composé de cinq organisations partenaires :
 
-- a) la police;
-- b) les sapeurs-pompiers;
-- c) la santé publique;
-- d) les services techniques;
-- e) la protection civile.
+- a)  la police;
+- b)  les sapeurs-pompiers;
+- c)  la santé publique;
+- d)  les services techniques;
+- e)  la protection civile.
 
 ### Art. 3 Structures <a id="art-3"></a>
 
 Les organes chargés de la protection de la population sont :
 
-- a) une délégation du Conseil d’Etat (ci-après : la délégation);
-- b) une commission de la protection de la population (ci-après : la commission);
-- c) un état-major des opérations;
-- d) un poste de commandement de l’intervention.
+- a)  une délégation du Conseil d’Etat (ci-après : la délégation);
+- b)  une commission de la protection de la population (ci-après : la commission);
+- c)  un état-major des opérations;
+- d)  un poste de commandement de l’intervention.
 
 ## Chapitre II Autorités compétentes
 
@@ -51,14 +51,16 @@ Les organes chargés de la protection de la population sont :
 
 #### Art. 4 Compétences <a id="art-4"></a>
 
-1 La délégation est notamment compétente pour :
+<sup>1</sup> La délégation est notamment compétente pour :
 
-- a) valider la doctrine d’engagement du dispositif de protection de la population;
-- b) désigner les fonctions représentées à l’état-major des opérations placé sous son autorité;
-- c) définir la procédure de déclenchement du dispositif de protection de la population;
-- d) décider sur toutes propositions en matière de collaboration intercantonale et en région frontalière, respectivement sur les demandes d’appui.
+- a)  valider la doctrine d’engagement du dispositif de protection de la population;
+- b)  désigner les fonctions représentées à l’état-major des opérations placé sous son autorité;
+- c)  définir la procédure de déclenchement du dispositif de protection de la population;
+- d)  décider sur toutes propositions en matière de collaboration intercantonale et en région frontalière, respectivement sur les demandes d’appui.
 
-2 Elle est assistée par la commission. 3 Le Conseil d’Etat fixe la composition de la délégation.
+<sup>2</sup> Elle est assistée par la commission.
+
+<sup>3</sup> Le Conseil d’Etat fixe la composition de la délégation.
 
 ### Section 2 Commission de la protection de la population
 
@@ -70,19 +72,21 @@ Le Conseil d’Etat fixe par voie réglementaire la composition de la commission
 
 La commission est notamment compétente pour :
 
-- a) proposer à la délégation la doctrine d’engagement du dispositif de protection de la population;
-- b) conseiller la délégation en matière de protection de la population;
-- c) proposer à la délégation des mandats de prestation en vue de l’accomplissement de tâches des organisations partenaires.
+- a)  proposer à la délégation la doctrine d’engagement du dispositif de protection de la population;
+- b)  conseiller la délégation en matière de protection de la population;
+- c)  proposer à la délégation des mandats de prestation en vue de l’accomplissement de tâches des organisations partenaires.
 
 ### Section 3 Etat-major des opérations
 
 #### Art. 7 Compétences <a id="art-7"></a>
 
-1 L’état-major des opérations est l’organe chargé de la coordination opérationnelle des organisations partenaires. 2 Il est notamment compétent pour :
+<sup>1</sup> L’état-major des opérations est l’organe chargé de la coordination opérationnelle des organisations partenaires.
 
-- a) apprécier la situation et engager les moyens nécessaires;
-- b) informer et conseiller les autorités politiques;
-- c) émettre des demandes d’aide, selon les besoins.
+<sup>2</sup> Il est notamment compétent pour :
+
+- a)  apprécier la situation et engager les moyens nécessaires;
+- b)  informer et conseiller les autorités politiques;
+- c)  émettre des demandes d’aide, selon les besoins.
 
 #### Art. 8 Mise sur pied <a id="art-8"></a>
 
@@ -102,7 +106,11 @@ Les collectivités publiques, institutions, organisations et entreprises concern
 
 ### Art. 11 Financement <a id="art-11"></a>
 
-1 Chaque organisation partenaire est responsable des dépenses liées à l’exécution de sa mission. 2 Le Conseil d’Etat définit par voie règlementaire les modalités de financement des dépenses relatives au fonctionnement du dispositif. 3 Sont réservés les crédits exceptionnels alloués par le Conseil d’Etat.
+<sup>1</sup> Chaque organisation partenaire est responsable des dépenses liées à l’exécution de sa mission.
+
+<sup>2</sup> Le Conseil d’Etat définit par voie réglementaire les modalités de répartition des dépenses relatives au fonctionnement du dispositif.<sup>(1)</sup>
+
+<sup>3</sup> Sont réservés les crédits urgents alloués en application de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.<sup>(1)</sup>
 
 ## Chapitre IV Dispositions finales et transitoires
 
@@ -114,10 +122,8 @@ Le Conseil d’Etat édicte le règlement d’application de la présente loi.
 
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur G 3 03 L d’application des dispositions 23.05.2008 29.07.2008 fédérales en matière de protection de la population 
 
-23.05.2008 29.07.2008
+Modifications :
 
-### L d’application des dispositions fédérales en matière de protection de la population
-
-Modification : néant
+- 1. n.t. : 11/2, 11/3 04.10.2013 01.01.2014

@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2012-09-03"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -50,7 +50,7 @@ Conformément à la loi sur le domaine public, du 24 juin 1961, les voies publiq
 
 ##### Art. 3C(27) Compétences <a id="art-3c"></a>
 
-Le Conseil d’Etat édicte les dispositions d’exécution et établit la carte de la hiérarchie du réseau routier. La carte est réexaminée tous les quatre ans et, au besoin, remaniée. La carte fait l’objet d’un rapport au Grand Conseil, qui peut formuler ses recommandations par voie de résolution dans un délai de six mois.
+Le Conseil d’Etat édicte les dispositions d’exécution et établit la carte de la hiérarchie du réseau routier. La carte est réexaminée tous les quatre ans et, au besoin, remaniée. La carte fait l’objet d’un rapport au Grand Conseil,qui peut formuler ses recommandations par voie de résolution dans un délai de six mois.
 
 #### Section 2B(27) Classification administrative et désaffectation des voies publiques
 
@@ -156,9 +156,9 @@ L’Etat verse une subvention annuelle à la Ville de Genève pour l’entretien
 
 Les dépenses résultant des travaux et de l’acquisition des terrains nécessaires sont à la charge des communes.
 
-#### Art. 24 Subsides de l’Etat <a id="art-24"></a>
+#### Art. 24(38) Subventions d'investissement <a id="art-24"></a>
 
-Lorsque l’ouvrage envisagé présente un intérêt général suffisant, le Conseil d’Etat peut proposer au Grand Conseil de subventionner les travaux, si la situation financière de la commune intéressée ne lui permet pas d’en assumer la charge complète.
+Lorsque l'ouvrage envisagé présente un intérêt général suffisant, le Conseil d'Etat peut proposer au Grand Conseil l'octroi de subventions d'investissement, si la situation financière de la commune intéressée ne lui permet pas d'en assumer la charge complète.
 
 #### Art. 25 Entretien <a id="art-25"></a>
 
@@ -218,7 +218,7 @@ L’autorité compétente exécute ou fait exécuter les travaux avec les matér
 
 #### Art. 35 Champ d’application <a id="art-35"></a>
 
-1 Sont soumis aux dispositions du présent chapitre non seulement les chemins privés qui sont immatriculés comme tels au registre foncier mais toute parcelle de terrain présentant le caractère d’un passage ouvert au public, à l’exception des passages servant exclusivement de desserte agricole. Immatriculation 2 Ces chemins doivent être immatriculés au registre foncier à la diligence des propriétaires. 3 A défaut, la commune fait procéder d’office à l’immatriculation aux frais des intéressés. Améliorations foncières 4 Les chemins créés dans le cadre d’un remaniement parcellaire sont soumis à la loi sur les améliorations foncières, du 5 juin 1987. (14)
+1 Sont soumis aux dispositions du présent chapitre non seulement les chemins privés qui sont immatriculés comme tels au registre foncier mais toute parcelle de terrain présentant le caractère d’un passage ouvert au public, à l’exception des passages servant exclusivement de desserte agricole. Immatriculation 2 Ces chemins doivent être immatriculés au registre foncier à la diligence des propriétaires. 3 A défaut, la commune fait procéder d’office à l’immatriculation aux frais des intéressés. 4 Les chemins créés dans le cadre d’un remaniement parcellaire sont soumis à la loi sur les améliorations foncières, du 5 juin 1987. (14)
 
 ### Section 2 Immatriculation de nouveaux chemins privés
 
@@ -620,3 +620,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 | 35. n.t. : rectification selon 216A/3a, B 1 01 (13/2, 46/2, 68/2) | 22.09.2011 | 27.09.2011 |
 | 36. n.t. : rectification selon 7C/1, B 2 05 (13/2, 46/2, 68/2) | 15.05.2012 | 15.05.2012 |
 | 37. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75, 90/2) | 03.09.2012 | 03.09.2012 |
+| 38. n.t. : 24 | 04.10.2013 | 01.01.2014 |

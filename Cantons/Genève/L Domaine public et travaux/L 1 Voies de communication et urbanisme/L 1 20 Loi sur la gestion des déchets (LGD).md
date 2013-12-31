@@ -4,7 +4,7 @@ nr: "L 1 20"
 title: "Loi sur la gestion des déchets"
 short: "LGD"
 link: "https://www.lexfind.ch/fe/de/tol/31108"
-version_date: "2012-11-07"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2002-06-22"
 source_format: "pdf"
@@ -325,7 +325,7 @@ Le détenteur des déchets assume le coût de leur élimination sous réserve de
 
 ### Art. 34 Fonds cantonal pour la gestion des déchets <a id="art-34"></a>
 
-1 Il est constitué un financement spécial, dénommé fonds cantonal pour la gestion des déchets, géré par la commission de gestion globale des déchets. 2 Ce fonds est alimenté par une redevance calculée en fonction de la quantité de déchets incinérés ou stockés en décharge contrôlée. 3 Le budget du fonds est soumis chaque année à l’approbation du Grand Conseil, en même temps que le budget de l’Etat. Les mouvements du fonds doivent figurer chaque année au rapport de gestion du Conseil d’Etat.
+1 Il est constitué un fonds cantonal pour la gestion des déchets, géré par la commission de gestion globale des déchets. (13) 2 Ce fonds est alimenté par une redevance calculée en fonction de la quantité de déchets incinérés ou stockés en décharge contrôlée.
 
 ### Art. 35 Redevance <a id="art-35"></a>
 
@@ -487,3 +487,4 @@ n.t. : 3/5, 30/4; a. : chap. IV (d. : chap. IVA >> chap. IV)
 
 | 12. n. : 43/3; n.t. : 43/2 | 13.10.2011 | 07.11.2012 |
 |---|---|---|
+| 13. n.t. : 34/1; a. : 34/3 | 04.10.2013 | 01.01.2014 |

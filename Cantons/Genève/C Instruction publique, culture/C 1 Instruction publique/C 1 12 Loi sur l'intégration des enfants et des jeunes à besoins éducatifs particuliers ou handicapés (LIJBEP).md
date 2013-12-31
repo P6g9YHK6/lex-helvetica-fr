@@ -4,7 +4,7 @@ nr: "C 1 12"
 title: "Loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 short: "LIJBEP"
 link: "https://www.lexfind.ch/fe/de/tol/31837"
-version_date: "2011-01-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -41,7 +41,7 @@ De la naissance à l'âge de vingt ans révolus, les enfants et les jeunes qui o
 
 ## Art. 5 Secrétariat à la pédagogie spécialisée <a id="art-5"></a>
 
-1 L'Etat désigne un secrétariat à la pédagogie spécialisée chargé de l'octroi et du financement des prestations définies par la présente loi. 2 Le secrétariat à la pédagogie spécialisée désigne les prestataires de service. Il évalue périodiquement les écoles spéciales, les structures de jour ou à caractère résidentiel de pédagogie spécialisée. 3 La détermination des besoins de pédagogie spécialisée se fait dans le cadre d'une procédure d'évaluation standardisée, confiée par le secrétariat à des structures d'évaluation reconnues. 4 Les critères d'octroi des prestations individuelles sont définis par le règlement d'application. 5 Le secrétariat à la pédagogie spécialisée statue sur les demandes et attribue les prestations. 6 La pertinence des prestations attribuées est réexaminée périodiquement, en concertation avec les parents.
+1 L'Etat désigne un secrétariat à la pédagogie spécialisée, chargé de l'octroi des prestations définies par la présente loi. (3) 2 Le secrétariat à la pédagogie spécialisée désigne les prestataires de service. Il évalue périodiquement les écoles spéciales, les structures de jour ou à caractère résidentiel de pédagogie spécialisée. 3 La détermination des besoins de pédagogie spécialisée se fait dans le cadre d'une procédure d'évaluation standardisée, confiée par le secrétariat à des structures d'évaluation reconnues. 4 Les critères d'octroi des prestations individuelles sont définis par le règlement d'application. 5 Le secrétariat à la pédagogie spécialisée statue sur les demandes et attribue les prestations. 6 La pertinence des prestations attribuées est réexaminée périodiquement, en concertation avec les parents.
 
 ## Art. 6 Principe <a id="art-6"></a>
 
@@ -116,3 +116,4 @@ Modifications :
 | 1. n.t. : rectification selon 7C/1, B 2 05 (9/1a) | 18.05.2010 | 18.05.2010 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (10/1) | 01.01.2011 | 01.01.2011 |
+| 3. n.t. : 5/1 | 04.10.2013 | 01.01.2014 |

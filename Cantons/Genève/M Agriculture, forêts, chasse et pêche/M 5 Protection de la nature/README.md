@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [M 5 05](M%205%2005%20Loi%20sur%20la%20faune%20%28LFaune%29.md) | Loi sur la faune | LFaune | 2000-01-01 | 2012-09-03 |
 | [M 5 05.01](M%205%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20faune%20%28RFaune%29.md) | Règlement d’application de la loi sur la faune | RFaune | 2004-12-14 | 2009-12-08 |
-| [M 5 10](M%205%2010%20Loi%20sur%20les%20for%C3%AAts%20%28LFor%C3%AAts%29.md) | Loi sur les forêts | LForêts | 2005-06-28 | 2012-09-03 |
+| [M 5 10](M%205%2010%20Loi%20sur%20les%20for%C3%AAts%20%28LFor%C3%AAts%29.md) | Loi sur les forêts | LForêts | 2005-06-28 | 2014-01-01 |
 | [M 5 10.01](M%205%2010.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20for%C3%AAts%20%28RFor%C3%AAts%29.md) | Règlement d’application de la loi sur les forêts | RForêts | 2004-12-14 | 2013-09-18 |
 | [M 5 10.08](M%205%2010.08%20R%C3%A8glement%20concernant%20la%20circulation%20des%20v%C3%A9hicules%20automobiles%20et%20des%20cyclomoteurs%20dans%E2%80%A6%20%28RCVF%29.md) | Règlement concernant la circulation des véhicules automobiles et des cyclomoteurs dans les forêts, sites protégés, secteurs mis à ban et les cultures | RCVF | 1994-01-01 | 2012-09-03 |
 | [M 5 15](M%205%2015%20Loi%20sur%20la%20biodiversit%C3%A9%20%28LBio%29.md) | Loi sur la biodiversité | LBio | 2012-11-10 | 2012-11-10 |
