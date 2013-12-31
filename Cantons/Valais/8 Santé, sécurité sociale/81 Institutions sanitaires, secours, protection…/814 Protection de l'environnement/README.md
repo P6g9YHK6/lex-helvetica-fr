@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [814.203](814.203%20Arr%C3%AAt%C3%A9%20concernant%20l%27assainissement%20urbain.md) | Arrêté concernant l'assainissement urbain |  | 1964-04-02 | 1964-04-02 |
 | [814.204](814.204%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9limination%20des%20v%C3%A9hicules%20automobiles%20hors%20d%27usage%20et%20l%27am%C3%A9nagement%20de%20leurs%E2%80%A6.md) | Arrêté concernant l'élimination des véhicules automobiles hors d'usage et l'aménagement de leurs places de dépôt |  | 1976-09-15 | 1976-09-15 |
 | [814.206](814.206%20Arr%C3%AAt%C3%A9%20concernant%20l%27exploitation%20de%20gravi%C3%A8res.md) | Arrêté concernant l'exploitation de gravières |  | 1964-05-08 | 1964-05-08 |
+| [814.3](814.3%20Loi%20cantonale%20sur%20la%20protection%20des%20eaux%20%28LcEaux%29.md) | Loi cantonale sur la protection des eaux | LcEaux | 2014-01-01 | 2014-01-01 |
