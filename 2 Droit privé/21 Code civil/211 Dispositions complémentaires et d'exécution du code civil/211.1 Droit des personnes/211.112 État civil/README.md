@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.112.2](211.112.2%20Ordonnance%20sur%20l%27%C3%A9tat%20civil%20%28OEC%29.md) | Ordonnance du 28 avril 2004 sur l'état civil (OEC) | OEC | 2004-07-01 | 2013-09-10 ([RO 2013 3021](https://fedlex.data.admin.ch/eli/oc/2013/587)) |
+| [211.112.2](211.112.2%20Ordonnance%20sur%20l%27%C3%A9tat%20civil%20%28OEC%29.md) | Ordonnance du 28 avril 2004 sur l'état civil (OEC) | OEC | 2004-07-01 | 2014-01-01 ([RO 2012 6463](https://fedlex.data.admin.ch/eli/oc/2012/772)) |
