@@ -4,7 +4,7 @@ nr: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 short: "LSIG"
 link: "https://www.lexfind.ch/fe/de/tol/31448"
-version_date: "2013-06-10"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2005-02-22"
 source_format: "pdf"
@@ -186,13 +186,11 @@ Le Conseil d’Etat peut en tout temps faire contrôler la comptabilité des Ser
 
 ### Chapitre V Comptabilité et finances
 
-#### Art. 24 Comptabilité, exercice comptable <a id="art-24"></a>
+#### Art. 24(21) Etats financiers <a id="art-24"></a>
 
-1 Les états financiers des Services industriels doivent être établis conformément à la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993. (15) 2 L’exercice comptable est annuel. Il se termine le 31 décembre.
+1 Le référentiel comptable des Services industriels est déterminé en application de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, et de ses dispositions d'exécution. 2 Les Services industriels tiennent et publient des comptes de résultat et de bilan distincts pour chacun de leurs domaines d'activité, notamment celui de l'usine des Cheneviers et celui du réseau primaire.
 
-#### Art. 25(5) Bilan et compte de résultat <a id="art-25"></a>
-
-1 Le bilan et le compte de résultat sont définis selon les principes énoncés dans la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, et les normes internationales IAS. 2 Les Services industriels tiennent des comptes de résultat et de bilan distincts pour chacun de leurs domaines d’activité, notamment celui de l’usine des Cheneviers et celui du réseau primaire. Ils les publient.(9)
+#### Art. 25(21) <a id="art-25"></a>
 
 #### Art. 26 Budgets <a id="art-26"></a>
 
@@ -267,7 +265,7 @@ Le conseil d’administration peut, par règlement, instituer des procédures de
 Sont soumis à l’approbation du Grand Conseil :
 
 - a) les budgets annuels d’exploitation et d’investissement. Le référendum ne peut s’exercer contre la loi y relative, ni prise dans son ensemble, ni dans l’une ou l’autre de ses rubriques;
-- b) le rapport annuel de gestion comportant le compte de profits et pertes et le bilan;
+- b) les états financiers et le rapport annuel de gestion, conformément à la procédure prévue par l'article 66, lettre b, chiffre 4, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985;(21)
 - c) les modifications du capital de dotation.
 
 ### Art. 38 Conseil d’Etat <a id="art-38"></a>
@@ -289,9 +287,7 @@ Sont soumis à l’approbation du Conseil d’Etat :
 
 - a) les comptes de clôture;
 - b) le rapport de gestion;
-- c) le rapport du service de contrôle financier et, éventuellement, tout autre rapport de contrôle. (15)
-
-2 Tous dossiers et pièces justificatives peuvent être requis par le Conseil d’Etat.
+- c) le rapport du service de contrôle financier et, éventuellement, tout autre rapport de contrôle. (15) 2 Tous dossiers et pièces justificatives peuvent être requis par le Conseil d’Etat.
 
 ### Art. 40 Clause abrogatoire <a id="art-40"></a>
 
@@ -303,7 +299,7 @@ La présente loi entre en vigueur le 1 er janvier 1974.
 
 ### Art. 42 Dispositions transitoires <a id="art-42"></a>
 
-1 A la date de l’entrée en vigueur de la présente loi, les Services industriels de Genève reprennent à leur compte propre les services des eaux, du gaz et de l’électricité appartenant à la Ville de Genève, qu’ils ont gérés jusqu’alors pour le compte de celle-ci. Cette reprise comporte la propriété civile sur tous les biens, la titularité de tous les droits et avantages, la responsabilité personnelle exclusive des dettes et engagements dont l’ensemble constitue le patrimoine affecté à leur but. 2 L’Etat, la Ville de Genève et les autres communes libèrent leur participation respective au capital de dotation par compensation à due concurrence avec la créance de la Ville de Genève sur les Services industriels. 3 La Ville de Genève cède à l’Etat et aux autres communes, sur sa créance, les montants nécessaires à cette compensation. 4 Le Conseil d’Etat est autorisé à garantir à la Ville de Genève le remboursement des avances consenties par elle aux communes. 5 L’arrêté du Conseil municipal de la Ville de Genève, du 17 mai 1973, relatif aux modalités de transfert du patrimoine prévu à l’alinéa 1, ainsi qu’aux conditions de cession et de remboursement des montants nécessaires à la compensation prévue aux alinéas 2 et 3 est approuvé. 6 En dérogation à l’article 5 de la présente loi, les Services industriels paient à la commune de Vernier une taxe professionnelle communale exceptionnelle et dégressive conformément à l’article 3, alinéa 3, de la loi du 26 septembre 1969. 7 Le statut du personnel approuvé par arrêté du Conseil municipal de la Ville de Genève, du 25 avril 1972, et par arrêté du Conseil d’Etat, du 31 mai 1972, et sa modification approuvée par lesdites autorités, respectivement les 20 mars et 25 avril 1973, demeure en vigueur tant qu’il n’est pas abrogé et remplacé par de nouvelles dispositions légales ou réglementaires mais au plus pour une durée de 2 ans à dater de l’entrée en vigueur de cette loi. Les nouvelles dispositions ne peuvent porter préjudice aux droits que le personnel en fonction à l’entrée en vigueur des nouvelles dispositions tient de ce statut en matière de traitement, ni aux droits que lui confèrent les statuts de la caisse de prévoyance à laquelle il est affilié. 8 En dérogation à l’article 32, alinéa 2, le pourcentage mentionné dans ce même article et ce même alinéa est porté à 5% pour l’année 2005. (11)
+1 A la date de l’entrée en vigueur de la présente loi, les Services industriels de Genève reprennent à leur compte propre les services des eaux, du gaz et de l’électricité appartenant à la Ville de Genève, qu’ils ont gérés jusqu’alors pour le compte de celle-ci. Cette reprise comporte la propriété civile sur tous les biens, la titularité de tous les droits et avantages, la responsabilité personnelle exclusive des dettes et engagements dont l’ensemble constitue le patrimoine affecté à leur but. 2 L’Etat, la Ville de Genève et les autres communes libèrent leur participation respective au capital de dotation par compensation à due concurrence avec la créance de la Ville de Genève sur les Services industriels. 3 La Ville de Genève cède à l’Etat et aux autres communes, sur sa créance, les montants nécessaires à cette compensation. 4 Le Conseil d’Etat est autorisé à garantir à la Ville de Genève le remboursement des avances consenties par elle aux communes. 5 L’arrêté du Conseil municipal de la Ville de Genève, du 17 mai 1973, relatif aux modalités de transfert du patrimoine prévu à l’alinéa 1, ainsi qu’aux conditions de cession et de remboursement des montants nécessaires à la compensation prévue aux alinéas 2 et 3 est approuvé. 6 En dérogation à l’article 5 de la présente loi, les Services industriels paient à la commune de Vernier une taxe professionnelle communale exceptionnelle et dégressive conformément à l’article 3, alinéa 3, de la loi du 26 septembre 1969. 7 Le statut du personnel approuvé par arrêté du Conseil municipal de la Ville de Genève, du 25 avril 1972, et par arrêté du Conseil d’Etat, du 31 mai 1972, et sa modification approuvée par lesdites autorités, respectivement les 20 mars et 25 avril 1973, demeure en vigueur tant qu’il n’est pas abrogé et remplacé par de nouvelles dispositions légales ou réglementaires mais au plus pour une durée de 2 ans à dater de l’entrée en vigueur de cette loi. Les nouvelles dispositions ne peuvent porter préjudice aux droits que le personnel en fonction à l’entrée en vigueur des nouvelles dispositions tient de ce statut en matière de traitement, ni aux droits que lui confèrent les statuts de la caisse de prévoyance à laquelle il est affilié. 8 En dérogation à l’article 32, alinéa 2, le pourcentage mentionné dans ce même article et ce même alinéa est porté à 5% pour l’année 2005. (11) (a)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -311,7 +307,7 @@ La présente loi entre en vigueur le 1 er janvier 1974.
 
 ### Lsur l’organisation des Services industriels de Genève
 
-Modifications :
+Modifications et commentaire :
 
 | 1. n.t. : 16/2m | 24.06.1976 | 01.01.1976 |
 |---|---|---|
@@ -352,4 +348,9 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 | 18. a. : 36A/1 (d. : 36A/2 >> 36A/1) | 26.09.2010 | 01.01.2011 |
 | 19. n.t. : rectification selon 7C/1, B 2 05 (36A) | 01.01.2011 | 01.01.2011 |
 | 20. n.t. : 42/8 | 15.12.2011 | 11.02.2012 |
-| a. annulation de la loi 10900 (ad 42/8) (Arrêt TF 2C_226/2012) | 10.06.2013 | 10.06.2013 |
+| a. annulation de la loi 10900 (ad 42/8) | 10.06.2013 | 10.06.2013 |
+
+(Arrêt TF 2C_226/2012)
+
+| 21. n.t. : 24, 37/b; a. : 25 | 04.10.2013 | 01.01.2014 |
+|---|---|---|

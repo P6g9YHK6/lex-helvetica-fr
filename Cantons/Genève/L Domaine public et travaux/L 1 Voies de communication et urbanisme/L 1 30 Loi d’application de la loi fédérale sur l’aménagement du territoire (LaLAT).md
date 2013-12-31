@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2013-03-04"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -348,7 +348,7 @@ Les avantages et les inconvénients décrits aux articles 30E et 30F résultant 
 - b) le fonds de compensation agricole prévu par la loi sur la promotion de l’agriculture, du 21 octobre 2004;
 - c) les indemnités versées en application de l’article 30F.
 
-2 La répartition du produit des taxes perçues entre les bénéficiaires définis aux lettres a et b de l’alinéa 1 est fixée par voie réglementaire après consultation des milieux concernés. 3 Le fonds de compensation verse à la caisse de l’Etat les montants qui, sans la taxation prévue à l’article 30J, auraient été perçus au titre de l’impôt sur les bénéfices et gains immobiliers. 4 Le Conseil d'Etat présente au Grand Conseil, à la fin de chaque législature, un rapport sur l'utilisation du fonds.
+2 La répartition du produit des taxes perçues entre les bénéficiaires définis aux lettres a et b de l’alinéa 1 est fixée par voie réglementaire après consultation des milieux concernés. 3 Le fonds de compensation verse à la trésorerie générale de l'Etat de Genève les montants qui, sans la taxation prévue à l'article 30J, auraient été perçus au titre de l'impôt sur les bénéfices et gains immobiliers.(64) 4 Le Conseil d'Etat présente au Grand Conseil, à la fin de chaque législature, un rapport sur l'utilisation du fonds.
 
 ##### Art. 30E(51) Avantage <a id="art-30e"></a>
 
@@ -526,3 +526,4 @@ n.t. : 15/2; a. : 20/4 (d. : 20/5-8 >> 20/4-7)
 | 61. n.t. : rectification selon 7C/1, B 2 05 (35A) | 15.05.2012 | 15.05.2012 |
 | 62. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2) | 03.09.2012 | 03.09.2012 |
 | 63. n.t. : rectification selon 7C/1, B 2 05 (11/5, 11/6) | 04.03.2013 | 04.03.2013 |
+| 64. n.t. : 30D/3 | 04.10.2013 | 01.01.2014 |

@@ -4,7 +4,7 @@ nr: "M 5 10"
 title: "Loi sur les forêts"
 short: "LForêts"
 link: "https://www.lexfind.ch/fe/de/tol/31258"
-version_date: "2012-09-03"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 20 mai 1999
 
 (Entrée en vigueur : 15 novembre 1999)
 
-Le GRAND CONSEIL de la République et canton de Genève vu l'article 50 de la loi fédérale sur les forêts, du 4 octobre 1991, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l'article 50 de la loi fédérale sur les forêts, du 4 octobre 1991, décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -356,7 +356,7 @@ Les aides cantonales, dont les modalités, les conditions d'octroi et les montan
 
 1 Le fonds forestier cantonal est destiné à financer, en tout ou en partie, les frais liés à l'action du département en matière forestière. 2 Il est alimenté par :
 
-- a) une annuité budgétaire de l'Etat;
+- a) une attribution budgétaire annuelle de l'Etat; (11)
 - b) les recettes de la vente des produits des forêts, propriétés du canton;
 - c) les taxes perçues à titre de compensation financière conformément à l'article 9;
 - d) la perception de la compensation d'avantages financiers considérables conformément à l'article 10;
@@ -444,3 +444,6 @@ Modifications :
 | 10. n.t. : rectification selon 7C/1, B 2 05 | 03.09.2012 | 03.09.2012 |
 
 (11/2 phr. 1)
+
+| 11. n.t. : 58/2a | 04.10.2013 | 01.01.2014 |
+|---|---|---|

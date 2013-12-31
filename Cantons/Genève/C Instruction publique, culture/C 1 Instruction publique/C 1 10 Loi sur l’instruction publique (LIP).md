@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2013-06-22"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -94,7 +94,7 @@ L’enseignement public garantit le respect des convictions politiques et confes
 
 ##### Art. 6A(71) Recyclage et formation continue des enseignants <a id="art-6a"></a>
 
-But 1 Le recyclage et la formation continue visent à permettre aux enseignants de s’acquitter au mieux de leur mission auprès des élèves, telle qu’elle est définie à l’article 4. Définitions 2 Le recyclage est une formation obligatoire découlant de changements importants de programmes, de méthodes ou de moyens d’enseignement. 3 La formation continue est facultative. Elle procède d’un approfondissement de la formation de base ou spécialisée, par l’acquisition de connaissances dans les domaines pédagogique, scientifique et culturel. Organisation et responsabilités 4 Le département et les directions prennent les mesures nécessaires au recyclage ou propres à encourager la formation continue; ils s’assurent que ces activités se déroulent sans perturber l’enseignement. 5 Les enseignants veillent à leur formation continue. Dépenses 6 Les dépenses affectées au recyclage et à la formation continue des enseignants figurent au budget de l’Etat.
+But 1 Le recyclage et la formation continue visent à permettre aux enseignants de s’acquitter au mieux de leur mission auprès des élèves, telle qu’elle est définie à l’article 4. Définitions 2 Le recyclage est une formation obligatoire découlant de changements importants de programmes, de méthodes ou de moyens d’enseignement. 3 La formation continue est facultative. Elle procède d’un approfondissement de la formation de base ou spécialisée, par l’acquisition de connaissances dans les domaines pédagogique, scientifique et culturel. Organisation et responsabilités 4 Le département et les directions prennent les mesures nécessaires au recyclage ou propres à encourager la formation continue; ils s’assurent que ces activités se déroulent sans perturber l’enseignement. 5 Les enseignants veillent à leur formation continue. Dépenses 6 Les dépenses affectées au recyclage et à la formation continue des enseignants sont prises en charge par l'Etat. (137)
 
 ##### Art. 7(132) Degrés d'enseignement <a id="art-7"></a>
 
@@ -363,7 +363,7 @@ Au degré primaire, l’enseignement a pour but d’assurer le développement ph
 
 ##### Art. 33(82) Participation financière de l’Etat et des communes <a id="art-33"></a>
 
-1 Un montant annuel est inscrit au budget de l’instruction publique au titre de participation financière aux frais d’animation et de fonctionnement du groupement. 2 Cette participation se détermine sur la base du budget du groupement. Le budget comprend une contribution parentale, tenant compte de la situation sociale et économique des familles. Toutefois, aucun enfant ne doit être exclu des activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante. 3 Les contributions des communes sont réparties entre elles selon un principe de solidarité défini par le groupement. 4 Dès 2008, les communes accroissent leur participation aux frais d'animation et de fonctionnement du groupement de 50% à 90%, l'Etat réduisant simultanément sa propre participation de 50% à 10%.(111) 5 Le budget annuel du groupement prévoit le montant destiné aux cuisines et restaurants scolaires.
+1 Une subvention annuelle de fonctionnement est octroyée au titre de participation financière aux frais d'animation et de fonctionnement du groupement. (137) 2 Cette participation se détermine sur la base du budget du groupement. Le budget comprend une contribution parentale, tenant compte de la situation sociale et économique des familles. Toutefois, aucun enfant ne doit être exclu des activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante. 3 Les contributions des communes sont réparties entre elles selon un principe de solidarité défini par le groupement. 4 Dès 2008, les communes accroissent leur participation aux frais d'animation et de fonctionnement du groupement de 50% à 90%, l'Etat réduisant simultanément sa propre participation de 50% à 10%.(111) 5 Le budget annuel du groupement prévoit le montant destiné aux cuisines et restaurants scolaires.
 
 #### Chapitre III(132) Rôle et charges des communes
 
@@ -730,7 +730,7 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 
 1 Les membres du personnel de l’instruction publique sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(128), du 5 octobre 2001, ne leur permet pas de les communiquer à autrui. 2 L’obligation de garder le secret subsiste après la cessation des rapports de service. 3 La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires. 4 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (131) 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat chargé du département.
 
-#### Art 120B(109) Protection de la personnalité <a id="art-120b"></a>
+#### Art. 120B(109) Protection de la personnalité <a id="art-120b"></a>
 
 1 Il est veillé à la protection de la personnalité des fonctionnaires de l'instruction publique, notamment en matière de harcèlement psychologique et de harcèlement sexuel. 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité. 3 Les modalités sont fixées par règlement.
 
@@ -762,15 +762,9 @@ Lorsque les fonctionnaires de l’instruction publique sont convoqués pour des 
 
 1 Pour les membres du corps enseignant non nommés ou non stabilisés, les conditions de non-renouvellement de l'engagement ainsi que les conditions de résiliation des rapports de service au cours de l'année scolaire sont fixées par règlement du Conseil d'Etat.(109) 2 Le Conseil d'Etat peut déléguer la compétence de non-renouvellement aux directions d'établissement scolaire agissant d'entente avec le service du personnel compétent du département. Le Conseil d'Etat peut déléguer la compétence de résilier les rapports de service au cours de l'année scolaire à la conseillère ou au conseiller d'Etat chargé du département agissant d'entente avec l'office du personnel de l'Etat. Il peut autoriser la sous-délégation de cette compétence aux directions d’établissement scolaire agissant d'entente avec le service du personnel compétent du département.(109) 3 Le contrat de remplacement cesse dès qu'il arrive à échéance; il est toutefois révocable en tout temps par les deux parties avec effet immédiat. (109)
 
-#### Art. 127(134) Limite d’âge <a id="art-127"></a>
+#### Art. 127(138) Retraite <a id="art-127"></a>
 
-1 La limite d’âge est fixée :
-
-- a) à 62 ans pour l’enseignement primaire;
-- b) à 65 ans pour les directeurs et inspecteurs primaires de l’un ou l’autre sexe;
-- c) à 65 ans pour l’enseignement secondaire.
-
-2 Les fonctionnaires qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire. Les enseignantes et enseignants de l'enseignement primaire dont le montant de la prestation de retraite de la caisse de prévoyance est inférieur à 60% du traitement assuré par la caisse de prévoyance peuvent demander à rester en fonction pour une année scolaire supplémentaire. Cette demande peut être renouvelée tant que l’objectif de 60% n’est pas atteint, mais au plus tard jusqu’à la limite d’âge de 65 ans. 3 Pour le corps enseignant primaire, l'Etat de Genève verse une pension complémentaire, non remboursable, dès le mois où le membre du corps enseignant prend sa retraite, mais au plus tôt à 62 ans révolus, et jusqu'au moment où il atteint l'âge ordinaire donnant droit à une rente de l'AVS. Cette pension complémentaire est égale à la rente simple maximale de l'AVS. Toutefois, si l'enseignante ou l'enseignant a été mis préalablement au bénéfice des rentes complémentaires qui peuvent être versées dans le cadre du plan d'encouragement à la retraite anticipée (PLEND) en vertu de la loi instaurant des mesures d'encouragement à la retraite anticipée, du 15 décembre 1994, le montant cumulé des pensions complémentaires en vertu de la présente loi et du PLEND ne peut dépasser le montant qui serait versé à une enseignante ou un enseignant du secondaire dans le cadre du PLEND pour une situation analogue. 4 Pour les enseignants du primaire en activité le 31 août 2002, qui disposaient sous l’ancien droit d'une pension de la CIA majorée, le droit à une pension complémentaire prévu par l’alinéa 3 est limité à 1 mois de rente maximale de l’AVS s’ils prennent leur retraite entre le 1er janvier et le 31 décembre 2014. Cette limite est relevée d’un mois chaque année subséquente, de sorte que le droit s’élève à 2 mois de rente maximale de l’AVS en cas de retraite entre le 1er janvier et le 31 décembre 2015, à 3 mois en cas de retraite entre le 1er janvier et le 31 décembre 2016, et ainsi de suite. En tout état de cause, le nombre de mois de rente maximale AVS payé à ce titre n’excédera pas le nombre de mois séparant la prise de la retraite effective de l’âge de 65 ans. En outre, si l'enseignant a été mis préalablement au bénéfice des rentes complémentaires qui peuvent être versées dans le cadre du plan d'encouragement à la retraite anticipée (PLEND) en vertu de la loi instaurant des mesures d'encouragement à la retraite anticipée, du 15 décembre 1994, le montant cumulé des pensions additionnelles en vertu du présent alinéa et du PLEND ne peut dépasser le montant qui serait versé à une enseignante ou un enseignant du secondaire dans le cadre du PLEND pour une situation analogue. 5 La pension additionnelle est payable mensuellement. 6 Un fonctionnaire qui occupe dans l’enseignement ou ailleurs diverses fonctions à limites d’âge différentes doit, sous réserve de l'alinéa 2, abandonner la ou les fonctions où la limite est atteinte. 7 S’il perd de ce fait plus du quart de son traitement total, il reçoit jusqu’à sa retraite définitive une compensation lui assurant les trois quarts de son traitement antérieur total.
+1 La limite d’âge est fixée à 65 ans pour les enseignants. 2 Les fonctionnaires qui ont atteint la limite d’âge peuvent rester en fonction jusqu’à la fin de l’année scolaire. 3 Un fonctionnaire qui occupe dans l’enseignement ou ailleurs diverses fonctions à limites d’âge différentes doit, sous réserve de l’alinéa 2, abandonner la ou les fonctions où la limite est atteinte. 4 S’il perd de ce fait plus du quart de son traitement total, il reçoit jusqu’à sa retraite définitive une compensation lui assurant les trois quarts de son traitement antérieur total.
 
 #### Art. 127A(124) <a id="art-127a"></a>
 
@@ -952,6 +946,10 @@ Les titres professionnels sont délivrés selon l'ancienne loi fédérale sur la
 #### Art. 167(132) Disposition transitoire relative à la mise en œuvre de l’accord HarmoS et de la convention scolaire romande <a id="art-167"></a>
 
 Le Conseil d’Etat fixe le calendrier de mise en œuvre du plan d’études romand de manière à ce qu’il soit entièrement entré en vigueur à la rentrée 2015 au plus tard.
+
+#### Art. 168(138) Disposition transitoire relative à l’âge de la retraite pour l’enseignement primaire <a id="art-168"></a>
+
+1 Les pensions complémentaires en cours de versement en faveur des enseignants du primaire à la retraite à la date de l’entrée en vigueur de l’article 127, alinéa 1, dans sa teneur issue de la loi 11308, du 20 décembre 2013, sont garanties et payées selon les termes de l’article 127, alinéas 2, 2e et 3e phrases, 3, 4 et 5 dans sa teneur du 23 mars 2013. Il en est de même des pensions complémentaires différées en faveur d’enseignants du primaire au bénéfice de prestations du plan d’encouragement à la retraite anticipée (PLEND) à la date de l’entrée en vigueur de l’article 127, alinéa 1, dans sa teneur issue de la loi 11308, du 20 décembre 2013. 2 Les prestations qui seront versées en vertu dudit article excluent le versement de prestations dues selon la loi sur la rente-pont AVS, du 3 octobre 2013, et notamment, selon l’article 8A de cette dernière.
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -1228,3 +1226,7 @@ Modifications :
 135\. n. : 7/3; n.t. : 7/1 26.04.2013 22.06.2013
 
 136\. n.t. : rectification selon 7C/1, B 2 05 (20E, 54B/1) 03.06.2013 03.06.2013
+
+137\. n.t. : 6A/6, 33/1 04.10.2013 01.01.2014
+
+138\. n. : 168; n.t. : 127 20.12.2013 01.01.2014
