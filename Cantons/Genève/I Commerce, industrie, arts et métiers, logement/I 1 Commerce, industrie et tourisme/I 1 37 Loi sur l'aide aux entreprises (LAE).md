@@ -4,7 +4,7 @@ nr: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 short: "LAE"
 link: "https://www.lexfind.ch/fe/de/tol/31458"
-version_date: "2011-09-27"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2003-05-08"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 1er décembre 2005
 
 (Entrée en vigueur : 11 mars 2006)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi en faveur du développement de l’économie et de l’emploi, du 20 janvier 2000; vu la loi sur la fondation d’aide aux entreprises, du 1 er décembre 2005; vu la loi sur l’action publique en vue d’un développement durable (Agenda 21), du 23 mars 2001; vu la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi en faveur du développement de l’économie et de l’emploi, du 20 janvier 2000; vu la loi sur la fondation d’aide aux entreprises, du 1 er décembre 2005; vu la loi sur l’action publique en vue d’un développement durable (Agenda 21), du 23 mars 2001; vu la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, (6) décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
@@ -105,7 +105,7 @@ L’entreprise qui sollicite une aide au titre de la présente loi doit déclare
 
 ### Art. 16 Subvention annuelle <a id="art-16"></a>
 
-1 Une subvention annuelle, dont le montant sera fixé par le Conseil d'Etat dans le cadre du processus budgétaire ordinaire, est accordée à la fondation au titre de subvention cantonale de fonctionnement. 2 Cette subvention est destinée à couvrir les charges de fonctionnement de la fondation, en particulier les honoraires d'experts ou de mandataires prévus à l'article 7, et à constituer une provision dans les comptes de la fondation pour pertes sur cautionnements et avances de liquidités.(3) 3 La subvention est inscrite au budget de fonctionnement de l’Etat dès 2006 sous la rubrique 07.09.01.00 363 0 1000. 4 Le versement de la subvention perdure jusqu’à l’évaluation prévue à l’article 19.
+1 Une subvention annuelle de fonctionnement soumise au processus budgétaire ordinaire est accordée à la fondation. La loi sur les indemnités et les aides financières, du 15 décembre 2005, est applicable.(6) 2 Cette subvention est destinée à couvrir les charges de fonctionnement de la fondation, en particulier les honoraires d'experts ou de mandataires prévus à l'article 7, et à constituer une provision dans les comptes de la fondation pour pertes sur cautionnements et avances de liquidités.(3) 3 (6) 4 Le versement de la subvention perdure jusqu’à l’évaluation prévue à l’article 19.
 
 ## Titre IV Dispositions finales et transitoires
 
@@ -147,3 +147,4 @@ n.t. : 4/1, 6, 7 (note), 7/1, 7/3, 9, 14/1, 16/2, 19/1
 | 4. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18) | 18.05.2010 | 18.05.2010 |
 |---|---|---|
 | 5. n.t. : 12/2 | 27.05.2011 | 27.09.2011 |
+| 6. n.t. : 4°cons., 16/1; a. : 16/3 | 04.10.2013 | 01.01.2014 |

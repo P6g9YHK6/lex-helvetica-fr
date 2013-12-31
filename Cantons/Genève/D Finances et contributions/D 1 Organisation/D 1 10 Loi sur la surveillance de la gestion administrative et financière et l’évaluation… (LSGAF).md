@@ -4,7 +4,7 @@ nr: "D 1 10"
 title: "Loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques"
 short: "LSGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31607"
-version_date: "2010-08-31"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2004-01-01"
 source_format: "pdf"
@@ -20,19 +20,9 @@ du 19 janvier 1995
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-## Titre I(8) Système de contrôle interne (système qualité)
+## Titre I(15)
 
-### Art. 1(8) But <a id="art-1"></a>
-
-1 Les entités visées à l'article 11 de la présente loi (ci-après : entités) mettent en place un système de contrôle interne adapté à leurs missions et à leur structure, dans le but d’appliquer les principes de gestion mentionnés aux articles 2 et 3 de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993. Le système de contrôle interne est complété par un contrôle transversal des flux financiers et de la gestion des ressources humaines. 2 Le pouvoir judiciaire s'inspire des principes des titres I et II de la présente loi, sous réserve des dispositions particulières qui lui sont applicables. (11) 3 Les communes s’inspirent des principes des titres I et II de la présente loi, sous réserve des dispositions particulières qui leur sont applicables. (11)
-
-### Art. 2(8) Définition <a id="art-2"></a>
-
-1 Le système de contrôle interne est un ensemble cohérent de règles d’organisation et de fonctionnement et de normes de qualité qui ont pour but d’optimiser le service au public, la qualité des prestations et la gestion des entités et de minimiser les risques économiques et financiers inhérents à l’activité de celles-ci. 2 La mise en place et la maintenance du système de contrôle interne incombe à la direction des entités et au département des finances, en ce qui concerne le contrôle transversal. 3 Le système de contrôle interne est mis en place sans délai et sera opérationnel dans toutes les entités au plus tard le 1 er janvier 2007.(9)
-
-### Art. 3(8) Certification <a id="art-3"></a>
-
-Toute entité est encouragée à soumettre son système de contrôle interne à une autorité de certification désignée par le Conseil d’Etat.
+## [Art. 1, 2, 3](15)
 
 ## Titre II(8) Surveillance de la gestion administrative et financière de l’Etat
 
@@ -299,3 +289,4 @@ n.t. : chap. I à IV, art. 1 à 33
 | 12. n.t. : 28/3 | 29.01.2010 | 30.03.2010 |
 | 13. n.t. : 32, 42/1; a. : 35 | 02.07.2010 | 31.08.2010 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (7/4) | 31.08.2010 | 31.08.2010 |
+| 15. a. : titre I, 1, 2, 3 | 04.10.2013 | 01.01.2014 |

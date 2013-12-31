@@ -4,7 +4,7 @@ nr: "L 2 40"
 title: "Loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie"
 short: "LFDER"
 link: "https://www.lexfind.ch/fe/de/tol/30934"
-version_date: "2011-01-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -33,17 +33,17 @@ La présente loi a pour buts :
 - g) d’encourager le savoir-faire, la formation et le perfectionnement professionnel dans le domaine des énergies renouvelables et des économies d’énergie;
 - h) de maintenir et de créer des emplois dans le domaine des énergies renouvelables et des économies d’énergie.
 
-## Art. 2 Fonds pour le développement des énergies renouvelables et les économies d’énergie <a id="art-2"></a>
+## Art. 2(4) Fonds pour le développement des énergies renouvelables et les économies d’énergie <a id="art-2"></a>
 
-Crédit d’investissement 1 Un crédit de 20 000 000 F est ouvert au Conseil d’Etat et affecté au fonds pour le développement des énergies renouvelables et les économies d’énergie. Budget d’investissement 2 Ce crédit est réparti en trois tranches annuelles de respectivement 5 000 000 F, 5 000 000 F et 10 000 000 F inscrites au budget d’investissement des années 1999, 2000 et 2001. Financement 3 Le financement de ce crédit est assuré par le recours à l’emprunt. Amortissement 4 L’investissement est amorti chaque année d’un montant calculé sur la valeur résiduelle et est porté au compte de fonctionnement. Loi sur la gestion administrative et financière de l’Etat de Genève 5 La présente loi est soumise aux dispositions de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993.
+1 Il est institué un fonds pour le développement des énergies renouvelables et les économies d'énergie. 2 Le Conseil d'Etat sollicite du Grand Conseil les crédits d'investissements nécessaires pour financer le fonds pour le développement des énergies renouvelables et les économies d'énergie. 3 La loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, est applicable.
 
 ## Art. 3 Fonds énergie des collectivités publiques <a id="art-3"></a>
 
-1 Il est institué un financement spécial dénommé fonds énergie des collectivités publiques. Financement 2 Ce fonds est alimenté par la suppression progressive, sur 5 ans, des rabais sur les tarifs perçus par les Services industriels de Genève auprès de l’Etat, de la Ville de Genève et des autres communes genevoises pour la fourniture de l’eau, du gaz et de l’électricité, en application de l’article 31 de la loi sur l’organisation des Services industriels de Genève, du 5 octobre 1973. Budget 3 Le budget du fonds énergie des collectivités publiques est soumis chaque année à l’approbation du Grand Conseil, en même temps que le budget de l’Etat. 4 Les mouvements du fonds énergie des collectivités publiques doivent figurer chaque année au rapport de gestion du Conseil d’Etat.
+1 Il est institué un fonds énergie des collectivités publiques.(4) Financement 2 Ce fonds est alimenté par la suppression progressive, sur 5 ans, des rabais sur les tarifs perçus par les Services industriels de Genève auprès de l’Etat, de la Ville de Genève et des autres communes genevoises pour la fourniture de l’eau, du gaz et de l’électricité, en application de l’article 31 de la loi sur l’organisation des Services industriels de Genève, du 5 octobre 1973. 3 La loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, est applicable. (4) 4 Les mouvements du fonds énergie des collectivités publiques doivent figurer chaque année au rapport de gestion du Conseil d’Etat.
 
 ## Art. 4 Utilisation <a id="art-4"></a>
 
-1 Le crédit d’investissement est utilisé, en principe, sous forme de prêts ou de garanties d’emprunts contractés par des personnes physiques ou morales, à l’exclusion de l’Etat ou des communes. Il peut également être utilisé sous forme de prêts avec intérêts réduits ou d’allocations. 2 Le fonds énergie des collectivités publiques est utilisé sous forme de subventions accordées aux collectivités publiques définies à l’article 6, alinéa 2, de la présente loi. 3 Ces aides sont complémentaires par rapport aux subventions fédérales, aux bonus conjoncturels octroyés en application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996, et aux participations financières de l’Etat prévues par l’article 20 de la loi sur l’énergie, du 18 septembre 1986.
+1 Le fonds pour le développement des énergies renouvelables et les économies d'énergie est utilisé pour l'octroi de prêts ou de cautionnements d’emprunts contractés par des personnes physiques ou morales, à l’exclusion de l’Etat ou des communes. Il peut également être utilisé sous forme de prêts avec intérêts réduits ou d’allocations. La loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, est applicable.(4) 2 Le fonds énergie des collectivités publiques est utilisé sous forme de subventions accordées aux collectivités publiques définies à l’article 6, alinéa 2, de la présente loi. 3 Ces aides sont complémentaires par rapport aux subventions fédérales, aux bonus conjoncturels octroyés en application de la loi sur les démolitions, transformations et rénovations de maisons d’habitation, du 25 janvier 1996, et aux participations financières de l’Etat prévues par l’article 20 de la loi sur l’énergie, du 18 septembre 1986.
 
 ## Art. 5 Commission d’attribution <a id="art-5"></a>
 
@@ -100,3 +100,4 @@ Modifications :
 |---|---|---|
 | 2. n. : 9A; a. : 9/2, 9/3 | 18.09.2008 | 01.01.2009 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (9A) | 01.01.2011 | 01.01.2011 |
+| 4. n.t. : 2, 3/1, 3/3, 4/1 | 04.10.2013 | 01.01.2014 |

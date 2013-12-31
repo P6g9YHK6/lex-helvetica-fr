@@ -4,7 +4,7 @@ nr: "B 5 35"
 title: "Loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et de la prison"
 short: "LPRCP"
 link: "https://www.lexfind.ch/fe/de/tol/31879"
-version_date: "2011-01-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2011-01-01"
 source_format: "pdf"
@@ -53,7 +53,7 @@ Les bénéficiaires d'une rente de pont-retraite ne peuvent plus occuper de fonc
 
 ### Art. 7 Cumul et surassurance <a id="art-7"></a>
 
-1 L'Etat peut réduire la rente de pont-retraite, mais au maximum à concurrence de ses 2/3, lorsque son cumul à d'autres revenus à prendre en compte excède le 100% du dernier traitement brut indexé pour une activité à 100%. 2 Les autres revenus à prendre en compte sont les rémunérations au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, pour toute activité salariée ou indépendante, privée ou publique, les prestations de remplacement de ces rémunérations en cas de maladie ou d'accident ainsi que toutes indemnités, tous jetons de présence ou autres prestations analogues accordés en raison de l'exercice d'une tâche ou d'une fonction, y compris élective, privée ou publique. 3 La rente de pont-retraite est suspendue immédiatement et dans son intégralité dès l'ouverture du droit à une quelconque prestation en cas de chômage, découlant du droit fédéral et cantonal.
+1 L'Etat peut réduire la rente de pont-retraite, mais au maximum à concurrence de ses ⅔, lorsque son cumul à d'autres revenus à prendre en compte excède le 100% du dernier traitement brut indexé pour une activité à 100%. 2 Les autres revenus à prendre en compte sont les rémunérations au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, pour toute activité salariée ou indépendante, privée ou publique, les prestations de remplacement de ces rémunérations en cas de maladie ou d'accident ainsi que toutes indemnités, tous jetons de présence ou autres prestations analogues accordés en raison de l'exercice d'une tâche ou d'une fonction, y compris élective, privée ou publique. 3 La rente de pont-retraite est suspendue immédiatement et dans son intégralité dès l'ouverture du droit à une quelconque prestation en cas de chômage, découlant du droit fédéral et cantonal.
 
 ### Art. 8 Obligation de renseigner <a id="art-8"></a>
 
@@ -77,7 +77,7 @@ Le bénéficiaire d'une rente de pont-retraite a l'obligation de déclarer immé
 
 ### Art. 12 Financement par l’Etat <a id="art-12"></a>
 
-1 Pour les bénéficiaires du pont-retraite, les capitaux de prévoyance libérés en raison de l’augmentation de l’âge de la retraite sont affectés, annuellement, à une provision de financement structurel de la Caisse, rémunérée à 3,25%. 2 La part de la cotisation ordinaire à charge de l’Etat est réduite du montant affecté annuellement par la Caisse à la provision de financement structurel. La somme des cotisations de l’employeur doit toutefois être au moins égale à la somme des cotisations payées par les assurés à la Caisse. 3 Le montant libéré par la réduction de la cotisation de l’Etat à la Caisse est affecté au financement de la rente de pont-retraite. 4 En cas d’excédent au niveau du capital libéré, le solde reste acquis au bénéficiaire du pont sous forme de capital retraite. 5 Dès l’épuisement de la provision pour financement structurel, la cotisation de l’Etat est à nouveau portée au niveau défini par les statuts de la Caisse.
+1 Pour les bénéficiaires du pont-retraite, les capitaux de prévoyance libérés en raison de l’augmentation de l’âge de la retraite sont affectés, mensuellement, à une provision de financement structurel de la Caisse, rémunérée à 2,50%.(1) 2 La part de la cotisation ordinaire à charge de l’Etat est réduite du montant affecté mensuellement par la Caisse à la provision de financement structurel. La somme des cotisations annuelles de l’employeur doit toutefois être au moins égale à la somme des cotisations annuelles payées par les assurés à la Caisse.(1) 3 Le montant libéré par la réduction de la cotisation de l’Etat à la Caisse est affecté au financement de la rente de pont-retraite. 4 En cas d’excédent au niveau du capital libéré, le solde reste acquis au bénéficiaire du pont sous forme de capital retraite. 5 Dès l’épuisement de la provision pour financement structurel, la cotisation de l’Etat est à nouveau portée au niveau défini par les statuts de la Caisse.
 
 ## Chapitre IV Capitaux libérés en faveur des collaborateurs ne bénéficiant pas du pont-retraite
 
@@ -109,4 +109,7 @@ La Caisse introduit dans son plan de prévoyance la possibilité de demander une
 
 ### Lconcernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et de la prison
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : 12/1, 12/2 | 04.10.2013 | 01.01.2014 |
+|---|---|---|

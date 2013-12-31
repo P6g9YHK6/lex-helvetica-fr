@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2011-08-30"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -52,7 +52,7 @@ Au titre de la présente loi, le canton perçoit un impôt sur le revenu et un i
 2 Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées, ni en séjour en Suisse sont assujetties à l'impôt à raison du rattachement économique lorsque :
 
 - a) elles exercent une activité lucrative dans le canton;
-- b) en leur qualité de membres de l'administration ou de la direction d'une personne morale qui a son siège ou son établissement stable dans le canton, elles reçoivent des tantièmes, jetons de présence, indemnités fixes ou autres rémunérations;
+- b) en leur qualité de membres de l’administration ou de la direction d’une personne morale qui a son siège ou un établissement stable dans le canton, elles reçoivent des tantièmes, jetons de présence, indemnités fixes, participations de collaborateur ou autres rémunérations;(6)
 - c) elles sont titulaires ou usufruitières de créances garanties par un gage sur des immeubles sis dans le canton;
 - d) ensuite d'une activité pour le compte d'autrui régie par le droit public, elles reçoivent des pensions, des retraites ou d'autres prestations d'un employeur ou d'une caisse de prévoyance qui a son siège dans le canton;
 - e) elles perçoivent des revenus de la prévoyance professionnelle ou d'autres formes reconnues de prévoyance individuelle liée provenant d'institutions de droit privé ayant leur siège ou leur établissement stable dans le canton;
@@ -142,9 +142,30 @@ La personne inscrite comme propriétaire d'un immeuble au registre foncier est r
 
 L'impôt sur le revenu a pour objet tous les revenus, prestations et avantages du contribuable, qu'ils soient uniques ou périodiques, en espèces ou en nature et quelle qu'en soit l'origine, avant déductions.
 
-#### Art. 18 Produit de l’activité lucrative dépendante <a id="art-18"></a>
+#### Art. 18 Produit de l’activité lucrative dépendante I. Principe(6) <a id="art-18"></a>
 
-1 Sont imposables tous les revenus provenant d’une activité exercée dans le cadre d’un rapport de travail, qu’elle soit régie par le droit privé ou par le droit public, y compris les revenus accessoires, tels que les indemnités pour prestations spéciales, les commissions, les allocations, les primes pour ancienneté de service, les gratifications, les pourboires, les tantièmes et les autres avantages appréciables en argent. 2 Les versements de capitaux provenant d'une institution de prévoyance en relation avec une activité dépendante et les versements de capitaux analogues versés par l'employeur sont imposables d'après les dispositions de l’article 45.
+1 Sont imposables tous les revenus provenant d’une activité exercée dans le cadre de rapports de travail, qu’elle soit régie par le droit privé ou par le droit public, y compris les revenus accessoires, tels que les indemnités pour prestations spéciales, les commissions, les allocations, les primes pour ancienneté de service, les gratifications, les pourboires, les tantièmes, les avantages appréciables en argent dérivant de participations de collaborateur et les autres avantages appréciables en argent.(6) 2 Les versements de capitaux provenant d'une institution de prévoyance en relation avec une activité dépendante et les versements de capitaux analogues versés par l'employeur sont imposables d'après les dispositions de l’article 45.
+
+#### Art. 18A(6) IA. Participations de collaborateur <a id="art-18a"></a>
+
+1 Sont considérées comme participations de collaborateur proprement dites :
+
+- a) les actions, les bons de jouissance, les bons de participation, les parts sociales et toute autre participation que l’employeur, la société mère ou une autre société du groupe offre au collaborateur;
+- b) les options donnant droit à l’acquisition de participations citées à la lettre a.
+
+2 Sont considérées comme des participations de collaborateur improprement dites les expectatives sur de simples indemnités en espèces.
+
+#### Art. 18B(6) IB. Revenus provenant de participations de collaborateur proprement dites <a id="art-18b"></a>
+
+1 Les avantages appréciables en argent dérivant de participations de collaborateur proprement dites, excepté les options non négociables ou non cotées en bourse, sont imposables à titre de revenu d’une activité lucrative salariée au moment de leur acquisition. La prestation imposable correspond à la valeur vénale de la participation diminuée, le cas échéant, de son prix d’acquisition. 2 Lors du calcul de la prestation imposable des actions de collaborateur, il est tenu compte des délais de blocage par un escompte de 6% sur la valeur vénale des actions par année de blocage. L’escompte est limité à 10 ans. 3 Les avantages appréciables en argent dérivant d’options de collaborateur non négociables ou non cotées en bourse sont imposés au moment de l’exercice des options. La prestation imposable est égale à la valeur vénale de l’action moins le prix d’exercice.
+
+#### Art. 18C(6) IC. Revenus provenant de participations de collaborateur improprement dites <a id="art-18c"></a>
+
+Les avantages appréciables en argent dérivant de participations de collaborateur improprement dites sont imposables au moment de l’encaissement de l’indemnité.
+
+#### Art. 18D(6) ID. Imposition proportionnelle <a id="art-18d"></a>
+
+Si le contribuable n’était ni domicilié ni en séjour en Suisse au regard du droit fiscal pendant tout l’intervalle entre l’acquisition et la naissance du droit d’exercice de l’option de collaborateur non négociable (art. 18B, al. 3), les avantages appréciables en argent dérivant de cette option sont imposés proportionnellement au rapport entre la totalité de cet intervalle et la période passée en Suisse.
 
 #### Art. 19 Produit de l’activité lucrative indépendante I. Principe <a id="art-19"></a>
 
@@ -217,7 +238,7 @@ Sont également imposables :
 - b) les sommes uniques ou périodiques obtenues ensuite de décès, de dommages corporels permanents ou d'atteinte durable dans la santé;
 - c) les indemnités obtenues lors de la cessation d'une activité ou de la renonciation à celle-ci;
 - d) les indemnités obtenues lors de la renonciation à l'exercice d'un droit;
-- e) les gains de loterie et d'autres institutions semblables;
+- e) les gains de loterie ou d’opérations analogues de plus de 1 000 F;(4)
 - f) la pension alimentaire obtenue pour lui-même par le contribuable divorcé ou séparé judiciairement ou de fait, ainsi que les contributions d'entretien obtenues par l'un des parents pour les enfants sur lesquels il a l'autorité parentale.
 
 ### Section 2 Revenus exonérés
@@ -232,11 +253,13 @@ Sont seuls exonérés de l'impôt :
 - d) les dévolutions de fortune ensuite d'une succession, d'un legs, d'une donation ou de la liquidation du régime matrimonial;
 - e) les subsides provenant de fonds publics ou privés;
 - f) les prestations versées en exécution d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille, à l'exception des pensions alimentaires et des contributions d'entretien mentionnées à l’article 26, lettre f;
-- g) la solde du service militaire et l'indemnité de fonction du service de protection civile;
+- g) la solde du service militaire et l’indemnité de fonction pour service de protection civile, ainsi que l’argent de poche des personnes astreintes au service civil; (5)
 - h) les versements à titre de réparation de tort moral;
 - i) les revenus perçus en vertu des législations fédérale et cantonale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité;
 - j) les gains en capital réalisés lors de l’aliénation d’éléments de la fortune privée; l’imposition distincte des gains immobiliers demeure réservée;
-- k) les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale sur les jeux de hasard et les maisons de jeu, du 18 décembre 1998.
+- k) les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale sur les jeux de hasard et les maisons de jeu, du 18 décembre 1998;
+- l) les gains de loterie ou d’opérations analogues jusqu’à concurrence de 1 000 F; (4)
+- m) la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 F, pour les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées.(5)
 
 ### Section 3 Détermination du revenu net
 
@@ -280,7 +303,7 @@ Sont déduits du revenu les versements dans un but de prévoyance et les revenus
 Sont déduits du revenu :
 
 - a) les primes d'assurance-maladie et celles d'assurances-accidents qui ne tombent pas sous le coup de l'article 31, lettre a, du contribuable et des personnes à sa charge, à concurrence d'un montant équivalant, pour l'année fiscale considérée, au double de la prime moyenne cantonale relative à l'assurance obligatoire des soins déterminée par l'Office fédéral de la santé publique par classe d'âge des assurés;
-- b) les frais provoqués par la maladie et les accidents du contribuable ou d'une personne à sa charge, lorsque le contribuable supporte lui-même ces frais et que ceux-ci excèdent 0,5% des revenus imposables diminués des déductions prévues aux articles 29 à 36 de la présente loi (avant déduction des frais eux-mêmes);
+- b) les frais provoqués par la maladie et les accidents du contribuable ou d’une personne à sa charge, lorsque le contribuable supporte lui-même ces frais et que ceux-ci excèdent 0,5% des revenus imposables diminués des déductions prévues aux articles 29 à 36A de la présente loi (avant déduction des frais eux-mêmes);(4)
 - c) les frais liés au handicap du contribuable ou d’une personne à sa charge, lorsque le contribuable ou cette personne est handicapé au sens de la loi fédérale sur l’élimination des inégalités frappant les personnes handicapées, du 13 décembre 2002, et que le contribuable supporte lui-même ces frais.
 
 #### Art. 33 Contribution d’entretien <a id="art-33"></a>
@@ -297,17 +320,21 @@ Sont déduits du revenu :
 - d) les frais nécessaires à l'entretien des immeubles privés que possède le contribuable, les frais de remise en état d’immeubles acquis récemment, les primes d'assurances relatives à ces immeubles, les frais d'administration par des tiers, ainsi que les investissements destinés à économiser l'énergie et à ménager l'environnement concernant les bâtiments existants. Pour son propre logement, le contribuable peut faire valoir une déduction forfaitaire au lieu du montant effectif de ces frais et primes. Le Conseil d'Etat arrête ces déductions forfaitaires;(1)
 - e) les frais occasionnés par des travaux de restauration de monuments historiques, que le contribuable entreprend en vertu de dispositions légales, en accord avec les autorités ou sur leur ordre, pour autant qu'ils ne soient pas subventionnés par ailleurs.
 
-#### Art. 35 Déduction pour frais de garde des enfants <a id="art-35"></a>
+#### Art. 35(7) Déduction pour frais de garde des enfants <a id="art-35"></a>
 
-Les contribuables mariés ou liés par un partenariat enregistré vivant en ménage commun, qui exercent tous les deux une activité lucrative ou se trouvent dans une incapacité durable de travailler ou sont en formation, peuvent déduire, pour chaque enfant jusqu’à l’âge de 12 ans au cours de la période fiscale, les frais de garde effectifs et justifiés jusqu’à concurrence de 4 000 F par année. La même déduction est octroyée aux contribuables célibataires, veufs, divorcés, séparés de corps ou de fait, qui exercent une activité lucrative ou se trouvent dans une incapacité durable de travailler ou sont en formation, lorsqu’ils tiennent ménage avec leurs enfants mineurs dont ils ont la garde.
+Un montant de 4 000 F au plus par enfant dont la garde est assurée par un tiers est déduit du revenu si l’enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l’activité lucrative, la formation ou l’incapacité de gain du contribuable.
 
 #### Art. 36 Déduction en cas d’activité lucrative des deux conjoints <a id="art-36"></a>
 
 Lorsque les époux vivent en ménage commun, un montant de 500 F est déduit du produit du travail le plus bas qu'obtient l'un des conjoints pour une activité indépendante de la profession, du commerce ou de l'entreprise de l'autre; une déduction analogue est accordée lorsque l'un des conjoints fournit un travail important pour seconder l'autre dans sa profession, son commerce ou son entreprise.
 
+#### Art. 36A(4) Gains de loterie <a id="art-36a"></a>
+
+Sont déduits des gains de loterie ou d’opérations analogues (art. 26, lettre e) 5% à titre de mise, mais au plus 5 000 F.
+
 #### Art. 37 Déduction des dons <a id="art-37"></a>
 
-1 Sont déduits du revenu les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% des revenus diminués des déductions prévues aux articles 29 à 36. Les dons en faveur de la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure. 2 Sont déduits du revenu les cotisations et les versements à concurrence d’un montant de 10 000 F en faveur d’un parti politique, pour autant alternativement que ce parti :
+1 Sont déduits du revenu les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% des revenus diminués des déductions prévues aux articles 29 à 36A. Les dons en faveur de la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure.(4) 2 Sont déduits du revenu les cotisations et les versements à concurrence d’un montant de 10 000 F en faveur d’un parti politique, pour autant alternativement que ce parti :
 
 - a) soit inscrit au registre des partis conformément à l’article 76a de la loi fédérale sur les droits politiques, du 17 décembre 1976;
 - b) soit représenté au Grand Conseil;
@@ -375,10 +402,11 @@ Revenu déterminant Déduction
 
 1 L’impôt de base dû pour une année fiscale est calculé, par tranche, selon le barème ci-après :
 
-Revenu déterminant Taux de la tranche %
+Revenu déterminant Taux de la tranche
 
-| 0 à | 17 493 | 0,00 |
+| F | F | % |
 |---|---|---|
+| 0 à | 17 493 | 0,00 |
 | 17 494 à | 21 076 | 8,00 |
 | 21 077 à | 23 184 | 9,00 |
 | 23 185 à | 25 291 | 10,00 |
@@ -448,6 +476,10 @@ La fortune grevée d'usufruit est imposable auprès de l'usufruitier.
 #### Art. 49 Règles d’évaluation <a id="art-49"></a>
 
 1 L'état de la fortune mobilière et immobilière est établi au 31 décembre de l'année pour laquelle l'impôt est dû. 2 La fortune est estimée, en général, à la valeur vénale. 3 Les biens immatériels et la fortune mobilière qui font partie de la fortune commerciale du contribuable sont estimés à la valeur déterminante pour l’impôt sur le revenu. (a)
+
+#### Art. 49A(6) Evaluation des participations de collaborateur <a id="art-49a"></a>
+
+1 Les participations de collaborateur au sens de l’article 18B, alinéa 1, sont évaluées à leur valeur vénale. Les délais de blocage sont pris en compte par application de l’article 18B, alinéa 2. 2 Les participations de collaborateur au sens des articles 18B, alinéa 3, et 18C sont déclarées sans valeur fiscale au moment de l’attribution.
 
 #### Art. 50 Immeubles I. Principes d'estimation; II. Expertise <a id="art-50"></a>
 
@@ -595,7 +627,7 @@ Période de calcul 1 La fortune imposable se détermine d'après son état à la
 
 ### Art. 67 Adaptation au renchérissement <a id="art-67"></a>
 
-1 Les barèmes prévus aux articles 41 et 59 sont adaptés, chaque année, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée. 2 Tous les 4 ans, le Conseil d’Etat adapte, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée, les montants en francs prévus aux articles 29, lettre a, 31, lettre d, 35, 36, 39, 40, 47, lettre h, et 58. 3 L’indice de renchérissement pour la période fiscale considérée (année t) correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre de l’année t-2 à août de l’année t-1, arrondie à une décimale. 4 Le Conseil d’Etat publie chaque année, dans le règlement, l’indice de renchérissement ainsi que les barèmes indexés; les montants adaptés sont publiés tous les 4 ans.
+1 Les barèmes prévus aux articles 41 et 59 sont adaptés, chaque année, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée. 2 Tous les 4 ans, le Conseil d’Etat adapte, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée, les montants en francs prévus aux articles 27, lettre m, 29, lettre a, 31, lettre d, 35, 36, 36A, 39, 40, 47, lettre h, et 58.(5) 3 L’indice de renchérissement pour la période fiscale considérée (année t) correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre de l’année t-2 à août de l’année t-1, arrondie à une décimale. 4 Le Conseil d’Etat publie chaque année, dans le règlement, l’indice de renchérissement ainsi que les barèmes indexés; les montants adaptés sont publiés tous les 4 ans.
 
 ## Chapitre VII Dispositions finales et transitoires
 
@@ -630,7 +662,7 @@ Impôts pour les périodes fiscales antérieures à 2010 1 La présente loi s’
 - a) à raison de 80%, si le contribuable a versé au moins 20% des cotisations sur lesquelles se fonde sa prétention;
 - b) entièrement, dans les autres cas. Assurances de capitaux acquittées au moyen d’une prime unique conclues avant le 1 er janvier 1999
 
-3 Les rendements des assurances de capitaux susceptibles de rachat acquittées au moyen d'une prime unique, au sens de l’article 22, alinéa 1, lettre a, et conclues avant le 1 er janvier 1999 demeurent exonérés de l'impôt sur le revenu. Adaptation au renchérissement des barèmes et des montants 4 Pour l’indexation des barèmes et l'adaptation des montants telles que prévues à l'article 67, alinéas 1 et 2, l'indice de renchérissement pour l'année de référence est celui pour l'année 2009, soit 102,9 (base décembre 2005 = 100). Cette valeur correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre 2007 à août 2008. 5 La première adaptation des montants suivant l'entrée en vigueur de la présente loi a lieu pour la période fiscale 2013. Modification du 15 mai 2011 6 La déduction prévue à l’article 37, alinéa 2, est autorisée à compter de la période fiscale 2011. (2)
+3 Les rendements des assurances de capitaux susceptibles de rachat acquittées au moyen d'une prime unique, au sens de l’article 22, alinéa 1, lettre a, et conclues avant le 1 er janvier 1999 demeurent exonérés de l'impôt sur le revenu. Adaptation au renchérissement des barèmes et des montants 4 Pour l’indexation des barèmes et l'adaptation des montants telles que prévues à l'article 67, alinéas 1 et 2, l'indice de renchérissement pour l'année de référence est celui pour l'année 2009, soit 102,9 (base décembre 2005 = 100). Cette valeur correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre 2007 à août 2008. 5 La première adaptation des montants suivant l'entrée en vigueur de la présente loi a lieu pour la période fiscale 2013. Modification du 15 mai 2011 6 La déduction prévue à l’article 37, alinéa 2, est autorisée à compter de la période fiscale 2011. (2) Modification du 29 août 2013 7 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 36A a lieu pour la période fiscale 2017. L’indice de renchérissement pour l’année de référence est celui pour l’année 2014.(4) Modification du 29 août 2013 8 La première adaptation, selon l’article 67, alinéa 2, du montant prévu à l’article 27, lettre m, a lieu pour la période fiscale 2017. L’indice de référence est celui pour l’année de l’entrée en vigueur du nouveau droit.(5)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -645,3 +677,15 @@ Modifications et commentaires :
 | 1. n.t. : 34/d | 07.03.2010 | 05.08.2010 |
 | 2. n. : 37/2, 72/6 | 15.05.2011 | 30.08.2011 |
 | 3. n.t. : 38/e | 15.05.2011 | 30.08.2011 |
+| 4. n. : 27/l, 36A, 72/7; | 29.08.2013 | 01.01.2014 |
+
+n.t. : 26/e, 32/b, 37/1, 67/2
+
+| 5. n. : 27/m, 72/8; n.t. : 27/g, 67/2 | 29.08.2013 | 01.01.2014 |
+|---|---|---|
+| 6. n. : 18A, 18B, 18C, 18D, 49A; | 20.09.2013 | 01.01.2014 |
+
+n.t. : 3/2b, 18 (note), 18/1
+
+| 7. n.t. : 35 | 19.09.2014 | 01.01.2013 |
+|---|---|---|
