@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [721.1](721.1%20Loi%20sur%20l%27am%C3%A9nagement%20des%20cours%20d%27eau%20%28LDNACE%29.md) | Loi sur l'aménagement des cours d'eau | LDNACE | 1996-05-01 | 2012-01-01 |
+| [721.1](721.1%20Loi%20sur%20l%27am%C3%A9nagement%20des%20cours%20d%27eau%20%28LDNACE%29.md) | Loi sur l'aménagement des cours d'eau | LDNACE | 1996-05-01 | 2014-01-01 |
 | [721.100](721.100%20Ordonnance%20sur%20l%27am%C3%A9nagement%20des%20cours%20d%27eau%20%28ODNACE%29.md) | Ordonnance sur l'aménagement des cours d'eau | ODNACE | 2008-01-01 | 2011-07-01 |
 | [721.8](721.8%20Loi%20sur%20l%27utilisation%20des%20forces%20hydrauliques%20%28LcFH%29.md) | Loi sur l'utilisation des forces hydrauliques | LcFH | 2005-06-01 | 2012-01-01 |
 | [721.80](721.80%20D%C3%A9cret%20concernant%20l%27approbation%20de%20certaines%20dispositions%20et%20conventions%20communales%20relatives%E2%80%A6.md) | Décret concernant l'approbation de certaines dispositions et conventions communales relatives à l'utilisation des forces hydrauliques des eaux publiques |  | 2012-09-28 | 2012-09-28 |
