@@ -4,7 +4,7 @@ nr: "J 4 06"
 title: "Loi sur le revenu déterminant le droit aux prestations sociales cantonales"
 short: "LRD"
 link: "https://www.lexfind.ch/fe/de/tol/31752"
-version_date: "2013-06-03"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2007-01-01"
 source_format: "pdf"
@@ -57,7 +57,7 @@ Le revenu déterminant le droit aux prestations sociales cantonales comprend l'e
 - k) les dévolutions de fortune ensuite d'une succession, d'un legs, d'une donation, de la liquidation du régime matrimonial ou de la liquidation des rapports patrimoniaux des partenaires enregistrés, au sens des articles 8, alinéa 2, et 27, lettre d, LIPP;(1)
 - l) les subsides de fonds publics ou privés et les secours d'institutions de bienfaisance au sens de l'article 27, lettre e, LIPP; (1)
 - m) les prestations reçues en vertu d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille au sens de l'article 27, lettre f, LIPP; (1)
-- n) les prestations de l'assurance militaire ainsi que la solde et l'indemnité de fonction du service de protection civile au sens de l'article 27, lettre g, LIPP; (1)
+- n) les prestations de l’assurance militaire, de même que la solde du service militaire et l’indemnité de fonction pour service de protection civile, ainsi que l’argent de poche des personnes astreintes au service civil, au sens de l’article 27, lettre g, LIPP et la solde des sapeurs-pompiers de milice, au sens de l’article 27, lettre m, LIPP;(6)
 - o) les versements pour tort moral au sens de l'article 27, lettre h, LIPP; (1)
 - p) les revenus perçus en vertu des législations fédérale et cantonale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité au sens de l'article 27, lettre i, LIPP, ainsi que les revenus perçus au titre des prestations cantonales complémentaires familiales;(3)
 - q) le gain en capital réalisé lors de l'aliénation d'éléments de la fortune privée au sens de l'article 27, lettre j, LIPP; (1)
@@ -116,8 +116,8 @@ La communication du revenu déterminant entre les différents organes d'applicat
 
 Au sens de la présente loi, les termes ci-après ont la signification suivante :
 
-- a) prestations catégorielles : il s'agit de prestations qui visent à soutenir les bénéficiaires dans un segment particulier de dépenses. Elles consistent en un transfert monétaire en direction du bénéficiaire ou d'un tiers;
-- b) prestations de comblement : il s'agit de prestations qui visent à garantir des conditions de vie digne. Elles sont subsidiaires à toute autre forme d'aide et consistent en un transfert monétaire en direction du bénéficiaire;
+- a) prestations catégorielles :il s'agit de prestations qui visent à soutenir les bénéficiaires dans un segment particulier de dépenses. Elles consistent en un transfert monétaire en direction du bénéficiaire ou d'un tiers;
+- b) prestations de comblement :il s'agit de prestations qui visent à garantir des conditions de vie digne. Elles sont subsidiaires à toute autre forme d'aide et consistent en un transfert monétaire en direction du bénéficiaire;
 - c) prestations tarifaires : il s'agit de prestations en nature qui sont accordées sous condition de revenu ainsi que de prestations dont les tarifs dépendent du revenu ou pour lesquelles des rabais sont accordés en fonction du revenu.
 
 ### Art. 13 Hiérarchie des prestations sociales <a id="art-13"></a>
@@ -165,3 +165,4 @@ n.t. : 3/1, 4/a, 4/b, 4/d, 4/e, 4/f, 4/g, 4/i, 4/j, 4/k, 4/l, 4/m, 4/n, 4/o, 4/p
 | 3. n. : (d. : 2/2b >> 2/2c) 2/2b; n.t. : 4/p | 11.02.2011 | 01.11.2012 |
 | 4. n.t. : 13/2 | 18.03.2011 | 01.01.2012 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (13/2) | 03.06.2013 | 03.06.2013 |
+| 6. n.t. : 4/n | 29.08.2013 | 01.01.2014 |

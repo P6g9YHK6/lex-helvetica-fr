@@ -4,7 +4,7 @@ nr: "M 4 06"
 title: "Loi sur la pêche"
 short: "LPêche"
 link: "https://www.lexfind.ch/fe/de/tol/31307"
-version_date: "2011-01-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -173,7 +173,7 @@ Le service peut autoriser ou exécuter lui-même des pêches spéciales, destin�
 
 Le fonds est alimenté par :
 
-- a) une attribution annuelle inscrite au budget de fonctionnement du département;
+- a) une attribution budgétaire annuelle de l'Etat; (8)
 - b) les indemnités et les compensations pour la dépréciation des milieux aquatiques;
 - c) les dommages-intérêts;
 - d) les dons et subventions.
@@ -435,3 +435,4 @@ a. : 51/2b (d. : 51/2c-f >> 51/2b-e)
 | 6. a. : 59A | 26.09.2010 | 01.01.2011 |
 |---|---|---|
 | 7. n.t. : rectification selon 7C/1, B 2 05 (59) | 01.01.2011 | 01.01.2011 |
+| 8. n.t. : 27/a | 04.10.2013 | 01.01.2014 |

@@ -4,7 +4,7 @@ nr: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 short: "LFPark"
 link: "https://www.lexfind.ch/fe/de/tol/31059"
-version_date: "2013-03-23"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2004-03-13"
 source_format: "pdf"
@@ -123,24 +123,20 @@ Les membres du conseil de fondation, quel que soit leur mode de désignation, ne
 
 ## Art. 17 Organe de contrôle <a id="art-17"></a>
 
-1 Sous réserve de la compétence de l’inspection cantonale des financeset de l’accord du Conseil d’Etat, le conseil de fondation confie chaque année le contrôle des comptes à une société fiduciaire ou à des experts-comptables agréés étrangers à la gestion de la fondation. 2 L’organe de contrôle établit chaque année un rapport écrit qui est soumis au conseil de fondation. Il est tenu d’assister à la réunion du conseil de fondation au cours de laquelle son rapport est examiné.
+1 Sous réserve de la compétence de l’inspection cantonale des finances et de l’accord du Conseil d’Etat, le conseil de fondation confie chaque année le contrôle des comptes à une société fiduciaire ou à des experts-comptables agréés étrangers à la gestion de la fondation. 2 L’organe de contrôle établit chaque année un rapport écrit qui est soumis au conseil de fondation. Il est tenu d’assister à la réunion du conseil de fondation au cours de laquelle son rapport est examiné.
 
 ## Art. 18 Comptabilité <a id="art-18"></a>
 
-1 La fondation est soumise, en ce qui concerne la comptabilité, à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993. 2 Les comptes de la fondation doivent contenir de manière distincte l’ensemble des charges financières et des amortissements de ses ouvrages et de ceux qui lui sont confiés par l’Etat.(4) 3 La présentation des comptes doit notamment permettre d’identifier les charges et revenus par activité et/ou par type d’ouvrage. (4)
+1 La fondation est soumise, en ce qui concerne la comptabilité, à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013. (11) 2 Les comptes de la fondation doivent contenir de manière distincte l’ensemble des charges financières et des amortissements de ses ouvrages et de ceux qui lui sont confiés par l’Etat.(4) 3 La présentation des comptes doit notamment permettre d’identifier les charges et revenus par activité et/ou par type d’ouvrage. (4)
 
 ## Art. 19(4) Surveillance <a id="art-19"></a>
 
-1 La fondation est placée sous la surveillance du Conseil d’Etat. 2 Les budgets d’exploitation et de construction sont soumis chaque année à son approbation. 3 Le conseil de fondation remet d'office au Conseil d'Etat au plus tard le 31 mars de chaque année pour l'exercice annuel écoulé :
+1 La fondation est placée sous la surveillance du Conseil d’Etat. 2 Les budgets d’exploitation et de construction sont soumis chaque année à son approbation. 3 Le conseil de fondation remet d'office au Conseil d'Etat, au plus tard le 31 mars de chaque année, le rapport du contrôle financier ainsi que tout rapport de contrôle établi durant l'année écoulée.(11) 4 Le conseil de fondation remet chaque année au Conseil d'Etat, dans les délais prescrits par celui-ci, afin que ce dernier présente au Grand Conseil le projet de loi relatif à leur approbation :
 
-- a) le bilan;
-- b) les comptes de clôture;
-- c) le rapport de gestion;
-- d) le rapport du service de contrôle financier et, éventuellement, tout autre rapport de contrôle.
+- a) les états financiers de l'année écoulée;
+- b) le rapport de gestion de l'année écoulée.(11)
 
-## Art. 20(3) Rapport au Grand Conseil <a id="art-20"></a>
-
-Le Conseil d’Etat soumet à l’approbation du Grand Conseil, chaque année, au plus tard le 30 septembre, un rapport sur la gestion et les comptes de la fondation de l’année précédente.
+## Art. 20(11) <a id="art-20"></a>
 
 ## Art. 21 Personnel <a id="art-21"></a>
 
@@ -189,3 +185,4 @@ n.t. : intitulé de la loi; a. : 13/2
 | 8. n.t. : rectification selon 7C/1, B 2 05 (13/a) | 03.09.2012 | 03.09.2012 |
 | 9. n.t. : 21/4 | 14.09.2012 | 23.03.2013 |
 | 10. n.t. : 13/a, 13A/1, 13B, 14/2 | 12.10.2012 | 08.12.2012 |
+| 11. n. : 19/4; n.t. : 18/1, 19/3; a. : 20 | 04.10.2013 | 01.01.2014 |
