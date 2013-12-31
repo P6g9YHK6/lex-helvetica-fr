@@ -4,7 +4,7 @@ nr: "C 1 30"
 title: "Loi sur l'université"
 short: "LU"
 link: "https://www.lexfind.ch/fe/de/tol/30877"
-version_date: "2011-01-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -125,7 +125,7 @@ L’université peut gérer ou soutenir des services et des institutions répond
 
 ### Art. 21 Convention d’objectifs <a id="art-21"></a>
 
-1 Tous les quatre ans, l’Etat et l’université négocient les objectifs assignés à l’université, les modalités que celle-ci entend mettre en œuvre pour les atteindre, les méthodes et les critères permettant de déterminer si ces objectifs ont été atteints. Cette évaluation est distincte du plan d’assurance qualité au sens de l’article 25. 2 Ces éléments sont consignés dans une convention d’objectifs quadriennale qui comprend les indemnités monétaires et non monétaires allouées par l’Etat en vue de son fonctionnement, les subventions d'investissements nécessaires à l’université, ainsi que les autres engagements à charge de l’Etat. 3 La convention d’objectifs est soumise à la ratification du Grand Conseil sous forme de loi; celle-ci fixe pour la durée de la convention les montants inscrits à titre d’indemnités dans les budgets qui font l’objet de la loi annuelle sur les dépenses et les recettes. La loi ratifiant la convention d’objectifs constitue une loi spécifique au sens de l’article 25, alinéa 2, de la loi sur les indemnités et les aides financières, du 15 décembre 2005. 4 En cas de changement important en cours de période, l’Etat et l’université conviennent d’un avenant selon la procédure des alinéas 2 et 3 ci-dessus.
+1 Tous les quatre ans, l’Etat et l’université négocient les objectifs assignés à l’université, les modalités que celle-ci entend mettre en œuvre pour les atteindre, les méthodes et les critères permettant de déterminer si ces objectifs ont été atteints. Cette évaluation est distincte du plan d’assurance qualité au sens de l’article 25. 2 Ces éléments sont consignés dans une convention d’objectifs quadriennale qui comprend les indemnités monétaires et non monétaires allouées par l’Etat en vue de son fonctionnement, les subventions d'investissements nécessaires à l’université, ainsi que les autres engagements à charge de l’Etat. 3 La convention d'objectifs et ses avenants éventuels sont soumis à la procédure prévue par la loi sur les indemnités et les aides financières, du 15 décembre 2005. (3)
 
 ### Art. 22 Immeubles et équipements <a id="art-22"></a>
 
@@ -137,8 +137,12 @@ L’université assume l’entretien des immeubles et équipements dont elle est
 
 - a) un plan stratégique à long terme, périodiquement actualisé;
 - b) une évaluation extérieure périodique du plan stratégique à long terme et de la réalisation de la convention d’objectifs quadriennale;
-- c) un budget inscrit dans un plan financier pluriannuel;
-- d) un rapport annuel de gestion comprenant les comptes de l’exercice écoulé et le bilan financier ainsi que des informations sur la mise en œuvre de la convention d’objectifs.
+- c) un budget inscrit dans un plan financier pluriannuel.
+
+5 Elle établit et remet au Conseil d'Etat, dans les délais prescrits par celui-ci, afin que ce dernier présente au Grand Conseil le projet de loi relatif à leur approbation :
+
+- a) les états financiers de l'année écoulée;
+- b) le rapport de gestion de l'année écoulée, comprenant notamment des informations sur la mise en œuvre de la convention d'objectifs. (3)
 
 ### Art. 24 Modalités de la gestion financière <a id="art-24"></a>
 
@@ -410,3 +414,4 @@ Modifications :
 | 1. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 13/2, 38/2, 38/3) | 31.08.2010 | 31.08.2010 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (43/2) | 01.01.2011 | 01.01.2011 |
+| 3. n. : 23/5; n.t. : 21/3; a. : 21/4, 23/4d | 04.10.2013 | 01.01.2014 |
