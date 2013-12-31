@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [172.010.441](172.010.441%20Ordonnance%20sur%20la%20gestion%20%C3%A9lectronique%20des%20affaires%20dans%20l%27administration%20f%C3%A9d%C3%A9rale%20%28Ordonnance%20GEVER%29.md) | Ordonnance du 30 novembre 2012 sur la gestion électronique des affaires dans l'administration fédérale (Ordonnance GEVER) |  | 2013-01-01 | 2013-01-01 ([RO 2012 6669](https://fedlex.data.admin.ch/eli/oc/2012/808)) |
 | [172.010.442](172.010.442%20Ordonnance%20sur%20le%20traitement%20des%20donn%C3%A9es%20personnelles%20li%C3%A9es%20%C3%A0%20l%E2%80%99utilisation%20de%20l%E2%80%99infrastructure%E2%80%A6.md) | Ordonnance sur le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération |  | 2012-04-01 | 2012-04-01 ([RO 2012 947](https://fedlex.data.admin.ch/eli/oc/2012/160)) |
 | [172.010.58](172.010.58%20Ordonnance%20sur%20l%27informatique%20et%20la%20t%C3%A9l%C3%A9communication%20dans%20l%27administration%20f%C3%A9d%C3%A9rale%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 9 décembre 2011 sur l'informatique et la télécommunication dans l'administration fédérale (Ordonnance sur l'informatique dans l'administration fédérale, OIAF) | OIAF | 2012-01-01 | 2012-01-01 ([RO 2011 6093](https://fedlex.data.admin.ch/eli/oc/2011/844)) |
+| [172.010.59](172.010.59%20Ordonnance%20sur%20les%20services%20d%27annuaires%20de%20la%20Conf%C3%A9d%C3%A9ration%20exploit%C3%A9s%20par%20l%27OFIT%20%28OSACO%29.md) | Ordonnance du 6 décembre 2013 sur les services d'annuaires de la Confédération exploités par l'OFIT (OSACO) | OSACO | 2014-01-01 | 2014-01-01 ([RO 2013 4553](https://fedlex.data.admin.ch/eli/oc/2013/811)) |
 | [172.018](172.018%20Ordonnance%20concernant%20l%27ex%C3%A9cution%2C%20dans%20les%20pays%20en%20d%C3%A9veloppement%2C%20de%20programmes%20et%20de%20projets%E2%80%A6.md) | Ordonnance du 14 août 1991 concernant l'exécution, dans les pays en développement, de programmes et de projets en faveur de l'environnement global |  | 1991-08-15 | 1999-07-01 ([RO 2000 187](https://fedlex.data.admin.ch/eli/oc/2000/34)) |
