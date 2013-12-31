@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [642.106](642.106%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20perception%20des%20imp%C3%B4ts%20cantonaux%20et%20communaux%20par%20acomptes.md) | Arrêté relatif à la perception des impôts cantonaux et communaux par acomptes |  | 2003-01-01 | 2009-01-01 |
 | [642.107](642.107%20Arr%C3%AAt%C3%A9%20fixant%20la%20part%20des%20frais%20administratifs%20mis%20%C3%A0%20la%20charge%20du%20d%C3%A9biteur%20dans%20le%20cadre%E2%80%A6.md) | Arrêté fixant la part des frais administratifs mis à la charge du débiteur dans le cadre de la procédure d'encaissement |  | 1991-07-12 | 1991-07-12 |
 | [642.108](642.108%20Ordonnance%20sur%20la%20communication%20aux%20autorit%C3%A9s%20fiscales%20des%20transferts%20de%20propri%C3%A9t%C3%A9%20immobili%C3%A8re.md) | Ordonnance sur la communication aux autorités fiscales des transferts de propriété immobilière |  | 2001-01-01 | 2001-01-01 |
+| [642.109](642.109%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20aux%20membres%20de%20la%20Commission%20cantonale%20des%20taxes%20cadastrales%E2%80%A6.md) | Arrêté fixant les indemnités aux membres de la Commission cantonale des taxes cadastrales et des experts industriels |  | 2014-01-01 | 2014-01-01 |
 | [642.110](642.110%20Arr%C3%AAt%C3%A9%20sur%20les%20frais%20et%20les%20investissements%20en%20mati%C3%A8re%20d%27%C3%A9conomie%20d%27%C3%A9nergie%20d%C3%A9ductibles.md) | Arrêté sur les frais et les investissements en matière d'économie d'énergie déductibles |  | 1997-01-01 | 1997-01-01 |
 | [642.200](642.200%20Ordonnance%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imp%C3%B4t%20anticip%C3%A9%20et%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28OALIA%29.md) | Ordonnance d'application de la loi fédérale sur l'impôt anticipé et de l'ordonnance fédérale relative à l'imputation forfaitaire d'impôt | OALIA | 2003-01-01 | 2012-07-20 |
 | [643.1](643.1%20Loi%20sur%20les%20droits%20de%20mutations%20%28LDM%29.md) | Loi sur les droits de mutations | LDM | 1999-01-01 | 2013-01-01 |
