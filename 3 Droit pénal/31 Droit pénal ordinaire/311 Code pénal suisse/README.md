@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -11,4 +11,5 @@
 | [311.0](311.0%20Code%20p%C3%A9nal%20suisse%20%28CP%29.md) | Code pénal suisse du 21 décembre 1937 | CP | 1942-01-01 | 2013-07-01 ([RO 2013 1035](https://fedlex.data.admin.ch/eli/oc/2013/226)) |
 | [311.01](311.01%20Ordonnance%20relative%20au%20code%20p%C3%A9nal%2C%20au%20code%20p%C3%A9nal%20militaire%20et%20au%20droit%20p%C3%A9nal%E2%80%A6%20%28O-CP-CPM-DPMin%29.md) | Ordonnance du 19 septembre 2006 relative au code pénal, au code pénal militaire et au droit pénal des mineurs (O-CP-CPM-DPMin) | O-CP-CPM-DPMin | 2007-01-01 | 2007-01-01 ([RO 2006 4495](https://fedlex.data.admin.ch/eli/oc/2006/693)) |
 | [311.039.1](311.039.1%20Ordonnance%20sur%20des%20mesures%20de%20protection%20des%20enfants%20et%20des%20jeunes%20et%20sur%20le%20renforcement%20des%20droits%E2%80%A6.md) | Ordonnance du 11 juin 2010 sur des mesures de protection des enfants et des jeunes et sur le renforcement des droits de l'enfant |  | 2010-08-01 | 2010-08-01 ([RO 2010 2947](https://fedlex.data.admin.ch/eli/oc/2010/390)) |
+| [311.039.2](311.039.2%20Ordonnance%20sur%20la%20Commission%20f%C3%A9d%C3%A9rale%20charg%C3%A9e%20de%20juger%20les%20possibilit%C3%A9s%20de%20traiter%20les%20personnes%E2%80%A6.md) | Ordonnance du 26 juin 2013 sur la Commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie |  | 2014-01-01 | 2014-01-01 ([RO 2013 2109](https://fedlex.data.admin.ch/eli/oc/2013/447)) |
 | [311.1](311.1%20Loi%20f%C3%A9d%C3%A9rale%20r%C3%A9gissant%20la%20condition%20p%C3%A9nale%20des%20mineurs%20%28Droit%20p%C3%A9nal%20des%20mineurs%2C%20DPMin%29.md) | Loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs (Droit pénal des mineurs, DPMin) | DPMin | 2007-01-01 | 2013-01-01 ([RO 2012 5951](https://fedlex.data.admin.ch/eli/oc/2012/696)) |
