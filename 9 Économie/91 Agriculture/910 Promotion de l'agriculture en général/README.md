@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [910.133.2](910.133.2%20Ordonnance%20de%20l%27OFAG%20sur%20la%20gestion%20des%20exploitations%20d%27estivage.md) | Ordonnance de l'OFAG du 29 mars 2000 sur la gestion des exploitations d'estivage |  | 2000-05-01 | 2004-05-01 ([RO 2004 2087](https://fedlex.data.admin.ch/eli/oc/2004/240)) |
 | [910.14](910.14%20Ordonnance%20sur%20la%20promotion%20r%C3%A9gionale%20de%20la%20qualit%C3%A9%20et%20de%20la%20mise%20en%20r%C3%A9seau%20des%20surfaces%E2%80%A6.md) | Ordonnance du 4 avril 2001 sur la promotion régionale de la qualité et de la mise en réseau des surfaces de compensation écologique dans l'agriculture (Ordonnance sur la qualité écologique, OQE) | OQE | 2001-05-01 | 2011-01-01 ([RO 2010 5855](https://fedlex.data.admin.ch/eli/oc/2010/835)) |
 | [910.15](910.15%20Ordonnance%20sur%20la%20coordination%20des%20contr%C3%B4les%20dans%20les%20exploitations%20agricoles%20%28OCCEA%29.md) | Ordonnance du 23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles (OCCEA) | OCCEA | 2014-01-01 | 2014-01-01 ([RO 2013 3867](https://fedlex.data.admin.ch/eli/oc/2013/712)) |
+| [910.16](910.16%20Ordonnance%20sur%20la%20promotion%20de%20la%20qualit%C3%A9%20et%20de%20la%20durabilit%C3%A9%20dans%20le%20secteur%20agroalimentaire%20%28OQuaDu%29.md) | Ordonnance du 23 octobre 2013 sur la promotion de la qualité et de la durabilité dans le secteur agroalimentaire (OQuaDu) | OQuaDu | 2014-01-01 | 2014-01-01 ([RO 2013 3879](https://fedlex.data.admin.ch/eli/oc/2013/713)) |
 | [910.17](910.17%20Ordonnance%20sur%20les%20contributions%20%C3%A0%20la%20surface%20et%20%C3%A0%20la%20transformation%20dans%20la%20culture%20des%20champs%E2%80%A6.md) | Ordonnance du 7 décembre 1998 sur les contributions à la surface et à la transformation dans la culture des champs (Ordonnance sur les contributions à la culture des champs, OCCCh) | OCCC | 1999-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [910.18](910.18%20Ordonnance%20sur%20l%27agriculture%20biologique%20et%20la%20d%C3%A9signation%E2%80%A6%20%28Ordonnance%20sur%20l%27agriculture%20biologique%29.md) | Ordonnance du 22 septembre 1997 sur l'agriculture biologique et la désignation des produits et des denrées alimentaires biologiques (Ordonnance sur l'agriculture biologique) |  | 1998-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [910.181](910.181%20Ordonnance%20du%20DEFR%20sur%20l%27agriculture%20biologique.md) | Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique |  | 1998-01-01 | 2013-07-01 ([RO 2013 1731](https://fedlex.data.admin.ch/eli/oc/2013/395)) |
