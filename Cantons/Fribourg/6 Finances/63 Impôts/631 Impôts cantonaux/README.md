@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [631.13](631.13%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99%C3%A9ch%C3%A9ance%20et%20la%20perception%20des%20cr%C3%A9ances%20fiscales.md) | Arrêté concernant l’échéance et la perception des créances fiscales |  | 2001-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [631.131](631.131%20Ordonnance%20relative%20%C3%A0%20la%20perception%20des%20cr%C3%A9ances%20fiscales%20pour%20l%E2%80%99ann%C3%A9e%202013.md) | Ordonnance relative à la perception des créances fiscales pour l’année 2013 |  | 2006-01-01 | 2013-01-01 ([FR 2012_101](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3545/pdf_file)) |
 | [631.14](631.14%20Ordonnance%20concernant%20la%20consultation%20des%20registres%20de%20l%27imp%C3%B4t.md) | Ordonnance concernant la consultation des registres de l'impôt |  | 2002-07-01 | 2002-07-01 ([FR 2002_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1597/pdf_file)) |
+| [631.16](631.16%20Tarif%20des%20%C3%A9moluments%20du%20Service%20cantonal%20des%20contributions.md) | Tarif des émoluments du Service cantonal des contributions |  | 2014-01-01 | 2014-01-01 ([FR 2013_105](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3827/pdf_file)) |
 | [631.31](631.31%20Arr%C3%AAt%C3%A9%20sur%20l%E2%80%99imposition%20d%E2%80%99apr%C3%A8s%20la%20d%C3%A9pense.md) | Arrêté sur l’imposition d’après la dépense |  | 2001-01-01 | 2001-01-01 ([FR BL/AGS 2001 f 94 / d 95](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9545/pdf_file)) |
 | [631.32](631.32%20Ordonnance%20relative%20%C3%A0%20la%20perception%20de%20l%E2%80%99imp%C3%B4t%20%C3%A0%20la%20source.md) | Ordonnance relative à la perception de l’impôt à la source |  | 2006-01-01 | 2013-01-01 ([FR 2012_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3573/pdf_file)) |
 | [631.33](631.33%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99imposition%20des%20immeubles%20non%20agricoles.md) | Arrêté concernant l’imposition des immeubles non agricoles |  | 1993-01-01 | 2005-01-01 ([FR 2006_027](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1393/pdf_file)) |
