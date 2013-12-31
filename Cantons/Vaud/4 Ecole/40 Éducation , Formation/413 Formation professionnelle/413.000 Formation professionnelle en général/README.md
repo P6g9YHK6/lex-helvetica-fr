@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [413.067.1](413.067.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20d%27encouragement%20de%20l%27Ecole%20de%20couture%2C%20Lausanne%20%28ECL%2C%20AF-ECL%29.md) | Arrêté instituant un Fonds d'encouragement de l'Ecole de couture, Lausanne (ECL) | AF-ECL | 1996-03-06 | 1996-03-06 |
 | [413.069.1](413.069.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20des%20%C3%A9l%C3%A8ves%20de%20l%27Ecole%20d%27arts%20appliqu%C3%A9s%20et%20des%20apprentis%E2%80%A6%20%28AF-EAAEPV%29.md) | Arrêté instituant un Fonds des élèves de l'Ecole d'arts appliqués et des apprentis des Ecoles professionnelles artisanale et commerciale de Vevey | AF-EAAEPV | 1994-01-05 | 1994-01-05 |
 | [413.071.1](413.071.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20Fonds%20en%20faveur%20de%20l%27Ecole%20sup%C3%A9rieure%20vaudoise%20d%27informatique%E2%80%A6%20%28AF-ESVIG%29.md) | Arrêté instituant un Fonds en faveur de l'Ecole supérieure vaudoise d'informatique de gestion | AF-ESVIG | 1994-01-05 | 1994-01-05 |
+| [413.073.1](413.073.1%20R%C3%A8glement%20instituant%20un%20fonds%20d%27encouragement%20de%20l%27Ecole%20sup%C3%A9rieure%20de%20la%20sant%C3%A9%20%28ESSant%C3%A9%2C%20RF-ESSant%C3%A9%29.md) | Règlement instituant un fonds d'encouragement de l'Ecole supérieure de la santé (ESSanté) | RF-ESSanté | 2014-01-01 | 2014-01-01 |
