@@ -4,7 +4,7 @@ nr: "H 3 25"
 title: "Loi sur l’Aéroport international de Genève"
 short: "LAIG"
 link: "https://www.lexfind.ch/fe/de/tol/31358"
-version_date: "2013-03-23"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "1999-07-31"
 source_format: "pdf"
@@ -96,7 +96,7 @@ Quel que soit le mode de nomination, le Conseil d’Etat peut en tout temps rév
 - b) il fixe les compétences du conseil de direction et détermine les tâches qui lui sont déléguées. Il désigne, sous réserve du président et du premier vice-président, le deuxième vice-président ainsi que les deux autres de ses membres appelés à en faire partie;
 - c) il veille à l’organisation adéquate des services d’administration générale, y compris de comptabilité, des services techniques et commerciaux;
 - d) il détermine les attributions du directeur général et des cadres supérieurs;
-- e) il adopte chaque année : 1° le budget d’exploitation et le budget d’investissement, 2° les comptes de clôture, soit bilan et compte de profits et pertes, 3° le rapport de gestion qui sera présenté au Grand Conseil, 4° le rapport de la commission consultative pour la lutte contre les nuisances dues au trafic aérien et le transmet au Conseil d’Etat;
+- e) il adopte chaque année : 1° le budget d’exploitation et le budget d’investissement, 2° les états financiers,(12) 3° le rapport de gestion,(12) 4° le rapport de la commission consultative pour la lutte contre les nuisances dues au trafic aérien et le transmet au Conseil d’Etat;
 - f) il se prononce sur le rapport annuel de l’organe de contrôle;
 - g) il fixe, sous réserve des compétences de l’autorité fédérale, les tarifs, émoluments et redevances aéroportuaires;
 - h) il arrête les programmes de travaux de sa compétence et contrôle l’emploi des sommes prévues pour leur exécution;
@@ -241,9 +241,9 @@ L’établissement tient une comptabilité selon les normes comptables internati
 
 1 Le 50% au plus du solde le cas échéant disponible, après paiement des charges mentionnées à l’article 36, est attribué à la réserve générale de l’établissement. 2 Le bénéfice de l’établissement après attribution prévue à l’alinéa 1 est versé à l’Etat.
 
-### Art. 38(7) Compétences du Conseil d’Etat <a id="art-38"></a>
+### Art. 38(12) Compétences du Conseil d’Etat <a id="art-38"></a>
 
-Les budgets, approuvés par le conseil d'administration, sont transmis au Conseil d'Etat, avant le 15 décembre de chaque année. Les comptes rendus le sont avant le 31 mars suivant l'exercice clôturé. Ces documents sont accompagnés de rapports explicatifs. Le Conseil d'Etat se prononce sur ces documents dans les deux mois après réception.
+1 Les budgets d'exploitation et d'investissement adoptés par le conseil d'administration sont transmis au Conseil d'Etat, avant le 15 décembre de chaque année, pour approbation. Ils sont accompagnés de rapports explicatifs. 2 Les états financiers ainsi que le rapport de gestion annuel sont remis au Conseil d'Etat, dans les délais prescrits par celui-ci, afin que ce dernier présente au Grand Conseil le projet de loi relatif à leur approbation.
 
 ## Chapitre VII Dissolution
 
@@ -283,3 +283,4 @@ Modifications :
 | 9. n.t. : rectification selon 7C/1, B 2 05 (25/1d) | 06.09.2011 | 06.09.2011 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (25/1c) | 03.09.2012 | 03.09.2012 |
 | 11. a. : 41/3 | 14.09.2012 | 23.03.2013 |
+| 12. n.t. : 13/2e 2°, 13/2e 3°, 38 | 04.10.2013 | 01.01.2014 |

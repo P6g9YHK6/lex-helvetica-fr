@@ -4,7 +4,7 @@ nr: "L 1 60"
 title: "Loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 short: "LaLCPR"
 link: "https://www.lexfind.ch/fe/de/tol/31136"
-version_date: "2012-09-03"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2004-05-29"
 source_format: "pdf"
@@ -104,9 +104,9 @@ Les plans adoptés en vertu de la présente loi seront pris en compte par le dé
 
 Le département impose le remplacement du chemin touché aux frais de l’auteur de l’atteinte lorsque les conditions posées par la législation fédérale sont remplies.
 
-### Art. 18 Subsides de l’Etat <a id="art-18"></a>
+### Art. 18(6) Subventions d'investissement <a id="art-18"></a>
 
-Lorsque l’intérêt de l’ouvrage envisagé dépasse un cadre strictement communal, le Conseil d’Etat peut proposer au Grand Conseil de financer sa réalisation en tenant compte de la situation financière de la commune concernée.
+Lorsque l'intérêt de l'ouvrage envisagé dépasse un cadre strictement communal, le Conseil d'Etat peut proposer au Grand Conseil l'octroi de subventions d'investissement, si la situation financière de la commune intéressée ne lui permet pas d'en assumer la charge complète.
 
 ## Titre IV Dispositions finales et transitoires
 
@@ -128,3 +128,4 @@ Modifications :
 | 3. n.t. : rectification selon 7C/1, B 2 05 (2) | 18.05.2010 | 18.05.2010 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (13/2) | 01.01.2011 | 01.01.2011 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (2, 14/2, 14/4) | 03.09.2012 | 03.09.2012 |
+| 6. n.t. : 18 | 04.10.2013 | 01.01.2014 |
