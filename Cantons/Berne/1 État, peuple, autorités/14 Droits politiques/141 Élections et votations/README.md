@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [141.1](141.1%20Loi%20sur%20les%20droits%20politiques%20%28LDP%29.md) | Loi sur les droits politiques | LDP | 2006-01-01 | 2013-11-01 |
-| [141.11](141.11%20D%C3%A9cret%20sur%20les%20droits%20politiques%20%28DDP%29.md) | Décret sur les droits politiques | DDP | 2006-01-01 | 2011-01-01 |
 | [141.111](141.111%20Ordonnance%20sur%20les%20circonscriptions%20politiques%20%28OCP%29.md) | Ordonnance sur les circonscriptions politiques | OCP | 2006-01-01 | 2010-11-01 |
 | [141.112](141.112%20Ordonnance%20sur%20les%20droits%20politiques%20%28ODP%29.md) | Ordonnance sur les droits politiques | ODP | 2006-01-01 | 2013-08-01 |
 | [141.113](141.113%20Ordonnance%20concernant%20le%20registre%20%C3%A9lectoral%20%28ORE%29.md) | Ordonnance concernant le registre électoral | ORE | 2003-01-01 | 2013-01-01 |
