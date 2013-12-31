@@ -4,7 +4,7 @@ nr: "D 1 11"
 title: "Loi sur les indemnités et les aides financières"
 short: "LIAF"
 link: "https://www.lexfind.ch/fe/de/tol/31715"
-version_date: "2010-08-31"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -38,9 +38,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 Sont des aides financières les avantages pécuniaires ou monnayables accordés à des bénéficiaires étrangers à l’administration cantonale aux fins d’assurer ou de promouvoir la réalisation de tâches d’intérêt public que l’allocataire s’est librement décidé d’assumer. 2 Sont des indemnités les prestations accordées à des tiers étrangers à l’administration cantonale pour atténuer ou compenser des charges financières découlant de tâches prescrites ou déléguées par le droit cantonal. 3 Les aides financières sont toujours octroyées pour une durée limitée sans toutefois dépasser quatre ans. Elles peuvent être renouvelées. 4 Le Conseil d’Etat tient l’inventaire exhaustif des indemnités et des aides financières cantonales allouées en distinguant entre les aides financières et les indemnités.
 
-### Art. 3 Forme des indemnités et des aides financières <a id="art-3"></a>
-
-Les indemnités et les aides financières prennent notamment les formes suivantes : prestations pécuniaires à fonds perdu, conditions préférentielles accordées lors de prêts, cautionnements, prestations en nature, services accordés à titre gracieux ou à des conditions avantageuses.
+### Art. 3(6) <a id="art-3"></a>
 
 ### Art. 4 Exception au champ d'application <a id="art-4"></a>
 
@@ -114,7 +112,7 @@ L'octroi d'une indemnité ou d'une aide financière est conditionné à l'existe
 
 ### Art. 12 Forme de la demande <a id="art-12"></a>
 
-1 Les indemnités et les aides financières ne sont octroyées que sur requête écrite formée auprès du département concerné. 2 La requête doit être dûment motivée et accompagnée des pièces justificatives nécessaires. 3 Le requérant, au moment du dépôt de la demande, puis, pour chaque exercice annuel écoulé, doit présenter ou tenir à disposition, notamment : (1) a) son dernier budget et les comptes révisés, établis conformément aux dispositions de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993, en particulier aux normes comptables visées à son article 1. Les entités dont le volume des comptes ne justifie pas la soumission aux normes IPSAS, mais dont la subvention annuelle est supérieure à 200 000 F, présentent leurs comptes conformément aux normes Swiss GAAP RPC. Dans les autres cas, le Conseil d'Etat fixe les modalités de présentation des états financiers;(1)
+1 Les indemnités et les aides financières ne sont octroyées que sur requête écrite formée auprès du département concerné. 2 La requête doit être dûment motivée et accompagnée des pièces justificatives nécessaires. 3 Le requérant, au moment du dépôt de la demande, puis, pour chaque exercice annuel écoulé, doit présenter ou tenir à disposition, notamment : (1) a) son dernier budget et les comptes révisés, établis conformément aux dispositions de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013. Les entités dont le volume des comptes ne justifie pas la soumission aux normes IPSAS, mais dont la subvention annuelle est supérieure à 200 000 F, présentent leurs comptes conformément aux normes Swiss GAAP RPC. Dans les autres cas, le Conseil d'Etat peut fixer le référentiel comptable applicable, en application de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, et de ses dispositions d'application;(6)
 
 - b) un document énumérant toutes les indemnités et les aides financières qu’il perçoit;
 - c) son organigramme, son système salarial et ses conditions de travail;
@@ -261,3 +259,4 @@ Modifications :
 | 3. n.t. : chap. IX; a. : 33 | 18.09.2008 | 01.01.2009 |
 | 4. n.t. : 34/2 | 05.12.2008 | 10.02.2009 |
 | 5. n. : 6/3; n.t. : 6/2 | 02.07.2010 | 31.08.2010 |
+| 6. n.t. : 12/3a; a. : 3 | 04.10.2013 | 01.01.2014 |

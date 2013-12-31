@@ -4,7 +4,7 @@ nr: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 short: "LEPM"
 link: "https://www.lexfind.ch/fe/de/tol/31598"
-version_date: "2012-01-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2006-02-14"
 source_format: "pdf"
@@ -78,7 +78,7 @@ Les établissements publics médicaux (ci-après : établissements) sont les sui
 - c) il veille à l’organisation adéquate des départements médicaux et des services d’appui;
 - d) il détermine les attributions du comité de direction et des cadres supérieurs;
 - e) il approuve la politique des soins de l’établissement;
-- f) il adopte chaque année : 1° le budget d’exploitation et le budget d’investissement, 2° les comptes de clôture, soit bilan et compte de profits et pertes, 3° le rapport de gestion qui sera présenté au Conseil d’Etat;
+- f) il adopte chaque année : 1° le budget d’exploitation et le budget d’investissement, 2° les états financiers qui seront approuvés par le Grand Conseil conformément à la procédure prévue par l'article 66, lettre b, chiffre 4, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985,(38) 3° le rapport de gestion qui sera approuvé par le Grand Conseil conformément à la procédure prévue par l'article 66, lettre b, chiffre 4, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985;(38)
 - g) il désigne l’organe de révision et se prononce sur son rapport annuel;
 - h) il négocie et adopte les conventions avec la Fédération genevoise des caisses-maladie, ainsi que les autres tarifs;
 - i) il arrête les programmes de travaux de sa compétence et contrôle l’emploi des sommes prévues pour leur exécution;
@@ -365,3 +365,4 @@ n.t. : 9/1, 9/9, 10A, 17; a. : chap. VIII, 17A-17E
 
 | 37. n. : 2A; n.t. : 12/2d | 23.09.2011 | 01.01.2012 |
 |---|---|---|
+| 38. n.t. : 7/2f 2°, 7/2f 3° | 04.10.2013 | 01.01.2014 |

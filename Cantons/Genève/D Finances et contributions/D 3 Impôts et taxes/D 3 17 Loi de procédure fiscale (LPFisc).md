@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2013-01-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -266,7 +266,8 @@ Les associés, les copropriétaires et les propriétaires communs doivent donner
 
 - a) les personnes morales, sur les prestations versées aux membres de l’administration ou d’autres organes; les fondations, en outre, sur les prestations fournies à leurs bénéficiaires;
 - b) les institutions de prévoyance professionnelle et de la prévoyance individuelle liée, sur les prestations en capital fournies à leurs preneurs de prévoyance ou bénéficiaires, au plus tard trente jours avant le paiement;
-- c) les sociétés simples et les sociétés de personnes, sur tous les éléments qui revêtent de l’importance pour la taxation de leurs associés, notamment sur les parts de ces derniers au revenu et à la fortune de la société.
+- c) les sociétés simples et les sociétés de personnes, sur tous les éléments qui revêtent de l’importance pour la taxation de leurs associés, notamment sur les parts de ces derniers au revenu et à la fortune de la société;
+- d) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation. Les dispositions arrêtées par le Conseil fédéral sur la base de l’article 129, alinéa 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie.(28)
 
 2 Un double de l’attestation doit être adressé au contribuable. 3 Les fonds de placement doivent remettre au département, pour chaque période fiscale, une attestation portant sur les éléments déterminants pour l’imposition des immeubles en propriété directe et leur rendement. 4 Toutes les personnes physiques et morales qui occupent des salariés sont tenues de déclarer, lorsque la demande leur en est faite, les noms et adresses des personnes qu’elles emploient, ainsi que le montant des salaires et autres prestations versées à ces personnes.
 
@@ -654,3 +655,5 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 26\. n.t. : rectification selon 7C/1, B 2 05 (12/1 phr. 1) 21.02.2012 21.02.2012
 
 27\. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2 11.10.2012 01.01.2013
+
+28\. n.: 34/1d 20.09.2013 01.01.2014
