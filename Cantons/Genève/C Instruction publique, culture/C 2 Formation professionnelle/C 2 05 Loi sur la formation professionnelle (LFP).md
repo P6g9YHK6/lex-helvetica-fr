@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2012-06-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -396,7 +396,7 @@ La participation financière du canton en matière de contributions intercantona
 1 Les ressources de la fondation(5) sont constituées par :
 
 - a) une cotisation à la charge des employeurs et des employeuses définis à l’article 62;
-- b) une subvention inscrite chaque année au budget de l’Etat. 2 Les ressources de la fondation(5) sont fixées chaque année en fonction des besoins réels définis par la direction de la fondation (5). Le montant des ressources ainsi arrêté ne doit pas dépasser 5‰ de la masse salariale générale. 3 La subvention est fixée par le Conseil d’Etat selon le taux suivant :
+- b) des subventions annuelles de fonctionnement allouées par l'Etat.(13) 2 Les ressources de la fondation(5) sont fixées chaque année en fonction des besoins réels définis par la direction de la fondation (5). Le montant des ressources ainsi arrêté ne doit pas dépasser 5‰ de la masse salariale générale. 3 La subvention est fixée par le Conseil d’Etat selon le taux suivant :
 - a) 30% lorsque le montant des ressources nécessaires pour couvrir les besoins de la fondation (5) est inférieur ou égal à 2‰ de la masse salariale générale;
 - b) 40% lorsque le montant des ressources nécessaires pour couvrir les besoins de la fondation (5) se situe entre 2 et 5‰ de la masse salariale générale. 4 La cotisation est fixée par le Conseil d’Etat, conformément à l’article 63, après déduction de la subvention telle qu’elle est déterminée à l’alinéa 3. 5 En cas d’excédent des ressources, le montant de la subvention dépassant les taux prévus à l’alinéa 3 est rétrocédé à l’Etat. Il est tenu compte du solde de cet excédent pour la fixation de la cotisation de l’exercice suivant. 6 Le versement à la fondation (5) libère les employeurs et les employeuses des prestations aux fonds fédéraux de branches dans le respect des dispositions de la loi fédérale.
 
@@ -617,3 +617,4 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 |---|---|---|
 | 11. n.t. : rectification selon 7C/1, B 2 05 (71) | 01.01.2011 | 01.01.2011 |
 | 12. n.t. : 86 | 27.05.2011 | 27.09.2011 |
+| 13. n.t. : 61/1b | 04.10.2013 | 01.01.2014 |
