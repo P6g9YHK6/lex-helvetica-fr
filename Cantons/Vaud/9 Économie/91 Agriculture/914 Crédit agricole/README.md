@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [914.01.3](914.01.3%20R%C3%A8glement%20sur%20le%20cr%C3%A9dit%20agricole%20%28RCAgr%29.md) | Règlement sur le crédit agricole | RCAgr | 2011-01-01 | 2011-01-01 |
+| [914.01.3](914.01.3%20R%C3%A8glement%20sur%20le%20cr%C3%A9dit%20agricole%20%28RCAgr%29.md) | Règlement sur le crédit agricole | RCAgr | 2011-01-01 | 2014-01-01 |
