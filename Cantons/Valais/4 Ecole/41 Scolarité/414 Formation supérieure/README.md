@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [414.1](414.1%20Accord%20intercantonal%20sur%20les%20contributions%20dans%20le%20domaine%20des%20%C3%A9coles%20sup%C3%A9rieures%20%28AES%29.md) | Accord intercantonal sur les contributions dans le domaine des écoles supérieures | AES | 2014-01-01 | 2014-01-01 |
 | [414.3](414.3%20Accord%20intercantonal%20universitaire.md) | Accord intercantonal universitaire |  | 1999-03-01 | 2011-12-01 |
 | [414.30](414.30%20Accord%20intercantonal%20sur%20les%20%C3%A9coles%20sup%C3%A9rieures%20%28AESS%29.md) | Accord intercantonal sur les écoles supérieures | AESS | 2002-10-21 | 2002-10-21 |
 | [414.300](414.300%20Arr%C3%AAt%C3%A9%20concernant%20les%20taxes%20et%20contributions%20%C3%A0%20charge%20des%20%C3%A9tudiants%20des%20fili%C3%A8res%20ES%20%28%C3%A9cole%E2%80%A6%20%282013%29.md) | Arrêté concernant les taxes et contributions à charge des étudiants des filières ES (école supérieure) du social Valais |  | 2013-09-01 | - |
