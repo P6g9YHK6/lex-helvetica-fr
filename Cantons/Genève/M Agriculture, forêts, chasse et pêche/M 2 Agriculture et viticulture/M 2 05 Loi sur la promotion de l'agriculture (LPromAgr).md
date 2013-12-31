@@ -4,7 +4,7 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2011-01-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -176,7 +176,7 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 1 Le fonds de promotion agricole est alimenté par :
 
 - a) les contributions annuelles des exploitants;
-- b) les contributions de l’Etat inscrites aux budgets;
+- b) les attributions budgétaires annuelles de l'Etat;(3)
 - c) les subventions éventuelles de la Confédération;
 - d) les contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
 - e) les contributions éventuelles issues d’action de partenariat avec le secteur privé;
@@ -260,3 +260,4 @@ Modifications :
 | 1. n. : 34/3 | 25.01.2008 | 08.04.2008 |
 |---|---|---|
 | 2. n.t. : 33/1 | 01.07.2010 | 01.01.2011 |
+| 3. n.t. : 30/1b | 04.10.2013 | 01.01.2014 |

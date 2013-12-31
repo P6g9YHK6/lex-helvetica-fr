@@ -4,7 +4,7 @@ nr: "B 4 36"
 title: "Loi relative au système d’information du territoire à Genève"
 short: "LSITG"
 link: "https://www.lexfind.ch/fe/de/tol/30957"
-version_date: "2011-01-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -62,7 +62,7 @@ Le SITG se constitue lui-même par adhésion à une charte formulant les droits 
 
 ## Art. 6 Dispositions financières <a id="art-6"></a>
 
-1 Le SITG ne constitue pas un centre de responsabilité au sens de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993. 2 Chaque entité assume ses responsabilités financières propres et participe équitablement aux charges, produits et investissements communs. 3 Les prestations du SITG ne peuvent être facturées au-delà d’une redevance couvrant les coûts d’infrastructure et de mise à disposition des informations, dont le tarif est fixé par le Comité directeur. Ce tarif fixe en outre le montant de droits de publication, de reproduction ou de commercialisation qui s’élèvent au plus à 20 000 F, les droits découlant de la législation fédérale sur l’utilisation des cartes nationales et des données de la mensuration officielle étant réservés.
+1 Chaque entité assume ses responsabilités financières propres et participe équitablement aux charges, produits et investissements communs. (3) 2 Les prestations du SITG ne peuvent être facturées au-delà d’une redevance couvrant les coûts d’infrastructure et de mise à disposition des informations, dont le tarif est fixé par le Comité directeur. Ce tarif fixe en outre le montant de droits de publication, de reproduction ou de commercialisation qui s’élèvent au plus à 20 000 F, les droits découlant de la législation fédérale sur l’utilisation des cartes nationales et des données de la mensuration officielle étant réservés.(3)
 
 ## Art. 7 Support technique <a id="art-7"></a>
 
@@ -88,4 +88,5 @@ Modifications :
 
 | 1. n.t. : 5; a. : 8, 10/2, 10/3 | 19.09.2008 | 25.11.2008 |
 |---|---|---|
-| 2 n.t. : rectification selon 7C/1, B 2 05 (9/3) | 01.01.2011 | 01.01.2011 |
+| 2. n.t. : rectification selon 7C/1, B 2 05 (9/3) | 01.01.2011 | 01.01.2011 |
+| 3. a. : 6/1 (d. : 6/2-3 >> 6/1-2) | 04.10.2013 | 01.01.2014 |
