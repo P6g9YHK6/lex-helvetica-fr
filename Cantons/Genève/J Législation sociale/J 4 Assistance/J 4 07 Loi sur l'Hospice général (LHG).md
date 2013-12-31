@@ -4,7 +4,7 @@ nr: "J 4 07"
 title: "Loi sur l'Hospice général"
 short: "LHG"
 link: "https://www.lexfind.ch/fe/de/tol/31723"
-version_date: "2013-01-01"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2006-05-16"
 source_format: "pdf"
@@ -210,21 +210,24 @@ L'Hospice général tient une comptabilité, établit un bilan, un compte de pro
 
 ### Art. 30 Grand Conseil <a id="art-30"></a>
 
-1 Le mandat de prestations attribué à l'Hospice général et ses avenants éventuels, y compris les montants des contributions financières de l'Etat qui sont fixées, par tranches annuelles, pour la durée totale du mandat, sont soumis à l'approbation du Grand Conseil sous forme de projet de loi. 2 Le Conseil d'Etat présente chaque année au Grand Conseil un rapport sur les éléments suivants :
+1 Le mandat de prestations attribué à l'Hospice général et ses avenants éventuels sont soumis à la procédure prévue par la loi sur les indemnités et les aides financières, du 15 décembre 2005.(4) 2 Le Conseil d'Etat présente chaque année au Grand Conseil un rapport sur les éléments suivants :
 
 - a) les budgets annuels de fonctionnement et d'investissement;
-- b) le rapport annuel de gestion comportant notamment le compte de profits et pertes et le bilan;
+- b) (4)
 - c) la mise en œuvre du mandat de prestations.
 
-### Art. 31 Conseil d'Etat <a id="art-31"></a>
+### Art. 31(4) Surveillance <a id="art-31"></a>
 
-Sont soumis à l'approbation du Conseil d'Etat :
+1 Sont soumis à l'approbation du Conseil d'Etat :
 
 - a) les règlements édictés par le conseil d'administration;
 - b) le budget d'exploitation et le budget d'investissement;
-- c) les comptes de clôture, soit bilan et comptes de profits et pertes;
-- d) le rapport de gestion;
-- e) la désignation de l'organe de révision et son cahier des charges.
+- c) la désignation de l'organe de révision et son cahier des charges.
+
+2 Sont soumis à l'approbation du Grand Conseil conformément à la procédure prévue par l'article 66, lettre b, chiffre 4, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985 :
+
+- a) les états financiers;
+- b) le rapport de gestion.
 
 ## Titre V Dispositions finales et transitoires
 
@@ -256,3 +259,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (24/1) | 31.08.2010 | 31.08.2010 |
 | 3. a. : 6/2d | 27.11.2011 | 01.01.2013 |
+| 4. n.t. : 30/1, 31; a. : 30/2b | 04.10.2013 | 01.01.2014 |
