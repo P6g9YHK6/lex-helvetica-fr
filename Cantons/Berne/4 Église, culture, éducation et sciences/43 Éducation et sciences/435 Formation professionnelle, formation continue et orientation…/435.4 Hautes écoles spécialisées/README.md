@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [435.411](435.411%20Loi%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20bernoise%20%28LHESB%29.md) | Loi sur la Haute école spécialisée bernoise | LHESB | 2005-09-01 | 2011-08-01 |
+| [435.411](435.411%20Loi%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20bernoise%20%28LHESB%29.md) | Loi sur la Haute école spécialisée bernoise | LHESB | 2005-09-01 | 2014-01-01 |
