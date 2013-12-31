@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 207](https://img.shields.io/badge/Actes-207-A3261F)
+![Actes: 208](https://img.shields.io/badge/Actes-208-A3261F)
 
 ## Actes
 
@@ -206,6 +206,7 @@
 | [412.101.221.98](412.101.221.98%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technologue%20en%20assainissement%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 10 septembre 2013 sur la formation professionnelle initiale de technologue en assainissement avec certificat fédéral de capacité (CFC) |  | 2014-01-01 | 2014-01-01 ([RO 2013 3273](https://fedlex.data.admin.ch/eli/oc/2013/627)) |
 | [412.101.221.99](412.101.221.99%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20Agente-agent%20d%E2%80%99entretien%E2%80%A6.md) | Ordonnance du SEFRI sur la formation professionnelle initiale Agente/agent d’entretien en assainissement |  | 2014-01-01 | 2014-01-01 ([RO 2013 3275](https://fedlex.data.admin.ch/eli/oc/2013/628)) |
 | [412.101.222.00](412.101.222.00%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28Interactive%20Media%20Designer%20CFC%29.md) | Ordonnance du SEFRI du 22 octobre 2013 sur la formation professionnelle initiale de designer en médias interactifs avec certificat fédéral de capacité (CFC) (Interactive Media Designer CFC) |  | 2014-01-01 | 2014-01-01 ([RO 2013 4073](https://fedlex.data.admin.ch/eli/oc/2013/742)) |
+| [412.101.222.01](412.101.222.01%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20cr%C3%A9atrice%20de%20v%C3%AAtements%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> novembre 2013 sur la formation professionnelle initiale de créatrice de vêtements CFC/créateur de vêtements CFC avec certificat fédéral de capacité (CFC) |  | 2014-01-01 | 2014-01-01 ([RO 2013 4419](https://fedlex.data.admin.ch/eli/oc/2013/784)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2013-10-01 ([RO 2013 3093](https://fedlex.data.admin.ch/eli/oc/2013/599)) |
