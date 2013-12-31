@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [734.1](734.1%20Ordonnance%20sur%20les%20installations%20%C3%A9lectriques%20%C3%A0%20courant%20faible%20%28Ordonnance%20sur%20le%20courant%20faible%29.md) | Ordonnance du 30 mars 1994 sur les installations électriques à courant faible (Ordonnance sur le courant faible) |  | 1994-06-01 | 2012-07-01 ([RO 2011 6233](https://fedlex.data.admin.ch/eli/oc/2011/874)) |
 | [734.2](734.2%20Ordonnance%20sur%20les%20installations%20%C3%A9lectriques%20%C3%A0%20courant%20fort%20%28Ordonnance%20sur%20le%20courant%20fort%29.md) | Ordonnance du 30 mars 1994 sur les installations électriques à courant fort (Ordonnance sur le courant fort) |  | 1994-06-01 | 2012-07-01 ([RO 2011 6233](https://fedlex.data.admin.ch/eli/oc/2011/874)) |
 | [734.24](734.24%20Ordonnance%20sur%20l%27Inspection%20f%C3%A9d%C3%A9rale%20des%20installations%20%C3%A0%20courant%20fort%20%28Ordonnance%20sur%20l%27ESTI%29.md) | Ordonnance du 7 décembre 1992 sur l'Inspection fédérale des installations à courant fort (Ordonnance sur l'ESTI) |  | 1993-01-01 | 2013-12-01 ([RO 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
+| [734.241](734.241%20Ordonnance%20du%20DETEC%20sur%20le%20transfert%20de%20comp%C3%A9tences%20en%20mati%C3%A8re%20d%27instruction%20dans%20le%20domaine%E2%80%A6.md) | Ordonnance du DETEC du 12 novembre 2013 sur le transfert de compétences en matière d'instruction dans le domaine des procédures pénales administratives à l'Inspection fédérale des installations à courant fort |  | 2014-01-01 | 2014-01-01 ([RO 2013 4075](https://fedlex.data.admin.ch/eli/oc/2013/743)) |
 | [734.25](734.25%20Ordonnance%20sur%20la%20proc%C3%A9dure%20d%27approbation%20des%20plans%20d%27installations%20%C3%A9lectriques%20%28OPIE%29.md) | Ordonnance du 2 février 2000 sur la procédure d'approbation des plans d'installations électriques (OPIE) | OPIE | 2000-03-01 | 2013-12-01 ([RO 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
 | [734.26](734.26%20Ordonnance%20sur%20les%20mat%C3%A9riels%20%C3%A9lectriques%20%C3%A0%20basse%20tension%20%28OMBT%29.md) | Ordonnance du 9 avril 1997 sur les matériels électriques à basse tension (OMBT) | OMBT | 1997-05-01 | 2013-12-01 ([RO 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
 | [734.27](734.27%20Ordonnance%20sur%20les%20installations%20%C3%A9lectriques%20%C3%A0%20basse%20tension%20%28Ordonnance%20sur%20les%20installations%E2%80%A6.md) | Ordonnance du 7 novembre 2001 sur les installations électriques à basse tension (Ordonnance sur les installations à basse tension, OIBT) | OIBT | 2002-01-01 | 2013-12-01 ([RO 2013 3509](https://fedlex.data.admin.ch/eli/oc/2013/653)) |
