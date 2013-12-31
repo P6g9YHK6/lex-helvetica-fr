@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2013-11-16"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -43,8 +43,8 @@ Le Grand Conseil a notamment les compétences suivantes :
 - e) se prononcer, après avoir entendu le préavis du Conseil d’Etat, sur toute demande d’établissement dans le canton de corporation, soit congrégation;
 - f) proposer, accepter ou rejeter les conventions intercantonales et les traités, dans les limites tracées par la constitution fédérale; (47)
 - g) voter les impôts;
-- h) décréter les dépenses, les emprunts et les aliénations du domaine public;
-- i) recevoir et arrêter les comptes de l’Etat;
+- h) accorder les autorisations d'engager les charges de fonctionnement et les dépenses d'investissement ainsi que les autorisations d'aliéner le patrimoine administratif. L'article 98 de la constitution est réservé;(109)
+- i) approuver les états financiers individuels et consolidés de l'Etat ainsi que les états financiers et les rapports de gestion des entités du périmètre de consolidation; (109)
 - j) statuer par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution;
 - k) créer ou dissoudre des fondations de droit public;
 - l) élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales, ainsi que, aux conditions fixées par les lois qui les instituent, les membres des commissions officielles et le préposé cantonal à la protection des données et à la transparence ainsi que le préposé adjoint;(108)
@@ -546,7 +546,7 @@ Le Conseil d’Etat a notamment les compétences suivantes :
 Le Conseil d’Etat présente au Grand Conseil :
 
 - a) dans les six mois suivant sa prestation de serment, son programme de législature assorti d’un plan financier quadriennal;
-- b) chaque année : 1° le projet de budget pour l’année suivante, au plus tard le 15 septembre, 2° les comptes d’Etat et le rapport de gestion pour l’année précédente, au plus tard le 31 mars de l'année suivante. Le rapport de gestion comporte notamment un chapitre rendant compte de l'application du programme de législature, ainsi qu'un chapitre sur les questions régionales et fédérales importantes.
+- b) chaque année : 1° le projet de budget pour l'année suivante, au plus tard le 15 septembre, 2° les données actualisées du plan financier quadriennal, au plus tard le 15 septembre, 3° les états financiers individuels et consolidés ainsi que le rapport de gestion pour l'année précédente, au plus tard le 31 mars de l'année suivante, 4° les projets de loi relatifs à l'approbation des états financiers et des rapports de gestion des entités du périmètre de consolidation de l'année précédente, au plus tard le 30 avril de l'année suivante.(109)
 
 ### Art. 67 Soumission préalable <a id="art-67"></a>
 
@@ -554,8 +554,7 @@ Avant que le Grand Conseil en ait été formellement saisi, le Conseil d’Etat 
 
 - a) le projet de budget;
 - b) les comptes d’Etat;
-- c) le budget et les comptes des Services industriels de Genève;
-- d) le budget et les comptes des Transports publics genevois.
+- c) les états financiers et les rapports de gestion des entités du périmètre de consolidation. (109)
 
 ### Art. 68(65) <a id="art-68"></a>
 
@@ -725,8 +724,7 @@ Le président rappelle à l’ordre le député, le conseiller d’Etat ou le fo
 - 12. Nomination des scrutateurs
 - 13. Elections et nominations de commissions
 - 14. Questions écrites(105)
-- 15. Réponses du Conseil d’Etat aux questions écrites (105)
-- 16. Projets de lois portant sur des aliénations de biens immobiliers par la Fondation de valorisation des actifs de la Banque cantonale de Genève et rapports de commission sur ces projets de lois.(47)
+- 15. Réponses du Conseil d’Etat aux questions écrites. (105)
 - b) objets non traités lors de la précédente séance et objets nouveaux, ordonnés par département : (19) 1. Initiatives : – initiatives, – rapports de commissions sur les initiatives;
 - 2. Projets de lois : – projets de lois, – rapports de commissions sur les projets de lois;
 - 3. Motions : – motions, – rapports de commissions sur les motions, – rapports du Conseil d’Etat sur les motions;
@@ -918,31 +916,25 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 1 Les auteurs d’un projet de loi peuvent en tout temps le retirer. 2 Le projet de loi peut toutefois être repris immédiatement, dans l’état où il se trouve, par la commission ou par un député.
 
-#### Art. 128 Dépenses nouvelles <a id="art-128"></a>
+#### [Art. 128, 129](109)
 
-1 Lorsqu’un député dépose un projet de loi comportant une dépense nouvelle, ce projet doit prévoir la couverture financière de cette dépense par une recette correspondante. 2 Tout projet de loi présenté par le Conseil d’Etat qui comporte une dépense nouvelle doit prévoir une recette correspondante, si cette dépense excède 60 000 F. La même disposition s’applique à un groupe de dépenses concernant un même objet dont le total excède 60 000 F. 3 L’emprunt ne peut être considéré comme recette au sens du présent article.
+##### Art. 130(54) <a id="art-130"></a>
 
-#### Art. 129 Vote <a id="art-129"></a>
+##### Art. 131(47) <a id="art-131"></a>
 
-1 Le Grand Conseil ne peut voter une dépense extraordinaire qu’avec sa couverture financière, si cette dépense excède 60 000 F. La même disposition s’applique à un groupe de dépenses extraordinaires concernant un même objet dont le total excède 60 000 F. 2 L’emprunt ne peut en aucun cas être considéré comme une couverture financière.
-
-#### Art. 130(54) <a id="art-130"></a>
-
-#### Art. 131(47) <a id="art-131"></a>
-
-#### Art. 132 Premier débat <a id="art-132"></a>
+##### Art. 132 Premier débat <a id="art-132"></a>
 
 1 Le premier débat porte sur la prise en considération du projet. 2 A l’issue du premier débat, le Grand Conseil se prononce sur la prise en considération. 3 La question est posée de façon que les partisans du projet initial ou du texte remanié par la commission aient à se prononcer affirmativement. 4 Si le projet est pris en considération, l’assemblée passe immédiatement au deuxième débat.
 
-#### Art. 133 Deuxième débat <a id="art-133"></a>
+##### Art. 133 Deuxième débat <a id="art-133"></a>
 
 1 Le deuxième débat consiste à examiner le projet article par article. 2 Chaque article est mis aux voix. Le président peut le déclarer adopté si aucune opposition n’a été formulée. 3 Si un article modifie le texte de divers articles, l’assemblée vote séparément sur chacun de ces derniers, puis sur l’ensemble de l’article.
 
-#### Art. 134 Troisième débat <a id="art-134"></a>
+##### Art. 134 Troisième débat <a id="art-134"></a>
 
 1 Le troisième débat porte sur le texte résultant du deuxième débat. 2 Il est porté à l’ordre du jour d’une session ultérieure. (47) 3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé immédiatement au troisième débat, sauf décision contraire de l'assemblée.(65) 4 Chaque article ou chaque chapitre est mis séparément en discussion et soumis au vote, puis il est procédé au vote sur l’ensemble.
 
-#### Art. 135 Renvoi du vote sur l’ensemble <a id="art-135"></a>
+##### Art. 135 Renvoi du vote sur l’ensemble <a id="art-135"></a>
 
 1 Le vote sur l’ensemble peut être renvoyé à une session ultérieure si l’assemblée décide de faire vérifier la rédaction définitive par la commission législative du Grand Conseil. (59) 2 Dans ce cas, les modifications de pure forme et la rectification d’erreurs matérielles sont seules permises; elles doivent être soumises à l’approbation du Grand Conseil avant le vote définitif sur l’ensemble du projet.
 
@@ -950,7 +942,7 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 ##### Art. 136 Annexe <a id="art-136"></a>
 
-Lorsqu’un projet de loi porte :
+Approbation Lorsqu’un projet de loi porte :
 
 - a) approbation d’un texte annexé, l’assemblée vote séparément sur chacun des articles de ce texte avant de statuer sur l’article approuvant l’annexe; Ratification
 - b) ratification d’un texte annexé, l’assemblée vote exclusivement sur les articles de la loi de ratification.
@@ -959,7 +951,7 @@ Lorsqu’un projet de loi porte :
 
 ###### Art. 137(101) Débat sur le budget <a id="art-137"></a>
 
-Premier débat 1 Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève. Deuxième débat 2 Lors du deuxième débat, chaque politique publique et chaque programme du projet de budget sont appelés, puis l’ensemble de la politique publique est mise aux voix, ainsi que les annexes. 3 Les amendements présentés sont discutés dans l'ordre des postes qu'ils concernent. 4 Le Grand Conseil examine ensuite la loi établissant le budget de l'Etat de Genève. Troisième débat 5 Lors du troisième débat, chaque politique publique du projet de budget est appelée, ainsi que les annexes. 6 Seules les politiques publiques faisant l’objet d’un amendement sont mises aux voix. Les autres sont considérées comme adoptées sans opposition. Il en va de même pour les annexes. 7 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève , dont le total des charges et des revenus correspond au projet de budget tel qu’il résulte du débat visé aux alinéas 5 et 6. 8 Le Grand Conseil vote la loi établissant le budget de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la majorité absolue des membres composant le Grand Conseil.
+Premier débat 1 Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève. 2 Lors du deuxième débat, chaque politique publique et chaque programme du projet de budget sont appelés, puis l’ensemble de la politique publique est mise aux voix, ainsi que les annexes. 3 Les amendements présentés sont discutés dans l'ordre des postes qu'ils concernent. 4 Le Grand Conseil examine ensuite la loi établissant le budget de l'Etat de Genève. Troisième débat 5 Lors du troisième débat, chaque politique publique du projet de budget est appelée, ainsi que les annexes. 6 Seules les politiques publiques faisant l’objet d’un amendement sont mises aux voix. Les autres sont considérées comme adoptées sans opposition. Il en va de même pour les annexes. 7 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève , dont le total des charges et des revenus correspond au projet de budget tel qu’il résulte du débat visé aux alinéas 5 et 6. 8 Le Grand Conseil vote la loi établissant le budget de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la majorité absolue des membres composant le Grand Conseil.
 
 ##### Section 2A(101) Rapport de gestion et états financiers
 
@@ -1141,25 +1133,22 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 
 ### Chapitre XIII Rapports divers
 
-#### Art. 173 Définition <a id="art-173"></a>
+#### Art. 173(109) Définition <a id="art-173"></a>
 
 1 Les rapports divers sont les documents remis au Grand Conseil par le Conseil d’Etat ou des commissions en application d’articles légaux ou réglementaires. 2 Il s’agit notamment des rapports sur :
 
 - a) les questions fédérales importantes;
 - b) les questions régionales importantes;
-- c) la gestion du Fonds d’équipement communal;
-- d) la gestion de la Fondation du Palais des expositions;
-- e) la gestion de la Fondation pour les terrains industriels de Genève;
-- f) la gestion de la Fondation pour l’aménagement du quartier des Grottes;
-- g) la gestion de la Fondation de droit public pour la construction et l’exploitation de parcs de stationnement;
-- h) l’activité de la commission des monuments, de la nature et des sites;
-- i) (20)
-- j) l’application de la loi sur les prestations en faveur des personnes âgées, des veuves, des orphelins et des invalides;
-- k) l’activité des commissions cantonales de la faune.
+- c) le plan financier quadriennal;
+- d) la gestion du Fonds d’équipement communal;
+- e) la gestion de la Fondation pour l’aménagement du quartier des Grottes;
+- f) l’activité de la commission des monuments, de la nature et des sites;
+- g) l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968;
+- h) l'activité de la commission consultative de la diversité biologique.
 
-#### Art. 173A(26) Programme de législature <a id="art-173a"></a>
+#### Art. 173A(109) Programme de législature <a id="art-173a"></a>
 
-Au début de chaque législature, le Conseil d’Etat présente au Grand Conseil un programme de législature. En fin de législature, il présente un rapport sur sa réalisation.
+Dans le délai prescrit par l'article 66, le Conseil d'Etat présente au Grand Conseil le programme de législature prévu par la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993. En fin de législature, il présente un rapport sur sa réalisation.
 
 #### Art. 174(65) Procédure applicable à un rapport divers <a id="art-174"></a>
 
@@ -1407,20 +1396,19 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 #### Section 4 Commission des finances
 
-##### Art. 201(31) Composition et attributions <a id="art-201"></a>
+##### Art. 201(109) Composition et attributions <a id="art-201"></a>
 
-1 Dès le début de la législature, le Grand Conseil nomme une commission de 15 membres chargée d’examiner :
+1 Dès le début de la législature, le Grand Conseil nomme une commission de 15 membres chargée d'examiner les objets que le Grand Conseil décide de lui renvoyer, touchant aux domaines de la gestion financière de l'Etat, du contrôle et de la surveillance. Elle examine en particulier :
 
-- a) les comptes;
+- a) les états financiers;
 - b) le budget;
-- c) les demandes de crédits supplémentaires et extraordinaires.
+- c) le plan financier quadriennal;
+- d) les rapports des organes ou entités de contrôle et de surveillance de l'Etat, qu'ils soient internes ou externes, ainsi que les rapports ponctuels en matière de surveillance de l'Etat.
 
-2 Elle est en outre saisie :
+2 Le Grand Conseil délègue par ailleurs à la commission des finances la compétence de statuer sur les objets ci-après :
 
-- a) des rapports de l’inspection cantonale des finances;
-- b) des rapports de la commission externe d’évaluation des politiques publiques; (53)
-- c) des demandes d’emprunts, sauf en cas de discussion immédiate; (53)
-- d) des rapports de la Cour des comptes. (58)
+- a) les demandes de crédits supplémentaires, lorsqu'elles ne sont pas de la compétence du Conseil d'Etat;
+- b) l'approbation des abandons de créances supérieurs à 500 000 F décidés par le Conseil d'Etat concernant la gestion des créances et des actifs résiduels repris de la Fondation de valorisation des actifs de la Banque cantonale de Genève.
 
 ##### Section 4A(31) Commission de contrôle de gestion
 
@@ -1573,7 +1561,7 @@ Dès le début de la législature, le Grand Conseil nomme une commission de 15 m
 
 ##### Art. 223 Composition et attributions <a id="art-223"></a>
 
-1 Dès le début de la législature, le Grand Conseil nomme une commission des travaux comprenant 15 membres. 2 La commission des travaux examine les objets qui lui sont renvoyés par le Grand Conseil dans le cadre de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, ou portant sur des travaux financés ou subventionnés par l’Etat.(27) 3 Elle exerce en outre les compétences que lui confèrent les articles 3 et 4 de la loi précitée.
+1 Dès le début de la législature, le Grand Conseil nomme une commission des travaux comprenant 15 membres. 2 La commission des travaux examine les objets qui lui sont renvoyés par le Grand Conseil dans le cadre de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, ou portant sur des investissements financés ou subventionnés par l’Etat.(109) 3 Le Grand Conseil délègue par ailleurs à la commission des travaux la compétence de statuer sur les demandes de crédits supplémentaires en matière d'investissements qui portent sur un montant inférieur au seuil de matérialité fixé dans la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.(109)
 
 ##### Section 16(15) Commission des droits politiques et du règlement du Grand Conseil
 
@@ -1936,3 +1924,5 @@ Modifications :
 107\. n.t. : rectification selon 216A/3a, B 1 01 (123A) 20.09.2013 20.09.2013
 
 108\. n. : (d. : 107A/2 >> 107A/3) 107A/2, 115A; 20.09.2013 16.11.2013 n.t. : 2/l
+
+109\. n.t. : 2/h, 2/i, 66/b, 67/c, 173, 173A, 201, 223/2, 223/3; 04.10.2013 01.01.2014 a. : 67/d, 95/1a ch. 16, 128, 129
