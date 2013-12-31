@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [430.41](430.41%20Ordonnance%20sur%20le%20service%20m%C3%A9dical%20scolaire%20%28OSMS%29.md) | Ordonnance sur le service médical scolaire | OSMS | 2006-01-01 | 2013-08-01 |
+| [430.41](430.41%20Ordonnance%20concernant%20le%20service%20m%C3%A9dical%20scolaire%20%28OSMS%29.md) | Ordonnance concernant le service médical scolaire | OSMS | 2006-01-01 | 2014-01-01 |
