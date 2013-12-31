@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2013-01-12"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -274,9 +274,14 @@ Enquête publique 1 Le projet de plan de site est soumis à une enquête publiqu
 
 Les dispositions de la présente section ont pour but d’encourager la restauration de bâtiments dignes d’intérêt au sens de l’article 42C, principalement à vocation d’habitation sous forme de subventions à fonds perdus.
 
-##### Art. 42B Crédit d’investissement(22) <a id="art-42b"></a>
+##### Art. 42B(38) Crédit d’investissement(22) <a id="art-42b"></a>
 
-1 Un crédit de 20 000 000 F est ouvert au Conseil d'Etat au titre de subvention cantonale d'investissement pour encourager la restauration de bâtiments. (26) Budget d'investissement 2 Ce crédit est réparti en tranches annuelles inscrites au budget d'investissement dès l’année 2003 sous la rubrique 570100.565.12. Financement et couverture des charges financières 3 Le financement de ce crédit est assuré, au besoin, par le recours à l'emprunt dans le cadre du volume d’investissements « nets-nets » fixé par le Conseil d’Etat, dont les charges en intérêts et en amortissements sont à couvrir par l'impôt. Amortissement 4 L’amortissement de l’investissement sera calculé chaque année sur sa valeur d’acquisition (ou initiale) selon la méthode linéaire. Il est porté au compte de fonctionnement. Durée 5 Les subventions à fonds perdus prendront fin à l’épuisement du crédit. Evaluation et nouveau crédit 6 Le Conseil d'Etat évaluera les résultats de l'application de la subvention à la restauration de bâtiments. Il présentera un rapport au Grand Conseil en 2006 et sollicitera le cas échéant l'ouverture d'un nouveau crédit d'un montant à définir.(26) Loi sur la gestion administrative et financière de l'Etat 7 Le présent article est soumis aux dispositions de la loi sur la gestion administrative et financière de l'Etat, du 7 octobre 1993 .
+1 Le Conseil d'Etat sollicite du Grand Conseil les crédits d'investissements nécessaires pour financer :
+
+- a) l'allocation de subventions cantonales destinées à encourager la restauration de bâtiments;
+- b) l'engagement ou l'achèvement d'études ou de recensements permettant à l'autorité de prendre les mesures de protection instituées par la présente loi, en particulier le recensement et l'inscription à l'inventaire d'immeubles dignes d'être protégés.
+
+2 La loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, est applicable. 3 Tous les 2 ans, le Conseil d'Etat transmet au Grand Conseil le rapport de la commission d'attribution.
 
 ##### Art. 42C Bâtiments dignes d’intérêt(22) <a id="art-42c"></a>
 
@@ -300,11 +305,7 @@ Le crédit est utilisé sous forme de subventions aux propriétaires d'immeubles
 
 ##### Art. 42H Décision(22) <a id="art-42h"></a>
 
-1 Le département, sur préavis de la commission d’attribution, statue sur chaque demande de subvention.
-
-#### Voie de recours
-
-2 Cette décision est susceptible d’un recours au Conseil d’Etat dans les 10 jours dès sa notification. (31)
+1 Le département, sur préavis de la commission d’attribution, statue sur chaque demande de subvention. Voie de recours 2 Cette décision est susceptible d’un recours au Conseil d’Etat dans les 10 jours dès sa notification. (31)
 
 ## Chapitre VII Autorités
 
@@ -453,29 +454,7 @@ Sont et demeurent classés, en vertu de la présente loi, les monuments et les s
 
 A défaut d’autres règles fixées dans le plan de site ou son règlement, l’article 90, alinéa 1, de la loi sur les constructions et installations diverses est applicable par analogie aux travaux exécutés dans les immeubles déclarés maintenus, sous réserve des cas d’intérêt public.
 
-#### Art. 72(21) Crédit d’investissement <a id="art-72"></a>
-
-Un crédit de 1 000 000 F est ouvert au Conseil d’Etat pour financer l’engagement ou l’achèvement d’études ou de recensements permettant à l’autorité de prendre les mesures de protection instituées par la présente loi, en particulier le recensement et l’inscription à l’inventaire d’immeubles dignes d’être protégés.
-
-#### Art. 73(21) Budget d’investissement <a id="art-73"></a>
-
-Ce crédit extraordinaire ne figure pas au budget d’investissement 2001. Les tranches annuelles de ce crédit sont inscrites au budget d’investissement dès 2002 sous la rubrique 57.01.00.508.11.
-
-#### Art. 74(21) Financement et couverture financière <a id="art-74"></a>
-
-Le financement de ce crédit est assuré au besoin par le recours à l’emprunt dans le cadre du volume d’investissement « nets-nets » fixé par le Conseil d’Etat, dont les charges financières en intérêts et en amortissements sont à couvrir par l’impôt.
-
-#### Art. 75(21) Amortissement <a id="art-75"></a>
-
-1 Compte tenu de la nature de cet investissement, les dépenses réalisées sont amorties en totalité au terme de chaque période budgétaire. 2 L’amortissement est porté au compte de fonctionnement.
-
-#### Art. 76(21) Durée <a id="art-76"></a>
-
-Ce crédit est ouvert pour une durée indéterminée, jusqu’à son utilisation complète conformément au but défini à l’article 72.
-
-#### Art. 77(21) Loi sur la gestion administrative et financière de l’Etat de Genève <a id="art-77"></a>
-
-Les articles 72 à 76 de la présente loi sont soumis aux dispositions de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993.
+### [Art. 72, 73, 74, 75, 76, 77] (38)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -550,3 +529,4 @@ n.t. : 7/2, 10/3, 62/3, 63; a. : 39A
 | 35. n.t. : rectification selon 7C/1, B 2 05 (7/4, 12/4, 62/2, 62/3, 62/5) | 01.01.2011 | 01.01.2011 |
 | 36. n.t. : 21 | 11.10.2012 | 01.01.2013 |
 | 37. n. : 1/f | 16.11.2012 | 12.01.2013 |
+| 38. n.t. : 42B; a. : 72, 73, 74, 75, 76, 77 | 04.10.2013 | 01.01.2014 |

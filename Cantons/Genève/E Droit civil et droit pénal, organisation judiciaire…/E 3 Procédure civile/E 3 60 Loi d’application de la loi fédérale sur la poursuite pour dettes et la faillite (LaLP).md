@@ -4,7 +4,7 @@ nr: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 short: "LaLP"
 link: "https://www.lexfind.ch/fe/de/tol/31399"
-version_date: "2011-09-27"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2002-06-19"
 source_format: "pdf"
@@ -38,9 +38,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 Les préposés et le responsable des ressources humaines des offices sont chargés, avec l'appui de l'office du personnel de l'Etat et de son centre de formation, d'assurer les mesures de formation professionnelle et de perfectionnement propres à garantir ou améliorer la formation professionnelle de chaque collaborateur des offices dans la mesure exigée pour l'accomplissement de ses tâches. 2 Les cours obligatoires sont, en règle générale, dispensés pendant les heures de travail et sont assumés par le budget de l'Etat.
 
-### Art. 5 Directives <a id="art-5"></a>
+### Art. 5(2) Dispositions d'exécution <a id="art-5"></a>
 
-Le Conseil d'Etat édicte les dispositions relatives à l'organisation des offices propres à assurer la marche régulière de ceux-ci. Il définit, en particulier, les règles relatives à la tenue de la comptabilité, ainsi que les modalités de surveillance interne.
+Le Conseil d'Etat édicte les dispositions relatives à l'organisation des offices propres à assurer la marche régulière de ceux-ci. Il précise s'il y a lieu les modalités d'application de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, qui sont propres aux offices, notamment en matière de contrôle interne.
 
 ## Chapitre II Autorité de surveillance
 
@@ -148,3 +148,4 @@ Modifications :
 
 | 1. n.t. : 6/1; a. : 8/1i | 27.05.2011 | 27.09.2011 |
 |---|---|---|
+| 2. n.t. : 5 | 04.10.2013 | 01.01.2014 |

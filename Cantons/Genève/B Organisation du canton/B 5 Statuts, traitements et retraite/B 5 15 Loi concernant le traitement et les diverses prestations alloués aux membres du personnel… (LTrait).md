@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2013-03-23"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -365,7 +365,7 @@ L'autorité d'engagement et de nomination est le Conseil d'Etat, respectivement,
 
 #### Art. 9(2) Cumul de fonctions <a id="art-9"></a>
 
-1 Lorsqu’un membre du personnel assume simultanément plusieurs fonctions, il reçoit un traitement unique, fixé d’entente entre les autorités ou organes d’engagement ou de nomination intéressés. Rémunérations complémentaires 2 En dehors du traitement fixé en conformité de la présente loi, aucun membre du personnel ne peut, pour des travaux spéciaux ou supplémentaires, toucher de remises, de casuels ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement. 3 Dans la mesure du possible, les rémunérations complémentaires doivent être prévues au budget et, en tout cas, figurer au compte rendu financier de l’exercice écoulé.
+1 Lorsqu’un membre du personnel assume simultanément plusieurs fonctions, il reçoit un traitement unique, fixé d’entente entre les autorités ou organes d’engagement ou de nomination intéressés. Rémunérations complémentaires 2 En dehors du traitement fixé en conformité de la présente loi, aucun membre du personnel ne peut, pour des travaux spéciaux ou supplémentaires, toucher de remises, de casuels ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement. 3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (41)
 
 #### Art. 10(2) Droit au traitement <a id="art-10"></a>
 
@@ -439,9 +439,9 @@ Les membres du personnel reçoivent une allocation de 500 F lors de la naissance
 
 Lors du décès de membres du personnel, leur conjoint ou partenaire enregistré survivant, leurs enfants mineurs ou, à défaut, toute personne qui constituait pour eux une charge légale complète de famille, reçoivent une allocation globale égale à 3 mois du dernier traitement du défunt, en sus de celui du mois courant.
 
-### Art. 23(2) Traitement doublé lors de la mise à la retraite <a id="art-23"></a>
+### Art. 23(40) Traitement doublé lors de la mise à la retraite <a id="art-23"></a>
 
-Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé.
+1 Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé. 2 Le dernier traitement des membres du personnel qui touchent une rente-pont AVS n’est pas doublé.
 
 ### Art. 23A(29) Cadres supérieurs <a id="art-23a"></a>
 
@@ -533,7 +533,7 @@ La présente loi entre en vigueur le 1 er janvier 1974.
 
 Modifications :
 
-| 1. n. : (d. : chap. IV (15-18) >> chap. V (28-31) ) chap. IV (15-27), 32; | 27.06.1975 | 01.07.1975 |
+| 1. n. : (d. : chap. IV (15-18) >> chap. V (28‑31) ) chap. IV (15-27), 32; | 27.06.1975 | 01.07.1975 |
 |---|---|---|
 
 n.t. : 1/1-2
@@ -541,7 +541,7 @@ n.t. : 1/1-2
 | 2. Restructuration de la loi en titres et renumérotation des articles de la loi; | 23.06.1977 | 01.01.1977 |
 |---|---|---|
 
-n. : (d. : 15 >> 25) 15, 38-41, 43-45; n.t. : intitulé de la loi, 1, ( d. : 6-14 >> 5-13), 14, ( d. : 16-27 >> 26-37) 16-24, (d. : 28 >> 42), (d. : 32 >> 46)
+n. : (d. : 15 >> 25) 15, 38-41, 43-45; n.t. : intitulé de la loi, 1, ( d. : 6-14 >> 5‑13), 14, ( d. : 16-27 >> 26-37) 16-24, (d. : 28 >> 42), (d. : 32 >> 46)
 
 | 3. n.t. : 26 | 14.02.1980 | 01.09.1979 |
 |---|---|---|
@@ -602,3 +602,5 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | 37. n.t. : 16/1 | 18.03.2011 | 17.05.2011 |
 | 38. n.t. : 24/1 | 23.06.2011 | 01.07.2011 |
 | 39. a. : 14A, 46/4 | 14.09.2012 | 23.03.2013 |
+| 40. n.t. : 23 | 03.10.2013 | 01.01.2014 |
+| 41. n.t. : 9/3 | 04.10.2013 | 01.01.2014 |
