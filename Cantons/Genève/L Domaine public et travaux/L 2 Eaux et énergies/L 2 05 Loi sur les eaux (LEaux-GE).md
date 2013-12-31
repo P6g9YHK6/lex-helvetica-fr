@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2013-06-03"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -314,23 +314,21 @@ L’extraction de matériaux du lit des cours d’eau au moyen d’installations
 
 ### § 2 Financement (fonds cantonal de renaturation)(21) <a id="art-2-2"></a>
 
-### Art. 46(21) Principe <a id="art-46"></a>
+### Art. 46(34) Principe <a id="art-46"></a>
 
-1 Le programme de renaturation tel que prévu à l’article 109 est à la charge de l’Etat. Il est financé par le budget des grands travaux (loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation. 2 Le montant annuel alloué à cette fin dans le cadre du budget des grands travaux est d’au moins 10 millions de francs.
+1 Le programme de renaturation tel que prévu à l'article 109 est à la charge de l'Etat. Il est financé en application des procédures budgétaires ordinaires prévues par la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, selon une priorité définie par le Conseil d'Etat, et par le fonds cantonal de renaturation. 2 Le montant annuel alloué à cette fin est d’au moins 10 millions de francs.
 
 ### Art. 47(21) Fonds cantonal de renaturation <a id="art-47"></a>
 
 Le fonds cantonal contribue au financement du programme de renaturation; notamment il assure les coûts des avant-projets des travaux d’utilité publique, des travaux d’entretien, ainsi que celui de l’assistance à maîtrise d’œuvre, au moyen :
 
-- a) des contributions de l’Etat inscrites au budget annuel;
+- a) des attributions budgétaires annuelles de l'Etat; (34)
 - b) des subventions fédérales allouées sur la base de conventions-programmes; (26)
 - c) des redevances perçues en vertu de l’article 32, alinéa 5, de la présente loi;
 - d) des contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
 - e) des contributions éventuelles issues d’action de partenariat avec le privé, des dons et des legs.
 
-### Art. 48(21) Budget <a id="art-48"></a>
-
-1 Le budget du financement spécial est soumis chaque année à l’approbation du Grand Conseil, en même temps que le budget de l’Etat. 2 Les mouvements du financement spécial doivent figurer chaque année au rapport annuel de gestion du Conseil d’Etat.
+### Art. 48(34) <a id="art-48"></a>
 
 ## [Art. 49, 50, 51, 52](21)
 
@@ -842,3 +840,5 @@ Modifications :
 32\. n.t. : rectification selon 7C/1, B 2 05 (19/3, 45/1) 15.05.2012 15.05.2012
 
 33\. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/4, 8/1, 9/1, 13/1, 13/5, 15/3, 15/4, 15/6, 19/1a, 33/5, 38, 39/1, 39/3, 40, 41, 55/1, 55/6, 56/1, 58/2, 58/3, 59/3, 64/1, 64/3, 03.06.2013 03.06.2013 66/1, 66/2, 67/1 phr. 1, 67/1a, 67/1b, 67/2, 68/1, 69/1, 71/1, 71/2, 72/2, 73, 75/1, 75/2, 75/3, 76/1, 76/2, 90/1, 91/9, 95/5, 121A/1, 126/1, 128/3, 129/5, 130, 154A)
+
+34\. n.t. : 46, 47/a; a. : 48 04.10.2013 01.01.2014
