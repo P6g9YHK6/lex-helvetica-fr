@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2013-10-01 ([RO 2013 3095](https://fedlex.data.admin.ch/eli/oc/2013/600)) |
+| [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2014-01-01 ([RO 2013 907](https://fedlex.data.admin.ch/eli/oc/2013/184)) |
 | [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2013-12-10 ([RO 2013 4547](https://fedlex.data.admin.ch/eli/oc/2013/809)) |
 | [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20en%202010.md) | Ordonnance de l'OVF du 13 janvier 2010 concernant la vaccination contre la fièvre catarrhale du mouton en 2010 |  | 2010-02-01 | 2010-02-01 ([RO 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
 | [916.402](916.402%20Ordonnance%20concernant%20la%20formation%20de%20base%2C%20la%20formation%20qualifiante%20et%20la%20formation%20continue%E2%80%A6.md) | Ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public |  | 2012-01-01 | 2012-06-01 ([RO 2012 2853](https://fedlex.data.admin.ch/eli/oc/2012/333)) |
