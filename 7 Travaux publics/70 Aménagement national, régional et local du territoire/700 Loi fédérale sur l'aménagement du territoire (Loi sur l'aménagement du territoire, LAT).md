@@ -3,8 +3,8 @@ sr: "700"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20121101/fr"
-version_date: "2012-11-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20140101/fr"
+version_date: "2014-01-01"
 type: "Loi fédérale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Loi sur l’aménagement du territoire, LAT)[^preface-1]
 
-du 22 juin 1979 (Etat le 1er novembre 2012)
+du 22 juin 1979 (Etat le 1er janvier 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -24,7 +24,7 @@ vu les art. 22quater et 34sexies de la constitution[^preamble-1],[^preamble-2] v
 arrête:
 
 [^preface-1]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059).
-[^preamble-1]: [RS 1 3; RO 1969 1265, 1972 1509]. Aux dispositions mentionnées correspondent actuellement les art. 41, 75, 108 et 147 de la Constitution du 18 avril 1999 (RS 101).
+[^preamble-1]: [RS 1 3; RO 1969 1265, 1972 1509]. Aux disp. mentionnées correspondent actuellement les art. 41, 75, 108 et 147 de la Cst du 18 avril 1999 (RS 101).
 [^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059).
 [^preamble-3]: FF 1978 I 1007
 
@@ -136,7 +136,7 @@ arrête:
 - b. promouvoir l’hôtellerie et les résidences principales à des prix abordables;
 - c. améliorer le taux d’occupation des résidences secondaires.[^art_8contenu-3]
 
-[^art_8contenu-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juillet 2011 (RO 2011 2913; FF 2007 5477).
+[^art_8contenu-1]: Nouvelle teneur selon le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juil. 2011 (RO 2011 2913; FF 2007 5477).
 [^art_8contenu-2]: Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juil. 2011 (RO 2011 2913; FF 2007 5477).
 [^art_8contenu-3]: Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juil. 2011 (RO 2011 2913; FF 2007 5477).
 
@@ -438,35 +438,35 @@ La législation cantonale peut prévoir des restrictions aux art. 16*a*, al. 2, 
 
 [^art_27arestrictions-1]: Introduit par le ch. I de la LF du 23 mars 2007 (RO 2007 3637; FF 2005 6629). Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 1<sup>er</sup> nov. 2012 (RO 2012 5535; FF 2011 6533 6547).
 
-### Titre 3 Contributions fédérales
+## Titre 3 Contributions fédérales
 
-#### Art. 28[^art_28-1] <a id="art-28"></a>
+### Art. 28[^art_28-1] <a id="art-28"></a>
 
 [^art_28-1]: Abrogé par le ch. I de la LF du 13 déc. 2002, avec effet au 1<sup>er</sup> juin 2003 (RO 2003 1021; FF 2002 6482).
 
-#### Art. 29 Contribution aux indemnisations pour des mesures de protection <a id="art-29"></a>
+### Art. 29 Contribution aux indemnisations pour des mesures de protection <a id="art-29"></a>
 
 La Confédération peut contribuer au versement d’indemnités résultant de mesures de protection au sens de l’art. 17, lorsque ces mesures de protection présentent une importance particulière.
 
-#### Art. 30 Condition à l’octroi d’autres subventions <a id="art-30"></a>
+### Art. 30 Condition à l’octroi d’autres subventions <a id="art-30"></a>
 
 Lorsqu’en vertu d’autres lois fédérales, la Confédération alloue des subventions en faveur de mesures qui ont des effets sur l’organisation du territoire, elle exige que celles-ci soient conformes aux plans directeurs approuvés par le Conseil fédéral.
 
-### Titre 4 Organisation
+## Titre 4 Organisation
 
-#### Art. 31 Services cantonaux <a id="art-31"></a>
+### Art. 31 Services cantonaux <a id="art-31"></a>
 
 Les cantons désignent un service chargé de l’aménagement du territoire.
 
-#### Art. 32 Service fédéral de l’aménagement du territoire <a id="art-32"></a>
+### Art. 32 Service fédéral de l’aménagement du territoire <a id="art-32"></a>
 
 Le service compétent de la Confédération est l’Office fédéral du développement territorial[^art_32service-1].
 
 [^art_32service-1]: Nouvelle dénomination selon l’ACF du 17 mai 2000 (non publié).
 
-### Titre 5 Protection juridique
+## Titre 5 Protection juridique
 
-#### Art. 33 Droit cantonal <a id="art-33"></a>
+### Art. 33 Droit cantonal <a id="art-33"></a>
 
 <sup>1</sup> Les plans d’affectation sont mis à l’enquête publique.
 
@@ -479,10 +479,10 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 <sup>4</sup> Les recours contre les décisions rendues par les autorités cantonales doivent être portés devant une autorité de recours unique lorsque l’art. 25*a*, al. 1, est applicable.[^art_33droit-2]
 
-[^art_33droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^art_33droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^art_33droit-2]: Introduit par le ch. I de la LF du 6 oct. 1995, en vigueur depuis le 1er janv. 1997 (RO 1996 965; FF 1994 III 1059)
 
-#### Art. 34[^art_34droit-1] Droit fédéral <a id="art-34"></a>
+### Art. 34[^art_34droit-1] Droit fédéral <a id="art-34"></a>
 
 <sup>1</sup> Les recours devant les autorités fédérales sont régis par les dispositions générales de la procédure fédérale.
 
@@ -492,16 +492,19 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 - b. la reconnaissance de la conformité à l’affectation de la zone de constructions et d’installations sises hors de la zone à bâtir;
 - c. des autorisations visées aux art. 24 à 24*d* et 37*a*.[^art_34droit-2]
 
-[^art_34droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+<sup>3</sup> L’Office fédéral de l’agriculture a qualité pour recourir contre les décisions portant sur des projets qui requièrent des surfaces d’assolement.[^art_34droit-3]
+
+[^art_34droit-1]: Nouvelle teneur selon le ch. 64 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^art_34droit-2]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
+[^art_34droit-3]: Introduit par le ch. 5 de l’annexe à la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 
-### Titre 6 Dispositions finales
+## Titre 6 Dispositions finales
 
-#### Art. 35 Délai pour l’établissement des plans d’affectation[^art_35d-1] <a id="art-35"></a>
+### Art. 35 Délai pour l’établissement des plans d’affectation[^art_35d-1] <a id="art-35"></a>
 
 <sup>1</sup> Les cantons veillent à ce que:
 
-- a. ...[^art_35d-2]
+- a. [^art_35d-2] …
 - b. les plans d’affectation soient établis à temps, mais au plus tard dans un délai de huit ans à compter de l’entrée en vigueur de la présente loi.
 
 <sup>2</sup> …[^art_35d-3]
@@ -513,7 +516,7 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 [^art_35d-3]: Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 [^art_35d-4]: Nouvelle teneur selon le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
-#### Art. 36 Mesures introductives cantonales <a id="art-36"></a>
+### Art. 36 Mesures introductives cantonales <a id="art-36"></a>
 
 <sup>1</sup> Les cantons édictent les prescriptions nécessaires à l’application de la présente loi.
 
@@ -523,23 +526,23 @@ Le service compétent de la Confédération est l’Office fédéral du dévelop
 
 [^art_36mesures-1]: Nouvelle teneur selon ch. I de la LF du 23 mars 2007, en vigueur depuis le 1er sept. 2007 (RO 2007 3637; FF 2005 6629).
 
-#### Art. 37 Zones d’affectation de caractère temporaire <a id="art-37"></a>
+### Art. 37 Zones d’affectation de caractère temporaire <a id="art-37"></a>
 
 <sup>1</sup> Lorsque des territoires particulièrement favorables à l’exploitation agricole, des paysages ou des sites particulièrement remarquables sont directement menacés et que des mesures de sauvegarde ne sont pas prises dans le délai que le Conseil fédéral a imparti, celui-ci peut délimiter des zones d’affectation de caractère temporaire. A l’intérieur de ces zones, rien ne doit être entrepris qui puisse entraver l’établissement d’un plan d’affectation.
 
 <sup>2</sup> Dès qu’un plan d’affectation est établi, le Conseil fédéral supprime la zone d’affectation de caractère temporaire.
 
-#### Art. 37*a*[^art_37aconstructions-1] Constructions et installations à usage commercial sises hors zone à bâtir et non conformes à l’affectation de la zone <a id="art-37a"></a>
+### Art. 37*a*[^art_37aconstructions-1] Constructions et installations à usage commercial sises hors zone à bâtir et non conformes à l’affectation de la zone <a id="art-37a"></a>
 
 Le Conseil fédéral définit les conditions auxquelles sont autorisés les changements d’affectation de constructions et d’installations à usage commercial qui ont été érigées avant le 1er janvier 1980 ou qui sont devenues contraires à l’affectation de la zone en raison d’une modification du plan d’affectation.
 
 [^art_37aconstructions-1]: Introduit par le ch. I de la LF du 20 mars 1998, en vigueur depuis le 1er sept. 2000 (RO 2000 2042; FF 1996 III 485).
 
-#### Art. 38[^art_38-1] <a id="art-38"></a>
+### Art. 38[^art_38-1] <a id="art-38"></a>
 
 [^art_38-1]: Abrogé par le ch. II 27 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 
-#### Art. 39 Référendum et entrée en vigueur <a id="art-39"></a>
+### Art. 39 Référendum et entrée en vigueur <a id="art-39"></a>
 
 <sup>1</sup> La présente loi est soumise au référendum facultatif.
 
@@ -549,7 +552,7 @@ Date de l’entrée en vigueur: 1er janvier 1980[^art_39r-1]
 
 [^art_39r-1]: ACF du 14 nov. 1979
 
-#### Dispositions transitoires de la modification du 17 décembre 2010[^dispositions_transitoires_de_la_modifica-1]
+## Dispositions transitoires de la modification du 17 décembre 2010[^dispositions_transitoires_de_la_modifica-1]
 
 [^dispositions_transitoires_de_la_modifica-1]: RO 2011 2913; FF 2007 5477
 
