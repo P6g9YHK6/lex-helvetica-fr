@@ -4,7 +4,7 @@ nr: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 short: "LTPG"
 link: "https://www.lexfind.ch/fe/de/tol/31083"
-version_date: "2012-12-08"
+version_date: "2014-01-01"
 type: "Loi"
 in_force_since: "2002-05-18"
 source_format: "pdf"
@@ -187,7 +187,7 @@ Le Conseil d’Etat peut aussi autoriser le conseil d’administration à faire 
 
 #### Art. 28 Comptabilité – Amortissement – Déficit <a id="art-28"></a>
 
-1 Les TPG tiennent une comptabilité, établissent un bilan, un compte de profits et pertes et un compte d’exploitation annuels, conformes à la loi fédérale sur les chemins de fer, à la loi fédérale sur les entreprises de trolleybus, à leurs règlements d’exécution, à l’ordonnance sur la comptabilité des chemins de fer et au plan comptable qui y est inséré. 2 Les amortissements des aménagements, constructions, installations et du mobilier courent à partir du 1 er janvier de l’année qui suit la mise en service. Ils font l’objet d’un plan établi conformément aux dispositions de la législation fédérale et approuvé par le Conseil d’Etat. 3 L’Etat attribue aux TPG des indemnités (enveloppe budgétaire pluriannuelle) dont les tranches annuelles sont fixées dans la loi relative à l’approbation du contrat de prestations sur la base du plan financier pluriannuel annexé au contrat de prestations. La loi relative à l’approbation du contrat de prestations constitue une loi spécifique au sens de l’article 25, alinéa 2, de la loi sur les indemnités et les aides financières, du 15 décembre 2005.(7)
+1 Les TPG tiennent une comptabilité, établissent un bilan, un compte de profits et pertes et un compte d’exploitation annuels, conformes à la loi fédérale sur les chemins de fer, à la loi fédérale sur les entreprises de trolleybus, à leurs règlements d’exécution, à l’ordonnance sur la comptabilité des chemins de fer et au plan comptable qui y est inséré. 2 Les amortissements des aménagements, constructions, installations et du mobilier courent à partir du 1 er janvier de l’année qui suit la mise en service. Ils font l’objet d’un plan établi conformément aux dispositions de la législation fédérale et approuvé par le Conseil d’Etat. 3 Le contrat de prestations et ses avenants éventuels sont soumis à la procédure prévue par la loi sur les indemnités et les aides financières, du 15 décembre 2005. (12)
 
 #### Art. 29(3) Budgets <a id="art-29"></a>
 
@@ -240,23 +240,26 @@ Sont soumis à l’approbation du Conseil d’Etat :
 - b) les budgets annuels de fonctionnement et d’investissement;(3)
 - c) le rapport annuel sur la réalisation de l’offre; (3)
 - d) les adaptations de la tranche budgétaire annuelle conformes au contrat de prestations; (3)
-- e) le rapport annuel de gestion comportant le compte de profits et pertes et le bilan; (3)
+- e) (12)
 - f) les nominations des membres de la direction; (3)
 - g) le plan des amortissements des biens, prévu à l’article 28, alinéa 2; (3)
 - h) les emprunts excédant en montant ou en durée les normes fixées à l’article 31, alinéa 2; (3)
 - i) l’aliénation des biens immobiliers, y compris par vente d’actions;(3)
 - j) l’aménagement du réseau.(3)
 
-### Art. 38(3) Justification de la gestion <a id="art-38"></a>
+### Art. 38(12) Justification de la gestion <a id="art-38"></a>
 
-1 Le conseil d'administration remet d'office au Conseil d'Etat, au plus tard le 31 mars de chaque année, pour l'exercice annuel écoulé :
+1 Le conseil d'administration remet d'office au Conseil d'Etat, au plus tard le 31 mars de chaque année :
 
-- a) les comptes de clôture;
-- b) le rapport de gestion;
-- c) le rapport annuel sur la réalisation de l'offre;
-- d) le rapport du service de contrôle financier et, éventuellement, tout autre rapport de contrôle. (9)
+- a) le rapport annuel sur la réalisation de l'offre;
+- b) le rapport du contrôle financier ainsi que tout rapport de contrôle établi durant l'année écoulée.
 
-2 Tous dossiers et pièces justificatives peuvent être requis par le Conseil d’Etat. 3 Le rapport annuel sur la réalisation de l’offre contient, la dernière et l’avant-dernière année du contrat de prestations, une synthèse relative à la période du contrat de prestations déjà écoulée.
+2 Le conseil d'administration remet chaque année au Conseil d'Etat, dans les délais prescrits par celui-ci, afin que ce dernier présente au Grand Conseil le projet de loi relatif à leur approbation :
+
+- a) les états financiers de l'année écoulée;
+- b) le rapport de gestion de l'année écoulée.
+
+3 Tous dossiers et pièces justificatives peuvent être requis par le Conseil d'Etat ou par le Grand Conseil. 4 Le rapport annuel sur la réalisation de l’offre contient, la dernière et l’avant-dernière année du contrat de prestations, une synthèse relative à la période du contrat de prestations déjà écoulée.
 
 ## Titre IV Dispositions finales et transitoires
 
@@ -307,3 +310,4 @@ Modifications :
 | 9. n.t. : 38/1 | 14.03.2008 | 15.05.2008 |
 | 10. a. : 13/4 | 02.07.2010 | 31.08.2010 |
 | 11. n. : 11/3; n.t. : 9/1b, 9/1c, 9/1d, 12 | 12.10.2012 | 08.12.2012 |
+| 12. n.t. : 28/3, 38; a. : 37/e | 04.10.2013 | 01.01.2014 |
