@@ -4,7 +4,7 @@ nr: "H 1 60"
 title: "Loi sur le développement des infrastructures ferroviaires"
 short: "LDIF-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31881"
-version_date: "2012-09-03"
+version_date: "2014-01-18"
 type: "Loi"
 in_force_since: "2011-03-29"
 source_format: "pdf"
@@ -34,7 +34,7 @@ Le département de l'intérieur, de la mobilité et de l’environnement(1) et l
 
 ### Art. 3 En général <a id="art-3"></a>
 
-Les mesures concernées par la présente loi sont fixées par la convention-cadre relative au développement de l'offre et des infrastructures sur la ligne Lausanne – Genève-Aéroport entre la Confédération Suisse, l'Etat de Vaud, la République et canton de Genève et les Chemins de fer fédéraux (CFF), du 21 décembre 2009.
+1 Les mesures concernées par la présente loi sont fixées par la convention-cadre relative au développement de l'offre et des infrastructures sur la ligne Lausanne – Genève-Aéroport entre la Confédération Suisse, l'Etat de Vaud, la République et canton de Genève et les Chemins de fer fédéraux (CFF), du 21 décembre 2009. 2 Par ailleurs, les ouvertures vers une liaison à haute vitesse suisse est-ouest de Saint-Gall à Genève doivent d’ores et déjà être réservées, ce qui permettrait à terme de ménager une utilisation encore plus intensive de la ligne Genève – Lausanne existante pour le trafic régional.(2)
 
 ### Art. 4 Projets ferroviaires <a id="art-4"></a>
 
@@ -71,7 +71,7 @@ Le financement de la part cantonale des points de croisement de Mies et de Chamb
 
 ### Art. 9 Etudes <a id="art-9"></a>
 
-1 Les études sommaires et préliminaires nécessaires pour les travaux d'infrastructure envisagés à l'article 4 sont effectuées de façon globale afin de pouvoir procéder à une planification cohérente et coordonnée des projets à réaliser. 2 Le Conseil d'Etat est autorisé à engager les dépenses nécessaires à ces études.
+1 Les études sommaires et préliminaires nécessaires pour les travaux d’infrastructure envisagés aux articles 3 et 4 sont effectuées de façon globale afin de pouvoir procéder à une planification cohérente et coordonnée des projets à réaliser.(2) 2 Le Conseil d'Etat est autorisé à engager les dépenses nécessaires à ces études.
 
 ## Chapitre IV Rapport
 
@@ -96,7 +96,8 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### Lsur le développement des infrastructures ferroviaires
 
-Modification :
+Modifications :
 
 | 1. n.t. : rectification selon 7C/1, B 2 05 (2) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
+| 2. n. : 3/2; n.t. : 9/1 | 08.11.2013 | 18.01.2014 |
