@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.946.31](0.946.31%20Convention%20r%C3%A9gionale%20sur%20les%20r%C3%A8gles%20d%27origine%20pr%C3%A9f%C3%A9rentielles%20paneurom%C3%A9diterran%C3%A9ennes%20%282011%29.md) | Convention régionale du 15 juin 2011 sur les règles d'origine préférentielles paneuroméditerranéennes (avec annexes) |  | 2012-01-01 | 2013-04-23 ([RO 2013 1207](https://fedlex.data.admin.ch/eli/oc/2013/259)) |
+| [0.946.31](0.946.31%20Convention%20r%C3%A9gionale%20sur%20les%20r%C3%A8gles%20d%27origine%20pr%C3%A9f%C3%A9rentielles%20paneurom%C3%A9diterran%C3%A9ennes%20%282011%29.md) | Convention régionale du 15 juin 2011 sur les règles d'origine préférentielles paneuroméditerranéennes (avec annexes) |  | 2012-01-01 | 2014-01-20 ([RO 2014 401](https://fedlex.data.admin.ch/eli/oc/2014/63)) |
