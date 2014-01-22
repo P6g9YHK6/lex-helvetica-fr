@@ -4,7 +4,7 @@ nr: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 short: "LAPM"
 link: "https://www.lexfind.ch/fe/de/tol/31840"
-version_date: "2013-09-01"
+version_date: "2014-01-23"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -83,15 +83,15 @@ Le Conseil d’Etat fixe, après consultation des communes :(3) a) les prescript
 
 4 Sans préjudice des règles de compétence internes définies par le Conseil administratif ou le maire compétent, le Conseil d’Etat peut réserver par règlement la décision ou la prise d’autres mesures de contrainte à des agents de la police municipale titulaires d’un grade ou d’une fonction déterminée, ou au bénéfice d’une formation déterminée.
 
-### Art. 11 Contrôle d'identité et fouille sommaire de sécurité <a id="art-11"></a>
+### Art. 11(4) Contrôle d'identité et fouille sommaire de sécurité <a id="art-11"></a>
 
-1 Les agents de la police municipale sont habilités à exiger de toute personne qu'ils interpellent qu'elle justifie de son identité si ce contrôle se révèle nécessaire à l'exercice des compétences qui leur sont attribuées. 2 Dans l’exercice de leurs fonctions au sens de l’article 1, les agents de la police municipale peuvent procéder à la fouille de personnes :
+1 Les agents de la police municipale sont habilités à exiger de toute personne qu'ils interpellent qu'elle justifie de son identité si ce contrôle se révèle nécessaire à l'exercice des compétences qui leur sont attribuées. 2 Si la personne n'est pas en mesure de justifier de son identité, elle peut être conduite dans un poste ou un bureau de police. 3 Dans l’exercice de leurs fonctions au sens de l’article 1, les agents de la police municipale peuvent procéder à la fouille de personnes :
 
 - a) qui sont retenues dans le cadre de l’alinéa 1, si la fouille est nécessaire pour établir leur identité;
-- b) qui sont inconscientes, en état de détresse ou décédées, si la fouille est nécessaire pour établir leur identité; (3)
-- c) lorsque des raisons de sécurité le justifient ou qu’il y a lieu de présumer que des traces de l’infraction ou des objets susceptibles d’être séquestrés peuvent être découverts.
+- b) qui sont inconscientes, en état de détresse ou décédées, si la fouille est nécessaire pour établir leur identité;
+- c) lorsque des raisons de sécurité le justifient.
 
-3 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible. (3) 4 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des fonctionnaires de police du même sexe. (3) 5 Ils peuvent prononcer une mesure d'éloignement au sens de l'article 22B, alinéa 1, de la loi sur la police, du 26 octobre 1957. (3) 6 L’article 22D de la loi sur la police, du 26 octobre 1957, s’applique par analogie. (3)
+4 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible. 5 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même sexe. 6 Ils peuvent prononcer une mesure d'éloignement au sens de l'article 22B, alinéa 1, de la loi sur la police, du 26 octobre 1957. 7 L’article 22D de la loi sur la police, du 26 octobre 1957, s’applique par analogie.
 
 ### Art. 11A(3) Contrôle des véhicules et des contenants <a id="art-11a"></a>
 
@@ -162,3 +162,6 @@ Modifications :
 | 3. n. : 10A, (d. : 11/4-5 >> 11/5-6) 11/4, 11A; | 07.06.2013 | 01.09.2013 |
 
 n.t. : 1, 5/2, 5/4, 9, 10 phr. 1, 10/b, 11/2, 11/3
+
+| 4. n.t. : rectification selon 216A/3a, B 1 01 (11) | 23.01.2014 | 23.01.2014 |
+|---|---|---|
