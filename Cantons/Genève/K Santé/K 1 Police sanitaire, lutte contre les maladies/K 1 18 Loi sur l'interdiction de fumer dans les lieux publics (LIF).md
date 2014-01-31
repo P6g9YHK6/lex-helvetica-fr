@@ -4,7 +4,7 @@ nr: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 short: "LIF"
 link: "https://www.lexfind.ch/fe/de/tol/31826"
-version_date: "2013-11-16"
+version_date: "2014-02-01"
 type: "Loi"
 in_force_since: "2009-10-31"
 source_format: "pdf"
@@ -81,6 +81,10 @@ Sont visés par l'interdiction de fumer de la présente loi les produits fabriqu
 
 2 Le service des contraventions est compétent pour prononcer l'amende. 3 Les jugements pénaux rendus en vertu de la présente loi sont communiqués au département. 4 Le département informe le propriétaire des lieux publics des injonctions adressées à l'exploitant ou au responsable ainsi que des sanctions prononcées en application de la présente loi.
 
+### Art. 8A(3) Mesures et sanctions administratives <a id="art-8a"></a>
+
+Tout exploitant ou responsable d'un établissement soumis à la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, est en outre soumis aux mesures et sanctions administratives prévues par cette dernière législation en cas d'infraction à la présente loi.
+
 ## Chapitre IV Dispositions finales et transitoires
 
 ### Art. 9 Dispositions d'application <a id="art-9"></a>
@@ -106,3 +110,4 @@ Modifications :
 | 1. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 01.05.2012 | 01.05.2012 |
 |---|---|---|
 | 2. n. : 7/5 | 20.09.2013 | 16.11.2013 |
+| 3. n. : 8A | 29.11.2013 | 01.02.2014 |
