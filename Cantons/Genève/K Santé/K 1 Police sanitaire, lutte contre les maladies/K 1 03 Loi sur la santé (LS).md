@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2013-10-01"
+version_date: "2014-02-01"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -301,17 +301,21 @@ Le dossier du patient peut être tenu sous forme informatisée, pour autant que 
 
 1 Le patient a le droit de consulter son dossier et de s’en faire expliquer la signification. Il peut s’en faire remettre en principe gratuitement les pièces, ou les faire transmettre au professionnel de la santé de son choix. 2 Ce droit ne s’étend pas aux notes rédigées par le professionnel de la santé exclusivement pour son usage personnel, ni aux données concernant des tiers et protégées par le secret professionnel.
 
+#### Art. 55A(14) Information des proches d’un patient décédé <a id="art-55a"></a>
+
+1 Pour autant qu’ils puissent justifier d’un intérêt digne de protection, les proches d’un patient décédé peuvent être informés sur les causes de son décès et sur le traitement qui l’a précédé, à moins que le défunt ne s’y soit expressément opposé. L’intérêt des proches ne doit pas se heurter à l’intérêt du défunt à la sauvegarde du secret médical, ni à l’intérêt prépondérant de tiers. 2 A cet effet, les proches désignent un médecin chargé de recueillir les données médicales nécessaires à leur information et de les leur transmettre. 3 Les médecins concernés doivent saisir la commission chargée de statuer sur les demandes de levée du secret professionnel, au sens de l’article 321, alinéa 2, du code pénal suisse. 4 Par proches, on entend les personnes visées à l’article 378, alinéa 1, du code civil suisse.
+
 #### Art. 56 Traitement des données <a id="art-56"></a>
 
 1 Le traitement des données du patient, en particulier la communication de données à autrui, est régi par la législation fédérale, la législation cantonale sur la protection des données personnelles ainsi que par les dispositions spéciales de la présente loi. 2 Le traitement des données dans le cadre du réseau communautaire d’informatique médicale est au surplus régi par la loi spéciale y relative.
 
 #### Art. 57 Conservation du dossier <a id="art-57"></a>
 
-1 Les éléments du dossier doivent être conservés aussi longtemps qu’ils présentent un intérêt pour la santé du patient, mais au moins pendant dix ans dès la dernière consultation. 2 Si aucun intérêt prépondérant pour la santé du patient ou pour la santé publique ne s’y oppose, le dossier est détruit après vingt ans au plus tard. Sont réservées les dispositions de la loi sur les archives publiques, du 1er décembre 2000 imposant un délai de conservation plus long. 3 Le patient peut consentir à une prolongation de la durée de conservation de son dossier à des fins de recherche.
+1 Les éléments du dossier doivent être conservés aussi longtemps qu’ils présentent un intérêt pour la santé du patient, mais au moins pendant dix ans dès la dernière consultation. 2 Si aucun intérêt prépondérant pour la santé du patient ou pour la santé publique ne s’y oppose, le dossier est détruit après vingt ans au plus tard. Sont réservées les dispositions de la loi sur les archives publiques, du 1er décembre 2000 imposant un délai de conservation plus long. 3 Le patient peut consentir à une prolongation de la durée de conservation de son dossier à des fins de recherche. 4 Les institutions médicales publiques conservent les dossiers médicaux de leurs patients en leur sein ou peuvent les archiver auprès des Archives d'Etat de Genève. (13)
 
 #### Art. 58 Sort du dossier en cas de cessation d'activité <a id="art-58"></a>
 
-1 Le professionnel de la santé qui cesse ou interrompt son activité en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au professionnel de la santé qu’ils ont désigné. Sans réponse du patient dans un délai raisonnable, il remet les dossiers à l’association professionnelle à laquelle il appartient ou, à défaut, à la direction générale de la santé, contre émolument. 2 En cas de décès du professionnel de la santé, ses dossiers sont placés sous la responsabilité de l’association professionnelle à laquelle il appartient ou de la direction générale de la santé. 3 Les dépositaires sont tenus au respect de la protection des données. En particulier, ils ne peuvent ni consulter, ni utiliser, ni communiquer les données contenues dans les dossiers placés sous leur responsabilité. 4 L’article 57 relatif à la conservation du dossier leur est applicable.
+1 Le professionnel de la santé qui cesse son activité en informe ses patients. A leur demande, il leur remet leur dossier ou le transmet au professionnel de la santé qu’ils ont désigné. Sans réponse du patient dans un délai de 3 mois, le professionnel de la santé remet les dossiers à son successeur, pour archivage et moyennant le respect des règles sur le secret professionnel. A défaut, il les archive avec soin ou les remet à ses frais à l’association de son groupe professionnel pour une durée de 10 ans. Il informe la direction générale de la santé sur le sort des dossiers.(13) 2 Les dossiers des professionnels de la santé exerçant en institution privée sont archivés par cette dernière sous la responsabilité du médecin responsable de l’institution. (13) 3 En cas d’incapacité durable ou de décès du professionnel de la santé, ses dossiers sont placés sous la responsabilité de la direction générale de la santé qui peut habiliter, avec leur accord,l’association de son groupe professionnel ou un tiers. Les frais sont à la charge du professionnel de la santé ou de sa succession. (13) 4 Les dépositaires sont tenus au respect de la protection des données. En particulier, ils ne peuvent ni consulter, ni utiliser, ni communiquer les données contenues dans les dossiers placés sous leur responsabilité.(13) 5 L’article 57 relatif à la conservation du dossier leur est applicable. (13)
 
 ### Section 4 Mesures médicales spéciales
 
@@ -695,7 +699,7 @@ Professionnels de la santé 1 En cas de violation des dispositions de la présen
 - c) le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre définitif, pour tout ou partie du champ d’activité;
 - d) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 5 000 F.
 
-2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a ou d. 3 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des institutions de santé sont les suivantes :
+2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a ou d. Institutions de santé 3 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des institutions de santé sont les suivantes :
 
 - a) la commission de surveillance, s’agissant des avertissements, des blâmes et des amendes jusqu’à 50 000 F;
 - b) le département, s’agissant de la limitation ou du retrait de l’autorisation d’exploitation, de la limitation ou du retrait des autorisations en matière de produits thérapeutiques;
@@ -802,7 +806,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Art. 138 Dispositions transitoires <a id="art-138"></a>
 
-1 Les institutions de santé ainsi que les personnes souhaitant exercer une profession de la santé ou une pratique complémentaire sont assujetties aux dispositions relatives à celles-ci dès l'entrée en vigueur de la présente loi. 2 Les autorisations délivrées avant l'entrée en vigueur de la présente loi sur la base de l'ancien droit restent valables à l'exception des autorisations délivrées aux permanences et aux médecins-assistants qui y exercent, lesquels disposent d'un délai de 5 ans pour s'adapter aux nouvelles exigences et conditions légales. Dans l'intervalle, les médecins-assistants continuent à travailler sous la responsabilité et la surveillance d'un médecin inscrit au registre de sa profession.
+1 Les institutions de santé ainsi que les personnes souhaitant exercer une profession de la santé ou une pratique complémentaire sont assujetties aux dispositions relatives à celles-ci dès l'entrée en vigueur de la présente loi. 2 Les autorisations délivrées avant l'entrée en vigueur de la présente loi sur la base de l'ancien droit restent valables à l'exception des autorisations délivrées aux permanences et aux médecins-assistants qui y exercent, lesquels disposent d'un délai de 5 ans pour s'adapter aux nouvelles exigences et conditions légales. Dans l'intervalle, les médecins-assistants continuent à travailler sous la responsabilité et la surveillance d'un médecin inscrit au registre de sa profession. Modification du 29 novembre 2013 3 Les dossiers remis à la direction générale de la santé jusqu’à l’entrée en vigueur de l’article 58 tel que modifié par la loi 11173, du 29 novembre 2013, demeurent placés sous sa responsabilité. Elle peut déléguer cette activité à une association professionnelle.(13)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -830,3 +834,9 @@ n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 1
 | 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 28/3 | 23.09.2011 | 01.01.2012 |
 | 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 51/2, 59, 67 | 12.10.2012 | 01.01.2013 |
 | 12. n.t. : 12/2, 68/1, 69 | 26.04.2013 | 01.10.2013 |
+| 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 138/3; | 29.11.2013 | 01.02.2014 |
+
+n.t. : 58/1, 58/3
+
+| 14. n. : 55A | 29.11.2013 | 01.02.2014 |
+|---|---|---|

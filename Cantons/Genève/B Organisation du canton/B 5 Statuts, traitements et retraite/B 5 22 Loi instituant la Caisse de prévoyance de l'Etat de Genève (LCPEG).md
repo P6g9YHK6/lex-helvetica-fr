@@ -4,7 +4,7 @@ nr: "B 5 22"
 title: "Loi instituant la Caisse de prévoyance de l'Etat de Genève"
 short: "LCPEG"
 link: "https://www.lexfind.ch/fe/de/tol/31923"
-version_date: "2013-03-23"
+version_date: "2014-02-01"
 type: "Loi"
 in_force_since: "2013-03-23"
 source_format: "pdf"
@@ -141,7 +141,7 @@ La Caisse fixe les dispositions générales, communes et particulières s'appliq
 
 ### Art. 23 Activités à pénibilité physique <a id="art-23"></a>
 
-1 Pour les membres salariés exerçant une activité à pénibilité physique, l’âge pivot est inférieur de 3 ans à l’âge pivot ordinaire pour la retraite. 2 La pénibilité physique s'apprécie en fonction des critères de sollicitation physique, d'influences environnementales et de temps de travail irrégulier. Ces critères sont mesurés selon une méthodologie reconnue d'évaluation des fonctions mise en œuvre par l'office du personnel de l'Etat. 3 Le Conseil d'Etat, après consultation de la commission des finances, fixe par règlement les principes et critères d’évaluation de la pénibilité. La pénibilité des activités est réévaluée périodiquement, notamment selon l’évolution des techniques et des conditions d’exécution du métier. 4 Lorsqu’un membre salarié cesse l’activité à pénibilité physique, la durée d’assurance acquise dans ces conditions lui est reconnue par un calcul actuariel.
+1 Pour les membres salariés exerçant une activité à pénibilité physique, l’âge pivot est inférieur de 3 ans à l’âge pivot ordinaire pour la retraite. 2 La pénibilité physique concerne exclusivement les membres salariés de la classe 4 à la classe 17 y comprise de l'échelle des traitements selon la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973.(1) 3 La pénibilité physique s'apprécie en fonction des critères de sollicitation physique, d'influences environnementales et de temps de travail irrégulier. Ces critères sont mesurés selon une méthodologie reconnue d'évaluation des fonctions mise en œuvre par l'office du personnel de l'Etat.(1) 4 Le Conseil d'Etat, après consultation de la commission des finances, fixe par règlement les principes et critères d’évaluation de la pénibilité. La pénibilité des activités est réévaluée périodiquement, notamment selon l’évolution des techniques et des conditions d’exécution du métier.(1) 5 Lorsqu’un membre salarié cesse l’activité à pénibilité physique, la durée d’assurance acquise dans ces conditions lui est reconnue par un calcul actuariel. (1)
 
 ## Chapitre VI Ressources et système financier de la Caisse
 
@@ -471,95 +471,108 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Annexe (voir article 66A) : tableau de l'apport des institutions externes affiliées à la CIA
 
-### Institutions externes Apport à charge Statut affiliées à la CIA de l'institution externe
-
-### 1) Institutions de droit public subventionnées
+### Statut Institutions externes affiliées à la CIA Apport à charge de l'institution externe
 
 Université de Genève
 
+### 1) Institutions de droit public subventionnées
+
 Hospice général
 
-Groupement intercommunal pour l’animation parascolaire 5 149 097
+5 149 097 Groupement intercommunal pour l’animation parascolaire
 
 Fondation genevoise pour l’animation socioculturelle
 
-Fondation officielle de la jeunesse
+0 Fondation officielle de la jeunesse
 
-Maison de Vessy
+0 Maison de Vessy
 
-Fondation des parkings 1 500 622
+1 500 622 Fondation des parkings
 
-EPI – Etablissements publics pour l'intégration (96 assurés CIA sur 660 collaborateurs) 0
+EPI – Etablissements publics pour l'intégration 0 (96 assurés CIA sur 660 collaborateurs)
 
-Fondation des services d’aide et soins à domicile (87 assurés CIA sur 1 918 collaborateurs) 1 0
+Fondation des services d’aide et soins à domicile 0 (87 assurés CIA sur 1 918 collaborateurs) 1
 
 ### TOTAL 1 : institutions de droit public subventionnées 6 649 719
 
-### 2) Institutions de droit public non subventionnées
+2\) Institutions 20 789 616 Aéroport international de Genève
 
-Aéroport international de Genève 20 789 616
+### de droit public non subventionnées
 
-Office cantonal des assurances sociales 0
+0 Office cantonal des assurances sociales
 
-CIA – Caisse de prévoyance 2 913 532
+2 913 532 CIA – Caisse de prévoyance
 
-Secrétariat des fondations immobilières de droit public 2 692 953
+692 953 Secrétariat des fondations immobilières de droit public 2
 
-Fondation pour les terrains industriels de Genève 551 914
+551 914 Fondation pour les terrains industriels de Genève
 
-Fondation pour la promotion du logement coopératif et de l’habitat bon marché 2 192 607
+Fondation pour la promotion du logement coopératif 192 607 et de l’habitat bon marché 2
 
-Caisse publique de prêts sur gages 238 512
+238 512 Caisse publique de prêts sur gages
 
-Caisse de prévoyance des fonctionnaires de police et de la prison 159 679
+Caisse de prévoyance des fonctionnaires de police 159 679 et de la prison
 
-### TOTAL 2 : institutions de droit public non subventionnées 25 538 813 TOTAL 1 + 2 = institutions de droit public 32 188 532
+#### 25 538 813 TOTAL 2 : institutions de droit public non subventionnées
 
-### 3) Associations, entreprises et autres institutions de droit privé subventionnées
+#### 32 188 532 TOTAL 1 + 2 = institutions de droit public
 
-Fondation pour l’étude des relations internationales 0 et du développement
+| 3) Associations, entreprises | Fondation pour l’étude des relations internationales | 0 |
+|---|---|---|
 
-Fondation de la cité universitaire 400 476
+### et autres institutions de droit privé subventionnées et du développement
 
-Centre général de consultation pour les victimes d’infractions 0
+400 476 Fondation de la cité universitaire
 
-Fondation romande de détention LMC (Etablissement concordataire) 299 650
+0 Centre général de consultation pour les victimes d’infractions
 
-Fédération genevoise de coopération 249 645
+Fondation romande de détention LMC 299 650 (Etablissement concordataire)
 
-Fondation genevoise de dépistage du cancer du sein 88 470
+249 645 Fédération genevoise de coopération
 
-Association viol-secours 2 114
+88 470 Fondation genevoise de dépistage du cancer du sein
 
-Atelier X 8 002
+2 114 Association viol-secours
 
-Fondation de l’université du 3e âge 72 217
+8 002 Atelier X
 
-Office de promotion des produits agricoles de Genève 17 146
+72 217 Fondation de l’université du 3e âge
 
-Fondation Neptune 0
+17 146 Office de promotion des produits agricoles de Genève
 
-### TOTAL 3 : institutions de droit privé subventionnées 1 137 720 4) Associations, entreprises et autres institutions de droit privé non subventionnées
+0 Fondation Neptune
 
-Fondation des immeubles pour les organisations internationales 1 973 878
+#### 1 137 720 TOTAL 3 : institutions de droit privé subventionnées
 
-Ports francs et entrepôts de Genève 1 484 192
+### 4) Associations, entreprises 1 973 878
 
-Fondation de la crèche La Cigogne 259 053
+Fondation des immeubles pour les organisations internationales
 
-Laboratoire d’horlogerie et de microtechnique de Genève 50 391
+### et autres institutions de droit privé non subventionnées
 
-Fondation Louis-Jeantet de médecine 263 817
+1 484 192 Ports francs et entrepôts de Genève
 
-SPG – Société pédagogique genevoise 11 900
+259 053 Fondation de la crèche La Cigogne
 
-Union du corps enseignant secondaire genevois 13 594
+50 391 Laboratoire d’horlogerie et de microtechnique de Genève
 
-### TOTAL 4 : Institutions de droit privé non subventionnées 4 056 825 TOTAL 3 + 4 = Institutions de droit privé 5 194 545
+263 817 Fondation Louis-Jeantet de médecine
 
-### TOTAL 1 + 3 = Institutions subventionnées 7 787 439 TOTAL 2 + 4 = Institutions non subventionnées 29 595 638
+11 900 SPG – Société pédagogique genevoise
 
-TOTAL GÉNÉRAL 1 + 2 + 3 + 4 37 383 077
+13 594 Union du corps enseignant secondaire genevois
+
+#### 4 056 825 TOTAL 4 : Institutions de droit privé non subventionnées
+
+#### 5 194 545 TOTAL 3 + 4 = Institutions de droit privé 
+
+#### 7 787 439 TOTAL 1 + 3 = Institutions subventionnées
+
+#### 29 595 638 TOTAL 2 + 4 = Institutions non subventionnées
+
+TOTAL GÉNÉRAL 1 + 2 + 3 + 4
+
+#### 37 383 077
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -567,4 +580,7 @@ TOTAL GÉNÉRAL 1 + 2 + 3 + 4 37 383 077
 
 ### Linstituant la Caisse de prévoyance de l'Etat de Genève
 
-Modification : néant
+Modifications :
+
+| 1. n. : (d. : 23/2-4 >> 23/3-5) 23/2 | 29.11.2013 | 01.02.2014 |
+|---|---|---|
