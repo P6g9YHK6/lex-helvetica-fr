@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2013-10-01 |
+| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2014-02-01 |
 | [K 1 03.04](K%201%2003.04%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20d%C3%A9partement%20des%20affaires%20r%C3%A9gionales%E2%80%A6%20%28REmDARES%29.md) | Règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé et ses services | REmDARES | 2006-09-01 | 2014-01-01 |
 | [K 1 06](K%201%2006%20Loi%20sur%20le%20r%C3%A9seau%20de%20soins%20et%20le%20maintien%20%C3%A0%20domicile%20%28LSDom%29.md) | Loi sur le réseau de soins et le maintien à domicile | LSDom | 2010-02-01 | 2012-01-01 |
 | [K 1 06.01](K%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20r%C3%A9seau%20de%20soins%20et%20le%20maintien%20%C3%A0%20domicile%20%28RSDom%29.md) | Règlement d'application de la loi sur le réseau de soins et le maintien à domicile | RSDom | 2010-02-01 | 2013-01-01 |
@@ -22,7 +22,7 @@
 | [K 1 15.17](K%201%2015.17%20R%C3%A8glement%20relatif%20au%20remboursement%20des%20mammographies%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%20%28RRMD%29.md) | Règlement relatif au remboursement des mammographies de dépistage du cancer du sein | RRMD | 2006-01-01 | 2006-01-01 |
 | [K 1 15.18](K%201%2015.18%20R%C3%A8glement%20fixant%20le%20tarif%20relatif%20au%20remboursement%20des%20mammographies%20de%20d%C3%A9pistage%20du%20cancer%E2%80%A6%20%28RTRMD%29.md) | Règlement fixant le tarif relatif au remboursement des mammographies de dépistage du cancer du sein | RTRMD | 2009-01-01 | 2010-05-18 |
 | [K 1 15.24](K%201%2015.24%20R%C3%A8glement%20relatif%20au%20contr%C3%B4le%20sanitaire%20des%20piscines%20et%20bains%20publics%20%28RCSPB%29.md) | Règlement relatif au contrôle sanitaire des piscines et bains publics | RCSPB | 1994-01-01 | 2013-06-19 |
-| [K 1 18](K%201%2018%20Loi%20sur%20l%27interdiction%20de%20fumer%20dans%20les%20lieux%20publics%20%28LIF%29.md) | Loi sur l'interdiction de fumer dans les lieux publics | LIF | 2009-10-31 | 2013-11-16 |
+| [K 1 18](K%201%2018%20Loi%20sur%20l%27interdiction%20de%20fumer%20dans%20les%20lieux%20publics%20%28LIF%29.md) | Loi sur l'interdiction de fumer dans les lieux publics | LIF | 2009-10-31 | 2014-02-01 |
 | [K 1 18.01](K%201%2018.01%20R%C3%A8glement%20d%27application%20relatif%20%C3%A0%20la%20loi%20sur%20l%27interdiction%20de%20fumer%20dans%20les%20lieux%20publics%20%28RIF%29.md) | Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics | RIF | 2008-07-01 | 2012-11-14 |
 | [K 1 21](K%201%2021%20Loi%20relative%20%C3%A0%20la%20qualit%C3%A9%2C%20la%20rapidit%C3%A9%20et%20l%E2%80%99efficacit%C3%A9%20des%20transports%20sanitaires%20urgents%20%28LTSU%29.md) | Loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents | LTSU | 2001-09-01 | 2011-01-01 |
 | [K 1 21.01](K%201%2021.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20relative%20%C3%A0%20la%20qualit%C3%A9%2C%20la%20rapidit%C3%A9%20et%20l%E2%80%99efficacit%C3%A9%E2%80%A6%20%28RTSU%29.md) | Règlement d’application de la loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents | RTSU | 2001-07-01 | 2010-06-01 |
