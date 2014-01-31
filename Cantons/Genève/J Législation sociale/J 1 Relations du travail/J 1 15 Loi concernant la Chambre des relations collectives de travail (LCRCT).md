@@ -4,7 +4,7 @@ nr: "J 1 15"
 title: "Loi concernant la Chambre des relations collectives de travail"
 short: "LCRCT"
 link: "https://www.lexfind.ch/fe/de/tol/31218"
-version_date: "2011-09-27"
+version_date: "2014-02-01"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -43,14 +43,14 @@ Les compétences de la chambre s’étendent à toutes les entreprises soumises 
 
 1 La chambre est composée :
 
-- a) d’un président et son suppléant, titulaires du brevet d’avocat ou professeurs de droit à l’université, élus par le Grand Conseil après consultation des partenaires sociaux;
+- a) d'un président et son suppléant, titulaires d'une licence en droit ou d'une maîtrise en droit ou du brevet de président du Tribunal des prud'hommes, ou professeurs de droit à l'université, ou disposant de compétences jugées équivalentes, élus par le Grand Conseil après consultation des partenaires sociaux;(8)
 - b) de 4 assesseurs (2 employeurs et 2 salariés) et de leurs suppléants (8 employeurs et 8 salariés), nommés par les juges prud’hommes.
 
 2 Le président et le suppléant sont soumis par analogie aux articles 5, alinéa 1, lettres a à c, f et g, et 6, alinéa 1, lettres a à c, de la loi sur l’organisation judiciaire, du 26 septembre 2010.
 
 ### Art. 4 Désignation du président et des membres <a id="art-4"></a>
 
-1 Tous les 6 ans, au début de chaque législature prud’homale, le Grand Conseil élit le président de la chambre et son suppléant. (7) 2 Les juges assesseurs et leurs suppléants sont désignés de la manière suivante :
+1 Tous les 6 ans, au début de chaque législature prud'homale, le Grand Conseil élit le président de la chambre et son suppléant. Les juges de la Cour de justice peuvent suppléer ces derniers en cas de besoin.(8) 2 Les juges assesseurs et leurs suppléants sont désignés de la manière suivante :
 
 - a) aussitôt après la prestation de serment qui suit leur élection, les juges prud’hommes employeurs et salariés sont réunis en assemblées générales distinctes par les soins du greffe de la juridiction des prud’hommes;
 - b) chacune des ces assemblées désigne en son sein, parmi les juges prud’hommes éligibles à la chambre des prud’hommes de la Cour de justice (6), et à la majorité relative, 2 titulaires et 8 suppléants. L’ordre des suppléants est donné par le nombre de voix obtenues par chaque candidat et, en cas d’égalité de suffrages, par l’âge;
@@ -159,3 +159,6 @@ Modifications :
 | 7. n.t. : 1/1f, 3, 4/2d, 4/3, 5, 6/1 phr. 1, 6/2, 6/4, 6/5, 7, chap. II, 15; | 27.05.2011 | 27.09.2011 |
 
 a. : 1/1d, 4/1 phr. 2, 6/6, 9, 17
+
+| 8. n.t. : 3/1a, 4/1 | 29.11.2013 | 01.02.2014 |
+|---|---|---|
