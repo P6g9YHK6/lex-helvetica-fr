@@ -4,7 +4,7 @@ nr: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 short: "LIPAD"
 link: "https://www.lexfind.ch/fe/de/tol/31380"
-version_date: "2013-12-11"
+version_date: "2014-02-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -405,7 +405,7 @@ La communication de ces données et informations doit être faite sous une forme
 
 #### Art. 48(2) Accès et autres droits <a id="art-48"></a>
 
-1 Les proches d’une personne décédée ne peuvent accéder aux données personnelles de cette dernière et exercer à leur égard les prétentions énumérées à l’article 47 que s’ils justifient d’un intérêt digne de protection l’emportant sur les éventuels intérêts opposés d’autres proches de la personne décédée et sur la volonté connue ou présumable que cette dernière avait à ce propos de son vivant. 2 L’article 44, alinéas 2 et 3, ainsi que les articles 45 et 46, s’appliquent par analogie.
+1 Les proches d’une personne décédée ne peuvent accéder aux données personnelles de cette dernière et exercer à leur égard les prétentions énumérées à l’article 47 que s’ils justifient d’un intérêt digne de protection l’emportant sur les éventuels intérêts opposés d’autres proches de la personne décédée et sur la volonté connue ou présumable que cette dernière avait à ce propos de son vivant. 2 L’article 44, alinéas 2 et 3, ainsi que les articles 45 et 46, s’appliquent par analogie. 3 L’article 55A de la loi sur la santé, du 7 avril 2006, est réservé. (9)
 
 ### Section 4(2) Mise en œuvre
 
@@ -642,3 +642,5 @@ Modifications :
 7\. n. : 53A, 68/6; n.t. : 53, 54/3; 20.09.2013 16.11.2013 n.t. : 54/1, 55/3 11.12.2013
 
 8\. n. : 4/i 20.09.2013 01.12.2013
+
+9\. n. : 48/3 29.11.2013 01.02.2014
