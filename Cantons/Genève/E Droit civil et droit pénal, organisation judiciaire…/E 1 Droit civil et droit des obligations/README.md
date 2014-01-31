@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -26,7 +26,6 @@
 | [E 1 42](E%201%2042%20Loi%20limitant%20l%E2%80%99acquisition%20d%E2%80%99immeubles%20%28LLAI%29.md) | Loi limitant l’acquisition d’immeubles | LLAI | 1959-04-01 | 1959-04-01 |
 | [E 1 43](E%201%2043%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99acquisition%20d%E2%80%99immeubles%20par%20des%20personnes%E2%80%A6%20%28LaLFAIE%29.md) | Loi d’application de la loi fédérale sur l’acquisition d’immeubles par des personnes à l’étranger | LaLFAIE | 1997-12-06 | 2012-09-15 |
 | [E 1 46.03](E%201%2046.03%20R%C3%A8glement%20sur%20le%20service%20de%20la%20mensuration%20officielle%20%28RSMO%29.md) | Règlement sur le service de la mensuration officielle | RSMO | 2000-04-27 | 2013-09-09 |
-| [E 1 47](E%201%2047%20Loi%20sur%20les%20frais%20d%E2%80%99abornement%20en%20cas%20de%20r%C3%A9vision%20cadastrale%20officielle%20%28LFARCO%29.md) | Loi sur les frais d’abornement en cas de révision cadastrale officielle | LFARCO | 2000-01-01 | 2012-09-03 |
 | [E 1 48.03](E%201%2048.03%20R%C3%A8glement%20sur%20l%E2%80%99%C3%A9tablissement%20des%20actes%20authentiques%20par%20un%20ing%C3%A9nieur%20g%C3%A9om%C3%A8tre%20officiel%20%28REAIGO%29.md) | Règlement sur l’établissement des actes authentiques par un ingénieur géomètre officiel | REAIGO | 1997-02-06 | 2013-09-09 |
 | [E 1 50.04](E%201%2050.04%20R%C3%A8glement%20sur%20le%20registre%20foncier%20%28RRF%29.md) | Règlement sur le registre foncier | RRF | 2000-01-01 | 2013-06-05 |
 | [E 1 50.06](E%201%2050.06%20R%C3%A8glement%20sur%20le%20tarif%20des%20%C3%A9moluments%20du%20registre%20foncier%20et%20de%20la%20mensuration%20officielle%20%28REmRFMO%29.md) | Règlement sur le tarif des émoluments du registre foncier et de la mensuration officielle | REmRFMO | 2011-07-01 | 2013-06-05 |
