@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -18,5 +18,3 @@
 | [C 2 08.01](C%202%2008.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20formation%20continue%20des%20adultes%20%28RFCA%29.md) | Règlement d’application de la loi sur la formation continue des adultes | RFCA | 2005-04-02 | 2013-03-04 |
 | [C 2 10](C%202%2010%20Loi%20sur%20l%27information%20et%20l%27orientation%20scolaires%20et%20professionnelles%20%28LIOSP%29.md) | Loi sur l'information et l'orientation scolaires et professionnelles | LIOSP | 2008-01-01 | 2011-09-27 |
 | [C 2 10.01](C%202%2010.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27information%20et%20l%27orientation%20scolaires%E2%80%A6%20%28RIOSP%29.md) | Règlement d'application de la loi sur l'information et l'orientation scolaires et professionnelles | RIOSP | 2008-04-01 | 2010-05-18 |
-| [C 2 15](C%202%2015%20Loi%20visant%20%C3%A0%20augmenter%20le%20nombre%20de%20certificats%20f%C3%A9d%C3%A9raux%20de%20capacit%C3%A9%20%28CFC%29%20dans%20les%20domaines%E2%80%A6%20%28LCFCSS%29.md) | Loi visant à augmenter le nombre de certificats fédéraux de capacité (CFC) dans les domaines de la santé et du social, petite enfance incluse | LCFCSS | 2010-02-02 | 2010-02-02 |
-| [C 2 15.01](C%202%2015.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20visant%20%C3%A0%20augmenter%20le%20nombre%20de%20certificats%20f%C3%A9d%C3%A9raux%E2%80%A6%20%28RCFCSS%29.md) | Règlement d'application de la loi visant à augmenter le nombre de certificats fédéraux de capacité (CFC) dans les domaines de la santé et du social, petite enfance incluse | RCFCSS | 2010-08-01 | 2010-08-01 |
