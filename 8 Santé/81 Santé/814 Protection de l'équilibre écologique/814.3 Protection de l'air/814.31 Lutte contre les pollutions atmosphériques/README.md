@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [814.318.142.1](814.318.142.1%20Ordonnance%20sur%20la%20protection%20de%20l%27air%20%28OPair%29.md) | Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair) | OPair | 1986-03-01 | 2010-07-15 ([RO 2010 2965](https://fedlex.data.admin.ch/eli/oc/2010/395)) |
+| [814.318.142.1](814.318.142.1%20Ordonnance%20sur%20la%20protection%20de%20l%27air%20%28OPair%29.md) | Ordonnance du 16 décembre 1985 sur la protection de l'air (OPair) | OPair | 1986-03-01 | 2014-02-04 ([RO 2014 403](https://fedlex.data.admin.ch/eli/oc/2014/64)) |
