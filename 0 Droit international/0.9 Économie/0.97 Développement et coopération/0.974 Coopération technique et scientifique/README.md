@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 53](https://img.shields.io/badge/Actes-53-A3261F)
+![Actes: 54](https://img.shields.io/badge/Actes-54-A3261F)
 
 ## Domaines
 
@@ -43,6 +43,7 @@
 | [0.974.242.3](0.974.242.3%20Accord%20de%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20le%20Gouvernement%20de%20l%27Inde%20%281966%29.md) | Accord de coopération technique et scientifique du 27 septembre 1966 entre la Confédération suisse et le Gouvernement de l'Inde |  | 1966-09-27 | 1966-09-27 ([RO 1966 1567](https://fedlex.data.admin.ch/eli/oc/1966/1517_1567_1555)) |
 | [0.974.242.31](0.974.242.31%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20l%27Inde%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%E2%80%A6%20%282003%29.md) | Accord du 10 novembre 2003 entre le Conseil fédéral suisse et le Gouvernement de la République de l'Inde relatif à la coopération scientifique et technologique |  | 2004-09-08 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.974.242.7](0.974.242.7%20Accord%20de%20coop%C3%A9ration%20technique%20entre%20la%20R%C3%A9publique%20d%27Indon%C3%A9sie%20et%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20%281971%29.md) | Accord de coopération technique du 21 janvier 1971 entre la République d'Indonésie et la Confédération suisse |  | 1972-07-22 | 1972-07-22 ([RO 1972 3159](https://fedlex.data.admin.ch/eli/oc/1972/3106_3159_2941)) |
+| [0.974.246.7](0.974.246.7%20Accord-cadre%20avec%20le%20Gouvernement%20du%20Royaume%20hach%C3%A9mite%20de%20Jordanie%20sur%20l%27assistance%20humanitaire%E2%80%A6%20%282013%29.md) | Accord-cadre du 9 juillet 2013 entre le Gouvernement de la Confédération suisse et le Gouvernement du Royaume hachémite de Jordanie sur l'assistance humanitaire et la coopération technique et financière |  | 2014-02-06 | 2014-02-06 ([RO 2014 685](https://fedlex.data.admin.ch/eli/oc/2014/143)) |
 | [0.974.247.2](0.974.247.2%20Accord%20concernant%20la%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20du%20Kenya%20%281970%29.md) | Accord du 5 mai 1970 concernant la coopération technique et scientifique entre la Confédération Suisse et la République du Kenya |  | 1970-05-05 | 1970-05-05 ([RO 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
 | [0.974.247.4](0.974.247.4%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Kirghizistan%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282002%29.md) | Accord du 23 octobre 2002 entre le Conseil fédéral suisse et le Gouvernement de la République du Kirghizistan concernant la coopération technique et financière et l'aide humanitaire |  | 2003-08-05 | 2003-08-05 ([RO 2004 1349](https://fedlex.data.admin.ch/eli/oc/2004/160)) |
 | [0.974.247.5](0.974.247.5%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Kosovo%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282010%29.md) | Accord du 6 octobre 2010 entre le Conseil fédéral suisse et le Gouvernement de la République de Kosovo concernant la coopération technique et financière et l'aide humanitaire |  | 2010-12-16 | 2010-12-16 ([RO 2011 625](https://fedlex.data.admin.ch/eli/oc/2011/95)) |
