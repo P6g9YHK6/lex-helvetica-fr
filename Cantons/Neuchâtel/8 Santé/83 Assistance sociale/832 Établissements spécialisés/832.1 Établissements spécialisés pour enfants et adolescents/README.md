@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -14,7 +14,6 @@
 | [832.102](832.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20champ%20d%27application%20de%20la%20loi%20sur%20l%27aide%20financi%C3%A8re%20aux%20%C3%A9tablissements%E2%80%A6.md) | Arrêté concernant le champ d'application de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton |  | 1970-10-16 | 2013-08-01 |
 | [832.104](832.104%20Arr%C3%AAt%C3%A9%20concernant%20la%20reconnaissance%20des%20institutions%20pour%20enfants%20atteints%20de%20d%C3%A9ficience%20physique%E2%80%A6.md) | Arrêté concernant la reconnaissance des institutions pour enfants atteints de déficience physique ou mentale ou de troubles du comportement |  | 1982-05-26 | 2013-08-01 |
 | [832.105](832.105%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20pour%20les%20organes%20de%20contr%C3%B4le%20des%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20relevant%E2%80%A6.md) | Arrêté fixant les modalités pour les organes de contrôle des écoles spécialisées relevant du Département de l'éducation, de la culture et des sports |  | 2008-01-01 | 2013-08-01 |
-| [832.106](832.106%20Directive%20aux%20organes%20de%20r%C3%A9vision%20des%20institutions%20subventionn%C3%A9es%20par%20le%20Service%E2%80%A6%20%28DORIS%29.md) | Directive aux organes de révision des institutions subventionnées par le Service des institutions pour adultes et mineurs | DORIS | 2009-01-01 | 2013-08-01 |
 | [832.12](832.12%20D%C3%A9cret%20concernant%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Décret concernant la Fondation François-Louis Borel |  | 1968-01-12 | 1968-01-12 |
 | [832.121](832.121%20Acte%20constitutif%20de%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Acte constitutif de la Fondation François-Louis Borel |  | 1968-12-06 | 1968-12-06 |
 | [832.122](832.122%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20de%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Arrêté concernant l'organisation de la Fondation François-Louis Borel |  | 1969-10-10 | 1969-10-10 |
