@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2014-01-01"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -425,7 +425,7 @@ La participation financière du canton en matière de contributions intercantona
 - h) actions de promotion pour la formation professionnelle et continue;
 - i) mesures incitatives visant à une qualification professionnelle.
 
-5 Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la solidarité et de l'emploi.(2)
+5 Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité et de l’économie(14).(2)
 
 #### Art. 61 Ressources de la fondation(5) <a id="art-61"></a>
 
@@ -487,9 +487,9 @@ L’employeur ou l'employeuse doit fournir tous les renseignements nécessaires 
 
 Les décisions de la direction de la fondation (5) peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice (11).
 
-#### Art. 71A(5) Approbation des statuts <a id="art-71a"></a>
+#### Art. 71A(15) Approbation des statuts <a id="art-71a"></a>
 
-Les statuts de la fondation, tels qu'ils ont été adoptés par les membres de la fondation le 7 octobre 2008, sont approuvés.
+1 Les statuts de la fondation, tels qu’ils ont été adoptés par les membres du conseil de la fondation le 1 er septembre 2013, sont approuvés et remplacent les statuts adoptés par les membres du conseil de fondation le 7 octobre 2008. 2 Le Conseil d’Etat a la compétence d’approuver les modifications ultérieures des statuts de la fondation.
 
 ## Titre VIII Autorités administratives et consultatives
 
@@ -668,3 +668,5 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 | 11. n.t. : rectification selon 7C/1, B 2 05 (71) | 01.01.2011 | 01.01.2011 |
 | 12. n.t. : 86 | 27.05.2011 | 27.09.2011 |
 | 13. n.t. : 61/1b | 04.10.2013 | 01.01.2014 |
+| 14. n.t. : rectification selon 7C/1, B 2 05 (60/5) | 15.02.2014 | 15.02.2014 |
+| 15. n.t. : 71A | 27.08.2015 | 01.09.2013 |

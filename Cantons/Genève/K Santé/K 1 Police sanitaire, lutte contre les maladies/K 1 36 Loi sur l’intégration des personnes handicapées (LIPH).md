@@ -4,7 +4,7 @@ nr: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 short: "LIPH"
 link: "https://www.lexfind.ch/fe/de/tol/31374"
-version_date: "2014-01-01"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -58,7 +58,7 @@ Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du
 
 ### Art. 7 Affectation et utilisation <a id="art-7"></a>
 
-1 Le département de la solidarité et de l’emploi (2) (ci-après : le département) est chargé de la coordination de la mise en œuvre de ces mesures. 2 Le Conseil d'Etat fixe la procédure d'attribution.
+1 Le département de l’emploi, des affaires sociales et de la santé (16) (ci-après : département) est chargé de la coordination de la mise en œuvre de ces mesures. 2 Le Conseil d'Etat fixe la procédure d'attribution.
 
 ## Chapitre III Education et formation
 
@@ -472,7 +472,7 @@ Modification du 4 mai 2007 1 Dès l’entrée en vigueur de la modification du 4
 
 ##### Art. 59A(6) Disposition transitoire relative à la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons <a id="art-59a"></a>
 
-Subventions d'investissement 1 Dès l'entrée en vigueur de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (ci-après : réforme), en application de l'article 197, chiffre 4, de la constitution fédérale, les subventions d'investissement, prévues par les articles 22 et suivants de la présente loi, sont calculées de manière à tenir compte de la subvention fédérale précédemment versée par la Confédération en vertu de l'article 73, alinéa 2, lettres b et c, de la loi sur l'assurance-invalidité fédérale, du 19 juin 1959, abrogées dans le cadre de la réforme. Le montant versé en remplacement de l'ancienne subvention fédérale s'élève au maximum à un tiers du montant des coûts donnant droit à une subvention. 2 Le canton reprend le financement des projets de construction soumis à l'office fédéral des assurances sociales avant l'entrée en vigueur de la réforme, qui n'ont pas été traités par cet office, en application de l'article 20 de la loi fédérale sur la péréquation financière et la compensation des charges, du 3 octobre 2003. Subventions d'exploitation 3 Dès l'entrée en vigueur de la réforme, en application de l'article 197, chiffre 4, de la constitution fédérale, la subvention d'exploitation, prévue par les articles 27 et suivants de la présente loi, est calculée de manière à tenir compte de la subvention fédérale précédemment versée par la Confédération en vertu de l'article 73, alinéa 2, lettre a, de la loi sur l'assurance-invalidité fédérale, du 19 juin 1959, abrogée dans le cadre de la réforme. 4 Le département définit les modalités de reprise du montant qui est dû par le canton en remplacement de l'ancienne subvention fédérale. 5 En particulier, il analyse pour chaque établissement les soldes encore dus au titre des exercices antérieurs à l'entrée en vigueur de la réforme et qui seront versés par la Confédération par la suite. Echéance 6 La présente disposition transitoire est applicable jusqu'à l'entrée en vigueur du plan stratégique cantonal initial, approuvé par la Confédération.
+Subventions d'investissement 1 Dès l'entrée en vigueur de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (ci-après : réforme), en application de l'article 197, chiffre 4, de la Constitution fédérale, les subventions d'investissement, prévues par les articles 22 et suivants de la présente loi, sont calculées de manière à tenir compte de la subvention fédérale précédemment versée par la Confédération en vertu de l'article 73, alinéa 2, lettres b et c, de la loi sur l'assurance-invalidité fédérale, du 19 juin 1959, abrogées dans le cadre de la réforme. Le montant versé en remplacement de l'ancienne subvention fédérale s'élève au maximum à un tiers du montant des coûts donnant droit à une subvention. 2 Le canton reprend le financement des projets de construction soumis à l'Office fédéral des assurances sociales avant l'entrée en vigueur de la réforme, qui n'ont pas été traités par cet office, en application de l'article 20 de la loi fédérale sur la péréquation financière et la compensation des charges, du 3 octobre 2003. Subventions d'exploitation 3 Dès l'entrée en vigueur de la réforme, en application de l'article 197, chiffre 4, de la Constitution fédérale, la subvention d'exploitation, prévue par les articles 27 et suivants de la présente loi, est calculée de manière à tenir compte de la subvention fédérale précédemment versée par la Confédération en vertu de l'article 73, alinéa 2, lettre a, de la loi sur l'assurance-invalidité fédérale, du 19 juin 1959, abrogée dans le cadre de la réforme. 4 Le département définit les modalités de reprise du montant qui est dû par le canton en remplacement de l'ancienne subvention fédérale. 5 En particulier, il analyse pour chaque établissement les soldes encore dus au titre des exercices antérieurs à l'entrée en vigueur de la réforme et qui seront versés par la Confédération par la suite. Echéance 6 La présente disposition transitoire est applicable jusqu'à l'entrée en vigueur du plan stratégique cantonal initial, approuvé par la Confédération.
 
 ##### Art. 59B(6) Disposition transitoire relative à la commission d'indication <a id="art-59b"></a>
 
@@ -521,3 +521,4 @@ n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1,
 | 13. n.t. : 24/4 | 28.11.2010 | 01.01.2011 |
 | 14. n.t. : 24/4 | 11.10.2012 | 01.01.2013 |
 | 15. n.t. : 20/2, 21/f | 04.10.2013 | 01.01.2014 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 15.02.2014 | 15.02.2014 |
