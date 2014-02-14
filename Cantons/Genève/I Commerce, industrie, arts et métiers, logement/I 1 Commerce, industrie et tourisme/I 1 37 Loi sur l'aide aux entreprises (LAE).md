@@ -4,7 +4,7 @@ nr: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 short: "LAE"
 link: "https://www.lexfind.ch/fe/de/tol/31458"
-version_date: "2014-01-01"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2003-05-08"
 source_format: "pdf"
@@ -49,7 +49,7 @@ Pour bénéficier des aides au sens de la présente loi, l’entreprise satisfai
 
 ### Art. 5 Cautionnement <a id="art-5"></a>
 
-Le cautionnement peut être contracté en général pour sept ans.
+Le cautionnement peut être contracté en général pour 7 ans.
 
 ### Art. 6(3) Prises de participations <a id="art-6"></a>
 
@@ -87,7 +87,7 @@ L’entreprise qui sollicite une aide au titre de la présente loi doit déclare
 
 ### Art. 12 Sanctions <a id="art-12"></a>
 
-1 En cas de refus de renseigner, d’infraction aux obligations découlant de la présente loi ou des charges et conditions assorties à la décision d’aide, la fondation dénonce le cas au département des affaires régionales, de l'économie et de la santé(4), qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative d’un montant maximal de 50 000 F ou toute autre sanction jugée nécessaire. 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
+1 En cas de refus de renseigner, d’infraction aux obligations découlant de la présente loi ou des charges et conditions assorties à la décision d’aide, la fondation dénonce le cas au département de la sécurité et de l'économie(7), qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative d’un montant maximal de 50 000 F ou toute autre sanction jugée nécessaire. 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
 
 ### Art. 13 Voies de recours <a id="art-13"></a>
 
@@ -115,7 +115,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 
 ### Art. 18 Compétence <a id="art-18"></a>
 
-Le département des affaires régionales, de l'économie et de la santé (4) est chargé de la mise en œuvre de la présente loi.
+Le département de la sécurité et de l'économie(7) est chargé de la mise en œuvre de la présente loi.
 
 ### Art. 19 Clause d’évaluation <a id="art-19"></a>
 
@@ -148,3 +148,4 @@ n.t. : 4/1, 6, 7 (note), 7/1, 7/3, 9, 14/1, 16/2, 19/1
 |---|---|---|
 | 5. n.t. : 12/2 | 27.05.2011 | 27.09.2011 |
 | 6. n.t. : 4°cons., 16/1; a. : 16/3 | 04.10.2013 | 01.01.2014 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18) | 15.02.2014 | 15.02.2014 |
