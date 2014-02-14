@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2014-01-01"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -218,7 +218,7 @@ L’enseignement religieux donné dans les locaux scolaires est facultatif. Il e
 
 #### Art. 19(21) Cours agricoles(47) <a id="art-19"></a>
 
-Le département de l’intérieur, de la mobilité et de l’environnement(133) peut organiser des cours agricoles.
+Le département de l’environnement, des transports et de l’agriculture(139) peut organiser des cours agricoles.
 
 #### Art. 20(47) Education routière <a id="art-20"></a>
 
@@ -232,7 +232,7 @@ Le département de l’intérieur, de la mobilité et de l’environnement(133) 
 - b) la directrice générale ou le directeur général de l’enseignement primaire ou sa représentante ou son représentant;
 - c) la directrice générale ou le directeur général de l’enseignement secondaire I ou sa représentante ou son représentant;
 - d) 4 membres du corps enseignant, soit 2 appartenant à l’enseignement primaire, 1 à l’enseignement secondaire I, et 1 à l’enseignement secondaire II, chaque corps enseignant désignant son délégué;
-- e) 4 représentantes ou représentants du département de la sécurité (133);
+- e) 4 représentantes ou représentants du département de la sécurité et de l’économie (139);
 - f) 1 représentante ou 1 représentant des autorités communales désigné par l’Association des communes genevoises;
 - g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
 - h) 3 représentantes ou représentants des associations de parents à raison de : 1° 1 parent d’élève du degré primaire, 2° 1 parent d’élève du degré secondaire I, 3° 1 parent d’élève du degré secondaire II. (132)
@@ -710,7 +710,7 @@ La formation continue se définit comme l’ensemble des mesures dont peuvent b�
 
 ##### Art. 90(76) Organisation <a id="art-90"></a>
 
-1 Le département organise l’enseignement complémentaire nécessaire. 2 Demeurent réservées les compétences dévolues au département de la solidarité et de l'emploi, en application de la loi cantonale sur la formation professionnelle, du 15 juin 2007.(110)
+1 Le département organise l’enseignement complémentaire nécessaire. 2 Demeurent réservées les compétences dévolues au département de l'emploi, des affaires sociales et de la santé (139) en application de la loi cantonale sur la formation professionnelle, du 15 juin 2007.(110)
 
 ##### Art. 91(76) Financement <a id="art-91"></a>
 
@@ -1230,3 +1230,5 @@ Modifications :
 137\. n.t. : 6A/6, 33/1 04.10.2013 01.01.2014
 
 138\. n. : 168; n.t. : 127 20.12.2013 01.01.2014
+
+139\. n.t. : rectification selon 7C/1, B 2 05 (19, 20A/2e, 90/2) 15.02.2014 15.02.2014
