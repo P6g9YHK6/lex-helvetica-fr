@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2013-03-23"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -41,7 +41,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - c) les antennes paraboliques dont le diamètre n'excède pas 90 cm pour les installations individuelles et 130 cm pour les installations collectives;
 - d) en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m2.(31)
 
-5 Dès que les conditions légales sont réunies, le département de l’urbanisme(52) (ci-après : département) est tenu de délivrer l'autorisation de construire.(33) 6 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(33)
+5 Dès que les conditions légales sont réunies, le département de l’aménagement, du logement et de l’énergie(57) (ciaprès : département) est tenu de délivrer l'autorisation de construire.(33) 6 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(33)
 
 #### Art. 2 Demande d’autorisation <a id="art-2"></a>
 
@@ -57,7 +57,7 @@ Publication 1 Toutes les demandes d’autorisation sont rendues publiques par un
 
 #### Art. 4 Délais de réponse <a id="art-4"></a>
 
-1 Le délai de réponse à toute demande d’autorisation est de 60 jours à compter de la date d’enregistrement de la demande. 2 Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d’application des dispositions régissant les zones de développement, si l’importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l’échéance. Le requérant en est avisé par écrit. 3 Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. 4 Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux. Caducité 5 L’autorisation est caduque si les travaux ne sont pas entrepris dans les deux ans qui suivent sa publication dans la Feuille d’avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale. 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le département en relation avec l’autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de démolir ou de transformer, est prolongée jusqu’à l’échéance de validité reportée de l’autorisation de construire. Le présent alinéa s’applique par analogie aux autorisations énergétiques et aux autorisations d’abattage d’arbres délivrées par le département de l’intérieur, de la mobilité et de l’environnement(52) en relation avec une autorisation de construire.(30) Prolongation 7 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa précédent, le département peut prolonger d’une année la validité de l’autorisation de construire; dans ce cas, la présentation des pièces prévues à l’article 2, alinéa 2, n’est pas exigible.(7) 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois.(42) 9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
+1 Le délai de réponse à toute demande d’autorisation est de 60 jours à compter de la date d’enregistrement de la demande. 2 Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d’application des dispositions régissant les zones de développement, si l’importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l’échéance. Le requérant en est avisé par écrit. 3 Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. 4 Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux. Caducité 5 L’autorisation est caduque si les travaux ne sont pas entrepris dans les deux ans qui suivent sa publication dans la Feuille d’avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale. 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le département en relation avec l’autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de démolir ou de transformer, est prolongée jusqu’à l’échéance de validité reportée de l’autorisation de construire. Le présent alinéa s’applique par analogie aux autorisations énergétiques et aux autorisations d’abattage d’arbres délivrées par le département de l’environnement, des transports et de l’agriculture(57) en relation avec une autorisation de construire.(30) Prolongation 7 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa précédent, le département peut prolonger d’une année la validité de l’autorisation de construire; dans ce cas, la présentation des pièces prévues à l’article 2, alinéa 2, n’est pas exigible.(7) 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois.(42) 9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
 
 #### Art. 5 Demande préalable <a id="art-5"></a>
 
@@ -75,7 +75,7 @@ Objet 1 La demande préalable tend à obtenir du département une réponse sur l
 - b) la confection, le dépôt ou la vente de denrées alimentaires;
 - c) la confection, le dépôt ou la vente de matières inflammables, explosives ou dangereuses pour toute autre cause,
 
-ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt au département d'un dossier de plans conformes à l'exécution et d'une attestation de conformité établie par un mandataire professionnellement qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2e phrase, et 6. 2 L'attestation certifie que les constructions ou installations sont conformes à l'autorisation de construire, aux conditions de celle-ci, ainsi qu'aux lois et règlements applicables au moment d'entrée en force de l'autorisation de construire. 3 Suivant la nature du dossier et si le mandataire ou le requérant l’estime nécessaire, l’un ou l’autre peut joindre à sa propre attestation celles des autres mandataires spécialisés intervenus dans le cadre de la réalisation des travaux et/ou l’attestation du propriétaire selon laquelle il n’a sollicité aucune réalisation contraire à la loi. Constructions ou installations ouvertes à un large public 4 Nul ne peut, sans y avoir été autorisé par le département, occuper, faire occuper ou utiliser à un titre quelconque des constructions ou installations neuves ou modifiées ouvertes à un large public. Dossier de cadastration 5 Pour les bâtiments neufs ou qui ont subi une transformation de leur surface ou de leur affectation, un dossier de cadastration doit être communiqué au service de la mensuration officielle du département de l’intérieur, de la mobilité et de l’environnement(52).
+ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt au département d'un dossier de plans conformes à l'exécution et d'une attestation de conformité établie par un mandataire professionnellement qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2e phrase, et 6. 2 L'attestation certifie que les constructions ou installations sont conformes à l'autorisation de construire, aux conditions de celle-ci, ainsi qu'aux lois et règlements applicables au moment d'entrée en force de l'autorisation de construire. 3 Suivant la nature du dossier et si le mandataire ou le requérant l’estime nécessaire, l’un ou l’autre peut joindre à sa propre attestation celles des autres mandataires spécialisés intervenus dans le cadre de la réalisation des travaux et/ou l’attestation du propriétaire selon laquelle il n’a sollicité aucune réalisation contraire à la loi. Constructions ou installations ouvertes à un large public 4 Nul ne peut, sans y avoir été autorisé par le département, occuper, faire occuper ou utiliser à un titre quelconque des constructions ou installations neuves ou modifiées ouvertes à un large public. Dossier de cadastration 5 Pour les bâtiments neufs ou qui ont subi une transformation de leur surface ou de leur affectation, un dossier de cadastration doit être communiqué à l’office du registre foncier et de la mensuration officielle(57) du département de l’aménagement, du logement et de l’énergie(57).
 
 #### Art. 8 Visite des constructions, installations et dépôts <a id="art-8"></a>
 
@@ -289,9 +289,7 @@ La hauteur du gabarit est calculée, par rapport aux limites de propriétés pri
 
 ##### Art. 32 Dimensions du gabarit <a id="art-32"></a>
 
-1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée entre alignements
-
-2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 34 (H ≤ D). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone rurale; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 15 ou H ≤ 10).(7)
+1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée entre alignements augmentée de 1 m (H ≤ ½ D + 1).(56) 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 34 (H ≤ D + 1).(56) 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone rurale; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 15 ou H ≤ 10).(7)
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -306,7 +304,7 @@ La hauteur du gabarit est calculée, par rapport aux limites de propriétés pri
 
 ##### Art. 34 Distances aux limites de propriétés <a id="art-34"></a>
 
-1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la hauteur du gabarit (D ≥ H). 2 Sous réserve des dispositions des articles 33, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(7) 3 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.
+1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la hauteur du gabarit diminuée de 1 m (D ≥ H – 1).(56) 2 Sous réserve des dispositions des articles 33, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 5 m (D ≥ 5).(56) 3 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.
 
 ### Chapitre V Dispositions communes aux quatre premières zones de construction
 
@@ -787,7 +785,7 @@ Les propriétaires sont responsables, dans l’application de la présente loi e
 
 ### Art. 123 Eau de puits <a id="art-123"></a>
 
-L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département des affaires régionales, de l’économie et de la santé(46).
+L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de l’emploi, des affaires sociales et de la santé(57).
 
 ### Art. 124 Contrôle <a id="art-124"></a>
 
@@ -1076,3 +1074,5 @@ n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
 
 | 55. n.t. : 80/1 | 25.01.2013 | 23.03.2013 |
 |---|---|---|
+| 56. n.t. : 32/1, 32/2, 34/1, 34/2 | 29.11.2013 | 01.02.2014 |
+| 57. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5, 123) | 15.02.2014 | 15.02.2014 |

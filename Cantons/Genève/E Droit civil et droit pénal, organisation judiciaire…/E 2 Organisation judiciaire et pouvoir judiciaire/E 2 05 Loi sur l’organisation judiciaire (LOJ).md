@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2013-11-30"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -474,7 +474,7 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 #### Art. 56 Procédure <a id="art-56"></a>
 
-1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité (13). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité et de l’économie (18). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
 ### Titre VI Levée du secret de fonction
 
@@ -561,7 +561,7 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 
-- a) d’un représentant du département de la sécurité (13), désigné par le Conseil d’Etat;
+- a) d’un représentant du département de la sécurité et de l’économie (18), désigné par le Conseil d’Etat;
 - b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 - c) de 4 médiateurs, désignés par le Conseil d’Etat.
 
@@ -1193,3 +1193,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 16\. n.t. : 83/3 22.09.2013 02.11.2013
 
 17\. n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22; a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
+
+18\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 15.02.2014 15.02.2014
