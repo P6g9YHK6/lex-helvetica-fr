@@ -4,7 +4,7 @@ nr: "M 5 10"
 title: "Loi sur les forêts"
 short: "LForêts"
 link: "https://www.lexfind.ch/fe/de/tol/31258"
-version_date: "2014-01-01"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -103,7 +103,7 @@ A la suite de la constatation de la nature forestière de terrains, la modificat
 
 ### Art. 11 Constructions à proximité de la forêt <a id="art-11"></a>
 
-1 L'implantation de constructions à moins de 30 mètres de la lisière de la forêt, telle que constatée au sens de l'article 4 de la présente loi, est interdite. 2 Le département de l’urbanisme(10) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique, accorder des dérogations pour :(1) a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
+1 L'implantation de constructions à moins de 30 mètres de la lisière de la forêt, telle que constatée au sens de l'article 4 de la présente loi, est interdite. 2 Le département de l’aménagement, du logement et de l’énergie (12) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique, accorder des dérogations pour :(1) a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 
 - b) des constructions de peu d'importance contiguës au bâtiment principal ou des rénovations, reconstructions, transformations, ainsi que pour un léger agrandissement de constructions existantes;
 - c) des constructions respectant l’alignement fixé par un plan d’affectation du sol, un plan d’alignement, ou s’inscrivant dans un alignement de constructions existantes, pour autant que la construction nouvelle soit réalisée sur un terrain en zone à bâtir et située à 10 mètres au moins de la lisière de la forêt et qu’elle ne porte pas atteinte à la valeur biologique de la lisière.(3) 3 L'octroi de dérogations est subordonné aux intérêts de la conservation de la forêt et de sa gestion, au bien-être des habitants, ainsi qu'à la sécurité de ces derniers et des installations; ces dérogations peuvent être assorties de conditions relatives à l'entretien de la lisière et de compensations, au sens des articles 8 et 9 de la présente loi. 4 Les surfaces sur lesquelles il n’est pas possible d’implanter des constructions, en vertu de l’alinéa 1, entrent dans le calcul de l’indice de l’utilisation du sol pour autant qu’elles soient situées dans une zone à bâtir adoptée conformément aux buts, principes et procédures prévues par la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.(3)
@@ -426,3 +426,4 @@ Modifications :
 
 | 11. n.t. : 58/2a | 04.10.2013 | 01.01.2014 |
 |---|---|---|
+| 12. n.t. : rectification selon 7C/1, B 2 05 (11/2) | 15.02.2014 | 15.02.2014 |
