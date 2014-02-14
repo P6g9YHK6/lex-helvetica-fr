@@ -4,7 +4,7 @@ nr: "E 1 27"
 title: "Loi sur le partenariat"
 short: "LPart-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31299"
-version_date: "2013-11-23"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2001-05-05"
 source_format: "pdf"
@@ -43,7 +43,7 @@ Cette déclaration ne peut être faite que par des personnes :
 
 ## Art. 5 Registre cantonal du partenariat(1) <a id="art-5"></a>
 
-1 La direction cantonale de l’état civil tient un registre cantonal du partenariat. Les officiers ou collaborateurs d'état civil lui communiquent dans les 3 jours les déclarations d'enregistrement de partenariat et leur résiliation. Le registre est soumis à la législation sur la protection des données.(2) 2 La direction cantonale de l’état civil radie d’office les partenariats qui ont pris fin en vertu d’un des motifs d’exclusion de l’article 3. (2) 3 Le registre cantonal du partenariat n’est pas accessible au public. Seuls les services concernés de l’Etat ou des communes y ont accès.
+1 Le service de l’état civil (3) tient un registre cantonal du partenariat. Les officiers ou collaborateurs d'état civil lui communiquent dans les 3 jours les déclarations d'enregistrement de partenariat et leur résiliation. Le registre est soumis à la législation sur la protection des données.(2) 2 Le service de l’état civil (3) radie d’office les partenariats qui ont pris fin en vertu d’un des motifs d’exclusion de l’article 3. (2) 3 Le registre cantonal du partenariat n’est pas accessible au public. Seuls les services concernés de l’Etat ou des communes y ont accès.
 
 ## Art. 6 Audition du partenaire(1) <a id="art-6"></a>
 
@@ -55,7 +55,7 @@ Les partenaires bénéficient des mêmes droits que les personnes mariées dans 
 
 ## Art. 8 Emoluments(1) <a id="art-8"></a>
 
-Il est perçu un émolument entre 100 F et 200 F lors de la délivrance de certificat et lors de sa résiliation.
+Il est perçu un émolument entre 100 francs et 200 francs lors de la délivrance de certificat et lors de sa résiliation.
 
 ## Art. 9 Dispositions d’application(1) <a id="art-9"></a>
 
@@ -76,3 +76,4 @@ n.t. : 2/c
 
 | 2. n.t. : 1/1, 3/1, 4/1, 4/3, 5/1, 5/2 | 20.09.2013 | 23.11.2013 |
 |---|---|---|
+| 3. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2) | 15.02.2014 | 15.02.2014 |

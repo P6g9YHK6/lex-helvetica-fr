@@ -4,7 +4,7 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2014-01-01"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -200,7 +200,7 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 
 ### Art. 34 Octroi des prestations <a id="art-34"></a>
 
-1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton. 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire. 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la solidarité et de l'emploi.(1)
+1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton. 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire. 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité et de l’économie(4).(1)
 
 ### Art. 35 Délégation de compétences <a id="art-35"></a>
 
@@ -261,3 +261,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 33/1 | 01.07.2010 | 01.01.2011 |
 | 3. n.t. : 30/1b | 04.10.2013 | 01.01.2014 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 15.02.2014 | 15.02.2014 |
