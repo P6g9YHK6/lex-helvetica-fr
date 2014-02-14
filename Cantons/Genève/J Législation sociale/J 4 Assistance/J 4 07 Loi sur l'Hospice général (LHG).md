@@ -4,7 +4,7 @@ nr: "J 4 07"
 title: "Loi sur l'Hospice général"
 short: "LHG"
 link: "https://www.lexfind.ch/fe/de/tol/31723"
-version_date: "2014-01-01"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2006-05-16"
 source_format: "pdf"
@@ -40,7 +40,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 168 à 
 
 ### Art. 5 Surveillance <a id="art-5"></a>
 
-1 L'Hospice général est soumis à la haute surveillance du Conseil d'Etat, effectuée pour lui par le département de la solidarité et de l'emploi (ci-après : le département). 2 Elle porte sur l'exécution du mandat de prestations défini à l'article 4 de la présente loi ainsi que sur le respect des lois par l'Hospice général. 3 A cet effet, le Conseil d'Etat reçoit les tableaux de bord et les indicateurs définis dans le mandat de prestations.
+1 L'Hospice général est soumis à la haute surveillance du Conseil d'Etat, effectuée pour lui par le département de l'emploi, des affaires sociales et de la santé (5) (ci-après : département). 2 Elle porte sur l'exécution du mandat de prestations défini à l'article 4 de la présente loi ainsi que sur le respect des lois par l'Hospice général. 3 A cet effet, le Conseil d'Etat reçoit les tableaux de bord et les indicateurs définis dans le mandat de prestations.
 
 ### Art. 6 Biens et revenus <a id="art-6"></a>
 
@@ -260,3 +260,4 @@ Modifications :
 | 2. n.t. : rectification selon 7C/1, B 2 05 (24/1) | 31.08.2010 | 31.08.2010 |
 | 3. a. : 6/2d | 27.11.2011 | 01.01.2013 |
 | 4. n.t. : 30/1, 31; a. : 30/2b | 04.10.2013 | 01.01.2014 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (5/1) | 15.02.2014 | 15.02.2014 |

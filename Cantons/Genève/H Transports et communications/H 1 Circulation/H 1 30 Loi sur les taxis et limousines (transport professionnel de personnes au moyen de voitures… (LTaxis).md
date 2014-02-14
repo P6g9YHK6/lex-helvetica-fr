@@ -4,7 +4,7 @@ nr: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 short: "LTaxis"
 link: "https://www.lexfind.ch/fe/de/tol/31348"
-version_date: "2013-11-30"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2005-05-15"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Champ d'application <a id="art-2"></a>
 
-1 Est soumis à la loi le transport professionnel de personnes au moyen de voitures automobiles sur le territoire du canton de Genève. 2 Le service de transport est exercé par des voitures désignées comme taxis et à défaut comme limousines dont l’activité est soumise à l’autorisation préalable du département des affaires régionales, de l’économie et de la santé(6) (ci-après : département). 3 Le transport est réputé professionnel et soumis à la loi, notamment lorsque :
+1 Est soumis à la loi le transport professionnel de personnes au moyen de voitures automobiles sur le territoire du canton de Genève. 2 Le service de transport est exercé par des voitures désignées comme taxis et à défaut comme limousines dont l’activité est soumise à l’autorisation préalable du département de la sécurité et de l’économie(9) (ci-après : département). 3 Le transport est réputé professionnel et soumis à la loi, notamment lorsque :
 
 - a) le transporteur ou son auxiliaire reçoit ou sollicite une rémunération pour l’activité de conduite du véhicule;
 - b) le détenteur du véhicule servant au transport loue le véhicule à d’autres fins que d’être conduit par le locataire ou son employé, pour l’usage personnel de ces derniers ou de celui des personnes de leur famille ou faisant ménage commun avec eux;
@@ -49,9 +49,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 1 Sont considérés comme des « voitures automobiles » au sens de l’article 11 de l’ordonnance fédérale concernant les exigences techniques requises pour les véhicules routiers (OETV) :
 
 - a) les « voitures de tourisme », affectées au transport de personnes comptant neuf places assises, conducteur compris, au maximum (catégorie M1);
-- b) les « minibus » dont le poids total n’excède pas 3500 kg, affectées au transport de personnes comptant plus de neuf places assises, conducteur compris (catégorie M2 jusqu’à 3,50 t).
+- b) les « minibus » dont le poids total n’excède pas 3 500 kg, affectées au transport de personnes comptant plus de neuf places assises, conducteur compris (catégorie M2 jusqu’à 3,50 t).
 
-2 Sont considérés comme des « taxis », les voitures de tourisme, munies d’équipements spéciaux, notamment d’un compteur horokilométrique, portant la désignation « taxi », répondant aux exigences de la loi relatives à cette catégorie et se mettant indifféremment à la disposition du public pour effectuer à la demande de celui-ci le transport particulier de personnes et de leurs bagages, contre rémunération calculée dans les limites d’un tarif officiel. 3 Les taxis disposant d’un droit d’usage commun accru du domaine public, dont le nombre est limité, ayant pour obligations des tâches de service public, sont désignés comme des taxis ayant un caractère de service public (ci-après : «service public»). Les taxis n’ayant pas ce caractère sont désignés comme des taxis de service privé (ci-après : «service privé »). 4 Sont considérés comme des « limousines » les voitures automobiles définies à l’alinéa premier servant au transport professionnel de personnes qui ne sont pas affectées au service du taxi et sont mises par réservation préalable à la disposition de clients pendant une période de temps, contre rémunération selon des conditions fixées à l’avance entre les parties. 5 La « rémunération » comprend toute remise d’argent ou la réalisation d’avantages économiques. Est assimilée à une « rémunération » la mise à disposition gratuite du véhicule ou du transport à des fins publicitaires ou de promotion d’un bien, notamment d’un véhicule.
+2 Sont considérés comme des « taxis », les voitures de tourisme, munies d’équipements spéciaux, notamment d’un compteur horokilométrique, portant la désignation « taxi », répondant aux exigences de la loi relatives à cette catégorie et se mettant indifféremment à la disposition du public pour effectuer à la demande de celui-ci le transport particulier de personnes et de leurs bagages, contre rémunération calculée dans les limites d’un tarif officiel. 3 Les taxis disposant d’un droit d’usage commun accru du domaine public, dont le nombre est limité, ayant pour obligations des tâches de service public, sont désignés comme des taxis ayant un caractère de service public (ci-après : « service public »). Les taxis n’ayant pas ce caractère sont désignés comme des taxis de service privé (ci-après : « service privé »). 4 Sont considérés comme des « limousines » les voitures automobiles définies à l’alinéa premier servant au transport professionnel de personnes qui ne sont pas affectées au service du taxi et sont mises par réservation préalable à la disposition de clients pendant une période de temps, contre rémunération selon des conditions fixées à l’avance entre les parties. 5 La « rémunération » comprend toute remise d’argent ou la réalisation d’avantages économiques. Est assimilée à une « rémunération » la mise à disposition gratuite du véhicule ou du transport à des fins publicitaires ou de promotion d’un bien, notamment d’un véhicule.
 
 ### Art. 4 Exceptions <a id="art-4"></a>
 
@@ -407,7 +407,7 @@ Il détermine également les conditions d’installation, d’utilisation et de 
 
 ### Art. 48 Commission de discipline <a id="art-48"></a>
 
-1 Une commission de discipline, formée des représentants des milieux professionnels, des organes de police et de l’office cantonal des véhicules (7), est appelée à donner son préavis sur les mesures et sanctions administratives prononcées par le département. Ses préavis ont valeur consultative et ne lient pas le département. 2 Le Conseil d’Etat fixe les conditions de représentation des milieux professionnels et nomme les membres de la commission.
+1 Une commission de discipline, formée des représentants des milieux professionnels, des organes de police et de la direction générale des véhicules (9), est appelée à donner son préavis sur les mesures et sanctions administratives prononcées par le département. Ses préavis ont valeur consultative et ne lient pas le département. 2 Le Conseil d’Etat fixe les conditions de représentation des milieux professionnels et nomme les membres de la commission.
 
 ## Chapitre V Dispositions finales et transitoires
 
@@ -499,3 +499,4 @@ a. : 22/8 (Arrêt TF 2P.83/2006)
 | 6. n.t. : rectification selon 7C/1, B 2 05 (2/2) | 18.05.2010 | 18.05.2010 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (48/1) | 04.03.2013 | 04.03.2013 |
 | 8. n. : 4/1e | 04.10.2013 | 30.11.2013 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (2/2, 48/1) | 15.02.2014 | 15.02.2014 |
