@@ -4,7 +4,7 @@ nr: "H 3 25"
 title: "Loi sur l’Aéroport international de Genève"
 short: "LAIG"
 link: "https://www.lexfind.ch/fe/de/tol/31358"
-version_date: "2014-01-01"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "1999-07-31"
 source_format: "pdf"
@@ -171,8 +171,8 @@ La commission consultative doit en particulier donner des avis sur toutes questi
 1 La commission consultative se compose :
 
 - a) du directeur général de l’aéroport et du chef de service chargé des questions d’environnement;
-- b) d’un représentant du département de la solidarité et de l’emploi (5);
-- c) d’un représentant du département de l’urbanisme(10);
+- b) d’un représentant du département de la sécurité et de l’économie (13);
+- c) d’un représentant du département de l’aménagement, du logement et de l’énergie (13);
 - d) d’un représentant du département chargé de l’environnement (9);
 - e) de 5 représentants des communes genevoises sur le territoire desquelles s’étendent les zones de bruit de l’Aéroport international de Genève, proposés par l’Association des communes genevoises;
 - f) d’un représentant des communes françaises concernées, proposé par la sous-préfecture de Gex;
@@ -284,3 +284,4 @@ Modifications :
 | 10. n.t. : rectification selon 7C/1, B 2 05 (25/1c) | 03.09.2012 | 03.09.2012 |
 | 11. a. : 41/3 | 14.09.2012 | 23.03.2013 |
 | 12. n.t. : 13/2e 2°, 13/2e 3°, 38 | 04.10.2013 | 01.01.2014 |
+| 13. n.t. : rectification selon 7C/1, B 2 05 (25/1b, 25/1c) | 15.02.2014 | 15.02.2014 |

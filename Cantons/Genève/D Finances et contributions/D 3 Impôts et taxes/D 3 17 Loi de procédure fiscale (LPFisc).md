@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2014-01-01"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -94,7 +94,7 @@ En faveur des autorités cantonales 1 Le département est autorisé à communiqu
 - c) à la commission des allocations spéciales, à la chambre des assurances sociales et à la chambre administrative de la Cour de justice pour l'instruction des cas dont ils sont saisis;(20)
 - d) au personnel du service du logement et du service de la surtaxe chargé du contrôle des conditions relatives aux locataires et de la perception des surtaxes;
 - e) au personnel des communes genevoises, chargé du traitement des bordereaux de la taxe professionnelle communale;
-- f) au personnel du registre foncier et du service de la mensuration officielle (13);
+- f) au personnel de l’office du registre foncier et de la mensuration officielle (29);
 - g) au personnel de l’office cantonal de la statistique chargé de l'élaboration des statistiques fiscales cantonales; (1)
 - h) au Tribunal administratif de première instance(21) pour l'instruction des cas en matière fiscale dont il est saisi; (12)
 - i) au personnel de l'Hospice général chargé de l'application de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007; (22)
@@ -106,10 +106,10 @@ En faveur des autorités cantonales 1 Le département est autorisé à communiqu
 - o) au personnel de l’office cantonal de l’assurance-invalidité chargé d’appliquer la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;
 - p) à l’office cantonal de l’inspection et des relations du travail (5);
 - q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
-- r) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales du 19 mai 2005; (1)
+- r) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005; (1)
 - s) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006;(8)
 - t) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (24)
-- u) au personnel de l’office cantonal de la population. (14)
+- u) au personnel de l’office cantonal de la population et des migrations (29).(14)
 
 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article. En cas de poursuite pénale 3 Le département fournit au Ministère public (21) tous les renseignements utiles à la constatation d’infractions et à la recherche de leurs auteurs dans le cadre d’une poursuite pénale. 4 Les demandes de renseignements sont adressées par écrit au département. (14) Elles précisent la nature des renseignements demandés. 5 Tout document qui s’avère inutile est restitué immédiatement au département. En faveur de tiers 6 Des renseignements peuvent être communiqués à des tiers, par le département, uniquement si le contribuable délivre une autorisation écrite, ou si une base légale fédérale ou cantonale le prévoit expressément et que le demandeur fait une requête écrite accompagnée du texte de la disposition légale formelle dont il entend se prévaloir.
 
@@ -657,3 +657,5 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 27\. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2 11.10.2012 01.01.2013
 
 28\. n.: 34/1d 20.09.2013 01.01.2014
+
+29\. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u) 15.02.2014 15.02.2014

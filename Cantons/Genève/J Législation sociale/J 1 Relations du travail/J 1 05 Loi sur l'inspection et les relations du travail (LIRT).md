@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2013-11-16"
+version_date: "2014-02-15"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l'arrêté fédéral
 
 ### Art. 1 But et champ d'application <a id="art-1"></a>
 
-1 La présente loi définit le rôle du département de la solidarité et de l’emploi (1) (ci-après : département) dans les domaines suivants :
+1 La présente loi définit le rôle du département de la sécurité et de l’économie (13) (ci-après : département) dans les domaines suivants :
 
 - a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 - b) les relations du travail et le maintien de la paix sociale; (6)
@@ -468,3 +468,5 @@ Modifications :
 11\. n.t. : rectification selon 7C/1, B 2 05 (12A/2) 03.06.2013 03.06.2013
 
 12\. n. : 14°cons., 6A, 6B, 17, 18/2, 18/3, 18/4, 22A, 26A, 34A, 34B, 48/1g; 20.09.2013 16.11.2013 n.t. : 8°cons., 11°cons., 4/2, section 2 du chap. II, 6, 12/2, 14, 15/3, 18 (note), 25, 30, 35/2, 37/2, 38B, chap. VI, 45, 46 (note), 46/1, 48/1b; a. : 37/3, 39F/2, 46/3
+
+13\. n.t. : rectification selon 7C/1, B 2 05 (1/1 phr. 1) 15.02.2014 15.02.2014
