@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [L 1 05](L%201%2005%20Loi%20sur%20le%20domaine%20public%20%28LDPu%29.md) | Loi sur le domaine public | LDPu | 2003-01-11 | 2013-01-01 |
-| [L 1 10](L%201%2010%20Loi%20sur%20les%20routes%20%28LRoutes%29.md) | Loi sur les routes | LRoutes | 2003-10-25 | 2014-01-01 |
+| [L 1 10](L%201%2010%20Loi%20sur%20les%20routes%20%28LRoutes%29.md) | Loi sur les routes | LRoutes | 2003-10-25 | 2014-02-15 |
 | [L 1 10.03](L%201%2010.03%20R%C3%A8glement%20concernant%20la%20classification%20des%20voies%20publiques%20%28RCVP%29.md) | Règlement concernant la classification des voies publiques | RCVP | 1999-11-04 | 2012-08-29 |
 | [L 1 10.04](L%201%2010.04%20R%C3%A8glement%20portant%20sur%20l%27organisation%20du%20r%C3%A9seau%20routier%20%28RORR%29.md) | Règlement portant sur l'organisation du réseau routier | RORR | 2004-10-23 | 2012-09-03 |
 | [L 1 10.06](L%201%2010.06%20R%C3%A8glement%20sur%20les%20noms%20g%C3%A9ographiques%20et%20la%20num%C3%A9rotation%20des%20b%C3%A2timents%20%28RNGNB%29.md) | Règlement sur les noms géographiques et la numérotation des bâtiments | RNGNB | 1998-03-01 | 2013-03-04 |
@@ -34,5 +34,5 @@
 | [L 1 55](L%201%2055%20Loi%20sur%20les%20commissions%20d%E2%80%99urbanisme%20et%20d%E2%80%99architecture%20%28LCUA%29.md) | Loi sur les commissions d’urbanisme et d’architecture | LCUA | 2004-05-29 | 2012-09-03 |
 | [L 1 55.03](L%201%2055.03%20R%C3%A8glement%20sur%20les%20commissions%20d%E2%80%99urbanisme%20et%20d%E2%80%99architecture%20%28RCUA%29.md) | Règlement sur les commissions d’urbanisme et d’architecture | RCUA | 2001-12-06 | 2012-09-03 |
 | [L 1 57](L%201%2057%20Loi%20sur%20la%20fonction%20d%27architecte%20cantonal%20%28LFAC%29.md) | Loi sur la fonction d'architecte cantonal | LFAC | 2010-02-23 | 2012-09-03 |
-| [L 1 60](L%201%2060%20Loi%20sur%20l%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%20et%20les%20chemins%E2%80%A6%20%28LaLCPR%29.md) | Loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre | LaLCPR | 2004-05-29 | 2014-01-01 |
+| [L 1 60](L%201%2060%20Loi%20sur%20l%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%20et%20les%20chemins%E2%80%A6%20%28LaLCPR%29.md) | Loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre | LaLCPR | 2004-05-29 | 2014-02-15 |
 | [L 1 60.02](L%201%2060.02%20R%C3%A8glement%20instituant%20des%20mesures%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%E2%80%A6%20%28RaLCPR%29.md) | Règlement instituant des mesures d’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre | RaLCPR | 1995-01-19 | 2013-07-31 |
