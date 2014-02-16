@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [410.840](410.840%20Arr%C3%AAt%C3%A9%20concernant%20l%27orthophonie.md) | Arrêté concernant l'orthophonie |  | 2005-01-01 | 2008-01-01 |
+| [410.840](410.840%20Arr%C3%AAt%C3%A9%20concernant%20l%27orthophonie.md) | Arrêté concernant l'orthophonie |  | 2005-01-01 | 2014-02-17 |
