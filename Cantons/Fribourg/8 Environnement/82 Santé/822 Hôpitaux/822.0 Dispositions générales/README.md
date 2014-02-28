@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [822.0.1](822.0.1%20Loi%20sur%20l%27h%C3%B4pital%20fribourgeois%20%28LHFR%29.md) | Loi sur l'hôpital fribourgeois | LHFR | 2003-01-01 | 2014-01-01 ([FR 2013_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3803/pdf_file)) |
+| [822.0.1](822.0.1%20Loi%20sur%20l%27h%C3%B4pital%20fribourgeois%20%28LHFR%29.md) | Loi sur l'hôpital fribourgeois | LHFR | 2003-01-01 | 2014-03-01 ([FR 2013_106](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3829/pdf_file)) |
 | [822.0.11](822.0.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20h%C3%B4pitaux.md) | Règlement d'exécution de la loi sur les hôpitaux |  | 2005-01-01 | 2005-01-01 |
 | [822.0.13](822.0.13%20Ordonnance%20relative%20au%20versement%20d%27une%20indemnit%C3%A9%20pour%20la%20reprise%2C%20par%20le%20R%C3%A9seau%20hospitalier%E2%80%A6.md) | Ordonnance relative au versement d'une indemnité pour la reprise, par le Réseau hospitalier fribourgeois, des biens hospitaliers |  | 2007-11-01 | 2007-11-01 |
 | [822.0.21](822.0.21%20Ordonnance%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20et%20des%20maisons%20de%20naissance.md) | Ordonnance fixant la liste des hôpitaux et des maisons de naissance |  | 2005-08-01 | 2012-02-01 ([FR 2012_005](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3333/pdf_file)) |
