@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -24,4 +24,5 @@
 | [0.512.163.62](0.512.163.62%20Convention%20avec%20le%20Gouvernement%20du%20Royaume%20des%20Pays-Bas%20concernant%20les%20exercices%2C%20l%27entra%C3%AEnement%E2%80%A6%20%282007%29.md) | Convention du 12 avril 2007 entre le Conseil fédéral suisse et le Gouvernement du Royaume des Pays-Bas concernant les exercices, l'entraînement et l'instruction militaires |  | 2008-06-03 | 2008-06-03 ([RO 2008 3199](https://fedlex.data.admin.ch/eli/oc/2008/427)) |
 | [0.512.164.91](0.512.164.91%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Pologne%20sur%20la%20collaboration%20bilat%C3%A9rale%E2%80%A6%20%282012%29.md) | Accord du 9 juin 2012 entre le Conseil fédéral suisse et le Gouvernement de la République de Pologne sur la collaboration bilatérale en matière d'instruction militaire |  | 2012-11-28 | 2012-11-28 ([RO 2012 6637](https://fedlex.data.admin.ch/eli/oc/2012/800)) |
 | [0.512.166.51](0.512.166.51%20Accord%20avec%20le%20Gouvernement%20de%20la%20F%C3%A9d%C3%A9ration%20de%20Russie%20sur%20la%20collaboration%20bilat%C3%A9rale%E2%80%A6%20%282011%29.md) | Accord du 11 avril 2011 entre le Conseil fédéral suisse et le Gouvernement de la Fédération de Russie sur la collaboration bilatérale en matière d'instruction militaire |  | 2011-04-11 | 2011-04-11 ([RO 2011 3753](https://fedlex.data.admin.ch/eli/oc/2011/528)) |
+| [0.512.171.41](0.512.171.41%20Accord%20avec%20le%20Gouvernement%20du%20Royaume%20de%20Su%C3%A8de%20sur%20la%20collaboration%20bilat%C3%A9rale%20en%20mati%C3%A8re%E2%80%A6%20%282014%29.md) | Accord du 14 mars 2014 entre le Conseil fédéral suisse et le Gouvernement du Royaume de Suède sur la collaboration bilatérale en matière d'instruction militaire |  | 2014-03-14 | 2014-03-14 ([RO 2014 941](https://fedlex.data.admin.ch/eli/oc/2014/207)) |
 | [0.512.176.71](0.512.176.71%20Convention%20de%20coop%C3%A9ration%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20de%20la%20d%C3%A9fense%2C%20de%20la%20protection%E2%80%A6%20%282002%29.md) | Convention de coopération du 2 septembre 2002 entre le Département fédéral de la défense, de la protection de la population et des sports de la Confédération suisse et le Ministère de la défense d'Ukraine |  | 2002-09-02 | 2002-09-02 ([RO 2003 2681](https://fedlex.data.admin.ch/eli/oc/2003/414)) |
