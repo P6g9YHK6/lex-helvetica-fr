@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2014-02-15"
+version_date: "2014-03-22"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -38,7 +38,7 @@ La titularité des droits politiques en matière communale est définie par l’
 
 #### Art. 4(39) Rôles électoraux <a id="art-4"></a>
 
-1 Les électeurs et électrices, à l'exception des Suisses de l'étranger, sont inscrits d'office sur les rôles électoraux, tenus à jour par l'office cantonal de la population et des migrations(59). 2 Les Suisses de l'étranger sont inscrits sur un rôle électoral ad hoc tenu à jour par le service des votations et élections. 3 Les rôles électoraux font autorité pour chaque opération électorale, sous réserve des dispositions de l'article 13.
+1 Les électeurs et électrices, à l'exception des Suisses de l'étranger, sont inscrits d'office sur les rôles électoraux, tenus à jour par l'office cantonal de la population et des migrations(60). 2 Les Suisses de l'étranger sont inscrits sur un rôle électoral ad hoc tenu à jour par le service des votations et élections. 3 Les rôles électoraux font autorité pour chaque opération électorale, sous réserve des dispositions de l'article 13.
 
 #### Art. 5(53) Publication du nombre d’électeurs et d’électrices <a id="art-5"></a>
 
@@ -71,22 +71,22 @@ Les personnes qui, en raison d’une incapacité durable de discernement, sont p
 Sont radiés d’office des rôles électoraux :
 
 - a) les noms des électeurs et électrices décédés après transmission de l’avis de décès par les officiers de l’état civil;
-- b) les noms des électeurs et électrices qui ont définitivement retiré les papiers qu’ils avaient déposés à l’office cantonal de la population et des migrations (59) ou dont les papiers ont été renvoyés à la commune d’origine.
+- b) les noms des électeurs et électrices qui ont définitivement retiré les papiers qu’ils avaient déposés à l’office cantonal de la population et des migrations (60) ou dont les papiers ont été renvoyés à la commune d’origine.
 
 #### Art. 11(46) <a id="art-11"></a>
 
 #### Art. 12(9) Consultation <a id="art-12"></a>
 
-Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations (59), soit auprès des mairies.
+Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations (60), soit auprès des mairies.
 
 #### Art. 13(9) Réclamations <a id="art-13"></a>
 
 1 Les réclamations concernant les rôles électoraux peuvent être adressées :
 
-- a) à l’autorité communale qui les transmet à l’office cantonal de la population et des migrations (59);
-- b) directement à l’office cantonal de la population et des migrations (59).
+- a) à l’autorité communale qui les transmet à l’office cantonal de la population et des migrations (60);
+- b) directement à l’office cantonal de la population et des migrations (60).
 
-2 L’office cantonal de la population et des migrations(59) se prononce sur les réclamations dans un délai de 48 heures, sous réserve d’une décision immédiate au cours d’une opération électorale.
+2 L’office cantonal de la population et des migrations(60) se prononce sur les réclamations dans un délai de 48 heures, sous réserve d’une décision immédiate au cours d’une opération électorale.
 
 #### Art. 14(46) <a id="art-14"></a>
 
@@ -287,7 +287,7 @@ Les citoyens candidats à une élection et les membres de la commission élector
 
 #### Art. 45 Police du local <a id="art-45"></a>
 
-1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité et de l’économie (59).(9)
+1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité et de l’économie (60).(9)
 
 #### [Art. 46, 47](9)
 
@@ -527,7 +527,7 @@ Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles,
 
 #### Art. 83A(46) Participation aux frais <a id="art-83a"></a>
 
-1 Lorsque le service des votations et élections ou l’office cantonal de la population et des migrations (59) effectue des prestations en faveur d’autres entités, ces prestations peuvent être facturées. 2 Le Conseil d’Etat fixe par voie réglementaire le tarif de ces prestations.
+1 Lorsque le service des votations et élections ou l’office cantonal de la population et des migrations (60) effectue des prestations en faveur d’autres entités, ces prestations peuvent être facturées. 2 Le Conseil d’Etat fixe par voie réglementaire le tarif de ces prestations.
 
 #### Chapitre XV(45) Partis politiques
 
@@ -710,7 +710,7 @@ L’élection des maires et des adjoints se fait sur le même bulletin qui préc
 
 ###### Art. 117 Bulletin <a id="art-117"></a>
 
-1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire, du 26 septembre 2010 (44). Les candidats sont regroupés par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.(27) 2 Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas. 3 Si un candidat est porté pour deux fonctions différentes sur un même bulletin, les suffrages concernant ce candidat sont nuls. 4 Un candidat peut être porté à des fonctions différentes sur des bulletins différents et, s’il est élu à plusieurs fonctions à la fois, il doit opter.
+1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire, du 26 septembre 2010 (44). Les candidats sont regroupés par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.(27) 2 Le bulletin peut contenir moins de noms qu’il y a de personnes à élire à l’une ou l’autre de ces fonctions, s’il y en a davantage, les derniers noms ne comptent pas. 3 Si un candidat est porté pour deux fonctions différentes sur un même bulletin, les suffrages concernant ce candidat sont nuls. 4 Un candidat peut être porté à des fonctions différentes sur des bulletins différents et, s’il est élu à plusieurs fonctions à la fois, il doit opter. 5 L’article 65, alinéa 1, lettre a, de la présente loi n’est pas applicable si le nombre de candidatures nécessite l’utilisation de bulletins recto verso. (59)
 
 ###### Art. 118(53) <a id="art-118"></a>
 
@@ -781,7 +781,7 @@ Election complémentaire par les employeurs et salariés (17)
 
 ###### Art. 132(17) Rôle des électeurs <a id="art-132"></a>
 
-1 L’office cantonal de la population et des migrations(59) tient à jour un rôle des électeurs pour chaque groupe professionnel. 2 Les électeurs peuvent adresser leurs réclamations concernant leur appartenance à un groupe à l’office cantonal de la population et des migrations (59). 3 L’office cantonal de la population et des migrations(59) peut faire appel aux organisations professionnelles pour examiner les réclamations concernant l’appartenance des électeurs aux divers groupes professionnels.
+1 L’office cantonal de la population et des migrations(60) tient à jour un rôle des électeurs pour chaque groupe professionnel. 2 Les électeurs peuvent adresser leurs réclamations concernant leur appartenance à un groupe à l’office cantonal de la population et des migrations (60). 3 L’office cantonal de la population et des migrations(60) peut faire appel aux organisations professionnelles pour examiner les réclamations concernant l’appartenance des électeurs aux divers groupes professionnels.
 
 ###### Art. 133(17) Exercice du droit de vote <a id="art-133"></a>
 
@@ -799,7 +799,7 @@ L’Etat fait parvenir à chaque électeur, 10 jours avant le jour officiel du s
 
 ###### Art. 135(17) Nouveau matériel de vote <a id="art-135"></a>
 
-1 Les électeurs qui n’ont pas reçu leur matériel de vote ou qui n’étaient pas inscrits au rôle avant l’expédition du matériel et qui ont obtenu leur inscription conformément à l’article 132 peuvent obtenir un nouveau matériel auprès de l’office cantonal de la population et des migrations(59) jusqu’à la clôture du scrutin. 2 Ces électeurs peuvent déposer leur vote dans l’urne de l’office cantonal de la population et des migrations (59) ou voter par correspondance.
+1 Les électeurs qui n’ont pas reçu leur matériel de vote ou qui n’étaient pas inscrits au rôle avant l’expédition du matériel et qui ont obtenu leur inscription conformément à l’article 132 peuvent obtenir un nouveau matériel auprès de l’office cantonal de la population et des migrations(60) jusqu’à la clôture du scrutin. 2 Ces électeurs peuvent déposer leur vote dans l’urne de l’office cantonal de la population et des migrations (60) ou voter par correspondance.
 
 ###### Art. 136(17) Clôture du scrutin <a id="art-136"></a>
 
@@ -826,7 +826,7 @@ Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant
 - a) lorsque le titulaire employeur ou salarié : 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur, 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
 - b) lorsque le titulaire employeur devient salarié ou inversement.
 
-2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité et de l’économie (59). 3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité et de l’économie (59) les cas de fin de fonction dont il a connaissance. 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
+2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité et de l’économie (60). 3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité et de l’économie (60) les cas de fin de fonction dont il a connaissance. 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
 
 ###### § 7(31) Cour des comptes <a id="art-7-2"></a>
 
@@ -911,7 +911,7 @@ Chaque liste admise à la répartition reçoit autant de sièges que le nombre �
 
 ##### Art. 164(9) Sièges non pourvus lors d’élections générales <a id="art-164"></a>
 
-1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. Election tacite 2 Les candidats sont déclarés élus sans scrutin. Election complémentaire 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales. 4 Le délai de dépôt des candidatures est fixé par le règlement.
+1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. Election tacite 2 Les candidats sont déclarés élus sans scrutin. 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales. 4 Le délai de dépôt des candidatures est fixé par le règlement.
 
 ##### Art. 165 Ordre de remplacement <a id="art-165"></a>
 
@@ -1177,4 +1177,6 @@ Modifications :
 
 58\. n.t. : 29A/5 29.11.2013 01.02.2014
 
-59\. n.t. : rectification selon 7C/1, B 2 05 (4/1, 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3) 15.02.2014 15.02.2014
+59\. n. : 117/5 23.01.2014 22.03.2014
+
+60\. n.t. : rectification selon 7C/1, B 2 05 (4/1, 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3) 15.02.2014 15.02.2014
