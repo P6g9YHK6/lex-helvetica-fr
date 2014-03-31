@@ -4,7 +4,7 @@ nr: "B 5 20"
 title: "Loi sur la rente-pont AVS"
 short: "LRP"
 link: "https://www.lexfind.ch/fe/de/tol/31392"
-version_date: "2014-01-01"
+version_date: "2014-04-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Champ d’application <a id="art-2"></a>
 
-1 La loi s’applique aux membres du personnel de l’Etat et des institutions de droit public dont les rapports de service sont régis par la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, ou par une loi de fondation de l’institution s’y référant obligatoirement. 2 Elle est également applicable aux membres du personnel dont les rapports de service relèvent de la loi sur l’instruction publique, du 6 novembre 1940, de la loi sur l’université, du 13 juin 2008, et de la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998. Exclusions 3 Les personnes affiliées aux caisses de prévoyance des fonctionnaires de police, de la prison, des magistrats du pouvoir judiciaire et de la Cour des comptes, des conseillers d’Etat et du chancelier d’Etat ne peuvent bénéficier des prestations prévues par la présente loi.
+1 La loi s’applique aux membres du personnel de l’Etat et des institutions de droit public dont les rapports de service sont régis par la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, ou par une loi de fondation de l’institution s’y référant obligatoirement. 2 Elle est également applicable aux membres du personnel dont les rapports de service relèvent de la loi sur l’instruction publique, du 6 novembre 1940, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013(2). Exclusions 3 Les personnes affiliées aux caisses de prévoyance des fonctionnaires de police, de la prison, des magistrats du pouvoir judiciaire et de la Cour des comptes, des conseillers d’Etat et du chancelier d’Etat ne peuvent bénéficier des prestations prévues par la présente loi.
 
 ## Chapitre II Conditions et octroi de la rente-pont AVS
 
@@ -101,7 +101,7 @@ En cas d’activité à pénibilité physique pendant moins de 5 ans, chaque moi
 
 ### Art. 15 Activité postérieure au départ à la retraite anticipée <a id="art-15"></a>
 
-1 Les membres du personnel au bénéfice d’une rente-pont AVS après une retraite anticipée par démission ne peuvent plus occuper de fonction permanente au sein de l’Etat ou d’une institution publique au sens de l’article 2 de la présente loi. 2 Les bénéficiaires de rentes-pont AVSqui accomplissent une activité rémunérée ont l’obligation de l’annoncer à l’entité versant la rente. 3 La rente-pont AVS est diminuée, voire supprimée, pendant la période d’occupation, à hauteur du montant du traitement perçu. 4 Les bénéficiaires d’une rente-pont AVS ne peuvent pas cumuler celle-ci avec une prestation pour invalidité de l’assurance-invalidité ou d’une caisse de prévoyance couvrant la perte d’activité compensée par la rente-pont AVS. 5 Les bénéficiaires d’une rente-pont AVS ne peuvent pas cumuler celle-ci avec une quelconque prestation de l’assurance-chômage.
+1 Les membres du personnel au bénéfice d’une rente-pont AVS après une retraite anticipée par démission ne peuvent plus occuper de fonction permanente au sein de l’Etat ou d’une institution publique au sens de l’article 2 de la présente loi. 2 Les bénéficiaires de rentes-pont AVS qui accomplissent une activité rémunérée ont l’obligation de l’annoncer à l’entité versant la rente. 3 La rente-pont AVS est diminuée, voire supprimée, pendant la période d’occupation, à hauteur du montant du traitement perçu. 4 Les bénéficiaires d’une rente-pont AVS ne peuvent pas cumuler celle-ci avec une prestation pour invalidité de l’assurance-invalidité ou d’une caisse de prévoyance couvrant la perte d’activité compensée par la rente-pont AVS. 5 Les bénéficiaires d’une rente-pont AVS ne peuvent pas cumuler celle-ci avec une quelconque prestation de l’assurance-chômage.
 
 ## Chapitre V Répétition de l’indu et contentieux
 
@@ -125,7 +125,7 @@ La présente loi entre en vigueur le 1 er janvier 2014.
 
 ### Art. 20 Dispositions transitoires <a id="art-20"></a>
 
-1 Les rentes versées au jour de l’entrée en vigueur de la présente loi conformément à la loi instaurant des mesures d’encouragement à la retraite anticipée, du 15 décembre 1994, restent inchangées. 2 Elles sont adaptées conformément à l’article 14A de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973. 3 L’article 15, alinéas 1 à 4, de la présente loi s’applique aux membres du personnel bénéficiant de rentes en cours au jour de l’entrée en vigueur de la présente loi. 4 L’article 16 de la présente loi s’applique aux membres du personnel bénéficiant de rentes en cours au jour de l’entrée en vigueur de la présente loi dans la mesure où il leur est plus favorable. 5 Jusqu’au 31 décembre 2013, les membres du personnel peuvent bénéficier des prestations prévues par la loi instaurant des mesures d’encouragement à la retraite anticipée, du 15 décembre 1994, aux conditions prévues par cette dernière, à l’exception de la condition d’âge, qui est portée à 58 ans. 6 Jusqu’à la mise en application de la nouvelle évaluation des fonctions résultant du projet Système COmpétences Rémunération Evaluation (SCORE), la rente-pont AVS mensuelle est au minimum égale à 20% du dernier traitement mensuel de base, à l’exclusion de toute indemnité.
+1 Les rentes versées au jour de l’entrée en vigueur de la présente loi conformément à la loi instaurant des mesures d’encouragement à la retraite anticipée, du 15 décembre 1994, restent inchangées. 2 Elles sont adaptées conformément à l’article 14A de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973. 3 L’article 15, alinéas 1 et 4, de la présente loi s’applique aux membres du personnel bénéficiant de rentes en cours au jour de l’entrée en vigueur de la présente loi. (3) 4 L’article 16 de la présente loi s’applique aux membres du personnel bénéficiant de rentes en cours au jour de l’entrée en vigueur de la présente loi dans la mesure où il leur est plus favorable. 5 Jusqu’au 31 décembre 2013, les membres du personnel peuvent bénéficier des prestations prévues par la loi instaurant des mesures d’encouragement à la retraite anticipée, du 15 décembre 1994, aux conditions prévues par cette dernière, à l’exception de la condition d’âge, qui est portée à 58 ans. 6 Jusqu’à la mise en application de la nouvelle évaluation des fonctions résultant du projet Système COmpétences Rémunération Evaluation (SCORE), la rente-pont AVS mensuelle est au minimum égale à 20% du dernier traitement mensuel de base, à l’exclusion de toute indemnité.
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -133,7 +133,9 @@ La présente loi entre en vigueur le 1 er janvier 2014.
 
 ### Lsur la rente-pont AVS
 
-Modification :
+Modifications :
 
 | 1. n. : 8A | 20.12.2013 | 01.01.2014 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (2/2) | 01.04.2014 | 01.04.2014 |
+| 3. n.t. : 20/3 | 09.10.2014 | 01.01.2014 |

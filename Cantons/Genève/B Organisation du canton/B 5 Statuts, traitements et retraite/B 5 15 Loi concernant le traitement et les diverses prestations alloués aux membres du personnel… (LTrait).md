@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2014-01-01"
+version_date: "2014-04-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 - a) le personnel du pouvoir judiciaire;
 - b) le personnel des établissements publics médicaux;
-- c) les fonctions qui relèvent de la loi sur l'instruction publique, du 6 novembre 1940, et de la loi sur l'université, du 13 juin 2008;
+- c) les fonctions qui relèvent de la loi sur l’instruction publique, du 6 novembre 1940, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013;(40)
 - d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
 - e) les fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984.
 
@@ -86,9 +86,9 @@ Pos.
 | 1 | 61'119 63'857 66'729 69'731 72'870 | 76'148 | 79'575 |
 | 2 | 61'737 64'490 67'390 70'422 73'592 | 76'902 | 80'363 |
 | 3 | 62'355 65'123 68'051 71'113 74'314 | 77'656 | 81'151 |
-| 4 | 63'991 66'799 69'802 72'943 76'226 | 79'654 | 83'239 |
-| 5 | 65'627 68'475 71'553 74'773 78'138 67'263 70'151 73'304 76'603 80'050 68'899 71'827 75'055 78'433 81'962 70'535 73'503 76'806 80'263 83'874 72'171 75'179 78'557 82'093 85'786 | 81'652 83'650 85'648 87'646 89'644 | 85'327 87'415 89'503 91'591 93'679 |
-|  | 73'807 76'855 80'308 83'923 87'698 | 91'642 | 95'767 |
+| 4 | 63'991 66'799 69'802 72'943 76'226 65'627 68'475 71'553 74'773 78'138 67'263 70'151 73'304 76'603 80'050 68'899 71'827 75'055 78'433 81'962 70'535 73'503 76'806 80'263 83'874 | 79'654 81'652 83'650 85'648 87'646 | 83'239 85'327 87'415 89'503 91'591 |
+|  | 72'171 75'179 78'557 82'093 85'786 | 89'644 | 93'679 |
+| 10 | 73'807 76'855 80'308 83'923 87'698 | 91'642 | 95'767 |
 | 11 | 75'443 78'531 82'059 85'753 89'610 | 93'640 | 97'855 |
 | 12 | 76'061 79'164 82'720 86'444 90'332 | 94'394 | 98'643 |
 | 13 | 76'679 79'797 83'381 87'135 91'054 | 95'148 | 99'431 |
@@ -149,58 +149,40 @@ Position
 
 0 112'042 117'085 122'353 127'860 133'612 139'625
 
-1 113'163 118'256 123'577 129'139 134'949 141'022
-
-2 114'284 119'427 124'801 130'418 136'286 142'419
-
-3 115'405 120'598 126'025 131'697 137'623 143'816
-
-4 118'375 123'701 129'268 135'086 141'164 147'517
-
-5 121'345 126'804 132'511 138'475 144'705 151'218
-
-6 124'315 129'907 135'754 141'864 148'246 154'919
-
-7 127'285 133'010 138'997 145'253 151'787 158'620
-
-8 130'255 136'113 142'240 148'642 155'328 162'321
-
-9 133'225 139'216 145'483 152'031 158'869 166'022
-
-10 136'195 142'319 148'726 155'420 162'410 169'723
-
-11 139'165 145'422 151'969 158'809 165'951 173'424
-
-12 140'286 146'593 153'193 160'088 167'288 174'821
-
-13 141'407 147'764 154'417 161'367 168'625 176'218
-
-14 142'528 148'935 155'641 162'646 169'962 177'615
-
-15 143'649 150'106 156'865 163'925 171'299 179'012
-
-16 144'770 151'277 158'089 165'204 172'636 180'409
-
-17 145'891 152'448 159'313 166'483 173'973 181'806
-
-18 147'012 153'619 160'537 167'762 175'310 183'203
-
-19 148'133 154'790 161'761 169'041 176'647 184'600
-
-20 149'254 155'961 162'985 170'320 177'984 185'997
-
-21 150'375 157'132 164'209 171'599 179'321 187'394
-
-22 151'496 158'303 165'433 172'878 180'658 188'791
+| 1 | 113'163 118'256 123'577 129'139 134'949 141'022 |
+|---|---|
+| 2 | 114'284 119'427 124'801 130'418 136'286 142'419 |
+| 3 | 115'405 120'598 126'025 131'697 137'623 143'816 |
+| 4 | 118'375 123'701 129'268 135'086 141'164 147'517 |
+| 5 | 121'345 126'804 132'511 138'475 144'705 151'218 |
+| 6 | 124'315 129'907 135'754 141'864 148'246 154'919 |
+| 7 | 127'285 133'010 138'997 145'253 151'787 158'620 |
+| 8 | 130'255 136'113 142'240 148'642 155'328 162'321 |
+| 9 | 133'225 139'216 145'483 152'031 158'869 166'022 |
+| 10 | 136'195 142'319 148'726 155'420 162'410 169'723 |
+| 11 | 139'165 145'422 151'969 158'809 165'951 173'424 |
+| 12 | 140'286 146'593 153'193 160'088 167'288 174'821 |
+| 13 | 141'407 147'764 154'417 161'367 168'625 176'218 |
+| 14 | 142'528 148'935 155'641 162'646 169'962 177'615 |
+| 15 | 143'649 150'106 156'865 163'925 171'299 179'012 |
+| 16 | 144'770 151'277 158'089 165'204 172'636 180'409 |
+| 17 | 145'891 152'448 159'313 166'483 173'973 181'806 |
+| 18 | 147'012 153'619 160'537 167'762 175'310 183'203 |
+| 19 | 148'133 154'790 161'761 169'041 176'647 184'600 |
+| 20 | 149'254 155'961 162'985 170'320 177'984 185'997 |
+| 21 | 150'375 157'132 164'209 171'599 179'321 187'394 151'496 158'303 165'433 172'878 180'658 188'791 |
 
 ### Classe
-
-Pos.
 
 | 1 à 3 et | 1'460 | 1'525 | 1'594 | 1'666 | 1'740 | 1'819 |
 |---|---|---|---|---|---|---|
 
-Augmentations 12 à 22 annuelles Pos. 3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
+Augmentations 12 à 22 annuelles
+
+| 3'867 | 4'041 | 4'223 | 4'413 | 4'611 | 4'819 |
+|---|---|---|---|---|---|
+
+4 à 11
 
 Position
 
@@ -285,7 +267,7 @@ L'autorité d'engagement et de nomination est le Conseil d'Etat, respectivement,
 
 #### Art. 9(2) Cumul de fonctions <a id="art-9"></a>
 
-1 Lorsqu’un membre du personnel assume simultanément plusieurs fonctions, il reçoit un traitement unique, fixé d’entente entre les autorités ou organes d’engagement ou de nomination intéressés. Rémunérations complémentaires 2 En dehors du traitement fixé en conformité de la présente loi, aucun membre du personnel ne peut, pour des travaux spéciaux ou supplémentaires, toucher de remises, de casuels ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement. 3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (41)
+1 Lorsqu’un membre du personnel assume simultanément plusieurs fonctions, il reçoit un traitement unique, fixé d’entente entre les autorités ou organes d’engagement ou de nomination intéressés. Rémunérations complémentaires 2 En dehors du traitement fixé en conformité de la présente loi, aucun membre du personnel ne peut, pour des travaux spéciaux ou supplémentaires, toucher de remises, de casuels ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement. 3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (42)
 
 #### Art. 10(2) Droit au traitement <a id="art-10"></a>
 
@@ -361,7 +343,7 @@ Les membres du personnel reçoivent une allocation de 500 F lors de la naissance
 
 Lors du décès de membres du personnel, leur conjoint ou partenaire enregistré survivant, leurs enfants mineurs ou, à défaut, toute personne qui constituait pour eux une charge légale complète de famille, reçoivent une allocation globale égale à 3 mois du dernier traitement du défunt, en sus de celui du mois courant.
 
-### Art. 23(40) Traitement doublé lors de la mise à la retraite <a id="art-23"></a>
+### Art. 23(41) Traitement doublé lors de la mise à la retraite <a id="art-23"></a>
 
 1 Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé. 2 Le dernier traitement des membres du personnel qui touchent une rente-pont AVS n’est pas doublé.
 
@@ -417,7 +399,7 @@ Reçoivent une indemnité fixée par un règlement du Conseil d’Etat :
 
 ainsi que les maîtresses et maîtres chargés de toute autre activité spéciale.
 
-### Titre V(2) Corps enseignant universitaire
+### Titre V(40) Corps enseignant universitaire et de la Haute école spécialisée de Suisse occidentale – Genève
 
 #### Art. 38(28) <a id="art-38"></a>
 
@@ -425,7 +407,11 @@ ainsi que les maîtresses et maîtres chargés de toute autre activité spécial
 
 1 L’université fixe dans le règlement sur le personnel le traitement du corps professoral et du corps des collaboratrices et collaborateurs de l’enseignement et de la recherche. 2 Le Conseil d’Etat fixe, en accord avec l’université et les établissements hospitaliers, les traitements des médecins qui exercent, outre leurs fonctions hospitalières, des fonctions universitaires. 3 L’université fixe, dans le règlement sur le personnel et selon l’importance des responsabilités assumées, les indemnités annuelles allouées aux doyennes et doyens et aux autres membres de la communauté universitaire qui assument des responsabilités particulières; nul ne peut cumuler 2 indemnités. 4 Le Conseil d’Etat peut autoriser, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, le rectorat à dépasser le traitement maximum pour la fonction afin de s’assurer ou de conserver la collaboration d’une professeure éminente ou d’un professeur éminent.
 
-### [Art. 40, 41](28) <a id="art-40"></a> <a id="art-41"></a>
+#### Art. 40(40) Compétences du Conseil d’Etat et de la Haute école spécialisée de Suisse occidentale – Genève <a id="art-40"></a>
+
+1 La Haute école spécialisée de Suisse occidentale – Genève fixe dans le règlement interne sur le personnel le traitement des enseignantes et enseignants et des collaboratrices et collaborateurs de l’enseignement et de la recherche. 2 La Haute école spécialisée de Suisse occidentale – Genève fixe, dans le règlement interne sur le personnel et selon l’importance des responsabilités assumées, les indemnités annuelles allouées aux membres du personnel qui assument des responsabilités particulières; nul ne peut cumuler 2 indemnités. 3 Le Conseil d’Etat peut autoriser, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, le conseil de direction à dépasser le traitement maximum pour la fonction afin de s’assurer ou de conserver la collaboration d’une enseignante éminente ou d’un enseignant éminent.
+
+#### Art. 41(28) <a id="art-41"></a>
 
 ### Titre VI(2) Dispositions finales et transitoires
 
@@ -524,5 +510,6 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | 37. n.t. : 16/1 | 18.03.2011 | 17.05.2011 |
 | 38. n.t. : 24/1 | 23.06.2011 | 01.07.2011 |
 | 39. a. : 14A, 46/4 | 14.09.2012 | 23.03.2013 |
-| 40. n.t. : 23 | 03.10.2013 | 01.01.2014 |
-| 41. n.t. : 9/3 | 04.10.2013 | 01.01.2014 |
+| 40. n. : 40; n.t. : 1/1c, titre V | 29.08.2013 | 01.04.2014 |
+| 41. n.t. : 23 | 03.10.2013 | 01.01.2014 |
+| 42. n.t. : 9/3 | 04.10.2013 | 01.01.2014 |
