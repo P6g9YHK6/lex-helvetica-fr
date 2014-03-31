@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2013-05-28"
+version_date: "2014-04-01"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -25,6 +25,8 @@ se donne la Constitution qui suit:
 ## Titre premier
 
 ### Dispositions générales
+
+#### 1er avril 2014
 
 #### La République et Canton de Neuchâtel
 
@@ -567,7 +569,7 @@ Le Grand Conseil adopte les lois.
 
 <sup>4</sup> La même majorité est requise pour l'adoption de tout budget annuel dérogeant aux dispositions prévues par la loi en matière de limite de l'endettement.
 
-[^art_57-1]: Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1er juillet 2005 (FO 2005 N° 34) et contre-projet du D accepté en votation populaire le 17 juin 2012 (FO 2012 N° 15) avec effet au 1er septembre 2012 
+[^art_57-1]: Modifié par D accepté en votation populaire le 5 juin 2005; promulgué le 1er juillet 2005 (FO 2005 N° 34) et par contre-projet du D accepté en votation populaire le 17 juin 2012; promulgué le 24 mars 2014 (FO 2014 N° 13) 
 
 ##### Planification
 
