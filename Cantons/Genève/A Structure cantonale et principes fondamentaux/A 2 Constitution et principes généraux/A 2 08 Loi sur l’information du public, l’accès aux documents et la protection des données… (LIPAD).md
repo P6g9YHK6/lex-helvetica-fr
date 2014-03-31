@@ -4,7 +4,7 @@ nr: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 short: "LIPAD"
 link: "https://www.lexfind.ch/fe/de/tol/31380"
-version_date: "2014-02-01"
+version_date: "2014-04-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -72,7 +72,7 @@ Dans la présente loi et ses règlements d’application, on entend par :
 - f) communication, le fait de rendre accessibles des données personnelles ou un document, par exemple en autorisant leur consultation, en les transmettant ou en les diffusant;
 - g) personne concernée, la personne physique ou morale au sujet de laquelle des données sont traitées;
 - h) organe, tout membre ou tout mandataire d'une institutionvisée à l’article 3 et assumant, pour le compte de celle-ci, la diffusion active des informations prévue à l’article 18, le traitement des demandes d’accès aux documents régies par la présente loi, ou celui de données personnelles;
-- i) numéro d’identification personnel commun, le numéro commun à deux ou plusieurs institutions constitué d’une suite de chiffres, comprenant cas échéant des lettres et signes, qui est destiné à identifier des personnes physiques ou morales recensées auprès de ces institutions.(8)
+- i) numéro d’identification personnel commun, le numéro commun à deux ou plusieurs institutions constitué d’une suite de chiffres, comprenant cas échéant des lettres et signes, qui est destiné à identifier des personnes physiques ou morales recensées auprès de ces institutions.(9)
 
 ## Titre II(2) Information du public et accès aux documents
 
@@ -405,7 +405,7 @@ La communication de ces données et informations doit être faite sous une forme
 
 #### Art. 48(2) Accès et autres droits <a id="art-48"></a>
 
-1 Les proches d’une personne décédée ne peuvent accéder aux données personnelles de cette dernière et exercer à leur égard les prétentions énumérées à l’article 47 que s’ils justifient d’un intérêt digne de protection l’emportant sur les éventuels intérêts opposés d’autres proches de la personne décédée et sur la volonté connue ou présumable que cette dernière avait à ce propos de son vivant. 2 L’article 44, alinéas 2 et 3, ainsi que les articles 45 et 46, s’appliquent par analogie. 3 L’article 55A de la loi sur la santé, du 7 avril 2006, est réservé. (9)
+1 Les proches d’une personne décédée ne peuvent accéder aux données personnelles de cette dernière et exercer à leur égard les prétentions énumérées à l’article 47 que s’ils justifient d’un intérêt digne de protection l’emportant sur les éventuels intérêts opposés d’autres proches de la personne décédée et sur la volonté connue ou présumable que cette dernière avait à ce propos de son vivant. 2 L’article 44, alinéas 2 et 3, ainsi que les articles 45 et 46, s’appliquent par analogie. 3 L’article 55A de la loi sur la santé, du 7 avril 2006, est réservé. (10)
 
 ### Section 4(2) Mise en œuvre
 
@@ -455,11 +455,11 @@ La communication de ces données et informations doit être faite sous une forme
 
 Afin de garantir une application coordonnée des principes applicables en matière d’information relative aux activités des institutions et de ceux régissant la protection des données personnelles, il est institué la fonction de préposé cantonal à la protection des données et à la transparence.
 
-#### Art. 53(7) Désignation <a id="art-53"></a>
+#### Art. 53(8) Désignation <a id="art-53"></a>
 
 1 Le Grand Conseil élit pour 5 ans, sur proposition du Conseil d’Etat, un préposé cantonal à la protection des données et à la transparence ainsi qu’un préposé adjoint. Ils sont immédiatement rééligibles. 2 L’article 115A de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, est applicable. 3 Pour le surplus, le Conseil d’Etat règle les modalités de l’élection.
 
-#### Art. 53A(7) Incompatibilité <a id="art-53a"></a>
+#### Art. 53A(8) Incompatibilité <a id="art-53a"></a>
 
 1 La qualité de préposé cantonal ou de préposé adjoint est incompatible avec celles :
 
@@ -481,11 +481,11 @@ Afin de garantir une application coordonnée des principes applicables en matiè
 
 #### Art. 54(2) Statut <a id="art-54"></a>
 
-Indépendance et autonomie 1 Le préposé cantonal et le préposé adjoint s’acquittent de leurs tâches en toute indépendance et de manière autonome. Ils sont toutefois rattachés administrativement au département présidentiel, aux fins de l’exercice des droits et de l’allocation des moyens garantis par la présente loi, en vue de l’accomplissement de leurs tâches légales.(7) Récusation 2 Il doit se récuser aux conditions fixées par l’article 15, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985. Rémunération 3 Le Conseil d’Etat fixe le mode de rémunération du préposé cantonal et du préposé adjoint. (7) 4 Ils peuvent être mis au bénéfice de la même protection sociale que celle accordée aux agents de la fonction publique cantonale.
+Indépendance et autonomie 1 Le préposé cantonal et le préposé adjoint s’acquittent de leurs tâches en toute indépendance et de manière autonome. Ils sont toutefois rattachés administrativement au département présidentiel, aux fins de l’exercice des droits et de l’allocation des moyens garantis par la présente loi, en vue de l’accomplissement de leurs tâches légales.(8) Récusation 2 Il doit se récuser aux conditions fixées par l’article 15, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985. Rémunération 3 Le Conseil d’Etat fixe le mode de rémunération du préposé cantonal et du préposé adjoint. (8) 4 Ils peuvent être mis au bénéfice de la même protection sociale que celle accordée aux agents de la fonction publique cantonale.
 
 #### Art. 55(2) Ressources <a id="art-55"></a>
 
-Budget spécifique 1 Les ressources mises à la disposition du préposé cantonal et de son secrétariat sont définies par la loi budgétaire annuelle et libellées sous un centre de responsabilité spécifique. 2 Elles sont gérées par le préposé cantonal conformément aux prescriptions en vigueur dans l'administration cantonale, sans préjudice des compétences dévolues aux organes de contrôle instaurés par la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995, et la loi instituant une Cour des comptes, du 10 juin 2005. Secrétariat permanent 3 Il dispose d’un secrétariat permanent rattaché administrativement au département présidentiel et doté de personnel administratif et technique (PAT). (7) Imputation à des tiers 4 Le financement de l’activité du préposé cantonal peut être mis à la charge des institutions publiques ou des personnes morales et privées visées à l’article 3, alinéas 1 et 2. Le Conseil d’Etat détermine dans quelle mesure et à quelles conditions.
+Budget spécifique 1 Les ressources mises à la disposition du préposé cantonal et de son secrétariat sont définies par la loi budgétaire annuelle et libellées sous un centre de responsabilité spécifique. 2 Elles sont gérées par le préposé cantonal conformément aux prescriptions en vigueur dans l'administration cantonale, sans préjudice des compétences dévolues aux organes de contrôle instaurés par la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995, et la loi instituant une Cour des comptes, du 10 juin 2005. Secrétariat permanent 3 Il dispose d’un secrétariat permanent rattaché administrativement au département présidentiel et doté de personnel administratif et technique (PAT). (8) Imputation à des tiers 4 Le financement de l’activité du préposé cantonal peut être mis à la charge des institutions publiques ou des personnes morales et privées visées à l’article 3, alinéas 1 et 2. Le Conseil d’Etat détermine dans quelle mesure et à quelles conditions.
 
 #### Art. 56(2) Compétences <a id="art-56"></a>
 
@@ -567,8 +567,9 @@ La juridiction compétente a accès aux documents concernés par le recours, y c
 - c) pour le contrevenant relevant d'un autre service de l'administration cantonale, par le chef du département auquel est rattaché le contrevenant lors du prononcé de l'amende, ou, pour la chancellerie d'Etat, par le chancelier d'Etat;
 - d) pour le contrevenant relevant d'une commune, par l'exécutif communal;
 - e) pour le contrevenant relevant d'un établissement public autonome, par l’instance directrice supérieure de l’établissement ou, pour l'université, par le rectorat;
-- f) pour le contrevenant relevant d'une fondation de droit public, par le Conseil de fondation;
-- g) pour le contrevenant ne relevant pas de l'une des entités ci-dessus, par le Conseil d'Etat.
+- f) pour le contrevenant relevant de la Haute école spécialisée de Suisse occidentale – Genève, par le conseil de direction; (7)
+- g) pour le contrevenant relevant d'une fondation de droit public, par le Conseil de fondation; (7)
+- h) pour le contrevenant ne relevant pas de l'une des entités ci-dessus, par le Conseil d'Etat. (7)
 
 4 Les contrevenants à la présente loi sont en outre passibles des sanctions disciplinaires prévues par leur statut spécifique.
 
@@ -588,7 +589,7 @@ La loi sur les informations traitées automatiquement par ordinateur, du 17 déc
 
 #### Art. 68(2) Dispositions transitoires <a id="art-68"></a>
 
-1 Les institutions disposent d’un délai de 2 ans à compter de l’entrée en vigueur de la présente loi pour adopter et mettre en œuvre des systèmes de classement de l’information et des documents qu’elles détiennent qui soient adaptés aux exigences de la présente loi. 2 Sous réserve d’exceptions définies par les organes désignés à l’article 50, alinéa 2, il n’est pas obligatoire que ces systèmes de classement concernent aussi les informations et documents antérieurs à leur mise en œuvre.(2) 3 Sans préjudice de l’application de l’article 26, alinéa 5, un émolument peut être perçu pour la recherche d’informations ou de documents ne devant pas être répertoriés obligatoirement dans les systèmes de classement prévus par la présente loi. 4 Le pouvoir judiciaire dispose d’un délai de 2 ans à compter de l’entrée en vigueur de la présente loi pour adopter et mettre en œuvre les mesures de publication des arrêts et décisions des juridictions, du conseil supérieur de la magistrature et des autres autorités judiciaires prévues à l’article 20, alinéas 4 et 5. Il n’est pas obligatoire que ces mesures s’appliquent aussi aux arrêts et décisions antérieurs à leur mise en œuvre. Modifications du 9 octobre 2008 5 Les institutions publiques disposent d’un délai de 2 ans à compter de l’entrée en vigueur de la loi 9870, du 9 octobre 2008, pour répertorier leurs fichiers et en communiquer la liste au préposé cantonal avec les mentions requises par l’article 43, alinéa 1.(2) Modifications du 20 septembre 2013 6 En dérogation à l’article 53, alinéa 1, la première période de fonction du préposé cantonal et du préposé adjoint après l’entrée en vigueur de la loi 11036, du 20 septembre 2013, s’étendra du 1er janvier 2014 au 30 juin 2018.(7)
+1 Les institutions disposent d’un délai de 2 ans à compter de l’entrée en vigueur de la présente loi pour adopter et mettre en œuvre des systèmes de classement de l’information et des documents qu’elles détiennent qui soient adaptés aux exigences de la présente loi. 2 Sous réserve d’exceptions définies par les organes désignés à l’article 50, alinéa 2, il n’est pas obligatoire que ces systèmes de classement concernent aussi les informations et documents antérieurs à leur mise en œuvre.(2) 3 Sans préjudice de l’application de l’article 26, alinéa 5, un émolument peut être perçu pour la recherche d’informations ou de documents ne devant pas être répertoriés obligatoirement dans les systèmes de classement prévus par la présente loi. 4 Le pouvoir judiciaire dispose d’un délai de 2 ans à compter de l’entrée en vigueur de la présente loi pour adopter et mettre en œuvre les mesures de publication des arrêts et décisions des juridictions, du conseil supérieur de la magistrature et des autres autorités judiciaires prévues à l’article 20, alinéas 4 et 5. Il n’est pas obligatoire que ces mesures s’appliquent aussi aux arrêts et décisions antérieurs à leur mise en œuvre. Modifications du 9 octobre 2008 5 Les institutions publiques disposent d’un délai de 2 ans à compter de l’entrée en vigueur de la loi 9870, du 9 octobre 2008, pour répertorier leurs fichiers et en communiquer la liste au préposé cantonal avec les mentions requises par l’article 43, alinéa 1.(2) Modifications du 20 septembre 2013 6 En dérogation à l’article 53, alinéa 1, la première période de fonction du préposé cantonal et du préposé adjoint après l’entrée en vigueur de la loi 11036, du 20 septembre 2013, s’étendra du 1er janvier 2014 au 30 juin 2018.(8)
 
 #### Art. 69(3) Disposition expérimentale relative à l’administration en ligne <a id="art-69"></a>
 
@@ -639,8 +640,10 @@ Modifications :
 
 6\. n.t. : rectification selon 7C/1, B 2 05 (29/2) 04.03.2013 04.03.2013
 
-7\. n. : 53A, 68/6; n.t. : 53, 54/3; 20.09.2013 16.11.2013 n.t. : 54/1, 55/3 11.12.2013
+7\. n. : (d. : 64/3f-g >> 64/3g-h) 64/3f 29.08.2013 01.04.2014
 
-8\. n. : 4/i 20.09.2013 01.12.2013
+8\. n. : 53A, 68/6; n.t. : 53, 54/3; 20.09.2013 16.11.2013 n.t. : 54/1, 55/3 11.12.2013
 
-9\. n. : 48/3 29.11.2013 01.02.2014
+9\. n. : 4/i 20.09.2013 01.12.2013
+
+10\. n. : 48/3 29.11.2013 01.02.2014
