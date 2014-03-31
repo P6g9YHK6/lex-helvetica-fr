@@ -4,7 +4,7 @@ nr: "I 1 25"
 title: "Loi relative au Laboratoire d’horlogerie et de microtechnique de Genève"
 short: "LLHM"
 link: "https://www.lexfind.ch/fe/de/tol/31628"
-version_date: "2010-05-18"
+version_date: "2014-04-01"
 type: "Loi"
 in_force_since: "1959-10-23"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 18 décembre 2008
 
 (Entrée en vigueur : 15 juin 2009)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les statuts de l'Association pour le contrôle officiel suisse des chronomètres, du 29 juin 2007; vu la convention de collaboration entre les autorités de tutelle des Bureaux officiels de contrôle des chronomètres de Bienne, Genève et Le Locle, d'une part, et l'Association pour le contrôle officiel suisse des chronomètres, entrée en vigueur le 1er janvier 2008, d'autre part; vu la loi sur l'instruction publique, du 6 novembre 1940, en particulier ses articles 44A et 44B; vu la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, en particulier son article 29, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les statuts de l'Association pour le contrôle officiel suisse des chronomètres, du 29 juin 2007; vu la convention de collaboration entre les autorités de tutelle des Bureaux officiels de contrôle des chronomètres de Bienne, Genève et Le Locle, d'une part, et l'Association pour le contrôle officiel suisse des chronomètres, entrée en vigueur le 1er janvier 2008, d'autre part; vu la loi sur l'instruction publique, du 6 novembre 1940, en particulier ses articles 44A et 44B; vu la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (2), décrète ce qui suit :
 
 ## Art. 1 But <a id="art-1"></a>
 
@@ -36,10 +36,10 @@ Afin de répondre aux besoins avérés depuis 1886 de certification de haute qua
 
 ## Art. 3 Statut juridique <a id="art-3"></a>
 
-1 Le Laboratoire est constitué en une fondation de droit privé. 2 Le conseil de fondation compte 9 membres désignés par le Conseil d'Etat, dont :
+1 Le Laboratoire estconstitué en une fondation de droit privé. 2 Le conseil de fondation compte 9 membres désignés par le Conseil d'Etat, dont :
 
 - a) 3 représentants proposés par le département de l'instruction publique, de la culture et du sport (1), dont au moins 1 proposé par l'école d'horlogerie du centre de formation professionnelle technique et 1 proposé par la Haute école de Genève;
-- b) 2 représentants proposés par le département des affaires régionales, de l'économie et de la santé (1);
+- b) 2 représentants proposés par le département des affaires régionales, de l’économie et de la santé (1);
 - c) 1 représentant proposé par le département des finances;
 - d) 3 représentants des milieux horlogers genevois proposés par l'Union des fabricants d'horlogerie de Genève, Vaud et Valais.
 
@@ -107,3 +107,4 @@ Modifications :
 
 | 1. n.t. : rectification selon 7C/1, B 2 05 (3/2a, 3/2b, 3/4, 13) | 18.05.2010 | 18.05.2010 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (4°cons.) | 01.04.2014 | 01.04.2014 |
