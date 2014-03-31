@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2014-01-01"
+version_date: "2014-04-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 - a) le personnel du pouvoir judiciaire;
 - b) le personnel des établissements publics médicaux;
-- c) les fonctions qui relèvent de la loi sur l'instruction publique, du 6 novembre 1940, et de la loi sur l'université, du 13 juin 2008;
+- c) les fonctions qui relèvent de la loi sur l’instruction publique, du 6 novembre 1940, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013;(40)
 - d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
 - e) les fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984.
 
@@ -125,7 +125,7 @@ Position
 
 4 63'991 66'799 69'802 72'943 76'226 79'654 83'239
 
-5 65'627 68'475 71'553 74'773 78'138 81'652 85'327
+65'627 68'475 71'553 74'773 78'138 81'652 85'327
 
 67'263 70'151 73'304 76'603 80'050 83'650 87'415
 
@@ -133,9 +133,9 @@ Position
 
 70'535 73'503 76'806 80'263 83'874 87'646 91'591
 
-72'171 75'179 78'557 82'093 85'786 89'644 93'679
+72'171 75'179 78'557 82'093 85'786 89'644 93'679 10 73'807 76'855 80'308 83'923 87'698 91'642 95'767
 
-73'807 76'855 80'308 83'923 87'698 91'642 95'767 11 75'443 78'531 82'059 85'753 89'610 93'640 97'855
+11 75'443 78'531 82'059 85'753 89'610 93'640 97'855
 
 12 76'061 79'164 82'720 86'444 90'332 94'394 98'643
 
@@ -271,16 +271,16 @@ Position
 
 21 150'375 157'132 164'209 171'599 179'321 187'394
 
-22 151'496 158'303 165'433 172'878 180'658 188'791
+151'496 158'303 165'433 172'878 180'658 188'791
 
 ### Classe
-
-Pos.
 
 | 1 à 3 et | 1'460 | 1'525 | 1'594 | 1'666 | 1'740 | 1'819 |
 |---|---|---|---|---|---|---|
 
-Augmentations 12 à 22 annuelles Pos. 3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
+Augmentations 12 à 22 annuelles
+
+3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
 
 Position
 
@@ -365,7 +365,7 @@ L'autorité d'engagement et de nomination est le Conseil d'Etat, respectivement,
 
 #### Art. 9(2) Cumul de fonctions <a id="art-9"></a>
 
-1 Lorsqu’un membre du personnel assume simultanément plusieurs fonctions, il reçoit un traitement unique, fixé d’entente entre les autorités ou organes d’engagement ou de nomination intéressés. Rémunérations complémentaires 2 En dehors du traitement fixé en conformité de la présente loi, aucun membre du personnel ne peut, pour des travaux spéciaux ou supplémentaires, toucher de remises, de casuels ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement. 3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (41)
+1 Lorsqu’un membre du personnel assume simultanément plusieurs fonctions, il reçoit un traitement unique, fixé d’entente entre les autorités ou organes d’engagement ou de nomination intéressés. Rémunérations complémentaires 2 En dehors du traitement fixé en conformité de la présente loi, aucun membre du personnel ne peut, pour des travaux spéciaux ou supplémentaires, toucher de remises, de casuels ou d’indemnités quelconques, sans que ceux-ci soient fixés par l’autorité ou l’organe de nomination ou d’engagement. 3 Les rémunérations complémentaires doivent être prévues au budget et figurer dans les états financiers de l'exercice écoulé. (42)
 
 #### Art. 10(2) Droit au traitement <a id="art-10"></a>
 
@@ -439,7 +439,7 @@ Les membres du personnel reçoivent une allocation de 500 F lors de la naissance
 
 Lors du décès de membres du personnel, leur conjoint ou partenaire enregistré survivant, leurs enfants mineurs ou, à défaut, toute personne qui constituait pour eux une charge légale complète de famille, reçoivent une allocation globale égale à 3 mois du dernier traitement du défunt, en sus de celui du mois courant.
 
-### Art. 23(40) Traitement doublé lors de la mise à la retraite <a id="art-23"></a>
+### Art. 23(41) Traitement doublé lors de la mise à la retraite <a id="art-23"></a>
 
 1 Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé. 2 Le dernier traitement des membres du personnel qui touchent une rente-pont AVS n’est pas doublé.
 
@@ -495,7 +495,7 @@ Reçoivent une indemnité fixée par un règlement du Conseil d’Etat :
 
 ainsi que les maîtresses et maîtres chargés de toute autre activité spéciale.
 
-### Titre V(2) Corps enseignant universitaire
+### Titre V(40) Corps enseignant universitaire et de la Haute école spécialisée de Suisse occidentale – Genève
 
 #### Art. 38(28) <a id="art-38"></a>
 
@@ -503,7 +503,11 @@ ainsi que les maîtresses et maîtres chargés de toute autre activité spécial
 
 1 L’université fixe dans le règlement sur le personnel le traitement du corps professoral et du corps des collaboratrices et collaborateurs de l’enseignement et de la recherche. 2 Le Conseil d’Etat fixe, en accord avec l’université et les établissements hospitaliers, les traitements des médecins qui exercent, outre leurs fonctions hospitalières, des fonctions universitaires. 3 L’université fixe, dans le règlement sur le personnel et selon l’importance des responsabilités assumées, les indemnités annuelles allouées aux doyennes et doyens et aux autres membres de la communauté universitaire qui assument des responsabilités particulières; nul ne peut cumuler 2 indemnités. 4 Le Conseil d’Etat peut autoriser, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, le rectorat à dépasser le traitement maximum pour la fonction afin de s’assurer ou de conserver la collaboration d’une professeure éminente ou d’un professeur éminent.
 
-### [Art. 40, 41](28)
+#### Art. 40(40) Compétences du Conseil d’Etat et de la Haute école spécialisée de Suisse occidentale – Genève <a id="art-40"></a>
+
+1 La Haute école spécialisée de Suisse occidentale – Genève fixe dans le règlement interne sur le personnel le traitement des enseignantes et enseignants et des collaboratrices et collaborateurs de l’enseignement et de la recherche. 2 La Haute école spécialisée de Suisse occidentale – Genève fixe, dans le règlement interne sur le personnel et selon l’importance des responsabilités assumées, les indemnités annuelles allouées aux membres du personnel qui assument des responsabilités particulières; nul ne peut cumuler 2 indemnités. 3 Le Conseil d’Etat peut autoriser, sur dérogation et dans l’intérêt de l’enseignement et de la recherche, le conseil de direction à dépasser le traitement maximum pour la fonction afin de s’assurer ou de conserver la collaboration d’une enseignante éminente ou d’un enseignant éminent.
+
+#### Art. 41(28) <a id="art-41"></a>
 
 ### Titre VI(2) Dispositions finales et transitoires
 
@@ -602,5 +606,6 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | 37. n.t. : 16/1 | 18.03.2011 | 17.05.2011 |
 | 38. n.t. : 24/1 | 23.06.2011 | 01.07.2011 |
 | 39. a. : 14A, 46/4 | 14.09.2012 | 23.03.2013 |
-| 40. n.t. : 23 | 03.10.2013 | 01.01.2014 |
-| 41. n.t. : 9/3 | 04.10.2013 | 01.01.2014 |
+| 40. n. : 40; n.t. : 1/1c, titre V | 29.08.2013 | 01.04.2014 |
+| 41. n.t. : 23 | 03.10.2013 | 01.01.2014 |
+| 42. n.t. : 9/3 | 04.10.2013 | 01.01.2014 |
