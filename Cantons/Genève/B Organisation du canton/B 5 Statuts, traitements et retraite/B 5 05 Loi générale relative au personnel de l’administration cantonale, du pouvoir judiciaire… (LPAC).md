@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2012-01-01"
+version_date: "2014-04-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -38,6 +38,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 - a) sur l’instruction publique, du 6 novembre 1940;
 - b) sur l’université, du 13 juin 2008, en tant qu’elles ne sont pas exercées par des membres du corps administratif et technique,
+- c) sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013, en tant qu’elles ne sont pas exercées par des membres du corps administratif et technique,(23)
 
 font l’objet d’une réglementation particulière.
 
@@ -284,3 +285,4 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du t
 | 20. a. : 2C | 28.11.2010 | 01.01.2011 |
 | 21. n.t. : rectification selon 7C/1, B 2 05 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) | 01.01.2011 | 01.01.2011 |
 | 22. n. : 1/1g | 18.03.2011 | 01.01.2012 |
+| 23. n. : 1/2c | 29.08.2013 | 01.04.2014 |
