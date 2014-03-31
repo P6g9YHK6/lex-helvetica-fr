@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2014-01-01"
+version_date: "2014-04-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -43,11 +43,11 @@ Le Grand Conseil a notamment les compétences suivantes :
 - e) se prononcer, après avoir entendu le préavis du Conseil d’Etat, sur toute demande d’établissement dans le canton de corporation, soit congrégation;
 - f) proposer, accepter ou rejeter les conventions intercantonales et les traités, dans les limites tracées par la constitution fédérale; (47)
 - g) voter les impôts;
-- h) accorder les autorisations d'engager les charges de fonctionnement et les dépenses d'investissement ainsi que les autorisations d'aliéner le patrimoine administratif. L'article 98 de la constitution est réservé;(109)
-- i) approuver les états financiers individuels et consolidés de l'Etat ainsi que les états financiers et les rapports de gestion des entités du périmètre de consolidation; (109)
+- h) accorder les autorisations d'engager les charges de fonctionnement et les dépenses d'investissement ainsi que les autorisations d'aliéner le patrimoine administratif. L'article 98 de la constitution est réservé;(110)
+- i) approuver les états financiers individuels et consolidés de l'Etat ainsi que les états financiers et les rapports de gestion des entités du périmètre de consolidation; (110)
 - j) statuer par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution;
 - k) créer ou dissoudre des fondations de droit public;
-- l) élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales, ainsi que, aux conditions fixées par les lois qui les instituent, les membres des commissions officielles et le préposé cantonal à la protection des données et à la transparence ainsi que le préposé adjoint;(108)
+- l) élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales, ainsi que, aux conditions fixées par les lois qui les instituent, les membres des commissions officielles et le préposé cantonal à la protection des données et à la transparence ainsi que le préposé adjoint;(109)
 - m) recevoir le serment des conseillers d’Etat, des magistrats du pouvoir judiciaire et de ceux de la Cour des comptes; (58)
 - n) approuver la création et la dissolution des organismes de coopération transfrontalière, ainsi que leurs statuts et la modification de ceux-ci; (97)
 - o) se prononcer sur les pétitions;
@@ -546,7 +546,7 @@ Le Conseil d’Etat a notamment les compétences suivantes :
 Le Conseil d’Etat présente au Grand Conseil :
 
 - a) dans les six mois suivant sa prestation de serment, son programme de législature assorti d’un plan financier quadriennal;
-- b) chaque année : 1° le projet de budget pour l'année suivante, au plus tard le 15 septembre, 2° les données actualisées du plan financier quadriennal, au plus tard le 15 septembre, 3° les états financiers individuels et consolidés ainsi que le rapport de gestion pour l'année précédente, au plus tard le 31 mars de l'année suivante, 4° les projets de loi relatifs à l'approbation des états financiers et des rapports de gestion des entités du périmètre de consolidation de l'année précédente, au plus tard le 30 avril de l'année suivante.(109)
+- b) chaque année : 1° le projet de budget pour l'année suivante, au plus tard le 15 septembre, 2° les données actualisées du plan financier quadriennal, au plus tard le 15 septembre, 3° les états financiers individuels et consolidés ainsi que le rapport de gestion pour l'année précédente, au plus tard le 31 mars de l'année suivante, 4° les projets de loi relatifs à l'approbation des états financiers et des rapports de gestion des entités du périmètre de consolidation de l'année précédente, au plus tard le 30 avril de l'année suivante.(110)
 
 ### Art. 67 Soumission préalable <a id="art-67"></a>
 
@@ -554,7 +554,7 @@ Avant que le Grand Conseil en ait été formellement saisi, le Conseil d’Etat 
 
 - a) le projet de budget;
 - b) les comptes d’Etat;
-- c) les états financiers et les rapports de gestion des entités du périmètre de consolidation. (109)
+- c) les états financiers et les rapports de gestion des entités du périmètre de consolidation. (110)
 
 ### Art. 68(65) <a id="art-68"></a>
 
@@ -803,7 +803,7 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 107A(19) Cas particuliers <a id="art-107a"></a>
 
-1 Pour l’élection du bureau, les articles 106 et 107 ne sont pas applicables. (98) 2 Il en va de même de l’élection du préposé cantonal à la protection des données et à la transparence et du préposé adjoint. (108) 3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.(108)
+1 Pour l’élection du bureau, les articles 106 et 107 ne sont pas applicables. (98) 2 Il en va de même de l’élection du préposé cantonal à la protection des données et à la transparence et du préposé adjoint. (109) 3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.(109)
 
 #### Art. 108(19) Renvoi d’une élection <a id="art-108"></a>
 
@@ -837,7 +837,7 @@ Dans le cas de l’annulation du scrutin, il est procédé à un nouveau scrutin
 
 1 Est élu celui qui, au premier tour, obtient la majorité absolue des suffrages valables. Le deuxième tour a lieu à la majorité relative. 2 Les bulletins blancs et les bulletins nuls ne comptent pas dans le calcul de cette majorité. 3 Si le nombre de candidats ayant obtenu la majorité absolue dépasse celui des sièges à pourvoir, sont élus ceux qui ont obtenu le plus de voix. 4 Si le scrutin doit pourvoir à des offices différents, la majorité absolue est calculée séparément. Election tacite 5 Les candidats sont élus tacitement si leur nombre est égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil. (19)
 
-#### Art. 115A(108) Election du préposé cantonal à la protection des données et à la transparence et du préposé adjoint <a id="art-115a"></a>
+#### Art. 115A(109) Election du préposé cantonal à la protection des données et à la transparence et du préposé adjoint <a id="art-115a"></a>
 
 1 Les fonctions de préposé cantonal à la protection des données et à la transparence et de préposé adjoint font l’objet de deux élections distinctes. 2 Est élu le candidat proposé par le Conseil d’Etat qui obtient la majorité des suffrages exprimés, les bulletins blancs et nuls étant comptés dans le calcul de cette majorité. 3 Si le candidat n’obtient pas la majorité prévue à l’alinéa précédent, le Conseil d’Etat présente une nouvelle candidature.
 
@@ -894,7 +894,7 @@ L’initiative législative approuvée par le Grand Conseil est une loi ordinair
 
 Sans contreprojet L’initiative refusée par le Grand Conseil sans contreprojet est soumise à la votation populaire.
 
-##### Art. 123A(107) Avec contreprojet <a id="art-123a"></a>
+##### Art. 123A(108) Avec contreprojet <a id="art-123a"></a>
 
 1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une commission chargée de préparer un contreprojet formulé. 2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 24 mois après la constatation de l’aboutissement de l’initiative. 3 Le refus du contreprojet ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 2 a pour effet que l’initiative est soumise à la votation populaire sans contreprojet.
 
@@ -916,7 +916,7 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 1 Les auteurs d’un projet de loi peuvent en tout temps le retirer. 2 Le projet de loi peut toutefois être repris immédiatement, dans l’état où il se trouve, par la commission ou par un député.
 
-#### [Art. 128, 129](109)
+#### [Art. 128, 129](110)
 
 ##### Art. 130(54) <a id="art-130"></a>
 
@@ -1004,7 +1004,7 @@ La proposition de motion est inscrite à l’ordre du jour de la première sessi
 
 #### Art. 147(65) Procédure applicable à une motion (52) <a id="art-147"></a>
 
-A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil vote l'acceptation ou le rejet de la proposition de motion, à moins qu’il ne décide de la renvoyer encommission.
+A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil vote l'acceptation ou le rejet de la proposition de motion, à moins qu’il ne décide de la renvoyer en commission.
 
 #### Art. 148 Conseil d’Etat <a id="art-148"></a>
 
@@ -1133,7 +1133,7 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 
 ### Chapitre XIII Rapports divers
 
-#### Art. 173(109) Définition <a id="art-173"></a>
+#### Art. 173(110) Définition <a id="art-173"></a>
 
 1 Les rapports divers sont les documents remis au Grand Conseil par le Conseil d’Etat ou des commissions en application d’articles légaux ou réglementaires. 2 Il s’agit notamment des rapports sur :
 
@@ -1146,7 +1146,7 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 - g) l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968;
 - h) l'activité de la commission consultative de la diversité biologique.
 
-#### Art. 173A(109) Programme de législature <a id="art-173a"></a>
+#### Art. 173A(110) Programme de législature <a id="art-173a"></a>
 
 Dans le délai prescrit par l'article 66, le Conseil d'Etat présente au Grand Conseil le programme de législature prévu par la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993. En fin de législature, il présente un rapport sur sa réalisation.
 
@@ -1396,7 +1396,7 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 #### Section 4 Commission des finances
 
-##### Art. 201(109) Composition et attributions <a id="art-201"></a>
+##### Art. 201(110) Composition et attributions <a id="art-201"></a>
 
 1 Dès le début de la législature, le Grand Conseil nomme une commission de 15 membres chargée d'examiner les objets que le Grand Conseil décide de lui renvoyer, touchant aux domaines de la gestion financière de l'Etat, du contrôle et de la surveillance. Elle examine en particulier :
 
@@ -1561,7 +1561,7 @@ Dès le début de la législature, le Grand Conseil nomme une commission de 15 m
 
 ##### Art. 223 Composition et attributions <a id="art-223"></a>
 
-1 Dès le début de la législature, le Grand Conseil nomme une commission des travaux comprenant 15 membres. 2 La commission des travaux examine les objets qui lui sont renvoyés par le Grand Conseil dans le cadre de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, ou portant sur des investissements financés ou subventionnés par l’Etat.(109) 3 Le Grand Conseil délègue par ailleurs à la commission des travaux la compétence de statuer sur les demandes de crédits supplémentaires en matière d'investissements qui portent sur un montant inférieur au seuil de matérialité fixé dans la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.(109)
+1 Dès le début de la législature, le Grand Conseil nomme une commission des travaux comprenant 15 membres. 2 La commission des travaux examine les objets qui lui sont renvoyés par le Grand Conseil dans le cadre de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, ou portant sur des investissements financés ou subventionnés par l’Etat.(110) 3 Le Grand Conseil délègue par ailleurs à la commission des travaux la compétence de statuer sur les demandes de crédits supplémentaires en matière d'investissements qui portent sur un montant inférieur au seuil de matérialité fixé dans la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.(110)
 
 ##### Section 16(15) Commission des droits politiques et du règlement du Grand Conseil
 
@@ -1643,7 +1643,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 ###### Art. 230C(28) Composition et attributions <a id="art-230c"></a>
 
-1 Dès le début de la législature, le Grand Conseil nomme une commission de l’enseignement supérieur composée de 15 membres. 2 Cette commission examine les objets que le Grand Conseil décide de lui envoyer notamment dans le domaine de la formation de niveau universitaire et des hautes écoles en général, en particulier le projet de loi ratifiant la convention d’objectifs entre l’Etat et l’université.(75) 3 Elle est consultée préalablement par le Conseil d’Etat dans le cadre des négociations de la convention d’objectifs entre l’Etat et l’université. (75) 4 Cette commission désigne parmi ses membres les 7 députés appelés à siéger au sein de la commission interparlementaire chargée du contrôle des Hautes écoles spécialisées de Suisse occidentale.(75)
+1 Dès le début de la législature, le Grand Conseil nomme une commission de l’enseignement supérieur composée de 15 membres. 2 Cette commission examine les objets que le Grand Conseil décide de lui envoyer notamment dans le domaine de la formation de niveau universitaire et des hautes écoles en général, en particulier le projet de loi ratifiant la convention d’objectifs entre l’Etat et l’université et celui ratifiant le contrat de prestations entre l’Etat et la Haute école spécialisée de Suisse occidentale – Genève.(107) 3 Elle est consultée préalablement par le Conseil d’Etat dans le cadre des négociations de la convention d’objectifs entre l’Etat et l’université et du contrat de prestations entre l’Etat et la Haute école spécialisée de Suisse occidentale – Genève.(107) 4 Cette commission désigne parmi ses membres les 7 députés appelés à siéger au sein de la commission interparlementaire chargée du contrôle des Hautes écoles spécialisées de Suisse occidentale.(75)
 
 ##### Section 21(35) Commission des Droits de l’Homme (droits de la personne)
 
@@ -1921,8 +1921,10 @@ Modifications :
 
 106\. n. : (d. : 97/3-6 >> 97/4-7) 97/3 28.06.2013 05.10.2013
 
-107\. n.t. : rectification selon 216A/3a, B 1 01 (123A) 20.09.2013 20.09.2013
+107\. n.t. : 230C/2, 230C/3 29.08.2013 01.04.2014
 
-108\. n. : (d. : 107A/2 >> 107A/3) 107A/2, 115A; 20.09.2013 16.11.2013 n.t. : 2/l
+108\. n.t. : rectification selon 216A/3a, B 1 01 (123A) 20.09.2013 20.09.2013
 
-109\. n.t. : 2/h, 2/i, 66/b, 67/c, 173, 173A, 201, 223/2, 223/3; 04.10.2013 01.01.2014 a. : 67/d, 95/1a ch. 16, 128, 129
+109\. n. : (d. : 107A/2 >> 107A/3) 107A/2, 115A; 20.09.2013 16.11.2013 n.t. : 2/l
+
+110\. n.t. : 2/h, 2/i, 66/b, 67/c, 173, 173A, 201, 223/2, 223/3; 04.10.2013 01.01.2014 a. : 67/d, 95/1a ch. 16, 128, 129
