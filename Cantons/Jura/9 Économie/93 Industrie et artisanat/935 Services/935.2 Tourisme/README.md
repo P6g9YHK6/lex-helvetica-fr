@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [935.211](935.211%20Loi%20sur%20le%20tourisme%20%28LTour%29.md) | Loi sur le tourisme | LTour | 1999-01-01 | 1999-01-01 |
+| [935.211](935.211%20Loi%20sur%20le%20tourisme%20%28LTour%29.md) | Loi sur le tourisme | LTour | 1999-01-01 | 2014-04-01 |
 | [935.211.1](935.211.1%20Ordonnance%20sur%20l%E2%80%99encouragement%20du%20tourisme%20%28OTour%29.md) | Ordonnance sur l’encouragement du tourisme | OTour | 1982-01-01 | 1982-01-01 |
 | [935.211.11](935.211.11%20Arr%C3%AAt%C3%A9%20fixant%20les%20lignes%20directrices%20de%20la%20politique%20du%20tourisme%202005-2010.md) | Arrêté fixant les lignes directrices de la politique du tourisme 2005-2010 |  | 2006-01-31 | 2006-01-31 |
 | [935.211.5](935.211.5%20Arr%C3%AAt%C3%A9%20relatif%20au%20financement%20de%20la%20F%C3%A9d%C3%A9ration%20du%20tourisme%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura.md) | Arrêté relatif au financement de la Fédération du tourisme de la République et Canton du Jura |  | 1993-10-20 | 1993-10-20 |
