@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.232.141.1](0.232.141.1%20Trait%C3%A9%20de%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20brevets%20%28PCT%29.md) | Traité de coopération du 19 juin 1970 en matière de brevets (PCT) | PCT | 1978-01-24 | 2011-06-23 ([RO 2011 3545](https://fedlex.data.admin.ch/eli/oc/2011/481)) |
+| [0.232.141.1](0.232.141.1%20Trait%C3%A9%20de%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20brevets%20%28PCT%29.md) | Traité de coopération du 19 juin 1970 en matière de brevets (PCT) | PCT | 1978-01-24 | 2014-04-07 ([RO 2014 967](https://fedlex.data.admin.ch/eli/oc/2014/216)) |
 | [0.232.141.11](0.232.141.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20Trait%C3%A9%20de%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20brevets%20%281970%29.md) | Règlement d'exécution du 19 juin 1970 du Traité de coopération en matière de brevets |  | 1978-01-24 | 2013-01-01 ([RO 2013 823](https://fedlex.data.admin.ch/eli/oc/2013/171)) |
 | [0.232.141.2](0.232.141.2%20Trait%C3%A9%20sur%20le%20droit%20des%20brevets%20%282000%29.md) | Traité du 1<sup>er</sup> juin 2000 sur le droit des brevets |  | 2008-07-01 | 2013-06-27 ([RO 2013 2293](https://fedlex.data.admin.ch/eli/oc/2013/477)) |
 | [0.232.141.21](0.232.141.21%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20trait%C3%A9%20sur%20le%20droit%20des%20brevets%20%282000%29.md) | Règlement d'exécution du 1<sup>er</sup> juin 2000 du traité sur le droit des brevets |  | 2008-07-01 | 2008-07-01 ([RO 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
