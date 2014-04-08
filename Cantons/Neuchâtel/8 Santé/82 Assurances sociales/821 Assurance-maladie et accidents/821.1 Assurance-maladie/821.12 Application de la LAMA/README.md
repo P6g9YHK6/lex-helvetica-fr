@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
+![Actes: 69](https://img.shields.io/badge/Actes-69-A3261F)
 
 ## Actes
 
@@ -70,7 +70,6 @@
 | [821.127.101](821.127.101%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%206%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant N° 6 à la convention neuchâteloise d'hospitalisation |  | 1997-01-01 | 2013-08-01 |
 | [821.127.102](821.127.102%20Arr%C3%AAt%C3%A9%20approuvant%20l%27avenant%20N%C2%B0%208%20%C3%A0%20la%20convention%20neuch%C3%A2teloise%20d%27hospitalisation.md) | Arrêté approuvant l'avenant N° 8 à la convention neuchâteloise d'hospitalisation |  | 1997-01-01 | 2013-08-01 |
 | [821.127.25](821.127.25%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20relative%20aux%20h%C3%A9modialyses%2C%20dialyses%20p%C3%A9riton%C3%A9ales%E2%80%A6.md) | Arrêté approuvant la convention tarifaire relative aux hémodialyses, dialyses péritonéales et transplantations rénales |  | 1991-01-01 | 2013-08-01 |
-| [821.127.26](821.127.26%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20neuch%C3%A2teloise%20sur%20les%20transports%20ambulanciers.md) | Arrêté approuvant la convention neuchâteloise sur les transports ambulanciers |  | 2003-01-22 | 2003-01-22 |
 | [821.128](821.128%20Arr%C3%AAt%C3%A9%20fixant%20la%20proc%C3%A9dure%20d%27autorisation%20des%20hospitalisations%20hors%20canton%20%28art.%2041%2C%20al.%203%2C%20LAMal%29.md) | Arrêté fixant la procédure d'autorisation des hospitalisations hors canton (art. 41, al. 3, LAMal) |  | 1994-11-16 | 2011-01-01 |
 | [821.128.01](821.128.01%20Arr%C3%AAt%C3%A9%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20sis%20en%20dehors%20du%20canton%20de%20Neuch%C3%A2tel.md) | Arrêté fixant la liste des hôpitaux sis en dehors du canton de Neuchâtel |  | 1998-08-12 | 2013-08-01 |
 | [821.128.13](821.128.13%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20intercantonale%20d%27hospitalisation%20hors%20canton%20conclue%E2%80%A6.md) | Arrêté approuvant la convention intercantonale d'hospitalisation hors canton conclue entre les cantons de Fribourg, Genève, Jura, Neuchâtel, Tessin, Valais et Vaud |  | 2001-11-07 | 2001-11-07 |
