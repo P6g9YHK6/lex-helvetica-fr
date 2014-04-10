@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -18,5 +18,6 @@
 | [411.3](411.3%20Loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28LES%29.md) | Loi sur l'enseignement spécialisé | LES | 2001-06-01 | 2011-01-01 |
 | [411.300](411.300%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28OLES%29.md) | Règlement d'exécution de la loi sur l'enseignement spécialisé | OLES | 2001-06-01 | 2008-11-07 |
 | [411.35](411.35%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée |  | 2009-04-01 | 2009-04-01 |
+| [411.350](411.350%20Arr%C3%AAt%C3%A9%20concernant%20la%20limitation%20provisoire%20de%20la%20reconnaissance%20par%20le%20Service%20cantonal%E2%80%A6.md) | Arrêté concernant la limitation provisoire de la reconnaissance par le Service cantonal de la jeunesse de nouveaux prestataires pour fournir des mesures pédago-thérapeutiques en logopédie envers des enfants et des jeunes de la naissance à l'âge de 20 ans révolus |  | 2014-04-11 | 2014-04-11 |
 | [411.4](411.4%20Accord%20intercantonal%20sur%20l%27harmonisation%20de%20la%20scolarit%C3%A9%20obligatoire%20%28Concordat%20HarmoS%29.md) | Accord intercantonal sur l'harmonisation de la scolarité obligatoire | Concordat HarmoS | 2008-10-01 | 2008-10-01 |
 | [411.5](411.5%20Convention%20scolaire%20romande.md) | Convention scolaire romande |  | 2008-10-01 | 2009-08-01 |
