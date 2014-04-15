@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -24,6 +24,9 @@
 | [E 4 55.06](E%204%2055.06%20R%C3%A8glement%20sur%20l%27ex%C3%A9cution%20d%27une%20phase%20du%20r%C3%A9gime%20de%20fin%20de%20peine%20sous%20forme%20des%20arr%C3%AAts%E2%80%A6%20%28REFPAD%29.md) | Règlement sur l'exécution d'une phase du régime de fin de peine sous forme des arrêts domiciliaires | REFPAD | 1999-09-01 | 1999-09-01 |
 | [E 4 55.08](E%204%2055.08%20R%C3%A8glement%20sur%20l%E2%80%99ex%C3%A9cution%20des%20courtes%20peines%20privatives%20de%20libert%C3%A9%20sous%20forme%20des%20arr%C3%AAts%E2%80%A6%20%28RECPAD%29.md) | Règlement sur l’exécution des courtes peines privatives de liberté sous forme des arrêts domiciliaires | RECPAD | 2003-01-01 | 2011-01-01 |
 | [E 4 55.12](E%204%2055.12%20R%C3%A8glement%20concernant%20l%27octroi%20d%27autorisations%20de%20sortie%20aux%20personnes%20condamn%C3%A9es%20adultes%E2%80%A6%20%28RASPC%29.md) | Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées adultes, primaires et récidivistes | RASPC | 2005-11-24 | 2005-11-24 |
+| [E 4 55.15](E%204%2055.15%20R%C3%A8glement%20concernant%20l%27octroi%20d%27autorisations%20de%20sortie%20aux%20personnes%20condamn%C3%A9es%20adultes%E2%80%A6%20%28RASPCA%29.md) | Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées adultes et jeunes adultes | RASPCA | 2014-04-16 | 2014-04-16 |
 | [E 4 58](E%204%2058%20Concordat%20sur%20l%27ex%C3%A9cution%20de%20la%20d%C3%A9tention%20p%C3%A9nale%20des%20personnes%E2%80%A6%20%28et%20partiellement%20du%20Tessin%2C%20CEDPM%29.md) | Concordat sur l'exécution de la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin) | CEDPM | 2007-01-01 | 2007-01-01 |
 | [E 4 58.0](E%204%2058.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%E2%80%A6%20%28et%20partiellement%20du%20Tessin%2C%20L-CEDPM%29.md) | Loi autorisant le Conseil d'Etat à adhérer au concordat sur l'exécution de la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin) | L-CEDPM | 2007-01-01 | 2012-09-03 |
+| [E 4 58.03](E%204%2058.03%20R%C3%A8glement%20sur%20le%20droit%20disciplinaire%20applicable%20aux%20personnes%20d%C3%A9tenues%20p%C3%A9nalement%20ou%20plac%C3%A9es%E2%80%A6%20%28RDDPDM%29.md) | Règlement sur le droit disciplinaire applicable aux personnes détenues pénalement ou placées dans des établissements fermés pour mineurs | RDDPDM | 2014-04-16 | 2014-04-16 |
+| [E 4 58.05](E%204%2058.05%20R%C3%A8glement%20concernant%20l%E2%80%99octroi%20d%E2%80%99autorisations%20de%20sortie%20aux%20personnes%20condamn%C3%A9es%20mineures%20%28RASPCM%29.md) | Règlement concernant l’octroi d’autorisations de sortie aux personnes condamnées mineures | RASPCM | 2014-04-16 | 2014-04-16 |
 | [E 4 70](E%204%2070%20Loi%20sur%20la%20cr%C3%A9ation%20d%E2%80%99un%20fonds%20destin%C3%A9%20%C3%A0%20la%20lutte%20contre%20la%20drogue%20et%20%C3%A0%20la%20pr%C3%A9vention%E2%80%A6%20%28LFLD%29.md) | Loi sur la création d’un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie | LFLD | 1999-11-20 | 2013-08-31 |
