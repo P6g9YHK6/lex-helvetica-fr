@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [190.11](190.11%20Loi%20sur%20les%20communes%20%28LCom%29.md) | Loi sur les communes | LCom | 2005-01-01 | 2013-01-01 |
 | [190.111](190.111%20D%C3%A9cret%20sur%20les%20communes.md) | Décret sur les communes |  | 1979-01-01 | 2011-01-01 |
-| [190.12](190.12%20Ordonnance%20relative%20%C3%A0%20la%20repr%C3%A9sentativit%C3%A9%20des%20nouvelles%20communes%20fusionn%C3%A9es%20dans%20les%20syndicats%E2%80%A6.md) | Ordonnance relative à la représentativité des nouvelles communes fusionnées dans les syndicats des communes |  | 2012-12-18 | 2012-12-18 |
 | [190.21](190.21%20D%C3%A9cret%20concernant%20la%20rectification%20des%20limites%20communales.md) | Décret concernant la rectification des limites communales |  | 1979-01-01 | 1979-01-01 |
 | [190.211](190.211%20Ordonnance%20concernant%20la%20rectification%20et%20l%E2%80%99abornement%20des%20limites%20communales.md) | Ordonnance concernant la rectification et l’abornement des limites communales |  | 1979-01-01 | 1979-01-01 |
 | [190.31](190.31%20D%C3%A9cret%20sur%20la%20fusion%20de%20communes.md) | Décret sur la fusion de communes |  | 2005-01-01 | 2011-12-06 |
