@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2014-02-15"
+version_date: "2014-04-26"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -370,7 +370,7 @@ Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux ter
 - g) établit le rapport annuel de gestion du pouvoir judiciaire et le transmet au Conseil d’Etat et au Grand Conseil;
 - h) valide l’élection du président et du vice-président des tribunaux ainsi que celle des premiers procureurs, puis en communique le résultat au Conseil d’Etat et au Grand Conseil;
 - i) approuve les règlements des juridictions;
-- j) édite les règlements nécessaires à l’exercice des compétences du pouvoir judiciaire, notamment en matière de personnel;
+- j) édicte les règlements nécessaires à l’exercice des compétences du pouvoir judiciaire, notamment en matière de personnel;
 - k) convient, sur demande des juridictions, d’une activité et d’une rémunération garanties pour tout ou partie des juges suppléants et des juges assesseurs. (14)
 
 2 En outre, la commission de gestion :
@@ -474,7 +474,7 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 #### Art. 56 Procédure <a id="art-56"></a>
 
-1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité et de l’économie (18). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité et de l’économie (19). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
 ### Titre VI Levée du secret de fonction
 
@@ -561,7 +561,7 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 
-- a) d’un représentant du département de la sécurité et de l’économie (18), désigné par le Conseil d’Etat;
+- a) d’un représentant du département de la sécurité et de l’économie (19), désigné par le Conseil d’Etat;
 - b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 - c) de 4 médiateurs, désignés par le Conseil d’Etat.
 
@@ -741,7 +741,7 @@ Le Tribunal des baux et loyers siège dans la composition d’un juge, qui le pr
 
 ##### Art. 91 Dotation <a id="art-91"></a>
 
-1 Le Tribunal pénal est doté de 17 postes de juge titulaire. 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal. 3 10 juges assesseurs sont rattachés au Tribunal criminel.
+1 Le Tribunal pénal est doté de 20 postes de juge titulaire.(18) 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal. 3 10 juges assesseurs sont rattachés au Tribunal criminel.
 
 ##### Art. 92 Allocation des postes <a id="art-92"></a>
 
@@ -890,7 +890,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 ##### Art. 117 Dotation <a id="art-117"></a>
 
-1 La Cour de justice est dotée de 32 postes de juge titulaire. (8) 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice. 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers. 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février 2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des prud’hommes pendant 3 ans au moins.(3) 5 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16 décembre 2005, sont rattachés à la chambre de surveillance.(11) 6 22 juges assesseurs, dont 6 médecins et 6 spécialistes de l’éducation, sont rattachés à la chambre pénale d’appel et de révision. 7 20 juges assesseurs, représentants paritairement les partenaires sociaux, sont rattachés à la chambre des assurances sociales. Ils doivent bénéficier d’une formation spécifique sur les questions juridiques et d’assurances sociales, dont les modalités sont fixées dans un règlement.(11)
+1 La Cour de justice est dotée de 33 postes de juge titulaire. (18) 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice. 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers. 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février 2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des prud’hommes pendant 3 ans au moins.(3) 5 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16 décembre 2005, sont rattachés à la chambre de surveillance.(11) 6 22 juges assesseurs, dont 6 médecins et 6 spécialistes de l’éducation, sont rattachés à la chambre pénale d’appel et de révision. 7 20 juges assesseurs, représentants paritairement les partenaires sociaux, sont rattachés à la chambre des assurances sociales. Ils doivent bénéficier d’une formation spécifique sur les questions juridiques et d’assurances sociales, dont les modalités sont fixées dans un règlement.(11)
 
 ##### Art. 118 Allocation des postes et répartition des juges(11) <a id="art-118"></a>
 
@@ -1194,4 +1194,6 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 
 17\. n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22; a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 
-18\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 15.02.2014 15.02.2014
+18\. n.t. : 91/1, 117/1 14.02.2014 26.04.2014
+
+19\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 15.02.2014 15.02.2014
