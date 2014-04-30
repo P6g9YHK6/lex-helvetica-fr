@@ -3,8 +3,8 @@ sr: "455"
 title: "Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)"
 short: "LPA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20131001/fr"
-version_date: "2013-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20140501/fr"
+version_date: "2014-05-01"
 type: "Loi fédérale"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPA)
 
-du 16 décembre 2005 (Etat le 1<sup>er</sup> octobre 2013)
+du 16 décembre 2005 (Etat le 1<sup>er</sup> mai 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -240,11 +240,25 @@ Les expériences qui peuvent causer aux animaux des douleurs, des maux ou des do
 
 #### Art. 20a[^art_20a-1] <a id="art-20a"></a>
 
-[^art_20a-1]: Pas encore en vigueur.  
+Information du public
 
-#### Section 6a[^section_6a25-1]
+<sup>1</sup> A l’issue de toute expérience sur des animaux, l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^art_20a-2] publie les informations suivantes:
 
-[^section_6a25-1]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+- a. le titre de l’expérience et le domaine concerné;
+- b. le but de l’expérience;
+- c. le nombre d’animaux de chaque espèce utilisés;
+- d. la gravité de la contrainte imposée aux animaux.
+
+<sup>2</sup> Le Conseil fédéral peut prévoir la publication d’autres informations, à moins que des intérêts privés ou publics prépondérants dignes de protection s’y opposent.
+
+<sup>3</sup> Il règle les modalités, notamment le degré de précision des informations que doivent fournir les personnes responsables de l’expérience. Ce faisant, il tient compte des intérêts privés ou publics prépondérants dignes de protection.
+
+[^art_20a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2012 6279, 2013 3707; FF 2011 6505). 
+[^art_20a-2]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte. 
+
+#### Section 6a[^section_6a26-1]
+
+[^section_6a26-1]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
 
 #### Système d’information dans le domaine de l’expérimentation animale
 
@@ -255,7 +269,8 @@ Les expériences qui peuvent causer aux animaux des douleurs, des maux ou des do
 <sup>2</sup> Le système d’information contient les données personnelles suivantes:
 
 - a. données sur les poursuites et les sanctions administratives et pénales;
-- b. données sur les autorisations et sur la surveillance des expériences sur les animaux; c. données sur les autorisations d’exploiter un établissement qui détient des animaux destinés à l’expérimentation, qui les élève ou qui en fait le commerce et sur la surveillance de ces établissements;
+- b. données sur les autorisations et sur la surveillance des expériences sur les animaux;
+- c. données sur les autorisations d’exploiter un établissement qui détient des animaux destinés à l’expérimentation, qui les élève ou qui en fait le commerce et sur la surveillance de ces établissements;
 - d. données sur les annonces des lignées ou des souches animales présentant un phénotype invalidant;
 - e. données relatives à la formation de base, à la formation qualifiante et à la formation continue;
 - f. données nécessaires à la publication de la statistique annuelle de l’expérimentation animale;
@@ -265,7 +280,7 @@ Les expériences qui peuvent causer aux animaux des douleurs, des maux ou des do
 
 <sup>1</sup> Les personnes suivantes peuvent traiter des données personnelles, y compris des données sensibles et des profils de la personnalité, et accéder à ces données en ligne, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales:
 
-- a. les collaborateurs de l’Office vétérinaire fédéral (OVF) qui assument des tâches dans le cadre de la haute surveillance;
+- a. les collaborateurs de l’OSAV qui assument des tâches dans le cadre de la haute surveillance;
 - b. les collaborateurs des autorités cantonales chargées d’établir les autorisations, dans leur domaine de compétence;
 - c. les membres des commissions cantonales pour les expériences sur les animaux, dans leur domaine de compétence;
 - d. les collaborateurs des instituts, des laboratoires et des établissements qui détiennent des animaux destinés à l’expérimentation, les élèvent ou en font le commerce, dans leur domaine de compétence.
@@ -314,11 +329,12 @@ Le Conseil fédéral règle:
 
 <sup>1</sup> L’autorité compétente peut interdire pour une durée déterminée ou indéterminée la détention, le commerce ou l’élevage d’animaux, ou l’exercice d’une activité professionnelle impliquant l’utilisation d’animaux:
 
-- a. aux personnes qui ont été sanctionnées pour avoir enfreint à plusieurs reprises ou de manière grave des dispositions de la présente loi, des dispositions d’exécution ou des décisions d’application; b. aux personnes qui, pour d’autres raisons, sont incapables de détenir ou d’élever des animaux.
+- a. aux personnes qui ont été sanctionnées pour avoir enfreint à plusieurs reprises ou de manière grave des dispositions de la présente loi, des dispositions d’exécution ou des décisions d’application;
+- b. aux personnes qui, pour d’autres raisons, sont incapables de détenir ou d’élever des animaux.
 
 <sup>2</sup> L’interdiction prononcée par un canton en vertu de l’al. 1 est applicable sur tout le territoire suisse.
 
-<sup>3</sup> L’OVF tient un registre des interdictions qui ont été prononcées. Ce registre peut être consulté par les services cantonaux spécialisés visés à l’art. 33 pour l’accomplissement de leurs tâches légales.[^art_23-1]
+<sup>3</sup> L’OSAV tient un registre des interdictions qui ont été prononcées. Ce registre peut être consulté par les services cantonaux spécialisés visés à l’art. 33 pour l’accomplissement de leurs tâches légales.[^art_23-1]
 
 <sup>4</sup> Le Conseil fédéral peut conclure des traités internationaux d’échange d’informations sur les interdictions prononcées. Il peut prévoir que les interdictions prononcées à l’étranger sont applicables sur le territoire suisse.[^art_23-2]
 
@@ -342,9 +358,9 @@ Le Conseil fédéral règle:
 
 Droit de recours des autorités
 
-<sup>1</sup> L’OVF a qualité pour recourir contre les décisions des autorités cantonales relatives à l’expérimentation animale en utilisant les voies de recours du droit cantonal et du droit fédéral.
+<sup>1</sup> L’OSAV a qualité pour recourir contre les décisions des autorités cantonales relatives à l’expérimentation animale en utilisant les voies de recours du droit cantonal et du droit fédéral.
 
-<sup>2</sup> Les autorités cantonales notifient immédiatement leurs décisions à l’OVF.
+<sup>2</sup> Les autorités cantonales notifient immédiatement leurs décisions à l’OSAV.
 
 [^art_25-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
 
@@ -369,8 +385,6 @@ Droit de recours des autorités
 
 Infractions en matière de circulation d’animaux et de produits d’origine animale
 
-<sup>1</sup> …
-
 <sup>2</sup> Quiconque, intentionnellement, contrevient à l’art. 14 soumettant à certaines conditions, limitant ou interdisant la circulation d’animaux ou de produits d’origine animale est puni d’une amende de 20 000 francs au plus. La tentative, la complicité et l’instigation sont punissables. Si l’auteur agit par négligence, il est puni de l’amende.
 
 [^art_27-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a. 
@@ -380,7 +394,8 @@ Infractions en matière de circulation d’animaux et de produits d’origine an
 <sup>1</sup> Sous réserve de l’art. 26, est puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:[^art_28-1]
 
 - a. contrevient aux dispositions concernant la détention d’animaux;
-- b. contrevient aux dispositions concernant l’élevage ou la production d’animaux; c. contrevient aux dispositions concernant la production, l’élevage, la détention, la commercialisation ou l’utilisation d’animaux génétiquement modifiés;
+- b. contrevient aux dispositions concernant l’élevage ou la production d’animaux;
+- c. contrevient aux dispositions concernant la production, l’élevage, la détention, la commercialisation ou l’utilisation d’animaux génétiquement modifiés;
 - d. contrevient aux dispositions concernant le transport d’animaux;
 - e. contrevient aux dispositions concernant les interventions ou les expériences sur les animaux;
 - f. contrevient aux dispositions concernant l’abattage;
@@ -414,7 +429,7 @@ Poursuite pénale
 
 <sup>1</sup> La poursuite et le jugement des infractions sont du ressort des cantons.
 
-<sup>2</sup> L’OVF poursuit et juge les infractions visées à l’art. 27, al. 1. Il poursuit et juge les infractions visées à l’art. 27, al. 2, qui sont constatées lors de l’importation, du transit ou de l’exportation d’animaux ou de produits d’origine animale aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^art_31-2] ou à la loi du 12 juin 2009 sur la TVA[^art_31-3], l’Administration fédérale des douanes poursuit et juge les infractions.
+<sup>2</sup> L’OSAV poursuit et juge les infractions visées à l’art. 27, al. 1. Il poursuit et juge les infractions visées à l’art. 27, al. 2, qui sont constatées lors de l’importation, du transit ou de l’exportation d’animaux ou de produits d’origine animale aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^art_31-2] ou à la loi du 12 juin 2009 sur la TVA[^art_31-3], l’Administration fédérale des douanes poursuit et juge les infractions.
 
 <sup>3</sup> En cas d’importation, de transit ou d’exportation d’animaux ou de produits d’origine animale en dehors des postes d’inspection frontaliers agréés, l’Administration fédérale des douanes poursuit et juge les infractions s’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.
 
@@ -434,7 +449,7 @@ Poursuite pénale
 
 #### Art. 32 Exécution par la Confédération et les cantons <a id="art-32"></a>
 
-<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut autoriser l’OVF à édicter des dispositions de caractère technique.[^art_32-1]
+<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut autoriser l’OSAV à édicter des dispositions de caractère technique.[^art_32-1]
 
 <sup>2</sup> Si la loi n’en dispose pas autrement, l’exécution incombe aux cantons. Ces derniers peuvent régionaliser l’exécution.
 
@@ -464,7 +479,7 @@ Le Conseil fédéral peut conclure des traités internationaux portant sur la fo
 
 Opposition
 
-<sup>1</sup> Les décisions rendues par l’OVF peuvent faire l’objet d’une opposition.
+<sup>1</sup> Les décisions rendues par l’OSAV peuvent faire l’objet d’une opposition.
 
 <sup>2</sup> L’effet suspensif de l’opposition peut être retiré.
 
@@ -484,7 +499,7 @@ Chaque canton institue un service spécialisé placé sous la responsabilité du
 
 #### Art. 35 Commission fédérale pour les expériences sur animaux <a id="art-35"></a>
 
-<sup>1</sup> Le Conseil fédéral institue une commission pour l’expérimentation animale composée de spécialistes. Celle-ci conseille l’OVF et se tient à la disposition des cantons pour les questions de principe et les cas controversés.[^art_35-1]
+<sup>1</sup> Le Conseil fédéral institue une commission pour l’expérimentation animale composée de spécialistes. Celle-ci conseille l’OSAV et se tient à la disposition des cantons pour les questions de principe et les cas controversés.[^art_35-1]
 
 <sup>2</sup> Cette commission collabore avec la Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain.
 
@@ -504,7 +519,7 @@ Commissions d’examens
 
 #### Art. 36 Statistique des expériences sur les animaux <a id="art-36"></a>
 
-L’OVF publie chaque année une statistique de toutes les expériences sur les animaux effectuées en Suisse.[^art_36-1] Elle informe le public des questions touchant à l’expérimentation animale ainsi que des modifications obtenues par génie génétique sur l’animal.
+L’OSAV publie chaque année une statistique de toutes les expériences sur les animaux effectuées en Suisse.[^art_36-1] Elle informe le public des questions touchant à l’expérimentation animale ainsi que des modifications obtenues par génie génétique sur l’animal.
 
 [^art_36-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
 
@@ -562,7 +577,7 @@ La castration chirurgicale des porcelets sans anesthésie est interdite à compt
 
 #### Art. 45 Disposition transitoire relative aux voies de droit <a id="art-45"></a>
 
-Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs, jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^art_45-1], les voies de droit sont réglées comme suit: la commission de recours du Département fédéral de l’économie statue sur les recours contre les décisions de l’OVF.
+Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs, jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^art_45-1], les voies de droit sont réglées comme suit: la commission de recours du Département fédéral de l’économie statue sur les recours contre les décisions de l’OSAV.
 
 [^art_45-1]: RS 173.32. Cette loi est entrée en vigueur le 1er janv. 2007. 
 
@@ -572,11 +587,8 @@ Disposition de coordination
 
 Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les espèces protégées[^art_45a-2] ou la modification du 15 juin 2012 de la LPA entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, les art. 27, al. 1, 31 et 32, al. 5, LPA sont modifiés comme suit:
 
-…[^art_45a-3]
-
 [^art_45a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
 [^art_45a-2]: FF 2012 3227 
-[^art_45a-3]: Les mod. peuvent être consultées au RO 2012 6279). 
 
 ### Section 3 Référendum et entrée en vigueur
 
@@ -590,6 +602,8 @@ Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les es
 
 [^art_46-1]: L’initiative populaire a été retirée (voir FF 2006 377). 
 
-Date de l’entrée en vigueur: 1er septembre 200864
+<sup>63</sup> Les mod. peuvent être consultées au RO 2012 6279. 
 
-<sup>64</sup> ACF du 23 avril 2008 
+Date de l’entrée en vigueur: 1er septembre 200865
+
+<sup>65</sup> ACF du 23 avril 2008 
