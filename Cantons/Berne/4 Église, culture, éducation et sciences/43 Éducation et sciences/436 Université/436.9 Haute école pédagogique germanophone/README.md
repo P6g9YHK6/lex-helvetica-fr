@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [436.911.19](436.911.19%20Studienreglement%20von%2016.%20August%202011%20f%C3%BCr%20die%20Grundkurse%20SAB%20f%C3%BCr%20Mitarbeitende%20in%20Gemeinde%E2%80%A6.md) | Studienreglement von 16. August 2011 für die Grundkurse SAB für Mitarbeitende in Gemeinde- oder Schulbibliotheken |  | 2011-08-16 | 2013-03-01 |
 | [436.911.2](436.911.2%20Reglement%20%C3%BCber%20den%20Lehrauftrag%20der%20Dozierenden%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über den Lehrauftrag der Dozierenden der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
 | [436.911.3](436.911.3%20Reglement%20%C3%BCber%20die%20Funktionszulagen%20f%C3%BCr%20Dozierende%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Funktionszulagen für Dozierende der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
+| [436.911.4](436.911.4%20Reglement%20%C3%BCber%20die%20Voraussetzungen%20zum%20F%C3%BChren%20der%20Funktionsbezeichnung%20Professorin%20oder%20Professor%E2%80%A6.md) | Reglement über die Voraussetzungen zum Führen der Funktionsbezeichnung Professorin oder Professor an der deutschsprachigen Pädagogischen Hochschule |  | 2014-05-01 | 2014-05-01 |
 | [436.911.5](436.911.5%20Studien-%20und%20Pr%C3%BCfungsreglement%20f%C3%BCr%20den%20Studiengang%20Vorschulstufe%20und%20Primarstufe.md) | Studien- und Prüfungsreglement für den Studiengang Vorschulstufe und Primarstufe |  | 2013-08-01 | 2013-08-01 |
 | [436.911.6](436.911.6%20Studienreglement%20f%C3%BCr%20das%20Bachelor-%20und%20Masterstudium%20Sekundarstufe%20I.md) | Studienreglement für das Bachelor- und Masterstudium Sekundarstufe I |  | 2013-08-01 | 2013-08-01 |
 | [436.911.61](436.911.61%20Studienreglement%20f%C3%BCr%20das%20Masterstudium%20Stufenerweiterung%20Sekundarstufe%20I.md) | Studienreglement für das Masterstudium Stufenerweiterung Sekundarstufe I |  | 2013-08-01 | 2013-08-01 |
