@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [151.10](151.10%20Loi%20d%27organisation%20du%20Grand%20Conseil%20%28OGC%29.md) | Loi d'organisation du Grand Conseil | OGC | 2005-07-01 | 2013-05-28 |
+| [151.10](151.10%20Loi%20d%27organisation%20du%20Grand%20Conseil%20%28OGC%29.md) | Loi d'organisation du Grand Conseil | OGC | 2005-07-01 | 2014-05-01 |
 | [151.104](151.104%20R%C3%A8glement%20d%27organisation%20et%20de%20fonctionnement%20de%20la%20commission%20de%20gestion.md) | Règlement d'organisation et de fonctionnement de la commission de gestion |  | 2013-09-03 | 2013-09-03 |
 | [151.105](151.105%20R%C3%A8glement%20d%27organisation%20et%20de%20fonctionnement%20de%20la%20commission%20des%20finances.md) | Règlement d'organisation et de fonctionnement de la commission des finances |  | 2004-10-18 | 2013-09-03 |
 | [151.106](151.106%20R%C3%A8glement%20de%20la%20commission%20des%20affaires%20ext%C3%A9rieures%20concernant%20les%20d%C3%A9l%C3%A9gations.md) | Règlement de la commission des affaires extérieures concernant les délégations |  | 2003-05-01 | 2013-09-03 |
