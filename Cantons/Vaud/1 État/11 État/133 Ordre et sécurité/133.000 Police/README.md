@@ -19,5 +19,5 @@
 | [133.13.3](133.13.3%20R%C3%A8glement%20relatif%20%C3%A0%20l%27%C3%A2ge%20de%20retraite%20des%20fonctionnaires%20de%20police%20%28RARPol%29.md) | Règlement relatif à l'âge de retraite des fonctionnaires de police | RARPol | 2006-01-01 | 2007-01-01 |
 | [133.15](133.15%20Loi%20sur%20la%20police%20judiciaire%20%28LPJu%29.md) | Loi sur la police judiciaire | LPJu | 2005-05-01 | 2012-01-01 |
 | [133.17](133.17%20Loi%20sur%20les%20dossiers%20de%20police%20judiciaire%20%28LDPJu%29.md) | Loi sur les dossiers de police judiciaire | LDPJu | 2005-05-01 | 2011-01-01 |
-| [133.75](133.75%20Loi%20sur%20la%20police%20des%20chiens%20%28LPolc%29.md) | Loi sur la police des chiens | LPolc | 2008-01-01 | 2009-01-01 |
-| [133.75.1](133.75.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20police%20des%20chiens%20%28RLPolC%29.md) | Règlement d'application de la loi du 31 octobre 2006 sur la police des chiens | RLPolC | 2008-01-01 | 2008-01-01 |
+| [133.75](133.75%20Loi%20sur%20la%20police%20des%20chiens%20%28LPolc%29.md) | Loi sur la police des chiens | LPolc | 2008-01-01 | 2014-05-01 |
+| [133.75.1](133.75.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20police%20des%20chiens%20%28RLPolC%29.md) | Règlement d'application de la loi du 31 octobre 2006 sur la police des chiens | RLPolC | 2008-01-01 | 2014-05-01 |
