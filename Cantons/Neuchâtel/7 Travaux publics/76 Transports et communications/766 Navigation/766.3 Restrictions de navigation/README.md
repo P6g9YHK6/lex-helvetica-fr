@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -30,12 +30,13 @@
 | [766.388](766.388%20Arr%C3%AAt%C3%A9%20interdisant%20l%E2%80%99amarrage%20et%20le%20stationnement%20des%20bateaux%20aux%20extr%C3%A9mit%C3%A9s%20des%20pontons%20ainsi%20que%E2%80%A6.md) | Arrêté interdisant l’amarrage et le stationnement des bateaux aux extrémités des pontons ainsi que le long du mur est et de la jetée sud, au Port des Jeunes-Rives, à Neuchâtel |  | 1995-01-11 | 2006-04-19 |
 | [766.389](766.389%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20ouest%20du%20port%20d%27Hauterive.md) | Arrêté interdisant la navigation dans les eaux bordant la rive ouest du port d'Hauterive |  | 1995-03-06 | 1995-03-06 |
 | [766.390](766.390%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20l%27amarrage%20des%20bateaux%20%C3%A0%20Maison-Monsieur%2C%20commune%20de%20La%20Chaux-de-Fonds.md) | Arrêté réglant l'amarrage des bateaux à Maison-Monsieur, commune de La Chaux-de-Fonds |  | 1995-07-10 | 1995-07-10 |
-| [766.391](766.391%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20%C3%A0%20l%27ouest%20du%20port%20de%20Saint-Aubin.md) | Arrêté interdisant la navigation dans les eaux bordant la rive à l'ouest du port de Saint-Aubin |  | 2000-08-16 | 2000-08-16 |
+| [766.391](766.391%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20%C3%A0%20l%27ouest%20du%20port%20de%20Saint-Aubin.md) | Arrêté interdisant la navigation dans les eaux bordant la rive à l'ouest du port de Saint-Aubin |  | 2000-08-16 | 2014-05-07 |
 | [766.392](766.392%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20au%20large%20des%20Jeunes-Rives%2C%20%C3%A0%20Neuch%C3%A2tel.md) | Arrêté interdisant la navigation au large des Jeunes-Rives, à Neuchâtel |  | 2000-08-16 | 2000-08-16 |
 | [766.393](766.393%20Arr%C3%AAt%C3%A9%20concernant%20la%20navigation%20au%20moyen%20de%20planches%20%C3%A0%20voile%20tir%C3%A9es%20par%20des%20cerfs-volants%20%28kite-surf%29.md) | Arrêté concernant la navigation au moyen de planches à voile tirées par des cerfs-volants (kite-surf) |  | 2003-05-21 | 2013-08-01 |
-| [766.394](766.394%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20au%20large%20des%20vignes%20de%20l%27Abbaye%2C%20%C3%A0%20Bevaix.md) | Arrêté interdisant la navigation au large des vignes de l'Abbaye, à Bevaix |  | 2004-07-02 | 2004-07-02 |
+| [766.394](766.394%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20%C3%A0%20l%27ouest%20de%20la%20Plage%20de%20la%20Pointe%E2%80%A6.md) | Arrêté interdisant la navigation dans les eaux bordant la rive à l'ouest de la Plage de la Pointe du Grain, à Bevaix |  | 2004-07-02 | 2014-05-07 |
 | [766.395](766.395%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20entre%20le%20port%20et%20la%20plage%20du%20Landeron.md) | Arrêté interdisant la navigation dans les eaux bordant la rive entre le port et la plage du Landeron |  | 2004-08-11 | 2004-08-11 |
 | [766.396](766.396%20Arr%C3%AAt%C3%A9%20interdisant%20le%20stationnement%20des%20bateaux%20au%20ponton%20situ%C3%A9%20dans%20le%20prolongement%20et%20%C3%A0%20l%27ouest%E2%80%A6.md) | Arrêté interdisant le stationnement des bateaux au ponton situé dans le prolongement et à l'ouest de la rampe de mise à l'eau du port de Cortaillod |  | 2004-11-10 | 2004-11-10 |
 | [766.397](766.397%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20la%20navigation%20devant%20les%20rives%2C%20territoire%20de%20la%20commune%20d%27Hauterive.md) | Arrêté réglant la navigation devant les rives, territoire de la commune d'Hauterive |  | 2005-09-26 | 2005-09-26 |
 | [766.398](766.398%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20neuch%C3%A2teloises%20aux%20alentours%20des%20%C3%AElots%20de%20Vaumarcus.md) | Arrêté interdisant la navigation dans les eaux neuchâteloises aux alentours des îlots de Vaumarcus |  | 2007-05-16 | 2007-05-16 |
 | [766.399](766.399%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20au%20large%20de%20la%20plage%20du%20Quai%20Jeanrenaud%2C%20%C3%A0%20Neuch%C3%A2tel%20Serri%C3%A8res.md) | Arrêté interdisant la navigation au large de la plage du Quai Jeanrenaud, à Neuchâtel Serrières |  | 2011-09-21 | 2011-09-21 |
+| [766.400](766.400%20Arr%C3%AAt%C3%A9%20interdisant%20la%20navigation%20dans%20les%20eaux%20bordant%20la%20rive%20%C3%A0%20la%20hauteur%20du%20lieu-dit%20L%27Argilliez%E2%80%A6.md) | Arrêté interdisant la navigation dans les eaux bordant la rive à la hauteur du lieu-dit "L'Argilliez", à Gorgier |  | 2014-05-07 | 2014-05-07 |
