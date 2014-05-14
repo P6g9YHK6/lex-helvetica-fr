@@ -4,7 +4,7 @@ nr: "I 3 05"
 title: "Loi sur les spectacles et les divertissements"
 short: "LSD"
 link: "https://www.lexfind.ch/fe/de/tol/31460"
-version_date: "2013-01-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2003-08-23"
 source_format: "pdf"
@@ -61,7 +61,7 @@ Les salles qui présentent occasionnellement des spectacles ou des divertissemen
 
 #### Art. 8 Principe <a id="art-8"></a>
 
-1 L’exploitation d’un salon de jeux est soumise à l’obtention préalable d’une autorisation d’exploiter, délivrée par le département des affaires régionales, de l'économie et de la santé (6) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création, agrandissement ou transformation, changement d’exploitant ou lors de toute autre modification des conditions stipulées dans l’autorisation en vigueur.
+1 L’exploitation d’un salon de jeux est soumise à l’obtention préalable d’une autorisation d’exploiter, délivrée par le département de la sécurité et de l'économie (10) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création, agrandissement ou transformation, changement d’exploitant ou lors de toute autre modification des conditions stipulées dans l’autorisation en vigueur.
 
 #### Art. 9 Conditions personnelles <a id="art-9"></a>
 
@@ -118,7 +118,7 @@ Le département procède à l’examen de la requête dans un délai de 2 mois �
 
 #### Art. 19 Lieu de déroulement <a id="art-19"></a>
 
-1 Les spectacles et les divertissements se déroulent dans une salle autorisée, au sens de la présente loi, ou, à défaut, dans une salle agréée par le département de l’urbanisme (9). 2 Les spectacles peuvent également avoir lieu dans des installations particulières, telles que stades, chapiteaux ou estrades élevées en plein air, à condition qu’elles aient été agréées par le département de l’urbanisme(9). 3 Le département peut exiger que les lieux de spectacles ou de divertissements disposent d’une dotation en personnel suffisante pour assurer une prévention efficace des incendies et soient au bénéfice d’une assurance-responsabilité civile offrant une couverture adéquate.
+1 Les spectacles et les divertissements se déroulent dans une salle autorisée, au sens de la présente loi, ou, à défaut, dans une salle agréée par le département de l’aménagement, du logement et de l’énergie(10). 2 Les spectacles peuvent également avoir lieu dans des installations particulières, telles que stades, chapiteaux ou estrades élevées en plein air, à condition qu’elles aient été agréées par le département de l’aménagement, du logement et de l’énergie(10). 3 Le département peut exiger que les lieux de spectacles ou de divertissements disposent d’une dotation en personnel suffisante pour assurer une prévention efficace des incendies et soient au bénéfice d’une assurance-responsabilité civile offrant une couverture adéquate.
 
 #### Art. 20 Heures d’exploitation <a id="art-20"></a>
 
@@ -257,3 +257,4 @@ n.t. : 9/a, 17, 22/1, 33/1, 38, 41; a. : chap. III du titre II, 16, 32
 | 7. n.t. : 27/3 | 02.07.2010 | 31.08.2010 |
 | 8. a. : 1/2 | 27.11.2011 | 01.01.2013 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (19/1, 19/2) | 03.09.2012 | 03.09.2012 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (8/1, 19/1, 19/2) | 15.05.2014 | 15.05.2014 |

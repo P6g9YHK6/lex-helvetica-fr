@@ -4,7 +4,7 @@ nr: "I 2 09"
 title: "Loi sur le commerce d’objets usagés ou de seconde main"
 short: "LCOU"
 link: "https://www.lexfind.ch/fe/de/tol/31152"
-version_date: "2010-05-18"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -37,7 +37,7 @@ Les dispositions de la législation sur les armes et les métaux précieux sont 
 
 ## Art. 4 Autorisation préalable <a id="art-4"></a>
 
-1 Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département des affaires régionales, de l'économie et de la santé(6) (ci-après : département). Conditions et délivrance 2 L’autorisation est délivrée à condition que le requérant :
+1 Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département de la sécurité et de l'économie(7) (ci-après : département). Conditions et délivrance 2 L’autorisation est délivrée à condition que le requérant :
 
 - a) soit de nationalité suisse ou titulaire d’un permis d’établissement;
 - b) offre, par ses antécédents et son comportement, des garanties suffisantes pour l’exercice de son commerce;
@@ -127,3 +127,4 @@ Modifications :
 | 4. n.t. : rectification selon 7C/1, B 2 05 (4) | 30.05.2006 | 30.05.2006 |
 | 5. a. : 13/3 | 17.11.2006 | 27.01.2007 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 18.05.2010 | 18.05.2010 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 15.05.2014 | 15.05.2014 |
