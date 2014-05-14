@@ -4,7 +4,7 @@ nr: "M 1 15"
 title: "Loi d’application de la loi fédérale sur le bail à ferme agricole"
 short: "LaLBFA"
 link: "https://www.lexfind.ch/fe/de/tol/31430"
-version_date: "2012-09-03"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -78,7 +78,7 @@ Le droit de préaffermage est tenu pour reconnu si le bailleur ne l’a pas cont
 
 ### Art. 11 Autorités compétentes <a id="art-11"></a>
 
-Département de l’intérieur, de la mobilité et de l’environnement(13) Le département de l’intérieur, de la mobilité et de l’environnement(13) (ci‑après : département) est l’autorité compétente pour : (3) a) autoriser la conclusion ou la reconduction de baux à ferme d’une durée inférieure aux durées minimales légales (art. 7 à 9 de la loi fédérale; art. 2 de la présente loi);
+Département de l’environnement, des transports et de l’agriculture(14) Le département de l’environnement, des transports et de l’agriculture(14) (ci‑après : département) est l’autorité compétente pour : (3) a) autoriser la conclusion ou la reconduction de baux à ferme d’une durée inférieure aux durées minimales légales (art. 7 à 9 de la loi fédérale; art. 2 de la présente loi);
 
 - b) autoriser l’affermage par parcelles, après avoir requis le préavis de la commission d’affermage agricole (art. 30 de la loi fédérale);
 - c) former opposition contre le fermage d’un immeuble agricole (art. 43 de la loi fédérale); (8)
@@ -162,9 +162,20 @@ Modifications :
 
 a. : 11/c (d. : 11/d-f >> 11/c-e), 12/b (d. : 12/c-e >> 12/b-d)
 
-| 9. n.t. : rectification selon 7C/1, B 2 05 (11) | 18.05.2010 | 18.05.2010 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 | 18.05.2010 | 18.05.2010 |
 |---|---|---|
+
+(11 (sous-note), 11 phr. 1)
+
 | 10. n.t. : 13/4 | 02.07.2010 | 31.08.2010 |
+|---|---|---|
 | 11. n.t. : 16 | 28.11.2010 | 01.01.2011 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (14) | 01.01.2011 | 01.01.2011 |
-| 13. n.t. : rectification selon 7C/1, B 2 05 (11) | 03.09.2012 | 03.09.2012 |
+| 13. n.t. : rectification selon 7C/1, B 2 05 | 03.09.2012 | 03.09.2012 |
+
+(11 (sous-note), 11 phr. 1)
+
+| 14. n.t. : rectification selon 7C/1, B 2 05 | 15.05.2014 | 15.05.2014 |
+|---|---|---|
+
+(11 (sous-note), 11 phr. 1)

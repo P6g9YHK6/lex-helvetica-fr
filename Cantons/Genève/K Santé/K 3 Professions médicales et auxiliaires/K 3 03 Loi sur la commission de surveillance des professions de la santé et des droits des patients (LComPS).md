@@ -4,7 +4,7 @@ nr: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 short: "LComPS"
 link: "https://www.lexfind.ch/fe/de/tol/31732"
-version_date: "2013-01-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -31,7 +31,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Rattachement <a id="art-2"></a>
 
-1 La commission de surveillance est rattachée administrativement au département des affaires régionales, de l’économie et de la santé (3) (ci-après : département). 2 Elle exerce en toute indépendance les compétences consultatives et décisionnaires que la présente loi lui confère.
+1 La commission de surveillance est rattachée administrativement au département de l’emploi, des affaires sociales et de la santé (8) (ci-après : département). 2 Elle exerce en toute indépendance les compétences consultatives et décisionnaires que la présente loi lui confère.
 
 ## Titre II Organisation et compétences
 
@@ -97,13 +97,13 @@ Le patient qui saisit la commission de surveillance, la personne habilitée à d
 
 #### Art. 10 Bureau <a id="art-10"></a>
 
-1 La commission de surveillance constitue en son sein un bureau de 3 membres chargés de l'examen préalable des plaintes, dénonciations et dossiers dont elle s’est saisie d’office. 2 Le bureau peut décider :
+1 La commission de surveillance constitue en son sein un bureau de 5 membres, dont le médecin cantonal et le pharmacien cantonal, chargé de l’examen préalable des plaintes, dénonciations et dossiers dont elle s’est saisie d’office.(7) 2 Le bureau peut décider :
 
 - a) d'un classement immédiat;
 - b) de l'envoi du dossier en médiation;
 - c) de l'envoi du dossier pour instruction à une sous-commission conformément au chapitre IV du titre III de la présente loi.
 
-3 Il informe le médecin cantonal, le pharmacien cantonal ou le vétérinaire cantonal de l’ouverture d’une procédure et leur transmet copie de la plainte ou de la dénonciation. 4 Si un intérêt public le justifie, il peut également informer la direction d’une institution de santé de l’ouverture d’une procédure concernant l’un de ses employés et lui transmettre copie de la plainte ou de la dénonciation.
+3 La commission de surveillance confirme l’ouverture d’une procédure au médecin cantonal ou au pharmacien cantonal ou en informe le vétérinaire cantonal en lui transmettant copie de la plainte ou de la dénonciation, eu égard à leurs compétences respectives.(7) 4 Si un intérêt public le justifie, il peut également informer la direction d’une institution de santé de l’ouverture d’une procédure concernant l’un de ses employés et lui transmettre copie de la plainte ou de la dénonciation.
 
 #### Art. 11 Procédure abusive <a id="art-11"></a>
 
@@ -131,7 +131,7 @@ Le bureau peut également classer les dénonciations manifestement mal fondées,
 
 #### Art. 16 Instance de médiation <a id="art-16"></a>
 
-1 A moins qu’un intérêt public prépondérant ne justifie l’instruction de l’affaire par la commission de surveillance, le bureau peut proposer aux parties de résoudre à l'amiable leur litige grâce au concours d'un médiateur figurant sur la liste des médiateurs agréés par le Conseil d'Etat. 2 Le médiateur communique au mis en cause copie de la plainte et convoque les parties qui sont tenues de comparaître personnellement. Il les informe qu'elles ont un délai de 3 mois pour négocier un protocole d'accord. 3 En cas d'accord, les parties signent un protocole qui en atteste, lequel est communiqué pour information au bureau. Dans le cas contraire, le médiateur informe le bureau de l'échec de la médiation. 4 Le médiateur est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l'exercice de la médiation. Quelle que soit l'issue de celle-ci, aucune des parties ne peut se prévaloir de ce qui a été déclaré devant le médiateur. Les autorités judiciaires et administratives ne sont pas autorisées à ordonner l'apport de son dossier. 5 Si l'intérêt public l'exige, le bureau peut mettre un terme à la médiation et instruire le dossier conformément au chapitre IV du titre III de la présente loi. (6)
+1 A moins qu’un intérêt public prépondérant ne justifie l’instruction de l’affaire par la commission de surveillance, le bureau peut proposer aux parties de résoudre à l'amiable leur litige grâce au concours d'un médiateur figurant sur la liste des médiateurs agréés par le Conseil d'Etat. 2 Le médiateur communique au mis en cause copie de la plainte et convoque les parties qui sont tenues de comparaître personnellement. Il les informe qu'elles ont un délai de 3 mois pour négocier un protocole d'accord. 3 En cas d'accord, les parties signent un protocole qui en atteste, lequel est communiqué pour information au bureau. Dans le cas contraire, le médiateur informe le bureau de l'échec de la médiation. 4 Le médiateur est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l'exercice de la médiation. Quelle que soit l'issue de celle‑ci, aucune des parties ne peut se prévaloir de ce qui a été déclaré devant le médiateur. Les autorités judiciaires et administratives ne sont pas autorisées à ordonner l'apport de son dossier. 5 Si l'intérêt public l'exige, le bureau peut mettre un terme à la médiation et instruire le dossier conformément au chapitre IV du titre III de la présente loi. (6)
 
 ### Chapitre IV Sous-commissions et commission plénière
 
@@ -206,3 +206,7 @@ n.t. : 22/1
 | 6. n. : (d. : 13/2-3 >> 13/3-4) 13/2; | 12.10.2012 | 01.01.2013 |
 
 n.t. : 1/2b, 3, 4/1, 4/2, 4/3, 7/1a, 7/1c, 7/2, 7/4, 12, 16/5, 18/1, 18/4, 20/2; a. : 1/3, 7/1c, 7/1d, 7/1e, 7/1f ( d. : 7/1g >> 7/1c), 10/2d, 18/2d, chap. V du titre III, 23, 24, 25, 26, 27, 28, 29, 30
+
+| 7. n.t. : 10/1, 10/3 | 14.03.2014 | 10.05.2014 |
+|---|---|---|
+| 8. n.t. : rectification selon 7C/1, B 2 05 (2/1) | 15.05.2014 | 15.05.2014 |

@@ -4,7 +4,7 @@ nr: "E 4 70"
 title: "Loi sur la création d’un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie"
 short: "LFLD"
 link: "https://www.lexfind.ch/fe/de/tol/31703"
-version_date: "2013-08-31"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "1999-11-20"
 source_format: "pdf"
@@ -30,11 +30,11 @@ Ce fonds est alimenté annuellement par la moitié des sommes :
 
 - a) provenant de confiscations ou de dévolutions en rapport avec le trafic de stupéfiants;
 - b) dues et versées à la caisse de l’Etat après exécution d’accords de partage conclus avec des autorités étrangères;
-- c) à concurrence de 3 000 000 F au maximum.
+- c) à concurrence de 3 000 000 de francs au maximum.
 
 ## Art. 3 Affectation et utilisation <a id="art-3"></a>
 
-1 Le département chargé de la santé gère la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention de la toxicomanie et dont l’utilité concerne la population genevoise.(6) 2 Le département de la sécurité(5) est chargé de la gestion de l’autre moitié du fonds qui doit être affectée à des organisations non gouvernementales œuvrant dans le cadre de la coopération au développement dans le tiers monde.(1)
+1 Le département chargé de la santé gère la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention de la toxicomanie et dont l’utilité concerne la population genevoise.(6) 2 Le département présidentiel(7) est chargé de la gestion de l’autre moitié du fonds qui doit être affectée à des organisations non gouvernementales œuvrant dans le cadre de la coopération au développement dans le tiers monde.(1)
 
 ## Art. 4 Surveillance <a id="art-4"></a>
 
@@ -59,3 +59,4 @@ Modifications :
 | 4. n.t. : rectification selon 7C/1, B 2 05 (3/2) | 18.05.2010 | 18.05.2010 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (3/2) | 03.09.2012 | 03.09.2012 |
 | 6. n.t. : 3/1 | 07.06.2013 | 31.08.2013 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (3/2) | 15.05.2014 | 15.05.2014 |

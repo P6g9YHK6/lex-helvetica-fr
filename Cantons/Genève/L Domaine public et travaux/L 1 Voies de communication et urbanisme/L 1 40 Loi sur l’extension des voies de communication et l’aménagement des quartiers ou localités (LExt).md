@@ -4,7 +4,7 @@ nr: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 short: "LExt"
 link: "https://www.lexfind.ch/fe/de/tol/31245"
-version_date: "2013-11-11"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1(20) Développement normal <a id="art-1"></a>
 
-1 En vue d’assurer le développement normal des voies de communication et l’aménagement des quartiers ou localités dans les zones ordinaires, le Conseil d’Etat peut, au fur et à mesure des besoins, adopter, modifier ou abroger des plans localisés de quartier. Elaboration du projet de plan localisé de quartier par le département de l’urbanisme (40) 2 A cet effet, un projet de plan localisé de quartier est élaboré par le département de l’urbanisme (40) (ci-après : département) de sa propre initiative ou sur demande du Conseil d’Etat ou d’une commune; il est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme, sur la base d’un avant-projet étudié par le département, la commune ou des particuliers. Elaboration du projet de plan localisé de quartier par la commune 3 Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet effet, le Conseil administratif, le maire, élabore, en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier. Sur préavis du Conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 5. Proposition du Grand Conseil 4 Lorsque le Grand Conseil le demande par voie de motion, le département met au point un projet de plan localisé de quartier, conformément à l’alinéa 2 et en liaison avec les propriétaires concernés. Dans un délai de 12 mois dès l’adoption de la motion et après en avoir informé la commission d’aménagement du canton, le département est tenu d’engager la procédure d’adoption prévue à l’article 5.(30)
+1 En vue d’assurer le développement normal des voies de communication et l’aménagement des quartiers ou localités dans les zones ordinaires, le Conseil d’Etat peut, au fur et à mesure des besoins, adopter, modifier ou abroger des plans localisés de quartier. Elaboration du projet de plan localisé de quartier par le département de l’aménagement, du logement et de l’énergie (43) 2 A cet effet, un projet de plan localisé de quartier est élaboré par le département de l’aménagement, du logement et de l’énergie (43) (ci-après : département) de sa propre initiative ou sur demande du Conseil d’Etat ou d’une commune; il est mis au point par le département, en collaboration avec la commune et la commission d’urbanisme, sur la base d’un avant-projet étudié par le département, la commune ou des particuliers. Elaboration du projet de plan localisé de quartier par la commune 3 Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet effet, le Conseil administratif, le maire, élabore, en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier. Sur préavis du Conseil municipal exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la procédure prévue à l’article 5. Proposition du Grand Conseil 4 Lorsque le Grand Conseil le demande par voie de motion, le département met au point un projet de plan localisé de quartier, conformément à l’alinéa 2 et en liaison avec les propriétaires concernés. Dans un délai de 12 mois dès l’adoption de la motion et après en avoir informé la commission d’aménagement du canton, le département est tenu d’engager la procédure d’adoption prévue à l’article 5.(30)
 
 ### Art. 2(38) Secteur « Praille-Acacias-Vernets » <a id="art-2"></a>
 
@@ -277,7 +277,7 @@ Création du RSG
 | 14. n. : chap. IIA (15A-15F) | 26.06.1983 | 01.07.1983 |
 | 15. n. : 15G; | 18.09.1987 | 26.11.1987 |
 
-n.t. : chap. I, 1-6, 9, chap. IIA, 15A, 15C-15D, 15F, 16, 17/1-2, 18, 19/1, 31, 33/1, 34, 39; a. : 7-8, 10
+n.t. : chap. I, 1-6, 9, chap. IIA, 15A, 15C‑15D, 15F, 16, 17/1-2, 18, 19/1, 31, 33/1, 34, 39; a. : 7-8, 10
 
 | 16. n.t. : 2/1, 20/3, 23 | 14.04.1988 | 11.06.1988 |
 |---|---|---|
@@ -315,7 +315,10 @@ n.t. : 3/3, 3/11-12
 
 (3/6, 9)
 
-| 40. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 03.09.2012 | 03.09.2012 |
+| 40. n.t. : rectification selon 7C/1, B 2 05 (1/2 (sous-note)) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
 | 41. n.t. : 21/2 | 11.10.2012 | 01.01.2013 |
 | 42. n.t. : rectification selon 7C/1, B 2 05 (35/2) | 11.11.2013 | 11.11.2013 |
+| 43. n.t. : rectification selon 7C/1, B 2 05 | 15.05.2014 | 15.05.2014 |
+
+(1/2 (sous-note), 1/2)
