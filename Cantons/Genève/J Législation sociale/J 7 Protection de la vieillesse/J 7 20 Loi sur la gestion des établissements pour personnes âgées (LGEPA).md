@@ -4,7 +4,7 @@ nr: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 short: "LGEPA"
 link: "https://www.lexfind.ch/fe/de/tol/30983"
-version_date: "2013-03-23"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -43,7 +43,7 @@ La présente loi a pour but de définir :
 
 #### Art. 4 Définition <a id="art-4"></a>
 
-1 Les établissements médico-sociaux (ci-après : établissements) sont des institutions qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en âge de bénéficier des prestations selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et des soins sans justifier un traitement hospitalier. 2 Les établissements peuvent, moyennant une dérogation du département de la solidarité et de l'emploi (ci-après : département), accueillir des personnes plus jeunes, dont l'état de santé physique et psychique nécessite un encadrement médico-social.
+1 Les établissements médico-sociaux (ci-après : établissements) sont des institutions qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en âge de bénéficier des prestations selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et des soins sans justifier un traitement hospitalier. 2 Les établissements peuvent, moyennant une dérogation du département de l'emploi, des affaires sociales et de la santé (3) (ci-après : département), accueillir des personnes plus jeunes, dont l'état de santé physique et psychique nécessite un encadrement médico-social.
 
 #### Art. 5 Compétences cantonales <a id="art-5"></a>
 
@@ -310,5 +310,6 @@ Modifications :
 | 1. n.t. : rectification selon 7C/1, B 2 05 (38/2) | 01.01.2011 | 01.01.2011 |
 |---|---|---|
 | 2. n. : (d. : 17/3 >> 17/4) 17/3 | 14.09.2012 | 23.03.2013 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 15.05.2014 | 15.05.2014 |
 
 Projets d'investissements en cours
