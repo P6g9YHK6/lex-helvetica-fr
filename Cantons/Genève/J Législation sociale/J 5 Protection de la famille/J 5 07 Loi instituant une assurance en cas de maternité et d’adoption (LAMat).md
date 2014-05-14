@@ -4,7 +4,7 @@ nr: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 short: "LAMat"
 link: "https://www.lexfind.ch/fe/de/tol/31290"
-version_date: "2011-01-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -150,7 +150,7 @@ Peuvent être compensées avec les allocations échues :
 
 ### Art. 17(2) Sanctions <a id="art-17"></a>
 
-1 A moins d'encourir une peine plus sévère en vertu du droit fédéral, tout contrevenant à la présente loi ou ses règlements ou arrêtés d’exécution sera puni d'une amende de 100 à 60 000 F. 2 Le département de la solidarité et de l’emploi (ci-après : département) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
+1 A moins d'encourir une peine plus sévère en vertu du droit fédéral, tout contrevenant à la présente loi ou ses règlements ou arrêtés d’exécution sera puni d'une amende de 100 à 60 000 F. 2 Le département de l'emploi, des affaires sociales et de la santé (6) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
 
 ## Chapitre VII Voies de droit
 
@@ -220,3 +220,4 @@ Modifications :
 | 3. n.t. : 4/1c 3° | 24.01.2008 | 01.07.2008 |
 | 4. n.t. : 17/3 | 27.08.2009 | 01.01.2011 |
 | 5. n.t. : 20, 23/3 | 26.09.2010 | 01.01.2011 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (17/2) | 15.05.2014 | 15.05.2014 |
