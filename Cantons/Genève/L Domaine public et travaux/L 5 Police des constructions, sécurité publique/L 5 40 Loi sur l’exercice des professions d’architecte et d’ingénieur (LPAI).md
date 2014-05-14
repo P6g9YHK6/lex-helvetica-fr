@@ -4,7 +4,7 @@ nr: "L 5 40"
 title: "Loi sur l’exercice des professions d’architecte et d’ingénieur"
 short: "LPAI"
 link: "https://www.lexfind.ch/fe/de/tol/30974"
-version_date: "2012-09-03"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -38,7 +38,7 @@ Il est dressé un tableau des mandataires qui est tenu à jour et rendu public.
 - b) avoir un domicile professionnel dans le canton;
 - c) n’avoir subi aucune condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur.
 
-2 Peut être également inscrite au tableau des mandataires la personne remplissant les conditions prescrites à l’article 3, alinéa 1, qui exerce sa profession dans un bureau ou une entreprise comportant un département d’architecture ou de génie civil dont elle dirige l’activité. 3 L’inscription temporaire peut être accordée à des personnes domiciliées professionnellement hors du canton, mais remplissant les autres conditions prescrites à l’alinéa 1. 4 L’inscription a lieu selon les modalités fixées par voie réglementaire; elle est prononcée par le département de l’urbanisme (9) (ci-après : département).
+2 Peut être également inscrite au tableau des mandataires la personne remplissant les conditions prescrites à l’article 3, alinéa 1, qui exerce sa profession dans un bureau ou une entreprise comportant un département d’architecture ou de génie civil dont elle dirige l’activité. 3 L’inscription temporaire peut être accordée à des personnes domiciliées professionnellement hors du canton, mais remplissant les autres conditions prescrites à l’alinéa 1. 4 L’inscription a lieu selon les modalités fixées par voie réglementaire; elle est prononcée par le département de l’aménagement, du logement et de l’énergie (10) (ci-après : département).
 
 ### Art. 4 Capacités professionnelles <a id="art-4"></a>
 
@@ -159,3 +159,4 @@ a. : 4/1d (d. : 4/1e >> 4/1d), 11/2b (d. : 11/2c-d >> 11/2b-c)
 | 7. n.t. : rectification selon 7C/1, B 2 05 (3/4) | 28.02.2006 | 28.02.2006 |
 | 8. a. : 12 | 02.07.2010 | 31.08.2010 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (3/4) | 03.09.2012 | 03.09.2012 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (3/4) | 15.05.2014 | 15.05.2014 |

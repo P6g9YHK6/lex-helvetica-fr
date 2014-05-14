@@ -4,7 +4,7 @@ nr: "E 1 13"
 title: "Loi sur l’état civil"
 short: "LEC"
 link: "https://www.lexfind.ch/fe/de/tol/30948"
-version_date: "2013-10-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -40,13 +40,13 @@ Les autorités communales doivent mettre à la disposition des officiers de l’
 
 ### Art. 5(3) Autorité de surveillance <a id="art-5"></a>
 
-Le département de la sécurité(13) (ci-après : département) constitue l’autorité de surveillance de l’état civil.
+Le département de la sécurité et de l’économie (16) (ci-après : département) constitue l’autorité de surveillance de l’état civil.
 
 ### Art. 6(14) Délégation de compétence <a id="art-6"></a>
 
 La compétence attribuée au Conseil d'Etat par l'article 234, alinéa 1, lettre c, de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (autorisations pour la célébration du mariage d'un étranger, art. 43, al. 2, et 44, al. 2, de la loi fédérale sur le droit international privé, du 18 décembre 1987), peut être déléguée à l'un des départements.
 
-### Art. 7(3) Attributions du département de la sécurité(13) <a id="art-7"></a>
+### Art. 7(3) Attributions du département de la sécurité et de l’économie(16) <a id="art-7"></a>
 
 Le département est l’autorité compétente dans les cas suivants :
 
@@ -62,7 +62,7 @@ Le département est l’autorité de police, au sens de l’ordonnance fédéral
 
 ### Art. 9(7) Conservation de documents <a id="art-9"></a>
 
-La direction cantonale de l’état civil, dont l’organisation et les attributions sont fixées par un règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
+Le service de l’état civil(16), dont l’organisation et les attributions sont fixées par un règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
 
 ### Art. 10 Règlement d’exécution <a id="art-10"></a>
 
@@ -128,3 +128,4 @@ n.t. : 2°cons., 5, 7-9, 12, 14-15; a. : 3/2
 | 13. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note)) | 03.09.2012 | 03.09.2012 |
 | 14. n.t. : 6 | 11.10.2012 | 01.01.2013 |
 | 15. a. : 7/b (d. : 7/c >> 7/b) | 26.04.2013 | 01.10.2013 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note), 9) | 15.05.2014 | 15.05.2014 |

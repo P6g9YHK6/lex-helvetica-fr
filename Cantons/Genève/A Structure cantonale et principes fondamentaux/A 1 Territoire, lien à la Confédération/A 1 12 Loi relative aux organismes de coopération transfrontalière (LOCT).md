@@ -4,7 +4,7 @@ nr: "A 1 12"
 title: "Loi relative aux organismes de coopération transfrontalière"
 short: "LOCT"
 link: "https://www.lexfind.ch/fe/de/tol/31812"
-version_date: "2011-06-16"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2009-01-13"
 source_format: "pdf"
@@ -83,7 +83,7 @@ La présente loi a pour objectif de permettre la création d'organismes de coop�
 
 ### Art. 8 Actes de l’organisme de coopération transfrontalière <a id="art-8"></a>
 
-1 Les décisions de l'assemblée sont exécutoires de plein droit. 2 Les voies de droit ordinaires demeurent réservées contre tout acte de l’organisme de coopération transfrontalière produisant un effet juridique. 3 Les décisions adoptées par l'assemblée sont transmises, pour information, au service des affaires extérieures de l'Etat de Genève.
+1 Les décisions de l'assemblée sont exécutoires de plein droit. 2 Les voies de droit ordinaires demeurent réservées contre tout acte de l’organisme de coopération transfrontalière produisant un effet juridique. 3 Les décisions adoptées par l'assemblée sont transmises, pour information, au service des affaires extérieures et fédérales (2) de l'Etat de Genève.
 
 ### Art. 9 Responsabilité <a id="art-9"></a>
 
@@ -117,3 +117,4 @@ Modifications :
 
 | 1. n.t. : 3/3, 3/5, 3/6, 4/1, 11/1 | 14.04.2011 | 16.06.2011 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (8/3) | 15.05.2014 | 15.05.2014 |

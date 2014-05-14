@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2013-04-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -44,7 +44,7 @@ L'Etat et les communes, dans le cadre de leur politique générale d'acquisition
 
 #### Art. 2A(38) Fonds propre affecté pour la construction de logements d'utilité publique <a id="art-2a"></a>
 
-1 Un montant de 35 000 000 F est attribué chaque année à un Fonds propre affecté pour la construction de logements d'utilité publique (ci-après : Fonds), institué par la présente loi et par la loi pour la construction de logements d'utilité publique, du 24 mai 2007. 2 Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse. Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du financement sera assuré par un autre financement. 3 Le montant annuel de 35 000 000 F est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton. 4 Les ressources financières du Fonds sont utilisées par l'Etat ou, au moyen de dotations, par des fondations immobilières de droit public et des communes pour acquérir des terrains, construire et acquérir des logements d'utilité publique et pour financer toute opération destinée à concourir à la réalisation du parc de logements d'utilité publique. 5 L'attribution des ressources financières du Fonds est décidée par le département après consultation d'une commission d'attribution composée d'un représentant de l'office du logement, qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du logement bon marché et de l'habitat coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux de défense des locataires et d'un représentant désigné par l'association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du département. 6 Les ressources financières du Fonds sont affectées à concurrence de 70% au moins à l'acquisition de terrains constructibles et la réalisation de logements d'utilité publique neufs. 7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants. 8 En cas de situation particulière : – le Conseil d'Etat peut temporairement s'écarter de cette proportion; – le Fonds peut bénéficier d'attributions financières supplémentaires au montant annuel de 35 000 000 F, pour autant qu'il soit compensé sur une durée de 5 ans. Le montant annuel inscrit au budget d'investissements ne peut toutefois dépasser deux fois le montant annuel prévu.
+1 Un montant de 35 000 000 F est attribué chaque année à un Fonds propre affecté pour la construction de logements d'utilité publique (ci-après : Fonds), institué par la présente loi et par la loi pour la construction de logements d'utilité publique, du 24 mai 2007. 2 Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse. Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du financement sera assuré par un autre financement. 3 Le montant annuel de 35 000 000 F est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton. 4 Les ressources financières du Fonds sont utilisées par l'Etat ou, au moyen de dotations, par des fondations immobilières de droit public et des communes pour acquérir des terrains, construire et acquérir des logements d'utilité publique et pour financer toute opération destinée à concourir à la réalisation du parc de logements d'utilité publique. 5 L'attribution des ressources financières du Fonds est décidée par le département après consultation d'une commission d'attribution composée d'un représentant de l'office cantonal du logement et de la planification foncière(42), qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du logement bon marché et de l'habitat coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux de défense des locataires et d'un représentant désigné par l'association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du département. 6 Les ressources financières du Fonds sont affectées à concurrence de 70% au moins à l'acquisition de terrains constructibles et la réalisation de logements d'utilité publique neufs. 7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants. 8 En cas de situation particulière : – le Conseil d'Etat peut temporairement s'écarter de cette proportion; – le Fonds peut bénéficier d'attributions financières supplémentaires au montant annuel de 35 000 000 F, pour autant qu'il soit compensé sur une durée de 5 ans. Le montant annuel inscrit au budget d'investissements ne peut toutefois dépasser deux fois le montant annuel prévu.
 
 ### Section 2 Droit de préemption
 
@@ -189,7 +189,7 @@ Les ressources des fondations immobilières sont constituées notamment par :
 
 - a) 1 membre par parti représenté au Grand Conseil, choisis pour leurs compétences dans le domaine d’activité de la fondation et élus par le Grand Conseil;
 - b) un nombre de membres équivalent à celui prévu sous lettre a, nommés par le Conseil d’Etat pour leurs compétences dans le domaine d’activité de la fondation;
-- c) 1 représentant de l’office du logement avec voix consultative.
+- c) 1 représentant de l'office cantonal du logement et de la planification foncière (42) avec voix consultative.
 
 2 Le conseil de fondation, qui se réunit au moins une fois par mois, est l’autorité supérieure de la fondation. Sous réserve des compétences attribuées par l’article 14F au secrétariat des fondations immobilières de droit public et à sa commission administrative, il a les attributions suivantes :
 
@@ -211,7 +211,7 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 1 Un secrétariat commun, constitué sous forme d'un établissement public, dénommé le Secrétariat des fondations immobilières de droit public, doté d'un personnel salarié, est chargé d'assurer les tâches administratives et de gestion commune d'intérêt général des fondations immobilières et de la Fondation René et Kate Block. Ce secrétariat est placé sous l'autorité d'une commission administrative nommée par le Conseil d'Etat et formée de :
 
 - a) un conseiller d'Etat ou son suppléant;
-- b) un représentant de l'office du logement avec voix consultative;
+- b) un représentant de l'office cantonal du logement et de la planification foncière (42) avec voix consultative;
 - c) les présidents des fondations immobilières et de la Fondation René et Kate Block ou un autre représentant de celles-ci désigné à leur place ainsi que les représentants supplémentaires des fondations, afin que le nombre des membres de la commission administrative (désignés par les fondations) corresponde au nombre de partis représentés au Grand Conseil et que chacun d'entre eux bénéficie ainsi d'un membre au sein de cette commission.(31)
 
 2 Le Conseil d’Etat nomme le président de la commission administrative. 3 La commission administrative se réunit au moins une fois par mois. Elle a notamment pour tâche de définir les critères communs en matière de construction, rénovation, financement et gestion d’immeubles. Elle gère et organise le secrétariat et les services qui en dépendent. Elle établit le budget de fonctionnement du secrétariat commun et son cahier des charges, qui sont soumis à l’approbation du Conseil d’Etat, autorité de surveillance du secrétariat. 4 Par ailleurs, la commission administrative a notamment les attributions et les compétences suivantes :
@@ -236,7 +236,7 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 - 3. Fondation Vernier Aviation;
 - 4. Fondation Beau-Séjour;
 - 5. Fondation du Bourg de Versoix;
-- 6. Fondation Chêne-Bourg /Thônex;
+- 6. Fondation Chêne-Bourg / Thônex;
 - 7. Fondation Cité-Jardin Nouvel Aïre;
 - 8. Fondation Genevoise de Construction immobilière;
 - 9. Fondation des Habitations à Bon Marché.
@@ -381,7 +381,7 @@ Principe 1 Les logements visés à l’article 16, catégories 1 et 2, sont dest
 - d) en cas de sous-occupation au sens de l’article 31C 28%
 - e) lorsque le barème de sortie est atteint 28%(33)
 
-Accès au logement 4 Les logements situés dans les immeubles visés à l’article 16, catégories 1 et 2, doivent être impérativement offerts à des candidats locataires dont le revenu déterminant n’excède pas un certain pourcentage du barème d’entrée fixé par le règlement et situé entre 75% et 95% du dit barème.(25) Barème de sortie 5 Le barème de sortie correspond au barème d’entrée multiplié par 1,75. (18)
+Accès au logement 4 Les logements situés dans les immeubles visés à l’article 16, catégories 1 et 2, doivent être impérativement offerts à des candidats locataires dont le revenu déterminant n’excède pas un certain pourcentage du barème d’entrée fixé par le règlement et situé entre 75% et 95% du dit barème.(25) 5 Le barème de sortie correspond au barème d’entrée multiplié par 1,75. (18)
 
 #### Art. 30A(21) Subvention personnalisée au logement pour les immeubles HM <a id="art-30a"></a>
 
@@ -393,11 +393,11 @@ Surtaxe 1 Le locataire dont le revenu dépasse le barème d’entrée est astrei
 
 #### Dépassement du barème de sortie
 
-Surtaxe accrue, congé 4 Dès que le revenu du locataire dépasse le barème de sortie, le taux d’effort est porté à 28% et le propriétaire de l’immeuble peut être requis par le département chargé d’appliquer la loi, ci-après le département, de résilier le bail.(33) 5 (18) Avis au locataire 6 Le locataire dont le revenu dépasse le barème de sortie est avisé par le service compétent de ce dépassement et des conséquences qui en découlent.
+Surtaxe accrue, congé 4 Dès que le revenu du locataire dépasse le barème de sortie, le taux d’effort est porté à 28% et le propriétaire de l’immeuble peut être requis par le département chargé d’appliquer la loi (ci-après : département) de résilier le bail.(33) 5 (18) Avis au locataire 6 Le locataire dont le revenu dépasse le barème de sortie est avisé par le service compétent de ce dépassement et des conséquences qui en découlent.
 
 ##### Art. 31A(21) Exceptions <a id="art-31a"></a>
 
-1 Les locataires d’un logement de la catégorie 4 ne bénéficiant pas d’une subvention personnalisée ne sont pas soumis aux limites de revenus fixés aux articles 30 et suivants; en revanche, les loyers de ces logements restent placés sous le contrôle de l’autorité compétente. 2 Le Conseil d’Etat peut autoriser le propriétaire d’un immeuble de la catégorie 1 ou 2 à renoncer, pour un certain nombre de logements, aux prestations de l’Etat. Les locataires de ces logements ne sont également pas soumis aux limites de revenus fixées à l’article 30; en revanche, les loyers de ces logements restent placés sous le contrôle de l’autorité compétente.(25) 3 Le Conseil d’Etat est autorisé à édicter des mesures exceptionnelles permettant de déroger en faveur du locataire au barème d’entrée et au barème de sortie, aux conditions d’octroi et au montant de l’allocation de logement et de la subvention personnalisée, ainsi que de réduire, voire de supprimer les surtaxes, ou de fixer un délai pour appliquer le taux d’effort prévu en cas de sous-occupation, en particulier pour des motifs sociaux. (25)
+1 Les locataires d’un logement de la catégorie 4 ne bénéficiant pas d’une subvention personnalisée ne sont pas soumis aux limites de revenus fixés aux articles 30 et suivants; en revanche, les loyers de ces logements restent placés sous le contrôle de l’autorité compétente. 2 Le Conseil d’Etat peut autoriser le propriétaire d’un immeuble de la catégorie 1 ou 2 à renoncer, pour un certain nombre de logements, aux prestations de l’Etat. Les locataires de ces logements ne sont également pas soumis aux limites de revenus fixées à l’article 30; en revanche, les loyers de ces logements restent placés sous le contrôle de l’autorité compétente.(25) 3 Le Conseil d’Etat est autorisé à édicter des mesures exceptionnelles permettant de déroger en faveur du locataire au barème d’entrée et au barème de sortie, aux conditions d’octroi et au montant de l’allocation de logement et de la subvention personnalisée, ainsi que de réduire, voire de supprimer les surtaxes, ou de fixer un délai pour appliquer le taux d’effort prévu en cas de sous-occupation, en particulier pour des motifs sociaux.(25)
 
 ##### Art. 31B(18) Autres conditions relatives aux locataires <a id="art-31b"></a>
 
@@ -412,7 +412,7 @@ Congé 1 Le propriétaire de l’immeuble peut être requis par le service comp�
 - c) loyer théorique :le loyer théorique du logement s’obtient en multipliant le revenu par le taux d’effort visé à l’article 30;
 - d) taux d’effort : le taux d’effort est le pourcentage minimum du revenu déterminant à consacrer au loyer; (18) (25)
 - e) sous-occupation : il y a sous-occupation lorsque le nombre de pièces du logement dépasse de plus de deux unités le nombre de personnes occupant le logement;
-- f) personnes occupant le logement : sont considérées comme occupant le logement, les personnes ayant un domicile légal, déclaré à l’office cantonal de la population, identique à celui du titulaire du bail;(25)
+- f) personnes occupant le logement : sont considérées comme occupant le logement, les personnes ayant un domicile légal, déclaré à l’office cantonal de la population et des migrations(42), identique à celui du titulaire du bail; (25)
 - g) garde partagée en cas de divorce : la conclusion d’un bail en sous-occupation lors de garde partagée d’enfants mineurs, pour autant que le taux de garde attribué et effectif soit d’au moins 40%, est admise.(25) Dispositions d’exécution
 
 2 Le Conseil d’Etat édicte les dispositions d’exécution de la présente loi. Il détermine notamment la période de prise en considération du revenu, les normes d’occupation des logements, les conditions de perception de la surtaxe et celles d’octroi de l’allocation de logement.(18)
@@ -481,7 +481,7 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 
 ##### Art. 39D(27) Prêts à terme consentis aux coopératives d’habitation <a id="art-39d"></a>
 
-1 Le Conseil d’Etat peut accorder des prêts avec intérêt, garantis par nantissement des parts sociales de coopératives d’habitation dont les statuts remplissent les conditions de l’article 13B et dont les fonds propres sont insuffisants pour couvrir ses frais dans le cadre d’un projet de construction de logements. 2 Le Conseil d’Etat fixe les conditions de prêt, notamment : – son taux, le taux de référence étant le taux moyen des emprunts de l’Etat; – son montant, qui ne doit pas dépasser 10% du prix de revient estimé du projet, tel qu’agréé par l’office du logement; – les modalités de sa libération; – l’affectation des sommes prêtées. 3 Le prêt ne peut être accordé que sur la base d’un plan localisé de quartier ou d’une autorisation préalable ou définitive de construire entrés en force. Il doit être remboursé 6 mois au plus tard après la date moyenne de prise de possession des logements par leurs locataires. Il peut être dénoncé si le chantier n’a pas été ouvert dans les 5 ans à compter de son octroi.
+1 Le Conseil d’Etat peut accorder des prêts avec intérêt, garantis par nantissement des parts sociales de coopératives d’habitation dont les statuts remplissent les conditions de l’article 13B et dont les fonds propres sont insuffisants pour couvrir ses frais dans le cadre d’un projet de construction de logements. 2 Le Conseil d’Etat fixe les conditions de prêt, notamment : – son taux, le taux de référence étant le taux moyen des emprunts de l’Etat; – son montant, qui ne doit pas dépasser 10% du prix de revient estimé du projet, tel qu’agréé par l'office cantonal du logement et de la planification foncière (42); – les modalités de sa libération; – l’affectation des sommes prêtées. 3 Le prêt ne peut être accordé que sur la base d’un plan localisé de quartier ou d’une autorisation préalable ou définitive de construire entrés en force. Il doit être remboursé 6 mois au plus tard après la date moyenne de prise de possession des logements par leurs locataires. Il peut être dénoncé si le chantier n’a pas été ouvert dans les 5 ans à compter de son octroi.
 
 ##### Art. 39E(27) Prêts à terme consentis aux coopérateurs <a id="art-39e"></a>
 
@@ -562,7 +562,9 @@ Immeubles 1 Les immeubles édifiés antérieurement au 1er janvier 1978, au bén
 3 (37) 4 Les immeubles construits en vertu de la loi concernant l’attribution de subventions pour la construction et la transformation de maisons d’accueil pour personnes âgées, du 30 juin 1967, ne bénéficiant pas d’une autre aide de l’Etat en faveur du logement, ne sont pas soumis aux dispositions de la présente loi. Aide de l’Etat 5 Toutefois, si l’aide de l’Etat consiste notamment dans l’octroi de subventions ou d’une exonération fiscale, le Conseil d’Etat peut, avec l’accord du propriétaire, soit :
 
 - a) introduire avant les échéances prévues, une dégressivité de cette aide dans le sens des articles 23 et 24 de la présente loi;
-- b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9) 6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à aucun immeuble à caractère social.
+- b) prolonger l’aide de l’Etat conformément aux articles 23, alinéa 2, et 24, alinéa 2. (9)
+
+6 Le présent article est abrogé d’office dès que le département compétent constate qu’il n’est plus applicable à aucun immeuble à caractère social.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -659,3 +661,5 @@ c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vig
 40\. n.t. : 35/2, 44/5, 46/1 28.11.2010 01.01.2011
 
 41\. n.t. : 35/2 11.10.2012 01.01.2013
+
+42\. n.t. : rectification selon 7C/1, B 2 05 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2) 15.05.2014 15.05.2014

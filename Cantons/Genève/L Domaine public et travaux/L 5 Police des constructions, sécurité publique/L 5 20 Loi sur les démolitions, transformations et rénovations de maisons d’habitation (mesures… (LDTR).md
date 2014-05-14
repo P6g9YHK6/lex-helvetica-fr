@@ -4,7 +4,7 @@ nr: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 short: "LDTR"
 link: "https://www.lexfind.ch/fe/de/tol/31561"
-version_date: "2012-09-03"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -59,7 +59,7 @@ Transformation 1 Par transformation, on entend tous les travaux qui ont pour obj
 
 ### Art. 4 Compétence <a id="art-4"></a>
 
-Le département de l’urbanisme(17) (ci-après : département) est l’autorité compétente pour l’application de la présente loi.
+Le département de l’aménagement, du logement et de l’énergie(18) (ci-après : département) est l’autorité compétente pour l’application de la présente loi.
 
 ## Chapitre II Démolitions
 
@@ -182,7 +182,7 @@ Les dispositions de la présente section ont pour buts :
 
 #### Art. 17 Crédit d’investissement <a id="art-17"></a>
 
-1 Un crédit de 20 000 000 F est ouvert au Conseil d’Etat au titre de subvention cantonale d’investissement pour encourager la rénovation et de permettre la mise en oeuvre de ce bonus conjoncturel. Budgets d’investissement 2 Ce crédit est réparti en 2 tranches annuelles de 10 000 000 F inscrites au budget d’investissement des années 1996 et 1997 sous la rubrique 52.01.00.568.01. Financement 3 Le financement de ce crédit est assuré par le recours à l’emprunt dans les limites du cadre directeur du plan financier quadriennal adopté le 2 septembre 1992 par le Conseil d’Etat fixant à environ 250 millions de francs le maximum des investissements annuels, dont les charges en intérêts et en amortissements sont à couvrir par l’impôt. Amortissement 4 L’investissement est amorti chaque année d’un montant calculé sur sa valeur résiduelle et est porté au compte de fonctionnement. Crédit complémentaire d’investissement 5 Un crédit complémentaire de 10 000 000 F au sens de l’alinéa 1 est ouvert au Conseil d’Etat. Ce crédit ne figure pas au budget d’investissement 1997. Il sera comptabilisé au compte d’investissement en 1997 sous la rubrique 52.01.00.568.01.(1) Evaluation 6 Tous les 2 ans, le Conseil d'Etat transmet au Grand Conseil le rapport de la commission d'attribution. (8) Crédit d’investissement 7 Un second crédit supplémentaire de 20 000 000 F est ouvert au Conseil d’Etat au titre de subvention cantonale d’investissement pour encourager la rénovation et permettre la mise en œuvre de ce bonus conjoncturel. Ce crédit est réparti en tranches annuelles inscrites au budget d’investissement dès 2004 sous la rubrique 52.01.00.568.01.(8) Loi sur la gestion administrative et financière de l’Etat 8 La présente section est soumise aux dispositions de la loi sur la gestion administrative et financière de l’Etat, du 7 octobre 1993. (1)
+1 Un crédit de 20 000 000 F est ouvert au Conseil d’Etat au titre de subvention cantonale d’investissement pour encourager la rénovation et de permettre la mise en oeuvre de ce bonus conjoncturel. Budgets d’investissement 2 Ce crédit est réparti en 2 tranches annuelles de 10 000 000 F inscrites au budget d’investissement des années 1996 et 1997 sous la rubrique 52.01.00.568.01. Financement 3 Le financement de ce crédit est assuré par le recours à l’emprunt dans les limites du cadre directeur du plan financier quadriennal adopté le 2 septembre 1992 par le Conseil d’Etat fixant à environ 250 millions de francs le maximum des investissements annuels, dont les charges en intérêts et en amortissements sont à couvrir par l’impôt. Amortissement 4 L’investissement est amorti chaque année d’un montant calculé sur sa valeur résiduelle et est porté au compte de fonctionnement. Crédit complémentaire d’investissement 5 Un crédit complémentaire de 10 000 000 F au sens de l’alinéa 1 est ouvert au Conseil d’Etat. Ce crédit ne figure pas au budget d’investissement 1997. Il sera comptabilisé au compte d’investissement en 1997 sous la rubrique 52.01.00.568.01.(1) Evaluation 6 Tous les 2 ans, le Conseil d'Etat transmet au Grand Conseil le rapport de la commission d'attribution. (8) Crédit d’investissement 7 Un second crédit supplémentaire de 20 000 000 F est ouvert au Conseil d’Etat au titre de subvention cantonale d’investissement pour encourager la rénovation et permettre la mise en œuvre de ce bonus conjoncturel. Ce crédit est réparti en tranches annuelles inscrites au budget d’investissement dès 2004 sous la rubrique 52.01.00.568.01.(8) Loi sur la gestion administrative et financière de l’Etat 8 La présente section est soumise aux dispositions de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013 (18).(1)
 
 #### Art. 18 Utilisation <a id="art-18"></a>
 
@@ -244,7 +244,7 @@ Constitue notamment un motif légitime de maintenir un appartement vide le dép�
 
 #### Art. 29 Obligation d’annoncer <a id="art-29"></a>
 
-Tout appartement laissé vide doit être annoncé par son propriétaire ou son gérant dans les 3 mois à l’office cantonal de la population. Celui-ci avise alors le département.
+Tout appartement laissé vide doit être annoncé par son propriétaire ou son gérant dans les 3 mois à l’office cantonal de la population et des migrations (18). Celui-ci avise alors le département.
 
 #### Art. 30 Demande de renseignements <a id="art-30"></a>
 
@@ -401,3 +401,4 @@ n.t. : 6/3 paragraphe 4; a. : 9/5b, 9/5c
 | 15. n.t. : rectification selon 7C/1, B 2 05 (45 (note), 45/1, 45/2, 45/5) | 01.01.2011 | 01.01.2011 |
 | 16. n.t. : rectification selon 7C/1, B 2 05 (38) | 15.11.2011 | 15.11.2011 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (4) | 03.09.2012 | 03.09.2012 |
+| 18. n.t. : rectification selon 7C/1, B 2 05 (4, 17/8, 29) | 15.05.2014 | 15.05.2014 |
