@@ -4,7 +4,7 @@ nr: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 short: "LIASI"
 link: "https://www.lexfind.ch/fe/de/tol/31759"
-version_date: "2012-11-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2007-06-19"
 source_format: "pdf"
@@ -36,7 +36,7 @@ Les prestations de l'aide sociale individuelle sont les suivantes :
 
 ### Art. 3 Organes d'exécution <a id="art-3"></a>
 
-1 L'Hospice général est l'organe d'exécution de la présente loi sous la surveillance du département de la solidarité et de l'emploi (ci-après : département). 2 Le service des prestations complémentaires gère et verse les prestations d'aide sociale pour les personnes :
+1 L'Hospice général est l'organe d'exécution de la présente loi sous la surveillance du département de l'emploi, des affaires sociales et de la santé (8) (ci-après : département). 2 Le service des prestations complémentaires gère et verse les prestations d'aide sociale pour les personnes :
 
 - a) en âge AVS;
 - b) au bénéfice d'une rente de l'assurance-invalidité, au sens de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959;
@@ -181,7 +181,7 @@ Le bénéficiaire de prestations d'aide financière est tenu de participer activ
 
 ##### Art. 22(4) Revenus pris en compte <a id="art-22"></a>
 
-1 Sont pris en compte les revenus et les déductions sur le revenu prévu aux articles 4 et 5 de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, sousréserve des exceptions figurant aux alinéas 2 et 3 ci-dessous. 2 Ne font pas partie du revenu pris en compte :
+1 Sont pris en compte les revenus et les déductions sur le revenu prévu aux articles 4 et 5 de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, sous réserve des exceptions figurant aux alinéas 2 et 3 ci-dessous. 2 Ne font pas partie du revenu pris en compte :
 
 - a) les allocations de naissance;
 - b) les prestations pour impotence versées par l'assurance-vieillesse et survivants, l'assurance-invalidité, l'assurance-accidents, l'assurance militaire;
@@ -361,7 +361,7 @@ Les personnes qui, en application de la législation fédérale sur l'asile, son
 
 ###### Art. 45 Subsidiarité des prestations et procédure <a id="art-45"></a>
 
-1 Les prestations d'aide d'urgence sont subsidiaires à toute autre prestation ou source de revenu. 2 Le demandeur doit collaborer à l'établissement des faits nécessaires au traitement de sa demande. 3 Le demandeur obtient l'aide d'urgence sur présentation d'un document de contrôle établi par l'office cantonal de la population attestant de son identité et de sa situation juridique. L'office cantonal est tenu d'établir ce document séance tenante, le cas échéant à titre provisoire. 4 Le règlement d'exécution fixe la procédure.
+1 Les prestations d'aide d'urgence sont subsidiaires à toute autre prestation ou source de revenu. 2 Le demandeur doit collaborer à l'établissement des faits nécessaires au traitement de sa demande. 3 Le demandeur obtient l'aide d'urgence sur présentation d'un document de contrôle établi par l'office cantonal de la population et des migrations (8) attestant de son identité et de sa situation juridique. L'office cantonal est tenu d'établir ce document séance tenante, le cas échéant à titre provisoire. 4 Le règlement d'exécution fixe la procédure.
 
 ###### Art. 46 Information <a id="art-46"></a>
 
@@ -469,3 +469,4 @@ n.t. : 22, 25 (note), 25/1
 
 | 7. n.t. : 3/2 | 11.02.2011 | 01.11.2012 |
 |---|---|---|
+| 8. n.t. : rectification selon 7C/1, B 2 05 (3/1, 45/3) | 15.05.2014 | 15.05.2014 |

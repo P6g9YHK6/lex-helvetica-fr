@@ -4,7 +4,7 @@ nr: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 short: "LPRVers"
 link: "https://www.lexfind.ch/fe/de/tol/30977"
-version_date: "2013-03-04"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -68,7 +68,7 @@ Les requêtes en autorisation de construire font l'objet d'un préavis, notammen
 
 ## Art. 8 Terres agricoles <a id="art-8"></a>
 
-Sauf dérogation accordée par le département de l’intérieur, de la mobilité et de l’environnement (5) ou convention particulière conclue entre ce département et les exploitants, les terrains sis en zone agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
+Sauf dérogation accordée par le département de l’environnement, des transports et de l’agriculture (8) ou convention particulière conclue entre ce département et les exploitants, les terrains sis en zone agricole, compris à l'intérieur du périmètre du plan de protection visé à l'article 2, sont cultivés selon les exigences des prestations écologiques requises, soit une agriculture respectueuse de l'environnement et des cycles naturels, fondée sur le principe de l'exploitation durable.
 
 ## Art. 9 Frondaisons <a id="art-9"></a>
 
@@ -80,7 +80,7 @@ Le cadre végétal doit être sauvegardé. Au besoin, la direction générale de
 
 ## Art. 11 Zones dangereuses <a id="art-11"></a>
 
-1 La zone de danger dû aux crues est régie par les dispositions de l'ordonnance sur l’aménagement des cours d’eau, du 2 novembre 1994 (OACE), et la loi sur les eaux, du 5 juillet 1961. 2 La zone de glissement est régie par l'article 139 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. (6)
+1 La zone de danger dû aux crues est régie par les dispositions de l'ordonnance fédérale sur l’aménagement des cours d’eau, du 2 novembre 1994 (OACE), et la loi sur les eaux, du 5 juillet 1961. 2 La zone de glissement est régie par l'article 139 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. (6)
 
 ## Art. 12 Restriction du droit de propriété <a id="art-12"></a>
 
@@ -88,7 +88,7 @@ Les restrictions du droit de propriété résultant de l'application de la prés
 
 ## Art. 13 Recours <a id="art-13"></a>
 
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département de l’urbanisme(5) prises en application de la présente loi et de ses dispositions d'exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’urbanisme (5). Ont également qualité pour recourir les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
+1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département de l’aménagement, du logement et de l’énergie(8) prises en application de la présente loi et de ses dispositions d'exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’aménagement, du logement et de l’énergie (8). Ont également qualité pour recourir les communes et les associations d'importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l'étude des questions relatives à l'aménagement du territoire et à la protection de l'environnement, des monuments, de la nature et des sites.
 
 ## Art. 14 Oppositions <a id="art-14"></a>
 
@@ -114,3 +114,4 @@ Modifications :
 | 5. n.t. : rectification selon 7C/1, B 2 05 (8, 13/1, 13/2) | 03.09.2012 | 03.09.2012 |
 | 6. n.t. : 11/2 | 11.10.2012 | 01.01.2013 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (15) | 04.03.2013 | 04.03.2013 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (8, 13/1, 13/2) | 15.05.2014 | 15.05.2014 |
