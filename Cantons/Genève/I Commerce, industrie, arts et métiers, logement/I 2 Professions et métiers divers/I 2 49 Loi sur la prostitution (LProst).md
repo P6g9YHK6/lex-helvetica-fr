@@ -4,7 +4,7 @@ nr: "I 2 49"
 title: "Loi sur la prostitution"
 short: "LProst"
 link: "https://www.lexfind.ch/fe/de/tol/31854"
-version_date: "2013-03-23"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2010-05-01"
 source_format: "pdf"
@@ -44,7 +44,7 @@ Sont réservées les autres dispositions de droit fédéral et cantonal dont le 
 
 1 Toute personne qui se prostitue est tenue, préalablement au début de son activité, de se présenter personnellement à l’autorité compétente. Elle doit être majeure. (2) 2 Le Conseil d’Etat fixe les modalités de cette procédure qui est gratuite et au cours de laquelle la personne qui s’annonce est dûment informée que ses coordonnées (civilité, nom, prénom, date de naissance, nationalité, adresse complète et coordonnées téléphoniques) :
 
-- a) sont transmises d’office à l’administration fiscale cantonale, ainsi qu’à l’office cantonal de la population;
+- a) sont transmises d’office à l’administration fiscale cantonale, ainsi qu’à l’office cantonal de la population et des migrations (3);
 - b) peuvent être transmises sur demande écrite et motivée à l’Hospice général, à la caisse cantonale genevoise de chômage, à l’office cantonal de l’inspection et des relations du travail, ainsi qu’aux assurances sociales.(2)
 
 3 La législation en matière de protection de la personnalité et de protection des données est applicable. 4 La personne se prostituant obtient systématiquement des informations circonstanciées lorsqu’elle s’annonce aux autorités compétentes. (2) 5 Elle peut être orientée si nécessaire vers des structures d'accueil et de soutien.
@@ -229,3 +229,4 @@ Modifications :
 | 1. a. : 10/d, 17/d (ATF 137 I 167) | 12.04.2011 | 12.04.2011 |
 |---|---|---|
 | 2. n. : 4A; n.t. : 4/1, 4/2, 4/4, 12/a, 19/a | 25.01.2013 | 23.03.2013 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (4/2a) | 15.05.2014 | 15.05.2014 |

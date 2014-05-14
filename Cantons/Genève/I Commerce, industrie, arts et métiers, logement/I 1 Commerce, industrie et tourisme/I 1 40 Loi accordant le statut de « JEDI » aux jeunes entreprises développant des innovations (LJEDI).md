@@ -4,7 +4,7 @@ nr: "I 1 40"
 title: "Loi accordant le statut de « JEDI » aux jeunes entreprises développant des innovations"
 short: "LJEDI"
 link: "https://www.lexfind.ch/fe/de/tol/31880"
-version_date: "2011-02-08"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2011-02-08"
 source_format: "pdf"
@@ -37,7 +37,7 @@ Sont considérées comme des « JEDI » les personnes morales qui, cumulativemen
 
 ## Art. 3 Autorité compétente <a id="art-3"></a>
 
-Le département des affaires régionales, de l'économie et de la santé est compétent pour accorder le statut de « JEDI ».
+Le département de la sécurité et de l'économie(1) est compétent pour accorder le statut de « JEDI ».
 
 ## Art. 4 Traitement administratif <a id="art-4"></a>
 
@@ -53,4 +53,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ## Laccordant le statut de « JEDI » aux jeunes entreprises développant des innovations
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (3) | 15.05.2014 | 15.05.2014 |
+|---|---|---|

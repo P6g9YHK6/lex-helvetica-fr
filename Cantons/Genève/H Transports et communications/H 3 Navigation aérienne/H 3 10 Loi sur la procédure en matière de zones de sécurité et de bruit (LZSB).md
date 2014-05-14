@@ -4,7 +4,7 @@ nr: "H 3 10"
 title: "Loi sur la procédure en matière de zones de sécurité et de bruit"
 short: "LZSB"
 link: "https://www.lexfind.ch/fe/de/tol/31097"
-version_date: "2012-09-03"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 - b) à un affichage dans les communes intéressées;
 - c) au dépôt des projets de plans dans les mairies de ces communes.
 
-2 Toute personne domiciliée dans le canton de Genève et toute association intéressée peuvent consulter les projets de plans, soit au département de l’urbanisme (2), soit à la mairie, et formuler des observations. 3 Les communes transmettent les observations qu’elles ont reçues au département de l’urbanisme (2) à l’expiration d’un délai de 2 mois dès la publication dans la Feuille d’avis officielle. 4 Dans le même délai, les communes intéressées au sens de l’alinéa 1, lettre b, transmettent au département de l’urbanisme (2) le préavis du Conseil municipal.
+2 Toute personne domiciliée dans le canton de Genève et toute association intéressée peuvent consulter les projets de plans, soit au département de l’aménagement, du logement et de l’énergie(3), soit à la mairie, et formuler des observations. 3 Les communes transmettent les observations qu’elles ont reçues au département de l’aménagement, du logement et de l’énergie (3) à l’expiration d’un délai de 2 mois dès la publication dans la Feuille d’avis officielle. 4 Dans le même délai, les communes intéressées au sens de l’alinéa 1, lettre b, transmettent au département de l’aménagement, du logement et de l’énergie (3) le préavis du Conseil municipal.
 
 ## Art. 2 Approbation <a id="art-2"></a>
 
@@ -36,7 +36,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ## Art. 3 Mise à l’enquête publique <a id="art-3"></a>
 
-1 Les plans adoptés par le Grand Conseil sont mis à l’enquête publique pendant 30 jours dans les communes intéressées. 2 Le dépôt des plans à la mairie et au département de l’urbanisme (2) est annoncé par une insertion effectuée par ce dernier dans la Feuille d’avis officielle et par affichage dans la commune. 3 Durant le délai d’enquête de 30 jours, les oppositions aux plans peuvent être adressées par écrit et motivées, soit à la mairie, soit au département de l’urbanisme (2). 4 Dans un délai de 15 jours dès la clôture de l’enquête, la mairie transmet le dossier des oppositions avec les observations éventuelles de la commune au département de l’urbanisme(2). 5 Le Conseil d’Etat transmet le dossier complet, conformément à l’article 43 de la loi fédérale sur l’aviation (2), du 21 décembre 1948, à l’Office fédéral de l’aviation civile (2).
+1 Les plans adoptés par le Grand Conseil sont mis à l’enquête publique pendant 30 jours dans les communes intéressées. 2 Le dépôt des plans à la mairie et au département de l’aménagement, du logement et de l’énergie (3) est annoncé par une insertion effectuée par ce dernier dans la Feuille d’avis officielle et par affichage dans la commune. 3 Durant le délai d’enquête de 30 jours, les oppositions aux plans peuvent être adressées par écrit et motivées, soit à la mairie, soit au département de l’aménagement, du logement et de l’énergie(3). 4 Dans un délai de 15 jours dès la clôture de l’enquête, la mairie transmet le dossier des oppositions avec les observations éventuelles de la commune au département de l’aménagement, du logement et de l’énergie(3). 5 Le Conseil d’Etat transmet le dossier complet, conformément à l’article 43 de la loi fédérale sur l’aviation (2), du 21 décembre 1948, à l’Office fédéral de l’aviation civile (2).
 
 ## Art. 4 Force obligatoire <a id="art-4"></a>
 
@@ -59,3 +59,4 @@ Modifications :
 | 1. n.t. : dénomination du département (1/2-4, 3/2-4) | 28.04.1994 | 25.06.1994 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (cons., 1/1 phr. 1, 1/2, 1/3, 1/4, 2/3, 3/2, 3/3, 3/4, 3/5, 4) | 03.09.2012 | 03.09.2012 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (1/2, 1/3, 1/4, 3/2, 3/3, 3/4) | 15.05.2014 | 15.05.2014 |

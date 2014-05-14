@@ -4,7 +4,7 @@ nr: "I 1 10"
 title: "Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires"
 short: "LCDIPJ"
 link: "https://www.lexfind.ch/fe/de/tol/31390"
-version_date: "2011-01-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale co
 
 ### Art. 4 Autorité compétente <a id="art-4"></a>
 
-Le département des affaires régionales, de l'économie et de la santé (4) est l'autorité cantonale compétente pour :
+Le département de la sécurité et de l'économie(6) est l'autorité cantonale compétente pour :
 
 - a) appliquer le droit fédéral régissant l'indication et la surveillance des prix;
 - b) collaborer avec les autorités fédérales prévues par ce droit. (2)
@@ -45,7 +45,7 @@ Le département des affaires régionales, de l'économie et de la santé (4) est
 
 ### Art. 14(2) Autorité compétente <a id="art-14"></a>
 
-1 Le département des affaires régionales, de l'économie et de la santé (4) prononce l'amende prévue par :
+1 Le département de la sécurité et de l'économie(6) prononce l'amende prévue par :
 
 - a) l'article 24 de la loi fédérale contre la concurrence déloyale;
 - b) l'article 13 de la présente loi.
@@ -80,3 +80,4 @@ a. : 5, 6, 7, 8, 9, 10, 11, 12
 |---|---|---|
 | 4. n.t. : rectification selon 7C/1, B 2 05 (4, 14/1) | 18.05.2010 | 18.05.2010 |
 | 5. a. : chap. I, 1, 2, 3 | 28.11.2010 | 01.01.2011 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (4, 14/1) | 15.05.2014 | 15.05.2014 |
