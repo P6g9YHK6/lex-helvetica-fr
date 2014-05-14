@@ -4,7 +4,7 @@ nr: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 short: "LEP"
 link: "https://www.lexfind.ch/fe/de/tol/31330"
-version_date: "2013-01-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -42,7 +42,7 @@ Les formalités qui précèdent doivent être accomplies avant l’ouverture du 
 
 ### Art. 4(11) <a id="art-4"></a>
 
-L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département des affaires régionales, de l'économie et de la santé(14) (ci-après : département).
+L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de la sécurité et de l'économie (16) (ci-après : département).
 
 ### Section 1 Professions ambulantes
 
@@ -347,7 +347,7 @@ Modifications :
 | 2. n. : 15bis | 03.10.1936 | 12.11.1936 |
 | 3. n.t. : intitulé de la loi | 15.11.1958 | 01.04.1959 |
 
-Création du RSG
+Création du rs/GE
 
 | 4. n.t. : 13, 17, nouvelle numérotation des articles 18-40 | 18.02.1959 | 01.04.1959 |
 |---|---|---|
@@ -366,3 +366,4 @@ Création du RSG
 | 13. n.t. : 3/1, 22/2 phr. 2, 38/1 | 17.11.2006 | 27.01.2007 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (4) | 18.05.2010 | 18.05.2010 |
 | 15. a. : 12/2 phr. 2 | 27.11.2011 | 01.01.2013 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (4) | 15.05.2014 | 15.05.2014 |

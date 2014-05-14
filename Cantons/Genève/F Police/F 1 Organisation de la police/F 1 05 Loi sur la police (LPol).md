@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2013-09-09"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Autorité supérieure <a id="art-1"></a>
 
-Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité (62) (ci-après : département).
+Tous les services de police sont placés sous l’autorité du conseiller d’Etat chef du département de la sécurité et de l’économie (66) (ci-après : département).
 
 ### Art. 2 Attributions du secrétaire général du département <a id="art-2"></a>
 
@@ -42,7 +42,7 @@ Le secrétaire général du département, placé sous les ordres directs du cons
 - b) de veiller à l’observation des lois et règlements de police (police administrative);
 - c) d’assurer la tranquillité, la sécurité et l’ordre publics, notamment en matière de circulation;
 - d) de la police rurale;
-- e) de la police des étrangers, pour autant que celle-ci n’incombe pas au directeur de l’office cantonal de la population. (24)
+- e) de la police des étrangers, pour autant que celle-ci n’incombe pas au directeur de l’office cantonal de la population et des migrations (66).(24)
 
 2 Le corps de police assure en outre l’exécution des décisions prises par les autorités judiciaires et administratives. 3 Le corps de police est également chargé de la coordination des préparatifs et de la conduite en cas de catastrophe et en matière de défense générale. (24)
 
@@ -550,3 +550,4 @@ n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49; n.t. : 28
 | 63. n.t. : 36/4, 39/5, 43D/1 | 14.09.2012 | 23.03.2013 |
 | 64. n. : 21A, 21B, 22 | 21.02.2013 | 20.04.2013 |
 | 65. n.t. : rectification selon 7C/1, B 2 05 (25A/1) | 09.09.2013 | 09.09.2013 |
+| 66. n.t. : rectification selon 7C/1, B 2 05 (1, 3/1e) | 15.05.2014 | 15.05.2014 |

@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2013-03-04"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1190,7 +1190,7 @@ Le débiteur des droits de succession et d’enregistrement peut recourir au Tri
 
 ###### Art. 266 Avance des frais <a id="art-266"></a>
 
-Le département de la sécurité(240) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité et de l’économie (243) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 
 ###### Art. 267 Recouvrement <a id="art-267"></a>
 
@@ -1769,7 +1769,7 @@ Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présen
 
 ##### Art. 404(166) Perception <a id="art-404"></a>
 
-L’impôt est perçu par le département de la sécurité(240) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département de l’environnement, des transports et de l’agriculture(243) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 
 ##### Art. 405(166) Montant <a id="art-405"></a>
 
@@ -1897,7 +1897,7 @@ L’impôt sur les taxis et les ambulances est de 128 F.
 
 ##### Art. 424 Dégrèvement <a id="art-424"></a>
 
-Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des véhicules (242), l’impôt cesse d’être dû et le montant correspondant à la période non courue est restitué au détenteur.
+Dès que les plaques de contrôle sont déposées en mains de la direction générale des véhicules (243), l’impôt cesse d’être dû et le montant correspondant à la période non courue est restitué au détenteur.
 
 ##### Art. 425 Divisibilité <a id="art-425"></a>
 
@@ -1921,7 +1921,7 @@ Pour les véhicules au bénéfice d’un permis de circulation à court terme, l
 
 ##### Art. 429(209) Non-paiement de l’impôt <a id="art-429"></a>
 
-1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules (242) prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, la direction générale des véhicules (243) prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
 ##### Art. 430(209) Réclamation – Recours <a id="art-430"></a>
 
@@ -1994,7 +1994,7 @@ f) plaque professionnelle 150 F
 
 ###### Art. 436(209) Non-paiement de l’impôt <a id="art-436"></a>
 
-1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules (242) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, la direction générale des véhicules (243) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
 ###### Art. 437(228) <a id="art-437"></a>
 
@@ -2548,3 +2548,5 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 241\. n.t. : 175/b, 197/h, 198/j, 198/k, 198/r, 212/3, 221/1, 227/1 11.10.2012 01.01.2013
 
 242\. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2) 04.03.2013 04.03.2013
+
+243\. n.t. : rectification selon 7C/1, B 2 05 (266, 404, 424, 429/2, 436/2) 15.05.2014 15.05.2014

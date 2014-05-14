@@ -4,7 +4,7 @@ nr: "L 1 50"
 title: "Loi sur le remembrement foncier urbain"
 short: "LRFU"
 link: "https://www.lexfind.ch/fe/de/tol/31562"
-version_date: "2013-11-11"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -78,7 +78,7 @@ Dès l’ouverture de l’enquête publique ou, si elle n’a pas lieu, dès la 
 
 #### Art. 10 Mesure de sauvegarde <a id="art-10"></a>
 
-1 Lorsqu’une opération de remembrement foncier se révèle désirable, le département de l’urbanisme (14) (ci-après : département) peut refuser toute autorisation tant qu’un projet de remembrement foncier n’a pas été approuvé. 2 Dans ce cas, les intéressés peuvent eux-mêmes soumettre un projet de remembrement foncier au département, conformément aux dispositions de l’article 28.
+1 Lorsqu’une opération de remembrement foncier se révèle désirable, le département de l’aménagement, du logement et de l’énergie (16) (ci-après : département) peut refuser toute autorisation tant qu’un projet de remembrement foncier n’a pas été approuvé. 2 Dans ce cas, les intéressés peuvent eux-mêmes soumettre un projet de remembrement foncier au département, conformément aux dispositions de l’article 28.
 
 #### Art. 11 Actes préparatoires <a id="art-11"></a>
 
@@ -209,7 +209,7 @@ Dès l’approbation du projet par les propriétaires ou, le cas échéant, dès
 
 ##### Art. 35 Recours <a id="art-35"></a>
 
-1 Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier peut recourir contre les décisions prises par le Conseil d’Etat, en application de l’article 33, auprès du Tribunal administratif de première instance (ci-après : tribunal), siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation(13).(12) 2 Les dispositions du présent article ne sont pas applicables aux propriétaires qui ont adhéré à l’ensemble du projet de remembrement. (1)
+1 Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier peut recourir contre les décisions prises par le Conseil d’Etat, en application de l’article 33, auprès du Tribunal administratif de première instance (ci-après : tribunal), siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation(13). 2 Les dispositions du présent article ne sont pas applicables aux propriétaires qui ont adhéré à l’ensemble du projet de remembrement. (1)
 
 ##### Art. 36 Compétence du tribunal(12) <a id="art-36"></a>
 
@@ -235,7 +235,7 @@ La compétence de la chambre administrative de la Cour de justice (11) est limit
 
 ##### Art. 41 Appel en cause <a id="art-41"></a>
 
-Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier et dont la situation peut être modifiée selon les conclusions du recourant doit être appelée en cause, soit par le recourant, soit d’office par la chambre administrative de la Cour de justice(11).(3)
+Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier et dont la situation peut être modifiée selon les conclusions du recourant doit être appelée en cause, soit par le recourant, soit d’office par la chambre administrative de la Cour de justice(11).
 
 ##### Art. 42 Procédure <a id="art-42"></a>
 
@@ -370,7 +370,7 @@ A moins que la présente loi n’en dispose autrement, la loi sur l’expropriat
 - a) des articles 1 à 5, 12 et 13 du titre I : Droits d’expropriation;
 - b) du titre III : Mesures préalables à l’expropriation, en entier;
 - c) de l’article 43 du titre IV : Tribunal administratif de première instance (12);
-- d) des articles 62, lettre a, et 71 du titre VI : Recours à la chambre administrative de la Cour de justice (11);(4)
+- d) des articles 62, lettre a, et 71 du titre VI : Recours à la chambre administrative de la Cour de justice (11);
 - e) des articles 80 et 81A du titre VII : Exécution;
 - f) du titre VIII : Dispositions diverses et finales, en entier.
 
@@ -446,7 +446,7 @@ Le projet d’expropriation doit comporter :
 
 ##### Art. 79(1) Dispositions applicables et recours <a id="art-79"></a>
 
-1 Sous réserve des dispositions de la présente section, la procédure prévue par le titre V de la loi sur l’expropriation est applicable. (5) 2 Les décisions du tribunal(12) peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).(3) 3 L’article 50 de la loi sur l’expropriation est applicable devant la chambre administrative de la Cour de justice (11).(5)
+1 Sous réserve des dispositions de la présente section, la procédure prévue par le titre V de la loi sur l’expropriation est applicable. (5) 2 Les décisions du tribunal(12) peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11). 3 L’article 50 de la loi sur l’expropriation est applicable devant la chambre administrative de la Cour de justice (11).
 
 ##### Art. 80 Dépôt des dossiers <a id="art-80"></a>
 
@@ -454,7 +454,7 @@ Le département transmet au tribunal(12) le dossier de tous les cas figurant au 
 
 ##### Art. 81 Transaction <a id="art-81"></a>
 
-1 Toute transaction amiable ou conciliatoire doit être homologuée soit par le tribunal (12), soit par la chambre administrative de la Cour de justice (11).(5) 2 Le procès-verbal d’homologation doit indiquer séparément les divers éléments de l’indemnité; il a même valeur que les décisions définitives de l’instance qui l’a homologué.
+1 Toute transaction amiable ou conciliatoire doit être homologuée soit par le tribunal (12), soit par la chambre administrative de la Cour de justice (11). 2 Le procès-verbal d’homologation doit indiquer séparément les divers éléments de l’indemnité; il a même valeur que les décisions définitives de l’instance qui l’a homologué.
 
 ##### Art. 82(1) <a id="art-82"></a>
 
@@ -478,11 +478,11 @@ Le tribunal(12) ou la chambre administrative de la Cour de justice (11) tranche 
 
 ##### Art. 86 Recours <a id="art-86"></a>
 
-Les décisions du tribunal(12) peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).(3)
+Les décisions du tribunal(12) peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).
 
 ##### Art. 87 Compétence <a id="art-87"></a>
 
-1 La compétence de la chambre administrative de la Cour de justice (11) est limitée à l’examen des questions soumises au tribunal (12) en conformité de l’article 85. Procédure 2 L’article 50 de la loi sur l’expropriation est applicable devant la chambre administrative de la Cour de justice (11).(3) Décision 3 La chambre administrative de la Cour de justice (11) tranche simultanément les recours interjetés en application du présent paragraphe et les questions qui lui ont été soumises dans la procédure d’expropriation. 4 Les décisions sont communiquées au département et à l’entreprise de remembrement.
+1 La compétence de la chambre administrative de la Cour de justice (11) est limitée à l’examen des questions soumises au tribunal (12) en conformité de l’article 85. Procédure 2 L’article 50 de la loi sur l’expropriation est applicable devant la chambre administrative de la Cour de justice (11). Décision 3 La chambre administrative de la Cour de justice (11) tranche simultanément les recours interjetés en application du présent paragraphe et les questions qui lui ont été soumises dans la procédure d’expropriation. 4 Les décisions sont communiquées au département et à l’entreprise de remembrement.
 
 ##### § 3 Approbation du tableau définitif des estimations <a id="art-3-2"></a>
 
@@ -492,7 +492,7 @@ Les décisions du tribunal(12) peuvent faire l’objet d’un recours à la cham
 
 ##### Art. 89 Homologation <a id="art-89"></a>
 
-(11).(3) A l’échéance du délai prévu à l’article 88, alinéa 2, le tableau définitif est soumis pour homologation à la chambre administrative de la Cour de justice
+(11). A l’échéance du délai prévu à l’article 88, alinéa 2, le tableau définitif est soumis pour homologation à la chambre administrative de la Cour de justice
 
 ### Chapitre IV Distribution des nouveaux immeubles
 
@@ -739,9 +739,7 @@ Modifications :
 
 1\. n.t. : 42/1, 79; 06.12.1968 01.03.1969 a. : 35/2 (d. : 35/3 >> 35/2), 39/2, 82, 84/2, 86/2
 
-2\. n.t. : 124/d, 126/g 09.10.1969 01.01.1970
-
-3\. n.t. : §2 de la section 2 du chap. II du titre II; 39, 40-41, 42/1-2, 79/1-2, §2 de la section 3 du chap. III du titre III, 86, 87/1-3, 89 29.05.1970 21.06.1971
+2\. n.t. : 124/d, 126/g 09.10.1969 01.01.1970 3. n.t. : §2 de la section 2 du chap. II du titre II; 39, 40-41, 42/1-2, 79/1-2, §2 de la section 3 du chap. III du titre III, 86, 87/1‑3, 89 29.05.1970 21.06.1971
 
 4\. n.t. : 66/d, 79/1 30.04.1971 22.06.1971
 
@@ -766,3 +764,5 @@ Modifications :
 14\. n.t. : rectification selon 7C/1, B 2 05 (10/1) 03.09.2012 03.09.2012
 
 15\. n.t. : rectification selon 7C/1, B 2 05 (31/5) 11.11.2013 11.11.2013
+
+16\. n.t. : rectification selon 7C/1, B 2 05 (10/1) 15.05.2014 15.05.2014

@@ -4,7 +4,7 @@ nr: "L 7 05"
 title: "Loi sur l’expropriation pour cause d’utilité publique"
 short: "LEx-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31630"
-version_date: "2013-01-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2003-01-25"
 source_format: "pdf"
@@ -162,7 +162,7 @@ Est déterminante la valeur au jour de l’arrêté d’expropriation.
 
 1 Le projet est soumis au Conseil d’Etat :
 
-- a) par le département de l’urbanisme(26) (ci-après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt de l’Etat;
+- a) par le département de l’aménagement, du logement et de l’énergie (28) (ci‑après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt de l’Etat;
 - b) par le département, en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt d’une commune, à la requête de la commune intéressée, à moins qu’une loi n’en dispose autrement;
 - c) par le cessionnaire, dans le cas prévu par l’article 5.
 
@@ -237,7 +237,7 @@ L’expropriant, l’exproprié ou tout autre ayant droit peut, par requête dé
 
 ### Art. 46 Conciliation <a id="art-46"></a>
 
-1 Après avoir pris connaissance du dossier, le tribunal (25) convoque les parties en audience de conciliation. En tout temps 2 Le tribunal(25) doit, en outre, s’efforcer de concilier les parties en tout état de la procédure, pourvu qu’il n’en résulte aucun retard préjudiciable à leurs intérêts.
+Essai préalable 1 Après avoir pris connaissance du dossier, le tribunal (25) convoque les parties en audience de conciliation. En tout temps 2 Le tribunal(25) doit, en outre, s’efforcer de concilier les parties en tout état de la procédure, pourvu qu’il n’en résulte aucun retard préjudiciable à leurs intérêts.
 
 ### Art. 47 Transactions conciliatoires <a id="art-47"></a>
 
@@ -459,3 +459,4 @@ n.t. : 36/1; Remplacement de « commission cantonale de conciliation et d’esti
 | 26. n.t. : rectification selon 7C/1, B 2 05 (25/1a) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
 | 27. n.t. : 22A/3 | 11.10.2012 | 01.01.2013 |
+| 28. n.t. : rectification selon 7C/1, B 2 05 (25/1a) | 15.05.2014 | 15.05.2014 |
