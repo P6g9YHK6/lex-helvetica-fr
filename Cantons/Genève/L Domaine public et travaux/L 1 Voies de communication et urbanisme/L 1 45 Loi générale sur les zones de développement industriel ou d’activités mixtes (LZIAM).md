@@ -4,7 +4,7 @@ nr: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 short: "LZIAM"
 link: "https://www.lexfind.ch/fe/de/tol/31675"
-version_date: "2013-08-28"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2001-06-02"
 source_format: "pdf"
@@ -59,7 +59,7 @@ Le règlement directeur des zones de développement industriel ou d’activités
 
 1 Dans les zones de développement industriel et les zones de développement d’activités mixtes, le Conseil d’Etat peut, en vue de la délivrance de l’autorisation de construire, autoriser l’application des normes de la zone industrielle ou de la zone de développement d’activités mixtes au sens de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. Cette décision est subordonnée à l’approbation préalable :(12) a) des plans et règlements directeurs au sens des articles 2 et 3 ou, le cas échéant, d’un plan localisé de quartier fixant tout ou partie des éléments énoncés dans l’article 3 de la loi générale sur les zones de développement, du 29 juin 1957;
 
-- b) des conditions particulières applicables au projet présenté, notamment : 1° le prix du terrain, qui doit être agréé sur la base des prix admis dans chaque zone de développement industriel ou d’activités mixtes, 2° les loyers et les prix des locaux industriels ou artisanaux répondant à un besoin d’intérêt général, qui doivent respecter les montants maximums fixés pour chaque zone de développement d’activités mixtes par le Conseil d’Etat, 3° les loyers et les prix des locaux destinés à des activités tertiaires dans les zones de développement d’activités mixtes, dont les montants doivent être comparables aux prix du marché.(12) Constructions et installations de peu d’importance 2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’urbanisme (13) (ci-après : département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6) 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
+- b) des conditions particulières applicables au projet présenté, notamment : 1° le prix du terrain, qui doit être agréé sur la base des prix admis dans chaque zone de développement industriel ou d’activités mixtes, 2° les loyers et les prix des locaux industriels ou artisanaux répondant à un besoin d’intérêt général, qui doivent respecter les montants maximums fixés pour chaque zone de développement d’activités mixtes par le Conseil d’Etat, 3° les loyers et les prix des locaux destinés à des activités tertiaires dans les zones de développement d’activités mixtes, dont les montants doivent être comparables aux prix du marché.(12) Constructions et installations de peu d’importance 2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’aménagement, du logement et de l’énergie (14) (ci-après : département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6) 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
 - a) dans les secteurs de développement déjà fortement bâtis;
 - b) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
 - c) pour des projets de constructions ou installations conformes au 1 er prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la base d’un cahier des charges accepté par le département chargé de l’aménagement.(9) 4 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent notamment fixer les emprises qui doivent être cédées gratuitement au domaine public.(9)
@@ -185,3 +185,4 @@ n.t. : intitulé de la loi, 1, 2/1 phr. 1, 2/1a, 2/1d, 2/1e, 2/1f, 3 phr. 1, 3/a
 
 | 13. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
+| 14. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 15.05.2014 | 15.05.2014 |
