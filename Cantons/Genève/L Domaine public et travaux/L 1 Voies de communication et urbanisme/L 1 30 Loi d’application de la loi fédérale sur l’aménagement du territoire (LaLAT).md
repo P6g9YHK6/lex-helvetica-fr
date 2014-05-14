@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2014-01-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -31,7 +31,7 @@ La présente loi règle la procédure d’élaboration :
 
 ### Art. 2 Compétence <a id="art-2"></a>
 
-1 Les autorités cantonales et communales veillent, dans les limites de leurs compétences, à coordonner leurs efforts pour atteindre les buts fixés par la législation fédérale et cantonale sur l’aménagement du territoire. 2 Elles tiennent compte, d’une part, des données naturelles et géographiques propres au canton de Genève, ainsi que des besoins spécifiques de sa population et de son économie et, d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions fédérales et les besoins du canton, il en est également tenu compte. 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale. 4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’urbanisme (62) (ci-après : département) est chargé de l’application de la présente loi.
+1 Les autorités cantonales et communales veillent, dans les limites de leurs compétences, à coordonner leurs efforts pour atteindre les buts fixés par la législation fédérale et cantonale sur l’aménagement du territoire. 2 Elles tiennent compte, d’une part, des données naturelles et géographiques propres au canton de Genève, ainsi que des besoins spécifiques de sa population et de son économie et, d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions fédérales et les besoins du canton, il en est également tenu compte. 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale. 4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’aménagement, du logement et de l’énergie (66) (ci-après : département) est chargé de l’application de la présente loi.
 
 ### Titre II(35) Planification directrice
 
@@ -101,7 +101,7 @@ Objet 1 Le plan directeur localisé fixe les orientations futures de l’aménag
 
 - a) les zones ordinaires;
 - b) les zones de développement;
-- c) les zones protégées.
+- c) les zones protégées. Zones ordinaires
 
 3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent. Zones de développement 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. Le Grand Conseil peut créer des zones de développement vouées à des affectations spécifiques qui précisent celles visées aux articles 19, 30 et 30A ou au besoin s’en écartent. A l’intérieur de ces périmètres, le Conseil d’Etat peut, en vue de la délivrance d’une autorisation de construire, autoriser le département à faire application des normes résultant de la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue.(60) Zones protégées 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du caractère architectural des quartiers et localités considérés.
 
@@ -348,7 +348,7 @@ Les avantages et les inconvénients décrits aux articles 30E et 30F résultant 
 - b) le fonds de compensation agricole prévu par la loi sur la promotion de l’agriculture, du 21 octobre 2004;
 - c) les indemnités versées en application de l’article 30F.
 
-2 La répartition du produit des taxes perçues entre les bénéficiaires définis aux lettres a et b de l’alinéa 1 est fixée par voie réglementaire après consultation des milieux concernés. 3 Le fonds de compensation verse à la trésorerie générale de l'Etat de Genève les montants qui, sans la taxation prévue à l'article 30J, auraient été perçus au titre de l'impôt sur les bénéfices et gains immobiliers.(64) 4 Le Conseil d'Etat présente au Grand Conseil, à la fin de chaque législature, un rapport sur l'utilisation du fonds.
+2 La répartition du produit des taxes perçues entre les bénéficiaires définis aux lettres a et b de l’alinéa 1 est fixée par voie réglementaire après consultation des milieux concernés. 3 Le fonds de compensation verse à la trésorerie générale de l'Etat de Genève les montants qui, sans la taxation prévue à l'article 30J, auraient été perçus au titre de l'impôt sur les bénéfices et gains immobiliers.(65) 4 Le Conseil d'Etat présente au Grand Conseil, à la fin de chaque législature, un rapport sur l'utilisation du fonds.
 
 ##### Art. 30E(51) Avantage <a id="art-30e"></a>
 
@@ -360,7 +360,7 @@ Les avantages et les inconvénients décrits aux articles 30E et 30F résultant 
 
 ##### Art. 30G(51) Assujettissement <a id="art-30g"></a>
 
-1 Le débiteur de la taxe sur la plus-value résultant d'une mesure d’aménagement au sens de l'article 30E est le propriétaire du bien-fonds au moment de l'adoption de celle-ci. 2 Lorsque plusieurs personnes sont propriétaires d’un bien-fonds, elles sont solidairement obligées envers l’Etat.
+1 Le débiteur de la taxe sur la plus-value résultant d'une mesure d’aménagement au sens de l'article 30E est le propriétaire du bien-fonds au moment de l'adoption de celle-ci. 2 Lorsque plusieurs personnes sont propriétaires d’un bien-fonds, elles sont solidairement obligées envers l’Etat. Exemption 3 L'Etat et les communes sont exemptés de la taxe sur la plus-value. (64)
 
 ##### Art. 30H(51) Calcul de la plus-value <a id="art-30h"></a>
 
@@ -368,7 +368,7 @@ Les avantages et les inconvénients décrits aux articles 30E et 30F résultant 
 
 ##### Art. 30I(51) Taux de la taxe <a id="art-30i"></a>
 
-1 Le taux de la taxe sur la plus-value est de 15%. 2 Le montant de la taxe est adapté à l'indice suisse des prix à la consommation à dater de la notification du bordereau.
+1 Le taux de la taxe sur la plus-value est de 20%. (64) 2 Le montant de la taxe est adapté à l'indice suisse des prix à la consommation à dater de la notification du bordereau.
 
 ##### Art. 30J(51) Taxation <a id="art-30j"></a>
 
@@ -378,13 +378,13 @@ La taxation s’opère sur la base d’un bordereau notifié par le département
 
 La créance découlant de la taxe est exigible lors de l’aliénation du terrain ou 90 jours après l’entrée en force de l’autorisation définitive de construire.
 
-##### Art. 30L(51) Révision <a id="art-30l"></a>
+##### Art. 30L(64) Reconsidération <a id="art-30l"></a>
 
-Au cas où, postérieurement à la décision de taxation, l’un des éléments entrant dans le calcul de celle-ci subit une modification de nature à influencer sensiblement les possibilités de mise en valeur du terrain et pour autant que celui-ci n'ait pas changé de propriétaire, le département peut, d’office ou à la demande de ce propriétaire, procéder à une révision de la taxe.
+Au cas où, postérieurement à la taxation au sens de l'article 30J et jusqu'à l'exigibilité de la créance au sens de l'article 30K, l’un des éléments entrant dans le calcul de celle-ci subit une modification de nature à influencer sensiblement les possibilités de mise en valeur du terrain et pour autant que celui-ci n'ait pas changé de propriétaire, le département peut, d’office ou à la demande de ce propriétaire, jusqu'à la perception de la créance au plus tard, procéder à une reconsidération de la taxation.
 
 ##### Art. 30M(51) Hypothèque légale <a id="art-30m"></a>
 
-1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier. 2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (62), accompagnée du bordereau de taxation. 3 L'hypothèque est radiée d'office au paiement complet de la taxe.
+1 Le paiement des taxes prévues au présent titre est garanti par une hypothèque légale. L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public, et prime tout autre gage immobilier. 2 L’hypothèque est inscrite au registre foncier à titre déclaratif, sur la seule réquisition du département (62), accompagnée du bordereau de taxation. 3 L'hypothèque est radiée, sur réquisition prise sans tarder du département, au paiement complet de la taxe. (64)
 
 ##### Art. 30N(51) Recouvrement <a id="art-30n"></a>
 
@@ -412,7 +412,7 @@ Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir e
 
 ##### Art. 34(40) Recours contre les décisions du département <a id="art-34"></a>
 
-1 Les modalités de recours prévues aux articles 145 à 150 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du département(43) prises en vertu des articles 13B, ainsi que 18 à 29 de la présente loi. 2 Les décisions prises en application de l’article 30J peuvent faire l’objet d’un recours au Tribunal administratif de première instance (55), dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.(51)
+1 Les modalités de recours prévues aux articles 145 à 150 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du département(43) prises en vertu des articles 13B, ainsi que 18 à 29 de la présente loi. 2 Les décisions prises en application des articles 30J et 30L peuvent faire l’objet d’un recours au Tribunal administratif de première instance, dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.(64)
 
 ##### Art. 35(24) Recours contre les plans d’affectation du sol <a id="art-35"></a>
 
@@ -424,7 +424,7 @@ Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30
 
 ##### Art. 36(35) Dispositions transitoires <a id="art-36"></a>
 
-Modification du 29 novembre 2002 1 Les communes disposent d’un délai de 3 ans à compter de l’entrée en vigueur de l’article 11A pour établir leur plan directeur communal. Modifications du 1er juillet 2010 2 Les articles 30C à 30O, 34, alinéa 2, et 35A ne sont pas applicables aux mesures d’aménagement adoptées avant le 1 er janvier 2005.(51) 3 Pour les mesures d’aménagement adoptées entre le 1 er janvier 2005 et le 1er janvier 2011, seuls sont assujettis les propriétaires qui, à cette dernière date, n’ont pas aliéné leur terrain ou ne sont pas au bénéfice d’une autorisation définitive de construire entrée en force.(51)
+Modification du 29 novembre 2002 1 Les communes disposent d’un délai de 3 ans à compter de l’entrée en vigueur de l’article 11A pour établir leur plan directeur communal. Modifications du 1er juillet 2010 2 Les articles 30C à 30O, 34, alinéa 2, et 35A ne sont pas applicables aux mesures d’aménagement adoptées avant le 1 er janvier 2005.(51) 3 Pour les mesures d’aménagement adoptées entre le 1 er janvier 2005 et le 1er janvier 2011, seuls sont assujettis les propriétaires qui, à cette dernière date, n’ont pas aliéné leur terrain ou ne sont pas au bénéfice d’une autorisation définitive de construire entrée en force.(51) Modification du 4 octobre 2013 4 Le taux de 20% de la taxe sur la plus-value (art. 30I, al. 1) prévu par le nouveau droit ne s'applique qu'aux biens-fonds faisant l'objet de mesures d'aménagement du territoire adoptées dès la date de son entrée en vigueur. Le taux de 15% prévu par l'ancien droit demeure applicable aux biens-fonds ayant fait l'objet de mesures d'aménagement du territoire adoptées avant cette date.(64)
 
 #### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -526,4 +526,10 @@ n.t. : 15/2; a. : 20/4 (d. : 20/5-8 >> 20/4-7)
 | 61. n.t. : rectification selon 7C/1, B 2 05 (35A) | 15.05.2012 | 15.05.2012 |
 | 62. n.t. : rectification selon 7C/1, B 2 05 (2/4, 30M/2) | 03.09.2012 | 03.09.2012 |
 | 63. n.t. : rectification selon 7C/1, B 2 05 (11/5, 11/6) | 04.03.2013 | 04.03.2013 |
-| 64. n.t. : 30D/3 | 04.10.2013 | 01.01.2014 |
+| 64. n. : 30G/3, 36/4; | 04.10.2013 | 01.05.2014 |
+
+n.t. : 30I/1, 30L, 30M/3, 34/2
+
+| 65. n.t. : 30D/3 | 04.10.2013 | 01.01.2014 |
+|---|---|---|
+| 66. n.t. : rectification selon 7C/1, B 2 05 (2/4) | 15.05.2014 | 15.05.2014 |

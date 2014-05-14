@@ -4,7 +4,7 @@ nr: "K 1 21"
 title: "Loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents"
 short: "LTSU"
 link: "https://www.lexfind.ch/fe/de/tol/31627"
-version_date: "2011-01-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -111,7 +111,7 @@ En cas d’infraction aux dispositions de la présente loi et de ses disposition
 
 ## Art. 14 Sanctions administratives pour les entreprises privées <a id="art-14"></a>
 
-1 En cas d’infraction aux dispositions de la présente loi et de ses dispositions d’application, les sanctions suivantes sont infligées par le département des affaires régionales, de l’économie et de la santé(5) aux entreprises privées d’ambulances et à leur personnel :
+1 En cas d’infraction aux dispositions de la présente loi et de ses dispositions d’application, les sanctions suivantes sont infligées par le département de l'emploi, des affaires sociales et de la santé(8) aux entreprises privées d’ambulances et à leur personnel :
 
 - a) l’avertissement;
 - b) le blâme;
@@ -153,6 +153,13 @@ Modifications :
 | 2. n.t. : rectification selon 7C/1, B 2 05 (14) | 28.02.2006 | 28.02.2006 |
 | 3. n.t. : 4/a | 07.04.2006 | 01.09.2006 |
 | 4. a. : 16 | 17.11.2006 | 27.01.2007 |
-| 5. n.t. : rectification selon 7C/1, B 2 05 (14/1) | 18.05.2010 | 18.05.2010 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 | 18.05.2010 | 18.05.2010 |
+
+(14/1 phr. 1)
+
 | 6. a. : 10/3 | 02.07.2010 | 31.08.2010 |
+|---|---|---|
 | 7. n.t. : rectification selon 7C/1, B 2 05 (15/2) | 01.01.2011 | 01.01.2011 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 | 15.05.2014 | 15.05.2014 |
+
+(14/1 phr. 1)

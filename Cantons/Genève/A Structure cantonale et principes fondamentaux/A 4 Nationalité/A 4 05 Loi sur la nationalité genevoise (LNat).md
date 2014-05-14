@@ -4,7 +4,7 @@ nr: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 short: "LNat"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2013-05-18"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
@@ -275,7 +275,7 @@ Le conseil administratif ou le maire examine si le candidat remplit les conditio
 
 #### Art. 45 Communication <a id="art-45"></a>
 
-La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire à la direction cantonale de l’état civil.
+La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au service de l’état civil (10).
 
 #### Art. 46 Refus <a id="art-46"></a>
 
@@ -305,7 +305,7 @@ Le citoyen genevois peut, s’il conserve au moins un droit de cité communal, d
 
 #### Art. 52 Communication et effets <a id="art-52"></a>
 
-La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire à la direction cantonale de l’état civil et prend effet à cette date.
+La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au service de l’état civil (10) et prend effet à cette date.
 
 ## Titre V Définitions(8)
 
@@ -375,3 +375,4 @@ a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
 
 | 9. n.t. : 11/3 | 21.03.2013 | 18.05.2013 |
 |---|---|---|
+| 10. n.t. : rectification selon 7C/1, B 2 05 (45, 52) | 15.05.2014 | 15.05.2014 |
