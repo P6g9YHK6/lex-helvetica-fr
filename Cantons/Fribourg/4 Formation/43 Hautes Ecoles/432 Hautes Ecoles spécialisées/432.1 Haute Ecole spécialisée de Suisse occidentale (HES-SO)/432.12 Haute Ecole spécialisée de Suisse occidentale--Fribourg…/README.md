@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [432.12.5](432.12.5%20Loi%20sur%20la%20Haute%20Ecole%20fribourgeoise%20de%20technique%20et%20de%20gestion%20%28LHEF-TG%29.md) | Loi sur la Haute Ecole fribourgeoise de technique et de gestion | LHEF-TG | 2009-01-01 | 2009-01-01 |
 | [432.12.51](432.12.51%20Ordonnance%20sur%20l%27organisation%20de%20l%27Ecole%20d%27ing%C3%A9nieurs%20et%20d%27architectes%20de%20Fribourg%20en%20d%C3%A9partements%E2%80%A6.md) | Ordonnance sur l'organisation de l'Ecole d'ingénieurs et d'architectes de Fribourg en départements et filières |  | 2003-09-01 | 2003-09-01 |
 | [432.12.52](432.12.52%20Ordonnance%20concernant%20la%20finance%20d%27inscription%2C%20les%20taxes%20et%20les%20%C3%A9moluments%20dus%20par%20les%20%C3%A9tudiants%E2%80%A6.md) | Ordonnance concernant la finance d'inscription, les taxes et les émoluments dus par les étudiants et étudiantes immatriculés à l'Ecole d'ingénieurs et d'architectes de Fribourg |  | 2010-09-01 | 2010-09-01 |
 | [432.12.53](432.12.53%20R%C3%A8glement%20de%20la%20Haute%20Ecole%20de%20gestion%20de%20Fribourg.md) | Règlement de la Haute Ecole de gestion de Fribourg |  | 2009-01-01 | 2009-01-01 |
