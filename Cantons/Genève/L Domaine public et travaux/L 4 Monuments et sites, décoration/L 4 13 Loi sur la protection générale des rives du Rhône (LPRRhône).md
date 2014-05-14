@@ -4,7 +4,7 @@ nr: "L 4 13"
 title: "Loi sur la protection générale des rives du Rhône"
 short: "LPRRhône"
 link: "https://www.lexfind.ch/fe/de/tol/31315"
-version_date: "2013-03-04"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -46,7 +46,7 @@ Les mesures sectorielles de protection, telles que plans de site ou règlements 
 
 ## Art. 7 Recours <a id="art-7"></a>
 
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours dirigés contre les décisions du département de l’urbanisme(5) (ci-après : département) prises en application de la présente loi et de ses dispositions d’exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département (4). Ont également qualité pour recourir les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire et à la protection de l’environnement, des monuments, de la nature et des sites.
+1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours dirigés contre les décisions du département de l’aménagement, du logement et de l’énergie(7) (ci-après : département) prises en application de la présente loi et de ses dispositions d’exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département (4). Ont également qualité pour recourir les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire et à la protection de l’environnement, des monuments, de la nature et des sites.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -63,3 +63,4 @@ Modifications :
 | 4. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2) | 30.05.2006 | 30.05.2006 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 03.09.2012 | 03.09.2012 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (2/2) | 04.03.2013 | 04.03.2013 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 15.05.2014 | 15.05.2014 |
