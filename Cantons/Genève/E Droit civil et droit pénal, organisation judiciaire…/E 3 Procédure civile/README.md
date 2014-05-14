@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [E 3 05.17](E%203%2005.17%20R%C3%A8glement%20relatif%20%C3%A0%20la%20surveillance%20d%E2%80%99objets%20provenant%20d%E2%80%99%C3%A9vacuation%20%28RSOE%29.md) | Règlement relatif à la surveillance d’objets provenant d’évacuation | RSOE | 1994-01-01 | 2012-09-03 |
+| [E 3 05.17](E%203%2005.17%20R%C3%A8glement%20relatif%20%C3%A0%20la%20surveillance%20d%E2%80%99objets%20provenant%20d%E2%80%99%C3%A9vacuation%20%28RSOE%29.md) | Règlement relatif à la surveillance d’objets provenant d’évacuation | RSOE | 1994-01-01 | 2014-05-15 |
 | [E 3 10](E%203%2010%20Loi%20sur%20le%20Tribunal%20des%20prud%E2%80%99hommes%20%28LTPH%29.md) | Loi sur le Tribunal des prud’hommes | LTPH | 2005-01-01 | 2013-01-01 |
 | [E 3 10.03](E%203%2010.03%20R%C3%A8glement%20relatif%20au%20brevet%20de%20pr%C3%A9sident%20du%20Tribunal%20des%20prud%E2%80%99hommes%20%28RBTPH%29.md) | Règlement relatif au brevet de président du Tribunal des prud’hommes | RBTPH | 2001-11-15 | 2011-04-14 |
 | [E 3 10.04](E%203%2010.04%20R%C3%A8glement%20relatif%20au%20serment%20des%20conciliateurs%20du%20Tribunal%20des%20prud%E2%80%99hommes%20%28RSTPH%29.md) | Règlement relatif au serment des conciliateurs du Tribunal des prud’hommes | RSTPH | 2000-03-01 | 2011-01-01 |

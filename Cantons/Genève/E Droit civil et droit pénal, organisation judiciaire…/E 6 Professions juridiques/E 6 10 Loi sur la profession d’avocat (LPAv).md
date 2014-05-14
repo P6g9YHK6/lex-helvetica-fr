@@ -4,7 +4,7 @@ nr: "E 6 10"
 title: "Loi sur la profession d’avocat"
 short: "LPAv"
 link: "https://www.lexfind.ch/fe/de/tol/31362"
-version_date: "2013-01-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -134,7 +134,7 @@ En cas d’empêchement, de demande de récusation ou de récusation admise, les
 
 ### Art. 23 Avocats étrangers non membres de l’UE ou de l’AELE <a id="art-23"></a>
 
-1 Le département de la sécurité(9) (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise. 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
+1 Le département de la sécurité et de l’économie (11) (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise. 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
 
 ### Chapitre IV(2) Obtention du brevet d'avocat
 
@@ -194,7 +194,7 @@ Avant de requérir son inscription au registre des avocats stagiaires, la person
 
 #### Art. 30A(2) Ecole d'avocature <a id="art-30a"></a>
 
-1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté de droit de l'Université de Genève. 2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la culture et du sport (9), du département de la sécurité(9), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal. 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 F par semestre et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole. 4 L’Ecole d’avocature peut accorder un prêt ou une exonération de taxe, totale ou partielle, aux étudiants en situation financière particulièrement difficile qui poursuivent normalement leurs études. Le règlement d’application de la présente loi fixe les conditions et modalités d’exonération. 5 L’organisation de l'Ecole d'avocature et les modalités d’examen sont fixées par le règlement d’application de la présente loi.
+1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté de droit de l'Université de Genève. 2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la culture et du sport (9), du département de la sécurité et de l’économie(11), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal. 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 F par semestre et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole. 4 L’Ecole d’avocature peut accorder un prêt ou une exonération de taxe, totale ou partielle, aux étudiants en situation financière particulièrement difficile qui poursuivent normalement leurs études. Le règlement d’application de la présente loi fixe les conditions et modalités d’exonération. 5 L’organisation de l'Ecole d'avocature et les modalités d’examen sont fixées par le règlement d’application de la présente loi.
 
 #### Art. 31(2) Stage <a id="art-31"></a>
 
@@ -424,9 +424,9 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 46\. Art. 193 (abus de la détresse)
 
-47\. Art. 195 (encouragement à la prostitution) 48. Art. 221 al. 1 (incendie intentionnel)
+47\. Art. 195 (encouragement à la prostitution)
 
-49\. Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
+48\. Art. 221 al. 1 (incendie intentionnel) 49. Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
 
 50\. Art. 223 ch. 1 al. 1 (explosion)
 
@@ -546,3 +546,4 @@ n.t. : 8A/1, 8A/2, 33/1, 34, 36, 37, 39, 40; a. : 33/2, 38, 41
 | 9. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
 | 10. n. : ch. 94 (liste des infractions) | 13.12.2012 | 01.01.2013 |
+| 11. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 15.05.2014 | 15.05.2014 |

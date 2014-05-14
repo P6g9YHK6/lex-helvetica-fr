@@ -4,7 +4,7 @@ nr: "I 2 24"
 title: "Loi sur la vente à l’emporter des boissons alcooliques"
 short: "LVEBA"
 link: "https://www.lexfind.ch/fe/de/tol/31564"
-version_date: "2011-08-30"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2005-02-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 22 janvier 2004
 
 (Entrée en vigueur : 1er février 2005)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l'alcool, du 21 juin 1932; vu l'ordonnance sur les denrées alimentaires, du 1 er mars 1995; vu la loi fédérale sur le commerce itinérant, du 23 mars 2001; vu l'ordonnance sur le commerce itinérant, du 4 septembre 2002, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l'alcool, du 21 juin 1932; vu l'ordonnance fédérale sur les denrées alimentaires, du 1 er mars 1995; vu la loi fédérale sur le commerce itinérant, du 23 mars 2001; vu l'ordonnance fédérale sur le commerce itinérant, du 4 septembre 2002, décrète ce qui suit :
 
 ## Art. 1 But <a id="art-1"></a>
 
@@ -34,7 +34,7 @@ Sont expressément réservées :
 
 - a) les dispositions de l'article 41 de la loi fédérale sur l'alcool, qui interdisent notamment la vente ambulante de boissons distillées, le colportage de boissons distillées, la prise et l'exécution de commandes collectives de boissons distillées, ainsi que la vente de boissons distillées au moyen de distributeurs automatiques;
 - b) les dispositions de l'article 37a de l'ordonnance fédérale sur les denrées alimentaires, qui obligent les points de vente à être munis d'un écriteau bien visible indiquant les limites d'âge à respecter (soit 18 ans pour les boissons distillées et 16 ans pour les boissons fermentées);
-- c) les dispositions de l'article 11 de la loi fédérale sur le commerce itinérant et de l'article 3 de l'ordonnance sur le commerce itinérant, qui interdisent la vente itinérante de boissons alcooliques, sous réserve de la prise de commandes de boissons fermentées, ainsi que la prise de commandes et la vente de boissons fermentées dans les marchés.
+- c) les dispositions de l'article 11 de la loi fédérale sur le commerce itinérant et de l'article 3 de l'ordonnance fédérale sur le commerce itinérant, qui interdisent la vente itinérante de boissons alcooliques, sous réserve de la prise de commandes de boissons fermentées, ainsi que la prise de commandes et la vente de boissons fermentées dans les marchés.
 
 ## Art. 4 Interdiction <a id="art-4"></a>
 
@@ -47,7 +47,7 @@ Sont expressément réservées :
 
 ## Art. 5 Autorisation <a id="art-5"></a>
 
-1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département des affaires régionales, de l'économie et de la santé(4) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
+1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de la sécurité et de l'économie (6) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
 
 ## Art. 5A(5) Exception <a id="art-5a"></a>
 
@@ -136,3 +136,4 @@ Modifications :
 | 3. n.t. : 11/1 | 13.03.2009 | 01.07.2009 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (5/1) | 18.05.2010 | 18.05.2010 |
 | 5. n. : 5A | 10.06.2011 | 30.08.2011 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (5/1) | 15.05.2014 | 15.05.2014 |

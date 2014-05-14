@@ -4,7 +4,7 @@ nr: "F 2 15"
 title: "Loi d’application de la loi fédérale sur l’asile"
 short: "LaLAsi"
 link: "https://www.lexfind.ch/fe/de/tol/31102"
-version_date: "2008-06-24"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -22,9 +22,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Chapitre I Compétences
 
-### Art. 1 Office cantonal de la population(2) <a id="art-1"></a>
+### Art. 1 Office cantonal de la population et des migrations (6) <a id="art-1"></a>
 
-1 L’office cantonal de la population(2) est l’autorité compétente pour l’enregistrement et l’audition des requérants d’asile attribués au canton par le délégué aux réfugiés, la délivrance des attestations de dépôt d’une demande d’asile et des autorisations d’exercer une activité lucrative provisoire, l’assignation à un lieu de séjour ou à un logement, ainsi que pour tous les autres actes cantonaux de procédure prévus par la législation fédérale en matière d’asile et non expressément attribués à une autre autorité cantonale. 2 En cas d’urgence, les requérants sont entendus par la police; il peut en être de même à l’occasion d’une enquête complémentaire.
+1 L’office cantonal de la population et des migrations(6) est l’autorité compétente pour l’enregistrement et l’audition des requérants d’asile attribués au canton par le délégué aux réfugiés, la délivrance des attestations de dépôt d’une demande d’asile et des autorisations d’exercer une activité lucrative provisoire, l’assignation à un lieu de séjour ou à un logement, ainsi que pour tous les autres actes cantonaux de procédure prévus par la législation fédérale en matière d’asile et non expressément attribués à une autre autorité cantonale. 2 En cas d’urgence, les requérants sont entendus par la police; il peut en être de même à l’occasion d’une enquête complémentaire.
 
 ### Art. 2 Police <a id="art-2"></a>
 
@@ -32,7 +32,7 @@ La police est l’autorité compétente pour prendre les mesures nécessaires à
 
 ### Art. 3 Hospice général <a id="art-3"></a>
 
-1 L’Hospice général est l’organisme compétent en matière d’assistance des requérants d’asile ainsi que des réfugiés au bénéfice d’un permis d’établissement. 2 Il est chargé du recouvrement des prestations d’assistance. 3 Il peut proposer à l’office cantonal de la population, (2) dans des cas d’espèce, l’assignation à un lieu de séjour ou à un logement, pour des motifs tirés de l’assistance.
+1 L’Hospice général est l’organisme compétent en matière d’assistance des requérants d’asile ainsi que des réfugiés au bénéfice d’un permis d’établissement. 2 Il est chargé du recouvrement des prestations d’assistance. 3 Il peut proposer à l’office cantonal de la population et des migrations (6), dans des cas d’espèce, l’assignation à un lieu de séjour ou à un logement, pour des motifs tirés de l’assistance.
 
 ### Art. 4 Commission de préavis <a id="art-4"></a>
 
@@ -43,9 +43,9 @@ La police est l’autorité compétente pour prendre les mesures nécessaires à
 1 Il est institué une commission consultative des problèmes des réfugiés, formée :
 
 - a) de la délégation du Conseil d’Etat aux réfugiés;
-- b) d’un représentant du département de la solidarité et de l’emploi; (4)
+- b) d’un représentant du département de l’emploi, des affaires sociales et de la santé (6);
 - c) du secrétaire de la délégation du Conseil d’Etat au logement;
-- d) du directeur de l’office cantonal de la population; (2)
+- d) du directeur de l’office cantonal de la population et des migrations (6);
 - e) du directeur de l’office cantonal de l’emploi;
 - f) du directeur de l’Hospice général;
 - g) des représentants de 3 à 8 organisations d’aide aux réfugiés, proposés par celles-ci.
@@ -100,5 +100,6 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 1 (note), 1/1, 3/3, 5/1d | 24.02.1993 | 25.05.1993 |
 | 3. n.t. : dénomination du département (5/1b) | 28.04.1994 | 25.06.1994 |
-| 4. n.t. : rectification selon 7C/1, B 2 05 (5) | 28.02.2006 | 28.02.2006 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (5/1b) | 28.02.2006 | 28.02.2006 |
 | 5. n.t. : 10 | 25.04.2008 | 24.06.2008 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1, 3/3, 5/1b, 5/1d) | 15.05.2014 | 15.05.2014 |

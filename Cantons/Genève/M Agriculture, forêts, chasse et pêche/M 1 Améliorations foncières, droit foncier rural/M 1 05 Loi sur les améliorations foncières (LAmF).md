@@ -4,7 +4,7 @@ nr: "M 1 05"
 title: "Loi sur les améliorations foncières"
 short: "LAmF"
 link: "https://www.lexfind.ch/fe/de/tol/31495"
-version_date: "2013-01-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -60,7 +60,7 @@ Les travaux d’améliorations foncières bénéficiant d’une subvention offic
 
 ### Art. 10 Nouvelles mensurations <a id="art-10"></a>
 
-Lors d’un remaniement parcellaire, le comité du syndicat informe le service de la mensuration officielle (6) de la répartition définitive des nouvelles parcelles, afin que l’adjudication de la nouvelle mensuration puisse être réalisée conformément aux dispositions de la législation fédérale sur la mensuration cadastrale.
+Lors d’un remaniement parcellaire, le comité du syndicat informe l’office du registre foncier et de la mensuration officielle (10) de la répartition définitive des nouvelles parcelles, afin que l’adjudication de la nouvelle mensuration puisse être réalisée conformément aux dispositions de la législation fédérale sur la mensuration cadastrale.
 
 ## Chapitre II Subventions
 
@@ -528,3 +528,4 @@ Modifications :
 | 7. n.t. : 73/5, 82 | 28.11.2010 | 01.01.2011 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (7/2, 74/1) | 01.01.2011 | 01.01.2011 |
 | 9. n.t. : 73/5, 82 | 11.10.2012 | 01.01.2013 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (10) | 15.05.2014 | 15.05.2014 |

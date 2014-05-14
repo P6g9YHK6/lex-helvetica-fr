@@ -4,7 +4,7 @@ nr: "E 6 15"
 title: "Loi sur la profession d'huissier judiciaire"
 short: "LHJ"
 link: "https://www.lexfind.ch/fe/de/tol/31871"
-version_date: "2012-09-03"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2011-01-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Obligation de procéder personnellement <a id="art-2"></a>
 
-1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère. 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président de la juridiction. 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité (2).
+1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère. 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président de la juridiction. 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité et de l’économie(3).
 
 ### Art. 3 Nomination <a id="art-3"></a>
 
@@ -51,7 +51,7 @@ Pour être nommé aux fonctions d’huissier judiciaire, il faut :
 
 ### Art. 6 Serment <a id="art-6"></a>
 
-Avant d’entrer en fonction, les huissiers font devant le Conseil d’Etat la promesse ou le serment suivant : « Je jure ou je promets solennellement d’être fidèle à la République et canton de Genève; d’obéir aux tribunaux et d’exécuter scrupuleusement, avec promptitude, sans user de surprise ni de vexation, les ordres qui me seront donnés; d’observer une stricte impartialité dans l’exécution des mandats qui me seront confiés; de me conformer exactement aux lois et aux règlements dans l’exercice de mes fonctions. »
+Avant d’entrer en fonction, les huissiers font devant le Conseil d’Etat la promesse ou le serment suivant : « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève; d’obéir aux tribunaux et d’exécuter scrupuleusement, avec promptitude, sans user de surprise ni de vexation, les ordres qui me seront donnés; d’observer une stricte impartialité dans l’exécution des mandats qui me seront confiés; de me conformer exactement aux lois et aux règlements dans l’exercice de mes fonctions. »
 
 ## Chapitre II Emoluments
 
@@ -75,7 +75,7 @@ Avant d’entrer en fonction, les huissiers font devant le Conseil d’Etat la p
 
 ### Art. 9 Organisation <a id="art-9"></a>
 
-1 La commission est présidée par le procureur général ou par le magistrat désigné par lui. 2 Son secrétariat est assuré par le département de la sécurité (2).
+1 La commission est présidée par le procureur général ou par le magistrat désigné par lui. 2 Son secrétariat est assuré par le département de la sécurité et de l’économie (3).
 
 ### Art. 10 Compétences <a id="art-10"></a>
 
@@ -110,3 +110,4 @@ Modifications :
 | 1. n.t. : 10/3, 12/2 | 27.05.2011 | 27.09.2011 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2) | 03.09.2012 | 03.09.2012 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2) | 15.05.2014 | 15.05.2014 |
