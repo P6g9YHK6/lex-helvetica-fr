@@ -4,7 +4,7 @@ nr: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 short: "LSEC"
 link: "https://www.lexfind.ch/fe/de/tol/30906"
-version_date: "2012-09-03"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 Obligation de s'annoncer <a id="art-1"></a>
 
-Principe 1 Tout citoyen suisse a le droit de s'établir en un lieu quelconque du pays. 2 Tout Confédéré non domicilié dans le canton qui entend s'y établir, y séjourner ou y exercer une activité lucrative doit s'annoncer auprès de l'autorité communale compétente de son lieu de résidence (ci-après : la commune) ou de l'office cantonal de la population (ci-après : l'office) dans les 14 jours qui suivent son arrivée.(1) 3 De même, celui qui entend s'établir hors du canton, mettre fin à son séjour ou cesser son activité lucrative doit l'annoncer à la commune ou à l'office avant son départ.
+Principe 1 Tout citoyen suisse a le droit de s'établir en un lieu quelconque du pays. 2 Tout Confédéré non domicilié dans le canton qui entend s'y établir, y séjourner ou y exercer une activité lucrative doit s'annoncer auprès de l'autorité communale compétente de son lieu de résidence (ci-après : la commune) ou de l'office cantonal de la population et des migrations(5) (ci‑après : l'office) dans les 14 jours qui suivent son arrivée. (1) 3 De même, celui qui entend s'établir hors du canton, mettre fin à son séjour ou cesser son activité lucrative doit l'annoncer à la commune ou à l'office avant son départ.
 
 ## Art. 2(1) Exceptions <a id="art-2"></a>
 
@@ -41,9 +41,9 @@ Sont dispensés de l'obligation de s'annoncer :
 - d) de révoquer les certificats de séjour, de domicile et professionnels, si les conditions qui y sont rattachées ne sont pas ou plus remplies;
 - e) d'établir et de délivrer les attestations de résidence.
 
-## Art. 4 Office cantonal de la population <a id="art-4"></a>
+## Art. 4 Office cantonal de la population et des migrations (5) <a id="art-4"></a>
 
-1 Le département de la sécurité(4), par l'office cantonal de la population, est l'autorité supérieure de surveillance. 2 L'office agit par voie de directives et d'instructions particulières. 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes. 4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
+1 Le département de la sécurité et de l’économie (5), par l'office cantonal de la population et des migrations (5), est l'autorité supérieure de surveillance. 2 L'office agit par voie de directives et d'instructions particulières. 3 Il est également chargé de l'application de la loi; il peut à cet égard exercer toutes les compétences dévolues aux communes. 4 En tant qu'autorité de surveillance, il a en particulier pour tâches :
 
 - a) de veiller à ce que toutes les personnes concernées remplissent les obligations que leur impose la présente loi;
 - b) de procéder aux contrôles nécessaires;
@@ -92,7 +92,7 @@ Les certificats de domicile, de séjour et professionnels sont personnels; un ce
 - d) celui qui ne communique pas aux communes ou à l'office un changement d'adresse;
 - e) celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante.
 
-2 Le département de la sécurité(4) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (2)
+2 Le département de la sécurité et de l’économie (5) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (2)
 
 ## Art. 13 Dispositions d'exécution et émoluments <a id="art-13"></a>
 
@@ -123,3 +123,4 @@ Modifications :
 | 2. n.t. : 12/3 | 27.08.2009 | 01.01.2011 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2) | 18.05.2010 | 18.05.2010 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/2) | 03.09.2012 | 03.09.2012 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (1/2, 4 (note), 4/1, 12/2) | 15.05.2014 | 15.05.2014 |

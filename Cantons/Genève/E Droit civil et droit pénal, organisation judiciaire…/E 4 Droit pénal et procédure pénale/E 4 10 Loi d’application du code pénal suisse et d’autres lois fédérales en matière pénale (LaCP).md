@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2013-10-01"
+version_date: "2014-05-15"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -111,9 +111,9 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 
 4 Elle siège dans la composition d’un magistrat du Ministère public, d’un fonctionnaire rattaché à l’office cantonal de la détention (5) et d’un psychiatre. 5 En cas d’empêchement ou de récusation de l’ensemble des commissaires titulaires issus du même corps, leur autorité de nomination désigne un suppléant. 6 Siégeant en séance plénière, la commission adopte un règlement de fonctionnement. Ce dernier est publié au recueil systématique de la législation genevoise. (1)
 
-#### Art. 5 Département de la sécurité(2) <a id="art-5"></a>
+#### Art. 5 Département de la sécurité et de l’économie(8) <a id="art-5"></a>
 
-1 Le département de la sécurité(2) est l’autorité d’exécution compétente pour :
+1 Le département de la sécurité et de l’économie (8) est l’autorité d’exécution compétente pour :
 
 - a) fixer au condamné un délai pour le paiement de la peine pécuniaire ou de l’amende, autoriser le paiement par acomptes, prolonger les délais octroyés, exiger le paiement immédiat, demander des sûretés et intenter la poursuite pour dettes (art. 35 et 106, al. 5, CP);
 - b) fixer au condamné un délai pour l’accomplissement du travail d’intérêt général (art. 38 et 107, al. 2, CP);
@@ -121,7 +121,7 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 - al. 1, CP);
 - d) apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, CP, et, lorsqu’il ne peut se prononcer d’une manière catégorique sur cette question, saisir la commission visée à l’article 4 (art. 75a, al. 1, et 90, al. 4bis, CP).
 
-2 Le département de la sécurité(2) est compétent pour :
+2 Le département de la sécurité et de l’économie (8) est compétent pour :
 
 - a) ordonner l’exécution de la peine privative de liberté de substitution (art. 36, al. 1 et 5, et 106, al. 5, CP);
 - b) déterminer la nature et la forme du travail d’intérêt général, en fixer les conditions d’exécution et en arrêter les charges (art. 39, al. 1, et 375, al. 2, CP);
@@ -135,7 +135,7 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 - j) surveiller les établissements privés d’exécution des peines et des mesures (art. 379, al. 2, CP);
 - k) fixer la participation du condamné aux frais d’exécution de la peine ou de la mesure qu’il subit (art. 380, al. 2, CP).
 
-3 Le département de la sécurité(2) assure le suivi administratif du dossier de toutes les personnes exécutant sous son autorité une peine privative de liberté ou une mesure. 4 D’office et par écrit, il transmet au Ministère public toutes les informations et pièces qui sont nécessaires à ce dernier pour requérir une décision du Tribunal d’application des peines et des mesures. 5 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité (2) à ses offices ou services, à l’exception de celles prévues à l’alinéa 1, lettre d. 6 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
+3 Le département de la sécurité et de l’économie (8) assure le suivi administratif du dossier de toutes les personnes exécutant sous son autorité une peine privative de liberté ou une mesure. 4 D’office et par écrit, il transmet au Ministère public toutes les informations et pièces qui sont nécessaires à ce dernier pour requérir une décision du Tribunal d’application des peines et des mesures. 5 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité et de l’économie (8) à ses offices ou services, à l’exception de celles prévues à l’alinéa 1, lettre d. 6 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
 
 #### Art. 6 Conseil d’Etat <a id="art-6"></a>
 
@@ -352,14 +352,14 @@ Lorsqu’un prévenu irresponsable doit faire l’objet d’une mesure, le Minis
 - c) ordonner la détention pour des motifs de sûreté et déférer le cas au tribunal compétent (art. 440, al. 1 et 2, CPP);
 - d) examiner si la peine est prescrite (art. 441, al. 2, CPP).
 
-#### Art. 40 Département de la sécurité(2) <a id="art-40"></a>
+#### Art. 40 Département de la sécurité et de l’économie (8) <a id="art-40"></a>
 
-1 Le département de la sécurité(2) statue dans les cas visés à l’article 5 (art. 363, al. 3, et 439, al. 1, CPP). 2 En outre, il est compétent pour :
+1 Le département de la sécurité et de l’économie (8) statue dans les cas visés à l’article 5 (art. 363, al. 3, et 439, al. 1, CPP). 2 En outre, il est compétent pour :
 
 - a) arrêter le condamné et lancer un avis de recherche à son encontre (art. 439, al. 4, CPP);
 - b) recouvrer les prestations financières (art. 442, al. 3, CPP).
 
-3 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité (2) à ses offices ou services. 4 La loi sur la procédure administrative, du 12 septembre 1985, s’applique (art. 439, al. 1, CPP).
+3 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité et de l’économie (8) à ses offices ou services. 4 La loi sur la procédure administrative, du 12 septembre 1985, s’applique (art. 439, al. 1, CPP).
 
 #### Art. 41 Tribunal d’application des peines et des mesures <a id="art-41"></a>
 
@@ -369,7 +369,7 @@ Le Tribunal d’application des peines et des mesures statue dans les cas visés
 
 1 La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre :
 
-- a) les décisions rendues par le département de la sécurité (2), ses offices et ses services conformément à l’article 40 (art. 439, al. 1, CPP), les articles 379 à 397 CPP s’appliquant par analogie;
+- a) les décisions rendues par le département de la sécurité et de l’économie (8), ses offices et ses services conformément à l’article 40 (art. 439, al. 1, CPP), les articles 379 à 397 CPP s’appliquant par analogie;
 - b) les ordonnances, les décisions et les actes de procédure du Tribunal d’application des peines et des mesures statuant conformément à l’article 41 (art. 439, al. 1, CPP).
 
 2 La chambre pénale d’appel et de révision de la Cour de justice connaît des appels dirigés contre les jugements du Tribunal d’application des peines et des mesures statuant conformément à l’article 41 (art. 439, al. 1, CPP).
@@ -564,7 +564,7 @@ Le Ministère public est compétent pour dresser le procès-verbal d’extraditi
 
 ##### Art. 69 Exécution de l’extradition <a id="art-69"></a>
 
-Le département de la sécurité(2) exécute la décision d’extradition (art. 57, al. 1, EIMP).
+Le département de la sécurité et de l’économie (8) exécute la décision d’extradition (art. 57, al. 1, EIMP).
 
 ### Chapitre III Autres actes d’entraide
 
@@ -762,3 +762,4 @@ n.t. : 42, 79/3, 80/3, 83, 85; a. : 3/ze, 11/5
 | 5. n.t. : rectification selon 7C/1, B 2 05 (4/3b, 4/4) | 04.03.2013 | 04.03.2013 |
 | 6. n.t. : 25/a | 26.04.2013 | 01.10.2013 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (49/1) | 03.06.2013 | 03.06.2013 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) | 15.05.2014 | 15.05.2014 |
