@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [340.01.8](340.01.8%20R%C3%A8glement%20sur%20les%20t%C3%A2ches%20et%20comp%C3%A9tences%20de%20l%27autorit%C3%A9%20de%20probation%20%28RProb%29.md) | Règlement sur les tâches et compétences de l'autorité de probation | RProb | 1993-11-26 | 2012-05-09 |
 | [340.02.5](340.02.5%20R%C3%A8glement%20sur%20le%20statut%20des%20personnes%20d%C3%A9tenues%20plac%C3%A9es%20en%20%C3%A9tablissement%20de%20d%C3%A9tention%20avant%E2%80%A6%20%28RSDAJ%29.md) | Règlement sur le statut des personnes détenues placées en établissement de détention avant jugement | RSDAJ | 2008-03-18 | 2008-04-15 |
 | [340.07.1](340.07.1%20R%C3%A8glement%20sur%20le%20droit%20disciplinaire%20applicable%20aux%20personnes%20d%C3%A9tenues%20avant%20jugement%E2%80%A6%20%28RDD%29.md) | Règlement sur le droit disciplinaire applicable aux personnes détenues avant jugement et condamnées | RDD | 2007-10-05 | 2007-10-05 |
+| [340.07.3](340.07.3%20R%C3%A8glement%20sur%20le%20statut%20des%20personnes%20d%C3%A9tenues%20plac%C3%A9es%20dans%20un%20%C3%A9tablissement%20de%20d%C3%A9tention%20pour%E2%80%A6%20%28RSDMin%29.md) | Règlement sur le statut des personnes détenues placées dans un établissement de détention pour mineurs | RSDMin | 2014-05-19 | 2014-05-19 |
