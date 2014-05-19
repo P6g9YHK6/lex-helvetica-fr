@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [222.5.91](222.5.91%20Arr%C3%AAt%C3%A9%20%C3%A9tablissant%20un%20contrat-type%20de%20travail%20pour%20les%20collaborateurs%20du%20service%20de%20maison.md) | Arrêté établissant un contrat-type de travail pour les collaborateurs du service de maison |  | 1989-07-01 | 2009-05-01 ([FR 2009_048](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/245/pdf_file)) |
+| [222.5.91](222.5.91%20Arr%C3%AAt%C3%A9%20%C3%A9tablissant%20un%20contrat-type%20de%20travail%20pour%20les%20collaborateurs%20du%20service%20de%20maison.md) | Arrêté établissant un contrat-type de travail pour les collaborateurs du service de maison |  | 1989-07-01 | 2014-05-20 ([FR 2014_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3979/pdf_file)) |
 | [222.5.92](222.5.92%20Arr%C3%AAt%C3%A9%20%C3%A9tablissant%20le%20contrat-type%20de%20travail%20dans%20l%27agriculture.md) | Arrêté établissant le contrat-type de travail dans l'agriculture |  | 1996-07-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
