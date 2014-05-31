@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -15,4 +15,3 @@
 | [850.517](850.517%20D%C3%A9cret%20organisant%20l%27administration%20de%20la%20Fondation%20Bourgeois%20%28DO-Bourgeois%29.md) | Décret organisant l'administration de la Fondation Bourgeois | DO-Bourgeois | 1876-05-30 | 1876-05-30 |
 | [850.519.1](850.519.1%20Arr%C3%AAt%C3%A9%20instituant%20une%20fondation%20Antonie-Julia%20Cossy%2C%20%C3%A0%20Ollon%2C%20destin%C3%A9e%20%C3%A0%20une%20oeuvre%E2%80%A6%20%28Ain-Cossy%29.md) | Arrêté instituant une fondation Antonie-Julia Cossy, à Ollon, destinée à une oeuvre d'utilité publique | Ain-Cossy | 1941-06-30 | 1941-06-30 |
 | [850.525.1](850.525.1%20Arr%C3%AAt%C3%A9%20instituant%20un%20%C2%ABFonds%20Louise-Elise%20Guignard%C2%BB%20%28AF-Guignard%29.md) | Arrêté instituant un «Fonds Louise-Elise Guignard» | AF-Guignard | 1997-06-04 | 1997-06-04 |
-| [850.527](850.527%20D%C3%A9cret%20autorisant%20l%27institution%20Orphelinat%20Desponds-Montagnon%20%C3%A0%20vendre%20son%20domaine%E2%80%A6%20%28Din-Desponds%29.md) | Décret autorisant l'institution "Orphelinat Desponds-Montagnon" à vendre son domaine principalement à un agriculteur ainsi qu'à l'Etat de Vaud, et prononçant la dissolution de l'institution dont la fortune sera intégralement versée au Fonds pour la protection de la jeunesse et en faveur de l'enfance malheureuse et abandonnée | Din-Desponds | 1911-05-30 | 2011-03-01 |
