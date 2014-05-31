@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [108.1](108.1%20Loi%20sur%20l%27archivage%20%28LArch%29.md) | Loi sur l'archivage | LArch | 2010-01-01 | 2010-01-01 |
-| [108.111](108.111%20Ordonnance%20sur%20l%27archivage%20%28OArch%29.md) | Ordonnance sur l'archivage | OArch | 2010-01-01 | 2010-01-01 |
+| [108.111](108.111%20Ordonnance%20sur%20l%27archivage%20%28OArch%29.md) | Ordonnance sur l'archivage | OArch | 2010-01-01 | 2014-06-01 |
