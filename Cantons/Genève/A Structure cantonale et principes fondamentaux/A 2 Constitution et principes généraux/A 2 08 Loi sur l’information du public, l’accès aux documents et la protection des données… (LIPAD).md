@@ -4,7 +4,7 @@ nr: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 short: "LIPAD"
 link: "https://www.lexfind.ch/fe/de/tol/31380"
-version_date: "2014-04-01"
+version_date: "2014-06-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -296,7 +296,7 @@ A une autre institution publique soumise à la loi 1 Sans préjudice, le cas éc
 - c) les données collectées à ces seules fins ne soient communiquées à aucune autre institution, entité ou personne;
 - d) les résultats de ce traitement ne soient le cas échéant publiés que sous une forme excluant la possibilité d'identifier les personnes concernées;
 - e) le préposé cantonal en soit préalablement informé avec les précisions utiles sur le traitement qu’il est prévu de faire des données personnelles et sa nécessité;
-- f) le traitement portant sur des données personnelles sensibles ou impliquant l’établissement de profils de la personnalité fasse préalablement l’objet d’une autorisation du Conseil d’Etat, qui doit requérir le préavis du préposé cantonal et assortir au besoin sa décision de charges ou conditions. 2 Les compétences et les règles de fonctionnement de la commission externe d’évaluation des politiques publiques sont réservées, de même que celles de l’office cantonal de la statistique.
+- f) le traitement portant sur des données personnelles sensibles ou impliquant l’établissement de profils de la personnalité fasse préalablement l’objet d’une autorisation du Conseil d’Etat, qui doit requérir le préavis du préposé cantonal et assortir au besoin sa décision de charges ou conditions. 2 Les compétences et les règles de fonctionnement de la Cour des comptes sont réservées, de même que celles de l’office cantonal de la statistique. (11)
 
 ### Art. 42(2) Vidéosurveillance <a id="art-42"></a>
 
@@ -426,7 +426,7 @@ Indépendance et autonomie 1 Le préposé cantonal et le préposé adjoint s’a
 
 ### Art. 55(2) Ressources <a id="art-55"></a>
 
-Budget spécifique 1 Les ressources mises à la disposition du préposé cantonal et de son secrétariat sont définies par la loi budgétaire annuelle et libellées sous un centre de responsabilité spécifique. 2 Elles sont gérées par le préposé cantonal conformément aux prescriptions en vigueur dans l'administration cantonale, sans préjudice des compétences dévolues aux organes de contrôle instaurés par la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995, et la loi instituant une Cour des comptes, du 10 juin 2005. Secrétariat permanent 3 Il dispose d’un secrétariat permanent rattaché administrativement au département présidentiel et doté de personnel administratif et technique (PAT). (8) Imputation à des tiers 4 Le financement de l’activité du préposé cantonal peut être mis à la charge des institutions publiques ou des personnes morales et privées visées à l’article 3, alinéas 1 et 2. Le Conseil d’Etat détermine dans quelle mesure et à quelles conditions.
+Budget spécifique 1 Les ressources mises à la disposition du préposé cantonal et de son secrétariat sont définies par la loi budgétaire annuelle et libellées sous un centre de responsabilité spécifique. 2 Elles sont gérées par le préposé cantonal conformément aux prescriptions en vigueur dans l’administration cantonale, sans préjudice des compétences dévolues aux organes instaurés par la loi sur la surveillance de l’Etat, du 13 mars 2014.(11) Secrétariat permanent 3 Il dispose d’un secrétariat permanent rattaché administrativement au département présidentiel et doté de personnel administratif et technique (PAT). (8) Imputation à des tiers 4 Le financement de l’activité du préposé cantonal peut être mis à la charge des institutions publiques ou des personnes morales et privées visées à l’article 3, alinéas 1 et 2. Le Conseil d’Etat détermine dans quelle mesure et à quelles conditions.
 
 ### Art. 56(2) Compétences <a id="art-56"></a>
 
@@ -571,3 +571,5 @@ Modifications :
 9\. n. : 4/i 20.09.2013 01.12.2013
 
 10\. n. : 48/3 29.11.2013 01.02.2014
+
+11\. n.t. : 41/2, 55/2 13.03.2014 01.06.2014
