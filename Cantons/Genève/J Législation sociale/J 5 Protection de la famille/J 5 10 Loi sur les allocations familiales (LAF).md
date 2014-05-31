@@ -4,7 +4,7 @@ nr: "J 5 10"
 title: "Loi sur les allocations familiales"
 short: "LAF"
 link: "https://www.lexfind.ch/fe/de/tol/30966"
-version_date: "2014-05-15"
+version_date: "2014-06-01"
 type: "Loi"
 in_force_since: "2004-10-01"
 source_format: "pdf"
@@ -197,11 +197,11 @@ La loi sur les allocations familiales est appliquée par les différentes caisse
 
 #### Art. 15(15) Procédure d’autorisation <a id="art-15"></a>
 
-1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d'allocations familiales doivent présenter une demande écrite au département de l'emploi, des affaires sociales et de la santé(20) (ci-après : département) et joindre les statuts de la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l'article 14 sont réalisées. 2 La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant la chambre des assurances sociales de la Cour de justice (17).
+1 Les associations qui veulent obtenir une autorisation de pratiquer pour une caisse d'allocations familiales doivent présenter une demande écrite au département de l'emploi, des affaires sociales et de la santé(21) (ci-après : département) et joindre les statuts de la caisse, ainsi que les documents nécessaires pour déterminer si les conditions de l'article 14 sont réalisées. 2 La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant la chambre des assurances sociales de la Cour de justice (17).
 
 #### Art. 16(13) Fusion et dissolution d'une caisse; retrait de l'autorisation <a id="art-16"></a>
 
-1 Toute décision de fusion ou de dissolution doit être prise par l'organe compétent de la caisse et portée sans délai à la connaissance du département qui fixe la date de la fusion ou de la dissolution.(15) 2 Lorsque l'une des conditions énumérées à l'article 14 n'est plus remplie de façon permanente ou que les organes d'une caisse se sont rendus coupables de manquements graves et réitérés à leurs devoirs, le département retire l'autorisation de pratiquer ou dissout la caisse. La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant la chambre des assurances sociales de la Cour de justice(17).(15) 3 L'excédent de liquidation est versé au fonds cantonal de compensation des allocations familiales, sous réserve d'une reprise de cet excédent par une autre caisse ou par les associations fondatrices, pour les allocations familiales de leurs membres, lorsqu'il y a fusion ou dissolution.
+1 Toute décision de fusion ou de dissolution doit être prise par l'organe compétent de la caisse et portée sans délai à la connaissance du département qui fixe la date de la fusion ou de la dissolution.(15) 2 Lorsque l'une des conditions énumérées à l'article 14 n'est plus remplie de façon permanente ou que les organes d'une caisse se sont rendus coupables de manquements graves et réitérés à leurs devoirs, le département retire l'autorisation de pratiquer ou dissout la caisse. La décision du département peut faire l’objet d’un recours, dans un délai de 30 jours à partir de sa notification, devant la chambre des assurances sociales de la Cour de justice(17). 3 L'excédent de liquidation est versé au fonds cantonal de compensation des allocations familiales, sous réserve d'une reprise de cet excédent par une autre caisse ou par les associations fondatrices, pour les allocations familiales de leurs membres, lorsqu'il y a fusion ou dissolution.
 
 #### Art. 17 Contrôle et révision <a id="art-17"></a>
 
@@ -281,9 +281,9 @@ Dans la mesure où l’article 24 n’en dispose pas autrement, le changement de
 
 - a) 1 président désigné par le Conseil d’Etat;
 - b) 4 membres désignés par les partenaires sociaux en fonction de leurs compétences en matière d’assurances sociales et de gestion financières, à raison de deux pour l’Union des associations patronales genevoises et 2 pour la Communauté genevoise d’action syndicale;
-- c) 1 représentant du département(20).(10)
+- c) 1 représentant du département(21).
 
-5 Le fonds est exonéré des impôts cantonaux et communaux. 6 Le contrôle périodique du fonds est assuré par l’Inspection cantonale des finances.
+5 Le fonds est exonéré des impôts cantonaux et communaux.
 
 #### Art. 32(13) Compétences et fonctionnement du conseil d'administration du fonds cantonal de compensation <a id="art-32"></a>
 
@@ -430,4 +430,5 @@ n.t. : 2, 3, 5, 6, 7, 8, 10, 12, 12A, 16, 18, 21, 22/1, 22/3, 23, 24/1, 24/2, 26
 | 17. n.t. : rectification selon 7C/1, B 2 05 (15/2, 16/2) | 01.01.2011 | 01.01.2011 |
 | 18. n.t. : 8, 27/3 | 23.06.2011 | 01.01.2012 |
 | 19. n.t. : 2/c, 2/d, 27/2 | 16.11.2012 | 01.01.2013 |
-| 20. n.t. : rectification selon 7C/1, B 2 05 (15/1, 31/4c) | 15.05.2014 | 15.05.2014 |
+| 20. a. : 31/6 | 13.03.2014 | 01.06.2014 |
+| 21. n.t. : rectification selon 7C/1, B 2 05 (15/1, 31/4c) | 15.05.2014 | 15.05.2014 |
