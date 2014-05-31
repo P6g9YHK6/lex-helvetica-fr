@@ -4,7 +4,7 @@ nr: "J 4 10"
 title: "Loi d'application de la loi fédérale sur l'aide aux victimes d'infractions"
 short: "LaLAVI"
 link: "https://www.lexfind.ch/fe/de/tol/31885"
-version_date: "2011-05-01"
+version_date: "2014-06-01"
 type: "Loi"
 in_force_since: "2011-05-01"
 source_format: "pdf"
@@ -75,10 +75,10 @@ Lorsqu'il statue en application de la présente loi, le centre de consultation e
 
 ### Art. 12 Financement du centre de consultation et des prestations d'aide <a id="art-12"></a>
 
-1 Les frais de fonctionnement du centre de consultation sont financés moyennant une subvention cantonale annuelle inscrite au budget de l'Etat. Cette subvention est une indemnité financière régie par la loi sur les indemnités et les aides financières, du 15 décembre 2005. 2 Les prestations versées à titre d'aide sur la base de la présente loi sont supportées par l'Etat. 3 Les lois suivantes s'appliquent :
+1 Les frais de fonctionnement du centre de consultation sont financés moyennant une subvention cantonale annuelle inscrite au budget de l'Etat. Cette subvention est une indemnité financière régie par la loi sur les indemnités et les aides financières, du 15 décembre 2005. 2 Les prestations versées à titre d'aide sur la base de la présente loi sont supportées par l'Etat. 3 Les lois suivantes s’appliquent :
 
-- a) la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993;
-- b) la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995.
+- a) la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013;
+- b) la loi sur la surveillance de l’Etat, du 13 mars 2014. (1)
 
 ### Art. 13 Facturation intercantonale <a id="art-13"></a>
 
@@ -136,4 +136,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### L d’application de la loi fédérale sur l’aide aux victimes d’infractions
 
-Modification : néant
+Modification :
+
+| 1. n.t. : 12/3 | 13.03.2014 | 01.06.2014 |
+|---|---|---|
