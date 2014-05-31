@@ -4,7 +4,7 @@ nr: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 short: "LaLP"
 link: "https://www.lexfind.ch/fe/de/tol/31399"
-version_date: "2014-01-01"
+version_date: "2014-06-01"
 type: "Loi"
 in_force_since: "2002-06-19"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Organisation des offices <a id="art-2"></a>
 
-1 Chaque office est dirigé par un préposé. Il est assisté d'un ou de plusieurs substituts et du nombre de collaborateurs nécessaires au fonctionnement de l'office. 2 Les préposés des offices et les substituts, qui sont engagés à la suite d'une mise au concours publique, doivent être porteurs d'un titre universitaire adéquat ou bénéficier d'une formation jugée équivalente et disposer de bonnes connaissances théoriques et pratiques en matière d'exécution forcée. Ils doivent, en outre, justifier d'aptitudes à la gestion de personnel. Leur cahier des charges est établi par le Conseil d'Etat et leur fonction est incompatible avec toute autre fonction ou office public. 3 Chaque office est doté d'un organe de surveillance interne dont le système est certifié par une autorité désignée par le Conseil d'Etat conformément à l'article 3 de la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995. 4 Les offices sont rattachés à un département de tutelle désigné par le Conseil d'Etat. Les préposés dépendent hiérarchiquement du secrétaire général de ce département.
+1 Chaque office est dirigé par un préposé. Il est assisté d'un ou de plusieurs substituts et du nombre de collaborateurs nécessaires au fonctionnement de l'office. 2 Les préposés des offices et les substituts, qui sont engagés à la suite d'une mise au concours publique, doivent être porteurs d'un titre universitaire adéquat ou bénéficier d'une formation jugée équivalente et disposer de bonnes connaissances théoriques et pratiques en matière d'exécution forcée. Ils doivent, en outre, justifier d'aptitudes à la gestion de personnel. Leur cahier des charges est établi par le Conseil d'Etat et leur fonction est incompatible avec toute autre fonction ou office public. 3 Le contrôle interne et la surveillance des offices sont régis par la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, ainsi que par la loi sur la surveillance de l’Etat, du 13 mars 2014.(3) 4 Les offices sont rattachés à un département de tutelle désigné par le Conseil d'Etat. Les préposés dépendent hiérarchiquement du secrétaire général de ce département.
 
 ### Art. 3 Fonctionnaires et employés <a id="art-3"></a>
 
@@ -149,3 +149,4 @@ Modifications :
 | 1. n.t. : 6/1; a. : 8/1i | 27.05.2011 | 27.09.2011 |
 |---|---|---|
 | 2. n.t. : 5 | 04.10.2013 | 01.01.2014 |
+| 3. n.t. : 2/3 | 13.03.2014 | 01.06.2014 |

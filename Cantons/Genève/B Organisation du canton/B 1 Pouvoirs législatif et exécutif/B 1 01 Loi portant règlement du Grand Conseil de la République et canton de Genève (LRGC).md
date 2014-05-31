@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2014-04-01"
+version_date: "2014-06-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -54,7 +54,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 - p) se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi n’attribue cette compétence au bureau ou à une commission du Grand Conseil;(46)
 - q) exercer le droit d’initiative cantonal;(47)
 - r) se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;(83)
-- s) saisir la Cour des comptes. Cette compétence peut également être exercée par la commission des finances ou la commission de contrôle de gestion. (58)
+- s) saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion. (111)
 
 #### Art. 3(105) Modes d’initiatives <a id="art-3"></a>
 
@@ -1421,14 +1421,7 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 - c) la gestion et l’activité des organismes publics ou privés subventionnés par l’Etat ou dépendant de celui-ci;
 - d) le respect des conditions de dotation faites par l’Etat.
 
-3 La Banque cantonale de Genève, les communes et les institutions qui en dépendent ne sont pas soumises à l’alinéa 2. 4 La commission contrôle la réforme de l’Etat. 5 Elle est en outre saisie de l’intégralité :
-
-- a) des rapports de l’inspection cantonale des finances;
-- b) des rapports d’audit;
-- c) des rapports de la commission externe d’évaluation des politiques publiques;(53)
-- d) des rapports de la Cour des comptes. (58)
-
-6 Par ailleurs, la commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le domaine de la gestion publique. 7 La commission peut, en vertu de l’article 24 de la loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques, du 19 janvier 1995, procéder à toutes interventions utiles. Dans la mesure où elle le juge nécessaire pour accomplir sa tâche, elle a le droit de demander directement les renseignements et documents qu’elle juge utiles aux services et entités qu’elle est chargée de surveiller, sans que le secret de fonction ne lui soit opposable. Peuvent refuser de répondre les personnes dont le secret est protégé par la législation fédérale, à moins que le bénéficiaire du secret ne consente à la révélation.(58) 8 La commission de contrôle de gestion a seule qualité pour adresser au Grand Conseil des rapports et des recommandations destinés au Conseil d’Etat. Elle ne peut casser ou modifier directement les prescriptions ou décisions des autorités, des services et des entités soumises à son contrôle.(45) 9 Il est procédé aux auditions ou à des investigations sur place à huis clos. Les débats de la commission ont lieu hors la présence de tierces personnes, sauf le secrétaire de la commission et son procès-verbaliste, qui sont soumis au secret de fonction. Les procès-verbaux des séances de la commission et des délégations constituées par elles sont confidentiels. Les déclarations faites par les personnes entendues par la commission et ses délégations sont protocolées et un extrait du procès-verbal leur est soumis pour approbation.(45) 10 La commission de contrôle de gestion communique à la commission des finances ses constatations qui concernent une gestion financière prêtant à la critique. (45) 11 Les sous-commissions de la commission de contrôle de gestion ont, à l’égard des autorités, des services et des entités à contrôler, les mêmes droits que la commission plénière qui les a mises en œuvre.(45)
+3 La Banque cantonale de Genève, les communes et les institutions qui en dépendent ne sont pas soumises à l’alinéa 2. 4 La commission contrôle la réforme de l’Etat. 5 Les rapports des organes ou entités de contrôle et de surveillance de l’Etat, qu’ils soient internes ou externes, ainsi que les rapports ponctuels en matière de surveillance de l’Etat lui sont transmis.(111) 6 Par ailleurs, la commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment le domaine de la gestion publique. 7 La commission peut procéder à toutes interventions utiles. Dans la mesure où elle le juge nécessaire pour accomplir sa tâche, elle a le droit de demander directement les renseignements et documents qu’elle juge utiles aux services et entités qu’elle est chargée de surveiller sans que le secret de fonction ne lui soit opposable. Peuvent refuser de répondre les personnes dont le secret est protégé par la législation fédérale, à moins que le bénéficiaire du secret ne consente à la révélation.(111) 8 La commission de contrôle de gestion a seule qualité pour adresser au Grand Conseil des rapports et des recommandations destinés au Conseil d’Etat. Elle ne peut casser ou modifier directement les prescriptions ou décisions des autorités, des services et des entités soumises à son contrôle.(45) 9 Il est procédé aux auditions ou à des investigations sur place à huis clos. Les débats de la commission ont lieu hors la présence de tierces personnes, sauf le secrétaire de la commission et son procès-verbaliste, qui sont soumis au secret de fonction. Les procès-verbaux des séances de la commission et des délégations constituées par elles sont confidentiels. Les déclarations faites par les personnes entendues par la commission et ses délégations sont protocolées et un extrait du procès-verbal leur est soumis pour approbation.(45) 10 La commission de contrôle de gestion communique à la commission des finances ses constatations qui concernent une gestion financière prêtant à la critique. (45) 11 Les sous-commissions de la commission de contrôle de gestion ont, à l’égard des autorités, des services et des entités à contrôler, les mêmes droits que la commission plénière qui les a mises en œuvre.(45)
 
 ###### Art. 201B(31) Mandats externes <a id="art-201b"></a>
 
@@ -1928,3 +1921,5 @@ Modifications :
 109\. n. : (d. : 107A/2 >> 107A/3) 107A/2, 115A; 20.09.2013 16.11.2013 n.t. : 2/l
 
 110\. n.t. : 2/h, 2/i, 66/b, 67/c, 173, 173A, 201, 223/2, 223/3; 04.10.2013 01.01.2014 a. : 67/d, 95/1a ch. 16, 128, 129
+
+111\. n.t. : 2/s, 201A/5, 201A/7 13.03.2014 01.06.2014

@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -19,12 +19,13 @@
 | [L 2 15.0](L%202%2015.0%20Loi%20approuvant%20l%27acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%E2%80%A6%20%28L-AICRL%29.md) | Loi approuvant l'acte intercantonal concernant la correction et la régularisation de l'écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | L-AICRL | 1984-08-18 | 1984-08-18 |
 | [L 2 15.03](L%202%2015.03%20R%C3%A8glement%20sur%20la%20man%C5%93uvre%20de%20l%E2%80%99ouvrage%20de%20r%C3%A9gularisation%20du%20niveau%20du%20lac%20L%C3%A9man%20%C3%A0%20Gen%C3%A8ve%20%28RMORN%29.md) | Règlement sur la manœuvre de l’ouvrage de régularisation du niveau du lac Léman à Genève | RMORN | 1997-07-01 | 2014-05-15 |
 | [L 2 30](L%202%2030%20Loi%20sur%20l%E2%80%99%C3%A9nergie%20%28LEn%29.md) | Loi sur l’énergie | LEn | 2002-03-01 | 2010-08-31 |
-| [L 2 30.01](L%202%2030.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99%C3%A9nergie%20%28REn%29.md) | Règlement d’application de la loi sur l’énergie | REn | 2003-02-01 | 2014-05-15 |
+| [L 2 30.01](L%202%2030.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99%C3%A9nergie%20%28REn%29.md) | Règlement d’application de la loi sur l’énergie | REn | 2003-02-01 | 2014-06-01 |
 | [L 2 30.03](L%202%2030.03%20Arr%C3%AAt%C3%A9%20fixant%20le%20prix%20moyen%20du%20m%C3%A9gajoule%20par%20agent%20%C3%A9nerg%C3%A9tique%20%28ArPMAE%29.md) | Arrêté fixant le prix moyen du mégajoule par agent énergétique | ArPMAE | 2010-08-05 | 2012-01-01 |
 | [L 2 30.08](L%202%2030.08%20R%C3%A8glement%20de%20la%20commission%20consultative%20sur%20les%20questions%20%C3%A9nerg%C3%A9tiques%20%28RCCQE%29.md) | Règlement de la commission consultative sur les questions énergétiques | RCCQE | 2002-06-20 | 2013-03-04 |
+| [L 2 30.09](L%202%2030.09%20R%C3%A8glement%20relatif%20%C3%A0%20la%20commission%20consultative%20du%20r%C3%A9seau%20de%20distribution%20de%20chaleur%20%C3%A0%20partir%E2%80%A6%20%28RCadiom%29.md) | Règlement relatif à la commission consultative du réseau de distribution de chaleur à partir de l’usine des Cheneviers | RCadiom | 2014-06-01 | 2014-06-01 |
 | [L 2 35](L%202%2035%20Loi%20sur%20l%E2%80%99organisation%20des%20Services%20industriels%20de%20Gen%C3%A8ve%20%28LSIG%29.md) | Loi sur l’organisation des Services industriels de Genève | LSIG | 2005-02-22 | 2014-01-01 |
 | [L 2 35.03](L%202%2035.03%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9lection%20de%204%20membres%20du%20conseil%20d%E2%80%99administration%20des%20Services%E2%80%A6%20%28RCASIP%29.md) | Règlement concernant l’élection de 4 membres du conseil d’administration des Services industriels de Genève par le personnel de cet établissement | RCASIP | 1998-10-22 | 2014-01-22 |
 | [L 2 35.06](L%202%2035.06%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9lection%20de%203%20membres%20du%20conseil%20d%E2%80%99administration%20des%20Services%E2%80%A6%20%28RCASIM%29.md) | Règlement concernant l’élection de 3 membres du conseil d’administration des Services industriels de Genève par les conseillers municipaux du canton, à l’exception de ceux de la Ville de Genève | RCASIM | 1998-10-22 | 2011-01-01 |
 | [L 2 35.10](L%202%2035.10%20R%C3%A8glement%20d%27application%20de%20l%27article%201A%20de%20la%20loi%20sur%20l%27organisation%20des%20Services%20industriels%E2%80%A6%20%28RSIG-1A%29.md) | Règlement d'application de l'article 1A de la loi sur l'organisation des Services industriels de Genève | RSIG-1A | 2009-01-01 | 2011-01-01 |
 | [L 2 40](L%202%2040%20Loi%20instituant%202%20fonds%20pour%20le%20d%C3%A9veloppement%20des%20%C3%A9nergies%20renouvelables%20et%20les%20%C3%A9conomies%E2%80%A6%20%28LFDER%29.md) | Loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie | LFDER | 2000-01-01 | 2014-01-01 |
-| [L 2 40.01](L%202%2040.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%202%20fonds%20pour%20le%20d%C3%A9veloppement%20des%20%C3%A9nergies%E2%80%A6%20%28RFDER%29.md) | Règlement d’application de la loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie | RFDER | 2001-07-01 | 2013-03-04 |
+| [L 2 40.01](L%202%2040.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%202%20fonds%20pour%20le%20d%C3%A9veloppement%20des%20%C3%A9nergies%E2%80%A6%20%28RFDER%29.md) | Règlement d’application de la loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie | RFDER | 2001-07-01 | 2014-06-01 |
