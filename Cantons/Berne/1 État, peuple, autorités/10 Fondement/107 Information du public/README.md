@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [107.1](107.1%20Loi%20sur%20l%27information%20et%20l%27aide%20aux%20m%C3%A9dias%20%28LIAM%29.md) | Loi sur l'information et l'aide aux médias | LIAM | 1999-01-01 | 2013-06-01 |
+| [107.1](107.1%20Loi%20sur%20l%27information%20du%20public%20%28Loi%20sur%20l%27information%3B%20LIn%29.md) | Loi sur l'information du public | Loi sur l'information; LIn | 1999-01-01 | 2014-06-01 |
 | [107.111](107.111%20Ordonnance%20sur%20l%27information%20et%20l%27aide%20aux%20m%C3%A9dias%20%28OIAM%29.md) | Ordonnance sur l'information et l'aide aux médias | OIAM | 2005-01-01 | 2010-06-01 |
