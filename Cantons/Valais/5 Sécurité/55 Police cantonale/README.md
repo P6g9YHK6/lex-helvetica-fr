@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [550.1](550.1%20Loi%20sur%20la%20police%20cantonale%20%28LPol%29.md) | Loi sur la police cantonale | LPol | 2005-01-01 | 2011-07-01 |
+| [550.1](550.1%20Loi%20sur%20la%20police%20cantonale%20%28LPol%29.md) | Loi sur la police cantonale | LPol | 2005-01-01 | 2014-06-01 |
 | [550.100](550.100%20Ordonnance%20de%20la%20loi%20sur%20la%20police%20cantonale%20%28OPol%29.md) | Ordonnance de la loi sur la police cantonale | OPol | 2006-01-01 | 2014-01-01 |
 | [550.102](550.102%20R%C3%A8glement%20concernant%20la%20cr%C3%A9ation%20d%27un%20fonds%20financier%20pour%20le%20financement%20des%20t%C3%A2ches%20confidentielles%E2%80%A6.md) | Règlement concernant la création d'un fonds financier pour le financement des tâches confidentielles d'enquête de police |  | 1998-09-18 | 1998-09-18 |
 | [550.103](550.103%20R%C3%A8glement%20concernant%20la%20cr%C3%A9ation%20d%27un%20fonds%20financier%20pour%20le%20financement%20des%20t%C3%A2ches%20confidentielles%E2%80%A6.md) | Règlement concernant la création d'un fonds financier pour le financement des tâches confidentielles d'enquête de police |  | 1998-09-18 | 1998-09-18 |
