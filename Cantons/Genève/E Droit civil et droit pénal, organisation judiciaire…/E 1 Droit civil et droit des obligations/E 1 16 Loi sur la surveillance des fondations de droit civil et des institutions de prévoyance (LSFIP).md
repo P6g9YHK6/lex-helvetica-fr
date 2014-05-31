@@ -4,7 +4,7 @@ nr: "E 1 16"
 title: "Loi sur la surveillance des fondations de droit civil et des institutions de prévoyance"
 short: "LSFIP"
 link: "https://www.lexfind.ch/fe/de/tol/31893"
-version_date: "2012-01-01"
+version_date: "2014-06-01"
 type: "Loi"
 in_force_since: "2012-01-01"
 source_format: "pdf"
@@ -94,7 +94,7 @@ De par la loi 1 La qualité de membre du conseil est incompatible avec celles :
 - a) de membre du Conseil d'Etat, de chancelier d'Etat ou de vice-chancelier d'Etat;
 - b) de député au Grand Conseil;
 - c) de magistrat du pouvoir judiciaire;
-- d) de magistrat et de membre du personnel subordonné à la Cour des comptes et à l'inspection cantonale des finances;
+- d) de magistrat et de membre du personnel subordonné à une entité de surveillance au sens de la loi sur la surveillance de l’Etat, du 13 mars 2014; (1)
 - e) de membre d'un organe ou de la direction d'une entité soumise à la surveillance de l'autorité de surveillance.
 
 2 Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre du conseil avec effet au jour de la survenance du cas d’incompatibilité. Autorisation préalable 3 Tout membre du personnel de l’administration cantonale peut être membre du conseil, après autorisation préalable du Conseil d’Etat ou sur désignation de celui-ci. 4 Le Conseil d’Etat peut refuser cette autorisation, notamment :
@@ -200,11 +200,10 @@ L'autorité de surveillance est dirigée par un directeur ou une directrice (ci�
 
 ### Art. 26 Gestion financière et contrôle interne <a id="art-26"></a>
 
-1 Sous réserve de dispositions contraires du droit fédéral en matière de prévoyance professionnelle, l'autorité de surveillance est soumise aux lois suivantes et à leurs dispositions d'exécution :
+1 Sous réserve de dispositions contraires du droit fédéral en matière de prévoyance professionnelle, l’autorité de surveillance est soumise aux lois suivantes et à leurs dispositions d’exécution :
 
-- a) la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993;
-- b) la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995, pour ce qui concerne le système de contrôle interne;
-- c) la loi instituant une Cour des comptes, du 10 juin 2005.
+- a) la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013;
+- b) la loi sur la surveillance de l’Etat, du 13 mars 2014. (1)
 
 2 L'autorité de surveillance met en place un système de contrôle interne adapté à sa mission et à sa structure. 3 Les excédents annuels sont affectés à une réserve qui sert à couvrir les éventuels déficits et autres charges exceptionnelles.
 
@@ -286,4 +285,7 @@ La présente loi entre en vigueur le 1 er janvier 2012.
 
 ### Lsur la surveillance des fondations de droit civil et des institutions de prévoyance
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : 10/1d, 26/1 | 13.03.2014 | 01.06.2014 |
+|---|---|---|

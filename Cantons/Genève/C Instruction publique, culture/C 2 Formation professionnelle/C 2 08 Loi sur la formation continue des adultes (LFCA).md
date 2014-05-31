@@ -4,7 +4,7 @@ nr: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 short: "LFCA"
 link: "https://www.lexfind.ch/fe/de/tol/31105"
-version_date: "2012-09-03"
+version_date: "2014-06-01"
 type: "Loi"
 in_force_since: "2002-07-27"
 source_format: "pdf"
@@ -122,7 +122,7 @@ Dans ce cas, le montant du chèque est calculé au prorata du nombre d'heures de
 
 ### Art. 12 Analyse et évaluation <a id="art-12"></a>
 
-1 L’application des dispositions du présent chapitre doit être évaluée tous les 4 ans, en regard de l’ensemble des interventions de l’Etat en matière de formation continue. (10) 2 L’analyse de l’utilisation de chèques de formation fait l’objet d’un rapport annuel des institutions de formation au Grand Conseil par l’intermédiaire de l'office pour l’orientation, la formation professionnelle et continue. 3 Le Conseil d’Etat mandate la commission externe d’évaluation des politiques publiques pour établir un rapport d’évaluation tous les 4 ans. Il le transmet au Grand Conseil. 4 L’office pour l’orientation, la formation professionnelle et continue, en collaboration avec les services des départements compétents, évalue annuellement les objectifs définis à l’article 9, alinéa 1. Il établit en particulier le suivi statistique des demandes.(10)
+1 L’application des dispositions du présent chapitre doit être évaluée tous les 4 ans, en regard de l’ensemble des interventions de l’Etat en matière de formation continue. (10) 2 L’analyse de l’utilisation de chèques de formation fait l’objet d’un rapport annuel des institutions de formation au Grand Conseil par l’intermédiaire de l'office pour l’orientation, la formation professionnelle et continue. 3 Le Conseil d’Etat mandate la Cour des comptes pour établir un rapport d’évaluation tous les 4 ans. Il le transmet au Grand Conseil. (12) 4 L’office pour l’orientation, la formation professionnelle et continue, en collaboration avec les services des départements compétents, évalue annuellement les objectifs définis à l’article 9, alinéa 1. Il établit en particulier le suivi statistique des demandes.(10)
 
 ### Art. 13 Indexation <a id="art-13"></a>
 
@@ -168,7 +168,8 @@ Modifications :
 | 9. n.t. : rectification selon 7C/1, B 2 05 (17/2) | 01.01.2011 | 01.01.2011 |
 | 10. n. : 12/4; | 16.03.2012 | 12.05.2012 |
 
-n.t. : 4/1d, 9(note), 9/1, 9/3, 11, 12/1, 13/1; a. : 3/1a, 3/2, 4/1c
+n.t. : 4/1d, 9 (note), 9/1, 9/3, 11, 12/1, 13/1; a. : 3/1a, 3/2, 4/1c
 
 | 11. n.t. : rectification selon 7C/1, B 2 05 (10/1 phr. 1) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
+| 12. n.t. : 12/3 | 13.03.2014 | 01.06.2014 |
