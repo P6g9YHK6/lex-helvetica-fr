@@ -4,7 +4,7 @@ nr: "I 1 60"
 title: "Loi sur le tourisme"
 short: "LTour"
 link: "https://www.lexfind.ch/fe/de/tol/31512"
-version_date: "2013-01-01"
+version_date: "2014-06-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -41,7 +41,7 @@ Les organismes chargés du tourisme sont :
 
 #### Art. 3 Principes <a id="art-3"></a>
 
-1 La fondation de droit privé est organisée conformément aux articles 80 à 89 du code civil suisse, du 10 décembre 1907. Elle est déclarée d’utilité publique. (11) 2 Ses statuts sont soumis à l’approbation du Conseil d’Etat. 3 L’Etat, la Ville de Genève, l’Association des communes genevoises, les milieux du tourisme ainsi que les milieux économiques concernés sont représentés au sein des instances dirigeantes de la fondation. La représentation des milieux du tourisme est majoritaire.(11) 4 La fondation soumet chaque année un rapport de gestion au Conseil d’Etat; celui-ci est transmis au Grand Conseil pour information. (11) 5 La fondation est soumise au contrôle de l’inspection cantonale des finances. (11) 6 La fondation veille à une utilisation rationnelle et efficace des ressources mises à sa disposition. (11) 7 L’application de l’article 84 du code civil suisse demeure réservée. (11)
+1 La fondation de droit privé est organisée conformément aux articles 80 à 89 du code civil suisse, du 10 décembre 1907. Elle est déclarée d’utilité publique. (11) 2 Ses statuts sont soumis à l’approbation du Conseil d’Etat. 3 L’Etat, la Ville de Genève, l’Association des communes genevoises, les milieux du tourisme ainsi que les milieux économiques concernés sont représentés au sein des instances dirigeantes de la fondation. La représentation des milieux du tourisme est majoritaire.(11) 4 La fondation soumet chaque année un rapport de gestion au Conseil d’Etat; celui-ci est transmis au Grand Conseil pour information. (11) 5 La fondation est soumise aux contrôles institués par la loi sur la surveillance de l’Etat, du 13 mars 2014. (13) 6 La fondation veille à une utilisation rationnelle et efficace des ressources mises à sa disposition. (11) 7 L’application de l’article 84 du code civil suisse demeure réservée. (11)
 
 #### Art. 4 Tâches <a id="art-4"></a>
 
@@ -269,3 +269,4 @@ n.t. : 2, chap. II du titre I, 3/1, 3/3, 3/4, 4/1c, 4/1d, 4/2, chap. III du titr
 
 | 12. n.t. : rectification selon 7C/1, B 2 05 (2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3) | 12.11.2012 | 12.11.2012 |
 |---|---|---|
+| 13. n.t. : 3/5 | 13.03.2014 | 01.06.2014 |
