@@ -4,7 +4,7 @@ nr: "H 1 13"
 title: "Loi sur la Fondation des parkings"
 short: "LFPark"
 link: "https://www.lexfind.ch/fe/de/tol/31059"
-version_date: "2014-01-01"
+version_date: "2014-06-01"
 type: "Loi"
 in_force_since: "2004-03-13"
 source_format: "pdf"
@@ -123,7 +123,7 @@ Les membres du conseil de fondation, quel que soit leur mode de désignation, ne
 
 ## Art. 17 Organe de contrôle <a id="art-17"></a>
 
-1 Sous réserve de la compétence de l’inspection cantonale des finances et de l’accord du Conseil d’Etat, le conseil de fondation confie chaque année le contrôle des comptes à une société fiduciaire ou à des experts-comptables agréés étrangers à la gestion de la fondation. 2 L’organe de contrôle établit chaque année un rapport écrit qui est soumis au conseil de fondation. Il est tenu d’assister à la réunion du conseil de fondation au cours de laquelle son rapport est examiné.
+1 Sans préjudice des compétences des entités de surveillance de l’Etat et avec l’accord du Conseil d’Etat, le conseil de fondation confie chaque année le contrôle des comptes à une société fiduciaire ou à des experts-comptables agréés étrangers à la gestion de la fondation.(12) 2 L’organe de contrôle établit chaque année un rapport écrit qui est soumis au conseil de fondation. Il est tenu d’assister à la réunion du conseil de fondation au cours de laquelle son rapport est examiné.
 
 ## Art. 18 Comptabilité <a id="art-18"></a>
 
@@ -186,3 +186,4 @@ n.t. : intitulé de la loi; a. : 13/2
 | 9. n.t. : 21/4 | 14.09.2012 | 23.03.2013 |
 | 10. n.t. : 13/a, 13A/1, 13B, 14/2 | 12.10.2012 | 08.12.2012 |
 | 11. n. : 19/4; n.t. : 18/1, 19/3; a. : 20 | 04.10.2013 | 01.01.2014 |
+| 12. n.t. : 17/1 | 13.03.2014 | 01.06.2014 |
