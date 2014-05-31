@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [741.11](741.11%20Loi%20sur%20la%20circulation%20routi%C3%A8re%20et%20l%27imposition%20des%20v%C3%A9hicules%20routiers%20et%20des%20bateaux.md) | Loi sur la circulation routière et l'imposition des véhicules routiers et des bateaux |  | 2004-03-01 | 2009-04-01 |
+| [741.11](741.11%20Loi%20sur%20la%20circulation%20routi%C3%A8re%20et%20l%27imposition%20des%20v%C3%A9hicules%20routiers%20et%20des%20bateaux.md) | Loi sur la circulation routière et l'imposition des véhicules routiers et des bateaux |  | 2004-03-01 | 2014-06-01 |
 | [741.151](741.151%20Ordonnance%20concernant%20les%20r%C3%A9glementations%20locales%20du%20trafic.md) | Ordonnance concernant les réglementations locales du trafic |  | 1978-12-06 | 2014-02-01 |
 | [741.161](741.161%20Ordonnance%20concernant%20l%27attribution%20de%20num%C3%A9ros%20d%27immatriculation%20particuliers.md) | Ordonnance concernant l'attribution de numéros d'immatriculation particuliers |  | 2009-04-01 | 2012-10-01 |
 | [741.171](741.171%20Ordonnance%20sur%20l%E2%80%99utilisation%20de%20v%C3%A9hicules%20automobiles%20hors%20de%20la%20voie%20publique.md) | Ordonnance sur l’utilisation de véhicules automobiles hors de la voie publique |  | 1979-01-01 | 2007-01-01 |
@@ -16,7 +16,7 @@
 | [741.25](741.25%20Ordonnance%20concernant%20les%20entreprises%20de%20d%C3%A9pannage%20routier.md) | Ordonnance concernant les entreprises de dépannage routier |  | 1998-05-01 | 1998-05-01 |
 | [741.42](741.42%20D%C3%A9cret%20concernant%20l%27assurance-responsabilit%C3%A9%20civile%20des%20d%C3%A9tenteurs%20de%20cycles%20et%20de%20cyclomoteurs.md) | Décret concernant l'assurance-responsabilité civile des détenteurs de cycles et de cyclomoteurs |  | 1991-01-01 | 2011-01-01 |
 | [741.421](741.421%20Ordonnance%20concernant%20l%E2%80%99assurance-responsabilit%C3%A9%20civile%20des%20d%C3%A9tenteurs%20de%20cycles.md) | Ordonnance concernant l’assurance-responsabilité civile des détenteurs de cycles |  | 1979-01-01 | 1979-01-01 |
-| [741.611](741.611%20D%C3%A9cret%20sur%20l%27imposition%20des%20v%C3%A9hicules%20routiers%20et%20des%20bateaux.md) | Décret sur l'imposition des véhicules routiers et des bateaux |  | 2004-03-01 | 2004-03-01 |
+| [741.611](741.611%20D%C3%A9cret%20sur%20l%27imposition%20des%20v%C3%A9hicules%20routiers%20et%20des%20bateaux.md) | Décret sur l'imposition des véhicules routiers et des bateaux |  | 2004-03-01 | 2014-06-01 |
 | [741.611.01](741.611.01%20Arr%C3%AAt%C3%A9%20portant%20indexation%20de%20la%20taxe%20sur%20les%20v%C3%A9hicules.md) | Arrêté portant indexation de la taxe sur les véhicules |  | 1998-01-01 | 1998-01-01 |
 | [741.611.02](741.611.02%20Arr%C3%AAt%C3%A9%20portant%20indexation%20de%20la%20taxe%20sur%20les%20v%C3%A9hicules.md) | Arrêté portant indexation de la taxe sur les véhicules |  | 2005-01-01 | 2005-01-01 |
 | [741.611.1](741.611.1%20Ordonnance%20concernant%20la%20r%C3%A9duction%20de%20la%20taxe%20sur%20les%20v%C3%A9hicules%20en%20faveur%20des%20handicap%C3%A9s.md) | Ordonnance concernant la réduction de la taxe sur les véhicules en faveur des handicapés |  | 1999-01-01 | 1999-01-01 |
