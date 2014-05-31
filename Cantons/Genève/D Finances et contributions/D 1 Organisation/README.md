@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -16,13 +16,12 @@
 | [D 1 05.15](D%201%2005.15%20R%C3%A8glement%20sur%20l%27%C3%A9tablissement%20des%20%C3%A9tats%20financiers%20%28REEF%29.md) | Règlement sur l'établissement des états financiers | REEF | 2010-12-23 | 2013-11-13 |
 | [D 1 05.20](D%201%2005.20%20R%C3%A8glement%20sur%20la%20tr%C3%A9sorerie%20de%20l%27Etat%20%28RTE%29.md) | Règlement sur la trésorerie de l'Etat | RTE | 2014-01-01 | 2014-01-01 |
 | [D 1 06](D%201%2006%20Loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28LFSI%29.md) | Loi sur le financement de la solidarité internationale | LFSI | 2002-07-01 | 2002-07-01 |
-| [D 1 06.01](D%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28RFSI%29.md) | Règlement d'application de la loi sur le financement de la solidarité internationale | RFSI | 2002-07-01 | 2014-03-12 |
-| [D 1 10](D%201%2010%20Loi%20sur%20la%20surveillance%20de%20la%20gestion%20administrative%20et%20financi%C3%A8re%20et%20l%E2%80%99%C3%A9valuation%E2%80%A6%20%28LSGAF%29.md) | Loi sur la surveillance de la gestion administrative et financière et l’évaluation des politiques publiques | LSGAF | 2004-01-01 | 2014-01-01 |
-| [D 1 10.05](D%201%2010.05%20R%C3%A8glement%20sur%20le%20pilotage%20de%20la%20surveillance%20de%20l%27Etat%20%28RPSE%29.md) | Règlement sur le pilotage de la surveillance de l'Etat | RPSE | 2010-12-16 | 2011-12-15 |
-| [D 1 10.10](D%201%2010.10%20R%C3%A8glement%20sur%20la%20gestion%20des%20risques%20%28RGR%29.md) | Règlement sur la gestion des risques | RGR | 2013-09-25 | 2013-09-25 |
+| [D 1 06.01](D%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28RFSI%29.md) | Règlement d'application de la loi sur le financement de la solidarité internationale | RFSI | 2002-07-01 | 2014-06-01 |
+| [D 1 09](D%201%2009%20Loi%20sur%20la%20surveillance%20de%20l%E2%80%99Etat%20%28LSurv%29.md) | Loi sur la surveillance de l’Etat | LSurv | 2014-06-01 | 2014-06-01 |
+| [D 1 10.05](D%201%2010.05%20R%C3%A8glement%20sur%20le%20pilotage%20de%20la%20surveillance%20de%20l%27Etat%20--%20D%201%2009.05%20%28RPSE%29.md) | Règlement sur le pilotage de la surveillance de l'Etat --> D 1 09.05 | RPSE | 2010-12-16 | 2014-06-01 |
+| [D 1 10.10](D%201%2010.10%20R%C3%A8glement%20sur%20la%20gestion%20des%20risques%20--%20D%201%2009.10%20--%20D%201%2005.10%20%28RGR%29.md) | Règlement sur la gestion des risques --> D 1 09.10 --> D 1 05.10 | RGR | 2013-09-25 | 2014-06-01 |
 | [D 1 11](D%201%2011%20Loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28LIAF%29.md) | Loi sur les indemnités et les aides financières | LIAF | 2006-01-01 | 2014-01-01 |
-| [D 1 11.01](D%201%2011.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28RIAF%29.md) | Règlement d'application de la loi sur les indemnités et les aides financières | RIAF | 2006-06-08 | 2014-01-01 |
-| [D 1 12](D%201%2012%20Loi%20instituant%20une%20Cour%20des%20comptes%20%28LICC%29.md) | Loi instituant une Cour des comptes | LICC | 2006-01-26 | 2014-01-01 |
+| [D 1 11.01](D%201%2011.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28RIAF%29.md) | Règlement d'application de la loi sur les indemnités et les aides financières | RIAF | 2006-06-08 | 2014-06-01 |
 | [D 1 13](D%201%2013%20Loi%20concernant%20le%20traitement%20et%20la%20retraite%20des%20magistrats%20de%20la%20Cour%20des%20comptes%20%28LTRCC%29.md) | Loi concernant le traitement et la retraite des magistrats de la Cour des comptes | LTRCC | 2007-01-01 | 2011-08-30 |
 | [D 1 15](D%201%2015%20Loi%20sur%20la%20caisse%20des%20consignations%20de%20l%E2%80%99Etat%20%28LCCE%29.md) | Loi sur la caisse des consignations de l’Etat | LCCE | 1959-04-01 | 1959-04-01 |
 | [D 1 15.03](D%201%2015.03%20R%C3%A8glement%20relatif%20aux%20taux%20d%27int%C3%A9r%C3%AAt%20de%20la%20caisse%20des%20consignations%20%28RTICC%29.md) | Règlement relatif aux taux d'intérêt de la caisse des consignations | RTICC | 2004-01-01 | 2014-01-01 |

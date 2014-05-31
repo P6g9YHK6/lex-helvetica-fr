@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2014-04-26"
+version_date: "2014-06-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -196,6 +196,7 @@ Les magistrats sont soumis à la surveillance du conseil supérieur de la magist
 
 1 Le conseil est composé :
 
+- a) du procureur général;
 - b) du président de la Cour de justice;
 - c) de 4 magistrats titulaires ou anciens magistrats titulaires du pouvoir judiciaire, élus par les magistrats titulaires en fonction;
 - d) de 3 membres désignés par le Conseil d’Etat, qui ne peuvent être magistrats ou avocats; (11)
@@ -361,12 +362,12 @@ Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux ter
 
 1 La commission de gestion organise et gère le pouvoir judiciaire. A cette fin, elle :
 
-- a)  adopte la proposition de budget du pouvoir judiciaire;
+- a) adopte la proposition de budget du pouvoir judiciaire;
 - b) coordonne de manière rationnelle et efficace l’usage des moyens administratifs et financiers accordés au pouvoir judiciaire;
 - c) détermine la dotation des juridictions en greffiers, greffiers-adjoints, collaborateurs scientifiques et personnel administratif;
 - d) détermine les qualifications du personnel du pouvoir judiciaire et le recrute dans le cadre de son budget de fonctionnement tel qu’approuvé par le Grand Conseil;
 - e) surveille le fonctionnement des greffes et des services centraux;
-- f) organise le contrôle de gestion et l’audit interne;
+- f) organise le contrôle de gestion, le contrôle interne et l’audit interne; (20)
 - g) établit le rapport annuel de gestion du pouvoir judiciaire et le transmet au Conseil d’Etat et au Grand Conseil;
 - h) valide l’élection du président et du vice-président des tribunaux ainsi que celle des premiers procureurs, puis en communique le résultat au Conseil d’Etat et au Grand Conseil;
 - i) approuve les règlements des juridictions;
@@ -475,6 +476,36 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 #### Art. 56 Procédure <a id="art-56"></a>
 
 1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité et de l’économie (19). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+
+#### Titre VA(20) Contrôle interne et surveillance
+
+##### Art. 56A(20) Contrôle interne et gestion des risques <a id="art-56a"></a>
+
+1 Le pouvoir judiciaire met en place, conformément aux dispositions de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, un système de contrôle interne et de gestion des risques, destiné à donner à la commission de gestion et au Grand Conseil une assurance raisonnable sur la maîtrise des risques. 2 Le pouvoir judiciaire met en place un système de contrôle interne adapté à sa mission et à sa structure, conformément aux dispositions de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, et de ses dispositions d’exécution. 3 Il se dote d’un système de gestion des risques adapté à sa mission, destiné à donner au Grand Conseil une assurance raisonnable sur la maîtrise des risques. 4 Il applique par analogie les modalités de fonctionnement du système de contrôle interne et du système de gestion des risques arrêtés par le Conseil d’Etat pour l’administration cantonale. Il veille à la cohérence de son système de contrôle interne avec le système de contrôle interne transversal de l’administration cantonale.
+
+##### Art. 56B(20) Organisation de l’audit interne <a id="art-56b"></a>
+
+1 La commission de gestion désigne un comité d’audit et un auditeur interne. 2 L’auditeur interne est rattaché à la commission de gestion. Il exerce ses tâches de contrôle de manière indépendante et autonome. 3 Sur préavis du comité d’audit, la commission de gestion peut autoriser l’auditeur interne à recourir aux services de tiers ou, avec l’accord du Conseil d’Etat, au service d’audit interne de l’Etat. 4 Les articles 9, alinéa 2, 11 à 15 et 17 de la loi sur la surveillance de l’Etat, du 13 mars 2014, sont applicables par analogie.
+
+##### Art. 56C(20) Champ d’application de l’audit interne <a id="art-56c"></a>
+
+1 Le champ d’application de l’audit interne comprend l’ensemble du pouvoir judiciaire, à l’exclusion de la Cour d’appel du pouvoir judiciaire. 2 L’auditeur interne du pouvoir judiciaire vérifie en outre la cohérence du système de contrôle interne du pouvoir judiciaire avec le système de contrôle interne transversal de l’Etat. Il collabore à cet effet avec le service d’audit interne de l’Etat.
+
+##### Art. 56D(20) Accès de l’auditeur interne aux procédures judiciaires <a id="art-56d"></a>
+
+L’auditeur interne peut consulter les décisions et dossiers judiciaires.
+
+##### Art. 56E(20) Communication des rapports d’audit interne <a id="art-56e"></a>
+
+1 Les rapports d’audits sont confidentiels. Ils sont communiqués à la commission de gestion. 2 Ils sont également communiqués à la commission de contrôle de gestion et à la commission des finances du Grand Conseil ainsi qu’au service d’audit interne institué par la loi sur la surveillance de l’Etat, du 13 mars 2014, lorsqu’ils portent sur la gestion administrative et financière.
+
+##### Art. 56F(20) Exercice de la haute surveillance <a id="art-56f"></a>
+
+1 Lorsqu’elle est informée par l’auditeur interne d’anomalies ou de manquements ayant une importance particulière, la commission de gestion en informe la commission de contrôle de gestion du Grand Conseil. 2 La commission de contrôle de gestion du Grand Conseil peut en tout temps solliciter de la Cour des comptes ou du service d’audit interne la réalisation d’un contrôle. Elle peut également, avec l’accord du pouvoir judiciaire, mandater un auditeur externe.
+
+##### Art. 56G(20) Rapport annuel de l’audit interne <a id="art-56g"></a>
+
+1 Le comité d’audit adresse à la commission de gestion, pour approbation, un rapport annuel d’activité faisant état des missions réalisées et du suivi des recommandations émises. 2 Le rapport annuel est communiqué à la commission de contrôle de gestion du Grand Conseil, à la commission des finances, à la Cour des comptes et, pour information, au Conseil d’Etat.
 
 ### Titre VI Levée du secret de fonction
 
@@ -660,6 +691,7 @@ Le Ministère public est doté :
 
 1 Les premiers procureurs sont élus parmi les procureurs par un collège composé :
 
+- a) du procureur général;
 - b) du vice-président de la Cour de justice en charge de la section pénale;
 - c) du président du Tribunal pénal;
 - d) de 2 procureurs élus par la séance plénière du Ministère public.
@@ -1197,3 +1229,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 18\. n.t. : 91/1, 117/1 14.02.2014 26.04.2014
 
 19\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 15.02.2014 15.02.2014
+
+20\. n. : titre VA de la 1 re partie, 56A, 56B, 56C, 56D, 56E, 56F, 56G; 13.03.2014 01.06.2014 n.t. : 41/1f
