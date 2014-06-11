@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.191.01](0.191.01%20Convention%20de%20Vienne%20sur%20les%20relations%20diplomatiques%20%281961%29.md) | Convention de Vienne du 18 avril 1961 sur les relations diplomatiques |  | 1964-04-24 | 2013-02-01 ([RO 2013 473](https://fedlex.data.admin.ch/eli/oc/2013/93)) |
+| [0.191.01](0.191.01%20Convention%20de%20Vienne%20sur%20les%20relations%20diplomatiques%20%281961%29.md) | Convention de Vienne du 18 avril 1961 sur les relations diplomatiques |  | 1964-04-24 | 2014-06-12 ([RO 2014 1895](https://fedlex.data.admin.ch/eli/oc/2014/341)) |
 | [0.191.011](0.191.011%20Protocole%20de%20signature%20facultative%20%C3%A0%20la%20Convention%20de%20Vienne%20sur%20les%20relations%20diplomatiques%E2%80%A6%20%281961%29.md) | Protocole de signature facultative du 18 avril 1961 à la Convention de Vienne sur les relations diplomatiques, concernant le règlement obligatoire des différends |  | 1964-04-24 | 2014-01-15 ([RO 2014 291](https://fedlex.data.admin.ch/eli/oc/2014/47)) |
 | [0.191.012](0.191.012%20Protocole%20de%20signature%20facultative%20%C3%A0%20la%20Convention%20de%20Vienne%20sur%20les%20relations%20diplomatiques%E2%80%A6%20%281961%29.md) | Protocole de signature facultative du 18 avril 1961 à la Convention de Vienne sur les relations diplomatiques concernant l'acquisition de la nationalité |  | 1992-07-12 | 2009-05-26 ([RO 2009 3187](https://fedlex.data.admin.ch/eli/oc/2009/407)) |
 | [0.191.02](0.191.02%20Convention%20de%20Vienne%20sur%20les%20relations%20consulaires%20%281963%29.md) | Convention de Vienne du 24 avril 1963 sur les relations consulaires |  | 1967-03-19 | 2013-04-10 ([RO 2013 1237](https://fedlex.data.admin.ch/eli/oc/2013/272)) |
