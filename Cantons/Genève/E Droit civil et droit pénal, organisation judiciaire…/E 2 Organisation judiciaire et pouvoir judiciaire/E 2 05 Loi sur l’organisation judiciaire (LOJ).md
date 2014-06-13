@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2014-06-01"
+version_date: "2014-06-14"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -37,7 +37,7 @@ Dans la République et canton de Genève, le pouvoir judiciaire est exercé par 
 - g) le Tribunal administratif de première instance;
 - h) la Cour de justice, comprenant : 1° la Cour civile, soit : – la chambre civile, – la chambre des baux et loyers, – la chambre des prud’hommes, – la chambre de surveillance,
 
-2° la Cour pénale, soit : – la chambre pénale de recours, – la chambre pénale d’appel et de révision, 3° la Cour de droit public, soit : – la chambre administrative, – la chambre des assurances sociales;(11)
+2° la Cour pénale, soit : – la chambre pénale de recours, – la chambre pénale d’appel et de révision, 3° la Cour de droit public, soit : – la chambre constitutionnelle, – la chambre administrative, – la chambre des assurances sociales;(21)
 
 - i) la Cour d’appel du pouvoir judiciaire.
 
@@ -537,13 +537,13 @@ La Cour d’appel du pouvoir judiciaire est compétente pour statuer sur la lev�
 
 1 La commission de gestion du pouvoir judiciaire est compétente pour statuer sur la levée du secret de fonction auquel est tenu le personnel du pouvoir judiciaire. 2 Le cas échéant, elle consulte le président de la juridiction concernée.
 
-#### Art.60 Conditions <a id="art-60"></a>
+#### Art. 60 Conditions <a id="art-60"></a>
 
 Le secret de fonction n’est levé que si la révélation est indispensable à la protection d’intérêts supérieurs publics ou privés.
 
 ### Titre VII Information
 
-#### Art.61 Publication de la jurisprudence <a id="art-61"></a>
+#### Art. 61 Publication de la jurisprudence <a id="art-61"></a>
 
 1 Les juridictions publient leurs décisions de principe et les désignent comme telles. 2 Elles ont la faculté de publier d’autres décisions. 3 La publication se fait notamment sous forme électronique. Elle doit toujours respecter les intérêts légitimes des parties.
 
@@ -922,14 +922,14 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 ##### Art. 117 Dotation <a id="art-117"></a>
 
-1 La Cour de justice est dotée de 33 postes de juge titulaire. (18) 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice. 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers. 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février 2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des prud’hommes pendant 3 ans au moins.(3) 5 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16 décembre 2005, sont rattachés à la chambre de surveillance.(11) 6 22 juges assesseurs, dont 6 médecins et 6 spécialistes de l’éducation, sont rattachés à la chambre pénale d’appel et de révision. 7 20 juges assesseurs, représentants paritairement les partenaires sociaux, sont rattachés à la chambre des assurances sociales. Ils doivent bénéficier d’une formation spécifique sur les questions juridiques et d’assurances sociales, dont les modalités sont fixées dans un règlement.(11)
+1 La Cour de justice est dotée de 35 postes de juge titulaire. (21) 2 Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice. 3 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers. 4 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février 2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des prud’hommes pendant 3 ans au moins.(3) 5 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16 décembre 2005, sont rattachés à la chambre de surveillance.(11) 6 22 juges assesseurs, dont 6 médecins et 6 spécialistes de l’éducation, sont rattachés à la chambre pénale d’appel et de révision. 7 20 juges assesseurs, représentants paritairement les partenaires sociaux, sont rattachés à la chambre des assurances sociales. Ils doivent bénéficier d’une formation spécifique sur les questions juridiques et d’assurances sociales, dont les modalités sont fixées dans un règlement.(11)
 
 ##### Art. 118 Allocation des postes et répartition des juges(11) <a id="art-118"></a>
 
 1 Siégeant en séance plénière, la Cour de justice alloue aux chambres qui la composent les postes de juge titulaire nécessaires à leur fonctionnement. (11) 2 Dans la répartition des juges, elle tient compte notamment : (11) a) de l’expérience acquise dans les juridictions dont la chambre concernée connaît des jugements et décisions;
 
 - b) des compétences particulières dans les branches du droit concernées, sanctionnées notamment par un titre universitaire ou l’expérience professionnelle;
-- c) pour la chambre administrative, de l’équilibre des sensibilités politiques.
+- c) pour la chambre constitutionnelle, de l’équilibre des sensibilités politiques. (21)
 
 ##### Art. 118A Changements de jurisprudence et précédents <a id="art-118a"></a>
 
@@ -1045,7 +1045,23 @@ La chambre pénale de recours siège dans la composition de 3 juges.
 
 ###### Chapitre IV(11) Cour de droit public
 
-##### Section 1 Chambre administrative
+###### Section 1(21) Chambre constitutionnelle
+
+###### Art. 130A(21) Composition <a id="art-130a"></a>
+
+La chambre constitutionnelle siège dans la composition de 5 juges.
+
+###### Art. 130B(21) Compétence <a id="art-130b"></a>
+
+1 La chambre constitutionnelle connaît des recours :
+
+- a) contre les lois constitutionnelles, les lois et les règlements du Conseil d’Etat;
+- b) en matière de votations et d’élections;
+- c) en matière de validité des initiatives populaires.
+
+2 Elle connaît en outre en instance cantonale unique des actions portant sur un conflit de compétence entre autorités. Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, en matière de recours s’appliquent par analogie à ces actions.
+
+###### Section 2(21) Chambre administrative
 
 ###### Art. 131 Composition <a id="art-131"></a>
 
@@ -1059,14 +1075,14 @@ La chambre pénale de recours siège dans la composition de 3 juges.
 
 ###### Art. 132 Compétence <a id="art-132"></a>
 
-1 La chambre administrative est l’autorité supérieure ordinaire de recours en matière administrative. Les compétences de la chambre des assurances sociales sont réservées. (11) 2 Le recours à la chambre administrative est ouvert contre les décisions des autorités et juridictions administratives au sens des articles 4, 4A, 5, 6, alinéa 1, lettres a et e, et 57 de la loi sur la procédure administrative, du 12 septembre 1985. Sont réservées les exceptions prévues par la loi. 3 La chambre administrative connaît en instance cantonale unique des actions fondées sur le droit public qui ne peuvent pas faire l’objet d’une décision au sens de l’alinéa 2 et qui découlent d’un contrat de droit public. Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, en matière de recours s’appliquent par analogie à ces actions. 4 La chambre administrative connaît en instance cantonale unique des contestations prévues à l’article 61 de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. 5 La chambre administrative connaît en instance cantonale unique des contestations prévues à l’article 67, alinéa 1, de la loi fédérale sur la protection de la population et sur la protection civile, du 4 octobre 2002. 6 Le recours à la chambre administrative est ouvert dans d’autres cas lorsque la loi le prévoit expressément. 7 Le recours à la chambre administrative n’est pas recevable contre :
+1 La chambre administrative est l’autorité supérieure ordinaire de recours en matière administrative. Les compétences de la chambre constitutionnelle et de la chambre des assurances sociales sont réservées.(21) 2 Le recours à la chambre administrative est ouvert contre les décisions des autorités et juridictions administratives au sens des articles 4, 4A, 5, 6, alinéa 1, lettres a et e, et 57 de la loi sur la procédure administrative, du 12 septembre 1985. Sont réservées les exceptions prévues par la loi. 3 La chambre administrative connaît en instance cantonale unique des actions fondées sur le droit public qui ne peuvent pas faire l’objet d’une décision au sens de l’alinéa 2 et qui découlent d’un contrat de droit public. Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, en matière de recours s’appliquent par analogie à ces actions. 4 La chambre administrative connaît en instance cantonale unique des contestations prévues à l’article 61 de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. 5 La chambre administrative connaît en instance cantonale unique des contestations prévues à l’article 67, alinéa 1, de la loi fédérale sur la protection de la population et sur la protection civile, du 4 octobre 2002. 6 Le recours à la chambre administrative est ouvert dans d’autres cas lorsque la loi le prévoit expressément. 7 Le recours à la chambre administrative n’est pas recevable contre :
 
 - a) les décisions de la Cour d’appel du pouvoir judiciaire;
 - b) les décisions du Conseil d’Etat et du Grand Conseil portant sur la levée du secret de fonction d’un de leurs membres ou anciens membres, en raison de leur caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005.
 
 8 En outre, le recours à la chambre administrative n’est pas recevable contre les décisions pour lesquelles le droit fédéral ou une loi cantonale prévoit une autre voie de recours.
 
-##### Section 2 Chambre des assurances sociales
+###### Section 3(21) Chambre des assurances sociales
 
 ###### Art. 133(11) Composition <a id="art-133"></a>
 
@@ -1143,7 +1159,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Art. 143 Dispositions transitoires générales <a id="art-143"></a>
 
-1 En matière civile, les dispositions transitoires prévues aux articles 404 à 407 CPC s’appliquent. 2 Les procédures pendantes devant la commission de surveillance des offices des poursuites et des faillites au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre de surveillance de la Cour de justice.(11) 3 En matière pénale, les dispositions transitoires prévues aux articles 448 à 456 CPP et 47 à 53 PPMin s’appliquent. 4 Les procédures pendantes devant la commission cantonale de recours en matière administrative au moment de l’entrée en vigueur de la présente loi sont reprises par le Tribunal administratif de première instance. 5 Les procédures pendantes devant le Tribunal administratif au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre administrative de la Cour de justice. 6 Les procédures pendantes devant le Tribunal cantonal des assurances sociales au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre des assurances sociales de la Cour de justice. 7 Les procédures pendantes devant le Tribunal des conflits au moment de l’entrée en vigueur de la présente loi restent inscrites à son rôle. Le tribunal est dissous une fois son rôle épuisé. 8 Les procédures pendantes devant la Cour d’appel de la magistrature au moment de l’entrée en vigueur de la présente loi sont reprises par la Cour d’appel du pouvoir judiciaire. 9 La Cour de justice dispose d’un délai au 1 er janvier 2013 pour respecter les articles 35, 36 et 61. Modification du 29 juin 2012 10 Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant.(12)
+1 En matière civile, les dispositions transitoires prévues aux articles 404 à 407 CPC s’appliquent. 2 Les procédures pendantes devant la commission de surveillance des offices des poursuites et des faillites au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre de surveillance de la Cour de justice.(11) 3 En matière pénale, les dispositions transitoires prévues aux articles 448 à 456 CPP et 47 à 53 PPMin s’appliquent. 4 Les procédures pendantes devant la commission cantonale de recours en matière administrative au moment de l’entrée en vigueur de la présente loi sont reprises par le Tribunal administratif de première instance. 5 Les procédures pendantes devant le Tribunal administratif au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre administrative de la Cour de justice. 6 Les procédures pendantes devant le Tribunal cantonal des assurances sociales au moment de l’entrée en vigueur de la présente loi sont reprises par la chambre des assurances sociales de la Cour de justice. 7 Les procédures pendantes devant le Tribunal des conflits au moment de l’entrée en vigueur de la présente loi restent inscrites à son rôle. Le tribunal est dissous une fois son rôle épuisé. 8 Les procédures pendantes devant la Cour d’appel de la magistrature au moment de l’entrée en vigueur de la présente loi sont reprises par la Cour d’appel du pouvoir judiciaire. 9 La Cour de justice dispose d’un délai au 1 er janvier 2013 pour respecter les articles 35, 36 et 61. Modification du 29 juin 2012 10 Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant.(12) Modification du 11 avril 2014 11 La chambre administrative est compétente pour connaître des recours en matière de votations et élections dont elle est saisie lors de l’entrée en vigueur de la modification du 11 avril 2014.(21) 12 Dès l’entrée en vigueur de la modification du 11 avril 2014, les procédures de recours contre les lois constitutionnelles, les lois et les règlements du Conseil d’Etat, ainsi que les procédures de recours en matière de validité des initiatives populaires sont reprises par la chambre constitutionnelle de la Cour de justice.(21)
 
 ### Art. 144 Dispositions transitoires relatives aux magistrats <a id="art-144"></a>
 
@@ -1231,3 +1247,7 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 19\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 15.02.2014 15.02.2014
 
 20\. n. : titre VA de la 1 re partie, 56A, 56B, 56C, 56D, 56E, 56F, 56G; 13.03.2014 01.06.2014 n.t. : 41/1f
+
+21\. n. : (d. : sections 1-2 du chap. IV du titre VIII de la 2 e partie >> sections 2-3 du chap. IV du titre VIII de la 2 e partie) section 1 du chap. IV du titre VIII de la 2 e partie, 130A, 11.04.2014 14.06.2014
+
+130B, 143/11, 143/12; n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2
