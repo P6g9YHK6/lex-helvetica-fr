@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2013-11-16"
+version_date: "2014-06-14"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -78,10 +78,11 @@ Sont réputées autorités administratives au sens de l’article 1 :
 1 Sont réputées juridictions administratives au sens de la présente loi :
 
 - a) le Tribunal administratif de première instance;(19)
-- b) la chambre administrative de la Cour de justice; (19)
-- c) la chambre des assurances sociales de la Cour de justice; (19)
-- d) le Conseil d’Etat lorsque le droit fédéral ou cantonal le désigne comme autorité de recours; (19)
-- e) les autres autorités que le droit fédéral ou cantonal charge du contentieux administratif en les désignant comme autorités de recours. (19)
+- b) la chambre constitutionnelle de la Cour de justice; (26)
+- c) la chambre administrative de la Cour de justice; (26)
+- d) la chambre des assurances sociales de la Cour de justice; (26)
+- e) le Conseil d’Etat lorsque le droit fédéral ou cantonal le désigne comme autorité de recours; (26)
+- f) les autres autorités que le droit fédéral ou cantonal charge du contentieux administratif en les désignant comme autorités de recours. (26)
 
 2 Les tribunaux civils et pénaux chargés de trancher des contestations de droit administratif ne sont pas réputés juridictions administratives.
 
@@ -109,7 +110,7 @@ Ont qualité de partie les personnes dont les droits ou les obligations pourraie
 
 Toute personne peut porter à la connaissance des autorités des faits susceptibles d’entraîner l’ouverture d’une procédure administrative. Toutefois, l’autorité ne donne aucune suite aux dénonciations anonymes.
 
-### Chapitre IA Compétence
+### Chapitre IA(11) Compétence
 
 #### Art. 11 Compétence <a id="art-11"></a>
 
@@ -445,7 +446,8 @@ Sont susceptibles d’un recours :
 
 - a) les décisions finales;
 - b) les décisions par lesquelles l’autorité admet ou décline sa compétence;
-- c) les décisions incidentes, si elles peuvent causer un préjudice irréparable ou si l'admission du recours peut conduire immédiatement à une décision finale qui permet d'éviter une procédure probatoire longue et coûteuse.(15)
+- c) les décisions incidentes, si elles peuvent causer un préjudice irréparable ou si l'admission du recours peut conduire immédiatement à une décision finale qui permet d'éviter une procédure probatoire longue et coûteuse;(15)
+- d) les lois constitutionnelles, les lois et les règlements du Conseil d’Etat.(26)
 
 #### Art. 58(15) <a id="art-58"></a>
 
@@ -463,7 +465,7 @@ Le recours n’est en outre pas recevable contre :
 1 Ont qualité pour recourir :
 
 - a) les parties à la procédure qui a abouti à la décision attaquée;
-- b) toute personne qui est touchée directement par une décision et a un intérêt personnel digne de protection à ce qu’elle soit annulée ou modifiée;
+- b) toute personne qui est touchée directement par une loi constitutionnelle, une loi, un règlement du Conseil d’Etat ou une décision et a un intérêt personnel digne de protection à ce que l’acte soit annulé ou modifié;(26)
 - c) le Conseil d’Etat, s’agissant de décisions émanant des organes des communes, établissements et corporations de droit public, en tant qu’il allègue un conflit de compétence;
 - d) les organes compétents des communes, établissements et corporations de droit public lorsqu’ils allèguent une violation de l’autonomie que leur garantit la loi et la constitution;
 - e) les autorités, personnes et organisations auxquelles la loi reconnaît le droit de recourir.
@@ -485,9 +487,10 @@ Le recours n’est en outre pas recevable contre :
 
 - a) 30 jours s’il s’agit d’une décision finale ou d’une décision en matière de compétence;
 - b) 10 jours s’il s’agit d’une autre décision;
-- c) 6 jours en matière de votations et d’élections.
+- c) 6 jours en matière de votations et d’élections;
+- d) 30 jours s’il s’agit d’une loi constitutionnelle, d’une loi ou d’un règlement du Conseil d’Etat. (26)
 
-2 Si la décision indique, par erreur, un délai supérieur au délai légal, le recours peut être formé jusqu’à l’expiration du délai indiqué. 3 Le délai court dès le lendemain de la notification de la décision. (15) 4 La décision qui n'est remise que contre la signature du destinataire ou d'un tiers habilité est réputée reçue au plus tard 7 jours après la première tentative infructueuse de distribution.(15) 5 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. (15) 6 Une partie peut recourir en tout temps pour déni de justice ou retard non justifié si l’autorité concernée ne donne pas suite rapidement à la mise en demeure prévue à l’article 4, alinéa 4.(10)
+2 Si la décision indique, par erreur, un délai supérieur au délai légal, le recours peut être formé jusqu’à l’expiration du délai indiqué. 3 Le délai court dès le lendemain de la notification de la décision. En cas de recours contre une loi constitutionnelle ou une loi, il court dès le lendemain de sa promulgation. En cas de recours contre un règlement, il court dès le lendemain de sa publication.(26) 4 La décision qui n'est remise que contre la signature du destinataire ou d'un tiers habilité est réputée reçue au plus tard 7 jours après la première tentative infructueuse de distribution.(15) 5 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. (15) 6 Une partie peut recourir en tout temps pour déni de justice ou retard non justifié si l’autorité concernée ne donne pas suite rapidement à la mise en demeure prévue à l’article 4, alinéa 4.(10)
 
 #### Art. 63(25) Suspension des délais <a id="art-63"></a>
 
@@ -511,7 +514,7 @@ Le recours n’est en outre pas recevable contre :
 
 #### Art. 65 Contenu <a id="art-65"></a>
 
-1 L’acte de recours contient, sous peine d’irrecevabilité, la désignation de la décision attaquée et les conclusions du recourant. 2 L’acte de recours contient également l’exposé des motifs ainsi que l’indication des moyens de preuve. Les pièces dont dispose le recourant doivent être jointes. A défaut, la juridiction saisie impartit un bref délai au recourant pour satisfaire à ces exigences, sous peine d’irrecevabilité. 3 Sur demande motivée du recourant dont le recours répond aux exigences des alinéas 1 et 2, la juridiction saisie peut l’autoriser à compléter l’acte de recours et lui impartir à cet effet un délai supplémentaire convenable.
+1 L’acte de recours contient, sous peine d’irrecevabilité, la désignation de la décision attaquée et les conclusions du recourant. 2 L’acte de recours contient également l’exposé des motifs ainsi que l’indication des moyens de preuve. Les pièces dont dispose le recourant doivent être jointes. A défaut, la juridiction saisie impartit un bref délai au recourant pour satisfaire à ces exigences, sous peine d’irrecevabilité. 3 En cas de recours contre une loi constitutionnelle, une loi ou un règlement du Conseil d’Etat, l’acte de recours contient un exposé détaillé des griefs du recourant. (26) 4 Sur demande motivée du recourant dont le recours répond aux exigences des alinéas 1 à 3, la juridiction saisie peut l’autoriser à compléter l’acte de recours et lui impartir à cet effet un délai supplémentaire convenable.(26)
 
 #### Chapitre IA(22) Conciliation
 
@@ -531,7 +534,7 @@ Le recours n’est en outre pas recevable contre :
 
 #### Art. 66 Effet suspensif <a id="art-66"></a>
 
-1 Sauf disposition légale contraire, le recours a effet suspensif à moins que l’autorité qui a pris la décision attaquée n’ait ordonné l’exécution nonobstant recours. 2 Toutefois, lorsque aucun intérêt public ou privé prépondérant ne s’y oppose, la juridiction de recours peut, sur la demande de la partie dont les intérêts sont gravement menacés, retirer ou restituer l’effet suspensif.
+1 Sauf disposition légale contraire, le recours a effet suspensif à moins que l’autorité qui a pris la décision attaquée n’ait ordonné l’exécution nonobstant recours. 2 En cas de recours contre une loi constitutionnelle, une loi ou un règlement du Conseil d’Etat, le recours n’a pas effet suspensif. (26) 3 Toutefois, lorsque aucun intérêt public ou privé prépondérant ne s’y oppose, la juridiction de recours peut, sur la demande de la partie dont les intérêts sont gravement menacés, retirer ou restituer l’effet suspensif.(26)
 
 #### Art. 67 Effet dévolutif du recours <a id="art-67"></a>
 
@@ -772,3 +775,6 @@ n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3; a. : 21A, 63, 89H/5
 |---|---|---|
 | 24. n.t. : rectification selon 7B/3, B 2 05 (26/2, 78/c, 78/d) | 09.09.2013 | 09.09.2013 |
 | 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A | 20.09.2013 | 16.11.2013 |
+| 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 62/1d, 65/4, ( d. : 66/2 >> 66/3) 66/2; | 11.04.2014 | 14.06.2014 |
+
+n.t. : 60/1b, 62/3, 65/3

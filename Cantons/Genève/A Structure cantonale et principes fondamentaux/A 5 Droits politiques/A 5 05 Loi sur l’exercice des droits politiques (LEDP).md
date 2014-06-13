@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2014-06-01"
+version_date: "2014-06-14"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -980,9 +980,9 @@ Le Conseil d’Etat déclare d’office démissionnaire le conseiller municipal 
 
 Les recours contre les votations fédérales et l’élection au Conseil national sont régis par les dispositions de la loi fédérale sur les droits politiques, du 17 décembre 1976.
 
-#### Art. 180(43) Recours en matière cantonale et communale <a id="art-180"></a>
+#### Art. 180(63) Recours en matière cantonale et communale <a id="art-180"></a>
 
-Le recours à la chambre administrative de la Cour de justice est ouvert contre les violations de la procédure des opérations électorales indépendamment de l'existence d'une décision.
+Le recours à la chambre constitutionnelle de la Cour de justice est ouvert contre les violations de la procédure des opérations électorales indépendamment de l’existence d’une décision.
 
 #### Art. 181(46) Ouverture des urnes <a id="art-181"></a>
 
@@ -1183,3 +1183,5 @@ Modifications :
 60\. n. : 41/1e:, n.t. : 49 24.01.2014 01.05.2014
 
 61\. n.t. : rectification selon 7C/1, B 2 05 (4/1, 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3) 15.02.2014 15.02.2014 62. n.t. : 142/1 phr. 1 13.03.2014 01.06.2014
+
+63\. n.t. : 180 11.04.2014 14.06.2014
