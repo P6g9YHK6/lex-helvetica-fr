@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [720.202](720.202%20Arr%C3%AAt%C3%A9%20d%C3%A9l%C3%A9guant%20%C3%A0%20la%20ville%20du%20Locle%20diff%C3%A9rentes%20comp%C3%A9tences%20relatives%20%C3%A0%20l%27utilisation%20rationnelle%E2%80%A6.md) | Arrêté déléguant à la ville du Locle différentes compétences relatives à l'utilisation rationnelle de l'énergie dans le bâtiment |  | 2003-01-01 | 2013-08-01 |
 | [720.3](720.3%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9coration%20artistique%20de%20b%C3%A2timents%20officiels.md) | Arrêté concernant la décoration artistique de bâtiments officiels |  | 1978-09-05 | 2013-08-01 |
 | [720.5](720.5%20Accord%20intercantonal%20harmonisant%20la%20terminologie%20dans%20le%20domaine%20des%20constructions%20%28AIHC%29.md) | Accord intercantonal harmonisant la terminologie dans le domaine des constructions | AIHC | 2011-01-01 | 2011-01-01 |
+| [720.6](720.6%20R%C3%A8glement%20sur%20le%20syst%C3%A8me%20automatis%C3%A9%20de%20traitement%20des%20autorisations%20de%20construire%20et%20son%E2%80%A6%20%28RSATACGSU%29.md) | Règlement sur le système automatisé de traitement des autorisations de construire et son accès par le guichet sécurisé unique | RSATACGSU | 2014-06-18 | 2014-06-18 |
