@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 117](https://img.shields.io/badge/Actes-117-A3261F)
+![Actes: 118](https://img.shields.io/badge/Actes-118-A3261F)
 
 ## Actes
 
@@ -40,6 +40,7 @@
 | [0.946.292.491](0.946.292.491%20Accord%20de%20commerce%20avec%20la%20R%C3%A9publique%20populaire%20de%20Chine%20%281974%29.md) | Accord de commerce du 20 décembre 1974 entre la Confédération suisse et la République populaire de Chine |  | 1975-04-30 | 1975-04-30 ([RO 1975 1202](https://fedlex.data.admin.ch/eli/oc/1975/1202_1202_1202)) |
 | [0.946.292.492](0.946.292.492%20Accord%20de%20libre-%C3%A9change%20entre%20la%20R%C3%A9publique%20populaire%20de%20Chine%20et%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20%282013%29.md) | Accord de libre-échange du 6 juillet 2013 entre la République populaire de Chine et la Confédération suisse (avec annexes et prot. d'entente) |  | 2014-07-01 | 2014-07-01 ([RO 2014 1315](https://fedlex.data.admin.ch/eli/oc/2014/277)) |
 | [0.946.292.492.2](0.946.292.492.2%20Accord%20sur%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20mesures%20sanitaires%20et%20phytosanitaires%20entre%20l%27Office%E2%80%A6%20%282013%29.md) | Accord du 5 juillet 2013 sur la coopération en matière de mesures sanitaires et phytosanitaires entre l'Office vétérinaire fédéral (OVF) de la Confédération suisse et l'Administration générale du contrôle de la qualité, de l'inspection et de la quarantaine (AQSIQ) de la République populaire de Chine |  | 2014-07-01 | 2014-07-01 ([RO 2014 2023](https://fedlex.data.admin.ch/eli/oc/2014/348)) |
+| [0.946.292.492.3](0.946.292.492.3%20Accord%20sur%20la%20reconnaissance%20mutuelle%20des%20r%C3%A9sultats%20des%20essais%20d%27instruments%20de%20mesure%E2%80%A6%20%282013%29.md) | Accord du 5 juillet 2013 sur la reconnaissance mutuelle des résultats des essais d'instruments de mesure entre l'Institut fédéral de métrologie (METAS) de la Confédération suisse et l'Administration générale du contrôle de la qualité, de l'inspection et de la quarantaine (AQSIQ) de la République populaire de Chine (avec annexes) |  | 2014-07-01 | 2014-07-01 ([RO 2014 2027](https://fedlex.data.admin.ch/eli/oc/2014/349)) |
 | [0.946.292.721](0.946.292.721%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281962%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 18 octobre 1962 entre la Confédération suisse et la République du Congo-Brazzaville |  | 1964-07-11 | 1964-08-06 ([RO 1964 633](https://fedlex.data.admin.ch/eli/oc/1964/633_633_639)) |
 | [0.946.292.891](0.946.292.891%20Accord%20de%20commerce%2C%20de%20protection%20des%20investissements%20et%20de%20coop%C3%A9ration%20technique%20avec%E2%80%A6%20%281962%29.md) | Accord de commerce, de protection des investissements et de coopération technique du 26 juin 1962 entre la Confédération Suisse et la République de Côte-d'Ivoire |  | 1962-12-18 | 1962-12-18 ([RO 1963 266](https://fedlex.data.admin.ch/eli/oc/1963/270_266_280)) |
 | [0.946.292.941](0.946.292.941%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20de%20Cuba%20%281954%29.md) | Accord commercial du 30 mars 1954 entre la Confédération Suisse et la République de Cuba |  | 1954-04-14 | 2014-01-01 ([RO 2014 4069](https://fedlex.data.admin.ch/eli/oc/2014/683)) |
