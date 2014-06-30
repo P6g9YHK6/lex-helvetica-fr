@@ -3,8 +3,8 @@ sr: "272"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20130501/fr"
-version_date: "2013-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20140701/fr"
+version_date: "2014-07-01"
 type: "Loi fédérale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (CPC)
 
-du 19 décembre 2008 (Etat le 1<sup>er</sup> mai 2013)
+du 19 décembre 2008 (Etat le 1<sup>er</sup> juillet 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -66,7 +66,7 @@ Sauf disposition contraire de la loi, l’organisation des tribunaux et des auto
 - a. les litiges portant sur des droits de propriété intellectuelle, y compris en matière de nullité, de titularité et de licences d’exploitation ainsi que de transfert et de violation de tels droits;
 - b. les litiges relevant du droit des cartels;
 - c. les litiges portant sur l’usage d’une raison de commerce;
-- d. les litiges relevant de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^art_5-1] lorsque la valeur litigieuse dépasse 30 000 francs ou que la Confédération exerce sont droit d’action;
+- d. les litiges relevant de la loi fédérale du 19 décembre 1986 contre la concurrence déloyale[^art_5-1] lorsque la valeur litigieuse dépasse 30 000 francs ou que la Confédération exerce son droit d’action;
 - e. les litiges relevant de la loi fédérale du 18 mars 1983 sur la responsabilité civile en matière nucléaire[^art_5-2];
 - f. les actions contre la Confédération;
 - g. la désignation d’un contrôleur spécial en vertu de l’art. 697b du code des obligations (CO)[^art_5-3];
@@ -2602,23 +2602,27 @@ La procédure simplifiée s’applique aux procédures indépendantes.
 
 <sup>2</sup> Le tribunal examine s’il doit instituer une curatelle, en particulier dans les cas suivants:
 
-- a. les parents déposent des conclusions différentes relatives à l’attribution de l’autorité parentale ou du droit de garde ou à des questions importantes concernant leurs relations personnelles avec l’enfant;
-- b.[^art_299-1] l’autorité de protection de l’enfant ou le père ou la mère le requièrent;
+- a.[^art_299-1] les parents déposent des conclusions différentes relatives à l’attribution de l’autorité parentale ou de la garde ou à des questions importantes concernant leurs relations personnelles avec l’enfant;
+- b.[^art_299-2] l’autorité de protection de l’enfant ou le père ou la mère le requièrent;
 - c. le tribunal, sur la base de l’audition des parents ou de l’enfant ou pour d’autres raisons:
-- 1. doute sérieusement du bien-fondé des conclusions communes des parents concernant l’attribution de l’autorité parentale ou du droit de garde ou la façon dont les relations personnelles sont réglées,
+- 1.[^art_299-3] doute sérieusement du bien-fondé des conclusions communes des parents concernant l’attribution de l’autorité parentale ou de la garde ou la façon dont leurs relations personnelles avec l’enfant sont réglées,
 - 2. envisage d’ordonner une mesure de protection de l’enfant.
 
 <sup>3</sup> Sur demande de l’enfant capable de discernement, le tribunal désigne un représentant. L’enfant peut former un recours contre le rejet de sa demande.
 
-[^art_299-1]: Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635). 
+[^art_299-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315). 
+[^art_299-2]: Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635). 
+[^art_299-3]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315). 
 
 ##### Art. 300 Compétences du représentant <a id="art-300"></a>
 
 Le représentant de l’enfant peut déposer des conclusions et interjeter recours lorsqu’il s’agit:
 
-- a. de décisions relatives à l’attribution de l’autorité parentale ou du droit de garde;
+- a.[^art_300-1] de décisions relatives à l’attribution de l’autorité parentale ou de la garde;
 - b. de questions importantes concernant les relations personnelles;
 - c. de mesures de protection de l’enfant.
+
+[^art_300-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315). 
 
 ##### Art. 301 Communication de la décision <a id="art-301"></a>
 
@@ -2626,7 +2630,9 @@ La décision est communiquée:
 
 - a. aux père et mère;
 - b. à l’enfant, s’il est âgé de quatorze ans au moins;
-- c. le cas échéant, au curateur si la décision concerne l’attribution de l’autorité parentale ou du droit de garde, des questions importantes relatives aux relations personnelles ou des mesures de protection de l’enfant.
+- c.[^art_301-1] le cas échéant, au curateur si la décision concerne l’attribution de l’autorité parentale ou de la garde, des questions importantes relatives aux relations personnelles ou des mesures de protection de l’enfant.
+
+[^art_301-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315). 
 
 #### Chapitre 3 Procédure sommaire
 
@@ -2634,8 +2640,7 @@ La décision est communiquée:
 
 <sup>1</sup> La procédure sommaire s’applique en particulier:
 
-- a. aux décisions prises en application de la convention de La Haye du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^art_302-1] et de la convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions en matière de garde des enfants et le rétablissement de la garde des enfants[^art_302-2];
-- b. au versement à l’enfant d’une contribution extraordinaire nécessaire pour couvrir des besoins extraordinaires et imprévus (art. 286, al. 3, CC[^art_302-3];
+- a. aux décisions prises en application de la convention de La Haye du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^art_302-1] et de la convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions en matière de garde des enfants et le rétablissement de la garde des enfants[^art_302-2]; b. au versement à l’enfant d’une contribution extraordinaire nécessaire pour couvrir des besoins extraordinaires et imprévus (art. 286, al. 3, CC[^art_302-3];
 - c. à l’avis aux débiteurs et à la fourniture de sûretés en garantie de l’entretien de l’enfant, hors procès relatif à l’obligation alimentaire des père et mère (art. 291 et 292 CC).
 
 <sup>2</sup> Les dispositions de la loi fédérale du 21 décembre 2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes[^art_302-4] sont réservées.
@@ -2712,7 +2717,8 @@ L’appel n’est pas recevable:[^art_309-1]
 - b. dans les affaires suivantes relevant de la LP[^art_309-2]: 1. la révocation de la suspension (art. 57d LP),
 - 2. la recevabilité d’une opposition tardive (art. 77 LP),
 - 3. la mainlevée (art. 80 à 84 LP),
-- 4. l’annulation ou la suspension de la poursuite (art. 85 LP), 5. la recevabilité de l’opposition dans la poursuite pour effet de change (art. 185 LP),
+- 4. l’annulation ou la suspension de la poursuite (art. 85 LP),
+- 5. la recevabilité de l’opposition dans la poursuite pour effet de change (art. 185 LP),
 - 6.[^art_309-3] le séquestre (art. 272 et 278 LP),
 - 7.[^art_309-4] les décisions pour lesquelles le tribunal de la faillite ou du concordat est compétent selon la LP.
 
@@ -2787,9 +2793,8 @@ L’appel peut être formé pour:
 
 ###### Art. 317 Faits et moyens de preuve nouveaux; modification de la demande <a id="art-317"></a>
 
-<sup>1</sup> Les faits et moyens de preuve nouveaux ne sont pris en compte qu’aux conditions suivantes:
+<sup>1</sup> Les faits et moyens de preuve nouveaux ne sont pris en compte qu’aux conditions suivantes: a. ils sont invoqués ou produits sans retard;
 
-- a. ils sont invoqués ou produits sans retard;
 - b. ils ne pouvaient être invoqués ou produits devant la première instance bien que la partie qui s’en prévaut ait fait preuve de la diligence requise.
 
 <sup>2</sup> La demande ne peut être modifiée que si:
@@ -2890,7 +2895,7 @@ Constatation de la force exécutoire selon la Convention de Lugano
 <sup>3</sup> En cas de recours contre la déclaration constatant la force exécutoire, le délai est régi par l’art. 43, par. 5, de la Convention de Lugano.
 
 [^art_327a-1]: Introduit par l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
-[^art_327a-2]: RS 0.275.12 
+[^art_327a-2]: RS 0.275.12
 [^art_327a-3]: RS 281.1 
 
 #### Chapitre 3 Révision
@@ -2909,7 +2914,7 @@ Constatation de la force exécutoire selon la Convention de Lugano
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
-[^art_328-1]: RS 0.101 
+[^art_328-1]: RS 0.101
 
 ##### Art. 329 Délais et forme <a id="art-329"></a>
 
@@ -2963,7 +2968,7 @@ La décision sur la demande en révision peut faire l’objet d’un recours.
 
 <sup>3</sup> La reconnaissance, la déclaration de force exécutoire et l’exécution des décisions étrangères sont régies par le présent chapitre, à moins qu’un traité international ou la LDIP[^art_335-2] n’en dispose autrement.
 
-[^art_335-1]: RS 281.1 
+[^art_335-1]: RS 281.1
 [^art_335-2]: RS 291
 
 ##### Art. 336 Caractère exécutoire <a id="art-336"></a>
@@ -3476,7 +3481,8 @@ Le Tribunal fédéral ou le tribunal cantonal peuvent, après audition des parti
 <sup>1</sup> Une partie peut, pour l’une des raisons suivantes, demander au tribunal compétent en vertu de l’art. 356, al. 1, la révision d’une sentence entrée en force:
 
 - a. elle découvre après coup des faits pertinents ou des moyens de preuve concluants qu’elle n’a pu invoquer dans la procédure précédente, à l’exclusion des faits ou moyens de preuve postérieurs à la sentence;
-- b. une procédure pénale établit que la sentence a été influencée au préjudice du recourant par un crime ou un délit, même si aucune condamnation n’est intervenue; si l’action pénale n’est pas possible, la preuve peut être administrée d’une autre manière; c. elle fait valoir que le désistement d’action, l’acquiescement ou la transaction judiciaire n’est pas valable.
+- b. une procédure pénale établit que la sentence a été influencée au préjudice du recourant par un crime ou un délit, même si aucune condamnation n’est intervenue; si l’action pénale n’est pas possible, la preuve peut être administrée d’une autre manière;
+- c. elle fait valoir que le désistement d’action, l’acquiescement ou la transaction judiciaire n’est pas valable.
 
 <sup>2</sup> La révision pour violation de la CEDH[^art_396-1] peut être demandée aux conditions suivantes:
 
@@ -3562,9 +3568,13 @@ La validité d’une clause d’élection de for est déterminée selon le droit
 
 <sup>4</sup> Les procédures judiciaires visées à l’art. 356 qui sont pendantes à l’entrée en vigueur de la présente loi sont régies par l’ancien droit.
 
-#### Chapitre 2<sup>111</sup> Disposition transitoire de la modification du 28 septembre 2012 
+#### Chapitre 2[^chapitre_2115-1]
 
-##### Art. 407a <a id="art-407a"></a>
+[^chapitre_2115-1]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293). 
+
+##### Disposition transitoire de la modification du 28 septembre 2012
+
+###### Art. 407a <a id="art-407a"></a>
 
 Les actes des procédures en cours accomplis après l’entrée en vigueur de la modification du 28 septembre 2012 sont régis par le nouveau droit.
 
@@ -3574,15 +3584,7 @@ Les actes des procédures en cours accomplis après l’entrée en vigueur de la
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2011<sup>112</sup> L’art. 56 LP[^art_408-1] à l’annexe 1 ch. II 17 n’entre pas en vigueur.
-
-<sup>111</sup> Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1<sup>er</sup> mai 2013 (RO 2013 851; FF 2012 5281 5293).
-
-<sup>112</sup> ACF du 31 mars 2010 Annexe 1 (art. 402)
-
-[^art_408-1]: RS 281.1
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Annexe 1 (art. 402)
 
 #### Abrogation et modification du droit en vigueur
 
@@ -3594,7 +3596,9 @@ La loi du 24 mars 2000 sur les fors[^i_abrogation_du_droit_en_vigueur-1] est abr
 
 #### II. Modification du droit en vigueur
 
-...[^ii_modification_du_droit_en_vigueur-1] Annexe 2 (art. 403)
+…[^ii_modification_du_droit_en_vigueur-1]
+
+<sup>116</sup> ACF du 31 mars 2010 Annexe 2 (art. 403)
 
 [^ii_modification_du_droit_en_vigueur-1]: Les mod. peuvent être consultées au RO 2010 1739.
 
@@ -4704,3 +4708,7 @@ Application de l’ancien droit ................................................
 ### Titre 4 Référendum et entrée en vigueur
 
 .................................................................................................... Art. 408
+
+Date de l’entrée en vigueur: 1er janvier 2011116
+
+L’art. 56 LP117 à l’annexe 1 ch. II 17 n’entre pas en vigueur.
