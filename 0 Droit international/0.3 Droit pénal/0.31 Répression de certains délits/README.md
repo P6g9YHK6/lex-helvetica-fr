@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [0.311.34](0.311.34%20Convention%20relative%20%C3%A0%20la%20r%C3%A9pression%20de%20la%20traite%20des%20femmes%20majeures%20%281933%29.md) | Convention du 11 octobre 1933 relative à la répression de la traite des femmes majeures |  | 1934-09-15 | 2005-10-31 ([RO 2006 761](https://fedlex.data.admin.ch/eli/oc/2006/108)) |
 | [0.311.37](0.311.37%20Convention%20relative%20%C3%A0%20l%27esclavage%20%281926%29.md) | Convention du 25 septembre 1926 relative à l'esclavage |  | 1930-11-01 | 2008-04-15 ([RO 2008 3959](https://fedlex.data.admin.ch/eli/oc/2008/533)) |
 | [0.311.371](0.311.371%20Convention%20compl%C3%A9mentaire%20relative%20%C3%A0%20l%27abolition%20de%20l%27esclavage%2C%20de%20la%20traite%20des%20esclaves%E2%80%A6%20%281956%29.md) | Convention complémentaire du 7 septembre 1956 relative à l'abolition de l'esclavage, de la traite des esclaves et des institutions et pratiques analogues à l'esclavage |  | 1964-07-28 | 2008-04-15 ([RO 2008 3745](https://fedlex.data.admin.ch/eli/oc/2008/501)) |
+| [0.311.40](0.311.40%20Convention%20du%20Conseil%20de%20l%27Europe%20sur%20la%20protection%20des%20enfants%20contre%20l%27exploitation%E2%80%A6%20%282007%29.md) | Convention du Conseil de l'Europe du 25 octobre 2007 sur la protection des enfants contre l'exploitation et les abus sexuels |  | 2014-07-01 | 2014-07-01 ([RO 2014 1159](https://fedlex.data.admin.ch/eli/oc/2014/248)) |
 | [0.311.41](0.311.41%20Arrangement%20relatif%20%C3%A0%20la%20r%C3%A9pression%20de%20la%20circulation%20des%20publications%20obsc%C3%A8nes%20%281910%29.md) | Arrangement du 4 mai 1910 relatif à la répression de la circulation des publications obscènes |  | 1911-09-15 | 2011-07-27 ([RO 2011 3665](https://fedlex.data.admin.ch/eli/oc/2011/513)) |
 | [0.311.42](0.311.42%20Convention%20internationale%20pour%20la%20r%C3%A9pression%20de%20la%20circulation%20et%20du%20trafic%E2%80%A6%20%28avec%20acte%20final%29.md) | Convention internationale du 12 septembre 1923 pour la répression de la circulation et du trafic des publications obscènes (avec acte final) |  | 1926-02-01 | 2011-07-26 ([RO 2011 3573](https://fedlex.data.admin.ch/eli/oc/2011/493)) |
 | [0.311.43](0.311.43%20Convention%20sur%20la%20cybercriminalit%C3%A9%20%282001%29.md) | Convention du 23 novembre 2001 sur la cybercriminalité |  | 2012-01-01 | 2013-08-27 ([RO 2013 2825](https://fedlex.data.admin.ch/eli/oc/2013/581)) |
