@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2014-04-01"
+version_date: "2014-07-01"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ se donne la Constitution qui suit:
 
 ### Dispositions générales
 
-#### 1er avril 2014
+#### 1er juillet 2014
 
 #### La République et Canton de Neuchâtel
 
@@ -62,7 +62,7 @@ La langue officielle du canton est le français.
 
 #### Tâches de l'Etat et des communes
 
-##### Art. 5 <a id="art-5"></a>
+##### Art. 5[^art_5-1] <a id="art-5"></a>
 
 <sup>1</sup> Dans les limites de leurs compétences et en complément de l'initiative et de la responsabilité des autres collectivités et des particuliers, l'Etat et les communes assument les tâches que la loi leur confie, notamment:
 
@@ -77,7 +77,7 @@ La langue officielle du canton est le français.
 - i) la politique du logement;
 - j) la protection et l'assainissement de l’environnement, ainsi que la sauvegarde du paysage et du patrimoine;
 - k) l’aménagement du territoire, l’urbanisme et la police des constructions;
-- l) l’approvisionnement en eau et en énergie, la gestion parcimonieuse des ressources non renouvelables, ainsi que l’encouragement à l’utilisation des ressources renouvelables;
+- l) l’approvisionnement en eau et en énergie suffisant, diversifié, sûr et économique, la gestion parcimonieuse des ressources non renouvelables en favorisant les économies d'énergie, ainsi que l’encouragement à l’utilisation des ressources indigènes et renouvelables;
 - m) la politique des transports et des communications, en particulier l'encouragement des transports publics;
 - n) la promotion de la culture et des arts;
 - o) le soutien des sciences et de la recherche;
@@ -85,6 +85,18 @@ La langue officielle du canton est le français.
 - q) la coopération intercantonale et internationale.
 
 <sup>2</sup> Lorsqu’ils accomplissent leurs tâches et en cas de conflit d’intérêts, l'Etat et les communes privilégient les intérêts des générations futures. Ils prêtent une attention particulière aux exigences du développement durable et au maintien de la biodiversité.
+
+[^art_5-1]: Teneur selon D du 5 novembre 2013 (art 2: contre-projet à l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!"); contre-projet accepté en votation populaire du 18 mai 2014, promulgué le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014 
+
+#### Energie éolienne
+
+##### Art. 5a[^art_5a-1] <a id="art-5a"></a>
+
+<sup>1</sup> L'implantation d'éoliennes est autorisée dans un maximum de cinq sites.
+
+<sup>2</sup> La loi définit les sites et fixe le nombre maximum d'éoliennes par site.
+
+[^art_5a-1]: Introduit par D accepté en votation populaire du 18 mai 2014 (approbation du contre-projet l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!"); promulgué le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014  
 
 #### Responsabilité des collectivités publiques
 
@@ -240,8 +252,6 @@ La liberté de la langue est garantie.
 
 <sup>2</sup> En cas d'expropriation ou de restriction de la propriété équivalant à une expropriation, une pleine indemnité est due.
 
-#### Liberté économique
-
 ##### Art. 26 <a id="art-26"></a>
 
 <sup>1</sup> La liberté économique est garantie.
@@ -341,7 +351,7 @@ L'Etat institue un salaire minimum cantonal dans tous les domaines d'activité �
 
 [^art_34a-1]: Introduit par D accepté en votation populaire le 27 novembre 2011, promulgué le 18 janvier 2012 (FO 2011 N° 27) avec effet rétroactif au 1er janvier 2012  
 
-##### Réalisation de l'égalité entre les femmes et les hommes
+##### Réalisation de l'égalité entre les
 
 ###### Art. 35 <a id="art-35"></a>
 
@@ -395,7 +405,7 @@ Les électrices et les électeurs élisent les membres du Grand Conseil et les m
 
 <sup>1</sup> L’initiative populaire appartient à 4500 électrices ou électeurs, dont les signatures doivent être réunies dans un délai de six mois.
 
-<sup>2</sup> L’initiative s’adresse au Grand Conseil. Elle peut avoir pour objet l’adoption, la modification ou l’abrogation d’un acte du Grand Conseil qui est lui-même exposé à un référendum populaire facultatif en vertu de l'article 42, alinéa 2, lettres a à c.
+<sup>2</sup> L’initiative s’adresse au Grand Conseil. Elle peut avoir pour objet l’adoption, la modification ou l’abrogation d’un acte du Grand Conseil qui est lui-même exposé à un référendum populaire facultatif en vertu de l'article 42, alinéa 3, lettres a à c.
 
 <sup>3</sup> L'initiative revêt la forme d’un projet rédigé ou celle d’une proposition générale. Elle doit respecter le principe de l'unité de la matière.
 
@@ -908,7 +918,7 @@ La loi fixe le nombre des districts et les énumère. Elle en définit le territ
 
 <sup>2</sup> La loi institue une péréquation financière qui atténue l’inégalité des capacités financières des communes.
 
-##### Garantie de l’autonomie des communes
+##### Garantie de l’autonomie des
 
 ###### Art. 94 <a id="art-94"></a>
 
