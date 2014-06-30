@@ -3,8 +3,8 @@ sr: "241"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20130101/fr"
-version_date: "2013-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/fr"
+version_date: "2014-07-01"
 type: "Loi fédérale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LCD)
 
-du 19 décembre 1986 (Etat le 1er janvier 2013)
+du 19 décembre 1986 (Etat le 1er juillet 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -58,7 +58,7 @@ Est déloyal et illicite tout comportement ou pratique commercial qui est trompe
 - i. trompe la clientèle en faisant illusion sur la qualité, la quantité, les possibilités d’utilisation, l’utilité de marchandises, d’oeuvres ou de prestations ou en taisant les dangers qu’elles présentent;
 - k. [^art_3m-2] omet, dans des annonces publiques en matière de crédit à la consommation, de désigner nettement sa raison de commerce, ou de donner des indications claires sur le montant net du crédit, le coût total du crédit et le taux annuel effectif global;
 - l. [^art_3m-3] omet, dans des annonces publiques en matière de crédit à la consommation portant sur des marchandises ou des services, de désigner nettement sa raison de commerce, ou de donner des indications claires sur le prix de vente au comptant, le prix de vente résultant du contrat de crédit et le taux annuel effectif global;
-- m. [^art_3m-4] offre ou conclut, dans le cadre d’une activité professionnelle, un contrat de crédit à la consommation ou une vente avec paiements préalables en utilisant des formules de contrat qui contiennent des indications incomplètes ou inexactes sur l’objet du contrat, le prix, les conditions de paiement, la durée du contrat, le droit de révocation ou de dénonciation du client ou sur le droit qu’a celui-ci de payer le solde par anticipation;
+- m. [^art_3m-4] offre ou conclut, dans le cadre d’une activité professionnelle, un contrat de crédit à la consommation en utilisant des formules de contrat qui contiennent des indications incomplètes ou inexactes sur l’objet du contrat, le prix, les conditions de paiement, la durée du contrat, le droit de révocation ou de dénonciation du client ou le droit qu’a celui-ci de payer le solde par anticipation;
 - n. [^art_3m-5] omet dans des annonces publiques en matière de crédit à la consommation (let. k) ou en matière de crédit à la consommation portant sur des marchandises ou des services (let. l) de signaler que l’octroi d’un crédit est interdit s’il occasionne le surendettement du consommateur;
 - o. [^art_3m-6] envoie ou fait envoyer, par voie de télécommunication, de la publicité de masse n’ayant aucun lien direct avec une information demandée et omet de requérir préalablement le consentement des clients, de mentionner correctement l’émetteur ou de les informer de leur droit à s’y opposer gratuitement et facilement; celui qui a obtenu les coordonnées de ses clients lors de la vente de marchandises, d’œuvres ou de prestations et leur a indiqué qu’ils pouvaient s’opposer à l’envoi de publicité de masse par voie de télécommunication n’agit pas de façon déloyale s’il leur adresse une telle publicité sans leur consentement, pour autant que cette publicité concerne des marchandises, œuvres et prestations propres analogues;
 - p. [^art_3m-7] fait de la publicité par le biais de formulaires d’offre, de propositions de correction ou d’autres moyens, pour l’inscription dans des répertoires de toute nature ou pour la publication d’annonces, ou propose directement cette inscription ou cette publication, sans faire mention des éléments suivants en grands caractères, à un endroit bien visible et dans un langage compréhensible:
@@ -81,7 +81,7 @@ Est déloyal et illicite tout comportement ou pratique commercial qui est trompe
 [^art_3m-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er nov. 1995 (RO 1995 4086; FF 1994 III 449).
 [^art_3m-2]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 [^art_3m-3]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
-[^art_3m-4]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
+[^art_3m-4]: Nouvelle teneur selon le ch. II de la LF du 13 déc. 2013 (Abrogation des dispositions sur la vente avec paiements préalables), en vigueur depuis le 1er juil. 2014 (RO 2014 869; FF 2013 4139 5221).
 [^art_3m-5]: Introduite par le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 [^art_3m-6]: Introduite par le ch. 1 de l’annexe à la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007 (RO 2007 921; FF 2003 7245).
 [^art_3m-7]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
@@ -97,12 +97,12 @@ Est déloyal et illicite tout comportement ou pratique commercial qui est trompe
 Agit de façon déloyale celui qui, notamment:
 
 - a. incite un client à rompre un contrat en vue d’en conclure un autre avec lui;
-- b. …[^art_4incitation-1]
+- b. [^art_4incitation-1] …
 - c. incite des travailleurs, mandataires ou auxiliaires à trahir ou à surprendre des secrets de fabrication ou d’affaires de leur employeur ou mandant;
-- d. [^art_4incitation-2] incite un acheteur ou un preneur qui a conclu une vente avec paiements préalables ou un contrat de crédit à la consommation à révoquer ce contrat, ou un acheteur qui a conclu une vente avec paiements préalables à dénoncer celle-ci, pour conclure de son côté un tel contrat avec lui.
+- d. [^art_4incitation-2] incite un consommateur qui a conclu un contrat de crédit à la consommation à révoquer ce contrat pour conclure lui-même un tel contrat avec lui.
 
 [^art_4incitation-1]: Abrogée l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., avec effet au 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
-[^art_4incitation-2]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
+[^art_4incitation-2]: Nouvelle teneur selon le ch. II de la LF du 13 déc. 2013 (Abrogation des dispositions sur la vente avec paiements préalables), en vigueur depuis le 1er juil. 2014 (RO 2014 869; FF 2013 4139 5221).
 
 #### Art. 4*a*[^art_4acorruption-1] Corruption active et passive <a id="art-4a"></a>
 
@@ -164,7 +164,7 @@ Agit de façon déloyale celui qui, notamment, utilise des conditions générale
 
 - a. les associations professionnelles et les associations économiques que leurs statuts autorisent à défendre les intérêts économiques de leurs membres;
 - b. les organisations d’importance nationale ou régionale qui se consacrent statutairement à la protection des consommateurs;
-- c. ...[^art_10qualit-2].
+- c. [^art_10qualit-2] …
 
 <sup>3</sup> Les actions prévues à l’art. 9, al. 1 et 2, peuvent également être intentées par la Confédération si elle le juge nécessaire à la protection de l’intérêt public, notamment dans les cas suivants:
 
