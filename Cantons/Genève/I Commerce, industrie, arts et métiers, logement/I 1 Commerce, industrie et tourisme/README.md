@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [I 1 05](I%201%2005%20Loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28LHOM%29.md) | Loi sur les heures d’ouverture des magasins | LHOM | 2002-12-01 | 2014-05-15 |
+| [I 1 05](I%201%2005%20Loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28LHOM%29.md) | Loi sur les heures d’ouverture des magasins | LHOM | 2002-12-01 | 2014-07-26 |
 | [I 1 05.01](I%201%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28RHOM%29.md) | Règlement d’exécution de la loi sur les heures d’ouverture des magasins | RHOM | 2002-12-01 | 2014-05-15 |
 | [I 1 10](I%201%2010%20Loi%20sur%20la%20concurrence%20d%C3%A9loyale%2C%20l%E2%80%99indication%20et%20la%20surveillance%20des%20prix%E2%80%A6%20%28LCDIPJ%29.md) | Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires | LCDIPJ | 2000-01-01 | 2014-05-15 |
 | [I 1 15.04](I%201%2015.04%20R%C3%A8glement%20sur%20le%20secteur%20de%20la%20m%C3%A9trologie%20du%20service%20du%20commerce%20%28RSMSC%29.md) | Règlement sur le secteur de la métrologie du service du commerce | RSMSC | 2002-02-14 | 2014-05-15 |
