@@ -4,7 +4,7 @@ nr: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 short: "LHOM"
 link: "https://www.lexfind.ch/fe/de/tol/30868"
-version_date: "2014-05-15"
+version_date: "2014-07-26"
 type: "Loi"
 in_force_since: "2002-12-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ La présente loi s’applique à tous les magasins sis sur le territoire du cant
 
 ### Art. 2 Autorité compétente <a id="art-2"></a>
 
-Le département de la sécurité et de l’économie (18) (ci-après : département) est chargé de l’application de la présente loi.
+Le département de la sécurité et de l’économie (19) (ci-après : département) est chargé de l’application de la présente loi.
 
 ### Art. 3(7) Définitions <a id="art-3"></a>
 
@@ -95,13 +95,13 @@ Sur requête, le département peut autoriser à être ouverts en dehors des heur
 
 Les salons de coiffure peuvent être ouverts au public jusqu’à 19 h 30 du lundi au vendredi avec possibilité de terminer le travail à 20 h. Le samedi, ils doivent être fermés à 18 h 30 avec possibilité de terminer le travail à 19 h.
 
-#### Art. 11 Boulangeries, pâtisseries et confiseries <a id="art-11"></a>
+#### Art. 11(18) Boulangeries, pâtisseries et confiseries <a id="art-11"></a>
 
-Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi jusqu’à 19 h.
+Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi et le dimanche jusqu’à 19 h.
 
 #### Art. 12(5) Pharmacies <a id="art-12"></a>
 
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales et de la santé(18).
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales et de la santé(19).
 
 #### Art. 13(12) <a id="art-13"></a>
 
@@ -139,7 +139,7 @@ Le département peut autoriser, dans les limites de la loi fédérale sur le tra
 
 #### Art. 19(5) Pharmacies <a id="art-19"></a>
 
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales et de la santé(18).
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales et de la santé(19).
 
 #### Art. 20(7) Magasins sis dans le voisinage d’un établissement hospitalier <a id="art-20"></a>
 
@@ -149,9 +149,9 @@ L’obligation de fermeture le dimanche et les jours fériés légaux n’est pa
 
 Les magasins de fleurs sont dispensés de l’obligation de fermeture lorsque certaines fêtes ou veilles de fêtes, désignées par le règlement, coïncident avec un dimanche ou un jour férié légal.
 
-#### Art. 22 Boulangeries, pâtisseries et confiseries <a id="art-22"></a>
+#### Art. 22(18) Boulangeries, pâtisseries et confiseries <a id="art-22"></a>
 
-1 Les exploitants des boulangeries, pâtisseries et confiseries sont autorisés à choisir un autre jour de fermeture que le dimanche. 2 Ils sont toutefois dispensés de l’obligation de fermer une journée par semaine durant les semaines qui précèdent et suivent Pâques et Pentecôte, ainsi que pendant les mois de décembre et de janvier.(5)
+Les boulangeries, pâtisseries et confiseries sont dispensées de l’obligation de fermeture le dimanche.
 
 #### Art. 23 Régime équivalent <a id="art-23"></a>
 
@@ -271,4 +271,5 @@ n.t. : 4/a, 9, 14, 14A, 15, 16/1, 18; a. : 13
 | 15. n. : 30/2; n.t. : intitulé de la loi, 4/b, 34/1 | 13.03.2009 | 01.07.2009 |
 | 16. n.t. : 34/4 | 27.08.2009 | 01.01.2011 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 18.05.2010 | 18.05.2010 |
-| 18. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 15.05.2014 | 15.05.2014 |
+| 18. n.t. : 11, 22 | 27.03.2014 | 26.07.2014 |
+| 19. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 15.05.2014 | 15.05.2014 |
