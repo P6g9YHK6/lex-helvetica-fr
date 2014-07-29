@@ -2,15 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [D 1 05](D%201%2005%20Loi%20sur%20la%20gestion%20administrative%20et%20financi%C3%A8re%20de%20l%E2%80%99Etat%20%28LGAF%29.md) | Loi sur la gestion administrative et financière de l’Etat | LGAF | 2005-08-04 | 2014-01-01 |
-| [D 1 05.03](D%201%2005.03%20R%C3%A8glement%20sur%20les%20taux%20et%20cat%C3%A9gories%20d%27amortissement%20%28RTxCA%29.md) | Règlement sur les taux et catégories d'amortissement | RTxCA | 2000-05-25 | 2000-05-25 |
-| [D 1 05.06](D%201%2005.06%20R%C3%A8glement%20sur%20les%20investissements%20%28RInvest%29.md) | Règlement sur les investissements | RInvest | 2006-11-30 | 2012-09-03 |
+| [D 1 05.06](D%201%2005.06%20R%C3%A8glement%20sur%20la%20planification%20et%20la%20gestion%20financi%C3%A8re%20des%20investissements%20%28RPGFI%29.md) | Règlement sur la planification et la gestion financière des investissements | RPGFI | 2006-11-30 | 2014-07-30 |
 | [D 1 05.09](D%201%2005.09%20R%C3%A8glement%20sur%20les%20cr%C3%A9dits%20suppl%C3%A9mentaires%20%28RCSup%29.md) | Règlement sur les crédits supplémentaires | RCSup | 2009-07-07 | 2009-07-07 |
 | [D 1 05.12](D%201%2005.12%20R%C3%A8glement%20sur%20le%20contentieux%20p%C3%A9cuniaire%20de%20l%27administration%20cantonale%20%28RCP%C3%A9c%29.md) | Règlement sur le contentieux pécuniaire de l'administration cantonale | RCPéc | 2010-12-09 | 2013-04-17 |
 | [D 1 05.15](D%201%2005.15%20R%C3%A8glement%20sur%20l%27%C3%A9tablissement%20des%20%C3%A9tats%20financiers%20%28REEF%29.md) | Règlement sur l'établissement des états financiers | REEF | 2010-12-23 | 2013-11-13 |
