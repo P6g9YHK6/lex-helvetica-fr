@@ -3,38 +3,42 @@ sr: "360"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres États (LOC)"
 short: "LOC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20110101/fr"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20140801/fr"
+version_date: "2014-08-01"
 type: "Loi fédérale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
 source_format: "pdf-a"
 ---
 
-# Loi fédérale sur les Offices centraux de police criminelle de la Confédération 
+# Loi fédérale sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d’autres Etats[^preamble-1] 
 
-## (LOC[^loc1-1]
+[^preamble-1]: Nouvelle teneur selon l’art. 3 de l’AF du 21 mars 2014 portant approbation de l’Ac. entre la Suisse, l’Autriche et le Liechtenstein concernant la coopération policière transfrontalière, en vigueur depuis le 1er août 2014 (RO 2014 2297; FF 2013 691).  
 
-du 7 octobre 1994 (Etat le 1<sup>er</sup> janvier 2011)
+## (LOC)[^loc_2-1]
+
+du 7 octobre 1994 (Etat le 1<sup>er</sup> août 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 64<sup>bis</sup> et 85, ch. 7, de la constitution[^loc1-2],[^loc1-3] vu le message du Conseil fédéral du 12 janvier 1994[^loc1-4],
+vu les art. 57, al. 2, 123, al. 1, et 173, al. 2, de la Constitution[^loc_2-2],[^loc_2-3] vu le message du Conseil fédéral du 12 janvier 1994[^loc_2-4],
 
 arrête:
 
-[^loc1-1]: Abréviation introduite par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 15 juin 2000 (RO 2000 1367; FF 1997 IV 1149). 
-[^loc1-2]: [RS 1 3].  Aux dispositions mentionnées correspondent actuellement les art. 123 et 173 al. 1 let. b de la constitution du 18 avril 1999 (RS 101). 
-[^loc1-3]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071; FF 1998 1253). 
-[^loc1-4]: FF 1994 I 1125 
+[^loc_2-1]: Abréviation introduite par le ch. I de la LF du 18 juin 1999, en vigueur depuis le 15 juin 2000 (RO 2000 1367; FF 1997 IV 1149). 
+[^loc_2-2]: RS 101 
+[^loc_2-3]: Nouvelle teneur selon l’art. 3 de l’AF du 21 mars 2014 portant approbation de l’Ac. entre la Suisse, l’Autriche et le Liechtenstein concernant la coopération policière transfrontalière, en vigueur depuis le 1er août 2014 (RO 2014 2297; FF 2013 691). 
+[^loc_2-4]: FF 1994 I 1125 
 
 ## Section 1 Dispositions générales
 
-### Art. 1 Principe <a id="art-1"></a>
+### Art. 1 Offices centraux[^art_1-1] <a id="art-1"></a>
 
 <sup>1</sup> La Confédération dirige des offices centraux de lutte contre le crime international organisé.
 
 <sup>2</sup> Les offices centraux travaillent en collaboration avec les autorités de poursuite pénale et les services de police des cantons et de l’étranger.
+
+[^art_1-1]: Nouvelle teneur selon l’art. 3 de l’AF du 21 mars 2014 portant approbation de l’Ac. entre la Suisse, l’Autriche et le Liechtenstein concernant la coopération policière transfrontalière, en vigueur depuis le 1er août 2014 (RO 2014 2297; FF 2013 691). 
 
 ### Art. 2 Tâches <a id="art-2"></a>
 
@@ -70,7 +74,7 @@ Les offices centraux se procurent les informations nécessaires à l’exécutio
 
 <sup>2</sup> L’autorité supérieure hiérarchiquement arbitre les différends au sein de l’administration fédérale; la cour des plaintes du Tribunal pénal fédéral arbitre les différends entre autorités de la Confédération et autorités des cantons.[^art_4-1]
 
-[^art_4-1]: Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal fédéral, en vigueur depuis le 1er avril 2004 (RO 2003 2133; FF 2001 4000). 
+[^art_4-1]: Nouvelle teneur selon le ch. 16 de l’annexe à la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133; FF 2001 4000). 
 
 ### Art. 5 Agents de liaison <a id="art-5"></a>
 
@@ -88,6 +92,18 @@ Les offices centraux se procurent les informations nécessaires à l’exécutio
 
 <sup>2</sup> Le Conseil fédéral peut régler par voie d’ordonnance les modalités d’application de la loi.
 
+### Art. 6a[^art_6a-1] <a id="art-6a"></a>
+
+Centres communs de coopération policière et douanière avec d’autres Etats
+
+<sup>1</sup> La Confédération peut participer à la mise en place de centres communs de coopération policière et douanière sur le territoire d’un des Etats contractants à proximité de la frontière commune.
+
+<sup>2</sup> Elle coordonne la conduite et l’exploitation de la partie suisse de ces centres.
+
+<sup>3</sup> Le Conseil fédéral peut convenir avec les cantons de l’organisation commune des centres, de l’exécution des tâches et des modalités du financement.
+
+[^art_6a-1]: Introduit par l’art. 3 de l’AF du 21 mars 2014 portant approbation de l’ac. entre la Suisse, l’Autriche et le Liechtenstein concernant la coopération policière transfrontalière, en vigueur depuis le 1er août 2014 (RO 2014 2297; FF 2013 691). 
+
 ## Section 2 Office central de lutte contre le crime organisé
 
 ### Art. 7 Tâches <a id="art-7"></a>
@@ -100,8 +116,8 @@ Les offices centraux se procurent les informations nécessaires à l’exécutio
 
 [^art_7-1]: RS 311.0 
 [^art_7-2]: RS 312.0 
-[^art_7-3]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
-[^art_7-4]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
+[^art_7-3]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
+[^art_7-4]: Introduit par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique (RO 2001 3071; FF 1998 1253). Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
 
 ### Art. 8 Obligation d’informer <a id="art-8"></a>
 
@@ -111,7 +127,7 @@ Les offices centraux se procurent les informations nécessaires à l’exécutio
 
 [^art_8-1]: RS 311.0 
 [^art_8-2]: RS 312.0 
-[^art_8-3]: Nouvelle teneur selon le ch. II 15 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
+[^art_8-3]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
 [^art_8-4]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). 
 
 ### Section 3: Office central de lutte contre le trafic illicite des stupéfiants 
@@ -122,8 +138,11 @@ Les offices centraux se procurent les informations nécessaires à l’exécutio
 
 <sup>2</sup> Dans le cadre de procédures d’entraide judiciaire, il peut être chargé d’administrer des preuves conformément au CPP[^art_9-1].[^art_9-2]
 
+<sup>3</sup> …[^art_9-3]
+
 [^art_9-1]: RS 312.0 
-[^art_9-2]: Nouvelle teneur selon le ch. II 15 de l'annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
+[^art_9-2]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
+[^art_9-3]: Abrogé par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique) (RO 2001 3071; FF 1998 1253). 
 
 #### Art. 10 Obligation d’informer <a id="art-10"></a>
 
@@ -167,8 +186,6 @@ Le Conseil fédéral règle par voie d’ordonnance:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-<sup>16</sup> Abrogé par le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique) (RO 2001 3071; FF 1998 1253). 
+Date de l’entrée en vigueur: 15 mars 199523
 
-Date de l’entrée en vigueur: 15 mars 199520
-
-<sup>20</sup> ACF du 22 fév. 1995 
+<sup>23</sup> ACF du 22 fév. 1995 
