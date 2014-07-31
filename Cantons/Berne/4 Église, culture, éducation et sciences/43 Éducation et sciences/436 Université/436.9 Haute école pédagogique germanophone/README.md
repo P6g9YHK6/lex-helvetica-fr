@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -23,11 +23,12 @@
 | [436.911.18](436.911.18%20Studienreglement%20f%C3%BCr%20den%20Weiterbildungslehrgang%20Master%20of%20Advanced%20Studies%20%28MAS%29%E2%80%A6.md) | Studienreglement vom 29. Juni 2009 für den Weiterbildungslehrgang Master of Advanced Studies (MAS) in Bildungsmanagement sowie für die Certificates of Advanced Studies (CAS) in Schulen leiten und führen und in Schul- und Qualitätsentwicklung und das Diploma of Advanced Studies (DAS) in Schulleitung |  | 2009-06-29 | 2011-08-01 |
 | [436.911.19](436.911.19%20Studienreglement%20von%2016.%20August%202011%20f%C3%BCr%20die%20Grundkurse%20SAB%20f%C3%BCr%20Mitarbeitende%20in%20Gemeinde%E2%80%A6.md) | Studienreglement von 16. August 2011 für die Grundkurse SAB für Mitarbeitende in Gemeinde- oder Schulbibliotheken |  | 2011-08-16 | 2013-03-01 |
 | [436.911.2](436.911.2%20Reglement%20%C3%BCber%20den%20Lehrauftrag%20der%20Dozierenden%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über den Lehrauftrag der Dozierenden der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
+| [436.911.20](436.911.20%20Studienreglement%20%C3%BCber%20die%20Weiterbildungslehrg%C3%A4nge%20f%C3%BCr%20Lehrkr%C3%A4fte.md) | Studienreglement über die Weiterbildungslehrgänge für Lehrkräfte |  | 2014-08-01 | 2014-08-01 |
 | [436.911.3](436.911.3%20Reglement%20%C3%BCber%20die%20Funktionszulagen%20f%C3%BCr%20Dozierende%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Funktionszulagen für Dozierende der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
 | [436.911.4](436.911.4%20Reglement%20%C3%BCber%20die%20Voraussetzungen%20zum%20F%C3%BChren%20der%20Funktionsbezeichnung%20Professorin%20oder%20Professor%E2%80%A6.md) | Reglement über die Voraussetzungen zum Führen der Funktionsbezeichnung Professorin oder Professor an der deutschsprachigen Pädagogischen Hochschule |  | 2014-05-01 | 2014-05-01 |
 | [436.911.5](436.911.5%20Studien-%20und%20Pr%C3%BCfungsreglement%20f%C3%BCr%20den%20Studiengang%20Vorschulstufe%20und%20Primarstufe.md) | Studien- und Prüfungsreglement für den Studiengang Vorschulstufe und Primarstufe |  | 2013-08-01 | 2013-08-01 |
-| [436.911.6](436.911.6%20Studienreglement%20f%C3%BCr%20das%20Bachelor-%20und%20Masterstudium%20Sekundarstufe%20I.md) | Studienreglement für das Bachelor- und Masterstudium Sekundarstufe I |  | 2013-08-01 | 2013-08-01 |
-| [436.911.61](436.911.61%20Studienreglement%20f%C3%BCr%20das%20Masterstudium%20Stufenerweiterung%20Sekundarstufe%20I.md) | Studienreglement für das Masterstudium Stufenerweiterung Sekundarstufe I |  | 2013-08-01 | 2013-08-01 |
+| [436.911.6](436.911.6%20Studienreglement%20f%C3%BCr%20das%20Bachelor-%20und%20Masterstudium%20Sekundarstufe%20I.md) | Studienreglement für das Bachelor- und Masterstudium Sekundarstufe I |  | 2013-08-01 | 2014-08-01 |
+| [436.911.61](436.911.61%20Studienreglement%20f%C3%BCr%20das%20Masterstudium%20Stufenerweiterung%20Sekundarstufe%20I.md) | Studienreglement für das Masterstudium Stufenerweiterung Sekundarstufe I |  | 2013-08-01 | 2014-08-01 |
 | [436.911.7](436.911.7%20Studienreglement%20f%C3%BCr%20den%20Studiengang%20Sekundarstufe%20II.md) | Studienreglement für den Studiengang Sekundarstufe II |  | 2013-08-01 | 2013-08-01 |
 | [436.911.8](436.911.8%20Studien-%20und%20Pr%C3%BCfungsreglement%20f%C3%BCr%20den%20Studiengang%20Schulische%20Heilp%C3%A4dagogik.md) | Studien- und Prüfungsreglement für den Studiengang Schulische Heilpädagogik |  | 2013-08-01 | 2013-08-01 |
 | [436.911.9](436.911.9%20Reglement%20%C3%BCber%20die%20Rekurskommission%20der%20deutschsprachigen%20P%C3%A4dagogischen%20Hochschule.md) | Reglement über die Rekurskommission der deutschsprachigen Pädagogischen Hochschule |  | 2005-09-01 | 2005-09-01 |
