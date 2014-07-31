@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [360](360%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20Offices%20centraux%20de%20police%20criminelle%20de%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20centres%E2%80%A6%20%28LOC%29.md) | Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres États (LOC) | LOC | 1995-03-15 | 2011-01-01 ([RO 2010 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)) |
 | [360.1](360.1%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20de%20t%C3%A2ches%20de%20police%20judiciaire%20au%20sein%20de%20l%27Office%20f%C3%A9d%C3%A9ral%E2%80%A6.md) | Ordonnance du 30 novembre 2001 concernant l'exécution de tâches de police judiciaire au sein de l'Office fédéral de la police |  | 2002-01-01 | 2009-01-01 ([RO 2008 6305](https://fedlex.data.admin.ch/eli/oc/2008/858)) |
 | [360.2](360.2%20Ordonnance%20sur%20le%20syst%C3%A8me%20informatis%C3%A9%20de%20la%20Police%20judiciaire%20f%C3%A9d%C3%A9rale%20%28Ordonnance%20JANUS%29.md) | Ordonnance sur le système informatisé de la Police judiciaire fédérale (Ordonnance JANUS) |  | 2008-12-05 | 2013-01-01 ([RO 2012 6731](https://fedlex.data.admin.ch/eli/oc/2012/815)) |
+| [360.4](360.4%20Convention%20relative%20%C3%A0%20l%27exploitation%20nationale%20des%20centres%20communs%20de%20coop%C3%A9ration%20polici%C3%A8re%E2%80%A6.md) | Convention du 2 avril 2014 relative à l'exploitation nationale des centres communs de coopération policière et douanière (CCPD) de Genève et de Chiasso |  | 2014-08-01 | 2014-08-01 ([RO 2014 1863](https://fedlex.data.admin.ch/eli/oc/2014/333)) |
 | [361](361%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20syst%C3%A8mes%20d%27information%20de%20police%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28LSIP%29.md) | Loi fédérale du 13 juin 2008 sur les systèmes d'information de police de la Confédération (LSIP) | LSIP | 2008-12-05 | 2013-01-01 ([RO 2012 7501](https://fedlex.data.admin.ch/eli/oc/2012/901)) |
 | [361.0](361.0%20Ordonnance%20sur%20le%20syst%C3%A8me%20de%20recherches%20informatis%C3%A9es%20de%20police%20%28Ordonnance%20RIPOL%29.md) | Ordonnance du 15 octobre 2008 sur le système de recherches informatisées de police (Ordonnance RIPOL) |  | 2008-12-05 | 2011-04-01 ([RO 2011 1031](https://fedlex.data.admin.ch/eli/oc/2011/155)) |
 | [361.2](361.2%20Ordonnance%20sur%20le%20syst%C3%A8me%20informatis%C3%A9%20de%20gestion%20et%20d%27indexation%20de%20dossiers%E2%80%A6%20%28Ordonnance%20IPAS%29.md) | Ordonnance du 15 octobre 2008 sur le système informatisé de gestion et d'indexation de dossiers et de personnes de l'Office fédéral de la police (Ordonnance IPAS) |  | 2008-12-05 | 2013-01-01 ([RO 2012 6731](https://fedlex.data.admin.ch/eli/oc/2012/815)) |
