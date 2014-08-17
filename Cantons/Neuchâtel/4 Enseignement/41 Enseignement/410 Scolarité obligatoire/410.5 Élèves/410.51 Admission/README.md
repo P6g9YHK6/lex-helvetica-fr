@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,9 +10,8 @@
 |---|---|---|---|---|
 | [410.510.1](410.510.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27application%20des%20mesures%20d%27assouplissement%20lors%20de%20l%27admission%20ou%20durant%E2%80%A6.md) | Arrêté concernant l'application des mesures d'assouplissement lors de l'admission ou durant la progression des élèves en scolarité obligatoire |  | 2002-09-30 | 2013-08-01 |
 | [410.510.2](410.510.2%20Arr%C3%AAt%C3%A9%20concernant%20l%27int%C3%A9gration%20des%20%C3%A9l%C3%A8ves%20externes%20dans%20les%20%C3%A9coles%20publiques.md) | Arrêté concernant l'intégration des élèves externes dans les écoles publiques |  | 2003-08-01 | 2013-08-01 |
-| [410.512.1](410.512.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20doublement%20volontaire%20de%20la%208e%20ann%C3%A9e%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant le doublement volontaire de la 8e année de la scolarité obligatoire |  | 1987-08-01 | 2013-08-01 |
-| [410.512.3](410.512.3%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27aide%20aux%20%C3%A9l%C3%A8ves%20en%20difficult%C3%A9%20dans%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté relatif à l'aide aux élèves en difficulté dans la scolarité obligatoire |  | 1997-08-01 | 2013-08-01 |
+| [410.512.3](410.512.3%20Arr%C3%AAt%C3%A9%20relatif%20aux%20mesures%20d%27adaptation%20et%20de%20compensation%20destin%C3%A9es%20aux%20%C3%A9l%C3%A8ves%20de%20la%20scolarit%C3%A9%E2%80%A6.md) | Arrêté relatif aux mesures d'adaptation et de compensation destinées aux élèves de la scolarité obligatoire ayant des besoins éducatifs particuliers |  | 1997-08-01 | 2014-08-18 |
 | [410.512.4](410.512.4%20Arr%C3%AAt%C3%A9%20concernant%20le%20placement%20des%20%C3%A9l%C3%A8ves%20en%20classes%20sp%C3%A9ciales%20et%20dans%20les%20%C3%A9tablissements%20pour%E2%80%A6.md) | Arrêté concernant le placement des élèves en classes spéciales et dans les établissements pour enfants et adolescents |  | 1986-03-03 | 2013-08-01 |
-| [410.515.1](410.515.1%20R%C3%A8glement%20concernant%20les%20conditions%20d%27admission%2C%20d%27orientation%2C%20de%20promotion%20et%20de%20passage%20dans%E2%80%A6.md) | Règlement concernant les conditions d'admission, d'orientation, de promotion et de passage dans l'enseignement secondaire (année d'orientation, sections de maturités, moderne et préprofessionnelle) |  | 2005-08-15 | 2013-08-20 |
+| [410.515.1](410.515.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20du%20cycle%203%20%C3%A0%20fili%C3%A8res%20%28MA%2C%20MO%20et%20PP%29%20et%20l%27%C3%A9valuation%20de%20l%27%C3%A9l%C3%A8ve%E2%80%A6.md) | Arrêté concernant l'organisation du cycle 3 à filières (MA, MO et PP) et l'évaluation de l'élève dans les années 9 à 11 de la scolarité obligatoire |  | 2005-08-15 | 2014-08-18 |
 | [410.515.3](410.515.3%20Arr%C3%AAt%C3%A9%20concernant%20le%20programme%20d%27aide%20socio-p%C3%A9dagogique%20%C3%A0%20l%27%C3%A9l%C3%A8ve%20en%20difficult%C3%A9%20des%20ann%C3%A9es%209%E2%80%A6%20%28ASPEDI%29.md) | Arrêté concernant le programme d'aide socio-pédagogique à l'élève en difficulté des années 9 et 10 de la scolarité obligatoire | ASPEDI | 2009-08-01 | 2014-07-04 |
 | [410.517.1](410.517.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20lib%C3%A9ration%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant la libération de la scolarité obligatoire |  | 1990-08-01 | 2013-08-01 |
