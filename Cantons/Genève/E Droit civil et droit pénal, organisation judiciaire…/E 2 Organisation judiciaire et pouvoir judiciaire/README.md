@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -15,6 +15,14 @@
 | [E 2 05.07](E%202%2005.07%20R%C3%A8glement%20fixant%20le%20nombre%20des%20juges%20assesseurs%20%C3%A0%20%C3%A9lire%20au%20Tribunal%20administratif%20de%20premi%C3%A8re%E2%80%A6%20%28RNTAPI%29.md) | Règlement fixant le nombre des juges assesseurs à élire au Tribunal administratif de première instance | RNTAPI | 2006-01-01 | 2013-08-28 |
 | [E 2 05.08](E%202%2005.08%20R%C3%A8glement%20relatif%20aux%20juges%20assesseurs%20et%20aux%20juges%20suppl%C3%A9ants%20du%20Tribunal%20de%20protection%E2%80%A6%20%28RJTPAE%29.md) | Règlement relatif aux juges assesseurs et aux juges suppléants du Tribunal de protection de l'adulte et de l'enfant | RJTPAE | 2013-01-01 | 2013-01-01 |
 | [E 2 05.20](E%202%2005.20%20R%C3%A8glement%20de%20fonctionnement%20du%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20%28RFCSM%29.md) | Règlement de fonctionnement du conseil supérieur de la magistrature | RFCSM | 2011-04-12 | 2013-12-17 |
+| [E 2 05.40](E%202%2005.40%20R%C3%A8glement%20du%20Minist%C3%A8re%20public%20%28RMinPub%29.md) | Règlement du Ministère public | RMinPub | 2014-08-22 | 2014-08-22 |
+| [E 2 05.41](E%202%2005.41%20R%C3%A8glement%20du%20Tribunal%20civil%20%28RTC%29.md) | Règlement du Tribunal civil | RTC | 2014-08-22 | 2014-08-22 |
+| [E 2 05.42](E%202%2005.42%20R%C3%A8glement%20du%20Tribunal%20p%C3%A9nal%20%28RTP%C3%A9n%29.md) | Règlement du Tribunal pénal | RTPén | 2014-08-22 | 2014-08-22 |
+| [E 2 05.43](E%202%2005.43%20R%C3%A8glement%20du%20Tribunal%20de%20protection%20de%20l%E2%80%99adulte%20et%20de%20l%E2%80%99enfant%20%28RTPAE%29.md) | Règlement du Tribunal de protection de l’adulte et de l’enfant | RTPAE | 2014-08-22 | 2014-08-22 |
+| [E 2 05.44](E%202%2005.44%20R%C3%A8glement%20du%20Tribunal%20des%20prud%E2%80%99hommes%20%28RTPH%29.md) | Règlement du Tribunal des prud’hommes | RTPH | 2014-08-22 | 2014-08-22 |
+| [E 2 05.45](E%202%2005.45%20R%C3%A8glement%20du%20Tribunal%20des%20mineurs%20%28RTMin%29.md) | Règlement du Tribunal des mineurs | RTMin | 2014-08-22 | 2014-08-22 |
+| [E 2 05.46](E%202%2005.46%20R%C3%A8glement%20du%20Tribunal%20administratif%20de%20premi%C3%A8re%20instance%20%28RTAPI%29.md) | Règlement du Tribunal administratif de première instance | RTAPI | 2014-08-22 | 2014-08-22 |
+| [E 2 05.47](E%202%2005.47%20R%C3%A8glement%20de%20la%20Cour%20de%20justice%20%28RCJ%29.md) | Règlement de la Cour de justice | RCJ | 2014-08-22 | 2014-08-22 |
 | [E 2 20.03](E%202%2020.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99%C3%A9lection%20de%20certains%20membres%20du%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20%28REMCSM%29.md) | Règlement relatif à l’élection de certains membres du conseil supérieur de la magistrature | REMCSM | 1998-06-27 | 2011-01-01 |
 | [E 2 40](E%202%2040%20Loi%20concernant%20le%20traitement%20et%20la%20retraite%20des%20magistrats%20du%20pouvoir%20judiciaire%20%28LTRPJ%29.md) | Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire | LTRPJ | 2003-01-01 | 2014-06-01 |
 | [E 2 40.03](E%202%2040.03%20R%C3%A8glement%20concernant%20les%20indemnit%C3%A9s%20allou%C3%A9es%20%C3%A0%20divers%20magistrats%20du%20pouvoir%20judiciaire%E2%80%A6%20%28RIPJ%29.md) | Règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, aux membres du Tribunal arbitral, aux membres du conseil supérieur de la magistrature et aux conciliateurs du Tribunal des prud'hommes | RIPJ | 2003-08-01 | 2013-11-11 |
