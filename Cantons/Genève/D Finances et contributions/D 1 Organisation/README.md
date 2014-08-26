@@ -9,9 +9,9 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [D 1 05](D%201%2005%20Loi%20sur%20la%20gestion%20administrative%20et%20financi%C3%A8re%20de%20l%E2%80%99Etat%20%28LGAF%29.md) | Loi sur la gestion administrative et financière de l’Etat | LGAF | 2005-08-04 | 2014-01-01 |
+| [D 1 05.04](D%201%2005.04%20R%C3%A8glement%20sur%20la%20planification%20financi%C3%A8re%20et%20le%20contr%C3%B4le%20budg%C3%A9taire%20%28RPFCB%29.md) | Règlement sur la planification financière et le contrôle budgétaire | RPFCB | 2014-08-27 | 2014-08-27 |
 | [D 1 05.06](D%201%2005.06%20R%C3%A8glement%20sur%20la%20planification%20et%20la%20gestion%20financi%C3%A8re%20des%20investissements%20%28RPGFI%29.md) | Règlement sur la planification et la gestion financière des investissements | RPGFI | 2006-11-30 | 2014-07-30 |
-| [D 1 05.09](D%201%2005.09%20R%C3%A8glement%20sur%20les%20cr%C3%A9dits%20suppl%C3%A9mentaires%20%28RCSup%29.md) | Règlement sur les crédits supplémentaires | RCSup | 2009-07-07 | 2009-07-07 |
-| [D 1 05.12](D%201%2005.12%20R%C3%A8glement%20sur%20le%20contentieux%20p%C3%A9cuniaire%20de%20l%27administration%20cantonale%20%28RCP%C3%A9c%29.md) | Règlement sur le contentieux pécuniaire de l'administration cantonale | RCPéc | 2010-12-09 | 2013-04-17 |
+| [D 1 05.12](D%201%2005.12%20R%C3%A8glement%20sur%20le%20contentieux%20p%C3%A9cuniaire%20de%20l%27administration%20cantonale%20%28RCP%C3%A9c%29.md) | Règlement sur le contentieux pécuniaire de l'administration cantonale | RCPéc | 2010-12-09 | 2014-08-27 |
 | [D 1 05.15](D%201%2005.15%20R%C3%A8glement%20sur%20l%27%C3%A9tablissement%20des%20%C3%A9tats%20financiers%20%28REEF%29.md) | Règlement sur l'établissement des états financiers | REEF | 2010-12-23 | 2013-11-13 |
 | [D 1 05.20](D%201%2005.20%20R%C3%A8glement%20sur%20la%20tr%C3%A9sorerie%20de%20l%27Etat%20%28RTE%29.md) | Règlement sur la trésorerie de l'Etat | RTE | 2014-01-01 | 2014-01-01 |
 | [D 1 06](D%201%2006%20Loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28LFSI%29.md) | Loi sur le financement de la solidarité internationale | LFSI | 2002-07-01 | 2002-07-01 |
@@ -20,7 +20,7 @@
 | [D 1 10.05](D%201%2010.05%20R%C3%A8glement%20sur%20le%20pilotage%20de%20la%20surveillance%20de%20l%27Etat%20--%20D%201%2009.05%20%28RPSE%29.md) | Règlement sur le pilotage de la surveillance de l'Etat --> D 1 09.05 | RPSE | 2010-12-16 | 2014-06-01 |
 | [D 1 10.10](D%201%2010.10%20R%C3%A8glement%20sur%20la%20gestion%20des%20risques%20--%20D%201%2009.10%20--%20D%201%2005.10%20%28RGR%29.md) | Règlement sur la gestion des risques --> D 1 09.10 --> D 1 05.10 | RGR | 2013-09-25 | 2014-06-01 |
 | [D 1 11](D%201%2011%20Loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28LIAF%29.md) | Loi sur les indemnités et les aides financières | LIAF | 2006-01-01 | 2014-01-01 |
-| [D 1 11.01](D%201%2011.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28RIAF%29.md) | Règlement d'application de la loi sur les indemnités et les aides financières | RIAF | 2006-06-08 | 2014-06-01 |
+| [D 1 11.01](D%201%2011.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28RIAF%29.md) | Règlement d'application de la loi sur les indemnités et les aides financières | RIAF | 2006-06-08 | 2014-08-27 |
 | [D 1 13](D%201%2013%20Loi%20concernant%20le%20traitement%20et%20la%20retraite%20des%20magistrats%20de%20la%20Cour%20des%20comptes%20%28LTRCC%29.md) | Loi concernant le traitement et la retraite des magistrats de la Cour des comptes | LTRCC | 2007-01-01 | 2011-08-30 |
 | [D 1 15](D%201%2015%20Loi%20sur%20la%20caisse%20des%20consignations%20de%20l%E2%80%99Etat%20%28LCCE%29.md) | Loi sur la caisse des consignations de l’Etat | LCCE | 1959-04-01 | 1959-04-01 |
 | [D 1 15.03](D%201%2015.03%20R%C3%A8glement%20relatif%20aux%20taux%20d%27int%C3%A9r%C3%AAt%20de%20la%20caisse%20des%20consignations%20%28RTICC%29.md) | Règlement relatif aux taux d'intérêt de la caisse des consignations | RTICC | 2004-01-01 | 2014-01-01 |
