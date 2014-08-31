@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2013-05-28"
+version_date: "2014-09-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -19,6 +19,8 @@ sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission l�
 décrète:
 
 ## Titre premier Dispositions générales 
+
+### 1er septembre 2014
 
 ### Champ d'application
 
@@ -446,9 +448,9 @@ Le secret du vote doit être assuré.
 - c) ceux qui n'expriment pas clairement la volonté de l'électeur;
 - d) ceux qui portent des signes permettant d'en reconnaître l'auteur;
 - e) ceux qui contiennent des mentions injurieuses ou étrangères au scrutin;
-- f) ceux qui, sur le même objet, figurent à plusieurs exemplaires dans une enveloppe, à moins qu'ils ne soient identiques. Dans cette dernière éventualité, un seul bulletin est considéré comme valable. Les dispositions sur l'élection du Conseil d'Etat demeurent réservées.
+- f) dans le cadre d'une votation, ceux qui, sur le même objet, figurent à plusieurs exemplaires dans une enveloppe, à moins qu'ils ne soient identiques. Dans cette dernière éventualité, un seul bulletin est considéré comme valable.
 
-[^art_26-1]: Teneur selon L du 27 mars 1995 (FO 1995 No 27), L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
+[^art_26-1]: Teneur selon L du 19 juin 2000 (FO 2000 N° 49), L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014. 
 
 #### Non-prise en compte d'un vote
 
@@ -725,6 +727,8 @@ La chancellerie d'Etat répartit les sièges du Grand Conseil entre les district
 
 <sup>3</sup> Toute signature annulée peut être remplacée dans les quarante-huit heures.
 
+#### Retrait de signature
+
 ##### Art. 48 <a id="art-48"></a>
 
 Aucun électeur ne peut retirer sa signature après le dépôt de la liste.
@@ -795,15 +799,17 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 #### Manière de voter
 
-##### Art. 56 <a id="art-56"></a>
+##### Art. 56[^art_56-1] <a id="art-56"></a>
 
 <sup>1</sup> Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à pourvoir dans son collège électoral. Le cumul des suffrages n'est pas admis.
 
 <sup>2</sup> Chaque électeur vote en utilisant, à son choix:
 
-- a) un bulletin imprimé sans le modifier;
-- b) un bulletin imprimé qu'il a modifié de sa main en biffant le nom de candidats (latoisage) ou en inscrivant le nom de candidats d'autres listes (panachage);
-- c) un bulletin manuscrit sur lequel il a inscrit le nom de candidats et, le cas échéant, attribué les suffrages restants à la liste de son choix.
+- a) un ou plusieurs bulletins imprimés sans les modifier, ou;
+- b) un ou plusieurs bulletins imprimés qu'il a modifiés de sa main en biffant le nom de candidats (latoisage) ou un inscrivant le nom de candidats d'autres listes (panachage), ou;
+- c) un ou plusieurs bulletins manuscrits sur lesquels il a inscrit le nom de candidats et, le cas échéant, attribué les suffrages restants à la liste de son choix.
+
+[^art_56-1]: Teneur selon L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014  
 
 #### Suffrages de liste
 
@@ -831,11 +837,23 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>2</sup> Le nom des candidats en surnombre est biffé, à commencer par les derniers inscrits.
 
+#### Utilisation de plusieurs bulletins
+
+##### Art. 58a[^art_58a-1] <a id="art-58a"></a>
+
+<sup>1</sup> En cas d'utilisation de plusieurs bulletins, le nombre total des candidats pour lesquels l'électeur a voté ne peut être supérieur au nombre de sièges à pourvoir dans son collège électoral. A défaut, le vote est nul.
+
+<sup>2</sup> Les suffrages non utilisés sont blancs.
+
+<sup>3</sup> Un seul bulletin nul, en application des causes de nullité prévues à l'article 26, rend le vote nul.
+
+[^art_58a-1]: Introduit par L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014  
+
 #### Procès-verbal du scrutin
 
 ##### Art. 59[^art_59-1] <a id="art-59"></a>
 
-Après la clôture du scrutin, les bureaux de dépouillement établissent et communiquent à la chancellerie d'Etat:
+<sup>1</sup> Après la clôture du scrutin, les bureaux de dépouillement établissent et communiquent à la chancellerie d'Etat:
 
 - a) le nombre des électrices et électeurs, y compris celui des Suissesses et des Suisses de l'étranger;
 - b) le nombre total des bulletins déposés dans les urnes, celui des bulletins blancs, celui des bulletins nuls et celui des bulletins valables;
@@ -847,7 +865,9 @@ Après la clôture du scrutin, les bureaux de dépouillement établissent et com
 - h) les causes principales d'annulation des bulletins;
 - i) l'ensemble des données statistiques requises par la chancellerie d'Etat.
 
-[^art_59-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+<sup>2</sup> Plusieurs bulletins valables contenus dans une enveloppe sont assimilés à un seul bulletin lors du dépouillement.
+
+[^art_59-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 
 
 #### Répartition des sièges entre les listes
 
@@ -958,7 +978,7 @@ La chancellerie d'Etat publie le nom du nouveau député dans la Feuille officie
 
 ### Chapitre 3 Election du Conseil d'Etat 
 
-#### Système majoritaire à deux
+#### Système majoritaire à deux tours
 
 ##### Art. 67 <a id="art-67"></a>
 
@@ -1883,9 +1903,13 @@ Les listes de signatures demandant le référendum doivent être établies par c
 
 Les dispositions relatives à l'initiative populaire et concernant la signature, l'attestation officielle et les causes de nullité, prévues aux articles 101 à 104 et 106 de la présente loi, sont applicables à la demande de référendum.
 
+##### Exclusion du retrait
+
 ###### Art. 123 <a id="art-123"></a>
 
 La demande de référendum ne peut être retirée.
+
+##### Aboutissement
 
 ###### Art. 124 <a id="art-124"></a>
 
@@ -2191,7 +2215,7 @@ Durée des mandats 30 Éligibilité 31 Domicile des élus 32 Incompatibilités d
 
 ### Chapitre 2 Élection du Grand Conseil
 
-Système électoral 43 Répartition des sièges entre les districts 44 Dépôt des listes des candidates et des candidats 45 Contenu de la liste 46 Signatures multiples 47 Retrait de signature 48 Consultation des listes 49 Apparentement 50 Candidatures multiples 51 Candidature déclinée 52 Mise au point des listes 53 Publication des listes définitives 54 Forme des bulletins électoraux 55 Manière de voter 56 Suffrages de liste 57 Suffrages multiples, suffrages en surnombre 58 Procès-verbal du scrutin 59 Répartition des sièges entre les listes 60 Désignation des élu-e-s 61 Sièges en surnombre 62 Élection tacite 63 Élection des député-e-s suppléant-e-s 1. Principe 63a 2. Désignation des député-e-s suppléant-e-s 63b 3. Renonciation 63c 4. Renvoi 63d Vacance de siège pendant la législature 64 Election complémentaire 65 Publication 66
+Système électoral 43 Répartition des sièges entre les districts 44 Dépôt des listes des candidates et des candidats 45 Contenu de la liste 46 Signatures multiples 47 Retrait de signature 48 Consultation des listes 49 Apparentement 50 Candidatures multiples 51 Candidature déclinée 52 Mise au point des listes 53 Publication des listes définitives 54 Forme des bulletins électoraux 55 Manière de voter 56 Suffrages de liste 57 Suffrages multiples, suffrages en surnombre 58 Utilisation de plusieurs bulletins 58a Procès-verbal du scrutin 59 Répartition des sièges entre les listes 60 Désignation des élu-e-s 61 Sièges en surnombre 62 Élection tacite 63 Élection des député-e-s suppléant-e-s 1. Principe 63a 2. Désignation des député-e-s suppléant-e-s 63b 3. Renonciation 63c 4. Renvoi 63d Vacance de siège pendant la législature 64 Election complémentaire 65 Publication 66
 
 ### Chapitre 3 Élection du Conseil d'Etat
 
