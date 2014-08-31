@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2014-02-15"
+version_date: "2014-09-01"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -148,7 +148,7 @@ L’office est l’autorité compétente pour l’exécution de la loi fédéral
 
 ##### Art. 17A(4) Compétences de l'office <a id="art-17a"></a>
 
-1 L'office traite, en collaboration avec les autres autorités et organismes compétents en matière de main-d'œuvre étrangère, les demandes d'autorisation de travail en application de la loi sur les étrangers, de l'ordonnance relative à l’admission, au séjour et à l’exercice d’une activité lucrative, du 24 octobre 2007, et de l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation entre, d'une part, la Confédération suisse et, d'autre part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002. 2 Le Conseil d'Etat précise les compétences respectives des différentes autorités concernées. 3 Les compétences de la commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, instituée par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992, sont réservées. 4 L'office prononce les sanctions de l'article 122, alinéas 1 et 2, de la loi sur les étrangers.
+1 L'office traite, en collaboration avec les autres autorités et organismes compétents en matière de main-d'œuvre étrangère, les demandes d'autorisation de travail en application de la loi sur les étrangers, de l'ordonnance relative à l’admission, au séjour et à l’exercice d’une activité lucrative, du 24 octobre 2007, et de l'ordonnance fédérale sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, l’Union européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002(14). 2 Le Conseil d'Etat précise les compétences respectives des différentes autorités concernées. 3 Les compétences de la commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, instituée par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992, sont réservées. 4 L'office prononce les sanctions de l'article 122, alinéas 1 et 2, de la loi sur les étrangers.
 
 ## Chapitre IV Relations du travail
 
@@ -470,3 +470,5 @@ Modifications :
 12\. n. : 14°cons., 6A, 6B, 17, 18/2, 18/3, 18/4, 22A, 26A, 34A, 34B, 48/1g; 20.09.2013 16.11.2013 n.t. : 8°cons., 11°cons., 4/2, section 2 du chap. II, 6, 12/2, 14, 15/3, 18 (note), 25, 30, 35/2, 37/2, 38B, chap. VI, 45, 46 (note), 46/1, 48/1b; a. : 37/3, 39F/2, 46/3
 
 13\. n.t. : rectification selon 7C/1, B 2 05 (1/1 phr. 1) 15.02.2014 15.02.2014
+
+14\. n.t. : rectification selon 7C/1, B 2 05 (17A/1) 01.09.2014 01.09.2014
