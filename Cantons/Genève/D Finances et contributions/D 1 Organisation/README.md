@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -11,12 +11,14 @@
 | [D 1 05](D%201%2005%20Loi%20sur%20la%20gestion%20administrative%20et%20financi%C3%A8re%20de%20l%E2%80%99Etat%20%28LGAF%29.md) | Loi sur la gestion administrative et financière de l’Etat | LGAF | 2005-08-04 | 2014-01-01 |
 | [D 1 05.04](D%201%2005.04%20R%C3%A8glement%20sur%20la%20planification%20financi%C3%A8re%20et%20le%20contr%C3%B4le%20budg%C3%A9taire%20%28RPFCB%29.md) | Règlement sur la planification financière et le contrôle budgétaire | RPFCB | 2014-08-27 | 2014-08-27 |
 | [D 1 05.06](D%201%2005.06%20R%C3%A8glement%20sur%20la%20planification%20et%20la%20gestion%20financi%C3%A8re%20des%20investissements%20%28RPGFI%29.md) | Règlement sur la planification et la gestion financière des investissements | RPGFI | 2006-11-30 | 2014-07-30 |
-| [D 1 05.12](D%201%2005.12%20R%C3%A8glement%20sur%20le%20contentieux%20p%C3%A9cuniaire%20de%20l%27administration%20cantonale%20%28RCP%C3%A9c%29.md) | Règlement sur le contentieux pécuniaire de l'administration cantonale | RCPéc | 2010-12-09 | 2014-08-27 |
+| [D 1 05.12](D%201%2005.12%20R%C3%A8glement%20sur%20le%20contentieux%20p%C3%A9cuniaire%20de%20l%27administration%20cantonale%20%28RCP%C3%A9c%29.md) | Règlement sur le contentieux pécuniaire de l'administration cantonale | RCPéc | 2010-12-09 | 2014-09-01 |
 | [D 1 05.15](D%201%2005.15%20R%C3%A8glement%20sur%20l%27%C3%A9tablissement%20des%20%C3%A9tats%20financiers%20%28REEF%29.md) | Règlement sur l'établissement des états financiers | REEF | 2010-12-23 | 2013-11-13 |
 | [D 1 05.20](D%201%2005.20%20R%C3%A8glement%20sur%20la%20tr%C3%A9sorerie%20de%20l%27Etat%20%28RTE%29.md) | Règlement sur la trésorerie de l'Etat | RTE | 2014-01-01 | 2014-01-01 |
 | [D 1 06](D%201%2006%20Loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28LFSI%29.md) | Loi sur le financement de la solidarité internationale | LFSI | 2002-07-01 | 2002-07-01 |
 | [D 1 06.01](D%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28RFSI%29.md) | Règlement d'application de la loi sur le financement de la solidarité internationale | RFSI | 2002-07-01 | 2014-06-01 |
 | [D 1 09](D%201%2009%20Loi%20sur%20la%20surveillance%20de%20l%E2%80%99Etat%20%28LSurv%29.md) | Loi sur la surveillance de l’Etat | LSurv | 2014-06-01 | 2014-06-01 |
+| [D 1 09.05](D%201%2009.05%20R%C3%A8glement%20sur%20le%20pilotage%20de%20la%20surveillance%20de%20l%27Etat%20%28RPSE%29.md) | Règlement sur le pilotage de la surveillance de l'Etat | RPSE | 2014-09-01 | 2014-09-01 |
+| [D 1 09.10](D%201%2009.10%20R%C3%A8glement%20sur%20la%20gestion%20des%20risques%20--%20D%201%2005.10%20%28RGR%29.md) | Règlement sur la gestion des risques --> D 1 05.10 | RGR | 2014-09-01 | 2014-09-01 |
 | [D 1 10.05](D%201%2010.05%20R%C3%A8glement%20sur%20le%20pilotage%20de%20la%20surveillance%20de%20l%27Etat%20--%20D%201%2009.05%20%28RPSE%29.md) | Règlement sur le pilotage de la surveillance de l'Etat --> D 1 09.05 | RPSE | 2010-12-16 | 2014-06-01 |
 | [D 1 10.10](D%201%2010.10%20R%C3%A8glement%20sur%20la%20gestion%20des%20risques%20--%20D%201%2009.10%20--%20D%201%2005.10%20%28RGR%29.md) | Règlement sur la gestion des risques --> D 1 09.10 --> D 1 05.10 | RGR | 2013-09-25 | 2014-06-01 |
 | [D 1 11](D%201%2011%20Loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28LIAF%29.md) | Loi sur les indemnités et les aides financières | LIAF | 2006-01-01 | 2014-01-01 |
