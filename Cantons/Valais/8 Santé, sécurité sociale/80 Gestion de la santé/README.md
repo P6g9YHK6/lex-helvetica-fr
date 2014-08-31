@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [800.001](800.001%20Ordonnance%20concernant%20le%20syst%C3%A8me%20d%27%C3%A9change%20d%27information%2C%20sanitaire%20%28Ordonnance%20%C2%ABInfomed%C2%BB%29.md) | Ordonnance concernant le système d'échange d'information, sanitaire | Ordonnance «Infomed» | 2013-10-01 | 2013-10-01 |
+| [800.001](800.001%20Ordonnance%20concernant%20le%20syst%C3%A8me%20d%27%C3%A9change%20d%27information%20sanitaire%20%28Ordonnance%20Infomed%29.md) | Ordonnance concernant le système d'échange d'information sanitaire | Ordonnance "Infomed" | 2013-10-01 | 2014-09-01 |
 | [800.1](800.1%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2004-01-01 | 2012-01-01 |
 | [800.10](800.10%20Loi%20sur%20les%20%C3%A9tablissements%20et%20institutions%20sanitaires%20%28LEIS%29.md) | Loi sur les établissements et institutions sanitaires | LEIS | 2004-07-16 | 2012-01-01 |
 | [800.100](800.100%20Ordonnance%20sur%20le%20R%C3%A9seau%20Sant%C3%A9%20Valais%20%28ORSV%29.md) | Ordonnance sur le Réseau Santé Valais | ORSV | 2012-01-01 | 2012-01-01 |
