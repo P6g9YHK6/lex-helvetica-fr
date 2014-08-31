@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2014-05-15"
+version_date: "2014-09-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -114,7 +114,7 @@ Contenu 1 Les plans localisés de quartier prévoient notamment :
 - c) les bâtiments destinés aux commerces, aux autres activités du secteur tertiaire et à l’artisanat répondent, par leur nombre, leur situation et leur type à un besoin d’intérêt général; Garanties
 - d) les garanties appropriées, assurant le respect des restrictions dont l’autorisation de construire est assortie, soient dûment fournies.
 
-2 Les plans techniques et financiers, notamment les normes applicables à l’état locatif ou au plan de vente et aux réserves pour entretien, doivent être préalablement agréés par le département des finances(15). Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l’objet d’un nouvel agrément. 3 Les prix et les loyers des bâtiments visés sous alinéa 1, lettres a et b, sont soumis au contrôle de l’Etat pendant une durée de 10 ans dès la date d’entrée moyenne dans les logements ou locaux, selon les modalités prévues au chapitre VI (art. 42 à 48) de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.
+2 Les plans techniques et financiers, notamment les normes applicables à l’état locatif ou au plan de vente et aux réserves pour entretien, doivent être préalablement agréés par le département de l’aménagement, du logement et de l’énergie(39). Toute modification qui intervient en cours de construction doit être signalée et faire, le cas échéant, l’objet d’un nouvel agrément. 3 Les prix et les loyers des bâtiments visés sous alinéa 1, lettres a et b, sont soumis au contrôle de l’Etat pendant une durée de 10 ans dès la date d’entrée moyenne dans les logements ou locaux, selon les modalités prévues au chapitre VI (art. 42 à 48) de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.
 
 ## Art. 5A(14) Elaboration du projet de plan localisé de quartier par le département de l’aménagement, du logement et de l’énergie (38) <a id="art-5a"></a>
 
@@ -221,3 +221,4 @@ n.t. : 5/1b, 9 (note), 12 (note)
 
 | 38. n.t. : rectification selon 7C/1, B 2 05 (3/4, 3/7, 3/8, 3/10, 4A/5, 5A (note) 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12, 7) | 15.05.2014 | 15.05.2014 |
 |---|---|---|
+| 39. n.t. : rectification selon 7C/1, B 2 05 (5/2) | 01.09.2014 | 01.09.2014 |
