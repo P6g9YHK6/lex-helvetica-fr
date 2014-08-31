@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [622.1](622.1%20Loi%20cantonale%20sur%20le%20Contr%C3%B4le%20des%20finances%20%28LCCF%29.md) | Loi cantonale sur le Contrôle des finances | LCCF | 2004-09-01 | 2014-06-01 |
+| [622.1](622.1%20Loi%20cantonale%20sur%20le%20Contr%C3%B4le%20des%20finances%20%28LCCF%29.md) | Loi cantonale sur le Contrôle des finances | LCCF | 2004-09-01 | 2014-09-01 |
