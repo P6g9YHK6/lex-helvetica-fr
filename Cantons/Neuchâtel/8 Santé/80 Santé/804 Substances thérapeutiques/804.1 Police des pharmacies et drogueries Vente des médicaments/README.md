@@ -2,12 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [804.10](804.10%20R%C3%A8glement%20sur%20les%20produits%20th%C3%A9rapeutiques%2C%20les%20pharmacies%20et%20les%20drogueries.md) | Règlement sur les produits thérapeutiques, les pharmacies et les drogueries |  | 1984-02-15 | 2013-08-01 |
-| [804.103](804.103%20Liste%20des%20m%C3%A9dicaments%20qui%20peuvent%20%C3%AAtre%20vendus%20dans%20les%20d%C3%A9p%C3%B4ts%20de%20m%C3%A9dicaments.md) | Liste des médicaments qui peuvent être vendus dans les dépôts de médicaments |  | 1984-07-04 | 1984-07-04 |
-| [804.106](804.106%20Arr%C3%AAt%C3%A9%20sur%20l%27interdiction%20de%20certains%20m%C3%A9dicaments%20amaigrissants.md) | Arrêté sur l'interdiction de certains médicaments amaigrissants |  | 1991-01-09 | 2013-08-01 |
+| [804.10](804.10%20R%C3%A8glement%20sur%20les%20produits%20th%C3%A9rapeutiques%2C%20les%20pharmacies%20et%20les%20drogueries.md) | Règlement sur les produits thérapeutiques, les pharmacies et les drogueries |  | 1984-02-15 | 2014-09-01 |
