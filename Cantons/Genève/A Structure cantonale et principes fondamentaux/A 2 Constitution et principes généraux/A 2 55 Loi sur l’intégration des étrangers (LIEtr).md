@@ -4,7 +4,7 @@ nr: "A 2 55"
 title: "Loi sur l’intégration des étrangers"
 short: "LIEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31236"
-version_date: "2013-03-04"
+version_date: "2014-09-01"
 type: "Loi"
 in_force_since: "2001-09-15"
 source_format: "pdf"
@@ -42,7 +42,7 @@ Pour mettre en œuvre la politique d’intégration dont il détermine les ligne
 
 ### Art. 3 Organisation et rattachement administratif <a id="art-3"></a>
 
-1 Le bureau est un service rattaché administrativement au secrétariat général du département chargé de l’intégration (ci-après : département). 2 Il dispose, sous la direction du délégué nommé par le Conseil d’Etat, du personnel adéquat, formé à l’interculturalité, ainsi que des moyens budgétaires et matériels nécessaires à l’accomplissement de ses diverses tâches.
+1 Le bureau est un service rattaché administrativement à l’office cantonal de la population et des migrations (3). 2 Il dispose, sous la direction du délégué nommé par le Conseil d’Etat, du personnel adéquat, formé à l’interculturalité, ainsi que des moyens budgétaires et matériels nécessaires à l’accomplissement de ses diverses tâches.
 
 ### Art. 4 Missions du bureau <a id="art-4"></a>
 
@@ -86,7 +86,7 @@ Pour mettre en œuvre la politique d’intégration dont il détermine les ligne
 
 ### Art. 10 Commission consultative <a id="art-10"></a>
 
-1 Il est constitué une commission consultative de 11 à 19 membres. 2 Ses membres sont nommés par le Conseil d’Etat pour une législature. 3 Elle est présidée par le chef du département.
+1 Il est constitué une commission consultative de 11 à 19 membres. 2 Ses membres sont nommés par le Conseil d’Etat pour une législature. 3 Elle est présidée par le chef du département chargé de l’intégration (ci‑après : département).
 
 ### Art. 11 Composition <a id="art-11"></a>
 
@@ -141,3 +141,4 @@ Modifications :
 | 1. n.t. : rectification selon 7C/1, B 2 05 (2/a, chap. II) | 11.11.2008 | 11.11.2008 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (4/2e) | 04.03.2013 | 04.03.2013 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (3/1) | 01.09.2014 | 01.09.2014 |

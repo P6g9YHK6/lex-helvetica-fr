@@ -4,7 +4,7 @@ nr: "K 1 07"
 title: "Loi sur l'Institution de maintien, d'aide et de soins à domicile"
 short: "LIMAD"
 link: "https://www.lexfind.ch/fe/de/tol/31584"
-version_date: "2014-01-01"
+version_date: "2014-09-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -160,7 +160,7 @@ Les relations entre l'institution et son personnel sont régies par la loi gén�
 
 ### Art. 23 Contrôle interne <a id="art-23"></a>
 
-La direction met en place et maintient un système de contrôle interne conforme aux normes et principes édictés par le Conseil d'Etat et par la loi sur la surveillance de la gestion administrative et financière et l'évaluation des politiques publiques, du 19 janvier 1995.
+La direction met en place et maintient un système de contrôle interne conforme aux normes et principes édictés par le Conseil d'Etat et par la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013(2).
 
 ## Chapitre VI Organe de révision et comptabilité
 
@@ -268,3 +268,4 @@ Modifications et commentaire :
 | a. ad 11 (article inexistant) | — | — |
 |---|---|---|
 | 1. n. : 32/3;n.t. :18/2k, 32/2 | 04.10.2013 | 01.01.2014 |
+| 2. n.t. : rectification selon 7C/1, B 2 05 (23) | 01.09.2014 | 01.09.2014 |
