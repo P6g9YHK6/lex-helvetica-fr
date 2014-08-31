@@ -3,8 +3,8 @@ sr: "451"
 title: "Loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20131001/fr"
-version_date: "2013-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20140901/fr"
+version_date: "2014-09-01"
 type: "Loi fédérale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LPN)[^preface-1]
 
-du 1er juillet 1966 (Etat le 1er octobre 2013)
+du 1er juillet 1966 (Etat le 1er septembre 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -79,13 +79,10 @@ Dans les limites de la compétence conférée à la Confédération par l’art.
 
 <sup>3</sup> Ce devoir existe quelle que soit l’importance de l’objet au sens de l’art. 4. Une mesure ne doit cependant pas aller au-delà de ce qu’exige la protection de l’objet et de ses environs.
 
-<sup>4</sup> Les autorités fédérales consultent les cantons concernés avant de rendre leur décision. L’Office fédéral de l’environnement (OFEV)[^art_3-2], l’Office fédéral de la culture (OFC), l’Office fédéral des routes (OFROU)[^art_3-3] et les autres autorités fédérales concernées collaborent à l’exécution de la présente loi conformément aux art. 62*a* et 62*b* de la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^art_3-4].[^art_3-5]
+<sup>4</sup> …[^art_3-2]
 
 [^art_3-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214; FF 1991 III 1137).
-[^art_3-2]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de cette mod. dans tout le texte.
-[^art_3-3]: La désignation de l’ensemble des unités administratives concernées a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
-[^art_3-4]: RS 172.010
-[^art_3-5]: Introduit par le ch. I 3 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^art_3-2]: Introduit par le ch. I 3 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221). Abrogé par l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), avec effet au 1er sept. 2014 (RO 2014 2629; FF 2013 2659).
 
 ### Catégories d’objets
 
@@ -129,11 +126,12 @@ S’agissant des paysages et des localités caractéristiques, des sites évocat
 
 #### Art. 7[^art_7-1] <a id="art-7"></a>
 
-<sup>1</sup> Si l’accomplissement d’une tâche de la Confédération incombe à la Confédération, l’OFEV ou l’OFC, ou l’OFROU, selon le domaine de compétence, détermine s’il est nécessaire qu’une expertise soit établie par la commission visée à l’art. 25, al. 1. Si le canton est compétent, c’est le service cantonal visé à l’art. 25, al. 2, qui détermine la nécessité d’une expertise.
+<sup>1</sup> Si l’accomplissement d’une tâche de la Confédération incombe à la Confédération, l’Office fédéral de l’environnement (OFEV), l’Office fédéral de la culture ou l’Office fédéral des routes, selon le domaine de compétence, détermine s’il est nécessaire qu’une expertise soit établie par la commission visée à l’art. 25, al. 1. Si le canton est compétent, c’est le service cantonal visé à l’art. 25, al. 2, qui détermine la nécessité d’une expertise.[^art_7-2]
 
 <sup>2</sup> Si l’accomplissement de la tâche de la Confédération peut altérer sensiblement un objet inscrit dans un inventaire fédéral en vertu de l’art. 5 ou soulève des questions de fond, la commission établit une expertise à l’intention de l’autorité de décision. Cette expertise indique si l’objet doit être conservé intact ou de quelle manière il doit être ménagé.
 
 [^art_7-1]: Nouvelle teneur selon le ch. I 3 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^art_7-2]: Nouvelle teneur selon l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 1er sept. 2014 (RO 2014 2629; FF 2013 2659).
 
 ### Expertise facultative
 
@@ -619,9 +617,11 @@ Les art. 18*a*, 18*c* et 18*d* s’appliquent à la protection des marais d’un
 - a. l’existence du parc est assurée à long terme au moyen de mesures appropriées;
 - b. le parc est conforme aux exigences des art. 23*f*, 23*g* ou 23*h* ainsi que des art. 23*e*, 23*i*, al. 2, et 23*l*, let. a et b.
 
-<sup>2</sup> Les organes responsables d’un parc labellisé attribuent, sur demande, un label «Produit» aux personnes et entreprises qui produisent des biens ou fournissent des services dans le parc selon les principes du développement durable.
+<sup>2</sup> Les organes responsables d’un parc labellisé attribuent, sur demande, un label «Produit» aux personnes et entreprises qui produisent des biens ou fournissent des services dans le parc selon les principes du développement durable, à des fins d’identification de ces biens et services.[^art_23j-1]
 
 <sup>3</sup> Les labels «Parc» et «Produit» sont attribués pour une durée limitée.
+
+[^art_23j-1]: Nouvelle teneur selon l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 1er sept. 2014 (RO 2014 2629; FF 2013 2659).
 
 ### Aides financières
 
@@ -732,9 +732,43 @@ Indépendamment d’une procédure pénale, celui qui porte atteinte à une curi
 
 [^art_24e-1]: Introduit par le ch. I de la LF du 19 juin 1987 (RO 1988 254; FF 1985 II 1449). Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214; FF 1991 III 1137).
 
-## Chapitre 5 Organisation et information[^chapitre_5organisation_et_information-1]
+## Chapitre 5 Exécution, organisation et information[^chapitre_5exécution_organisation_et_info-1]
 
-[^chapitre_5organisation_et_information-1]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le 1er juillet 1997 (RO 1997 1155; FF 1993 II 1337).
+[^chapitre_5exécution_organisation_et_info-1]: Nouvelle teneur selon l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 1er sept. 2014 (RO 2014 2629; FF 2013 2659).
+
+### Compétence exécutive des cantons
+
+#### Art. 24*f*[^art_24f-1] <a id="art-24f"></a>
+
+Les cantons exécutent la présente loi, dans la mesure où cette compétence n’incombe pas à la Confédération. Ils édictent les dispositions nécessaires.
+
+[^art_24f-1]: Introduit par l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 1er sept. 2014 (RO 2014 2629; FF 2013 2659).
+
+### Surveillance et coordination par la Confédération
+
+#### Art. 24*g*[^art_24g-1] <a id="art-24g"></a>
+
+<sup>1</sup> La Confédération surveille l’exécution de la présente loi.
+
+<sup>2</sup> Elle coordonne les mesures d’exécution prises par les cantons et les services fédéraux concernés.
+
+[^art_24g-1]: Introduit par l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 1er sept. 2014 (RO 2014 2629; FF 2013 2659).
+
+### Compétence exécutive de la Confédération
+
+#### Art. 24*h*[^art_24h-1] <a id="art-24h"></a>
+
+<sup>1</sup> L’autorité fédérale qui exécute une autre loi fédérale ou un traité international est, dans l’accomplissement de cette tâche, responsable également de l’application de la présente loi. Avant de rendre sa décision, elle consulte les cantons concernés. L’OFEV, l’Office fédéral de la culture, l’Office fédéral des routes et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^art_24h-2].
+
+<sup>2</sup> Si la procédure définie à l’al. 1 n’est pas adaptée à certaines tâches, le Conseil fédéral réglemente l’exécution de celles-ci par les services fédéraux concernés.
+
+<sup>3</sup> …[^art_24h-3]
+
+<sup>4</sup> Les autorités fédérales chargées de l’exécution tiennent compte des mesures des cantons pour protéger la nature et le paysage.
+
+[^art_24h-1]: Introduit par l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 1er sept. 2014 (RO 2014 2629; FF 2013 2659).
+[^art_24h-2]: RS 172.010
+[^art_24h-3]: Entre en vigueur le 12 oct. 2014 (RO 2014 2629).
 
 ### Organisation
 
