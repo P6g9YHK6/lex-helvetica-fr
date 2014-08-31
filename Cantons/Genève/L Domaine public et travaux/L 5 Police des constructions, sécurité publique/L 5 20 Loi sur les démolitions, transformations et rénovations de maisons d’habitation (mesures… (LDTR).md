@@ -4,7 +4,7 @@ nr: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 short: "LDTR"
 link: "https://www.lexfind.ch/fe/de/tol/31561"
-version_date: "2014-05-15"
+version_date: "2014-09-01"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -252,7 +252,7 @@ Lorsqu’il constate ou apprend qu’un appartement demeure vide sans motif lég
 
 #### Art. 31 Sommation <a id="art-31"></a>
 
-1 Lorsqu’à l’expiration du délai de l’article 30, deuxième phrase, le propriétaire ne rapporte pas la preuve d’un motif légitime quant au maintien d’un appartement vide, ou lorsqu’il ne donne pas suite à la demande de renseignements, le département peut lui adresser une sommation. Il l’invite à relouer dans le délai de 2 mois l’appartement vide, à un loyer raisonnable, soit au locataire de son choix, soit à une personne proposée par l’office du logement social. 2 La sommation mentionne que le refus d’y donner suite est passible, conformément à l’article 44, de l’amende administrative prévue à l’article 137 de la loi sur les constructions et les installations diverses, du 14 avril 1988, et qu’il ouvre la faculté à l’Etat de prendre des mesures prévues par l’article 32.
+1 Lorsqu’à l’expiration du délai de l’article 30, deuxième phrase, le propriétaire ne rapporte pas la preuve d’un motif légitime quant au maintien d’un appartement vide, ou lorsqu’il ne donne pas suite à la demande de renseignements, le département peut lui adresser une sommation. Il l’invite à relouer dans le délai de 2 mois l’appartement vide, à un loyer raisonnable, soit au locataire de son choix, soit à une personne proposée par l’office cantonal du logement et de la planification foncière(19). 2 La sommation mentionne que le refus d’y donner suite est passible, conformément à l’article 44, de l’amende administrative prévue à l’article 137 de la loi sur les constructions et les installations diverses, du 14 avril 1988, et qu’il ouvre la faculté à l’Etat de prendre des mesures prévues par l’article 32.
 
 #### Art. 32 Exercice du droit d’expropriation <a id="art-32"></a>
 
@@ -268,7 +268,7 @@ Le droit d’expropriation porte uniquement sur le droit d’usage de l’appart
 
 #### Art. 35 Conditions de mise à disposition <a id="art-35"></a>
 
-1 L’appartement exproprié est mis à disposition d’une personne régulièrement inscrite à l’office du logement social et désignée par ce dernier. L’attribution est faite en priorité aux familles et aux personnes à revenus modestes. Le propriétaire de l’appartement est consulté au préalable. Il est invité, à nouveau, à conclure un bail avec la personne retenue, pour une durée suffisante moyennant un loyer abordable. 2 Le bénéficiaire de l’appartement est redevable envers l’Etat d’une indemnité d’occupation des locaux, fixée par le département.
+1 L’appartement exproprié est mis à disposition d’une personne régulièrement inscrite à l’office cantonal du logement et de la planification foncière (19) et désignée par ce dernier. L’attribution est faite en priorité aux familles et aux personnes à revenus modestes. Le propriétaire de l’appartement est consulté au préalable. Il est invité, à nouveau, à conclure un bail avec la personne retenue, pour une durée suffisante moyennant un loyer abordable. 2 Le bénéficiaire de l’appartement est redevable envers l’Etat d’une indemnité d’occupation des locaux, fixée par le département.
 
 #### Art. 36 Travaux et autres frais d’expropriation <a id="art-36"></a>
 
@@ -312,7 +312,7 @@ Le département peut, à l’occasion de l’examen de toute demande d’autoris
 
 ### Art. 42 Restrictions <a id="art-42"></a>
 
-1 Les autorisations de construire prévues par l’article 1, alinéa 1, lettres a et b, de la loi sur les constructions et les installations diverses, du 14 avril 1988, ne sont pas délivrées lorsque l’exécution des travaux qu’elles concernent rend nécessaires des démolitions ou transformations interdites par la présente loi. 2 L’autorisation de démolir peut être délivrée par le département alors même que le bâtiment est encore occupé. Dans ce cas, le département informe individuellement les locataires des dispositions des alinéas 4 et 5 du présent article. 3 L’autorisation de transformer ou de changer d’affectation stipule si les travaux imposent le départ ou non de tout ou partie des locataires. Le cas échéant, le département informe individuellement les locataires des dispositions des alinéas 4 et 5 du présent article. 4 L’ouverture du chantier est subordonnée au relogement des locataires touchés par l’autorisation définitive. 5 Lorsque le revenu des locataires est modeste, l’office du logement social assiste le propriétaire, afin que les locataires soient relogés à des conditions économiques et sociales satisfaisantes.
+1 Les autorisations de construire prévues par l’article 1, alinéa 1, lettres a et b, de la loi sur les constructions et les installations diverses, du 14 avril 1988, ne sont pas délivrées lorsque l’exécution des travaux qu’elles concernent rend nécessaires des démolitions ou transformations interdites par la présente loi. 2 L’autorisation de démolir peut être délivrée par le département alors même que le bâtiment est encore occupé. Dans ce cas, le département informe individuellement les locataires des dispositions des alinéas 4 et 5 du présent article. 3 L’autorisation de transformer ou de changer d’affectation stipule si les travaux imposent le départ ou non de tout ou partie des locataires. Le cas échéant, le département informe individuellement les locataires des dispositions des alinéas 4 et 5 du présent article. 4 L’ouverture du chantier est subordonnée au relogement des locataires touchés par l’autorisation définitive. 5 Lorsque le revenu des locataires est modeste, l’office cantonal du logement et de la planification foncière (19) assiste le propriétaire, afin que les locataires soient relogés à des conditions économiques et sociales satisfaisantes.
 
 ### Art. 42A(2) Travaux ordonnés par le département <a id="art-42a"></a>
 
@@ -402,3 +402,4 @@ n.t. : 6/3 paragraphe 4; a. : 9/5b, 9/5c
 | 16. n.t. : rectification selon 7C/1, B 2 05 (38) | 15.11.2011 | 15.11.2011 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (4) | 03.09.2012 | 03.09.2012 |
 | 18. n.t. : rectification selon 7C/1, B 2 05 (4, 17/8, 29) | 15.05.2014 | 15.05.2014 |
+| 19. n.t. : rectification selon 7C/1, B 2 05 (31/1, 35/1, 42/5) | 01.09.2014 | 01.09.2014 |
