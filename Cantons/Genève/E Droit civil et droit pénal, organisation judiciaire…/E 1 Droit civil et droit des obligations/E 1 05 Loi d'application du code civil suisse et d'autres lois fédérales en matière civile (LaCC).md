@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2014-02-15"
+version_date: "2014-09-01"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -884,7 +884,7 @@ Il en est de même des relais que forme l'eau courante qui se retire insensiblem
 
 ##### Art. 145 Inscription au registre foncier <a id="art-145"></a>
 
-1 Les droits de propriété dérivant des articles 139 à 144 sont inscrits au registre foncier. Limites naturelles fluctuantes 2 Lorsque les limites d'un immeuble par rapport au domaine public font l'objet de modifications en raison des effets naturels du lac ou d'un cours d'eau, le service de la mensuration officielle doit requérir l'inscription au registre foncier de la mention « limite naturelle fluctuante » pour les parcelles concernées. Les propriétaires en sont avisés par lettre recommandée.
+1 Les droits de propriété dérivant des articles 139 à 144 sont inscrits au registre foncier. Limites naturelles fluctuantes 2 Lorsque les limites d'un immeuble par rapport au domaine public font l'objet de modifications en raison des effets naturels du lac ou d'un cours d'eau, la direction de la mensuration officielle(5) doit requérir l'inscription au registre foncier de la mention « limite naturelle fluctuante » pour les parcelles concernées. Les propriétaires en sont avisés par lettre recommandée.
 
 #### Section 8 Gages immobiliers
 
@@ -904,10 +904,10 @@ Il en est de même des relais que forme l'eau courante qui se retire insensiblem
 - b) les droits de timbre et d'enregistrement;
 - c) les droits de succession;
 - d) les créances résultant, au profit de l'Etat, des communes et des particuliers : 1° de la loi sur les routes, du 28 avril 1967 (art. 91), 2° de la loi sur le remembrement foncier urbain, du 11 juin 1965 (art. 49 à 54, 59, 105 à 108, 122 et 126), 3° de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929 (art. 21), 4° de la loi générale sur les zones de développement, du 29 juin 1957 (art. 8), 5° de la loi sur les eaux, du 5 juillet 1961 (art. 129), 6° de la loi sur les constructions et les installations diverses, du 14 avril 1988 (art. 142), 7° de la loi sur l'expropriation pour cause d'utilité publique, du 10 juin 1933 (art. 22A), 8° de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (art. 21 et 61), 9° de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82), 10° de la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979, 11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25), 12° de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6), 13° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25), 14° de la loi sur la gestion des déchets, du 20 mai 1999, 15° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003, 16° de la loi sur l'intégration des personnes handicapées, du 16 mai 2003 (art. 24);
-- e) les émoluments et débours du registre foncier et du service de la mensuration officielle;
+- e) les émoluments et débours du registre foncier et de la direction de la mensuration officielle (5);
 - f) les frais résultant des travaux d'office ordonnés par le géomètre cantonal.
 
-2 Les hypothèques prévues à l'alinéa 1, lettres a à d, prennent naissance en même temps que la créance qu'elles garantissent. Elles sont privilégiées, en concours avec les autres hypothèques légales de droit public, et priment tout autre gage immobilier. Les intérêts, les frais de réalisation et autres accessoires de la créance sont garantis au même rang que le capital. 3 Si des hypothèques légales dépassant 1 000 F naissent sans inscription au registre foncier et qu’elles ne sont pas inscrites au registre foncier dans les 4 mois à compter de l’exigibilité de la créance sur laquelle elles se fondent ou au plus tard dans les 2 ans à compter de la naissance de la créance, elles ne peuvent être opposées, après le délai d’inscription, aux tiers qui se sont fondés de bonne foi sur le registre foncier. 4 Les hypothèques prévues à l'alinéa 1, lettres e et f, prennent naissance et rang à la date de leur inscription, qui doit avoir lieu, au plus tard, 1 an après la date d'émission de la facture définitive par le registre foncier ou le service de la mensuration officielle. Les chefs des départements respectivement chargés de la surveillance administrative de l'office du registre foncier et du service de la mensuration officielle, chacun dans son domaine de compétence, en requièrent l'inscription au registre foncier. L'officier public, respectivement l'ingénieur géomètre officiel ayant fait l'avance des montants susvisés, est subrogé aux droits et obligations de l'Etat. 5 Les hypothèques légales grèvent l'immeuble à raison duquel la créance existe. En cas de pluralité d'immeubles à raison desquels la créance existe, le gage peut être collectif, pour autant que les immeubles grevés appartiennent au même propriétaire ou à des codébiteurs solidaires.
+2 Les hypothèques prévues à l'alinéa 1, lettres a à d, prennent naissance en même temps que la créance qu'elles garantissent. Elles sont privilégiées, en concours avec les autres hypothèques légales de droit public, et priment tout autre gage immobilier. Les intérêts, les frais de réalisation et autres accessoires de la créance sont garantis au même rang que le capital. 3 Si des hypothèques légales dépassant 1 000 F naissent sans inscription au registre foncier et qu’elles ne sont pas inscrites au registre foncier dans les 4 mois à compter de l’exigibilité de la créance sur laquelle elles se fondent ou au plus tard dans les 2 ans à compter de la naissance de la créance, elles ne peuvent être opposées, après le délai d’inscription, aux tiers qui se sont fondés de bonne foi sur le registre foncier. 4 Les hypothèques prévues à l'alinéa 1, lettres e et f, prennent naissance et rang à la date de leur inscription, qui doit avoir lieu, au plus tard, 1 an après la date d'émission de la facture définitive par le registre foncier ou la direction de la mensuration officielle(5). Le chef du département chargé de la surveillance administrative du registre foncier (5) et de la direction de la mensuration officielle(5) en requiert l'inscription au registre foncier. L'officier public, respectivement l'ingénieur géomètre officiel ayant fait l'avance des montants susvisés, est subrogé aux droits et obligations de l'Etat. 5 Les hypothèques légales grèvent l'immeuble à raison duquel la créance existe. En cas de pluralité d'immeubles à raison desquels la créance existe, le gage peut être collectif, pour autant que les immeubles grevés appartiennent au même propriétaire ou à des codébiteurs solidaires.
 
 ##### Sous-section 3 Assurance immobilière
 
@@ -921,7 +921,7 @@ Il en est de même des relais que forme l'eau courante qui se retire insensiblem
 
 1 Pour l'engagement du bétail, le canton forme un seul arrondissement (art. 885 CC). 2 Le registre est tenu par l'office des poursuites.
 
-### Chapitre II Registre foncier et service de la mensuration officielle
+### Chapitre II Registre foncier et direction de la mensuration officielle(5)
 
 #### Section 1 Registre foncier
 
@@ -933,7 +933,7 @@ Le territoire du canton de Genève forme un seul arrondissement du registre fonc
 
 ###### Art. 151 Organisation du registre foncier <a id="art-151"></a>
 
-1 Le département chargé de l'office du registre foncier exerce la surveillance administrative sur ledit office. 2 Le Conseil d'Etat arrête l'organisation de l'office du registre foncier et désigne les personnes autorisées à signer individuellement les extraits des registres, les décisions et attestations officielles, ainsi qu'à dresser les actes visant l'adaptation conventionnelle d'anciens droits dans la procédure d'introduction du registre foncier fédéral. 3 Le Conseil d'Etat nomme le conservateur.
+1 Le département chargé du registre foncier(5) exerce la surveillance administrative sur ledit registre (5). 2 Le Conseil d'Etat arrête l'organisation du registre foncier(5) et désigne les personnes autorisées à signer individuellement les extraits des registres, les décisions et attestations officielles, ainsi qu'à dresser les actes visant l'adaptation conventionnelle d'anciens droits dans la procédure d'introduction du registre foncier fédéral. 3 Le Conseil d'Etat nomme le conservateur.
 
 ###### Art. 152 Surveillance <a id="art-152"></a>
 
@@ -957,7 +957,7 @@ Le Conseil d'Etat détermine les modalités d'accès, en ligne, aux données du 
 
 ###### Art. 157 Publication des transactions immobilières <a id="art-157"></a>
 
-1 Les acquisitions de propriété immobilière sont publiées, dans la Feuille d'avis officielle et sur le site Internet de l'office du registre foncier, dans un délai approprié. 2 La publication porte sur :
+1 Les acquisitions de propriété immobilière sont publiées, dans la Feuille d'avis officielle et sur le site Internet du registre foncier (5), dans un délai approprié. 2 La publication porte sur :
 
 - a) le numéro de l’immeuble, sa surface, sa nature et son lieu de situation ainsi que sur la nature des bâtiments mentionnés dans l’état descriptif;
 - b) les noms et le domicile ou le siège des personnes morales qui aliènent la propriété et de celles qui l’acquièrent;
@@ -974,7 +974,7 @@ Le Conseil d'Etat détermine les modalités d'accès, en ligne, aux données du 
 
 ###### Art. 159 Communications et transactions électroniques <a id="art-159"></a>
 
-1 L'office du registre foncier est autorisé à communiquer et à conduire des transactions par voie électronique. Le Conseil d'Etat règle les modalités de communication et de transaction. A cet effet, il est habilité à faire usage de toutes les facultés réservées aux cantons par le droit fédéral. 2 Les notaires du canton sont autorisés à établir des expéditions électroniques des actes qu'ils instrumentent. Ils sont par ailleurs habilités à légaliser des signatures et à authentifier des copies de manière électronique.
+1 Le registre foncier(5) est autorisé à communiquer et à conduire des transactions par voie électronique. Le Conseil d'Etat règle les modalités de communication et de transaction. A cet effet, il est habilité à faire usage de toutes les facultés réservées aux cantons par le droit fédéral. 2 Les notaires du canton sont autorisés à établir des expéditions électroniques des actes qu'ils instrumentent. Ils sont par ailleurs habilités à légaliser des signatures et à authentifier des copies de manière électronique.
 
 ##### Sous-section 2 Introduction du feuillet fédéral
 
@@ -1012,7 +1012,7 @@ Le Conseil d'Etat détermine les modalités d'accès, en ligne, aux données du 
 
 ###### Art. 166 Epuration des droits en dehors de l'introduction du registre foncier fédéral <a id="art-166"></a>
 
-1 L’épuration d’un grand nombre de servitudes, d’annotations ou de mentions qui sont devenues caduques en tout ou en grande partie ou dont la situation est devenue incertaine (art. 976c CC) est ordonnée par le Conseil d'Etat à la demande de l'office du registre foncier. 2 Le Conseil d'Etat règle les modalités et la procédure.
+1 L’épuration d’un grand nombre de servitudes, d’annotations ou de mentions qui sont devenues caduques en tout ou en grande partie ou dont la situation est devenue incertaine (art. 976c CC) est ordonnée par le Conseil d'Etat à la demande du registre foncier(5). 2 Le Conseil d'Etat règle les modalités et la procédure.
 
 ###### Art. 167 Réunion parcellaire volontaire <a id="art-167"></a>
 
@@ -1033,17 +1033,17 @@ Le Conseil d'Etat détermine les modalités d'accès, en ligne, aux données du 
 
 1 Lors de l'inscription de mentions, le conservateur en informe les propriétaires par avis personnel. 2 Toutefois, lorsqu'une réquisition d'inscription d'une mention affecte une pluralité d'immeubles appartenant à des propriétaires différents, le conservateur peut informer ces derniers par publication dans la Feuille d'avis officielle et par affichage au pilier public de la commune de situation des immeubles.
 
-#### Section 2 Service de la mensuration officielle
+#### Section 2 Direction de la mensuration officielle (5)
 
 ##### Sous-section 1 Dispositions générales
 
-###### Art. 170(3) Service de la mensuration officielle (SEMO) <a id="art-170"></a>
+###### Art. 170(3) Direction de la mensuration officielle(5) <a id="art-170"></a>
 
-1 Le Conseil d'Etat désigne le département responsable de la gestion administrative du service de la mensuration officielle (ci-après : service). 2 Il arrête son organisation et les dispositions d'exécution relatives à ses attributions. Il en nomme le directeur qui est aussi le géomètre cantonal. 3 Le service conçoit, planifie, attribue, surveille et vérifie les travaux de mensuration officielle (au sens des art. 3 et 42, al. 2, de l’ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992) sous la haute surveillance de la Direction fédérale des mensurations cadastrales. 4 Le service coordonne les travaux de mensuration officielle en fonction des exigences de la gestion du territoire. 5 Le service établit et met à jour les produits et les prestations cartographiques liés aux données de la mensuration officielle. 6 Le service participe à l'établissement et à la mise à jour de données de références et de produits cartographiques relatifs à l'agglomération franco-valdo-genevoise. 7 Le service peut mandater des spécialistes en mensuration pour l'exécution de tout ou partie des tâches qui lui incombent. 8 Le service est l'organe responsable du cadastre des restrictions de droit public à la propriété foncière (au sens de l'art. 17, al. 2, de l'ordonnance fédérale sur le cadastre des restrictions de droit public à la propriété foncière, du 2 septembre 2009).
+1 Le Conseil d'Etat désigne le département responsable de la gestion administrative de la direction de la mensuration officielle (ci-après : la direction) (5). 2 Il arrête son organisation et les dispositions d'exécution relatives à ses attributions. Il en nomme le directeur qui est aussi le géomètre cantonal. 3 La direction(5) conçoit, planifie, attribue, surveille et vérifie les travaux de mensuration officielle (au sens des art. 3 et 42, al. 2, de l’ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992) sous la haute surveillance de la Direction fédérale des mensurations cadastrales. 4 La direction(5) coordonne les travaux de mensuration officielle en fonction des exigences de la gestion du territoire. 5 La direction(5) établit et met à jour les produits et les prestations cartographiques liés aux données de la mensuration officielle. 6 La direction(5) participe à l'établissement et à la mise à jour de données de références et de produits cartographiques relatifs à l'agglomération franco-valdo-genevoise. 7 La direction(5) peut mandater des spécialistes en mensuration pour l'exécution de tout ou partie des tâches qui lui incombent. 8 La direction(5) est l'organe responsable du cadastre des restrictions de droit public à la propriété foncière (au sens de l'art. 17, al. 2, de l'ordonnance fédérale sur le cadastre des restrictions de droit public à la propriété foncière, du 2 septembre 2009).
 
 ###### Art. 171(3) Géomètre cantonal <a id="art-171"></a>
 
-1 Le géomètre cantonal est le directeur du service au sens de l’article 42, alinéa 1, de l’ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992. Il est porteur du brevet fédéral et inscrit au registre des géomètres, au sens de l'ordonnance fédérale concernant les ingénieurs géomètres, du 21 mai 2008. 2 Le géomètre cantonal statue sur les réclamations formulées, en cas d'opérations effectuées d'office par les ingénieurs géomètres officiels, lors des enquêtes publiques portant sur les premiers relevés et sur les renouvellements de mensuration.
+1 Le géomètre cantonal est le directeur de la mensuration officielle (5) au sens de l’article 42, alinéa 1, de l’ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992. Il est porteur du brevet fédéral et inscrit au registre des géomètres, au sens de l'ordonnance fédérale concernant les ingénieurs géomètres, du 21 mai 2008. 2 Le géomètre cantonal statue sur les réclamations formulées, en cas d'opérations effectuées d'office par les ingénieurs géomètres officiels, lors des enquêtes publiques portant sur les premiers relevés et sur les renouvellements de mensuration.
 
 ###### Art. 172(3) Ingénieurs géomètres officiels <a id="art-172"></a>
 
@@ -1057,7 +1057,7 @@ Les spécialistes en mensuration peuvent effectuer toutes opérations, à l'excl
 
 ###### Art. 174(3) Tableau de mutation <a id="art-174"></a>
 
-1 Les modifications de limites de biens-fonds, des cahiers de répartition des locaux de propriété par étage ou de droits distincts et permanents figurés sur le plan du registre foncier ne peuvent être opérées que sur la base d'un dossier de mutation établi par un ingénieur géomètre officiel. 2 Sauf dans les cas prévus par les instructions fédérales, la matérialisation des points limites doit avoir eu lieu au plus tard au moment de l'enregistrement de la mutation au service. 3 La forme, le contenu et la durée de validité du tableau de mutation jusqu'à son dépôt au registre foncier sont arrêtés dans le règlement d'exécution de la loi et dans les directives techniques du service. 4 Lorsque la matérialisation ne peut avoir lieu avant l'enregistrement de la mutation au service, l'ingénieur géomètre officiel signale le fait et procède d'office à cette matérialisation dès que possible.
+1 Les modifications de limites de biens-fonds, des cahiers de répartition des locaux de propriété par étage ou de droits distincts et permanents figurés sur le plan du registre foncier ne peuvent être opérées que sur la base d'un dossier de mutation établi par un ingénieur géomètre officiel. 2 Sauf dans les cas prévus par les instructions fédérales, la matérialisation des points limites doit avoir eu lieu au plus tard au moment de l'enregistrement de la mutation à la direction(5). 3 La forme, le contenu et la durée de validité du tableau de mutation jusqu'à son dépôt au registre foncier sont arrêtés dans le règlement d'exécution de la loi et dans les directives techniques de la direction(5). 4 Lorsque la matérialisation ne peut avoir lieu avant l'enregistrement de la mutation à la direction (5), l'ingénieur géomètre officiel signale le fait et procède d'office à cette matérialisation dès que possible.
 
 ###### Art. 175(3) Mutation de projet avec abornement différé <a id="art-175"></a>
 
@@ -1066,7 +1066,7 @@ Les spécialistes en mensuration peuvent effectuer toutes opérations, à l'excl
 - a) si les lieux sont inaccessibles pour effectuer ces opérations et s'il n'est pas possible d'enlever ces obstacles sans causer des dégâts importants;
 - b) si des morcellements importants sont effectués en relation avec des constructions ou des équipements en limite de biens-fonds dont la réalisation est imminente.
 
-2 Dans les deux cas, une mention de mutation de projet avec abornement différé doit être requise auprès du registre foncier. 3 Lorsque les constructions ou les équipements ont été réalisés ou que les obstacles ont disparu, l'ingénieur géomètre officiel procède d'office à l'abornement et au levé et communique au registre foncier que la mention peut être radiée. 4 Le règlement sur le service de la mensuration officielle, du 9 juin 1997, et les directives du service précisent les conditions techniques et financières d'exécution et d'inscription au registre foncier de telles mutations.
+2 Dans les deux cas, une mention de mutation de projet avec abornement différé doit être requise auprès du registre foncier. 3 Lorsque les constructions ou les équipements ont été réalisés ou que les obstacles ont disparu, l'ingénieur géomètre officiel procède d'office à l'abornement et au levé et communique au registre foncier que la mention peut être radiée. 4 Le règlement sur la direction de la mensuration officielle (5), du 9 juin 1997, et les directives de la direction (5) précisent les conditions techniques et financières d'exécution et d'inscription au registre foncier de telles mutations.
 
 ###### Art. 176(3) Construction débordant une limite <a id="art-176"></a>
 
@@ -1078,7 +1078,7 @@ Les spécialistes en mensuration peuvent effectuer toutes opérations, à l'excl
 
 ###### Art. 178(3) Rectifications <a id="art-178"></a>
 
-Quiconque constate une erreur dans les données de la mensuration officielle en informe d'office le service.
+Quiconque constate une erreur dans les données de la mensuration officielle en informe d'office la direction (5).
 
 ###### Art. 179(3) Limites <a id="art-179"></a>
 
@@ -1086,13 +1086,13 @@ Quiconque constate une erreur dans les données de la mensuration officielle en 
 
 ###### Art. 180(3) Responsabilité <a id="art-180"></a>
 
-La responsabilité des ingénieurs géomètres officiels ainsi que de toute autre personne autorisée conformément à l'article 177 se prescrit par 10 ans dès l'enregistrement du dossier de mutation au service.
+La responsabilité des ingénieurs géomètres officiels ainsi que de toute autre personne autorisée conformément à l'article 177 se prescrit par 10 ans dès l'enregistrement du dossier de mutation à la direction(5).
 
 ###### Sous-section 3(3) Foi publique
 
 ###### Art. 181(3) Données de la mensuration officielle et du cadastre des restrictions de droit public à la propriété foncière <a id="art-181"></a>
 
-1 Les effets de l'inscription définis aux articles 971 à 974 du code civil suisse s'appliquent également aux plans et extraits de plans établis par le service ou par un ingénieur géomètre officiel conformément aux articles 950 et 970 du code civil suisse et 37 de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, à partir des données de la mensuration enregistrée dans le système d'information de la mensuration officielle. 2 Le plan du registre foncier au sens de l'article 950 du code civil suisse est établi à partir de la base de données informatique existante. 3 Le contenu du cadastre des restrictions de droit public à la propriété foncière est réputé connu en application de l'article 17 de la loi fédérale sur la géoinformation, du 5 octobre 2007.
+1 Les effets de l'inscription définis aux articles 971 à 974 du code civil suisse s'appliquent également aux plans et extraits de plans établis par la direction (5) ou par un ingénieur géomètre officiel conformément aux articles 950 et 970 du code civil suisse et 37 de l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, à partir des données de la mensuration enregistrée dans le système d'information de la mensuration officielle. 2 Le plan du registre foncier au sens de l'article 950 du code civil suisse est établi à partir de la base de données informatique existante. 3 Le contenu du cadastre des restrictions de droit public à la propriété foncière est réputé connu en application de l'article 17 de la loi fédérale sur la géoinformation, du 5 octobre 2007.
 
 ###### Sous-section 4(3) Repère de la mensuration officielle
 
@@ -1119,7 +1119,7 @@ Tout propriétaire est tenu de supporter sur son fonds les points fixes et les s
 
 ###### Art. 185(3) Accès aux immeubles <a id="art-185"></a>
 
-1 Les personnes chargées de la mensuration officielle doivent pouvoir accéder aux biens-fonds, pénétrer dans les bâtiments, déplacer temporairement ou enlever des plantes et autres objets, dans la mesure nécessaire à l'exécution de leur activité. 2 Le propriétaire, le locataire ou l'occupant est avisé préalablement lorsque la mensuration est de nature à le gêner d'une manière notable, notamment lorsqu'il est nécessaire de pénétrer dans des immeubles ou d'enlever des choses. 3 Au besoin, à la demande du service, le Ministère public requiert l'assistance de la force publique.
+1 Les personnes chargées de la mensuration officielle doivent pouvoir accéder aux biens-fonds, pénétrer dans les bâtiments, déplacer temporairement ou enlever des plantes et autres objets, dans la mesure nécessaire à l'exécution de leur activité. 2 Le propriétaire, le locataire ou l'occupant est avisé préalablement lorsque la mensuration est de nature à le gêner d'une manière notable, notamment lorsqu'il est nécessaire de pénétrer dans des immeubles ou d'enlever des choses. 3 Au besoin, à la demande de la direction (5), le Ministère public requiert l'assistance de la force publique.
 
 ###### [Art. 186, 187, 188, 189, 190](3)
 
@@ -1307,9 +1307,9 @@ Seuls les notaires agréés au sens de la loi sur le notariat, du 25 novembre 19
 
 #### Art. 237 Mesures <a id="art-237"></a>
 
-Dans les limites de l'article 238, le chef du département chargé de la gestion administrative du service de la mensuration peut ordonner les mesures suivantes :
+Dans les limites de l'article 238, le chef du département chargé de la gestion administrative de la direction de la mensuration officielle (5) peut ordonner les mesures suivantes :
 
-- a) le retrait du droit d'accès par connexion directe à la base de données du service de la mensuration, tel que prévu à l'article 199;
+- a) le retrait du droit d'accès par connexion directe à la base de données de la direction de la mensuration officielle (5);
 - b) l'interdiction de faire usage de données obtenues sans autorisation.
 
 #### Art. 238 Cas d'application <a id="art-238"></a>
@@ -1318,7 +1318,7 @@ Dans les limites de l'article 238, le chef du département chargé de la gestion
 
 #### Art. 239 Responsabilité civile et pénale <a id="art-239"></a>
 
-Le retrait du droit d'accès par connexion directe à la base de données du service de la mensuration, ainsi que le non-respect de l'interdiction d'usage, ne dégagent en rien la responsabilité des contrevenants pour les dommages causés à des tiers, ni ne libèrent des conséquences civiles, pénales et administratives des infractions commises.
+Le retrait du droit d'accès par connexion directe à la base de données de la direction de la mensuration officielle (5), ainsi que le non-respect de l'interdiction d'usage, ne dégagent en rien la responsabilité des contrevenants pour les dommages causés à des tiers, ni ne libèrent des conséquences civiles, pénales et administratives des infractions commises.
 
 #### Art. 240 Amendes <a id="art-240"></a>
 
@@ -1405,3 +1405,5 @@ Modifications :
 3\. n. : 251/c, 251/d; 29.11.2013 01.02.2014 n.t. : 170, 171, 172, 173, sous-section 2 de la section 2 du chap. II du titre V, 174, 175, 176, 177, 178, 179, 180, sous‑section 3 de la section 2 du chap. II du titre V, 181, sous-section 4 de la section 2 du chap. II du titre V, 182, 183, 184, sous-section 5 de la section 2 du chap. II du titre V, 185; a. : 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, sous-section 6 de la section 2 du chap. II du titre V, sous‑section 7 de la section 2 du chap. II du titre V, sous-section 8 de la section 2 du chap. II du titre V
 
 4\. n.t. : rectification selon 7C/1, B 2 05 (56/1, 229 (note), 229/1, 229/3) 15.02.2014 15.02.2014
+
+5\. n.t. : rectification selon 7C/1, B 2 05 (145/2, 147/1e, 147/4, chap. II du titre V, 151/1, 151/2, 157/1, 159/1, 166/1, section II du chap. II du titre V, 170 (note), 170/1, 170/3, 01.09.2014 01.09.2014 170/4, 170/5, 170/6, 170/7, 170/8, 171/1, 174/2, 174/3, 174/4, 175/4, 178, 180, 181/1, 185/3, 237 phr. 1, 237/a, 239)

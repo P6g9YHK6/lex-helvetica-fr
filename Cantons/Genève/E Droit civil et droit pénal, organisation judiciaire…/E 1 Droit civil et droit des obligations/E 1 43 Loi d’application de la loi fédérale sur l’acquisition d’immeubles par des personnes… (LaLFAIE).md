@@ -4,7 +4,7 @@ nr: "E 1 43"
 title: "Loi d’application de la loi fédérale sur l’acquisition d’immeubles par des personnes à l’étranger"
 short: "LaLFAIE"
 link: "https://www.lexfind.ch/fe/de/tol/31556"
-version_date: "2012-09-15"
+version_date: "2014-09-01"
 type: "Loi"
 in_force_since: "1997-12-06"
 source_format: "pdf"
@@ -44,7 +44,7 @@ Principe En application des articles 3, alinéa 2, et 9 de la loi fédérale, pe
 
 L’acquisition par une personne à l’étranger d’un immeuble comprenant des logements d’utilité publique au sens de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, en particulier de l’article 16, peut être autorisée aux conditions suivantes :
 
-- a) existence d’une situation de pénurie de logements dans le canton de Genève, reconnue par l’office du logement social;
+- a) existence d’une situation de pénurie de logements dans le canton de Genève, reconnue par l’office cantonal du logement et de la planification foncière (9);
 - b) l’acquisition ne peut porter que sur : 1° un terrain destiné à la construction de logements d’utilité publique; 2° un immeuble en construction;(2) 3° un immeuble de construction récente, ou qui fait l’objet d’une rénovation lourde, soit un immeuble de 5 ans au plus à partir de la date d’entrée moyenne des locataires. (2)
 
 #### Art. 4 Charges <a id="art-4"></a>
@@ -219,3 +219,4 @@ a. : 2/b, section 2 du chap. II, 5-7
 | 6. n.t. : 9 | 26.09.2010 | 01.01.2011 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (10/1) | 01.01.2011 | 01.01.2011 |
 | 8. n.t. : 15/1b, 15/1f | 29.06.2012 | 15.09.2012 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (3/a) | 01.09.2014 | 01.09.2014 |
