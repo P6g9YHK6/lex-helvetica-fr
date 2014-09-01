@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -34,8 +34,6 @@
 | [B 5 16](B%205%2016%20Loi%20sur%20la%20suspension%20des%20augmentations%20annuelles%20dues%20aux%20membres%20du%20personnel%20de%20l%27Etat%20%28LSAMPE%29.md) | Loi sur la suspension des augmentations annuelles dues aux membres du personnel de l'Etat | LSAMPE | 2009-08-25 | 2014-01-01 |
 | [B 5 20](B%205%2020%20Loi%20sur%20la%20rente-pont%20AVS%20%28LRP%29.md) | Loi sur la rente-pont AVS | LRP | 2000-01-01 | 2014-04-01 |
 | [B 5 22](B%205%2022%20Loi%20instituant%20la%20Caisse%20de%20pr%C3%A9voyance%20de%20l%27Etat%20de%20Gen%C3%A8ve%20%28LCPEG%29.md) | Loi instituant la Caisse de prévoyance de l'Etat de Genève | LCPEG | 2013-03-23 | 2014-02-01 |
-| [B 5 22.01](B%205%2022.01%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20la%20Caisse%20de%20pr%C3%A9voyance%20de%20l%27Etat%20de%20Gen%C3%A8ve%20%28RCPEG%29.md) | Règlement général de la Caisse de prévoyance de l'Etat de Genève | RCPEG | 2013-03-23 | 2013-03-23 |
-| [B 5 22.03](B%205%2022.03%20R%C3%A8glement%20%C3%A9lectoral%20de%20la%20Caisse%20de%20pr%C3%A9voyance%20de%20l%27Etat%20de%20Gen%C3%A8ve%20%28RECPEG%29.md) | Règlement électoral de la Caisse de prévoyance de l'Etat de Genève | RECPEG | 2013-03-23 | 2013-03-23 |
 | [B 5 22.05](B%205%2022.05%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99article%2023%20de%20la%20loi%20instituant%20la%20Caisse%20de%20pr%C3%A9voyance%E2%80%A6%20%28RCPEG-23%29.md) | Règlement d’application de l’article 23 de la loi instituant la Caisse de prévoyance de l’Etat de Genève | RCPEG-23 | 2014-01-01 | 2014-07-30 |
 | [B 5 30](B%205%2030%20Loi%20concernant%20l%E2%80%99adaptation%20au%20co%C3%BBt%20de%20la%20vie%20des%20pensions%20servies%20aux%20retrait%C3%A9s%20et%20pensionn%C3%A9s%E2%80%A6%20%28LACVP%29.md) | Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance | LACVP | 1994-06-25 | 2014-05-15 |
 | [B 5 33](B%205%2033%20Loi%20sur%20la%20Caisse%20de%20pr%C3%A9voyance%20des%20fonctionnaires%20de%20police%20et%20de%20la%20prison%20%28LCPFP%29.md) | Loi sur la Caisse de prévoyance des fonctionnaires de police et de la prison | LCPFP | 2014-01-01 | 2014-01-01 |
