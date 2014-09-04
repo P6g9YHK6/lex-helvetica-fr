@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,6 +10,5 @@
 |---|---|---|---|---|
 | [811.100](811.100%20Ordonnance%20sur%20l%27exercice%20des%20professions%20de%20la%20sant%C3%A9%20et%20leur%20surveillance%20%28OEx%29.md) | Ordonnance sur l'exercice des professions de la santé et leur surveillance | OEx | 2009-07-01 | 2014-01-01 |
 | [811.110](811.110%20Arr%C3%AAt%C3%A9%20concernant%20les%20attributions%20des%20m%C3%A9decins%20de%20district.md) | Arrêté concernant les attributions des médecins de district |  | 2014-09-05 | 2014-09-05 |
-| [811.12](811.12%20Arr%C3%AAt%C3%A9%20concernant%20les%20attributions%20des%20m%C3%A9decins%20de%20di%20strict.md) | Arrêté concernant les attributions des médecins de di strict |  | 1968-01-09 | 1968-01-09 |
 | [811.200](811.200%20Ordonnance%20sur%20les%20activit%C3%A9s%20de%20sant%C3%A9%20publique%20d%C3%A9l%C3%A9gu%C3%A9es%20par%20l%27Etat.md) | Ordonnance sur les activités de santé publique déléguées par l'Etat |  | 2009-07-01 | 2012-07-01 |
 | [811.900](811.900%20R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directrices%20et%20directeurs%20cantonaux%20de%20la%20sant%C3%A9%20%28CDS%29%E2%80%A6.md) | Règlement de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) concernant les émoluments pour l'examen intercantonal des ostéopathes |  | 2014-04-10 | 2014-04-10 |
