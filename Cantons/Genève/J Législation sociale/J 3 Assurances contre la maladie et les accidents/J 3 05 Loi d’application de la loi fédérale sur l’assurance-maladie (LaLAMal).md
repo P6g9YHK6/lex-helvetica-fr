@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2012-12-08"
+version_date: "2014-09-06"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -224,7 +224,7 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 
 ### Art. 21 Limites de revenu <a id="art-21"></a>
 
-1 Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les limites fixées par le Conseil d’Etat.(10) 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. (13) 3 Le droit aux subsides s’étend au conjoint, au partenaire enregistré et aux enfants à charge de l’ayant droit. Une personne assumant une charge légale est assimilée à un couple. (16) 4 Le Conseil d’Etat peut prévoir des limites de revenus permettant aux assurés n’ayant pas droit aux subsides en application de l’alinéa 1 de bénéficier de subsides pour réduire la prime de leurs enfants à charge.(18)
+1 Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les limites fixées par le Conseil d’Etat.(10) 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005. (29) 3 Le droit aux subsides s’étend au conjoint, au partenaire enregistré et aux enfants à charge de l’ayant droit. Une personne assumant une charge légale est assimilée à un couple. (16) 4 Le Conseil d’Etat peut prévoir des limites de revenus permettant aux assurés n’ayant pas droit aux subsides en application de l’alinéa 1 de bénéficier de subsides pour réduire la prime de leurs enfants à charge.(18)
 
 ### Art. 22 Montant des subsides <a id="art-22"></a>
 
@@ -327,9 +327,9 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 
 #### Art. 40 Membres <a id="art-40"></a>
 
-1 Le tribunal comprend :
+1 Le tribunal comprend : (24)
 
-- a) un président et 1 à 3 suppléants qui sont choisis parmi les juges et les juges suppléants de la chambre des assurances sociales de la Cour de justice; (24)
+- a) un président et 1 à 3 suppléants qui sont choisis parmi les juges et les juges suppléants de la chambre des assurances sociales de la Cour de justice;
 - b) 3 représentants de la Caisse nationale suisse d’assurance en cas d’accidents (SUVA);
 - c) 3 représentants des assureurs-maladie;
 - d) 3 représentants des médecins;
@@ -473,3 +473,4 @@ n.t. : section 5 du chap. III, 10, 11, 31; a. : 23A/5
 
 | 28. n. : 40/1s, 40/1t, 40/1u; n.t. : 39/1 | 12.10.2012 | 08.12.2012 |
 |---|---|---|
+| 29. n.t. : 21/2 | 05.06.2014 | 06.09.2014 |
