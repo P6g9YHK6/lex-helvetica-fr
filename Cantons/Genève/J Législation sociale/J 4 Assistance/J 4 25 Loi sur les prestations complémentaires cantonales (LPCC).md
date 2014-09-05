@@ -4,13 +4,13 @@ nr: "J 4 25"
 title: "Loi sur les prestations complémentaires cantonales"
 short: "LPCC"
 link: "https://www.lexfind.ch/fe/de/tol/31908"
-version_date: "2012-11-01"
+version_date: "2014-09-06"
 type: "Loi"
 in_force_since: "2012-11-01"
 source_format: "pdf"
 ---
 
-# Loi sur les prestations complémentaires cantonales(48) (b) (LPCC)
+# Loi sur les prestations complémentaires cantonales(b) (LPCC)
 
 Tableau historique
 
@@ -52,7 +52,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - c) ou qui ont droit à des prestations complémentaires fédérales sans être au bénéfice d’une rente de l’assurance-vieillesse et survivants ou de l’assurance-invalidité;
 - d) et qui répondent aux autres conditions de la présente loi. (35)
 
-2 Le requérant suisse, le requérant ressortissant de l'un des Etats membres de l'Association européenne de libre-échange ou de l'Union européenne, auquel l'Accord sur la libre circulation des personnes, conclu entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, (ci-après : ALCP) s'applique, doit avoir été domicilié en Suisse ou sur le territoire d'un Etat membre de l'Association européenne de libre-échange ou de l'Union européenne auquel l'ALCP s'applique et y avoir résidé effectivement 5 ans durant les 7 années précédant la demande prévue à l'article 10.(43) 3 Le requérant étranger, le réfugié ou l’apatride doit avoir été domicilié dans le canton de Genève et y avoir résidé effectivement, sans interruption, durant les 10 années précédant la demande prévue à l’article 10.(36) 4 Les personnes qui ont choisi au moment de la retraite un capital de prévoyance professionnelle en lieu et place d’une rente et qui l’ont consacré à un autre but que celui de la prévoyance ne peuvent bénéficier des prestations accordées en application de la présente loi. 5 Les caisses de retraite sont tenues d’informer leurs membres de ces dispositions en temps utile. 6 Peuvent également bénéficier des prestations, les personnes qui, après avoir effectivement résidé dans le canton de Genève, ont été placées hors du canton par l’autorité compétente, lorsqu’il est établi que le placement dans le canton était inapproprié.
+2 Le requérant suisse, le requérant ressortissant de l'un des Etats membres de l'Association européenne de libre-échange ou de l'Union européenne, auquel l'accord entre la Confédération suisse, d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes, du 21 juin 1999 (ci-après : ALCP), s'applique, doit avoir été domicilié en Suisse ou sur le territoire d'un Etat membre de l'Association européenne de libre-échange ou de l'Union européenne auquel l'ALCP s'applique et y avoir résidé effectivement 5 ans durant les 7 années précédant la demande prévue à l'article 10.(43) 3 Le requérant étranger, le réfugié ou l’apatride doit avoir été domicilié dans le canton de Genève et y avoir résidé effectivement, sans interruption, durant les 10 années précédant la demande prévue à l’article 10.(36) 4 Les personnes qui ont choisi au moment de la retraite un capital de prévoyance professionnelle en lieu et place d’une rente et qui l’ont consacré à un autre but que celui de la prévoyance ne peuvent bénéficier des prestations accordées en application de la présente loi. 5 Les caisses de retraite sont tenues d’informer leurs membres de ces dispositions en temps utile. 6 Peuvent également bénéficier des prestations, les personnes qui, après avoir effectivement résidé dans le canton de Genève, ont été placées hors du canton par l’autorité compétente, lorsqu’il est établi que le placement dans le canton était inapproprié.
 
 #### Art. 2A(43) Bénéficiaires vivant dans un home <a id="art-2a"></a>
 
@@ -71,7 +71,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - b) à 50% de ce montant s’il s’agit d’un orphelin; (44)
 - c) de 100% à 175% de ce montant s’il s’agit d’un invalide, en fonction de son degré d’invalidité et, cas échéant, de la situation de son conjoint ou de son partenaire enregistré;
 - d) à 50% de ce montant pour le 1 er et le 2e enfant à charge;
-- e) à 33% de ce montant pour les 3 e et 4 e enfants;
+- e) à 33% de ce montant pour les 3 e et 4e enfants;
 - f) à 16,5% de ce montant à partir du 5 e enfant et pour les suivants.(36)
 
 3 Le Conseil d’Etat indexe par règlement le revenu minimum cantonal d’aide sociale au taux décidé par le Conseil fédéral pour les prestations complémentaires fédérales. Il en est de même pour les autres montants en francs énumérés dans la présente loi. 4 Les bénéficiaires du revenu minimum cantonal d’aide sociale ont droit au remboursement des frais de maladie et d’invalidité dans les limites définies par la législation fédérale, mais seulement jusqu’à concurrence du solde non remboursé au titre des prestations complémentaires fédérales.(36) 5 Le Conseil d'Etat est autorisé à mettre les bénéficiaires du revenu minimal cantonal d'aide sociale au bénéfice du remboursement d'autres frais de maladie ou d'invalidité que ceux reconnus au sens de la législation fédérale, tels que des frais de lunettes médicales ou de pédicure.(41)
@@ -309,7 +309,7 @@ Les modalités de révision du montant de la prestation complémentaire annuelle
 
 #### Art. 37 Service(45) <a id="art-37"></a>
 
-1 Le service(45) est l'organe d'exécution de la présente loi. (40) 2 Il reçoit et examine les demandes. Il fixe et verse les prestations. 3 Il procède à l’information la plus large possible auprès des intéressés.
+1 Le service(45) est l'organe d'exécution de la présente loi. (40) 2 Il reçoit et examine les demandes. Il fixe et verse les prestations. 3 Il procède à l’information la plus large possible auprès des intéressés. 4 Il est rattaché au dispositif du revenu déterminant unifié, selon la loi sur le revenu déterminant unifié, du 19 mai 2005. (49)
 
 #### Art. 38 Décisions du service(45) <a id="art-38"></a>
 
@@ -486,3 +486,5 @@ a. ad 81 : (autre date d’entrée en vigueur) 25.10.1968 01.01.1970
 48\. n. : titre II, (d. : chap. I-III du titre II >> chap. II-IV du titre II) chap. I du titre II, titre IIA, 36A, 36B, 36C, 36D, 36E, 36F, 36G, 36H, 36I, ( d. : titre IV-VI >> chap. II-IV du 11.02.2011 01.11.2012 titre III) chap. I du titre III, (d. : 38/3 >> 38/4) 38/3, 39B; n.t. : intitulé de la loi, 1, 1A, 2 (note), titre III, 38/4; a. : titre II
 
 b. changement de la référence de la loi (anc. J 7 15) 01.11.2012 01.11.2012
+
+49\. n. : 37/4 05.06.2014 06.09.2014
