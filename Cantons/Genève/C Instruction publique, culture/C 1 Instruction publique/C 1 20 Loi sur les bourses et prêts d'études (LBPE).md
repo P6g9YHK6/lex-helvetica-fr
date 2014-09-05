@@ -4,7 +4,7 @@ nr: "C 1 20"
 title: "Loi sur les bourses et prêts d'études"
 short: "LBPE"
 link: "https://www.lexfind.ch/fe/de/tol/31007"
-version_date: "2014-05-15"
+version_date: "2014-09-06"
 type: "Loi"
 in_force_since: "2004-08-24"
 source_format: "pdf"
@@ -160,7 +160,7 @@ Une personne âgée de plus de 35 ans révolus au début de la formation ne peut
 
 ### Art. 18 Principe d'octroi des bourses et des prêts <a id="art-18"></a>
 
-1 Si les revenus de la personne en formation, de ses parents (père et mère), de son conjoint ou partenaire enregistré et des autres personnes qui sont tenus légalement au financement de la formation, ainsi que les prestations fournies par des tiers ne suffisent pas à couvrir les frais de formation, le canton finance, sur demande, les besoins reconnus par le biais de bourses ou de prêts. 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005. 3 Les revenus des parents sont pris en compte partiellement lorsque la personne en formation a atteint l'âge de 25 ans révolus et a achevé une première formation ou si la personne en formation a exercé une activité lucrative à plein temps pendant 4 ans. La part des revenus des parents est déterminée dans le règlement d'application édicté par le Conseil d'Etat (ci‑après : règlement). 4 Si l’un des parents est tenu de verser à la personne en formation une pension alimentaire fixée par décision judiciaire, aucun budget n’est établi pour le parent débiteur. (1) 5 L'assistance apportée à des proches faisant ménage commun avec la personne en formation est considérée comme une activité lucrative. (1)
+1 Si les revenus de la personne en formation, de ses parents (père et mère), de son conjoint ou partenaire enregistré et des autres personnes qui sont tenus légalement au financement de la formation, ainsi que les prestations fournies par des tiers ne suffisent pas à couvrir les frais de formation, le canton finance, sur demande, les besoins reconnus par le biais de bourses ou de prêts. 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005. (5) 3 Les revenus des parents sont pris en compte partiellement lorsque la personne en formation a atteint l'âge de 25 ans révolus et a achevé une première formation ou si la personne en formation a exercé une activité lucrative à plein temps pendant 4 ans. La part des revenus des parents est déterminée dans le règlement d'application édicté par le Conseil d'Etat (ci‑après : règlement). 4 Si l’un des parents est tenu de verser à la personne en formation une pension alimentaire fixée par décision judiciaire, aucun budget n’est établi pour le parent débiteur. (1) 5 L'assistance apportée à des proches faisant ménage commun avec la personne en formation est considérée comme une activité lucrative. (1)
 
 ### Art. 19 Principes de calcul des aides financières <a id="art-19"></a>
 
@@ -268,3 +268,4 @@ n.t. : 11/1b 1°, 11/2c, 12/1c, 20/1b
 |---|---|---|
 | 3. n.t. : rectification selon 7C/1, B 2 05 (28/3, 29/3) | 09.09.2013 | 09.09.2013 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (6) | 15.05.2014 | 15.05.2014 |
+| 5. n.t. : 18/2 | 05.06.2014 | 06.09.2014 |
