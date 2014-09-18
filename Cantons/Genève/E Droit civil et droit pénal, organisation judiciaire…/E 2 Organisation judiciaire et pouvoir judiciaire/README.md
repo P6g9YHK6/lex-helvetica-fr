@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [E 2 05.06](E%202%2005.06%20R%C3%A8glement%20relatif%20aux%20m%C3%A9diateurs%20p%C3%A9naux%20et%20civils%20%28RM%C3%A9d%29.md) | Règlement relatif aux médiateurs pénaux et civils | RMéd | 2005-01-01 | 2014-03-01 |
 | [E 2 05.07](E%202%2005.07%20R%C3%A8glement%20fixant%20le%20nombre%20des%20juges%20assesseurs%20%C3%A0%20%C3%A9lire%20au%20Tribunal%20administratif%20de%20premi%C3%A8re%E2%80%A6%20%28RNTAPI%29.md) | Règlement fixant le nombre des juges assesseurs à élire au Tribunal administratif de première instance | RNTAPI | 2006-01-01 | 2013-08-28 |
 | [E 2 05.08](E%202%2005.08%20R%C3%A8glement%20relatif%20aux%20juges%20assesseurs%20et%20aux%20juges%20suppl%C3%A9ants%20du%20Tribunal%20de%20protection%E2%80%A6%20%28RJTPAE%29.md) | Règlement relatif aux juges assesseurs et aux juges suppléants du Tribunal de protection de l'adulte et de l'enfant | RJTPAE | 2013-01-01 | 2013-01-01 |
+| [E 2 05.10](E%202%2005.10%20R%C3%A8glement%20de%20fonctionnement%20de%20la%20commission%20de%20gestion%20du%20pouvoir%20judiciaire%20de%20la%20R%C3%A9publique%E2%80%A6%20%28RCGPJ%29.md) | Règlement de fonctionnement de la commission de gestion du pouvoir judiciaire de la République et canton de Genève | RCGPJ | 2014-09-19 | 2014-09-19 |
 | [E 2 05.20](E%202%2005.20%20R%C3%A8glement%20de%20fonctionnement%20du%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20%28RFCSM%29.md) | Règlement de fonctionnement du conseil supérieur de la magistrature | RFCSM | 2011-04-12 | 2013-12-17 |
 | [E 2 05.40](E%202%2005.40%20R%C3%A8glement%20du%20Minist%C3%A8re%20public%20%28RMinPub%29.md) | Règlement du Ministère public | RMinPub | 2014-08-22 | 2014-08-22 |
 | [E 2 05.41](E%202%2005.41%20R%C3%A8glement%20du%20Tribunal%20civil%20%28RTC%29.md) | Règlement du Tribunal civil | RTC | 2014-08-22 | 2014-08-22 |
