@@ -20,7 +20,7 @@
 | [131.219](131.219%20Constitution%20du%20canton%20de%20Fribourg.md) | Constitution du canton de Fribourg, du 16 mai 2004 |  | 2005-01-01 | 2010-06-08 ([fga/2005/51](https://fedlex.data.admin.ch/eli/fga/2005/51)) |
 | [131.221](131.221%20Constitution%20du%20canton%20de%20Soleure.md) | Constitution du canton de Soleure, du 8 juin 1986 |  | 1988-01-01 | 2013-09-23 |
 | [131.222.1](131.222.1%20Constitution%20du%20canton%20de%20B%C3%A2le-Ville.md) | Constitution du canton de Bâle-Ville, du 23 mars 2005 |  | 2006-07-13 | 2006-07-13 ([fga/2006/614](https://fedlex.data.admin.ch/eli/fga/2006/614)) |
-| [131.222.2](131.222.2%20Constitution%20du%20canton%20de%20B%C3%A2le-Campagne.md) | Constitution du canton de Bâle-Campagne, du 17 mai 1984 |  | 1987-01-01 | 2013-09-23 |
+| [131.222.2](131.222.2%20Constitution%20du%20canton%20de%20B%C3%A2le-Campagne.md) | Constitution du canton de Bâle-Campagne, du 17 mai 1984 |  | 1987-01-01 | 2014-09-24 |
 | [131.223](131.223%20Constitution%20du%20canton%20de%20Schaffhouse.md) | Constitution du canton de Schaffhouse, du 17 juin 2002 |  | 2003-01-01 | 2011-03-02 |
 | [131.224.1](131.224.1%20Constitution%20du%20canton%20d%27Appenzell%20%28Rh.-Ext.%29.md) | Constitution du canton d'Appenzell (Rh.-Ext.), du 30 avril  1995 |  | 1996-05-01 | 2011-09-29 ([fga/1996/1_1021_965_841](https://fedlex.data.admin.ch/eli/fga/1996/1_1021_965_841)) |
 | [131.224.2](131.224.2%20Constitution%20du%20canton%20d%27Appenzell%20Rhodes-Int%C3%A9rieures.md) | Constitution du canton d'Appenzell Rhodes-Intérieures, du 24 novembre 1872 |  | 1873-04-27 | 2013-03-11 |
