@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [E 2 05.45](E%202%2005.45%20R%C3%A8glement%20du%20Tribunal%20des%20mineurs%20%28RTMin%29.md) | Règlement du Tribunal des mineurs | RTMin | 2014-08-22 | 2014-08-22 |
 | [E 2 05.46](E%202%2005.46%20R%C3%A8glement%20du%20Tribunal%20administratif%20de%20premi%C3%A8re%20instance%20%28RTAPI%29.md) | Règlement du Tribunal administratif de première instance | RTAPI | 2014-08-22 | 2014-08-22 |
 | [E 2 05.47](E%202%2005.47%20R%C3%A8glement%20de%20la%20Cour%20de%20justice%20%28RCJ%29.md) | Règlement de la Cour de justice | RCJ | 2014-08-22 | 2014-08-22 |
+| [E 2 05.48](E%202%2005.48%20R%C3%A8glement%20de%20la%20Cour%20d%E2%80%99appel%20du%20pouvoir%20judiciaire%20%28RCAPJ%29.md) | Règlement de la Cour d’appel du pouvoir judiciaire | RCAPJ | 2014-09-26 | 2014-09-26 |
 | [E 2 20.03](E%202%2020.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99%C3%A9lection%20de%20certains%20membres%20du%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20%28REMCSM%29.md) | Règlement relatif à l’élection de certains membres du conseil supérieur de la magistrature | REMCSM | 1998-06-27 | 2011-01-01 |
 | [E 2 40](E%202%2040%20Loi%20concernant%20le%20traitement%20et%20la%20retraite%20des%20magistrats%20du%20pouvoir%20judiciaire%20%28LTRPJ%29.md) | Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire | LTRPJ | 2003-01-01 | 2014-06-01 |
 | [E 2 40.03](E%202%2040.03%20R%C3%A8glement%20concernant%20les%20indemnit%C3%A9s%20allou%C3%A9es%20%C3%A0%20divers%20magistrats%20du%20pouvoir%20judiciaire%E2%80%A6%20%28RIPJ%29.md) | Règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, aux membres du Tribunal arbitral, aux membres du conseil supérieur de la magistrature et aux conciliateurs du Tribunal des prud'hommes | RIPJ | 2003-08-01 | 2013-11-11 |
