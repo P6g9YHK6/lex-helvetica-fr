@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2014-05-15"
+version_date: "2014-10-01"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -157,24 +157,11 @@ Lorsqu’une personne ivre ou droguée cause du scandale sur la voie publique, e
 - a) il existe des indices sérieux qu’une infraction pourrait être commise;
 - b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
 
-2 Lors de l’observation, la police peut avoir recours à des enregistrements audio ou vidéo ou à d’autres moyens techniques. 3 Au-delà de 30 jours, l’autorisation du procureur de permanence est requise pour que l’observation se poursuive.
+2 (67) 3 Au-delà de 30 jours, l’autorisation du procureur de permanence est requise pour que l’observation se poursuive.
 
-#### Art. 21B(64) Recherches préventives secrètes <a id="art-21b"></a>
+#### Art. 21B(67) <a id="art-21b"></a>
 
-Afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut engager un de ses membres, dont l’identité et la fonction ne sont pas décelables, au cours d’interventions brèves et sans utilisation d’une identité d’emprunt, aux conditions suivantes :
-
-- a) il existe des indices sérieux qu’une infraction pourrait être commise;
-- b) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
-
-#### Art. 22(64) Enquête sous couverture <a id="art-22"></a>
-
-1 Avant l’ouverture d’une instruction pénale et afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut mener des enquêtes sous couverture aux conditions suivantes :
-
-- a) il existe des indices sérieux qu’une infraction pourrait être commise;
-- b) la gravité ou la particularité de l’infraction considérée le justifie;
-- c) d’autres mesures d’enquête n’ont pas abouti, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles.
-
-2 Seul un membre de la police peut procéder à des actes d’enquête sous couverture. 3 Le chef de la police peut doter l’agent infiltré d’une identité d’emprunt. 4 La mise en œuvre d’actes d’enquête sous couverture est soumise à l’autorisation du chef du département. 5 L’article 151 du code de procédure pénale suisse, du 5 octobre 2007, s’applique par analogie.
+#### Art. 22(67) <a id="art-22"></a>
 
 ### Section 2(54) Mesures d’éloignement
 
@@ -551,3 +538,4 @@ n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49; n.t. : 28
 | 64. n. : 21A, 21B, 22 | 21.02.2013 | 20.04.2013 |
 | 65. n.t. : rectification selon 7C/1, B 2 05 (25A/1) | 09.09.2013 | 09.09.2013 |
 | 66. n.t. : rectification selon 7C/1, B 2 05 (1, 3/1e) | 15.05.2014 | 15.05.2014 |
+| 67. a. : 21A/2, 21B, 22 (Arrêt TF 1C_518/2013) | 01.10.2014 | 01.10.2014 |
