@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [933.0](933.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20produits%20de%20construction%20%28LPCo%29.md) | Loi fédérale du 21 mars 2014 sur les produits de construction (LPCo) | LPCo | 2014-10-01 | 2014-10-01 ([RO 2014 2867](https://fedlex.data.admin.ch/eli/oc/2014/495)) |
-| [933.01](933.01%20Ordonnance%20sur%20les%20produits%20de%20construction%20%28OPCo%29.md) | Ordonnance du 27 novembre 2000 sur les produits de construction (OPCo) | OPCo | 2001-01-01 | 2010-07-01 ([RO 2010 2631](https://fedlex.data.admin.ch/eli/oc/2010/350)) |
+| [933.01](933.01%20Ordonnance%20sur%20les%20produits%20de%20construction%20%28OPCo%29.md) | Ordonnance du 27 août 2014 sur les produits de construction (OPCo) | OPCo | 2014-10-01 | 2014-10-01 ([RO 2014 2887](https://fedlex.data.admin.ch/eli/oc/2014/496)) |
