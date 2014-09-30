@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -16,8 +16,7 @@
 | [414.110.03](414.110.03%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20de%20la%20formation%20des%20adultes%20dans%20le%20Canton%20de%20Neuch%C3%A2tel.md) | Arrêté relatif au subventionnement de la formation des adultes dans le Canton de Neuchâtel |  | 2008-01-01 | 2013-08-01 |
 | [414.110.04](414.110.04%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%E2%80%A6%20%28accord%20sur%20les%20%C3%A9coles%20professionnelles%3B%20AEPr%29.md) | Arrêté portant adhésion du canton de Neuchâtel à l’accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale | accord sur les écoles professionnelles; AEPr | 2007-08-01 | 2013-08-01 |
 | [414.110.1](414.110.1%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20des%20fili%C3%A8res%20de%20maturit%C3%A9%20professionnelle.md) | Règlement général des filières de maturité professionnelle |  | 1999-08-16 | 2013-08-01 |
-| [414.110.12](414.110.12%20R%C3%A8glement%20des%20centres%20neuch%C3%A2telois%20de%20formation%20pour%20adultes%20%28CEFNA%29.md) | Règlement des centres neuchâtelois de formation pour adultes (CEFNA) |  | 2008-10-01 | 2011-08-01 |
-| [414.110.14](414.110.14%20R%C3%A8glement%20interne%20du%20Centre%20de%20formation%20professionnelle%20neuch%C3%A2telois.md) | Règlement interne du Centre de formation professionnelle neuchâtelois |  | 2007-08-01 | 2013-08-01 |
+| [414.110.14](414.110.14%20R%C3%A8glement%20interne%20du%20Centre%20de%20formation%20professionnelle%20neuch%C3%A2telois.md) | Règlement interne du Centre de formation professionnelle neuchâtelois |  | 2007-08-01 | 2014-10-01 |
 | [414.110.14.1](414.110.14.1%20R%C3%A8glement%20concernant%20les%20fili%C3%A8res%20de%20pr%C3%A9apprentissage%20et%20de%20transition.md) | Règlement concernant les filières de préapprentissage et de transition |  | 2012-03-26 | 2013-08-01 |
 | [414.110.15](414.110.15%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20CFC%20de%20commerce%20mod%C3%A8le%20i%20%28int%C3%A9gr%C3%A9%29%20en%20%C3%A9cole%20%C3%A0%20plein%20temps.md) | Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps |  | 2005-08-01 | 2013-12-01 |
 | [414.110.15.1](414.110.15.1%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20maturit%C3%A9%20professionnelle%20CFC-MPC%20de%20commerce%20mod%C3%A8le%20i%20%28int%C3%A9gr%C3%A9%29%E2%80%A6.md) | Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle i (intégré) en école à plein temps |  | 2011-08-01 | 2014-08-18 |
