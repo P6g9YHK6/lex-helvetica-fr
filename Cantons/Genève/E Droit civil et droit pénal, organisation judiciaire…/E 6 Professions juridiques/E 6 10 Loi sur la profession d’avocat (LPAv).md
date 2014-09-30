@@ -4,7 +4,7 @@ nr: "E 6 10"
 title: "Loi sur la profession d’avocat"
 short: "LPAv"
 link: "https://www.lexfind.ch/fe/de/tol/31362"
-version_date: "2014-05-15"
+version_date: "2014-10-01"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -60,7 +60,7 @@ L’avocat nommé d’office ne peut refuser son ministère ou mettre unilatéra
 
 ### Art. 8A(3) Permanence <a id="art-8a"></a>
 
-1 A défaut de volontaires en nombre suffisant, les avocats inscrits au registre cantonal peuvent être tenus d’assurer un service de permanence, destiné à offrir aux personnes prévenues d’une infraction grave, arrêtées provisoirement par la police et qui en font la demande, la possibilité d’être assistées d’un défenseur (art. 159, 217 à 219 du code de procédure pénale suisse, du 5 octobre 2007).(8) 2 L’avocat de permanence peut se faire remplacer par un avocat stagiaire placé sous sa responsabilité. L’article 33 s’applique. (8) 3 La commission du barreau organise la permanence. Par convention, elle peut déléguer cette tâche à une ou plusieurs organisations professionnelles d'avocats ayant leur siège dans le canton de Genève; elle en conserve alors la surveillance. 4 La commission du barreau édicte par voie de directive la liste des infractions graves au sens de l’alinéa 1, après consultation du Ministère public et des organisations professionnelles d’avocats. Elle est publiée au recueil systématique de la législation genevoise.(8)
+1 A défaut de volontaires en nombre suffisant, les avocats inscrits au registre cantonal peuvent être tenus d’assurer un service de permanence, destiné à offrir aux personnes prévenues d’une infraction grave, arrêtées provisoirement par la police et qui en font la demande, la possibilité d’être assistées d’un défenseur (art. 159, 217 à 219 du code de procédure pénale suisse, du 5 octobre 2007).(8) 2 Dans le cadre de cette permanence, les avocats inscrits au registre cantonal peuvent également être tenus d’assister les personnes prévenues entendues pour la première fois par le Ministère public, le Tribunal des mesures de contrainte ou le Tribunal des mineurs, dans les situations prévues par l’article 130 du code de procédure pénale suisse, du 5 octobre 2007, et par l’article 24 de la loi fédérale sur la procédure pénale applicable aux mineurs, du 20 mars 2009.(11) 3 L’avocat de permanence peut se faire remplacer par un avocat stagiaire placé sous sa responsabilité. L’article 33 s’applique. (11) 4 La commission du barreau organise la permanence. Par convention, elle peut déléguer cette tâche à une ou plusieurs organisations professionnelles d'avocats ayant leur siège dans le canton de Genève; elle en conserve alors la surveillance.(11) 5 La commission du barreau édicte par voie de directive la liste des infractions graves au sens de l’alinéa 1, après consultation du Ministère public et des organisations professionnelles d’avocats. Elle est publiée au recueil systématique de la législation genevoise.(11)
 
 ### Art. 9 Suppléance <a id="art-9"></a>
 
@@ -134,7 +134,7 @@ En cas d’empêchement, de demande de récusation ou de récusation admise, les
 
 ### Art. 23 Avocats étrangers non membres de l’UE ou de l’AELE <a id="art-23"></a>
 
-1 Le département de la sécurité et de l’économie (11) (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise. 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
+1 Le département de la sécurité et de l’économie (12) (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise. 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
 
 ### Chapitre IV(2) Obtention du brevet d'avocat
 
@@ -194,7 +194,7 @@ Avant de requérir son inscription au registre des avocats stagiaires, la person
 
 #### Art. 30A(2) Ecole d'avocature <a id="art-30a"></a>
 
-1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté de droit de l'Université de Genève. 2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la culture et du sport (9), du département de la sécurité et de l’économie(11), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal. 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 F par semestre et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole. 4 L’Ecole d’avocature peut accorder un prêt ou une exonération de taxe, totale ou partielle, aux étudiants en situation financière particulièrement difficile qui poursuivent normalement leurs études. Le règlement d’application de la présente loi fixe les conditions et modalités d’exonération. 5 L’organisation de l'Ecole d'avocature et les modalités d’examen sont fixées par le règlement d’application de la présente loi.
+1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté de droit de l'Université de Genève. 2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la culture et du sport (9), du département de la sécurité et de l’économie(12), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal. 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 F par semestre et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole. 4 L’Ecole d’avocature peut accorder un prêt ou une exonération de taxe, totale ou partielle, aux étudiants en situation financière particulièrement difficile qui poursuivent normalement leurs études. Le règlement d’application de la présente loi fixe les conditions et modalités d’exonération. 5 L’organisation de l'Ecole d'avocature et les modalités d’examen sont fixées par le règlement d’application de la présente loi.
 
 #### Art. 31(2) Stage <a id="art-31"></a>
 
@@ -260,9 +260,9 @@ Si les parties en ont convenu ou le requièrent, les membres de la commission se
 
 ### Art. 41(8) <a id="art-41"></a>
 
-### Art. 41A(3) Garantie de l’indemnisation du défenseur de permanence <a id="art-41a"></a>
+### Art. 41A(11) Garantie de l’indemnisation du défenseur de permanence <a id="art-41a"></a>
 
-1 L’article 41 s’applique par analogie au défenseur intervenant dans le cadre de la permanence visée à l’article 8A. 2 La part de l’indemnité versée au titre des honoraires est majorée de 50%.
+L’Etat garantit à l’avocat intervenant dans le cadre de la permanence visée à l’article 8A une indemnité pour ses honoraires basée sur le tarif de l’assistance juridique majoré de 50%.
 
 ## Chapitre VI Discipline
 
@@ -422,11 +422,11 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 45\. Art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues)
 
-46\. Art. 193 (abus de la détresse)
+46\. Art. 193 (abus de la détresse) 47. Art. 195 (encouragement à la prostitution)
 
-47\. Art. 195 (encouragement à la prostitution)
+48\. Art. 221 al. 1 (incendie intentionnel)
 
-48\. Art. 221 al. 1 (incendie intentionnel) 49. Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
+49\. Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
 
 50\. Art. 223 ch. 1 al. 1 (explosion)
 
@@ -546,4 +546,9 @@ n.t. : 8A/1, 8A/2, 33/1, 34, 36, 37, 39, 40; a. : 33/2, 38, 41
 | 9. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
 | 10. n. : ch. 94 (liste des infractions) | 13.12.2012 | 01.01.2013 |
-| 11. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 15.05.2014 | 15.05.2014 |
+| 11. n. : (d. : 8A/2-4 >> 8A/3-5) 8A/2; | 28.03.2014 | 01.10.2014 |
+
+n.t. : 41A
+
+| 12. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 15.05.2014 | 15.05.2014 |
+|---|---|---|
