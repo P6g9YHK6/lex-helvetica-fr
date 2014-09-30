@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [102.1](102.1%20Loi%20sur%20le%20statut%20particulier%20du%20Jura%20bernois%20et%20sur%20la%20minorit%C3%A9%E2%80%A6%20%28Loi%20sur%20le%20statut%20particulier%2C%20LStP%29.md) | Loi sur le statut particulier du Jura bernois et sur la minorité francophone de l'arrondissement administratif de Biel/Bienne | Loi sur le statut particulier, LStP | 2006-01-01 | 2014-06-01 |
 | [102.111](102.111%20Ordonnance%20sur%20le%20statut%20particulier%20du%20Jura%20bernois%20et%20sur%20la%20minorit%C3%A9%20francophone%20du%20district%E2%80%A6.md) | Ordonnance sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue de Bienne | Ordonnance sur le statut particulier, OStP | 2006-01-01 | 2013-09-01 |
 | [102.111.2](102.111.2%20R%C3%A8glement%20du%20Conseil%20des%20affaires%20francophones%20du%20district%20bilingue%20de%20Bienne%20%28RCAF%29.md) | Règlement du Conseil des affaires francophones du district bilingue de Bienne | RCAF | 2014-10-01 | 2014-10-01 |
+| [102.111.3](102.111.3%20R%C3%A8glement%20commun%20du%20Conseil%20du%20Jura%20bernois%20et%20du%20Conseil%20des%20affaires%20francophones%E2%80%A6%20%28RcCJB-CAF%29.md) | Règlement commun du Conseil du Jura bernois et du Conseil des affaires francophones du district bilingue de Bienne | RcCJB-CAF | 2014-10-01 | 2014-10-01 |
