@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [E 2 05.08](E%202%2005.08%20R%C3%A8glement%20relatif%20aux%20juges%20assesseurs%20et%20aux%20juges%20suppl%C3%A9ants%20du%20Tribunal%20de%20protection%E2%80%A6%20%28RJTPAE%29.md) | Règlement relatif aux juges assesseurs et aux juges suppléants du Tribunal de protection de l'adulte et de l'enfant | RJTPAE | 2013-01-01 | 2013-01-01 |
 | [E 2 05.10](E%202%2005.10%20R%C3%A8glement%20de%20fonctionnement%20de%20la%20commission%20de%20gestion%20du%20pouvoir%20judiciaire%20de%20la%20R%C3%A9publique%E2%80%A6%20%28RCGPJ%29.md) | Règlement de fonctionnement de la commission de gestion du pouvoir judiciaire de la République et canton de Genève | RCGPJ | 2014-09-19 | 2014-09-19 |
 | [E 2 05.20](E%202%2005.20%20R%C3%A8glement%20de%20fonctionnement%20du%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20%28RFCSM%29.md) | Règlement de fonctionnement du conseil supérieur de la magistrature | RFCSM | 2011-04-12 | 2013-12-17 |
+| [E 2 05.30](E%202%2005.30%20R%C3%A8glement%20de%20fonctionnement%20de%20la%20conf%C3%A9rence%20des%20pr%C3%A9sidents%20de%20juridiction%20%28RCPJ%29.md) | Règlement de fonctionnement de la conférence des présidents de juridiction | RCPJ | 2014-10-07 | 2014-10-07 |
 | [E 2 05.40](E%202%2005.40%20R%C3%A8glement%20du%20Minist%C3%A8re%20public%20%28RMinPub%29.md) | Règlement du Ministère public | RMinPub | 2014-08-22 | 2014-08-22 |
 | [E 2 05.41](E%202%2005.41%20R%C3%A8glement%20du%20Tribunal%20civil%20%28RTC%29.md) | Règlement du Tribunal civil | RTC | 2014-08-22 | 2014-08-22 |
 | [E 2 05.42](E%202%2005.42%20R%C3%A8glement%20du%20Tribunal%20p%C3%A9nal%20%28RTP%C3%A9n%29.md) | Règlement du Tribunal pénal | RTPén | 2014-08-22 | 2014-08-22 |
