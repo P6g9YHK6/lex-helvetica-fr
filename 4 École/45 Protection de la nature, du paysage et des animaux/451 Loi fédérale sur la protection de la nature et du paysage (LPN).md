@@ -3,8 +3,8 @@ sr: "451"
 title: "Loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)"
 short: "LPN"
 eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20140901/fr"
-version_date: "2014-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20141012/fr"
+version_date: "2014-10-12"
 type: "Loi fédérale"
 adopted: "1966-07-01"
 in_force_since: "1967-01-01"
@@ -15,34 +15,37 @@ source_format: "doc"
 
 (LPN)[^preface-1]
 
-du 1er juillet 1966 (Etat le 1er septembre 2014)
+du 1er juillet 1966 (Etat le 12 octobre 2014)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 24sexies de la constitution[^preamble-1];[^preamble-2] vu le message du Conseil fédéral du 12 novembre 1965[^preamble-3],
+vu l’art. 78, al. 4, de la Constitution[^preamble-1], vu le Protocole de Nagoya du 29 octobre 2010 sur l’accès aux ressources génétiques et le partage juste et équitable des avantages découlant de leur utilisation relatif à la Convention sur la diversité biologique (Protocole de Nagoya)[^preamble-2], vu le message du Conseil fédéral du 12 novembre 1965[^preamble-3],[^preamble-4]
 
 arrête:
 
 [^preface-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214; FF 1991 III 1137).
-[^preamble-1]: [RS 1 3; RO 1962 783, 1988 352]. A la disp. mentionnée correspond actuellement l’art. 78 de la Cst. du 18 avril 1999 (RS 101).
-[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214; FF 1991 III 1137).
+[^preamble-1]: RS 101
+[^preamble-2]: RS 0.451.432; FF 2013 2713
 [^preamble-3]: FF 1965 III 93
+[^preamble-4]: Nouvelle teneur selon l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 12 oct. 2014 (RO 2014 2629; FF 2013 2659).
 
 ## But
 
 ### Art. 1[^art_1-1] <a id="art-1"></a>
 
-Dans les limites de la compétence conférée à la Confédération par l’art. 24sexies, al. 2 à 5, de la constitution[^art_1-2] , la présente loi a pour but:
+Dans les limites de la compétence conférée à la Confédération par l’art. 78, al. 2 à 5, de la Constitution, la présente loi a pour but:[^art_1-2]
 
 - a. de ménager et de protéger l’aspect caractéristique du paysage et des localités, les sites évocateurs du passé, les curiosités naturelles et les monuments du pays, et de promouvoir leur conservation et leur entretien;
 - b. de soutenir les cantons dans l’accomplissement de leurs tâches de protection de la nature, de protection du paysage et de conservation des monuments historiques, et d’assurer la collaboration avec eux;
 - c. de soutenir les efforts d’organisations qui œuvrent en faveur de la protection de la nature, de la protection du paysage ou de la conservation des monuments historiques;
 - d. [^art_1-3] de protéger la faune et la flore indigènes, ainsi que leur diversité biologique et leur habitat naturel;
+- dbis. [^art_1-4] d’encourager la conservation de la diversité biologique et l’utilisation durable de ses éléments par le partage juste et équitable des avantages découlant de l’utilisation des ressources génétiques;
 - e. d’encourager l’enseignement et la recherche dans les domaines de la protection de la nature, de la protection du paysage et de la conservation des monuments historiques, ainsi que la formation et le perfectionnement de spécialistes.
 
 [^art_1-1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214; FF 1991 III 1137).
-[^art_1-2]: [RS 1 3; RO 1962 783, 1988 352]. Actuellement: art. 78, al. 2 à 5 de la Cst du 18 avril 1999 (RS 101).
+[^art_1-2]: Nouvelle teneur selon l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 12 oct. 2014 (RO 2014 2629; FF 2013 2659).
 [^art_1-3]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^art_1-4]: Introduit par l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 12 oct. 2014 (RO 2014 2629; FF 2013 2659).
 
 ## Chapitre 1 Protection de la nature, protection du paysage et conservation des monuments historiques dans l’accomplissement des tâches de la Confédération[^chapitre_1protection_de_la_nature_protec-1]
 
@@ -60,7 +63,7 @@ Dans les limites de la compétence conférée à la Confédération par l’art.
 
 <sup>2</sup> Les décisions des autorités cantonales concernant les projets qui, selon toute vraisemblance, ne seront réalisés qu’avec les subventions visées à l’al. 1, let. c, sont assimilées à l’accomplissement de tâches de la Confédération.[^art_2-4]
 
-[^art_2-1]: [RS 1 3; RO 1962 783]. Actuellement: art. 78, al. 2 de la Cst du 18 avril 1999 (RS 101).
+[^art_2-1]: [RS 1 3; RO 1962 783]. Actuellement: art. 78, al. 2 de la Cst. du 18 avril 1999 (RS 101).
 [^art_2-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^art_2-3]: Nouvelle teneur selon le ch. 7 de l’app. à la LF du 30 avril 1997 sur l’entreprise de télécommunications, en vigueur depuis le 1er janv. 1998 (RO 1997 2480; FF 1996 III 1260).
 [^art_2-4]: Introduit par le ch. I 3 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
@@ -93,7 +96,7 @@ S’agissant des paysages et des localités caractéristiques, des sites évocat
 - a. les objets d’importance nationale;
 - b. les objets d’importance régionale et locale.
 
-[^art_4-1]: [RS 1 3; RO 1962 783]. Actuellement: art. 78, al. 2 de la Cst du 18 avril 1999 (RS 101).
+[^art_4-1]: [RS 1 3; RO 1962 783]. Actuellement: art. 78, al. 2 de la Cst. du 18 avril 1999 (RS 101).
 
 ### Inventaires fédéraux d’objets d’importance nationale
 
@@ -449,7 +452,7 @@ Une autorisation de l’autorité cantonale compétente est nécessaire pour ré
 <sup>3</sup> Pour des raisons inhérentes à la protection des espèces, le Conseil fédéral peut subordonner à certaines conditions, limiter ou interdire la production, la mise en circulation, l’importation, l’exportation et le transit de plantes ou de produits végétaux.[^art_20-2]
 
 [^art_20-1]: Nouvelle teneur de la phrase selon le ch. 2 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^art_20-2]: Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juillet 1997 (RO 1997 1152; FF 1995 IV 621).
+[^art_20-2]: Introduit par le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juil. 1997 (RO 1997 1152; FF 1995 IV 621).
 
 ### Végétation des rives
 
@@ -470,7 +473,7 @@ Une autorisation de l’autorité cantonale compétente est nécessaire pour ré
 
 <sup>2</sup> Elle peut autoriser la suppression de la végétation existant sur des rives dans le cas de projets qui ne peuvent être réalisés ailleurs et qui ne contreviennent pas à la législation en matière de police des eaux et de protection des eaux.[^art_22-1]
 
-<sup>3</sup> Si une autre norme juridique attribue à une autorité fédérale la compétence de décider au sujet d’un projet, l’autorisation exceptionnelle est octroyée par cette autorité. ...[^art_22-2].[^art_22-3]
+<sup>3</sup> Si une autre norme juridique attribue à une autorité fédérale la compétence de décider au sujet d’un projet, l’autorisation exceptionnelle est octroyée par cette autorité. …[^art_22-2].[^art_22-3]
 
 [^art_22-1]: Nouvelle teneur selon l’art. 75 ch. 2 de la LF du 24 janv. 1991 sur la protection des eaux, en vigueur depuis le 1er nov. 1992 (RO 1992 1860; FF 1987 II 1081).
 [^art_22-2]: Phrase abrogée par le ch. I 3 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
@@ -658,6 +661,64 @@ Le Conseil fédéral édicte des dispositions d’exécution portant sur:
 
 [^art_23m-1]: RS 454
 
+## Chapitre 3*c*[^chapitre_3c_ressources_génétiques-1] Ressources génétiques
+
+[^chapitre_3c_ressources_génétiques-1]: Introduit par l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 12 oct. 2014 (RO 2014 2629; FF 2013 2659).
+
+### Devoir de diligence
+
+#### Art. 23*n*[^art_23n-1] <a id="art-23n"></a>
+
+<sup>1</sup> Quiconque, conformément au Protocole de Nagoya, utilise des ressources génétiques ou tire directement des avantages découlant de l’utilisation de celles-ci (utilisateur) doit déployer toute la diligence requise par les circonstances afin de garantir que les conditions suivantes soient remplies:
+
+- a. l’accès aux ressources génétiques a eu lieu de manière licite;
+- b. des conditions convenues d’un commun accord ont été établies pour le partage juste et équitable de ces avantages.
+
+<sup>2</sup> Ne sont pas soumises au devoir de diligence les ressources génétiques:
+
+- a. qui proviennent d’un pays qui n’est pas Partie au Protocole de Nagoya;
+- b. qui proviennent d’un pays, qui ne s’est pas doté de réglementations internes en matière d’accès et de partage des avantages;
+- c. qui proviennent d’un territoire situé hors des limites de la juridiction nationale d’une Partie au Protocole de Nagoya;
+- d. dont l’utilisation spécifique est soumise à un instrument international spécial au sens de l’art. 4 du Protocole de Nagoya;
+- e. qui sont des ressources génétiques humaines;
+- f. qui, en tant que marchandises ou biens de consommation, ne sont pas utilisées en tant que ressources génétiques au sens du Protocole de Nagoya.
+
+<sup>3</sup> On entend par utilisation des ressources génétiques au sens de l’al. 1 les activités de recherche et de développement sur la composition génétique ou biochimique de ressources génétiques, notamment par l’application de la biotechnologie.
+
+<sup>4</sup> L’accès au sens de l’al. 1, let. a, est licite si, en vertu du Protocole de Nagoya, il est conforme aux réglementations internes en matière d’accès et de partage des avantages de la Partie au Protocole de Nagoya fournissant la ressource.
+
+<sup>5</sup> S’il n’est pas satisfait aux exigences de l’al. 1, let. a et b, l’utilisateur doit veiller à ce que celles-ci soient remplies ultérieurement ou renoncer à utiliser les ressources génétiques concernées et à tirer directement des avantages de leur utilisation. Pour les situations d’urgence, le Conseil fédéral peut prévoir que les exigences pour les ressources génétiques constituant des organismes pathogènes ou nuisibles puissent être remplies de manière différée.
+
+<sup>6</sup> Le Conseil fédéral définit les informations concernant les ressources génétiques utilisées qui doivent être consignées et transmises aux utilisateurs suivants.
+
+[^art_23n-1]: Cf. art. 25*d*.
+
+### Obligation de notifier
+
+#### Art. 23*o*[^art_23o-1] <a id="art-23o"></a>
+
+<sup>1</sup> Il y a lieu de notifier le respect du devoir de diligence à l’OFEV avant l’obtention de l’autorisation de mise sur le marché ou, lorsqu’une telle autorisation n’est pas nécessaire, avant la commercialisation de produits dont le développement repose sur l’utilisation de ressources génétiques.
+
+<sup>2</sup> Les informations liées au respect du devoir de diligence peuvent être transmises au Centre international d’information au sens de l’art. 14 du Protocole de Nagoya et aux autorités nationales compétentes des Parties au Protocole de Nagoya. Le nom de la personne qui procède à la notification, le produit à commercialiser, la ressource génétique utilisée, la date de l’accès à celle-ci ainsi que sa source sont rendus accessibles au public.
+
+<sup>3</sup> Le Conseil fédéral désigne les services chargés de contrôler le respect de l’obligation de notifier. Il peut prévoir des dérogations à cette obligation lorsque le contrôle ou le respect du devoir de diligence sont garantis d’une autre manière.
+
+[^art_23o-1]: Cf. art. 25*d*.
+
+### Connaissances traditionnelles
+
+#### Art. 23*p* <a id="art-23p"></a>
+
+Les art. 23*n* et 23*o* s’appliquent également aux connaissances traditionnelles associées aux ressources génétiques détenues par des communautés autochtones et locales, pour autant que ces connaissances traditionnelles ne soient pas déjà librement accessibles au public.
+
+### Ressources génétiques en Suisse
+
+#### Art. 23*q* <a id="art-23q"></a>
+
+<sup>1</sup> Le Conseil fédéral peut subordonner l’accès aux ressources génétiques en Suisse à une notification ou à une autorisation ainsi qu’à un contrat régissant l’utilisation des ressources génétiques et le partage des avantages qui en découlent.
+
+<sup>2</sup> La Confédération peut soutenir la conservation et l’utilisation durable des ressources génétiques.
+
 ## Chapitre 4 Dispositions pénales
 
 ### Délits
@@ -681,15 +742,18 @@ Le Conseil fédéral édicte des dispositions d’exécution portant sur:
 
 #### Art. 24*a*[^art_24a-1] <a id="art-24a"></a>
 
-Sera puni d’une amende jusqu’à 20 000 francs celui qui:[^art_24a-2]
+<sup>1</sup> Sera puni d’une amende jusqu’à 20 000 francs celui qui:[^art_24a-2]
 
 - a. nonobstant le renvoi à la présente disposition pénale, n’aura pas respecté une condition ou une charge à laquelle a été lié l’octroi d’une subvention fédérale;
 - b. [^art_24a-3] aura enfreint une disposition d’exécution édictée en vertu des art. 16, 18, 18*a*, 18*b*, 18*c*, 19, 20, 23*c*, 23*d*, et 25*a* et dont la violation a été déclarée punissable;
 - c. se sera livré sans droit à un acte soumis à une autorisation en vertu des art. 19, 22, al. 1, ou 23.
 
+<sup>2</sup> Est puni d’une amende de 100 000 francs au plus celui qui, intentionnellement, omet de fournir les informations au sens de l’art. 23*o* ou fournit des informations fausses; si le délinquant agit par négligence, il est puni d’une amende de 40 000 francs au plus. Le juge peut ordonner la publication du jugement.[^art_24a-4]
+
 [^art_24a-1]: Introduit par le ch. I de la LF du 19 juin 1987, en vigueur depuis le 1er fév. 1988 (RO 1988 254; FF 1985 II 1449).
-[^art_24a-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juillet 1997 (RO 1997 1152; FF 1995 IV 621).
-[^art_24a-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er juillet 1997 (RO 1997 1152; FF 1995 IV 621).
+[^art_24a-2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er jul. 1997 (RO 1997 1152; FF 1995 IV 621).
+[^art_24a-3]: Nouvelle teneur selon le ch. I de la LF du 21 juin 1996, en vigueur depuis le 1er jul. 1997 (RO 1997 1152; FF 1995 IV 621).
+[^art_24a-4]: Introduit par l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 12 oct. 2014 (RO 2014 2629; FF 2013 2659).
 
 ### Application aux personnes morales et aux sociétés commerciales
 
@@ -732,9 +796,9 @@ Indépendamment d’une procédure pénale, celui qui porte atteinte à une curi
 
 [^art_24e-1]: Introduit par le ch. I de la LF du 19 juin 1987 (RO 1988 254; FF 1985 II 1449). Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214; FF 1991 III 1137).
 
-## Chapitre 5 Exécution, organisation et information[^chapitre_5exécution_organisation_et_info-1]
+## Chapitre 5 Exécution, organisation et information[^chapitre_5_exécution_organisation_et_inf-1]
 
-[^chapitre_5exécution_organisation_et_info-1]: Nouvelle teneur selon l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 1er sept. 2014 (RO 2014 2629; FF 2013 2659).
+[^chapitre_5_exécution_organisation_et_inf-1]: Nouvelle teneur selon l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 1er sept. 2014 (RO 2014 2629; FF 2013 2659).
 
 ### Compétence exécutive des cantons
 
@@ -762,13 +826,12 @@ Les cantons exécutent la présente loi, dans la mesure où cette compétence n�
 
 <sup>2</sup> Si la procédure définie à l’al. 1 n’est pas adaptée à certaines tâches, le Conseil fédéral réglemente l’exécution de celles-ci par les services fédéraux concernés.
 
-<sup>3</sup> …[^art_24h-3]
+<sup>3</sup> La Confédération exécute les prescriptions relatives aux ressources génétiques (art. 23*n* à 23*q*); elle peut appeler les cantons à coopérer à l’exécution de certaines tâches.
 
 <sup>4</sup> Les autorités fédérales chargées de l’exécution tiennent compte des mesures des cantons pour protéger la nature et le paysage.
 
-[^art_24h-1]: Introduit par l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 1er sept. 2014 (RO 2014 2629; FF 2013 2659).
+[^art_24h-1]: Introduit par l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 1er sept. 2014, al. 3 en vigueur depuis le 12 oct. 2014 (RO 2014 2629; FF 2013 2659).
 [^art_24h-2]: RS 172.010
-[^art_24h-3]: Entre en vigueur le 12 oct. 2014 (RO 2014 2629).
 
 ### Organisation
 
@@ -786,9 +849,9 @@ Les cantons exécutent la présente loi, dans la mesure où cette compétence n�
 
 <sup>1</sup> La Confédération et les cantons veillent à informer et à conseiller les autorités et le public sur l’état et l’importance de la nature et du paysage.
 
-<sup>2</sup> Ils recommandent des mesures de protection et d’entretien appropriées
+<sup>2</sup> Ils recommandent des mesures de protection et d’entretien appropriées.
 
-[^art_25a-1]: Introduit par le ch. 1 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le 1er juillet 1997 (RO 1997 1155; FF 1993 II 1337).
+[^art_25a-1]: Introduit par le ch. 1 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis le 1er jul. 1997 (RO 1997 1155; FF 1993 II 1337).
 
 ## Chapitre 6 Dispositions finales[^chapitre_6dispositions_finales-1]
 
@@ -806,11 +869,19 @@ Les cantons exécutent la présente loi, dans la mesure où cette compétence n�
 
 [^art_25b-1]: Anciennement art. 25*a*. Introduit par le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er fév. 1996 (RO 1996 214; FF 1991 III 1137).
 [^art_25b-2]: RS 700
-[^art_25b-3]: [RS 1 3; RO 1962 783, 1988 352]. Actuellement: art. 78 al. 5 de la Cst du 18 avril 1999 (RS 101).
+[^art_25b-3]: [RS 1 3; RO 1962 783, 1988 352]. Actuellement: art. 78 al. 5 de la Cst. du 18 avril 1999 (RS 101).
 
 #### Art. 25*c*[^art_25c-1] <a id="art-25c"></a>
 
 [^art_25c-1]: Introduit par le ch. 2 de l’annexe à la LF du 21 mars 2003 sur le génie génétique, (RO 2003 4803; FF 2000 2283). Abrogé par le ch. 43 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+
+### Disposition transitoire relative à la modification du 21 mars 2014
+
+#### Art. 25*d*[^art_25d-1] <a id="art-25d"></a>
+
+Les art. 23*n* et 23*o* s’appliquent à des faits en lien avec un accès à des ressources génétiques qui a eu lieu après leur entrée en vigueur.
+
+[^art_25d-1]: Introduit par l’annexe à l’AF du 21 mars 2014 (Prot. de Nagoya), en vigueur depuis le 12 oct. 2014 (RO 2014 2629; FF 2013 2659).
 
 ### Entrée en vigueur
 
