@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [414.11.2](414.11.2%20R%C3%A8glement%20sur%20la%20valorisation%20des%20r%C3%A9sultats%20de%20recherche%20au%20sein%20de%20l%27Universit%C3%A9%20de%20Lausanne%E2%80%A6%20%28RVRR%29.md) | Règlement sur la valorisation des résultats de recherche au sein de l'Université de Lausanne et des Hospices cantonaux | RVRR | 2000-09-01 | 2009-03-01 |
 | [414.11.3](414.11.3%20R%C3%A8glement%20d%27application%20des%20dispositions%20financi%C3%A8res%20de%20la%20loi%20sur%20l%27Universit%C3%A9%20de%20Lausanne%20%28RFin-LUL%29.md) | Règlement d'application des dispositions financières de la loi du 6 juillet 2004 sur l'Université de Lausanne | RFin-LUL | 2005-01-01 | 2012-01-01 |
 | [414.11.4](414.11.4%20R%C3%A8glement%20sur%20l%27admission%20des%20candidats%20%C3%A9trangers%20aux%20%C3%A9tudes%20de%20m%C3%A9decine%20%C3%A0%20l%27Universit%C3%A9%E2%80%A6%20%28RCM-UL%29.md) | Règlement sur l'admission des candidats étrangers aux études de médecine à l'Université de Lausanne | RCM-UL | 2011-02-01 | 2013-08-01 |
+| [414.11.5](414.11.5%20R%C3%A8glement%20sur%20la%20construction%2C%20l%27entretien%20et%20la%20gestion%20des%20immeubles%20et%20infrastructures%20mis%E2%80%A6%20%28RCEG-UL%29.md) | Règlement sur la construction, l'entretien et la gestion des immeubles et infrastructures mis à la disposition de l'Université de Lausanne | RCEG-UL | 2014-10-17 | 2014-10-17 |
