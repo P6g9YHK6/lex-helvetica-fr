@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
+![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
 
 ## Actes
 
@@ -25,7 +25,6 @@
 | [748.127.6](748.127.6%20Ordonnance%20du%20DETEC%20sur%20l%27applicabilit%C3%A9%20des%20prescriptions%20de%20la%20CE%20dans%20le%20domaine%20de%20la%20s%C3%A9curit%C3%A9%E2%80%A6.md) | Ordonnance du DETEC du 20 novembre 2006 sur l'applicabilité des prescriptions de la CE dans le domaine de la sécurité aérienne |  | 2006-12-01 | 2006-12-01 ([RO 2006 4663](https://fedlex.data.admin.ch/eli/oc/2006/710)) |
 | [748.127.7](748.127.7%20Ordonnance%20du%20DETEC%20relative%20%C3%A0%20la%20mise%20en%20%C5%93uvre%20des%20prescriptions%20relatives%20aux%20op%C3%A9rations%20a%C3%A9riennes%E2%80%A6.md) | Ordonnance du DETEC du 17 décembre 2013 relative à la mise en uvre des prescriptions relatives aux opérations aériennes conformément au règlement (UE) n<sup>o</sup> 965/2012 |  | 2014-02-01 | 2014-02-01 ([RO 2014 181](https://fedlex.data.admin.ch/eli/oc/2014/25)) |
 | [748.127.8](748.127.8%20Ordonnance%20du%20DETEC%20relative%20aux%20temps%20de%20vol%20et%20de%20service%20et%20%C3%A0%20l%27am%C3%A9nagement%20du%20temps%20de%20travail%E2%80%A6.md) | Ordonnance du DETEC du 26 septembre 2008 relative aux temps de vol et de service et à l'aménagement du temps de travail dans le trafic aérien commercial assuré par avion (Ordonnance relative aux temps de vol et de service) |  | 2008-10-01 | 2011-04-01 ([RO 2011 1155](https://fedlex.data.admin.ch/eli/oc/2011/168)) |
-| [748.127.9](748.127.9%20Ordonnance%20du%20DETEC%20relative%20%C3%A0%20l%27exploitation%20d%27h%C3%A9licopt%C3%A8res%20pour%20le%20transport%20commercial%E2%80%A6%20%28OJAR-OPS%203%29.md) | Ordonnance du DETEC du 14 octobre 2008 relative à l'exploitation d'hélicoptères pour le transport commercial de personnes ou de marchandises (OJAR-OPS 3) | OJAR-OPS 3 | 2008-11-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [748.128](748.128%20Ordonnance%20sur%20la%20d%C3%A9limitation%20entre%20le%20trafic%20de%20lignes%20et%20les%20autres%20genres%20de%20trafic%20commercial.md) | Ordonnance du 11 août 1993 sur la délimitation entre le trafic de lignes et les autres genres de trafic commercial |  | 1993-09-01 | 1993-09-01 ([RO 1993 2417](https://fedlex.data.admin.ch/eli/oc/1993/2417_2417_2417)) |
 | [748.131.1](748.131.1%20Ordonnance%20sur%20l%27infrastructure%20a%C3%A9ronautique%20%28OSIA%29.md) | Ordonnance du 23 novembre 1994 sur l'infrastructure aéronautique (OSIA) | OSIA | 1995-01-01 | 2014-09-01 ([RO 2014 1339](https://fedlex.data.admin.ch/eli/oc/2014/286)) |
 | [748.131.121.8](748.131.121.8%20Ordonnance%20du%20DETEC%20sur%20les%20chefs%20d%27a%C3%A9rodrome%20%28Ordonnance%20sur%20les%20chefs%20d%27a%C3%A9rodrome%29.md) | Ordonnance du DETEC du 13 février 2008 sur les chefs d'aérodrome (Ordonnance sur les chefs d'aérodrome) |  | 2008-03-15 | 2011-04-01 ([RO 2011 1155](https://fedlex.data.admin.ch/eli/oc/2011/168)) |
