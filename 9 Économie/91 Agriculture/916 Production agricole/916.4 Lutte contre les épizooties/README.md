@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [916.408](916.408%20Ordonnance%20concernant%20les%20syst%C3%A8mes%20d%27information%20du%20service%20v%C3%A9t%C3%A9rinaire%20public%20%28OSIV%C3%A9t%29.md) | Ordonnance du 6 juin 2014 concernant les systèmes d'information du service vétérinaire public (OSIVét) | OSIVét | 2014-07-01 | 2014-07-01 ([RO 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
 | [916.441.22](916.441.22%20Ordonnance%20concernant%20l%E2%80%99%C3%A9limination%20des%20sous-produits%20animaux%20%28OESPA%29.md) | Ordonnance concernant l’élimination des sous-produits animaux (OESPA) | OESPA | 2011-07-01 | 2014-07-01 ([RO 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
 | [916.443.10](916.443.10%20Ordonnance%20concernant%20l%27importation%2C%20le%20transit%20et%20l%27exportation%20d%27animaux%20et%20de%20produits%E2%80%A6%20%28OITE%29.md) | Ordonnance du 18 avril 2007 concernant l'importation, le transit et l'exportation d'animaux et de produits animaux (OITE) | OITE | 2007-05-01 | 2014-08-01 ([RO 2014 2243](https://fedlex.data.admin.ch/eli/oc/2014/376)) |
+| [916.443.102](916.443.102%20Ordonnance%20de%20l%27OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20l%27influenza%E2%80%A6.md) | Ordonnance de l'OSAV du 11 novembre 2014 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire en provenance d'Allemagne |  | 2014-11-12 | 2014-11-12 ([RO 2014 3703](https://fedlex.data.admin.ch/eli/oc/2014/642)) |
 | [916.443.105](916.443.105%20Ordonnance%20de%20l%27OSAV%20relative%20%C3%A0%20des%20mesures%20de%20lutte%20contre%20l%27an%C3%A9mie%20infectieuse%20%C3%A9quine%20chez%E2%80%A6.md) | Ordonnance de l'OSAV du 13 septembre 2010 relative à des mesures de lutte contre l'anémie infectieuse équine chez les équidés provenant de Roumanie |  | 2010-10-01 | 2013-07-01 ([RO 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
 | [916.443.106](916.443.106%20Ordonnance%20du%20DFI%20sur%20le%20contr%C3%B4le%20de%20l%27importation%20et%20du%20transit%E2%80%A6%20%28Ordonnance%20sur%20les%20contr%C3%B4les%20OITE%29.md) | Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE) |  | 2007-07-01 | 2014-10-09 ([RO 2014 3191](https://fedlex.data.admin.ch/eli/oc/2014/541)) |
 | [916.443.107](916.443.107%20Ordonnance%20de%20l%E2%80%99OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20la%20propagation%20de%20la%20peste%20porcine%E2%80%A6.md) | Ordonnance de l’OSAV instituant des mesures destinées à prévenir la propagation de la peste porcine africaine présente dans certains Etats membres de l’Union européenne |  | 2014-10-22 | 2014-10-22 ([RO 2014 3355](https://fedlex.data.admin.ch/eli/oc/2014/583)) |
