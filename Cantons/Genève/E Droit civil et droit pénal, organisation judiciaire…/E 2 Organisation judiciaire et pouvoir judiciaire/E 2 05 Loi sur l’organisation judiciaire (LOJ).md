@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2014-06-14"
+version_date: "2014-11-13"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -632,7 +632,8 @@ Avant d’entrer en fonction, les médiateurs font devant le Conseil d’Etat le
 
 Le Conseil d’Etat retire l’autorisation d’exercer leur fonction aux médiateurs qui :
 
-- a) ne remplissent pas ou ne remplissent plus les conditions énumérées à l’article 67; b sont incapables de l’exercer notamment en raison de leur état de santé.
+- a) ne remplissent pas ou ne remplissent plus les conditions énumérées à l’article 67;
+- b) sont incapables de l’exercer notamment en raison de leur état de santé.
 
 #### Art. 74 Tableau <a id="art-74"></a>
 
@@ -1068,10 +1069,9 @@ La chambre constitutionnelle siège dans la composition de 5 juges.
 1 La chambre administrative siège dans la composition de 3 juges. 2 Elle siège dans la composition de 5 juges :
 
 - a) lorsqu’elle entend se prononcer sur une question de principe ou modifier la jurisprudence;
-- b) en matière de votations et d’élections;
-- c) lorsqu’elle connaît des décisions du Conseil d’Etat;
-- d) lorsqu’elle connaît des décisions du Grand Conseil;
-- e) lorsque le règlement de la juridiction le prévoit.
+- b) lorsqu’elle connaît des décisions du Conseil d’Etat; (22)
+- c) lorsqu’elle connaît des décisions du Grand Conseil; (22)
+- d) lorsque le règlement de la juridiction le prévoit. (22)
 
 ###### Art. 132 Compétence <a id="art-132"></a>
 
@@ -1251,3 +1251,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 21\. n. : (d. : sections 1-2 du chap. IV du titre VIII de la 2 e partie >> sections 2-3 du chap. IV du titre VIII de la 2 e partie) section 1 du chap. IV du titre VIII de la 2 e partie, 130A, 11.04.2014 14.06.2014
 
 130B, 143/11, 143/12; n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2
+
+22\. a. : rectification selon 216A/3a, B 1 01 (131/2b ( d. : 131/2c-e >> 131/2b-d)) 13.11.2014 13.11.2014
