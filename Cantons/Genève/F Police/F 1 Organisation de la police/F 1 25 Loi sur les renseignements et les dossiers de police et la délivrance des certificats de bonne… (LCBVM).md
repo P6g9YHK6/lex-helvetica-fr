@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2014-05-15"
+version_date: "2014-11-15"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1(2) Constitution des dossiers de police <a id="art-1"></a>
 
-Principe 1 La police organise et gère les dossiers et fichiers en rapport avec l’exécution des tâches lui incombant aux termes de l’article 3 de la loi sur la police, du 26 octobre 1957. Données personnelles 2 Les dossiers et fichiers de police peuvent comporter des données personnelles en conformité avec la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(14) 3 La police peut traiter des données personnelles sensibles et établir des profils de personnalité dans la mesure où la prévention des crimes et délits ou la répression des infractions l’imposent.(14) 4 Sur demande motivée d'une des autorités citées à l'alinéa 1, le service des dossiers fournit un rapport portant sur les affaires mentionnées dans une fiche de renseignements, indiquant notamment les suites judiciaires qui leur ont le cas échéant été données.(14)
+Principe 1 La police organise et gère les dossiers et fichiers en rapport avec l’exécution des tâches lui incombant aux termes de l’article 3 de la loi sur la police, du 26 octobre 1957. Données personnelles 2 Les dossiers et fichiers de police peuvent comporter des données personnelles en conformité avec la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(14) 3 La police peut traiter des données personnelles sensibles et établir des profils de personnalité dans la mesure où la prévention des crimes et délits ou la répression des infractions l’imposent.(14) 4 Sur demande motivée d'une des autorités citées à l'alinéa 1, le service de police compétent en matière de renseignements (27) fournit un rapport portant sur les affaires mentionnées dans une fiche de renseignements, indiquant notamment les suites judiciaires qui leur ont le cas échéant été données.(14)
 
 ### Art. 1A(2) Secret <a id="art-1a"></a>
 
@@ -56,7 +56,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 
 ### Art. 4 Communication des renseignements <a id="art-4"></a>
 
-1 Le service des dossiers est autorisé à renseigner par écrit les administrations suivantes :
+1 Le service de police compétent en matière de renseignements (27) est autorisé à renseigner par écrit les administrations suivantes :
 
 - a) le secrétariat général du Grand Conseil pour les recours en grâce;
 - b) le service des passeports et de la nationalité lors de perte de passeport;
@@ -188,3 +188,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 | 24. n.t. : rectification selon 7C/1, B 2 05 (4/1e, 4/1f, 4/1g) | 04.03.2013 | 04.03.2013 |
 | 25. n.t. : rectification selon 7C/1, B 2 05 (4/1j) | 03.06.2013 | 03.06.2013 |
 | 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 4/1d, 4/1e, 6/2) | 15.05.2014 | 15.05.2014 |
+| 27. n.t. : rectification selon 7C/1, B 2 05 (1/4, 4/1 phr. 1) | 15.11.2014 | 15.11.2014 |
