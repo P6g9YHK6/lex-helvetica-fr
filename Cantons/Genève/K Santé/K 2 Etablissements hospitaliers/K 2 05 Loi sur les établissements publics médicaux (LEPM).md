@@ -4,7 +4,7 @@ nr: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 short: "LEPM"
 link: "https://www.lexfind.ch/fe/de/tol/31598"
-version_date: "2014-11-01"
+version_date: "2014-11-15"
 type: "Loi"
 in_force_since: "2006-02-14"
 source_format: "pdf"
@@ -259,7 +259,7 @@ Les cliniques genevoises de Joli-Mont et de Montana constituent un établissemen
 - e) (39)
 - f) 2 membres désignés par le personnel, dont l’un désigné par le personnel de la clinique de Joli-Mont et l’autre par le personnel de la clinique de Montana. (17)
 
-2 Les administrateurs visés à l’alinéa 1, lettres a à e, doivent être de nationalité suisse. 3 Les administrateurs désignés par le personnel ne sont pas soumis à l’obligation d’être suisses. Ils doivent être choisis au sein du personnel ayant le droit de vote, conformément à l’alinéa 5. 4 Ils sont élus au bulletin secret par l’ensemble du personnel de chaque clinique, séparément, selon le système majoritaire appliqué à l’élection du Conseil d’Etat. 5 Ont le droit de vote pour élire ces 2 administrateurs les membres du personnel nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli sans discontinuer leur période probatoire, et qui doivent au moins la moitié de leur temps à leur fonction. 6 Les délégués du personnel perdent leur qualité d’administrateur s’ils cessent leur activité dans les services des cliniques de Joli-Mont et de Montana.
+2 Les administrateurs visés à l’alinéa 1, lettres a à d (40), doivent être de nationalité suisse. 3 Les administrateurs désignés par le personnel ne sont pas soumis à l’obligation d’être suisses. Ils doivent être choisis au sein du personnel ayant le droit de vote, conformément à l’alinéa 5. 4 Ils sont élus au bulletin secret par l’ensemble du personnel de chaque clinique, séparément, selon le système majoritaire appliqué à l’élection du Conseil d’Etat. 5 Ont le droit de vote pour élire ces 2 administrateurs les membres du personnel nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli sans discontinuer leur période probatoire, et qui doivent au moins la moitié de leur temps à leur fonction. 6 Les délégués du personnel perdent leur qualité d’administrateur s’ils cessent leur activité dans les services des cliniques de Joli-Mont et de Montana.
 
 #### Art. 35(6) Direction <a id="art-35"></a>
 
@@ -367,3 +367,4 @@ n.t. : 9/1, 9/9, 10A, 17; a. : chap. VIII, 17A-17E
 |---|---|---|
 | 38. n.t. : 7/2f 2°, 7/2f 3° | 04.10.2013 | 01.01.2014 |
 | 39. a. : 20/1f, 34/1e | 28.08.2014 | 01.11.2014 |
+| 40. n.t. : rectification selon 7C/1, B 2 05 (34/2) | 15.11.2014 | 15.11.2014 |
