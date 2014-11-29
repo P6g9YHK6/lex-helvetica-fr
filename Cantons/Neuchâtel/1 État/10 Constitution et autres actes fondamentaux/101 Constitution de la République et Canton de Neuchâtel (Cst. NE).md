@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2014-07-01"
+version_date: "2014-11-30"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -25,8 +25,6 @@ se donne la Constitution qui suit:
 ## Titre premier
 
 ### Dispositions générales
-
-#### 1er juillet 2014
 
 #### La République et Canton de Neuchâtel
 
@@ -501,11 +499,13 @@ Sont éligibles comme membres des autorités cantonales les électrices et les �
 
 ##### Récusation
 
-###### Art. 49 <a id="art-49"></a>
+###### Art. 49[^art_49-1] <a id="art-49"></a>
 
 <sup>1</sup> Les membres des autorités cantonales, de même que le personnel de l’administration cantonale, doivent se récuser lorsque sont traitées des affaires qui les concernent personnellement.
 
 <sup>2</sup> Les cas de récusation dans les procédures judiciaires ou administratives sont au surplus fixés par la loi.
+
+[^art_49-1]: Introduit par D accepté en votation populaire du 30 novembre 2014; promulgué le 19 janvier 2015 (FO 2014 N° 38) avec effet au 30 novembre 2014 
 
 ##### Immunité
 
@@ -514,6 +514,14 @@ Sont éligibles comme membres des autorités cantonales les électrices et les �
 <sup>1</sup> Les membres du Grand Conseil et du Conseil d’Etat ne peuvent être poursuivis pour les propos qu'ils tiennent devant le Grand Conseil ou l’un de ses organes.
 
 <sup>2</sup> La loi peut en outre prévoir des dispositions spéciales sur la poursuite pénale des membres du Conseil d'Etat et des tribunaux supérieurs.
+
+##### Destitution
+
+###### Art. 50a[^art_50a-1] <a id="art-50a"></a>
+
+La loi peut prévoir la destitution des membres du Conseil d'Etat et des autorités judiciaires, de même que la dissolution du Conseil d'Etat. Elle en règle la procédure et les conditions.
+
+[^art_50a-1]: Introduit par D accepté en votation populaire le 30 novembre 2014; promulgué le 19 janvier 2015 (FO 2015 N° 3) avec effet au 30 novembre 2014  
 
 ##### Devoir d’information
 
@@ -918,7 +926,7 @@ La loi fixe le nombre des districts et les énumère. Elle en définit le territ
 
 <sup>2</sup> La loi institue une péréquation financière qui atténue l’inégalité des capacités financières des communes.
 
-##### Garantie de l’autonomie des
+##### Garantie de l’autonomie des communes
 
 ###### Art. 94 <a id="art-94"></a>
 
@@ -926,7 +934,7 @@ L’autonomie des communes est garantie dans les limites de la législation cant
 
 ##### Organisation
 
-###### Art. 95 <a id="art-95"></a>
+###### Art. 95[^art_95-1] <a id="art-95"></a>
 
 <sup>1</sup> Chaque commune a un Conseil général, qui est l’autorité législative, et un Conseil communal, qui est l’autorité exécutive.
 
@@ -937,6 +945,10 @@ L’autonomie des communes est garantie dans les limites de la législation cant
 <sup>4</sup> Pour le Conseil communal, la commune décide s’il est élu par le peuple ou par le Conseil général et fixe le système électoral.
 
 <sup>5</sup> La loi détermine le corps électoral communal et règle la procédure électorale, de même que ce qui a trait à l’initiative et au référendum populaires.
+
+<sup>6</sup> La loi peut prévoir la destitution des membres du Conseil communal. Elle en règle la procédure et les conditions.
+
+[^art_95-1]: Modifié par D accepté en votation populaire du 30 novembre 2014; promulgué le 19 janvier 2015 (FO 2015 N° 3) avec effet au 30 novembre 2014 
 
 ##### Surveillance de l’Etat
 
