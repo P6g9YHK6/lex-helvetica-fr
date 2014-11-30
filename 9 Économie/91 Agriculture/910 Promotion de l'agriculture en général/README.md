@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -14,7 +14,6 @@
 | [910.124](910.124%20Ordonnance%20du%20DEFR%20sur%20les%20exigences%20minimales%20relatives%20au%20contr%C3%B4le%20des%20appellations%20d%27origine%E2%80%A6.md) | Ordonnance du DEFR du 11 juin 1999 sur les exigences minimales relatives au contrôle des appellations d'origine et des indications géographiques protégées (Ordonnance sur le contrôle des AOP et des IGP) |  | 1999-07-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [910.13](910.13%20Ordonnance%20sur%20les%20paiements%20directs%20vers%C3%A9s%20dans%20l%27agriculture%20%28Ordonnance%20sur%20les%20paiements%E2%80%A6.md) | Ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD) | OPD | 2014-01-01 | 2014-01-01 ([RO 2013 4145](https://fedlex.data.admin.ch/eli/oc/2013/765)) |
 | [910.132.81](910.132.81%20Ordonnance%20de%20l%27OFAG%20sur%20le%20coefficient%20de%20calcul%20de%20la%20contribution%20de%20transition.md) | Ordonnance de l'OFAG du 30 octobre 2014 sur le coefficient de calcul de la contribution de transition |  | 2014-12-01 | 2014-12-01 ([RO 2014 3695](https://fedlex.data.admin.ch/eli/oc/2014/638)) |
-| [910.133.2](910.133.2%20Ordonnance%20de%20l%27OFAG%20sur%20la%20gestion%20des%20exploitations%20d%27estivage.md) | Ordonnance de l'OFAG du 29 mars 2000 sur la gestion des exploitations d'estivage |  | 2000-05-01 | 2004-05-01 ([RO 2004 2087](https://fedlex.data.admin.ch/eli/oc/2004/240)) |
 | [910.15](910.15%20Ordonnance%20sur%20la%20coordination%20des%20contr%C3%B4les%20dans%20les%20exploitations%20agricoles%20%28OCCEA%29.md) | Ordonnance du 23 octobre 2013 sur la coordination des contrôles dans les exploitations agricoles (OCCEA) | OCCEA | 2014-01-01 | 2014-04-23 ([RO 2014 951](https://fedlex.data.admin.ch/eli/oc/2014/209)) |
 | [910.16](910.16%20Ordonnance%20sur%20la%20promotion%20de%20la%20qualit%C3%A9%20et%20de%20la%20durabilit%C3%A9%20dans%20le%20secteur%20agroalimentaire%20%28OQuaDu%29.md) | Ordonnance du 23 octobre 2013 sur la promotion de la qualité et de la durabilité dans le secteur agroalimentaire (OQuaDu) | OQuaDu | 2014-01-01 | 2014-01-01 ([RO 2013 3879](https://fedlex.data.admin.ch/eli/oc/2013/713)) |
 | [910.17](910.17%20Ordonnance%20sur%20les%20contributions%20%C3%A0%20des%20cultures%20particuli%C3%A8res%20dans%20la%20production%20v%C3%A9g%C3%A9tale%E2%80%A6.md) | Ordonnance du 23 octobre 2013 sur les contributions à des cultures particulières dans la production végétale et sur le supplément pour les céréales (Ordonnance sur les contributions à des cultures particulières, OCCP) | OCCP | 2014-01-01 | 2014-01-01 ([RO 2013 5477](https://fedlex.data.admin.ch/eli/oc/2013/873)) |
