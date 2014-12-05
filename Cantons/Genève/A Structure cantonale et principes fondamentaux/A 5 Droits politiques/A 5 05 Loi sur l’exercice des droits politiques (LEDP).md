@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2014-09-06"
+version_date: "2014-12-06"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -655,7 +655,7 @@ En cas d’égalité des suffrages, il est procédé à un tirage au sort public
 
 ##### Art. 100(64) Second tour <a id="art-100"></a>
 
-1 Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 3 semaines suivant le premier tour. A titre exceptionnel, si le nombre élevé de candidatures ne permet pas l’organisation du scrutin dans le délai précité, le second tour peut avoir lieu dans les 5 semaines suivant le premier tour. 2 Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou groupements qui ont participé au premier tour. La dénomination de la liste doit être identique à celle utilisée lors du premier tour ou correspondre strictement au regroupement de plusieurs listes du premier tour.
+1 Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 3 semaines suivant le premier tour. A titre exceptionnel, si le nombre élevé de candidatures ne permet pas l’organisation du scrutin dans le délai précité, le second tour peut avoir lieu dans les 5 semaines suivant le premier tour. 2 Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou groupements qui ont participé au premier tour. (65)
 
 ##### Art. 100A(53) Vacance en cours de mandat <a id="art-100a"></a>
 
@@ -912,7 +912,7 @@ Chaque liste admise à la répartition reçoit autant de sièges que le nombre �
 
 ##### Art. 164(9) Sièges non pourvus lors d’élections générales <a id="art-164"></a>
 
-1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. 2 Les candidats sont déclarés élus sans scrutin. Election complémentaire 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales. 4 Le délai de dépôt des candidatures est fixé par le règlement.
+1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. Election tacite 2 Les candidats sont déclarés élus sans scrutin. 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales. 4 Le délai de dépôt des candidatures est fixé par le règlement.
 
 ##### Art. 165 Ordre de remplacement <a id="art-165"></a>
 
@@ -1187,3 +1187,5 @@ Modifications :
 63\. n.t. : 180 11.04.2014 14.06.2014
 
 64\. n. : 24/9, (d. : 25/5 >> 25/6) 25/5, 25/7, 58/3; 06.06.2014 06.09.2014 n.t. : 19/3, 23/2c, 23/2d, 24/1b, 24/8, 25/3, 25/4, 54, 58/2, 65/1b, 66/3, 82/2b, 99, 100, 106/3, 163/2, 176/2; a. : 106/4 (d. : 106/5 >> 106/4), 163/3, 176/3 ( d. : 176/4-5 >> 176/3-4)
+
+65\. a. : 100/2 phr. 2 10.10.2014 06.12.2014
