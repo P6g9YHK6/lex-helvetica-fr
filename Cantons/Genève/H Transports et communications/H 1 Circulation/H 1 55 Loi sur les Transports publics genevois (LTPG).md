@@ -4,7 +4,7 @@ nr: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 short: "LTPG"
 link: "https://www.lexfind.ch/fe/de/tol/31083"
-version_date: "2014-01-01"
+version_date: "2014-12-06"
 type: "Loi"
 in_force_since: "2002-05-18"
 source_format: "pdf"
@@ -85,7 +85,7 @@ Les organes administratifs des TPG sont :
 
 #### Art. 11 Incompatibilité <a id="art-11"></a>
 
-1 Les membres du conseil d’administration, quel que soit leur mode de nomination, ne doivent être ni directement, ni indirectement fournisseurs des TPG. 2 Ils ne doivent pas être chargés, directement ou indirectement, de travaux pour le compte des TPG. 3 Les membres du conseil d’administration ne peuvent siéger dans un exécutif cantonal ou communal, à l’exception du membre visé à l’article 9, lettre d. (11)
+1 Les membres du conseil d’administration, quel que soit leur mode de nomination, ne doivent être ni directement, ni indirectement fournisseurs des TPG. 2 Ils ne doivent pas être chargés, directement ou indirectement, de travaux pour le compte des TPG. 3 Les membres du conseil d’administration ne peuvent siéger dans un exécutif cantonal. (13)
 
 #### Art. 12(11) Rapport aux autorités <a id="art-12"></a>
 
@@ -311,3 +311,4 @@ Modifications :
 | 10. a. : 13/4 | 02.07.2010 | 31.08.2010 |
 | 11. n. : 11/3; n.t. : 9/1b, 9/1c, 9/1d, 12 | 12.10.2012 | 08.12.2012 |
 | 12. n.t. : 28/3, 38; a. : 37/e | 04.10.2013 | 01.01.2014 |
+| 13. n.t. : 11/3 | 09.10.2014 | 06.12.2014 |
