@@ -4,7 +4,7 @@ nr: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 short: "LTPG"
 link: "https://www.lexfind.ch/fe/de/tol/31083"
-version_date: "2014-12-06"
+version_date: "2014-12-14"
 type: "Loi"
 in_force_since: "2002-05-18"
 source_format: "pdf"
@@ -85,7 +85,7 @@ Les organes administratifs des TPG sont :
 
 #### Art. 11 Incompatibilité <a id="art-11"></a>
 
-1 Les membres du conseil d’administration, quel que soit leur mode de nomination, ne doivent être ni directement, ni indirectement fournisseurs des TPG. 2 Ils ne doivent pas être chargés, directement ou indirectement, de travaux pour le compte des TPG. 3 Les membres du conseil d’administration ne peuvent siéger dans un exécutif cantonal. (13)
+1 Les membres du conseil d’administration, quel que soit leur mode de nomination, ne doivent être ni directement, ni indirectement fournisseurs des TPG. 2 Ils ne doivent pas être chargés, directement ou indirectement, de travaux pour le compte des TPG. 3 Les membres du conseil d’administration ne peuvent siéger dans un exécutif cantonal. (14)
 
 #### Art. 12(11) Rapport aux autorités <a id="art-12"></a>
 
@@ -232,11 +232,75 @@ Les publications concernant les TPG sont faites dans la Feuille officielle suiss
 - b) le rapport annuel de gestion comportant le compte de profits et pertes et le bilan;
 - c) la mise en oeuvre du contrat de prestations et la réalisation de l’offre.
 
+3 Le Grand Conseil fixe les tarifs de transport applicables aux Transports publics genevois, à l’exclusion des tarifs 1 re classe, pour l’ensemble de leur réseau, sur proposition de leur conseil d’administration. Les propositions de tarifs sont transmises au Conseil d’Etat pour qu’il se détermine et soumette les tarifs proposés au Grand Conseil sous forme d’un projet de loi, à l’exclusion des tarifs 1re classe. Ces tarifs sont les suivants :
+
+Saut de puce, 1/1 2,00 F
+
+Saut de puce, 1/2 (abonnement demi-tarif, 6 à 16 ans révolus) 1,80 F
+
+Saut de puce, AVS 1,80 F
+
+Saut de puce, AI 1,80 F
+
+Billet Tout Genève 1 heure, 1/1 3,00 F
+
+Billet Tout Genève 1 heure, 1/2 2,00 F (abonnement demi-tarif, 6 à 16 ans révolus)
+
+Billet Tout Genève 1 heure, AVS 2,00 F
+
+Billet Tout Genève 1 heure, AI 2,00 F
+
+Carte journalière Tout Genève, 1/1 10,00 F
+
+Carte journalière Tout Genève, 1/2 7,30 F (abonnement demi-tarif, 6 à 16 ans révolus)
+
+Carte journalière Tout Genève, AVS 7,30 F
+
+Carte journalière Tout Genève, AI 7,30 F
+
+Carte journalière Tout Genève, 1/1, dès 9 h 00 8,00 F
+
+Carte journalière Tout Genève, 1/2, dès 9 h 00 5,60 F (abonnement demi-tarif, 6 à 16 ans révolus)
+
+Carte journalière Tout Genève, AVS, dès 9 h 00 5,60 F
+
+Carte journalière Tout Genève, AI, dès 9 h 00 5,60 F
+
+Abonnement hebdo Tout Genève transmissible 38 F
+
+Abonnement hebdo Tout Genève, junior (6 à 25 ans révolus) 23 F
+
+Abonnement hebdo Tout Genève, AVS 23 F
+
+Abonnement hebdo Tout Genève, AI 23 F
+
+Abonnement mensuel Tout Genève, adulte 70 F
+
+Abonnement mensuel Tout Genève, junior (6 à 25 ans révolus) 45 F
+
+Abonnement mensuel Tout Genève, AVS 45 F
+
+Abonnement mensuel Tout Genève, AI 45 F
+
+Abonnement mensuel Tout Genève transmissible 100 F
+
+Abonnement annuel Tout Genève, adulte (paiement échelonné possible en 4 acomptes 500 F – frais administratifs de 10 F)
+
+Abonnement annuel Tout Genève, junior (6 à 25 ans révolus) (paiement échelonné possible en 4 acomptes 400 F – frais administratifs de 10 F)
+
+Abonnement annuel Tout Genève, AVS (paiement échelonné possible en 4 acomptes 400 F – frais administratifs de 10 F)
+
+Abonnement annuel Tout Genève, AI (paiement échelonné possible en 4 acomptes 400 F – frais administratifs de 10 F)
+
+Abonnement annuel Tout Genève transmissible 900 F(15)
+
+Modification des tarifs 4 Toute modification des tarifs de transports ou tout nouveau type de tarifs des Transports publics genevois doivent être adoptés par le Grand Conseil et fixés à l’alinéa 3. (13) 5 Les titres de transport et les facilités tarifaires des entreprises partenaires donnant accès au réseau des Transports publics genevois sont reconnus. Le Conseil d'Etat en fixe la liste par voie réglementaire.(15)
+
 ### Art. 37 Conseil d’Etat <a id="art-37"></a>
 
 Sont soumis à l’approbation du Conseil d’Etat :
 
-- a) les augmentations de tarif de transport excédant la hausse de l’indice genevois des prix à la consommation, l’indice de base étant celui du 31 décembre 1998, majoré chaque année de 0,5%;(5)
+- a) (13)
 - b) les budgets annuels de fonctionnement et d’investissement;(3)
 - c) le rapport annuel sur la réalisation de l’offre; (3)
 - d) les adaptations de la tranche budgétaire annuelle conformes au contrat de prestations; (3)
@@ -278,9 +342,9 @@ Le prix net de reprise est fixé après une expertise ordonnée par le Conseil d
 
 1 Les relations du travail restent réglées comme précédemment jusqu’à l’entrée en vigueur des dispositions d’application de l’article 19, alinéa 2, lettre n, mais au plus pour une durée de 2 ans à compter de la date de reprise des biens de la CGTE par les TPG. 2 Les nouvelles dispositions ne peuvent porter préjudice aux droits que le personnel tient de son statut actuel, ni au droit que lui confère le règlement de la caisse de pension, du 11 juin 1971.
 
-### Art. 42 Entrée en vigueur <a id="art-42"></a>
+### Art. 42(15) Entrée en vigueur <a id="art-42"></a>
 
-Le Conseil d’Etat fixe la date de l’entrée en vigueur de la présente loi.
+1 Le Conseil d’Etat fixe la date de l’entrée en vigueur de la présente loi. 2 Les modifications de la présente loi issues de l’IN 146 entrent en vigueur le 14 décembre 2014.
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -311,4 +375,6 @@ Modifications :
 | 10. a. : 13/4 | 02.07.2010 | 31.08.2010 |
 | 11. n. : 11/3; n.t. : 9/1b, 9/1c, 9/1d, 12 | 12.10.2012 | 08.12.2012 |
 | 12. n.t. : 28/3, 38; a. : 37/e | 04.10.2013 | 01.01.2014 |
-| 13. n.t. : 11/3 | 09.10.2014 | 06.12.2014 |
+| 13. n. : 36/3, 36/4; n.t. : 42; a. : 37/a | 18.05.2014 | 14.12.2014 |
+| 14. n.t. : 11/3 | 09.10.2014 | 06.12.2014 |
+| 15. n. : 36/5, n.t. : 36/3, 42 | 10.10.2014 | 14.12.2014 |
