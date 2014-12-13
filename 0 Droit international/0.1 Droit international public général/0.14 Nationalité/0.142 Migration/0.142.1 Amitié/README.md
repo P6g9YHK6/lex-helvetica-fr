@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 206](https://img.shields.io/badge/Actes-206-A3261F)
+![Actes: 207](https://img.shields.io/badge/Actes-207-A3261F)
 
 ## Domaines
 
@@ -179,6 +179,7 @@
 | [0.142.116.545](0.142.116.545%20%C3%89change%20de%20notes%20avec%20le%20Portugal%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%20%281975%29.md) | Échange de notes du 1<sup>er</sup> juillet 1975 entre la Suisse et le Portugal concernant la suppression réciproque du visa |  | 1975-08-01 | 1986-02-01 ([RO 1986 449](https://fedlex.data.admin.ch/eli/oc/1986/449_449_449)) |
 | [0.142.116.546](0.142.116.546%20%C3%89change%20de%20lettres%20avec%20le%20Portugal%20concernant%20le%20traitement%20administratif%20des%20ressortissants%E2%80%A6%20%281990%29.md) | Échange de lettres du 12 avril 1990 entre la Suisse et le Portugal concernant le traitement administratif des ressortissants d'un pays dans l'autre après une résidence régulière et ininterrompue de cinq ans |  | 1990-07-01 | 1990-07-01 ([RO 1990 1297](https://fedlex.data.admin.ch/eli/oc/1990/1297_1297_1297)) |
 | [0.142.116.547](0.142.116.547%20Accord%20avec%20le%20Portugal%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%281993%29.md) | Accord du 7 juillet 1993 entre la Suisse et le Portugal relatif à l'échange de stagiaires |  | 1994-01-01 | 1994-01-01 ([RO 1993 3399](https://fedlex.data.admin.ch/eli/oc/1993/3399_3399_3399)) |
+| [0.142.116.562](0.142.116.562%20Accord%20avec%20le%20Gouvernement%20de%20l%27%C3%89tat%20du%20Qatar%20sur%20la%20lev%C3%A9e%20de%20l%27obligation%20de%20visa%20pour%E2%80%A6%20%282014%29.md) | Accord du 29 mai 2014 entre le Conseil fédéral suisse et le Gouvernement de l'État du Qatar sur la levée de l'obligation de visa pour l'entrée, le séjour et le départ en faveur des ressortissants des deux pays titulaires d'un passeport diplomatique, d'un passeport spécial ou d'un passeport de service |  | 2014-12-14 | 2014-12-14 ([RO 2014 4325](https://fedlex.data.admin.ch/eli/oc/2014/710)) |
 | [0.142.116.631](0.142.116.631%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Roumanie%20%28avec%20prot.%20de%20signature%29.md) | Convention d'établissement du 19 juillet 1933 entre la Suisse et la Roumanie (avec prot. de signature) |  | 1934-08-25 | 1934-08-25 ([RO 50 638](https://fedlex.data.admin.ch/eli/oc/50/618_638_698)) |
 | [0.142.116.632](0.142.116.632%20Accord%20avec%20le%20Gouvernement%20de%20la%20Roumanie%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%E2%80%A6%20%281996%29.md) | Accord du 9 février 1996 entre le Conseil fédéral suisse et le Gouvernement de la Roumanie sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 1996-07-13 | 2004-02-22 ([RO 2004 3653](https://fedlex.data.admin.ch/eli/oc/2004/498)) |
 | [0.142.116.632.1](0.142.116.632.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20Roumanie%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%20%282003%29.md) | Accord du 15 décembre 2003 entre le Conseil fédéral suisse et le Gouvernement de la Roumanie sur la suppression réciproque de l'obligation du visa (avec annexe) |  | 2004-02-22 | 2004-02-22 ([RO 2004 3653](https://fedlex.data.admin.ch/eli/oc/2004/498)) |
