@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [800.1](800.1%20Loi%20de%20sant%C3%A9%20%28LS%29.md) | Loi de santé | LS | 2005-09-21 | 2014-01-01 |
+| [800.1](800.1%20Loi%20de%20sant%C3%A9%20%28LS%29.md) | Loi de santé | LS | 2005-09-21 | 2015-01-01 |
 | [800.10](800.10%20R%C3%A8glement%20d%27application%20de%20la%20protection%20contre%20la%20fum%C3%A9e%20passive.md) | Règlement d'application de la protection contre la fumée passive |  | 2009-04-01 | 2010-05-01 |
 | [800.100](800.100%20R%C3%A8glement%20provisoire%20d%27ex%C3%A9cution%20de%20la%20loi%20de%20sant%C3%A9.md) | Règlement provisoire d'exécution de la loi de santé |  | 2002-09-01 | 2013-08-01 |
 | [800.100.01](800.100.01%20R%C3%A8glement%20sur%20l%27autorisation%20d%27exploitation%20et%20la%20surveillance%20des%20institutions%20%28RASI%29.md) | Règlement sur l'autorisation d'exploitation et la surveillance des institutions | RASI | 2002-08-21 | 2013-08-01 |
