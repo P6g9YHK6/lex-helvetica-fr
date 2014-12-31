@@ -2,19 +2,16 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [417.02](417.02%20Loi%20sur%20le%20statut%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20Valais%20%28HES-Valais%29.md) | Loi sur le statut du personnel de la Haute école spécialisée Valais (HES-Valais) |  | 2001-11-01 | 2012-09-01 |
-| [417.020](417.020%20R%C3%A8glement%20concernant%20le%20statut%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20Valais.md) | Règlement concernant le statut du personnel de la Haute école spécialisée Valais |  | 2005-10-15 | 2010-10-01 |
+| [417.02](417.02%20Loi%20sur%20le%20statut%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20Valais%20%28HES-Valais%29.md) | Loi sur le statut du personnel de la Haute école spécialisée Valais (HES-Valais) |  | 2001-11-01 | 2015-01-01 |
 | [417.03](417.03%20Loi%20fixant%20le%20traitement%20du%20personnel%20des%20%C3%A9coles%20de%20formation%20professionnelle%20sup%C3%A9rieure.md) | Loi fixant le traitement du personnel des écoles de formation professionnelle supérieure |  | 2001-11-01 | 2012-09-01 |
 | [417.030](417.030%20Ordonnance%20concernant%20le%20traitement%20du%20personnel%20des%20%C3%A9coles%20de%20formation%20professionnelle%20sup%C3%A9rieure%E2%80%A6.md) | Ordonnance concernant le traitement du personnel des écoles de formation professionnelle supérieure en Valais |  | 2005-01-01 | 2011-09-01 |
 | [417.10](417.10%20Loi%20fixant%20la%20localisation%20des%20%C3%A9coles%20cantonales%20du%20degr%C3%A9%20tertiaire%20et%20la%20contribution%E2%80%A6%20%28LCCS%29.md) | Loi fixant la localisation des écoles cantonales du degré tertiaire et la contribution des communes sièges | LCCS | 2000-04-01 | 2012-01-01 |
-| [417.101](417.101%20R%C3%A8glement%20d%27%C3%A9tudes%20concernant%20les%20fili%C3%A8res%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20Valais.md) | Règlement d'études concernant les filières de la Haute école spécialisée Valais |  | 2005-10-15 | 2012-09-17 |
-| [417.22](417.22%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20centre%20de%20formation%20p%C3%A9dagogique%20et%20sociale.md) | Loi concernant la création d'un centre de formation pédagogique et sociale |  | 1989-02-01 | 2012-09-01 |
 | [417.4](417.4%20Loi%20sur%20la%20formation%20continue%20des%20adultes%20%28LFCA%29.md) | Loi sur la formation continue des adultes | LFCA | 2001-07-01 | 2001-07-01 |
 | [417.400](417.400%20Arr%C3%AAt%C3%A9%20concernant%20les%20modalit%C3%A9s%20financi%C3%A8res%20pour%20l%27obtention%20d%27un%20titre%20de%20la%20formation%E2%80%A6.md) | Arrêté concernant les modalités financières pour l'obtention d'un titre de la formation professionnelle initiale pour adultes |  | 2011-01-01 | 2011-01-01 |
 | [417.401](417.401%20R%C3%A8glement%20sur%20les%20reconnaissances%20et%20soutiens%20en%20mati%C3%A8re%20de%20formation%20continue%20des%20adultes.md) | Règlement sur les reconnaissances et soutiens en matière de formation continue des adultes |  | 2002-10-25 | 2002-10-25 |
