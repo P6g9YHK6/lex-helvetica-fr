@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [311.1](311.1%20Loi%20d%27application%20du%20Code%20p%C3%A9nal%20suisse%20%28LACP%29.md) | Loi d'application du Code pénal suisse | LACP | 2001-01-01 | 2013-01-01 |
+| [311.1](311.1%20Loi%20d%27application%20du%20Code%20p%C3%A9nal%20suisse%20%28LACP%29.md) | Loi d'application du Code pénal suisse | LACP | 2001-01-01 | 2015-01-01 |
 | [311.200](311.200%20Ordonnance%20g%C3%A9n%C3%A9rale%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20du%20code%20p%C3%A9nal%20suisse%20%28OELACP%29.md) | Ordonnance générale d'exécution de la loi d'application du code pénal suisse | OELACP | 2007-01-01 | 2007-01-01 |
 | [312.0](312.0%20Loi%20d%27application%20du%20code%20de%20proc%C3%A9dure%20p%C3%A9nale%20suisse%20%28LACPP%29.md) | Loi d'application du code de procédure pénale suisse | LACPP | 2005-01-01 | 2013-01-01 |
 | [312.1](312.1%20Loi%20concernant%20les%20dossiers%20de%20police%20judiciaire%20%28LDPolJ%29.md) | Loi concernant les dossiers de police judiciaire | LDPolJ | 2004-02-01 | 2011-01-01 |
