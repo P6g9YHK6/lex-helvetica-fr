@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -13,5 +13,6 @@
 | [810.13](810.13%20Ordonnance%20sur%20les%20hospitalisations%20hors%20canton.md) | Ordonnance sur les hospitalisations hors canton |  | 1998-01-01 | 2013-05-01 |
 | [810.20](810.20%20Ordonnance%20sur%20la%20planification%20et%20le%20financement%20hospitaliers.md) | Ordonnance sur la planification et le financement hospitaliers |  | 2012-01-01 | 2015-01-01 |
 | [810.40](810.40%20Ordonnance%20sur%20l%27Observatoire%20valaisan%20de%20la%20sant%C3%A9.md) | Ordonnance sur l'Observatoire valaisan de la santé |  | 2015-01-01 | 2015-01-01 |
+| [810.41](810.41%20Ordonnance%20sur%20la%20statistique%20sanitaire%20cantonale.md) | Ordonnance sur la statistique sanitaire cantonale |  | 2015-01-01 | 2015-01-01 |
 | [810.8](810.8%20Loi%20sur%20l%27organisation%20des%20secours%20%28LOSS%29.md) | Loi sur l'organisation des secours | LOSS | 1996-12-01 | 1996-12-01 |
 | [810.800](810.800%20Ordonnance%20sur%20l%27organisation%20des%20secours.md) | Ordonnance sur l'organisation des secours |  | 1996-12-01 | 1996-12-01 |
