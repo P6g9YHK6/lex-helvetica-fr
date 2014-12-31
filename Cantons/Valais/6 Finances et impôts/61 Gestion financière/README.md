@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [611.1](611.1%20Loi%20sur%20la%20gestion%20et%20le%20contr%C3%B4le%20administratifs%20et%20financiers%20du%20canton%20%28LGCAF%29.md) | Loi sur la gestion et le contrôle administratifs et financiers du canton | LGCAF | 2005-05-01 | 2010-01-01 |
+| [611.1](611.1%20Loi%20sur%20la%20gestion%20et%20le%20contr%C3%B4le%20administratifs%20et%20financiers%20du%20canton%20%28LGCAF%29.md) | Loi sur la gestion et le contrôle administratifs et financiers du canton | LGCAF | 2005-05-01 | 2015-01-01 |
 | [611.100](611.100%20Ordonnance%20concernant%20la%20gestion%20financi%C3%A8re%20%28OGF%29.md) | Ordonnance concernant la gestion financière | OGF | 2005-08-01 | 2013-01-01 |
 | [611.101](611.101%20Ordonnance%20concernant%20la%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tences%20financi%C3%A8res%20du%20Conseil%20d%27Etat%20aux%20d%C3%A9partements%E2%80%A6.md) | Ordonnance concernant la délégation de compétences financières du Conseil d'Etat aux départements et aux services |  | 2005-08-01 | 2005-08-01 |
 | [611.102](611.102%20Ordonnance%20sur%20la%20gestion%20financi%C3%A8re%20des%20communes%20%28OGFCo%29.md) | Ordonnance sur la gestion financière des communes | OGFCo | 2004-07-01 | 2012-10-05 |
