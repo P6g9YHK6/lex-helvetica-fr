@@ -4,7 +4,7 @@ nr: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 short: "LZIAM"
 link: "https://www.lexfind.ch/fe/de/tol/31675"
-version_date: "2014-05-15"
+version_date: "2015-01-01"
 type: "Loi"
 in_force_since: "2001-06-02"
 source_format: "pdf"
@@ -63,7 +63,7 @@ Le règlement directeur des zones de développement industriel ou d’activités
 
 - b) des conditions particulières applicables au projet présenté, notamment : 1° le prix du terrain, qui doit être agréé sur la base des prix admis dans chaque zone de développement industriel ou d’activités mixtes, 2° les loyers et les prix des locaux industriels ou artisanaux répondant à un besoin d’intérêt général, qui doivent respecter les montants maximums fixés pour chaque zone de développement d’activités mixtes par le Conseil d’Etat, 3° les loyers et les prix des locaux destinés à des activités tertiaires dans les zones de développement d’activités mixtes, dont les montants doivent être comparables aux prix du marché.(12) Constructions et installations de peu d’importance
 
-2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’aménagement, du logement et de l’énergie (14) (ci-après : département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6) 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
+2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’aménagement, du logement et de l’énergie (15) (ci-après : département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6) 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
 
 - a) dans les secteurs de développement déjà fortement bâtis;
 - b) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
@@ -80,7 +80,7 @@ Le règlement directeur des zones de développement industriel ou d’activités
 1 Les propriétaires ou superficiaires sont tenus de participer aux frais d’équipement et d’aménagement publics de la zone, comprenant notamment :
 
 - a) le coût d’acquisition des terrains nécessaires à l’équipement et à l’aménagement de la zone;
-- b) le coût des travaux d’infrastructure (voies et canalisations publiques) et des mesures d’intégration au site telles qu’arborisation et création d’écrans de verdure, à l’exclusion des coûts d’entretien ultérieurs,
+- b) le coût des travaux d’infrastructure (voies publiques) et des mesures d’intégration au site telles qu’arborisation et création d’écrans de verdure, à l’exclusion des coûts d’entretien ultérieurs,(14)
 
 par le paiement d’une taxe proportionnelle à la surface de leurs terrains ou à la surface brute de plancher comprise dans le périmètre de la zone. (12) 2 Les contributions prévues par la loi sur les eaux, du 5 juillet 1961, sont réservées.
 
@@ -90,7 +90,9 @@ Le Conseil d’Etat peut confier à la Fondation pour les terrains industriels d
 
 - b) de gérer les zones de développement industriel et les zones de développement d’activités mixtes, et notamment d’examiner le respect des conditions figurant à l’article 4, alinéa 1, lettre b.(12)
 
-### Chapitre III(12) Mise en valeur des zones de développement industriel et des zones de développement d’activités mixtes
+### Chapitre III(12) Mise en valeur des zones de développement industriel et des zones de développement
+
+### d’activités mixtes
 
 ### Section 1 Expropriation
 
@@ -168,7 +170,7 @@ Les dispositions suivantes sont abrogées :
 
 ### Art. 20(12) Dispositions transitoires <a id="art-20"></a>
 
-Modifications du 22 mars 2012 Les modifications de la loi intervenues le 22 mars 2012 ne sont pas applicables aux zones de développement industriel adoptées avant cette date, sauf adaptation de celles-ci par le biais d’une modification des limites de zone.
+Modifications du 22 mars 2012 1 Les modifications de la loi intervenues le 22 mars 2012 ne sont pas applicables aux zones de développement industriel adoptées avant cette date, sauf adaptation de celles-ci par le biais d’une modification des limites de zone. Abattement de la taxe d’équipement – Modification du 29 novembre 2013 2 Les propriétaires ou superficiaires peuvent bénéficier d’un abattement de la taxe d’équipement tant que les montants de ladite taxe fixés par le règlement directeur de la zone concernée n’ont pas été adaptés suite aux nouvelles dispositions de la loi sur les eaux entrées en vigueur le 1er janvier 2015.(14) 3 Le calcul de cet abattement est fixé transitoirement par le règlement relatif aux taxes d’assainissement des eaux. (14)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -196,4 +198,5 @@ n.t. : intitulé de la loi, 1, 2/1 phr. 1, 2/1a, 2/1d, 2/1e, 2/1f, 3 phr. 1, 3/a
 
 | 13. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
-| 14. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 15.05.2014 | 15.05.2014 |
+| 14. n. : 20/2, 20/3; n.t. : 6/1b | 29.11.2013 | 01.01.2015 |
+| 15. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 15.05.2014 | 15.05.2014 |
