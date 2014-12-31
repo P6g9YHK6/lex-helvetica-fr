@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [416.10](416.10%20Loi%20sur%20l%27Universit%C3%A9%20%28LU%29.md) | Loi sur l'Université | LU | 2005-05-31 | 2013-08-01 |
+| [416.10](416.10%20Loi%20sur%20l%27Universit%C3%A9%20%28LU%29.md) | Loi sur l'Université | LU | 2005-05-31 | 2015-01-01 |
 | [416.101](416.101%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Universit%C3%A9%20%28RGU%29.md) | Règlement général de l'Université | RGU | 2005-10-01 | 2013-08-01 |
 | [416.101.0](416.101.0%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20nomination%20des%20professeur-e-s%20ordinaires%2C%20extraordinaires%E2%80%A6.md) | Règlement concernant la procédure de nomination des professeur-e-s ordinaires, extraordinaires, professeur-e-s assistant-e-s, directeurs de recherche et directrices de recherche |  | 2005-07-01 | 2013-08-01 |
 | [416.101.00](416.101.00%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20confirmation%20de%20l%27engagement%20des%20professeurs%20ordinaires%E2%80%A6.md) | Règlement concernant la procédure de confirmation de l'engagement des professeurs ordinaires, extraordinaires et des directeurs de recherche |  | 2008-08-01 | 2008-08-01 |
