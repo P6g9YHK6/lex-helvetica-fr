@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -10,8 +10,7 @@
 |---|---|---|---|---|
 | [521.1](521.1%20Loi%20cantonale%20sur%20la%20protection%20de%20la%20population%20%28LCPP%29.md) | Loi cantonale sur la protection de la population | LCPP | 2005-01-01 | 2010-06-01 |
 | [521.10](521.10%20Ordonnance%20cantonale%20sur%20la%20protection%20de%20la%20population%20%28OCPP%29.md) | Ordonnance cantonale sur la protection de la population | OCPP | 2006-01-01 | 2010-01-01 |
-| [521.11](521.11%20Ordonnance%20cantonale%20sur%20la%20protection%20civile%20%28OCPCi%29.md) | Ordonnance cantonale sur la protection civile | OCPCi | 2005-01-01 | 2012-01-01 |
-| [521.12](521.12%20Ordonnance%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20la%20population%E2%80%A6%20%28OiLPPCi%29.md) | Ordonnance portant introduction de la loi fédérale sur la protection de la population et sur la protection civile | OiLPPCi | 2012-01-01 | 2012-01-01 |
+| [521.11](521.11%20Ordonnance%20cantonale%20sur%20la%20protection%20civile%20%28OCPCi%29.md) | Ordonnance cantonale sur la protection civile | OCPCi | 2005-01-01 | 2015-01-01 |
 | [521.14](521.14%20Ordonnance%20concernant%20l%27assurance%20des%20communes%20pour%20les%20frais%20d%27intervention%20en%20cas%20de%20catastrophe%E2%80%A6.md) | Ordonnance concernant l'assurance des communes pour les frais d'intervention en cas de catastrophe ou en situation d'urgence | Ordonnance sur les frais d'intervention, OFInt | 2005-01-01 | 2010-01-01 |
 | [521.91](521.91%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20la%20conclusion%20d%27une%20convention%20avec%20le%20Canton%20du%20Jura%20portant%E2%80%A6.md) | Arrêté du Grand Conseil concernant la conclusion d'une convention avec le Canton du Jura portant sur l'utilisation des centres d'instruction de la protection civile de Tramelan, Laufon et Lyss/Kappelen |  | 1981-01-01 | 1981-01-01 |
 | [521.91-1](521.91-1%20Convention%20entre%20le%20Canton%20de%20Berne%2C%20repr%C3%A9sent%C3%A9%20par%20le%20Conseil-ex%C3%A9cutif%2C%20et%20la%20R%C3%A9publique%20et%20Canton%E2%80%A6.md) | Convention entre le Canton de Berne, représenté par le Conseil-exécutif, et la République et Canton du Jura, représentée par le Gouvernement concernant l'utilisation des centres d'instruction de la protection civile de Tramelan, Laufon et Lyss/Kappelen |  | 1981-01-01 | 1981-01-01 |
