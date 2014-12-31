@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [430.1](430.1%20Loi%20sur%20l%E2%80%99Universit%C3%A9.md) | Loi sur l’Université |  | 2003-01-01 | 2008-01-01 |
+| [430.1](430.1%20Accord%20intercantonal%20sur%20le%20domaine%20suisse%20des%20hautes%20%C3%A9coles%20%28concordat%20sur%20les%20hautes%20%C3%A9coles%29.md) | Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes écoles) | concordat sur les hautes écoles | 2015-01-01 | 2015-01-01 ([FR 2014_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4029/pdf_file)) |
+| [430.1](430.1%20Loi%20sur%20l%E2%80%99Universit%C3%A9%20%282003%29.md) | Loi sur l’Université |  | 2003-01-01 | - |
 | [430.11](430.11%20Statuts%20de%20l%27Universit%C3%A9%20de%20Fribourg.md) | Statuts de l'Université de Fribourg |  | 2005-09-27 | 2012-04-17 |
 | [430.141](430.141%20R%C3%A8glement%20sur%20l%27organisation%20et%20la%20proc%C3%A9dure%20de%20la%20Commission%20de%20recours%20de%20l%27Universit%C3%A9%20de%20Fribourg.md) | Règlement sur l'organisation et la procédure de la Commission de recours de l'Université de Fribourg |  | 2001-04-27 | 2001-04-27 |
 | [430.16](430.16%20Ordonnance%20concernant%20la%20taxe%20d%27inscription%20des%20%C3%A9tudiants%20et%20%C3%A9tudiantes%20et%20des%20auditeurs%E2%80%A6.md) | Ordonnance concernant la taxe d'inscription des étudiants et étudiantes et des auditeurs et auditrices de l'Université de Fribourg |  | 2002-01-01 | 2010-01-01 |
