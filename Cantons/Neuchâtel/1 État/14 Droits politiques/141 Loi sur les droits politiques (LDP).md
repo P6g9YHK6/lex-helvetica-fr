@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2014-09-01"
+version_date: "2015-01-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -19,8 +19,6 @@ sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission l�
 décrète:
 
 ## Titre premier Dispositions générales 
-
-### 1er septembre 2014
 
 ### Champ d'application
 
@@ -58,7 +56,7 @@ Sont électrices et électeurs en matière communale, s'ils sont âgés de 18 an
 - b) les Suissesses et les Suisses de l'étranger qui sont inscrits dans le registre électoral de la commune en vertu de la législation fédérale;
 - c) les étrangères et les étrangers ainsi que les apatrides domiciliés dans la commune qui sont au bénéfice d'une autorisation d'établissement en vertu de la législation fédérale et qui ont leur domicile dans le canton depuis au moins un an.
 
-[^art_3-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002, et L du 25 mars 2003 (FO 2003 No 27) 
+[^art_3-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002, et L du 25 mars 2003 (FO 2003 No 27) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 6 
 
 #### Perte de la qualité d'électeur
 
@@ -70,7 +68,7 @@ Sont électrices et électeurs en matière communale, s'ils sont âgés de 18 an
 
 <sup>3</sup> Abrogé.
 
-[^art_4-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier 2013 
+[^art_4-1]: novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier 2013 
 
 #### Domicile politique
 
@@ -508,7 +506,7 @@ Ne sont pas prises en compte les enveloppes de vote non timbrées découvertes d
 
 La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feuille officielle. Elle rappelle la teneur de l'article 136, alinéa 1.
 
-##### Validation du résultat des
+##### Validation du résultat des scrutins
 
 ###### Art. 29[^art_29-1] <a id="art-29"></a>
 
@@ -749,7 +747,7 @@ Les électeurs peuvent prendre connaissance des listes des candidats et des noms
 
 <sup>3</sup> Le sous-apparentement est interdit.
 
-[^art_50-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_50-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
 
 #### Candidatures multiples
 
@@ -941,8 +939,6 @@ Si les candidats ne sont pas plus nombreux que les sièges à pourvoir, ils sont
 Un ou une député-e suppléant-e peut renoncer à son statut, le perdant alors définitivement.
 
 [^art_63c-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42)
-
-#### 4. Renvoi
 
 ##### Art. 63d[^art_63d-1] <a id="art-63d"></a>
 
@@ -1701,9 +1697,7 @@ Sont nulles:
 
 <sup>1</sup> Lorsqu'une initiative et un contre-projet sont présentés ensemble au vote populaire, les questions suivantes sont soumises aux électeurs sur le même bulletin de vote:
 
-<sup>1.</sup> Acceptez-vous l'initiative populaire? 2. Acceptez-vous le contre-projet du Grand Conseil?
-
-Question subsidiaire:
+<sup>1.</sup> Acceptez-vous l'initiative populaire? 2. Acceptez-vous le contre-projet du Grand Conseil? Question subsidiaire:
 
 Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou le contre-projet qui doit entrer en vigueur?
 
@@ -1769,7 +1763,7 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 
 <sup>3</sup> Elle peut demander l'urgence.
 
-[^art_117a-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002; et modifié par L du 28 mars 2006 (FO 2006 N° 26) teneur selon L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
+[^art_117a-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002; modifié par L du 28 mars 2006 (FO 2006 N° 26) et L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
 #### Listes de signatures
 
@@ -1849,7 +1843,7 @@ Quatre mille cinq cents électrices ou électeurs peuvent demander que soient so
 - c) un décret par lequel le Grand Conseil adresse une initiative à l'Assemblée fédérale;
 - d) un avis que le Grand Conseil donne à l'autorité fédérale au sujet de l'implantation d'une installation atomique;
 - e) un décret d'approbation d'un traité international ou intercantonal dont le contenu équivaut à l'un des actes mentionnés aux lettres a et b du présent article;
-- f) un décret d'approbation d'un concordat  conclu avec une Eglise ou une autre communauté religieuse reconnue;
+- f) un décret d'approbation d'un concordat conclu avec une Eglise ou une autre communauté religieuse reconnue;
 - g) d'autres actes du Grand Conseil si trente-cinq de ses membres en ont décidé ainsi.
 
 [^art_119-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
@@ -1963,8 +1957,6 @@ Le Conseil communal soumet obligatoirement au vote du peuple toute contribution 
 
 [^art_128-1]: Teneur selon L du 28 mars 2006 (FO 2006 No 26)
 
-##### Publication
-
 ###### Art. 129 <a id="art-129"></a>
 
 <sup>1</sup> Tout arrêté ou décision d'un Conseil général susceptible d'une demande de référendum doit faire l'objet, dans les meilleurs délais, d'une publication officielle par le Conseil communal.
@@ -2003,6 +1995,8 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 #### Renvoi
 
+#### Publicité des comptes
+
 ##### Art. 133[^art_133-1] <a id="art-133"></a>
 
 <sup>1</sup> Les dispositions relatives au référendum facultatif cantonal sont applicables par analogie sous réserve des dispositions suivantes:
@@ -2014,6 +2008,221 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 <sup>2</sup> Dans les syndicats régionaux et pour une décision relative à une tâche secondaire, les règles figurant sous lettres b et c ci-devant ne s'adressent qu'aux communes membres participant à ladite tâche.
 
 [^art_133-1]: Teneur selon L du 24 juin 1996 (FO 1996 No 49)
+
+## Titre IV A[^titre_iv_a131-1]
+
+[^titre_iv_a131-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+### Transparence du financement des partis politiques, des campagnes électorales et des votations 
+
+### Chapitre premier<sup>132</sup><sup>)</sup> Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
+
+Art.°133a[^chapitre_premier132-1]   <sup>1</sup>Les partis représentés au Grand Conseil sont tenus de publier chaque année dans la Feuille officielle de la République et Canton de Neuchâtel (ci-après: la Feuille officielle) leurs comptes de bilan et de profits et pertes, ou de les déposer à la chancellerie d'Etat.
+
+<sup>2</sup> La publication ou le dépôt des comptes intervient dans la forme où ils ont été approuvés par l'organe statutaire compétent.
+
+<sup>3</sup> La chancellerie d'Etat détermine le plan comptable uniforme selon lequel doivent être dressés les comptes.
+
+[^chapitre_premier132-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+#### Financement des partis:
+
+#### 1. Indemnité annuelle
+
+##### Art. 133b[^art_133b-1] <a id="art-133b"></a>
+
+Chaque parti représenté au Grand Conseil reçoit une indemnité de 3.000 francs par siège au Grand Conseil.
+
+[^art_133b-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+##### Art. 133c[^art_133c-1] <a id="art-133c"></a>
+
+<sup>1</sup> L'indemnité est due pour chaque année de législature.
+
+<sup>2</sup> Elle est versée d'avance chaque année après la session du Grand Conseil du mois de mai.
+
+[^art_133c-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+#### 3. Conditions de versement de l'indemnité
+
+##### Art. 133d[^art_133d-1] <a id="art-133d"></a>
+
+Le droit à l'indemnité est subordonné à la publication ou au dépôt préalable des comptes du parti pour l'année civile écoulée.
+
+[^art_133d-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+#### 4. Nature de l'indemnité
+
+##### Art. 133e[^art_133e-1] <a id="art-133e"></a>
+
+L'indemnité annuelle entre dans la catégorie des indemnités, telles que définies à l'article 3, alinéa 1, lettre a, de la loi sur les subventions (LSub), du 1<sup>er</sup> février 1999[^art_133e-2].
+
+[^art_133e-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^art_133e-2]: RSN 601.8
+
+### Chapitre 2[^chapitre_2139-1]
+
+[^chapitre_2139-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+### Transparence du financement des partis politiques
+
+#### Principe et définition
+
+##### Art. 133f[^art_133f-1] <a id="art-133f"></a>
+
+<sup>1</sup> Tout parti politique qui dépose des listes de candidats pour des élections cantonales ou communales peut recevoir des dons.
+
+<sup>2</sup> Il en est de même du parti politique qui prend position publiquement lors d’une votation cantonale ou communale.
+
+<sup>3</sup> Par don, il faut entendre tout acte volontaire d'une personne physique ou morale en vue d'accorder un avantage, de nature économique ou financière.
+
+[^art_133f-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+#### Don anonyme ou sous pseudonyme
+
+##### Art. 133g[^art_133g-1] <a id="art-133g"></a>
+
+<sup>1</sup> Un parti politique qui agit comme dit à l'article 133f, alinéas 1 et 2, ne peut accepter des dons anonymes ou sous pseudonymes.
+
+<sup>2</sup> Ces dons doivent être remis si possible à une association ou à une fondation d’utilité publique poursuivant un but caritatif.
+
+<sup>3</sup> Si tel n'est pas le cas, ils doivent être détruits.
+
+[^art_133g-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+#### Dons à un parti politique:
+
+#### 1. Principe de
+
+##### Art. 133h[^art_133h-1] <a id="art-133h"></a>
+
+<sup>1</sup> Un parti politique qui agit comme dit à l'article 133f, alinéas 1 et 2, doit annoncer à la chancellerie d'Etat les dons ou les promesses de dons de 5.000 francs et plus qu'il reçoit.
+
+<sup>2</sup> Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et adresses des donateurs et donatrices ainsi que les montants donnés ou promis-donnés.
+
+<sup>3</sup> Le parti politique peut renoncer à indiquer nominativement sur cette liste la somme donnée ou promise-donnée par chaque donateur et donatrice.
+
+<sup>4</sup> Il doit alors indiquer la somme globale ainsi reçue et promise.
+
+[^art_133h-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+#### 2. Cumul des dons
+
+##### Art. 133i[^art_133i-1] <a id="art-133i"></a>
+
+<sup>1</sup> Les dons faits par un même donateur ou une même donatrice à un parti politique sont cumulés.
+
+<sup>2</sup> Si les dons ainsi cumulés atteignent 5.000 francs et plus, cette personne doit figurer sur la liste des donateurs et donatrices.
+
+[^art_133i-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+#### 3. Délai d'annonce et publication
+
+##### Art. 133j[^art_133j-1] <a id="art-133j"></a>
+
+<sup>1</sup> L'annonce des dons doit intervenir pour chaque élection ou votation au plus tard trois semaines avant le jour de l'élection ou de la votation.
+
+<sup>2</sup> La chancellerie d'Etat informe du dépôt des listes dans la Feuille officielle au moins 9 jours avant le jour de l'élection ou de la votation.
+
+<sup>3</sup> Les frais de la publication sont à la charge de l'Etat.
+
+<sup>4</sup> Les listes peuvent être consultées auprès de la chancellerie d'Etat.
+
+[^art_133j-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+### Chapitre 3[^chapitre_3145-1]
+
+[^chapitre_3145-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+### Transparence du financement des autres structures agissantes en matière d'élection et de votation 
+
+#### Principe et définition
+
+##### Art. 133k[^art_133k-1] <a id="art-133k"></a>
+
+<sup>1</sup> Tout groupement de personnes, quelle que soit sa structure juridique, qui dépose des listes de candidats pour des élections cantonales ou communales peut recevoir des dons.
+
+<sup>2</sup> Il en est de même de tout groupement de personnes, quelle que soit sa structure juridique, qui prend position publiquement et régulièrement lors d’une votation cantonale ou communale.
+
+[^art_133k-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+#### Droit applicable à ces groupements
+
+##### Art. 133l[^art_133l-1] <a id="art-133l"></a>
+
+Les articles 133f à 133j sont applicables à ces groupements de personnes.
+
+[^art_133l-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+### Chapitre 4[^chapitre_4148-1]
+
+[^chapitre_4148-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+### Transparence du financement des candidates et des candidats à une élection, des comités d'initiative et des référendaires 
+
+#### Dons à un candidat ou à une candidate à une élection:
+
+#### 1. Principe de l'annonce
+
+##### Art. 133m[^art_133m-1] <a id="art-133m"></a>
+
+<sup>1</sup> Chaque candidate ou candidat à une élection cantonale ou communale doit annoncer à la chancellerie d'Etat les dons ou les promesses de dons de 5000 francs et plus qu'il ou elle reçoit pour financer sa campagne électorale.
+
+<sup>2</sup> Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et adresses des donateurs et des donatrices ainsi que les montants donnés ou promis-donnés.
+
+<sup>3</sup> La candidate ou le candidat peut renoncer à indiquer nominativement sur cette liste la somme donnée ou promise-donnée par chaque donateur et donatrice.
+
+<sup>4</sup> Il doit alors indiquer la somme globale ainsi reçue et promise.
+
+<sup>5</sup> L'article 133i est au surplus applicable.
+
+[^art_133m-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+#### 2. Délai d'annonce et publication
+
+##### Art. 133n[^art_133n-1] <a id="art-133n"></a>
+
+<sup>1</sup> L'annonce des dons doit intervenir au plus tard trois semaines avant le jour de l'élection.
+
+<sup>2</sup> La chancellerie d'Etat informe du dépôt des listes dans la Feuille officielle au moins 9 jours avant le jour de l'élection.
+
+<sup>3</sup> Les frais de la publication sont à la charge de l'Etat.
+
+<sup>4</sup> Les listes peuvent être consultées auprès de la chancellerie d'Etat.
+
+[^art_133n-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+##### Dons à des comités d'initiative et à des référendaires:
+
+#### 1. Principe de l'annonce
+
+##### Art. 133o[^art_133o-1] <a id="art-133o"></a>
+
+<sup>1</sup> Les comités d'initiative et les référendaires doivent annoncer à la chancellerie d'Etat les dons ou les promesses de dons de 5.000 francs et plus qu'ils reçoivent pour financer les campagnes de récolte de signatures et les campagnes précédant les votations.
+
+<sup>2</sup> Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et adresses des donateurs et des donatrices ainsi que les montants donnés ou promis-donnés.
+
+<sup>3</sup> Les comités d'initiative et les référendaires peuvent renoncer à indiquer nominativement sur cette liste la somme donnée ou promise-donnée par chaque donateur et donatrice.
+
+<sup>4</sup> Ils doivent alors indiquer la somme globale ainsi reçue ou promise.
+
+<sup>5</sup> L'article 133i est au surplus applicable.
+
+[^art_133o-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+#### 2. Délai d'annonce et publication
+
+##### Art. 133p[^art_133p-1] <a id="art-133p"></a>
+
+<sup>1</sup> L'annonce des dons doit intervenir au plus tard trois semaines avant le jour de la votation.
+
+<sup>2</sup> La chancellerie d'Etat informe du dépôt des listes dans la Feuille officielle au moins 9 jours avant le jour de la votation.
+
+<sup>3</sup> Les frais de la publication sont à la charge de l'Etat.
+
+<sup>4</sup> Les listes peuvent être consultées auprès de la chancellerie d'Etat.
+
+[^art_133p-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Titre V Voies de droit 
 
@@ -2069,9 +2278,37 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 ## Titre VI Dispositions pénales 
 
-### Art. 138 <a id="art-138"></a>
+### Renvoi
+
+#### Art. 138[^art_138-1] <a id="art-138"></a>
 
 Sont applicables les articles 279 à 283 du code pénal suisse et 53 à 55 du code pénal neuchâtelois.
+
+[^art_138-1]: Teneur selon L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+### Contraventions
+
+#### Art. 138a[^art_138a-1] <a id="art-138a"></a>
+
+<sup>1</sup> La personne qui, intentionnellement ou par négligence, notamment:
+
+- a) aura accepté des dons anonymes ou sous pseudonymes;
+- b) n'aura pas annoncé à la chancellerie d'Etat les dons ou les promesses de dons;
+- c) n'aura pas respecté le délai d'annonce des dons;
+- d) ou aura, de toute autre manière, contrevenu aux dispositions du Titre IV A de la présente loi ou à ses dispositions d'exécution;
+
+sera passible de l'amende jusqu'à 40.000 francs.
+
+<sup>2</sup> La tentative et la complicité sont punissables.
+
+[^art_138a-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+#### Art. 138b[^art_138b-1] <a id="art-138b"></a>
+
+La confiscation au profit de l'Etat des dons qui n'auront pas été annoncés à la chancellerie d'Etat est régie par le code de procédure pénale suisse (CPP), du 5 octobre 2007[^art_138b-2].
+
+[^art_138b-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^art_138b-2]: RS 312.0
 
 ## Titre VII Dispositions finales 
 
@@ -2103,14 +2340,15 @@ Le code pénal neuchâtelois, du 20 novembre 1940[^art_139-1], est modifié comm
 
 La loi sur les communes, du 21 décembre 1964[^art_142-1], est modifiée comme il suit:
 
-Art. 17, al. 2[^art_142-2]
-
-Art. 20 – Abrogé.
-
-Art. 21 – Abrogé.
-
 [^art_142-1]: RSN 171.1
-[^art_142-2]: Texte inséré dans ladite loi
+
+##### Art. 17, al. 2[^art_17-1] <a id="art-17-2"></a>
+
+[^art_17-1]: Texte inséré dans ladite loi
+
+##### Art. 20 – Abrogé. <a id="art-20-2"></a>
+
+##### Art. 21 – Abrogé. <a id="art-21-2"></a>
 
 ##### Art. 143[^art_143-1] <a id="art-143"></a>
 
@@ -2153,6 +2391,12 @@ Loi promulguée par arrêté du 15 mai 1985.
 L'entrée en vigueur est fixée avec effet au 1<sup>er</sup>octobre 1985.
 
 Loi approuvée par le Conseil fédéral le 2 août 1985.
+
+#### Disposition transitoire à la modification du 1<sup>er</sup> octobre 2013[^disposition_transitoire_à_la_modificatio-1]
+
+Pour l'année de législature 2013-2014, l'indemnité annuelle prévue à l'article 133b est de 2.000 francs par siège au Grand Conseil.
+
+[^disposition_transitoire_à_la_modificatio-1]: FO 2013 N° 42
 
 #### Annexe
 
@@ -2278,11 +2522,31 @@ Principe et objet 128 Publication 129 Délai pour la demande de référendum 130
 
 Principe et objet 132 Renvoi 133
 
+## Titre IV A Transparence du financement des partis politiques, des campagnes électorales et des votations 
+
+### Chapitre 1 Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
+
+Publicité des comptes 133a Financement des partis 1. Indemnité annuelle 133b 2. Versement et droit à l'indemnité 133c 3. Conditions de versement de l'indemnité 133d 4. Nature de l'indemnité 133e
+
+### Chapitre 2 Transparence du financement des partis politiques
+
+Participe et définition 133f Don anonyme ou sous pseudonyme 133g Dons à un parti politique 1. Principe de l'annonce 133h 2. Cumul des dons 133i 3. Délai d'annonce et publication 133j
+
+### Chapitre 3 Transparence du financement des autres structures agissantes en matière d'élection et de votation 
+
+Principe et définition 133k Droit applicable à ces groupements de personnes 133l
+
+### Chapitre 4 Transparence du financement des candidates et des candidats à une élection, des comités d'initiative et des référendaires 
+
+Dons à un candidat ou à une candidate à une élection 1. Principe de l'annonce 133 m 2. Délai d'annonce et publication 133n Dons à des comités d'initiative et à des référendaires 1. Principe de l'annonce 133o 2. Délai d'annonce et publication 133p
+
 ## Titre V Voies de droit
 
 Objet et autorités 134 Qualité pour recourir ou déposer une réclamation 135 Délai de recours ou de réclamation 136 Décision sur recours ou réclamation 137
 
-## Titre VI Dispositions pénales 138
+## Titre VI Dispositions pénales
+
+Renvoi 138 Contraventions 138 a Confiscation 138 b
 
 ## Titre VII Dispositions finales
 
