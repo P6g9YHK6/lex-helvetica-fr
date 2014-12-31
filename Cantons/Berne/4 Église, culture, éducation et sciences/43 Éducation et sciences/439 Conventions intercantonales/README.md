@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 80](https://img.shields.io/badge/Actes-80-A3261F)
+![Actes: 81](https://img.shields.io/badge/Actes-81-A3261F)
 
 ## Domaines
 
@@ -78,6 +78,7 @@
 | [439.32-1](439.32-1%20Convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%20Ecole%20Sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28HES-SO%29.md) | Convention intercantonale créant la Haute Ecole Spécialisée de Suisse occidentale | HES-SO | 2014-08-01 | 2014-08-01 |
 | [439.32-2](439.32-2%20Convention%20intercantonale%20concernant%20la%20Haute%20Ecole%20Arc%20Berne-Jura-Neuch%C3%A2tel%20%28HE-Arc%29.md) | Convention intercantonale concernant la Haute Ecole Arc Berne-Jura-Neuchâtel | HE-Arc | 2014-08-01 | 2014-08-01 |
 | [439.33-1](439.33-1%20Convention%20intercantonale%20relative%20%C3%A0%20la%20production%20de%20l%27information%20sur%20les%20%C3%A9tudes%E2%80%A6.md) | Convention intercantonale relative à la production de l'information sur les études et les professions, du 27 septembre 2001 |  | 2003-04-01 | 2003-04-01 |
+| [439.34-1](439.34-1%20Accord%20conclu%20entre%20le%20canton%20de%20Berne%20et%20l%27%C2%ABInterkantonale%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%C2%BB%E2%80%A6%20%28HfH%29.md) | Accord conclu entre le canton de Berne et l'«Interkantonale Hochschule für Heilpädagogik» de Zurich (HfH) |  | 2015-01-01 | 2015-01-01 |
 | [439.35-1](439.35-1%20Convention%20relative%20%C3%A0%20la%20mobilit%C3%A9%20des%20%C3%A9l%C3%A8ves%20des%20r%C3%A9gions%20du%20Pays-d%E2%80%99Enhaut%20et%20du%20Saanenland.md) | Convention relative à la mobilité des élèves des régions du Pays-d’Enhaut et du Saanenland |  | 2004-08-01 | 2004-08-01 |
 | [439.36-1](439.36-1%20Convention%20relative%20%C3%A0%20la%20Facult%C3%A9%20Vetsuisse%20des%20Universit%C3%A9s%20de%20Berne%20et%20de%20Zurich.md) | Convention relative à la Faculté Vetsuisse des Universités de Berne et de Zurich |  | 2006-09-01 | 2006-09-01 |
 | [439.51-1](439.51-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20instituant%E2%80%A6%20%28CIFPAEF%29.md) | Convention entre le canton de Berne et la République et Canton du Jura instituant la Commission interjurassienne de la formation professionnelle en agriculture et en économie familiale (CIFPAEF) |  | 2007-01-01 | 2007-01-01 |
