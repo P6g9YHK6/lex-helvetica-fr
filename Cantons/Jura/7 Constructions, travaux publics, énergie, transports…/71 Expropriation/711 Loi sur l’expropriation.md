@@ -3,13 +3,13 @@ canton: "JU"
 nr: "711"
 title: "Loi sur l’expropriation"
 link: "https://www.lexfind.ch/fe/de/tol/8850"
-version_date: "1979-01-01"
+version_date: "2015-01-01"
 type: "Loi"
 in_force_since: "1979-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur l’expropriation[^loi-1]
+# Loi sur l’expropriation[^loi-1] 
 
 du 26 octobre 1978
 
@@ -21,7 +21,7 @@ vu l'article 12 de la Constitution cantonale,
 
 arrête :
 
-[^loi-1]: Loi du 3 octobre 1965 sur l'expropriation (RSB 711)
+[^loi-1]: er janvier 1979
 
 ## Chapitre premier : Champ d'application de la loi
 
@@ -69,7 +69,7 @@ communes, aux corporations de droit public, aux établissements et fondations, a
 
 <sup>2</sup> L'expropriant se contentera de la cession d'un droit réel restreint ou d'un droit temporaire d'usufruit, si, de cette manière, le but de l'expropriation peut être atteint et si l'intéressé ne consent pas à une expropriation totale. Demeure réservé le droit de l'expropriant et de l'exproprié de demander l'extension de l'expropriation.
 
-[^art_4-1]: RS 210
+[^art_4-1]: RS 210 
 
 #### 3. Buts de l'expropriation
 
@@ -139,7 +139,7 @@ L'expropriation n'a lieu que moyennant une juste indemnité, si possible préala
 
 <sup>2</sup> Selon les circonstances, il conviendra notamment de tenir compte pour l'estimation :
 
-− de la situation et des possibilités effectives de réalisation et d'utilisation, − du rendement qu'il est possible de réaliser conformément à l'expérience, − pour les biens-fonds pour lesquels la comparaison est possible, du rapport usuel à long terme entre le rendement et la valeur marchande, − du degré de raccordement concernant les routes, l'écoulement des eaux usées, l'approvisionnement en eau et en énergie, ainsi que le service par les moyens de transport publics, − des servitudes et charges existantes affectant la valeur de l'objet grevé, − des restrictions en vigueur ou d'usage apportées au droit de construire.
+- de la situation et des possibilités effectives de réalisation et d'utilisation, - du rendement qu'il est possible de réaliser conformément à l'expérience, - pour les biens-fonds pour lesquels la comparaison est possible, du rapport usuel à long terme entre le rendement et la valeur marchande, - du degré de raccordement concernant les routes, l'écoulement des eaux usées, l'approvisionnement en eau et en énergie, ainsi que le service par les moyens de transport publics, - des servitudes et charges existantes affectant la valeur de l'objet grevé, - des restrictions en vigueur ou d'usage apportées au droit de construire.
 
 <sup>3</sup> Il n'est cependant pas tenu compte des modifications de valeur intervenant en raison de l'expropriation projetée. Demeurent réservés les articles 14 et 19 de la présente loi en cas d'expropriations partielles.
 
@@ -167,7 +167,7 @@ L'expropriation n'a lieu que moyennant une juste indemnité, si possible préala
 
 <sup>1</sup> L'expropriant peut être tenu de fournir un dédommagement en nature :
 
-− lorsque l'expropriation ferait subir à une entreprise rurale une perte dans son existence économique; − lorsque l'exproprié ne saurait, dans l'exercice de sa profession, se passer d'un bien-fonds dans la situation donnée; − en cas d'expropriation d'eau et de force hydraulique; − en cas d'atteinte à des raccordements de chemins et à des conduites.
+- lorsque l'expropriation ferait subir à une entreprise rurale une perte dans son existence économique; - lorsque l'exproprié ne saurait, dans l'exercice de sa profession, se passer d'un bien-fonds dans la situation donnée; - en cas d'expropriation d'eau et de force hydraulique; - en cas d'atteinte à des raccordements de chemins et à des conduites.
 
 <sup>2</sup> Le dédommagement en nature ne peut être imposé à l'exproprié contre sa volonté que si ses intérêts et ceux des créanciers hypothécaires sont suffisamment garantis.
 
@@ -219,7 +219,7 @@ L'expropriation n'a lieu que moyennant une juste indemnité, si possible préala
 
 <sup>2</sup> Les règles de droit civil sur la résiliation des baux immobiliers pour de justes motifs sont applicables par analogie à l'évaluation du dommage.
 
-#### 11. Epoque pour le calcul de l'indemnité
+#### 11. Epoque pour le calcul de
 
 ##### Art. 21 <a id="art-21"></a>
 
@@ -307,7 +307,7 @@ a) si, dans les cinq années à dater du paiement intégral de l'indemnité, ce 
 
 Le droit à rétrocession est périmé si les prestations dues ne sont pas exécutées dans les trois mois depuis la reconnaissance ou la fixation définitive du droit à rétrocession et de ses conditions.
 
-#### 6. Compétence pour les litiges dérivant de la rétrocession
+#### 6. Compétence pour les litiges
 
 ##### Art. 29 <a id="art-29"></a>
 
@@ -375,7 +375,7 @@ L'indemnité d'expropriation est payable dans les trente jours à dater de sa fi
 
 Le transfert de propriété par suite d'expropriation ou de l'acquisition faite par convention sous menace d'expropriation est exempt de droits de mutation; néanmoins, il sera perçu un émolument dont le montant est arrêté par un décret[^art_35-1] du Parlement.
 
-[^art_35-1]: RSJU 711.1. Voir également RSJU 176.331
+[^art_35-1]: RSJU 711.1. Voir également RSJU 176.331 
 
 ## Chapitre III : Procédure d'expropriation
 
@@ -387,7 +387,7 @@ Le transfert de propriété par suite d'expropriation ou de l'acquisition faite 
 
 Sauf dispositions contraires de la présente loi, la procédure d'expropriation est soumise aux prescriptions du Code de procédure administrative[^art_36-1], en particulier celles réglant la procédure écrite.
 
-[^art_36-1]: RSJU 175.1
+[^art_36-1]: RSJU 175.1 
 
 #### 2. Exceptions a) Débats devant le juge administratif et jugement
 
@@ -425,13 +425,11 @@ Sauf dispositions contraires de la présente loi, la procédure d'expropriation 
 
 <sup>4</sup> Les pièces de la requête seront déposées publiquement durant le délai d'opposition au secrétariat de chaque commune sur le territoire de laquelle porte l'expropriation.
 
-<sup>1</sup> Le Gouvernement fixe aux personnes touchées par
-
 #### 2. Publication de la demande
 
 ##### Art. 40 <a id="art-40"></a>
 
-l'expropriation selon la liste du requérant un délai de trente jours pour former opposition par écrit. De plus, la demande sera publiée dans le Journal officiel et dans la Feuille d'Avis, ou, à défaut de cette dernière, de la manière usuelle, en rappelant la possibilité de former opposition.
+<sup>1</sup> Le Gouvernement fixe aux personnes touchées par l'expropriation selon la liste du requérant un délai de trente jours pour former opposition par écrit. De plus, la demande sera publiée dans le Journal officiel et dans la Feuille d'Avis, ou, à défaut de cette dernière, de la manière usuelle, en rappelant la possibilité de former opposition.
 
 <sup>2</sup> Le Gouvernement peut exiger du requérant qu'avant la publication il représente l'étendue de l'ouvrage par des piquetages, des profils, des maquettes et autres moyens.
 
@@ -456,8 +454,6 @@ l'expropriation selon la liste du requérant un délai de trente jours pour form
 
 #### 1. Procédure de publication du plan
 
-#### 2. Décision du
-
 ##### Art. 42 <a id="art-42"></a>
 
 <sup>1</sup> L'expropriant auquel le droit d'expropriation a été attribué par décision du Parlement, la loi ou d'une autre manière, remet au Gouvernement, après piquetage préalable, un plan d'exécution délimitant les surfaces de terrains exigées par l'entreprise.
@@ -472,7 +468,11 @@ l'expropriation selon la liste du requérant un délai de trente jours pour form
 
 <sup>6</sup> Le Gouvernement a la faculté d'exonérer de l'obligation de la publication et du dépôt public.
 
-juge administratif Art. 43  Le juge administratif statue librement sur les oppositions concernant l'étendue de l'obligation de cession. La décision motivée sera notifiée aux intéressés.
+#### 2. Décision du juge administratif
+
+##### Art. 43 <a id="art-43"></a>
+
+Le juge administratif statue librement sur les oppositions concernant l'étendue de l'obligation de cession. La décision motivée sera notifiée aux intéressés.
 
 ### Section 4 : Nature et montant de l'indemnité
 
@@ -496,7 +496,7 @@ juge administratif Art. 43  Le juge administratif statue librement sur les oppos
 
 <sup>3</sup> Le juge administratif peut s'adjoindre, à titre consultatif, deux experts en estimation. Ces derniers sont indemnisés conformément à l'ordonnance concernant les indemnités journalières et de déplacement des membres de commissions cantonales[^art_44-1], qui s'applique par analogie.
 
-[^art_44-1]: RSJU 172.356
+[^art_44-1]: RSJU 172.356 
 
 ##### b) Droits contestés et accord sur la compétence du juge administratif
 
@@ -592,7 +592,7 @@ Dans le jugement du juge administratif, les différents éléments de l'indemnit
 
 ##### Art. 55 <a id="art-55"></a>
 
-<sup>1</sup> Si, malgré la collaboration du conservateur du registre foncier, les intéressés ne peuvent pas s'entendre au sujet du paiement de l'indemnité, ce fonctionnaire prépare un plan de répartition en tenant compte des inscriptions au registre foncier, des titres de la procédure d'expropriation, et en appliquant par analogie la législation sur la réalisation forcée des immeubles.
+<sup>1</sup> Si, malgré la collaboration du conservateur du registre foncier, les intéressés ne peuvent pas s'entendre au sujet du paiement de l'indemnité, celui-ci prépare un plan de répartition en tenant compte des inscriptions au registre foncier, des titres de la procédure d'expropriation, et en appliquant par analogie la législation sur la réalisation forcée des immeubles.[^art_55-1]
 
 <sup>2</sup> Les ayants droit sont invités à prendre connaissance du plan de répartition sous avis d'un délai de trente jours pour déposer une opposition motivée.
 
@@ -601,6 +601,8 @@ Dans le jugement du juge administratif, les différents éléments de l'indemnit
 <sup>4</sup> Pour les oppositions non liquidées, le conservateur du registre foncier impartit un délai pour faire valoir la prétention en justice; si l'action n'est pas introduite dans le délai fixé, le paiement s'effectuera selon les normes du plan de répartition.
 
 <sup>5</sup> Les intéressés peuvent saisir le juge administratif des litiges concernant la répartition de l'indemnité d'expropriation.
+
+[^art_55-1]: Nouvelle teneur selon le ch. XXXI de la loi du 1er octobre 2014 portant modification des actes législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l'Etat et des enseignants, en vigueur depuis le 1er janvier 2015 
 
 ## Chapitre IV : Dispositions finales
 
@@ -612,7 +614,7 @@ Dans le jugement du juge administratif, les différents éléments de l'indemnit
 
 <sup>2</sup> Le Parlement fixe par voie de décret[^art_56-1] les émoluments concernant les mesures prises en vertu de la présente loi.
 
-[^art_56-1]: RSJU 711.1. Voir également RSJU 176.331
+[^art_56-1]: RSJU 711.1. Voir également RSJU 176.331 
 
 ### 2. Entrée en vigueur
 
@@ -626,4 +628,4 @@ AU NOM DE L'ASSEMBLEE CONSTITUANTE DE LA REPUBLIQUE ET CANTON DU JURA
 
 Le président : François Lachat Le secrétaire général : Joseph Boinay
 
-[^art_57-1]: 1er janvier 1979
+[^art_57-1]: 
