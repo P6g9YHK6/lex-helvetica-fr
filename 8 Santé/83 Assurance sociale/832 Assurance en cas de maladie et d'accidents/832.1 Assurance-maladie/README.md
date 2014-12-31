@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -25,4 +25,5 @@
 | [832.112.31](832.112.31%20Ordonnance%20du%20DFI%20sur%20les%20prestations%20dans%20l%27assurance%20obligatoire%20des%20soins%20en%20cas%20de%20maladie%E2%80%A6.md) | Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS) | OPAS | 1996-01-01 | 2015-01-01 ([RO 2012 1769](https://fedlex.data.admin.ch/eli/oc/2012/247)) |
 | [832.112.4](832.112.4%20Ordonnance%20sur%20les%20subsides%20f%C3%A9d%C3%A9raux%20destin%C3%A9s%20%C3%A0%20la%20r%C3%A9duction%20des%20primes%20dans%20l%27assurance%20maladie%20%28ORPM%29.md) | Ordonnance du 7 novembre 2007 sur les subsides fédéraux destinés à la réduction des primes dans l'assurance maladie (ORPM) | ORPM | 2008-01-01 | 2008-01-01 ([RO 2007 6071](https://fedlex.data.admin.ch/eli/oc/2007/805)) |
 | [832.112.5](832.112.5%20Ordonnance%20concernant%20la%20r%C3%A9duction%20des%20primes%20dans%20l%E2%80%99assurance-maladie%20en%20faveur%20des%20rentiers%E2%80%A6%20%28ORPMUE%29.md) | Ordonnance du 3 juillet 2001 concernant la réduction des primes dans l’assurance-maladie en faveur des rentiers qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni (ORPMUE) | ORPMUE | 2002-06-01 | 2012-01-01 ([RO 2011 3527](https://fedlex.data.admin.ch/eli/oc/2011/477)) |
-| [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202014%20permettant%E2%80%A6.md) | Ordonnance du DFI du 8 novembre 2013 sur les indices du niveau des prix et sur les primes moyennes 2014 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2014-01-01 | 2014-01-01 ([RO 2013 4527](https://fedlex.data.admin.ch/eli/oc/2013/802)) |
+| [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202014%20permettant%E2%80%A6%20%282013%29.md) | Ordonnance du DFI du 8 novembre 2013 sur les indices du niveau des prix et sur les primes moyennes 2014 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2014-01-01 | - |
+| [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202015%20permettant%E2%80%A6.md) | Ordonnance du DFI du 27 novembre 2014 sur les indices du niveau des prix et sur les primes moyennes 2015 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2015-01-01 | 2015-01-01 ([RO 2014 4671](https://fedlex.data.admin.ch/eli/oc/2014/780)) |
