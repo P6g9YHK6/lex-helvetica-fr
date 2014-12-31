@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [841.0](841.0%20Loi%20sur%20l%27aide%20au%20logement%20%28LAL%29.md) | Loi sur l'aide au logement | LAL | 1996-01-01 | 2011-01-01 |
-| [841.00](841.00%20Loi%20sur%20l%27aide%20au%20logement%20%28LAL2%29.md) | Loi sur l'aide au logement | LAL2 | 2009-01-01 | 2011-01-01 |
+| [841.00](841.00%20Loi%20sur%20l%27aide%20au%20logement%20%28LAL2%29.md) | Loi sur l'aide au logement | LAL2 | 2009-01-01 | 2015-01-01 |
 | [841.01](841.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27aide%20au%20logement%20%28RAL%29.md) | Règlement d'exécution de la loi sur l'aide au logement | RAL | 2004-04-01 | 2013-08-01 |
 | [841.010](841.010%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27aide%20au%20logement%20%28RAL2%29.md) | Règlement d'exécution de la loi sur l'aide au logement | RAL2 | 2009-01-01 | 2013-08-01 |
 | [841.02](841.02%20Arr%C3%AAt%C3%A9%20concernant%20la%20prorogation%20et%20l%27adaptation%20des%20aides%20%C3%A0%20la%20personne%20dans%20les%20immeubles%E2%80%A6.md) | Arrêté concernant la prorogation et l'adaptation des aides à la personne dans les immeubles subventionnés |  | 2010-01-01 | 2013-05-28 |

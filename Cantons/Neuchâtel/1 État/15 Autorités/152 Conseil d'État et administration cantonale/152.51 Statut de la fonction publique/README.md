@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2014-01-01 |
+| [152.510](152.510%20Loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28LSt%29.md) | Loi sur le statut de la fonction publique | LSt | 2006-01-01 | 2015-01-01 |
 | [152.510.0](152.510.0%20Loi%20d%27encouragement%20temporaire%20%C3%A0%20la%20retraite%20anticip%C3%A9e%20pour%20le%20personnel%20soumis%20au%20statut%E2%80%A6.md) | Loi d'encouragement temporaire à la retraite anticipée pour le personnel soumis au statut de la fonction publique |  | 2007-01-01 | 2007-01-01 |
 | [152.510.01](152.510.01%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27allocation%20compl%C3%A9mentaire.md) | Arrêté fixant le montant de l'allocation complémentaire |  | 2002-01-01 | 2013-08-01 |
 | [152.511](152.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27application%20de%20la%20loi%20sur%20le%20statut%20de%20la%20fonction%20publique%20%28RSt%29.md) | Règlement général d'application de la loi sur le statut de la fonction publique | RSt | 2006-01-01 | 2012-06-01 |
@@ -17,11 +17,13 @@
 | [152.511.101](152.511.101%20Arr%C3%AAt%C3%A9%20fixant%20les%20conditions%20et%20les%20modalit%C3%A9s%20de%20remplacement%20de%20personnel%20et%20de%20cr%C3%A9ation%E2%80%A6.md) | Arrêté fixant les conditions et les modalités de remplacement de personnel et de création de nouveaux postes au sein de l'Etat |  | 2006-03-08 | 2013-08-01 |
 | [152.511.102](152.511.102%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20les%20modalit%C3%A9s%20de%20validation%20et%20de%20r%C3%A9mun%C3%A9ration%20du%20service%20de%20piquet%20dans%E2%80%A6.md) | Arrêté réglant les modalités de validation et de rémunération du service de piquet dans l'administration cantonale |  | 2010-01-01 | 2013-08-01 |
 | [152.511.103](152.511.103%20R%C3%A8glement%20sur%20la%20fixation%20et%20l%27%C3%A9volution%20des%20traitements%20du%20personnel%20policier%20et%20administratif%E2%80%A6.md) | Règlement sur la fixation et l'évolution des traitements du personnel policier et administratif transféré à la Police neuchâteloise |  | 2014-01-01 | 2014-01-01 |
+| [152.511.104](152.511.104%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27allocation%20compl%C3%A9mentaire.md) | Arrêté fixant le montant de l'allocation complémentaire |  | 2015-01-01 | 2015-01-01 |
 | [152.511.14](152.511.14%20Arr%C3%AAt%C3%A9%20r%C3%A9glementant%20les%20places%20d%27apprentissage%20offertes%20au%20sein%20de%20l%27administration%20cantonale.md) | Arrêté réglementant les places d'apprentissage offertes au sein de l'administration cantonale |  | 2010-06-14 | 2011-08-01 |
 | [152.511.15](152.511.15%20Arr%C3%AAt%C3%A9%20fixant%20les%20salaires%20des%20apprentis%20effectuant%20leur%20apprentissage%20dans%20un%20des%20services%E2%80%A6.md) | Arrêté fixant les salaires des apprentis effectuant leur apprentissage dans un des services de l'administration cantonale et des stagiaires préparant la maturité professionnelle |  | 2002-08-01 | 2013-08-01 |
 | [152.511.16](152.511.16%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20r%C3%A9mun%C3%A9ration%20des%20%C3%A9tudiants%20ayant%20l%27obligation%20l%C3%A9gale%20ou%20r%C3%A9glementaire%E2%80%A6.md) | Arrêté relatif à la rémunération des étudiants ayant l'obligation légale ou réglementaire d'effectuer un stage dans le cadre de leur formation |  | 1998-05-13 | 2013-08-01 |
 | [152.511.2](152.511.2%20R%C3%A8glement%20concernant%20les%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20titulaires%20de%20fonctions%20publiques.md) | Règlement concernant les indemnités versées aux titulaires de fonctions publiques |  | 2006-01-01 | 2013-08-01 |
 | [152.511.20](152.511.20%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27indemnit%C3%A9%20kilom%C3%A9trique%20vers%C3%A9e%20aux%20titulaires%20de%20fonctions%20publiques.md) | Arrêté fixant le montant de l'indemnité kilométrique versée aux titulaires de fonctions publiques |  | 2004-01-01 | 2007-07-01 |
+| [152.511.21](152.511.21%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9volution%20des%20traitements%20et%20l%27allocation%20de%20rench%C3%A9rissement%20des%20titulaires%E2%80%A6.md) | Arrêté concernant l'évolution des traitements et l'allocation de renchérissement des titulaires de fonctions publiques ainsi que des membres de la magistrature de l'ordre judiciaire pour l'année 2015 |  | 2015-01-01 | 2015-01-01 |
 | [152.511.3](152.511.3%20R%C3%A8glement%20concernant%20les%20conditions%20de%20travail%20du%20personnel%20du%20garage%20de%20l%27Etat%2C%20du%20personnel%E2%80%A6.md) | Règlement concernant les conditions de travail du personnel du garage de l'Etat, du personnel du garage du centre d'entretien routier N 5 et des cantonniers de l'Etat |  | 1997-01-01 | 2011-10-01 |
 | [152.511.4](152.511.4%20R%C3%A8glement%20relatif%20aux%20obligations%20attach%C3%A9es%20%C3%A0%20certaines%20fonctions%20de%20l%27administration%20cantonale.md) | Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale |  | 2004-07-01 | 2013-11-27 |
 | [152.511.40](152.511.40%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27assermentation%20des%20agentes%20et%20agents%20de%20d%C3%A9tention%2C%20ainsi%20qu%27au%20personnel%E2%80%A6.md) | Arrêté relatif à l'assermentation des agentes et agents de détention, ainsi qu'au personnel administratif des établissements et du service pénitentiaires |  | 2006-01-23 | 2006-01-23 |
