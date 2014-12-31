@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.211.1](172.211.1%20Ordonnance%20sur%20l%27organisation%20du%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20affaires%20%C3%A9trang%C3%A8res%20%28Org%20DFAE%29.md) | Ordonnance du 20 avril 2011 sur l'organisation du Département fédéral des affaires étrangères (Org DFAE) | Org DFAE | 2011-05-15 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [172.211.1](172.211.1%20Ordonnance%20sur%20l%27organisation%20du%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20affaires%20%C3%A9trang%C3%A8res%20%28Org%20DFAE%29.md) | Ordonnance du 20 avril 2011 sur l'organisation du Département fédéral des affaires étrangères (Org DFAE) | Org DFAE | 2011-05-15 | 2015-01-01 ([RO 2014 3789](https://fedlex.data.admin.ch/eli/oc/2014/654)) |
 | [172.211.31](172.211.31%20Ordonnance%20concernant%20le%20Corps%20suisse%20d%27aide%20humanitaire.md) | Ordonnance du 11 mai 1988 concernant le Corps suisse d'aide humanitaire |  | 1988-07-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
