@@ -4,7 +4,7 @@ nr: "780"
 title: "Loi d'introduction de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication"
 short: "LI-LSCPT"
 link: "https://www.lexfind.ch/fe/de/tol/12170"
-version_date: "2011-01-01"
+version_date: "2015-01-01"
 type: "Loi"
 in_force_since: "2008-11-01"
 source_format: "pdf"
@@ -22,25 +22,23 @@ décrète:
 
 [^preamble-1]: RS 780.1
 
-## 1er janvier 2011
-
 ## But
 
 ### Art. 1[^art_1-1] <a id="art-1"></a>
 
 <sup>1</sup> La présente loi désigne les autorités cantonales compétentes pour l'application des dispositions de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication (LSCPT), du 6 octobre 2000.
 
-<sup>2</sup> Abrogé
+<sup>2</sup> Abrogé.
 
 [^art_1-1]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 
-## Officiers de la police cantonale
+## Officiers de la police neuchâteloise
 
 ### Art. 2[^art_2-1] <a id="art-2"></a>
 
-Les officiers de la police cantonale sont compétents pour ordonner une surveillance en dehors d'une procédure pénale.
+Les officiers de la police neuchâteloise sont compétents pour ordonner une surveillance en dehors d'une procédure pénale.
 
-[^art_2-1]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
+[^art_2-1]: Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du 4 novembre 2014 (RSN 561.1; FO 2014 N° 47) avec effet au 1er janvier 2015 
 
 ## Tribunal des mesures de contrainte
 
