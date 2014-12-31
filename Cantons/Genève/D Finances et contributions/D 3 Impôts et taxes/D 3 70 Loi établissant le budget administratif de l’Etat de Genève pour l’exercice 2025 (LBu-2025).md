@@ -4,21 +4,21 @@ nr: "D 3 70"
 title: "Loi établissant le budget administratif de l’Etat de Genève pour l’exercice 2025"
 short: "LBu-2025"
 link: "https://www.lexfind.ch/fe/de/tol/31305"
-version_date: "2014-01-01"
+version_date: "2015-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi établissant le budget administratif de l’Etat de Genève pour l’exercice 2014 (LBu-2014)
+# Loi établissant le budget administratif de l’Etat de Genève pour l’exercice 2015 (LBu-2015)
 
 Tableau historique
 
-du 20 décembre 2013
+du 19 décembre 2014
 
-(Entrée en vigueur : 1er janvier 2014)
+(Entrée en vigueur : 1er janvier 2015)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 69, 96, 97, 108, 152, 154 et 156 de la constitution de la République et canton de Genève, du 14 octobre 2012; vu la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 69, 96, 97, 108, 152, 154 et 156 de la constitution de la République et canton de Genève, du 14 octobre 2012; vu la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, décrète ce qui suit :
 
 ## Chapitre I Contributions publiques
 
@@ -28,13 +28,13 @@ Le Conseil d’Etat perçoit les impôts conformément aux lois en vigueur.
 
 ### Art. 2 Perception des centimes additionnels <a id="art-2"></a>
 
-Il est perçu en 2014, au profit de l’Etat, les centimes additionnels prévus au chapitre II de la présente loi.
+Il est perçu en 2015, au profit de l’Etat, les centimes additionnels prévus au chapitre II de la présente loi.
 
 ## Chapitre II Centimes additionnels
 
 ### Art. 3 Personnes physiques <a id="art-3"></a>
 
-1 Il est perçu 47,5 centimes, par franc et fraction de franc, sur le montant des impôts cantonaux sur le revenu et la fortune des personnes physiques. 2 En application de la loi accordant une indemnité et des aides financières annuelles de fonctionnement à des institutions de maintien, d'aide et de soins à domicile pour les années 2012 à 2015, du 20 avril 2012 (loi 10862), il est perçu, en 2014, 1 centime additionnel supplémentaire, par franc et fraction de franc, sur le montant des impôts cantonaux sur le revenu et la fortune des personnes physiques.
+1 Il est perçu 47,5 centimes, par franc et fraction de franc, sur le montant des impôts cantonaux sur le revenu et la fortune des personnes physiques. 2 En application de la loi accordant une indemnité et des aides financières annuelles de fonctionnement à des institutions de maintien, d'aide et de soins à domicile pour les années 2012 à 2015, du 20 avril 2012 (loi 10862), il est perçu, en 2015, 1 centime additionnel supplémentaire, par franc et fraction de franc, sur le montant des impôts cantonaux sur le revenu et la fortune des personnes physiques.
 
 ### Art. 4 Personnes morales <a id="art-4"></a>
 
@@ -47,109 +47,101 @@ Il est perçu :
 
 Il est perçu :
 
-- a) pour les successions ouvertes après le 31 décembre 2013, 110 centimes, par franc et fraction de franc, sur les droits prévus aux articles 19 à 21 de la loi sur les droits de succession, du 26 novembre 1960; les successions ouvertes avant le 1er janvier 2014 restent soumises aux centimes additionnels prévus par la loi budgétaire de l’année du décès;
-- b) 110 centimes, par franc et fraction de franc, sur les droits prévus dans la loi sur les droits d’enregistrement, du 9 octobre 1969, à l’exception des amendes. Les actes enregistrés avant le 1er janvier 2014 restent soumis aux centimes additionnels prévus par la loi budgétaire de l’année de leur enregistrement.
+- a) pour les successions ouvertes après le 31 décembre 2014, 110 centimes, par franc et fraction de franc, sur les droits prévus aux articles 19 à 21 de la loi sur les droits de succession, du 26 novembre 1960; les successions ouvertes avant le 1er janvier 2015 restent soumises aux centimes additionnels prévus par la loi budgétaire de l’année du décès;
+- b) 110 centimes, par franc et fraction de franc, sur les droits prévus dans la loi sur les droits d’enregistrement, du 9 octobre 1969, à l’exception des amendes. Les actes enregistrés avant le 1er janvier 2015 restent soumis aux centimes additionnels prévus par la loi budgétaire de l’année de leur enregistrement.
 
-## Chapitre III Budget administratif
+## Chapitre III Budget
 
-### Art. 6 Budget administratif <a id="art-6"></a>
+### Art. 6 Budget <a id="art-6"></a>
 
-Le budget administratif de l'Etat de Genève pour 2014 est annexé à la présente loi.
+Le budget de l'Etat de Genève pour 2015 est annexé à la présente loi.
 
 ### Art. 7 Fonctionnement <a id="art-7"></a>
 
-1 Les charges s’élèvent à 7 929 386 309 F et les revenus à 7 929 631 068 F hors imputations internes et subventions redistribuées. 2 L’excédent de revenus s’élève à 244 759 F et l'excédent de revenus avant dotations et dissolutions de provisions à 3 310 223 F.
+1 Les charges s’élèvent à 7 819 442 309 F et les revenus à 7 833 201 838 F hors imputations internes et subventions à redistribuer. 2 L’excédent de revenus s’élève à 13 759 529 F et l'excédent de revenus avant dotations et dissolutions de provisions à 13 517 996 F.
 
 ### Art. 8 Investissements <a id="art-8"></a>
 
-1 Les dépenses d'investissement sont arrêtées à 705 455 337 F et les recettes à 65 832 500 F, hors prêts ordinaires. 2 Les investissements nets s'élèvent à 639 622 837 F. 3 Les dépenses relatives aux prêts ordinaires sont arrêtées à 9 700 000 F et les recettes à 3 477 000 F.
+1 Les dépenses d'investissement sont arrêtées à 780 452 156 F et les recettes à 62 984 000 F, hors prêts ordinaires. 2 Les investissements nets s'élèvent à 717 468 156 F. 3 Les dépenses relatives aux prêts ordinaires sont arrêtées à 21 800 000 F et les recettes à 3 562 000 F.
 
-## Chapitre IV Dérogations
+## Chapitre IV Emprunts
 
-### Art. 9 Cas d’urgence pour une dépense nouvelle <a id="art-9"></a>
+### Art. 9 Emprunts <a id="art-9"></a>
 
-A titre exceptionnel, si des circonstances particulières empêchent absolument le Conseil d’Etat de consulter le Grand Conseil avant d’engager une dépense nouvelle, le gouvernement doit immédiatement, après avoir engagé la dépense, transmettre au Grand Conseil un projet de loi la sanctionnant.
+1 Pour assurer l’exécution du budget, le Conseil d’Etat est autorisé à émettre des emprunts en 2015, au nom de l’Etat de Genève. 2 Le Conseil d’Etat peut, en outre, renouveler en 2015 les emprunts venant à échéance ou remboursés par anticipation.
 
-## Chapitre V Emprunts
+## Chapitre V Garantie de l’Etat
 
-### Art. 10 Emprunts <a id="art-10"></a>
+### Art. 10 Facturation <a id="art-10"></a>
 
-1 Pour assurer l’exécution du budget administratif, le Conseil d’Etat est autorisé à émettre des emprunts en 2014, au nom de l’Etat de Genève. 2 Le Conseil d’Etat peut, en outre, renouveler en 2014 les emprunts venant à échéance ou remboursés par anticipation.
+1 Le taux de rémunération des engagements de pied de bilan de l’Etat est fixé pour l'année 2015 comme suit :
 
-## Chapitre VI Garantie de l’Etat
+0,125% Transports publics genevois (TPG)
 
-### Art. 11 Facturation <a id="art-11"></a>
+0,125% Fondation de l’Ecole internationale de Genève
 
-1 La rémunération des engagements de pied de bilan de l’Etat est fixée pour l'année 2014 à 0,125% pour l'ensemble des entités concernées sous réserve du taux de la Banque cantonale de Genève et des Rentes genevoises fixé à 0,081%. 2 Le détail de la rémunération des engagements de pied de bilan de l'Etat est le suivant :
+Institut de hautes études internationales 0,125% et du développement (IHEID)
 
-Transports publics genevois (TPG) 0,125%
+0,081% Banque cantonale de Genève (BCGe)
 
-Fondation de l’Ecole internationale de Genève 0,125%
+0,125% Fondation Cité universitaire
 
-Institut de hautes études internationales et du développement (IHEID) 0,125%
+0,125% Haute école de travail social (HETS)
 
-Banque cantonale de Genève (BCGe) 0,081%
+0,125% Fondation d'aide aux entreprises
 
-Fondation Cité universitaire 0,125%
+0,081% Rentes genevoises
 
-Haute école de travail social (HETS) 0,125%
+0,125% Fondation des parkings (Genève-Plage)
 
-Fondation d'aide aux entreprises 0,125%
+0,125% Palexpo SA
 
-Rentes genevoises 0,081%
+0,125% Fondation pour l’expression associative
 
-Fondation des parkings (Etoile) 0,125%
-
-Fondation des parkings (Sous-Moulin) 0,125%
-
-Fondation des parkings (Genève-Plage) 0,125%
-
-Fondation des parkings (Alpes) 0,125%
-
-Palexpo SA 0,125%
-
-Fondation pour l’expression associative 0,125%
-
-3 La liste des engagements ci-dessus peut évoluer en cours d'exercice en fonction des engagements décidés par le Conseil d'Etat et/ou le Grand Conseil.
+2 La liste des engagements ci-dessus peut évoluer en cours d'exercice en fonction des engagements décidés par le Conseil d'Etat et/ou le Grand Conseil.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
-20.12.2013 01.01.2014
+19.12.2014 01.01.2015
 
-## L établissant le budget administratif de l’Etat de Genève pour l’exercice 2014
+## L établissant le budget administratif de l’Etat de Genève pour l’exercice 2015
 
 Modification : néant
 
-## Budget administratif 2014 amendé par le Grand Conseil en CHF (issu du troisième débat)
+## Budget 2015 issu du troisième débat du Grand Conseil en CHF du 19 décembre 2014
 
-## Budget 2014 Budget 2013 Compte 2012
+## Budget 2015 Budget 2014 Compte 2013
 
 ## Fonctionnement
 
 ## Revenus (hors imputations
 
-## 7 929 631 068 F 7 809 956 899 F 8 094 589 488 F
+## 7 833 201 838 F 7 727 021 808 F 7 797 251 869 F
 
 ## internes et subventions à redistribuer)
 
 ## Charges (hors imputations
 
-## 7 929 386 309 F 7 841 546 846 F 8 554 376 070 F
+## 7 819 442 309 F 7 726 777 049 F 7 740 830 183 F
 
-## internes et subventions redistribuées)
+## internes et subventions à redistribuer)
 
-## Résultat net 244 759 F - 31 589 947 F - 459 786 583 F
+## Résultat net 13 759 529 F 244 759 F 56 421 686 F
 
 ## Investissement
 
-## Recettes 65 832 500 F 76 532 500 F 38 718 011 F
+## Recettes 62 984 000 F 65 832 500 F 174 544 225 F
 
-## (hors imputations internes)
+## Dépenses 780 452 156 F 705 455 337 F 661 783 997 F
 
-## Dépenses 705 455 337 F 728 664 500 F 714 288 338 F
+## Investissements nets 717 468 156 F 639 622 837 F 487 239 772 F
 
-## (hors imputations internes)
+## Il s’agit des investissements hors prêts ordinaires et hors location financement pour 2013
 
-## Investissements nets 639 622 837 F 652 132 000 F 675 570 328 F
+## Investissement (Prêts)
 
-## Il s’agit des investissements hors prêts ordinaires et hors location financement pour 2013 et 2012.
+## Recettes 3 562 000 F 3 477 000 F 2 414 079 F
+
+## Dépenses 21 800 000 F 9 700 000 F 4 409 444 F
+
+## Investissements nets 18 238 000 F 6 223 000 F 1 995 365 F

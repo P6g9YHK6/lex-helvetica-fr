@@ -4,113 +4,93 @@ nr: "M 5 30"
 title: "Loi visant à promouvoir des mesures en faveur de la biodiversité et de la qualité du paysage en agriculture"
 short: "LMBA"
 link: "https://www.lexfind.ch/fe/de/tol/31109"
-version_date: "2010-08-31"
+version_date: "2015-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi visant à encourager l’implantation, la sauvegarde et l’entretien de surfaces de compensation écologique (LECE)
+# Loi visant à promouvoir des mesures en faveur de la biodiversité et de la qualité du paysage en agriculture (LMBA)
 
 Tableau historique
 
-du 19 mai 1995
+du 14 novembre 2014
 
-(Entrée en vigueur : 1er janvier 1996)
+(Entrée en vigueur : 1er janvier 2015)
 
-Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l’article 104 de la Constitution fédérale, du 18 avril 1999; vu la loi fédérale sur l’agriculture, du 29 avril 1998; vu l’ordonnance fédérale sur les paiements directs versés dans l’agriculture, du 23 octobre 2013; vu les articles 157, 160, 163 et 187 de la constitution de la République et canton de Genève, du 14 octobre 2012, décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
-### Art. 1 But <a id="art-1"></a>
+### Art. 1 Principe <a id="art-1"></a>
 
-La présente loi a pour but d’encourager l’implantation, la sauvegarde et l’entretien de surfaces de compensation écologique.
+1 La présente loi a pour but d’encourager l’implantation, la sauvegarde et l’entretien de surfaces de promotion de la biodiversité, par l’octroi de contributions pour la qualité et la mise en réseau. 2 Elle vise également à encourager les projets en faveur du paysage au sein de l’aire agricole, par l’octroi de contributions à la qualité du paysage.
 
-### Art. 2 Définition <a id="art-2"></a>
+### Art. 2 Définitions <a id="art-2"></a>
 
-Par surface de compensation écologique, on entend les surfaces proches de l’état naturel, présentant un intérêt écologique marqué.
+1 Par surfaces de promotion de la biodiversité, on entend les surfaces proches de l’état naturel présentant un intérêt écologique marqué. 2 Par projets en faveur du paysage, on entend la mise en place de mesures visant à préserver, promouvoir et développer la diversité et la qualité des paysages cultivés.
 
-### Art. 3 Champ d’application <a id="art-3"></a>
+### Art. 3 Moyens <a id="art-3"></a>
 
-1 Les dispositions de la présente loi s’appliquent à l’ensemble de l’aire agricole genevoise. 2 Demeurent réservées les dispositions du droit fédéral.
+L’Etat concourt à la réalisation du but visé par la présente loi et peut allouer les contributions prévues à cet effet, dans la mesure de ses capacités financières.
 
-### Art. 4 Moyens <a id="art-4"></a>
+### Art. 4 Autorité compétente <a id="art-4"></a>
 
-Indépendamment des éventuelles subventions fédérales, l’Etat concourt à la réalisation du but visé par la présente loi, à concurrence du montant porté annuellement au budget pour l’octroi de contributions pour des surfaces de compensation écologique (ci-après : contributions).
+1 Le département chargé de l’agriculture (ci-après : département) est compétent pour l’application de la présente loi et de ses dispositions d’exécution. 2 Il peut déléguer certaines tâches de contrôle à des experts cantonaux à la culture des champs ou à des organes spécialisés.
 
 ## Chapitre II Contributions
 
-### Art. 5 Procédure <a id="art-5"></a>
+### Art. 5 Bénéficiaires des contributions <a id="art-5"></a>
 
-1 La demande de contributions fait l’objet d’une requête de l’exploitant à la direction générale de l’agriculture (2) (ci-après : la direction générale (2)). 2 L’octroi de contributions est subordonné à la conclusion d’une convention entre la direction générale (2) et l’exploitant, où sont fixés les droits et obligations respectifs des parties. 3 Les mesures de compensations écologiques faisant l’objet de la convention doivent être approuvées par le propriétaire du bien-fonds, lorsque celui-ci n’en est pas l’exploitant.
+Seuls les exploitants agricoles (ci-après : exploitants), au sens de la loi fédérale sur l’agriculture, du 29 avril 1998, et des ordonnances fédérales qui en découlent, peuvent bénéficier des contributions.
 
-### Art. 6 Convention <a id="art-6"></a>
+### Art. 6 Procédure <a id="art-6"></a>
 
-La convention porte notamment sur les points suivants :
+1 La demande de contributions fait l’objet d’une requête signée de l’exploitant à l’autorité compétente, accompagnée des pièces nécessaires. 2 L’octroi de contributions peut être subordonné à la conclusion d’une convention entre l’autorité compétente et l’exploitant, qui fixe notamment les droits et obligations des parties. 3 Lors de la mise en place d’une structure pérenne, la convention doit être approuvée par le propriétaire du bien-fonds, lorsque celui-ci n’en est pas l’exploitant.
 
-- a) délimitation de la surface de compensation écologique;
-- b) mesures d’implantation, de sauvegarde et d’entretien à prendre;
-- c) modes et restrictions d’exploitation;
-- d) montant de la contribution;
-- e) modalités de versement de la contribution;
-- f) durée de la convention.
+### Art. 7 Montant des contributions <a id="art-7"></a>
 
-### Art. 7 Bénéficiaire des contributions <a id="art-7"></a>
+1 Le règlement d’application de la présente loi détermine les contributions en fonction notamment de la superficie et de la nature de la mesure ainsi que des conditions et charges à respecter, dans les limites suivantes :
 
-Le bénéficiaire des contributions est l’exploitant du bien-fonds comprenant la surface de compensation écologique.
+- a) jusqu’à 5 000 F par hectare pour les mesures en faveur de la biodiversité;
+- b) jusqu’à 360 F par hectare pour les mesures en faveur de la qualité du paysage. 2 Les contributions sont versées en complément des aides fédérales ou pour des mesures propres au canton.
 
-### Art. 8 Contributions <a id="art-8"></a>
+## Chapitre III Sanctions et contentieux
 
-1 Le règlement détermine le mode de calcul des contributions en fonction, notamment, de la superficie et de la nature de la compensation écologique, de son rendement potentiel, ainsi que des mesures à prendre. 2 Ces contributions sont soit complémentaires à celles octroyées selon les dispositions fédérales, soit concernent des prestations écologiques non comprises dans ces mêmes dispositions.
+### Art. 8 Mesures et sanctions <a id="art-8"></a>
 
-## Chapitre III Mise en œuvre
+1 En cas de violation des dispositions légales applicables ou des conditions et charges imposées, l’exploitant perd son droit à tout ou partie des contributions octroyées. 2 L’autorité compétente peut exiger la restitution des contributions indûment perçues. 3 Pour le surplus, les diverses mesures et sanctions pouvant être prises sont celles prévues dans la loi fédérale sur l’agriculture, du 29 avril 1998, ainsi que dans les ordonnances fédérales. Elles peuvent faire l’objet d’une directive édictée par l’autorité compétente. 4 Demeurent réservées les dispositions du code pénal suisse.
 
-### Art. 9 Règlement d’application <a id="art-9"></a>
+### Art. 9 Contestation des résultats de contrôle <a id="art-9"></a>
 
-Le Conseil d’Etat est chargé de prendre les dispositions réglementaires d’application nécessaires.
+En cas de contestation des résultats de contrôle, l’exploitant peut, dans les 3 jours ouvrables qui suivent, requérir un nouveau contrôle.
 
-### Art. 10 Commission consultative <a id="art-10"></a>
+### Art. 10 Recours <a id="art-10"></a>
 
-1 Une commission consultative assiste la direction générale (2) dans l’application des tâches relevant de la loi. 2 Elle lui donne les préavis que la direction générale (2) sollicite à propos des requêtes dont celle-ci est saisie. 3 Elle procède régulièrement à une évaluation d’ensemble de l’application de la loi et lui fait rapport à ce propos. 4 Elle est nommée par le Conseil d’Etat et comprend 6 membres :(4) a) 1 représentant du département chargé de l’agriculture (ci-après : département);
+1 Les décisions prises par l’autorité compétente peuvent faire l’objet d’un recours dans les 10 jours auprès du conseiller d’Etat chargé du département. 2 Au surplus, la chambre administrative de la Cour de justice est compétente pour connaître des recours formés contre les décisions du conseiller d’Etat chargé du département.
 
-- b) 1 représentant du département chargé de la nature et du paysage (3);
-- c) 2 représentants des milieux agricoles, sur proposition d'AgriGenève; (1)
-- d) 2 représentants des milieux de protection de la nature, sur proposition des organisations concernées.
+## Chapitre IV Dispositions finales et transitoires
 
-### Art. 11 Surveillance <a id="art-11"></a>
+### Art. 11 Dispositions d’application <a id="art-11"></a>
 
-1 La direction générale(2) veille au respect des conventions. 2 Elle peut déléguer certaines tâches de contrôle aux offices communaux de la culture des champs.
+Le Conseil d’Etat est chargé d’édicter les dispositions nécessaires à l’application de la présente loi. A cet égard, il est compétent pour définir :
 
-## Chapitre IV Sanctions et contentieux
+- a) les mesures en faveur de la biodiversité et celles en faveur de la qualité du paysage;
+- b) les contributions octroyées conformément à l’article 7;
+- c) la procédure en vue de l’octroi des contributions.
 
-### Art. 12 Perte du droit <a id="art-12"></a>
+### Art. 12 Clause abrogatoire <a id="art-12"></a>
 
-1 L’exploitant qui, malgré une mise en demeure restée sans effet, viole les obligations fixées par la convention, perd son droit à tout ou partie des contributions octroyées. Remboursement 2 Le remboursement des contributions versées est alors exigé par la direction générale (2). Exécution d’office 3 Après une mise en demeure restée sans effet, la direction générale (2) peut faire procéder à l’exécution d’office des obligations non respectées, aux frais de l’exploitant défaillant.
+La loi visant à encourager l’implantation, la sauvegarde et l’entretien de surfaces de compensation écologique, du 19 mai 1995, est abrogée.
 
-### Art. 13 Réclamation <a id="art-13"></a>
+### Art. 13 Entrée en vigueur <a id="art-13"></a>
 
-Les litiges intervenant entre l’exploitant et la direction générale (2) sur le contenu de la convention, son exécution, ainsi que les droits et obligations respectifs des parties, peuvent faire l’objet d’une réclamation dans les 10 jours auprès du chef du département.
-
-## Chapitre V Dispositions finales et transitoires
-
-### Art. 14 Entrée en vigueur <a id="art-14"></a>
-
-Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
-
-### Art. 15 Evaluation <a id="art-15"></a>
-
-Cinq ans après l’entrée en vigueur de la présente loi, le Conseil d’Etat procédera à l’évaluation de ses effets et en fera rapport au Grand Conseil.
+La présente loi entre en vigueur le 1 er janvier 2015.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
-19.05.1995 01.01.1996
+14.11.2014 01.01.2015
 
-## L visant à encourager l’implantation, la sauvegarde et l’entretien de surfaces de compensation écologique
+## L visant à promouvoir des mesures en faveur de la biodiversité et de la qualité du paysage en
 
-Modifications :
-
-| 1. n.t. : 10/4c | 21.10.2004 | 01.01.2005 |
-|---|---|---|
-| 2. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2, 10/1, 10/2, 11/1, 12/2, 12/3, 13) | 11.11.2008 | 11.11.2008 |
-| 3. n.t. : rectification selon 7C/1, B 2 05 (10/4b) | 18.05.2010 | 18.05.2010 |
-| 4. n.t. : 10/4 phr. 1 | 02.07.2010 | 31.08.2010 |
+Modification : néant
