@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [521.1](521.1%20Loi%20cantonale%20sur%20la%20protection%20de%20la%20population%20%28LCPP%29.md) | Loi cantonale sur la protection de la population | LCPP | 2005-01-01 | 2010-06-01 |
+| [521.1](521.1%20Loi%20cantonale%20sur%20la%20protection%20de%20la%20population%20et%20sur%20la%20protection%20civile%20%28LCPPCi%29.md) | Loi cantonale sur la protection de la population et sur la protection civile | LCPPCi | 2005-01-01 | 2015-01-01 |
 | [521.10](521.10%20Ordonnance%20cantonale%20sur%20la%20protection%20de%20la%20population%20%28OCPP%29.md) | Ordonnance cantonale sur la protection de la population | OCPP | 2006-01-01 | 2010-01-01 |
 | [521.11](521.11%20Ordonnance%20cantonale%20sur%20la%20protection%20civile%20%28OCPCi%29.md) | Ordonnance cantonale sur la protection civile | OCPCi | 2005-01-01 | 2015-01-01 |
 | [521.14](521.14%20Ordonnance%20concernant%20l%27assurance%20des%20communes%20pour%20les%20frais%20d%27intervention%20en%20cas%20de%20catastrophe%E2%80%A6.md) | Ordonnance concernant l'assurance des communes pour les frais d'intervention en cas de catastrophe ou en situation d'urgence | Ordonnance sur les frais d'intervention, OFInt | 2005-01-01 | 2010-01-01 |
