@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [701.1](701.1%20Loi%20concernant%20l%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28LcAT%29.md) | Loi concernant l'application de la loi fédérale sur l'aménagement du territoire | LcAT | 1999-06-01 | 2012-01-01 |
+| [701.1](701.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28LcAT%29.md) | Loi d'application de la loi fédérale sur l'aménagement du territoire | LcAT | 1999-06-01 | 2015-01-01 |
 | [701.101](701.101%20R%C3%A8glement%20concernant%20les%20mesures%20d%27encouragement%20en%20mati%C3%A8re%20d%27am%C3%A9nagement%20du%20territoire.md) | Règlement concernant les mesures d'encouragement en matière d'aménagement du territoire |  | 1990-06-20 | 2012-01-01 |
 | [701.102](701.102%20D%C3%A9cision%20concernant%20les%20objectifs%20d%27am%C3%A9nagement%20du%20territoire.md) | Décision concernant les objectifs d'aménagement du territoire |  | 1992-10-02 | 1992-10-02 |
 | [701.106](701.106%20Arr%C3%AAt%C3%A9%20concernant%20le%20maintien%20du%20patrimoine%20b%C3%A2ti%20hors%20de%20la%20zone%20%C3%A0%20b%C3%A2tir.md) | Arrêté concernant le maintien du patrimoine bâti hors de la zone à bâtir |  | 1993-12-31 | 1993-12-31 |
