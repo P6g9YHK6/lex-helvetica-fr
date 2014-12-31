@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 218](https://img.shields.io/badge/Actes-218-A3261F)
+![Actes: 217](https://img.shields.io/badge/Actes-217-A3261F)
 
 ## Actes
 
@@ -57,7 +57,6 @@
 | [412.101.220.49](412.101.220.49%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante-assistant%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale d'assistante/assistant en maintenance d'automobiles avec attestation fédérale de formation professionnelle (AFP) |  | 2007-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.50](412.101.220.50%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20m%C3%A9canicienne-m%C3%A9canicien%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale de mécanicienne/mécanicien en maintenance d'automobiles avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.51](412.101.220.51%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20m%C3%A9catronicienne%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 20 décembre 2006 sur la formation professionnelle initiale de mécatronicienne d'automobiles/mécatronicien d'automobiles avec certificat fédéral de capacité (CFC) |  | 2007-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [412.101.220.55](412.101.220.55%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 15 juin 2007 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage d'agente de train/agent de train et du programme d'enseignement professionnel correspondant |  | 2010-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.56](412.101.220.56%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technologue%20en%20emballage%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 12 juillet 2007 sur la formation professionnelle initiale de technologue en emballage avec certificat fédéral de capacité (CFC) |  | 2008-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.57](412.101.220.57%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20praticienne%20en%20denr%C3%A9es%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 25 juillet 2007 sur la formation professionnelle initiale de praticienne en denrées alimentaires/praticien en denrées alimentaires avec attestation fédérale de formation professionnelle (AFP) |  | 2008-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.58](412.101.220.58%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20laborantine-laborantin%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 25 juillet 2007 sur la formation professionnelle initiale de laborantine/laborantin avec certificat fédéral de capacité (CFC) |  | 2008-01-01 | 2014-01-01 ([RO 2013 2799](https://fedlex.data.admin.ch/eli/oc/2013/578)) |
