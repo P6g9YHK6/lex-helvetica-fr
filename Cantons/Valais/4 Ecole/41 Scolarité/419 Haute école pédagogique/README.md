@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,7 +17,4 @@
 | [419.107](419.107%20Ordonnance%20sur%20la%20formation%20%C3%A0%20l%27enseignement%20du%20degr%C3%A9%20secondaire%20I%20et-ou%20du%20degr%C3%A9%20secondaire%20II%20%28OFES%29.md) | Ordonnance sur la formation à l'enseignement du degré secondaire I et/ou du degré secondaire II | OFES | 2008-03-01 | 2013-08-01 |
 | [419.108](419.108%20R%C3%A8glement%20d%27%C3%A9tudes%20des%20fili%C3%A8res%20%C3%A0%20temps%20partiel%20pour%20l%27enseignement%20dans%20les%20%C3%A9coles%20du%20secondaire%E2%80%A6.md) | Règlement d'études des filières à temps partiel pour l'enseignement dans les écoles du secondaire du degré I et du degré II général (écoles de maturité) de la Haute école pédagogique du Valais |  | 2009-08-01 | 2013-08-01 |
 | [419.109](419.109%20R%C3%A8glement%20sur%20la%20r%C3%A9tribution%20des%20intervenants%20par%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20du%20Valais%20%28HEP-VS%29.md) | Règlement sur la rétribution des intervenants par la Haute école pédagogique du Valais | HEP-VS | 2014-02-17 | 2014-02-17 |
-| [419.20](419.20%20Loi%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%28HEVs2%29.md) | Loi créant la Haute école spécialisée santé-social Valais (HEVs2) |  | 2002-10-01 | 2002-10-01 |
-| [419.200](419.200%20R%C3%A8glement%20concernant%20les%20fili%C3%A8res%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%282006%29.md) | Règlement concernant les filières de la Haute école spécialisée santé-social Valais |  | 2006-08-01 | 2013-09-16 |
-| [419.201](419.201%20R%C3%A8glement%20sur%20le%20statut%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%28HEVs2%29.md) | Règlement sur le statut du personnel de la Haute école spécialisée santé-social Valais (HEVs2) |  | 2004-10-01 | 2004-10-01 |
-| [419.202](419.202%20R%C3%A8glement%20fixant%20le%20traitement%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%28HEVs2%29%20%282004%29.md) | Règlement fixant le traitement du personnel de la Haute école spécialisée santé-social Valais (HEVs2) |  | 2004-10-01 | 2011-09-01 |
+| [419.20](419.20%20Loi%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%28HEVs2%29.md) | Loi créant la Haute école spécialisée santé-social Valais (HEVs2) |  | 2002-10-01 | 2015-01-01 |
