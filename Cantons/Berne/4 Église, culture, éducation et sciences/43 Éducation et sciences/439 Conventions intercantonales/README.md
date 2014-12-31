@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 79](https://img.shields.io/badge/Actes-79-A3261F)
+![Actes: 80](https://img.shields.io/badge/Actes-80-A3261F)
 
 ## Domaines
 
@@ -72,6 +72,7 @@
 | [439.21-1](439.21-1%20Accord%20intercantonal%20sur%20les%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%C3%A0%20partir%20de%202005%20%28AHES%29.md) | Accord intercantonal sur les hautes écoles spécialisées à partir de 2005 | AHES | 2005-09-01 | 2005-09-01 ([BE 05-048](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/97/pdf_file)) |
 | [439.25-1](439.25-1%20Concordat%20intercantonal%20de%20coordination%20universitaire.md) | Concordat intercantonal de coordination universitaire |  | 2001-01-01 | 2001-01-01 |
 | [439.26-1](439.26-1%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20universitaires%20sur%20la%20coop%C3%A9ration%20dans%20le%20domaine%E2%80%A6.md) | Convention entre la Confédération et les cantons universitaires sur la coopération dans le domaine des hautes écoles universitaires |  | 2001-01-01 | 2001-01-01 |
+| [439.27-1](439.27-1%20Accord%20intercantonal%20sur%20le%20domaine%20suisse%20des%20hautes%20%C3%A9coles%20%28Concordat%20sur%20les%20hautes%20%C3%A9coles%29.md) | Accord intercantonal sur le domaine suisse des hautes écoles | Concordat sur les hautes écoles | 2015-01-01 | 2015-01-01 |
 | [439.28-1](439.28-1%20Concordat%20intercantonal%20cr%C3%A9ant%20une%20Haute%20Ecole%20P%C3%A9dagogique%20commune%20aux%20cantons%20de%20Berne%E2%80%A6%20%28HEP-BEJUNE%29.md) | Concordat intercantonal créant une Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel | HEP-BEJUNE | 2001-08-01 | 2001-08-01 |
 | [439.31-1](439.31-1%20Convention%20de%20collaboration%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20canton%20du%20Jura%20dans%20le%20but%E2%80%A6.md) | Convention de collaboration entre le canton de Berne et la République et canton du Jura dans le but de permettre à de jeunes artistes ou sportives et sportifs de concilier formation scolaire et carrière artistique ou sportive |  | 2001-11-21 | 2001-11-21 |
 | [439.32-1](439.32-1%20Convention%20intercantonale%20cr%C3%A9ant%20la%20Haute%20Ecole%20Sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28HES-SO%29.md) | Convention intercantonale créant la Haute Ecole Spécialisée de Suisse occidentale | HES-SO | 2014-08-01 | 2014-08-01 |
