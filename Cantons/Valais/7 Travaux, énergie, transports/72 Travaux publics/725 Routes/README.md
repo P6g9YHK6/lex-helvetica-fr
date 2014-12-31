@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [725.102](725.102%20R%C3%A8glement%20relatif%20%C3%A0%20la%20fermeture%20hivernale%20des%20routes%20et%20chemins%20cantonaux.md) | Règlement relatif à la fermeture hivernale des routes et chemins cantonaux |  | 2010-10-15 | 2010-10-15 |
 | [725.104](725.104%20R%C3%A8glement%20fixant%20les%20taxes%20annuelles%20relatives%20%C3%A0%20l%27utilisation%20du%20domaine%20public%20en%20bordure%20du%20lac%E2%80%A6.md) | Règlement fixant les taxes annuelles relatives à l'utilisation du domaine public en bordure du lac Léman, sur territoire des communes de Saint-Gingolph et de Port-Valais |  | 1996-01-01 | 1996-01-01 |
 | [725.105](725.105%20R%C3%A8glement%20relatif%20%C3%A0%20la%20fermeture%20hivernale%20des%20routes%20et%20chemins%20cantonaux.md) | Règlement relatif à la fermeture hivernale des routes et chemins cantonaux |  | 2010-10-15 | 2010-10-15 |
-| [725.105](725.105%20R%C3%A8glement%20sur%20les%20taxes%20et%20%C3%A9moluments%20per%C3%A7us%20en%20application%20de%20la%20loi%20sur%20les%20routes%20%282003%29.md) | Règlement sur les taxes et émoluments perçus en application de la loi sur les routes |  | 2003-06-02 | - |
+| [725.105](725.105%20R%C3%A8glement%20sur%20les%20taxes%20et%20%C3%A9moluments%20per%C3%A7us%20en%20application%20de%20la%20loi%20sur%20les%20routes%20%282003%29.md) | Règlement sur les taxes et émoluments perçus en application de la loi sur les routes |  | 2003-06-02 | 2015-01-01 |
 | [725.107](725.107%20Arr%C3%AAt%C3%A9%20concernant%20l%27am%C3%A9nagement%20de%20stations%20de%20distribution%20d%27essence%2C%20de%20kiosques%20et%20d%27%C3%A9talages%E2%80%A6.md) | Arrêté concernant l'aménagement de stations de distribution d'essence, de kiosques et d'étalages le long des voies publiques |  | 1967-04-11 | 1967-04-11 |
+| [725.108](725.108%20R%C3%A8glement%20sur%20les%20taxes%20et%20%C3%A9moluments%20per%C3%A7us%20en%20application%20de%20la%20loi%20sur%20les%20routes.md) | Règlement sur les taxes et émoluments perçus en application de la loi sur les routes |  | 2015-01-01 | 2015-01-01 |
 | [725.111](725.111%20Arr%C3%AAt%C3%A9%20concernant%20l%27am%C3%A9nagement%20de%20stations%20de%20distribution%20d%27essence%2C%20de%20kiosques%20et%20d%27%C3%A9talages%E2%80%A6.md) | Arrêté concernant l'aménagement de stations de distribution d'essence, de kiosques et d'étalages le long des voies publiques |  | 1967-04-11 | 1967-04-11 |
