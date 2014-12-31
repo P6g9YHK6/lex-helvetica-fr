@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -18,9 +18,7 @@
 | [413.241.1](413.241.1%20Ordonnance%20sur%20les%20surveillants%20et%20l%E2%80%99indemnisation%20de%20la%20commission%20cantonale%20d%E2%80%99apprentissage%E2%80%A6.md) | Ordonnance sur les surveillants et l’indemnisation de la commission cantonale d’apprentissage et des surveillants |  | 2005-01-01 | 2005-01-01 |
 | [413.251.1](413.251.1%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20des%20%C3%A9coles%20et%20centres%20professionnels%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura.md) | Règlement général des écoles et centres professionnels de la République et Canton du Jura |  | 1994-07-01 | 1994-07-01 |
 | [413.252.4](413.252.4%20Ordonnance%20concernant%20le%20r%C3%A9gime%20des%20absences%20dans%20les%20%C3%A9coles%20professionnelles%20artisanales%E2%80%A6.md) | Ordonnance concernant le régime des absences dans les écoles professionnelles artisanales et commerciales, ainsi que dans les ateliers d’apprentissage |  | 1979-01-01 | 1979-01-01 |
-| [413.254](413.254%20Ordonnance%20sur%20les%20conditions%20d%E2%80%99engagement%20et%20de%20r%C3%A9mun%C3%A9ration%20des%20ma%C3%AEtres%20du%20Centre%20jurassien%E2%80%A6.md) | Ordonnance sur les conditions d’engagement et de rémunération des maîtres du Centre jurassien d'enseignement et de formation |  | 2002-08-01 | 2013-08-01 |
-| [413.254.1](413.254.1%20Ordonnance%20concernant%20le%20statut%20des%20ma%C3%AEtres%20de%20l%27Ecole%20des%20m%C3%A9tiers%20de%20la%20sant%C3%A9%20et%20du%20social%E2%80%A6.md) | Ordonnance concernant le statut des maîtres de l'Ecole des métiers de la santé et du social de la République et Canton du Jura |  | 2009-01-01 | 2009-01-01 |
-| [413.254.2](413.254.2%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20le%20statut%20du%20ma%C3%AEtre%20de%20pratique%20en%20%C3%A9cole%20de%20m%C3%A9tiers%20et%20d%E2%80%99arts%20appliqu%C3%A9s.md) | Arrêté définissant le statut du maître de pratique en école de métiers et d’arts appliqués |  | 1992-08-01 | 1992-08-01 |
+| [413.254](413.254%20Ordonnance%20concernant%20le%20programme%20horaire%20des%20enseignants%20du%20Centre%20jurassien%20d%27enseignement%E2%80%A6.md) | Ordonnance concernant le programme horaire des enseignants du Centre jurassien d'enseignement et de formation |  | 2002-08-01 | 2015-01-01 |
 | [413.255](413.255%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle.md) | Ordonnance sur la maturité professionnelle |  | 2000-03-01 | 2006-08-01 |
 | [413.261](413.261%20Ordonnance%20sur%20l%E2%80%99organisation%20des%20examens%2C%20les%20commissions%20d%E2%80%99examen%20et%20les%20experts%20aux%20examens.md) | Ordonnance sur l’organisation des examens, les commissions d’examen et les experts aux examens |  | 2005-01-01 | 2012-07-01 |
 | [413.271](413.271%20Ordonnance%20sur%20la%20formation%20%C3%A9l%C3%A9mentaire.md) | Ordonnance sur la formation élémentaire |  | 1994-01-01 | 1994-01-01 |
