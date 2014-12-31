@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [431.01](431.01%20Loi%20sur%20la%20statistique%20f%C3%A9d%C3%A9rale%20%28LSF%29.md) | Loi du 9 octobre 1992 sur la statistique fédérale (LSF) | LSF | 1993-08-01 | 2012-07-15 ([RO 2012 3131](https://fedlex.data.admin.ch/eli/oc/2012/358)) |
+| [431.01](431.01%20Loi%20sur%20la%20statistique%20f%C3%A9d%C3%A9rale%20%28LSF%29.md) | Loi du 9 octobre 1992 sur la statistique fédérale (LSF) | LSF | 1993-08-01 | 2015-01-01 ([RO 2014 4103](https://fedlex.data.admin.ch/eli/oc/2014/691)) |
 | [431.011](431.011%20Ordonnance%20concernant%20l%27organisation%20de%20la%20statistique%20f%C3%A9d%C3%A9rale.md) | Ordonnance du 30 juin 1993 concernant l'organisation de la statistique fédérale |  | 1993-08-01 | 2008-08-01 ([RO 2008 3463](https://fedlex.data.admin.ch/eli/oc/2008/451)) |
 | [431.012.1](431.012.1%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20des%20relev%C3%A9s%20statistiques%E2%80%A6%20%28Ordonnance%20sur%20les%20relev%C3%A9s%20statistiques%29.md) | Ordonnance du 30 juin 1993 concernant l'exécution des relevés statistiques fédéraux (Ordonnance sur les relevés statistiques) |  | 1993-08-01 | 2014-12-15 ([RO 2014 3629](https://fedlex.data.admin.ch/eli/oc/2014/633)) |
 | [431.012.13](431.012.13%20Ordonnance%20du%20DFI%20concernant%20l%27appariement%20de%20donn%C3%A9es%E2%80%A6%20%28Ordonnance%20sur%20l%27appariement%20de%20donn%C3%A9es%29.md) | Ordonnance du DFI du 17 décembre 2013 concernant l'appariement de données statistiques (Ordonnance sur l'appariement de données) |  | 2014-01-15 | 2014-01-15 ([RO 2013 5475](https://fedlex.data.admin.ch/eli/oc/2013/872)) |
