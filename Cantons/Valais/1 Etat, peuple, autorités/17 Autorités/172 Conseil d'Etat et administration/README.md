@@ -14,7 +14,7 @@
 | [172.12](172.12%20Loi%20concernant%20les%20traitements%20des%20magistrats%20de%20l%27ordre%20ex%C3%A9cutif.md) | Loi concernant les traitements des magistrats de l'ordre exécutif |  | 1996-01-01 | 2015-01-01 |
 | [172.13](172.13%20Loi%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats.md) | Loi sur la prévoyance professionnelle des magistrats |  | 2000-01-01 | 2015-01-01 |
 | [172.130](172.130%20Ordonnance%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats.md) | Ordonnance sur la prévoyance professionnelle des magistrats |  | 2000-01-01 | 2015-01-01 |
-| [172.132](172.132%20R%C3%A8glement%20concernant%20le%20r%C3%A9gime%20de%20pensions%20des%20magistrats%20de%20l%27ordre%20ex%C3%A9cutif%2C%20judiciaire%E2%80%A6.md) | Règlement concernant le régime de pensions des magistrats de l'ordre exécutif, judiciaire et du ministère public |  | 2000-01-01 | 2008-01-01 |
+| [172.132](172.132%20R%C3%A8glement%20concernant%20le%20r%C3%A9gime%20de%20pensions%20des%20magistrats.md) | Règlement concernant le régime de pensions des magistrats |  | 2000-01-01 | 2015-01-01 |
 | [172.15](172.15%20Loi%20sur%20l%27organisation%20et%20les%20attributions%20des%20conseils%20de%20districts.md) | Loi sur l'organisation et les attributions des conseils de districts |  | 1855-11-20 | 1855-12-23 |
 | [172.16](172.16%20Loi%20sur%20les%20attributions%20des%20pr%C3%A9fets.md) | Loi sur les attributions des préfets |  | 1850-05-24 | 1850-05-24 |
 | [172.2](172.2%20Loi%20sur%20le%20personnel%20de%20l%E2%80%99Etat%20du%20Valais%20%28loi%20sur%20le%20statut%20des%20fonctionnaires%29.md) | Loi sur le personnel de l’Etat du Valais | loi sur le statut des fonctionnaires | 2005-05-01 | 2011-07-01 |
