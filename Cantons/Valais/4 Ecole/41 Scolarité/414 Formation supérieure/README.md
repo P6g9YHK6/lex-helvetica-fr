@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -14,8 +14,9 @@
 | [414.300](414.300%20R%C3%A8glement%20d%27%C3%A9tudes%20concernant%20les%20fili%C3%A8res%20%C3%A9cole%20sup%C3%A9rieure%20%28ES%29%20du%20social%20Valais%20%28R%C3%A8glement%20ES%20Social%29.md) | Règlement d'études concernant les filières école supérieure (ES) du social Valais | Règlement ES Social | 2013-09-01 | 2013-09-01 |
 | [414.310](414.310%20Arr%C3%AAt%C3%A9%20concernant%20les%20taxes%20et%20contributions%20%C3%A0%20charge%20des%20%C3%A9tudiants%20des%20fili%C3%A8res%20ES%20%28%C3%A9cole%E2%80%A6.md) | Arrêté concernant les taxes et contributions à charge des étudiants des filières ES (école supérieure) du social Valais |  | 2013-09-01 | 2013-09-01 |
 | [414.7](414.7%20Convention%20intercantonale%20sur%20la%20Haute%20Ecole%20Sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28HES-SO%29.md) | Convention intercantonale sur la Haute Ecole Spécialisée de Suisse occidentale | HES-SO | 2013-01-01 | 2013-01-01 |
+| [414.701](414.701%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%E2%80%A6%20%28HES-SO%20Valais-Wallis%2C%20OSP-HES-SO%20VS%29.md) | Ordonnance concernant le statut du personnel de la Haute école spécialisée de Suisse occidentale Valais/Wallis (HES-SO Valais/Wallis) | OSP-HES-SO VS | 2015-01-01 | 2015-01-01 |
+| [414.702](414.702%20Ordonnance%20concernant%20le%20traitement%20du%20personnel%20de%20la%20Haute%E2%80%A6%20%28HES-SO%20Valais-Wallis%2C%20OTP-HES-SO%20VS%29.md) | Ordonnance concernant le traitement du personnel de la Haute école spécialisée de Suisse occidentale Valais/Wallis (HES-SO Valais/Wallis) | OTP-HES-SO VS | 2015-01-01 | 2015-01-01 |
 | [414.71](414.71%20Accord%20intercantonal%20sur%20les%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%C3%A0%20partir%20de%202005%20%28AHES%29.md) | Accord intercantonal sur les hautes écoles spécialisées à partir de 2005 | AHES | 2005-01-01 | 2005-01-01 |
-| [414.73](414.73%20Loi%20d%27application%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20Valais%20%28HES-Valais%29.md) | Loi d'application sur la Haute école spécialisée Valais (HES-Valais) |  | 2000-02-01 | 2012-09-01 |
+| [414.73](414.73%20Loi%20d%27application%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20Valais%20%28HES-Valais%29.md) | Loi d'application sur la Haute école spécialisée Valais (HES-Valais) |  | 2000-02-01 | 2015-01-01 |
 | [414.733](414.733%20R%C3%A8glement%20concernant%20la%20valorisation%20et%20l%27exploitation%20des%20r%C3%A9sultats%20acquis%20par%20la%20recherche%E2%80%A6%20%28RPIVHES%29.md) | Règlement concernant la valorisation et l'exploitation des résultats acquis par la recherche de la HES-Valais et de la HEVs2 | RPIVHES | 2007-01-01 | 2010-01-01 |
-| [414.734](414.734%20Arr%C3%AAt%C3%A9%20concernant%20les%20taxes%20d%27%C3%A9tudes%20per%C3%A7ues%20aupr%C3%A8s%20des%20%C3%A9tudiants%20des%20fili%C3%A8res%20bachelor%20HES-SO%E2%80%A6.md) | Arrêté concernant les taxes d'études perçues auprès des étudiants des filières bachelor HES-SO valaisannes |  | 1998-08-01 | 2011-09-19 |
 | [414.75](414.75%20Convention%20intercantonale%20relative%20au%20contr%C3%B4le%20parlementaire%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28HES-SO%29.md) | Convention intercantonale relative au contrôle parlementaire sur la Haute école spécialisée de Suisse occidentale (HES-SO) | HES-SO | 2003-10-01 | 2003-10-01 |
