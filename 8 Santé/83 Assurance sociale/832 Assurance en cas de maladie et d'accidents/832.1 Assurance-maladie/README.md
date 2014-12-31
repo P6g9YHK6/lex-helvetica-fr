@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -39,4 +39,5 @@
 | [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202012%20permettant%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 28 novembre 2011 sur les indices du niveau des prix et sur les primes moyennes 2012 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2012-01-01 | 2012-01-01 ([RO 2011 6259](https://fedlex.data.admin.ch/eli/oc/2011/880)) |
 | [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202013%20permettant%E2%80%A6%20%282012%29.md) | Ordonnance du DFI du 7 décembre 2012 sur les indices du niveau des prix et sur les primes moyennes 2013 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2013-01-01 | 2013-01-01 ([RO 2012 7163](https://fedlex.data.admin.ch/eli/oc/2012/868)) |
 | [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202014%20permettant%E2%80%A6%20%282013%29.md) | Ordonnance du DFI du 8 novembre 2013 sur les indices du niveau des prix et sur les primes moyennes 2014 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2014-01-01 | 2014-01-01 ([RO 2013 4527](https://fedlex.data.admin.ch/eli/oc/2013/802)) |
+| [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202015%20permettant%E2%80%A6%20%282014%29.md) | Ordonnance du DFI du 27 novembre 2014 sur les indices du niveau des prix et sur les primes moyennes 2015 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2015-01-01 | 2015-01-01 ([RO 2014 4671](https://fedlex.data.admin.ch/eli/oc/2014/780)) |
 | [832.14](832.14%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27adaptation%20des%20participations%20cantonales%20aux%20co%C3%BBts%20des%20traitements%20hospitaliers%E2%80%A6.md) | Loi fédérale du 21 juin 2002 sur l'adaptation des participations cantonales aux coûts des traitements hospitaliers dispensés dans le canton selon la loi fédérale sur l'assurance-maladie |  | 2002-01-01 | 2008-01-01 ([RO 2008 9](https://fedlex.data.admin.ch/eli/oc/2008/5)) |
