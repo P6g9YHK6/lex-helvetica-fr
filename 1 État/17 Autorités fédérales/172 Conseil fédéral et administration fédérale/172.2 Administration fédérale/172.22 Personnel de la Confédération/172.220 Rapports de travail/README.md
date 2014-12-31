@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [172.220.111.310.1](172.220.111.310.1%20Ordonnance%20du%20DFAE%20sur%20les%20prestations%20accord%C3%A9es%20aux%20employ%C3%A9s%20de%20l%27administration%20f%C3%A9d%C3%A9rale%20en%20vue%E2%80%A6.md) | Ordonnance du DFAE du 8 mars 2002 sur les prestations accordées aux employés de l'administration fédérale en vue de leur engagement par des organisations internationales |  | 2002-01-01 | 2002-01-01 ([RO 2002 1890](https://fedlex.data.admin.ch/eli/oc/2002/278)) |
 | [172.220.111.310.2](172.220.111.310.2%20Ordonnance%20du%20DDPS%20sur%20le%20personnel%20militaire%20%28O%20pers%20mil%29.md) | Ordonnance du DDPS du 9 décembre 2003 sur le personnel militaire (O pers mil) | O pers mil | 2004-01-01 | 2014-10-01 ([RO 2014 2813](https://fedlex.data.admin.ch/eli/oc/2014/487)) |
 | [172.220.111.331](172.220.111.331%20Ordonnance%20du%20DDPS%20sur%20la%20r%C3%A9duction%20du%20versement%20du%20salaire%20durant%20le%20cong%C3%A9%20de%20pr%C3%A9retraite.md) | Ordonnance du DDPS du 25 avril 2013 sur la réduction du versement du salaire durant le congé de préretraite |  | 2013-05-15 | 2013-05-15 ([RO 2013 1249](https://fedlex.data.admin.ch/eli/oc/2013/278)) |
+| [172.220.111.332](172.220.111.332%20Ordonnance%20du%20DFF%20sur%20la%20r%C3%A9duction%20du%20salaire%20vers%C3%A9%20durant%20le%20cong%C3%A9%20de%20pr%C3%A9retraite.md) | Ordonnance du DFF du 24 novembre 2014 sur la réduction du salaire versé durant le congé de préretraite |  | 2015-01-01 | 2015-01-01 ([RO 2014 4337](https://fedlex.data.admin.ch/eli/oc/2014/712)) |
 | [172.220.111.342.1](172.220.111.342.1%20Ordonnance%20du%20DDPS%20sur%20les%20allocations%20dans%20le%20service%20de%20vol%20du%20DDPS%20%28Ordonnance%E2%80%A6.md) | Ordonnance du DDPS du 15 mai 2003 sur les allocations dans le service de vol du DDPS (Ordonnance sur les allocations de vol du DDPS) |  | 2003-06-01 | 2008-07-01 ([RO 2008 2741](https://fedlex.data.admin.ch/eli/oc/2008/383)) |
 | [172.220.111.342.3](172.220.111.342.3%20Ordonnance%20du%20DDPS%20sur%20l%27indemnisation%20des%20employ%C3%A9s%20du%20DDPS%20pour%E2%80%A6%20%28Ordonnance%20sur%20l%27indemnisation%20SFE%29.md) | Ordonnance du DDPS du 25 octobre 2013 sur l'indemnisation des employés du DDPS pour les prestations de service du feu d'établissement (Ordonnance sur l'indemnisation SFE) |  | 2014-01-01 | 2014-01-01 ([RO 2013 3699](https://fedlex.data.admin.ch/eli/oc/2013/693)) |
 | [172.220.111.343.1](172.220.111.343.1%20Ordonnance%20du%20DDPS%20r%C3%A9gissant%20l%27%C3%A9valuation%20des%20fonctions%20particuli%C3%A8res%20du%20DDPS%20%28Ordonnance%E2%80%A6.md) | Ordonnance du DDPS du 21 juin 2005 régissant l'évaluation des fonctions particulières du DDPS (Ordonnance sur l'évaluation des fonctions du DDPS) |  | 2005-07-01 | 2014-01-01 ([RO 2013 3703](https://fedlex.data.admin.ch/eli/oc/2013/694)) |
