@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -22,7 +22,6 @@
 | [916.441.22](916.441.22%20Ordonnance%20concernant%20l%E2%80%99%C3%A9limination%20des%20sous-produits%20animaux%20%28OESPA%29.md) | Ordonnance concernant l’élimination des sous-produits animaux (OESPA) | OESPA | 2011-07-01 | 2014-07-01 ([RO 2014 1691](https://fedlex.data.admin.ch/eli/oc/2014/325)) |
 | [916.443.10](916.443.10%20Ordonnance%20concernant%20l%27importation%2C%20le%20transit%20et%20l%27exportation%20d%27animaux%20et%20de%20produits%E2%80%A6%20%28OITE%29.md) | Ordonnance du 18 avril 2007 concernant l'importation, le transit et l'exportation d'animaux et de produits animaux (OITE) | OITE | 2007-05-01 | 2014-08-01 ([RO 2014 2243](https://fedlex.data.admin.ch/eli/oc/2014/376)) |
 | [916.443.102](916.443.102%20Ordonnance%20de%20l%27OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20l%27influenza%E2%80%A6.md) | Ordonnance de l'OSAV du 11 novembre 2014 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire en provenance d'Allemagne |  | 2014-11-12 | 2014-12-31 ([RO 2015 29](https://fedlex.data.admin.ch/eli/oc/2015/9)) |
-| [916.443.102.3](916.443.102.3%20Ordonnance%20de%20l%27OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20l%27influenza%E2%80%A6.md) | Ordonnance de l'OSAV du 1<sup>er</sup> décembre 2014 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire en provenance des Pays-Bas |  | 2014-12-03 | 2014-12-25 ([RO 2015 35](https://fedlex.data.admin.ch/eli/oc/2015/11)) |
 | [916.443.102.4](916.443.102.4%20Ordonnance%20de%20l%27OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20en%20Suisse%E2%80%A6.md) | Ordonnance de l'OSAV du 19 décembre 2014 instituant des mesures destinées à prévenir l'introduction en Suisse de l'influenza aviaire en provenance d'Italie |  | 2014-12-20 | 2014-12-20 ([RO 2015 39](https://fedlex.data.admin.ch/eli/oc/2015/12)) |
 | [916.443.105](916.443.105%20Ordonnance%20de%20l%27OSAV%20relative%20%C3%A0%20des%20mesures%20de%20lutte%20contre%20l%27an%C3%A9mie%20infectieuse%20%C3%A9quine%20chez%E2%80%A6.md) | Ordonnance de l'OSAV du 13 septembre 2010 relative à des mesures de lutte contre l'anémie infectieuse équine chez les équidés provenant de Roumanie |  | 2010-10-01 | 2013-07-01 ([RO 2013 2127](https://fedlex.data.admin.ch/eli/oc/2013/452)) |
 | [916.443.106](916.443.106%20Ordonnance%20du%20DFI%20sur%20le%20contr%C3%B4le%20de%20l%27importation%20et%20du%20transit%E2%80%A6%20%28Ordonnance%20sur%20les%20contr%C3%B4les%20OITE%29.md) | Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE) |  | 2007-07-01 | 2015-01-12 ([RO 2015 43](https://fedlex.data.admin.ch/eli/oc/2015/13)) |
