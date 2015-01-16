@@ -4,7 +4,7 @@ nr: "H 1 50"
 title: "Loi sur le réseau des transports publics"
 short: "LRTP"
 link: "https://www.lexfind.ch/fe/de/tol/31452"
-version_date: "2014-01-18"
+version_date: "2015-01-17"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Principe <a id="art-1"></a>
 
-1 L’ensemble des modes de transports collectifs et semi-collectifs est organisé de manière à offrir un réseau complet au service des déplacements des personnes à l’intérieur du canton et avec les régions voisines. 2 Les modes de transports cités à l’alinéa 1 et les modes de déplacement individuels sont conçus et organisés dans une perspective complémentaire.(1) 3 D’entente avec les entreprises exploitant des lignes de transports publics, le Conseil d’Etat établit un plan directeur du réseau qui détermine son évolution pour une période pluriannuelle. Le plan directeur du réseau ou ses modifications sont présentés, avant leur adoption par le Conseil d’Etat, dans un rapport soumis au Grand Conseil qui peut formuler ses recommandations par voie de résolution dans un délai de trois mois.(2)
+1 L’ensemble des modes de transports collectifs et semi-collectifs est organisé de manière à offrir un réseau complet au service des déplacements des personnes à l’intérieur du canton et avec les régions voisines. 2 Les modes de transports cités à l’alinéa 1 et les modes de déplacement individuels sont conçus et organisés dans une perspective complémentaire.(1) 3 D’entente avec les entreprises exploitant des lignes de transports publics, le Conseil d’Etat établit un plan directeur du réseau qui détermine son évolution pour une période pluriannuelle. Le plan directeur du réseau ou ses modifications sont adressés, en vue de leur approbation, au Grand Conseil qui se prononce sous forme de résolution dans un délai de 3 mois.(11)
 
 ### Art. 2 Offre de base <a id="art-2"></a>
 
@@ -103,9 +103,9 @@ Le Conseil d’Etat édicte les dispositions d’application de la présente loi
 
 L’article 7, alinéas 2 et 3, et l’article 8, alinéas 2 et 3, ne sont pas applicables aux tronçons de lignes pour lesquels la concession a été délivrée avant l’entrée en vigueur de la présente loi.
 
-### Art. 12(5) Disposition expérimentale sur le suivi des projets et des travaux <a id="art-12"></a>
+### Art. 12(5) Suivi des projets et des travaux(11) <a id="art-12"></a>
 
-1 La commission des transports du Grand Conseil désigne une délégation formée d’un député par parti représenté en son sein, dont elle désigne le président et le vice-président, pour suivre l’élaboration du projet de réseau au sens de l’article 4 de la présente loi et l’avancement de sa réalisation. 2 La délégation convoque régulièrement les responsables des projets et des travaux pour remplir la mission qui lui est confiée. Elle présente tous les 6 mois un rapport à la commission des transports. Celle-ci le transmet ensuite au Grand Conseil accompagné, le cas échéant, de ses recommandations. 3 Le présent article est adopté à titre expérimental pour une durée de 2 ans. Il est soumis à la loi concernant la législation expérimentale du 14 décembre 1995, dans le but d’expérimenter le fonctionnement d’une délégation réduite de députés pour suivre l’avancement des projets de lignes de tramway, ainsi que leur réalisation et s’assurer ainsi que les objectifs fixés par le Grand Conseil à cet égard sont poursuivis.
+1 La commission des transports du Grand Conseil désigne une délégation formée d’un député par parti représenté en son sein, dont elle désigne le président et le vice-président, pour suivre l’élaboration du projet de réseau au sens de l’article 4 de la présente loi et l’avancement de sa réalisation. 2 La délégation convoque régulièrement les responsables des projets et des travaux pour remplir la mission qui lui est confiée. Elle présente tous les 6 mois un rapport à la commission des transports. Celle-ci le transmet ensuite au Grand Conseil accompagné, le cas échéant, de ses recommandations.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -132,3 +132,6 @@ chap. III, 9, chap. IV (10-11); n.t. : 2 phr. 1, 4-7
 | 10. n. : 9/1d; | 08.11.2013 | 18.01.2014 |
 
 n.t. : 4/1 phr. 1, 4/1a, 4/1b 3°, 4/1b 4°, 4/1c, 4/2, 4/3, 4/4, 9/1 phr. 1, 9/1b, 9/1c
+
+| 11. n.t. : 1/3, 12 (note); a. : 12/3 | 14.11.2014 | 17.01.2015 |
+|---|---|---|
