@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2014-06-14"
+version_date: "2015-01-17"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -308,7 +308,7 @@ Le conseil municipal peut munir une délibération de la clause d’urgence, si 
 
 ##### Art. 36C(5) Décision sur la prise en considération <a id="art-36c"></a>
 
-1 Au plus tard avant l’échéance d’un délai de 4 mois suivant la constatation de l’aboutissement de l’initiative valable, celle-ci est portée à l’ordre du jour du conseil municipal avec un rapport du maire ou du conseil administratif sur sa prise en considération.(40) 2 Le conseil municipal se prononce sur la prise en considération de l’initiative au plus tard 12 mois après la constatation de son aboutissement; ce délai est suspendu en cas de recours contre la décision sur la validité de l’initiative.(40) 3 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le conseil municipal décide immédiatement de préparer ou non un contreprojet qui peut, le cas échéant, être approuvé lors de la même séance.(40) 4 L’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 2 vaut décision de refus de l’initiative sans contreprojet. (40) 5 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement. (40)
+1 Au plus tard avant l’échéance d’un délai de 3 mois suivant la publication dans la Feuille d’avis officielle de la décision du Conseil d’Etat sur la validité de l’initiative, celle-ci est portée à l’ordre du jour du conseil municipal avec un rapport du maire ou du conseil administratif sur sa prise en considération. Ce délai est suspendu en cas de recours contre la décision sur la validité de l’initiative.(44) 2 Le conseil municipal se prononce sur la prise en considération de l’initiative au plus tard 12 mois après la constatation de son aboutissement; ce délai est suspendu en cas de recours contre la décision sur la validité de l’initiative.(40) 3 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le conseil municipal décide immédiatement de préparer ou non un contreprojet qui peut, le cas échéant, être approuvé lors de la même séance.(40) 4 L’absence de décision du conseil municipal dans le délai prescrit à l’alinéa 2 vaut décision de refus de l’initiative sans contreprojet. (40) 5 La décision du conseil municipal est affichée et ne peut être modifiée ultérieurement. (40)
 
 ##### Art. 36D(5) Acceptation <a id="art-36d"></a>
 
@@ -769,3 +769,4 @@ n.t. : 30/1k 5°, 83/1
 | 42. n.t. : 6, 39/2 | 11.04.2014 | 14.06.2014 |
 |---|---|---|
 | 43. n.t. : rectification selon 7C/1, B 2 05 (49) | 15.05.2014 | 15.05.2014 |
+| 44. n.t. : 36C/1 | 14.11.2014 | 17.01.2015 |
