@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2014-02-15"
+version_date: "2015-01-17"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -32,7 +32,7 @@ Conformément à la loi sur le domaine public, du 24 juin 1961, les voies publiq
 
 ##### Art. 2(27) Plan directeur du réseau routier <a id="art-2"></a>
 
-1 Le Conseil d’Etat établit un plan directeur du réseau routier, formé par les voies publiques, qui détermine l’évolution de la gestion de la circulation pour une période quadriennale. Le plan directeur est revu au début de chaque législature. 2 Le plan directeur ou ses modifications sont présentés, avant leur adoption par le Conseil d’Etat, dans un rapport soumis au Grand Conseil qui peut formuler ses recommandations par voie de résolution dans un délai de six mois.
+1 Le Conseil d’Etat établit un plan directeur du réseau routier, formé par les voies publiques, qui détermine l’évolution de la gestion de la circulation pour une période quadriennale. Le plan directeur est revu au début de chaque législature. 2 Le plan directeur ou ses modifications sont adressés, en vue de leur approbation, au Grand Conseil qui se prononce sous forme de résolution dans un délai de 3 mois. (40)
 
 #### Section 2A(27) Hiérarchie du réseau routier
 
@@ -74,7 +74,7 @@ La classification des voies publiques peut être révisée en tout temps, mais d
 
 #### Art. 7(16) Compétences du département(26) <a id="art-7"></a>
 
-Surveillance 1 Le département assume la surveillance générale de toutes les voies du canton ouvertes au public. 2 A ce titre, il statue sur les projets de création ou de modification de voies publiques cantonales et communales ainsi que des voies privées, y compris leurs dépendances avant leur exécution. L’autorisation de construire délivrée par le département est indépendante de la nécessité éventuelle d’obtenir une permission ou une concession pour une utilisation du domaine public en vertu de l’article 56.(26) 3 L’autorisation du département porte sur le tracé, le gabarit, les alignements et les niveaux en veillant à ce que soient pris en compte : les besoins des piétons, valides ou handicapés, des deux-roues, des véhicules des transports publics et des services d’urgence, ainsi que les besoins de l’approvisionnement, des livraisons et de l’accès de la clientèle des commerces et des industries.(26) 4 Le département veille à la bonne exécution et coordination des travaux, en particulier ceux en sous-sol, à l’occasion de chantiers concernant le domaine public. Il peut, en outre, ordonner l’exécution de travaux, notamment pour des motifs de sécurité. 5 La loi sur les constructions et les installations diverses, du 14 avril 1988, est, au surplus, applicable. (26) Projets importants 6 Tout projet important de création ou de modification de voies publiques est soumis à l’enquête publique, selon la procédure définie pour l’adoption des plans localisés de quartier, au sens des articles 1 et suivants de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et au préavis de la commission d’urbanisme. L’enquête publique n’a cependant pas lieu si le projet est compris à l’intérieur du périmètre d’un plan localisé de quartier ou d’un plan de site déjà adopté.(26) 7 Le préavis de la commission d’urbanisme se fonde notamment sur une étude de la justification de la route projetée ainsi que de ses effets sur l’environnement, y compris sur l’affectation des bâtiments et installations avoisinants.(26) Procédures simplifiées 8 Lorsque des projets soumis à l’agrément du département au sens de l'alinéa 2 sont de peu d'importance ou revêtent un caractère provisoire, ils peuvent être instruits selon les règles applicables à la procédure accélérée ou à la procédure par annonce de travaux.(26)
+Surveillance 1 Le département assume la surveillance générale de toutes les voies du canton ouvertes au public. 2 A ce titre, il statue sur les projets de création ou de modification de voies publiques cantonales et communales ainsi que des voies privées, y compris leurs dépendances avant leur exécution. L’autorisation de construire délivrée par le département est indépendante de la nécessité éventuelle d’obtenir une permission ou une concession pour une utilisation du domaine public en vertu de l’article 56.(26) 3 L’autorisation du département porte sur le tracé, le gabarit, les alignements et les niveaux en veillant à ce que soient pris en compte : les besoins des piétons, valides ou handicapés, des deux-roues, des véhicules des transports publics et des services d’urgence, ainsi que les besoins de l’approvisionnement, des livraisons et de l’accès de la clientèle des commerces et des industries.(26) 4 Le département veille à la bonne exécution et coordination des travaux, en particulier ceux en sous-sol, à l’occasion de chantiers concernant le domaine public. Il peut, en outre, ordonner l’exécution de travaux, notamment pour des motifs de sécurité. 5 La loi sur les constructions et les installations diverses, du 14 avril 1988, est, au surplus, applicable. (26) Projets importants 6 Tout projet important de création ou de modification de voies publiques est soumis à l’enquête publique, selon la procédure définie pour l’adoption des plans localisés de quartier, au sens des articles 1 et suivants de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et au préavis de la commission d’urbanisme. L’enquête publique n’a cependant pas lieu si le projet est compris à l’intérieur du périmètre d’un plan localisé de quartier ou d’un plan de site déjà adopté.(26) 7 Le préavis de la commission d’urbanisme se fonde notamment sur une étude de la justification de la route projetée ainsi que de ses effets sur l’environnement, y compris sur l’affectation des bâtiments et installations avoisinants.(26) 8 Lorsque des projets soumis à l’agrément du département au sens de l'alinéa 2 sont de peu d'importance ou revêtent un caractère provisoire, ils peuvent être instruits selon les règles applicables à la procédure accélérée ou à la procédure par annonce de travaux.(26)
 
 #### Art. 8(26) Compétences du Grand Conseil <a id="art-8"></a>
 
@@ -218,7 +218,7 @@ L’autorité compétente exécute ou fait exécuter les travaux avec les matér
 
 #### Art. 35 Champ d’application <a id="art-35"></a>
 
-1 Sont soumis aux dispositions du présent chapitre non seulement les chemins privés qui sont immatriculés comme tels au registre foncier mais toute parcelle de terrain présentant le caractère d’un passage ouvert au public, à l’exception des passages servant exclusivement de desserte agricole. Immatriculation 2 Ces chemins doivent être immatriculés au registre foncier à la diligence des propriétaires. 3 A défaut, la commune fait procéder d’office à l’immatriculation aux frais des intéressés. 4 Les chemins créés dans le cadre d’un remaniement parcellaire sont soumis à la loi sur les améliorations foncières, du 5 juin 1987. (14)
+1 Sont soumis aux dispositions du présent chapitre non seulement les chemins privés qui sont immatriculés comme tels au registre foncier mais toute parcelle de terrain présentant le caractère d’un passage ouvert au public, à l’exception des passages servant exclusivement de desserte agricole. Immatriculation 2 Ces chemins doivent être immatriculés au registre foncier à la diligence des propriétaires. 3 A défaut, la commune fait procéder d’office à l’immatriculation aux frais des intéressés. Améliorations foncières 4 Les chemins créés dans le cadre d’un remaniement parcellaire sont soumis à la loi sur les améliorations foncières, du 5 juin 1987. (14)
 
 ### Section 2 Immatriculation de nouveaux chemins privés
 
@@ -622,3 +622,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 | 37. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75, 90/2) | 03.09.2012 | 03.09.2012 |
 | 38. n.t. : 24 | 04.10.2013 | 01.01.2014 |
 | 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75) | 15.02.2014 | 15.02.2014 |
+| 40. n.t. : 2/2 | 14.11.2014 | 17.01.2015 |
