@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2014-02-15"
+version_date: "2015-01-17"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -32,7 +32,7 @@ Conformément à la loi sur le domaine public, du 24 juin 1961, les voies publiq
 
 ##### Art. 2(27) Plan directeur du réseau routier <a id="art-2"></a>
 
-1 Le Conseil d’Etat établit un plan directeur du réseau routier, formé par les voies publiques, qui détermine l’évolution de la gestion de la circulation pour une période quadriennale. Le plan directeur est revu au début de chaque législature. 2 Le plan directeur ou ses modifications sont présentés, avant leur adoption par le Conseil d’Etat, dans un rapport soumis au Grand Conseil qui peut formuler ses recommandations par voie de résolution dans un délai de six mois.
+1 Le Conseil d’Etat établit un plan directeur du réseau routier, formé par les voies publiques, qui détermine l’évolution de la gestion de la circulation pour une période quadriennale. Le plan directeur est revu au début de chaque législature. 2 Le plan directeur ou ses modifications sont adressés, en vue de leur approbation, au Grand Conseil qui se prononce sous forme de résolution dans un délai de 3 mois. (40)
 
 #### Section 2A(27) Hiérarchie du réseau routier
 
@@ -622,3 +622,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 | 37. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75, 90/2) | 03.09.2012 | 03.09.2012 |
 | 38. n.t. : 24 | 04.10.2013 | 01.01.2014 |
 | 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75) | 15.02.2014 | 15.02.2014 |
+| 40. n.t. : 2/2 | 14.11.2014 | 17.01.2015 |
