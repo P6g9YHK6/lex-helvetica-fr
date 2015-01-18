@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [561.1](561.1%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-05-31 | 2015-01-01 |
-| [561.10](561.10%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20police%20neuch%C3%A2teloise%20%28RELPol%29.md) | Règlement d'exécution de la loi sur la police neuchâteloise | RELPol | 2005-06-01 | 2014-01-27 |
+| [561.10](561.10%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20police%20neuch%C3%A2teloise%20%28RELPol%29.md) | Règlement d'exécution de la loi sur la police neuchâteloise | RELPol | 2005-06-01 | 2015-01-19 |
 | [561.100](561.100%20R%C3%A8glement%20sur%20l%27usage%20des%20armes%20par%20la%20police.md) | Règlement sur l'usage des armes par la police |  | 1988-12-05 | 1988-12-05 |
 | [561.11](561.11%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20de%20la%20police%20neuch%C3%A2teloise.md) | Arrêté fixant le tarif des émoluments de la police neuchâteloise |  | 2014-01-01 | 2014-01-01 |
 | [561.13](561.13%20Arr%C3%AAt%C3%A9%20concernant%20les%20dispositifs%20d%27alarme%20contre%20les%20agressions%2C%20l%27effraction%20et%20le%20vol.md) | Arrêté concernant les dispositifs d'alarme contre les agressions, l'effraction et le vol |  | 2004-03-10 | 2014-01-01 |
