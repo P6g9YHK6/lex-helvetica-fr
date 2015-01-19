@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 68](https://img.shields.io/badge/Actes-68-A3261F)
+![Actes: 69](https://img.shields.io/badge/Actes-69-A3261F)
 
 ## Actes
 
@@ -76,3 +76,4 @@
 | [0.362.380.059](0.362.380.059%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Echange de notes du 24 avril 2014 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 259/2014 modifiant le règlement (CE) n<sup>o</sup> 539/2001 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa pour franchir les frontières extérieures des Etats membres (Développement de l'acquis de Schengen) |  | 2014-04-24 | 2014-04-24 ([RO 2014 991](https://fedlex.data.admin.ch/eli/oc/2014/223)) |
 | [0.362.380.060](0.362.380.060%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Echange de notes du 6 juin 2014 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 509/2014 modifiant le règlement (CE) n<sup>o</sup> 539/2001 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa pour franchir les frontières extérieures des Etats membres (Développement de l'acquis Schengen) |  | 2014-06-06 | 2014-06-06 ([RO 2014 1715](https://fedlex.data.admin.ch/eli/oc/2014/328)) |
 | [0.362.380.061](0.362.380.061%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 25 juin 2014 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 656/2014 établissant des règles pour la surveillance des frontières maritimes extérieures dans le cadre de la coopération opérationnelle coordonnée par Frontex (Développement de l'acquis Schengen) |  | 2014-06-25 | 2014-06-25 ([RO 2014 2347](https://fedlex.data.admin.ch/eli/oc/2014/395)) |
+| [0.362.380.062](0.362.380.062%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Echange de notes du 7 novembre 2013 entre la Suisse et l'Union européenne concernant la reprise du Règlement (UE) n<sup>o</sup> 1053/2013 portant création d'un mécanisme d'évaluation et de contrôle destiné à vérifier l'application de l'acquis de Schengen (Développement de l'acquis de Schengen) |  | 2015-01-20 | 2015-01-20 ([RO 2015 339](https://fedlex.data.admin.ch/eli/oc/2015/42)) |
