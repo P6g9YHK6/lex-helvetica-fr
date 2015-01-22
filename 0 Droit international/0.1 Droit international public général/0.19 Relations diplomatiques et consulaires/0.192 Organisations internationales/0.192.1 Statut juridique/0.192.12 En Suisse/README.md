@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 88](https://img.shields.io/badge/Actes-88-A3261F)
+![Actes: 89](https://img.shields.io/badge/Actes-89-A3261F)
 
 ## Actes
 
@@ -87,6 +87,7 @@
 | [0.192.122.931](0.192.122.931%20Accord%20avec%20l%27Association%20des%20Pays%20Exportateurs%20de%20Minerai%20de%20Fer%20pour%20r%C3%A9gler%20le%20statut%E2%80%A6%20%281976%29.md) | Accord du 9 décembre 1976 entre le Conseil fédéral suisse et l'Association des Pays Exportateurs de Minerai de Fer pour régler le statut juridique de cette association en Suisse |  | 1976-12-28 | 1976-12-28 ([RO 1977 1580](https://fedlex.data.admin.ch/eli/oc/1977/1580_1580_1580)) |
 | [0.192.122.935](0.192.122.935%20%C3%89change%20de%20lettres%20concernant%20le%20statut%20juridique%20en%20Suisse%20du%20Comit%C3%A9%20intergouvernemental%20pour%E2%80%A6%20%281954%29.md) | Échange de lettres des 7 avril/3 mai 1954 concernant le statut juridique en Suisse du Comité intergouvernemental pour les migrations européennes |  | 1954-05-03 | 1954-05-03 ([RO 1956 1141](https://fedlex.data.admin.ch/eli/oc/1956/1061_1141_1153)) |
 | [0.192.122.936](0.192.122.936%20%C3%89change%20de%20lettres%20avec%20l%27Organisation%20internationale%20pour%20les%20migrations%20concernant%E2%80%A6%20%28AVS-AI-APG%20et%20AC%29.md) | Échange de lettres des 26 octobre/10 novembre 1994 entre la Confédération suisse et l'Organisation internationale pour les migrations concernant le statut des fonctionnaires internationaux de nationalité suisse à l'égard des assurances sociales suisses (AVS/AI/APG et AC) |  | 1996-07-03 | 1996-07-03 ([RO 1997 609](https://fedlex.data.admin.ch/eli/oc/1997/609_609_609)) |
+| [0.192.122.945.1](0.192.122.945.1%20Accord%20avec%20la%20Fondation%20du%20World%20Economic%20Forum%20relatif%20au%20statut%20de%20la%20Fondation%20du%20World%E2%80%A6%20%282015%29.md) | Accord du 23 janvier 2015 entre le Conseil fédéral suisse et la Fondation du World Economic Forum relatif au statut de la Fondation du World Economic Forum en Suisse |  | 2015-01-23 | 2015-01-23 ([RO 2015 519](https://fedlex.data.admin.ch/eli/oc/2015/73)) |
 | [0.192.122.971](0.192.122.971%20Convention%20concernant%20la%20Banque%20des%20r%C3%A8glements%20internationaux%20%28avec%20Charte%20constitutive%E2%80%A6%20%281930%29.md) | Convention du 20 janvier 1930 concernant la Banque des règlements internationaux (avec Charte constitutive et statuts de la Banque) |  | 1930-02-26 | 1969-12-10 ([RO 1970 464](https://fedlex.data.admin.ch/eli/oc/1970/463_464_464)) |
 | [0.192.122.971.1](0.192.122.971.1%20Protocole%20relatif%20aux%20immunit%C3%A9s%20de%20la%20Banque%20des%20r%C3%A8glements%20internationaux%20%281936%29.md) | Protocole du 30 juillet 1936 relatif aux immunités de la Banque des règlements internationaux |  | 1937-05-24 | 2008-04-30 ([RO 2008 3699](https://fedlex.data.admin.ch/eli/oc/2008/487)) |
 | [0.192.122.971.3](0.192.122.971.3%20Accord%20avec%20la%20Banque%20des%20r%C3%A8glements%20internationaux%20en%20vue%20de%20d%C3%A9terminer%20le%20statut%20juridique%E2%80%A6%20%281987%29.md) | Accord du 10 février 1987 entre le Conseil fédéral suisse et la Banque des règlements internationaux en vue de déterminer le statut juridique de la Banque en Suisse |  | 1987-02-10 | 2003-01-13 ([RO 2004 763](https://fedlex.data.admin.ch/eli/oc/2004/79)) |
