@@ -4,7 +4,7 @@ nr: "C 1 20"
 title: "Loi sur les bourses et prêts d'études"
 short: "LBPE"
 link: "https://www.lexfind.ch/fe/de/tol/31007"
-version_date: "2014-09-06"
+version_date: "2015-01-23"
 type: "Loi"
 in_force_since: "2004-08-24"
 source_format: "pdf"
@@ -89,7 +89,7 @@ Des bourses et prêts peuvent être octroyés aux personnes qui remplissent les 
 - e) la reconversion rendue nécessaire par la conjoncture économique ou pour des raisons de santé, pour autant qu'elle ne soit pas financée par une assurance sociale. 2 Peuvent donner droit à des prêts :
 - a) la deuxième formation initiale de niveau secondaire II;
 - b) les deuxièmes formations de niveau HES et universitaire aboutissant à un bachelor; (2)
-- c) les études menant au master;(2)
+- c) les études menant au premier master;(6)
 - d) les études pour lesquelles les frais de formation dépassent largement les frais reconnus;
 - e) les formations de niveau secondaire II ou tertiaire lorsque la personne en formation n'a pas droit à une bourse. 3 Ne donnent pas droit aux bourses ou aux prêts :
 - a) les formations dispensées dans l’enseignement obligatoire;
@@ -249,3 +249,4 @@ n.t. : 11/1b 1°, 11/2c, 12/1c, 20/1b
 | 3. n.t. : rectification selon 7C/1, B 2 05 (28/3, 29/3) | 09.09.2013 | 09.09.2013 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (6) | 15.05.2014 | 15.05.2014 |
 | 5. n.t. : 18/2 | 05.06.2014 | 06.09.2014 |
+| 6. n.t. : rectification selon 216A/3a, B 1 01 (11/2c) | 23.01.2015 | 23.01.2015 |
