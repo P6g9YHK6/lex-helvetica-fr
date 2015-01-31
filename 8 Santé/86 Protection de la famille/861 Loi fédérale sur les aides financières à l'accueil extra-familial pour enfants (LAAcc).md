@@ -2,8 +2,8 @@
 sr: "861"
 title: "Loi fédérale du 4 octobre 2002 sur les aides financières à l'accueil extra-familial pour enfants (LAAcc)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20110201/fr"
-version_date: "2011-02-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20150201/fr"
+version_date: "2015-02-01"
 type: "Loi fédérale"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
@@ -12,7 +12,7 @@ source_format: "pdf-a"
 
 # Loi fédérale sur les aides financières à l’accueil extra-familial pour enfants 
 
-du 4 octobre 2002 (Etat le 1<sup>er</sup> février 2011)
+du 4 octobre 2002 (Etat le 1<sup>er</sup> février 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -64,7 +64,7 @@ arrête:
 
 - a. le projet a valeur de modèle pour le développement de l’accueil extra-familial pour enfants d’âge préscolaire et contribue à la création de places d’accueil;
 - b. le projet bénéficie d’un soutien financier des cantons ou des communes où il sera réalisé;
-- c. les cantons ou les communes qui déposent une demande d’aides financières ou soutiennent financièrement le projet réalisé par un tiers, fournissent au total une participation financière à l’accueil extra-familial pour enfants d’âge préscolaire au moins aussi élevée que pendant l’année civile précédant le début du projet.[^art_3-2] Accueil extra-familial pour enfants. Aides financières - LF
+- c. les cantons ou les communes qui déposent une demande d’aides financières ou soutiennent financièrement le projet réalisé par un tiers, fournissent au total une participation financière à l’accueil extra-familial pour enfants d’âge préscolaire au moins aussi élevée que pendant l’année civile précédant le début du projet.[^art_3-2] Aides financières à l’accueil extra-familial pour enfants. LF
 
 [^art_3-1]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au 31 janv. 2015 (RO 2011 307; FF 2010 1483). 
 [^art_3-2]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au 31 janv. 2015 (RO 2011 307; FF 2010 1483). 
@@ -145,8 +145,11 @@ Le Conseil fédéral édicte les dispositions d’exécution après avoir entend
 
 <sup>4</sup> La durée de validité de la présente loi est prolongée pour la dernière fois jusqu’au 31 janvier 2015.[^art_10-1]
 
+<sup>5</sup> En dérogation à l’al. 4, la présente loi est prorogée jusqu’au 31 janvier 2019.[^art_10-2]
+
 [^art_10-1]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur du 1er fév. 2011 au 31 janv. 2015 (RO 2011 307; FF 2010 1483). 
+[^art_10-2]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur du 1er fév. 2015 au 31 janv. 2019 (RO 2015 513; FF 2014 6369 6393). 
 
-Date de l’entrée en vigueur: 1er février 200313
+Date de l’entrée en vigueur: 1er février 200314
 
-<sup>13</sup> ACF du 9 déc. 2002 
+<sup>14</sup> ACF du 9 déc. 2002 
