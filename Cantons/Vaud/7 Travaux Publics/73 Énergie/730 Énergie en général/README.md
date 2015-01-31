@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [730.01](730.01%20LOI%20sur%20l%27%C3%A9nergie%20%28LVLEne%29.md) | LOI sur l'énergie | LVLEne | 2006-09-01 | 2014-07-01 |
-| [730.01.1](730.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9nergie%20%28RLVLEne%29.md) | RÈGLEMENT d'application de la loi du 16 mai 2006 sur l'énergie | RLVLEne | 2006-11-01 | 2014-08-01 |
+| [730.01.1](730.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9nergie%20%28RLVLEne%29.md) | RÈGLEMENT d'application de la loi du 16 mai 2006 sur l'énergie | RLVLEne | 2006-11-01 | 2015-02-01 |
 | [730.01.5](730.01.5%20R%C3%88GLEMENT%20sur%20le%20Fonds%20pour%20l%27%C3%A9nergie%20%28RF-Ene%29.md) | RÈGLEMENT sur le Fonds pour l'énergie | RF-Ene | 2006-11-01 | 2012-07-01 |
 | [730.05.1](730.05.1%20R%C3%88GLEMENT%20sur%20l%27utilisation%20des%20pompes%20%C3%A0%20chaleur%20%28RPCL%29.md) | RÈGLEMENT sur l'utilisation des pompes à chaleur | RPCL | 1999-05-26 | 2011-09-01 |
 | [730.11](730.11%20LOI%20sur%20le%20secteur%20%C3%A9lectrique%20%28LSecEl%29.md) | LOI sur le secteur électrique | LSecEl | 2009-10-01 | 2009-10-01 |
