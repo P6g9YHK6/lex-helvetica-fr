@@ -4,7 +4,7 @@ nr: "H 2 05"
 title: "Loi sur la navigation dans les eaux genevoises"
 short: "LNav"
 link: "https://www.lexfind.ch/fe/de/tol/31606"
-version_date: "2014-01-01"
+version_date: "2015-02-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -44,7 +44,7 @@ Le Conseil d’Etat est compétent pour :
 
 ### Art. 3 Commission des ports <a id="art-3"></a>
 
-1 Sous la désignation de « commission des ports » est constitué un organe consultatif, chargé de donner son avis sur les questions techniques concernant la rade et les aménagements des ports dans les eaux genevoises. 2 Le Conseil d'Etat définit par voie réglementaire la composition et le mode de fonctionnement de la commission.
+1 Sous la désignation de « commission des ports » est constitué un organe consultatif, chargé de donner son avis sur les questions techniques concernant la rade et les aménagements des ports dans les eaux genevoises. En matière d'autorisations de construire instruites selon la procédure accélérée, sauf exception, le préavis de la commission est exprimé, sur délégation, par le service spécialisé concerné. Si nécessaire, les exceptions sont définies par ladite commission.(4) 2 Le Conseil d'Etat définit par voie réglementaire la composition et le mode de fonctionnement de la commission.
 
 ## Chapitre II Exercice de la navigation sur le lac et les cours d'eau
 
@@ -338,3 +338,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : section 2 du chap. IV, 21, 22 | 27.08.2009 | 01.01.2011 |
 | 3. n.t. : 11/4 phr. 1, 11/4a, 11/4c | 28.06.2013 | 01.01.2014 |
+| 4. n.t. : 3/1 | 24.01.2014 | 04.02.2015 |
