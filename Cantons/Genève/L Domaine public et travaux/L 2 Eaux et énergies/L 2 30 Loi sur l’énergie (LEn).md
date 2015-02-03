@@ -4,7 +4,7 @@ nr: "L 2 30"
 title: "Loi sur l’énergie"
 short: "LEn"
 link: "https://www.lexfind.ch/fe/de/tol/31615"
-version_date: "2010-08-31"
+version_date: "2015-02-04"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -60,7 +60,7 @@ Energies renouvelables 1 Sont considérées comme des énergies renouvelables l�
 
 ### Art. 6A(7) Procédure d’autorisation énergétique <a id="art-6a"></a>
 
-1 L’article 3 de la loi sur les constructions et les installations diverses, du 14 avril 1988, s’applique par analogie à la procédure en vue d’une décision prévue par la présente loi. 2 En particulier, les décisions prévues par la présente loi qui sont liées à un projet de construction sont publiées simultanément aux autorisations définitives de construire. Elles ne sont exécutoires qu’après l’entrée en force des autorisations de construire.
+1 L’article 3 de la loi sur les constructions et les installations diverses, du 14 avril 1988, s’applique par analogie à la procédure en vue d’une décision prévue par la présente loi. 2 Lorsqu'une autorisation énergétique est liée à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril 1988, s'applique.(12)
 
 ## Chapitre II Organisation et planification énergétiques
 
@@ -360,3 +360,4 @@ n.t. : 6, 11, 13, 14, 15, 15A, 15B, 15C, 16, 20/1, 21, 22 (note), 22/1, 22B, 22E
 
 | 11. n.t. : rectification selon 7C/1, B 2 05 (9) | 31.08.2010 | 31.08.2010 |
 |---|---|---|
+| 12. n.t. : 6A/2 | 24.01.2014 | 04.02.2015 |
