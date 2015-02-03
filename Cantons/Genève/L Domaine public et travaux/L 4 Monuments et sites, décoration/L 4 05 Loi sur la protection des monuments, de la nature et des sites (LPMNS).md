@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2014-01-01"
+version_date: "2015-02-04"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -332,7 +332,7 @@ Le Conseil d’Etat désigne, par voie réglementaire, l’autorité chargée de
 
 ### Art. 47 Compétence <a id="art-47"></a>
 
-1 La commission est consultative. Elle donne son préavis sur tous les objets qui, à raison de la matière, sont de son ressort. 2 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi. 3 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ou occasionnelles.
+1 La commission est consultative. Elle donne son préavis sur tous les objets qui, à raison de la matière, sont de son ressort. 2 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi. 3 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ou occasionnelles. 4 En matière d'autorisations de construire instruites selon la procédure accélérée, sauf exception, le préavis de la commission est exprimé, sur délégation, par le service spécialisé concerné. Si nécessaire, les exceptions sont définies par ladite commission.(39)
 
 ### Art. 48 Attributions et fonctionnement <a id="art-48"></a>
 
@@ -530,3 +530,4 @@ n.t. : 7/2, 10/3, 62/3, 63; a. : 39A
 | 36. n.t. : 21 | 11.10.2012 | 01.01.2013 |
 | 37. n. : 1/f | 16.11.2012 | 12.01.2013 |
 | 38. n.t. : 42B; a. : 72, 73, 74, 75, 76, 77 | 04.10.2013 | 01.01.2014 |
+| 39. n. : 47/4 | 24.01.2014 | 04.02.2015 |
