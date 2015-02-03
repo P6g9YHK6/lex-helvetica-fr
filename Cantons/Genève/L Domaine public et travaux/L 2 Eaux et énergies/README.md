@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [L 2 05](L%202%2005%20Loi%20sur%20les%20eaux%20%28LEaux-GE%29.md) | Loi sur les eaux | LEaux-GE | 2004-01-31 | 2015-01-01 |
-| [L 2 05.01](L%202%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20eaux%20%28REaux-GE%29.md) | Règlement d’exécution de la loi sur les eaux | REaux-GE | 2004-12-28 | 2014-05-15 |
+| [L 2 05.01](L%202%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20eaux%20%28REaux-GE%29.md) | Règlement d’exécution de la loi sur les eaux | REaux-GE | 2004-12-28 | 2015-02-04 |
 | [L 2 05.04](L%202%2005.04%20R%C3%A8glement%20sur%20l%27utilisation%20des%20eaux%20superficielles%20et%20souterraines%20%28RUESS%29.md) | Règlement sur l'utilisation des eaux superficielles et souterraines | RUESS | 2003-03-13 | 2014-05-15 |
 | [L 2 05.21](L%202%2005.21%20R%C3%A8glement%20relatif%20aux%20taxes%20d%27assainissement%20des%20eaux%20%28RTAss%29.md) | Règlement relatif aux taxes d'assainissement des eaux | RTAss | 2005-01-01 | 2015-01-01 |
 | [L 2 05.27](L%202%2005.27%20R%C3%A8glement%20relatif%20%C3%A0%20la%20renaturation%20des%20cours%20d%E2%80%99eau%20et%20des%20rives%20%28RRCER%29.md) | Règlement relatif à la renaturation des cours d’eau et des rives | RRCER | 2005-04-14 | 2014-05-15 |
@@ -18,7 +18,7 @@
 | [L 2 15](L%202%2015%20Acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%20de%20l%E2%80%99%C3%A9coulement%20des%20eaux%E2%80%A6%20%28AICRL%29.md) | Acte intercantonal concernant la correction et la régularisation de l’écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | AICRL | 1985-12-16 | 1985-12-16 |
 | [L 2 15.0](L%202%2015.0%20Loi%20approuvant%20l%27acte%20intercantonal%20concernant%20la%20correction%20et%20la%20r%C3%A9gularisation%E2%80%A6%20%28L-AICRL%29.md) | Loi approuvant l'acte intercantonal concernant la correction et la régularisation de l'écoulement des eaux du Léman entre les cantons de Genève, de Vaud et du Valais | L-AICRL | 1984-08-18 | 1984-08-18 |
 | [L 2 15.03](L%202%2015.03%20R%C3%A8glement%20sur%20la%20man%C5%93uvre%20de%20l%E2%80%99ouvrage%20de%20r%C3%A9gularisation%20du%20niveau%20du%20lac%20L%C3%A9man%20%C3%A0%20Gen%C3%A8ve%20%28RMORN%29.md) | Règlement sur la manœuvre de l’ouvrage de régularisation du niveau du lac Léman à Genève | RMORN | 1997-07-01 | 2014-05-15 |
-| [L 2 30](L%202%2030%20Loi%20sur%20l%E2%80%99%C3%A9nergie%20%28LEn%29.md) | Loi sur l’énergie | LEn | 2002-03-01 | 2010-08-31 |
+| [L 2 30](L%202%2030%20Loi%20sur%20l%E2%80%99%C3%A9nergie%20%28LEn%29.md) | Loi sur l’énergie | LEn | 2002-03-01 | 2015-02-04 |
 | [L 2 30.01](L%202%2030.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99%C3%A9nergie%20%28REn%29.md) | Règlement d’application de la loi sur l’énergie | REn | 2003-02-01 | 2014-06-01 |
 | [L 2 30.03](L%202%2030.03%20Arr%C3%AAt%C3%A9%20fixant%20le%20prix%20moyen%20du%20m%C3%A9gajoule%20par%20agent%20%C3%A9nerg%C3%A9tique%20%28ArPMAE%29.md) | Arrêté fixant le prix moyen du mégajoule par agent énergétique | ArPMAE | 2010-08-05 | 2012-01-01 |
 | [L 2 30.08](L%202%2030.08%20R%C3%A8glement%20de%20la%20commission%20consultative%20sur%20les%20questions%20%C3%A9nerg%C3%A9tiques%20%28RCCQE%29.md) | Règlement de la commission consultative sur les questions énergétiques | RCCQE | 2002-06-20 | 2014-06-04 |
