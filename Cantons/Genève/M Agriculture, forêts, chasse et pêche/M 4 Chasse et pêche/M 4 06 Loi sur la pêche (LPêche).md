@@ -4,7 +4,7 @@ nr: "M 4 06"
 title: "Loi sur la pêche"
 short: "LPêche"
 link: "https://www.lexfind.ch/fe/de/tol/31307"
-version_date: "2014-01-01"
+version_date: "2015-02-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -333,7 +333,7 @@ Le Conseil d’Etat peut restreindre ou interdire la vente de poissons :
 - c) les requêtes en vertu de l’article 8 de la loi fédérale;
 - d) les interventions spéciales visées à l’article 24, alinéa 1, de la présente loi.
 
-2 Elle peut proposer toute mesure technique relative à la pêche, à la protection et à l’aménagement de biotopes aquatiques, à l’exercice de la pêche et au coût des permis. 3 Elle est chargée de conclure, conjointement avec le département, les conventions prévues à l’article 7A de la présente loi. 4 Elle veille à la bonne utilisation du fonds tel que défini à l’article 26.
+2 Elle peut proposer toute mesure technique relative à la pêche, à la protection et à l’aménagement de biotopes aquatiques, à l’exercice de la pêche et au coût des permis. 3 Elle est chargée de conclure, conjointement avec le département, les conventions prévues à l’article 7A de la présente loi. 4 Elle veille à la bonne utilisation du fonds tel que défini à l’article 26. 5 En matière d'autorisations de construire instruites selon la procédure accélérée, sauf exception, le préavis de la commission est exprimé, sur délégation, par le service spécialisé concerné. Si nécessaire, les exceptions sont définies par ladite commission.(9)
 
 #### Art. 53 Bureau <a id="art-53"></a>
 
@@ -345,7 +345,7 @@ Le Conseil d’Etat peut restreindre ou interdire la vente de poissons :
 
 Sont chargés de surveiller l’exercice de la pêche :
 
-- a) les agent du service;
+- a) les agents du service;
 - b) les fonctionnaires de police;
 - c) les agents municipaux lorsque cette compétence leur est attribuée en vertu de la convention type relative aux attributions de police des agents municipaux des communes, du 7 avril 1982;
 - d) les gardes-frontière dans la mesure prévue dans la législation fédérale.
@@ -436,3 +436,4 @@ a. : 51/2b (d. : 51/2c-f >> 51/2b-e)
 |---|---|---|
 | 7. n.t. : rectification selon 7C/1, B 2 05 (59) | 01.01.2011 | 01.01.2011 |
 | 8. n.t. : 27/a | 04.10.2013 | 01.01.2014 |
+| 9. n. : 52/5 | 24.01.2014 | 04.02.2015 |
