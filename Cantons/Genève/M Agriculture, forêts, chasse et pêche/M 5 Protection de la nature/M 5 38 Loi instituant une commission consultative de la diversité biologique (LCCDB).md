@@ -4,7 +4,7 @@ nr: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 short: "LCCDB"
 link: "https://www.lexfind.ch/fe/de/tol/31691"
-version_date: "2012-11-10"
+version_date: "2015-02-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -44,7 +44,7 @@ La présente loi a pour but d’instituer une commission consultative de la dive
 - c) l’aménagement de chemins pédestres et d’emplacements pour les promeneurs dans le périmètre protégé des rives du Rhône, conformément à l’article 4, alinéa 2, de la loi sur la protection générale des rives du Rhône, du 27 janvier 1989;
 - d) toute autre mesure de sa compétence, par l’effet d’une loi ou d’un règlement.
 
-3 Elle est consultée sur tous les projets susceptibles d’avoir une incidence sur la flore, la faune et les sites et biotopes favorables à la diversité biologique. 4 Elle est informée quant à l’utilisation du fonds de compensation en faveur de la faune et du fonds forestier cantonal.
+3 Elle est consultée sur tous les projets susceptibles d’avoir une incidence sur la flore, la faune et les sites et biotopes favorables à la diversité biologique. 4 Elle est informée quant à l’utilisation du fonds de compensation en faveur de la faune et du fonds forestier cantonal. 5 En matière d'autorisations de construire instruites selon la procédure accélérée, sauf exception, le préavis de la commission est exprimé, sur délégation, par le service spécialisé concerné. Si nécessaire, les exceptions sont définies par ladite commission.(5)
 
 ## Art. 4 Composition et présidence <a id="art-4"></a>
 
@@ -98,3 +98,4 @@ Modifications :
 | 2. n.t. : rectification selon 7C/1, B 2 05 (5/3) | 11.11.2008 | 11.11.2008 |
 | 3. n.t. : 4/2, 4/3b, 4/3c | 02.07.2010 | 31.08.2010 |
 | 4. n. : 3/1d | 14.09.2012 | 10.11.2012 |
+| 5. n. : 3/5 | 24.01.2014 | 04.02.2015 |
