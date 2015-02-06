@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2014-03-22"
+version_date: "2015-02-07"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -149,6 +149,16 @@ Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, rep
 
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un avis à la demande du département ou formule des propositions sur les questions importantes intéressant le domaine de la circulation.
 
+#### Section 3(27) Conseil du transport privé professionnel de marchandises
+
+##### Art. 16A(27) Composition <a id="art-16a"></a>
+
+1 Le Conseil d’Etat nomme une commission du transport professionnel, conseil du transport privé professionnel de marchandises, formée de 8 membres. Il en désigne le président. 2 Quatre sièges sont attribués aux représentants des secteurs du transport de choses et du transport de personnes, à l’exclusion des secteurs des taxis et des limousines. 3 Deux sièges sont attribués aux représentants du secteur de la construction et des artisans. 4 Un siège est attribué aux représentants des milieux du commerce. 5 Un siège est attribué à un représentant des milieux du tourisme.
+
+##### Art. 16B(27) Rôle <a id="art-16b"></a>
+
+1 Le conseil du transport privé professionnel de marchandises est associé aux travaux stratégiques liés au domaine de la mobilité ayant des implications sur le domaine du transport privé professionnel de marchandises. Il émet un avis à la demande du département ou formule des propositions sur les questions importantes intéressant le domaine de la circulation ou du stationnement des véhicules de transport privé professionnel de marchandises. 2 La commission du transport professionnel, conseil du transport privé professionnel de marchandises, est consultée pour tout chantier d’importance touchant le réseau routier.
+
 #### Chapitre VI(16) Tribunal administratif de première instance(20)
 
 ##### Art. 17(16) Compétence <a id="art-17"></a>
@@ -221,3 +231,4 @@ Modifications et commentaire :
 | 24. n. : 8A | 04.10.2013 | 30.11.2013 |
 | 25. n. : 3/2 | 24.01.2014 | 22.03.2014 |
 | 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 12/5, 13, 17) | 15.02.2014 | 15.02.2014 |
+| 27. n. : section 3 du chap. V, 16A, 16B | 05.12.2014 | 07.02.2015 |
