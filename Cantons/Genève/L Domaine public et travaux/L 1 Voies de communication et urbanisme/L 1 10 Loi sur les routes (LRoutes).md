@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2015-01-17"
+version_date: "2015-02-07"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -38,7 +38,7 @@ Conformément à la loi sur le domaine public, du 24 juin 1961, les voies publiq
 
 ##### Art. 3(27) Principes <a id="art-3"></a>
 
-1 La hiérarchie du réseau routier permet une organisation fonctionnelle de celui-ci qui prend en considération les besoins de tous les modes de transport. 2 Elle tient compte des principes du libre choix et de la complémentarité des modes de transport. 3 Les voies publiques sont hiérarchisées en réseau routier primaire, réseau routier secondaire et réseau routier de quartier. Une carte est établie à cette fin.
+1 La hiérarchie du réseau routier permet une organisation fonctionnelle de celui‑ci qui prend en considération les besoins de tous les modes de transport, ainsi que ceux du transport professionnel.(41) 2 Elle tient compte des principes du libre choix et de la complémentarité des modes de transport. 3 Les voies publiques sont hiérarchisées en réseau routier primaire, réseau routier secondaire et réseau routier de quartier. Une carte est établie à cette fin.
 
 ##### Art. 3A(27) Définition <a id="art-3a"></a>
 
@@ -46,11 +46,11 @@ Conformément à la loi sur le domaine public, du 24 juin 1961, les voies publiq
 
 ##### Art. 3B(27) Organisation <a id="art-3b"></a>
 
-1 La continuité de la circulation est garantie à chaque intersection du réseau primaire et/ou du réseau secondaire. 2 Les réseaux primaire et secondaire sont affectés prioritairement au trafic motorisé public et privé. Leur aménagement est conçu en ce sens. Pour le surplus, l’utilisation du réseau routier par les autres modes de transport est organisée en fonction des plans d’organisation spécifiques à chaque mode. 3 Les lignes de transports publics à fréquence élevée font, en principe, partie du réseau primaire ou secondaire.
+1 La continuité de la circulation est garantie à chaque intersection du réseau primaire et/ou du réseau secondaire. 2 Les réseaux primaire et secondaire sont affectés prioritairement au trafic public et privé, professionnel et non professionnel. Leur aménagement est conçu en ce sens. (41) 3 Les lignes de transports publics à fréquence élevée font, en principe, partie du réseau primaire ou secondaire. 4 Les réseaux routiers primaire, secondaire et de quartier sont accessibles en tout temps aux entreprises effectuant des prestations de trafic professionnel au moyen de véhicules utilitaires clairement identifiés.(41)
 
 ##### Art. 3C(27) Compétences <a id="art-3c"></a>
 
-Le Conseil d’Etat édicte les dispositions d’exécution et établit la carte de la hiérarchie du réseau routier. La carte est réexaminée tous les quatre ans et, au besoin, remaniée. La carte fait l’objet d’un rapport au Grand Conseil,qui peut formuler ses recommandations par voie de résolution dans un délai de six mois.
+Le Conseil d’Etat édicte les dispositions d’exécution et établit la carte de la hiérarchie du réseau routier. La carte est réexaminée tous les quatre ans et, au besoin, remaniée. La carte fait l’objet d’un rapport au Grand Conseil,qui peut formuler ses recommandations par voie de résolution dans un délai de 6 mois.
 
 #### Section 2B(27) Classification administrative et désaffectation des voies publiques
 
@@ -74,7 +74,7 @@ La classification des voies publiques peut être révisée en tout temps, mais d
 
 #### Art. 7(16) Compétences du département(26) <a id="art-7"></a>
 
-Surveillance 1 Le département assume la surveillance générale de toutes les voies du canton ouvertes au public. 2 A ce titre, il statue sur les projets de création ou de modification de voies publiques cantonales et communales ainsi que des voies privées, y compris leurs dépendances avant leur exécution. L’autorisation de construire délivrée par le département est indépendante de la nécessité éventuelle d’obtenir une permission ou une concession pour une utilisation du domaine public en vertu de l’article 56.(26) 3 L’autorisation du département porte sur le tracé, le gabarit, les alignements et les niveaux en veillant à ce que soient pris en compte : les besoins des piétons, valides ou handicapés, des deux-roues, des véhicules des transports publics et des services d’urgence, ainsi que les besoins de l’approvisionnement, des livraisons et de l’accès de la clientèle des commerces et des industries.(26) 4 Le département veille à la bonne exécution et coordination des travaux, en particulier ceux en sous-sol, à l’occasion de chantiers concernant le domaine public. Il peut, en outre, ordonner l’exécution de travaux, notamment pour des motifs de sécurité. 5 La loi sur les constructions et les installations diverses, du 14 avril 1988, est, au surplus, applicable. (26) Projets importants 6 Tout projet important de création ou de modification de voies publiques est soumis à l’enquête publique, selon la procédure définie pour l’adoption des plans localisés de quartier, au sens des articles 1 et suivants de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et au préavis de la commission d’urbanisme. L’enquête publique n’a cependant pas lieu si le projet est compris à l’intérieur du périmètre d’un plan localisé de quartier ou d’un plan de site déjà adopté.(26) 7 Le préavis de la commission d’urbanisme se fonde notamment sur une étude de la justification de la route projetée ainsi que de ses effets sur l’environnement, y compris sur l’affectation des bâtiments et installations avoisinants.(26) 8 Lorsque des projets soumis à l’agrément du département au sens de l'alinéa 2 sont de peu d'importance ou revêtent un caractère provisoire, ils peuvent être instruits selon les règles applicables à la procédure accélérée ou à la procédure par annonce de travaux.(26)
+Surveillance 1 Le département assume la surveillance générale de toutes les voies du canton ouvertes au public. 2 A ce titre, il statue sur les projets de création ou de modification de voies publiques cantonales et communales ainsi que des voies privées, y compris leurs dépendances avant leur exécution. L’autorisation de construire délivrée par le département est indépendante de la nécessité éventuelle d’obtenir une permission ou une concession pour une utilisation du domaine public en vertu de l’article 56.(26) 3 L’autorisation du département porte sur le tracé, le gabarit, les alignements et les niveaux en veillant à ce que soient pris en compte : les besoins des piétons, valides ou handicapés, des deux-roues, des véhicules des transports publics et des services d’urgence, ainsi que les besoins de l’approvisionnement, des livraisons et de l’accès de la clientèle des commerces et des industries.(26) 4 Le département veille à la bonne exécution et coordination des travaux, en particulier ceux en sous-sol, à l’occasion de chantiers concernant le domaine public. Il peut, en outre, ordonner l’exécution de travaux, notamment pour des motifs de sécurité. 5 La loi sur les constructions et les installations diverses, du 14 avril 1988, est, au surplus, applicable. (26) Projets importants 6 Tout projet important de création ou de modification de voies publiques est soumis à l’enquête publique, selon la procédure définie pour l’adoption des plans localisés de quartier, au sens des articles 1 et suivants de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et au préavis de la commission d’urbanisme. L’enquête publique n’a cependant pas lieu si le projet est compris à l’intérieur du périmètre d’un plan localisé de quartier ou d’un plan de site déjà adopté.(26) 7 Le préavis de la commission d’urbanisme se fonde notamment sur une étude de la justification de la route projetée ainsi que de ses effets sur l’environnement, y compris sur l’affectation des bâtiments et installations avoisinants.(26) Procédures simplifiées 8 Lorsque des projets soumis à l’agrément du département au sens de l'alinéa 2 sont de peu d'importance ou revêtent un caractère provisoire, ils peuvent être instruits selon les règles applicables à la procédure accélérée ou à la procédure par annonce de travaux.(26)
 
 #### Art. 8(26) Compétences du Grand Conseil <a id="art-8"></a>
 
@@ -623,3 +623,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 | 38. n.t. : 24 | 04.10.2013 | 01.01.2014 |
 | 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75) | 15.02.2014 | 15.02.2014 |
 | 40. n.t. : 2/2 | 14.11.2014 | 17.01.2015 |
+| 41. n. : 3B/4; n.t. : 3/1, 3B/2 | 05.12.2014 | 07.02.2015 |
