@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2015-01-17"
+version_date: "2015-02-07"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -38,7 +38,7 @@ Conformément à la loi sur le domaine public, du 24 juin 1961, les voies publiq
 
 ##### Art. 3(27) Principes <a id="art-3"></a>
 
-1 La hiérarchie du réseau routier permet une organisation fonctionnelle de celui-ci qui prend en considération les besoins de tous les modes de transport. 2 Elle tient compte des principes du libre choix et de la complémentarité des modes de transport. 3 Les voies publiques sont hiérarchisées en réseau routier primaire, réseau routier secondaire et réseau routier de quartier. Une carte est établie à cette fin.
+1 La hiérarchie du réseau routier permet une organisation fonctionnelle de celui‑ci qui prend en considération les besoins de tous les modes de transport, ainsi que ceux du transport professionnel.(41) 2 Elle tient compte des principes du libre choix et de la complémentarité des modes de transport. 3 Les voies publiques sont hiérarchisées en réseau routier primaire, réseau routier secondaire et réseau routier de quartier. Une carte est établie à cette fin.
 
 ##### Art. 3A(27) Définition <a id="art-3a"></a>
 
@@ -46,11 +46,11 @@ Conformément à la loi sur le domaine public, du 24 juin 1961, les voies publiq
 
 ##### Art. 3B(27) Organisation <a id="art-3b"></a>
 
-1 La continuité de la circulation est garantie à chaque intersection du réseau primaire et/ou du réseau secondaire. 2 Les réseaux primaire et secondaire sont affectés prioritairement au trafic motorisé public et privé. Leur aménagement est conçu en ce sens. Pour le surplus, l’utilisation du réseau routier par les autres modes de transport est organisée en fonction des plans d’organisation spécifiques à chaque mode. 3 Les lignes de transports publics à fréquence élevée font, en principe, partie du réseau primaire ou secondaire.
+1 La continuité de la circulation est garantie à chaque intersection du réseau primaire et/ou du réseau secondaire. 2 Les réseaux primaire et secondaire sont affectés prioritairement au trafic public et privé, professionnel et non professionnel. Leur aménagement est conçu en ce sens. (41) 3 Les lignes de transports publics à fréquence élevée font, en principe, partie du réseau primaire ou secondaire. 4 Les réseaux routiers primaire, secondaire et de quartier sont accessibles en tout temps aux entreprises effectuant des prestations de trafic professionnel au moyen de véhicules utilitaires clairement identifiés.(41)
 
 ##### Art. 3C(27) Compétences <a id="art-3c"></a>
 
-Le Conseil d’Etat édicte les dispositions d’exécution et établit la carte de la hiérarchie du réseau routier. La carte est réexaminée tous les quatre ans et, au besoin, remaniée. La carte fait l’objet d’un rapport au Grand Conseil,qui peut formuler ses recommandations par voie de résolution dans un délai de six mois.
+Le Conseil d’Etat édicte les dispositions d’exécution et établit la carte de la hiérarchie du réseau routier. La carte est réexaminée tous les quatre ans et, au besoin, remaniée. La carte fait l’objet d’un rapport au Grand Conseil,qui peut formuler ses recommandations par voie de résolution dans un délai de 6 mois.
 
 #### Section 2B(27) Classification administrative et désaffectation des voies publiques
 
@@ -623,3 +623,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 | 38. n.t. : 24 | 04.10.2013 | 01.01.2014 |
 | 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75) | 15.02.2014 | 15.02.2014 |
 | 40. n.t. : 2/2 | 14.11.2014 | 17.01.2015 |
+| 41. n. : 3B/4; n.t. : 3/1, 3B/2 | 05.12.2014 | 07.02.2015 |
