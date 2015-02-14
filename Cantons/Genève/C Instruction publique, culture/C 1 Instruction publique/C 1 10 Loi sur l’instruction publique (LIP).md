@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2014-09-01"
+version_date: "2015-02-15"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -497,7 +497,7 @@ Les établissements du cycle d’orientation dispensent un enseignement de cultu
 
 ##### Art. 53B(119) Classes répondant à des besoins pédagogiques spécifiques <a id="art-53b"></a>
 
-1 Les classes d'accueil reçoivent des élèves non francophones, afin qu'ils acquièrent les connaissances suffisantes pour intégrer dans les meilleurs délais une classe ordinaire du cycle d'orientation. 2 Les classes « sport et art » reçoivent en fonction des places disponibles des élèves dont les performances sportives ou les potentialités artistiques sont attestées par des organismes officiels reconnus par l'Etat de Genève et qui ont besoin d'un aménagement horaire leur permettant de pratiquer leur sport ou leur art. 3 Les classes-ateliers reçoivent les élèves en grande difficulté scolaire qui, dans la fin de leur scolarité obligatoire, ont besoin d’un programme spécifique et d’un encadrement approprié pour compléter leur bagage scolaire en lien avec un projet professionnel.
+1 Les classes d'accueil reçoivent des élèves non francophones, afin qu'ils acquièrent les connaissances suffisantes pour intégrer dans les meilleurs délais une classe ordinaire du cycle d'orientation. 2 Les classes « sport-art-études »(144) reçoivent en fonction des places disponibles des élèves dont les performances sportives ou les potentialités artistiques sont attestées par des organismes officiels reconnus par l'Etat de Genève et qui ont besoin d'un aménagement horaire leur permettant de pratiquer leur sport ou leur art. 3 Les classes-ateliers reçoivent les élèves en grande difficulté scolaire qui, dans la fin de leur scolarité obligatoire, ont besoin d’un programme spécifique et d’un encadrement approprié pour compléter leur bagage scolaire en lien avec un projet professionnel.
 
 ##### Art. 53C(119) Effectifs <a id="art-53c"></a>
 
@@ -1240,3 +1240,5 @@ Modifications :
 142\. n.t. : rectification selon 7C/1, B 2 05 (7/3, 16/6a) 01.04.2014 01.04.2014
 
 143\. n.t. : rectification selon 7C/1, B 2 05 (90/2) 01.09.2014 01.09.2014
+
+144\. n.t. : rectification selon 7C/1, B 2 05 (53B/2) 15.02.2015 15.02.2015
