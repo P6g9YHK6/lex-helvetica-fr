@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [416.315.0](416.315.0%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20confirmation%20de%20l%27engagement%20des%20professeurs%20et%20professeures%E2%80%A6.md) | Règlement concernant la procédure de confirmation de l'engagement des professeurs et professeures ILCF |  | 2011-05-02 | 2011-05-02 |
 | [416.315.1](416.315.1%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20du%20certificat%20d%27%C3%A9tudes%20fran%C3%A7aises%20et%20du%20dipl%C3%B4me%20pour%20l%27enseignement%E2%80%A6.md) | Règlement d'études et d'examens du certificat d'études françaises et du diplôme pour l'enseignement du français langue étrangère de l'Université de Neuchâtel |  | 2005-10-01 | 2007-10-01 |
 | [416.316](416.316%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20du%20Master%20of%20Arts%20en%20%C3%A9tudes%20mus%C3%A9ales%20%28Master%20of%20Arts%20in%20Museum%20Studies%29.md) | Règlement d'études et d'examens du Master of Arts en études muséales (Master of Arts in Museum Studies) |  | 2011-07-04 | 2014-09-15 |
+| [416.317](416.317%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20du%20programme%20interfacultaire%20de%20Master%20of%20Arts%20ou%20of%20Science%E2%80%A6.md) | Règlement d'études et d'examens du programme interfacultaire de Master of Arts ou of Science en sciences cognitives (Master of Arts or of Science in Cognitive Science) |  | 2015-02-16 | 2015-02-16 |
