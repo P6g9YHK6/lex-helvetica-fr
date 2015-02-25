@@ -4,7 +4,7 @@ nr: "C 1 24"
 title: "Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes écoles)"
 short: "CHE"
 link: "https://www.lexfind.ch/fe/de/tol/31983"
-version_date: "2015-01-01"
+version_date: "2015-02-26"
 type: "Concordat"
 in_force_since: "2015-01-01"
 source_format: "pdf"
@@ -128,41 +128,41 @@ La présidente : Le secrétaire général :
 
 Isabelle Chassot Hans Ambühl
 
-## ANNEXE
+## ANNEXE(a)
 
 ## Représentation au Conseil des hautes écoles conformément à l’article 6 et attribution des points servant à pondérer les voix pour les décisions dudit Conseil conformément à l’article 7
 
-Les points sont calculés tous les 2 ans sur la base des moyennes des années précédentes. La Conférence des cantons concordataires publie le résultat de ce calcul en actualisant la présente annexe. Les points figurant ci‑après sont basés sur la moyenne des effectifs estudiantins 2010/2011 et 2011/2012 (source : Office fédéral de la statistique) et sur les indications fournies par les cantons.
+Les points sont calculés tous les 2 ans sur la base des moyennes des années précédentes. La Conférence des cantons concordataires publie le résultat de ce calcul en actualisant la présente annexe. Les points figurant ci-après sont basés sur la moyenne des effectifs estudiantins 2012/2013 et 2013/2014 (source : Office fédéral de la statistique) et sur les indications fournies par les cantons.
 
 Représentation au Conseil des hautes écoles et attribution des points
 
 ### 1. Représentation des cantons universitaires Points
 
-Zurich : Université de Zurich, Haute école spécialisée zurichoise, Haute école pédagogique de Zurich, Haute école intercantonale de pédagogie spécialisée 42
+44 Zurich : Université de Zurich, Haute école spécialisée zurichoise, Haute école pédagogique de Zurich, Haute école intercantonale de pédagogie spécialisée
 
-Berne : Université de Berne, Haute école spécialisée bernoise, Haute école pédagogique de Berne (alémanique), sites de la Haute école pédagogique BEJUNE sis dans le canton de Berne 22
+Berne : Université de Berne, Haute école spécialisée bernoise, Haute école pédagogique de Berne (alémanique), sites de la Haute école pédagogique BEJUNE et de la 24 Haute école spécialisée de Suisse occidentale sis dans le canton de Berne
 
-Vaud : Université de Lausanne, Haute école pédagogique du canton de Vaud, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Vaud 19
+21 Vaud : Université de Lausanne, Haute école pédagogique du canton de Vaud, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Vaud
 
-Genève : Université de Genève, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Genève 18
+19 Genève : Université de Genève, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Genève
 
-Bâle-Ville : Université de Bâle, sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Bâle-Ville 15
+16 Bâle-Ville : Université de Bâle, sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Bâle-Ville
 
-Fribourg : Université de Fribourg, Haute école pédagogique fribourgeoise, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Fribourg 11
+13 Fribourg : Université de Fribourg, Haute école pédagogique fribourgeoise, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Fribourg
 
-Saint-Gall : Université de Saint-Gall, Haute école pédagogique du canton de Saint-Gall, sites de la Haute école spécialisée de Suisse orientale sis dans le canton de Saint- Gall 11
+Saint-Gall : Université de Saint-Gall, Haute école pédagogique de Saint-Gall, Haute école suisse de logopédie, Rorschach, sites de la Haute école spécialisée de Suisse orientale sis dans le canton de Saint-Gall 12
 
-Lucerne : Université de Lucerne, sites de la Haute école spécialisée de Suisse centrale sis dans le canton de Lucerne (Haute école de Lucerne), Haute école pédagogique de Lucerne (à partir de 2013) 9
+Lucerne : Université de Lucerne, sites de la Haute école spécialisée de Suisse centrale sis dans le canton de Lucerne (Haute école de Lucerne), Haute école pédagogique 10 de Lucerne
+
+7 Tessin : Université de la Suisse italienne, Haute école spécialisée de la Suisse italienne
 
 Neuchâtel : Université de Neuchâtel, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Neuchâtel, sites de la Haute école pédagogique BEJUNE sis dans le canton de Neuchâtel 6
 
-Tessin : Université de la Suisse italienne, Haute école spécialisée de la Suisse italienne 6
-
 ### 2. Autres représentations conformément à l’article 6, alinéa 3
 
-L’article 6, alinéa 3, prévoit que la Conférence des cantons concordataires élit pour 4 ans, parmi les autres cantons responsables d’une haute école, les 4 directeurs ou directrices de l’instruction publique appelés à siéger également au Conseil. Conformément à cette disposition, peuvent être élus au Conseil les directeurs ou directrices de l’instruction publique des cantons responsables des hautes écoles suivantes : – Haute école pédagogique du Valais – Haute école pédagogique des Grisons – Haute école pédagogique de Thurgovie – Haute école pédagogique de Schaffhouse – Haute école pédagogique de Schwyz (à partir de 2013) – Haute école pédagogique de Zoug (à partir de 2013) – Sites de la Haute école pédagogique BEJUNE sis dans le canton du Jura – Sites de la Haute école spécialisée de Suisse nord-occidentale sis dans les cantons d’Argovie, de Bâle-Campagne et de Soleure – Sites de la Haute école spécialisée de Suisse occidentale sis dans les cantons du Valais et du Jura – Sites de la Haute école spécialisée de Suisse orientale sis dans le canton des Grisons.
+L’article 6, alinéa 3, prévoit que la Conférence des cantons concordataires élit pour 4 ans, parmi les autres cantons responsables d’une haute école, les 4 cantons représentés également au Conseil. Conformément à cette disposition, peuvent être élus au Conseil les cantons coresponsables des hautes écoles citées au point 1 et les cantons responsables des hautes écoles suivantes : – Haute école pédagogique du Valais – Haute école pédagogique des Grisons – Haute école pédagogique de Thurgovie – Haute école pédagogique de Schaffhouse – Haute école pédagogique de Schwyz – Haute école pédagogique de Zoug – Sites de la Haute école pédagogique BEJUNE sis dans le canton du Jura – Sites de la Haute école spécialisée de Suisse nord-occidentale sis dans les cantons d’Argovie, de Bâle-Campagne et de Soleure – Sites de la Haute école spécialisée de Suisse occidentale sis dans les cantons du Valais et du Jura – Sites de la Haute école spécialisée de Suisse orientale sis dans le canton des Grisons.
 
-Le nombre des étudiantes et étudiants de l’ensemble des hautes écoles correspond à un total de 170 points, dont 11 reviennent aux hautes écoles mentionnées au chiffre 2 de l’annexe.
+Le nombre des étudiantes et étudiants de l’ensemble des hautes écoles correspond à un total de 185 points, dont 13 reviennent aux hautes écoles mentionnées au chiffre 2 de l’annexe.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -170,10 +170,11 @@ Le nombre des étudiantes et étudiants de l’ensemble des hautes écoles corre
 
 ## Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes écoles)
 
-Modification : néant
+Modifications :
 
-| 1.  Argovie | — | 01.01.2015 |
+| a. décision de la Conférence des cantons concordataires (ad annexe) | 26.02.2015 | 26.02.2015 |
 |---|---|---|
+| 1.  Argovie | — | 01.01.2015 |
 | 2.  Bâle-Ville | — | 01.01.2015 |
 | 3.  Fribourg | — | 01.01.2015 |
 | 4.  Genève | — | 01.01.2015 |
@@ -189,3 +190,6 @@ Modification : néant
 | 14.  Thurgovie | — | 01.01.2015 |
 | 15.  Vaud | — | 01.01.2015 |
 | 16.  Zurich | — | 01.01.2015 |
+| 17.  Nidwald | — | 03.02.2015 |
+| 18.  Appenzell Rhodes-Extérieures | — | 01.06.2015 |
+| 19.  Appenzell Rhodes-Intérieures | — | 22.06.2015 |
