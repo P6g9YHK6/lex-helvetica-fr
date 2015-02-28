@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,4 +13,5 @@
 | [649.721](649.721%20Ordonnance%20sur%20l%27imputation%20forfaitaire%20d%27imp%C3%B4t.md) | Ordonnance sur l'imputation forfaitaire d'impôt |  | 1979-01-01 | 1979-01-01 |
 | [649.751](649.751%20Arr%C3%AAt%C3%A9%20d%E2%80%99approbation%20de%20l%E2%80%99Accord%20conclu%20le%2011%20avril%201983%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%E2%80%A6.md) | Arrêté d’approbation de l’Accord conclu le 11 avril 1983 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à l’imposition des rémunérations des travailleurs frontaliers |  | 1986-10-01 | 1986-10-01 |
 | [649.751.1](649.751.1%20D%C3%A9cret%20concernant%20la%20r%C3%A9partition%20de%20la%20compensation%20financi%C3%A8re%20per%C3%A7ue%20par%20la%20R%C3%A9publique%20et%20Canton%E2%80%A6.md) | Décret concernant la répartition de la compensation financière perçue par la République et Canton du Jura en application de l’Accord entre la Suisse et la France relatif à l’imposition des rémunérations des travailleurs frontaliers |  | 2005-01-01 | 2005-01-01 |
+| [649.751.2](649.751.2%20Loi%20relative%20%C3%A0%20la%20compensation%20%C3%A0%20l%E2%80%99%C3%A9gard%20des%20communes%20des%20effets%20financiers%20du%20programme%E2%80%A6.md) | Loi relative à la compensation à l’égard des communes des effets financiers du programme d’allègement budgétaire OPTI-MA |  | 2015-03-01 | 2015-03-01 |
 | [649.791](649.791%20Ordonnance%20concernant%20le%20remboursement%20de%20la%20retenue%20suppl%C3%A9mentaire%20d%E2%80%99imp%C3%B4t%20Etats-Unis%20d%E2%80%99Am%C3%A9rique.md) | Ordonnance concernant le remboursement de la retenue supplémentaire d’impôt Etats-Unis d’Amérique |  | 1979-01-01 | 1979-01-01 |
