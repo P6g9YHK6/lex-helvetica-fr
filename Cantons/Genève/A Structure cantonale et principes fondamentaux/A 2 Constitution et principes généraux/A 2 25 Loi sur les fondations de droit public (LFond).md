@@ -4,7 +4,7 @@ nr: "A 2 25"
 title: "Loi sur les fondations de droit public"
 short: "LFond"
 link: "https://www.lexfind.ch/fe/de/tol/31494"
-version_date: "1959-04-01"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "1959-04-01"
 source_format: "pdf"
@@ -18,15 +18,15 @@ du 15 novembre 1958
 
 (Entrée en vigueur : 1er avril 1959)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l'article 175 de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 Définition <a id="art-1"></a>
 
-Sont considérées de droit public les fondations ayant leur siège dans le canton qui ont pour objet l'affectation de biens à un but rentrant dans le domaine du droit public et qui sont tenues de réaliser ce but à l'égard de l'Etat, d'une commune ou d'une autre corporation de droit public.
+Sont considérées de droit public les fondations ayant leur siège dans le canton qui ont pour objet l’affectation de biens à un but rentrant dans le domaine du droit public et qui sont tenues de réaliser ce but à l’égard de l’Etat, d’une commune ou d’une autre corporation de droit public.
 
 ## Art. 2 Compétence du Grand Conseil <a id="art-2"></a>
 
-La création et la dissolution d'une telle fondation, de même que l'approbation de ses statuts ou de leurs modifications, sont de la compétence du Grand Conseil.
+La création et la dissolution d’une telle fondation, de même que l’approbation de ses statuts ou de leurs modifications, sont de la compétence du Grand Conseil.
 
 ## Art. 3 Clause abrogatoire <a id="art-3"></a>
 
@@ -34,7 +34,7 @@ La loi générale sur les fondations, du 22 août 1849, et la loi sur les corpor
 
 ## Art. 4 Dispositions transitoires <a id="art-4"></a>
 
-Les fondations de droit public qui, avant l'entrée en vigueur de la présente loi, ne relevaient que du Conseil d'Etat continuent d'être soumises au même régime.
+Les fondations de droit public qui, avant l’entrée en vigueur de la présente loi, ne relevaient que du Conseil d’Etat continuent d’être soumises au même régime.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -42,4 +42,7 @@ Les fondations de droit public qui, avant l'entrée en vigueur de la présente l
 
 ## Lsur les fondations de droit public
 
-Modification : néant
+Modification :
+
+| 1. a. : cons. | 23.01.2015 | 21.03.2015 |
+|---|---|---|

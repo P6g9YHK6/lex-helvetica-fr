@@ -4,7 +4,7 @@ nr: "J 4 07"
 title: "Loi sur l'Hospice général"
 short: "LHG"
 link: "https://www.lexfind.ch/fe/de/tol/31723"
-version_date: "2014-06-01"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2006-05-16"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 17 mars 2006
 
 (Entrée en vigueur : 16 mai 2006)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 168 à 170B de la constitution de la République et canton de Genève, du 24 mai 1847 (ci-après : la constitution), décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, (7) vu les articles 39, 149 et 212 à 215 de la constitution de la République et canton de Genève, du 14 octobre 2012 (ci-après : la constitution), décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
@@ -28,11 +28,11 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 168 à 
 
 ### Art. 2 Statut <a id="art-2"></a>
 
-1 L'Hospice général est un établissement de droit public doté de la personnalité juridique. 2 Il a son siège à Genève.
+1 L’Hospice général est un établissement autonome de droit public doté de la personnalité juridique.(7) 2 Il a son siège à Genève.
 
 ### Art. 3 Missions <a id="art-3"></a>
 
-1 Conformément à l'article 169, lettre a, de la constitution, l'Hospice général est un organisme chargé de l'aide sociale. 2 A ce titre, il est l’organe d'exécution de la législation cantonale sur l'aide sociale, dans les limites définies par cette législation. 3 Il est également chargé des tâches d'assistance qui incombent au canton en vertu de la législation fédérale sur l'asile. 4 Le Conseil d'Etat peut lui confier d'autres tâches. Dans ce cas, il les fixe dans le mandat de prestations mentionné à l'article 4 de la présente loi. 5 Dans l'exercice de ses tâches, l'Hospice général applique la politique définie par le Conseil d'Etat dans le cadre législatif fixé par le Grand Conseil.
+1 Conformément à l’article 214, alinéa 2, de la constitution, l’Hospice général est chargé de l’aide sociale. (7) 2 A ce titre, il est l’organe d'exécution de la législation cantonale sur l'aide sociale, dans les limites définies par cette législation. 3 Il est également chargé des tâches d'assistance qui incombent au canton en vertu de la législation fédérale sur l'asile. 4 Le Conseil d'Etat peut lui confier d'autres tâches. Dans ce cas, il les fixe dans le mandat de prestations mentionné à l'article 4 de la présente loi. 5 Dans l'exercice de ses tâches, l'Hospice général applique la politique définie par le Conseil d'Etat dans le cadre législatif fixé par le Grand Conseil.
 
 ### Art. 4 Mandat de prestations <a id="art-4"></a>
 
@@ -52,11 +52,11 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 168 à 
 - d) (3)
 - e) de toutes autres prestations en sa faveur prévues par les lois et règlements.
 
-3 Les biens immobiliers de l’Hospice général peuvent être aliénés conformément aux dispositions de l’article 80A de la constitution et de l’article 41, alinéa 1, de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.
+3 Les biens immobiliers de l’Hospice général peuvent être aliénés conformément aux dispositions de l’article 98 de la constitution et de l’article 41, alinéa 1, de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.(7)
 
-### Art. 7 Subvention cantonale <a id="art-7"></a>
+### Art. 7(7) Subvention cantonale <a id="art-7"></a>
 
-Le Conseil d'Etat inscrit la contribution annuelle, telle qu'elle est déterminée dans le mandat de prestations, au budget de l'Etat de Genève.
+Le Conseil d’Etat inscrit la contribution annuelle au budget de l’Etat de Genève permettant de garantir les prestations de l’Hospice général, en conformité avec l’article 215 de la constitution.
 
 ## Titre II Organes et organisation
 
@@ -262,3 +262,4 @@ Modifications :
 | 4. n.t. : 30/1, 31; a. : 30/2b | 04.10.2013 | 01.01.2014 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (5/1) | 15.02.2014 | 15.02.2014 |
 | 6. a. : 22/5 | 13.03.2014 | 01.06.2014 |
+| 7. n.t. : cons., 2/1, 3/1, 6/3, 7 | 23.01.2015 | 21.03.2015 |
