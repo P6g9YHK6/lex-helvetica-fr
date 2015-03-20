@@ -4,7 +4,7 @@ nr: "K 1 71"
 title: "Loi d'application de la législation fédérale sur les sites contaminés"
 short: "LaLSC"
 link: "https://www.lexfind.ch/fe/de/tol/31134"
-version_date: "2014-01-01"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2003-03-27"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 31 janvier 2003
 
 (Entrée en vigueur : 27 mars 2003)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983 (ci‑après : la loi fédérale), (4) vu l'ordonnance fédérale sur l'assainissement des sites pollués, du 26 août 1998; vu l'article 160D de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983 (ci‑après : la loi fédérale), (4) vu l'ordonnance fédérale sur l'assainissement des sites pollués, du 26 août 1998; vu l’article 157 de la constitution de la République et canton de Genève, du 14 octobre 2012, (9) décrète ce qui suit :
 
 ## Chapitre I Généralités
 
@@ -116,7 +116,7 @@ L'exécution des ordres ou des travaux ne dégage en rien la responsabilité de 
 
 ### Art. 14 Amendes <a id="art-14"></a>
 
-1 Est passible d’une amende administrative de 200 F à 400 000 F tout contrevenant : (3) a) à la présente loi;
+1 Est passible d’une amende administrative de 200 francs à 400 000 francs tout contrevenant : (3) a) à la présente loi;
 
 - b) au règlement d'application édicté en vertu de la présente loi;
 - c) aux décisions édictées par le département dans les limites de la présente loi et de son règlement d'application.
@@ -131,7 +131,7 @@ L'exécution des ordres ou des travaux ne dégage en rien la responsabilité de 
 
 ### Art. 16 Etude et assainissements de peu d’importance <a id="art-16"></a>
 
-1 A titre exceptionnel, si des circonstances particulières empêchent absolument le Conseil d'Etat de requérir un crédit supplémentaire, il peut engager les dépenses nécessaires à l'exécution de mesures urgentes, aux investigations préalables et à l'élaboration de projets d'assainissement au sens de l'ordonnance, jusqu'à concurrence de 600 000 F par année et déposer ultérieurement au Grand Conseil un projet de loi l'autorisant.(8) Le cas échéant, cette somme peut également servir à financer des travaux d'assainissement de peu d'importance, les coûts résultant de l'évacuation des matériaux d'excavation de sites pollués à charge de l'Etat en application de l'article 32bbis de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983, ainsi que les coûts d'investigation nécessaires dont il résulte que le site n'est pas pollué (art. 32d, al. 5, de la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et 7A, al. 2, de la présente loi).(4) 2 Les dispositions relatives aux crédits urgents figurant dans la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, sont applicables. (8) 3 Le Conseil d'Etat en informe immédiatement le Grand Conseil.(8)
+1 A titre exceptionnel, si des circonstances particulières empêchent absolument le Conseil d'Etat de requérir un crédit supplémentaire, il peut engager les dépenses nécessaires à l'exécution de mesures urgentes, aux investigations préalables et à l'élaboration de projets d'assainissement au sens de l'ordonnance, jusqu'à concurrence de 600 000 francs par année et déposer ultérieurement au Grand Conseil un projet de loi l'autorisant.(8) Le cas échéant, cette somme peut également servir à financer des travaux d'assainissement de peu d'importance, les coûts résultant de l'évacuation des matériaux d'excavation de sites pollués à charge de l'Etat en application de l'article 32bbis de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983, ainsi que les coûts d'investigation nécessaires dont il résulte que le site n'est pas pollué (art. 32d, al. 5, de la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et 7A, al. 2, de la présente loi).(4) 2 Les dispositions relatives aux crédits urgents figurant dans la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, sont applicables. (8) 3 Le Conseil d'Etat en informe immédiatement le Grand Conseil.(8)
 
 ### Art. 17 Crédit d'investissement <a id="art-17"></a>
 
@@ -194,3 +194,4 @@ Modifications :
 | 6. n.t. : rectification selon 7C/1, B 2 05 (22 (note), 22) | 01.01.2011 | 01.01.2011 |
 | 7. n. : 14/3; n.t. : 14/2 | 13.10.2011 | 07.11.2012 |
 | 8. n. : 16/3; n.t. : 16/1 phr. 1, 16/2 | 04.10.2013 | 01.01.2014 |
+| 9. n.t. : 3°cons. | 23.01.2015 | 21.03.2015 |
