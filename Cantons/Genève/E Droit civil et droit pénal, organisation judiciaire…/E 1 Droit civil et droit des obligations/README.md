@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [E 1 05](E%201%2005%20Loi%20d%27application%20du%20code%20civil%20suisse%20et%20d%27autres%20lois%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20civile%20%28LaCC%29.md) | Loi d'application du code civil suisse et d'autres lois fédérales en matière civile | LaCC | 2005-01-18 | 2014-09-01 |
+| [E 1 05](E%201%2005%20Loi%20d%27application%20du%20code%20civil%20suisse%20et%20d%27autres%20lois%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20civile%20%28LaCC%29.md) | Loi d'application du code civil suisse et d'autres lois fédérales en matière civile | LaCC | 2005-01-18 | 2015-03-21 |
 | [E 1 05.10](E%201%2005.10%20R%C3%A8glement%20fixant%20le%20tarif%20des%20frais%20en%20mati%C3%A8re%20civile%20%28RTFMC%29.md) | Règlement fixant le tarif des frais en matière civile | RTFMC | 2011-01-01 | 2013-09-09 |
 | [E 1 05.15](E%201%2005.15%20R%C3%A8glement%20fixant%20la%20r%C3%A9mun%C3%A9ration%20des%20curateurs%20%28RRC%29.md) | Règlement fixant la rémunération des curateurs | RRC | 2013-03-06 | 2013-03-06 |
 | [E 1 13](E%201%2013%20Loi%20sur%20l%E2%80%99%C3%A9tat%20civil%20%28LEC%29.md) | Loi sur l’état civil | LEC | 2000-01-01 | 2014-05-15 |
@@ -23,7 +23,6 @@
 | [E 1 27.01](E%201%2027.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20le%20partenariat%20%28RPart-GE%29.md) | Règlement d’application de la loi sur le partenariat | RPart-GE | 2001-05-05 | 2015-01-01 |
 | [E 1 40](E%201%2040%20Loi%20concernant%20la%20vente%20d%27objets%20abandonn%C3%A9s%20sur%20les%20terrains%20de%20l%27Etat%20%28LVOA%29.md) | Loi concernant la vente d'objets abandonnés sur les terrains de l'Etat | LVOA | 1959-04-01 | 1959-04-01 |
 | [E 1 40.03](E%201%2040.03%20R%C3%A8glement%20concernant%20les%20objets%20trouv%C3%A9s%20%28RObjT%29.md) | Règlement concernant les objets trouvés | RObjT | 1999-03-27 | 2014-05-15 |
-| [E 1 42](E%201%2042%20Loi%20limitant%20l%E2%80%99acquisition%20d%E2%80%99immeubles%20%28LLAI%29.md) | Loi limitant l’acquisition d’immeubles | LLAI | 1959-04-01 | 1959-04-01 |
 | [E 1 43](E%201%2043%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99acquisition%20d%E2%80%99immeubles%20par%20des%20personnes%E2%80%A6%20%28LaLFAIE%29.md) | Loi d’application de la loi fédérale sur l’acquisition d’immeubles par des personnes à l’étranger | LaLFAIE | 1997-12-06 | 2015-02-15 |
 | [E 1 46.03](E%201%2046.03%20R%C3%A8glement%20sur%20la%20direction%20de%20la%20mensuration%20officielle%20%28RDMO%29.md) | Règlement sur la direction de la mensuration officielle | RDMO | 2000-04-27 | 2014-07-02 |
 | [E 1 48.03](E%201%2048.03%20R%C3%A8glement%20sur%20l%E2%80%99%C3%A9tablissement%20des%20actes%20authentiques%20par%20un%20ing%C3%A9nieur%20g%C3%A9om%C3%A8tre%20officiel%20%28REAIGO%29.md) | Règlement sur l’établissement des actes authentiques par un ingénieur géomètre officiel | REAIGO | 1997-02-06 | 2013-09-09 |

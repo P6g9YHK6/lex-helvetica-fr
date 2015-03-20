@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2015-01-17"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -177,7 +177,7 @@ Le conseil municipal édicte un règlement fixant la procédure des délibérati
 
 ##### Art. 20 Quorum de vote <a id="art-20"></a>
 
-Majorité simple 1 En règle générale, les décisions du conseil municipal sont prises à la majorité simple. Majorité qualifiée 2 Les délibérations portant sur la clause d’urgence, l’achat ou la vente d’immeubles, l’échange ou le partage de biens communaux, la constitution de servitudes ou d’autres droits réels, ainsi que les emprunts et les cautionnements communaux ne peuvent être prises qu’à la majorité absolue des membres présents. Ville de Genève 3 La disposition de l’alinéa 2 ne s’applique pas à la Ville de Genève.
+Majorité simple 1 En règle générale, les décisions du conseil municipal sont prises à la majorité simple. Majorité qualifiée 2 Les délibérations portant sur l’achat ou la vente d’immeubles, l’échange ou le partage de biens communaux, la constitution de servitudes ou d’autres droits réels, ainsi que les emprunts et les cautionnements communaux ne peuvent être prises qu’à la majorité absolue des membres présents. L’article 32 est réservé.(45) Ville de Genève 3 La disposition de l’alinéa 2 ne s’applique pas à la Ville de Genève.
 
 ##### Art. 21 Vote du président <a id="art-21"></a>
 
@@ -770,3 +770,4 @@ n.t. : 30/1k 5°, 83/1
 |---|---|---|
 | 43. n.t. : rectification selon 7C/1, B 2 05 (49) | 15.05.2014 | 15.05.2014 |
 | 44. n.t. : 36C/1 | 14.11.2014 | 17.01.2015 |
+| 45. n.t. : 20/2 | 23.01.2015 | 21.03.2015 |

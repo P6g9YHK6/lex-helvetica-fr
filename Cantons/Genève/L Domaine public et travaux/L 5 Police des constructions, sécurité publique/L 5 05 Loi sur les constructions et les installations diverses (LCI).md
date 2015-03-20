@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2015-02-04"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -452,41 +452,35 @@ Les immeubles d’habitation doivent être pourvus d’une installation de buand
 - a) peut autoriser, après consultation de la commune et de la commission d’architecture, un projet de construction en ordre contigu ou sous forme d’habitat groupé dont la surface de plancher habitable n’excède pas 40% de la surface du terrain, 44% lorsque la construction est conforme à un standard de haute performance énergétique, 48% lorsque la construction est conforme à un standard de très haute performance énergétique, reconnue comme telle par le service compétent;
 - b) peut autoriser exceptionnellement, lorsque la surface totale de la parcelle ou d’un ensemble de parcelles contiguës est supérieure à 5 000 m2, avec l’accord de la commune exprimé sous la forme d’une délibération municipale et après la consultation de la commission d’architecture, un projet de construction en ordre contigu ou sous forme d’habitat groupé dont la surface de plancher habitable n’excède pas 50% de la surface du terrain, 55% lorsque la construction est conforme à un standard de haute performance énergétique, 60% lorsque la construction est conforme à un standard de très haute performance énergétique, reconnue comme telle par le service compétent.(54)
 
-4bis Les pourcentages visés à l’alinéa 4 sont également applicables aux constructions rénovées qui respectent l’un des standards énergétiques. Si le projet de construction est instruit sous la forme de demande préalable, l’autorisation fait expressément mention de la possibilité d’augmenter le taux d’utilisation du sol lorsque la construction est de haut ou de très haut standard énergétique.(54) 5 L’application de l’alinéa 4 peut être subordonnée à des conditions analogues à celles prescrites par l’article 5 de la loi générale sur les zones de développement, du 29 juin 1957. 6 Lorsque plusieurs constructions sont érigées sur la même parcelle ou lorsqu’une construction comprend plusieurs corps de bâtiments de gabarits différents, la surface de la parcelle doit être au moins égale à la somme des surfaces exigibles pour chacune de ces constructions ou pour chacun de ces corps de bâtiments. 7 Les constructions de peu d’importance ne sont pas prises en considération pour le calcul du rapport des surfaces.(7) 8 La surface des constructions en sous-sol, exprimée en m2 de plancher brut, ne doit pas excéder la surface de plancher hors sol qui peut être autorisée en application de l’alinéa 1.(3) 9 Dans tous les cas, la surface du sous-sol, y compris celle du sous-sol des constructions de peu d’importance, ne peut excéder le 20% de la surface de la parcelle.(3) 10 Le département peut, toutefois, admettre une surface de sous-sol non comprise dans le calcul du rapport des surfaces, tel que défini aux alinéas 8 et 9 du présent article, si la construction de garages au sous-sol permet de renoncer à l’édification de constructions de peu d’importance à destination de garages en surface.(3) 11 Les dispositions du présent article ne sont pas applicables aux constructions agricoles, ainsi qu’aux bâtiments ou installations d’intérêt général dont l’emplacement est imposé par leur destination.(3)
+4bis Les pourcentages visés à l’alinéa 4 sont également applicables aux constructions rénovées qui respectent l’un des standards énergétiques. Si le projet de construction est instruit sous la forme de demande préalable, l’autorisation fait expressément mention de la possibilité d’augmenter le taux d’utilisation du sol lorsque la construction est de haut ou de très haut standard énergétique.(54) 5 L’application de l’alinéa 4 peut être subordonnée à des conditions analogues à celles prescrites par l’article 5 de la loi générale sur les zones de développement, du 29 juin 1957. 6 Lorsque plusieurs constructions sont érigées sur la même parcelle ou lorsqu’une construction comprend plusieurs corps de bâtiments de gabarits différents, la surface de la parcelle doit être au moins égale à la somme des surfaces exigibles pour chacune de ces constructions ou pour chacun de ces corps de bâtiments. 7 Les constructions de peu d’importance ne sont pas prises en considération pour le calcul du rapport des surfaces.(7) 8 La surface des constructions en sous-sol, exprimée en m2 de plancher brut, ne doit pas excéder la surface de plancher hors sol qui peut être autorisée en application de l’alinéa 1.(3) 9 Dans tous les cas, la surface du sous-sol, y compris celle du sous-sol des constructions de peu d’importance, ne peut excéder le 20% de la surface de la parcelle. Cette surface peut être portée à 22% lorsque la construction est conforme à un standard de haute performance énergétique, respectivement à 24% lorsque la construction est conforme à un standard de très haute performance énergétique, reconnue comme telle par le service compétent.(60) 10 Le département peut, toutefois, admettre une surface de sous-sol non comprise dans le calcul du rapport des surfaces, tel que défini aux alinéas 8 et 9 du présent article, si la construction de garages au sous-sol permet de renoncer à l’édification de constructions de peu d’importance à destination de garages en surface.(3) 11 Les dispositions du présent article ne sont pas applicables aux constructions agricoles, ainsi qu’aux bâtiments ou installations d’intérêt général dont l’emplacement est imposé par leur destination.(3)
 
 #### Section 2 Gabarit de hauteur des constructions
 
 ##### Art. 60 Gabarit <a id="art-60"></a>
 
-1 Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale de façade dont la hauteur est définie aux articles 61 et 62. 2 Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
+1 Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale de façade dont la hauteur est définie à l’article 61.(60) 2 Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
 
 ##### Art. 61 Dimensions du gabarit <a id="art-61"></a>
 
-1 Les dimensions verticales des constructions sont fonction du nombre d’étages, selon les dispositions de l’article 62. 2 Toutefois, à front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée entre alignements augmentée de 1 m (H ≤ ½ D + 1).(54) 3 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 69 (H ≤ D + 1).(54) 4 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 10 m au niveau supérieur de la dalle de couverture; restent toutefois réservées les dispositions des plans localisés de quartier et celles des articles 10 et 11 en ce qui concerne les constructions agricoles et les édifices d’utilité publique, notamment les églises, les salles de réunions et les cliniques.
+##### 1 (60)
 
-##### Art. 62 Nombre de niveaux habitables <a id="art-62"></a>
+2 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée entre alignements augmentée de 1 m (H ≤ ½ D + 1).(60) 3 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 69 (H ≤ D + 1).(54) 4 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 10 m au niveau supérieur de la dalle de couverture; restent toutefois réservées les dispositions des plans localisés de quartier et celles des articles 10 et 11 en ce qui concerne les constructions agricoles et les édifices d’utilité publique, notamment les églises, les salles de réunions et les cliniques.
 
-1 Pour les constructions isolées, le nombre des niveaux habitables, rez-de-chaussée et combles habitables compris, est limité à :
+###### Art. 62(60) <a id="art-62"></a>
 
-- a) 1 niveau lorsque la surface au sol de la construction est inférieure à 80 m2;
-- b) 2 niveaux lorsque la surface au sol de la construction est au moins égale à 80 m2;
-- c) 3 niveaux lorsque la surface au sol de la construction est supérieure à 180 m2.
-
-2 Dans le cas de l’alinéa 1, lettre b, la surface minimum peut, après consultation de la commission d’architecture, être ramenée à 70 m2 si cette réduction ne nuit pas à l’esthétique de la construction.
-
-##### Art. 63 Calcul du gabarit <a id="art-63"></a>
+###### Art. 63 Calcul du gabarit <a id="art-63"></a>
 
 1 La hauteur de la ligne verticale du gabarit se mesure, pour chaque construction, à partir du niveau moyen du sol adjacent. 2 Sur les voies en pente, la façade d’une construction d’une longueur supérieure à 25 m est divisée en sections de 25 m au maximum et la hauteur de la ligne verticale du gabarit se mesure séparément pour chaque section, comme s’il s’agissait de constructions distinctes.
 
-##### Art. 64 Toitures et superstructures <a id="art-64"></a>
+###### Art. 64 Toitures et superstructures <a id="art-64"></a>
 
-1 Les constructions peuvent être couvertes par une toiture en terrasse ou par un toit dont la pente ne peut excéder 35°. Des dérogations peuvent toutefois être accordées, sur préavis de la commission d’architecture, si des motifs d’esthétique le justifient. 2 Des dérogations peuvent également être accordées en vue de faciliter la pose d’installations de captage de l’énergie solaire. 3 Lorsque les constructions sont couvertes par un toit à pentes, les combles formés par cette toiture ne peuvent être éclairés par des jours verticaux (lucarnes), sous réserve des dispositions de l’article 62.
+1 Les constructions peuvent être couvertes par une toiture en terrasse ou par un toit dont la pente ne peut excéder 35°. Des dérogations peuvent toutefois être accordées, sur préavis de la commission d’architecture, si des motifs d’esthétique le justifient. 2 Des dérogations peuvent également être accordées en vue de faciliter la pose d’installations de captage de l’énergie solaire.
 
-##### Art. 65 Saillies <a id="art-65"></a>
+###### Art. 65 Saillies <a id="art-65"></a>
 
 Le règlement d’application fixe les dimensions et la nature des saillies dont la construction peut être autorisée en dehors de la façade ou au-dessus du toit et de la terrasse.
 
-##### Art. 66 Distances sur rue <a id="art-66"></a>
+###### Art. 66 Distances sur rue <a id="art-66"></a>
 
 1 Les distances entre constructions séparées par une voie publique ou privée sont déterminées par les dispositions applicables dans chaque zone au gabarit de hauteur des constructions ainsi qu’aux dispositions de la présente section. 2 Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier.
 
@@ -680,9 +674,7 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 
 ##### Art. 101 Distances aux limites de propriétés <a id="art-101"></a>
 
-1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m
-
-2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.(45)
+1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.(45)
 
 ##### Art. 102 Vides d’étages <a id="art-102"></a>
 
@@ -1070,3 +1062,4 @@ n.t. : 7, 137/1, 137/5
 | n.t. : 3A/2, 4/1 |  |  |
 | 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5, 123) | 15.02.2014 | 15.02.2014 |
 | 59. n. : 12D | 05.12.2014 | 07.02.2015 |
+| 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 | 23.01.2015 | 21.03.2015 |

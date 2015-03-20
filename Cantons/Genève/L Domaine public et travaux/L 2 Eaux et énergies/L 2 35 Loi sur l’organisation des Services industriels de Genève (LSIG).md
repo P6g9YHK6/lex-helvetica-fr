@@ -4,7 +4,7 @@ nr: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 short: "LSIG"
 link: "https://www.lexfind.ch/fe/de/tol/31448"
-version_date: "2014-01-01"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2005-02-22"
 source_format: "pdf"
@@ -223,7 +223,7 @@ Les Services industriels ne peuvent, sans l’accord du Conseil d’Etat, engage
 
 #### Art. 30 Etudes et travaux pour l’Etat, la Ville de Genève et les autres communes genevoises <a id="art-30"></a>
 
-1 Les Services industriels étudient et exécutent les travaux relevant de leur but qui leur sont demandés par l’Etat, la Ville de Genève et les autres communes genevoises. Pour la réalisation des éléments de base du programme d’équipement fixés par les plans localisés de quartier, ils se conforment au délai fixé par les articles 3, alinéa 11, de la loi générale sur les zones de développement, du 26 juin 1957, et 3, alinéa 11, de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 29 mars 1929.(8) 2 Ils facturent leurs prestations au prix de revient.
+1 Les Services industriels étudient et exécutent les travaux relevant de leur but qui leur sont demandés par l’Etat, la Ville de Genève et les autres communes genevoises. Pour la réalisation des éléments de base du programme d’équipement fixés par les plans localisés de quartier, ils se conforment au délai fixé par les articles 3, alinéa 13, de la loi générale sur les zones de développement, du 26 juin 1957, et 3, alinéa 12, de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 29 mars 1929.(22) 2 Ils facturent leurs prestations au prix de revient.
 
 #### Art. 31(4) Fournitures à l’Etat, à la Ville de Genève et aux autres communes genevoises <a id="art-31"></a>
 
@@ -339,3 +339,4 @@ Modifications et commentaire :
 | a. annulation de la loi 10900 (ad 42/8) | 10.06.2013 | 10.06.2013 |
 | (Arrêt TF 2C_226/2012) |  |  |
 | 21. n.t. : 24, 37/b; a. : 25 | 04.10.2013 | 01.01.2014 |
+| 22. n.t. : 30/1 | 23.01.2015 | 21.03.2015 |

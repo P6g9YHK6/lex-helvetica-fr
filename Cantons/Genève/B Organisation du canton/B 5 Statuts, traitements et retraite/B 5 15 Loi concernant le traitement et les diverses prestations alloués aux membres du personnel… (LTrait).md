@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2014-04-01"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -44,49 +44,73 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Classe 4 5 6 7
 
-Pos.
+Pos. Augmentations
 
-| 1 à 3 et | 564 562 566 591 |
-|---|---|
-| Augmentations 12 à 22 annuelles Pos. 4 à 11 | 1'493 1'490 1'498 1'565 |
-| Position |  |
-| 0 | 50'734 53'016 55'402 57'896 |
-| 1 | 51'298 53'578 55'968 58'487 |
-| 2 | 51'862 54'140 56'534 59'078 |
-| 3 | 52'426 54'702 57'100 59'669 |
-| 4 | 53'919 56'192 58'598 61'234 |
-| 5 | 55'412 57'682 60'096 62'799 |
-| 6 | 56'905 59'172 61'594 64'364 |
-| 7 | 58'398 60'662 63'092 65'929 |
-| 8 | 59'891 62'152 64'590 67'494 |
-| 9 | 61'384 63'642 66'088 69'059 |
-| 10 | 62'877 65'132 67'586 70'624 |
-| 11 | 64'370 66'622 69'084 72'189 |
-| 12 | 64'934 67'184 69'650 72'780 |
-| 13 | 65'498 67'746 70'216 73'371 |
-| 14 | 66'062 68'308 70'782 73'962 |
-| 15 | 66'626 68'870 71'348 74'553 |
-| 16 | 67'190 69'432 71'914 75'144 |
-| 17 | 67'754 69'994 72'480 75'735 |
-| 18 | 68'318 70'556 73'046 76'326 |
-| 19 | 68'882 71'118 73'612 76'917 |
-| 20 | 69'446 71'680 74'178 77'508 |
-| 21 | 70'010 72'242 74'744 78'099 |
-| 22 | 70'574 72'804 75'310 78'690 |
+| 1 à 3 et | 564 | 562 | 566 | 591 |
+|---|---|---|---|---|
+
+annuelles 12 à 22
+
+Pos. 1'493 1'490 1'498 1'565 4 à 11
+
+Position
+
+0 50'734 53'016 55'402 57'896
+
+1 51'298 53'578 55'968 58'487
+
+2 51'862 54'140 56'534 59'078
+
+3 52'426 54'702 57'100 59'669
+
+4 53'919 56'192 58'598 61'234
+
+5 55'412 57'682 60'096 62'799
+
+6 56'905 59'172 61'594 64'364
+
+7 58'398 60'662 63'092 65'929
+
+8 59'891 62'152 64'590 67'494
+
+9 61'384 63'642 66'088 69'059
+
+10 62'877 65'132 67'586 70'624
+
+11 64'370 66'622 69'084 72'189
+
+12 64'934 67'184 69'650 72'780
+
+13 65'498 67'746 70'216 73'371
+
+14 66'062 68'308 70'782 73'962
+
+15 66'626 68'870 71'348 74'553
+
+16 67'190 69'432 71'914 75'144
+
+17 67'754 69'994 72'480 75'735
+
+18 68'318 70'556 73'046 76'326
+
+19 68'882 71'118 73'612 76'917
+
+20 69'446 71'680 74'178 77'508
+
+21 70'010 72'242 74'744 78'099
+
+22 70'574 72'804 75'310 78'690
 
 ### Classe 8 9 10 11 12 13 14
 
-Pos.
+Pos. Augmentations
 
 | 1 à 3 et | 618 | 633 | 661 | 691 | 722 | 754 | 788 |
 |---|---|---|---|---|---|---|---|
 
-Augmentations 12 à 22 annuelles Pos.
+annuelles 12 à 22
 
-| 1'636 1'676 1'751 1'830 1'912 | 1'998 | 2'088 |
-|---|---|---|
-
-4 à 11
+Pos. 1'636 1'676 1'751 1'830 1'912 1'998 2'088 4 à 11
 
 Position
 
@@ -96,13 +120,13 @@ Position
 | 2 | 61'737 64'490 67'390 70'422 73'592 | 76'902 80'363 |
 | 3 | 62'355 65'123 68'051 71'113 74'314 | 77'656 81'151 |
 | 4 | 63'991 66'799 69'802 72'943 76'226 | 79'654 83'239 |
-| 65'627 68'475 71'553 74'773 78'138 | 81'652 85'327 |
-| 67'263 70'151 73'304 76'603 80'050 | 83'650 87'415 |
+| 5 | 65'627 68'475 71'553 74'773 78'138 | 81'652 85'327 |
+| 6 | 67'263 70'151 73'304 76'603 80'050 | 83'650 87'415 |
 | 68'899 71'827 75'055 78'433 81'962 | 85'648 89'503 |
 | 70'535 73'503 76'806 80'263 83'874 | 87'646 91'591 |
 | 72'171 75'179 78'557 82'093 85'786 | 89'644 93'679 |
-| 10 | 73'807 76'855 80'308 83'923 87'698 | 91'642 95'767 |
-| 11 | 75'443 78'531 82'059 85'753 89'610 | 93'640 97'855 |
+| 73'807 76'855 80'308 83'923 87'698 | 91'642 95'767 |
+| 75'443 78'531 82'059 85'753 89'610 | 93'640 97'855 |
 | 12 | 76'061 79'164 82'720 86'444 90'332 | 94'394 98'643 |
 | 13 | 76'679 79'797 83'381 87'135 91'054 | 95'148 99'431 |
 | 14 | 77'297 80'430 84'042 87'826 91'776 | 95'902 100'219 |
@@ -117,12 +141,14 @@ Position
 
 ### Classe 15 16 17 18 19 20 21
 
-Pos.
+Pos. Augmentations
 
 | 1 à 3 et | 824 | 861 | 900 | 940 | 982 | 1'027 | 1'073 |
 |---|---|---|---|---|---|---|---|
 
-Augmentations 12 à 22 annuelles Pos. 2'182 2'280 2'383 2'490 2'602 2'719 2'842 4 à 11
+annuelles 12 à 22
+
+Pos. 2'182 2'280 2'383 2'490 2'602 2'719 2'842 4 à 11
 
 Position
 
@@ -153,12 +179,14 @@ Position
 
 ### Classe 22 23 24 25 26 27
 
-Pos.
+Pos. Augmentations
 
 | 1 à 3 et | 1'121 | 1'171 | 1'224 | 1'279 | 1'337 | 1'397 |
 |---|---|---|---|---|---|---|
 
-Augmentations 12 à 22 annuelles Pos. 2'970 3'103 3'243 3'389 3'541 3'701 4 à 11
+annuelles 12 à 22
+
+Pos. 2'970 3'103 3'243 3'389 3'541 3'701 4 à 11
 
 Position
 
@@ -206,20 +234,20 @@ Position
 
 21 150'375 157'132 164'209 171'599 179'321 187'394
 
-151'496 158'303 165'433 172'878 180'658 188'791
+22 151'496 158'303 165'433 172'878 180'658 188'791
 
-### Classe
+### Classe 28 29 30 31 32 33
+
+Pos. Augmentations
 
 | 1 à 3 et | 1'460 | 1'525 | 1'594 | 1'666 | 1'740 | 1'819 |
 |---|---|---|---|---|---|---|
 
-Augmentations 12 à 22 annuelles
+annuelles 12 à 22
 
-3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
+Pos. 3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
 
-Position
-
-0 145'908 152'474 159'336 166'506 173'999 181'828
+Position 0 145'908 152'474 159'336 166'506 173'999 181'828
 
 1 147'368 153'999 160'930 168'172 175'739 183'647
 
@@ -276,7 +304,7 @@ L'augmentation de base s'applique pour les positions 1 à 3 et 12 à 22. Pour le
 
 #### Art. 3 Traitements « hors classes » <a id="art-3"></a>
 
-1 Le Conseil d’Etat peut, pour tenir compte de circonstances exceptionnelles, attribuer aux titulaires de certaines fonctions exigeant des connaissances tout à fait spéciales ou comportant des responsabilités particulièrement importantes un traitement annuel « hors classes » qu’il fixe lui-même sans être tenu de se conformer aux minimums ou aux maximums prévus à l’article 2. 2 Il ne peut prendre une telle décision que sous réserve de l’article 119 de la constitution de la République et canton de Genève, du 24 mai 1847. 3 Les autres autorités ou organes de nomination doivent préalablement requérir l’approbation du Conseil d’Etat agissant en sa qualité d’autorité de surveillance sur l’application de la présente loi.
+1 Le Conseil d’Etat peut, pour tenir compte de circonstances exceptionnelles, attribuer aux titulaires de certaines fonctions exigeant des connaissances tout à fait spéciales ou comportant des responsabilités particulièrement importantes un traitement annuel « hors classes » qu’il fixe lui-même sans être tenu de se conformer aux minimums ou aux maximums prévus à l’article 2. 2 Il ne peut prendre une telle décision que sous réserve de l’article 96 de la constitution de la République et canton de Genève, du 14 octobre 2012. (43) 3 Les autres autorités ou organes de nomination doivent préalablement requérir l’approbation du Conseil d’Etat agissant en sa qualité d’autorité de surveillance sur l’application de la présente loi.
 
 #### Art. 4 Classement des fonctions <a id="art-4"></a>
 
@@ -544,3 +572,4 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | 40. n. : 40; n.t. : 1/1c, titre V | 29.08.2013 | 01.04.2014 |
 | 41. n.t. : 23 | 03.10.2013 | 01.01.2014 |
 | 42. n.t. : 9/3 | 04.10.2013 | 01.01.2014 |
+| 43. n.t. : 3/2 | 23.01.2015 | 21.03.2015 |
