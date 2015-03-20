@@ -4,7 +4,7 @@ nr: "M 5 10"
 title: "Loi sur les forêts"
 short: "LForêts"
 link: "https://www.lexfind.ch/fe/de/tol/31258"
-version_date: "2015-02-04"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -280,7 +280,7 @@ L'accès aux lieux de travail en forêt, notamment aux coupes de bois, aux trac�
 
 #### Art. 43 Gibier <a id="art-43"></a>
 
-1 Les effectifs et la répartition des populations de gibier ne doivent pas compromettre la conservation des forêts, ni la réalisation des objectifs d'aménagement. 2 Pour le surplus, le département prend les mesures découlant de l'article 178A de la constitution de la République et canton de Genève, du 24 mai 1847, qui interdit la chasse aux mammifères et aux oiseaux sur l'ensemble du territoire cantonal.
+1 Les effectifs et la répartition des populations de gibier ne doivent pas compromettre la conservation des forêts, ni la réalisation des objectifs d'aménagement. 2 Pour le surplus, le département prend les mesures découlant de l’article 162 de la constitution de la République et canton de Genève, du 14 octobre 2012, qui interdit la chasse aux mammifères et aux oiseaux sur l’ensemble du territoire cantonal.(14)
 
 ### Section 5 Matériel forestier de reproduction
 
@@ -449,3 +449,4 @@ Modifications :
 |---|---|---|
 | 12. n.t. : 4/5 | 24.01.2014 | 04.02.2015 |
 | 13. n.t. : rectification selon 7C/1, B 2 05 (11/2) | 15.02.2014 | 15.02.2014 |
+| 14. n.t. : 43/2 | 23.01.2015 | 21.03.2015 |

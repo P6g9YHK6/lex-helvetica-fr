@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2014-05-15"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -377,28 +377,13 @@ Sont exempts de tous droits pour les successions ouvertes dans le canton :
 
 1 Les successions des étrangers à la Suisse, qui n’y sont pas nés, n’y exercent pas et n’y ont jamais exercé d’activité lucrative, ouvertes dans le canton dès le 1 er janvier 1937, sont exonérées de tous droits de mutation pour les successibles de la première et de la seconde catégorie (héritiers en ligne directe et époux sans enfants). 2 L’exonération n’est accordée que pour autant que le conjoint réalise lui-même les conditions prévues par l’alinéa précédent. 3 L’exonération ne s’applique pas aux immeubles sis dans le canton.
 
-###### Art. 111 Exonération de certaines institutions <a id="art-111"></a>
-
-1 Sont exempts de tous droits pour toute succession, les legs et donations faits :
-
-- a) aux Eglises, pour les besoins des cultes;
-- b) aux établissements à la charge de l’Etat;
-- c) aux communes et aux établissements qui en dépendent;
-- d) aux organismes d’assistance publique prévus par l’article 169 et aux établissements publics médicaux prévus par l’article 172 de la constitution de la République et canton de Genève, du 24 mai 1847;(122)
-- e) aux caisses de secours des sapeurs-pompiers, instituées par la loi du 22 mars 1899;
-- f) à la société de secours mutuels aux orphelins;
-- g) à la maison de retraite du Petit-Saconnex et à l’assurance pour la vieillesse de cette maison;
-- h) (98)
-- i) aux caisses de prévoyance établies par l’Etat ou les communes;
-- j) au bureau central d’aide sociale.(92)
-
-2 En outre, le Conseil d’Etat est autorisé à mettre au bénéfice de l’exemption complète des droits d’autres sociétés et établissements, ayant la personnalité civile, qui poursuivent un but d’utilité publique, philanthropique ou de charité. Le Conseil d’Etat statue sur chaque cas particulier qui lui est soumis.
+###### Art. 111(244) <a id="art-111"></a>
 
 ###### § 3 Donations entre vifs <a id="art-3-2"></a>
 
-###### Art. 112 Assimilation aux droits de succession <a id="art-112"></a>
+###### Art. 112(244) Assimilation aux droits de succession <a id="art-112"></a>
 
-Les dispositions des articles 97, 100, 101, 102, 104, 106, 107, 108, 110 et 111 concernant les transmissions de biens résultant d’un décès sont applicables aux cas où la mutation s’effectue par une donation entre vifs, sauf les modifications mentionnées dans les articles suivants.
+Les dispositions des articles 97, 100, 101, 102, 104, 106, 107, 108 et 110 concernant les transmissions de biens résultant d’un décès sont applicables aux cas où la mutation s’effectue par une donation entre vifs, sauf les modifications mentionnées dans les articles suivants.
 
 ###### Art. 113 <a id="art-113"></a>
 
@@ -443,9 +428,7 @@ Les adjudications résultant de folle-enchère ou de surenchère de biens immeub
 
 1 Les actes portant promesse de vente ou d’achat ainsi que les pactes d’emption sont soumis au droit de 1‰, calculé sur la valeur vénale de l’immeuble, sans aucune déduction pour les dettes et les charges qui peuvent le grever. 2 Les acomptes payés sur le prix de vente et les sommes versées comme dédit ne sont soumis à aucun droit de quittance.
 
-###### Art. 122(57) Utilité publique <a id="art-122"></a>
-
-1 Les communes et les institutions mentionnées à l’article 111 sont exemptées des droits prévus à l’article 121, alinéa 1, lorsque les promesses de vente ou d’achat et les pactes d’emption revêtent un caractère d’utilité publique. 2 Dans chaque cas, le Conseil d’Etat constate par un arrêté spécial que les conditions posées à l’alinéa précédent sont remplies.
+###### Art. 122(244) <a id="art-122"></a>
 
 ###### Art. 123(54) <a id="art-123"></a>
 
@@ -461,9 +444,7 @@ Il n’est perçu que 1‰ sur l’acte constatant l’annulation d’une vente,
 
 Dans le cas de rescision d’une vente pour cause de nullité ou de lésion, les droits perçus sur l’acte primitif sont restitués lorsque le jugement qui l’a prononcée a acquis l’autorité de la chose jugée.
 
-###### Art. 127 Acquisition d’immeubles par communes ou institutions <a id="art-127"></a>
-
-1 Les acquisitions d’immeubles faites par les communes ou par les institutions mentionnées dans l’article 111 dans un but d’utilité publique sont exemptes des droits d’enregistrement. 2 Le Conseil d’Etat constate, dans chaque cas, par un arrêté spécial, que l’acquisition a un but d’utilité publique et remplit les conditions ci-dessus.
+###### Art. 127(244) <a id="art-127"></a>
 
 ###### Art. 128 Exemption de centimes additionnels <a id="art-128"></a>
 
@@ -1974,9 +1955,7 @@ d) bateau à voile de plus de 15 m 2 de surface vélique :
 
 1° jusqu’à 5 mètres de longueur 50 F
 
-2° plus de 5 mètres et jusqu’à 8,5 mètres 85 F
-
-3° plus de 8,5 mètres et jusqu’à 10,5 mètres 125 F
+2° plus de 5 mètres et jusqu’à 8,5 mètres 85 F 3° plus de 8,5 mètres et jusqu’à 10,5 mètres 125 F
 
 4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre 35 F
 
@@ -2550,3 +2529,5 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 242\. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2) 04.03.2013 04.03.2013
 
 243\. n.t. : rectification selon 7C/1, B 2 05 (266, 404, 424, 429/2, 436/2) 15.05.2014 15.05.2014
+
+244\. n.t. : 112; a. : 111, 122, 127 23.01.2015 21.03.2015
