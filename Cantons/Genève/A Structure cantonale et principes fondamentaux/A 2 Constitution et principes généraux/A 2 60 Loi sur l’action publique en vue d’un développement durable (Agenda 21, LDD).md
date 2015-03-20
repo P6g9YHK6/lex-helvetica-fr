@@ -4,7 +4,7 @@ nr: "A 2 60"
 title: "Loi sur l’action publique en vue d’un développement durable (Agenda 21)"
 short: "LDD"
 link: "https://www.lexfind.ch/fe/de/tol/31248"
-version_date: "2012-06-16"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2003-01-11"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 23 mars 2001
 
 (Entrée en vigueur : 19 mai 2001)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu le programme d'action pour le XXI e siècle (Agenda 21) adopté par la Conférence des Nations Unies sur l'environnement et le développement à Rio en juin 1992; vu le plan d’action adopté lors du Sommet mondial sur le développement durable à Johannesburg en septembre 2002; vu les articles 2, alinéa 2, et 73 de la Constitution fédérale, du 18 avril 1999; vu la stratégie du Conseil fédéral pour le développement durable, du 16 avril 2008; (3) vu l'article 160D, alinéa 1, de la constitution de la République et canton de Genève, du 24 mai 1847, (3) décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu le programme d'action pour le XXI e siècle (Agenda 21) adopté par la Conférence des Nations Unies sur l'environnement et le développement à Rio en juin 1992; vu la Déclaration finale adoptée par les représentants de 193 pays réunis à Rio en juin 2012; (5) vu le plan d’action adopté lors du Sommet mondial sur le développement durable à Johannesburg en septembre 2002; (5) vu les articles 2, alinéa 2, et 73 de la Constitution fédérale, du 18 avril 1999; (5) vu la stratégie du Conseil fédéral pour le développement durable, du 25 janvier 2012; (5) vu les articles 10, 145, 157, 158 et 165 de la constitution de la République et canton de Genève, du 14 octobre 2012, (5) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -66,11 +66,15 @@ L'Etat soutient et encourage la mise en œuvre par les communes de programmes sp
 
 1 L’Etat soutient et encourage la réalisation de projets spécifiques en vue d’un développement durable par des personnes physiques ou morales. 2 A cette fin, il institue notamment un prix annuel distinguant un projet dont la réalisation a été particulièrement significative, et un concours annuel octroyant une ou plusieurs bourses en vue de la réalisation d'actions sur un thème précis. Le conseil du développement durable peut être chargé d'attribuer le prix et de mettre sur pied le concours.(2)
 
-## Chapitre II Objectifs 2014(3)
+## Chapitre II(5) Objectifs 2015
 
 ### Art. 8A(4) Plan climat cantonal <a id="art-8a"></a>
 
 L’Etat élabore un plan climat cantonal décrivant les mesures à entreprendre pour réduire les émissions de gaz à effet de serre.
+
+### Art. 8B(5) Concept cantonal du développement durable <a id="art-8b"></a>
+
+1 Le Conseil d’Etat élabore un projet de concept cantonal du développement durable. 2 Ce concept définit les objectifs stratégiques permettant d’atteindre, respectivement de mettre en œuvre les buts et principes énoncés aux articles 1 et 2.
 
 ### Art. 9(3) Système de management environnemental <a id="art-9"></a>
 
@@ -122,9 +126,9 @@ L'Etat contribue à l'intégration des principes du développement durable dans 
 
 Le Conseil d’Etat désigne le département chargé du suivi de la présente loi et édicte les dispositions d’application nécessaires.
 
-### Art. 17(3) Limite de validité <a id="art-17"></a>
+### Art. 17(5) Limite de validité <a id="art-17"></a>
 
-La présente loi est abrogée de plein droit au 31 décembre 2014 si elle n'a pas été révisée par le Grand Conseil dans l'intervalle.
+La présente loi est abrogée de plein droit au 31 décembre 2015 si elle n’a pas été révisée par le Grand Conseil dans l’intervalle.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -151,3 +155,6 @@ n.t. : 1/2, 4, chap. II, 9, 9A/2, 11, 12, 17; a. : 6A/d (d. : 6A/e >> 6A/d)
 
 | 4. n. : 8A | 19.04.2012 | 16.06.2012 |
 |---|---|---|
+| 5. n. : (d. : 2-5°cons. >> 3-6°cons.) 2°cons., 8B; | 23.01.2015 | 21.03.2015 |
+
+n.t. : 5°cons., 6°cons., chap. II, 17
