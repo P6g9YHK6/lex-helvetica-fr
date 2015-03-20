@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2014-09-01"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -1382,9 +1382,9 @@ Sont abrogées :
 - c) la loi sur les repères de la mensuration cadastrale, du 16 mars 1912; (3)
 - d) la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979. (3)
 
-### Art. 252 Disposition transitoire <a id="art-252"></a>
+### Art. 252(6) Disposition transitoire <a id="art-252"></a>
 
-Les articles 15, 22, alinéa 1, et 30 de la présente loi succèdent et correspondent, inchangés, aux articles de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, mentionnés à l'article 160F, lettre f, de la constitution de la République et canton de Genève, du 24 mai 1847. Toute modification de ceux-ci est soumise à référendum obligatoire en application de l'article 160F, lettre f, de la constitution de la République et canton de Genève, du 24 mai 1847.
+Les articles 15, 22, alinéa 1, et 30 de la présente loi succèdent et correspondent, inchangés, aux articles de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, mentionnés à l’article 230, alinéa 2, lettre f, de la constitution de la République et canton de Genève, du 14 octobre 2012. Toute modification de ceux-ci est soumise à référendum en application de l’article 67, alinéa 2, lettre b, de la constitution de la République et canton de Genève, du 14 octobre 2012.
 
 ### Art. 253 Entrée en vigueur <a id="art-253"></a>
 
@@ -1407,3 +1407,5 @@ Modifications :
 4\. n.t. : rectification selon 7C/1, B 2 05 (56/1, 229 (note), 229/1, 229/3) 15.02.2014 15.02.2014
 
 5\. n.t. : rectification selon 7C/1, B 2 05 (145/2, 147/1e, 147/4, chap. II du titre V, 151/1, 151/2, 157/1, 159/1, 166/1, section II du chap. II du titre V, 170 (note), 170/1, 170/3, 01.09.2014 01.09.2014 170/4, 170/5, 170/6, 170/7, 170/8, 171/1, 174/2, 174/3, 174/4, 175/4, 178, 180, 181/1, 185/3, 237 phr. 1, 237/a, 239)
+
+6\. n.t. : 252 23.01.2015 21.03.2015

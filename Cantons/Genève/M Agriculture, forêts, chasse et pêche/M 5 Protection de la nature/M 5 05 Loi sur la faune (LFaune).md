@@ -4,7 +4,7 @@ nr: "M 5 05"
 title: "Loi sur la faune"
 short: "LFaune"
 link: "https://www.lexfind.ch/fe/de/tol/31577"
-version_date: "2014-05-15"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -63,9 +63,9 @@ La protection s’applique à tous les stades du développement des espèces, de
 
 1 Nul ne peut, sans droit, s’approprier ou détruire un animal appartenant à une espèce définie à l’article 2. Dérogation 2 L’autorité compétente détermine par voie réglementaire, après consultation des milieux économiques concernés, les espèces occasionnant des perturbations qui peuvent être détruites ou capturées sans autorisation spéciale.
 
-### Art. 8 Régale de l’Etat <a id="art-8"></a>
+### Art. 8(13) Régale de l’Etat <a id="art-8"></a>
 
-La régale de la chasse appartient à l’Etat. Conformément à l’article 178A de la constitution de la République et canton de Genève, du 24 mai 1847, l’exercice de ce droit n’est pas concédé.
+La régale de la chasse appartient à l’Etat. Conformément à l’article 162 de la constitution de la République et canton de Genève, du 14 octobre 2012, l’exercice de ce droit n’est pas concédé.
 
 ### Art. 9 Lâcher et abandon <a id="art-9"></a>
 
@@ -99,9 +99,9 @@ Le département fixe les restrictions liées à la fréquentation des emplacemen
 
 ## Chapitre IV Régulation, capture, détention
 
-### Art. 16 Levée de l’interdiction de chasse <a id="art-16"></a>
+### Art. 16 Mesures de régulation(13) <a id="art-16"></a>
 
-1 Pour prévenir des dommages ou des nuisances excessifs, et pour diminuer des dangers manifestes, le Conseil d’Etat peut, après épuisement des mesures préventives, et sur préavis de la commission prévue à l’article 178A de la constitution de la République et canton de Genève, du 24 mai 1847, autoriser le département à prendre des mesures régulatrices pour assurer une sélection et un meilleur état sanitaire de la faune ou pour réduire les espèces occasionnant des perturbations. 2 Les missions régulatrices, limitées dans l’espace et le temps, sont confiées aux agents spécialisés du département. Au besoin, celui-ci peut remettre certaines de ces actions à de tierces personnes répondant aux conditions de sécurité qu’il fixe. 3 Les missions ne peuvent être exercées, sauf dérogation, qu’en dehors des secteurs protégés.
+1 Pour prévenir des dommages ou des nuisances excessifs, et pour diminuer des dangers manifestes, le Conseil d’Etat peut, après épuisement des mesures préventives, et sur préavis de la commission instituée à l’article 37 de la présente loi, autoriser le département à prendre des mesures régulatrices pour assurer une sélection et un meilleur état sanitaire de la faune ou pour réduire les espèces occasionnant des perturbations.(13) 2 Les missions régulatrices, limitées dans l’espace et le temps, sont confiées aux agents spécialisés du département. Au besoin, celui-ci peut remettre certaines de ces actions à de tierces personnes répondant aux conditions de sécurité qu’il fixe. 3 Les missions ne peuvent être exercées, sauf dérogation, qu’en dehors des secteurs protégés.
 
 ### Art. 17 Capture <a id="art-17"></a>
 
@@ -190,9 +190,9 @@ Celui qui tue illicitement un gibier ou un animal protégé est tenu au paiement
 
 ### [Art. 35, 36](2)
 
-#### Art. 37 Commission constitutionnelle <a id="art-37"></a>
+#### Art. 37 Commission consultative de régulation de la faune (13) <a id="art-37"></a>
 
-Compétence et composition 1 La commission prévue par l’article 178A de la constitution de la République et canton de Genève, du 24 mai 1847, est chargée de donner au Conseil d’Etat tous préavis utiles quant à une levée partielle de l’interdiction de chasser. 2 La commission est formée de deux membres, dont un désigné par les milieux de protection de la nature et un par ceux de la protection des animaux. Ces représentants sont également membres de droit de la commission consultative de la diversité biologique.(2) 3 Un représentant de la direction générale de la nature et du paysage (8) assiste aux séances de la commission, avec voix consultative. Il peut être fait appel, en cas de besoin, au vétérinaire cantonal.(2)
+Compétence et composition 1 Il est institué une commission consultative de régulation de la faune, formée des représentants des associations de protection des animaux et de la nature. Cette commission est chargée de donner au Conseil d’Etat tous préavis utiles quant aux mesures de régulation de la faune.(13) 2 La commission est formée de deux membres, dont un désigné par les milieux de protection de la nature et un par ceux de la protection des animaux. Ces représentants sont également membres de droit de la commission consultative de la diversité biologique.(2) 3 Un représentant de la direction générale de la nature et du paysage (8) assiste aux séances de la commission, avec voix consultative. Il peut être fait appel, en cas de besoin, au vétérinaire cantonal.(2)
 
 #### Art. 38 Rapport de gestion <a id="art-38"></a>
 
@@ -265,3 +265,4 @@ Modifications :
 | 10. n.t. : 38/1 | 02.07.2010 | 31.08.2010 |
 | 11. n.t. : rectification selon 7C/1, B 2 05 (5/2) | 03.09.2012 | 03.09.2012 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (5/2) | 15.05.2014 | 15.05.2014 |
+| 13. n.t. : 8, 16 (note), 16/1, 37 (note), 37/1 | 23.01.2015 | 21.03.2015 |

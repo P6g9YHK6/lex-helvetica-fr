@@ -4,7 +4,7 @@ nr: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 short: "LIPAD"
 link: "https://www.lexfind.ch/fe/de/tol/31380"
-version_date: "2014-06-01"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -481,7 +481,7 @@ Afin de garantir une application coordonnée des principes applicables en matiè
 
 #### Art. 54(2) Statut <a id="art-54"></a>
 
-Indépendance et autonomie 1 Le préposé cantonal et le préposé adjoint s’acquittent de leurs tâches en toute indépendance et de manière autonome. Ils sont toutefois rattachés administrativement au département présidentiel, aux fins de l’exercice des droits et de l’allocation des moyens garantis par la présente loi, en vue de l’accomplissement de leurs tâches légales.(8) Récusation 2 Il doit se récuser aux conditions fixées par l’article 15, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985. Rémunération 3 Le Conseil d’Etat fixe le mode de rémunération du préposé cantonal et du préposé adjoint. (8) 4 Ils peuvent être mis au bénéfice de la même protection sociale que celle accordée aux agents de la fonction publique cantonale.
+Indépendance et autonomie 1 Le préposé cantonal et le préposé adjoint s’acquittent de leurs tâches en toute indépendance et de manière autonome. Ils sont toutefois rattachés administrativement au département présidentiel, aux fins de l’exercice des droits et de l’allocation des moyens garantis par la présente loi, en vue de l’accomplissement de leurs tâches légales.(8) Récusation 2 Il doit se récuser aux conditions fixées par l’article 15, alinéa 1, de la loi sur la procédure administrative, du 12 septembre 1985. (12) Rémunération 3 Le Conseil d’Etat fixe le mode de rémunération du préposé cantonal et du préposé adjoint. (8) 4 Ils peuvent être mis au bénéfice de la même protection sociale que celle accordée aux agents de la fonction publique cantonale.
 
 #### Art. 55(2) Ressources <a id="art-55"></a>
 
@@ -604,9 +604,8 @@ Dérogations 1 Les institutions publiques sont autorisées à déroger à titre 
 - g) la communication subséquente au responsable, au sens de l’article 39, alinéa 2;
 - h) l’obligation de consultation préalable des personnes concernées, au sens de l’article 39, alinéa 10.
 
-3 Dans le cadre de la mise en œuvre, de l’exploitation et du développement des 10 prestations d’impulsion visées à l’alinéa 1, les institutions publiques soumises tant à la présente loi qu’à la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, sont également autorisées :
+3 Dans le cadre de la mise en œuvre, de l’exploitation et du développement des 10 prestations d’impulsion visées à l’alinéa 1, les institutions publiques soumises tant à la présente loi qu’à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, sont également autorisées :(12) a) à se prévaloir de l’article 9 de la loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration, du 16 septembre 1993, même lorsque les informations ou les documents sollicités contiennent des données personnelles;(12)
 
-- a) à se prévaloir de l’article 2A, alinéa 1, de la loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993, même lorsque les informations ou les documents sollicités contiennent des données personnelles;
 - b) à ne pas appliquer la procédure prévue aux articles 39, alinéas 1, 2, 3, 10 et 11.
 
 4 Les compétences du préposé cantonal selon l’article 56 sont réservées. But 5 La présente disposition a un caractère expérimental, au sens de la loi concernant la législation expérimentale, du 14 décembre 1995. Elle a pour but d’évaluer la pertinence des options retenues en matière de traitement et de communication des données personnelles par les institutions publiques en charge de la mise en œuvre du programme d’administration en ligne, ainsi que la justification des dérogations consenties aux alinéas 2 et 3, compte tenu notamment :
@@ -652,3 +651,5 @@ Modifications :
 10\. n. : 48/3 29.11.2013 01.02.2014
 
 11\. n.t. : 41/2, 55/2 13.03.2014 01.06.2014
+
+12\. n.t. : 54/2, 69/3 phr. 1, 69/3a 23.01.2015 21.03.2015
