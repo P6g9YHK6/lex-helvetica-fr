@@ -4,7 +4,7 @@ nr: "L 1 20"
 title: "Loi sur la gestion des déchets"
 short: "LGD"
 link: "https://www.lexfind.ch/fe/de/tol/31108"
-version_date: "2014-01-01"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2002-06-22"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 20 mai 1999
 
 (Entrée en vigueur : 5 août 1999)
 
-Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et ses ordonnances d’exécution; vu les articles 157 et 161 de la constitution de la République et canton de Genève, du 14 octobre 2012, (14) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -262,7 +262,7 @@ Les Services industriels de Genève (ci-après : Services industriels) sont prop
 
 1 L’usine des Cheneviers assure le traitement des déchets consistant en ordures ménagères, en déchets industriels assimilables aux ordures ménagères et en déchets spéciaux (ciaprès : les déchets) ainsi que la valorisation dudit traitement, des installations et du savoir-faire du personnel de l’usine. 2 L’usine des Cheneviers remplit des tâches, relevant d’un service public, exécutées dans le respect :
 
-- a) de l’article 160D de la constitution de la République et canton de Genève, du 24 mai 1847; (5)
+- a) de l’article 157 de la constitution de la République et canton de Genève, du 14 octobre 2012; (14)
 - b) de la loi d’application de la loi fédérale sur la protection de l’environnement, du 2 octobre 1997;
 - c) de la législation applicable en matière de gestion des déchets;
 - d) d’une gestion intégrée de l’environnement, conformément au plan cantonal de gestion des déchets et à l’autorisation d’exploiter.
@@ -329,7 +329,7 @@ Le détenteur des déchets assume le coût de leur élimination sous réserve de
 
 ### Art. 35 Redevance <a id="art-35"></a>
 
-1 Une redevance de maximum 30 F/tonne prélevée sur chaque tonne de déchets incinérés ou stockés en décharge contrôlée peut être perçue par l'Etat auprès des clients des exploitants d'installations d'incinération de déchets ou de décharges contrôlées. Les exploitants sont chargés de percevoir cette redevance au nom et pour le compte de l'Etat.(3) 2 La redevance est perçue chaque année par le département. Le règlement d’application fixe le montant de la redevance et les modalités de sa perception. Il peut prévoir des tarifs différenciés pour les déchets incinérés et ceux stockés en décharge contrôlée.
+1 Une redevance de maximum 30 francs/tonne prélevée sur chaque tonne de déchets incinérés ou stockés en décharge contrôlée peut être perçue par l'Etat auprès des clients des exploitants d'installations d'incinération de déchets ou de décharges contrôlées. Les exploitants sont chargés de percevoir cette redevance au nom et pour le compte de l'Etat.(3) 2 La redevance est perçue chaque année par le département. Le règlement d’application fixe le montant de la redevance et les modalités de sa perception. Il peut prévoir des tarifs différenciés pour les déchets incinérés et ceux stockés en décharge contrôlée.
 
 ### Art. 36 Utilisation <a id="art-36"></a>
 
@@ -381,7 +381,7 @@ L’exécution des ordres ou des travaux ne dégage en rien la responsabilité d
 
 #### Art. 43 Amendes <a id="art-43"></a>
 
-1 Est passible d’une amende administrative de 200 F à 400 000 F tout contrevenant : (7) a) à la présente loi;
+1 Est passible d’une amende administrative de 200 francs à 400 000 francs tout contrevenant : (7) a) à la présente loi;
 
 - b) aux règlements et arrêtés édictés en vertu de la présente loi;
 - c) aux ordres donnés par l’autorité compétente dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.
@@ -444,19 +444,13 @@ La loi sur l’élimination des résidus, du 16 décembre 1966, est abrogée.
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
-### Art. 57(2) Dispositions transitoires de la modification du 31 août 2000 <a id="art-57"></a>
+### Art. 57(2) Dispositions transitoires <a id="art-57"></a>
 
-### Article 32C <a id="art-32c-2"></a>
+Modification du 31 août 2000 – Article 32C 1 Le Conseil d’Etat fait rapport au Grand Conseil sur la première autorisation d’exploiter délivrée aux Services industriels. Modification du 31 août 2000 – Article 32G 2 Le personnel de l’usine des Cheneviers et des activités qui lui sont rattachées au moment de l’entrée en vigueur de la loi 8214 est assujetti au statut du personnel de l’Etat et affilié à la caisse de retraite de celui-ci. Si la majorité dudit personnel le décide lors d’un vote au bulletin secret, et avec l’accord du Conseil d’Etat, il est soumis au statut des Services industriels et affilié à la caisse de pension de cet établissement.
 
-1 Le Conseil d’Etat fait rapport au Grand Conseil sur la première autorisation d’exploiter délivrée aux Services industriels.
+### Art. 58(11) Dispositions transitoires <a id="art-58"></a>
 
-### Article 32G <a id="art-32g-2"></a>
-
-2 Le personnel de l’usine des Cheneviers et des activités qui lui sont rattachées au moment de l’entrée en vigueur de la loi 8214 est assujetti au statut du personnel de l’Etat et affilié à la caisse de retraite de celui-ci. Si la majorité dudit personnel le décide lors d’un vote au bulletin secret, et avec l’accord du Conseil d’Etat, il est soumis au statut des Services industriels et affilié à la caisse de pension de cet établissement.
-
-### Art. 58(11) Dispositions transitoires de la modification du 13 octobre 2011 <a id="art-58"></a>
-
-La modification du 13 octobre 2011 est directement applicable aux procédures en cours.
+Modification du 13 octobre 2011 La modification du 13 octobre 2011 est directement applicable aux procédures en cours.
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -488,3 +482,4 @@ n.t. : 3/5, 30/4; a. : chap. IV (d. : chap. IVA >> chap. IV)
 | 12. n. : 43/3; n.t. : 43/2 | 13.10.2011 | 07.11.2012 |
 |---|---|---|
 | 13. n.t. : 34/1; a. : 34/3 | 04.10.2013 | 01.01.2014 |
+| 14. n. : cons.; n.t. : 32B/2a | 23.01.2015 | 21.03.2015 |

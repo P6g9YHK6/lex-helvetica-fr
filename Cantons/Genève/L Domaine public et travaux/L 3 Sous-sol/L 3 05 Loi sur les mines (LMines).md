@@ -4,7 +4,7 @@ nr: "L 3 05"
 title: "Loi sur les mines"
 short: "LMines"
 link: "https://www.lexfind.ch/fe/de/tol/30889"
-version_date: "2012-11-07"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "1959-04-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 8 mai 1940
 
 (Entrée en vigueur : 12 juin 1940)
 
-Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l’article 170 de la constitution de la République et canton de Genève, du 14 octobre 2012, (3) décrète ce qui suit :
 
 ## Art. 1 <a id="art-1"></a>
 
@@ -84,3 +84,4 @@ Création du RSG
 
 | 2. n.t. : 8 | 13.10.2011 | 07.11.2012 |
 |---|---|---|
+| 3. n. : cons. | 23.01.2015 | 21.03.2015 |

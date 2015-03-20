@@ -4,7 +4,7 @@ nr: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 short: "LIF"
 link: "https://www.lexfind.ch/fe/de/tol/31826"
-version_date: "2014-02-01"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2009-10-31"
 source_format: "pdf"
@@ -18,13 +18,13 @@ du 22 janvier 2009
 
 (Entrée en vigueur : 31 octobre 2009)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l'article 178B de la constitution de la République et canton de Genève, du 24 mai 1847 (ci-après : la constitution), décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l’article 176 de la constitution de la République et canton de Genève, du 14 octobre 2012 (ci-après : la constitution), (4) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
 ### Art. 1 But <a id="art-1"></a>
 
-1 La présente loi a pour but de protéger la population contre le tabagisme passif et de mettre en œuvre l'interdiction de fumer prévue par l'article 178B de la constitution. 2 Les dispositions fédérales sur la protection contre le tabagisme passif et la protection du travailleur sont réservées.
+1 La présente loi a pour but de protéger la population contre le tabagisme passif et de mettre en œuvre l’interdiction de fumer prévue par l’article 176 de la constitution. (4) 2 Les dispositions fédérales sur la protection contre le tabagisme passif et la protection du travailleur sont réservées.
 
 ### Art. 2 Principe <a id="art-2"></a>
 
@@ -111,3 +111,4 @@ Modifications :
 |---|---|---|
 | 2. n. : 7/5 | 20.09.2013 | 16.11.2013 |
 | 3. n. : 8A | 29.11.2013 | 01.02.2014 |
+| 4. n.t. : cons., 1/1 | 23.01.2015 | 21.03.2015 |
