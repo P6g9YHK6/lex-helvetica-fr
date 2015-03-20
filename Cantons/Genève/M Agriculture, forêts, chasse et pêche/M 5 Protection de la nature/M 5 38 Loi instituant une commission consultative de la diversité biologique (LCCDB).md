@@ -4,7 +4,7 @@ nr: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 short: "LCCDB"
 link: "https://www.lexfind.ch/fe/de/tol/31691"
-version_date: "2015-02-04"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -50,12 +50,12 @@ La présente loi a pour but d’instituer une commission consultative de la dive
 
 1 Le Conseil d’Etat désigne le président de la commission. 2 Les membres de la commission sont nommés à raison d’un représentant par parti siégeant au Grand Conseil et désigné par lui et de 13 représentants nommés par le Conseil d’Etat, l’effectif total de la commission ne devant en aucun cas dépasser 20 membres.(3) 3 Les membres nommés par le Conseil d’Etat doivent comprendre :
 
-- a) 3 représentants des milieux de protection de la nature, dont un membre de la commission constitutionnelle de la faune;
+- a) 3 représentants des milieux de protection de la nature, dont un membre de la commission consultative de régulation de la faune; (6)
 - b) au maximum 3 spécialistes de la flore, de la faune, ainsi que des sites etbiotopes; (3)
 - c) au maximum 3 représentants des milieux agricoles;(3)
 - d) 1 représentant de l’Association des communes genevoises;
 - e) 1 représentant des milieux cynégétiques;
-- f) 1 représentant des milieux de protection des animaux, membre de la commission constitutionnelle de la faune;
+- f) 1 représentant des milieux de protection des animaux, membre de la commission consultative de régulation de la faune; (6)
 - g) 2 représentants des milieux forestiers;
 - h) 1 représentant des pêcheurs, proposé par la commission de la pêche.
 
@@ -65,7 +65,7 @@ La présente loi a pour but d’instituer une commission consultative de la dive
 
 ## Art. 6 Fonctionnement <a id="art-6"></a>
 
-1 La commission se réunit aussi souvent que nécessaire, mais, en principe, 5 fois par an, sur convocation de son président. 2 Elle peut faire appel à des experts, en cas de besoin, notamment au vétérinaire cantonal. 3 Elle tient un procès-verbal de ses séances. 4 Les préavis relatifs aux mesures régulatrices de la faune, visés à l’article 3, alinéa 2, lettre a, de la présente loi, mentionnent expressément la position adoptée par les membres de la commission constitutionnelle de la faune. Avec cette mention, ils valent préavis au sens de l’article 178A, alinéa 2, de la constitution de la République et canton de Genève, du 24 mai 1847. 5 La commission établit un rapport sur ses activités à la fin de chaque législature, qu’elle soumet au Conseil d’Etat. 6 Le Conseil d’Etat transmet ce rapport au Grand Conseil, qui en prend acte après l’avoir étudié.
+1 La commission se réunit aussi souvent que nécessaire, mais, en principe, 5 fois par an, sur convocation de son président. 2 Elle peut faire appel à des experts, en cas de besoin, notamment au vétérinaire cantonal. 3 Elle tient un procès-verbal de ses séances. 4 Les préavis relatifs aux mesures régulatrices de la faune, visés à l’article 3, alinéa 2, lettre a, de la présente loi, mentionnent expressément la position adoptée par les membres de la commission consultative de régulation de la faune.(6) 5 La commission établit un rapport sur ses activités à la fin de chaque législature, qu’elle soumet au Conseil d’Etat. 6 Le Conseil d’Etat transmet ce rapport au Grand Conseil, qui en prend acte après l’avoir étudié.
 
 ## Art. 7 Sous-commissions <a id="art-7"></a>
 
@@ -99,3 +99,4 @@ Modifications :
 | 3. n.t. : 4/2, 4/3b, 4/3c | 02.07.2010 | 31.08.2010 |
 | 4. n. : 3/1d | 14.09.2012 | 10.11.2012 |
 | 5. n. : 3/5 | 24.01.2014 | 04.02.2015 |
+| 6. n.t. : 4/3a, 4/3f, 6/4 | 23.01.2015 | 21.03.2015 |

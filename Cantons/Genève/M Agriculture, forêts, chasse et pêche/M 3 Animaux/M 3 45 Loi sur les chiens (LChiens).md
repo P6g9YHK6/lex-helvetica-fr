@@ -4,7 +4,7 @@ nr: "M 3 45"
 title: "Loi sur les chiens"
 short: "LChiens"
 link: "https://www.lexfind.ch/fe/de/tol/31214"
-version_date: "2014-02-15"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 18 mars 2011
 
 (Entrée en vigueur : 30 août 2011)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur la protection des animaux, du 16 décembre 2005; vu la loi fédérale sur les épizooties, du 1 er juillet 1966; vu l'article 178C de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur la protection des animaux, du 16 décembre 2005; vu la loi fédérale sur les épizooties, du 1 er juillet 1966; vu l’article 177 de la constitution de la République et canton de Genève, du 14 octobre 2012, (3) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -202,7 +202,7 @@ Sont considérés comme errants les chiens non enregistrés dans la banque de do
 
 ### Art. 34 Contenu et utilisation <a id="art-34"></a>
 
-1 La banque de données visée par l'article 7 contient les informations relatives à l'ensemble des chiens dont les détenteurs sont domiciliés dans le canton. 2 Cette banque de données sert également de base pour l’établissement du registre fiscal en vue de la perception des impôts cantonal et communal sur les chiens. A cette fin, les détenteurs de chiens sont identifiés au moyen d’un numéro d’identification personnel commun délivré par l’office cantonal de la population et des migrations(2). Les dispositions de la loi instituant les numéros d’identification personnels communs, du 20 septembre 2013, sont applicables.(1) 3 Sur demande du département, les données actualisées relatives aux détenteurs lui sont communiquées par l’office cantonal de la population et des migrations (2).(1)
+1 La banque de données visée par l'article 7 contient les informations relatives à l'ensemble des chiens dont les détenteurs sont domiciliés dans le canton. 2 Cette banque de données sert également de base pour l’établissement du registre fiscal en vue de la perception des impôts cantonal et communal sur les chiens. A cette fin, les détenteurs de chiens sont identifiés au moyen d’un numéro d’identification personnel commun délivré par l’office cantonal de la population et des migrations(2). Les dispositions de la loi instituant les numéros d’identification personnels communs, du 20 septembre 2013, sont applicables.(1) 3 Sur demande du département, les données actualisées relatives aux détenteurs lui sont communiquées par l’office cantonal de la population et des migrations (2).
 
 ### Art. 35 Accès aux données <a id="art-35"></a>
 
@@ -295,3 +295,4 @@ n.t. : 28/3, 34/2
 
 | 2. n.t. : rectification selon 7C/1, B 2 05 (28/3, 34/2, 34/3, 35/2) | 15.02.2014 | 15.02.2014 |
 |---|---|---|
+| 3. n.t. : 3°cons. | 23.01.2015 | 21.03.2015 |

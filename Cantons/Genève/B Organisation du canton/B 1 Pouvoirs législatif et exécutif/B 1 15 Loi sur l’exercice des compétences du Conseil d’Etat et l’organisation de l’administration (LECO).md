@@ -4,7 +4,7 @@ nr: "B 1 15"
 title: "Loi sur l’exercice des compétences du Conseil d’Etat et l’organisation de l’administration"
 short: "LECO"
 link: "https://www.lexfind.ch/fe/de/tol/31365"
-version_date: "2014-01-01"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le Conseil d’Etat exerce le pouvoir exécutif. Il prend les décisions de sa c
 
 ## Art. 2(1) Compétences déléguées <a id="art-2"></a>
 
-1 Il règle les attributions des départements, en constituant des offices ou des services et en leur déléguant les compétences nécessaires. 2 Lorsque des attributions leur ont été conférées directement par la loi, les départements, les offices ou les services les exercent sous l’autorité du Conseil d’Etat. Compétence décisionnelle déléguée au Conseil d'Etat 3 Lorsque la loi attribue une compétence au Conseil d'Etat, celui-ci peut la déléguer, par voie réglementaire, à un département, un service ou une autre entité subordonnée, sauf si la loi interdit expressément la sous-délégation de cette compétence. Dans tous les cas, les pouvoirs conférés au Conseil d'Etat par la constitution de la République et canton de Genève, du 24 mai 1847, sont réservés.(2) Compétence décisionnelle déléguée à une entité subordonnée au Conseil d'Etat 4 Lorsque la loi attribue directement une compétence à un département, un service ou une autre entité subordonnée au Conseil d'Etat, celui-ci peut, en vertu des pouvoirs généraux qui lui sont conférés par la constitution de la République et canton de Genève, du 24 mai 1847, attribuer, par voie réglementaire, cette compétence à un autre département ou service.(2) Compétence réglementaire, de surveillance et de juridiction administrative 5 Le Conseil d'Etat ne peut pas déléguer à un département :
+1 Il règle les attributions des départements, en constituant des offices ou des services et en leur déléguant les compétences nécessaires. 2 Lorsque des attributions leur ont été conférées directement par la loi, les départements, les offices ou les services les exercent sous l’autorité du Conseil d’Etat. Compétence décisionnelle déléguée au Conseil d’Etat 3 Lorsque la loi attribue une compétence au Conseil d’Etat, celui-ci peut la déléguer, par voie réglementaire, à un département, un service ou une autre entité subordonnée, sauf si la loi interdit expressément la sous-délégation de cette compétence. Dans tous les cas, les pouvoirs conférés au Conseil d’Etat par la constitution de la République et canton de Genève, du 14 octobre 2012, sont réservés.(5) Compétence décisionnelle déléguée à une entité subordonnée au Conseil d’Etat 4 Lorsque la loi attribue directement une compétence à un département, un service ou une autre entité subordonnée au Conseil d’Etat, celui-ci peut, en vertu des pouvoirs généraux qui lui sont conférés par la constitution de la République et canton de Genève, du 14 octobre 2012, attribuer, par voie réglementaire, cette compétence à un autre département ou service.(5) Compétence réglementaire, de surveillance et de juridiction administrative 5 Le Conseil d'Etat ne peut pas déléguer à un département :
 
 - a) la compétence d’édicter une norme réglementaire;
 - b) son pouvoir de surveillance et d’autorité disciplinaire;
@@ -84,3 +84,4 @@ n. : 4, 5
 |---|---|---|
 | 3. n. : 6; n.t. : cons. | 26.04.2013 | 01.06.2013 |
 | 4. n. : 7, 8, 9 | 04.10.2013 | 01.01.2014 |
+| 5. n.t. : 2/3, 2/4 | 23.01.2015 | 21.03.2015 |

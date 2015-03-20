@@ -4,7 +4,7 @@ nr: "K 1 70"
 title: "Loi d’application de la loi fédérale sur la protection de l’environnement"
 short: "LaLPE"
 link: "https://www.lexfind.ch/fe/de/tol/31197"
-version_date: "2012-11-07"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 2 octobre 1997
 
 (Entrée en vigueur : 1er janvier 1998)
 
-Le GRAND CONSEIL de la République et canton de Genève vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et ses ordonnances d’exécution; vu l’article 160B de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et ses ordonnances d’exécution; vu l’article 157 de la constitution de la République et canton de Genève, du 14 octobre 2012, (11) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -223,3 +223,4 @@ Modifications :
 | 8. n.t. : rectification selon 7C/1, B 2 05 (7/3) | 31.08.2010 | 31.08.2010 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (25) | 01.01.2011 | 01.01.2011 |
 | 10. n. : 18/2, 18/3 | 13.10.2011 | 07.11.2012 |
+| 11. n.t. : 2°cons. | 23.01.2015 | 21.03.2015 |

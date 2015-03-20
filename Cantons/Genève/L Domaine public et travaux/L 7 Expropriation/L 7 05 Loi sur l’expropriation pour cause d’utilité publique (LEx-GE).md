@@ -4,7 +4,7 @@ nr: "L 7 05"
 title: "Loi sur l’expropriation pour cause d’utilité publique"
 short: "LEx-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31630"
-version_date: "2014-05-15"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2003-01-25"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 10 juin 1933
 
 (Entrée en vigueur : 22 juillet 1933)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l’article 6 de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l’article 34 de la constitution de la République et canton de Genève, du 14 octobre 2012, (30) décrète ce qui suit :
 
 ## Titre I Droit d’expropriation
 
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 6 de la 
 
 ### Art. 2 Objet <a id="art-2"></a>
 
-1 Peuvent faire l’objet de l’expropriation : les droits réels immobiliers (propriété et droits réels restreints), les droits immobiliers résultant des dispositions légales en matière de rapports de voisinage, les droits personnels portant sur des immeubles, qu’ils appartiennent à des communes, à des établissements publics ou à des particuliers. 2 L’expropriation peut être totale ou partielle, définitive ou temporaire.
+1 Peuvent faire l'objet de l'expropriation : les droits réels immobiliers (propriété et droits réels restreints), les droits immobiliers résultant des dispositions légales en matière de rapports de voisinage, les droits personnels portant sur des immeubles, qu'ils appartiennent à des communes, à des établissements publics ou à des particuliers, ainsi que les droits à bâtir résultant des schémas de répartition et de localisation de tels droits figurant dans les plans localisés de quartier ou résultant de l'accord du département de l’aménagement, du logement et de l’énergie et de tous les propriétaires concernés qui pourrait s'y substituer et qui doivent être exercés sur une autre surface que celles correspondant aux parcelles auxquelles ils sont attachés.(29) 2 L’expropriation peut être totale ou partielle, définitive ou temporaire.
 
 ### Art. 3(15) Constatation de l’utilité publique <a id="art-3"></a>
 
@@ -352,12 +352,12 @@ Principe 1 Lorsqu’il y a urgence pour des motifs d’utilité publique de pass
 La prise de possession ne peut avoir lieu que lorsque :
 
 - a) la loi déclarant d’utilité publique l’expropriation des terrains ou des droits nécessaires à l’exécution du projet est entrée en vigueur;
-- b) le Tribunal administratif de première instance(25) a fait les constatations nécessaires à l’estimation de l’indemnité d’expropriation et à la révision éventuelle de cette estimation par la chambre administrative de la Cour de justice(24);(8)
+- b) le Tribunal administratif de première instance(25) a fait les constatations nécessaires à l’estimation de l’indemnité d’expropriation et à la révision éventuelle de cette estimation par la chambre administrative de la Cour de justice(24);
 - c) l’expropriant a fourni des sûretés d’un montant convenable garantissant le paiement des indemnités d’expropriation.
 
 ### Art. 81C(1) Procédure <a id="art-81c"></a>
 
-1 Le Tribunal administratif de première instance(25) fixe, à la requête de l’expropriant, le montant et la nature des sûretés que celui-ci doit fournir; si l’équité l’exige, il peut ordonner le versement d’acomptes ou, le cas échéant, de la totalité de l’indemnité d’expropriation arrêtée par le Tribunal administratif de première instance(25) ou par la chambre administrative de la Cour de justice(24).(8) 2 Le président du Tribunal administratif de première instance(25), à la requête de l’expropriant, après avoir constaté que les conditions prévues à l’article 81B de la présente loi sont remplies, délivre l’autorisation de prise de possession anticipée. 3 Si un recours a été introduit conformément à l’article 62, lettre b, de la présente loi, au moment où la procédure de prise de possession anticipée est ouverte, la chambre administrative de la Cour de justice(24), ou le président de celle-ci, prend les décisions prévues au présent article; au besoin, la chambre administrative de la Cour de justice (24) fait elle-même les constatations prévues à l’article 81B, lettre a, de la présente loi.(8)
+1 Le Tribunal administratif de première instance(25) fixe, à la requête de l’expropriant, le montant et la nature des sûretés que celui-ci doit fournir; si l’équité l’exige, il peut ordonner le versement d’acomptes ou, le cas échéant, de la totalité de l’indemnité d’expropriation arrêtée par le Tribunal administratif de première instance(25) ou par la chambre administrative de la Cour de justice(24). 2 Le président du Tribunal administratif de première instance(25), à la requête de l’expropriant, après avoir constaté que les conditions prévues à l’article 81B de la présente loi sont remplies, délivre l’autorisation de prise de possession anticipée. 3 Si un recours a été introduit conformément à l’article 62, lettre b, de la présente loi, au moment où la procédure de prise de possession anticipée est ouverte, la chambre administrative de la Cour de justice(24), ou le président de celle-ci, prend les décisions prévues au présent article; au besoin, la chambre administrative de la Cour de justice (24) fait elle-même les constatations prévues à l’article 81B, lettre a, de la présente loi.(8)
 
 ### Art. 81D(1) Effets <a id="art-81d"></a>
 
@@ -415,7 +415,7 @@ Modifications :
 |---|---|---|
 | 2. n.t. : intitulé de la loi | 15.11.1958 | 01.04.1959 |
 
-Création du RSG
+Création du rs/GE
 
 | 3. n. : 24/2; | 25.02.1961 | 07.04.1961 |
 |---|---|---|
@@ -460,3 +460,5 @@ n.t. : 36/1; Remplacement de « commission cantonale de conciliation et d’esti
 |---|---|---|
 | 27. n.t. : 22A/3 | 11.10.2012 | 01.01.2013 |
 | 28. n.t. : rectification selon 7C/1, B 2 05 (25/1a) | 15.05.2014 | 15.05.2014 |
+| 29. n.t. : 2/1 | 23.01.2015 | 21.03.2015 |
+| 30. n.t. : cons. | 23.01.2015 | 21.03.2015 |
