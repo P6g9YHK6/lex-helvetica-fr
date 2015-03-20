@@ -4,7 +4,7 @@ nr: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 short: "LAPM"
 link: "https://www.lexfind.ch/fe/de/tol/31840"
-version_date: "2014-01-23"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 20 février 2009
 
 (Entrée en vigueur : 1er janvier 2010)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l'article 125A, alinéa 3, de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l’article 184, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, (5) décrète ce qui suit :
 
 ## Chapitre I Agents de la police municipale
 
@@ -165,3 +165,4 @@ n.t. : 1, 5/2, 5/4, 9, 10 phr. 1, 10/b, 11/2, 11/3
 
 | 4. n.t. : rectification selon 216A/3a, B 1 01 (11) | 23.01.2014 | 23.01.2014 |
 |---|---|---|
+| 5. n.t. : cons. | 23.01.2015 | 21.03.2015 |

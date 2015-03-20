@@ -4,7 +4,7 @@ nr: "D 2 05"
 title: "Loi sur la Banque cantonale de Genève"
 short: "LBCGe"
 link: "https://www.lexfind.ch/fe/de/tol/31695"
-version_date: "2013-01-01"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2005-11-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 24 juin 1993
 
 (Entrée en vigueur : 1er janvier 1994)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l’article 177 de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l’article 189 de la constitution de la République et canton de Genève, du 14 octobre 2012, (5) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -195,3 +195,4 @@ n.t. : 5/4, 10, 12, 14A, 15, 16, 16A, 16B; a. : 14
 
 | 4. n. : (d. : 25 >> 26) 25; n.t. : 6; a. : 4 | 10.06.2011 | 01.01.2013 |
 |---|---|---|
+| 5. n.t. : cons. | 23.01.2015 | 21.03.2015 |

@@ -4,7 +4,7 @@ nr: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 short: "LNat"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2014-05-15"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
@@ -102,7 +102,7 @@ Le candidat étranger doit en outre remplir les conditions suivantes :
 - c) jouir d’une bonne réputation;
 - d) avoir une situation permettant de subvenir à ses besoins et à ceux des membres de sa famille dont il a la charge;
 - e) ne pas être, par sa faute ou par abus, à la charge des organismes responsables de l’assistance publique;
-- f) s’être intégré dans la communauté genevoise, et respecter la déclaration des droits individuels fixée dans la constitution du 24 mai 1847.
+- f) s’être intégré dans la communauté genevoise, et respecter les droits fondamentaux garantis par la constitution de la République et canton de Genève, du 14 octobre 2012. (11)
 
 ##### Art. 13 Procédure <a id="art-13"></a>
 
@@ -376,3 +376,4 @@ a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
 | 9. n.t. : 11/3 | 21.03.2013 | 18.05.2013 |
 |---|---|---|
 | 10. n.t. : rectification selon 7C/1, B 2 05 (45, 52) | 15.05.2014 | 15.05.2014 |
+| 11. n.t. : 12/f | 23.01.2015 | 21.03.2015 |

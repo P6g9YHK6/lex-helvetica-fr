@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -16,4 +16,3 @@
 | [M 2 40](M%202%2040%20Loi%20pour%20la%20sauvegarde%20et%20le%20d%C3%A9veloppement%20des%20jardins%20familiaux%20%28LSDJF%29.md) | Loi pour la sauvegarde et le développement des jardins familiaux | LSDJF | 1961-01-06 | 1961-01-06 |
 | [M 2 50](M%202%2050%20Loi%20sur%20la%20viticulture%20%28LVit%29.md) | Loi sur la viticulture | LVit | 2005-01-01 | 2011-01-01 |
 | [M 2 50.05](M%202%2050.05%20R%C3%A8glement%20sur%20la%20vigne%20et%20les%20vins%20de%20Gen%C3%A8ve%20%28RVV%29.md) | Règlement sur la vigne et les vins de Genève | RVV | 2009-05-28 | 2013-07-31 |
-| [M 2 60](M%202%2060%20Loi%20concernant%20la%20r%C3%A9pression%20des%20fraudes%20dans%20le%20commerce%20des%20engrais%20et%20autres%20produits%E2%80%A6%20%28LRFCE%29.md) | Loi concernant la répression des fraudes dans le commerce des engrais et autres produits employés en agriculture | LRFCE | 1973-04-28 | 2007-01-27 |
