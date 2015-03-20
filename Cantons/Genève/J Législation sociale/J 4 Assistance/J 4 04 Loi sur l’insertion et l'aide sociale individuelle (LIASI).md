@@ -4,7 +4,7 @@ nr: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 short: "LIASI"
 link: "https://www.lexfind.ch/fe/de/tol/31759"
-version_date: "2014-09-06"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2007-06-19"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 22 mars 2007
 
 (Entrée en vigueur : 19 juin 2007)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 12 et 115 de la constitution fédérale, du 18 avril 1999; vu la loi fédérale sur la compétence en matière d'assistance des personnes dans le besoin (loi fédérale en matière d’assistance), du 24 juin 1977; vu la loi fédérale sur l'assistance des Suisses de l'étranger, du 21 mars 1973; vu les articles 168 à 170B de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 12 et 115 de la Constitution fédérale, du 18 avril 1999; vu la loi fédérale sur la compétence en matière d'assistance des personnes dans le besoin (loi fédérale en matière d’assistance), du 24 juin 1977; vu la loi fédérale sur l'assistance des Suisses de l'étranger, du 21 mars 1973; vu les articles 39, 149 et 212 à 215 de la constitution de la République et canton de Genève, du 14 octobre 2012, (10) décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
@@ -481,3 +481,5 @@ Modifications :
 8\. n.t. : rectification selon 7C/1, B 2 05 (3/1, 45/3) 15.05.2014 15.05.2014
 
 9\. n. : (d. : 23/4 >> 23/5) 23/4; n.t. : 22, 23/1 05.06.2014 06.09.2014
+
+10\. n.t. : 4°cons. 23.01.2015 21.03.2015

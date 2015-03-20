@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2014-12-06"
+version_date: "2015-03-21"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -62,9 +62,9 @@ La titularité des droits politiques en matière communale est définie par l’
 
 En cas de changement de domicile politique, l’électeur et l’électrice sont inscrits d’office sur les rôles électoraux de l’arrondissement électoral de leur nouveau domicile. Ils sont avisés de cette inscription.
 
-#### Art. 9(50) Citoyens et citoyennes ne pouvant être inscrits <a id="art-9"></a>
+#### Art. 9(66) Citoyens et citoyennes ne pouvant être inscrits <a id="art-9"></a>
 
-Les personnes qui, en raison d’une incapacité durable de discernement, sont protégées par une curatelle de portée générale ou par un mandat pour cause d’inaptitude ne peuvent être inscrites sur les rôles électoraux.
+1 Les personnes dont les droits politiques ont été suspendus par décision de l’autorité judiciaire compétente en raison d’une incapacité durable de discernement ne peuvent être inscrites sur les rôles électoraux. 2 L’article 2 de la loi fédérale sur les droits politiques, du 17 décembre 1976, concernant les droits politiques en matière fédérale est réservé.
 
 #### Art. 10(9) Radiation d’office <a id="art-10"></a>
 
@@ -365,7 +365,7 @@ Le vote ne peut être exercé que par l’utilisation :
 
 #### Art. 57(38) Manière d’exprimer sa volonté <a id="art-57"></a>
 
-1 Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune des questions posées. 2 Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée. Assainissement financier 3 Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 53B de la constitution de la République et canton de Genève, du 24 mai 1847, l’électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée.(51)
+1 Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune des questions posées. 2 Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée. Assainissement financier 3 Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 66 de la constitution de la République et canton de Genève, du 14 octobre 2012, l’électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée.(66)
 
 #### Art. 58 Choix des candidats <a id="art-58"></a>
 
@@ -611,7 +611,7 @@ L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 
 - d) elles ne proviennent pas de l’électeur concerné;
 - e) les informations exigées par l’article 87, alinéa 1, lettre c, sont incomplètes ou erronées.(46)
 
-4 Quand un électeur a signé plusieurs fois, il n’est tenu compte que d’une seule signature. 5 L’électeur ou l’électrice est considéré comme inscrit dans le canton ou la commune lorsqu’il a été inscrit dans le rôle électoral concerné à un moment quelconque pendant le délai de récolte des signatures du référendum ou de l’initiative.(39) 6 Les tiers n’ont pas accès aux listes de signatures. En cas d’invalidation d’une signature, le mandataire ou son remplaçant peut consulter les listes de signatures déposées. (46) Destruction 7 Après l’expiration du délai de recours ou après une décision judiciaire entrée en force, les listes de signatures sont détruites. (46)
+4 Quand un électeur a signé plusieurs fois, il n’est tenu compte que d’une seule signature. 5 L’électeur ou l’électrice est considéré comme inscrit dans le canton ou la commune lorsqu’il a été inscrit dans le rôle électoral concerné à un moment quelconque pendant le délai de récolte des signatures du référendum ou de l’initiative.(39) Consultation 6 Les tiers n’ont pas accès aux listes de signatures. En cas d’invalidation d’une signature, le mandataire ou son remplaçant peut consulter les listes de signatures déposées. (46) Destruction 7 Après l’expiration du délai de recours ou après une décision judiciaire entrée en force, les listes de signatures sont détruites. (46)
 
 ##### Art. 92 Fin du contrôle <a id="art-92"></a>
 
@@ -679,7 +679,7 @@ L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 
 
 ##### Art. 103 Mode et date <a id="art-103"></a>
 
-1 L’élection des conseillers administratifs, des maires et des adjoints a lieu conformément aux articles 53, 55 et 141 de la constitution de la République et canton de Genève, du 14 octobre 2012. Les conseillers administratifs, maires et adjoints entrent en fonction le 1er juin. La prestation de serment a lieu entre le 15 mai et le 1 er juin.(53) 2 Les candidats doivent être choisis parmi les électeurs de la commune. Les conseillers d’Etat et le chancelier ne sont pas éligibles. (46) 3 Les magistrats sortants sont immédiatement rééligibles. Démission 4 Ils sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils sont élus.
+1 L’élection des conseillers administratifs, des maires et des adjoints a lieu conformément aux articles 53, 55 et 141 de la constitution de la République et canton de Genève, du 14 octobre 2012. Les conseillers administratifs, maires et adjoints entrent en fonction le 1er juin. La prestation de serment a lieu entre le 15 mai et le 1 er juin.(53) 2 Les candidats doivent être choisis parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.(66) 3 Les magistrats sortants sont immédiatement rééligibles. Démission 4 Ils sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils sont élus.
 
 ##### Art. 104 Présentation du bulletin de vote <a id="art-104"></a>
 
@@ -912,7 +912,7 @@ Chaque liste admise à la répartition reçoit autant de sièges que le nombre �
 
 ##### Art. 164(9) Sièges non pourvus lors d’élections générales <a id="art-164"></a>
 
-1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. Election tacite 2 Les candidats sont déclarés élus sans scrutin. 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales. 4 Le délai de dépôt des candidatures est fixé par le règlement.
+1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. Election tacite 2 Les candidats sont déclarés élus sans scrutin. Election complémentaire 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt, ils perdent leur droit prioritaire et un scrutin a lieu selon la procédure qui règle les élections générales. 4 Le délai de dépôt des candidatures est fixé par le règlement.
 
 ##### Art. 165 Ordre de remplacement <a id="art-165"></a>
 
@@ -950,7 +950,7 @@ L’élection des membres des conseils municipaux a lieu, conformément aux arti
 
 ##### Art. 172 Choix des candidats <a id="art-172"></a>
 
-1 Les conseillers municipaux doivent être choisis parmi les électeurs de la commune. (46) 2 Les conseillers d’Etat et le chancelier ne sont pas éligibles. 3 Les conseillers municipaux sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils ont été élus ou lorsqu’ils ont accepté les fonctions de conseiller administratif ou de maire.
+1 Les conseillers municipaux doivent être choisis parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.(66) 2 Les conseillers d’Etat et le chancelier ne sont pas éligibles. 3 Les conseillers municipaux sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils ont été élus ou lorsqu’ils ont accepté les fonctions de conseiller administratif ou de maire.
 
 ##### Art. 173(53) <a id="art-173"></a>
 
@@ -1189,3 +1189,5 @@ Modifications :
 64\. n. : 24/9, (d. : 25/5 >> 25/6) 25/5, 25/7, 58/3; 06.06.2014 06.09.2014 n.t. : 19/3, 23/2c, 23/2d, 24/1b, 24/8, 25/3, 25/4, 54, 58/2, 65/1b, 66/3, 82/2b, 99, 100, 106/3, 163/2, 176/2; a. : 106/4 (d. : 106/5 >> 106/4), 163/3, 176/3 ( d. : 176/4-5 >> 176/3-4)
 
 65\. a. : 100/2 phr. 2 10.10.2014 06.12.2014
+
+66\. n.t. : 9, 57/3, 103/2, 172/1 23.01.2015 21.03.2015
