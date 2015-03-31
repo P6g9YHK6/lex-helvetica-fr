@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.71](916.71%20Arr%C3%AAt%C3%A9%20concernant%20une%20nouvelle%20r%C3%A9glementation%20du%20commerce%20de%20b%C3%A9tail%20%28Convention%20intercantonale%E2%80%A6.md) | Arrêté concernant une nouvelle réglementation du commerce de bétail (Convention intercantonale du 13 septembre 1943 sur le commerce du bétail) |  | 1979-01-01 | 1979-01-01 |
+| [916.71](916.71%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99approbation%20de%20la%20convention%20intercantonale%20de%20dissolution%20du%20Concordat%E2%80%A6.md) | Arrêté concernant l’approbation de la convention intercantonale de dissolution du Concordat sur le commerce de bétail (Convention intercantonale du 13 septembre 1943 sur le commerce de bétail) |  | 1979-01-01 | 2015-04-01 |
