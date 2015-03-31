@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2015-01-01"
+version_date: "2015-04-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -19,6 +19,8 @@ sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission l�
 décrète:
 
 ## TITRE PREMIER Dispositions générales 
+
+### 1er avril 2015
 
 ### Champ d'application
 
@@ -56,7 +58,7 @@ Sont électrices et électeurs en matière communale, s'ils sont âgés de 18 an
 - b) les Suissesses et les Suisses de l'étranger qui sont inscrits dans le registre électoral de la commune en vertu de la législation fédérale;
 - c) les étrangères et les étrangers ainsi que les apatrides domiciliés dans la commune qui sont au bénéfice d'une autorisation d'établissement en vertu de la législation fédérale et qui ont leur domicile dans le canton depuis au moins un an.
 
-[^art_3-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002, et L du 25 mars 2003 (FO 2003 No 27) Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 6 
+[^art_3-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002, et L du 25 mars 2003 (FO 2003 No 27) 
 
 ### Perte de la qualité d'électeur
 
@@ -68,7 +70,7 @@ Sont électrices et électeurs en matière communale, s'ils sont âgés de 18 an
 
 <sup>3</sup> Abrogé.
 
-[^art_4-1]: novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier 2013 
+[^art_4-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier 2013 
 
 ### Domicile politique
 
@@ -125,7 +127,10 @@ A. Pour les élections au Conseil national et les votations fédérales:
 B. Pour les élections au Conseil des Etats, les élections au Grand Conseil et au Conseil d'Etat et les votations cantonales:
 
 - 1. les personnes nommées sous lettre A, chiffres 1 et 2, ci-devant;
-- 2. les étrangères et les étrangers ainsi que les apatrides inscrits sur le registre des électrices et des électeurs et domiciliés dans le canton depuis au moins cinq ans. C. Pour les élections au Conseil général et au Conseil communal et les votations communales:
+- 2. les étrangères et les étrangers ainsi que les apatrides inscrits sur le registre des électrices et des électeurs et domiciliés dans le canton depuis au moins cinq ans.
+
+C. Pour les élections au Conseil général et au Conseil communal et les votations communales:
+
 - 1. les personnes nommées sous lettre A, chiffres 1 et 2, ci-devant;
 - 2. les étrangères et les étrangers ainsi que les apatrides inscrits sur le registre des électrices et des électeurs et domiciliés dans le canton depuis au moins un an.
 
@@ -509,7 +514,7 @@ Ne sont pas prises en compte les enveloppes de vote non timbrées découvertes d
 
 La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feuille officielle. Elle rappelle la teneur de l'article 136, alinéa 1.
 
-#### Validation du résultat des scrutins
+#### Validation du résultat des
 
 ##### Art. 29[^art_29-1] <a id="art-29"></a>
 
@@ -689,8 +694,6 @@ Le Conseil communal met à disposition des panneaux d'affichage où chaque parti
 
 [^art_43-1]: Teneur selon L du 23 janvier 2001 (FO 2001 N° 9)
 
-### Répartition des sièges entre les districts
-
 #### Art. 44[^art_44-1] <a id="art-44"></a>
 
 La chancellerie d'Etat répartit les sièges du Grand Conseil entre les districts sur la base du recensement cantonal qui précède immédiatement l'élection, selon les règles suivantes:
@@ -732,8 +735,6 @@ La chancellerie d'Etat répartit les sièges du Grand Conseil entre les district
 <sup>2</sup> Toute infraction à cette règle entraîne la nullité des signatures.
 
 <sup>3</sup> Toute signature annulée peut être remplacée dans les quarante-huit heures.
-
-### Retrait de signature
 
 #### Art. 48 <a id="art-48"></a>
 
@@ -861,7 +862,6 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>1</sup> Après la clôture du scrutin, les bureaux de dépouillement établissent et communiquent à la chancellerie d'Etat:
 
-- a) le nombre des électrices et électeurs, y compris celui des Suissesses et des Suisses de l'étranger;
 - b) le nombre total des bulletins déposés dans les urnes, celui des bulletins blancs, celui des bulletins nuls et celui des bulletins valables;
 - c) le nombre de suffrages obtenus par chaque candidat de chaque liste (suffrages nominatifs);
 - d) le nombre de suffrages non nominatifs obtenus par chaque liste (suffrages complémentaires);
@@ -947,6 +947,8 @@ Si les candidats ne sont pas plus nombreux que les sièges à pourvoir, ils sont
 Un ou une député-e suppléant-e peut renoncer à son statut, le perdant alors définitivement.
 
 [^art_63c-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+
+### 4. Renvoi
 
 #### Art. 63d[^art_63d-1] <a id="art-63d"></a>
 
@@ -1111,7 +1113,6 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>1</sup> Après la clôture du scrutin, les bureaux de dépouillement établissent et communiquent à la chancellerie d'Etat qui récapitule pour le canton:
 
-- a) le nombre des électrices et électeurs, y compris celui des Suissesses et des Suisses de l'étranger;
 - b) le nombre total des bulletins déposés dans les urnes;
 - c) le nombre des bulletins valables; celui des bulletins blancs et celui des bulletins nuls;
 - d) le nombre des suffrages obtenus par chaque candidat;
@@ -1705,7 +1706,9 @@ Sont nulles:
 
 <sup>1</sup> Lorsqu'une initiative et un contre-projet sont présentés ensemble au vote populaire, les questions suivantes sont soumises aux électeurs sur le même bulletin de vote:
 
-<sup>1.</sup> Acceptez-vous l'initiative populaire? 2. Acceptez-vous le contre-projet du Grand Conseil? Question subsidiaire:
+<sup>1.</sup> Acceptez-vous l'initiative populaire? 2. Acceptez-vous le contre-projet du Grand Conseil?
+
+Question subsidiaire:
 
 Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou le contre-projet qui doit entrer en vigueur?
 
@@ -1759,7 +1762,7 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 
 [^art_117-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
-## CHAPITRE 3 Motion populaire 
+## CHAPITRE 3<sup>115</sup><sup>)</sup> Motion populaire cantonale 
 
 ### Principe et objet
 
@@ -1823,6 +1826,76 @@ Le Grand Conseil traite la motion populaire conformément aux articles 248 à 25
 La motion populaire peut être retirée par sa première ou son premier signataire jusqu'à l'ouverture des débats au Grand Conseil par une déclaration écrite remise au secrétariat général du Grand Conseil.
 
 [^art_117f-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
+
+## CHAPITRE 4<sup>122</sup><sup>)</sup> Motion populaire communale 
+
+### Principe et objet
+
+#### Art. 117g[^art_117g-1] <a id="art-117g"></a>
+
+<sup>1</sup> Un nombre d'électrices ou d'électeurs de la commune au moins égal au nombre de sièges au Conseil général peut adresser une motion populaire au Conseil général.
+
+<sup>2</sup> La motion populaire est la demande faite au Conseil général d’enjoindre le Conseil communal de lui adresser un rapport d'information ou un rapport accompagné d'un projet de règlement ou d'arrêté.
+
+[^art_117g-1]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
+
+### Listes de signatures
+
+#### Art. 117h[^art_117h-1] <a id="art-117h"></a>
+
+Les listes de signatures de la motion populaire doivent indiquer:
+
+- a) le texte de la motion avec une brève motivation;
+- b) les nom, prénom et adresse de la première personne signataire;
+- c) le texte de l'article 101 de la présente loi adapté à la motion populaire.
+
+[^art_117h-1]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
+
+### Manière de signer
+
+#### Art. 117i[^art_117i-1] <a id="art-117i"></a>
+
+Les dispositions relatives à l'initiative populaire en matière cantonale concernant la manière de signer, prévues à l'article 101 de la présente loi, sont applicables par analogie à la motion populaire.
+
+[^art_117i-1]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
+
+### Dépôt et validation
+
+#### Art. 117j[^art_117j-1] <a id="art-117j"></a>
+
+<sup>1</sup> Les listes de signatures sont adressées au Conseil communal.
+
+<sup>2</sup> Le Conseil communal détermine si la motion populaire a recueilli le nombre prescrit de signatures valables, les dispositions relatives à l'initiative populaire en matière cantonale concernant l'attestation, prévues aux articles 102 et 103 de la présente loi, étant applicables par analogie.
+
+<sup>3</sup> Le Conseil communal communique sa décision à la première personne signataire de la motion en indiquant le nombre de signatures valables et celui des signatures nulles.
+
+<sup>4</sup> Si la motion a recueilli le nombre prescrit de signatures valables, le Conseil communal la transmet au Conseil général pour inscription à l'ordre du jour de sa prochaine séance.
+
+[^art_117j-1]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
+
+### Traitement
+
+#### Art. 117k[^art_117k-1] <a id="art-117k"></a>
+
+<sup>1</sup> La motion populaire ne peut faire l'objet d'amendement.
+
+<sup>2</sup> La motion populaire ne fait l'objet d'aucun développement en cours de séance.
+
+<sup>3</sup> Si aucun membre du Conseil général ni le Conseil communal ne combat la motion populaire, celle-ci est acceptée.
+
+<sup>4</sup> Si un membre du Conseil général ou le Conseil communal combat la motion populaire, les débats sont ouverts et le Conseil général se prononce par un vote.
+
+<sup>5</sup> En cas d'acceptation de la motion populaire, le Conseil communal y donne suite dans un délai d'une année.
+
+[^art_117k-1]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
+
+### Retrait
+
+#### Art. 117l[^art_117l-1] <a id="art-117l"></a>
+
+La motion populaire peut être retirée par la première personne signataire jusqu'à l'ouverture des débats au Conseil général par une déclaration écrite adressée à la présidente ou au président.
+
+[^art_117l-1]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
 
 ## TITRE IV Référendum 
 
@@ -1965,6 +2038,8 @@ Le Conseil communal soumet obligatoirement au vote du peuple toute contribution 
 
 [^art_128-1]: Teneur selon L du 28 mars 2006 (FO 2006 No 26)
 
+### Publication
+
 #### Art. 129 <a id="art-129"></a>
 
 <sup>1</sup> Tout arrêté ou décision d'un Conseil général susceptible d'une demande de référendum doit faire l'objet, dans les meilleurs délais, d'une publication officielle par le Conseil communal.
@@ -2017,21 +2092,25 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 [^art_133-1]: Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 
-## TITRE IV A[^titre_iv_a131-1]
+## TITRE IV A[^titre_iv_a139-1]
 
-[^titre_iv_a131-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^titre_iv_a139-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des partis politiques, des campagnes électorales et des votations 
 
-## CHAPITRE PREMIER<sup>132</sup><sup>)</sup> Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
+## CHAPITRE PREMIER[^chapitre_premier140-1]
 
-Art.°133a[^chapitre_premier132-1]   <sup>1</sup>Les partis représentés au Grand Conseil sont tenus de publier chaque année dans la Feuille officielle de la République et Canton de Neuchâtel (ci-après: la Feuille officielle) leurs comptes de bilan et de profits et pertes, ou de les déposer à la chancellerie d'Etat.
+[^chapitre_premier140-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+## Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
+
+Art.°133a[^partis_représentés_au_grand_conseil_publ-1]   <sup>1</sup>Les partis représentés au Grand Conseil sont tenus de publier chaque année dans la Feuille officielle de la République et Canton de Neuchâtel (ci-après: la Feuille officielle) leurs comptes de bilan et de profits et pertes, ou de les déposer à la chancellerie d'Etat.
 
 <sup>2</sup> La publication ou le dépôt des comptes intervient dans la forme où ils ont été approuvés par l'organe statutaire compétent.
 
 <sup>3</sup> La chancellerie d'Etat détermine le plan comptable uniforme selon lequel doivent être dressés les comptes.
 
-[^chapitre_premier132-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^partis_représentés_au_grand_conseil_publ-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Financement des partis:
 
@@ -2042,6 +2121,8 @@ Art.°133a[^chapitre_premier132-1]   <sup>1</sup>Les partis représentés au Gra
 Chaque parti représenté au Grand Conseil reçoit une indemnité de 3.000 francs par siège au Grand Conseil.
 
 [^art_133b-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+### 2. Versement et droit à l'indemnité
 
 #### Art. 133c[^art_133c-1] <a id="art-133c"></a>
 
@@ -2068,9 +2149,9 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 [^art_133e-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 [^art_133e-2]: RSN 601.8
 
-## CHAPITRE 2[^chapitre_2139-1]
+## CHAPITRE 2[^chapitre_2147-1]
 
-[^chapitre_2139-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_2147-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des partis politiques
 
@@ -2100,7 +2181,7 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 ### Dons à un parti politique:
 
-### 1. Principe de
+### 1. Principe de l'annonce
 
 #### Art. 133h[^art_133h-1] <a id="art-133h"></a>
 
@@ -2138,9 +2219,9 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 [^art_133j-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-## CHAPITRE 3[^chapitre_3145-1]
+## CHAPITRE 3[^chapitre_3153-1]
 
-[^chapitre_3145-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_3153-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des autres structures agissantes en matière d'élection et de votation 
 
@@ -2154,7 +2235,7 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 [^art_133k-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-### Droit applicable à ces groupements
+### Droit applicable à ces groupements de personnes
 
 #### Art. 133l[^art_133l-1] <a id="art-133l"></a>
 
@@ -2162,9 +2243,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_133l-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-## CHAPITRE 4[^chapitre_4148-1]
+## CHAPITRE 4[^chapitre_4156-1]
 
-[^chapitre_4148-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_4156-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des candidates et des candidats à une élection, des comités d'initiative et des référendaires 
 
@@ -2310,6 +2391,8 @@ sera passible de l'amende jusqu'à 40.000 francs.
 <sup>2</sup> La tentative et la complicité sont punissables.
 
 [^art_138a-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+
+### Confiscation
 
 #### Art. 138b[^art_138b-1] <a id="art-138b"></a>
 
@@ -2498,9 +2581,13 @@ Annonce de l'initiative 99 Listes de signatures 100 Manière de signer 101 Attes
 
 Principe et objet 115 Exercice du droit 116 Renvoi 117
 
-## CHAPITRE 3 Motion populaire
+## CHAPITRE 3 Motion populaire cantonale
 
 Principe et objet 117a Liste de signatures 117b Renvoi 117c Dépôt et validation 117d Traitement 117e Retrait 117f
+
+## CHAPITRE 4 Motion populaire communale
+
+Principe et objet 117g Listes de signatures 117h Manière de signer 117i Dépôt et validation 117j Traitement 117k Retrait 117l
 
 ## TITRE IV Référendum CHAPITRE 1 Référendum en matière cantonale Section 1: Référendum obligatoire 
 
@@ -2524,7 +2611,9 @@ Principe et objet 132 Renvoi 133
 
 ## TITRE IV A Transparence du financement des partis politiques, des campagnes électorales et des votations CHAPITRE 1 Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
 
-Publicité des comptes 133a Financement des partis 1. Indemnité annuelle 133b 2. Versement et droit à l'indemnité 133c 3. Conditions de versement de l'indemnité 133d 4. Nature de l'indemnité 133e
+Publicité des comptes 133a Financement des partis 1. Indemnité annuelle 133b 2. Versement et droit à l'indemnité 133c 3. Conditions de versement de l'indemnité 133d
+
+- 4. Nature de l'indemnité 133e
 
 ## CHAPITRE 2 Transparence du financement des partis politiques
 
