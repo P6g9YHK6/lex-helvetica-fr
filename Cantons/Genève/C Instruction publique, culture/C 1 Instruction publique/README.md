@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 67](https://img.shields.io/badge/Actes-67-A3261F)
+![Actes: 68](https://img.shields.io/badge/Actes-68-A3261F)
 
 ## Actes
 
@@ -75,3 +75,4 @@
 | [C 1 40](C%201%2040%20Loi%20concernant%20la%20fondation%20de%20la%20facult%C3%A9%20autonome%20de%20th%C3%A9ologie%20protestante%20%28LFTP%29.md) | Loi concernant la fondation de la faculté autonome de théologie protestante | LFTP | 1975-06-28 | 2013-03-23 |
 | [C 1 45](C%201%2045%20Loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20groupe%20multidisciplinaire%20charg%C3%A9%20de%20l%27%C3%A9tude%2C%20de%20l%27enseignement%E2%80%A6%20%28LGMNC%29.md) | Loi concernant la création d'un groupe multidisciplinaire chargé de l'étude, de l'enseignement introductif et de l'information sur les médecines non conventionnelles | LGMNC | 1992-06-13 | 1992-06-13 |
 | [C 1 50](C%201%2050%20Loi%20sur%20le%20sport%20%28LSport%29.md) | Loi sur le sport | LSport | 2014-10-04 | 2014-10-04 |
+| [C 1 50.01](C%201%2050.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20sport%20%28RSport%29.md) | Règlement d'application de la loi sur le sport | RSport | 2015-04-08 | 2015-04-08 |
