@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2015-02-15"
+version_date: "2015-04-18"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -141,11 +141,11 @@ Chaque établissement scolaire constitue une personne morale capable de recevoir
 
 1 L’année scolaire primaire et secondaire s’étend, dans la règle, sur quarante semaines d’études, de septembre à fin juin. 2 Pendant la scolarité obligatoire, la semaine scolaire comprend 5 jours, du lundi au vendredi, dont une demi-journée de congé le mercredi après-midi, à l’exception du cycle élémentaire du degré primaire qui comprend une journée de congé le mercredi. Dans ce cycle, le département prend les mesures nécessaires pour renforcer l’apprentissage de la lecture et le soutien scolaire.(131) 3 Pour le surplus, le département fixe les dates d’ouverture et de clôture des études, les horaires, la durée des leçons, les vacances et, d’une façon générale, tout ce qui concerne l’activité scolaire, compte tenu des périodes d’enseignement hebdomadaires découlant du Plan d’études romand.(131) 4 Pendant la première année du cycle élémentaire du degré primaire, le département peut autoriser un élève à fréquenter l’école uniquement le matin, sur demande des parents et sous leur responsabilité, pour tout ou partie de l’année scolaire.(131)
 
-#### Chapitre IIA(41) Assurance-accidents des élèves et étudiants
+#### Chapitre IIA(145) Assurance-accidents des élèves
 
 ##### Art. 8A(41) Obligation <a id="art-8a"></a>
 
-1 Les élèves et étudiants des degrés primaire, secondaire I et II et universitaire doivent être assurés contre les accidents survenant pendant les activités scolaires et universitaires ainsi que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent et pour en revenir.(133) 2 A cet effet, le Conseil d’Etat conclut une police d’assurance collective pour couvrir les frais de guérison et les indemnités en cas de décès ou d’invalidité. 3 Les modalités d’application sont fixées par un règlement. 4 L’assurance est obligatoire et la prime est à la charge de l’élève ou de l’étudiant; cependant, celui qui justifie être au bénéfice de prestations au moins équivalentes à celles indiquées dans le règlement est dispensé d’adhérer à l’assurance prévue à l’alinéa 2 du présent article.
+1 Les élèves des degrés primaire, secondaire I et II et tertiaire ne relevant pas des hautes écoles doivent, s’ils ne sont pas assurés en vertu de la loi fédérale sur l’assurance-accidents, du 20 mars 1981, être assurés contre les accidents survenant pendant les activités scolaires ainsi que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent et pour en revenir.(145) 2 A cet effet, le Conseil d’Etat conclut une police d’assurance collective pour couvrir les frais de guérison et les indemnités en cas de décès ou d’invalidité. 3 Les modalités d’application sont fixées par un règlement. 4 L’assurance est obligatoire et la prime est à la charge de l’Etat. (145)
 
 ### Chapitre III Instruction obligatoire
 
@@ -1242,3 +1242,5 @@ Modifications :
 143\. n.t. : rectification selon 7C/1, B 2 05 (90/2) 01.09.2014 01.09.2014
 
 144\. n.t. : rectification selon 7C/1, B 2 05 (53B/2) 15.02.2015 15.02.2015
+
+145\. n.t. : chap. IIA du titre I, 8A/1, 8A/4 19.02.2015 18.04.2015
