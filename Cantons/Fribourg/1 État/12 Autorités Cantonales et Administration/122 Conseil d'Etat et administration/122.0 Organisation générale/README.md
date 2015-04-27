@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -18,5 +18,6 @@
 | [122.0.31](122.0.31%20R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux.md) | Règlement de la Conférence des secrétaires généraux |  | 1991-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.0.4](122.0.4%20Loi%20portant%20adaptation%20de%20la%20l%C3%A9gislation%20cantonale%20%C3%A0%20la%20LOCEA.md) | Loi portant adaptation de la législation cantonale à la LOCEA |  | 2003-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.0.51](122.0.51%20Ordonnance%20relative%20%C3%A0%20l%27information%20sur%20les%20activit%C3%A9s%20du%20Conseil%20d%27Etat%20et%20de%20l%27administration%20%28OInf%29.md) | Ordonnance relative à l'information sur les activités du Conseil d'Etat et de l'administration | OInf | 2006-01-01 | 2011-01-01 ([FR 2010_143](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1135/pdf_file)) |
+| [122.0.511](122.0.511%20Directives%20CHA%20relatives%20%C3%A0%20l%27information%20et%20%C3%A0%20la%20communication%20%28DirInf%29.md) | Directives CHA relatives à l'information et à la communication | DirInf | 2015-04-28 | 2015-04-28 ([FR 2015_041](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4209/pdf_file)) |
 | [122.0.61](122.0.61%20R%C3%A8glement%20sur%20l%27organisation%20et%20le%20fonctionnement%20des%20commissions%20de%20l%27Etat%20%28ROFC%29.md) | Règlement sur l'organisation et le fonctionnement des commissions de l'Etat | ROFC | 2006-01-01 | 2011-01-01 ([FR 2010_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1137/pdf_file)) |
 | [122.0.81](122.0.81%20Ordonnance%20relative%20%C3%A0%20la%20s%C3%A9curit%C3%A9%20et%20%C3%A0%20la%20protection%20de%20la%20sant%C3%A9%20au%20travail%20dans%20l%E2%80%99administration%E2%80%A6.md) | Ordonnance relative à la sécurité et à la protection de la santé au travail dans l’administration cantonale |  | 2007-05-01 | 2007-05-01 ([FR 2007_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/925/pdf_file)) |
