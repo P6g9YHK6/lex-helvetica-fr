@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [449.11](449.11%20Loi%20sur%20la%20presse%20%28LPresse%29.md) | Loi sur la presse | LPresse | 1989-05-02 | 2011-01-01 |
+| [449.11](449.11%20Loi%20sur%20la%20presse%20%28LPresse%29.md) | Loi sur la presse | LPresse | 1989-05-02 | 2015-05-01 |
 | [449.11.1](449.11.1%20Arr%C3%AAt%C3%A9%20d%27application%20de%20la%20loi%20sur%20la%20presse%20%28ALPresse%29.md) | Arrêté d'application de la loi sur la presse | ALPresse | 1991-07-01 | 1991-07-01 |
