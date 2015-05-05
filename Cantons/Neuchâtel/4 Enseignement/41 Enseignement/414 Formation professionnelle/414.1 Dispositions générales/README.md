@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [414.110.02](414.110.02%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20des%20cours%20interentreprises%20dans%20le%20canton%20et%20hors%20du%20canton.md) | Arrêté relatif au subventionnement des cours interentreprises dans le canton et hors du canton |  | 2003-08-01 | 2013-08-01 |
 | [414.110.03](414.110.03%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20de%20la%20formation%20des%20adultes%20dans%20le%20canton%20de%20Neuch%C3%A2tel.md) | Arrêté relatif au subventionnement de la formation des adultes dans le canton de Neuchâtel |  | 2008-01-01 | 2013-08-01 |
 | [414.110.04](414.110.04%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%E2%80%99accord%20intercantonal%20sur%20les%20contributions%20dans%E2%80%A6.md) | Arrêté portant adhésion du canton de Neuchâtel à l’accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale | accord sur les écoles professionnelles; AEPr | 2007-08-01 | 2013-08-01 |
+| [414.110.05](414.110.05%20R%C3%A8glement%20r%C3%A9gissant%20les%20formations%20de%20rattrapage%20%28art.%2032%20OFPr%29.md) | Règlement régissant les formations de rattrapage (art. 32 OFPr) |  | 2015-05-06 | 2015-05-06 |
 | [414.110.1](414.110.1%20R%C3%A8glement%20organique%20des%20lyc%C3%A9es%20d%27enseignement%20professionnel.md) | Règlement organique des lycées d'enseignement professionnel |  | 1999-08-16 | 2013-08-01 |
 | [414.110.14](414.110.14%20R%C3%A8glement%20organique%20du%20Centre%20interr%C3%A9gional%20de%20formation%20des%20Montagnes%20neuch%C3%A2teloises%20%28CIFOM%29.md) | Règlement organique du Centre interrégional de formation des Montagnes neuchâteloises (CIFOM) |  | 2007-08-01 | 2014-10-01 |
 | [414.110.14.1](414.110.14.1%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20de%20pr%C3%A9apprentissage%20de%20l%27Ecole%20du%20secteur%20tertiaire%E2%80%A6%20%28Ester-CIFOM%29.md) | Règlement concernant la filière de préapprentissage de l'Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises (Ester-CIFOM) |  | 2012-03-26 | 2013-08-01 |
