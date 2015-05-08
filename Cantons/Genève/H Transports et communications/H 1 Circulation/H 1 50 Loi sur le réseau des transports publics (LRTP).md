@@ -4,7 +4,7 @@ nr: "H 1 50"
 title: "Loi sur le réseau des transports publics"
 short: "LRTP"
 link: "https://www.lexfind.ch/fe/de/tol/31452"
-version_date: "2015-01-17"
+version_date: "2015-05-09"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -43,16 +43,16 @@ Par étapes d’ici à 2005, le plan directeur du réseau des transports publics
 
 1 Le réseau des transports publics est renforcé à l’horizon 2030, en conformité avec le projet d’agglomération 2012 et le plan directeur cantonal, dans le but d’améliorer la desserte urbaine, régionale et transfrontalière de l’agglomération et de façon à augmenter significativement la capacité d’accueil aux heures de pointe, ceci par les mesures suivantes :(10) a) Transports régionaux La desserte régionale et transfrontalière de l’agglomération par chemin de fer est développée, notamment par la réalisation du raccordement Cornavin – Annemasse via La Praille – les Eaux-Vives et des aménagements d’infrastructure nécessaires pour une exploitation optimale d’un réseau ferroviaire express régional (RER), avec l’étude d’une boucle Aéroport – Nations – Cornavin et d’une liaison entre la ligne de Bellegarde et celle de l’Aéroport. Les transports publics régionaux sont développés en étroite concertation avec les autorités compétentes suisses et françaises, notamment dans le cadre du projet d’agglomération.(10)
 
-- b) Tramways 1° Des lignes de tramways sont développées par étapes; elles sont réalisées en principe partout où cela est possible en site protégé, tout en réservant des possibilités d’extension aux extrémités et d’interconnexion de lignes supplémentaires. La réalisation des étapes du réseau global peut être modifiée en fonction des autorisations fédérales et des possibilités d’ouverture des chantiers. 2° La première étape de cette construction de lignes porte sur le prolongement Cornavin – rond-point de Plainpalais – Acacias, jusqu'au Grand-Lancy, puis jusqu'aux Palettes ainsi que la ligne entre Cornavin et Meyrin. 3° La deuxième étape porte sur :
-- a) le prolongement de la ligne de tramway Cornavin – Place des Nations jusqu’au Grand-Saconnex, avec desserte de Palexpo, puis Ferney-Voltaire et l’Aéroport, dès que la route des Nations sera construite;
+- b) Tramways 1° Des lignes de tramways sont développées par étapes; elles sont réalisées en principe partout où cela est possible en site protégé, tout en réservant des possibilités d’extension aux extrémités et d’interconnexion de lignes supplémentaires. La réalisation des étapes du réseau global peut être modifiée en fonction des autorisations fédérales et des possibilités d’ouverture des chantiers. 2° La première étape de cette construction de lignes porte sur le prolongement Cornavin – rond-point de Plainpalais – Acacias, jusqu'au Grand- Lancy, puis jusqu'aux Palettes ainsi que la ligne entre Cornavin et Meyrin. 3° La deuxième étape porte sur :
+- a) le prolongement de la ligne de tramway Cornavin – Place des Nations jusqu’au Grand-Saconnex, avec desserte de Palexpo, puis Ferney- Voltaire et l’Aéroport, dès que la route des Nations sera construite;
 - b) l’achèvement d’une ligne de tramway desservant les communes de Lancy, d’Onex et de Bernex, jusqu’à Bernex-Vailly, sans retarder la réalisation du barreau routier nord de Bernex;
-- c) le prolongement en deux étapes, si nécessaire, de la ligne de tramway desservant les Palettes en passant par les Cherpines jusqu’à la frontière franco-suisse à Perly, et sous maîtrise d’ouvrage française jusqu’à Saint- Julien; la traversée de Lancy devra se faire sans diminution de la capacité routière, celle de Perly ne pourra se faire en partage avec le trafic général. Les standards de réalisation dès la sortie de Lancy jusqu’à l’entrée de Saint-Julien doivent se rapprocher de ceux d’un chemin de fer régional;
+- c) le prolongement en deux étapes, si nécessaire, de la ligne de tramway desservant les Palettes en passant par les Cherpines jusqu’à la frontière franco-suisse à Perly, et sous maîtrise d’ouvrage française jusqu’à Saint-Julien; la traversée de Lancy devra se faire sans diminution de la capacité routière, celle de Perly ne pourra se faire en partage avec le trafic général. Les standards de réalisation dès la sortie de Lancy jusqu’à l’entrée de Saint-Julien doivent se rapprocher de ceux d’un chemin de fer régional;
 - d) le prolongement de la ligne de tramway Cornavin – Meyrin – CERN jusqu’à la frontière franco-suisse, et sous maîtrise d’ouvrage française, jusqu’à Saint-Genis;
 - e) le raccordement de la ligne de tramway de Moillesulaz à son prolongement de Gaillard jusqu’au centre d’Annemasse, réalisé sous maîtrise d’ouvrage française.(10)
 
 4° D’autres extensions possibles du réseau de tramway sont à l’étude en vue d’une réalisation ultérieure des axes en direction : – de Genève-Plage – Vésenaz, – de Thônex, avec un axe tangentiel en direction des Communaux d’Ambilly, – du Lignon, – de Rive – pont du Mont-Blanc – Vernier, ainsi qu’en vue de la réalisation d’une ligne de moyenne ceinture Aéroport – Châtelaine – Praille-Acacias-Vernets (PAV) – Eaux-Vives. Sur ces axes, des aménagements intermédiaires pour mettre en place un site propre autobus, voire éventuellement un trolleybus, pourront être envisagés, afin d’accompagner la montée en charge de ces axes de transports publics avant la mise en service d’un futur tramway. Toutes les extensions du réseau de tramway doivent être réalisées en favorisant partout où cela est possible des sites propres intégraux; l’ensemble du réseau à réaliser doit au moins être en voies réservées partout où cela est possible afin de permettre d’atteindre des vitesses commerciales attractives; enfin, les aménagements des lignes doivent prévoir des terminus ou des terminus intermédiaires avec des possibilités de garage. Avant la réalisation d’une traversée lacustre, la mise en place de ces aménagements n’aura pas d’impact sur la capacité routière globale utile des voies traversant le Rhône.(10)
 
-- c) Bus et trolleybus Les lignes de transports publics sur pneus sont adaptées et améliorées; les lignes du réseau urbain principal sont réalisées, partout où cela est possible, en site réservé; les lignes secondaires et suburbaines sont conçues de façon à faciliter l’accès aux gares ferroviaires et aux nœuds du réseau urbain principal. Deux nouvelles lignes de trolleybus sont en particulier réalisées dans un premier temps : la première entre Rive et les Communaux d’Ambilly, et la seconde entre Onex et Cressy.Concernant la ligne entre Rive et les Communaux d’Ambilly, elle sera réalisée sans réduire la capacité routière des chaussées destinées aux véhicules privés et professionnels dans l’attente d’une traversée lacustre. Des aménagements routiers importants pour favoriser le déploiement de l’offre du réseau bus et trolleybus sont entrepris dans un second temps à partir de 2016 : moyenne ceinture, interface Aéroport, Avenue Louis-Casaï, Cherpines – Bernex, Cressy – Bernex, axe PAV – Grands Esserts – Veyrier, Champel-Hôpital – Grands Esserts, Jonction – stade de la Praille, Genève – Vernier, Rive – Cornavin, MICA – Gare d’Annemasse et Eaux-Vives – Pallanterie.(10)
+- c) Bus et trolleybus Les lignes de transports publics sur pneus sont adaptées et améliorées; les lignes du réseau urbain principal sont réalisées, partout où cela est possible, en site réservé; les lignes secondaires et suburbaines sont conçues de façon à faciliter l’accès aux gares ferroviaires et aux nœuds du réseau urbain principal. Deux nouvelles lignes de trolleybus sont en particulier réalisées dans un premier temps : la première entre Rive et les Communaux d’Ambilly, et la seconde entre Onex et Cressy.Concernant la ligne entre Rive et les Communaux d’Ambilly, elle sera réalisée sans réduire la capacité routière des chaussées destinées aux véhicules privés et professionnels dans l’attente d’une traversée lacustre. Des aménagements routiers importants pour favoriser le déploiement de l’offre du réseau bus et trolleybus sont entrepris dans un second temps à partir de 2016 : moyenne ceinture, interface Aéroport, Avenue Louis-Casaï, Cherpines – Bernex, Cressy – Bernex, axe PAV – Grands Esserts – Veyrier, Champel-Hôpital – Grands Esserts, Jonction – stade de la Praille, Genève – Vernier, Rive – Cornavin, MICA – Gare d’Annemasse et Eaux- Vives – Pallanterie.(10)
 - d) Transports semi-collectifs Des transports semi-collectifs peuvent être mis en place dans les secteurs ou aux heures où l’exploitation de lignes régulières n’est pas adéquate.
 - e) Mesures d’accompagnement Les développements mentionnés dans le présent alinéa doivent s’accompagner de mesures de promotion propres à rendre attractif l’usage des transports publics tant aux heures de pointe qu’aux heures creuses.
 
@@ -61,6 +61,10 @@ Par étapes d’ici à 2005, le plan directeur du réseau des transports publics
 ### Art. 5(1) Réalisation <a id="art-5"></a>
 
 1 Le Conseil d’Etat veille à ce qu’une collaboration adéquate s’instaure entre toutes les instances concernées, notamment les communes et l’entreprise des Transports publics genevois, dans le cadre des études et de la construction des lignes du réseau sur rail à écartement métrique à créer en vertu de l’article 4.(3) 2 L’élaboration, la réalisation et l’exploitation des infrastructures nouvelles peuvent être confiées, en tout ou en partie, à une entreprise ou une association d’entreprises; dans ce cas, le Conseil d’Etat conclut le contrat et le soumet à l’approbation du Grand Conseil sous forme de projet de loi.
+
+### Art. 5A(12) Gare CFF de Cornavin <a id="art-5a"></a>
+
+Dans le respect des compétences fédérales en la matière, l’Etat prend toutes les mesures relevant de sa compétence pour favoriser l’agrandissement de la gare de Cornavin dans une variante souterraine.
 
 ### Art. 6(1) Suivi <a id="art-6"></a>
 
@@ -107,25 +111,34 @@ L’article 7, alinéas 2 et 3, et l’article 8, alinéas 2 et 3, ne sont pas a
 
 1 La commission des transports du Grand Conseil désigne une délégation formée d’un député par parti représenté en son sein, dont elle désigne le président et le vice-président, pour suivre l’élaboration du projet de réseau au sens de l’article 4 de la présente loi et l’avancement de sa réalisation. 2 La délégation convoque régulièrement les responsables des projets et des travaux pour remplir la mission qui lui est confiée. Elle présente tous les 6 mois un rapport à la commission des transports. Celle-ci le transmet ensuite au Grand Conseil accompagné, le cas échéant, de ses recommandations.
 
+## Schéma directeur du réseau prévu à l'horizon 2030
+
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
-17.03.1988 02.07.1988
+### 17.03.1988 02.07.1988 H 1 50 L sur le réseau des transports publics
 
-## H 1 50 L sur le réseau des transports publics
+## Modifications :
 
-Modifications :
+### 1. n. : chap. I, (d. : 1/2 >> 1/3) 1/2, chap. II, 8, 12.02.1993 17.04.1993 chap. III, 9, chap. IV (10-11); n.t. : 2 phr. 1, 4-7
 
-| 1. n. : chap. I, (d. : 1/2 >> 1/3) 1/2, chap. II, 8, chap. III, 9, chap. IV (10-11); | 12.02.1993 | 17.04.1993 |
-|---|---|---|
-| n.t. : 2 phr. 1, 4-7 |  |  |
-| 2. n.t. : 1/3 | 28.06.1996 | 24.08.1996 |
-| 3. n.t. : 4, 5/1, 7/1, 8/1, 9 phr. 1 | 12.06.1998 | 22.08.1998 |
-| 4. n.t. : 9/a | 21.05.1999 | 10.07.1999 |
-| 5. n. : 12 | 27.10.2000 | 23.12.2000 |
-| 6. n.t. : 3 | 30.11.2001 | 26.01.2002 |
-| 7. n.t. : 4 | 27.08.2004 | 26.10.2004 |
-| 8. n. : 6/3, 9/2, 9/3; n.t. : 9/1a; a. : 9/1c | 02.09.2010 | 09.11.2010 |
-| 9. n. : (d. : 9/1b >> 9/1c) 9/1b | 27.01.2011 | 29.03.2011 |
-| 10. n. : 9/1d; | 08.11.2013 | 18.01.2014 |
-| n.t. : 4/1 phr. 1, 4/1a, 4/1b 3°, 4/1b 4°, 4/1c, 4/2, 4/3, 4/4, 9/1 phr. 1, 9/1b, 9/1c |  |  |
-| 11. n.t. : 1/3, 12 (note); a. : 12/3 | 14.11.2014 | 17.01.2015 |
+### 2. n.t. : 1/3 28.06.1996 24.08.1996
+
+### 3. n.t. : 4, 5/1, 7/1, 8/1, 9 phr. 1 12.06.1998 22.08.1998
+
+### 4. n.t. : 9/a 21.05.1999 10.07.1999
+
+### 5. n. : 12 27.10.2000 23.12.2000
+
+### 6. n.t. : 3 30.11.2001 26.01.2002
+
+### 7. n.t. : 4 27.08.2004 26.10.2004
+
+### 8. n. : 6/3, 9/2, 9/3; n.t. : 9/1a; a. : 9/1c 02.09.2010 09.11.2010
+
+### 9. n. : (d. : 9/1b >> 9/1c) 9/1b 27.01.2011 29.03.2011
+
+### 10. n. : 9/1d; 08.11.2013 18.01.2014 n.t. : 4/1 phr. 1, 4/1a, 4/1b 3°, 4/1b 4°, 4/1c, 4/2, 4/3, 4/4, 9/1 phr. 1, 9/1b, 9/1c
+
+### 11. n.t. : 1/3, 12 (note); a. : 12/3 14.11.2014 17.01.2015
+
+### 12. n. : 5A 13.03.2015 09.05.2015

@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2014-11-13"
+version_date: "2015-05-09"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -774,7 +774,7 @@ Le Tribunal des baux et loyers siège dans la composition d’un juge, qui le pr
 
 ##### Art. 91 Dotation <a id="art-91"></a>
 
-1 Le Tribunal pénal est doté de 20 postes de juge titulaire.(18) 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal. 3 10 juges assesseurs sont rattachés au Tribunal criminel.
+1 Le Tribunal pénal est doté de 20 postes de juge titulaire.(18) 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal. 3 20 juges assesseurs sont rattachés au Tribunal criminel. (23)
 
 ##### Art. 92 Allocation des postes <a id="art-92"></a>
 
@@ -1246,3 +1246,5 @@ Modifications et commentaire :
 130B, 143/11, 143/12; n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2
 
 22\. a. : rectification selon 216A/3a, B 1 01 (131/2b ( d. : 131/2c-e >> 131/2b-d)) 13.11.2014 13.11.2014
+
+23\. n.t. : 91/3 12.03.2015 09.05.2015
