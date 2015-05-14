@@ -4,7 +4,7 @@ nr: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 short: "LExt"
 link: "https://www.lexfind.ch/fe/de/tol/31245"
-version_date: "2015-03-21"
+version_date: "2015-05-15"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -90,7 +90,7 @@ En cas d’expropriation, il ne peut être opposé à l’Etat aucun bail de plu
 
 ### Art. 13 <a id="art-13"></a>
 
-1 Les restrictions au droit de bâtir résultant de l’article 12 sont d’une durée indéterminée. Toutefois, dès l’approbation des plans de voies nouvelles par le Grand Conseil, l’Etat est tenu d’acquérir, dans un délai de 2 ans après que la demande lui en a été faite par un propriétaire, toute parcelle non bâtie qui, au moment de l’adoption du plan, se trouve dans sa totalité sur l’emplacement d’une voie projetée ou est touchée par cette voie de telle sorte que les parties non atteintes sont inaptes à recevoir une construction convenable. 2 Tout propriétaire intéressé peut en outre demander au Conseil d’Etat, dès l’expiration d’un délai de 6 ans à partir de l’approbation du plan d’extension, la modification ou la suppression du tracé d’une rue, route ou chemin qui n’a pas été amorcé. 3 Le Conseil d’Etat est tenu de soumettre la question au Grand Conseil dans un délai de 6 mois, en lui présentant soit un projet de modification ou de suppression, soit un projet de confirmation du tracé précédemment adopté. 4 Une nouvelle demande du propriétaire intéressé ne peut être présentée que six ans après le rejet de la précédente par le Grand Conseil.
+1 Les restrictions au droit de bâtir résultant de l’article 12 sont d’une durée indéterminée. Toutefois, dès l’approbation des plans de voies nouvelles par le Grand Conseil, l’Etat est tenu d’acquérir, dans un délai de 2 ans après que la demande lui en a été faite par un propriétaire, toute parcelle non bâtie qui, au moment de l’adoption du plan, se trouve dans sa totalité sur l’emplacement d’une voie projetée ou est touchée par cette voie de telle sorte que les parties non atteintes sont inaptes à recevoir une construction convenable. 2 Tout propriétaire intéressé peut en outre demander au Conseil d’Etat, dès l’expiration d’un délai de 6 ans à partir de l’approbation du plan d’extension, la modification ou la suppression du tracé d’une rue, route ou chemin qui n’a pas été amorcé. 3 Le Conseil d’Etat est tenu de soumettre la question au Grand Conseil dans un délai de 6 mois, en lui présentant soit un projet de modification ou de suppression, soit un projet de confirmation du tracé précédemment adopté. 4 Une nouvelle demande du propriétaire intéressé ne peut être présentée que 6 ans après le rejet de la précédente par le Grand Conseil.
 
 ### Art. 14 <a id="art-14"></a>
 
@@ -224,7 +224,7 @@ Le département est chargé d’établir les plans localisés de quartier et d�
 
 ### Art. 35(28) Dispositions transitoires <a id="art-35"></a>
 
-1 (44) 2 L’article 3, alinéa 6(42), de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(32) Modifications du 29 novembre 2002 3 La modification de l’article 15C survenue le 29 novembre 2002 n’est pas applicable aux plans d'utilisation du sol et leurs règlements adoptés avant cette date. (32) Modifications du 23 janvier 2015 4 La teneur de l’article 3, alinéa 1, qui prévalait avant le 21 mars 2015 reste applicable aux plans localisés de quartier adoptés ou aux projets de plans localisés de quartier mis à l’enquête publique avant cette date.(44)
+1 (44) 2 L’article 3, alinéa 7(46), de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(32) Modifications du 29 novembre 2002 3 La modification de l’article 15C survenue le 29 novembre 2002 n’est pas applicable aux plans d'utilisation du sol et leurs règlements adoptés avant cette date. (32) Modifications du 23 janvier 2015 4 La teneur de l’article 3, alinéa 1, qui prévalait avant le 21 mars 2015 reste applicable aux plans localisés de quartier adoptés ou aux projets de plans localisés de quartier mis à l’enquête publique avant cette date.(44)
 
 ### Art. 36(6) <a id="art-36"></a>
 
@@ -330,3 +330,4 @@ n.t. : 1/2, 1/3, 3/1a, 3/1c, 3/1e, 3/3 phr. 1, 3/4, 3/5, 3/12, 3/13; a. : 35/1
 
 | 45. n.t. : 4/1 | 23.01.2015 | 21.03.2015 |
 |---|---|---|
+| 46. n.t. : rectification selon 7C/1, B 2 05 (35/2) | 15.05.2015 | 15.05.2015 |
