@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [C 3 05](C%203%2005%20Loi%20sur%20la%20culture%20%28LCulture%29.md) | Loi sur la culture | LCulture | 1996-08-17 | 2013-07-27 |
+| [C 3 05.01](C%203%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20culture%20%28RCulture%29.md) | Règlement d'application de la loi sur la culture | RCulture | 2015-05-20 | 2015-05-20 |
 | [C 3 09](C%203%2009%20Loi%20relative%20au%20Fonds%20cantonal%20d%27art%20contemporain%20%28LFCAC%29.md) | Loi relative au Fonds cantonal d'art contemporain | LFCAC | 2010-07-06 | 2014-01-01 |
 | [C 3 10](C%203%2010%20Loi%20sur%20l%27Institut%20national%20genevois%20%28LING%29.md) | Loi sur l'Institut national genevois | LING | 1959-01-30 | 1959-01-30 |
 | [C 3 20.04](C%203%2020.04%20R%C3%A8glement%20sur%20l%E2%80%99administration%20de%20l%E2%80%99observatoire%20%28RObs%29.md) | Règlement sur l’administration de l’observatoire | RObs | 2004-01-29 | 2010-05-18 |
