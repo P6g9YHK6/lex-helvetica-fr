@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2014-06-01"
+version_date: "2015-06-13"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -803,7 +803,13 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 107A(19) Cas particuliers <a id="art-107a"></a>
 
-1 Pour l’élection du bureau, les articles 106 et 107 ne sont pas applicables. (98) 2 Il en va de même de l’élection du préposé cantonal à la protection des données et à la transparence et du préposé adjoint. (109) 3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.(109)
+1 Pour l’élection du bureau, les articles 106 et 107 ne sont pas applicables. (98) 2 Il en va de même de l’élection du préposécantonal àla protection des données et àla transparence, du préposéadjoint, ainsi que du médiateur administratif (ci-après : médiateur) et de son suppléant.(112) 3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.(109) 4 L'élection du médiateur et de son suppléant est préparée de la manière suivante :
+
+- a) l'inscription est ouverte au moins 90 jours avant la session du Grand Conseil prévue pour l'élection et fait l'objet de deux publications dans la Feuille d'avis officielle. Les inscriptions sont closes 30 jours après leur ouverture;
+- b) le bureau établit la liste des documents qui doivent être déposés par les candidats, dont un curriculum vitae;
+- c) àl'échéance du délai d'inscription, le bureau vérifie que les candidatures répondent aux conditions d'éligibilitéet de compatibilitéprévues aux articles 6 et 7 de la loi sur la médiation administrative dans le canton de Genève, du 17 avril 2015. Si les conditions ne sont pas remplies, le bureau déclare la candidature irrecevable;
+- d) le bureau communique au Conseil d'Etat, pour consultation, les candidatures recevables accompagnées de leur curriculum vitae et fixe un délai pour une réponse écrite. Dans le même temps, la commission législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
+- e) les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etatet de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l'élection.(112)
 
 #### Art. 108(19) Renvoi d’une élection <a id="art-108"></a>
 
@@ -942,7 +948,7 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 ##### Art. 136 Annexe <a id="art-136"></a>
 
-Approbation Lorsqu’un projet de loi porte :
+Lorsqu’un projet de loi porte :
 
 - a) approbation d’un texte annexé, l’assemblée vote séparément sur chacun des articles de ce texte avant de statuer sur l’article approuvant l’annexe; Ratification
 - b) ratification d’un texte annexé, l’assemblée vote exclusivement sur les articles de la loi de ratification.
@@ -951,7 +957,7 @@ Approbation Lorsqu’un projet de loi porte :
 
 ###### Art. 137(101) Débat sur le budget <a id="art-137"></a>
 
-Premier débat 1 Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève. 2 Lors du deuxième débat, chaque politique publique et chaque programme du projet de budget sont appelés, puis l’ensemble de la politique publique est mise aux voix, ainsi que les annexes. 3 Les amendements présentés sont discutés dans l'ordre des postes qu'ils concernent. 4 Le Grand Conseil examine ensuite la loi établissant le budget de l'Etat de Genève. Troisième débat 5 Lors du troisième débat, chaque politique publique du projet de budget est appelée, ainsi que les annexes. 6 Seules les politiques publiques faisant l’objet d’un amendement sont mises aux voix. Les autres sont considérées comme adoptées sans opposition. Il en va de même pour les annexes. 7 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève , dont le total des charges et des revenus correspond au projet de budget tel qu’il résulte du débat visé aux alinéas 5 et 6. 8 Le Grand Conseil vote la loi établissant le budget de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la majorité absolue des membres composant le Grand Conseil.
+Premier débat 1 Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève. Deuxième débat 2 Lors du deuxième débat, chaque politique publique et chaque programme du projet de budget sont appelés, puis l’ensemble de la politique publique est mise aux voix, ainsi que les annexes. 3 Les amendements présentés sont discutés dans l'ordre des postes qu'ils concernent. 4 Le Grand Conseil examine ensuite la loi établissant le budget de l'Etat de Genève. Troisième débat 5 Lors du troisième débat, chaque politique publique du projet de budget est appelée, ainsi que les annexes. 6 Seules les politiques publiques faisant l’objet d’un amendement sont mises aux voix. Les autres sont considérées comme adoptées sans opposition. Il en va de même pour les annexes. 7 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève , dont le total des charges et des revenus correspond au projet de budget tel qu’il résulte du débat visé aux alinéas 5 et 6. 8 Le Grand Conseil vote la loi établissant le budget de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la majorité absolue des membres composant le Grand Conseil.
 
 ##### Section 2A(101) Rapport de gestion et états financiers
 
@@ -1923,3 +1929,5 @@ Modifications :
 110\. n.t. : 2/h, 2/i, 66/b, 67/c, 173, 173A, 201, 223/2, 223/3; 04.10.2013 01.01.2014 a. : 67/d, 95/1a ch. 16, 128, 129
 
 111\. n.t. : 2/s, 201A/5, 201A/7 13.03.2014 01.06.2014
+
+112\. n. : 107A/4; n.t. : 107A/2 17.04.2015 13.06.2015
