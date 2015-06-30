@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -14,4 +14,3 @@
 | [130.41](130.41%20Ordonnance%20du%20Conseil%20de%20la%20magistrature%20concernant%20la%20publication%20des%20r%C3%A8glements%20internes%E2%80%A6.md) | Ordonnance du Conseil de la magistrature concernant la publication des règlements internes des autorités judiciaires |  | 2012-10-01 | 2012-10-01 ([FR 2013_031](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3677/pdf_file)) |
 | [130.421](130.421%20Directives%20du%20Tribunal%20cantonal%20sur%20le%20pr%C3%A9archivage%20des%20dossiers%20judiciaires%20et%20leur%20versement%E2%80%A6.md) | Directives du Tribunal cantonal sur le préarchivage des dossiers judiciaires et leur versement aux Archives |  | 2011-01-01 | 2011-01-01 ([FR 2010_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1137/pdf_file)) |
 | [130.5](130.5%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20l%27aide%20aux%20victimes%20d%27infractions%20%28LALAVI%29.md) | Loi d'application de la législation fédérale sur l'aide aux victimes d'infractions | LALAVI | 1996-07-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
-| [130.61](130.61%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20des%20membres%20des%20autorit%C3%A9s%20judiciaires.md) | Arrêté fixant les indemnités des membres des autorités judiciaires |  | 2011-01-01 | 2013-01-01 |
