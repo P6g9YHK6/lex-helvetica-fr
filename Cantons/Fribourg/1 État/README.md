@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 161](https://img.shields.io/badge/Actes-161-A3261F)
+![Actes: 162](https://img.shields.io/badge/Actes-162-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [10](10%20Constitution/) | Constitution | <details><summary>1 actes, voir le contenu</summary>📄 <a href="10%20Constitution/10.1%20Constitution%20du%20canton%20de%20Fribourg%20%28Cst.%29.md">10.1</a> Constitution du canton de Fribourg</details> |
+| [10](10%20Constitution/) | Constitution | <details><summary>2 actes, voir le contenu</summary>📄 <a href="10%20Constitution/10.1%20Constitution%20du%20canton%20de%20Fribourg%20%28Cst.%29.md">10.1</a> Constitution du canton de Fribourg<br>📄 <a href="10%20Constitution/10.2%20Loi%20sur%20les%20langues%20officielles%20et%20la%20promotion%20du%20bilinguisme%20%28LLOPB%29.md">10.2</a> Loi sur les langues officielles et la promotion du bilinguisme</details> |
 | [11](11%20Peuple%20et%20Territoire/) | Peuple et Territoire | <details><summary>28 actes, voir le contenu</summary>📂 <a href="11%20Peuple%20et%20Territoire/110%20Dispositions%20g%C3%A9n%C3%A9rales/">110</a> Dispositions générales (1)<br>📂 <a href="11%20Peuple%20et%20Territoire/111%20Population/">111</a> Population (3)<br>📂 <a href="11%20Peuple%20et%20Territoire/112%20Territoire/">112</a> Territoire (1)<br>📂 <a href="11%20Peuple%20et%20Territoire/113%20Armoiries/">113</a> Armoiries (1)<br>📂 <a href="11%20Peuple%20et%20Territoire/114%20Droit%20de%20cit%C3%A9/">114</a> Droit de cité - Etablissement et séjour (17)<br>📂 <a href="11%20Peuple%20et%20Territoire/115%20Droits%20politiques/">115</a> Droits politiques (4)<br>📂 <a href="11%20Peuple%20et%20Territoire/116%20Droit%20de%20p%C3%A9tition/">116</a> Droit de pétition (1)</details> |
 | [12](12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/) | Autorités Cantonales et Administration | <details><summary>88 actes, voir le contenu</summary>📂 <a href="12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/121%20Grand%20Conseil/">121</a> Grand Conseil (5)<br>📂 <a href="12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/122%20Conseil%20d%27Etat%20et%20administration/">122</a> Conseil d&#x27;Etat et administration (67)<br>📂 <a href="12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/124%20Publications%20officielles/">124</a> Publications officielles (5)<br>📂 <a href="12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/126%20Emoluments/">126</a> Emoluments (3)<br>📂 <a href="12%20Autorit%C3%A9s%20Cantonales%20et%20Administration/129%20Dispositions%20diverses/">129</a> Dispositions diverses (8)</details> |
 | [13](13%20Justice/) | Justice | <details><summary>13 actes, voir le contenu</summary>📂 <a href="13%20Justice/130%20Dispositions%20g%C3%A9n%C3%A9rales/">130</a> Dispositions générales (7)<br>📂 <a href="13%20Justice/131%20Tribunal%20cantonal/">131</a> Tribunal cantonal (1)<br>📂 <a href="13%20Justice/132%20Minist%C3%A8re%20public/">132</a> Ministère public (1)<br>📂 <a href="13%20Justice/134%20M%C3%A9diation/">134</a> Médiation (1)<br>📂 <a href="13%20Justice/137%20Avocats/">137</a> Avocats (3)</details> |

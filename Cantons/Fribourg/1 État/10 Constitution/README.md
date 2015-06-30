@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [10.1](10.1%20Constitution%20du%20canton%20de%20Fribourg%20%28Cst.%29.md) | Constitution du canton de Fribourg | Cst. | 2005-01-01 | 2009-01-01 ([FR 2008_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/901/pdf_file)) |
+| [10.2](10.2%20Loi%20sur%20les%20langues%20officielles%20et%20la%20promotion%20du%20bilinguisme%20%28LLOPB%29.md) | Loi sur les langues officielles et la promotion du bilinguisme | LLOPB | 2015-07-01 | 2015-07-01 ([FR 2015_014](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4153/pdf_file)) |
