@@ -2,14 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [561.1](561.1%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-05-31 | 2015-01-01 |
-| [561.10](561.10%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20police%20%28RELPol%29.md) | Règlement d'exécution de la loi sur la police | RELPol | 2005-06-01 | 2015-01-19 |
+| [561.10](561.10%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20police%20%28RELPol%29.md) | Règlement d'exécution de la loi sur la police | RELPol | 2005-06-01 | 2015-07-01 |
 | [561.100](561.100%20R%C3%A8glement%20sur%20l%27usage%20des%20armes%20par%20la%20police.md) | Règlement sur l'usage des armes par la police |  | 1988-12-05 | 1988-12-05 |
 | [561.11](561.11%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20de%20la%20police.md) | Arrêté fixant le tarif des émoluments de la police |  | 2014-01-01 | 2014-01-01 |
 | [561.13](561.13%20Arr%C3%AAt%C3%A9%20concernant%20les%20dispositifs%20d%27alarmes.md) | Arrêté concernant les dispositifs d'alarmes |  | 2004-03-10 | 2014-01-01 |
@@ -21,7 +21,6 @@
 | [561.160.3](561.160.3%20Arr%C3%AAt%C3%A9%20sanctionnant%20les%20p%C3%A9rim%C3%A8tres%20des%20zones%20sujettes%20%C3%A0%20interdiction.md) | Arrêté sanctionnant les périmètres des zones sujettes à interdiction |  | 2010-08-10 | 2013-08-01 |
 | [561.161](561.161%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20pr%C3%A9vention%20de%20la%20violence%20%C3%A0%20l%27occasion%E2%80%A6%20%28RELViSpo%29.md) | Règlement d'exécution de la loi sur la prévention de la violence à l'occasion de manifestations sportives | RELViSpo | 2008-07-01 | 2013-08-01 |
 | [561.162](561.162%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20les%20p%C3%A9rim%C3%A8tres%20des%20zones%20sujettes%20%C3%A0%20interdiction.md) | Arrêté définissant les périmètres des zones sujettes à interdiction |  | 2007-07-04 | 2013-08-01 |
-| [561.163](561.163%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20facturation%20des%20contrats%20de%20prestations%20de%20la%20police%20neuch%C3%A2teloise.md) | Arrêté relatif à la facturation des contrats de prestations de la police neuchâteloise |  | 2013-01-01 | 2013-01-01 |
 | [561.3](561.3%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande.md) | Concordat réglant la coopération en matière de police en Suisse romande |  | 1989-03-20 | 1989-03-20 |
 | [561.4](561.4%20Concordat%20intercantonal%20sur%20la%20coop%C3%A9ration%20assist%C3%A9e%20par%20ordinateur%20des%20cantons%20lors%E2%80%A6%20%28concordat%20ViCLAS%29.md) | Concordat intercantonal sur la coopération assistée par ordinateur des cantons lors de l'élucidation des délits de violence | concordat ViCLAS | 2012-04-01 | 2012-04-01 |
 | [561.5](561.5%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20visant%20%C3%A0%20harmoniser%20l%E2%80%99informatique%20polici%C3%A8re%E2%80%A6%20%28HIP%29.md) | Convention entre la Confédération et les cantons visant à harmoniser l’informatique policière en Suisse | HIP | 2012-11-21 | 2012-11-21 |
