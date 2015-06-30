@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [114.22.1](114.22.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9trangers%20%28LALEI%29.md) | Loi d'application de la loi fédérale sur les étrangers | LALEI | 2003-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [114.22.1](114.22.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9trangers%20%28LALEI%29.md) | Loi d'application de la loi fédérale sur les étrangers | LALEI | 2003-01-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
 | [114.22.13](114.22.13%20R%C3%A8glement%20concernant%20la%20d%C3%A9tention%20en%20mati%C3%A8re%20de%20droit%20des%20%C3%A9trangers.md) | Règlement concernant la détention en matière de droit des étrangers |  | 1997-05-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [114.22.14](114.22.14%20Ordonnance%20relative%20%C3%A0%20la%20lutte%20contre%20la%20traite%20des%20%C3%AAtres%20humains.md) | Ordonnance relative à la lutte contre la traite des êtres humains |  | 2008-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
 | [114.22.16](114.22.16%20Ordonnance%20fixant%20les%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20police%20des%20%C3%A9trangers.md) | Ordonnance fixant les émoluments en matière de police des étrangers |  | 2004-01-01 | 2013-12-01 ([FR 2014_014](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3915/pdf_file)) |

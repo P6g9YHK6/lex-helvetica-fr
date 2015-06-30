@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [150.1](150.1%20Code%20de%20proc%C3%A9dure%20et%20de%20juridiction%20administrative%20%28CPJA%29.md) | Code de procédure et de juridiction administrative | CPJA | 1992-01-01 | 2014-01-01 ([FR 2013_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3777/pdf_file)) |
+| [150.1](150.1%20Code%20de%20proc%C3%A9dure%20et%20de%20juridiction%20administrative%20%28CPJA%29.md) | Code de procédure et de juridiction administrative | CPJA | 1992-01-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
 | [150.12](150.12%20Tarif%20des%20frais%20de%20proc%C3%A9dure%20et%20des%20indemnit%C3%A9s%20en%20mati%C3%A8re%20de%20juridiction%20administrative%20%28Tarif%20JA%29.md) | Tarif des frais de procédure et des indemnités en matière de juridiction administrative | Tarif JA | 1996-07-01 | 2013-01-01 ([FR 2012_129](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3603/pdf_file)) |
 | [150.421](150.421%20Directives%20du%20Tribunal%20administratif%20sur%20le%20pr%C3%A9archivage%20des%20dossiers%20judiciaires%20et%20leur%20versement%E2%80%A6.md) | Directives du Tribunal administratif sur le préarchivage des dossiers judiciaires et leur versement aux Archives de l'Etat |  | 2002-07-01 | 2002-07-01 ([FR 2002_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1601/pdf_file)) |
