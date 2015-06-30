@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [710.1](710.1%20Loi%20sur%20l%E2%80%99am%C3%A9nagement%20du%20territoire%20et%20les%20constructions%20%28LATeC%29.md) | Loi sur l’aménagement du territoire et les constructions | LATeC | 2004-02-01 | 2014-01-01 ([FR 2012_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3511/pdf_file)) |
 | [710.11](710.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20l%E2%80%99am%C3%A9nagement%20du%20territoire%20et%20les%20constructions%20%28ReLATeC%29.md) | Règlement d’exécution de la loi du 9 mai 1983 sur l’aménagement du territoire et les constructions | ReLATeC | 2005-04-01 | 2015-01-01 ([FR 2014_100](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4095/pdf_file)) |
 | [710.12](710.12%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20les%20associations%20cantonales%2C%20non%20affili%C3%A9es%20%C3%A0%20une%20association%20d%E2%80%99importance%E2%80%A6.md) | Arrêté désignant les associations cantonales, non affiliées à une association d’importance nationale, habilitées à former opposition et recours |  | 2010-01-01 | 2010-01-01 ([FR 2010_029](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/135/pdf_file)) |
+| [710.16](710.16%20Ordonnance%20fixant%20le%20tarif%20des%20%C3%A9moluments%20et%20des%20frais%20de%20proc%C3%A9dure%20dans%20le%20domaine%20de%20l%E2%80%99am%C3%A9nagement%E2%80%A6.md) | Ordonnance fixant le tarif des émoluments et des frais de procédure dans le domaine de l’aménagement du territoire et des constructions |  | 2015-07-01 | 2015-07-01 ([FR 2015_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4271/pdf_file)) |
 | [710.2](710.2%20D%C3%A9cret%20fixant%20les%20id%C3%A9es%20directrices%20et%20les%20objectifs%20en%20mati%C3%A8re%20d%E2%80%99am%C3%A9nagement%20du%20territoire.md) | Décret fixant les idées directrices et les objectifs en matière d’aménagement du territoire |  | 2000-01-01 | 2000-01-01 |
 | [710.31](710.31%20Ordonnance%20portant%20adoption%20du%20plan%20directeur%20cantonal.md) | Ordonnance portant adoption du plan directeur cantonal |  | 2002-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [710.32](710.32%20Ordonnance%20portant%20adoption%20de%20modifications%20du%20plan%20directeur%20cantonal.md) | Ordonnance portant adoption de modifications du plan directeur cantonal |  | 2006-07-01 | 2006-07-01 |
