@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
+![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
 
 ## Actes
 
@@ -78,3 +78,4 @@
 | [0.362.380.061](0.362.380.061%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20Schengen%29.md) | Échange de notes du 25 juin 2014 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 656/2014 établissant des règles pour la surveillance des frontières maritimes extérieures dans le cadre de la coopération opérationnelle coordonnée par Frontex (Développement de l'acquis Schengen) |  | 2014-06-25 | 2014-06-25 ([RO 2014 2347](https://fedlex.data.admin.ch/eli/oc/2014/395)) |
 | [0.362.380.062](0.362.380.062%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Echange de notes du 7 novembre 2013 entre la Suisse et l'Union européenne concernant la reprise du Règlement (UE) n<sup>o</sup> 1053/2013 portant création d'un mécanisme d'évaluation et de contrôle destiné à vérifier l'application de l'acquis de Schengen (Développement de l'acquis de Schengen) |  | 2015-01-20 | 2015-01-20 ([RO 2015 339](https://fedlex.data.admin.ch/eli/oc/2015/42)) |
 | [0.362.380.063](0.362.380.063%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Echange de notes du 21 novembre 2013 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 1051/2013 modifiant le code frontières Schengen afin d'établir des règles communes relatives à la réintroduction temporaire du contrôle aux frontières intérieures (Développement de l'acquis de Schengen) |  | 2015-02-17 | 2015-02-17 ([RO 2015 685](https://fedlex.data.admin.ch/eli/oc/2015/114)) |
+| [0.362.380.064](0.362.380.064%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Echange de notes du 11 décembre 2013 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 1052/2013 portant création du système européen de surveillance des frontières (Eurosur) (Développement de l'acquis de Schengen) |  | 2015-07-23 | 2015-07-23 ([RO 2015 2639](https://fedlex.data.admin.ch/eli/oc/2015/499)) |
