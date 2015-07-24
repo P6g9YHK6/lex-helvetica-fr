@@ -4,7 +4,7 @@ nr: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 short: "LDTR"
 link: "https://www.lexfind.ch/fe/de/tol/31561"
-version_date: "2014-09-01"
+version_date: "2015-07-25"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -55,7 +55,7 @@ Transformation 1 Par transformation, on entend tous les travaux qui ont pour obj
 - b) le remplacement de résidences meublées ou d’hôtels par des locaux commerciaux, lorsque ces résidences ou ces hôtels répondent aux besoins prépondérants de la population;
 - c) l’aliénation d’appartements loués, en application de l’article 39.
 
-4 Il n’y a pas de changement d’affectation lorsque des locaux à usage commercial, administratif, artisanal ou industriel ont été temporairement affectés à l’habitation et qu’ils retrouvent leur destination commerciale, administrative, artisanale ou industrielle antérieure, pour autant qu’ils n’aient jamais été précédemment affectés au logement.(2)
+4 Il n’y a pas de changement d’affectation au sens de la présente loi lorsque des locaux à usage commercial, administratif, artisanal ou industriel sont affectés à l’habitation. Il n’y a également pas de changement d’affectation au sens de la présente loi lorsque ces locaux retrouvent leur destination commerciale, administrative, artisanale ou industrielle antérieure. Le loyer ou le prix des locaux convertis en logement ne peut pas être contrôlé au sens de la présente loi. Est réservé l’éventuel contrôle existant déjà au sens d’une autre loi en matière d’immeubles subventionnés et se poursuivant aux conditions de celle-ci.(20)
 
 ### Art. 4 Compétence <a id="art-4"></a>
 
@@ -90,9 +90,9 @@ Pour les loyers situés, avant travaux, au-delà des besoins prépondérants de 
 
 ## Chapitre III Changements d’affectation
 
-### Art. 7 Principe <a id="art-7"></a>
+### Art. 7(20) Principe <a id="art-7"></a>
 
-Nul ne peut, sous réserve de l’octroi d’une dérogation au sens de l’article 8, changer l’affectation de tout ou partie d’un bâtiment au sens de l’article 2, alinéa 1, occupé ou inoccupé.
+Sous réserve de l’article 3, alinéa 4, nul ne peut, sauf si une dérogation lui est accordée au sens de l’article 8, changer l’affectation de tout ou partie d’un bâtiment au sens de l’article 2, alinéa 1, occupé ou inoccupé.
 
 ### Art. 8 Dérogations <a id="art-8"></a>
 
@@ -215,7 +215,7 @@ Le département peut exonérer le requérant à une rénovation de toutes taxes,
 
 #### Art. 24 Décision <a id="art-24"></a>
 
-1 Le département, sur préavis de la commission d’attribution, statue sur chaque demande de subvention. Voie de recours 2 Cette décision est susceptible d'un recours au Conseil d'Etat dans les 10 jours dès sa notification. (11)
+1 Le département, sur préavis de la commission d’attribution, statue sur chaque demande de subvention. 2 Cette décision est susceptible d'un recours au Conseil d'Etat dans les 10 jours dès sa notification. (11)
 
 ## Chapitre VII Mesures visant à lutter contre la pénurie d’appartements locatifs
 
@@ -403,3 +403,4 @@ n.t. : 6/3 paragraphe 4; a. : 9/5b, 9/5c
 | 17. n.t. : rectification selon 7C/1, B 2 05 (4) | 03.09.2012 | 03.09.2012 |
 | 18. n.t. : rectification selon 7C/1, B 2 05 (4, 17/8, 29) | 15.05.2014 | 15.05.2014 |
 | 19. n.t. : rectification selon 7C/1, B 2 05 (31/1, 35/1, 42/5) | 01.09.2014 | 01.09.2014 |
+| 20. n.t. : 3/4, 7 | 19.09.2014 | 25.07.2015 |
