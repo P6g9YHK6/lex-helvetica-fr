@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 85](https://img.shields.io/badge/Actes-85-A3261F)
+![Actes: 86](https://img.shields.io/badge/Actes-86-A3261F)
 
 ## Domaines
 
@@ -67,6 +67,7 @@
 | [439.13-1](439.13-1%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
 | [439.14-1](439.14-1%20Convention%20scolaire%20r%C3%A9gionale%20concernant%20l%27accueil%20r%C3%A9ciproque%20d%27%C3%A9l%C3%A8ves%20et%20le%20versement%E2%80%A6%20%28CSR%202009%29.md) | Convention scolaire régionale concernant l'accueil réciproque d'élèves et le versement de contributions | CSR 2009 | 2015-08-01 | 2015-08-01 |
 | [439.15-1](439.15-1%20Convention%20entre%20Berne%2C%20Jura%20et%20Neuch%C3%A2tel%20sur%20les%20contributions%20aux%20frais%E2%80%A6%20%28Convention%20BEJUNE%29.md) | Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais d'enseignement | Convention BEJUNE | 2015-08-01 | 2015-08-01 |
+| [439.16-1](439.16-1%20Accord%20intercantonal%20sur%20les%20contributions%20dans%20le%20domaine%20de%20la%20formation%20professionnelle%20initiale.md) | Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale | accord sur les écoles professionnelles, AEPr | 2015-08-01 | 2015-08-01 |
 | [439.17-1](439.17-1%20Accord%20intercantonal%20sur%20les%20%C3%A9coles%20sup%C3%A9rieures%20sp%C3%A9cialis%C3%A9es%20%28AESS%29.md) | Accord intercantonal sur les écoles supérieures spécialisées | AESS | 2015-08-01 | 2015-08-01 |
 | [439.175-1](439.175-1%20Accord%20intercantonal%20sur%20les%20contributions%20dans%20le%20domaine%20des%20%C3%A9coles%20sup%C3%A9rieures%20%28AES%29.md) | Accord intercantonal sur les contributions dans le domaine des écoles supérieures | AES | 2014-10-01 | 2014-10-01 |
 | [439.179-1](439.179-1%20Accord%20intercantonal%20relatif%20%C3%A0%20la%20H%C3%B6here%20Fachschule%20f%C3%BCr%20Technik%20Mittelland%20%28HFTM-AG%29%20conclu%E2%80%A6.md) | Accord intercantonal relatif à la Höhere Fachschule für Technik Mittelland (HFTM-AG) conclu entre les cantons de Berne et de Soleure |  | 2012-08-01 | 2012-08-01 |
