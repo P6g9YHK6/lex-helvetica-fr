@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [411.0.1](411.0.1%20Loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28loi%20scolaire%20LS%29.md) | Loi sur la scolarité obligatoire | loi scolaire LS | 1986-08-01 | 2015-08-01 ([FR 2014_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4027/pdf_file)) |
 | [411.0.11](411.0.11%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20scolaire%20%28RLS%29.md) | Règlement d’exécution de la loi scolaire | RLS | 1987-08-01 | 2011-01-01 ([FR 2010_101](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/457/pdf_file)) |
+| [411.0.17](411.0.17%20Ordonnance%20fixant%20les%20arrondissements%20pour%20l%27inspection%20des%20%C3%A9coles%20primaires%20et%20des%20%C3%A9coles%20du%20cycle%E2%80%A6.md) | Ordonnance fixant les arrondissements pour l'inspection des écoles primaires et des écoles du cycle d'orientation |  | 2015-08-01 | 2015-08-01 ([FR 2015_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4199/pdf_file)) |
 | [411.0.24](411.0.24%20Convention%20sur%20l%E2%80%99exercice%20de%20l%E2%80%99enseignement%20religieux%20catholique%20romain%20dans%20la%20scolarit%C3%A9%E2%80%A6.md) | Convention sur l’exercice de l’enseignement religieux catholique romain dans la scolarité obligatoire |  | 2009-09-01 | 2009-09-01 ([FR 2009_085](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/573/pdf_file)) |
 | [411.0.25](411.0.25%20Convention%20sur%20l%E2%80%99exercice%20de%20l%E2%80%99enseignement%20religieux%20%C3%A9vang%C3%A9lique%20r%C3%A9form%C3%A9%20dans%20la%20scolarit%C3%A9%E2%80%A6.md) | Convention sur l’exercice de l’enseignement religieux évangélique réformé dans la scolarité obligatoire |  | 2009-09-01 | 2009-09-01 ([FR 2009_086](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/575/pdf_file)) |
 | [411.0.4](411.0.4%20Loi%20relative%20%C3%A0%20la%20prise%20en%20charge%20de%20certains%20frais%20scolaires%20sp%C3%A9ciaux.md) | Loi relative à la prise en charge de certains frais scolaires spéciaux |  | 2003-09-01 | 2006-09-01 |
