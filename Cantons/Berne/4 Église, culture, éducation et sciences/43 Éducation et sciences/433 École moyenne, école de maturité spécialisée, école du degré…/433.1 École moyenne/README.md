@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [433.12](433.12%20Loi%20sur%20les%20%C3%A9coles%20moyennes%20%28LEM%29.md) | Loi sur les écoles moyennes | LEM | 2008-08-01 | 2015-08-01 |
 | [433.121](433.121%20Ordonnance%20sur%20les%20%C3%A9coles%20moyennes%20%28OEM%29.md) | Ordonnance sur les écoles moyennes | OEM | 2008-08-01 | 2015-08-01 |
-| [433.121.1](433.121.1%20Ordonnance%20de%20Direction%20sur%20les%20%C3%A9coles%20moyennes%20%28ODEM%29.md) | Ordonnance de Direction sur les écoles moyennes | ODEM | 2008-08-01 | 2013-08-01 |
+| [433.121.1](433.121.1%20Ordonnance%20de%20Direction%20sur%20les%20%C3%A9coles%20moyennes%20%28ODEM%29.md) | Ordonnance de Direction sur les écoles moyennes | ODEM | 2008-08-01 | 2015-08-01 |
