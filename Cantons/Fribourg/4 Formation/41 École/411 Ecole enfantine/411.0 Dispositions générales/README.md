@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [411.0.1](411.0.1%20Loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28loi%20scolaire%2C%20LS%29.md) | Loi sur la scolarité obligatoire | loi scolaire, LS | 1986-08-01 | 2011-01-01 ([FR 2009_123](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/649/pdf_file)) |
+| [411.0.1](411.0.1%20Loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28loi%20scolaire%2C%20LS%29.md) | Loi sur la scolarité obligatoire | loi scolaire, LS | 1986-08-01 | 2015-08-01 ([FR 2014_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4027/pdf_file)) |
 | [411.0.11](411.0.11%20R%C3%A8glement%20de%20la%20loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28RLS%29.md) | Règlement de la loi sur la scolarité obligatoire | RLS | 1987-08-01 | 2011-01-01 ([FR 2010_101](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/457/pdf_file)) |
 | [411.0.24](411.0.24%20Convention%20sur%20l%E2%80%99exercice%20de%20l%E2%80%99enseignement%20religieux%20catholique%20romain%20dans%20la%20scolarit%C3%A9%E2%80%A6.md) | Convention sur l’exercice de l’enseignement religieux catholique romain dans la scolarité obligatoire |  | 2009-09-01 | 2009-09-01 ([FR 2009_085](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/573/pdf_file)) |
 | [411.0.25](411.0.25%20Convention%20sur%20l%E2%80%99exercice%20de%20l%E2%80%99enseignement%20religieux%20%C3%A9vang%C3%A9lique%20r%C3%A9form%C3%A9%20dans%20la%20scolarit%C3%A9%E2%80%A6.md) | Convention sur l’exercice de l’enseignement religieux évangélique réformé dans la scolarité obligatoire |  | 2009-09-01 | 2009-09-01 ([FR 2009_086](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/575/pdf_file)) |
