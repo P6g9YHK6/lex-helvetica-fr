@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 86](https://img.shields.io/badge/Actes-86-A3261F)
+![Actes: 87](https://img.shields.io/badge/Actes-87-A3261F)
 
 ## Domaines
 
@@ -86,6 +86,7 @@
 | [439.34-1](439.34-1%20Accord%20conclu%20entre%20le%20canton%20de%20Berne%20et%20l%27%C2%ABInterkantonale%20Hochschule%20f%C3%BCr%20Heilp%C3%A4dagogik%C2%BB%E2%80%A6%20%28HfH%29.md) | Accord conclu entre le canton de Berne et l'«Interkantonale Hochschule für Heilpädagogik» de Zurich (HfH) |  | 2015-01-01 | 2015-01-01 |
 | [439.35-1](439.35-1%20Convention%20relative%20%C3%A0%20la%20mobilit%C3%A9%20des%20%C3%A9l%C3%A8ves%20des%20r%C3%A9gions%20du%20Pays-d%E2%80%99Enhaut%20et%20du%20Saanenland.md) | Convention relative à la mobilité des élèves des régions du Pays-d’Enhaut et du Saanenland |  | 2004-08-01 | 2004-08-01 |
 | [439.36-1](439.36-1%20Convention%20relative%20%C3%A0%20la%20Facult%C3%A9%20Vetsuisse%20des%20Universit%C3%A9s%20de%20Berne%20et%20de%20Zurich.md) | Convention relative à la Faculté Vetsuisse des Universités de Berne et de Zurich |  | 2006-09-01 | 2006-09-01 |
+| [439.38-1](439.38-1%20Accord%20intercantonal%20sur%20les%20%C3%A9coles%20offrant%20des%20formations%20sp%C3%A9cifiques%20aux%20%C3%A9l%C3%A8ves%20surdou%C3%A9s.md) | Accord intercantonal sur les écoles offrant des formations spécifiques aux élèves surdoués |  | 2015-08-01 | 2015-08-01 |
 | [439.51-1](439.51-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20instituant%E2%80%A6%20%28CIFPAEF%29.md) | Convention entre le canton de Berne et la République et Canton du Jura instituant la Commission interjurassienne de la formation professionnelle en agriculture et en économie familiale (CIFPAEF) |  | 2007-01-01 | 2007-01-01 |
 | [439.52-1](439.52-1%20Contrat%20entre%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20et%20le%20Canton%20de%20Berne%20concernant%20le%20Centre%20MITIC%E2%80%A6.md) | Contrat entre la République et Canton du Jura et le Canton de Berne concernant le Centre MITIC interjurassien |  | 2007-03-01 | 2007-03-01 |
 | [439.53-1](439.53-1%20Accord%20intercantonal%20sur%20l%27introduction%20de%20l%27enseignement%20du%20fran%C3%A7ais%20%C3%A0%20partir%20de%20la%203e%E2%80%A6%20%28ADEL%29.md) | Accord intercantonal sur l'introduction de l'enseignement du français à partir de la 3e et de l'anglais à partir de la 5e année scolaire ainsi que le développement commun de l'enseignement des langues étrangères | ADEL | 2014-08-01 | 2014-08-01 |
