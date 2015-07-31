@@ -2,13 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [415.01](415.01%20Loi%20sur%20l%27%C3%A9ducation%20physique%20et%20le%20sport%20%28LEPS%29.md) | Loi sur l'éducation physique et le sport | LEPS | 2005-05-01 | 2013-08-01 |
-| [415.01.1](415.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9ducation%20physique%20et%20le%20sport%20%28RLEPS%29.md) | Règlement d'application de la loi du 18 décembre 2012 sur l'éducation physique et le sport | RLEPS | 1991-07-01 | 2015-04-01 |
-| [415.01.3](415.01.3%20R%C3%A8glement%20instituant%20les%20r%C3%A8gles%20pour%20l%27octroi%20par%20l%27Etat%20d%27une%20aide%20financi%C3%A8re%E2%80%A6%20%28RAFMS%29.md) | Règlement instituant les règles pour l'octroi par l'Etat d'une aide financière aux manifestations sportives | RAFMS | 2006-01-01 | 2006-01-01 |
-| [415.11.1](415.11.1%20R%C3%A8glement%20sur%20Jeunesse%20et%20Sport%20%28RJS%29.md) | Règlement sur "Jeunesse et Sport" | RJS | 1977-09-01 | 1977-09-01 |
+| [415.01.1](415.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9ducation%20physique%20et%20le%20sport%20%28RLEPS%29.md) | Règlement d'application de la loi du 18 décembre 2012 sur l'éducation physique et le sport | RLEPS | 1991-07-01 | 2015-08-01 |
