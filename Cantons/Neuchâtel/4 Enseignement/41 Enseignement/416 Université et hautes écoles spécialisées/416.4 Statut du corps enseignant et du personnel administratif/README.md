@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [416.450](416.450%20R%C3%A8glement%20concernant%20les%20charg%C3%A9s%20de%20cours%20de%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement concernant les chargés de cours de l'Université de Neuchâtel |  | 2001-03-01 | 2001-03-01 |
-| [416.451](416.451%20R%C3%A8glement%20concernant%20les%20privat-docents%20de%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement concernant les privat-docents de l'Université de Neuchâtel |  | 2001-03-01 | 2001-03-01 |
+| [416.451](416.451%20R%C3%A8glement%20concernant%20les%20privat-docents%20de%20l%E2%80%99Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement concernant les privat-docents de l’Université de Neuchâtel |  | 2001-03-01 | 2015-08-01 |
 | [416.452](416.452%20R%C3%A8glement%20concernant%20les%20ma%C3%AEtres-assistants%20de%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement concernant les maîtres-assistants de l'Université de Neuchâtel |  | 2001-03-01 | 2001-03-01 |
 | [416.453](416.453%20R%C3%A8glement%20concernant%20le%20statut%20des%20assistants%20et%20des%20assistants%20%C3%A9tudiants%20de%20l%E2%80%99Universit%C3%A9%E2%80%A6.md) | Règlement concernant le statut des assistants et des assistants étudiants de l’Université de Neuchâtel |  | 2005-11-01 | 2008-03-10 |
 | [416.453.1](416.453.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9tribution%20des%20assistants%20de%20l%27Universit%C3%A9.md) | Arrêté concernant la rétribution des assistants de l'Université |  | 2005-11-01 | 2005-11-01 |
