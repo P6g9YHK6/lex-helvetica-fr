@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -18,8 +18,10 @@
 | [416.101.011](416.101.011%20R%C3%A8glement%20concernant%20les%20cong%C3%A9s%20scientifiques.md) | Règlement concernant les congés scientifiques |  | 2009-11-30 | 2011-09-26 |
 | [416.101.012](416.101.012%20R%C3%A8glement%20concernant%20les%20d%C3%A9charges%20temporaires%20et%20partielles%20d%27enseignement%20des%20professeurs%E2%80%A6.md) | Règlement concernant les décharges temporaires et partielles d'enseignement des professeurs et professeures ordinaires et extraordinaires |  | 2011-09-26 | 2011-09-26 |
 | [416.101.013](416.101.013%20R%C3%A8glement%20concernant%20les%20fonds%20de%20tiers%20de%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement concernant les fonds de tiers de l'Université de Neuchâtel |  | 2011-10-17 | 2011-10-17 |
+| [416.101.02](416.101.02%20R%C3%A8glement%20concernant%20la%20pr%C3%A9vention%20et%20la%20gestion%20des%20conflits%20au%20sein%20de%20la%20communaut%C3%A9%20universitaire.md) | Règlement concernant la prévention et la gestion des conflits au sein de la communauté universitaire |  | 2015-08-01 | 2015-08-01 |
+| [416.101.03](416.101.03%20R%C3%A8glement%20en%20mati%C3%A8re%20de%20respect%20de%20l%27int%C3%A9grit%C3%A9%20scientifique.md) | Règlement en matière de respect de l'intégrité scientifique |  | 2015-08-01 | 2015-08-01 |
 | [416.101.1](416.101.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20montant%20de%20la%20finance%20d%27inscription%20per%C3%A7ue%20par%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Arrêté concernant le montant de la finance d'inscription perçue par l'Université de Neuchâtel |  | 2004-02-18 | 2014-08-01 |
-| [416.101.2](416.101.2%20R%C3%A8glement%20d%27admission%20%C3%A0%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel%20%28RAUN%29.md) | Règlement d'admission à l'Université de Neuchâtel | RAUN | 2008-08-01 | 2013-08-01 |
+| [416.101.2](416.101.2%20R%C3%A8glement%20d%27admission%20%C3%A0%20l%27Universit%C3%A9%20de%20Neuch%C3%A2tel%20%28RAUN%29.md) | Règlement d'admission à l'Université de Neuchâtel | RAUN | 2008-08-01 | 2015-08-01 |
 | [416.101.3](416.101.3%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20concernant%20la%20formation%20continue.md) | Règlement général concernant la formation continue |  | 2011-09-26 | 2011-09-26 |
 | [416.101.4](416.101.4%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%27examens%20des%20programmes%20de%20formation%20continue%E2%80%A6%20%28Integrated%20Crop%20Management%29.md) | Règlement d’études et d'examens des programmes de formation continue en Gestion intégrée des cultures (Integrated Crop Management) |  | 2014-04-01 | 2014-04-01 |
 | [416.101.5](416.101.5%20R%C3%A8glement%20concernant%20l%27admission%20des%20personnes%20non%20titulaires%20d%27une%20maturit%C3%A9%20gymnasiale.md) | Règlement concernant l'admission des personnes non titulaires d'une maturité gymnasiale |  | 2001-01-01 | 2010-12-13 |
