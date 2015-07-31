@@ -8,8 +8,8 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.11](172.11%20Loi%20d%E2%80%99organisation%20du%20Gouvernement%20et%20de%20l%E2%80%99administration%20cantonale%20%28LOGA%29.md) | Loi d’organisation du Gouvernement et de l’administration cantonale | LOGA | 1991-07-01 | 2015-01-01 |
-| [172.111](172.111%20D%C3%A9cret%20d%27organisation%20du%20Gouvernement%20et%20de%20l%27administration%20cantonale%20%28DOGA%29.md) | Décret d'organisation du Gouvernement et de l'administration cantonale | DOGA | 2005-01-01 | 2015-06-01 |
+| [172.11](172.11%20Loi%20d%E2%80%99organisation%20du%20Gouvernement%20et%20de%20l%E2%80%99administration%20cantonale%20%28LOGA%29.md) | Loi d’organisation du Gouvernement et de l’administration cantonale | LOGA | 1991-07-01 | 2015-08-01 |
+| [172.111](172.111%20D%C3%A9cret%20d%27organisation%20du%20Gouvernement%20et%20de%20l%27administration%20cantonale%20%28DOGA%29.md) | Décret d'organisation du Gouvernement et de l'administration cantonale | DOGA | 2005-01-01 | 2015-08-01 |
 | [172.111.1](172.111.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20d%C3%A9signation%20et%20la%20r%C3%A9partition%20des%20d%C3%A9partements%2C%20ainsi%20que%20l%27attribution%E2%80%A6.md) | Arrêté concernant la désignation et la répartition des départements, ainsi que l'attribution des services mobiles pour la législature 2007-2010 |  | 2006-12-29 | 2010-12-17 |
 | [172.111.151](172.111.151%20Ordonnance%20concernant%20le%20Bureau%20de%20la%20condition%20f%C3%A9minine.md) | Ordonnance concernant le Bureau de la condition féminine |  | 1985-10-15 | 2012-07-01 |
 | [172.111.215](172.111.215%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20au%20D%C3%A9partement%20de%20l%27Environnement%20et%20de%20l%27Equipement%20de%20la%20conclusion%E2%80%A6.md) | Ordonnance portant délégation au Département de l'Environnement et de l'Equipement de la conclusion de mandats et d'accords de prestation avec la Confédération relatifs à la réalisation de la mensuration officielle |  | 2006-01-10 | 2006-01-10 |
