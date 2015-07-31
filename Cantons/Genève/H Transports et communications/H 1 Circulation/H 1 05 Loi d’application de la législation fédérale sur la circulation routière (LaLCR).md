@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2015-02-07"
+version_date: "2015-08-01"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -97,6 +97,18 @@ La signalisation routière placée pour des tiers, en particulier les indicateur
 ##### Art. 8A(24) Transport professionnel de personnes handicapées <a id="art-8a"></a>
 
 Les véhicules sérigraphiés et spécialement équipés, affectés au transport professionnel de personnes handicapées, au bénéfice d’une concession délivrée par le département, sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI, à condition qu’ils transportent effectivement une ou plusieurs personnes handicapées.
+
+##### Art. 8B(28) Véhicules de police <a id="art-8b"></a>
+
+Les véhicules sérigraphiés de la police cantonale, des polices municipales, du corps des gardes-frontière et de la police des transports sont autorisés à utiliser les voies réservées aux bus.
+
+##### Art. 8C(28) Véhicules des services du feu <a id="art-8c"></a>
+
+Les véhicules des services du feu (pompiers) sont autorisés à utiliser les voies réservées aux bus.
+
+##### Art. 8D(28) Véhicules de transport sanitaire <a id="art-8d"></a>
+
+Les véhicules de transport sanitaire (ambulances) d’une entreprise privée ou d’un organisme public sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI.
 
 ## Chapitre III Conducteurs et véhicules
 
@@ -232,3 +244,4 @@ Modifications et commentaire :
 | 25. n. : 3/2 | 24.01.2014 | 22.03.2014 |
 | 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 12/5, 13, 17) | 15.02.2014 | 15.02.2014 |
 | 27. n. : section 3 du chap. V, 16A, 16B | 05.12.2014 | 07.02.2015 |
+| 28. n. : 8B, 8C, 8D | 16.04.2015 | 01.08.2015 |
