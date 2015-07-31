@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [400.1](400.1%20Loi%20sur%20l%27accueil%20des%20enfants%20%28LAE%29.md) | Loi sur l'accueil des enfants | LAE | 2002-01-01 | 2014-01-01 |
-| [400.10](400.10%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20sur%20l%27accueil%20des%20enfants%20%28REGAE%29.md) | Règlement général sur l'accueil des enfants | REGAE | 2005-11-28 | 2014-01-01 |
+| [400.1](400.1%20Loi%20sur%20l%27accueil%20des%20enfants%20%28LAE%29.md) | Loi sur l'accueil des enfants | LAE | 2002-01-01 | 2015-08-01 |
+| [400.10](400.10%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20sur%20l%27accueil%20des%20enfants%20%28REGAE%29.md) | Règlement général sur l'accueil des enfants | REGAE | 2005-11-28 | 2015-08-01 |
 | [400.100.0](400.100.0%20Arr%C3%AAt%C3%A9%20fixant%20le%20taux%20de%20participation%20des%20responsables%20l%C3%A9gaux%20au%20co%C3%BBt%20de%20l%27accueil%20et%20des%20repas%E2%80%A6.md) | Arrêté fixant le taux de participation des responsables légaux au coût de l'accueil et des repas de leurs enfants au sein de la structure d'accueil Tic-Tac |  | 2008-09-01 | 2013-08-01 |
