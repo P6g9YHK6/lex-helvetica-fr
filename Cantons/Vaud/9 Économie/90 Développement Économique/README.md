@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [900](900%20D%C3%A9veloppement%20%C3%A9conomique/) | Développement économique | <details><summary>5 actes, voir le contenu</summary>📂 <a href="900%20D%C3%A9veloppement%20%C3%A9conomique/900.000%20D%C3%A9veloppement%20%C3%A9conomique%20en%20g%C3%A9n%C3%A9ral/">900.000</a> Développement économique en général (5)</details> |
+| [900](900%20D%C3%A9veloppement%20%C3%A9conomique/) | Développement économique | <details><summary>4 actes, voir le contenu</summary>📂 <a href="900%20D%C3%A9veloppement%20%C3%A9conomique/900.000%20D%C3%A9veloppement%20%C3%A9conomique%20en%20g%C3%A9n%C3%A9ral/">900.000</a> Développement économique en général (4)</details> |
