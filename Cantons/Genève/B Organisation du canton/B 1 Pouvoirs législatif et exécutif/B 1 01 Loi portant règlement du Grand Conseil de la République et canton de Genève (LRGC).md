@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2015-06-13"
+version_date: "2015-08-29"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -40,9 +40,9 @@ Le Grand Conseil a notamment les compétences suivantes :
 - b) adopter, amender ou rejeter les projets et propositions qui lui sont présentés par les députés ou le Conseil d’Etat;
 - c) se prononcer sur les initiatives populaires;
 - d) accorder des amnisties générales ou particulières;
-- e) se prononcer, après avoir entendu le préavis du Conseil d’Etat, sur toute demande d’établissement dans le canton de corporation, soit congrégation;
-- f) proposer, accepter ou rejeter les conventions intercantonales et les traités, dans les limites tracées par la constitution fédérale; (47)
-- g) voter les impôts;
+- e) (113)
+- f) proposer, accepter ou rejeter les conventions intercantonales et les traités, dans les limites tracées par la Constitution fédérale; (47)
+- g) fixer les impôts;(113)
 - h) accorder les autorisations d'engager les charges de fonctionnement et les dépenses d'investissement ainsi que les autorisations d'aliéner le patrimoine administratif. L'article 98 de la constitution est réservé;(110)
 - i) approuver les états financiers individuels et consolidés de l'Etat ainsi que les états financiers et les rapports de gestion des entités du périmètre de consolidation; (110)
 - j) statuer par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution;
@@ -212,7 +212,7 @@ Les députés ne peuvent être liés par des mandats impératifs.
 
 #### Art. 24(70) Obligation de s’abstenir <a id="art-24"></a>
 
-Dans les séances du Grand Conseil et des commissions, les députés qui, pour eux-mêmes, leurs ascendants, descendants, frères, sœurs, conjoint, partenaire enregistré, ou alliés au même degré, ont un intérêt personnel direct à l’objet soumis à la discussion, ne peuvent intervenir ni voter, à l’exception du budget et des comptes rendus pris dans leur ensemble.
+1 Dans les séances du Grand Conseil et des commissions, les députés qui, pour eux-mêmes, leurs ascendants, descendants, frères, sœurs, conjoint, partenaire enregistré, ou alliés au même degré, ont un intérêt personnel direct à l’objet soumis à la discussion, ne peuvent intervenir ni voter, à l’exception du budget et des comptes rendus pris dans leur ensemble. 2 Il en va de même lorsqu’ils ont collaboré à l’élaboration de la proposition ou de la position du Conseil d’Etat en qualité de membre de l’administration cantonale. (113) 3 Par intérêt personnel direct, on entend un intérêt matériel ou financier. Ne sont pas comprises les normes générales et abstraites. (113)
 
 #### Art. 25 Entrée en fonctions <a id="art-25"></a>
 
@@ -541,12 +541,13 @@ Le Conseil d’Etat a notamment les compétences suivantes :
 - e) prendre part aux discussions;
 - f) présenter des amendements et faire toutes propositions.
 
-### Art. 66(74) Présentation <a id="art-66"></a>
+### Art. 65A(113) Départements <a id="art-65a"></a>
 
-Le Conseil d’Etat présente au Grand Conseil :
+1 En cas de modification de la composition des départements, le Conseil d’Etat présente, dans les 30 jours, une résolution comportant en annexe la nouvelle composition des départements. 2 Le Grand Conseil approuve ou refuse la résolution lors de la séance qui suit la proposition du Conseil d’Etat. 3 En cas de refus, le Conseil d’Etat dispose de 30 jours pour présenter une nouvelle résolution. L’alinéa 2 est applicable. Dans l'intervalle, l'organisation antérieure demeure.
 
-- a) dans les six mois suivant sa prestation de serment, son programme de législature assorti d’un plan financier quadriennal;
-- b) chaque année : 1° le projet de budget pour l'année suivante, au plus tard le 15 septembre, 2° les données actualisées du plan financier quadriennal, au plus tard le 15 septembre, 3° les états financiers individuels et consolidés ainsi que le rapport de gestion pour l'année précédente, au plus tard le 31 mars de l'année suivante, 4° les projets de loi relatifs à l'approbation des états financiers et des rapports de gestion des entités du périmètre de consolidation de l'année précédente, au plus tard le 30 avril de l'année suivante.(110)
+### Art. 66(113) Présentation <a id="art-66"></a>
+
+Programme de législature 1 Dans les 6 mois suivant son entrée en fonction, le Conseil d’Etat présente son programme de législature au Grand Conseil assorti d’un plan financier quadriennal. 2 Le Grand Conseil se détermine par voie de résolution dans un délai de 2 mois, sauf en cas d’impossibilité justifiée. 3 Au début de chaque année, le Conseil d’Etat présente un rapport au Grand Conseil sur l’état de réalisation du programme de législature. 4 En fin de législature, il présente un rapport sur sa réalisation. Projet de budget 5 Le Conseil d’Etat présente chaque année le projet de budget pour l’année suivante et les données actualisées du plan financier quadriennal, au plus tard le 15 septembre. Etats financiers et rapport de gestion 6 Le Conseil d’Etat présente chaque année les états financiers individuels et consolidés, ainsi que le rapport de gestion pour l’année précédente, au plus tard le 31 mars. Les projets de lois relatifs à l’approbation des états financiers et des rapports de gestion des entités du périmètre de consolidation de l’année précédente sont déposés au plus tard le 30 avril. Politique extérieure 7 Le Conseil d’Etat soumet au Grand Conseil un plan d’action en matière de politique extérieure pour la durée de la législature. 8 Le Conseil d’Etat présente chaque année un rapport sur ses activités en matière de politique extérieure qui comprend notamment un état des lieux des accords intercantonaux. Ce rapport est renvoyé à l’examen de la commission des affaires communales, régionales et internationales.
 
 ### Art. 67 Soumission préalable <a id="art-67"></a>
 
@@ -735,9 +736,9 @@ Le président rappelle à l’ordre le député, le conseiller d’Etat ou le fo
 
 2 Le bureau du Grand Conseil fixe l’ordre dans lequel les départements doivent être examinés lors de chaque session. (47) Séance des extraits 3 Lors de chaque session, le bureau peut convoquer pour le deuxième jour une séance exclusivement consacrée à certains objets traités en débat organisé, en débat accéléré et en procédure sans débat. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(89)
 
-#### Art. 96 Publication dans la Feuille d’avis officielle <a id="art-96"></a>
+#### Art. 96(113) Publication dans la Feuille d’avis officielle <a id="art-96"></a>
 
-Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle le lundi qui précède la séance du Grand Conseil.
+Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle qui précède la séance du Grand Conseil.
 
 #### Art. 97(47) Maîtrise du Grand Conseil <a id="art-97"></a>
 
@@ -789,21 +790,24 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 106(19) Inscription <a id="art-106"></a>
 
-1 Pour les offices dont la nomination appartient au Grand Conseil, une inscription est ouverte au secrétariat 20 jours avant la séance au cours de laquelle a lieu l’élection. 2 L’élection est annoncée par 3 publications dans la Feuille d’avis officielle, dont la première au plus tard dès l’ouverture de l’inscription, avec mention des documents que doivent présenter les candidats. 3 L’inscription est close le mercredi à midi précédant la semaine de l’élection. 4 Les candidats s’inscrivent eux-mêmes ou par l’intermédiaire d’un groupe parlementaire.
+1 Pour les offices dont la nomination appartient au Grand Conseil, une inscription est ouverte au secrétariat 20 jours avant la séance au cours de laquelle a lieu l’élection. 2 L’élection est annoncée par 2 publications dans la Feuille d’avis officielle, dont la première au plus tard dès l’ouverture de l’inscription, avec mention des documents que doivent présenter les candidats.(114) 3 L’inscription est close le mercredi à midi précédant la semaine de l’élection. 4 Les candidats s’inscrivent eux-mêmes ou par l’intermédiaire d’un groupe parlementaire. 5 En cas d’élection au pouvoir judiciaire, la publication mentionne 2 périodes d’inscription :
+
+- a) la première est réservée aux candidats magistrats titulaires du pouvoir judiciaire, dont les noms sont immédiatement rendus publics sur le site Internet du Grand Conseil et communiqués à un représentant par parti siégeant au Grand Conseil après clôture de l’inscription;
+- b) la seconde est réservée aux candidats qui ne sont pas magistrats titulaires de ce pouvoir. (114)
 
 #### Art. 107(19) Documents requis <a id="art-107"></a>
 
-1 Les candidatures aux diverses élections doivent être accompagnées d’un curriculum vitae. 2 Les candidats au pouvoir judiciaire, non membres de ce pouvoir, doivent joindre en plus à leur candidature les documents permettant d’établir les conditions de leur éligibilité, au sens de l’article 5 de la loi sur l’organisation judiciaire, du 26 septembre 2010, soit notamment :(91) a) un certificat de bonne vie et mœurs;
+1 Les candidatures aux diverses élections doivent être accompagnées d’un curriculum vitae. 2 Les candidats au pouvoir judiciaire doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature.(114) 3 Les candidats au pouvoir judiciaire, non membres de ce pouvoir, doivent joindre en plus à leur candidature les documents permettant d’établir les conditions de leur éligibilité, au sens de l’article 5 de la loi sur l’organisation judiciaire, du 26 septembre 2010, soit notamment :(91) a) un certificat de bonne vie et mœurs;
 
 - b) une attestation de l’office des poursuites;(98)
 - c) une attestation de l’office des faillites;(98)
-- d) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite. (98)
+- d) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite. (114)
 
-3 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter son dossier.(98) 4 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (98)
+4 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter son dossier.(114) 5 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (114)
 
 #### Art. 107A(19) Cas particuliers <a id="art-107a"></a>
 
-1 Pour l’élection du bureau, les articles 106 et 107 ne sont pas applicables. (98) 2 Il en va de même de l’élection du préposécantonal àla protection des données et àla transparence, du préposéadjoint, ainsi que du médiateur administratif (ci-après : médiateur) et de son suppléant.(112) 3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.(109) 4 L'élection du médiateur et de son suppléant est préparée de la manière suivante :
+1 Pour l’élection du bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. (114) 2 Il en va de même de l’élection du préposécantonal àla protection des données et àla transparence, du préposéadjoint, ainsi que du médiateur administratif (ci-après : médiateur) et de son suppléant.(112) 3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.(109) 4 L'élection du médiateur et de son suppléant est préparée de la manière suivante :
 
 - a) l'inscription est ouverte au moins 90 jours avant la session du Grand Conseil prévue pour l'élection et fait l'objet de deux publications dans la Feuille d'avis officielle. Les inscriptions sont closes 30 jours après leur ouverture;
 - b) le bureau établit la liste des documents qui doivent être déposés par les candidats, dont un curriculum vitae;
@@ -813,11 +817,11 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 108(19) Renvoi d’une élection <a id="art-108"></a>
 
-1 Lorsqu’une élection est repoussée à une séance ultérieure, le délai d’inscription est prolongé jusqu’au mercredi à midi de la semaine précédant cette séance. 2 La décision du renvoi et la nouvelle échéance du délai sont publiées dans la Feuille d’avis officielle.
+1 Le bureau du Grand Conseil peut proposer au Grand Conseil de reporter une élection à une séance ultérieure si les circonstances le justifient. (114) 2 Lorsqu’une élection est repoussée à une séance ultérieure, le délai d’inscription est prolongé jusqu’au mercredi à midi de la semaine précédant cette séance. (114) 3 La décision du renvoi et la nouvelle échéance du délai sont publiées dans la Feuille d’avis officielle. (114)
 
 #### Art. 109(19) Bulletins <a id="art-109"></a>
 
-1 Le président annonce le nom des candidats. 2 Chaque député présent reçoit un bulletin indiquant la nature et le nombre des offices à repourvoir. 3 Ces bulletins portent la griffe du président ou d’un des vice-présidents. 4 A la séance initiale de la législature, les bulletins portent la griffe du doyen d’âge. 5 Toutefois, lors des séances où il est procédé à l’élection du bureau, les bulletins de vote peuvent porter la griffe du président sortant.
+1 Le président annonce le nom des candidats et, pour les candidats au pouvoir judiciaire, communique le préavis du conseil supérieur de la magistrature. (114) 2 Chaque député présent reçoit un bulletin indiquant la nature et le nombre des offices à repourvoir. 3 Ces bulletins portent la griffe du président ou d’un des vice-présidents. 4 A la séance initiale de la législature, les bulletins portent la griffe du doyen d’âge. 5 Toutefois, lors des séances où il est procédé à l’élection du bureau, les bulletins de vote peuvent porter la griffe du président sortant.
 
 #### Art. 110 Distribution et dépouillement <a id="art-110"></a>
 
@@ -839,9 +843,9 @@ Dans le cas de l’annulation du scrutin, il est procédé à un nouveau scrutin
 
 1 Pour être valables, les bulletins doivent comporter au moins un suffrage exprimé. 2 Si un bulletin contient plus de noms que le nombre des sièges à pourvoir, les noms sont radiés, en procédant conformément à l’article 27 du règlement d’application de la loi sur l’exercice des droits politiques, du 12 décembre 1994.(39) 3 Tout suffrage attribué à une personne inéligible ou qui n’est pas candidate est nul. 4 Si plusieurs suffrages sont donnés à la même personne, le premier est seul valable.
 
-#### Art. 115 Elus <a id="art-115"></a>
+#### Art. 115(114) Elus <a id="art-115"></a>
 
-1 Est élu celui qui, au premier tour, obtient la majorité absolue des suffrages valables. Le deuxième tour a lieu à la majorité relative. 2 Les bulletins blancs et les bulletins nuls ne comptent pas dans le calcul de cette majorité. 3 Si le nombre de candidats ayant obtenu la majorité absolue dépasse celui des sièges à pourvoir, sont élus ceux qui ont obtenu le plus de voix. 4 Si le scrutin doit pourvoir à des offices différents, la majorité absolue est calculée séparément. Election tacite 5 Les candidats sont élus tacitement si leur nombre est égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil. (19)
+1 Est élu au premier tour le candidat qui a obtenu le plus de voix, mais au moins la majorité absolue des bulletins valables, y compris les bulletins blancs. 2 Si un second tour est nécessaire, il a lieu à la majorité relative. Election tacite 3 Les candidats sont élus tacitement si leur nombre est inférieur ou égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil.
 
 #### Art. 115A(109) Election du préposé cantonal à la protection des données et à la transparence et du préposé adjoint <a id="art-115a"></a>
 
@@ -882,7 +886,7 @@ Si les opérations ne sont pas contestées, les bulletins sont détruits immédi
 
 ##### Art. 121(17) Décision sur la prise en considération <a id="art-121"></a>
 
-1 Le rapport de la commission chargée de l’examen au fond est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 12 mois après la constatation de l’aboutissement de l’initiative; ce délai est suspendu en cas de recours contre la décision sur la validité de l’initiative.(104) 2 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative; en cas de refus, le Grand Conseil décide immédiatement de préparer ou non un contreprojet qui peut, le cas échéant, être approuvé lors de la même séance. 3 L’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 vaut décision de refus de l’initiative sans contreprojet. 4 La décision du Grand Conseil est publiée et ne peut être modifiée ultérieurement.
+1 Le rapport de la commission chargée de l’examen au fond est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 12 mois après la constatation de l’aboutissement de l’initiative; ce délai est suspendu en cas de recours contre la décision sur la validité de l’initiative.(104) 2 Le débat se conclut par un vote sur l’acceptation ou le refus de l’initiative. (113) 3 En cas d’acceptation ou de refus d’une initiative constitutionnelle, le Grand Conseil décide immédiatement de préparer ou non un contreprojet formulé de rang constitutionnel ou législatif.(113) 4 En cas de refus d’une initiative législative, le Grand Conseil décide immédiatement de préparer ou non un contreprojet formulé de rang constitutionnel ou législatif. (113) 5 Le contreprojet peut, le cas échéant, être approuvé à l’issue du vote sur la prise en considération. (113) 6 L’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 vaut décision de refus de l’initiative sans contreprojet. (113) 7 La décision du Grand Conseil est publiée et ne peut être modifiée ultérieurement. (113)
 
 ##### Art. 122(17) Acceptation <a id="art-122"></a>
 
@@ -902,7 +906,7 @@ Sans contreprojet L’initiative refusée par le Grand Conseil sans contreprojet
 
 ##### Art. 123A(108) Avec contreprojet <a id="art-123a"></a>
 
-1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une commission chargée de préparer un contreprojet formulé. 2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 24 mois après la constatation de l’aboutissement de l’initiative. 3 Le refus du contreprojet ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 2 a pour effet que l’initiative est soumise à la votation populaire sans contreprojet.
+1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une commission chargée de préparer un contreprojet formulé. 2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 24 mois après la constatation de l’aboutissement de l’initiative. 3 En cas d’acceptation d’une initiative constitutionnelle et d’un contreprojet, le Grand Conseil indique par un vote sa préférence. (113) 4 Le refus du contreprojet ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 2 a pour effet que l’initiative est soumise à la votation populaire sans contreprojet.(113)
 
 ### Chapitre VII Projet de loi
 
@@ -938,7 +942,7 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 ##### Art. 134 Troisième débat <a id="art-134"></a>
 
-1 Le troisième débat porte sur le texte résultant du deuxième débat. 2 Il est porté à l’ordre du jour d’une session ultérieure. (47) 3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé immédiatement au troisième débat, sauf décision contraire de l'assemblée.(65) 4 Chaque article ou chaque chapitre est mis séparément en discussion et soumis au vote, puis il est procédé au vote sur l’ensemble.
+1 Le troisième débat porte sur le texte résultant du deuxième débat. 2 Il est porté à l’ordre du jour d’une session ultérieure. (47) 3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé immédiatement au troisième débat, sauf décision contraire de l'assemblée.(65) 4 Chaque article ou chaque chapitre est mis séparément en discussion et soumis au vote, puis il est procédé au vote sur l’ensemble. 5 Le Grand Conseil peut décider de soumettre une loi au corps électoral. Cette décision requiert la majorité des deux tiers des voix exprimées, les abstentions n’étant pas prises en considération, mais au moins à la majorité des membres du Grand Conseil.(113)
 
 ##### Art. 135 Renvoi du vote sur l’ensemble <a id="art-135"></a>
 
@@ -948,7 +952,7 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 ##### Art. 136 Annexe <a id="art-136"></a>
 
-Lorsqu’un projet de loi porte :
+Approbation Lorsqu’un projet de loi porte :
 
 - a) approbation d’un texte annexé, l’assemblée vote séparément sur chacun des articles de ce texte avant de statuer sur l’article approuvant l’annexe; Ratification
 - b) ratification d’un texte annexé, l’assemblée vote exclusivement sur les articles de la loi de ratification.
@@ -981,12 +985,9 @@ Lorsque le Grand Conseil fait préparer un projet de loi par une commission, san
 
 #### Section 4 Clause d’urgence
 
-##### Art. 142 Clause d’urgence <a id="art-142"></a>
+##### Art. 142(113) Clause d’urgence <a id="art-142"></a>
 
-Ne peuvent être munies de la clause d’urgence, c’est-à-dire soustraites au référendum facultatif :
-
-- a) les lois entraînant, pour le canton et pour un même objet, une dépense unique de plus de 125 000 F ou une dépense annuelle de plus de 60 000 F, à l’exception des lois relatives à un emprunt;
-- b) les lois établissant un impôt nouveau ou l’augmentation d’un impôt déjà existant.
+Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être déclarées urgentes par décision du Grand Conseil à la majorité des deux tiers des voix exprimées, les abstentions n’étant pas prises en considération, mais au moins à la majorité de ses membres. Ces lois entrent en vigueur immédiatement.
 
 ### Chapitre VIII Motion
 
@@ -1046,7 +1047,7 @@ Le bureau achemine la résolution adoptée par le Grand Conseil à son destinata
 
 #### Art. 156 Initiative en matière fédérale <a id="art-156"></a>
 
-Compétence 1 Le Grand Conseil exerce au nom du canton et concurremment avec le Conseil d’Etat les droits réservés par l’article 160, alinéa 1, de la constitution fédérale, du 18 avril 1999. (39) Mode 2 Lorsque le Grand Conseil veut faire usage de ce droit, il adopte une résolution. Réserve 3 La voie de la motion est réservée.
+Compétence 1 Le Grand Conseil exerce au nom du canton et concurremment avec le Conseil d’Etat les droits réservés par l’article 160, alinéa 1, de la Constitution fédérale, du 18 avril 1999. (39) Mode 2 Lorsque le Grand Conseil veut faire usage de ce droit, il adopte une résolution. Réserve 3 La voie de la motion est réservée.
 
 #### Chapitre X(105) Postulat
 
@@ -1152,9 +1153,7 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 - g) l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968;
 - h) l'activité de la commission consultative de la diversité biologique.
 
-#### Art. 173A(110) Programme de législature <a id="art-173a"></a>
-
-Dans le délai prescrit par l'article 66, le Conseil d'Etat présente au Grand Conseil le programme de législature prévu par la loi sur l'exercice des compétences du Conseil d'Etat et l'organisation de l'administration, du 16 septembre 1993. En fin de législature, il présente un rapport sur sa réalisation.
+#### Art. 173A(113) <a id="art-173a"></a>
 
 #### Art. 174(65) Procédure applicable à un rapport divers <a id="art-174"></a>
 
@@ -1451,12 +1450,12 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 ##### Art. 203 Composition et mode de désignation <a id="art-203"></a>
 
-1 En application de l’article 77 de la constitution, le Grand Conseil forme dans son sein une commission de grâce. 2 Cette commission comprend 16 membres dont :
+1 En application de l’article 99 de la constitution, le Grand Conseil forme en son sein une commission de grâce. (113) 2 Cette commission comprend 16 membres dont :
 
 - a) un président choisi par le président du Grand Conseil parmi les membres du bureau et qui n’a pas le droit de vote;
 - b) 15 autres membres.(19)
 
-3 A la première séance de la législature, le président tire au sort les membres visés à l’alinéa 2, lettre b, séparément pour chaque groupe, parmi tous les députés non membres du bureau.(19) 4 La commission est renouvelée au mois de novembre de chaque année. Tout membre titulaire sortant de charge est exclu du tirage au sort pour une année, durant la législature. (61) 5 Des membres suppléants sont également tirés au sort pour chaque groupe, en nombre égal à celui des titulaires et d’un suppléant en plus quand un groupe n’a droit qu’à un seul titulaire. 6 Les députés tirés au sort ou désignés ne peuvent refuser ce mandat. (61) 7 Les députés qui exercent une fonction judiciaire au sein d’une juridiction pénale ou qui sont membres de la commission de libération conditionnelle sont exclus du tirage au sort.(61)
+3 A la première séance de la législature, le président tire au sort les membres visés à l’alinéa 2, lettre b, séparément pour chaque groupe, parmi tous les députés non membres du bureau.(19) 4 La commission est renouvelée chaque année après le changement de présidence du Grand Conseil. Tout membre titulaire sortant de charge est exclu du tirage au sort pour une année, durant la législature.(113) 5 Des membres suppléants sont également tirés au sort pour chaque groupe, en nombre égal à celui des titulaires et d’un suppléant en plus quand un groupe n’a droit qu’à un seul titulaire. 6 Les députés tirés au sort ou désignés ne peuvent refuser ce mandat. (61)
 
 ##### Art. 204 Modalités du recours <a id="art-204"></a>
 
@@ -1483,13 +1482,11 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 ##### Art. 208 Décisions de la commission ou du Grand Conseil <a id="art-208"></a>
 
-1 Les décisions du Grand Conseil ou de la commission peuvent comporter, pour chacune des peines :
+Les décisions du Grand Conseil ou de la commission peuvent comporter, pour chacune des peines :
 
 - a) la remise totale ou partielle de l’exécution;
 - b) l’ajournement temporaire de l’exécution;
 - c) la commutation en une peine inférieure.
-
-2 Si la grâce est refusée, l’autorité qui prend cette décision peut décider d’aviser le recourant qu’il lui est loisible de s’adresser à la commission de libération conditionnelle.
 
 ##### Art. 209 Caractère de la décision(83) <a id="art-209"></a>
 
@@ -1931,3 +1928,7 @@ Modifications :
 111\. n.t. : 2/s, 201A/5, 201A/7 13.03.2014 01.06.2014
 
 112\. n. : 107A/4; n.t. : 107A/2 17.04.2015 13.06.2015
+
+113\. n. : 24/2, 24/3, 65A, (d. : 121/3-4 >> 121/6-7) 121/3, 121/4, 121/5, ( d. : 123A/3 >> 123A/4) 123A/3, 134/5; 04.06.2015 29.08.2015 n.t. : 2/g, 66, 96, 106/2, 121/2, 142, 203/1, 203/4; a. : 2/e, 173A, 203/7, 208/2
+
+114\. n. : 106/5, (d. : 107/2-4 >> 107/3-5) 107/2, ( d. : 108/1-2 >> 108/2-3) 108/1; 05.06.2015 29.08.2015 n.t. : 106/2, 107A/1, 109/1, 115
