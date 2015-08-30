@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 87](https://img.shields.io/badge/Actes-87-A3261F)
+![Actes: 86](https://img.shields.io/badge/Actes-86-A3261F)
 
 ## Domaines
 
@@ -59,7 +59,6 @@
 | [439.35](439.35%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20convention%20relative%20%C3%A0%20la%20mobilit%C3%A9%20des%20%C3%A9l%C3%A8ves%20des%20r%C3%A9gions%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant la convention relative à la mobilité des élèves des régions du Pays-d’Enhaut et du Saanenland |  | 2004-08-01 | 2004-08-01 |
 | [439.36](439.36%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20Convention%20intercantonale%20relative%20%C3%A0%20la%20Facult%C3%A9%E2%80%A6.md) | Arrêté du Grand Conseil concernant l’adhésion à la Convention intercantonale relative à la Faculté Vetsuisse des Universités de Berne et de Zurich |  | 2006-09-01 | 2006-09-01 |
 | [439.38](439.38%20Loi%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20%C3%A9coles%20offrant%20des%20formations%20sp%C3%A9cifiques%E2%80%A6.md) | Loi concernant l'adhésion à l'accord intercantonal sur les écoles offrant des formations spécifiques aux élèves surdoués |  | 2008-08-01 | 2013-08-01 |
-| [439.50](439.50%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%E2%80%99Accord%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%E2%80%A6%20%28CCIJ%29.md) | Arrêté du Conseil-exécutif concernant l’Accord entre le canton de Berne et la République et Canton du Jura instituant la Commission culturelle interjurassienne (CCIJ) |  | 2005-12-14 | 2005-12-14 |
 | [439.51](439.51%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20Convention%20entre%20le%20canton%20de%20Berne%E2%80%A6%20%28CIFPAEF%29.md) | Arrêté du Conseil-exécutif concernant l’adhésion à la Convention entre le canton de Berne et la République et Canton du Jura instituant la Commission interjurassienne de la formation professionnelle en agriculture et en économie familiale (CIFPAEF) |  | 2007-01-01 | 2007-01-01 |
 | [439.52](439.52%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20le%20contrat%20entre%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20et%20le%20Canton%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant le contrat entre la République et Canton du Jura et le Canton de Berne concernant le Centre MITIC interjurassien |  | 2007-03-01 | 2007-03-01 |
 | [439.53](439.53%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20l%27introduction%E2%80%A6%20%28ADEL%29.md) | Arrêté du Grand Conseil concernant l'adhésion à l'accord intercantonal sur l'introduction de l'enseignement du français à partir de la 3e et de l'anglais à partir de la 5e année scolaire ainsi que le développement commun de l'enseignement des langues étrangères (ADEL) |  | 2006-08-01 | 2006-08-01 |
