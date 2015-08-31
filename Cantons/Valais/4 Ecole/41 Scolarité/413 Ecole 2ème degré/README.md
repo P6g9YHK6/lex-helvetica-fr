@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -20,5 +20,6 @@
 | [413.112](413.112%20R%C3%A8glement%20concernant%20les%20voyages%20d%27%C3%A9tudes%20pour%20les%20%C3%A9coles%20du%20secondaire%20II%20g%C3%A9n%C3%A9ral%20%28RVE%29.md) | Règlement concernant les voyages d'études pour les écoles du secondaire II général | RVE | 2011-09-01 | 2011-09-01 |
 | [413.114](413.114%20Arr%C3%AAt%C3%A9%20fixant%20les%20finances%20d%27inscription%20aux%20examens%20de%20maturit%C3%A9%20et%20de%20dipl%C3%B4me%20commercial.md) | Arrêté fixant les finances d'inscription aux examens de maturité et de diplôme commercial |  | 1991-07-12 | 1991-07-12 |
 | [413.115](413.115%20R%C3%A8glement%20de%20la%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%20domaine%20sant%C3%A9-sciences%20exp%C3%A9rimentales%20du%20canton%20du%20Valais%20%28RMSSa%29.md) | Règlement de la maturité spécialisée domaine "santé/sciences expérimentales" du canton du Valais | RMSSa | 2015-09-01 | 2015-09-01 |
+| [413.116](413.116%20R%C3%A8glement%20de%20la%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%20domaine%20musique%20et%20th%C3%A9%C3%A2tre%20du%20canton%20du%20Valais%20%28RMSMT%29.md) | Règlement de la maturité spécialisée domaine "musique et théâtre" du canton du Valais | RMSMT | 2015-09-01 | 2015-09-01 |
 | [413.21](413.21%20Accord%20intercantonal%20sur%20la%20reconnaissance%20des%20dipl%C3%B4mes%20de%20fin%20d%E2%80%99%C3%A9tudes.md) | Accord intercantonal sur la reconnaissance des diplômes de fin d’études |  | 1996-06-01 | 1996-06-01 |
 | [413.210](413.210%20Ordonnance%20concernant%20les%20titres%20et%20dipl%C3%B4mes%20pour%20l%27enseignement%20dans%20les%20%C3%A9coles%E2%80%A6%20%28OTES%29.md) | Ordonnance concernant les titres et diplômes pour l'enseignement dans les écoles de l'enseignement secondaire du degré I et du degré II général | OTES | 2008-03-01 | 2008-03-01 |
