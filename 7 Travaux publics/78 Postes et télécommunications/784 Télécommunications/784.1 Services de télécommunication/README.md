@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [784.102.11](784.102.11%20Ordonnance%20de%20l%E2%80%99Office%20f%C3%A9d%C3%A9ral%20de%20la%20communication%20sur%20la%20gestion%20des%20fr%C3%A9quences%20et%20les%20concessions%E2%80%A6.md) | Ordonnance de l’Office fédéral de la communication sur la gestion des fréquences et les concessions de radiocommunication |  | 2007-04-01 | 2015-09-01 ([RO 2015 2771](https://fedlex.data.admin.ch/eli/oc/2015/523)) |
 | [784.104](784.104%20Ordonnance%20sur%20les%20ressources%20d%27adressage%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications%20%28ORAT%29.md) | Ordonnance du 6 octobre 1997 sur les ressources d'adressage dans le domaine des télécommunications (ORAT) | ORAT | 1998-01-01 | 2015-07-01 ([RO 2014 4173](https://fedlex.data.admin.ch/eli/oc/2014/700)) |
 | [784.104.2](784.104.2%20Ordonnance%20sur%20les%20domaines%20Internet%20%28ODI%29.md) | Ordonnance du 5 novembre 2014 sur les domaines Internet (ODI) | ODI | 2015-01-01 | 2015-01-01 ([RO 2014 4179](https://fedlex.data.admin.ch/eli/oc/2014/701)) |
+| [784.104.253](784.104.253%20Ordonnance%20du%20DETEC%20sur%20le%20domaine%20Internet%20%C2%AB.swiss%C2%BB.md) | Ordonnance du DETEC du 11 août 2015 sur le domaine Internet «.swiss» |  | 2015-09-01 | 2015-09-01 ([RO 2015 2797](https://fedlex.data.admin.ch/eli/oc/2015/525)) |
 | [784.106](784.106%20Ordonnance%20sur%20les%20redevances%20et%20%C3%A9moluments%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications%20%28OREDT%29.md) | Ordonnance du 7 décembre 2007 sur les redevances et émoluments dans le domaine des télécommunications (OREDT) | OREDT | 2008-01-01 | 2013-01-01 ([RO 2012 6583](https://fedlex.data.admin.ch/eli/oc/2012/793)) |
 | [784.106.12](784.106.12%20Ordonnance%20du%20DETEC%20sur%20les%20tarifs%20des%20%C3%A9moluments%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications.md) | Ordonnance du DETEC du 7 décembre 2007 sur les tarifs des émoluments dans le domaine des télécommunications |  | 2008-01-01 | 2015-01-01 ([RO 2014 4379](https://fedlex.data.admin.ch/eli/oc/2014/720)) |
 | [784.11](784.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27organisation%20de%20l%27entreprise%20f%C3%A9d%C3%A9rale%20de%20t%C3%A9l%C3%A9communications%20%28Loi%20sur%20l%27entreprise%E2%80%A6.md) | Loi fédérale du 30 avril 1997 sur l'organisation de l'entreprise fédérale de télécommunications (Loi sur l'entreprise de télécommunications, LET) | LET | 1998-01-01 | 2001-01-01 ([RO 1997 2480](https://fedlex.data.admin.ch/eli/oc/1997/2480_2480_2480)) |
