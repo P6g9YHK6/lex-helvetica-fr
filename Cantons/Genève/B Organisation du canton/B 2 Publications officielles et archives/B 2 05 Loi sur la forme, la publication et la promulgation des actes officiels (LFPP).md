@@ -4,7 +4,7 @@ nr: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 short: "LFPP"
 link: "https://www.lexfind.ch/fe/de/tol/31612"
-version_date: "2015-03-21"
+version_date: "2015-09-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -193,7 +193,7 @@ Il est publié un Recueil officiel systématique de la législation genevoise.
 
 ## Art. 19 Contenu <a id="art-19"></a>
 
-1 Le recueil systématique de la législation genevoise contient l’ensemble des textes en vigueur adoptés par le Conseil général, par le Grand Conseil, par le Conseil d’Etat, ou par une autre autorité lorsque la loi le prévoit, à l’exclusion des actes qui concernent :(10) a) une personne privée considérée isolément;
+1 Le recueil systématique de la législation genevoise contient l’ensemble des textes en vigueur adoptés par le corps électoral (13), par le Grand Conseil, par le Conseil d’Etat, ou par une autre autorité lorsque la loi le prévoit, à l’exclusion des actes qui concernent :(10) a) une personne privée considérée isolément;
 
 - b) un événement considéré isolément;
 - c) une chose ou un lieu considérés isolément;
@@ -251,3 +251,4 @@ n.t. : 5, 8/4, 11, 12
 
 | 12. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/1) | 21.03.2015 | 21.03.2015 |
 |---|---|---|
+| 13. n.t. : rectification selon 7C/1, B 2 05 (19/1 phr. 1) | 01.09.2015 | 01.09.2015 |
