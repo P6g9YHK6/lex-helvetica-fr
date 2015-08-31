@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [721.3.21](721.3.21%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20du%20Lap%C3%A9%2C%20sur%20le%20territoire%20de%20la%20commune%20de%20Charmey.md) | Ordonnance concernant la réserve forestière du Lapé, sur le territoire de la commune de Charmey |  | 2010-05-26 | 2010-05-26 ([FR 2010_063](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/317/pdf_file)) |
 | [721.3.22](721.3.22%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Les%20Preises%E2%80%93Le%20Barlattey%E2%80%93Goille-au-Cerf%E2%80%A6.md) | Ordonnance concernant la réserve forestière Les Preises–Le Barlattey–Goille-au-Cerf, sur le territoire de la commune de Châtel-Saint-Denis |  | 2010-12-21 | 2010-12-21 ([FR 2010_157](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1163/pdf_file)) |
 | [721.3.23](721.3.23%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Les%20Marais-de-Courtes-Poses%2C%20sur%20le%20territoire%E2%80%A6.md) | Ordonnance concernant la réserve forestière Les Marais-de-Courtes-Poses, sur le territoire de la commune de Vuissens |  | 2013-02-19 | 2013-02-19 ([FR 2013_009](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3633/pdf_file)) |
+| [721.3.24](721.3.24%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Petite-Sarine%2C%20sur%20le%20territoire%20des%20communes%E2%80%A6.md) | Ordonnance concernant la réserve forestière Petite-Sarine, sur le territoire des communes d'Arconciel, de Rossens et de Treyvaux |  | 2015-09-01 | 2015-09-01 ([FR 2015_079](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4291/pdf_file)) |
