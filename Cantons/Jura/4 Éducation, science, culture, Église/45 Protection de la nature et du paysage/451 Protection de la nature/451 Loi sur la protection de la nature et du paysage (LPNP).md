@@ -4,7 +4,7 @@ nr: "451"
 title: "Loi sur la protection de la nature et du paysage"
 short: "LPNP"
 link: "https://www.lexfind.ch/fe/de/tol/9628"
-version_date: "2010-09-01"
+version_date: "2015-09-01"
 type: "Loi"
 in_force_since: "2010-09-01"
 source_format: "pdf"
@@ -24,9 +24,9 @@ vu l’article 45, alinéas 2 et 3, de la Constitution cantonale[^loi-3],
 
 arrête :
 
-[^loi-1]: RS 451
-[^loi-2]: RS 451.1
-[^loi-3]: RSJU 101
+[^loi-1]: er septembre 2010
+[^loi-2]: RS 451.1 
+[^loi-3]: RSJU 101 
 
 ## Chapitre premier : Dispositions générales
 
@@ -59,7 +59,9 @@ présente loi.
 
 de la loi fédérale sur la protection de la nature et du paysage.
 
-<sup>2</sup> La protection des paysages bâtis, la conservation des monuments historiques, l'archéologie et la surveillance des fouilles paléontologiques font l'objet d'une réglementation spécifique.
+<sup>2</sup> La protection des paysages bâtis, la conservation des monuments historiques, l'archéologie et la paléontologie, ainsi que les fouilles qui y sont liées, et la protection des sites fossilifères font l'objet de réglementations spécifiques.[^art_3-1]
+
+[^art_3-1]: Nouvelle teneur selon l'article 37 de la loi du 27 mai 2015 sur la protection du patrimoine archéologique et paléontologique (LPPAP), en vigueur depuis le 1er septembre 2015 (RSJU 445.4) 
 
 ### Terminologie
 
@@ -122,9 +124,11 @@ espaces vitaux fonctionnels nécessaires à la pérennité des espèces de la fl
 
 <sup>3</sup> Les biotopes et leurs biocénoses forment des écosystèmes tels que les prairies et pâturages secs, les tourbières, les prairies humides et les marais, les étangs et les mares, les cours d’eau, la végétation des rives, les zones alluviales, les gravières et sablières, les falaises et les éboulis.
 
-<sup>4</sup> Les géotopes sont des portions de la géosphère délimitées dans l’espace et d’une importance géologique, géomorphologique ou géoécologique particulière. Il s’agit, entre autres, des formations karstiques telles que lapiés, rus, vallées sèches, emposieux, gouffres et grottes, sources et résurgences, terrasses alluviales, concrétions et tuffières et sites fossilifères.
+<sup>4</sup> Les géotopes sont des portions de la géosphère délimitées dans l’espace et d’une importance géologique, géomorphologique ou géoécologique particulière. Il s’agit, entre autres, des formations karstiques telles que lapiés, rus, vallées sèches, emposieux, gouffres et grottes, sources et résurgences, terrasses alluviales, concrétions et tuffières.[^art_8-1]
 
 <sup>5</sup> Les paysages naturels caractéristiques sont des entités, relativement bien préservées, représentatives des différentes régions du canton telles que pâturages boisés, cluses, zones bocagères, sites marécageux et vergers à hautes tiges.
+
+[^art_8-1]: Nouvelle teneur selon l'article 37 de la loi du 27 mai 2015 sur la protection du patrimoine archéologique et paléontologique (LPPAP), en vigueur depuis le 1er septembre 2015 (RSJU 445.4) 
 
 ### Réserves naturelles
 
@@ -186,7 +190,7 @@ procédure définie aux articles 15 à 20.
 
 suisse[^art_14-1], le Gouvernement, de même que les communes, peuvent créer, par voie d’arrêté, des réserves naturelles.
 
-[^art_14-1]: RSJU 211.1
+[^art_14-1]: RSJU 211.1 
 
 ### Protection par voie d'arrêté du Gouvernement a) Consultation
 
@@ -229,7 +233,7 @@ simultanément sur les oppositions.
 
 de la Cour administrative du Tribunal cantonal conformément au Code de procédure administrative[^art_20-1].
 
-[^art_20-1]: RSJU 175.1
+[^art_20-1]: RSJU 175.1 
 
 ### Protection par voie d'arrêté communal
 
@@ -255,7 +259,7 @@ de protection fixées par voie d'arrêté sont, en général, mentionnées au Re
 
 <sup>1</sup> Si une intervention met en danger un objet digne de protection,
 
-[^art_23-1]: RSJU 711
+[^art_23-1]: RSJU 711 
 
 ### Mesures conservatoires
 
@@ -522,7 +526,7 @@ la compensation écologique sous forme de plantations ou par la création de nou
 
 <sup>3</sup> L’Office de l'environnement et le Service de l’économie rurale édictent les directives nécessaires.
 
-[^art_55-1]: RS 910.14
+[^art_55-1]: RS 910.14 
 
 ### Espèces prioritaires
 
@@ -641,7 +645,7 @@ présente loi, le Département lui impartit un délai convenable pour qu’elle 
 
 Sauf dispositions contraires, les décisions prises en application de la présente loi peuvent faire l’objet d’une opposition et d’un recours conformément au Code de procédure administrative[^art_69-1].
 
-[^art_69-1]: RSJU 175.1
+[^art_69-1]: RSJU 175.1 
 
 ## Chapitre IX : Dispositions pénales
 
@@ -658,8 +662,8 @@ a) endommage ou détruit un objet protégé;
 
 <sup>3</sup> Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif[^art_70-2] sont applicables. Les personnes morales ou les entreprises répondent solidairement des amendes et frais mis à charge lors d'infractions commises dans le cadre de leur gestion.
 
-[^art_70-1]: RS 451
-[^art_70-2]: RS 313.0
+[^art_70-1]: er septembre 2010
+[^art_70-2]: RS 313.0 
 
 ### Communication
 
@@ -689,6 +693,6 @@ AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA
 
 Le président : Michel Juillard Le secrétaire : Jean-Baptiste Maître
 
-[^art_74-1]: 1er septembre 2010
+[^art_74-1]: 
 
 L'article 22 a été approuvé par le Département fédéral de justice et police le
