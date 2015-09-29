@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [152.551.002](152.551.002%20Arr%C3%AAt%C3%A9%20sur%20l%27encouragement%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20du%20logement%20au%20moyen%20des%20prestations%20de%20pr%C3%A9voyance%E2%80%A6%20%28AEPL%29.md) | Arrêté sur l'encouragement à la propriété du logement au moyen des prestations de prévoyance de la Caisse de pensions de l'Etat de Neuchâtel | AEPL | 1996-01-01 | 2013-08-01 |
 | [152.551.1](152.551.1%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20concernant%20la%20Caisse%20de%20pensions%20de%20l%27Etat%20de%20Neuch%C3%A2tel%20%28ALCP%29.md) | Arrêté d'exécution de la loi concernant la Caisse de pensions de l'Etat de Neuchâtel | ALCP | 2003-01-01 | 2006-05-24 |
 | [152.551.10](152.551.10%20Arr%C3%AAt%C3%A9%20fixant%20les%20conditions%20de%20pr%C3%A9voyance%20du%20r%C3%A9gime%20minimal%20LPP%20de%20la%20Caisse%20de%20pensions%20de%20l%27Etat%E2%80%A6.md) | Arrêté fixant les conditions de prévoyance du régime minimal LPP de la Caisse de pensions de l'Etat de Neuchâtel |  | 1991-01-01 | 2006-05-24 |
+| [152.551.11](152.551.11%20R%C3%A8glement%20d%27organisation%20et%20de%20fonctionnement%20de%20la%20commission%20th%C3%A9matique%20Pr%C3%A9voyance%20professionnelle%E2%80%A6.md) | Règlement d'organisation et de fonctionnement de la commission thématique Prévoyance professionnelle de la fonction publique |  | 2015-09-30 | 2015-09-30 |
 | [152.551.21](152.551.21%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20de%20libre%20passage%20pass%C3%A9e%20par%20la%20Caisse%20de%20pensions%20de%20l%27Etat%E2%80%A6.md) | Arrêté approuvant la convention de libre passage passée par la Caisse de pensions de l'Etat et la Caisse de retraite et de prévoyance en faveur du personnel du Centre électronique horloger S.A. |  | 1967-03-17 | 1967-03-17 |
 | [152.551.22](152.551.22%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20multilat%C3%A9rale%20de%20libre%20passage%20%C3%A0%20laquelle%20a%20adh%C3%A9r%C3%A9%20la%20Caisse%E2%80%A6.md) | Arrêté approuvant la convention multilatérale de libre passage à laquelle a adhéré la Caisse de pensions de l'Etat |  | 1971-01-05 | 1971-01-05 |
 | [152.551.23](152.551.23%20Arr%C3%AAt%C3%A9%20approuvant%20le%20r%C3%A8glement%20d%27application%20de%20la%20convention%20de%20libre%20passage%20multilat%C3%A9rale%E2%80%A6.md) | Arrêté approuvant le règlement d'application de la convention de libre passage multilatérale entre caisses de pensions du secteur public |  | 1975-12-05 | 1975-12-05 |
