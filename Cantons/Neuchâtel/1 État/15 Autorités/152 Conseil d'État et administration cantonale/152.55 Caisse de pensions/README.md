@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -17,4 +17,3 @@
 | [152.551.22](152.551.22%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20multilat%C3%A9rale%20de%20libre%20passage%20%C3%A0%20laquelle%20a%20adh%C3%A9r%C3%A9%20la%20Caisse%E2%80%A6.md) | Arrêté approuvant la convention multilatérale de libre passage à laquelle a adhéré la Caisse de pensions de l'Etat |  | 1971-01-05 | 1971-01-05 |
 | [152.551.23](152.551.23%20Arr%C3%AAt%C3%A9%20approuvant%20le%20r%C3%A8glement%20d%27application%20de%20la%20convention%20de%20libre%20passage%20multilat%C3%A9rale%E2%80%A6.md) | Arrêté approuvant le règlement d'application de la convention de libre passage multilatérale entre caisses de pensions du secteur public |  | 1975-12-05 | 1975-12-05 |
 | [152.555.1](152.555.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20%C3%A0%20la%20retraite%20d%27office%20des%20directeurs%20et%20des%20membres%20du%20personnel%E2%80%A6.md) | Arrêté concernant la mise à la retraite d'office des directeurs et des membres du personnel enseignant des établissements d'enseignement public |  | 1993-12-13 | 1993-12-13 |
-| [152.556](152.556%20D%C3%A9cret%20portant%20augmentation%20de%20la%20pension%20et%20de%20l%27allocation%20de%20rench%C3%A9rissement%20vers%C3%A9es%20%C3%A0%20certains%E2%80%A6.md) | Décret portant augmentation de la pension et de l'allocation de renchérissement versées à certains anciens titulaires de fonctions publiques ou à leurs survivants par l'Etat, par un établissement de l'Etat ou par la Caisse de pensions de l'Etat de Neuchâtel |  | 1983-08-31 | 1983-08-31 |
