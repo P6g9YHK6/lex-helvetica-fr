@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -24,6 +24,5 @@
 | [410.111.4](410.111.4%20Directives%20concernant%20les%20classes%20de%20soutien%20du%20degr%C3%A9%20secondaire.md) | Directives concernant les classes de soutien du degré secondaire |  | 2003-08-01 | 2015-01-01 |
 | [410.112](410.112%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20des%20coordinateurs%20et%20des%20charg%C3%A9s%20de%20mission%20engag%C3%A9s%20par%20le%20D%C3%A9partement%E2%80%A6.md) | Arrêté fixant le statut des coordinateurs et des chargés de mission engagés par le Département de l'Education |  | 2001-08-01 | 2006-08-01 |
 | [410.113](410.113%20Ordonnance%20fixant%20les%20conditions%20cadres%20pour%20les%20transports%20scolaires.md) | Ordonnance fixant les conditions cadres pour les transports scolaires |  | 2007-01-01 | 2008-01-01 |
-| [410.12](410.12%20Loi%20sur%20l%E2%80%99%C3%A9cole%20obligatoire.md) | Loi sur l’école obligatoire |  | 2015-01-01 | 2015-01-01 |
 | [410.16](410.16%20D%C3%A9cret%20fixant%20la%20r%C3%A9partition%20des%20d%C3%A9penses%20scolaires%20entre%20les%20communes.md) | Décret fixant la répartition des dépenses scolaires entre les communes |  | 2005-01-01 | 2015-01-01 |
 | [410.164](410.164%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20de%20repas%20susceptibles%20d%27%C3%AAtre%20vers%C3%A9es%20aux%20parents%20d%27%C3%A9l%C3%A8ves%20des%20%C3%A9coles%E2%80%A6.md) | Arrêté fixant les indemnités de repas susceptibles d'être versées aux parents d'élèves des écoles primaires et secondaires |  | 1994-10-24 | 1994-10-24 |
