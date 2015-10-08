@@ -24,4 +24,4 @@
 | [613.100](613.100%20Ordonnance%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20intercommunale%20%28OPFI%29.md) | Ordonnance sur la péréquation financière intercommunale | OPFI | 2005-07-01 | 2012-01-01 |
 | [614.100](614.100%20R%C3%A8glement%20concernant%20l%27Inspection%20cantonale%20des%20finances%20%28RICF%29.md) | Règlement concernant l'Inspection cantonale des finances | RICF | 1995-09-29 | 1995-09-29 |
 | [616.1](616.1%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1996-05-01 | 2011-01-01 |
-| [616.100](616.100%20Ordonnance%20sur%20les%20subventions.md) | Ordonnance sur les subventions |  | 1996-05-01 | 1996-05-01 |
+| [616.100](616.100%20Ordonnance%20sur%20les%20subventions.md) | Ordonnance sur les subventions |  | 1996-05-01 | 2015-10-09 |
