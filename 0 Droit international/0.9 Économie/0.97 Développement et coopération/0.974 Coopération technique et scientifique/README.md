@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
+![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
 
 ## Domaines
 
@@ -54,6 +54,7 @@
 | [0.974.256.5](0.974.256.5%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Moldova%20concernant%20l%27aide%20humanitaire%E2%80%A6%20%282001%29.md) | Accord du 20 septembre 2001 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République de Moldova concernant l'aide humanitaire et la coopération technique |  | 2002-01-30 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.974.257.2](0.974.257.2%20Accord%20avec%20le%20Gouvernement%20de%20la%20Mongolie%20concernant%20l%27aide%20humanitaire%20et%20la%20coop%C3%A9ration%E2%80%A6%20%282006%29.md) | Accord du 16 mai 2006 entre le Gouvernement de la Confédération suisse et le Gouvernement de la Mongolie concernant l'aide humanitaire et la coopération technique |  | 2006-11-10 | 2006-11-10 ([RO 2007 457](https://fedlex.data.admin.ch/eli/oc/2007/93)) |
 | [0.974.257.32](0.974.257.32%20%C3%89change%20de%20notes%20confirmant%20la%20validit%C3%A9%20avec%20le%20Mont%C3%A9n%C3%A9gro%20de%20l%27accord%20avec%20la%20R%C3%A9publique%E2%80%A6%20%282007%29.md) | Échange de notes des 29 juin/10 juillet 2007 confirmant la validité entre la Suisse et le Monténégro de l'accord du 21 février 2003 entre la Confédération suisse et la République fédérale de Yougoslavie concernant la coopération technique et financière |  | 2007-07-10 | 2007-07-10 ([RO 2008 1757](https://fedlex.data.admin.ch/eli/oc/2008/259)) |
+| [0.974.257.5](0.974.257.5%20Accord-cadre%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20l%27Union%20du%20Myanmar%20concernant%E2%80%A6%20%282015%29.md) | Accord-cadre du 2 juin 2015 entre le Conseil fédéral suisse et le Gouvernement de la République de l'Union du Myanmar concernant la coopération technique et financière et l'aide humanitaire |  | 2015-10-20 | 2015-10-20 ([RO 2015 4865](https://fedlex.data.admin.ch/eli/oc/2015/794)) |
 | [0.974.258.1](0.974.258.1%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20le%20Gouvernement%20royal%20du%20N%C3%A9pal%20%281972%29.md) | Accord de coopération technique du 18 août 1972 entre le Conseil fédéral suisse et le Gouvernement royal du Népal |  | 1973-03-06 | 1973-03-06 ([RO 1973 887](https://fedlex.data.admin.ch/eli/oc/1973/887_887_888)) |
 | [0.974.258.5](0.974.258.5%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Nicaragua%20%281994%29.md) | Accord du 12 avril 1994 entre le Conseil fédéral suisse et le Gouvernement de la République du Nicaragua |  | 1994-04-12 | 1994-04-12 ([RO 2002 3558](https://fedlex.data.admin.ch/eli/oc/2002/533)) |
 | [0.974.258.92](0.974.258.92%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20du%20Niger%20%281978%29.md) | Accord de coopération technique du 7 août 1978 entre la Confédération suisse et la République du Niger |  | 1978-08-07 | 1978-08-07 ([RO 1978 1573](https://fedlex.data.admin.ch/eli/oc/1978/1573_1573_1573)) |
