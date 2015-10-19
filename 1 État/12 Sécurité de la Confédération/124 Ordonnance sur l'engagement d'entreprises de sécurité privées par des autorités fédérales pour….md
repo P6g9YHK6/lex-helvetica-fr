@@ -3,19 +3,19 @@ sr: "124"
 title: "Ordonnance du 24 juin 2015 sur l'engagement d'entreprises de sécurité privées par des autorités fédérales pour l'exécution de tâches en matière de protection (Ordonnance sur l'engagement d'entreprises de sécurité, OESS)"
 short: "OESS"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/435"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2015/435/20150901/fr"
-version_date: "2015-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2015/435/20151020/fr"
+version_date: "2015-10-20"
 type: "Ordonnance du Conseil fédéral"
 adopted: "2015-06-24"
 in_force_since: "2015-09-01"
-source_format: "doc"
+source_format: "xml"
 ---
 
 # Ordonnance sur l’engagement d’entreprises de sécurité privées par des autorités fédérales pour l’exécution de tâches en matière de protection
 
 (Ordonnance sur l’engagement d’entreprises de sécurité, OESS)
 
-du 24 juin 2015 (Etat le 1er septembre 2015)
+du 24 juin 2015 (Etat le 20 octobre 2015)
 
 Le Conseil fédéral suisse,
 
@@ -23,7 +23,7 @@ vu l’art. 182, al. 2, de la Constitution[^preamble-1],
 
 arrête:
 
-[^preamble-1]: RS 101
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/4715)
 
 ## Section 1 Dispositions générales
 
@@ -31,10 +31,10 @@ arrête:
 
 <sup>1</sup> La présente ordonnance s’applique à toute autorité fédérale (autorité contractante) qui engage une entreprise de sécurité privée (entreprise) pour l’exécution en Suisse ou à l’étranger de tâches en matière de protection.
 
-<sup>2</sup> Sont réservées les dispositions de la loi fédérale du 27 septembre 2013 sur les prestations de sécurité privées fournies à l’étranger[^art_1champ-1] lorsque l’autorité contractante engage une entreprise pour l’exécution d’une tâche en matière de protection dans un environnement complexe au sens de l’art. 1, al. 1, de l’ordonnance du 24 juin 2015 sur les prestations de sécurité privées fournies à l’étranger[^art_1champ-2].
+<sup>2</sup> Sont réservées les dispositions de la loi fédérale du 27 septembre 2013 sur les prestations de sécurité privées fournies à l’étranger[^art_1-1] lorsque l’autorité contractante engage une entreprise pour l’exécution d’une tâche en matière de protection dans un environnement complexe au sens de l’art. 1, al. 1, de l’ordonnance du 24 juin 2015 sur les prestations de sécurité privées fournies à l’étranger[^art_1-2].
 
-[^art_1champ-1]: RS 935.41
-[^art_1champ-2]: RS 935.411
+[^art_1-1]: [RS **935.41**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11102)
+[^art_1-2]: [RS **935.411**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11103)
 
 ### Art. 2 Base légale <a id="art-2"></a>
 
@@ -53,11 +53,12 @@ L’autorité contractante peut déléguer à une entreprise l’exécution d’
 <sup>1</sup> Avant d’engager une entreprise, l’autorité contractante s’assure que cette dernière remplit les exigences suivantes:
 
 - a. elle offre les garanties nécessaires en matière de recrutement, de formation et de surveillance du personnel;
-- b. sa réputation et une conduite irréprochable des affaires sont attestées, notamment par:
+  sa réputation et une conduite irréprochable des affaires sont attestées, notamment par:
   - 1. la mise en œuvre d’un code de conduite,
   - 2. une expérience sur le terrain,
   - 3. des références, ou
   - 4. une affiliation à une association professionnelle;
+- b.
 - c. elle est solvable;
 - d. elle dispose d’un mécanisme de contrôle interne adéquat qui garantit que son personnel respecte les normes de comportement et est sanctionné par des mesures disciplinaires en cas de manquement;
 - e. elle est autorisée à exercer une activité dans le domaine de la sécurité privée conformément à la législation applicable;
@@ -68,9 +69,9 @@ L’autorité contractante peut déléguer à une entreprise l’exécution d’
 - a. la conclusion d’une telle assurance implique des coûts disproportionnés pour l’entreprise;
 - b. le risque pour la Confédération d’engager sa responsabilité et le montant d’éventuels dommages-intérêts à verser sont considérés comme faibles.
 
-<sup>3</sup> L’al. 1 ne s’applique pas lorsque la surveillance ou la garde d’ouvrages militaires est assurée par des personnes engagées à cet effet par contrat conformément à l’art. 6, al. 2, let. b, de l’ordonnance du 2 mai 1990 sur les ouvrages[^art_4exigences-1].
+<sup>3</sup> L’al. 1 ne s’applique pas lorsque la surveillance ou la garde d’ouvrages militaires est assurée par des personnes engagées à cet effet par contrat conformément à l’art. 6, al. 2, let. b, de l’ordonnance du 2 mai 1990 sur les ouvrages[^art_4-1].
 
-[^art_4exigences-1]: RS 510.518.1
+[^art_4-1]: [RS **510.518.1**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/7326)
 
 ### Art. 5 Formation du personnel <a id="art-5"></a>
 
@@ -113,23 +114,23 @@ L’autorité contractante s’assure que le personnel est identifiable dans l�
 
 ### Art. 9 Usage de la contrainte et de mesures policières en Suisse <a id="art-9"></a>
 
-<sup>1</sup> L’autorité contractante peut prévoir dans le contrat la possibilité pour le personnel de faire usage de la contrainte et de mesures policières au sens de la loi du 20 mars 2008 sur l’usage de la contrainte (LUsC)[^art_9usage-1] pour exécuter la tâche en matière de protection, si une base légale le prévoit.
+<sup>1</sup> L’autorité contractante peut prévoir dans le contrat la possibilité pour le personnel de faire usage de la contrainte et de mesures policières au sens de la loi du 20 mars 2008 sur l’usage de la contrainte (LUsC)[^art_9-1] pour exécuter la tâche en matière de protection, si une base légale le prévoit.
 
 <sup>2</sup> Elle s’assure que le personnel a reçu la formation nécessaire.
 
 <sup>3</sup> L’usage de la contrainte et des mesures policières est régi par les dispositions de la LUsC.
 
-[^art_9usage-1]: RS 364
+[^art_9-1]: [RS **364**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6323)
 
 ### Art. 10 Usage de la contrainte et de mesures policières à l’étranger <a id="art-10"></a>
 
-<sup>1</sup> Lorsque la tâche en matière de protection ne peut être exécutée autrement, le Conseil fédéral peut exceptionnellement autoriser l’usage de la contrainte et de mesures policières au sens de la LUsC[^art_10usage-1], même en dehors d’une situation de légitime défense ou d’état de nécessité et si une base légale le prévoit.
+<sup>1</sup> Lorsque la tâche en matière de protection ne peut être exécutée autrement, le Conseil fédéral peut exceptionnellement autoriser l’usage de la contrainte et de mesures policières au sens de la LUsC[^art_10-1], même en dehors d’une situation de légitime défense ou d’état de nécessité et si une base légale le prévoit.
 
 <sup>2</sup> Il s’assure que le personnel a reçu la formation nécessaire.
 
 <sup>3</sup> La législation applicable au lieu d’exécution est réservée.
 
-[^art_10usage-1]: RS 364
+[^art_10-1]: [RS **364**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/6323)
 
 ### Art. 11 Contenu du contrat <a id="art-11"></a>
 
@@ -153,31 +154,34 @@ L’autorité contractante s’assure que le personnel est identifiable dans l�
 
 <sup>1</sup> Pour les contrats exécutés en Suisse, le Département fédéral de justice et police établit un contrat-type. Celui-ci est accessible en ligne.
 
-<sup>2</sup> Pour les contrats exécutés à l’étranger, le DFAE établit un contrat-type conformément à l’art. 15 de l’ordonnance du 24 juin 2015 sur les prestations de sécurité privées fournies à l’étranger[^art_12contrat-1].
+<sup>2</sup> Pour les contrats exécutés à l’étranger, le DFAE établit un contrat-type conformément à l’art. 15 de l’ordonnance du 24 juin 2015 sur les prestations de sécurité privées fournies à l’étranger[^art_12-1].
 
-[^art_12contrat-1]: RS 935.411
+[^art_12-1]: [RS **935.411**](https://fedlex.data.admin.ch/vocabulary/legal-taxonomy/11103)
 
 ### Art. 13 Communication <a id="art-13"></a>
 
-<sup>1</sup> L’autorité contractante remet au préposé à la sécurité de son département une copie du contrat conclu avec l’entreprise et l’informe, le cas échéant, des problèmes liés à l’exécution du contrat en Suisse.
+<sup>1</sup> L’autorité contractante remet au préposé à la sécurité de son département une copie du contrat conclu avec l’entreprise et l’informe, le cas échéant, des problèmes liés à l’exécution du contrat en Suisse.[^art_13-1]
 
-<sup>2</sup> Elle remet au DFAE et au préposé à la sécurité de son département une copie du contrat conclu avec l’entreprise et les informe, le cas échéant, des problèmes liés à l’exécution du contrat à l’étranger.
+<sup>2</sup> L’autorité contractante remet au DFAE et au préposé à la sécurité de son département une copie du contrat conclu avec l’entreprise et les informe, le cas échéant, des problèmes liés à l’exécution du contrat à l’étranger.[^art_13-2]
+
+[^art_13-1]: Erratum du 20 oct. 2015, ne concerne que le texte allemand ([RO **2015** 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)).
+[^art_13-2]: Erratum du 20 oct. 2015 ([RO **2015** 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)).
 
 ## Section 3 Dispositions finales
 
 ### Art. 14 Abrogation et modification d’autres actes <a id="art-14"></a>
 
-<sup>1</sup> L’ordonnance du 31 octobre 2007 sur l’engagement d’entreprises de sécurité[^art_14abrogation-1] est abrogée.
+<sup>1</sup> L’ordonnance du 31 octobre 2007 sur l’engagement d’entreprises de sécurité[^art_14-1] est abrogée.
 
-<sup>2</sup> …[^art_14abrogation-2]
+<sup>2</sup> …[^art_14-2]
 
-[^art_14abrogation-1]: [RO 2007 5225]
-[^art_14abrogation-2]: La mod. peut être consultée au RO 2015 2333.
+[^art_14-1]: [[RO **2007** 5225](https://fedlex.data.admin.ch/eli/oc/2007/739)]
+[^art_14-2]: La mod. peut être consultée au [RO **2015** 2333](https://fedlex.data.admin.ch/eli/oc/2015/435).
 
 ### Art. 15 Disposition transitoire <a id="art-15"></a>
 
-L’autorité contractante adapte d’ici au 1er septembre 2018 les contrats en cours qui ne remplissent pas les exigences de la présente ordonnance.
+L’autorité contractante adapte d’ici au 1<sup>er</sup> septembre 2018 les contrats en cours qui ne remplissent pas les exigences de la présente ordonnance.
 
 ### Art. 16 Entrée en vigueur <a id="art-16"></a>
 
-La présente ordonnance entre en vigueur le 1er septembre 2015.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2015.
