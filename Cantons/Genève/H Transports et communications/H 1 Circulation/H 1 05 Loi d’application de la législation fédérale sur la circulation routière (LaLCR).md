@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2015-08-01"
+version_date: "2015-10-31"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -112,9 +112,9 @@ Les véhicules de transport sanitaire (ambulances) d’une entreprise privée ou
 
 ## Chapitre III Conducteurs et véhicules
 
-### Art. 9(17) Compétence <a id="art-9"></a>
+### Art. 9(29) Compétence <a id="art-9"></a>
 
-Le département de la sécurité et de l’économie (26) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre autorité.
+Le département auquel est rattachée la direction générale des véhicules prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre autorité.
 
 ### Art. 9A(8) Obligation de renseigner <a id="art-9a"></a>
 
@@ -245,3 +245,4 @@ Modifications et commentaire :
 | 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 5/2, 9, 12/5, 13, 17) | 15.02.2014 | 15.02.2014 |
 | 27. n. : section 3 du chap. V, 16A, 16B | 05.12.2014 | 07.02.2015 |
 | 28. n. : 8B, 8C, 8D | 16.04.2015 | 01.08.2015 |
+| 29. n.t. : 9 | 27.08.2015 | 31.10.2015 |
