@@ -4,7 +4,7 @@ nr: "C 1 15"
 title: "Accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 short: "AIRD"
 link: "https://www.lexfind.ch/fe/de/tol/31558"
-version_date: "2015-05-01"
+version_date: "2015-11-01"
 type: "Concordat"
 in_force_since: "1997-04-01"
 source_format: "pdf"
@@ -22,7 +22,7 @@ du 18 février 1993
 
 ### Art. 1 But <a id="art-1"></a>
 
-1 L'accord règle la reconnaissance des diplômes cantonaux de fin d'études, ainsi que la tenue d’une liste des enseignants auxquels a été retiré le droit d’enseigner et celle d’un registre des professionnels de la santé. 2 Il règle également, en application du droit national et international, la reconnaissance des diplômes de fin d’études étrangers. 3 Il favorise le libre accès aux cycles de formation supérieure et à l'exercice de la profession. Il contribue à assurer des formations de qualité dans toute la Suisse. 4 Il sert de base aux conventions passées entre la Confédération et les cantons, telles que stipulées à l’article 16, alinéa 2, de la loi fédérale sur les hautes écoles spécialisées.
+1 L'accord règle la reconnaissance des diplômes cantonaux de fin d'études, ainsi que la tenue d’une liste des enseignants auxquels a été retiré le droit d’enseigner et celle d’un registre des professionnels de la santé. 2 Il règle également, en application du droit national et international, la reconnaissance des diplômes de fin d’étudesétrangers. 3 Il favorise le libre accès aux cycles de formation supérieure et à l'exercice de la profession. Il contribue à assurer des formations de qualité dans toute la Suisse. 4 Il sert de base aux conventions passées entre la Confédération et les cantons, telles que stipulées à l’article 16, alinéa 2, de la loi fédérale sur les hautes écoles spécialisées.
 
 ### Art. 2 Champ d'application <a id="art-2"></a>
 
@@ -108,11 +108,11 @@ Quiconque porte un titre protégé au sens de l'article 8, alinéa 4, du présen
 
 1 Le comité de la conférence des directeurs de l’instruction publique décide de l’entrée en vigueur de l’accord lorsque 17 cantons au moins ont fait acte d’adhésion et après que l’accord a été approuvé par la Confédération. Modifications du 16 juin 2005 2 Le comité de la Conférence suisse des directeurs cantonaux de l'instruction publique décide l'entrée en vigueur du nouvel accord lorsque tous les cantons signataires de l’accord de 1993 l’ont approuvé. Le nouvel accord est porté à la connaissance de la Confédération.
 
-## Annexe(e)
+## Annexe(f)
 
 Annexe conformément à l’article 12ter, alinéa 1
 
-– ostéopathe diplômé(e) CDS – logopédiste diplômé(e) CDIP – Bachelor of Science HES en nutrition et diététique – Bachelor/Master of Science HES en ergothérapie – Bachelor of Science HES en sage-femme – Bachelor/Master of Science HES en physiothérapie – Bachelor/Master of Science HES en soins infirmiers / Master of Science in Nursing* – Bachelor of Science HES en optométrie – opticienne et opticien diplômé(e) – spécialiste en activation ES – technicienne et technicien en analyses biomédicales ES – hygiéniste dentaire ES – droguiste ES – technicienne et technicien en radiologie médicale ES / Bachelor of Science HES-SO en technique en radiologie médicale** – technicienne et technicien en salle d’opération ES – orthoptiste ES – infirmière et infirmier ES – podologue ES – ambulancière et ambulancier ES – opticienne et opticien CFC avec autorisation cantonale d'exercer – masseuse et masseur médical (brevet fédéral)
+– ostéopathe diplômé(e) CDS – logopédiste diplômé(e) CDIP – Bachelor of Science HES en nutrition et diététique – Bachelor/Master of Science HES en ergothérapie – Bachelor of Science HES en sage-femme – Bachelor/Master of Science HES en physiothérapie – Bachelor/Master of Science HES en soins infirmiers / Master of Science in Nursing* – Bachelor of Science HES en optométrie – opticienne et opticien diplômé(e) – naturopathe avec diplôme fédéral – spécialiste en activation ES – technicienne et technicien en analyses biomédicales ES – hygiéniste dentaire ES – droguiste ES – technicienne et technicien en radiologie médicale ES / Bachelor of Science HES-SO en technique en radiologie médicale** – technicienne et technicien en salle d’opération ES – orthoptiste ES – infirmière et infirmier ES – podologue ES – ambulancière et ambulancier ES – opticienne et opticien CFC avec autorisation cantonale d’exercer – podologue CFC avec autorisation cantonale d’exercer – masseuse et masseur médical (brevet fédéral)
 
 \* Institut des sciences infirmières de la Faculté de médecine de l'Université de Bâle. ** Filière d'études autorisée jusqu’au début du semestre d'hiver 2014/2015, actuellement offerte exclusivement par la Haute école spécialisée de Suisse occidentale (HES-SO).
 
@@ -136,6 +136,7 @@ de l’instruction publique, le 16 juin 2005
 |---|---|---|
 | d. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé | 26.06.2014 | 01.09.2014 |
 | e. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé | 09.04.2015 | 01.05.2015 |
+| f. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé | 22.10.2015 | 01.11.2015 |
 | 1.  Neuchâtel | 12.05.1993 | 01.01.1995 |
 | 2.  Bâle-Ville | 24.08.1993 | 01.01.1995 |
 | 3.  Appenzell Rhodes-Intérieures | 16.10.1993 | 01.01.1995 |
