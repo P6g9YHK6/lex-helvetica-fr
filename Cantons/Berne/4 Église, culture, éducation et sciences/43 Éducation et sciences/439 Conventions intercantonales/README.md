@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
+![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
 
 ## Domaines
 
@@ -24,6 +24,7 @@
 | [439.175](439.175%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20contributions%E2%80%A6%20%28AES%29.md) | Arrêté du Conseil-exécutif concernant l'adhésion à l'accord intercantonal sur les contributions dans le domaine des écoles supérieures (AES) |  | 2014-10-01 | 2014-10-01 |
 | [439.179](439.179%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20relatif%20%C3%A0%20la%20H%C3%B6here%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'adhésion à l'accord intercantonal relatif à la Höhere Fachschule für Technik Mittelland (HFTM-AG) conclu entre les cantons de Berne et de Soleure |  | 2012-08-01 | 2012-08-01 |
 | [439.18](439.18%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20l%E2%80%99accord%20intercantonal%E2%80%A6.md) | Arrêté du Grand Conseil concernant l’adhésion du canton de Berne à l’accord intercantonal sur la reconnaissance des diplômes de fin d’études (Accord sur la reconnaissance des diplômes) |  | 1994-03-17 | 2015-05-20 |
+| [439.181.1](439.181.1%20Actes%20l%C3%A9gislatifs%20des%20organes%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directeurs%20cantonaux%20de%20l%27instruction%E2%80%A6%20%28CDIP%29.md) | Actes législatifs des organes de la Conférence suisse des directeurs cantonaux de l'instruction publique | CDIP | 2015-11-01 | 2015-11-01 ([BE 15-075](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2719/pdf_file)) |
 | [439.182.5](439.182.5%20Ordonnance%20fixant%20les%20%C3%A9moluments%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directrices%20et%20directeurs%20cantonaux%E2%80%A6%20%28CDS%29.md) | Ordonnance fixant les émoluments de la Conférence suisse des directrices et directeurs cantonaux de la santé | CDS | 2007-01-01 | 2012-11-22 |
 | [439.182.6](439.182.6%20R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directrices%20et%20directeurs%20cantonaux%20de%20la%20sant%C3%A9%20%28CDS%29%E2%80%A6.md) | Règlement de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) concernant l'examen intercantonal pour ostéopathes en Suisse |  | 2007-01-01 | 2012-11-22 |
 | [439.182.61](439.182.61%20Ordonnance%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directrices%20et%20directeurs%20cantonaux%20de%20la%20sant%C3%A9%20%28CDS%29%E2%80%A6%20%28ORDE%29.md) | Ordonnance de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) concernant la reconnaissance et la vérification des qualifications professionnelles étrangères en ostéopathie | ORDE | 2012-11-22 | 2013-05-01 |
