@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
+![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
 
 ## Domaines
 
@@ -39,6 +39,7 @@
 | [439.31](439.31%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27approbation%20de%20la%20Convention%20de%20collaboration%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant l'approbation de la Convention de collaboration entre le canton de Berne et la République et canton du Jura dans le but de permettre à de jeunes artistes ou sportives et sportifs de concilier formation scolaire et carrière artistique ou sportive |  | 2001-11-21 | 2001-11-21 |
 | [439.32](439.32%20Loi%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20la%20convention%20intercantonale%20sur%20la%20Haute%20Ecole%E2%80%A6.md) | Loi concernant l'adhésion du canton de Berne à la convention intercantonale sur la Haute Ecole Spécialisée de Suisse occidentale et à la convention intercantonale concernant la Haute Ecole Arc Berne-Jura-Neuchâtel |  | 2004-10-01 | 2014-08-01 |
 | [439.321](439.321%20Ordonnance%20concernant%20la%20d%C3%A9signation%20de%20l%27instance%20cantonale%20de%20recours%20pour%20la%20Haute%20%C3%A9cole%E2%80%A6%20%28HES-S2%29.md) | Ordonnance concernant la désignation de l'instance cantonale de recours pour la Haute école spécialisée de Suisse romande santé-social (HES-S2) |  | 2003-10-01 | 2003-10-01 |
+| [439.322](439.322%20R%C3%A8glements%20de%20la%20Haute%20Ecole%20Sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale%20%28HES-SO%29.md) | Règlements de la Haute Ecole Spécialisée de Suisse occidentale | HES-SO | 2015-11-01 | 2015-11-01 ([BE 15-076](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2721/pdf_file)) |
 | [439.33](439.33%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20du%20canton%20de%20Berne%20%C3%A0%20la%20convention%20intercantonale%E2%80%A6.md) | Arrêté du Grand Conseil concernant l'adhésion du canton de Berne à la convention intercantonale du 27 septembre 2001 relative à la production de l'information sur les études et les professions |  | 2003-04-01 | 2003-04-01 |
 | [439.34](439.34%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20la%20conclusion%20d%27un%20accord%20entre%20le%20canton%20de%20Berne%E2%80%A6.md) | Arrêté du Grand Conseil concernant la conclusion d'un accord entre le canton de Berne et l'«Interkantonale Hochschule für Heilpädagogik» HfH de Zurich |  | 2004-09-01 | 2015-01-01 |
 | [439.35](439.35%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20la%20convention%20relative%20%C3%A0%20la%20mobilit%C3%A9%20des%20%C3%A9l%C3%A8ves%20des%20r%C3%A9gions%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant la convention relative à la mobilité des élèves des régions du Pays-d’Enhaut et du Saanenland |  | 2004-08-01 | 2004-08-01 |
