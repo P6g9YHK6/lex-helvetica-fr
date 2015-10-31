@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2015-04-01"
+version_date: "2015-11-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er avril 2015
+### 1er novembre 2015
 
 ### Champ d'application
 
@@ -234,16 +234,16 @@ Le matériel de vote se compose d'une enveloppe de transmission contenant les bu
 
 <sup>2</sup> Le matériel de vote doit parvenir aux électrices et électeurs des communes:
 
-- a) pour les élections fédérales, cantonales et communales: 10 jours au plus tard avant le scrutin;
-- b) pour les votations fédérales, cantonales et communales: au plus tôt quatre semaines mais au plus tard trois semaines avant le scrutin.
+- a) pour les élections et les votations fédérales, cantonales et communales au plus tôt quatre semaines mais au plus tard trois semaines avant le jour fixé pour l'élection ou pour la votation;
+- b) pour l'organisation d'un second tour de scrutin: dix jours au plus tard avant le scrutin.
 
-<sup>3</sup> Le délai prévu pour les votations s'applique aussi aux élections lorsqu'elles ont lieu le même jour que des votations.
+<sup>3</sup> Abrogé.
 
 <sup>4</sup> Ni l'Etat ni les communes ne peuvent être tenus responsables pour les envois arrivés tardivement.
 
 <sup>5</sup> Les bulletins électoraux ou de vote fournis par la chancellerie d'Etat sont également mis à disposition des électrices et des électeurs par les communes dans les administrations communales et les locaux de vote.
 
-[^art_9a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et modifié par L du 4 septembre 2007 (FO 2007 N° 68) 
+[^art_9a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, modifié par L du 4 septembre 2007 (FO 2007 N° 68) et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Frais du scrutin
 
@@ -481,7 +481,7 @@ Ne sont pas prises en compte:
 
 Ne sont pas prises en compte les enveloppes de vote non timbrées découvertes dans l'urne du bureau de vote.
 
-[^art_26c-1]: Introduit par L du 4 septembre 2007 (FO 2007 N° 68)
+[^art_26c-1]: Introduit par L du 4 septembre 2007 (FO 2007 N° 68) et modifié par L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 ##### Procès-verbal du scrutin
 
@@ -500,7 +500,9 @@ Ne sont pas prises en compte les enveloppes de vote non timbrées découvertes d
 
 <sup>3</sup> Les bulletins blancs et les bulletins nuls ne sont pas pris en compte pour l'établissement du résultat d'une votation et d'une élection.
 
-[^art_27-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+<sup>4</sup> Un résultat très serré n'impose le recomptage des voix que s'il a été rendu vraisemblable que des irrégularités se sont produites et que leur nature et leur ampleur ont pu influencer notablement le résultat.
+
+[^art_27-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 ##### Publication du résultat des scrutins
 
@@ -508,7 +510,7 @@ Ne sont pas prises en compte les enveloppes de vote non timbrées découvertes d
 
 La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feuille officielle. Elle rappelle la teneur de l'article 136, alinéa 1.
 
-##### Validation du résultat des
+##### Validation du résultat des scrutins
 
 ###### Art. 29[^art_29-1] <a id="art-29"></a>
 
@@ -683,6 +685,8 @@ Le Conseil communal met à disposition des panneaux d'affichage où chaque parti
 
 [^art_43-1]: Teneur selon L du 23 janvier 2001 (FO 2001 N° 9)
 
+#### Répartition des sièges entre les districts
+
 ##### Art. 44[^art_44-1] <a id="art-44"></a>
 
 La chancellerie d'Etat répartit les sièges du Grand Conseil entre les districts sur la base du recensement cantonal qui précède immédiatement l'élection, selon les règles suivantes:
@@ -697,11 +701,11 @@ La chancellerie d'Etat répartit les sièges du Grand Conseil entre les district
 
 ##### Art. 45[^art_45-1] <a id="art-45"></a>
 
-<sup>1</sup> Pour chaque district, les listes des candidates et des candidats doivent être déposées à la chancellerie d'Etat au plus tard à midi le lundi de la septième semaine qui précède l'élection.
+<sup>1</sup> Pour chaque district, les listes des candidates et des candidats doivent être déposées à la chancellerie d'Etat au plus tard à midi le lundi de la huitième semaine qui précède l'élection.
 
 <sup>2</sup> La chancellerie d'Etat publie sans délai dans la Feuille officielle et sur le site Internet de l'Etat les listes déposées.
 
-[^art_45-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_45-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Contenu de la liste
 
@@ -725,6 +729,8 @@ La chancellerie d'Etat répartit les sièges du Grand Conseil entre les district
 
 <sup>3</sup> Toute signature annulée peut être remplacée dans les quarante-huit heures.
 
+#### Retrait de signature
+
 ##### Art. 48 <a id="art-48"></a>
 
 Aucun électeur ne peut retirer sa signature après le dépôt de la liste.
@@ -739,13 +745,13 @@ Les électeurs peuvent prendre connaissance des listes des candidats et des noms
 
 ##### Art. 50[^art_50-1] <a id="art-50"></a>
 
-<sup>1</sup> Deux ou plusieurs listes peuvent être apparentées par une déclaration écrite concordante de leur mandataire faite à la chancellerie d'Etat au plus tard jusqu'au lundi de la sixième semaine qui précède l'élection.
+<sup>1</sup> Deux ou plusieurs listes peuvent être apparentées par une déclaration écrite concordante de leur mandataire faite à la chancellerie d'Etat au plus tard jusqu'au lundi de la septième semaine qui précède l'élection.
 
 <sup>2</sup> L'apparentement doit être indiqué sur la liste et sur les bulletins électoraux reproduisant les listes. Si l'apparentement n'est pas indiqué sur le bulletin, il n'en est pas tenu compte pour le calcul de quorum et la répartition des sièges entre les listes.
 
 <sup>3</sup> Le sous-apparentement est interdit.
 
-[^art_50-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
+[^art_50-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Candidatures multiples
 
@@ -753,17 +759,17 @@ Les électeurs peuvent prendre connaissance des listes des candidats et des noms
 
 <sup>1</sup> Nul ne peut être candidate ou candidat sur plus d'une liste.
 
-<sup>2</sup> La chancellerie d'Etat invite, s'il y a lieu, la candidate ou le candidat à opter pour une liste au plus tard jusqu'au jeudi à midi de la sixième semaine qui précède l'élection. A défaut d'option dans le délai fixé, elle tire au sort en présence du mandataire des listes intéressées.
+<sup>2</sup> La chancellerie d'Etat invite, s'il y a lieu, la candidate ou le candidat à opter pour une liste au plus tard jusqu'au vendredi à midi de la huitième semaine qui précède l'élection.
 
-[^art_51-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_51-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Candidature déclinée
 
 ##### Art. 52[^art_52-1] <a id="art-52"></a>
 
-Toute électrice ou tout électeur proposé comme candidate ou candidat peut décliner sa candidature par une déclaration écrite adressée à la chancellerie d'Etat jusqu'au jeudi à midi de la sixième semaine qui précède l'élection.
+Toute électrice ou tout électeur proposé comme candidate ou candidat peut décliner sa candidature par une déclaration écrite adressée à la chancellerie d'Etat au plus tard jusqu'au vendredi à midi de la huitième semaine qui précède l'élection.
 
-[^art_52-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_52-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Mise au point des listes
 
@@ -771,17 +777,17 @@ Toute électrice ou tout électeur proposé comme candidate ou candidat peut dé
 
 <sup>1</sup> La chancellerie d'Etat biffe d'office les candidatures déclinées ou contraires à la loi et les candidatures en surnombre à la fin de la liste.
 
-<sup>2</sup> Sous réserve des candidatures en surnombre, le mandataire de la liste peut remplacer les candidatures biffées par la chancellerie d'Etat jusqu'au vendredi à midi de la sixième semaine qui précède l'élection. La proposition de remplacement doit être accompagnée d'une déclaration écrite de la nouvelle candidate ou du nouveau candidat acceptant sa candidature.
+<sup>2</sup> Sous réserve des candidatures en surnombre, le mandataire de la liste peut remplacer les candidatures biffées par la chancellerie d'Etat au plus tard jusqu'au mercredi à midi de la septième semaine qui précède l'élection.
 
-[^art_53-1]: Teneur selon L du 30 septembre 1996 (FO 1996 No 75) et L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
+[^art_53-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Publication des listes définitives
 
 ##### Art. 54[^art_54-1] <a id="art-54"></a>
 
-La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet de l'Etat les listes définitives, pourvues de leur dénomination et du numéro d'ordre qu'elle leur attribue, au plus tard le lundi de la quatrième semaine qui précède l'élection.
+La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet de l'Etat les listes définitives pourvues de leur dénomination et du numéro d'ordre qu'elle leur attribue, au plus tard le vendredi de la septième semaine qui précède l'élection.
 
-[^art_54-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_54-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Forme des bulletins électoraux
 
@@ -851,6 +857,7 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>1</sup> Après la clôture du scrutin, les bureaux de dépouillement établissent et communiquent à la chancellerie d'Etat:
 
+- a) le nombre des électrices et électeurs, y compris celui des Suissesses et des Suisses de l'étranger;
 - b) le nombre total des bulletins déposés dans les urnes, celui des bulletins blancs, celui des bulletins nuls et celui des bulletins valables;
 - c) le nombre de suffrages obtenus par chaque candidat de chaque liste (suffrages nominatifs);
 - d) le nombre de suffrages non nominatifs obtenus par chaque liste (suffrages complémentaires);
@@ -983,9 +990,9 @@ Le Conseil d'Etat est composé de cinq membres élus par le peuple au premier to
 
 ##### Art. 68[^art_68-1] <a id="art-68"></a>
 
-Les listes des candidates et des candidats doivent être déposées à la chancellerie d'Etat au plus tard à midi le lundi de la septième semaine qui précède l'élection. La chancellerie d'Etat publie sans délai dans la Feuille officielle et sur le site Internet de l'Etat les listes déposées.
+Les listes des candidates et des candidats doivent être déposées à la chancellerie d'Etat au plus tard à midi le lundi de la huitième semaine qui précède l'élection.
 
-[^art_68-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_68-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Contenu de la liste
 
@@ -1023,9 +1030,9 @@ Les électeurs du canton peuvent prendre connaissance des listes de candidats et
 
 ##### Art. 73[^art_73-1] <a id="art-73"></a>
 
-L'électrice ou l'électeur proposé comme candidate ou candidat peut décliner sa candidature par une déclaration écrite, adressée à la chancellerie d'Etat jusqu'au vendredi à midi de la septième semaine qui précède l'élection.
+L'électrice ou l'électeur proposé comme candidate ou candidat peut décliner sa candidature par une déclaration écrite, adressée à la chancellerie d'Etat au plus tard jusqu'au vendredi à midi de la huitième semaine qui précède l'élection.
 
-[^art_73-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_73-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Mise au point des listes
 
@@ -1033,27 +1040,27 @@ L'électrice ou l'électeur proposé comme candidate ou candidat peut décliner 
 
 <sup>1</sup> La chancellerie d'Etat biffe d'office les candidatures contraires à la loi ou celles en surnombre à la fin de la liste.
 
-<sup>2</sup> La ou le mandataire de la liste peut la corriger jusqu'au lundi à midi de la cinquième semaine qui précède l'élection.
+<sup>2</sup> La ou le mandataire de la liste peut la corriger au plus tard jusqu'au mercredi à midi de la septième semaine qui précède l'élection.
 
 <sup>3</sup> La ou le mandataire de la liste ne peut la compléter que si une candidate ou un candidat devient inéligible ou a décliné sa candidature.
 
-[^art_74-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_74-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Report de l'élection
 
 ##### Art. 75[^art_75-1] <a id="art-75"></a>
 
-Si une candidate ou un candidat devient inéligible entre le lundi à midi de la cinquième semaine qui précède l'élection et la clôture du scrutin, l'élection est annulée et reportée. Le Conseil d'Etat prend les mesures nécessaires et fixe les délais.
+Si une candidate ou un candidat devient inéligible entre le mercredi à midi de la septième semaine qui précède l'élection et la clôture du scrutin, l'élection est annulée et reportée.
 
-[^art_75-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_75-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Publication des listes définitives
 
 ##### Art. 76[^art_76-1] <a id="art-76"></a>
 
-La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet de l'Etat les listes définitives, pourvues de leur dénomination et d'un numéro d'ordre qu'elle leur attribue, au plus tard le lundi de la quatrième semaine qui précède l'élection.
+La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet de l'Etat les listes définitives pourvues de leur dénomination et du numéro d'ordre qu'elle leur attribue, au plus tard le vendredi de la septième semaine qui précède l'élection.
 
-[^art_76-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_76-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Bulletin
 
@@ -1102,6 +1109,7 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>1</sup> Après la clôture du scrutin, les bureaux de dépouillement établissent et communiquent à la chancellerie d'Etat qui récapitule pour le canton:
 
+- a) le nombre des électrices et électeurs, y compris celui des Suissesses et des Suisses de l'étranger;
 - b) le nombre total des bulletins déposés dans les urnes;
 - c) le nombre des bulletins valables; celui des bulletins blancs et celui des bulletins nuls;
 - d) le nombre des suffrages obtenus par chaque candidat;
@@ -1196,11 +1204,11 @@ Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que le
 
 ##### Art. 88[^art_88-1] <a id="art-88"></a>
 
-<sup>1</sup> Les listes des candidates et des candidats doivent être déposées à la chancellerie d'Etat au plus tard à midi le lundi de la septième semaine qui précède l'élection.
+<sup>1</sup> Les listes des candidates et des candidats doivent être déposées à la chancellerie d'Etat au plus tard à midi le lundi de la huitième semaine qui précède l'élection.
 
 <sup>2</sup> La chancellerie d'Etat publie sans délai dans la Feuille officielle et sur le site Internet de l'Etat les listes déposées.
 
-[^art_88-1]: Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+[^art_88-1]: Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Contenu de la liste
 
@@ -1220,23 +1228,23 @@ Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que le
 
 <sup>1</sup> La chancellerie d'Etat biffe d'office les candidatures déclinées ou contraires à la loi et celles en surnombre à la fin de la liste.
 
-<sup>2</sup> La personne considérée comme mandataire de la liste peut la corriger jusqu'au vendredi à midi de la sixième semaine qui précède l'élection.
+<sup>2</sup> La personne considérée comme mandataire de la liste peut la corriger au plus tard jusqu'au mercredi à midi de la septième semaine qui précède l'élection.
 
 <sup>3</sup> Cette personne ne peut compléter la liste que si une candidate ou un candidat devient inéligible ou a décliné sa candidature.
 
 <sup>4</sup> Le remplacement doit être accompagné d'une déclaration écrite de la nouvelle candidate ou du nouveau candidat acceptant sa candidature.
 
-[^art_88b-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+[^art_88b-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011 et modifié par L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Report de l'élection
 
 ##### Art. 88c[^art_88c-1] <a id="art-88c"></a>
 
-<sup>1</sup> Si une candidate ou un candidat devient inéligible entre le vendredi à midi de la sixième semaine qui précède l'élection et la clôture du scrutin, l'élection est annulée et reportée.
+<sup>1</sup> Si une candidate ou un candidat devient inéligible entre le mercredi à midi de la septième semaine qui précède l'élection et la clôture du scrutin, l'élection est annulée et reportée.
 
 <sup>2</sup> Le Conseil d'Etat prend les mesures nécessaires et fixe les délais.
 
-[^art_88c-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+[^art_88c-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011 et modifié par L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Manière de voter
 
@@ -1281,8 +1289,6 @@ La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle dépu
 <sup>2</sup> Il en est de même, en cas d'élection à la majorité relative, des articles 77, 78, 79, 84 et 85.
 
 [^art_88g-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
-
-#### Indemnités
 
 ##### Art. 89[^art_89-1] <a id="art-89"></a>
 
@@ -1353,13 +1359,13 @@ Les dispositions qui régissent l'élection du Grand Conseil sont applicables pa
 
 <sup>2</sup> Le Conseil communal publie ou fait afficher au moins une fois les listes déposées.
 
-<sup>3</sup> L'électrice ou l'électeur proposé comme candidate ou candidat peut décliner sa candidature par une déclaration écrite jusqu'au jeudi à midi de la sixième semaine qui précède l'élection.
+<sup>3</sup> L'électrice ou l'électeur proposé comme candidate ou candidat peut décliner sa candidature par une déclaration écrite au plus tard jusqu'au vendredi à midi de la huitième semaine qui précède l'élection.
 
-<sup>4</sup> La ou le mandataire de la liste peut remplacer la candidature déclinée jusqu'au vendredi à midi de la sixième semaine qui précède l'élection. La proposition de remplacement doit être accompagnée d'une déclaration écrite de la nouvelle candidate ou du nouveau candidat acceptant sa candidature.
+<sup>4</sup> La ou le mandataire de la liste peut remplacer la candidature déclinée au plus tard jusqu'au mercredi à midi de la septième semaine qui précède l'élection.
 
 <sup>5</sup> Le Conseil communal exerce les compétences de la chancellerie d'Etat.
 
-[^art_94-1]: Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 30 septembre 1996 (FO 1996 No 75), L du 3 décembre 2001 (FO 2001 N° 94) et L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
+[^art_94-1]: Teneur selon L du 3 décembre 2001 (FO 2001 N° 94), L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
 #### Suppléants
 
@@ -2310,9 +2316,7 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 <sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat:
 
-– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
-
-– par la voie du recours dans les autres cas.
+– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat; – par la voie du recours dans les autres cas.
 
 <sup>2</sup> Les décisions sur recours ou réclamation de la chancellerie d'Etat sont sujettes à recours au Tribunal cantonal.
 
@@ -2373,9 +2377,7 @@ Sont applicables les articles 279 à 283 du code pénal suisse et 53 à 55 du co
 - a) aura accepté des dons anonymes ou sous pseudonymes;
 - b) n'aura pas annoncé à la chancellerie d'Etat les dons ou les promesses de dons;
 - c) n'aura pas respecté le délai d'annonce des dons;
-- d) ou aura, de toute autre manière, contrevenu aux dispositions du Titre IV A de la présente loi ou à ses dispositions d'exécution;
-
-sera passible de l'amende jusqu'à 40.000 francs.
+- d) ou aura, de toute autre manière, contrevenu aux dispositions du Titre IV A de la présente loi ou à ses dispositions d'exécution; sera passible de l'amende jusqu'à 40.000 francs.
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
@@ -2623,7 +2625,7 @@ Principe et définition 133k Droit applicable à ces groupements de personnes 13
 
 ### Chapitre 4 Transparence du financement des candidates et des candidats à une élection, des comités d'initiative et des référendaires 
 
-Dons à un candidat ou à une candidate à une élection 1. Principe de l'annonce 133 m 2. Délai d'annonce et publication 133n Dons à des comités d'initiative et à des référendaires 1. Principe de l'annonce 133o 2. Délai d'annonce et publication 133p
+Dons à un candidat ou à une candidate à une élection 1. Principe de l'annonce 133m 2. Délai d'annonce et publication 133n Dons à des comités d'initiative et à des référendaires 1. Principe de l'annonce 133o 2. Délai d'annonce et publication 133p
 
 ## Titre V Voies de droit
 
@@ -2631,7 +2633,7 @@ Objet et autorités 134 Qualité pour recourir ou déposer une réclamation 135 
 
 ## Titre VI Dispositions pénales
 
-Renvoi 138 Contraventions 138 a Confiscation 138 b
+Renvoi 138 Contraventions 138a Confiscation 138b
 
 ## Titre VII Dispositions finales
 
