@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,4 +15,5 @@
 | [215.411.5](215.411.5%20Arr%C3%AAt%C3%A9%20concernant%20l%27inscription%20au%20registre%20foncier%20des%20transferts%20de%20propri%C3%A9t%C3%A9%20r%C3%A9sultant%E2%80%A6.md) | Arrêté concernant l'inscription au registre foncier des transferts de propriété résultant de l'ouverture de successions |  | 1962-11-23 | 2015-10-19 |
 | [215.411.6](215.411.6%20Loi%20concernant%20le%20tarif%20des%20%C3%A9moluments%20du%20registre%20foncier%20%28LERF%29.md) | Loi concernant le tarif des émoluments du registre foncier | LERF | 2005-05-31 | 2013-08-01 |
 | [215.411.60](215.411.60%20Arr%C3%AAt%C3%A9%20concernant%20le%20tarif%20des%20%C3%A9moluments%20fixes%20du%20registre%20foncier.md) | Arrêté concernant le tarif des émoluments fixes du registre foncier |  | 2005-02-01 | 2015-10-19 |
+| [215.411.61](215.411.61%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20concernant%20le%20tarif%20des%20%C3%A9moluments%20du%20registre%20foncier.md) | Arrêté d'exécution de la loi concernant le tarif des émoluments du registre foncier |  | 2015-11-01 | 2015-11-01 |
 | [215.411.8](215.411.8%20Arr%C3%AAt%C3%A9%20concernant%20la%20publication%20des%20acquisitions%20immobili%C3%A8res.md) | Arrêté concernant la publication des acquisitions immobilières |  | 2005-02-01 | 2015-10-19 |
