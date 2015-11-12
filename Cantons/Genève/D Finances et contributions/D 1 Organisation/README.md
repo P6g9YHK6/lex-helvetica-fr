@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -18,7 +18,6 @@
 | [D 1 06.01](D%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28RFSI%29.md) | Règlement d'application de la loi sur le financement de la solidarité internationale | RFSI | 2002-07-01 | 2014-06-01 |
 | [D 1 09](D%201%2009%20Loi%20sur%20la%20surveillance%20de%20l%E2%80%99Etat%20%28LSurv%29.md) | Loi sur la surveillance de l’Etat | LSurv | 2014-06-01 | 2014-06-01 |
 | [D 1 09.05](D%201%2009.05%20R%C3%A8glement%20sur%20le%20pilotage%20de%20la%20surveillance%20de%20l%27Etat%20%28RPSE%29.md) | Règlement sur le pilotage de la surveillance de l'Etat | RPSE | 2014-09-01 | 2014-09-01 |
-| [D 1 09.10](D%201%2009.10%20R%C3%A8glement%20sur%20la%20gestion%20des%20risques%20--%20D%201%2005.10%20%28RGR%29.md) | Règlement sur la gestion des risques --> D 1 05.10 | RGR | 2014-09-01 | 2014-09-01 |
 | [D 1 11](D%201%2011%20Loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28LIAF%29.md) | Loi sur les indemnités et les aides financières | LIAF | 2006-01-01 | 2014-01-01 |
 | [D 1 11.01](D%201%2011.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20indemnit%C3%A9s%20et%20les%20aides%20financi%C3%A8res%20%28RIAF%29.md) | Règlement d'application de la loi sur les indemnités et les aides financières | RIAF | 2006-06-08 | 2014-08-27 |
 | [D 1 13](D%201%2013%20Loi%20concernant%20le%20traitement%20et%20la%20retraite%20des%20magistrates%20et%20magistrats%20de%20la%20Cour%E2%80%A6%20%28LTRCC%29.md) | Loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des comptes | LTRCC | 2007-01-01 | 2011-08-30 |
