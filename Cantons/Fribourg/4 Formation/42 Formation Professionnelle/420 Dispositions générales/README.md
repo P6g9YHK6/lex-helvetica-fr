@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,6 +12,4 @@
 | [420.11](420.11%20R%C3%A8glement%20sur%20la%20formation%20professionnelle%20%28RFP%29.md) | Règlement sur la formation professionnelle | RFP | 2004-01-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
 | [420.16](420.16%20Ordonnance%20sur%20les%20tarifs%20des%20taxes%20et%20des%20indemnit%C3%A9s%20de%20la%20formation%20professionnelle%20%28OTIFP%29.md) | Ordonnance sur les tarifs des taxes et des indemnités de la formation professionnelle (OTIFP) | OTIFP | 2012-08-01 | 2014-01-01 ([FR 2013_067](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3751/pdf_file)) |
 | [420.24](420.24%20R%C3%A8glement%20relatif%20au%20personnel%20enseignant%20d%C3%A9pendant%20de%20la%20Direction%20de%20l%E2%80%99%C3%A9conomie%E2%80%A6%20%28RPens%20DEE%29.md) | Règlement relatif au personnel enseignant dépendant de la Direction de l’économie et de l’emploi | RPens DEE | 1996-07-01 | 2011-09-01 ([FR 2011_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3207/pdf_file)) |
-| [420.8](420.8%20Accord%20intercantonal%20sur%20les%20contributions%20dans%20le%20domaine%20de%20la%20formation%20professionnelle%20initiale.md) | Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale | accord sur les écoles professionnelles, AEPr | 2002-08-01 | 2007-08-01 |
 | [420.81](420.81%20Statuts%20de%20l%27Association%20du%20Centre%20professionnel%20cantonal.md) | Statuts de l'Association du Centre professionnel cantonal |  | 2010-08-17 | 2010-08-17 ([FR 2010_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/359/pdf_file)) |
-| [420.9](420.9%20Accord%20intercantonal%20sur%20les%20contributions%20dans%20le%20domaine%20des%20%C3%A9coles%20sup%C3%A9rieures%20%28AES%29.md) | Accord intercantonal sur les contributions dans le domaine des écoles supérieures | AES | 2004-06-01 | 2015-06-01 |
