@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2015-07-25"
+version_date: "2015-11-15"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -34,7 +34,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - f) ouvrir un nouveau puits;
 - g) abattre un arbre d’une essence protégée.
 
-2 Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de construire, pour autant qu’ils ne modifient pas la surface habitable du bâtiment. Demeurent réservées les dispositions relatives à la protection du patrimoine.(31) 3 Les installations solaires situées en zone à bâtir et en zone agricole qui sont suffisamment adaptées aux toits, les installations solaires situées en zone à bâtir sur des toits plats et toutes celles qui sont situées en zone industrielle ne sont pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département. Demeurent réservées les dispositions relatives à la protection du patrimoine applicables à un immeuble ou un site.(61) 4 En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 4 n’est pas soumise à autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.(61) 5 Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
+2 Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de construire, pour autant qu’ils ne modifient pas la surface habitable du bâtiment. Demeurent réservées les dispositions relatives à la protection du patrimoine.(31) 3 Les installations solaires situées en zone à bâtir et en zone agricole qui sont suffisamment adaptées aux toits, les installations solaires situées en zone à bâtir sur des toits plats et toutes celles qui sont situées en zone industrielle ne sont pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département. Demeurent réservées les dispositions relatives à la protection du patrimoine applicables à un immeuble ou un site.(61) 4 En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 5(63) n’est pas soumise à autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.(61) 5 Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
 
 - a) les cabanes amovibles de dimension modeste, soit de l'ordre de 5 m2 au sol et 2 m de hauteur;
 - b) les pergolas non couvertes;
@@ -1072,3 +1072,4 @@ n.t. : 7, 137/1, 137/5
 | 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 | 23.01.2015 | 21.03.2015 |
 | 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 | 17.04.2015 | 13.06.2015 |
 | 62. n.t. : 3/7 | 08.05.2015 | 25.07.2015 |
+| 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 15.11.2015 | 15.11.2015 |
