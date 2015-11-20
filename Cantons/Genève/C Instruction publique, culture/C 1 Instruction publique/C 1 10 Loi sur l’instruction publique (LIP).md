@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2015-04-18"
+version_date: "2015-11-21"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -359,7 +359,7 @@ Au degré primaire, l’enseignement a pour but d’assurer le développement ph
 - c) licenciement pour justes motifs et pour prestations insuffisantes;
 - d) résiliation des rapports de service pour suppression d’emploi et pour invalidité.
 
-3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le droit d’être entendu avant toute décision. 4 L’article 86A de la loi sur l’administration des communes, du 13 avril 1984, est applicable par analogie aux recours contre les décisions relatives au personnel du groupement. (89)
+3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le droit d’être entendu avant toute décision. 4 L’article 107 de la loi sur l’administration des communes, du 13 avril 1984, est applicable par analogie aux recours contre les décisions relatives au personnel du groupement. (146)
 
 ##### Art. 33(82) Participation financière de l’Etat et des communes <a id="art-33"></a>
 
@@ -1244,3 +1244,5 @@ Modifications :
 144\. n.t. : rectification selon 7C/1, B 2 05 (53B/2) 15.02.2015 15.02.2015
 
 145\. n.t. : chap. IIA du titre I, 8A/1, 8A/4 19.02.2015 18.04.2015
+
+146\. n.t. : 32/4 24.09.2015 21.11.2015
