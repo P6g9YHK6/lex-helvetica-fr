@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2015-02-07"
+version_date: "2015-11-21"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -110,7 +110,7 @@ Projets importants relatifs à des routes cantonales 1 Le Grand Conseil est comp
 
 #### Art. 14 Sécurité de la circulation <a id="art-14"></a>
 
-1 Le département peut ordonner l’exécution des aménagements nécessaires à la sécurité de la circulation, notamment à l’intersection des voies publiques ou privées. 2 Le coût en incombe à qui supporte les frais de construction ou de correction des voies publiques ou privées. 3 Lorsque les travaux sont exécutés à l’intersection de voies de nature différente (par exemple, une route communale et une route cantonale, une route communale et une voie privée), la dépense est supportée par moitié par chacune des parties intéressées. 4 En cas de contestation relative aux travaux mis à la charge des communes, la procédure de recours est celle prévue à l’article 78 de la loi sur l’administration des communes, du 13 avril 1984.(12)
+1 Le département peut ordonner l’exécution des aménagements nécessaires à la sécurité de la circulation, notamment à l’intersection des voies publiques ou privées. 2 Le coût en incombe à qui supporte les frais de construction ou de correction des voies publiques ou privées. 3 Lorsque les travaux sont exécutés à l’intersection de voies de nature différente (par exemple, une route communale et une route cantonale, une route communale et une voie privée), la dépense est supportée par moitié par chacune des parties intéressées. 4 En cas de contestation relative aux travaux mis à la charge des communes, la procédure de recours est celle prévue à l’article 99 de la loi sur l’administration des communes, du 13 avril 1984.(42)
 
 #### Art. 15(30) Débouchés <a id="art-15"></a>
 
@@ -601,7 +601,7 @@ a. ad 2/2b : pour consultation, s’adresser au département de l’aménagement
 | 24. n.t. : 56/2-3, 59/5, paragraphe 2 de la section 2 du chapitre IV | 09.06.2000 | 20.10.2000 |
 | 25. n.t. : 30 | 30.08.2001 | 27.10.2001 |
 | 26. n. : 7/5-8; n.t. : 7/2-3, 8; a. : 8A | 22.03.2002 | 18.05.2002 |
-| 27. n. : section 2A du chapitre I, 3A-3C, section 2B du chapitre I, ( d.: 4 >> 4A) 4 ; | 29.08.2003 | 25.10.2003 |
+| 27. n. : section 2A du chapitre I, 3A-3C, section 2B du chapitre I, ( d.: 4 >> 4A) 4; | 29.08.2003 | 25.10.2003 |
 
 n.t. : section 2 du chapitre I, 2, 3, 15/2
 
@@ -624,3 +624,4 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 | 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 28/2a, 75) | 15.02.2014 | 15.02.2014 |
 | 40. n.t. : 2/2 | 14.11.2014 | 17.01.2015 |
 | 41. n. : 3B/4; n.t. : 3/1, 3B/2 | 05.12.2014 | 07.02.2015 |
+| 42. n.t. : 14/4 | 24.09.2015 | 21.11.2015 |
