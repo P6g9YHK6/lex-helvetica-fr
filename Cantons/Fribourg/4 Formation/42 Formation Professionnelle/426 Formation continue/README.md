@@ -2,12 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [426.11](426.11%20R%C3%A8glement%20du%20Centre%20de%20perfectionnement%20interprofessionnel%20%28RCPI%29.md) | Règlement du Centre de perfectionnement interprofessionnel | RCPI | 2004-08-01 | 2010-01-01 ([FR 2010_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/277/pdf_file)) |
-| [426.12](426.12%20Ordonnance%20sur%20l%27organisation%20de%20l%27Ecole%20d%27ing%C3%A9nieurs%20et%20d%27architectes%20de%20Fribourg%20en%20d%C3%A9partements%E2%80%A6.md) | Ordonnance sur l'organisation de l'Ecole d'ingénieurs et d'architectes de Fribourg en départements et filières |  | 2003-09-01 | 2003-09-01 |
-| [426.16](426.16%20Ordonnance%20concernant%20la%20finance%20d%27inscription%2C%20les%20taxes%20et%20les%20%C3%A9moluments%20dus%20par%20les%20%C3%A9tudiants%E2%80%A6.md) | Ordonnance concernant la finance d'inscription, les taxes et les émoluments dus par les étudiants et étudiantes immatriculés à l'Ecole d'ingénieurs et d'architectes de Fribourg |  | 2003-01-01 | 2010-09-01 |
