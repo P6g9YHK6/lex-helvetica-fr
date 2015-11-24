@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Domaines
 
@@ -12,4 +12,3 @@
 | [422](422%20Ecole%20technique%20de%20la%20construction/) | Ecole technique de la construction | <details><summary>2 actes, voir le contenu</summary>📄 <a href="422%20Ecole%20technique%20de%20la%20construction/422.12%20R%C3%A8glement%20sur%20la%20formation%20de%20technicien%20ou%20technicienne%20ES%20en%20conduite%20de%20travaux.md">422.12</a> Règlement sur la formation de technicien ou technicienne ES en conduite de travaux<br>📄 <a href="422%20Ecole%20technique%20de%20la%20construction/422.16%20Ordonnance%20sur%20les%20taxes%20per%C3%A7ues%20%C3%A0%20l%27Ecole%20technique%20de%20la%20construction.md">422.16</a> Ordonnance sur les taxes perçues à l&#x27;Ecole technique de la construction</details> |
 | [426](426%20Formation%20continue/) | Formation continue | <details><summary>1 actes, voir le contenu</summary>📄 <a href="426%20Formation%20continue/426.11%20R%C3%A8glement%20du%20Centre%20de%20perfectionnement%20interprofessionnel%20%28RCPI%29.md">426.11</a> Règlement du Centre de perfectionnement interprofessionnel</details> |
 | [427](427%20Coop%C3%A9ration%20intercantonale/) | Coopération intercantonale | <details><summary>2 actes, voir le contenu</summary>📄 <a href="427%20Coop%C3%A9ration%20intercantonale/427.1%20Accord%20intercantonal%20sur%20les%20contributions%20dans%E2%80%A6%20%28accord%20sur%20les%20%C3%A9coles%20professionnelles%2C%20AEPr%29.md">427.1</a> Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale<br>📄 <a href="427%20Coop%C3%A9ration%20intercantonale/427.2%20Accord%20intercantonal%20sur%20les%20contributions%20dans%20le%20domaine%20des%20%C3%A9coles%20sup%C3%A9rieures%20%28AES%29.md">427.2</a> Accord intercantonal sur les contributions dans le domaine des écoles supérieures</details> |
-| [428](428%20Hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es/) | Hautes écoles spécialisées | <details><summary>1 actes, voir le contenu</summary>📄 <a href="428%20Hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es/428.4%20Loi%20sur%20la%20Haute%20Ecole%20fribourgeoise%20de%20technique%20et%20de%20gestion%20--%20432.12.5%20%28LHEF-TG%29.md">428.4</a> Loi sur la Haute Ecole fribourgeoise de technique et de gestion --&gt; 432.12.5</details> |
