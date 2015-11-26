@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2015-11-21"
+version_date: "2015-11-27"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -28,18 +28,18 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 | Ville de Genève | Collex-Bossy | Onex |
 |---|---|---|
-| Aire-la-Ville | Collonge-Bellerive Perly-Certoux |
+| Aire-la-Ville | Collonge-Bellerive | Perly-Certoux |
 | Anières | Cologny | Plan-les-Ouates |
 | Avully | Confignon | Pregny-Chambésy |
 | Avusy | Corsier | Presinge |
 | Bardonnex | Dardagny | Puplinge |
 | Bellevue | Genthod | Russin |
-| Bernex | Grand-Saconnex Satigny |
+| Bernex | Grand-Saconnex | Satigny |
 | Carouge | Gy | Soral |
 | Cartigny | Hermance | Thônex |
 | Céligny | Jussy | Troinex |
 | Chancy | Laconnex | Vandœuvres |
-| Chêne-Bougeries Lancy | Vernier |
+| Chêne-Bougeries | Lancy | Vernier |
 | Chêne-Bourg | Meinier | Versoix |
 | Choulex | Meyrin | Veyrier |
 
@@ -620,7 +620,7 @@ La constitution, la gestion et la conservation des archives communales sont rég
 
 #### Art. 88(46) Transmission des délibérations <a id="art-88"></a>
 
-1 Toutes les délibérations du conseil municipal sont transmises au département. 2 Sous réserve des dispositions concernant le référendum facultatif et des articles 67, 68, 70, 71 et 72 ainsi que de toute loi spéciale, elles sont exécutoires de plein droit.
+1 Toutes les délibérations du conseil municipal sont transmises au département. 2 Sous réserve des dispositions concernant le référendum facultatif et des articles 89, 90, 91, 92 et 93 (47) ainsi que de toute loi spéciale, elles sont exécutoires de plein droit.
 
 #### Art. 89(46) Annulation de délibération <a id="art-89"></a>
 
@@ -698,7 +698,7 @@ La création de fondations d’intérêt public communal ne peut être autorisé
 
 #### Art. 99(46) Recours au Grand Conseil <a id="art-99"></a>
 
-1 La commune qui s’estime lésée par les décisions prises par le Conseil d’Etat en vertu des articles 76 et 77 peut recourir au Grand Conseil. Le recours doit être adressé dans les 30 jours qui suivent la notification de l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances. 2 Si le recours est renvoyé à une commission, celle-ci doit entendre deux délégués désignés par la commune intéressée. 3 Le recours a un effet suspensif.
+1 La commune qui s’estime lésée par les décisions prises par le Conseil d’Etat en vertu des articles 97 et 98 (47) peut recourir au Grand Conseil. Le recours doit être adressé dans les 30 jours qui suivent la notification de l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances. 2 Si le recours est renvoyé à une commission, celle-ci doit entendre deux délégués désignés par la commune intéressée. 3 Le recours a un effet suspensif.
 
 ### Chapitre IV Sommation – Suspension – Administration provisoire
 
@@ -731,7 +731,7 @@ Si les autorités d’une commune ne peuvent pas être régulièrement constitu�
 - a) le blâme;
 - b) l’amende, proportionnée au traitement, jusqu’à 10 000 F;
 - c) la suspension des fonctions de 1 à 6 mois assortie de la suppression du traitement;
-- d) la révocation dans les cas prévus à l’article 84. (41)
+- d) la révocation dans les cas prévus à l’article 105 (47).(41)
 
 2 Avant de prendre sa décision, le Conseil d’Etat doit entendre les intéressés.
 
@@ -752,7 +752,7 @@ Si les autorités d’une commune ne peuvent pas être régulièrement constitu�
 
 ### Art. 106(46) Délibérations <a id="art-106"></a>
 
-1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès au dossier de la cause. 2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de l’article 67 de la présente loi.
+1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès au dossier de la cause. 2 La chambre administrative de la Cour de justice (36) peut impartir un délai convenable au Conseil d’Etat pour décider s’il entend annuler la délibération attaquée en application de l’article 89(47) de la présente loi.
 
 ### Art. 107(46) (a) Personnel communal <a id="art-107"></a>
 
@@ -770,7 +770,7 @@ La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à 
 
 ### Art. 110(46) Dispositions transitoires <a id="art-110"></a>
 
-1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté. Modification du 19 novembre 2010 2 L’Association des communes genevoises, telle qu’instaurée par l’article 60A, reprend l’intégralité des actifs et passifs de l’association de droit privé à laquelle elle succède, en date du 25 janvier 2011.(35)
+1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté. Modification du 19 novembre 2010 2 L’Association des communes genevoises, telle qu’instaurée par l’article 77(47), reprend l’intégralité des actifs et passifs de l’association de droit privé à laquelle elle succède, en date du 25 janvier 2011.(35)
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -871,3 +871,5 @@ n.t. : titre IV
 45\. n.t. : 20/2 23.01.2015 21.03.2015
 
 46\. n. : (d. : 30/1z >> 30/1y) 30/1z, (d. : chap. II du titre IV >> chap. III du titre IV) chap. II du titre IV, ( d. : 60A-60D >> 77-80) (d. : 61-89 >> 82-110) 61, 62, 63, 64, 65, 66, 24.09.2015 21.11.2015 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, chap. IV du titre IV, 81, 91/1h; n.t. : 30/1u, 91/1g; a. : 7
+
+47\. n.t. : rectification selon 7C/1, B 2 05 (88/2, 99/1, 104/1d, 106/2, 110/2) 27.11.2015 27.11.2015
