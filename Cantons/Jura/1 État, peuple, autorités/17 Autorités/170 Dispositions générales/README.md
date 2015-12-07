@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [170.31](170.31%20Loi%20d%E2%80%99incompatibilit%C3%A9.md) | Loi d’incompatibilité |  | 2001-01-01 | 2015-01-01 |
+| [170.31](170.31%20Loi%20d%E2%80%99incompatibilit%C3%A9.md) | Loi d’incompatibilité |  | 2001-01-01 | 2015-12-08 |
 | [170.41](170.41%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20convention%20intercantonale%E2%80%A6%20%28CPDT-JUNE%29.md) | Arrêté portant adhésion de la République et Canton du Jura à la convention intercantonale relative à la protection des données et à la transparence dans les cantons du Jura et de Neuchâtel | CPDT-JUNE | 1987-01-01 | 2013-01-01 |
 | [170.411](170.411%20Ordonnance%20sur%20la%20protection%20des%20donn%C3%A9es%20%C3%A0%20caract%C3%A8re%20personnel.md) | Ordonnance sur la protection des données à caractère personnel |  | 1988-05-01 | 1988-05-01 |
 | [170.412](170.412%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20per%C3%A7us%20par%20le%20pr%C3%A9pos%C3%A9%E2%80%A6%20%28tarif%20des%20%C3%A9moluments%20CPDT-JUNE%29.md) | Arrêté fixant le tarif des émoluments perçus par le préposé à la protection des données et à la transparence ainsi que par la commission de la protection des données et de la transparence (tarif des émoluments CPDT-JUNE) |  | 2014-04-01 | 2014-04-01 |
