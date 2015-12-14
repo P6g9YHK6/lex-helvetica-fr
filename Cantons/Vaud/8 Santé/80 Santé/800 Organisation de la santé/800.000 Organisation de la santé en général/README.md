@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,3 +15,5 @@
 | [800.02](800.02%20Loi%20sur%20l%27interdiction%20de%20fumer%20dans%20les%20lieux%20publics%20%28LIFLP%29.md) | Loi sur l'interdiction de fumer dans les lieux publics | LIFLP | 2009-09-15 | 2009-09-15 |
 | [800.02.1](800.02.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27interdiction%20de%20fumer%20dans%20les%20lieux%20publics%20%28RLIFLP%29.md) | Règlement d'application de la loi du 23 juin 2009 sur l'interdiction de fumer dans les lieux publics | RLIFLP | 2009-09-15 | 2010-10-01 |
 | [800.031](800.031%20D%C3%A9cret%20instituant%20un%20programme%20cantonal%20de%20d%C3%A9veloppement%20des%20soins%20palliatifs%20%28DSP%29.md) | Décret instituant un programme cantonal de développement des soins palliatifs | DSP | 2002-08-23 | 2002-08-23 |
+| [800.032](800.032%20D%C3%A9cret%20sur%20la%20r%C3%A9gulation%20des%20%C3%A9quipements%20m%C3%A9dico-techniques%20lourds%20%28DREMTL%29.md) | Décret sur la régulation des équipements médico-techniques lourds | DREMTL | 2015-12-15 | 2015-12-15 |
+| [800.032.1](800.032.1%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20pr%C3%A9vus%20par%20le%20d%C3%A9cret%20sur%20la%20r%C3%A9gulation%20des%20%C3%A9quipements%E2%80%A6%20%28AE-REMTL%29.md) | Arrêté fixant les émoluments prévus par le décret du 29 septembre 2015 sur la régulation des équipements médico-techniques lourds | AE-REMTL | 2015-12-15 | 2015-12-15 |
