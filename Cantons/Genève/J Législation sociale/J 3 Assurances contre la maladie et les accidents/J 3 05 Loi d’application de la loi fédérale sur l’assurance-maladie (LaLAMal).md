@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2014-09-06"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -228,7 +228,7 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 
 ### Art. 22 Montant des subsides <a id="art-22"></a>
 
-1 Le montant des subsides est fixé par le Conseil d’Etat. 2 Le montant des subsides dépend du revenu au sens de l’article 21 et des charges de famille assumées par l’assuré. Il peut être différent pour les enfants et les adultes. 3 L’état civil de l’assuré ne peut être un critère d’attribution. 4 Plusieurs paliers progressifs sont constitués.(18) 5 Le montant des subsides ne peut être supérieur à la prime de l’assurance obligatoire des soins. 6 Les bénéficiaires de prestations complémentaires à l'AVS/AI ont droit à un subside égal au montant de leur prime d'assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le département fédéral de l'intérieur.(25) 7 Les bénéficiaires de prestations complémentaires familiales ont droit à un subside dont le montant est déterminé par le service. Il correspond à l'excédent des dépenses, mais au maximum à la prime moyenne cantonale incluse dans les dépenses reconnues pour le calcul des prestations complémentaires familiales.(25) 8 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.(25)
+1 Le montant des subsides est fixé par le Conseil d’Etat. 2 Le montant des subsides dépend du revenu au sens de l’article 21 et des charges de famille assumées par l’assuré. Il peut être différent pour les enfants et les adultes. 3 L’état civil de l’assuré ne peut être un critère d’attribution. 4 Plusieurs paliers progressifs sont constitués.(18) 5 Le montant des subsides ne peut être supérieur à la prime de l’assurance obligatoire des soins. 6 Les bénéficiaires d’une prestation annuelle, fédérale et/ou cantonale, complémentaire à l’AVS/AI versée par le service ont droit à un subside égal au montant de leur prime d’assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur. Les personnes qui ont un excédent de ressources inférieur à la prime moyenne cantonale ont droit à un subside équivalent à la différence entre la prime moyenne cantonale et l’excédent de ressources.(30) 7 Les bénéficiaires de prestations complémentaires familiales ont droit à un subside dont le montant est déterminé par le service. Il correspond à l'excédent des dépenses, mais au maximum à la prime moyenne cantonale incluse dans les dépenses reconnues pour le calcul des prestations complémentaires familiales.(25) 8 Pour le calcul et la distribution des subsides, le service de l’assurance-maladie reçoit sans frais, dans les délais fixés par le département, les informations nécessaires des départements et des services concernés, des assureurs et des ayants droit. Il peut demander leur concours, qui ne peut être refusé.(25) 9 Le Conseil d’Etat détermine par règlement les conditions d’application de l’alinéa 6.(30)
 
 ### Art. 23(7) Procédure d'attribution des subsides et attestation <a id="art-23"></a>
 
@@ -323,7 +323,7 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 
 #### Art. 39 Compétences, nominations <a id="art-39"></a>
 
-1 Un Tribunal arbitral (ci-après : tribunal) est chargé aux termes de l'article 27bis de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, de l'article 89 de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, de l'article 57 de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, et de l'article 27 de la loi fédérale sur l'assurance militaire, du 19 juin 1992, de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 4 ans par le Conseil d'Etat, sur proposition des organismes et groupements intéressés.(28) 2 La compétence de ce tribunal s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
+1 Un Tribunal arbitral (ci-après : tribunal) est chargé aux termes de l'article 27bis de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, de l'article 89 de la loi fédérale sur l'assurance-maladie, du 18 mars 1994, de l'article 57 de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, et de l'article 27 de la loi fédérale sur l'assurance militaire, du 19 juin 1992, de trancher les litiges entre assureurs et fournisseurs de prestations. Il est nommé pour 5 ans par le Conseil d'Etat, sur proposition des organismes et groupements intéressés.(31) 2 La compétence de ce tribunal s’étend aux contestations entre assureurs et fournisseurs de prestations ayant trait aux assurances complémentaires (art. 12, al. 2, LAMal).
 
 #### Art. 40 Membres <a id="art-40"></a>
 
@@ -474,3 +474,5 @@ n.t. : section 5 du chap. III, 10, 11, 31; a. : 23A/5
 | 28. n. : 40/1s, 40/1t, 40/1u; n.t. : 39/1 | 12.10.2012 | 08.12.2012 |
 |---|---|---|
 | 29. n.t. : 21/2 | 05.06.2014 | 06.09.2014 |
+| 30. n. : 22/9; n.t. : 22/6 | 18.12.2014 | 01.07.2015 |
+| 31. n.t. : 39/1 | 15.10.2015 | 19.12.2015 |

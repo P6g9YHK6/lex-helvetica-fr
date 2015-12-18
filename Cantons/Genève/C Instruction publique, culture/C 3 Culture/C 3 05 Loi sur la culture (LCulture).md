@@ -4,7 +4,7 @@ nr: "C 3 05"
 title: "Loi sur la culture"
 short: "LCulture"
 link: "https://www.lexfind.ch/fe/de/tol/31140"
-version_date: "2013-07-27"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "1996-08-17"
 source_format: "pdf"
@@ -38,7 +38,7 @@ La présente loi-cadre a pour objet de définir le rôle et les tâches du canto
 
 ### Art. 4 Rôle du canton <a id="art-4"></a>
 
-1 En concertation avec les villes et les communes, le canton établit une politique culturelle coordonnée notamment par la répartition des compétences entre les collectivités publiques. 2 Sur cette base, le canton fixe les grandes orientations et les priorités de sa politique culturelle ainsi que les mesures de financement y relatives, tous les 4 ans, dans le programme de législature. 3 Il instaure, avec la Ville de Genève et les autres communes, la consultation des milieux culturels par le biais du conseil consultatif de la culture prévu au chapitre IV. 4 Il veille à ce que le principe de concertation énoncé à l’alinéa 1 soit respecté.
+1 En concertation avec les villes et les communes, le canton établit une politique culturelle coordonnée notamment par la répartition des compétences entre les collectivités publiques. 2 Sur cette base, le canton fixe les grandes orientations et les priorités de sa politique culturelle ainsi que les mesures de financement y relatives dans le programme de législature. (1) 3 Il instaure, avec la Ville de Genève et les autres communes, la consultation des milieux culturels par le biais du conseil consultatif de la culture prévu au chapitre IV. 4 Il veille à ce que le principe de concertation énoncé à l’alinéa 1 soit respecté.
 
 ### Art. 5 Tâches <a id="art-5"></a>
 
@@ -59,7 +59,7 @@ Le montant de l’attribution annuelle pour les tâches décrites à l’article
 
 ### Art. 7 Formes de soutien <a id="art-7"></a>
 
-1 Pour accomplir ses tâches, le canton alloue des subventions conformément à la loi sur les indemnités et les aides financières, du 15 décembre 2005. 2 Les subventions cantonales sont prioritairement destinées au financement des institutions d’intérêt stratégique. 3 Le canton peut soutenir les artistes et promouvoir la relève artistique notamment en allouant des bourses, des prix ainsi que des aides à la création ou en mettant à disposition des ateliers et résidences d’artistes en Suisse ou à l’étranger. 4 Le cantonpeut allouer des aides individuelles dans le cadre de l’accès et de l’encouragement à la culture. 5 Le canton peut commander et acquérir des œuvres, mobiles ou intégrées aux bâtiments et espaces publics, conformément à la loi relative au Fonds cantonal d’art contemporain, du 7 mai 2010.
+1 Pour accomplir ses tâches, le canton alloue des subventions conformément à la loi sur les indemnités et les aides financières, du 15 décembre 2005. 2 Les subventions cantonales sont prioritairement destinées au financement des institutions d’intérêt stratégique. 3 Le canton peut soutenir les artistes et promouvoir la relève artistique notamment en allouant des bourses, des prix ainsi que des aides à la création ou en mettant à disposition des ateliers et résidences d’artistes en Suisse ou à l’étranger. 4 Le canton peut allouer des aides individuelles dans le cadre de l’accès et de l’encouragement à la culture. 5 Le canton peut commander et acquérir des œuvres, mobiles ou intégrées aux bâtiments et espaces publics, conformément à la loi relative au Fonds cantonal d’art contemporain, du 7 mai 2010.
 
 ### Art. 8 Infrastructures des institutions et lieux culturels <a id="art-8"></a>
 
@@ -122,4 +122,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Lsur la culture
 
-Modification : néant
+Modification :
+
+| 1. n.t. : 4/2 | 15.10.2015 | 19.12.2015 |
+|---|---|---|

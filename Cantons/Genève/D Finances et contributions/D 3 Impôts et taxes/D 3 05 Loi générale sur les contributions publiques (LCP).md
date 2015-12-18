@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2015-03-21"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -375,7 +375,7 @@ Sont exempts de tous droits pour les successions ouvertes dans le canton :
 
 ###### Art. 110A(19) Exonération de certaines successions d’étrangers <a id="art-110a"></a>
 
-1 Les successions des étrangers à la Suisse, qui n’y sont pas nés, n’y exercent pas et n’y ont jamais exercé d’activité lucrative, ouvertes dans le canton dès le 1 er janvier 1937, sont exonérées de tous droits de mutation pour les successibles de la première et de la seconde catégorie (héritiers en ligne directe et époux sans enfants). 2 L’exonération n’est accordée que pour autant que le conjoint réalise lui-même les conditions prévues par l’alinéa précédent. 3 L’exonération ne s’applique pas aux immeubles sis dans le canton.
+1 Les successions des étrangers à la Suisse, qui n’y sont pas nés, n’y exercent pas et n’y ont jamais exercé d’activité lucrative, ouvertes dans le canton dès le 1 er janvier 1937, sont exonérées de tous droits de mutation pour les successibles de la première et de la seconde catégorie (héritiers en ligne directe et époux sans enfants). 2 L’exonération n’est accordée que pour autant que le conjoint réalise lui‑même les conditions prévues par l’alinéa précédent. 3 L’exonération ne s’applique pas aux immeubles sis dans le canton.
 
 ###### Art. 111(244) <a id="art-111"></a>
 
@@ -387,7 +387,7 @@ Les dispositions des articles 97, 100, 101, 102, 104, 106, 107, 108 et 110 conce
 
 ###### Art. 113 <a id="art-113"></a>
 
-1 Les droits sont perçus sur la valeur des choses données à chaque donataire, sans aucune diminution pour les charges imposées au donataire. Donations successives 2 Dans le cas où un même donateur fait plusieurs donations successives à la même personne, le droit sur les donations postérieures est calculé en tenant compte du montant des donations antérieures. Donataire héritier du donateur 3 De même, lorsque le donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le legs mais, dans ce cas, sous déduction des charges qui peuvent avoir été antérieurement imposées au donataire. 4 Toutefois, dans les cas prévus par les deux alinéas précédents, il n’est pas tenu compte des donations antérieures pour le calcul des droits, quand il s’est écoulé un délai de plus de dix ans depuis la dernière donation.
+1 Les droits sont perçus sur la valeur des choses données à chaque donataire, sans aucune diminution pour les charges imposées au donataire. Donations successives 2 Dans le cas où un même donateur fait plusieurs donations successives à la même personne, le droit sur les donations postérieures est calculé en tenant compte du montant des donations antérieures. Donataire héritier du donateur 3 De même, lorsque le donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le legs mais, dans ce cas, sous déduction des charges qui peuvent avoir été antérieurement imposées au donataire. 4 Toutefois, dans les cas prévus par les deux alinéas précédents, il n’est pas tenu compte des donations antérieures pour le calcul des droits, quand il s’est écoulé un délai de plus de 10 ans depuis la dernière donation.
 
 ###### Art. 114 Donation par contrat de mariage <a id="art-114"></a>
 
@@ -1423,7 +1423,7 @@ La taxe professionnelle communale de chaque contribuable est établie sur la bas
 
 ##### Art. 303(150) Répartition des éléments de taxation <a id="art-303"></a>
 
-1 La taxe d’un contribuable qui exerce son activité sur le territoire de plusieurs communes est calculée pour chaque commune sur les éléments de taxation afférents à chacune d’elles. 2 S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la contestation devant le département. La décision du département peut faire l’objet d’un recours au Tribunal administratif de première instance(236), conformément à l’article 315.(226)
+1 La taxe d’un contribuable qui exerce son activité sur le territoire de plusieurs communes est calculée pour chaque commune sur les éléments de taxation afférents à chacune d’elles. 2 S’il y a contestation quant à l’attribution des éléments de taxation, les autorités de taxation peuvent porter la contestation devant le département. Le contribuable ou l'autorité de taxation peuvent recourir au Tribunal administratif de première instance contre la décision du département, dans les 30 jours dès sa notification conformément aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001.(245)
 
 ##### Art. 303A(150) Double imposition <a id="art-303a"></a>
 
@@ -1475,7 +1475,7 @@ Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une
 
 ##### Art. 307B(150) Calcul des coefficients sur le chiffre des affaires <a id="art-307b"></a>
 
-Principes 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. Règlement 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
+1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. Règlement 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
 
 ##### Art. 308(150) Arrondi <a id="art-308"></a>
 
@@ -1532,31 +1532,19 @@ Sur demande du contribuable, le conseil administratif ou le maire peuvent étend
 
 1 L’autorité de taxation est constituée par le maire ou un conseiller administratif. 2 Cette autorité peut déléguer sa fonction à un adjoint du maire ou à un service municipal placé sous sa responsabilité. 3 Cependant, elle ne peut déléguer sa compétence d’accorder des remises de taxe professionnelle communale au sens de l’article 317 ainsi que des allégements fiscaux au sens de l’article 310C.
 
-##### Art. 312(150) Commission de réclamation <a id="art-312"></a>
-
-1 Il est institué dans chaque commune une commission chargée de connaître des réclamations sur les bordereaux de taxe professionnelle communale. 2 Les membres de l’autorité de taxation ne peuvent faire partie de la commission de réclamation. 3 Cette commission est composée de :
-
-- a) 9 membres pour les communes de plus de 10 000 habitants;
-- b) 5 membres pour les autres communes.
-
-4 Le mode de nomination des commissaires est le suivant :
-
-- a) dans les communes de plus de 10 000 habitants, 2 membres sont nommés par le Conseil d’Etat, 2 par le conseil administratif et 5 par le conseil municipal;
-- b) dans les autres communes, 1 membre est nommé par le Conseil d’Etat, 1 par le conseil administratif ou le maire et ses adjoints et 3 par le conseil municipal.
-
-5 Les commissaires peuvent être pris en dehors de ces autorités, mais ils doivent être choisis parmi les citoyens éligibles au conseil municipal. Le mandat de celui qui cesse d’être éligible dans la commune prend fin après un délai de 3 mois. 6 Les membres désignent leur président et leur secrétaire lors de leur première séance. (234) 7 Il est pourvu aux vacances qui peuvent survenir. Le commissaire nommé en remplacement d’un autre n’est élu que pour la période pendant laquelle le membre qu’il remplace devait exercer ses fonctions.
+##### Art. 312(245) <a id="art-312"></a>
 
 ##### Art. 313(150) Secret fiscal et devoirs de fonction <a id="art-313"></a>
 
-1 Les membres de l’autorité de taxation prêtent, devant le conseil administratif, le maire ou un de ses adjoints, le serment de remplir leurs fonctions avec zèle et impartialité et de garder le secret le plus absolu sur toutes les déclarations, documents, opérations et communications dont ils ont eu connaissance. 2 Toutefois, l’autorité communale de taxation est autorisée à communiquer les renseignements nécessaires à l’application de la loi sur le tourisme, du 24 juin 1993, respectivement et exclusivement au personnel de l’autorité de perception des taxes de séjour et de tourisme.(181) 3 Les membres de la commission de réclamation prêtent, devant le conseil administratif, le maire ou un de ses adjoints, le serment de garder le secret le plus absolu sur toutes les déclarations et communications dont ils ont eu connaissance, ainsi que sur leurs délibérations.(181) 4 Tout membre de la commission de réclamation qui enfreint le secret peut être révoqué de ses fonctions par le Conseil d’Etat et n’est pas rééligible. (181)
+1 Les membres de l’autorité de taxation prêtent, devant le conseil administratif, le maire ou un de ses adjoints, le serment de remplir leurs fonctions avec zèle et impartialité et de garder le secret le plus absolu sur toutes les déclarations, documents, opérations et communications dont ils ont eu connaissance. 2 Toutefois, l’autorité communale de taxation est autorisée à communiquer les renseignements nécessaires à l’application de la loi sur le tourisme, du 24 juin 1993, respectivement et exclusivement au personnel de l’autorité de perception des taxes de séjour et de tourisme.(181)
 
 ##### Art. 314(150) Réclamation <a id="art-314"></a>
 
-1 Tout contribuable peut présenter une réclamation au sujet de sa taxation. 2 Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation à l’intention de la commission de réclamation, dans un délai de 30 jours à compter de la réception des bordereaux de taxe professionnelle communale, sous peine de forclusion. 3 L’autorité de taxation soumet les réclamations à la commission qui se prononce à la majorité absolue des membres présents. Ses décisions sont immédiatement transmises au département lorsque celui-ci est chargé du recouvrement de la taxe professionnelle communale. 4 Il doit être tenu un procès-verbal des délibérations et des décisions prises lors de chaque séance.
+1 Tout contribuable peut présenter une réclamation au sujet de sa taxation. 2 Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation, dans un délai de 30 jours à compter de la réception des bordereaux de taxe professionnelle communale, sous peine de forclusion.(245) 3 L’autorité de taxation se prononce sur la réclamation. Ses décisions sont immédiatement transmises au département lorsque celui-ci est chargé du recouvrement de la taxe professionnelle communale.(245)
 
 ##### Art. 315(226) Recours au Tribunal administratif de première instance (236) <a id="art-315"></a>
 
-1 Le contribuable ou l’autorité de taxation peuvent recourir au Tribunal administratif de première instance (236) contre la décision de la commission de réclamation, dans les 30 jours dès sa notification et comme il est prévu aux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001. 2 Sur leur demande, le Tribunal administratif de première instance(236) doit entendre le contribuable ou son mandataire et les représentants de l’autorité de taxation de la commune intéressée. 3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis au Tribunal administratif de première instance (236), ils ne peuvent être communiqués au contribuable recourant.
+1 Le contribuable peut recourir au Tribunal administratif de première instance contre la décision sur réclamation de l'autorité de taxation, dans les 30 jours dès sa notification conformémentaux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001. (245) 2 Sur leur demande, le Tribunal administratif de première instance(236) doit entendre le contribuable ou son mandataire et les représentants de l’autorité de taxation de la commune intéressée. 3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis au Tribunal administratif de première instance (236), ils ne peuvent être communiqués au contribuable recourant.
 
 ##### Art. 316(226) Recours à la chambre administrative de la Cour de justice (236) <a id="art-316"></a>
 
@@ -1574,9 +1562,9 @@ En cas de recours du contribuable ou de l’autorité de taxation à la chambre 
 
 1 Lorsque le département procède au recouvrement de la taxe professionnelle communale, les communes concernées lui fournissent à cet effet leur rôle définitif et les montants des bordereaux à percevoir. 2 En fin d’année, le département remet à ces communes le détail du compte de chaque contribuable.
 
-##### Art. 318B(150) Frais <a id="art-318b"></a>
+##### Art. 318B(245) Frais <a id="art-318b"></a>
 
-Les frais occasionnés par la tenue du rôle des contribuables, leur taxation et la perception de la taxe professionnelle communale, ainsi que par l’organisation et le fonctionnement des commissions de réclamation, sont à la charge des communes.
+Les frais occasionnés par la tenue du rôle des contribuables, leur taxation et la perception de la taxe professionnelle communale sont à la charge des communes.
 
 ##### Art. 318C(225) Troisième partie de la loi <a id="art-318c"></a>
 
@@ -1955,7 +1943,9 @@ d) bateau à voile de plus de 15 m 2 de surface vélique :
 
 1° jusqu’à 5 mètres de longueur 50 F
 
-2° plus de 5 mètres et jusqu’à 8,5 mètres 85 F 3° plus de 8,5 mètres et jusqu’à 10,5 mètres 125 F
+2° plus de 5 mètres et jusqu’à 8,5 mètres 85 F
+
+3° plus de 8,5 mètres et jusqu’à 10,5 mètres 125 F
 
 4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre 35 F
 
@@ -2042,7 +2032,7 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 
 ### Art. 459(234) Dispositions transitoires <a id="art-459"></a>
 
-Les membres des commissions de réclamation instituées par l’article 312 nommés au moment de l’entrée en vigueur de la présente modification restent en fonction jusqu’au 31 mai 2011. Le mandat suivant court du 1er juin 2011 au 31 mai 2014. Dès 2014, la durée du mandat et le moment du renouvellement correspondent à ce qui est prévu par l’article 2, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009.
+1 Les membres des commissions de réclamation instituées par l’article 312 nommés au moment de l’entrée en vigueur de la présente modification restent en fonction jusqu’au 31 mai 2011. Le mandat suivant court du 1er juin 2011 au 31 mai 2014. Dès 2014, la durée du mandat et le moment du renouvellement correspondent à ce qui est prévu par l’article 2, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009. Modification du 15 octobre 2015 2 Les commissions de réclamation en matière de taxe professionnelle communale sont dissoutes de plein droit dès l'entrée en vigueur de la loi 11458. Les réclamations pendantes devant ces commissions et formées avant son entrée en vigueur sont transmises d'office aux autorités de taxation en matière de taxe professionnelle communale.(245)
 
 ### Extrait des dispositions transitoires de la modification du 16 octobre 1986
 
@@ -2531,3 +2521,5 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 243\. n.t. : rectification selon 7C/1, B 2 05 (266, 404, 424, 429/2, 436/2) 15.05.2014 15.05.2014
 
 244\. n.t. : 112; a. : 111, 122, 127 23.01.2015 21.03.2015
+
+245\. n. : 459/2; 15.10.2015 19.12.2015 n.t. : 303/2, 314/2, 314/3, 315/1, 318B; a. : 312, 313/3, 313/4, 314/4

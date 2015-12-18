@@ -4,7 +4,7 @@ nr: "J 6 29"
 title: "Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 short: "LSAPE"
 link: "https://www.lexfind.ch/fe/de/tol/31676"
-version_date: "2011-09-01"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2004-01-10"
 source_format: "pdf"
@@ -97,9 +97,9 @@ Le canton veille à permettre la prise en charge en urgence des enfants lorsque 
 
 ## Art. 17(5) <a id="art-17"></a>
 
-## Art. 18 Rapport d’évaluation <a id="art-18"></a>
+## Art. 18(7) Rapport d’évaluation <a id="art-18"></a>
 
-Le Conseil d'Etat présente un rapport d’évaluation en termes qualitatif et quantitatif tous les 4 ans. Le premier rapport intervient fin 2005.
+Le Conseil d'Etat présente un rapport d’évaluation en termes qualitatif et quantitatif tous les 5 ans. Le premier rapport intervient fin 2005.
 
 ## Art. 19 Dispositions d'application <a id="art-19"></a>
 
@@ -126,3 +126,6 @@ Modifications :
 | 6. n. : (d. : 11 >> 12) 11; | 11.02.2011 | 01.09.2011 |
 
 n.t. : intitulé de la loi, 1/a, 2/2, 3/1, 4, 7/1, 9, 10, 12/3, 12/4
+
+| 7. n.t. : 18 | 15.10.2015 | 19.12.2015 |
+|---|---|---|
