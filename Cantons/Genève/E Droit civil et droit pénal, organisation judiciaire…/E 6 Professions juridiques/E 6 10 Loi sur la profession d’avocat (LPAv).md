@@ -4,7 +4,7 @@ nr: "E 6 10"
 title: "Loi sur la profession d’avocat"
 short: "LPAv"
 link: "https://www.lexfind.ch/fe/de/tol/31362"
-version_date: "2014-10-01"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -104,7 +104,7 @@ La commission du barreau exerce les compétences dévolues à l’autorité de s
 
 ### Art. 16 Nomination <a id="art-16"></a>
 
-1 Il est procédé tous les 4 ans, au début de l’année qui suit celle du renouvellement du Grand Conseil et du Conseil d’Etat, à la désignation des membres de la commission du barreau. Ces membres entrent en fonctions le 1er mars de cette année. Ils ne sont pas rééligibles au-delà de 12 ans. 2 Il est procédé simultanément à la désignation d’un nombre égal de suppléants, choisis selon les mêmes règles que les titulaires. 3 Le Grand Conseil élit des membres titulaires et suppléants de partis différents. Le Conseil d’Etat veille à ce que les partis au Grand Conseil soient équitablement représentés au sein de la commission, tant en ce qui concerne les titulaires que les suppléants. 4 La composition de la commission est fixée par arrêté du Conseil d’Etat.
+1 Il est procédé au début de la législature à la désignation des membres de la commission du barreau. Ces membres entrent en fonctions le 1 er décembre. Ils ne sont pas rééligibles au-delà de 10 ans.(13) 2 Il est procédé simultanément à la désignation d’un nombre égal de suppléants, choisis selon les mêmes règles que les titulaires. 3 Le Grand Conseil élit des membres titulaires et suppléants de partis différents. Le Conseil d’Etat veille à ce que les partis au Grand Conseil soient équitablement représentés au sein de la commission, tant en ce qui concerne les titulaires que les suppléants. 4 La composition de la commission est fixée par arrêté du Conseil d’Etat.
 
 ### Art. 17 Organisation <a id="art-17"></a>
 
@@ -338,7 +338,7 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 7 En tous les cas, les avocats stagiaires ayant prêté serment avant le 1 er janvier 2011 effectuent un stage d’une durée de 24 mois et peuvent se voir confier des nominations d’office. (2) 8 Les avocats stagiaires s’étant déjà présentés, avant le 1 er janvier 2011, à une tentative ou plus de l’examen final de brevet d’avocat terminent leur parcours sous le régime du règlement d’application de la présente loi, dans sa teneur au 1er janvier 2009.(2) 9 L’examen final du brevet d’avocat mentionné à l’alinéa 6, lettre a, et à l’alinéa 8 ci-dessus est organisé par la commission constituée à cet effet par le Conseil d’Etat et autonome de l’Ecole d’avocature. Cette commission sera dissoute de plein droit lorsqu’il n’y aura plus de candidat. En dérogation à l’article 8, alinéa 1, lettre a, de la loi sur les commissions officielles, du 18 septembre 2009, des magistrats du pouvoir judiciaire peuvent siéger au sein de la commission d’examens; en application de l’article 16, alinéa 1, in fine, de la loi sur les commissions officielles, du 18 septembre 2009, les magistrats du pouvoir judiciaire ne sont pas rémunérés, sauf pour la préparation et la correction des examens écrits.(2)
 
-### Liste des infractions devant être considérées comme graves au sens de l’article 8A
+### Liste des infractions devant être considérées comme graves au sens de l’article 8A (8)
 
 - 1. Art. 111 (meurtre)
 - 2. Art. 112 (assassinat)
@@ -382,9 +382,7 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 25\. Art. 156 ch. 1 (extorsion et chantage avec plancher de 100 000 F)
 
-26\. Art. 156 ch. 2 (extorsion et chantage par métier)
-
-27\. Art. 156 ch. 3 (extorsion et chantage aggravés)
+26\. Art. 156 ch. 2 (extorsion et chantage par métier) 27. Art. 156 ch. 3 (extorsion et chantage aggravés)
 
 28\. Art. 156 ch. 4 (extorsion et chantage aggravés)
 
@@ -422,7 +420,9 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 45\. Art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues)
 
-46\. Art. 193 (abus de la détresse) 47. Art. 195 (encouragement à la prostitution)
+46\. Art. 193 (abus de la détresse)
+
+47\. Art. 195 (encouragement à la prostitution)
 
 48\. Art. 221 al. 1 (incendie intentionnel)
 
@@ -472,9 +472,7 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 71\. Art. 266 (atteinte à l’indépendance de la Confédération)
 
-72\. Art. 266 bis (entreprises et menées de l’étranger contre la sécurité de la Suisse)
-
-73\. Art. 267 ch. 1 (trahison diplomatique)
+72\. Art. 266 bis (entreprises et menées de l’étranger contre la sécurité de la Suisse) 73. Art. 267 ch. 1 (trahison diplomatique)
 
 74\. Art. 271 ch. 1 in fine et ch. 2 (actes exécutés sans droit pour un Etat étranger)
 
@@ -552,3 +550,4 @@ n.t. : 41A
 
 | 12. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 15.05.2014 | 15.05.2014 |
 |---|---|---|
+| 13. n.t. : 16/1 | 15.10.2015 | 19.12.2015 |
