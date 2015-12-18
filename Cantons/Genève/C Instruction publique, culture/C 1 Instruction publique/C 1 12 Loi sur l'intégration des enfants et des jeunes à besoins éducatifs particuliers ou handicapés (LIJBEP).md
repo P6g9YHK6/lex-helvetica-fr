@@ -4,7 +4,7 @@ nr: "C 1 12"
 title: "Loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés"
 short: "LIJBEP"
 link: "https://www.lexfind.ch/fe/de/tol/31837"
-version_date: "2014-01-01"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -55,7 +55,7 @@ De la naissance à l'âge de vingt ans révolus, les enfants et les jeunes qui o
 - b) des mesures de pédagogie spécialisée dans une école ordinaire ou dans une école spécialisée;
 - c) la prise en charge en structure de jour ou à caractère résidentiel dans une institution de pédagogie spécialisée.
 
-2 Les transports nécessaires et les frais correspondants sont pris en charge pour les enfants et les jeunes qui, du fait de leur handicap, ne peuvent se déplacer par leurs propres moyens entre leur domicile et l'établissement scolaire et/ou le lieu de thérapie. 3 Le catalogue des mesures de pédagogie spécialisée dans une école ordinaire ou dans une école spécialisée est fixé par le règlement. Ce catalogue est soumis, annuellement, à la commission consultative de l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés pour consultation.
+2 Les transports nécessaires et les frais correspondants sont pris en charge pour les enfants et les jeunes qui, du fait de leur handicap, ne peuvent se déplacer par leurs propres moyens entre leur domicile et l'établissement scolaire et/ou le lieu de thérapie. 3 Le catalogue des mesures de pédagogie spécialisée dans une école ordinaire ou dans une école spécialisée est fixé par le règlement. Ce catalogue est soumis, annuellement, à la commission consultative et de suivi de l’école inclusive pour consultation.(4)
 
 ## Art. 8 Signalement précoce et information <a id="art-8"></a>
 
@@ -67,23 +67,15 @@ Afin de garantir les meilleures chances d’autonomie à la majorité :
 - d) lorsque l'enfant atteint l’âge de scolarité obligatoire, les parents l’inscrivent à l’école conformément aux articles 21 à 23 du règlement de l’enseignement primaire, du 7 juillet
 - 1993.
 
-## Art. 9 Commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés <a id="art-9"></a>
+## Art. 9(4) Commission consultative et de suivi de l’école inclusive <a id="art-9"></a>
 
-1 Une commission consultative de l'intégration des enfants ou jeunes à besoins éducatifs particuliers ou handicapés est chargée de :
+1 Une commission consultative et de suivi de l’école inclusive est chargée de :
 
-- a) fournir des préavis au département de l’instruction publique, de la culture et du sport (1) (ci-après : département) en matière de politique d’intégration des bénéficiaires;
-- b) étudier et proposer au département toute mesure de nature à favoriser l’intégration;
+- a) fournir des préavis au département de l’instruction publique, de la culture et du sport (ci-après : département) dans le cadre du développement d’une école inclusive qui vise à maintenir ou à intégrer à l’école ordinaire les élèves à besoins spécifiques ou souffrant d’un handicap et à soutenir tous les élèves quelles que soient leurs difficultés ou leurs capacités;
+- b) étudier et proposer au département toute mesure de nature à favoriser l’intégration ou le maintien des élèves en école ordinaire et à les soutenir dans leurs difficultés ou leurs capacités;
 - c) veiller à la coordination des efforts fournis en la matière.
 
-2 Le Conseil d'Etat nomme les 14 membres de cette commission consultative présidée par le chef du département ou son représentant, soit :
-
-- a) 4 représentants de l'Etat;
-- b) 3 représentants d'associations réunissant les personnes handicapées, les parents ou les proches des personnes handicapées et 2 représentants d'associations de parents d'élèves;
-- c) 1 représentant de la petite enfance;
-- d) 1 représentant médical, pédiatre ou pédopsychiatre;
-- e) 1 représentant des associations professionnelles de logopédie ou de psychomotricité;
-- f) 1 représentant professionnel des institutions de pédagogie spécialisée privées;
-- g) 1 représentant pour l'intégration professionnelle des enfants et des jeunes handicapés ou à besoins éducatifs particuliers.
+2 Le Conseil d'Etat nomme les membres de cette commission consultative ainsi que son président ou sa présidente. La composition et le fonctionnement de cette commission sont fixés par voie réglementaire.
 
 ## Art. 10 Voies de recours <a id="art-10"></a>
 
@@ -117,3 +109,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (10/1) | 01.01.2011 | 01.01.2011 |
 | 3. n.t. : 5/1 | 04.10.2013 | 01.01.2014 |
+| 4. n.t. : 7/3, 9 | 15.10.2015 | 19.12.2015 |

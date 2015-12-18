@@ -4,7 +4,7 @@ nr: "F 1 50"
 title: "Loi sur l’organisation des établissements et le statut du personnel pénitentiaires"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2014-05-15"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
@@ -156,9 +156,9 @@ Tout fonctionnaire a le droit de résigner sa fonction moyennant un préavis don
 
 Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
 
-### Art. 20A(15) Proposition de réintégration par la chambre administrative de la Cour de justice(22) <a id="art-20a"></a>
+### Art. 20A(27) Proposition de réintégration par la chambre administrative de la Cour de justice (22) <a id="art-20a"></a>
 
-1 La chambre administrative de la Cour de justice (22) qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (22) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération; concernant le fonctionnaire en période d'épreuve, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque la chambre administrative de la Cour de justice (22) a constaté l'absence de violation des devoirs de service ou de fonction.
+1 Si la chambre administrative de la Cour de justice retient que la résiliation ou le non-renouvellement des rapports de service ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration. 2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. 3 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est en période d’épreuve, l’indemnité ne peut être supérieure à 6 mois.
 
 ## Chapitre IV Traitements et autres prestations
 
@@ -258,3 +258,4 @@ n.t. : 15, 17/1, 17/2, 17/3, 18/1, 18/6, 20/1, 20/2; a. : 30, 31
 | 24. n.t. : rectification selon 7C/1, B 2 05 (3/3) | 03.09.2012 | 03.09.2012 |
 | 25. n.t. : rectification selon 7C/1, B 2 05 (2) | 04.03.2013 | 04.03.2013 |
 | 26. n.t. : rectification selon 7C/1, B 2 05 (3/3) | 15.05.2014 | 15.05.2014 |
+| 27. n.t. : 20A | 16.10.2015 | 19.12.2015 |

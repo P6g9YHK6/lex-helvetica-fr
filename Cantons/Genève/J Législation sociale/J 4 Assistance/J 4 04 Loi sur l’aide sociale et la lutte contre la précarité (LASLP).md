@@ -4,7 +4,7 @@ nr: "J 4 04"
 title: "Loi sur l’aide sociale et la lutte contre la précarité"
 short: "LASLP"
 link: "https://www.lexfind.ch/fe/de/tol/31759"
-version_date: "2015-03-21"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2007-06-19"
 source_format: "pdf"
@@ -319,7 +319,7 @@ L’Hospice général peut demander au bénéficiaire de se soumettre à l’exa
 
 ###### Art. 42A(6) Principe <a id="art-42a"></a>
 
-1 Toute personne majeure bénéficiant de prestations d'aide financière met tout en œuvre pour retrouver un emploi. 2 A cette fin, elle peut bénéficier des mesures d'insertion professionnelle mises en place par l'Etat dans le cadre des dispositifs prévus par la présente loi ainsi que de l'allocation de retour en emploi et du programme d'emplois de solidarité sur le marché complémentaire prévus par la loi en matière de chômage, du 11 novembre 1983. 3 Dans la mise en place des mesures d'insertion professionnelle, l'Etat veille à éviter toute concurrence tant avec les entreprises commerciales genevoises, en particulier celles régies par des conventions collectives de travail, qu'au sein du secteur public ou subventionné. 4 Les bénéficiaires de prestations complémentaires familiales, au sens de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assuranceinvalidité, du 25 octobre 1968, peuvent bénéficier, à leur demande, des prestations prévues par le présent chapitre. 5 Le présent article ne consacre toutefois pas un droit pour le bénéficiaire d'obtenir une mesure déterminée.
+1 Toute personne majeure bénéficiant de prestations d'aide financière met tout en œuvre pour retrouver un emploi. 2 A cette fin, elle peut bénéficier des mesures d’insertion professionnelle mises en place par l’Etat dans le cadre des dispositifs prévus par la présente loi ainsi que de l’allocation de retour en emploi et des emplois de solidarité sur le marché complémentaire prévus par la loi en matière de chômage, du 11 novembre 1983.(11) 3 Dans la mise en place des mesures d'insertion professionnelle, l'Etat veille à éviter toute concurrence tant avec les entreprises commerciales genevoises, en particulier celles régies par des conventions collectives de travail, qu'au sein du secteur public ou subventionné. 4 Les bénéficiaires de prestations complémentaires familiales, au sens de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assuranceinvalidité, du 25 octobre 1968, peuvent bénéficier, à leur demande, des prestations prévues par le présent chapitre. 5 Le présent article ne consacre toutefois pas un droit pour le bénéficiaire d'obtenir une mesure déterminée.
 
 ###### Art. 42B(6) Stage d'évaluation à l'emploi <a id="art-42b"></a>
 
@@ -483,3 +483,5 @@ Modifications :
 9\. n. : (d. : 23/4 >> 23/5) 23/4; n.t. : 22, 23/1 05.06.2014 06.09.2014
 
 10\. n.t. : 4°cons. 23.01.2015 21.03.2015
+
+11\. n.t. : 42A/2 18.09.2015 19.12.2015
