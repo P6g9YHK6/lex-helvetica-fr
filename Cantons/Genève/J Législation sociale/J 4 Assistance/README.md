@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [J 4 04](J%204%2004%20Loi%20sur%20l%E2%80%99aide%20sociale%20et%20la%20lutte%20contre%20la%20pr%C3%A9carit%C3%A9%20%28LASLP%29.md) | Loi sur l’aide sociale et la lutte contre la précarité | LASLP | 2007-06-19 | 2015-03-21 |
+| [J 4 04](J%204%2004%20Loi%20sur%20l%E2%80%99aide%20sociale%20et%20la%20lutte%20contre%20la%20pr%C3%A9carit%C3%A9%20%28LASLP%29.md) | Loi sur l’aide sociale et la lutte contre la précarité | LASLP | 2007-06-19 | 2015-12-19 |
 | [J 4 04.01](J%204%2004.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27aide%20sociale%20et%20la%20lutte%20contre%20la%20pr%C3%A9carit%C3%A9%20%28RASLP%29.md) | Règlement d'application de la loi sur l'aide sociale et la lutte contre la précarité | RASLP | 2007-08-01 | 2015-01-01 |
 | [J 4 04.04](J%204%2004.04%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20de%20la%20politique%20d%27asile%20%28RComAsi%29.md) | Règlement instituant une commission consultative de la politique d'asile | RComAsi | 2010-06-01 | 2014-07-02 |
 | [J 4 06](J%204%2006%20Loi%20sur%20le%20revenu%20d%C3%A9terminant%20unifi%C3%A9%20%28LRDU%29.md) | Loi sur le revenu déterminant unifié | LRDU | 2007-01-01 | 2014-09-06 |

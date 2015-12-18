@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2015-02-04"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -269,7 +269,7 @@ Les dispositions de la présente section ont pour but d’encourager la restaura
 1 Le Conseil d'Etat sollicite du Grand Conseil les crédits d'investissements nécessaires pour financer :
 
 - a) l'allocation de subventions cantonales destinées à encourager la restauration de bâtiments;
-- b) l'engagement ou l'achèvement d'études ou de recensements permettant à l'autorité de prendre les mesures de protection instituées par la présente loi, en particulier le recensement et l'inscription à l'inventaire d'immeubles dignes d'être protégés. 2 La loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, est applicable. 3 Tous les 2 ans, le Conseil d'Etat transmet au Grand Conseil le rapport de la commission d'attribution.
+- b) l'engagement ou l'achèvement d'études ou de recensements permettant à l'autorité de prendre les mesures de protection instituées par la présente loi, en particulier le recensement et l'inscription à l'inventaire d'immeubles dignes d'être protégés. 2 La loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, est applicable.
 
 ### Art. 42C Bâtiments dignes d’intérêt(22) <a id="art-42c"></a>
 
@@ -279,9 +279,9 @@ Par bâtiment présentant un intérêt sur le plan du patrimoine, il faut en pri
 
 Le crédit est utilisé sous forme de subventions aux propriétaires d'immeubles.
 
-### Art. 42E Commission d’attribution(22) <a id="art-42e"></a>
+### Art. 42E(40) Commission d’attribution(22) <a id="art-42e"></a>
 
-1 La commission chargée de préaviser l'attribution de subventions est composée des membres du conseil consultatif du Fonds cantonal des monuments, de la nature et des sites, auxquels sont adjoints trois membres représentant respectivement les milieux immobiliers, de la construction et des locataires. 2 Ces trois membres sont nommés par le Conseil d'Etat.
+La commission des monuments, de la nature et des sites est chargée de préaviser l'attribution de subventions.
 
 ### Art. 42F Ayants droit(22) <a id="art-42f"></a>
 
@@ -293,7 +293,7 @@ Le crédit est utilisé sous forme de subventions aux propriétaires d'immeubles
 
 ### Art. 42H Décision(22) <a id="art-42h"></a>
 
-1 Le département, sur préavis de la commission d’attribution, statue sur chaque demande de subvention. Voie de recours 2 Cette décision est susceptible d’un recours au Conseil d’Etat dans les 10 jours dès sa notification. (31)
+1 Le département, sur préavis de la commission des monuments, de la nature et des sites, statue sur chaque demande de subvention. (40) Voie de recours 2 Cette décision est susceptible d’un recours au Conseil d’Etat dans les 10 jours dès sa notification. (31)
 
 ## Chapitre VII Autorités
 
@@ -314,7 +314,7 @@ Le Conseil d’Etat désigne, par voie réglementaire, l’autorité chargée de
 1 Le Conseil d’Etat nomme, au début de chaque législature, une commission cantonale des monuments, de la nature et des sites. Composition et présidence 2 Cette commission est composée comme suit : (5) a) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier; (5)
 
 - b) 3 membres sur proposition de l’Association des communes genevoises, dont 1 désigné par la Ville de Genève; (5)
-- c) au maximum 11 membres titulaires et 3 membres suppléants, dont une majorité des membres titulaires et suppléants doivent être des délégués d'associations d'importance cantonale poursuivant les buts énoncés à l'article 1, les autres membres comprenant un délégué d'AgriGenève et des spécialistes des domaines soumis à l'appréciation de la commission.(32) 3 La commission est présidée par l’un de ses membres, élu pour une année, sous réserve d’approbation du Conseil d’Etat. Ce mandat est renouvelable. (b)
+- c) au maximum 11 membres titulaires et 3 membres suppléants, dont une majorité des membres titulaires et suppléants doivent être des délégués d'associations d'importance cantonale poursuivant les buts énoncés à l'article 1, les autres membres comprenant un délégué d'AgriGenève et des spécialistes des domaines soumis à l'appréciation de la commission.(32) 3 La commission est présidée par l'un de ses membres, élu pour une année, sous réserve d’approbation du Conseil d’Etat. Ce mandat est renouvelable. (40)
 
 ### Art. 47 Compétence <a id="art-47"></a>
 
@@ -515,3 +515,4 @@ n.t. : 7/2, 10/3, 62/3, 63; a. : 39A
 | 37. n. : 1/f | 16.11.2012 | 12.01.2013 |
 | 38. n.t. : 42B; a. : 72, 73, 74, 75, 76, 77 | 04.10.2013 | 01.01.2014 |
 | 39. n. : 47/4 | 24.01.2014 | 04.02.2015 |
+| 40. n.t. : 42E, 42H/1, 46/3; a. : 42B/3 | 15.10.2015 | 19.12.2015 |
