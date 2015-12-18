@@ -4,7 +4,7 @@ nr: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 short: "LComPS"
 link: "https://www.lexfind.ch/fe/de/tol/31732"
-version_date: "2014-05-15"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -63,7 +63,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 4 Nomination <a id="art-4"></a>
 
-1 Les membres de la commission de surveillance sont nommés pour une période de 4 ans. (6) 2 Le président et les membres visés par l'article 3, alinéas 3 et 4, de la présente loi sont nommés par le Conseil d'Etat, à l'exception des membres visés à l'article 3, alinéa 3, lettre i, qui sont nommés par le Grand Conseil.(6) 3 Deux des membres visés à l'article 3, alinéa 3, lettres a à c, doivent être choisis hors des établissements publics médicaux. (6) 4 Simultanément à la nomination des membres, il est procédé à la désignation d'un nombre égal de suppléants, choisis selon les mêmes règles.
+1 Le président et les membres visés par l'article 3, alinéas 3 et 4, de la présente loi sont nommés par le Conseil d'Etat, à l'exception des membres visés à l'article 3, alinéa 3, lettre i, qui sont nommés par le Grand Conseil.(9) 2 Deux des membres visés à l'article 3, alinéa 3, lettres a à c, doivent être choisis hors des établissements publics médicaux. (9) 3 Simultanément à la nomination des membres, il est procédé à la désignation d'un nombre égal de suppléants, choisis selon les mêmes règles. (9)
 
 ### Art. 5 Suppléance <a id="art-5"></a>
 
@@ -210,3 +210,4 @@ n.t. : 1/2b, 3, 4/1, 4/2, 4/3, 7/1a, 7/1c, 7/2, 7/4, 12, 16/5, 18/1, 18/4, 20/2;
 | 7. n.t. : 10/1, 10/3 | 14.03.2014 | 10.05.2014 |
 |---|---|---|
 | 8. n.t. : rectification selon 7C/1, B 2 05 (2/1) | 15.05.2014 | 15.05.2014 |
+| 9. a. : 4/1 (d. : 4/2-4 >> 4/1-3) | 15.10.2015 | 19.12.2015 |
