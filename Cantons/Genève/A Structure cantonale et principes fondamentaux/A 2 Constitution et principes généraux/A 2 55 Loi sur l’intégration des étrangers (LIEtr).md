@@ -4,7 +4,7 @@ nr: "A 2 55"
 title: "Loi sur l’intégration des étrangers"
 short: "LIEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31236"
-version_date: "2014-09-01"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2001-09-15"
 source_format: "pdf"
@@ -35,8 +35,7 @@ La présente loi a pour but de favoriser des relations harmonieuses entre tous l
 Pour mettre en œuvre la politique d’intégration dont il détermine les lignes directrices, le Conseil d’Etat s’appuie sur les organes suivants :
 
 - a) le bureau de l’intégration des étrangers(1) (ci-après : bureau), dirigé par le délégué à l’intégration (ci-après : délégué);
-- b) le groupe interdépartemental de l’intégration (ci-après : groupe);
-- c) la commission consultative de l’intégration.
+- b) le groupe interdépartemental de l’intégration (ci-après : groupe).
 
 ## Chapitre II Bureau de l’intégration des étrangers(1) et délégué à l’intégration
 
@@ -63,7 +62,7 @@ Pour mettre en œuvre la politique d’intégration dont il détermine les ligne
 
 ### Art. 6 Compétences du délégué <a id="art-6"></a>
 
-1 Le délégué dirige le bureau et organise son activité. 2 Il entretient et développe les contacts et la collaboration entre les administrations, tant fédérales que cantonales et communales, ainsi qu’avec les organismes publics ou privés concernés par l’intégration des étrangers. 3 Il assure le suivi des subventions accordées aux associations oeuvrant dans le domaine de l’intégration. 4 Il peut, lorsqu’il le juge nécessaire, mandater ou s’associer des experts extérieurs à l’administration pour mener à bien certaines missions ou atteindre des objectifs précis et concrets. 5 Il préside le groupe et en assume le secrétariat. 6 Il assiste aux travaux de la commission consultative et en assume le secrétariat. 7 Chaque année, il convoque des Assises de l’intégration et en assume le secrétariat. 8 Il prépare, à l’intention du Conseil d’Etat, un rapport annuel, destiné au Grand Conseil, sur les activités menées dans le domaine de l’intégration des étrangers.
+1 Le délégué dirige le bureau et organise son activité. 2 Il entretient et développe les contacts et la collaboration entre les administrations, tant fédérales que cantonales et communales, ainsi qu’avec les organismes publics ou privés concernés par l’intégration des étrangers. 3 Il assure le suivi des subventions accordées aux associations oeuvrant dans le domaine de l’intégration. 4 Il peut, lorsqu’il le juge nécessaire, mandater ou s’associer des experts extérieurs à l’administration pour mener à bien certaines missions ou atteindre des objectifs précis et concrets. 5 Il préside le groupe et en assume le secrétariat. 6 Chaque année, il convoque des Assises de l’intégration et en assume le secrétariat. (4) 7 Il prépare, à l’intention du Conseil d’Etat, un rapport annuel, destiné au Grand Conseil, sur les activités menées dans le domaine de l’intégration des étrangers. (4)
 
 ## Chapitre III Activité interdépartementale
 
@@ -82,51 +81,33 @@ Pour mettre en œuvre la politique d’intégration dont il détermine les ligne
 - a) de renforcer la coordination et la collaboration interdépartementale pour aider à la mise en œuvre de la politique d’intégration au sein de l’administration;
 - b) d’avaliser les propositions des experts, des groupes de travail ou du bureau visant à proposer des modifications législatives ou réglementaires ou à avancer des solutions susceptibles d’harmoniser et de coordonner les procédures administratives.
 
-## Chapitre IV Commission consultative de l’intégration
+### Chapitre IV(4) Médiation relative aux pratiques administratives
 
-### Art. 10 Commission consultative <a id="art-10"></a>
-
-1 Il est constitué une commission consultative de 11 à 19 membres. 2 Ses membres sont nommés par le Conseil d’Etat pour une législature. 3 Elle est présidée par le chef du département chargé de l’intégration (ci‑après : département).
-
-### Art. 11 Composition <a id="art-11"></a>
-
-1 La commission est composée de représentants des communes, des partenaires sociaux, d’associations d’étrangers et d’associations ayant pour but l’intégration des étrangers. 2 Les représentants des associations d’étrangers sont désignés par les Assises de l’intégration. 3 Le délégué assiste aux travaux de la commission et en assume le secrétariat. 4 Elle se réunit au moins 4 fois par an, sur convocation du chef du département, ou à la demande de ⅔ de ses membres.
-
-### Art. 12 Attributions <a id="art-12"></a>
-
-La commission a notamment pour tâches :
-
-- a) de conseiller le chef du département sur l’évolution souhaitable de la politique d’intégration;
-- b) d’aider le délégué dans l’accomplissement de la réalisation des buts de la loi;
-- c) de contribuer, au besoin, à la mise en place des mécanismes propres à favoriser le rapprochement des diverses composantes de la population résidente du canton.
-
-## Chapitre V Médiation relative aux pratiques administratives
-
-### Art. 13 Désignation <a id="art-13"></a>
+#### Art. 10(4) Désignation <a id="art-10"></a>
 
 Le Conseil d’Etat nomme, pour la durée de la législature, un responsable auquel peut s’adresser toute personne qui s’estime victime d’une discrimination ou d’une inégalité, non fondées en droit, en raison d’une pratique administrative cantonale ou communale relative aux étrangers.
 
-### Art. 14 Attributions <a id="art-14"></a>
+#### Art. 11(4) Attributions <a id="art-11"></a>
 
 1 S’il considère l’allégation fondée, le responsable entreprend, après en avoir informé le bureau mais avec la discrétion qui sied, les démarches qu’il estime utiles auprès des autorités concernées afin de remédier à la discrimination ou à l’inégalité constatée. 2 Il peut au besoin instituer une médiation, le cas échéant d’entente avec le délégué. 3 Il peut soumettre des recommandations au bureau au cas où la pratique discriminatoire constatée serait susceptible de se reproduire.
 
-## Chapitre VI Evaluation
+### Chapitre V(4) Evaluation
 
-### Art. 15 Autorité compétente <a id="art-15"></a>
+#### Art. 12(4) Autorité compétente <a id="art-12"></a>
 
 Une commission d’évaluation indépendante est chargée d’évaluer la loi, son application et les différentes missions qui y sont décrites 2 ans après l’entrée en vigueur de la loi. Par la suite, l’évaluation a lieu tous les 4 ans.
 
-### Art. 16 Procédure <a id="art-16"></a>
+#### Art. 13(4) Procédure <a id="art-13"></a>
 
 La commission d’évaluation adresse son rapport et ses recommandations au Conseil d’Etat et au Grand Conseil qui l’entérine ou le complète de recommandations pour les 4 ans à venir.
 
-## Chapitre VII Dispositions finales et transitoires
+### Chapitre VI(4) Dispositions finales et transitoires
 
-### Art. 17 Dispositions d’exécution <a id="art-17"></a>
+#### Art. 14(4) Dispositions d’exécution <a id="art-14"></a>
 
 Le Conseil d’Etat édicte les dispositions d’application nécessaires.
 
-### Art. 18 Entrée en vigueur <a id="art-18"></a>
+#### Art. 15(4) Entrée en vigueur <a id="art-15"></a>
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
@@ -142,3 +123,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (4/2e) | 04.03.2013 | 04.03.2013 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (3/1) | 01.09.2014 | 01.09.2014 |
+| 4. a. : 2/c, 6/6 (d. : 6/7-8 >> 6/6-7), chap. IV ( d. : chap. V-VII >> chap. IV-VI), 10, 11, 12 ( d. : 13-18 >> 10-15) | 15.10.2015 | 19.12.2015 |
