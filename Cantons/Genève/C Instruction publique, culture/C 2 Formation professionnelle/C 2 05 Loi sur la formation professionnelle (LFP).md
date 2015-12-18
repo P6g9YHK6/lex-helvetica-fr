@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2014-02-15"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -514,21 +514,20 @@ Conformément à l’article 5 de la présente loi, l’office en collaboration 
 
 ### Art. 74 Conseil interprofessionnel pour la formation (CIF) <a id="art-74"></a>
 
-1 Il est institué un conseil interprofessionnel pour la formation, organe consultatif, chargé de donner des avis sur toutes les questions d’orientation, de formation professionnelle et de formation continue des adultes. 2 Les compétences du conseil interprofessionnel pour la formation s’étendent à l’ensemble des professions et des filières de formation régies par la loi fédérale ainsi que par la présente loi. 3 Le conseil interprofessionnel pour la formation est composé de 30 membres et d’un nombre égal de suppléants et de suppléantes nommés pour 4 ans par le Conseil d’Etat, soit :
+1 Il est institué un conseil interprofessionnel pour la formation, organe consultatif, chargé de donner des avis sur toutes les questions d’orientation, de formation professionnelle et de formation continue des adultes. 2 Les compétences du conseil interprofessionnel pour la formation s’étendent à l’ensemble des professions et des filières de formation régies par la loi fédérale ainsi que par la présente loi. 3 Le conseil interprofessionnel pour la formation est composé de 30 membres et d’un nombre égal de suppléants et de suppléantes nommés par le Conseil d’Etat, soit : (16) a) 10 personnes représentant les associations professionnelles d’employeurs et d'employeuses, proposées par celles-ci, en priorité désignées parmi des personnes émanant des milieux de la formation;
 
-- a) 10 personnes représentant les associations professionnelles d’employeurs et d'employeuses, proposées par celles-ci, en priorité désignées parmi des personnes émanant des milieux de la formation;
 - b) 10 personnes représentant les associations professionnelles de travailleurs et de travailleuses, proposées par celles-ci, en priorité désignées parmi des personnes émanant des milieux de la formation;
 - c) 10 personnes représentant l’Etat choisies au sein des départements et des établissements de droit public concernés.
 
 ### Art. 75 Bureau et secrétariat du conseil interprofessionnel pour la formation <a id="art-75"></a>
 
-1 Le conseil interprofessionnel pour la formation désigne pour 2 ans un bureau de 9 membres, composé de :
+1 Le conseil interprofessionnel pour la formation désigne pour 2 ans et 6 mois un bureau de 9 membres, composé de :
 
 - a) 3 personnes représentant les associations professionnelles d'employeurs et d'employeuses et une personne suppléante;
 - b) 3 personnes représentant les associations professionnelles de travailleurs et de travailleuses et une personne suppléante;
-- c) 3 personnes représentant l’Etat et une personne suppléante.
+- c) 3 personnes représentant l’Etat et une personne suppléante. (16)
 
-2 Parmi les membres du bureau, il désigne pour 2 ans, alternativement parmi les personnes représentant les associations professionnelles d'employeurs et d'employeuses ainsi que les associations professionnelles de travailleurs et de travailleuses, un président ou une présidente et un vice-président ou une vice-présidente. 3 L’office assure le secrétariat du conseil, lequel est chargé notamment d’assurer :
+2 Parmi les membres du bureau, il désigne pour 2 ans et 6 mois, alternativement parmi les personnes représentant les associations professionnelles d'employeurs et d'employeuses ainsi que les associations professionnelles de travailleurs et de travailleuses, un président ou une présidente et un vice-président ou une vice-présidente.(16) 3 L’office assure le secrétariat du conseil, lequel est chargé notamment d’assurer :
 
 - a) le bon fonctionnement du conseil, de son bureau et des commissions constituées;
 - b) la conduite des études en concertation étroite avec les services et les institutions concernés.
@@ -670,3 +669,4 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 | 13. n.t. : 61/1b | 04.10.2013 | 01.01.2014 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (60/5) | 15.02.2014 | 15.02.2014 |
 | 15. n.t. : 71A | 27.08.2015 | 01.09.2013 |
+| 16. n.t. : 74/3 phr. 1, 75/1, 75/2 | 15.10.2015 | 19.12.2015 |

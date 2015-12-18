@@ -4,7 +4,7 @@ nr: "A 2 60"
 title: "Loi sur l’action publique en vue d’un développement durable (Agenda 21)"
 short: "LDD"
 link: "https://www.lexfind.ch/fe/de/tol/31248"
-version_date: "2015-03-21"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2003-01-11"
 source_format: "pdf"
@@ -30,9 +30,9 @@ Le GRAND CONSEIL de la République et canton de Genève, vu le programme d'actio
 
 Le Grand Conseil et le Conseil d’Etat veillent à la cohérence des objectifs poursuivis et des modalités adoptées, dans tous les domaines de l’action publique, avec la perspective d’un développement durable.
 
-### Art. 3 Orientation pluriannuelle <a id="art-3"></a>
+### Art. 3(6) Orientation pluriannuelle <a id="art-3"></a>
 
-Le Grand Conseil détermine les objectifs spécifiques de l’Etat en vue d’un développement durable (chapitre II de la présente loi). Ils sont revus et actualisés au moins tous les 4 ans, durant la première année de chaque législature.
+Le Grand Conseil détermine les objectifs spécifiques de l’Etat en vue d’un développement durable (chapitre II de la présente loi). Ils sont revus et actualisés au moins tous les 5 ans, durant la première année de chaque législature.
 
 ### Art. 4(3) Calendrier de législature <a id="art-4"></a>
 
@@ -40,7 +40,7 @@ Le Grand Conseil détermine les objectifs spécifiques de l’Etat en vue d’un
 
 ### Art. 5 Evaluation <a id="art-5"></a>
 
-Le Conseil d’Etat rend public, en début de législature, un rapport d’évaluation sur la mise en oeuvre de la stratégie en vue d’un développement durable durant la législature précédente.
+Le Conseil d’Etat rend public, en début de législature, un rapport d’évaluation sur la mise en œuvre de la stratégie en vue d’un développement durable durant la législature précédente.
 
 ### Art. 6 Concertation <a id="art-6"></a>
 
@@ -158,3 +158,6 @@ n.t. : 1/2, 4, chap. II, 9, 9A/2, 11, 12, 17; a. : 6A/d (d. : 6A/e >> 6A/d)
 | 5. n. : (d. : 2-5°cons. >> 3-6°cons.) 2°cons., 8B; | 23.01.2015 | 21.03.2015 |
 
 n.t. : 5°cons., 6°cons., chap. II, 17
+
+| 6. n.t. : 3 | 15.10.2015 | 19.12.2015 |
+|---|---|---|
