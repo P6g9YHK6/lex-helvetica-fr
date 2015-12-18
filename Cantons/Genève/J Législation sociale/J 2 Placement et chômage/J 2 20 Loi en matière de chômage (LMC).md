@@ -4,7 +4,7 @@ nr: "J 2 20"
 title: "Loi en matière de chômage"
 short: "LMC"
 link: "https://www.lexfind.ch/fe/de/tol/31187"
-version_date: "2012-08-01"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -103,7 +103,7 @@ Sont réputées mesures d’insertion toutes les mesures destinées à favoriser
 
 ## Chapitre II(12) Autres mesures
 
-### Art. 6F(17)Formation qualifiante et certifiante <a id="art-6f"></a>
+### Art. 6F(17) Formation qualifiante et certifiante <a id="art-6f"></a>
 
 1 En complément à l’article 66a de la loi fédérale, le canton de Genève peut octroyer aux chômeurs au bénéfice des indemnités fédérales la possibilité de suivre une formation professionnelle qualifiante et certifiante lorsqu’il s’avère que celle-ci leur facilitera un retour sur le marché de l’emploi. 2 Pour autant qu’elles émargent à l’aide sociale pendant la durée de la formation prévue par le plan de réinsertion, mais au maximum durant 4 ans, les personnes concernées touchent une allocation de formation dont le montant est fixé selon les règles figurant à l’article 90a de l’ordonnance sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 31 août 1983.
 
@@ -141,7 +141,7 @@ Les prestations complémentaires cantonales de chômage sont :
 - a) les prestations en cas d’incapacité passagère de travail, totale ou partielle;
 - b) l’allocation de retour en emploi;(12)
 - c) le stage de requalification;(18)
-- d) le programme d'emplois de solidarité sur le marché complémentaire de l'emploi. (12)
+- d) les emplois de solidarité sur le marché complémentaire de l’emploi. (19)
 
 ### Chapitre II Prestations en cas d’incapacité passagère, totale ou partielle de travail
 
@@ -329,11 +329,11 @@ Pour bénéficier d’un stage de requalification cantonal, le chômeur doit : (
 
 La charge financière des stages de requalification cantonaux est assumée par le budget de l’Etat. (18) L'Etat peut, dans les limites définies par le Conseil d'Etat, répercuter cette charge sur les entités bénéficiaires.
 
-##### Chapitre VA(12) Programme d'emplois de solidarité sur le marché complémentaire de l'emploi
+##### Chapitre VA(19) Emplois de solidarité sur le marché complémentaire de l'emploi
 
 ###### Art. 45D(12) Principe <a id="art-45d"></a>
 
-1 Un programme de création d'emplois sur le marché complémentaire de l'emploi est institué. 2 Il est destiné aux personnes qui ont épuisé leurs droits à l'assurance-chômage sans que les mesures prévues dans la présente loi se soient avérées fructueuses. 3  (18) 4 Le présent chapitre ne consacre pas un droit pour le chômeur d'obtenir une mesure déterminée. (15)
+1 Afin de répondre à certains besoins spécifiques de la population, des emplois de solidarité sur le marché complémentaire de l’emploi sont institués. (19) 2 Ils sont destinés aux personnes qui ont épuisé leurs droits à l’assurance-chômage sans que les mesures prévues dans la présente loi se soient avérées fructueuses. (19) 3  (18) 4 Le présent chapitre ne consacre pas un droit pour le chômeur d'obtenir une mesure déterminée. (15)
 
 ###### Art. 45E(18) Conditions particulières <a id="art-45e"></a>
 
@@ -346,15 +346,15 @@ La charge financière des stages de requalification cantonaux est assumée par l
 
 ###### Art. 45F(18) Organisation <a id="art-45f"></a>
 
-1 Le département organise la mise à disposition de ces emplois en mandatant à cet effet des institutions privées ou associatives, à but non lucratif, poursuivant des buts d’intérêt collectif et déployant des activités sur le marché complémentaire de l’emploi. Des collectivités publiques ou des institutions de droit public peuvent également être mandatées pour autant que les emplois ainsi créés servent à développer des prestations nouvelles en faveur de la population et qui n’entrent pas dans le cadre de leurs activités ordinaires.(18) 2 Les projets retenus doivent répondre à une utilité sociale et dégager, dans la mesure du possible, des moyens financiers propres qui permettent de couvrir tout ou partie de leurs coûts. Ils doivent viser à l'insertion professionnelle des demandeurs d'emploi. 3 Dans le choix des activités retenues, le département veille à éviter toute concurrence avec les entreprises commerciales genevoises, en particulier celles régies par des conventions collectives de travail. 4 Le département demande le préavis du Conseil de surveillance du marché de l’emploi sur les mandats attribués, les projets et les activités retenus.
+1 Le département de l’emploi, des affaires sociales et de la santé (ci-après : département) organise la mise à disposition de ces emplois auprès d’institutions privées ou associatives, à but non lucratif, poursuivant des objectifs d’intérêt collectif et déployant des activités sur le marché complémentaire de l’emploi. Ces emplois peuvent également être mis en place au sein de collectivités publiques ou d’institutions de droit public pour autant qu’ils servent au développement de prestations nouvelles en faveur de la population et n’entrent pas dans le cadre de leurs activités ordinaires.(19) 2 Les projets retenus doivent répondre à un besoin social et dégager des moyens financiers propres qui permettent de couvrir tout ou partie de leurs coûts. (19) 3 Dans le choix des activités retenues, le département veille à éviter toute concurrence avec les entreprises commerciales genevoises, en particulier celles régies par des conventions collectives de travail. 4 Le département demande le préavis du Conseil de surveillance du marché de l’emploi sur les mandats attribués, les projets et les activités retenus.
 
-###### Art. 45G(18) Nombre d'emplois <a id="art-45g"></a>
+###### Art. 45G(18) Enveloppe budgétaire(19) <a id="art-45g"></a>
 
-1 L'Etat fixe, dans le cadre de l'élaboration de son budget annuel, l'enveloppe à disposition de ce programme et le nombre d'emplois de solidarité qu'il devrait permettre de créer sur le marché complémentaire de l'emploi. 2 Il consulte préalablement le Conseil de surveillance du marché de l’emploi.
+1 L’Etat fixe, dans le cadre de l’élaboration de son budget annuel, l’enveloppe à disposition des emplois de solidarité. (19) 2 Il consulte préalablement le Conseil de surveillance du marché de l’emploi.
 
 ###### Art. 45H(18) Modalités et compensation financière <a id="art-45h"></a>
 
-1 Les bénéficiaires perçoivent de la part des institutions partenaires un salaire dont le montant est au moins équivalent aux normes prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007.(17) 2 Le Conseil d'Etat détermine des salaires minimaux sur préavis du Conseil de surveillance du marché de l’emploi. 3 Les relations contractuelles entre les bénéficiaires et les institutions partenaires sont régies pour le surplus par le contrat de travail signé par ces derniers et, à titre supplétif, par les dispositions du titre dixième du code des obligations. 4 Le contrat de travail est à durée indéterminée et donne lieu au prélèvement des cotisations sociales usuelles. 5 L’Etat contribue au paiement du salaire versé par l’institution partenaire. Cette contribution est déterminée par le département en tenant compte des moyens financiers que l’institution dégage par son activité, conformément à l’article 45F, alinéa 2, ainsi que de la situation personnelle de l’intéressé, conformément à l’alinéa 1 du présent article.(18) 6 La contribution de l'Etat fait l'objet d'une convention entre celui-ci et l'institution concernée, qui précise les droits et obligations de chaque partie. Cette contribution n'est pas soumise à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
+1 L’Etat contribue au paiement du salaire versé aux bénéficiaires par leur employeur dans la mesure où ce salaire est conforme aux pratiques du marché complémentaire de l’emploi.(19) 2  (20) 3 Les relations contractuelles entre les bénéficiaires et les institutions partenaires sont régies pour le surplus par le contrat de travail signé par ces derniers et, à titre supplétif, par les dispositions du titre dixième du code des obligations. 4 Le contrat de travail est à durée indéterminée et donne lieu au prélèvement des cotisations sociales usuelles. 5 La contribution de l’Etat est déterminée par le département en tenant compte de la rentabilité des prestations de l’employeur et de sa capacité financière. (19) 6 La contribution de l'Etat fait l'objet d'une convention entre celui-ci et l'institution concernée, qui précise les droits et obligations de chaque partie. Cette contribution n'est pas soumise à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 
 ## Titre IV Dispositions pénales et sanctions administratives et disciplinaires(12)
 
@@ -422,7 +422,7 @@ Le Conseil d’Etat prend toutes les mesures nécessaires pour l’exécution de
 
 ### Art. 55A(5) Dispositions transitoires <a id="art-55a"></a>
 
-1 Les personnes ayant épuisé leur droit aux indemnités fédérales sont en droit de bénéficier, en dérogation à l’article 32, alinéa 2, lettre c, d’une allocation de retour en emploi, dans la mesure où elles ont bénéficié d’une occupation temporaire entre le 5 août 1995 et le 5 août 1997 en vertu de la présente loi, antérieurement à sa modification intervenue le 6 juin 1997. Modification du 28 juin 2007 2 Les mesures cantonales octroyées avant l’entrée en vigueur de la loi 9922 du 28 juin 2007 modifiant la loi en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les dispositions du droit en vigueur au moment de leur attribution.(12) 3 Dès l’entrée en vigueur de la loi 9922 du 28 juin 2007 modifiant la loi en matière de chômage, du 11 novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.(12) Modifications du 11 mai 2012 4 Les mesures cantonales octroyées avant l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les dispositions du droit en vigueur au moment de leur attribution.(18) 5 Dès l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi en matière de chômage, du 11 novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.(18)
+1 Les personnes ayant épuisé leur droit aux indemnités fédérales sont en droit de bénéficier, en dérogation à l’article 32, alinéa 2, lettre c, d’une allocation de retour en emploi, dans la mesure où elles ont bénéficié d’une occupation temporaire entre le 5 août 1995 et le 5 août 1997 en vertu de la présente loi, antérieurement à sa modification intervenue le 6 juin 1997. Modification du 28 juin 2007 2 Les mesures cantonales octroyées avant l’entrée en vigueur de la loi 9922 du 28 juin 2007 modifiant la loi en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les dispositions du droit en vigueur au moment de leur attribution.(12) 3 Dès l’entrée en vigueur de la loi 9922 du 28 juin 2007 modifiant la loi en matière de chômage, du 11 novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.(12) Modifications du 11 mai 2012 4 Les mesures cantonales octroyées avant l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les dispositions du droit en vigueur au moment de leur attribution.(18) 5 Dès l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi en matière de chômage, du 11 novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.(18) Modifications du 18 septembre 2015 6 Les conventions de collaboration relatives aux emplois de solidarité conclues avec les institutions partenaires avant l’entrée en vigueur de la loi 11541, du 18 septembre 2015, modifiant la loi en matière de chômage, du 11 novembre 1983, doivent être adaptées aux nouvelles dispositions légales dans un délai de 6 mois dès l’entrée en vigueur de la loi 11541.(19)
 
 ### Art. 56(3) Clause abrogatoire <a id="art-56"></a>
 
@@ -481,3 +481,7 @@ Modifications :
 17\. n. : 6E/5e, (d. : 6F-6I >> 6G-6J) 6F; 11.02.2011 01.02.2012 n.t. : 33/1, 45G/1
 
 18\. n. : 6B/4, 6E/6, 14A, 15/2, 23, (d. : 39/2 >> 39/4) 39/2, 39/3, (d. : 45E-45G >> 45F-45H) 45E, 55A/4, 55A/5; 11.05.2012 01.08.2012 n.t. : 6, 6B/1d, 6E (note), 6E/1, 6E/2, 6E/4, 6G, 7/c, 10A/1, 16, 17/1, 30/1, 30/3, 32/3a, 33/3, 34/4, 35/1, chap. V du titre III, 39/1, 41, 42/1, 43/1, 44 phr. 1, 45/1, 45/2, 45/4, 45A/2 phr. 1, 45B, 45C phr. 1, 45F/1, 45H/5, 48A/1 phr. 1; a. : 10/3, 30/2, 32/3b, 33/2, 40, 44/a, 45D/3
+
+19\. n. : 55A/6 18.09.2015 19.12.2015 n.t. : 7/d, chap. VA du titre III, 45D/1, 45D/2, 45F/1, 45F/2, 45G (note), 45G/1, 45H/1, 45H/5
+
+20\. a. : 45H/2 15.10.2015 19.12.2015

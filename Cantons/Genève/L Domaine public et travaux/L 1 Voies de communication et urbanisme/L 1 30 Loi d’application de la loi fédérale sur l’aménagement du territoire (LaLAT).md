@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2015-08-29"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -41,27 +41,26 @@ La présente loi règle la procédure d’élaboration :
 
 1 Le plan directeur cantonal est un document destiné notamment à la coordination avec la Confédération et les cantons ainsi qu'avec les régions limitrophes. Il comprend le concept de l'aménagement cantonal, ainsi que le schéma directeur cantonal, et renseigne sur les données de base, les coordinations réglées, les coordinations en cours et les informations préalables. Etudes de base 2 Le département effectue des études de base en collaboration avec les autres services cantonaux exerçant des activités ayant des effets dans le domaine de l'aménagement du territoire et dans celui de la protection de l'environnement. Projet de concept de l'aménagement 3 Le département établit une première synthèse de ces études et dégage des principes qui constituent le projet de concept de l'aménagement cantonal. Le projet de concept comporte, d'une part, des principes généraux pour l'organisation future du territoire cantonal ainsi que les objectifs retenus et, d'autre part, des principes particuliers pour chaque domaine d'étude. A cet effet, il tient compte des concepts et des planifications d’importance cantonale relevant de ces autres domaines. Les principes sont accompagnés de propositions de mesures d'application. Projet de schéma directeur cantonal 4 Se fondant sur le concept de l'aménagement cantonal et les études de base, le département établit des cartes et des fiches de mesures dont l'ensemble constitue le schéma directeur cantonal.
 
-#### Art. 4 Commission pour l’aménagement du territoire <a id="art-4"></a>
+#### Art. 4(68) Commission pour l’aménagement du territoire <a id="art-4"></a>
 
-1 Il est institué une commission consultative cantonale pour l'aménagement du territoire (ci-après : la commission) qui participe avec le département à la définition des projets de concept de l'aménagement cantonal et de schéma directeur cantonal.(48) 2 La commission est également chargée de participer, avec le département, au développement du Projet d’agglomération franco-valdo-genevois. Dans ce cadre, elle a pour mission :
+1 Il est institué une commission consultative cantonale pour l'aménagement du territoire (ci-après : la commission) qui participe avec le département à la définition des projets de concept de l'aménagement cantonal et de schéma directeur cantonal. 2 La commission est également chargée de participer, avec le département, au développement du Projet d’agglomération franco-valdo-genevois et du plan directeur cantonal. Dans ce cadre, elle a pour mission :
 
-- a) de se tenir informée quant à la mise en œuvre du Projet d'agglomération franco-valdo-genevois;
+- a) de se tenir informée quant à la mise en œuvre du Projet d'agglomération franco-valdo-genevois et du plan directeur cantonal;
 - b) d’assurer un accompagnement de ce projet;
 - c) de veiller à la diffusion la plus large possible des informations sur les enjeux et étapes de réalisation du projet auprès des institutions et associations qu'elle représente;
-- d) de faire des propositions au conseiller d'Etat chargé de la coprésidence du comité de pilotage du projet. (47)
+- d) de faire des propositions au conseiller d'Etat chargé de la coprésidence du comité de pilotage du projet.
 
-3 La commission, qui est présidée par le chef du département, est nommée par le Conseil d'Etat. (52) Elle est composée des membres suivants :
+3 La commission, qui est présidée par le chef du département, est nommée par le Conseil d'Etat. Elle est composée des membres suivants :
 
-- a) le conseiller d’Etat chargé du département;
+- a) le conseiller d'Etat chargé du département;
 - b) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
-- c) les présidents et vice-présidents de la commission d’aménagement du canton et de la commission des affaires communales, régionales, et internationales;
-- d) 2 membres désignés en son sein par la commission d’urbanisme;
-- e) 2 membres désignés en son sein par la commission des monuments, de la nature et des sites;
-- f) 1 membre désigné sur proposition de la Ville de Genève;
-- g) 12 membres désignés sur proposition de l’Association des communes genevoises, dont 2 au moins à titre de représentants des communes de plus de 3 000 habitants autres que la Ville de Genève,en veillant à assurer une représentation équilibrée des communes frontalières;
-- h) 20 membres représentatifs des organismes et milieux intéressés par les questions touchant à l’aménagement du territoire et à l’agglomération transfrontalière. (47)
+- c) 1 membre désigné en son sein par la commission d’urbanisme;
+- d) 1 membre désigné en son sein par la commission des monuments, de la nature et des sites;
+- e) 1 membre désigné sur proposition de la Ville de Genève;
+- f) 6 membres désignés sur proposition de l’Association des communes genevoises, dont 2 au moins à titre de représentants des communes de plus de 3 000 habitants autres que la Ville de Genève, en veillant à assurer une représentation équilibrée des communes frontalières;
+- g) 10 membres représentatifs des organismes et milieux intéressés par les questions touchant à l’aménagement du territoire et à l’agglomération transfrontalière.
 
-4 Des représentants des départements et des établissements de droit public concernés par les travaux de la commission assistent, avec voix consultative, aux séances de celle-ci. (47) 5 La commission peut constituer des sous-commissions dont la composition, les attributions et le mode de fonctionnement sont fixés selon la nature des objets et documents qu’elles ont à traiter. Les dossiers traités par les sous-commissions font l’objet d’un rapport soumis à la commission plénière.(47)
+4 Des représentants des départements et des établissements de droit public concernés par les travaux de la commission assistent, avec voix consultative, aux séances de celle-ci. 5 La commission peut constituer des sous-commissions dont la composition, les attributions et le mode de fonctionnement sont fixés selon la nature des objets et documents qu’elles ont à traiter. Les dossiers traités par les sous-commissions font l’objet d’un rapport soumis à la commission plénière.
 
 #### Art. 5(48) Information, consultation et adoption <a id="art-5"></a>
 
@@ -101,7 +100,7 @@ Objet 1 Le plan directeur localisé fixe les orientations futures de l’aménag
 
 - a) les zones ordinaires;
 - b) les zones de développement;
-- c) les zones protégées. Zones ordinaires
+- c) les zones protégées.
 
 3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent. Zones de développement 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. Le Grand Conseil peut créer des zones de développement vouées à des affectations spécifiques qui précisent celles visées aux articles 19, 30 et 30A ou au besoin s’en écartent. A l’intérieur de ces périmètres, le Conseil d’Etat peut, en vue de la délivrance d’une autorisation de construire, autoriser le département à faire application des normes résultant de la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue.(60) Zones protégées 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du caractère architectural des quartiers et localités considérés.
 
@@ -534,3 +533,4 @@ n.t. : 30I/1, 30L, 30M/3, 34/2
 |---|---|---|
 | 66. n.t. : rectification selon 7C/1, B 2 05 (2/4) | 15.05.2014 | 15.05.2014 |
 | 67. n.t. : 19/2b | 05.06.2015 | 29.08.2015 |
+| 68. n.t. : 4 | 15.10.2015 | 19.12.2015 |

@@ -4,7 +4,7 @@ nr: "F 4 05"
 title: "Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 short: "LPSSP"
 link: "https://www.lexfind.ch/fe/de/tol/31224"
-version_date: "2008-06-24"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -49,9 +49,13 @@ Un sinistre est un événement naturel, accidentel ou intentionnel qui provoque 
 - i) le chef du service de sécurité de l’aéroport;
 - j) le chef du service de sécurité et salubrité des constructions.
 
-### Art. 5 Mission <a id="art-5"></a>
+### Art. 5 Mission générale(6) <a id="art-5"></a>
 
 La commission donne son avis sur les orientations générales de l’Etat et des communes sur les projets de construction, les problèmes techniques et l’organisation de la prévention et de la défense.
+
+### Art. 5A(6) Mission particulière <a id="art-5a"></a>
+
+1 La commission, en composition restreinte, est également chargée d’examiner les projets de budgets de fonctionnement et d’investissement du service d’incendie et de secours de la Ville de Genève et d’adresser un rapport à l’Association des communes genevoises, au Conseil administratif de la Ville de Genève et au département. 2 Les représentants désignés à l'article 4, alinéa 2, lettres c, d, f, g et h, font partie de cette composition restreinte. 3 La présidence est assumée par un des représentants de l'Association des communes genevoises.
 
 ### Art. 6 Autorités compétentes <a id="art-6"></a>
 
@@ -151,9 +155,7 @@ Chaque commune, dans le cadre de son budget :
 
 1 La participation financière des communes aux frais de fonctionnement et aux investissements du service d’incendie et de secours est fixée conventionnellement. (4) 2 L’Etat peut participer financièrement à l’équipement et à l’instruction des corps de sapeurs-pompiers.
 
-### Art. 19 Commission technique et financière <a id="art-19"></a>
-
-1 Il est créé, sous la présidence d’un représentant de l’Association des communes genevoises, une commission technique et financière comprenant 2 représentants des communes et un représentant de la Ville de Genève, l’inspecteur cantonal du service du feu, le commandant des sapeurs-pompiers professionnels de la Ville de Genève et un représentant de la fédération. 2 La commission est chargée d’examiner les projets de budgets de fonctionnement et d’investissement du service d’incendie et de secours de la Ville de Genève et d’adresser un rapport à l’Association des communes genevoises, au conseil administratif de la Ville de Genève et au département.
+### Art. 19(6) <a id="art-19"></a>
 
 ### Art. 20 Acquisitions <a id="art-20"></a>
 
@@ -309,3 +311,4 @@ Modifications :
 | 3. a. : 44 | 11.06.1999 | 01.01.2000 |
 | 4. n.t. : 18/1 | 30.11.2007 | 29.01.2008 |
 | 5. n. : 14A, 14B | 25.04.2008 | 24.06.2008 |
+| 6. n. : 5A; n.t. : 5 (note); a. : 19 | 15.10.2015 | 19.12.2015 |
