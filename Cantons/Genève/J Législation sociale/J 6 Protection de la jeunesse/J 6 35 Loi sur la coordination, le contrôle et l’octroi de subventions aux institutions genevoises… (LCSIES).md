@@ -4,7 +4,7 @@ nr: "J 6 35"
 title: "Loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes"
 short: "LCSIES"
 link: "https://www.lexfind.ch/fe/de/tol/31320"
-version_date: "2014-01-01"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "1994-08-06"
 source_format: "pdf"
@@ -76,7 +76,7 @@ Les institutions qui sollicitent l’aide financière de l’Etat doivent pour l
 - g) d’un représentant des centres de formation concernés;
 - h) d’un ou plusieurs experts.
 
-3 Les membres de la commission sont désignés par le Conseil d’Etat, sur proposition des milieux intéressés qu’ils représentent, pour une durée de 4 ans, renouvelables 2 fois au maximum, pour les personnes visées par l’alinéa 2 ci-dessus, lettres e à h. 4 La commission est présidée par le directeur général de l’office de l’enfance et de la jeunesse (2) ou son représentant. 5 La commission peut désigner des sous-commissions de travail permanentes ou ponctuelles; dans ce cadre, elle peut faire appel à des spécialistes extérieurs. 6 La commission se réunit au moins 4 fois l’an.
+3 Les membres de la commission sont désignés par le Conseil d’Etat, sur proposition des milieux intéressés qu’ils représentent, pour une durée de 5 ans, renouvelables deux fois au maximum, pour les personnes visées par l’alinéa 2 ci‑dessus, lettres e à h.(4) 4 La commission est présidée par le directeur général de l’office de l’enfance et de la jeunesse (2) ou son représentant. 5 La commission peut désigner des sous-commissions de travail permanentes ou ponctuelles; dans ce cadre, elle peut faire appel à des spécialistes extérieurs. 6 La commission se réunit au moins quatre fois l’an.
 
 ### Art. 10 Rôle <a id="art-10"></a>
 
@@ -104,3 +104,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (9/2a, 9/2c, 9/4) | 03.06.2013 | 03.06.2013 |
 | 3. n.t. : 5, 6/1; a. : 4, 8/2 | 04.10.2013 | 01.01.2014 |
+| 4. n.t. : 9/3 | 15.10.2015 | 19.12.2015 |

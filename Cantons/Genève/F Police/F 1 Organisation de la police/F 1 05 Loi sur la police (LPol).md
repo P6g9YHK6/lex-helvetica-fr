@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2014-10-01"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -311,9 +311,9 @@ Composition 1 Le commissariat à la déontologie se compose du commissaire à la
 
 Le Conseil d'Etat peut prévoir des recours préalables hiérarchiques pour les décisions concernant les fonctionnaires soumis à la présente loi.
 
-#### Art. 40A(48) Proposition de réintégration par la chambre administrative de la Cour de justice(60) <a id="art-40a"></a>
+#### Art. 40A(68) Recours contre une décision de résiliation des rapports de service <a id="art-40a"></a>
 
-1 La chambre administrative de la Cour de justice (60) qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit, peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (60) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est en période d'épreuve, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque la chambre administrative de la Cour de justice (60) a constaté l'absence de violation des devoirs de service.
+1 Si la chambre administrative de la Cour de justice retient que la résiliation ou le non-renouvellement des rapports de service ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration. 2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. 3 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est en période d’épreuve, l’indemnité ne peut être supérieure à 6 mois.
 
 #### Art. 41(28) Réserve en faveur du droit commun <a id="art-41"></a>
 
@@ -538,4 +538,9 @@ n.t. : 30A/2, 30A/3, 34/1, 43B/2, 43C, 44, 45, 47, 48, 49; n.t. : 28
 | 64. n. : 21A, 21B, 22 | 21.02.2013 | 20.04.2013 |
 | 65. n.t. : rectification selon 7C/1, B 2 05 (25A/1) | 09.09.2013 | 09.09.2013 |
 | 66. n.t. : rectification selon 7C/1, B 2 05 (1, 3/1e) | 15.05.2014 | 15.05.2014 |
-| 67. a. : 21A/2, 21B, 22 (Arrêt TF 1C_518/2013) | 01.10.2014 | 01.10.2014 |
+| 67. a. : 21A/2, 21B, 22 | 01.10.2014 | 01.10.2014 |
+
+(Arrêt TF 1C_518/2013)
+
+| 68. n.t. : 40A | 16.10.2015 | 19.12.2015 |
+|---|---|---|
