@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2015-11-21"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -40,30 +40,9 @@ Au sens de la présente loi et conformément au principe constitutionnel de l’
 
 1 Les députés au Grand Conseil peuvent, en tout temps, être autorisés à visiter les établissements d’instruction publique. 2 Il en est de même des membres des autorités municipales pour les écoles primaires de leur commune.
 
-#### Chapitre IA(4) Conférence de l’instruction publique
+#### Chapitre IA(147)
 
-##### Art. 3A(4) But et compétences <a id="art-3a"></a>
-
-1 Il est institué une conférence de l'instruction publique (ci-après : la conférence) destinée à établir un contact entre les autorités scolaires et le corps enseignant d'une part, les parents et l'opinion publique d'autre part. Cette conférence consultative peut donner son avis sur toutes les questions générales relatives à l'instruction publique, notamment celles d'organisation scolaire, de méthodes, de programmes et de matériel, dans les limites de l’accord intercantonal sur l’harmonisation de la scolarité obligatoire, du 14 juin 2007 (ci-après : l’accord HarmoS), et de la convention scolaire romande, du 21 juin 2007.(133) 2 Ses préavis ne lient ni le département ni le Conseil d’Etat.
-
-##### Art. 3B(133) Composition <a id="art-3b"></a>
-
-1 La conférence se compose de 46 membres. 2 En font partie :
-
-- a) d’office : 1° la cheffe ou le chef du département, 2° la secrétaire générale ou le secrétaire général du département, 3° la rectrice ou le recteur de l’université ou un membre du rectorat, 4° la directrice générale ou le directeur général de l’office pour l’orientation, la formation professionnelle et continue ou son représentant;
-- b) 2 directrices ou directeurs d'établissements scolaires de l’enseignement primaire, désignés par le département;
-- c) 2 directrices ou directeurs d'établissements scolaires de l’enseignement secondaire I et II, désignés par le département;
-- d) 6 membres du corps enseignant dont 2 appartenant à l’enseignement primaire et 4 à l’enseignement secondaire I et II; parmi ces derniers, un au moins qui enseigne au cycle d’orientation et un au moins qui enseigne dans l’enseignement secondaire professionnel. Les représentants du corps enseignant sont désignés par leurs associations respectives;
-- e) 2 représentants des autorités communales dont l’un est la conseillère administrative ou le conseiller administratif de la Ville de Genève délégué aux écoles, et l’autre une représentante ou un représentant de l’Association des communes genevoises, désigné par elle;
-- f) 2 spécialistes des sciences de l’éducation nommés par le Conseil d’Etat;
-- g) 12 personnes désignées par le Conseil d’Etat, représentant les parents d’élèves, sur proposition des associations de parents d’élèves des différents degrés d’enseignement;
-- h) 14 personnes, dont une par parti représenté au Grand Conseil, désignées par le Grand Conseil et les autres par le Conseil d’Etat. Les divers milieux doivent être représentés. Sont choisies des personnes manifestant de l’intérêt pour les problèmes de l’enseignement;
-- i) 1 représentante ou 1 représentant des associations des travailleurs;
-- j) 1 représentante ou 1 représentant des associations des employeurs.
-
-##### Art. 3C(4) Fonctionnement(127) <a id="art-3c"></a>
-
-1 Le chef du département préside de droit la conférence. En cas d’absence, il délègue son droit à un membre de celle-ci. (127) 2 La conférence se réunit au moins 5 fois par an. Elle est convoquée par son président ou lorsque 10 de ses membres le demandent. (127) 3 Les fonctions de membre de la conférence sont gratuites. (127) 4 Un règlement du Conseil d’Etat détermine le fonctionnement interne de la conférence. (127)
+#### [Art. 3A, 3B, 3C] (147) <a id="art-3a"></a>
 
 ### Chapitre II Enseignement public
 
@@ -199,10 +178,10 @@ Les parents, les tuteurs et les tiers chez qui demeurent les enfants sont tenus,
 
 #### Art. 16(118) Enseignement de base dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre <a id="art-16"></a>
 
-1 L'Etat est garant de l'accès, le plus large possible, à un enseignement de base (non professionnel) de qualité dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre. 2 A cet effet, le département délègue à des écoles ou instituts non rattachés à lui et à but non lucratif, sous la réserve de leur accréditation par le département, la réalisation d'une mission d'enseignement de base, soit au Conservatoire de musique de Genève, à l'Institut Jaques-Dalcroze, au Conservatoire populaire de musique ainsi qu'à d'autres entités. 3 Un contrat de prestations pluriannuel est conclu par le département avec chaque école de musique accréditée. Confédération des écoles genevoises de musique (CEGM) 4 Les écoles de musique accréditées s'associent pour constituer la Confédération des écoles genevoises de musique. Cette dernière a pour mission de piloter et de coordonner la réalisation d'une palette d'enseignements de base répondant aux exigences de qualité, de diversité, de complémentarité, d'équité et de continuité. Dans ce cadre, elle veille à corriger les inégalités de chance de réussite dans les 4 domaines considérés. En outre, elle garantit l'articulation des enseignements de base avec la formation professionnelle subséquente en hautes écoles. De plus, elle veille à l'organisation et à la gestion optimales des services et ressources mis en commun par les écoles accréditées. Par ailleurs, elle collabore étroitement avec l'école publique dans la recherche d'une articulation optimale des enseignements de base dispensés dans les écoles accréditées, d'une part, et dans les établissements scolaires publics, d'autre part. A cet effet, elle est mise au bénéfice d'une convention d'objectifs pluriannuels. Commission cantonale pour l’éducation et l’enseignement artistiques 5 Il est institué une commission cantonale pour l'éducation et l'enseignement artistiques dans les 4 domaines considérés. Organe de proposition et de conseil à l'intention du Conseil d'Etat, elle a pour mandat d'assurer des échanges réguliers entre les partenaires représentés en son sein, de veiller à l'adaptation continue de l'offre d'enseignement de base à l'évolution des besoins ainsi qu'à l'adéquation des prestations offertes par la Confédération des écoles genevoises de musique. Elle réunit des représentants de l'ensemble des institutions assumant des responsabilités dans l'éducation et l'enseignement artistiques concernés. Enseignement professionnel en hautes écoles 6 Demeurent réservées :
+1 L'Etat est garant de l'accès, le plus large possible, à un enseignement de base (non professionnel) de qualité dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre. 2 A cet effet, le département délègue à des écoles ou instituts non rattachés à lui et à but non lucratif, sous la réserve de leur accréditation par le département, la réalisation d'une mission d'enseignement de base, soit au Conservatoire de musique de Genève, à l'Institut Jaques-Dalcroze, au Conservatoire populaire de musique ainsi qu'à d'autres entités. 3 Un contrat de prestations pluriannuel est conclu par le département avec chaque école de musique accréditée. Confédération des écoles genevoises de musique (CEGM) 4 Les écoles de musique accréditées s'associent pour constituer la Confédération des écoles genevoises de musique. Cette dernière a pour mission de piloter et de coordonner la réalisation d'une palette d'enseignements de base répondant aux exigences de qualité, de diversité, de complémentarité, d'équité et de continuité. Dans ce cadre, elle veille à corriger les inégalités de chance de réussite dans les 4 domaines considérés. En outre, elle garantit l'articulation des enseignements de base avec la formation professionnelle subséquente en hautes écoles. De plus, elle veille à l'organisation et à la gestion optimales des services et ressources mis en commun par les écoles accréditées. Par ailleurs, elle collabore étroitement avec l'école publique dans la recherche d'une articulation optimale des enseignements de base dispensés dans les écoles accréditées, d'une part, et dans les établissements scolaires publics, d'autre part. A cet effet, elle est mise au bénéfice d'une convention d'objectifs pluriannuels. Enseignement professionnel en hautes écoles 5 Demeurent réservées :
 
 - a) les dispositions de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (142), relatives à la formation professionnelle en Haute école de musique;
-- b) les dispositions de la convention intercantonale relative à la Haute école de théâtre de Suisse romande, des 31 mai et 27 septembre 2001, qui assure en exclusivité la formation professionnelle des comédiens et metteurs en scène.
+- b) les dispositions de la convention intercantonale relative à la Haute école de théâtre de Suisse romande, des 31 mai et 27 septembre 2001, qui assure en exclusivité la formation professionnelle des comédiens et metteurs en scène.(147)
 
 #### Art. 16A(101) Utilisation des nouvelles technologies de l’information et de la communication dans les écoles <a id="art-16a"></a>
 
@@ -224,20 +203,7 @@ Le département de l’environnement, des transports et de l’agriculture(141) 
 
 1 L'éducation routière est enseignée pendant la scolarité obligatoire.(133) 2 A cet effet, le département peut solliciter des collaborations diverses, notamment celles des autorités municipales, cantonales et fédérales, des associations d’usagers de la route et des associations de parents.
 
-#### Art. 20A(47) Commission consultative <a id="art-20a"></a>
-
-1 Il est constitué une commission consultative d’éducation routière pour satisfaire aux exigences de l’article 20. 2 En font partie :
-
-- a) la cheffe ou le chef du département ou sa représentante ou son représentant;
-- b) la directrice générale ou le directeur général de l’enseignement primaire ou sa représentante ou son représentant;
-- c) la directrice générale ou le directeur général de l’enseignement secondaire I ou sa représentante ou son représentant;
-- d) 4 membres du corps enseignant, soit 2 appartenant à l’enseignement primaire, 1 à l’enseignement secondaire I, et 1 à l’enseignement secondaire II, chaque corps enseignant désignant son délégué;
-- e) 4 représentantes ou représentants du département de la sécurité et de l’économie (141);
-- f) 1 représentante ou 1 représentant des autorités communales désigné par l’Association des communes genevoises;
-- g) 2 spécialistes des problèmes de circulation désignés par le Conseil d’Etat;
-- h) 3 représentantes ou représentants des associations de parents à raison de : 1° 1 parent d’élève du degré primaire, 2° 1 parent d’élève du degré secondaire I, 3° 1 parent d’élève du degré secondaire II. (133)
-
-3 La commission peut prendre l’avis de personnes capables de la renseigner sur un objet spécial. 4 Les membres de la commission ne sont pas rémunérés. (127)
+#### Art. 20A(147) <a id="art-20a"></a>
 
 #### Chapitre VI(117) Sanctions, conseil de discipline et éloignement momentané
 
@@ -580,13 +546,13 @@ L'office pour l'orientation, la formation professionnelle et continue assure, pa
 - a) au dispositif de transition du degré secondaire II conduisant aux filières professionnelles;
 - b) aux attestations fédérales ou cantonales de formation professionnelle en 2 ans.
 
-2 Aux conditions fixées par le règlement du degré secondaire II et s'ils ne redoublent pas, les élèves non promus de la dernière année du cycle d'orientation de la section « LC » ont
+2 Aux conditions fixées par le règlement du degré secondaire II et s'ils ne redoublent pas, les élèves non promus de la dernière année du cycle d'orientation de la section « LC » ont accès :
 
 - a) au dispositif de transition du degré secondaire II conduisant au certificat de culture générale ou du centre de formation professionnelle commerciale plein temps;
 - b) au dispositif de transition conduisant aux filières professionnelles;
 - c) exceptionnellement aux attestations fédérales ou cantonales de formation professionnelle en 2 ans.
 
-3 Aux conditions fixées par le règlement du degré secondaire II et s'ils ne redoublent pas, les élèves non promus de la dernière année du cycle d'orientation de la section « LS » ont
+3 Aux conditions fixées par le règlement du degré secondaire II et s'ils ne redoublent pas, les élèves non promus de la dernière année du cycle d'orientation de la section « LS » ont accès :
 
 - a) aux filières du degré secondaire II conduisant au certificat de culture générale ou du centre de formation professionnelle commerciale plein temps;
 - b) au dispositif de transition du degré secondaire II conduisant à ces filières.
@@ -686,9 +652,7 @@ Les classes d'accueil et les classes d'insertion scolaire et professionnelle dé
 
 1 Les classes d'insertion scolaire et professionnelle sont en principe destinées aux jeunes filles et aux jeunes gens libérés de la scolarité obligatoire après le cycle d'orientation, qui désirent poursuivre une formation scolaire ou professionnelle certifiée ou attestée, mais qui ont des lacunes scolaires empêchant leur admission immédiate dans le degré secondaire II.(133) 2 Ces classes proposent une mise à niveau des connaissances attendues à la fin de la scolarité obligatoire et l'acquisition d'attitudes face à la formation ainsi que d'aptitudes professionnelles en atelier ou lors de stages prolongés en entreprise. 3 Ces classes préparent particulièrement les jeunes à intégrer une formation professionnelle initiale menant en priorité à un certificat fédéral de capacité ou à une attestation fédérale de formation professionnelle, selon la loi fédérale sur la formation professionnelle, du 13 décembre 2002.
 
-##### Art. 74G(103) Coordination <a id="art-74g"></a>
-
-1 Une commission d'insertion scolaire et professionnelle est instituée au sein du département. Elle est chargée de coordonner les actions des classes d'accueil, des classes d'insertion scolaire et professionnelle des écoles, des services de l'office pour l'orientation, la formation professionnelleet continue et des institutions subventionnées concernées afin de trouver pour tous les jeunes en âge de formation une solution d'insertion scolaire ou professionnelle adéquate. Elle veille en outre à la collaboration des services, écoles et institutions privées subventionnées avec les entreprises offrant des stages. Elle veille aussi au respect de toutes les normes applicables au corps enseignant. 2 La commission est présidée par la conseillère ou le conseiller d'Etat chargé du département ou son représentant. Un règlement du Conseil d'Etat précise la composition et le fonctionnement de la commission.
+##### Art. 74G(147) <a id="art-74g"></a>
 
 ##### Art. 74H(103) Bilan <a id="art-74h"></a>
 
@@ -810,9 +774,9 @@ Afin de conserver la collaboration d'un membre de son personnel difficilement re
 
 Le Conseil d'Etat peut instaurer un recours préalable hiérarchique pour les décisions concernant les membres du personnel soumis à la présente loi.
 
-#### Art. 131A(115) Proposition de réintégration par la chambre administrative de la Cour de justice (129) <a id="art-131a"></a>
+#### Art. 131A(148) Recours contre une décision de résiliation des rapports de service <a id="art-131a"></a>
 
-1 La chambre administrative de la Cour de justice (129) qui retient que la résiliation des rapports de service, le non-renouvellement ou la révocation est contraire au droit peut proposer à l'autorité compétente la réintégration. 2 En cas de décision négative de l'autorité compétente, la chambre administrative de la Cour de justice (129) fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l'exclusion de tout autre élément de rémunération. Lorsque l'intéressé est non nommé ou non stabilisé fonctionnaire, l'indemnité ne peut être supérieure à 6 mois. 3 En cas de révocation, l'autorité compétente ne peut refuser la réintégration lorsque la chambre administrative de la Cour de justice (129) a constaté l'absence de violation des devoirs de service ou de fonction.
+1 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration. 2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. 3 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est en période d’épreuve, l’indemnité ne peut être supérieure à 6 mois.
 
 #### Art. 132(135) <a id="art-132"></a>
 
@@ -1216,3 +1180,7 @@ Modifications :
 145\. n.t. : chap. IIA du titre I, 8A/1, 8A/4 19.02.2015 18.04.2015
 
 146\. n.t. : 32/4 24.09.2015 21.11.2015
+
+147\. a. : chap. IA du titre I, 3A, 3B, 3C, 16/5 ( d. : 16/6 >> 16/5), 20A, 74G 15.10.2015 19.12.2015
+
+148\. n.t. : 131A 16.10.2015 19.12.2015

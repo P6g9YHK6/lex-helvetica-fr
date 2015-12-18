@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2015-01-01"
+version_date: "2015-12-19"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -434,7 +434,7 @@ Les propriétaires sont tenus de tolérer les travaux d’entretien et de répar
 
 ### Art. 63C(35) Exploitation <a id="art-63c"></a>
 
-1 L’autorisation d’exploiter est délivrée aux Services industriels, qui exploitent le réseau primaire sous leur responsabilité et dans le cadre de leur organisation. Ils ne peuvent pas déléguer à des tiers les tâches qui leur sont confiées sous réserve des autorisations délivrées à des tiers. Les compétences communales en matière de réseau secondaire sont réservées. 2 Le personnel affecté à l’exploitation et à l’entretien du réseau primaire ainsi que le chef d’exploitation forment une entité dans l’organisation des Services industriels. 3 Les Services industriels tiennent une comptabilité séparée des frais d’exploitation et d’investissement du réseau primaire comportant notamment les recettes, les coûts afférents aux différentes prestations et les amortissements. Cette comptabilité séparée est intégrée aux comptes généraux des Services industriels. 4 Les Services industriels soumettent chaque année au Conseil d’Etat un rapport d’exploitation du réseau primaire comprenant un bilan environnemental, lequel est inclus dans le rapport de gestion des Services industriels. Les comptes annuels d’exploitation du réseau primaire ainsi que le rapport d’exploitation sont communiqués pour information à la commission interne du personnel instituée à l’alinéa 6 ci-après. 5 L’exploitation du réseau primaire et son bon fonctionnement sont soumis au contrôle du département (33). 6 Il est institué une commission interne du personnel affecté au réseau primaire ayant notamment pour tâche d’examiner les questions relevant de son exploitation, qui comprend 7 représentants du personnel concerné élus tous les 4 ans au scrutin proportionnel. Si elle procède à l’examen d’une installation du réseau primaire, elle en avise préalablement le chef d’exploitation. La commission se réunit en fonction des besoins ou sur demande des représentants du personnel, mais au moins 10 fois par an. Elle adresse au chef d’exploitation, le cas échéant à d’autres autorités, tout rapport qu’elle estime utile sur le fonctionnement du réseau primaire. La commission rencontre régulièrement le chef d’exploitation. Elle nomme son président et adopte son règlement interne.
+1 L’autorisation d’exploiter est délivrée aux Services industriels, qui exploitent le réseau primaire sous leur responsabilité et dans le cadre de leur organisation. Ils ne peuvent pas déléguer à des tiers les tâches qui leur sont confiées sous réserve des autorisations délivrées à des tiers. Les compétences communales en matière de réseau secondaire sont réservées. 2 Le personnel affecté à l’exploitation et à l’entretien du réseau primaire ainsi que le chef d’exploitation forment une entité dans l’organisation des Services industriels. 3 Les Services industriels tiennent une comptabilité séparée des frais d’exploitation et d’investissement du réseau primaire comportant notamment les recettes, les coûts afférents aux différentes prestations et les amortissements. Cette comptabilité séparée est intégrée aux comptes généraux des Services industriels. 4 Les Services industriels soumettent chaque année au Conseil d’Etat un rapport d’exploitation du réseau primaire comprenant un bilan environnemental, lequel est inclus dans le rapport de gestion des Services industriels. Les comptes annuels d’exploitation du réseau primaire ainsi que le rapport d’exploitation sont communiqués pour information à la commission interne du personnel instituée à l’alinéa 6 ci-après. 5 L’exploitation du réseau primaire et son bon fonctionnement sont soumis au contrôle du département (33). 6 Il est institué une commission interne du personnel affecté au réseau primaire ayant notamment pour tâche d’examiner les questions relevant de son exploitation, qui comprend 7 représentants du personnel concerné élus tous les 5 ans au scrutin proportionnel. Si elle procède à l’examen d’une installation du réseau primaire, elle en avise préalablement le chef d’exploitation. La commission se réunit en fonction des besoins ou sur demande des représentants du personnel, mais au moins 10 fois par an. Elle adresse au chef d’exploitation, le cas échéant à d’autres autorités, tout rapport qu’elle estime utile sur le fonctionnement du réseau primaire. La commission rencontre régulièrement le chef d’exploitation. Elle nomme son président et adopte son règlement interne.(37)
 
 ## Chapitre III(19) Installations privées et obligations des particuliers
 
@@ -874,7 +874,7 @@ Modifications :
 
 14\. n.t. : dénomination du département (3/2, 49/2, 59/2, 60/1) 25.01.1990 24.03.1990
 
-15\. n.t. : section 3 du chap. II du titre IV, 12.03.1993 01.01.1994 §1 de la section 3 du chap. II du titre IV, 84-88, §2 de la section 3 du chap. II du titre IV, 89-91, §3 de la section 3 du chap. II du titre IV, 92, section 4 du chap. II du titre IV, §1 de la section 4 du chap. II du titre IV, ( d. : 84-97 >> 93-106); a. : 107-114
+15\. n.t. : section 3 du chap. II du titre IV, 12.03.1993 01.01.1994 §1 de la section 3 du chap. II du titre IV, 84-88, §2 de la section 3 du chap. II du titre IV, 89-91, §3 de la section 3 du chap. II du titre IV, 92, section 4 du chap. II du titre IV, §1 de la section 4 du chap. II du titre IV, (d. : 84-97 >> 93-106); a. : 107-114
 
 | 16. n.t. : dénomination du département (3/2-3, 49/2, 59/2, 60/1) | 28.04.1994 25.06.1994 |
 |---|---|
@@ -911,3 +911,5 @@ Modifications :
 35\. n. : chap. I du titre IV, chap. II du titre IV, chap. IIA du titre V, 63A, 63B, 63C, section 1 du chap. IV du titre V, 85, 85A, section 2 du chap. IV du titre V, 86, 87, section 3 du 29.11.2013 01.01.2015 chap. IV du titre V, sous‑section 1 de la section 3 du chap. IV du titre V, sous-section 2 de la section 3 du chap. IV du titre V, sous-section 3 de la section 3 du chap. IV du titre V, 96, 98, 154C; n.t. : 45/2, 46/1, 47/c, 58/2, 60 (note), 60/1, 64 (note), 64/2, 76 (note), 76/1, chap. IV du titre V, 84, 88, 89, 90, 91, 92, 93, 94, 95, 97, 129/2; a. : § 1 du chap. IV du titre V, § 2 du chap. IV du titre V, § 3 du chap. IV du titre V, chap. V du titre V
 
 36\. n.t. : rectification selon 7C/1, B 2 05 (15/3 phr. 1, 15/6) 15.02.2014 15.02.2014
+
+37\. n.t. : 63C/6 15.10.2015 19.12.2015
