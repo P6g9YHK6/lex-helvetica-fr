@@ -8,9 +8,9 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2014-10-01 |
+| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2015-12-19 |
 | [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20police%20%28RPol%29.md) | Règlement d'application de la loi sur la police | RPol | 2008-10-01 | 2014-05-15 |
-| [F 1 05.04](F%201%2005.04%20R%C3%A8glement%20instituant%20une%20commission%20paritaire%20des%20membres%20du%20corps%20de%20police%20%28RComPol%29.md) | Règlement instituant une commission paritaire des membres du corps de police | RComPol | 2005-06-07 | 2014-05-15 |
+| [F 1 05.04](F%201%2005.04%20R%C3%A8glement%20instituant%20une%20commission%20paritaire%20des%20membres%20du%20corps%20de%20police%20%28RComPol%29.md) | Règlement instituant une commission paritaire des membres du corps de police | RComPol | 2005-06-07 | 2015-12-19 |
 | [F 1 05.05](F%201%2005.05%20R%C3%A8glement%20concernant%20l%27%C3%A9charpe%20du%20chef%20de%20la%20police%2C%20des%20commissaires%20et%20officiers%20de%20police.md) | Règlement concernant l'écharpe du chef de la police, des commissaires et officiers de police |  | 1993-12-09 | 1993-12-09 |
 | [F 1 05.10](F%201%2005.10%20R%C3%A8glement%20concernant%20les%20indemnit%C3%A9s%20des%20fonctionnaires%20de%20police%20%28RIPol%29.md) | Règlement concernant les indemnités des fonctionnaires de police | RIPol | 2010-01-01 | 2014-05-15 |
 | [F 1 05.11](F%201%2005.11%20R%C3%A8glement%20relatif%20aux%20indemnit%C3%A9s%20pour%20risques%20inh%C3%A9rents%20%C3%A0%20la%20fonction%20d%27assistant%20de%20s%C3%A9curit%C3%A9%20%28RIAS%29.md) | Règlement relatif aux indemnités pour risques inhérents à la fonction d'assistant de sécurité | RIAS | 2010-02-01 | 2012-01-01 |
@@ -33,7 +33,7 @@
 | [F 1 25.01](F%201%2025.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20renseignements%20et%20les%20dossiers%20de%20police%E2%80%A6%20%28RCBVM%29.md) | Règlement d’application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs | RCBVM | 2000-07-13 | 2015-03-01 |
 | [F 1 30](F%201%2030%20Loi%20sur%20les%20violences%20domestiques%20%28LVD%29.md) | Loi sur les violences domestiques | LVD | 2005-11-22 | 2014-05-15 |
 | [F 1 30.03](F%201%2030.03%20R%C3%A8glement%20concernant%20la%20commission%20consultative%20sur%20les%20violences%20domestiques%20%28RComVD%29.md) | Règlement concernant la commission consultative sur les violences domestiques | RComVD | 2007-06-07 | 2015-09-01 |
-| [F 1 50](F%201%2050%20Loi%20sur%20l%E2%80%99organisation%20et%20le%20personnel%20de%20la%20prison%20%28LOPP%29.md) | Loi sur l’organisation et le personnel de la prison | LOPP | 2001-12-22 | 2014-05-15 |
+| [F 1 50](F%201%2050%20Loi%20sur%20l%E2%80%99organisation%20et%20le%20personnel%20de%20la%20prison%20%28LOPP%29.md) | Loi sur l’organisation et le personnel de la prison | LOPP | 2001-12-22 | 2015-12-19 |
 | [F 1 50.01](F%201%2050.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20et%20le%20personnel%20de%20la%20prison%20%28ROPP%29.md) | Règlement sur l’organisation et le personnel de la prison | ROPP | 2002-05-09 | 2014-07-30 |
 | [F 1 50.04](F%201%2050.04%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20int%C3%A9rieur%20de%20la%20prison%20et%20le%20statut%20des%20personnes%20incarc%C3%A9r%C3%A9es%20%28RRIP%29.md) | Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées | RRIP | 2005-08-06 | 2014-07-30 |
 | [F 1 50.06](F%201%2050.06%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99identification%20des%20d%C3%A9tenus%20%28RID%29.md) | Règlement relatif à l’identification des détenus | RID | 1994-01-01 | 2014-05-15 |
