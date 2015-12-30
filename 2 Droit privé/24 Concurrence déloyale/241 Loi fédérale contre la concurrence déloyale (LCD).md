@@ -3,8 +3,8 @@ sr: "241"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20140701/fr"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20151231/fr"
+version_date: "2015-12-31"
 type: "Loi fédérale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LCD)
 
-du 19 décembre 1986 (Etat le 1er juillet 2014)
+du 19 décembre 1986 (Etat le 31 décembre 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -109,11 +109,12 @@ Agit de façon déloyale celui qui, notamment:
 <sup>1</sup> Agit de façon déloyale celui qui:
 
 - a. aura offert, promis ou octroyé un avantage indu à un employé, un associé, un mandataire ou un autre auxiliaire d’un tiers du secteur privé, en faveur de cette personne ou en faveur d’un tiers, pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation;
-- b. en tant qu’employé, en tant qu’associé, en tant que mandataire ou en tant qu’autre auxiliaire d’un tiers du secteur privé, aura sollicité, se sera fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation.
+- b. [^art_4acorruption-2] en tant qu’employé, en tant qu’associé, en tant que mandataire ou en tant qu’autre auxiliaire d’un tiers du secteur privé, aura sollicité, se sera fait promettre ou aura accepté, en sa faveur ou en faveur d’un tiers, un avantage indu pour l’exécution ou l’omission d’un acte en relation avec son activité professionnelle ou commerciale et qui soit contraire à ses devoirs ou dépende de son pouvoir d’appréciation.
 
 <sup>2</sup> Ne constituent pas des avantages indus ceux qui sont convenus par contrat de même que ceux qui, de faible importance, sont conformes aux usages sociaux.
 
 [^art_4acorruption-1]: Introduit par l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
+[^art_4acorruption-2]: L’Erratum de la CdR de l’Ass. féd. du 10 déc. 2015, publié le 31 déc. 2015 ne concerne que le texte italien (RO 2015 5999).
 
 #### Art. 5 Exploitation d’une prestation d’autrui <a id="art-5"></a>
 
