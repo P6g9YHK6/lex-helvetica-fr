@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [941.10](941.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27unit%C3%A9%20mon%C3%A9taire%20et%20les%20moyens%20de%20paiement%20%28LUMMP%29.md) | Loi fédérale du 22 décembre 1999 sur l'unité monétaire et les moyens de paiement (LUMMP) | LUMMP | 2000-05-01 | 2007-01-01 ([RO 2006 3459](https://fedlex.data.admin.ch/eli/oc/2006/549)) |
+| [941.10](941.10%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27unit%C3%A9%20mon%C3%A9taire%20et%20les%20moyens%20de%20paiement%20%28LUMMP%29.md) | Loi fédérale du 22 décembre 1999 sur l'unité monétaire et les moyens de paiement (LUMMP) | LUMMP | 2000-05-01 | 2016-01-01 ([RO 2015 4009](https://fedlex.data.admin.ch/eli/oc/2015/672)) |
 | [941.101](941.101%20Ordonnance%20sur%20la%20monnaie%20%28O%20sur%20la%20monnaie%29.md) | Ordonnance du 12 avril 2000 sur la monnaie (O sur la monnaie) |  | 2000-05-01 | 2012-12-01 ([RO 2012 6089](https://fedlex.data.admin.ch/eli/oc/2012/721)) |
 | [941.103.1](941.103.1%20Tarif%20pour%20les%20monnaies%20mises%20hors%20cours.md) | Tarif du 7 avril 2006 pour les monnaies mises hors cours |  | 2007-01-01 | 2007-01-01 ([RO 2006 1797](https://fedlex.data.admin.ch/eli/oc/2006/282)) |
 | [941.103.2](941.103.2%20Ordonnance%20sur%20la%20mise%20hors%20cours%20de%20monnaies%20courantes.md) | Ordonnance du 26 novembre 2003 sur la mise hors cours de monnaies courantes |  | 2004-01-01 | 2004-01-01 ([RO 2003 4401](https://fedlex.data.admin.ch/eli/oc/2003/659)) |
