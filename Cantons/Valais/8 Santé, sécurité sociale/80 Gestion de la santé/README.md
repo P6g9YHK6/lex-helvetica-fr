@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -21,6 +21,7 @@
 | [800.9](800.9%20Convention%20intercantonale%20relative%20%C3%A0%20la%20m%C3%A9decine%20hautement%20sp%C3%A9cialis%C3%A9e%20%28CIMHS%29.md) | Convention intercantonale relative à la médecine hautement spécialisée | CIMHS | 2009-01-01 | 2009-01-01 |
 | [801.100](801.100%20Ordonnance%20sur%20la%20promotion%20de%20la%20sant%C3%A9%20et%20la%20pr%C3%A9vention%20des%20maladies%20et%20des%20accidents%20%28OPPS%29.md) | Ordonnance sur la promotion de la santé et la prévention des maladies et des accidents | OPPS | 2009-07-01 | 2012-01-01 |
 | [801.110](801.110%20Arr%C3%AAt%C3%A9%20fixant%20le%20bar%C3%A8me%20du%20droit%20sp%C3%A9cial%20per%C3%A7u%20pour%20la%20promotion%20de%20la%20sant%C3%A9%20et%20la%20pr%C3%A9vention%E2%80%A6.md) | Arrêté fixant le barème du droit spécial perçu pour la promotion de la santé et la prévention des maladies |  | 2010-01-01 | 2010-01-01 |
+| [801.120](801.120%20Ordonnance%20sur%20la%20sant%C3%A9%20scolaire.md) | Ordonnance sur la santé scolaire |  | 2016-01-01 | 2016-01-01 |
 | [801.20](801.20%20Ordonnance%20concernant%20les%20structures%20de%20la%20sant%C3%A9%20mentale%20du%20canton%20du%20Valais.md) | Ordonnance concernant les structures de la santé mentale du canton du Valais |  | 1996-12-01 | 1996-12-01 |
 | [805.1](805.1%20Loi%20sur%20les%20soins%20de%20longue%20dur%C3%A9e%20%28LSLD%29.md) | Loi sur les soins de longue durée | LSLD | 2010-09-01 | 2015-01-01 |
 | [805.10](805.10%20Ordonnance%20sur%20la%20planification%20et%20le%20financement%20des%20soins%20de%20longue%20dur%C3%A9e%20%28OSLD%29.md) | Ordonnance sur la planification et le financement des soins de longue durée | OSLD | 2011-01-01 | 2015-01-01 |
