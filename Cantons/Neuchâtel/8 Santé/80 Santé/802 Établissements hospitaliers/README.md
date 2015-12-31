@@ -16,5 +16,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [802.4](802.4%20Loi%20sur%20l%27Etablissement%20hospitalier%20multisite%20cantonal%20%28LEHM%29.md) | Loi sur l'Etablissement hospitalier multisite cantonal | LEHM | 2005-08-24 | 2013-06-01 |
+| [802.4](802.4%20Loi%20sur%20l%27Etablissement%20hospitalier%20multisite%20cantonal%20%28LEHM%29.md) | Loi sur l'Etablissement hospitalier multisite cantonal | LEHM | 2005-08-24 | 2016-01-01 |
 | [802.6](802.6%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20surveillance%20des%20institutions%20prenant%20en%20charge%20des%20personnes%20sujettes%E2%80%A6.md) | Arrêté relatif à la surveillance des institutions prenant en charge des personnes sujettes à des conduites addictives et tributaires de soins |  | 1999-08-16 | 2013-08-01 |
