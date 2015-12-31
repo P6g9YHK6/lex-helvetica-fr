@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 222](https://img.shields.io/badge/Actes-222-A3261F)
+![Actes: 223](https://img.shields.io/badge/Actes-223-A3261F)
 
 ## Actes
 
@@ -219,6 +219,7 @@
 | [412.101.222.18](412.101.222.18%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27horlog%C3%A8re-horloger%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 19 décembre 2014 sur la formation professionnelle initiale d'horlogère/horloger avec certificat fédéral de capacité (CFC) |  | 2015-03-01 | 2015-03-01 ([RO 2015 557](https://fedlex.data.admin.ch/eli/oc/2015/84)) |
 | [412.101.222.19](412.101.222.19%20Ordonnance%20du%20SEFRI%20relative%20%C3%A0%20l%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%E2%80%A6.md) | Ordonnance du SEFRI du 5 décembre 2014 relative à l'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de laboriste et du programme d'enseignement correspondant |  | 2015-03-01 | 2015-03-01 ([RO 2015 619](https://fedlex.data.admin.ch/eli/oc/2015/96)) |
 | [412.101.222.20](412.101.222.20%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20constructrice%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 6 août 2015 sur la formation professionnelle initiale de constructrice de bateaux/constructeur de bateaux avec certificat fédéral de capacité (CFC) |  | 2016-01-01 | 2016-01-01 ([RO 2015 3161](https://fedlex.data.admin.ch/eli/oc/2015/592)) |
+| [412.101.222.21](412.101.222.21%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27agente%20d%27entretien%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 6 août 2015 sur la formation professionnelle initiale d'agente d'entretien de bateaux/agent d'entretien de bateaux avec certificat fédéral de capacité (CFC) |  | 2016-01-01 | 2016-01-01 ([RO 2015 3163](https://fedlex.data.admin.ch/eli/oc/2015/593)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2014-03-04 ([RO 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29.md) | Ordonnance du DEFR du 11 mars 2005 concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) | OCM ES | 2005-04-01 | 2015-01-01 ([RO 2014 4575](https://fedlex.data.admin.ch/eli/oc/2014/769)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2013-10-01 ([RO 2013 3093](https://fedlex.data.admin.ch/eli/oc/2013/599)) |
