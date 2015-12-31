@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -14,7 +14,6 @@
 | [442.122](442.122%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20de%20la%20formation%20musicale%20pour%20l%27ann%C3%A9e%202016.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement de la formation musicale pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5597](https://fedlex.data.admin.ch/eli/oc/2015/872)) |
 | [442.123](442.123%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20en%20mati%C3%A8re%20de%20prix%2C%20de%20distinctions%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement en matière de prix, de distinctions et d'acquisitions pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5601](https://fedlex.data.admin.ch/eli/oc/2015/873)) |
 | [442.124](442.124%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27acteurs%20culturels%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement des organisations d'acteurs culturels professionnels pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5605](https://fedlex.data.admin.ch/eli/oc/2015/874)) |
-| [442.125](442.125%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27amateurs%20actifs%20dans%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement des organisations d'amateurs actifs dans le domaine culturel pour les années 2012 à 2015 |  | 2012-01-01 | - |
 | [442.125](442.125%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27amateurs%20actifs%20dans%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement des organisations d'amateurs actifs dans le domaine culturel pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5609](https://fedlex.data.admin.ch/eli/oc/2015/875)) |
 | [442.126](442.126%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20%C3%A0%20la%20lutte%20contre%20l%27illettrisme%20pour%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement relatif à la lutte contre l'illettrisme pour les années 2012 à 2015 |  | 2012-01-01 | - |
 | [442.126](442.126%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20%C3%A0%20la%20lutte%20contre%20l%27illettrisme%20pour%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement relatif à la lutte contre l'illettrisme pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5613](https://fedlex.data.admin.ch/eli/oc/2015/876)) |
