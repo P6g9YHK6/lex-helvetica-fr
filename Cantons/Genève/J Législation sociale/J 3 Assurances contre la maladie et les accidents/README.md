@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [J 3 05.14](J%203%2005.14%20R%C3%A8glement%20fixant%20les%20tarifs%20des%20prestations%20fournies%20par%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTHP-SSA-2012%29.md) | Règlement fixant les tarifs des prestations fournies par les hôpitaux privés non universitaires de Genève dans le domaine des soins somatiques aigus en 2012 (régime sans convention) | RTHP-SSA-2012 | 2012-01-01 | 2012-01-01 |
 | [J 3 05.15](J%203%2005.15%20R%C3%A8glement%20fixant%20le%20tarif%20provisoire%20des%20prestations%20fournies%20par%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTPEMS-LiMA%29.md) | Règlement fixant le tarif provisoire des prestations fournies par les établissements médico-sociaux (EMS) servant à diagnostiquer ou à traiter une maladie et ses conséquences, inscrites sur la liste des moyens et appareils (LiMA) (régime sans convention) | RTPEMS-LiMA | 2015-07-01 | 2015-07-01 |
 | [J 3 05.16](J%203%2005.16%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20actes%20professionnels%20chiropratiques%20usuels%20%C3%A0%20la%20charge%E2%80%A6%20%28RTCAC%29.md) | Règlement fixant le tarif-cadre des actes professionnels chiropratiques usuels à la charge de l’assurance obligatoire des soins | RTCAC | 1998-01-01 | 1998-01-01 |
+| [J 3 05.17](J%203%2005.17%20R%C3%A8glement%20fixant%20le%20tarif%20provisoire%20des%20prestations%20fournies%20par%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTPHUG-SSA%29.md) | Règlement fixant le tarif provisoire des prestations fournies par les Hôpitaux universitaires de Genève dans le domaine des soins somatiques aigus (régime sans convention) | RTPHUG-SSA | 2016-01-01 | 2016-01-01 |
 | [J 3 05.18](J%203%2005.18%20R%C3%A8glement%20fixant%20la%20valeur%20du%20point%20des%20prestations%20fournies%20par%20les%20physioth%C3%A9rapeutes%20%28RPPhysio%29.md) | Règlement fixant la valeur du point des prestations fournies par les physiothérapeutes | RPPhysio | 1999-01-01 | 1999-01-01 |
 | [J 3 05.20](J%203%2005.20%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20l%E2%80%99Institution%20de%20maintien%E2%80%A6%20%28RTCADom%29.md) | Règlement fixant le tarif-cadre des prestations fournies par l’Institution de maintien, d'aide et de soins à domicile et Sitex SA en matière de soins aigus et de transition | RTCADom | 1996-01-01 | 2013-01-01 |
 | [J 3 05.22](J%203%2005.22%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20infirmi%C3%A8res%20et%20infirmiers%E2%80%A6%20%28RTCISAT%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les infirmières et infirmiers indépendants de la Coopérative de soins infirmiers (CSI) et de la section genevoise de l'Association suisse des infirmières et infirmiers (ASI) en matière de soins aigus et de transition | RTCISAT | 2012-01-01 | 2012-01-01 |

@@ -4,7 +4,7 @@ nr: "I 1 60"
 title: "Loi sur le tourisme"
 short: "LTour"
 link: "https://www.lexfind.ch/fe/de/tol/31512"
-version_date: "2014-06-01"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -111,7 +111,7 @@ La taxe de séjour est perçue par personne et par nuitée ou par forfait.
 
 #### Art. 12(5) Taxe par nuitée <a id="art-12"></a>
 
-1 La taxe de séjour, par personne et par nuitée, est comprise entre 1,5 F et 6 F, selon la catégorie de l'établissement ou le type d'hébergement. Elle est fixée par le règlement d'application de la présente loi. 2 Le montant de la taxe est adopté par le Conseil d'Etat après consultation des organismes concernés. Il en va de même de toute modification de son montant, à l'exception de l'indexation effectuée en application de l'article 33A.
+1 La taxe de séjour, par personne et par nuitée, est comprise entre 1,5 franc et 6 francs, selon la catégorie de l'établissement ou le type d'hébergement. Elle est fixée par le règlement d'application de la présente loi. 2 Le montant de la taxe est adopté par le Conseil d'Etat après consultation des organismes concernés. Il en va de même de toute modification de son montant, à l'exception de l'indexation effectuée en application de l'article 33A.
 
 #### Art. 13 Taxes forfaitaires <a id="art-13"></a>
 
@@ -119,7 +119,7 @@ Assujettissement Sont assujettis au paiement d’une taxe annuelle forfaitaire l
 
 #### Art. 14(5) Montant <a id="art-14"></a>
 
-Toute personne assujettie au paiement d’une taxe de séjour forfaitaire s’acquitte d’un montant compris entre 60 F et 200 F. Le Conseil d'Etat fixe les modalités.
+Toute personne assujettie au paiement d’une taxe de séjour forfaitaire s’acquitte d’un montant compris entre 60 francs et 200 francs. Le Conseil d'Etat fixe les modalités.
 
 #### Art. 15 Débiteurs de la taxe <a id="art-15"></a>
 
@@ -158,17 +158,17 @@ Sont assujettis au paiement des taxes de tourisme les bénéficiaires économiqu
 - a) importance des retombées du tourisme et rentabilité des affaires pour l’activité économique considérée;
 - b) importance touristique du secteur géographique où s’exerce l’activité en question.
 
-3 La taxe de base ne peut être inférieure à 100 F et supérieure à 5 000 F. 4 La taxe de base est pondérée en fonction de l'importance de l'établissement concerné, sur la base du nombre d'employés de celui-ci (coefficient de pondération). 5 Les coefficients de pondération sont fixés par le Conseil d’Etat. Le coefficient maximum ne peut toutefois excéder 6 fois la taxe de base.
+3 La taxe de base ne peut être inférieure à 100 francs et supérieure à 5 000 francs. 4 La taxe de base est pondérée en fonction de l'importance de l'établissement concerné, sur la base du nombre d'employés de celui-ci (coefficient de pondération). 5 Les coefficients de pondération sont fixés par le Conseil d’Etat. Le coefficient maximum ne peut toutefois excéder 6 fois la taxe de base.
 
 #### Art. 25A(5) Etablissements d'hébergement <a id="art-25a"></a>
 
-1 La taxe de promotion du tourisme due par les établissements d'hébergement appartenant aux catégories K, L et M définies à l'article 51 de la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, est déterminée en fonction de la catégorie de l'établissement concerné. 2 Le Conseil d'Etat fixe le montant de la taxe de base dans les limites suivantes :
+1 La taxe de promotion du tourisme due par les hôtels et autres établissements voués à l’hébergement prévus par l’article 3, lettre m, de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015, est déterminée, à l’exclusion des campings et auberges de jeunesse, en fonction de leur classification.(15) 2 Le Conseil d'Etat fixe le montant de la taxe de base dans les limites suivantes :
 
-- a) 1 étoile entre 20 et 40 F
-- b) 2 étoiles entre 40 et 60 F
-- c) 3 étoiles entre 60 et 80 F
-- d) 4 étoiles entre 80 et 130 F
-- e) 5 étoiles entre 130 et 180 F
+- a) 1 étoile entre 20 et 40 francs
+- b) 2 étoiles entre 40 et 60 francs
+- c) 3 étoiles entre 60 et 80 francs
+- d) 4 étoiles entre 80 et 130 francs
+- e) 5 étoiles entre 130 et 180 francs
 
 3 Le Conseil d'Etat détermine les modalités de classification des établissements d'hébergement. 4 La taxe annuelle est calculée en multipliant la taxe de base par le nombre de lits de l'établissement concerné.
 
@@ -192,11 +192,11 @@ L'autorité de perception établit et notifie les bordereaux de taxation sur la 
 
 #### Art. 29 Taxation d’office <a id="art-29"></a>
 
-1 Lorsque le débiteur de la taxe ne fournit pas en temps voulu les indications nécessaires pour la taxation, ou donne des indications fausses ou incomplètes, l’autorité de perception procède, après une sommation infructueuse, à une taxation d’office. 2 Un émolument de 100 F à 1 000 F est perçu.
+1 Lorsque le débiteur de la taxe ne fournit pas en temps voulu les indications nécessaires pour la taxation, ou donne des indications fausses ou incomplètes, l’autorité de perception procède, après une sommation infructueuse, à une taxation d’office. 2 Un émolument de 100 francs à 1 000 francs est perçu.
 
 #### Art. 30 Contrôle <a id="art-30"></a>
 
-1 Les autorités de perception peuvent procéder, en tout temps, à des contrôles auprès des débiteurs de la taxe. 2 L’autorité de perception de la taxe de séjour peut consulter le livre de police, tenu en application de l’article 57 de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987.
+1 Les autorités de perception peuvent procéder, en tout temps, à des contrôles auprès des débiteurs de la taxe. 2 L’autorité de perception de la taxe de séjour peut consulter l'enregistrement électronique de l'identité des hôtes ou le livre de police, tenus en application de l’article 32, alinéa 4, de la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015.(14)
 
 #### Art. 31 Prescription <a id="art-31"></a>
 
@@ -220,7 +220,7 @@ Le Conseil d'Etat peut indexer les montants mentionnés dans la présente loi et
 
 #### Art. 34 Amende administrative <a id="art-34"></a>
 
-Principes 1 Est passible d’une amende pouvant s’élever jusqu’à 60 000 F au maximum toute personne physique ou morale qui contrevient aux dispositions de la présente loi et de son règlement d’exécution. 2 L’autorité de perception est compétente pour prononcer l’amende. 3 Le paiement d’une amende ne dispense pas du versement des taxes éludées. 4 Les décisions définitives infligeant une amende administrative sont assimilées à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+Principes 1 Est passible d’une amende pouvant s’élever jusqu’à 60 000 francs au maximum toute personne physique ou morale qui contrevient aux dispositions de la présente loi et de son règlement d’exécution. 2 L’autorité de perception est compétente pour prononcer l’amende. 3 Le paiement d’une amende ne dispense pas du versement des taxes éludées. 4 Les décisions définitives infligeant une amende administrative sont assimilées à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
 #### Art. 35(6) Prescription <a id="art-35"></a>
 
@@ -270,3 +270,5 @@ n.t. : 2, chap. II du titre I, 3/1, 3/3, 3/4, 4/1c, 4/1d, 4/2, chap. III du titr
 | 12. n.t. : rectification selon 7C/1, B 2 05 (2/b, 4/1c, 4/1d, 5/2, chap. III du titre I, 6/1, 6/3, 6/4, 6/5, 7/1, 7/3) | 12.11.2012 | 12.11.2012 |
 |---|---|---|
 | 13. n.t. : 3/5 | 13.03.2014 | 01.06.2014 |
+| 14. n.t. : 30/2 | 19.03.2015 | 01.01.2016 |
+| 15. n.t. : 25A/1 | 19.03.2015 | 01.01.2016 |

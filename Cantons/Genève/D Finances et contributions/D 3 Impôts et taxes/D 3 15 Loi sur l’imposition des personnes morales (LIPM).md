@@ -4,7 +4,7 @@ nr: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 short: "LIPM"
 link: "https://www.lexfind.ch/fe/de/tol/31293"
-version_date: "2011-01-01"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2004-12-16"
 source_format: "pdf"
@@ -137,7 +137,8 @@ Les charges justifiées par l’usage commercial comprennent notamment :
 - b) les versements à des institutions de prévoyance en faveur du personnel de l’entreprise, à condition que toute utilisation contraire à leur but soit exclue;
 - c) les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% du bénéfice net imposable. Les dons en faveur de la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure;(7)
 - d) les rabais, escomptes, bonifications et ristournes accordés sur la contre-valeur de livraisons et de prestations ainsi que les parts de bénéfice des compagnies d’assurances destinées à être réparties entre les assurés;
-- e) les amortissements et les provisions justifiés par l’usage commercial.
+- e) les amortissements et les provisions justifiés par l’usage commercial;
+- f) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (11)
 
 #### Art. 14 Eléments sans influence sur le résultat <a id="art-14"></a>
 
@@ -365,3 +366,4 @@ n.t. : 21/2, 21/3c, 23/1 phr. 1, 23/1c; a. : 21/3a
 | 8. n.t. : 9/3, 10/2 | 18.09.2008 | 01.01.2009 |
 | 9. n.t. : 17, 21/1, 21/5b, 21/6 | 17.05.2009 | 01.01.2011 |
 | 10. n. : 36A | 27.09.2009 | 01.01.2009 |
+| 11. n. : 13/f | 18.09.2015 | 01.01.2016 |
