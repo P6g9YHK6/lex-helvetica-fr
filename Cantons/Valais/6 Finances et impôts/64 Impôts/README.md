@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [642.109](642.109%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20aux%20membres%20de%20la%20Commission%20cantonale%20des%20taxes%20cadastrales%E2%80%A6.md) | Arrêté fixant les indemnités aux membres de la Commission cantonale des taxes cadastrales et des experts industriels |  | 2014-01-01 | 2014-01-01 |
 | [642.110](642.110%20Arr%C3%AAt%C3%A9%20sur%20les%20frais%20et%20les%20investissements%20en%20mati%C3%A8re%20d%27%C3%A9conomie%20d%27%C3%A9nergie%20d%C3%A9ductibles.md) | Arrêté sur les frais et les investissements en matière d'économie d'énergie déductibles |  | 1997-01-01 | 1997-01-01 |
 | [642.200](642.200%20Ordonnance%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imp%C3%B4t%20anticip%C3%A9%20et%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28OALIA%29.md) | Ordonnance d'application de la loi fédérale sur l'impôt anticipé et de l'ordonnance fédérale relative à l'imputation forfaitaire d'impôt | OALIA | 2003-01-01 | 2012-07-20 |
+| [642.300](642.300%20Ordonnance%20concernant%20la%20fixation%20du%20caract%C3%A8re%20confiscatoire%20de%20l%27imp%C3%B4t%20sur%20la%20fortune.md) | Ordonnance concernant la fixation du caractère confiscatoire de l'impôt sur la fortune |  | 2016-01-01 | 2016-01-01 |
 | [643.1](643.1%20Loi%20sur%20les%20droits%20de%20mutations%20%28LDM%29.md) | Loi sur les droits de mutations | LDM | 1999-01-01 | 2013-01-01 |
 | [645.100](645.100%20R%C3%A8glement%20concernant%20les%20taxes%20cadastrales.md) | Règlement concernant les taxes cadastrales |  | 2006-01-01 | 2011-01-01 |
 | [645.102](645.102%20R%C3%A8glement%20concernant%20les%20teneurs%20des%20registres%20d%27imp%C3%B4ts%20dans%20les%20communes.md) | Règlement concernant les teneurs des registres d'impôts dans les communes |  | 1996-05-01 | 2012-01-01 |
