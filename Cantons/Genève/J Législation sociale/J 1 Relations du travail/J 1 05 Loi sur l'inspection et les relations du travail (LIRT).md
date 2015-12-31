@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2014-09-01"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -96,9 +96,7 @@ Les jours fériés, au sens de l'article 20a, alinéa 1, de la loi sur le travai
 
 1 Les jeunes travailleurs font l'objet d'une protection accrue. 2 L'occupation des jeunes gens de moins de 15 ans est interdite, sous réserve des exceptions prévues par le droit fédéral. Lorsqu’une autorisation est requise, l'office est compétent pour la délivrer.(12)
 
-#### Art. 12A(3) Jeunes gens libérés de la scolarité obligatoire <a id="art-12a"></a>
-
-1 L’office accorde un permis au jeune homme ou à la jeune fille autorisé à prendre un emploi en application de l’article 11, alinéas 2 et 3, de la loi sur l’instruction publique, du 6 novembre 1940. 2 Le permis est délivré sur préavis de l’autorité scolaire et des services intéressés de l’office de l’enfance et de la jeunesse (11) à la suite d’une visite médicale. 3 Le permis peut être retiré en tout temps si l’intérêt du jeune homme ou de la jeune fille l’exige et si son emploi est préjudiciable à sa santé physique ou morale ou à son travail scolaire.
+#### Art. 12A(15) <a id="art-12a"></a>
 
 #### Art. 12B(3) Contrôle des conditions de travail des jeunes gens <a id="art-12b"></a>
 
@@ -112,7 +110,7 @@ L’office prend les dispositions tendant à :
 
 1 Au moment de l’engagement du jeune travailleur ou de la jeune travailleuse, l’employeur ou l’employeuse doit :
 
-- a) se faire remettre l’attestation d’âge certifiant que le jeune travailleur ou la jeune travailleuse est libéré de la scolarité obligatoire au sens de la loi sur l’instruction publique, du 6 novembre 1940;
+- a) (15)
 - b) exiger le certificat médical prévu à l’article 18 de la loi sur la formation professionnelle, du 15 juin 2007;
 - c) s’il s’agit d’une personne ressortissante d’un pays étranger, s’assurer et, le cas échéant, faire le nécessaire pour que les conditions particulières soient remplies.
 
@@ -472,3 +470,5 @@ Modifications :
 13\. n.t. : rectification selon 7C/1, B 2 05 (1/1 phr. 1) 15.02.2014 15.02.2014
 
 14\. n.t. : rectification selon 7C/1, B 2 05 (17A/1) 01.09.2014 01.09.2014
+
+15\. a. : 12A, 12C/1a 17.09.2015 01.01.2016
