@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [935.1](935.1%20Loi%20sur%20le%20tourisme.md) | Loi sur le tourisme |  | 1996-11-01 | 2015-01-01 |
 | [935.100](935.100%20Ordonnance%20concernant%20la%20loi%20sur%20le%20tourisme.md) | Ordonnance concernant la loi sur le tourisme |  | 1996-11-01 | 2015-01-01 |
 | [935.101](935.101%20Ordonnance%20concernant%20une%20exon%C3%A9ration%20de%20la%20taxe%20de%20s%C3%A9jour.md) | Ordonnance concernant une exonération de la taxe de séjour |  | 1996-11-01 | 1996-11-01 |
+| [935.102](935.102%20R%C3%A8glement%20sur%20le%20fonds%20cantonal%20pour%20le%20tourisme.md) | Règlement sur le fonds cantonal pour le tourisme |  | 2016-01-01 | 2016-01-01 |
 | [935.2](935.2%20Loi%20sur%20les%20guides%20de%20montagne%20et%20les%20organisateurs%20d%27autres%20activit%C3%A9s%20%C3%A0%20risque%20%28LGAR%29.md) | Loi sur les guides de montagne et les organisateurs d'autres activités à risque | LGAR | 2008-05-01 | 2014-01-01 |
 | [935.200](935.200%20Ordonnance%20sur%20les%20guides%20de%20montagne%20et%20les%20organisateurs%20d%27autres%20activit%C3%A9s%20%C3%A0%20risque%20%28OGAR%29.md) | Ordonnance sur les guides de montagne et les organisateurs d'autres activités à risque | OGAR | 2008-05-01 | 2014-01-01 |
 | [935.3](935.3%20Loi%20sur%20l%27h%C3%A9bergement%2C%20la%20restauration%20et%20le%20commerce%20de%20d%C3%A9tail%20de%20boissons%20alcoolis%C3%A9es%20%28LHR%29.md) | Loi sur l'hébergement, la restauration et le commerce de détail de boissons alcoolisées | LHR | 2005-01-01 | 2015-01-01 |
