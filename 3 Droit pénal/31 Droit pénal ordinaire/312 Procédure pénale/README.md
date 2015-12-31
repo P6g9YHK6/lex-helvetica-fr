@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [312.0](312.0%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20suisse%20%28Code%20de%20proc%C3%A9dure%20p%C3%A9nale%2C%20CPP%29.md) | Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP) | CPP | 2011-01-01 | 2015-01-01 ([RO 2014 2055](https://fedlex.data.admin.ch/eli/oc/2014/355)) |
+| [312.0](312.0%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20suisse%20%28Code%20de%20proc%C3%A9dure%20p%C3%A9nale%2C%20CPP%29.md) | Code de procédure pénale suisse du 5 octobre 2007 (Code de procédure pénale, CPP) | CPP | 2011-01-01 | 2016-01-01 ([RO 2015 1623](https://fedlex.data.admin.ch/eli/oc/2015/321)) |
 | [312.057](312.057%20Ordonnance%20sur%20le%20placement%20des%20valeurs%20patrimoniales%20s%C3%A9questr%C3%A9es.md) | Ordonnance du 3 décembre 2010 sur le placement des valeurs patrimoniales séquestrées |  | 2011-01-01 | 2013-02-01 ([RO 2012 7269](https://fedlex.data.admin.ch/eli/oc/2012/887)) |
 | [312.1](312.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20proc%C3%A9dure%20p%C3%A9nale%20applicable%20aux%20mineurs%20%28Proc%C3%A9dure%20p%C3%A9nale%20applicable%E2%80%A6.md) | Loi fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs (Procédure pénale applicable aux mineurs, PPMin) | PPMin | 2011-01-01 | 2015-01-01 ([RO 2014 2055](https://fedlex.data.admin.ch/eli/oc/2014/355)) |
 | [312.2](312.2%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20extraproc%C3%A9durale%20des%20t%C3%A9moins%20%28Lt%C3%A9m%29.md) | Loi fédérale du 23 décembre 2011 sur la protection extraprocédurale des témoins (Ltém) | Ltém | 2013-01-01 | 2013-01-01 ([RO 2012 6715](https://fedlex.data.admin.ch/eli/oc/2012/814)) |
