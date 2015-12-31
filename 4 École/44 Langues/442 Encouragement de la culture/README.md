@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [442.128](442.128%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20manifestations%20et%20des%20projets%20culturels%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement des manifestations et des projets culturels destinés à un large public pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5619](https://fedlex.data.admin.ch/eli/oc/2015/878)) |
 | [442.129](442.129%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20maisons%20d%27%C3%A9dition%20pour%20les%20ann%C3%A9es%202016%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement des maisons d'édition pour les années 2016 à 2020 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5623](https://fedlex.data.admin.ch/eli/oc/2015/879)) |
 | [442.130](442.130%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20%C3%A0%20la%20participation%20culturelle%20pour%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement relatif à la participation culturelle pour les années 2016 à 2020 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5627](https://fedlex.data.admin.ch/eli/oc/2015/880)) |
+| [442.131](442.131%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20au%20programme%20%C2%ABjeunesse%20et%20musique%C2%BB%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement relatif au programme «jeunesse et musique» pour les années 2016 à 2020 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5631](https://fedlex.data.admin.ch/eli/oc/2015/881)) |
 | [442.132.1](442.132.1%20R%C3%A8glement%20d%27organisation%20de%20la%20fondation%20Pro%20Helvetia.md) | Règlement d'organisation du 23 novembre 2011 de la fondation Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RO 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
 | [442.132.2](442.132.2%20Ordonnance%20sur%20les%20subventions%20de%20la%20fondation%20Pro%20Helvetia.md) | Ordonnance du 23 novembre 2011 sur les subventions de la fondation Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RO 2011 5883](https://fedlex.data.admin.ch/eli/oc/2011/815)) |
 | [442.132.3](442.132.3%20Ordonnance%20sur%20le%20personnel%20de%20la%20Fondation%20Pro%20Helvetia.md) | Ordonnance sur le personnel de la Fondation Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RO 2011 5629](https://fedlex.data.admin.ch/eli/oc/2011/790)) |
