@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -20,7 +20,8 @@
 | [442.124](442.124%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27acteurs%20culturels%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement des organisations d'acteurs culturels professionnels pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5605](https://fedlex.data.admin.ch/eli/oc/2015/874)) |
 | [442.125](442.125%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27amateurs%20actifs%20dans%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement des organisations d'amateurs actifs dans le domaine culturel pour les années 2012 à 2015 |  | 2012-01-01 | - |
 | [442.125](442.125%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27amateurs%20actifs%20dans%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement des organisations d'amateurs actifs dans le domaine culturel pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5609](https://fedlex.data.admin.ch/eli/oc/2015/875)) |
-| [442.126](442.126%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20%C3%A0%20la%20lutte%20contre%20l%27illettrisme%20pour%E2%80%A6.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement relatif à la lutte contre l'illettrisme pour les années 2012 à 2015 |  | 2012-01-01 | 2012-01-01 ([RO 2011 6171](https://fedlex.data.admin.ch/eli/oc/2011/861)) |
+| [442.126](442.126%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20%C3%A0%20la%20lutte%20contre%20l%27illettrisme%20pour%E2%80%A6%20%282011%29.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement relatif à la lutte contre l'illettrisme pour les années 2012 à 2015 |  | 2012-01-01 | - |
+| [442.126](442.126%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20%C3%A0%20la%20lutte%20contre%20l%27illettrisme%20pour%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement relatif à la lutte contre l'illettrisme pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5613](https://fedlex.data.admin.ch/eli/oc/2015/876)) |
 | [442.127](442.127%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20de%20promotion%20de%20la%20lecture%20pour%20les%20ann%C3%A9es%202012%20%C3%A0%202015.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime de promotion de la lecture pour les années 2012 à 2015 |  | 2012-01-01 | 2012-01-01 ([RO 2011 6175](https://fedlex.data.admin.ch/eli/oc/2011/862)) |
 | [442.128](442.128%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20manifestations%20et%20des%20projets%20culturels%E2%80%A6.md) | Ordonnance du DFI du 29 novembre 2011 instituant un régime d'encouragement des manifestations et des projets culturels destinés à un large public pour les années 2012 à 2015 |  | 2012-01-01 | 2012-01-01 ([RO 2011 6179](https://fedlex.data.admin.ch/eli/oc/2011/863)) |
 | [442.132.1](442.132.1%20R%C3%A8glement%20d%27organisation%20de%20la%20fondation%20Pro%20Helvetia.md) | Règlement d'organisation du 23 novembre 2011 de la fondation Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RO 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
