@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.412.151.4](0.412.151.4%20Accord%20avec%20le%20gouvernement%20de%20la%20Principaut%C3%A9%20du%20Liechtenstein%20sur%20la%20reconnaissance%20mutuelle%E2%80%A6%20%282014%29.md) | Accord du 30 octobre 2014 entre le Conseil fédéral suisse et le gouvernement de la Principauté du Liechtenstein sur la reconnaissance mutuelle des certificats de capacité et des attestations de la formation professionnelle initiale (avec annexe) |  | 2015-01-01 | 2015-01-01 ([RO 2015 53](https://fedlex.data.admin.ch/eli/oc/2015/16)) |
+| [0.412.151.4](0.412.151.4%20Accord%20avec%20le%20gouvernement%20de%20la%20Principaut%C3%A9%20du%20Liechtenstein%20sur%20la%20reconnaissance%20mutuelle%E2%80%A6%20%282014%29.md) | Accord du 30 octobre 2014 entre le Conseil fédéral suisse et le gouvernement de la Principauté du Liechtenstein sur la reconnaissance mutuelle des certificats de capacité et des attestations de la formation professionnelle initiale (avec annexe) |  | 2015-01-01 | 2016-01-01 ([RO 2016 47](https://fedlex.data.admin.ch/eli/oc/2016/9)) |
