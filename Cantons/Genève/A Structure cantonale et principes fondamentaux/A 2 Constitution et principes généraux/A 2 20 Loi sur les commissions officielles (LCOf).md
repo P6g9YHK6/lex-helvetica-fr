@@ -4,7 +4,7 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2015-12-19"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -33,7 +33,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Durée du mandat <a id="art-2"></a>
 
-1 La durée du mandat des membres des commissions est de 5 ans. (8) 2 Le mandat commence au 1er décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat.(8) 3 Les commissaires désignés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue de celui-ci.
+1 La durée du mandat des membres des commissions est de 5 ans. (9) 2 Le mandat commence au 1er décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat.(9) 3 Les commissaires désignés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue de celui-ci.
 
 ### Art. 3 Renouvellement en cours de mandat <a id="art-3"></a>
 
@@ -41,7 +41,7 @@ Il n’est procédé à des désignations complémentaires en raison de vacances
 
 ### Art. 4 Procédure de nomination <a id="art-4"></a>
 
-Autorités compétentes 1 Les autorités chargées de la nomination des membres sont celles mentionnées dans les lois ou les règlements qui instituent les commissions concernées; à défaut d’une telle indication, l’autorité compétente à ces fins est le Conseil d’Etat. Publicité 2 L’arrêté désignant les membres choisis est rendu public sous une forme appropriée, ainsi que la composition de la commission. 3 Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions en matière de nomination des membres de commissions ne sont pas sujettes à recours cantonal. 4 Le Conseil d’Etat fixe par voie règlementaire les détails de la procédure de nomination.
+Autorités compétentes 1 Les autorités chargées de la nomination des membres sont celles mentionnées dans les lois ou les règlements qui instituent les commissions concernées; à défaut d’une telle indication, l’autorité compétente à ces fins est le Conseil d’Etat. Publicité 2 L’arrêté désignant les membres choisis est rendu public sous une forme appropriée, ainsi que la composition de la commission. 3 Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions en matière de nomination des membres de commissions ne sont pas sujettes à recours cantonal. 4 Le Conseil d’Etat fixe par voie réglementaire les détails de la procédure de nomination.
 
 ## Chapitre II Composition des commissions
 
@@ -98,7 +98,7 @@ L’article 15 de la loi sur la procédure administrative, du 12 septembre 1985,
 
 Lors de l’entrée en fonction des commissaires, le président de la commission doit attirer expressément leur attention sur les obligations mentionnées dans le présent chapitre et sur le fait qu’ils s’exposent à des sanctions en cas de violation de ces devoirs.
 
-### Art. 13A(8) Convocation des membres <a id="art-13a"></a>
+### Art. 13A(9) Convocation des membres <a id="art-13a"></a>
 
 1 Les commissions se réunissent selon les rythmes définis par les lois spéciales. 2 Elles sont convoquées par leur président, ou à la demande d’un quart de leurs membres.
 
@@ -156,7 +156,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Art. 23 Dispositions transitoires <a id="art-23"></a>
 
-1 Les commissions soumises à la loi concernant les membres des commissions officielles, du 24 septembre 1965, demeurent régies par l’ancien droit jusqu’au terme du mandat en cours au moment de l’entrée en vigueur de la présente loi. 2 Si le renouvellement des membres des commissions n’a pu avoir lieu au moment de l’expiration du mandat accompli en vertu de l’ancien droit, ledit mandat est prorogé de plein droit jusqu’à la désignation opérée en vertu de la présente loi. 3 Les commissions visées à l’alinéa 1 qui sortent du champ d’application de la présente loi se voient reconduites dans leur composition, sans nouvelle élection, jusqu’à l’entrée en vigueur de dispositions spéciales, avec effet rétroactif à l’échéance de leur mandat précédent, mais au plus pour une durée de 2 ans dès l’entrée en vigueur de la présente loi. Modification du 23 septembre 2011 4 Le délai de 2 ans visé à l’alinéa 3 est prorogé au 28 février 2012 pour les entités visées par cette disposition légale. (4) Modification du 24 février 2012 5 Le délai visé à l’alinéa 4 est prorogé à l’entrée en vigueur de la loi 10679, mais au plus tard au 30 septembre 2012. (5) Modification du 13 septembre 2012 6 Les organes des entités dont le mandat a été prorogé en application des alinéas 3 à 5 sont renouvelés. Le mandat issu de ce renouvellement dure du 1 er octobre 2012 au 31 mai 2014. Le mandat du conseil de la Fondation genevoise pour l'animation socioculturelle (FASe) et du conseil de la Fondation en faveur de la formation professionnelle et continue dure jusqu'au 31 mai 2014.(6) 7 L'alinéa 6 prime toute disposition légale contraire. (6) Modification du 15 octobre 2015 8 Les mandats des entités visées à l’alinéa 6, ainsi que ceux des commissions soumises à la présente loi, renouvelés dès le 1 er juin 2014, prennent fin le 30 novembre 2018. (8) 9 L’alinéa 8 prime toute disposition légale contraire. (8)
+1 Les commissions soumises à la loi concernant les membres des commissions officielles, du 24 septembre 1965, demeurent régies par l’ancien droit jusqu’au terme du mandat en cours au moment de l’entrée en vigueur de la présente loi. 2 Si le renouvellement des membres des commissions n’a pu avoir lieu au moment de l’expiration du mandat accompli en vertu de l’ancien droit, ledit mandat est prorogé de plein droit jusqu’à la désignation opérée en vertu de la présente loi. 3 Les commissions visées à l’alinéa 1 qui sortent du champ d’application de la présente loi se voient reconduites dans leur composition, sans nouvelle élection, jusqu’à l’entrée en vigueur de dispositions spéciales, avec effet rétroactif à l’échéance de leur mandat précédent, mais au plus pour une durée de 2 ans dès l’entrée en vigueur de la présente loi. Modification du 23 septembre 2011 4 Le délai de 2 ans visé à l’alinéa 3 est prorogé au 28 février 2012 pour les entités visées par cette disposition légale. (4) Modification du 24 février 2012 5 Le délai visé à l’alinéa 4 est prorogé à l’entrée en vigueur de la loi 10679, mais au plus tard au 30 septembre 2012. (5) Modification du 13 septembre 2012 6 Les organes des entités dont le mandat a été prorogé en application des alinéas 3 à 5 sont renouvelés. Le mandat issu de ce renouvellement dure du 1 er octobre 2012 au 31 mai 2014. Le mandat du conseil de la Fondation genevoise pour l'animation socioculturelle (FASe) et du conseil de la Fondation en faveur de la formation professionnelle et continue dure jusqu'au 31 mai 2014.(6) 7 L'alinéa 6 prime toute disposition légale contraire. (6) Modification du 15 octobre 2015 8 Les mandats des entités visées à l’alinéa 6, ainsi que ceux des commissions soumises à la présente loi, renouvelés dès le 1 er juin 2014, prennent fin le 30 novembre 2018. (9) 9 L’alinéa 8 prime toute disposition légale contraire. (9)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -174,6 +174,7 @@ Modifications :
 | 5. n. : 23/5 | 24.02.2012 | 29.02.2012 |
 | 6. n. : 23/6, 23/7 | 13.09.2012 | 01.10.2012 |
 | 7. n. : 15/3 | 12.10.2012 | 01.01.2013 |
-| 8. n. : 13A, 23/8, 23/9; | 15.10.2015 | 19.12.2015 |
+| 8. a. : 6/2a, 6/2b | 17.09.2015 | 01.01.2016 |
+| 9. n. : 13A, 23/8, 23/9; | 15.10.2015 | 19.12.2015 |
 
 n.t. : 2/1, 2/2; a. : 6/2a, 6/2b (d. : 6/2c-d >> 6/2a-b)

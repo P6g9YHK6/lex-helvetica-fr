@@ -4,7 +4,7 @@ nr: "K 5 02"
 title: "Loi d’application de la législation fédérale sur les denrées alimentaires et les objets usuels"
 short: "LaLDAI"
 link: "https://www.lexfind.ch/fe/de/tol/31532"
-version_date: "2011-01-01"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2000-02-10"
 source_format: "pdf"
@@ -25,7 +25,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 Le contrôle des denrées alimentaires et des objets usuels est exercé, sous l’autorité du Conseil d’Etat, par :
 
 - a) le chimiste cantonal et par les inspecteurs et contrôleurs des denrées alimentaires ou des viandes qui lui sont subordonnés;
-- b) le vétérinaire désigné pour diriger le contrôle dans le domaine de la détention et de l’abattage du bétail, qui est subordonné au chimiste cantonal.
+- b) le vétérinaire cantonal, qui est subordonné au chimiste cantonal.
 
 ## Art. 2 Compétences <a id="art-2"></a>
 
@@ -35,9 +35,9 @@ Outre ses compétences découlant de la législation fédérale, le chimiste can
 
 Les décisions sur opposition et les autres décisions administratives prises en application de la présente législation peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice(3).
 
-## Art. 4 Poursuite et sanctions pénales <a id="art-4"></a>
+## Art. 4 Poursuite, sanctions pénales et mesures administratives(4) <a id="art-4"></a>
 
-1 Le chimiste cantonal, le vétérinaire désigné à l’article 1, lettre b, ainsi que les inspecteurs et contrôleurs des denrées alimentaires ou des viandes sont compétents pour poursuivre et sanctionner les infractions en application de la présente législation.(2) 2 En cas d’infraction aux prescriptions du droit sur les denrées alimentaires, le chimiste cantonal peut infliger une amende au responsable jusqu’au montant maximal fixé à l’article 48 de la loi fédérale.(1) 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (2)
+1 Le chimiste cantonal, le vétérinaire désigné à l’article 1, lettre b, ainsi que les inspecteurs et contrôleurs des denrées alimentaires ou des viandes sont compétents pour poursuivre et sanctionner les infractions en application de la présente législation.(2) 2 En cas d’infraction aux prescriptions du droit sur les denrées alimentaires, le chimiste cantonal peut infliger une amende au responsable jusqu’au montant maximal fixé à l’article 48 de la loi fédérale.(1) 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (2) 4 En cas d’infraction aux prescriptions du droit sur les denrées alimentaires, le chimiste cantonal peut en outre intimer l’ordre de cesser immédiatement l’exploitation de toute entreprise soumise à la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015. A défaut d’exécution spontanée dès réception de l’ordre, le chimiste cantonal procède à la fermeture de l’entreprise, avec apposition de scellés, pour une durée maximale de 10 jours.(4)
 
 ## Art. 5 Exécution <a id="art-5"></a>
 
@@ -63,3 +63,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 4/1, 4/3 | 27.08.2009 | 01.01.2011 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (3) | 01.01.2011 | 01.01.2011 |
+| 4. n. : 4/4; n.t. : 4 (note) | 19.03.2015 | 01.01.2016 |

@@ -4,7 +4,7 @@ nr: "B 5 35"
 title: "Loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et de la prison"
 short: "LPRCP"
 link: "https://www.lexfind.ch/fe/de/tol/31879"
-version_date: "2014-04-01"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2011-01-01"
 source_format: "pdf"
@@ -47,9 +47,9 @@ La rente de pont-retraite est versée mensuellement et est adaptée de la même 
 
 En cas de décès du bénéficiaire de la rente de pont-retraite, la Caisse verse ses prestations de survivants dues en cas de décès d'un retraité, sur la base du montant de la pension de retraite différée.
 
-### Art. 6 Activité au sein de l'Etat <a id="art-6"></a>
+### Art. 6(3) Activité au sein de l'Etat <a id="art-6"></a>
 
-Les bénéficiaires d'une rente de pont-retraite ne peuvent plus occuper de fonction permanente au sein de l'Etat ou d'une institution dont les rapports de service sont régis directement et obligatoirement, ou indirectement par renvoi d'une autre loi, par la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, la loi sur l'instruction publique, du 6 novembre 1940, la loi sur l'université, du 13 juin 2008, ou la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013(2).
+Les bénéficiaires d’une rente de pont-retraite ne peuvent plus occuper de fonction permanente au sein de l’Etat ou d’une institution dont les rapports de service sont régis directement et obligatoirement, ou indirectement par renvoi d’une autre loi, par la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, la loi sur l’instruction publique, du 17 septembre 2015, la loi sur l’université, du 13 juin 2008, ou la loi sur la Haute écoles spécialisée de Suisse occidentale – Genève, du 29 août 2013.
 
 ### Art. 7 Cumul et surassurance <a id="art-7"></a>
 
@@ -114,3 +114,4 @@ Modifications :
 | 1. n.t. : 12/1, 12/2 | 04.10.2013 | 01.01.2014 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (6) | 01.04.2014 | 01.04.2014 |
+| 3. n.t. : 6 | 17.09.2015 | 01.01.2016 |
