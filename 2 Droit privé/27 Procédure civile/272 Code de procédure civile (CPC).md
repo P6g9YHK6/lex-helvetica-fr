@@ -3,8 +3,8 @@ sr: "272"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20140701/fr"
-version_date: "2014-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20160101/fr"
+version_date: "2016-01-01"
 type: "Loi fédérale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (CPC)
 
-du 19 décembre 2008 (Etat le 1<sup>er</sup> juillet 2014)
+du 19 décembre 2008 (Etat le 1<sup>er</sup> janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -66,15 +66,17 @@ Sauf disposition contraire de la loi, l’organisation des tribunaux et des auto
 - e. les litiges relevant de la loi fédérale du 18 mars 1983 sur la responsabilité civile en matière nucléaire[^art_5-2];
 - f. les actions contre la Confédération;
 - g. la désignation d’un contrôleur spécial en vertu de l’art. 697b du code des obligations (CO)[^art_5-3];
-- h. les litiges relevant de la loi fédérale du 23 juin 2006 sur les placements collectifs de capitaux[^art_5-4] et de la loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs mobilières[^art_5-5].
+- h.[^art_5-4] les litiges relevant de la loi du 23 juin 2006 sur les placements collectifs[^art_5-5], de la loi du 24 mars 1995 sur les bourses[^art_5-6] et de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers[^art_5-7].
 
 <sup>2</sup> Cette juridiction est également compétente pour statuer sur les mesures provisionnelles requises avant litispendance.
 
 [^art_5-1]: RS 241 
 [^art_5-2]: RS 732.44 
 [^art_5-3]: RS 220 
-[^art_5-4]: RS 951.31 
-[^art_5-5]: RS 954.1 
+[^art_5-4]: Nouvelle teneur selon le ch. 3 de l’annexe à la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235). 
+[^art_5-5]: RS 951.31 
+[^art_5-6]: RS 954.1 
+[^art_5-7]: RS 958.1 
 
 ### Art. 6 Tribunal de commerce <a id="art-6"></a>
 
@@ -95,9 +97,9 @@ Sauf disposition contraire de la loi, l’organisation des tribunaux et des auto
 
 <sup>5</sup> Le tribunal de commerce est également compétent pour statuer sur les mesures provisionnelles requises avant litispendance.
 
-### Art. 7 Litiges portant sur les assurances complémentaires <a id="art-7"></a>
+### Art. 7 Litiges portant sur les assurances complémentaires à <a id="art-7"></a>
 
-à l’assurance-maladie sociale
+l’assurance-maladie sociale
 
 Les cantons peuvent instituer un tribunal qui statue en tant qu’instance cantonale unique sur les litiges portant sur les assurances complémentaires à l’assurancemaladie sociale selon la loi fédérale du 18 mars 1994 sur l’assurance-maladie[^art_7-1].
 
@@ -789,7 +791,8 @@ Le tribunal peut exiger du demandeur une avance à concurrence de la totalité d
 
 <sup>3</sup> Il n’y a pas lieu de fournir des sûretés:
 
-- a. dans la procédure simplifiée, à l’exception des affaires patrimoniales visées à l’art. 243, al. 1; b. dans la procédure de divorce;
+- a. dans la procédure simplifiée, à l’exception des affaires patrimoniales visées à l’art. 243, al. 1;
+- b. dans la procédure de divorce;
 - c. dans la procédure sommaire, à l’exception de la procédure applicable dans les cas clairs (art. 257).
 
 ### Art. 100 Nature et montant des sûretés <a id="art-100"></a>
@@ -867,7 +870,8 @@ Les frais causés inutilement sont mis à la charge de la personne qui les a eng
 
 <sup>2</sup> Les art. 106 à 108 sont applicables dans les cas suivants:
 
-- a. la transaction ne règle pas la répartition des frais; b. elle défavorise de manière unilatérale la partie au bénéfice de l’assistance judiciaire.
+- a. la transaction ne règle pas la répartition des frais;
+- b. elle défavorise de manière unilatérale la partie au bénéfice de l’assistance judiciaire.
 
 ### Art. 110 Recours <a id="art-110"></a>
 
@@ -1601,7 +1605,8 @@ La procédure de conciliation n’a pas lieu:
 - 6. en contestation de l’état de collocation (art. 148 et 250 LP),
 - 7. en constatation de retour à meilleure fortune (art. 265a LP),
 - 8. en réintégration des biens soumis au droit de rétention (art. 284 LP);
-- f. dans les litiges qui sont de la compétence d’une instance cantonale unique en vertu des art. 5 et 6; g. en cas d’intervention principale, de demande reconventionnelle ou d’appel en cause;
+- f. dans les litiges qui sont de la compétence d’une instance cantonale unique en vertu des art. 5 et 6;
+- g. en cas d’intervention principale, de demande reconventionnelle ou d’appel en cause;
 - h. lorsque le tribunal a fixé un délai pour le dépôt de la demande.
 
 [^art_198-1]: RS 281.1 
@@ -1613,8 +1618,7 @@ La procédure de conciliation n’a pas lieu:
 <sup>2</sup> Le demandeur peut décider unilatéralement de renoncer à la procédure de conciliation:
 
 - a. lorsque le domicile ou le siège du défendeur se trouve à l’étranger;
-- b. lorsque le lieu de résidence du défendeur est inconnu;
-- c. dans les litiges relevant de la loi du 24 mars 1995 sur l’égalité[^art_199-1].
+- b. lorsque le lieu de résidence du défendeur est inconnu; c. dans les litiges relevant de la loi du 24 mars 1995 sur l’égalité[^art_199-1].
 
 [^art_199-1]: RS 151.1 
 
@@ -1687,8 +1691,7 @@ La procédure de conciliation n’a pas lieu:
 <sup>1</sup> Les frais de la procédure de conciliation sont mis à la charge du demandeur:
 
 - a. lorsqu’il retire sa requête;
-- b. lorsque l’affaire est rayée du rôle en raison d’un défaut;
-- c. lorsqu’une autorisation de procéder est délivrée.
+- b. lorsque l’affaire est rayée du rôle en raison d’un défaut; c. lorsqu’une autorisation de procéder est délivrée.
 
 <sup>2</sup> Lorsque la demande est déposée, les frais de la procédure de conciliation suivent le sort de la cause.
 
@@ -2112,14 +2115,12 @@ La procédure sommaire s’applique notamment dans les affaires suivantes:
 
 - a. partie générale: 1. dépôt en justice d’une procuration éteinte (art. 36, al. 1, CO[^art_250-1]),
 - 2. fixation d’un délai convenable pour la fourniture de sûretés (art. 83, al. 2, CO),
-- 3. consignation et vente de la chose due en cas de demeure du créancier (art. 92, al. 2, et 93, al. 2, CO), 4. autorisation de l’exécution par un tiers (art. 98 CO),
+- 3. consignation et vente de la chose due en cas de demeure du créancier (art. 92, al. 2, et 93, al. 2, CO),
+- 4. autorisation de l’exécution par un tiers (art. 98 CO),
 - 5. fixation d’un délai en cas d’inexécution d’un contrat (art. 107, al. 1[^art_250-2], CO),
 - 6. consignation du montant d’une créance dont la propriété est contestée (art. 168, al. 1, CO);
-
-b. partie spéciale: 1. désignation de l’expert chargé de calculer la participation ou la provision du travailleur (art. 322a, al. 2, et 322c, al. 2, CO),
-
-- 2. fixation d’un délai pour la garantie des prétentions découlant des rapports de travail (art. 337a CO),
-- 3. fixation d’un délai en cas d’exécution imparfaite d’un contrat d’entreprise (art. 366, al. 2, CO),
+- b. partie spéciale: 1. désignation de l’expert chargé de calculer la participation ou la provision du travailleur (art. 322a, al. 2, et 322c, al. 2, CO),
+- 2. fixation d’un délai pour la garantie des prétentions découlant des rapports de travail (art. 337a CO), 3. fixation d’un délai en cas d’exécution imparfaite d’un contrat d’entreprise (art. 366, al. 2, CO),
 - 4. désignation d’un expert pour examen de l’ouvrage (art. 367 CO),
 - 5. fixation d’un délai pour la publication d’une édition nouvelle d’une œuvre littéraire ou artistique (art. 383, al. 3, CO),
 - 6. restitution de l’objet d’un séquestre (art. 480 CO),
@@ -2150,9 +2151,7 @@ c. droit des sociétés: 1. retrait provisoire du pouvoir de représenter la soc
 [^art_250-1]: RS 220 
 [^art_250-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10). 
 
-### Art. 251 Loi fédérale du 11 avril 1889 sur la poursuite pour dettes <a id="art-251"></a>
-
-et la faillite
+### Art. 251 Loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite <a id="art-251"></a>
 
 La procédure sommaire s’applique notamment dans les affaires suivantes:
 
@@ -2183,8 +2182,7 @@ Lorsque la requête ne paraît pas manifestement irrecevable ou infondée, le tr
 <sup>2</sup> D’autres moyens de preuve sont admissibles dans les cas suivants:
 
 - a. leur administration ne retarde pas sensiblement la procédure;
-- b. le but de la procédure l’exige;
-- c. le tribunal établit les faits d’office.
+- b. le but de la procédure l’exige; c. le tribunal établit les faits d’office.
 
 ### Art. 255 Maxime inquisitoire <a id="art-255"></a>
 
@@ -2246,7 +2244,8 @@ La mise à ban est publiée et placée de manière bien visible sur l’immeuble
 Le tribunal peut ordonner toute mesure provisionnelle propre à prévenir ou à faire cesser le préjudice, notamment les mesures suivantes:
 
 - a. interdiction;
-- b. ordre de cessation d’un état de fait illicite; c. ordre donné à une autorité qui tient un registre ou à un tiers;
+- b. ordre de cessation d’un état de fait illicite;
+- c. ordre donné à une autorité qui tient un registre ou à un tiers;
 - d. fourniture d’une prestation en nature;
 - e. versement d’une prestation en argent, lorsque la loi le prévoit.
 
@@ -2317,13 +2316,13 @@ Sont réservées les dispositions:
 
 ### Art. 271 Champ d’application <a id="art-271"></a>
 
-Sous réserve des art. 272 et 273, la procédure sommaire s’applique aux mesures protectrices de l’union conjugale, notamment: a. aux mesures prévues aux art. 172 à 179 CC[^art_271-1];
+Sous réserve des art. 272 et 273, la procédure sommaire s’applique aux mesures protectrices de l’union conjugale, notamment:
 
+- a. aux mesures prévues aux art. 172 à 179 CC[^art_271-1];
 - b. à l’extension de la faculté d’un époux de représenter l’union conjugale (art. 166, al. 2, ch. 1, CC);
 - c. à l’octroi à un époux du pouvoir de disposer du logement familial (art. 169, al. 2, CC);
 - d. à l’injonction adressée à l’un des conjoints de renseigner l’autre sur ses revenus, ses biens et ses dettes (art. 170, al. 2, CC);
-- e. au prononcé de la séparation de biens et au rétablissement du régime antérieur (art. 185, 187, al. 2, 189 et 191 CC);
-- f. à l’obligation des époux de collaborer à l’établissement d’un inventaire (art. 195a CC);
+- e. au prononcé de la séparation de biens et au rétablissement du régime antérieur (art. 185, 187, al. 2, 189 et 191 CC); f. à l’obligation des époux de collaborer à l’établissement d’un inventaire (art. 195a CC);
 - g. à la fixation de délais de paiement et à la fourniture de sûretés entre les époux hors procès concernant le régime matrimonial (art. 203, al. 2, 218, 235, al. 2 et 250, al. 2, CC);
 - h. au consentement d’un époux à la répudiation ou à l’acceptation d’une succession (art. 230, al. 2, CC);
 - i. à l’avis aux débiteurs et la fourniture de sûretés en garantie des contributions d’entretien après le divorce, hors procès (art. 132 CC).
@@ -2465,12 +2464,11 @@ Si la requête est complète, le tribunal convoque les parties à une audition. 
 
 <sup>1</sup> Si les conditions du divorce sur requête commune sont remplies, le tribunal prononce le divorce et ratifie la convention.
 
-<sup>2</sup> Si les effets du divorce sont contestés, la suite de la procédure les concernant est contradictoire.[^art_288-1] Les rôles de demandeur et de défendeur dans la procédure peuvent être attribués aux parties par le tribunal.
+<sup>2</sup> Si les effets du divorce sont contestés, la suite de la procédure les concernant est contradictoire.<sup>83</sup> Les rôles de demandeur et de défendeur dans la procédure peuvent être attribués aux parties par le tribunal.
 
-<sup>3</sup> Si les conditions du divorce sur requête commune ne sont pas remplies, le tribunal rejette la requête commune de divorce et impartit à chaque époux un délai pour introduire une action en divorce.[^art_288-2] La litispendance et, le cas échéant, les mesures provisionnelles sont maintenues pendant ce délai.
+<sup>3</sup> Si les conditions du divorce sur requête commune ne sont pas remplies, le tribunal rejette la requête commune de divorce et impartit à chaque époux un délai pour introduire une action en divorce.[^art_288-1] La litispendance et, le cas échéant, les mesures provisionnelles sont maintenues pendant ce délai.
 
 [^art_288-1]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783). 
-[^art_288-2]: Nouvelle teneur selon le ch. II de la LF du 25 sept. 2009 (Délai de réflexion dans la procédure de divorce sur requête commune), en vigueur depuis le 1er janv. 2011 (RO 2010 281 1861; FF 2008 1767 1783). 
 
 ### Art. 289 Appel <a id="art-289"></a>
 
@@ -2564,9 +2562,9 @@ La procédure simplifiée s’applique aux procédures indépendantes.
 
 <sup>3</sup> Sur demande de l’enfant capable de discernement, le tribunal désigne un représentant. L’enfant peut former un recours contre le rejet de sa demande.
 
-[^art_299-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315). 
+[^art_299-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315). 
 [^art_299-2]: Nouvelle teneur selon le ch. 3 de l’annexe 2, en vigueur depuis le 1er janv. 2013 (RO 2010 1739; FF 2006 6841; RO 2011 725; FF 2006 6635). 
-[^art_299-3]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315). 
+[^art_299-3]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315). 
 
 ### Art. 300 Compétences du représentant <a id="art-300"></a>
 
@@ -2576,7 +2574,7 @@ Le représentant de l’enfant peut déposer des conclusions et interjeter recou
 - b. de questions importantes concernant les relations personnelles;
 - c. de mesures de protection de l’enfant.
 
-[^art_300-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315). 
+[^art_300-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315). 
 
 ### Art. 301 Communication de la décision <a id="art-301"></a>
 
@@ -2586,7 +2584,7 @@ La décision est communiquée:
 - b. à l’enfant, s’il est âgé de quatorze ans au moins;
 - c.[^art_301-1] le cas échéant, au curateur si la décision concerne l’attribution de l’autorité parentale ou de la garde, des questions importantes relatives aux relations personnelles ou des mesures de protection de l’enfant.
 
-[^art_301-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2013 357; FF 2011 8315). 
+[^art_301-1]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315). 
 
 ## Chapitre 3 Procédure sommaire
 
@@ -2594,7 +2592,8 @@ La décision est communiquée:
 
 <sup>1</sup> La procédure sommaire s’applique en particulier:
 
-- a. aux décisions prises en application de la convention de La Haye du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^art_302-1] et de la convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions en matière de garde des enfants et le rétablissement de la garde des enfants[^art_302-2]; b. au versement à l’enfant d’une contribution extraordinaire nécessaire pour couvrir des besoins extraordinaires et imprévus (art. 286, al. 3, CC[^art_302-3]);
+- a. aux décisions prises en application de la convention de La Haye du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^art_302-1] et de la convention européenne du 20 mai 1980 sur la reconnaissance et l’exécution des décisions en matière de garde des enfants et le rétablissement de la garde des enfants[^art_302-2];
+- b. au versement à l’enfant d’une contribution extraordinaire nécessaire pour couvrir des besoins extraordinaires et imprévus (art. 286, al. 3, CC[^art_302-3]);
 - c. à l’avis aux débiteurs et à la fourniture de sûretés en garantie de l’entretien de l’enfant, hors procès relatif à l’obligation alimentaire des père et mère (art. 291 et 292 CC).
 
 <sup>2</sup> Les dispositions de la loi fédérale du 21 décembre 2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes[^art_302-4] sont réservées.
@@ -2667,8 +2666,7 @@ L’appel n’est pas recevable:[^art_309-1]
 - 3. la mainlevée (art. 80 à 84 LP),
 - 4. l’annulation ou la suspension de la poursuite (art. 85 LP),
 - 5. la recevabilité de l’opposition dans la poursuite pour effet de change (art. 185 LP),
-- 6.[^art_309-3] le séquestre (art. 272 et 278 LP),
-- 7.[^art_309-4] les décisions pour lesquelles le tribunal de la faillite ou du concordat est compétent selon la LP.
+- 6.[^art_309-3] le séquestre (art. 272 et 278 LP), 7.[^art_309-4] les décisions pour lesquelles le tribunal de la faillite ou du concordat est compétent selon la LP.
 
 [^art_309-1]: Nouvelle teneur selon l’art. 3 ch. 1 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
 [^art_309-2]: RS 281.1 
@@ -2690,7 +2688,7 @@ L’appel peut être formé pour:
 
 <sup>2</sup> La décision qui fait l’objet de l’appel est jointe au dossier.
 
-[^art_311-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10). 
+[^art_311-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
 
 ### Art. 312 Réponse <a id="art-312"></a>
 
@@ -2741,8 +2739,9 @@ L’appel peut être formé pour:
 
 ### Art. 317 Faits et moyens de preuve nouveaux; modification de la demande <a id="art-317"></a>
 
-<sup>1</sup> Les faits et moyens de preuve nouveaux ne sont pris en compte qu’aux conditions suivantes: a. ils sont invoqués ou produits sans retard;
+<sup>1</sup> Les faits et moyens de preuve nouveaux ne sont pris en compte qu’aux conditions suivantes:
 
+- a. ils sont invoqués ou produits sans retard;
 - b. ils ne pouvaient être invoqués ou produits devant la première instance bien que la partie qui s’en prévaut ait fait preuve de la diligence requise.
 
 <sup>2</sup> La demande ne peut être modifiée que si:
@@ -2917,9 +2916,8 @@ La décision sur la demande en révision peut faire l’objet d’un recours.
 
 ### Art. 336 Caractère exécutoire <a id="art-336"></a>
 
-<sup>1</sup> Une décision est exécutoire:
+<sup>1</sup> Une décision est exécutoire: a. lorsqu’elle est entrée en force et que le tribunal n’a pas suspendu l’exécution (art. 325, al. 2, et 331, al. 2);
 
-- a. lorsqu’elle est entrée en force et que le tribunal n’a pas suspendu l’exécution (art. 325, al. 2, et 331, al. 2);
 - b. lorsqu’elle n’est pas encore entrée en force mais que son exécution anticipée a été prononcée.
 
 <sup>2</sup> Le tribunal qui a rendu la décision à exécuter en atteste sur demande le caractère exécutoire.
@@ -3420,9 +3418,8 @@ Le Tribunal fédéral ou le tribunal cantonal peuvent, après audition des parti
 - b. une procédure pénale établit que la sentence a été influencée au préjudice du recourant par un crime ou un délit, même si aucune condamnation n’est intervenue; si l’action pénale n’est pas possible, la preuve peut être administrée d’une autre manière;
 - c. elle fait valoir que le désistement d’action, l’acquiescement ou la transaction judiciaire n’est pas valable.
 
-<sup>2</sup> La révision pour violation de la CEDH[^art_396-1] peut être demandée aux conditions suivantes:
+<sup>2</sup> La révision pour violation de la CEDH[^art_396-1] peut être demandée aux conditions suivantes: a. la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif, une violation de la CEDH ou de ses protocoles;
 
-- a. la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif, une violation de la CEDH ou de ses protocoles;
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
@@ -3500,9 +3497,9 @@ La validité d’une clause d’élection de for est déterminée selon le droit
 
 <sup>4</sup> Les procédures judiciaires visées à l’art. 356 qui sont pendantes à l’entrée en vigueur de la présente loi sont régies par l’ancien droit.
 
-## Chapitre 2[^chapitre_2115-1]
+## Chapitre 2[^chapitre_2117-1]
 
-[^chapitre_2115-1]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293). 
+[^chapitre_2117-1]: Introduit par le ch. I 1 de la LF du 28 sept. 2012 (Disp. relatives à la rédaction des procèsverbaux), en vigueur depuis le 1er mai 2013 (RO 2013 851; FF 2012 5281 5293). 
 
 ## Disposition transitoire de la modification du 28 septembre 2012
 
@@ -3662,7 +3659,7 @@ Renonciation aux fors légaux ..................................................
 
 Principe ........................................................................................ Art. 36
 
-Dommages-intérêts consécutifs à des mesures provisionnelles injustifiées ......................................................................... Art. 37
+Dommages-intérêts consécutifs à des mesures provisionnelles injustifiées .......................................................... Art. 37
 
 Accidents de véhicules à moteur et de bicyclettes ....................... Art. 38
 
@@ -4018,7 +4015,7 @@ Procès-verbal .................................................................
 
 Définition .................................................................................... Art. 177
 
-Authenticité ................................................................................ Art. 178 Force probante des registres publics et des titres authentiques ............................................................................................ Art. 179
+Authenticité ................................................................................ Art. 178 Force probante des registres publics et des titres authentiques ............................................................................... Art. 179
 
 Production des titres .................................................................. Art. 180
 
@@ -4516,7 +4513,7 @@ Règles générales de procédure ..............................................
 
 Mesures provisionnelles, sûretés et dommages-intérêts ............. Art. 374
 
-Administration des preuves et concours de l’autorité judiciaire ........................................................................................... Art. 375
+Administration des preuves et concours de l’autorité judiciaire ..................................................................................... Art. 375
 
 Consorité, cumul d’actions et participation de tiers ................... Art. 376
 
@@ -4544,7 +4541,7 @@ Notification et dépôt de la sentence .........................................
 
 Effets de la sentence .................................................................. Art. 387
 
-Rectification et interprétation de la sentence; sentence additionnelle .................................................................................. Art. 388
+Rectification et interprétation de la sentence; sentence additionnelle .............................................................................. Art. 388
 
 ## Titre 7 Recours contre la sentence
 
