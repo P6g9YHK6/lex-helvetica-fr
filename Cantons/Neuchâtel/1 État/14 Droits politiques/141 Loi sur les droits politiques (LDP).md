@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2015-11-01"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er novembre 2015
+### 1er janvier 2016
 
 ### Champ d'application
 
@@ -624,11 +624,15 @@ La loi sur les communes fixe les incompatibilités en matière communale.
 
 <sup>3</sup> L'élection des Conseils généraux et celle des Conseils communaux par le peuple ont lieu simultanément dans tout le canton, en principe dans le courant du mois de mai.
 
-<sup>4</sup> En cas de fusion de communes, ces élections peuvent être avancées ou retardées, pour les communes concernées, de manière à permettre l'entrée en fonction des autorités de la nouvelle commune au 1<sup>er</sup> janvier qui précède ou qui suit.
+<sup>4</sup> En cas de processus de fusion de communes, ces élections peuvent être:
+
+– avancées ou retardées, pour les communes concernées par un projet de fusion accepté par le peuple, de manière à permettre l'entrée en fonction des autorités de la nouvelle commune au 1<sup>er</sup> janvier qui précède ou qui suit;
+
+– retardées, pour les communes concernées par un projet de fusion approuvé par les Conseils généraux avant la convocation des électeurs pour les élections communales générales. Ce report doit permettre l'entrée en fonction le 1<sup>er</sup>janvier qui suit pour les autorités de la nouvelle commune, respectivement pour les autorités qui seront élues dans les anciennes communes en cas de refus du projet de fusion par le peuple.
 
 <sup>5</sup> Le Conseil d’Etat arrête la date des élections cantonales et des élections communales.
 
-[^art_37-1]: Teneur selon L du 4 novembre 2003 (FO 2003 N° 87) et L du 21 février 2007 (FO 2007 N°
+[^art_37-1]: Teneur selon L du 4 novembre 2003 (FO 2003 N° 87), L du 21 février 2007 (FO 2007 N° 18) et L du 3 décembre 2015 (FO 2015 N° 50) avec effet au 1er janvier 2016 
 
 #### Circonscription électorale
 
@@ -1290,6 +1294,8 @@ La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle dépu
 
 [^art_88g-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
 
+#### Indemnités
+
 ##### Art. 89[^art_89-1] <a id="art-89"></a>
 
 [^art_89-1]: Abrogé par L du 30 mai 2006 (FO 2006 N° 42)
@@ -1600,8 +1606,6 @@ Les listes de signatures de l'initiative doivent être établies par commune et 
 
 <sup>2</sup> Ce délai est respecté s'ils sont déposés le dernier jour avant 17 heures. Si le dernier jour est un samedi, un dimanche ou un jour férié légal, les listes peuvent être encore déposées le premier jour ouvrable qui suit, avant 17 heures.
 
-##### Signatures nulles
-
 ###### Art. 106 <a id="art-106"></a>
 
 Sont nulles:
@@ -1703,9 +1707,7 @@ Sont nulles:
 
 <sup>1.</sup> Acceptez-vous l'initiative populaire? 2. Acceptez-vous le contre-projet du Grand Conseil?
 
-Question subsidiaire:
-
-Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou le contre-projet qui doit entrer en vigueur?
+Question subsidiaire: Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou le contre-projet qui doit entrer en vigueur?
 
 <sup>2</sup> La majorité absolue est déterminée séparément pour chacune des questions.
 
@@ -2176,7 +2178,7 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 #### Dons à un parti politique:
 
-#### 1. Principe de l'annonce
+#### 1. Principe de
 
 ##### Art. 133h[^art_133h-1] <a id="art-133h"></a>
 
@@ -2230,7 +2232,7 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 [^art_133k-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-#### Droit applicable à ces groupements de personnes
+#### Droit applicable à ces groupements
 
 ##### Art. 133l[^art_133l-1] <a id="art-133l"></a>
 
@@ -2316,7 +2318,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 <sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat:
 
-– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat; – par la voie du recours dans les autres cas.
+– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
+
+– par la voie du recours dans les autres cas.
 
 <sup>2</sup> Les décisions sur recours ou réclamation de la chancellerie d'Etat sont sujettes à recours au Tribunal cantonal.
 
@@ -2377,7 +2381,9 @@ Sont applicables les articles 279 à 283 du code pénal suisse et 53 à 55 du co
 - a) aura accepté des dons anonymes ou sous pseudonymes;
 - b) n'aura pas annoncé à la chancellerie d'Etat les dons ou les promesses de dons;
 - c) n'aura pas respecté le délai d'annonce des dons;
-- d) ou aura, de toute autre manière, contrevenu aux dispositions du Titre IV A de la présente loi ou à ses dispositions d'exécution; sera passible de l'amende jusqu'à 40.000 francs.
+- d) ou aura, de toute autre manière, contrevenu aux dispositions du Titre IV A de la présente loi ou à ses dispositions d'exécution;
+
+sera passible de l'amende jusqu'à 40.000 francs.
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
@@ -2421,9 +2427,7 @@ Art. 53[^art_139-2]
 
 La loi sur les communes, du 21 décembre 1964[^art_142-1], est modifiée comme il suit:
 
-Art. 17, al. 2[^art_142-2]
-
-Art. 20 – Abrogé.
+Art. 17, al. 2[^art_142-2] Art. 20 – Abrogé.
 
 Art. 21 – Abrogé.
 
