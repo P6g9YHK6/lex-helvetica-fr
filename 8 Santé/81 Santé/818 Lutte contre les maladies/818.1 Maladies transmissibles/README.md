@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [818.101](818.101%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20lutte%20contre%20les%20maladies%20transmissibles%20de%20l%27homme%20%28Loi%20sur%20les%20%C3%A9pid%C3%A9mies%2C%20LEp%29.md) | Loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l'homme (Loi sur les épidémies, LEp) | LEp | 2016-01-01 | 2016-01-01 ([RO 2015 1435](https://fedlex.data.admin.ch/eli/oc/2015/297)) |
 | [818.101.1](818.101.1%20Ordonnance%20sur%20la%20lutte%20contre%20les%20maladies%20transmissibles%E2%80%A6%20%28Ordonnance%20sur%20les%20%C3%A9pid%C3%A9mies%2C%20OEp%29.md) | Ordonnance du 29 avril 2015 sur la lutte contre les maladies transmissibles de l'homme (Ordonnance sur les épidémies, OEp) | OEp | 2016-01-01 | 2016-01-01 ([RO 2015 1463](https://fedlex.data.admin.ch/eli/oc/2015/298)) |
+| [818.101.32](818.101.32%20Ordonnance%20sur%20les%20laboratoires%20de%20microbiologie.md) | Ordonnance du 29 avril 2015 sur les laboratoires de microbiologie |  | 2016-01-01 | 2016-01-01 ([RO 2015 1497](https://fedlex.data.admin.ch/eli/oc/2015/299)) |
 | [818.141.11](818.141.11%20Ordonnance%20du%20DFI%20sur%20les%20d%C3%A9clarations%20de%20m%C3%A9decin%20et%20de%20laboratoire.md) | Ordonnance du DFI du 13 janvier 1999 sur les déclarations de médecin et de laboratoire |  | 1999-03-01 | 2014-01-01 ([RO 2013 3847](https://fedlex.data.admin.ch/eli/oc/2013/707)) |
