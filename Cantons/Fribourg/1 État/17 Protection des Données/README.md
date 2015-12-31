@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [17.5](17.5%20Loi%20sur%20l%E2%80%99information%20et%20l%E2%80%99acc%C3%A8s%20aux%20documents%20%28LInf%29.md) | Loi sur l’information et l’accès aux documents | LInf | 2011-01-01 | 2011-01-01 ([FR 2009_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/595/pdf_file)) |
 | [17.53](17.53%20R%C3%A8glement%20sur%20l%E2%80%99information%20du%20public%20en%20mati%C3%A8re%20judiciaire%20%28RTCInf%29.md) | Règlement sur l’information du public en matière judiciaire | RTCInf | 2001-07-01 | 2014-01-01 ([FR 2012_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3503/pdf_file)) |
 | [17.54](17.54%20Ordonnance%20sur%20l%E2%80%99acc%C3%A8s%20aux%20documents%20%28OAD%29.md) | Ordonnance sur l’accès aux documents | OAD | 2011-01-01 | 2011-01-01 ([FR 2010_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1137/pdf_file)) |
+| [17.6](17.6%20Loi%20sur%20l%27archivage%20et%20les%20Archives%20de%20l%27Etat%20%28LArch%29.md) | Loi sur l'archivage et les Archives de l'Etat | LArch | 2016-01-01 | 2016-01-01 ([FR 2015_088](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4311/pdf_file)) |
