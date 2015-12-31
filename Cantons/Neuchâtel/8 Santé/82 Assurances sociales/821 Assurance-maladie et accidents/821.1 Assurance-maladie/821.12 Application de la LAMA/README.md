@@ -2,16 +2,15 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [821.121.2](821.121.2%20Arr%C3%AAt%C3%A9%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20neuch%C3%A2telois%20admis%20%C3%A0%20pratiquer%20%C3%A0%20charge%20de%20l%27assurance%E2%80%A6.md) | Arrêté fixant la liste des hôpitaux neuchâtelois admis à pratiquer à charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie (LAMal)) |  | 2003-01-01 | 2014-12-01 |
+| [821.121.2](821.121.2%20Arr%C3%AAt%C3%A9%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20admis%20%C3%A0%20pratiquer%20%C3%A0%20charge%20de%20l%27assurance%20obligatoire%20des%20soins%E2%80%A6.md) | Arrêté fixant la liste des hôpitaux admis à pratiquer à charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie (LAMal)) |  | 2003-01-01 | 2016-01-01 |
 | [821.121.20](821.121.20%20Arr%C3%AAt%C3%A9%20d%27application%20de%20l%27ordonnance%20sur%20la%20limitation%20de%20l%27admission%20des%20fournisseurs%E2%80%A6.md) | Arrêté d'application de l'ordonnance sur la limitation de l'admission des fournisseurs de prestations à pratiquer à charge de l'assurance-maladie obligatoire |  | 2005-07-04 | 2013-12-18 |
-| [821.121.33](821.121.33%20Arr%C3%AAt%C3%A9%20fixant%20pour%202015%20les%20tarifs%20des%20soins%20de%20longue%20dur%C3%A9e%20au%20sens%20de%20l%27article%2025a%20LAMal%E2%80%A6.md) | Arrêté fixant pour 2015 les tarifs des soins de longue durée au sens de l'article 25a LAMal dispensés par les organisations de soins à domicile et par les infirmier-ière-s indépendant-e-s |  | 2012-01-01 | 2015-01-01 |
+| [821.121.33](821.121.33%20Arr%C3%AAt%C3%A9%20fixant%20pour%20l%27ann%C3%A9e%202016%20les%20tarifs%20des%20soins%20de%20longue%20dur%C3%A9e%20au%20sens%20de%20l%27article%2025a%20LAMal%E2%80%A6.md) | Arrêté fixant pour l'année 2016 les tarifs des soins de longue durée au sens de l'article 25a LAMal dispensés par les organisations de soins à domicile et par les infirmier-ière-s indépendant-e-s |  | 2012-01-01 | 2016-01-01 |
 | [821.121.61](821.121.61%20Arr%C3%AAt%C3%A9%20concernant%20la%20prise%20en%20charge%20des%20frais%20hospitaliers%20cons%C3%A9cutifs%20%C3%A0%20l%27ex%C3%A9cution%20d%27une%20mesure%E2%80%A6.md) | Arrêté concernant la prise en charge des frais hospitaliers consécutifs à l'exécution d'une mesure pénale |  | 1998-11-11 | 2013-08-01 |
 | [821.125.80](821.125.80%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20tarifaire%20concernant%20l%27ergoth%C3%A9rapie.md) | Arrêté approuvant la convention tarifaire concernant l'ergothérapie |  | 1994-05-25 | 2013-08-01 |
 | [821.128](821.128%20Arr%C3%AAt%C3%A9%20fixant%20la%20proc%C3%A9dure%20d%27autorisation%20des%20hospitalisations%20hors%20canton%20%28art.%2041%2C%20al.%203%2C%20LAMal%29.md) | Arrêté fixant la procédure d'autorisation des hospitalisations hors canton (art. 41, al. 3, LAMal) |  | 1994-11-16 | 2011-01-01 |
-| [821.128.01](821.128.01%20Arr%C3%AAt%C3%A9%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20sis%20en%20dehors%20du%20canton%20de%20Neuch%C3%A2tel.md) | Arrêté fixant la liste des hôpitaux sis en dehors du canton de Neuchâtel |  | 1998-08-12 | 2014-12-01 |
