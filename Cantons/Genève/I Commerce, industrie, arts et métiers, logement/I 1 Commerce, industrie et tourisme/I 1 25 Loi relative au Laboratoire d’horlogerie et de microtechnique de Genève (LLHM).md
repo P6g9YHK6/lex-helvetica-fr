@@ -4,7 +4,7 @@ nr: "I 1 25"
 title: "Loi relative au Laboratoire d’horlogerie et de microtechnique de Genève"
 short: "LLHM"
 link: "https://www.lexfind.ch/fe/de/tol/31628"
-version_date: "2015-12-19"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "1959-10-23"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 18 décembre 2008
 
 (Entrée en vigueur : 15 juin 2009)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les statuts de l'Association pour le contrôle officiel suisse des chronomètres, du 29 juin 2007; vu la convention de collaboration entre les autorités de tutelle des Bureaux officiels de contrôle des chronomètres de Bienne, Genève et Le Locle, d'une part, et l'Association pour le contrôle officiel suisse des chronomètres, entrée en vigueur le 1er janvier 2008, d'autre part; vu la loi sur l'instruction publique, du 6 novembre 1940, en particulier ses articles 44A et 44B; vu la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (2), décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les statuts de l'Association pour le contrôle officiel suisse des chronomètres, du 29 juin 2007; vu la convention de collaboration entre les autorités de tutelle des Bureaux officiels de contrôle des chronomètres de Bienne, Genève et Le Locle, d'une part, et l'Association pour le contrôle officiel suisse des chronomètres, entrée en vigueur le 1er janvier 2008, d'autre part; vu la loi sur l’instruction publique, du 17 septembre 2015; (4) vu la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013 (2), décrète ce qui suit :
 
 ## Art. 1 But <a id="art-1"></a>
 
@@ -59,13 +59,13 @@ Le Conseil d'Etat établit les principes de rémunérations applicables :
 
 ## Art. 6 Commission technique du poinçon de Genève <a id="art-6"></a>
 
-1 L'activité du poinçon de Genève est placée sous la direction technique d'une commission de 7 membres, nommés pour leurs compétences et connaissances tous les 5 ans par le conseil de fondation.(4) 2 Elle est présidée par le directeur ou la directrice du centre de formation professionnelle technique qui peut déléguer cette compétence à un autre membre de la direction.
+1 L'activité du poinçon de Genève est placée sous la direction technique d'une commission de 7 membres, nommés pour leurs compétences et connaissances tous les 5 ans par le conseil de fondation.(5) 2 Elle est présidée par le directeur ou la directrice du centre de formation professionnelle technique qui peut déléguer cette compétence à un autre membre de la direction.
 
 ## Art. 7 Mission de la commission technique du poinçon de Genève <a id="art-7"></a>
 
 1 La commission du poinçon de Genève est chargée de déterminer le degré de bienfacture exigé par les différentes parties techniques de la montre. 2 En outre, elle est chargée de désigner la pièce du mouvement qui doit recevoir le poinçon.
 
-## Art. 8(4) Commission technique et scientifique de l'unité de compétence en horlogerie et en microtechnique <a id="art-8"></a>
+## Art. 8(5) Commission technique et scientifique de l'unité de compétence en horlogerie et en microtechnique <a id="art-8"></a>
 
 L'activité de l'unité de compétences en horlogerie et en microtechnique est placée sous la direction technique et scientifique d'une commission de 5 membres, nommés pour leurs compétences et connaissances tous les 5 ans par le conseil de fondation.
 
@@ -109,4 +109,5 @@ Modifications :
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (4°cons.) | 01.04.2014 | 01.04.2014 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (3/2b) | 15.05.201415.05.2014 |
-| 4. n.t. : 6/1, 8 | 15.10.2015 | 19.12.2015 |
+| 4. n.t. : 3°cons. | 17.09.2015 | 01.01.2016 |
+| 5. n.t. : 6/1, 8 | 15.10.2015 | 19.12.2015 |
