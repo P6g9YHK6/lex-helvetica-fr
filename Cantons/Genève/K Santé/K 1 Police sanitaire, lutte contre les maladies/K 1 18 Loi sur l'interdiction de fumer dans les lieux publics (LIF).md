@@ -4,7 +4,7 @@ nr: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 short: "LIF"
 link: "https://www.lexfind.ch/fe/de/tol/31826"
-version_date: "2015-03-21"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2009-10-31"
 source_format: "pdf"
@@ -42,7 +42,7 @@ L'interdiction concerne notamment :
 - f) les commerces, les centres commerciaux et les galeries marchandes;
 - g) les établissements d'exécution des peines et des mesures;
 - h) les véhicules de transports publics et les autres transports professionnels de personnes;
-- i) les établissements au sens de la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987.
+- i) les établissements soumis à la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015. (5)
 
 ### Art. 4 Exceptions <a id="art-4"></a>
 
@@ -69,11 +69,11 @@ Sont visés par l'interdiction de fumer de la présente loi les produits fabriqu
 
 ### Art. 7 Contrôles <a id="art-7"></a>
 
-1 Le département est chargé de l'application de la présente loi. 2 Il peut procéder ou faire procéder aux contrôles et inspections nécessaires en requérant la collaboration des forces publiques et de tous les autres agents publics chargés d'appliquer les prescriptions de police relevant de la sécurité, de la propreté et de la salubrité publiques ainsi que de l'exploitation des établissements voués à la restauration et au débit de boissons au sens de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. 3 Ces agents publics sont habilités à dresser les rapports et constats de contraventions y relatifs. 4 Les rapports et constats établis sont transmis au département. 5 La compétence de l’office cantonal de l’inspection et des relations du travail est réservée, en ce qui concerne la protection des travailleurs. (2)
+1 Le département est chargé de l'application de la présente loi. 2 Il peut procéder ou faire procéder aux contrôles et inspections nécessaires en requérant la collaboration des forces publiques et de tous les autres agents publics chargés d'appliquer les prescriptions de police relevant de la sécurité, de la propreté et de la salubrité publiques ainsi que de l'exploitation des entreprises vouées à la restauration et au débit de boissons au sens de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015.(5) 3 Ces agents publics sont habilités à dresser les rapports et constats de contraventions y relatifs. 4 Les rapports et constats établis sont transmis au département. 5 La compétence de l’office cantonal de l’inspection et des relations du travail est réservée, en ce qui concerne la protection des travailleurs. (2)
 
 ### Art. 8 Sanctions pénales <a id="art-8"></a>
 
-1 Est passible d'une amende de 100 à 1 000 F :
+1 Est passible d'une amende de 100 francs à 1 000 francs :
 
 - a) celui qui contrevient à l'interdiction de fumer;
 - b) l'exploitant ou le responsable des lieux publics qui viole ses obligations de signaler l'interdiction de fumer et/ou de laisser libre accès à ses locaux, telles que définies par la présente loi;
@@ -81,9 +81,9 @@ Sont visés par l'interdiction de fumer de la présente loi les produits fabriqu
 
 2 Le service des contraventions est compétent pour prononcer l'amende. 3 Les jugements pénaux rendus en vertu de la présente loi sont communiqués au département. 4 Le département informe le propriétaire des lieux publics des injonctions adressées à l'exploitant ou au responsable ainsi que des sanctions prononcées en application de la présente loi.
 
-### Art. 8A(3) Mesures et sanctions administratives <a id="art-8a"></a>
+### Art. 8A(5) Mesures et sanctions administratives <a id="art-8a"></a>
 
-Tout exploitant ou responsable d'un établissement soumis à la loi sur la restauration, le débit de boissons et l'hébergement, du 17 décembre 1987, est en outre soumis aux mesures et sanctions administratives prévues par cette dernière législation en cas d'infraction à la présente loi.
+Tout exploitant ou responsable d'un établissement soumis à la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015, est en outre soumis aux mesures et sanctions administratives prévues par cette dernière législation en cas d'infraction à la présente loi.
 
 ## Chapitre IV Dispositions finales et transitoires
 
@@ -112,3 +112,4 @@ Modifications :
 | 2. n. : 7/5 | 20.09.2013 | 16.11.2013 |
 | 3. n. : 8A | 29.11.2013 | 01.02.2014 |
 | 4. n.t. : cons., 1/1 | 23.01.2015 | 21.03.2015 |
+| 5. n.t. : 3/i, 7/2, 8A | 19.03.2015 | 01.01.2016 |

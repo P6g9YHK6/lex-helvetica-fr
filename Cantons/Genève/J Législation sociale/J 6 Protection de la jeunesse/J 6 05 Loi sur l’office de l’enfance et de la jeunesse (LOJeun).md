@@ -4,7 +4,7 @@ nr: "J 6 05"
 title: "Loi sur l’office de l’enfance et de la jeunesse"
 short: "LOJeun"
 link: "https://www.lexfind.ch/fe/de/tol/31222"
-version_date: "2013-11-11"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -98,9 +98,11 @@ La direction générale de l’office(19) est confiée à un directeur dont les 
 
 - a) de l’organisation des séjours prévus pour les élèves sur le temps scolaire en collaboration avec les ordres d’enseignement concernés;
 - b) de l’aide et du soutien aux mouvements de jeunesse, aux associations, aux clubs, aux colonies et organismes de centres de vacances dans leurs actions en faveur des mineurs;
-- c) de l’application des dispositions relatives à la surveillance des spectacles et des divertissements s’adressant aux jeunes selon la loi sur les spectacles et les divertissements, du 4 décembre 1992;
+- c) de la surveillance des spectacles et des divertissements s’adressant aux jeunes, et de la fixation d'une limite d'âge ou d'autres conditions à l'admission de mineurs lorsqu’un spectacle ou tout autre divertissement public, au sens de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015, est susceptible de porter atteinte à leur développement physique ou psychique;(21)
 - d) de la gestion cantonale de jeunesse et sport et de l’aide aux activités sportives selon la loi fédérale encourageant la gymnastique et les sports, du 17 mars 1972, et de la gestion des subventions en faveur de la formation sportive des jeunes, selon la loi sur l’encouragement aux sports, du 13 septembre 1984;
 - e) subsidiairement aux autres organismes publics et aux organismes privés, de l’organisation et du développement d’activités de loisirs en dehors du temps scolaire.
+
+3 Le service des loisirs éducatifs est également chargé, sous réserve des compétences de la Commission nationale du film et de la protection des mineurs, de fixer l’âge d’admission des mineurs au cinéma. A cet effet, le service et le département peuvent conclure des conventions avec d’autres cantons.(21)
 
 ### Art. 14 Service d’études, de documentation et d’information <a id="art-14"></a>
 
@@ -111,6 +113,10 @@ La direction générale de l’office(19) est confiée à un directeur dont les 
 ### Art. 15 Convocations <a id="art-15"></a>
 
 Les enfants et leurs représentants légaux sont tenus de se rendre aux convocations des services de l’office. En cas de refus après convocations réitérées, les services peuvent demander, au chef du département, des sanctions et le recours à la force publique.
+
+### Art. 15A(21) Admission des mineurs aux cinémas, publication de l'âge d'admission et publicité en faveur de films <a id="art-15a"></a>
+
+1 Les enfants et adolescents âgés jusqu’à 2 ans de moins que l’âge d’admission prévu par le département chargé de la protection des mineurs peuvent voir les films s’ils sont accompagnés d’une personne exerçant sur eux l’autorité parentale au sens des articles 296 et suivants du code civil suisse. 2 L’âge d’admission est affiché de manière visible à l’entrée des salles de cinéma. Il figure en outre dans la publicité paraissant dans la presse locale. 3 Est interdite la projection de bandes de lancement concernant des films pour lesquels l’âge d’admission est supérieur à celui fixé pour le film principal. Lorsque l’âge d’admission du film promu par la bande de lancement n’a pas encore été fixé, le service des loisirs éducatifs peut, sur requête, fixer l'âge d'admission de la bande de lancement.
 
 ### Art. 16 Concours d’organisations privées <a id="art-16"></a>
 
@@ -157,3 +163,4 @@ Modifications :
 | 18. n.t. : 12/2 | 28.11.2010 | 01.01.2011 |
 | 19. n.t. : rectification selon 7C/1, B 2 05 (intitulé de la loi, 1, 1A phr. 1, 2/1 phr. 1, 2/1a, 2/1c, 2/2, 5/2, 8 (note), 8/1, 8/2, 13A (note), 13A/1) | 03.06.2013 | 03.06.2013 |
 | 20. n.t. : rectification selon 7C/1, B 2 05 (12/2 phr. 1, 12/7) | 11.11.2013 | 11.11.2013 |
+| 21. n. : 13A/3, 15A; n.t. : 13A/2c | 19.03.2015 | 01.01.2016 |

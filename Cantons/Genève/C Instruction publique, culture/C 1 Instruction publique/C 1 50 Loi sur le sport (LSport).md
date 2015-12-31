@@ -4,7 +4,7 @@ nr: "C 1 50"
 title: "Loi sur le sport"
 short: "LSport"
 link: "https://www.lexfind.ch/fe/de/tol/31974"
-version_date: "2014-10-04"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2014-10-04"
 source_format: "pdf"
@@ -154,7 +154,7 @@ Le canton tient à jour, en collaboration avec les communes et les organisations
 
 ### Art. 23 Voies de recours <a id="art-23"></a>
 
-1 Toutes les décisions prises par l'Etat en application de la présente loi sont susceptibles de recours auprès de la chambre administrative de la Cour de justice, dans un délai de 30 jours à compter de leur notification. 2 Demeurent réservées les voies de droit prévues par la loi sur l'instruction publique, du 6 novembre 1940.
+1 Toutes les décisions prises par l'Etat en application de la présente loi sont susceptibles de recours auprès de la chambre administrative de la Cour de justice, dans un délai de 30 jours à compter de leur notification. 2 Demeurent réservées les voies de droit prévues par la loi sur l'instruction publique, du 17 septembre 2015. (1)
 
 ## Chapitre XI Dispositions finales et transitoires
 
@@ -184,4 +184,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Lsur le sport
 
-Modification : néant
+Modification :
+
+| 1. n.t. : 23/2 | 17.09.2015 | 01.01.2016 |
+|---|---|---|
