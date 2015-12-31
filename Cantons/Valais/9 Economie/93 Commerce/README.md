@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [930.100](930.100%20Ordonnance%20concernant%20la%20loi%20sur%20la%20police%20du%20commerce.md) | Ordonnance concernant la loi sur la police du commerce |  | 1986-01-01 | 2016-01-01 |
 | [930.106](930.106%20Arr%C3%AAt%C3%A9%20concernant%20la%20participation%20de%20l%27Etat%20%C3%A0%20l%27aide%20des%20coop%C3%A9ratives%20de%20cautionnement%20des%20arts%E2%80%A6.md) | Arrêté concernant la participation de l'Etat à l'aide des coopératives de cautionnement des arts et métiers aux artisans et commerçants |  | 1950-12-23 | 1950-12-23 |
 | [931.1](931.1%20Loi%20sur%20les%20mines%20et%20carri%C3%A8res.md) | Loi sur les mines et carrières |  | 1997-01-01 | 1997-01-01 |
+| [932.1](932.1%20Loi%20sur%20la%20prostitution%20%28LProst%29.md) | Loi sur la prostitution | LProst | 2016-01-01 | 2016-01-01 |
 | [935.1](935.1%20Loi%20sur%20le%20tourisme.md) | Loi sur le tourisme |  | 1996-11-01 | 2015-01-01 |
 | [935.100](935.100%20Ordonnance%20concernant%20la%20loi%20sur%20le%20tourisme.md) | Ordonnance concernant la loi sur le tourisme |  | 1996-11-01 | 2015-01-01 |
 | [935.101](935.101%20Ordonnance%20concernant%20une%20exon%C3%A9ration%20de%20la%20taxe%20de%20s%C3%A9jour.md) | Ordonnance concernant une exonération de la taxe de séjour |  | 1996-11-01 | 1996-11-01 |
