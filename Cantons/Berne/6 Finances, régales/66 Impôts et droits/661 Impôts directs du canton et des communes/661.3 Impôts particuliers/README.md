@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [661.312.21](661.312.21%20Ordonnance%20sur%20l%27imposition%20d%27apr%C3%A8s%20la%20d%C3%A9pense%20%28OID%29.md) | Ordonnance sur l'imposition d'après la dépense | OID | 2001-01-01 | 2001-01-01 |
+| [661.312.21](661.312.21%20Ordonnance%20sur%20l%27imposition%20d%27apr%C3%A8s%20la%20d%C3%A9pense%20%28OID%29.md) | Ordonnance sur l'imposition d'après la dépense | OID | 2001-01-01 | 2016-01-01 ([BE 15-066](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2701/pdf_file)) |
 | [661.312.51](661.312.51%20Ordonnance%20concernant%20la%20d%C3%A9falcation%20des%20frais%20d%27entretien%2C%20d%27exploitation%20et%20de%20g%C3%A9rance%E2%80%A6%20%28OFI%29.md) | Ordonnance concernant la défalcation des frais d'entretien, d'exploitation et de gérance d'immeubles | OFI | 2001-01-01 | 2010-01-01 |
 | [661.312.56](661.312.56%20Ordonnance%20sur%20les%20frais%20professionnels%20%28OFrP%29.md) | Ordonnance sur les frais professionnels | OFrP | 2001-01-01 | 2014-01-01 |
 | [661.312.57](661.312.57%20Ordonnance%20sur%20le%20report%20de%20pertes%20commerciales%20%28ORP%29.md) | Ordonnance sur le report de pertes commerciales | ORP | 2001-01-01 | 2001-01-01 |
