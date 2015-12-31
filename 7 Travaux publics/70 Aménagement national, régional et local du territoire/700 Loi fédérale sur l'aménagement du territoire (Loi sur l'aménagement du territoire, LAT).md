@@ -3,8 +3,8 @@ sr: "700"
 title: "Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT)"
 short: "LAT"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20140501/fr"
-version_date: "2014-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20160101/fr"
+version_date: "2016-01-01"
 type: "Loi fédérale"
 adopted: "1979-06-22"
 in_force_since: "1980-01-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (Loi sur l’aménagement du territoire, LAT)[^preface-1]
 
-du 22 juin 1979 (Etat le 1er mai 2014)
+du 22 juin 1979 (Etat le 1er janvier 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -180,17 +180,10 @@ arrête:
 - d. la manière d’assurer la conformité des zones à bâtir aux conditions de l’art. 15;
 - e. la manière de renforcer la requalification urbaine.
 
-<sup>2</sup> Ils désignent les territoires où des mesures particulières doivent être prises en vue de maintenir une proportion équilibrée de résidences principales et de résidences secondaires.[^art_8acontenu-2]
-
-<sup>3</sup> Les mesures à prendre visent notamment les buts suivants:
-
-- a. limiter le nombre de nouvelles résidences secondaires;
-- b. promouvoir l’hôtellerie et les résidences principales à des prix abordables;
-- c. améliorer le taux d’occupation des résidences secondaires.[^art_8acontenu-3]
+<sup>2</sup> et 3 …[^art_8acontenu-2]
 
 [^art_8acontenu-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2014 899; FF 2010 959).
-[^art_8acontenu-2]: Anciennement art. 8, al. 2. Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juil. 2011 (RO 2011 2913; FF 2007 5477).
-[^art_8acontenu-3]: Anciennement art. 8, al. 3. Introduit par le ch. I de la LF du 17 déc. 2010, en vigueur depuis le 1er juil. 2011 (RO 2011 2913; FF 2007 5477).
+[^art_8acontenu-2]: Anciennement art. 8, al. 2 et 3. Introduits par le ch. I de la LF du 17 déc. 2010 (RO 2011 2913; FF 2007 5477). Abrogés par l’art. 24 ch. 2 de la LF du 20 mars 2015 sur les résidences secondaires, avec effet au 1er janv. 2016 (RO 2015 5657; FF 2014 2209).
 
 #### Art. 9 Force obligatoire et adaptation <a id="art-9"></a>
 
