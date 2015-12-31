@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [451.1](451.1%20Loi%20sur%20la%20protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20sites%20%28LcPN%29.md) | Loi sur la protection de la nature, du paysage et des sites | LcPN | 2000-10-01 | 2014-01-01 |
+| [451.1](451.1%20Loi%20sur%20la%20protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20sites%20%28LcPN%29.md) | Loi sur la protection de la nature, du paysage et des sites | LcPN | 2000-10-01 | 2016-01-01 |
 | [451.100](451.100%20Ordonnance%20sur%20la%20protection%20de%20la%20nature%2C%20du%20paysage%20et%20des%20sites%20%28OcPN%29.md) | Ordonnance sur la protection de la nature, du paysage et des sites | OcPN | 2000-10-01 | 2012-01-01 ([VS 2017-033](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/314/pdf_file)) |
 | [451.102](451.102%20Ordonnance%20sur%20l%27octroi%20de%20contributions%20%C3%A0%20l%27exploitation%20agricole%20du%20sol%20pour%20des%20prestations%E2%80%A6.md) | Ordonnance sur l'octroi de contributions à l'exploitation agricole du sol pour des prestations en faveur de la nature et du paysage |  | 2000-10-01 | 2000-10-01 |
 | [451.111](451.111%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20for%C3%AAt%20d%27Aletsch%2C%20commune%20de%20Riederalp.md) | Décision concernant la protection de la forêt d'Aletsch, commune de Riederalp |  | 1933-05-05 | 2011-06-17 |
