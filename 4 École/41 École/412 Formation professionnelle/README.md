@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 224](https://img.shields.io/badge/Actes-224-A3261F)
+![Actes: 223](https://img.shields.io/badge/Actes-223-A3261F)
 
 ## Actes
 
@@ -153,7 +153,6 @@
 | [412.101.221.51](412.101.221.51%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 27 octobre 2010 sur la formation professionnelle initiale de boulangère-pâtissière-confiseuse/boulanger-pâtissier-confiseur avec attestation fédérale de formation professionnelle (AFP) |  | 2011-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.52](412.101.221.52%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20garnisseuse%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 2 novembre 2010 sur la formation professionnelle initiale de garnisseuse de meubles/garnisseur de meubles avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.53](412.101.221.53%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20graveuse-graveur%20avec%20certificat%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 22 octobre 2010 sur la formation professionnelle initiale de graveuse/graveur avec certificat fédéral de capacité (CFC) |  | 2011-02-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [412.101.221.54](412.101.221.54%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 27 décembre 2010 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de conducteur de machines à enveloppes et du programme d'enseignement professionnel correspondant |  | 2011-02-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.55](412.101.221.55%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20polisseuse-polisseur%20avec%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 15 décembre 2010 sur la formation professionnelle initiale polisseuse/polisseur avec attestation fédérale de formation professionnelle (AFP) |  | 2011-02-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.56](412.101.221.56%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20termineuse%20en%20habillage%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 15 décembre 2010 sur la formation professionnelle initiale termineuse en habillage horloger/termineur en habillage horloger avec certificat fédéral de capacité (CFC) |  | 2011-02-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.221.57](412.101.221.57%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide%20en%20soins%20et%20accompagnement%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 20 décembre 2010 sur la formation professionnelle initiale d'aide en soins et accompagnement avec attestation fédérale de formation professionnelle (AFP) |  | 2010-08-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
