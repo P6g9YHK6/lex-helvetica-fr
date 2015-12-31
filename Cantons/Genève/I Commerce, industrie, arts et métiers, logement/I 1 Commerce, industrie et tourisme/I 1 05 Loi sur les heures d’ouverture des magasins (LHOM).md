@@ -4,7 +4,7 @@ nr: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 short: "LHOM"
 link: "https://www.lexfind.ch/fe/de/tol/30868"
-version_date: "2014-07-26"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2002-12-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ La présente loi s’applique à tous les magasins sis sur le territoire du cant
 
 ### Art. 2 Autorité compétente <a id="art-2"></a>
 
-Le département de la sécurité et de l’économie (19) (ci-après : département) est chargé de l’application de la présente loi.
+Le département de la sécurité et de l’économie (18) (ci-après : département) est chargé de l’application de la présente loi.
 
 ### Art. 3(7) Définitions <a id="art-3"></a>
 
@@ -52,7 +52,7 @@ Ne sont pas assujettis :
 
 - a) les kiosques et entreprises de services aux voyageurs qui sont au bénéfice des dispositions dérogatoires découlant de l’article 26 de l’ordonnance 2 relative à la loi sur le travail, du 10 mai 2000;(12)
 - b) les magasins, à condition qu'ils n'occupent pas de personnel les dimanches et jours fériés légaux, ainsi qu'au-delà des heures de fermeture normales des magasins; ne sont pas considérés comme du personnel au sens de cette disposition les travailleurs exerçant une fonction dirigeante élevée au sens de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, et qui sont tenus de s'annoncer au département;(15)
-- c) les établissements régis par la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. En dehors des heures d’ouverture prescrites aux magasins d’alimentation, il leur est cependant interdit de vendre à l’emporter, à l’exception des préparations offertes usuellement par les établissements de type « restauration rapide »;(7)
+- c) les entreprises régies par la loi sur la restauration, le débit de boissons, l’hébergement et le divertissement, du 19 mars 2015. (20) En dehors des heures d’ouverture prescrites aux magasins d’alimentation, il leur est cependant interdit de vendre à l’emporter, à l’exception des préparations offertes usuellement par les établissements de type « restauration rapide »;(7)
 - d) les bureaux de change, agences de voyages, galeries d’art, ateliers de garages et stations-service;
 - e) les éventaires et échoppes de forains, marchands de marrons, camelots;(7)
 - f) les stands de vente faisant partie intégrante d’une manifestation culturelle, sociale ou sportive;(7)
@@ -95,13 +95,13 @@ Sur requête, le département peut autoriser à être ouverts en dehors des heur
 
 Les salons de coiffure peuvent être ouverts au public jusqu’à 19 h 30 du lundi au vendredi avec possibilité de terminer le travail à 20 h. Le samedi, ils doivent être fermés à 18 h 30 avec possibilité de terminer le travail à 19 h.
 
-#### Art. 11(18) Boulangeries, pâtisseries et confiseries <a id="art-11"></a>
+#### Art. 11 Boulangeries, pâtisseries et confiseries <a id="art-11"></a>
 
-Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi et le dimanche jusqu’à 19 h.
+Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi jusqu’à 19 h.
 
 #### Art. 12(5) Pharmacies <a id="art-12"></a>
 
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales et de la santé(19).
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales et de la santé(18).
 
 #### Art. 13(12) <a id="art-13"></a>
 
@@ -139,7 +139,7 @@ Le département peut autoriser, dans les limites de la loi fédérale sur le tra
 
 #### Art. 19(5) Pharmacies <a id="art-19"></a>
 
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales et de la santé(19).
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales et de la santé(18).
 
 #### Art. 20(7) Magasins sis dans le voisinage d’un établissement hospitalier <a id="art-20"></a>
 
@@ -149,9 +149,9 @@ L’obligation de fermeture le dimanche et les jours fériés légaux n’est pa
 
 Les magasins de fleurs sont dispensés de l’obligation de fermeture lorsque certaines fêtes ou veilles de fêtes, désignées par le règlement, coïncident avec un dimanche ou un jour férié légal.
 
-#### Art. 22(18) Boulangeries, pâtisseries et confiseries <a id="art-22"></a>
+#### Art. 22 Boulangeries, pâtisseries et confiseries <a id="art-22"></a>
 
-Les boulangeries, pâtisseries et confiseries sont dispensées de l’obligation de fermeture le dimanche.
+1 Les exploitants des boulangeries, pâtisseries et confiseries sont autorisés à choisir un autre jour de fermeture que le dimanche. 2 Ils sont toutefois dispensés de l’obligation de fermer une journée par semaine durant les semaines qui précèdent et suivent Pâques et Pentecôte, ainsi que pendant les mois de décembre et de janvier.(5)
 
 #### Art. 23 Régime équivalent <a id="art-23"></a>
 
@@ -273,3 +273,4 @@ n.t. : 4/a, 9, 14, 14A, 15, 16/1, 18; a. : 13
 | 17. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 18.05.2010 | 18.05.2010 |
 | 18. n.t. : 11, 22 | 27.03.2014 | 26.07.2014 |
 | 19. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 15.05.2014 | 15.05.2014 |
+| 20. n.t. : 4/c phr. 1 | 19.03.2015 | 01.01.2016 |
