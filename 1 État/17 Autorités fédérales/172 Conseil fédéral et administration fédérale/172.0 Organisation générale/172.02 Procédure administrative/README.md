@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [172.021](172.021%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20proc%C3%A9dure%20administrative%20%28PA%29.md) | Loi fédérale du 20 décembre 1968 sur la procédure administrative (PA) | PA | 1969-10-01 | 2015-01-01 ([RO 2014 4073](https://fedlex.data.admin.ch/eli/oc/2014/685)) |
-| [172.021.2](172.021.2%20Ordonnance%20sur%20la%20communication%20%C3%A9lectronique%20dans%20le%20cadre%20de%20proc%C3%A9dures%20administratives%20%28OCEl-PA%29.md) | Ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures administratives (OCEl-PA) | OCEl-PA | 2011-01-01 | 2012-12-01 ([RO 2012 6069](https://fedlex.data.admin.ch/eli/oc/2012/714)) |
+| [172.021.2](172.021.2%20Ordonnance%20sur%20la%20communication%20%C3%A9lectronique%20dans%20le%20cadre%20de%20proc%C3%A9dures%20administratives%20%28OCEl-PA%29.md) | Ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures administratives (OCEl-PA) | OCEl-PA | 2011-01-01 | 2016-01-01 ([RO 2015 4243](https://fedlex.data.admin.ch/eli/oc/2015/710)) |
