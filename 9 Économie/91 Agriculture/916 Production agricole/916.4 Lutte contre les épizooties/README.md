@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -26,5 +26,6 @@
 | [916.443.105.3](916.443.105.3%20Ordonnance%20de%20l%27OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20en%20Suisse%20du%20petit%E2%80%A6.md) | Ordonnance de l'OSAV du 15 janvier 2015 instituant des mesures destinées à prévenir l'introduction en Suisse du petit coléoptère des ruches en provenance d'Italie |  | 2015-01-16 | 2015-01-16 ([RO 2015 329](https://fedlex.data.admin.ch/eli/oc/2015/40)) |
 | [916.443.107](916.443.107%20Ordonnance%20de%20l%E2%80%99OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20la%20propagation%20de%20la%20peste%20porcine%E2%80%A6.md) | Ordonnance de l’OSAV instituant des mesures destinées à prévenir la propagation de la peste porcine africaine présente dans certains Etats membres de l’Union européenne |  | 2014-10-22 | 2015-10-14 ([RO 2015 3943](https://fedlex.data.admin.ch/eli/oc/2015/662)) |
 | [916.443.108](916.443.108%20Ordonnance%20de%20l%27OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20l%27introduction%20de%20la%20peste%20porcine%E2%80%A6.md) | Ordonnance de l'OSAV du 8 juillet 2014 instituant des mesures destinées à prévenir l'introduction de la peste porcine classique présente dans certains Etats membres de l'Union européenne |  | 2014-07-09 | 2014-07-09 ([RO 2014 2259](https://fedlex.data.admin.ch/eli/oc/2014/377)) |
+| [916.443.11](916.443.11%20Ordonnance%20r%C3%A9glant%20les%20%C3%A9changes%20d%27importation%2C%20de%20transit%20et%20d%27exportation%20d%27animaux%E2%80%A6%20%28OITE-UE%29.md) | Ordonnance du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les États membres de l'UE, l'Islande, la Norvège et l’Irlande du Nord (OITE-UE) | OITE-UE | 2016-01-01 | 2016-01-01 ([RO 2015 5277](https://fedlex.data.admin.ch/eli/oc/2015/846)) |
 | [916.443.14](916.443.14%20Ordonnance%20concernant%20l%27importation%2C%20le%20transit%20et%20l%27exportation%20d%27animaux%20de%20compagnie%20%28OITE-AC%29.md) | Ordonnance du 28 novembre 2014 concernant l'importation, le transit et l'exportation d'animaux de compagnie (OITE-AC) | OITE-AC | 2014-12-29 | 2016-01-01 ([RO 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
 | [916.472](916.472%20Ordonnance%20concernant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20l%27Office%E2%80%A6%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20de%20l%27OSAV%29.md) | Ordonnance du 30 octobre 1985 concernant les émoluments perçus par l'Office fédéral de la sécurité alimentaire et des affaires vétérinaires (Ordonnance sur les émoluments de l'OSAV) |  | 1986-01-01 | 2016-01-01 ([RO 2015 5201](https://fedlex.data.admin.ch/eli/oc/2015/843)) |
