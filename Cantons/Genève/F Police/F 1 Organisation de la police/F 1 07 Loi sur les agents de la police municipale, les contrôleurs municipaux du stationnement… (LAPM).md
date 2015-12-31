@@ -4,7 +4,7 @@ nr: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 short: "LAPM"
 link: "https://www.lexfind.ch/fe/de/tol/31840"
-version_date: "2015-03-21"
+version_date: "2016-01-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -70,7 +70,7 @@ Lors des engagements mixtes et des engagements sous commandement cantonal, les a
 
 ### Art. 10 Compétence matérielle <a id="art-10"></a>
 
-Le Conseil d’Etat fixe, après consultation des communes :(3) a) les prescriptions cantonales de police que les agents de la police municipale sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant notamment de : 1° la sécurité, la propreté et la salubrité publiques, 2° la tranquillité publique et l'exercice des libertés publiques, 3° l'affichage public, les enseignes et les réclames, 4° la circulation routière, 5° la police rurale, 6° les mesures à prendre pour combattre les épizooties, 7° la surveillance des chiens, 8° l’exploitation à titre onéreux d’établissements voués à la restauration, au débit de boissons et à l’hébergement, 9° l’organisation de spectacles et de divertissements publics;
+Le Conseil d’Etat fixe, après consultation des communes :(3) a) les prescriptions cantonales de police que les agents de la police municipale sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant notamment de : 1° la sécurité, la propreté et la salubrité publiques, 2° la tranquillité publique et l'exercice des libertés publiques, 3° l'affichage public, les enseignes et les réclames, 4° la circulation routière, 5° la police rurale, 6° les mesures à prendre pour combattre les épizooties, 7° la surveillance des chiens, 8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement; (6)
 
 - b) les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer. (3)
 
@@ -166,3 +166,4 @@ n.t. : 1, 5/2, 5/4, 9, 10 phr. 1, 10/b, 11/2, 11/3
 | 4. n.t. : rectification selon 216A/3a, B 1 01 (11) | 23.01.2014 | 23.01.2014 |
 |---|---|---|
 | 5. n.t. : cons. | 23.01.2015 | 21.03.2015 |
+| 6. n.t. : 10/a 8°; a. : 10/a 9° | 19.03.2015 | 01.01.2016 |
