@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
+![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [641.11](641.11%20Loi%20d%27imp%C3%B4t%20%28LI%29.md) | Loi d'impôt | LI | 2006-01-01 | 2015-01-01 |
+| [641.11](641.11%20Loi%20d%27imp%C3%B4t%20%28LI%29.md) | Loi d'impôt | LI | 2006-01-01 | 2016-01-01 |
 | [641.111.01](641.111.01%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%E2%80%99imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d’impôt aux effets de la fluctuation de l’indice des prix |  | 1991-01-01 | 1991-01-01 |
 | [641.111.02](641.111.02%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%E2%80%99imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d’impôt aux effets de la fluctuation de l’indice des prix |  | 1992-01-01 | 1992-01-01 |
 | [641.111.03](641.111.03%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%E2%80%99imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d’impôt aux effets de la fluctuation de l’indice des prix |  | 1993-01-01 | 1993-01-01 |
@@ -22,17 +22,18 @@
 | [641.111.11](641.111.11%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%27imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d'impôt aux effets de la fluctuation de l'indice des prix pour l'année fiscale 2012 |  | 2012-01-01 | 2012-01-01 |
 | [641.111.12](641.111.12%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%27imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d'impôt aux effets de la fluctuation de l'indice des prix pour l'année fiscale 2014 |  | 2014-01-01 | 2014-01-01 |
 | [641.111.13](641.111.13%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%27imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d'impôt aux effets de la fluctuation de l'indice des prix pour l'année fiscale 2015 |  | 2015-01-01 | 2015-01-01 |
+| [641.111.14](641.111.14%20Arr%C3%AAt%C3%A9%20portant%20adaptation%20des%20d%C3%A9ductions%20et%20des%20tarifs%20de%20la%20loi%20d%27imp%C3%B4t%20aux%20effets%E2%80%A6.md) | Arrêté portant adaptation des déductions et des tarifs de la loi d'impôt aux effets de la fluctuation de l'indice des prix pour l'année fiscale 2016 |  | 2016-01-01 | 2016-01-01 |
 | [641.261](641.261%20Ordonnance%20relative%20aux%20exon%C3%A9rations%20de%20l%E2%80%99imp%C3%B4t.md) | Ordonnance relative aux exonérations de l’impôt |  | 1989-01-01 | 2014-03-01 |
 | [641.262](641.262%20Ordonnance%20relative%20au%20traitement%20fiscal%20de%20la%20pr%C3%A9voyance%20professionnelle.md) | Ordonnance relative au traitement fiscal de la prévoyance professionnelle |  | 1989-01-01 | 1989-01-01 |
 | [641.263](641.263%20Ordonnance%20concernant%20l%27amnistie%20fiscale.md) | Ordonnance concernant l'amnistie fiscale |  | 2010-01-01 | 2010-01-01 |
 | [641.311.1](641.311.1%20Ordonnance%20concernant%20le%20calcul%20dans%20le%20temps%20de%20l%27imp%C3%B4t%20d%C3%BB%20par%20les%20personnes%20physiques.md) | Ordonnance concernant le calcul dans le temps de l'impôt dû par les personnes physiques |  | 2001-01-01 | 2001-01-01 |
-| [641.312.21](641.312.21%20Ordonnance%20concernant%20l%E2%80%99%C3%A9valuation%20de%20la%20d%C3%A9pense%20pour%20l%E2%80%99imposition%20%C3%A0%20forfait%20de%20contribuables%E2%80%A6.md) | Ordonnance concernant l’évaluation de la dépense pour l’imposition à forfait de contribuables étrangers |  | 1979-01-01 | 1979-01-01 |
+| [641.312.21](641.312.21%20Ordonnance%20sur%20l%27imposition%20d%27apr%C3%A8s%20la%20d%C3%A9pense%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20d%27Etat.md) | Ordonnance sur l'imposition d'après la dépense en matière d'impôt d'Etat |  | 1979-01-01 | 2016-01-01 |
 | [641.312.51](641.312.51%20Ordonnance%20relative%20%C3%A0%20la%20d%C3%A9duction%20des%20frais%20d%27entretien%20d%27immeubles.md) | Ordonnance relative à la déduction des frais d'entretien d'immeubles |  | 2001-01-01 | 2010-01-01 |
 | [641.312.56](641.312.56%20Ordonnance%20relative%20%C3%A0%20l%27%C3%A9valuation%20des%20frais%20professionnels%20li%C3%A9s%20%C3%A0%20une%20activit%C3%A9%20lucrative%20d%C3%A9pendante.md) | Ordonnance relative à l'évaluation des frais professionnels liés à une activité lucrative dépendante |  | 2001-01-01 | 2013-01-01 |
 | [641.312.561](641.312.561%20Directives%20concernant%20l%27assujettissement%20des%20gains%20accessoires%20de%20caract%C3%A8re%20politique%20et%20autres.md) | Directives concernant l'assujettissement des gains accessoires de caractère politique et autres |  | 2002-01-01 | 2013-01-01 |
 | [641.312.57](641.312.57%20Directives%20relatives%20%C3%A0%20l%27%C3%A9tendue%20des%20amortissements%20autoris%C3%A9s.md) | Directives relatives à l'étendue des amortissements autorisés |  | 2002-01-01 | 2002-01-01 |
 | [641.41](641.41%20D%C3%A9cret%20concernant%20le%20partage%20de%20l%27imp%C3%B4t%20entre%20les%20communes%20jurassiennes.md) | Décret concernant le partage de l'impôt entre les communes jurassiennes |  | 2001-01-01 | 2013-01-01 |
-| [641.511](641.511%20D%C3%A9cret%20concernant%20la%20taxation%20en%20mati%C3%A8re%20d%27imp%C3%B4ts%20directs%20de%20l%27Etat%20et%20des%20communes.md) | Décret concernant la taxation en matière d'impôts directs de l'Etat et des communes |  | 2006-01-01 | 2013-01-01 |
+| [641.511](641.511%20D%C3%A9cret%20concernant%20la%20taxation%20en%20mati%C3%A8re%20d%27imp%C3%B4ts%20directs%20de%20l%27Etat%20et%20des%20communes.md) | Décret concernant la taxation en matière d'impôts directs de l'Etat et des communes |  | 2006-01-01 | 2016-01-01 |
 | [641.518](641.518%20Ordonnance%20concernant%20les%20moyens%20de%20preuve%20pour%20les%20impenses.md) | Ordonnance concernant les moyens de preuve pour les impenses |  | 2003-02-25 | 2003-02-25 |
 | [641.541.1](641.541.1%20D%C3%A9cret%20concernant%20la%20r%C3%A9partition%20des%20valeurs%20officielles%20de%20forces%20hydrauliques%20entre%20les%20communes%E2%80%A6.md) | Décret concernant la répartition des valeurs officielles de forces hydrauliques entre les communes intéressées |  | 1979-01-01 | 1979-01-01 |
 | [641.543.1](641.543.1%20D%C3%A9cret%20concernant%20la%20r%C3%A9vision%20g%C3%A9n%C3%A9rale%20des%20valeurs%20officielles%20d%27immeubles%20et%20de%20forces%20hydrauliques.md) | Décret concernant la révision générale des valeurs officielles d'immeubles et de forces hydrauliques |  | 2006-01-01 | 2009-09-01 |
