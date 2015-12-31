@@ -2,10 +2,10 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [400](400%20Structures%20d%27accueil%20de%20la%20petite%20enfance/) | Structures d'accueil de la petite enfance | <details><summary>3 actes, voir le contenu</summary>📄 <a href="400%20Structures%20d%27accueil%20de%20la%20petite%20enfance/400.1%20Loi%20sur%20l%27accueil%20des%20enfants%20%28LAE%29.md">400.1</a> Loi sur l&#x27;accueil des enfants<br>📄 <a href="400%20Structures%20d%27accueil%20de%20la%20petite%20enfance/400.10%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20sur%20l%27accueil%20des%20enfants%20%28REGAE%29.md">400.10</a> Règlement général sur l&#x27;accueil des enfants<br>📄 <a href="400%20Structures%20d%27accueil%20de%20la%20petite%20enfance/400.100.0%20Arr%C3%AAt%C3%A9%20fixant%20le%20taux%20de%20participation%20des%20responsables%20l%C3%A9gaux%20au%20co%C3%BBt%20de%20l%27accueil%20et%20des%20repas%E2%80%A6.md">400.100.0</a> Arrêté fixant le taux de participation des responsables légaux au coût de l&#x27;accueil et des repas de leurs enfants au sein de la structure d&#x27;accueil Tic-Tac</details> |
+| [400](400%20Structures%20d%27accueil%20de%20la%20petite%20enfance/) | Structures d'accueil de la petite enfance | <details><summary>4 actes, voir le contenu</summary>📄 <a href="400%20Structures%20d%27accueil%20de%20la%20petite%20enfance/400.1%20Loi%20sur%20l%27accueil%20des%20enfants%20%28LAE%29.md">400.1</a> Loi sur l&#x27;accueil des enfants<br>📄 <a href="400%20Structures%20d%27accueil%20de%20la%20petite%20enfance/400.10%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20sur%20l%27accueil%20des%20enfants%20%28REGAE%29.md">400.10</a> Règlement général sur l&#x27;accueil des enfants<br>📄 <a href="400%20Structures%20d%27accueil%20de%20la%20petite%20enfance/400.100%20Arr%C3%AAt%C3%A9%20relatif%20au%20financement%20des%20familles%20d%27accueil%20avec%20h%C3%A9bergement.md">400.100</a> Arrêté relatif au financement des familles d&#x27;accueil avec hébergement<br>📄 <a href="400%20Structures%20d%27accueil%20de%20la%20petite%20enfance/400.100.0%20Arr%C3%AAt%C3%A9%20fixant%20le%20taux%20de%20participation%20des%20responsables%20l%C3%A9gaux%20au%20co%C3%BBt%20de%20l%27accueil%20et%20des%20repas%E2%80%A6.md">400.100.0</a> Arrêté fixant le taux de participation des responsables légaux au coût de l&#x27;accueil et des repas de leurs enfants au sein de la structure d&#x27;accueil Tic-Tac</details> |
