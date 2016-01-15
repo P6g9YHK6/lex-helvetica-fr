@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2015-07-01"
+version_date: "2016-01-16"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -739,7 +739,7 @@ Dispositions générales et élection par le Grand Conseil (17)
 
 ###### Art. 122(17) Mode d’élection <a id="art-122"></a>
 
-1 Les groupes professionnels sont composés chacun de 30 à 60 prud’hommes employeurs et d’un nombre égal de prud’hommes salariés. 2 Le nombre de juges à élire dans chaque groupe professionnel est fixé par le Conseil d’Etat, après consultation des organisations professionnelles, au moins 3 mois avant les élections. 3 Les prud’hommes sont élus par le Grand Conseil au scrutin de liste. 4 Au premier tour de scrutin, sont élus les candidats qui ont obtenu les deux tiers des suffrages exprimés. En cas d’égalité de suffrages, le candidat le plus âgé est élu. S’il y a égalité de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins d’un scrutateur désigné conformément à la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985. 5 Les postes non pourvus au premier tour font l’objet d’un second tour de scrutin, selon les conditions du premier tour et au plus tard 6 semaines après celui-ci. 6 Les postes non pourvus après le deuxième tour de scrutin font l’objet d’une élection complémentaire par les employeurs et les salariés de chaque groupe professionnel, qui élisent séparément leurs prud’hommes, l’élection se faisant au scrutin de liste à la majorité relative.
+1 Les groupes professionnels sont composés chacun de 15 à 45 prud’hommes employeurs et d’un nombre égal de prud’hommes salariés. (68) 2 Le nombre de juges à élire dans chaque groupe professionnel est fixé par le Conseil d’Etat, après consultation des organisations professionnelles, au moins 3 mois avant les élections. 3 Les prud’hommes sont élus par le Grand Conseil au scrutin de liste. 4 Au premier tour de scrutin, sont élus les candidats qui ont obtenu les deux tiers des suffrages exprimés. En cas d’égalité de suffrages, le candidat le plus âgé est élu. S’il y a égalité de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins d’un scrutateur désigné conformément à la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985. 5 Les postes non pourvus au premier tour font l’objet d’un second tour de scrutin, selon les conditions du premier tour et au plus tard 6 semaines après celui-ci. 6 Les postes non pourvus après le deuxième tour de scrutin font l’objet d’une élection complémentaire par les employeurs et les salariés de chaque groupe professionnel, qui élisent séparément leurs prud’hommes, l’élection se faisant au scrutin de liste à la majorité relative.
 
 ###### Art. 123(17) Liste de candidats <a id="art-123"></a>
 
@@ -1195,3 +1195,5 @@ Modifications :
 66\. n. : 30/8, 30A/7, 50/1c, 50/3, 50/4, 50/5, 50/6, 50/7, 56/c, ( d. : 58/2-3 >> 58/3-4) 58/2, 64/1g, 64/1h, ( d. : 68/2 >> 68/3) 68/2, 81/1 (sous-note), ( d. : 83A/2 >> 83A/3) 18.12.2014 01.07.2015 83A/2; n.t. : 21/2, 29A/1, 29A/2, 29A/5, 30B, 41/1c, 41/1d, 41/1e, 50/1b, 56/b, 65A/1, 81/3, 82/1, 164/3, 164/4, 184/1; a. : 20, 42/2, 81/2 (sous-note)
 
 67\. n.t. : 9, 57/3, 103/2, 172/1 23.01.2015 21.03.2015
+
+68\. n.t. : 122/1 13.11.2015 16.01.2016
