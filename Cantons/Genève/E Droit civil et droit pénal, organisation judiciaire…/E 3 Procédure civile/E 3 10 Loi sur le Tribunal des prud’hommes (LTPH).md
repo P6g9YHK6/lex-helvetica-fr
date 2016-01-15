@@ -4,7 +4,7 @@ nr: "E 3 10"
 title: "Loi sur le Tribunal des prud’hommes"
 short: "LTPH"
 link: "https://www.lexfind.ch/fe/de/tol/31369"
-version_date: "2013-01-01"
+version_date: "2016-01-16"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -34,7 +34,8 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi sur l’organ
 - d) les litiges relatifs à l’interprétation ou à l’application d’une convention collective de travail, à la demande des parties contractantes ou de l’une d’entre elles; (2)
 - e) les litiges entre les parties à une convention collective de travail et un employeur ou un travailleur, au sens de l’article 357b CO (exécution commune); (2) (2)
 - f) les litiges qui lui sont soumis par une organisation professionnelle, lorsque celle-ci a la qualité pour agir selon le droit fédéral et que le litige concerne les rapports de travail;
-- g) les litiges qu’une autre loi lui attribue. (2)
+- g) les litiges impliquant des tiers lorsque ces derniers répondent solidairement en vertu d’un contrat, d’une convention collective de travail ou de la loi, lorsque cette solidarité porte sur une matière pour laquelle le tribunal serait compétent en vertu du présent article;(4)
+- h) les litiges qu’une autre loi lui attribue. (4)
 
 2 Ne sont pas du ressort du tribunal :
 
@@ -66,13 +67,13 @@ L’élection des juges prud’hommes est réglée par la loi sur l’exercice d
 
 Avant d’entrer en fonction, les juges prud’hommes prêtent, devant le Conseil d’Etat, le serment prévu à l’article 12 de la loi sur l’organisation judiciaire.
 
-#### Art. 5(2) Désignation des membres de la Chambre des relations collectives de travail <a id="art-5"></a>
+#### Art. 5(4) Désignation des membres de la Chambre des relations collectives de travail <a id="art-5"></a>
 
-Les assesseurs de la Chambre des relations collectives de travail sont élus parmi les juges prud’hommes conformément à l’article 4 de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999.
+Les assesseurs et suppléants de la Chambre des relations collectives de travail sont élus parmi les juges prud’hommes conformément à l’article 4 de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999.
 
 #### Art. 6 Réunion constitutive <a id="art-6"></a>
 
-1 Après la prestation de serment et au plus tard dans la semaine qui suit, chaque groupe tient une réunion constitutive. 2 Un président et un vice-président sont élus pour une année dans chaque groupe. Si le président est employeur, le vice-président doit être salarié et réciproquement. Est élu celui qui obtient un nombre de suffrages égal aux deux tiers des voix des juges présents. Si cette majorité n’est pas atteinte lors des 2 premiers tours de scrutin, le 3e tour a lieu à la majorité absolue et le tour suivant à la majorité relative. A la demande d’un juge, il est procédé à l’élection à bulletin secret. 3 Les autres personnes que le président et le vice-président du groupe qui sont appelées à présider le tribunal (ci-après : présidents de tribunal) sont élues pour une année selon le même mode de scrutin. 4 Le président et le vice-président du groupe, de même que les autres présidents de tribunal, doivent être titulaires d'un brevet d'avocat ou au bénéfice d’une formation spécifique attestée par un brevet dont les modalités sont fixées par le règlement. 5 Sont ensuite élus selon le même mode de scrutin, pour la durée de la législature, les juges prud’hommes rattachés à la chambre des prud’hommes de la Cour de justice.
+1 Après la prestation de serment et au plus tard dans la quinzaine qui suit, chaque groupe tient une séance constitutive. (4) 2 Un président et un vice-président sont élus pour une année dans chaque groupe. Si le président est employeur, le vice-président doit être salarié et réciproquement. Est élu celui qui obtient un nombre de suffrages égal aux deux tiers des voix des juges présents. Si cette majorité n’est pas atteinte lors des 2 premiers tours de scrutin, le 3e tour a lieu à la majorité absolue et le tour suivant à la majorité relative. A la demande d’un juge, il est procédé à l’élection à bulletin secret. 3 Les autres personnes que le président et le vice-président du groupe qui sont appelées à présider le tribunal (ci-après : présidents de tribunal) sont élues pour une année selon le même mode de scrutin. 4 Le président et le vice-président du groupe, de même que les autres présidents de tribunal, doivent être titulaires d'un brevet d'avocat ou au bénéfice d’une formation spécifique attestée par un brevet dont les modalités sont fixées par le règlement. 5 Sont ensuite élus selon le même mode de scrutin, pour la durée de la législature, les juges prud’hommes rattachés à la chambre des prud’hommes de la Cour de justice. En cas de vacance en cours de législature, il est pourvu aux remplacements nécessaires selon la même procédure.(4)
 
 #### Art. 7(1) Désignation des conciliateurs <a id="art-7"></a>
 
@@ -88,17 +89,17 @@ Les assesseurs de la Chambre des relations collectives de travail sont élus par
 
 #### Art. 10 Incompatibilités <a id="art-10"></a>
 
-1 Un salarié et son employeur ne peuvent siéger ensemble dans le même groupe de prud’hommes. 2 Un juge prud’homme ne peut ni représenter, ni assister une partie en justice lorsque la cause est portée devant son propre groupe professionnel.
+1 Un salarié et son employeur ne peuvent siéger ensemble dans le même groupe de prud’hommes. 2 Un juge prud’homme ne peut ni représenter, ni assister une partie en justice lorsque la cause est portée devant son propre groupe professionnel. 3 Les mêmes règles s’appliquent par analogie lorsque le juge prud’homme siège à la chambre des prud’hommes de la Cour de justice. (4)
 
 ### Chapitre III Degrés d’instance
 
 #### Art. 11 Conciliation <a id="art-11"></a>
 
-1 Les conciliateurs et les conciliateurs-assesseurs exercent les fonctions que le code de procédure civile suisse attribue à l’autorité de conciliation. (1) 2 Les conciliateurs siègent seuls. Ils se suppléent entre eux. 3 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, l’autorité de conciliation est composée d’un conciliateur qui la préside et de 2 conciliateurs-assesseurs, un homme et une femme. Lorsque l’homme est employeur, la femme doit être salariée et inversement.(1) 4 Lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettres d, e ou f, la Chambre des relations collectives de travail est l’autorité de conciliation. Si la tentative de conciliation échoue, la Chambre des relations collectives de travail propose aux parties de s’ériger en tribunal arbitral.(2)
+1 Les conciliateurs et les conciliateurs-assesseurs exercent les fonctions que le code de procédure civile suisse attribue à l’autorité de conciliation. (1) 2 Les conciliateurs siègent seuls. Ils se suppléent entre eux. 3 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, l’autorité de conciliation est composée d’un conciliateur qui la préside et de 2 conciliateurs-assesseurs, un homme et une femme. Lorsque l’homme est employeur, la femme doit être salariée et inversement.(1) 4 Lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettres d, e ou f, la Chambre des relations collectives de travail est l’autorité de conciliation. Il en va de même lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettre g, lorsque le litige présente un caractère collectif au sens des lettres d à f. Si la tentative de conciliation échoue, la Chambre des relations collectives de travail propose aux parties de s’ériger en tribunal arbitral.(4)
 
 #### Art. 12 Tribunal <a id="art-12"></a>
 
-1 Le tribunal est composé du président ou du vice-président du groupe, ou d’un président de tribunal désigné par le groupe, d'un juge prud’homme employeur et d'un juge prud’homme salarié. 2 Dans la mesure du possible, les causes sont attribuées alternativement à un tribunal présidé par un employeur et à un tribunal présidé par un salarié. 3 En cas de besoin, un président de tribunal peut assurer, à titre exceptionnel, la présidence d’un tribunal d’un autre groupe que le sien. 4 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, le tribunal comprend au moins une personne de chaque sexe. 5 Lorsque sa compétence est fondée sur l’article 1, alinéa 1, lettres d, e ou f, le tribunal est composé du président ou du vice-président du tribunal, de 2 juges prud’hommes employeurs et de 2 juges prud’hommes salariés. Les juges prud’hommes employeurs et salariés sont pris parmi les assesseurs de la Chambre des relations collectives de travail, au sens de l’article 5.(2)
+1 Le tribunal est composé du président ou du vice-président du groupe, ou d’un président de tribunal désigné par le groupe, d'un juge prud’homme employeur et d'un juge prud’homme salarié. 2 Dans la mesure du possible, les causes sont attribuées alternativement à un tribunal présidé par un employeur et à un tribunal présidé par un salarié. 3 En cas de besoin, un président de tribunal peut assurer, à titre exceptionnel, la présidence d’un tribunal d’un autre groupe que le sien. 4 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, le tribunal comprend au moins une personne de chaque sexe. 5 Lorsque sa compétence est fondée sur l’article 1, alinéa 1, lettres d, e ou f, le tribunal est composé d’un président ou vice-président de groupe, d’un juge prud’homme employeur et d’un juge prud’homme salarié. Les juges prud’hommes employeurs et salariés sont pris parmi les assesseurs et suppléants de la Chambre des relations collectives de travail, au sens de l’article 5.(4)
 
 ## Titre II Procédure
 
@@ -201,3 +202,6 @@ n.t. : 5, 16; a. : 21/2 (d. : 21/3 >> 21/2)
 
 | 3. n.t. : 13/2, 24/2 | 11.10.2012 | 01.01.2013 |
 |---|---|---|
+| 4. n. : (d. : 1/1g >> 1/1h) 1/1g, 10/3; | 13.11.2015 | 16.01.2016 |
+
+n.t. : 5, 6/1, 6/5, 11/4, 12/5
