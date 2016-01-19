@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.812.21](0.812.21%20Convention%20relative%20%C3%A0%20l%27%C3%A9laboration%20d%27une%20Pharmacop%C3%A9e%20europ%C3%A9enne%20%281964%29.md) | Convention du 22 juillet 1964 relative à l'élaboration d'une Pharmacopée européenne |  | 1974-05-08 | 2016-01-20 ([RO 2016 465](https://fedlex.data.admin.ch/eli/oc/2016/74)) |
-| [0.812.211](0.812.211%20Protocole%20%C3%A0%20la%20Convention%20relative%20%C3%A0%20l%27%C3%A9laboration%20d%27une%20pharmacop%C3%A9e%20europ%C3%A9enne%20%281989%29.md) | Protocole du 16 novembre 1989 à la Convention relative à l'élaboration d'une pharmacopée européenne |  | 1992-11-01 | 2006-12-07 ([RO 2007 27](https://fedlex.data.admin.ch/eli/oc/2007/8)) |
+| [0.812.211](0.812.211%20Protocole%20%C3%A0%20la%20Convention%20relative%20%C3%A0%20l%27%C3%A9laboration%20d%27une%20pharmacop%C3%A9e%20europ%C3%A9enne%20%281989%29.md) | Protocole du 16 novembre 1989 à la Convention relative à l'élaboration d'une pharmacopée européenne |  | 1992-11-01 | 2016-01-20 ([RO 2016 467](https://fedlex.data.admin.ch/eli/oc/2016/75)) |
