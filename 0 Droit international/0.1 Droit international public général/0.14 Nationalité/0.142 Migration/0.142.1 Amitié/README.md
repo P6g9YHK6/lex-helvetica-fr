@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 215](https://img.shields.io/badge/Actes-215-A3261F)
+![Actes: 216](https://img.shields.io/badge/Actes-216-A3261F)
 
 ## Domaines
 
@@ -74,6 +74,7 @@
 | [0.142.112.457](0.142.112.457%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Chili%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%282008%29.md) | Accord du 22 décembre 2008 entre le Conseil fédéral suisse et le Gouvernement de la République du Chili relatif à l'échange de stagiaires |  | 2010-12-18 | 2010-12-18 ([RO 2010 5907](https://fedlex.data.admin.ch/eli/oc/2010/844)) |
 | [0.142.112.491](0.142.112.491%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20R%C3%A9publique%20de%20Chine%20%281918%29.md) | Traité d'amitié du 13 juin 1918 entre la Confédération suisse et la République de Chine |  | 1919-10-08 | 1919-10-08 ([RO 37 66](https://fedlex.data.admin.ch/eli/oc/37/66_66_73)) |
 | [0.142.112.491.1](0.142.112.491.1%20%C3%89change%20de%20notes%20concernant%20la%20renonciation%20aux%20droits%20d%27exterritorialit%C3%A9%20en%20Chine%20%281946%29.md) | Échange de notes du 13 mars 1946 concernant la renonciation aux droits d'exterritorialité en Chine |  | 1946-03-13 | 1946-03-13 ([RO 62 423](https://fedlex.data.admin.ch/eli/oc/62/423_423_445)) |
+| [0.142.112.492](0.142.112.492%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20de%20Chine%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282015%29.md) | Accord du 11 décembre 2015 entre le Conseil fédéral suisse et le Gouvernement de la République populaire de Chine sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique |  | 2016-01-29 | 2016-01-29 ([RO 2016 359](https://fedlex.data.admin.ch/eli/oc/2016/50)) |
 | [0.142.112.631](0.142.112.631%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20Colombie%20%281908%29.md) | Traité d'amitié, d'établissement et de commerce du 14 mars 1908 entre la Suisse et la Colombie |  | 1909-10-02 | 1909-10-02 ([RO 25 617](https://fedlex.data.admin.ch/eli/oc/25/565_617_563)) |
 | [0.142.112.681](0.142.112.681%20Accord%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20d%27une%20part%2C%20et%20la%20Communaut%C3%A9%20europ%C3%A9enne%20et%20ses%20%C3%89tats%E2%80%A6%20%28ALCP%29.md) | Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final) | ALCP | 2002-06-01 | 2015-06-08 ([RO 2015 2497](https://fedlex.data.admin.ch/eli/oc/2015/469)) |
 | [0.142.112.681.1](0.142.112.681.1%20Protocole%20%C3%A0%20l%27Accord%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20d%27une%20part%2C%20et%20la%20Communaut%C3%A9%20europ%C3%A9enne%E2%80%A6%20%282008%29.md) | Protocole du 27 mai 2008 à l'Accord entre la Confédération suisse, d'une part, et la Communauté européenne et ses états membres, d'autre part, sur la libre circulation des personnes, concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, à la suite de leur adhésion à l'Union européenne (avec annexes et décl.) |  | 2009-06-01 | 2012-08-21 ([RO 2012 4479](https://fedlex.data.admin.ch/eli/oc/2012/523)) |
