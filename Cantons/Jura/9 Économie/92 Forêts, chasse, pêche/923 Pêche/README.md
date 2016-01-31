@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [923.11](923.11%20Loi%20sur%20la%20p%C3%AAche.md) | Loi sur la pêche |  | 1979-01-01 | 2010-02-01 |
+| [923.11](923.11%20Loi%20sur%20la%20p%C3%AAche.md) | Loi sur la pêche |  | 1979-01-01 | 2016-02-01 |
 | [923.111](923.111%20Ordonnance%20portant%20ex%C3%A9cution%20de%20la%20loi%20sur%20la%20p%C3%AAche.md) | Ordonnance portant exécution de la loi du 26 octobre 1978 sur la pêche |  | 1979-01-01 | 1979-01-01 |
 | [923.121](923.121%20Ordonnance%20concernant%20le%20d%C3%A9veloppement%20et%20la%20protection%20de%20la%20p%C3%AAche%2C%20ainsi%20que%20l%E2%80%99am%C3%A9nagement%E2%80%A6.md) | Ordonnance concernant le développement et la protection de la pêche, ainsi que l’aménagement des eaux poissonneuses |  | 1979-01-01 | 1979-01-01 |
 | [923.131](923.131%20Ordonnance%20concernant%20I%E2%80%99affermage%20des%20eaux%20poissonneuses.md) | Ordonnance concernant I’affermage des eaux poissonneuses |  | 1979-01-01 | 2013-01-01 |
