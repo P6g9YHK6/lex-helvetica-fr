@@ -4,7 +4,7 @@ nr: "451"
 title: "Loi sur la protection de la nature et du paysage"
 short: "LPNP"
 link: "https://www.lexfind.ch/fe/de/tol/9628"
-version_date: "2015-09-01"
+version_date: "2016-02-01"
 type: "Loi"
 in_force_since: "2010-09-01"
 source_format: "pdf"
@@ -47,17 +47,17 @@ arrête :
 
 ### Principes
 
-#### Art. 2 <sup>1</sup> Les principes du développement durable régissent l’application de la <a id="art-2"></a>
+#### Art. 2 <a id="art-2"></a>
 
-présente loi.
+<sup>1</sup> Les principes du développement durable régissent l’application de la présente loi.
 
 <sup>2</sup> L’Etat, les communes et autres corporations de droit public tiennent compte des exigences de la protection de la nature et du paysage dans l’accomplissement de leurs tâches.
 
 ### Champ d'application
 
-#### Art. 3 <sup>1</sup> La présente loi régit la protection de la nature et du paysage au sens <a id="art-3"></a>
+#### Art. 3 <a id="art-3"></a>
 
-de la loi fédérale sur la protection de la nature et du paysage.
+<sup>1</sup> La présente loi régit la protection de la nature et du paysage au sens de la loi fédérale sur la protection de la nature et du paysage.
 
 <sup>2</sup> La protection des paysages bâtis, la conservation des monuments historiques, l'archéologie et la paléontologie, ainsi que les fouilles qui y sont liées, et la protection des sites fossilifères font l'objet de réglementations spécifiques.[^art_3-1]
 
@@ -65,9 +65,9 @@ de la loi fédérale sur la protection de la nature et du paysage.
 
 ### Terminologie
 
-#### Art. 4 Les termes utilisés dans la présente loi pour désigner des personnes <a id="art-4"></a>
+#### Art. 4 <a id="art-4"></a>
 
-s’appliquent indifféremment aux femmes et aux hommes.
+Les termes utilisés dans la présente loi pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
 ### Autorités compétentes
 
@@ -79,13 +79,11 @@ protection de la nature et du paysage.
 
 <sup>3</sup> Sous réserve des dispositions particulières de la présente loi, l’Office de l'environnement est chargé de l’application du droit fédéral et cantonal régissant la protection de la nature et du paysage. A cet effet, il exerce toutes les compétences qui ne sont pas attribuées expressément à une autre autorité.
 
-<sup>1</sup> Il est créé une commission de la protection de la nature et du
-
 ### Commission de la protection de la nature et du paysage
 
 #### Art. 6 <a id="art-6"></a>
 
-paysage.
+<sup>1</sup> Il est créé une commission de la protection de la nature et du paysage.
 
 <sup>2</sup> La commission a notamment pour tâches :
 
@@ -138,21 +136,19 @@ Les réserves naturelles sont des sites d’importance écologique particulière
 
 ### Classification
 
-#### Art. 10 <sup>1</sup> Les objets dignes de protection définis à l'article 8 et pour lesquels <a id="art-10"></a>
+#### Art. 10 <a id="art-10"></a>
 
-le droit fédéral ou cantonal prévoit l'établissement d'inventaires, sont classés selon leur importance.
+<sup>1</sup> Les objets dignes de protection définis à l'article 8 et pour lesquels le droit fédéral ou cantonal prévoit l'établissement d'inventaires, sont classés selon leur importance.
 
 <sup>2</sup> La Confédération désigne les objets d’importance nationale et le canton ceux d’importance régionale.
 
 <sup>3</sup> Les communes désignent les objets d’importance locale. L'Office de l'environnement peut faire des propositions.
 
-<sup>1</sup> Le Gouvernement établit et met à jour les inventaires des objets
-
 ### Inventaires
 
 #### Art. 11 <a id="art-11"></a>
 
-d’importance régionale.
+<sup>1</sup> Le Gouvernement établit et met à jour les inventaires des objets d’importance régionale.
 
 <sup>2</sup> Il décide de l'inscription, de la modification ou de la radiation d'objets portés à un inventaire.
 
@@ -186,9 +182,9 @@ procédure définie aux articles 15 à 20.
 
 ### Réserves naturelles
 
-#### Art. 14 Conformément à l'article 81 de la loi d'introduction du Code civil <a id="art-14"></a>
+#### Art. 14 <a id="art-14"></a>
 
-suisse[^art_14-1], le Gouvernement, de même que les communes, peuvent créer, par voie d’arrêté, des réserves naturelles.
+Conformément à l'article 81 de la loi d'introduction du Code civil suisse[^art_14-1], le Gouvernement, de même que les communes, peuvent créer, par voie d’arrêté, des réserves naturelles.
 
 [^art_14-1]: RSJU 211.1 
 
@@ -200,38 +196,41 @@ L’Office de l'environnement prépare les dossiers de mise sous protection. A c
 
 ### b) Dépôt public
 
-#### Art. 16 <sup>1</sup> Les dossiers sont déposés publiquement pendant 30 jours. <a id="art-16"></a>
+#### Art. 16 <a id="art-16"></a>
+
+<sup>1</sup> Les dossiers sont déposés publiquement pendant 30 jours.
 
 <sup>2</sup> L’avis de dépôt public est publié dans le Journal officiel.
 
 ### c) Opposition
 
-#### Art. 17 Sont légitimés à faire opposition : <a id="art-17"></a>
+#### Art. 17 <a id="art-17"></a>
 
-a) les propriétaires, les exploitants et toute personne dont les intérêts seraient touchés par la protection projetée;
+Sont légitimés à faire opposition :
 
+- a) les propriétaires, les exploitants et toute personne dont les intérêts seraient touchés par la protection projetée;
 - b) les organisations privées qui, d’après leurs statuts, ont pour mission essentielle et permanente de veiller aux intérêts protégés par la présente loi, notamment les organisations de protection de la nature;
 - c) les communes et groupements de communes dans le cadre de la sauvegarde des intérêts publics qui leur sont confiés.
 
 ### d) Conciliation
 
-#### Art. 18 Les opposants sont convoqués à une séance de conciliation par <a id="art-18"></a>
+#### Art. 18 <a id="art-18"></a>
 
-l’Office de l'environnement. Le résultat des pourparlers est consigné dans un procès-verbal.
+Les opposants sont convoqués à une séance de conciliation par l’Office de l'environnement. Le résultat des pourparlers est consigné dans un procès-verbal.
 
 ### e) Décision
 
-#### Art. 19 <sup>1</sup> Le Gouvernement adopte l’arrêté de mise sous protection et statue <a id="art-19"></a>
+#### Art. 19 <a id="art-19"></a>
 
-simultanément sur les oppositions.
+<sup>1</sup> Le Gouvernement adopte l’arrêté de mise sous protection et statue simultanément sur les oppositions.
 
 <sup>2</sup> L'arrêté est communiqué aux intéressés et publié dans le Journal officiel.
 
 ### f) Recours
 
-#### Art. 20 La décision du Gouvernement peut faire l’objet d’un recours auprès <a id="art-20"></a>
+#### Art. 20 <a id="art-20"></a>
 
-de la Cour administrative du Tribunal cantonal conformément au Code de procédure administrative[^art_20-1].
+La décision du Gouvernement peut faire l’objet d’un recours auprès de la Cour administrative du Tribunal cantonal conformément au Code de procédure administrative[^art_20-1].
 
 [^art_20-1]: RSJU 175.1 
 
@@ -247,17 +246,13 @@ Le conseil communal est compétent pour décider la mise sous protection d'objet
 
 de protection fixées par voie d'arrêté sont, en général, mentionnées au Registre foncier et dans le cadastre des restrictions de droit public à la propriété foncière.
 
-<sup>1</sup> Lorsque sa sauvegarde l'exige, un objet digne de protection peut
-
 ### Acquisition, expropriation
 
 #### Art. 23 <a id="art-23"></a>
 
-être acquis par voie contractuelle ou, à défaut d'entente, par voie d’expropriation.
+<sup>1</sup> Lorsque sa sauvegarde l'exige, un objet digne de protection peut être acquis par voie contractuelle ou, à défaut d'entente, par voie d’expropriation.
 
 <sup>2</sup> Le Gouvernement décide de l'expropriation. Pour le surplus, les dispositions de la loi sur l’expropriation[^art_23-1] sont applicables.
-
-<sup>1</sup> Si une intervention met en danger un objet digne de protection,
 
 [^art_23-1]: RSJU 711 
 
@@ -265,7 +260,7 @@ de protection fixées par voie d'arrêté sont, en général, mentionnées au Re
 
 #### Art. 24 <a id="art-24"></a>
 
-l'Office de l'environnement ordonne immédiatement toute mesure permettant de prévenir la détérioration de l'objet. Sa décision est immédiatement exécutoire.
+<sup>1</sup> Si une intervention met en danger un objet digne de protection, l'Office de l'environnement ordonne immédiatement toute mesure permettant de prévenir la détérioration de l'objet. Sa décision est immédiatement exécutoire.
 
 <sup>2</sup> Le Département peut placer temporairement l’objet sous la protection de l’Etat et ordonner les mesures nécessaires à sa conservation.
 
@@ -277,67 +272,66 @@ l'Office de l'environnement ordonne immédiatement toute mesure permettant de pr
 
 ### Principe de proportionnalité
 
-#### Art. 25 Les dispositions de protection sont prises de telle sorte que les droits <a id="art-25"></a>
+#### Art. 25 <a id="art-25"></a>
 
-des propriétaires et des tiers ne soient pas restreints plus qu’il n’est nécessaire afin d’aboutir à une protection efficace de l’objet considéré.
+Les dispositions de protection sont prises de telle sorte que les droits des propriétaires et des tiers ne soient pas restreints plus qu’il n’est nécessaire afin d’aboutir à une protection efficace de l’objet considéré.
 
 ### 1. Protection de la flore a) Espèces totalement protégées
 
-#### Art. 26 <sup>1</sup> En plus des espèces végétales protégées par la législation fédérale, <a id="art-26"></a>
+#### Art. 26 <a id="art-26"></a>
 
-le Gouvernement détermine les espèces totalement protégées sur le territoire cantonal et édicte les mesures particulières nécessaires à leur protection.
+<sup>1</sup> En plus des espèces végétales protégées par la législation fédérale, le Gouvernement détermine les espèces totalement protégées sur le territoire cantonal et édicte les mesures particulières nécessaires à leur protection.
 
 <sup>2</sup> Tous les actes contraires à la sauvegarde de ces espèces et de leurs stations sont interdits, en particulier les cueillir, les déterrer, les arracher ou porter atteinte à leurs milieux, notamment par des modifications de terrain ou par l’apport d'engrais et de produits phytosanitaires.
 
 #### b) Espèces partiellement protégées
 
-##### Art. 27 En plus des plantes totalement protégées mentionnées à l’article 26, <a id="art-27"></a>
+##### Art. 27 <a id="art-27"></a>
 
-le Gouvernement détermine les plantes partiellement protégées sur le territoire cantonal, édicte les mesures particulières nécessaires à leur protection  et règle leur cueillette.
+En plus des plantes totalement protégées mentionnées à l’article 26, le Gouvernement détermine les plantes partiellement protégées sur le territoire cantonal, édicte les mesures particulières nécessaires à leur protection  et règle leur cueillette.
 
 #### c) Introduction de végétaux
 
-##### Art. 28 L'introduction d'espèces végétales non indigènes est interdite, en <a id="art-28"></a>
+##### Art. 28 <a id="art-28"></a>
 
-dehors des jardins, des parcs et des cultures.
+L'introduction d'espèces végétales non indigènes est interdite, en dehors des jardins, des parcs et des cultures.
 
 #### d) Végétation des rives
 
-##### Art. 29 <sup>1</sup> La végétation des rives (roselières, jonchères et autres formations <a id="art-29"></a>
+##### Art. 29 <a id="art-29"></a>
 
-végétales riveraines) ne doit pas être essartée, ni recouverte ou détruite d’une autre manière.
+<sup>1</sup> La végétation des rives (roselières, jonchères et autres formations végétales riveraines) ne doit pas être essartée, ni recouverte ou détruite d’une autre manière.
 
 <sup>2</sup> L’Office de l'environnement est habilité à octroyer des dérogations pour des atteintes d’ordre technique, pour autant que des mesures de reconstitution ou, à défaut, de remplacement adéquat soient prises.
 
 #### e) Incendie du couvert végétal
 
-##### Art. 30 Il est interdit de mettre le feu à la végétation, notamment aux talus <a id="art-30"></a>
+##### Art. 30 <a id="art-30"></a>
 
-des voies de chemin de fer et des routes.
-
-<sup>1</sup> La récolte de champignons est admise en petites quantités
+Il est interdit de mettre le feu à la végétation, notamment aux talus des voies de chemin de fer et des routes.
 
 #### f) Récolte de champignons, plantes et fruits sauvages
 
 ##### Art. 31 <a id="art-31"></a>
 
-uniquement. Le Gouvernement définit les quantités autorisées par voie d'ordonnance.
+<sup>1</sup> La récolte de champignons est admise en petites quantités uniquement. Le Gouvernement définit les quantités autorisées par voie d'ordonnance.
 
 <sup>2</sup> Une autorisation de l’Office de l'environnement est nécessaire pour récolter des champignons à des fins lucratives. Les quantités de champignons récoltés à ces fins ne doivent pas dépasser celles définies par voie d'ordonnance.
 
 <sup>3</sup> Le Gouvernement définit, par voie d'ordonnance, les plantes et les fruits sauvages non protégés en vertu des articles 26 et 27, dont la récolte à des fins lucratives nécessite une autorisation.
 
-<sup>1</sup> Les propriétaires fonciers et les exploitants doivent prendre les
-
 #### g) Plantes néophytes envahissantes
 
 ##### Art. 32 <a id="art-32"></a>
 
-mesures nécessaires pour lutter contre les plantes néophytes envahissantes.
+<sup>1</sup> Les propriétaires fonciers et les exploitants doivent prendre les mesures nécessaires pour lutter contre les plantes néophytes envahissantes. Dans le cadre de l'entretien des eaux de surface selon la loi du 28 octobre 2015 sur la gestion des eaux (LGEaux)[^art_32-1], cette tâche incombe aux communes.[^art_32-2]
 
 <sup>2</sup> Il est notamment interdit de semer, vendre, planter ou cultiver, y compris dans la zone à bâtir, les espèces envahissantes figurant sur la liste noire établie par la Commission suisse pour la protection des plantes sauvages.
 
 <sup>3</sup> Au besoin, le Département peut ordonner les mesures nécessaires.
+
+[^art_32-1]: RSJU 814.20
+[^art_32-2]: Nouvelle teneur selon l'article 114, alinéa 2, de la loi du 28 octobre 2015 sur la gestion des eaux (LGEaux), en vigueur depuis le 1er février 2016 (RSJU 814.20) 
 
 #### h) Plantes indigènes envahissantes
 
@@ -347,9 +341,9 @@ L'Office de l'environnement peut, dans des cas particuliers, notamment des frich
 
 ### 2. Protection de la faune a) Espèces protégées
 
-#### Art. 34 <sup>1</sup> En plus des animaux protégés par la législation fédérale et par la <a id="art-34"></a>
+#### Art. 34 <a id="art-34"></a>
 
-législation cantonale sur la chasse et la pêche, le Gouvernement détermine les espèces protégées sur le territoire cantonal et édicte les mesures particulières nécessaires à leur protection.
+<sup>1</sup> En plus des animaux protégés par la législation fédérale et par la législation cantonale sur la chasse et la pêche, le Gouvernement détermine les espèces protégées sur le territoire cantonal et édicte les mesures particulières nécessaires à leur protection.
 
 <sup>2</sup> Toutes les mesures contraires à la sauvegarde de ces espèces et de leurs habitats sont interdites, en particulier :
 
@@ -387,9 +381,9 @@ Les grands arbres isolés et les groupes d'arbres marquants ainsi que les allée
 
 #### b) Haies et bosquets
 
-##### Art. 39 <sup>1</sup> Les haies et bosquets situés hors de la zone à bâtir sont protégés et <a id="art-39"></a>
+##### Art. 39 <a id="art-39"></a>
 
-doivent subsister dans leur vocation naturelle et paysagère. Les dispositions de l'article 54, alinéa 2, demeurent réservées.
+<sup>1</sup> Les haies et bosquets situés hors de la zone à bâtir sont protégés et doivent subsister dans leur vocation naturelle et paysagère. Les dispositions de l'article 54, alinéa 2, demeurent réservées.
 
 <sup>2</sup> Il est notamment interdit d’en réduire la surface, d’opérer des coupes rases de même que d’y effectuer des travaux de terrassement et d’y déposer des matériaux de tout genre.
 
@@ -417,21 +411,21 @@ marécageuses et le développement de la flore et de la faune indigènes et des 
 
 #### c) Prairies et pâturages secs
 
-##### Art. 43 Les prairies et pâturages secs doivent être exploités de manière <a id="art-43"></a>
+##### Art. 43 <a id="art-43"></a>
 
-extensive afin de garantir la pérennité des espèces végétales particulières et des espèces animales rares ou menacées de ces milieux.
+Les prairies et pâturages secs doivent être exploités de manière extensive afin de garantir la pérennité des espèces végétales particulières et des espèces animales rares ou menacées de ces milieux.
 
 #### d) Sites de reproduction des batraciens
 
-##### Art. 44 Les sites de reproduction des batraciens ainsi que les couloirs de <a id="art-44"></a>
+##### Art. 44 <a id="art-44"></a>
 
-migration doivent être conservés intacts, au besoin reconstitués.
+Les sites de reproduction des batraciens ainsi que les couloirs de migration doivent être conservés intacts, au besoin reconstitués.
 
 #### e) Délimitation des biotopes, zones-tampon, régénération
 
-##### Art. 45 L’Etat, respectivement les communes dans le cadre de leur plan <a id="art-45"></a>
+##### Art. 45 <a id="art-45"></a>
 
-d'aménagement local, délimitent des zones-tampon suffisantes du point de vue écologique, fixent les limites précises des objets et règlent le mode d’utilisation du sol ainsi que les mesures de régénération à prendre, après avoir pris l’avis des propriétaires fonciers et des exploitants concernés.
+L’Etat, respectivement les communes dans le cadre de leur plan d'aménagement local, délimitent des zones-tampon suffisantes du point de vue écologique, fixent les limites précises des objets et règlent le mode d’utilisation du sol ainsi que les mesures de régénération à prendre, après avoir pris l’avis des propriétaires fonciers et des exploitants concernés.
 
 ### 7. Géotopes
 
@@ -449,19 +443,17 @@ d'aménagement local, délimitent des zones-tampon suffisantes du point de vue �
 
 #### b) Paysages bocagers
 
-##### Art. 48 <sup>1</sup> Les ensembles bocagers présentant une grande valeur écologique <a id="art-48"></a>
+##### Art. 48 <a id="art-48"></a>
 
-et paysagère sont placés sous la protection de l'Etat et doivent, dans la mesure du possible, être conservés intacts voire revalorisés. Il est notamment interdit d'y aménager des infrastructures de grande envergure, d'y procéder à des opérations mécaniques pouvant entraîner une modification de la structure des sols et de porter atteinte aux éléments naturels, notamment aux haies, bosquets et arbres isolés.
+<sup>1</sup> Les ensembles bocagers présentant une grande valeur écologique et paysagère sont placés sous la protection de l'Etat et doivent, dans la mesure du possible, être conservés intacts voire revalorisés. Il est notamment interdit d'y aménager des infrastructures de grande envergure, d'y procéder à des opérations mécaniques pouvant entraîner une modification de la structure des sols et de porter atteinte aux éléments naturels, notamment aux haies, bosquets et arbres isolés.
 
 <sup>2</sup> Le Gouvernement établit un inventaire des paysages bocagers et le met régulièrement à jour.
-
-<sup>1</sup> Les mesures de protection des sites marécageux d’une beauté
 
 #### c) Sites marécageux
 
 ##### Art. 49 <a id="art-49"></a>
 
-particulière et d’importance nationale incombent à l’Etat.
+<sup>1</sup> Les mesures de protection des sites marécageux d’une beauté particulière et d’importance nationale incombent à l’Etat.
 
 <sup>2</sup> L’Etat fixe les limites précises des objets et règle le mode d’utilisation du sol ainsi que les mesures de régénération à prendre, après avoir pris l’avis des propriétaires fonciers et des exploitants concernés.
 
@@ -481,9 +473,9 @@ Les vergers d'arbres à haute tige traditionnels et typiques du paysage jurassie
 
 ### 9. Modifications du sol
 
-#### Art. 52 <sup>1</sup> <a id="art-52"></a>
+#### Art. 52 <a id="art-52"></a>
 
-Les opérations mécaniques ayant pour effet le broyage et le mélange des éléments constitutifs du sol, soit la terre, la matière végétale et la matière minérale, sont interdites à l'intérieur des périmètres suivants :
+<sup>1</sup> Les opérations mécaniques ayant pour effet le broyage et le mélange des éléments constitutifs du sol, soit la terre, la matière végétale et la matière minérale, sont interdites à l'intérieur des périmètres suivants :
 
 - a) les pâturages boisés;
 - b) les pâturages situés en zone d'estivage;
@@ -518,9 +510,9 @@ L’Etat soutient la création de parcs naturels régionaux.
 
 ### Qualité et réseaux écologiques
 
-#### Art. 55 <sup>1</sup> Dans les régions où l’exploitation du sol est intensive, l’Etat veille à <a id="art-55"></a>
+#### Art. 55 <a id="art-55"></a>
 
-la compensation écologique sous forme de plantations ou par la création de nouveaux biotopes favorisant la diversité biologique.
+<sup>1</sup> Dans les régions où l’exploitation du sol est intensive, l’Etat veille à la compensation écologique sous forme de plantations ou par la création de nouveaux biotopes favorisant la diversité biologique.
 
 <sup>2</sup> L’Etat veille à la promotion de la qualité et à la création de réseaux écologiques au sens de l’ordonnance fédérale sur la qualité écologique[^art_55-1].
 
@@ -552,13 +544,11 @@ L’Etat veille à la signalisation des réserves naturelles qu'il a créées et
 
 ### Information
 
-#### Art. 59 L'Etat veille, en collaboration avec les organisations concernées, à <a id="art-59"></a>
+#### Art. 59 <a id="art-59"></a>
 
-l’information de la population sur la nécessité de protection du patrimoine naturel et paysager jurassien. Une attention particulière est portée à l’information des jeunes.
+L'Etat veille, en collaboration avec les organisations concernées, à l’information de la population sur la nécessité de protection du patrimoine naturel et paysager jurassien. Une attention particulière est portée à l’information des jeunes.
 
 ### Recherche
-
-### Aides financières Art. 61
 
 #### Art. 60 L'Etat encourage les études portant sur la protection de la nature et <a id="art-60"></a>
 
@@ -566,17 +556,15 @@ du paysage et la biodiversité ainsi que le suivi scientifique des espèces ou o
 
 ## Chapitre VI : Subventions
 
-<sup>1</sup> L’Etat peut octroyer des aides financières aux communes, aux organisations privées ainsi qu’aux institutions qui déploient des activités ou entreprennent des actions concrètes dans le domaine de la protection de la nature et du paysage.
+Aides financières Art. 61  <sup>1</sup> L’Etat peut octroyer des aides financières aux communes, aux organisations privées ainsi qu’aux institutions qui déploient des activités ou entreprennent des actions concrètes dans le domaine de la protection de la nature et du paysage.
 
 <sup>2</sup> Il peut de même octroyer, dans des cas particulièrement justifiés, des aides financières à des particuliers.
-
-<sup>1</sup> L’entretien des biotopes protégés ou dignes de protection est, si
 
 ### Indemnités
 
 #### Art. 62 <a id="art-62"></a>
 
-possible, assuré sur la base d’accords conclus avec les propriétaires fonciers ou les exploitants et par l’adaptation des modes d’exploitation.
+<sup>1</sup> L’entretien des biotopes protégés ou dignes de protection est, si possible, assuré sur la base d’accords conclus avec les propriétaires fonciers ou les exploitants et par l’adaptation des modes d’exploitation.
 
 <sup>2</sup> Les propriétaires fonciers ou les exploitants qui, par souci de garantir la protection visée, limitent leur exploitation actuelle, assurent une prestation sans avantage lucratif correspondant ou qui y sont tenus en vertu des dispositions de la présente loi, ont droit à une juste indemnité.
 
@@ -588,13 +576,11 @@ modalités d'octroi des aides financières et des indemnités.
 
 ## Chapitre VII : Police
 
-<sup>1</sup> La surveillance de la protection de la nature et du paysage est
-
 ### Organes de surveillance
 
 #### Art. 64 <a id="art-64"></a>
 
-exercée par :
+<sup>1</sup> La surveillance de la protection de la nature et du paysage est exercée par :
 
 - a)  les gardes cantonaux rattachés à l’Office de l’environnement;
 - b) le personnel  de l’Office de l’environnement affecté à la surveillance environnementale;
@@ -607,15 +593,15 @@ exercée par :
 
 ### Devoirs et compétences
 
-#### Art. 65 Les personnes désignées à l'article 64, alinéa 1, ont qualité d'agents <a id="art-65"></a>
+#### Art. 65 <a id="art-65"></a>
 
-de police judiciaire au sens des dispositions de procédure pénale lorsqu'elles agissent dans le cadre de la législation sur la protection de la nature et du paysage.
+Les personnes désignées à l'article 64, alinéa 1, ont qualité d'agents de police judiciaire au sens des dispositions de procédure pénale lorsqu'elles agissent dans le cadre de la législation sur la protection de la nature et du paysage.
 
 ### Reconstitution et remplacement adéquat
 
-#### Art. 66 <sup>1</sup> Lorsqu’il est impossible d’éviter des atteintes aux objets protégés ou <a id="art-66"></a>
+#### Art. 66 <a id="art-66"></a>
 
-dignes de protection, l’auteur de l’atteinte doit veiller à prendre des mesures particulières pour en assurer la reconstitution ou, à défaut, le remplacement adéquat.
+<sup>1</sup> Lorsqu’il est impossible d’éviter des atteintes aux objets protégés ou dignes de protection, l’auteur de l’atteinte doit veiller à prendre des mesures particulières pour en assurer la reconstitution ou, à défaut, le remplacement adéquat.
 
 <sup>2</sup> L’Office de l'environnement détermine les mesures et fixe un délai raisonnable pour leur exécution.
 
@@ -623,9 +609,9 @@ dignes de protection, l’auteur de l’atteinte doit veiller à prendre des mes
 
 ### Rétablissement de l’état conforme à la loi
 
-#### Art. 67 <sup>1</sup> Quiconque porte atteinte de manière illicite à un objet protégé est <a id="art-67"></a>
+#### Art. 67 <a id="art-67"></a>
 
-tenu de procéder au rétablissement de l’état initial.
+<sup>1</sup> Quiconque porte atteinte de manière illicite à un objet protégé est tenu de procéder au rétablissement de l’état initial.
 
 <sup>2</sup> Lorsque le rétablissement conforme est impossible, l’autorité compétente ordonne une compensation équitable en nature ou perçoit une contribution correspondant à la valeur de remplacement. Le produit des contributions de remplacement est destiné au financement des mesures de compensation. Le Gouvernement en règle, par voie d'ordonnance, les modalités d'application.
 
@@ -633,9 +619,9 @@ tenu de procéder au rétablissement de l’état initial.
 
 ### Autorités communales
 
-#### Art. 68 Lorsqu’une commune néglige les tâches qui lui sont confiées par la <a id="art-68"></a>
+#### Art. 68 <a id="art-68"></a>
 
-présente loi, le Département lui impartit un délai convenable pour qu’elle prenne les mesures nécessaires, sous commination d’exécution par substitution.
+Lorsqu’une commune néglige les tâches qui lui sont confiées par la présente loi, le Département lui impartit un délai convenable pour qu’elle prenne les mesures nécessaires, sous commination d’exécution par substitution.
 
 ## Chapitre VIII : Voies de droit
 
@@ -651,10 +637,11 @@ Sauf dispositions contraires, les décisions prises en application de la présen
 
 ### Contraventions
 
-#### Art. 70 <sup>1</sup> Est puni de l’amende jusqu’à 20 000 francs celui qui : <a id="art-70"></a>
+#### Art. 70 <a id="art-70"></a>
 
-a) endommage ou détruit un objet protégé;
+<sup>1</sup> Est puni de l’amende jusqu’à 20 000 francs celui qui :
 
+- a) endommage ou détruit un objet protégé;
 - b) contrevient à une interdiction ou à une mesure ordonnée en vertu de la présente loi ou de ses dispositions d'exécution;
 - c) agit sans être au bénéfice des autorisations exigées par la présente loi ou par ses dispositions d'exécution.
 
@@ -667,9 +654,9 @@ a) endommage ou détruit un objet protégé;
 
 ### Communication
 
-#### Art. 71 Les jugements et ordonnances exécutoires des autorités pénales <a id="art-71"></a>
+#### Art. 71 <a id="art-71"></a>
 
-sont communiqués dans les dix jours à l’Office de l'environnement.
+Les jugements et ordonnances exécutoires des autorités pénales sont communiqués dans les dix jours à l’Office de l'environnement.
 
 ## Chapitre X : Dispositions finales
 
@@ -681,11 +668,15 @@ Le Gouvernement édicte les dispositions d'exécution de la présente loi par vo
 
 ### Référendum
 
-#### Art. 73 La présente loi est soumise au référendum facultatif. <a id="art-73"></a>
+#### Art. 73 <a id="art-73"></a>
+
+La présente loi est soumise au référendum facultatif.
 
 ### Entrée en vigueur
 
-#### Art. 74 Le Gouvernement fixe l'entrée en vigueur[^art_74-1] de la présente loi. <a id="art-74"></a>
+#### Art. 74 <a id="art-74"></a>
+
+Le Gouvernement fixe l'entrée en vigueur[^art_74-1] de la présente loi.
 
 Delémont, le 16 juin 2010
 
