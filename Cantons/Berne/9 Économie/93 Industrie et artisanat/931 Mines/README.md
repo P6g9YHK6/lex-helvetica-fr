@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [931.1](931.1%20Loi%20sur%20la%20r%C3%A9gale%20des%20mines%20%28LR%C3%A9Mi%29.md) | Loi sur la régale des mines | LRéMi | 2004-03-01 | 2009-01-01 |
+| [931.1](931.1%20Loi%20sur%20la%20r%C3%A9gale%20des%20mines%20%28LR%C3%A9Mi%29.md) | Loi sur la régale des mines | LRéMi | 2004-03-01 | 2016-02-08 ([BE 16-017](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2815/pdf_file)) |
 | [931.11](931.11%20Ordonnance%20concernant%20la%20commission%20cantonale%20des%20mines.md) | Ordonnance concernant la commission cantonale des mines |  | 1993-01-01 | 1993-01-01 |
