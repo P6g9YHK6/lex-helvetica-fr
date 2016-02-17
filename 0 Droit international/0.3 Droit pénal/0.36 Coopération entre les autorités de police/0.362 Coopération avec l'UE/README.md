@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
+![Actes: 73](https://img.shields.io/badge/Actes-73-A3261F)
 
 ## Actes
 
@@ -80,3 +80,4 @@
 | [0.362.380.063](0.362.380.063%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Echange de notes du 21 novembre 2013 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 1051/2013 modifiant le code frontières Schengen afin d'établir des règles communes relatives à la réintroduction temporaire du contrôle aux frontières intérieures (Développement de l'acquis de Schengen) |  | 2015-02-17 | 2015-02-17 ([RO 2015 685](https://fedlex.data.admin.ch/eli/oc/2015/114)) |
 | [0.362.380.064](0.362.380.064%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Echange de notes du 11 décembre 2013 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 1052/2013 portant création du système européen de surveillance des frontières (Eurosur) (Développement de l'acquis de Schengen) |  | 2015-07-23 | 2015-07-23 ([RO 2015 2639](https://fedlex.data.admin.ch/eli/oc/2015/499)) |
 | [0.362.380.065](0.362.380.065%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 18 février 2016 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2016/93 abrogeant certains actes de l'acquis de Schengen (Développement de l'acquis de Schengen) |  | 2016-02-18 | 2016-02-18 ([RO 2016 731](https://fedlex.data.admin.ch/eli/oc/2016/138)) |
+| [0.362.380.066](0.362.380.066%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 18 février 2016 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2016/94 abrogeant certains actes de l'acquis de Schengen dans le domaine de la coopération policière et de la coopération judiciaire en matière pénale (Développement de l'acquis de Schengen) |  | 2016-02-18 | 2016-02-18 ([RO 2016 733](https://fedlex.data.admin.ch/eli/oc/2016/139)) |
