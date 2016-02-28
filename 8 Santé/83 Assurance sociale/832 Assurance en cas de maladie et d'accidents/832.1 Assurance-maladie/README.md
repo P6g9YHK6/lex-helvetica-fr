@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
+![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
 
 ## Actes
 
@@ -25,6 +25,7 @@
 | [832.107.22](832.107.22%20Ordonnance%20de%20l%27OFSP%20sur%20le%20montant%20du%20suppl%C3%A9ment%20de%20prime%20annuel%20pour%202015%20%282014%29.md) | Ordonnance de l'OFSP du 12 septembre 2014 sur le montant du supplément de prime annuel pour 2015 |  | 2015-01-01 | 2015-01-01 ([RO 2014 3187](https://fedlex.data.admin.ch/eli/oc/2014/539)) |
 | [832.107.22](832.107.22%20Ordonnance%20de%20l%27OFSP%20sur%20le%20montant%20du%20suppl%C3%A9ment%20de%20prime%20pour%202016.md) | Ordonnance de l'OFSP du 25 août 2015 sur le montant du supplément de prime pour 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 2951](https://fedlex.data.admin.ch/eli/oc/2015/559)) |
 | [832.107.23](832.107.23%20Ordonnance%20de%20l%27OFSP%20sur%20le%20montant%20de%20la%20diminution%20de%20prime%20annuelle%20pour%202015.md) | Ordonnance de l'OFSP du 26 février 2015 sur le montant de la diminution de prime annuelle pour 2015 |  | 2015-02-26 | 2015-02-26 ([RO 2015 719](https://fedlex.data.admin.ch/eli/oc/2015/121)) |
+| [832.107.23](832.107.23%20Ordonnance%20de%20l%27OFSP%20sur%20le%20montant%20de%20la%20diminution%20de%20prime%20pour%202016.md) | Ordonnance de l'OFSP du 18 février 2016 sur le montant de la diminution de prime pour 2016 |  | 2016-02-29 | 2016-02-29 ([RO 2016 607](https://fedlex.data.admin.ch/eli/oc/2016/113)) |
 | [832.107.24](832.107.24%20Ordonnance%20de%20l%27OFSP%20sur%20le%20montant%20du%20remboursement%20de%20primes%20annuel%20pour%202015.md) | Ordonnance de l'OFSP du 26 février 2015 sur le montant du remboursement de primes annuel pour 2015 |  | 2015-02-26 | 2015-02-26 ([RO 2015 721](https://fedlex.data.admin.ch/eli/oc/2015/122)) |
 | [832.112.1](832.112.1%20Ordonnance%20sur%20la%20compensation%20des%20risques%20dans%20l%27assurance-maladie%20%28OCoR%29%20%281995%29.md) | Ordonnance du 12 avril 1995 sur la compensation des risques dans l'assurance-maladie (OCoR) | OCoR | 1996-01-01 | 2015-01-01 ([RO 2014 3481](https://fedlex.data.admin.ch/eli/oc/2014/606)) |
 | [832.112.31](832.112.31%20Ordonnance%20du%20DFI%20sur%20les%20prestations%20dans%20l%27assurance%20obligatoire%20des%20soins%20en%20cas%20de%20maladie%E2%80%A6.md) | Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS) | OPAS | 1996-01-01 | 2016-01-01 ([RO 2015 5125](https://fedlex.data.admin.ch/eli/oc/2015/837)) |
