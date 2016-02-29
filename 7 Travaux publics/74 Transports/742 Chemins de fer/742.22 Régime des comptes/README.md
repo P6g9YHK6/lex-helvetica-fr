@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [742.221](742.221%20Ordonnance%20du%20DETEC%20sur%20la%20comptabilit%C3%A9%20des%20entreprises%20concessionnaires%20%28OCEC%29.md) | Ordonnance du DETEC du 18 janvier 2011 sur la comptabilité des entreprises concessionnaires (OCEC) | OCEC | 2011-01-01 | 2011-01-01 ([RO 2011 351](https://fedlex.data.admin.ch/eli/oc/2011/58)) |
+| [742.221](742.221%20Ordonnance%20du%20DETEC%20sur%20la%20comptabilit%C3%A9%20des%20entreprises%20concessionnaires%20%28OCEC%29.md) | Ordonnance du DETEC du 18 janvier 2011 sur la comptabilité des entreprises concessionnaires (OCEC) | OCEC | 2011-01-01 | 2016-03-01 ([RO 2016 597](https://fedlex.data.admin.ch/eli/oc/2016/111)) |
