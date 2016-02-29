@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -24,3 +24,4 @@
 | [211.612](211.612%20Ordonnance%20sur%20la%20tenue%20du%20registre%20foncier%20informatis%C3%A9.md) | Ordonnance sur la tenue du registre foncier informatisé |  | 2013-02-01 | 2014-06-27 |
 | [211.613](211.613%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20par%20%C3%A9tages.md) | Arrêté relatif à la propriété par étages |  | 1966-11-01 | 1966-11-01 |
 | [211.620](211.620%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20vigueur%20du%20registre%20foncier%20dans%20la%20commune%20de%20Bister%2C%20lot%201%20%283R%29%E2%80%A6.md) | Arrêté concernant la mise en vigueur du registre foncier dans la commune de Bister, lot 1 (3R) et lot 2 (SAU), plans 1-9 de la mensuration officielle |  | 2014-06-01 | 2014-06-01 |
+| [211.621](211.621%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20vigueur%20du%20registre%20foncier%20dans%20la%20commune%20de%20Eggerberg%2C%20lots%201%20%285R%29%20%E2%80%A6.md) | Arrêté concernant la mise en vigueur du registre foncier dans la commune de Eggerberg, lots 1 (5R) - 2 - 3 - 4, plans 1-21 de la mensuration officielle, sauf la parcelle no. 309 fol. 3 |  | 2016-03-01 | 2016-03-01 |
