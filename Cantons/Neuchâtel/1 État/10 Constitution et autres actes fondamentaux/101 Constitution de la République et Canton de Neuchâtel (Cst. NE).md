@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2014-11-30"
+version_date: "2016-03-01"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -25,6 +25,8 @@ se donne la Constitution qui suit:
 ## Titre premier
 
 ### Dispositions générales
+
+#### 1er mars 2016
 
 #### La République et Canton de Neuchâtel
 
@@ -96,6 +98,18 @@ La langue officielle du canton est le français.
 
 [^art_5a-1]: Introduit par D accepté en votation populaire du 18 mai 2014 (approbation du contre-projet l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!"); promulgué le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014  
 
+#### Transports
+
+##### Art. 5b[^art_5b-1] <a id="art-5b"></a>
+
+<sup>1</sup> L'entretien et le développement des infrastructures de transports sont dictés par une politique globale de mobilité planifiée sur le long terme.
+
+<sup>2</sup> Celle-ci favorise la complémentarité des modes de transports, la desserte de toutes les régions du canton ainsi que les connexions vers l'extérieur.
+
+<sup>3</sup> La loi définit les modalités de mise en œuvre de la politique globale de mobilité.
+
+[^art_5b-1]: Introduit par D accepté en votation populaire du 28 février 2016; promulgué le 25 avril 2016 (FO 2016 N° 29) avec effet au rétroactif au 1er mars 2016 
+
 #### Responsabilité des collectivités publiques
 
 ##### Art. 6 <a id="art-6"></a>
@@ -150,7 +164,7 @@ La langue officielle du canton est le français.
 
 <sup>3</sup> Les autorités ne peuvent traiter des données personnelles que s'il existe une base légale et pour autant que ces données soient nécessaires à l'accomplissement de leurs tâches. Elles s'assurent que ces données sont protégées contre un emploi abusif.
 
-#### Droit au mariage, autres formes de vie en commun
+#### Droit au mariage, autres formes de
 
 ##### Art. 12 <a id="art-12"></a>
 
@@ -236,8 +250,6 @@ La liberté de l'enseignement et la liberté de la recherche scientifique sont g
 
 La liberté de l'expression artistique est garantie.
 
-#### Liberté de la langue
-
 ##### Art. 24 <a id="art-24"></a>
 
 La liberté de la langue est garantie.
@@ -249,6 +261,8 @@ La liberté de la langue est garantie.
 <sup>1</sup> La propriété est garantie.
 
 <sup>2</sup> En cas d'expropriation ou de restriction de la propriété équivalant à une expropriation, une pleine indemnité est due.
+
+#### Liberté économique
 
 ##### Art. 26 <a id="art-26"></a>
 
@@ -349,7 +363,7 @@ L'Etat institue un salaire minimum cantonal dans tous les domaines d'activité �
 
 [^art_34a-1]: Introduit par D accepté en votation populaire le 27 novembre 2011, promulgué le 18 janvier 2012 (FO 2011 N° 27) avec effet rétroactif au 1er janvier 2012  
 
-##### Réalisation de l'égalité entre les
+##### Réalisation de l'égalité entre les femmes et les hommes
 
 ###### Art. 35 <a id="art-35"></a>
 
@@ -1077,9 +1091,7 @@ Sont abrogés:
 
 <sup>1</sup> La présente Constitution est soumise au vote du peuple.
 
-<sup>2</sup> Le Grand Conseil fixe la date de son entrée en vigueur.
-
-Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les 23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre 2001.
+<sup>2</sup> Le Grand Conseil fixe la date de son entrée en vigueur. Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les 23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre 2001.
 
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en vigueur est fixée au 1<sup>er</sup> janvier 2002.
 
@@ -1088,6 +1100,18 @@ Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en vi
 L'élection de la députation du canton au Conseil des Etats suisse selon le système de la représentation proportionnelle a lieu en même temps que la prochaine élection au Conseil national suisse.
 
 [^disposition_transitoire_à_la_modificatio-1]: Introduit par D accepté en votation populaire le 26 septembre 2010, promulgué le 20 avril 2011 (FO 2010 N° 5) avec effet au 1er mai 2011 
+
+### Dispositions transitoires à la modification du 3 décembre 2015[^dispositions_transitoires_à_la_modificat-1]
+
+<sup>1</sup> Afin d'entreprendre sans délai la réalisation d'une liaison ferroviaire directe entre Neuchâtel et La Chaux-de-Fonds dans le cadre global du projet de RER neuchâtelois, en cas de décision favorable de la Confédération sur la prise en charge financière de cette infrastructure, l'Etat de Neuchâtel ou une société de financement mandatée par ses soins est autorisé à contracter un emprunt et à en assumer la charge d'intérêts passifs.
+
+<sup>2</sup> La loi définit les modalités de financement et les échéances s'y rapportant.
+
+<sup>3</sup> Les présentes dispositions transitoires sont applicables jusqu'à l'achèvement du paiement des intérêts passifs liés à la réalisation de la ligne directe.
+
+<sup>4</sup> Le Grand Conseil constate l'avènement de ce moment par décret, dont la promulgation entraîne l'abrogation de la présente disposition transitoire.
+
+[^dispositions_transitoires_à_la_modificat-1]: Introduit par D accepté en votation populaire du 28 février 2016; promulgué le 25 avril 2016 (FO 2016 N° 29) avec effet au rétroactif au 1er mars 2016 
 
 ### TABLE DES MATIERES
 
