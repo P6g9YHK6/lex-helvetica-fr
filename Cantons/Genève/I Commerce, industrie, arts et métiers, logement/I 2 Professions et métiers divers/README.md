@@ -31,4 +31,4 @@
 | [I 2 46](I%202%2046%20Loi%20sur%20les%20traducteurs-jur%C3%A9s%20%28LTJ%29.md) | Loi sur les traducteurs-jurés | LTJ | 2013-08-31 | 2013-08-31 |
 | [I 2 46.01](I%202%2046.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20traducteurs-jur%C3%A9s%20%28RTJ%29.md) | Règlement d’application de la loi sur les traducteurs-jurés | RTJ | 2013-08-31 | 2014-05-15 |
 | [I 2 49](I%202%2049%20Loi%20sur%20la%20prostitution%20%28LProst%29.md) | Loi sur la prostitution | LProst | 2010-05-01 | 2014-05-15 |
-| [I 2 49.01](I%202%2049.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20prostitution%20%28RProst%29.md) | Règlement d'exécution de la loi sur la prostitution | RProst | 2010-05-01 | 2014-05-15 |
+| [I 2 49.01](I%202%2049.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20prostitution%20%28RProst%29.md) | Règlement d'exécution de la loi sur la prostitution | RProst | 2010-05-01 | 2016-03-02 |
