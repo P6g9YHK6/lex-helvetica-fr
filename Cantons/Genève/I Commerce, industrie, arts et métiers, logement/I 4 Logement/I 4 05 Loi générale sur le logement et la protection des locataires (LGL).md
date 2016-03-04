@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2015-03-21"
+version_date: "2016-03-05"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -167,11 +167,11 @@ La gestion de la Fondation est placée sous la surveillance du Conseil d’Etat,
 - 3. Fondation HBM Jean Dutoit;
 - 4. Fondation HBM Emile Dupont,
 
-qui ont pour but principal la construction, l’acquisition et l’exploitation d’immeubles et de logements destinés aux personnes à revenus modestes. 2 La Fondation René et Kate Block, créée par la loi concernant la Fondation René et Kate Block, du 9 octobre 1969, est assimilée aux fondations immobilières figurant à l'alinéa 1 du présent article.(31) 3 Chaque fondation présente un rapport d’activités annuel au Conseil d’Etat.
+qui ont pour but principal la construction, l’acquisition et l’exploitation d’immeubles et de logements destinés aux personnes à revenus modestes. 2 La Fondation René et Kate Block, créée par la loi concernant la Fondation René et Kate Block, du 9 octobre 1969, est assimilée aux fondations immobilières figurant à l'alinéa 1 du présent article.(31) 3 Chaque fondation présente un rapport d’activité annuel au Conseil d’Etat.
 
 ##### Art. 14B(28) Fortune <a id="art-14b"></a>
 
-1 La fortune des fondations immobilières est constituée par des dotations de l’Etat ou des communes.(35) 2 La dotation peut consister dans l’octroi de crédits ou dans la donation d’immeubles. 3 Les biens immobiliers propriété des fondations immobilières ne peuvent être cédés que conformément à l’article 98 de la constitution de la République et canton de Genève, du 14 octobre 2012.(43)
+1 La fortune des fondations immobilières est constituée par des dotations de l’Etat ou des communes.(35) 2 La dotation peut consister dans l’octroi de crédits ou dans la donation d’immeubles. 3 Les biens immobiliers propriété des fondations immobilières ne peuvent être cédés que conformément à l’article 98 de la constitution de la République et canton de Genève, du 14 octobre 2012.(44)
 
 ##### Art. 14C(28) Ressources <a id="art-14c"></a>
 
@@ -266,10 +266,16 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 
 #### Art. 17 Taux <a id="art-17"></a>
 
-1 Pour les logements des catégories 1, 2 et 4, le Conseil d’Etat peut, si les conditions du marché des capitaux l’exigent, se porter caution simple de prêts hypothécaires, pour autant qu’ils soient primés par des prêts de rang préférable atteignant au moins 60% de la valeur de l’immeuble, à dire d’expert.(25) 2 Les prêts ainsi garantis par l’Etat ne peuvent, ajoutés à ceux qui les priment, excéder au total 80% de la valeur de l’immeuble. 3 Cette proportion peut atteindre :
+1 Le Conseil d’Etat peut, si les conditions du marché des capitaux l’exigent, se porter caution simple de prêts hypothécaires, pour autant qu’ils soient primés par des prêts de rang préférable atteignant au moins 60% de la valeur de l’immeuble, à dire d’expert, dans les cas suivants :
 
-- a) 95% lorsque le propriétaire est une association ou une fondation ne poursuivant pas de but lucratif, ou encore une coopérative d’habitation dont les membres représentent au moins ⅔ de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement;(25)
+- a) les logements des catégories 1, 2 et 4;
+- b) les logements détenus par des coopératives d’habitation remplissant les conditions de l’article 13B, dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement.(45)
+
+2 Les prêts ainsi garantis par l’Etat ne peuvent, ajoutés à ceux qui les priment, excéder au total 80% de la valeur de l’immeuble. 3 Cette proportion peut atteindre :
+
+- a) 95% pour les logements des catégories 1, 2 et 4 détenus par une association ou une fondation ne poursuivant pas de but lucratif, ou encore une coopérative d’habitation dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement;(45)
 - b) 100% lorsque l’immeuble est édifié par une corporation de droit public ou par des personnes morales dépendant d’une telle corporation.
+- c) 90% pour les logements à loyers libres détenus par une coopérative d’habitation dont les membres représentent au moins deux tiers de l’ensemble des titulaires d’appartements et dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement.(45)
 
 #### Art. 18 Durée <a id="art-18"></a>
 
@@ -289,9 +295,9 @@ La durée des engagements de l’Etat, au titre du cautionnement, ne peut excéd
 
 - a) une corporation ou un établissement de droit public, ou une personne morale dépendant d’une telle institution;
 - b) une association ou une fondation ne poursuivant pas de but lucratif;
-- c) une société coopérative d’habitation dont les membres représentent au moins 2/3 de l’ensemble des titulaires d’appartements, dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement, et qui ne distribuent pas de dividende aux coopérateurs.
+- c) une société coopérative d’habitation dont les membres représentent au moins 2/<sup>3</sup> de l’ensemble des titulaires d’appartements, dont les fonds propres n’ont pas un rendement
 
-2 Ces prêts ne peuvent dépasser 15% ni, ajoutés aux prêts hypothécaires de rang préférable, excéder au total 95% de la valeur de gage de l’immeuble, à dire d’expert. Ils doivent être remboursés à partir de la 10e année d’exploitation de l’immeuble, en 15 ans au maximum.
+supérieur à 5%, après amortissement, et qui ne distribuent pas de dividende aux coopérateurs. 2 Ces prêts ne peuvent dépasser 15% ni, ajoutés aux prêts hypothécaires de rang préférable, excéder au total 95% de la valeur de gage de l’immeuble, à dire d’expert. Ils doivent être remboursés à partir de la 10e année d’exploitation de l’immeuble, en 15 ans au maximum.
 
 #### Art. 22 Droits d’enregistrement <a id="art-22"></a>
 
@@ -305,8 +311,13 @@ Les prêts de l’Etat en 2e et 3e rangs sont exempts de tous droits d’enregis
 
 1 Le Conseil d’Etat peut verser, à titre de subvention, des annuités dégressives conformément aux modalités suivantes :
 
-- a) pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette annuité est ensuite réduite de 1/9 tous les 2 ans, pour disparaître totalement dès la 21 e année; sur demande du propriétaire, l’annuité peut être réduite de 1/11, tous les 2 ans, pour disparaître totalement dès la 25e année. Sur demande du propriétaire, la subvention peut aussi atteindre pendant une première période de 4 ans 6% de 80% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/14 tous les 2 ans pour disparaître totalement dès la 31 e année;
-- b) dans les cas prévus à l’article 17, alinéa 3, le taux de la subvention peut être porté à 5,5% de 95% de la valeur de l’immeuble, à dire d’expert, pendant une première période de 4 ans. Dès la 5e année, la subvention est réduite à raison de 1/11 tous les 2 ans, pour disparaître totalement dès la 25 e année. Sur demande du propriétaire, la subvention peut atteindre pendant une première période de 4 ans 6% de 95% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/16 tous les 2 ans pour disparaître totalement dès la 35 e année;
+- a) pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette annuité est ensuite réduite de 1/<sup>9</sup> tous les 2 ans, pour disparaître totalement dès la 21 e année; sur demande du propriétaire, l’annuité peut être réduite de 1/<sup>11</sup>, tous les 2 ans,
+
+pour disparaître totalement dès la 25e année. Sur demande du propriétaire, la subvention peut aussi atteindre pendant une première période de 4 ans 6% de 80% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/<sup>14</sup> tous les 2 ans pour disparaître totalement dès la 31 e année;
+
+- b) dans les cas prévus à l’article 17, alinéa 3, le taux de la subvention peut être porté à 5,5% de 95% de la valeur de l’immeuble, à dire d’expert, pendant une première période de 4 ans. Dès la 5e année, la subvention est réduite à raison de 1/<sup>11</sup> tous les 2 ans, pour disparaître totalement dès la 25 e année.
+
+Sur demande du propriétaire, la subvention peut atteindre pendant une première période de 4 ans 6% de 95% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/<sup>16</sup> tous les 2 ans pour disparaître totalement dès la 35 e année;
 
 2 Le Conseil d’Etat peut, avec l’accord du propriétaire, prolonger au-delà des échéances prévues la subvention consentie, en vertu de l’alinéa 1, durant 5 ans, la dégressivité de la subvention étant modifiée en conséquence. 3 Dans la fixation du taux de la subvention, il peut être tenu compte des autres prestations éventuelles de l’Etat, telles que mise à disposition de terrains à des conditions favorables ou octroi de prêts à intérêt réduit ou sans intérêt.
 
@@ -316,7 +327,7 @@ Exceptions 1 Le Conseil d’Etat est autorisé à renoncer, totalement ou partie
 
 #### Art. 23B(25) Catégories d’immeubles <a id="art-23b"></a>
 
-1 Le Conseil d’Etat autorise, pour les immeubles de la catégorie 4, une subvention personnalisée au logement aux locataires respectant les conditions fixées à l’article 30 , pour une durée ne pouvant excéder 25 ans, à compter de la mise en exploitation de l’immeuble. 2 Cette subvention personnalisée s’élève au maximum à 1 800 F la pièce par an, pendant une période de 20 ans à compter de la mise en exploitation de l’immeuble. Ce montant maximum est ensuite réduit chaque année de 100 F par pièce, de la 21e à la 25e année. Dès la 26 e année, la subvention personnalisée est supprimée. 3 Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu. 4 Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité est exclu. (33)
+1 Le Conseil d’Etat autorise, pour les immeubles de la catégorie 4, une subvention personnalisée au logement aux locataires respectant les conditions fixées à l’article 30 , pour une durée ne pouvant excéder 25 ans, à compter de la mise en exploitation de l’immeuble. 2 Cette subvention personnalisée s’élève au maximum à 1 700 F la pièce par an, pendant une période de 20 ans à compter de la mise en exploitation de l’immeuble. Ce montant maximum est ensuite réduit chaque année de 100 F par pièce, de la 21e à la 25e année. Dès la 26 e année, la subvention personnalisée est supprimée.(43) 3 Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu. 4 Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité est exclu. (33)
 
 #### § 2 Régime fiscal(25) <a id="art-2-3"></a>
 
@@ -375,13 +386,13 @@ Les plans techniques et financiers, notamment les normes applicables à l’éta
 
 Principe 1 Les logements visés à l’article 16, catégories 1 et 2, sont destinés aux personnes dont le revenu, à la conclusion du bail, n’excède pas le barème d’entrée et dont le revenu, en cours de bail, n’excède pas le barème de sortie. Dans les immeubles de catégorie 4, les 60% au moins des logements sont destinés, lors de la première location, à des locataires pouvant bénéficier d’une subvention personnalisée au sens de l’article 30A; en cas de relocation, la priorité doit être donnée à un locataire respectant les conditions fixées à l’article 30A, si les 60% au moins des logements ne sont plus occupés par des locataires bénéficiant d’une subvention personnalisée.(25) 2 Le barème d’entrée s’obtient en divisant le loyer effectif du logement (à l’exclusion des frais de chauffage et d’eau chaude et du loyer du garage) par le taux d’effort. Taux d’effort 3 Les taux d’effort sont les suivants :
 
-- a) pour l’occupation d’un logement d’une pièce de plus que le nombre de personnes 20%
-- b) pour une occupation supérieure à celle visée à la lettre a 18%
-- c) pour une occupation inférieure à celle visée à la lettre a 22%
-- d) en cas de sous-occupation au sens de l’article 31C 28%
-- e) lorsque le barème de sortie est atteint 28%(33)
+- a) pour l’occupation d’un logement d’une pièce de plus que le nombre de personnes 21%
+- b) pour une occupation supérieure à celle visée à la lettre a 19%
+- c) pour une occupation inférieure à celle visée à la lettre a 23%
+- d) en cas de sous-occupation au sens de l’article 31C 29%
+- e) lorsque le barème de sortie est atteint 29%(43)
 
-Accès au logement 4 Les logements situés dans les immeubles visés à l’article 16, catégories 1 et 2, doivent être impérativement offerts à des candidats locataires dont le revenu déterminant n’excède pas un certain pourcentage du barème d’entrée fixé par le règlement et situé entre 75% et 95% du dit barème.(25) 5 Le barème de sortie correspond au barème d’entrée multiplié par 1,75. (18)
+Accès au logement 4 Les logements situés dans les immeubles visés à l’article 16, catégories 1 et 2, doivent être impérativement offerts à des candidats locataires dont le revenu déterminant n’excède pas un certain pourcentage du barème d’entrée fixé par le règlement et situé entre 75% et 95% du dit barème.(25) Barème de sortie 5 Le barème de sortie correspond au barème d’entrée multiplié par 1,75. (18)
 
 #### Art. 30A(21) Subvention personnalisée au logement pour les immeubles HM <a id="art-30a"></a>
 
@@ -664,4 +675,8 @@ c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vig
 
 42\. n.t. : rectification selon 7C/1, B 2 05 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2) 15.05.2014 15.05.2014
 
-43\. n.t. : 14B/3 23.01.2015 21.03.2015
+43\. n.t. : 23B/2, 30/3 05.12.2014 01.04.2015
+
+44\. n.t. : 14B/3 23.01.2015 21.03.2015
+
+45\. n. : 17/3c; n.t. : 17/1, 17/3a 18.12.2015 05.03.2016
