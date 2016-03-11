@@ -4,7 +4,7 @@ nr: "F 1 30"
 title: "Loi sur les violences domestiques"
 short: "LVD"
 link: "https://www.lexfind.ch/fe/de/tol/31721"
-version_date: "2014-05-15"
+version_date: "2016-03-12"
 type: "Loi"
 in_force_since: "2005-11-22"
 source_format: "pdf"
@@ -46,9 +46,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 L’Etat favorise la collecte et la diffusion des connaissances et informations relatives aux violences domestiques. 2 Il veille à ce que la population soit sensibilisée à la problématique des violences domestiques et informée des ressources mises à disposition des personnes concernées. 3 Il veille au respect des règles de protection des données par l’ensemble des acteurs.
 
-#### Art. 6 Organisation <a id="art-6"></a>
+#### Art. 6(9) Organisation <a id="art-6"></a>
 
-1 Le Conseil d’Etat confie à un délégué aux violences domestiques qui lui est directement subordonné, le soin de remplir des tâches de coordination, d’évaluation et d’information. 2 Ce délégué est rattaché administrativement au département de la sécurité et de l’économie (8). 3 Il travaille en collaboration avec une commission consultative sur les violences domestiques, constituée par le Conseil d'Etat et composée de représentants des pouvoirs publics, dont des magistrats du pouvoir judiciaire, et de personnes expérimentées provenant de milieux privés.(4) 4 Le délégué et la commission consultative adressent annuellement un rapport unique d’activité au Conseil d’Etat. 5 Le délégué développe un concept d’intervention et de prévention, lequel, une fois adopté par le Conseil d’Etat, fait l’objet d’une mise en œuvre au plan cantonal.
+1 Le bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques (ci-après : bureau) est chargé de remplir des tâches de coordination, d’évaluation et d’information. 2 Le bureau travaille en collaboration avec une commission consultative sur les violences domestiques, constituée par le Conseil d’Etat et composée de représentants des pouvoirs publics, dont des magistrats du pouvoir judiciaire, et de personnes expérimentées provenant de milieux privés. 3 Le bureau et la commission consultative adressent annuellement un rapport unique d’activité au Conseil d’Etat. 4 Le bureau développe un concept d’intervention et de prévention, lequel, une fois adopté par le Conseil d’Etat, fait l’objet d’une mise en œuvre au plan cantonal.
 
 #### Art. 7 Mesures d’information par la police <a id="art-7"></a>
 
@@ -108,3 +108,4 @@ n.t. : 8, 9, 10
 | 6. n.t. : rectification selon 7C/1, B 2 05 (6/2) | 03.09.2012 | 03.09.2012 |
 | 7. n.t. : 9/5 | 11.10.2012 | 01.01.2013 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (6/2) | 15.05.2014 | 15.05.2014 |
+| 9. n.t. : 6 | 18.12.2015 | 12.03.2016 |
