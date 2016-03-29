@@ -4,7 +4,7 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2016-01-01"
+version_date: "2016-03-30"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -41,7 +41,7 @@ Il n’est procédé à des désignations complémentaires en raison de vacances
 
 ### Art. 4 Procédure de nomination <a id="art-4"></a>
 
-Autorités compétentes 1 Les autorités chargées de la nomination des membres sont celles mentionnées dans les lois ou les règlements qui instituent les commissions concernées; à défaut d’une telle indication, l’autorité compétente à ces fins est le Conseil d’Etat. Publicité 2 L’arrêté désignant les membres choisis est rendu public sous une forme appropriée, ainsi que la composition de la commission. 3 Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions en matière de nomination des membres de commissions ne sont pas sujettes à recours cantonal. 4 Le Conseil d’Etat fixe par voie réglementaire les détails de la procédure de nomination.
+Autorités compétentes 1 Les autorités chargées de la nomination des membres sont celles mentionnées dans les lois ou les règlements qui instituent les commissions concernées; à défaut d’une telle indication, l’autorité compétente à ces fins est le Conseil d’Etat. Publicité 2 L’arrêté désignant les membres choisis est rendu public sous une forme appropriée, ainsi que la composition de la commission. 3 Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions en matière de nomination des membres de commissions ne sont pas sujettes à recours cantonal. 4 Le Conseil d’Etat fixe par voie règlementaire les détails de la procédure de nomination.
 
 ## Chapitre II Composition des commissions
 
@@ -54,7 +54,8 @@ Autorités compétentes 1 Les autorités chargées de la nomination des membres 
 1 Les commissions entrant dans le champ d’application de la présente loi ne doivent pas comporter plus de 20 membres titulaires. 2 Font exception les commissions suivantes : (8)
 
 - a) le conseil interprofessionnel pour la formation, ainsi que les commissions de formation professionnelle, institués par la loi sur la formation professionnelle, du 15 juin 2007;
-- b) la commission consultative cantonale pour l’aménagement du territoire, instituée par la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. (8)
+- b) la commission consultative cantonale pour l’aménagement du territoire, instituée par la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987; (8)
+- c) la commission cantonale d'éthique de la recherche, instituée par la loi sur la santé, du 7 avril 2006. (10)
 
 ### Art. 7 Conditions de nomination <a id="art-7"></a>
 
@@ -178,3 +179,6 @@ Modifications :
 | 9. n. : 13A, 23/8, 23/9; | 15.10.2015 | 19.12.2015 |
 
 n.t. : 2/1, 2/2; a. : 6/2a, 6/2b (d. : 6/2c-d >> 6/2a-b)
+
+| 10. n. : 6/2c | 29.01.2016 | 30.03.2016 |
+|---|---|---|
