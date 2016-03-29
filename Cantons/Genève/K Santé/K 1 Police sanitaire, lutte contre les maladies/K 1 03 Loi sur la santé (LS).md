@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2014-05-10"
+version_date: "2016-03-30"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -329,30 +329,21 @@ L'autorité indépendante pour autoriser à titre exceptionnel le prélèvement 
 
 Le prélèvement d’organes, de tissus ou de cellules sur une personne décédée est autorisé à d’autres fins uniquement avec le consentement exprès du donneur ou de ses proches. Les proches ne peuvent s’opposer au prélèvement lorsque la personne décédée y a expressément consenti de son vivant.
 
-#### Art. 61 Recherche biomédicale avec des personnes – Principes <a id="art-61"></a>
+#### Art. 61(16) Recherche sur l'être humain – Principes <a id="art-61"></a>
 
-1 Toute recherche biomédicale impliquant des personnes doit être menée conformément aux règles des bonnes pratiques des essais cliniques et épidémiologiques, reconnues au niveau national, dont le but est de garantir la protection des sujets de recherche et d’assurer la qualité des résultats. 2 Une recherche biomédicale impliquant des personnes doit en particulier respecter les conditions suivantes :
+Toute recherche sur l'être humain doit être conduite en respect des dispositions de la loi fédérale relative à la recherche sur l'être humain, du 30 septembre 2011, et de ses ordonnances, le Conseil d'Etat fixant les modalités d'application de ladite loi.
 
-- a) l’investigateur responsable est titulaire d’un diplôme fédéral de médecin ou de médecin dentiste ou d’un diplôme équivalent et a l’autorisation de pratiquer la médecine ou la médecine dentaire;
-- b) les risques prévisibles pour les sujets de recherche ne sont pas disproportionnés par rapport aux bénéfices potentiels de la recherche;
-- c) toutes les mesures nécessaires ont été prises pour protéger la santé, le bien-être et les droits des sujets de recherche, le promoteur, l’investigateur et, le cas échéant, l’organisme de recherche ayant convenu dans l’intérêt des sujets des modalités visant à prévenir tout dommage dans le cadre de la recherche et veillé en particulier à garantir le suivi médical des sujets;
-- d) la protection des données relatives aux sujets de recherche est garantie;
-- e) les sujets de recherche ont donné leur consentement libre, exprès et éclairé, par écrit ou attesté par écrit, après avoir été informés notamment sur la nature et le but de la recherche, l’ensemble des contraintes, des actes et des analyses impliqués, l’existence éventuelle d’autres traitements que ceux qui sont prévus dans la recherche, les risques et les inconforts prévisibles, les bénéfices potentiels, leur droit à une compensation en cas de dommages imputables à la recherche, leur droit de retirer leur consentement à tout moment sans préjudice pour la poursuite des soins;
-- f) la recherche a obtenu l’avis favorable de la ou des commissions d’éthique de la recherche compétentes.
+#### Art. 62(16) Recherche sur l'être humain – Commission d'éthique <a id="art-62"></a>
 
-3 Toute recherche biomédicale qui n’est pas obligatoirement notifiée à une autorité nationale doit l’être à l’autorité cantonale compétente, selon la procédure fixée par le Conseil d’Etat. 4 Pour le surplus, les dispositions de la loi fédérale sur les produits thérapeutiques, du 15 décembre 2000, sont applicables à toute recherche biomédicale.
+1 Une commission cantonale d'éthique de la recherche est instituée (ci-après : la commission d'éthique). Elle est rattachée administrativement au département. 2 En sa qualité de commission officielle, la commission d’éthique est placée sous la surveillance du Conseil d'Etat.
 
-#### Art. 62 Recherche biomédicale avec des personnes – Conflits d’intérêt <a id="art-62"></a>
+#### Art. 63(16) Recherche sur l'être humain – Composition de la commission d'éthique <a id="art-63"></a>
 
-1 Le promoteur, l’investigateur et, le cas échéant, l’organisme de recherche doivent informer la commission d’éthique de la recherche compétente des conflits d’intérêts, de nature financière ou autre, qui peuvent influencer le déroulement de la recherche, l’analyse et la publication des résultats, ainsi que les mesures adoptées afin d’en prévenir les effets. 2 Une recherche ne peut être entreprise que si l’investigateur a un droit d’accès à toutes les données brutes et si sa liberté de publier les résultats obtenus, positifs ou négatifs, est garantie. 3 L’investigateur rend public par tout moyen approprié les résultats de la recherche dans un délai raisonnable.
+1 La commission d'éthique est composée conformément à l'article 1 de l'ordonnance fédérale d'organisation concernant la loi relative à la recherche sur l'être humain, du 20 septembre 2013. Elle comprend au maximum 40 membres. Pour le surplus, le Conseil d'Etat fixe sa composition et ses règles de fonctionnement par voie réglementaire. 2 La commission d'éthique peut constituer en son sein des sous-commissions pour évaluer les protocoles de recherche.
 
-#### Art. 63 Recherche biomédicale avec des personnes – Registre des sujets de recherche <a id="art-63"></a>
+#### Art. 64(16) Recherche sur l'être humain – Emoluments <a id="art-64"></a>
 
-1 Il est créé un registre des sujets de recherche afin de s'assurer que ceux-ci ne participent pas simultanément à plusieurs recherches impliquant des personnes et respectent le délai d'attente entre chaque recherche à laquelle ils participent. 2 Doit être inscrite dans le registre des sujets de recherche toute personne qui participe à une recherche sans bénéfice direct attendu pour sa santé (volontaire sain). 3 Le Conseil d’Etat peut étendre le champ d'application du registre à d'autres recherches que celles mentionnées à l'alinéa 2. Il règle en outre le détail de l'organisation, du financement et du contrôle du registre des sujets de recherche.
-
-#### Art. 64 Recherche biomédicale avec des personnes – Commission d’éthique de la recherche <a id="art-64"></a>
-
-1 La commission d’éthique de la recherche compétente procède à l’évaluation éthique des projets de recherche et en vérifie la qualité scientifique. Ce faisant, elle veille à préserver les droits, la sécurité et le bien-être des sujets de recherche conformément aux règles reconnues des bonnes pratiques des essais cliniques et épidémiologiques. 2 La commission d’éthique accorde une attention toute particulière aux recherches impliquant des populations vulnérables ou en situation d’urgence médicale. 3 Le Conseil d’Etat fixe les exigences que doivent remplir ces commissions, en particulier le détail de leur compétence, leur composition, la procédure de désignation de leurs membres, leur mode de fonctionnement, leur financement et la procédure de surveillance dont elles font l’objet. 4 Le département autorise les commissions d’éthique de la recherche compétentes.
+Le département peut prélever des émoluments pour l'évaluation des dossiers traités par la commission d'éthique.
 
 #### Art. 65 Formation des professionnels de la santé <a id="art-65"></a>
 
@@ -833,3 +824,6 @@ n.t. : 58/1, 58/3
 | 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 125A, 125B; | 14.03.2014 | 10.05.2014 |
 
 n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1; a. : 41
+
+| 16. n.t. : 61, 62, 63, 64 | 29.01.2016 | 30.03.2016 |
+|---|---|---|

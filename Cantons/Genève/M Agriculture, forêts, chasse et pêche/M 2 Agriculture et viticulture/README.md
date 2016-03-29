@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [M 2 05](M%202%2005%20Loi%20sur%20la%20promotion%20de%20l%27agriculture%20%28LPromAgr%29.md) | Loi sur la promotion de l'agriculture | LPromAgr | 2005-01-01 | 2014-02-15 |
+| [M 2 05](M%202%2005%20Loi%20sur%20la%20promotion%20de%20l%27agriculture%20%28LPromAgr%29.md) | Loi sur la promotion de l'agriculture | LPromAgr | 2005-01-01 | 2016-03-30 |
 | [M 2 05.01](M%202%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20promotion%20de%20l%E2%80%99agriculture%20%28RPromAgr%29.md) | Règlement d’application de la loi sur la promotion de l’agriculture | RPromAgr | 2005-01-01 | 2015-12-19 |
 | [M 2 15.06](M%202%2015.06%20R%C3%A8glement%20sur%20la%20lutte%20contre%20le%20feu%20bact%C3%A9rien%20%28RLFB%29.md) | Règlement sur la lutte contre le feu bactérien | RLFB | 2002-10-10 | 2014-05-15 |
 | [M 2 25.03](M%202%2025.03%20R%C3%A8glement%20sur%20la%20police%20rurale%20%28RPRur%29.md) | Règlement sur la police rurale | RPRur | 1955-12-30 | 2011-07-07 |

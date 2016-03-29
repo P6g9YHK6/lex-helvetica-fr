@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2015-08-29"
+version_date: "2016-03-30"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -807,7 +807,7 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 107A(19) Cas particuliers <a id="art-107a"></a>
 
-1 Pour l’élection du bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. (114) 2 Il en va de même de l’élection du préposécantonal àla protection des données et àla transparence, du préposéadjoint, ainsi que du médiateur administratif (ci-après : médiateur) et de son suppléant.(112) 3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.(109) 4 L'élection du médiateur et de son suppléant est préparée de la manière suivante :
+1 Pour l’élection du bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. (114) 2 Il en va de même de l’élection du préposé cantonal à la protection des données et à la transparence, du préposé adjoint, ainsi que du médiateur administratif (ci-après : médiateur) et de son suppléant.(112) 3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.(109) 4 L'élection du médiateur et de son suppléant est préparée de la manière suivante :
 
 - a) l'inscription est ouverte au moins 90 jours avant la session du Grand Conseil prévue pour l'élection et fait l'objet de deux publications dans la Feuille d'avis officielle. Les inscriptions sont closes 30 jours après leur ouverture;
 - b) le bureau établit la liste des documents qui doivent être déposés par les candidats, dont un curriculum vitae;
@@ -1001,9 +1001,9 @@ La motion est une proposition faite au Grand Conseil par un de ses membres. Elle
 
 La proposition de motion, signée et accompagnée d’un exposé des motifs, doit être remise au sautier qui l’enregistre, la numérote et la transmet au bureau.
 
-#### Art. 145(47) Inscription à l’ordre du jour <a id="art-145"></a>
+#### Art. 145(47) Dépôt de la proposition de motion(115) <a id="art-145"></a>
 
-La proposition de motion est inscrite à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
+1 La proposition de motion est inscrite à l’ordre du jour de la première session qui suit le 16 e jour après sa réception. 2 La proposition de motion est renvoyée en commission sans débat. (115) 3 Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle la proposition de motion est renvoyée. (115) 4 Toutefois, un député peut proposer la discussion immédiate, couplée au traitement en urgence, de la proposition de motion. Sa proposition est mise aux voix sans débat. (115) 5 S’il s’agit d’une motion de commission, les alinéas 2 à 4 ne sont pas applicables. (115)
 
 #### Art. 146 Retrait <a id="art-146"></a>
 
@@ -1697,7 +1697,7 @@ La loi portant règlement du Grand Conseil de la République et canton de Genèv
 
 ### Art. 234(79) Dispositions transitoires(104) <a id="art-234"></a>
 
-1 L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission après son entrée en vigueur. 2 Conformément à l’article 229, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012, l’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant le 1er juin 2013.(104) 3 En dérogation aux articles 30 et 186, alinéa 2, de la présente loi, l’élection du bureau, de la présidence du Grand Conseil et des présidences des commissions s’effectue en janvier 2015, en février 2016 et en mars 2017. La date du changement de la présidence de la commission des finances est réservée.(105)
+1 L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission après son entrée en vigueur. 2 Conformément à l’article 229, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012, l’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant le 1er juin 2013.(104) 3 En dérogation aux articles 30 et 186, alinéa 2, de la présente loi, l’élection du bureau, de la présidence du Grand Conseil et des présidences des commissions s’effectue en janvier 2015, en février 2016 et en mars 2017. La date du changement de la présidence de la commission des finances est réservée.(105) Modification du 29 janvier 2016 4 Dès l’entrée en vigueur de la modification du 29 janvier 2016, le bureau, après consultation des chefs de groupes, décide des commissions auxquelles les propositions de motions figurant dans la liste des objets non traités lors de la session précédente sont renvoyées.(115)
 
 ### Date Entrée en RSG Intitulé d’adoption vigueur
 
@@ -1932,3 +1932,5 @@ Modifications :
 113\. n. : 24/2, 24/3, 65A, (d. : 121/3-4 >> 121/6-7) 121/3, 121/4, 121/5, ( d. : 123A/3 >> 123A/4) 123A/3, 134/5; 04.06.2015 29.08.2015 n.t. : 2/g, 66, 96, 106/2, 121/2, 142, 203/1, 203/4; a. : 2/e, 173A, 203/7, 208/2
 
 114\. n. : 106/5, (d. : 107/2-4 >> 107/3-5) 107/2, ( d. : 108/1-2 >> 108/2-3) 108/1; 05.06.2015 29.08.2015 n.t. : 106/2, 107A/1, 109/1, 115
+
+115\. n. : 145/2, 145/3, 145/4, 145/5, 234/4; 29.01.2016 30.03.2016 n.t. : 145 (note)
