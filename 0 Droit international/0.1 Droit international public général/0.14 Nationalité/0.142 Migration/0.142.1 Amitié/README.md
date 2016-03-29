@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 216](https://img.shields.io/badge/Actes-216-A3261F)
+![Actes: 217](https://img.shields.io/badge/Actes-217-A3261F)
 
 ## Domaines
 
@@ -179,6 +179,7 @@
 | [0.142.116.364](0.142.116.364%20%C3%89change%20de%20notes%20avec%20les%20Pays-Bas%20relatif%20%C3%A0%20l%27autorisation%20d%27%C3%A9tablissement%20accord%C3%A9e%E2%80%A6%20%281935%29.md) | Échange de notes du 16 février 1935 entre la Suisse et les Pays-Bas relatif à l'autorisation d'établissement accordée aux ressortissants des deux États ayant cinq années de résidence régulière et ininterrompue sur le territoire de l'autre État |  | 1935-02-16 | 1935-02-16 ([RO 1983 1086](https://fedlex.data.admin.ch/eli/oc/1983/1086_1086_1086)) |
 | [0.142.116.367](0.142.116.367%20Arrangement%20avec%20les%20Pays-Bas%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281952%29.md) | Arrangement du 20 novembre 1952 entre la Suisse et les Pays-Bas réglant l'échange de stagiaires |  | 1952-11-20 | 1952-11-20 ([RO 1985 1248](https://fedlex.data.admin.ch/eli/oc/1985/1248_1248_1248)) |
 | [0.142.116.369](0.142.116.369%20Convention%20avec%20les%20Pays-Bas%20relative%20%C3%A0%20la%20reprise%20r%C3%A9ciproque%20des%20ressortissants%20des%20deux%20%C3%89tats%20%281910%29.md) | Convention du 7 mai 1910 entre la Suisse et les Pays-Bas relative à la reprise réciproque des ressortissants des deux États |  | 1912-01-03 | 1912-01-03 ([RO 28 38](https://fedlex.data.admin.ch/eli/oc/28/35_38_35)) |
+| [0.142.116.412](0.142.116.412%20Accord%20avec%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%20pour%E2%80%A6%20%282015%29.md) | Accord du 14 décembre 2015 entre la Confédération suisse et la République du Pérou sur la suppression réciproque de l'obligation du visa pour les titulaires de passeports diplomatiques, spéciaux ou de service valables |  | 2016-03-30 | 2016-03-30 ([RO 2016 983](https://fedlex.data.admin.ch/eli/oc/2016/174)) |
 | [0.142.116.451](0.142.116.451%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20la%20R%C3%A9publique%20des%20Philippines%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié du 30 août 1956 entre la Confédération suisse et la République des Philippines (avec prot. fin.) |  | 1957-12-09 | 1957-12-09 ([RO 1958 33](https://fedlex.data.admin.ch/eli/oc/1958/33_33_37)) |
 | [0.142.116.457](0.142.116.457%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20des%20Philippines%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%282002%29.md) | Accord du 9 juillet 2002 entre le Conseil fédéral suisse et le Gouvernement de la République des Philippines relatif à l'échange de stagiaires |  | 2003-06-10 | 2003-06-10 ([RO 2003 3775](https://fedlex.data.admin.ch/eli/oc/2003/541)) |
 | [0.142.116.459](0.142.116.459%20Accord%20avec%20la%20R%C3%A9publique%20des%20Philippines%20relatif%20%C3%A0%20la%20r%C3%A9admission%20des%20personnes%20en%20situation%E2%80%A6%20%282002%29.md) | Accord du 9 juillet 2002 entre la Confédération suisse et la République des Philippines relatif à la réadmission des personnes en situation irrégulière |  | 2003-02-25 | 2003-02-25 ([RO 2003 1172](https://fedlex.data.admin.ch/eli/oc/2003/200)) |
