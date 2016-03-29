@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2013-06-01"
+version_date: "2016-03-30"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -963,7 +963,7 @@ L’Etat assure la sécurité et l’ordre public.
 
 ##### Art. 187 Agriculture <a id="art-187"></a>
 
-1 L’Etat encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité. 2 Il promeut lesproduits agricoles du canton. 3 Il soutient la formation et l’emploi dans l’agriculture.
+1 L’Etat encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité. 2 Il promeut les produits agricoles du canton. 3 Il soutient la formation et l’emploi dans l’agriculture.
 
 ##### Art. 188 Consommation <a id="art-188"></a>
 
@@ -1121,7 +1121,7 @@ L’Etat prend en compte les exigences de la solidarité intergénérationnelle 
 
 #### Art. 222 Contrôle externe et révision <a id="art-222"></a>
 
-1 Le contrôle externe de l’Etat est assuré par la Cour des comptes. 2 La révision des comptes de l’Etat est assurée par un organe externe et indépendant désigné par le Grand Conseil. Il peut s’agir de la Cour des comptes.
+1 Le contrôle externe de l’Etat est assuré par la Cour des comptes. 2 La révision des comptes de l’Etat est assurée par la Cour des comptes. (1)
 
 #### Art. 223 Secret de fonction <a id="art-223"></a>
 
@@ -1207,3 +1207,5 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 #### Modification et commentaire :
 
 #### a. ad 229/2, 231 : (autre date d’entrée en vigueur) 14.10.2012 14.10.2012
+
+##### 1. n.t. : 222/2 28.02.2016 30.03.2016
