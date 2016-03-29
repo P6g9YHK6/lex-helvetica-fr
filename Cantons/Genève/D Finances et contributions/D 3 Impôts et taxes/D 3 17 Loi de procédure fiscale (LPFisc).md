@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2014-11-26"
+version_date: "2016-03-30"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -270,7 +270,7 @@ Les associés, les copropriétaires et les propriétaires communs doivent donner
 - c) les sociétés simples et les sociétés de personnes, sur tous les éléments qui revêtent de l’importance pour la taxation de leurs associés, notamment sur les parts de ces derniers au revenu et à la fortune de la société;
 - d) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation. Les dispositions arrêtées par le Conseil fédéral sur la base de l’article 129, alinéa 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie.(28)
 
-2 Un double de l’attestation doit être adressé au contribuable. 3 Les fonds de placement doivent remettre au département, pour chaque période fiscale, une attestation portant sur les éléments déterminants pour l’imposition des immeubles en propriété directe et leur rendement. 4 Toutes les personnes physiques et morales qui occupent des salariés sont tenues de déclarer, lorsque la demande leur en est faite, les noms et adresses des personnes qu’elles emploient, ainsi que le montant des salaires et autres prestations versées à ces personnes.
+2 Un double de l’attestation doit être adressé au contribuable. 3 Les placements collectifs de capitaux qui possèdent des immeubles en propriété directe doivent remettre au département, pour chaque période fiscale, une attestation portant sur tous les éléments déterminants pour l’imposition de ces immeubles.(32) 4 Toutes les personnes physiques et morales qui occupent des salariés sont tenues de déclarer, lorsque la demande leur en est faite, les noms et adresses des personnes qu’elles emploient, ainsi que le montant des salaires et autres prestations versées à ces personnes.
 
 #### Chapitre IV Contestation de l’assujettissement et taxation
 
@@ -664,3 +664,5 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 30\. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u) 15.02.2014 15.02.2014
 
 31\. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r; 05.06.2014 06.09.2014 n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1; n.t. : 12/1s
+
+32\. n.t. : 34/3 29.01.2016 30.03.2016
