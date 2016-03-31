@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.061](172.061%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20proc%C3%A9dure%20de%20consultation%20%28Loi%20sur%20la%20consultation%2C%20LCo%29.md) | Loi fédérale du 18 mars 2005 sur la procédure de consultation (Loi sur la consultation, LCo) | LCo | 2005-09-01 | 2013-11-25 ([RO 2013 3687](https://fedlex.data.admin.ch/eli/oc/2013/689)) |
+| [172.061](172.061%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20proc%C3%A9dure%20de%20consultation%20%28Loi%20sur%20la%20consultation%2C%20LCo%29.md) | Loi fédérale du 18 mars 2005 sur la procédure de consultation (Loi sur la consultation, LCo) | LCo | 2005-09-01 | 2016-04-01 ([RO 2016 925](https://fedlex.data.admin.ch/eli/oc/2016/161)) |
 | [172.061.1](172.061.1%20Ordonnance%20sur%20la%20proc%C3%A9dure%20de%20consultation%20%28Ordonnance%20sur%20la%20consultation%2C%20OCo%29.md) | Ordonnance du 17 août 2005 sur la procédure de consultation (Ordonnance sur la consultation, OCo) | OCo | 2005-09-01 | 2005-09-01 ([RO 2005 4103](https://fedlex.data.admin.ch/eli/oc/2005/543)) |
