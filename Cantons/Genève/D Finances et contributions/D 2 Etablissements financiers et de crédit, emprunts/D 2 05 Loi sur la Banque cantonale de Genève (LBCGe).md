@@ -4,7 +4,7 @@ nr: "D 2 05"
 title: "Loi sur la Banque cantonale de Genève"
 short: "LBCGe"
 link: "https://www.lexfind.ch/fe/de/tol/31695"
-version_date: "2015-03-21"
+version_date: "2016-04-01"
 type: "Loi"
 in_force_since: "2005-11-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 189 de l
 
 ### Art. 2 But <a id="art-2"></a>
 
-1 La banque a pour but principal de contribuer au développement économique du canton et de la région. 2 En sa qualité de banque universelle, elle traite toutes les opérations autorisées par la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934. 3 Elle est gérée selon les principes éprouvés de l’économie et de l’éthique bancaires.
+1 La banque a pour but principal de contribuer au développement économique du canton et de la région. 2 En sa qualité de banque universelle, elle traite toutes les opérations autorisées par la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934 (ci-après : la loi fédérale sur les banques), et la loi fédérale sur les bourses et le commerce des valeurs mobilières, du 24 mars 1995 (ci-après : la loi fédérale sur les bourses).(6) 3 Elle est gérée selon les principes éprouvés de l’économie et de l’éthique bancaires.
 
 ### Art. 3 Rayon d’activité <a id="art-3"></a>
 
@@ -38,17 +38,17 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 189 de l
 
 ### Art. 5(1) Surveillance <a id="art-5"></a>
 
-1 La Banque cantonale de Genève est soumise à la surveillance bancaire de la commission fédérale des banques conformément aux dispositions de la loi fédérale sur les banques et les caisses d’épargne, du 8 novembre 1934. 2 La commission fédérale des banques peut exiger de la banque et de l’organe de révision tous les renseignements et documents dont elle a besoin dans l’exécution de sa tâche. 3 La surveillance du respect des prescriptions légales cantonales est de la compétence du Conseil d’Etat. 4 Le conseil d'administration assisté, le cas échéant, de la direction générale informe régulièrement le Conseil d'Etat de la marche des affaires de la banque. Le Conseil d'Etat peut demander toute information et tout rapport sur les affaires de celle-ci, y compris les rapports de l'organe de révision externe et de l'organe de l'audit interne, à l'exclusion de tout élément qui relève du secret bancaire.(3)
+1 La banque est soumise à la surveillance de l’Autorité fédérale de surveillance des marchés financiers (FINMA) conformément aux dispositions de la loi fédérale sur les banques, de la loi fédérale sur les bourses et de la loi fédérale sur l’Autorité fédérale de surveillance des marchés financiers, du 22 juin 2007.(6) 2 L’Autorité fédérale de surveillance des marchés financiers (FINMA) peut exiger de la banque et de l’organe de révision tous les renseignements et documents dont elle a besoin dans l’exécution de sa tâche conformément à la loi fédérale sur l’Autorité fédérale de surveillance des marchés financiers, du 22 juin 2007.(6) 3 La surveillance du respect des prescriptions légales cantonales est de la compétence du Conseil d’Etat. 4 Le conseil d'administration assisté, le cas échéant, de la direction générale informe régulièrement le Conseil d'Etat de la marche des affaires de la banque. Le Conseil d'Etat peut demander toute information et tout rapport sur les affaires de celle-ci, y compris les rapports de l'organe de révision externe et de l'organe de l'audit interne, à l'exclusion de tout élément qui relève du secret bancaire.(3)
 
-### Art. 6(4) Autres dispositions applicables <a id="art-6"></a>
+### Art. 6(6) Autres dispositions applicables <a id="art-6"></a>
 
-Outre la présente loi et ses dispositions d'exécution, la banque est régie par les dispositions de la loi fédérale sur les banques et les caisses d'épargne, du 8 novembre 1934, qui lui sont applicables, par ses statuts et par le code des obligations à titre supplétif.
+Outre la présente loi et ses dispositions d'exécution, la banque est régie par les dispositions applicables de la loi fédérale sur les banques et de la loi fédérale sur les bourses. Elle est en outre régie par ses statuts et, à titre supplétif, par le code des obligations.
 
 ## Chapitre II Fonds propres
 
-### Art. 7 Capital <a id="art-7"></a>
+### Art. 7(6) Capital <a id="art-7"></a>
 
-1 Le capital social de la banque est divisé en actions nominatives et en actions au porteur. 2 Le canton et l’ensemble des communes détiennent la totalité des actions nominatives qui donnent droit à la majorité des voix. 3 Les statuts déterminent le nombre minimum d’actions nominatives que chaque commune est tenue de conserver. 4 Par des actions au porteur, le capital social est ouvert à des actionnaires privés.
+1 Le capital social de la banque est divisé en actions nominatives. Toutes les actions de la banque ont la même valeur nominale et chaque action donne droit à une voix. 2 Le canton et les communes genevoises, désignés conjointement ci-après comme les collectivités publiques, détiennent la majorité des voix attachées au capital social de la banque. 3 Le canton, la Ville de Genève et les autres communes, représentées par l'Association des communes genevoises, concluent une convention d'actionnaires régissant notamment le nombre minimum d’actions que chaque collectivité publique est tenue de conserver. 4 Le capital social est ouvert à des actionnaires autres que les collectivités publiques.
 
 ### Art. 8 Emission d’actions <a id="art-8"></a>
 
@@ -80,26 +80,39 @@ Les organes de la banque sont :
 - d) elle donne décharge au conseil d’administration;
 - e) elle nomme l’organe de révision;
 - f) elle approuve la charte éthique de la banque, qui est soumise à la ratification du Grand Conseil; (2)
-- g) elle préavise sur la fusion, l’absorption et la dissolution de la banque. (1)
+- g) elle délivre un préavis sur la fusion, la scission, la transformation et la dissolution de la banque. (6)
 
 ### Art. 12(3) Compétences du conseil d’administration <a id="art-12"></a>
 
-1 Le conseil d'administration détermine la politique générale de la banque et la nature de ses activités en fonction des objectifs définis par la loi, tout en veillant à la réalisation de son but, tel qu'il est défini à l'article 2. 2 Il est chargé de la haute direction et de la haute surveillance de la banque. 3 ll surveille la direction générale afin de s'assurer qu'elle agit conformément au droit fédéral et cantonal en la matière, aux statuts, règlements et procédures internes. 4 Il adopte les règlements internes et les directives relatives à l'activité de la banque. 5 Il adopte les normes qui prévalent en matière d'octroi de crédit, veille à leur application et doit approuver les décisions dévolues selon les statuts aux autres organes en matière de gros risques, au sens de l'article 21, alinéa 1, de l'ordonnance fédérale sur les banques et les caisses d'épargne, du 17 mai 1972. De plus, il doit approuver les décisions pour les affaires qui dérogent aux normes qu'il a fixées. 6 Il fixe les principes du contrôle interne et de la gestion des risques. Le président du conseil, la direction générale, le comité de contrôle, l'audit interne, et l'organe de révision externe doivent lui fournir toute information lui permettant d'exercer sa haute surveillance, notamment sur la marche des affaires et activités des différents secteurs, y compris les filiales. 7 Il peut désigner en son sein des comités permanents ou ad hoc, chargés d'examiner les diverses activités de la banque et de lui faire rapport. Leur cahier des charges fait l'objet d'une annexe au règlement de gestion et d'organisation de la banque. 8 Il évalue périodiquement les moyens d'information, leur contenu et l'adéquation de ceux-ci à ses besoins. Il met en place un système d'information entre les organes de la banque dont le président du conseil est le garant.
+1 Le conseil d'administration détermine la politique générale de la banque et la nature de ses activités en fonction des objectifs définis par la loi, tout en veillant à la réalisation de son but, tel qu'il est défini à l'article 2. 2 Il est chargé de la haute direction et de la haute surveillance de la banque. 3 ll surveille la direction générale afin de s'assurer qu'elle agit conformément au droit fédéral et cantonal en la matière, aux statuts, règlements et procédures internes. 4 Il adopte les règlements internes et les directives relatives à l'activité de la banque. 5 Il adopte les normes qui prévalent en matière d'octroi de crédit, veille à leur application et doit approuver les décisions dévolues selon les statuts aux autres organes en matière de gros risques, au sens des articles 95 et suivants de l'ordonnance fédérale sur les fonds propres et la répartition des risques des banques et des négociants en valeurs mobilières, du 1er juin 2012. De plus, il doit approuver les décisions pour les affaires qui dérogent aux normes qu'il a fixées. (6) 6 Il fixe les principes du contrôle interne et de la gestion des risques. Le président du conseil, la direction générale, le comité de contrôle, l'audit interne, et l'organe de révision externe doivent lui fournir toute information lui permettant d'exercer sa haute surveillance, notamment sur la marche des affaires et activités des différents secteurs, y compris les filiales. 7 Il peut désigner en son sein des comités permanents ou ad hoc, chargés d'examiner les diverses activités de la banque et de lui faire rapport. Leur cahier des charges fait l'objet d'une annexe au règlement de gestion et d'organisation de la banque. 8 Il évalue périodiquement les moyens d'information, leur contenu et l'adéquation de ceux-ci à ses besoins. Il met en place un système d'information entre les organes de la banque dont le président du conseil est le garant.
 
 ### Art. 12A(3) Qualifications et composition du conseil d'administration <a id="art-12a"></a>
 
-1 Le conseil d'administration comprend des membres aux compétences spécifiques tant dans les domaines bancaires, économique que juridique. Sa composition doit refléter, dans la mesure du possible, les différentes tendances de la vie économique et sociale du canton. Les membres doivent exercer leur mandat de manière indépendante et ne pas avoir de conflits d'intérêts dans cette activité. 2 Le conseil d'administration se réunit 15 fois par an au moins. Ses membres doivent pouvoir consulter les dossiers relatifs aux points portés à l'ordre du jour dans un délai fixé par le règlement de ce conseil, mais au plus tard 24 heures avant l'ouverture de la séance. 3 Le conseil se compose de 11 membres et comprend :
+1 Le conseil d'administration comprend des membres aux compétences spécifiques tant dans les domaines bancaires, économique que juridique. Sa composition doit refléter, dans la mesure du possible, les différentes tendances de la vie économique et sociale du canton. Les membres doivent exercer leur mandat de manière indépendante et ne pas avoir de conflits d'intérêts dans cette activité. 2 Le conseil d'administration se réunit 15 fois par an au moins. Ses membres doivent pouvoir consulter les dossiers relatifs aux points portés à l'ordre du jour dans un délai fixé par le règlement de ce conseil, mais au plus tard 24 heures avant l'ouverture de la séance. 3 Le conseil d’administration se compose de 11 membres et comprend :
 
-- a) 8 membres représentant l'actionnariat nominatif, dont 5 désignés pour le canton par le Conseil d'Etat et 3 désignés conformément à l'article 13 par les communes, dont 2 par la Ville de Genève et 1 par les autres communes;
-- b) 3 membres représentant l'actionnariat au porteur et élus par lui.
+- a) 8 membres délégués par les collectivités publiques, dont 5 par le canton et 3 par les communes; parmi les membres délégués par les communes, 2 le sont par la Ville de Genève et 1 par les autres communes;
+- b) 3 membres représentant les actionnaires autres que les collectivités publiques. (6)
 
-4 Le Conseil d'Etat désigne le président parmi les administrateurs. Le cahier des charges du président est établi par le règlement d'organisation et de gestion de la banque. 5 La durée d'un mandat d'administrateur est de 4 ans et ne peut être renouvelée qu'à deux reprises. En cas d'entrée en fonction en cours de période administrative, la durée du mandat est limitée à l'échéance de celle-ci. 6 Le mandat d'administrateur prend fin au plus tard le jour de l'assemblée générale qui suit la date à laquelle il atteint l'âge de 70 ans révolus. 7 Le président et les administrateurs ne peuvent exercer une charge à plein temps au sein d'un exécutif cantonal ou communal; ils ne peuvent appartenir à l'administration, à la direction, à la gestion opérationnelle ou à l'organe de révision d’une autre banque. 8 La nomination des membres du conseil fait l'objet d'un arrêté du Conseil d'Etat. Les administrateurs représentant l'actionnariat nominatif doivent être désignés jusqu'au 31 mars précédent l'assemblée générale, qui procède à la désignation des administrateurs représentant l'actionnariat au porteur.
+4 Le Conseil d'Etat désigne le président parmi les administrateurs. Le cahier des charges du président est établi par le règlement d'organisation et de gestion de la banque. 5 La durée d'un mandat d'administrateur est de 4 ans et ne peut être renouvelée qu'à deux reprises. En cas d'entrée en fonction en cours de période administrative, la durée du mandat est limitée à l'échéance de celle-ci. 6 Le mandat d'administrateur prend fin au plus tard le jour de l'assemblée générale qui suit la date à laquelle il atteint l'âge de 70 ans révolus. 7 Le président et les administrateurs ne peuvent exercer une charge à plein temps au sein d'un exécutif cantonal ou communal; ils ne peuvent appartenir à l'administration, à la direction, à la gestion opérationnelle ou à l'organe de révision d’une autre banque. 8 Pour pouvoir être nommé, respectivement élu au conseil d'administration, le candidat doit remplir les conditions suivantes :
 
-### Art. 13 Désignation des représentants des communes <a id="art-13"></a>
+- a) être majeur;
+- b) jouir de la capacité de discernement;
+- c) disposer des compétences susceptibles de contribuer effectivement au bon fonctionnement de la banque;
+- d) n'être l'objet d'aucune inscription au casier judiciaire relative à une condamnation à une peine privative de liberté ou à une peine pécuniaire de plus de 180 jours-amende. (6)
 
-1 Les administrateurs représentant les actions nominatives détenues par la Ville de Genève sont désignés par le Conseil municipal de la Ville de Genève. 2 Les administrateurs représentant les actions nominatives détenues par les autres communes sont désignés par l’Association des communes genevoises selon des modalités définies par celle-ci.
+9 Les candidats fournissent tout document utile au Conseil d'Etat, respectivement au conseil d'administration, afin de permettre la vérification des conditions de nomination ou d'élection.(6)
 
-### Art. 14(3) <a id="art-14"></a>
+### Art. 13(6) Nomination des administrateurs désignés par les collectivités publiques <a id="art-13"></a>
+
+1 La nomination des membres du conseil d’administration délégués par les collectivités publiques fait l'objet d'un arrêté du Conseil d'Etat. Cette nomination doit intervenir avant le 31 mars précédant l'assemblée générale, qui marque leur entrée en fonction. 2 Les administrateurs délégués par la Ville de Genève sont désignés par son Conseil administratif. 3 L'administrateur délégué par les autres communes est désigné par l'Association des communes genevoises selon des modalités définies par celle‑ci. 4 Le Conseil d'Etat est lié par les désignations effectuées par la Ville de Genève, respectivement l'Association des communes genevoises, sous réserve du non-respect des conditions stipulées à l'article 12A.
+
+### Art. 13A(6) Election des administrateurs représentant les actionnaires autres que les collectivités publiques <a id="art-13a"></a>
+
+1 L’assemblée générale élit les 3 administrateurs représentant les actionnaires autres que les collectivités publiques. 2 Lors de cette élection, les collectivités publiques n’ont pas le droit d'exercer le droit de vote afférent aux actions qu'elles sont tenues de détenir conformément à la présente loi et aux statuts.
+
+### Art. 14(6) Perte de la qualité de membre <a id="art-14"></a>
+
+Les conditions stipulées à l'article 12A doivent être remplies durant toute la durée du mandat. Si un administrateur ne remplit plus ces conditions, il doit en informer immédiatement le président du conseil d'administration et est tenu de démissionner. A défaut, la personne concernée perd de plein droit la qualité de membre du conseil d'administration, avec effet au jour où le conseil d'administration a eu connaissance de la disparition de l'une des conditions précitées; le conseil d'administration peut alors siéger en composition réduite jusqu'à la prochaine assemblée générale.
 
 ### Art. 14A(3) Comité de contrôle <a id="art-14a"></a>
 
@@ -109,9 +122,9 @@ Les organes de la banque sont :
 
 Les membres de la direction générale sont désignés par le conseil d'administration.
 
-### Art. 16(3) Organe de révision <a id="art-16"></a>
+### Art. 16(6) Organe de révision <a id="art-16"></a>
 
-L’assemblée générale des actionnaires nomme chaque année une société spécialisée dans la révision bancaire comme organe de révision au sens du code des obligations. Le conseil d’administration désigne au début de chaque année la même société comme organe de révision bancaire selon la loi fédérale sur les banques et les caisses d'épargne. Les rapports de l’organe de révision externe sont communiqués au comité de contrôle et au conseil d’administration. Ils sont également transmis au Conseil d’Etat à l’exclusion de tout élément soumis au secret bancaire.
+L’assemblée générale des actionnaires nomme chaque année une société spécialisée dans la révision bancaire comme organe de révision au sens du code des obligations. Le conseil d’administration désigne au début de chaque année la même société comme société d’audit bancaire selon la loi fédérale sur les banques. Les rapports de l’organe de révision externe sont communiqués au comité de contrôle et au conseil d’administration. Ils sont également transmis au Conseil d’Etat, à l’exclusion de tout élément soumis au secret bancaire.
 
 ### Art. 16A(3) Audit interne <a id="art-16a"></a>
 
@@ -131,13 +144,11 @@ Les relations entre la banque et son personnel sont régies par le droit privé.
 
 ### Art. 18 Assujettissement à l’impôt <a id="art-18"></a>
 
-1 La banque est soumise à tous les impôts cantonaux et communaux selon les règles valables pour les sociétés de capitaux. 2 Elle est exonérée des impôts cantonaux et communaux sur le bénéfice et le capital proportionnellement à la part du capital de la banque constituée sous forme d’actions nominatives. 3 Demeurent réservées les dispositions transitoires prévues dans la présente loi.
+1 La banque est soumise à tous les impôts cantonaux et communaux selon les règles valables pour les sociétés de capitaux. 2 Elle est exonérée des impôts cantonaux et communaux sur le bénéfice et le capital proportionnellement à la part du capital de la banque qui doit être détenue par les collectivités publiques en application de l’article 189 de la constitution de la République et canton de Genève, du 14 octobre 2012. Cela correspond à une exonération fixée à 50%.(6) 3 Demeurent réservées les dispositions transitoires prévues à l’article 27 de la présente loi. (6)
 
-### Chapitre VI(2) Relations avec la Fondation de valorisation des actifs de la BCGe
+### Chapitre VI(6)
 
-#### Art. 19(2) <a id="art-19"></a>
-
-La banque est tenue de donner à la fondation de valorisation des actifs de la Banque cantonale de Genève instituée par la loi du 19 mai 2000, tous les renseignements dont celle-ci a besoin pour remplir son but. La banque répond à toute demande de collaboration dont la Fondation a besoin à l’occasion du transfert, de la gestion et de la réalisation des actifs qui lui sont transférés.
+#### Art. 19(6) <a id="art-19"></a>
 
 ### Chapitre VII(2) Dispositions finales et transitoires
 
@@ -174,6 +185,26 @@ Le capital social initial est libéré par l’apport des actifs et passifs issu
 
 Vu les modifications apportées à la présente loi et l’augmentation du capital social de la banque, les statuts de celle-ci sont adaptés en fonction des dispositions légales faisant l’objet du présent projet de loi.
 
+#### Art. 27(6) Assujettissement à l’impôt selon l’article 18 <a id="art-27"></a>
+
+Modifications du 29 janvier 2016 1 Sous réserve de l'alinéa 3 du présent article, l'exonération fiscale prévue à l'article 18, alinéa 2, est graduellement supprimée au cours des 5 années civiles qui suivent l'entrée en vigueur des modifications du 29 janvier 2016. 2 Les pourcentages d'exonération s'établissent comme suit :
+
+Année civile Pourcentage d'exonération
+
+Année N, entrée en vigueur de la loi 50%
+
+Année N + 1 40%
+
+Année N + 2 30%
+
+Année N + 3 20%
+
+Année N + 4 10%
+
+Année N + 5 0%
+
+3 En cas de baisse des taux des impôts cantonaux et communaux sur le bénéfice et le capital liée à la réforme de l'imposition des entreprises III prenant effet durant l'une des années civiles mentionnées aux alinéas précédents, l'exonération fiscale est supprimée avec effet l'année de la mise en œuvre de la modification des taux. 4 L'article 18, alinéa 2, est abrogé au 1 er janvier de l'année suivant l'atteinte du pourcentage de 0%.
+
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
 24.06.1993 01.01.1994
@@ -196,3 +227,6 @@ n.t. : 5/4, 10, 12, 14A, 15, 16, 16A, 16B; a. : 14
 | 4. n. : (d. : 25 >> 26) 25; n.t. : 6; a. : 4 | 10.06.2011 | 01.01.2013 |
 |---|---|---|
 | 5. n.t. : cons. | 23.01.2015 | 21.03.2015 |
+| 6. n. : 12A/9, 13A, 14, 27; | 29.01.2016 | 01.04.2016 |
+
+n.t. : 2/2, 5/1, 5/2, 6, 7, 11/2g, 12/5, 12A/3, 12A/8, 13, 16, 18/2, 18/3; a. : chap. VI, 19
