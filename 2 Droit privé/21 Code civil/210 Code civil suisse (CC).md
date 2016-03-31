@@ -3,8 +3,8 @@ sr: "210"
 title: "Code civil suisse du 10 décembre 1907"
 short: "CC"
 eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20160101/fr"
-version_date: "2016-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/24/233_245_233/20160401/fr"
+version_date: "2016-04-01"
 type: "Loi fédérale"
 adopted: "1907-12-10"
 in_force_since: "1912-01-01"
@@ -13,7 +13,7 @@ source_format: "doc"
 
 # Code civil suisse
 
-du 10 décembre 1907 (Etat le 1er janvier 2016)
+du 10 décembre 1907 (Etat le 1er avril 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -21,7 +21,7 @@ vu l’art. 64 de la constitution[^preamble-1];[^preamble-2] vu le message du Co
 
 décrète:
 
-[^preamble-1]: [RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 122 de la Cst. du 18 avril 1999 (RS 101).
+[^preamble-1]: [RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 122 de la Cst. du 18 avr. 1999 (RS 101).
 [^preamble-2]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 [^preamble-3]: FF 1904 IV 1, 1907 VI 402
 
@@ -105,7 +105,7 @@ Chaque partie doit, si la loi ne prescrit le contraire, prouver les faits qu’e
 
 ### Titre premier: Des personnes physiques
 
-#### Chapitre premier: De la personnalité
+#### Chapitre I: De la personnalité
 
 ##### Art. 10[^art_10-1] <a id="art-10"></a>
 
@@ -742,7 +742,7 @@ Abrogés
 
 ### Titre deuxième: Des personnes morales
 
-#### Chapitre premier: Dispositions générales
+#### Chapitre I: Dispositions générales
 
 ##### A. De la personnalité
 
@@ -1163,7 +1163,7 @@ L’organe de révision transmet à l’autorité de surveillance une copie du r
 
 ###### Art. 84*b*[^art_84b-1] <a id="art-84b"></a>
 
-[^art_84b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; RO 2005 4545; FF 2003 7425 7463). Abrogé par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janvier 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+[^art_84b-1]: Introduit par le ch. I de la LF du 8 oct. 2004 (Droit des fondations; RO 2005 4545; FF 2003 7425 7463). Abrogé par le ch. 1 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
 ##### D. Modification
 
@@ -1263,24 +1263,24 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 
 <sup>5</sup> Les bénéficiaires peuvent exiger en justice des prestations de la fondation, lorsqu’ils lui ont versé des contributions ou que les dispositions régissant la fondation leur donnent un droit à des prestations.
 
-<sup>6</sup> Les fondations de prévoyance en faveur du personnel dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité sont en outre régies par les dispositions suivantes de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité[^art_89a-6] sur:
+<sup>6</sup> Les fondations de prévoyance en faveur du personnel dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité et qui sont soumises à la loi du 17 décembre 1993 sur le libre passage (LFLP)[^art_89a-6] sont en outre régies par les dispositions suivantes de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP)[^art_89a-7] sur:[^art_89a-8]
 
-- 1. [^art_89a-7] la définition et les principes de la prévoyance professionnelle et le salaire ou le revenu assuré (art. 1, 33*a* et 33*b*),
-- 2. les versements supplémentaires pour la retraite anticipée (art. 13*a*, al. 8[^art_89a-8]),
+- 1. [^art_89a-9] la définition et les principes de la prévoyance professionnelle et le salaire ou le revenu assuré (art. 1, 33*a* et 33*b*),
+- 2. [^art_89a-10] l’assujettissement des personnes à l’AVS (art. 5, al. 1),
 - 3. les bénéficiaires de prestations de survivants (art. 20*a*),
-- 3*a*. [^art_89a-9] le maintien provisoire de l’assurance et du droit aux prestations en cas de réduction ou de suppression de la rente de l’assurance-invalidité (art. 26*a*),
-- 4. [^art_89a-10] l’adaptation à l’évolution des prix des prestations réglementaires (art. 36, al. 2 à 4),
+- 3*a*. [^art_89a-11] le maintien provisoire de l’assurance et du droit aux prestations en cas de réduction ou de suppression de la rente de l’assurance-invalidité (art. 26*a*),
+- 4. [^art_89a-12] l’adaptation à l’évolution des prix des prestations réglementaires (art. 36, al. 2 à 4),
 - 5. la prescription des droits et la conservation des pièces (art. 41),
-- 5*a*. [^art_89a-11] l’utilisation, le traitement et la communication du numéro d’assuré AVS (art. 48, al. 4, 85*a*, let. f, et 86*a*, al. 2, let. bbis),
+- 5*a*. [^art_89a-13] l’utilisation, le traitement et la communication du numéro d’assuré AVS (art. 48, al. 4, 85*a*, let. f, et 86*a*, al. 2, let. bbis),
 - 6. la responsabilité (art. 52),
-- 7. [^art_89a-12] l’agrément et les tâches des organes de contrôle (art. 52*a* à 52*e*),
-- 8*. *[^art_89a-13] l’intégrité et la loyauté des responsables, les actes juridiques passés avec des personnes proches et les conflits d’intérêts (art. 51*b*, 51*c* et 53*a*),
+- 7. [^art_89a-14] l’agrément et les tâches des organes de contrôle (art. 52*a* à 52*e*),
+- 8*. *[^art_89a-15] l’intégrité et la loyauté des responsables, les actes juridiques passés avec des personnes proches et les conflits d’intérêts (art. 51*b*, 51*c* et 53*a*),
 - 9. la liquidation partielle ou totale (art. 53*b* à 53*d*),
-- 10. [^art_89a-14] la résiliation de contrats (art. 53*e* et 53*f*),
+- 10. [^art_89a-16] la résiliation de contrats (art. 53*e* et 53*f*),
 - 11. le fonds de garantie (art. 56, al. 1, let. c, al. 2 à 5, art. 56*a*, 57 et 59),
-- 12. [^art_89a-15] la surveillance et la haute surveillance (art. 61 à 62*a* et 64 à 64*c*),
-- 13. [^art_89a-16] …
-- 14. [^art_89a-17] la sécurité financière (art. 65, al. 1, 3 et 4, 66, al. 4, 67 et 72*a* à 72*g*),
+- 12. [^art_89a-17] la surveillance et la haute surveillance (art. 61 à 62*a* et 64 à 64*c*),
+- 13. [^art_89a-18] …
+- 14. [^art_89a-19] la sécurité financière (art. 65, al. 1, 3 et 4, 66, al. 4, 67 et 72*a* à 72*g*),
 - 15. la transparence (art. 65*a*),
 - 16. les réserves (art. 65*b*),
 - 17. les contrats d’assurance entre institutions de prévoyance et institutions d’assurance (art. 68, al. 3 et 4),
@@ -1289,26 +1289,49 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 - 20. les dispositions pénales (art. 75 à 79),
 - 21. le rachat (art. 79*b*),
 - 22. le salaire et le revenu assurable (art. 79*c*),
-- 23. l’information des assurés (art. 86*b*).[^art_89a-18]
+- 23. l’information des assurés (art. 86*b*).[^art_89a-20]
+
+<sup>7</sup> Les fondations de prévoyance en faveur du personnel dont l’activité s’étend au domaine de la prévoyance vieillesse, survivants et invalidité mais qui ne sont pas soumises à la LFLP, comme les fonds patronaux de prévoyance à prestations discrétionnaires et les fondations de financement, sont régies exclusivement par les dispositions suivantes de la LPP sur:
+
+- 1. l’assujettissement des personnes à l’AVS (art. 5, al. 1);
+- 2. l’utilisation, le traitement et la communication du numéro d’assuré AVS (art. 48, al. 4, 85*a*, let. f, et 86*a*, al. 2, let. bbis);
+- 3. la responsabilité (art. 52);
+- 4. l’agrément et les tâches de l’organe de révision (art. 52*a*, 52*b* et 52*c*, al. 1, let. a à d et g, 2 et 3);
+- 5. l’intégrité et la loyauté des responsables, les actes juridiques passés avec des personnes proches et les conflits d’intérêts (art. 51*b*, 51*c* et 53*a*);
+- 6. la liquidation totale (art. 53*c*);
+- 7. la surveillance et la haute surveillance (art. 61 à 62*a* et 64 à 64*b*);
+- 8. le contentieux (art. 73 et 74);
+- 9. les dispositions pénales (art. 75 à 79);
+- 10. le traitement fiscal (art. 80, 81, al. 1, et 83).[^art_89a-21]
+
+<sup>8</sup> Les fondations de prévoyance visées à l’al. 7 sont en outre régies par les dispositions suivantes:
+
+- 1. elles administrent leur fortune de manière à garantir la sécurité des placements, un rendement raisonnable et à disposer des liquidités nécessaires à l’exécution de leurs tâches;
+- 2. l’autorité de surveillance décide, sur demande du conseil de fondation, de la liquidation partielle des fonds patronaux de prévoyance à prestations discrétionnaires;
+- 3. elles tiennent compte, par analogie, des principes de l’égalité de traitement et de l’adéquation.[^art_89a-22]
 
 [^art_89a-1]: Introduit par le ch. II de la LF du 21 mars 1958, en vigueur depuis le 1er juil. 1958 (RO 1958 389; FF 1956 II 845). Jusqu’à l’entrée en vigueur de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation) le 1<sup>er</sup> janv. 2013 (RO 2011 725): art. 89bis.
 [^art_89a-2]: RS 220
 [^art_89a-3]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
 [^art_89a-4]: Nouvelle teneur selon le ch. II art. 2 ch. 1 de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972 (RO 1971 1461; FF 1967 II 249).
 [^art_89a-5]: Abrogé par le ch. III de la LF du 21 juin 1996, avec effet au 1er janv. 1997 (RO 1996 3067; FF 1996 I 516 533).
-[^art_89a-6]: RS 831.40
-[^art_89a-7]: Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Mesures destinées à faciliter la participation des travailleurs âgés au marché du travail), en vigueur depuis le 1er janv. 2011 (RO 2010 4427; FF 2007 5381).
-[^art_89a-8]: L’art. 13*a* est devenu sans objet suite au rejet de la 11e révision de l’AVS du 3 oct. 2003 (FF 2004 3727).
-[^art_89a-9]: Introduit par le ch. 2 de l’annexe à la LF du 18 mars 2011 (6e révision AI, premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
-[^art_89a-10]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
-[^art_89a-11]: Introduit par le ch. 1 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
-[^art_89a-12]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-13]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-14]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
+[^art_89a-6]: RS 831.42
+[^art_89a-7]: RS 831.40
+[^art_89a-8]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
+[^art_89a-9]: Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Mesures destinées à faciliter la participation des travailleurs âgés au marché du travail), en vigueur depuis le 1er janv. 2011 (RO 2010 4427; FF 2007 5381).
+[^art_89a-10]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
+[^art_89a-11]: Introduit par le ch. 2 de l’annexe à la LF du 18 mars 2011 (6e révision AI, premier volet), en vigueur depuis le 1er janv. 2012 (RO 2011 5659; FF 2010 1647).
+[^art_89a-12]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 juin 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4635; FF 2003 5835).
+[^art_89a-13]: Introduit par le ch. 1 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
+[^art_89a-14]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
 [^art_89a-15]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-16]: Abrogé par le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
-[^art_89a-17]: Nouvelle teneur selon le ch. II 1 de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619).
-[^art_89a-18]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RO 1983 797; FF 1976 I 117). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avril 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
+[^art_89a-16]: Nouvelle teneur selon le ch. II de la LF du 20 déc. 2006 (Changement d’institution de prévoyance), en vigueur depuis le 1er mai 2007 (RO 2007 1803; FF 2005 5571 5583).
+[^art_89a-17]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), en vigueur depuis le 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^art_89a-18]: Abrogé par le ch. II 1 de la LF du 19 mars 2010 (Réforme structurelle), avec effet au 1er janv. 2012 (RO 2011 3393; FF 2007 5381).
+[^art_89a-19]: Nouvelle teneur selon le ch. II 1 de la LF du 17 déc. 2010 (Financement des institutions de prévoyance de corporations de droit public), en vigueur depuis le 1er janv. 2012 (RO 2011 3385; FF 2008 7619).
+[^art_89a-20]: Introduit par le 1 de la LF du 25 juin 1982 sur la prévoyance professionnelle, vieillesse, survivants et invalidité (RO 1983 797; FF 1976 I 117). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 3 oct. 2003 (1re révision LPP), ch. 6, 7, 10 à 12, 14 ( à l’exception de l’art. 66 al. 4), 15, 17 à 20 et 23 en vigueur depuis le 1er avr. 2004, ch. 3 à 5, 8 et 9 13 14 (art. 66 al. 4), 16 en vigueur depuis le 1er janv. 2005, ch. 1, 21 et 22 en vigueur depuis le 1er janv. 2006 (RO 2004 1677; FF 2000 2495).
+[^art_89a-21]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
+[^art_89a-22]: Introduit par le ch. I de la LF du 25 sept. 2015 (Fondations de prévoyance en faveur du personnel), en vigueur depuis le 1er avr. 2016 (RO 2016 935; FF 2014 5929 6399).
 
 ### Titre deuxièmebis:[^titre_deuxièmebis_des_fonds_recueillis-1] Des fonds recueillis
 
@@ -1340,7 +1363,7 @@ L’autorité de surveillance peut, après avoir entendu l’organe suprême de 
 
 [^titre_troisième_du_mariage-1]: Nouvelle teneur selon le ch. I 2 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
 
-##### Chapitre premier: Des fiançailles
+##### Chapitre I: Des fiançailles
 
 ###### A. Contrat de fiançailles
 
@@ -1578,7 +1601,7 @@ Un époux peut demander l’annulation du mariage:
 
 [^titre_quatrième_du_divorce_et_de_la_sépa-1]: Nouvelle teneur selon le ch. I 3 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
 
-##### Chapitre premier: Des conditions du divorce
+##### Chapitre I: Des conditions du divorce
 
 ###### Art. 110[^art_110-1] <a id="art-110"></a>
 
@@ -2058,7 +2081,7 @@ Lorsqu’un époux ne satisfait pas à son devoir d’entretien, le juge peut pr
 
 [^titre_sixième_du_régime_matrimonial-1]: Nouvelle teneur selon le ch. I 1 de la LF du 5 oct. 1984, en vigueur depuis le 1er janv. 1988 (RO 1986 122 153 art. 1; FF 1979 II 1179). Voir aussi les art. 9 à 11*a* tit. fin.
 
-##### Chapitre premier: Dispositions générales
+##### Chapitre I: Dispositions générales
 
 ###### Art. 180[^art_180-1] <a id="art-180"></a>
 
@@ -2299,7 +2322,7 @@ Chaque époux répond de ses dettes sur tous ses biens.
 
 <sup>3</sup> Les époux règlent leurs dettes réciproques.
 
-###### 2. Part à la plus-value
+###### 2. Part à la plusvalue
 
 ###### Art. 206 <a id="art-206"></a>
 
@@ -2719,9 +2742,9 @@ Lorsqu’un bien est en copropriété, un époux peut, à la dissolution du rég
 
 [^titre_septième_de_l_établissement_de_la_-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
-##### Chapitre premier: Dispositions générales[^chapitre_premier_dispositions_générales-1]
+##### Chapitre I: Dispositions générales[^chapitre_i_dispositions_générales-1]
 
-[^chapitre_premier_dispositions_générales-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^chapitre_i_dispositions_générales-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
 ###### A. Etablissement de la filiation en général
 
@@ -2975,7 +2998,7 @@ Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni des s
 
 <sup>3</sup> Un époux peut adopter l’enfant de son conjoint s’il est marié avec ce dernier depuis cinq ans.[^art_264a-2]
 
-[^art_264a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_264a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 [^art_264a-2]: Nouvelle teneur selon le ch. I 4 de la LF du 26 juin 1998, en vigueur depuis le 1er janv. 2000 (RO 1999 1118; FF 1996 I 1).
 
 ###### III. Adoption par une personne seule
@@ -2986,7 +3009,7 @@ Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni des s
 
 <sup>2</sup> Une personne mariée, âgée de 35 ans révolus, peut adopter seule lorsqu’une adoption conjointe se révèle impossible parce que le conjoint est devenu incapable de discernement de manière durable, ou qu’il est absent depuis plus de deux ans sans résidence connue, ou lorsque la séparation de corps a été prononcée depuis plus de trois ans.
 
-[^art_264b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_264b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### IV. Age et consentement de l’enfant
 
@@ -2998,7 +3021,7 @@ Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni des s
 
 <sup>3</sup> Lorsque l’enfant est sous tutelle, l’autorité de protection de l’enfant devra consentir à l’adoption, même s’il est capable de discernement.
 
-[^art_265-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_265-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### V. Consentement des parents
 
@@ -3012,7 +3035,7 @@ Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni des s
 
 <sup>3</sup> Il est valable, même s’il ne nomme pas les futurs parents adoptifs ou si ces derniers ne sont pas encore désignés.
 
-[^art_265a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_265a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### 2. Moment
 
@@ -3024,7 +3047,7 @@ Un enfant peut être adopté si les futurs parents adoptifs lui ont fourni des s
 
 <sup>3</sup> S’il est renouvelé après avoir été révoqué, il est définitif.
 
-[^art_265b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_265b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### 3. Disposition du consentement
 
@@ -3037,7 +3060,7 @@ Il peut être fait abstraction du consentement d’un des parents,
 - 1. lorsqu’il est inconnu, absent depuis longtemps sans résidence connue ou incapable de discernement de manière durable;
 - 2. lorsqu’il ne s’est pas soucié sérieusement de l’enfant.
 
-[^art_265c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_265c-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### b. Décision
 
@@ -3049,7 +3072,7 @@ Il peut être fait abstraction du consentement d’un des parents,
 
 <sup>3</sup> Lorsqu’il est fait abstraction du consentement d’un des parents, parce qu’il ne s’est pas soucié sérieusement de l’enfant, la décision doit lui être communiquée par écrit.
 
-[^art_265d-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_265d-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### B. Adoption de majeurs
 
@@ -3065,7 +3088,7 @@ Il peut être fait abstraction du consentement d’un des parents,
 
 <sup>3</sup> Au surplus, les dispositions sur l’adoption de mineurs s’appliquent par analogie.
 
-[^art_266-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_266-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 [^art_266-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
 ###### C. Effets
@@ -3104,7 +3127,7 @@ Il peut être fait abstraction du consentement d’un des parents,
 
 <sup>3</sup> Lorsque l’enfant devient majeur après le dépôt de la requête, les dispositions sur l’adoption de mineurs restent applicables si les conditions étaient réalisées auparavant.
 
-[^art_268-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_268-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### II. Enquête
 
@@ -3116,7 +3139,7 @@ Il peut être fait abstraction du consentement d’un des parents,
 
 <sup>3</sup> Lorsque les parents adoptifs ont des descendants, leur opinion doit être prise en considération.
 
-[^art_268a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_268a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### Dbis. Secret de l’adoption
 
@@ -3124,7 +3147,7 @@ Il peut être fait abstraction du consentement d’un des parents,
 
 L’identité des parents adoptifs ne sera révélée aux parents de l’enfant qu’avec leur consentement.
 
-[^art_268b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_268b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### Dter. Information sur l’identité des parents biologiques
 
@@ -3150,7 +3173,7 @@ L’identité des parents adoptifs ne sera révélée aux parents de l’enfant 
 
 <sup>2</sup> Ce droit n’appartient toutefois pas aux parents s’ils peuvent recourir au Tribunal fédéral contre la décision.
 
-[^art_269-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_269-1]: Nouvelle teneur selon le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### 2. Autres vices
 
@@ -3160,7 +3183,7 @@ L’identité des parents adoptifs ne sera révélée aux parents de l’enfant 
 
 <sup>2</sup> L’action est toutefois exclue, si le vice a entre-temps été écarté ou s’il ne concerne que des prescriptions de procédure.
 
-[^art_269a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_269a-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### II. Délai
 
@@ -3168,7 +3191,7 @@ L’identité des parents adoptifs ne sera révélée aux parents de l’enfant 
 
 L’action doit être intentée dans les six mois à compter du jour où le motif en a été découvert et, dans tous les cas, dans les deux ans depuis l’adoption.
 
-[^art_269b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_269b-1]: Introduit par le ch. I 1 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### F. Activité d’intermédiaire en vue d’adoption
 
@@ -3190,9 +3213,9 @@ L’action doit être intentée dans les six mois à compter du jour où le moti
 
 [^titre_huitième_des_effets_de_la_filiatio-1]: Nouvelle teneur selon le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
-##### Chapitre premier: De la communauté entre les père et mère et les enfants[^chapitre_premier_de_la_communauté_entre_-1]
+##### Chapitre I: De la communauté entre les père et mère et les enfants[^chapitre_i_de_la_communauté_entre_les_pè-1]
 
-[^chapitre_premier_de_la_communauté_entre_-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
+[^chapitre_i_de_la_communauté_entre_les_pè-1]: Introduit par le ch. I 1 de la LF du 25 juin 1976, en vigueur depuis le 1er janv. 1978 (RO 1977 237; FF 1974 II 1).
 
 ###### A. Nom
 
@@ -3290,7 +3313,7 @@ Les père et mère et l’enfant se doivent mutuellement l’aide, les égards e
 
 ###### Art. 275[^art_275-1] <a id="art-275"></a>
 
-<sup>1</sup> L’autorité de protection de l’enfant du domicile de l’enfant est compétente pour prendre les mesures nécessaires concernant les relations personnelles; la même compétence appartient en outre à l’autorité de <br>protection de l’enfant du lieu de séjour de l’enfant si celle-ci a pris des mesures de protection en sa faveur ou qu’elle se prépare à en prendre.
+<sup>1</sup> L’autorité de protection de l’enfant du domicile de l’enfant est compétente pour prendre les mesures nécessaires concernant les relations personnelles; la même compétence appartient en outre à l’autorité de protection de l’enfant du lieu de séjour de l’enfant si celle-ci a pris des mesures de protection en sa faveur ou qu’elle se prépare à en prendre.
 
 <sup>2</sup> Le juge qui statue sur l’autorité parentale, la garde et la contribution d’entretien selon les dispositions régissant le divorce et la protection de l’union conjugale règle également les relations personnelles.[^art_275-2]
 
@@ -4070,7 +4093,7 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 
 #### Titre neuvième: De la famille
 
-##### Chapitre premier: De la dette alimentaire
+##### Chapitre I: De la dette alimentaire
 
 ###### A. Débiteurs
 
@@ -4141,7 +4164,7 @@ Le statut juridique de l’enfant sous tutelle est le même que celui de l’enf
 [^art_333-1]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 [^art_333-2]: Nouvelle teneur selon le ch. I 2 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
 
-###### III. Créance des enfants et petits-enfants
+###### III. Créance des enfants et petitsenfants
 
 ###### 1. Conditions
 
@@ -4311,9 +4334,9 @@ L’indivision cesse:
 
 #### Titre dixième: Des mesures personnelles anticipées et des mesures appliquées de plein droit
 
-##### Chapitre premier: Des mesures personnelles anticipées
+##### Chapitre I: Des mesures personnelles anticipées
 
-##### Sous-chapitre premier: Du mandat pour cause d’inaptitude
+##### Sous-chapitre I: Du mandat pour cause d’inaptitude
 
 ###### Art. 359[^art_359-1] <a id="art-359"></a>
 
@@ -4466,7 +4489,7 @@ Le mandataire peut demander à l’autorité de protection de l’adulte d’int
 
 ##### Chapitre II: Des mesures appliquées de plein droit aux personnes incapables de discernement
 
-##### Sous-chapitre premier: De la représentation par le conjoint ou par le partenaire enregistré
+##### Sous-chapitre I: De la représentation par le conjoint ou par le partenaire enregistré
 
 ###### A. Conditions et étendue du pouvoir de représentation
 
@@ -4556,7 +4579,7 @@ Le traitement des troubles psychiques d’une personne incapable de discernement
 
 <sup>3</sup> Elle agit d’office ou à la demande du médecin ou d’une autre personne proche de la personne incapable de discernement.
 
-##### Sous-chapitre III: De la personne résidant dans un établissement médico-social
+##### Sous-chapitre III: De la personne résidant dans un établissement médicosocial
 
 ###### A. Contrat d’assistance
 
@@ -4621,7 +4644,7 @@ Les cantons assujettissent les institutions qui accueillent des personnes incapa
 
 #### Titre onzième: Des mesures prises par l’autorité
 
-##### Chapitre premier: Des principes généraux
+##### Chapitre I: Des principes généraux
 
 ###### A. But
 
@@ -4644,7 +4667,7 @@ Les cantons assujettissent les institutions qui accueillent des personnes incapa
 
 ##### Chapitre II: Des curatelles
 
-##### Sous-chapitre premier: Dispositions générales
+##### Sous-chapitre I: Dispositions générales
 
 ###### A. Conditions
 
@@ -5157,7 +5180,7 @@ Les règles sur les mesures limitant la liberté de mouvement d’une personne r
 
 #### Titre douzième: De l’organisation de la protection de l’adulte
 
-##### Chapitre premier: Des autorités et de la compétence à raison du lieu
+##### Chapitre I: Des autorités et de la compétence à raison du lieu
 
 ###### A. Autorité de protection de l’adulte
 
@@ -5507,7 +5530,7 @@ Le conjoint ou le partenaire enregistré survivant a droit:[^art_462-2]
 
 ###### Art. 465[^art_465-1] <a id="art-465"></a>
 
-[^art_465-1]: Abrogé par le ch. I 3 de la LF du 30 juin 1972, avec effet au 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_465-1]: Abrogé par le ch. I 3 de la LF du 30 juin 1972, avec effet au 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ##### D. Canton et commune
 
@@ -5519,7 +5542,7 @@ A défaut d’héritiers, la succession est dévolue au canton du dernier domici
 
 #### Titre quatorzième: Des dispositions pour cause de mort
 
-##### Chapitre premier: De la capacité de disposer
+##### Chapitre I: De la capacité de disposer
 
 ###### A. Par testament
 
@@ -5679,7 +5702,7 @@ L’héritier réservataire peut être déshérité par disposition pour cause d
 
 <sup>4</sup> La libéralité pour cause de mort faite à un animal est réputée charge de prendre soin de l’animal de manière appropriée.[^art_482-1]
 
-[^art_482-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_482-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
 
 ###### C. Institution d’héritier
 
@@ -6349,7 +6372,7 @@ Le renonçant obligé par la réduction à restituer tout ou partie des prestati
 
 #### Titre seizième: Des effets de la dévolution
 
-##### Chapitre premier: Des mesures de sûreté
+##### Chapitre I: Des mesures de sûreté
 
 ###### A. En général
 
@@ -6836,7 +6859,7 @@ L’action du légataire se prescrit par dix ans à compter soit du jour où il 
 
 #### Titre dix-septième: Du partage
 
-##### Chapitre premier: De la succession avant le partage
+##### Chapitre I: De la succession avant le partage
 
 ###### A. Effets de l’ouverture de la succession
 
@@ -7189,7 +7212,7 @@ Le partage peut être rescindé pour les mêmes causes que les autres contrats.
 
 <sup>2</sup> Sauf disposition contraire, les dispositions s’appliquant aux choses sont également valables pour les animaux.
 
-[^art_641a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_641a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
 
 ##### B. Etendue du droit de propriété
 
@@ -7402,7 +7425,7 @@ Les dispositions relatives à l’exclusion d’un copropriétaire s’appliquen
 
 <sup>3</sup> Le juge prend les mesures provisionnelles nécessaires, en particulier pour le placement provisoire de l’animal.
 
-[^art_651a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_651a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
 
 ###### II. Propriété commune
 
@@ -7441,7 +7464,7 @@ La dissolution de la propriété de plusieurs sur les entreprises et les immeubl
 
 #### Titre dix-neuvième: De la propriété foncière
 
-##### Chapitre premier: De l’objet, de l’acquisition et de la perte de la propriété foncière
+##### Chapitre I: De l’objet, de l’acquisition et de la perte de la propriété foncière
 
 ###### A. Objet
 
@@ -8425,8 +8448,8 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 <sup>2</sup> Les cantons désignent l’autorité au sens de l’al. 1.[^art_720a-2]
 
-[^art_720a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463; FF 2002 3885 5418).
-[^art_720a-2]: Cet al. entre en vigueur le 1er avril 2004.
+[^art_720a-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_720a-2]: Cet al. entre en vigueur le 1er avr. 2004.
 
 ###### 2. Garde de la chose et vente aux enchères
 
@@ -8452,8 +8475,8 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 <sup>3</sup> Si la chose a été trouvée dans une maison habitée ou dans des locaux et installations affectés à un service public, le maître de la maison, le locataire ou l’établissement ont les obligations de celui qui a trouvé la chose, mais ne peuvent réclamer une gratification.
 
-[^art_722-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463; FF 2002 3885 5418).
-[^art_722-2]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_722-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_722-2]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
 
 ###### 4. Trésor
 
@@ -8502,7 +8525,7 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 ###### Art. 727 <a id="art-727"></a>
 
-<sup>1</sup> Lorsque des choses appartenant à divers propriétaires ont été mélangées ou unies de telle sorte qu’il n’est plus possible de les séparer sans détérioration notable, ou qu’au prix d’un travail et de frais excessifs, <br>les intéressés deviennent copropriétaires de la chose nouvelle en raison de la valeur qu’avaient ses parties au moment du mélange ou de l’adjonction.
+<sup>1</sup> Lorsque des choses appartenant à divers propriétaires ont été mélangées ou unies de telle sorte qu’il n’est plus possible de les séparer sans détérioration notable, ou qu’au prix d’un travail et de frais excessifs, les intéressés deviennent copropriétaires de la chose nouvelle en raison de la valeur qu’avaient ses parties au moment du mélange ou de l’adjonction.
 
 <sup>2</sup> Si, dans le mélange ou l’union de deux choses, l’une ne peut être considérée que comme l’accessoire de l’autre, la chose nouvelle est acquise au propriétaire de la partie principale.
 
@@ -8522,7 +8545,7 @@ Celui qui prend possession d’une chose sans maître, avec la volonté d’en d
 
 <sup>3</sup> Les règles établies pour la prescription des créances s’appliquent à la computation des délais, à l’interruption et à la suspension de la prescription acquisitive.
 
-[^art_728-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463; FF 2002 3885 5418).
+[^art_728-1]: Introduit par le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463; FF 2002 3885 5418).
 [^art_728-2]: RS 444.1
 [^art_728-3]: Introduit par l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1869; FF 2002 505).
 
@@ -8536,7 +8559,7 @@ La propriété mobilière ne s’éteint point par la perte de la possession, ta
 
 #### Titre vingt et unième: Des servitudes et des charges foncières
 
-##### Chapitre premier: Des servitudes foncières
+##### Chapitre I: Des servitudes foncières
 
 ###### A. Objet des servitudes
 
@@ -9263,7 +9286,7 @@ Le rachat s’opère pour la somme inscrite au registre foncier comme valeur de 
 
 #### Titre vingt-deuxième: Du gage immobilier
 
-##### Chapitre premier: Dispositions générales
+##### Chapitre I: Dispositions générales
 
 ###### A. Conditions
 
@@ -10003,7 +10026,7 @@ Des obligations nominatives ou au porteur peuvent être garanties par un gage im
 
 #### Titre vingt-troisième: Du gage mobilier
 
-##### Chapitre premier: Du nantissement et du droit de rétention
+##### Chapitre I: Du nantissement et du droit de rétention
 
 ###### Art. 876 à 883[^art_876-1] <a id="art-876"></a> <a id="art-877"></a> <a id="art-878"></a> <a id="art-879"></a> <a id="art-880"></a> <a id="art-881"></a> <a id="art-882"></a> <a id="art-883"></a>
 
@@ -10461,7 +10484,7 @@ L’acquéreur de bonne foi auquel une chose mobilière est transférée à titr
 
 <sup>3</sup> La restitution est soumise d’ailleurs aux règles concernant les droits du possesseur de bonne foi.
 
-[^art_934-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avril 2003 (RO 2003 463 466; FF 2002 3885 5418).
+[^art_934-1]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002 (Animaux), en vigueur depuis le 1er avr. 2003 (RO 2003 463 466; FF 2002 3885 5418).
 [^art_934-2]: RS 444.1
 [^art_934-3]: Introduit par l’art. 32 ch. 1 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1869; FF 2002 505).
 
@@ -11429,7 +11452,7 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 <sup>2</sup> Les personnes âgées de moins de 20 ans au moment de l’entrée en vigueur de la loi fédérale du 7 octobre 1994 peuvent encore, même si elles ont accédé à la majorité, être adoptées selon les dispositions applicables aux adoptions de mineurs, pour autant que la demande soit déposée dans les deux ans qui suivent l’entrée en vigueur de la loi fédérale et avant leur vingtième anniversaire.[^art_12a-3]
 
-[^art_12a-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_12a-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 [^art_12a-2]: Art. 465 CC, dans la teneur du 1er janv. 1912: 1 L’adopté et ses descendants ont envers l’adoptant le même droit de succession que les descendants légitimes. 2 L’adoption ne confère à l’adoptant et à ses parents aucun droit sur la succession de l’adopté.
 [^art_12a-3]: Introduit par le ch. I 1 de la LF du 7 oct. 1994, en vigueur depuis le 1er janv. 1996 (RO 1995 1126; FF 1993 I 1093).
 
@@ -11443,7 +11466,7 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 <sup>3</sup> Les nouvelles dispositions s’appliquent à la procédure de demande; le consentement des parents n’est pas nécessaire.
 
-[^art_12b-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_12b-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### 3. Adoption de personnes majeures ou interdites
 
@@ -11455,7 +11478,7 @@ Les dispositions relatives au changement de régime matrimonial sont applicables
 
 <sup>3</sup> La requête doit être présentée dans les cinq ans dès l’entrée en vigueur des nouvelles dispositions.
 
-[^art_12c-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avril 1973 (RO 1972 2873; FF 1971 I 1222).
+[^art_12c-1]: Introduit par le ch. I 3 de la LF du 30 juin 1972, en vigueur depuis le 1er avr. 1973 (RO 1972 2873; FF 1971 I 1222).
 
 ###### 4. Activité d’intermédiaire en vue d’adoption
 
@@ -12049,9 +12072,13 @@ La loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^
 
 <sup>1</sup> Sont abrogées, à partir de l’entrée en vigueur du présent code, toutes les dispositions contraires des lois civiles fédérales.
 
-<sup>2</sup> Sont notamment abrogés: <br>La loi fédérale du 24 décembre 1874 concernant l’état civil, la tenue des registres qui s’y rapportent et le mariage[^art_60-3];
+<sup>2</sup> Sont notamment abrogés:
 
-La loi fédérale du 22 juin 1881 sur la capacité civile[^art_60-4]; Le code fédéral des obligations du 14 juin 1881[^art_60-5].
+La loi fédérale du 24 décembre 1874 concernant l’état civil, la tenue des registres qui s’y rapportent et le mariage[^art_60-3];
+
+La loi fédérale du 22 juin 1881 sur la capacité civile[^art_60-4];
+
+Le code fédéral des obligations du 14 juin 1881[^art_60-5].
 
 <sup>3</sup> Demeurent en vigueur les lois spéciales concernant les chemins de fer, les postes, les télégraphes et téléphones, l’hypothèque et la liquidation forcée des chemins de fer, le travail dans les fabriques, la responsabilité civile des fabricants et autres chefs d’industrie, de même que toutes les lois se rapportant au droit des obligations et aux transactions mobilières et qui ont été promulguées en complément du code fédéral du 14 juin 1881[^art_60-6].
 
@@ -12078,7 +12105,7 @@ La loi fédérale du 22 juin 1881 sur la capacité civile[^art_60-4]; Le code f�
 
 ### Titre sixième: Du régime matrimonial
 
-#### Chapitre premier: Dispositions générales
+#### Chapitre I: Dispositions générales
 
 ##### A. Régime légal ordinaire
 
