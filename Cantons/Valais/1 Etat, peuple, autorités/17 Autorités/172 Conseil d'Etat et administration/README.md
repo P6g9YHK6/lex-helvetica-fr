@@ -35,5 +35,5 @@
 | [172.5](172.5%20Loi%20r%C3%A9gissant%20les%20institutions%20%C3%A9tatiques%20de%20pr%C3%A9voyance.md) | Loi régissant les institutions étatiques de prévoyance |  | 2007-01-01 | 2014-01-01 |
 | [172.510](172.510%20R%C3%A8glement%20concernant%20l%27assembl%C3%A9e%20des%20d%C3%A9l%C3%A9gu%C3%A9s%20de%20CPVAL.md) | Règlement concernant l'assemblée des délégués de CPVAL |  | 2010-01-01 | 2010-01-01 |
 | [172.520](172.520%20D%C3%A9cision%20concernant%20la%20d%C3%A9termination%20des%20taux%20de%20couverture%20initiaux%20de%20CPVAL%20et%20la%20constitution%E2%80%A6.md) | Décision concernant la détermination des taux de couverture initiaux de CPVAL et la constitution d'une réserve de fluctuations de valeur |  | 2013-12-31 | 2013-12-31 |
-| [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2011-01-01 |
+| [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2016-04-01 |
 | [172.61](172.61%20Loi%20supprimant%20une%20instance%20de%20recours%20administratif.md) | Loi supprimant une instance de recours administratif |  | 1996-03-15 | 1996-03-15 |
