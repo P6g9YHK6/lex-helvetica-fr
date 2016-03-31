@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [821.22.11](821.22.11%20Arr%C3%AAt%C3%A9%20d%E2%80%99ex%C3%A9cution%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20stup%C3%A9fiants.md) | Arrêté d’exécution de la législation fédérale sur les stupéfiants |  | 1979-03-16 | 2013-10-01 ([FR 2014_009](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3905/pdf_file)) |
+| [821.22.11](821.22.11%20Ordonnance%20sur%20les%20stup%C3%A9fiants.md) | Ordonnance sur les stupéfiants |  | 1979-03-16 | 2016-04-01 ([FR 2016_059](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4573/pdf_file)) |
