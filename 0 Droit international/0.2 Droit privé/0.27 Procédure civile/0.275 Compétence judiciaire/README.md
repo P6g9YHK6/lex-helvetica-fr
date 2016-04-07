@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.275.12](0.275.12%20Convention%20concernant%20la%20comp%C3%A9tence%20judiciaire%2C%20la%20reconnaissance%E2%80%A6%20%28avec%20prot.%20et%20annexes%29.md) | Convention du 30 octobre 2007 concernant la compétence judiciaire, la reconnaissance et l'exécution des décisions en matière civile et commerciale (Convention de Lugano, CL) (avec prot. et annexes) | CL | 2011-01-01 | 2014-07-01 ([RO 2014 4703](https://fedlex.data.admin.ch/eli/oc/2014/792)) |
+| [0.275.12](0.275.12%20Convention%20concernant%20la%20comp%C3%A9tence%20judiciaire%2C%20la%20reconnaissance%E2%80%A6%20%28avec%20prot.%20et%20annexes%29.md) | Convention du 30 octobre 2007 concernant la compétence judiciaire, la reconnaissance et l'exécution des décisions en matière civile et commerciale (Convention de Lugano, CL) (avec prot. et annexes) | CL | 2011-01-01 | 2016-04-08 ([RO 2017 113](https://fedlex.data.admin.ch/eli/oc/2017/32)) |
