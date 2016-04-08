@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2014-05-15"
+version_date: "2016-04-09"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -136,6 +136,10 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 - k) fixer la participation du condamné aux frais d’exécution de la peine ou de la mesure qu’il subit (art. 380, al. 2, CP).
 
 3 Le département de la sécurité et de l’économie (8) assure le suivi administratif du dossier de toutes les personnes exécutant sous son autorité une peine privative de liberté ou une mesure. 4 D’office et par écrit, il transmet au Ministère public toutes les informations et pièces qui sont nécessaires à ce dernier pour requérir une décision du Tribunal d’application des peines et des mesures. 5 Par voie de règlement, le Conseil d’Etat peut déléguer les compétences du département de la sécurité et de l’économie (8) à ses offices ou services, à l’exception de celles prévues à l’alinéa 1, lettre d. 6 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
+
+#### Art. 5A(9) Devoir d’information <a id="art-5a"></a>
+
+Coopération 1 Les médecins, les psychologues et tout autre intervenant thérapeutique, d’une part, le département de la sécurité et de l’économie et la direction de l’établissement d’exécution de la peine ou de la mesure, d’autre part, se tiennent réciproquement et spontanément informés de tout élément nécessaire à l’accomplissement de leurs missions respectives. Etat de nécessité 2 Les médecins, les psychologues et tout autre intervenant thérapeutique informent sans délai le département de la sécurité et de l’économie ou la direction de l’établissement d’exécution de la peine ou de la mesure de tout fait dont ils ont connaissance et qui serait de nature à faire craindre pour la sécurité de la personne détenue, celle de l’établissement, du personnel, des intervenants et des codétenus ou celle de la collectivité, pour autant que le danger soit imminent et impossible à détourner autrement d’une part, et que les intérêts sauvegardés par une telle information l’emportent sur l’intérêt au maintien du secret professionnel d’autre part (art. 17 CP). Evaluation de la dangerosité 3 Les médecins, les psychologues et tout autre intervenant thérapeutique peuvent communiquer aux autorités compétentes, au sens des articles 3 et 5 de la présente loi ou à tout expert mandaté par elles, tout fait pertinent de nature à influencer la peine ou la mesure en cours, permettant d’évaluer le caractère dangereux d’une personne condamnée à une peine ou à une mesure, ou de se prononcer sur un éventuel allègement dans l’exécution de celle-ci. Ils doivent le faire sur requête spécifique et motivée desdites autorités. Levée du secret professionnel 4 Lorsqu’une information est couverte par le secret professionnel et sous réserve de l’alinéa 2, la personne condamnée est consultée et doit préalablement donner son accord à sa transmission. En cas de refus, les médecins, les psychologues et tout autre intervenant thérapeutique saisissent la commission du secret professionnel instituée par la loi sur la santé, du 7 avril 2006.
 
 #### Art. 6 Conseil d’Etat <a id="art-6"></a>
 
@@ -763,3 +767,4 @@ n.t. : 42, 79/3, 80/3, 83, 85; a. : 3/ze, 11/5
 | 6. n.t. : 25/a | 26.04.2013 | 01.10.2013 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (49/1) | 03.06.2013 | 03.06.2013 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) | 15.05.2014 | 15.05.2014 |
+| 9. n. : 5A | 04.02.2016 | 09.04.2016 |
