@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Actes
 
@@ -19,7 +19,6 @@
 | [K 1 15.08](K%201%2015.08%20R%C3%A8glement%20concernant%20les%20vaccinations%20obligatoires%20et%20facultatives%20%28RVOF%29.md) | Règlement concernant les vaccinations obligatoires et facultatives | RVOF | 1994-01-01 | 2014-05-15 |
 | [K 1 15.12](K%201%2015.12%20R%C3%A8glement%20relatif%20au%20remboursement%20du%20prix%20du%20vaccin%20%28RRV%29.md) | Règlement relatif au remboursement du prix du vaccin | RRV | 1984-01-01 | 1984-01-01 |
 | [K 1 15.16](K%201%2015.16%20R%C3%A8glement%20relatif%20au%20d%C3%A9compte%20des%20frais%20pour%20les%20vaccinations%20publiques%20et%20gratuites%20%28RDFVG%29.md) | Règlement relatif au décompte des frais pour les vaccinations publiques et gratuites | RDFVG | 1986-02-13 | 1986-02-13 |
-| [K 1 15.17](K%201%2015.17%20R%C3%A8glement%20relatif%20au%20remboursement%20des%20mammographies%20de%20d%C3%A9pistage%20du%20cancer%20du%20sein%20%28RRMD%29.md) | Règlement relatif au remboursement des mammographies de dépistage du cancer du sein | RRMD | 2006-01-01 | 2006-01-01 |
 | [K 1 15.18](K%201%2015.18%20R%C3%A8glement%20fixant%20le%20tarif%20relatif%20au%20remboursement%20des%20mammographies%20de%20d%C3%A9pistage%20du%20cancer%E2%80%A6%20%28RTRMD%29.md) | Règlement fixant le tarif relatif au remboursement des mammographies de dépistage du cancer du sein | RTRMD | 2009-01-01 | 2014-05-15 |
 | [K 1 15.24](K%201%2015.24%20R%C3%A8glement%20relatif%20au%20contr%C3%B4le%20sanitaire%20des%20piscines%20et%20bains%20publics%20%28RCSPB%29.md) | Règlement relatif au contrôle sanitaire des piscines et bains publics | RCSPB | 1994-01-01 | 2014-05-15 |
 | [K 1 18](K%201%2018%20Loi%20sur%20l%27interdiction%20de%20fumer%20dans%20les%20lieux%20publics%20%28LIF%29.md) | Loi sur l'interdiction de fumer dans les lieux publics | LIF | 2009-10-31 | 2016-01-01 |
