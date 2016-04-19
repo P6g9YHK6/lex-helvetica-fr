@@ -2,12 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [819.121](819.121%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20%C3%A9quipements%20sous%20pression%20%28Ordonnance%20relative%20aux%20%C3%A9quipements%20sous%E2%80%A6.md) | Ordonnance du 20 novembre 2002 sur la sécurité des équipements sous pression (Ordonnance relative aux équipements sous pression) |  | 2003-01-01 | 2015-07-01 ([RO 2015 1903](https://fedlex.data.admin.ch/eli/oc/2015/366)) |
-| [819.13](819.13%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20ascenseurs%20%28Ordonnance%20sur%20les%20ascenseurs%29.md) | Ordonnance du 23 juin 1999 sur la sécurité des ascenseurs (Ordonnance sur les ascenseurs) |  | 1999-08-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [819.14](819.14%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20machines%20%28Ordonnance%20sur%20les%20machines%2C%20OMach%29.md) | Ordonnance du 2 avril 2008 sur la sécurité des machines (Ordonnance sur les machines, OMach) | OMach | 2009-12-29 | 2011-12-15 ([RO 2011 1755](https://fedlex.data.admin.ch/eli/oc/2011/268)) |
