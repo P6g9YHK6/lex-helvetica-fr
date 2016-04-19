@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [930.111](930.111%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20produits%20%28OSPro%29.md) | Ordonnance du 19 mai 2010 sur la sécurité des produits (OSPro) | OSPro | 2010-07-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [930.111.4](930.111.4%20Ordonnance%20relative%20%C3%A0%20la%20mise%20sur%20le%20march%C3%A9%20et%20%C3%A0%20la%20surveillance%20du%20march%C3%A9%20des%20contenants%E2%80%A6.md) | Ordonnance du 31 octobre 2012 relative à la mise sur le marché et à la surveillance du marché des contenants de marchandises dangereuses (Ordonnance sur les contenants de marchandises dangereuses, OCMD) | OCMD | 2013-01-01 | 2013-01-01 ([RO 2012 6607](https://fedlex.data.admin.ch/eli/oc/2012/797)) |
 | [930.111.5](930.111.5%20Ordonnance%20du%20DEFR%20sur%20l%27ex%C3%A9cution%20de%20la%20surveillance%20du%20march%C3%A9%20conform%C3%A9ment%20%C3%A0%20la%20section%E2%80%A6%20%28OComp-OSPro%29.md) | Ordonnance du DEFR du 18 juin 2010 sur l'exécution de la surveillance du marché conformément à la section 5 de l'ordonnance sur la sécurité des produits (OComp-OSPro) | OComp-OSPro | 2010-07-01 | 2016-04-20 ([RO 2016 215](https://fedlex.data.admin.ch/eli/oc/2016/25)) |
+| [930.112](930.112%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20ascenseurs%20%28Ordonnance%20sur%20les%20ascenseurs%2C%20OAsc%29.md) | Ordonnance du 25 novembre 2015 sur la sécurité des ascenseurs (Ordonnance sur les ascenseurs, OAsc) | OAsc | 2016-04-20 | 2016-04-20 ([RO 2016 219](https://fedlex.data.admin.ch/eli/oc/2016/26)) |
