@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2016-01-01"
+version_date: "2016-04-23"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -337,7 +337,7 @@ Position
 - c) classe 6 à 8 : 1,02% du traitement minimum;
 - d) classe 9 à 33 : 1,00% du traitement minimum.
 
-L'augmentation de base s'applique pour les positions 1 à 3 et 12 à 22. Pour les positions 4 à 11, l'augmentation est fixée à 2,65 fois l'augmentation de base. 3 Le traitement maximum de chaque fonction est atteint par 22 augmentations annuelles successives. 4 Le calcul d’une annuité supplémentaire s'établit au 1 er janvier de chaque année à l'exception du corps enseignant primaire, secondaire et tertiaire (calcul au 1 er septembre de chaque année dès 2010) et du corps enseignant universitaire (1er août de chaque année). Les fractions d'année ne sont pas prises en compte. (46) 5 Les annuités supplémentaires ne sont pas accordées aux membres du personnel bénéficiant d'une classification supérieure à celle prévue normalement pour leur fonction; ces derniers peuvent toutefois demander par la voie de service à réintégrer la classe de traitement prévue normalement pour leur fonction et bénéficier ainsi des annuités supplémentaires.
+L'augmentation de base s'applique pour les positions 1 à 3 et 12 à 22. Pour les positions 4 à 11, l'augmentation est fixée à 2,65 fois l'augmentation de base. 3 Le traitement maximum de chaque fonction est atteint par 22 augmentations annuelles successives. 4 Le calcul du droit à une annuité supplémentaire s'établit au 1er janvier de chaque année à l'exception du corps enseignant primaire, secondaire et tertiaire (calcul au 1 er septembre de chaque année dès 2010) et du corps enseignant universitaire (1er août de chaque année). Les fractions d'année ne sont pas prises en compte dans le calcul du droit à une annuité supplémentaire.(a) 5 Les annuités supplémentaires ne sont pas accordées aux membres du personnel bénéficiant d'une classification supérieure à celle prévue normalement pour leur fonction; ces derniers peuvent toutefois demander par la voie de service à réintégrer la classe de traitement prévue normalement pour leur fonction et bénéficier ainsi des annuités supplémentaires.
 
 #### Art. 3 Traitements « hors classes » <a id="art-3"></a>
 
@@ -375,9 +375,9 @@ L'autorité d'engagement et de nomination est le Conseil d'Etat, respectivement,
 
 1 Durant une période probatoire, le traitement initial peut se situer au-dessous de celui fixé pour la fonction. 2 L’autorité ou l’organe d’engagement ou de nomination fixe la durée de la période probatoire. Il détermine également le traitement initial en tenant compte, notamment, de l’âge de la personne candidate, des années consacrées à l’éducation des enfants, de l’absence de qualifications professionnelles requises ou, à l’inverse, de l’expérience professionnelle antérieure à l’engagement.(19) 3 A l’échéance de la période probatoire et s’il donne satisfaction, le membre du personnel accède à sa classe de fonction. Les conséquences de l’absence de qualification professionnelle sont réservées.
 
-#### Art. 12(46) Augmentations annuelles <a id="art-12"></a>
+#### Art. 12(a) Augmentations annuelles <a id="art-12"></a>
 
-1 Le Conseil d’Etat peut accorder chaque année aux membres du personnel, tout ou partie de l’augmentation annuelle prévue par l’échelle des traitements. Il tient compte de la situation économique et budgétaire. 2 L’augmentation annuelle est perçue par le membre du personnel après 6 mois au moins d’activité dans sa fonction, jusqu’au moment où le maximum de la classe dans laquelle est rangée sa fonction est atteint.
+1 Au début de chaque année civile et après 6 mois au moins d’activité dans sa fonction, le membre du personnel a droit, jusqu’au moment où le maximum de la classe dans laquelle est rangée sa fonction est atteint, à l’augmentation annuelle prévue par l’échelle des traitements.(7) 2 Demeurent réservés les cas où l’autorité d’engagement ou de nomination prononce une sanction disciplinaire affectant les augmentations de traitement.
 
 #### Art. 13(2) Promotions <a id="art-13"></a>
 
@@ -537,7 +537,7 @@ La présente loi entre en vigueur le 1 er janvier 1974.
 
 ### Lconcernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers
 
-Modifications :
+Modifications et commentaire :
 
 | 1. n. : (d. : chap. IV (15-18) >> chap. V (28‑31) ) chap. IV (15-27), 32; | 27.06.1975 | 01.07.1975 |
 |---|---|---|
@@ -615,3 +615,4 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | 44. n. : 23B; a. : 23A | 29.01.2015 | 28.03.2015 |
 | 45. n.t. : 1/1c | 17.09.2015 | 01.01.2016 |
 | 46. n.t. : 2/4, 12 | 17.12.2015 | 01.01.2016 |
+| a. abrogation de la loi 11721 (ad 2/4, 12) | 26.02.2016 | 23.04.2016 |
