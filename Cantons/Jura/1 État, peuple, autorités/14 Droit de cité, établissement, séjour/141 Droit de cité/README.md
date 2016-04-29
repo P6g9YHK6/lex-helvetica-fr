@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
@@ -10,4 +10,3 @@
 |---|---|---|---|---|
 | [141.1](141.1%20Loi%20sur%20le%20droit%20de%20cit%C3%A9.md) | Loi sur le droit de cité |  | 2003-01-01 | 2013-01-01 |
 | [141.11](141.11%20D%C3%A9cret%20concernant%20l%E2%80%99admission%20au%20droit%20de%20cit%C3%A9%20communal%20et%20cantonal%20et%20la%20lib%C3%A9ration%20des%20liens%20de%20ce%E2%80%A6.md) | Décret concernant l’admission au droit de cité communal et cantonal et la libération des liens de ce droit de cité |  | 2003-01-01 | 2013-01-01 |
-| [141.2](141.2%20Loi%20sur%20le%20droit%20de%20cit%C3%A9%20facilit%C3%A9.md) | Loi sur le droit de cité facilité |  | 1978-11-09 | 1978-11-09 |
