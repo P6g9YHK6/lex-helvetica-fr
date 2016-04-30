@@ -4,7 +4,7 @@ nr: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 short: "LFPP"
 link: "https://www.lexfind.ch/fe/de/tol/31612"
-version_date: "2015-09-01"
+version_date: "2016-05-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -129,7 +129,7 @@ La chancellerie d'Etat et le secrétariat général du Grand Conseil vérifient 
 
 ## Art. 7B(8) Rectifications formelles <a id="art-7b"></a>
 
-1 Après l'adoption d'une loi et avant la première publication de l'acte législatif, au sens de l'article 8 de la présente loi, le secrétariat général du Grand Conseil peut, en coordination avec la chancellerie d'Etat, procéder de lui-même à la rectification d'erreurs orthographiques, grammaticales, typographiques ou légistiques, pour autant que ces erreurs soient manifestes et ne modifient en rien l'acte législatif sur le fond.(9) La commission législative en est immédiatement informée. 2 Lorsque la rectification doit intervenir après la première publication de l'acte législatif, au sens de l'article 8 de la présente loi, le secrétariat général du Grand Conseil ou la chancellerie d'Etat la signale au bureau du Grand Conseil, qui la transmet à la commission législative.(9) Celle-ci fait part de ses objections éventuelles au bureau du Grand Conseil dans les plus brefs délais. La rectification est alors intégrée dans l’acte législatif promulgué. 3 Lorsque la rectification doit intervenir après la publication définitive de l'acte législatif, au sens de l’article 13 de la présente loi, la chancellerie d'Etat la signale avant chaque mise à jour du recueil systématique de la législation genevoise au bureau du Grand Conseil, qui la transmet à la commission législative. Celle-ci fait part de ses objections éventuelles au bureau du Grand Conseil dans les plus brefs délais. La chancellerie d'Etat intègre alors les rectifications au texte consolidé publié dans le recueil systématique de la législation genevoise. La même procédure est appliquée aux annexes d'actes législatifs, ainsi qu'à des rapports ou textes explicatifs susceptibles d'être publiés.
+1 Après l’adoption d’une loi et avant la publication de l’acte législatif, au sens de l’article 8 de la présente loi, le secrétariat général du Grand Conseil peut, en coordination avec la chancellerie d’Etat, procéder de lui-même à la rectification d’erreurs orthographiques, grammaticales, typographiques ou légistiques, pour autant que ces erreurs soient manifestes et ne modifient en rien l’acte législatif sur le fond.(14) La commission législative en est immédiatement informée. 2 Lorsque la rectification doit intervenir après la publication de l’acte législatif, au sens de l’article 8 de la présente loi, le secrétariat général du Grand Conseil ou la chancellerie d’Etat la signale au bureau du Grand Conseil, qui la transmet à la commission législative. Celle-ci fait part de ses objections éventuelles au bureau du Grand Conseil dans les plus brefs délais. L’acte législatif rectifié est alors publié avec l’arrêté de promulgation.(14) 3 Lorsque la rectification doit intervenir après la publication de l’arrêté de promulgation de l’acte législatif, au sens de l’article 13 de la présente loi, la chancellerie d’Etat la signale avant chaque mise à jour du recueil systématique de la législation genevoise au bureau du Grand Conseil, qui la transmet à la commission législative.(14) Celle-ci fait part de ses objections éventuelles au bureau du Grand Conseil dans les plus brefs délais. La chancellerie d'Etat intègre alors les rectifications au texte consolidé publié dans le recueil systématique de la législation genevoise. La même procédure est appliquée aux annexes d'actes législatifs, ainsi qu'à des rapports ou textes explicatifs susceptibles d'être publiés.
 
 ## Art. 7C(8) Adaptations terminologiques <a id="art-7c"></a>
 
@@ -139,7 +139,7 @@ La chancellerie d'Etat et le secrétariat général du Grand Conseil vérifient 
 
 La loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, définit la procédure concernant la rectification matérielle apportée à des lois.
 
-## Art. 8 Première publication <a id="art-8"></a>
+## Art. 8 Publication(14) <a id="art-8"></a>
 
 En général 1 Les initiatives populaires, les contreprojets, les lois constitutionnelles et les lois sont transmis par le président du Grand Conseil au Conseil d’Etat pour être publiés. (4) 2 La publication a lieu sans retard dans la Feuille d’avis officielle. Le texte entier doit être publié. (5) 3 Une affiche indique les lois adoptées par le Grand Conseil, en mentionnant simplement leur date, leur intitulé et la date de leur publication dans la Feuille d’avis officielle, ainsi que l’expiration du délai de référendum.(3) 4 Les lois constitutionnelles et les lois que le Grand Conseil décide de soumettre au corps électoral en application de l’article 67, alinéa 3, de la constitution de la République et canton de Genève, du 14 octobre 2012, font l’objet, sur décision du Conseil d’Etat, d’une publication particulière.(11) 5 Sous réserve de l’article 9, ces actes ne peuvent être promulgués qu’après avoir été publiés. (8)
 
@@ -159,9 +159,12 @@ Le Conseil d’Etat doit promulguer, par voie d’arrêtés, les lois constituti
 
 1 Les lois constitutionnelles et les lois acceptées par le corps électoral sont promulguées dans le plus bref délai après la validation des opérations électorales. 2 Les lois soumises au référendum sont promulguées dans le plus bref délai après l’échéance fixée pour l’exercice de ce droit. L’article 109, alinéa 5, de la constitution de la République et canton de Genève, du 14 octobre 2012, est réservé. 3 Les lois munies de la clause d’urgence sont promulguées dans le plus bref délai après leur adoption par le Grand Conseil. L’article 109, alinéa 5, de la constitution de la République et canton de Genève, du 14 octobre 2012, est réservé.
 
-## Art. 13 Publication définitive <a id="art-13"></a>
+## Art. 13 Publication de l’arrêté de promulgation (14) <a id="art-13"></a>
 
-1 L’arrêté de promulgation est publié sans retard dans la Feuille d’avis officielle. (3) 2 Si des circonstances particulières le justifient, il peut être porté à la connaissance du public par tout autre moyen. 3 La publication comprend le texte entier de l’acte promulgué, sauf si son étendue est trop considérable, auquel cas la publication peut être limitée au seul arrêté de promulgation.
+1 L’arrêté de promulgation est publié sans retard dans la Feuille d’avis officielle. (3) 2 Si des circonstances particulières le justifient, il peut être porté à la connaissance du public par tout autre moyen. 3 La publication est limitée au seul arrêté de promulgation, sauf :
+
+- a) en cas de rectification formelle de la loi au sens de l’article 7B, alinéa 2, de la présente loi;
+- b) en cas de promulgation de lois modifiant des limites de zones au sens des articles 15 et 16 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, ou créant des plans de réservation de sites routiers au sens de l’article 8, alinéas 2 et 3, de la loi sur les routes, du 28 avril 1967.(14)
 
 ## Art. 14 Effets <a id="art-14"></a>
 
@@ -252,3 +255,4 @@ n.t. : 5, 8/4, 11, 12
 | 12. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/1) | 21.03.2015 | 21.03.2015 |
 |---|---|---|
 | 13. n.t. : rectification selon 7C/1, B 2 05 (19/1 phr. 1) | 01.09.2015 | 01.09.2015 |
+| 14. n.t. : 7B/1 phr. 1, 7B/2, 7B/3 phr. 1, 8 (note), 13 (note), 13/3 | 29.01.2016 | 01.05.2016 |

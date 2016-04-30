@@ -4,7 +4,7 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2016-03-30"
+version_date: "2016-05-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -55,7 +55,8 @@ Autorités compétentes 1 Les autorités chargées de la nomination des membres 
 
 - a) le conseil interprofessionnel pour la formation, ainsi que les commissions de formation professionnelle, institués par la loi sur la formation professionnelle, du 15 juin 2007;
 - b) la commission consultative cantonale pour l’aménagement du territoire, instituée par la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987; (8)
-- c) la commission cantonale d'éthique de la recherche, instituée par la loi sur la santé, du 7 avril 2006. (10)
+- c) la commission cantonale d'éthique de la recherche, instituée par la loi sur la santé, du 7 avril 2006; (11)
+- d) l’inspection paritaire des entreprises, instituée par la loi sur l’inspection et les relations du travail, du 12 mars 2004. (10)
 
 ### Art. 7 Conditions de nomination <a id="art-7"></a>
 
@@ -180,5 +181,6 @@ Modifications :
 
 n.t. : 2/1, 2/2; a. : 6/2a, 6/2b (d. : 6/2c-d >> 6/2a-b)
 
-| 10. n. : 6/2c | 29.01.2016 | 30.03.2016 |
+| 10. n. : 6/2d | 13.11.2015 | 01.05.2016 |
 |---|---|---|
+| 11. n. : 6/2c | 29.01.2016 | 30.03.2016 |
