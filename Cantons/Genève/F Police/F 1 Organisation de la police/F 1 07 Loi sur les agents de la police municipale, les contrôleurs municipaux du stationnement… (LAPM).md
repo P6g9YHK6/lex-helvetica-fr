@@ -4,7 +4,7 @@ nr: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 short: "LAPM"
 link: "https://www.lexfind.ch/fe/de/tol/31840"
-version_date: "2016-01-01"
+version_date: "2016-05-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 20 février 2009
 
 (Entrée en vigueur : 1er janvier 2010)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l’article 184, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, (5) décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l’article 184, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, (6) décrète ce qui suit :
 
 ## Chapitre I Agents de la police municipale
 
@@ -70,7 +70,7 @@ Lors des engagements mixtes et des engagements sous commandement cantonal, les a
 
 ### Art. 10 Compétence matérielle <a id="art-10"></a>
 
-Le Conseil d’Etat fixe, après consultation des communes :(3) a) les prescriptions cantonales de police que les agents de la police municipale sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant notamment de : 1° la sécurité, la propreté et la salubrité publiques, 2° la tranquillité publique et l'exercice des libertés publiques, 3° l'affichage public, les enseignes et les réclames, 4° la circulation routière, 5° la police rurale, 6° les mesures à prendre pour combattre les épizooties, 7° la surveillance des chiens, 8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement; (6)
+Le Conseil d’Etat fixe, après consultation des communes :(3) a) les prescriptions cantonales de police que les agents de la police municipale sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant notamment de : 1° la sécurité, la propreté et la salubrité publiques, 2° la tranquillité publique et l'exercice des libertés publiques, 3° l'affichage public, les enseignes et les réclames, 4° la circulation routière, 5° la police rurale, 6° les mesures à prendre pour combattre les épizooties, 7° la surveillance des chiens, 8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement; (7)
 
 - b) les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer. (3)
 
@@ -91,7 +91,7 @@ Le Conseil d’Etat fixe, après consultation des communes :(3) a) les prescript
 - b) qui sont inconscientes, en état de détresse ou décédées, si la fouille est nécessaire pour établir leur identité;
 - c) lorsque des raisons de sécurité le justifient.
 
-4 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible. 5 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même sexe. 6 Ils peuvent prononcer une mesure d'éloignement au sens de l'article 22B, alinéa 1, de la loi sur la police, du 26 octobre 1957. 7 L’article 22D de la loi sur la police, du 26 octobre 1957, s’applique par analogie.
+4 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible. 5 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même sexe. 6 Ils peuvent prononcer une mesure d’éloignement au sens de l’article 53 de la loi sur la police, du 9 septembre 2014. (5) 7 L’article 60 de la loi sur la police, du 9 septembre 2014, s’applique par analogie. (5)
 
 ### Art. 11A(3) Contrôle des véhicules et des contenants <a id="art-11a"></a>
 
@@ -165,5 +165,6 @@ n.t. : 1, 5/2, 5/4, 9, 10 phr. 1, 10/b, 11/2, 11/3
 
 | 4. n.t. : rectification selon 216A/3a, B 1 01 (11) | 23.01.2014 | 23.01.2014 |
 |---|---|---|
-| 5. n.t. : cons. | 23.01.2015 | 21.03.2015 |
-| 6. n.t. : 10/a 8°; a. : 10/a 9° | 19.03.2015 | 01.01.2016 |
+| 5. n.t. : 11/6, 11/7 | 09.09.2014 | 01.05.2016 |
+| 6. n.t. : cons. | 23.01.2015 | 21.03.2015 |
+| 7. n.t. : 10/a 8°; a. : 10/a 9° | 19.03.2015 | 01.01.2016 |
