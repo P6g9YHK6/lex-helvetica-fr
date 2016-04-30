@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2015-05-09"
+version_date: "2016-05-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -774,7 +774,7 @@ Le Tribunal des baux et loyers siège dans la composition d’un juge, qui le pr
 
 ##### Art. 91 Dotation <a id="art-91"></a>
 
-1 Le Tribunal pénal est doté de 20 postes de juge titulaire.(18) 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal. 3 20 juges assesseurs sont rattachés au Tribunal criminel. (23)
+1 Le Tribunal pénal est doté de 20 postes de juge titulaire.(18) 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal. 3 20 juges assesseurs sont rattachés au Tribunal criminel. (24)
 
 ##### Art. 92 Allocation des postes <a id="art-92"></a>
 
@@ -915,7 +915,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 #### Art. 116 Compétence <a id="art-116"></a>
 
-1 Le Tribunal administratif de première instance est l’autorité inférieure de recours dans les domaines relevant du droit public, pour lesquels la loi le prévoit. (11) 2 Il connaît en première instance des litiges portant sur les assurances complémentaires à l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mars 1981. 3 Il connaît en tant qu’instance de conciliation des recours portés devant la chambre administrative de la Cour de justice, lorsque la loi le prévoit. (11)
+1 Le Tribunal administratif de première instance est l’autorité inférieure de recours dans les domaines relevant du droit public, pour lesquels la loi le prévoit. (11) 2 Il connaît en première instance des litiges portant sur les assurances complémentaires à l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mars 1981. 3 Il connaît en tant qu’instance de conciliation des recours portés devant la chambre administrative de la Cour de justice, lorsque la loi le prévoit. (11) 4 Il exerce en outre les compétences qui lui sont attribuées par la loi. (22)
 
 ### Titre VIII Cour de justice
 
@@ -1069,9 +1069,9 @@ La chambre constitutionnelle siège dans la composition de 5 juges.
 1 La chambre administrative siège dans la composition de 3 juges. 2 Elle siège dans la composition de 5 juges :
 
 - a) lorsqu’elle entend se prononcer sur une question de principe ou modifier la jurisprudence;
-- b) lorsqu’elle connaît des décisions du Conseil d’Etat; (22)
-- c) lorsqu’elle connaît des décisions du Grand Conseil; (22)
-- d) lorsque le règlement de la juridiction le prévoit. (22)
+- b) lorsqu’elle connaît des décisions du Conseil d’Etat; (23)
+- c) lorsqu’elle connaît des décisions du Grand Conseil; (23)
+- d) lorsque le règlement de la juridiction le prévoit. (23)
 
 ###### Art. 132 Compétence <a id="art-132"></a>
 
@@ -1252,6 +1252,8 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 
 130B, 143/11, 143/12; n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2
 
-22\. a. : rectification selon 216A/3a, B 1 01 (131/2b ( d. : 131/2c-e >> 131/2b-d)) 13.11.2014 13.11.2014
+22\. n. : 116/4 09.09.2014 01.05.2016
 
-23\. n.t. : 91/3 12.03.2015 09.05.2015
+23\. a. : rectification selon 216A/3a, B 1 01 (131/2b ( d. : 131/2c-e >> 131/2b-d)) 13.11.2014 13.11.2014
+
+24\. n.t. : 91/3 12.03.2015 09.05.2015

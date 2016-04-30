@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2016-04-23"
+version_date: "2016-05-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -28,8 +28,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 - a) le personnel du pouvoir judiciaire;
 - b) le personnel des établissements publics médicaux;
-- c) les fonctions qui relèvent de la loi sur l’instruction publique, du 17 septembre 2015, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013;(45)
-- d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
+- c) les fonctions qui relèvent de la loi sur l’instruction publique, du 17 septembre 2015, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013;(46)
+- d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 9 septembre 2014; (43)
 - e) les fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984.
 
 2 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis.
@@ -341,7 +341,7 @@ L'augmentation de base s'applique pour les positions 1 à 3 et 12 à 22. Pour le
 
 #### Art. 3 Traitements « hors classes » <a id="art-3"></a>
 
-1 Le Conseil d’Etat peut, pour tenir compte de circonstances exceptionnelles, attribuer aux titulaires de certaines fonctions exigeant des connaissances tout à fait spéciales ou comportant des responsabilités particulièrement importantes un traitement annuel « hors classes » qu’il fixe lui-même sans être tenu de se conformer aux minimums ou aux maximums prévus à l’article 2. 2 Il ne peut prendre une telle décision que sous réserve de l’article 96 de la constitution de la République et canton de Genève, du 14 octobre 2012. (43) 3 Les autres autorités ou organes de nomination doivent préalablement requérir l’approbation du Conseil d’Etat agissant en sa qualité d’autorité de surveillance sur l’application de la présente loi.
+1 Le Conseil d’Etat peut, pour tenir compte de circonstances exceptionnelles, attribuer aux titulaires de certaines fonctions exigeant des connaissances tout à fait spéciales ou comportant des responsabilités particulièrement importantes un traitement annuel « hors classes » qu’il fixe lui-même sans être tenu de se conformer aux minimums ou aux maximums prévus à l’article 2. 2 Il ne peut prendre une telle décision que sous réserve de l’article 96 de la constitution de la République et canton de Genève, du 14 octobre 2012. (44) 3 Les autres autorités ou organes de nomination doivent préalablement requérir l’approbation du Conseil d’Etat agissant en sa qualité d’autorité de surveillance sur l’application de la présente loi.
 
 #### Art. 4 Classement des fonctions <a id="art-4"></a>
 
@@ -443,9 +443,9 @@ Lors du décès de membres du personnel, leur conjoint ou partenaire enregistré
 
 1 Lors de leur mise à la retraite, et après au moins 10 ans d’activité au sein de l’administration, les membres du personnel reçoivent leur dernier traitement mensuel doublé. 2 Le dernier traitement des membres du personnel qui touchent une rente-pont AVS n’est pas doublé.
 
-### Art. 23A(44) <a id="art-23a"></a>
+### Art. 23A(45) <a id="art-23a"></a>
 
-### Art. 23B(44) Personnel médical <a id="art-23b"></a>
+### Art. 23B(45) Personnel médical <a id="art-23b"></a>
 
 Dès l'entrée en vigueur de la loi 11328, du 29 janvier 2015, et jusqu'à l'entrée en vigueur d'une nouvelle évaluation des fonctions mais au plus tard jusqu'au 31 décembre 2017, les médecins des HUG dès la classe 27 exerçant des responsabilités hiérarchiques peuvent percevoir une indemnité, égale à 8,3% de leur salaire annuel, versée en 13 mensualités. Le traitement, indemnité incluse, ne peut dépasser le montant correspondant à la classe 33, position 14, de l'échelle des traitements. Le Conseil d'Etat fixe par règlement la liste des bénéficiaires.
 
@@ -611,8 +611,9 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | 40. n. : 40; n.t. : 1/1c, titre V | 29.08.2013 | 01.04.2014 |
 | 41. n.t. : 23 | 03.10.2013 | 01.01.2014 |
 | 42. n.t. : 9/3 | 04.10.2013 | 01.01.2014 |
-| 43. n.t. : 3/2 | 23.01.2015 | 21.03.2015 |
-| 44. n. : 23B; a. : 23A | 29.01.2015 | 28.03.2015 |
-| 45. n.t. : 1/1c | 17.09.2015 | 01.01.2016 |
-| 46. n.t. : 2/4, 12 | 17.12.2015 | 01.01.2016 |
+| 43. n.t. : 1/1d | 09.09.2014 | 01.05.2016 |
+| 44. n.t. : 3/2 | 23.01.2015 | 21.03.2015 |
+| 45. n. : 23B; a. : 23A | 29.01.2015 | 28.03.2015 |
+| 46. n.t. : 1/1c | 17.09.2015 | 01.01.2016 |
+| 47. n.t. : 2/4, 12 | 17.12.2015 | 01.01.2016 |
 | a. abrogation de la loi 11721 (ad 2/4, 12) | 26.02.2016 | 23.04.2016 |
