@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2016-01-01"
+version_date: "2016-05-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -26,8 +26,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 La présente loi s’applique :
 
-- a) aux membres du personnel administratif, technique et manuel de l’administration cantonale; (24)
-- b) aux fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 26 octobre 1957;
+- a) aux membres du personnel administratif, technique et manuel de l’administration cantonale; (25)
+- b) aux fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 9 septembre 2014; (24)
 - c) aux fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
 - d) aux membres du personnel du pouvoir judiciaire;
 - e) au personnel des établissements publics médicaux, sous réserve des dispositions particulières applicables au personnel médical énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux;
@@ -36,7 +36,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 2 Les fonctions qui relèvent des lois :
 
-- a) sur l’instruction publique, du 17 septembre 2015;(25)
+- a) sur l’instruction publique, du 17 septembre 2015;(26)
 - b) sur l’université, du 13 juin 2008, en tant qu’elles ne sont pas exercées par des membres du corps administratif et technique;
 - c) sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013, en tant qu’elles ne sont pas exercées par des membres du corps administratif et technique,(23)
 
@@ -218,7 +218,7 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 ##### Art. 31 Recours contre une décision de résiliation des rapports de service <a id="art-31"></a>
 
-1 Peut recourir à la chambre administrative de la Cour de justice (21) pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés. 2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration.(26) 3 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. (26) 4 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l’exclusion de tout autre élément de rémunération; concernant un employé, l’indemnité ne peut être supérieure à 6 mois.(26)
+1 Peut recourir à la chambre administrative de la Cour de justice (21) pour violation de la loi tout membre du personnel dont les rapports de service ont été résiliés. 2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration.(27) 3 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. (27) 4 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut à l’exclusion de tout autre élément de rémunération; concernant un employé, l’indemnité ne peut être supérieure à 6 mois.(27)
 
 ##### Art. 31A(1) Recours en matière de certificat de travail <a id="art-31a"></a>
 
@@ -286,6 +286,7 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du t
 | 21. n.t. : rectification selon 7C/1, B 2 05 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) | 01.01.2011 | 01.01.2011 |
 | 22. n. : 1/1g | 18.03.2011 | 01.01.2012 |
 | 23. n. : 1/2c | 29.08.2013 | 01.04.2014 |
-| 24. n.t. : 1/1a | 23.01.2015 | 21.03.2015 |
-| 25. n.t. : 1/2a | 17.09.2015 | 01.01.2016 |
-| 26. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 | 16.10.2015 | 19.12.2015 |
+| 24. n.t. : 1/1b | 09.09.2014 | 01.05.2016 |
+| 25. n.t. : 1/1a | 23.01.2015 | 21.03.2015 |
+| 26. n.t. : 1/2a | 17.09.2015 | 01.01.2016 |
+| 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 | 16.10.2015 | 19.12.2015 |
