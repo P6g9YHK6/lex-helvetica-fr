@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [814.31](814.31%20Loi%20sur%20la%20protection%20des%20eaux%20contre%20la%20pollution%20%28LPEP%29.md) | Loi sur la protection des eaux contre la pollution | LPEP | 2005-07-01 | 2014-09-01 |
+| [814.31](814.31%20Loi%20sur%20la%20protection%20des%20eaux%20contre%20la%20pollution%20%28LPEP%29.md) | Loi sur la protection des eaux contre la pollution | LPEP | 2005-07-01 | 2016-05-01 |
 | [814.31.1](814.31.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20protection%20des%20eaux%20contre%20la%20pollution%20%28RLPEP%29.md) | Règlement d'application de la loi du 17 septembre 1974 sur la protection des eaux contre la pollution | RLPEP | 1993-12-03 | 1993-12-03 |
 | [814.31.1.1](814.31.1.1%20Arr%C3%AAt%C3%A9%20sur%20les%20mesures%20de%20protection%20des%20eaux%20%C3%A0%20prendre%20lors%20de%20la%20construction%E2%80%A6%20%28APSF%29.md) | Arrêté sur les mesures de protection des eaux à prendre lors de la construction et de l'exploitation de silos à fourrage | APSF | 1991-07-01 | 1991-07-01 |
 | [814.31.1.2](814.31.1.2%20R%C3%A8glement%20sur%20l%27entretien%20des%20installations%20particuli%C3%A8res%20d%27%C3%A9puration%20des%20eaux%20us%C3%A9es%20m%C3%A9nag%C3%A8res%E2%80%A6%20%28RIEEU%29.md) | Règlement sur l'entretien des installations particulières d'épuration des eaux usées ménagères et des installations de prétraitement industrielles | RIEEU | 1994-01-19 | 2009-03-01 |
