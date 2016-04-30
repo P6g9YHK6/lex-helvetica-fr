@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [559.111](559.111%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20au%20concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%E2%80%A6.md) | Arrêté portant adhésion de la République et Canton du Jura au concordat réglant la coopération en matière de police en Suisse romande |  | 2000-07-01 | 2000-07-01 |
+| [559.111](559.111%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20au%20concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%E2%80%A6.md) | Arrêté portant adhésion de la République et Canton du Jura au concordat réglant la coopération en matière de police en Suisse romande |  | 2000-07-01 | 2016-05-01 |
 | [559.115](559.115%20Arr%C3%AAt%C3%A9%20portant%20approbation%20du%20concordat%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9.md) | Arrêté portant approbation du concordat sur les entreprises de sécurité |  | 2004-09-01 | 2015-11-01 |
 | [559.115.1](559.115.1%20D%C3%A9cret%20portant%20introduction%20du%20concordat%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9.md) | Décret portant introduction du concordat sur les entreprises de sécurité |  | 2000-09-01 | 2000-09-01 |
 | [559.170](559.170%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20entre%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20et%20la%20R%C3%A9publique%E2%80%A6.md) | Arrêté portant approbation de la convention entre la République et Canton du Jura et la République et Canton de Genève relative au traitement électronique des données de police |  | 1993-01-01 | 1993-01-01 |
