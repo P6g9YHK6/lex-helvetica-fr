@@ -14,8 +14,8 @@
 | [A 2 08.01](A%202%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27information%20du%20public%2C%20l%27acc%C3%A8s%20aux%20documents%E2%80%A6%20%28RIPAD%29.md) | Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles | RIPAD | 2011-12-29 | 2016-01-27 |
 | [A 2 09](A%202%2009%20Loi%20instituant%20les%20num%C3%A9ros%20d%E2%80%99identification%20personnels%20communs%20%28LNIP%29.md) | Loi instituant les numéros d’identification personnels communs | LNIP | 2013-12-01 | 2013-12-01 |
 | [A 2 10](A%202%2010%20Loi%20sur%20les%20effets%20et%20l%27application%20des%20lois%20%28LEAL%29.md) | Loi sur les effets et l'application des lois | LEAL | 1959-04-01 | 1959-04-01 |
-| [A 2 15](A%202%2015%20Loi%20sur%20la%20prestation%20des%20serments%20%28LSer%29.md) | Loi sur la prestation des serments | LSer | 2002-03-01 | 2002-03-01 |
-| [A 2 20](A%202%2020%20Loi%20sur%20les%20commissions%20officielles%20%28LCOf%29.md) | Loi sur les commissions officielles | LCOf | 2002-03-01 | 2016-03-30 |
+| [A 2 15](A%202%2015%20Loi%20sur%20la%20prestation%20des%20serments%20%28LSer%29.md) | Loi sur la prestation des serments | LSer | 2002-03-01 | 2016-05-01 |
+| [A 2 20](A%202%2020%20Loi%20sur%20les%20commissions%20officielles%20%28LCOf%29.md) | Loi sur les commissions officielles | LCOf | 2002-03-01 | 2016-05-01 |
 | [A 2 20.01](A%202%2020.01%20R%C3%A8glement%20sur%20les%20commissions%20officielles%20%28RCOf%29.md) | Règlement sur les commissions officielles | RCOf | 2010-06-01 | 2016-01-01 |
 | [A 2 25](A%202%2025%20Loi%20sur%20les%20fondations%20de%20droit%20public%20%28LFond%29.md) | Loi sur les fondations de droit public | LFond | 1959-04-01 | 2015-03-21 |
 | [A 2 30](A%202%2030%20Loi%20sur%20la%20computation%20des%20d%C3%A9lais%20%C3%A9ch%C3%A9ant%20un%20samedi%20%28LD%C3%A9lais%29.md) | Loi sur la computation des délais échéant un samedi | LDélais | 1963-08-02 | 1963-08-02 |
