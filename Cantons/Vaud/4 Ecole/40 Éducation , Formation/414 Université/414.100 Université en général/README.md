@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [414.11](414.11%20Loi%20sur%20l%27Universit%C3%A9%20de%20Lausanne%20%28LUL%29.md) | Loi sur l'Université de Lausanne | LUL | 2005-01-01 | 2011-02-01 |
-| [414.11.1](414.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27Universit%C3%A9%20de%20Lausanne%20%28RLUL%29.md) | Règlement d'application de la loi du 6 juillet 2004 sur l'Université de Lausanne | RLUL | 2005-04-01 | 2014-01-01 |
+| [414.11.1](414.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27Universit%C3%A9%20de%20Lausanne%20%28RLUL%29.md) | Règlement d'application de la loi du 6 juillet 2004 sur l'Université de Lausanne | RLUL | 2005-04-01 | 2016-05-01 |
 | [414.11.1.1](414.11.1.1%20R%C3%A8glement%20sur%20les%20assistants%20%C3%A0%20l%27Universit%C3%A9%20de%20Lausanne%20%28RA-UL%29.md) | Règlement sur les assistants à l'Université de Lausanne | RA-UL | 2004-08-20 | 2007-09-01 |
 | [414.11.1.2](414.11.1.2%20R%C3%A8glement%20fixant%20la%20r%C3%A9mun%C3%A9ration%20des%20assistants%20%C3%A0%20l%27Universit%C3%A9%20de%20Lausanne%20%28RRA-UL%29%20%282005%29.md) | Règlement fixant la rémunération des assistants à l'Université de Lausanne | RRA-UL | 2005-01-01 | 2015-01-01 |
 | [414.11.1.3](414.11.1.3%20R%C3%A8glement%20sur%20les%20taxes%20d%27immatriculation%2C%20d%27inscription%20aux%20cours%20et%20aux%20examens%20per%C3%A7ues%20par%E2%80%A6%20%28RTI-UL%29.md) | Règlement sur les taxes d'immatriculation, d'inscription aux cours et aux examens perçues par l'Université de Lausanne | RTI-UL | 2011-07-01 | 2011-07-01 |
