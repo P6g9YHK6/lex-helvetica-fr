@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -14,11 +14,12 @@
 | [173.113.3](173.113.3%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tence%20du%20Gouvernement%20au%20D%C3%A9partement%20de%20l%E2%80%99Education%20concernant%E2%80%A6.md) | Ordonnance portant délégation de compétence du Gouvernement au Département de l’Education concernant l’engagement d’employés de l’Etat, rattachés à la section d’archéologie et de paléontologie de l’Office cantonal de la culture, dont le financement est assuré par la Confédération dans le cadre du projet A16 |  | 2006-01-01 | 2006-01-01 |
 | [173.21](173.21%20Ordonnance%20concernant%20l%27occupation%20de%20logements%20de%20fonction.md) | Ordonnance concernant l'occupation de logements de fonction |  | 2005-01-01 | 2005-01-01 |
 | [173.411](173.411%20D%C3%A9cret%20sur%20les%20traitements%20du%20personnel%20de%20l%27Etat.md) | Décret sur les traitements du personnel de l'Etat |  | 1996-01-01 | 2015-01-01 |
-| [173.411.01](173.411.01%20Ordonnance%20sur%20les%20traitements%20du%20personnel%20de%20l%27Etat.md) | Ordonnance sur les traitements du personnel de l'Etat |  | 2015-01-01 | 2015-01-01 |
+| [173.411.01](173.411.01%20Ordonnance%20sur%20les%20traitements%20du%20personnel%20de%20l%27Etat.md) | Ordonnance sur les traitements du personnel de l'Etat |  | 2015-01-01 | 2016-05-01 |
 | [173.411.02](173.411.02%20Ordonnance%20concernant%20la%20commission%20paritaire%20d%E2%80%99%C3%A9valuation%20et%20de%20classification%20des%20fonctions.md) | Ordonnance concernant la commission paritaire d’évaluation et de classification des fonctions |  | 1991-09-24 | 2014-03-01 |
 | [173.411.1](173.411.1%20D%C3%A9cret%20fixant%20le%20traitement%20des%20membres%20du%20Gouvernement.md) | Décret fixant le traitement des membres du Gouvernement |  | 1990-01-01 | 2015-01-01 |
 | [173.411.11](173.411.11%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20horaires%20et%20de%20d%C3%A9placement%20dues%20aux%20anciens%20membres%E2%80%A6.md) | Ordonnance concernant les indemnités horaires et de déplacement dues aux anciens membres du Gouvernement pour l’exécution des mandats qui leur sont confiés |  | 1991-10-01 | 1991-10-01 |
 | [173.411.2](173.411.2%20R%C3%A8glement%20sur%20le%20syst%C3%A8me%20d%27%C3%A9valuation%20des%20fonctions%20et%20des%20t%C3%A2ches%20particuli%C3%A8res.md) | Règlement sur le système d'évaluation des fonctions et des tâches particulières |  | 1985-03-05 | 2015-10-12 |
+| [173.411.21](173.411.21%20Arr%C3%AAt%C3%A9%20fixant%20la%20classification%20des%20fonctions%20et%20des%20t%C3%A2ches%20particuli%C3%A8res%20du%20personnel%20de%20l%E2%80%99Etat.md) | Arrêté fixant la classification des fonctions et des tâches particulières du personnel de l’Etat |  | 2016-05-01 | 2016-05-01 |
 | [173.413.201](173.413.201%20Arr%C3%AAt%C3%A9%20portant%20augmentation%20des%20traitements%20en%20vue%20de%20leur%20adaptation%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté portant augmentation des traitements en vue de leur adaptation au coût de la vie |  | 2001-01-01 | 2001-01-01 |
 | [173.413.204](173.413.204%20Arr%C3%AAt%C3%A9%20concernant%20l%E2%80%99adaptation%20des%20traitements%20au%20co%C3%BBt%20de%20la%20vie.md) | Arrêté concernant l’adaptation des traitements au coût de la vie |  | 2003-01-01 | 2003-01-01 |
 | [173.441](173.441%20Directives%20concernant%20la%20r%C3%A9tribution%20des%20jeunes%20gens%20et%20des%20jeunes%20filles%20affect%C3%A9s%2C%20durant%20leurs%E2%80%A6.md) | Directives concernant la rétribution des jeunes gens et des jeunes filles affectés, durant leurs vacances, à des travaux que leur confient certaines écoles cantonales ou d’autres services de I’Etat jurassien |  | 1981-06-09 | 1981-06-09 |
