@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2016-03-30 |
+| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2016-05-14 |
 | [K 1 03.04](K%201%2003.04%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20d%C3%A9partement%20de%20l%E2%80%99emploi%2C%20des%20affaires%20sociales%E2%80%A6%20%28REmDEAS%29.md) | Règlement fixant les émoluments perçus par le département de l’emploi, des affaires sociales et de la santé et ses services | REmDEAS | 2006-09-01 | 2016-03-23 |
 | [K 1 06](K%201%2006%20Loi%20sur%20le%20r%C3%A9seau%20de%20soins%20et%20le%20maintien%20%C3%A0%20domicile%20%28LSDom%29.md) | Loi sur le réseau de soins et le maintien à domicile | LSDom | 2010-02-01 | 2012-01-01 |
 | [K 1 06.01](K%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20r%C3%A9seau%20de%20soins%20et%20le%20maintien%20%C3%A0%20domicile%20%28RSDom%29.md) | Règlement d'application de la loi sur le réseau de soins et le maintien à domicile | RSDom | 2010-02-01 | 2016-04-27 |
