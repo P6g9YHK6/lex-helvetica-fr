@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2016-03-30"
+version_date: "2016-05-14"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -401,17 +401,18 @@ Un professionnel de la santé ne peut porter un titre ou se référer à une for
 
 ### Section 2 Droit de pratique
 
-#### Art. 74 Principe <a id="art-74"></a>
+#### Art. 74(17) Principe <a id="art-74"></a>
 
-Une personne n’a le droit de pratiquer une profession de la santé que si elle est au bénéfice d’une autorisation de pratique délivrée par le département.
+1 Une personne n’a le droit de pratiquer une profession de la santé que si elle est au bénéfice d’une autorisation de pratique délivrée par le département ou a suivi le processus d’annonce, prévu par la loi fédérale sur les professions médicales universitaires, du 23 juin 2006. 2 En vertu de la loi fédérale portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, du 14 décembre 2012, les professionnels de santé ayant acquis leurs qualifications à l’étranger et désirant fournir des prestations en Suisse pour une période maximale de 90 jours civils doivent s’annoncer.
 
 #### Art. 75 Autorisation de pratique <a id="art-75"></a>
 
-1 L’autorisation de pratique est délivrée au professionnel de la santé qui :
+1 L’autorisation de pratique est délivrée au professionnel de la santé :
 
-- a) possède le diplôme ou le titre requis en fonction de la profession ou un titre équivalent reconnu par le département;
-- b) ne souffre pas d’affections physiques ou psychiques incompatibles avec l’exercice de sa profession; (15)
-- c) n’est pas frappé d’interdiction de pratiquer temporaire ou définitive ou ne fait pas l’objet de sanction administrative ou de condamnation pénale pour une faute professionnelle grave ou répétée ou pour un comportement indigne de sa profession.(15)
+- a) qui possède le diplôme ou le titre requis en fonction de la profession ou un titre équivalent reconnu par le département;
+- b) qui ne souffre pas d’affections physiques ou psychiques incompatibles avec l’exercice de sa profession;
+- c) qui, en Suisse ou à l’étranger, n’est pas frappé d’interdiction de pratiquer temporaire ou définitive ou ne fait pas l’objet de sanction administrative ou de condamnation pénale pour une faute professionnelle grave ou répétée ou pour un comportement indigne de sa profession;
+- d) dont la pratique, en Suisse ou à l’étranger, n’engendre pas un risque sérieux de mise en danger de la santé ou de la vie des patients. (17)
 
 2 Lorsque le professionnel de la santé est au bénéfice d’une autorisation de pratiquer dans un autre canton, le département peut lui demander de lui fournir une copie conforme et actuelle de cette autorisation.(4) 3 Le Conseil d’Etat établit la liste des documents à joindre à la demande d’autorisation de pratiquer. (15)
 
@@ -423,7 +424,7 @@ Un professionnel de la santé qui entend exercer son activité au-delà de 70 an
 
 ##### Art. 79 Inscription dans les registres <a id="art-79"></a>
 
-1 Le département tient, par profession, un registre dans lequel sont inscrites les autorisations délivrées. 2 Les registres sont publics. 3 Les professionnels de la santé inscrits dans les registres sont tenus d’informer le département de tout fait pouvant entraîner une modification de leur inscription. 4 L’exercice d’une profession médicale universitaire est exclusif de toute autre profession régie par la présente loi, à l’exception du médecin qui est également dentiste. Il en va de même de l’exercice des professions d’assistant-médecin, d’assistant en médecine dentaire, d’assistant-pharmacien, d’assistant-vétérinaire, de droguiste, d’opticien et de préparateur en pharmacie. Les autres professions de la santé ne sont pas exclusives les unes des autres dans les limites définies, par voie réglementaire, par le Conseil d’Etat après consultation des associations professionnelles concernées.(4)
+1 Le département tient un registre dans lequel sont inscrites, par profession, les autorisations délivrées, ainsi que les annonces et déclarations enregistrées. (17) 2 Les registres sont publics. 3 Les professionnels de la santé inscrits dans les registres sont tenus d’informer le département de tout fait pouvant entraîner une modification de leur inscription. 4 L’exercice d’une profession médicale universitaire est exclusif de toute autre profession régie par la présente loi, à l’exception du médecin qui est également dentiste. Il en va de même de l’exercice des professions d’assistant-médecin, d’assistant en médecine dentaire, d’assistant-pharmacien, d’assistant-vétérinaire, de droguiste, d’opticien et de préparateur en pharmacie. Les autres professions de la santé ne sont pas exclusives les unes des autres dans les limites définies, par voie réglementaire, par le Conseil d’Etat après consultation des associations professionnelles concernées.(4)
 
 ### Section 3 Droits et devoirs
 
@@ -549,7 +550,7 @@ Le département encourage le développement de systèmes d’assurance qualité,
 
 ### Art. 102 Autorisation d’assistance pharmaceutique <a id="art-102"></a>
 
-1 Les institutions de santé visées à l’article 100, alinéa 2, lettre a, doivent disposer des services d’un pharmacien responsable et d’un local, notamment pour le stockage des médicaments, adapté à ses besoins. Une autorisation particulière d’assistance pharmaceutique lui est alors délivrée par le département. 2 Les médicaments que le pharmacien responsable commande sont destinés exclusivement aux patients hospitalisés. 3 L’institution peut demander à être exemptée de cette obligation si elle ne traite qu’un volume restreint de médicaments.
+1 Les établissements médicaux privés et publics doivent disposer des services d’un pharmacien responsable et d’un local, notamment pour le stockage des médicaments, adapté à leurs besoins. Une autorisation d’assistance pharmaceutique leur est alors délivrée par le département.(17) 2 Les médicaments que le pharmacien responsable commande sont destinés exclusivement aux patients hospitalisés. 3 Le département peut exempter de cette obligation les institutions ne dispensant pas de soins stationnaires si elles ne traitent qu’un volume restreint de médicaments. (17)
 
 ### Art. 103 Durée <a id="art-103"></a>
 
@@ -685,7 +686,7 @@ Professionnels de la santé 1 Les autorités compétentes pour prononcer des san
 2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a ou d. Institutions de santé 3 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des institutions de santé sont les suivantes : (15) a) la commission de surveillance, s’agissant des avertissements, des blâmes et des amendes jusqu’à 50 000 F;
 
 - b) le département, s’agissant de la limitation ou du retrait de l’autorisation d’exploitation, de la limitation ou du retrait des autorisations en matière de produits thérapeutiques;
-- c) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 10 000 F. Pratiques complémentaires
+- c) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 10 000 F.
 
 4 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des personnes exerçant des pratiques complémentaires sont les suivantes : (15) a) le département, s’agissant des avertissements, des blâmes, des amendes jusqu’à 20 000 F et de la limitation ou de l’interdiction de recourir à une pratique complémentaire;
 
@@ -827,3 +828,4 @@ n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr
 
 | 16. n.t. : 61, 62, 63, 64 | 29.01.2016 | 30.03.2016 |
 |---|---|---|
+| 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 | 18.03.2016 | 14.05.2016 |
