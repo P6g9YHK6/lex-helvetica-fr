@@ -4,7 +4,7 @@ nr: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 short: "LGEPA"
 link: "https://www.lexfind.ch/fe/de/tol/30983"
-version_date: "2014-05-15"
+version_date: "2016-05-14"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -136,7 +136,7 @@ L'établissement affecte à la prise en charge des résidants le personnel néce
 
 #### Art. 17 Rapports de travail et rémunération du personnel <a id="art-17"></a>
 
-1 Les rapports de travail entre les établissements et leur personnel sont régis par le droit privé. 2 L'échelle des traitements de l'ensemble du personnel suit les mêmes principes que ceux appliqués aux membres du personnel de l'Etat et des établissements hospitaliers. 3 Le personnel des établissements est affilié à la Caisse de prévoyance de l'Etat de Genève. Sont réservés les droits du personnel, ou, si elle existe, de la représentation des travailleurs au choix de leur institution de prévoyance conformément à l’article 11 de la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin 1982.(2) 4 Une convention collective de travail règle les autres questions relatives aux rapports de travail. (2)
+1 Les rapports de travail entre les établissements et leur personnel sont régis par le droit privé. 2 L'échelle des traitements de l'ensemble du personnel suit les mêmes principes que ceux appliqués aux membres du personnel de l'Etat et des établissements hospitaliers. 3 Une convention collective de travail règle les autres questions relatives aux rapports de travail. (4)
 
 #### Art. 18 Formation du personnel <a id="art-18"></a>
 
@@ -297,7 +297,7 @@ Remboursement des subventions d'investissement accordées 1 Le département peut
 - c) le nombre de places se réduit de manière significative;
 - d) le bien ayant fait l'objet de la subvention est vendu.
 
-2 Il est tenu compte de la nature du bien concerné et de sa durée d'utilisation pour déterminer le montant à restituer. 3 Toute constitution, pendant la durée mentionnée à l'alinéa 1, d'un droit de gage sur un bien ayant fait l'objet d'une subvention doit être approuvée préalablement par le département. 4 Les subventions d'investissement octroyées avant l'entrée en vigueur de la modification du 14 novembre 2008 de l'article 24, alinéa 2, de la loi relative aux établissements médicosociaux accueillant des personnes âgées, du 3 octobre 1997, sont régies par la présente disposition pour la partie de la subvention non encore acquise au bénéficiaire selon les anciennes règles. Loyers actuels 5 Le département règle le cadre de calcul applicable aux loyers et charges dédiés aux immeubles, sur la base de l'article 30 de la présente loi. Autorisation d'exploitation 6 Les autorisations d'exploitation accordées sur la base de la loi relative aux établissements médicaux-sociaux accueillant des personnes âgées, du 3 octobre 1997, valent autorisation d'exploitation au sens des articles 6 et suivants de la présente loi. 7 Les projets de construction en cours, selon les anciennes dispositions, sont réexaminés à la lumière des dispositions prévues par la présente loi, s'agissant notamment des standards, des équipements, des prix de pension et des loyers.
+2 Il est tenu compte de la nature du bien concerné et de sa durée d'utilisation pour déterminer le montant à restituer. 3 Toute constitution, pendant la durée mentionnée à l'alinéa 1, d'un droit de gage sur un bien ayant fait l'objet d'une subvention doit être approuvée préalablement par le département. 4 Les subventions d'investissement octroyées avant l'entrée en vigueur de la modification du 14 novembre 2008 de l'article 24, alinéa 2, de la loi relative aux établissements médicosociaux accueillant des personnes âgées, du 3 octobre 1997, sont régies par la présente disposition pour la partie de la subvention non encore acquise au bénéficiaire selon les anciennes règles. Loyers actuels 5 Le département règle le cadre de calcul applicable aux loyers et charges dédiés aux immeubles, sur la base de l'article 30 de la présente loi. Autorisation d'exploitation 6 Les autorisations d'exploitation accordées sur la base de la loi relative aux établissements médicaux-sociaux accueillant des personnes âgées, du 3 octobre 1997, valent autorisation d'exploitation au sens des articles 6 et suivants de la présente loi. Projets d'investissements en cours 7 Les projets de construction en cours, selon les anciennes dispositions, sont réexaminés à la lumière des dispositions prévues par la présente loi, s'agissant notamment des standards, des équipements, des prix de pension et des loyers. 8 L'abrogation de l'article 17, alinéa 3, de la présente loi n'a pas d'incidence pour les établissements qui, au moment de l'entrée en vigueur de cette modification, sont affiliés à la Caisse de prévoyance de l'Etat de Genève en raison de leur affiliation antérieure à l'une des caisses de prévoyance ayant fusionné en application de l'article 60 de la loi instituant la Caisse de prévoyance de l'Etat de Genève, du 14 septembre 2012.(4)
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -311,5 +311,6 @@ Modifications :
 |---|---|---|
 | 2. n. : (d. : 17/3 >> 17/4) 17/3 | 14.09.2012 | 23.03.2013 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 15.05.2014 | 15.05.2014 |
+| 4. n. : 42/8; a. : 17/3 (d. : 17/4 >> 17/3) | 18.03.2016 | 14.05.2016 |
 
-Projets d'investissements en cours
+Modifications du 18 mars 2016 – Affiliation à la CPEG
