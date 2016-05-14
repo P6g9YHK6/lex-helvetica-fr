@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2016-03-30"
+version_date: "2016-05-15"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -18,13 +18,13 @@ du 18 décembre 1987
 
 (Entrée en vigueur : 15 février 1989)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 3 et 106 de la loi fédérale sur la circulation routière, du 19 décembre 1958; vu la loi fédérale sur les amendes d’ordre infligées aux usagers de la route, du 24 juin 1970, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 3 et 106 de la loi fédérale sur la circulation routière, du 19 décembre 1958; vu la loi fédérale sur les amendes d’ordre (31), du 24 juin 1970, décrète ce qui suit :
 
 ## Chapitre I Champ d’application
 
 ### Art. 1 Législation fédérale <a id="art-1"></a>
 
-La présente loi régit l’application de la loi fédérale sur la circulation routière, du 19 décembre 1958, de la loi fédérale sur les amendes d’ordre infligées aux usagers de la route, du 24 juin 1970, ainsi que de leurs dispositions d’exécution.
+La présente loi régit l’application de la loi fédérale sur la circulation routière, du 19 décembre 1958, de la loi fédérale sur les amendes d’ordre (31), du 24 juin 1970, ainsi que de leurs dispositions d’exécution.
 
 ## Chapitre II Réglementation et restriction de la circulation
 
@@ -252,3 +252,4 @@ Modifications et commentaire :
 | 28. n. : 8B, 8C, 8D | 16.04.2015 | 01.08.2015 |
 | 29. n.t. : 9 | 27.08.2015 | 31.10.2015 |
 | 30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3 | 28.01.2016 | 30.03.2016 |
+| 31. n.t. : rectification selon 7C/1, B 2 05 (cons., 1) | 15.05.2016 | 15.05.2016 |
