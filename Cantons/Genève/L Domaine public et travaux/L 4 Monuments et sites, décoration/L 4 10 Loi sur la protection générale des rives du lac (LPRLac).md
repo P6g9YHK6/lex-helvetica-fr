@@ -4,7 +4,7 @@ nr: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 short: "LPRLac"
 link: "https://www.lexfind.ch/fe/de/tol/31689"
-version_date: "2014-09-06"
+version_date: "2016-05-17"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -65,9 +65,9 @@ La hauteur des remblayages, terrasses, talus et murs est limitée à un mètre a
 
 2 Afin de ménager les vues, les clôtures visées à l’alinéa 1, lettre a, doivent être discontinues.
 
-## Art. 11 Frondaisons <a id="art-11"></a>
+## Art. 11(12) Frondaisons <a id="art-11"></a>
 
-Le cadre végétal existant doit être sauvegardé. Au besoin, la direction générale de la nature et du paysage (5) peut demander qu’il soit adapté.(2) Les plantations nouvelles doivent s’intégrer au site tout en ménageant les vues. Un plan d’aménagements paysagers doit être joint à la requête d’autorisation de construire en cas de modification de l’état extérieur des lieux.
+Le cadre végétal existant doit être sauvegardé. Au besoin, la direction générale de l'agriculture et de la nature peut demander qu’il soit adapté. Les plantations nouvelles doivent s’intégrer au site tout en ménageant les vues. Un plan d’aménagements paysagers doit être joint à la requête d’autorisation de construire en cas de modification de l’état extérieur des lieux.
 
 ## Art. 12 Morcellement <a id="art-12"></a>
 
@@ -78,9 +78,9 @@ Toute division parcellaire peut être subordonnée au dépôt d’une demande pr
 - c) les aménagements extérieurs tels que voies d’accès et places de parc;
 - d) le calcul du rapport des surfaces.
 
-## Art. 13 Dérogation <a id="art-13"></a>
+## Art. 13(12) Dérogation <a id="art-13"></a>
 
-Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11 de la présente loi après consultation de la commune, de la commission des monuments, de la nature et des sites, le cas échéant de la direction générale de la nature et du paysage(5) et de la commission consultative de la diversité biologique.(2)
+Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11 de la présente loi après consultation de la commune, de la commission des monuments, de la nature et des sites, le cas échéant de la direction générale de l'agriculture et de la nature, de la direction générale de l'eau et de la commission consultative de la diversité biologique.
 
 ## Art. 14 Restrictions du droit de propriété <a id="art-14"></a>
 
@@ -110,3 +110,4 @@ Modifications :
 | 9. n.t. : rectification selon 7C/1, B 2 05 (2/1) | 04.03.2013 | 04.03.2013 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (3/2, 6/3) | 15.05.2014 | 15.05.2014 |
 | 11. n.t. : 2/1 | 05.06.2014 | 06.09.2014 |
+| 12. n.t. : 11, 13 | 18.03.2016 | 17.05.2016 |

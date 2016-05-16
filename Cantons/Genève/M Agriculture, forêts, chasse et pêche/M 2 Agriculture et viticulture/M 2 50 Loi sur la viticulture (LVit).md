@@ -4,7 +4,7 @@ nr: "M 2 50"
 title: "Loi sur la viticulture"
 short: "LVit"
 link: "https://www.lexfind.ch/fe/de/tol/31692"
-version_date: "2015-12-19"
+version_date: "2016-05-17"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -41,7 +41,7 @@ Le département a notamment pour tâches :
 - a) de tenir à jour le cadastre viticole par commune, ainsi que les plans des appellations d’origine contrôlées (AOC), et de prendre toute mesure afin de faire respecter l’affectation des zones en fonction de la destination de la production;
 - b) de tenir à jour le registre des vignes et d’établir les droits de production en vue de la valorisation du raisin;
 - c) d’organiser le blocage-financement;
-- d) de confier toute tâche au service de la production et du développement agricoles (3) visant à promouvoir la qualité des vins, à donner toute information utile au sujet de la viticulture biologique et de la production intégrée et à maintenir un bon état sanitaire du vignoble et d’ordonner toute mesure appropriée dans le but de prévenir les maladies ou infestations de la vigne;
+- d) de confier toute tâche à la direction générale de l'agriculture et de la nature visant à promouvoir la qualité des vins, à donner toute information utile au sujet de la viticulture biologique et de la production intégrée et à maintenir un bon état sanitaire du vignoble et d’ordonner toute mesure appropriée dans le but de prévenir les maladies ou infestations de la vigne;(8)
 - e) d'assurer la promotion des vins genevois et de toute autre forme de valorisation du raisin et, à cet effet, de se charger de la perception, du recouvrement et, de manière plus générale, de la gestion du fonds viti-vinicole.(1)
 
 ### Art. 4 Compétences du département chargé de la santé <a id="art-4"></a>
@@ -235,3 +235,4 @@ n.t. : 2/1, 23/1, 24/1, 25, 27; a. : 5
 | 5. n.t. : 33/1 | 26.09.2010 | 01.01.2011 |
 | 6. n.t. : 6/2 | 15.10.2015 | 19.12.2015 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (2/2) | 19.12.2015 | 19.12.2015 |
+| 8. n.t. : 3/d | 18.03.2016 | 17.05.2016 |
