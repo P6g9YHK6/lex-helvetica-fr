@@ -4,7 +4,7 @@ nr: "M 5 38"
 title: "Loi instituant une commission consultative de la diversité biologique"
 short: "LCCDB"
 link: "https://www.lexfind.ch/fe/de/tol/31691"
-version_date: "2015-03-21"
+version_date: "2016-05-17"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -61,7 +61,7 @@ La présente loi a pour but d’instituer une commission consultative de la dive
 
 ## Art. 5 Vice-présidence et secrétariat <a id="art-5"></a>
 
-1 La commission désigne un vice-président, choisi parmi ses membres, qui supplée le président en l’absence de ce dernier. 2 Elle organise librement son bureau, dont elle fixe les attributions. 3 La direction générale de la nature et du paysage (2) assiste aux séances de la commission et des sous-commissions avec voix consultative. Elle assure le secrétariat de la commission.
+1 La commission désigne un vice-président, choisi parmi ses membres, qui supplée le président en l’absence de ce dernier. 2 Elle organise librement son bureau, dont elle fixe les attributions. 3 La direction générale de l'agriculture et de la nature assiste aux séances de la commission et des sous-commissions avec voix consultative. Elle assure le secrétariat de la commission.(7)
 
 ## Art. 6 Fonctionnement <a id="art-6"></a>
 
@@ -100,3 +100,4 @@ Modifications :
 | 4. n. : 3/1d | 14.09.2012 | 10.11.2012 |
 | 5. n. : 3/5 | 24.01.2014 | 04.02.2015 |
 | 6. n.t. : 4/3a, 4/3f, 6/4 | 23.01.2015 | 21.03.2015 |
+| 7. n.t. : 5/3 | 18.03.2016 | 17.05.2016 |
