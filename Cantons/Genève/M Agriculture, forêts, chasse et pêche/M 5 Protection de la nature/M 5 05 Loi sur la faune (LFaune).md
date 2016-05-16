@@ -4,7 +4,7 @@ nr: "M 5 05"
 title: "Loi sur la faune"
 short: "LFaune"
 link: "https://www.lexfind.ch/fe/de/tol/31577"
-version_date: "2015-03-21"
+version_date: "2016-05-17"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -119,9 +119,9 @@ Le département fixe les restrictions liées à la fréquentation des emplacemen
 
 Le ramassage d’oeufs d’espèces de la faune indigène est prohibé. Demeurent réservés les prélèvements à but scientifique préalablement autorisés.
 
-### Art. 21(2) Animaux blessés ou tués <a id="art-21"></a>
+### Art. 21(14) Animaux blessés ou tués <a id="art-21"></a>
 
-Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, à la direction générale de la nature et du paysage(8) ou au service de la consommation et des affaires vétérinaires.
+Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, à la direction générale de l'agriculture et de la nature ou au service de la consommation et des affaires vétérinaires.
 
 ## Chapitre V Dégâts à la propriété
 
@@ -160,7 +160,7 @@ Les conducteurs de véhicules doivent prendre toutes précautions utiles pour ne
 
 ### Art. 28 Agents <a id="art-28"></a>
 
-1 Les agents de la direction générale de la nature et du paysage (8) sont chargés de la surveillance. 2 Les agents de la force publique peuvent être requis.
+1 Les agents de la direction générale de l'agriculture et de la nature sont chargés de la surveillance. (14) 2 Les agents de la force publique peuvent être requis.
 
 ### Art. 29 Contrôle <a id="art-29"></a>
 
@@ -192,7 +192,7 @@ Celui qui tue illicitement un gibier ou un animal protégé est tenu au paiement
 
 #### Art. 37 Commission consultative de régulation de la faune (13) <a id="art-37"></a>
 
-Compétence et composition 1 Il est institué une commission consultative de régulation de la faune, formée des représentants des associations de protection des animaux et de la nature. Cette commission est chargée de donner au Conseil d’Etat tous préavis utiles quant aux mesures de régulation de la faune.(13) 2 La commission est formée de deux membres, dont un désigné par les milieux de protection de la nature et un par ceux de la protection des animaux. Ces représentants sont également membres de droit de la commission consultative de la diversité biologique.(2) 3 Un représentant de la direction générale de la nature et du paysage (8) assiste aux séances de la commission, avec voix consultative. Il peut être fait appel, en cas de besoin, au vétérinaire cantonal.(2)
+Compétence et composition 1 Il est institué une commission consultative de régulation de la faune, formée des représentants des associations de protection des animaux et de la nature. Cette commission est chargée de donner au Conseil d’Etat tous préavis utiles quant aux mesures de régulation de la faune.(13) 2 La commission est formée de deux membres, dont un désigné par les milieux de protection de la nature et un par ceux de la protection des animaux. Ces représentants sont également membres de droit de la commission consultative de la diversité biologique.(2) 3 Un représentant de la direction générale de l'agriculture et de la nature assiste aux séances de la commission, avec voix consultative. Il peut être fait appel, en cas de besoin, au vétérinaire cantonal.(14)
 
 #### Art. 38 Rapport de gestion <a id="art-38"></a>
 
@@ -266,3 +266,4 @@ Modifications :
 | 11. n.t. : rectification selon 7C/1, B 2 05 (5/2) | 03.09.2012 | 03.09.2012 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (5/2) | 15.05.2014 | 15.05.2014 |
 | 13. n.t. : 8, 16 (note), 16/1, 37 (note), 37/1 | 23.01.2015 | 21.03.2015 |
+| 14. n.t. : 21, 28/1, 37/3 | 18.03.2016 | 17.05.2016 |
