@@ -4,7 +4,7 @@ nr: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 short: "LPRArve"
 link: "https://www.lexfind.ch/fe/de/tol/31479"
-version_date: "2014-05-15"
+version_date: "2016-05-17"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -36,17 +36,17 @@ Le Conseil d’Etat peut établir, au fur et à mesure des besoins, et plus part
 
 Les dispositions de l’article 26 de la loi sur les eaux, du 5 juillet 1961, sont notamment applicables.
 
-## Art. 5 Requêtes en autorisation de construire <a id="art-5"></a>
+## Art. 5(7) Requêtes en autorisation de construire <a id="art-5"></a>
 
-Les requêtes en autorisation de construire font l’objet, notamment, d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant de la direction générale de la nature et du paysage(3) et de la commission consultative de la diversité biologique. (1)
+Les requêtes en autorisation de construire font l’objet, notamment, d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant de la direction générale de l'agriculture et de la nature, ainsi que de la commission consultative de la diversité biologique.
 
 ## Art. 6 Secteurs inconstructibles <a id="art-6"></a>
 
 1 La rénovation, la transformation, l’agrandissement de peu d’importance, ou la reconstruction de bâtiments et d’installations existants, peuvent être autorisés. 2 Sous réserve de constructions ou aménagement d’intérêt général dont l’emplacement est imposé par leur destination, aucune construction ou installation nouvelle, aucune route ou chemin carrossable, aucun parc de stationnement, aucune modification du relief du terrain existant, aucune clôture ne peuvent être réalisés à l’intérieur des secteurs inconstructibles délimités par le plan visé à l’article 2. 3 Les constructions nécessaires à l’activité agricole et horticole peuvent être autorisées pour autant qu’elles n’entrent pas en contradiction avec le but de la présente loi et ne portent pas atteinte au site. L’article 20 de la loi d’application de la loi fédérale sur l’aménagement du territoire est applicable pour le surplus. 4 L’aménagement de chemins pédestres et d’emplacements pour les promeneurs ainsi que la réalisation de certains ouvrages utiles à la protection contre l’érosion peuvent être autorisés.
 
-## Art. 7 Frondaisons <a id="art-7"></a>
+## Art. 7(7) Frondaisons <a id="art-7"></a>
 
-Le cadre végétal doit être sauvegardé. Au besoin, la direction générale de la nature et du paysage (3) et la commission consultative de la diversité biologique peuvent demander qu’il soit adapté.(1) Les plantations nouvelles, d’essences locales, doivent s’intégrer au site tout en ménageant les vues. Un plan des aménagements paysagers doit être joint à la requête d’autorisation en cas de modification de l’état extérieur des lieux.
+Le cadre végétal doit être sauvegardé. Au besoin, la direction générale de l'agriculture et de la nature et la commission consultative de la diversité biologique peuvent demander qu’il soit adapté. Les plantations nouvelles, d’essences locales, doivent s’intégrer au site tout en ménageant les vues. Un plan des aménagements paysagers doit être joint à la requête d’autorisation en cas de modification de l’état extérieur des lieux.
 
 ## Art. 8 Mesures particulières <a id="art-8"></a>
 
@@ -83,3 +83,4 @@ Modifications :
 | 4. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2) | 03.09.2012 | 03.09.2012 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (12) | 04.03.2013 | 04.03.2013 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2) | 15.05.2014 | 15.05.2014 |
+| 7. n.t. : 5, 7 | 18.03.2016 | 17.05.2016 |
