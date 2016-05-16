@@ -26,4 +26,4 @@
 | [H 1 60](H%201%2060%20Loi%20sur%20le%20d%C3%A9veloppement%20des%20infrastructures%20ferroviaires%20%28LDIF-GE%29.md) | Loi sur le développement des infrastructures ferroviaires | LDIF-GE | 2011-03-29 | 2014-02-15 |
 | [H 1 70](H%201%2070%20Loi%20sur%20les%20infrastructures%20de%20transport%20issues%20du%20projet%20d%27agglom%C3%A9ration%E2%80%A6%20%28LITAgglo%29.md) | Loi sur les infrastructures de transport issues du projet d'agglomération franco-valdo-genevois | LITAgglo | 2011-03-29 | 2011-03-29 |
 | [H 1 80](H%201%2080%20Loi%20sur%20la%20mobilit%C3%A9%20douce%20%28LMD%29.md) | Loi sur la mobilité douce | LMD | 2011-08-30 | 2011-08-30 |
-| [H 1 80.01](H%201%2080.01%20R%C3%A8glement%20sur%20la%20mobilit%C3%A9%20douce%20%28RMD%29.md) | Règlement sur la mobilité douce | RMD | 2013-12-04 | 2014-05-28 |
+| [H 1 80.01](H%201%2080.01%20R%C3%A8glement%20sur%20la%20mobilit%C3%A9%20douce%20%28RMD%29.md) | Règlement sur la mobilité douce | RMD | 2013-12-04 | 2016-05-17 |
