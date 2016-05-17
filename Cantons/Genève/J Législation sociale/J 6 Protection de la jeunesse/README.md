@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [J 6 20.04](J%206%2020.04%20R%C3%A8glement%20sur%20la%20surveillance%20des%20mineurs%20%28RSM%29.md) | Règlement sur la surveillance des mineurs | RSM | 1993-09-01 | 2016-01-01 |
 | [J 6 25](J%206%2025%20Loi%20sur%20l%27accueil%20et%20le%20placement%20d%E2%80%99enfants%20hors%20du%20foyer%20familial%20%28LAPEF%29.md) | Loi sur l'accueil et le placement d’enfants hors du foyer familial | LAPEF | 2005-01-18 | 2012-09-03 |
 | [J 6 25.01](J%206%2025.01%20R%C3%A8glement%20sur%20l%27accueil%20et%20le%20placement%20d%27enfants%20hors%20du%20foyer%20familial%20%28RAPEF%29.md) | Règlement sur l'accueil et le placement d'enfants hors du foyer familial | RAPEF | 2007-09-13 | 2015-01-21 |
+| [J 6 25.04](J%206%2025.04%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20pour%20les%20familles%20d%27accueil%20avec%20h%C3%A9bergement%20%28RIFAH%29.md) | Règlement fixant les indemnités pour les familles d'accueil avec hébergement | RIFAH | 2016-05-18 | 2016-05-18 |
 | [J 6 26.04](J%206%2026.04%20R%C3%A8glement%20fixant%20la%20contribution%20des%20p%C3%A8re%20et%20m%C3%A8re%20aux%20frais%20d%27entretien%20du%20mineur%20plac%C3%A9%20hors%E2%80%A6%20%28RCFEMP%29.md) | Règlement fixant la contribution des père et mère aux frais d'entretien du mineur placé hors du foyer familial ou en structures d'enseignement spécialisé de jour | RCFEMP | 2007-12-18 | 2016-01-27 |
 | [J 6 29](J%206%2029%20Loi%20sur%20les%20structures%20d%27accueil%20de%20la%20petite%20enfance%20et%20sur%20l%27accueil%20familial%20de%20jour%20%28LSAPE%29.md) | Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour | LSAPE | 2004-01-10 | 2015-12-19 |
 | [J 6 29.01](J%206%2029.01%20R%C3%A8glement%20sur%20les%20structures%20d%27accueil%20de%20la%20petite%20enfance%20et%20sur%20l%27accueil%20familial%20de%20jour%20%28RSAPE%29.md) | Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour | RSAPE | 2005-12-29 | 2015-09-01 |
