@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [F 1 05.12](F%201%2005.12%20R%C3%A8glement%20concernant%20l%E2%80%99interdiction%20d%E2%80%99%C3%A9tablir%20des%20copies%20autres%20que%20celles%20qui%20sont%20destin%C3%A9es%E2%80%A6%20%28RIC%29.md) | Règlement concernant l’interdiction d’établir des copies autres que celles qui sont destinées au service | RIC | 1997-11-13 | 2014-05-15 |
 | [F 1 05.15](F%201%2005.15%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20et%20frais%20des%20services%20de%20police%20%28REmPol%29.md) | Règlement sur les émoluments et frais des services de police | REmPol | 2002-06-27 | 2014-05-15 |
 | [F 1 05.18](F%201%2005.18%20R%C3%A8glement%20concernant%20les%20chiens%20de%20police%20%28RChPol%29.md) | Règlement concernant les chiens de police | RChPol | 1976-01-01 | 1976-01-01 |
+| [F 1 05.20](F%201%2005.20%20R%C3%A8glement%20instituant%20le%20conseil%20consultatif%20de%20s%C3%A9curit%C3%A9%20%28RCCS%29.md) | Règlement instituant le conseil consultatif de sécurité | RCCS | 2016-05-25 | 2016-05-25 |
 | [F 1 05.24](F%201%2005.24%20R%C3%A8glement%20relatif%20aux%20soins%20m%C3%A9dicaux%20des%20fonctionnaires%20de%20police%20et%20de%20la%20prison%20%28RSMPP%29.md) | Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison | RSMPP | 1994-01-01 | 2014-05-15 |
 | [F 1 05.27](F%201%2005.27%20R%C3%A8glement%20relatif%20aux%20accidents%20de%20service%20des%20fonctionnaires%20du%20corps%20de%20police%E2%80%A6%20%28RASPP%29.md) | Règlement relatif aux accidents de service des fonctionnaires du corps de police et de la prison | RASPP | 1983-01-01 | 2011-01-01 |
 | [F 1 07](F%201%2007%20Loi%20sur%20les%20agents%20de%20la%20police%20municipale%2C%20les%20contr%C3%B4leurs%20municipaux%20du%20stationnement%E2%80%A6%20%28LAPM%29.md) | Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes | LAPM | 2010-01-01 | 2016-05-01 |
