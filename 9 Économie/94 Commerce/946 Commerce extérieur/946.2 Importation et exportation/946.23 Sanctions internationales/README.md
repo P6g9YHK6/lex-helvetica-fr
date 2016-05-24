@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -16,7 +16,6 @@
 | [946.231.121.8](946.231.121.8%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Burundi.md) | Ordonnance du 4 décembre 2015 instituant des mesures à l'encontre du Burundi |  | 2015-12-04 | 2015-12-04 ([RO 2015 5303](https://fedlex.data.admin.ch/eli/oc/2015/849)) |
 | [946.231.123.6](946.231.123.6%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20centrafricaine.md) | Ordonnance du 14 mars 2014 instituant des mesures à l'encontre de la République centrafricaine |  | 2014-03-15 | 2016-03-04 ([RO 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.127.6](946.231.127.6%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20populaire%20d%C3%A9mocratique%20de%20Cor%C3%A9e.md) | Ordonnance du 18 mai 2016 instituant des mesures à l'encontre de la République populaire démocratique de Corée |  | 2016-05-18 | 2016-05-18 ([RO 2016 1459](https://fedlex.data.admin.ch/eli/oc/2016/280)) |
-| [946.231.13](946.231.13%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20C%C3%B4te%20d%27Ivoire.md) | Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre de la Côte d'Ivoire |  | 2005-01-20 | 2016-03-04 ([RO 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.132.1](946.231.132.1%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20certaines%20personnes%20originaires%20de%20la%20R%C3%A9publique%E2%80%A6.md) | Ordonnance du 2 février 2011 instituant des mesures à l'encontre de certaines personnes originaires de la République arabe d'Egypte |  | 2011-02-11 | 2014-02-11 ([RO 2013 5497](https://fedlex.data.admin.ch/eli/oc/2013/878)) |
 | [946.231.132.9](946.231.132.9%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20l%27Erythr%C3%A9e.md) | Ordonnance du 3 février 2010 instituant des mesures à l'encontre de l'Erythrée |  | 2010-02-04 | 2016-03-04 ([RO 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.138.1](946.231.138.1%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Guin%C3%A9e.md) | Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée |  | 2010-02-25 | 2014-12-01 ([RO 2014 3709](https://fedlex.data.admin.ch/eli/oc/2014/644)) |
