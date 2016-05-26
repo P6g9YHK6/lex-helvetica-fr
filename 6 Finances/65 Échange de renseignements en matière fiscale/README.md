@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [653](653%20%C3%89change%20automatique%20de%20renseignements%20en%20mati%C3%A8re%20fiscale/) | Échange automatique de renseignements en matière fiscale | <details><summary>1 actes, voir le contenu</summary>📄 <a href="653%20%C3%89change%20automatique%20de%20renseignements%20en%20mati%C3%A8re%20fiscale/653.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9change%20international%20automatique%20de%20renseignements%20en%20mati%C3%A8re%20fiscale%20%28LEAR%29.md">653.1</a> Loi fédérale du 18 décembre 2015 sur l&#x27;échange international automatique de renseignements en matière fiscale (LEAR)</details> |
 
 ## Actes
 
