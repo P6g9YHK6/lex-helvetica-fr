@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [172.041.17](172.041.17%20Ordonnance%20sur%20les%20%C3%A9moluments%20du%20Contr%C3%B4le%20f%C3%A9d%C3%A9ral%20des%20finances%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20du%20CDF%29.md) | Ordonnance du 19 janvier 2005 sur les émoluments du Contrôle fédéral des finances (Ordonnance sur les émoluments du CDF) |  | 2005-03-01 | 2005-03-01 ([RO 2005 717](https://fedlex.data.admin.ch/eli/oc/2005/84)) |
 | [172.041.18](172.041.18%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20par%20l%27autorit%C3%A9%20f%C3%A9d%C3%A9rale%20de%20surveillance%20des%20fondations%20%28OEmol-ASF%29.md) | Ordonnance du 19 novembre 2014 sur les émoluments perçus par l'autorité fédérale de surveillance des fondations (OEmol-ASF) | OEmol-ASF | 2015-01-01 | 2015-01-01 ([RO 2014 4449](https://fedlex.data.admin.ch/eli/oc/2014/740)) |
 | [172.042.110](172.042.110%20Ordonnance%20sur%20les%20%C3%A9moluments%20en%20mati%C3%A8re%20d%27%C3%A9tat%20civil%20%28OEEC%29.md) | Ordonnance du 27 octobre 1999 sur les émoluments en matière d'état civil (OEEC) | OEEC | 2000-01-01 | 2015-01-01 ([RO 2014 1325](https://fedlex.data.admin.ch/eli/oc/2014/281)) |
+| [172.043.60](172.043.60%20Ordonnance%20sur%20les%20%C3%A9moluments%20pour%20les%20d%C3%A9cisions%20et%20les%20prestations%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20la%20police%E2%80%A6.md) | Ordonnance du 4 mai 2016 sur les émoluments pour les décisions et les prestations de l'Office fédéral de la police (Ordonnance sur les émoluments de fedpol, OEmol-fedpol) | OEmol-fedpol | 2016-06-01 | 2016-06-01 ([RO 2016 1369](https://fedlex.data.admin.ch/eli/oc/2016/270)) |
 | [172.044.13](172.044.13%20Ordonnance%20sur%20les%20taxes%20et%20les%20indemnit%C3%A9s%20pour%20l%27examen%20suisse%20de%20maturit%C3%A9%20et%20les%20examens%E2%80%A6.md) | Ordonnance du 3 novembre 2010 sur les taxes et les indemnités pour l'examen suisse de maturité et les examens complémentaires |  | 2011-11-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [172.045.103](172.045.103%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20DDPS%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20du%20DDPS%2C%20OEmol-DDPS%29.md) | Ordonnance du 8 novembre 2006 sur les émoluments perçus par le DDPS (Ordonnance sur les émoluments du DDPS, OEmol-DDPS) | OEmol-DDPS | 2007-01-01 | 2012-10-01 ([RO 2012 3967](https://fedlex.data.admin.ch/eli/oc/2012/461)) |
 | [172.047.40](172.047.40%20Ordonnance%20r%C3%A9gissant%20les%20%C3%A9moluments%20de%20l%27Office%20f%C3%A9d%C3%A9ral%20des%20routes%20%28Ordonnance%20sur%20les%20%C3%A9moluments%E2%80%A6.md) | Ordonnance du 7 novembre 2007 régissant les émoluments de l'Office fédéral des routes (Ordonnance sur les émoluments de l'OFROU, OEmol-OFROU) | OEmol-OFRO | 2008-01-01 | 2013-01-01 ([RO 2012 6963](https://fedlex.data.admin.ch/eli/oc/2012/845)) |
