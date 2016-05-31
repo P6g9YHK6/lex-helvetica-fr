@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2016-01-01"
+version_date: "2016-06-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er janvier 2016
+### 1er juin 2016
 
 ### Champ d'application
 
@@ -1403,9 +1403,11 @@ Les dispositions qui régissent l'élection du Grand Conseil sont applicables pa
 
 <sup>1</sup> Les dispositions qui régissent l'élection du Grand Conseil s'appliquent par analogie à l'élection du Conseil communal selon le système de la représentation proportionnelle.
 
-<sup>2</sup> L'article 65, alinéa 1, de la présente loi n'est toutefois pas applicable. En cas de vacance de siège pendant la législature, lorsqu'il n'y a pas de suppléant, il est toujours procédé à une élection complémentaire.
+<sup>2</sup> L'article 65, alinéa 1, de la présente loi n'est toutefois pas applicable.
 
-[^art_95b-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+<sup>3</sup> Les communes restent libres d'appliquer ou non l'article 64, alinéa 1, en cas de vacance de siège pendant la législature.
+
+[^art_95b-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L du 21 mars 2016 (FO 2016 N° 14) avec effet au 1er juin 2016 
 
 #### Système majoritaire à deux tours
 
@@ -2075,8 +2077,6 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 #### Renvoi
 
-#### Publicité des comptes
-
 ##### Art. 133[^art_133-1] <a id="art-133"></a>
 
 <sup>1</sup> Les dispositions relatives au référendum facultatif cantonal sont applicables par analogie sous réserve des dispositions suivantes:
@@ -2101,13 +2101,17 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 ### Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
 
-Art.°133a[^partis_représentés_au_grand_conseil_publ-1]   <sup>1</sup>Les partis représentés au Grand Conseil sont tenus de publier chaque année dans la Feuille officielle de la République et Canton de Neuchâtel (ci-après: la Feuille officielle) leurs comptes de bilan et de profits et pertes, ou de les déposer à la chancellerie d'Etat.
+#### Publicité des comptes
+
+##### Art. 133a[^art_133a-1] <a id="art-133a"></a>
+
+<sup>1</sup> Les partis représentés au Grand Conseil sont tenus de publier chaque année dans la Feuille officielle de la République et Canton de Neuchâtel (ci-après: la Feuille officielle) leurs comptes de bilan et de profits et pertes, ou de les déposer à la chancellerie d'Etat.
 
 <sup>2</sup> La publication ou le dépôt des comptes intervient dans la forme où ils ont été approuvés par l'organe statutaire compétent.
 
 <sup>3</sup> La chancellerie d'Etat détermine le plan comptable uniforme selon lequel doivent être dressés les comptes.
 
-[^partis_représentés_au_grand_conseil_publ-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^art_133a-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 #### Financement des partis:
 
