@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [172.11](172.11%20Loi%20d%E2%80%99organisation%20du%20Gouvernement%20et%20de%20l%E2%80%99administration%20cantonale%20%28LOGA%29.md) | Loi d’organisation du Gouvernement et de l’administration cantonale | LOGA | 1991-07-01 | 2016-01-01 |
-| [172.111](172.111%20D%C3%A9cret%20d%27organisation%20du%20Gouvernement%20et%20de%20l%27administration%20cantonale%20%28DOGA%29.md) | Décret d'organisation du Gouvernement et de l'administration cantonale | DOGA | 2005-01-01 | 2016-03-01 |
+| [172.111](172.111%20D%C3%A9cret%20d%27organisation%20du%20Gouvernement%20et%20de%20l%27administration%20cantonale%20%28DOGA%29.md) | Décret d'organisation du Gouvernement et de l'administration cantonale | DOGA | 2005-01-01 | 2016-06-01 |
 | [172.111.1](172.111.1%20Arr%C3%AAt%C3%A9%20d%C3%A9terminant%20les%20d%C3%A9partements%20et%20l%27attribution%20des%20unit%C3%A9s%20administratives%20pour%20la%20l%C3%A9gislature%E2%80%A6.md) | Arrêté déterminant les départements et l'attribution des unités administratives pour la législature 2016-2020 |  | 2006-12-29 | 2015-12-18 |
 | [172.111.11](172.111.11%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99organisation%20du%20Gouvernement%20et%20de%20l%27administration%20cantonale.md) | Ordonnance relative à l’organisation du Gouvernement et de l'administration cantonale |  | 2016-01-01 | 2016-01-01 |
 | [172.111.151](172.111.151%20Ordonnance%20concernant%20le%20Bureau%20de%20la%20condition%20f%C3%A9minine.md) | Ordonnance concernant le Bureau de la condition féminine |  | 1985-10-15 | 2012-07-01 |
