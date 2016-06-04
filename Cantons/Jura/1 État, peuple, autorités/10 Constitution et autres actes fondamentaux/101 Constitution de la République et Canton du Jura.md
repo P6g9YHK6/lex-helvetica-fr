@@ -3,7 +3,7 @@ canton: "JU"
 nr: "101"
 title: "Constitution de la République et Canton du Jura"
 link: "https://www.lexfind.ch/fe/de/tol/8442"
-version_date: "2013-11-24"
+version_date: "2016-06-05"
 type: "Constitution"
 in_force_since: "2004-09-26"
 source_format: "pdf"
@@ -95,19 +95,7 @@ La liberté individuelle est garantie.
 
 Le sont notamment :
 
-- a) le droit à la vie et à l'intégrité physique et morale;
-- b) le droit au respect de la vie privée et du domicile;
-- c) le droit de contracter mariage et celui d'avoir une vie de famille;
-- d) le droit d'élever et d'éduquer ses enfants;
-- e) la liberté de pensée, de conscience et de religion;
-- f) la liberté d'avoir, d'exprimer et de diffuser des opinions, en particulier la liberté de presse;
-- g) la liberté d'association, de réunion et de manifestation publique;
-- h) la liberté d'étude et d'enseignement;
-- i) la liberté de l'art et de la recherche;
-- j) la liberté de choisir et d'exercer une profession;
-- k) la liberté de commerce et d'industrie;
-- l) la liberté d'établissement;
-- m) la liberté d'accéder aux charges publiques.
+le droit à la vie et à l'intégrité physique et morale; le droit au respect de la vie privée et du domicile; le droit de contracter mariage et celui d'avoir une vie de famille; le droit d'élever et d'éduquer ses enfants; la liberté de pensée, de conscience et de religion; la liberté d'avoir, d'exprimer et de diffuser des opinions, en particulier la liberté de presse; la liberté d'association, de réunion et de manifestation publique; la liberté d'étude et d'enseignement; la liberté de l'art et de la recherche; la liberté de choisir et d'exercer une profession; la liberté de commerce et d'industrie; la liberté d'établissement; la liberté d'accéder aux charges publiques.
 
 ### Protection juridique en général
 
@@ -325,6 +313,8 @@ L'Etat encourage la pratique générale du sport.
 
 <sup>3</sup> Elle forme des êtres libres, conscients de leurs responsabilités et capables de prendre en charge leur propre destinée.
 
+#### Obligation
+
 ##### Art. 33 <a id="art-33"></a>
 
 L'école est obligatoire.
@@ -473,6 +463,8 @@ L'Etat institue le Bureau de la condition féminine dont les tâches sont notamm
 
 <sup>2</sup> Il peut, à cet effet, créer des services et soutenir des institutions, notamment un Conseil économique et social consultatif et un Office de développement économique.
 
+#### Constructions et
+
 ##### Art. 48 <a id="art-48"></a>
 
 L'Etat légifère en matière de constructions et de routes.
@@ -582,6 +574,8 @@ La loi prévoit que des compétences dérogeant à la Constitution peuvent, en c
 <sup>5</sup> ...<sup>3)</sup>
 
 <sup>6</sup> La loi règle les cas d'incompatibilité s'agissant des juges non permanents et des fonctionnaires.
+
+#### Incompatibilité
 
 ##### Art. 63 <a id="art-63"></a>
 
@@ -703,7 +697,7 @@ La loi définit et règle le droit de vote et les autres droits politiques des �
 
 ##### Art. 75 <a id="art-75"></a>
 
-<sup>1</sup> Deux mille électeurs ou huit communes peuvent demander, par une initiative populaire conçue en termes généraux ou rédigée de toutes pièces, l'adoption, la modification ou l'abrogation de dispositions constitutionnelles ou de lois.<sup>7)</sup>
+<sup>1</sup> Deux mille électeurs ou cinq communes peuvent demander, par une initiative populaire conçue en termes généraux ou rédigée de toutes pièces, l'adoption, la modification ou l'abrogation de dispositions constitutionnelles ou de lois.<sup>7)13)</sup>
 
 <sup>2</sup> Cinq mille électeurs peuvent demander en termes généraux que le Parlement exerce le droit d'initiative de l'Etat en matière fédérale.
 
@@ -743,7 +737,7 @@ Sont soumis au vote populaire :
 
 ##### Art. 78 <a id="art-78"></a>
 
-Sont soumis au vote populaire si deux mille électeurs ou huit communes le demandent :
+Sont soumis au vote populaire si deux mille électeurs ou cinq communes le demandent<sup>13)</sup> :
 
 - a) les lois;
 - b) toute dépense non déterminée par une loi, s'il s'agit d'une dépense unique supérieure à cinq millièmes du montant des recettes portées au dernier budget ou d'une dépense périodique supérieure à cinq dix-millièmes du même montant;
@@ -765,6 +759,8 @@ Le Parlement peut soumettre au vote populaire toute décision qu'il a prise.
 <sup>1</sup> Chacun a le droit d'adresser une pétition aux autorités.
 
 <sup>2</sup> Toute autorité saisie d'une pétition est tenue de la traiter et d'y répondre.
+
+#### Partis politiques
 
 ##### Art. 81 <a id="art-81"></a>
 
@@ -1061,11 +1057,13 @@ La loi règle les modalités d'élection des autorités judiciaires, leur organi
 
 <sup>2</sup> Leur existence et leur autonomie sont garanties dans les limites de la Constitution et de la loi.
 
+<sup>1</sup> Les communes sont placées sous la surveillance du
+
 ### Surveillance
 
 #### Art. 111 <a id="art-111"></a>
 
-<sup>1</sup> Les communes sont placées sous la surveillance du Gouvernement.
+Gouvernement.
 
 <sup>2</sup> Le Gouvernement surveille en particulier leur gestion financière et l'exécution des tâches qui leur sont déférées par la Confédération et le Canton.
 
@@ -1335,13 +1333,9 @@ Revision partielle Art. 136  <sup>1</sup> La revision partielle suit la procédu
 
 <sup>3</sup> Si l'additif constitutionnel est rejeté, le Parlement soumet au peuple un nouveau projet dans le délai d'un an.
 
-### Modifications territoriales
-
 #### Art. 138[^art_138-1] <a id="art-138"></a>
 
-La République et Canton du Jura peut accueillir toute partie du territoire jurassien directement concerné par le scrutin du 23 juin 1974 si cette partie s'est régulièrement séparée au regard du droit fédéral et du droit du canton intéressé.
-
-[^art_138-1]: L'article 138 n'a pas obtenu la garantie fédérale. 
+[^art_138-1]: L'article 138 - dont la teneur était : "La République et Canton du Jura peut accueillir toute partie du territoire jurassien directement concerné par le scrutin du 23 juin 1974 si cette partie s'est régulièrement séparée au regard du droit fédéral et du droit du canton intéressé." - n'a pas obtenu la garantie fédérale. 
 
 ### Processus tendant à la création d'un nouveau canton
 
@@ -1449,7 +1443,7 @@ Garantie fédérale accordée le 9 mars 1988.
 
 Acceptée en votation populaire le 28 novembre 1993.
 
-Garantie fédérale accordée le 3 juin/16 septembre 1996.
+Garantie fédérale accordée le 3 juin / 16 septembre 1996.
 
 5\)  <sup>Modification des articles 69, 70, 74, 102 et 108; introduction de l'article 11 des dispositions</sup> finales et transitoires (Réforme de l'organisation judiciaire).
 
@@ -1457,7 +1451,7 @@ Acceptée en votation populaire le 29 novembre 1998.
 
 Entrée en vigueur le 1<sup>er</sup><sup>janvier 2001</sup>
 
-Garantie fédérale accordée le 5 juin/14 juin 2000.
+Garantie fédérale accordée le 5 juin / 14 juin 2000.
 
 6)<sup>Modification de l'article 26, alinéa 2; introduction de l'article 12 des dispositions finales et</sup> transitoires (Transfert des charges de la santé à l'Etat).
 
@@ -1465,7 +1459,7 @@ Acceptée en votation populaire le 26 septembre 2004.
 
 Entrée en vigueur le 1<sup>er</sup><sup>janvier 2005.</sup>
 
-Garantie fédérale accordée le 5 octobre/6 octobre 2005.
+Garantie fédérale accordée le 5 octobre / 6 octobre 2005.
 
 7\)  <sup>Modification des articles 75, alinéas 1 et 3, et 76, alinéas 1 et 4; introduction de l'article 13</sup> des dispositions finales et transitoires (Introduction de l'initiative populaire rédigée de toutes pièces).
 
@@ -1473,13 +1467,13 @@ Acceptée en votation populaire le 26 septembre 2004.
 
 Entrée en vigueur le 1<sup>er</sup><sup>septembre 2006.</sup>
 
-Garantie fédérale accordée le 5 octobre/6 octobre 2005. 8)  <sup>Modification des articles 65, alinéa 1, et 66, alinéa 2; abrogation de l'article 6, alinéa 1 et</sup> introduction de l'article 14 des dispositions finales et transitoires (Augmentation de la durée de la législature).
+Garantie fédérale accordée le 5 octobre / 6 octobre 2005.
 
-Acceptée en votation populaire le 7 mars 2010.
+8\)  <sup>Modification des articles 65, alinéa 1, et 66, alinéa 2; abrogation de l'article 6, alinéa 1 et</sup> introduction de l'article 14 des dispositions finales et transitoires (Augmentation de la durée de la législature).
 
-Entrée en vigueur le 1<sup>er</sup><sup>juillet 2010.</sup>
+Acceptée en votation populaire le 7 mars 2010. Entrée en vigueur le 1<sup>er</sup><sup>juillet 2010.</sup>
 
-Garantie fédérale accordée le 28 février/2 mars 2011.
+Garantie fédérale accordée le 28 février / 2 mars 2011.
 
 9\)  <sup>Modification des articles 102, alinéa 1, 103, 104, alinéa 1, 106, 107, 134, alinéa 3,</sup> abrogation de l'article 10, nouvelle teneur de l'article 13 des dispositions finales et transitoires (Mise en œuvre des procédures fédérales civile et pénale).
 
@@ -1487,7 +1481,7 @@ Acceptée en votation populaire le 30 novembre 2008.
 
 Entrée en vigueur le 1<sup>er</sup><sup>janvier 2011.</sup>
 
-Garantie fédérale accordée le 23 novembre/10 décembre 2009.
+Garantie fédérale accordée le 23 novembre / 10 décembre 2009.
 
 10\) <sup>Introduction des articles 77, lettre g, et 123a, nouvelle teneur de l'article 13 des</sup> dispositions finales et transitoires (Frein à l'endettement).
 
@@ -1495,7 +1489,7 @@ Acceptée en votation populaire le 17 mai 2009.
 
 Entrée en vigueur le 1<sup>er</sup><sup>janvier 2011.</sup>
 
-Garantie fédérale accordée le 29 novembre/8 décembre 2010.
+Garantie fédérale accordée le 29 novembre / 8 décembre 2010.
 
 11\) <sup>Modification du texte introductif, du deuxième paragraphe du préambule, introduction de la</sup> section 7bis et de l'article 44a (Introduction des principes du développement durable).
 
@@ -1507,152 +1501,10 @@ Garantie fédérale accordée le 29 février/6 mars 2012.
 
 Acceptée en votation populaire le 24 novembre 2013.
 
-Garantie fédérale accordée le 5 mars/11 mars 2015.
+Garantie fédérale accordée le 5 mars / 11 mars 2015.
 
-## TABLE DES MATIERES
+13)<sup>Modifications des articles 75, alinéa 1, et 78, phrase introductive (Droit d'initiative et de</sup> référendum des communes).
 
-Article
+Acceptée en votation populaire le 5 juin 2016.
 
-## INTRODUCTION ET PREAMBULE
-
-## I. LA SOUVERAINETE
-
-Etat ................................................................................................................. 1 Exercice de la souveraineté ............................................................................ 2 Langue ............................................................................................................ 3 Coopération .................................................................................................... 4 Armoiries ......................................................................................................... 5
-
-## II. LES DROITS FONDAMENTAUX
-
-Egalité devant la loi ......................................................................................... 6 Dignité humaine .............................................................................................. 7 Libertés ........................................................................................................... 8 Protection juridique en général ....................................................................... 9 (article 10 abrogé) Censure ........................................................................................................ 11 Propriété ....................................................................................................... 12 Limites des droits fondamentaux .................................................................. 13 Effets des droits fondamentaux ..................................................................... 14 Devoirs .......................................................................................................... 15 Droit de cité ................................................................................................... 16
-
-## III. LES TACHES DE L'ETAT
-
-### 1. La famille
-
-La famille....................................................................................................... 17
-
-### 2. La sécurité sociale
-
-Principe ......................................................................................................... 18 Droit au travail ............................................................................................... 19 Protection des travailleurs ............................................................................. 20 Paix sociale ................................................................................................... 21 Droit au logement .......................................................................................... 22 Assurances et prestations sociales ............................................................... 23
-
-### 3. L'aide sociale
-
-L'aide sociale ................................................................................................ 24 Article
-
-### 4. La santé publique
-
-Protection générale ....................................................................................... 25 Organisation du système hospitalier ............................................................. 26 Soins à domicile ............................................................................................ 27 Police sanitaire .............................................................................................. 28 Assurances.................................................................................................... 29 Sport .............................................................................................................. 30 Conseil de la santé publique ......................................................................... 31
-
-### 5. L'école
-
-Mission .......................................................................................................... 32 Obligation ...................................................................................................... 33 Ecoles publiques ........................................................................................... 34 Répartition des tâches ................................................................................... 35 Formation des handicapés ............................................................................ 36 Formation hors du Canton ............................................................................. 37 Ecoles privées ............................................................................................... 38 Surveillance ................................................................................................... 39 Droit à la formation ........................................................................................ 40 Conseil scolaire ............................................................................................. 41
-
-### 6. La culture et l'éducation des adultes
-
-Activités culturelles ........................................................................................ 42 Education des adultes ................................................................................... 43
-
-### 7. Le Bureau de la condition féminine
-
-Le Bureau de la condition féminine ............................................................... 44
-
-## 7bis. Le développement durable
-
-Développement durable .............................................................................. 44a
-
-### 8. L'environnement et le territoire
-
-Protection de l'environnement ....................................................................... 45 Aménagement du territoire ............................................................................ 46
-
-### 9. L'économie
-
-Développement de l'économie ...................................................................... 47 Constructions et routes ................................................................................. 48 Article
-
-Transports publics ......................................................................................... 49 Ressources naturelles .................................................................................. 50 Politique agricole ........................................................................................... 51
-
-### 10. La protection des consommateurs
-
-La protection des consommateurs ................................................................ 52
-
-### 11. L'aide humanitaire
-
-L'aide humanitaire ......................................................................................... 53
-
-### 12. L'ordre public
-
-L'ordre public ................................................................................................ 54
-
-## IV. L'ORGANISATION DE L'ETAT
-
-### 1. Principes généraux
-
-Séparation des pouvoirs ............................................................................... 55 Fondement des actes publics ....................................................................... 56 Responsabilité .............................................................................................. 57 Rétroactivité des lois ..................................................................................... 58 Délégation de compétences.......................................................................... 59 Droit de nécessité ......................................................................................... 60 Renseignements juridiques et  médiation ..................................................... 61 Fonctions incompatibles ............................................................................... 62 Incompatibilité entre parents ......................................................................... 63 Double activité .............................................................................................. 64 Durée des fonctions ...................................................................................... 65 Réélection ..................................................................................................... 66 Publicité des débats ...................................................................................... 67 Information publique ..................................................................................... 68 Siège des autorités ....................................................................................... 69
-
-### 2. Les droits politiques
-
-Electeurs ....................................................................................................... 70 Contenu des droits politiques ........................................................................ 71 Jurassiens de l'extérieur ............................................................................... 72 Etrangers ...................................................................................................... 73 Elections populaires ...................................................................................... 74 Initiative populaire cantonale : conditions ..................................................... 75 Article
-
-Initiative populaire cantonale : procédure ...................................................... 76 Référendum obligatoire ................................................................................. 77 Référendum facultatif .................................................................................... 78 Référendum sur décision du Parlement ........................................................ 79 Droit de pétition ............................................................................................. 80 Partis politiques ............................................................................................. 81
-
-### 3. Le Parlement
-
-Rôle ............................................................................................................... 82 Compétence législative ................................................................................. 83 Autres compétences ...................................................................................... 84 Composition .................................................................................................. 85 Election ......................................................................................................... 86 Convocation .................................................................................................. 87 Indépendance des parlementaires ................................................................ 88
-
-### 4. Le Gouvernement
-
-Rôle ............................................................................................................... 89 Législation ..................................................................................................... 90 Droit d'urgence .............................................................................................. 91 Autres compétences ...................................................................................... 92 Composition et élection ................................................................................. 93 Président et vice-président ............................................................................ 94 Collège .......................................................................................................... 95 Départements ................................................................................................ 96 Relations avec le Parlement .......................................................................... 97 Conseil consultatif des Jurassiens de l'extérieur ........................................... 98 Administration ................................................................................................ 99 Etablissements ou institutions autonomes .................................................. 100
-
-### 5. Les autorités judiciaires
-
-Indépendance .............................................................................................. 101 Tribunal de première instance ..................................................................... 102 Tribunal cantonal ......................................................................................... 103 Cour constitutionnelle .................................................................................. 104 Mineurs ....................................................................................................... 105 Ministère public ........................................................................................... 106 Renvoi ......................................................................................................... 107 Article
-
-## V. LES DISTRICTS ET LES COMMUNES
-
-### 1. Les districts
-
-Statut .......................................................................................................... 108 Nombre et étendue ..................................................................................... 109
-
-### 2. Les communes
-
-## a) Dispositions générales
-
-Nature juridique et autonomie ..................................................................... 110 Surveillance ................................................................................................ 111 Fusion, division, modification de limites ...................................................... 112 Syndicats de communes ............................................................................. 113
-
-## b) Les communes municipales
-
-Tâches ........................................................................................................ 114 Organisation ................................................................................................ 115 Organes ...................................................................................................... 116 Corps électoral ............................................................................................ 117 Conseil général ........................................................................................... 118 Conseil communal ...................................................................................... 119
-
-## c) Les autres communes
-
-Les autres communes ................................................................................. 120
-
-## VI. LES FINANCES
-
-### 1. Les impôts et redevances
-
-Souveraineté fiscale .................................................................................... 121 Devoir fiscal ................................................................................................ 122
-
-### 2. La gestion des finances publiques
-
-Dispositions générales ................................................................................ 123 Frein à l'endettement ................................................................................ 123a Publicité des comptes et du budget ............................................................ 124 Financement ............................................................................................... 125 Article
-
-### 3. La péréquation financière
-
-La péréquation financière ............................................................................ 126
-
-### 4. Les établissements économiques autonomes
-
-Banque cantonale ....................................................................................... 127 Autres établissements ................................................................................. 128
-
-### 5. Les régales
-
-Les régales .................................................................................................. 129
-
-## VII. L'EGLISE ET L'ETAT
-
-Eglises reconnues ....................................................................................... 130 Autonomie ................................................................................................... 131 Appartenance à une Eglise reconnue ......................................................... 132 Paroisses..................................................................................................... 133 Finances ...................................................................................................... 134
-
-## VIII. LA REVISION DE LA CONSTITUTION
-
-Principe ....................................................................................................... 135 Revision partielle ......................................................................................... 136 Revision totale ............................................................................................. 137 Modifications territoriales ............................................................................. 138 Processus tendant à la création d'un nouveau canton ................................ 139
-
-Page
-
-DISPOSITIONS FINALES ET TRANSITOIRES ........................................... 27
+Garantie fédérale accordée le 29 mai / 12 juin 2017.
