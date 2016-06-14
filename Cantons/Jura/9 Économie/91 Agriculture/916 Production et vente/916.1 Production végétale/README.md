@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.141](916.141%20Arr%C3%AAt%C3%A9%20sur%20la%20viticulture.md) | Arrêté sur la viticulture |  | 2000-10-01 | 2012-04-01 |
+| [916.141](916.141%20Ordonnance%20sur%20la%20viticulture%20et%20l%27appellation%20des%20vins.md) | Ordonnance sur la viticulture et l'appellation des vins |  | 2000-10-01 | 2016-06-15 |
