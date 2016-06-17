@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2015-11-27"
+version_date: "2016-06-18"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 | Ville de Genève | Collex-Bossy | Onex |
 |---|---|---|
-| Aire-la-Ville | Collonge-Bellerive | Perly-Certoux |
+| Aire-la-Ville | Collonge-Bellerive Perly-Certoux |
 | Anières | Cologny | Plan-les-Ouates |
 | Avully | Confignon | Pregny-Chambésy |
 | Avusy | Corsier | Presinge |
@@ -39,7 +39,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 | Cartigny | Hermance | Thônex |
 | Céligny | Jussy | Troinex |
 | Chancy | Laconnex | Vandœuvres |
-| Chêne-Bougeries | Lancy | Vernier |
+| Chêne-Bougeries Lancy | Vernier |
 | Chêne-Bourg | Meinier | Versoix |
 | Choulex | Meyrin | Veyrier |
 
@@ -47,7 +47,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Autonomie communale <a id="art-2"></a>
 
-1 L’autonomie communale s’exerce dans les limites de l’ordre juridique et plus particulièrement des compétences cantonales et fédérales, ainsi que du pouvoir de surveillance auquel la commune est soumise. 2 Lorsqu'un projet de portée législative ou réglementaire de rang cantonal concerne spécifiquement une ou plusieurs communes, l'Association des communes genevoises, la Ville de Genève et les communes particulièrement concernées sont en règle générale consultées.(35)
+1 L’autonomie communale s’exerce dans les limites de l’ordre juridique et plus particulièrement des compétences cantonales et fédérales, ainsi que du pouvoir de surveillance auquel la commune est soumise. 2 Lorsqu’un projet de portée législative ou réglementaire de rang cantonal concerne spécifiquement une ou plusieurs communes, l’Association des communes genevoises, la Ville de Genève et les communes particulièrement concernées sont consultées.(48) 3 Les conseils municipaux sont informés par les exécutifs communaux des consultations en cours concernant les communes. (48)
 
 ### Art. 3 Organes <a id="art-3"></a>
 
@@ -873,3 +873,5 @@ n.t. : titre IV
 46\. n. : (d. : 30/1z >> 30/1y) 30/1z, (d. : chap. II du titre IV >> chap. III du titre IV) chap. II du titre IV, ( d. : 60A-60D >> 77-80) (d. : 61-89 >> 82-110) 61, 62, 63, 64, 65, 66, 24.09.2015 21.11.2015 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, chap. IV du titre IV, 81, 91/1h; n.t. : 30/1u, 91/1g; a. : 7
 
 47\. n.t. : rectification selon 7C/1, B 2 05 (88/2, 99/1, 104/1d, 106/2, 110/2) 27.11.2015 27.11.2015
+
+48\. n. : 2/3; n.t. : 2/2 22.04.2016 18.06.2016
