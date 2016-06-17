@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2014-01-01"
+version_date: "2016-06-18"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -95,7 +95,7 @@ Le tableau de flux de trésorerie présente séparément les entrées et sorties
 - a) en cas d'exercice bénéficiaire, la réserve conjoncturelle ne peut être alimentée qu'à hauteur de l'excédent de revenus qui ressort du compte de résultat, pour autant que les investissements soient autofinancés;
 - b) en cas d'exercice déficitaire, la réserve conjoncturelle est utilisée jusqu'à concurrence des pertes réalisées.
 
-3 Le budget de fonctionnement peut présenter un excédent de charges, à concurrence maximale de la réserve conjoncturelle disponible. 4 Lorsque l'hypothèse visée à l'alinéa précédent se présente,le plan financier quadriennal de l'Etat doit démontrer le retour à un excédent de revenus. Pour y parvenir, le Conseil d'Etat présente de manière séparée les mesures qui relèvent de sa compétence et les mesures d'assainissement de rang législatif. 5 Il en va de même en ce qui concerne la reconstitution de la réserve conjoncturelle, en cas d'épuisement de celle-ci.
+3 Le budget de fonctionnement peut présenter un excédent de charges, à concurrence maximale de la réserve conjoncturelle disponible. 4 Lorsque l'hypothèse visée à l'alinéa précédent se présente, le plan financier quadriennal de l'Etat doit démontrer le retour à un excédent de revenus. Pour y parvenir, le Conseil d'Etat présente de manière séparée les mesures qui relèvent de sa compétence et les mesures d'assainissement de rang législatif. 5 Il en va de même en ce qui concerne la reconstitution de la réserve conjoncturelle, en cas d'épuisement de celle-ci.
 
 #### Art. 13 Plans financiers quadriennaux <a id="art-13"></a>
 
@@ -386,8 +386,8 @@ Le Grand Conseil a notamment les compétences suivantes :
 - e) autoriser les aliénations du patrimoine administratif, sous réserve de l'article 98 de la constitution de la République et Canton de Genève, du 14 octobre 2012;
 - f) adopter les bases légales requises en matière de cautionnements, prêts et autres engagements financiers;
 - g) adopter les lois de bouclement des crédits d'investissement;
-- h) approuver les états financiers des entités du périmètre de consolidation;
-- i) approuver les rapports de gestion des entités du périmètre de consolidation.
+- h) approuver les états financiers des entités du périmètre de consolidation, pour autant qu’elles revêtent la forme d’une institution de droit public cantonal; (1)
+- i) approuver les rapports de gestion des entités du périmètre de consolidation, pour autant qu’elles revêtent la forme d’une institution de droit public cantonal. (1)
 
 ### Art. 59 Commissions du Grand Conseil <a id="art-59"></a>
 
@@ -466,4 +466,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Lsur la gestion administrative et financière de l’Etat
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : 58/h, 58/i | 22.04.2016 | 18.06.2016 |
+|---|---|---|
