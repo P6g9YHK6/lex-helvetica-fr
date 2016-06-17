@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2016-03-30"
+version_date: "2016-06-18"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -44,7 +44,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 - f) proposer, accepter ou rejeter les conventions intercantonales et les traités, dans les limites tracées par la Constitution fédérale; (47)
 - g) fixer les impôts;(113)
 - h) accorder les autorisations d'engager les charges de fonctionnement et les dépenses d'investissement ainsi que les autorisations d'aliéner le patrimoine administratif. L'article 98 de la constitution est réservé;(110)
-- i) approuver les états financiers individuels et consolidés de l'Etat ainsi que les états financiers et les rapports de gestion des entités du périmètre de consolidation; (110)
+- i) approuver les états financiers individuels et consolidés de l’Etat ainsi que les états financiers et les rapports de gestion des entités du périmètre de consolidation, selon les modalités définies par l’article 58, lettres h et i, de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013;(116)
 - j) statuer par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution;
 - k) créer ou dissoudre des fondations de droit public;
 - l) élire les magistrats du pouvoir judiciaire dans l’intervalle des élections générales, ainsi que, aux conditions fixées par les lois qui les instituent, les membres des commissions officielles et le préposé cantonal à la protection des données et à la transparence ainsi que le préposé adjoint;(109)
@@ -1934,3 +1934,5 @@ Modifications :
 114\. n. : 106/5, (d. : 107/2-4 >> 107/3-5) 107/2, ( d. : 108/1-2 >> 108/2-3) 108/1; 05.06.2015 29.08.2015 n.t. : 106/2, 107A/1, 109/1, 115
 
 115\. n. : 145/2, 145/3, 145/4, 145/5, 234/4; 29.01.2016 30.03.2016 n.t. : 145 (note)
+
+116\. n.t. : 2/i 22.04.2016 18.06.2016
