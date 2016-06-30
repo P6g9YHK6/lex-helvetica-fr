@@ -13,7 +13,7 @@
 | [M 3 02.04](M%203%2002.04%20R%C3%A8glement%20relatif%20au%20commerce%20du%20b%C3%A9tail%20%28RCB%29.md) | Règlement relatif au commerce du bétail | RCB | 1994-01-01 | 2014-05-15 |
 | [M 3 10.03](M%203%2010.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%27encouragement%20de%20la%20production%20animale%20et%20de%20l%27estivage%20de%20proximit%C3%A9%20%28REPAEP%29.md) | Règlement relatif à l'encouragement de la production animale et de l'estivage de proximité | REPAEP | 1994-01-01 | 2008-11-06 |
 | [M 3 15.06](M%203%2015.06%20R%C3%A8glement%20concernant%20l%E2%80%99estivage%20%28REstiv%29.md) | Règlement concernant l’estivage | REstiv | 1994-01-01 | 2014-05-15 |
-| [M 3 20.02](M%203%2020.02%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20%28RaLFE%29.md) | Règlement d’application de la loi fédérale sur les épizooties | RaLFE | 2003-01-11 | 2016-05-17 |
+| [M 3 20.02](M%203%2020.02%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20%28RaLFE%29.md) | Règlement d’application de la loi fédérale sur les épizooties | RaLFE | 2003-01-11 | 2016-07-01 |
 | [M 3 25](M%203%2025%20Loi%20sur%20le%20fonds%20cantonal%20des%20%C3%A9pizooties%20%28LFCE%29.md) | Loi sur le fonds cantonal des épizooties | LFCE | 2002-11-16 | 2002-11-16 |
 | [M 3 25.03](M%203%2025.03%20R%C3%A8glement%20relatif%20au%20fonds%20cantonal%20des%20%C3%A9pizooties%20%28RFCE%29.md) | Règlement relatif au fonds cantonal des épizooties | RFCE | 2005-01-01 | 2016-05-17 |
 | [M 3 45](M%203%2045%20Loi%20sur%20les%20chiens%20%28LChiens%29.md) | Loi sur les chiens | LChiens | 2003-11-29 | 2015-03-21 |
