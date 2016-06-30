@@ -16,7 +16,7 @@
 | [211.41](211.41%20Loi%20r%C3%A9glant%20l%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27acquisition%20d%27immeubles%20par%20des%20personnes%E2%80%A6%20%28LALFAIE%29.md) | Loi réglant l'application de la loi fédérale sur l'acquisition d'immeubles par des personnes à l'étranger | LALFAIE | 1991-08-01 | 2011-01-01 |
 | [211.410](211.410%20R%C3%A8glement%20sur%20l%27acquisition%20d%27immeubles%20par%20des%20personnes%20%C3%A0%20l%27%C3%A9tranger%20%28RAIE%29.md) | Règlement sur l'acquisition d'immeubles par des personnes à l'étranger | RAIE | 1991-08-01 | 2016-01-01 |
 | [211.412](211.412%20Loi%20concernant%20l%27application%20du%20droit%20foncier%20rural%20%28LALDFR%29.md) | Loi concernant l'application du droit foncier rural | LALDFR | 1996-01-01 | 1996-01-01 |
-| [211.6](211.6%20Loi%20sur%20la%20mensuration%20officielle%20et%20l%27information%20g%C3%A9ographique.md) | Loi sur la mensuration officielle et l'information géographique |  | 1996-05-01 | 2012-01-01 |
+| [211.6](211.6%20Loi%20sur%20la%20mensuration%20officielle.md) | Loi sur la mensuration officielle |  | 1996-05-01 | 2016-07-01 |
 | [211.600](211.600%20Ordonnance%20sur%20la%20mensuration%20officielle%20%28OcMO%29.md) | Ordonnance sur la mensuration officielle | OcMO | 2006-07-01 | 2006-07-01 |
 | [211.605](211.605%20Ordonnance%20sur%20l%27information%20g%C3%A9ographique.md) | Ordonnance sur l'information géographique |  | 2006-07-01 | 2006-07-01 |
 | [211.610](211.610%20Ordonnance%20concernant%20l%27introduction%20du%20registre%20foncier%20dans%20le%20canton%20du%20Valais.md) | Ordonnance concernant l'introduction du registre foncier dans le canton du Valais |  | 1966-11-01 | 2012-02-03 |
