@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,5 +23,4 @@
 | [172.315.5](172.315.5%20R%C3%88GLEMENT%20sur%20la%20Commission%20d%27%C3%A9valuation%20des%20fonctions%20%28RCEv.Fonc.%29.md) | RÈGLEMENT sur la Commission d'évaluation des fonctions | RCEv.Fonc. | 2014-01-01 | 2014-01-01 |
 | [172.320](172.320%20D%C3%89CRET%20relatif%20%C3%A0%20la%20nouvelle%20classification%20des%20fonctions%20et%20%C3%A0%20la%20nouvelle%20politique%20salariale%E2%80%A6%20%28DecFo%29.md) | DÉCRET relatif à la nouvelle classification des fonctions et à la nouvelle politique salariale de l'Etat de Vaud | DecFo | 2009-07-01 | 2010-06-01 |
 | [172.320.1](172.320.1%20ARR%C3%8AT%C3%89%20relatif%20%C3%A0%20la%20mise%20en%20oeuvre%20de%20la%20nouvelle%20politique%20salariale%20de%20l%27Etat%20de%20Vaud%20%28ANPS%29.md) | ARRÊTÉ relatif à la mise en oeuvre de la nouvelle politique salariale de l'Etat de Vaud | ANPS | 2008-12-01 | 2008-12-01 |
-| [172.320.2](172.320.2%20D%C3%89CRET%20relatif%20%C3%A0%20la%20compensation%20de%20l%27impact%20sur%20la%20Caisse%20de%20pensions%20de%20l%27Etat%20de%20Vaud%E2%80%A6%20%28DNPS%29.md) | DÉCRET relatif à la compensation de l'impact sur la Caisse de pensions de l'Etat de Vaud de l'introduction de la nouvelle politique salariale | DNPS | 2010-06-01 | 2010-06-01 |
 | [172.33](172.33%20LOI%20sur%20la%20dur%C3%A9e%20des%20fonctions%20publiques%20cantonales%20%28LDur%29.md) | LOI sur la durée des fonctions publiques cantonales | LDur | 2005-05-01 | 2005-05-01 |
