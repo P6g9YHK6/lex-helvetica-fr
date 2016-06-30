@@ -18,7 +18,7 @@
 | [E 2 05.20](E%202%2005.20%20R%C3%A8glement%20de%20fonctionnement%20du%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20%28RFCSM%29.md) | Règlement de fonctionnement du conseil supérieur de la magistrature | RFCSM | 2011-04-12 | 2016-06-07 |
 | [E 2 05.30](E%202%2005.30%20R%C3%A8glement%20de%20fonctionnement%20de%20la%20conf%C3%A9rence%20des%20pr%C3%A9sidents%20de%20juridiction%20%28RCPJ%29.md) | Règlement de fonctionnement de la conférence des présidents de juridiction | RCPJ | 2014-10-07 | 2014-10-07 |
 | [E 2 05.40](E%202%2005.40%20R%C3%A8glement%20du%20Minist%C3%A8re%20public%20%28RMinPub%29.md) | Règlement du Ministère public | RMinPub | 2014-08-22 | 2014-08-22 |
-| [E 2 05.41](E%202%2005.41%20R%C3%A8glement%20du%20Tribunal%20civil%20%28RTC%29.md) | Règlement du Tribunal civil | RTC | 2014-08-22 | 2014-08-22 |
+| [E 2 05.41](E%202%2005.41%20R%C3%A8glement%20du%20Tribunal%20civil%20%28RTC%29.md) | Règlement du Tribunal civil | RTC | 2014-08-22 | 2016-07-01 |
 | [E 2 05.42](E%202%2005.42%20R%C3%A8glement%20du%20Tribunal%20p%C3%A9nal%20%28RTP%C3%A9n%29.md) | Règlement du Tribunal pénal | RTPén | 2014-08-22 | 2014-08-22 |
 | [E 2 05.43](E%202%2005.43%20R%C3%A8glement%20du%20Tribunal%20de%20protection%20de%20l%E2%80%99adulte%20et%20de%20l%E2%80%99enfant%20%28RTPAE%29.md) | Règlement du Tribunal de protection de l’adulte et de l’enfant | RTPAE | 2014-08-22 | 2014-08-22 |
 | [E 2 05.44](E%202%2005.44%20R%C3%A8glement%20du%20Tribunal%20des%20prud%E2%80%99hommes%20%28RTPH%29.md) | Règlement du Tribunal des prud’hommes | RTPH | 2014-08-22 | 2014-08-22 |
