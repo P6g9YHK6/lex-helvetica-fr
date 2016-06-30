@@ -3,8 +3,8 @@ sr: "241"
 title: "Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)"
 short: "LCD"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20151231/fr"
-version_date: "2015-12-31"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/223_223_223/20160701/fr"
+version_date: "2016-07-01"
 type: "Loi fédérale"
 adopted: "1986-12-19"
 in_force_since: "1988-03-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LCD)
 
-du 19 décembre 1986 (Etat le 31 décembre 2015)
+du 19 décembre 1986 (Etat le 1er juillet 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -26,7 +26,7 @@ vu le message du Conseil fédéral du 18 mai 1983[^preamble-3],
 arrête:
 
 [^preamble-1]: RS 101
-[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
+[^preamble-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 [^preamble-3]: FF 1983 II 1037
 
 ## Chapitre 1 But
@@ -83,14 +83,14 @@ Est déloyal et illicite tout comportement ou pratique commercial qui est trompe
 [^art_3m-3]: Nouvelle teneur selon le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
 [^art_3m-4]: Nouvelle teneur selon le ch. II de la LF du 13 déc. 2013 (Abrogation des dispositions sur la vente avec paiements préalables), en vigueur depuis le 1er juil. 2014 (RO 2014 869; FF 2013 4139 5221).
 [^art_3m-5]: Introduite par le ch. II 2 de l’annexe 2 à la LF du 23 mars 2001 sur le crédit à la consommation, en vigueur depuis le 1er janv. 2003 (RO 2002 3846; FF 1999 2879).
-[^art_3m-6]: Introduite par le ch. 1 de l’annexe à la loi du 24 mars 2006, en vigueur depuis le 1er avril 2007 (RO 2007 921; FF 2003 7245).
-[^art_3m-7]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
-[^art_3m-8]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
-[^art_3m-9]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
-[^art_3m-10]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
-[^art_3m-11]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
-[^art_3m-12]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
-[^art_3m-13]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
+[^art_3m-6]: Introduite par le ch. 1 de l’annexe à la loi du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^art_3m-7]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^art_3m-8]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^art_3m-9]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^art_3m-10]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^art_3m-11]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^art_3m-12]: Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^art_3m-13]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 
 #### Art. 4 Incitation à violer ou à résilier un contrat <a id="art-4"></a>
 
@@ -177,11 +177,11 @@ Agit de façon déloyale celui qui, notamment, utilise des conditions générale
 <sup>5</sup> Lorsqu’une action est intentée par la Confédération, la présente loi est applicable de manière impérative conformément à l’art. 18 de la loi fédérale du 18 décembre 1987 sur le droit international privé[^art_10qualit-5].[^art_10qualit-6]
 
 [^art_10qualit-1]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-[^art_10qualit-2]: Introduite par le ch. I de la LF du 20 mars 1992 (RO 1992 1514; FF 1992 I 339). Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er avril 2012 (RO 2011 4909; FF 2009 5539).
-[^art_10qualit-3]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
-[^art_10qualit-4]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
+[^art_10qualit-2]: Introduite par le ch. I de la LF du 20 mars 1992 (RO 1992 1514; FF 1992 I 339). Abrogée par le ch. I de la LF du 17 juin 2011, avec effet au 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^art_10qualit-3]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
+[^art_10qualit-4]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 [^art_10qualit-5]: RS 291
-[^art_10qualit-6]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
+[^art_10qualit-6]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 
 #### Art. 11 Actions contre l’employeur <a id="art-11"></a>
 
@@ -197,12 +197,12 @@ Lorsque l’acte de concurrence déloyale a été commis par un travailleur ou p
 
 <sup>2</sup> …[^art_13arenversement-2]
 
-[^art_13arenversement-1]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avril 1994 (RO 1994 375; FF 1993 I 757).
+[^art_13arenversement-1]: Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er avr. 1994 (RO 1994 375; FF 1993 I 757).
 [^art_13arenversement-2]: Abrogé par le ch. II 15 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 
 ## Chapitre 3 Dispositions de droit administratif[^chapitre_3dispositions_de_droit_administ-1]
 
-[^chapitre_3dispositions_de_droit_administ-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
+[^chapitre_3dispositions_de_droit_administ-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 
 ### Art. 14 et 15[^art_14-1] <a id="art-14"></a> <a id="art-15"></a>
 
@@ -266,7 +266,7 @@ Il est interdit d’user de procédés propres à induire en erreur pour:
 
 ## Chapitre 3*a* Collaboration avec les autorités de surveillance étrangères[^chapitre_3acollaboration_avec_les_autori-1]
 
-[^chapitre_3acollaboration_avec_les_autori-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
+[^chapitre_3acollaboration_avec_les_autori-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 
 ### Art. 21[^art_21collaboration-1] Collaboration <a id="art-21"></a>
 
@@ -277,7 +277,7 @@ Il est interdit d’user de procédés propres à induire en erreur pour:
 
 <sup>2</sup> Le Conseil fédéral peut conclure des traités internationaux de collaboration avec les autorités de surveillance étrangères afin de lutter contre les pratiques commerciales déloyales.
 
-[^art_21collaboration-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
+[^art_21collaboration-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 
 ### Art. 22[^art_22communication-1] Communication de données <a id="art-22"></a>
 
@@ -292,22 +292,22 @@ Il est interdit d’user de procédés propres à induire en erreur pour:
 
 <sup>3</sup> Lorsque le destinataire des données est une organisation ou un organisme international, les données peuvent lui être communiquées même s’il n’accorde pas la réciprocité.
 
-[^art_22communication-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
+[^art_22communication-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 [^art_22communication-2]: RS 235.1
 
 ## Chapitre 4 Dispositions pénales
 
 ### Art. 23[^art_23concurrence-1] Concurrence déloyale <a id="art-23"></a>
 
-<sup>1</sup> Quiconque, intentionnellement, se rend coupable de concurrence déloyale au sens des art. 3, 4, 4*a*, 5 ou 6 est, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^art_23concurrence-2]
+<sup>1</sup> Quiconque, intentionnellement, se rend coupable de concurrence déloyale au sens des art. 3, 4, 5 ou 6 est, sur plainte, puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^art_23concurrence-2]
 
 <sup>2</sup> Peut porter plainte celui qui a qualité pour intenter une action civile selon les art. 9 et 10.
 
 <sup>3</sup> Dans la procédure, la Confédération a les mêmes droits qu’une partie plaignante.[^art_23concurrence-3]
 
 [^art_23concurrence-1]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 7 oct. 2005 portant approbation et mise en œuvre de la Conv. pénale du Conseil de l’Europe sur la corruption et de son Prot. add., en vigueur depuis le 1er juil. 2006 (RO 2006 2371; FF 2004 6549).
-[^art_23concurrence-2]: Nouvelle teneur selon l’art. 333 du CP, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^art_23concurrence-3]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
+[^art_23concurrence-2]: Nouvelle teneur selon le ch. II 1 de la LF du 25 sept. 2015 (Dispositions pénales incriminant la corruption), en vigueur depuis le 1er juil. 2016 (RO 2016 1287; FF 2014 3433).
+[^art_23concurrence-3]: Introduit par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 
 ### Art. 24 Violation de l’obligation d’indiquer les prix au consommateur <a id="art-24"></a>
 
@@ -344,13 +344,13 @@ Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal adminis
 <sup>2</sup> Les autorités cantonales communiquent en expédition intégrale, immédiatement et sans frais, les jugements, les prononcés administratifs et les ordonnances de non-lieu au Ministère public de la Confédération et au Département fédéral de l’économie, de la formation et de la recherche[^art_27poursuite-1].[^art_27poursuite-2]
 
 [^art_27poursuite-1]: Nouvelle expression selon le ch. I 5 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-[^art_27poursuite-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4909; FF 2009 5539).
+[^art_27poursuite-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4909; FF 2009 5539).
 
 ## Chapitre 5 Dispositions finales
 
 ### Art. 28 Abrogation du droit fédéral <a id="art-28"></a>
 
-La loi fédérale du 30 septembre 1943[^art_28abrogation-1] sur la concurrence déloyale est abrogée.
+La loi fédérale du 30 septembre 1943 sur la concurrence déloyale[^art_28abrogation-1] est abrogée.
 
 [^art_28abrogation-1]: [RS 2 945; RO 1962 1082 art. 2, 1970 308, 1978 2057]
 
