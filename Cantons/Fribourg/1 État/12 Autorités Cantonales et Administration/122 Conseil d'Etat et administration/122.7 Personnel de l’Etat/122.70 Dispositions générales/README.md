@@ -2,16 +2,17 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [122.70.1](122.70.1%20Loi%20sur%20le%20personnel%20de%20l%E2%80%99Etat%20%28LPers%29.md) | Loi sur le personnel de l’Etat | LPers | 2003-01-01 | 2016-07-01 ([FR 2015_090](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4315/pdf_file)) |
-| [122.70.11](122.70.11%20R%C3%A8glement%20du%20personnel%20de%20l%E2%80%99Etat%20%28RPers%29.md) | Règlement du personnel de l’Etat | RPers | 2003-01-01 | 2016-03-01 ([FR 2016_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4527/pdf_file)) |
+| [122.70.11](122.70.11%20R%C3%A8glement%20du%20personnel%20de%20l%E2%80%99Etat%20%28RPers%29.md) | Règlement du personnel de l’Etat | RPers | 2003-01-01 | 2016-07-01 ([FR 2015_140](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4425/pdf_file)) |
 | [122.70.12](122.70.12%20R%C3%A8glement%20sur%20le%20temps%20de%20travail%20du%20personnel%20de%20l%27Etat.md) | Règlement sur le temps de travail du personnel de l'Etat |  | 2003-01-01 | 2010-01-01 ([FR 2009_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/425/pdf_file)) |
 | [122.70.13](122.70.13%20Ordonnance%20relative%20%C3%A0%20la%20formation%20continue%20du%20personnel%20de%20l%27Etat%20%28ODF%29.md) | Ordonnance relative à la formation continue du personnel de l'Etat | ODF | 2013-01-01 | 2015-06-01 ([FR 2015_076](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4285/pdf_file)) |
+| [122.70.14](122.70.14%20Ordonnance%20relative%20au%20harc%C3%A8lement%20et%20aux%20difficult%C3%A9s%20relationnelles%20sur%20le%20lieu%20de%20travail%20%28OHarc%29.md) | Ordonnance relative au harcèlement et aux difficultés relationnelles sur le lieu de travail | OHarc | 2016-07-01 | 2016-07-01 ([FR 2015_140](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4425/pdf_file)) |
 | [122.70.17](122.70.17%20Ordonnance%20relative%20%C3%A0%20la%20surveillance%20de%20l%27utilisation%20d%27Internet%20par%20le%20personnel%20de%20l%27Etat.md) | Ordonnance relative à la surveillance de l'utilisation d'Internet par le personnel de l'Etat |  | 2002-10-01 | 2015-02-01 ([FR 2015_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4127/pdf_file)) |
 | [122.70.18](122.70.18%20Ordonnance%20relative%20%C3%A0%20la%20contribution%20de%20soutien%20en%20faveur%20des%20associations%20de%20personnel.md) | Ordonnance relative à la contribution de soutien en faveur des associations de personnel |  | 2007-01-01 | 2007-01-01 ([FR 2006_168](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2135/pdf_file)) |
 | [122.70.22](122.70.22%20R%C3%A8glement%20sur%20les%20voies%20de%20droit%20relatives%20aux%20qualifications%20p%C3%A9riodiques%20du%20personnel%20de%20l%27Etat.md) | Règlement sur les voies de droit relatives aux qualifications périodiques du personnel de l'Etat |  | 2003-01-01 | 2003-01-01 |
