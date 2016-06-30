@@ -4,7 +4,7 @@ nr: "B 5 30"
 title: "Loi concernant l’adaptation au coût de la vie des pensions servies aux retraités et pensionnés de l’Etat, des établissements hospitaliers et des caisses de prévoyance"
 short: "LACVP"
 link: "https://www.lexfind.ch/fe/de/tol/30987"
-version_date: "2014-05-15"
+version_date: "2016-07-01"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -27,7 +27,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 La présente loi s'applique aux retraités, pensionnés et ayants droit (ci-après : pensionnés) :
 
 - a) de l’Etat (y compris les anciens ouvriers du département de l’aménagement, du logement et de l’énergie (8));
-- b) des établissements dépendant de l’assistance médicale (Hôpitaux universitaires de Genève, institutions universitaires de gériatrie, hôpital de Loëx, cliniques genevoises de Joli-Mont et de Montana, institutions universitaires de psychiatrie).
+- b) des établissements publics médicaux. (9)
 
 ### Art. 2 Adaptation au coût de la vie <a id="art-2"></a>
 
@@ -206,3 +206,4 @@ Modifications :
 | 6. n.t. : rectification selon 7C/1, B 2 05 (1/a) | 03.09.2012 | 03.09.2012 |
 | 7. n.t. : 1 | 14.09.2012 | 23.03.2013 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (1/a) | 15.05.2014 | 15.05.2014 |
+| 9. n.t. : 1/b | 21.04.2016 | 01.07.2016 |
