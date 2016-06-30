@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [132.15](132.15%20Loi%20sur%20le%20d%C3%A9coupage%20territorial%20%28LDecTer%29.md) | Loi sur le découpage territorial | LDecTer | 2006-09-01 | 2014-05-01 |
+| [132.15](132.15%20Loi%20sur%20le%20d%C3%A9coupage%20territorial%20%28LDecTer%29.md) | Loi sur le découpage territorial | LDecTer | 2006-09-01 | 2016-07-01 |
