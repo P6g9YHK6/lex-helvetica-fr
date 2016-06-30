@@ -8,4 +8,4 @@
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [141.1](141.1%20Fusions/) | Fusions | <details><summary>1 actes, voir le contenu</summary>📄 <a href="141.1%20Fusions/141.1.1%20Loi%20relative%20%C3%A0%20l%E2%80%99encouragement%20aux%20fusions%20de%20communes%20%28LEFC%29.md">141.1.1</a> Loi relative à l’encouragement aux fusions de communes</details> |
+| [141.1](141.1%20Fusions/) | Fusions | <details><summary>1 actes, voir le contenu</summary>📄 <a href="141.1%20Fusions/141.1.1%20Loi%20relative%20%C3%A0%20l%27encouragement%20aux%20fusions%20de%20communes%20%28LEFC%29.md">141.1.1</a> Loi relative à l&#x27;encouragement aux fusions de communes</details> |
