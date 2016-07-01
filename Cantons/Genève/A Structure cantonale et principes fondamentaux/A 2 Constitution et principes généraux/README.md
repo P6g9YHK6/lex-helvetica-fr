@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [A 2 00](A%202%2000%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst-GE%29.md) | Constitution de la République et canton de Genève | Cst-GE | 2005-06-02 | 2016-03-30 |
+| [A 2 00](A%202%2000%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst-GE%29.md) | Constitution de la République et canton de Genève | Cst-GE | 2005-06-02 | 2016-07-02 |
 | [A 2 04](A%202%2004%20Loi-cadre%20sur%20la%20r%C3%A9partition%20des%20t%C3%A2ches%20entre%20les%20communes%20et%20le%20canton%20%28LRT%29.md) | Loi-cadre sur la répartition des tâches entre les communes et le canton | LRT | 2015-11-21 | 2015-11-21 |
 | [A 2 08](A%202%2008%20Loi%20sur%20l%E2%80%99information%20du%20public%2C%20l%E2%80%99acc%C3%A8s%20aux%20documents%20et%20la%20protection%20des%20donn%C3%A9es%E2%80%A6%20%28LIPAD%29.md) | Loi sur l’information du public, l’accès aux documents et la protection des données personnelles | LIPAD | 2002-03-01 | 2015-03-21 |
 | [A 2 08.01](A%202%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27information%20du%20public%2C%20l%27acc%C3%A8s%20aux%20documents%E2%80%A6%20%28RIPAD%29.md) | Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles | RIPAD | 2011-12-29 | 2016-01-27 |
