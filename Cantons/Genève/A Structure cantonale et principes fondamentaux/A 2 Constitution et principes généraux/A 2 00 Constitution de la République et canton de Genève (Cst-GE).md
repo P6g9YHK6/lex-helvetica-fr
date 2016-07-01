@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2016-03-30"
+version_date: "2016-07-02"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -963,7 +963,7 @@ L’Etat assure la sécurité et l’ordre public.
 
 ##### Art. 187 Agriculture <a id="art-187"></a>
 
-1 L’Etat encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité. 2 Il promeut les produits agricoles du canton. 3 Il soutient la formation et l’emploi dans l’agriculture.
+1 L’Etat encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité. 2 Il promeut lesproduits agricoles du canton. 3 Il soutient la formation et l’emploi dans l’agriculture.
 
 ##### Art. 188 Consommation <a id="art-188"></a>
 
@@ -986,6 +986,10 @@ L’Etat veille à l’information et à la protection des consommatrices et con
 ##### Art. 192 Infrastructures <a id="art-192"></a>
 
 1 Le canton planifie à long terme et réalise les infrastructures nécessaires au développement de l’agglomération. 2 La conception et la réalisation des voies de communication, des infrastructures de transport public et de mobilité douce accompagnent les projets de constructions dédiés au logement, à l’emploi, au commerce et aux loisirs. 3 L’Etat peut conclure des partenariats avec le secteur privé.
+
+##### Art. 192A(2) Traversée du Lac <a id="art-192a"></a>
+
+1 Pour lutter contre l’engorgement des voies de communication, renforcer la prospérité de la région et améliorer la qualité de vie, le canton réalise une Traversée du Lac permettant l’achèvement du contournement de Genève. 2 Afin d’accélérer sa réalisation, un partenariat avec le secteur privé est envisagé parallèlement au mode de financement prévu par la Confédération. 3 L’Etat prend des mesures d’accompagnement. En particulier, il s’appuie sur la Traversée du Lac pour aménager les rives avec les communes concernées, réduire les nuisances dans les zones urbanisées, renforcer l’efficacité des transports publics, favoriser la mobilité douce et créer de nouveaux espaces publics.
 
 #### Section 9 Enseignement et recherche
 
@@ -1192,7 +1196,7 @@ Le premier renouvellement du Conseil supérieur de la magistrature intervenant a
 
 Le Grand Conseil adopte les dispositions d’application des articles 138 et 139 dans un délai de 3 ans dès l’entrée en vigueur de la présente constitution.
 
-#### Art. 236 Disposition transitoire ad art. 200 à 203 (accueil préscolaire) <a id="art-236"></a>
+#### Art. 236 Disposition transitoire ad art. 200 à 203 (accueil préscolaire)  <a id="art-236"></a>
 
 L’offre de places d’accueil de jour est adaptée aux besoins dans un délai de 4 ans dès l’entrée en vigueur de la présente constitution.
 
@@ -1204,8 +1208,10 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
 ##### 14.10.2012 01.06.2013 A 2 00 Constitution de la République et canton de Genève
 
-#### Modification et commentaire :
+#### Modifications et commentaire :
 
 #### a. ad 229/2, 231 : (autre date d’entrée en vigueur) 14.10.2012 14.10.2012
 
 ##### 1. n.t. : 222/2 28.02.2016 30.03.2016
+
+##### 2. n. : 192A 05.06.2016 02.07.2016

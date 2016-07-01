@@ -4,7 +4,7 @@ nr: "H 1 80"
 title: "Loi sur la mobilité douce"
 short: "LMD"
 link: "https://www.lexfind.ch/fe/de/tol/31894"
-version_date: "2011-08-30"
+version_date: "2016-07-02"
 type: "Loi"
 in_force_since: "2011-08-30"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 Au plus tard 8 ans après l’adoption du Plan directeur cantonal du réseau de mobilité douce, l’offre répondant au moins aux objectifs suivants est réalisée par étapes dans tout le canton :
 
-- a) des pistes cyclables continues, directes et sécurisées sont aménagées pour tout le réseau de routes primaires et secondaires. Pour les sections de routes où une piste ne pourrait être installée, celle-ci est remplacée par une bande cyclable accompagnée d’aménagements sécurisant la mobilité douce;
+- a) des pistes cyclables structurées, continues, directes et sécurisées sont aménagées sur le réseau de routes primaires et secondaires. Pour les sections de routes où une piste ne pourrait être installée, celle-ci est remplacée par une bande cyclable accompagnée d’aménagements sécurisant la mobilité douce;(1)
 - b) des stationnements pour vélos, sécurisés et abrités des intempéries, sont réalisés en nombre suffisant aux principaux arrêts de transports publics et aux abords des lieux d’activités;
 - c) des traversées piétonnes attractives et sécurisées sont réalisées en nombre suffisant sur l’ensemble du réseau de routes primaires et secondaires. Des îlots sont installés pour permettre une traversée piétonne sécurisée en deux temps;
 - d) la régulation des carrefours est conçue pour encourager la mobilité douce.
@@ -43,4 +43,7 @@ Au plus tard 8 ans après l’adoption du Plan directeur cantonal du réseau de 
 
 ## Lsur la mobilité douce
 
-Modification : néant
+Modification :
+
+| 1. n.t. : 2/a | 05.06.2016 | 02.07.2016 |
+|---|---|---|
