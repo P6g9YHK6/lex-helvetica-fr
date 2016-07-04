@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [451](451%20Loi%20sur%20la%20protection%20de%20la%20nature%20et%20du%20paysage%20%28LPNP%29.md) | Loi sur la protection de la nature et du paysage | LPNP | 2010-09-01 | 2016-02-01 |
 | [451.11](451.11%20Ordonnance%20sur%20la%20protection%20de%20la%20nature%20%28OPNP%29.md) | Ordonnance sur la protection de la nature | OPNP | 2005-07-01 | 2005-07-01 |
-| [451.113](451.113%20Arr%C3%AAt%C3%A9%20instituant%20une%20commission%20pour%20la%20protection%20de%20la%20nature.md) | Arrêté instituant une commission pour la protection de la nature |  | 1983-01-18 | 2012-07-01 |
 | [451.311](451.311%20Arr%C3%AAt%C3%A9%20mettant%20le%20Doubs%20et%20ses%20environs%20imm%C3%A9diats%20situ%C3%A9s%20en%20territoire%20jurassien%20sous%20la%20protection%E2%80%A6.md) | Arrêté mettant le Doubs et ses environs immédiats situés en territoire jurassien sous la protection de I’Etat |  | 1980-02-05 | 1980-02-05 |
 | [451.321](451.321%20Arr%C3%AAt%C3%A9%20mettant%20l%E2%80%99%C3%A9tang%20de%20Bolleman%20et%20ses%20environs%20imm%C3%A9diats%20sous%20la%20protection%20de%20I%E2%80%99Etat.md) | Arrêté mettant l’étang de Bolleman et ses environs immédiats sous la protection de I’Etat |  | 1980-02-05 | 1980-02-05 |
 | [451.322](451.322%20Arr%C3%AAt%C3%A9%20mettant%20l%E2%80%99%C3%A9tang%20de%20la%20Gru%C3%A8re%20et%20ses%20environs%20imm%C3%A9diats%20sous%20la%20protection%20de%20I%E2%80%99Etat.md) | Arrêté mettant l’étang de la Gruère et ses environs immédiats sous la protection de I’Etat |  | 1980-02-05 | 1980-02-05 |
