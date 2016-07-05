@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -23,7 +23,6 @@
 | [946.231.148.9](946.231.148.9%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27%C3%A9gard%20du%20Liban.md) | Ordonnance du 1<sup>er</sup> novembre 2006 instituant des mesures à l'égard du Liban |  | 2006-11-02 | 2006-11-02 ([RO 2006 4299](https://fedlex.data.admin.ch/eli/oc/2006/659)) |
 | [946.231.149.82](946.231.149.82%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Libye.md) | Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye |  | 2011-03-31 | 2016-03-04 ([RO 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.157.5](946.231.157.5%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Myanmar.md) | Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Myanmar |  | 2006-06-29 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
-| [946.231.16](946.231.16%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20du%20Lib%C3%A9ria.md) | Ordonnance du 19 janvier 2005 instituant des mesures à l'encontre du Libéria |  | 2005-01-20 | 2016-03-04 ([RO 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.169.4](946.231.169.4%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Somalie.md) | Ordonnance du 13 mai 2009 instituant des mesures à l'encontre de la Somalie |  | 2009-05-25 | 2016-03-04 ([RO 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.169.9](946.231.169.9%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20du%20Soudan%20du%20Sud.md) | Ordonnance du 12 août 2015 instituant des mesures à l'encontre de la République du Soudan du Sud |  | 2015-08-12 | 2016-03-04 ([RO 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.172.7](946.231.172.7%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Syrie.md) | Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie |  | 2012-06-09 | 2016-06-10 ([RO 2016 1779](https://fedlex.data.admin.ch/eli/oc/2016/318)) |
