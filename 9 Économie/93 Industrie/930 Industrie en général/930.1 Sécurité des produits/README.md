@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [930.111.5](930.111.5%20Ordonnance%20du%20DEFR%20sur%20l%27ex%C3%A9cution%20de%20la%20surveillance%20du%20march%C3%A9%20conform%C3%A9ment%20%C3%A0%20la%20section%E2%80%A6%20%28OComp-OSPro%29.md) | Ordonnance du DEFR du 18 juin 2010 sur l'exécution de la surveillance du marché conformément à la section 5 de l'ordonnance sur la sécurité des produits (OComp-OSPro) | OComp-OSPro | 2010-07-01 | 2016-04-20 ([RO 2016 215](https://fedlex.data.admin.ch/eli/oc/2016/25)) |
 | [930.112](930.112%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20ascenseurs%20%28Ordonnance%20sur%20les%20ascenseurs%2C%20OAsc%29.md) | Ordonnance du 25 novembre 2015 sur la sécurité des ascenseurs (Ordonnance sur les ascenseurs, OAsc) | OAsc | 2016-04-20 | 2016-04-20 ([RO 2016 219](https://fedlex.data.admin.ch/eli/oc/2016/26)) |
 | [930.113](930.113%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20r%C3%A9cipients%20%C3%A0%20pression%20simples%20%28Ordonnance%20sur%20les%20r%C3%A9cipients%E2%80%A6.md) | Ordonnance du 25 novembre 2015 sur la sécurité des récipients à pression simples (Ordonnance sur les récipients à pression, OSRP) | OSRP | 2016-04-20 | 2016-04-20 ([RO 2016 227](https://fedlex.data.admin.ch/eli/oc/2016/27)) |
+| [930.114](930.114%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20%C3%A9quipements%20sous%20pression%20%28Ordonnance%20sur%20les%20%C3%A9quipements%20sous%E2%80%A6.md) | Ordonnance du 25 novembre 2015 sur la sécurité des équipements sous pression (Ordonnance sur les équipements sous pression, OSEP) | OSEP | 2016-07-19 | 2016-07-19 ([RO 2016 233](https://fedlex.data.admin.ch/eli/oc/2016/28)) |
