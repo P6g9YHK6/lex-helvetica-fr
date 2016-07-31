@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 72](https://img.shields.io/badge/Actes-72-A3261F)
+![Actes: 73](https://img.shields.io/badge/Actes-73-A3261F)
 
 ## Domaines
 
@@ -49,6 +49,7 @@
 | [439.52](439.52%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20le%20contrat%20entre%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20et%20le%20Canton%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant le contrat entre la République et Canton du Jura et le Canton de Berne concernant le Centre MITIC interjurassien |  | 2007-03-01 | 2007-03-01 |
 | [439.53](439.53%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20l%27introduction%E2%80%A6%20%28ADEL%29.md) | Arrêté du Grand Conseil concernant l'adhésion à l'accord intercantonal sur l'introduction de l'enseignement du français à partir de la 3e et de l'anglais à partir de la 5e année scolaire ainsi que le développement commun de l'enseignement des langues étrangères (ADEL) |  | 2006-08-01 | 2006-08-01 |
 | [439.12-1](439.12-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20concernant%20l%27Ecole%20secondaire%E2%80%A6.md) | Convention entre le canton de Berne et la République et Canton du Jura concernant l'Ecole secondaire de La Courtine sise à Bellelay |  | 2002-01-01 | 2002-01-01 |
+| [439.121-1](439.121-1%20Convention%20entre%20le%20Canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20concernant%20les%20%C3%A9colages%20li%C3%A9s%E2%80%A6.md) | Convention entre le Canton de Berne et la République et Canton du Jura concernant les écolages liés aux fréquentations scolaires transfrontalières dans le cadre de la scolarité obligatoire |  | 2016-08-01 | 2016-08-01 |
 | [439.13-1](439.13-1%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
 | [439.14-1](439.14-1%20Convention%20scolaire%20r%C3%A9gionale%20concernant%20l%27accueil%20r%C3%A9ciproque%20d%27%C3%A9l%C3%A8ves%20et%20le%20versement%E2%80%A6%20%28CSR%202009%29.md) | Convention scolaire régionale concernant l'accueil réciproque d'élèves et le versement de contributions | CSR 2009 | 2015-08-01 | 2016-08-01 ([BE 16-034](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2849/pdf_file)) |
 | [439.15-1](439.15-1%20Convention%20entre%20Berne%2C%20Jura%20et%20Neuch%C3%A2tel%20sur%20les%20contributions%20aux%20frais%E2%80%A6%20%28Convention%20BEJUNE%29.md) | Convention entre Berne, Jura et Neuchâtel sur les contributions aux frais d'enseignement | Convention BEJUNE | 2015-08-01 | 2015-08-01 |
