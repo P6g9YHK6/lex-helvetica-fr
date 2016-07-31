@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [412.3.11](412.3.11%20R%C3%A8glement%20concernant%20le%20dipl%C3%B4me%20d%E2%80%99%C3%A9tudes%20commerciales%20%28RECPT%29.md) | Règlement concernant le diplôme d’études commerciales | RECPT | 1996-07-01 | 2009-01-01 ([FR 2008_123](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1275/pdf_file)) |
+| [412.3.11](412.3.11%20R%C3%A8glement%20sur%20l%27%C3%A9cole%20de%20commerce%20%C3%A0%20plein%20temps%20%28RECPT%29.md) | Règlement sur l'école de commerce à plein temps | RECPT | 1996-07-01 | 2016-08-01 ([FR 2016_086](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4631/pdf_file)) |
 | [412.3.12](412.3.12%20R%C3%A8glement%20concernant%20la%20maturit%C3%A9%20professionnelle%20commerciale.md) | Règlement concernant la maturité professionnelle commerciale |  | 2004-01-01 | 2009-01-01 |
 | [412.3.31](412.3.31%20Arr%C3%AAt%C3%A9%20relatif%20au%20cours%20intensif%20de%20secr%C3%A9tariat%20du%20Coll%C3%A8ge%20de%20Gambach.md) | Arrêté relatif au cours intensif de secrétariat du Collège de Gambach |  | 2003-01-01 | 2003-01-01 |
