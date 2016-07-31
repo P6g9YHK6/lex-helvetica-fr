@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [412.0.1](412.0.1%20Loi%20sur%20l%E2%80%99enseignement%20secondaire%20sup%C3%A9rieur%20%28LESS%29.md) | Loi sur l’enseignement secondaire supérieur | LESS | 1992-09-01 | 2009-01-01 ([FR 2008_118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1265/pdf_file)) |
+| [412.0.1](412.0.1%20Loi%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur%20%28LESS%29.md) | Loi sur l'enseignement secondaire supérieur | LESS | 1992-09-01 | 2016-08-01 ([FR 2016_016](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4483/pdf_file)) |
 | [412.0.11](412.0.11%20R%C3%A8glement%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur%20%28RESS%29.md) | Règlement sur l'enseignement secondaire supérieur | RESS | 1996-07-01 | 2014-01-01 ([FR 2013_067](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3751/pdf_file)) |
 | [412.0.14](412.0.14%20R%C3%A8glement%20concernant%20la%20passerelle%20de%20la%20maturit%C3%A9%20professionnelle%20aux%20hautes%20%C3%A9coles%20universitaires.md) | Règlement du 13 décembre 2011 concernant la passerelle de la maturité professionnelle aux hautes écoles universitaires |  | 2012-04-01 | 2012-04-01 ([FR 2011_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3293/pdf_file)) |
 | [412.0.16](412.0.16%20Ordonnance%20fixant%20les%20%C3%A9colages%20et%20les%20taxes%20d%27inscription%20des%20%C3%A9coles%20du%20secondaire%20du%20deuxi%C3%A8me%20degr%C3%A9.md) | Ordonnance fixant les écolages et les taxes d'inscription des écoles du secondaire du deuxième degré |  | 1996-07-01 | 2014-01-01 ([FR 2013_067](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3751/pdf_file)) |
