@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [631.0](631.0%20Loi%20sur%20les%20douanes%20%28LD%29.md) | Loi du 18 mars 2005 sur les douanes (LD) | LD | 2007-05-01 | 2016-08-01 ([RO 2016 2429](https://fedlex.data.admin.ch/eli/oc/2016/391)) |
-| [631.01](631.01%20Ordonnance%20sur%20les%20douanes%20%28OD%29.md) | Ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes (OD) | OD | 2007-05-01 | 2016-01-01 ([RO 2015 4917](https://fedlex.data.admin.ch/eli/oc/2015/804)) |
+| [631.01](631.01%20Ordonnance%20sur%20les%20douanes%20%28OD%29.md) | Ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes (OD) | OD | 2007-05-01 | 2016-08-01 ([RO 2016 2443](https://fedlex.data.admin.ch/eli/oc/2016/392)) |
 | [631.011](631.011%20Ordonnance%20du%20DFF%20sur%20les%20douanes%20%28OD-DFF%29.md) | Ordonnance du DFF du 4 avril 2007 sur les douanes (OD-DFF) | OD-DFF | 2007-05-01 | 2016-01-01 ([RO 2015 4039](https://fedlex.data.admin.ch/eli/oc/2015/674)) |
 | [631.012](631.012%20Ordonnance%20du%20DFF%20sur%20les%20marchandises%20b%C3%A9n%C3%A9ficiant%20d%27all%C3%A9gements%20douaniers%20selon%20leur%20emploi%E2%80%A6.md) | Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou) | OADou | 2007-05-01 | 2016-07-01 ([RO 2016 2263](https://fedlex.data.admin.ch/eli/oc/2016/360)) |
 | [631.013](631.013%20Ordonnance%20de%20l%E2%80%99AFD%20sur%20les%20douanes%20%28OD-AFD%29.md) | Ordonnance de l’AFD sur les douanes (OD-AFD) | OD-AFD | 2007-05-01 | 2016-01-01 ([RO 2015 4933](https://fedlex.data.admin.ch/eli/oc/2015/806)) |
