@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [420.1](420.1%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-01-01 | 2013-01-01 ([FR 2012_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3433/pdf_file)) |
+| [420.1](420.1%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-01-01 | 2016-08-01 ([FR 2016_017](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4485/pdf_file)) |
 | [420.11](420.11%20R%C3%A8glement%20sur%20la%20formation%20professionnelle%20%28RFP%29.md) | Règlement sur la formation professionnelle | RFP | 2004-01-01 | 2016-01-01 ([FR 2015_133](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4411/pdf_file)) |
 | [420.16](420.16%20Ordonnance%20sur%20les%20tarifs%20des%20taxes%20et%20des%20indemnit%C3%A9s%20de%20la%20formation%20professionnelle%20%28OTIFP%29.md) | Ordonnance sur les tarifs des taxes et des indemnités de la formation professionnelle (OTIFP) | OTIFP | 2012-08-01 | 2014-01-01 ([FR 2013_067](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3751/pdf_file)) |
 | [420.24](420.24%20R%C3%A8glement%20relatif%20au%20personnel%20enseignant%20d%C3%A9pendant%20de%20la%20Direction%20de%20l%E2%80%99%C3%A9conomie%E2%80%A6%20%28RPEns%20DEE%29.md) | Règlement relatif au personnel enseignant dépendant de la Direction de l’économie et de l’emploi | RPEns DEE | 1996-07-01 | 2016-05-01 ([FR 2016_077](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4613/pdf_file)) |
