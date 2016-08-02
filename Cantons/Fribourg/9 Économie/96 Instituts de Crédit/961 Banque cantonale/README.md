@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [961.1](961.1%20Loi%20sur%20la%20Banque%20cantonale%20de%20Fribourg%20%28LBCF%29.md) | Loi sur la Banque cantonale de Fribourg | LBCF | 1989-07-01 | 2011-01-01 ([FR 2009_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/595/pdf_file)) |
+| [961.1](961.1%20Loi%20sur%20la%20Banque%20cantonale%20de%20Fribourg%20%28LBCF%29.md) | Loi sur la Banque cantonale de Fribourg | LBCF | 1989-07-01 | 2016-08-03 ([FR 2016_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4627/pdf_file)) |
