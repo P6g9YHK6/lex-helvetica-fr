@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2016-05-01"
+version_date: "2016-08-27"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -1196,7 +1196,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 - b) les membres de la commission de gestion du pouvoir judiciaire;
 - c) les membres de la commission de préavis de la médiation.
 
-2 L’alinéa 1 ne s’applique pas aux personnes démissionnaires avec effet la veille de l’entrée en vigueur de la présente loi. 3 Les postes vacants sont pourvus au gré d’une élection ou d’une nomination complémentaires. 4 En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas 16 à 18, de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont maintenus de plein droit en tant que premiers procureurs.(2) 5 L’article 17, alinéa 1, dans sa teneur du 27 mai 2011 s’applique lors du premier renouvellement du conseil supérieur de la magistrature postérieur à son adoption. (11)
+2 L’alinéa 1 ne s’applique pas aux personnes démissionnaires avec effet la veille de l’entrée en vigueur de la présente loi. 3 Les postes vacants sont pourvus au gré d’une élection ou d’une nomination complémentaires. 4 En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas 16 à 18, de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont maintenus de plein droit en tant que premiers procureurs.(2) 5 L’article 17, alinéa 1, dans sa teneur du 27 mai 2011 s’applique lors du premier renouvellement du conseil supérieur de la magistrature postérieur à son adoption. (11) Modification du 2 juin 2016 6 Le mandat des membres du conseil supérieur de la magistrature visés à l’article 17, alinéa 1, lettres c à e, est prolongé jusqu’à l’entrée en fonction du conseil supérieur de la magistrature désigné conformément à l’article 126 de la constitution de la République et canton de Genève, du 14 octobre 2012.(25)
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -1257,3 +1257,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 23\. a. : rectification selon 216A/3a, B 1 01 (131/2b ( d. : 131/2c-e >> 131/2b-d)) 13.11.2014 13.11.2014
 
 24\. n.t. : 91/3 12.03.2015 09.05.2015
+
+25\. n. : 145/6 02.06.2016 27.08.2016
