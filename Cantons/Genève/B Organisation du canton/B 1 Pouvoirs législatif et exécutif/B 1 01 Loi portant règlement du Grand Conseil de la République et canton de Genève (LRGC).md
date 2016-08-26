@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2016-06-18"
+version_date: "2016-08-27"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -58,9 +58,8 @@ Le Grand Conseil a notamment les compétences suivantes :
 
 #### Art. 3(105) Modes d’initiatives <a id="art-3"></a>
 
-Les députés titulaires exercent leur droit d’initiative en présentant :
+Les membres du Grand Conseil exercent leur droit d’initiative en présentant : (117) a) un projet de loi;
 
-- a) un projet de loi;
 - b) une proposition de motion;
 - c) une proposition de résolution;
 - d) un postulat;
@@ -742,7 +741,7 @@ Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 
 
 #### Art. 97(47) Maîtrise du Grand Conseil <a id="art-97"></a>
 
-1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député, décider en tout temps de modifier l'ordre du jour, à la majorité des deux tiers des membres présents. (99) 3 Le Grand Conseil se prononce sur les demandes visées aux alinéas 1 et 2 sans débat. (106) 4 Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes formées par un député au nom du bureau ou d'une commission unanime.(106) 5 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(106) 6 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion à l’ordre du jour depuis plus d’une année.(106) 7 Le bureau peut fixer l’heure du débat.(106)
+1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député, décider en tout temps de modifier l'ordre du jour, à la majorité des deux tiers des membres présents. (99) 3 Le Grand Conseil se prononce sur les demandes visées aux alinéas 1 et 2 sans débat. (106) 4 Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes formées par un député au nom du bureau ou d'une commission unanime.(106) 5 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(106) 6 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion, les propositions de résolution, les postulats et les rapports divers à l’ordre du jour depuis plus d’une année.(118) 7 Le bureau peut fixer l’heure du débat.(106)
 
 #### Art. 98 Regroupement <a id="art-98"></a>
 
@@ -1936,3 +1935,7 @@ Modifications :
 115\. n. : 145/2, 145/3, 145/4, 145/5, 234/4; 29.01.2016 30.03.2016 n.t. : 145 (note)
 
 116\. n.t. : 2/i 22.04.2016 18.06.2016
+
+117\. n.t. : 3 phr. 1 02.06.2016 27.08.2016
+
+118\. n.t. : 97/6 03.06.2016 27.08.2016
