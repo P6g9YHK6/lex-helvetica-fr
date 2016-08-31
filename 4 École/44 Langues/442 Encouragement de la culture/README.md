@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -18,7 +18,8 @@
 | [442.125](442.125%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27amateurs%20actifs%20dans%E2%80%A6%20%282015%29.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement des organisations d'amateurs actifs dans le domaine culturel pour l'année 2016 |  | 2016-01-01 | - |
 | [442.125](442.125%20Ordonnance%20du%20DFI%20relative%20au%20r%C3%A9gime%20d%27encouragement%20des%20organisations%20d%27amateurs%20actifs%20dans%E2%80%A6.md) | Ordonnance du DFI du 5 juillet 2016 relative au régime d'encouragement des organisations d'amateurs actifs dans le domaine culturel |  | 2016-09-01 | 2016-09-01 ([RO 2016 2819](https://fedlex.data.admin.ch/eli/oc/2016/458)) |
 | [442.126](442.126%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20%C3%A0%20la%20lutte%20contre%20l%27illettrisme%20pour%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement relatif à la lutte contre l'illettrisme pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5613](https://fedlex.data.admin.ch/eli/oc/2015/876)) |
-| [442.127](442.127%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20de%20promotion%20de%20la%20lecture%20pour%20l%27ann%C3%A9e%202016.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime de promotion de la lecture pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5615](https://fedlex.data.admin.ch/eli/oc/2015/877)) |
+| [442.127](442.127%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20de%20promotion%20de%20la%20lecture%20pour%20l%27ann%C3%A9e%202016%20%282015%29.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime de promotion de la lecture pour l'année 2016 |  | 2016-01-01 | - |
+| [442.127](442.127%20Ordonnance%20du%20DFI%20relative%20au%20r%C3%A9gime%20de%20promotion%20de%20la%20lecture.md) | Ordonnance du DFI du 5 juillet 2016 relative au régime de promotion de la lecture |  | 2016-09-01 | 2016-09-01 ([RO 2016 2823](https://fedlex.data.admin.ch/eli/oc/2016/459)) |
 | [442.128](442.128%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20manifestations%20et%20des%20projets%20culturels%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement des manifestations et des projets culturels destinés à un large public pour l'année 2016 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5619](https://fedlex.data.admin.ch/eli/oc/2015/878)) |
 | [442.129](442.129%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20maisons%20d%27%C3%A9dition%20pour%20les%20ann%C3%A9es%202016%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement des maisons d'édition pour les années 2016 à 2020 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5623](https://fedlex.data.admin.ch/eli/oc/2015/879)) |
 | [442.130](442.130%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20%C3%A0%20la%20participation%20culturelle%20pour%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement relatif à la participation culturelle pour les années 2016 à 2020 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5627](https://fedlex.data.admin.ch/eli/oc/2015/880)) |
