@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [745.1](745.1%20Loi%20sur%20le%20transport%20de%20voyageurs%20%28LTV%29.md) | Loi du 20 mars 2009 sur le transport de voyageurs (LTV) | LTV | 2010-01-01 | 2016-01-01 ([RO 2015 3205](https://fedlex.data.admin.ch/eli/oc/2015/598)) |
+| [745.1](745.1%20Loi%20sur%20le%20transport%20de%20voyageurs%20%28LTV%29.md) | Loi du 20 mars 2009 sur le transport de voyageurs (LTV) | LTV | 2010-01-01 | 2016-09-13 ([RO 2016 3169](https://fedlex.data.admin.ch/eli/oc/2016/531)) |
 | [745.11](745.11%20Ordonnance%20sur%20le%20transport%20de%20voyageurs%20%28OTV%29.md) | Ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV) | OTV | 2010-01-01 | 2016-07-01 ([RO 2016 1859](https://fedlex.data.admin.ch/eli/oc/2016/329)) |
 | [745.13](745.13%20Ordonnance%20sur%20les%20horaires%20%28OH%29.md) | Ordonnance du 4 novembre 2009 sur les horaires (OH) | OH | 2010-01-01 | 2010-01-01 ([RO 2009 6055](https://fedlex.data.admin.ch/eli/oc/2009/740)) |
 | [745.16](745.16%20Ordonnance%20sur%20l%27indemnisation%20du%20trafic%20r%C3%A9gional%20de%20voyageurs%20%28OITRV%29.md) | Ordonnance du 11 novembre 2009 sur l'indemnisation du trafic régional de voyageurs (OITRV) | OITRV | 2010-01-01 | 2016-01-01 ([RO 2015 4165](https://fedlex.data.admin.ch/eli/oc/2015/698)) |
