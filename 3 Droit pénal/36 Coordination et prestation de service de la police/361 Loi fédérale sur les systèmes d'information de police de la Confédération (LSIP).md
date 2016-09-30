@@ -3,8 +3,8 @@ sr: "361"
 title: "Loi fédérale du 13 juin 2008 sur les systèmes d'information de police de la Confédération (LSIP)"
 short: "LSIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20151001/fr"
-version_date: "2015-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/698/20161001/fr"
+version_date: "2016-10-01"
 type: "Loi fédérale"
 adopted: "2008-06-13"
 in_force_since: "2008-12-05"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LSIP)
 
-du 13 juin 2008 (Etat le 1<sup>er</sup> octobre 2015)
+du 13 juin 2008 (Etat le 1<sup>er</sup> octobre 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -93,7 +93,7 @@ Traitement de données à des fins de contrôle interne et de maintenance inform
 <sup>4</sup> Pour les données traitées dans le système d’information selon l’art. 10, le Ministère public de la Confédération répond aux demandes de renseignements. Les restrictions du droit d’accès sont régies par l’art. 108 du code de procédure pénale du 5 octobre 2007 (CPP)[^art_7-5].[^art_7-6]
 
 [^art_7-1]: RS 235.1 
-[^art_7-2]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.   
+[^art_7-2]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.   
 [^art_7-3]: RS 142.20 
 [^art_7-4]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277). 
 [^art_7-5]: RS 312.0 
@@ -270,27 +270,27 @@ Système visant à l’identification de personnes dans le cadre de poursuites p
 - a. arrestation de personnes ou recherche de leur lieu de séjour dans le cadre d’une enquête pénale ou de l’exécution d’une peine ou d’une mesure;
 - b.[^art_15-2] internement dans le cadre de l’exécution d’une mesure de protection de l’enfant ou de l’adulte ou d’un placement à des fins d’assistance;
 - c. recherche du lieu de séjour de personnes disparues;
-- d.[^art_15-3] exécution des mesures d’éloignement et des mesures de contrainte prises à l’égard d’étrangers en vertu de l’art. 121, al. 2, Cst., de la LEtr[^art_15-4] et de la loi fédérale du 26 juin 1998 sur l’asile[^art_15-5];
+- d.[^art_15-3] exécution des mesures d’éloignement et des mesures de contrainte prises à l’égard d’étrangers en vertu de l’art. 121, al. 2, de la Constitution, des art. 66a ou 66a<sup>bis</sup> du code pénal[^art_15-4] ou 49a ou 49a<sup>bis</sup> du code pénal militaire du 13 juin 1927[^art_15-5], de la loi fédérale du 16 décembre 2005 sur les étrangers[^art_15-6] et de la loi du 26 juin 1998 sur l’asile[^art_15-7];
 
-d<sup>bis</sup>.[^art_15-6] comparaison systématique des données du système d’information sur les passagers avec le système de recherches informatisées de police, conformément à l’art. 104a, al. 4, LEtr;
+d<sup>bis</sup>.[^art_15-8] comparaison systématique des données du système d’information sur les passagers avec le système de recherches informatisées de police, conformément à l’art. 104a, al. 4, LEtr;
 
 - e. diffusion des interdictions d’utiliser un permis de conduire étranger non valable en Suisse;
 - f. recherche du lieu de séjour de conducteurs de véhicules à moteur non couverts par une assurance RC;
-- g. recherche de véhicules et d’objets perdus ou volés;
-- h. annonce de personnes frappées d’une interdiction de se rendre dans un pays donné au sens de l’art. 24c de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)[^art_15-7]; i.[^art_15-8] prévention de l’enlèvement international d’enfants, sur ordre d’une autorité judiciaire ou de l’autorité de protection de l’enfant;
+- g. recherche de véhicules et d’objets perdus ou volés; h. annonce de personnes frappées d’une interdiction de se rendre dans un pays donné au sens de l’art. 24c de la loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)[^art_15-9];
+- i.[^art_15-10] prévention de l’enlèvement international d’enfants, sur ordre d’une autorité judiciaire ou de l’autorité de protection de l’enfant;
 - j. surveillance discrète ou contrôle ciblé de personnes et de véhicules en vue de poursuivre une infraction pénale ou de prévenir les risques pour la sécurité publique;
-- k. vérifications relatives à une personne purgeant une peine ou faisant l’objet d’une mesure à la suite d’une infraction au sens de l’art. 64, al. 1, du code pénal[^art_15-9].
+- k. vérifications relatives à une personne purgeant une peine ou faisant l’objet d’une mesure à la suite d’une infraction au sens de l’art. 64, al. 1, du code pénal[^art_15-11].
 
 <sup>2</sup> Le système contient les données permettant d’identifier les personnes et les objets recherchés ainsi que les données relatives aux caractéristiques de la recherche, aux mesures à prendre en cas de découverte, aux autorités compétentes, aux tiers impliqués (témoins, lésés, représentants légaux, détenteurs, inventeurs) et aux infractions non élucidées.
 
-<sup>3</sup> Les autorités suivantes peuvent diffuser en ligne des signalements par le biais du système informatisé:[^art_15-10]
+<sup>3</sup> Les autorités suivantes peuvent diffuser en ligne des signalements par le biais du système informatisé:[^art_15-12]
 
 - a. fedpol, pour l’accomplissement des tâches visées à l’al. 1;
 - b. la Commission fédérale des maisons de jeu, pour l’accomplissement des tâches visées à l’al. 1, let. a et g;
 - c. le Ministère public de la Confédération, pour l’accomplissement des tâches visées à l’al. 1, let. a;
-- d. l’autorité centrale chargée de la lutte contre les enlèvements internationaux d’enfants en vertu de la Convention du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^art_15-11], pour l’accomplissement des tâches visées à l’al. 1, let. c et i;
-- e. l’OFJ, dans le cadre de la mise en œuvre de la loi du 20 mars 1981 sur l’entraide pénale internationale[^art_15-12], pour l’accomplissement des tâches visées à l’al. 1, let. a et g;
-- f.[^art_15-13] le SEM, pour l’accomplissement des tâches visées à l’al. 1, let. d et d<sup>bis</sup>;
+- d. l’autorité centrale chargée de la lutte contre les enlèvements internationaux d’enfants en vertu de la Convention du 25 octobre 1980 sur les aspects civils de l’enlèvement international d’enfants[^art_15-13], pour l’accomplissement des tâches visées à l’al. 1, let. c et i;
+- e. l’OFJ, dans le cadre de la mise en œuvre de la loi du 20 mars 1981 sur l’entraide pénale internationale[^art_15-14], pour l’accomplissement des tâches visées à l’al. 1, let. a et g;
+- f.[^art_15-15] le SEM, pour l’accomplissement des tâches visées à l’al. 1, let. d et d<sup>bis</sup>;
 - g. la Direction générale des douanes, pour l’accomplissement des tâches visées à l’al. 1, let. a et g;
 - h. les autorités de justice militaire, pour l’accomplissement des tâches visées à l’al. 1, let. a;
 - i. les autorités cantonales de police, pour l’accomplissement des tâches visées à l’al. 1;
@@ -305,27 +305,29 @@ d<sup>bis</sup>.[^art_15-6] comparaison systématique des données du système d
 - e. les offices de circulation routière, en ce qui concerne les véhicules;
 - f. l’autorité chargée d’effectuer les contrôles de sécurité visés à l’art. 21, al. 1, LMSI;
 - g. le Secrétariat d’Etat à l’Economie et les autorités cantonales et communales compétentes en matière de migrations et d’emploi, afin de vérifier si un étranger est inscrit dans le système d’information;
-- h. les autorités visées à l’art. 4 de la loi du 22 juin 2001 sur les documents d’identité[^art_15-14], afin de déterminer s’il existe des motifs empêchant l’établissement de documents d’identité;
-- i.[^art_15-15] le SRC, pour la recherche du lieu de séjour de personnes et la recherche concernant des véhicules conformément à la LMSI;
+- h. les autorités visées à l’art. 4 de la loi du 22 juin 2001 sur les documents d’identité[^art_15-16], afin de déterminer s’il existe des motifs empêchant l’établissement de documents d’identité;
+- i.[^art_15-17] le SRC, pour la recherche du lieu de séjour de personnes et la recherche concernant des véhicules conformément à la LMSI;
 - j. les autres autorités judiciaires et administratives désignées par le Conseil fédéral par voie d’ordonnance.
 
 <sup>5</sup> Le système informatisé de recherche de personnes et d’objets et d’autres systèmes d’information peuvent être interconnectés de manière à donner aux utilisateurs mentionnés à l’al. 4 la possibilité de consulter les autres systèmes au moyen d’une seule interrogation, lorsqu’ils disposent des autorisations d’accès nécessaires.
 
 [^art_15-1]: Nouvelle teneur selon le ch. 16a de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 RO 2011 725, 2012 7501;  FF 2006 6635). 
 [^art_15-2]: Nouvelle teneur selon le ch. 16a de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 RO 2011 725, 2012 7501;  FF 2006 6635). 
-[^art_15-3]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277). 
-[^art_15-4]: RS 142.20 
-[^art_15-5]: RS 142.31 
-[^art_15-6]: Introduite par le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277). 
-[^art_15-7]: RS 120 
-[^art_15-8]: Nouvelle teneur selon le ch. 16a de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 RO 2011 725, 2012 7501;  FF 2006 6635). 
-[^art_15-9]: RS 311.0 
-[^art_15-10]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277). 
-[^art_15-11]: RS 0.211.230.02 
-[^art_15-12]: RS 351.1 
-[^art_15-13]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277). 
-[^art_15-14]: RS 143.1 
-[^art_15-15]: Nouvelle teneur selon le ch. I 4 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
+[^art_15-3]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373). 
+[^art_15-4]: RS 311.0 
+[^art_15-5]: RS 321.0 
+[^art_15-6]: RS 142.20 
+[^art_15-7]: RS 142.31 
+[^art_15-8]: Introduite par le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277). 
+[^art_15-9]: RS 120 
+[^art_15-10]: Nouvelle teneur selon le ch. 16a de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 RO 2011 725, 2012 7501;  FF 2006 6635). 
+[^art_15-11]: RS 311.0 
+[^art_15-12]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277). 
+[^art_15-13]: RS 0.211.230.02 
+[^art_15-14]: RS 351.1 
+[^art_15-15]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 20 juin 2014 (Violation du devoir de diligence et de l’obligation de communiquer par les entreprises de transport aérien; systèmes d’information), en vigueur depuis le 1er oct. 2015 (RO 2015 3023; FF 2013 2277). 
+[^art_15-16]: RS 143.1 
+[^art_15-17]: Nouvelle teneur selon le ch. I 4 de l’O du 12 déc. 2008 sur l’adaptation des disp. légales suite au transfert des unités de renseignements du Service d’analyse et de prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261). 
 
 ### Art. 16 Partie nationale du Système d’information Schengen <a id="art-16"></a>
 
@@ -494,16 +496,12 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 Annexe 2 (art. 21)
 
-### I. Coordination avec le code de procédure pénale
+…<sup>58</sup>
 
-…[^i_coordination_avec_le_code_de_procédure-1]
+<sup>58</sup> Les disp. de coordination peuvent être consultées au RO 2008 4989.
 
-[^i_coordination_avec_le_code_de_procédure-1]: Les disp. de coordination peuvent être consultées au RO 2008 4989. 
+Date de l’entrée en vigueur: 5 décembre 200856
 
-### II. …
+<sup>56</sup> ACF du 15 oct. 2008 
 
-Date de l’entrée en vigueur: 5 décembre 200854
-
-<sup>54</sup> ACF du 15 oct. 2008 
-
-<sup>55</sup> Les mod. peuvent être consultées au RO 2008 4989. 
+<sup>57</sup> Les mod. peuvent être consultées au RO 2008 4989. 
