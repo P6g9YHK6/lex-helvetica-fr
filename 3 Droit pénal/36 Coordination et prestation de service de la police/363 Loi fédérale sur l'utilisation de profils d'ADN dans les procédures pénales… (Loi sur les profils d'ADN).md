@@ -2,28 +2,28 @@
 sr: "363"
 title: "Loi fédérale du 20 juin 2003 sur l'utilisation de profils d'ADN dans les procédures pénales et sur l'identification de personnes inconnues ou disparues (Loi sur les profils d'ADN)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/811"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20150101/fr"
-version_date: "2015-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2004/811/20161001/fr"
+version_date: "2016-10-01"
 type: "Loi fédérale"
 adopted: "2003-06-20"
 in_force_since: "2005-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Loi fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et sur l’identification de personnes inconnues ou disparues 
+# Loi fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et sur l’identification de personnes inconnues ou disparues
 
-## (Loi sur les profils d’ADN)
+(Loi sur les profils d’ADN)
 
-du 20 juin 2003 (Etat le 1<sup>er</sup> janvier 2015)
+du 20 juin 2003 (Etat le 1<sup>er</sup> octobre 2016)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 119 et 123, al. 1, de la Constitution[^loi_sur_les_profils_d_adn-1], vu le message du Conseil fédéral du 8 novembre 2000[^loi_sur_les_profils_d_adn-2],
+vu les art. 119 et 123, al. 1, de la Constitution[^preamble-1], vu le message du Conseil fédéral du 8 novembre 2000[^preamble-2],
 
 arrête:
 
-[^loi_sur_les_profils_d_adn-1]: RS 101 
-[^loi_sur_les_profils_d_adn-2]: FF 2001 19  
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2001** 19](https://fedlex.data.admin.ch/eli/fga/2001/29)
 
 ## Section 1 Dispositions générales
 
@@ -33,25 +33,28 @@ arrête:
 
 - a. l’utilisation des profils d’ADN dans des procédures pénales;
 - b. le traitement des profils d’ADN dans un système d’information fédéral;
-- c. l’identification, par la comparaison de profils d’ADN, de personnes inconnues, disparues ou décédées, hors d’une procédure pénale. [^art_1-1]
+- c. l’identification, par la comparaison de profils d’ADN, de personnes inconnues, disparues ou décédées, hors d’une procédure pénale.[^art_1-1]
 
 <sup>2</sup> Elle vise notamment à accroître l’efficacité des poursuites pénales en permettant:
 
-- a. le recours à la comparaison de profils d’ADN dans le but: 1. d’identifier les suspects et de lever les soupçons qui pèsent sur d’autres personnes,
-- 2. de déceler rapidement, par l’analyse systématique de matériel biologique, les éléments communs à diverses infractions et notamment de repérer les groupes de délinquants opérant de manière organisée, les criminels en série et les récidivistes,
-- 3. de contribuer à l’administration des preuves;
+  le recours à la comparaison de profils d’ADN dans le but:
+  - 1. d’identifier les suspects et de lever les soupçons qui pèsent sur d’autres personnes,
+  - 2. de déceler rapidement, par l’analyse systématique de matériel biologique, les éléments communs à diverses infractions et notamment de repérer les groupes de délinquants opérant de manière organisée, les criminels en série et les récidivistes,
+  - 3. de contribuer à l’administration des preuves;
+- a.
 - b. la comparaison de profils d’ADN dans le cadre de l’entraide judiciaire et de l’entraide administrative en matière de police.
 
-[^art_1-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+<sup>3</sup> …[^art_1-2]
 
-### Art. 1a[^art_1a-1] <a id="art-1a"></a>
+[^art_1-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_1-2]: Abrogé par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
 
-Champ d’application
+### Art. 1*a*[^art_1a-1] Champ d’application <a id="art-1a"></a>
 
 Lorsque la poursuite ou le jugement d’une infraction est régi par le code de procédure pénale du 5 octobre 2007[^art_1a-2], les dispositions de la section 2 de la présente loi concernant les procédures pénales ne sont pas applicables.
 
-[^art_1a-1]: Introduit par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
-[^art_1a-2]: RS 312.0 
+[^art_1a-1]: Introduit par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_1a-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 ### Art. 2 Profil d’ADN et but de son utilisation <a id="art-2"></a>
 
@@ -63,39 +66,33 @@ Lorsque la poursuite ou le jugement d’une infraction est régi par le code de 
 
 ## Section 2 Prélèvement des échantillons et analyse de l’ADN
 
-### Art. 3 <a id="art-3"></a>
-
-Prélèvement des échantillons et analyse de l’ADN dans des procédures pénales
+### Art. 3 Prélèvement des échantillons et analyse de l’ADN dans des procédures pénales <a id="art-3"></a>
 
 <sup>1</sup> Pour élucider un crime ou un délit, un prélèvement, par exemple un frottis de la muqueuse jugale, peut être effectué aux fins d’analyse de l’ADN sur les personnes suivantes (personnes en cause):
 
 - a. les suspects;
 - b. d’autres personnes, notamment les victimes et les personnes habilitées à se rendre sur les lieux de l’infraction si cela est nécessaire pour distinguer leurs traces de celles des suspects.
 
-<sup>2</sup> Lors d’enquêtes de grande envergure entreprises pour élucider un crime, un pré-lèvement, par exemple un frottis de la muqueuse jugale, peut être effectué aux fins d’analyse de l’ADN sur des personnes présentant des caractéristiques spécifiques constatées en rapport avec la commission de l’acte, afin d’exclure qu’elles aient pu en être les auteurs ou afin de les confondre.
+<sup>2</sup> Lors d’enquêtes de grande envergure entreprises pour élucider un crime, un prélèvement, par exemple un frottis de la muqueuse jugale, peut être effectué aux fins d’analyse de l’ADN sur des personnes présentant des caractéristiques spécifiques constatées en rapport avec la commission de l’acte, afin d’exclure qu’elles aient pu en être les auteurs ou afin de les confondre.
 
 <sup>3</sup> Sous réserve d’une enquête de grande envergure, aucune analyse de l’échantillon n’est effectuée avant qu’il soit établi que les conditions requises pour la saisie du profil d’ADN dans le système d’information (art. 11) sont remplies.
 
-### Art. 4 <a id="art-4"></a>
-
-Relevé des traces et prélèvement des échantillons sur des personnes décédées
+### Art. 4 Relevé des traces et prélèvement des échantillons sur des personnes décédées <a id="art-4"></a>
 
 Un profil d’ADN est établi à partir du matériel biologique qui a un rapport avec une infraction (traces) ou à partir d’échantillons provenant de personnes décédées si des éléments concrets laissent supposer que cette mesure est utile à l’élucidation du crime ou du délit.
 
-### Art. 5 <a id="art-5"></a>
-
-Prélèvement des échantillons et analyse de l’ADN des personnes condamnées
+### Art. 5 Prélèvement des échantillons et analyse de l’ADN des personnes condamnées <a id="art-5"></a>
 
 Immédiatement après l’entrée en force du jugement, un échantillon peut être prélevé et un profil d’ADN établi sur les personnes:
 
 - a.[^art_5-1] qui ont été condamnées à une peine privative de liberté ou à une privation de liberté de plus d’une année pour un crime commis intentionnellement;
 - b. qui ont été condamnées pour un crime ou un délit commis intentionnellement contre la vie et l’intégrité corporelle ou contre l’intégrité sexuelle;
-- c.[^art_5-2] contre lesquelles une mesure thérapeutique (art. 59 à 63 du Code pénal, CP[^art_5-3], l’internement (art. 64 CP) ou le placement (art. 15 du droit pénal des mineurs du 20 juin 2003[^art_5-4] a été prononcé.
+- c.[^art_5-2] contre lesquelles une mesure thérapeutique (art. 59 à 63 du Code pénal, CP[^art_5-3]), l’internement (art. 64 CP) ou le placement (art. 15 du droit pénal des mineurs du 20 juin 2003[^art_5-4]) a été prononcé.
 
-[^art_5-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
-[^art_5-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
-[^art_5-3]: RS 311.0 
-[^art_5-4]: RS 311.1 
+[^art_5-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_5-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_5-3]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_5-4]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
 
 ### Art. 6 Identification en dehors d’une procédure pénale <a id="art-6"></a>
 
@@ -142,8 +139,9 @@ Immédiatement après l’entrée en force du jugement, un échantillon peut êt
 
 ### Art. 9 Destruction des échantillons <a id="art-9"></a>
 
-<sup>1</sup> L’autorité qui a ordonné la mesure fait procéder à la destruction de l’échantillon prélevé sur une personne: a. si le profil d’ADN de la personne en cause a déjà été établi;
+<sup>1</sup> L’autorité qui a ordonné la mesure fait procéder à la destruction de l’échantillon prélevé sur une personne:
 
+- a. si le profil d’ADN de la personne en cause a déjà été établi;
 - b. après trois mois, à compter du jour du prélèvement, si cette autorité n’a pas prescrit d’analyse;
 - c. s’il s’est avéré que la personne en cause ne peut être l’auteur du crime ou du délit;
 - d. après l’identification de la personne dans les cas prévus à l’art. 6.
@@ -178,8 +176,7 @@ Immédiatement après l’entrée en force du jugement, un échantillon peut êt
 
 - a. des victimes identifiées (art. 3, al. 1, let. b);
 - b. des personnes autorisées à se rendre sur les lieux d’une infraction et dont les traces doivent être distinguées de celles de l’auteur (art. 3, al. 1, let. b);
-- c. des personnes dont il s’est avéré, lors d’une enquête de grande envergure visant à élucider un crime, qu’elles ne pouvaient en être les auteurs (art. 3,
-- al. 2);
+- c. des personnes dont il s’est avéré, lors d’une enquête de grande envergure visant à élucider un crime, qu’elles ne pouvaient en être les auteurs (art. 3, al. 2);
 - d. des personnes dont il s’est avéré qu’elles ne pouvaient être les auteurs du crime ou du délit dont elles ont été soupçonnées;
 - e. des personnes impliquées dans une procédure qui s’est conclue par un non-lieu.
 
@@ -189,7 +186,7 @@ Immédiatement après l’entrée en force du jugement, un échantillon peut êt
 
 <sup>2</sup> Les laboratoires reconnus peuvent être raccordés en ligne au système d’information. Le département décide du raccordement.
 
-[^art_12-1]: RS 235.1 
+[^art_12-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ### Art. 13 Collaboration internationale <a id="art-13"></a>
 
@@ -197,7 +194,7 @@ Immédiatement après l’entrée en force du jugement, un échantillon peut êt
 
 <sup>2</sup> La collaboration internationale est subordonnée au respect des principes applicables au prélèvement des échantillons au sens de la présente loi et à l’assurance que la comparaison des profils d’ADN est effectuée selon des critères fiables.
 
-[^art_13-1]: RS 311.0 
+[^art_13-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ## Section 5 Traitement d’autres données
 
@@ -219,7 +216,7 @@ Immédiatement après l’entrée en force du jugement, un échantillon peut êt
 
 <sup>3</sup> Le droit d’être renseigné de même que les cas dans lesquels la communication de renseignements peut être refusée, restreinte ou différée sont régis par les art. 8 et 9 de la loi fédérale du 19 juin 1992 sur la protection des données[^art_15-1].
 
-[^art_15-1]: RS 235.1 
+[^art_15-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 ### Art. 16 Effacement des profils d’ADN de personnes <a id="art-16"></a>
 
@@ -236,26 +233,27 @@ Immédiatement après l’entrée en force du jugement, un échantillon peut êt
 - i.[^art_16-7] cinq ans après l’exécution d’une mesure de protection au sens des art. 12 à 14 DPMin;
 - j.[^art_16-8] dix ans après l’exécution d’une privation de liberté au sens de l’art. 25 DPMin;
 - k.[^art_16-9] dix ans après la cessation d’un placement au sens de l’art. 15 DPMin;
-- l.[^art_16-10] dix ans après la fin de l’interdiction d’exercer une activité, de l’interdiction de contact ou de l’interdiction géographique au sens des art. 67 et 67b CP[^art_16-11], des art. 50 et 50b du code pénal militaire du 13 juin 1927[^art_16-12] ou de l’art. 16a DPMin, sous réserve d’un effacement ultérieur au sens de l’al. 4.
+- l.[^art_16-10] dix ans après la fin de l’interdiction d’exercer une activité, de l’interdiction de contact ou de l’interdiction géographique au sens des art. 67 et 67*b* CP[^art_16-11], des art. 50 et 50*b* du code pénal militaire du 13 juin 1927[^art_16-12] ou de l’art. 16*a* DPMin, sous réserve d’un effacement ultérieur au sens de l’al. 4.
 
 <sup>2</sup> Dans les cas visés à l’al. 1, let. c et d, le profil d’ADN n’est pas effacé lorsque l’acquittement ou le non-lieu a été décidé pour cause d’irresponsabilité de l’auteur.
 
 <sup>3</sup> L’office efface après 30 ans tous les profils d’ADN qui n’ont pas déjà été effacés en vertu de l’al. 1. Un effacement ultérieur au sens de l’al. 4 est réservé.
 
-<sup>4</sup> Lorsque la personne purge une peine privative de liberté, est internée ou se voit appliquer une mesure thérapeutique, l’office efface son profil d’ADN 20 ans après la libération de la peine privative de liberté ou de l’internement, ou encore après la fin de la mesure thérapeutique en question.
+<sup>4</sup> Lorsque la personne purge une peine privative de liberté, est internée, se voit appliquer une mesure thérapeutique ou est expulsée au sens des art. 66*a* ou 66*a*<sup>bis</sup> du code pénal ou 49*a* ou 49*a*<sup>bis</sup> du code pénal militaire du 13 juin 1927, l’office efface son profil d’ADN 20 ans après la libération de la peine privative de liberté ou de l’internement, après l’exécution de la mesure thérapeutique ou l’exécution de l’expulsion.[^art_16-13]
 
-[^art_16-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
-[^art_16-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
-[^art_16-3]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
-[^art_16-4]: Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
-[^art_16-5]: RS 311.1 
-[^art_16-6]: Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
-[^art_16-7]: Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
-[^art_16-8]: Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
-[^art_16-9]: Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
-[^art_16-10]: Introduite par le ch. 4 de l’annexe à la LF du 13 déc. 2013, sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique en vigueur depuis le 1er janv. 2015 (RO 2014 2055; FF 2012 8151). 
-[^art_16-11]: RS 311.0 
-[^art_16-12]: RS 321.0 
+[^art_16-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-3]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-4]: Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-5]: [RS **311.1**](https://fedlex.data.admin.ch/eli/cc/2006/551)
+[^art_16-6]: Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-7]: Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-8]: Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-9]: Introduite par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
+[^art_16-10]: Introduite par le ch. 4 de l’annexe à la LF du 13 déc. 2013 sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique en vigueur depuis le 1<sup>er</sup> janv. 2015 ([RO **2014** 2055](https://fedlex.data.admin.ch/eli/oc/2014/355); [FF **2012** 8151](https://fedlex.data.admin.ch/eli/fga/2012/1575)).
+[^art_16-11]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_16-12]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_16-13]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 20 mars 2015 (Mise en oeuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1<sup>er</sup> oct. 2016 ([RO **2016** 2329](https://fedlex.data.admin.ch/eli/oc/2016/380); [FF **2013** 5373](https://fedlex.data.admin.ch/eli/fga/2013/1078)).
 
 ### Art. 17 Effacement soumis à autorisation <a id="art-17"></a>
 
@@ -263,11 +261,9 @@ Immédiatement après l’entrée en force du jugement, un échantillon peut êt
 
 <sup>2</sup> L’office peut renoncer à demander l’approbation d’une autorité étrangère.
 
-[^art_17-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+[^art_17-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1573](https://fedlex.data.admin.ch/eli/oc/2010/226); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124), [**2008** 2759](https://fedlex.data.admin.ch/eli/fga/2008/675)).
 
-### Art. 18 <a id="art-18"></a>
-
-Effacement des profils d’ADN établis à partir de traces et d’échantillons prélevés sur des personnes décédées
+### Art. 18 Effacement des profils d’ADN établis à partir de traces et d’échantillons prélevés sur des personnes décédées <a id="art-18"></a>
 
 L’office efface les profils d’ADN établis en vertu de l’art. 4 à partir de traces et d’échantillons prélevés sur des personnes décédées:
 
@@ -309,10 +305,10 @@ Le Conseil fédéral édicte les dispositions d’exécution réglant notamment:
 
 <sup>2</sup> La reconnaissance provisoire des laboratoires accordée en vertu de l’art. 20 de l’ordonnance ADNS a effet pendant deux ans à compter de l’entrée en vigueur de la présente loi.
 
-<sup>3</sup> Un échantillon peut être prélevé ainsi qu’une analyse de l’ADN établie et saisie dans le système d’information de personnes qui, avant l’entrée en vigueur de la pré-sente loi, ont été condamnées à une peine privative de liberté sans sursis de plus d’une année, ou contre lesquelles une mesure privative de liberté prévue aux art. 59, 61 ou 64 CP[^art_23-2] a été prononcée, tant que dure la peine privative de liberté ou la mesure privative de liberté, mais au plus tard jusqu’à un an après l’entrée en vigueur de la présente loi.
+<sup>3</sup> Un échantillon peut être prélevé ainsi qu’une analyse de l’ADN établie et saisie dans le système d’information de personnes qui, avant l’entrée en vigueur de la présente loi, ont été condamnées à une peine privative de liberté sans sursis de plus d’une année, ou contre lesquelles une mesure privative de liberté prévue aux art. 59, 61 ou 64 CP[^art_23-2] a été prononcée, tant que dure la peine privative de liberté ou la mesure privative de liberté, mais au plus tard jusqu’à un an après l’entrée en vigueur de la présente loi.
 
-[^art_23-1]: [RO 2000 1715, 2002 111 art. 19 ch. 1] 
-[^art_23-2]: RS 311.0 
+[^art_23-1]: [[RO **2000** 1715](https://fedlex.data.admin.ch/eli/oc/2000/258), [**2002** 111](https://fedlex.data.admin.ch/eli/oc/2002/20)art. 19 ch. 1]
+[^art_23-2]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ### Art. 24 Référendum et entrée en vigueur <a id="art-24"></a>
 
@@ -320,8 +316,6 @@ Le Conseil fédéral édicte les dispositions d’exécution réglant notamment:
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-<sup>4</sup> Abrogé par le ch. 3 de l’annexe à la Procédure pénale applicable aux mineurs du 20 mars 2009, avec effet au 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759). 
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2005[^art_24-1]
 
-Date de l’entrée en vigueur: 1er janvier 200529
-
-<sup>29</sup> ACF du 3 déc. 2004 
+[^art_24-1]: ACF du 3 déc. 2004
