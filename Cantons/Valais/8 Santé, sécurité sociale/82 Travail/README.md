@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [822.1](822.1%20Loi%20cantonale%20sur%20le%20travail%20%28LcTr%29.md) | Loi cantonale sur le travail | LcTr | 1999-01-01 | 2016-10-01 |
-| [822.100](822.100%20R%C3%A8glement%20de%20la%20loi%20cantonale%20sur%20le%20travail%20%28OcTr%29.md) | Règlement de la loi cantonale sur le travail | OcTr | 2005-09-09 | 2005-09-09 |
+| [822.100](822.100%20Ordonnance%20cantonale%20sur%20le%20travail%20%28OcTr%29.md) | Ordonnance cantonale sur le travail | OcTr | 2005-09-09 | 2016-10-01 |
 | [822.101](822.101%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20du%20travail%20et%20de%20la%20protection%20des%20travailleurs%20sur%20les%20grands%E2%80%A6.md) | Arrêté concernant l'organisation du travail et de la protection des travailleurs sur les grands chantiers |  | 1973-07-25 | 1973-07-25 |
 | [822.102](822.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20logement%20des%20travailleurs.md) | Arrêté concernant le logement des travailleurs |  | 1969-01-01 | 1969-01-01 |
 | [822.103](822.103%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20du%20Tribunal%20du%20travail%20et%20de%20la%20Commission%20cantonale%E2%80%A6.md) | Arrêté fixant les indemnités dues aux membres du Tribunal du travail et de la Commission cantonale de conciliation pour les litiges relevant de la loi fédérale sur l'égalité |  | 1997-01-01 | 2011-01-01 |
