@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2016-06-18"
+version_date: "2016-10-01"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -563,7 +563,7 @@ La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, es
 1 Les conseils municipaux des communes peuvent s’opposer aux décisions de l’Association des communes genevoises portant sur :
 
 - a) la modification de ses statuts;
-- b) le montant des contributions annuelles des communes en sa faveur;
+- b) la modification du montant des contributions annuelles des communes en sa faveur; (49)
 - c) les domaines de subventionnement du Fonds intercommunal, prises au titre de l’article 27, alinéa 2, de la loi sur le renforcement de la péréquation financière intercommunale et le développement de l’intercommunalité, du 3 avril 2009.
 
 2 Les décisions précitées sont invalidées si, dans les 45 jours suivant leur communication aux communes, elles sont rejetées par les conseils municipaux :
@@ -875,3 +875,5 @@ n.t. : titre IV
 47\. n.t. : rectification selon 7C/1, B 2 05 (88/2, 99/1, 104/1d, 106/2, 110/2) 27.11.2015 27.11.2015
 
 48\. n. : 2/3; n.t. : 2/2 22.04.2016 18.06.2016
+
+49\. n.t. : 79/1b 03.06.2016 01.10.2016
