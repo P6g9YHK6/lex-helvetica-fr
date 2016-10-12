@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2016-07-02"
+version_date: "2016-10-13"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -78,7 +78,12 @@ Toute réglementation locale du trafic adoptée par le département fait l’obj
 - a) lors de la création d’un parking en ouvrage à usage public, la récupération d’espaces publics s’opère en supprimant un nombre équivalent de places à usage public sur voirie;
 - b) lors de projets urbains supprimant des places à usage public sur voirie, celles-ci font l’objet d’une compensation pour un nombre équivalent, le cas échéant dans un parking en ouvrage à usage public. A titre exceptionnel, il est possible de compenser jusqu’à 20% des places par des stationnements destinés aux véhicules deux-roues motorisés.
 
-2 Sous réserve des dérogations prévues à l’article 7 de la loi pour une mobilité cohérente et équilibrée, du 5 juin 2016, le principe de compensation est appliqué de manière impérative dans les zones denses du canton de Genève. Le Conseil d’Etat définit le périmètre des zones denses.(32) 3 Le principe de compensation est appliqué de manière impérative dans les zones denses du canton de Genève. Le Conseil d’Etat définit le périmètre des zones denses. (30) 4 La compensation s’effectue dans le périmètre d’influence concerné, si possible à moins de 500 mètres de rayon, mais au maximum à 750 mètres. 5 La compensation intervient dans la mesure du possible de manière simultanée. A défaut, il en est tenu compte ultérieurement sur la base du recensement visé à l’article 7A, alinéa 2.
+2 Lorsque des places de stationnement supprimées sont compensées dans des parkings en ouvrage à usage public existants, il faut s’assurer que :
+
+- a) le nombre de places qu’il est possible de compenser n’excède pas 0,5% de l’offre de référence par année. L’offre de référence de stationnement à usage public pour les zones denses est celle de 2011. Le nombre de places est précisé dans le règlement;
+- b) le taux d’occupation maximal de 80% n’est pas dépassé plus de 20 jours par année. (33)
+
+3 Sous réserve des dérogations prévues à l’article 7 de la loi pour une mobilité cohérente et équilibrée, du 5 juin 2016, le principe de compensation est appliqué de manière impérative dans les zones denses du canton de Genève. Le Conseil d’Etat définit le périmètre des zones denses.(33) 4 La compensation s’effectue dans le périmètre d’influence concerné, si possible à moins de 500 mètres de rayon, mais au maximum à 750 mètres. 5 La compensation intervient dans la mesure du possible de manière simultanée. A défaut, il en est tenu compte ultérieurement sur la base du recensement visé à l’article 7A, alinéa 2.
 
 ##### Art. 7C(21) Taxes de parcage sur la voie publique <a id="art-7c"></a>
 
@@ -249,3 +254,4 @@ Modifications et commentaire :
 | 30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3 | 28.01.2016 | 30.03.2016 |
 | 31. n.t. : rectification selon 7C/1, B 2 05 (cons., 1) | 15.05.2016 | 15.05.2016 |
 | 32. n.t. : 7B/2, 7C/1 | 05.06.2016 | 02.07.2016 |
+| 33. n.t. : rectification selon 216A/3a, B 1 01 (7B/2, 7B/3) | 13.10.2016 | 13.10.2016 |
