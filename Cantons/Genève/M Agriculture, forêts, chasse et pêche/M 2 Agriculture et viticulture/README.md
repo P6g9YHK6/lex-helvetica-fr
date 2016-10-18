@@ -15,4 +15,4 @@
 | [M 2 30.02](M%202%2030.02%20R%C3%A8glement%20d%E2%80%99application%20des%20ordonnances%20f%C3%A9d%C3%A9rales%20sur%20les%20paiements%20directs%E2%80%A6%20%28RaOPD%29.md) | Règlement d’application des ordonnances fédérales sur les paiements directs et les contributions à la culture des champs | RaOPD | 2002-01-17 | 2016-05-17 |
 | [M 2 40](M%202%2040%20Loi%20pour%20la%20sauvegarde%20et%20le%20d%C3%A9veloppement%20des%20jardins%20familiaux%20%28LSDJF%29.md) | Loi pour la sauvegarde et le développement des jardins familiaux | LSDJF | 1961-01-06 | 1961-01-06 |
 | [M 2 50](M%202%2050%20Loi%20sur%20la%20viticulture%20%28LVit%29.md) | Loi sur la viticulture | LVit | 2005-01-01 | 2016-05-17 |
-| [M 2 50.05](M%202%2050.05%20R%C3%A8glement%20sur%20la%20vigne%20et%20les%20vins%20de%20Gen%C3%A8ve%20%28RVV%29.md) | Règlement sur la vigne et les vins de Genève | RVV | 2009-05-28 | 2016-05-17 |
+| [M 2 50.05](M%202%2050.05%20R%C3%A8glement%20sur%20la%20vigne%20et%20les%20vins%20de%20Gen%C3%A8ve%20%28RVV%29.md) | Règlement sur la vigne et les vins de Genève | RVV | 2009-05-28 | 2016-10-19 |
