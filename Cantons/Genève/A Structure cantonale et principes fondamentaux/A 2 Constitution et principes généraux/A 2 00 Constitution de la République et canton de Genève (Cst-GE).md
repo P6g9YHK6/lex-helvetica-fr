@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2016-07-02"
+version_date: "2016-10-22"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -268,7 +268,7 @@ Le corps électoral communal élit :
 
 #### Art. 55 Système majoritaire <a id="art-55"></a>
 
-1 Les élections au système majoritaire ont lieu en une seule circonscription. 2 Sont élus au premier tour les candidates ou les candidats qui ont obtenu le plus de voix, mais au moins la majorité absolue des bulletins valables, y compris les bulletins blancs. 3 Si un second tour de scrutin est nécessaire, il a lieu à la majorité relative. 4 En cas de vacance en cours de mandat, une élection complémentaire a lieu dans le plus bref délai. La loi peut prévoir des exceptions. 5 Si le nombre de candidatures est égal au nombre de sièges à pourvoir, l’élection est tacite. Cette règle ne s’applique pas au premier tour de l’élection du Conseil d’Etat, de la députation genevoise au Conseil des Etats et de l’exécutif communal.
+1 Les élections au système majoritaire ont lieu en une seule circonscription. 2 Sont élus au premier tour les candidates ou les candidats qui ont obtenu le plus de voix, mais au moins la majorité absolue des bulletins valables, y compris les bulletins blancs. 3 Si un second tour de scrutin est nécessaire, il a lieu à la majorité relative. 4 En cas de vacance en cours de mandat, une élection complémentaire a lieu dans le plus bref délai. La loi peut prévoir des exceptions. 5 Si le nombre de candidatures est égal au nombre de sièges à pourvoir, l’élection est tacite. Cette règle ne s’applique pas au premier tour de l’élection du Conseil d’Etat et de la députation genevoise au Conseil des Etats.(3)
 
 ### Chapitre III Initiative populaire cantonale
 
@@ -1215,3 +1215,5 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 ##### 1. n.t. : 222/2 28.02.2016 30.03.2016
 
 ##### 2. n. : 192A 05.06.2016 02.07.2016
+
+##### 3. n.t. : 55/5 25.09.2016 22.10.2016
