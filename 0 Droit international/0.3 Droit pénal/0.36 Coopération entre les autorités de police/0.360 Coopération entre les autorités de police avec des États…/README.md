@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [0.360.349.11](0.360.349.11%20Protocole%20additionnel%20%C3%A0%20l%27Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20relatif%E2%80%A6%20%282002%29.md) | Protocole additionnel du 28 janvier 2002 à l'Accord du 11 mai 1998 entre le Conseil fédéral suisse et le Gouvernement de la République française relatif à la coopération transfrontalière en matière judiciaire, policière et douanière |  | 2002-01-28 | 2002-01-28 ([RO 2003 1202](https://fedlex.data.admin.ch/eli/oc/2003/210)) |
 | [0.360.418.1](0.360.418.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Hongrie%20sur%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20lutte%E2%80%A6%20%281999%29.md) | Accord du 5 février 1999 entre le Conseil fédéral suisse et le Gouvernement de la République de Hongrie sur la coopération en matière de lutte contre la criminalité |  | 2001-10-14 | 2001-10-14 ([RO 2003 1900](https://fedlex.data.admin.ch/eli/oc/2003/286)) |
 | [0.360.454.1](0.360.454.1%20Accord%20avec%20la%20R%C3%A9publique%20italienne%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20entre%20les%20autorit%C3%A9s%20de%20police%E2%80%A6%20%281998%29.md) | Accord du 10 septembre 1998 entre la Confédération suisse et la République italienne relatif à la coopération entre les autorités de police et de douane |  | 2000-05-01 | 2000-05-01 ([RO 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
+| [0.360.454.1](0.360.454.1%20Accord%20de%20coop%C3%A9ration%20polici%C3%A8re%20et%20douani%C3%A8re%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20italienne%20%282013%29.md) | Accord du 14 octobre 2013 de coopération policière et douanière entre le Conseil fédéral suisse et le Gouvernement de la République italienne |  | 2016-11-01 | 2016-11-01 ([RO 2016 3601](https://fedlex.data.admin.ch/eli/oc/2016/608)) |
 | [0.360.454.11](0.360.454.11%20Protocole%20avec%20la%20R%C3%A9publique%20italienne%20relatif%20%C3%A0%20l%27implantation%20de%20centres%20de%20coop%C3%A9ration%E2%80%A6%20%282002%29.md) | Protocole du 17 septembre 2002 entre la Confédération suisse et la République italienne relatif à l'implantation de centres de coopération policière et douanière |  | 2004-02-01 | 2004-02-01 ([RO 2004 1133](https://fedlex.data.admin.ch/eli/oc/2004/132)) |
 | [0.360.454.12](0.360.454.12%20Accord%20d%27ex%C3%A9cution%20sur%20les%20livraisons%20surveill%C3%A9es%20transfrontali%C3%A8res%20avec%20l%27Italie%20%282009%29.md) | Accord d'exécution du 17 novembre 2009 sur les livraisons surveillées transfrontalières entre la Suisse et l'Italie |  | 2009-11-17 | 2009-11-17 ([RO 2010 473](https://fedlex.data.admin.ch/eli/oc/2010/64)) |
 | [0.360.475.1](0.360.475.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Kosovo%20sur%20la%20coop%C3%A9ration%20polici%C3%A8re%20en%20mati%C3%A8re%E2%80%A6%20%282013%29.md) | Accord du 6 novembre 2013 entre le Conseil fédéral suisse et le Gouvernement de la République du Kosovo sur la coopération policière en matière de lutte contre la criminalité |  | 2015-07-15 | 2015-07-15 ([RO 2015 2555](https://fedlex.data.admin.ch/eli/oc/2015/480)) |
