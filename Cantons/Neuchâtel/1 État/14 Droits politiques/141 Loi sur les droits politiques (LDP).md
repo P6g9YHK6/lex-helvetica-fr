@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2016-06-01"
+version_date: "2016-11-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er juin 2016
+### 1er novembre 2016
 
 ### Champ d'application
 
@@ -693,13 +693,13 @@ Le Conseil communal met à disposition des panneaux d'affichage où chaque parti
 
 ##### Art. 44[^art_44-1] <a id="art-44"></a>
 
-La chancellerie d'Etat répartit les sièges du Grand Conseil entre les districts sur la base du recensement cantonal qui précède immédiatement l'élection, selon les règles suivantes:
+La chancellerie d'Etat répartit les sièges du Grand Conseil entre les districts sur la base de l'avant-dernier recensement cantonal qui précède l'élection, selon les règles suivantes:
 
-- a) Le chiffre de la population de résidence du canton est divisé par 116. Le nombre entier immédiatement supérieur au résultat obtenu constitue le premier quotient. Chaque district reçoit autant de sièges que le chiffre de sa population de résidence contient de fois ce premier quotient. Chaque district dont le chiffre de la population est inférieur à 8 fois ce premier quotient, obtient 8 sièges et ne participe plus à la répartition des sièges restants;
-- b) Si tous les sièges ne sont pas répartis, le chiffre de la population de résidence de chaque district est divisé par le nombre plus un des sièges qu'il a déjà obtenus. Un siège est attribué au district qui a obtenu le plus fort quotient. L'opération est répétée tant qu'il reste des sièges à répartir. En cas d'égalité de quotient pour le dernier siège, le sort décide.
-- c) Si le nombre de sièges répartis dépasse 115, le chiffre de la population de résidence de chaque district est divisé par le nombre moins un des sièges qu'il a déjà obtenus. Un siège est retiré à celui des districts possédant plus de huit députés qui a obtenu le plus faible quotient. L'opération est répétée tant que le nombre de sièges attribués dépassent 115. En cas d'égalité de quotient pour le dernier siège à retrancher, le sort décide.
+- a) le chiffre de la population de résidence du canton est divisé par 116. Le nombre entier immédiatement supérieur au résultat obtenu constitue le premier quotient. Chaque district reçoit autant de sièges que le chiffre de sa population de résidence contient de fois ce premier quotient. Chaque district dont le chiffre de la population est inférieur à 8 fois ce premier quotient, obtient 8 sièges et ne participe plus à la répartition des sièges restants;
+- b) si tous les sièges ne sont pas répartis, le chiffre de la population de résidence de chaque district est divisé par le nombre plus un des sièges qu'il a déjà obtenus. Un siège est attribué au district qui a obtenu le plus fort quotient. L'opération est répétée tant qu'il reste des sièges à répartir. En cas d'égalité de quotient pour le dernier siège, le sort décide;
+- c) si le nombre de sièges répartis dépasse 115, le chiffre de la population de résidence de chaque district est divisé par le nombre moins un des sièges qu'il a déjà obtenus. Un siège est retiré à celui des districts possédant plus de huit députés qui a obtenu le plus faible quotient. L'opération est répétée tant que le nombre de sièges attribués dépassent 115. En cas d'égalité de quotient pour le dernier siège à retrancher, le sort décide.
 
-[^art_44-1]: Teneur selon L du 23 janvier 2001 (FO 2001 N° 9) et L du 30 mai 2006 (FO 2006 N° 42)
+[^art_44-1]: Teneur selon L du 23 janvier 2001 (FO 2001 N° 9), L du 30 mai 2006 (FO 2006 N° 42) et L du 30 août 2016 (FO 2016 N° 37) avec effet au 1er novembre 2016 
 
 #### Dépôt des listes des candidates et des candidats
 
