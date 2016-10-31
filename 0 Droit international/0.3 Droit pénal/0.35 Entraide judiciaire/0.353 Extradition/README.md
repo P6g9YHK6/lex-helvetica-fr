@@ -14,7 +14,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.353.1](0.353.1%20Convention%20europ%C3%A9enne%20d%27extradition%20%281957%29.md) | Convention européenne d'extradition du 13 décembre 1957 |  | 1967-03-20 | 2013-05-13 ([RO 2013 1481](https://fedlex.data.admin.ch/eli/oc/2013/346)) |
+| [0.353.1](0.353.1%20Convention%20europ%C3%A9enne%20d%27extradition%20%281957%29.md) | Convention européenne d'extradition du 13 décembre 1957 |  | 1967-03-20 | 2016-11-01 ([RO 1967 845](https://fedlex.data.admin.ch/eli/oc/1967/805_845_839)) |
 | [0.353.11](0.353.11%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20europ%C3%A9enne%20d%27extradition%20%281975%29.md) | Protocole additionnel du 15 octobre 1975 à la Convention européenne d'extradition |  | 1985-06-09 | 2013-05-13 ([RO 2013 1551](https://fedlex.data.admin.ch/eli/oc/2013/360)) |
 | [0.353.12](0.353.12%20Deuxi%C3%A8me%20protocole%20additionnel%20%C3%A0%20la%20Convention%20europ%C3%A9enne%20d%27extradition%20%281978%29.md) | Deuxième protocole additionnel du 17 mars 1978 à la Convention européenne d'extradition |  | 1985-06-09 | 2012-08-08 ([RO 2012 4499](https://fedlex.data.admin.ch/eli/oc/2012/531)) |
 | [0.353.21](0.353.21%20Convention%20internationale%20pour%20la%20r%C3%A9pression%20des%20attentats%20terroristes%20%C3%A0%20l%27explosif%20%281997%29.md) | Convention internationale du 15 décembre 1997 pour la répression des attentats terroristes à l'explosif |  | 2003-10-23 | 2016-07-01 ([RO 2016 2551](https://fedlex.data.admin.ch/eli/oc/2016/400)) |
