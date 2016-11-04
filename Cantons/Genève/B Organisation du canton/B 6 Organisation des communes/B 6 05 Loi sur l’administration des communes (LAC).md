@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2016-10-01"
+version_date: "2016-11-05"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -112,7 +112,7 @@ Le Conseil d'Etat arrête avant toute élection générale le nombre des conseil
 
 #### Art. 10 Commissions <a id="art-10"></a>
 
-1 Le conseil municipal peut désigner dans son sein des commissions nommées pour la durée de la législature (commissions permanentes) ou pour étudier un objet déterminé (commissions ad hoc). 2 Les commissions sont présidées par un de leurs membres. (20) 3 Les commissions font rapport au conseil municipal sur l’objet de leurs travaux. 4 Sauf disposition contraire, les séances des commissions ne sont pas publiques. Elles ont lieu à huis clos pour l’examen des objets à traiter à huis clos devant le conseil municipal. (23) 5 Les procès-verbaux des séances de commissions ne sont pas publics. (24)
+1 Le conseil municipal peut désigner dans son sein des commissions nommées pour la durée de la législature (commissions permanentes) ou pour étudier un objet déterminé (commissions ad hoc). 2 Les commissions sont présidées par un de leurs membres. (20) 3 Les commissions font rapport au conseil municipal sur l’objet de leurs travaux. 4 Le conseil municipal peut, par règlement, prévoir que les commissions sont habilitées à modifier et amender les propositions qui leur sont soumises, y compris le projet de budget. Les propositions amendées, accompagnées du projet initial, sont soumises au conseil municipal, qui peut les amender.(50) 5 Sauf disposition contraire, les séances des commissions ne sont pas publiques. Elles ont lieu à huis clos pour l’examen des objets à traiter à huis clos devant le conseil municipal. (50) 6 Les procès-verbaux des séances de commissions ne sont pas publics. (50)
 
 #### Art. 11 Séance d’installation <a id="art-11"></a>
 
@@ -877,3 +877,5 @@ n.t. : titre IV
 48\. n. : 2/3; n.t. : 2/2 22.04.2016 18.06.2016
 
 49\. n.t. : 79/1b 03.06.2016 01.10.2016
+
+50\. n. : (d. : 10/4-5 >> 10/5-6) 10/4 01.09.2016 05.11.2016
