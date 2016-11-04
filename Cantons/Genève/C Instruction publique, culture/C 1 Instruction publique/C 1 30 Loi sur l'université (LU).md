@@ -4,7 +4,7 @@ nr: "C 1 30"
 title: "Loi sur l'université"
 short: "LU"
 link: "https://www.lexfind.ch/fe/de/tol/30877"
-version_date: "2016-01-01"
+version_date: "2016-11-05"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -98,9 +98,9 @@ L’expression des vues et intérêts des membres de la communauté universitair
 
 4 Les étudiantes et étudiants suivant une formation avancée à caractère professionnalisant peuvent être appelés à participer au coût de celle-ci. 5 Les étudiantes et étudiants suivant une formation continue participent aux coûts de celle-ci. 6 Les conditions d’inscription sont fixées dans les règlements des unités principales d’enseignement et de recherche ou des autres unités d’enseignement et de recherche. 7 L’université offre également des activités destinées à différents publics sans que les conditions de l’immatriculation aient à être remplies. Elle peut percevoir des émoluments qui tiennent compte des coûts induits par ces activités.
 
-### Art. 17 Restriction temporaire d’accès <a id="art-17"></a>
+### Art. 17(5) Restriction d’accès <a id="art-17"></a>
 
-En cas de nécessité, lorsque le nombre de places l’exige, le Conseil d’Etat peut limiter, à la demande de l’université, par un arrêté valable pour une seule rentrée universitaire, l’accès aux études dans une unité principale d’enseignement et de recherche. Dans ce cas, le Conseil d’Etat et l’université veillent à atténuer dans toute la mesure du possible les conséquences de cette limitation, notamment dans le cadre de l’espace suisse de formation et en tenant compte des modalités d’accès fixées d’un commun accord sur le plan suisse.
+1 En cas de nécessité, lorsque le nombre de places l’exige, le Conseil d’Etat peut limiter, à la demande de l’université, par un arrêté valable pour une seule rentrée universitaire, l’accès aux études dans une unité principale d’enseignement et de recherche, sous réserve de l’alinéa 2. Dans ce cas, le Conseil d’Etat et l’université veillent à atténuer dans toute la mesure du possible les conséquences de cette limitation, notamment dans le cadre de l’espace suisse de formation et en tenant compte des modalités d’accès fixées d’un commun accord sur le plan suisse. 2 Concernant l’admission en deuxième année d’études en médecine humaine et en médecine dentaire, le rectorat fixe la capacité d’accueil et en informe le département en vue de la coordination des médecins au niveau suisse. Le rectorat peut autoriser l’admission en deuxième année d’études sur concours lorsque la capacité d’accueil l’oblige.
 
 ### Art. 18 Enseignement et titres <a id="art-18"></a>
 
@@ -416,3 +416,4 @@ Modifications :
 | 2. n.t. : rectification selon 7C/1, B 2 05 (43/2) | 01.01.2011 | 01.01.2011 |
 | 3. n. : 23/5; n.t. : 21/3; a. : 21/4, 23/4d | 04.10.2013 | 01.01.2014 |
 | 4. n.t. : 12/1, 13/2, 38/2 | 17.09.2015 | 01.01.2016 |
+| 5. n.t. : 17 | 01.09.2016 | 05.11.2016 |
