@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2016-03-30"
+version_date: "2016-11-05"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -564,7 +564,7 @@ Canton 1 La publication des lois et des dispositions budgétaires qui sont soumi
 
 ##### Art. 85A(53) Référendum facultatif <a id="art-85a"></a>
 
-Objet 1 Sous réserve des articles 69 et 78 de la constitution de la République et canton de Genève, du 14 octobre 2012, un référendum facultatif ne peut s’exercer qu’à l’endroit de l’intégralité de la loi ou de l’acte soumis à ce référendum. Pluralités d’objets référendaires 2 Une loi ou un autre acte soumis au référendum selon l’article 67 de la constitution de la République et canton de Genève, du 14 octobre 2012, ne peut pas contenir simultanément des dispositions soumises à l’article 67, alinéa 1, et à l’article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012. Votation subséquente au référendum 3 Un référendum facultatif ne peut être ni retiré ni suspendu. 4 Un référendum peut devenir sans objet si la loi soumise à référendum est abrogée avant la fixation de l’opération électorale. Le Conseil d’Etat le constate alors par arrêté séparé.
+Objet du référendum en général 1 Sous réserve des articles 69 et 78 de la constitution de la République et canton de Genève, du 14 octobre 2012, et sous réserve de l’alinéa 3 de la présente disposition, un référendum facultatif ne peut s’exercer qu’à l’endroit de l’intégralité de la loi ou de l’acte soumis à ce référendum.(71) Type de référendum cantonal en cas de loi mixte 2 Une loi contenant des dispositions soumises à l’article 67, alinéa 1, et à l’article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, est soumise dans son ensemble au référendum prévu par l'article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.(71) 3 En dérogation aux alinéas 1 et 2, s’il n’existe pas de lien intrinsèque entre les dispositions soumises à l’article 67, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012, et celles soumises à l’article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, le Conseil d’Etat scinde la loi les contenant aux fins de sa publication.(71) Votation subséquente au référendum 4 Un référendum facultatif ne peut être ni retiré ni suspendu. (71) 5 Un référendum peut devenir sans objet si la loi soumise à référendum est abrogée avant la fixation de l’opération électorale. Le Conseil d’Etat le constate alors par arrêté séparé. (71)
 
 ##### Art. 86 Procédure <a id="art-86"></a>
 
@@ -1201,3 +1201,5 @@ Modifications :
 69\. n. : 193/3, 193/4, 193/5; 29.01.2016 30.03.2016 n.t. : 60/8, 60/9; a. : 60/10
 
 70\. n. : (d. : 53/2-3 >> 53/3-4) 53/2 29.01.2016 30.03.2016
+
+71\. n. : (d. : 85A/3-4 >> 85A/4-5) 85A/3; 01.09.2016 05.11.2016 n.t. : 85A/1, 85A/2
