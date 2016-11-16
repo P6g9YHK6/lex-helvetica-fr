@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2016-05-01"
+version_date: "2016-11-17"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -258,9 +258,7 @@ Lorsqu’un membre de la police a accompli un acte exceptionnel de mérite, de b
 
 ### Section 7 Fin des rapports de service
 
-#### Art. 44 Interdiction temporaire d’exercer une activité à l’issue des rapports de travail <a id="art-44"></a>
-
-Les membres du personnel de la police doivent s’abstenir, pendant une durée de 3 ans à dater de la fin des rapports de service, d’exercer sur le territoire du canton de Genève, pour leur compte ou pour celui de tiers, les professions d’agent de sécurité au sens du concordat sur les entreprises de sécurité, du 18 octobre 1996, et d’agent de renseignement au sens de la loi sur les agents intermédiaires, du 20 mai 1950. Celui qui contrevient à cette disposition sera puni de l’amende.
+#### Art. 44(1) <a id="art-44"></a>
 
 ## Chapitre III Modes et frais d’intervention
 
@@ -414,7 +412,8 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ### Lsur la police
 
-Modification : néant
+Modification et commentaire :
 
 | a. ad 56, 57, 58 : (date d’entrée en vigueur à fixer ultérieurement par le Conseil d’Etat) | 09.09.2014 | / |
 |---|---|---|
+| 1. a. : 44 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/11/2016) | 17.11.2016 | 17.11.2016 |
