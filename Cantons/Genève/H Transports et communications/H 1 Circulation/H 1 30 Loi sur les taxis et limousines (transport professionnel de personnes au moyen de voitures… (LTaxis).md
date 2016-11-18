@@ -4,7 +4,7 @@ nr: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 short: "LTaxis"
 link: "https://www.lexfind.ch/fe/de/tol/31348"
-version_date: "2014-02-15"
+version_date: "2016-11-19"
 type: "Loi"
 in_force_since: "2005-05-15"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 But <a id="art-1"></a>
 
-1 La loi a pour objet d’assurer un exercice des professions de transport de personnes au moyen de voitures automobiles et une exploitation des services de taxis et de limousines conformes, notamment aux exigences de la sécurité publique, de la moralité publique, du respect de l’environnement et de la loyauté dans les transactions commerciales ainsi qu’aux règles relatives à l’utilisation du domaine public. 2 Il est tenu compte de la fonction complémentaire des taxis et des limousines, par rapport aux transports individuels et collectifs, et de leur rôle en matière de tourisme. 3 Le Conseil d’Etat veille à ce que par leur organisation et leur exploitation, les services de taxis et de limousines répondent aux objectifs du plan directeur des transports et aux besoins de la population et des personnes de passage.
+1 La loi a pour objet d’assurer un exercice des professions de transport de personnes au moyen de voitures automobiles et une exploitation des services de taxis et de limousines conformes, notamment aux exigences de la sécurité publique, de la moralité publique, du respect de l’environnement et de la loyauté dans les transactions commerciales ainsi qu’aux règles relatives à l’utilisation du domaine public. 2 Il est tenu compte de la fonction complémentaire des taxis et des limousines, par rapport aux transports individuels et collectifs, et de leur rôle en matière de tourisme. 3 Le Conseil d’Etat veille à ce que par leur organisation et leur exploitation, les services de taxis et de limousines répondent aux objectifs de la stratégie multimodale à long terme, prévue dans la loi sur la mobilité, du 23 septembre 2016, et aux besoins de la population et des personnes de passage.(10)
 
 ### Art. 2 Champ d'application <a id="art-2"></a>
 
@@ -500,3 +500,4 @@ a. : 22/8 (Arrêt TF 2P.83/2006)
 | 7. n.t. : rectification selon 7C/1, B 2 05 (48/1) | 04.03.2013 | 04.03.2013 |
 | 8. n. : 4/1e | 04.10.2013 | 30.11.2013 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (2/2, 48/1) | 15.02.2014 | 15.02.2014 |
+| 10. n.t. : 1/3 | 23.09.2016 | 19.11.2016 |
