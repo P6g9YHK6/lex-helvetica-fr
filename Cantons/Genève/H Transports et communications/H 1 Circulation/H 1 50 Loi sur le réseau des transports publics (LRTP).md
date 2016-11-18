@@ -4,7 +4,7 @@ nr: "H 1 50"
 title: "Loi sur le réseau des transports publics"
 short: "LRTP"
 link: "https://www.lexfind.ch/fe/de/tol/31452"
-version_date: "2015-05-09"
+version_date: "2016-11-19"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -22,11 +22,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Principe <a id="art-1"></a>
 
-1 L’ensemble des modes de transports collectifs et semi-collectifs est organisé de manière à offrir un réseau complet au service des déplacements des personnes à l’intérieur du canton et avec les régions voisines. 2 Les modes de transports cités à l’alinéa 1 et les modes de déplacement individuels sont conçus et organisés dans une perspective complémentaire.(1) 3 D’entente avec les entreprises exploitant des lignes de transports publics, le Conseil d’Etat établit un plan directeur du réseau qui détermine son évolution pour une période pluriannuelle. Le plan directeur du réseau ou ses modifications sont adressés, en vue de leur approbation, au Grand Conseil qui se prononce sous forme de résolution dans un délai de 3 mois.(11)
+1 L’ensemble des modes de transports collectifs et semi-collectifs est organisé de manière à offrir un réseau complet au service des déplacements des personnes à l’intérieur du canton et avec les régions voisines. 2 Les modes de transports cités à l’alinéa 1 et les modes de déplacement individuels sont conçus et organisés dans une perspective complémentaire. Pour le surplus, la loi sur la mobilité, du 23 septembre 2016, est applicable.(13) 3 D’entente avec les entreprises exploitant des lignes de transports publics, le Conseil d’Etat établit un plan d’actions du réseau des transports collectifs qui détermine son évolution pour une période pluriannuelle.(13) 4 La réalisation d’un service public de taxis efficace est assurée de manière complémentaire à celui offert par les transports publics. Le plan d’action du réseau des transports collectifs intègre cette complémentarité et définit les lignes directrices relatives à la coordination de ce service public avec l’offre de transports publics.(13)
 
 ### Art. 2 Offre de base <a id="art-2"></a>
 
-Par étapes d’ici à 2005, le plan directeur du réseau des transports publics conduit à la réalisation d’une offre de transports publics répondant au moins aux objectifs suivants dans tout le canton :(1) a) la vitesse commerciale d’un bout à l’autre de la ligne est supérieure à 18 km/h pour les lignes importantes du réseau qui empruntent le réseau routier, elle est supérieure à 30 km/h pour les lignes en site propre intégral;
+Par étapes, le plan d’actions du réseau des transports collectifs conduit à la réalisation d’une offre de transports publics répondant au moins aux objectifs suivants dans tout le canton :(13) a) la vitesse commerciale d’un bout à l’autre de la ligne est supérieure à 18 km/h pour les lignes importantes du réseau qui empruntent le réseau routier, elle est supérieure à 30 km/h pour les lignes en site propre intégral;
 
 - b) en dehors des heures de pointe, tous les passagers disposent en principe d’une place assise; durant les heures de pointe, il ne doit pas être nécessaire de refuser des passagers;
 - c) dans l’agglomération urbaine, le réseau et l’horaire sont organisés de telle sorte que la durée de parcours de n’importe quel arrêt de transports publics à l’arrêt le moins accessible est inférieure à 60 minutes;
@@ -142,3 +142,5 @@ L’article 7, alinéas 2 et 3, et l’article 8, alinéas 2 et 3, ne sont pas a
 ### 11. n.t. : 1/3, 12 (note); a. : 12/3 14.11.2014 17.01.2015
 
 ### 12. n. : 5A 13.03.2015 09.05.2015
+
+### 13. n. : 1/4; n.t. : 1/2, 1/3, 2 phr. 1 23.09.2016 19.11.2016

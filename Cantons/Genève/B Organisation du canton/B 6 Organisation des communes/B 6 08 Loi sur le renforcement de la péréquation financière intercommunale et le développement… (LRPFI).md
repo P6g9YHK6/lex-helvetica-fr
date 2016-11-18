@@ -4,7 +4,7 @@ nr: "B 6 08"
 title: "Loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 short: "LRPFI"
 link: "https://www.lexfind.ch/fe/de/tol/31830"
-version_date: "2012-09-03"
+version_date: "2016-11-19"
 type: "Loi"
 in_force_since: "2009-11-26"
 source_format: "pdf"
@@ -61,7 +61,7 @@ Au sens de la présente loi, on entend par :
 
 ##### Art. 5 Contribution des communes à fort potentiel de ressources <a id="art-5"></a>
 
-1 Les communes à fort potentiel de ressources, apprécié en regard de la moyenne des communes, versent aux communes à faible potentiel de ressources une allocation dont le montant total équivaut à 1% de la somme des potentiels de ressources de chacune des communes. 2 Dans ce cadre, la contribution à charge de chaque commune à fort potentiel de ressources est calculée pour chaque année en fonction de l’indice de ressources par habitant, par une formule mathématique exponentielle basée sur l’écart dudit indice par rapport à l’indice moyen pondéré de ressources par habitant de l’ensemble des communes.
+1 Les communes à fort potentiel de ressources, apprécié en regard de la moyenne des communes, versent aux communes à faible potentiel de ressources une allocation dont le montant total équivaut à 2% de la somme des potentiels de ressources de chacune des communes.(4) 2 Dans ce cadre, la contribution à charge de chaque commune à fort potentiel de ressources est calculée pour chaque année en fonction de l’indice de ressources par habitant, par une formule mathématique exponentielle basée sur l’écart dudit indice par rapport à l’indice moyen pondéré de ressources par habitant de l’ensemble des communes.
 
 ##### Art. 6 Allocation aux communes à faible potentiel de ressources <a id="art-6"></a>
 
@@ -105,9 +105,9 @@ Le potentiel de ressources par habitant correspond au potentiel de ressources de
 
 1 Il est attribué à la Ville de Genève une contribution, dite de « ville-centre », à charge des autres communes. 2 Cette contribution est versée au titre des recettes générales de la Ville de Genève, sans affectation à un usage déterminé.
 
-#### Art. 13 Taux de la contribution des autres communes <a id="art-13"></a>
+#### Art. 13(4) Taux de la contribution des autres communes <a id="art-13"></a>
 
-La contribution à charge de chaque commune au sens de l’article 12 est calculée en multipliant par 0,4 la valeur du centime de la commune concernée.
+La contribution à charge de chaque commune au sens de l’article 12 est calculée en multipliant par 0,6 la valeur du centime de la commune concernée.
 
 ### Chapitre III Prise en charge des intérêts des dettes des communes à faible indice de capacité financière
 
@@ -203,7 +203,8 @@ Le Conseil d’Etat règle la procédure applicable au calcul des contributions 
 1 Sous la forme d’une fondation de droit public dotée de la personnalité juridique, il est institué un Fonds intercommunal chargé de participer, par l’octroi de subventions annuelles ou pluriannuelles aux communes ou entités intercommunales, au financement :
 
 - a) des investissements et dépenses de fonctionnement relatifs à des prestations de caractère intercommunal ou assumées par une seule commune mais bénéficiant aux habitants d’autres communes;
-- b) des prestations incombant à l’ensemble des communes.
+- b) des prestations incombant à l’ensemble des communes;
+- c) des dépenses d’investissement des communes fusionnées pour une durée de 5 ans à partir de l’entrée en vigueur de la fusion. (3)
 
 2 Les domaines pris en charge sont fixés d’entente entre le Fonds intercommunal et l'Association des communes genevoises.
 
@@ -251,30 +252,79 @@ Dans la mesure où un recours est recevable auprès de la chambre administrative
 
 ### Art. 36 Dispositions transitoires <a id="art-36"></a>
 
-Les membres du conseil et du bureau du Fonds intercommunal sont désignés, dès l’entrée en vigueur de la présente loi, pour une période courant jusqu’au 30 septembre 2011.
+1 Les membres du conseil et du bureau du Fonds intercommunal sont désignés, dès l’entrée en vigueur de la présente loi, pour une période courant jusqu’au 30 septembre 2011. Modifications du 22 septembre 2017 2 Pour la première année suivant l’entrée en vigueur de la modification du 22 septembre 2017, le pourcentage déterminant le calcul de la contribution des communes à fort potentiel de ressources, selon l’article 5, alinéa 1, est de 1,5%. Le facteur de multiplication déterminant le taux des contributions des autres communes en faveur de la Ville de Genève, au sens de l’article 13, est de 0,5. Les pourcentages, respectivement facteurs de multiplication introduits par la modification du 22 septembre 2017 sont pleinement applicables dès l’année suivante.(4)
 
-### Annexe n° 1 (voir article 10) : formule de calcul de la contribution des communes à fort potentiel de ressources
+### Annexe n° 1 :(4) formule de calcul de la contribution des communes à fort potentiel de ressources (voir
 
-La contribution d'une commune dont l’indice de ressource par habitant est supérieur à 100 est égale à :
+#### article 10) <a id="art-10-2"></a>
 
-(IRHc.contr - 100)1+ Pcontr x Habc.contr x 1% x SPRC divisé par : N ∑ [ (IRHc.contr - 100)1+ Pcontr x Habc.contr ]Ncontr = 1
+La contribution d’une commune dont l’indice de ressource par habitant est supérieur à 100 est égale à :
+
+(IRH<sup>c.contr</sup> - 100)1+ Pcontr x Hab<sup>c.contr</sup> x 2% x SPRC
+
+divisé par : N ∑ [ (IRH<sup>c.contr</sup> - 100)1+ Pcontr x Hab<sup>c.contr</sup> ]
+
+Ncontr = 1
 
 étant entendu que :
 
-- a) définitions des paramètres : SPRC =  Somme des potentiels de ressources de toutes les communes Hab = Nombre d’habitants de toutes les communes IRHc.contr =  Indice de ressources par habitant d'une commune dont ledit indice est supérieur à 100 Habc.contr =  Nombre d'habitants d'une commune dont l'indice de ressources est supérieur à 100 Ncontr =  Nombre de communes dont l'indice de ressources par habitant est supérieur à 100 Pcontr =  Paramètre déterminant la progressivité exponentielle du barème
-- b) valeur Pcontr :
-- c) Pour un taux de progression Pcontr donné, la valeur maximale de l’indice de ressources IRHc.contr sera égale à la division de : N∑ [ (IRHc.contr - 100)1+ Pcontr x Habc.contr ] Ncontr = 1 par : Hab x ( 1+ Pcontr ) x 1 % x 100 le tout élevé à la puissance : 1 / Pcontr le tout diminué de 100. Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de Pcontr pour laquelle IRHc.contr max = IRHc.contr de la commune ayant l'indice de ressources par habitant le plus élevé
+- a) définitions des paramètres : SPRC =  Somme des potentiels de ressources de toutes les communes Hab = Nombre d’habitants de toutes les communes IRH<sup>c.contr</sup> =  Indice de ressources par habitant d’une commune dont ledit indice est supérieur à 100
 
-### Annexe n° 2 (voir article 11) : formule de calcul de l’allocation aux communes à faible potentiel de ressources
+Hab<sup>c.contr</sup> =  Nombre d’habitants d’une commune dont l’indice de ressources est supérieur à 100
+
+N<sup>contr</sup> =  Nombre de communes dont l’indice de ressources par habitant est supérieur à 100
+
+P<sup>contr</sup> =  Paramètre déterminant la progressivité exponentielle du barème
+
+b) valeur P<sup>contr</sup> :
+
+Pour un taux de progression P<sup>contr</sup> donné, la valeur maximale de l’indice de ressources IRH <sup>c.contr</sup> sera égale à la division de :
+
+N ∑  [ (IRH<sup>c.contr</sup> - 100)1+ Pcontr x Hab<sup>c.contr</sup> ]
+
+Ncontr = 1 par : Hab x (1+ P<sup>contr</sup>) x 2% x 100
+
+le tout élevé à la puissance : 1 / P<sup>contr</sup>
+
+le tout diminué de 100. Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de P <sup>contr</sup> pour laquelle IRH<sup>c.contr</sup> max = IRH<sup>c.contr</sup> de la commune ayant l’indice de ressources par
+
+habitant le plus élevé
+
+### Annexe n° 2 :(4) formule de calcul de l’allocation aux communes à faible potentiel de ressources (voir
+
+#### article 11) <a id="art-11-2"></a>
 
 L’allocation à une commune dont l’indice de ressource par habitant est inférieur à 100 est égale à :
 
-(100 - IRHc.bénéf )1+ Pbénéf x Habc.bénéf x 1% x SPRC divisé par : M ∑ [ (100 - IRHc.bénéf )1+ Pbénéf x Habc.bénéf ] Mbénéf = 1
+(100 - IRH<sup>c.bénéf</sup>)1+ Pbénéf x Hab<sup>c.bénéf</sup> x 2% x SPRC
+
+divisé par : M ∑ [ (100 - IRH<sup>c.bénéf</sup>)1+ Pbénéf x Hab<sup>c.bénéf</sup> ]
+
+Mbénéf = 1
 
 étant entendu que :
 
-- a) définitions des paramètres : SPRC =  Somme des potentiels de ressources de toutes les communes Hab = Nombre d’habitants de toutes les communes IRHc.bénéf =  Indice de ressources par habitant d'une commune dont ledit indice est inférieur à 100 Habc.bénéf =  Nombre d'habitants d'une commune dont l'indice de ressources est inférieur à 100 Mbénéf =   Nombre de communes dont l'indice de ressources est inférieur à 100 Pbénéf =   Paramètre déterminant la progressivité exponentielle du barème
-- b) valeur Pbénéf : Pour un taux de progression Pbénéf donné, la valeur minimale de l’indice de ressources IRHc.bénéf sera égale à la division de : M ∑ [ (100 - IRHc.bénéf)1+ Pbénéf x Habc.bénéf ] Mbénéf = 1 par : Hab x ( 1+ Pbénéf ) x 1 % x 100 le tout élevé à la puissance : 1 / Pbénéf le tout venant diminuer le montant de 100. Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de Pbénéf pour laquelle IRHc.bénéf min = IRHc.bénéf de la commune ayant l'indice de ressources par habitant le plus faible
+- a) définitions des paramètres : SPRC =  Somme des potentiels de ressources de toutes les communes Hab = Nombre d’habitants de toutes les communes IRH<sup>c.bénéf</sup> =  Indice de ressources par habitant d'une commune dont ledit indice est inférieur à 100
+
+Hab<sup>c.bénéf</sup> =  Nombre d'habitants d'une commune dont l'indice de ressources est inférieur à 100
+
+M<sup>bénéf</sup> =   Nombre de communes dont l'indice de ressources est inférieur à 100
+
+P<sup>bénéf</sup> =   Paramètre déterminant la progressivité exponentielle du barème
+
+b) valeur P<sup>bénéf</sup> :
+
+Pour un taux de progression P<sup>bénéf</sup> donné, la valeur minimale de l’indice de ressources IRH <sup>c.bénéf</sup> sera égale à la division de :
+
+M ∑ [ (100 - IRH<sup>c.bénéf</sup>)1+ Pbénéf x Hab<sup>c.bénéf</sup> ]
+
+Mbénéf = 1 par : Hab x (1+ P<sup>bénéf</sup>) x 2% x 100
+
+le tout élevé à la puissance : 1 / P<sup>bénéf</sup>
+
+le tout venant diminuer le montant de 100. Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de P <sup>bénéf</sup> pour laquelle IRH<sup>c.bénéf</sup> min = IRHc.bénéf de la commune ayant l’indice de ressources par
+
+habitant le plus faible
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -287,3 +337,4 @@ Modifications :
 | 1. n.t. : rectification selon 7C/1, B 2 05 (32 (note), 32) | 01.01.2011 | 01.01.2011 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (2/a 4°, chap. IV du titre II, 20 (note), 20/1, 20/2) | 03.09.2012 | 03.09.2012 |
+| 3. n. : 27/1c | 23.09.2016 | 19.11.2016 |
