@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2016-11-05"
+version_date: "2016-11-19"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -28,18 +28,18 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 | Ville de Genève | Collex-Bossy | Onex |
 |---|---|---|
-| Aire-la-Ville | Collonge-Bellerive Perly-Certoux |
+| Aire-la-Ville | Collonge-Bellerive | Perly-Certoux |
 | Anières | Cologny | Plan-les-Ouates |
 | Avully | Confignon | Pregny-Chambésy |
 | Avusy | Corsier | Presinge |
 | Bardonnex | Dardagny | Puplinge |
 | Bellevue | Genthod | Russin |
-| Bernex | Grand-Saconnex Satigny |
+| Bernex | Grand-Saconnex | Satigny |
 | Carouge | Gy | Soral |
 | Cartigny | Hermance | Thônex |
 | Céligny | Jussy | Troinex |
 | Chancy | Laconnex | Vandœuvres |
-| Chêne-Bougeries Lancy | Vernier |
+| Chêne-Bougeries | Lancy | Vernier |
 | Chêne-Bourg | Meinier | Versoix |
 | Choulex | Meyrin | Veyrier |
 
@@ -245,7 +245,8 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - w) le statut du personnel communal et l’échelle des traitements et des salaires;
 - x) les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toutefois le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de préaviser sur ces demandes;(10)
 - y) le préavis à donner sur les plans localisés de chemin pédestre; (46)
-- z) la création et la dissolution d'une communauté de communes, l'adhésion de la commune et son retrait, ainsi que ses statuts et leur modification. (46)
+- z) la création et la dissolution d'une communauté de communes, l'adhésion de la commune et son retrait, ainsi que ses statuts et leur modification; (46)
+- aa) l’approbation du principe de fusion et de la convention de fusion.(51)
 
 2 Le conseil municipal peut également adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des communes.(18) 3 Le conseil municipal se prononce à huis clos sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux. (23)
 
@@ -659,7 +660,8 @@ Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 - e) la clause d’urgence;
 - f) le règlement du conseil municipal fixant la procédure des délibérations;
 - g) la création ou la dissolution d’un groupement intercommunal, ses statuts, ainsi que l’adhésion et le retrait d’une commune; (46)
-- h) la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait d'une commune. (46)
+- h) la création ou la dissolution d'une communauté de communes, ses statuts, ainsi que l'adhésion et le retrait d'une commune; (46)
+- i) l’approbation du principe de fusion et de la convention de fusion.(51)
 
 2 Le Conseil d’Etat statue sur toutes les annulations totales ou partielles de délibérations. 3 Le Conseil d’Etat peut statuer sur toute autre délibération, soit en se saisissant du dossier, soit sur renvoi du département. 4 Le Conseil d’Etat doit statuer dans le plus bref délai. Il peut, dans tous les cas précités, accorder une autorisation partielle lorsqu’il le juge opportun. 5 Lorsqu'une délibération du conseil municipal est annulée totalement ou partiellement par le Conseil d'Etat, ce dernier communique sa décision au conseil administratif ou au maire de la commune, qui peut recourir à la chambre administrative de la Cour de justice(36) dans un délai de 30 jours. 6 Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
 
@@ -879,3 +881,5 @@ n.t. : titre IV
 49\. n.t. : 79/1b 03.06.2016 01.10.2016
 
 50\. n. : (d. : 10/4-5 >> 10/5-6) 10/4 01.09.2016 05.11.2016
+
+51\. n. : 30/1aa, 91/1i 23.09.2016 19.11.2016
