@@ -4,15 +4,13 @@ nr: "H 1 80"
 title: "Loi sur la mobilité douce"
 short: "LMD"
 link: "https://www.lexfind.ch/fe/de/tol/31894"
-version_date: "2016-07-02"
+version_date: "2016-11-19"
 type: "Loi"
 in_force_since: "2011-08-30"
 source_format: "pdf"
 ---
 
-# Loi sur la mobilité douce (LMD)
-
-Tableau historique
+# Loi sur la mobilité douce (LMD) 
 
 du 15 mai 2011
 
@@ -22,28 +20,27 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 Principe <a id="art-1"></a>
 
-1 Les aménagements cyclables et les cheminements piétonniers, regroupés sous le terme mobilité douce, sont développés par l’Etat et les communes de manière à offrir un réseau complet et sécurisé au service des déplacements des personnes à l’intérieur du canton et avec les régions voisines. 2 Le Conseil d’Etat établit un Plan directeur cantonal du réseau de mobilité douce qui détermine son évolution pour une période pluriannuelle, dans le respect des compétences communales. Le Plan directeur cantonal ou ses modifications sont présentés, avant leur adoption par le Conseil d’Etat, dans un rapport soumis au Grand Conseil qui peut formuler ses recommandations par voie de résolution dans un délai de 3 mois.
+<sup>1</sup> Les aménagements cyclables et les cheminements piétonniers, regroupés sous le terme mobilité douce, sont développés par l’Etat et les communes de manière à offrir un réseau complet et sécurisé au service des déplacements des personnes à l’intérieur du canton et avec les régions voisines.
+
+<sup>2</sup> Le Conseil d’Etat établit un plan d’actions de la mobilité douce.<sup>(2)</sup>
 
 ## Art. 2 Offre de base <a id="art-2"></a>
 
-Au plus tard 8 ans après l’adoption du Plan directeur cantonal du réseau de mobilité douce, l’offre répondant au moins aux objectifs suivants est réalisée par étapes dans tout le canton :
+Au plus tard 8 ans après l’adoption du plan d’actions de la mobilité douce, l’offre répondant au moins aux objectifs suivants est réalisée par étapes dans tout le canton :<sup>(2)</sup> a)  des pistes cyclables structurées, continues, directes et sécurisées sont aménagées sur le réseau de routes primaires et secondaires. Pour les sections de routes où une piste ne pourrait être installée, celle-ci est remplacée par une bande cyclable accompagnée d’aménagements sécurisant la mobilité douce;<sup>(1)</sup>
 
-- a) des pistes cyclables structurées, continues, directes et sécurisées sont aménagées sur le réseau de routes primaires et secondaires. Pour les sections de routes où une piste ne pourrait être installée, celle-ci est remplacée par une bande cyclable accompagnée d’aménagements sécurisant la mobilité douce;(1)
-- b) des stationnements pour vélos, sécurisés et abrités des intempéries, sont réalisés en nombre suffisant aux principaux arrêts de transports publics et aux abords des lieux d’activités;
-- c) des traversées piétonnes attractives et sécurisées sont réalisées en nombre suffisant sur l’ensemble du réseau de routes primaires et secondaires. Des îlots sont installés pour permettre une traversée piétonne sécurisée en deux temps;
-- d) la régulation des carrefours est conçue pour encourager la mobilité douce.
+- b)  des stationnements pour vélos, sécurisés et abrités des intempéries, sont réalisés en nombre suffisant aux principaux arrêts de transports publics et aux abords des lieux d’activités;
+- c)  des traversées piétonnes attractives et sécurisées sont réalisées en nombre suffisant sur l’ensemble du réseau de routes primaires et secondaires. Des îlots sont installés pour permettre une traversée piétonne sécurisée en deux temps;
+- d)  la régulation des carrefours est conçue pour encourager la mobilité douce.
 
 ## Art. 3 Financement <a id="art-3"></a>
 
-1 Le financement est assuré par les autorités cantonales et municipales. 2 L’Etat participe au financement des aménagements réalisés par les communes, pour autant qu’ils soient inscrits au Plan directeur du réseau de mobilité douce prévu par l’article 1, alinéa 2.
+<sup>1</sup> Le financement est assuré par les autorités cantonales et municipales.
 
-## RSG Intitulé Date d'adoption Entrée en vigueur
+<sup>2</sup> L’Etat participe au financement des aménagements réalisés par les communes, pour autant qu’ils soient inscrits au plan d’actions de la mobilité douce prévu par l’article 1, alinéa 2.<sup>(2)</sup>
 
-15.05.2011 30.08.2011
+## Date Entrée en RSG Intitulé d'adoption vigueur H 1 80 L sur la mobilité douce 15.05.2011 30.08.2011 
 
-## Lsur la mobilité douce
+Modifications :
 
-Modification :
-
-| 1. n.t. : 2/a | 05.06.2016 | 02.07.2016 |
-|---|---|---|
+- 1. n.t. : 2/a 05.06.2016 02.07.2016
+- 2. n.t. : 1/2, 2 phr. 1, 3/2 23.09.2016 19.11.2016
