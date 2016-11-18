@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2015-12-19"
+version_date: "2016-11-19"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1359,7 +1359,7 @@ B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital, sans qu�
 
 #### Art. 295A(101) Répartition intercommunale <a id="art-295a"></a>
 
-1 Lorsqu’un contribuable possède des immeubles ou exploite un commerce, une industrie ou une entreprise, ou a son domicile professionnel dans une autre commune que celle où il est domicilié, les impôts cantonaux servant de base à l’application des centimes additionnels communaux sont fractionnés de la manière indiquée à l’alinéa 2. 2 Une part (part privilégiée) égale à 20% au moins et à 80% au plus de chacun des impôts cantonaux sur le revenu et la fortune sert de base d’application à la commune de domicile. Le solde restant après déduction de cette part sert de base d’application aux communes intéressées, y compris celle du domicile, proportionnellement au revenu et à la fortune afférents à chaque commune par rapport au revenu total et à la fortune totale. 3 Le Conseil d’Etat fixe chaque année par voie réglementaire la part privilégiée de la commune de domicile entre 20% au moins si la commune est de capacité financière forte et 80% au plus si elle est de capacité financière faible. Il tient aussi compte de l’importance respective des impôts versés par les contribuables de la commune de domicile aux autres communes intéressées, de ceux qu’elle a reçus à ce titre et du taux de ses centimes additionnels. La part privilégiée ne peut être abaissée de plus de cinq points d’une année à l’autre.(133) 4 Pour les personnes morales qui ont des succursales, des agences, des entreprises ou des immeubles dans d’autres communes que celle où est fixé leur siège principal, le solde de chacun des impôts cantonaux sur le bénéfice et le capital, restant après déduction de la part affectée à la péréquation financière intercommunale, sert de base d’application aux communes intéressées, proportionnellement au bénéfice réalisé et au capital engagé dans chaque commune, par rapport au bénéfice total et au capital total.
+1 Lorsqu’un contribuable possède des immeubles ou exploite un commerce, une industrie ou une entreprise, ou a son domicile professionnel dans une autre commune que celle où il est domicilié, les impôts cantonaux servant de base à l’application des centimes additionnels communaux sont fractionnés de la manière indiquée à l’alinéa 2. 2 Une part (part privilégiée) égale à 20% au moins et à 80% au plus de chacun des impôts cantonaux sur le revenu et la fortune sert de base d’application à la commune de domicile. Le solde restant après déduction de cette part sert de base d’application aux communes intéressées, y compris celle du domicile, proportionnellement au revenu et à la fortune afférents à chaque commune par rapport au revenu total et à la fortune totale. 3 Le Conseil d’Etat fixe chaque année par voie réglementaire la part privilégiée de la commune de domicile entre 20% au moins si la commune est de capacité financière forte et 80% au plus si elle est de capacité financière faible. Il tient aussi compte de l’importance respective des impôts versés par les contribuables de la commune de domicile aux autres communes intéressées, de ceux qu’elle a reçus à ce titre et du taux de ses centimes additionnels. La part privilégiée ne peut être abaissée de plus de cinq points d’une année à l’autre.(133) 4 La part privilégiée d’une commune fusionnée est fixée, pour la première année, à un taux équivalent au taux le plus élevé des communes ayant fusionné. (246) 5 Pour les personnes morales qui ont des succursales, des agences, des entreprises ou des immeubles dans d’autres communes que celle où est fixé leur siège principal, le solde de chacun des impôts cantonaux sur le bénéfice et le capital, restant après déduction de la part affectée à la péréquation financière intercommunale, sert de base d’application aux communes intéressées, proportionnellement au bénéfice réalisé et au capital engagé dans chaque commune, par rapport au bénéfice total et au capital total.(246)
 
 #### Art. 296(101) Séjour dans une autre commune que celle du domicile <a id="art-296"></a>
 
@@ -1659,7 +1659,7 @@ Sont exemptés du paiement de la taxe personnelle :
 - a) les enfants mineurs;
 - b) (161)
 - c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 F ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 F;(231)
-- d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (239);(219)
+- d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (239);
 - e) (103)
 - f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 - h) les catégories de chômeurs désignées par le Conseil d’Etat.
@@ -1790,9 +1790,7 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 - d) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW 30 F
 - e) en sus, par tranche ou fraction de tranche de 5 kW 40 F
 
-3 Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant. 4 Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première mise en circulation est postérieure à l'entrée en vigueur du présent alinéa – un coefficient multiplicateur selon le barème suivant :
-
-émissions de CO2 coefficient-multiplicateur bonus/malus
+3 Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant. 4 Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première mise en circulation est postérieure à l'entrée en vigueur du présent alinéa – un coefficient multiplicateur selon le barème suivant : émissions de CO2 coefficient-multiplicateur bonus/malus
 
 | a) | ≤ 120 g/km | 0,5 | bonus de 50% |
 |---|---|---|---|
@@ -1888,7 +1886,7 @@ Pour les véhicules au bénéfice d’un permis de circulation à court terme, l
 
 ##### Art. 430(209) Réclamation – Recours <a id="art-430"></a>
 
-1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(236).(226)
+1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(236).
 
 ##### Art. 430A(209) Prescription <a id="art-430a"></a>
 
@@ -1946,7 +1944,7 @@ Le barème est le suivant :
 
 ###### Art. 437A(209) Réclamation – Recours <a id="art-437a"></a>
 
-1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(236).(226)
+1 Le contribuable peut adresser au service notificateur une réclamation écrite contre la décision de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable peut s’opposer à la décision sur réclamation du service notificateur en s’adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(236).
 
 ###### Art. 437B(209) Prescription <a id="art-437b"></a>
 
@@ -2440,3 +2438,5 @@ a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e p
 244\. n.t. : 112; a. : 111, 122, 127 23.01.2015 21.03.2015
 
 245\. n. : 459/2; 15.10.2015 19.12.2015 n.t. : 303/2, 314/2, 314/3, 315/1, 318B; a. : 312, 313/3, 313/4, 314/4
+
+246\. n. : (d. : 295A/4 >> 295A/5) 295A/4 23.09.2016 19.11.2016

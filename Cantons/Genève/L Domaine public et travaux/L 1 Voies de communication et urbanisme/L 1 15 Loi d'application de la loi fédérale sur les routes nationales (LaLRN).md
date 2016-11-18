@@ -4,7 +4,7 @@ nr: "L 1 15"
 title: "Loi d'application de la loi fédérale sur les routes nationales"
 short: "LaLRN"
 link: "https://www.lexfind.ch/fe/de/tol/31468"
-version_date: "2012-09-03"
+version_date: "2016-11-19"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -34,7 +34,7 @@ Le réseau des routes nationales est délimité par l'arrêté fédéral sur le 
 
 ### Art. 3 Autorité compétente <a id="art-3"></a>
 
-1 Le département chargé des constructions (1) (ci-après : département) est compétent pour l'application de la présente loi. 2 Il collabore notamment avec les services fédéraux pour l'élaboration du plan directeur, des projets généraux et des projets définitifs, en s'appuyant sur le plan directeur du réseau routier prévu par l'article 2 de la loi sur les routes, du 28 avril 1967. 3 En outre, le département statue, après avoir entendu l'office fédéral, sur les demandes d'autorisation de construire à l'intérieur des zones réservées et des alignements.
+1 Le département chargé des constructions (1) (ci-après : département) est compétent pour l'application de la présente loi. 2 Il collabore notamment avec les services fédéraux pour l’élaboration du plan directeur, des projets généraux et des projets définitifs, en s’appuyant sur le plan d’actions du réseau routier prévu par l’article 2 de la loi sur les routes, du 28 avril 1967.(2) 3 En outre, le département statue, après avoir entendu l'office fédéral, sur les demandes d'autorisation de construire à l'intérieur des zones réservées et des alignements.
 
 ### Art. 4 Projets généraux <a id="art-4"></a>
 
@@ -88,7 +88,8 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### L d’application de la loi fédérale sur les routes nationales
 
-Modification :
+Modifications :
 
 | 1. n.t. : rectification selon 7C/1, B 2 05 (3/1) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
+| 2. n.t. : 3/2 | 23.09.2016 | 19.11.2016 |
