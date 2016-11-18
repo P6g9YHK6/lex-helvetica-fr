@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2015-11-15"
+version_date: "2016-11-19"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -723,7 +723,7 @@ Dans la mesure où il n’y est pas dérogé par l’article 106, les dispositio
 
 #### Art. 108A(1) Edification et exploitation de garages collectifs <a id="art-108a"></a>
 
-1 L’édification et l’exploitation de garages collectifs, en élévation ou en excavation, sont autorisées si une telle réalisation est conforme aux exigences du plan directeur des transports, et s’il n’en résulte pas d’inconvénients graves pour l’environnement, le voisinage ou la circulation. Elles doivent en outre ne pas nuire au bon fonctionnement des transports publics. 2 Le département peut demander au requérant de produire un rapport d’impact établissant que le projet répond aux exigences précitées. 3 L’édification d’un garage collectif en excavation peut être imposée par le département à l’occasion de la construction d’un immeuble d’habitation ou d’activités professionnelles, notamment s’il en résulte une amélioration sensible de l’environnement ou de la circulation.
+1 L’édification et l’exploitation de garages collectifs, en élévation ou en excavation, sont autorisées si une telle réalisation est conforme aux exigences de la stratégie multimodale à long terme, prévue dans la loi sur la mobilité, du 23 septembre 2016, et s’il n’en résulte pas d’inconvénients graves pour l’environnement, le voisinage ou la circulation. Elles doivent en outre ne pas nuire au bon fonctionnement des transports publics.(64) 2 Le département peut demander au requérant de produire un rapport d’impact établissant que le projet répond aux exigences précitées. 3 L’édification d’un garage collectif en excavation peut être imposée par le département à l’occasion de la construction d’un immeuble d’habitation ou d’activités professionnelles, notamment s’il en résulte une amélioration sensible de l’environnement ou de la circulation.
 
 #### Art. 109(9) Accessibilité des constructions et installations(49) <a id="art-109"></a>
 
@@ -1097,3 +1097,4 @@ n.t. : 3A/2, 4/1
 | 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 | 17.04.2015 | 13.06.2015 |
 | 62. n.t. : 3/7 | 08.05.2015 | 25.07.2015 |
 | 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 15.11.2015 | 15.11.2015 |
+| 64. n.t. : 108A/1 | 23.09.2016 | 19.11.2016 |
