@@ -4,7 +4,7 @@ nr: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 short: "LAPM"
 link: "https://www.lexfind.ch/fe/de/tol/31840"
-version_date: "2016-05-01"
+version_date: "2016-11-20"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -32,7 +32,7 @@ Les agents de la police municipale sont des agents qualifiés qui peuvent être 
 
 ### Art. 3 Sélection, formation, habillement, équipement <a id="art-3"></a>
 
-1 Le Conseil d'Etat détermine, en accord avec les communes, les conditions de sélection et de formation des agents de la police municipale, ainsi que l'habillement et l'équipement dont ils sont dotés. 2 Les agents de la police municipale travaillent en uniforme; sur demande, ils indiquent leur numéro de matricule, sauf si des circonstances exceptionnelles les en empêchent. 3 L'uniforme et les insignes des agents de la police municipale, qui leur servent de légitimation, ne doivent prêter à aucune confusion avec ceux de la gendarmerie ou d'autres services officiels. 4 L'utilisation du terme « police », en particulier son inscription sur les locaux, les uniformes et les véhicules, est réservée à la police cantonale. Les agents de la police municipale utilisent exclusivement l'appellation « police municipale ».
+1 Le Conseil d'Etat détermine, en accord avec les communes, les conditions de sélection et de formation des agents de la police municipale, ainsi que l'habillement et l'équipement dont ils sont dotés. 2 Les agents de la police municipale travaillent en uniforme; sur demande, ils indiquent leur numéro de matricule, sauf si des circonstances exceptionnelles les en empêchent. 3 L'uniforme et les insignes des agents de la police municipale, qui leur servent de légitimation, ne doivent prêter à aucune confusion avec ceux des services de la police cantonale (8) ou d'autres services officiels. 4 L'utilisation du terme « police », en particulier son inscription sur les locaux, les uniformes et les véhicules, est réservée à la police cantonale. Les agents de la police municipale utilisent exclusivement l'appellation « police municipale ».
 
 ### Art. 4 Rattachement organique <a id="art-4"></a>
 
@@ -168,3 +168,4 @@ n.t. : 1, 5/2, 5/4, 9, 10 phr. 1, 10/b, 11/2, 11/3
 | 5. n.t. : 11/6, 11/7 | 09.09.2014 | 01.05.2016 |
 | 6. n.t. : cons. | 23.01.2015 | 21.03.2015 |
 | 7. n.t. : 10/a 8°; a. : 10/a 9° | 19.03.2015 | 01.01.2016 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (3/3) | 20.11.2016 | 20.11.2016 |
