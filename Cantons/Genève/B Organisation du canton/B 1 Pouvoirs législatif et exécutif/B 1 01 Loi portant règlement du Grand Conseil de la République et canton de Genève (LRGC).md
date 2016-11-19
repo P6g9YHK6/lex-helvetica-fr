@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2016-08-27"
+version_date: "2016-11-20"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -501,7 +501,7 @@ Le bureau fixe les modalités d’accès à la tribune et à la salle réservée
 
 #### Art. 58(38) Maintien de l’ordre <a id="art-58"></a>
 
-1 En cas de nécessité, le président prend toutes les mesures destinées à prévenir le désordre, soit aux tribunes, soit aux abords de la salle des séances. 2 Il peut faire appel à la gendarmerie, qui est alors placée sous ses ordres.
+1 En cas de nécessité, le président prend toutes les mesures destinées à prévenir le désordre, soit aux tribunes, soit aux abords de la salle des séances. 2 Il peut faire appel à la police cantonale(119), qui est alors placée sous ses ordres.
 
 #### Art. 59 Exclusion des tribunes <a id="art-59"></a>
 
@@ -1939,3 +1939,5 @@ Modifications :
 117\. n.t. : 3 phr. 1 02.06.2016 27.08.2016
 
 118\. n.t. : 97/6 03.06.2016 27.08.2016
+
+119\. n.t. : rectification selon 7C/1, B 2 05 (58/2) 20.11.2016 20.11.2016
