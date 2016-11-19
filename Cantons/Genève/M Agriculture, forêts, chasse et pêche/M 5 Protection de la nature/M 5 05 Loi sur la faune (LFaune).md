@@ -4,7 +4,7 @@ nr: "M 5 05"
 title: "Loi sur la faune"
 short: "LFaune"
 link: "https://www.lexfind.ch/fe/de/tol/31577"
-version_date: "2016-05-17"
+version_date: "2016-11-20"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -117,11 +117,11 @@ Le département fixe les restrictions liées à la fréquentation des emplacemen
 
 ### Art. 20 Prélèvements <a id="art-20"></a>
 
-Le ramassage d’oeufs d’espèces de la faune indigène est prohibé. Demeurent réservés les prélèvements à but scientifique préalablement autorisés.
+Le ramassage d’œufs d’espèces de la faune indigène est prohibé. Demeurent réservés les prélèvements à but scientifique préalablement autorisés.
 
 ### Art. 21(14) Animaux blessés ou tués <a id="art-21"></a>
 
-Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, à la direction générale de l'agriculture et de la nature ou au service de la consommation et des affaires vétérinaires.
+Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la police (15), à la direction générale de l'agriculture et de la nature ou au service de la consommation et des affaires vétérinaires.
 
 ## Chapitre V Dégâts à la propriété
 
@@ -267,3 +267,4 @@ Modifications :
 | 12. n.t. : rectification selon 7C/1, B 2 05 (5/2) | 15.05.2014 | 15.05.2014 |
 | 13. n.t. : 8, 16 (note), 16/1, 37 (note), 37/1 | 23.01.2015 | 21.03.2015 |
 | 14. n.t. : 21, 28/1, 37/3 | 18.03.2016 | 17.05.2016 |
+| 15. n.t. : rectification selon 7C/1, B 2 05 (21) | 20.11.2016 | 20.11.2016 |
