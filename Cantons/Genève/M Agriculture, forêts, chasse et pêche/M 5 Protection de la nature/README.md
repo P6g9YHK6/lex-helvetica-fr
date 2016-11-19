@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [M 5 05](M%205%2005%20Loi%20sur%20la%20faune%20%28LFaune%29.md) | Loi sur la faune | LFaune | 2000-01-01 | 2016-05-17 |
+| [M 5 05](M%205%2005%20Loi%20sur%20la%20faune%20%28LFaune%29.md) | Loi sur la faune | LFaune | 2000-01-01 | 2016-11-20 |
 | [M 5 05.01](M%205%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20faune%20%28RFaune%29.md) | Règlement d’application de la loi sur la faune | RFaune | 2004-12-14 | 2016-07-01 |
 | [M 5 10](M%205%2010%20Loi%20sur%20les%20for%C3%AAts%20%28LFor%C3%AAts%29.md) | Loi sur les forêts | LForêts | 2005-06-28 | 2015-03-21 |
 | [M 5 10.01](M%205%2010.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20for%C3%AAts%20%28RFor%C3%AAts%29.md) | Règlement d’application de la loi sur les forêts | RForêts | 2004-12-14 | 2016-05-17 |
