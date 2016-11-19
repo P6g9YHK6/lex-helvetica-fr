@@ -4,7 +4,7 @@ nr: "B 1 25"
 title: "Loi sur le protocole"
 short: "LProt"
 link: "https://www.lexfind.ch/fe/de/tol/31897"
-version_date: "2011-11-08"
+version_date: "2016-11-20"
 type: "Loi"
 in_force_since: "2011-11-08"
 source_format: "pdf"
@@ -119,7 +119,7 @@ L’orateur qui a le rang le plus élevé prononce son discours le dernier. Il p
 
 ### Art. 10 Ouverture du cortège <a id="art-10"></a>
 
-1 Le sautier ouvre les cortèges avec la masse. En son absence, il est remplacé par un huissier du Conseil d’Etat. 2 Il peut être précédé d’un détachement d’honneur de la gendarmerie, en grand uniforme.
+1 Le sautier ouvre les cortèges avec la masse. En son absence, il est remplacé par un huissier du Conseil d’Etat. 2 Il peut être précédé d’un détachement d’honneur de la police (1), en grand uniforme.
 
 ### Art. 11 Ordre du cortège <a id="art-11"></a>
 
@@ -159,4 +159,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### Lsur le protocole
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (10/2) | 20.11.2016 | 20.11.2016 |
+|---|---|---|
