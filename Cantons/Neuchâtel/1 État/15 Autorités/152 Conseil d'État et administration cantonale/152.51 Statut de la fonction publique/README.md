@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [152.511.103](152.511.103%20R%C3%A8glement%20sur%20la%20fixation%20et%20l%27%C3%A9volution%20des%20traitements%20du%20personnel%20policier%20et%20administratif%E2%80%A6.md) | Règlement sur la fixation et l'évolution des traitements du personnel policier et administratif transféré à la Police neuchâteloise |  | 2014-01-01 | 2014-01-01 |
 | [152.511.104](152.511.104%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20l%27allocation%20compl%C3%A9mentaire.md) | Arrêté fixant le montant de l'allocation complémentaire |  | 2015-01-01 | 2015-01-01 |
 | [152.511.105](152.511.105%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnisations%20des%20prestations%20particuli%C3%A8res%20effectu%C3%A9es%20par%20le%20personnel%E2%80%A6.md) | Arrêté fixant les indemnisations des prestations particulières effectuées par le personnel d'exploitation du CNERN |  | 2016-01-01 | 2016-01-01 |
+| [152.511.107](152.511.107%20Arr%C3%AAt%C3%A9%20relatif%20au%20plan%20d%27%C3%A9pargne-temps%20de%20la%20police%20neuch%C3%A2teloise.md) | Arrêté relatif au plan d'épargne-temps de la police neuchâteloise |  | 2016-12-01 | 2016-12-01 |
 | [152.511.14](152.511.14%20Arr%C3%AAt%C3%A9%20r%C3%A9glementant%20les%20places%20d%27apprentissage%20offertes%20au%20sein%20de%20l%27administration%20cantonale.md) | Arrêté réglementant les places d'apprentissage offertes au sein de l'administration cantonale |  | 2010-06-14 | 2011-08-01 |
 | [152.511.15](152.511.15%20Arr%C3%AAt%C3%A9%20fixant%20les%20salaires%20des%20apprentis%20effectuant%20leur%20apprentissage%20dans%20un%20des%20services%E2%80%A6.md) | Arrêté fixant les salaires des apprentis effectuant leur apprentissage dans un des services de l'administration cantonale et des stagiaires préparant la maturité professionnelle |  | 2002-08-01 | 2013-08-01 |
 | [152.511.16](152.511.16%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20r%C3%A9mun%C3%A9ration%20des%20%C3%A9tudiants%20ayant%20l%27obligation%20l%C3%A9gale%20ou%20r%C3%A9glementaire%E2%80%A6.md) | Arrêté relatif à la rémunération des étudiants ayant l'obligation légale ou réglementaire d'effectuer un stage dans le cadre de leur formation |  | 1998-05-13 | 2015-04-01 |
