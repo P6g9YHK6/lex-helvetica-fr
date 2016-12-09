@@ -2,15 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [M 3 02](M%203%2002%20Convention%20intercantonale%20sur%20le%20commerce%20du%20b%C3%A9tail%20%28Concordat%20sur%20le%20commerce%20du%20b%C3%A9tail%2C%20CICB%29.md) | Convention intercantonale sur le commerce du bétail (Concordat sur le commerce du bétail) | CICB | 1967-05-29 | 1967-05-29 |
-| [M 3 02.0](M%203%2002.0%20Loi%20ratifiant%20l%E2%80%99adh%C3%A9sion%20du%20Conseil%20d%E2%80%99Etat%20%C3%A0%20la%20convention%20intercantonale%20sur%20le%20commerce%E2%80%A6%20%28L-CICB%29.md) | Loi ratifiant l’adhésion du Conseil d’Etat à la convention intercantonale sur le commerce du bétail | L-CICB | 1960-05-06 | 1960-05-06 |
 | [M 3 02.04](M%203%2002.04%20R%C3%A8glement%20relatif%20au%20commerce%20du%20b%C3%A9tail%20%28RCB%29.md) | Règlement relatif au commerce du bétail | RCB | 1994-01-01 | 2014-05-15 |
+| [M 3 03.0](M%203%2003.0%20Loi%20ratifiant%20l%E2%80%99adh%C3%A9sion%20du%20Conseil%20d%E2%80%99Etat%20%C3%A0%20la%20convention%20intercantonale%20de%20dissolution%E2%80%A6%20%28L-CIDCICB%29.md) | Loi ratifiant l’adhésion du Conseil d’Etat à la convention intercantonale de dissolution du Concordat sur le commerce du bétail | L-CIDCICB | 2016-12-10 | 2016-12-10 |
 | [M 3 10.03](M%203%2010.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%27encouragement%20de%20la%20production%20animale%20et%20de%20l%27estivage%20de%20proximit%C3%A9%20%28REPAEP%29.md) | Règlement relatif à l'encouragement de la production animale et de l'estivage de proximité | REPAEP | 1994-01-01 | 2008-11-06 |
 | [M 3 15.06](M%203%2015.06%20R%C3%A8glement%20concernant%20l%E2%80%99estivage%20%28REstiv%29.md) | Règlement concernant l’estivage | REstiv | 1994-01-01 | 2014-05-15 |
 | [M 3 20.02](M%203%2020.02%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20%28RaLFE%29.md) | Règlement d’application de la loi fédérale sur les épizooties | RaLFE | 2003-01-11 | 2016-07-01 |
