@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [0.420.454.1](0.420.454.1%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20Italienne%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%E2%80%A6%20%282003%29.md) | Accord du 14 mai 2003 entre le Conseil fédéral suisse et le Gouvernement de la République Italienne relatif à la coopération scientifique et technologique (avec annexe) |  | 2006-05-16 | 2006-05-16 ([RO 2009 1191](https://fedlex.data.admin.ch/eli/oc/2009/194)) |
 | [0.420.463.1](0.420.463.1%20Accord%20avec%20le%20Gouvernement%20du%20Japon%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20scientifique%20et%20technologique%20%282007%29.md) | Accord du 10 juillet 2007 entre le Conseil fédéral suisse et le Gouvernement du Japon relatif à la coopération scientifique et technologique |  | 2007-07-10 | 2007-07-10 ([RO 2007 3851](https://fedlex.data.admin.ch/eli/oc/2007/503)) |
 | [0.420.513.11](0.420.513.11%20Accord%20entre%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20la%20formation%20professionnelle%20et%20de%20la%20technologie%20OFFT%20agissant%E2%80%A6%20%282010%29.md) | Accord du 14 septembre 2010 entre l'Office fédéral de la formation professionnelle et de la technologie OFFT agissant au nom du Conseil fédéral Suisse et le secrétariat EUREKA |  | 2010-09-14 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [0.420.513.111](0.420.513.111%20Accord%20de%20Partenariat%20avec%20le%20Secr%C3%A9tariat%20d%27EUREKA%20%282016%29.md) | Accord de Partenariat du 16 décembre 2016 entre le Conseil fédéral suisse et le Secrétariat d'EUREKA |  | 2016-12-16 | 2016-12-16 ([RO 2017 443](https://fedlex.data.admin.ch/eli/oc/2017/68)) |
 | [0.420.513.12](0.420.513.12%20Accord%20entre%20l%27Office%20f%C3%A9d%C3%A9ral%20de%20la%20formation%20professionnelle%20et%20de%20la%20technologie%20OFFT%E2%80%A6%20%282010%29.md) | Accord du 24 novembre 2010 entre l'Office fédéral de la formation professionnelle et de la technologie OFFT, agissant au nom du Conseil fédéral suisse et l'Association Internationale AAD (Participation de la Suisse au programme de recherche et de développement AAD) (avec annexes) |  | 2010-11-24 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.420.514.26](0.420.514.26%20Accord%20de%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20terminologie%20sous%20forme%20d%27%C3%A9change%20de%20lettres%20avec%E2%80%A6%20%281987%29.md) | Accord de coopération du 13 novembre 1987 en matière de terminologie sous forme d'échange de lettres entre la Confédération suisse et la Communauté économique européenne, la Communauté européenne du charbon et de l'acier et la Communauté européenne de l'énergie atomique (avec annexes) |  | 1987-12-23 | 1987-12-23 ([RO 1988 914](https://fedlex.data.admin.ch/eli/oc/1988/914_914_914)) |
 | [0.420.518](0.420.518%20Accord-cadre%20de%20coop%C3%A9ration%20scientifique%20et%20technique%20avec%20les%20Communaut%C3%A9s%20europ%C3%A9ennes%20%281986%29.md) | Accord-cadre du 8 janvier 1986 de coopération scientifique et technique entre la Confédération suisse et les Communautés européennes |  | 1987-07-17 | 1987-07-17 ([RO 1986 183](https://fedlex.data.admin.ch/eli/oc/1986/183_183_183)) |
