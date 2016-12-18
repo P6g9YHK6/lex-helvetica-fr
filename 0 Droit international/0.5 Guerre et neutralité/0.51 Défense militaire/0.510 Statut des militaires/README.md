@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [0.510.136.1](0.510.136.1%20Accord%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20de%20la%20d%C3%A9fense%2C%20de%20la%20protection%20de%20la%20population%E2%80%A6%20%28KFOR%29.md) | Accord du 29 septembre 2003 entre le Département fédéral de la défense, de la protection de la population et des sports agissant pour le compte du Conseil fédéral suisse et le Ministère fédéral de la défense de la République fédérale d'Allemagne sur la coopération et l'entraide mutuelle dans le secteur d'engagement en rapport avec la présence internationale de sécurité au Kosovo (KFOR) |  | 2003-09-29 | 2003-09-29 ([RO 2004 3665](https://fedlex.data.admin.ch/eli/oc/2004/502)) |
 | [0.510.163.1](0.510.163.1%20Accord%20entre%20le%20chef%20du%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20de%20la%20d%C3%A9fense%2C%20de%20la%20protection%20de%20la%20population%E2%80%A6%20%282006%29.md) | Accord du 11 octobre 2006 entre le chef du Département fédéral de la défense, de la protection de la population et des sports agissant pour le Conseil fédéral suisse et le ministre de la défense de la République d'Autriche concernant la collaboration et l'appui réciproque dans le cadre de la KFOR |  | 2006-12-01 | 2006-12-01 ([RO 2007 3923](https://fedlex.data.admin.ch/eli/oc/2007/520)) |
 | [0.510.268.1](0.510.268.1%20Accord%20avec%20l%27Union%20europ%C3%A9enne%20relatif%20%C3%A0%20la%20participation%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%E2%80%A6%20%28avec%20appendice%29.md) | Accord du 22 décembre 2004 entre la Confédération suisse et l'Union européenne relatif à la participation de la Confédération suisse à l'opération militaire de gestion de crise menée par l'Union européenne en Bosnie et Herzégovine (opération ALTHEA) (avec appendice) |  | 2005-02-01 | 2005-02-01 ([RO 2006 629](https://fedlex.data.admin.ch/eli/oc/2006/90)) |
+| [0.510.41](0.510.41%20Protocole%20d%27Accord%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20de%20la%20d%C3%A9fense%2C%20de%20la%20protection%20de%20la%20population%E2%80%A6%20%282016%29.md) | Protocole d'Accord du 19 décembre 2016 entre le Département fédéral de la défense, de la protection de la population et des sports et l'Organisation pour la sécurité et la coopération en Europe (OSCE) concernant le détachement de personnel auprès du Secrétariat de l'OSCE à Vienne (avec annexe) |  | 2016-12-19 | 2016-12-19 ([RO 2017 549](https://fedlex.data.admin.ch/eli/oc/2017/97)) |
