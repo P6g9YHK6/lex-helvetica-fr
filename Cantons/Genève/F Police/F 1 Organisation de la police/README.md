@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2016-11-17 |
-| [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20de%20la%20police%20%28ROPol%29.md) | Règlement sur l’organisation de la police | ROPol | 2008-10-01 | 2016-11-17 |
+| [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20de%20la%20police%20%28ROPol%29.md) | Règlement sur l’organisation de la police | ROPol | 2008-10-01 | 2016-12-28 |
 | [F 1 05.07](F%201%2005.07%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20sur%20le%20personnel%20de%20la%20police%20%28RGPPol%29.md) | Règlement général sur le personnel de la police | RGPPol | 2016-05-01 | 2016-09-01 |
 | [F 1 05.08](F%201%2005.08%20R%C3%A8glement%20sur%20l%27organe%20de%20m%C3%A9diation%20de%20la%20police%20%28RM%C3%A9dPol%29.md) | Règlement sur l'organe de médiation de la police | RMédPol | 2016-05-01 | 2016-05-01 |
 | [F 1 05.12](F%201%2005.12%20R%C3%A8glement%20concernant%20l%E2%80%99interdiction%20d%E2%80%99%C3%A9tablir%20des%20copies%20autres%20que%20celles%20qui%20sont%20destin%C3%A9es%E2%80%A6%20%28RIC%29.md) | Règlement concernant l’interdiction d’établir des copies autres que celles qui sont destinées au service | RIC | 1997-11-13 | 2014-05-15 |
