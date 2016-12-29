@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -28,5 +28,6 @@
 | [670.97.6](670.97.6%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20sur%20les%20successions%20et%20donations%E2%80%A6%20%28ArSucc-VS%29.md) | Arrêté accordant la réciprocité en matière d'impôt sur les successions et donations au Canton du Valais | ArSucc-VS | 1978-09-08 | 1978-09-08 |
 | [670.97.7](670.97.7%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20sur%20les%20successions%20et%20donations%E2%80%A6%20%28ArSucc-ZH%29.md) | Arrêté accordant la réciprocité en matière d'impôt sur les successions et donations au Canton de Zurich | ArSucc-ZH | 1982-07-14 | 1982-07-14 |
 | [670.97.8](670.97.8%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20sur%20les%20successions%20et%20les%20donations%E2%80%A6%20%28ArSucc-FR%29.md) | Arrêté accordant la réciprocité en matière d'impôt sur les successions et les donations au Canton de Fribourg | ArSucc-FR | 1991-07-31 | 1991-07-31 |
+| [670.97.9](670.97.9%20Arr%C3%AAt%C3%A9%20accordant%20la%20r%C3%A9ciprocit%C3%A9%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20sur%20les%20successions%20et%20les%20donations%E2%80%A6%20%28ArSucc-JU%29.md) | Arrêté accordant la réciprocité en matière d'impôt sur les successions et les donations à la République et Canton du Jura | ArSucc-JU | 2016-12-30 | 2016-12-30 |
 | [670.98](670.98%20Concordat%20entre%20les%20cantons%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20sur%20l%27interdiction%20des%20arrangements%E2%80%A6%20%28C-CHIAF%29.md) | Concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux | C-CHIAF | 1960-01-07 | 1960-01-07 |
 | [670.99](670.99%20Accord%20de%20r%C3%A9ciprocit%C3%A9%20entre%20les%20Cantons%20du%20Tessin%20et%20de%20Vaud%20en%20mati%C3%A8re%20d%27exon%C3%A9ration%20d%27imp%C3%B4t%E2%80%A6.md) | Accord de réciprocité entre les Cantons du Tessin et de Vaud en matière d'exonération d'impôt sur les successions et donations |  | 2011-01-01 | 2011-01-01 |
