@@ -28,6 +28,6 @@
 | [642.400](642.400%20Ordonnance%20sur%20l%27imp%C3%B4t%20d%27apr%C3%A8s%20la%20d%C3%A9pense.md) | Ordonnance sur l'impôt d'après la dépense |  | 2016-01-01 | 2016-01-01 |
 | [642.500](642.500%20Ordonnance%20concernant%20la%20dation%20en%20paiement.md) | Ordonnance concernant la dation en paiement |  | 2016-01-01 | 2016-01-01 |
 | [643.1](643.1%20Loi%20sur%20les%20droits%20de%20mutations%20%28LDM%29.md) | Loi sur les droits de mutations | LDM | 1999-01-01 | 2013-01-01 |
-| [645.100](645.100%20R%C3%A8glement%20concernant%20les%20taxes%20cadastrales.md) | Règlement concernant les taxes cadastrales |  | 2006-01-01 | 2011-01-01 |
+| [645.100](645.100%20R%C3%A8glement%20concernant%20les%20taxes%20cadastrales.md) | Règlement concernant les taxes cadastrales |  | 2006-01-01 | 2017-01-01 |
 | [645.102](645.102%20R%C3%A8glement%20concernant%20les%20teneurs%20des%20registres%20d%27imp%C3%B4ts%20dans%20les%20communes.md) | Règlement concernant les teneurs des registres d'impôts dans les communes |  | 1996-05-01 | 2012-01-01 |
 | [645.104](645.104%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20registres%20d%27imp%C3%B4ts.md) | Arrêté fixant le tarif des émoluments en matière de registres d'impôts |  | 2002-01-01 | 2009-01-01 |
