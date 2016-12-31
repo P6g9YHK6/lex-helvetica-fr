@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2015-01-01"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er janvier 2015
+### 1er janvier 2017
 
 ### Objet et but
 
@@ -225,6 +225,8 @@ Le budget sert à la gestion annuelle des finances et des prestations de l'Etat 
 <sup>1</sup> Le budget suit le plan comptable du modèle comptable harmonisé pour les cantons et les communes (ci-après: MCH2). Il est présenté selon la classification institutionnelle ou la classification fonctionnelle.
 
 <sup>2</sup> Dans le rapport à l'appui du budget, l'exécutif présente un aperçu des diverses positions budgétaires qu'il a introduites, supprimées, séparées ou réunies depuis l'année précédente.
+
+#### Principes
 
 ##### Art. 21 <a id="art-21"></a>
 
@@ -509,13 +511,15 @@ Si un crédit d'engagement se révèle insuffisant et que l'exécutif n'est pas 
 
 #### Crédit budgétaire
 
-##### Art. 44 <a id="art-44"></a>
+##### Art. 44[^art_44-1] <a id="art-44"></a>
 
 <sup>1</sup> Le crédit budgétaire est l'autorisation d'engager des dépenses d'investissement ou des charges pour un but déterminé jusqu'à concurrence du plafond fixé.
 
-<sup>2</sup> Le crédit budgétaire peut être exprimé comme crédit individuel ou, pour les unités administratives gérées par mandat de prestations et enveloppe budgétaire, sous forme de solde (crédit global).
+<sup>2</sup> Le crédit budgétaire peut être exprimé par nature comptable, groupes de natures comptables ou, pour les unités administratives gérées par mandat de prestations et enveloppe budgétaire, sous forme de solde (crédit global).
 
 <sup>3</sup> Les crédits inutilisés expirent à la fin de l'exercice, sous réserve des exceptions prévues par la loi.
+
+[^art_44-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
 
 #### Crédit supplémentaire
 
@@ -527,23 +531,25 @@ Si un crédit d'engagement se révèle insuffisant et que l'exécutif n'est pas 
 
 #### Dépassement de crédit
 
-##### Art. 46 <a id="art-46"></a>
+##### Art. 46[^art_46-1] <a id="art-46"></a>
 
-<sup>1</sup> Les dépassements de crédits peuvent être autorisés par le Conseil d'Etat jusqu'à un montant de 700.000 francs par rubrique budgétaire.
+<sup>1</sup> Les dépassements de crédits peuvent être autorisés par le Conseil d'Etat jusqu'à un montant de 700’000 francs par crédit budgétaire.
 
 <sup>2</sup> Après consultation préalable de la commission des finances, des dépassements de crédits peuvent en outre être autorisés par le Conseil d'Etat pour des montants supérieurs à 700.000 francs lorsqu'ils sont intégralement compensés par:
 
 - a) des revenus ou des recettes afférents au même objet et dans le même exercice, ou, pour les unités administratives gérées par enveloppe budgétaire et mandat de prestations, par la dissolution de réserves existantes;
-- b) des diminutions de charges du même genre sous d'autres rubriques budgétaires;
+- b) des diminutions de charges du même genre sous d'autres crédits budgétaires;
 - c) des diminutions de dépenses dans le compte des investissements.
 
-<sup>3</sup> Les compensations réciproques entre rubriques budgétaires du compte de résultats et du compte des investissements ne sont pas autorisées.
+<sup>3</sup> Les compensations réciproques entre crédits budgétaires du compte de résultats et du compte des investissements ne sont pas autorisées.
 
 <sup>4</sup> Les dépassements de crédits pour les subventions redistribuées et les corrections de valeurs ne sont pas soumis à autorisation.
 
 <sup>5</sup> Le Conseil d'Etat expose au Grand Conseil les motifs du dépassement de crédit lors de l’approbation des comptes et demande décharge.
 
 <sup>6</sup> Le Conseil général règle les compétences de son exécutif en matière de dépassement de crédit.
+
+[^art_46-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
 
 #### Expiration et report de crédit
 
@@ -743,6 +749,8 @@ La présentation des comptes repose sur le principe du produit brut, de la compt
 
 La comptabilité est un enregistrement chronologique et systématique des transactions effectuées avec l’extérieur et des facturations internes.
 
+#### Principes
+
 ##### Art. 62 <a id="art-62"></a>
 
 La tenue de la comptabilité est régie par les principes de l’exhaustivité, de la véracité, de la ponctualité et de la traçabilité.
@@ -937,23 +945,27 @@ Le département cantonal ou le dicastère communal en charge des finances a nota
 
 ### Présentation et clôture des comptes selon l’ancien régime
 
-#### Art. 77 <a id="art-77"></a>
+#### Art. 77[^art_77-1] <a id="art-77"></a>
 
-<sup>1</sup> Les données des états financiers sont établies, présentées et évaluées selon les nouvelles dispositions et les normes du MCH2 au plus tard avec l'exercice 2017.
+<sup>1</sup> Les données des états financiers sont établies, présentées et évaluées selon les nouvelles dispositions et les normes du MCH2 au plus tard avec l'exercice 2018.
 
 <sup>2</sup> Dans l'intervalle sont appliquées les normes du MCH1, dans le respect du principe de continuité.
 
+[^art_77-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+
 ### Retraitement du bilan
 
-#### Art. 78 <a id="art-78"></a>
+#### Art. 78[^art_78-1] <a id="art-78"></a>
 
-<sup>1</sup> Un retraitement du patrimoine financier, du patrimoine administratif, des provisions et des comptes de régularisation est effectué selon les dispositions de la présente loi et les normes MCH2, au plus tard avec état au 1<sup>er</sup> janvier 2017.
+<sup>1</sup> Un retraitement du patrimoine financier, du patrimoine administratif, des provisions et des comptes de régularisation est effectué selon les dispositions de la présente loi et les normes MCH2, au plus tard avec état au 1<sup>er</sup> janvier 2018.
 
-<sup>2</sup> Les bénéfices de retraitement sont portés à la réserve liée au retraitement du patrimoine financier et à la réserve liée au retraitement du patrimoine administratif dans le capital propre. Ces réserves de retraitement peuvent notamment servir à compenser d’éventuelles réévaluations ultérieures de postes du patrimoine financier, des charges d’amortissement plus élevées découlant des réévaluations, et à alimenter une réserve de politique conjoncturelle.
+<sup>2</sup> Les bénéfices de retraitement sont portés à la réserve liée au retraitement du patrimoine financier et à la réserve liée au retraitement du patrimoine administratif dans le capital propre. Ces réserves de retraitement peuvent notamment servir à compenser d’éventuelles réévaluations ultérieures de postes du patrimoine financier, des charges d’amortissement plus élevées découlant des réévaluations, et à alimenter une réserve de politique conjoncturelle. Dans ce dernier cas, la limite de 5% mentionnée à l’article 50, alinéa 3, ne s’applique pas.
 
-<sup>3</sup> Un rapport d'information portant sur le bilan d’ouverture avec les retraitements effectués, est présenté au législatif durant l'exercice 2017.
+<sup>3</sup> Un rapport d'information portant sur le bilan d’ouverture avec les retraitements effectués, est présenté au législatif durant l'exercice 2018.
 
 <sup>4</sup> Le Conseil d'Etat règle les modalités d'application.
+
+[^art_78-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
 
 ### Amortissement du découvert d'une commune existant au moment de l’entrée en vigueur de la loi
 
@@ -971,17 +983,21 @@ Pour les exercices budgétaires 2016 à 2019 et en dérogation à l'article 30, 
 
 ### Établissement des comptes consolidés
 
-#### Art. 81 <a id="art-81"></a>
+#### Art. 81[^art_81-1] <a id="art-81"></a>
 
-<sup>1</sup> Les comptes des entités correspondant aux critères de l'article 57 font l’objet d’une consolidation au plus tard avec les comptes 2020.
+<sup>1</sup> Les comptes des entités correspondant aux critères de l'article 57 font l’objet d’une consolidation au plus tard avec les comptes 2021.
 
 <sup>2</sup> Dès l'entrée en vigueur de la présente loi et jusqu'à leur consolidation, les comptes des entités répondant aux critères de consolidation sont joints en annexe des comptes de la collectivité.
 
+[^art_81-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+
 ### Autres dispositions pouvant être différées
 
-#### Art. 82 <a id="art-82"></a>
+#### Art. 82[^art_82-1] <a id="art-82"></a>
 
-Le Conseil d'Etat, sur préavis de la commission des finances, peut reporter au plus tard au 1<sup>er</sup> janvier 2017 l'application d'autres dispositions, pour des questions techniques ou organisationnelles.
+Le Conseil d'Etat, sur préavis de la commission des finances, peut reporter au plus tard au 1<sup>er</sup> janvier 2018 l'application d'autres dispositions, pour des questions techniques ou organisationnelles.
+
+[^art_82-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
 
 ## Titre X Dispositions finales 
 

@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.550](152.550%20Loi%20sur%20la%20Caisse%20de%20pensions%20pour%20la%20fonction%20publique%20du%20canton%20de%20Neuch%C3%A2tel%20%28LCPFPub%29.md) | Loi sur la Caisse de pensions pour la fonction publique du canton de Neuchâtel | LCPFPub | 2009-01-01 | 2016-07-01 |
+| [152.550](152.550%20Loi%20sur%20la%20Caisse%20de%20pensions%20pour%20la%20fonction%20publique%20du%20canton%20de%20Neuch%C3%A2tel%20%28LCPFPub%29.md) | Loi sur la Caisse de pensions pour la fonction publique du canton de Neuchâtel | LCPFPub | 2009-01-01 | 2017-01-01 |
 | [152.551.002](152.551.002%20Arr%C3%AAt%C3%A9%20sur%20l%27encouragement%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20du%20logement%20au%20moyen%20des%20prestations%20de%20pr%C3%A9voyance%E2%80%A6%20%28AEPL%29.md) | Arrêté sur l'encouragement à la propriété du logement au moyen des prestations de prévoyance de la Caisse de pensions de l'Etat de Neuchâtel | AEPL | 1996-01-01 | 2013-08-01 |
 | [152.551.1](152.551.1%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20concernant%20la%20Caisse%20de%20pensions%20de%20l%27Etat%20de%20Neuch%C3%A2tel%20%28ALCP%29.md) | Arrêté d'exécution de la loi concernant la Caisse de pensions de l'Etat de Neuchâtel | ALCP | 2003-01-01 | 2006-05-24 |
 | [152.551.10](152.551.10%20Arr%C3%AAt%C3%A9%20fixant%20les%20conditions%20de%20pr%C3%A9voyance%20du%20r%C3%A9gime%20minimal%20LPP%20de%20la%20Caisse%20de%20pensions%20de%20l%27Etat%E2%80%A6.md) | Arrêté fixant les conditions de prévoyance du régime minimal LPP de la Caisse de pensions de l'Etat de Neuchâtel |  | 1991-01-01 | 2006-05-24 |
