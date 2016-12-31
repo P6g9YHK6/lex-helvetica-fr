@@ -4,7 +4,7 @@ nr: "K 1 07"
 title: "Loi sur l'Institution de maintien, d'aide et de soins à domicile"
 short: "LIMAD"
 link: "https://www.lexfind.ch/fe/de/tol/31584"
-version_date: "2014-09-01"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -32,7 +32,15 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 3 Missions <a id="art-3"></a>
 
-1 L'institution est chargée d'assurer des prestations d'aide, de soins et d'accompagnement socialfavorisant le maintien à domicile des personnes et permettant de préserver leur autonomie. Ces prestations sont fournies à domicile, dans les centres de maintien à domicile et leurs antennes, ainsi que dans les structures intermédiaires, en collaboration avec le médecin traitant, la famille et les proches. 2 L'institution participe activement aux programmes de prévention des maladies et des accidents et de promotion de la santé, notamment en matière d'information et d'éducation à la santé, coordonnés par le département chargé de la santé. 3 L'institution est également chargée d'évaluer les besoins et d'orienter les personnes au sein du réseau de soins conformément aux procédures définies par le Conseil d'Etat. 4 Dans le cadre de ses activités, elle coopère avec les autres partenaires du réseau de soins, publics ou privés, les communes et les milieux associatifs.
+1 L’institution est chargée d’assurer des prestations de soins à domicile dûment prescrites par un médecin. (3) 2 L’institution est également chargée d’assurer des actions ayant pour but de préserver l’autonomie à domicile lorsque l’état de santé ou de dépendance exige des soins et une aide pratique, à savoir notamment :
+
+- a) les prestations d’aide, comprenant notamment la suppléance parentale, l'alimentation, la sécurité à domicile et le maintien du lien social;
+- b) les prestations d’aide au ménage à domicile, qui incluent les tâches d’économie domestique, pour autant que les besoins requis aient fait l’objet d’une évaluation;
+- c) les prestations d'accompagnement, notamment social, des bénéficiaires, et un appui administratif;
+- d) les prestations et mesures de soutien et d’accompagnement aux proches aidants;
+- e) l’information du public et des bénéficiaires.(3)
+
+3 L'institution participe activement aux programmes de prévention des maladies et des accidents et de promotion de la santé, notamment en matière d'information et d'éducation à la santé, coordonnés par le département chargé de la santé.(3) 4 L'institution est également chargée d'évaluer les besoins et d'orienter les personnes au sein du réseau de soins conformément aux procédures définies par le Conseil d'Etat. (3) 5 Dans le cadre de ses activités, elle coopère avec les autres partenaires du réseau de soins, publics ou privés, les communes et les milieux associatifs. (3)
 
 ### Art. 4 Contrat de prestations <a id="art-4"></a>
 
@@ -176,11 +184,11 @@ L'institution tient une comptabilité, établit un budget et les comptes annuels
 
 ### Art. 26 Centres et antennes de maintien à domicile <a id="art-26"></a>
 
-1 L'institution organise la délivrance des prestations d'aide, de soins et d'accompagnement à domicile à partir de centres de maintien à domicile et leurs antennes. 2 La gestion financière, administrative et logistique des prestations est effectuée dans les centres. 3 Les centres et leurs antennes sont répartis dans des secteurs socio-sanitaires et situés à proximité des bénéficiaires. Les communes sont associées à leur planification géographique et mettent à disposition les locaux, moyennant l'octroi de subventions conformément à la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008. 4 Ces centres ont pour fonction :
+1 L'institution organise la délivrance des prestations d'aide, de soins et d'accompagnement à domicile à partir de centres de maintien à domicile et leurs antennes. 2 La gestion financière, administrative et logistique des prestations est effectuée dans les centres. 3 (3) 4 Ces centres ont pour fonction :
 
 - a) d'accueillir et d'informer le public et les bénéficiaires;
-- b) d'évaluer les besoins des personnes dont l'état de santé et/ou de dépendance exige des prestations à domicile;
-- c) d'exécuter les prestations à domicile ou en ambulatoire.
+- b) d'exécuter certaines prestations en ambulatoire;
+- c) d’organiser et de coordonner l’ensemble des prestations des antennes appartenant au secteur socio-sanitaire sous leur responsabilité. (3)
 
 ### Art. 27 Comités de gestion <a id="art-27"></a>
 
@@ -197,7 +205,11 @@ L'institution tient une comptabilité, établit un budget et les comptes annuels
 
 ### Art. 28 Structures intermédiaires <a id="art-28"></a>
 
-1 L'institution fournit des prestations de nature socio-hôtelière, médico-sociale, d'animation, de transport ou d'accompagnement dans des structures intermédiaires qu'elle gère. 2 Ces structures assurent un accueil jour-nuit ou un séjour de courte durée pour des personnes en perte d'autonomie partielle et/ou provisoire. 3 Les communes participent à la mise à disposition de locaux pour les foyers de jour et dans les immeubles avec encadrement, moyennant l'octroi de subventions, conformément à la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008. Les modalités de cette participation sont fixées par règlement du Conseil d'Etat, en accord avec les communes. 4 Les communes sont associées à la planification géographique de ces structures. 5 L'institution est tenue de collaborer avec les structures intermédiaires qui le demandent et quine relèvent pas de sa responsabilité de gestion, par le biais d'accords de collaboration.
+1 L'institution fournit des prestations de nature socio-hôtelière, médico-sociale, d'animation, de transport ou d'accompagnement dans des structures intermédiaires qu'elle gère. 2 Ces structures assurent un accueil jour-nuit ou un séjour de courte durée pour des personnes en perte d'autonomie partielle et/ou provisoire. 3 L'institution est tenue de collaborer avec les structures intermédiaires qui le demandent et quine relèvent pas de sa responsabilité de gestion, par le biais d'accords de collaboration.(3)
+
+### Art. 28A(3) Locaux et financement <a id="art-28a"></a>
+
+1 Les locaux sont situés à proximité des bénéficiaires. 2 Ils font l’objet d’une planification géographique à laquelle les communes sont associées. 3 Le financement des locaux est à la charge exclusive du canton. 4 Conformément à l’article 5 de la loi sur la répartition des tâches entre les communes et le canton (1 er train), du 18 mars 2016, l’institution est titulaire des baux à loyer ou des droits réels ou personnels sur les locaux nécessaires à l’exercice des tâches qui lui sont attribuées.
 
 ### Art. 29 Accès aux soins et orientation <a id="art-29"></a>
 
@@ -269,3 +281,6 @@ Modifications et commentaire :
 |---|---|---|
 | 1. n. : 32/3;n.t. :18/2k, 32/2 | 04.10.2013 | 01.01.2014 |
 | 2. n.t. : rectification selon 7C/1, B 2 05 (23) | 01.09.2014 | 01.09.2014 |
+| 3. n. : (d. : 3/2-4 >> 3/3-5) 3/2, 28A; | 18.03.2016 | 01.01.2017 |
+
+n.t. : 3/1, 26/4; a. : 26/3, 28/3, 28/4 (d. : 28/5 >> 28/3)

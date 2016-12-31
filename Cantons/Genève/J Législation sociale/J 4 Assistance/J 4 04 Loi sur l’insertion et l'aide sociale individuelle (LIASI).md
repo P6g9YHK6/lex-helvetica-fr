@@ -4,7 +4,7 @@ nr: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 short: "LIASI"
 link: "https://www.lexfind.ch/fe/de/tol/31759"
-version_date: "2015-12-19"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2007-06-19"
 source_format: "pdf"
@@ -46,7 +46,7 @@ Les prestations de l'aide sociale individuelle sont les suivantes :
 
 ### Art. 4 Collaboration interinstitutionnelle <a id="art-4"></a>
 
-1 L'Hospice général collabore avec d’autres organismes publics et privés pour atteindre les buts de la présente loi. 2 A cet effet, il établit des conventions de collaboration avec les différents services publics concernés, lesquelles règlent notamment la clarification des compétences et la coordination entre services, dans le cadre des dispositions légales et réglementaires. 3 L'Hospice général peut établir un contrat de prestations avec des organismes privés, dans le cadre des dispositions légales et réglementaires. 4 Les communes mettent à disposition les locaux nécessaires à l'Hospice général pour les activités d'aide sociale, moyennant l'octroi de subventions tenant compte de leur capacité financière.(1)
+1 L'Hospice général collabore avec d’autres organismes publics et privés pour atteindre les buts de la présente loi. 2 A cet effet, il établit des conventions de collaboration avec les différents services publics concernés, lesquelles règlent notamment la clarification des compétences et la coordination entre services, dans le cadre des dispositions légales et réglementaires. 3 L'Hospice général peut établir un contrat de prestations avec des organismes privés, dans le cadre des dispositions légales et réglementaires.
 
 ## Titre II Prestations
 
@@ -174,10 +174,21 @@ Le bénéficiaire de prestations d'aide financière est tenu de participer activ
 
 - a) le forfait pour l'entretien fixé par règlement du Conseil d'Etat;
 - b) le loyer ainsi que les charges ou, si le demandeur est propriétaire de sa demeure permanente, les intérêts hypothécaires, dans les limites fixées par règlement du Conseil d'Etat;
-- c) la prime d'assurance-maladie obligatoire des soins, mais au maximum le montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, sous réserve des exceptions temporaires prévues par règlement du Conseil d'Etat pour les nouvelles personnes présentant une demande d'aide sociale et dont la prime d'assurance-maladie obligatoire dépasse la prime moyenne cantonale;
+- c) la prime d’assurance-maladie obligatoire des soins, prise en charge selon les modalités définies aux articles 21A et 21B; (12)
 - d) les prestations circonstancielles destinées à prendre en charge d'autres frais, définies par règlement du Conseil d'Etat.
 
 3 Le Conseil d'Etat définit par règlement les suppléments d'intégration pris en compte, en dérogation à l'article 25, alinéa 1, lettre a, dans le calcul du droit aux prestations d'aide financière. Il en fixe les montants et les conditions d'octroi.(4) 4 Le Conseil d’Etat peut indexer les prestations d’aide financière selon l'évolution des barèmes intercantonaux. (4)
+
+##### Art. 21A(12) Modalités relatives à la prise en charge de la prime d’assurance-maladie obligatoire des soins des adultes et des jeunes adultes âgés entre 18 et 25 ans révolus <a id="art-21a"></a>
+
+1 Pour les adultes et les jeunes adultes âgés entre 18 et 25 ans révolus, la prime d’assurance-maladie obligatoire des soins est prise en charge à concurrence de la prime cantonale de référence. 2 La prime cantonale de référence, fixée chaque année par arrêté du Conseil d’Etat, se fonde sur les primes les plus économiques proposées par une sélection d’assureurs pratiquant dans le canton. Les modalités de calcul de cette prime sont précisées par règlement. 3 La prime cantonale de référence est inférieure à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur. 4 Le Conseil d’Etat définit par règlement :
+
+- a) les situations des personnes, dont notamment celles qui ont des frais de maladie élevés, qui permettent, en dérogation à l’alinéa 1, une prise en charge de la prime d’assurance-maladie obligatoire des soins, avec une franchise minimale, à concurrence de la prime moyenne cantonale définie par le Département fédéral de l’intérieur;
+- b) les exceptions temporaires pour les nouvelles personnes présentant une demande d’aide sociale et dont la prime d’assurance-maladie obligatoire des soins dépasse la prime cantonale de référence au sens de l’alinéa 1, respectivement la prime moyenne cantonale mentionnée à la lettre a.
+
+##### Art. 21B(12) Modalités relatives à la prise en charge de la prime d’assurance-maladie obligatoire des soins des assurés âgés de moins de 18 ans révolus <a id="art-21b"></a>
+
+1 Pour les assurés âgés de moins de 18 ans révolus, la prime d’assurance-maladie obligatoire des soins est prise en charge à concurrence de la prime moyenne cantonale fixée par le Département fédéral de l’intérieur. 2 Sont réservées les exceptions temporaires prévues par règlement du Conseil d’Etat pour les nouvelles personnes présentant une demande d’aide sociale et dont la prime d’assurance-maladie obligatoire des soins dépasse la prime moyenne cantonale.
 
 ##### Art. 22(9) Revenus pris en compte <a id="art-22"></a>
 
@@ -454,7 +465,14 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 6 Les prestations des personnes visées par l'article 60, alinéas 3 à 5, de la présente loi sont calculées en application des articles 3 à 8 de l'ancienne loi. (6) 7 Pour le surplus, les dispositions de la présente loi s'appliquent aux personnes visées par l'article 60, alinéas 3 à 5, à l'exception des dispositions qui induiraient un cumul de prestations et qui sont définies par règlement du Conseil d'Etat.(6) 8 En cas d'interruption du droit aux prestations calculées en application de l'alinéa 6, pour une durée supérieure à 6 mois, toute nouvelle demande de prestations d'aide financière est traitée en application des dispositions figurant aux titres I à III de la présente loi.(6) Obligation de rembourser 9 Les articles 36 à 38 et 42 de la présente loi s'appliquent aux prestations d'aide sociale versées en application de l'ancienne loi, dans la mesure où elles auraient donné lieu à restitution selon cette loi et si l’action en restitution n'est pas prescrite au moment de l'abrogation de ladite loi.(6) 10 Les prestations accordées à un propriétaire d'immeuble garanties par une hypothèque légale en application des articles 8 et 25 de l'ancienne loi sont remboursables en cas de décès du bénéficiaire ou en cas d'aliénation de l'immeuble.(6) Hypothèques légales 11 Les hypothèques légales constituées en application des articles 8 et 25 de l'ancienne loi sont maintenues et garantissent la créance de l'Hospice général pour les prestations accordées sur la base de ladite loi.(6) Principe et calcul des prestations d’aide financière 12 Dans le règlement d’application, le Conseil d’Etat aligne les montants maximaux prévus sur ceux figurant, au moment de l’adoption de la présente loi, dans l’ancienne loi, ou son règlement d’application, pour :
 
 - a) le loyer et les charges ou, si le demandeur est propriétaire de sa demeure permanente, les intérêts hypothécaires;
-- b) la franchise mensuelle déduite sur le revenu d’une activité lucrative. (6)
+- b) la franchise mensuelle déduite sur le revenu d’une activité lucrative. (6) Modifications du 17 décembre 2015 Application progressive de la prime cantonale de référence
+
+13 L’application de la prime cantonale de référence intervient de manière progressive :
+
+- a) pendant un délai de 2 ans dès l’entrée en vigueur des modifications du 17 décembre 2015, les bénéficiaires de prestations d’aide sociale sont incités à choisir un contrat d’assurance-maladie obligatoire des soins permettant la prise en charge de leur prime en application des modalités définies par les nouvelles dispositions. Pendant ce délai, la prise en charge de la prime d’assurance-maladie obligatoire des soins selon l’ancien droit reste possible;
+- b) dès la troisième année suivant l’entrée en vigueur des modifications du 17 décembre 2015, la prime d’assurance-maladie obligatoire des soins est prise en charge exclusivement en application du nouveau droit.(12) Exception à l’application de la prime cantonale de référence pour les bénéficiaires qui perdraient leur droit à l’aide sociale
+
+14 Pour les personnes qui sont au bénéfice de l’aide sociale au moment de l’entrée en vigueur des modifications du 17 décembre 2015 et qui perdraient leur droit à ces prestations en raison de la prise en compte de la prime cantonale de référence, les besoins de base au sens de l’article 21, alinéa 2, continuent à être calculés selon l’ancien droit, soit avec la prise en compte de la prime d’assurance-maladie obligatoire des soins, à concurrence de la prime moyenne cantonale fixée par le Département fédéral de l’intérieur, et cela aussi longtemps qu’elles remplissent les autres conditions pour être bénéficiaires de prestations d’aide sociale.(12)
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -485,3 +503,7 @@ Modifications :
 10\. n.t. : 4°cons. 23.01.2015 21.03.2015
 
 11\. n.t. : 42A/2 18.09.2015 19.12.2015
+
+12\. n. : 21A, 21B, 60/13, 60/14; n.t. : 21/2c 17.12.2015 01.01.2017
+
+13\. a. : 4/4 18.03.2016 01.01.2017

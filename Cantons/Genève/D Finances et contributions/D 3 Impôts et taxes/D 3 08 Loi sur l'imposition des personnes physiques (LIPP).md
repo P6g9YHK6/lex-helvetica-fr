@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -687,35 +687,30 @@ Impôts pour les périodes fiscales antérieures à 2010 1 La présente loi s’
 
 3 Les rendements des assurances de capitaux susceptibles de rachat acquittées au moyen d'une prime unique, au sens de l’article 22, alinéa 1, lettre a, et conclues avant le 1 er janvier 1999 demeurent exonérés de l'impôt sur le revenu. Adaptation au renchérissement des barèmes et des montants 4 Pour l’indexation des barèmes et l'adaptation des montants telles que prévues à l'article 67, alinéas 1 et 2, l'indice de renchérissement pour l'année de référence est celui pour l'année 2009, soit 102,9 (base décembre 2005 = 100). Cette valeur correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre 2007 à août 2008. 5 La première adaptation des montants suivant l'entrée en vigueur de la présente loi a lieu pour la période fiscale 2013. Modification du 15 mai 2011 6 La déduction prévue à l’article 37, alinéa 2, est autorisée à compter de la période fiscale 2011. (2) Modification du 29 août 2013 7 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 36A a lieu pour la période fiscale 2017. L’indice de renchérissement pour l’année de référence est celui pour l’année 2014.(4) Modification du 29 août 2013 8 La première adaptation, selon l’article 67, alinéa 2, du montant prévu à l’article 27, lettre m, a lieu pour la période fiscale 2017. L’indice de référence est celui pour l’année de l’entrée en vigueur du nouveau droit.(5) Modification du 18 septembre 2015 9 L'adaptation au renchérissement, selon l'article 67, alinéa 2, des montants prévus à l'article 29, alinéa 2, est effectuée conformément aux alinéas 4 et 5 du présent article. (8) 10 La première adaptation au renchérissement, selon l'article 67, alinéa 2, du montant prévu à l'article 36B a lieu pour la période fiscale 2017. L'indice de renchérissement pour l'année de référence est celui pour l'année 2016.(8) Modification du 15 octobre 2015 11 Pour les personnes physiques qui sont imposées d’après la dépense le 1 er janvier 2016, l’ancienne teneur de l’article 14 est encore applicable jusqu’à l’année fiscale 2020. (9) 12 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 14, alinéa 3, lettre a, a lieu pour la période fiscale 2017. L’indice de renchérissement pour l’année de référence est celui pour l’année 2016.(9) Modification du 17 décembre 2015 13 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 29, alinéa 1, lettre a, a lieu pour la période fiscale 2017. L’indice de renchérissement pour l’année de référence est celui pour l’année 2016.(10)
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur
 
-27.09.2009 01.01.2010
+### D 3 08 L sur limposition des personnes physiques 27.09.2009 01.01.2010
 
-### Lsur l’imposition des personnes physiques
+### Modifications et commentaires :
 
-Modifications et commentaires :
+### a. ad 19A, 21, 22/3, 44A, 49/3, 60 : (autre date dentrée en vigueur) 27.09.2009 01.01.2011
 
-| a. ad 19A, 21, 22/3, 44A, 49/3, 60 : (autre date d’entrée en vigueur) | 27.09.2009 | 01.01.2011 |
-|---|---|---|
-| 1. n.t. : 34/d | 07.03.2010 | 05.08.2010 |
-| 2. n. : 37/2, 72/6 | 15.05.2011 | 30.08.2011 |
-| 3. n.t. : 38/e | 15.05.2011 | 30.08.2011 |
-| 4. n. : 27/l, 36A, 72/7; | 29.08.2013 | 01.01.2014 |
+#### 1. n.t. : 34/d 07.03.2010 05.08.2010
 
-n.t. : 26/e, 32/b, 37/1, 67/2
+#### 2. n. : 37/2, 72/6 15.05.2011 30.08.2011
 
-| 5. n. : 27/m, 72/8; n.t. : 27/g, 67/2 | 29.08.2013 | 01.01.2014 |
-|---|---|---|
-| 6. n. : 18A, 18B, 18C, 18D, 49A; | 20.09.2013 | 01.01.2014 |
+#### 3. n.t. : 38/e 15.05.2011 30.08.2011
 
-n.t. : 3/2b, 18 (note), 18/1
+#### 4. n. : 27/l, 36A, 72/7; 29.08.2013 01.01.2014 n.t. : 26/e, 32/b, 37/1, 67/2
 
-| 7. n.t. : 35 | 19.09.2014 | 01.01.2013 |
-|---|---|---|
-| 8. n. : (d. : 18/2 >> 18/3) 18/2, 30/k, 36B, 72/9, 72/10; | 18.09.2015 | 01.01.2016 |
+#### 5. n. : 27/m, 72/8; n.t. : 27/g, 67/2 29.08.2013 01.01.2014
 
-n.t. : 29, 32/b, 37/1, 67/2; a. : 38/b
+#### 6. n. : 18A, 18B, 18C, 18D, 49A; 20.09.2013 01.01.2014 n.t. : 3/2b, 18 (note), 18/1
 
-| 9. n. : 72/11, 72/12; n.t. : 14, 67/2 | 15.10.2015 | 01.01.2016 |
-|---|---|---|
-| 10. n. : 72/13; n.t. : 29/1a, 67/2 | 17.12.2015 | 01.01.2016 |
+#### 7. n.t. : 35 19.09.2014 01.01.2013
+
+#### 8. n. : (d. : 18/2 >> 18/3) 18/2, 30/k, 36B, 72/9, 72/10; 18.09.2015 01.01.2016 n.t. : 29, 32/b, 37/1, 67/2; a. : 38/b
+
+#### 9. n. : 72/11, 72/12; n.t. : 14, 67/2 15.10.2015 01.01.2016
+
+#### 10. n. : 72/13; n.t. : 29/1a, 67/2 17.12.2015 01.01.2017 Entrée en vigueur de la loi 11685 le 1er janvier 2017 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/13/2017 du 03.08.2017, confirmé par Arrêt TF 2C_735/2017, du 06.02.2018)
