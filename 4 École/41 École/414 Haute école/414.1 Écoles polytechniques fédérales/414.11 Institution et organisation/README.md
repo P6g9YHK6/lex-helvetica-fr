@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,6 +16,5 @@
 | [414.110.21](414.110.21%20R%C3%A8glement%20de%20la%20Commission%20de%20recours%20interne%20des%20EPF.md) | Règlement du 18 septembre 2003 de la Commission de recours interne des EPF |  | 2004-01-01 | 2011-08-15 ([RO 2011 3563](https://fedlex.data.admin.ch/eli/oc/2011/490)) |
 | [414.110.3](414.110.3%20Ordonnance%20sur%20le%20domaine%20des%20%C3%A9coles%20polytechniques%20f%C3%A9d%C3%A9rales%20%28Ordonnance%20sur%20le%20domaine%20des%20EPF%29.md) | Ordonnance du 19 novembre 2003 sur le domaine des écoles polytechniques fédérales (Ordonnance sur le domaine des EPF) |  | 2004-01-01 | 2015-01-01 ([RO 2014 4579](https://fedlex.data.admin.ch/eli/oc/2014/770)) |
 | [414.110.37](414.110.37%20Ordonnance%20du%20Conseil%20des%20EPF%20sur%20les%20%C3%A9coles%20polytechniques%20f%C3%A9d%C3%A9rales%E2%80%A6%20%28Ordonnance%20sur%20l%27EPFZ%20et%20l%27EPFL%29.md) | Ordonnance du Conseil des EPF du 13 novembre 2003 sur les écoles polytechniques fédérales de Zurich et de Lausanne (Ordonnance sur l'EPFZ et l'EPFL) |  | 2004-01-01 | 2009-05-01 ([RO 2009 1145](https://fedlex.data.admin.ch/eli/oc/2009/186)) |
-| [414.110.372.1](414.110.372.1%20Ordonnance%20sur%20l%27organisation%20de%20l%27Ecole%20polytechnique%E2%80%A6%20%28Ordonnance%20sur%20l%27organisation%20de%20l%27EPFL%29.md) | Ordonnance du 1<sup>er</sup> mars 2004 sur l'organisation de l'Ecole polytechnique fédérale de Lausanne (Ordonnance sur l'organisation de l'EPFL) |  | 2004-10-01 | 2004-10-01 ([RO 2005 4723](https://fedlex.data.admin.ch/eli/oc/2005/624)) |
 | [414.110.373.1](414.110.373.1%20Ordonnance%20concernant%20l%27habilitation%20%C3%A0%20l%27%C3%89cole%20polytechnique%20f%C3%A9d%C3%A9rale%20de%20Zurich%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 2 juin 2004 concernant l'habilitation à l'École polytechnique fédérale de Zurich (Ordonnance d'habilitation à l'EPF de Zurich) |  | 2004-07-01 | 2008-08-01 ([RO 2008 4503](https://fedlex.data.admin.ch/eli/oc/2008/632)) |
 | [414.110.422.3](414.110.422.3%20Ordonnance%20concernant%20l%27admission%20%C3%A0%20l%27%C3%89cole%20polytechnique%20f%C3%A9d%C3%A9rale%20de%20Lausanne.md) | Ordonnance du 8 mai 1995 concernant l'admission à l'École polytechnique fédérale de Lausanne |  | 1995-10-01 | 2015-12-01 ([RO 2015 4115](https://fedlex.data.admin.ch/eli/oc/2015/691)) |
