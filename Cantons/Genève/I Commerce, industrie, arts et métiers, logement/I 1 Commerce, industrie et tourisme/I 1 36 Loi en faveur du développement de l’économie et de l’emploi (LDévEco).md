@@ -4,7 +4,7 @@ nr: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 short: "LDévEco"
 link: "https://www.lexfind.ch/fe/de/tol/31223"
-version_date: "2014-05-15"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2005-03-01"
 source_format: "pdf"
@@ -79,7 +79,7 @@ Missions 1 Un conseil stratégique de la promotion économique (ci-après : cons
 - b) 4 représentants issus de l’université de Genève, de la Ville de Genève, des autres communes genevoises et de la Genève internationale;
 - c) 7 experts concernés par la problématique du développement économique dont des spécialistes dans les domaines du développement durable et de la recherche.
 
-3 Le directeur du service de la promotion économique (6) et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d’autres personnes en fonction des objets qu’il aborde.(8) Périodicité 4 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département de la sécurité et de l’économie (10) ou du suppléant qu’il désigne. 5 membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.(8)
+3 Le directeur de la direction générale du développement économique, de la recherche et de l’innovation (11) et les représentants des divers départements intéressés assistent aux séances avec voix consultative. Le conseil peut en sus se faire assister d’autres personnes en fonction des objets qu’il aborde.(8) Périodicité 4 Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département de la sécurité et de l’économie (10) ou du suppléant qu’il désigne. 5 membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.(8)
 
 ### Art. 7 Information <a id="art-7"></a>
 
@@ -160,3 +160,4 @@ n.t. : 4/2, 5, 7/1c; a. : 4/3 (d. : 4/4-5 >> 4/3-4), chap. III, 8
 | 9. n.t. : 5/1 | 29.06.2012 | 01.01.2013 |
 |---|---|---|
 | 10. n.t. : rectification selon 7C/1, B 2 05 (6/4) | 15.05.2014 | 15.05.2014 |
+| 11. n.t. : rectification selon 7C/1, B 2 05 (6/3) | 01.01.2017 | 01.01.2017 |

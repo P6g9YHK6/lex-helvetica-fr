@@ -4,7 +4,7 @@ nr: "K 1 06"
 title: "Loi sur le réseau de soins et le maintien à domicile"
 short: "LSDom"
 link: "https://www.lexfind.ch/fe/de/tol/31845"
-version_date: "2012-01-01"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2010-02-01"
 source_format: "pdf"
@@ -34,9 +34,9 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi sur la santé
 
 Par maintien à domicile on entend toutes les prestations médicales et/ou sociales, d'aide, de soins et d'accompagnement, qui s'adressent à des personnes dont l'état de santé et/ou de dépendance ne nécessite pas un placement de longue durée ou une hospitalisation.
 
-### Art. 4 Rôle de l'Etat et des communes <a id="art-4"></a>
+### Art. 4(4) Rôle de l'Etat et des communes <a id="art-4"></a>
 
-1 L'Etat assure la mise en œuvre de la présente loi, en coordination avec les communes. 2 Il les associe à la planification des locaux qu'elles seront chargées de mettre à la disposition de l'aide à domicile moyennant l'octroi de subventions tenant compte de leur capacité financière. 3 Les communes favorisent le maintien à domicile par toute mesure utile adoptée en concertation avec l'Etat. 4 En fonction des besoins, elles développent des actions visant à renforcer les réseaux familiaux et associatifs.
+1 Conformément à l'article 4, alinéa 1, de la loi sur la répartition des tâches entre les communes et le canton (1 er train), du 18 mars 2016, la politique de maintien à domicile est une tâche conjointe des communes et du canton. 2 Les communes sont exclusivement compétentes pour les tâches de proximité, telles que définies à l'article 4, alinéa 2, de la loi sur la répartition des tâches entre les communes et le canton (1er train), du 18 mars 2016. 3 Le canton est exclusivement compétent pour les tâches définies à l'article 4, alinéas 4 à 8, de la loi sur la répartition des tâches entre les communes et le canton (1 er train), du 18 mars 2016.
 
 ## Titre II Réseau de soins
 
@@ -142,12 +142,14 @@ Les organisations d'aide et de soins à domicile sont des institutions de santé
 
 1 Les organisations d'aide et de soins à domicile dispensent les prestations suivantes :
 
-- a) les mesures diagnostiques et thérapeutiques décidées par le médecin traitant;
-- b) les soins effectués sur prescription médicale, d'ordre curatif, palliatif, d'éducation à la santé et de prévention des maladies et accidents;
-- c) l'aide, qui inclut les tâches d'économie domestique, la suppléance parentale, l'alimentation, la sécurité à domicile et le maintien du lien social;
-- d) l'accompagnement, notamment social, des bénéficiaires, et un appui administratif.
+- a) les prestations prévues à l’article 7 de l’ordonnance du DFI sur les prestations dans l’assurance obligatoire des soins en cas de maladie, du 29 septembre 1995 (ci-après : l’ordonnance fédérale), à savoir : 1° l’évaluation, les conseils et la coordination, 2° les examens et les traitements, 3° les soins de base;
+- b) les prestations d’ergothérapie prévues à l’article 6 de l’ordonnance fédérale;
+- c) les prestations d’aide, comprenant notamment la suppléance parentale, l'alimentation, la sécurité à domicile et le maintien du lien social;
+- d) les prestations d’aide au ménage, incluant notamment les tâches d’économie domestique, pour autant que les besoins requis aient fait l’objet d’une évaluation;
+- e) les prestations d'accompagnement, notamment social, des bénéficiaires, et un appui administratif;
+- f) les prestations et mesures de soutien et d'accompagnement aux proches aidants. (4)
 
-2 Le Conseil d'Etat fixe par règlement la liste des prestations d’aide fournies par les organisations d’aide et de soins à domicile.
+2 Le Conseil d'Etat fixe par règlement la liste des prestations d’aide fournies par les organisations d’aide et de soins à domicile. 3 Conformément à l’article 4, alinéa 3, de la loi sur la répartition des tâches entre les communes et le canton (1 er train), du 18 mars 2016, les organisations d’aide et de soins à domicile peuvent en outre dispenser des tâches de proximité relevant de la compétence exclusive des communes sur délégation de ces dernières.(4)
 
 ### Chapitre III Structures intermédiaires
 
@@ -230,3 +232,4 @@ n.t. : 22 phr. 1, 22/c, 22/d, 22/g, 23
 
 | 3. n.t. : 12/2, 16/c | 18.03.2011 | 01.01.2012 |
 |---|---|---|
+| 4. n. : 18/3; n.t. : 4, 18/1 | 18.03.2016 | 01.01.2017 |
