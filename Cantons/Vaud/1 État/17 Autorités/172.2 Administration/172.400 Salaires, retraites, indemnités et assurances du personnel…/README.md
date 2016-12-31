@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,5 +13,4 @@
 | [172.43](172.43%20LOI%20sur%20la%20Caisse%20de%20pensions%20de%20l%27Etat%20de%20Vaud%20%28LCP%29.md) | LOI sur la Caisse de pensions de l'Etat de Vaud | LCP | 2006-01-01 | 2014-01-01 |
 | [172.43.1](172.43.1%20ARR%C3%8AT%C3%89%20sur%20le%20traitement%20cotisant%20%C3%A0%20la%20Caisse%20de%20pensions%20de%20l%27Etat%20de%20Vaud%20%28At-CP%29.md) | ARRÊTÉ sur le traitement cotisant à la Caisse de pensions de l'Etat de Vaud | At-CP | 1985-04-24 | 2016-09-01 |
 | [172.432](172.432%20D%C3%89CRET%20accordant%20au%20Conseil%20d%27Etat%20un%20cr%C3%A9dit%20de%20CHF%201%27440%27000%27000.-%20pour%20diverses%20mesures%E2%80%A6%20%28DRecap.%20CP%29.md) | DÉCRET accordant au Conseil d'Etat un crédit de CHF 1'440'000'000.- pour diverses mesures permettant la recapitalisation de la Caisse de pensions de l'Etat de Vaud et fixant le montant annuel disponible pour la prise en charge du coût de la rente-pont AVS | DRecap. CP | 2014-01-01 | 2014-01-01 |
-| [172.435](172.435%20D%C3%89CRET%20autorisant%20les%20collaborateurs%20n%C3%A9s%20avant%20le%201er%20mai%201951%2C%20repris%20dans%20le%20cadre%E2%80%A6%20%28DEtaComCP%29.md) | DÉCRET autorisant les collaborateurs nés avant le 1er mai 1951, repris dans le cadre de l'opération EtaCom, de rester affiliés auprès de la Caisse de pensions de leur ancien employeur | DEtaComCP | 2005-05-01 | 2005-05-01 |
-| [172.45](172.45%20LOI%20sur%20la%20pr%C3%A9voyance%20professionnelle%20de%20certaines%20cat%C3%A9gories%20de%20personnel%20%28LLPP%29.md) | LOI sur la prévoyance professionnelle de certaines catégories de personnel | LLPP | 2006-01-01 | 2016-01-01 |
+| [172.45](172.45%20LOI%20sur%20la%20pr%C3%A9voyance%20professionnelle%20de%20certaines%20cat%C3%A9gories%20de%20personnel%20%28LLPP%29.md) | LOI sur la prévoyance professionnelle de certaines catégories de personnel | LLPP | 2006-01-01 | 2017-01-01 |
