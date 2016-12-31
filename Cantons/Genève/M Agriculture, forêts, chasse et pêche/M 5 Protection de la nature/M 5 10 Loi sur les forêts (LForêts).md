@@ -4,7 +4,7 @@ nr: "M 5 10"
 title: "Loi sur les forêts"
 short: "LForêts"
 link: "https://www.lexfind.ch/fe/de/tol/31258"
-version_date: "2015-03-21"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -79,16 +79,12 @@ La politique forestière genevoise repose sur les principes suivants :
 
 - a) à déterminer si un bien-fonds doit être considéré comme forêt;
 - b) à dresser le cadastre des forêts;
-- c) à permettre à l'autorité compétente de délimiter la zone des bois et forêts.
+- c) à permettre à l'autorité compétente de délimiter la zone des bois et forêts;
+- d) à délimiter les forêts lors de l'édiction et de la révision des plans d'affectation au sens de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979 : 1° là où des zones â bâtir confinent ou confineront à la forêt, 2° là où, en dehors des zones à bâtir, le canton veut empêcher une croissance de la surface forestière. (15)
 
-3 Outre les cas prévus par la législation fédérale qui sont à la charge du canton, l'inspecteur peut ordonner une procédure de constatation de la nature forestière, aux frais des propriétaires, notamment dans les cas suivants :
+3 Les nouveaux peuplements à l'extérieur des limites de forêts visées à l'alinéa 2, lettres c et d, ne sont pas considérés comme forêt. (15) 4 Un réexamen des limites de forêts est toutefois réservé lors de la révision de plans d'affectation si les conditions effectives se sont sensiblement modifiées. (15) 5 Outre les cas prévus par les alinéas 1 et 2 qui sont à la charge du canton, l'inspecteur peut ordonner une procédure de constatation de la nature forestière, aux frais des propriétaires, lorsque la conservation de la forêt l'exige, en cas de situation illicite.(15) 6 Lors d'une demande de défrichement, la constatation de la nature forestière relève de la compétence de l'autorité habilitée à se prononcer sur le défrichement. (15) 7 Lorsque la constatation de la nature forestière est liée à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril 1988, s'applique.(15)
 
-- a) requête en autorisation de construire à proximité d'une lisière qui n'a pas encore été délimitée;
-- b) lorsque la conservation de la forêt l'exige.
-
-4 Lors d'une demande de défrichement, la constatation de la nature forestière relève de la compétence de l'autorité habilitée à se prononcer sur le défrichement. 5 Lorsque la constatation de la nature forestière est liée à une demande d'autorisation de construire, l'article 3A de la loi sur les constructions et les installations diverses, du 14 avril 1988, s'applique.(12)
-
-#### Art. 5 Procédure de délimitation des forêts par rapport à la zone à bâtir <a id="art-5"></a>
+#### Art. 5 Limites statiques des forêts(15) <a id="art-5"></a>
 
 A la suite de la constatation de la nature forestière de terrains, la modification nécessaire des limites de zones suit la procédure prévue aux articles 15 et suivants de la loi d'application de la loi fédérale sur l'aménagement du territoire.
 
@@ -108,17 +104,17 @@ A la suite de la constatation de la nature forestière de terrains, la modificat
 
 #### Art. 9 Taxe de compensation <a id="art-9"></a>
 
-1 A titre exceptionnel, en l'absence de compensation en nature de même valeur, le département fixe le montant de la taxe. Celle-ci doit correspondre à la somme exigible pour les compensations prévues à l'article 8.
+1 A titre exceptionnel, en l'absence de compensation en nature de même valeur, le département fixe le montant de la taxe. Celle-ci doit correspondre à la somme exigible pour les compensations prévues à l'article 8. 2 Ce montant est versé au fonds forestier cantonal.
 
 #### Art. 10 Compensation de la plus-value <a id="art-10"></a>
 
-1 Lorsque des avantages financiers égaux ou supérieurs à 10 fois la valeur du sol forestier résultent de l'autorisation de défricher, le département perçoit une compensation financière fixée à 80% de la plus-value.
+1 Lorsque des avantages financiers égaux ou supérieurs à 10 fois la valeur du sol forestier résultent de l'autorisation de défricher, le département perçoit une compensation financière fixée à 80% de la plus-value. 2 Ce montant est versé au fonds forestier cantonal.
 
 ### Section 3 Constructions
 
 #### Art. 11 Constructions à proximité de la forêt <a id="art-11"></a>
 
-1 L'implantation de constructions à moins de 30 mètres de la lisière de la forêt, telle que constatée au sens de l'article 4 de la présente loi, est interdite. 2 Le département de l’aménagement, du logement et de l’énergie (13) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique, accorder des dérogations pour :(1) a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
+1 L’implantation de constructions à moins de 20 mètres de la lisière de la forêt, telle que constatée au sens de l’article 4 de la présente loi, est interdite. (15) 2 Le département de l’aménagement, du logement et de l’énergie (13) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique, accorder des dérogations pour :(1) a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 
 - b) des constructions de peu d'importance contiguës au bâtiment principal ou des rénovations, reconstructions, transformations, ainsi que pour un léger agrandissement de constructions existantes;
 - c) des constructions respectant l’alignement fixé par un plan d’affectation du sol, un plan d’alignement, ou s’inscrivant dans un alignement de constructions existantes, pour autant que la construction nouvelle soit réalisée sur un terrain en zone à bâtir et située à 10 mètres au moins de la lisière de la forêt et qu’elle ne porte pas atteinte à la valeur biologique de la lisière.(3)
@@ -450,3 +446,6 @@ Modifications :
 | 12. n.t. : 4/5 | 24.01.2014 | 04.02.2015 |
 | 13. n.t. : rectification selon 7C/1, B 2 05 (11/2) | 15.02.2014 | 15.02.2014 |
 | 14. n.t. : 43/2 | 23.01.2015 | 21.03.2015 |
+| 15. n. : 4/2d, (d. : 4/3-5 >> 4/5-7) 4/3, 4/4; | 01.09.2016 | 01.01.2017 |
+
+n.t. : 4/5, 5 (note), 11/1
