@@ -4,7 +4,7 @@ nr: "B 2 10"
 title: "Loi sur la Feuille d’avis officielle de la République et canton de Genève"
 short: "LFAO"
 link: "https://www.lexfind.ch/fe/de/tol/31117"
-version_date: "2014-02-01"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "1943-11-03"
 source_format: "pdf"
@@ -30,9 +30,9 @@ La feuille périodique destinée à publier les actes et avis officiels, législ
 
 La Feuille d’avis officielle a pour but la diffusion des actes et avis officiels, législatifs, administratifs et judiciaires, ainsi que l’information du public.
 
-### Art. 3 Adjudication <a id="art-3"></a>
+### Art. 3(1) Editeur <a id="art-3"></a>
 
-Le droit d’éditer la Feuille d’avis officielle fait l’objet d’une adjudication.
+La Feuille d’avis officielle est éditée par l’Etat de Genève.
 
 ## Chapitre II Contenu et diffusion
 
@@ -45,13 +45,13 @@ Le droit d’éditer la Feuille d’avis officielle fait l’objet d’une adjud
 
 2 Elle contient aussi tous les autres avis et actes officiels que les autorités souhaitent publier.
 
-### Art. 5 Modes de diffusion <a id="art-5"></a>
+### Art. 5(1) Mode de diffusion <a id="art-5"></a>
 
-1 La Feuille d’avis officielle fait l’objet d’une édition papier et d’une édition électronique. 2 Seule la version imprimée fait foi.
+La Feuille d’avis officielle est éditée par voie électronique.
 
-### Art. 6(a) Accessibilité de la version électronique <a id="art-6"></a>
+### Art. 6(1) Accessibilité <a id="art-6"></a>
 
-1 La version électronique de la Feuille d’avis officielle est disponible gratuitement sur Internet pendant 30 jours à compter du lendemain de sa parution en version imprimée. Le Conseil d’Etat prend les mesures nécessaires à la protection des données personnelles qui y sont contenues. 2 Elle est disponible pour une durée plus longue moyennant un abonnement payant.
+1 La Feuille d’avis officielle est disponible gratuitement sur Internet pendant une durée de 2 ans. 2 Le département présidentiel, soit pour lui les Archives d’Etat de Genève, est chargé d’archiver les anciennes éditions. 3 Le Conseil d’Etat prend les mesures nécessaires pour assurer l’accès aux documents et la protection des données personnelles, conformément à la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.
 
 ## Chapitre III Dispositions d’exécution et entrée en vigueur
 
@@ -65,7 +65,7 @@ La loi sur la Feuille d’avis officielle de la République et canton de Genève
 
 ### Art. 9 Entrée en vigueur <a id="art-9"></a>
 
-1 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d’avis officielle. 2 L’article 6 entre en vigueur le 1 er janvier 2017. Dans l’intervalle, le Conseil d’Etat règle les modalités de l’accessibilité de la version électronique de la Feuille d’avis officielle.
+La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d’avis officielle.
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -73,7 +73,8 @@ La loi sur la Feuille d’avis officielle de la République et canton de Genève
 
 ### Lsur la Feuille d’avis officielle de la République et canton de Genève
 
-Modification et commentaire :
+Modifications et commentaire :
 
 | a. ad 6 : (autre date d’entrée en vigueur) | 29.11.2013 | 01.01.2017 |
 |---|---|---|
+| 1. n.t. : 3, 5, 6; a. : 9/2 | 22.04.2016 | 01.01.2017 |
