@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2016-03-30"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 4 octobre 2001
 
 (Entrée en vigueur : 1er janvier 2002)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990 (ci-après : LHID), décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990, décrète ce qui suit :
 
 ## 1re partie Champ d’application et autorités
 
@@ -40,7 +40,7 @@ La présente loi est applicable aux impôts régis par les lois suivantes et for
 
 ### Art. 4 Département et autorités subordonnées <a id="art-4"></a>
 
-1 Toutes les opérations qui incombent au département des finances (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé. 2 Le département détermine la forme et le contenu des formulaires à employer, conformément à l’article 71, alinéa 3, LHID.
+1 Toutes les opérations qui incombent au département des finances (ci-après : département), en vertu de la législation fiscale, sont assurées, sous la direction du conseiller d’Etat chargé du département, par l’administration fiscale cantonale et sous la signature de son directeur ou d’un remplaçant autorisé. 2 Le département détermine la forme et le contenu des formulaires à employer, conformément à l’article 71, alinéa 3, de la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990.
 
 ### Art. 5 Collaboration des administrations municipales <a id="art-5"></a>
 
@@ -108,7 +108,7 @@ En faveur des autorités cantonales 1 Le département est autorisé à communiqu
 - s) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant unifié, du 19 mai 2005; (31)
 - t) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006;(31) (31)
 - u) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008;
-- v) au personnel de l’office cantonal de la population et des migrations (30).(31) 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article. En cas de poursuite pénale 3 Le département fournit au Ministère public (21) tous les renseignements utiles à la constatation d’infractions et à la recherche de leurs auteurs dans le cadre d’une poursuite pénale. 4 Les demandes de renseignements sont adressées par écrit au département. (14) Elles précisent la nature des renseignements demandés. 5 Tout document qui s’avère inutile est restitué immédiatement au département. En faveur de tiers 6 Des renseignements peuvent être communiqués à des tiers, par le département, uniquement si le contribuable délivre une autorisation écrite, ou si une base légale fédérale ou cantonale le prévoit expressément et que le demandeur fait une requête écrite accompagnée du texte de la disposition légale formelle dont il entend se prévaloir.
+- v) au personnel de l’office cantonal de la population et des migrations. (31) 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article. En cas de poursuite pénale 3 Le département fournit au Ministère public (21) tous les renseignements utiles à la constatation d’infractions et à la recherche de leurs auteurs dans le cadre d’une poursuite pénale. 4 Les demandes de renseignements sont adressées par écrit au département. (14) Elles précisent la nature des renseignements demandés. 5 Tout document qui s’avère inutile est restitué immédiatement au département. En faveur de tiers 6 Des renseignements peuvent être communiqués à des tiers, par le département, uniquement si le contribuable délivre une autorisation écrite, ou si une base légale fédérale ou cantonale le prévoit expressément et que le demandeur fait une requête écrite accompagnée du texte de la disposition légale formelle dont il entend se prévaloir.
 
 ### Chapitre III Collaboration entre autorités
 
@@ -253,7 +253,8 @@ Les associés, les copropriétaires et les propriétaires communs doivent donner
 - a) les personnes morales, sur les prestations versées aux membres de l’administration ou d’autres organes; les fondations, en outre, sur les prestations fournies à leurs bénéficiaires;
 - b) les institutions de prévoyance professionnelle et de la prévoyance individuelle liée, sur les prestations en capital fournies à leurs preneurs de prévoyance ou bénéficiaires, au plus tard trente jours avant le paiement;
 - c) les sociétés simples et les sociétés de personnes, sur tous les éléments qui revêtent de l’importance pour la taxation de leurs associés, notamment sur les parts de ces derniers au revenu et à la fortune de la société;
-- d) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation. Les dispositions arrêtées par le Conseil fédéral sur la base de l’article 129, alinéa 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie.(28) 2 Un double de l’attestation doit être adressé au contribuable. 3 Les placements collectifs de capitaux qui possèdent des immeubles en propriété directe doivent remettre au département, pour chaque période fiscale, une attestation portant sur tous les éléments déterminants pour l’imposition de ces immeubles.(32) 4 Toutes les personnes physiques et morales qui occupent des salariés sont tenues de déclarer, lorsque la demande leur en est faite, les noms et adresses des personnes qu’elles emploient, ainsi que le montant des salaires et autres prestations versées à ces personnes.
+- d) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation. Les dispositions arrêtées par le Conseil fédéral sur la base de l’article 129, alinéa 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie;(28)
+- e) les employeurs, sur leurs prestations aux travailleurs au moyen de copies des certificats de salaire. (33) 2 Un double de l’attestation doit être adressé au contribuable pour les lettres a à d de l’alinéa 1. (33) 3 Les placements collectifs de capitaux qui possèdent des immeubles en propriété directe doivent remettre au département, pour chaque période fiscale, une attestation portant sur tous les éléments déterminants pour l’imposition de ces immeubles.(32)
 
 ### Chapitre IV Contestation de l’assujettissement et taxation
 
@@ -314,7 +315,7 @@ Lorsqu’il est compétent pour statuer en matière fiscale, le Tribunal adminis
 
 #### Art. 49 Conditions du recours <a id="art-49"></a>
 
-1 Le contribuable peut s'opposer à la décision sur réclamation du département en s'adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(21).(12) 2 Il doit indiquer dans l’acte de recours ses conclusions et les faits sur lesquels elles sont fondées, ainsi que les moyens de preuve dont il entend se prévaloir. Les documents servant de preuve doivent être joints à l’acte ou décrits avec précision. Lorsque le recours est incomplet, un délai équitable est imparti au contribuable pour y remédier, sous peine d’irrecevabilité. 3 Toute erreur dans la décision attaquée et tout vice de procédure constituent des motifs de recours. 4 L’article 41 s’applique par analogie.
+1 Le contribuable peut s'opposer à la décision sur réclamation du département en s'adressant, dans les 30 jours à compter de la notification de la décision attaquée, au Tribunal administratif de première instance(21). 2 Il doit indiquer dans l’acte de recours ses conclusions et les faits sur lesquels elles sont fondées, ainsi que les moyens de preuve dont il entend se prévaloir. Les documents servant de preuve doivent être joints à l’acte ou décrits avec précision. Lorsque le recours est incomplet, un délai équitable est imparti au contribuable pour y remédier, sous peine d’irrecevabilité. 3 Toute erreur dans la décision attaquée et tout vice de procédure constituent des motifs de recours. 4 L’article 41 s’applique par analogie.
 
 #### Art. 50 Procédure <a id="art-50"></a>
 
@@ -629,3 +630,5 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 31\. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r; 05.06.2014 06.09.2014 n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1; n.t. : 12/1s
 
 32\. n.t. : 34/3 29.01.2016 30.03.2016
+
+33\. n.: 34/1e; n.t. : 34/2; a. : 34/4 04.11.2016 01.01.2017

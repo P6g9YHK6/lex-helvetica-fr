@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -12,13 +12,12 @@
 | [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20de%20la%20police%20%28ROPol%29.md) | Règlement sur l’organisation de la police | ROPol | 2008-10-01 | 2016-12-28 |
 | [F 1 05.07](F%201%2005.07%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20sur%20le%20personnel%20de%20la%20police%20%28RGPPol%29.md) | Règlement général sur le personnel de la police | RGPPol | 2016-05-01 | 2016-09-01 |
 | [F 1 05.08](F%201%2005.08%20R%C3%A8glement%20sur%20l%27organe%20de%20m%C3%A9diation%20ind%C3%A9pendante%20entre%20la%20population%20et%20la%20police%20%28RMIPP%29.md) | Règlement sur l'organe de médiation indépendante entre la population et la police | RMIPP | 2016-05-01 | 2016-05-01 |
-| [F 1 05.12](F%201%2005.12%20R%C3%A8glement%20concernant%20l%E2%80%99interdiction%20d%E2%80%99%C3%A9tablir%20des%20copies%20autres%20que%20celles%20qui%20sont%20destin%C3%A9es%E2%80%A6%20%28RIC%29.md) | Règlement concernant l’interdiction d’établir des copies autres que celles qui sont destinées au service | RIC | 1997-11-13 | 2014-05-15 |
-| [F 1 05.15](F%201%2005.15%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20et%20frais%20des%20services%20de%20police%20%28REmPol%29.md) | Règlement sur les émoluments et frais des services de police | REmPol | 2002-06-27 | 2014-05-15 |
+| [F 1 05.15](F%201%2005.15%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20et%20frais%20des%20services%20de%20police%20%28REmPol%29.md) | Règlement sur les émoluments et frais des services de police | REmPol | 2002-06-27 | 2017-01-01 |
 | [F 1 05.18](F%201%2005.18%20R%C3%A8glement%20concernant%20les%20chiens%20de%20police%20%28RChPol%29.md) | Règlement concernant les chiens de police | RChPol | 1976-01-01 | 2016-07-01 |
 | [F 1 05.20](F%201%2005.20%20R%C3%A8glement%20instituant%20le%20conseil%20consultatif%20de%20s%C3%A9curit%C3%A9%20%28RCCS%29.md) | Règlement instituant le conseil consultatif de sécurité | RCCS | 2016-05-25 | 2016-05-25 |
 | [F 1 05.24](F%201%2005.24%20R%C3%A8glement%20relatif%20aux%20soins%20m%C3%A9dicaux%20des%20fonctionnaires%20de%20police%20et%20de%20la%20prison%20%28RSMPP%29.md) | Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison | RSMPP | 1994-01-01 | 2014-05-15 |
 | [F 1 05.27](F%201%2005.27%20R%C3%A8glement%20relatif%20aux%20accidents%20de%20service%20des%20fonctionnaires%20du%20corps%20de%20police%E2%80%A6%20%28RASPP%29.md) | Règlement relatif aux accidents de service des fonctionnaires du corps de police et de la prison | RASPP | 1983-01-01 | 2011-01-01 |
-| [F 1 07](F%201%2007%20Loi%20sur%20les%20agents%20de%20la%20police%20municipale%2C%20les%20contr%C3%B4leurs%20municipaux%20du%20stationnement%E2%80%A6%20%28LAPM%29.md) | Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes | LAPM | 2010-01-01 | 2016-11-20 |
+| [F 1 07](F%201%2007%20Loi%20sur%20les%20agents%20de%20la%20police%20municipale%2C%20les%20contr%C3%B4leurs%20municipaux%20du%20stationnement%E2%80%A6%20%28LAPM%29.md) | Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes | LAPM | 2010-01-01 | 2017-01-01 |
 | [F 1 07.01](F%201%2007.01%20R%C3%A8glement%20sur%20les%20agents%20de%20la%20police%20municipale%20%28RAPM%29.md) | Règlement sur les agents de la police municipale | RAPM | 2010-01-01 | 2016-10-26 |
 | [F 1 10](F%201%2010%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande%20%28CCPSR%29.md) | Concordat du 3 avril 2014 réglant la coopération en matière de police en Suisse romande | CCPSR | 1993-08-11 | 1993-08-11 |
 | [F 1 10.0](F%201%2010.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%E2%80%A6%20%28L-CCPSR%29.md) | Loi autorisant le Conseil d'Etat à adhérer au concordat du 3 avril 2014 réglant la coopération en matière de police en Suisse romande | L-CCPSR | 1993-08-12 | 2015-03-21 |
@@ -27,7 +26,7 @@
 | [F 1 15](F%201%2015%20Convention%20relative%20aux%20transports%20de%20police%20%28CTPol%29.md) | Convention relative aux transports de police | CTPol | 1965-03-23 | 1965-03-23 |
 | [F 1 15.0](F%201%2015.0%20Loi%20approuvant%20la%20convention%20relative%20aux%20transports%20de%20police%20%28L-CTPol%29.md) | Loi approuvant la convention relative aux transports de police | L-CTPol | 1960-05-06 | 2015-03-21 |
 | [F 1 20](F%201%2020%20Convention%20sur%20les%20frais%20d%E2%80%99interventions%20de%20police%20extracantonales%20selon%20l%E2%80%99article%2016%E2%80%A6%20%28CFIP%29.md) | Convention sur les frais d’interventions de police extracantonales selon l’article 16 de la Constitution fédérale | CFIP | 1980-06-10 | 1980-06-10 |
-| [F 1 25](F%201%2025%20Loi%20sur%20les%20renseignements%20et%20les%20dossiers%20de%20police%20et%20la%20d%C3%A9livrance%20des%20certificats%20de%20bonne%E2%80%A6%20%28LCBVM%29.md) | Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs | LCBVM | 2002-03-01 | 2016-05-01 |
+| [F 1 25](F%201%2025%20Loi%20sur%20les%20renseignements%20et%20les%20dossiers%20de%20police%20et%20la%20d%C3%A9livrance%20des%20certificats%20de%20bonne%E2%80%A6%20%28LCBVM%29.md) | Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs | LCBVM | 2002-03-01 | 2017-01-01 |
 | [F 1 25.01](F%201%2025.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20renseignements%20et%20les%20dossiers%20de%20police%E2%80%A6%20%28RCBVM%29.md) | Règlement d’application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs | RCBVM | 2000-07-13 | 2015-03-01 |
 | [F 1 30](F%201%2030%20Loi%20sur%20les%20violences%20domestiques%20%28LVD%29.md) | Loi sur les violences domestiques | LVD | 2005-11-22 | 2016-03-12 |
 | [F 1 30.03](F%201%2030.03%20R%C3%A8glement%20concernant%20la%20commission%20consultative%20sur%20les%20violences%20domestiques%20%28RComVD%29.md) | Règlement concernant la commission consultative sur les violences domestiques | RComVD | 2007-06-07 | 2015-09-01 |

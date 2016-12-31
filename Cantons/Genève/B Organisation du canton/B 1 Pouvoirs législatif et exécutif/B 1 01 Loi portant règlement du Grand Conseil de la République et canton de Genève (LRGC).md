@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2016-11-20"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -58,7 +58,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 
 ### Art. 3(105) Modes d’initiatives <a id="art-3"></a>
 
-Les membres du Grand Conseil exercent leur droit d’initiative en présentant : (117) a) un projet de loi;
+Les membres du Grand Conseil exercent leur droit d’initiative en présentant : (118) a) un projet de loi;
 
 - b) une proposition de motion;
 - c) une proposition de résolution;
@@ -207,9 +207,7 @@ Les députés ne peuvent être liés par des mandats impératifs.
 
 - a) un exemplaire de la constitution de la République et canton de Genève;
 - b) un exemplaire de la loi portant règlement du Grand Conseil; (39)
-- c) une pièce prouvant sa qualité. 2 Lui sont adressés régulièrement :
-- a) le Mémorial des séances;
-- b) la Feuille d’avis officielle.
+- c) une pièce prouvant sa qualité. 2 Lui est adressé régulièrement :(117) – le Mémorial des séances.
 
 ### Art. 26A(96) Communications des députés <a id="art-26a"></a>
 
@@ -466,7 +464,7 @@ Le bureau fixe les modalités d’accès à la tribune et à la salle réservée
 
 ### Art. 58(38) Maintien de l’ordre <a id="art-58"></a>
 
-1 En cas de nécessité, le président prend toutes les mesures destinées à prévenir le désordre, soit aux tribunes, soit aux abords de la salle des séances. 2 Il peut faire appel à la police cantonale(119), qui est alors placée sous ses ordres.
+1 En cas de nécessité, le président prend toutes les mesures destinées à prévenir le désordre, soit aux tribunes, soit aux abords de la salle des séances. 2 Il peut faire appel à la police cantonale(120), qui est alors placée sous ses ordres.
 
 ### Art. 59 Exclusion des tribunes <a id="art-59"></a>
 
@@ -702,7 +700,7 @@ Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 
 
 ### Art. 97(47) Maîtrise du Grand Conseil <a id="art-97"></a>
 
-1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député, décider en tout temps de modifier l'ordre du jour, à la majorité des deux tiers des membres présents. (99) 3 Le Grand Conseil se prononce sur les demandes visées aux alinéas 1 et 2 sans débat. (106) 4 Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes formées par un député au nom du bureau ou d'une commission unanime.(106) 5 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(106) 6 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion, les propositions de résolution, les postulats et les rapports divers à l’ordre du jour depuis plus d’une année.(118) 7 Le bureau peut fixer l’heure du débat.(106)
+1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député, décider en tout temps de modifier l'ordre du jour, à la majorité des deux tiers des membres présents. (99) 3 Le Grand Conseil se prononce sur les demandes visées aux alinéas 1 et 2 sans débat. (106) 4 Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes formées par un député au nom du bureau ou d'une commission unanime.(106) 5 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(106) 6 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion, les propositions de résolution, les postulats et les rapports divers à l’ordre du jour depuis plus d’une année.(119) 7 Le bureau peut fixer l’heure du débat.(106)
 
 ### Art. 98 Regroupement <a id="art-98"></a>
 
@@ -1853,8 +1851,10 @@ Modifications :
 
 116\. n.t. : 2/i 22.04.2016 18.06.2016
 
-117\. n.t. : 3 phr. 1 02.06.2016 27.08.2016
+117\. n.t. : 26/2 phr. 1; a. : 26/2b 22.04.2016 01.01.2017
 
-118\. n.t. : 97/6 03.06.2016 27.08.2016
+118\. n.t. : 3 phr. 1 02.06.2016 27.08.2016
 
-119\. n.t. : rectification selon 7C/1, B 2 05 (58/2) 20.11.2016 20.11.2016
+119\. n.t. : 97/6 03.06.2016 27.08.2016
+
+120\. n.t. : rectification selon 7C/1, B 2 05 (58/2) 20.11.2016 20.11.2016

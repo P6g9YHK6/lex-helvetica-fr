@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2016-05-01"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -83,7 +83,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 
 ### Art. 7 Consultation <a id="art-7"></a>
 
-1 Toute personne peut demander, après avoir justifié de son identité, à consulter sa fiche de contravention dans les locaux du service des contraventions. Communication 2 Le service des contraventions est autorisé à communiquer photocopie de la fiche de contravention aux autorités désignées aux articles 2, 4 et 6, aux juridictions pénales, à la chambre administrative de la Cour de justice(19) et au service du commerce. 3 Dans ce dernier cas, la demande doit être signée par le chef du service ou son remplaçant.
+1 Toute personne peut demander, après avoir justifié de son identité, à consulter sa fiche de contravention dans les locaux du service des contraventions. Communication 2 Le service des contraventions est autorisé à communiquer photocopie de la fiche de contravention aux autorités désignées aux articles 2, 4 et 6, aux juridictions pénales, à la chambre administrative de la Cour de justice(19) et au service de police du commerce et de lutte contre le travail au noir (29). 3 Dans ce dernier cas, la demande doit être signée par le chef du service ou son remplaçant.
 
 ## Chapitre IV Certificats de bonne vie et mœurs
 
@@ -186,3 +186,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 | 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 4/1d, 4/1e, 6/2) | 15.05.2014 | 15.05.2014 |
 | 27. n.t. : 1/1 | 09.09.2014 | 01.05.2016 |
 | 28. n.t. : rectification selon 7C/1, B 2 05 (1/4, 4/1 phr. 1) | 15.11.2014 | 15.11.2014 |
+| 29. n.t. : rectification selon 7C/1, B 2 05 (7/2) | 01.01.2017 | 01.01.2017 |
