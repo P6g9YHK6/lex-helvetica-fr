@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [414.205.1](414.205.1%20Directives%20du%20Conseil%20des%20hautes%20%C3%A9coles%20pour%20le%20renouvellement%20coordonn%C3%A9%E2%80%A6%20%28Directives%20de%20Bologne%20HEU%29.md) | Directives du Conseil des hautes écoles du 28 mai 2015 pour le renouvellement coordonné de l'enseignement des hautes écoles universitaires suisses dans le cadre du processus de Bologne (Directives de Bologne HEU) |  | 2015-01-01 | 2015-01-01 ([RO 2015 1627](https://fedlex.data.admin.ch/eli/oc/2015/322)) |
 | [414.205.3](414.205.3%20Directives%20du%20Conseil%20des%20hautes%20%C3%A9coles%20pour%20l%E2%80%99accr%C3%A9ditation%20dans%E2%80%A6%20%28Directives%20d%E2%80%99accr%C3%A9ditation%20LEHE%29.md) | Directives du Conseil des hautes écoles pour l’accréditation dans le domaine des hautes écoles (Directives d’accréditation LEHE) |  | 2015-07-01 | 2015-07-01 ([RO 2015 1877](https://fedlex.data.admin.ch/eli/oc/2015/362)) |
 | [414.205.4](414.205.4%20Directives%20du%20Conseil%20des%20hautes%20%C3%A9coles%20pour%20la%20mise%20en%20%C5%93uvre%E2%80%A6%20%28Directives%20de%20Bologne%20HES%20et%20HEP%29.md) | Directives du Conseil des hautes écoles du 28 mai 2015 pour la mise en uvre de la déclaration de Bologne dans les hautes écoles spécialisées et pédagogiques (Directives de Bologne HES et HEP) |  | 2015-01-01 | 2015-01-01 ([RO 2015 1631](https://fedlex.data.admin.ch/eli/oc/2015/323)) |
+| [414.205.5](414.205.5%20Ordonnance%20du%20Conseil%20des%20hautes%20%C3%A9coles%20relative%20%C3%A0%20l%27octroi%20de%20contributions%20fixes%E2%80%A6.md) | Ordonnance du Conseil des hautes écoles du 25 février 2016 relative à l'octroi de contributions fixes à des institutions du domaine des hautes écoles |  | 2017-01-01 | 2017-01-01 ([RO 2016 4857](https://fedlex.data.admin.ch/eli/oc/2016/779)) |
