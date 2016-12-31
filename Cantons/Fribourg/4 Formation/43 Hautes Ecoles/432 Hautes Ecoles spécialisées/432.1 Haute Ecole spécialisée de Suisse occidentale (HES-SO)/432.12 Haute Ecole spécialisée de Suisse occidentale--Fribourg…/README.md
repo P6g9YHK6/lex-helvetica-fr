@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [432.12.1](432.12.1%20Loi%20sur%20la%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale--Fribourg%20%28LHES-SO--FR%29.md) | Loi sur la Haute Ecole spécialisée de Suisse occidentale//Fribourg | LHES-SO//FR | 2015-01-01 | 2015-01-01 ([FR 2014_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3989/pdf_file)) |
 | [432.12.11](432.12.11%20R%C3%A8glement%20d%27organisation%20de%20la%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale--Fribourg.md) | Règlement d'organisation de la Haute Ecole spécialisée de Suisse occidentale//Fribourg |  | 2015-09-01 | 2015-09-01 ([FR 2015_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4399/pdf_file)) |
+| [432.12.116](432.12.116%20R%C3%A8glement%20sur%20la%20gestion%20financi%C3%A8re%20et%20les%20normes%20comptables%20de%20la%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%E2%80%A6.md) | Règlement sur la gestion financière et les normes comptables de la Haute Ecole spécialisée de Suisse occidentale//Fribourg |  | 2017-01-01 | 2017-01-01 |
 | [432.12.121](432.12.121%20R%C3%A8glement%20du%20personnel%20de%20la%20Haute%20Ecole%20sp%C3%A9cialis%C3%A9e%20de%20Suisse%20occidentale--Fribourg.md) | Règlement du personnel de la Haute Ecole spécialisée de Suisse occidentale//Fribourg |  | 2015-09-01 | 2015-09-01 |
 | [432.12.52](432.12.52%20Ordonnance%20concernant%20la%20finance%20d%27inscription%2C%20les%20taxes%20et%20les%20%C3%A9moluments%20dus%20par%20les%20%C3%A9tudiants%E2%80%A6.md) | Ordonnance concernant la finance d'inscription, les taxes et les émoluments dus par les étudiants et étudiantes immatriculés à l'Ecole d'ingénieurs et d'architectes de Fribourg |  | 2010-09-01 | 2010-09-01 |
 | [432.12.54](432.12.54%20R%C3%A8glement%20d%27admission%2C%20de%20promotion%20et%20d%27examens%20%C3%A0%20la%20Haute%20Ecole%20de%20gestion%20de%20Fribourg.md) | Règlement d'admission, de promotion et d'examens à la Haute Ecole de gestion de Fribourg |  | 2003-01-01 | 2003-01-01 |
