@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [122.0.12](122.0.12%20Ordonnance%20fixant%20les%20attributions%20des%20Directions%20du%20Conseil%20d%E2%80%99Etat%20et%20de%20la%20Chancellerie%E2%80%A6%20%28OADir%29.md) | Ordonnance fixant les attributions des Directions du Conseil d’Etat et de la Chancellerie d’Etat | OADir | 2003-01-01 | 2016-03-01 ([FR 2016_032](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4517/pdf_file)) |
 | [122.0.13](122.0.13%20Ordonnance%20d%C3%A9signant%20les%20unit%C3%A9s%20administratives%20des%20Directions%20du%20Conseil%20d%E2%80%99Etat%E2%80%A6.md) | Ordonnance désignant les unités administratives des Directions du Conseil d’Etat et de la Chancellerie d’Etat |  | 2003-01-01 | 2016-01-01 ([FR 2015_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4239/pdf_file)) |
 | [122.0.14](122.0.14%20Ordonnance%20relative%20%C3%A0%20l%27identit%C3%A9%20visuelle%20de%20l%27Etat%20de%20Fribourg%20%28OIV%29.md) | Ordonnance relative à l'identité visuelle de l'Etat de Fribourg | OIV | 2012-01-01 | 2015-07-01 ([FR 2015_055](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4241/pdf_file)) |
+| [122.0.16](122.0.16%20Directive%20concernant%20la%20repr%C3%A9sentation%20de%20l%27Etat%20au%20sein%E2%80%A6%20%28gouvernance%20d%27entreprise%20publique%29.md) | Directive concernant la représentation de l'Etat au sein des entreprises (gouvernance d'entreprise publique) |  | 2017-01-01 | 2017-01-01 ([FR 2016_090](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4639/pdf_file)) |
 | [122.0.17](122.0.17%20Ordonnance%20sur%20la%20gestion%20des%20s%C3%A9ances%20du%20Conseil%20d%27Etat%20%28OGSCE%29.md) | Ordonnance sur la gestion des séances du Conseil d'Etat | OGSCE | 1996-07-01 | 2014-04-08 ([FR 2014_042](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3973/pdf_file)) |
 | [122.0.21](122.0.21%20R%C3%A8glement%20sur%20l%27%C3%A9laboration%20des%20actes%20l%C3%A9gislatifs%20%28REAL%29.md) | Règlement sur l'élaboration des actes législatifs | REAL | 2006-01-01 | 2011-01-01 ([FR 2010_138](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1125/pdf_file)) |
 | [122.0.31](122.0.31%20R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux.md) | Règlement de la Conférence des secrétaires généraux |  | 1991-01-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
