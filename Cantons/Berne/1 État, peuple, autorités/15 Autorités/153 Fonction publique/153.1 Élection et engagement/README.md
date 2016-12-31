@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [153.15](153.15%20Ordonnance%20sur%20les%20repr%C3%A9sentants%20et%20les%20repr%C3%A9sentantes%20du%20canton.md) | Ordonnance sur les représentants et les représentantes du canton |  | 1995-01-01 | 2013-06-01 |
+| [153.15](153.15%20Ordonnance%20sur%20les%20repr%C3%A9sentants%20et%20les%20repr%C3%A9sentantes%20du%20canton.md) | Ordonnance sur les représentants et les représentantes du canton |  | 1995-01-01 | 2017-01-01 ([BE 16-080](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2953/pdf_file)) |
