@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [942.31](942.31%20Ordonnance%20sur%20l%27observation%20du%20march%C3%A9%20dans%20le%20domaine%20de%20l%27agriculture.md) | Ordonnance du 7 décembre 1998 sur l'observation du marché dans le domaine de l'agriculture |  | 1999-01-01 | 2008-01-01 ([RO 2007 6471](https://fedlex.data.admin.ch/eli/oc/2007/846)) |
+| [942.31](942.31%20Ordonnance%20sur%20l%27observation%20du%20march%C3%A9%20dans%20le%20domaine%20de%20l%27agriculture.md) | Ordonnance du 7 décembre 1998 sur l'observation du marché dans le domaine de l'agriculture |  | 1999-01-01 | 2017-01-01 ([RO 2016 3407](https://fedlex.data.admin.ch/eli/oc/2016/571)) |
