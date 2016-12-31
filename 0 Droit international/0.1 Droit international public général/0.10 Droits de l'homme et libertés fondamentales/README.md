@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [0.103.2](0.103.2%20Pacte%20international%20relatif%20aux%20droits%20civils%20et%20politiques%20%281966%29.md) | Pacte international du 16 décembre 1966 relatif aux droits civils et politiques |  | 1992-09-18 | 2016-08-31 ([RO 2016 3149](https://fedlex.data.admin.ch/eli/oc/2016/524)) |
 | [0.103.22](0.103.22%20Deuxi%C3%A8me%20protocole%20facultatif%20se%20rapportant%20au%20Pacte%20international%20relatif%20aux%20droits%20civils%E2%80%A6%20%281989%29.md) | Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort |  | 1994-09-16 | 2016-12-30 ([RO 2017 109](https://fedlex.data.admin.ch/eli/oc/2017/30)) |
 | [0.103.29](0.103.29%20Accord%20instituant%20l%27Institut%20international%20pour%20la%20d%C3%A9mocratie%20et%20l%27assistance%E2%80%A6%20%28International%20IDEA%29.md) | Accord du 27 février 1995 instituant l'Institut international pour la démocratie et l'assistance électorale (International IDEA) |  | 2006-04-26 | 2013-12-03 ([RO 2014 91](https://fedlex.data.admin.ch/eli/oc/2014/7)) |
+| [0.103.3](0.103.3%20Convention%20internationale%20pour%20la%20protection%20de%20toutes%20les%20personnes%20contre%20les%20disparitions%E2%80%A6%20%282006%29.md) | Convention internationale du 20 décembre 2006 pour la protection de toutes les personnes contre les disparitions forcées |  | 2017-01-01 | 2017-01-01 ([RO 2016 4687](https://fedlex.data.admin.ch/eli/oc/2016/756)) |
 | [0.104](0.104%20Convention%20internationale%20sur%20l%27%C3%A9limination%20de%20toutes%20les%20formes%20de%20discrimination%20raciale%20%281965%29.md) | Convention internationale du 21 décembre 1965 sur l'élimination de toutes les formes de discrimination raciale |  | 1994-12-29 | 2016-06-08 ([RO 2016 2215](https://fedlex.data.admin.ch/eli/oc/2016/353)) |
 | [0.105](0.105%20Convention%20contre%20la%20torture%20et%20autres%20peines%20ou%20traitements%20cruels%2C%20inhumains%20ou%20d%C3%A9gradants%20%281984%29.md) | Convention du 10 décembre 1984 contre la torture et autres peines ou traitements cruels, inhumains ou dégradants |  | 1987-06-26 | 2016-10-21 ([RO 2016 3801](https://fedlex.data.admin.ch/eli/oc/2016/634)) |
 | [0.105.1](0.105.1%20Protocole%20facultatif%20se%20rapportant%20%C3%A0%20la%20Convention%20contre%20la%20torture%20et%20autres%20peines%E2%80%A6%20%282002%29.md) | Protocole facultatif du 18 décembre 2002 se rapportant à la Convention contre la torture et autres peines ou traitements cruels, inhumains ou dégradants |  | 2009-10-24 | 2016-08-11 ([RO 2016 2951](https://fedlex.data.admin.ch/eli/oc/2016/491)) |
