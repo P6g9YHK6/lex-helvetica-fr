@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [632.10](632.10%20Loi%20sur%20le%20tarif%20des%20douanes%20%28LTaD%29.md) | Loi du 9 octobre 1986 sur le tarif des douanes (LTaD) | LTaD | 1988-01-01 | 2016-08-01 ([RO 2016 2429](https://fedlex.data.admin.ch/eli/oc/2016/391)) |
+| [632.10](632.10%20Loi%20sur%20le%20tarif%20des%20douanes%20%28LTaD%29.md) | Loi du 9 octobre 1986 sur le tarif des douanes (LTaD) | LTaD | 1988-01-01 | 2017-01-01 ([RO 2016 2445](https://fedlex.data.admin.ch/eli/oc/2016/393)) |
 | [632.102.1](632.102.1%20Ordonnance%20sur%20la%20r%C3%A9duction%20temporaire%20des%20droits%20de%20douane%20sur%20les%20textiles%20%282015%29.md) | Ordonnance du 18 novembre 2015 sur la réduction temporaire des droits de douane sur les textiles |  | 2016-01-01 | 2017-01-01 ([RO 2016 2445](https://fedlex.data.admin.ch/eli/oc/2016/393)) |
 | [632.104](632.104%20Ordonnance%20concernant%20la%20mise%20en%20vigueur%20de%20taux%20du%20droit%20de%20douane%20du%20tarif%20g%C3%A9n%C3%A9ral%20convenus%20dans%E2%80%A6.md) | Ordonnance du 7 décembre 1998 concernant la mise en vigueur de taux du droit de douane du tarif général convenus dans le cadre de l'accord OMC |  | 1999-01-01 | 2002-01-01 ([RO 2001 2409](https://fedlex.data.admin.ch/eli/oc/2001/347)) |
 | [632.110.411](632.110.411%20Ordonnance%20sur%20l%27importation%20et%20l%27exportation%20de%20fromage%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 8 mars 2002 sur l'importation et l'exportation de fromage entre la suisse et la Communauté européenne (Ordonnance sur le commerce de fromage avec la CE) |  | 2002-06-01 | 2006-06-01 ([RO 2006 1131](https://fedlex.data.admin.ch/eli/oc/2006/198)) |
