@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [173.110](173.110%20Loi%20sur%20le%20Tribunal%20f%C3%A9d%C3%A9ral%20%28LTF%29.md) | Loi du 17 juin 2005 sur le Tribunal fédéral (LTF) | LTF | 2007-01-01 | 2016-01-01 ([RO 2015 9](https://fedlex.data.admin.ch/eli/oc/2015/3)) |
+| [173.110](173.110%20Loi%20sur%20le%20Tribunal%20f%C3%A9d%C3%A9ral%20%28LTF%29.md) | Loi du 17 juin 2005 sur le Tribunal fédéral (LTF) | LTF | 2007-01-01 | 2017-01-01 ([RO 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
 | [173.110.1](173.110.1%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20sur%20les%20postes%20de%20juge%20au%20Tribunal%20f%C3%A9d%C3%A9ral.md) | Ordonnance de l'Assemblée fédérale du 30 septembre 2011 sur les postes de juge au Tribunal fédéral |  | 2012-01-01 | 2012-01-01 ([RO 2011 4493](https://fedlex.data.admin.ch/eli/oc/2011/622)) |
 | [173.110.1](173.110.1%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20sur%20les%20postes%20de%20juges%20au%20Tribunal%20f%C3%A9d%C3%A9ral%20%282006%29.md) | Ordonnance de l'Assemblée fédérale du 23 juin 2006 sur les postes de juges au Tribunal fédéral |  | 2007-01-01 | 2007-01-01 ([RO 2006 2739](https://fedlex.data.admin.ch/eli/oc/2006/424)) |
 | [173.110.131](173.110.131%20R%C3%A8glement%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20%28RTF%29.md) | Règlement du 20 novembre 2006 du Tribunal fédéral (RTF) | RTF | 2007-01-01 | 2014-03-17 ([RO 2014 955](https://fedlex.data.admin.ch/eli/oc/2014/211)) |
