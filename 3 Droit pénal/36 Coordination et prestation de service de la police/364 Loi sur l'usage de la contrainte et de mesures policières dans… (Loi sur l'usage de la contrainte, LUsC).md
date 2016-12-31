@@ -3,8 +3,8 @@ sr: "364"
 title: "Loi du 20 mars 2008 sur l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Loi sur l'usage de la contrainte, LUsC)"
 short: "LUsC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20110101/fr"
-version_date: "2011-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20170101/fr"
+version_date: "2017-01-01"
 type: "Loi fédérale"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (Loi sur l’usage de la contrainte, LUsC)
 
-du 20 mars 2008 (Etat le 1<sup>er</sup> janvier 2011)
+du 20 mars 2008 (Etat le 1<sup>er</sup> janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -44,7 +44,7 @@ La présente loi règle les principes applicables à l’usage de la contrainte 
 
 <sup>2</sup> La présente loi ne s’applique à l’armée que lorsqu’elle intervient en Suisse au profit d’autorités civiles de la Confédération en qualité de service d’appui.
 
-[^art_2-1]: Nouvelle teneur selon le ch. II 11 de l'annexe à la loi du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371). 
+[^art_2-1]: Nouvelle teneur selon le ch. II 11 de l’annexe à la L du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371). 
 
 ### Art. 3 Rapport avec le droit fédéral de procédure <a id="art-3"></a>
 
@@ -245,7 +245,9 @@ Toute personne retenue ou transportée doit faire l’objet d’une surveillance
 
 <sup>2</sup> Pendant la durée du vol, l’escorte ainsi que les personnes faisant l’objet du rapatriement sont soumises à l’autorité du commandant de bord.
 
-## Section 7 Formation et formation continue
+## Section 7 Formation et formation continue[^section_7_formation_et_formation_continu-1]
+
+[^section_7_formation_et_formation_continu-1]: La mod. selon la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017, ne concerne que le texte italien (RO 2016 689; FF 2013 3265). 
 
 ### Art. 29 Programmes et coordination <a id="art-29"></a>
 
@@ -300,6 +302,6 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 
 [^modification_du_droit_en_vigueur-1]: Les modifications peuvent être consultées au RO 2008 5463. 
 
-Date de l’entrée en vigueur: 1er janvier 20096
+Date de l’entrée en vigueur: 1er janvier 20097
 
-<sup>6</sup> ACF du 12 nov. 2008 
+<sup>7</sup> ACF du 12 nov. 2008 
