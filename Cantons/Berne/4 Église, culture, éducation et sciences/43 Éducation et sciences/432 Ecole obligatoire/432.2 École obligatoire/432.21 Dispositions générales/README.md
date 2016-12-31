@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [432.210](432.210%20Loi%20sur%20l%27%C3%A9cole%20obligatoire%20%28LEO%29.md) | Loi sur l'école obligatoire | LEO | 2005-09-01 | 2013-08-01 |
+| [432.210](432.210%20Loi%20sur%20l%27%C3%A9cole%20obligatoire%20%28LEO%29.md) | Loi sur l'école obligatoire | LEO | 2005-09-01 | 2017-01-01 ([BE 16-068](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2921/pdf_file)) |
 | [432.211.1](432.211.1%20Ordonnance%20sur%20l%27%C3%A9cole%20obligatoire%20%28OEO%29.md) | Ordonnance sur l'école obligatoire | OEO | 2005-08-01 | 2013-08-01 |
 | [432.211.2](432.211.2%20Ordonnance%20sur%20les%20%C3%A9coles%20%C3%A0%20journ%C3%A9e%20continue%20%28OEC%29.md) | Ordonnance sur les écoles à journée continue | OEC | 2008-08-01 | 2016-08-01 ([BE 16-015](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2811/pdf_file)) |
 | [432.213.11](432.213.11%20Ordonnance%20de%20Direction%20concernant%20l%E2%80%99%C3%A9valuation%20et%20les%20d%C3%A9cisions%20d%E2%80%99orientation%20%C3%A0%20l%E2%80%99%C3%A9cole%E2%80%A6%20%28ODED%29.md) | Ordonnance de Direction concernant l’évaluation et les décisions d’orientation à l’école obligatoire | ODED | 2004-08-01 | 2013-08-01 |
