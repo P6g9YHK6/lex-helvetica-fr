@@ -2,31 +2,29 @@
 sr: "454"
 title: "Loi fédérale du 19 décembre 1980 sur le Parc national suisse dans le canton des Grisons (Loi sur le Parc national)"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/236_236_236"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/236_236_236/20070101/fr"
-version_date: "2007-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1981/236_236_236/20170101/fr"
+version_date: "2017-01-01"
 type: "Loi fédérale"
 adopted: "1980-12-19"
 in_force_since: "1981-04-15"
-source_format: "doc"
+source_format: "xml"
 ---
 
-[^preface-1]¶ <br>
-
-# Loi fédérale <br>sur le Parc national suisse dans le canton des Grisons
+# Loi fédérale sur le Parc national suisse dans le canton des Grisons
 
 (Loi sur le Parc national)
 
-du 19 décembre 1980 (Etat le 13 juin 2006)
+du 19 décembre 1980 (État le 1<sup>er</sup> janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 24sexies, al. 3 et 4, de la constitution[^preamble-1], <br>vu le message du Conseil fédéral du 12 septembre 1979[^preamble-2],
+vu l’art. 78, al. 3 et 4, de la Constitution[^preamble-1],[^preamble-2] <br>vu le message du Conseil fédéral du 12 septembre 1979[^preamble-3],
 
 arrête:
 
-[^preface-1]: ¶ RO 1981 236
-[^preamble-1]: [RS 1 3]
-[^preamble-2]: FF 1979 III 701
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: Nouvelle teneur selon le ch. 1 de l’annexe à la L du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 3207](https://fedlex.data.admin.ch/eli/oc/2016/538),[FF **2014** 4775](https://fedlex.data.admin.ch/eli/fga/2014/1078)).
+[^preamble-3]: [FF **1979** III 701](https://fedlex.data.admin.ch/eli/fga/1979/3_705_701_669)
 
 ## Art. 1 Nature et but <a id="art-1"></a>
 
@@ -69,9 +67,9 @@ L’institution responsable du Parc national est la fondation de droit public «
 
 <sup>2</sup> La Commission du Parc national assure juridiquement l’intégrité territoriale du parc. Elle conclut les contrats permettant d’atteindre les objectifs de la fondation. Les contrats qui ont pour objet de garantir l’affectation du parc, la diminution ou l’agrandissement de celui-ci ou les indemnités qui en découlent sont soumis à l’approbation du Conseil fédéral.
 
-<sup>3</sup> La Commission du Parc national édicte, d’entente avec le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^art_5t-1], des règlements concernant l’administration et le gardiennage du parc.
+<sup>3</sup> La Commission du Parc national édicte, d’entente avec le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^art_5-1], des règlements concernant l’administration et le gardiennage du parc.
 
-[^art_5t-1]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette modification dans tout le présent texte.
+[^art_5-1]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles ([RO **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)). Il a été tenu compte de cette mod. dans tout le texte.
 
 ## Art. 6 Succession juridique <a id="art-6"></a>
 
@@ -99,19 +97,19 @@ Le canton des Grisons édicte, après avoir entendu la Commission du Parc nation
 
 <sup>2</sup> La comptabilité est vérifiée par le Contrôle fédéral des finances.
 
-<sup>3</sup> Le recours contre les décisions de la Commission du Parc national est régi par les dispositions générales de la procédure fédérale.[^art_9surveillance-1]
+<sup>3</sup> Le recours contre les décisions de la Commission du Parc national est régi par les dispositions générales de la procédure fédérale.[^art_9-1]
 
-[^art_9surveillance-1]: Nouvelle teneur selon le ch. 44 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^art_9-1]: Nouvelle teneur selon le ch. 44 de l’annexe à la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ## Art. 10 Dispositions finales <a id="art-10"></a>
 
-<sup>1</sup> L’arrêté fédéral du 7 octobre 1959 concernant le Parc national suisse dans le canton des Grisons[^art_10dispositions-1] est abrogé.
+<sup>1</sup> L’arrêté fédéral du 7 octobre 1959 concernant le Parc national suisse dans le canton des Grisons[^art_10-1] est abrogé.
 
 <sup>2</sup> La présente loi est soumise au référendum facultatif.
 
 <sup>3</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 15 avril 1981[^art_10dispositions-2]
+Date de l’entrée en vigueur: 15 avril 1981[^art_10-2]
 
-[^art_10dispositions-1]: [RO 1961 895]
-[^art_10dispositions-2]: ACF du 28 janv. 1981 (RO 1981 238)
+[^art_10-1]: [[RO **1961** 895](https://fedlex.data.admin.ch/eli/oc/1961/882_895_915)]
+[^art_10-2]: ACF du 28 janv. 1981
