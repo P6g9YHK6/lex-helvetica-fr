@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [811.13.1](811.13.1%20R%C3%A8glement%20sur%20les%20m%C3%A9decins%20chefs%20de%20d%C3%A9partement%2C%20les%20m%C3%A9decins%20chefs%20de%20service%2C%20les%20m%C3%A9decins%E2%80%A6%20%28R.Med%29.md) | Règlement sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins agréés et médecins hospitaliers du CHUV | R.Med | 2003-01-01 | 2009-01-01 |
+| [811.13.1](811.13.1%20R%C3%A8glement%20sur%20les%20m%C3%A9decins%20chefs%20de%20d%C3%A9partement%2C%20les%20m%C3%A9decins%20chefs%20de%20service%2C%20les%20m%C3%A9decins%E2%80%A6%20%28R.m%C3%A9d%29.md) | Règlement sur les médecins chefs de département, les médecins chefs de service, les médecins cadres, les médecins agréés et les médecins hospitaliers du CHUV | R.méd | 2003-01-01 | 2017-01-01 |
