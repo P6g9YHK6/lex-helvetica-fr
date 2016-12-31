@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [559.2](559.2%20Convention%20sur%20les%20frais%20d%E2%80%99interventions%20de%20police%20extracantonales%20selon%20l%E2%80%99article%2016%E2%80%A6%20%28IKAPOL%29.md) | Convention sur les frais d’interventions de police extracantonales selon l’article 16 de la Constitution fédérale | IKAPOL | 1981-05-04 | 1981-05-04 |
-| [559.3](559.3%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande.md) | Concordat réglant la coopération en matière de police en Suisse romande |  | 1992-01-10 | 1992-01-10 |
+| [559.3](559.3%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande.md) | Concordat réglant la coopération en matière de police en Suisse romande |  | 1992-01-10 | 2017-01-01 ([FR 2015_032](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4191/pdf_file)) |
 | [559.5](559.5%20Convention%20relative%20aux%20transports%20de%20police.md) | Convention relative aux transports de police |  | 1910-01-01 | 1910-01-01 |
 | [559.6](559.6%20Concordat%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9%20%28CES%29.md) | Concordat sur les entreprises de sécurité | CES | 1999-01-01 | 2014-04-01 ([FR 2013_071](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3759/pdf_file)) |
 | [559.61](559.61%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20du%20concordat%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9.md) | Arrêté d'exécution du concordat sur les entreprises de sécurité |  | 1999-01-01 | 2016-01-01 ([FR 2015_133](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4411/pdf_file)) |
