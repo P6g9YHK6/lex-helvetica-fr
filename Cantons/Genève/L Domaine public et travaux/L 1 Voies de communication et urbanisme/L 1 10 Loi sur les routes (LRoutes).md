@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2016-11-19"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -28,9 +28,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 Conformément à la loi sur le domaine public, du 24 juin 1961, les voies publiques cantonales et communales affectées par l’autorité compétente à l’usage commun font partie du domaine public.
 
-#### Section 2(43) Plan d’actions du réseau routier
+#### Section 2(44) Plan d’actions du réseau routier
 
-##### Art. 2(43) Plan d’actions du réseau routier <a id="art-2"></a>
+##### Art. 2(44) Plan d’actions du réseau routier <a id="art-2"></a>
 
 Le Conseil d’Etat établit un plan d’actions du réseau routier, formé par les voies publiques, qui détermine l’évolution de la gestion de la circulation pour une période pluriannuelle.
 
@@ -46,7 +46,7 @@ Le Conseil d’Etat établit un plan d’actions du réseau routier, formé par 
 
 ##### Art. 3B(27) Organisation <a id="art-3b"></a>
 
-1 La continuité de la circulation est garantie à chaque intersection du réseau primaire et/ou du réseau secondaire. 2 Les réseaux primaire et secondaire sont affectés prioritairement au trafic motorisé public et privé. Leur aménagement est conçu dans ce sens. Pour le surplus, l’utilisation du réseau routier par les autres modes de transport est organisée selon les modalités prévues dans la loi pour une mobilité cohérente et équilibrée, du 5 juin 2016.(43) 3 Les lignes de transports publics à fréquence élevée font, en principe, partie du réseau primaire ou secondaire. 4 Les réseaux routiers primaire, secondaire et de quartier sont accessibles en tout temps aux entreprises effectuant des prestations de trafic professionnel au moyen de véhicules utilitaires clairement identifiés.(41)
+1 La continuité de la circulation est garantie à chaque intersection du réseau primaire et/ou du réseau secondaire. 2 Les réseaux primaire et secondaire sont affectés prioritairement au trafic motorisé public et privé. Leur aménagement est conçu dans ce sens. Pour le surplus, l’utilisation du réseau routier par les autres modes de transport est organisée selon les modalités prévues dans la loi pour une mobilité cohérente et équilibrée, du 5 juin 2016.(44) 3 Les lignes de transports publics à fréquence élevée font, en principe, partie du réseau primaire ou secondaire. 4 Les réseaux routiers primaire, secondaire et de quartier sont accessibles en tout temps aux entreprises effectuant des prestations de trafic professionnel au moyen de véhicules utilitaires clairement identifiés.(41)
 
 ##### Art. 3C(27) Compétences <a id="art-3c"></a>
 
@@ -104,7 +104,7 @@ Projets importants relatifs à des routes cantonales 1 Le Grand Conseil est comp
 
 #### Art. 13 Travaux <a id="art-13"></a>
 
-1 Les propriétaires privés sont tenus de tolérer sur leurs fond les passages, dépôts et travaux qu’exigent l’entretien et la surveillance des ouvrages dépendant de la voie publique et des canalisations des services publics qui s’y trouvent, sous réserve de la réparation du préjudice causé. 2 Les indemnités sont fixées, sur requête de la partie la plus diligente, par le Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(36).(35)
+1 Les propriétaires privés sont tenus de tolérer sur leurs fond les passages, dépôts et travaux qu’exigent l’entretien et la surveillance des ouvrages dépendant de la voie publique et des canalisations des services publics qui s’y trouvent, sous réserve de la réparation du préjudice causé. 2 Les indemnités sont fixées, sur requête de la partie la plus diligente, par le Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(36).
 
 ### Section 6 Sécurité de la circulation
 
@@ -185,9 +185,9 @@ Le département contrôle l’emploi des sommes allouées aux communes à titre 
 
 1 Lorsqu’une voie publique sépare 2 communes, une convention doit intervenir entre elles pour l’acquisition des terrains, l’exécution des travaux, l’entretien, l’éclairage et la signalisation. 2 Si les parties ne peuvent s’entendre, le Conseil d’Etat tranche le différend.
 
-#### Art. 30(25) Travaux d’office <a id="art-30"></a>
+#### Art. 30(43) Travaux d’office <a id="art-30"></a>
 
-Lorsqu’une commune, mise en demeure par le Conseil d’Etat d’élargir, d’entretenir une voie publique communale, ou de réaliser une telle voie prévue par un plan localisé de quartier dans le délai fixé par les articles 3 de la loi générale sur les zones de développement, du 29 juin 1957, et de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, n’exécute pas les travaux nécessaires, ceux-ci peuvent être exécutés d’office, par l’Etat, aux frais de cette commune.
+Lorsqu’une commune, mise en demeure par le département de réaliser une voie publique communale ou de modifier ou d’effectuer l’adaptation d’une telle voie, cas échéant prévue par un plan localisé de quartier, conformément à l’article 3C de la loi générale sur les zones de développement, du 29 juin 1957, et à l’article 3 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, n’exécute pas les travaux nécessaires, ceux-ci peuvent être exécutés d’office, par le canton, aux frais de cette commune.
 
 ### Section 3 Trottoirs
 
@@ -218,7 +218,7 @@ L’autorité compétente exécute ou fait exécuter les travaux avec les matér
 
 #### Art. 35 Champ d’application <a id="art-35"></a>
 
-1 Sont soumis aux dispositions du présent chapitre non seulement les chemins privés qui sont immatriculés comme tels au registre foncier mais toute parcelle de terrain présentant le caractère d’un passage ouvert au public, à l’exception des passages servant exclusivement de desserte agricole. Immatriculation 2 Ces chemins doivent être immatriculés au registre foncier à la diligence des propriétaires. 3 A défaut, la commune fait procéder d’office à l’immatriculation aux frais des intéressés. 4 Les chemins créés dans le cadre d’un remaniement parcellaire sont soumis à la loi sur les améliorations foncières, du 5 juin 1987. (14)
+1 Sont soumis aux dispositions du présent chapitre non seulement les chemins privés qui sont immatriculés comme tels au registre foncier mais toute parcelle de terrain présentant le caractère d’un passage ouvert au public, à l’exception des passages servant exclusivement de desserte agricole. Immatriculation 2 Ces chemins doivent être immatriculés au registre foncier à la diligence des propriétaires. 3 A défaut, la commune fait procéder d’office à l’immatriculation aux frais des intéressés. Améliorations foncières 4 Les chemins créés dans le cadre d’un remaniement parcellaire sont soumis à la loi sur les améliorations foncières, du 5 juin 1987. (14)
 
 ### Section 2 Immatriculation de nouveaux chemins privés
 
@@ -625,4 +625,5 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 | 40. n.t. : 2/2 | 14.11.2014 | 17.01.2015 |
 | 41. n. : 3B/4; n.t. : 3/1, 3B/2 | 05.12.2014 | 07.02.2015 |
 | 42. n.t. : 14/4 | 24.09.2015 | 21.11.2015 |
-| 43. n.t. : section 2 du chap. I, 2, 3B/2 | 23.09.2016 | 19.11.2016 |
+| 43. n.t. : 30 | 01.09.2016 | 01.01.2017 |
+| 44. n.t. : section 2 du chap. I, 2, 3B/2 | 23.09.2016 | 19.11.2016 |

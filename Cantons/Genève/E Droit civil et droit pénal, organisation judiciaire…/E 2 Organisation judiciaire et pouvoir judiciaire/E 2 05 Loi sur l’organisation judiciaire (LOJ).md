@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2016-08-27"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -836,7 +836,7 @@ Le Tribunal criminel connaît des infractions à propos desquelles le Ministère
 
 ###### Art. 101 Composition <a id="art-101"></a>
 
-1 Le Tribunal d’application des peines et des mesures siège dans la composition d’un juge unique. 2 Toutefois, il siège dans la composition de 3 juges dans les procédures postérieures aux jugements rendus par le Tribunal correctionnel ou le Tribunal criminel.
+1 Le Tribunal d’application des peines et des mesures siège dans la composition d’un juge unique. 2 Toutefois, il siège dans la composition de 3 juges dans les procédures postérieures aux jugements rendus par le Tribunal correctionnel ou le Tribunal criminel, relatives aux mesures thérapeutiques et à l’internement (art. 56 à 65 CP) ainsi qu’à la libération conditionnelle de l’exécution d’une peine privative de liberté (art. 86 à 89 CP).(26)
 
 ###### Art. 102 Compétence <a id="art-102"></a>
 
@@ -1008,7 +1008,7 @@ La chambre des prud’hommes connaît :
 
 ###### Art. 127 Composition <a id="art-127"></a>
 
-La chambre pénale de recours siège dans la composition de 3 juges.
+1 La chambre pénale de recours siège dans la composition de 3 juges. 2 L’article 395 CPP est réservé.(26)
 
 ###### Art. 128 Compétence <a id="art-128"></a>
 
@@ -1028,7 +1028,7 @@ La chambre pénale de recours siège dans la composition de 3 juges.
 
 ###### Art. 129 Composition <a id="art-129"></a>
 
-1 La chambre pénale d’appel et de révision siège dans la composition de 3 juges. 2 Lorsqu’elle statue en appel ou en révision des jugements du Tribunal criminel, elle s’adjoint 4 juges assesseurs. (11) 3 Lorsqu’elle statue en appel des jugements du Tribunal des mineurs, elle s’adjoint 2 juges assesseurs, soit un médecin et un spécialiste de l’éducation. (11)
+1 La chambre pénale d’appel et de révision siège dans la composition de 3 juges. 2 Lorsqu’elle statue en appel ou en révision d’un jugement du Tribunal criminel ou connaît d’une demande de révision d’un propre arrêt rendu en appel d’un jugement du Tribunal criminel, elle s’adjoint 4 juges assesseurs.(26) 3 Dans la procédure pénale des mineurs, elle s’adjoint 2 juges assesseurs, soit un médecin et un spécialiste de l’éducation. (26) 4 Lorsque des contraventions font seules l’objet du prononcé attaqué et que l’appel ou la demande de révision ne vise pas une déclaration de culpabilité pour un crime ou un délit, la direction de la procédure statue; dans la procédure pénale des mineurs, elle s’adjoint 2 juges assesseurs, soit un médecin et un spécialiste de l’éducation.(26)
 
 ###### Art. 130 Compétence <a id="art-130"></a>
 
@@ -1226,7 +1226,7 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 
 9\. a. : 134/3d 11.02.2011 01.02.2012
 
-10\. n.t. :134/3a 11.02.2011 01.11.2012
+10\. n.t. : 134/3a 11.02.2011 01.11.2012
 
 11\. n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; 27.05.2011 27.09.2011 n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2e partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2 e partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2e partie, 129/2, 129/3, chap. IV du titre VIII de la 2 e partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3; a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5
 
@@ -1259,3 +1259,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 24\. n.t. : 91/3 12.03.2015 09.05.2015
 
 25\. n. : 145/6 02.06.2016 27.08.2016
+
+26\. n. : 127/2, 129/4; 23.09.2016 01.01.2017 n.t. : 101/2, 129/2, 129/3
