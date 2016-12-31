@@ -4,7 +4,7 @@ nr: "J 6 05"
 title: "Loi sur l’office de l’enfance et de la jeunesse"
 short: "LOJeun"
 link: "https://www.lexfind.ch/fe/de/tol/31222"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -43,7 +43,7 @@ La direction générale de l’office(19) est confiée à un directeur dont les 
 - c) service des loisirs éducatifs(19);
 - d) service de protection des mineurs.(15)
 
-2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office(19).(12)
+2 En outre, l'office pour l'orientation, la formation professionnelle et continue, régi par la loi sur la formation professionnelle, du 15 juin 2007, collabore avec les services de l'office (19).
 
 ### Art. 3 Appartenance <a id="art-3"></a>
 
@@ -164,3 +164,4 @@ Modifications :
 | 19. n.t. : rectification selon 7C/1, B 2 05 (intitulé de la loi, 1, 1A phr. 1, 2/1 phr. 1, 2/1a, 2/1c, 2/2, 5/2, 8 (note), 8/1, 8/2, 13A (note), 13A/1) | 03.06.2013 | 03.06.2013 |
 | 20. n.t. : rectification selon 7C/1, B 2 05 (12/2 phr. 1, 12/7) | 11.11.2013 | 11.11.2013 |
 | 21. n. : 13A/3, 15A; n.t. : 13A/2c | 19.03.2015 | 01.01.2016 |
+| 22. n.t. : rectification selon 7C/1, B 2 05 (2/1c, 13A (note), 13A/1, 13A/3, 15A/3) | 01.01.2017 | 01.01.2017 |
