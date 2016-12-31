@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -11,6 +11,8 @@
 | [A 2 00](A%202%2000%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst-GE%29.md) | Constitution de la République et canton de Genève | Cst-GE | 2005-06-02 | 2016-10-22 |
 | [A 2 04](A%202%2004%20Loi-cadre%20sur%20la%20r%C3%A9partition%20des%20t%C3%A2ches%20entre%20les%20communes%20et%20le%20canton%20%28LRT%29.md) | Loi-cadre sur la répartition des tâches entre les communes et le canton | LRT | 2015-11-21 | 2015-11-21 |
 | [A 2 04.03](A%202%2004.03%20R%C3%A8glement%20sur%20le%20fonds%20de%20r%C3%A9gulation%20dans%20le%20cadre%20de%20la%20r%C3%A9forme%20de%20la%20r%C3%A9partition%20des%20t%C3%A2ches%E2%80%A6%20%28RFRRT%29.md) | Règlement sur le fonds de régulation dans le cadre de la réforme de la répartition des tâches entre les communes et le canton | RFRRT | 2016-08-31 | 2016-08-31 |
+| [A 2 05](A%202%2005%20Loi%20sur%20la%20r%C3%A9partition%20des%20t%C3%A2ches%20entre%20les%20communes%20et%20le%20canton%20%281er%20train%2C%20LRT-1%29.md) | Loi sur la répartition des tâches entre les communes et le canton (1er train) | LRT-1 | 2017-01-01 | 2017-01-01 |
+| [A 2 06](A%202%2006%20Loi%20sur%20la%20r%C3%A9partition%20des%20t%C3%A2ches%20entre%20les%20communes%20et%20le%20canton%20en%20mati%C3%A8re%E2%80%A6%20%282e%20train%2C%20LRT-2%29.md) | Loi sur la répartition des tâches entre les communes et le canton en matière de culture (2e train) | LRT-2 | 2017-01-01 | 2017-01-01 |
 | [A 2 08](A%202%2008%20Loi%20sur%20l%E2%80%99information%20du%20public%2C%20l%E2%80%99acc%C3%A8s%20aux%20documents%20et%20la%20protection%20des%20donn%C3%A9es%E2%80%A6%20%28LIPAD%29.md) | Loi sur l’information du public, l’accès aux documents et la protection des données personnelles | LIPAD | 2002-03-01 | 2015-03-21 |
 | [A 2 08.01](A%202%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27information%20du%20public%2C%20l%27acc%C3%A8s%20aux%20documents%E2%80%A6%20%28RIPAD%29.md) | Règlement d'application de la loi sur l'information du public, l'accès aux documents et la protection des données personnelles | RIPAD | 2011-12-29 | 2016-08-29 |
 | [A 2 09](A%202%2009%20Loi%20instituant%20les%20num%C3%A9ros%20d%E2%80%99identification%20personnels%20communs%20%28LNIP%29.md) | Loi instituant les numéros d’identification personnels communs | LNIP | 2013-12-01 | 2013-12-01 |
@@ -25,6 +27,6 @@
 | [A 2 55](A%202%2055%20Loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20%C3%A9trangers%20%28LIEtr%29.md) | Loi sur l’intégration des étrangers | LIEtr | 2001-09-15 | 2015-12-19 |
 | [A 2 55.01](A%202%2055.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20%C3%A9trangers%20%28RIEtr%29.md) | Règlement d’application de la loi sur l’intégration des étrangers | RIEtr | 2001-09-15 | 2015-12-19 |
 | [A 2 60](A%202%2060%20Loi%20sur%20l%E2%80%99action%20publique%20en%20vue%20d%E2%80%99un%20d%C3%A9veloppement%20durable%20%28Agenda%2021%2C%20LDD%29.md) | Loi sur l’action publique en vue d’un développement durable (Agenda 21) | LDD | 2003-01-11 | 2016-01-01 |
-| [A 2 65](A%202%2065%20Loi%20sur%20les%20relations%20et%20le%20d%C3%A9veloppement%20de%20la%20Gen%C3%A8ve%20internationale%20%28LGI%29.md) | Loi sur les relations et le développement de la Genève internationale | LGI | 2005-03-01 | 2015-12-19 |
+| [A 2 65](A%202%2065%20Loi%20sur%20les%20relations%20et%20le%20d%C3%A9veloppement%20de%20la%20Gen%C3%A8ve%20internationale%20%28LGI%29.md) | Loi sur les relations et le développement de la Genève internationale | LGI | 2005-03-01 | 2017-01-01 |
 | [A 2 70](A%202%2070%20Loi%20relative%20%C3%A0%20la%20politique%20de%20coh%C3%A9sion%20sociale%20en%20milieu%20urbain%20%28LCSMU%29.md) | Loi relative à la politique de cohésion sociale en milieu urbain | LCSMU | 2013-03-27 | 2015-12-19 |
 | [A 2 70.01](A%202%2070.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20relative%20%C3%A0%20la%20politique%20de%20coh%C3%A9sion%20sociale%20en%20milieu%20urbain%20%28RCSMU%29.md) | Règlement d'application de la loi relative à la politique de cohésion sociale en milieu urbain | RCSMU | 2013-03-27 | 2015-12-19 |
