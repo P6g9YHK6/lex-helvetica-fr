@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [232.112.1](232.112.1%20Ordonnance%20sur%20l%27utilisation%20des%20indications%20de%20provenance%20suisses%20pour%20les%20denr%C3%A9es%E2%80%A6%20%28OIPSD%29.md) | Ordonnance du 2 septembre 2015 sur l'utilisation des indications de provenance suisses pour les denrées alimentaires (OIPSD) | OIPSD | 2017-01-01 | 2017-01-01 ([RO 2015 3659](https://fedlex.data.admin.ch/eli/oc/2015/611)) |
 | [232.112.11](232.112.11%20Ordonnance%20du%20DEFR%20sur%20l%27utilisation%20des%20indications%20de%20provenance%20suisses%20pour%E2%80%A6%20%28OIPSD-DEFR%29.md) | Ordonnance du DEFR du 15 novembre 2016 sur l'utilisation des indications de provenance suisses pour les denrées alimentaires (OIPSD-DEFR) | OIPSD-DEFR | 2017-01-01 | 2017-01-01 ([RO 2016 4231](https://fedlex.data.admin.ch/eli/oc/2016/709)) |
 | [232.112.2](232.112.2%20Ordonnance%20sur%20le%20registre%20des%20appellations%20d%27origine%20et%20des%20indications%20g%C3%A9ographiques%20pour%E2%80%A6.md) | Ordonnance du 2 septembre 2015 sur le registre des appellations d'origine et des indications géographiques pour les produits non agricoles (Ordonnance sur les AOP et les IGP non agricoles) |  | 2017-01-01 | 2017-01-01 ([RO 2015 3669](https://fedlex.data.admin.ch/eli/oc/2015/612)) |
+| [232.112.3](232.112.3%20Ordonnance%20sur%20l%27utilisation%20des%20indications%20de%20provenance%20suisses%20pour%20les%20produits%20cosm%C3%A9tiques.md) | Ordonnance du 23 novembre 2016 sur l'utilisation des indications de provenance suisses pour les produits cosmétiques |  | 2017-01-01 | 2017-01-01 ([RO 2016 4521](https://fedlex.data.admin.ch/eli/oc/2016/737)) |
 | [232.119](232.119%20Ordonnance%20r%C3%A9glant%20l%27utilisation%20du%20nom%20%C2%ABSuisse%C2%BB%20pour%20les%20montres.md) | Ordonnance du 23 décembre 1971 réglant l'utilisation du nom «Suisse» pour les montres |  | 1972-01-01 | 2017-01-01 ([RO 2016 2593](https://fedlex.data.admin.ch/eli/oc/2016/406)) |
 | [232.12](232.12%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20designs%20%28Loi%20sur%20les%20designs%2C%20LDes%29.md) | Loi fédérale du 5 octobre 2001 sur la protection des designs (Loi sur les designs, LDes) | LDes | 2002-07-01 | 2017-01-01 ([RO 2015 3631](https://fedlex.data.admin.ch/eli/oc/2015/609)) |
 | [232.121](232.121%20Ordonnance%20sur%20la%20protection%20des%20designs%20%28Ordonnance%20sur%20les%20designs%2C%20ODes%29.md) | Ordonnance du 8 mars 2002 sur la protection des designs (Ordonnance sur les designs, ODes) | ODes | 2002-07-01 | 2014-09-01 ([RO 2014 2051](https://fedlex.data.admin.ch/eli/oc/2014/354)) |
