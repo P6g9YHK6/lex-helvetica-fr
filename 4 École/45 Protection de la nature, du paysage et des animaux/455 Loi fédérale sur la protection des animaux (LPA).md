@@ -3,8 +3,8 @@ sr: "455"
 title: "Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)"
 short: "LPA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20140501/fr"
-version_date: "2014-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20170101/fr"
+version_date: "2017-01-01"
 type: "Loi fédérale"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LPA)
 
-du 16 décembre 2005 (Etat le 1<sup>er</sup> mai 2014)
+du 16 décembre 2005 (Etat le 1<sup>er</sup> janvier 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -288,7 +288,7 @@ Information du public
 <sup>3</sup> Il règle les modalités, notamment le degré de précision des informations que doivent fournir les personnes responsables de l’expérience. Ce faisant, il tient compte des intérêts privés ou publics prépondérants dignes de protection.
 
 [^art_20a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2012 6279, 2013 3707; FF 2011 6505). 
-[^art_20a-2]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte. 
+[^art_20a-2]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte. 
 
 ## Section 6a[^section_6a26-1]
 
@@ -308,9 +308,11 @@ But et contenu
 - b. données sur les autorisations et sur la surveillance des expériences sur les animaux;
 - c. données sur les autorisations d’exploiter un établissement qui détient des animaux destinés à l’expérimentation, qui les élève ou qui en fait le commerce et sur la surveillance de ces établissements;
 - d. données sur les annonces des lignées ou des souches animales présentant un phénotype invalidant;
-- e. données relatives à la formation de base, à la formation qualifiante et à la formation continue;
+- e.[^art_20b-1] données relatives à la formation et à la formation continue;
 - f. données nécessaires à la publication de la statistique annuelle de l’expérimentation animale;
 - g. données nécessaires à la gestion des utilisateurs et du système.
+
+[^art_20b-1]: Nouvelle teneur selon le ch. 20 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265). 
 
 ### Art. 20c <a id="art-20c"></a>
 
