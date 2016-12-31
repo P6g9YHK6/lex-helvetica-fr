@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2016-11-01"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er novembre 2016
+### 1er janvier 2017
 
 ### Champ d'application
 
@@ -2045,6 +2045,18 @@ Le Conseil communal soumet obligatoirement au vote du peuple toute contribution 
 
 <sup>2</sup> Si le texte n'est pas susceptible d'une publication intégrale, il suffit d'en publier l'intitulé, accompagné de la mention que le texte intégral peut être consulté au bureau communal.
 
+##### Annonce préalable
+
+###### Art. 129a[^art_129a-1] <a id="art-129a"></a>
+
+<sup>1</sup> Pour les arrêtés et règlements du Conseil général relatifs à un plan d'affectation communal, l'annonce préalable du référendum, signée par cinq électrices ou électeurs, doit être déposée au Conseil communal dans les 10 jours à compter de la publication de l'acte attaqué.
+
+<sup>2</sup> Le Conseil communal contrôle sans délai que les noms des signataires figurent sur le registre des électrices et électeurs au niveau communal le jour où l'annonce a été déposée.
+
+<sup>3</sup> L'article 130, alinéa 2 est applicable par analogie au dépôt de l'annonce au Conseil communal.
+
+[^art_129a-1]: Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017
+
 ##### Délai pour la demande de référendum
 
 ###### Art. 130[^art_130-1] <a id="art-130"></a>
@@ -2089,15 +2101,15 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 [^art_133-1]: Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 
-## Titre IV A[^titre_iv_a139-1]
+## Titre IV A[^titre_iv_a140-1]
 
-[^titre_iv_a139-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^titre_iv_a140-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des partis politiques, des campagnes électorales et des votations 
 
-### Chapitre premier[^chapitre_premier140-1]
+### Chapitre premier[^chapitre_premier141-1]
 
-[^chapitre_premier140-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_premier141-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
 
@@ -2150,9 +2162,9 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 [^art_133e-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 [^art_133e-2]: RSN 601.8
 
-### Chapitre 2[^chapitre_2147-1]
+### Chapitre 2[^chapitre_2148-1]
 
-[^chapitre_2147-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_2148-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des partis politiques
 
@@ -2182,7 +2194,7 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 #### Dons à un parti politique:
 
-#### 1. Principe de
+#### 1. Principe de l'annonce
 
 ##### Art. 133h[^art_133h-1] <a id="art-133h"></a>
 
@@ -2220,9 +2232,9 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 [^art_133j-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-### Chapitre 3[^chapitre_3153-1]
+### Chapitre 3[^chapitre_3154-1]
 
-[^chapitre_3153-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_3154-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des autres structures agissantes en matière d'élection et de votation 
 
@@ -2236,7 +2248,7 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 [^art_133k-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-#### Droit applicable à ces groupements
+#### Droit applicable à ces groupements de personnes
 
 ##### Art. 133l[^art_133l-1] <a id="art-133l"></a>
 
@@ -2244,9 +2256,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_133l-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-### Chapitre 4[^chapitre_4156-1]
+### Chapitre 4[^chapitre_4157-1]
 
-[^chapitre_4156-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_4157-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des candidates et des candidats à une élection, des comités d'initiative et des référendaires 
 
@@ -2432,7 +2444,9 @@ Le code pénal neuchâtelois, du 20 novembre 1940[^art_139-1], est modifié comm
 
 La loi sur les communes, du 21 décembre 1964[^art_142-1], est modifiée comme il suit:
 
-Art. 17, al. 2[^art_142-2] Art. 20 – Abrogé.
+Art. 17, al. 2[^art_142-2]
+
+Art. 20 – Abrogé.
 
 Art. 21 – Abrogé.
 
@@ -2609,7 +2623,7 @@ Délai 127
 
 #### Section 2: Référendum facultatif
 
-Principe et objet 128 Publication 129 Délai pour la demande de référendum 130 Renvoi 131
+Principe et objet 128 Publication 129 Annonce préalable 129a Délai pour la demande de référendum 130 Renvoi 131
 
 ### Chapitre 3 Référendum en matière intercommunale
 
@@ -2619,8 +2633,9 @@ Principe et objet 132 Renvoi 133
 
 ### Chapitre 1 Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
 
-Publicité des comptes 133a Financement des partis 1. Indemnité annuelle 133b 2. Versement et droit à l'indemnité 133c 3. Conditions de versement de l'indemnité 133d
+Publicité des comptes 133a Financement des partis 1. Indemnité annuelle 133b 2. Versement et droit à l'indemnité 133c
 
+- 3. Conditions de versement de l'indemnité 133d
 - 4. Nature de l'indemnité 133e
 
 ### Chapitre 2 Transparence du financement des partis politiques
