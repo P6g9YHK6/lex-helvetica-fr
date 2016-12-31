@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2014-01-01 ([RO 2013 907](https://fedlex.data.admin.ch/eli/oc/2013/184)) |
+| [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2017-01-01 ([RO 2016 689](https://fedlex.data.admin.ch/eli/oc/2016/132)) |
 | [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2016-06-13 ([RO 2016 179](https://fedlex.data.admin.ch/eli/oc/2016/24)) |
 | [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20%28maladie%E2%80%A6%20%282008%29.md) | Ordonnance de l'OVF du 23 mai 2008 concernant la vaccination contre la fièvre catarrhale du mouton (maladie de la langue bleue) en 2008 |  | 2008-06-01 | 2008-06-01 ([RO 2008 2303](https://fedlex.data.admin.ch/eli/oc/2008/335)) |
 | [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20en%202009.md) | Ordonnance de l'OVF du 14 janvier 2009 concernant la vaccination contre la fièvre catarrhale du mouton en 2009 |  | 2009-02-01 | 2009-02-01 ([RO 2009 3543](https://fedlex.data.admin.ch/eli/oc/2009/440)) |
