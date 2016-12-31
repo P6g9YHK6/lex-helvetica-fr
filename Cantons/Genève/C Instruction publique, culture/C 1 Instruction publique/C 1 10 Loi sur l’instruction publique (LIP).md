@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2016-01-01"
+version_date: "2017-01-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -638,7 +638,7 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 
 ### Art. 106 Enseignement de base dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre <a id="art-106"></a>
 
-1 L’Etat est garant de l’accès le plus large possible à un enseignement de base non professionnel de qualité dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre. 2 Le département peut déléguer à des écoles ou instituts à but non lucratif qu’il accrédite la réalisation d’une mission d’enseignement de base, soit au Conservatoire de musique de Genève, à l’Institut Jaques-Dalcroze, au Conservatoire populaire de musique ainsi qu’à d’autres entités. 3 Un contrat de prestations pluriannuel est conclu par le département avec chaque école de musique accréditée. Confédération des écoles genevoises de musique (CEGM) 4 Les écoles de musique accréditées s’associent pour constituer la Confédération des écoles genevoises de musique. Cette dernière a pour mission de piloter et de coordonner la réalisation d’une palette d’enseignements de base répondant aux exigences de qualité, de diversité, de complémentarité, d’équité et de continuité. Dans ce cadre, elle veille à corriger les inégalités de chance de réussite dans les 4 domaines considérés. En outre, elle garantit l’articulation des enseignements de base avec la formation professionnelle subséquente en hautes écoles. De plus, elle veille à l’organisation et à la gestion optimales des services et ressources mis en commun par les écoles accréditées. Par ailleurs, elle collabore étroitement avec l’école publique dans la recherche d’une articulation optimale des enseignements de base dispensés dans les écoles accréditées, d’une part, et dans les établissements scolaires publics, d’autre part. A cet effet, elle est mise au bénéfice d’une convention d’objectifs pluriannuels. Enseignement professionnel en hautes écoles 5 Demeurent réservées :
+1 L’Etat est garant de l’accès le plus large possible à un enseignement de base non professionnel de qualité dans les domaines de la musique, de la rythmique Jaques-Dalcroze, de la danse et du théâtre. 2 Le département peut déléguer à des écoles ou instituts à but non lucratif qu’il accrédite la réalisation d’une mission d’enseignement de base, soit au Conservatoire de musique de Genève, à l’Institut Jaques-Dalcroze, au Conservatoire populaire de musique ainsi qu’à d’autres entités. 3 Un contrat de prestations pluriannuel est conclu par le département avec chaque école de musique accréditée. Confédération des écoles genevoises de musique (CEGM) 4 Les écoles de musique accréditées s’associent pour constituer la Confédération des écoles genevoises de musique. Cette dernière a pour mission de piloter et de coordonner la réalisation d’une palette d’enseignements de base répondant aux exigences de qualité, de diversité, de complémentarité, d’équité et de continuité. Dans ce cadre, elle veille à corriger les inégalités de chance de réussite dans les 4 domaines considérés. En outre, elle garantit l’articulation des enseignements de base avec la formation professionnelle subséquente en hautes écoles. De plus, elle veille à l’organisation et à la gestion optimales des services et ressources mis en commun par les écoles accréditées. Par ailleurs, elle collabore étroitement avec l’école publique dans la recherche d’une articulation optimale des enseignements de base dispensés dans les écoles accréditées, d’une part, et dans les établissements scolaires publics, d’autre part. A cet effet, elle est mise au bénéfice d’une convention d’objectifs pluriannuelle. Enseignement professionnel en hautes écoles 5 Demeurent réservées :
 
 - a) les dispositions de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013, relatives à la formation professionnelle en Haute école de musique;
 - b) les dispositions de la convention intercantonale relative à la Haute école de théâtre de Suisse romande, des 31 mai et 27 septembre 2001, qui assure en exclusivité la formation professionnelle des comédiens et metteurs en scène.
@@ -663,13 +663,13 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 
 ### Art. 111 Organisation <a id="art-111"></a>
 
-1 Les articles 51 à 60 de la loi sur l’administration des communes, du 13 avril 1984, s’appliquent par analogie, l’Etat étant membre du groupement. 2 Les organes du groupement sont :
+1 Les articles 51 à 60 et 91, alinéa 1, lettre g, de la loi sur l'administration des communes, du 13 avril 1984, s'appliquent par analogie. (2) 2 Les organes du groupement sont :
 
 - a) le conseil, organe suprême du groupement, responsable de sa politique générale;
 - b) le comité, responsable de la gestion administrative et financière du groupement ainsi que du maintien de la qualité de la prise en charge sur le plan éducatif;
 - c) la direction en la personne d’un directeur général ou d’une directrice générale.
 
-3 Les statuts du groupement précisent les principes d’admission aux activités parascolaires ainsi que ceux relatifs à l’exclusion.
+3 Les statuts du groupement précisent les principes d’admission aux activités parascolaires ainsi que ceux relatifs à l’exclusion. 4 Les statuts sont soumis à l'approbation du Conseil d'Etat. (2)
 
 ### Art. 112 Dispositions relatives au statut du personnel <a id="art-112"></a>
 
@@ -682,9 +682,9 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 
 3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le droit d’être entendu avant toute décision. 4 L’article 86A de la loi sur l’administration des communes, du 13 avril 1984, est applicable par analogie aux recours contre les décisions relatives au personnel du groupement.
 
-### Art. 113 Participation financière de l’Etat et des communes <a id="art-113"></a>
+### Art. 113(2) Financement <a id="art-113"></a>
 
-1 Une subvention annuelle de fonctionnement est octroyée au titre de participation financière aux frais d’animation et de fonctionnement du groupement. 2 Cette participation se détermine sur la base du budget du groupement. Le budget comprend une contribution parentale, tenant compte de la situation sociale et économique des familles. Toutefois, aucun enfant ne doit être exclu des activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante. 3 Les contributions des communes sont réparties entre elles selon un principe de solidarité défini par le groupement. 4 Dès 2008, les communes accroissent leur participation aux frais d’animation et de fonctionnement du groupement de 50% à 90%, l’Etat réduisant simultanément sa propre participation de 50% à 10%. 5 Le budget annuel du groupement prévoit le montant destiné aux cuisines et restaurants scolaires.
+1 Le budget du groupement comprend une contribution parentale, tenant compte de la situation sociale et économique des familles. Toutefois, aucun enfant ne doit être exclu des activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante. 2 Les contributions des communes couvrent les dépenses du groupement, après déduction des différentes recettes. Ces contributions sont réparties entre les communes selon un principe de solidarité défini par le groupement.
 
 ## Chapitre XVII Dispositions propres aux élèves
 
@@ -895,7 +895,8 @@ Disposition transitoire relative à l’âge de la retraite pour l’enseignemen
 
 ### Lsur l’instruction publique
 
-Modification :
+Modifications :
 
 | 1. n.t. : 147 | 16.10.2015 | 19.12.2015 |
 |---|---|---|
+| 2. n. : 111/4; n.t. : 111/1, 113 | 18.03.2016 | 01.01.2017 |
