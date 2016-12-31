@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [952.1](952.1%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20%28LEPu%29.md) | Loi sur les établissements publics | LEPu | 1996-07-01 | 2013-01-01 ([FR 2012_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3535/pdf_file)) |
+| [952.1](952.1%20Loi%20sur%20les%20%C3%A9tablissements%20publics%20%28LEPu%29.md) | Loi sur les établissements publics | LEPu | 1996-07-01 | 2017-01-01 ([FR 2016_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4753/pdf_file)) |
 | [952.11](952.11%20R%C3%A8glement%20sur%20les%20%C3%A9tablissements%20publics%20%28REPu%29.md) | Règlement sur les établissements publics | REPu | 1993-01-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
 | [952.171](952.171%20Directives%20pour%20la%20construction%20et%20l%E2%80%99am%C3%A9nagement%20des%20%C3%A9tablissements%20publics.md) | Directives pour la construction et l’aménagement des établissements publics |  | 1998-01-01 | 2013-01-01 ([FR 2012_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3599/pdf_file)) |
 | [952.81](952.81%20Arr%C3%AAt%C3%A9%20fixant%20d%C3%A9finitivement%20la%20dur%C3%A9e%20des%20mascarades.md) | Arrêté fixant définitivement la durée des mascarades |  | 1929-01-18 | 1929-01-18 ([FR BL/AGS 1929 f 12 / d 12](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/11353/pdf_file)) |
