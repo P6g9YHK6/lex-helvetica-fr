@@ -2,11 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [931](931%20Mines%20et%20carri%C3%A8res/) | Mines et carrières | <details><summary>2 actes, voir le contenu</summary>📄 <a href="931%20Mines%20et%20carri%C3%A8res/931.1%20Loi%20sur%20l%E2%80%99utilisation%20du%20sous-sol%20%28LUSS%29.md">931.1</a> Loi sur l’utilisation du sous-sol<br>📄 <a href="931%20Mines%20et%20carri%C3%A8res/931.12%20R%C3%A8glement%20concernant%20l%27utilisation%20et%20la%20surveillance%20des%20anciennes%20carri%C3%A8res%20en%20galeries%E2%80%A6.md">931.12</a> Règlement concernant l&#x27;utilisation et la surveillance des anciennes carrières en galeries du Val-de-Travers</details> |
-| [933](933%20Services/) | Services | <details><summary>14 actes, voir le contenu</summary>📂 <a href="933%20Services/933.1%20%C3%89tablissements%20publics/">933.1</a> Établissements publics (4)<br>📂 <a href="933%20Services/933.2%20Tourisme/">933.2</a> Tourisme (3)<br>📂 <a href="933%20Services/933.4%20Cin%C3%A9ma/">933.4</a> Cinéma (4)<br>📂 <a href="933%20Services/933.5%20Loteries%2C%20paris%20professionnels/">933.5</a> Loteries, paris professionnels (3)</details> |
+| [933](933%20Services/) | Services | <details><summary>13 actes, voir le contenu</summary>📂 <a href="933%20Services/933.1%20%C3%89tablissements%20publics/">933.1</a> Établissements publics (3)<br>📂 <a href="933%20Services/933.2%20Tourisme/">933.2</a> Tourisme (3)<br>📂 <a href="933%20Services/933.4%20Cin%C3%A9ma/">933.4</a> Cinéma (4)<br>📂 <a href="933%20Services/933.5%20Loteries%2C%20paris%20professionnels/">933.5</a> Loteries, paris professionnels (3)</details> |
