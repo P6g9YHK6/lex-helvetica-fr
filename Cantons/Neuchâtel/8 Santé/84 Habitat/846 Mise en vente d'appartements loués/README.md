@@ -10,4 +10,4 @@
 |---|---|---|---|---|
 | [846.0](846.0%20Loi%20limitant%20la%20mise%20en%20vente%20d%27appartements%20lou%C3%A9s%20%28LVAL%29.md) | Loi limitant la mise en vente d'appartements loués | LVAL | 1989-07-01 | 2011-01-01 |
 | [846.01](846.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20limitant%20la%20mise%20en%20vente%20d%27appartements%20lou%C3%A9s%20%28RALVAL%29.md) | Règlement d'application de la loi limitant la mise en vente d'appartements loués | RALVAL | 1996-07-01 | 2008-03-05 |
-| [846.02](846.02%20Arr%C3%AAt%C3%A9%20d%C3%A9terminant%20le%20champ%20d%27application%20%282016%29%20de%20la%20loi%20limitant%20la%20mise%20en%20vente%E2%80%A6%20%28LVAL%29.md) | Arrêté déterminant le champ d'application (2016) de la loi limitant la mise en vente d'appartements loués (LVAL) | LVAL | 2006-01-01 | 2016-01-01 |
+| [846.02](846.02%20Arr%C3%AAt%C3%A9%20d%C3%A9terminant%20le%20champ%20d%27application%20de%20la%20loi%20limitant%20la%20mise%20en%20vente%20d%27appartements%E2%80%A6%20%28LVAL%29.md) | Arrêté déterminant le champ d'application de la loi limitant la mise en vente d'appartements loués en 2017 (LVAL) | LVAL | 2006-01-01 | 2017-01-01 |
