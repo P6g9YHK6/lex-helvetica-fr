@@ -17,7 +17,7 @@
 | [701.6](701.6%20Loi%20concernant%20la%20perception%20des%20contributions%E2%80%A6%20%28Loi%20sur%20les%20contributions%20des%20propi%C3%A9taires%20fonciers%29.md) | Loi concernant la perception des contributions de propriétaires fonciers aux frais d'équipements et aux frais d'autres ouvrages publics | Loi sur les contributions des propiétaires fonciers | 1989-01-01 | 1989-01-01 |
 | [702.101](702.101%20D%C3%A9cret%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20r%C3%A9sidences%20secondaires.md) | Décret d'application de la loi fédérale sur les résidences secondaires |  | 2016-01-01 | 2016-01-01 |
 | [704.1](704.1%20Loi%20sur%20les%20itin%C3%A9raires%20de%20mobilit%C3%A9%20de%20loisirs%20%28LIML%29.md) | Loi sur les itinéraires de mobilité de loisirs | LIML | 2006-05-01 | 2012-01-01 |
-| [704.100](704.100%20R%C3%A8glement%20sur%20les%20itin%C3%A9raires%20de%20mobilit%C3%A9%20de%20loisirs%20%28RIML%29.md) | Règlement sur les itinéraires de mobilité de loisirs | RIML | 2006-05-01 | 2012-01-01 |
+| [704.100](704.100%20R%C3%A8glement%20sur%20les%20itin%C3%A9raires%20de%20mobilit%C3%A9%20de%20loisirs%20%28RIML%29.md) | Règlement sur les itinéraires de mobilité de loisirs | RIML | 2006-05-01 | 2017-01-01 |
 | [705.1](705.1%20Loi%20sur%20les%20constructions%20%28LC%29.md) | Loi sur les constructions | LC | 2004-07-01 | 2015-10-09 |
 | [705.100](705.100%20Ordonnance%20sur%20les%20constructions%20%28OC%29.md) | Ordonnance sur les constructions | OC | 2004-06-01 | 2015-06-01 |
 | [705.101](705.101%20D%C3%A9cret%20modifiant%20la%20loi%20sur%20les%20constructions%20%282015%29.md) | Décret modifiant la loi sur les constructions |  | 2015-10-09 | 2015-10-09 |
