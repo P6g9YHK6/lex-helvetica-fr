@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [632.421.0](632.421.0%20Ordonnance%20sur%20les%20droits%20de%20douane%20applicables%20aux%20marchandises%E2%80%A6%20%28Ordonnance%20sur%20le%20libre-%C3%A9change%201%29.md) | Ordonnance du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le trafic avec les États membres de l'UE et de l'AELE (Ordonnance sur le libre-échange 1) |  | 2008-08-01 | 2014-04-01 ([RO 2014 607](https://fedlex.data.admin.ch/eli/oc/2014/134)) |
+| [632.421.0](632.421.0%20Ordonnance%20sur%20les%20droits%20de%20douane%20applicables%20aux%20marchandises%E2%80%A6%20%28Ordonnance%20sur%20le%20libre-%C3%A9change%201%29.md) | Ordonnance du 18 juin 2008 sur les droits de douane applicables aux marchandises dans le trafic avec les États membres de l'UE et de l'AELE (Ordonnance sur le libre-échange 1) |  | 2008-08-01 | 2017-01-01 ([RO 2016 2445](https://fedlex.data.admin.ch/eli/oc/2016/393)) |
