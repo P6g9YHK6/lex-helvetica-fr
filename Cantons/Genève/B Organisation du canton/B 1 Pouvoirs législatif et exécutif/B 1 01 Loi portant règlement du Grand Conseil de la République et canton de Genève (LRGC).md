@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2017-01-01"
+version_date: "2017-01-14"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -387,7 +387,7 @@ Le Mémorial contient notamment :
 
 ### Art. 45(93) Diffusion et archives <a id="art-45"></a>
 
-1 Les séances du Grand Conseil sont retransmises en direct sur le site Internet du Grand Conseil. 2 Les séances enregistrées peuvent être rendues accessibles au public sur le site Internet du Grand Conseil. 3 Dans tous les cas, le Grand Conseil reste propriétaire du son et des images et du droit qui leur est associé. Les demandes d’autorisation d’utilisation des images doivent être adressées au bureau du Grand Conseil qui peut déléguer la compétence de décision au président du Grand Conseil ou au sautier.
+1 Les séances du Grand Conseil sont retransmises en direct sur le site Internet du Grand Conseil, ainsi qu’à la télévision sur un canal hertzien gratuit. (120) 2 Il sera provisionné la somme du coût négocié nécessaire. (120) 3 Les séances enregistrées peuvent être rendues accessibles au public sur le site Internet du Grand Conseil. (120) 4 Dans tous les cas, le Grand Conseil reste propriétaire du son et des images et du droit qui leur est associé. Les demandes d’autorisation d’utilisation des images doivent être adressées au bureau du Grand Conseil qui peut déléguer la compétence de décision au président du Grand Conseil ou au sautier.(120)
 
 ## Chapitre XIA(26) Information des députés et du public
 
@@ -464,7 +464,7 @@ Le bureau fixe les modalités d’accès à la tribune et à la salle réservée
 
 ### Art. 58(38) Maintien de l’ordre <a id="art-58"></a>
 
-1 En cas de nécessité, le président prend toutes les mesures destinées à prévenir le désordre, soit aux tribunes, soit aux abords de la salle des séances. 2 Il peut faire appel à la police cantonale(120), qui est alors placée sous ses ordres.
+1 En cas de nécessité, le président prend toutes les mesures destinées à prévenir le désordre, soit aux tribunes, soit aux abords de la salle des séances. 2 Il peut faire appel à la police cantonale(121), qui est alors placée sous ses ordres.
 
 ### Art. 59 Exclusion des tribunes <a id="art-59"></a>
 
@@ -1857,4 +1857,6 @@ Modifications :
 
 119\. n.t. : 97/6 03.06.2016 27.08.2016
 
-120\. n.t. : rectification selon 7C/1, B 2 05 (58/2) 20.11.2016 20.11.2016
+120\. n. : (d. : 45/2-3 >> 45/3-4) 45/2; n.t. : 45/1 03.11.2016 14.01.2017
+
+121\. n.t. : rectification selon 7C/1, B 2 05 (58/2) 20.11.2016 20.11.2016
