@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2017-01-14"
+version_date: "2017-01-28"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -288,7 +288,7 @@ Les jurés sont chargés du contrôle de l’identité des électeurs et de la s
 
 #### Art. 45 Police du local <a id="art-45"></a>
 
-1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité et de l’économie (61).(9)
+1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité et de l’économie (61).
 
 #### [Art. 46, 47](9) <a id="art-46"></a> <a id="art-47"></a>
 
@@ -718,9 +718,9 @@ L’élection des maires et des adjoints se fait sur le même bulletin qui préc
 
 ###### § 5 Pouvoir judiciaire <a id="art-5-2"></a>
 
-###### Art. 115(53) Mode et date <a id="art-115"></a>
+###### Art. 115(73) Mode et date <a id="art-115"></a>
 
-1 L’élection des magistrats du pouvoir judiciaire, à l’exception de celle des juges prud’hommes, a lieu conformément aux articles 52, 55 et 122 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1er avril au 31 mai. 2 Les magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, entrent en fonction le 1 er juin.
+1 L’élection des magistrats du pouvoir judiciaire, à l’exception de celle des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, a lieu conformément aux articles 52, 55 et 122 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1er avril au 31 mai. 2 Les magistrats du pouvoir judiciaire, à l’exception des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, entrent en fonction le 1er juin.
 
 ###### Art. 116(23) Conditions <a id="art-116"></a>
 
@@ -728,7 +728,7 @@ L’élection des maires et des adjoints se fait sur le même bulletin qui préc
 
 ###### Art. 116A(57) Préavis <a id="art-116a"></a>
 
-1 Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature. 2 Lorsque le préavis est négatif, il en est fait mention dans la notice explicative.
+1 Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature. 2 Lorsque le préavis est négatif, il en est fait mention dans la notice explicative. 3 Le Conseil d’Etat, lorsqu’il publie les délais prévus à l’article 24, alinéa 1, de la présente loi, indique également dans quel délai les candidats qui ne sont pas encore au bénéfice d’un préavis valable doivent en requérir un. Il fixe ce délai après consultation du conseil supérieur de la magistrature.(73)
 
 ###### Art. 117 Bulletin <a id="art-117"></a>
 
@@ -744,25 +744,28 @@ L’élection des maires et des adjoints se fait sur le même bulletin qui préc
 
 1 Les candidats qui se présentent en vue d’exercer une fonction à demi-charge sont traités de la même manière que ceux qui se présentent en vue d’exercer cette fonction à pleine charge, dans les limites de l’article 28, alinéa 2, de la loi sur l’organisation judiciaire, du 26 septembre 2010. 2 Lorsque les postes vacants ne sont pas entièrement pourvus, une nouvelle élection est organisée.
 
-###### § 6 Tribunaux de prud’hommes <a id="art-6-2"></a>
+###### § 6(73) Juges prud’hommes, juges conciliateurs et juges conciliateurs-assesseurs du Tribunal des prud’hommes <a id="art-6-2"></a>
 
-Dispositions générales et élection par le Grand Conseil (17)
+###### Art. 120(73) Généralité <a id="art-120"></a>
 
-###### Art. 120(17) Généralité <a id="art-120"></a>
+1 L’élection des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes a lieu conformément à l’article 123 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1er juillet au 31 décembre. 2 Le titre I de la présente loi s’applique à l’élection des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, sous réserve des articles 121 à 140.
 
-1 L’élection des juges prud’hommes a lieu conformément à l’article 123 de la constitution de la République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1er juillet au 31 décembre.(53) 2 Le titre I de la présente loi s’applique à l’élection des juges prud’hommes, sous réserve des articles 121 à 140.
+###### Art. 121(73) Eligibilité des juges prud’hommes <a id="art-121"></a>
 
-###### Art. 121(17) Eligibilité <a id="art-121"></a>
+1 Sont éligibles les employeurs et salariés, désignés comme tels par les organisations professionnelles :
 
-1 Sont éligibles les employeurs et salariés de nationalité suisse, âgés de 18 ans révolus, ayant exercé pendant 1 an au moins leur activité professionnelle dans le canton, ainsi que les employeurs et salariés étrangers ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton.(53) 2 Sont également éligibles les citoyens suisses liés par des rapports de droit public dans le canton, ou l’ayant été au cours des 12 mois précédant l’élection, âgés de 18 ans révolus, ainsi que les ressortissants étrangers ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton en étant liés par des rapports de travail de droit public.(53) 3 Ne sont pas éligibles, les employeurs ou salariés qui ont subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur, sont tombés en faillite ou ont fait l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur.
+- a) de nationalité suisse, âgés de 18 ans révolus, exerçant depuis 1 an au moins leur activité professionnelle dans le canton ou, pour les personnes sans emploi au moment du dépôt de la candidature, ayant exercé en dernier lieu leur activité professionnelle dans le canton pendant 1 an au moins;
+- b) de nationalité étrangère ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton.
 
-###### Art. 122(17) Mode d’élection <a id="art-122"></a>
+2 L’exercice effectif d’une activité en tant qu’employeur ou salarié, de même que le caractère privé ou public du rapport de travail, n’ont pas d’incidence sur l’éligibilité.
 
-1 Les groupes professionnels sont composés chacun de 15 à 45 prud’hommes employeurs et d’un nombre égal de prud’hommes salariés. (68) 2 Le nombre de juges à élire dans chaque groupe professionnel est fixé par le Conseil d’Etat, après consultation des organisations professionnelles, au moins 3 mois avant les élections. 3 Les prud’hommes sont élus par le Grand Conseil au scrutin de liste. 4 Au premier tour de scrutin, sont élus les candidats qui ont obtenu les deux tiers des suffrages exprimés. En cas d’égalité de suffrages, le candidat le plus âgé est élu. S’il y a égalité de suffrages entre candidats du même âge, il est procédé à un tirage au sort par les soins d’un scrutateur désigné conformément à la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985. 5 Les postes non pourvus au premier tour font l’objet d’un second tour de scrutin, selon les conditions du premier tour et au plus tard 6 semaines après celui-ci. 6 Les postes non pourvus après le deuxième tour de scrutin font l’objet d’une élection complémentaire par les employeurs et les salariés de chaque groupe professionnel, qui élisent séparément leurs prud’hommes, l’élection se faisant au scrutin de liste à la majorité relative.
+###### Art. 122(73) Mode d’élection <a id="art-122"></a>
+
+1 Les groupes professionnels sont composés chacun de 15 à 45 juges prud’hommes employeurs et d’un nombre égal de juges prud’hommes salariés. 2 Neuf mois avant les élections générales des juges prud’hommes, la commission de gestion du pouvoir judiciaire fixe le nombre de juges à élire dans chaque groupe professionnel, après consultation des partenaires sociaux. Elle en informe le Grand Conseil et le Conseil d’Etat. 3 Au premier tour de scrutin, sont élus les candidats qui ont obtenu la majorité absolue des bulletins valables, y compris les bulletins blancs. 4 Les postes non pourvus au premier tour font l’objet d’un second tour de scrutin à la majorité relative lors de la prochaine session ordinaire du Grand Conseil, mais au plus tard 6 semaines après le premier tour. 5 En cas de second tour, les candidatures doivent être déposées au service des votations et élections au plus tard 28 jours avant la date du scrutin.
 
 ###### Art. 123(17) Liste de candidats <a id="art-123"></a>
 
-1 Les organisations professionnelles qui désirent participer à l’élection, déposent au service des votations et élections (34) leur liste de candidats. 2 Les listes de candidats doivent être signées par 20 employeurs ou salariés éligibles, appartenant au même groupe professionnel et déposées le lundi avant midi 5 semaines au moins avant le jour du scrutin. 3 Les listes de candidats doivent porter le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat. 4 Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt. 5 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections (34), au plus tard 2 jours après le dépôt des listes de candidats (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).
+1 Les organisations professionnelles qui désirent participer à l’élection, déposent au service des votations et élections (34) leur liste de candidats. 2 Les listes de candidats doivent être signées par 20 personnes éligibles et déposées le lundi avant midi 5 semaines au moins avant le jour du scrutin. (73) 3 Les listes de candidats doivent porter le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat. 4 Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. L’article 116A, alinéas 1 et 3, de la présente loi est applicable.(73) 5 Les listes sont pourvues d’un numéro d’ordre selon la date de leur dépôt. (73) 6 Le candidat qui ne veut pas être maintenu sur une liste doit en informer, par écrit, le service des votations et élections (34), au plus tard 2 jours après le dépôt des listes de candidats (mercredi à midi). Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel au plus tard 3 jours après le dépôt des listes de candidats (jeudi à midi).(73)
 
 ###### Art. 124(17) Bulletins <a id="art-124"></a>
 
@@ -783,6 +786,10 @@ Les bulletins peuvent contenir moins de noms qu’il n’y a de personnes à él
 
 1 Le vote ne peut s’exercer que par l’utilisation d’un bulletin officiel rempli à la main ou d’un bulletin d’une organisation professionnelle, éventuellement modifié par des inscriptions manuscrites. 2 Le bulletin doit contenir le nom d’un candidat au moins.
 
+###### Art. 127A(73) Election des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes <a id="art-127a"></a>
+
+1 Les juges conciliateurs et les juges conciliateurs-assesseurs du Tribunal des prud’hommes sont élus par le Grand Conseil, selon le même mode que les juges prud’hommes, sur la base d’une liste de candidats établie en commun par les partenaires sociaux, pour la même durée que les juges prud’hommes. 2 Neuf mois avant les élections générales des juges prud’hommes, la commission de gestion du pouvoir judiciaire fixe le nombre des juges conciliateurs et des juges conciliateursassesseurs du Tribunal des prud’hommes à élire, après consultation de la présidence du Tribunal des prud’hommes et des partenaires sociaux. Elle en informe le Grand Conseil et le Conseil d’Etat.
+
 ###### Art. 128(17) Dépouillement <a id="art-128"></a>
 
 Le dépouillement s’opère par les scrutateurs désignés conformément à la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985.
@@ -791,64 +798,15 @@ Le dépouillement s’opère par les scrutateurs désignés conformément à la 
 
 Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de l’élection.
 
-Election complémentaire par les employeurs et salariés (17)
+##### [Art. 130, 131, 132, 133, 134, 135, 136, 137, 138](73) <a id="art-130"></a> <a id="art-131"></a> <a id="art-132"></a> <a id="art-133"></a> <a id="art-134"></a> <a id="art-135"></a> <a id="art-136"></a> <a id="art-137"></a> <a id="art-138"></a>
 
-###### Art. 130(17) Second tour de scrutin <a id="art-130"></a>
+###### Art. 139(73) Election complémentaire <a id="art-139"></a>
 
-1 Le Conseil d’Etat fixe la date du second tour de scrutin 8 semaines au moins avant le dernier jour du scrutin. 2 Dans ce second tour de scrutin, seules peuvent déposer une liste de candidats, conformément à l’article 123, les organisations professionnelles qui ont participé au premier tour. 3 Les élections sont tacites si le nombre de candidats est égal au nombre de postes à pourvoir. 4 La chancellerie d’Etat fait procéder à l’affichage de la convocation des électeurs sur les panneaux officiels et à sa publication dans la Feuille d’avis officielle 4 semaines avant le scrutin.
+1 Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant, en raison soit de nombreux sièges vacants, soit d’une augmentation importante du nombre de litiges, le Tribunal des prud’hommes en informe la commission de gestion du pouvoir judiciaire, laquelle peut, après consultation des organisations professionnelles, demander au Grand Conseil de procéder à un scrutin complémentaire. 2 Il est procédé de même si le Tribunal des prud’hommes constate, en cours de législature, que le nombre de juges conciliateurs ou de juges conciliateurs-assesseurs s’avère insuffisant, en raison de vacance de postes ou d’une augmentation importante du nombre de litiges.
 
-###### Art. 131(17) Qualité d’électeur <a id="art-131"></a>
+###### Art. 140(73) Fin de la fonction <a id="art-140"></a>
 
-1 Sont électeurs, les employeurs et salariés de nationalité suisse, âgés de 18 ans révolus, domiciliés dans le canton et jouissant de leurs droits politiques, qui sont liés par un contrat de travail ou l’ont été au cours des 12 mois précédant l’élection. 2 Sont également électeurs les citoyens suisses liés par des rapports de travail de droit public ou l’ayant été au cours des 12 mois précédant l’élection, âgés de 18 ans révolus, domiciliés dans le canton et jouissant de leurs droits politiques. 3 Les personnes qui engagent une entreprise ou une société par leur signature, individuellement ou collectivement, tels que directeurs, sous-directeurs, gérants ou fondés de pouvoir inscrits au registre du commerce, ainsi que celles qui emploient du personnel de maison sans exercer une profession, sont aussi électeurs en qualité d’employeurs, conformément à l’alinéa 1.
-
-###### Art. 132(17) Rôle des électeurs <a id="art-132"></a>
-
-1 L’office cantonal de la population et des migrations(61) tient à jour un rôle des électeurs pour chaque groupe professionnel. 2 Les électeurs peuvent adresser leurs réclamations concernant leur appartenance à un groupe à l’office cantonal de la population et des migrations (61). 3 L’office cantonal de la population et des migrations(61) peut faire appel aux organisations professionnelles pour examiner les réclamations concernant l’appartenance des électeurs aux divers groupes professionnels.
-
-###### Art. 133(17) Exercice du droit de vote <a id="art-133"></a>
-
-1 Le second tour de scrutin a lieu exclusivement par correspondance, sous réserve de l’article 135. 2 Le vote ne peut s’exercer que par l’utilisation d’un bulletin officiel rempli à la main ou d’un bulletin d’une organisation professionnelle, éventuellement modifié par des inscriptions manuscrites. 3 Le bulletin doit contenir le nom d’un candidat au moins.
-
-###### Art. 134(17) Expédition <a id="art-134"></a>
-
-L’Etat fait parvenir à chaque électeur, 10 jours avant le jour officiel du scrutin :
-
-- a) un bulletin officiel, imprimé par le service des votations et élections (34);
-- b) les bulletins des organisations professionnelles, imprimés par celles-ci;
-- c) une carte de vote mentionnant le groupe professionnel de l’électeur;
-- d) une enveloppe de vote;
-- e) la propagande des organisations professionnelles imprimée selon les instructions du service des votations et élections(34).
-
-###### Art. 135(17) Nouveau matériel de vote <a id="art-135"></a>
-
-1 Les électeurs qui n’ont pas reçu leur matériel de vote ou qui n’étaient pas inscrits au rôle avant l’expédition du matériel et qui ont obtenu leur inscription conformément à l’article 132 peuvent obtenir un nouveau matériel auprès de l’office cantonal de la population et des migrations(61) jusqu’à la clôture du scrutin. 2 Ces électeurs peuvent déposer leur vote dans l’urne de l’office cantonal de la population et des migrations (61) ou voter par correspondance.
-
-###### Art. 136(17) Clôture du scrutin <a id="art-136"></a>
-
-Les enveloppes de vote doivent parvenir au service des votations et élections avant 17 h le jour officiel du scrutin.
-
-###### Art. 137(17) Dépouillement <a id="art-137"></a>
-
-1 Les opérations de dépouillement sont placées sous la responsabilité et le contrôle du service des votations et élections. 2 Le service nomme, sur proposition des organisations professionnelles, 5 délégués par élection pour former les bureaux de dépouillement. 3 Le dépouillement a lieu le lendemain de la clôture du scrutin dans les locaux fixés par le service. 4 Un procès-verbal des opérations de dépouillement est établi et doit être signé par les membres des bureaux de dépouillement.
-
-###### Art. 138(17) Publication des résultats <a id="art-138"></a>
-
-Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de l’élection.
-
-Election complémentaire en cours de législature et fin de la fonction de prud’hommes (17)
-
-###### Art. 139(17) Election complémentaire en cours de législature <a id="art-139"></a>
-
-Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant, en raison soit de nombreux sièges vacants, soit d’une augmentation importante du nombre de litiges, le président ou le vice-président du groupe concerné en informe le Conseil d’Etat, lequel peut décider, après consultation des organisations professionnelles, de procéder à un scrutin complémentaire.
-
-###### Art. 140(17) Fin de la fonction de prud’hommes <a id="art-140"></a>
-
-1 La fonction de prud’hommes prend fin, sous réserve de l’âge limite fixé par la loi sur l’organisation judiciaire, du 26 septembre 2010 (44) :
-
-- a) lorsque le titulaire employeur ou salarié : 1° a subi une condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur, 2° est tombé en faillite ou a été l’objet d’un acte de défaut de biens délivré dans des conditions portant atteinte à la probité et à l’honneur;
-- b) lorsque le titulaire employeur devient salarié ou inversement.
-
-2 Tout prud’homme qui tombe sous le coup des dispositions de l’alinéa 1 est tenu d’en aviser immédiatement le département de la sécurité et de l’économie (61). 3 Le greffier des tribunaux de prud’hommes signale d’office et sans délai au département de la sécurité et de l’économie (61) les cas de fin de fonction dont il a connaissance. 4 Ce département informe aussitôt l’intéressé que sa fonction prend fin immédiatement.
+1 Le juge prud’homme, le juge conciliateur ou le juge conciliateur-assesseur du Tribunal des prud’hommes qui ne satisfait plus aux conditions définies aux articles 5, 6 et 10 de la loi sur l’organisation judiciaire, du 26 septembre 2010, en avise aussitôt la présidence du Tribunal des prud’hommes, respectivement de la chambre des prud’hommes de la Cour de justice. 2 Le Tribunal des prud’hommes, respectivement la chambre des prud’hommes de la Cour de justice, informe d’office et sans délai la commission de gestion du pouvoir judiciaire des cas de fin de fonction dont il ou elle a connaissance. 3 La commission de gestion du pouvoir judiciaire informe l’intéressé que sa fonction prend fin immédiatement.
 
 ###### § 7(31) Cour des comptes <a id="art-7-2"></a>
 
@@ -1071,7 +1029,7 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 ##### Art. 193(57) Dispositions transitoires <a id="art-193"></a>
 
-Modification du 4 octobre 2013 1 L’article 116A n’est applicable qu’à partir de l’élection des magistrats du pouvoir judiciaire du printemps 2014. 2 Lors de l’élection mentionnée à l’alinéa 1, seuls les candidats à un poste de juge titulaire sont tenus de joindre à leur candidature le préavis du conseil supérieur de la magistrature. Modifications du 29 janvier 2016 3 Durant un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, sous réserve de l'article 60, alinéa 8, et de l'alinéa 4 de la présente disposition, le code source des applications permettant de faire fonctionner le vote électronique, de même que les documents liés à la sécurisation du système, ne peuvent être communiqués à des tiers sur la base de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(69) 4 Durant un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, le code source mentionné à l'article 60, alinéa 8, peut être éprouvé, sans toutefois être reproduit, par tout électeur qui justifie d'un intérêt scientifique et purement idéal et qui s'engage à en respecter la confidentialité. Le Conseil d'Etat fixe les conditions et modalités de ce test.(69) 5 A l'échéance d'un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, le Conseil d'Etat présente un rapport au Grand Conseil sur la mise en œuvre de l'article 60, alinéa 8 (publicité du code source).(69) Modifications du 4 novembre 2016 6 Dès l’entrée en vigueur de la loi 11841 du 4 novembre 2016, l’article 60, alinéa 8, mentionné aux alinéas 3 à 5 de la présente disposition, est remplacé par l’article 60B, alinéa 1. (72)
+Modification du 4 octobre 2013 1 L’article 116A n’est applicable qu’à partir de l’élection des magistrats du pouvoir judiciaire du printemps 2014. 2 Lors de l’élection mentionnée à l’alinéa 1, seuls les candidats à un poste de juge titulaire sont tenus de joindre à leur candidature le préavis du conseil supérieur de la magistrature. Modifications du 29 janvier 2016 3 Durant un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, sous réserve de l'article 60, alinéa 8, et de l'alinéa 4 de la présente disposition, le code source des applications permettant de faire fonctionner le vote électronique, de même que les documents liés à la sécurisation du système, ne peuvent être communiqués à des tiers sur la base de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(69) 4 Durant un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, le code source mentionné à l'article 60, alinéa 8, peut être éprouvé, sans toutefois être reproduit, par tout électeur qui justifie d'un intérêt scientifique et purement idéal et qui s'engage à en respecter la confidentialité. Le Conseil d'Etat fixe les conditions et modalités de ce test.(69) 5 A l'échéance d'un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, le Conseil d'Etat présente un rapport au Grand Conseil sur la mise en œuvre de l'article 60, alinéa 8 (publicité du code source).(69) Modifications du 4 novembre 2016 6 Dès l’entrée en vigueur de la loi 11841 du 4 novembre 2016, l’article 60, alinéa 8, mentionné aux alinéas 3 à 5 de la présente disposition, est remplacé par l’article 60B, alinéa 1. (72) Modification du 25 novembre 2016 7 Les modifications découlant de la loi 11958 du 25 novembre 2016 s’appliquent pour la première fois aux élections générales organisées en 2017 pour le mandat débutant le 1 er janvier 2018 ainsi qu’à l’ensemble des opérations préalables nécessaires à leur organisation.(73) 8 Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs du Tribunal des prud’hommes apportées par la loi précitée ne sont pas applicables aux conciliateurs et aux conciliateurs-assesseurs en activité lors de son entrée en vigueur.(73)
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -1224,3 +1182,5 @@ Modifications :
 71\. n. : (d. : 85A/3-4 >> 85A/4-5) 85A/3; 01.09.2016 05.11.2016 n.t. : 85A/1, 85A/2
 
 72\. n. : 14, 56/d, 60A, 60B, 60C, 60D, 164/5, 193/6; 04.11.2016 14.01.2017 n.t. : 3°cons., 4°cons., 4/2, 4/3, 13/2, 17/2, 24/4 phr. 1, 24/5 phr. 1, 52, 54, 60, 62/4, 89/4, 100A/2, 192; a. :188/2 (d. : 188/3 >> 188/2)
+
+73\. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 123/4, 127A, 193/7, 193/8; 25.11.2016 28.01.2017 n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140; a. :sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
