@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2016-04-23"
+version_date: "2017-01-28"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -225,7 +225,7 @@ Les parties procèdent en langue française.
 - a) portant sur les assurances complémentaires à l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mai 1981, y compris celles servies par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004;
 - b) portant sur les assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994, y compris celles servies par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004.
 
-4 Il n’est pas prélevé de frais judiciaires ni alloué de dépens en matière de placement à des fins d’assistance. Les frais d’expertises peuvent être mis à la charge des parties dans l’aisance.
+4 Il n’est pas prélevé de frais judiciaires ni alloué de dépens en matière de placement à des fins d’assistance. Les frais d’expertises peuvent être mis à la charge des parties dans l’aisance. 5 Il n’est pas prélevé de frais pour les litiges concernant les contrats conclus avec les consommateurs (art. 32 CPC). (8)
 
 ### Art. 23 Cas spéciaux <a id="art-23"></a>
 
@@ -315,7 +315,7 @@ La représentation conventionnelle des parties est réservée aux avocats qui, e
 
 ##### Art. 36 Enquête – Etablissement des faits <a id="art-36"></a>
 
-1 Le juge du Tribunal de protection dirige la procédure. 2 Le Tribunal de protection procède à l’instruction complète du dossier. Il établit d’office les faits et procède à toutes mesures probatoires utiles, en particulier il auditionne la personne concernée et convoque les témoins dont il estime la déposition nécessaire. Il peut également requérir tout rapport des organes administratifs ou de police, pièces dont les parties peuvent prendre connaissance pour autant qu’aucun intérêt prépondérant ne s’y oppose. 3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service de protection de l’adulte(2). 4 Les dépositions sont résumées au procès-verbal de l’audience dans ce qu’elles ont d’utile à retenir. Le procès-verbal est signé par le juge et par son greffier. 5 L’instruction a lieu indépendamment de la présence des parties. 6 Le Tribunal de protection peut en tout temps ordonner un complément d’enquête.
+1 Le juge du Tribunal de protection dirige la procédure. 2 Le Tribunal de protection procède à l’instruction complète du dossier. Il établit d’office les faits et procède à toutes mesures probatoires utiles, en particulier il auditionne la personne concernée et convoque les témoins dont il estime la déposition nécessaire. Il peut également requérir tout rapport des organes administratifs ou de police, pièces dont les parties peuvent prendre connaissance pour autant qu’aucun intérêt prépondérant ne s’y oppose. 3 Le Tribunal de protection peut en tout temps requérir la participation à l’audience d’un représentant du service de protection des mineurs ou du service de protection de l’adulte (2). 4 Les dépositions sont résumées au procès-verbal de l’audience dans ce qu’elles ont d’utile à retenir. Le procès-verbal est signé par le juge et par son greffier. 5 L’instruction a lieu indépendamment de la présence des parties. 6 Le Tribunal de protection peut en tout temps ordonner un complément d’enquête.
 
 ##### Art. 37 Citation <a id="art-37"></a>
 
@@ -1422,3 +1422,5 @@ Modifications :
 6\. n.t. : 252 23.01.2015 21.03.2015
 
 7\. n. : (d. : 3/2 >> 3/3) 3/2, 5/1w, 35A, 59A, 78A; 26.02.2016 23.04.2016 n.t. : 3/3, 5/1b, 5/1g, 5/1h, 5/3e, 5/3f, 5/3h, 5/3m, 37/2, 40/1, 52/1, 59, chap. III du titre III, 81/1, 84; a. : 5/1e, 5/2i, 5/3i, 55
+
+8\. n. : 22/5 24.11.2016 28.01.2017

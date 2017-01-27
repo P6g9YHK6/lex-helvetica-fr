@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2017-01-01"
+version_date: "2017-01-28"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -85,7 +85,7 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 - f) jouit d’une bonne réputation et ne fait l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité ou à l’honneur; (11)
 - g) ne fait pas l’objet d’un acte de défaut de biens et n’est pas en état de faillite. (11)
 
-2 Les exigences posées à l’alinéa 1, lettres d et e, ne s’appliquent pas aux juges assesseurs. 3 Les exigences posées à l’alinéa 1, lettres a à e, ne s’appliquent pas aux juges prud’hommes. (3) 4 Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats.
+2 Les exigences posées à l’alinéa 1, lettres d et e, ne s’appliquent pas aux juges assesseurs. 3 Les exigences posées à l’alinéa 1, lettres a à e, ne s’appliquent pas aux juges prud’hommes et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes. (27) 4 Les exigences posées à l’alinéa 1, lettres a à c, ne s’appliquent pas aux juges conciliateurs du Tribunal des prud’hommes. (27) 5 Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats. (27)
 
 ##### Art. 6 Incompatibilités à raison de la fonction <a id="art-6"></a>
 
@@ -101,7 +101,7 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 - h) exercer des fonctions de commissaire ou de membre d’une commission de surveillance, d’une commission des créanciers ou d’une administration spéciale, au sens de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889;(1)
 - i) être membres d’une commission officielle au sens de la loi sur les commissions officielles, du 18 septembre 2009, sauf lorsque la loi prévoit que l’un d’eux est membre de droit d’une commission.(11)
 
-2 L’alinéa 1, lettres c, g et i, ne s’applique pas : (11) a) aux juges prud’hommes;
+2 L’alinéa 1, lettres c, g et i, ne s’applique pas : (11) a) aux juges prud’hommes, aux juges conciliateurs et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes; (27)
 
 - b) aux juges assesseurs;
 - c) aux juges de la Cour d’appel du pouvoir judiciaire.
@@ -154,7 +154,7 @@ Pour autant que le fonctionnement de la juridiction à laquelle ils appartiennen
 
 1 Les magistrats du pouvoir judiciaire doivent se retirer à la fin du mois dans lequel ils atteignent l’âge de 65 ans. 2 Cette limite d’âge est portée à 72 ans pour :
 
-- a) les juges prud’hommes;(11)
+- a) les juges prud’hommes, les juges conciliateurs et les juges conciliateurs-assesseurs du Tribunal des prud’hommes; (27)
 - b) les juges assesseurs;(11)
 - c) les juges suppléants;(11)
 - d) les juges à la Cour d’appel du pouvoir judiciaire. (11)
@@ -242,7 +242,7 @@ Les magistrats sont soumis à la surveillance du conseil supérieur de la magist
 
 ##### Art. 22(17) Préavis <a id="art-22"></a>
 
-1 Celui qui sollicite le préavis du conseil supérieur de la magistrature indique s’il entend briguer un poste de magistrat titulaire, de juge suppléant, de juge assesseur ou de juge prud’homme. 2 Le préavis porte sur les compétences du candidat et son aptitude à devenir magistrat ou à être élu ou réélu dans la catégorie de fonction concernée. Lorsque le préavis est négatif, il est sommairement motivé et mentionne la position du candidat. Lorsque le préavis porte sur un magistrat en fonction, il mentionne les sanctions disciplinaires prononcées contre lui et les procédures disciplinaires en cours. 3 Le conseil peut confier aux services centraux du pouvoir judiciaire la mission de réunir des informations sur le candidat et celle de l’assister dans sa tâche. En cas de préavis négatif, le conseil doit avoir préalablement entendu lui-même le candidat. 4 La participation d’un membre du conseil à une procédure de préavis ne constitue pas une cause ultérieure de récusation.
+1 Celui qui sollicite le préavis du conseil supérieur de la magistrature indique s’il entend briguer un poste de magistrat titulaire, de juge suppléant, de juge assesseur, de juge prud’homme, de juge conciliateur ou de juge conciliateur-assesseur du Tribunal des prud’hommes.(27) 2 Le préavis porte sur les compétences du candidat et son aptitude à devenir magistrat ou à être élu ou réélu dans la catégorie de fonction concernée. Lorsque le préavis est négatif, il est sommairement motivé et mentionne la position du candidat. Lorsque le préavis porte sur un magistrat en fonction, il mentionne les sanctions disciplinaires prononcées contre lui et les procédures disciplinaires en cours. 3 Le conseil peut confier aux services centraux du pouvoir judiciaire la mission de réunir des informations sur le candidat et celle de l’assister dans sa tâche. En cas de préavis négatif, le conseil doit avoir préalablement entendu lui-même le candidat. 4 La participation d’un membre du conseil à une procédure de préavis ne constitue pas une cause ultérieure de récusation.
 
 ##### Art. 23 Rapport annuel <a id="art-23"></a>
 
@@ -855,7 +855,7 @@ Le Tribunal d’application des peines et des mesures exerce les compétences qu
 - c) travailleurs sociaux ou autres spécialistes du domaine social;
 - d) membres d'organisations se vouant statutairement depuis 5 ans au moins à la défense des droits des patients.
 
-4 Les juges assesseurs sont pris en dehors de l’administration. Le Conseil d’Etat en fixe le nombre, après consultation de la commission de gestion. Les exigences de qualification professionnelle et d'expérience des juges assesseurs sont fixées par voie réglementaire.
+4 Les juges assesseurs sont pris en dehors de l’administration. La commission de gestion du pouvoir judiciaire en fixe le nombre. Le Conseil d’Etat fixe par voie réglementaire les exigences de qualification professionnelle et d’expérience des juges assesseurs.(27)
 
 ###### Art. 104(12) Composition <a id="art-104"></a>
 
@@ -907,7 +907,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 #### Art. 114 Dotation <a id="art-114"></a>
 
-1 Le Tribunal administratif de première instance est doté de 5 postes de juge titulaire. (11) 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal administratif de première instance. 3 Des juges assesseurs sont rattachés au Tribunal administratif de première instance. Ils sont pris en dehors de l’administration. Le Conseil d’Etat en fixe le nombre, après consultation de la commission de gestion.(11)
+1 Le Tribunal administratif de première instance est doté de 5 postes de juge titulaire. (11) 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal administratif de première instance. 3 Des juges assesseurs sont rattachés au Tribunal administratif de première instance. Ils sont pris en dehors de l’administration. La commission de gestion du pouvoir judiciaire en fixe le nombre.(27)
 
 #### Art. 115 Composition <a id="art-115"></a>
 
@@ -1186,7 +1186,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 - l) les juges titulaires, les juges assesseurs et les juges suppléants du Tribunal cantonal des assurances sociales sont transférés de plein droit à la chambre des assurances sociales de la Cour de justice;
 - m) les juges titulaires et les juges suppléants de la Cour d’appel de la magistrature sont transférés de plein droit à la Cour d’appel du pouvoir judiciaire.
 
-3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la présente loi. Toutefois, les juges d’instruction dont la fonction immédiatement précédente était celle de magistrat du Ministère public retrouvent le rang qui était le leur dans cette dernière juridiction. De même, les magistrats de la Cour de justice dont la fonction immédiatement précédente était celle de juge au Tribunal administratif, au Tribunal cantonal des assurances sociales ou à la commission de surveillance des offices des poursuites et faillites conservent le rang qui était le leur au sein de ces dernières juridictions.(11) 4 A l'entrée en vigueur de la présente loi, les présidents et vice-présidents des tribunaux sont maintenus de plein droit dans leurs précédentes fonctions. Par exception, le président et les vice-présidents de la Cour de justice sont ceux qui ont été désignés conformément à l'article 162, alinéas 19 à 24, de la loi sur l'organisation judiciaire, du 22 novembre 1941.(5) 5 Les alinéas 1 à 4 ne s’appliquent pas aux magistrats démissionnaires avec effet la veille de l’entrée en vigueur de la présente loi. 6 Les postes à pourvoir le sont par le Grand Conseil. Il n’y a pas d’élection par le Conseil général. (a) 7 Les juges d’instruction transférés de plein droit au Ministère public prêtent devant le Grand Conseil le serment visé à l’article 11. 8 Les magistrats déjà en fonction au moment de l’entrée en vigueur de la présente loi et ne remplissant pas la condition à l’article 5, alinéa 1, lettre c, n’y sont pas soumis. Modification du 29 juin 2012 9 A l’entrée en vigueur de la loi modifiant la loi sur l’organisation judiciaire, du 29 juin 2012, les juges titulaires et les juges suppléants du Tribunal tutélaire sont transférés de plein droit au Tribunal de protection de l’adulte et de l’enfant.(12)
+3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la présente loi. Toutefois, les juges d’instruction dont la fonction immédiatement précédente était celle de magistrat du Ministère public retrouvent le rang qui était le leur dans cette dernière juridiction. De même, les magistrats de la Cour de justice dont la fonction immédiatement précédente était celle de juge au Tribunal administratif, au Tribunal cantonal des assurances sociales ou à la commission de surveillance des offices des poursuites et faillites conservent le rang qui était le leur au sein de ces dernières juridictions.(11) 4 A l'entrée en vigueur de la présente loi, les présidents et vice-présidents des tribunaux sont maintenus de plein droit dans leurs précédentes fonctions. Par exception, le président et les vice-présidents de la Cour de justice sont ceux qui ont été désignés conformément à l'article 162, alinéas 19 à 24, de la loi sur l'organisation judiciaire, du 22 novembre 1941.(5) 5 Les alinéas 1 à 4 ne s’appliquent pas aux magistrats démissionnaires avec effet la veille de l’entrée en vigueur de la présente loi. 6 Les postes à pourvoir le sont par le Grand Conseil. Il n’y a pas d’élection par le Conseil général. (a) 7 Les juges d’instruction transférés de plein droit au Ministère public prêtent devant le Grand Conseil le serment visé à l’article 11. 8 Les magistrats déjà en fonction au moment de l’entrée en vigueur de la présente loi et ne remplissant pas la condition à l’article 5, alinéa 1, lettre c, n’y sont pas soumis. Modification du 29 juin 2012 9 A l’entrée en vigueur de la loi modifiant la loi sur l’organisation judiciaire, du 29 juin 2012, les juges titulaires et les juges suppléants du Tribunal tutélaire sont transférés de plein droit au Tribunal de protection de l’adulte et de l’enfant.(12) Modification du 25 novembre 2016 10 Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs découlant de la loi 11958 du 25 novembre 2016 ne sont pas applicables aux conciliateurs et aux conciliateurs-assesseurs du Tribunal des prud’hommes en activité lors de son entrée en vigueur.(27)
 
 ### Art. 145 Autres dispositions transitoires <a id="art-145"></a>
 
@@ -1261,3 +1261,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 25\. n. : 145/6 02.06.2016 27.08.2016
 
 26\. n. : 127/2, 129/4; 23.09.2016 01.01.2017 n.t. : 101/2, 129/2, 129/3
+
+27\. n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3
