@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2017-01-14"
+version_date: "2017-01-28"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -763,13 +763,13 @@ Les élections ont lieu au scrutin secret.
 
 ### Art. 107A(19) Cas particuliers <a id="art-107a"></a>
 
-1 Pour l’élection du bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. (114) 2 Il en va de même de l’élection du préposé cantonal à la protection des données et à la transparence, du préposé adjoint, ainsi que du médiateur administratif (ci-après : médiateur) et de son suppléant.(112) 3 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.(109) 4 L'élection du médiateur et de son suppléant est préparée de la manière suivante :
+1 Pour l’élection du bureau, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables. (114) 2 Pour l’élection générale des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes, les articles 106, 107 et 109 ne sont pas applicables.(122) 3 Pour l’élection du préposé cantonal à la protection des données et à la transparence, du préposé adjoint, ainsi que du médiateur administratif (ci‑après : médiateur) et de son suppléant, les articles 106, 107 et 115, alinéa 3, ne sont pas applicables.(122) 4 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux suffrages de l’assemblée.(122) 5 L'élection du médiateur et de son suppléant est préparée de la manière suivante :
 
 - a) l'inscription est ouverte au moins 90 jours avant la session du Grand Conseil prévue pour l'élection et fait l'objet de deux publications dans la Feuille d'avis officielle. Les inscriptions sont closes 30 jours après leur ouverture;
 - b) le bureau établit la liste des documents qui doivent être déposés par les candidats, dont un curriculum vitae;
 - c) àl'échéance du délai d'inscription, le bureau vérifie que les candidatures répondent aux conditions d'éligibilitéet de compatibilitéprévues aux articles 6 et 7 de la loi sur la médiation administrative dans le canton de Genève, du 17 avril 2015. Si les conditions ne sont pas remplies, le bureau déclare la candidature irrecevable;
 - d) le bureau communique au Conseil d'Etat, pour consultation, les candidatures recevables accompagnées de leur curriculum vitae et fixe un délai pour une réponse écrite. Dans le même temps, la commission législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
-- e) les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etatet de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l'élection.(112)
+- e) les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etatet de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l'élection.(122)
 
 ### Art. 108(19) Renvoi d’une élection <a id="art-108"></a>
 
@@ -1860,3 +1860,5 @@ Modifications :
 120\. n. : (d. : 45/2-3 >> 45/3-4) 45/2; n.t. : 45/1 03.11.2016 14.01.2017
 
 121\. n.t. : rectification selon 7C/1, B 2 05 (58/2) 20.11.2016 20.11.2016
+
+122\. n. : (d. : 107A/2-4 >> 107A/3-5) 107A/2; 25.11.2016 28.01.2017 n.t. : 107A/3
