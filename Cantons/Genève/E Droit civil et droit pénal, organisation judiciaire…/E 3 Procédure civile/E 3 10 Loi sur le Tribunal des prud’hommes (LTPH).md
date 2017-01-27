@@ -4,7 +4,7 @@ nr: "E 3 10"
 title: "Loi sur le Tribunal des prud’hommes"
 short: "LTPH"
 link: "https://www.lexfind.ch/fe/de/tol/31369"
-version_date: "2016-01-16"
+version_date: "2017-01-28"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -45,9 +45,9 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi sur l’organ
 - d) les litiges découlant de rapports de travail de droit public;
 - e) les causes en validation de séquestres ou comportant une prorogation de for en faveur des tribunaux genevois, lorsque le contrat de travail n’a pas été ou ne devait pas être exécuté à Genève ou a été passé entre des parties dont aucune n’a son domicile, sa résidence habituelle ou un établissement dans le canton.
 
-#### Art. 2 Election <a id="art-2"></a>
+#### Art. 2(5) Election <a id="art-2"></a>
 
-L’élection des juges prud’hommes est réglée par la loi sur l’exercice des droits politiques, du 15 octobre 1982.
+L’élection des juges prud’hommes, des juges conciliateurs et des juges conciliateurs-assesseurs est réglée par la loi sur l’exercice des droits politiques, du 15 octobre 1982.
 
 ### Chapitre II Organisation interne
 
@@ -63,33 +63,37 @@ L’élection des juges prud’hommes est réglée par la loi sur l’exercice d
 
 2 Si l’employeur déploie son activité dans plusieurs domaines, c’est l’activité exercée par le salarié qui détermine l’attribution au groupe.
 
-#### Art. 4 Prestation de serment <a id="art-4"></a>
+#### Art. 4(5) Prestation de serment <a id="art-4"></a>
 
-Avant d’entrer en fonction, les juges prud’hommes prêtent, devant le Conseil d’Etat, le serment prévu à l’article 12 de la loi sur l’organisation judiciaire.
+Avant d’entrer en fonction, les juges prud’hommes, les juges conciliateurs et les juges conciliateurs-assesseurs prêtent, devant le Conseil d’Etat, le serment prévu à l’article 12 de la loi sur l’organisation judiciaire.
 
 #### Art. 5(4) Désignation des membres de la Chambre des relations collectives de travail <a id="art-5"></a>
 
 Les assesseurs et suppléants de la Chambre des relations collectives de travail sont élus parmi les juges prud’hommes conformément à l’article 4 de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999.
 
-#### Art. 6 Réunion constitutive <a id="art-6"></a>
+#### Art. 6 Réunion constitutive des juges prud’hommes(5) <a id="art-6"></a>
 
 1 Après la prestation de serment et au plus tard dans la quinzaine qui suit, chaque groupe tient une séance constitutive. (4) 2 Un président et un vice-président sont élus pour une année dans chaque groupe. Si le président est employeur, le vice-président doit être salarié et réciproquement. Est élu celui qui obtient un nombre de suffrages égal aux deux tiers des voix des juges présents. Si cette majorité n’est pas atteinte lors des 2 premiers tours de scrutin, le 3e tour a lieu à la majorité absolue et le tour suivant à la majorité relative. A la demande d’un juge, il est procédé à l’élection à bulletin secret. 3 Les autres personnes que le président et le vice-président du groupe qui sont appelées à présider le tribunal (ci-après : présidents de tribunal) sont élues pour une année selon le même mode de scrutin. 4 Le président et le vice-président du groupe, de même que les autres présidents de tribunal, doivent être titulaires d'un brevet d'avocat ou au bénéfice d’une formation spécifique attestée par un brevet dont les modalités sont fixées par le règlement. 5 Sont ensuite élus selon le même mode de scrutin, pour la durée de la législature, les juges prud’hommes rattachés à la chambre des prud’hommes de la Cour de justice. En cas de vacance en cours de législature, il est pourvu aux remplacements nécessaires selon la même procédure.(4)
 
-#### Art. 7(1) Désignation des conciliateurs <a id="art-7"></a>
+#### Art. 6A(5) Réunion constitutive des juges conciliateurs et des juges conciliateurs-assesseurs et élection annuelle du président <a id="art-6a"></a>
 
-1 Le collège des présidents et vice-présidents de groupe détermine, en collaboration avec le greffe, le nombre des conciliateurs et des conciliateurs-assesseurs, et les désigne. 2 En cas de besoin, le greffe saisit le collège des présidents et des vice-présidents de groupe, afin qu’il désigne de nouveaux conciliateurs et conciliateurs-assesseurs. 3 Les conciliateurs et les conciliateurs-assesseurs sont désignés sur la base d’une liste de candidats établie en commun par les partenaires sociaux. Les conciliateurs doivent être titulaires d’un brevet d’avocat. Les conciliateurs et les conciliateurs-assesseurs sont assermentés par le Conseil d’Etat. 4 Un juge prud’homme ne peut être désigné comme conciliateur ou conciliateur-assesseur.
+1 Après la prestation de serment et au plus tard dans la quinzaine qui suit, les juges conciliateurs et les juges conciliateurs-assesseurs tiennent une séance constitutive. Ils élisent un président, ainsi qu’un suppléant, choisis parmi les juges conciliateurs. 2 Le président est élu pour une période d’un an, renouvelable. 3 A l’expiration de son mandat annuel, le président convoque les juges conciliateurs et les juges conciliateurs-assesseurs. Il est procédé à l’élection du président.
+
+#### Art. 7(5) Collège des présidents et vice-présidents de groupe <a id="art-7"></a>
+
+1 Le collège des présidents et vice-présidents de groupe réunit les présidents et vice-présidents de groupe et le président des juges conciliateurs et des juges conciliateurs-assesseurs. 2 Le collège constitue la séance plénière du tribunal au sens de l’article 30 de la loi sur l’organisation judiciaire.
 
 #### Art. 8 Election annuelle du président de groupe, du vice-président de groupe et des présidents de tribunal <a id="art-8"></a>
 
-1 A l’expiration de son mandat annuel, le président du groupe convoque les juges prud’hommes de son groupe en séance plénière. Il leur présente un rapport sur l’exercice écoulé et les invite à élire les nouveaux président et vice-président de groupe, ainsi que les présidents de tribunal, selon le mode prévu à l’article 6. 2 Lorsque le président de groupe sortant est employeur, son successeur doit être salarié et inversement. 3 Le nombre de présidents de tribunal de chaque groupe est arrêté, chaque année, par le collège des présidents et vice-présidents de groupe, en collaboration avec le greffe.
+1 A l’expiration de son mandat annuel, le président du groupe convoque les juges prud’hommes de son groupe. Il leur présente un rapport sur l’exercice écoulé et les invite à élire les nouveaux président et vice-président de groupe, ainsi que les présidents de tribunal, selon le mode prévu à l’article 6.(5) 2 Lorsque le président de groupe sortant est employeur, son successeur doit être salarié et inversement. 3 Le nombre de présidents de tribunal de chaque groupe est arrêté, chaque année, par le collège des présidents et vice-présidents de groupe, en collaboration avec le greffe.
 
 #### Art. 9 Président du tribunal <a id="art-9"></a>
 
-1 Le collège des présidents et vice-présidents de groupe élit en son sein, selon les modalités prévues aux articles 29 et 30 de la loi sur l’organisation judiciaire, le président et le vice-président du tribunal. 2 Si le président est employeur, le vice-président doit être salarié et inversement. Si le président est employeur, son successeur doit être salarié et inversement. 3 Le président est chargé de représenter le tribunal au sein de la conférence des présidents prévue à l'article 43, alinéa 1, de la loi sur l’organisation judiciaire. 4 Il exerce les compétences attribuées au président par l’article 29, alinéa 4, de la loi sur l’organisation judiciaire.
+1 Le collège des présidents et vice-présidents de groupe élit en son sein, parmi les juges prud’hommes et selon les modalités prévues aux articles 29 et 30 de la loi sur l’organisation judiciaire, le président et le vice-président du tribunal.(5) 2 Si le président est employeur, le vice-président doit être salarié et inversement. Si le président est employeur, son successeur doit être salarié et inversement. 3 Le président est chargé de représenter le tribunal au sein de la conférence des présidents prévue à l'article 43, alinéa 1, de la loi sur l’organisation judiciaire. 4 Il exerce les compétences attribuées au président par l’article 29, alinéa 4, de la loi sur l’organisation judiciaire.
 
 #### Art. 10 Incompatibilités <a id="art-10"></a>
 
-1 Un salarié et son employeur ne peuvent siéger ensemble dans le même groupe de prud’hommes. 2 Un juge prud’homme ne peut ni représenter, ni assister une partie en justice lorsque la cause est portée devant son propre groupe professionnel. 3 Les mêmes règles s’appliquent par analogie lorsque le juge prud’homme siège à la chambre des prud’hommes de la Cour de justice. (4)
+1 Un salarié et son employeur ne peuvent siéger ensemble dans le même groupe de prud’hommes. 2 Un juge prud’homme ne peut ni représenter, ni assister une partie en justice lorsque la cause est portée devant son propre groupe professionnel. 3 Les mêmes règles s’appliquent par analogie lorsque le juge prud’homme siège à la chambre des prud’hommes de la Cour de justice. (4) 4 Les fonctions de juge prud’homme, de juge conciliateur et de juge conciliateur-assesseur du Tribunal des prud’hommes sont incompatibles. (5)
 
 ### Chapitre III Degrés d’instance
 
@@ -131,10 +135,10 @@ Le président de tribunal prend seul les ordonnances nécessaires à la conduite
 
 Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent :
 
-- a) les présidents de tribunal et les juges;
+- a) les présidents de tribunal et les juges prud’hommes;(5)
 - b) les présidents et vice-présidents de groupe;
 - c) le président du tribunal;
-- d) les conciliateurs.
+- d) les juges conciliateurs et les juges conciliateurs-assesseurs.(5)
 
 #### Art. 19 Pénalités <a id="art-19"></a>
 
@@ -176,7 +180,7 @@ Nonobstant la gratuité de la procédure, les parties sont tenues de rembourser 
 
 ### Art. 27 Dispositions transitoires <a id="art-27"></a>
 
-1 Dans les causes pour lesquelles il a déjà tenu audience, le tribunal siège dans la composition prévue par la loi sur la juridiction des prud’hommes (juridiction du travail), du 25 février 1999. 2 La composition du tribunal prévue par la présente loi s’applique, dès l’entrée en vigueur de cette dernière, à toutes les autres causes. 3 L’article 6, alinéa 4, ne s’applique pas aux présidents en fonction lors de l’entrée en vigueur de la présente loi. 4 L’article 7, alinéa 3, ne s’applique pas aux conciliateurs en fonction lors de l’entrée en vigueur de la présente loi. (2)
+1 Dans les causes pour lesquelles il a déjà tenu audience, le tribunal siège dans la composition prévue par la loi sur la juridiction des prud’hommes (juridiction du travail), du 25 février 1999. 2 La composition du tribunal prévue par la présente loi s’applique, dès l’entrée en vigueur de cette dernière, à toutes les autres causes. 3 L’article 6, alinéa 4, ne s’applique pas aux présidents en fonction lors de l’entrée en vigueur de la présente loi. 4 L’article 7, alinéa 3, ne s’applique pas aux conciliateurs en fonction lors de l’entrée en vigueur de la présente loi. (2) Modification du 25 novembre 2016 5 La fonction des conciliateurs et conciliateurs-assesseurs en activité lors de l’entrée en vigueur de la loi 11958, du 25 novembre 2016, prend fin le 31 décembre 2017. (5) 6 Les modifications découlant de cette loi ne sont pas applicables aux conciliateurs et aux conciliateurs-assesseurs en activité lors de son entrée en vigueur. (5)
 
 ### Art. 28 Clause abrogatoire <a id="art-28"></a>
 
@@ -205,3 +209,8 @@ n.t. : 5, 16; a. : 21/2 (d. : 21/3 >> 21/2)
 | 4. n. : (d. : 1/1g >> 1/1h) 1/1g, 10/3; | 13.11.2015 | 16.01.2016 |
 
 n.t. : 5, 6/1, 6/5, 11/4, 12/5
+
+| 5. n. : 6A, 10/4, 27/5, 27/6; | 25.11.2016 | 28.01.2017 |
+|---|---|---|
+
+n.t. : 2, 4, 6 (note), 7, 8/1, 9/1, 18/a, 18/d
