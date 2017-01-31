@@ -4,7 +4,7 @@ nr: "K 1 65"
 title: "Loi sur les cimetières"
 short: "LCim"
 link: "https://www.lexfind.ch/fe/de/tol/31386"
-version_date: "2014-05-15"
+version_date: "2017-02-01"
 type: "Loi"
 in_force_since: "1999-03-20"
 source_format: "pdf"
@@ -89,9 +89,18 @@ Aucune exhumation d'un corps avant l'échéance du délai légal prévu à l'art
 
 Les communes sont tenues d’avoir pour leurs cimetières un règlement établi par l’autorité municipale et approuvé par le Conseil d’Etat.
 
-## Art. 9A(9) Entreprises de pompes funèbres <a id="art-9a"></a>
+## Art. 9A(11) Entreprises de pompes funèbres <a id="art-9a"></a>
 
-1 Nul ne peut exploiter une entreprise de pompes funèbres sans en avoir préalablement fait la déclaration au département et s'être engagé à se conformer aux lois, règlements et instructions en vigueur. 2 Il est interdit aux entreprises de pompes funèbres ou à leurs agents d'offrir leurs services sur la voie publique.
+1 L'exploitation d'une entreprise de pompes funèbres est soumise à l'obtention préalable d'une autorisation du département. 2 L'autorisation d'exploiter est délivrée à condition que la personne physique responsable de l'entreprise :
+
+- a) soit de nationalité suisse ou titulaire de l'autorisation nécessaire pour exercer une activité lucrative indépendante en Suisse;
+- b) ait l'exercice des droits civils;
+- c) offre, par ses antécédents et son comportement, toute garantie d'honorabilité concernant la sphère d'activité envisagée;
+- d) justifie de sa solvabilité;
+- e) soit au bénéfice d'une formation ou d'une expérience suffisante. 3 Le titulaire de l'autorisation et son personnel doivent exercer leur activité dans le respect des législations fédérale et cantonale ainsi que des règles et usages professionnels définis en concertation avec ces derniers avec une préoccupation sociale envers les familles ou les proches directs. Il est interdit aux entreprises de pompes funèbres ou à leurs employés d'offrir leurs services sur la voie publique et de démarcher à domicile. 4 L'autorisation d'exploiter doit être retirée lorsque les conditions de son octroi ne sont plus remplies. 5 En cas d'infraction à la loi, le département prononce, selon la gravité ou la réitération de l'infraction et sans préjudice de l'article 9B, les sanctions administratives suivantes :
+- a) l'avertissement;
+- b) la suspension de l'autorisation d'exploiter et l'interdiction d'exploiter toute autre entreprise de pompes funèbres pendant 1 à 12 mois;
+- c) le retrait de l'autorisation d'exploiter et l'interdiction d'exploiter toute autre entreprise de pompes funèbres pour une durée de 1 à 10 ans. 6 Le Conseil d'Etat est habilité à préciser, par règlement, les exigences en matière de formation et d'expérience professionnelle prévues à l'alinéa 2, lettre e, ainsi que les règles et usages professionnels visés à l'alinéa 3.
 
 ## Art. 9B(9) Dispositions pénales <a id="art-9b"></a>
 
@@ -108,6 +117,10 @@ Sont abrogées toutes les dispositions contraires à la présente loi.
 ## Art. 11 Exécution(9) <a id="art-11"></a>
 
 Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l’exécution de la présente loi.
+
+## Art. 12(11) Dispositions transitoires <a id="art-12"></a>
+
+Modification du 4 novembre 2016 Les personnes concernées par la modification du 4 novembre 2016 ont un délai de 3 mois, dès son entrée en vigueur, pour s'y conformer.
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -136,3 +149,4 @@ Création du RSG
 
 | 10. n.t. : rectification selon 7C/1, B 2 05 (2) | 15.05.2014 | 15.05.2014 |
 |---|---|---|
+| 11. n. : 12; n.t. : 9A | 04.11.2016 | 01.02.2017 |
