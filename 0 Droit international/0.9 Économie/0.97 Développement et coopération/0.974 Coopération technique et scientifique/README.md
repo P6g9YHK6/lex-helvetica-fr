@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
+![Actes: 58](https://img.shields.io/badge/Actes-58-A3261F)
 
 ## Domaines
 
@@ -70,3 +70,4 @@
 | [0.974.279.8](0.974.279.8%20Accord-cadre%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Y%C3%A9men%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282012%29.md) | Accord-cadre du 28 avril 2012 entre le Conseil fédéral suisse et le Gouvernement de la République du Yémen concernant la coopération technique et financière |  | 2012-04-28 | 2012-04-28 ([RO 2012 3929](https://fedlex.data.admin.ch/eli/oc/2012/455)) |
 | [0.974.281.81](0.974.281.81%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20Socialiste%20F%C3%A9d%C3%A9rative%20de%20Yougoslavie%20%281966%29.md) | Accord de coopération technique du 1<sup>er</sup> décembre 1966 entre la Confédération suisse et la République Socialiste Fédérative de Yougoslavie |  | 1966-12-01 | 2003-08-15 ([RO 2004 2599](https://fedlex.data.admin.ch/eli/oc/2004/315)) |
 | [0.974.281.82](0.974.281.82%20Accord%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20de%20Yougoslavie%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282003%29.md) | Accord du 21 février 2003 entre la Confédération suisse et la République fédérale de Yougoslavie concernant la coopération technique et financière |  | 2003-08-15 | 2003-08-15 ([RO 2004 2599](https://fedlex.data.admin.ch/eli/oc/2004/315)) |
+| [0.974.282.71](0.974.282.71%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Zimbabwe%20concernant%20la%20coop%C3%A9ration%E2%80%A6%20%282017%29.md) | Accord du 9 février 2017 entre le Conseil fédéral suisse et le Gouvernement de la République du Zimbabwe concernant la coopération internationale |  | 2017-02-09 | 2017-02-09 ([RO 2017 2157](https://fedlex.data.admin.ch/eli/oc/2017/194)) |
