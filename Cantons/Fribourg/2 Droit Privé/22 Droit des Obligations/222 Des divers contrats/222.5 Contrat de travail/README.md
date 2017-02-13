@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [222.5.91](222.5.91%20Ordonnance%20%C3%A9tablissant%20un%20contrat-type%20de%20travail%20pour%20les%20travailleurs%20et%20travailleuses%20du%20service%E2%80%A6.md) | Ordonnance établissant un contrat-type de travail pour les travailleurs et travailleuses du service de maison |  | 1989-07-01 | 2014-05-20 ([FR 2014_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3979/pdf_file)) |
+| [222.5.91](222.5.91%20Ordonnance%20%C3%A9tablissant%20un%20contrat-type%20de%20travail%20pour%20les%20travailleurs%20et%20travailleuses%20du%20service%E2%80%A6.md) | Ordonnance établissant un contrat-type de travail pour les travailleurs et travailleuses du service de maison |  | 1989-07-01 | 2017-02-14 ([FR 2017_014](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4831/pdf_file)) |
 | [222.5.92](222.5.92%20Arr%C3%AAt%C3%A9%20%C3%A9tablissant%20le%20contrat-type%20de%20travail%20dans%20l%27agriculture.md) | Arrêté établissant le contrat-type de travail dans l'agriculture |  | 1996-07-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
