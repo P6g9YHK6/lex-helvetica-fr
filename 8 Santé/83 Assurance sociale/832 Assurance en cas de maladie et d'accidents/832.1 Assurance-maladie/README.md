@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [832.106](832.106%20Ordonnance%20du%20DFI%20sur%20les%20r%C3%A9gions%20de%20primes.md) | Ordonnance du DFI du 25 novembre 2015 sur les régions de primes |  | 2016-01-01 | 2017-01-01 ([RO 2016 4349](https://fedlex.data.admin.ch/eli/oc/2016/722)) |
 | [832.107.21](832.107.21%20Ordonnance%20sur%20la%20correction%20des%20primes.md) | Ordonnance du 12 septembre 2014 sur la correction des primes |  | 2015-01-01 | 2016-01-01 ([RO 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
 | [832.107.24](832.107.24%20Ordonnance%20de%20l%27OFSP%20sur%20le%20montant%20du%20remboursement%20de%20primes%20pour%202016.md) | Ordonnance de l'OFSP du 18 février 2016 sur le montant du remboursement de primes pour 2016 |  | 2016-02-29 | 2016-02-29 ([RO 2016 609](https://fedlex.data.admin.ch/eli/oc/2016/114)) |
+| [832.107.24](832.107.24%20Ordonnance%20de%20l%27OFSP%20sur%20le%20montant%20du%20remboursement%20de%20primes%20pour%202017.md) | Ordonnance de l'OFSP du 16 février 2017 sur le montant du remboursement de primes pour 2017 |  | 2017-02-27 | 2017-02-27 ([RO 2017 631](https://fedlex.data.admin.ch/eli/oc/2017/107)) |
 | [832.108](832.108%20Ordonnance%20du%20DFI%20sur%20la%20fixation%20de%20la%20contribution%20pour%20la%20pr%C3%A9vention%20g%C3%A9n%C3%A9rale%20des%20maladies%20pour%E2%80%A6.md) | Ordonnance du DFI du 1<sup>er</sup> juillet 2016 sur la fixation de la contribution pour la prévention générale des maladies pour 2017 |  | 2017-01-01 | 2017-01-01 ([RO 2016 2695](https://fedlex.data.admin.ch/eli/oc/2016/430)) |
 | [832.112.1](832.112.1%20Ordonnance%20sur%20la%20compensation%20des%20risques%20dans%20l%27assurance-maladie%20%28OCoR%29.md) | Ordonnance du 12 avril 1995 sur la compensation des risques dans l'assurance-maladie (OCoR) | OCoR | 1996-01-01 | 2017-01-01 ([RO 2014 3481](https://fedlex.data.admin.ch/eli/oc/2014/606)) |
 | [832.112.31](832.112.31%20Ordonnance%20du%20DFI%20sur%20les%20prestations%20dans%20l%27assurance%20obligatoire%20des%20soins%20en%20cas%20de%20maladie%E2%80%A6.md) | Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS) | OPAS | 1996-01-01 | 2017-01-10 ([RO 2017 71](https://fedlex.data.admin.ch/eli/oc/2017/23)) |
