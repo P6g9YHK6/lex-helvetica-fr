@@ -4,13 +4,13 @@ nr: "B 5 33"
 title: "Loi sur la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires"
 short: "LCPFP"
 link: "https://www.lexfind.ch/fe/de/tol/31940"
-version_date: "2014-01-01"
+version_date: "2017-03-01"
 type: "Loi"
 in_force_since: "2014-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur la Caisse de prévoyance des fonctionnaires de police et de la prison (LCPFP)
+# Loi sur la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires(1) (LCPFP)
 
 Tableau historique
 
@@ -22,9 +22,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Chapitre I Généralités
 
-### Art. 1 Objet <a id="art-1"></a>
+### Art. 1(1) Objet <a id="art-1"></a>
 
-La présente loi règle l'organisation de la Caisse de prévoyance des fonctionnaires de police et de la prison (ci-après : la Caisse) et définit les tâches et les compétences de celle-ci.
+La présente loi règle l’organisation de la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires (ci-après : la Caisse) et définit les tâches et les compétences de celle-ci.
 
 ### Art. 2 Forme juridique et siège <a id="art-2"></a>
 
@@ -34,9 +34,9 @@ La présente loi règle l'organisation de la Caisse de prévoyance des fonctionn
 
 1 La Caisse est soumise à la surveillance de la prévoyance professionnelle et est inscrite au registre de la prévoyance professionnelle. 2 Elle est également inscrite au registre du commerce.
 
-### Art. 4 But <a id="art-4"></a>
+### Art. 4(1) But <a id="art-4"></a>
 
-La Caisse a pour but d'assurer les fonctionnaires de police et de la prison soumis aux dispositions des chapitres VI et VII de la loi sur la police, du 26 octobre 1957, et des chapitres III et IV de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984, contre les conséquences économiques de la retraite, de l'invalidité et du décès.
+La Caisse a pour but d’assurer les fonctionnaires de police et des établissements pénitentiaires soumis aux dispositions des chapitres VI et VII de la loi sur la police, du 26 octobre 1957, et des chapitres II et IV de la loi sur l’organisation des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016, contre les conséquences économiques de la retraite, de l’invalidité et du décès.
 
 ### Art. 5 Relation avec la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité <a id="art-5"></a>
 
@@ -387,12 +387,15 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Art. 66 Gestion du pont-retraite selon la loi concernant le pont‑retraite en faveur du personnel assuré par la Caisse <a id="art-66"></a>
 
-1 En vertu de la loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et de la prison, du 3 décembre 2010, la gestion du pont-retraite est déléguée à la Caisse. 2 Le coût de la rente pont et de la libération de l'obligation de cotiser sont facturés par la Caisse à l'Etat. 3 Le résultat d'exploitation de la rente pont-retraite est attribué à la Caisse.
+1 En vertu de la loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires, du 3 décembre 2010, la gestion du pont-retraite est déléguée à la Caisse.(1) 2 Le coût de la rente pont et de la libération de l'obligation de cotiser sont facturés par la Caisse à l'Etat. 3 Le résultat d'exploitation de la rente pont-retraite est attribué à la Caisse.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
 04.10.2013 01.01.2014
 
-## L sur la Caisse de prévoyance des fonctionnaires de police et de la prison
+## L sur la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : intitulé de la loi, 1, 4, 66/1 | 03.11.2016 | 01.03.2017 |
+|---|---|---|

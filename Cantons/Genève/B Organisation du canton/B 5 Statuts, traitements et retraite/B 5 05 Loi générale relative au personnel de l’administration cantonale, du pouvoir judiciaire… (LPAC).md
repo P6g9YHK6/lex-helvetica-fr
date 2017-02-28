@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2016-05-01"
+version_date: "2017-03-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 - a) aux membres du personnel administratif, technique et manuel de l’administration cantonale; (25)
 - b) aux fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 9 septembre 2014; (24)
-- c) aux fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
+- c) au personnel pénitentiaire des établissements pénitentiaires, sous réserve des dispositions particulières de la loi sur l’organisation des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016;(28)
 - d) aux membres du personnel du pouvoir judiciaire;
 - e) au personnel des établissements publics médicaux, sous réserve des dispositions particulières applicables au personnel médical énoncées dans les règlements des services médicaux adoptés par les établissements publics médicaux;
 - f) au personnel de l'office cantonal des assurances sociales et des établissements qu'il regroupe, ainsi que de l'Hospice général;
@@ -283,3 +283,4 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du t
 | 25. n.t. : 1/1a | 23.01.2015 | 21.03.2015 |
 | 26. n.t. : 1/2a | 17.09.2015 | 01.01.2016 |
 | 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 | 16.10.2015 | 19.12.2015 |
+| 28. n.t. : 1/1c | 03.11.2016 | 01.03.2017 |
