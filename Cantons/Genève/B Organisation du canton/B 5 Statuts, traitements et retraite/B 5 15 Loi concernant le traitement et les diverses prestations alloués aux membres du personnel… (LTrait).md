@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2016-05-01"
+version_date: "2017-03-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - b) le personnel des établissements publics médicaux;
 - c) les fonctions qui relèvent de la loi sur l’instruction publique, du 17 septembre 2015, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013;(46)
 - d) les fonctionnaires de police, sous réserve des dispositions particulières de la loi sur la police, du 9 septembre 2014; (43)
-- e) les fonctionnaires de la prison, sous réserve des dispositions particulières de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984.
+- e) le personnel pénitentiaire des établissements pénitentiaires, sous réserve des dispositions particulières de la loi sur l’organisation des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016.(48)
 
 2 Sont également soumis à une réglementation spéciale édictée par le Conseil d'Etat les salaires des auxiliaires, des stagiaires et des apprentis.
 
@@ -85,9 +85,9 @@ Pos.
 | 0 | 60'501 63'224 66'068 69'040 72'148 | 75'394 | 78'787 |
 | 1 | 61'119 63'857 66'729 69'731 72'870 | 76'148 | 79'575 |
 | 2 | 61'737 64'490 67'390 70'422 73'592 | 76'902 | 80'363 |
-| 3 | 62'355 65'123 68'051 71'113 74'314 | 77'656 | 81'151 |
-| 4 | 63'991 66'799 69'802 72'943 76'226 65'627 68'475 71'553 74'773 78'138 67'263 70'151 73'304 76'603 80'050 68'899 71'827 75'055 78'433 81'962 70'535 73'503 76'806 80'263 83'874 | 79'654 81'652 83'650 85'648 87'646 | 83'239 85'327 87'415 89'503 91'591 |
-|  | 72'171 75'179 78'557 82'093 85'786 | 89'644 | 93'679 |
+| 3 | 62'355 65'123 68'051 71'113 74'314 63'991 66'799 69'802 72'943 76'226 65'627 68'475 71'553 74'773 78'138 67'263 70'151 73'304 76'603 80'050 68'899 71'827 75'055 78'433 81'962 | 77'656 79'654 81'652 83'650 85'648 | 81'151 83'239 85'327 87'415 89'503 |
+|  | 70'535 73'503 76'806 80'263 83'874 | 87'646 | 91'591 |
+| 9 | 72'171 75'179 78'557 82'093 85'786 | 89'644 | 93'679 |
 | 10 | 73'807 76'855 80'308 83'923 87'698 | 91'642 | 95'767 |
 | 11 | 75'443 78'531 82'059 85'753 89'610 | 93'640 | 97'855 |
 | 12 | 76'061 79'164 82'720 86'444 90'332 | 94'394 | 98'643 |
@@ -169,20 +169,13 @@ Position
 | 17 | 145'891 152'448 159'313 166'483 173'973 181'806 |
 | 18 | 147'012 153'619 160'537 167'762 175'310 183'203 |
 | 19 | 148'133 154'790 161'761 169'041 176'647 184'600 |
-| 20 | 149'254 155'961 162'985 170'320 177'984 185'997 |
-| 21 | 150'375 157'132 164'209 171'599 179'321 187'394 151'496 158'303 165'433 172'878 180'658 188'791 |
+| 20 | 149'254 155'961 162'985 170'320 177'984 185'997 150'375 157'132 164'209 171'599 179'321 187'394 151'496 158'303 165'433 172'878 180'658 188'791 |
 
 ### Classe
 
-| 1 à 3 et | 1'460 | 1'525 | 1'594 | 1'666 | 1'740 | 1'819 |
-|---|---|---|---|---|---|---|
+1 à 3 et 1'460 1'525 1'594 1'666 1'740 1'819 Augmentations 12 à 22 annuelles
 
-Augmentations 12 à 22 annuelles
-
-| 3'867 | 4'041 | 4'223 | 4'413 | 4'611 | 4'819 |
-|---|---|---|---|---|---|
-
-4 à 11
+3'867 4'041 4'223 4'413 4'611 4'819 4 à 11
 
 Position
 
@@ -521,3 +514,4 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | 46. n.t. : 1/1c | 17.09.2015 | 01.01.2016 |
 | 47. n.t. : 2/4, 12 | 17.12.2015 | 01.01.2016 |
 | a. abrogation de la loi 11721 (ad 2/4, 12) | 26.02.2016 | 23.04.2016 |
+| 48. n.t. : 1/1e | 03.11.2016 | 01.03.2017 |
