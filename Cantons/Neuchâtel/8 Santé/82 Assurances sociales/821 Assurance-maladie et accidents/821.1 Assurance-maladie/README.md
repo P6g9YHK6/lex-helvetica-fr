@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Domaines
 
@@ -15,9 +15,8 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [821.10](821.10%20Loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28LILAMal%29.md) | Loi d'introduction de la loi fédérale sur l'assurance-maladie | LILAMal | 2003-07-01 | 2015-01-01 |
-| [821.101](821.101%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28RALILAMal%29.md) | Règlement d'application de la loi d'introduction de la loi fédérale sur l'assurance-maladie | RALILAMal | 2004-04-26 | 2014-01-01 |
+| [821.101](821.101%20R%C3%A8glement%20d%27application%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-maladie%20%28RALILAMal%29.md) | Règlement d'application de la loi d'introduction de la loi fédérale sur l'assurance-maladie | RALILAMal | 2004-04-26 | 2017-03-01 |
 | [821.102](821.102%20Arr%C3%AAt%C3%A9%20fixant%20les%20normes%20de%20classification%20et%20le%20montant%20des%20subsides%20en%20mati%C3%A8re%20d%27assurance-maladie%E2%80%A6.md) | Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2006 |  | 2006-01-01 | 2017-01-01 |
 | [821.102.10](821.102.10%20Arr%C3%AAt%C3%A9%20fixant%20le%20contr%C3%B4le%20de%20l%27affiliation%20et%20le%20droit%20%C3%A0%20la%20r%C3%A9duction%20des%20subsides%20des%20assur%C3%A9s%E2%80%A6.md) | Arrêté fixant le contrôle de l'affiliation et le droit à la réduction des subsides des assurés résidant dans un Etat membre de la Communauté européenne, en Islande ou en Norvège |  | 2002-06-01 | 2002-06-01 |
 | [821.105](821.105%20Arr%C3%AAt%C3%A9%20fixant%20la%20proc%C3%A9dure%20en%20mati%C3%A8re%20de%20contestations%20relative%20%C3%A0%20l%27assurance-maladie%20sociale%E2%80%A6.md) | Arrêté fixant la procédure en matière de contestations relative à l'assurance-maladie sociale et aux assurances complémentaires |  | 2005-04-13 | 2013-08-01 |
-| [821.106](821.106%20Arr%C3%AAt%C3%A9%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20relative%20au%20rel%C3%A8vement%20des%20limites%20de%20revenu%20introduit%E2%80%A6.md) | Arrêté d'application de l'ordonnance fédérale relative au relèvement des limites de revenu introduit dans la LAMal |  | 1997-01-01 | 2014-01-01 |
 | [821.107](821.107%20R%C3%A8glement%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20nouveau%20r%C3%A9gime%20de%20financement%20des%20soins%20%28RFRS%29.md) | Règlement d'introduction de la loi fédérale sur le nouveau régime de financement des soins | RFRS | 2012-01-01 | 2013-01-01 |
