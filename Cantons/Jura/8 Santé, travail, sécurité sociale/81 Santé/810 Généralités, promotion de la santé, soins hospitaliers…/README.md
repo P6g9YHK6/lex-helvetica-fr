@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [810.31](810.31%20Ordonnance%20concernant%20la%20Fondation%20pour%20l%27Aide%20et%20les%20Soins%20%C3%A0%20domicile.md) | Ordonnance concernant la Fondation pour l'Aide et les Soins à domicile |  | 2005-01-01 | 2011-01-01 |
 | [810.41](810.41%20Loi%20sur%20l%27organisation%20g%C3%A9rontologique.md) | Loi sur l'organisation gérontologique |  | 1995-01-01 | 2011-01-01 |
 | [810.411](810.411%20Ordonnance%20sur%20l%27organisation%20g%C3%A9rontologique.md) | Ordonnance sur l'organisation gérontologique |  | 2011-01-01 | 2015-01-01 |
+| [810.411.1](810.411.1%20Directives%20en%20mati%C3%A8re%20de%20conception%20architecturale%20pour%20la%20construction%20ou%20r%C3%A9novation%20d%E2%80%99appartements%E2%80%A6.md) | Directives en matière de conception architecturale pour la construction ou rénovation d’appartements protégés |  | 2017-03-01 | 2017-03-01 |
 | [810.420](810.420%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20R%C3%A9sidence%20les%20Cerisiers%20%C3%A0%20Miserez-Charmoille.md) | Ordonnance concernant le statut du personnel de la Résidence les Cerisiers à Miserez-Charmoille |  | 2006-01-01 | 2010-01-01 |
 | [810.511.1](810.511.1%20Ordonnance%20concernant%20les%20unit%C3%A9s%20de%20soins%20psychiatriques.md) | Ordonnance concernant les unités de soins psychiatriques |  | 2006-01-01 | 2013-01-01 |
 | [810.512](810.512%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20et%20l%27organisation%20de%20l%27Unit%C3%A9%20d%27accueil%20psycho%C3%A9ducative%20de%20Saint-Ursanne.md) | Arrêté fixant le statut et l'organisation de l'Unité d'accueil psychoéducative de Saint-Ursanne |  | 1998-01-01 | 1998-01-01 |
