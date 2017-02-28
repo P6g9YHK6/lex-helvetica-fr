@@ -4,7 +4,7 @@ nr: "D 2 20"
 title: "Loi générale relative à la garantie de l'Etat pour les institutions de prévoyance publiques cantonales"
 short: "LGar"
 link: "https://www.lexfind.ch/fe/de/tol/31716"
-version_date: "2013-03-23"
+version_date: "2017-03-01"
 type: "Loi"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ Tableau historique
 
 du 17 mars 2006
 
-(Entrée en vigueur : 1 er janvier 2006)
+(Entrée en vigueur : 1er janvier 2006)
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
@@ -25,7 +25,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 1 Sont des institutions de prévoyance publiques cantonales garanties au sens de la présente loi :
 
 - a) la Caisse de prévoyance de l'Etat de Genève;
-- b) la Caisse de prévoyance des fonctionnaires de police et de la prison (CP);
+- b) la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires; (2)
 - c) la Fondation de prévoyance en faveur du personnel des transports publics genevois (FTPG).
 
 ## Art. 2(1) Garantie <a id="art-2"></a>
@@ -60,3 +60,4 @@ Modifications :
 
 | 1. n. : (d. : 3 >> 5) 3, 4 ; n.t. : 1, 2 | 14.09.2012 | 23.03.2013 |
 |---|---|---|
+| 2. n.t. : 1/1b | 03.11.2016 | 01.03.2017 |
