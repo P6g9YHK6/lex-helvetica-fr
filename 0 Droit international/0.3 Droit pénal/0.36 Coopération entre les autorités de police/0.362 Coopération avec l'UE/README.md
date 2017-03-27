@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
+![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
 
 ## Actes
 
@@ -78,3 +78,4 @@
 | [0.362.380.065](0.362.380.065%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 18 février 2016 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2016/93 abrogeant certains actes de l'acquis de Schengen (Développement de l'acquis de Schengen) |  | 2016-02-18 | 2016-02-18 ([RO 2016 731](https://fedlex.data.admin.ch/eli/oc/2016/138)) |
 | [0.362.380.066](0.362.380.066%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 18 février 2016 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2016/94 abrogeant certains actes de l'acquis de Schengen dans le domaine de la coopération policière et de la coopération judiciaire en matière pénale (Développement de l'acquis de Schengen) |  | 2016-02-18 | 2016-02-18 ([RO 2016 733](https://fedlex.data.admin.ch/eli/oc/2016/139)) |
 | [0.362.380.067](0.362.380.067%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 4 mai 2016 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2016/399 concernant un code de l'Union relatif au régime de franchissement des frontières par les personnes (code frontières Schengen) (texte codifié) (Développement de l'acquis de Schengen) |  | 2016-05-04 | 2016-05-04 ([RO 2016 1947](https://fedlex.data.admin.ch/eli/oc/2016/336)) |
+| [0.362.380.068](0.362.380.068%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Echange de notes du 28 mars 2017 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2017/372 modifiant le règlement (CE) n<sup>o</sup> 539/2001 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa pour franchir les frontières extérieures des États membres (Développement de l'acquis de Schengen) |  | 2017-03-28 | 2017-03-28 ([RO 2017 2425](https://fedlex.data.admin.ch/eli/oc/2017/223)) |
