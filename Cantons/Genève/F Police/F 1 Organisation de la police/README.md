@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [F 1 05.07](F%201%2005.07%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20sur%20le%20personnel%20de%20la%20police%20%28RGPPol%29.md) | Règlement général sur le personnel de la police | RGPPol | 2016-05-01 | 2016-09-01 |
 | [F 1 05.08](F%201%2005.08%20R%C3%A8glement%20sur%20l%27organe%20de%20m%C3%A9diation%20ind%C3%A9pendante%20entre%20la%20population%20et%20la%20police%20%28RMIPP%29.md) | Règlement sur l'organe de médiation indépendante entre la population et la police | RMIPP | 2016-05-01 | 2017-02-08 |
 | [F 1 05.15](F%201%2005.15%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20et%20frais%20des%20services%20de%20police%20%28REmPol%29.md) | Règlement sur les émoluments et frais des services de police | REmPol | 2002-06-27 | 2017-01-01 |
+| [F 1 05.16](F%201%2005.16%20R%C3%A8glement%20concernant%20les%20d%C3%A9bours%20et%20les%20autres%20d%C3%A9penses%20du%20personnel%20de%20la%20police%20%28RD%C3%A9boursPol%29.md) | Règlement concernant les débours et les autres dépenses du personnel de la police | RDéboursPol | 2017-04-01 | 2017-04-01 |
 | [F 1 05.18](F%201%2005.18%20R%C3%A8glement%20concernant%20les%20chiens%20de%20police%20%28RChPol%29.md) | Règlement concernant les chiens de police | RChPol | 1976-01-01 | 2016-07-01 |
 | [F 1 05.20](F%201%2005.20%20R%C3%A8glement%20instituant%20le%20conseil%20consultatif%20de%20s%C3%A9curit%C3%A9%20%28RCCS%29.md) | Règlement instituant le conseil consultatif de sécurité | RCCS | 2016-05-25 | 2016-05-25 |
 | [F 1 05.24](F%201%2005.24%20R%C3%A8glement%20relatif%20aux%20soins%20m%C3%A9dicaux%20des%20fonctionnaires%20de%20police%20et%20de%20la%20prison%20%28RSMPP%29.md) | Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison | RSMPP | 1994-01-01 | 2014-05-15 |
