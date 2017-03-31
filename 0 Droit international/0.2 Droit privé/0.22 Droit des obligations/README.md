@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -22,3 +22,4 @@
 | [0.221.555.2](0.221.555.2%20Convention%20destin%C3%A9e%20%C3%A0%20r%C3%A9gler%20certains%20conflits%20de%20lois%20en%20mati%C3%A8re%20de%20ch%C3%A8ques%20%28avec%20prot.%29.md) | Convention du 19 mars 1931 destinée à régler certains conflits de lois en matière de chèques (avec prot.) |  | 1937-07-01 | 2005-12-12 ([RO 2006 755](https://fedlex.data.admin.ch/eli/oc/2006/105)) |
 | [0.221.555.3](0.221.555.3%20Convention%20relative%20au%20droit%20de%20timbre%20en%20mati%C3%A8re%20de%20ch%C3%A8ques%20%28avec%20prot.%29.md) | Convention du 19 mars 1931 relative au droit de timbre en matière de chèques (avec prot.) |  | 1937-07-01 | 2006-02-17 ([RO 2006 2023](https://fedlex.data.admin.ch/eli/oc/2006/318)) |
 | [0.221.555.4](0.221.555.4%20Acte%20final%20de%20la%20Conf%C3%A9rence%20de%20Gen%C3%A8ve%20pour%20l%27unification%20du%20droit%20en%20mati%C3%A8re%20de%20ch%C3%A8ques%20%281931%29.md) | Acte final de la Conférence de Genève pour l'unification du droit en matière de chèques, du 19 mars 1931 |  | 1931-03-19 | 1931-03-19 ([RO 53 432](https://fedlex.data.admin.ch/eli/oc/53/428_432_443)) |
+| [0.221.556.1](0.221.556.1%20Convention%20sur%20la%20loi%20applicable%20%C3%A0%20certains%20droits%20sur%20des%20titres%20d%C3%A9tenus%20aupr%C3%A8s%20d%27un%E2%80%A6%20%282006%29.md) | Convention du 5 juillet 2006 sur la loi applicable à certains droits sur des titres détenus auprès d'un intermédiaire |  | 2017-04-01 | 2017-04-01 ([RO 2017 2081](https://fedlex.data.admin.ch/eli/oc/2017/185)) |
