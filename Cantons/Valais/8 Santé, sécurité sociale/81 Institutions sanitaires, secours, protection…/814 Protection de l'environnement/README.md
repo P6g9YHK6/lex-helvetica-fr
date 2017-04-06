@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,6 +19,5 @@
 | [814.107](814.107%20R%C3%A8glement%20sur%20la%20gestion%20du%20fonds%20cantonal%20pour%20les%20mesures%20d%27ex%C3%A9cution%20par%20substitution%20en%20mati%C3%A8re%E2%80%A6.md) | Règlement sur la gestion du fonds cantonal pour les mesures d'exécution par substitution en matière de protection de l'environnement |  | 2012-06-15 | 2012-06-15 |
 | [814.200](814.200%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20relative%20%C3%A0%20la%20d%C3%A9limitation%20des%20zones%20et%20p%C3%A9rim%C3%A8tres%20de%20protection%E2%80%A6.md) | Règlement concernant la procédure relative à la délimitation des zones et périmètres de protection des eaux souterraines, ainsi que des secteurs de protection des eaux superficielles |  | 1996-01-31 | 2015-09-11 |
 | [814.201](814.201%20Arr%C3%AAt%C3%A9%20concernant%20les%20p%C3%A9rim%C3%A8tres%20de%20protection%20des%20eaux%20souterraines.md) | Arrêté concernant les périmètres de protection des eaux souterraines |  | 1981-01-30 | 1981-01-30 |
-| [814.204](814.204%20Arr%C3%AAt%C3%A9%20concernant%20l%27%C3%A9limination%20des%20v%C3%A9hicules%20automobiles%20hors%20d%27usage%20et%20l%27am%C3%A9nagement%20de%20leurs%E2%80%A6.md) | Arrêté concernant l'élimination des véhicules automobiles hors d'usage et l'aménagement de leurs places de dépôt |  | 1976-09-15 | 1976-09-15 |
 | [814.206](814.206%20Arr%C3%AAt%C3%A9%20concernant%20l%27exploitation%20de%20gravi%C3%A8res.md) | Arrêté concernant l'exploitation de gravières |  | 1964-05-08 | 1964-05-08 |
 | [814.3](814.3%20Loi%20cantonale%20sur%20la%20protection%20des%20eaux%20%28LcEaux%29.md) | Loi cantonale sur la protection des eaux | LcEaux | 2014-01-01 | 2014-01-01 |
