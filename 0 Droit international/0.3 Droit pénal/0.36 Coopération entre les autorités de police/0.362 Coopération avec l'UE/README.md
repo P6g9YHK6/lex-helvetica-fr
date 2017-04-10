@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 74](https://img.shields.io/badge/Actes-74-A3261F)
+![Actes: 75](https://img.shields.io/badge/Actes-75-A3261F)
 
 ## Actes
 
@@ -82,3 +82,4 @@
 | [0.362.380.069](0.362.380.069%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Echange de notes du 28 mars 2017 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2017/371 modifiant le règlement (CE) n<sup>o</sup> 539/2001 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa pour franchir les frontières extérieures des États membres (Développement de l'acquis de Schengen) |  | 2017-03-28 | 2017-03-28 ([RO 2017 2427](https://fedlex.data.admin.ch/eli/oc/2017/224)) |
 | [0.362.380.070](0.362.380.070%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 6 avril 2017 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2017/458 modifiant le règlement (UE) 2016/399 en ce qui concerne le renforcement des vérifications dans les bases de données pertinentes aux frontières extérieures (Développement de l'acquis de Schengen) |  | 2017-04-06 | 2017-04-06 ([RO 2017 2483](https://fedlex.data.admin.ch/eli/oc/2017/233)) |
 | [0.362.380.071](0.362.380.071%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%20du%20r%C3%A8glement%20%28UE%29%20no%201077-2011%E2%80%A6%20%282011%29.md) | Echange de notes du 24 novembre 2011 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 1077/2011 portant création d'une agence européenne pour la gestion opérationnelle des systèmes d'information à grande échelle (Développement de l'acquis de Schengen et de l'acquis «Dublin/Eurodac») |  | 2017-04-11 | 2017-04-11 ([RO 2017 2633](https://fedlex.data.admin.ch/eli/oc/2017/254)) |
+| [0.362.380.072](0.362.380.072%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 6 juin 2014 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 515/2014 portant création, dans le cadre du Fonds pour la sécurité intérieure, de l'instrument de soutien financier dans le domaine des frontières extérieures et des visas (Développement de l'acquis de Schengen) |  | 2017-04-11 | 2017-04-11 ([RO 2017 2637](https://fedlex.data.admin.ch/eli/oc/2017/256)) |
