@@ -20,4 +20,4 @@
 | [F 3 20](F%203%2020%20Loi%20sur%20les%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28LPR%29.md) | Loi sur les procédés de réclame | LPR | 2000-10-20 | 2014-05-15 |
 | [F 3 20.01](F%203%2020.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28RPR%29.md) | Règlement d'application de la loi sur les procédés de réclame | RPR | 2000-10-20 | 2010-08-31 |
 | [F 3 20.03](F%203%2020.03%20R%C3%A8glement%20fixant%20le%20tarif%20des%20proc%C3%A9d%C3%A9s%20de%20r%C3%A9clame%20%28RTPR%29.md) | Règlement fixant le tarif des procédés de réclame | RTPR | 2000-10-20 | 2000-10-20 |
-| [F 3 30.03](F%203%2030.03%20R%C3%A8glement%20sur%20les%20bains%20publics%20%28RBains%29.md) | Règlement sur les bains publics | RBains | 1994-08-04 | 2014-05-15 |
+| [F 3 30.03](F%203%2030.03%20R%C3%A8glement%20sur%20les%20bains%20publics%20%28RBains%29.md) | Règlement sur les bains publics | RBains | 1994-08-04 | 2017-04-12 |
