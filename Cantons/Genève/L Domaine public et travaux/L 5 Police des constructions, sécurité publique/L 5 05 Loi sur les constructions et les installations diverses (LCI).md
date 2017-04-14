@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2016-11-19"
+version_date: "2017-04-15"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -86,7 +86,7 @@ ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt
 
 #### Art. 8 Visite des constructions, installations et dépôts <a id="art-8"></a>
 
-1 Le département peut faire visiter en tout temps par ses agents ou ceux des départements intéressés les constructions, les installations et les dépôts en tout genre. 2 Toutefois les logements habités ne peuvent être visités que si cela est nécessaire pour contrôler l’application de la loi, notamment en cas d’urgence, sur plainte relative à leur état de sécurité ou de salubrité ou si des travaux y sont ou y ont été exécutés. 3 Si les intéressés ou les personnes qui les représentent sont absents ou refusent de laisser visiter les lieux, le département doit requérir l’assistance d’un officier de police ou du maire de la commune pour faire ouvrir les locaux. 4 Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses règlements et de répondre dans un délai convenable à toute demande de renseignements qui leur est adressée.
+1 Le département peut faire visiter en tout temps par ses agents ou ceux des départements intéressés les constructions, les installations et les dépôts en tout genre. 2 Toutefois les logements habités ne peuvent être visités que si cela est nécessaire pour contrôler l’application de la loi, notamment en cas d’urgence, sur plainte relative à leur état de sécurité ou de salubrité ou si des travaux y sont ou y ont été exécutés. 3 Si les intéressés ou les personnes qui les représentent sont absents ou refusent de laisser visiter les lieux, le département doit requérir l’assistance d’un commissaire(65) de police ou du maire de la commune pour faire ouvrir les locaux. 4 Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses règlements et de répondre dans un délai convenable à toute demande de renseignements qui leur est adressée.
 
 #### Art. 9(7) Etats étrangers et organisations intergouvernementales <a id="art-9"></a>
 
@@ -188,7 +188,9 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ### Art. 17 Champ d’application <a id="art-17"></a>
 
-1 Les dispositions du présent titre sont applicables aux autorisations prévues à l’article 1 de la présente loi, conformément aux différentes zones instituées en vertu de l’article 19 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. Secteur « Praille-Acacias-Vernets » 2 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci, au périmètre duquel les articles 22 à 25 et 36 à 48 de la présente loi ne sont pas applicables.(51)
+1 Les dispositions du présent titre sont applicables aux autorisations prévues à l’article 1 de la présente loi, conformément aux différentes zones instituées en vertu de l’article 19 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. Secteur « Praille-Acacias-Vernets »
+
+2 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci, au périmètre duquel les articles 22 à 25 et 36 à 48 de la présente loi ne sont pas applicables.(51)
 
 ### Chapitre I Première zone
 
@@ -200,7 +202,13 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ##### Art. 19 Dimensions du gabarit <a id="art-19"></a>
 
-1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les 5 quarts de la distance fixée entre alignements 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 21 (H ≤ 5 D + 3). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).(7) 4 Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m
+1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les 5 quarts de la distance fixée entre alignements
+
+(H ≤ D + 3). 4
+
+2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 21 (H ≤ 5 D + 3). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).(7) 4 Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m
+
+5 (H ≤ D + 3 ≤ 18). 3
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -211,6 +219,8 @@ Les conditions des dérogations quant à la destination des constructions et aux
 ##### Art. 21 Distances aux limites de propriétés <a id="art-21"></a>
 
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m
+
+H - 3 (D ≥ ). 5
 
 2 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. 3 Sous réserve des dispositions des articles 20, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4).(7) 4 Les distances entre constructions et limites de propriétés ou entre 2 constructions doivent être également appliquées aux angles de ces constructions. 5 Toutefois, sur préavis de la commission d'architecture, le département peut déroger aux dispositions de l'alinéa précédent, aux conditions fixées par le règlement d'application, lorsqu'il s'agit :
 
@@ -229,7 +239,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 23 Dimensions du gabarit <a id="art-23"></a>
 
-1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m la distance fixée entre alignements (H ≤ D + 3). 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 1 (H ≤ 2D + 3).(41) 3 Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.(41) 4 Après consultation de la commune et de la commission des monuments, de la nature et des sites, le département établit des cartes indicatives, par quartier, des immeubles susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble concerné.(41) 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m la distance fixée entre alignements (H ≤ D + 6). La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 2 (H ≤ 2D + 6).(41) 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m (H ≤ 24). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 30 m (H ≤ 30).(41) 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de
+1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m la distance fixée entre alignements (H ≤ D + 3). 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 1 (H ≤ 2D + 3).(41) 3 Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.(41) 4 Après consultation de la commune et de la commission des monuments, de la nature et des sites, le département établit des cartes indicatives, par quartier, des immeubles susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble concerné.(41) 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m la distance fixée entre alignements (H ≤ D + 6). La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 2 (H ≤ 2D + 6).(41) 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m (H ≤ 24). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 30 m (H ≤ 30).(41) 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.(41)
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -241,9 +251,15 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m
 
+H - 3 (D ≥ ). 2
+
 2 Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m
 
-##### (41)
+H - 6
+
+##### ).(41)
+
+(D ≥ 2
 
 3 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.(41) 4 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4).(41) 5 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.(41)
 
@@ -259,17 +275,21 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les trois quarts de la distance fixée entre les alignements
 
+3 (H ≤ D + 3). 4
+
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 1
 
-##### (41)
+5 D + 3).(41) (H ≤ 3
 
 3 Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.(41) 4 Pour les quartiers de Sécheron-est, Grand-Pré/Servette/Prairie, Saint-Jean/Les Délices, La Jonction, Arve/Acacias, Carouge-est, Malagnou, Les Vollandes et avenue de la Roseraie/avenue de Champel, le département établit, après consultation de la commune et de la commission des monuments, de la nature et des sites, des cartes indicatives des immeubles susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble concerné.(41) 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m les trois quarts de la distance fixée entre alignements
 
+3 (H ≤ D + 6). 4
+
 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 2
 
-##### (41)
+5 D + 6).(41) (H ≤ 3
 
-6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m (H ≤ 21). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 27 m (H ≤ 27).(41) 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de
+6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m (H ≤ 21). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 27 m (H ≤ 27).(41) 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.(41)
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -286,9 +306,11 @@ La hauteur du gabarit est calculée, par rapport aux limites de propriétés pri
 
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m
 
+3 (D ≥ [H - 3]). 5
+
 2 Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m
 
-##### (41)
+3 [H - 6]).(41) (D ≥ 5
 
 3 Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(41) 4 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.(41)
 
@@ -653,7 +675,9 @@ Sous réserve de l’article 93A, les dispositions des articles 18 à 21 et 35 �
 
 ##### Art. 95 Plan de site <a id="art-95"></a>
 
-1 Le Conseil d’Etat établit, au fur et à mesure des besoins, des plans de site au sens de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976. Dispositions applicables 2 Sous réserve des dispositions de la présente section, et de celles pouvant résulter des plans de site, les dispositions relatives à la 4e zone urbaine sont applicables à la zone du vieux Carouge.
+1 Le Conseil d’Etat établit, au fur et à mesure des besoins, des plans de site au sens de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976. Dispositions applicables
+
+2 Sous réserve des dispositions de la présente section, et de celles pouvant résulter des plans de site, les dispositions relatives à la 4e zone urbaine sont applicables à la zone du vieux Carouge.
 
 ##### Art. 96(45) Préavis <a id="art-96"></a>
 
@@ -680,6 +704,8 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 ##### Art. 101 Distances aux limites de propriétés <a id="art-101"></a>
 
 1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m
+
+(D ≥ H ≥ 4).
 
 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.(45)
 
@@ -806,9 +832,9 @@ Le département compétent contrôle la propreté des réservoirs d’eau, la qu
 
 Le règlement d’application édicte les dispositions concernant la distribution de l’eau, du gaz et de l’électricité dans les constructions.
 
-### Art. 125A(22) Ascenseurs et monte-charge <a id="art-125a"></a>
+### Art. 125A(22) Ascenseurs et monte-charges <a id="art-125a"></a>
 
-1 Le règlement d’application édicte les dispositions relatives aux ascenseurs et monte-charge, plus particulièrement en ce qui concerne les prescriptions de sécurité. 2 Les propriétaires d’ascenseurs et monte-charge existant au moment de l’entrée en vigueur du présent article sont tenus de faire adapter leurs installations aux prescriptions de sécurité édictées par le règlement d’application dans un délai d’une année à compter de l’entrée en vigueur de la présente loi. Si, du fait de la surcharge de travail des entreprises spécialisées, le propriétaire n’a pu procéder à l’adaptation prescrite dans le délai susmentionné, il doit, à cette même échéance, avoir passé le contrat d’exécution de ladite adaptation, avec mention de la date d’exécution y relative que l’entreprise aura justifiée formellement. 3 Le département est tenu d’aviser les propriétaires d’immeubles du contenu du présent article et de l’obligation qui leur est faite de lui adresser dans le délai précité une attestation du service d’entretien de leurs ascenseurs et monte-charge confirmant que ceux-ci répondent aux exigences de sécurité du règlement d’application. 4 Le département fait apposer dans les ascenseurs non conformes des mises en garde illustrées sur le danger que présente l’absence de porte intérieure.
+1 Le règlement d’application édicte les dispositions relatives aux ascenseurs et monte-charges, plus particulièrement en ce qui concerne les prescriptions de sécurité. 2 Les propriétaires d’ascenseurs et monte-charges existant au moment de l’entrée en vigueur du présent article sont tenus de faire adapter leurs installations aux prescriptions de sécurité édictées par le règlement d’application dans un délai d’une année à compter de l’entrée en vigueur de la présente loi. Si, du fait de la surcharge de travail des entreprises spécialisées, le propriétaire n’a pu procéder à l’adaptation prescrite dans le délai susmentionné, il doit, à cette même échéance, avoir passé le contrat d’exécution de ladite adaptation, avec mention de la date d’exécution y relative que l’entreprise aura justifiée formellement. 3 Le département est tenu d’aviser les propriétaires d’immeubles du contenu du présent article et de l’obligation qui leur est faite de lui adresser dans le délai précité une attestation du service d’entretien de leurs ascenseurs et monte-charges confirmant que ceux-ci répondent aux exigences de sécurité du règlement d’application. 4 Le département fait apposer dans les ascenseurs non conformes des mises en garde illustrées sur le danger que présente l’absence de porte intérieure.
 
 ### Art. 126 Locaux d’habitation <a id="art-126"></a>
 
@@ -1098,3 +1124,4 @@ n.t. : 3A/2, 4/1
 | 62. n.t. : 3/7 | 08.05.2015 | 25.07.2015 |
 | 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 15.11.2015 | 15.11.2015 |
 | 64. n.t. : 108A/1 | 23.09.2016 | 19.11.2016 |
+| 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) | 15.04.2017 | 15.04.2017 |
