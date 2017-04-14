@@ -4,7 +4,7 @@ nr: "F 4 05"
 title: "Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 short: "LPSSP"
 link: "https://www.lexfind.ch/fe/de/tol/31224"
-version_date: "2015-12-19"
+version_date: "2017-04-15"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -42,7 +42,7 @@ Un sinistre est un événement naturel, accidentel ou intentionnel qui provoque 
 - b) d’un représentant du secrétariat général (suppléant du chef du département);
 - c) de 3 magistrats délégués par l’Association des communes genevoises ou leur suppléant;
 - d) d’un représentant de la Ville de Genève ou son suppléant;
-- e) du chef de la police ou de son représentant;
+- e) du commandant(7) de la police ou de son représentant;
 - f) de l’inspecteur cantonal du service du feu;
 - g) du commandant des sapeurs-pompiers professionnels de la Ville de Genève;
 - h) du président de la Fédération des corps de sapeurs-pompiers (ci-après : fédération);
@@ -312,3 +312,4 @@ Modifications :
 | 4. n.t. : 18/1 | 30.11.2007 | 29.01.2008 |
 | 5. n. : 14A, 14B | 25.04.2008 | 24.06.2008 |
 | 6. n. : 5A; n.t. : 5 (note); a. : 19 | 15.10.2015 | 19.12.2015 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (4/2e) | 15.04.2017 | 15.04.2017 |
