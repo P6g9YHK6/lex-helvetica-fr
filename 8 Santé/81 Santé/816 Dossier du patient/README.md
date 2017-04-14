@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [816.1](816.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20dossier%20%C3%A9lectronique%20du%20patient%20%28LDEP%29.md) | Loi fédérale du 19 juin 2015 sur le dossier électronique du patient (LDEP) | LDEP | 2017-04-15 | 2017-04-15 ([RO 2017 2201](https://fedlex.data.admin.ch/eli/oc/2017/203)) |
+| [816.11](816.11%20Ordonnance%20sur%20le%20dossier%20%C3%A9lectronique%20du%20patient%20%28ODEP%29.md) | Ordonnance du 22 mars 2017 sur le dossier électronique du patient (ODEP) | ODEP | 2017-04-15 | 2017-04-15 ([RO 2017 2211](https://fedlex.data.admin.ch/eli/oc/2017/204)) |
