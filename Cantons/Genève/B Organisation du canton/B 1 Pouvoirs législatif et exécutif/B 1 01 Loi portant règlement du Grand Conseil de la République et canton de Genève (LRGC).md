@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2017-01-28"
+version_date: "2017-04-15"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -1516,7 +1516,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 - a) pour la prison, le directeur ou le membre du conseil de direction consigné;
 - b) pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;(71)
-- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91) 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le chef de la police ou, à défaut, l’officier de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du chef de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
+- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91) 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (123) de la police ou, à défaut, le commissaire(123) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (123) de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
 
 ### Art. 228B(34) Experts <a id="art-228b"></a>
 
@@ -1857,8 +1857,10 @@ Modifications :
 
 119\. n.t. : 97/6 03.06.2016 27.08.2016
 
-120\. n. : (d. : 45/2-3 >> 45/3-4) 45/2; n.t. : 45/1 03.11.2016 14.01.2017
+120\. n. : (d. : 45/2-3 >> 45/3-4) 45/2; 03.11.2016 14.01.2017 n.t. : 45/1
 
 121\. n.t. : rectification selon 7C/1, B 2 05 (58/2) 20.11.2016 20.11.2016
 
 122\. n. : (d. : 107A/2-4 >> 107A/3-5) 107A/2; 25.11.2016 28.01.2017 n.t. : 107A/3
+
+123\. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8) 15.04.2017 15.04.2017

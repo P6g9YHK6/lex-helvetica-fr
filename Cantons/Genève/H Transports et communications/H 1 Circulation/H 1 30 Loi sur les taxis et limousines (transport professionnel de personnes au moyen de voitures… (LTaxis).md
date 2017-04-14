@@ -4,7 +4,7 @@ nr: "H 1 30"
 title: "Loi sur les taxis et limousines (transport professionnel de personnes au moyen de voitures automobiles)"
 short: "LTaxis"
 link: "https://www.lexfind.ch/fe/de/tol/31348"
-version_date: "2016-11-19"
+version_date: "2017-04-15"
 type: "Loi"
 in_force_since: "2005-05-15"
 source_format: "pdf"
@@ -341,7 +341,7 @@ L’obtention de la carte professionnelle de dirigeant d’une entreprise est su
 
 ### Art. 45 Amende administrative <a id="art-45"></a>
 
-1 Indépendamment du prononcé des sanctions ou mesures prévues aux articles 46 et 47, le département peut infliger une amende administrative de 100 F à 20 000 F à toute personne ayant enfreint les prescriptions de la loi ou de ses dispositions d’exécution. 2 L’amende peut être portée à 100 000 F en cas d’organisation dans un dessein de lucre, sans autorisation, d’un service de transport de personnes au sens de la présente loi. 3 L’amende peut être infligée par un officier de police lorsqu’elle n’excède pas 200 F. 4 Lorsqu’une infraction a été commise dans la gestion d’une personne morale ou d’une entreprise en raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale ou le propriétaire de l’entreprise individuelle répond solidairement des amendes. Les sanctions sont applicables directement aux sociétés et entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables de l’infraction.
+1 Indépendamment du prononcé des sanctions ou mesures prévues aux articles 46 et 47, le département peut infliger une amende administrative de 100 F à 20 000 F à toute personne ayant enfreint les prescriptions de la loi ou de ses dispositions d’exécution. 2 L’amende peut être portée à 100 000 F en cas d’organisation dans un dessein de lucre, sans autorisation, d’un service de transport de personnes au sens de la présente loi. 3 L’amende peut être infligée par un commissaire(11) de police lorsqu’elle n’excède pas 200 F. 4 Lorsqu’une infraction a été commise dans la gestion d’une personne morale ou d’une entreprise en raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale ou le propriétaire de l’entreprise individuelle répond solidairement des amendes. Les sanctions sont applicables directement aux sociétés et entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables de l’infraction.
 
 ### Art. 46 Suspension et retrait de la carte professionnelle de chauffeur <a id="art-46"></a>
 
@@ -451,3 +451,4 @@ a. : 22/8 (Arrêt TF 2P.83/2006)
 | 8. n. : 4/1e | 04.10.2013 | 30.11.2013 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (2/2, 48/1) | 15.02.2014 | 15.02.2014 |
 | 10. n.t. : 1/3 | 23.09.2016 | 19.11.2016 |
+| 11. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 15.04.2017 | 15.04.2017 |

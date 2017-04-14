@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2017-01-28"
+version_date: "2017-04-15"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -279,7 +279,7 @@ La procédure devant le Tribunal de protection est initiée d’office, ou à r�
 
 ### Art. 34 Signalement d’un mineur en danger dans son développement <a id="art-34"></a>
 
-1 Toute personne peut signaler au service de protection des mineurs la situation d’un enfant en danger dans son développement. 2 Toute personne qui, dans le cadre de l’exercice d’une profession, d’une charge ou d’une fonction en relation avec les mineurs, qu’elle soit exercée à titre principal, accessoire ou auxiliaire, a connaissance d’une situation d’un mineur dont le développement est menacé, doit la signaler au service de protection des mineurs. Les obligations relatives à la levée du secret professionnel par l’instance compétente demeurent réservées. 3 Sont notamment astreints à l’obligation de faire un signalement auprès du service de protection des mineurs, les membres des autorités scolaires et ecclésiastiques, les professionnels de la santé, les enseignants, les intervenants dans le domaine du sport et des activités de loisirs, les employés des communes, les fonctionnaires de police, les travailleurs sociaux, les éducateurs, les psychologues actifs en milieu scolaire et éducatif, les psychomotriciens et les logopédistes. 4 Les personnes astreintes à l’obligation de signaler une situation de mineur sont réputées avoir satisfait à cette obligation par le signalement au service de protection des mineurs. 5 Le signalement au service de protection des mineurs comprend le nom, le prénom et l’adresse du signalant. Les personnes astreintes à l’obligation de faire un signalement au sens des alinéas 2 et 3 l'adressent par voie écrite ou électronique. 6 Le service de protection des mineurs n’entre pas en matière sur les signalements et requêtes anonymes, abusifs, ou manifestement mal fondés. 7 Si des mesures de protection de l’enfant s’avèrent nécessaires, le service de protection des mineurs saisit le Tribunal de protection. Demeurent réservées ses interventions dans les cas de péril. 8 L’application de l’article 78, alinéa 2, demeure réservée.
+1 Toute personne peut signaler au service de protection des mineurs la situation d’un enfant en danger dans son développement. 2 Toute personne qui, dans le cadre de l’exercice d’une profession, d’une charge ou d’une fonction en relation avec les mineurs, qu’elle soit exercée à titre principal, accessoire ou auxiliaire, a connaissance d’une situation d’un mineur dont le développement est menacé, doit la signaler au service de protection des mineurs. Les obligations relatives à la levée du secret professionnel par l’instance compétente demeurent réservées. 3 Sont notamment astreints à l’obligation de faire un signalement auprès du service de protection des mineurs, les membres des autorités scolaires et ecclésiastiques, les professionnels de la santé, les enseignants, les intervenants dans le domaine du sport et des activités de loisirs, les employés des communes, les policiers(9), les travailleurs sociaux, les éducateurs, les psychologues actifs en milieu scolaire et éducatif, les psychomotriciens et les logopédistes. 4 Les personnes astreintes à l’obligation de signaler une situation de mineur sont réputées avoir satisfait à cette obligation par le signalement au service de protection des mineurs. 5 Le signalement au service de protection des mineurs comprend le nom, le prénom et l’adresse du signalant. Les personnes astreintes à l’obligation de faire un signalement au sens des alinéas 2 et 3 l'adressent par voie écrite ou électronique. 6 Le service de protection des mineurs n’entre pas en matière sur les signalements et requêtes anonymes, abusifs, ou manifestement mal fondés. 7 Si des mesures de protection de l’enfant s’avèrent nécessaires, le service de protection des mineurs saisit le Tribunal de protection. Demeurent réservées ses interventions dans les cas de péril. 8 L’application de l’article 78, alinéa 2, demeure réservée.
 
 ### Art. 35 Parties à la procédure <a id="art-35"></a>
 
@@ -583,7 +583,7 @@ Les inventaires, rapports et comptes de curatelle sont conservés par le Tribuna
 
 ### Art. 94 Autorités compétentes <a id="art-94"></a>
 
-1 L'apposition des scellés est ordonnée par le juge de paix. 2 En cas d'urgence, elle peut être ordonnée par un officier de police. Dans ce cas, l'officier de police doit transmettre immédiatement au juge de paix le procès-verbal de l'opération avec les pièces annexées. 3 L'exécution peut être confiée à la police.
+1 L'apposition des scellés est ordonnée par le juge de paix. 2 En cas d'urgence, elle peut être ordonnée par un commissaire(9) de police. Dans ce cas, le commissaire (9) de police doit transmettre immédiatement au juge de paix le procès-verbal de l'opération avec les pièces annexées. 3 L'exécution peut être confiée à la police.
 
 ### Art. 95 Qualité pour agir <a id="art-95"></a>
 
@@ -1375,3 +1375,5 @@ Modifications :
 7\. n. : (d. : 3/2 >> 3/3) 3/2, 5/1w, 35A, 59A, 78A; 26.02.2016 23.04.2016 n.t. : 3/3, 5/1b, 5/1g, 5/1h, 5/3e, 5/3f, 5/3h, 5/3m, 37/2, 40/1, 52/1, 59, chap. III du titre III, 81/1, 84; a. : 5/1e, 5/2i, 5/3i, 55
 
 8\. n. : 22/5 24.11.2016 28.01.2017
+
+9\. n.t. : rectification selon 7C/1, B 2 05 (34/3, 94/2) 15.04.2017 15.04.2017

@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2017-01-01"
+version_date: "2017-04-15"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -178,7 +178,7 @@ Les infractions prévues par la législation genevoise sont poursuivies et jugé
 
 En matière de procédure pénale, sont régies par le code de procédure pénale les activités (art. 15 CPP) :
 
-- a) de la police, au sens de la loi sur la police, du 26 octobre 1957;
+- a) de la police, au sens de la loi sur la police, du 9 septembre 2014 (12);
 - b) des agents de la police municipale, au sens et dans les limites de la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009;
 - c) des membres du Corps des gardes-frontière, dans les limites posées par un accord liant à cet effet le Conseil d'Etat, le Ministère public et l'administration fédérale des douanes.
 
@@ -247,7 +247,7 @@ A condition d'y avoir été habilités par leur département, les fonctionnaires
 
 ### Art. 23 Auditions par la police <a id="art-23"></a>
 
-Tout fonctionnaire de police est habilité à entendre des témoins sur mandat du Ministère public (art. 142, al. 2., phr. 2, CPP).
+Tout policier(12) est habilité à entendre des témoins sur mandat du Ministère public (art. 142, al. 2., phr. 2, CPP).
 
 ### Art. 24 Protection de personnes en dehors de la procédure <a id="art-24"></a>
 
@@ -271,9 +271,9 @@ Revêtent la qualité d’experts officiels (art. 183, al. 2, CPP) :
 
 ### Art. 26 Compétences de la police <a id="art-26"></a>
 
-1 Tout fonctionnaire de police est compétent pour ordonner ou exécuter les mesures de contrainte qui peuvent l’être par la police aux termes du droit fédéral (art. 198, al. 2, CPP). 2 Toutefois, seul le commandant de la police cantonale et les commissaires de police sont compétents pour : (9) a) ordonner l’arrestation provisoire et la conduite au poste de police d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un crime ou un délit (art. 217, al. 2, CPP);
+1 Tout policier(12) est compétent pour ordonner ou exécuter les mesures de contrainte qui peuvent l’être par la police aux termes du droit fédéral (art. 198, al. 2, CPP). 2 Toutefois, seul le commandant de la police cantonale et les commissaires de police sont compétents pour : (9) a) ordonner l’arrestation provisoire et la conduite au poste de police d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir commis un crime ou un délit (art. 217, al. 2, CPP);
 
-- b) prolonger au-delà de 3 heures l’arrestation provisoire d’une personne appréhendée en flagrante contravention (art. 219, al. 5, CPP). 3 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut réserver par règlement la compétence pour ordonner ou exécuter d’autres mesures de contrainte à des fonctionnaires de police titulaires d’un grade ou d’une fonction déterminés (art. 198, al. 2, CPP).(11)
+- b) prolonger au-delà de 3 heures l’arrestation provisoire d’une personne appréhendée en flagrante contravention (art. 219, al. 5, CPP). 3 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut réserver par règlement la compétence pour ordonner ou exécuter d’autres mesures de contrainte à des policiers(12) titulaires d’un grade ou d’une fonction déterminés (art. 198, al. 2, CPP). (11)
 
 ### Art. 27 Récompense <a id="art-27"></a>
 
@@ -454,7 +454,7 @@ La loi sur l’organisation judiciaire, du 26 septembre 2010, détermine la juri
 
 ### Art. 53 Perquisition <a id="art-53"></a>
 
-1 Le Ministère public assiste à la perquisition (art. 49, al. 2, phr. 2, DPA). 2 Par une délégation écrite, il peut se faire remplacer par un fonctionnaire de police.
+1 Le Ministère public assiste à la perquisition (art. 49, al. 2, phr. 2, DPA). 2 Par une délégation écrite, il peut se faire remplacer par un policier(12).
 
 ### Art. 54 Mandat d’arrêt et mise en liberté provisoire <a id="art-54"></a>
 
@@ -490,7 +490,7 @@ Le juge du Tribunal des mineurs est compétent pour statuer sur la reprise de la
 
 ### Art. 58 Perquisition <a id="art-58"></a>
 
-1 Le Tribunal des mineurs assiste à la perquisition (art. 49, al. 2, phr. 2, DPA). 2 Par une délégation écrite, il peut se faire remplacer par un fonctionnaire de police.
+1 Le Tribunal des mineurs assiste à la perquisition (art. 49, al. 2, phr. 2, DPA). 2 Par une délégation écrite, il peut se faire remplacer par un policier(12).
 
 ### Art. 59 Mandat d’arrêt et mise en liberté provisoire <a id="art-59"></a>
 
@@ -556,7 +556,7 @@ La présentation à un Etat étranger d’une demande d’extradition est requis
 
 ### Art. 66 Mesures provisoires <a id="art-66"></a>
 
-Le chef de la police, le chef de la police judiciaire, leurs remplaçants et les officiers de police sont compétents pour :
+Le commandant(12) de la police, le chef de la police judiciaire, leurs remplaçants et les commissaires (12) de police sont compétents pour :
 
 - a) ordonner l’arrestation, la fouille, la perquisition et la saisie (art. 44 et 45 EIMP);
 - b) aviser l’office fédéral de l’arrestation et de la saisie (art. 46, al. 1, EIMP);
@@ -586,7 +586,7 @@ Le département exécute la décision d’extradition (art. 57, al. 1, EIMP).
 
 ### Art. 70 Demandes de police <a id="art-70"></a>
 
-Le chef de la police, le chef de la police judiciaire, leurs remplaçants et les officiers de police sont compétents pour présenter les demandes de police (art. 75a EIMP).
+Le commandant(12) de la police, le chef de la police judiciaire, leurs remplaçants et les commissaires (12) de police sont compétents pour présenter les demandes de police (art. 75a EIMP).
 
 ### Art. 71 Demandes d’entraide judiciaire <a id="art-71"></a>
 
@@ -607,7 +607,7 @@ La transmission spontanée de moyens de preuve et d’informations (art. 67a EIM
 
 ### Art. 73 Demandes de police <a id="art-73"></a>
 
-Le chef de la police, le chef de la police judiciaire, leurs remplaçants et les officiers de police sont compétents pour donner suite aux demandes de police (art. 75a EIMP).
+Le commandant(12) de la police, le chef de la police judiciaire, leurs remplaçants et les commissaires (12) de police sont compétents pour donner suite aux demandes de police (art. 75a EIMP).
 
 ### Art. 74 Demandes d’entraide judiciaire <a id="art-74"></a>
 
@@ -723,13 +723,13 @@ L’effacement du profil d’ADN d’une personne est approuvé (art. 17, al. 1,
 
 ### Art. 85(1) Identification de personnes en dehors d’une procédure pénale <a id="art-85"></a>
 
-1 Aux fins de l’identification de personnes en dehors d’une procédure pénale, la police est compétente (art. 7, al. 1 en relation avec al. 5, LPADN) pour ordonner :
+1 Aux fins de l’identification de personnes en dehors d’une procédure pénale, la police est compétente (art. 7, al. 1, en relation avec al. 5, LPADN) pour ordonner :
 
 - a) l’établissement d’un profil d’ADN à partir d’échantillons provenant de personnes décédées (art. 6, al. 1, lettre a, LPADN);
 - b) le prélèvement non invasif d’échantillons et leur analyse en vue de l’établissement d’un profil d’ADN sur des personnes qui ne peuvent donner d’information sur leur identité (art. 6, al. 1, lettre b, LPADN);
 - c) l’analyse du matériel biologique des personnes mentionnées aux lettres a et b (art. 6, al. 2, LPADN);
 - d) l’analyse du matériel biologique de personnes disparues (art. 6, al. 3, LPADN);
-- e) l’établissement du profil d’ADN de parents présumés de la personne à identifier (art. 6, al. 4, LPADN). 2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner ces mesures à des fonctionnaires de police titulaires d’un grade ou d’une fonction déterminés. 3 Si la personne visée à l’alinéa 1, lettre b, s’oppose à la mesure, le fonctionnaire de police en réfère par écrit au Ministère public pour décision (art. 7, al. 2 en relation avec al. 5, LPADN). 4 Le prélèvement invasif d’échantillons et leur analyse en vue de l’établissement d’un profil d’ADN sur des personnes qui ne peuvent donner d’information sur leur identité (art. 6, al. 1, lettre b, LPADN) sont ordonnés par le Ministère public (art. 7, al. 3, lettre b, en relation avec al. 5, LPADN). 5 Les ordonnances rendues par le Ministère public en application du présent article peuvent faire l’objet d’un recours auprès de la chambre pénale de recours de la Cour de justice. Les articles 379 à 397 CPP s’appliquent à titre de droit cantonal supplétif.(11)
+- e) l’établissement du profil d’ADN de parents présumés de la personne à identifier (art. 6, al. 4, LPADN). 2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner ces mesures à des policiers (12) titulaires d’un grade ou d’une fonction déterminés. 3 Si la personne visée à l’alinéa 1, lettre b, s’oppose à la mesure, le policier (12) en réfère par écrit au Ministère public pour décision (art. 7, al. 2 en relation avec al. 5, LPADN). 4 Le prélèvement invasif d’échantillons et leur analyse en vue de l’établissement d’un profil d’ADN sur des personnes qui ne peuvent donner d’information sur leur identité (art. 6, al. 1, lettre b, LPADN) sont ordonnés par le Ministère public (art. 7, al. 3, lettre b, en relation avec al. 5, LPADN). 5 Les ordonnances rendues par le Ministère public en application du présent article peuvent faire l’objet d’un recours auprès de la chambre pénale de recours de la Cour de justice. Les articles 379 à 397 CPP s’appliquent à titre de droit cantonal supplétif.(11)
 
 ### Art. 85A(11) Service central <a id="art-85a"></a>
 
@@ -783,3 +783,5 @@ Modifications :
 10\. n. : 5A 04.02.2016 09.04.2016
 
 11\. n. : (d. : 2/1h >> 2/1k) 2/1h, 2/1i, 2/1j, 3/wa, 3/wb, 3/wc, 3/wd, 5/1e, ( d. : 5/2d-k >> 5/2e-l) 5/2d, ( d. : 5/2h-l >> 5/2i-m) 5/2h, 12A, 24/3, 33/2, chap. VIA du titre III, 34B, 23.09.2016 01.01.2017 36A, 39/3, 41A, 43/3, 43/4, 85A; n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41, 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88; a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 (d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2
+
+12\. n.t. : rectification selon 7C/1, B 2 05 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66/phr. 1, 70, 73, 85/2, 85/3) 15.04.2017 15.04.2017

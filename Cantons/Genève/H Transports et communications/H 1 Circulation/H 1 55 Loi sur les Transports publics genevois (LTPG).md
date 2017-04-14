@@ -4,7 +4,7 @@ nr: "H 1 55"
 title: "Loi sur les Transports publics genevois"
 short: "LTPG"
 link: "https://www.lexfind.ch/fe/de/tol/31083"
-version_date: "2016-11-19"
+version_date: "2017-04-15"
 type: "Loi"
 in_force_since: "2002-05-18"
 source_format: "pdf"
@@ -52,7 +52,7 @@ Les TPG sont exempts des impôts cantonaux et communaux.
 
 ### Art. 7A(1) Contrôle des titres de transport <a id="art-7a"></a>
 
-1 Les TPG désignent des contrôleurs de titres de transport, qui sont assermentés par un conseiller d’Etat. 2 Les contrôleurs de titres de transport sont compétents pour constater les infractions à la loi fédérale sur le transport public, du 4 octobre 1985. 3 Ils peuvent procéder au contrôle de l’identité de tout voyageur qui ne présente pas de titre de transport valable et n’acquitte pas sur-le-champ l’entier du prix de la course et du supplément tarifaire (surtaxe). Ils peuvent également remettre ledit voyageur à un fonctionnaire de police.
+1 Les TPG désignent des contrôleurs de titres de transport, qui sont assermentés par un conseiller d’Etat. 2 Les contrôleurs de titres de transport sont compétents pour constater les infractions à la loi fédérale sur le transport public, du 4 octobre 1985. 3 Ils peuvent procéder au contrôle de l’identité de tout voyageur qui ne présente pas de titre de transport valable et n’acquitte pas sur-le-champ l’entier du prix de la course et du supplément tarifaire (surtaxe). Ils peuvent également remettre ledit voyageur à un policier(18).
 
 ## Titre II Organisation administrative
 
@@ -368,3 +368,4 @@ Modifications :
 | 15. n. : 36/5, n.t. : 36/3, 42 | 10.10.2014 | 14.12.2014 |
 | 16. n.t. : 1/1 | 23.01.2015 | 21.03.2015 |
 | 17. n.t. : 1/7, 1/8 | 23.09.2016 | 19.11.2016 |
+| 18. n.t. : rectification selon 7C/1, B 2 05 (7A/3) | 15.04.2017 | 15.04.2017 |
