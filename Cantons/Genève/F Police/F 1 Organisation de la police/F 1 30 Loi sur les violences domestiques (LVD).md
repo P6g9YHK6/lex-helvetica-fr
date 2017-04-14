@@ -4,7 +4,7 @@ nr: "F 1 30"
 title: "Loi sur les violences domestiques"
 short: "LVD"
 link: "https://www.lexfind.ch/fe/de/tol/31721"
-version_date: "2016-03-12"
+version_date: "2017-04-15"
 type: "Loi"
 in_force_since: "2005-11-22"
 source_format: "pdf"
@@ -67,7 +67,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 #### Art. 9(3) Procédure <a id="art-9"></a>
 
-1 La police entend l’auteur présumé et les personnes directement concernées par les violences et les informe qu’une mesure d’éloignement est envisagée. Elle leur donne l’occasion de s’exprimer à ce sujet. 2 La mesure d’éloignement est prononcée par un officier de police et notifiée séance tenante. Un formulaire d’opposition est remis à la personne éloignée au moment de la notification. L’opposition peut être formulée directement auprès de l’officier de police, qui la transmet sans délai à l’autorité compétente. 3 Une liste de lieux d'hébergement est remise à la personne éloignée. 4 Accompagnée d'un policier, la personne éloignée peut emporter les objets dont elle a besoin. Si elle est éloignée d’un lieu dont elle dispose des moyens d’accès, elle est tenue de les remettre à la police. 5 Lorsqu’un mineur ou une personne sous curatelle de portée générale est susceptible d’être touché par les effets de la mesure, la police en informe le service de protection des mineurs, respectivement le Tribunal de protection de l’adulte et de l’enfant.(7) 6 La police informe par écrit la personne éloignée et les personnes directement concernées de leurs droits.
+1 La police entend l’auteur présumé et les personnes directement concernées par les violences et les informe qu’une mesure d’éloignement est envisagée. Elle leur donne l’occasion de s’exprimer à ce sujet. 2 La mesure d’éloignement est prononcée par un commissaire(10) de police et notifiée séance tenante. Un formulaire d’opposition est remis à la personne éloignée au moment de la notification. L’opposition peut être formulée directement auprès du commissaire(10) de police, qui la transmet sans délai à l’autorité compétente. 3 Une liste de lieux d'hébergement est remise à la personne éloignée. 4 Accompagnée d'un policier, la personne éloignée peut emporter les objets dont elle a besoin. Si elle est éloignée d’un lieu dont elle dispose des moyens d’accès, elle est tenue de les remettre à la police. 5 Lorsqu’un mineur ou une personne sous curatelle de portée générale est susceptible d’être touché par les effets de la mesure, la police en informe le service de protection des mineurs, respectivement le Tribunal de protection de l’adulte et de l’enfant.(7) 6 La police informe par écrit la personne éloignée et les personnes directement concernées de leurs droits.
 
 #### Art. 10(3) Entretien socio-thérapeutique et juridique <a id="art-10"></a>
 
@@ -109,3 +109,4 @@ n.t. : 8, 9, 10
 | 7. n.t. : 9/5 | 11.10.2012 | 01.01.2013 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (6/2) | 15.05.2014 | 15.05.2014 |
 | 9. n.t. : 6 | 18.12.2015 | 12.03.2016 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (9/2) | 15.04.2017 | 15.04.2017 |
