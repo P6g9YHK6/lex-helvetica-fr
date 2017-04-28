@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2017-04-15"
+version_date: "2017-04-29"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -123,17 +123,32 @@ Le département auquel est rattachée la direction générale des véhicules pre
 1 Les mesures permettant de contrôler la capacité de conduire des conducteurs de véhicules ou des personnes impliquées dans un accident, notamment les tests préliminaires, l’usage de l’éthylomètre, l’analyse du sang et des urines, l’examen médical et le recours à l’avis d’experts, sont ordonnées par :
 
 - a) le Ministère public;
-- b) tout policier(36). 2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des policiers (36) titulaires d’un grade ou d’une fonction déterminés.
+- b) tout policier(37). 2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner les mesures précitées à des policiers (37) titulaires d’un grade ou d’une fonction déterminés.
 
-### Art. 11 Enlèvement, saisie et mise en fourrière <a id="art-11"></a>
+### Art. 11(36) Enlèvement, saisie et mise en fourrière <a id="art-11"></a>
 
-1 Tout véhicule parqué en lieu interdit ou gênant la circulation peut être enlevé. 2 Les véhicules enlevés, saisis ou mis en fourrière sont restitués à leur détenteur après paiement des émoluments et frais de transport, de fourrière et de garage. 3 Les véhicules non récupérés par leur détenteur sont en principe détruits, sinon vendus.
+Sont enlevés, saisis ou mis en fourrière :
+
+- a) les véhicules sans moteur devant être munis de plaques de contrôle et qui en sont dépourvus stationnés sur la voie publique;
+- b) les véhicules automobiles dépourvus de plaques de contrôle ou sans immatriculation valable, identifiés sur la voie publique;
+- c) les véhicules parqués sur la voie publique en un lieu interdit ou gênant la circulation;
+- d) les véhicules parqués sur la voie publique empêchant la réalisation de travaux ou d’une manifestation;
+- e) les véhicules saisis ou séquestrés par les autorités de poursuite pénale;
+- f) les véhicules parqués sans droit sur terrain privé suite à une plainte pénale;
+- g) les véhicules sur la voie publique dangereux pour la sécurité ou ayant subi des déprédations;
+- h) les véhicules ayant fait l’objet de l’enregistrement d’une déclaration de plainte pour vol auprès de la police par leur détenteur ou dont le vol a été constaté par la police;
+- i) les véhicules n’étant plus autorisés à circuler en vertu du droit fédéral;
+- j) les cycles et engins assimilés à des véhicules dont l’état est défectueux.
+
+### Art. 11A(36) Procédure et frais <a id="art-11a"></a>
+
+1 Les véhicules enlevés, saisis ou mis en fourrière sont restitués à leur détenteur après paiement de tous les émoluments et frais en lien avec ces enlèvements, saisies ou mises en fourrière. 2 Les véhicules non récupérés par leur détenteur sont en principe vendus, sinon détruits. 3 Les effets personnels se trouvant à l’intérieur du véhicule et non récupérés à l’échéance du délai fixé par la procédure sont vendus, sinon détruits. 4 Le Conseil d’Etat fixe, par voie réglementaire, la procédure de mise en fourrière et le montant des frais et émoluments y relatifs.
 
 ## Chapitre IV Amendes d’ordre
 
 ### Art. 12 Gendarmerie <a id="art-12"></a>
 
-1 Les services de gendarmerie(36) sont compétents pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9) Contrôleurs du stationnement et autres agents en uniforme 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d’ordre. Il en est de même pour les autres agents du corps de police dotés de pouvoirs d’autorité et portant l’uniforme. Le Conseil d’Etat désigne dans le règlement d’exécution les catégories d’agents en uniforme habilités à infliger les amendes d’ordre; il fixe les prescriptions que ces agents ainsi que les contrôleurs du stationnement sont habilités à faire appliquer.(9) Agents de la police municipale et contrôleurs municipaux du stationnement 3 Les agents de la police municipale et les contrôleurs municipaux du stationnement sont également compétents pour infliger des amendes d'ordre, dans les limites fixées par la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, et ses dispositions d'exécution.(17) Fondation des parkings 4 Les employés de la Fondation des parkings, dûment assermentés et dans les limites fixées par convention entre le Conseil d’Etat et ladite fondation, sont également compétents pour infliger des amendes d’ordre, en matière de stationnement.(10) Coordination 5 Une commission présidée par un représentant du département de la sécurité et de l’économie (26) et composée d’un responsable de chacun des corps d’agents habilités à infliger des amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
+1 Les services de gendarmerie(37) sont compétents pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9) Contrôleurs du stationnement et autres agents en uniforme 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d’ordre. Il en est de même pour les autres agents du corps de police dotés de pouvoirs d’autorité et portant l’uniforme. Le Conseil d’Etat désigne dans le règlement d’exécution les catégories d’agents en uniforme habilités à infliger les amendes d’ordre; il fixe les prescriptions que ces agents ainsi que les contrôleurs du stationnement sont habilités à faire appliquer.(9) Agents de la police municipale et contrôleurs municipaux du stationnement 3 Les agents de la police municipale et les contrôleurs municipaux du stationnement sont également compétents pour infliger des amendes d'ordre, dans les limites fixées par la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, et ses dispositions d'exécution.(17) Fondation des parkings 4 Les employés de la Fondation des parkings, dûment assermentés et dans les limites fixées par convention entre le Conseil d’Etat et ladite fondation, sont également compétents pour infliger des amendes d’ordre, en matière de stationnement.(10) Coordination 5 Une commission présidée par un représentant du département de la sécurité et de l’économie (26) et composée d’un responsable de chacun des corps d’agents habilités à infliger des amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
 
 ## Chapitre V Organismes consultatifs
 
@@ -248,4 +263,5 @@ Modifications et commentaire :
 | 33. n.t. : 7B/2, 7C/1 | 05.06.2016 | 02.07.2016 |
 | 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3 | 23.09.2016 | 19.11.2016 |
 | 35. n.t. : rectification selon 216A/3a, B 1 01 (7B/2, 7B/3) | 13.10.2016 | 13.10.2016 |
-| 36. n.t. : rectification selon 7C/1, B 2 05 (10/1b, 10/2, 12/1) | 15.04.2017 | 15.04.2017 |
+| 36. n. : 11A; n.t. : 11 | 24.02.2017 | 29.04.2017 |
+| 37. n.t. : rectification selon 7C/1, B 2 05 (10/1b, 10/2, 12/1) | 15.04.2017 | 15.04.2017 |
