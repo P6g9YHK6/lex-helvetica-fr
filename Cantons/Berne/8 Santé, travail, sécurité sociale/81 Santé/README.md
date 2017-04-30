@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Domaines
 
@@ -12,4 +12,4 @@
 | [812](812%20H%C3%B4pitaux/) | Hôpitaux | <details><summary>2 actes, voir le contenu</summary>📂 <a href="812%20H%C3%B4pitaux/812.1%20Dispositions%20g%C3%A9n%C3%A9rales/">812.1</a> Dispositions générales (2)</details> |
 | [813](813%20Substances%20th%C3%A9rapeutiques%2C%20stup%C3%A9fiants%20et%20produits%20chimiques/) | Substances thérapeutiques, stupéfiants et produits chimiques | <details><summary>5 actes, voir le contenu</summary>📂 <a href="813%20Substances%20th%C3%A9rapeutiques%2C%20stup%C3%A9fiants%20et%20produits%20chimiques/813.1%20Dispositions%20g%C3%A9n%C3%A9rales/">813.1</a> Dispositions générales (5)</details> |
 | [815](815%20Lutte%20contre%20les%20maladies/) | Lutte contre les maladies | <details><summary>2 actes, voir le contenu</summary>📂 <a href="815%20Lutte%20contre%20les%20maladies/815.1%20Maladies%20transmissibles/">815.1</a> Maladies transmissibles (2)</details> |
-| [817](817%20Denr%C3%A9es%20alimentaires/) | Denrées alimentaires | <details><summary>2 actes, voir le contenu</summary>📄 <a href="817%20Denr%C3%A9es%20alimentaires/817.0%20Ordonnance%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20denr%C3%A9es%20alimentaires%20%28OiLDA%29.md">817.0</a> Ordonnance portant introduction de la loi fédérale sur les denrées alimentaires<br>📄 <a href="817%20Denr%C3%A9es%20alimentaires/817.191%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20viandes%20%28OCoV%29.md">817.191</a> Ordonnance sur le contrôle des viandes</details> |
+| [817](817%20Denr%C3%A9es%20alimentaires/) | Denrées alimentaires | <details><summary>1 actes, voir le contenu</summary>📄 <a href="817%20Denr%C3%A9es%20alimentaires/817.191%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20viandes%20%28OCoV%29.md">817.191</a> Ordonnance sur le contrôle des viandes</details> |
