@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 39](https://img.shields.io/badge/Actes-39-A3261F)
+![Actes: 40](https://img.shields.io/badge/Actes-40-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [817.022.11](817.022.11%20Ordonnance%20du%20DFI%20sur%20l%27eau%20potable%20et%20l%27eau%20des%20installations%20de%20baignade%20et%20de%20douche%E2%80%A6%20%28OPBD%29.md) | Ordonnance du DFI du 16 décembre 2016 sur l'eau potable et l'eau des installations de baignade et de douche accessibles au public (OPBD) | OPBD | 2017-05-01 | 2017-05-01 ([RO 2017 1023](https://fedlex.data.admin.ch/eli/oc/2017/153)) |
 | [817.022.110](817.022.110%20Ordonnance%20du%20DFI%20sur%20les%20boissons%20alcooliques.md) | Ordonnance du DFI du 29 novembre 2013 sur les boissons alcooliques |  | 2014-01-01 | 2014-01-01 ([RO 2013 4977](https://fedlex.data.admin.ch/eli/oc/2013/839)) |
 | [817.022.111](817.022.111%20Ordonnance%20du%20DFI%20sur%20les%20boissons%20sans%20alcool%20%28en%20particulier%20th%C3%A9%2C%20infusions%2C%20caf%C3%A9%2C%20jus%2C%20sirops%E2%80%A6.md) | Ordonnance du DFI du 23 novembre 2005 sur les boissons sans alcool (en particulier thé, infusions, café, jus, sirops, limonades) |  | 2006-01-01 | 2014-01-01 ([RO 2013 5017](https://fedlex.data.admin.ch/eli/oc/2013/840)) |
+| [817.022.13](817.022.13%20Ordonnance%20du%20DFI%20sur%20les%20limites%20maximales%20applicables%20aux%20r%C3%A9sidus%20de%20substances%E2%80%A6%20%28OR%C3%A9sDAlan%29.md) | Ordonnance du DFI du 16 décembre 2016 sur les limites maximales applicables aux résidus de substances pharmacologiquement actives et d'additifs pour l'alimentation animale dans les denrées alimentaires d'origine animale (ORésDAlan) | ORésDAlan | 2017-05-01 | 2017-05-01 ([RO 2017 1049](https://fedlex.data.admin.ch/eli/oc/2017/154)) |
 | [817.022.21](817.022.21%20Ordonnance%20du%20DFI%20sur%20l%27%C3%A9tiquetage%20et%20la%20publicit%C3%A9%20des%20denr%C3%A9es%20alimentaires%20%28OEDAl%29.md) | Ordonnance du DFI du 23 novembre 2005 sur l'étiquetage et la publicité des denrées alimentaires (OEDAl) | OEDAl | 2006-01-01 | 2014-03-25 ([RO 2014 719](https://fedlex.data.admin.ch/eli/oc/2014/154)) |
 | [817.022.31](817.022.31%20Ordonnance%20du%20DFI%20sur%20les%20additifs%20admis%20dans%20les%20denr%C3%A9es%E2%80%A6%20%28Ordonnance%20sur%20les%20additifs%2C%20OAdd%29.md) | Ordonnance du DFI du 25 novembre 2013 sur les additifs admis dans les denrées alimentaires (Ordonnance sur les additifs, OAdd) | OAdd | 2014-01-01 | 2015-10-01 ([RO 2015 3409](https://fedlex.data.admin.ch/eli/oc/2015/602)) |
 | [817.022.32](817.022.32%20Ordonnance%20du%20DFI%20sur%20l%27addition%20de%20substances%20essentielles%20ou%20physiologiquement%20utiles%20aux%20denr%C3%A9es%E2%80%A6%20%282005%29.md) | Ordonnance du DFI du 23 novembre 2005 sur l'addition de substances essentielles ou physiologiquement utiles aux denrées alimentaires |  | 2006-01-01 | 2014-01-01 ([RO 2013 5285](https://fedlex.data.admin.ch/eli/oc/2013/843)) |
