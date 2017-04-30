@@ -3,73 +3,68 @@ sr: "455"
 title: "Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)"
 short: "LPA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20170101/fr"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20170501/fr"
+version_date: "2017-05-01"
 type: "Loi fédérale"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Loi fédérale sur la protection des animaux 
+# Loi fédérale sur la protection des animaux
 
-## (LPA)
+(LPA)
 
-du 16 décembre 2005 (Etat le 1<sup>er</sup> janvier 2017)
+du 16 décembre 2005 (Etat le 1<sup>er</sup> mai 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 80, al. 1 et 2, et 120, al. 2, de la Constitution[^lpa-1], vu le message du Conseil fédéral du 9 décembre 2002[^lpa-2],
+vu les art. 80, al. 1 et 2, et 120, al. 2, de la Constitution[^preamble-1],<br>vu le message du Conseil fédéral du 9 décembre 2002[^preamble-2],
 
 arrête:
 
-[^lpa-1]: RS 101 
-[^lpa-2]: FF 2003 595 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2003** 595](https://fedlex.data.admin.ch/eli/fga/2003/118)
 
 ## Chapitre 1 Généralités
 
-### Art. 1 <a id="art-1"></a>
-
-But
+### Art. 1 But <a id="art-1"></a>
 
 La présente loi vise à protéger la dignité et le bien-être de l’animal.
 
-### Art. 2 <a id="art-2"></a>
-
-Champ d’application
+### Art. 2 Champ d’application <a id="art-2"></a>
 
 <sup>1</sup> La présente loi s’applique aux vertébrés. Le Conseil fédéral détermine à quels invertébrés elle s’applique et dans quelle mesure. Il s’appuie à cet égard sur les résultats de la recherche scientifique menée sur les capacités sensitives de ces derniers.
 
 <sup>2</sup> Sont réservées la loi du 20 juin 1986 sur la chasse[^art_2-1], la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^art_2-2], la loi fédérale du 21 juin 1991 sur la pêche[^art_2-3], la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^art_2-4] ainsi que la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^art_2-5].
 
-[^art_2-1]: RS 922.0 
-[^art_2-2]: RS 451 
-[^art_2-3]: RS 923.0 
-[^art_2-4]: RS 412.10 
-[^art_2-5]: RS 916.40 
+[^art_2-1]: [RS **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
+[^art_2-2]: [RS **451**](https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679)
+[^art_2-3]: [RS **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^art_2-4]: [RS **412.10**](https://fedlex.data.admin.ch/eli/cc/2003/674)
+[^art_2-5]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
 
-### Art. 3 <a id="art-3"></a>
-
-Définitions
+### Art. 3 Définitions <a id="art-3"></a>
 
 Au sens de la présente loi, on entend par:
 
-- a. dignité: la valeur propre de l’animal, qui doit être respectée par les personnes qui s’en occupent; il y a atteinte à la dignité de l’animal lorsque la contrainte qui lui est imposée ne peut être justifiée par des intérêts prépondérants; il y a contrainte notamment lorsque des douleurs, des maux ou des dommages sont causés à l’animal, lorsqu’il est mis dans un état d’anxiété ou avili, lorsqu’on lui fait subir des interventions modifiant profondément son phénotype ou ses capacités, ou encore lorsqu’il est instrumentalisé de manière excessive;
-- b. bien-être: le bien-être des animaux est notamment réalisé: 1. lorsque leur détention et leur alimentation sont telles que leurs fonctions corporelles et leur comportement ne sont pas perturbés et que leur capacité d’adaptation n’est pas sollicitée de manière excessive,
-- 2. lorsqu’ils ont la possibilité de se comporter conformément à leur espèce dans les limites de leur capacité d’adaptation biologique,
-- 3. lorsqu’ils sont cliniquement sains,
-- 4. lorsque les douleurs, les maux, les dommages et l’anxiété leur sont épargnés;
-- c. expérience sur les animaux: toute intervention au cours de laquelle des animaux vivants sont utilisés pour:
-- 1. vérifier une hypothèse scientifique,
-- 2. vérifier les effets d’une mesure déterminée sur l’animal,
-- 3. tester une substance,
-- 4. prélever ou examiner des cellules, des organes ou des liquides organiques, sauf si ces actes sont réalisés dans le cadre de la production agricole ou d’une activité diagnostique ou curative sur l’animal, ou dans le but de vérifier le statut sanitaire de populations animales,
-- 5. obtenir ou reproduire des organismes étrangers à l’espèce,
-- 6. l’enseignement, la formation ou la formation continue.
+- a. *dignité:* la valeur propre de l’animal, qui doit être respectée par les personnes qui s’en occupent; il y a atteinte à la dignité de l’animal lorsque la contrainte qui lui est imposée ne peut être justifiée par des intérêts prépondérants; il y a contrainte notamment lorsque des douleurs, des maux ou des dommages sont causés à l’animal, lorsqu’il est mis dans un état d’anxiété ou avili, lorsqu’on lui fait subir des interventions modifiant profondément son phénotype ou ses capacités, ou encore lorsqu’il est instrumentalisé de manière excessive;
+  *bien-être*: le bien-être des animaux est notamment réalisé:
+  - 1. lorsque leur détention et leur alimentation sont telles que leurs fonctions corporelles et leur comportement ne sont pas perturbés et que leur capacité d’adaptation n’est pas sollicitée de manière excessive,
+  - 2. lorsqu’ils ont la possibilité de se comporter conformément à leur espèce dans les limites de leur capacité d’adaptation biologique,
+  - 3. lorsqu’ils sont cliniquement sains,
+  - 4. lorsque les douleurs, les maux, les dommages et l’anxiété leur sont épargnés;
+- b.
+  *expérience sur les animaux*: toute intervention au cours de laquelle des animaux vivants sont utilisés pour:
+  - 1. vérifier une hypothèse scientifique,
+  - 2. vérifier les effets d’une mesure déterminée sur l’animal,
+  - 3. tester une substance,
+  - 4. prélever ou examiner des cellules, des organes ou des liquides organiques, sauf si ces actes sont réalisés dans le cadre de la production agricole ou d’une activité diagnostique ou curative sur l’animal, ou dans le but de vérifier le statut sanitaire de populations animales,
+  - 5. obtenir ou reproduire des organismes étrangers à l’espèce,
+  - 6. l’enseignement, la formation ou la formation continue.
+- c.
 
-### Art. 4 <a id="art-4"></a>
-
-Principes
+### Art. 4 Principes <a id="art-4"></a>
 
 <sup>1</sup> Toute personne qui s’occupe d’animaux doit:
 
@@ -80,9 +75,7 @@ Principes
 
 <sup>3</sup> Le Conseil fédéral interdit les autres pratiques sur des animaux qui portent atteinte à leur dignité.
 
-### Art. 5 <a id="art-5"></a>
-
-Formation et information
+### Art. 5 Formation et information <a id="art-5"></a>
 
 <sup>1</sup> La Confédération peut encourager la formation et la formation continue des personnes qui s’occupent d’animaux.
 
@@ -90,14 +83,14 @@ Formation et information
 
 <sup>2</sup> La Confédération veille à l’information du public en matière de protection des animaux.[^art_5-2]
 
-[^art_5-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_5-2]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_5-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_5-2]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-## Chapitre 2 Manière de traiter les animaux Section 1 Détention d’animaux 
+## Chapitre 2 Manière de traiter les animaux
 
-### Art. 6 <a id="art-6"></a>
+### Section 1 Détention d’animaux
 
-Exigences générales
+#### Art. 6 Exigences générales <a id="art-6"></a>
 
 <sup>1</sup> Toute personne qui détient des animaux ou en assume la garde doit, d’une manière appropriée, les nourrir, en prendre soin, leur garantir l’activité et la liberté de mouvement nécessaires à leur bien-être et, s’il le faut, leur fournir un gîte.
 
@@ -105,11 +98,9 @@ Exigences générales
 
 <sup>3</sup> Il peut fixer les exigences auxquelles doivent satisfaire la formation et la formation continue des détenteurs d’animaux et des personnes qui éduquent des animaux ou qui leur apportent des soins.[^art_6-1]
 
-[^art_6-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_6-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 7 <a id="art-7"></a>
-
-Régimes de l’annonce et de l’autorisation, interdictions[^art_7-1]
+#### Art. 7 Régimes de l’annonce et de l’autorisation, interdictions[^art_7-1] <a id="art-7"></a>
 
 <sup>1</sup> Le Conseil fédéral peut rendre obligatoires l’annonce de certaines formes de détention, l’annonce de la détention de certaines espèces animales et l’annonce de certains soins, ou les soumettre à autorisation.[^art_7-2]
 
@@ -119,38 +110,30 @@ Régimes de l’annonce et de l’autorisation, interdictions[^art_7-1]
 
 <sup>4</sup> Le Conseil fédéral peut rendre obligatoires l’annonce de la commercialisation et l’annonce de l’utilisation de moyens auxiliaires et d’appareils destinés à la formation et au contrôle des animaux qui leur causent des douleurs, les soumettre à autorisation ou les interdire.[^art_7-4]
 
-[^art_7-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_7-2]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_7-3]: Phrase introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_7-4]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_7-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_7-2]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_7-3]: Phrase introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_7-4]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 8 <a id="art-8"></a>
-
-Protection des investissements
+#### Art. 8 Protection des investissements <a id="art-8"></a>
 
 Les bâtiments et installations destinés aux animaux de rente qui ont été autorisés en application de la présente loi peuvent être utilisés après leur construction au moins pendant la durée ordinaire d’amortissement.
 
-### Art. 9 <a id="art-9"></a>
-
-Gardiens d’animaux
+#### Art. 9 Gardiens d’animaux <a id="art-9"></a>
 
 Le Conseil fédéral peut déterminer dans quels secteurs, mis à part l’agriculture, l’emploi de gardiens d’animaux est nécessaire.
 
-## Section 2 Elevage d’animaux et modifications obtenues par génie génétique 
+### Section 2 Elevage d’animaux et modifications obtenues par génie génétique
 
-### Art. 10 <a id="art-10"></a>
-
-Elevage et production d’animaux
+#### Art. 10 Elevage et production d’animaux <a id="art-10"></a>
 
 <sup>1</sup> L’utilisation de méthodes d’élevage et de reproduction naturelles et artificielles ne doit pas causer, chez les parents et chez les descendants, des douleurs, des maux, des dommages ou des troubles du comportement qui seraient liés directement ou indirectement au but de l’élevage; les dispositions relatives à l’expérimentation animale sont réservées.
 
 <sup>2</sup> Le Conseil fédéral édicte des dispositions sur l’élevage et la production d’animaux et fixe les critères permettant d’évaluer l’admissibilité des buts de l’élevage et des méthodes de reproduction; ce faisant, il tient compte de la dignité de l’animal. Il peut interdire l’élevage, la production, la détention, l’importation, le transit, l’exportation et la commercialisation d’animaux présentant des caractéristiques particulières, notamment des anomalies dans leur anatomie ou dans leur comportement.[^art_10-1]
 
-[^art_10-1]: Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_10-1]: Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 11 <a id="art-11"></a>
-
-Régime de l’autorisation pour les animaux génétiquement modifiés
+#### Art. 11 Régime de l’autorisation pour les animaux génétiquement modifiés <a id="art-11"></a>
 
 <sup>1</sup> Quiconque produit, élève, détient, commercialise ou utilise des animaux génétiquement modifiés doit être titulaire d’une autorisation cantonale. Quiconque produit, élève, détient ou commercialise de tels animaux à des fins de recherche, de thérapie ou de diagnostic doit être titulaire d’une autorisation cantonale délivrée conformément à l’art. 19, al. 1. Dans les autres cas, la procédure d’autorisation est régie par les dispositions sur l’expérimentation animale et par la loi du 21 mars 2003 sur le génie génétique[^art_11-1].
 
@@ -160,11 +143,9 @@ Régime de l’autorisation pour les animaux génétiquement modifiés
 
 <sup>4</sup> Le Conseil fédéral peut prévoir des dérogations au régime de l’autorisation ou une simplification de la procédure d’autorisation, notamment lorsqu’il est établi que les animaux ne subissent pas de douleurs, de maux, de dommages ou de troubles du comportement qui découleraient de la production ou de l’élevage et que la dignité de l’animal est prise en compte.
 
-[^art_11-1]: RS 814.91 
+[^art_11-1]: [RS **814.91**](https://fedlex.data.admin.ch/eli/cc/2003/705)
 
-### Art. 12 <a id="art-12"></a>
-
-Déclaration obligatoire
+#### Art. 12 Déclaration obligatoire <a id="art-12"></a>
 
 <sup>1</sup> Les animaux auxquels la production ou l’élevage provoquent des douleurs, des maux, des dommages ou des troubles du comportement, ou à la dignité desquels il est porté atteinte de toute autre manière doivent faire l’objet d’une déclaration à l’autorité cantonale.
 
@@ -172,47 +153,39 @@ Déclaration obligatoire
 
 <sup>3</sup> Le Conseil fédéral règle les modalités.
 
-## Section 3 Circulation d’animaux et de produits d’origine animale[^section_3_circulation_d_animaux_et_de_pr-1]
+### Section 3 Circulation d’animaux et de produits d’origine animale**[^section_3_circulation_d_animaux_et_de_pr-1]**
 
-[^section_3_circulation_d_animaux_et_de_pr-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^section_3_circulation_d_animaux_et_de_pr-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 13[^art_13-1] <a id="art-13"></a>
-
-Régimes de l’autorisation et de l’annonce
+#### Art. 13[^art_13-1] Régimes de l’autorisation et de l’annonce <a id="art-13"></a>
 
 <sup>1</sup> Le commerce professionnel d’animaux et l’utilisation d’animaux vivants à des fins publicitaires sont soumis à autorisation.
 
 <sup>2</sup> Le Conseil fédéral peut rendre obligatoire l’annonce de manifestations suprarégionales impliquant des animaux ou les soumettre à autorisation.
 
-[^art_13-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_13-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 14 <a id="art-14"></a>
-
-Conditions, restrictions et interdictions[^art_14-1]
+#### Art. 14 Conditions, restrictions et interdictions[^art_14-1] <a id="art-14"></a>
 
 <sup>1</sup> Le Conseil fédéral peut, pour des raisons relevant de la protection des animaux, soumettre l’importation, le transit et l’exportation d’animaux et de produits d’origine animale à certaines conditions, les limiter ou les interdire.[^art_14-2] L’importation de viande kascher et de viande halal pour assurer un approvisionnement suffisant des communautés juive et musulmane en viande de ce type est réservée. Le droit d’importer et le droit de se procurer de la viande kascher ou halal sont réservés aux membres de ces communautés ainsi qu’aux personnes morales et aux sociétés de personnes qui leur sont affiliées.
 
 <sup>2</sup> L’importation, le transit, l’exportation et le commerce de peaux de chat ou de chien et de produits fabriqués à partir de telles peaux sont interdits.[^art_14-3]
 
-[^art_14-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_14-2]: Nouvelle teneur selon le ch. 2 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).  
-[^art_14-3]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_14-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_14-2]: Nouvelle teneur selon le ch. 2 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces protégées, en vigueur depuis le 1<sup>er</sup> oct. 2013 ([RO **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600); [FF **2011** 6439](https://fedlex.data.admin.ch/eli/fga/2011/1119)).
+[^art_14-3]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-## Section 4 Transports d’animaux
+### Section 4 Transports d’animaux
 
-### Art. 15 <a id="art-15"></a>
-
-Principes[^art_15-1]
+#### Art. 15 Principes[^art_15-1] <a id="art-15"></a>
 
 <sup>1</sup> Les transports d’animaux doivent être effectués avec ménagement et sans retard inutile. La durée du trajet ne doit pas excéder six heures à compter du lieu de chargement. Le Conseil fédéral édicte les dispositions dérogatoires.
 
 <sup>2</sup> Le Conseil fédéral fixe, après avoir consulté les organisations professionnelles, les exigences auxquelles doivent satisfaire la formation et la formation continue du personnel chargé des transports effectués à titre professionnel.
 
-[^art_15-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_15-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 15a[^art_15a-1] <a id="art-15a"></a>
-
-Transports internationaux d’animaux
+#### Art. 15*a*[^art_15a-1] Transports internationaux d’animaux <a id="art-15a"></a>
 
 <sup>1</sup> Le transport international d’animaux à titre professionnel est soumis à autorisation.
 
@@ -220,25 +193,21 @@ Transports internationaux d’animaux
 
 <sup>3</sup> Le transit par la Suisse de bovins, de moutons, de chèvres et de porcs, de chevaux d’abattage et de volailles d’abattage n’est admis que par le rail ou par avion.
 
-[^art_15a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_15a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-## Section 5 Interventions sur les animaux
+### Section 5 Interventions sur les animaux
 
-### Art. 16 <a id="art-16"></a>
+#### Art. 16 <a id="art-16"></a>
 
 Les interventions causant des douleurs ne peuvent être pratiquées que sous anesthésie générale ou locale par une personne compétente. Le Conseil fédéral fixe les dérogations. Il détermine les personnes considérées comme compétentes. Les dispositions de la présente loi concernant l’expérimentation animale sont réservées.
 
-## Section 6 Expérimentation animale
+### Section 6 Expérimentation animale
 
-### Art. 17 <a id="art-17"></a>
-
-Limitation des expériences à l’indispensable
+#### Art. 17 Limitation des expériences à l’indispensable <a id="art-17"></a>
 
 Les expériences qui peuvent causer aux animaux des douleurs, des maux ou des dommages, les mettre dans un état d’anxiété, perturber notablement leur état général ou porter atteinte à leur dignité d’une autre manière doivent être limitées à l’indispensable.
 
-### Art. 18 <a id="art-18"></a>
-
-Régime de l’autorisation
+#### Art. 18 Régime de l’autorisation <a id="art-18"></a>
 
 <sup>1</sup> Toute personne qui entend effectuer des expériences sur les animaux doit être titulaire d’une autorisation de l’autorité cantonale compétente.
 
@@ -250,9 +219,7 @@ Régime de l’autorisation
 
 <sup>5</sup> Les instituts et les laboratoires qui pratiquent l’expérimentation animale ainsi que les établissements qui détiennent des animaux destinés à l’expérimentation doivent tenir un registre des animaux.
 
-### Art. 19 <a id="art-19"></a>
-
-Exigences
+#### Art. 19 Exigences <a id="art-19"></a>
 
 <sup>1</sup> Le Conseil fédéral fixe les exigences auxquelles doivent satisfaire les instituts et les laboratoires autorisés à pratiquer l’expérimentation animale, les exigences relatives à la formation et la formation continue du personnel et celles que les établissements détenant ou élevant des animaux destinés à l’expérimentation, ou en faisant le commerce, doivent remplir pour obtenir une autorisation.
 
@@ -262,9 +229,7 @@ Exigences
 
 <sup>4</sup> Les expériences sur les animaux sont notamment illicites lorsque les douleurs, les maux, les dommages ou l’état d’anxiété causés à l’animal sont disproportionnés par rapport au bénéfice escompté en termes de connaissances.
 
-### Art. 20 <a id="art-20"></a>
-
-Exécution des expériences
+#### Art. 20 Exécution des expériences <a id="art-20"></a>
 
 <sup>1</sup> Des douleurs, des maux, des dommages ou un état d’anxiété ne peuvent être imposés à un animal que si le but de l’expérience ne peut être atteint d’une autre manière.
 
@@ -272,9 +237,7 @@ Exécution des expériences
 
 <sup>3</sup> Le Conseil fédéral fixe les autres exigences relatives à l’exécution des expériences.
 
-### Art. 20a[^art_20a-1] <a id="art-20a"></a>
-
-Information du public
+#### Art. 20*a*[^art_20a-1] Information du public <a id="art-20a"></a>
 
 <sup>1</sup> A l’issue de toute expérience sur des animaux, l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^art_20a-2] publie les informations suivantes:
 
@@ -287,18 +250,14 @@ Information du public
 
 <sup>3</sup> Il règle les modalités, notamment le degré de précision des informations que doivent fournir les personnes responsables de l’expérience. Ce faisant, il tient compte des intérêts privés ou publics prépondérants dignes de protection.
 
-[^art_20a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er mai 2014 (RO 2012 6279, 2013 3707; FF 2011 6505). 
-[^art_20a-2]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte. 
+[^art_20a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> mai 2014 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742), [**2013** 3707](https://fedlex.data.admin.ch/eli/oc/2013/696); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_20a-2]: La désignation de l’unité administrative a été adaptée au 1<sup>er</sup> janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles ([RO **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)). Il a été tenu compte de cette mod. dans tout le texte.
 
-## Section 6a[^section_6a26-1]
+### Section 6*a***[^section_6a_système_d_information_dans_le-1]** Système d’information dans le domaine de l’expérimentation animale
 
-[^section_6a26-1]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^section_6a_système_d_information_dans_le-1]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-## Système d’information dans le domaine de l’expérimentation animale
-
-### Art. 20b <a id="art-20b"></a>
-
-But et contenu
+#### Art. 20*b* But et contenu <a id="art-20b"></a>
 
 <sup>1</sup> La Confédération exploite un système d’information destiné à faciliter l’accomplissement des tâches légales de la Confédération et des cantons dans le domaine de l’expérimentation animale.
 
@@ -312,11 +271,9 @@ But et contenu
 - f. données nécessaires à la publication de la statistique annuelle de l’expérimentation animale;
 - g. données nécessaires à la gestion des utilisateurs et du système.
 
-[^art_20b-1]: Nouvelle teneur selon le ch. 20 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017 (RO 2016 689; FF 2013 3265). 
+[^art_20b-1]: Nouvelle teneur selon le ch. 20 de l’annexe à la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 689](https://fedlex.data.admin.ch/eli/oc/2016/132);FF**2013** 3265).
 
-### Art. 20c <a id="art-20c"></a>
-
-Accès aux données
+#### Art. 20*c* Accès aux données <a id="art-20c"></a>
 
 <sup>1</sup> Les personnes suivantes peuvent traiter des données personnelles, y compris des données sensibles et des profils de la personnalité, et accéder à ces données en ligne, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales:
 
@@ -327,15 +284,11 @@ Accès aux données
 
 <sup>2</sup> Les collaborateurs des autorités cantonales chargées d’établir les autorisations et les membres des commissions cantonales peuvent consulter en ligne les données concernant les demandes d’autorisation déposées dans les autres cantons et les décisions prises en la matière, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales.
 
-### Art. 20d <a id="art-20d"></a>
-
-Emoluments
+#### Art. 20*d* Emoluments <a id="art-20d"></a>
 
 La Confédération perçoit des émoluments auprès des cantons pour l’utilisation du système d’information. Le Conseil fédéral en fixe le montant.
 
-### Art. 20e <a id="art-20e"></a>
-
-Dispositions complémentaires
+#### Art. 20*e* Dispositions complémentaires <a id="art-20e"></a>
 
 Le Conseil fédéral règle:
 
@@ -347,9 +300,9 @@ Le Conseil fédéral règle:
 - f. l’archivage;
 - g. les délais de conservation et de radiation.
 
-## Section 7 Abattage d’animaux
+### Section 7 Abattage d’animaux
 
-### Art. 21 <a id="art-21"></a>
+#### Art. 21 <a id="art-21"></a>
 
 <sup>1</sup> Les mammifères ne peuvent être abattus que s’ils sont étourdis avant d’être saignés.
 
@@ -369,9 +322,7 @@ Le Conseil fédéral règle:
 
 ## Chapitre 4 Mesures administratives et droit de recours des autorités
 
-### Art. 23 <a id="art-23"></a>
-
-Interdiction de détenir des animaux
+### Art. 23 Interdiction de détenir des animaux <a id="art-23"></a>
 
 <sup>1</sup> L’autorité compétente peut interdire pour une durée déterminée ou indéterminée la détention, le commerce ou l’élevage d’animaux, ou l’exercice d’une activité professionnelle impliquant l’utilisation d’animaux:
 
@@ -384,12 +335,10 @@ Interdiction de détenir des animaux
 
 <sup>4</sup> Le Conseil fédéral peut conclure des traités internationaux d’échange d’informations sur les interdictions prononcées. Il peut prévoir que les interdictions prononcées à l’étranger sont applicables sur le territoire suisse.[^art_23-2]
 
-[^art_23-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_23-2]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_23-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_23-2]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 24 <a id="art-24"></a>
-
-Intervention de l’autorité
+### Art. 24 Intervention de l’autorité <a id="art-24"></a>
 
 <sup>1</sup> L’autorité compétente intervient immédiatement lorsqu’il est constaté que des animaux sont négligés ou que leurs conditions de détention sont totalement inappropriées. Elle peut les séquestrer préventivement et leur fournir un gîte approprié, aux frais du détenteur; si nécessaire, elle fait vendre ou mettre à mort les animaux. A cet effet, elle peut faire appel aux organes de police.
 
@@ -399,24 +348,20 @@ Intervention de l’autorité
 
 <sup>4</sup> Dans les cas de peu de gravité, elles peuvent renoncer à dénoncer l’infraction.[^art_24-2]
 
-[^art_24-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_24-2]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_24-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_24-2]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 25[^art_25-1] <a id="art-25"></a>
-
-Droit de recours des autorités
+### Art. 25[^art_25-1] Droit de recours des autorités <a id="art-25"></a>
 
 <sup>1</sup> L’OSAV a qualité pour recourir contre les décisions des autorités cantonales relatives à l’expérimentation animale en utilisant les voies de recours du droit cantonal et du droit fédéral.
 
 <sup>2</sup> Les autorités cantonales notifient immédiatement leurs décisions à l’OSAV.
 
-[^art_25-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_25-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
 ## Chapitre 5 Dispositions pénales
 
-### Art. 26 <a id="art-26"></a>
-
-Mauvais traitements infligés aux animaux
+### Art. 26 Mauvais traitements infligés aux animaux <a id="art-26"></a>
 
 <sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^art_26-1]
 
@@ -426,22 +371,21 @@ Mauvais traitements infligés aux animaux
 - d. cause à un animal, lors d’expériences, des douleurs, des maux ou des dommages ou le met dans un état d’anxiété alors que le but visé aurait pu être atteint d’une autre manière;
 - e. abandonne ou relâche un animal domestique ou un animal détenu dans une exploitation, dans l’intention de s’en défaire.
 
-<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 joursamende au plus.[^art_26-2]
+<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-amende au plus.[^art_26-2]
 
-[^art_26-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_26-2]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_26-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_26-2]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 27[^art_27-1] <a id="art-27"></a>
+### Art. 27[^art_27-1] Infractions en matière de circulation d’animaux et de produits d’origine animale <a id="art-27"></a>
 
-Infractions en matière de circulation d’animaux et de produits d’origine animale
+<sup>1</sup> …[^art_27-2]
 
 <sup>2</sup> Quiconque, intentionnellement, contrevient à l’art. 14 soumettant à certaines conditions, limitant ou interdisant la circulation d’animaux ou de produits d’origine animale est puni d’une amende de 20 000 francs au plus. La tentative, la complicité et l’instigation sont punissables. Si l’auteur agit par négligence, il est puni de l’amende.
 
-[^art_27-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a. 
+[^art_27-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_27-2]: Voir aussi l’art. 45*a*.
 
-### Art. 28 <a id="art-28"></a>
-
-Autres infractions
+### Art. 28 Autres infractions <a id="art-28"></a>
 
 <sup>1</sup> Sous réserve de l’art. 26, est puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:[^art_28-1]
 
@@ -459,29 +403,23 @@ Autres infractions
 
 <sup>3</sup> Est puni d’une amende quiconque, intentionnellement ou par négligence, contrevient à une disposition d’exécution dont la violation a été déclarée punissable ou à une décision qui lui a été signifiée sous la menace de la peine prévue au présent article.[^art_28-5]
 
-[^art_28-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_28-2]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_28-3]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_28-4]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_28-5]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_28-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_28-2]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_28-3]: Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_28-4]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_28-5]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 29 <a id="art-29"></a>
-
-Prescription
+### Art. 29 Prescription <a id="art-29"></a>
 
 Pour les contraventions, l’action pénale se prescrit par cinq ans, la peine par quatre ans.
 
-### Art. 30 <a id="art-30"></a>
-
-Personnes morales et sociétés commerciales
+### Art. 30 Personnes morales et sociétés commerciales <a id="art-30"></a>
 
 L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_30-1] est applicable.
 
-[^art_30-1]: RS 313.0 
+[^art_30-1]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
-### Art. 31[^art_31-1] <a id="art-31"></a>
-
-Poursuite pénale
+### Art. 31[^art_31-1] Poursuite pénale <a id="art-31"></a>
 
 <sup>1</sup> La poursuite et le jugement des infractions sont du ressort des cantons.
 
@@ -489,21 +427,23 @@ Poursuite pénale
 
 <sup>3</sup> En cas d’importation, de transit ou d’exportation d’animaux ou de produits d’origine animale en dehors des postes d’inspection frontaliers agréés, l’Administration fédérale des douanes poursuit et juge les infractions s’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.
 
-<sup>4</sup> Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 9 octobre 1992 sur les denrées alimentaires[^art_31-4], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^art_31-5], à la loi du 20 juin 1986 sur la chasse[^art_31-6] ou à la loi fédérale du 21 juin 1991 sur la pêche[^art_31-7] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.
+<sup>4</sup> Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^art_31-4], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^art_31-5], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^art_31-6], à la loi du 20 juin 1986 sur la chasse[^art_31-7] ou à la loi fédérale du 21 juin 1991 sur la pêche[^art_31-8] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^art_31-9]
 
-[^art_31-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_31-2]: RS 631.0 
-[^art_31-3]: RS 641.20 
-[^art_31-4]: RS 817.0 
-[^art_31-5]: RS 916.40 
-[^art_31-6]: RS 922.0 
-[^art_31-7]: RS 923.0 
+[^art_31-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)). Voir aussi l’art. 45*a*.
+[^art_31-2]: [RS **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
+[^art_31-3]: [RS **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
+[^art_31-4]: [RS **453**](https://fedlex.data.admin.ch/eli/cc/2013/600)
+[^art_31-5]: [RS **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
+[^art_31-6]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+[^art_31-7]: [RS **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
+[^art_31-8]: [RS **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^art_31-9]: Nouvelle teneur selon le ch. I 2 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 ([RO **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [FF **2011** 5181](https://fedlex.data.admin.ch/eli/fga/2011/853)).
 
-## Chapitre 6 Dispositions finales Section 1 Dispositions d’exécution 
+## Chapitre 6 Dispositions finales
 
-### Art. 32 <a id="art-32"></a>
+### Section 1 Dispositions d’exécution
 
-Exécution par la Confédération et les cantons
+#### Art. 32 Exécution par la Confédération et les cantons <a id="art-32"></a>
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il peut autoriser l’OSAV à édicter des dispositions de caractère technique.[^art_32-1]
 
@@ -517,23 +457,19 @@ Exécution par la Confédération et les cantons
 
 <sup>5</sup> L’exécution de la procédure d’autorisation visée à l’art. 7, al. 2, la surveillance de l’importation, du transit et de l’exportation d’animaux et de produits d’origine animale aux postes d’inspection frontaliers agréés et la surveillance de la circulation des animaux et des plantes d’espèces protégées en vertu de la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction[^art_32-4] incombent à la Confédération.[^art_32-5]
 
-[^art_32-1]: Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a. 
-[^art_32-2]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_32-3]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_32-4]: RS 0.453 
-[^art_32-5]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a. 
+[^art_32-1]: Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_32-2]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_32-3]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_32-4]: [RS **0.453**](https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136)
+[^art_32-5]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)). Voir aussi l’art. 45*a*.
 
-### Art. 32a[^art_32a-1] <a id="art-32a"></a>
-
-Collaboration internationale
+#### Art. 32*a*[^art_32a-1] Collaboration internationale <a id="art-32a"></a>
 
 Le Conseil fédéral peut conclure des traités internationaux portant sur la formation, l’exécution des contrôles et l’échange d’informations dans le domaine de la protection des animaux.
 
-[^art_32a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_32a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 32b[^art_32b-1] <a id="art-32b"></a>
-
-Opposition
+#### Art. 32*b*[^art_32b-1] Opposition <a id="art-32b"></a>
 
 <sup>1</sup> Les décisions rendues par l’OSAV peuvent faire l’objet d’une opposition.
 
@@ -541,35 +477,27 @@ Opposition
 
 <sup>3</sup> Le délai d’opposition est de dix jours.
 
-[^art_32b-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_32b-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 33 <a id="art-33"></a>
-
-Service cantonal spécialisé
+#### Art. 33 Service cantonal spécialisé <a id="art-33"></a>
 
 Chaque canton institue un service spécialisé placé sous la responsabilité du vétérinaire cantonal et à même d’assurer l’exécution de la présente loi et celle des dispositions édictées sur la base de celle-ci.
 
-### Art. 34 <a id="art-34"></a>
-
-Commissions cantonales pour les expériences sur les animaux
+#### Art. 34 Commissions cantonales pour les expériences sur les animaux <a id="art-34"></a>
 
 <sup>1</sup> Chaque canton institue une commission pour l’expérimentation animale composée de spécialistes, indépendante de l’autorité chargée de délivrer les autorisations et dans laquelle les organisations de protection des animaux sont adéquatement représentées. Plusieurs cantons peuvent instituer une commission commune.
 
 <sup>2</sup> La commission examine les demandes et fait une proposition à l’autorité chargée de délivrer les autorisations. Elle est appelée à participer au contrôle des établissements qui détiennent des animaux destinés à l’expérimentation et de l’exécution des expériences. Les cantons peuvent lui confier d’autres tâches.
 
-### Art. 35 <a id="art-35"></a>
-
-Commission fédérale pour les expériences sur animaux
+#### Art. 35 Commission fédérale pour les expériences sur animaux <a id="art-35"></a>
 
 <sup>1</sup> Le Conseil fédéral institue une commission pour l’expérimentation animale composée de spécialistes. Celle-ci conseille l’OSAV et se tient à la disposition des cantons pour les questions de principe et les cas controversés.[^art_35-1]
 
 <sup>2</sup> Cette commission collabore avec la Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain.
 
-[^art_35-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_35-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 35a[^art_35a-1] <a id="art-35a"></a>
-
-Commissions d’examens
+#### Art. 35*a*[^art_35a-1] Commissions d’examens <a id="art-35a"></a>
 
 <sup>1</sup> Le Conseil fédéral peut nommer des commissions chargées d’organiser les examens auxquels les personnes qui exercent des fonctions dans le cadre de l’exécution de la présente loi sont soumises.
 
@@ -577,25 +505,19 @@ Commissions d’examens
 
 <sup>3</sup> Le Conseil fédéral peut déléguer aux cantons la compétence d’organiser les examens.
 
-[^art_35a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_35a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 36 <a id="art-36"></a>
-
-Statistique des expériences sur les animaux
+#### Art. 36 Statistique des expériences sur les animaux <a id="art-36"></a>
 
 L’OSAV publie chaque année une statistique de toutes les expériences sur les animaux effectuées en Suisse.[^art_36-1] Elle informe le public des questions touchant à l’expérimentation animale ainsi que des modifications obtenues par génie génétique sur l’animal.
 
-[^art_36-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
+[^art_36-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
 
-### Art. 37 <a id="art-37"></a>
-
-Convention d’objectifs
+#### Art. 37 Convention d’objectifs <a id="art-37"></a>
 
 Le Conseil fédéral peut conclure avec les cantons des conventions d’objectifs dans certains domaines relevant de l’exécution de la présente loi.
 
-### Art. 38 <a id="art-38"></a>
-
-Participation d’organisations et d’entreprises
+#### Art. 38 Participation d’organisations et d’entreprises <a id="art-38"></a>
 
 <sup>1</sup> La Confédération et les cantons peuvent associer des organisations et des entreprises à l’exécution de la présente loi ou créer des organisations appropriées à cet effet.
 
@@ -603,23 +525,17 @@ Participation d’organisations et d’entreprises
 
 <sup>3</sup> Le Conseil fédéral et les cantons peuvent autoriser les organisations et les entreprises mandatées à facturer des émoluments pour leur activité.
 
-### Art. 39 <a id="art-39"></a>
-
-Droit d’accès
+#### Art. 39 Droit d’accès <a id="art-39"></a>
 
 Les autorités chargées de l’exécution de la présente loi ont accès aux locaux, installations, véhicules, objets et animaux; pour ce faire, elles ont qualité d’organes de la police judiciaire.
 
-### Art. 40 <a id="art-40"></a>
-
-Haute surveillance de la Confédération
+#### Art. 40 Haute surveillance de la Confédération <a id="art-40"></a>
 
 Le Département fédéral de l’intérieur[^art_40-1] exerce la haute surveillance de la Confédération sur l’exécution de la présente loi par les cantons.
 
-[^art_40-1]: Nouvelle expression selon le ch. I 14 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de cette mod. dans tout le texte. 
+[^art_40-1]: Nouvelle expression selon le ch. I 14 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)). Il a été tenu compte de cette mod. dans tout le texte.
 
-### Art. 41 <a id="art-41"></a>
-
-Emoluments
+#### Art. 41 Emoluments <a id="art-41"></a>
 
 <sup>1</sup> Sauf disposition contraire de la présente loi, l’exécution de cette dernière est exempte d’émoluments.
 
@@ -631,50 +547,43 @@ Emoluments
 
 <sup>3</sup> Le Conseil fédéral fixe le cadre tarifaire des émoluments cantonaux.
 
-### Art. 42 <a id="art-42"></a>
-
-Dispositions cantonales
+#### Art. 42 Dispositions cantonales <a id="art-42"></a>
 
 <sup>1</sup> Si l’exécution de la présente loi exige l’adoption de dispositions cantonales complémentaires, les cantons sont tenus d’édicter la réglementation nécessaire.
 
 <sup>2</sup> Les cantons communiquent leurs dispositions d’exécution au Département fédéral de l’intérieur.
 
-## Section 2 Abrogation du droit en vigueur et dispositions transitoires
+### Section 2 Abrogation du droit en vigueur et dispositions transitoires
 
-### Art. 43 <a id="art-43"></a>
-
-Abrogation du droit en vigueur
+#### Art. 43 Abrogation du droit en vigueur <a id="art-43"></a>
 
 La loi fédérale du 9 mars 1978 sur la protection des animaux[^art_43-1] est abrogée.
 
-[^art_43-1]: [RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3, 2006 2197 annexe ch. 45] 
+[^art_43-1]: [[RO **1981** 562](https://fedlex.data.admin.ch/eli/oc/1981/562_562_562)[1064](https://fedlex.data.admin.ch/eli/oc/1981/1064_1064_1064), [**1991** 2345](https://fedlex.data.admin.ch/eli/oc/1991/2345_2345_2345), [**1995** 1469](https://fedlex.data.admin.ch/eli/oc/1995/1469_1469_1469)art. 59 ch. 1, [**2003** 4181](https://fedlex.data.admin.ch/eli/oc/2003/618)[4803](https://fedlex.data.admin.ch/eli/oc/2003/705)annexe ch. 3, [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)annexe ch. 45]
 
-### Art. 44 <a id="art-44"></a>
-
-Disposition transitoire concernant l’art. 16
+#### Art. 44 Disposition transitoire concernant l’art. 16 <a id="art-44"></a>
 
 La castration chirurgicale des porcelets sans anesthésie est interdite à compter du 1<sup>er</sup> janvier 2009. Si aucune méthode de substitution praticable n’est disponible à cette date, le Conseil fédéral peut reporter l’entrée en vigueur de cette interdiction de deux ans au plus.
 
-### Art. 45 <a id="art-45"></a>
-
-Disposition transitoire relative aux voies de droit
+#### Art. 45 Disposition transitoire relative aux voies de droit <a id="art-45"></a>
 
 Les dispositions générales de la procédure fédérale sont applicables. Par ailleurs, jusqu’à l’entrée en vigueur de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^art_45-1], les voies de droit sont réglées comme suit: la commission de recours du Département fédéral de l’économie statue sur les recours contre les décisions de l’OSAV.
 
-[^art_45-1]: RS 173.32. Cette loi est entrée en vigueur le 1er janv. 2007. 
+[^art_45-1]: [RS **173.32**](https://fedlex.data.admin.ch/eli/cc/2006/352). Cette loi est entrée en vigueur le 1<sup>er</sup> janv. 2007.
 
-### Art. 45a[^art_45a-1] <a id="art-45a"></a>
-
-Disposition de coordination
+#### Art. 45*a*[^art_45a-1] Disposition de coordination <a id="art-45a"></a>
 
 Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les espèces protégées[^art_45a-2] ou la modification du 15 juin 2012 de la LPA entrent en vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée, les art. 27, al. 1, 31 et 32, al. 5, LPA sont modifiés comme suit:
 
-[^art_45a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6279; FF 2011 6505).  
-[^art_45a-2]: FF 2012 3227 
+…[^art_45a-3]
 
-## Section 3 Référendum et entrée en vigueur
+[^art_45a-1]: Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)).
+[^art_45a-2]: [FF **2012** 3227](https://fedlex.data.admin.ch/eli/fga/2012/458)
+[^art_45a-3]: Les mod. peuvent être consultées au [RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742).
 
-### Art. 46 <a id="art-46"></a>
+### Section 3 Référendum et entrée en vigueur
+
+#### Art. 46 <a id="art-46"></a>
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
@@ -682,4 +591,7 @@ Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les es
 
 <sup>3</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-[^art_46-1]: L’initiative populaire a été retirée (voir FF 2006 377). 
+Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2008[^art_46-2]
+
+[^art_46-1]: L’initiative populaire a été retirée (voir [FF **2006** 377](https://fedlex.data.admin.ch/eli/fga/2006/20)).
+[^art_46-2]: ACF du 23 avr. 2008.

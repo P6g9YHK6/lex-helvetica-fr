@@ -3,36 +3,34 @@ sr: "453"
 title: "Loi fédérale du 16 mars 2012 sur la circulation des espèces de faune et de flore protégées (Loi sur les espèces protégées, LCITES)"
 short: "LCITES"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20131001/fr"
-version_date: "2013-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20170501/fr"
+version_date: "2017-05-01"
 type: "Loi fédérale"
 adopted: "2012-03-16"
 in_force_since: "2013-10-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Loi fédérale sur la circulation des espèces de faune et de flore protégées 
+# Loi fédérale sur la circulation des espèces de faune et de flore protégées
 
-## (Loi sur les espèces protégées, LCITES)
+(Loi sur les espèces protégées, LCITES)
 
-du 16 mars 2012 (Etat le 1<sup>er</sup> octobre 2013)
+du 16 mars 2012 (Etat le 1<sup>er</sup> mai 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 78, al. 4, et 80, al. 2, let. d et e, de la Constitution[^loi_sur_les_espèces_protégées_lcites-1], vu la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction (CITES)[^loi_sur_les_espèces_protégées_lcites-2], vu la convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine[^loi_sur_les_espèces_protégées_lcites-3], vu le message du Conseil fédéral du 7 septembre 2011[^loi_sur_les_espèces_protégées_lcites-4],
+vu les art. 78, al. 4, et 80, al. 2, let. d et e, de la Constitution[^preamble-1], <br>vu la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction (CITES)[^preamble-2], <br>vu la convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine[^preamble-3], <br>vu le message du Conseil fédéral du 7 septembre 2011[^preamble-4],
 
 arrête:
 
-[^loi_sur_les_espèces_protégées_lcites-1]: RS 101 
-[^loi_sur_les_espèces_protégées_lcites-2]: RS 0.453 
-[^loi_sur_les_espèces_protégées_lcites-3]: RS 0.922.74 
-[^loi_sur_les_espèces_protégées_lcites-4]: FF 2011 6439 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [RS **0.453**](https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136)
+[^preamble-3]: [RS **0.922.74**](https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072)
+[^preamble-4]: [FF **2011** 6439](https://fedlex.data.admin.ch/eli/fga/2011/1119)
 
 ## Section 1 Dispositions générales
 
-### Art. 1 <a id="art-1"></a>
-
-Objet
+### Art. 1 Objet <a id="art-1"></a>
 
 <sup>1</sup> La présente loi règle le contrôle de la circulation des espèces de faune et de flore protégées, des parties de ces animaux et de ces plantes et des produits fabriqués à partir de ceux-ci.
 
@@ -42,29 +40,25 @@ Objet
 - b. les espèces de faune et de flore dont les spécimens sont prélevés dans la nature en des quantités telles ou font l’objet d’un commerce tel que l’exploitation durable de leurs populations naturelles pourrait être menacée;
 - c. les espèces de faune et de flore dont les spécimens peuvent être facilement confondus avec celles inscrites aux annexes I à III CITES.
 
-### Art. 2 <a id="art-2"></a>
-
-Liste des espèces protégées
+### Art. 2 Liste des espèces protégées <a id="art-2"></a>
 
 Le Département fédéral de l’intérieur (DFI) désigne dans une ordonnance les espèces, parties et produits qui sont soumis au contrôle prévu par la présente loi.
 
-### Art. 3 <a id="art-3"></a>
-
-Définitions
+### Art. 3 Définitions <a id="art-3"></a>
 
 Au sens de la présente loi, on entend par:
 
-- a. spécimens d’espèces protégées: les animaux et les plantes, vivants ou morts, d’une espèce protégée, leurs parties facilement identifiables, les produits fabriqués à partir de ces animaux et de ces plantes qui sont facilement identifiables et les parties ou produits de ces animaux et de ces plantes dont une pièce justificative, l’emballage, une marque de fabrique ou une inscription indique qu’ils sont fabriqués à partir d’une espèce animale ou végétale protégée ou d’une partie de celle-ci;
-- b. circulation: la cession et l’acceptation à titre gratuit ou onéreux, l’importation, le transit, l’exportation, la proposition à la vente, l’exposition et la possession de spécimens;
-- c. personnes responsables: 1. la personne tenue d’obtenir une autorisation ou de faire une déclaration pour importer, faire transiter ou exporter des spécimens d’espèces protégées,
-- 2. le détenteur, le possesseur ou le propriétaire de spécimens d’espèces protégées;
-- d. importation: l’introduction de spécimens sur le territoire douanier et dans les enclaves douanières suisses;
-- e. transit: le transport de spécimens à travers le territoire douanier et les enclaves douanières suisses;
-- f. exportation: le transport de spécimens hors du territoire douanier et des enclaves douanières suisses.
+- a. *spécimens d’espèces protégées:* les animaux et les plantes, vivants ou morts, d’une espèce protégée, leurs parties facilement identifiables, les produits fabriqués à partir de ces animaux et de ces plantes qui sont facilement identifiables et les parties ou produits de ces animaux et de ces plantes dont une pièce justificative, l’emballage, une marque de fabrique ou une inscription indique qu’ils sont fabriqués à partir d’une espèce animale ou végétale protégée ou d’une partie de celle-ci;
+- b. *circulation:* la cession et l’acceptation à titre gratuit ou onéreux, l’importation, le transit, l’exportation, la proposition à la vente, l’exposition et la possession de spécimens;
+  *personnes responsables:*
+  - 1. la personne tenue d’obtenir une autorisation ou de faire une déclaration pour importer, faire transiter ou exporter des spécimens d’espèces protégées,
+  - 2. le détenteur, le possesseur ou le propriétaire de spécimens d’espèces protégées;
+- c.
+- d. *importation:* l’introduction de spécimens sur le territoire douanier et dans les enclaves douanières suisses;
+- e. *transit:* le transport de spécimens à travers le territoire douanier et les enclaves douanières suisses;
+- f. *exportation:* le transport de spécimens hors du territoire douanier et des enclaves douanières suisses.
 
-### Art. 4 <a id="art-4"></a>
-
-Traités internationaux
+### Art. 4 Traités internationaux <a id="art-4"></a>
 
 <sup>1</sup> Le Conseil fédéral peut conclure des traités internationaux portant sur le contrôle de la circulation des espèces de faune et de flore menacées d’extinction.
 
@@ -72,27 +66,21 @@ Traités internationaux
 
 <sup>3</sup> L’OSAV peut statuer sur les modifications de l’annexe de la convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine et sur la présentation et le retrait d’objections contre ces modifications.
 
-[^art_4-1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte. 
+[^art_4-1]: La désignation de l’unité administrative a été adaptée au 1<sup>er</sup> janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles ([RO **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)). Il a été tenu compte de cette mod. dans tout le texte.
 
-### Art. 5 <a id="art-5"></a>
-
-Information
+### Art. 5 Information <a id="art-5"></a>
 
 La Confédération veille à l’information du public sur la mise en œuvre de la CITES.
 
 ## Section 2 Obligations et interdictions
 
-### Art. 6 <a id="art-6"></a>
-
-Déclaration
+### Art. 6 Déclaration <a id="art-6"></a>
 
 <sup>1</sup> Quiconque entend importer, faire transiter ou exporter des spécimens d’espèces protégées doit les déclarer au bureau de douane ou à un service désigné par l’OSAV.
 
 <sup>2</sup> Le Conseil fédéral règle les modalités de la déclaration.
 
-### Art. 7 <a id="art-7"></a>
-
-Autorisation
+### Art. 7 Autorisation <a id="art-7"></a>
 
 <sup>1</sup> Doit obtenir une autorisation de l’OSAV quiconque entend:
 
@@ -108,9 +96,7 @@ Autorisation
 
 <sup>4</sup> Le Conseil fédéral règle les procédures d’octroi et de retrait des autorisations. Il peut prévoir des autorisations de longue durée et des certificats spéciaux.
 
-### Art. 8 <a id="art-8"></a>
-
-Exceptions aux régimes de déclaration et d’autorisation
+### Art. 8 Exceptions aux régimes de déclaration et d’autorisation <a id="art-8"></a>
 
 <sup>1</sup> Le Conseil fédéral peut prévoir des exceptions aux régimes de déclaration et d’autorisation pour l’importation, le transit et l’exportation des spécimens d’espèces protégées répondant aux conditions suivantes:
 
@@ -119,9 +105,7 @@ Exceptions aux régimes de déclaration et d’autorisation
 
 <sup>2</sup> Le Conseil fédéral peut prévoir des exceptions au régime de l’autorisation pour l’importation et le transit de spécimens de certaines espèces inscrites dans les annexes II et III CITES. Les espèces dont les spécimens sont prélevés dans la nature en desquantités telles ou qui font l’objet d’un commerce tel que l’exploitation durable de leurs populations naturelles pourrait être menacée ne peuvent faire l’objet de telles exceptions.
 
-### Art. 9 <a id="art-9"></a>
-
-Interdiction d’importer
+### Art. 9 Interdiction d’importer <a id="art-9"></a>
 
 <sup>1</sup> Le Conseil fédéral peut interdire l’importation de spécimens visés à l’art. 1, al. 2, let. b, s’il dispose d’informations fiables selon lesquelles:
 
@@ -134,9 +118,7 @@ Interdiction d’importer
 - b. les spécimens de toutes les espèces inscrites dans les annexes I à III CITES en provenance de certains pays;
 - c. les spécimens de certaines espèces inscrites dans les annexes I à III CITES en provenance de tous les pays.
 
-### Art. 10 <a id="art-10"></a>
-
-Preuves
+### Art. 10 Preuves <a id="art-10"></a>
 
 <sup>1</sup> Quiconque possède des spécimens d’espèces inscrites dans les annexes I à III CITES doit disposer de documents qui permettent de vérifier leur provenance ou leur origine et la légalité de leur mise en circulation.
 
@@ -144,9 +126,7 @@ Preuves
 
 <sup>3</sup> Le DFI règle les modalités. Il peut prévoir des exceptions pour certaines espèces inscrites dans les annexes II et III CITES si les spécimens ont été acquis en Suisse. Les espèces dont les spécimens sont prélevés dans la nature en des quantités telles ou qui font l’objet d’un commerce tel que l’exploitation durable de leurs populations naturelles pourrait être menacée ne peuvent faire l’objet de telles exceptions.
 
-### Art. 11 <a id="art-11"></a>
-
-Obligations des entreprises commerciales
+### Art. 11 Obligations des entreprises commerciales <a id="art-11"></a>
 
 <sup>1</sup> Quiconque fait le commerce à titre professionnel de spécimens d’espèces inscrites dans les annexes I à III CITES doit tenir un registre de ces spécimens.
 
@@ -156,9 +136,7 @@ Obligations des entreprises commerciales
 
 ## Section 3 Exécution
 
-### Art. 12 <a id="art-12"></a>
-
-Contrôles à l’intérieur du pays
+### Art. 12 Contrôles à l’intérieur du pays <a id="art-12"></a>
 
 <sup>1</sup> Les organes de contrôle peuvent vérifier la provenance et l’origine des spécimens d’espèces protégées et la légalité de leur circulation.
 
@@ -170,9 +148,7 @@ Contrôles à l’intérieur du pays
 
 <sup>5</sup> Le Conseil fédéral règle les modalités de la procédure de contrôle.
 
-### Art. 13 <a id="art-13"></a>
-
-Contrôles lors de l’importation, du transit et de l’exportation
+### Art. 13 Contrôles lors de l’importation, du transit et de l’exportation <a id="art-13"></a>
 
 <sup>1</sup> Les organes de contrôle examinent les spécimens d’espèces protégées lors de leur importation, de leur transit ou de leur exportation.
 
@@ -180,9 +156,7 @@ Contrôles lors de l’importation, du transit et de l’exportation
 
 <sup>3</sup> Le Conseil fédéral règle les modalités de la procédure de contrôle.
 
-### Art. 14 <a id="art-14"></a>
-
-Mesures
+### Art. 14 Mesures <a id="art-14"></a>
 
 En cas de contestation, les organes de contrôle prennent une des mesures suivantes:
 
@@ -191,9 +165,7 @@ En cas de contestation, les organes de contrôle prennent une des mesures suivan
 - c. séquestre;
 - d. confiscation.
 
-### Art. 15 <a id="art-15"></a>
-
-Séquestre
+### Art. 15 Séquestre <a id="art-15"></a>
 
 <sup>1</sup> Les organes de contrôle séquestrent les spécimens d’espèces protégées dans les cas suivants:
 
@@ -206,9 +178,7 @@ Séquestre
 
 <sup>2</sup> Le Conseil fédéral règle l’entreposage ou l’hébergement des spécimens séquestrés.
 
-### Art. 16 <a id="art-16"></a>
-
-Confiscation
+### Art. 16 Confiscation <a id="art-16"></a>
 
 <sup>1</sup> Les spécimens séquestrés sont confisqués par les organes de contrôle dans les cas suivants:
 
@@ -219,9 +189,7 @@ Confiscation
 
 <sup>2</sup> Les spécimens confisqués peuvent être renvoyés dans le pays exportateur, conservés, détruits ou aliénés. Le Conseil fédéral règle les modalités.
 
-### Art. 17 <a id="art-17"></a>
-
-Organisation de l’exécution
+### Art. 17 Organisation de l’exécution <a id="art-17"></a>
 
 <sup>1</sup> La Confédération exécute la présente loi.
 
@@ -231,18 +199,14 @@ Organisation de l’exécution
 
 <sup>4</sup> Le Conseil fédéral peut autoriser ces tiers à facturer des émoluments pour les activités qu’ils exercent dans le cadre de la présente loi. Il en fixe le montant.
 
-### Art. 18 <a id="art-18"></a>
-
-Entraide administrative
+### Art. 18 Entraide administrative <a id="art-18"></a>
 
 Les autorités fédérales chargées de l’exécution de la présente loi et de la poursuite pénale peuvent collaborer et coordonner les enquêtes avec les autorités étrangères compétentes et avec des organisations et des comités internationaux si les conditions suivantes sont réunies:
 
 - a. l’exécution de la présente loi et des dispositions pertinentes du droit international le requiert;
 - b. les autorités étrangères, les organisations et les comités internationaux sont soumis à un secret de fonction équivalent à celui prévu par le droit suisse.
 
-### Art. 19 <a id="art-19"></a>
-
-Comité d’experts
+### Art. 19 Comité d’experts <a id="art-19"></a>
 
 <sup>1</sup> Le Conseil fédéral institue un comité d’experts qui conseille l’OSAV dans les domaines concernés. Il peut désigner en qualité de comité d’experts une organisation externe à l’administration fédérale.
 
@@ -262,9 +226,7 @@ Comité d’experts
 
 ## Section 5 Traitement des données
 
-### Art. 21 <a id="art-21"></a>
-
-Système d’information
+### Art. 21 Système d’information <a id="art-21"></a>
 
 <sup>1</sup> La Confédération exploite un système d’information pour accomplir les tâches fixées dans la présente loi. Ce système peut contenir des données sensibles relatives aux sanctions administratives et pénales si elles sont nécessaires à l’exécution de la présente loi.
 
@@ -273,15 +235,11 @@ Système d’information
 - a. les organes de contrôle autorisés à traiter des données personnelles pour accomplir leurs tâches d’exécution, y compris des données sensibles;
 - b. les organes de contrôle autorisés à accéder à ces données en ligne.
 
-### Art. 22 <a id="art-22"></a>
-
-Communication de données aux organes de contrôle
+### Art. 22 Communication de données aux organes de contrôle <a id="art-22"></a>
 
 L’OSAV et les autres organes de contrôle se transmettent les données nécessaires à l’accomplissement de leurs tâches.
 
-### Art. 23 <a id="art-23"></a>
-
-Communication de données à des autorités étrangères
+### Art. 23 Communication de données à des autorités étrangères <a id="art-23"></a>
 
 <sup>1</sup> L’OSAV n’est autorisé à communiquer les données traitées en application de la présente loi, notamment les données sensibles relatives aux sanctions administratives et pénales, à des autorités étrangères et à des organisations supranationales et internationales que dans la mesure où cette communication est nécessaire à l’exécution de la CITES.
 
@@ -289,9 +247,7 @@ Communication de données à des autorités étrangères
 
 ## Section 6 Voies de droit
 
-### Art. 24 <a id="art-24"></a>
-
-Opposition
+### Art. 24 Opposition <a id="art-24"></a>
 
 <sup>1</sup> Les décisions de l’OSAV peuvent faire l’objet d’une opposition.
 
@@ -299,9 +255,7 @@ Opposition
 
 <sup>3</sup> Le délai d’opposition est de 10 jours.
 
-### Art. 25 <a id="art-25"></a>
-
-Recours
+### Art. 25 Recours <a id="art-25"></a>
 
 <sup>1</sup> Les décisions rendues par d’autres autorités fédérales que l’OSAV et par les tiers visés à l’art. 17, al. 2, peuvent faire l’objet d’un recours auprès de l’OSAV.
 
@@ -309,9 +263,7 @@ Recours
 
 ## Section 7 Dispositions pénales
 
-### Art. 26 <a id="art-26"></a>
-
-Contraventions et délits
+### Art. 26 Contraventions et délits <a id="art-26"></a>
 
 <sup>1</sup> Est puni d’une amende de 40 000 francs au plus quiconque enfreint intentionnellement:
 
@@ -329,52 +281,65 @@ Contraventions et délits
 
 <sup>5</sup> Est puni d’une amende quiconque enfreint d’autres dispositions d’exécution édictées par le Conseil fédéral ou le DFI dont la violation est déclarée punissable.
 
-### Art. 27 <a id="art-27"></a>
-
-Poursuite pénale
+### Art. 27 Poursuite pénale <a id="art-27"></a>
 
 <sup>1</sup> L’OSAV poursuit et juge les infractions visées à l’art. 26. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^art_27-1] ou à la loi du 12 juin 2009 sur la TVA[^art_27-2], l’Administration fédérale des douanes poursuit et juge ces infractions. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_27-3].
 
-<sup>2</sup> Si un acte constitue à la fois une infraction visée à l’al. 1 et une infraction à la loi du 16 décembre 2005 sur la protection des animaux[^art_27-4], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 9 octobre 1992 sur les denrées alimentaires[^art_27-5], à la loi du 29 avril 1998 sur l’agriculture[^art_27-6], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^art_27-7], à la loi du 20 juin 1986 sur la chasse[^art_27-8] ou à la loi fédérale du 21 juin 1991 sur la pêche[^art_27-9] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.
+<sup>2</sup> Si un acte constitue à la fois une infraction visée à l’al. 1 et une infraction à la loi du 16 décembre 2005 sur la protection des animaux[^art_27-4], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^art_27-5], à la loi du 29 avril 1998 sur l’agriculture[^art_27-6], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^art_27-7], à la loi du 20 juin 1986 sur la chasse[^art_27-8] ou à la loi fédérale du 21 juin 1991 sur la pêche[^art_27-9] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^art_27-10]
 
 <sup>3</sup> La poursuite pénale d’une contravention se prescrit par cinq ans, la peine pour une contravention, par quatre ans.
 
-[^art_27-1]: RS 631.0 
-[^art_27-2]: RS 641.20 
-[^art_27-3]: RS 313.0 
-[^art_27-4]: RS 455 
-[^art_27-5]: RS 817.0 
-[^art_27-6]: RS 910.1 
-[^art_27-7]: RS 916.40 
-[^art_27-8]: RS 922.0 
-[^art_27-9]: RS 923.0 
+[^art_27-1]: [RS **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
+[^art_27-2]: [RS **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
+[^art_27-3]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_27-4]: [RS **455**](https://fedlex.data.admin.ch/eli/cc/2008/414)
+[^art_27-5]: [RS **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
+[^art_27-6]: [RS **910.1**](https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033)
+[^art_27-7]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+[^art_27-8]: [RS **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
+[^art_27-9]: [RS **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^art_27-10]: Nouvelle teneur selon le ch. I 1 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1<sup>er</sup> mai 2017 ([RO **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [FF **2011** 5181](https://fedlex.data.admin.ch/eli/fga/2011/853)).
 
 ## Section 8 Dispositions finales
 
-### Art. 28 <a id="art-28"></a>
-
-Modification du droit en vigueur
+### Art. 28 Modification du droit en vigueur <a id="art-28"></a>
 
 La modification du droit en vigueur est réglée dans l’annexe 1.
 
-### Art. 29 <a id="art-29"></a>
-
-Dispositions de coordination
+### Art. 29 Dispositions de coordination <a id="art-29"></a>
 
 La coordination de la présente loi avec d’autres actes législatifs est réglée dans l’annexe 2.
 
-### Art. 30 <a id="art-30"></a>
-
-Référendum et entrée en vigueur
+### Art. 30 Référendum et entrée en vigueur <a id="art-30"></a>
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Annexe 1 (art. 28)
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-## Modification du droit en vigueur
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2013[^art_30-1]
 
-Les lois fédérales mentionnées ci-après sont modifiées comme suit: Annexe 2 (art. 29)
+[^art_30-1]: ACF du 4 sept. 2013
 
-## Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)[^coordination_avec_la_loi_du_1er_juillet_-1] 
+## Annexe 1
 
-[^coordination_avec_la_loi_du_1er_juillet_-1]: RS 916.40 
+(art. 28)
+
+### Modification du droit en vigueur
+
+Les lois fédérales mentionnées ci-après sont modifiées comme suit:
+
+…[^modification_du_droit_en_vigueur-1]
+
+[^modification_du_droit_en_vigueur-1]: Les mod. peuvent être consultées au [RO **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600).
+
+## Annexe 2
+
+(art. 29)
+
+### Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)**[^coordination_avec_la_loi_du_1er_juillet_-1]**
+
+[^coordination_avec_la_loi_du_1er_juillet_-1]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+
+…[^coordination_avec_la_loi_du_1er_juillet_-2]
+
+[^coordination_avec_la_loi_du_1er_juillet_-2]: La mod. peut être consultée au [RO **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600).
