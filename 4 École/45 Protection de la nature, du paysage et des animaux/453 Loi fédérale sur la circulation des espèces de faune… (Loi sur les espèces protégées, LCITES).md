@@ -3,30 +3,30 @@ sr: "453"
 title: "Loi fédérale du 16 mars 2012 sur la circulation des espèces de faune et de flore protégées (Loi sur les espèces protégées, LCITES)"
 short: "LCITES"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20131001/fr"
-version_date: "2013-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20170501/fr"
+version_date: "2017-05-01"
 type: "Loi fédérale"
 adopted: "2012-03-16"
 in_force_since: "2013-10-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Loi fédérale sur la circulation des espèces de faune et de flore protégées 
+# Loi fédérale sur la circulation des espèces de faune et de flore protégées
 
-## (Loi sur les espèces protégées, LCITES)
+(Loi sur les espèces protégées, LCITES)
 
-du 16 mars 2012 (Etat le 1<sup>er</sup> octobre 2013)
+du 16 mars 2012 (Etat le 1<sup>er</sup> mai 2017)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 78, al. 4, et 80, al. 2, let. d et e, de la Constitution[^loi_sur_les_espèces_protégées_lcites-1], vu la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction (CITES)[^loi_sur_les_espèces_protégées_lcites-2], vu la convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine[^loi_sur_les_espèces_protégées_lcites-3], vu le message du Conseil fédéral du 7 septembre 2011[^loi_sur_les_espèces_protégées_lcites-4],
+vu les art. 78, al. 4, et 80, al. 2, let. d et e, de la Constitution[^preamble-1], vu la convention du 3 mars 1973 sur le commerce international des espèces de faune et de flore sauvages menacées d’extinction (CITES)[^preamble-2], vu la convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine[^preamble-3], vu le message du Conseil fédéral du 7 septembre 2011[^preamble-4],
 
 arrête:
 
-[^loi_sur_les_espèces_protégées_lcites-1]: RS 101 
-[^loi_sur_les_espèces_protégées_lcites-2]: RS 0.453 
-[^loi_sur_les_espèces_protégées_lcites-3]: RS 0.922.74 
-[^loi_sur_les_espèces_protégées_lcites-4]: FF 2011 6439 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [RS **0.453**](https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136)
+[^preamble-3]: [RS **0.922.74**](https://fedlex.data.admin.ch/eli/cc/1980/1072_1072_1072)
+[^preamble-4]: [FF **2011** 6439](https://fedlex.data.admin.ch/eli/fga/2011/1119)
 
 ## Section 1 Dispositions générales
 
@@ -48,13 +48,15 @@ Le Département fédéral de l’intérieur (DFI) désigne dans une ordonnance l
 
 Au sens de la présente loi, on entend par:
 
-- a. spécimens d’espèces protégées: les animaux et les plantes, vivants ou morts, d’une espèce protégée, leurs parties facilement identifiables, les produits fabriqués à partir de ces animaux et de ces plantes qui sont facilement identifiables et les parties ou produits de ces animaux et de ces plantes dont une pièce justificative, l’emballage, une marque de fabrique ou une inscription indique qu’ils sont fabriqués à partir d’une espèce animale ou végétale pro-tégée ou d’une partie de celle-ci;
-- b. circulation: la cession et l’acceptation à titre gratuit ou onéreux, l’importation, le transit, l’exportation, la proposition à la vente, l’exposition et la possession de spécimens;
-- c. personnes responsables: 1. la personne tenue d’obtenir une autorisation ou de faire une déclaration pour importer, faire transiter ou exporter des spécimens d’espèces pro-tégées,
-- 2. le détenteur, le possesseur ou le propriétaire de spécimens d’espèces protégées;
-- d. importation: l’introduction de spécimens sur le territoire douanier et dans les enclaves douanières suisses;
-- e. transit: le transport de spécimens à travers le territoire douanier et les enclaves douanières suisses;
-- f. exportation: le transport de spécimens hors du territoire douanier et des enclaves douanières suisses.
+- a. *spécimens d’espèces protégées:* les animaux et les plantes, vivants ou morts, d’une espèce protégée, leurs parties facilement identifiables, les produits fabriqués à partir de ces animaux et de ces plantes qui sont facilement identifiables et les parties ou produits de ces animaux et de ces plantes dont une pièce justificative, l’emballage, une marque de fabrique ou une inscription indique qu’ils sont fabriqués à partir d’une espèce animale ou végétale protégée ou d’une partie de celle-ci;
+- b. *circulation:* la cession et l’acceptation à titre gratuit ou onéreux, l’importation, le transit, l’exportation, la proposition à la vente, l’exposition et la possession de spécimens;
+  *personnes responsables:*
+  - 1. la personne tenue d’obtenir une autorisation ou de faire une déclaration pour importer, faire transiter ou exporter des spécimens d’espèces protégées,
+  - 2. le détenteur, le possesseur ou le propriétaire de spécimens d’espèces protégées;
+- c.
+- d. *importation:* l’introduction de spécimens sur le territoire douanier et dans les enclaves douanières suisses;
+- e. *transit:* le transport de spécimens à travers le territoire douanier et les enclaves douanières suisses;
+- f. *exportation:* le transport de spécimens hors du territoire douanier et des enclaves douanières suisses.
 
 ### Art. 4 Traités internationaux <a id="art-4"></a>
 
@@ -64,7 +66,7 @@ Au sens de la présente loi, on entend par:
 
 <sup>3</sup> L’OSAV peut statuer sur les modifications de l’annexe de la convention internationale du 2 décembre 1946 pour la réglementation de la chasse à la baleine et sur la présentation et le retrait d’objections contre ces modifications.
 
-[^art_4-1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte. 
+[^art_4-1]: La désignation de l’unité administrative a été adaptée au 1<sup>er</sup> janv. 2014 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles ([RO **2004** 4937](https://fedlex.data.admin.ch/eli/oc/2004/746)). Il a été tenu compte de cette mod. dans tout le texte.
 
 ### Art. 5 Information <a id="art-5"></a>
 
@@ -283,19 +285,20 @@ L’OSAV et les autres organes de contrôle se transmettent les données nécess
 
 <sup>1</sup> L’OSAV poursuit et juge les infractions visées à l’art. 26. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^art_27-1] ou à la loi du 12 juin 2009 sur la TVA[^art_27-2], l’Administration fédérale des douanes poursuit et juge ces infractions. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_27-3].
 
-<sup>2</sup> Si un acte constitue à la fois une infraction visée à l’al. 1 et une infraction à la loi du 16 décembre 2005 sur la protection des animaux[^art_27-4], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 9 octobre 1992 sur les denrées alimentaires[^art_27-5], à la loi du 29 avril 1998 sur l’agriculture[^art_27-6], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^art_27-7], à la loi du 20 juin 1986 sur la chasse[^art_27-8] ou à la loi fédérale du 21 juin 1991 sur la pêche[^art_27-9] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.
+<sup>2</sup> Si un acte constitue à la fois une infraction visée à l’al. 1 et une infraction à la loi du 16 décembre 2005 sur la protection des animaux[^art_27-4], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^art_27-5], à la loi du 29 avril 1998 sur l’agriculture[^art_27-6], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^art_27-7], à la loi du 20 juin 1986 sur la chasse[^art_27-8] ou à la loi fédérale du 21 juin 1991 sur la pêche[^art_27-9] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^art_27-10]
 
 <sup>3</sup> La poursuite pénale d’une contravention se prescrit par cinq ans, la peine pour une contravention, par quatre ans.
 
-[^art_27-1]: RS 631.0 
-[^art_27-2]: RS 641.20 
-[^art_27-3]: RS 313.0 
-[^art_27-4]: RS 455 
-[^art_27-5]: RS 817.0 
-[^art_27-6]: RS 910.1 
-[^art_27-7]: RS 916.40 
-[^art_27-8]: RS 922.0 
-[^art_27-9]: RS 923.0 
+[^art_27-1]: [RS **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
+[^art_27-2]: [RS **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
+[^art_27-3]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
+[^art_27-4]: [RS **455**](https://fedlex.data.admin.ch/eli/cc/2008/414)
+[^art_27-5]: [RS **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
+[^art_27-6]: [RS **910.1**](https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033)
+[^art_27-7]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+[^art_27-8]: [RS **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
+[^art_27-9]: [RS **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^art_27-10]: Nouvelle teneur selon le ch. I 1 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1<sup>er</sup> mai 2017 ([RO **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [FF **2011** 5181](https://fedlex.data.admin.ch/eli/fga/2011/853)).
 
 ## Section 8 Dispositions finales
 
@@ -311,20 +314,32 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Annexe 1 (art. 28)
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 2013[^art_30-1]
+
+[^art_30-1]: ACF du 4 sept. 2013
+
+## Annexe 1
+
+(art. 28)
 
 ### Modification du droit en vigueur
 
-Les lois fédérales mentionnées ci-après sont modifiées comme suit: Annexe 2 (art. 29)
+Les lois fédérales mentionnées ci-après sont modifiées comme suit:
 
-### Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)[^coordination_avec_la_loi_du_1er_juillet_-1] 
+…[^modification_du_droit_en_vigueur-1]
 
-[^coordination_avec_la_loi_du_1er_juillet_-1]: RS 916.40 
+[^modification_du_droit_en_vigueur-1]: Les mod. peuvent être consultées au [RO **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600).
 
-Date de l’entrée en vigueur: 1er octobre 201315
+## Annexe 2
 
-<sup>15</sup> ACF du 4 sept. 2013 
+(art. 29)
 
-<sup>16</sup> Les mod. peuvent être consultées au RO 2013 3095. 
+### Coordination avec la loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)**[^coordination_avec_la_loi_du_1er_juillet_-1]**
 
-<sup>18</sup> La mod. peut être consultée au RO 2013 3095. 
+[^coordination_avec_la_loi_du_1er_juillet_-1]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+
+…[^coordination_avec_la_loi_du_1er_juillet_-2]
+
+[^coordination_avec_la_loi_du_1er_juillet_-2]: La mod. peut être consultée au [RO **2013** 3095](https://fedlex.data.admin.ch/eli/oc/2013/600).
