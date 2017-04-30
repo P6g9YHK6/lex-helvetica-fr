@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
+![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [817.022.15](817.022.15%20Ordonnance%20du%20DFI%20sur%20les%20teneurs%20maximales%20en%20contaminants%20%28Ordonnance%20sur%20les%20contaminants%2C%20OCont%29.md) | Ordonnance du DFI du 16 décembre 2016 sur les teneurs maximales en contaminants (Ordonnance sur les contaminants, OCont) | OCont | 2017-05-01 | 2017-05-01 ([RO 2017 1303](https://fedlex.data.admin.ch/eli/oc/2017/156)) |
 | [817.022.151](817.022.151%20Ordonnance%20de%20l%27OSAV%20concernant%20l%27importation%20et%20la%20mise%20sur%20le%20march%C3%A9%E2%80%A6%20%28Ordonnance%20Tchernobyl%29.md) | Ordonnance de l'OSAV du 16 décembre 2016 concernant l'importation et la mise sur le marché de denrées alimentaires contaminées par du césium à la suite de l'accident survenu à la centrale nucléaire de Tchernobyl (Ordonnance Tchernobyl) |  | 2017-05-01 | 2017-05-01 ([RO 2017 1349](https://fedlex.data.admin.ch/eli/oc/2017/157)) |
 | [817.022.16](817.022.16%20Ordonnance%20du%20DFI%20concernant%20l%27information%20sur%20les%20denr%C3%A9es%20alimentaires%20%28OIDAl%29.md) | Ordonnance du DFI du 16 décembre 2016 concernant l'information sur les denrées alimentaires (OIDAl) | OIDAl | 2017-05-01 | 2017-05-01 ([RO 2017 1353](https://fedlex.data.admin.ch/eli/oc/2017/158)) |
+| [817.022.2](817.022.2%20Ordonnance%20du%20DFI%20sur%20les%20nouvelles%20sortes%20de%20denr%C3%A9es%20alimentaires.md) | Ordonnance du DFI du 16 décembre 2016 sur les nouvelles sortes de denrées alimentaires |  | 2017-05-01 | 2017-05-01 ([RO 2017 1457](https://fedlex.data.admin.ch/eli/oc/2017/159)) |
 | [817.022.31](817.022.31%20Ordonnance%20du%20DFI%20sur%20les%20additifs%20admis%20dans%20les%20denr%C3%A9es%E2%80%A6%20%28Ordonnance%20sur%20les%20additifs%2C%20OAdd%29.md) | Ordonnance du DFI du 25 novembre 2013 sur les additifs admis dans les denrées alimentaires (Ordonnance sur les additifs, OAdd) | OAdd | 2014-01-01 | 2015-10-01 ([RO 2015 3409](https://fedlex.data.admin.ch/eli/oc/2015/602)) |
 | [817.022.32](817.022.32%20Ordonnance%20du%20DFI%20sur%20l%27addition%20de%20substances%20essentielles%20ou%20physiologiquement%20utiles%20aux%20denr%C3%A9es%E2%80%A6.md) | Ordonnance du DFI du 23 novembre 2005 sur l'addition de substances essentielles ou physiologiquement utiles aux denrées alimentaires |  | 2006-01-01 | 2014-01-01 ([RO 2013 5285](https://fedlex.data.admin.ch/eli/oc/2013/843)) |
 | [817.022.51](817.022.51%20Ordonnance%20du%20DFI%20sur%20les%20denr%C3%A9es%20alimentaires%20g%C3%A9n%C3%A9tiquement%20modifi%C3%A9es%20%28ODAlGM%29.md) | Ordonnance du DFI du 23 novembre 2005 sur les denrées alimentaires génétiquement modifiées (ODAlGM) | ODAlGM | 2006-01-01 | 2016-11-15 ([RO 2016 3685](https://fedlex.data.admin.ch/eli/oc/2016/618)) |
