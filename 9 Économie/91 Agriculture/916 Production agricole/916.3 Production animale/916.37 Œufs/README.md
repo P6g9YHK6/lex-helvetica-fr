@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.371](916.371%20Ordonnance%20sur%20le%20march%C3%A9%20des%20%C5%93ufs%20%28Ordonnance%20sur%20les%20%C5%93ufs%2C%20OO%29.md) | Ordonnance du 26 novembre 2003 sur le marché des ufs (Ordonnance sur les ufs, OO) | OO | 2004-01-01 | 2014-01-01 ([RO 2013 4145](https://fedlex.data.admin.ch/eli/oc/2013/765)) |
+| [916.371](916.371%20Ordonnance%20sur%20le%20march%C3%A9%20des%20%C5%93ufs%20%28Ordonnance%20sur%20les%20%C5%93ufs%2C%20OO%29.md) | Ordonnance du 26 novembre 2003 sur le marché des ufs (Ordonnance sur les ufs, OO) | OO | 2004-01-01 | 2017-05-01 ([RO 2017 283](https://fedlex.data.admin.ch/eli/oc/2017/63)) |
