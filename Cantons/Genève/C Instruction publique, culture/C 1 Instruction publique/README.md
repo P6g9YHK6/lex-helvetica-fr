@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 69](https://img.shields.io/badge/Actes-69-A3261F)
+![Actes: 68](https://img.shields.io/badge/Actes-68-A3261F)
 
 ## Actes
 
@@ -17,12 +17,11 @@
 | [C 1 08](C%201%2008%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20%28AICPS%29.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée | AICPS | 2011-01-01 | 2011-01-01 |
 | [C 1 08.0](C%201%2008.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20sur%20la%20collaboration%20dans%E2%80%A6%20%28L-AICPS%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée | L-AICPS | 2009-02-24 | 2015-03-21 |
 | [C 1 10](C%201%2010%20Loi%20sur%20l%E2%80%99instruction%20publique%20%28LIP%29.md) | Loi sur l’instruction publique | LIP | 2005-05-20 | 2017-01-01 |
-| [C 1 10.03](C%201%2010.03%20R%C3%A8glement%20d%E2%80%99application%20de%20certaines%20dispositions%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP%29.md) | Règlement d’application de certaines dispositions de la loi sur l’instruction publique | RIP | 2001-04-05 | 2016-12-28 |
+| [C 1 10.03](C%201%2010.03%20R%C3%A8glement%20d%E2%80%99application%20de%20certaines%20dispositions%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP%29.md) | Règlement d’application de certaines dispositions de la loi sur l’instruction publique | RIP | 2001-04-05 | 2017-05-03 |
 | [C 1 10.04](C%201%2010.04%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99article%20106%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP-106%29.md) | Règlement d’application de l’article 106 de la loi sur l’instruction publique | RIP-106 | 2004-10-01 | 2017-01-01 |
 | [C 1 10.11](C%201%2010.11%20R%C3%A8glement%20relatif%20%C3%A0%20la%20construction%2C%20%C3%A0%20la%20r%C3%A9novation%20et%20%C3%A0%20la%20transformation%20des%20locaux%E2%80%A6%20%28RCLEP%29.md) | Règlement relatif à la construction, à la rénovation et à la transformation des locaux de l’enseignement primaire régulier et spécialisé | RCLEP | 1994-01-01 | 2016-01-27 |
 | [C 1 10.18](C%201%2010.18%20R%C3%A8glement%20relatif%20aux%20dispenses%20d%E2%80%99%C3%A2ge%20%28RDAge%29.md) | Règlement relatif aux dispenses d’âge | RDAge | 2005-08-22 | 2016-01-27 |
-| [C 1 10.19](C%201%2010.19%20R%C3%A8glement%20sur%20les%20conseils%20d%27%C3%A9tablissement%20%28RCEt%29.md) | Règlement sur les conseils d'établissement | RCEt | 2007-12-29 | 2016-01-27 |
-| [C 1 10.21](C%201%2010.21%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20primaire%20%28REP%29.md) | Règlement de l’enseignement primaire | REP | 2005-08-22 | 2016-08-29 |
+| [C 1 10.21](C%201%2010.21%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20primaire%20%28REP%29.md) | Règlement de l’enseignement primaire | REP | 2005-08-22 | 2017-05-03 |
 | [C 1 10.26](C%201%2010.26%20R%C3%A8glement%20du%20cycle%20d%27orientation%20%28RCO%29.md) | Règlement du cycle d'orientation | RCO | 2010-08-30 | 2017-01-18 |
 | [C 1 10.31](C%201%2010.31%20R%C3%A8glement%20de%20l%27enseignement%20secondaire%20II%20et%20tertiaire%20B%20%28REST%29.md) | Règlement de l'enseignement secondaire II et tertiaire B | REST | 2016-08-29 | 2016-08-29 |
 | [C 1 10.34](C%201%2010.34%20R%C3%A8glement%20relatif%20au%20service%20de%20l%27accueil%20du%20degr%C3%A9%20secondaire%20II%20%28RSADS-II%29.md) | Règlement relatif au service de l'accueil du degré secondaire II | RSADS-II | 2016-08-29 | 2016-08-29 |
