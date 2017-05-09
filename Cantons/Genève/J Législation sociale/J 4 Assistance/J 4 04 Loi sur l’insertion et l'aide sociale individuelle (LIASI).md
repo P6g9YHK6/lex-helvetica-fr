@@ -4,7 +4,7 @@ nr: "J 4 04"
 title: "Loi sur l’insertion et l'aide sociale individuelle"
 short: "LIASI"
 link: "https://www.lexfind.ch/fe/de/tol/31759"
-version_date: "2017-01-01"
+version_date: "2017-05-10"
 type: "Loi"
 in_force_since: "2007-06-19"
 source_format: "pdf"
@@ -203,9 +203,10 @@ Le bénéficiaire de prestations d'aide financière est tenu de participer activ
 
 3 Ne sont pas prises en compte dans le calcul du revenu les déductions suivantes :
 
-- a) les frais professionnels au sens de l’article 29, lettre a, LIPP et les frais de perfectionnement et de reconversion professionnels au sens de l’article 29, lettre b, LIPP; les frais justifiés par l’usage commercial et professionnel au sens de l’article 30 LIPP pour les personnes exerçant une activité lucrative indépendante;
+- a) les frais professionnels au sens de l’article 29, alinéas 1 et 2, LIPP et les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, au sens et dans la limite de l’article 36B LIPP; les frais justifiés par l’usage commercial et professionnel au sens de l’article 30 LIPP pour les personnes exerçant une activité lucrative indépendante;(14)
 - b) les frais de garde des enfants au sens de l’article 35 LIPP;
-- c) les frais liés à un handicap, au sens de l’article 32, lettre c, LIPP.
+- c) les frais médicaux et dentaires au sens de l’article 32, lettre b, LIPP; (14)
+- d) les frais liés à un handicap, au sens de l’article 32, lettre c, LIPP. (14)
 
 4 Sont prises en compte à titre de déductions sur le revenu la pension alimentaire effectivement versée au conjoint divorcé, séparé judiciairement ou de fait, ou au partenaire enregistré dont le partenariat est dissous ou qui vit séparé, ainsi que les contributions d’entretien versées à l’un des parents pour les enfants sur lesquels il a l’autorité parentale dans les limites et aux conditions fixées par règlement du Conseil d’Etat. 5 Ne sont pas pris en compte à titre de revenus, mais à titre de fortune, les revenus uniques en capital visés sous les lettres f, i, j, k, q et r de l’article 4 de la loi sur le revenu déterminant unifié, du 19 mai 2005. 6 Sont assimilées aux ressources de l’intéressé celles des membres du groupe familial.
 
@@ -507,3 +508,5 @@ Modifications :
 12\. n. : 21A, 21B, 60/13, 60/14; n.t. : 21/2c 17.12.2015 01.01.2017
 
 13\. a. : 4/4 18.03.2016 01.01.2017
+
+14\. n. : (d. : 22/3c >> 22/3d) 22/3c; n.t. : 22/3a 27.01.2017 10.05.2017
