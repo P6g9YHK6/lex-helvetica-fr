@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2016-11-19"
+version_date: "2017-05-13"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -28,18 +28,18 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 | Ville de Genève | Collex-Bossy | Onex |
 |---|---|---|
-| Aire-la-Ville | Collonge-Bellerive | Perly-Certoux |
+| Aire-la-Ville | Collonge-Bellerive Perly-Certoux |
 | Anières | Cologny | Plan-les-Ouates |
 | Avully | Confignon | Pregny-Chambésy |
 | Avusy | Corsier | Presinge |
 | Bardonnex | Dardagny | Puplinge |
 | Bellevue | Genthod | Russin |
-| Bernex | Grand-Saconnex | Satigny |
+| Bernex | Grand-Saconnex Satigny |
 | Carouge | Gy | Soral |
 | Cartigny | Hermance | Thônex |
 | Céligny | Jussy | Troinex |
 | Chancy | Laconnex | Vandœuvres |
-| Chêne-Bougeries | Lancy | Vernier |
+| Chêne-Bougeries Lancy | Vernier |
 | Chêne-Bourg | Meinier | Versoix |
 | Choulex | Meyrin | Veyrier |
 
@@ -248,7 +248,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - z) la création et la dissolution d'une communauté de communes, l'adhésion de la commune et son retrait, ainsi que ses statuts et leur modification; (46)
 - aa) l’approbation du principe de fusion et de la convention de fusion.(51)
 
-2 Le conseil municipal peut également adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des communes.(18) 3 Le conseil municipal se prononce à huis clos sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux. (23)
+2 Le conseil municipal peut également adopter, sous forme de délibération, des règlements ou des arrêtés de portée générale régissant les domaines relevant de la compétence des communes.(18) 3 Le conseil municipal se prononce à huis clos sur les demandes de levée du secret dans les cas où la loi impose une obligation de secret aux conseillers municipaux. (23) Forme de la délibération 4 Chaque délibération est munie d’un titre qui reprend les éléments principaux de son contenu. (52) 5 Le Conseil d’Etat fixe par règlement les dispositions relatives à la forme des délibérations. (52)
 
 #### Art. 30A(7) Fonctions consultatives <a id="art-30a"></a>
 
@@ -276,7 +276,7 @@ Le conseil municipal peut munir une délibération de la clause d’urgence, si 
 
 #### Art. 33 Référendum <a id="art-33"></a>
 
-1 Le référendum communal s’exerce conformément aux articles 77 à 79 de la constitution de la République et canton de Genève, du 14 octobre 2012, et 85 et suivants de la loi sur l’exercice des droits politiques, du 15 octobre 1982.(40) Exception 2 Un projet de délibération rejeté par le conseil municipal ne peut faire l’objet d’un référendum.
+1 Le référendum communal s’exerce conformément aux articles 77 à 79 de la constitution de la République et canton de Genève, du 14 octobre 2012, et 85 et suivants de la loi sur l’exercice des droits politiques, du 15 octobre 1982.(40) Exception 2 Un projet de délibération rejeté par le conseil municipal ne peut faire l’objet d’un référendum. Intitulé 3 L’objet du référendum figurant sur le formulaire de récolte de signatures et, le cas échéant, la question figurant sur le bulletin de vote reprennent le même intitulé que celui de la délibération mentionnée à l’article 30, alinéa 4, de la présente loi.(52)
 
 #### Art. 34 Droit de préemption en faveur de l’Etat <a id="art-34"></a>
 
@@ -733,7 +733,7 @@ Si les autorités d’une commune ne peuvent pas être régulièrement constitu�
 - a) le blâme;
 - b) l’amende, proportionnée au traitement, jusqu’à 10 000 F;
 - c) la suspension des fonctions de 1 à 6 mois assortie de la suppression du traitement;
-- d) la révocation dans les cas prévus à l’article 105 (47).(41)
+- d) la révocation dans les cas prévus à l’article 105 (47).
 
 2 Avant de prendre sa décision, le Conseil d’Etat doit entendre les intéressés.
 
@@ -772,7 +772,7 @@ La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à 
 
 ### Art. 110(46) Dispositions transitoires <a id="art-110"></a>
 
-1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté. Modification du 19 novembre 2010 2 L’Association des communes genevoises, telle qu’instaurée par l’article 77(47), reprend l’intégralité des actifs et passifs de l’association de droit privé à laquelle elle succède, en date du 25 janvier 2011.(35)
+1 Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté. Modification du 19 novembre 2010 2 L’Association des communes genevoises, telle qu’instaurée par l’article 77(47), reprend l’intégralité des actifs et passifs de l’association de droit privé à laquelle elle succède, en date du 25 janvier 2011.(35) Modification du 17 mars 2017 3 La modification du 17 mars 2017 ne s’applique qu’aux délibérations adoptées après son entrée en vigueur. (52)
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -883,3 +883,5 @@ n.t. : titre IV
 50\. n. : (d. : 10/4-5 >> 10/5-6) 10/4 01.09.2016 05.11.2016
 
 51\. n. : 30/1aa, 91/1i 23.09.2016 19.11.2016
+
+52\. n. : 30/4, 30/5, 33/3, 110/3 17.03.2017 13.05.2017
