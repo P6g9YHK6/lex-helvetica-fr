@@ -4,7 +4,7 @@ nr: "L 5 40"
 title: "Loi sur l’exercice des professions d’architecte et d’ingénieur"
 short: "LPAI"
 link: "https://www.lexfind.ch/fe/de/tol/30974"
-version_date: "2014-05-15"
+version_date: "2017-05-13"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -38,14 +38,13 @@ Il est dressé un tableau des mandataires qui est tenu à jour et rendu public.
 - b) avoir un domicile professionnel dans le canton;
 - c) n’avoir subi aucune condamnation criminelle ou correctionnelle pour des faits portant atteinte à la probité et à l’honneur. 2 Peut être également inscrite au tableau des mandataires la personne remplissant les conditions prescrites à l’article 3, alinéa 1, qui exerce sa profession dans un bureau ou une entreprise comportant un département d’architecture ou de génie civil dont elle dirige l’activité. 3 L’inscription temporaire peut être accordée à des personnes domiciliées professionnellement hors du canton, mais remplissant les autres conditions prescrites à l’alinéa 1. 4 L’inscription a lieu selon les modalités fixées par voie réglementaire; elle est prononcée par le département de l’aménagement, du logement et de l’énergie (10) (ci-après : département).
 
-### Art. 4 Capacités professionnelles <a id="art-4"></a>
+### Art. 4(11) Capacités professionnelles <a id="art-4"></a>
 
-1 Justifient de capacités professionnelles suffisantes au sens de la présente loi :
+1 Justifient de capacités professionnelles suffisantes au sens de la présente loi les professionnels de l'ingénierie, de l'architecture et de l'environnement :
 
-- a) les personnes : 1° titulaires du diplôme d’architecte, d’ingénieur civil, d’ingénieur géomètre ou d’ingénieur du génie rural délivré par une école polytechnique ou universitaire suisse ou par une haute école étrangère dont les titres sont estimés équivalents, et 2° au bénéfice d’une pratique attestée d’au moins 2 ans dans des bureaux d’architectes ou d’ingénieurs;
-- b) les personnes : 1° titulaires d’un diplôme d’architecte ETS, d’ingénieur ETS en génie civil ou d’architecte-paysagiste ETS délivré par une école technique supérieure (ETS) reconnue par la Confédération, et 2° au bénéfice d’une pratique attestée d’au moins 2 ans dans des bureaux d’architectes ou d’ingénieurs;
-- c) les personnes : 1° inscrites au registre des architectes ou des ingénieurs civils, registres A ou B du REG (Fondation suisse des registres des ingénieurs, des architectes, des ingénieurstechniciens, des architectes-techniciens et des techniciens), et 2° au bénéfice d’une pratique attestée d’au moins 2 ans dans des bureaux d’architectes ou d’ingénieurs;
-- d) les personnes :(4) 1° titulaires du diplôme d’architecte d’intérieur délivré par une école supérieure des arts appliqués ou une autre école dont les titres sont estimés équivalents, et 2° au bénéfice d’une pratique attestée d’au moins 2 ans dans des bureaux d’architectes d’intérieur ou d’architectes. (3) 2 Le département peut en outre admettre que d’autres personnes, tels des ingénieurs en génie thermique ou des ingénieurs-géologues, justifient de connaissances théoriques et pratiques suffisantes pour exécuter certains travaux dans les domaines particuliers à leur activité professionnelle.
+- a) titulaires d'un diplôme de master délivré par une école polytechnique fédérale, par une université ou par une haute école spécialisée suisses ou par une haute école étrangère dont les titres sont estimés équivalents, et justifiant d’une pratique suffisante de 2 ans(12) acquise après la fin de la formation professionnelle;
+- b) titulaires d'un diplôme de bachelor de qualification professionnelle délivré par une école polytechnique fédérale, par une université ou par une haute école spécialisée suisse ou par une haute école étrangère dont les titres sont estimés équivalents, et justifiant d’une pratique suffisante de 2 ans(12) acquise après la fin de la formation professionnelle;
+- c) inscrits au registre des architectes ou des ingénieurs civils, registre A ou B du REG (Fondation des Registres suisses des professionnels de l'ingénierie, de l'architecture et de l'environnement). 2 Le département peut en outre admettre que d’autres professionnels, tels des ingénieurs en génie thermique ou technique du bâtiment ou des ingénieurs-géologues, justifient de connaissances théoriques et pratiques suffisantes pour exécuter certains travaux dans les domaines particuliers à leur activité professionnelle.
 
 ### Art. 5 Radiation <a id="art-5"></a>
 
@@ -74,12 +73,12 @@ Le mandataire est rémunéré par des honoraires ou un salaire, à l’exclusion
 
 1 Le Conseil d’Etat nomme, au début de chaque législature, une commission de surveillance des personnes soumises à la présente loi, dénommée Chambre des architectes et des ingénieurs (ci-après : chambre). 2 La chambre est composée de 9 membres, soit :
 
-- a) 1 magistrat du pouvoir judiciaire, qui la préside;
-- b) 1 architecte diplômé et 1 ingénieur diplômé au sens de l’article 4, alinéa 1, lettre a;
-- c) 1 architecte ETS et 1 ingénieur ETS au sens de l’article 4, alinéa 1, lettre b;
-- d) 1 architecte d’intérieur diplômé;
-- e) 1 mandataire au sens de l’article 4, alinéa 1, lettre c ou d (ancienne teneur); (4)
-- f) 2 fonctionnaires occupant des postes supérieurs au sein du département. 3 Les membres désignés sous lettres b à e de l’alinéa 2 sont choisis parmi les mandataires proposés par les organisations professionnelles intéressées. 4 Il est adjoint à chaque membre titulaire désigné sous lettres b à e un membre suppléant justifiant des mêmes qualifications. 5 (3)
+- a) 1 magistrat ou ancien magistrat du pouvoir judiciaire, qui la préside; (11)
+- b) 1 architecte et 1 ingénieur titulaires d'un diplôme de master au sens de l’article 4, alinéa 1, lettre a; (11)
+- c) 1 architecte et 1 ingénieur titulaires d'un diplôme de bachelor au sens de l’article 4, alinéa 1, lettre b; (11)
+- d) 1 architecte d’intérieur diplômé;(11)
+- e) 1 mandataire au sens de l’article 4, alinéa 1, lettre c; (11)
+- f) 2 fonctionnaires occupant des postes supérieurs au sein du département. (11) 3 Les membres désignés sous lettres b à e de l’alinéa 2 doivent être inscrits au REG A ou au REG B et sont choisis parmi les mandataires proposés par les organisations professionnelles intéressées.(11) 4 Il est nommé autant de suppléants que de membres professionnels désignés sous lettres b à e de l’alinéa 2 et justifiant des mêmes qualifications. (11)
 
 ### Art. 10 Organisation et fonctionnement <a id="art-10"></a>
 
@@ -121,7 +120,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Art. 18(4) Dispositions transitoires <a id="art-18"></a>
 
-1 Les mandataires inscrits au tableau lors de l’entrée en vigueur de la présente loi demeurent au bénéfice de leur inscription. 2 Pendant la durée de 2 ans à compter de l’entrée en vigueur de la présente loi, le département peut, sur préavis de la Chambre des architectes et des ingénieurs, reconnaître comme mandataires professionnellement qualifiés les personnes titulaires du certificat fédéral de capacité de dessinateur en bâtiment et au bénéfice d’une pratique attestée d’au moins 10 ans, postérieurement à l’obtention du certificat, dans des bureaux d’architectes.
+Modification du 17 mars 2017 Les mandataires inscrits au tableau lors de l’entrée en vigueur de la loi 11078, du 17 mars 2017, demeurent au bénéfice de leur inscription. (11)
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -150,3 +149,6 @@ a. : 4/1d (d. : 4/1e >> 4/1d), 11/2b (d. : 11/2c-d >> 11/2b-c)
 | 8. a. : 12 | 02.07.2010 | 31.08.2010 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (3/4) | 03.09.2012 | 03.09.2012 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (3/4) | 15.05.2014 | 15.05.2014 |
+| 11. n.t. : 4, 9/2a, 9/2b, 9/2c, 9/2d, 9/2e, 9/2f, 9/3, 9/4, 18/1; | 17.03.2017 | 13.05.2017 |
+
+a. :18/2
