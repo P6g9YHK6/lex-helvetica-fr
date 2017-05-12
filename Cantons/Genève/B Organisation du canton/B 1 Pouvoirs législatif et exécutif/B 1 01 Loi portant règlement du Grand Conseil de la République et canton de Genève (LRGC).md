@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2017-04-15"
+version_date: "2017-05-13"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -413,9 +413,9 @@ Le Mémorial contient notamment :
 
 1 Le mémorialiste est chargé de la rédaction du Mémorial des séances du Grand Conseil. 2 Les séances du Grand Conseil sont enregistrées par le mémorialiste en vue de leur retranscription. (93) 3 Le mémorialiste soumet à chaque orateur le texte de ses interventions et lui fixe un délai de 3 jours ouvrables pour en modifier éventuellement le style, à l'exclusion du fond. Après ce délai, les interventions peuvent être publiées en ligne sur le site Internet du Grand Conseil.(93) 4 Il est tenu de reproduire exactement au Mémorial les idées émises dans les discours; il ne doit ni les modifier ni les interpréter, même sur demande de l’intéressé.
 
-#### Art. 45(93) Diffusion et archives <a id="art-45"></a>
+#### Art. 45(123) Diffusion et archives <a id="art-45"></a>
 
-1 Les séances du Grand Conseil sont retransmises en direct sur le site Internet du Grand Conseil, ainsi qu’à la télévision sur un canal hertzien gratuit. (120) 2 Il sera provisionné la somme du coût négocié nécessaire. (120) 3 Les séances enregistrées peuvent être rendues accessibles au public sur le site Internet du Grand Conseil. (120) 4 Dans tous les cas, le Grand Conseil reste propriétaire du son et des images et du droit qui leur est associé. Les demandes d’autorisation d’utilisation des images doivent être adressées au bureau du Grand Conseil qui peut déléguer la compétence de décision au président du Grand Conseil ou au sautier.(120)
+1 Les séances du Grand Conseil sont notamment retransmises, en direct et à la demande, sur le site Internet du Grand Conseil et, en direct, sur un canal propre et dédié. 2 Le Grand Conseil favorise la diffusion en direct à la télévision (TNT) des débats du Grand Conseil. 3 Le Grand Conseil promeut l’instruction civique en accordant à une télévision locale une aide financière destinée à atteindre cet objectif. 4 Lorsqu’elle est inférieure ou égale à 200 000 F, cette aide financière n’est pas soumise à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
 
 #### Chapitre XIA(26) Information des députés et du public
 
@@ -425,7 +425,7 @@ Le Mémorial contient notamment :
 
 ##### Art. 45B(26) Politique d’information du Grand Conseil <a id="art-45b"></a>
 
-1 Le Grand Conseil mène une politique active d’information relative à ses travaux et à ses décisions à l’égard de la population et de la presse. 2 A cette fin, – le bureau du Grand Conseil peut informer la presse des objets mis en discussion; – le Grand Conseil peut organiser des auditions publiques pour son information et celle de la population; – le Grand Conseil peut recourir aux services de professionnels de la communication.
+1 Le Grand Conseil mène une politique active d’information relative à ses travaux et à ses décisions à l’égard de la population et de la presse. 2 A cette fin, – le bureau du Grand Conseil peut informer la presse des objets mis en discussion; – le Grand Conseil peut organiser des auditions publiques pour son information et celle de la population; – le Grand Conseil peut recourir aux services de professionnels de la communication. 3 En application de l’article 16, alinéas 2 et 3, de la constitution de la République et canton de Genève, du 14 octobre 2012, le bureau prend, en concertation avec les associations représentatives, les mesures nécessaires concernant l’accessibilité des débats pour les personnes sourdes et malentendantes, notamment celles qui font usage de la langue des signes.(123)
 
 ### Chapitre XII Indemnités
 
@@ -839,7 +839,7 @@ Dans le cas de l’annulation du scrutin, il est procédé à un nouveau scrutin
 
 #### Art. 115(114) Elus <a id="art-115"></a>
 
-1 Est élu au premier tour le candidat qui a obtenu le plus de voix, mais au moins la majorité absolue des bulletins valables, y compris les bulletins blancs. 2 Si un second tour est nécessaire, il a lieu à la majorité relative. Election tacite 3 Les candidats sont élus tacitement si leur nombre est inférieur ou égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil.
+1 Est élu au premier tour le candidat qui a obtenu le plus de voix, mais au moins la majorité absolue des bulletins valables, y compris les bulletins blancs. 2 Si un second tour est nécessaire, il a lieu à la majorité relative. 3 Les candidats sont élus tacitement si leur nombre est inférieur ou égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil.
 
 #### Art. 115A(109) Election du préposé cantonal à la protection des données et à la transparence et du préposé adjoint <a id="art-115a"></a>
 
@@ -1202,7 +1202,7 @@ Le Grand Conseil publie sur son site Internet les décisions de l’autorité ju
 - a) par les originaux des textes adoptés par le Grand Conseil;
 - b) par toutes autres pièces dignes d’être conservées.
 
-2 Après 10 ans, ces registres sont déposés aux Archives d’Etat de Genève (103).(19)
+2 Après 10 ans, ces registres sont déposés aux Archives d’Etat de Genève (103).
 
 ## Titre IV Commissions
 
@@ -1389,7 +1389,7 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 1 Dès le début de la législature, le Grand Conseil nomme une commission des affaires sociales composée de 15 membres. 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment :
 
 - a) aux assurances sociales fédérales et cantonales, y compris l’ensemble du régime des allocations familiales;
-- b) à l'aide sociale individuelle sous toutes les formes prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (100);(67)
+- b) à l'aide sociale individuelle sous toutes les formes prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (100);
 - c) (78)
 - d) aux activités et au financement des établissements publics et des institutions privées qui concourent à la réalisation de la politique sociale du canton. (12)
 
@@ -1589,7 +1589,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 - b) pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;(71)
 - c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91)
 
-4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (123) de la police ou, à défaut, le commissaire(123) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (123) de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
+4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (124) de la police ou, à défaut, le commissaire(124) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (124) de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
 
 ##### Art. 228B(34) Experts <a id="art-228b"></a>
 
@@ -1943,4 +1943,6 @@ Modifications :
 
 122\. n. : (d. : 107A/2-4 >> 107A/3-5) 107A/2; 25.11.2016 28.01.2017 n.t. : 107A/3
 
-123\. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8) 15.04.2017 15.04.2017
+123\. n. : 45B/3; n.t. : 45 17.03.2017 13.05.2017
+
+124\. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8) 15.04.2017 15.04.2017
