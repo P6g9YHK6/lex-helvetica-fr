@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2016-05-01"
+version_date: "2017-05-15"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -174,7 +174,7 @@ L’office est l’autorité compétente pour l’exécution de la loi fédéral
 
 - a) d'une personne représentant l'office;
 - b) d'une personne représentant l'office cantonal de la statistique;
-- c) d'une personne représentant le laboratoire d'économie appliquée de l'université de Genève. 2 Les membres de l'observatoire peuvent être assistés ou remplacés par des collaborateurs ou collaboratrices. 3 Au besoin, l'observatoire peut également avoir recours à des experts externes. 4 L’inspection paritaire collabore avec l’observatoire dans la détection de l’existence, dans une branche économique ou une profession, d’une sous‑enchère salariale abusive et répétée.(16) 5 L'observatoire a pour mission, en particulier :
+- c) d'une personne représentant l'institut de recherche appliquée en économie et gestion(17). 2 Les membres de l'observatoire peuvent être assistés ou remplacés par des collaborateurs ou collaboratrices. 3 Au besoin, l'observatoire peut également avoir recours à des experts externes. 4 L’inspection paritaire collabore avec l’observatoire dans la détection de l’existence, dans une branche économique ou une profession, d’une sous‑enchère salariale abusive et répétée.(16) 5 L'observatoire a pour mission, en particulier :
 - a) d'observer l'évolution générale du marché du travail sous l'angle des salaires, des prestations sociales et des conditions de travail, conformément aux directives émises par le conseil de surveillance;
 - b) de présenter régulièrement le résultat de ses travaux au conseil de surveillance;
 - c) sur mandat du conseil de surveillance, de réaliser les enquêtes relatives aux branches économiques ou professionnelles dans lesquelles une investigation particulière se justifie, dans le respect des attributions et compétences des diverses entités qui composent l'observatoire;
@@ -190,7 +190,7 @@ L’office est l’autorité compétente pour l’exécution de la loi fédéral
 1 Les compétences se répartissent de la manière suivante au sein de l'observatoire :
 
 - a) l'office cantonal de la statistique recueille et exploite les données statistiques utiles;
-- b) le laboratoire d'économie appliquée de l'université de Genève effectue des analyses ponctuelles sur la base des données statistiques recueillies;
+- b) l'institut de recherche appliquée en économie et gestion(17) effectue des analyses ponctuelles sur la base des données statistiques recueillies;
 - c) l'office procède aux investigations directes auprès des entreprises. 2 L'observatoire bénéficie de l'assistance du conseil de la statistique cantonale, avec lequel il coordonne ses activités.
 
 ### Art. 22 Protection des données <a id="art-22"></a>
@@ -477,3 +477,5 @@ Modifications :
 15\. a. : 12A, 12C/1a 17.09.2015 01.01.2016
 
 16\. n. : 2/4, 2/5, 2A, 2B, 2C, ( d. : 4/4 >> 4/5) 4/4, 4/6, ( d. : 18/3-4 >> 18/4-5) 18/3, 13.11.2015 01.05.2016 (d. : 19/4 >> 19/5) 19/4, 27/2, 27/3, 39B/2, 39F/2, ( d. : 44/4-5 >> 44/5-6) 44/4; n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2, 26/1, 34A/1, 35/1, 35/2, 36/3, 38/1, 44/5, 44/6
+
+17\. n.t. : rectification selon 7C/1, B 2 05 (19/1c, 21/1b) 15.05.2017 15.05.2017
