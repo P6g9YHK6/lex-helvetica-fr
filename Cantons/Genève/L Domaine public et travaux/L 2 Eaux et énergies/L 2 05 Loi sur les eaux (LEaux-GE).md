@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2015-12-19"
+version_date: "2017-05-17"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -316,7 +316,7 @@ L’extraction de matériaux du lit des cours d’eau au moyen d’installations
 
 ### Art. 46(34) Principe <a id="art-46"></a>
 
-1 Le programme de renaturation tel que prévu à l’article 43 est à la charge de l’Etat. Il est financé par le budget des grands travaux (loi sur la gestion administrative et financière de l’Etat de Genève, du 7 octobre 1993), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation.(35) 2 Le montant annuel alloué à cette fin est d’au moins 10 millions de francs.
+1 Le programme de renaturation tel que prévu à l’article 43 est à la charge de l’Etat. Il est financé conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013(38), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation. (35) 2 Le montant annuel alloué à cette fin est d’au moins 10 millions de francs.
 
 ### Art. 47(21) Fonds cantonal de renaturation <a id="art-47"></a>
 
@@ -919,3 +919,5 @@ Modifications :
 36\. n.t. : rectification selon 7C/1, B 2 05 (15/3 phr. 1, 15/6) 15.02.2014 15.02.2014
 
 37\. n.t. : 63C/6 15.10.2015 19.12.2015
+
+38\. n.t. : rectification selon 7C/1, B 2 05 (46/1) 17.05.2017 17.05.2017
