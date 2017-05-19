@@ -4,7 +4,7 @@ nr: "M 3 45"
 title: "Loi sur les chiens"
 short: "LChiens"
 link: "https://www.lexfind.ch/fe/de/tol/31214"
-version_date: "2015-03-21"
+version_date: "2017-05-20"
 type: "Loi"
 in_force_since: "2003-11-29"
 source_format: "pdf"
@@ -90,6 +90,10 @@ L'élevage et le commerce doivent être réalisés dans le respect des prescript
 
 1 Le détenteur doit éduquer son chien, en particulier en vue d'assurer un comportement sociable optimal de ce dernier, et afin qu'il ne nuise ni au public, ni aux animaux, ni à l'environnement. 2 Le dressage à l'attaque est interdit sous réserve des dispositions spécifiques relatives aux chiens d'intervention. 3 Par dressage à l'attaque, on entend le dressage au mordant et les formations au travail de défense.
 
+### Art. 15A(4) Educateur canin <a id="art-15a"></a>
+
+Le Conseil d’Etat fixe par voie réglementaire les conditions d’octroi et de contrôle de l’agrément délivré à l’éducateur canin.
+
 ### Art. 16 Détention du chien <a id="art-16"></a>
 
 1 Tout détenteur doit satisfaire aux besoins de son chien, conformément aux prescriptions de la loi fédérale sur la protection des animaux, du 16 décembre 2005, et aux conseils prodigués par l'éleveur, l'éleveur professionnel ou le commerçant, l'éducateur canin et le vétérinaire. 2 Il est tenu de disposer en permanence du matériel adéquat pour maîtriser son chien, d'être titulaire d'une assurance-responsabilité civile et de munir son chien d'une médaille indiquant le nom, l'adresse et le numéro de téléphone du détenteur. 3 Conformément à la loi générale sur les contributions publiques, du 9 novembre 1887, le détenteur doit également s'acquitter de l'impôt sur les chiens. 4 Aux fins de la délivrance de la marque de contrôle, laquelle atteste de l'identification du chien, le détenteur doit présenter les documents suivants :
@@ -135,12 +139,21 @@ Tout détenteur de chien doit prendre les précautions nécessaires pour que cel
 
 ### Art. 23 Chiens listés <a id="art-23"></a>
 
-Interdiction 1 Les chiens appartenant à des races dites d'attaque ou jugées dangereuses, dont le Conseil d'Etat dresse la liste par voie réglementaire après consultation de la commission, ainsi que les croisements issus de l'une de ces races, sont interdits sur le territoire du canton. Dérogation 2 Cette interdiction n'est pas applicable aux chiens présents sur le territoire du canton au moment de l'inscription de leur race sur la liste et qui sont au bénéfice d'une autorisation de détention. 3 En cas de modification de la liste, les détenteurs des chiens nouvellement visés doivent obtenir une autorisation de détention du département dans les 12 mois suivant l'entrée en vigueur de l'interdiction, aux conditions cumulatives suivantes :
+Interdiction 1 Les chiens appartenant à des races dites d'attaque ou jugées dangereuses, dont le Conseil d'Etat dresse la liste par voie réglementaire après consultation de la commission, ainsi que les croisements issus de l'une de ces races, sont interdits sur le territoire du canton. Dérogation 2 Cette interdiction n'est pas applicable aux chiens présents sur le territoire du canton au moment de l'inscription de leur race sur la liste et qui sont au bénéfice d'une autorisation de détention. 3 Une dérogation exceptionnelle peut être accordée si, cumulativement :
 
+- a) le lieu de résidence du chien listé se trouve hors du territoire genevois;
+- b) le détenteur souhaite s’établir dans le canton de Genève;
+- c) le chien a été acquis auprès d’un élevage ou auprès d’un organisme de protection des animaux;
+- d) le détenteur n’a fait l’objet d’aucune sanction ou mesure administrative relative aux animaux sur le territoire suisse;
+- e) le détenteur fait castrer ou stériliser son animal au plus tard dans les 6 mois suivant son arrivée dans le canton, sauf contre-indication médicale dûment avérée et approuvée par le département;
+- f) le chien présente un comportement considéré comme normal et ne dispose d’aucun antécédent d’agression;
+- g) le détenteur présente l’attestation de réussite du test de maîtrise et de comportement ou l’attestation jugée équivalente du lieu de provenance lors du dépôt de sa demande;
+- h) le chien a réussi le test de maîtrise et de comportement dans le canton de Genève dans un délai de 30 jours dès son arrivée; (4)
+- i) le détenteur ne détient pas d’autre chien dans son ménage, quelle que soit la race, la taille ou le poids, sauf exception accordée par le département. 4 En cas de modification de la liste, les détenteurs des chiens nouvellement visés doivent obtenir une autorisation de détention du département dans les 12 mois suivant l'entrée en vigueur de l'interdiction, aux conditions cumulatives suivantes :
 - a) le chien doit avoir été acquis auprès d'un élevage ou auprès d'un organisme de protection des animaux suisses;
 - b) le détenteur doit n'avoir fait l'objet d'aucune sanction ou mesure administrative relative aux animaux sur le territoire suisse;
 - c) le détenteur doit faire castrer ou stériliser son animal dès que celui-ci a atteint l'âge de 7 mois, sauf contre-indication médicale dûment avérée et approuvée par le département;
-- d) le détenteur doit présenter l'attestation de réussite du test de maîtrise et de comportement;
+- d) le détenteur doit présenter l'attestation de réussite du test de maîtrise et de comportement; (4)
 - e) le détenteur ne peut détenir dans son ménage un autre chien, quelle que soit la race, la taille ou le poids, sauf dérogation accordée par le département.
 
 ### Art. 24 Régime de détention des chiens listés <a id="art-24"></a>
@@ -200,7 +213,7 @@ Sont considérés comme errants les chiens non enregistrés dans la banque de do
 
 ### Art. 35 Accès aux données <a id="art-35"></a>
 
-1 Les autorités chargées de la taxation et de la délivrance de la marque de contrôle ainsi que les agents de la force publique, les gardes-faune et les agents de la police municipale peuvent obtenir la communication des données contenues dans la banque de données et exploiter celles-ci dans la mesure nécessaire à l'accomplissement de leurs tâches légales. 2 Dans la même mesure, les autorités chargées de la taxation ainsi que le département sont en outre autorisés à utiliser un numéro d’identification personnel commun délivré par l’office cantonal de la population et des migrations(2). Les dispositions de la loi instituant les numéros d’identification personnels communs, du 20 septembre 2013, sont applicables. (1) 3 Par règlement, le Conseil d'Etat précise notamment :
+1 Les autorités chargées de la taxation et de la délivrance de la marque de contrôle ainsi que les agents de la force publique, les gardes de l'environnement (4) et les agents de la police municipale peuvent obtenir la communication des données contenues dans la banque de données et exploiter celles-ci dans la mesure nécessaire à l'accomplissement de leurs tâches légales. 2 Dans la même mesure, les autorités chargées de la taxation ainsi que le département sont en outre autorisés à utiliser un numéro d’identification personnel commun délivré par l’office cantonal de la population et des migrations(2). Les dispositions de la loi instituant les numéros d’identification personnels communs, du 20 septembre 2013, sont applicables. (1) 3 Par règlement, le Conseil d'Etat précise notamment :
 
 - a) les données qui doivent être relevées au moment de l'identification du chien et le contenu de la banque de données;
 - b) les procédures d'identification et d'enregistrement;
@@ -211,11 +224,11 @@ Sont considérés comme errants les chiens non enregistrés dans la banque de do
 
 ### Art. 36 Obligations d'annonce <a id="art-36"></a>
 
-1 Il appartient au détenteur d'annoncer au département les cas de blessures graves à un être humain ou à un animal causées par son chien et tout comportement d'agression supérieur à la norme. 2 Cette obligation incombe aussi aux agents de la force publique, aux organes des douanes, aux communes, aux agents de la police municipale, aux gardes-faune, au corps médical, aux vétérinaires, aux responsables de refuges ou de pensions pour animaux, et aux éducateurs et moniteurs canins pour les cas portés à leur connaissance; cette obligation leur incombe également pour les cas de maltraitance portés à leur connaissance. 3 Le détenteur annonce au département les dégâts aux cultures ou à la flore sauvage, ainsi que les blessures infligées aux animaux de rente ou à la faune sauvage.
+1 Il appartient au détenteur d'annoncer au département les cas de blessures graves à un être humain ou à un animal causées par son chien et tout comportement d'agression supérieur à la norme. 2 Cette obligation incombe aussi aux agents de la force publique, aux organes des douanes, aux communes, aux agents de la police municipale, aux gardes de l'environnement (4), au corps médical, aux vétérinaires, aux responsables de refuges ou de pensions pour animaux, et aux éducateurs et moniteurs canins pour les cas portés à leur connaissance; cette obligation leur incombe également pour les cas de maltraitance portés à leur connaissance. 3 Le détenteur annonce au département les dégâts aux cultures ou à la flore sauvage, ainsi que les blessures infligées aux animaux de rente ou à la faune sauvage.
 
 ### Art. 37 Constatation des infractions <a id="art-37"></a>
 
-Les agents de la force publique et tout autre agent ayant mandat de veiller à l'observation de la loi et de son règlement d'application, notamment les agents de la police municipale et les gardes-faune, sont compétents pour prendre les dispositions nécessaires afin de prévenir ou faire cesser les actes illicites et pour dresser des procès-verbaux de contravention.
+Les agents de la force publique et tout autre agent ayant mandat de veiller à l'observation de la loi et de son règlement d'application, notamment les agents de la police municipale et les gardes de l'environnement(4), sont compétents pour prendre les dispositions nécessaires afin de prévenir ou faire cesser les actes illicites et pour dresser des procès-verbaux de contravention.
 
 ### Art. 38 Instruction <a id="art-38"></a>
 
@@ -223,20 +236,23 @@ Les agents de la force publique et tout autre agent ayant mandat de veiller à l
 
 ### Art. 39 Mesures administratives <a id="art-39"></a>
 
-1 En fonction de la gravité des faits, le département peut prononcer et notifier aux intéressés les mesures suivantes :
+1 En fonction de la gravité des faits, le département peut prononcer et notifier aux intéressés les mesures suivantes, lesquelles peuvent être cumulées :
 
-- a) l'obligation de suivre des cours d'éducation canine;
-- b) l'obligation du port de la muselière;
-- c) la castration ou la stérilisation du chien;
-- d) le séquestre provisoire ou définitif du chien;
-- e) le refoulement du chien dont le détenteur n'est pas domicilié sur le territoire du canton;
-- f) l'euthanasie du chien;
-- g) le retrait de l'autorisation de détenir un chien;
-- h) l'interdiction de pratiquer l'élevage;
-- i) le retrait de l'autorisation de pratiquer le commerce de chiens ou l'élevage professionnel;
-- j) le retrait de l'autorisation d'exercer l'activité de promeneur de chiens;
-- k) la radiation temporaire ou définitive de la liste des éducateurs canins;
-- l) l'interdiction de détenir un chien. 2 En fonction de la gravité des faits, le département chargé de la police peut prononcer et notifier à l'intéressé sa radiation temporaire ou définitive de la liste des moniteurs canins.
+- a) l’obligation de suivre des cours d’éducation canine;
+- b) l’obligation de tenir le chien en laisse dès la sortie du domicile de son détenteur;
+- c) l’obligation du port de la muselière dès la sortie du chien du domicile de son détenteur;
+- d) la castration ou la stérilisation du chien;
+- e) l’interdiction de mettre le chien en contact avec des enfants;
+- f) l’interdiction de laisser le chien attaché seul et sans surveillance à l’extérieur du domicile de son détenteur;
+- g) le séquestre provisoire ou définitif du chien;
+- h) le refoulement du chien dont le détenteur n’est pas domicilié sur le territoire du canton;
+- i) l’euthanasie du chien;
+- j) le retrait de l’autorisation de détenir un chien;
+- k) l’interdiction de pratiquer l’élevage;
+- l) le retrait de l’autorisation de pratiquer le commerce de chiens ou l’élevage professionnel;
+- m) le retrait de l’autorisation d’exercer l’activité de promeneur de chiens;
+- n) la radiation temporaire ou définitive de la liste des éducateurs canins;
+- o) l’interdiction de détenir un chien.(4) 2 Afin d’évaluer les effets de la mise en œuvre de la mesure visée à l’alinéa 1, lettre a, le département peut, dans certaines circonstances, soumettre le chien à une nouvelle convocation en vue de la réévaluation de son comportement et de sa maîtrise par son détenteur.(4) 3 En fonction de la gravité des faits, le département chargé de la police peut prononcer et notifier à l'intéressé sa radiation temporaire ou définitive de la liste des moniteurs canins. (4)
 
 ### Art. 40 Dispositions pénales <a id="art-40"></a>
 
@@ -288,3 +304,6 @@ n.t. : 28/3, 34/2
 | 2. n.t. : rectification selon 7C/1, B 2 05 (28/3, 34/2, 34/3, 35/2) | 15.02.2014 | 15.02.2014 |
 |---|---|---|
 | 3. n.t. : 3°cons. | 23.01.2015 | 21.03.2015 |
+| 4. n. : 15A, (d. : 23/3 >> 23/4) 23/3, (d. : 39/2 >> 39/3) 39/2; | 24.02.2017 | 20.05.2017 |
+
+n.t. : Remplacement de « gardes-faune » par « gardes de l'environnement » : 35/1, 36/2, 37; n.t. : 39/1
