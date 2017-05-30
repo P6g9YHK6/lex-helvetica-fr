@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Actes
 
@@ -26,6 +26,7 @@
 | [D 3 15](D%203%2015%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20morales%20%28LIPM%29.md) | Loi sur l’imposition des personnes morales | LIPM | 2004-12-16 | 2016-03-30 |
 | [D 3 17](D%203%2017%20Loi%20de%20proc%C3%A9dure%20fiscale%20%28LPFisc%29.md) | Loi de procédure fiscale | LPFisc | 2002-01-01 | 2017-01-01 |
 | [D 3 17.03](D%203%2017.03%20R%C3%A8glement%20relatif%20aux%20d%C3%A9clarations%20d%27imp%C3%B4t%20%C3%A9tablies%20%C3%A0%20l%27aide%20d%27outils%20informatiques%20%28RDIOI%29.md) | Règlement relatif aux déclarations d'impôt établies à l'aide d'outils informatiques | RDIOI | 2006-10-05 | 2016-01-01 |
+| [D 3 17.04](D%203%2017.04%20R%C3%A8glement%20d%27application%20de%20l%27article%2034%20de%20la%20loi%20de%20proc%C3%A9dure%20fiscale%20%28RPFisc-34%29.md) | Règlement d'application de l'article 34 de la loi de procédure fiscale | RPFisc-34 | 2017-05-31 | 2017-05-31 |
 | [D 3 18](D%203%2018%20Loi%20relative%20%C3%A0%20la%20perception%20et%20aux%20garanties%20des%20imp%C3%B4ts%20des%20personnes%20physiques%E2%80%A6%20%28LPGIP%29.md) | Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales | LPGIP | 2009-01-01 | 2013-01-01 |
 | [D 3 18.01](D%203%2018.01%20R%C3%A8glement%20relatif%20%C3%A0%20la%20perception%20et%20aux%20garanties%20des%20imp%C3%B4ts%20des%20personnes%20physiques%E2%80%A6%20%28RPGIP%29.md) | Règlement relatif à la perception et aux garanties des impôts des personnes physiques et des personnes morales | RPGIP | 2009-01-01 | 2009-01-01 |
 | [D 3 18.03](D%203%2018.03%20R%C3%A8glement%20concernant%20la%20remise%20en%20mati%C3%A8re%20d%27imp%C3%B4ts%20directs%20%28RRID%29.md) | Règlement concernant la remise en matière d'impôts directs | RRID | 2009-01-01 | 2011-01-01 |
