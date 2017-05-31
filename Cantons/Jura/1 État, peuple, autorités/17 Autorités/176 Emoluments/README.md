@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -21,8 +21,6 @@
 | [176.210.7](176.210.7%20Arr%C3%AAt%C3%A9%20concernant%20l%27indexation%20des%20%C3%A9moluments%20de%20l%27administration%20cantonale.md) | Arrêté concernant l'indexation des émoluments de l'administration cantonale |  | 2012-01-01 | 2012-01-01 |
 | [176.210.8](176.210.8%20Arr%C3%AAt%C3%A9%20concernant%20l%27indexation%20des%20%C3%A9moluments%20de%20l%27administration%20cantonale.md) | Arrêté concernant l'indexation des émoluments de l'administration cantonale |  | 2013-01-01 | 2013-01-01 |
 | [176.210.9](176.210.9%20Arr%C3%AAt%C3%A9%20concernant%20l%27indexation%20des%20%C3%A9moluments%20de%20l%27administration%20cantonale.md) | Arrêté concernant l'indexation des émoluments de l'administration cantonale |  | 2014-01-01 | 2014-01-01 |
-| [176.214](176.214%20Directives%20fixant%20les%20%C3%A9moluments%20%C3%A0%20percevoir%20en%20vertu%20de%20la%20modification%20du%20Code%20civil%20suisse.md) | Directives fixant les émoluments à percevoir en vertu de la modification du 5 octobre 1984 du Code civil suisse |  | 1988-01-01 | 1988-01-01 |
-| [176.215](176.215%20R%C3%A8glement%20concernant%20les%20%C3%A9moluments%20de%20naturalisation%20pour%20%C3%A9trangers.md) | Règlement concernant les émoluments de naturalisation pour étrangers |  | 1989-10-01 | 1989-10-01 |
 | [176.331](176.331%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20du%20registre%20foncier.md) | Décret fixant les émoluments du registre foncier |  | 2005-07-01 | 2017-01-01 |
 | [176.412](176.412%20D%C3%A9cret%20fixant%20les%20%C3%A9moluments%20communaux%20en%20mati%C3%A8re%20de%20contr%C3%B4le%20des%20habitants.md) | Décret fixant les émoluments communaux en matière de contrôle des habitants |  | 1979-01-01 | 2009-09-01 |
 | [176.421](176.421%20D%C3%A9cret%20concernant%20les%20%C3%A9moluments%20de%20l%27autorit%C3%A9%20de%20protection%20de%20l%27enfant%20et%20de%20l%27adulte.md) | Décret concernant les émoluments de l'autorité de protection de l'enfant et de l'adulte |  | 1979-01-01 | 2013-01-01 |
