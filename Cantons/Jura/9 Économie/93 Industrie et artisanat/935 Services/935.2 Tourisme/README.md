@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,5 +17,4 @@
 | [935.211.6](935.211.6%20Ordonnance%20sur%20la%20taxe%20de%20s%C3%A9jour.md) | Ordonnance sur la taxe de séjour |  | 1991-05-01 | 1991-05-01 |
 | [935.211.61](935.211.61%20Arr%C3%AAt%C3%A9%20fixant%20la%20taxe%20de%20s%C3%A9jour.md) | Arrêté fixant la taxe de séjour |  | 1991-01-01 | 1991-01-01 |
 | [935.211.62](935.211.62%20Arr%C3%AAt%C3%A9%20fixant%20la%20r%C3%A9partition%20du%20produit%20de%20la%20taxe%20de%20s%C3%A9jour.md) | Arrêté fixant la répartition du produit de la taxe de séjour |  | 1992-08-25 | 1992-08-25 |
-| [935.221](935.221%20Ordonnance%20concernant%20l%E2%80%99enseignement%20du%20ski%20dans%20le%20canton%20du%20Jura.md) | Ordonnance concernant l’enseignement du ski dans le canton du Jura |  | 1979-01-01 | 2012-07-01 |
 | [935.253](935.253%20Ordonnance%20concernant%20l%E2%80%99exploitation%20industrielle%20des%20beaut%C3%A9s%20de%20la%20nature.md) | Ordonnance concernant l’exploitation industrielle des beautés de la nature |  | 1979-01-01 | 1979-01-01 |
