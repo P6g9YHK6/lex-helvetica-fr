@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [531.215.25](531.215.25%20Ordonnance%20sur%20le%20stockage%20obligatoire%20d%27engrais.md) | Ordonnance du 4 avril 2007 sur le stockage obligatoire d'engrais |  | 2007-07-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [531.215.25](531.215.25%20Ordonnance%20sur%20le%20stockage%20obligatoire%20d%27engrais.md) | Ordonnance du 10 mai 2017 sur le stockage obligatoire d'engrais |  | 2017-06-01 | 2017-06-01 ([RO 2017 3169](https://fedlex.data.admin.ch/eli/oc/2017/311)) |
