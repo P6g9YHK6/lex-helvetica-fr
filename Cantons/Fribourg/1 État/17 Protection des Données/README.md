@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [17.3](17.3%20Loi%20sur%20la%20vid%C3%A9osurveillance%20%28LVid%29.md) | Loi sur la vidéosurveillance | LVid | 2012-01-01 | 2012-01-01 ([FR 2010_149](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1147/pdf_file)) |
 | [17.31](17.31%20Ordonnance%20sur%20la%20vid%C3%A9osurveillance%20%28OVid%29.md) | Ordonnance sur la vidéosurveillance | OVid | 2012-01-01 | 2012-01-01 ([FR 2011_072](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3155/pdf_file)) |
 | [17.4](17.4%20Loi%20sur%20le%20guichet%20de%20cyberadministration%20de%20l%27Etat%20%28LGCyb%29.md) | Loi sur le guichet de cyberadministration de l'Etat | LGCyb | 2017-01-01 | 2017-01-01 |
+| [17.41](17.41%20Ordonnance%20sur%20le%20guichet%20de%20cyberadministration%20de%20l%27Etat%20%28OGCyb%29.md) | Ordonnance sur le guichet de cyberadministration de l'Etat | OGCyb | 2017-06-01 | 2017-06-01 |
 | [17.5](17.5%20Loi%20sur%20l%27information%20et%20l%27acc%C3%A8s%20aux%20documents%20%28LInf%29.md) | Loi sur l'information et l'accès aux documents | LInf | 2011-01-01 | 2017-01-01 ([FR 2016_125](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4713/pdf_file)) |
 | [17.53](17.53%20R%C3%A8glement%20sur%20l%E2%80%99information%20du%20public%20en%20mati%C3%A8re%20judiciaire%20%28RTCInf%29.md) | Règlement sur l’information du public en matière judiciaire | RTCInf | 2001-07-01 | 2014-01-01 ([FR 2012_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3503/pdf_file)) |
 | [17.54](17.54%20Ordonnance%20sur%20l%E2%80%99acc%C3%A8s%20aux%20documents%20%28OAD%29.md) | Ordonnance sur l’accès aux documents | OAD | 2011-01-01 | 2011-01-01 ([FR 2010_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1137/pdf_file)) |
