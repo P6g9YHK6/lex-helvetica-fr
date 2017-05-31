@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [747.30](747.30%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20navigation%20maritime%20sous%20pavillon%20suisse%20%28LNM%29.md) | Loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse | LNM | 1957-01-01 | 2017-01-01 ([RO 2015 3679](https://fedlex.data.admin.ch/eli/oc/2015/613)) |
+| [747.30](747.30%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20navigation%20maritime%20sous%20pavillon%20suisse%20%28LNM%29.md) | Loi fédérale du 23 septembre 1953 sur la navigation maritime sous pavillon suisse | LNM | 1957-01-01 | 2017-06-01 ([RO 2017 3097](https://fedlex.data.admin.ch/eli/oc/2017/308)) |
 | [747.301](747.301%20Ordonnance%20sur%20la%20navigation%20maritime.md) | Ordonnance du 20 novembre 1956 sur la navigation maritime |  | 1957-01-01 | 2013-08-20 ([RO 2013 813](https://fedlex.data.admin.ch/eli/oc/2013/167)) |
 | [747.312.4](747.312.4%20Ordonnance%20sur%20les%20%C3%A9moluments%20dans%20la%20navigation%20maritime.md) | Ordonnance du 14 décembre 2007 sur les émoluments dans la navigation maritime |  | 2008-02-01 | 2009-07-01 ([RO 2009 2567](https://fedlex.data.admin.ch/eli/oc/2009/335)) |
 | [747.321.7](747.321.7%20Ordonnance%20sur%20les%20yachts%20suisses%20naviguant%20en%20mer%20%28Ordonnance%20sur%20les%20yachts%29.md) | Ordonnance du 15 mars 1971 sur les yachts suisses naviguant en mer (Ordonnance sur les yachts) |  | 1971-04-01 | 2009-07-01 ([RO 1972 904](https://fedlex.data.admin.ch/eli/oc/1972/_904_)) |
