@@ -4,7 +4,7 @@ nr: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 short: "LNat"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2015-03-21"
+version_date: "2017-06-01"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
@@ -124,7 +124,7 @@ L'étranger âgé de moins de 25 ans doit obtenir, sous forme de préavis, le co
 
 ##### Art. 18 Décision du Conseil d’Etat <a id="art-18"></a>
 
-1 Dans tous les cas, le Conseil d'Etat examine le préavis du conseil administratif ou du maire, ou la délibération du conseil municipal. Il statue par arrêté; sa décision, communiquée également à la commune concernée, est motivée en cas de refus.(8) 2 Il peut suspendre sa décision si l’étranger entend présenter une nouvelle requête conformément à l’article 17 de la présente loi. 3 S’il admet la demande d’un étranger, âgé de moins de 25 ans, qui satisfait aux conditions légales, sa décision est définitive. 4 S’il admet la demande d’un étranger, âgé de plus de 25 ans, sa décision est définitive et il fixe la taxe d’admission prévue à l’article 22 de la présente loi.
+1 Dans tous les cas, le Conseil d'Etat examine le préavis du conseil administratif ou du maire, ou la délibération du conseil municipal. Il statue par arrêté; sa décision, communiquée également à la commune concernée, est motivée en cas de refus.(8) 2 (12) 3 S’il admet la demande d’un étranger, âgé de moins de 25 ans, qui satisfait aux conditions légales, sa décision est définitive. 4 S’il admet la demande d’un étranger, âgé de plus de 25 ans, sa décision est définitive. (12)
 
 ##### Art. 19(8) Recours de la commune <a id="art-19"></a>
 
@@ -132,9 +132,9 @@ La commune dont le préavis n'a pas été suivi par le Conseil d'Etat peut recou
 
 ##### [Art. 20, 21](8) <a id="art-20"></a> <a id="art-21"></a>
 
-###### Art. 22(6) Taxes <a id="art-22"></a>
+###### Art. 22(12) Emoluments de naturalisation ordinaire <a id="art-22"></a>
 
-1 L’étranger doit verser une taxe destinée à couvrir les frais de procédure, dont le montant est fixé dans le règlement d’application de la présente loi. 2 Cette taxe est exigible au moment de l’introduction de la demande et reste acquise à l’Etat, quelle que soit la décision prise au sujet de la requête. 3 Le règlement d’application fixe le tarif des taxes en tenant compte de l’âge et de la situation financière du requérant. Le montant maximum exigé ne peut dépasser de plus de quatre fois le montant de la taxe ordinaire.
+1 L’étranger doit verser un émolument de naturalisation ordinaire destiné à couvrir les frais de procédure, dont le montant est fixé dans le règlement d’application de la présente loi. 2 Cet émolument est exigible au moment de l’introduction de la demande et reste acquis à l’Etat quelle que soit la décision prise au sujet de la requête. 3 Le règlement d’application de la présente loi fixe, conformément au principe de la couverture des frais générés par les différents types de procédure, un émolument pour les candidats de moins de 25 ans (procédure allégée), un émolument pour les candidats de plus de 25 ans (procédure individuelle) et un émolument pour les couples (procédure pour couple), ainsi qu’un émolument par enfant compris dans les différents types de procédure.
 
 ###### Art. 23(1) <a id="art-23"></a>
 
@@ -165,7 +165,7 @@ La réintégration dans la nationalité genevoise est accordée gratuitement en 
 
 ##### Art. 29 Effets de la réintégration <a id="art-29"></a>
 
-1 La réintégration dans la nationalité genevoise d’un Confédéré s’étend à ses enfants mineurs suisses s’ils sont soumis à son autorité parentale. Etranger 2 La réintégration dans la nationalité genevoise d’un étranger s’étend aux membres de sa famille compris dans l’acte de réintégration établi par l’autorité fédérale. 3 L’acquisition de la nationalité genevoise prend effet :
+Confédéré 1 La réintégration dans la nationalité genevoise d’un Confédéré s’étend à ses enfants mineurs suisses s’ils sont soumis à son autorité parentale. 2 La réintégration dans la nationalité genevoise d’un étranger s’étend aux membres de sa famille compris dans l’acte de réintégration établi par l’autorité fédérale. 3 L’acquisition de la nationalité genevoise prend effet :
 
 - a) à la date de l’arrêté du Conseil d’Etat pour les Confédérés réintégrés dans la nationalité genevoise;
 - b) à la date de la décision d’admission de l’autorité fédérale pour les étrangers réintégrés selon la loi fédérale;
@@ -377,3 +377,4 @@ a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
 |---|---|---|
 | 10. n.t. : rectification selon 7C/1, B 2 05 (45, 52) | 15.05.2014 | 15.05.2014 |
 | 11. n.t. : 12/f | 23.01.2015 | 21.03.2015 |
+| 12. n.t. : 18/4, 22; a. : 18/2 | 27.01.2017 | 01.06.2017 |
