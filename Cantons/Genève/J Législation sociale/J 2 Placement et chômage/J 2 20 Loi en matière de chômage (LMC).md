@@ -4,7 +4,7 @@ nr: "J 2 20"
 title: "Loi en matière de chômage"
 short: "LMC"
 link: "https://www.lexfind.ch/fe/de/tol/31187"
-version_date: "2015-12-19"
+version_date: "2017-06-03"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -384,7 +384,7 @@ La charge financière des stages de requalification cantonaux est assumée par l
 
 ### Art. 48B(12) Restitution de prestations <a id="art-48b"></a>
 
-1 En cas de violation de la présente loi, de son règlement d’exécution ou des obligations contractuelles mises à charge du bénéficiaire de la mesure, de l’entité utilisatrice ou de l'employeur, l’autorité compétente peut révoquer sa décision d’octroi et exiger la restitution des prestations touchées indûment. 2 L’autorité compétente peut renoncer à exiger la restitution sur demande de l’intéressé, lorsque celui-ci est de bonne foi et que la restitution le mettrait dans une situation financière difficile. 3 Le droit de demander la restitution s'éteint 1 an après le moment ou l'autorité compétente a eu connaissance du fait, mais au plus tard 5 ans après le versement de la prestation.
+1 En cas de violation de la présente loi, de son règlement d’exécution ou des obligations contractuelles mises à charge du bénéficiaire de la mesure, de l’entité utilisatrice ou de l'employeur, l’autorité compétente peut révoquer sa décision d’octroi et exiger la restitution des prestations touchées indûment. 2 L’autorité compétente peut renoncer à exiger la restitution sur demande de l’intéressé, lorsque celui-ci est de bonne foi et que la restitution le mettrait dans une situation financière difficile. 3 Le droit de demander la restitution s'éteint 1 an après le moment où l'autorité compétente a eu connaissance du fait, mais au plus tard 5 ans après le versement de la prestation.
 
 ### Titre V(8) Opposition et recours
 
@@ -405,6 +405,10 @@ Les décisions entrées en force sont assimilées à des jugements exécutoires 
 ### Art. 52(3) Caisse publique <a id="art-52"></a>
 
 La caisse publique au sens de l’article 77 de la loi fédérale est la caisse cantonale genevoise de chômage.
+
+### Art. 52A(21) Marchés publics <a id="art-52a"></a>
+
+1 Dans les procédures de passation des marchés publics non soumis aux traités internationaux, l’autorité adjudicatrice peut tenir compte, dans les critères d’adjudication, du soutien des soumissionnaires en faveur de l’emploi et de sa stabilité, notamment par un engagement à annoncer les postes vacants à un office régional de placement. 2 Le Conseil d’Etat fixe les modalités d’exécution en la matière, dans les dispositions réglementaires sur la passation des marchés publics.
 
 ### Art. 53(3) Consultation des partenaires sociaux <a id="art-53"></a>
 
@@ -485,3 +489,5 @@ Modifications :
 19\. n. : 55A/6 18.09.2015 19.12.2015 n.t. : 7/d, chap. VA du titre III, 45D/1, 45D/2, 45F/1, 45F/2, 45G (note), 45G/1, 45H/1, 45H/5
 
 20\. a. : 45H/2 15.10.2015 19.12.2015
+
+21\. n. : 52A 07.04.2017 03.06.2017
