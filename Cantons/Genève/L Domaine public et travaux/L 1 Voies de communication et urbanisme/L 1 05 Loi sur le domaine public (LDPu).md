@@ -4,15 +4,15 @@ nr: "L 1 05"
 title: "Loi sur le domaine public"
 short: "LDPu"
 link: "https://www.lexfind.ch/fe/de/tol/30891"
-version_date: "2013-01-01"
+version_date: "2017-06-03"
 type: "Loi"
 in_force_since: "2003-01-11"
 source_format: "pdf"
 ---
 
-# Loi sur le domaine public (LDPu)
+# Texte en vigueur
 
-Tableau historique
+## Loi sur le domaine public (LDPu) 
 
 du 24 juin 1961
 
@@ -22,13 +22,14 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Chapitre I Généralités
 
-### Art. 1(2) Domaine public <a id="art-1"></a>
+### Art. 1<sup>(2)</sup> Domaine public <a id="art-1"></a>
 
 Constituent le domaine public :
 
-- a) les voies publiques cantonales et communales dès leur affectation par l’autorité compétente à l’usage commun et dont le régime est fixé par la loi sur les routes, du 28 avril 1967;
-- b) le lac et les cours d’eau, dont le régime est fixé par la loi sur les eaux, du 5 juillet 1961;
-- c) les biens qui sont déclarés du domaine public en vertu d’autres lois.
+- a)  les voies publiques cantonales et communales dès leur affectation par l’autorité compétente à l’usage commun et dont le régime est fixé par la loi sur les routes, du 28 avril 1967;
+- b)  le lac et les cours d’eau, dont le régime est fixé par la loi sur les eaux, du 5 juillet 1961;
+- c)  les ressources du sous-sol, dont le régime est fixé par la loi sur les ressources du sous-sol, du 7 avril 2017;[^m11]
+- d)  les biens qui sont déclarés du domaine public en vertu d’autres lois.[^m11]
 
 ### Art. 2 Surveillance générale <a id="art-2"></a>
 
@@ -40,7 +41,9 @@ Le domaine public ne se prescrit pas.
 
 ### Art. 4 Droits réels privés <a id="art-4"></a>
 
-1 Aucun droit réel ne peut être constitué sur le domaine public sans l’accord du Grand Conseil. 2 Demeurent réservés les droits valablement constitués antérieurement à l’entrée en vigueur de la présente loi.
+<sup>1</sup> Aucun droit réel ne peut être constitué sur le domaine public sans l’accord du Grand Conseil.
+
+<sup>2</sup> Demeurent réservés les droits valablement constitués antérieurement à l’entrée en vigueur de la présente loi.
 
 ## Chapitre II Limites
 
@@ -52,7 +55,7 @@ Les voies publiques sont délimitées par les plans cadastraux et par abornement
 
 Le lac est délimité par le niveau des hautes eaux moyennes.
 
-### Art. 7(6) Cours d’eau <a id="art-7"></a>
+### Art. 7[^m6] Cours d’eau <a id="art-7"></a>
 
 Sauf si la limite est fixée par abornement, les cours d’eau sont délimités par le niveau des hautes eaux moyennes; la limite de la végétation permanente est présumée déterminer ce niveau.
 
@@ -68,17 +71,23 @@ L’état de fait prime les indications cadastrales pour délimiter le lac et le
 
 ### Art. 10 Incorporation au domaine public <a id="art-10"></a>
 
-1 Les biens-fonds acquis par les pouvoirs publics pour être affectés à l’usage commun sont incorporés au domaine public à la requête de l’Etat ou de la commune intéressée. 2 Les actes de mutation y relatifs sont inscrits par le conservateur du registre foncier au recueil des titres, en conformité des articles 948, alinéa 3, et 972, alinéa 3, du code civil et des articles 205, alinéa 3, lettre b, et 155 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(10)
+silgeneve, 1
 
-### Art. 11(3) Désaffectation <a id="art-11"></a>
+<sup>1</sup> Les biens-fonds acquis par les pouvoirs publics pour être affectés à l’usage commun sont incorporés au domaine public à la requête de l’Etat ou de la commune intéressée.
 
-1 Un bien-fonds ne peut, en principe, être distrait du domaine public que par le Grand Conseil. 2 Le Conseil d’Etat est cependant compétent lorsque la désaffectation :
+<sup>2</sup> Les actes de mutation y relatifs sont inscrits par le conservateur du registre foncier au recueil des titres, en conformité des articles 948, alinéa 3, et 972, alinéa 3, du code civil et des articles 205, alinéa 3, lettre b, et 155 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.[^m10]
 
-- a) résulte d’un plan d’affectation du sol entré en force, ou
-- b) provient d’échange de terrain entre collectivités publiques ou entre les domaines public et privé desdites collectivités, ou
-- c) porte sur des surfaces de peu d’importance, mais au maximum de 1 000 m 2.
+### Art. 11[^m3] Désaffectation <a id="art-11"></a>
 
-3 Les changements d’assiette de chemins ou de routes ne sont pas considérés comme des désaffectations.
+<sup>1</sup> Un bien-fonds ne peut, en principe, être distrait du domaine public que par le Grand Conseil.
+
+<sup>2</sup> Le Conseil d’Etat est cependant compétent lorsque la désaffectation :
+
+- a)  résulte d’un plan d’affectation du sol entré en force, ou
+- b)  provient d’échange de terrain entre collectivités publiques ou entre les domaines public et privé desdites collectivités, ou
+- c)  porte sur des surfaces de peu d’importance, mais au maximum de 1 000 m<sup>2</sup>.
+
+<sup>3</sup> Les changements d’assiette de chemins ou de routes ne sont pas considérés comme des désaffectations.
 
 ## Chapitre IV Utilisation
 
@@ -86,11 +95,13 @@ L’état de fait prime les indications cadastrales pour délimiter le lac et le
 
 Chacun peut, dans les limites des lois et des règlements, utiliser le domaine public conformément à sa destination et dans le respect des droits d’autrui.
 
-### Art. 13(2) Utilisation excédant l’usage commun <a id="art-13"></a>
+### Art. 13<sup>(2)</sup> Utilisation excédant l’usage commun <a id="art-13"></a>
 
-1 L'établissement de constructions ou d'installations permanentes ou non permanentes sur le domaine public, son utilisation à des fins industrielles ou commerciales ou toute autre occupation de celui-ci excédant l'usage commun sont subordonnés à une permission.(8) 2 Ils sont subordonnés à une concession s’ils sont assortis de dispositions contractuelles.
+<sup>1</sup> L'établissement de constructions ou d'installations permanentes ou non permanentes sur le domaine public, son utilisation à des fins industrielles ou commerciales ou toute autre occupation de celui-ci excédant l'usage commun sont subordonnés à une permission.[^m8]
 
-### Art. 14(2) <a id="art-14"></a>
+<sup>2</sup> Ils sont subordonnés à une concession s’ils sont assortis de dispositions contractuelles.
+
+### Art. 14<sup>(2)</sup> <a id="art-14"></a>
 
 ### Art. 15 Permissions <a id="art-15"></a>
 
@@ -98,33 +109,45 @@ Les permissions sont accordées par l’autorité cantonale ou communale qui adm
 
 ### Art. 16 Concessions <a id="art-16"></a>
 
-1 Les concessions sont octroyées par le Conseil d’Etat ou, si leur durée est supérieure à 25 ans, par le Grand Conseil. 2 En matière de procédés de réclame, les concessions sont octroyées par les communes. (4)
+<sup>1</sup> Les concessions sont octroyées par le Conseil d’Etat ou, si leur durée est supérieure à 25 ans, par le Grand Conseil.
 
-### Art. 17(2) Conditions <a id="art-17"></a>
+<sup>2</sup> En matière de procédés de réclame, les concessions sont octroyées par les communes.[^m4]
+
+### Art. 17<sup>(2)</sup> Conditions <a id="art-17"></a>
 
 L’autorité qui accorde une permission ou qui octroie une concession en fixe les conditions.
 
 ### Art. 18 Transfert <a id="art-18"></a>
 
-1 Les permissions ne sont transmissibles qu’avec le consentement de l’autorité qui les a accordées. (2) 2 Les concessions ne sont transmissibles qu’avec le consentement de l’autorité qui les a octroyées ou conformément à leurs dispositions contractuelles.
+<sup>1</sup> Les permissions ne sont transmissibles qu’avec le consentement de l’autorité qui les a accordées.<sup>(2)</sup>
+
+<sup>2</sup> Les concessions ne sont transmissibles qu’avec le consentement de l’autorité qui les a octroyées ou conformément à leurs dispositions contractuelles.
 
 ### Art. 19 Retrait et révocation <a id="art-19"></a>
 
-1 Les permissions sont délivrées à titre précaire. (2) 2 Elles peuvent être retirées sans indemnité pour de justes motifs, notamment si l’intérêt général l’exige. 3 Elles sont révocables sans indemnité si le bénéficiaire ne se conforme pas aux dispositions légales ou aux conditions fixées.
+<sup>1</sup> Les permissions sont délivrées à titre précaire.<sup>(2)</sup>
 
-### Art. 20(2) Refus <a id="art-20"></a>
+<sup>2</sup> Elles peuvent être retirées sans indemnité pour de justes motifs, notamment si l’intérêt général l’exige.
+
+<sup>3</sup> Elles sont révocables sans indemnité si le bénéficiaire ne se conforme pas aux dispositions légales ou aux conditions fixées.
+
+### Art. 20<sup>(2)</sup> Refus <a id="art-20"></a>
 
 Une nouvelle permission ou concession peut être refusée à tout requérant qui ne s’est pas conformé aux prescriptions légales ou techniques régissant les permissions ou concessions qui lui avaient été accordées ou octroyées antérieurement.
 
 ### Art. 21 Expropriation et révocation <a id="art-21"></a>
 
-1 Sous réserve des conditions auxquelles elles sont soumises, les concessions ne peuvent être retirées ou restreintes avant leur expiration que par voie d’expropriation. 2 Elles sont toutefois révocables par l’autorité qui les a octroyées si le bénéficiaire ne se conforme pas aux dispositions légales ou aux conditions fixées.
+<sup>1</sup> Sous réserve des conditions auxquelles elles sont soumises, les concessions ne peuvent être retirées ou restreintes avant leur expiration que par voie d’expropriation.
+
+silgeneve, 2
+
+<sup>2</sup> Elles sont toutefois révocables par l’autorité qui les a octroyées si le bénéficiaire ne se conforme pas aux dispositions légales ou aux conditions fixées.
 
 ### Art. 22 Enquête publique <a id="art-22"></a>
 
 Les demandes de concession de la compétence du Grand Conseil sont soumises à une enquête publique d’une durée de 30 jours.
 
-### Art. 23(2) Droits réservés <a id="art-23"></a>
+### Art. 23<sup>(2)</sup> Droits réservés <a id="art-23"></a>
 
 Les permissions et les concessions ne sont accordées ou octroyées que sous réserve des droits privés des tiers et aux risques et périls des bénéficiaires.
 
@@ -132,17 +155,29 @@ Les permissions et les concessions ne sont accordées ou octroyées que sous ré
 
 ### Art. 24 Règlement <a id="art-24"></a>
 
-1 Le Conseil d’Etat peut fixer par voie de règlement les modalités d’exécution de la présente loi. 2 Il peut également réglementer l’usage commun du domaine public.
+<sup>1</sup> Le Conseil d’Etat peut fixer par voie de règlement les modalités d’exécution de la présente loi.
+
+<sup>2</sup> Il peut également réglementer l’usage commun du domaine public.
 
 ### Art. 25 Lois particulières <a id="art-25"></a>
 
 Demeurent réservées les dispositions particulières des lois et règlements fédéraux et cantonaux.
 
-### Art. 26(6) Emoluments, taxes et redevances <a id="art-26"></a>
+### Art. 26[^m6] Emoluments, taxes et redevances <a id="art-26"></a>
 
-1 Les permissions, concessions ou autorisations sont soumises au paiement des émoluments, redevances et taxes fixés par les législations spéciales. (8) 2 (8) 3 (8) 4 Les règlements d’application fixent le détail des taxes et redevances dans le cadre des montants prévus ci-dessus. 5 Le produit des émoluments, des taxes et redevances provenant des autorisations, concessions et permissions appartient aux communes, s’il s’agit du domaine public communal et à l’Etat dans tous les autres cas. 6 Le requérant et le propriétaire de l’ouvrage empiétant sur le domaine public ou l’utilisateur de ce dernier sont responsables solidairement du paiement des émoluments, taxes et redevances.
+<sup>1</sup> Les permissions, concessions ou autorisations sont soumises au paiement des émoluments, redevances et taxes fixés par les législations spéciales.[^m8]
 
-### Art. 27(2) Dispositions transitoires <a id="art-27"></a>
+<sup>2</sup> [^m8]
+
+<sup>3</sup> [^m8]
+
+<sup>4</sup> Les règlements d’application fixent le détail des taxes et redevances dans le cadre des montants prévus ci-dessus.
+
+<sup>5</sup> Le produit des émoluments, des taxes et redevances provenant des autorisations, concessions et permissions appartient aux communes, s’il s’agit du domaine public communal et à l’Etat dans tous les autres cas.
+
+<sup>6</sup> Le requérant et le propriétaire de l’ouvrage empiétant sur le domaine public ou l’utilisateur de ce dernier sont responsables solidairement du paiement des émoluments, taxes et redevances.
+
+### Art. 27<sup>(2)</sup> Dispositions transitoires <a id="art-27"></a>
 
 En dérogation à l’article 18, les permissions ou concessions accordées ou octroyées antérieurement à la présente loi ne sont transmissibles qu’avec l’autorisation de l’autorité compétente en vertu de ladite loi, sous réserve des dispositions contractuelles en matière de concession.
 
@@ -150,26 +185,35 @@ En dérogation à l’article 18, les permissions ou concessions accordées ou o
 
 Les articles 120 à 128 (concessions à bien plaire) de la loi générale du 15 juin 1895 sur les routes, la voirie et les cours d’eau sont abrogés.
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+Date Entrée en RSG                             Intitulé d'adoption vigueur
 
-24.06.1961 04.08.1961
-
-### Lsur le domaine public
+| L 1 05         L sur le domaine public | 24.06.1961 | 04.08.1961 |
+|---|---|---|
 
 Modifications :
 
-| 1. n.t. : 10/2 | 07.05.1981 | 01.01.1982 |
+| 1.  n.t. : 10/2 | 07.05.1981 | 01.01.1982 |
 |---|---|---|
-| 2. n.t. : 1, 13, 17, 18/1, 19/1, 20, 23, 26-27; | 17.06.1988 | 13.08.1988 |
+| 17.06.1988 | 13.08.1988 |
 
-a. : 14
+- 2.  n.t. : 1, 13, 17, 18/1, 19/1, 20, 23, 26-27; a. : 14
 
-| 3. n.t. : 11 | 02.05.1997 | 28.06.1997 |
+| 3.  n.t. : 11 | 02.05.1997 | 28.06.1997 |
 |---|---|---|
-| 4. n. : 16/2 | 09.06.2000 | 20.10.2000 |
-| 5. a. : 15/2 | 06.04.2001 | 02.06.2001 |
-| 6. n.t. : 7, 26 | 15.11.2002 | 11.01.2003 |
-| 7. n.t. : 26/3 | 17.03.2006 | 16.05.2006 |
-| 8. n.t. : 13/1, 26/1; a. : 26/2, 26/3 | 19.09.2008 | 25.11.2008 |
-| 9. n.t. : 10/2 | 28.11.2010 | 01.01.2011 |
-| 10. n.t. : 10/2 | 11.10.2012 | 01.01.2013 |
+| 4.  n. : 16/2 | 09.06.2000 | 20.10.2000 |
+| 5.  a. : 15/2 | 06.04.2001 | 02.06.2001 |
+| 6.  n.t. : 7, 26 | 15.11.2002 | 11.01.2003 |
+| 7.  n.t. : 26/3 | 17.03.2006 | 16.05.2006 |
+| 8.  n.t. : 13/1, 26/1; a. : 26/2, 26/3 | 19.09.2008 | 25.11.2008 |
+| 9.  n.t. : 10/2 | 28.11.2010 | 01.01.2011 |
+| 10.  n.t. : 10/2 | 11.10.2012 | 01.01.2013 |
+| 11.  n. : (d. : 1/c >> 1/d) 1/c | 07.04.2017 | 03.06.2017 |
+
+silgeneve, 3
+
+[^m3]: 3. n.t. : 11 (02.05.1997, 28.06.1997)
+[^m4]: 4. n. : 16/2 (09.06.2000, 20.10.2000)
+[^m6]: 6. n.t. : 7, 26 (15.11.2002, 11.01.2003)
+[^m8]: 8. n.t. : 13/1, 26/1; a. : 26/2, 26/3 (19.09.2008, 25.11.2008)
+[^m10]: 10. n.t. : 10/2 (11.10.2012, 01.01.2013)
+[^m11]: 11. n. : (d. : 1/c >> 1/d) 1/c (07.04.2017, 03.06.2017)
