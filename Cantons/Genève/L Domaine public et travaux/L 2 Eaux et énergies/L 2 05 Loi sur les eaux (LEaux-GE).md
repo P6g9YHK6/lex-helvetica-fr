@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2017-05-17"
+version_date: "2017-06-03"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -62,7 +62,7 @@ Il est interdit de porter atteinte aux eaux publiques ou privées, notamment par
 
 ### Art. 7(21) Compétence <a id="art-7"></a>
 
-1 Le Conseil d'Etat désigne le département chargé de l'application de la présente loi (ci-après : département (33)). 2 En particulier, le département(33) exerce la surveillance en matière de protection et d'usage des eaux superficielles et souterraines, d'utilisation de l'eau comme force hydraulique, à des fins hydrothermiques, ou à usage industriel ou agricole, d'extraction de matériaux du lit des cours d'eau, de travaux touchant les cours d'eau, leurs rives, de surfaces inconstructibles ou de systèmes d'évacuation et de traitement des eaux usées et des eaux pluviales, même s'ils sont situés sur fonds privés. 3 Demeure réservée l'application de la loi fédérale sur la pêche, du 21 juin 1991, de la loi sur les constructions et les installations diverses, du 14 avril 1988, et de la loi sur le domaine public, du 24 juin 1961. 4 Le département(33) approuve les projets sauf si ceux-ci relèvent de la loi sur les constructions et les installations diverses, du 14 avril 1988, et publie les requêtes et les autorisations dans la Feuille d’avis officielle.
+1 Le Conseil d'Etat désigne le département chargé de l'application de la présente loi (ci-après : département (33)). 2 En particulier, le département(33) exerce la surveillance en matière de protection et d'usage des eaux superficielles et souterraines, d'utilisation de l'eau comme force hydraulique, à des fins hydrothermiques, ou à usage industriel ou agricole, d'extraction de matériaux du lit des cours d'eau, de travaux touchant les cours d'eau, leurs rives, de surfaces inconstructibles ou de systèmes d'évacuation et de traitement des eaux usées et des eaux pluviales, même s'ils sont situés sur fonds privés. 3 L’utilisation de l’eau souterraine à des fins de géothermie est régie par la loi sur les ressources du sous-sol, du 7 avril 2017. (38) 4 Demeure réservée l'application de la loi fédérale sur la pêche, du 21 juin 1991, de la loi sur les constructions et les installations diverses, du 14 avril 1988, et de la loi sur le domaine public, du 24 juin 1961.(38) 5 Le département(33) approuve les projets sauf si ceux-ci relèvent de la loi sur les constructions et les installations diverses, du 14 avril 1988, et publie les requêtes et les autorisations dans la Feuille d’avis officielle.(38)
 
 ### Art. 8(21) Principes de prévention et de causalité <a id="art-8"></a>
 
@@ -316,7 +316,7 @@ L’extraction de matériaux du lit des cours d’eau au moyen d’installations
 
 ### Art. 46(34) Principe <a id="art-46"></a>
 
-1 Le programme de renaturation tel que prévu à l’article 43 est à la charge de l’Etat. Il est financé conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013(38), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation. (35) 2 Le montant annuel alloué à cette fin est d’au moins 10 millions de francs.
+1 Le programme de renaturation tel que prévu à l’article 43 est à la charge de l’Etat. Il est financé conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013(39), selon une priorité définie par le Conseil d’Etat, et par un financement spécial dénommé fonds cantonal de renaturation. (35) 2 Le montant annuel alloué à cette fin est d’au moins 10 millions de francs.
 
 ### Art. 47(21) Fonds cantonal de renaturation <a id="art-47"></a>
 
@@ -920,4 +920,6 @@ Modifications :
 
 37\. n.t. : 63C/6 15.10.2015 19.12.2015
 
-38\. n.t. : rectification selon 7C/1, B 2 05 (46/1) 17.05.2017 17.05.2017
+38\. n. : (d. : 7/3-4 >> 7/4-5) 7/3 07.04.2017 03.06.2017
+
+39\. n.t. : rectification selon 7C/1, B 2 05 (46/1) 17.05.2017 17.05.2017
