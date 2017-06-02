@@ -4,7 +4,7 @@ nr: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 short: "LIPH"
 link: "https://www.lexfind.ch/fe/de/tol/31374"
-version_date: "2016-01-01"
+version_date: "2017-06-03"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -59,6 +59,10 @@ Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du
 ### Art. 7 Affectation et utilisation <a id="art-7"></a>
 
 1 Le département de l’emploi, des affaires sociales et de la santé (16) (ci-après : département) est chargé de la coordination de la mise en œuvre de ces mesures. 2 Le Conseil d'Etat fixe la procédure d'attribution.
+
+### Art. 7A(18) Marchés publics <a id="art-7a"></a>
+
+1 Dans les procédures de passation des marchés publics non soumis aux traités internationaux, l’autorité adjudicatrice peut, dans les critères d’adjudication, tenir compte de l’emploi de personnes handicapées pouvant exercer une activité lucrative. 2 Le Conseil d’Etat fixe les modalités d’exécution en la matière, dans les dispositions réglementaires sur la passation des marchés publics.
 
 ## Chapitre III Education et formation
 
@@ -523,3 +527,4 @@ n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1,
 | 15. n.t. : 20/2, 21/f | 04.10.2013 | 01.01.2014 |
 | 16. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 15.02.2014 | 15.02.2014 |
 | 17. n.t. : 8/2 | 17.09.2015 | 01.01.2016 |
+| 18. n. : 7A | 07.04.2017 | 03.06.2017 |
