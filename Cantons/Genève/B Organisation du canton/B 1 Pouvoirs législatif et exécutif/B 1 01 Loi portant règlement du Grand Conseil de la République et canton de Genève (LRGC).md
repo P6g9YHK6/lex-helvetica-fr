@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2017-05-13"
+version_date: "2017-06-03"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -983,9 +983,9 @@ La résolution est une déclaration qui n’entraîne aucun effet législatif.
 
 La proposition de résolution, signée, doit être remise au sautier qui l’enregistre, la numérote et la transmet au bureau.
 
-### Art. 152(47) Inscription à l’ordre du jour <a id="art-152"></a>
+### Art. 152(47) Dépôt de la proposition de résolution(124) <a id="art-152"></a>
 
-La proposition de résolution est inscrite à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
+1 La proposition de résolution est inscrite à l’ordre du jour de la première session qui suit le 16 e jour après sa réception. 2 La proposition de résolution est renvoyée en commission sans débat. (124) 3 Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle la proposition de résolution est renvoyée. (124) 4 Toutefois, un député peut proposer la discussion immédiate, couplée au traitement en urgence, de la proposition de résolution. Sa proposition est mise aux voix sans débat. (124) 5 S’il s’agit d’une proposition de résolution émanant d’une commission, les alinéas 2 à 4 ne sont pas applicables. (124)
 
 ### Art. 153 Retrait <a id="art-153"></a>
 
@@ -1516,7 +1516,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 - a) pour la prison, le directeur ou le membre du conseil de direction consigné;
 - b) pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;(71)
-- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91) 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (124) de la police ou, à défaut, le commissaire(124) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (124) de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
+- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91) 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (125) de la police ou, à défaut, le commissaire(125) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (125) de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
 
 ### Art. 228B(34) Experts <a id="art-228b"></a>
 
@@ -1611,7 +1611,7 @@ La loi portant règlement du Grand Conseil de la République et canton de Genèv
 
 ### Art. 234(79) Dispositions transitoires(104) <a id="art-234"></a>
 
-1 L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission après son entrée en vigueur. 2 Conformément à l’article 229, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012, l’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant le 1er juin 2013.(104) 3 En dérogation aux articles 30 et 186, alinéa 2, de la présente loi, l’élection du bureau, de la présidence du Grand Conseil et des présidences des commissions s’effectue en janvier 2015, en février 2016 et en mars 2017. La date du changement de la présidence de la commission des finances est réservée.(105) Modification du 29 janvier 2016 4 Dès l’entrée en vigueur de la modification du 29 janvier 2016, le bureau, après consultation des chefs de groupes, décide des commissions auxquelles les propositions de motions figurant dans la liste des objets non traités lors de la session précédente sont renvoyées.(115)
+1 L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission après son entrée en vigueur. 2 Conformément à l’article 229, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012, l’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant le 1er juin 2013.(104) 3 En dérogation aux articles 30 et 186, alinéa 2, de la présente loi, l’élection du bureau, de la présidence du Grand Conseil et des présidences des commissions s’effectue en janvier 2015, en février 2016 et en mars 2017. La date du changement de la présidence de la commission des finances est réservée.(105) Modification du 29 janvier 2016 4 Dès l’entrée en vigueur de la modification du 29 janvier 2016, le bureau, après consultation des chefs de groupes, décide des commissions auxquelles les propositions de motions figurant dans la liste des objets non traités lors de la session précédente sont renvoyées.(115) Modification du 7 avril 2017 5 Dès l’entrée en vigueur de la modification du 7 avril 2017, le bureau, après consultation des chefs de groupes, décide des commissions auxquelles les propositions de résolution figurant dans la liste des objets non traités lors de la session précédente sont renvoyées.(124)
 
 ## Date Entrée en RSG Intitulé d’adoption vigueur
 
@@ -1865,4 +1865,6 @@ Modifications :
 
 123\. n. : 45B/3; n.t. : 45 17.03.2017 13.05.2017
 
-124\. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8) 15.04.2017 15.04.2017
+124\. n. : 152/2, 152/3, 152/4, 152/5, 234/5; 07.04.2017 03.06.2017 n.t. : 152 (note)
+
+125\. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8) 15.04.2017 15.04.2017
