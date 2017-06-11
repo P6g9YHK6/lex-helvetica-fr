@@ -19,7 +19,7 @@
 | [131.218](131.218%20Constitution%20du%20canton%20de%20Zoug.md) | Constitution du canton de Zoug, du 31 janvier 1894 |  | 1894-07-28 | 2014-09-24 |
 | [131.219](131.219%20Constitution%20du%20canton%20de%20Fribourg.md) | Constitution du canton de Fribourg, du 16 mai 2004 |  | 2005-01-01 | 2010-06-08 ([fga/2005/51](https://fedlex.data.admin.ch/eli/fga/2005/51)) |
 | [131.221](131.221%20Constitution%20du%20canton%20de%20Soleure.md) | Constitution du canton de Soleure, du 8 juin 1986 |  | 1988-01-01 | 2016-03-03 |
-| [131.222.1](131.222.1%20Constitution%20du%20canton%20de%20B%C3%A2le-Ville.md) | Constitution du canton de Bâle-Ville, du 23 mars 2005 |  | 2006-07-13 | 2016-09-27 |
+| [131.222.1](131.222.1%20Constitution%20du%20canton%20de%20B%C3%A2le-Ville.md) | Constitution du canton de Bâle-Ville, du 23 mars 2005 |  | 2006-07-13 | 2017-06-12 |
 | [131.222.2](131.222.2%20Constitution%20du%20canton%20de%20B%C3%A2le-Campagne.md) | Constitution du canton de Bâle-Campagne, du 17 mai 1984 |  | 1987-01-01 | 2017-06-12 |
 | [131.223](131.223%20Constitution%20du%20canton%20de%20Schaffhouse.md) | Constitution du canton de Schaffhouse, du 17 juin 2002 |  | 2003-01-01 | 2011-03-02 |
 | [131.224.1](131.224.1%20Constitution%20du%20canton%20d%27Appenzell%20%28Rh.-Ext.%29.md) | Constitution du canton d'Appenzell (Rh.-Ext.), du 30 avril  1995 |  | 1996-05-01 | 2015-03-11 |
