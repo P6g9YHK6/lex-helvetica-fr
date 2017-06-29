@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -33,7 +33,6 @@
 | [J 1 50.36](J%201%2050.36%20Arr%C3%AAt%C3%A9%20%C3%A0%20fin%20d%E2%80%99extension%2C%20selon%20l%E2%80%99article%201a%20LECCT%2C%20du%20champ%20d%E2%80%99application%E2%80%A6%20%28ArCCT-M%C3%A9ca%29.md) | Arrêté à fin d’extension, selon l’article 1a LECCT, du champ d’application de la convention collective de travail de la mécatronique conclue à Genève le 30 juin 2013 | ArCCT-Méca | 2017-02-01 | 2017-02-01 |
 | [J 1 50.37](J%201%2050.37%20Convention%20collective%20de%20travail%20de%20la%20m%C3%A9catronique%20%28CCT-M%C3%A9ca%29.md) | Convention collective de travail de la mécatronique | CCT-Méca | 2017-04-01 | 2017-04-01 |
 | [J 1 50.40](J%201%2050.40%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%2C%20selon%20l%27article%201a%20LECCT%2C%20le%20champ%20d%27application%20de%20la%20convention%E2%80%A6%20%28ArCCT-CD%29.md) | Arrêté étendant, selon l'article 1a LECCT, le champ d'application de la convention collective de travail cadre du commerce de détail conclue à Genève le 1er juin 2014 | ArCCT-CD | 2005-08-01 | 2014-10-01 |
-| [J 1 50.41](J%201%2050.41%20Convention%20collective%20de%20travail%20cadre%20du%20commerce%20de%20d%C3%A9tail%20%28CCT-CD%29.md) | Convention collective de travail cadre du commerce de détail | CCT-CD | 2005-08-01 | 2014-06-01 |
 | [J 1 50.45](J%201%2050.45%20Arr%C3%AAt%C3%A9%20%C3%A0%20fin%20d%E2%80%99extension%20du%20champ%20d%E2%80%99application%20de%20la%20convention%20collective%20de%20travail%20pour%E2%80%A6%20%28ArCCT-IG%29.md) | Arrêté à fin d’extension du champ d’application de la convention collective de travail pour les travailleurs de l’industrie des garages conclue à Genève le 10 avril 2014 | ArCCT-IG | 2007-03-01 | 2015-06-01 |
 | [J 1 50.46](J%201%2050.46%20Convention%20collective%20de%20travail%20pour%20les%20travailleurs%20de%20l%E2%80%99industrie%20des%20garages%20du%20canton%E2%80%A6%20%28CCT-IG%29.md) | Convention collective de travail pour les travailleurs de l’industrie des garages du canton de Genève | CCT-IG | 2006-01-01 | 2015-06-01 |
 | [J 1 50.60](J%201%2050.60%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20selon%20l%E2%80%99article%201a%20LECCT%20le%20champ%20d%E2%80%99application%20de%20la%20convention%20collective%E2%80%A6%20%28ArCCT-PJ%29.md) | Arrêté étendant selon l’article 1a LECCT le champ d’application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève le 21 février 2007 | ArCCT-PJ | 2008-01-01 | 2016-01-01 |
