@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2016-11-19"
+version_date: "2017-07-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -38,7 +38,7 @@ Il est perçu, chaque année, dans le canton de Genève :
 
 ###### [Art. 2, 3, 4, 5, 6, 7, 8, 9](204) <a id="art-2"></a> <a id="art-3"></a> <a id="art-4"></a> <a id="art-5"></a> <a id="art-6"></a> <a id="art-7"></a> <a id="art-8"></a> <a id="art-9"></a>
 
-###### Art. 10(161) Imposition des époux <a id="art-10"></a>
+###### Art. 10(161) <a id="art-10"></a>
 
 1 (203) [2  à 7 ](210) 8 (211)
 
@@ -1845,9 +1845,9 @@ Les véhicules automobiles destinés au transport des personnes et comportant 10
 - a) jusqu’à 3 500 kg 77 F
 - b) plus de 3 500 kg 153 F(95)
 
-##### Art. 421(95) Taxis, ambulances <a id="art-421"></a>
+##### Art. 421(247) Ambulances <a id="art-421"></a>
 
-L’impôt sur les taxis et les ambulances est de 128 F.
+L'impôt sur les ambulances est de 128 F.
 
 ##### Art. 422(95) Remorques <a id="art-422"></a>
 
@@ -2119,7 +2119,7 @@ Modifications et commentaires :
 | (article de l’annexe 1958 correspondant à celui du ROLG 1958) |  |
 | 48. n. : (d. : 355/2 >> 355/3) 355/2, 372; | 15.11.1958 01.04.1959 |
 | n.t. : 111/1d |  |
-| Création du RSG |  |
+| Création du rs/GE |  |
 | 49. n. : 424; n.t. : 423/1 | 23.12.1958 01.01.1959 |
 | (articles de l’annexe 1958 correspondant à ceux du ROLG 1958) |  |
 | 50. n. : 21/16° | 18.02.1959 01.01.1959 |
@@ -2448,3 +2448,5 @@ a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e p
 245\. n. : 459/2; 15.10.2015 19.12.2015 n.t. : 303/2, 314/2, 314/3, 315/1, 318B; a. : 312, 313/3, 313/4, 314/4
 
 246\. n. : (d. : 295A/4 >> 295A/5) 295A/4 23.09.2016 19.11.2016
+
+247\. n.t. : 421 13.10.2016 01.07.2017
