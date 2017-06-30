@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -21,4 +21,5 @@
 | [172.441](172.441%20Loi%20instituant%20le%20Conseil%20scolaire.md) | Loi instituant le Conseil scolaire |  | 1983-01-01 | 2015-01-01 |
 | [172.481](172.481%20Loi%20instituant%20le%20Conseil%20de%20la%20sant%C3%A9%20publique.md) | Loi instituant le Conseil de la santé publique |  | 1995-01-01 | 2015-01-01 |
 | [172.51](172.51%20R%C3%A8glement%20de%20l%E2%80%99Assembl%C3%A9e%20interjurassienne.md) | Règlement de l’Assemblée interjurassienne |  | 1998-01-01 | 1998-01-01 |
+| [172.61](172.61%20Loi%20concernant%20la%20participation%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20une%20soci%C3%A9t%C3%A9%20anonyme%20active%20dans%E2%80%A6.md) | Loi concernant la participation de la République et Canton du Jura à une société anonyme active dans le domaine de l'informatique |  | 2017-07-01 | 2017-07-01 |
 | [172.91](172.91%20Arr%C3%AAt%C3%A9%20portant%20ratification%20de%20la%20Convention%20sur%20la%20Conf%C3%A9rence%20des%20gouvernements%20cantonaux.md) | Arrêté portant ratification de la Convention sur la Conférence des gouvernements cantonaux |  | 1993-10-19 | 1993-10-19 |
