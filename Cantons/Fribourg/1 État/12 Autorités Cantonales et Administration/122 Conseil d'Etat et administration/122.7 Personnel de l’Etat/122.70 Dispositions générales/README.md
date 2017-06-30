@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [122.70.17](122.70.17%20Ordonnance%20relative%20%C3%A0%20la%20surveillance%20de%20l%27utilisation%20d%27Internet%20par%20le%20personnel%20de%20l%27Etat.md) | Ordonnance relative à la surveillance de l'utilisation d'Internet par le personnel de l'Etat |  | 2002-10-01 | 2015-02-01 ([FR 2015_001](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4127/pdf_file)) |
 | [122.70.18](122.70.18%20Ordonnance%20relative%20%C3%A0%20la%20contribution%20de%20soutien%20en%20faveur%20des%20associations%20de%20personnel.md) | Ordonnance relative à la contribution de soutien en faveur des associations de personnel |  | 2007-01-01 | 2007-01-01 ([FR 2006_168](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2135/pdf_file)) |
 | [122.70.22](122.70.22%20R%C3%A8glement%20sur%20les%20voies%20de%20droit%20relatives%20aux%20qualifications%20p%C3%A9riodiques%20du%20personnel%20de%20l%27Etat.md) | Règlement sur les voies de droit relatives aux qualifications périodiques du personnel de l'Etat |  | 2003-01-01 | 2003-01-01 |
+| [122.70.31](122.70.31%20Ordonnance%20sur%20le%20travail%20mobile%20du%20personnel%20de%20l%27Etat.md) | Ordonnance sur le travail mobile du personnel de l'Etat |  | 2017-07-01 | 2017-07-01 ([FR 2017_008](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4819/pdf_file)) |
 | [122.70.43](122.70.43%20Ordonnance%20relative%20%C3%A0%20la%20r%C3%A9int%C3%A9gration%20de%20personnes%20atteintes%20dans%20leur%20sant%C3%A9%20%28ORPS%29.md) | Ordonnance relative à la réintégration de personnes atteintes dans leur santé | ORPS | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [122.70.51](122.70.51%20Directive%20concernant%20l%27Annuaire%20t%C3%A9l%C3%A9phonique%20des%20collaborateurs%20et%20collaboratrices%20de%20l%27Etat.md) | Directive concernant l'Annuaire téléphonique des collaborateurs et collaboratrices de l'Etat |  | 2016-11-01 | 2016-11-01 ([FR 2016_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4723/pdf_file)) |
 | [122.70.72](122.70.72%20Ordonnance%20relative%20%C3%A0%20l%27adoption%20de%20mesures%20favorisant%20la%20cr%C3%A9ation%20de%20places%20de%20stages%20dans%E2%80%A6.md) | Ordonnance relative à l'adoption de mesures favorisant la création de places de stages dans l'administration cantonale et l'intégration des jeunes demandeurs d'emploi dans le monde du travail |  | 2005-02-01 | 2009-09-01 ([FR 2009_094](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/591/pdf_file)) |
