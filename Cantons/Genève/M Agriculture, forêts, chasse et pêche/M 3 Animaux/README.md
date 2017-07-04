@@ -16,7 +16,7 @@
 | [M 3 25](M%203%2025%20Loi%20sur%20le%20fonds%20cantonal%20des%20%C3%A9pizooties%20%28LFCE%29.md) | Loi sur le fonds cantonal des épizooties | LFCE | 2002-11-16 | 2002-11-16 |
 | [M 3 25.03](M%203%2025.03%20R%C3%A8glement%20relatif%20au%20fonds%20cantonal%20des%20%C3%A9pizooties%20%28RFCE%29.md) | Règlement relatif au fonds cantonal des épizooties | RFCE | 2005-01-01 | 2016-05-17 |
 | [M 3 45](M%203%2045%20Loi%20sur%20les%20chiens%20%28LChiens%29.md) | Loi sur les chiens | LChiens | 2003-11-29 | 2017-05-20 |
-| [M 3 45.01](M%203%2045.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20chiens%20%28RChiens%29.md) | Règlement d'application de la loi sur les chiens | RChiens | 2004-12-14 | 2016-05-17 |
+| [M 3 45.01](M%203%2045.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20chiens%20%28RChiens%29.md) | Règlement d'application de la loi sur les chiens | RChiens | 2004-12-14 | 2017-07-05 |
 | [M 3 45.03](M%203%2045.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%27examen%20pour%20moniteur%20canin%20agr%C3%A9%C3%A9%20%28REMCA%29.md) | Règlement relatif à l'examen pour moniteur canin agréé | REMCA | 2012-04-25 | 2014-05-15 |
 | [M 3 50.02](M%203%2050.02%20R%C3%A8glement%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28RaLPA%29.md) | Règlement d'application de la loi fédérale sur la protection des animaux | RaLPA | 2002-10-17 | 2016-05-17 |
 | [M 3 50.07](M%203%2050.07%20R%C3%A8glement%20de%20la%20fourri%C3%A8re%20cantonale%20%28RFour%29.md) | Règlement de la fourrière cantonale | RFour | 1991-01-31 | 2012-12-12 |
