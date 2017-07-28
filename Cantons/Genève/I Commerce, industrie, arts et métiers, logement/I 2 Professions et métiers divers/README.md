@@ -30,5 +30,5 @@
 | [I 2 43.01](I%202%2043.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20pr%C3%AAteurs%20professionnels%2C%20les%20pr%C3%AAts%20d%27argent%20et%20l%27octroi%E2%80%A6%20%28RPr%C3%AAt%29.md) | Règlement d'exécution de la loi sur les prêteurs professionnels, les prêts d'argent et l'octroi de crédits | RPrêt | 2004-06-03 | 2017-01-01 |
 | [I 2 46](I%202%2046%20Loi%20sur%20les%20traducteurs-jur%C3%A9s%20%28LTJ%29.md) | Loi sur les traducteurs-jurés | LTJ | 2013-08-31 | 2013-08-31 |
 | [I 2 46.01](I%202%2046.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20traducteurs-jur%C3%A9s%20%28RTJ%29.md) | Règlement d’application de la loi sur les traducteurs-jurés | RTJ | 2013-08-31 | 2017-01-01 |
-| [I 2 49](I%202%2049%20Loi%20sur%20la%20prostitution%20%28LProst%29.md) | Loi sur la prostitution | LProst | 2010-05-01 | 2014-05-15 |
+| [I 2 49](I%202%2049%20Loi%20sur%20la%20prostitution%20%28LProst%29.md) | Loi sur la prostitution | LProst | 2010-05-01 | 2017-07-29 |
 | [I 2 49.01](I%202%2049.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20prostitution%20%28RProst%29.md) | Règlement d'exécution de la loi sur la prostitution | RProst | 2010-05-01 | 2017-04-15 |
