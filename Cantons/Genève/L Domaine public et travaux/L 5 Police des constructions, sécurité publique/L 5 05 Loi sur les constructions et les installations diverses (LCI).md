@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2017-04-15"
+version_date: "2017-07-29"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -41,7 +41,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - c) les antennes paraboliques dont le diamètre n'excède pas 90 cm pour les installations individuelles et 130 cm pour les installations collectives;
 - d) en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m2.(61)
 
-6 Dès que les conditions légales sont réunies, le département de l’aménagement, du logement et de l’énergie(58) (ciaprès : département) est tenu de délivrer l'autorisation de construire.(61) 7 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(61)
+6 Dès que les conditions légales sont réunies, le département de l’aménagement, du logement et de l’énergie(58) (ciaprès : département) est tenu de délivrer l'autorisation de construire.(61) 7 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(61) 8 La modification de destination de constructions ou installations à usage commercial, administratif, artisanal ou industriel en logements oblige uniquement à une déclaration auprès de l'autorité compétente.(66)
 
 #### Art. 2 Demande d’autorisation <a id="art-2"></a>
 
@@ -49,7 +49,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 #### Art. 3 Procédure d’autorisation <a id="art-3"></a>
 
-Publication 1 Toutes les demandes d’autorisation sont rendues publiques par une insertion dans la Feuille d’avis officielle. Il est fait mention, le cas échéant, des dérogations nécessaires. Observations 2 Pendant un délai de 30 jours à compter de la publication, chacun peut consulter les demandes d’autorisation et les plans au département et lui transmettre ses observations par une déclaration écrite. Préavis 3 Les demandes d’autorisation sont soumises, à titre consultatif, au préavis des communes, des départements et des organismes intéressés. L’autorité de décision n’est pas liée par ces préavis. Les communes et toutes les instances consultées formulent leur préavis dans un délai de 30 jours à compter de la date d’enregistrement de la demande. Passé ce délai, le département peut statuer, considérant que le défaut de réponse équivaut à une approbation sans réserve. 4 Lorsque le département refuse une autorisation, il se prononce néanmoins sur tous les éléments qui la concernent.(17) Autorisations 5 Les autorisations sont publiées dans la Feuille d’avis officielle. Il est fait mention, le cas échéant, des dérogations accordées. Les personnes qui ont fait des observations en sont informées par simple avis.(17) Etendue de l’autorisation 6 Restent réservées les dispositions légales et réglementaires édictées par la Confédération, le canton et les communes ainsi que les droits des tiers; aucune autorisation ne peut leur être opposée.(17) Procédure accélérée 7 Le département peut traiter par une procédure accélérée les demandes d’autorisation relatives à des travaux soumis à l’article 1 :
+Publication 1 Toutes les demandes d’autorisation sont rendues publiques par une insertion dans la Feuille d’avis officielle. Il est fait mention, le cas échéant, des dérogations nécessaires. Observations 2 Pendant un délai de 30 jours à compter de la publication, chacun peut consulter les demandes d’autorisation et les plans au département et lui transmettre ses observations par une déclaration écrite. Préavis 3 Les demandes d’autorisation sont soumises, à titre consultatif, au préavis des communes, des départements et des organismes intéressés. L’autorité de décision n’est pas liée par ces préavis. Les communes et toutes les instances consultées formulent leur préavis dans un délai de 30 jours à compter de la date d’enregistrement de la demande. Passé ce délai, le département peut statuer, considérant que le défaut de réponse équivaut à une approbation sans réserve. 4 Lorsque le département refuse une autorisation, il se prononce néanmoins sur tous les éléments qui la concernent.(17) 5 Les autorisations sont publiées dans la Feuille d’avis officielle. Il est fait mention, le cas échéant, des dérogations accordées. Les personnes qui ont fait des observations en sont informées par simple avis.(17) Etendue de l’autorisation 6 Restent réservées les dispositions légales et réglementaires édictées par la Confédération, le canton et les communes ainsi que les droits des tiers; aucune autorisation ne peut leur être opposée.(17) Procédure accélérée 7 Le département peut traiter par une procédure accélérée les demandes d’autorisation relatives à des travaux soumis à l’article 1 :
 
 - a) s’ils sont projetés en cinquième zone aux conditions prévues par le titre II, chapitre VI, de la présente loi et lorsqu’aucune dérogation n’est sollicitée;
 - b) s’ils portent sur la modification intérieure d’un bâtiment existant ou ne modifient pas l’aspect général de celui-ci;
@@ -68,7 +68,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 #### Art. 5 Demande préalable <a id="art-5"></a>
 
-Objet 1 La demande préalable tend à obtenir du département une réponse sur l’implantation, la destination, le gabarit, le volume et la dévestiture du projet présenté. Conversion 2 Le département peut traiter une demande définitive comme une demande préalable si la nature ou l’importance du projet justifient cette mesure. Le requérant en est avisé par écrit. Procédure ordinaire 3 L’article 2, alinéas 1, 2 et 3, l’article 3, alinéas 1 à 5, ainsi que l’article 4, alinéas 1, 2 et 3, sont applicables, par analogie, à la demande préalable.(7) Demandes de renseignement 4 Toutefois, si le département en est requis expressément, la demande préalable n’est pas publiée, à moins qu’elle ne vise à l’élaboration d’un projet de plan d’affectation du sol. Dans ce cas, elle fait l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que le projet peut être consulté pour information pendant un délai de 30 jours à compter de la publication, en précisant que cette dernière n’ouvre pas de voie d’oppositions. La réponse à une demande non publiée ainsi qu’à une demande portant sur un périmètre soumis ou destiné à l’adoption du plan d’affectation du sol intervient dans le délai fixé par l’article 4, alinéas 1 à 3, applicable par analogie. Elle constitue un simple renseignement sans portée juridique, ce qui est mentionné dans la Feuille d’avis officielle.(34) Effets 5 La réponse à la demande préalable régulièrement publiée vaut décision et déploie les effets prévus aux articles 3, 5, alinéa 1, et 146 de la loi. Caducité 6 L’autorisation préalable est caduque si la demande définitive n’est pas présentée dans le délai de 2 ans à compter de sa publication dans la Feuille d’avis officielle. L’article 4, alinéas 7, 8 et 9, est applicable par analogie.(7)
+1 La demande préalable tend à obtenir du département une réponse sur l’implantation, la destination, le gabarit, le volume et la dévestiture du projet présenté. Conversion 2 Le département peut traiter une demande définitive comme une demande préalable si la nature ou l’importance du projet justifient cette mesure. Le requérant en est avisé par écrit. Procédure ordinaire 3 L’article 2, alinéas 1, 2 et 3, l’article 3, alinéas 1 à 5, ainsi que l’article 4, alinéas 1, 2 et 3, sont applicables, par analogie, à la demande préalable.(7) Demandes de renseignement 4 Toutefois, si le département en est requis expressément, la demande préalable n’est pas publiée, à moins qu’elle ne vise à l’élaboration d’un projet de plan d’affectation du sol. Dans ce cas, elle fait l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que le projet peut être consulté pour information pendant un délai de 30 jours à compter de la publication, en précisant que cette dernière n’ouvre pas de voie d’oppositions. La réponse à une demande non publiée ainsi qu’à une demande portant sur un périmètre soumis ou destiné à l’adoption du plan d’affectation du sol intervient dans le délai fixé par l’article 4, alinéas 1 à 3, applicable par analogie. Elle constitue un simple renseignement sans portée juridique, ce qui est mentionné dans la Feuille d’avis officielle.(34) Effets 5 La réponse à la demande préalable régulièrement publiée vaut décision et déploie les effets prévus aux articles 3, 5, alinéa 1, et 146 de la loi. Caducité 6 L’autorisation préalable est caduque si la demande définitive n’est pas présentée dans le délai de 2 ans à compter de sa publication dans la Feuille d’avis officielle. L’article 4, alinéas 7, 8 et 9, est applicable par analogie.(7)
 
 #### Art. 6 Direction des travaux <a id="art-6"></a>
 
@@ -204,11 +204,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les 5 quarts de la distance fixée entre alignements
 
-(H ≤ D + 3). 4
-
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 21 (H ≤ 5 D + 3). 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).(7) 4 Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m
-
-5 (H ≤ D + 3 ≤ 18). 3
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -219,8 +215,6 @@ Les conditions des dérogations quant à la destination des constructions et aux
 ##### Art. 21 Distances aux limites de propriétés <a id="art-21"></a>
 
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m
-
-H - 3 (D ≥ ). 5
 
 2 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. 3 Sous réserve des dispositions des articles 20, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4).(7) 4 Les distances entre constructions et limites de propriétés ou entre 2 constructions doivent être également appliquées aux angles de ces constructions. 5 Toutefois, sur préavis de la commission d'architecture, le département peut déroger aux dispositions de l'alinéa précédent, aux conditions fixées par le règlement d'application, lorsqu'il s'agit :
 
@@ -251,15 +245,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m
 
-H - 3 (D ≥ ). 2
-
 2 Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m
-
-H - 6
-
-##### ).(41)
-
-(D ≥ 2
 
 3 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.(41) 4 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4).(41) 5 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.(41)
 
@@ -275,21 +261,11 @@ H - 6
 
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m les trois quarts de la distance fixée entre les alignements
 
-3 (H ≤ D + 3). 4
-
 2 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 1
-
-5 D + 3).(41) (H ≤ 3
 
 3 Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.(41) 4 Pour les quartiers de Sécheron-est, Grand-Pré/Servette/Prairie, Saint-Jean/Les Délices, La Jonction, Arve/Acacias, Carouge-est, Malagnou, Les Vollandes et avenue de la Roseraie/avenue de Champel, le département établit, après consultation de la commune et de la commission des monuments, de la nature et des sites, des cartes indicatives des immeubles susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble concerné.(41) 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m les trois quarts de la distance fixée entre alignements
 
-3 (H ≤ D + 6). 4
-
-La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 2
-
-5 D + 6).(41) (H ≤ 3
-
-6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m (H ≤ 21). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 27 m (H ≤ 27).(41) 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.(41)
+La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 2 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m (H ≤ 21). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 27 m (H ≤ 27).(41) 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.(41)
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -306,11 +282,7 @@ La hauteur du gabarit est calculée, par rapport aux limites de propriétés pri
 
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m
 
-3 (D ≥ [H - 3]). 5
-
 2 Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m
-
-3 [H - 6]).(41) (D ≥ 5
 
 3 Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).(41) 4 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.(41)
 
@@ -704,8 +676,6 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 ##### Art. 101 Distances aux limites de propriétés <a id="art-101"></a>
 
 1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m
-
-(D ≥ H ≥ 4).
 
 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.(45)
 
@@ -1125,3 +1095,4 @@ n.t. : 3A/2, 4/1
 | 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 15.11.2015 | 15.11.2015 |
 | 64. n.t. : 108A/1 | 23.09.2016 | 19.11.2016 |
 | 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) | 15.04.2017 | 15.04.2017 |
+| 66. n. : 1/8 | 12.05.2017 | 29.07.2017 |
