@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2016-11-19"
+version_date: "2017-07-29"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 4 juin 1987
 
 (Entrée en vigueur : 1er août 1987)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l’article 36 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979 (ci-après : la loi fédérale); vu l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000 (ci-après : l’ordonnance fédérale), (36) décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l’article 36 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979 (ci-après : la loi fédérale); vu l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000 (ci‑après : l’ordonnance fédérale), (36) décrète ce qui suit :
 
 ## Titre I Introduction
 
@@ -132,6 +132,10 @@ Objet 1 Le plan directeur localisé fixe les orientations futures de l’aménag
 #### Art. 13B(40) Sauvegarde des objectifs <a id="art-13b"></a>
 
 1 Lorsque l'adoption, la modification ou l'abrogation d'un plan d'affectation du sol paraît nécessaire, à l'effet de prévenir une construction qui serait de nature à compromettre des objectifs d'urbanisme ou la réalisation d'équipements publics, le département(43) peut refuser une autorisation de construire sollicitée en vertu de l'article 1 de la loi sur les constructions et les installations diverses, du 14 avril 1988. Cette règle ne s’applique pas pour l’abrogation ou la modification d’un plan localisé de quartier en vigueur.Dans l'hypothèse où les terrains concernés par l'autorisation sollicitée sont régis par un plan d'affectation adopté depuis moins de 10 ans au moment du dépôt de la demande d'autorisation, la présente disposition n'est applicable que si la majorité des propriétaires, en nombre et en surface, a donné son accord préalable à la modification ou l'abrogation dudit plan. 2 Il ne peut s’écouler plus de 2 années entre la décision de refus et l’adoption, la modification ou l’abrogation d’un plan d’affectation du sol, la mise à l’enquête du projet devant intervenir dans les 12 mois à compter de la décision de refus. A défaut, le propriétaire reprend la libre disposition de son terrain, dans les limites des lois ou plans d‘affectation du sol en vigueur, soit, dans les zones de développement, selon les normes de la zone ordinaire ou selon le plan d’affectation spécial en force. 3 Le département peut également, aux mêmes conditions, s’opposer à toute division ou morcellement de parcelle susceptible de compromettre des objectifs d'urbanisme ou la réalisation d'équipements publics. 4 Le délai cité à l’alinéa 2 est suspendu en cas de recours contre une décision prise dans le cadre de la procédure d’adoption du plan d’affectation; il en est de même en cas de référendum municipal ou cantonal. 5 En zone de développement affectée à l’équipement public, le délai à l’échéance duquel le propriétaire reprend la libre disposition de son terrain selon les normes de la zone de fond est fixé par l’article 30A, alinéa 3, aux conditions fixées par cette disposition.
+
+#### Art. 13C(72) Zones réservées <a id="art-13c"></a>
+
+1 Lorsque la sauvegarde des buts et principes régissant l’aménagement du territoire l’exige, notamment lorsqu’une modification des limites de zones est envisagée, le Conseil d’Etat peut adopter, à titre provisoire et pour une durée de 5 ans au plus une zone réservée au sens de l’article 27 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979. 2 La durée de 5 ans visée à l’alinéa 1 commence à courir dès l’adoption de la zone réservée sur le périmètre concerné. Lorsqu’il a été préalablement fait application de l’article 13B, elle est, pour la parcelle concernée, réduite de celle correspondant aux effets de cette mesure. Cette durée ne peut, au surplus, être matériellement prolongée par toute autre mesure conservatoire. 3 Seule la publication dans la Feuille d’avis officielle de la décision d’adoption de la zone réservée permet de la porter à la connaissance du public par le biais d’une carte ou de tout autre moyen de publicité. 4 Pour le surplus, la procédure est précisée par le règlement d’application de la présente loi.
 
 #### Art. 14(3) Loi sur les constructions et les installations diverses <a id="art-14"></a>
 
@@ -429,7 +433,7 @@ Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30
 
 ##### Art. 36(35) Dispositions transitoires <a id="art-36"></a>
 
-Modification du 29 novembre 2002 1 Les communes disposent d’un délai de 3 ans à compter de l’entrée en vigueur de l’article 11A pour établir leur plan directeur communal. Modifications du 1er juillet 2010 2 Les articles 30C à 30O, 34, alinéa 2, et 35A ne sont pas applicables aux mesures d’aménagement adoptées avant le 1 er janvier 2005.(51) 3 Pour les mesures d’aménagement adoptées entre le 1 er janvier 2005 et le 1er janvier 2011, seuls sont assujettis les propriétaires qui, à cette dernière date, n’ont pas aliéné leur terrain ou ne sont pas au bénéfice d’une autorisation définitive de construire entrée en force.(51) Modification du 4 octobre 2013 4 Le taux de 20% de la taxe sur la plus-value (art. 30I, al. 1) prévu par le nouveau droit ne s'applique qu'aux biens-fonds faisant l'objet de mesures d'aménagement du territoire adoptées dès la date de son entrée en vigueur. Le taux de 15% prévu par l'ancien droit demeure applicable aux biens-fonds ayant fait l'objet de mesures d'aménagement du territoire adoptées avant cette date.(64)
+Modification du 29 novembre 2002 1 Les communes disposent d’un délai de 3 ans à compter de l’entrée en vigueur de l’article 11A pour établir leur plan directeur communal. Modifications du 1er juillet 2010 2 Les articles 30C à 30O, 34, alinéa 2, et 35A ne sont pas applicables aux mesures d’aménagement adoptées avant le 1 er janvier 2005.(51) 3 Pour les mesures d’aménagement adoptées entre le 1 er janvier 2005 et le 1er janvier 2011, seuls sont assujettis les propriétaires qui, à cette dernière date, n’ont pas aliéné leur terrain ou ne sont pas au bénéfice d’une autorisation définitive de construire entrée en force.(51) Modification du 4 octobre 2013 4 Le taux de 20% de la taxe sur la plus-value (art. 30I, al. 1) prévu par le nouveau droit ne s'applique qu'aux biens-fonds faisant l'objet de mesures d'aménagement du territoire adoptées dès la date de son entrée en vigueur. Le taux de 15% prévu par l'ancien droit demeure applicable aux biens-fonds ayant fait l'objet de mesures d'aménagement du territoire adoptées avant cette date.(64) Modification du 12 mai 2017 5 Le département supprime sans délai toute carte identifiant des zones réservées si celles-ci n’ont pas été adoptées selon la procédure visée à l’article 13C, alinéa 4. (72)
 
 #### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -523,3 +527,4 @@ Modifications et commentaire :
 | 70. n. : 19/8 | 22.04.2016 | 18.06.2016 |
 | 71. n. : (d. : 16/2-7 >> 16/3-8) 16/2; | 23.09.2016 | 19.11.2016 |
 | n.t. : 16/4, 16/5, 16/7 |  |  |
+| 72. n. : 13C, 36/5 | 12.05.2017 | 29.07.2017 |
