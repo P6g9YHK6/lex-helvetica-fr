@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,4 +12,5 @@
 | [102.111](102.111%20Ordonnance%20sur%20le%20statut%20particulier%20du%20Jura%20bernois%20et%20sur%20la%20minorit%C3%A9%20francophone%20du%20district%E2%80%A6.md) | Ordonnance sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue de Bienne | Ordonnance sur le statut particulier, OStP | 2006-01-01 | 2017-08-01 |
 | [102.111.1](102.111.1%20R%C3%A8glement%20du%20Conseil%20du%20Jura%20bernois%20%28RCJB%29.md) | Règlement du Conseil du Jura bernois | RCJB | 2015-10-01 | 2016-11-01 ([BE 16-061](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2905/pdf_file)) |
 | [102.111.2](102.111.2%20R%C3%A8glement%20du%20Conseil%20des%20affaires%20francophones%20du%20district%20bilingue%20de%20Bienne%20%28RCAF%29.md) | Règlement du Conseil des affaires francophones du district bilingue de Bienne | RCAF | 2014-10-01 | 2014-10-01 |
+| [102.111.20](102.111.20%20Ordonnance%20exploratoire%20sur%20l%E2%80%99extension%20du%20p%C3%A9rim%C3%A8tre%20d%27action%20du%20Conseil%20des%20affaires%E2%80%A6%20%28OECAF%29.md) | Ordonnance exploratoire sur l’extension du périmètre d'action du Conseil des affaires francophones du district bilingue de Bienne à l’arrondissement administratif de Biel/Bienne | OECAF | 2017-08-01 | 2017-08-01 |
 | [102.111.3](102.111.3%20R%C3%A8glement%20commun%20du%20Conseil%20du%20Jura%20bernois%20et%20du%20Conseil%20des%20affaires%20francophones%E2%80%A6%20%28RcCJB-CAF%29.md) | Règlement commun du Conseil du Jura bernois et du Conseil des affaires francophones du district bilingue de Bienne | RcCJB-CAF | 2014-10-01 | 2016-09-01 ([BE 16-054](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2891/pdf_file)) |
