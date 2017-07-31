@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
 
 ## Actes
 
@@ -11,7 +11,7 @@
 | [416.10](416.10%20Loi%20sur%20l%27Universit%C3%A9%20%28LU%29.md) | Loi sur l'Université | LU | 2005-05-31 | 2015-01-01 |
 | [416.100](416.100%20Loi%20sur%20l%E2%80%99Universit%C3%A9%20de%20Neuch%C3%A2tel%20%28LUNE%29.md) | Loi sur l’Université de Neuchâtel | LUNE | 2017-01-01 | 2017-01-01 |
 | [416.101](416.101%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Universit%C3%A9%20%28RGU%29%20%282005%29.md) | Règlement général de l'Université | RGU | 2005-10-01 | 2013-08-01 |
-| [416.101.0](416.101.0%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20nomination%20des%20professeur-e-s%20ordinaires%20et%20professeur-e-s%E2%80%A6.md) | Règlement concernant la procédure de nomination des professeur-e-s ordinaires et professeur-e-s assistant-e-s |  | 2005-07-01 | 2013-08-01 |
+| [416.101.0](416.101.0%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20nomination%20des%20professeur-e-s%20ordinaires%20et%20professeur-e-s%E2%80%A6.md) | Règlement concernant la procédure de nomination des professeur-e-s ordinaires et professeur-e-s assistant-e-s |  | 2005-07-01 | 2017-08-01 |
 | [416.101.00](416.101.00%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20confirmation%20de%20l%27engagement%20des%20professeurs%20ordinaires%E2%80%A6.md) | Règlement concernant la procédure de confirmation de l'engagement des professeurs ordinaires, extraordinaires et des directeurs de recherche |  | 2008-08-01 | 2008-08-01 |
 | [416.101.001](416.101.001%20R%C3%A8glement%20concernant%20le%20renouvellement%20de%20l%E2%80%99engagement%20des%20professeurs%20assistants%E2%80%A6.md) | Règlement concernant le renouvellement de l’engagement des professeurs assistants et des professeures assistantes |  | 2009-11-30 | 2009-11-30 |
 | [416.101.01](416.101.01%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9valuation%20des%20professeur-e-s%20ordinaires%2C%20des%20professeur-e-s%20assistant-e-s%E2%80%A6.md) | Règlement concernant l’évaluation des professeur-e-s ordinaires, des professeur-e-s assistant-e-s et des chargé-e-s de cours |  | 2005-10-01 | 2013-08-01 |
@@ -29,8 +29,7 @@
 | [416.103](416.103%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9mun%C3%A9ration%20des%20charg%C3%A9s%20de%20cours%20et%20des%20charg%C3%A9s%20d%27enseignement%20de%20l%27Universit%C3%A9.md) | Arrêté concernant la rémunération des chargés de cours et des chargés d'enseignement de l'Université |  | 1995-08-30 | 2013-08-01 |
 | [416.103.1](416.103.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9tribution%20des%20collaborateurs%20de%20l%27enseignement%20et%20de%20la%20recherche%E2%80%A6.md) | Arrêté concernant la rétribution des collaborateurs de l'enseignement et de la recherche à l'Université |  | 2005-11-01 | 2017-01-01 |
 | [416.105](416.105%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20d%E2%80%99engagement%20de%20personnel%20financ%C3%A9%20par%20des%20fonds%20de%20tiers.md) | Règlement concernant la procédure d’engagement de personnel financé par des fonds de tiers |  | 2004-10-01 | 2004-10-01 |
-| [416.106](416.106%20R%C3%A8glement%20concernant%20les%20activit%C3%A9s%20annexes%20et%20la%20r%C3%A9trocession%20des%20gains%20accessoires.md) | Règlement concernant les activités annexes et la rétrocession des gains accessoires |  | 2009-03-01 | 2009-03-01 |
-| [416.107](416.107%20Arr%C3%AAt%C3%A9%20sur%20la%20r%C3%A9trocession%20partielle%20des%20gains%20annexes%20importants%20des%20membres%20du%20corps%20professoral%E2%80%A6%20%282009%29.md) | Arrêté sur la rétrocession partielle des gains annexes importants des membres du corps professoral de l'Université |  | 2009-03-01 | 2009-03-01 |
+| [416.106](416.106%20R%C3%A8glement%20concernant%20les%20activit%C3%A9s%20annexes%20et%20la%20r%C3%A9trocession%20des%20gains%20accessoires.md) | Règlement concernant les activités annexes et la rétrocession des gains accessoires |  | 2009-03-01 | 2017-08-01 |
 | [416.108](416.108%20R%C3%A8glement%20concernant%20la%20valorisation%20de%20la%20recherche.md) | Règlement concernant la valorisation de la recherche |  | 2012-08-01 | 2012-08-01 |
 | [416.182](416.182%20Arr%C3%AAt%C3%A9%20I%20du%20rectorat%20concernant%20les%20mesures%20transitoires%20dues%20%C3%A0%20l%27introduction%20du%20syst%C3%A8me%20de%20Bologne.md) | Arrêté I du rectorat concernant les mesures transitoires dues à l'introduction du système de Bologne |  | 2003-10-15 | 2003-10-15 |
 | [416.183](416.183%20Arr%C3%AAt%C3%A9%20II%20du%20rectorat%20concernant%20les%20mesures%20transitoires%20dues%20%C3%A0%20l%27introduction%20du%20syst%C3%A8me%E2%80%A6.md) | Arrêté II du rectorat concernant les mesures transitoires dues à l'introduction du système de Bologne (délivrance de titres de bachelor et master dès la fin de l'année académique 2003-2004) |  | 2004-07-01 | 2004-07-01 |
