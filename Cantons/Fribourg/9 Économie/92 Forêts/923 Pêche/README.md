@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [923.1](923.1%20Loi%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | Loi sur la pêche | LPêche | 1979-11-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
+| [923.1](923.1%20Loi%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | Loi sur la pêche | LPêche | 1979-11-01 | 2017-08-01 ([FR 2017_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4907/pdf_file)) |
 | [923.12](923.12%20Ordonnance%20sur%20l%27exercice%20de%20la%20p%C3%AAche%20%C3%A0%20permis%20en%202025%2C%202026%20et%202027%20%28OP%C3%AAche%29.md) | Ordonnance sur l'exercice de la pêche à permis en 2025, 2026 et 2027 | OPêche | 2004-01-01 | 2017-03-01 ([FR 2015_101a](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4365/pdf_file)) |
 | [923.15](923.15%20Ordonnance%20fixant%20les%20conditions%20de%20mise%20aux%20ench%C3%A8res%20et%20d%27affermage%20des%20lots%20de%20p%C3%AAche%20pour%E2%80%A6%20%28OAff%29.md) | Ordonnance fixant les conditions de mise aux enchères et d'affermage des lots de pêche pour la période 2022-2027 | OAff | 2004-01-01 | 2016-01-01 ([FR 2015_102](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4339/pdf_file)) |
 | [923.17](923.17%20Ordonnance%20d%C3%A9terminant%20les%20cours%20d%27eau%20affect%C3%A9s%20%C3%A0%20l%27%C3%A9levage%20pour%20la%20p%C3%A9riode%202022%E2%80%932027%20%28OElevage%29.md) | Ordonnance déterminant les cours d'eau affectés à l'élevage pour la période 2022–2027 | OElevage | 2004-01-01 | 2016-01-01 ([FR 2015_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4341/pdf_file)) |
