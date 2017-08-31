@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -21,8 +21,7 @@
 | [120.72](120.72%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20relevant%20de%20la%20comp%C3%A9tence%20f%C3%A9d%C3%A9rale%20%28OSF%29.md) | Ordonnance du 27 juin 2001 sur la sécurité relevant de la compétence fédérale (OSF) | OSF | 2001-08-01 | 2017-09-01 ([RO 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [121](121%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20renseignement%20%28LRens%29.md) | Loi fédérale du 25 septembre 2015 sur le renseignement (LRens) | LRens | 2017-09-01 | 2017-09-01 ([RO 2017 4095](https://fedlex.data.admin.ch/eli/oc/2017/494)) |
 | [121.1](121.1%20Ordonnance%20sur%20le%20service%20de%20renseignement%20%28Ordonnance%20sur%20le%20renseignement%2C%20ORens%29.md) | Ordonnance du 16 août 2017 sur le service de renseignement (Ordonnance sur le renseignement, ORens) | ORens | 2017-09-01 | 2017-09-01 ([RO 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
-| [121.2](121.2%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%27information%20du%20Service%20de%20renseignement%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28OSI-SRC%29.md) | Ordonnance du 8 octobre 2014 sur les systèmes d'information du Service de renseignement de la Confédération (OSI-SRC) | OSI-SRC | 2014-11-01 | 2014-11-01 ([RO 2014 3231](https://fedlex.data.admin.ch/eli/oc/2014/554)) |
-| [121.22](121.22%20Ordonnance%20du%20DDPS%20sur%20les%20champs%20de%20donn%C3%A9es%20et%20les%20droits%20d%27acc%C3%A8s%20aux%20syst%C3%A8mes%20d%27information%20ISAS%E2%80%A6.md) | Ordonnance du DDPS du 27 juillet 2015 sur les champs de données et les droits d'accès aux systèmes d'information ISAS et ISIS |  | 2015-09-01 | 2015-09-01 ([RO 2015 2685](https://fedlex.data.admin.ch/eli/oc/2015/504)) |
+| [121.2](121.2%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%27information%20et%20les%20syst%C3%A8mes%20de%20stockage%20de%20donn%C3%A9es%20du%20Service%E2%80%A6%20%28OSIS-SRC%29.md) | Ordonnance du 16 août 2017 sur les systèmes d'information et les systèmes de stockage de données du Service de renseignement de la Confédération (OSIS-SRC) | OSIS-SRC | 2017-09-01 | 2017-09-01 ([RO 2017 4193](https://fedlex.data.admin.ch/eli/oc/2017/496)) |
 | [122](122%20Loi%20f%C3%A9d%C3%A9rale%20interdisant%20les%20groupes%20%C2%ABAl-Qa%C3%AFda%C2%BB%20et%20%C2%ABEtat%20islamique%C2%BB%20et%20les%20organisations%20apparent%C3%A9es.md) | Loi fédérale du 12 décembre 2014 interdisant les groupes «Al-Qaïda» et «Etat islamique» et les organisations apparentées |  | 2015-01-01 | 2015-01-01 ([RO 2014 4565](https://fedlex.data.admin.ch/eli/oc/2014/764)) |
 | [124](124%20Ordonnance%20sur%20l%27engagement%20d%27entreprises%20de%20s%C3%A9curit%C3%A9%20priv%C3%A9es%20par%20des%20autorit%C3%A9s%20f%C3%A9d%C3%A9rales%20pour%E2%80%A6.md) | Ordonnance du 24 juin 2015 sur l'engagement d'entreprises de sécurité privées par des autorités fédérales pour l'exécution de tâches en matière de protection (Ordonnance sur l'engagement d'entreprises de sécurité, OESS) | OESS | 2015-09-01 | 2015-10-20 ([RO 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
 | [125](125%20Ordonnance%20concernant%20le%20port%20d%27uniformes%20%C3%A9trangers%20en%20Suisse%20et%20de%20l%27uniforme%20militaire%20suisse%E2%80%A6.md) | Ordonnance du 4 novembre 1970 concernant le port d'uniformes étrangers en Suisse et de l'uniforme militaire suisse à l'étranger |  | 1971-01-01 | 2001-10-01 ([RO 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
