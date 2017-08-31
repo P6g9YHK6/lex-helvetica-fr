@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [800.031](800.031%20D%C3%89CRET%20instituant%20un%20programme%20cantonal%20de%20d%C3%A9veloppement%20des%20soins%20palliatifs%20%28DSP%29.md) | DÉCRET instituant un programme cantonal de développement des soins palliatifs | DSP | 2002-08-23 | 2002-08-23 |
 | [800.032](800.032%20D%C3%89CRET%20sur%20la%20r%C3%A9gulation%20des%20%C3%A9quipements%20m%C3%A9dico-techniques%20lourds%20%28DREMTL%29.md) | DÉCRET sur la régulation des équipements médico-techniques lourds | DREMTL | 2015-12-15 | 2015-12-15 |
 | [800.032.1](800.032.1%20ARR%C3%8AT%C3%89%20fixant%20les%20%C3%A9moluments%20pr%C3%A9vus%20par%20le%20d%C3%A9cret%20sur%20la%20r%C3%A9gulation%20des%20%C3%A9quipements%E2%80%A6%20%28AE-REMTL%29.md) | ARRÊTÉ fixant les émoluments prévus par le décret du 29 septembre 2015 sur la régulation des équipements médico-techniques lourds | AE-REMTL | 2015-12-15 | 2015-12-15 |
+| [800.033](800.033%20D%C3%89CRET%20sur%20le%20d%C3%A9veloppement%20d%27outils%20et%20de%20processus%20favorisant%20la%20continuit%C3%A9%20et%20la%20coordination%E2%80%A6%20%28DCCS%29.md) | DÉCRET sur le développement d'outils et de processus favorisant la continuité et la coordination des soins | DCCS | 2017-09-01 | 2017-09-01 |
