@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -21,5 +21,6 @@
 | [411.300](411.300%20Ordonnance%20concernant%20la%20loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28OLES%29.md) | Ordonnance concernant la loi sur l'enseignement spécialisé | OLES | 2001-06-01 | 2017-09-01 |
 | [411.35](411.35%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée |  | 2009-04-01 | 2009-04-01 |
 | [411.350](411.350%20Arr%C3%AAt%C3%A9%20concernant%20la%20limitation%20provisoire%20de%20la%20reconnaissance%20par%20le%20Service%20cantonal%E2%80%A6.md) | Arrêté concernant la limitation provisoire de la reconnaissance par le Service cantonal de la jeunesse de nouveaux prestataires pour fournir des mesures pédago-thérapeutiques en logopédie envers des enfants et des jeunes de la naissance à l'âge de 20 ans révolus |  | 2014-04-11 | 2014-04-11 |
+| [411.354](411.354%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20la%20liste%20des%20organes%20sp%C3%A9cialis%C3%A9s%20reconnus%20par%20l%27Office%20de%20l%27enseignement%E2%80%A6.md) | Arrêté définissant la liste des organes spécialisés reconnus par l'Office de l'enseignement spécialisé pour la procédure d'évaluation standardisée dans le cadre de l'octroi de mesures scolaires d'enseignement spécialisé |  | 2017-09-01 | 2017-09-01 |
 | [411.4](411.4%20Accord%20intercantonal%20sur%20l%27harmonisation%20de%20la%20scolarit%C3%A9%20obligatoire%20%28Concordat%20HarmoS%29.md) | Accord intercantonal sur l'harmonisation de la scolarité obligatoire | Concordat HarmoS | 2008-10-01 | 2008-10-01 |
 | [411.5](411.5%20Convention%20scolaire%20romande.md) | Convention scolaire romande |  | 2008-10-01 | 2009-08-01 |
