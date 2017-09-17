@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [410.102](410.102%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée |  | 2007-10-25 | 2007-10-25 |
 | [410.105](410.105%20Arr%C3%AAt%C3%A9%20concernant%20le%20subventionnement%20des%20classes%20dans%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté concernant le subventionnement des classes dans la scolarité obligatoire |  | 2005-12-21 | 2013-08-01 |
 | [410.106](410.106%20Arr%C3%AAt%C3%A9%20fixant%20les%20modalit%C3%A9s%20de%20subventionnement%20des%20d%C3%A9penses%20scolaires%20%28scolarit%C3%A9%20obligatoire%29.md) | Arrêté fixant les modalités de subventionnement des dépenses scolaires (scolarité obligatoire) |  | 2005-01-01 | 2013-08-01 |
+| [410.107](410.107%20Arr%C3%AAt%C3%A9%20relatif%20aux%20cours%20de%20langue%20et%20de%20culture%20d%E2%80%99origine%20%28LCO%29%20dans%20la%20scolarit%C3%A9%20obligatoire.md) | Arrêté relatif aux cours de langue et de culture d’origine (LCO) dans la scolarité obligatoire |  | 2017-09-18 | 2017-09-18 |
 | [410.108](410.108%20Arr%C3%AAt%C3%A9%20fixant%20le%20forfait%20annuel%20vers%C3%A9%20aux%20%C3%A9coles%20pour%20les%20frais%20suppl%C3%A9mentaires%20occasionn%C3%A9s%20par%E2%80%A6.md) | Arrêté fixant le forfait annuel versé aux écoles pour les frais supplémentaires occasionnés par les enfants de requérants d'asile ou de parents n'ayant pas encore droit au regroupement familial |  | 1993-02-01 | 1993-02-01 |
 | [410.109](410.109%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20place%20d%27une%20structure%20de%20suivi%20scolaire%20pour%20les%20enfants%20et%20adolescents%E2%80%A6.md) | Arrêté concernant la mise en place d'une structure de suivi scolaire pour les enfants et adolescents hospitalisés en milieu psychiatrique |  | 2011-08-01 | 2013-08-01 |
 | [410.110](410.110%20Arr%C3%AAt%C3%A9%20concernant%20le%20soutien%20imm%C3%A9diat%20et%20temporaire.md) | Arrêté concernant le soutien immédiat et temporaire |  | 2017-08-14 | 2017-08-14 |
