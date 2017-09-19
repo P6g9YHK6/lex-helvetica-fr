@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [B 5 05.06](B%205%2005.06%20R%C3%A8glement%20sur%20les%20cadres%20interm%C3%A9diaires%20de%20l%E2%80%99administration%20cantonale%20%28RCIAC%29.md) | Règlement sur les cadres intermédiaires de l’administration cantonale | RCIAC | 1988-01-01 | 2010-08-31 |
 | [B 5 05.09](B%205%2005.09%20R%C3%A8glement%20concernant%20les%20prestations%20compl%C3%A9mentaires%20aux%20magistrats%20et%20aux%20membres%20du%20personnel%E2%80%A6%20%28RPPE%29.md) | Règlement concernant les prestations complémentaires aux magistrats et aux membres du personnel de l’Etat en cas d’accidents | RPPE | 1997-10-30 | 2017-03-01 |
 | [B 5 05.10](B%205%2005.10%20R%C3%A8glement%20relatif%20%C3%A0%20la%20protection%20de%20la%20personnalit%C3%A9%20%C3%A0%20l%27Etat%20de%20Gen%C3%A8ve%20%28RPPers%29.md) | Règlement relatif à la protection de la personnalité à l'Etat de Genève | RPPers | 2009-01-01 | 2017-03-01 |
+| [B 5 05.11](B%205%2005.11%20R%C3%A8glement%20pour%20l%27%C3%A9galit%C3%A9%20et%20la%20pr%C3%A9vention%20des%20discriminations%20en%20raison%20du%20sexe%E2%80%A6%20%28REgal%29.md) | Règlement pour l'égalité et la prévention des discriminations en raison du sexe, de l'orientation sexuelle et de l'identité de genre | REgal | 2017-09-20 | 2017-09-20 |
 | [B 5 05.12](B%205%2005.12%20R%C3%A8glement%20d%E2%80%99application%20concernant%20l%E2%80%99horaire%20variable%20avec%20enregistrement%20m%C3%A9canique%20des%20temps%E2%80%A6%20%28RHV%29.md) | Règlement d’application concernant l’horaire variable avec enregistrement mécanique des temps de travail | RHV | 2001-08-01 | 2010-08-31 |
 | [B 5 05.13](B%205%2005.13%20R%C3%A8glement%20sur%20le%20t%C3%A9l%C3%A9travail%20dans%20l%27administration%20cantonale%20%28RTAC%29.md) | Règlement sur le télétravail dans l'administration cantonale | RTAC | 2010-07-08 | 2017-08-30 |
 | [B 5 05.15](B%205%2005.15%20R%C3%A8glement%20concernant%20la%20responsabilit%C3%A9%20des%20caissiers%20des%20services%20de%20l%E2%80%99administration%20cantonale%20%28RRCS%29.md) | Règlement concernant la responsabilité des caissiers des services de l’administration cantonale | RRCS | 1994-01-01 | 2017-08-05 |
