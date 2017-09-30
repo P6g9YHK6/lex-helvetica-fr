@@ -4,7 +4,7 @@ nr: "J 2 20"
 title: "Loi en matière de chômage"
 short: "LMC"
 link: "https://www.lexfind.ch/fe/de/tol/31187"
-version_date: "2017-06-03"
+version_date: "2017-10-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -176,7 +176,7 @@ Le versement de prestations est exclu dans le cas où il peut être déterminé 
 
 ### Art. 14(7) Annonce et délai d'attente <a id="art-14"></a>
 
-1 La demande de prestations, accompagnée du certificat médical, doit être introduite par écrit auprès de la caisse de chômage de l’assuré dans un délai de 5 jours ouvrables à compter du début de l’inaptitude au placement et après épuisement du droit aux indemnités journalières au sens de l’article 28 de la loi fédérale. Le Conseil d’Etat règle les conséquences de l’inobservation des délais. Il règle également les délais et modalités d’information, notamment dans les cas où l’incapacité est la prolongation directe d’une incapacité indemnisée selon l’article 28 de la loi fédérale. 2 Un délai d'attente de 5 jours ouvrables est applicable lors de chaque demande de prestations.
+1 La demande de prestations, accompagnée du certificat médical, doit être introduite par écrit auprès de la caisse de chômage de l’assuré dans un délai de 5 jours ouvrables à compter du début de l’inaptitude au placement et après épuisement du droit aux indemnités journalières au sens de l’article 28 de la loi fédérale. Le Conseil d’Etat règle les conséquences de l’inobservation des délais. Il règle également les délais et modalités d’information, notamment dans les cas où l’incapacité est la prolongation directe d’une incapacité indemnisée selon l’article 28 de la loi fédérale. 2 Un délai d’attente est applicable lors de chaque demande de prestations. (22) 3 Le Conseil d’Etat détermine la durée du délai d’attente qui ne peut excéder 5 jours. (22)
 
 ### Art. 14A(18) Collaboration à l’établissement des faits et certificat médical <a id="art-14a"></a>
 
@@ -230,48 +230,69 @@ Pendant la grossesse, les incapacités de travail sont assimilées à la maladie
 
 ### Art. 30(3) Principe <a id="art-30"></a>
 
-1 Les chômeurs ayant épuisé leur droit aux indemnités fédérales peuvent bénéficier d’une allocation de retour en emploi s’ils retrouvent un travail salarié auprès d’une entreprise active en Suisse. L’autorité compétente peut également proposer une telle mesure de sa propre initiative.(18) 2  (18) 3 Les personnes à la recherche d’un emploi après avoir exercé une activité indépendante peuvent également bénéficier de cette mesure pour autant qu’elles aient été affiliées en cette qualité auprès d’une caisse de compensation et qu’elles aient renoncé à leur statut. Les articles 31, 32, alinéas 1 et 2, 34 à 38, leur sont applicables.(18) 4 L’autorité compétente entreprend régulièrement, avec l’appui des partenaires sociaux, toute action et promotion auprès des entreprises visant à mettre des places de travail à disposition des chômeurs.(15) 5 Elle établit notamment une liste des entreprises susceptibles d’offrir de telles places et la porte à la connaissance des personnes concernées. (15)
+1 Les chômeurs ayant épuisé leur droit aux indemnités fédérales peuvent bénéficier d’une allocation de retour en emploi s’ils retrouvent un travail salarié auprès d’une entreprise active en Suisse. L’autorité compétente peut également proposer une telle mesure de sa propre initiative.(18) 2 Le présent chapitre ne consacre pas un droit d’obtenir une allocation de retour en emploi. (22) 3 Les personnes à la recherche d’un emploi après avoir exercé une activité indépendante peuvent également bénéficier de cette mesure pour autant qu’elles aient été affiliées en cette qualité auprès d’une caisse de compensation et qu’elles aient renoncé à leur statut. Les articles 31, alinéas 1 à 3, 33 à 38, leur sont applicables.(22) 4 L’autorité compétente entreprend régulièrement, avec l’appui des partenaires sociaux, toute action et promotion auprès des entreprises visant à mettre des places de travail à disposition des chômeurs.(15) 5 Elle établit notamment une liste des entreprises susceptibles d’offrir de telles places et la porte à la connaissance des personnes concernées. (15)
 
-### Art. 31(9) Domiciliation <a id="art-31"></a>
+### Art. 31(9) Conditions relatives au chômeur(22) <a id="art-31"></a>
 
-1 Peuvent bénéficier d'une allocation de retour en emploi, les chômeurs domiciliés dans le canton de Genève au moment de l'ouverture du droit. 2 Les étrangers non visés par l'Accord sur la libre circulation des personnes ou la Convention AELE doivent justifier, en sus, d'un domicile préalable dans le canton de Genève pendant 2 ans au moins dans les 3 ans qui précèdent l'ouverture du droit et être titulaires d'un permis B, C ou F. 3 Le transfert du domicile hors du canton entraîne la fin de la mesure.
+1 Peuvent bénéficier d'une allocation de retour en emploi, les chômeurs domiciliés dans le canton de Genève au moment de l'ouverture du droit. 2 Les étrangers non visés par l'Accord sur la libre circulation des personnes ou la Convention AELE doivent justifier, en sus, d'un domicile préalable dans le canton de Genève pendant 2 ans au moins dans les 3 ans qui précèdent l'ouverture du droit et être titulaires d'un permis B, C ou F. 3 Le transfert du domicile hors du canton entraîne la fin de la mesure. 4 Pour pouvoir bénéficier d’une allocation de retour en emploi, le chômeur doit en outre :
 
-### Art. 32(12) Conditions <a id="art-32"></a>
+- a) avoir épuisé son droit aux indemnités fédérales;
+- b) être apte au placement;
+- c) ne pas avoir subi, pendant le délai-cadre d’indemnisation fédérale, de suspension du droit à l’indemnité de 31 jours et plus pour les motifs énumérés à l’article 30, alinéa 1, lettres c, d, e, f et g, de la loi fédérale;
+- d) ne pas avoir fait l’objet d’une condamnation pénale ou administrative en raison d’une infraction réprimée aux articles 105, 106 et 107 de la loi fédérale et 47 et 48 de la présente loi durant les 2 dernières années;
+- e) ne pas avoir occupé de poste chez l’employeur dans les 2 années précédant le dépôt de la demande d’allocation de retour en emploi, hormis les stages ou emplois de courte durée.(22) 5 L’allocation de retour en emploi est refusée lorsqu’il résulte des circonstances du cas d’espèce que la relation contractuelle est fictive ou lorsque l’employeur est soumis, par ses liens familiaux, à une obligation légale d’entretien envers le travailleur.(22)
 
-1 L’octroi de la mesure est subordonné à la production, avant la prise d'emploi, d’un contrat de travail à durée indéterminée. 2 Si l'employeur met un terme au contrat de travail avant la fin de la durée totale de la mesure au sens de l'article 35, il est tenu de restituer à l'Etat la participation au salaire reçue. Sont réservés les cas de résiliation immédiate du contrat de travail pour justes motifs au sens de l'article 337 du code des obligations. 3 Le chômeur doit en outre :
+### Art. 32(22) Conditions relatives à l’employeur <a id="art-32"></a>
 
-- a) avoir épuisé son droit aux indemnités fédérales;(18)
-- b) (18)
-- c) être apte au placement;
-- d) ne pas avoir subi, pendant le délai-cadre d'indemnisation fédérale, de suspension du droit à l'indemnité de 31 jours et plus pour les motifs énumérés à l'article 30, alinéa 1, lettres c, d, e, f et g, de la loi fédérale;
-- e) ne pas avoir fait l'objet d'une condamnation pénale ou administrative en raison d'une infraction réprimée aux articles 105, 106, 107 de la loi fédérale et 47 et 48 de la présente loi.
+Pour que l’allocation de retour en emploi puisse être octroyée, l’employeur doit :
 
-### Art. 33(12) Inscription et dépôt de la demande <a id="art-33"></a>
+- a) prouver qu’il s’acquitte régulièrement des cotisations aux assurances sociales et de l’impôt à la source;
+- b) attester d’au moins 2 ans d’activité;
+- c) prouver que le poste de travail existait déjà ou, en cas de nouveau poste, qu’il dispose des moyens financiers suffisants pour assurer une participation d’au moins 50% du salaire durant toute la durée de la mesure;
+- d) ne pas avoir licencié un travailleur dans le but d’engager un chômeur pouvant prétendre à l’allocation de retour en emploi;
+- e) offrir des conditions de travail conformes aux usages du secteur d’activité ou de la profession. L’autorité compétente peut lui demander en tout temps de signer auprès de l’office cantonal de l’inspection et des relations du travail l’engagement correspondant;
+- f) ne pas faire l’objet d’une sanction, entrée en force, prononcée en application de l’article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, ni avoir reconnu d’infraction à cet article commise durant les 2 dernières années;
+- g) ne pas faire l’objet d’une mesure exécutoire prononcée en application de l’article 45 de la loi sur l’inspection et les relations du travail, du 12 mars 2004;
+- h) s’engager à encadrer le travailleur bénéficiant de la mesure.
 
-1 Le chômeur doit s'inscrire auprès de l'autorité compétente au plus tard dans le mois qui suit la fin de son droit aux indemnités fédérales de chômage; les cas de rigueur demeurent réservés. Les bénéficiaires de prestations d'aide sociale qui sont adressés par l'Hospice général à l'autorité compétente dans le cadre de l'application de l'article 42A, alinéa 2, de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007, pour une allocation de retour en emploi ou un emploi de solidarité, ne doivent pas s'inscrire au chômage pour bénéficier immédiatement de ces prestations.(17) 2  (18) 3 Le chômeur au bénéfice d’un stage de requalification cantonal peut solliciter ou se voir assigner une allocation de retour en emploi pendant toute la durée du stage. (18)
+### Art. 33(22) Lieu d’exécution de la mesure <a id="art-33"></a>
 
-### Art. 34(12) Lieu d'exécution de la mesure <a id="art-34"></a>
+1 La mesure se déroule exclusivement au sein d’une entreprise privée. 2 Elle ne peut pas être accordée dans l’économie domestique, ni auprès d’une entreprise de location de services. 3 L’activité s’exerce principalement en Suisse.
 
-1 La mesure se déroule en priorité au sein d'une entreprise privée, laquelle doit offrir des conditions d’engagement conformes aux usages professionnels de la branche. 2 La mesure peut subsidiairement se dérouler au sein de l'Etat et autre collectivité et entité publique. 3 Dans le cadre de son budget annuel, le Conseil d'Etat détermine le nombre maximum de bénéficiaires d'allocation de retour en emploi au sein des entités publiques concernées. Ce nombre ne doit en aucun cas être supérieur à celui des entreprises privées. 4 La mesure ne peut pas être accordée aux entreprises, services d'Etat, autres collectivités ou entités publiques qui en ont abusé. En particulier, ses entités sont exclues si elles font l'objet : 1° de sanction entrée en force prononcée en application de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, 2° de mesure exécutoire prononcée en application de l'article 45, alinéa 2, de la loi sur l'inspection et les relations du travail, du 12 mars 2004. (18)
+### Art. 34(22) Dépôt de la demande <a id="art-34"></a>
 
-### Art. 35 Durée de la mesure <a id="art-35"></a>
+1 La demande d’allocation de retour en emploi, complétée et signée par le chômeur et l’employeur, doit impérativement être déposée avant la prise d’emploi accompagnée d’un contrat de travail de durée indéterminée. 2 Les bénéficiaires de prestations d’aide sociale qui sont adressés par l’Hospice général à l’autorité compétente dans le cadre de l’application de l’article 42A, alinéa 2, de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007, pour une allocation de retour en emploi ou un emploi de solidarité, ne doivent pas s’inscrire au chômage pour bénéficier immédiatement de ces prestations.
 
-1 L’allocation de retour en emploi est versée pendant une durée de :
+### Art. 34A(22) Nombre maximum de bénéficiaires par entreprise <a id="art-34a"></a>
 
-- a) 12 mois consécutifs au maximum pour les chômeurs de moins de 50 ans au moment du dépôt de la demande;
-- b) 24 mois consécutifs au maximum pour les chômeurs de 50 ans et plus au moment du dépôt de la demande. (18) 2 Sont réservés les cas d'interruptions de mesures sans faute de l'intéressé. Le Conseil d'Etat fixe les règles applicables. (12)
+Le Conseil d’Etat fixe le nombre maximum de bénéficiaires de l’allocation de retour en emploi en fonction du nombre d’employés de l’entreprise.
 
-### Art. 36(3) Montant des allocations <a id="art-36"></a>
+### Art. 35(22) Durée de la mesure <a id="art-35"></a>
 
-1 L’autorité compétente verse l’allocation de retour en emploi sous forme d’une participation au salaire. 2 Le salaire déterminant pour le versement de l’allocation est plafonné au montant maximum du gain mensuel assuré dans l’assurance-accidents obligatoire. 3 L’allocation est versée par l’intermédiaire de l’employeur, lequel doit payer les cotisations usuelles aux assurances sociales sur l’intégralité du salaire et prélever la part du travailleur. 4 Le Conseil d’Etat détermine le montant de la participation au salaire. Celle-ci correspond en moyenne à 50% du salaire brut et est versée de manière dégressive pendant 12 mois maximum, respectivement 24 mois maximum.(12)
+1 La durée de la mesure ne peut pas dépasser :
 
-### Art. 37(3) Procédure <a id="art-37"></a>
+- a) 12 mois consécutifs pour les chômeurs de moins de 50 ans au moment du dépôt de la demande;
+- b) 24 mois consécutifs pour les chômeurs de 50 ans et plus au moment du dépôt de la demande. 2 Sont réservés les cas d’interruption de mesure sans faute de l’intéressé. 3 Le Conseil d’Etat fixe les critères applicables pour la détermination de la durée de la mesure en veillant à respecter les principes de l’égalité de traitement et de l’interdiction de l’arbitraire.
 
-1 L’autorité compétente sollicite le préavis des commissions dépendant du conseil de surveillance du marché de l’emploi institué par la loi sur le service de l’emploi et la location de services, du 18 septembre 1992. 2 Ce préavis porte sur le choix de l'entreprise proposée par le chômeur ou assignée par l'autorité compétente, ainsi que sur les conditions de l'engagement. (12)
+### Art. 36(3) Montant de l’allocation de retour en emploi (22) <a id="art-36"></a>
 
-### Art. 38(3) Financement <a id="art-38"></a>
+1 L’autorité compétente verse l’allocation de retour en emploi sous forme d’une participation au salaire. 2 Le salaire déterminant pour le versement de l’allocation de retour en emploi est plafonné au montant du salaire médian genevois connu au moment de la signature du contrat de travail.(22) 3 L’allocation est versée par l’intermédiaire de l’employeur, lequel doit payer les cotisations usuelles aux assurances sociales sur l’intégralité du salaire et prélever la part du travailleur. 4 La participation au salaire correspond à 50% du salaire brut et est versée pendant la durée de la mesure fixée selon l’article 35. (22)
 
-La charge financière de l’allocation de retour en emploi est assumée par l’Etat.
+### Art. 36A(22) Versement de l’allocation de retour en emploi <a id="art-36a"></a>
+
+1 L’octroi de l’allocation de retour en emploi au chômeur donne le droit à son employeur de percevoir la participation au salaire. 2 L’allocation de retour en emploi est versée à l’employeur quand celui-ci remet la fiche de salaire, ainsi que la preuve du paiement de celui-ci, à l’autorité compétente au plus tard dans les 3 mois suivant la fin du mois concerné. Le droit s’éteint s’il n’est pas exercé dans ce délai. 3 Si l’employeur a exercé son droit conformément à l’alinéa 2, les allocations non versées sont périmées 3 ans après la fin du mois pour lequel elles ont été demandées.
+
+### Art. 36B(22) Révocation et restitution <a id="art-36b"></a>
+
+1 La décision relative à l’allocation de retour en emploi est révoquée notamment si, en cours de mesure, l’employeur ne remplit plus les conditions prévues à l’article 32, lettres e à g, ou s’il apparaît qu’il ne les remplissait pas d’emblée. L’employeur est tenu de restituer à l’Etat la participation au salaire reçue. 2 La décision relative à l’allocation de retour en emploi est révoquée si, après la période d’essai, l’employeur notifie la résiliation du contrat de travail avant la fin de la mesure ou dans les 3 mois qui suivent. L’employeur est tenu de restituer à l’Etat la participation au salaire reçue. Sont réservés les cas de résiliation pour des motifs sérieux et justifiés. 3 La décision relative à l’allocation de retour en emploi est révoquée si le chômeur ne remplit plus ou ne remplissait pas d’emblée les conditions prévues à l’article 31.
+
+### Art. 37(22) Procédure <a id="art-37"></a>
+
+1 Lorsque les conditions des articles 31 et 32, lettres a à d, sont remplies, l’autorité compétente sollicite le préavis de la commission tripartite pour l’économie dépendant du conseil de surveillance du marché de l’emploi institué par la loi sur le service de l’emploi et la location de services, du 18 septembre 1992. 2 Ce préavis porte sur le respect des conditions posées à l’article 32, lettres e à g.
+
+### Art. 38(22) Financement <a id="art-38"></a>
+
+La charge financière de l’allocation de retour en emploi est assumée par l’Etat, qui fixe, dans le cadre de l’élaboration de son budget annuel, l’enveloppe à disposition de cette mesure.
 
 ## Chapitre V(18) Stage de requalification cantonal
 
@@ -306,9 +327,9 @@ Pour bénéficier d’un stage de requalification cantonal, le chômeur doit : (
 
 1 Le stage de requalification cantonal est limité à une durée de 6 mois. (18) 2 Pour les chômeurs de 50 ans et plus, cette durée peut être portée à 12 mois. (18) 3 A titre exceptionnel, la durée de la mesure peut être prolongée de 6 mois au maximum, si les possibilités de retour à l'emploi en sont augmentées de façon significative. Le chômeur ne dispose d'aucun droit à obtenir une telle prolongation. 4 La durée du stage de requalification accomplie durant le délai-cadre d’indemnisation fédérale est imputée sur les durées maximales prévues aux alinéas 1 et 2. (18)
 
-### Art. 45A(12) Procédure <a id="art-45a"></a>
+### Art. 45A(12) Déroulement du stage(22) <a id="art-45a"></a>
 
-1 Le chômeur doit s'inscrire auprès de l'autorité compétente au plus tard dans le mois qui suit la fin de son droit aux indemnités fédérales de chômage; les cas de rigueur demeurent réservés. 2 Le stage de requalification cantonal précise notamment :(18) a) les diverses mesures octroyées;
+1  (22) 2 Le stage de requalification cantonal précise notamment :(18) a) les diverses mesures octroyées;
 
 - b) les objectifs à atteindre par le chômeur;
 - c) les autres obligations mises à la charge de ce dernier et de l’entité qui l'occupe. 3 La procédure est définie pour le surplus par les organes compétents.
@@ -416,7 +437,7 @@ Le Conseil d’Etat prend toutes les mesures nécessaires pour l’exécution de
 
 ### Art. 55A(5) Dispositions transitoires <a id="art-55a"></a>
 
-1 Les personnes ayant épuisé leur droit aux indemnités fédérales sont en droit de bénéficier, en dérogation à l’article 32, alinéa 2, lettre c, d’une allocation de retour en emploi, dans la mesure où elles ont bénéficié d’une occupation temporaire entre le 5 août 1995 et le 5 août 1997 en vertu de la présente loi, antérieurement à sa modification intervenue le 6 juin 1997. Modification du 28 juin 2007 2 Les mesures cantonales octroyées avant l’entrée en vigueur de la loi 9922 du 28 juin 2007 modifiant la loi en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les dispositions du droit en vigueur au moment de leur attribution.(12) 3 Dès l’entrée en vigueur de la loi 9922 du 28 juin 2007 modifiant la loi en matière de chômage, du 11 novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.(12) Modifications du 11 mai 2012 4 Les mesures cantonales octroyées avant l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les dispositions du droit en vigueur au moment de leur attribution.(18) 5 Dès l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi en matière de chômage, du 11 novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.(18) Modifications du 18 septembre 2015 6 Les conventions de collaboration relatives aux emplois de solidarité conclues avec les institutions partenaires avant l’entrée en vigueur de la loi 11541, du 18 septembre 2015, modifiant la loi en matière de chômage, du 11 novembre 1983, doivent être adaptées aux nouvelles dispositions légales dans un délai de 6 mois dès l’entrée en vigueur de la loi 11541.(19)
+1 Les personnes ayant épuisé leur droit aux indemnités fédérales sont en droit de bénéficier, en dérogation à l’article 32, alinéa 2, lettre c, d’une allocation de retour en emploi, dans la mesure où elles ont bénéficié d’une occupation temporaire entre le 5 août 1995 et le 5 août 1997 en vertu de la présente loi, antérieurement à sa modification intervenue le 6 juin 1997. Modification du 28 juin 2007 2 Les mesures cantonales octroyées avant l’entrée en vigueur de la loi 9922 du 28 juin 2007 modifiant la loi en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les dispositions du droit en vigueur au moment de leur attribution.(12) 3 Dès l’entrée en vigueur de la loi 9922 du 28 juin 2007 modifiant la loi en matière de chômage, du 11 novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.(12) Modifications du 11 mai 2012 4 Les mesures cantonales octroyées avant l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les dispositions du droit en vigueur au moment de leur attribution.(18) 5 Dès l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi en matière de chômage, du 11 novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.(18) Modifications du 18 septembre 2015 6 Les conventions de collaboration relatives aux emplois de solidarité conclues avec les institutions partenaires avant l’entrée en vigueur de la loi 11541, du 18 septembre 2015, modifiant la loi en matière de chômage, du 11 novembre 1983, doivent être adaptées aux nouvelles dispositions légales dans un délai de 6 mois dès l’entrée en vigueur de la loi 11541.(19) Modifications du 1er juin 2017 7 Les mesures cantonales octroyées avant l’entrée en vigueur de la loi 11804, du 1 er juin 2017, modifiant la loi en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les dispositions du droit en vigueur au moment de leur attribution.(22) 8 Dès l’entrée en vigueur de la loi 11804, du 1 er juin 2017, modifiant la loi en matière de chômage, du 11 novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.(22)
 
 ### Art. 56(3) Clause abrogatoire <a id="art-56"></a>
 
@@ -481,3 +502,5 @@ Modifications :
 20\. a. : 45H/2 15.10.2015 19.12.2015
 
 21\. n. : 52A 07.04.2017 03.06.2017
+
+22\. n. : 14/3, 30/2, 31/4, 31/5, 34A, 36A, 36B, 55A/7, 55A/8; 01.06.2017 01.10.2017 n.t. : 14/2, 30/3, 31 (note), 32, 33, 34, 35, 36 (note), 36/2, 36/4, 37, 38, 45A (note); a. : 45A/1
