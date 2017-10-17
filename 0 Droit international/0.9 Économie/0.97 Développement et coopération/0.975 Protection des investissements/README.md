@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 100](https://img.shields.io/badge/Actes-100-A3261F)
+![Actes: 101](https://img.shields.io/badge/Actes-101-A3261F)
 
 ## Actes
 
@@ -108,3 +108,4 @@
 | [0.975.282.1](0.975.282.1%20Accord%20avec%20la%20R%C3%A9publique%20du%20Za%C3%AFre%20relatif%20%C3%A0%20la%20protection%20et%20%C3%A0%20l%27encouragement%E2%80%A6%20%281972%29.md) | Accord du 10 mars 1972 entre la Confédération suisse et la République du Zaïre relatif à la protection et à l'encouragement des investissements |  | 1973-05-10 | 1973-05-10 ([RO 1973 983](https://fedlex.data.admin.ch/eli/oc/1973/982_983_983)) |
 | [0.975.282.3](0.975.282.3%20Accord%20avec%20la%20R%C3%A9publique%20de%20Zambie%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%281994%29.md) | Accord du 3 août 1994 entre la Confédération suisse et la République de Zambie concernant la promotion et la protection réciproque des investissements |  | 1995-03-07 | 1995-03-07 ([RO 1998 2607](https://fedlex.data.admin.ch/eli/oc/1998/2607_2607_2607)) |
 | [0.975.282.7](0.975.282.7%20Accord%20avec%20la%20R%C3%A9publique%20du%20Zimbabwe%20concernant%20la%20promotion%20et%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 15 août 1996 entre la Confédération suisse et la République du Zimbabwe concernant la promotion et la protection réciproque des investissements (avec prot.) |  | 2001-02-09 | 2001-02-09 ([RO 2003 291](https://fedlex.data.admin.ch/eli/oc/2003/57)) |
+| [0.975.3](0.975.3%20Convention%20des%20Nations%20Unies%20sur%20la%20transparence%20dans%20l%27arbitrage%20entre%20investisseurs%20et%20%C3%89tats%E2%80%A6%20%282014%29.md) | Convention du 10 décembre 2014 des Nations Unies sur la transparence dans l'arbitrage entre investisseurs et États fondé sur des traités |  | 2017-10-18 | 2017-10-18 ([RO 2017 3083](https://fedlex.data.admin.ch/eli/oc/2017/304)) |
