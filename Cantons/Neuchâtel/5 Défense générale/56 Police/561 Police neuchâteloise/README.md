@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [561.1](561.1%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-05-31 | 2017-01-01 |
-| [561.10](561.10%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20police%20%28RELPol%29.md) | Règlement d'exécution de la loi sur la police | RELPol | 2005-06-01 | 2016-12-01 |
+| [561.10](561.10%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20police%20%28RELPol%29.md) | Règlement d'exécution de la loi sur la police | RELPol | 2005-06-01 | 2017-10-18 |
 | [561.100](561.100%20R%C3%A8glement%20sur%20l%27usage%20des%20armes%20par%20la%20police.md) | Règlement sur l'usage des armes par la police |  | 1988-12-05 | 1988-12-05 |
 | [561.11](561.11%20Arr%C3%AAt%C3%A9%20fixant%20le%20tarif%20des%20%C3%A9moluments%20de%20la%20police%20neuch%C3%A2teloise.md) | Arrêté fixant le tarif des émoluments de la police neuchâteloise |  | 2014-01-01 | 2016-12-01 |
 | [561.12](561.12%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20gestion%20administrative%20et%20financi%C3%A8re%20des%20contrats%20de%20raccordement%E2%80%A6.md) | Arrêté relatif à la gestion administrative et financière des contrats de raccordement des installations de détection incendie et de gaz à la centrale neuchâteloise relatif à la gestion d’urgence |  | 2017-07-01 | 2017-07-01 |
