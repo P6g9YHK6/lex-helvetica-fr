@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2016-10-22"
+version_date: "2017-10-21"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -272,11 +272,11 @@ Le corps électoral communal élit :
 
 ### Art. 56 Initiative constitutionnelle <a id="art-56"></a>
 
-1 4% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution. 2 La proposition peut être rédigée de toutes pièces (initiative formulée) ou conçue en termes généraux et susceptible de formulation par une révision de la constitution (initiative non formulée). Une initiative partiellement formulée est considérée comme non formulée. 3 Une initiative constitutionnelle ne peut être transformée en initiative législative postérieurement à la publication de son lancement.
+1 3% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution. (4) 2 La proposition peut être rédigée de toutes pièces (initiative formulée) ou conçue en termes généraux et susceptible de formulation par une révision de la constitution (initiative non formulée). Une initiative partiellement formulée est considérée comme non formulée. 3 Une initiative constitutionnelle ne peut être transformée en initiative législative postérieurement à la publication de son lancement.
 
 ### Art. 57 Initiative législative <a id="art-57"></a>
 
-1 3% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres. 2 L’initiative peut être formulée ou non formulée. Une initiative partiellement formulée est considérée comme non formulée.
+1 2% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres. (4) 2 L’initiative peut être formulée ou non formulée. Une initiative partiellement formulée est considérée comme non formulée.
 
 ### Art. 58 Clause de retrait <a id="art-58"></a>
 
@@ -322,7 +322,7 @@ Les révisions de la constitution sont soumises d’office au corps électoral.
 
 ### Art. 67 Référendum facultatif <a id="art-67"></a>
 
-1 Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral si le référendum est demandé par 3% des titulaires des droits politiques. 2 Sont également soumises au corps électoral si le référendum est demandé par 500 titulaires des droits politiques :
+1 Les lois, ainsi que les autres actes du Grand Conseil prévoyant des dépenses, sont soumis au corps électoral si le référendum est demandé par 2% des titulaires des droits politiques. (4) 2 Sont également soumises au corps électoral si le référendum est demandé par 500 titulaires des droits politiques :
 
 - a) les lois qui ont pour objet un nouvel impôt ou qui portent sur la modification du taux ou de l’assiette d’un impôt existant;
 - b) les lois qui comportent une modification de la législation sur le logement, la protection des locataires et l’habitat, y compris les voies de droit en la matière. 3 Les objets visés au présent article sont également soumis au corps électoral si le Grand Conseil le décide à la majorité des deux tiers des voix exprimées, les abstentions n’étant pas prises en considération, mais au moins à la majorité de ses membres.
@@ -345,9 +345,9 @@ Le référendum est exclu contre la loi annuelle sur les dépenses et les recett
 
 1 Peuvent demander au conseil municipal de délibérer sur un objet déterminé :
 
-- a) 20% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
-- b) 10% des titulaires des droits politiques, mais au moins 1 000 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-- c) 5% des titulaires des droits politiques, mais au moins 3 000 et au plus 4 000 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques, 2 La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer. 3 Les articles 58 et 59 sont applicables.
+- a) 16% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
+- b) 8% des titulaires des droits politiques, mais au moins 800 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
+- c) 4% des titulaires des droits politiques, mais au moins 2 400 et au plus 3 200 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques. (4) 2 La loi définit les matières dans lesquelles le droit d’initiative peut s’exercer. 3 Les articles 58 et 59 sont applicables.
 
 ### Art. 72 Examen de la validité <a id="art-72"></a>
 
@@ -379,9 +379,9 @@ Si le corps électoral accepte une initiative ou un contreprojet non formulé, l
 
 1 Les délibérations des conseils municipaux sont soumises au corps électoral communal si le référendum est demandé par :
 
-- a) 20% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
-- b) 10% des titulaires des droits politiques, mais au moins 1 000 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
-- c) 5% des titulaires des droits politiques, mais au moins 3 000 et au plus 4 000 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques. 2 L’article 68 est applicable.
+- a) 16% des titulaires des droits politiques dans les communes de moins de 5 000 titulaires des droits politiques;
+- b) 8% des titulaires des droits politiques, mais au moins 800 d’entre eux, dans les communes de 5 000 à 30 000 titulaires des droits politiques;
+- c) 4% des titulaires des droits politiques, mais au moins 2 400 et au plus 3 200 d’entre eux, dans les communes de plus de 30 000 titulaires des droits politiques. (4) 2 L’article 68 est applicable.
 
 ### Art. 78 Budget <a id="art-78"></a>
 
@@ -932,7 +932,7 @@ L’Etat assure la sécurité et l’ordre public.
 
 ### Art. 187 Agriculture <a id="art-187"></a>
 
-1 L’Etat encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité. 2 Il promeut lesproduits agricoles du canton. 3 Il soutient la formation et l’emploi dans l’agriculture.
+1 L’Etat encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité. 2 Il promeut les produits agricoles du canton. 3 Il soutient la formation et l’emploi dans l’agriculture.
 
 ### Art. 188 Consommation <a id="art-188"></a>
 
@@ -1179,4 +1179,4 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
 ## Modifications et commentaire :
 
-## a. ad 229/2, 231 : (autre date d’entrée en vigueur) 14.10.2012 14.10.2012 1. n.t. : 222/2 28.02.2016 30.03.2016 2. n. : 192A 05.06.2016 02.07.2016 3. n.t. : 55/5 25.09.2016 22.10.2016
+## a. ad 229/2, 231 : (autre date d’entrée en vigueur) 14.10.2012 14.10.2012 1. n.t. : 222/2 28.02.2016 30.03.2016 2. n. : 192A 05.06.2016 02.07.2016 3. n.t. : 55/5 25.09.2016 22.10.2016 4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 24.09.2017 21.10.2017
