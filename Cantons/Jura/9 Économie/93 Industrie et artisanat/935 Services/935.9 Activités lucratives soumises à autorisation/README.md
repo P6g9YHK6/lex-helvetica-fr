@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [935.921.1](935.921.1%20Ordonnance%20concernant%20les%20agences%20matrimoniales.md) | Ordonnance concernant les agences matrimoniales |  | 2000-01-01 | 2007-01-01 |
-| [935.955.1](935.955.1%20Ordonnance%20concernant%20les%20entreprises%20de%20pompes%20fun%C3%A8bres.md) | Ordonnance concernant les entreprises de pompes funèbres |  | 1979-01-01 | 2007-01-01 |
 | [935.976.1](935.976.1%20Ordonnance%20concernant%20la%20d%C3%A9tention%20et%20la%20conduite%20de%20taxis%20dans%20les%20communes.md) | Ordonnance concernant la détention et la conduite de taxis dans les communes |  | 1979-01-01 | 1979-01-01 |
 | [935.991.1](935.991.1%20Ordonnance%20concernant%20l%E2%80%99exercice%20du%20m%C3%A9tier%20de%20nettoyeur%20d%E2%80%99onglons.md) | Ordonnance concernant l’exercice du métier de nettoyeur d’onglons |  | 1979-01-01 | 1979-01-01 |
 | [935.991.2](935.991.2%20Ordonnance%20concernant%20l%E2%80%99exercice%20de%20la%20mar%C3%A9chalerie.md) | Ordonnance concernant l’exercice de la maréchalerie |  | 1979-01-01 | 1979-01-01 |
