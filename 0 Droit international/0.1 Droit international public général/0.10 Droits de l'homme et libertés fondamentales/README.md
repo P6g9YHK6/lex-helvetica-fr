@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [0.101.2](0.101.2%20R%C3%A8glement%20de%20la%20Cour%20europ%C3%A9enne%20des%20droits%20de%20l%27homme%20%281998%29.md) | Règlement de la Cour européenne des droits de l'homme du 4 novembre 1998 |  | 2006-07-01 | 2009-12-01 ([RO 2010 73](https://fedlex.data.admin.ch/eli/oc/2010/23)) |
 | [0.101.3](0.101.3%20Accord%20europ%C3%A9en%20concernant%20les%20personnes%20participant%20aux%20proc%C3%A9dures%20devant%20la%20Cour%20europ%C3%A9enne%E2%80%A6%20%281996%29.md) | Accord européen du 5 mars 1996 concernant les personnes participant aux procédures devant la Cour européenne des droits de l'homme |  | 1999-01-01 | 2016-04-28 ([RO 2016 1319](https://fedlex.data.admin.ch/eli/oc/2016/261)) |
 | [0.102](0.102%20Charte%20europ%C3%A9enne%20de%20l%27autonomie%20locale%20%281985%29.md) | Charte européenne de l'autonomie locale du 15 octobre 1985 |  | 2005-06-01 | 2016-04-28 ([RO 2005 2391](https://fedlex.data.admin.ch/eli/oc/2005/411)) |
+| [0.102.1](0.102.1%20Protocole%20additionnel%20%C3%A0%20la%20Charte%20europ%C3%A9enne%20de%20l%27autonomie%20locale%20sur%20le%20droit%20de%20participer%E2%80%A6%20%282009%29.md) | Protocole additionnel du 16 novembre 2009 à la Charte européenne de l'autonomie locale sur le droit de participer aux affaires des collectivités locales |  | 2017-11-01 | 2017-11-01 ([RO 2017 4843](https://fedlex.data.admin.ch/eli/oc/2017/521)) |
 | [0.103.1](0.103.1%20Pacte%20international%20relatif%20aux%20droits%20%C3%A9conomiques%2C%20sociaux%20et%20culturels%20%281966%29.md) | Pacte international du 16 décembre 1966 relatif aux droits économiques, sociaux et culturels |  | 1992-09-18 | 2015-03-13 ([RO 2015 989](https://fedlex.data.admin.ch/eli/oc/2015/184)) |
 | [0.103.2](0.103.2%20Pacte%20international%20relatif%20aux%20droits%20civils%20et%20politiques%20%281966%29.md) | Pacte international du 16 décembre 1966 relatif aux droits civils et politiques |  | 1992-09-18 | 2017-03-27 ([RO 2017 2247](https://fedlex.data.admin.ch/eli/oc/2017/208)) |
 | [0.103.22](0.103.22%20Deuxi%C3%A8me%20protocole%20facultatif%20se%20rapportant%20au%20Pacte%20international%20relatif%20aux%20droits%20civils%E2%80%A6%20%281989%29.md) | Deuxième protocole facultatif du 15 décembre 1989 se rapportant au Pacte international relatif aux droits civils et politiques, visant à abolir la peine de mort |  | 1994-09-16 | 2016-12-30 ([RO 2017 109](https://fedlex.data.admin.ch/eli/oc/2017/30)) |
