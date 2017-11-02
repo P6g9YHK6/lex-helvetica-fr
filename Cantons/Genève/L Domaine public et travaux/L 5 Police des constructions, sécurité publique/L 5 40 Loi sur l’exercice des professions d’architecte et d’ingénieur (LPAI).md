@@ -4,7 +4,7 @@ nr: "L 5 40"
 title: "Loi sur l’exercice des professions d’architecte et d’ingénieur"
 short: "LPAI"
 link: "https://www.lexfind.ch/fe/de/tol/30974"
-version_date: "2017-05-13"
+version_date: "2017-11-03"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -162,3 +162,6 @@ a. : 4/1d (d. : 4/1e >> 4/1d), 11/2b (d. : 11/2c-d >> 11/2b-c)
 | 11. n.t. : 4, 9/2a, 9/2b, 9/2c, 9/2d, 9/2e, 9/2f, 9/3, 9/4, 18/1; | 17.03.2017 | 13.05.2017 |
 
 a. :18/2
+
+| 12. n.t. : 4/1a, 4/1b (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/22/2017) | 03.11.2017 | 03.11.2017 |
+|---|---|---|
