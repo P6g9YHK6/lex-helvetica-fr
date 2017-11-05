@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [930.113](930.113%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20r%C3%A9cipients%20%C3%A0%20pression%20simples%20%28Ordonnance%20sur%20les%20r%C3%A9cipients%E2%80%A6.md) | Ordonnance du 25 novembre 2015 sur la sécurité des récipients à pression simples (Ordonnance sur les récipients à pression, OSRP) | OSRP | 2016-04-20 | 2016-04-20 ([RO 2016 227](https://fedlex.data.admin.ch/eli/oc/2016/27)) |
 | [930.114](930.114%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20%C3%A9quipements%20sous%20pression%20%28Ordonnance%20sur%20les%20%C3%A9quipements%20sous%E2%80%A6.md) | Ordonnance du 25 novembre 2015 sur la sécurité des équipements sous pression (Ordonnance sur les équipements sous pression, OSEP) | OSEP | 2016-07-19 | 2016-07-19 ([RO 2016 233](https://fedlex.data.admin.ch/eli/oc/2016/28)) |
 | [930.115](930.115%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20%C3%A9quipements%20de%20protection%20individuelle%20%28Ordonnance%20sur%20les%20EPI%2C%20OEPI%29.md) | Ordonnance du 25 octobre 2017 sur la sécurité des équipements de protection individuelle (Ordonnance sur les EPI, OEPI) | OEPI | 2017-11-06 | 2017-11-06 ([RO 2017 5859](https://fedlex.data.admin.ch/eli/oc/2017/635)) |
+| [930.116](930.116%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20des%20appareils%20%C3%A0%20gaz%20%28Ordonnance%20sur%20les%20appareils%20%C3%A0%20gaz%2C%20OAG%29.md) | Ordonnance du 25 octobre 2017 sur la sécurité des appareils à gaz (Ordonnance sur les appareils à gaz, OAG) | OAG | 2017-11-06 | 2017-11-06 ([RO 2017 5865](https://fedlex.data.admin.ch/eli/oc/2017/636)) |
