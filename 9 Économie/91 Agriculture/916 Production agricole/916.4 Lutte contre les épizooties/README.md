@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [916.40](916.40%20Loi%20sur%20les%20%C3%A9pizooties%20%28LFE%29.md) | Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE) | LFE | 1967-01-01 | 2017-05-01 ([RO 2017 249](https://fedlex.data.admin.ch/eli/oc/2017/62)) |
 | [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2017-05-01 ([RO 2017 339](https://fedlex.data.admin.ch/eli/oc/2017/64)) |
+| [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20la%20propagation%20de%20la%20fi%C3%A8vre%E2%80%A6%20%282017%29.md) | Ordonnance de l'OSAV du 10 novembre 2017 instituant des mesures destinées à prévenir la propagation de la fièvre catarrhale du mouton |  | 2017-11-11 | 2017-11-11 ([RO 2017 5881](https://fedlex.data.admin.ch/eli/oc/2017/640)) |
 | [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20%28maladie%E2%80%A6%20%282008%29.md) | Ordonnance de l'OVF du 23 mai 2008 concernant la vaccination contre la fièvre catarrhale du mouton (maladie de la langue bleue) en 2008 |  | 2008-06-01 | 2008-06-01 ([RO 2008 2303](https://fedlex.data.admin.ch/eli/oc/2008/335)) |
 | [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20en%202009.md) | Ordonnance de l'OVF du 14 janvier 2009 concernant la vaccination contre la fièvre catarrhale du mouton en 2009 |  | 2009-02-01 | 2009-02-01 ([RO 2009 3543](https://fedlex.data.admin.ch/eli/oc/2009/440)) |
 | [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OVF%20concernant%20la%20vaccination%20contre%20la%20fi%C3%A8vre%20catarrhale%20du%20mouton%20en%202010.md) | Ordonnance de l'OVF du 13 janvier 2010 concernant la vaccination contre la fièvre catarrhale du mouton en 2010 |  | 2010-02-01 | 2010-02-01 ([RO 2010 397](https://fedlex.data.admin.ch/eli/oc/2010/46)) |
