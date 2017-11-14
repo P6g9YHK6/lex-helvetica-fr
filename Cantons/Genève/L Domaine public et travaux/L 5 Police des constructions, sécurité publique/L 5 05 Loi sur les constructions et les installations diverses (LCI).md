@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2017-07-29"
+version_date: "2017-11-15"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -110,17 +110,7 @@ Publication 1 Toutes les demandes d’autorisation sont rendues publiques par un
 - b) les nouveaux locaux remplissent les conditions de salubrité et de sécurité requises par leur destination;
 - c) le caractère, l’harmonie et l’aménagement du quartier et le caractère esthétique de la construction autorisent cette mesure.
 
-### Art. 12A(18) Logements sociaux <a id="art-12a"></a>
-
-Le département peut déroger aux dispositions de la présente loi pour permettre d’abaisser le coût de construction des logements sociaux. Ces dérogations ne doivent pas affecter la sécurité et la salubrité des constructions ni les qualités minimales des logements fixés à l’article 25 de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977.
-
-### Art. 12B(18) <a id="art-12b"></a>
-
-L’article 12A est applicable dès son entrée en vigueur aux demandes en cours d’instruction.
-
-### Art. 12C(18) Durée de validité <a id="art-12c"></a>
-
-1 Les dispositions de l’article 12A restent en vigueur pendant 3 ans à dater de la promulgation de la présente loi. A l’échéance d’une période expérimentale de 2 ans, le Conseil d’Etat devra établir un rapport d’évaluation qui devra être communiqué au Grand Conseil dans un délai de 6 mois. Si, à l’échéance d’un nouveau délai de 6 mois dès réception du rapport du Conseil d’Etat, le Grand Conseil n’a pas adopté l’article 12A de manière définitive, les articles 12A et suivants seront automatiquement abrogés. 2 Le Conseil d’Etat présente au Grand Conseil un rapport annuel sur les effets de la loi et la nature des dérogations accordées.
+## [Art. 12A, 12B, 12C](67)
 
 ### Art. 12D(59) Eclairage des combles <a id="art-12d"></a>
 
@@ -220,9 +210,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ### Art. 25 Distances aux limites de propriétés <a id="art-25"></a>
 
-1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m
-
-2 Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m
+1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m 2 Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m
 
 3 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.(41) 4 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4).(41) 5 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.(41)
 
@@ -242,7 +230,9 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 3 Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.(41) 4 Pour les quartiers de Sécheron-est, Grand-Pré/Servette/Prairie, Saint-Jean/Les Délices, La Jonction, Arve/Acacias, Carouge-est, Malagnou, Les Vollandes et avenue de la Roseraie/avenue de Champel, le département établit, après consultation de la commune et de la commission des monuments, de la nature et des sites, des cartes indicatives des immeubles susceptibles d'être surélevés. La délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble concerné.(41) 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m les trois quarts de la distance fixée entre alignements
 
-La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 2 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m (H ≤ 21). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 27 m (H ≤ 27).(41) 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.(41)
+La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 29, alinéa 2
+
+6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 21 m (H ≤ 21). Afin de permettre la construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 27 m (H ≤ 27).(41) 7 Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.(41)
 
 ## Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -429,7 +419,9 @@ Les immeubles d’habitation doivent être pourvus d’une installation de buand
 
 1 Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale de façade dont la hauteur est définie à l’article 61.(60) 2 Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
 
-### Art. 61 Dimensions du gabarit 1 (60) <a id="art-61"></a>
+### Art. 61 Dimensions du gabarit <a id="art-61"></a>
+
+## 1 (60)
 
 2 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée entre alignements augmentée de 1 m (H ≤ ½ D + 1).(60) 3 La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l’article 69 (H ≤ D + 1).(54) 4 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 10 m au niveau supérieur de la dalle de couverture; restent toutefois réservées les dispositions des plans localisés de quartier et celles des articles 10 et 11 en ce qui concerne les constructions agricoles et les édifices d’utilité publique, notamment les églises, les salles de réunions et les cliniques.
 
@@ -585,7 +577,7 @@ Sous réserve des dispositions spéciales de la présente section, les dispositi
 
 ### Art. 92 Reconstruction <a id="art-92"></a>
 
-Principe 1 Afin de conserver l’homogénéité de l’architecture, la hauteur des corniches et le nombre de niveaux des immeubles reconstruits au sein des ensembles visés à l’article 89 doivent être maintenus. Dérogation 2 Une dérogation quant au nombre de niveaux peut être accordée par le département si l’esthétique de l’ensemble le justifie.
+Principe 1 Afin de conserver l’homogénéité de l’architecture, la hauteur des corniches et le nombre de niveaux des immeubles reconstruits au sein des ensembles visés à l’article 89 doivent être maintenus. 2 Une dérogation quant au nombre de niveaux peut être accordée par le département si l’esthétique de l’ensemble le justifie.
 
 ### Art. 93(36) Préavis <a id="art-93"></a>
 
@@ -639,9 +631,7 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 
 ### Art. 101 Distances aux limites de propriétés <a id="art-101"></a>
 
-1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m
-
-2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.(45)
+1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.(45)
 
 ### Art. 102 Vides d’étages <a id="art-102"></a>
 
@@ -1049,3 +1039,4 @@ n.t. : 3A/2, 4/1
 | 64. n.t. : 108A/1 | 23.09.2016 | 19.11.2016 |
 | 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) | 15.04.2017 | 15.04.2017 |
 | 66. n. : 1/8 | 12.05.2017 | 29.07.2017 |
+| 67. a. : 12A, 12B, 12C | 15.11.2017 | 15.11.2017 |

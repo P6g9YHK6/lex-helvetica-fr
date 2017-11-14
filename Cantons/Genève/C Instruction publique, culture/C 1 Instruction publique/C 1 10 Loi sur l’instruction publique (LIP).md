@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2017-01-01"
+version_date: "2017-11-15"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -740,7 +740,7 @@ Généralités 1 Le Conseil d’Etat est l’autorité de nomination. Il peut d�
 
 ### Art. 131 Engagement <a id="art-131"></a>
 
-1 Le Conseil d’Etat engage les membres du corps enseignant et fixe leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles, du 12 juin 2002. Il peut déléguer cette compétence aux directions générales. 2 Le Conseil d’Etat fixe les conditions d’engagement.
+1 Le Conseil d’Etat engage les membres du corps enseignant et fixe leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B(3), du 12 juin 2002. Il peut déléguer cette compétence aux directions générales. 2 Le Conseil d’Etat fixe les conditions d’engagement.
 
 ### Art. 132 Stages dans l’enseignement primaire et dans l’enseignement spécialisé <a id="art-132"></a>
 
@@ -846,3 +846,4 @@ Modifications :
 | 1. n.t. : 147 | 16.10.2015 | 19.12.2015 |
 |---|---|---|
 | 2. n. : 111/4; n.t. : 111/1, 113 | 18.03.2016 | 01.01.2017 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (131/1) | 15.11.2017 | 15.11.2017 |
