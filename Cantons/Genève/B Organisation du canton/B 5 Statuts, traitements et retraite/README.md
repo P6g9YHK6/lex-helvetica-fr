@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
 
 ## Actes
 
@@ -40,4 +40,3 @@
 | [B 5 33.01](B%205%2033.01%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20la%20Caisse%20de%20pr%C3%A9voyance%20des%20fonctionnaires%20de%20police%20et%20de%20la%20prison%20%28RCPFP%29.md) | Règlement général de la Caisse de prévoyance des fonctionnaires de police et de la prison | RCPFP | 2014-01-01 | 2014-01-01 |
 | [B 5 35](B%205%2035%20Loi%20concernant%20un%20pont-retraite%20en%20faveur%20du%20personnel%20assur%C3%A9%20par%20la%20Caisse%20de%20pr%C3%A9voyance%E2%80%A6%20%28LPRCP%29.md) | Loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires | LPRCP | 2011-01-01 | 2017-03-01 |
 | [B 5 40](B%205%2040%20Loi%20concernant%20la%20Fondation%20de%20pr%C3%A9voyance%20en%20faveur%20du%20personnel%20des%20Transports%20publics%E2%80%A6%20%28LFPTPG%29.md) | Loi concernant la Fondation de prévoyance en faveur du personnel des Transports publics genevois | LFPTPG | 2014-01-01 | 2014-01-01 |
-| [B 5 40.01](B%205%2040.01%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20la%20Fondation%20de%20pr%C3%A9voyance%20en%20faveur%20du%20personnel%20des%20Transports%20publics%E2%80%A6%20%28RFPTPG%29.md) | Règlement général de la Fondation de prévoyance en faveur du personnel des Transports publics genevois | RFPTPG | 2014-01-01 | 2014-01-01 |
