@@ -4,7 +4,7 @@ nr: "L 4 19"
 title: "Loi sur la protection générale et l’aménagement des rives de la Versoix"
 short: "LPRVers"
 link: "https://www.lexfind.ch/fe/de/tol/30977"
-version_date: "2016-05-17"
+version_date: "2017-11-18"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -62,9 +62,9 @@ Sauf dispositions contraires contenues dans les plans de secteurs, aucune constr
 - b) l'aménagement de structure d'accueil, de chemins pédestres, d’emplacements pour les promeneurs et pistes cavalières;
 - c) la réalisation de certains ouvrages utiles au cours d'eau, à la protection des milieux naturels ou contre l'érosion.
 
-## Art. 7 Autorisation de construire <a id="art-7"></a>
+## Art. 7(10) Autorisation de construire <a id="art-7"></a>
 
-Les requêtes en autorisation de construire font l'objet d'un préavis, notamment de la commune concernée, de la commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique. Dans le périmètre des zones dangereuses dues aux crues délimitées par le plan visé à l'article 2, alinéa 1, la délivrance des autorisations de construire peut être subordonnée à des mesures de protection contre les dangers dus aux crues ou à des mesures d’assainissement du site.
+1 Les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet, notamment, d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique. Dans le périmètre des zones dangereuses dues aux crues délimitées par le plan visé à l’article 2, alinéa 1, la délivrance des autorisations de construire peut être subordonnée à des mesures de protection contre les dangers dus aux crues ou à des mesures d’assainissement du site. 2 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à la direction générale de l’agriculture et de la nature, ainsi qu’à la commission consultative de la diversité biologique.
 
 ## Art. 8 Terres agricoles <a id="art-8"></a>
 
@@ -116,3 +116,4 @@ Modifications :
 | 7. n.t. : rectification selon 7C/1, B 2 05 (15) | 04.03.2013 | 04.03.2013 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (8, 13/1, 13/2) | 15.05.2014 | 15.05.2014 |
 | 9. n.t. : 9 | 18.03.2016 | 17.05.2016 |
+| 10. n.t. : 7 | 22.09.2017 | 18.11.2017 |
