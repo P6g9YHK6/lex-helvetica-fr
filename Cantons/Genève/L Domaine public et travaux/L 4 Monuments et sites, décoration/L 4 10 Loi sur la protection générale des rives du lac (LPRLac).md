@@ -4,7 +4,7 @@ nr: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 short: "LPRLac"
 link: "https://www.lexfind.ch/fe/de/tol/31689"
-version_date: "2016-11-19"
+version_date: "2017-11-18"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -82,9 +82,9 @@ Toute division parcellaire peut être subordonnée au dépôt d’une demande pr
 - c) les aménagements extérieurs tels que voies d’accès et places de parc;
 - d) le calcul du rapport des surfaces.
 
-## Art. 13(12) Dérogation <a id="art-13"></a>
+## Art. 13(14) Dérogation <a id="art-13"></a>
 
-Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11 de la présente loi après consultation de la commune, de la commission des monuments, de la nature et des sites, le cas échéant de la direction générale de l'agriculture et de la nature, de la direction générale de l'eau et de la commission consultative de la diversité biologique.
+1 Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11. 2 Dans ce cadre, les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant de la direction générale de l’agriculture et de la nature, ainsi que de la commission consultative de la diversité biologique. 3 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à la direction générale de l’agriculture et de la nature, ainsi qu’à la commission consultative de la diversité biologique.
 
 ## Art. 14 Restrictions du droit de propriété <a id="art-14"></a>
 
@@ -118,3 +118,6 @@ Modifications :
 | 13. n. : 2A, (d. : 6/3 >> 6/4) 6/3; | 23.09.2016 | 19.11.2016 |
 
 n.t. : 2, 5, 6/4
+
+| 14. n.t. : 13 | 22.09.2017 | 18.11.2017 |
+|---|---|---|

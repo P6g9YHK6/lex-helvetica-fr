@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2015-12-19"
+version_date: "2017-11-18"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -72,7 +72,7 @@ Les représentants de l’autorité compétente peuvent visiter et examiner, moy
 
 #### Art. 9 Effets <a id="art-9"></a>
 
-1 Les immeubles inscrits à l’inventaire doivent être maintenus et leurs éléments dignes d’intérêt préservés. L’article 90, alinéa 1, de la loi sur les constructions et installations diverses est applicable par analogie aux travaux exécutés dans ces immeubles. Restent réservés les cas d’intérêt public.(17) 2 Toute personne qui envisage d’exécuter des travaux sur un immeuble porté à l’inventaire doit annoncer son intention en temps utile à l’autorité compétente. (17) 3 Pendant l’enquête, aucun travail ne peut être exécuté sur un immeuble porté à l’inventaire. (17) 4 Sous réserve de l’ouverture d’une procédure en vue de mesures de classement dans un délai de 3 mois dès la date de réception de l’annonce des travaux projetés, ceux-ci sont libérés de la restriction résultant de l’alinéa 3, à moins qu’ils ne soient soumis à autorisation.(21) 5 Lorsque les travaux annoncés, qui ne sont pas soumis à autorisation, n’ont pas été exécutés ou entrepris dans un délai de 15 mois dès l’échéance visée à l’alinéa 4, la levée de la restriction résultant de l’alinéa 3 devient caduque.(21)
+1 Les immeubles inscrits à l’inventaire doivent être maintenus et leurs éléments dignes d’intérêt préservés. Les articles 90, alinéa 1, et 93, alinéas 1, 2 et 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables par analogie aux travaux exécutés dans ces immeubles. Restent réservés les cas d’intérêt public.(41) 2 Toute personne qui envisage d’exécuter des travaux sur un immeuble porté à l’inventaire doit annoncer son intention en temps utile à l’autorité compétente. (17) 3 Pendant l’enquête, aucun travail ne peut être exécuté sur un immeuble porté à l’inventaire. (17) 4 Sous réserve de l’ouverture d’une procédure en vue de mesures de classement dans un délai de 3 mois dès la date de réception de l’annonce des travaux projetés, ceux-ci sont libérés de la restriction résultant de l’alinéa 3, à moins qu’ils ne soient soumis à autorisation.(21) 5 Lorsque les travaux annoncés, qui ne sont pas soumis à autorisation, n’ont pas été exécutés ou entrepris dans un délai de 15 mois dès l’échéance visée à l’alinéa 4, la levée de la restriction résultant de l’alinéa 3 devient caduque.(21)
 
 ### Section 3 Classement
 
@@ -238,7 +238,7 @@ Le Conseil d’Etat tient compte, dans l’application de la présente loi, des 
 - c) les cheminements ouverts au public ainsi que les voies d’accès à un site ou à un point de vue;
 - d) les réserves naturelles.
 
-3 A défaut d’autres règles fixées dans le plan de site ou son règlement, l’article 90, alinéa 1, de la loi sur les constructions et installations diverses est applicable par analogie aux travaux exécutés dans les immeubles déclarés maintenus, sous réserve des cas d’intérêt public.(17) 4 Les immeubles maintenus au sens de l’alinéa 2, lettre a, ne peuvent, sans l’autorisation du Conseil d’Etat, être démolis, transformés ou faire l’objet de réparations importantes. (17)
+3 A défaut d’autres règles fixées dans le plan de site ou son règlement, les articles 90, alinéa 1, et 93, alinéas 1, 2 et 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables par analogie aux travaux exécutés dans les immeubles déclarés maintenus, sous réserve des cas d’intérêt public.(41) 4 Les immeubles maintenus au sens de l’alinéa 2, lettre a, ne peuvent, sans l’autorisation du Conseil d’Etat, être démolis, transformés ou faire l’objet de réparations importantes. (17)
 
 #### Art. 39(27) <a id="art-39"></a>
 
@@ -291,9 +291,7 @@ Par bâtiment présentant un intérêt sur le plan du patrimoine, il faut en pri
 
 Le crédit est utilisé sous forme de subventions aux propriétaires d'immeubles.
 
-##### Art. 42E(40) Commission d’attribution(22) <a id="art-42e"></a>
-
-La commission des monuments, de la nature et des sites est chargée de préaviser l'attribution de subventions.
+##### Art. 42E(41) <a id="art-42e"></a>
 
 ##### Art. 42F Ayants droit(22) <a id="art-42f"></a>
 
@@ -303,9 +301,9 @@ La commission des monuments, de la nature et des sites est chargée de préavise
 
 1 Une subvention peut être accordée si les travaux concernés répondent aux buts définis à l'article 42A. 2 La subvention accordée ne pourra pas être répercutée sur les loyers. 3 La subvention est fixée avant les travaux; elle est payée après que le département a contrôlé la conformité des travaux réalisés avec ceux autorisés.
 
-##### Art. 42H Décision(22) <a id="art-42h"></a>
+##### Art. 42H(41) Décision <a id="art-42h"></a>
 
-1 Le département, sur préavis de la commission des monuments, de la nature et des sites, statue sur chaque demande de subvention. (40) Voie de recours 2 Cette décision est susceptible d’un recours au Conseil d’Etat dans les 10 jours dès sa notification. (31)
+Le département statue sur chaque demande de subvention.
 
 ## Chapitre VII Autorités
 
@@ -332,15 +330,15 @@ Le Conseil d’Etat désigne, par voie réglementaire, l’autorité chargée de
 
 ### Art. 47 Compétence <a id="art-47"></a>
 
-1 La commission est consultative. Elle donne son préavis sur tous les objets qui, à raison de la matière, sont de son ressort. 2 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi. 3 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ou occasionnelles. 4 En matière d'autorisations de construire instruites selon la procédure accélérée, sauf exception, le préavis de la commission est exprimé, sur délégation, par le service spécialisé concerné. Si nécessaire, les exceptions sont définies par ladite commission.(39)
+1 La commission des monuments, de la nature et des sites est consultative. Elle donne son préavis sur tous les objets qui, en raison de la matière, sont de son ressort. Elle se prononce en principe une seule fois sur chaque demande d’autorisation, les éventuels préavis complémentaires étant donnés par l’office du patrimoine et des sites par délégation de la commission.(41) 2 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi. 3 Elle peut déléguer ses pouvoirs à des sous-commissions permanentes ainsi qu’à l’office du patrimoine et des sites. (41)
 
 ### Art. 48 Attributions et fonctionnement <a id="art-48"></a>
 
 Le Conseil d’Etat fixe, par voie réglementaire, les attributions spécifiques et le mode de fonctionnement de la commission des monuments, de la nature et des sites.
 
-### Art. 49(32) Rapport annuel <a id="art-49"></a>
+### Art. 49(41) Rapport annuel <a id="art-49"></a>
 
-Le rapport rédigé par la commission conformément à l’article 14, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009, est transmis par le Conseil d’Etat au Grand Conseil.
+Le rapport rédigé par la commission des monuments, de la nature et des sites conformément à l’article 14, alinéa 2, de la loi sur les commissions officielles, du 18 septembre 2009, est transmis au Conseil d’Etat et rendu public.
 
 ## Chapitre VIII Mesures administratives, sanctions, recouvrement des amendes et des frais
 
@@ -380,7 +378,7 @@ L’exécution des ordres ou des travaux ne dégage en rien la responsabilité d
 
 #### Art. 56 Amendes <a id="art-56"></a>
 
-1 Est passible d’une amende administrative de 20 F à 40 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 20 francs à 40 000 francs tout contrevenant :
 
 - a) à la présente loi;
 - b) aux règlements et arrêtés édictés en vertu de la présente loi;
@@ -420,7 +418,7 @@ Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont soli
 
 Les communes et les associations d’importance cantonale et actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.
 
-## Chapitre X Dispositions finales
+## Chapitre X Dispositions finales et transitoires
 
 ### Art. 64 Mention au registre foncier <a id="art-64"></a>
 
@@ -444,17 +442,13 @@ La loi pour la conservation des monuments et la protection des sites, du 19 juin
 
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
-### Chapitre XI(21) Dispositions transitoires
-
-#### Art. 70(21) Immeubles classés selon la loi de 1920 <a id="art-70"></a>
+### Art. 70(21) Immeubles classés selon la loi de 1920 <a id="art-70"></a>
 
 Sont et demeurent classés, en vertu de la présente loi, les monuments et les sites classés en vertu de la loi pour la conservation des monuments et la protection des sites, du 19 juin 1920.
 
-#### Art. 71(21) Immeubles maintenus selon un plan de site <a id="art-71"></a>
+### Art. 71(21) Immeubles maintenus selon un plan de site <a id="art-71"></a>
 
 A défaut d’autres règles fixées dans le plan de site ou son règlement, l’article 90, alinéa 1, de la loi sur les constructions et installations diverses est applicable par analogie aux travaux exécutés dans les immeubles déclarés maintenus, sous réserve des cas d’intérêt public.
-
-### [Art. 72, 73, 74, 75, 76, 77] (38) <a id="art-72"></a> <a id="art-73"></a> <a id="art-74"></a> <a id="art-75"></a> <a id="art-76"></a> <a id="art-77"></a>
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -532,3 +526,6 @@ n.t. : 7/2, 10/3, 62/3, 63; a. : 39A
 | 38. n.t. : 42B; a. : 72, 73, 74, 75, 76, 77 | 04.10.2013 | 01.01.2014 |
 | 39. n. : 47/4 | 24.01.2014 | 04.02.2015 |
 | 40. n.t. : 42E, 42H/1, 46/3; a. : 42B/3 | 15.10.2015 | 19.12.2015 |
+| 41. n.t. : 9/1, 38/3, 42H, 47/1, 47/3, 49; | 22.09.2017 | 18.11.2017 |
+
+a. : 42E, 47/4
