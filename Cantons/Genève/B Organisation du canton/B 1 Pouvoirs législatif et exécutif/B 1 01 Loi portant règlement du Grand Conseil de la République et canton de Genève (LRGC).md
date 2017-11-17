@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2017-06-03"
+version_date: "2017-11-18"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -1143,9 +1143,8 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 - c) le plan financier quadriennal;
 - d) la gestion du Fonds d’équipement communal;
 - e) la gestion de la Fondation pour l’aménagement du quartier des Grottes;
-- f) l’activité de la commission des monuments, de la nature et des sites;
-- g) l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968;
-- h) l'activité de la commission consultative de la diversité biologique.
+- f) l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; (126)
+- g) l'activité de la commission consultative de la diversité biologique. (126)
 
 #### Art. 173A(113) <a id="art-173a"></a>
 
@@ -1948,3 +1947,5 @@ Modifications :
 124\. n. : 152/2, 152/3, 152/4, 152/5, 234/5; 07.04.2017 03.06.2017 n.t. : 152 (note)
 
 125\. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8) 15.04.2017 15.04.2017
+
+126\. a. : 173/2f (d. : 173/2g-h >> 173/2f-g) 22.09.2017 18.11.2017

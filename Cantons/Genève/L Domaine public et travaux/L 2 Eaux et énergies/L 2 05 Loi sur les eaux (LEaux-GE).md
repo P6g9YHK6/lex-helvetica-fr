@@ -4,7 +4,7 @@ nr: "L 2 05"
 title: "Loi sur les eaux"
 short: "LEaux-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31663"
-version_date: "2017-06-03"
+version_date: "2017-11-18"
 type: "Loi"
 in_force_since: "2004-01-31"
 source_format: "pdf"
@@ -139,7 +139,7 @@ Le canton assure la protection contre les crues au sens de l'article 6 de la loi
 - b) des constructions ou installations en relation avec le cours d'eau;
 - c) la construction de piscines au bord du lac, pour autant que celles-ci ne dépassent pas le niveau moyen du terrain naturel.
 
-4 Ces dérogations doivent être approuvées par le département(33) et faire l'objet d'une consultation de la commune et de la commission des monuments, de la nature et des sites (33). 5 Ces dérogations peuvent être assorties de charges ou conditions. 6 Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone, bénéficient en principe de la garantie de la situation acquise. Le département de l’aménagement, du logement et de l’énergie(36) peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction. 7 Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.
+4 Ces dérogations doivent être approuvées par le départementet faire l’objet, hormis pour les requêtes en autorisation de construire instruites en procédure accélérée, d’une consultation de la commune et de la commission des monuments, de la nature et des sites.(40) 5 Les demandes d’autorisation instruites en procédure accélérée doivent être approuvées par le département et être soumises, pour préavis, à la commune concernée ainsi qu’à l’office du patrimoine et des sites.(40) 6 Ces dérogations peuvent être assorties de charges ou conditions. (40) 7 Les constructions et installations existantes dûment autorisées, qui peuvent être utilisées conformément à leur destination mais qui ne sont pas conformes à l'affectation de la zone, bénéficient en principe de la garantie de la situation acquise. Le département de l’aménagement, du logement et de l’énergie(36) peut autoriser la rénovation de telles constructions et installations, leur transformation partielle, leur agrandissement mesuré ou leur reconstruction.(40) 8 Les surfaces inconstructibles prévues par les plans d'affectation du sol visés aux alinéas 1 et 2 entrent dans le calcul de l'indice d'utilisation du sol pour autant qu'elles se superposent à des zones à bâtir adoptées conformément aux buts, principes et procédures prévues par la loi fédérale sur l'aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.(40)
 
 ## Chapitre II(21) Qualité et quantité des eaux
 
@@ -547,9 +547,9 @@ Les propriétaires des installations privées sont responsables vis-à-vis des p
 
 ### Art. 88(35) Calcul de la taxe d’épuration <a id="art-88"></a>
 
-1 La taxe annuelle d’épuration est calculée par tranches de consommation d’eau, dont le montant de base de la première tranche est fixe. Les montants maximums figurent dans le tableau suivant :
+1 La taxe annuelle d’épuration est calculée par tranches de consommation d’eau, dont le montant de base de la première tranche est fixe. Les montants maximums figurent dans le tableau suivant : Consommation d’eau potable Taxe annuelle Prix au m3 supplémentaire [m3/an] [F/an] [F/m3]
 
-Consommation d’eau potable Taxe annuelle Prix au m3 supplémentaire [m3/an] [F/an] [F/m3] 0 à 100 –
+0 à 100 –
 
 100 à 500 3,35
 
@@ -923,3 +923,5 @@ Modifications :
 38\. n. : (d. : 7/3-4 >> 7/4-5) 7/3 07.04.2017 03.06.2017
 
 39\. n.t. : rectification selon 7C/1, B 2 05 (46/1) 17.05.2017 17.05.2017
+
+40\. n. : (d. : 15/5-7 >> 15/6-8) 15/5; n.t. : 15/4 22.09.2017 18.11.2017
