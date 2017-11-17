@@ -4,7 +4,7 @@ nr: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 short: "LPRArve"
 link: "https://www.lexfind.ch/fe/de/tol/31479"
-version_date: "2016-05-17"
+version_date: "2017-11-18"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -36,9 +36,9 @@ Le Conseil d’Etat peut établir, au fur et à mesure des besoins, et plus part
 
 Les dispositions de l’article 26 de la loi sur les eaux, du 5 juillet 1961, sont notamment applicables.
 
-## Art. 5(7) Requêtes en autorisation de construire <a id="art-5"></a>
+## Art. 5(8) Requêtes en autorisation de construire <a id="art-5"></a>
 
-Les requêtes en autorisation de construire font l’objet, notamment, d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant de la direction générale de l'agriculture et de la nature, ainsi que de la commission consultative de la diversité biologique.
+1 Les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet, notamment, d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant de la direction générale de l’agriculture et de la nature, ainsi que de la commission consultative de la diversité biologique. 2 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à la direction générale de l’agriculture et de la nature, ainsi qu’à la commission consultative de la diversité biologique.
 
 ## Art. 6 Secteurs inconstructibles <a id="art-6"></a>
 
@@ -60,11 +60,11 @@ Les restrictions du droit de propriété résultant de l’application de la pr�
 
 1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département de l’aménagement, du logement et de l’énergie(6) prises en application de la présente loi et de ses dispositions d’exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’aménagement, du logement et de l’énergie (6). Ont également qualité pour recourir les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude des questions relatives à l’aménagement du territoire et à la protection de l’environnement, des monuments, de la nature et des sites.
 
-## Art. 11 <a id="art-11"></a>
+## Art. 11 Oppositions <a id="art-11"></a>
 
 Les oppositions à la création de la zone à protéger formées par : – la Nouvelle Société des Tennis de Champel SA et l’Association du Tennis-Club de Genève-Champel, représentées par Me Nicolas Peyrot, avocat; – M. François Lombard; – Mme Laure Brolliet, sont rejetées, dans la mesure où elles sont recevables, pour les motifs exposés dans le rapport de la commission chargée de l’étude de la présente loi.
 
-## Art. 12 <a id="art-12"></a>
+## Art. 12 Plan <a id="art-12"></a>
 
 Un exemplaire du plan n° 28616A-610-544-511-537-541 visé à l’article 2, certifié conforme par la présidente du Grand Conseil, est déposé, en annexe, aux Archives d’Etat de Genève(5).
 
@@ -84,3 +84,4 @@ Modifications :
 | 5. n.t. : rectification selon 7C/1, B 2 05 (12) | 04.03.2013 | 04.03.2013 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2) | 15.05.2014 | 15.05.2014 |
 | 7. n.t. : 5, 7 | 18.03.2016 | 17.05.2016 |
+| 8. n.t. : 5 | 22.09.2017 | 18.11.2017 |

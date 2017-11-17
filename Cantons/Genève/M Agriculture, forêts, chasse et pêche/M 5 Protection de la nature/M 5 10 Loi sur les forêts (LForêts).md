@@ -4,7 +4,7 @@ nr: "M 5 10"
 title: "Loi sur les forêts"
 short: "LForêts"
 link: "https://www.lexfind.ch/fe/de/tol/31258"
-version_date: "2017-01-01"
+version_date: "2017-11-18"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -114,12 +114,12 @@ A la suite de la constatation de la nature forestière de terrains, la modificat
 
 #### Art. 11 Constructions à proximité de la forêt <a id="art-11"></a>
 
-1 L’implantation de constructions à moins de 20 mètres de la lisière de la forêt, telle que constatée au sens de l’article 4 de la présente loi, est interdite. (15) 2 Le département de l’aménagement, du logement et de l’énergie (13) peut, après consultation du département, de la commune, de la commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique, accorder des dérogations pour :(1) a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
+1 L’implantation de constructions à moins de 20 mètres de la lisière de la forêt, telle que constatée au sens de l’article 4 de la présente loi, est interdite. (15) 2 Le département de l’aménagement, du logement et de l’énergie peut accorder des dérogations pour : (16) a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 
 - b) des constructions de peu d'importance contiguës au bâtiment principal ou des rénovations, reconstructions, transformations, ainsi que pour un léger agrandissement de constructions existantes;
 - c) des constructions respectant l’alignement fixé par un plan d’affectation du sol, un plan d’alignement, ou s’inscrivant dans un alignement de constructions existantes, pour autant que la construction nouvelle soit réalisée sur un terrain en zone à bâtir et située à 10 mètres au moins de la lisière de la forêt et qu’elle ne porte pas atteinte à la valeur biologique de la lisière.(3)
 
-3 L'octroi de dérogations est subordonné aux intérêts de la conservation de la forêt et de sa gestion, au bien-être des habitants, ainsi qu'à la sécurité de ces derniers et des installations; ces dérogations peuvent être assorties de conditions relatives à l'entretien de la lisière et de compensations, au sens des articles 8 et 9 de la présente loi. 4 Les surfaces sur lesquelles il n’est pas possible d’implanter des constructions, en vertu de l’alinéa 1, entrent dans le calcul de l’indice de l’utilisation du sol pour autant qu’elles soient situées dans une zone à bâtir adoptée conformément aux buts, principes et procédures prévues par la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.(3)
+3 Sont consultés préalablement, hormis pour les requêtes en autorisation de construire instruites en procédure accélérée, le département, la commune, la commission consultative de la diversité biologique et la commission des monuments, de la nature et des sites.(16) 4 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, au département, à la commune concernée, à la commission consultative de la diversité biologique ainsi qu’à l’office du patrimoine et des sites.(16) 5 L'octroi de dérogations est subordonné aux intérêts de la conservation de la forêt et de sa gestion, au bien-être des habitants, ainsi qu'à la sécurité de ces derniers et des installations; ces dérogations peuvent être assorties de conditions relatives à l'entretien de la lisière et de compensations, au sens des articles 8 et 9 de la présente loi.(16) 6 Les surfaces sur lesquelles il n’est pas possible d’implanter des constructions, en vertu de l’alinéa 1, entrent dans le calcul de l’indice de l’utilisation du sol pour autant qu’elles soient situées dans une zone à bâtir adoptée conformément aux buts, principes et procédures prévues par la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.(16)
 
 #### Art. 12 Responsabilité <a id="art-12"></a>
 
@@ -449,3 +449,8 @@ Modifications :
 | 15. n. : 4/2d, (d. : 4/3-5 >> 4/5-7) 4/3, 4/4; | 01.09.2016 | 01.01.2017 |
 
 n.t. : 4/5, 5 (note), 11/1
+
+| 16. n. : (d. : 11/3-4 >> 11/5-6) 11/3, 11/4; | 22.09.2017 | 18.11.2017 |
+|---|---|---|
+
+n.t. : 11/2 phr. 1
