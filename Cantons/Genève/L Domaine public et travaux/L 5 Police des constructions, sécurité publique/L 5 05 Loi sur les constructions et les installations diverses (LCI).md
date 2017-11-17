@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2017-11-15"
+version_date: "2017-11-18"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -129,7 +129,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 - b) les nouveaux locaux remplissent les conditions de salubrité et de sécurité requises par leur destination;
 - c) le caractère, l’harmonie et l’aménagement du quartier et le caractère esthétique de la construction autorisent cette mesure.
 
-#### [Art. 12A, 12B, 12C](67) <a id="art-12a"></a>
+#### [Art. 12A, 12B, 12C](68) <a id="art-12a"></a>
 
 ##### Art. 12D(59) Eclairage des combles <a id="art-12d"></a>
 
@@ -574,9 +574,9 @@ Sous réserve des murs de soutènement et des murets de 80 cm de hauteur au maxi
 
 Sous réserve des dispositions spéciales de la présente section, les dispositions générales de la loi sont applicables à la zone de la Vieille-Ville et du secteur sud des anciennes fortifications.
 
-##### Art. 85(36) Préavis <a id="art-85"></a>
+##### Art. 85(67) Préavis <a id="art-85"></a>
 
-1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toiture sont soumis, pour préavis, à la commission des monuments, de la nature et des sites. 2 Ce préavis est motivé.
+1 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, sont soumises, pour préavis, à la commission des monuments, de la nature et des sites. 2 Les demandes d’autorisation instruites en procédure accélérée ainsi que les travaux de réfection de façades et de toitures sont soumis, pour préavis, à l’office du patrimoine et des sites. 3 Les préavis sont motivés.
 
 ##### Art. 86 Alignements <a id="art-86"></a>
 
@@ -613,15 +613,15 @@ Sous réserve des dispositions spéciales de la présente section, les dispositi
 
 Principe 1 Afin de conserver l’homogénéité de l’architecture, la hauteur des corniches et le nombre de niveaux des immeubles reconstruits au sein des ensembles visés à l’article 89 doivent être maintenus. 2 Une dérogation quant au nombre de niveaux peut être accordée par le département si l’esthétique de l’ensemble le justifie.
 
-##### Art. 93(36) Préavis <a id="art-93"></a>
+##### Art. 93(67) Préavis <a id="art-93"></a>
 
-1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toitures concernant des immeubles visés à l'article 89 sont soumis, pour préavis, à la commission des monuments, de la nature et des sites. 2 La commission formule son préavis après s'être renseignée sur les servitudes et les dispositions qui ont régi l'aménagement initial du quartier, de la rue et des constructions au XIXe siècle et au début du XXe siècle.
+1 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, concernant des immeubles visés à l’article 89 sont soumises, pour préavis, à la commission des monuments, de la nature et des sites. 2 Les demandes d’autorisation instruites en procédure accélérée ainsi que les travaux de réfection de façades et de toitures sont soumis, pour préavis, à l’office du patrimoine et des sites. 3 La commission des monuments, de la nature et des sites, respectivement l’office du patrimoine et des sites, formulent leurs préavis après s’être renseignés sur les servitudes et les dispositions qui ont régi l’aménagement initial du quartier, de la rue et des constructions au XIXe siècle et au début du XXe siècle. 4 Les préavis sont motivés.
 
 ##### Section 2B(14) Secteur Rôtisserie-Pélisserie
 
 ###### Art. 93A(14) Normes spéciales <a id="art-93a"></a>
 
-1 Dans le secteur Rôtisserie-Pélisserie, il ne peut être édifié qu’un ensemble de bâtiments comprenant des habitations, ainsi que des locaux à usage administratif et un garage collectif souterrain, dont les modalités d’exploitation sont fixées par le Conseil d’Etat. 2 Les constructions doivent s’harmoniser avec celles de la zone protégée de la Vieille-Ville et du secteur sud des anciennes fortifications selon l’article 83, ainsi qu’avec la salle de spectacle existante de l’Alhambra. Des liaisons entre la basse et la haute ville doivent être aménagées. 3 Les demandes d'autorisation sont soumises, pour préavis, à la commission des monuments, de la nature et des sites. Ce préavis est motivé.(36)
+1 Dans le secteur Rôtisserie-Pélisserie, il ne peut être édifié qu’un ensemble de bâtiments comprenant des habitations, ainsi que des locaux à usage administratif et un garage collectif souterrain, dont les modalités d’exploitation sont fixées par le Conseil d’Etat. 2 Les constructions doivent s’harmoniser avec celles de la zone protégée de la Vieille-Ville et du secteur sud des anciennes fortifications selon l’article 83, ainsi qu’avec la salle de spectacle existante de l’Alhambra. Des liaisons entre la basse et la haute ville doivent être aménagées. 3 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, sont soumises, pour préavis, à la commission des monuments, de la nature et des sites.(67) 4 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à l’office du patrimoine et des sites.(67) 5 Les préavis sont motivés.(67)
 
 ###### Art. 93B(14) Dispositions applicables <a id="art-93b"></a>
 
@@ -641,9 +641,9 @@ Sous réserve de l’article 93A, les dispositions des articles 18 à 21 et 35 �
 
 2 Sous réserve des dispositions de la présente section, et de celles pouvant résulter des plans de site, les dispositions relatives à la 4e zone urbaine sont applicables à la zone du vieux Carouge.
 
-##### Art. 96(45) Préavis <a id="art-96"></a>
+##### Art. 96(67) Préavis <a id="art-96"></a>
 
-Les demandes d'autorisation ainsi que les travaux de réfection de façades et de toitures sont soumis aux préavis de la commune de Carouge et de la commission des monuments, de la nature et des sites.
+1 Les demandes d’autorisation, à l’exception de celles instruites en procédure accélérée, sont soumises aux préavis de la commune de Carouge et de la commission des monuments, de la nature et des sites. 2 Les demandes d’autorisation instruites en procédure accélérée ainsi que les travaux de réfection de façades et de toitures sont soumis, pour préavis, à la commune de Carouge et à l’office du patrimoine et des sites. 3 Les préavis sont motivés.
 
 ##### § 2 Dispositions spéciales <a id="art-2-2"></a>
 
@@ -665,7 +665,9 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 
 ##### Art. 101 Distances aux limites de propriétés <a id="art-101"></a>
 
-1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m 2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.(45)
+1 Sous réserve des autres dispositions de la loi, la distance entre une construction et une limite de propriétés privées doit être au moins égale aux deux tiers de la hauteur du gabarit de la construction envisagée et en aucun cas inférieure à 4 m
+
+2 Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.(45)
 
 ##### Art. 102 Vides d’étages <a id="art-102"></a>
 
@@ -691,9 +693,9 @@ L’Etat de Genève et la commune de Carouge peuvent, dans des cas et à des con
 
 Sous réserve des dispositions de l’article 15 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, les limites exactes de zone des villages protégés sont déterminées par des plans de détail adoptés par le Conseil d’Etat sur préavis du département(46), de la commune intéressée, de la commission d’urbanisme et de la commission des monuments, de la nature et des sites.
 
-##### Art. 106 Dispositions spéciales <a id="art-106"></a>
+##### Art. 106(67) Dispositions spéciales <a id="art-106"></a>
 
-1 Dans les villages protégés, le département, sur préavis de la commune et de la commission des monuments, de la nature et des sites, fixe dans chaque cas particulier l’implantation, le gabarit, le volume et le style des constructions à édifier, de manière à sauvegarder le caractère architectural et l’échelle de ces agglomérations ainsi que le site environnant. Le département peut en conséquence, à titre exceptionnel, déroger aux dispositions régissant les distances entre bâtiments, les distances aux limites de propriétés et les vues droites. Lors de travaux de réfection de façades ou de toitures, la commune et la commission des monuments, de la nature et des sites sont également consultées. 2 Il en est de même des enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à la vue du public. 3 La pose de panneaux solaires thermiques et photovoltaïques peut être autorisée.(53) Plan localisé de quartier 4 Le département peut également subordonner l’autorisation de construire à l’adoption préalable d’un plan localisé de quartier; dans ce cas, la procédure applicable est celle prévue par l’article 2 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929.(53)
+1 Dans les villages protégés, le département, sur préavis de la commune et de la commission des monuments, de la nature et des sites, fixe dans chaque cas particulier l’implantation, le gabarit, le volume et le style des constructions à édifier, de manière à sauvegarder le caractère architectural et l’échelle de ces agglomérations ainsi que le site environnant. Le département peut en conséquence, à titre exceptionnel, déroger aux dispositions régissant les distances entre bâtiments, les distances aux limites de propriétés et les vues droites. 2 Les demandes d’autorisation instruites en procédure accélérée, notamment les travaux de réfection de façades et de toitures, ainsi que les enseignes, attributs de commerce, panneaux, réclames, vitrines mobiles et autres objets soumis à la vue du public, sont soumises, pour préavis, à la commune et à l’office du patrimoine et des sites. 3 Les préavis sont motivés. 4 La pose de panneaux solaires thermiques et photovoltaïques peut être autorisée.
 
 ##### Art. 107 Dispositions applicables <a id="art-107"></a>
 
@@ -952,7 +954,7 @@ La loi sur les constructions et les installations diverses, du 25 mars 1961, est
 
 ### Art. 156(49) Dispositions transitoires <a id="art-156"></a>
 
-Modification du 28 janvier 2011 1 Les articles 109 et 145 dans leur teneur du 28 janvier 2011 s'appliquent aux demandes d'autorisation déposées après leur entrée en vigueur. Modifications du 24 janvier 2014 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24 janvier 2014, s'appliquent à toutes les demandes d'autorisation déposées après son entrée en vigueur.(57)
+1 Les articles 109 et 145 dans leur teneur du 28 janvier 2011 s'appliquent aux demandes d'autorisation déposées après leur entrée en vigueur. Modifications du 24 janvier 2014 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24 janvier 2014, s'appliquent à toutes les demandes d'autorisation déposées après son entrée en vigueur.(57)
 
 ## Historique
 
@@ -1084,4 +1086,9 @@ n.t. : 3A/2, 4/1
 | 64. n.t. : 108A/1 | 23.09.2016 | 19.11.2016 |
 | 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) | 15.04.2017 | 15.04.2017 |
 | 66. n. : 1/8 | 12.05.2017 | 29.07.2017 |
-| 67. a. : 12A, 12B, 12C | 15.11.2017 | 15.11.2017 |
+| 67. n. : 93A/4, 93A/5; | 22.09.2017 | 18.11.2017 |
+
+n.t. : 85, 93, 93A/3, 96, 106
+
+| 68. a. : 12A, 12B, 12C | 15.11.2017 | 15.11.2017 |
+|---|---|---|
