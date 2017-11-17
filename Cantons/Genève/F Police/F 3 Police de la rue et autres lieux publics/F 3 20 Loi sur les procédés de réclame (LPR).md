@@ -4,7 +4,7 @@ nr: "F 3 20"
 title: "Loi sur les procédés de réclame"
 short: "LPR"
 link: "https://www.lexfind.ch/fe/de/tol/31230"
-version_date: "2014-05-15"
+version_date: "2017-11-18"
 type: "Loi"
 in_force_since: "2000-10-20"
 source_format: "pdf"
@@ -58,7 +58,7 @@ L’apposition, l’installation, l’utilisation ou la modification d’un proc
 
 ### Art. 7 Protection du patrimoine et des sites <a id="art-7"></a>
 
-1 La commission des monuments, de la nature et des sites doit, dans les limites de ses compétences, être consultée préalablement par l'autorité de décision pour les procédés de réclame apposés sur ou à proximité des immeubles suivants :(5) a) immeubles classés ou inscrits à l’inventaire au sens des articles 7 et suivants de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ainsi que les immeubles situés dans les périmètres des plans de sites au sens des articles 38 et suivants de ladite loi;
+1 L’office du patrimoine et des sites doit être consulté préalablement par l’autorité de décision pour les procédés de réclame apposés sur ou à proximité des immeubles suivants : (13) a) immeubles classés ou inscrits à l’inventaire au sens des articles 7 et suivants de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ainsi que les immeubles situés dans les périmètres des plans de sites au sens des articles 38 et suivants de ladite loi;
 
 - b) immeubles situés dans les zones protégées et à protéger mentionnées aux articles 28 et 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, ainsi que dans la zone agricole et la zone des bois et forêts au sens des articles 20 et 23 de ladite loi;
 - c) immeubles situés dans les périmètres délimités par les règlements spéciaux au sens de l’article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
@@ -272,3 +272,4 @@ n.t. : 23/2, 32, 34/1, 35, 36
 | 10. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2) | 03.09.2012 | 03.09.2012 |
 | 11. n. : 3/2g | 25.01.2013 | 23.03.2013 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2) | 15.05.2014 | 15.05.2014 |
+| 13. n.t. : 7/1 phr. 1 | 22.09.2017 | 18.11.2017 |
