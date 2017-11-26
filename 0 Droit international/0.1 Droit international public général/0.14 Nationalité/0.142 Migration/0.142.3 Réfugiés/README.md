@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -30,4 +30,5 @@
 | [0.142.393.141](0.142.393.141%20Protocole%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20la%20Communaut%C3%A9%20europ%C3%A9enne%20et%20la%20Principaut%C3%A9%E2%80%A6%20%282008%29.md) | Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein à l'accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l'État responsable de l'examen d'une demande d'asile présentée dans un État membre ou en Suisse (avec annexe) |  | 2008-12-01 | 2008-12-01 ([RO 2008 5621](https://fedlex.data.admin.ch/eli/oc/2008/777)) |
 | [0.142.395.141](0.142.395.141%20Protocole%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20la%20Communaut%C3%A9%20europ%C3%A9enne%20et%20la%20Principaut%C3%A9%E2%80%A6%20%28avec%20Acte%20fin.%29.md) | Protocole du 28 février 2008 entre la Confédération suisse, la Communauté européenne et la Principauté de Liechtenstein relatif à l'adhésion de la Principauté de Liechtenstein à l'accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes de détermination de l'État responsable de l'examen d'une demande d'asile présentée dans un État Membre ou en Suisse (avec Acte fin.) |  | 2011-04-01 | 2011-04-01 ([RO 2011 1273](https://fedlex.data.admin.ch/eli/oc/2011/195)) |
 | [0.142.395.141.1](0.142.395.141.1%20Accord%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20sur%20les%20modalit%C3%A9s%20pratiques%20relatives%E2%80%A6%20%282012%29.md) | Accord du 7 décembre 2012 entre la Confédération suisse et la Principauté de Liechtenstein sur les modalités pratiques relatives à l'application facilitée du règlement Dublin |  | 2013-01-06 | 2013-01-06 ([RO 2013 59](https://fedlex.data.admin.ch/eli/oc/2013/13)) |
+| [0.142.395.142](0.142.395.142%20Convention%20avec%20le%20Gouvernement%20de%20la%20Principaut%C3%A9%20de%20Liechtenstein%20concernant%20le%20cofinancement%E2%80%A6%20%282017%29.md) | Convention du 27 novembre 2017 entre le Conseil fédéral suisse et le Gouvernement de la Principauté de Liechtenstein concernant le cofinancement de projets réalisés dans le cadre des partenariats migratoires avec les Balkans occidentaux |  | 2017-11-27 | 2017-11-27 ([RO 2018 15](https://fedlex.data.admin.ch/eli/oc/2018/7)) |
 | [0.142.395.941](0.142.395.941%20Protocole%20d%E2%80%99entente%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rale%20du%20Nig%C3%A9ria%20concernant%E2%80%A6%20%282011%29.md) | Protocole d’entente du 14 février 2011 entre le Conseil fédéral suisse et le Gouvernement de la République fédérale du Nigéria concernant l’établissement d’un partenariat  migratoire |  | 2011-02-14 | 2011-02-14 ([RO 2021 124](https://fedlex.data.admin.ch/eli/oc/2021/124)) |
