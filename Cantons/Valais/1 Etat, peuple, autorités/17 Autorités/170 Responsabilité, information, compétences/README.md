@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -11,7 +11,6 @@
 | [170.1](170.1%20Loi%20sur%20la%20responsabilit%C3%A9%20des%20collectivit%C3%A9s%20publiques%20et%20de%20leurs%20agents.md) | Loi sur la responsabilité des collectivités publiques et de leurs agents |  | 1979-01-01 | 2011-01-01 |
 | [170.2](170.2%20Loi%20sur%20l%27information%20du%20public%2C%20la%20protection%20des%20donn%C3%A9es%20et%20l%27archivage%20%28LIPDA%29.md) | Loi sur l'information du public, la protection des données et l'archivage | LIPDA | 2011-01-01 | 2011-09-01 |
 | [170.200](170.200%20D%C3%A9cision%20concernant%20le%20fonctionnement%20de%20l%27autorit%C3%A9%20de%20surveillance%20en%20mati%C3%A8re%20de%20protection%E2%80%A6.md) | Décision concernant le fonctionnement de l'autorité de surveillance en matière de protection des données et de transparence |  | 2013-06-12 | 2013-06-12 |
-| [170.200](170.200%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27information%20du%20public%2C%20la%20protection%20des%20donn%C3%A9es%E2%80%A6%20%28RELIPDA%29%20%282011%29.md) | Règlement d'exécution de la loi sur l'information du public, la protection des données et l'archivage | RELIPDA | 2011-01-01 | 2015-10-01 |
 | [170.202](170.202%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27information%20du%20public%2C%20la%20protection%20des%20donn%C3%A9es%E2%80%A6%20%28RELIPDA%29.md) | Règlement d'exécution de la loi sur l'information du public, la protection des données et l'archivage | RELIPDA | 2015-10-01 | 2015-10-01 |
 | [170.3](170.3%20Loi%20sur%20les%20participations%20de%20l%27Etat%20%C3%A0%20des%20personnes%20morales%20et%20autres%20entit%C3%A9s%20%28LPartEt%29.md) | Loi sur les participations de l'Etat à des personnes morales et autres entités | LPartEt | 2012-01-01 | 2012-01-01 |
 | [170.30](170.30%20R%C3%A8glement%20d%27ex%C3%A9cution%20et%20sur%20le%20controlling%20concernant%20les%20participations%20de%20l%27Etat%E2%80%A6%20%28RPartEt%29.md) | Règlement d'exécution et sur le controlling concernant les participations de l'Etat à des personnes morales et autres entités | RPartEt | 2012-01-01 | 2012-01-01 |
