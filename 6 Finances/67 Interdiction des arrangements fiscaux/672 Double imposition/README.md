@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 54](https://img.shields.io/badge/Actes-54-A3261F)
+![Actes: 55](https://img.shields.io/badge/Actes-55-A3261F)
 
 ## Actes
 
@@ -45,6 +45,7 @@
 | [672.942.3](672.942.3%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20convention%20contre%20les%20doubles%E2%80%A6.md) | Arrêté fédéral du 17 juin 2011 portant approbation d'un protocole modifiant la convention contre les doubles impositions entre la Suisse et l'Inde |  | 2011-10-07 | 2011-10-07 ([RO 2011 4615](https://fedlex.data.admin.ch/eli/oc/2011/660)) |
 | [672.946.3](672.946.3%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20Convention%20contre%20les%20doubles%E2%80%A6.md) | Arrêté fédéral du 17 juin 2011 portant approbation d'un protocole modifiant la Convention contre les doubles impositions entre la Suisse et le Japon |  | 2011-12-30 | 2011-12-30 ([RO 2011 6379](https://fedlex.data.admin.ch/eli/oc/2011/890)) |
 | [672.947.0](672.947.0%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20convention%20contre%20les%20doubles%E2%80%A6.md) | Arrêté fédéral du 17 juin 2011 portant approbation d'un protocole modifiant la convention contre les doubles impositions entre la Suisse et le Kazakhstan |  | 2014-02-26 | 2014-02-26 ([RO 2014 639](https://fedlex.data.admin.ch/eli/oc/2014/140)) |
+| [672.951.4](672.951.4%20Ordonnance%20du%20DFF%20sur%20le%20versement%20compensatoire%20en%20vertu%20de%20la%20convention%20contre%20les%20doubles%E2%80%A6.md) | Ordonnance du DFF du 26 septembre 2017 sur le versement compensatoire en vertu de la convention contre les doubles impositions entre la Suisse et le Liechtenstein |  | 2017-12-01 | 2017-12-01 ([RO 2017 5927](https://fedlex.data.admin.ch/eli/oc/2017/647)) |
 | [672.951.8](672.951.8%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20avenant%20modifiant%20la%20Convention%20avec%20le%20Grand-Duch%C3%A9%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un avenant modifiant la Convention entre la Suisse et le Grand-Duché de Luxembourg contre les doubles impositions |  | 2010-11-19 | 2010-11-19 ([RO 2010 5691](https://fedlex.data.admin.ch/eli/oc/2010/806)) |
 | [672.951.80](672.951.80%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20un%20compl%C3%A9ment%20%C3%A0%20la%20convention%20contre%20les%20doubles%20impositions%20avec%E2%80%A6.md) | Arrêté fédéral du 23 décembre 2011 concernant un complément à la convention contre les doubles impositions entre la Suisse et le Luxembourg |  | 2013-07-11 | 2013-07-11 ([RO 2013 2467](https://fedlex.data.admin.ch/eli/oc/2013/519)) |
 | [672.954.5](672.954.5%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27une%20convention%20contre%20les%20doubles%20impositions%20avec%20Malte.md) | Arrêté fédéral du 16 mars 2012 portant approbation d'une convention contre les doubles impositions entre la Suisse et Malte |  | 2012-07-06 | 2012-07-06 ([RO 2012 4107](https://fedlex.data.admin.ch/eli/oc/2012/480)) |
