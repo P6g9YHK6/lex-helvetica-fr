@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2017-11-18"
+version_date: "2017-12-09"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -67,9 +67,7 @@ Les membres du Grand Conseil exercent leur droit d’initiative en présentant :
 
 ## Chapitre II Séances
 
-### Art. 4 Lieu <a id="art-4"></a>
-
-Le Grand Conseil s’assemble sur le territoire de la République.
+### Art. 4(127) <a id="art-4"></a>
 
 ### Art. 5 Début de la législature et sessions (47) <a id="art-5"></a>
 
@@ -199,7 +197,7 @@ Les députés ne peuvent être liés par des mandats impératifs.
 
 ### Art. 25 Entrée en fonctions <a id="art-25"></a>
 
-1 Les députés entrent en fonction après avoir prêté serment. La prestation de serment a lieu au plus tard dans un délai de 30 jours à compter de la date de l’élection, sauf en cas d’impossibilité justifiée. Les députés suppléants prêtent serment après confirmation de la répartition des sièges en commission selon l’article 179 de la présente loi.(105) Serment 2 La formule de serment est la suivante : « Je jure ou je promets solennellement, de prendre pour seuls guides dans l’exercice de mes fonctions les intérêts de la République selon les lumières de ma conscience, de rester strictement attaché aux prescriptions de la constitution et de ne jamais perdre de vue que mes attributions ne sont qu’une délégation de la suprême autorité du peuple; d’observer tous les devoirs qu’impose notre union à la Confédération suisse et de maintenir l’honneur, l’indépendance et la prospérité de la patrie; de garder le secret sur toutes les informations que la loi ne me permet pas de divulguer. » (46)
+1 Les députés entrent en fonction après avoir prêté serment. La prestation de serment a lieu au plus tard dans un délai de 30 jours à compter de la date de l’élection, sauf en cas d’impossibilité justifiée. Les députés suppléants prêtent serment après confirmation de la répartition des sièges en commission selon l’article 179 de la présente loi.(105) Serment 2 La formule de serment est la suivante : « Je jure ou je promets solennellement : de prendre pour seuls guides dans l’exercice de mes fonctions les intérêts de la République selon les lumières de ma conscience, de rester strictement attaché aux prescriptions de la constitution et de ne jamais perdre de vue que mes attributions ne sont qu’une délégation de la suprême autorité du peuple; d’observer tous les devoirs qu’impose notre union à la Confédération suisse et de maintenir l’honneur, l’indépendance et la prospérité de la patrie; de garder le secret sur toutes les informations que la loi ne me permet pas de divulguer. » (46)
 
 ### Art. 26 Documents remis aux députés <a id="art-26"></a>
 
@@ -694,9 +692,9 @@ Le président rappelle à l’ordre le député, le conseiller d’Etat ou le fo
 - 6. Rapports divers : – rapports divers, – rapports du Conseil d’Etat sur les divers objets;
 - 7. Postulats : – postulats, – rapports du Conseil d’Etat sur les postulats. (105) 2 Le bureau du Grand Conseil fixe l’ordre dans lequel les départements doivent être examinés lors de chaque session. (47) Séance des extraits 3 Lors de chaque session, le bureau peut convoquer pour le deuxième jour une séance exclusivement consacrée à certains objets traités en débat organisé, en débat accéléré et en procédure sans débat. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(89)
 
-### Art. 96(113) Publication dans la Feuille d’avis officielle <a id="art-96"></a>
+### Art. 96(127) Publication dans la Feuille d’avis officielle <a id="art-96"></a>
 
-Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle qui précède la séance du Grand Conseil.
+Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 3 jours au moins avant la session du Grand Conseil.
 
 ### Art. 97(47) Maîtrise du Grand Conseil <a id="art-97"></a>
 
@@ -748,7 +746,7 @@ Les élections ont lieu au scrutin secret.
 
 ### Art. 106(19) Inscription <a id="art-106"></a>
 
-1 Pour les offices dont la nomination appartient au Grand Conseil, une inscription est ouverte au secrétariat 20 jours avant la séance au cours de laquelle a lieu l’élection. 2 L’élection est annoncée par 2 publications dans la Feuille d’avis officielle, dont la première au plus tard dès l’ouverture de l’inscription, avec mention des documents que doivent présenter les candidats.(114) 3 L’inscription est close le mercredi à midi précédant la semaine de l’élection. 4 Les candidats s’inscrivent eux-mêmes ou par l’intermédiaire d’un groupe parlementaire. 5 En cas d’élection au pouvoir judiciaire, la publication mentionne 2 périodes d’inscription :
+1 Pour les offices dont la nomination appartient au Grand Conseil, une inscription est ouverte au secrétariat 20 jours avant la séance au cours de laquelle a lieu l’élection. 2 L’élection est annoncée par une publication dans la Feuille d’avis officielle, au plus tard dès l’ouverture de l’inscription, avec mention des documents que doivent présenter les candidats. Elle est également publiée sur le site Internet du Grand Conseil.(127) 3 L’inscription est close le mercredi à midi précédant la semaine de l’élection. 4 Les candidats s’inscrivent eux-mêmes ou par l’intermédiaire d’un groupe parlementaire. 5 En cas d’élection au pouvoir judiciaire, la publication mentionne 2 périodes d’inscription :
 
 - a) la première est réservée aux candidats magistrats titulaires du pouvoir judiciaire, dont les noms sont immédiatement rendus publics sur le site Internet du Grand Conseil et communiqués à un représentant par parti siégeant au Grand Conseil après clôture de l’inscription;
 - b) la seconde est réservée aux candidats qui ne sont pas magistrats titulaires de ce pouvoir. (114)
@@ -769,7 +767,7 @@ Les élections ont lieu au scrutin secret.
 - b) le bureau établit la liste des documents qui doivent être déposés par les candidats, dont un curriculum vitae;
 - c) àl'échéance du délai d'inscription, le bureau vérifie que les candidatures répondent aux conditions d'éligibilitéet de compatibilitéprévues aux articles 6 et 7 de la loi sur la médiation administrative dans le canton de Genève, du 17 avril 2015. Si les conditions ne sont pas remplies, le bureau déclare la candidature irrecevable;
 - d) le bureau communique au Conseil d'Etat, pour consultation, les candidatures recevables accompagnées de leur curriculum vitae et fixe un délai pour une réponse écrite. Dans le même temps, la commission législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
-- e) les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etatet de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l'élection.(122)
+- e) les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etat et de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l'élection.(122)
 
 ### Art. 108(19) Renvoi d’une élection <a id="art-108"></a>
 
@@ -801,7 +799,7 @@ Dans le cas de l’annulation du scrutin, il est procédé à un nouveau scrutin
 
 ### Art. 115(114) Elus <a id="art-115"></a>
 
-1 Est élu au premier tour le candidat qui a obtenu le plus de voix, mais au moins la majorité absolue des bulletins valables, y compris les bulletins blancs. 2 Si un second tour est nécessaire, il a lieu à la majorité relative. 3 Les candidats sont élus tacitement si leur nombre est inférieur ou égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil.
+1 Est élu au premier tour le candidat qui a obtenu le plus de voix, mais au moins la majorité absolue des bulletins valables, y compris les bulletins blancs. 2 Si un second tour est nécessaire, il a lieu à la majorité relative. Election tacite 3 Les candidats sont élus tacitement si leur nombre est inférieur ou égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil.
 
 ### Art. 115A(109) Election du préposé cantonal à la protection des données et à la transparence et du préposé adjoint <a id="art-115a"></a>
 
@@ -822,9 +820,9 @@ Lorsqu’il y a égalité de suffrages entre deux candidats, le plus âgé est �
 - e) du nombre de bulletins valables;
 - f) du nombre qui exprime la majorité absolue pour chaque catégorie. 2 Le président proclame les élus et donne la répartition des suffrages entre les candidats.
 
-### Art. 118 Destruction des bulletins <a id="art-118"></a>
+### Art. 118(127) Destruction des bulletins <a id="art-118"></a>
 
-Si les opérations ne sont pas contestées, les bulletins sont détruits immédiatement après la proclamation des résultats.
+En l’absence de recours, les bulletins sont détruits.
 
 ## Chapitre VI Initiative populaire
 
@@ -896,7 +894,7 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 ### Art. 134 Troisième débat <a id="art-134"></a>
 
-1 Le troisième débat porte sur le texte résultant du deuxième débat. 2 Il est porté à l’ordre du jour d’une session ultérieure. (47) 3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé immédiatement au troisième débat, sauf décision contraire de l'assemblée.(65) 4 Chaque article ou chaque chapitre est mis séparément en discussion et soumis au vote, puis il est procédé au vote sur l’ensemble. 5 Le Grand Conseil peut décider de soumettre une loi au corps électoral. Cette décision requiert la majorité des deux tiers des voix exprimées, les abstentions n’étant pas prises en considération, mais au moins à la majorité des membres du Grand Conseil.(113)
+1 Le troisième débat porte sur le texte résultant du deuxième débat. 2 Il est porté à l’ordre du jour d’une session ultérieure. (47) 3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé immédiatement au troisième débat, sauf décision contraire de l'assemblée.(65) 4 Les éventuels amendements sont traités dans l’ordre des articles qu’ils concernent, puis il est procédé au vote sur l’ensemble. (127) 5 Le Grand Conseil peut décider de soumettre une loi au corps électoral. Cette décision requiert la majorité des deux tiers des voix exprimées, les abstentions n’étant pas prises en considération, mais au moins à la majorité des membres du Grand Conseil.(113)
 
 ### Art. 135 Renvoi du vote sur l’ensemble <a id="art-135"></a>
 
@@ -904,18 +902,15 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 ## Section 1 Loi comportant une annexe
 
-### Art. 136 Annexe <a id="art-136"></a>
+### Art. 136(127) Annexe <a id="art-136"></a>
 
-Approbation Lorsqu’un projet de loi porte :
-
-- a) approbation d’un texte annexé, l’assemblée vote séparément sur chacun des articles de ce texte avant de statuer sur l’article approuvant l’annexe; Ratification
-- b) ratification d’un texte annexé, l’assemblée vote exclusivement sur les articles de la loi de ratification.
+Lorsqu’un projet de loi comprend une annexe, l’assemblée vote exclusivement les articles du projet de loi.
 
 ## Section 2(101) Budget
 
-### Art. 137(101) Débat sur le budget <a id="art-137"></a>
+### Art. 137(127) Débat sur le budget <a id="art-137"></a>
 
-Premier débat 1 Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève. Deuxième débat 2 Lors du deuxième débat, chaque politique publique et chaque programme du projet de budget sont appelés, puis l’ensemble de la politique publique est mise aux voix, ainsi que les annexes. 3 Les amendements présentés sont discutés dans l'ordre des postes qu'ils concernent. 4 Le Grand Conseil examine ensuite la loi établissant le budget de l'Etat de Genève. Troisième débat 5 Lors du troisième débat, chaque politique publique du projet de budget est appelée, ainsi que les annexes. 6 Seules les politiques publiques faisant l’objet d’un amendement sont mises aux voix. Les autres sont considérées comme adoptées sans opposition. Il en va de même pour les annexes. 7 Le Grand Conseil examine ensuite la loi établissant le budget administratif de l'Etat de Genève , dont le total des charges et des revenus correspond au projet de budget tel qu’il résulte du débat visé aux alinéas 5 et 6. 8 Le Grand Conseil vote la loi établissant le budget de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la majorité absolue des membres composant le Grand Conseil.
+Premier débat 1 Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève. Deuxième débat 2 Lors du deuxième débat, les articles relatifs aux budgets de fonctionnement et d’investissement font l’objet d’un examen pour chaque politique publique. Les amendements sont discutés dans l’ordre des programmes qu’ils concernent, puis chaque politique publique est mise aux voix. Troisième débat 3 Lors du troisième débat, les amendements sont examinés dans l’ordre des politiques publiques qu’ils concernent en dissociant le budget de fonctionnement du budget d’investissement. 4 Le Grand Conseil vote la loi établissant le budget de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la majorité absolue des membres composant le Grand Conseil.
 
 ## Section 2A(101) Rapport de gestion et états financiers
 
@@ -1495,7 +1490,7 @@ Dès le début de la législature, le Grand Conseil nomme une commission de 15 m
 
 ### Art. 225 Composition <a id="art-225"></a>
 
-1 Dès le début de la législature, le Grand Conseil nomme une commission des visiteurs officiels du Grand Conseil de 9 membres. (34) 2 Si aucun membre de la commission ne fait partie du bureau du Grand Conseil, celui-ci peut se faire représenter par l’un de ses membres, avec voix consultative, aux réunions de la commission.(34) 3 Deux représentants du secrétariat général du Grand Conseil assurent le secrétariat de la commission. (76)
+1 Dès le début de la législature, le Grand Conseil nomme une commission des visiteurs officiels du Grand Conseil de 9 membres. (34) 2 Si aucun membre de la commission ne fait partie du bureau du Grand Conseil, celui-ci peut se faire représenter par l’un de ses membres, avec voix consultative, aux réunions de la commission.(34) 3 Le secrétariat général du Grand Conseil assure le secrétariat de la commission. (127)
 
 ### Art. 226 Organisation <a id="art-226"></a>
 
@@ -1869,3 +1864,5 @@ Modifications :
 125\. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8) 15.04.2017 15.04.2017
 
 126\. a. : 173/2f (d. : 173/2g-h >> 173/2f-g) 22.09.2017 18.11.2017
+
+127\. n.t. : 96, 106/2, 118, 134/4, 136, 137, 225/3; 13.10.2017 09.12.2017 a. : 4
