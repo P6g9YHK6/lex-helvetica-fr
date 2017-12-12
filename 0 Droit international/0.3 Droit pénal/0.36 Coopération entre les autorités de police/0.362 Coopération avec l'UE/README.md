@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
+![Actes: 78](https://img.shields.io/badge/Actes-78-A3261F)
 
 ## Actes
 
@@ -85,3 +85,4 @@
 | [0.362.380.072](0.362.380.072%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 6 juin 2014 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 515/2014 portant création, dans le cadre du Fonds pour la sécurité intérieure, de l'instrument de soutien financier dans le domaine des frontières extérieures et des visas (Développement de l'acquis de Schengen) |  | 2017-04-11 | 2017-04-11 ([RO 2017 2637](https://fedlex.data.admin.ch/eli/oc/2017/256)) |
 | [0.362.380.073](0.362.380.073%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Echange de notes du 7 juin 2017 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2017/850 modifiant le règlement (CE) no 539/2001 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa pour franchir les frontières extérieures (Développement de l'acquis de Schengen) |  | 2017-06-07 | 2017-06-07 ([RO 2017 3531](https://fedlex.data.admin.ch/eli/oc/2017/387)) |
 | [0.362.380.074](0.362.380.074%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 17 août 2017 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2017/1370 modifiant le règlement (CE) n<sup>o</sup> 1683/95 établissant un modèle type de visa (Développement de l'acquis de Schengen) |  | 2017-08-17 | 2017-08-17 ([RO 2017 4851](https://fedlex.data.admin.ch/eli/oc/2017/523)) |
+| [0.362.380.075](0.362.380.075%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 13 décembre 2017 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2017/1954 modifiant le règlement (CE) n<sup>o</sup> 1030/2002 établissant un titre de séjour uniforme pour les ressortissants de pays tiers (Développement de l'acquis de Schengen) |  | 2017-12-13 | 2017-12-13 ([RO 2018 23](https://fedlex.data.admin.ch/eli/oc/2018/10)) |
