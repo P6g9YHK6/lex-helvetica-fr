@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -29,6 +29,7 @@
 | [416.101.6](416.101.6%20R%C3%A8glement%20d%27%C3%A9tudes%20et%20d%27examens%20du%20programme%20interfacultaire%20de%20Master%E2%80%A6%20%28Master%20in%20Innovation%29.md) | Règlement d'études et d'examens du programme interfacultaire de Master of Law/Arts/Science en innovation (Master in Innovation) |  | 2017-09-19 | 2017-09-19 |
 | [416.103](416.103%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9mun%C3%A9ration%20des%20charg%C3%A9s%20de%20cours%20et%20des%20charg%C3%A9s%20d%27enseignement%20de%20l%27Universit%C3%A9.md) | Arrêté concernant la rémunération des chargés de cours et des chargés d'enseignement de l'Université |  | 1995-08-30 | 2013-08-01 |
 | [416.103.1](416.103.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9tribution%20des%20collaborateurs%20de%20l%27enseignement%20et%20de%20la%20recherche%E2%80%A6.md) | Arrêté concernant la rétribution des collaborateurs de l'enseignement et de la recherche à l'Université |  | 2005-11-01 | 2017-01-01 |
+| [416.104](416.104%20R%C3%A8glement%20sur%20la%20gestion%20financi%C3%A8re%20de%20l%E2%80%99Universit%C3%A9.md) | Règlement sur la gestion financière de l’Université |  | 2017-12-18 | 2017-12-18 |
 | [416.105](416.105%20R%C3%A8glement%20concernant%20le%20personnel%20engag%C3%A9%20par%20contrat%20de%20travail%20de%20droit%20priv%C3%A9%20financ%C3%A9%20par%20des%20fonds%E2%80%A6.md) | Règlement concernant le personnel engagé par contrat de travail de droit privé financé par des fonds de tiers |  | 2004-10-01 | 2004-10-01 |
 | [416.106](416.106%20R%C3%A8glement%20concernant%20les%20activit%C3%A9s%20annexes%20et%20la%20r%C3%A9trocession%20des%20gains%20accessoires.md) | Règlement concernant les activités annexes et la rétrocession des gains accessoires |  | 2009-03-01 | 2017-08-01 |
 | [416.108](416.108%20R%C3%A8glement%20concernant%20la%20valorisation%20de%20la%20recherche.md) | Règlement concernant la valorisation de la recherche |  | 2012-08-01 | 2012-08-01 |
