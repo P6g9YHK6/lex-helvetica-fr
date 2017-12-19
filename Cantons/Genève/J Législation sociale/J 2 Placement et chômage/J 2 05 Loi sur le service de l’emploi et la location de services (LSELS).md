@@ -4,7 +4,7 @@ nr: "J 2 05"
 title: "Loi sur le service de l’emploi et la location de services"
 short: "LSELS"
 link: "https://www.lexfind.ch/fe/de/tol/31129"
-version_date: "2011-01-01"
+version_date: "2017-12-20"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -171,7 +171,7 @@ En cas de non-respect de la procédure, notamment en l’absence de consultation
 
 ##### Art. 28 Infractions au droit cantonal <a id="art-28"></a>
 
-1 Tout contrevenant à la présente loi ou à ses dispositions d’exécution est passible d’une amende de 5 000 F au maximum. 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un établissement analogue.(7) 3 L'autorité compétente prononce l'amende.(7) 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (9)
+1 Tout contrevenant à la présente loi ou à ses dispositions d’exécution est passible d’une amende de 5 000 francs au maximum. 2 Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un établissement analogue.(7) 3 L'autorité compétente prononce l'amende.(7) 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (9)
 
 ## Chapitre V Dispositions finales et transitoires
 
@@ -219,3 +219,4 @@ chap. III en 3 sections du nouveau chap. IIIA; n. : 12/1 phr. 3, 12/2f, chap. II
 | 9. n.t. : 27/2, 28/4 | 27.08.2009 | 01.01.2011 |
 | 10. n. : 16/2c; a. : 12/4 | 02.07.2010 | 31.08.2010 |
 | 11. a. : 9, 10 | 28.11.2010 | 01.01.2011 |
+| 12. n. : 16/2d | 31.08.2017 | 20.12.2017 |
