@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -14,4 +14,5 @@
 | [142.312](142.312%20Ordonnance%202%20sur%20l%27asile%20relative%20au%20financement%20%28Ordonnance%202%20sur%20l%27asile%2C%20OA%202%29.md) | Ordonnance 2 du 11 août 1999 sur l'asile relative au financement (Ordonnance 2 sur l'asile, OA 2) | OA 2 | 1999-10-01 | 2017-03-01 ([RO 2017 563](https://fedlex.data.admin.ch/eli/oc/2017/100)) |
 | [142.314](142.314%20Ordonnance%203%20sur%20l%27asile%20relative%20au%20traitement%20de%20donn%C3%A9es%E2%80%A6%20%28Ordonnance%203%20sur%20l%27asile%2C%20OA%203%29.md) | Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3) | OA 3 | 1999-10-01 | 2017-04-15 ([RO 2017 2175](https://fedlex.data.admin.ch/eli/oc/2017/200)) |
 | [142.315](142.315%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27enregistrement%20automatis%C3%A9%20des%20personnes%20AUPER%20%28Ordonnance%20AUPER%29.md) | Ordonnance du 18 novembre 1992 sur le système d'enregistrement automatisé des personnes AUPER (Ordonnance AUPER) |  | 1993-01-01 | 2006-05-29 ([RO 2006 1945](https://fedlex.data.admin.ch/eli/oc/2006/303)) |
+| [142.316](142.316%20Ordonnance%20sur%20l%27approbation%20des%20plans%20en%20mati%C3%A8re%20d%27asile%20%28OAPA%29.md) | Ordonnance du 25 octobre 2017 sur l'approbation des plans en matière d'asile (OAPA) | OAPA | 2018-01-01 | 2018-01-01 ([RO 2017 6175](https://fedlex.data.admin.ch/eli/oc/2017/687)) |
 | [142.318.1](142.318.1%20Ordonnance%20sur%20la%20r%C3%A9alisation%20de%20phases%20de%20test%20relatives%E2%80%A6%20%28Ordonnance%20sur%20les%20phases%20de%20test%2C%20OTest%29.md) | Ordonnance du 4 septembre 2013 sur la réalisation de phases de test relatives aux mesures d'accélération dans le domaine de l'asile (Ordonnance sur les phases de test, OTest) | OTest | 2013-10-01 | 2017-03-01 ([RO 2017 563](https://fedlex.data.admin.ch/eli/oc/2017/100)) |
