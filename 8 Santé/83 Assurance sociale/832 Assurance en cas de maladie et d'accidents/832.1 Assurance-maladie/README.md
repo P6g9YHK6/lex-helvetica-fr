@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -26,7 +26,6 @@
 | [832.112.31](832.112.31%20Ordonnance%20du%20DFI%20sur%20les%20prestations%20dans%20l%27assurance%20obligatoire%20des%20soins%20en%20cas%20de%20maladie%E2%80%A6.md) | Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS) | OPAS | 1996-01-01 | 2017-08-03 ([RO 2017 3881](https://fedlex.data.admin.ch/eli/oc/2017/460)) |
 | [832.112.4](832.112.4%20Ordonnance%20sur%20les%20subsides%20f%C3%A9d%C3%A9raux%20destin%C3%A9s%20%C3%A0%20la%20r%C3%A9duction%20des%20primes%20dans%20l%27assurance%20maladie%20%28ORPM%29.md) | Ordonnance du 7 novembre 2007 sur les subsides fédéraux destinés à la réduction des primes dans l'assurance maladie (ORPM) | ORPM | 2008-01-01 | 2016-01-01 ([RO 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
 | [832.112.5](832.112.5%20Ordonnance%20concernant%20la%20r%C3%A9duction%20des%20primes%20dans%20l%E2%80%99assurance-maladie%20en%20faveur%20des%20rentiers%E2%80%A6%20%28ORPMUE%29.md) | Ordonnance du 3 juillet 2001 concernant la réduction des primes dans l’assurance-maladie en faveur des rentiers qui résident dans un État membre de l’Union européenne, en Islande, en Norvège ou au Royaume-Uni (ORPMUE) | ORPMUE | 2002-06-01 | 2012-01-01 ([RO 2011 3527](https://fedlex.data.admin.ch/eli/oc/2011/477)) |
-| [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202017%20permettant%E2%80%A6%20%282016%29.md) | Ordonnance du DFI du 30 novembre 2016 sur les indices du niveau des prix et sur les primes moyennes 2017 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2017-01-01 | - |
 | [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202018%20permettant%E2%80%A6.md) | Ordonnance du DFI du 28 novembre 2017 sur les indices du niveau des prix et sur les primes moyennes 2018 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2018-01-01 | 2018-01-01 ([RO 2017 7583](https://fedlex.data.admin.ch/eli/oc/2017/823)) |
 | [832.12](832.12%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20surveillance%20de%20l%27assurance-maladie%20sociale%20%28Loi%20sur%20la%20surveillance%E2%80%A6.md) | Loi fédérale du 26 septembre 2014 sur la surveillance de l'assurance-maladie sociale (Loi sur la surveillance de l'assurance-maladie, LSAMal) | LSAMal | 2016-01-01 | 2017-01-01 ([RO 2015 5137](https://fedlex.data.admin.ch/eli/oc/2015/839)) |
 | [832.121](832.121%20Ordonnance%20sur%20la%20surveillance%20de%20l%27assurance-maladie%20sociale%20%28Ordonnance%20sur%20la%20surveillance%E2%80%A6.md) | Ordonnance du 18 novembre 2015 sur la surveillance de l'assurance-maladie sociale (Ordonnance sur la surveillance de l'assurance-maladie, OSAMal) | OSAMal | 2016-01-01 | 2016-01-01 ([RO 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
