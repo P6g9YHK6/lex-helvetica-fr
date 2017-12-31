@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [435.111.1](435.111.1%20Ordonnance%20de%20Direction%20sur%20la%20formation%20professionnelle%2C%20la%20formation%20continue%E2%80%A6%20%28ODFOP%29.md) | Ordonnance de Direction sur la formation professionnelle, la formation continue et l'orientation professionnelle | ODFOP | 2006-08-01 | 2017-08-01 ([BE 17-034](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3035/pdf_file)) |
 | [435.111.2](435.111.2%20Ordonnance%20de%20Direction%20concernant%20le%20Plan%20d%E2%80%99%C3%A9tudes%20Ann%C3%A9e%20scolaire%20de%20pr%C3%A9paration%20professionnelle.md) | Ordonnance de Direction concernant le Plan d’études Année scolaire de préparation professionnelle |  | 2016-01-01 | 2017-08-01 ([BE 17-035](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3037/pdf_file)) |
 | [435.111.3](435.111.3%20Lehrplan%20Wirtschaftsmittelschulen.md) | Lehrplan Wirtschaftsmittelschulen |  | 2015-08-01 | 2015-08-01 |
+| [435.111.4](435.111.4%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Berufsmaturit%C3%A4t%20Technik%2C%20Architektur%2C%20Life%20Sciences.md) | Direktionsverordnung über den Lehrplan Berufsmaturität Technik, Architektur, Life Sciences |  | 2018-01-01 | 2018-01-01 ([BE 18-023](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3161/pdf_file)) |
