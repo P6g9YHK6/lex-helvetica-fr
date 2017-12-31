@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -32,6 +32,7 @@
 | [416.104](416.104%20R%C3%A8glement%20sur%20la%20gestion%20financi%C3%A8re%20de%20l%E2%80%99Universit%C3%A9.md) | Règlement sur la gestion financière de l’Université |  | 2017-12-18 | 2017-12-18 |
 | [416.105](416.105%20R%C3%A8glement%20concernant%20le%20personnel%20engag%C3%A9%20par%20contrat%20de%20travail%20de%20droit%20priv%C3%A9%20financ%C3%A9%20par%20des%20fonds%E2%80%A6.md) | Règlement concernant le personnel engagé par contrat de travail de droit privé financé par des fonds de tiers |  | 2004-10-01 | 2004-10-01 |
 | [416.106](416.106%20R%C3%A8glement%20concernant%20les%20activit%C3%A9s%20annexes%20et%20la%20r%C3%A9trocession%20des%20gains%20accessoires.md) | Règlement concernant les activités annexes et la rétrocession des gains accessoires |  | 2009-03-01 | 2017-08-01 |
+| [416.107](416.107%20R%C3%A8glement%20concernant%20la%20vid%C3%A9osurveillance.md) | Règlement concernant la vidéosurveillance |  | 2018-01-01 | 2018-01-01 |
 | [416.108](416.108%20R%C3%A8glement%20concernant%20la%20valorisation%20de%20la%20recherche.md) | Règlement concernant la valorisation de la recherche |  | 2012-08-01 | 2012-08-01 |
 | [416.109](416.109%20Arr%C3%AAt%C3%A9%20fixant%20l%E2%80%99indemnisation%20des%20membres%20de%20la%20commission%20de%20l%E2%80%99Universit%C3%A9.md) | Arrêté fixant l’indemnisation des membres de la commission de l’Université |  | 2017-09-01 | 2017-09-01 |
 | [416.110](416.110%20R%C3%A8glement%20de%20la%20Commission%20de%20recours%20en%20mati%C3%A8re%20d%E2%80%99examens%20de%20l%E2%80%99Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement de la Commission de recours en matière d’examens de l’Université de Neuchâtel |  | 2017-09-01 | 2017-09-01 |
