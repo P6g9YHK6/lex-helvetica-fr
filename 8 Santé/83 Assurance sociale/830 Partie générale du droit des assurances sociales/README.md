@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [830.1](830.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20partie%20g%C3%A9n%C3%A9rale%20du%20droit%20des%20assurances%20sociales%20%28LPGA%29.md) | Loi fédérale du 6 octobre 2000 sur la partie générale du droit des assurances sociales (LPGA) | LPGA | 2003-01-01 | 2012-01-01 ([RO 2011 5659](https://fedlex.data.admin.ch/eli/oc/2011/799)) |
 | [830.11](830.11%20Ordonnance%20sur%20la%20partie%20g%C3%A9n%C3%A9rale%20du%20droit%20des%20assurances%20sociales%20%28OPGA%29.md) | Ordonnance du 11 septembre 2002 sur la partie générale du droit des assurances sociales (OPGA) | OPGA | 2003-01-01 | 2015-01-01 ([RO 2014 3177](https://fedlex.data.admin.ch/eli/oc/2014/537)) |
+| [830.2](830.2%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9tablissement%20charg%C3%A9%20de%20l%27administration%E2%80%A6%20%28Loi%20sur%20les%20fonds%20de%20compensation%29.md) | Loi fédérale du 16 juin 2017 sur l'établissement chargé de l'administration des fonds de compensation de l'AVS, de l'AI et du régime des APG (Loi sur les fonds de compensation) |  | 2018-01-01 | 2018-01-01 ([RO 2017 7563](https://fedlex.data.admin.ch/eli/oc/2017/820)) |
