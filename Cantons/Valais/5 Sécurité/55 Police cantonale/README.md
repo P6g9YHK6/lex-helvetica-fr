@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [550.1](550.1%20Loi%20sur%20la%20police%20cantonale%20%28LPol%29.md) | Loi sur la police cantonale | LPol | 2005-01-01 | 2017-01-01 |
 | [550.100](550.100%20Ordonnance%20de%20la%20loi%20sur%20la%20police%20cantonale%20%28OPol%29.md) | Ordonnance de la loi sur la police cantonale | OPol | 2006-01-01 | 2018-01-01 |
 | [550.101](550.101%20Ordonnance%20sur%20l%27usage%20des%20moyens%20de%20contrainte%20par%20la%20police%20cantonale%20%28OLUC%29.md) | Ordonnance sur l'usage des moyens de contrainte par la police cantonale | OLUC | 2018-01-01 | 2018-01-01 |
+| [550.102](550.102%20Ordonnance%20sur%20les%20mesures%20de%20vid%C3%A9o%20et%20d%27audio-surveillance%20par%20la%20police%20cantonale%20%28OVidPol%29.md) | Ordonnance sur les mesures de vidéo et d'audio-surveillance par la police cantonale | OVidPol | 2018-01-01 | 2018-01-01 |
 | [550.102](550.102%20R%C3%A8glement%20concernant%20la%20cr%C3%A9ation%20d%27un%20fonds%20financier%20pour%20le%20financement%20des%20t%C3%A2ches%20confidentielles%E2%80%A6%20%281998%29.md) | Règlement concernant la création d'un fonds financier pour le financement des tâches confidentielles d'enquête de police --> 550.103 |  | 1998-09-18 | 1998-09-18 |
 | [550.103](550.103%20R%C3%A8glement%20concernant%20la%20cr%C3%A9ation%20d%27un%20fonds%20financier%20pour%20le%20financement%20des%20t%C3%A2ches%20confidentielles%E2%80%A6.md) | Règlement concernant la création d'un fonds financier pour le financement des tâches confidentielles d'enquête de police |  | 1998-09-18 | 1998-09-18 |
 | [550.110](550.110%20Ordonnance%20concernant%20le%20traitement%2C%20les%20frais%20et%20indemnit%C3%A9s%20des%20membres%20du%20corps%E2%80%A6%20%28OTraPol%29.md) | Ordonnance concernant le traitement, les frais et indemnités des membres du corps de la police cantonale | OTraPol | 2005-07-01 | 2008-05-01 |
