@@ -2,14 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [J 3 05](J%203%2005%20Loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28LaLAMal%29.md) | Loi d’application de la loi fédérale sur l’assurance-maladie | LaLAMal | 2005-01-01 | 2015-12-19 |
-| [J 3 05.01](J%203%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28RaLAMal%29.md) | Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie | RaLAMal | 2005-01-01 | 2017-01-01 |
+| [J 3 05.01](J%203%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%E2%80%99assurance-maladie%20%28RaLAMal%29.md) | Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie | RaLAMal | 2005-01-01 | 2018-01-01 |
 | [J 3 05.04](J%203%2005.04%20R%C3%A8glement%20fixant%20les%20tarifs%20provisoires%20des%20prestations%20fournies%20par%20les%20%C3%A9tablissements%E2%80%A6%20%28RTPEH%29.md) | Règlement fixant les tarifs provisoires des prestations fournies par les établissements hospitaliers | RTPEH | 2005-01-01 | 2012-01-01 |
 | [J 3 05.05](J%203%2005.05%20R%C3%A8glement%20fixant%20les%20tarifs%20des%20prestations%20fournies%20par%20les%20maisons%20de%20naissance%20en%202012%20%28RTEH-2012%29.md) | Règlement fixant les tarifs des prestations fournies par les maisons de naissance en 2012 | RTEH-2012 | 2012-01-01 | 2012-01-01 |
 | [J 3 05.06](J%203%2005.06%20R%C3%A8glement%20fixant%20les%20tarifs%20des%20prestations%20fournies%20par%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTHUG-SSA%29.md) | Règlement fixant les tarifs des prestations fournies par les Hôpitaux universitaires de Genève dans le domaine des soins somatiques aigus (régime sans convention) | RTHUG-SSA | 2012-01-01 | 2012-01-01 |
@@ -25,6 +25,7 @@
 | [J 3 05.16](J%203%2005.16%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20actes%20professionnels%20chiropratiques%20usuels%20%C3%A0%20la%20charge%E2%80%A6%20%28RTCAC%29.md) | Règlement fixant le tarif-cadre des actes professionnels chiropratiques usuels à la charge de l’assurance obligatoire des soins | RTCAC | 1998-01-01 | 1998-01-01 |
 | [J 3 05.17](J%203%2005.17%20R%C3%A8glement%20fixant%20le%20tarif%20provisoire%20des%20prestations%20fournies%20par%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTPHUG-SSA%29.md) | Règlement fixant le tarif provisoire des prestations fournies par les Hôpitaux universitaires de Genève dans le domaine des soins somatiques aigus (régime sans convention) | RTPHUG-SSA | 2016-01-01 | 2016-01-01 |
 | [J 3 05.18](J%203%2005.18%20R%C3%A8glement%20fixant%20la%20valeur%20du%20point%20des%20prestations%20fournies%20par%20les%20physioth%C3%A9rapeutes%20%28RPPhysio%29.md) | Règlement fixant la valeur du point des prestations fournies par les physiothérapeutes | RPPhysio | 1999-01-01 | 1999-01-01 |
+| [J 3 05.19](J%203%2005.19%20R%C3%A8glement%20fixant%20les%20tarifs%20provisoires%20des%20prestations%20de%20soins%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTPEH-TARPSY%29.md) | Règlement fixant les tarifs provisoires des prestations de soins psychiatriques fournies par les établissements hospitaliers selon la structure tarifaire TARPSY (régime sans convention) | RTPEH-TARPSY | 2018-01-01 | 2018-01-01 |
 | [J 3 05.20](J%203%2005.20%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20l%E2%80%99Institution%20genevoise%E2%80%A6%20%28RTCADom%29.md) | Règlement fixant le tarif-cadre des prestations fournies par l’Institution genevoise de maintien à domicile et Sitex SA en matière de soins aigus et de transition | RTCADom | 1996-01-01 | 2013-01-01 |
 | [J 3 05.22](J%203%2005.22%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20infirmi%C3%A8res%20et%20infirmiers%E2%80%A6%20%28RTCISAT%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les infirmières et infirmiers indépendants de la Coopérative de soins infirmiers (CSI), de la section genevoise de l'Association suisse des infirmières et infirmiers (ASI) et des autres organisations d'aide et de soins à domicile en matière de soins aigus et de transition | RTCISAT | 2012-01-01 | 2012-01-01 |
 | [J 3 05.24](J%203%2005.24%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20logop%C3%A9distes-orthophonistes%E2%80%A6%20%28RTCLAO%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les logopédistes/orthophonistes à la charge de l’assurance obligatoire des soins | RTCLAO | 1999-01-01 | 1999-01-01 |
