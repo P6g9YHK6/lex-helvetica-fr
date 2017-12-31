@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.20](916.20%20Ordonnance%20sur%20la%20protection%20des%20v%C3%A9g%C3%A9taux%20%28OPV%29%20%282010%29.md) | Ordonnance du 27 octobre 2010 sur la protection des végétaux (OPV) | OPV | 2011-01-01 | 2017-01-01 ([RO 2016 2445](https://fedlex.data.admin.ch/eli/oc/2016/393)) |
+| [916.20](916.20%20Ordonnance%20sur%20la%20protection%20des%20v%C3%A9g%C3%A9taux%20%28OPV%29%20%282010%29.md) | Ordonnance du 27 octobre 2010 sur la protection des végétaux (OPV) | OPV | 2011-01-01 | 2018-01-01 ([RO 2017 6141](https://fedlex.data.admin.ch/eli/oc/2017/679)) |
 | [916.202.1](916.202.1%20Ordonnance%20de%20l%27OFAG%20sur%20les%20mesures%20phytosanitaires%20%C3%A0%20caract%C3%A8re%20temporaire%20%28OMPT%29%20%282015%29.md) | Ordonnance de l'OFAG du 13 mars 2015 sur les mesures phytosanitaires à caractère temporaire (OMPT) | OMPT | 2015-04-01 | 2017-07-01 ([RO 2017 3507](https://fedlex.data.admin.ch/eli/oc/2017/382)) |
 | [916.205.1](916.205.1%20Ordonnance%20du%20DEFR%20sur%20les%20v%C3%A9g%C3%A9taux%20interdits.md) | Ordonnance du DEFR du 15 avril 2002 sur les végétaux interdits |  | 2002-05-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [916.207.136.3](916.207.136.3%20Ordonnance%20de%20l%27OFAG%20sur%20l%27interdiction%20d%27importer%20certains%20l%C3%A9gumes%20originaires%20du%20Ghana.md) | Ordonnance de l'OFAG du 23 novembre 2015 sur l'interdiction d'importer certains légumes originaires du Ghana |  | 2015-12-15 | 2017-01-01 ([RO 2016 4953](https://fedlex.data.admin.ch/eli/oc/2016/798)) |
