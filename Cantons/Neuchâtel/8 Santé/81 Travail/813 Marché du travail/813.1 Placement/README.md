@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [813.10](813.10%20Loi%20sur%20l%27emploi%20et%20l%27assurance-ch%C3%B4mage%20%28LEmpl%29.md) | Loi sur l'emploi et l'assurance-chômage | LEmpl | 2004-09-01 | 2015-01-01 |
+| [813.10](813.10%20Loi%20sur%20l%27emploi%20et%20l%27assurance-ch%C3%B4mage%20%28LEmpl%29.md) | Loi sur l'emploi et l'assurance-chômage | LEmpl | 2004-09-01 | 2018-01-01 |
 | [813.100](813.100%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20l%C3%A9gislation%20en%20mati%C3%A8re%20de%20placement%20public%20et%20d%27assurance-ch%C3%B4mage%20%28RELPAC%29.md) | Règlement d'exécution de la législation en matière de placement public et d'assurance-chômage | RELPAC | 2004-09-01 | 2017-05-01 |
 | [813.100.0](813.100.0%20R%C3%A8glement%20portant%20sur%20l%27application%20des%20dispositions%20de%20la%20loi%20sur%20l%27emploi%E2%80%A6%20%28RSalMin%29.md) | Règlement portant sur l'application des dispositions de la loi sur l'emploi et l'assurance-chômage relatives au salaire minimum neuchâtelois | RSalMin | 2017-11-01 | 2017-11-01 |
 | [813.100.01](813.100.01%20R%C3%A8glement%20d%27organisation%20de%20la%20commission%20tripartite%20de%20l%E2%80%99assurance-ch%C3%B4mage.md) | Règlement d'organisation de la commission tripartite de l’assurance-chômage |  | 2000-12-13 | 2017-05-01 |
