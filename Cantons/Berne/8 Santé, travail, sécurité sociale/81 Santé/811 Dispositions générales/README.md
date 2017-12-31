@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Domaines
 
@@ -11,7 +11,7 @@
 | [811.1](811.1%20Professionnels%20de%20la%20sant%C3%A9/) | Professionnels de la santé | <details><summary>1 actes, voir le contenu</summary>📄 <a href="811.1%20Professionnels%20de%20la%20sant%C3%A9/811.111%20Ordonnance%20sur%20les%20activit%C3%A9s%20professionnelles%20dans%20le%20secteur%E2%80%A6%20%28Ordonnance%20sur%20la%20sant%C3%A9%20publique%2C%20OSP%29.md">811.111</a> Ordonnance sur les activités professionnelles dans le secteur sanitaire</details> |
 | [811.5](811.5%20Tabagisme%20passif/) | Tabagisme passif | <details><summary>2 actes, voir le contenu</summary>📄 <a href="811.5%20Tabagisme%20passif/811.51%20Loi%20sur%20la%20protection%20contre%20le%20tabagisme%20passif%20%28LPTP%29.md">811.51</a> Loi sur la protection contre le tabagisme passif<br>📄 <a href="811.5%20Tabagisme%20passif/811.511%20Ordonnance%20sur%20la%20protection%20contre%20le%20tabagisme%20passif%20%28OPTP%29.md">811.511</a> Ordonnance sur la protection contre le tabagisme passif</details> |
 | [811.8](811.8%20Enterrements%20et%20incin%C3%A9rations/) | Enterrements et incinérations | <details><summary>1 actes, voir le contenu</summary>📄 <a href="811.8%20Enterrements%20et%20incin%C3%A9rations/811.811%20Ordonnance%20sur%20les%20enterrements%20et%20les%20incin%C3%A9rations%20%28OEIn%29.md">811.811</a> Ordonnance sur les enterrements et les incinérations</details> |
-| [811.9](811.9%20Tarif%20des%20%C3%A9moluments/) | Tarif des émoluments | <details><summary>2 actes, voir le contenu</summary>📄 <a href="811.9%20Tarif%20des%20%C3%A9moluments/811.922%20Ordonnance%20sur%20l%27indemnisation%20des%20m%C3%A9decins%20agissant%20sur%20mandat%20de%20la%20Direction%20de%20la%20sant%C3%A9%20publique%E2%80%A6.md">811.922</a> Ordonnance sur l&#x27;indemnisation des médecins agissant sur mandat de la Direction de la santé publique et de la prévoyance sociale ou des autorités judiciaires<br>📄 <a href="811.9%20Tarif%20des%20%C3%A9moluments/811.941%20Ordonnance%20sur%20les%20bar%C3%A8mes%20des%20indemnit%C3%A9s%20per%C3%A7ues%20pour%20les%20actes%20accomplis%20dans%20le%20cadre%E2%80%A6%20%28OHE%29.md">811.941</a> Ordonnance sur les barèmes des indemnités perçues pour les actes accomplis dans le cadre de la lutte contre les épizooties</details> |
+| [811.9](811.9%20Tarif%20des%20%C3%A9moluments/) | Tarif des émoluments | <details><summary>1 actes, voir le contenu</summary>📄 <a href="811.9%20Tarif%20des%20%C3%A9moluments/811.941%20Ordonnance%20sur%20les%20bar%C3%A8mes%20des%20indemnit%C3%A9s%20per%C3%A7ues%20pour%20les%20actes%20accomplis%20dans%20le%20cadre%E2%80%A6%20%28OHE%29.md">811.941</a> Ordonnance sur les barèmes des indemnités perçues pour les actes accomplis dans le cadre de la lutte contre les épizooties</details> |
 
 ## Actes
 
