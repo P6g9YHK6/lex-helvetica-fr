@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2017-07-29"
+version_date: "2018-01-01"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -28,9 +28,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 Conformément à la loi sur le domaine public, du 24 juin 1961, les voies publiques cantonales et communales affectées par l’autorité compétente à l’usage commun font partie du domaine public.
 
-#### Section 2(44) Plan d’actions du réseau routier
+#### Section 2(45) Plan d’actions du réseau routier
 
-##### Art. 2(44) Plan d’actions du réseau routier <a id="art-2"></a>
+##### Art. 2(45) Plan d’actions du réseau routier <a id="art-2"></a>
 
 Le Conseil d’Etat établit un plan d’actions du réseau routier, formé par les voies publiques, qui détermine l’évolution de la gestion de la circulation pour une période pluriannuelle.
 
@@ -46,7 +46,7 @@ Le Conseil d’Etat établit un plan d’actions du réseau routier, formé par 
 
 ##### Art. 3B(27) Organisation <a id="art-3b"></a>
 
-1 La continuité de la circulation est garantie à chaque intersection du réseau primaire et/ou du réseau secondaire. 2 Les réseaux primaire et secondaire sont affectés prioritairement au trafic motorisé public et privé. Leur aménagement est conçu dans ce sens. Pour le surplus, l’utilisation du réseau routier par les autres modes de transport est organisée selon les modalités prévues dans la loi pour une mobilité cohérente et équilibrée, du 5 juin 2016.(44) 3 Les lignes de transports publics à fréquence élevée font, en principe, partie du réseau primaire ou secondaire. 4 Les réseaux routiers primaire, secondaire et de quartier sont accessibles en tout temps aux entreprises effectuant des prestations de trafic professionnel au moyen de véhicules utilitaires clairement identifiés.(41)
+1 La continuité de la circulation est garantie à chaque intersection du réseau primaire et/ou du réseau secondaire. 2 Les réseaux primaire et secondaire sont affectés prioritairement au trafic motorisé public et privé. Leur aménagement est conçu dans ce sens. Pour le surplus, l’utilisation du réseau routier par les autres modes de transport est organisée selon les modalités prévues dans la loi pour une mobilité cohérente et équilibrée, du 5 juin 2016.(45) 3 Les lignes de transports publics à fréquence élevée font, en principe, partie du réseau primaire ou secondaire. 4 Les réseaux routiers primaire, secondaire et de quartier sont accessibles en tout temps aux entreprises effectuant des prestations de trafic professionnel au moyen de véhicules utilitaires clairement identifiés.(41)
 
 ##### Art. 3C(27) Compétences <a id="art-3c"></a>
 
@@ -80,7 +80,7 @@ Surveillance 1 Le département assume la surveillance générale de toutes les v
 
 Projets importants relatifs à des routes cantonales 1 Le Grand Conseil est compétent pour autoriser, par voie législative, les projets importants de création ou de modification de routes cantonales. L’article 7 est applicable par analogie. Plans de réservation de site routier 2 Le Grand Conseil est compétent pour adopter les plans de réservation de site routier en vue de la réalisation d’une voie publique dont la réalisation ne s’impose pas dans l’immédiat. 3 Les articles 15 et suivants de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont applicables par analogie en ce qui concerne la procédure suivie pour l’adoption de ces plans. 4 A partir de l’adoption par le Grand Conseil d’un plan de réservation de site routier, il ne peut être construit ou reconstruit aucun bâtiment qui nuirait d’une manière quelconque à l’exécution du plan. 5 Il ne peut être fait aux bâtiments existants sur l’emplacement des voies projetées que des réparations d’entretien proprement dit. Il ne peut être fait exception à cette règle que dans les cas d’incendie. Sur la demande des intéressés, le département peut les autoriser à construire sur l’emplacement des voies projetées, mais sans qu’il en résulte, en cas d’expropriation, une aggravation quelconque des charges de l’Etat ou des communes.
 
-#### Art. 8A(45) Compétence du Conseil d’Etat <a id="art-8a"></a>
+#### Art. 8A(46) Compétence du Conseil d’Etat <a id="art-8a"></a>
 
 1 Les communes peuvent déléguer au canton la maîtrise d’ouvrage concernant l’aménagement d’infrastructures sises sur des parcelles relevant du domaine privé ou public communal. 2 Une convention, réglant notamment les aspects financiers, est conclue à cet effet entre la commune et le Conseil d’Etat.
 
@@ -112,7 +112,7 @@ Projets importants relatifs à des routes cantonales 1 Le Grand Conseil est comp
 
 #### Art. 14 Sécurité de la circulation <a id="art-14"></a>
 
-1 Le département peut ordonner l’exécution des aménagements nécessaires à la sécurité de la circulation, notamment à l’intersection des voies publiques ou privées. 2 Le coût en incombe à qui supporte les frais de construction ou de correction des voies publiques ou privées. 3 Lorsque les travaux sont exécutés à l’intersection de voies de nature différente (par exemple, une route communale et une route cantonale, une route communale et une voie privée), la dépense est supportée par moitié par chacune des parties intéressées. 4 En cas de contestation relative aux travaux mis à la charge des communes, la procédure de recours est celle prévue à l’article 99 de la loi sur l’administration des communes, du 13 avril 1984.(42)
+1 Le département peut ordonner l’exécution des aménagements nécessaires à la sécurité de la circulation, notamment à l’intersection des voies publiques ou privées. 2 Le coût en incombe à qui supporte les frais de construction ou de correction des voies publiques ou privées. 3 Lorsque les travaux sont exécutés à l’intersection de voies de nature différente (par exemple, une route communale et une route cantonale, une route communale et une voie privée), la dépense est supportée par moitié par chacune des parties intéressées. 4 En cas de contestation relative aux travaux mis à la charge des communes, la procédure de recours est celle prévue à l’article 116 de la loi sur l’administration des communes, du 13 avril 1984.(43)
 
 #### Art. 15(30) Débouchés <a id="art-15"></a>
 
@@ -187,7 +187,7 @@ Le département contrôle l’emploi des sommes allouées aux communes à titre 
 
 1 Lorsqu’une voie publique sépare 2 communes, une convention doit intervenir entre elles pour l’acquisition des terrains, l’exécution des travaux, l’entretien, l’éclairage et la signalisation. 2 Si les parties ne peuvent s’entendre, le Conseil d’Etat tranche le différend.
 
-#### Art. 30(43) Travaux d’office <a id="art-30"></a>
+#### Art. 30(44) Travaux d’office <a id="art-30"></a>
 
 Lorsqu’une commune, mise en demeure par le département de réaliser une voie publique communale ou de modifier ou d’effectuer l’adaptation d’une telle voie, cas échéant prévue par un plan localisé de quartier, conformément à l’article 3C de la loi générale sur les zones de développement, du 29 juin 1957, et à l’article 3 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, n’exécute pas les travaux nécessaires, ceux-ci peuvent être exécutés d’office, par le canton, aux frais de cette commune.
 
@@ -627,6 +627,7 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 | 40. n.t. : 2/2 | 14.11.2014 | 17.01.2015 |
 | 41. n. : 3B/4; n.t. : 3/1, 3B/2 | 05.12.2014 | 07.02.2015 |
 | 42. n.t. : 14/4 | 24.09.2015 | 21.11.2015 |
-| 43. n.t. : 30 | 01.09.2016 | 01.01.2017 |
-| 44. n.t. : section 2 du chap. I, 2, 3B/2 | 23.09.2016 | 19.11.2016 |
-| 45. n. : 8A | 12.05.2017 | 29.07.2017 |
+| 43. n.t. : 14/4 | 03.06.2016 | 01.01.2018 |
+| 44. n.t. : 30 | 01.09.2016 | 01.01.2017 |
+| 45. n.t. : section 2 du chap. I, 2, 3B/2 | 23.09.2016 | 19.11.2016 |
+| 46. n. : 8A | 12.05.2017 | 29.07.2017 |
