@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2017-01-01"
+version_date: "2018-01-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## TITRE PREMIER Dispositions générales 
 
-### 1er janvier 2017
+### 1er janvier 2018
 
 ### Champ d'application
 
@@ -694,33 +694,89 @@ Le Conseil communal met à disposition des panneaux d'affichage où chaque parti
 
 #### Art. 43[^art_43-1] <a id="art-43"></a>
 
-<sup>1</sup> Le Grand Conseil est composé de cent quinze députés élus par le peuple selon le système de la représentation proportionnelle.
+<sup>1</sup> Le Grand Conseil est composé de cent député-e-s élu-e-s par le peuple selon le système de la représentation proportionnelle.
 
-<sup>2</sup> Chaque district forme un collège électoral ayant droit à huit députés au moins.
+<sup>2</sup> Chaque région électorale a droit à un nombre de sièges garantis déterminé au sens de l’article 44b, mais au moins quatre.
 
-[^art_43-1]: Teneur selon L du 23 janvier 2001 (FO 2001 N° 9)
+[^art_43-1]: Teneur selon L du 23 janvier 2001 (FO 2001 N° 9) et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
 
 ### Répartition des sièges entre les districts
 
 #### Art. 44[^art_44-1] <a id="art-44"></a>
 
-La chancellerie d'Etat répartit les sièges du Grand Conseil entre les districts sur la base de l'avant-dernier recensement cantonal qui précède l'élection, selon les règles suivantes:
+[^art_44-1]: Abrogé par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018
 
-- a) le chiffre de la population de résidence du canton est divisé par 116. Le nombre entier immédiatement supérieur au résultat obtenu constitue le premier quotient. Chaque district reçoit autant de sièges que le chiffre de sa population de résidence contient de fois ce premier quotient. Chaque district dont le chiffre de la population est inférieur à 8 fois ce premier quotient, obtient 8 sièges et ne participe plus à la répartition des sièges restants;
-- b) si tous les sièges ne sont pas répartis, le chiffre de la population de résidence de chaque district est divisé par le nombre plus un des sièges qu'il a déjà obtenus. Un siège est attribué au district qui a obtenu le plus fort quotient. L'opération est répétée tant qu'il reste des sièges à répartir. En cas d'égalité de quotient pour le dernier siège, le sort décide;
-- c) si le nombre de sièges répartis dépasse 115, le chiffre de la population de résidence de chaque district est divisé par le nombre moins un des sièges qu'il a déjà obtenus. Un siège est retiré à celui des districts possédant plus de huit députés qui a obtenu le plus faible quotient. L'opération est répétée tant que le nombre de sièges attribués dépassent 115. En cas d'égalité de quotient pour le dernier siège à retrancher, le sort décide.
+### Régions électorales
 
-[^art_44-1]: Teneur selon L du 23 janvier 2001 (FO 2001 N° 9), L du 30 mai 2006 (FO 2006 N° 42) et L du 30 août 2016 (FO 2016 N° 37) avec effet au 1er novembre 2016 
+#### Art. 44a[^art_44a-1] <a id="art-44a"></a>
+
+Les communes du canton sont réunies en régions électorales comme suit:
+
+<sup>1.</sup> Région du Littoral
+
+Boudry, Corcelles-Cormondrèche, Cornaux, Cortaillod, Cressier, Enges, Hauterive, La Grande-Béroche, La Tène, Le Landeron, Lignières, Milvignes, Neuchâtel, Peseux, Rochefort, Saint-Blaise.
+
+<sup>2.</sup> Région des Montagnes
+
+Brot-Plamboz, La Brévine, La Chaux-de-Fonds, La Chaux-du-Milieu, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Brenets, Les Planchettes, Les Ponts-de-Martel.
+
+<sup>3.</sup> Région du Val-de-Ruz
+
+Valangin, Val-de-Ruz.
+
+<sup>4.</sup> Région du Val-de-Travers
+
+La Côte-aux-Fées, Les Verrières, Val-de-Travers.
+
+[^art_44a-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018
+
+### Calcul du nombre de sièges garantis
+
+#### Art. 44b[^art_44b-1] <a id="art-44b"></a>
+
+<sup>1</sup> Le nombre de sièges garantis à chaque région électorale est défini par la chancellerie d’Etat sur la base du recensement cantonal de l'avant-dernière année précédant l'élection, selon les règles suivantes:
+
+- a) la population résidente du canton est divisée par 50. Le nombre entier immédiatement supérieur au dividende obtenu constitue le quotient;
+- b) chaque région a droit à un nombre de sièges garantis équivalent à sa population de résidence divisé par le quotient, le dividende ainsi obtenu étant arrondi à l'unité supérieure;
+- c) chaque région dont la population de résidence est inférieure à 4 fois le premier quotient a droit à quatre sièges garantis.
+
+<sup>2</sup> Les sièges garantis sont attribués à des candidat-e-s domicilié-e-s dans la région électorale concernée.
+
+<sup>3</sup> Les sièges ne sont garantis qu'en début de législature.
+
+<sup>4</sup> En cas de vacance d'un siège en cours de législature, il est repourvu conformément à l'article 64.
+
+[^art_44b-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018
+
+### Répartition des sièges
+
+#### Art. 44c[^art_44c-1] <a id="art-44c"></a>
+
+<sup>1</sup> La répartition des sièges se fait selon le système proportionnel sur l'ensemble du canton.
+
+<sup>2</sup> Les personnes élues le sont à titre provisoire dans les régions dont le nombre d'élu-e-s est supérieur au nombre de sièges garantis.
+
+<sup>3</sup> Si une région électorale n'obtient pas autant d'élu-e-s qu'elle a de sièges garantis (ci-après: "région déficitaire"), les sièges garantis inoccupés sont pourvus selon les règles suivantes:
+
+- a) si plusieurs régions sont déficitaires, la plus petite voit ses sièges garantis pourvus en priorité;
+- b) il est identifié les listes comportant au moins un vient-ensuite domicilié dans la région déficitaire et au moins un élu provisoire domicilié dans une autre région;
+- c) pour chaque liste ainsi identifiée, le nombre de suffrages du premier des viennent-ensuite de la région déficitaire est divisé par le nombre de suffrages de l'élu provisoire de la même liste qui a obtenu le moins de suffrages;
+- d) le premier des viennent-ensuite de la région déficitaire qui obtient le plus fort dividende conformément à la lettre qui précède est confirmé élu en lieu et place du moins bien élu provisoire de la même liste;
+- e) si aucune liste ne comporte de vient-ensuite domicilié dans la région déficitaire ou d'élu provisoire dans une autre région, la région déficitaire perd la garantie des sièges.
+
+<sup>4</sup> Une fois tous les sièges garantis pourvus, ou après constatation de l'impossibilité de les pourvoir conformément à l'alinéa qui précède, les élus voient leur élection confirmée.
+
+[^art_44c-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018
 
 ### Dépôt des listes des candidates et des candidats
 
 #### Art. 45[^art_45-1] <a id="art-45"></a>
 
-<sup>1</sup> Pour chaque district, les listes des candidates et des candidats doivent être déposées à la chancellerie d'Etat au plus tard à midi le lundi de la huitième semaine qui précède l'élection.
+<sup>1</sup> Les listes des candidat-e-s doivent être déposées à la chancellerie d'Etat au plus tard à midi le lundi de la huitième semaine qui précède l'élection.
 
 <sup>2</sup> La chancellerie d'Etat publie sans délai dans la Feuille officielle et sur le site Internet de l'Etat les listes déposées.
 
-[^art_45-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
+[^art_45-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
 
 ### Contenu de la liste
 
@@ -728,11 +784,11 @@ La chancellerie d'Etat répartit les sièges du Grand Conseil entre les district
 
 <sup>1</sup> Une liste ne peut porter plus de noms qu'il y a de sièges à pourvoir ni plus d'une fois le nom d'un candidat.
 
-<sup>2</sup> Chaque liste doit contenir la signature manuscrite d'au moins trois électrices ou électeurs domiciliés dans le district. La personne dont le nom figure en tête des signataires de la liste est considérée comme mandataire et la deuxième comme suppléante.
+<sup>2</sup> Chaque liste doit contenir la signature manuscrite d'au moins trois électrices et électeurs. La personne dont le nom figure en tête des signataires de la liste est considérée comme mandataire et la deuxième comme suppléante.
 
-<sup>3</sup> Elle doit comporter au moins deux candidats, lorsque le nombre des sièges à pourvoir est compris entre quinze et vingt-quatre, au moins trois candidats lorsque le nombre des sièges à pourvoir est compris entre vingt-cinq et trentequatre, au moins quatre candidats lorsqu'il y a trente-cinq sièges ou plus à pourvoir.
+<sup>3</sup> Abrogé.
 
-[^art_46-1]: Teneur selon L du 3 décembre 2001 (FO 2001 N° 94)
+[^art_46-1]: Teneur selon L du 3 décembre 2001 (FO 2001 N° 94) et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
 
 ### Signatures multiples
 
@@ -760,13 +816,13 @@ Les électeurs peuvent prendre connaissance des listes des candidats et des noms
 
 #### Art. 50[^art_50-1] <a id="art-50"></a>
 
-<sup>1</sup> Deux ou plusieurs listes peuvent être apparentées par une déclaration écrite concordante de leur mandataire faite à la chancellerie d'Etat au plus tard jusqu'au lundi de la septième semaine qui précède l'élection.
+<sup>1</sup> Les listes ne peuvent pas être apparentées.
 
-<sup>2</sup> L'apparentement doit être indiqué sur la liste et sur les bulletins électoraux reproduisant les listes. Si l'apparentement n'est pas indiqué sur le bulletin, il n'en est pas tenu compte pour le calcul de quorum et la répartition des sièges entre les listes.
+<sup>2</sup> Abrogé.
 
-<sup>3</sup> Le sous-apparentement est interdit.
+<sup>3</sup> Abrogé.
 
-[^art_50-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
+[^art_50-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
 
 ### Candidatures multiples
 
@@ -804,8 +860,6 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 [^art_54-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
-### Forme des bulletins électoraux
-
 #### Art. 55[^art_55-1] <a id="art-55"></a>
 
 <sup>1</sup> Les bulletins électoraux sont imprimés ou manuscrits.
@@ -818,7 +872,7 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 #### Art. 56[^art_56-1] <a id="art-56"></a>
 
-<sup>1</sup> Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à pourvoir dans son collège électoral. Le cumul des suffrages n'est pas admis.
+<sup>1</sup> Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à pourvoir. Le cumul des suffrages n'est pas admis.
 
 <sup>2</sup> Chaque électeur vote en utilisant, à son choix:
 
@@ -826,7 +880,7 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 - b) un ou plusieurs bulletins imprimés qu'il a modifiés de sa main en biffant le nom de candidats (latoisage) ou un inscrivant le nom de candidats d'autres listes (panachage), ou;
 - c) un ou plusieurs bulletins manuscrits sur lesquels il a inscrit le nom de candidats et, le cas échéant, attribué les suffrages restants à la liste de son choix.
 
-[^art_56-1]: Teneur selon L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014  
+[^art_56-1]: Teneur selon L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
 
 ### Suffrages de liste
 
@@ -858,13 +912,13 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 #### Art. 58a[^art_58a-1] <a id="art-58a"></a>
 
-<sup>1</sup> En cas d'utilisation de plusieurs bulletins, le nombre total des candidats pour lesquels l'électeur a voté ne peut être supérieur au nombre de sièges à pourvoir dans son collège électoral. A défaut, le vote est nul.
+<sup>1</sup> En cas d'utilisation de plusieurs bulletins, le nombre total des candidat-e-s pour lesquels l'électeur ou l'électrice a voté ne peut être supérieur au nombre de sièges à pourvoir. A défaut, le vote est nul.
 
 <sup>2</sup> Les suffrages non utilisés sont blancs.
 
 <sup>3</sup> Un seul bulletin nul, en application des causes de nullité prévues à l'article 26, rend le vote nul.
 
-[^art_58a-1]: Introduit par L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014  
+[^art_58a-1]: Introduit par L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
 
 ### Procès-verbal du scrutin
 
@@ -877,14 +931,14 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 - c) le nombre de suffrages obtenus par chaque candidat de chaque liste (suffrages nominatifs);
 - d) le nombre de suffrages non nominatifs obtenus par chaque liste (suffrages complémentaires);
 - e) le total des suffrages nominatifs et des suffrages complémentaires obtenus par chacune des listes (suffrages de liste);
-- f) pour les listes apparentées le nombre total des suffrages de liste obtenus par les groupes de listes;
+- f) abrogée;
 - g) le nombre de suffrages blancs;
 - h) les causes principales d'annulation des bulletins;
 - i) l'ensemble des données statistiques requises par la chancellerie d'Etat.
 
 <sup>2</sup> Plusieurs bulletins valables contenus dans une enveloppe sont assimilés à un seul bulletin lors du dépouillement.
 
-[^art_59-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 
+[^art_59-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
 
 ### Répartition des sièges entre les listes
 
@@ -892,18 +946,18 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>1</sup> La chancellerie d'Etat répartit les sièges entre les listes selon les règles suivantes:
 
-- a) la liste ou les listes apparentées qui n'obtiennent pas au moins le 10% des suffrages valables sont éliminées de la répartition. Les suffrages recueillis par cette liste ou ces listes apparentées ne sont pas pris en considération pour la répartition des sièges entre les listes;
+- a) la liste qui n'obtient pas au moins le 3% des suffrages valables est éliminée de la répartition. Les suffrages recueillis par cette liste ne sont pas pris en considération pour la répartition des sièges entre les listes;
 - b) le nombre total des suffrages valables (suffrages de liste) de toutes les listes est divisé par le nombre plus un des sièges à attribuer. Le nombre entier immédiatement supérieur au résultat obtenu constitue le quotient électoral;
 - c) chaque liste obtient autant de sièges que le nombre de ses suffrages contient de fois le quotient électoral;
 - d) si tous les sièges ne sont pas répartis, le nombre total des suffrages valables de chaque liste est divisé par le nombre plus un des sièges qu'elle a déjà obtenus. Un siège est attribué à la liste qui a obtenu le plus fort quotient. L'opération est répétée tant qu'il reste des sièges à répartir. En cas d'égalité de quotient pour le dernier siège, le sort décide.
 
-<sup>2</sup> Les listes apparentées sont considérées comme une liste. Les sièges qu'elle obtient sont répartis entre les listes apparentées selon les règles de l'alinéa précédent, sauf celles relatives au quorum qui ne s'appliquent pas.
+<sup>2</sup> Abrogé.
 
 <sup>3</sup> Le Conseil d'Etat nomme une commission formée de trois membres pour procéder au tirage au sort prévu à la lettre d du présent article. Les mandataires des listes intéressées peuvent assister au tirage au sort.
 
 <sup>4</sup> La chancellerie d'Etat tient à disposition des mandataires des listes le détail des opérations.
 
-[^art_60-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 mai 2006 (FO 2006 N° 42) 
+[^art_60-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 mai 2006 (FO 2006 N° 42) et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 
 
 ### Désignation des élu-e-s
 
@@ -913,7 +967,9 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>2</sup> En cas d'égalité de suffrages nominatifs, le sort décide.
 
-[^art_61-1]: Teneur selon L du 25 mai 2004 (FO 2004 N° 42)
+<sup>3</sup> L'article 44c de la présente loi est réservé.
+
+[^art_61-1]: Teneur selon L du 25 mai 2004 (FO 2004 N° 42) et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
 
 ### Sièges en surnombre
 
@@ -945,11 +1001,13 @@ Si les candidats ne sont pas plus nombreux que les sièges à pourvoir, ils sont
 
 #### Art. 63b[^art_63b-1] <a id="art-63b"></a>
 
-<sup>1</sup> La liste qui obtient six sièges au plus a droit à un ou une député-e suppléant-e.
+<sup>1</sup> Les listes ont droit à un-e député-e suppléant-e par tranche de cinq député-e-s, mais au maximum cinq.
 
-<sup>2</sup> Celle qui obtient plus de six sièges a droit à deux député-e-s suppléant-e-s.
+<sup>2</sup> Les listes qui ont moins de cinq député-e-s ont droit à un-e député-e suppléant-e.
 
-[^art_63b-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+<sup>3</sup> Abrogé.
+
+[^art_63b-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42) et modifié par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
 
 ### 3. Renonciation
 
@@ -963,9 +1021,9 @@ Un ou une député-e suppléant-e peut renoncer à son statut, le perdant alors 
 
 #### Art. 63d[^art_63d-1] <a id="art-63d"></a>
 
-Les dispositions des chapitres premier et deux du titre deuxième de la présente loi sont applicables à l'élection des député-e-s suppléant-e-s.
+Les dispositions des chapitres premier et deux du titre deuxième de la présente loi, à l’exclusion des articles 44a à 44c, sont applicables à l’élection des député-e-s suppléant-e-s.
 
-[^art_63d-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42)
+[^art_63d-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42) et modifié par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
 
 #### Vacance de siège pendant la législature
 
@@ -1028,8 +1086,6 @@ Les listes des candidates et des candidats doivent être déposées à la chance
 <sup>2</sup> Toute infraction à cette règle entraîne la nullité des signatures.
 
 <sup>3</sup> Toute signature annulée peut être remplacée dans les quarante-huit heures.
-
-### Retrait de signature
 
 #### Art. 71 <a id="art-71"></a>
 
@@ -1305,8 +1361,6 @@ La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle dépu
 
 [^art_88g-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
 
-### Indemnités
-
 #### Art. 89[^art_89-1] <a id="art-89"></a>
 
 [^art_89-1]: Abrogé par L du 30 mai 2006 (FO 2006 N° 42)
@@ -1514,9 +1568,7 @@ Les dispositions communes prévues à l'article 94 de la présente loi s'appliqu
 
 ## Section 1: Initiative constitutionnelle
 
-### Révision totale
-
-#### Art. 96 <a id="art-96"></a>
+### Art. 96 <a id="art-96"></a>
 
 La révision totale de la Constitution peut être demandée par dix mille électeurs au moins.
 
@@ -1619,6 +1671,8 @@ Les listes de signatures de l'initiative doivent être établies par commune et 
 
 <sup>2</sup> Ce délai est respecté s'ils sont déposés le dernier jour avant 17 heures. Si le dernier jour est un samedi, un dimanche ou un jour férié légal, les listes peuvent être encore déposées le premier jour ouvrable qui suit, avant 17 heures.
 
+### Signatures nulles
+
 #### Art. 106 <a id="art-106"></a>
 
 Sont nulles:
@@ -1720,7 +1774,9 @@ Sont nulles:
 
 <sup>1.</sup> Acceptez-vous l'initiative populaire? 2. Acceptez-vous le contre-projet du Grand Conseil?
 
-Question subsidiaire: Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou le contre-projet qui doit entrer en vigueur?
+Question subsidiaire:
+
+Si le peuple accepte à la fois l'initiative et le contre-projet, est-ce l'initiative ou le contre-projet qui doit entrer en vigueur?
 
 <sup>2</sup> La majorité absolue est déterminée séparément pour chacune des questions.
 
@@ -1772,7 +1828,7 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 
 [^art_117-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
-## CHAPITRE 3<sup>115</sup><sup>)</sup> Motion populaire cantonale 
+## CHAPITRE 3<sup>118</sup><sup>)</sup> Motion populaire cantonale 
 
 ### Principe et objet
 
@@ -1837,7 +1893,7 @@ La motion populaire peut être retirée par sa première ou son premier signatai
 
 [^art_117f-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
-## CHAPITRE 4<sup>122</sup><sup>)</sup> Motion populaire communale 
+## CHAPITRE 4<sup>125</sup><sup>)</sup> Motion populaire communale 
 
 ### Principe et objet
 
@@ -1935,9 +1991,9 @@ Quatre mille cinq cents électrices ou électeurs peuvent demander que soient so
 - d) un avis que le Grand Conseil donne à l'autorité fédérale au sujet de l'implantation d'une installation atomique;
 - e) un décret d'approbation d'un traité international ou intercantonal dont le contenu équivaut à l'un des actes mentionnés aux lettres a et b du présent article;
 - f) un décret d'approbation d'un concordat conclu avec une Eglise ou une autre communauté religieuse reconnue;
-- g) d'autres actes du Grand Conseil si trente-cinq de ses membres en ont décidé ainsi.
+- g) d'autres actes du Grand Conseil si trente de ses membres en ont décidé ainsi.
 
-[^art_119-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+[^art_119-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
 
 ### Annonce préalable
 
@@ -1959,7 +2015,7 @@ Si aucune demande de référendum n'a été annoncée dans le délai imparti ou 
 
 [^art_119b-1]: Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
 
-### Délai pour la demande de référendum
+### demande de référendum
 
 #### Art. 120[^art_120-1] <a id="art-120"></a>
 
@@ -2068,7 +2124,7 @@ Le Conseil communal soumet obligatoirement au vote du peuple toute contribution 
 
 [^art_129a-1]: Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017
 
-### Délai pour la demande de référendum
+### demande de référendum
 
 #### Art. 130[^art_130-1] <a id="art-130"></a>
 
@@ -2112,15 +2168,15 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 [^art_133-1]: Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 
-## TITRE IV A[^titre_iv_a140-1]
+## TITRE IV A[^titre_iv_a143-1]
 
-[^titre_iv_a140-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^titre_iv_a143-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des partis politiques, des campagnes électorales et des votations 
 
-## CHAPITRE PREMIER[^chapitre_premier141-1]
+## CHAPITRE PREMIER[^chapitre_premier144-1]
 
-[^chapitre_premier141-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_premier144-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
 
@@ -2173,9 +2229,9 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 [^art_133e-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 [^art_133e-2]: RSN 601.8
 
-## CHAPITRE 2[^chapitre_2148-1]
+## CHAPITRE 2[^chapitre_2151-1]
 
-[^chapitre_2148-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_2151-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des partis politiques
 
@@ -2243,9 +2299,9 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 [^art_133j-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-## CHAPITRE 3[^chapitre_3154-1]
+## CHAPITRE 3[^chapitre_3157-1]
 
-[^chapitre_3154-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_3157-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des autres structures agissantes en matière d'élection et de votation 
 
@@ -2267,9 +2323,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_133l-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-## CHAPITRE 4[^chapitre_4157-1]
+## CHAPITRE 4[^chapitre_4160-1]
 
-[^chapitre_4157-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_4160-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des candidates et des candidats à une élection, des comités d'initiative et des référendaires 
 
@@ -2511,6 +2567,12 @@ Pour l'année de législature 2013-2014, l'indemnité annuelle prévue à l'arti
 
 [^disposition_transitoire_à_la_modificatio-1]: FO 2013 N° 42
 
+## Disposition transitoire à la modification législative du 21 février 2017[^disposition_transitoire_à_la_modificatio-2]
+
+Les modifications du 21 février 2017 s’appliquent pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection générale des conseils généraux de 2020.
+
+[^disposition_transitoire_à_la_modificatio-2]: FO 2017 N° 14
+
 ## Annexe
 
 (art. 33, al. 3)
@@ -2571,7 +2633,7 @@ Durée des mandats 30 Éligibilité 31 Domicile des élus 32 Incompatibilités d
 
 ## CHAPITRE 2 Élection du Grand Conseil
 
-Système électoral 43 Répartition des sièges entre les districts 44 Dépôt des listes des candidates et des candidats 45 Contenu de la liste 46 Signatures multiples 47 Retrait de signature 48 Consultation des listes 49 Apparentement 50 Candidatures multiples 51 Candidature déclinée 52 Mise au point des listes 53 Publication des listes définitives 54 Forme des bulletins électoraux 55 Manière de voter 56 Suffrages de liste 57 Suffrages multiples, suffrages en surnombre 58 Utilisation de plusieurs bulletins 58a Procès-verbal du scrutin 59 Répartition des sièges entre les listes 60 Désignation des élu-e-s 61 Sièges en surnombre 62 Élection tacite 63 Élection des député-e-s suppléant-e-s 1. Principe 63a 2. Désignation des député-e-s suppléant-e-s 63b 3. Renonciation 63c 4. Renvoi 63d Vacance de siège pendant la législature 64 Election complémentaire 65 Publication 66
+Système électoral 43 Abrogé 44 Régions électorales 44a Calcul du nombre de sièges garantis 44b Répartition des sièges 44c Dépôt des listes des candidates et des candidats 45 Contenu de la liste 46 Signatures multiples 47 Retrait de signature 48 Consultation des listes 49 Apparentement 50 Candidatures multiples 51 Candidature déclinée 52 Mise au point des listes 53 Publication des listes définitives 54 Forme des bulletins électoraux 55 Manière de voter 56 Suffrages de liste 57 Suffrages multiples, suffrages en surnombre 58 Utilisation de plusieurs bulletins 58a Procès-verbal du scrutin 59 Répartition des sièges entre les listes 60 Désignation des élu-e-s 61 Sièges en surnombre 62 Élection tacite 63 Élection des député-e-s suppléant-e-s 1. Principe 63a 2. Désignation des député-e-s suppléant-e-s 63b 3. Renonciation 63c 4. Renvoi 63d Vacance de siège pendant la législature 64 Election complémentaire 65 Publication 66
 
 ## CHAPITRE 3 Élection du Conseil d'Etat
 
