@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [435.111.6](435.111.6%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Berufsmaturit%C3%A4t%20Wirtschaft%20und%20Dienstleistung%2C%20Typ%20Wirtschaft.md) | Direktionsverordnung über den Lehrplan Berufsmaturität Wirtschaft und Dienstleistung, Typ Wirtschaft |  | 2018-01-01 | 2018-01-01 ([BE 18-025](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3165/pdf_file)) |
 | [435.111.7](435.111.7%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Berufsmaturit%C3%A4t%20Wirtschaft%20und%20Dienstleistung%2C%20Typ%E2%80%A6.md) | Direktionsverordnung über den Lehrplan Berufsmaturität Wirtschaft und Dienstleistung, Typ Dienstleistungen |  | 2018-01-01 | 2018-01-01 ([BE 18-026](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3167/pdf_file)) |
 | [435.111.8](435.111.8%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Berufsmaturit%C3%A4t%20Gestaltung%20und%20Kunst.md) | Direktionsverordnung über den Lehrplan Berufsmaturität Gestaltung und Kunst |  | 2018-01-01 | 2018-01-01 ([BE 18-027](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3169/pdf_file)) |
+| [435.111.9](435.111.9%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20Berufsmaturit%C3%A4t%20Gesundheit%20und%20Soziales%2C%20Variante%20Gesundheit.md) | Direktionsverordnung über den Lehrplan Berufsmaturität Gesundheit und Soziales, Variante Gesundheit |  | 2018-01-01 | 2018-01-01 ([BE 18-028](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3171/pdf_file)) |
