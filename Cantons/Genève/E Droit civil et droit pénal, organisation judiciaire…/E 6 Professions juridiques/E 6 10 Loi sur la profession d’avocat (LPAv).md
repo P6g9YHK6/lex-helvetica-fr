@@ -4,7 +4,7 @@ nr: "E 6 10"
 title: "Loi sur la profession d’avocat"
 short: "LPAv"
 link: "https://www.lexfind.ch/fe/de/tol/31362"
-version_date: "2017-01-09"
+version_date: "2018-01-01"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -50,7 +50,7 @@ Le pouvoir de représenter une partie devant les tribunaux et de faire les actes
 
 L’exercice de la profession d’avocat est incompatible avec :
 
-- a) la fonction de magistrat du pouvoir judiciaire, à l’exception de celle de juge prud’homme, de juge à la Cour d’appel du pouvoir judiciaire, de juge assesseur et de juge suppléant;(6)
+- a) la fonction de magistrat du pouvoir judiciaire, à l’exception de celle de juge prud’homme, de juge conciliateur et de juge conciliateur-assesseur du Tribunal des prud’hommes, de juge à la Cour d’appel du pouvoir judiciaire, de juge assesseur et de juge suppléant;(14)
 - b) les fonctions de notaire et d’huissier judiciaire;
 - c) toute activité professionnelle contraire à la dignité du barreau.
 
@@ -338,7 +338,7 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 7 En tous les cas, les avocats stagiaires ayant prêté serment avant le 1 er janvier 2011 effectuent un stage d’une durée de 24 mois et peuvent se voir confier des nominations d’office. (2) 8 Les avocats stagiaires s’étant déjà présentés, avant le 1 er janvier 2011, à une tentative ou plus de l’examen final de brevet d’avocat terminent leur parcours sous le régime du règlement d’application de la présente loi, dans sa teneur au 1er janvier 2009.(2) 9 L’examen final du brevet d’avocat mentionné à l’alinéa 6, lettre a, et à l’alinéa 8 ci-dessus est organisé par la commission constituée à cet effet par le Conseil d’Etat et autonome de l’Ecole d’avocature. Cette commission sera dissoute de plein droit lorsqu’il n’y aura plus de candidat. En dérogation à l’article 8, alinéa 1, lettre a, de la loi sur les commissions officielles, du 18 septembre 2009, des magistrats du pouvoir judiciaire peuvent siéger au sein de la commission d’examens; en application de l’article 16, alinéa 1, in fine, de la loi sur les commissions officielles, du 18 septembre 2009, les magistrats du pouvoir judiciaire ne sont pas rémunérés, sauf pour la préparation et la correction des examens écrits.(2)
 
-### Liste des infractions devant être considérées comme graves au sens de l’article 8A (14)
+### Liste des infractions devant être considérées comme graves au sens de l’article 8A (15)
 
 - 1. CP, art. 111 (meurtre)
 - 2. CP, art. 112 (assassinat)
@@ -580,4 +580,5 @@ n.t. : 41A
 | 12. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 15.05.2014 | 15.05.2014 |
 |---|---|---|
 | 13. n.t. : 16/1 | 15.10.2015 | 19.12.2015 |
-| 14. n.t. : liste des infractions | 09.01.2017 | 09.01.2017 |
+| 14. n.t. : 7/a | 25.11.2016 | 01.01.2018 |
+| 15. n.t. : liste des infractions | 09.01.2017 | 09.01.2017 |
