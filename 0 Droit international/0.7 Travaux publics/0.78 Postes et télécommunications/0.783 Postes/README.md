@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.783.51](0.783.51%20Constitution%20de%20l%27Union%20postale%20universelle%20%281964%29.md) | Constitution de l'Union postale universelle du 10 juillet 1964 |  | 1966-01-01 | 2018-01-01 ([RO 2018 5401](https://fedlex.data.admin.ch/eli/oc/2018/815)) |
-| [0.783.511](0.783.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Union%20postale%20universelle%20%282004%29.md) | Règlement général de l'Union postale universelle du 5 octobre 2004 |  | 2006-01-01 | 2010-01-01 ([RO 2010 2193](https://fedlex.data.admin.ch/eli/oc/2010/306)) |
+| [0.783.511](0.783.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Union%20postale%20universelle%20%282004%29.md) | Règlement général de l'Union postale universelle du 5 octobre 2004 |  | 2006-01-01 | 2018-01-01 ([RO 2018 5413](https://fedlex.data.admin.ch/eli/oc/2018/816)) |
 | [0.783.511](0.783.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Union%20postale%20universelle%20%282012%29.md) | Règlement général du 11 octobre 2012 de l'Union postale universelle |  | 2014-01-01 | 2014-01-01 ([RO 2019 2005](https://fedlex.data.admin.ch/eli/oc/2019/366)) |
 | [0.783.52](0.783.52%20Convention%20postale%20universelle%20%282012%29.md) | Convention postale universelle du 11 octobre 2012 |  | 2014-01-01 | 2014-01-01 ([RO 2019 2007](https://fedlex.data.admin.ch/eli/oc/2019/367)) |
 | [0.783.523](0.783.523%20Arrangement%20concernant%20les%20services%20postaux%20de%20paiement%20%282008%29.md) | Arrangement du 12 août 2008 concernant les services postaux de paiement |  | 2010-01-01 | 2010-01-01 ([RO 2010 2197](https://fedlex.data.admin.ch/eli/oc/2010/308)) |
