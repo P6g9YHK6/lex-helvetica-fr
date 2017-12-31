@@ -3,8 +3,8 @@ sr: "120"
 title: "Loi fédérale du 21 mars 1997 instituant des mesures visant au maintien de la sûreté intérieure (LMSI)"
 short: "LMSI"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20170901/fr"
-version_date: "2017-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1998/1546_1546_1546/20180101/fr"
+version_date: "2018-01-01"
 type: "Loi fédérale"
 adopted: "1997-03-21"
 in_force_since: "1998-07-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LMSI)
 
-du 21 mars 1997 (Etat le 1er septembre 2017)
+du 21 mars 1997 (Etat le 1er janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -51,7 +51,7 @@ La présente loi vise à assurer le respect des fondements démocratiques et con
 
 ### Art. 3[^art_3-1] <a id="art-3"></a>
 
-[^art_3-1]: Abrogé par le ch. II 1 de l’annexe à la LF du 25 sept. 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^art_3-1]: Abrogé par le ch. II 1 de l’annexe à la LF du 25 septembre 2015 sur le renseignement, avec effet au 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
 
 ### Art. 4 Principe <a id="art-4"></a>
 
@@ -180,14 +180,13 @@ Fedpol peut mettre sous séquestre les objets dangereux visés à l’art. 4, al
 
 <sup>2</sup> Les cantons peuvent également assujettir leurs agents à un contrôle de sécurité lorsque ceux-ci coopèrent directement à des tâches de la Confédération définies par la présente loi. Ils peuvent solliciter le concours du SRC.
 
-<sup>3</sup> Le contrôle de sécurité est effectué avant la nomination à la fonction ou l’attribution du mandat; dans le cas des nominations par le Conseil fédéral, avant la proposition de nomination ou d’attribution de la fonction. La personne assujettie au contrôle doit consentir à l’exécution de celui-ci; l’art. 113, al. 1, let. d, de la loi du 3 février 1995 sur l’armée[^art_19personnes-3] est réservé. Le Conseil fédéral peut prévoir la répétition périodique du contrôle.[^art_19personnes-4]
+<sup>3</sup> Le contrôle de sécurité est effectué avant la nomination à la fonction ou l’attribution du mandat. Le contrôle ne peut être effectué qu’avec le consentement de la personne concernée. Toutefois, les militaires peuvent être assujettis au contrôle même sans leur consentement si cette formalité est requise pour l’exercice de la fonction militaire actuelle ou prévue. Le Conseil fédéral peut prévoir la répétition périodique du contrôle.[^art_19personnes-3]
 
 <sup>4</sup> Le Conseil fédéral arrête la liste des fonctions qui, au sein de l’administration fédérale et de l’armée, impliquent l’assujettissement de leur titulaire à un contrôle de sécurité. Les chefs des départements et le chancelier de la Confédération peuvent exceptionnellement faire contrôler des personnes dont la fonction correspond à la définition de l’al. 1, même si elle ne figure pas encore sur la liste.
 
 [^art_19personnes-1]: Nouvelle teneur selon le ch. II 1 de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
 [^art_19personnes-2]: Nouvelle teneur selon le ch. II 1 de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
-[^art_19personnes-3]: RS 510.10
-[^art_19personnes-4]: Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^art_19personnes-3]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 
 ### Art. 20 Teneur du contrôle de sécurité <a id="art-20"></a>
 
@@ -198,12 +197,12 @@ Fedpol peut mettre sous séquestre les objets dangereux visés à l’art. 4, al
 - a. par l’entremise du SRC, à partir des registres des organes de sûreté et de poursuite pénale de la Confédération et des cantons, ainsi que du casier judiciaire;
 - b. à partir des registres des offices cantonaux des poursuites et des faillites, ainsi que des contrôles de l’habitant;
 - c. [^art_20teneur-1] par des enquêtes sur les personnes soumises au contrôle effectuées par les polices cantonales compétentes sur mandat des autorités de contrôle (art. 21, al. 1);
-- d. [^art_20teneur-2] en demandant aux organes de poursuite pénale compétents des renseignements relatifs à des procédures pénales en cours, closes ou classées ainsi que les dossiers judiciaires et d’instruction concernant ces procédures;
+- d. [^art_20teneur-2] en demandant aux tribunaux, autorités de poursuite pénale et autorités d’exécution des peines compétents des renseignements ou des dossiers sur des procédures pénales ou des exécutions de sanction en cours, closes ou classées;
 - e. par le biais de l’audition de tiers, si la personne concernée y a consenti;
 - f. par le biais de l’audition de la personne concernée.
 
 [^art_20teneur-1]: Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
-[^art_20teneur-2]: Nouvelle teneur selon le ch. I de la LF du 23 déc. 2011, en vigueur depuis le 16 juil. 2012 (RO 2012 3745; FF 2007 4773, 2010 7147).
+[^art_20teneur-2]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 
 ### Art. 21 Exécution du contrôle de sécurité <a id="art-21"></a>
 
