@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [725.116.22](725.116.22%20Ordonnance%20concernant%20l%27utilisation%20de%20l%27imp%C3%B4t%20sur%20les%20huiles%20min%C3%A9rales%20%C3%A0%20affectation%E2%80%A6%20%28OMinTA%29.md) | Ordonnance du 29 juin 2011 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire en faveur de mesures dans le domaine du trafic aérien (OMinTA) | OMinTA | 2011-08-01 | 2016-01-01 ([RO 2015 4941](https://fedlex.data.admin.ch/eli/oc/2015/809)) |
 | [725.116.3](725.116.3%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20les%20prestations%20de%20la%20Conf%C3%A9d%C3%A9ration%20pour%20la%20r%C3%A9paration%20des%20d%C3%A9g%C3%A2ts%20dus%E2%80%A6.md) | Loi fédérale du 19 décembre 2008 concernant les prestations de la Confédération pour la réparation des dégâts dus aux intempéries de 2005 dans le canton d'Obwald |  | 2009-09-01 | 2009-09-01 ([RO 2009 4217](https://fedlex.data.admin.ch/eli/oc/2009/512)) |
 | [725.13](725.13%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20fonds%20d%27infrastructure%20pour%20le%20trafic%20d%27agglom%C3%A9ration%2C%20le%20r%C3%A9seau%20des%20routes%E2%80%A6%20%282006%29.md) | Loi fédérale du 6 octobre 2006 sur le fonds d'infrastructure pour le trafic d'agglomération, le réseau des routes nationales de même que pour les routes principales dans les régions de montagne et les régions périphériques (Loi sur le fonds d'infrastructure, LFInfr) | LFInfr | 2008-01-01 | 2016-01-01 ([RO 2015 4009](https://fedlex.data.admin.ch/eli/oc/2015/672)) |
+| [725.13](725.13%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20fonds%20pour%20les%20routes%20nationales%20et%20pour%20le%20trafic%20d%27agglom%C3%A9ration%20%28LFORTA%29.md) | Loi fédérale du 30 septembre 2016 sur le fonds pour les routes nationales et pour le trafic d'agglomération (LFORTA) | LFORTA | 2018-01-01 | 2018-01-01 ([RO 2017 5205](https://fedlex.data.admin.ch/eli/oc/2017/573)) |
 | [725.14](725.14%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20transit%20routier%20dans%20la%20r%C3%A9gion%20alpine%20%28LTRA%29.md) | Loi fédérale du 17 juin 1994 sur le transit routier dans la région alpine (LTRA) | LTRA | 1995-01-01 | 2016-09-01 ([RO 2016 2997](https://fedlex.data.admin.ch/eli/oc/2016/505)) |
 | [725.151](725.151%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20approuvant%20la%20convention%20avec%20la%20R%C3%A9publique%20italienne%2C%20relative%20%C3%A0%20la%20construction%E2%80%A6.md) | Arrêté fédéral du 17 décembre 1958 approuvant la convention entre la Confédération suisse et la République italienne, relative à la construction et à l'exploitation d'un tunnel routier sous le Grand-Saint-Bernard |  | 1959-06-13 | 1959-06-13 ([RO 1959 1385](https://fedlex.data.admin.ch/eli/oc/1959/1331_1385_1385)) |
 | [725.151.1](725.151.1%20Convention%20avec%20les%20cantons%20de%20Vaud%20et%20du%20Valais%20au%20sujet%20du%20tunnel%20routier%20sous%E2%80%A6.md) | Convention du 23 mai 1958 entre la Confédération suisse et les cantons de Vaud et du Valais au sujet du tunnel routier sous le Grand-Saint-Bernard |  | 1959-06-13 | 1959-06-13 ([RO 1959 1391](https://fedlex.data.admin.ch/eli/oc/1959/1337_1391_1391)) |
