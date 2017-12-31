@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
+| [830](830%20Dispositions%20g%C3%A9n%C3%A9rales/) | Dispositions générales | <details><summary>1 actes, voir le contenu</summary>📄 <a href="830%20Dispositions%20g%C3%A9n%C3%A9rales/830.1%20Loi%20sur%20l%27indemnit%C3%A9%20forfaitaire%20%28LIF%29.md">830.1</a> Loi sur l&#x27;indemnité forfaitaire</details> |
 | [831](831%20Aide%20sociale/) | Aide sociale | <details><summary>8 actes, voir le contenu</summary>📂 <a href="831%20Aide%20sociale/831.0%20Dispositions%20g%C3%A9n%C3%A9rales/">831.0</a> Dispositions générales (8)</details> |
 | [834](834%20Institutions%20sp%C3%A9cialis%C3%A9es/) | Institutions spécialisées | <details><summary>9 actes, voir le contenu</summary>📂 <a href="834%20Institutions%20sp%C3%A9cialis%C3%A9es/834.0%20Dispositions%20g%C3%A9n%C3%A9rales/">834.0</a> Dispositions générales (1)<br>📂 <a href="834%20Institutions%20sp%C3%A9cialis%C3%A9es/834.1%20Institutions%20pour%20personnes%20handicap%C3%A9es%20ou%20inadapt%C3%A9es/">834.1</a> Institutions pour personnes handicapées ou inadaptées (4)<br>📂 <a href="834%20Institutions%20sp%C3%A9cialis%C3%A9es/834.2%20Etablissements%20pour%20personnes%20%C3%A2g%C3%A9es/">834.2</a> Etablissements pour personnes âgées (4)</details> |
 | [835](835%20Accueil%20de%20la%20petite%20enfance%20et%20protection%20de%20la%20jeunesse/) | Accueil de la petite enfance et protection de la jeunesse | <details><summary>4 actes, voir le contenu</summary>📄 <a href="835%20Accueil%20de%20la%20petite%20enfance%20et%20protection%20de%20la%20jeunesse/835.1%20Loi%20sur%20les%20structures%20d%27accueil%20extrafamilial%20de%20jour%20%28LStE%29.md">835.1</a> Loi sur les structures d&#x27;accueil extrafamilial de jour<br>📄 <a href="835%20Accueil%20de%20la%20petite%20enfance%20et%20protection%20de%20la%20jeunesse/835.11%20R%C3%A8glement%20sur%20les%20structures%20d%27accueil%20extrafamilial%20de%20jour%20%28RStE%29.md">835.11</a> Règlement sur les structures d&#x27;accueil extrafamilial de jour<br>📄 <a href="835%20Accueil%20de%20la%20petite%20enfance%20et%20protection%20de%20la%20jeunesse/835.5%20Loi%20sur%20l%27enfance%20et%20la%20jeunesse%20%28LEJ%29.md">835.5</a> Loi sur l&#x27;enfance et la jeunesse<br>📄 <a href="835%20Accueil%20de%20la%20petite%20enfance%20et%20protection%20de%20la%20jeunesse/835.51%20R%C3%A8glement%20sur%20l%27enfance%20et%20la%20jeunesse%20%28REJ%29.md">835.51</a> Règlement sur l&#x27;enfance et la jeunesse</details> |
