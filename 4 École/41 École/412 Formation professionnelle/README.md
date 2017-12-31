@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 229](https://img.shields.io/badge/Actes-229-A3261F)
+![Actes: 228](https://img.shields.io/badge/Actes-228-A3261F)
 
 ## Actes
 
@@ -187,7 +187,6 @@
 | [412.101.221.89](412.101.221.89%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20constructrice-constructeur%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 novembre 2012 sur la formation professionnelle initiale de constructrice/constructeur d'appareils industriels avec certificat fédéral de capacité (CFC) |  | 2013-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.90](412.101.221.90%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 13 novembre 2012 sur la formation professionnelle initiale de micromécanicienne/micromécanicien avec certificat fédéral de capacité (CFC) |  | 2013-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.91](412.101.221.91%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20mouleuse%20de%20fonderie-mouleur%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 27 novembre 2012 sur la formation professionnelle initiale de mouleuse de fonderie/mouleur de fonderie avec certificat fédéral de capacité (CFC) |  | 2013-02-01 | 2018-01-01 ([RO 2017 5815](https://fedlex.data.admin.ch/eli/oc/2017/628)) |
-| [412.101.221.92](412.101.221.92%20Ordonnance%20du%20SEFRI%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance du SEFRI du 3 décembre 2012 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de photographe de laboratoire et du programme d'enseignement professionnel correspondant |  | 2013-02-01 | 2013-02-01 ([RO 2013 289](https://fedlex.data.admin.ch/eli/oc/2013/45)) |
 | [412.101.221.93](412.101.221.93%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technologue%20de%20fonderie%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 6 décembre 2012 sur la formation professionnelle initiale de technologue de fonderie avec certificat fédéral de capacité (CFC) |  | 2013-02-01 | 2018-01-01 ([RO 2017 5819](https://fedlex.data.admin.ch/eli/oc/2017/629)) |
 | [412.101.221.94](412.101.221.94%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27%C3%A9lectricienne%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 30 mai 2013 sur la formation professionnelle initiale d'électricienne de réseau/électricien de réseau avec certificat fédéral de capacité (CFC) |  | 2014-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.95](412.101.221.95%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27%C3%A9b%C3%A9niste-menuisi%C3%A8re-menuisier%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 août 2013 sur la formation professionnelle initiale d'ébéniste/menuisière/menuisier avec certificat fédéral de capacité (CFC) |  | 2014-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
