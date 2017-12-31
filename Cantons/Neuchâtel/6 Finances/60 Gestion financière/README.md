@@ -15,7 +15,7 @@
 | [601.03](601.03%20Arr%C3%AAt%C3%A9%20concernant%20le%20pilotage%20des%20investissements%20de%20l%27Etat.md) | Arrêté concernant le pilotage des investissements de l'Etat |  | 2012-03-26 | 2012-03-26 |
 | [601.05](601.05%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20%C5%93uvre%20de%20la%20LFinEC%20et%20du%20RLFinEC.md) | Arrêté concernant la mise en œuvre de la LFinEC et du RLFinEC |  | 1992-01-01 | 2017-02-01 |
 | [601.21](601.21%20D%C3%A9cret%20sur%20le%20programme%20de%20r%C3%A9formes%20de%20l%27Etat.md) | Décret sur le programme de réformes de l'Etat |  | 2010-01-01 | 2015-11-30 |
-| [601.3](601.3%20Loi%20sur%20le%20contr%C3%B4le%20des%20finances%20%28LCCF%29.md) | Loi sur le contrôle des finances | LCCF | 2007-01-01 | 2015-01-01 |
+| [601.3](601.3%20Loi%20sur%20le%20contr%C3%B4le%20des%20finances%20%28LCCF%29.md) | Loi sur le contrôle des finances | LCCF | 2007-01-01 | 2018-01-01 |
 | [601.30](601.30%20R%C3%A8glement%20du%20service%20financier.md) | Règlement du service financier |  | 2003-01-01 | 2016-09-01 |
 | [601.50](601.50%20R%C3%A8glement%20sur%20le%20contr%C3%B4le%20des%20finances.md) | Règlement sur le contrôle des finances |  | 2005-01-01 | 2013-08-01 |
 | [601.51](601.51%20Arr%C3%AAt%C3%A9%20sur%20la%20gestion%20des%20risques%20et%20le%20contr%C3%B4le%20interne%20au%20sens%20de%20l%27article%206%20du%20r%C3%A8glement%E2%80%A6.md) | Arrêté sur la gestion des risques et le contrôle interne au sens de l'article 6 du règlement sur le contrôle des finances |  | 2007-05-29 | 2013-08-01 |
