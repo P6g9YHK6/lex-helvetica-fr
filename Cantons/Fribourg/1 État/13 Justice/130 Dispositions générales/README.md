@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [130.1](130.1%20Loi%20sur%20la%20justice%20%28LJ%29.md) | Loi sur la justice | LJ | 2007-01-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
+| [130.1](130.1%20Loi%20sur%20la%20justice%20%28LJ%29.md) | Loi sur la justice | LJ | 2007-01-01 | 2018-01-01 ([FR 2016_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4717/pdf_file)) |
 | [130.11](130.11%20R%C3%A8glement%20sur%20la%20justice%20%28RJ%29.md) | Règlement sur la justice | RJ | 2008-01-01 | 2018-01-01 ([FR 2017_076](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4979/pdf_file)) |
 | [130.16](130.16%20Tarif%20du%20Tribunal%20cantonal%20des%20%C3%A9moluments%20pour%20les%20contestations%20portant%20sur%20des%20affaires%E2%80%A6.md) | Tarif du Tribunal cantonal des émoluments pour les contestations portant sur des affaires pécuniaires |  | 2016-02-01 | 2016-02-01 ([FR 2016_011](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4473/pdf_file)) |
 | [130.21](130.21%20R%C3%A8glement%20du%20Conseil%20de%20la%20magistrature%20%28RCM%29.md) | Règlement du Conseil de la magistrature | RCM | 2008-01-01 | 2011-01-01 ([FR 2011_035](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/71/pdf_file)) |
