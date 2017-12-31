@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.2.1](211.2.1%20Loi%20sur%20l%27%C3%A9tat%20civil%20%28LEC%29.md) | Loi sur l'état civil | LEC | 2004-01-01 | 2016-01-01 ([FR 2015_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4239/pdf_file)) |
+| [211.2.1](211.2.1%20Loi%20sur%20l%27%C3%A9tat%20civil%20%28LEC%29.md) | Loi sur l'état civil | LEC | 2004-01-01 | 2018-01-01 ([FR 2017_118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5065/pdf_file)) |
 | [211.2.11](211.2.11%20R%C3%A8glement%20sur%20l%27%C3%A9tat%20civil%20%28REC%29.md) | Règlement sur l'état civil | REC | 1987-01-01 | 2017-01-01 ([FR 2016_057](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4569/pdf_file)) |
