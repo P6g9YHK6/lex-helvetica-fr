@@ -3,28 +3,28 @@ sr: "364"
 title: "Loi du 20 mars 2008 sur l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Loi sur l'usage de la contrainte, LUsC)"
 short: "LUsC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20170101/fr"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20180101/fr"
+version_date: "2018-01-01"
 type: "Loi fédérale"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Loi sur l’usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération 
+# Loi sur l’usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération
 
-## (Loi sur l’usage de la contrainte, LUsC)
+(Loi sur l’usage de la contrainte, LUsC)
 
-du 20 mars 2008 (Etat le 1<sup>er</sup> janvier 2017)
+du 20 mars 2008 (Etat le 1<sup>er</sup> janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 57, al. 2, 121 et 123, al. 1, de la Constitution[^loi_sur_l_usage_de_la_contrainte_lusc-1], vu le message du Conseil fédéral du 18 janvier 2006[^loi_sur_l_usage_de_la_contrainte_lusc-2],
+vu les art. 57, al. 2, 121 et 123, al. 1, de la Constitution[^preamble-1], vu le message du Conseil fédéral du 18 janvier 2006[^preamble-2],
 
 arrête:
 
-[^loi_sur_l_usage_de_la_contrainte_lusc-1]: RS 101 
-[^loi_sur_l_usage_de_la_contrainte_lusc-2]: FF 2006 2429 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2006** 2429](https://fedlex.data.admin.ch/eli/fga/2006/250)
 
 ## Section 1 Objet et champ d’application
 
@@ -42,9 +42,10 @@ La présente loi règle les principes applicables à l’usage de la contrainte 
 - d. à toute autorité cantonale effectuant, sur mandat d’une autorité fédérale, le transport de personnes soumises à une mesure restreignant leur liberté;
 - e. aux particuliers qui exécutent des tâches pour le compte de ces autorités.
 
-<sup>2</sup> La présente loi ne s’applique à l’armée que lorsqu’elle intervient en Suisse au profit d’autorités civiles de la Confédération en qualité de service d’appui.
+<sup>2</sup> La présente loi ne s’applique à l’armée que lorsqu’elle effectue un service d’appui ou apporte une aide spontanée en Suisse en faveur des organes de police civils de la Confédération ou des cantons ou en faveur du Corps des gardes-frontière.[^art_2-2]
 
-[^art_2-1]: Nouvelle teneur selon le ch. II 11 de l’annexe à la L du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371). 
+[^art_2-1]: Nouvelle teneur selon le ch. II 11 de l’annexe à la L du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 3267](https://fedlex.data.admin.ch/eli/oc/2010/444);[FF **2008** 7371](https://fedlex.data.admin.ch/eli/fga/2008/1395)).
+[^art_2-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714), [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
 
 ### Art. 3 Rapport avec le droit fédéral de procédure <a id="art-3"></a>
 
@@ -73,9 +74,7 @@ Par mesures policières, on entend:
 - c. la fouille de locaux et de véhicules;
 - d. le séquestre de biens.
 
-### Art. 7 <a id="art-7"></a>
-
-Autorités habilitées à faire usage de la contrainte et des mesures policières
+### Art. 7 Autorités habilitées à faire usage de la contrainte et des mesures policières <a id="art-7"></a>
 
 Les lois spéciales désignent les autorités habilitées à faire usage de la contrainte et des mesures policières.
 
@@ -85,8 +84,9 @@ Les personnes amenées à faire usage de la contrainte et de mesures policières
 
 ### Art. 9 Principes <a id="art-9"></a>
 
-<sup>1</sup> La contrainte et les mesures policières ne peuvent être utilisées que pour maintenir ou rétablir une situation conforme au droit, en particulier: a. pour écarter un danger;
+<sup>1</sup> La contrainte et les mesures policières ne peuvent être utilisées que pour maintenir ou rétablir une situation conforme au droit, en particulier:
 
+- a. pour écarter un danger;
 - b. pour assurer la protection des autorités, des bâtiments et des installations de la Confédération;
 - c. pour effectuer le transport de personnes soumises à une mesure restreignant leur liberté;
 - d. pour empêcher la fuite de personnes soumises à une mesure restreignant leur liberté;
@@ -190,7 +190,7 @@ Le Conseil fédéral consulte les cantons:
 
 Lorsque le séquestre d’objets n’est pas régi par des dispositions spéciales, l’art. 47 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_21-1] est applicable.
 
-[^art_21-1]: RS 313.0 
+[^art_21-1]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 ## Section 5 Assistance médicale et médicaments
 
@@ -215,7 +215,7 @@ Toute personne retenue ou transportée doit faire l’objet d’une surveillance
 
 <sup>2</sup> Ils ne peuvent être prescrits, remis ou administrés que sur indication médicale et par des personnes autorisées en vertu de la législation sur les médicaments.
 
-## Section 6 Transport de personnes soumises à une mesure restreignant leur liberté 
+## Section 6 Transport de personnes soumises à une mesure restreignant leur liberté
 
 ### Art. 26 Dispositions édictées par le Conseil fédéral <a id="art-26"></a>
 
@@ -245,9 +245,7 @@ Toute personne retenue ou transportée doit faire l’objet d’une surveillance
 
 <sup>2</sup> Pendant la durée du vol, l’escorte ainsi que les personnes faisant l’objet du rapatriement sont soumises à l’autorité du commandant de bord.
 
-## Section 7 Formation et formation continue[^section_7_formation_et_formation_continu-1]
-
-[^section_7_formation_et_formation_continu-1]: La mod. selon la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017, ne concerne que le texte italien (RO 2016 689; FF 2013 3265). 
+## Section 7 Formation et formation continue
 
 ### Art. 29 Programmes et coordination <a id="art-29"></a>
 
@@ -280,7 +278,7 @@ La formation et la formation continue doivent en particulier porter sur les poin
 
 <sup>2</sup> Lorsque la Confédération répare le dommage, elle a une action récursoire contre le canton au service duquel travaille la personne qui a causé le dommage. La procédure est régie par l’art. 10, al. 1, de la loi du 14 mars 1958 sur la responsabilité.
 
-[^art_31-1]: RS 170.32 
+[^art_31-1]: [RS **170.32**](https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489)
 
 ## Section 9 Dispositions finales
 
@@ -292,7 +290,15 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Annexe (art. 32)
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
+
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2009[^art_33-1]
+
+[^art_33-1]: ACF du 12 nov. 2008
+
+## Annexe
+
+(art. 32)
 
 ### Modification du droit en vigueur
 
@@ -300,8 +306,4 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 
 …[^modification_du_droit_en_vigueur-1]
 
-[^modification_du_droit_en_vigueur-1]: Les modifications peuvent être consultées au RO 2008 5463. 
-
-Date de l’entrée en vigueur: 1er janvier 20097
-
-<sup>7</sup> ACF du 12 nov. 2008 
+[^modification_du_droit_en_vigueur-1]: Les mod. peuvent être consultées au [RO **2008** 5463](https://fedlex.data.admin.ch/eli/oc/2008/759).
