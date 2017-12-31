@@ -3,40 +3,36 @@ sr: "364"
 title: "Loi du 20 mars 2008 sur l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Loi sur l'usage de la contrainte, LUsC)"
 short: "LUsC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/759"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20170101/fr"
-version_date: "2017-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/759/20180101/fr"
+version_date: "2018-01-01"
 type: "Loi fédérale"
 adopted: "2008-03-20"
 in_force_since: "2009-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Loi sur l’usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération 
+# Loi sur l’usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération
 
-## (Loi sur l’usage de la contrainte, LUsC)
+(Loi sur l’usage de la contrainte, LUsC)
 
-du 20 mars 2008 (Etat le 1<sup>er</sup> janvier 2017)
+du 20 mars 2008 (Etat le 1<sup>er</sup> janvier 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 57, al. 2, 121 et 123, al. 1, de la Constitution[^loi_sur_l_usage_de_la_contrainte_lusc-1], vu le message du Conseil fédéral du 18 janvier 2006[^loi_sur_l_usage_de_la_contrainte_lusc-2],
+vu les art. 57, al. 2, 121 et 123, al. 1, de la Constitution[^preamble-1],<br>vu le message du Conseil fédéral du 18 janvier 2006[^preamble-2],
 
 arrête:
 
-[^loi_sur_l_usage_de_la_contrainte_lusc-1]: RS 101 
-[^loi_sur_l_usage_de_la_contrainte_lusc-2]: FF 2006 2429 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2006** 2429](https://fedlex.data.admin.ch/eli/fga/2006/250)
 
 ## Section 1 Objet et champ d’application
 
-### Art. 1 <a id="art-1"></a>
-
-Objet
+### Art. 1 Objet <a id="art-1"></a>
 
 La présente loi règle les principes applicables à l’usage de la contrainte et des mesures policières dans les domaines relevant de la compétence de la Confédération.
 
-### Art. 2 <a id="art-2"></a>
-
-Autorités et personnes concernées
+### Art. 2 Autorités et personnes concernées <a id="art-2"></a>
 
 <sup>1</sup> La présente loi s’applique:
 
@@ -46,27 +42,22 @@ Autorités et personnes concernées
 - d. à toute autorité cantonale effectuant, sur mandat d’une autorité fédérale, le transport de personnes soumises à une mesure restreignant leur liberté;
 - e. aux particuliers qui exécutent des tâches pour le compte de ces autorités.
 
-<sup>2</sup> La présente loi ne s’applique à l’armée que lorsqu’elle intervient en Suisse au profit d’autorités civiles de la Confédération en qualité de service d’appui.
+<sup>2</sup> La présente loi ne s’applique à l’armée que lorsqu’elle effectue un service d’appui ou apporte une aide spontanée en Suisse en faveur des organes de police civils de la Confédération ou des cantons ou en faveur du Corps des gardes-frontière.[^art_2-2]
 
-[^art_2-1]: Nouvelle teneur selon le ch. II 11 de l’annexe à la L du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371). 
+[^art_2-1]: Nouvelle teneur selon le ch. II 11 de l’annexe à la L du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 3267](https://fedlex.data.admin.ch/eli/oc/2010/444);[FF **2008** 7371](https://fedlex.data.admin.ch/eli/fga/2008/1395)).
+[^art_2-2]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 18 mars 2016, en vigueur depuis le 1<sup>er</sup> janv. 2018 ([RO **2016** 4277](https://fedlex.data.admin.ch/eli/oc/2016/714), [**2017** 2297](https://fedlex.data.admin.ch/eli/oc/2017/215); [FF **2014** 6693](https://fedlex.data.admin.ch/eli/fga/2014/1566)).
 
-### Art. 3 <a id="art-3"></a>
-
-Rapport avec le droit fédéral de procédure
+### Art. 3 Rapport avec le droit fédéral de procédure <a id="art-3"></a>
 
 La présente loi s’applique à la contrainte et aux mesures policières prévues par le droit fédéral de procédure sous réserve des dispositions spéciales de ce dernier.
 
-### Art. 4 <a id="art-4"></a>
-
-Légitime défense et état de nécessité
+### Art. 4 Légitime défense et état de nécessité <a id="art-4"></a>
 
 La présente loi ne s’applique pas aux actes accomplis en cas de légitime défense ou d’état de nécessité.
 
 ## Section 2 Dispositions générales
 
-### Art. 5 <a id="art-5"></a>
-
-Contrainte policière
+### Art. 5 Contrainte policière <a id="art-5"></a>
 
 Par contrainte policière, on entend l’usage à l’encontre de personnes:
 
@@ -74,9 +65,7 @@ Par contrainte policière, on entend l’usage à l’encontre de personnes:
 - b. de moyens auxiliaires;
 - c. d’armes.
 
-### Art. 6 <a id="art-6"></a>
-
-Mesures policières
+### Art. 6 Mesures policières <a id="art-6"></a>
 
 Par mesures policières, on entend:
 
@@ -85,24 +74,19 @@ Par mesures policières, on entend:
 - c. la fouille de locaux et de véhicules;
 - d. le séquestre de biens.
 
-### Art. 7 <a id="art-7"></a>
-
-Autorités habilitées à faire usage de la contrainte et des mesures policières
+### Art. 7 Autorités habilitées à faire usage de la contrainte et des mesures policières <a id="art-7"></a>
 
 Les lois spéciales désignent les autorités habilitées à faire usage de la contrainte et des mesures policières.
 
-### Art. 8 <a id="art-8"></a>
-
-Formation spécifique
+### Art. 8 Formation spécifique <a id="art-8"></a>
 
 Les personnes amenées à faire usage de la contrainte et de mesures policières doivent être formées à cet effet.
 
-### Art. 9 <a id="art-9"></a>
+### Art. 9 Principes <a id="art-9"></a>
 
-Principes
+<sup>1</sup> La contrainte et les mesures policières ne peuvent être utilisées que pour maintenir ou rétablir une situation conforme au droit, en particulier:
 
-<sup>1</sup> La contrainte et les mesures policières ne peuvent être utilisées que pour maintenir ou rétablir une situation conforme au droit, en particulier: a. pour écarter un danger;
-
+- a. pour écarter un danger;
 - b. pour assurer la protection des autorités, des bâtiments et des installations de la Confédération;
 - c. pour effectuer le transport de personnes soumises à une mesure restreignant leur liberté;
 - d. pour empêcher la fuite de personnes soumises à une mesure restreignant leur liberté;
@@ -115,17 +99,13 @@ Principes
 
 <sup>4</sup> Les traitements cruels, dégradants ou humiliants sont interdits.
 
-### Art. 10 <a id="art-10"></a>
-
-Avertissement
+### Art. 10 Avertissement <a id="art-10"></a>
 
 <sup>1</sup> Si les circonstances et le but visé le permettent, la contrainte et les mesures policières doivent être précédées d’un avertissement.
 
 <sup>2</sup> L’avertissement doit être donné si possible dans une langue que comprend la personne concernée.
 
-### Art. 11 <a id="art-11"></a>
-
-Usage d’armes
+### Art. 11 Usage d’armes <a id="art-11"></a>
 
 <sup>1</sup> Les armes ne doivent être utilisées qu’en dernier recours.
 
@@ -138,23 +118,17 @@ Usage d’armes
 
 <sup>4</sup> Tout usage d’arme doit faire l’objet d’un rapport à l’autorité compétente.
 
-### Art. 12 <a id="art-12"></a>
-
-Obligation d’être identifiable
+### Art. 12 Obligation d’être identifiable <a id="art-12"></a>
 
 Les personnes amenées à faire usage de la contrainte et des mesures policières doivent être identifiables.
 
 ## Section 3 Dispositions spécifiques relatives à la contrainte policière
 
-### Art. 13 <a id="art-13"></a>
-
-Force physique
+### Art. 13 Force physique <a id="art-13"></a>
 
 Les techniques d’utilisation de la force physique susceptibles de causer une atteinte importante à la santé des personnes concernées sont interdites, en particulier les techniques pouvant entraver les voies respiratoires.
 
-### Art. 14 <a id="art-14"></a>
-
-Moyens auxiliaires
+### Art. 14 Moyens auxiliaires <a id="art-14"></a>
 
 <sup>1</sup> Le Conseil fédéral établit la liste des moyens auxiliaires autorisés.
 
@@ -165,9 +139,7 @@ Moyens auxiliaires
 
 <sup>3</sup> Il interdit l’utilisation de moyens auxiliaires susceptibles d’entraver les voies respiratoires, en particulier les casques intégraux et les baillons.
 
-### Art. 15 <a id="art-15"></a>
-
-Armes
+### Art. 15 Armes <a id="art-15"></a>
 
 Les armes suivantes sont autorisées:
 
@@ -176,23 +148,17 @@ Les armes suivantes sont autorisées:
 - c. les armes à feu;
 - d. les dispositifs incapacitants n’ayant pas d’effet létal.
 
-### Art. 16 <a id="art-16"></a>
-
-Moyens auxiliaires et armes autorisés en fonction des tâches
+### Art. 16 Moyens auxiliaires et armes autorisés en fonction des tâches <a id="art-16"></a>
 
 Le Conseil fédéral établit la liste des moyens auxiliaires et des armes qui peuvent être utilisés en fonction des tâches à effectuer.
 
-### Art. 17 <a id="art-17"></a>
-
-Equipement
+### Art. 17 Equipement <a id="art-17"></a>
 
 <sup>1</sup> Le Conseil fédéral peut définir les spécifications techniques des armes et des moyens auxiliaires (équipement) des organes de police de la Confédération.
 
 <sup>2</sup> L’équipement des organes de police des cantons est régi par le droit cantonal.
 
-### Art. 18 <a id="art-18"></a>
-
-Consultation des cantons
+### Art. 18 Consultation des cantons <a id="art-18"></a>
 
 Le Conseil fédéral consulte les cantons:
 
@@ -201,9 +167,7 @@ Le Conseil fédéral consulte les cantons:
 
 ## Section 4 Dispositions spécifiques relatives aux mesures policières
 
-### Art. 19 <a id="art-19"></a>
-
-Rétention de courte durée
+### Art. 19 Rétention de courte durée <a id="art-19"></a>
 
 <sup>1</sup> Lorsqu’une personne est retenue pour une courte durée, elle doit:
 
@@ -212,9 +176,7 @@ Rétention de courte durée
 
 <sup>2</sup> La rétention peut durer qu’aussi longtemps que les circonstances l’exigent; elle ne peut pas excéder 24 heures.
 
-### Art. 20 <a id="art-20"></a>
-
-Fouille, palpation et fouille des parties intimes
+### Art. 20 Fouille, palpation et fouille des parties intimes <a id="art-20"></a>
 
 <sup>1</sup> La fouille impliquant un contact corporel ne peut être effectuée que par un agent de même sexe que la personne fouillée.
 
@@ -224,50 +186,38 @@ Fouille, palpation et fouille des parties intimes
 
 <sup>4</sup> La fouille des parties intimes d’une personne ne peut être effectuée que par un médecin.
 
-### Art. 21 <a id="art-21"></a>
-
-Séquestre d’objets
+### Art. 21 Séquestre d’objets <a id="art-21"></a>
 
 Lorsque le séquestre d’objets n’est pas régi par des dispositions spéciales, l’art. 47 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_21-1] est applicable.
 
-[^art_21-1]: RS 313.0 
+[^art_21-1]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 ## Section 5 Assistance médicale et médicaments
 
-### Art. 22 <a id="art-22"></a>
-
-Premiers secours
+### Art. 22 Premiers secours <a id="art-22"></a>
 
 Si la contrainte policière occasionne une atteinte à la santé, les autorités d’exécution doivent administrer les premiers secours et veiller à ce que l’assistance médicale nécessaire soit fournie.
 
-### Art. 23 <a id="art-23"></a>
-
-Examen médical
+### Art. 23 Examen médical <a id="art-23"></a>
 
 Toute personne à l’encontre de laquelle il a été fait usage de la contrainte policière ou qui est retenue doit être soumise à un examen médical, à moins que toute atteinte importante à sa santé puisse être exclue.
 
-### Art. 24 <a id="art-24"></a>
-
-Surveillance médicale
+### Art. 24 Surveillance médicale <a id="art-24"></a>
 
 Toute personne retenue ou transportée doit faire l’objet d’une surveillance particulière par une personne justifiant d’une formation médicale lorsque:
 
 - a. pour des raisons médicales, elle a été calmée à l’aide de médicaments;
 - b. selon un avis médical, des complications liées à son état de santé sont à craindre.
 
-### Art. 25 <a id="art-25"></a>
-
-Médicaments
+### Art. 25 Médicaments <a id="art-25"></a>
 
 <sup>1</sup> Les médicaments ne peuvent pas être utilisés en lieu et place de moyens auxiliaires.
 
 <sup>2</sup> Ils ne peuvent être prescrits, remis ou administrés que sur indication médicale et par des personnes autorisées en vertu de la législation sur les médicaments.
 
-## Section 6 Transport de personnes soumises à une mesure restreignant leur liberté 
+## Section 6 Transport de personnes soumises à une mesure restreignant leur liberté
 
-### Art. 26 <a id="art-26"></a>
-
-Dispositions édictées par le Conseil fédéral
+### Art. 26 Dispositions édictées par le Conseil fédéral <a id="art-26"></a>
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions nécessaires relatives au transport de personnes soumises à une mesure restreignant leur liberté.
 
@@ -278,9 +228,7 @@ Dispositions édictées par le Conseil fédéral
 - c. les exigences que doivent remplir les moyens de transport;
 - d. les besoins des personnes transportées qui doivent être pris en considération lors de transports de longue durée.
 
-### Art. 27 <a id="art-27"></a>
-
-Préparation des rapatriements par voie aérienne
+### Art. 27 Préparation des rapatriements par voie aérienne <a id="art-27"></a>
 
 <sup>1</sup> Tout rapatriement sous contrainte par voie aérienne doit être préparé par l’organe compétent en fonction des circonstances de chaque cas.
 
@@ -291,21 +239,15 @@ Préparation des rapatriements par voie aérienne
 - a. lorsque la personne concernée le demande;
 - b. lorsque l’état de la personne laisse supposer des problèmes de santé.
 
-### Art. 28 <a id="art-28"></a>
-
-Escorte
+### Art. 28 Escorte <a id="art-28"></a>
 
 <sup>1</sup> Les personnes faisant l’objet d’un rapatriement sous contrainte par voie aérienne doivent être escortées par des personnes formées à cet effet. Pendant le rapatriement, elles doivent pouvoir s’adresser à une personne du même sexe.
 
 <sup>2</sup> Pendant la durée du vol, l’escorte ainsi que les personnes faisant l’objet du rapatriement sont soumises à l’autorité du commandant de bord.
 
-## Section 7 Formation et formation continue[^section_7_formation_et_formation_continu-1]
+## Section 7 Formation et formation continue
 
-[^section_7_formation_et_formation_continu-1]: La mod. selon la LF du 20 juin 2014 sur la formation continue, en vigueur depuis le 1er janv. 2017, ne concerne que le texte italien (RO 2016 689; FF 2013 3265). 
-
-### Art. 29 <a id="art-29"></a>
-
-Programmes et coordination
+### Art. 29 Programmes et coordination <a id="art-29"></a>
 
 <sup>1</sup> Le Conseil fédéral règle les programmes de formation et de formation continue des personnes chargées de tâches pouvant entraîner l’usage de la contrainte policière et des mesures policières dans le cadre de la présente loi. Il consulte les cantons et veille à la coordination nécessaire entre les autorités fédérales concernées et les autorités cantonales.
 
@@ -313,9 +255,7 @@ Programmes et coordination
 
 <sup>3</sup> La Confédération soutient des programmes spécifiques de formation et de formation continue des personnes chargées des rapatriements sous contrainte par voie aérienne.
 
-### Art. 30 <a id="art-30"></a>
-
-Contenu
+### Art. 30 Contenu <a id="art-30"></a>
 
 La formation et la formation continue doivent en particulier porter sur les points suivants:
 
@@ -338,28 +278,32 @@ La formation et la formation continue doivent en particulier porter sur les poin
 
 <sup>2</sup> Lorsque la Confédération répare le dommage, elle a une action récursoire contre le canton au service duquel travaille la personne qui a causé le dommage. La procédure est régie par l’art. 10, al. 1, de la loi du 14 mars 1958 sur la responsabilité.
 
-[^art_31-1]: RS 170.32 
+[^art_31-1]: [RS **170.32**](https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489)
 
 ## Section 9 Dispositions finales
 
-### Art. 32 <a id="art-32"></a>
-
-Modification du droit en vigueur
+### Art. 32 Modification du droit en vigueur <a id="art-32"></a>
 
 La modification du droit en vigueur est réglée en annexe.
 
-### Art. 33 <a id="art-33"></a>
-
-Référendum et entrée en vigueur
+### Art. 33 Référendum et entrée en vigueur <a id="art-33"></a>
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Annexe (art. 32)
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-## Modification du droit en vigueur
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2009[^art_33-1]
+
+[^art_33-1]: ACF du 12 nov. 2008
+
+## Annexe
+
+(art. 32)
+
+### Modification du droit en vigueur
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
 …[^modification_du_droit_en_vigueur-1]
 
-[^modification_du_droit_en_vigueur-1]: Les modifications peuvent être consultées au RO 2008 5463. 
+[^modification_du_droit_en_vigueur-1]: Les mod. peuvent être consultées au [RO **2008** 5463](https://fedlex.data.admin.ch/eli/oc/2008/759).
