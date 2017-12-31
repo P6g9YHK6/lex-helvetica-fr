@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -11,11 +11,10 @@
 | [784.10](784.10%20Loi%20sur%20les%20t%C3%A9l%C3%A9communications%20%28LTC%29.md) | Loi du 30 avril 1997 sur les télécommunications (LTC) | LTC | 1997-10-20 | 2017-12-01 ([RO 2017 5929](https://fedlex.data.admin.ch/eli/oc/2017/648)) |
 | [784.101.1](784.101.1%20Ordonnance%20sur%20les%20services%20de%20t%C3%A9l%C3%A9communication%20%28OST%29%20%281997%29.md) | Ordonnance du 6 octobre 1997 sur les services de télécommunication (OST) | OST | 1998-01-01 | 2002-01-01 ([RO 2001 3111](https://fedlex.data.admin.ch/eli/oc/2001/468)) |
 | [784.101.1](784.101.1%20Ordonnance%20sur%20les%20services%20de%20t%C3%A9l%C3%A9communication%20%28OST%29%20%282001%29.md) | Ordonnance du 31 octobre 2001 sur les services de télécommunication (OST) | OST | 2001-11-15 | 2008-01-01 ([RO 2006 3939](https://fedlex.data.admin.ch/eli/oc/2006/592)) |
-| [784.101.1](784.101.1%20Ordonnance%20sur%20les%20services%20de%20t%C3%A9l%C3%A9communication%20%28OST%29.md) | Ordonnance du 9 mars 2007 sur les services de télécommunication (OST) | OST | 2007-04-01 | 2016-06-13 ([RO 2016 179](https://fedlex.data.admin.ch/eli/oc/2016/24)) |
+| [784.101.1](784.101.1%20Ordonnance%20sur%20les%20services%20de%20t%C3%A9l%C3%A9communication%20%28OST%29.md) | Ordonnance du 9 mars 2007 sur les services de télécommunication (OST) | OST | 2007-04-01 | 2018-01-01 ([RO 2017 13](https://fedlex.data.admin.ch/eli/oc/2017/4)) |
 | [784.101.112](784.101.112%20Ordonnance%20de%20la%20Commission%20f%C3%A9d%C3%A9rale%20de%20la%20communication%20relative%20%C3%A0%20la%20loi%E2%80%A6%20%281997%29.md) | Ordonnance de la Commission fédérale de la communication du 17 novembre 1997 relative à la loi sur les télécommunications |  | 1998-01-01 | 2015-11-01 ([RO 2015 1251](https://fedlex.data.admin.ch/eli/oc/2015/256)) |
 | [784.101.113](784.101.113%20Ordonnance%20de%20l%27OFCOM%20sur%20les%20services%20de%20t%C3%A9l%C3%A9communication%20et%20les%20ressources%20d%27adressage.md) | Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage |  | 1998-01-01 | 2017-11-01 ([RO 2017 5223](https://fedlex.data.admin.ch/eli/oc/2017/575)) |
 | [784.101.115](784.101.115%20R%C3%A8glement%20interne%20de%20la%20ComCom.md) | Règlement interne du 6 novembre 1997 de la ComCom |  | 1997-12-15 | 2010-01-01 ([RO 2009 5835](https://fedlex.data.admin.ch/eli/oc/2009/706)) |
-| [784.101.12](784.101.12%20Ordonnance%20de%20DETEC%20sur%20les%20raccordements%20de%20t%C3%A9l%C3%A9communication%20situ%C3%A9s%20hors%20des%20zones%20habit%C3%A9es.md) | Ordonnance de DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées |  | 1998-01-01 | 2014-01-01 ([RO 2013 4077](https://fedlex.data.admin.ch/eli/oc/2013/744)) |
 | [784.101.2](784.101.2%20Ordonnance%20sur%20les%20installations%20de%20t%C3%A9l%C3%A9communication%20%28OIT%29.md) | Ordonnance du 25 novembre 2015 sur les installations de télécommunication (OIT) | OIT | 2016-06-13 | 2017-09-01 ([RO 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [784.101.21](784.101.21%20Ordonnance%20de%20l%27OFCOM%20sur%20les%20installations%20de%20t%C3%A9l%C3%A9communication%20%28OOIT%29.md) | Ordonnance de l'OFCOM du 26 mai 2016 sur les installations de télécommunication (OOIT) | OOIT | 2016-06-13 | 2017-06-01 ([RO 2017 3201](https://fedlex.data.admin.ch/eli/oc/2017/318)) |
 | [784.102.1](784.102.1%20Ordonnance%20sur%20la%20gestion%20des%20fr%C3%A9quences%20et%20les%20concessions%20de%20radiocommunication%20%28OGC%29%20%282007%29.md) | Ordonnance du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OGC) | OGC | 2007-04-01 | 2017-12-01 ([RO 2017 5931](https://fedlex.data.admin.ch/eli/oc/2017/649)) |
