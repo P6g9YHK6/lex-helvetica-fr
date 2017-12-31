@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [810.13](810.13%20Ordonnance%20sur%20les%20produits%20chimiques%20%28OCChim%29.md) | Ordonnance sur les produits chimiques | OCChim | 1990-05-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
+| [810.13](810.13%20Ordonnance%20sur%20les%20produits%20chimiques%20%28OCChim%29.md) | Ordonnance sur les produits chimiques | OCChim | 1990-05-01 | 2018-01-01 ([FR 2017_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5013/pdf_file)) |
 | [810.14](810.14%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20la%20protection%20contre%20les%20accidents%20majeurs.md) | Arrêté d'exécution de dispositions fédérales sur la protection contre les accidents majeurs |  | 1996-07-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
 | [810.15](810.15%20Ordonnance%20sur%20les%20%C3%A9tudes%20d%27impact%20sur%20l%27environnement%20et%20les%20proc%C3%A9dures%20d%C3%A9cisives%20%28OEIEP%29.md) | Ordonnance sur les études d'impact sur l'environnement et les procédures décisives | OEIEP | 2002-07-01 | 2010-01-01 ([FR 2009_133](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/681/pdf_file)) |
 | [810.16](810.16%20Ordonnance%20fixant%20les%20%C3%A9moluments%20du%20Service%20de%20l%27environnement.md) | Ordonnance fixant les émoluments du Service de l'environnement |  | 1996-07-01 | 2012-01-01 ([FR 2011_155](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3321/pdf_file)) |
