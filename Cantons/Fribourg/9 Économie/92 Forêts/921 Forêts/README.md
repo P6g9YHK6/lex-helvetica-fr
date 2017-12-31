@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [921.1](921.1%20Loi%20sur%20les%20for%C3%AAts%20et%20la%20protection%20contre%20les%20catastrophes%20naturelles%20%28LFCN%29.md) | Loi sur les forêts et la protection contre les catastrophes naturelles | LFCN | 1999-11-01 | 2013-01-01 ([FR 2012_016](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3359/pdf_file)) |
+| [921.1](921.1%20Loi%20sur%20les%20for%C3%AAts%20et%20la%20protection%20contre%20les%20catastrophes%20naturelles%20%28LFCN%29.md) | Loi sur les forêts et la protection contre les catastrophes naturelles | LFCN | 1999-11-01 | 2018-01-01 ([FR 2016_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4555/pdf_file)) |
 | [921.11](921.11%20R%C3%A8glement%20sur%20les%20for%C3%AAts%20et%20la%20protection%20contre%20les%20catastrophes%20naturelles%20%28RFCN%29.md) | Règlement sur les forêts et la protection contre les catastrophes naturelles | RFCN | 2002-01-01 | 2016-03-01 ([FR 2015_092](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4319/pdf_file)) |
 | [921.111](921.111%20Ordonnance%20DIAF%20fixant%20la%20d%C3%A9limitation%20des%20arrondissements%20forestiers.md) | Ordonnance DIAF fixant la délimitation des arrondissements forestiers |  | 2016-03-01 | 2017-04-01 ([FR 2017_025](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4871/pdf_file)) |
 | [921.12](921.12%20Ordonnance%20concernant%20la%20lutte%20contre%20le%20bostryche.md) | Ordonnance concernant la lutte contre le bostryche |  | 2005-03-01 | 2005-03-01 ([FR 2005_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1955/pdf_file)) |
