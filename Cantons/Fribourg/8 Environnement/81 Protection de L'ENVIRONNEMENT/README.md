@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Domaines
 
@@ -13,4 +13,3 @@
 | [812](812%20Protection%20des%20eaux/) | Protection des eaux | <details><summary>2 actes, voir le contenu</summary>📄 <a href="812%20Protection%20des%20eaux/812.1%20Loi%20sur%20les%20eaux%20%28LCEaux%29.md">812.1</a> Loi sur les eaux<br>📄 <a href="812%20Protection%20des%20eaux/812.11%20R%C3%A8glement%20sur%20les%20eaux%20%28RCEaux%29.md">812.11</a> Règlement sur les eaux</details> |
 | [813](813%20Protection%20de%20l%E2%80%99air/) | Protection de l’air | <details><summary>3 actes, voir le contenu</summary>📄 <a href="813%20Protection%20de%20l%E2%80%99air/813.11%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20la%20protection%20de%20l%27air.md">813.11</a> Arrêté d&#x27;exécution de dispositions fédérales sur la protection de l&#x27;air<br>📄 <a href="813%20Protection%20de%20l%E2%80%99air/813.12%20Ordonnance%20portant%20adoption%20du%20plan%20de%20mesures%20pour%20la%20protection%20de%20l%27air.md">813.12</a> Ordonnance portant adoption du plan de mesures pour la protection de l&#x27;air<br>📄 <a href="813%20Protection%20de%20l%E2%80%99air/813.21%20Ordonnance%20sur%20le%20smog%20hivernal.md">813.21</a> Ordonnance sur le smog hivernal</details> |
 | [814](814%20Protection%20contre%20le%20bruit/) | Protection contre le bruit | <details><summary>1 actes, voir le contenu</summary>📄 <a href="814%20Protection%20contre%20le%20bruit/814.11%20Ordonnance%20sur%20la%20protection%20contre%20le%20bruit%20et%20les%20dangers%20li%C3%A9s%20au%20son%20%28OPBS%29.md">814.11</a> Ordonnance sur la protection contre le bruit et les dangers liés au son</details> |
-| [818](818%20Commerce%20des%20toxiques/) | Commerce des toxiques | <details><summary>1 actes, voir le contenu</summary>📄 <a href="818%20Commerce%20des%20toxiques/818.11%20Arr%C3%AAt%C3%A9%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20commerce%20des%20toxiques%20%28loi%20sur%20les%20toxiques%29.md">818.11</a> Arrêté d’exécution de la loi fédérale du 21 mars 1969 sur le commerce des toxiques (loi sur les toxiques)</details> |
