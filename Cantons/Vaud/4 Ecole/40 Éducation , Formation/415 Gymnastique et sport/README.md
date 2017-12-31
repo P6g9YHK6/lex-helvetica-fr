@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [415.01](415.01%20LOI%20sur%20l%27%C3%A9ducation%20physique%20et%20le%20sport%20%28LEPS%29.md) | LOI sur l'éducation physique et le sport | LEPS | 2005-05-01 | 2013-08-01 |
-| [415.01.1](415.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9ducation%20physique%20et%20le%20sport%20%28RLEPS%29.md) | RÈGLEMENT d'application de la loi du 18 décembre 2012 sur l'éducation physique et le sport | RLEPS | 1991-07-01 | 2015-08-01 |
+| [415.01.1](415.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9ducation%20physique%20et%20le%20sport%20%28RLEPS%29.md) | RÈGLEMENT d'application de la loi du 18 décembre 2012 sur l'éducation physique et le sport | RLEPS | 1991-07-01 | 2018-01-01 |
