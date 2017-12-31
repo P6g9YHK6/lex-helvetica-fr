@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Domaines
 
@@ -24,5 +24,6 @@
 | [814.52](814.52%20Ordonnance%20sur%20la%20distribution%20de%20comprim%C3%A9s%20d%27iode%E2%80%A6%20%28Ordonnance%20sur%20les%20comprim%C3%A9s%20d%27iode%29.md) | Ordonnance du 22 janvier 2014 sur la distribution de comprimés d'iode à la population (Ordonnance sur les comprimés d'iode) |  | 2014-03-01 | 2014-03-01 ([RO 2014 419](https://fedlex.data.admin.ch/eli/oc/2014/69)) |
 | [814.521.23](814.521.23%20R%C3%A8glement%20de%20l%27examen%20sur%20la%20protection%20contre%20les%20radiations%20auquel%20se%20soumettent%20les%20praticiens%E2%80%A6.md) | Règlement de l'examen du 1<sup>er</sup> février 1977 sur la protection contre les radiations auquel se soumettent les praticiens dentaires et médecins-dentistes étrangers |  | 1977-03-01 | 2008-01-01 ([RO 2007 4477](https://fedlex.data.admin.ch/eli/oc/2007/633)) |
 | [814.542.1](814.542.1%20Ordonnance%20du%20DFI%20concernant%20la%20radioprotection%20applicable%E2%80%A6%20%28Ordonnance%20sur%20les%20rayons%20X%2C%20OrX%29.md) | Ordonnance du DFI du 26 avril 2017 concernant la radioprotection applicable aux systèmes radiologiques à usage médical (Ordonnance sur les rayons X, OrX) | OrX | 2018-01-01 | 2018-01-01 ([RO 2017 4715](https://fedlex.data.admin.ch/eli/oc/2017/508)) |
+| [814.554](814.554%20Ordonnance%20du%20DFI%20sur%20l%27utilisation%20des%20mati%C3%A8res%20radioactives%20%28OUMR%29.md) | Ordonnance du DFI du 26 avril 2017 sur l'utilisation des matières radioactives (OUMR) | OUMR | 2018-01-01 | 2018-01-01 ([RO 2017 4753](https://fedlex.data.admin.ch/eli/oc/2017/509)) |
 | [814.557](814.557%20Ordonnance%20sur%20les%20d%C3%A9chets%20radioactifs%20soumis%20%C3%A0%20l%27obligation%20de%20livraison%20%282002%29.md) | Ordonnance du 3 septembre 2002 sur les déchets radioactifs soumis à l'obligation de livraison |  | 2003-01-01 | 2015-07-01 ([RO 2015 1903](https://fedlex.data.admin.ch/eli/oc/2015/366)) |
 | [814.56](814.56%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20dans%20le%20domaine%20de%20la%20radioprotection%20%28OERaP%29%20%282006%29.md) | Ordonnance du 5 juillet 2006 sur les émoluments perçus dans le domaine de la radioprotection (OERaP) | OERaP | 2007-01-01 | 2014-01-01 ([RO 2013 3407](https://fedlex.data.admin.ch/eli/oc/2013/643)) |
