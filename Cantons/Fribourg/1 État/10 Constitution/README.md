@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -11,3 +11,4 @@
 | [10.1](10.1%20Constitution%20du%20canton%20de%20Fribourg%20%28Cst.%29.md) | Constitution du canton de Fribourg | Cst. | 2005-01-01 | 2009-01-01 ([FR 2008_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/901/pdf_file)) |
 | [10.2](10.2%20Loi%20relative%20%C3%A0%20la%20Journ%C3%A9e%20du%20bilinguisme%20%28LLOPB%29.md) | Loi relative à la Journée du bilinguisme | LLOPB | 2015-07-01 | 2015-07-01 ([FR 2015_014](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4153/pdf_file)) |
 | [10.3](10.3%20Loi%20sur%20les%20seniors%20%28LSen%29.md) | Loi sur les seniors | LSen | 2016-07-01 | 2016-07-01 ([FR 2016_073](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4605/pdf_file)) |
+| [10.4](10.4%20Loi%20sur%20la%20personne%20en%20situation%20de%20handicap%20%28LPSH%29.md) | Loi sur la personne en situation de handicap | LPSH | 2018-01-01 | 2018-01-01 ([FR 2017_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5001/pdf_file)) |
