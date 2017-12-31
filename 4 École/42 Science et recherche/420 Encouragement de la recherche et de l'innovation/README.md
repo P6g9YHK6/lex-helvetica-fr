@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -19,3 +19,4 @@
 | [420.2](420.2%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27Agence%20suisse%20pour%20l%27encouragement%20de%20l%27innovation%20%28Loi%20sur%20Innosuisse%2C%20LASEI%29.md) | Loi fédérale du 17 juin 2016 sur l'Agence suisse pour l'encouragement de l'innovation (Loi sur Innosuisse, LASEI) | LASEI | 2017-01-01 | 2018-01-01 ([RO 2016 4259](https://fedlex.data.admin.ch/eli/oc/2016/712)) |
 | [420.21](420.21%20Ordonnance%20sur%20la%20pr%C3%A9paration%20de%20la%20phase%20initiale%20d%27exploitation%20d%27Innosuisse.md) | Ordonnance du 16 novembre 2016 sur la préparation de la phase initiale d'exploitation d'Innosuisse |  | 2017-01-01 | 2017-01-01 ([RO 2016 4275](https://fedlex.data.admin.ch/eli/oc/2016/713)) |
 | [420.231](420.231%20Ordonnance%20de%20l%27Agence%20suisse%20pour%20l%27encouragement%20de%20l%27innovation%20relative%20aux%20contributions%E2%80%A6%20%282017%29.md) | Ordonnance du 20 septembre 2017 de l'Agence suisse pour l'encouragement de l'innovation relative aux contributions et autres mesures de soutien (Ordonnance sur les contributions d'Innosuisse) |  | 2018-01-01 | 2018-01-01 ([RO 2017 6615](https://fedlex.data.admin.ch/eli/oc/2017/734)) |
+| [420.232](420.232%20Ordonnance%20sur%20le%20personnel%20de%20l%27Agence%20suisse%20pour%E2%80%A6%20%28Ordonnance%20sur%20le%20personnel%20d%27Innosuisse%29.md) | Ordonnance du 20 septembre 2017 sur le personnel de l'Agence suisse pour l'encouragement de l'innovation (Ordonnance sur le personnel d'Innosuisse) |  | 2018-01-01 | 2018-01-01 ([RO 2017 6641](https://fedlex.data.admin.ch/eli/oc/2017/736)) |
