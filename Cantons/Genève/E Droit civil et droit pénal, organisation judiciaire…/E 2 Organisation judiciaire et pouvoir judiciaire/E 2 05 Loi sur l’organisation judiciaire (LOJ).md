@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2017-09-01"
+version_date: "2018-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -144,11 +144,11 @@ Pour autant que le fonctionnement de la juridiction à laquelle ils appartiennen
 
 #### Art. 11 Serment des magistrats du Ministère public <a id="art-11"></a>
 
-Avant d’entrer en fonction, les magistrats du Ministère public font devant le Grand Conseil le serment ou la promesse suivant : « Je jure ou je promets solennellement : – d’être fidèle à la République et canton de Genève, comme citoyen et comme magistrat du Ministère public; – de constater avec exactitude les infractions, d’en rechercher activement les auteurs et de poursuivre ces derniers sans aucune acception de personne, le riche comme le pauvre, le puissant comme le faible,le Suisse comme l’étranger; – de me conformer strictement aux lois; – de remplir ma charge avec dignité, rigueur, assiduité, diligence et humanité; – de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des parties; – de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
+Avant d’entrer en fonction, les magistrats du Ministère public font devant le Grand Conseil le serment ou la promesse suivant : « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève, comme citoyen et comme magistrat du Ministère public; de constater avec exactitude les infractions, d’en rechercher activement les auteurs et de poursuivre ces derniers sans aucune acception de personne, le riche comme le pauvre, le puissant comme le faible,le Suisse comme l’étranger; de me conformer strictement aux lois; de remplir ma charge avec dignité, rigueur, assiduité, diligence et humanité; de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des parties; de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
 
 #### Art. 12 Serment des juges <a id="art-12"></a>
 
-Avant d’entrer en fonction, les juges font devant le Grand Conseil le serment ou la promesse suivant : « Je jure ou je promets solennellement : – d’être fidèle à la République et canton de Genève, comme citoyen et comme juge; – de rendre la justice à tous également, au pauvre comme au riche, au faible comme au puissant, au Suisse comme à l’étranger; – de me conformer strictement aux lois; – de remplir ma charge avec dignité, rigueur, assiduité, diligence et humanité; – de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des parties; – de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
+Avant d’entrer en fonction, les juges font devant le Grand Conseil le serment ou la promesse suivant : « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève, comme citoyen et comme juge; de rendre la justice à tous également, au pauvre comme au riche, au faible comme au puissant, au Suisse comme à l’étranger; de me conformer strictement aux lois; de remplir ma charge avec dignité, rigueur, assiduité, diligence et humanité; de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des parties; de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
 
 ### Chapitre II Formation
 
@@ -444,7 +444,7 @@ D’entente avec le Conseil d’Etat, la commission de gestion peut déléguer t
 
 #### Art. 54 Serment <a id="art-54"></a>
 
-Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire font le serment ou la promesse suivant : « Je jure ou je promets solennellement : – d’être fidèle à la République et canton de Genève et d’obéir à la juridiction ou au service auquel je suis rattaché; – de me conformer strictement aux lois; – de remplir ma fonction avec dignité, rigueur, assiduité, diligence et humanité; – de ne point fléchir dans l’exercice de mes attributions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour un justiciable; – de garder le secret de fonction sur toutes les informations que la loi ne me permet pas de divulguer; – de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
+Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire font le serment ou la promesse suivant : « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève et d’obéir à la juridiction ou au service auquel je suis rattaché; de me conformer strictement aux lois; de remplir ma fonction avec dignité, rigueur, assiduité, diligence et humanité; de ne point fléchir dans l’exercice de mes attributions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour un justiciable; de garder le secret de fonction sur toutes les informations que la loi ne me permet pas de divulguer; de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
 
 ### Titre V Moyens financiers
 
@@ -577,7 +577,7 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 
 #### Art. 69 Serment <a id="art-69"></a>
 
-Avant d’entrer en fonction, les médiateurs font devant le Conseil d’Etat le serment ou la promesse suivant : « Je jure ou je promets solennellement : – d’exercer ma mission dans le respect des lois, avec honneur, compétence et humanité; – de sauvegarder l’indépendance inhérente à ma mission; – de n’exercer aucune pression sur les personnes en litige afin d’obtenir leur adhésion à une entente qui ne serait pas librement négociée; – de veiller à ce que les personnes en litige concluent une entente libre et réfléchie; – de ne plus intervenir d’aucune manière dans la procédure une fois ma mission achevée; – de préserver le caractère secret de la médiation; – de respecter les règles de déontologie édictées par le Conseil d’Etat. »
+Avant d’entrer en fonction, les médiateurs font devant le Conseil d’Etat le serment ou la promesse suivant : « Je jure ou je promets solennellement : d’exercer ma mission dans le respect des lois, avec honneur, compétence et humanité; de sauvegarder l’indépendance inhérente à ma mission; de n’exercer aucune pression sur les personnes en litige afin d’obtenir leur adhésion à une entente qui ne serait pas librement négociée; de veiller à ce que les personnes en litige concluent une entente libre et réfléchie; de ne plus intervenir d’aucune manière dans la procédure une fois ma mission achevée; de préserver le caractère secret de la médiation; de respecter les règles de déontologie édictées par le Conseil d’Etat. »
 
 #### Art. 70 Indépendance, neutralité et impartialité <a id="art-70"></a>
 
@@ -922,7 +922,7 @@ La chambre des baux et loyers connaît :
 La chambre des prud’hommes connaît :
 
 - a) des appels et des recours dirigés contre les jugements du Tribunal des prud’hommes;
-- b) des recours dirigés contre les décisions au fond du conciliateur prud’homme.
+- b) des recours dirigés contre les décisions au fond du juge conciliateur du Tribunal des prud’hommes. (28)
 
 ### Section 4(11) Chambre de surveillance
 
@@ -1178,7 +1178,7 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 
 27\. n. : 17A, 17B, 17C; 24.11.2016 10.02.2017 n.t. : chap. III du titre III de la 1 re partie, 17/1c, 17/2, 18/2, 19, 22/2, 136/2, 139/2; a. : 17/5, 22/3 (d. : 22/4 >> 22/3), 134/3g
 
-28\. n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3
+28\. n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; n.t. : 124/b 01.01.2018
 
 29\. n.t. : rectification selon 7C/1, B 2 05 (55/2) 17.05.2017 17.05.2017
 

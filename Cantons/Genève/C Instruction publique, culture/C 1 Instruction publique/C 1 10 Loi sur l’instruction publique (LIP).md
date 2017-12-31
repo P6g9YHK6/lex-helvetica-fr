@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2017-11-15"
+version_date: "2018-01-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -639,7 +639,7 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 - a) suspension de l’augmentation annuelle en cas de prestations insuffisantes;
 - b) suspension provisoire;
 - c) licenciement pour justes motifs et pour prestations insuffisantes;
-- d) résiliation des rapports de service pour suppression d’emploi et pour invalidité. 3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le droit d’être entendu avant toute décision. 4 L’article 86A de la loi sur l’administration des communes, du 13 avril 1984, est applicable par analogie aux recours contre les décisions relatives au personnel du groupement.
+- d) résiliation des rapports de service pour suppression d’emploi et pour invalidité. 3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le droit d’être entendu avant toute décision. 4 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.(3)
 
 ### Art. 113(2) Financement <a id="art-113"></a>
 
@@ -740,7 +740,7 @@ Généralités 1 Le Conseil d’Etat est l’autorité de nomination. Il peut d�
 
 ### Art. 131 Engagement <a id="art-131"></a>
 
-1 Le Conseil d’Etat engage les membres du corps enseignant et fixe leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B(3), du 12 juin 2002. Il peut déléguer cette compétence aux directions générales. 2 Le Conseil d’Etat fixe les conditions d’engagement.
+1 Le Conseil d’Etat engage les membres du corps enseignant et fixe leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B(4), du 12 juin 2002. Il peut déléguer cette compétence aux directions générales. 2 Le Conseil d’Etat fixe les conditions d’engagement.
 
 ### Art. 132 Stages dans l’enseignement primaire et dans l’enseignement spécialisé <a id="art-132"></a>
 
@@ -846,4 +846,5 @@ Modifications :
 | 1. n.t. : 147 | 16.10.2015 | 19.12.2015 |
 |---|---|---|
 | 2. n. : 111/4; n.t. : 111/1, 113 | 18.03.2016 | 01.01.2017 |
-| 3. n.t. : rectification selon 7C/1, B 2 05 (131/1) | 15.11.2017 | 15.11.2017 |
+| 3. n.t. : 112/4 | 03.06.2016 | 01.01.2018 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (131/1) | 15.11.2017 | 15.11.2017 |

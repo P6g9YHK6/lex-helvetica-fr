@@ -4,7 +4,7 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2016-05-01"
+version_date: "2018-01-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -71,7 +71,7 @@ Conditions et qualités 1 Pour être susceptible d’être nommée en tant que m
 
 1 La qualité de membre d’une commission est incompatible avec celles :
 
-- a) de magistrat du pouvoir judiciaire ou de la Cour des comptes, sauf lorsque la loi prévoit que l’un d’eux est membre de droit d’une commission. Cette règle ne s’applique pas aux juges prud’hommes et aux juges assesseurs;(3)
+- a) de magistrat du pouvoir judiciaire ou de la Cour des comptes, sauf lorsque la loi prévoit que l’un d’eux est membre de droit d’une commission. Cette règle ne s’applique pas aux juges assesseurs, ni aux juges prud’hommes, aux juges conciliateurs et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes;(12)
 - b) du personnel administratif ou technique hiérarchiquement subordonné aux personnes visées à la lettre a. 2 Tout membre du personnel de l’administration cantonale peut être membre d’une commission officielle, après autorisation préalable du Conseil d’Etat ou sur désignation de celui-ci. 3 Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre de la commission avec effet au jour de la survenance du cas d’incompatibilité.
 
 ## Chapitre III Obligations des commissaires
@@ -177,3 +177,4 @@ n.t. : 2/1, 2/2; a. : 6/2a, 6/2b (d. : 6/2c-d >> 6/2a-b)
 | 10. n. : 6/2d | 13.11.2015 | 01.05.2016 |
 |---|---|---|
 | 11. n. : 6/2c | 29.01.2016 | 30.03.2016 |
+| 12. n.t. : 8/1a | 25.11.2016 | 01.01.2018 |

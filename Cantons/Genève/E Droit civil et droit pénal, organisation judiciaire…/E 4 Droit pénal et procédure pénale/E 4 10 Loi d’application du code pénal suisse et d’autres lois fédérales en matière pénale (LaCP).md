@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2017-04-15"
+version_date: "2018-01-01"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -61,9 +61,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 Le Tribunal d’application des peines et des mesures est compétent pour statuer dans toutes les procédures postérieures au jugement, notamment pour :
 
 - a) (11)
-- b) suspendre l’exécution de la peine privative de liberté de substitution et prolonger le délai de paiement, réduire le montant du jour-amende ou de l’amende ou ordonner un travail d’intérêt général (art. 36, al. 3 et 4, et 106, al. 5, CP);
-- c) convertir le travail d’intérêt général en une peine pécuniaire ou en une peine privative de liberté (art. 39, al. 1, CP);
-- d) ordonner l’exécution de l’amende si le condamné n’accomplit pas le travail d’intérêt général (art. 107, al. 3, CP);
+- b) (11)
+- c) (11)
+- d) (11)
 - e) ordonner la prolongation de la mesure thérapeutique institutionnelle (art. 59, al. 4, phr. 2, et 60, al. 4, phr. 2, CP);
 - f) ordonner la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle, fixer le délai d’épreuve, ordonner un traitement ambulatoire, ordonner une assistance de probation et imposer des règles de conduite (art. 62, al. 1 à 3, et 62d CP);
 - g) prolonger le délai d’épreuve fixé lors de la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle (art. 62, al. 4, et 62d CP);
@@ -113,14 +113,14 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 
 1 Le département compétent (ci-après : département) est l’autorité d’exécution compétente pour : (11) a) fixer au condamné un délai pour le paiement de la peine pécuniaire ou de l’amende, autoriser le paiement par acomptes, prolonger les délais octroyés, exiger le paiement immédiat, demander des sûretés et intenter la poursuite pour dettes (art. 35 et 106, al. 5, CP);
 
-- b) fixer au condamné un délai pour l’accomplissement du travail d’intérêt général (art. 38 et 107, al. 2, CP);
+- b) (11)
 - c) exprimer son point de vue en cas d’échec de la mise à l’épreuve consécutive à la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle (art. 62a,
 - al. 1, CP);
 - d) s’agissant du placement dans un établissement ouvert ou de l’octroi d’allégements dans l’exécution, apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, CP, et, lorsqu’il ne peut se prononcer de manière catégorique sur cette question, saisir la commission visée à l’article 4 (art. 75a, al. 1, et art. 90, al. 4bis, CP);(11)
 - e) statuer sur la demande de la victime, de ses proches ou d'un tiers à être informés en matière d'exécution d'une peine ou d'une mesure (art. 92a CP). (11) 2 Le département est compétent pour : (11)
 - a) ordonner l’exécution de la peine privative de liberté de substitution (art. 36, al. 1 et 5, et 106, al. 5, CP);
-- b) déterminer la nature et la forme du travail d’intérêt général, en fixer les conditions d’exécution et en arrêter les charges (art. 39, al. 1, et 375, al. 2, CP);
-- c) prononcer l’avertissement à l’endroit du condamné qui n’exécute pas le travail d’intérêt général (art. 36, al. 5, 39, al. 1, et 107, al. 3, CP);
+- b) (11)
+- c) (11)
 - d) ordonner l’utilisation d’un appareil technique fixé à l’auteur pour exécuter l’interdiction de contact ou l’interdiction géographique (art. 67b, al. 3, CP); (11)
 - e) prendre toutes les décisions relatives à l’exécution des peines privatives de liberté et des mesures entraînant une privation de liberté (art. 74 à 91 CP), à l’exclusion des décisions visées aux articles 75, alinéa 6, et 86 à 89 CP;(11)
 - f) fournir l’assistance de probation et rédiger les rapports y relatifs (art. 93 et 95, al. 1, phr. 1, CP); (11)
@@ -782,6 +782,6 @@ Modifications :
 
 10\. n. : 5A 04.02.2016 09.04.2016
 
-11\. n. : (d. : 2/1h >> 2/1k) 2/1h, 2/1i, 2/1j, 3/wa, 3/wb, 3/wc, 3/wd, 5/1e, ( d. : 5/2d-k >> 5/2e-l) 5/2d, ( d. : 5/2h-l >> 5/2i-m) 5/2h, 12A, 24/3, 33/2, chap. VIA du titre III, 34B, 23.09.2016 01.01.2017 36A, 39/3, 41A, 43/3, 43/4, 85A; n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41, 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88; a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 (d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2
+11\. n. : (d. : 2/1h >> 2/1k) 2/1h, 2/1i, 2/1j, 3/wa, 3/wb, 3/wc, 3/wd, 5/1e, ( d. : 5/2d-k >> 5/2e-l) 5/2d, ( d. : 5/2h-l >> 5/2i-m) 5/2h, 12A, 24/3, 33/2, chap. VIA du titre III, 34B, 23.09.2016 01.01.2017 36A, 39/3, 41A, 43/3, 43/4, 85A; n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41, 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88; a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 (d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2; a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c 01.01.2018
 
 12\. n.t. : rectification selon 7C/1, B 2 05 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66/phr. 1, 70, 73, 85/2, 85/3) 15.04.2017 15.04.2017

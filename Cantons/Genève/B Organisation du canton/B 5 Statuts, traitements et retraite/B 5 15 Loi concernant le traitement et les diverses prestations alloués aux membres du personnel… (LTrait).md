@@ -4,7 +4,7 @@ nr: "B 5 15"
 title: "Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers"
 short: "LTrait"
 link: "https://www.lexfind.ch/fe/de/tol/31466"
-version_date: "2017-04-15"
+version_date: "2018-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -458,9 +458,9 @@ Lors du décès de membres du personnel, leur conjoint ou partenaire enregistré
 
 ### Art. 23A(45) <a id="art-23a"></a>
 
-### Art. 23B(45) Personnel médical <a id="art-23b"></a>
+### Art. 23B(50) Personnel médical <a id="art-23b"></a>
 
-Dès l'entrée en vigueur de la loi 11328, du 29 janvier 2015, et jusqu'à l'entrée en vigueur d'une nouvelle évaluation des fonctions mais au plus tard jusqu'au 31 décembre 2017, les médecins des HUG dès la classe 27 exerçant des responsabilités hiérarchiques peuvent percevoir une indemnité, égale à 8,3% de leur salaire annuel, versée en 13 mensualités. Le traitement, indemnité incluse, ne peut dépasser le montant correspondant à la classe 33, position 14, de l'échelle des traitements. Le Conseil d'Etat fixe par règlement la liste des bénéficiaires.
+Jusqu’à l’entrée en vigueur d’une nouvelle évaluation des fonctions, les médecins des HUG dès la classe 27 exerçant des responsabilités hiérarchiques peuvent percevoir une indemnité, égale à 8,3% de leur salaire annuel, versée en 13 mensualités. Le traitement, indemnité incluse, ne peut dépasser le montant correspondant à la classe 33, position 14, de l’échelle des traitements. Le Conseil d’Etat fixe par règlement la liste des bénéficiaires.
 
 ## Chapitre IV Dispositions spéciales
 
@@ -628,3 +628,4 @@ n.t. : 1/1, 2, 10/2, 14/3, 14/4, 14/5, chap. II du titre III, 16, 18, 24/1; a. :
 | a. abrogation de la loi 11721 (ad 2/4, 12) | 26.02.2016 | 23.04.2016 |
 | 48. n.t. : 1/1e | 03.11.2016 | 01.03.2017 |
 | 49. n.t. : rectification selon 7C/1, B 2 05 (1/1d) | 15.04.2017 | 15.04.2017 |
+| 50. n.t. : 23B | 14.12.2017 | 01.01.2018 |
