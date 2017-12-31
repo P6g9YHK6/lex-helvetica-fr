@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [141.0](141.0%20Loi%20sur%20la%20nationalit%C3%A9%20suisse%20%28LN%29.md) | Loi du 20 juin 2014 sur la nationalité suisse (LN) | LN | 2018-01-01 | 2018-01-01 ([RO 2016 2561](https://fedlex.data.admin.ch/eli/oc/2016/404)) |
-| [141.21](141.21%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20en%20application%20de%20la%20loi%20sur%20la%20nationalit%C3%A9%20%28OE-LN%29.md) | Ordonnance du 23 novembre 2005 sur les émoluments perçus en application de la loi sur la nationalité (OE-LN) | OE-LN | 2006-01-01 | 2006-01-01 ([RO 2005 5239](https://fedlex.data.admin.ch/eli/oc/2005/724)) |
+| [141.01](141.01%20Ordonnance%20sur%20la%20nationalit%C3%A9%20suisse%20%28Ordonnance%20sur%20la%20nationalit%C3%A9%2C%20OLN%29.md) | Ordonnance du 17 juin 2016 sur la nationalité suisse (Ordonnance sur la nationalité, OLN) | OLN | 2018-01-01 | 2018-01-01 ([RO 2016 2577](https://fedlex.data.admin.ch/eli/oc/2016/405)) |
