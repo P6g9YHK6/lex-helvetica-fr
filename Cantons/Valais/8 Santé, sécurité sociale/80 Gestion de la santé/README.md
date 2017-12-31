@@ -11,7 +11,7 @@
 | [800.001](800.001%20Ordonnance%20concernant%20le%20syst%C3%A8me%20d%27%C3%A9change%20d%27information%20sanitaire%20%28Ordonnance%20Infomed%29.md) | Ordonnance concernant le système d'échange d'information sanitaire | Ordonnance "Infomed" | 2013-10-01 | 2014-09-01 |
 | [800.1](800.1%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2004-01-01 | 2018-01-01 |
 | [800.10](800.10%20Loi%20sur%20les%20%C3%A9tablissements%20et%20institutions%20sanitaires%20%28LEIS%29.md) | Loi sur les établissements et institutions sanitaires | LEIS | 2004-07-16 | 2017-01-01 |
-| [800.100](800.100%20Ordonnance%20sur%20l%27H%C3%B4pital%20du%20Valais%20%28ORSV%29.md) | Ordonnance sur l'Hôpital du Valais | ORSV | 2012-01-01 | 2015-01-01 |
+| [800.100](800.100%20Ordonnance%20sur%20l%27H%C3%B4pital%20du%20Valais%20%28ORSV%29.md) | Ordonnance sur l'Hôpital du Valais | ORSV | 2012-01-01 | 2018-01-01 ([VS 2018-021](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/410/pdf_file)) |
 | [800.101](800.101%20Ordonnance%20sur%20la%20composition%20de%20l%27H%C3%B4pital%20du%20Valais.md) | Ordonnance sur la composition de l'Hôpital du Valais |  | 2017-01-01 | 2017-01-01 |
 | [800.102](800.102%20Ordonnance%20sur%20l%27Ombudsman%20de%20la%20sant%C3%A9%20et%20des%20institutions%20sociales.md) | Ordonnance sur l'Ombudsman de la santé et des institutions sociales |  | 2018-01-01 | 2018-01-01 |
 | [800.102](800.102%20R%C3%A8glement%20sur%20le%20Conseil%20de%20sant%C3%A9%20et%20d%27%C3%A9thique%20%281996%29.md) | Règlement sur le Conseil de santé et d'éthique |  | 1996-12-01 | - |
