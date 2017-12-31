@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -13,7 +13,8 @@
 | [800.10](800.10%20Loi%20sur%20les%20%C3%A9tablissements%20et%20institutions%20sanitaires%20%28LEIS%29.md) | Loi sur les établissements et institutions sanitaires | LEIS | 2004-07-16 | 2017-01-01 |
 | [800.100](800.100%20Ordonnance%20sur%20l%27H%C3%B4pital%20du%20Valais%20%28ORSV%29.md) | Ordonnance sur l'Hôpital du Valais | ORSV | 2012-01-01 | 2015-01-01 |
 | [800.101](800.101%20Ordonnance%20sur%20la%20composition%20de%20l%27H%C3%B4pital%20du%20Valais.md) | Ordonnance sur la composition de l'Hôpital du Valais |  | 2017-01-01 | 2017-01-01 |
-| [800.102](800.102%20R%C3%A8glement%20sur%20le%20Conseil%20de%20sant%C3%A9%20et%20d%27%C3%A9thique.md) | Règlement sur le Conseil de santé et d'éthique |  | 1996-12-01 | 2017-01-01 |
+| [800.102](800.102%20Ordonnance%20sur%20l%27Ombudsman%20de%20la%20sant%C3%A9%20et%20des%20institutions%20sociales.md) | Ordonnance sur l'Ombudsman de la santé et des institutions sociales |  | 2018-01-01 | 2018-01-01 |
+| [800.102](800.102%20R%C3%A8glement%20sur%20le%20Conseil%20de%20sant%C3%A9%20et%20d%27%C3%A9thique%20%281996%29.md) | Règlement sur le Conseil de santé et d'éthique |  | 1996-12-01 | - |
 | [800.103](800.103%20R%C3%A8glement%20sur%20le%20Conseil%20de%20sant%C3%A9%20et%20d%27%C3%A9thique.md) | Règlement sur le Conseil de santé et d'éthique |  | 2017-01-01 | 2017-01-01 |
 | [800.104](800.104%20Arr%C3%AAt%C3%A9%20sur%20les%20frais%20relatifs%20%C3%A0%20l%27application%20de%20la%20loi%20sur%20la%20sant%C3%A9.md) | Arrêté sur les frais relatifs à l'application de la loi sur la santé |  | 2001-06-15 | 2017-01-01 |
 | [800.15](800.15%20Ordonnance%20sur%20les%20conditions%20salariales%2C%20sociales%E2%80%A6%20%28%C3%A9tablissements%20sanitaires%20cantonaux%29.md) | Ordonnance sur les conditions salariales, sociales et de prévoyance professionnelle du personnel des institutions psychiatriques du Valais romand et du Centre valaisan de pneumologie (établissements sanitaires cantonaux) | établissements sanitaires cantonaux | 2007-02-01 | 2007-02-01 |
