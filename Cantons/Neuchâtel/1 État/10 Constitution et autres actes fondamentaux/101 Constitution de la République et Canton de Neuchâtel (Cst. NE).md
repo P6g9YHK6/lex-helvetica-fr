@@ -4,7 +4,7 @@ nr: "101"
 title: "Constitution de la République et Canton de Neuchâtel"
 short: "Cst. NE"
 link: "https://www.lexfind.ch/fe/de/tol/9978"
-version_date: "2016-03-01"
+version_date: "2018-01-01"
 type: "Constitution"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -26,11 +26,9 @@ se donne la Constitution qui suit:
 
 ### Dispositions générales
 
-#### 1er mars 2016
-
 #### La République et Canton de Neuchâtel
 
-##### Art. 1 <a id="art-1"></a>
+##### Art. 1[^art_1-1] <a id="art-1"></a>
 
 <sup>1</sup> Le canton de Neuchâtel est une république démocratique, laïque, sociale et garante des droits fondamentaux.
 
@@ -38,7 +36,9 @@ se donne la Constitution qui suit:
 
 <sup>3</sup> Le canton de Neuchâtel est l'un des Etats de la Confédération suisse. Il comprend le territoire qui lui est garanti par la Constitution fédérale.
 
-<sup>4</sup> Le canton est divisé en communes, elles-mêmes réunies en districts.
+<sup>4</sup> Le canton est divisé en communes.
+
+[^art_1-1]: Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017, promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
 #### Capitale du canton
 
@@ -86,7 +86,7 @@ La langue officielle du canton est le français.
 
 <sup>2</sup> Lorsqu’ils accomplissent leurs tâches et en cas de conflit d’intérêts, l'Etat et les communes privilégient les intérêts des générations futures. Ils prêtent une attention particulière aux exigences du développement durable et au maintien de la biodiversité.
 
-[^art_5-1]: Teneur selon D du 5 novembre 2013 (art 2: contre-projet à l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!"); contre-projet accepté en votation populaire du 18 mai 2014, promulgué le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 2014 
+[^art_5-1]: Teneur selon D du 5 novembre 2013 (art 2: contre-projet à l'initiative constitutionnelle populaire cantonale "Avenir des crêtes: au peuple de décider!"); contre-projet accepté en votation populaire du 18 mai 2014, promulgué le 2 juillet 2014 (FO 2014 N° 27) avec effet au 1er juillet 
 
 #### Energie éolienne
 
@@ -117,6 +117,16 @@ La langue officielle du canton est le français.
 <sup>1</sup> L'Etat et les communes répondent des dommages que leurs agents, dans l’exercice de leurs fonctions, causent sans droit à des tiers.
 
 <sup>2</sup> La loi fixe les conditions auxquelles l’Etat et les communes répondent des dommages que leurs agents causent de manière licite.
+
+#### Surveillance de la gestion et des finances
+
+##### Art. 6a[^art_6a-1] <a id="art-6a"></a>
+
+<sup>1</sup> Un organe indépendant est chargé de surveiller la gestion des autorités et de l’administration ainsi que la tenue des finances.
+
+<sup>2</sup> La loi définit sa forme, ses compétences et son fonctionnement. Elle peut étendre les compétences de cet organe au contrôle d’autres entités créées par l’Etat ou avec lesquelles celui-ci collabore ainsi qu’aux communes.
+
+[^art_6a-1]: Introduit par le contre-projet du D accepté en votation populaire du 15 mai 2022; promulgué le 14 septembre 2022 (FO 2022 N° 37) avec effet au 1er octobre 2022 
 
 ## Titre II Droits fondamentaux, buts et mandats sociaux 
 
@@ -164,7 +174,7 @@ La langue officielle du canton est le français.
 
 <sup>3</sup> Les autorités ne peuvent traiter des données personnelles que s'il existe une base légale et pour autant que ces données soient nécessaires à l'accomplissement de leurs tâches. Elles s'assurent que ces données sont protégées contre un emploi abusif.
 
-#### Droit au mariage, autres formes de
+#### Droit au mariage, autres formes de vie en commun
 
 ##### Art. 12 <a id="art-12"></a>
 
@@ -249,6 +259,8 @@ La liberté de l'enseignement et la liberté de la recherche scientifique sont g
 ##### Art. 23 <a id="art-23"></a>
 
 La liberté de l'expression artistique est garantie.
+
+#### Liberté de la langue
 
 ##### Art. 24 <a id="art-24"></a>
 
@@ -397,7 +409,7 @@ L'Etat et les communes prennent des mesures en vue de compenser les inégalités
 
 Les électrices et les électeurs élisent les membres du Grand Conseil et les membres du Conseil d’Etat.
 
-#### Election de la députation au Conseil des Etats suisse
+#### Election de la députation au
 
 ##### Art. 39[^art_39-1] <a id="art-39"></a>
 
@@ -447,11 +459,11 @@ Cent électrices ou électeurs peuvent adresser une motion au Grand Conseil. Le 
 - d) les avis que le Grand Conseil donne à l’autorité fédérale au sujet de l’implantation d’une installation atomique;
 - e) les décrets d’approbation des traités internationaux ou intercantonaux dont le contenu équivaut à l'un des actes mentionnés aux lettres a et b du présent alinéa;
 - f) les décrets d’approbation des concordats conclus avec les Eglises et les autres communautés religieuses reconnues;
-- g) d’autres actes du Grand Conseil, si trente-cinq de ses membres en décident ainsi.
+- g) d'autres actes du Grand Conseil, si trente de ses membres en décident ainsi.
 
 <sup>4</sup> Sont toutefois exclus du référendum le budget, les comptes, les élections, l’amnistie, la grâce, les décisions de nature juridictionnelle et les décisions de procédure.
 
-[^art_42-1]: Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) 
+[^art_42-1]: Modifié par D accepté en votation populaire le 17 juin 2007, promulgué le 15 août 2007 (FO 2007 N° 60) et par D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017, promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois dès l’ouverture de la législature 2021-2025 
 
 #### Clause d’urgence
 
@@ -551,15 +563,15 @@ Les autorités cantonales sont tenues de donner au public des informations suffi
 
 ##### Nombre de membres et mode d’élection
 
-###### Art. 52 <a id="art-52"></a>
+###### Art. 52[^art_52-1] <a id="art-52"></a>
 
-<sup>1</sup> Le pouvoir législatif est attribué à un Grand Conseil de 115 membres.
+<sup>1</sup> Le pouvoir législatif est attribué à un Grand Conseil de cent membres.
 
-<sup>2</sup> Le Grand Conseil est élu par le peuple selon le système de la représentation proportionnelle. La loi définit les circonscriptions électorales. Elle assure une représentation équitable des différentes parties du territoire du canton.
+<sup>2</sup> Le Grand Conseil est élu par le peuple selon le système de la représentation proportionnelle. La circonscription électorale est le canton. La loi assure une représentation équitable des différentes régions du canton.
 
 <sup>3</sup> La loi peut organiser une suppléance en vue du remplacement des membres empêchés.
 
-##### Durée de la législature
+[^art_52-1]: Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017, promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
 ###### Art. 53 <a id="art-53"></a>
 
@@ -646,11 +658,13 @@ Le Grand Conseil élit les magistrats de l’ordre judiciaire, sauf les exceptio
 
 ##### Sessions
 
-###### Art. 62 <a id="art-62"></a>
+###### Art. 62[^art_62-1] <a id="art-62"></a>
 
 <sup>1</sup> Le Grand Conseil se réunit de plein droit quatre fois par an. La loi peut prévoir d’autres sessions.
 
-<sup>2</sup> Le Grand Conseil se réunit également à la demande de trente-cinq de ses membres ou à l’invitation du Conseil d’Etat.
+<sup>2</sup> Le Grand Conseil se réunit également à la demande de trente de ses membres ou à l’invitation du Conseil d’Etat.
+
+[^art_62-1]: Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017, promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois dès l’ouverture de la législature 2021-2025 
 
 ##### Organes
 
@@ -814,13 +828,13 @@ La chancellerie d’Etat assiste le Conseil d’Etat dans l’exercice de ses co
 
 <sup>2</sup> Le Grand Conseil prend connaissance du programme et du plan. Il en fait l’objet d’un débat.
 
-##### Motion et recommandation
-
-###### Art. 81 <a id="art-81"></a>
+###### Art. 81[^art_81-1] <a id="art-81"></a>
 
 <sup>1</sup> Par la motion, le Grand Conseil peut enjoindre au Conseil d’Etat de lui adresser un rapport ou un projet.
 
-<sup>2</sup> Par la recommandation, le Grand Conseil peut inviter le Conseil d'Etat à prendre une mesure qui relève de la compétence législative de celui-ci. La proposition de recommandation doit être signée par vingt membres du Grand Conseil.
+<sup>2</sup> Par la recommandation, le Grand Conseil peut inviter le Conseil d'Etat à prendre une mesure qui relève de la compétence législative de celui-ci. La proposition de recommandation doit être signée par dix-sept membres du Grand Conseil.
+
+[^art_81-1]: Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017, promulgué le 11 novembre 2017 (FO 2017 N° 46) s’applique pour la première fois dès l’ouverture de la législature 2021-2025 
 
 ##### Participation du Conseil d’Etat aux séances du Grand Conseil et de ses organes
 
@@ -866,33 +880,28 @@ Les audiences des tribunaux sont publiques. Les jugements doivent être motivés
 
 ###### Art. 86 <a id="art-86"></a>
 
-Les tribunaux appliquent le droit fédéral et le droit cantonal. Ils n’appliquent pas les dispositions législatives ou réglementaires qui sont contraires à un droit supérieur. Sont réservées les règles du droit fédéral relatives à l’application des lois fédérales.
+Les tribunaux appliquent le droit fédéral et le droit cantonal. Ils n’appliquent pas les dispositions législatives ou réglementaires qui sont contraires à un droit supérieur. Sont réservées les règles du droit fédéral relatives à l’application des lois fédérales. TITRE V[^art_86-1]
 
-## Titre V
+[^art_86-1]: Teneur selon D du 27 mars 2017; accepté en votation populaire le 24 septembre 2017, promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
-### Districts et communes
+#### Communes
 
-### Chapitre premier
+CHAPITRE PREMIER[^communes-1]
 
-#### Districts
+[^communes-1]: Abrogé par D du 27 mars 2017; accepté en votation populaire du 24 septembre 2017; promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
-##### Fonctions
+##### Art. 87[^art_87-1] <a id="art-87"></a>
 
-###### Art. 87 <a id="art-87"></a>
-
-<sup>1</sup> Les districts sont des divisions territoriales du canton.
-
-<sup>2</sup> La loi en détermine le rôle.
+[^art_87-1]: Abrogé par D du 27 mars 2017; accepté en votation populaire du 24 septembre 2017; promulgué le 11 novembre 2017 (FO 2017 N° 46), s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
 ##### Nombre et territoire
 
-###### Art. 88 <a id="art-88"></a>
+###### Art. 88[^art_88-1] <a id="art-88"></a>
 
-La loi fixe le nombre des districts et les énumère. Elle en définit le territoire en désignant les communes qui les composent.
+CHAPITRE 2[^art_88-2]
 
-### Chapitre 2
-
-#### Communes
+[^art_88-1]: Abrogé par D du 27 mars 2017; accepté en votation populaire du 24 septembre 2017; promulgué le 11 novembre 2017 (FO 2017 N° 46) avec effet au 1er janvier 2018 
+[^art_88-2]: L’intitulé du chapitre par D du 27 mars 2017; accepté en votation populaire du 24 septembre 2017; promulgué le 11 novembre 2017 (FO 2017 N° 46) avec effet au 1er janvier 2018 
 
 ##### Tâches
 
@@ -932,8 +941,6 @@ La loi fixe le nombre des districts et les énumère. Elle en définit le territ
 
 <sup>3</sup> Dans son fonctionnement, la collaboration intercommunale doit ménager les procédures démocratiques.
 
-##### Pouvoir fiscal et péréquation financière intercommunale
-
 ###### Art. 93 <a id="art-93"></a>
 
 <sup>1</sup> Le pouvoir fiscal des communes est déterminé par la loi.
@@ -958,7 +965,7 @@ L’autonomie des communes est garantie dans les limites de la législation cant
 
 <sup>4</sup> Pour le Conseil communal, la commune décide s’il est élu par le peuple ou par le Conseil général et fixe le système électoral.
 
-<sup>5</sup> La loi détermine le corps électoral communal et règle la procédure électorale, de même que ce qui a trait à l’initiative et au référendum populaires.
+<sup>5</sup> La loi détermine le corps électoral communal et règle la procédure électorale, de même que ce qui a trait à l’initiative, au référendum et à la motion populaires.
 
 <sup>6</sup> La loi peut prévoir la destitution des membres du Conseil communal. Elle en règle la procédure et les conditions.
 
@@ -1091,7 +1098,9 @@ Sont abrogés:
 
 <sup>1</sup> La présente Constitution est soumise au vote du peuple.
 
-<sup>2</sup> Le Grand Conseil fixe la date de son entrée en vigueur. Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les 23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre 2001.
+<sup>2</sup> Le Grand Conseil fixe la date de son entrée en vigueur.
+
+Constitution adoptée par le Grand Conseil le 25 avril 2000 et par le peuple les 23 et 24 septembre 2000; garantie fédérale accordée les 17 et 20 septembre 2001.
 
 Selon décret du Grand Conseil, du 19 juin 2001 (FO 2001 No 47), l'entrée en vigueur est fixée au 1<sup>er</sup> janvier 2002.
 
@@ -1113,6 +1122,12 @@ L'élection de la députation du canton au Conseil des Etats suisse selon le sys
 
 [^dispositions_transitoires_à_la_modificat-1]: Introduit par D accepté en votation populaire du 28 février 2016; promulgué le 25 avril 2016 (FO 2016 N° 29) avec effet au rétroactif au 1er mars 2016 
 
+### Disposition transitoire à la modification du 27 mars 2017[^disposition_transitoire_à_la_modificatio-2]
+
+Les modifications du 27 mars 2017 s'appliquent pour la première fois à l'élection générale du Grand Conseil de 2021.
+
+[^disposition_transitoire_à_la_modificatio-2]: Introduit par D accepté en votation populaire du 24 septembre 2017; promulgué le 11 novembre 2017 (FO 2017 N° 46) avec effet au 1er janvier 2018 
+
 ### TABLE DES MATIERES
 
 ### CONSTITUTION DE LA REPUBLIQUE ET CANTON DE NEUCHATEL
@@ -1120,6 +1135,8 @@ L'élection de la députation du canton au Conseil des Etats suisse selon le sys
 TITRE Articles
 
 ### PREMIER Dispositions générales
+
+La République et Canton de Neuchâtel  ......................... 1 Capitale du canton  ......................................................... 2 Armoiries du canton  ....................................................... 3 Langue officielle  ............................................................. 4 Tâches de l'Etat et des communes  ................................ 5 Energie éolienne  ............................................................ 5a Transports  ..................................................................... 5b Responsabilité des collectivités publiques  ..................... 6 Surveillance de la gestion et des finances  ..................... 6a
 
 ## Titre II Droits fondamentaux, buts et mandats sociaux
 
@@ -1149,11 +1166,11 @@ TITRE Articles
 
 ### Chapitre 5 Les autorités judiciaires
 
-## Titre V Districts et communes
+## Titre V Communes
 
-CHAPITRE 1 Districts
+CHAPITRE 1 Abrogé
 
-CHAPITRE 2 Communes
+### Chapitre 2 Titre abrogé
 
 ## Titre VI Etat, Eglises reconnues et autres communautés
 
