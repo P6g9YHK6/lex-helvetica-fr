@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [910.1](910.1%20Loi%20sur%20l%27agriculture%20et%20le%20d%C3%A9veloppement%20rural%20%28Loi%20sur%20l%27agriculture%2C%20LcAgr%29.md) | Loi sur l'agriculture et le développement rural | Loi sur l'agriculture, LcAgr | 1996-01-01 | 2017-11-01 |
 | [910.100](910.100%20Ordonnance%20sur%20l%27agriculture%20et%20le%20d%C3%A9veloppement%20rural%20%28OcAgr%29.md) | Ordonnance sur l'agriculture et le développement rural | OcAgr | 1999-01-01 | 2017-01-01 |
-| [910.103](910.103%20R%C3%A8glement%20fixant%20le%20tarif%20des%20prestations%20cantonales%20en%20mati%C3%A8re%20agricole%20%28RTPMA%29.md) | Règlement fixant le tarif des prestations cantonales en matière agricole | RTPMA | 2017-02-01 | 2017-02-01 |
+| [910.103](910.103%20R%C3%A8glement%20fixant%20le%20tarif%20des%20prestations%20cantonales%20en%20mati%C3%A8re%20agricole%20%28RTPMA%29.md) | Règlement fixant le tarif des prestations cantonales en matière agricole | RTPMA | 2017-02-01 | 2018-01-01 |
 | [910.105](910.105%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20de%20la%20Commission%20cantonale%20de%20recours%20en%20mati%C3%A8re%E2%80%A6.md) | Arrêté fixant les indemnités dues aux membres de la Commission cantonale de recours en matière agricole et de remaniements parcellaires |  | 2008-01-01 | 2013-06-01 |
 | [916.120](916.120%20D%C3%A9cret%20sur%20le%20blocage-financement%20des%20vins%20du%20Valais.md) | Décret sur le blocage-financement des vins du Valais |  | 2013-10-11 | 2013-10-11 |
 | [916.142](916.142%20Ordonnance%20sur%20la%20vigne%20et%20le%20vin%20%28OVV%29.md) | Ordonnance sur la vigne et le vin | OVV | 2004-05-01 | 2017-08-01 |
