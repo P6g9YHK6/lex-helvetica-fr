@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 240](https://img.shields.io/badge/Actes-240-A3261F)
+![Actes: 239](https://img.shields.io/badge/Actes-239-A3261F)
 
 ## Actes
 
@@ -25,7 +25,6 @@
 | [412.101.220.13](412.101.220.13%20Ordonnance%20de%20l%27OFFT%20d%27abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%20d%27apprentissage%E2%80%A6.md) | Ordonnance de l'OFFT du 30 mars 2005 d'abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de modéliste en chaussures et du programme d'enseignement professionnel correspondant |  | 2007-01-01 | 2007-01-01 ([RO 2005 2253](https://fedlex.data.admin.ch/eli/oc/2005/383)) |
 | [412.101.220.14](412.101.220.14%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20socio-%C3%A9ducative-assistant%E2%80%A6%20%282005%29.md) | Ordonnance du SEFRI du 16 juin 2005 sur la formation professionnelle initiale d'assistante socio-éducative/assistant socio-éducatif |  | 2005-07-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.15](412.101.220.15%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27assistante%20en%20podologie-assistant%E2%80%A6%20%28CFC%29%20%282012%29.md) | Ordonnance du SEFRI du 26 septembre 2012 sur la formation professionnelle initiale d'assistante en podologie/assistant en podologie avec certificat fédéral de capacité (CFC) |  | 2013-01-01 | 2013-01-01 ([RO 2012 6475](https://fedlex.data.admin.ch/eli/oc/2012/774)) |
-| [412.101.220.16](412.101.220.16%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%282005%29.md) | Ordonnance du SEFRI du 31 mars 2005 sur la formation professionnelle initiale de carrossière-tôlière/carrossier-tôlier |  | 2006-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.17](412.101.220.17%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%282005%29.md) | Ordonnance du SEFRI du 31 mars 2005 sur la formation professionnelle initiale de carrossière-peintre/carrossier-peintre |  | 2006-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.101.220.18](412.101.220.18%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20vernisseuse%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 10 septembre 2015 sur la formation professionnelle initiale de vernisseuse industrielle/vernisseur industriel avec certificat fédéral de capacité (CFC) |  | 2016-01-01 | 2016-01-01 ([RO 2015 4745](https://fedlex.data.admin.ch/eli/oc/2015/778)) |
 | [412.101.220.19](412.101.220.19%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-menuisi%C3%A8re-aide-menuisier%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> décembre 2005 sur la formation professionnelle initiale d'aide-menuisière/aide-menuisier avec attestation fédérale de formation professionnelle (AFP) |  | 2006-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
