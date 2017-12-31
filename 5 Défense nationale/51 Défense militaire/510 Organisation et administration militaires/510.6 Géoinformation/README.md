@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -18,4 +18,3 @@
 | [510.625](510.625%20Ordonnance%20sur%20les%20noms%20g%C3%A9ographiques%20%28ONG%C3%A9o%29.md) | Ordonnance du 21 mai 2008 sur les noms géographiques (ONGéo) | ONGéo | 2008-07-01 | 2017-07-01 ([RO 2017 3459](https://fedlex.data.admin.ch/eli/oc/2017/376)) |
 | [510.626](510.626%20Ordonnance%20sur%20la%20mensuration%20nationale%20%28OMN%29.md) | Ordonnance du 21 mai 2008 sur la mensuration nationale (OMN) | OMN | 2008-07-01 | 2008-07-01 ([RO 2008 2871](https://fedlex.data.admin.ch/eli/oc/2008/394)) |
 | [510.626.1](510.626.1%20Ordonnance%20du%20DDPS%20sur%20la%20mensuration%20nationale%20%28OMN-DDPS%29.md) | Ordonnance du DDPS du 5 juin 2008 sur la mensuration nationale (OMN-DDPS) | OMN-DDPS | 2008-07-01 | 2017-08-01 ([RO 2017 3685](https://fedlex.data.admin.ch/eli/oc/2017/419)) |
-| [510.661](510.661%20Ordonnance%20concernant%20la%20proc%C3%A9dure%20de%20s%C3%A9curit%C3%A9%20relative%20aux%20entreprises%20dans%20le%20cadre%20des%20programmes%E2%80%A6.md) | Ordonnance du 6 juin 2014 concernant la procédure de sécurité relative aux entreprises dans le cadre des programmes européens de navigation par satellite Galileo et EGNOS |  | 2014-07-01 | 2014-07-01 ([RO 2014 1457](https://fedlex.data.admin.ch/eli/oc/2014/310)) |
