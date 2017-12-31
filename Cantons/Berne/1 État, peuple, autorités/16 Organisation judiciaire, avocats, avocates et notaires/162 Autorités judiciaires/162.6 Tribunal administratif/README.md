@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [162.621](162.621%20R%C3%A8glement%20d%E2%80%99organisation%20du%20Tribunal%20administratif%20%28ROr%20TA%29.md) | Règlement d’organisation du Tribunal administratif | ROr TA | 2004-11-01 | 2014-01-01 |
+| [162.621](162.621%20R%C3%A8glement%20d%E2%80%99organisation%20du%20Tribunal%20administratif%20%28ROr%20TA%29.md) | Règlement d’organisation du Tribunal administratif | ROr TA | 2004-11-01 | 2018-01-01 ([BE 17-013](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2993/pdf_file)) |
 | [162.621.1](162.621.1%20R%C3%A8glement%20concernant%20l%27organisation%20des%20comp%C3%A9tences%20juridictionnelles%20de%20la%20Cour%E2%80%A6%20%28ROr%20SVA%29.md) | Règlement concernant l'organisation des compétences juridictionnelles de la Cour des assurances sociales du Tribunal administratif du canton de Berne | ROr SVA | 2011-01-01 | 2011-01-01 ([BE 19-022](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3375/pdf_file)) |
 | [162.621.3](162.621.3%20R%C3%A8glement%20concernant%20l%27organisation%20des%20comp%C3%A9tences%20juridictionnelles%20de%20la%20Cour%E2%80%A6%20%28ROr%20CALF%29.md) | Règlement concernant l'organisation des compétences juridictionnelles de la Cour des affaires de langue française du Tribunal administratif du canton de Berne | ROr CALF | 2011-01-01 | 2011-01-01 ([BE 19-020](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3371/pdf_file)) |
 | [162.622](162.622%20R%C3%A8glement%20de%20surveillance%20du%20Tribunal%20administratif%20%28RSurv%20TA%29.md) | Règlement de surveillance du Tribunal administratif | RSurv TA | 2011-01-01 | 2011-01-01 |
