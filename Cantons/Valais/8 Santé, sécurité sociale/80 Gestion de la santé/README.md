@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -28,3 +28,4 @@
 | [805.1](805.1%20Loi%20sur%20les%20soins%20de%20longue%20dur%C3%A9e%20%28LSLD%29.md) | Loi sur les soins de longue durée | LSLD | 2010-09-01 | 2015-01-01 |
 | [805.10](805.10%20Ordonnance%20sur%20la%20planification%20et%20le%20financement%20des%20soins%20de%20longue%20dur%C3%A9e%20%28OSLD%29.md) | Ordonnance sur la planification et le financement des soins de longue durée | OSLD | 2011-01-01 | 2015-01-01 |
 | [805.100](805.100%20Arr%C3%AAt%C3%A9%20fixant%20les%20co%C3%BBts%20facturables%20et%20les%20contributions%20r%C3%A9siduelles%20des%20pouvoirs%20publics%20pour%E2%80%A6.md) | Arrêté fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les établissements médico-sociaux, les lits d'attente hospitaliers, les structures des soins de jour, les infirmières et infirmiers indépendants et les organisations de soins à domicile |  | 2012-01-01 | 2018-01-01 |
+| [805.110](805.110%20Arr%C3%AAt%C3%A9%20fixant%20les%20co%C3%BBts%20facturables%20et%20les%20contributions%20r%C3%A9siduelles%20des%20pouvoirs%20publics%20pour%E2%80%A6.md) | Arrêté fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les établissements médico-sociaux, les lits d’attente hospitaliers et les hospices de soins palliatifs |  | 2018-01-01 | 2018-01-01 |
