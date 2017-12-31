@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [0.653.244.5](0.653.244.5%20%C3%89change%20de%20lettres%20avec%20l%27Islande%20concernant%20l%27application%20anticip%C3%A9e%20de%20la%20Convention%E2%80%A6%20%282016%29.md) | Échange de lettres du 26/28 octobre 2016 entre la Suisse et l'Islande concernant l'application anticipée de la Convention sur l'assistance administrative |  | 2017-01-01 | 2017-01-01 ([RO 2016 5093](https://fedlex.data.admin.ch/eli/oc/2016/807)) |
 | [0.653.246.3](0.653.246.3%20%C3%89change%20de%20lettres%20avec%20le%20Japon%20concernant%20l%27application%20anticip%C3%A9e%20de%20la%20Convention%E2%80%A6%20%282016%29.md) | Échange de lettres du 8 décembre 2016 entre la Suisse et le Japon concernant l'application anticipée de la Convention sur l'assistance administrative application anticipée |  | 2017-01-01 | 2017-01-01 ([RO 2016 5289](https://fedlex.data.admin.ch/eli/oc/2016/834)) |
 | [0.653.259.8](0.653.259.8%20%C3%89change%20de%20lettres%20avec%20la%20Norv%C3%A8ge%20concernant%20l%27application%20anticip%C3%A9e%20de%20la%20Convention%E2%80%A6%20%282016%29.md) | Échange de lettres du 26 octobre/13 décembre 2016 entre la Suisse et la Norvège concernant l'application anticipée de la Convention sur l'assistance administrative |  | 2017-01-01 | 2017-01-01 ([RO 2016 5291](https://fedlex.data.admin.ch/eli/oc/2016/835)) |
+| [0.653.268.9](0.653.268.9%20Accord%20avec%20la%20R%C3%A9publique%20de%20Singapour%20concernant%20l%27%C3%A9change%E2%80%A6%20%28avec%20proc%C3%A8s-verbal%20agr%C3%A9%C3%A9%20et%20annexes%29.md) | Accord du 17 juillet 2017 entre la Confédération suisse et la République de Singapour concernant l'échange automatique de renseignements relatifs aux comptes financiers en vue d'améliorer le respect des obligations fiscales internationales (avec procès-verbal agréé et annexes) |  | 2018-01-01 | 2018-01-01 ([RO 2017 7229](https://fedlex.data.admin.ch/eli/oc/2017/783)) |
