@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [700](700%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28Loi%20sur%20l%27am%C3%A9nagement%20du%20territoire%2C%20LAT%29.md) | Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT) | LAT | 1980-01-01 | 2016-01-01 ([RO 2015 5657](https://fedlex.data.admin.ch/eli/oc/2015/886)) |
+| [700](700%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28Loi%20sur%20l%27am%C3%A9nagement%20du%20territoire%2C%20LAT%29.md) | Loi fédérale du 22 juin 1979 sur l'aménagement du territoire (Loi sur l'aménagement du territoire, LAT) | LAT | 1980-01-01 | 2018-01-01 ([RO 2017 6521](https://fedlex.data.admin.ch/eli/oc/2017/718)) |
 | [700.1](700.1%20Ordonnance%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28OAT%29.md) | Ordonnance du 28 juin 2000 sur l'aménagement du territoire (OAT) | OAT | 2000-09-01 | 2016-01-01 ([RO 2015 5669](https://fedlex.data.admin.ch/eli/oc/2015/887)) |
 | [701](701%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%2C%20les%20cantons%2C%20les%20villes%20et%20les%20communes%20sur%20la%20Conf%C3%A9rence%E2%80%A6%20%28CT%29.md) | Convention du 21 décembre 2016 entre la Confédération, les cantons, les villes et les communes sur la Conférence tripartite (CT) |  | 2016-12-21 | 2016-12-21 ([RO 2017 91](https://fedlex.data.admin.ch/eli/oc/2017/26)) |
 | [702](702%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20r%C3%A9sidences%20secondaires%20%28LRS%29.md) | Loi fédérale du 20 mars 2015 sur les résidences secondaires (LRS) | LRS | 2016-01-01 | 2016-01-01 ([RO 2015 5657](https://fedlex.data.admin.ch/eli/oc/2015/886)) |
