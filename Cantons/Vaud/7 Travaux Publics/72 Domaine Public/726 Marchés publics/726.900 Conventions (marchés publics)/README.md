@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [726.91_1994](726.91_1994%20ACCORD%20INTERCANTONAL%20sur%20les%20march%C3%A9s%20publics%20%28A-IMP%29.md) | ACCORD INTERCANTONAL sur les marchés publics | A-IMP | 2004-09-01 | 2012-01-01 |
+| [726.91_1994](726.91_1994%20ACCORD%20INTERCANTONAL%20sur%20les%20march%C3%A9s%20publics%20%28A-IMP%29.md) | ACCORD INTERCANTONAL sur les marchés publics | A-IMP | 2004-09-01 | 2018-01-01 |
