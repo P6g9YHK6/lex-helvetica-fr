@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 225](https://img.shields.io/badge/Actes-225-A3261F)
+![Actes: 226](https://img.shields.io/badge/Actes-226-A3261F)
 
 ## Actes
 
@@ -232,4 +232,5 @@
 | [412.106.12](412.106.12%20R%C3%A8glement%20du%20conseil%20de%20l%E2%80%99IFFP%20concernant%20les%20offres%20de%20formation%E2%80%A6%20%28R%C3%A8glement%20des%20%C3%A9tudes%20%C3%A0%20l%E2%80%99IFFP%29.md) | Règlement du conseil de l’IFFP concernant les offres de formation et les diplômes à l’Institut fédéral des hautes études en formation professionnelle (Règlement des études à l’IFFP) |  | 2010-08-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [412.106.141](412.106.141%20Ordonnance%20du%20conseil%20de%20l%27IFFP%20sur%20le%20personnel%20de%20l%27Institut%E2%80%A6%20%28Ordonnance%20sur%20le%20personnel%20de%20l%27IFFP%29.md) | Ordonnance du conseil de l'IFFP du 10 novembre 2015 sur le personnel de l'Institut fédéral des hautes études en formation professionnelle (Ordonnance sur le personnel de l'IFFP) |  | 2016-03-01 | 2016-03-01 ([RO 2016 587](https://fedlex.data.admin.ch/eli/oc/2016/109)) |
 | [412.106.16](412.106.16%20Ordonnance%20du%20conseil%20de%20l%E2%80%99IFFP%20sur%20les%20%C3%A9moluments%E2%80%A6%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20de%20l%E2%80%99IFFP%29.md) | Ordonnance du conseil de l’IFFP sur les émoluments de l’Institut fédéral des hautes études en formation professionnelle (Ordonnance sur les émoluments de l’IFFP) |  | 2011-08-01 | 2017-08-01 ([RO 2017 3639](https://fedlex.data.admin.ch/eli/oc/2017/409)) |
+| [412.108.1](412.108.1%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%27information%20dans%20le%20domaine%20de%20la%20formation%20professionnelle%E2%80%A6%20%28OSFPrHE%29.md) | Ordonnance du 15 septembre 2017 sur les systèmes d'information dans le domaine de la formation professionnelle et des hautes écoles (OSFPrHE) | OSFPrHE | 2018-01-01 | 2018-01-01 ([RO 2017 5215](https://fedlex.data.admin.ch/eli/oc/2017/574)) |
 | [412.109.3](412.109.3%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20dans%20le%20domaine%20du%20Secr%C3%A9tariat%20d%27%C3%89tat%20%C3%A0%20la%20formation%E2%80%A6.md) | Ordonnance du 16 juin 2006 sur les émoluments perçus dans le domaine du Secrétariat d'État à la formation, à la recherche et à l'innovation (Ordonnance sur les émoluments du SEFRI, OEmol-SEFRI) | OEmol-SEFRI | 2006-08-01 | 2017-01-01 |
