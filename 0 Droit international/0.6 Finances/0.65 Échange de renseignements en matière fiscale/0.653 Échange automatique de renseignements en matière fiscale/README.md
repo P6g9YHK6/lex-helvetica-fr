@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.653.215.8](0.653.215.8%20%C3%89change%20de%20lettres%20avec%20l%27Australie%20concernant%20l%27application%20anticip%C3%A9e%20de%20la%20Convention%E2%80%A6%20%282016%29.md) | Échange de lettres du 8/14 décembre 2016 entre la Suisse et l'Australie concernant l'application anticipée de la Convention sur l'assistance administrative |  | 2017-01-01 | 2017-01-01 ([RO 2016 5279](https://fedlex.data.admin.ch/eli/oc/2016/831)) |
 | [0.653.223.2](0.653.223.2%20%C3%89change%20de%20lettres%20avec%20le%20Canada%20concernant%20l%27application%20anticip%C3%A9e%20de%20la%20Convention%E2%80%A6%20%282016%29.md) | Échange de lettres du 9/22 décembre 2016 entre la Suisse et le Canada concernant l'application anticipée de la Convention sur l'assistance administrative |  | 2017-01-01 | 2017-10-17 ([RO 2017 5241](https://fedlex.data.admin.ch/eli/oc/2017/581)) |
 | [0.653.228.1](0.653.228.1%20%C3%89change%20de%20lettres%20avec%20la%20R%C3%A9publique%20de%20Cor%C3%A9e%20concernant%20l%27application%20anticip%C3%A9e%E2%80%A6%20%282016%29.md) | Échange de lettres du 26 octobre/16 novembre 2016  entre la Suisse et la République de Corée concernant l'application anticipée de la Convention sur l'assistance administrative |  | 2017-01-01 | 2017-01-01 ([RO 2016 5283](https://fedlex.data.admin.ch/eli/oc/2016/832)) |
+| [0.653.228.5](0.653.228.5%20%C3%89change%20de%20lettres%20avec%20le%20Costa%20Rica%20concernant%20l%27application%20de%20la%20Convention%20sur%20l%27assistance%E2%80%A6%20%282017%29.md) | Échange de lettres des 1/6 décembre 2017 entre la Suisse et le Costa Rica concernant l'application de la Convention sur l'assistance administrative sur des périodes imposables antérieures |  | 2018-01-01 | 2018-01-01 ([RO 2018 243](https://fedlex.data.admin.ch/eli/oc/2018/37)) |
 | [0.653.236.731](0.653.236.731%20%C3%89change%20de%20lettres%20avec%20Guernesey%20concernant%20l%27application%20anticip%C3%A9e%20de%20la%20Convention%E2%80%A6%20%282016%29.md) | Échange de lettres du 26 octobre/10 novembre 2016  entre la Suisse et Guernesey concernant l'application anticipée de la Convention sur l'assistance administrative |  | 2017-01-01 | 2017-01-01 ([RO 2016 4759](https://fedlex.data.admin.ch/eli/oc/2016/760)) |
 | [0.653.236.736](0.653.236.736%20%C3%89change%20de%20lettres%20avec%20l%27%C3%8Ele%20de%20Man%20concernant%20l%27application%20anticip%C3%A9e%20de%20la%20Convention%E2%80%A6%20%282016%29.md) | Échange de lettres du 26 octobre/5 décembre 2016 entre la Suisse et l'Île de Man concernant l'application anticipée de la Convention sur l'assistance administrative |  | 2017-01-01 | 2017-01-01 ([RO 2016 5287](https://fedlex.data.admin.ch/eli/oc/2016/833)) |
 | [0.653.236.752](0.653.236.752%20%C3%89change%20de%20lettres%20avec%20Jersey%20concernant%20l%27application%20anticip%C3%A9e%20de%20la%20Convention%E2%80%A6%20%282016%29.md) | Échange de lettres du 26 octobre/10 novembre 2016 entre la Suisse et Jersey concernant l'application anticipée de la Convention sur l'assistance administrative |  | 2017-01-01 | 2017-01-01 ([RO 2016 4761](https://fedlex.data.admin.ch/eli/oc/2016/761)) |
