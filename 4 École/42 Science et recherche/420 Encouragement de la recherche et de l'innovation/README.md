@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -11,7 +11,6 @@
 | [420.1](420.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27encouragement%20de%20la%20recherche%20et%20de%20l%27innovation%20%28LERI%29.md) | Loi fédérale du 14 décembre 2012 sur l'encouragement de la recherche et de l'innovation (LERI) | LERI | 2014-01-01 | 2018-01-01 ([RO 2017 131](https://fedlex.data.admin.ch/eli/oc/2017/39)) |
 | [420.11](420.11%20Ordonnance%20relative%20%C3%A0%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27encouragement%20de%20la%20recherche%20et%20de%20l%27innovation%E2%80%A6.md) | Ordonnance du 29 novembre 2013 relative à la loi fédérale sur l'encouragement de la recherche et de l'innovation (Ordonnance sur l'encouragement de la recherche et de l'innovation, O-LERI) | O-LERI | 2014-01-01 | 2018-01-01 ([RO 2017 6607](https://fedlex.data.admin.ch/eli/oc/2017/733)) |
 | [420.111](420.111%20Ordonnance%20du%20DEFR%20relative%20%C3%A0%20l%27ordonnance%20sur%20l%27encouragement%20de%20la%20recherche%E2%80%A6%20%28O-LERI-DEFR%29.md) | Ordonnance du DEFR du 9 décembre 2013 relative à l'ordonnance sur l'encouragement de la recherche et de l'innovation (O-LERI-DEFR) | O-LERI-DEFR | 2014-01-01 | 2016-11-01 ([RO 2016 3567](https://fedlex.data.admin.ch/eli/oc/2016/599)) |
-| [420.124.1](420.124.1%20R%C3%A8glement%20interne%20de%20la%20Commission%20pour%20la%20technologie%20et%20l%27innovation%20%28CTI%29.md) | Règlement interne de la Commission pour la technologie et l'innovation (CTI) du 21 octobre 2010 | CTI | 2011-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [420.126](420.126%20Ordonnance%20relative%20aux%20mesures%20concernant%20la%20participation%20de%20la%20Suisse%20aux%20programmes-cadres%E2%80%A6%20%28OMPCR%29%20%282014%29.md) | Ordonnance du 12 septembre 2014 relative aux mesures concernant la participation de la Suisse aux programmes-cadres de l'Union européenne pour la recherche et l'innovation (OMPCR) | OMPCR | 2014-10-01 | 2018-01-01 ([RO 2017 6607](https://fedlex.data.admin.ch/eli/oc/2017/733)) |
 | [420.130](420.130%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20approuvant%20l%27accord%20de%20coop%C3%A9ration%20scientifique%20et%20technologique%20avec%E2%80%A6%20%282002%20%C3%A0%202006%29.md) | Arrêté fédéral du 18 juin 2004 approuvant l'accord de coopération scientifique et technologique entre la Confédération suisse et les Communautés européennes en vue de la participation de la Suisse aux sixièmes programmes-cadres de l'UE (2002 à 2006) |  | 2004-01-01 | 2004-01-01 ([RO 2005 5055](https://fedlex.data.admin.ch/eli/oc/2005/705)) |
 | [420.142](420.142%20R%C3%A8glement%20du%20Fonds%20national%20suisse%20relatif%20%C3%A0%20l%E2%80%99octroi%20de%20subsides.md) | Règlement du Fonds national suisse du 27 mars 2015 relatif à l’octroi de subsides |  | 2016-01-01 | 2016-01-01 ([RO 2023 535](https://fedlex.data.admin.ch/eli/oc/2023/535)) |
