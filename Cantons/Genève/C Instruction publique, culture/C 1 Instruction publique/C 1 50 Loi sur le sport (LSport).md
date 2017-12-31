@@ -4,7 +4,7 @@ nr: "C 1 50"
 title: "Loi sur le sport"
 short: "LSport"
 link: "https://www.lexfind.ch/fe/de/tol/31974"
-version_date: "2016-01-01"
+version_date: "2018-01-01"
 type: "Loi"
 in_force_since: "2014-10-04"
 source_format: "pdf"
@@ -38,7 +38,7 @@ La présente loi a pour but de définir le rôle et les tâches du canton en mat
 
 ### Art. 4 Rôle du canton et des communes <a id="art-4"></a>
 
-1 Le canton et les communes établissent une politique du sport coordonnée. 2 Sur cette base, le canton fixe les grandes orientations et les priorités de sa politique du sport ainsi que les mesures de financement y relatives, tous les 5 ans, dans le programme de législature. 3 Il instaure, avec les communes la consultation des organisations sportives par le biais du conseil consultatif du sport institué par la présente loi.
+1 Le canton et les communes établissent une politique du sport coordonnée. 2 Sur cette base, le canton fixe les grandes orientations et les priorités de sa politique du sport ainsi que les mesures de financement y relatives, au début de chaque législature. (2) 3 Il instaure, avec les communes la consultation des organisations sportives par le biais du conseil consultatif du sport institué par la présente loi.
 
 ### Art. 5 Tâches <a id="art-5"></a>
 
@@ -57,7 +57,7 @@ La présente loi a pour but de définir le rôle et les tâches du canton en mat
 - e) soutenir les mesures en faveur du sport handicap;
 - f) soutenir les mesures en faveur de l’éthique, de la santé et de la sécurité dans le sport, en particulier pour les mineurs.
 
-3 Le canton soutient les communes pour planifier et réaliser les infrastructures sportives dans le canton.
+3 La collaboration avec les communes visée aux articles 3 et 11 à 20 de la présente loi s’effectue selon les dispositions de la loi sur la répartition des tâches entre les communes et le canton en matière de sport (3e train), du 31 août 2017.(2)
 
 ## Chapitre III Financement et formes de soutien
 
@@ -110,9 +110,9 @@ Le canton, en collaboration avec les communes, encourage la pratique des activit
 
 1 Conformément aux attributions conférées par la législation fédérale, le programme Jeunesse et Sport est mis en œuvre par le canton en partenariat avec la Confédération et les organisations sportives. 2 En particulier, le canton organise les cours de formation et de perfectionnement pour les cadres Jeunesse et Sport.
 
-### Art. 15 Promotion de la relève <a id="art-15"></a>
+### Art. 15(2) Promotion de la relève <a id="art-15"></a>
 
-Le canton contribue à la promotion des jeunes talents sportifs présentant un niveau d'aptitudes particulièrement élevé par le biais du dispositif sport‑art‑études et par le soutien, en collaboration avec les communes, à des centres nationaux et régionaux de performance.
+Le canton contribue à la promotion des jeunes talents sportifs présentant un niveau d’aptitudes particulièrement élevé par le biais du programme sport-art-études et par le soutien à des centres nationaux et régionaux de performance.
 
 ### Art. 16 Sport d’élite <a id="art-16"></a>
 
@@ -184,7 +184,8 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Lsur le sport
 
-Modification :
+Modifications :
 
 | 1. n.t. : 23/2 | 17.09.2015 | 01.01.2016 |
 |---|---|---|
+| 2. n.t. : 4/2, 5/3, 15 | 31.08.2017 | 01.01.2018 |

@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2014-06-14"
+version_date: "2018-01-01"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -524,7 +524,7 @@ Le recours n’est en outre pas recevable contre :
 
 ##### Art. 65B(22) Conciliation en matière d’égalité <a id="art-65b"></a>
 
-1 Dans les procédures en matière d’égalité au sens de la loi fédérale en matière d’égalité entre femmes et hommes, du 24 mars 1995, il est procédé, dès réception du recours, à une tentative de conciliation, sauf si le recourant déclare d’emblée y renoncer. Les exigences de l’article 65, alinéa 2, ne sont pas applicables. 2 Si le recourant a renoncé à la tentative de conciliation prévue par l’alinéa 1, il peut, de même que toute partie si le recourant ne s’y oppose pas, demander jusqu’au terme de l’instruction du recours qu’il soit procédé à une telle tentative. 3 La conciliation est tentée par le Tribunal administratif de première instance, à qui le dossier est transmis sans délai à cet effet. 4 Le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de 2 juges assesseurs, un homme et une femme, de formation juridique. En dérogation à l’article 6, alinéa 1, lettre f, de la loi sur l’organisation judiciaire, du 26 septembre 2010, les juges assesseurs peuvent être pris parmi les conciliateurs-assesseurs institués par l’article 7 de la loi sur le Tribunal des prud’hommes, du 11 février 2010. 5 Les parties comparaissent en personne. Le Tribunal administratif de première instance s’efforce de les amener à un accord. Il peut proposer toute solution propre à régler le litige. La procédure est confidentielle. 6 Lorsque la tentative de conciliation aboutit, le Tribunal administratif de première instance consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des parties. Chaque partie en reçoit une copie. 7 La transaction a les effets d’une décision entrée en force. Sauf accord contraire, elle emporte retrait du recours. La juridiction administrative saisie du recours renonce dans la règle à condamner les parties à des frais, émoluments ou indemnités de procédure. 8 Lorsque la tentative de conciliation échoue, la juridiction administrative saisie du recours impartit au recourant un délai pour compléter son recours.
+1 Dans les procédures en matière d’égalité au sens de la loi fédérale en matière d’égalité entre femmes et hommes, du 24 mars 1995, il est procédé, dès réception du recours, à une tentative de conciliation, sauf si le recourant déclare d’emblée y renoncer. Les exigences de l’article 65, alinéa 2, ne sont pas applicables. 2 Si le recourant a renoncé à la tentative de conciliation prévue par l’alinéa 1, il peut, de même que toute partie si le recourant ne s’y oppose pas, demander jusqu’au terme de l’instruction du recours qu’il soit procédé à une telle tentative. 3 La conciliation est tentée par le Tribunal administratif de première instance, à qui le dossier est transmis sans délai à cet effet. 4 Le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de 2 juges assesseurs, un homme et une femme, de formation juridique. En dérogation à l’article 6, alinéa 1, lettre f, de la loi sur l’organisation judiciaire, du 26 septembre 2010, les juges assesseurs peuvent être pris parmi les juges conciliateurs-assesseurs, au sens de la loi sur le Tribunal des prud’hommes, du 11 février 2010.(27) 5 Les parties comparaissent en personne. Le Tribunal administratif de première instance s’efforce de les amener à un accord. Il peut proposer toute solution propre à régler le litige. La procédure est confidentielle. 6 Lorsque la tentative de conciliation aboutit, le Tribunal administratif de première instance consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des parties. Chaque partie en reçoit une copie. 7 La transaction a les effets d’une décision entrée en force. Sauf accord contraire, elle emporte retrait du recours. La juridiction administrative saisie du recours renonce dans la règle à condamner les parties à des frais, émoluments ou indemnités de procédure. 8 Lorsque la tentative de conciliation échoue, la juridiction administrative saisie du recours impartit au recourant un délai pour compléter son recours.
 
 ##### Art. 65C(22) Conciliation hors procédure <a id="art-65c"></a>
 
@@ -778,3 +778,6 @@ n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3; a. : 21A, 63, 89H/5
 | 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 62/1d, 65/4, ( d. : 66/2 >> 66/3) 66/2; | 11.04.2014 | 14.06.2014 |
 
 n.t. : 60/1b, 62/3, 65/3
+
+| 27. n.t. : 65B/4 | 25.11.2016 | 01.01.2018 |
+|---|---|---|
