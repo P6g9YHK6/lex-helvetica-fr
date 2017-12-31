@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [122.93.12](122.93.12%20R%C3%A8glement%20concernant%20la%20Commission%20d%27acquisition%20des%20immeubles.md) | Règlement concernant la Commission d'acquisition des immeubles |  | 1996-10-01 | 2012-01-01 ([FR 2010_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/511/pdf_file)) |
+| [122.93.12](122.93.12%20R%C3%A8glement%20concernant%20la%20Commission%20d%27acquisition%20des%20immeubles.md) | Règlement concernant la Commission d'acquisition des immeubles |  | 1996-10-01 | 2018-01-01 ([FR 2017_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5055/pdf_file)) |
 | [122.93.16](122.93.16%20Tarif%20des%20frais%20et%20honoraires%20per%C3%A7us%20par%20la%20Commission%20d%27acquisition%20des%20immeubles.md) | Tarif des frais et honoraires perçus par la Commission d'acquisition des immeubles |  | 1996-10-01 | 2012-01-01 ([FR 2010_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/511/pdf_file)) |
