@@ -4,7 +4,7 @@ nr: "611"
 title: "Loi sur les finances cantonales"
 short: "LFin"
 link: "https://www.lexfind.ch/fe/de/tol/9312"
-version_date: "2017-01-01"
+version_date: "2018-01-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -16,9 +16,11 @@ du 18 octobre 2000
 
 Le Parlement de la République et Canton du Jura,
 
-vu les articles 17 à 54 définissant les tâches de l'Etat et 123 à 125 de la Constitution cantonale<sup>1)</sup>,
+vu les articles 17 à 54 définissant les tâches de l'Etat et 123 à 125 de la Constitution cantonale[^loi-1],
 
 arrête :
+
+[^loi-1]: er janvier 2011
 
 ## Chapitre premier : Objet, champ d'application
 
@@ -50,11 +52,14 @@ arrête :
 
 <sup>1</sup> Les revenus et les charges de fonctionnement doivent s'équilibrer à moyen terme.
 
-<sup>2</sup> L'endettement doit se conformer au mécanisme du frein à l'endettement.<sup>4)</sup>
+<sup>2</sup> L'endettement doit se conformer au mécanisme du frein à l'endettement.[^art_3-1]
 
-<sup>3</sup> …<sup>5)</sup>
+<sup>3</sup> …[^art_3-2]
 
 <sup>4</sup> La planification des recettes et des dépenses prend également en compte l'évolution de la conjoncture économique et l'opportunité d'appliquer une politique anticyclique.
+
+[^art_3-1]: Nouvelle teneur selon le ch. I de la loi du 1er septembre 2010, en vigueur depuis le
+[^art_3-2]: Abrogé par le ch. I de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier 
 
 ### Non-affectation des impôts
 
@@ -187,15 +192,17 @@ Les dépenses d'investissement sont celles consenties en vue de la constitution 
 
 ### Moyens de la gestion financière
 
-#### Art. 17<sup>4)</sup> <a id="art-17"></a>
+#### Art. 17[^art_17-1] <a id="art-17"></a>
 
 La gestion financière s'appuie notamment sur le plan financier, la planification des investissements, le budget, les comptes, la statistique financière, les tableaux de bord relatifs aux tâches et aux prestations et le mécanisme du frein à l'endettement.
 
+[^art_17-1]: Nouvelle teneur selon le ch. I de la loi du 1er septembre 2010, en vigueur depuis le
+
 ### Frein à l'endettement
 
-#### Art. 17a<sup>6)</sup> <a id="art-17a"></a>
+#### Art. 17a[^art_17a-1] <a id="art-17a"></a>
 
-<sup>1</sup> Le mécanisme du frein à l'endettement est fixé par l'article 123a de la Constitution cantonale<sup>1)</sup>.
+<sup>1</sup> Le mécanisme du frein à l'endettement est fixé par l'article 123a de la Constitution cantonale[^art_17a-2].
 
 <sup>2</sup> Les notions que comporte cette norme sont définies comme il suit :
 
@@ -205,6 +212,9 @@ La gestion financière s'appuie notamment sur le plan financier, la planificatio
 - d) la dette brute est constituée des dettes à court, moyen et long terme, mais sans les prêts de la Confédération transitant dans le bilan de l'Etat en faveur de tiers; elle est arrêtée sur la base du dernier bilan publié;
 - e) les impôts cantonaux sont constitués de l'ensemble des recettes fiscales inscrites au budget de l'Etat, à l'exception des taxes sur les véhicules; ils sont arrêtés sur la base du budget en cause.
 
+[^art_17a-1]: 
+[^art_17a-2]: er janvier 2011
+
 ### Plan financier a) Généralités
 
 #### Art. 18 <a id="art-18"></a>
@@ -213,9 +223,11 @@ La gestion financière s'appuie notamment sur le plan financier, la planificatio
 
 <sup>2</sup> Le plan financier repose sur l'évolution attendue du compte de fonctionnement et la planification des investissements.
 
-<sup>3</sup> Le plan financier est soumis à l'approbation du Parlement au moins une fois par législature; le Parlement est périodiquement informé de son état de réalisation.<sup>3)</sup>
+<sup>3</sup> Le plan financier est soumis à l'approbation du Parlement au moins une fois par législature; le Parlement est périodiquement informé de son état de réalisation.[^art_18-1]
 
 <sup>4</sup> Le Canton encourage les efforts tendant à harmoniser et à coordonner la planification financière des collectivités publiques ainsi que celle de leurs exploitations et établissements.
+
+[^art_18-1]: Nouvelle teneur selon le ch. XX de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
 
 ### b) Contenu
 
@@ -228,21 +240,25 @@ Le plan financier indique principalement, pour la période de planification :
 - c) l'estimation des besoins de financement;
 - d) les possibilités de financement;
 - e) l'évolution attendue de la fortune et de l'endettement;
-- f)<sup>4)</sup> l'orientation des mesures nécessaires pour respecter le frein à l'endettement;
+- f)[^art_19-1] l'orientation des mesures nécessaires pour respecter le frein à l'endettement;
 - g) le programme d'amortissement du découvert;
 - h) les paramètres qui ont servi de base aux prévisions formulées.
+
+[^art_19-1]: Nouvelle teneur selon le ch. I de la loi du 1er septembre 2010, en vigueur depuis le
 
 ### Planification des investissements
 
 #### Art. 20 <a id="art-20"></a>
 
-<sup>1</sup> La planification détaillée des investissements est établie au moins une fois par législature, pour une période de quatre à six ans.<sup>3)</sup>
+<sup>1</sup> La planification détaillée des investissements est établie au moins une fois par législature, pour une période de quatre à six ans.[^art_20-1]
 
 <sup>2</sup> Elle indique la liste des dépenses d'investissement importantes prévues ainsi que les enveloppes par service et par domaine pour les autres objets.
 
 <sup>3</sup> La planification des investissements est soumise à l'approbation du Parlement.
 
 <sup>4</sup> Le Parlement est périodiquement informé de toute modification importante apportée à la planification.
+
+[^art_20-1]: Nouvelle teneur selon le ch. XX de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
 
 ### Budget a) Généralités
 
@@ -260,11 +276,23 @@ Le plan financier indique principalement, pour la période de planification :
 
 ### b) Respect du frein à l'endettement
 
-#### Art. 22<sup>4)</sup> <a id="art-22"></a>
+#### Art. 22[^art_22-1] <a id="art-22"></a>
 
 <sup>1</sup> S'il s'avère que le budget ne respecte pas le frein à l'endettement, le Gouvernement adopte, dans le cadre de la procédure budgétaire, toutes les mesures utiles de sa compétence.
 
 <sup>2</sup> Lorsque, en dépit des mesures mentionnées à l'alinéa 1, il s'avère que le budget ne respecte pas le frein à l'endettement, le Gouvernement soumet au Parlement des mesures supplémentaires visant à le respecter.
+
+[^art_22-1]: Nouvelle teneur selon le ch. I de la loi du 1er septembre 2010, en vigueur depuis le
+
+### c) Plafonnement des montants affectés aux mandats externes
+
+#### Art. 22a[^art_22a-1] <a id="art-22a"></a>
+
+<sup>1</sup> Le montant total des rubriques budgétaires affectées aux mandats externes ne doit pas dépasser 1 % de la masse salariale brute de l'administration cantonale.
+
+<sup>2</sup> Une décision contraire du Parlement est réservée.
+
+[^art_22a-1]: Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er janvier
 
 ### Comptes a) Généralités
 
@@ -400,11 +428,13 @@ comptabilisée.
 
 <sup>5</sup> L'avoir du financement spécial et les avances en sa faveur sont rémunérés à un taux d'intérêt interne.
 
-<sup>6</sup> En principe, l'Etat prélève en sa faveur un montant correspondant aux frais découlant de l'administration (temps de travail, frais divers, etc.) de ces financements spéciaux. Le Gouvernement peut, pour certains financements spéciaux, y renoncer en tout ou partie.<sup>11)</sup>
+<sup>6</sup> En principe, l'Etat prélève en sa faveur un montant correspondant aux frais découlant de l'administration (temps de travail, frais divers, etc.) de ces financements spéciaux. Le Gouvernement peut, pour certains financements spéciaux, y renoncer en tout ou partie.[^art_35-1]
+
+[^art_35-1]: Introduit par le ch. I de la loi du 22 juin 2016, en vigueur depuis le 1er janvier 2017
 
 ### Amortissements du patrimoine administratif
 
-#### Art. 36<sup>4)</sup> <a id="art-36"></a>
+#### Art. 36[^art_36-1] <a id="art-36"></a>
 
 <sup>1</sup> Les biens du patrimoine administratif sont amortis de manière à constater la dépréciation de leur valeur et à permettre leur renouvellement.
 
@@ -416,11 +446,15 @@ comptabilisée.
 
 <sup>5</sup> Des règles spéciales peuvent être appliquées aux amortissements des établissements.
 
+[^art_36-1]: Nouvelle teneur selon le ch. I de la loi du 1er septembre 2010, en vigueur depuis le
+
 ### Amortissements du patrimoine financier
 
 #### Art. 37 <a id="art-37"></a>
 
 Les biens du patrimoine financier sont amortis selon les principes commerciaux.
+
+### Amortissement du découvert
 
 #### Art. 38 <a id="art-38"></a>
 
@@ -493,7 +527,7 @@ Est réputée nouvelle toute dépense qui n'est pas liée; tel est le cas lorsqu
 
 <sup>2</sup> Une dépense peut également être déterminée par un arrêté de crédit qui complète la base légale ou en tient lieu pour une dépense particulière.
 
-#### Autorités compétentes a) En général
+#### Autorités compétentes
 
 ##### Art. 44 <a id="art-44"></a>
 
@@ -631,11 +665,15 @@ objet.
 
 <sup>2</sup> Le crédit supplémentaire est accordé par le Parlement.
 
-<sup>3</sup> Lorsque l'engagement de la dépense ne souffre aucun retard sous peine de conséquences particulièrement dommageables, la commission de gestion et des finances du Parlement peut autoriser l'utilisation anticipée de tout ou partie du crédit.<sup>8)</sup>
+<sup>3</sup> Lorsque l'engagement de la dépense ne souffre aucun retard sous peine de conséquences particulièrement dommageables, la commission de gestion et des finances du Parlement peut autoriser l'utilisation anticipée de tout ou partie du crédit.[^art_57-1]
 
-<sup>4</sup> Si l'urgence est telle qu'il n'est pas possible d'attendre la décision de la commission de gestion et des finances et que la dépense est nécessaire pour faire face à un événement grave et imprévisible, le Gouvernement peut autoriser l'utilisation anticipée de tout ou partie du crédit. Cas échéant, il informe la commission de gestion et des finances en indiquant les motifs de l'urgence.<sup>8)</sup>
+<sup>4</sup> Si l'urgence est telle qu'il n'est pas possible d'attendre la décision de la commission de gestion et des finances et que la dépense est nécessaire pour faire face à un événement grave et imprévisible, le Gouvernement peut autoriser l'utilisation anticipée de tout ou partie du crédit. Cas échéant, il informe la commission de gestion et des finances en indiquant les motifs de l'urgence.[^art_57-2]
 
-<sup>5</sup> Les crédits supplémentaires urgents sont intégrés dans le rapport annuel sur les comptes en vue de leur ratification par le Parlement.<sup>9)</sup>
+<sup>5</sup> Les crédits supplémentaires urgents sont intégrés dans le rapport annuel sur les comptes en vue de leur ratification par le Parlement.[^art_57-3]
+
+[^art_57-1]: Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 
+[^art_57-2]: Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 
+[^art_57-3]: Introduit par le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 2013 
 
 #### Dépassement de crédit
 
@@ -678,13 +716,16 @@ objet.
 
 #### Compensation financière
 
-##### Art. 61a<sup>6)</sup> <a id="art-61a"></a>
+##### Art. 61a[^art_61a-1] <a id="art-61a"></a>
 
 <sup>1</sup> L'autorité compétente vérifie, avant tout versement total ou partiel, l'existence de dettes en faveur de l'Etat dues par le bénéficiaire d'une prestation pécuniaire. Le cas échéant, elle peut compenser le versement de celle-ci avec lesdites dettes.
 
-<sup>2</sup> La compensation doit respecter notamment les conditions des articles 120 et suivants du Code des obligations<sup>7)</sup> et les règles particulières en cas de poursuite pour dettes et faillites.
+<sup>2</sup> La compensation doit respecter notamment les conditions des articles 120 et suivants du Code des obligations[^art_61a-2] et les règles particulières en cas de poursuite pour dettes et faillites.
 
 <sup>3</sup> L'autorité compétente informe sans délai le bénéficiaire concerné par la compensation et, si nécessaire, rend une décision.
+
+[^art_61a-1]: 
+[^art_61a-2]: RS 220
 
 ## Chapitre VII : Autorités et compétences de gestion financière
 
@@ -701,11 +742,13 @@ Les compétences du peuple, du Parlement et du Gouvernement en matière de dépe
 Le Parlement :
 
 - a) approuve le plan financier et la planification des investissements;
-- b)<sup>4)</sup> arrête le budget, sous réserve des compétences du peuple en matière de frein à l'endettement;
+- b)[^art_63-1] arrête le budget, sous réserve des compétences du peuple en matière de frein à l'endettement;
 - c) octroie les crédits supplémentaires et les crédits complémentaires de sa compétence;
 - d) approuve les comptes et les dépassements de crédit;
 - e) autorise les emprunts publics;
 - f) exerce la haute surveillance sur la gestion des finances cantonales, en faisant usage de ses propres compétences et en chargeant sa commission de gestion et des finances de compétences particulières.
+
+[^art_63-1]: Nouvelle teneur selon le ch. I de la loi du 1er septembre 2010, en vigueur depuis le
 
 ### Gouvernement
 
@@ -742,11 +785,14 @@ Le Parlement :
 - g) tient la statistique financière;
 - h) préavise les directives départementales en matière de gestion financière;
 - i) fixe le taux de rémunération des avoirs des financements spéciaux et des avances en leur faveur;
-- j)<sup>4)</sup> conduit les procès relatifs à des intérêts pécuniaires lorsqu'un autre organe ne les conduit pas;
+- j)[^art_65-1] conduit les procès relatifs à des intérêts pécuniaires lorsqu'un autre organe ne les conduit pas;
 - k) assure la surveillance directe des activités de gestion financière dans le cadre de ses compétences spécifiques;
 - l) est habilité à conclure des contrats d'échanges (swaps) de taux d'intérêts dans la gestion des échéances de taux sur les opérations d'emprunts; l'utilisation d'autres instruments dérivés doit expressément faire l'objet d'une décision gouvernementale qui indique les buts, les risques et la finalité de l'opération.
 
-<sup>3</sup> Le Département des Finances peut déléguer certaines de ses attributions à la Trésorerie générale ou à un autre service.<sup>4)</sup>
+<sup>3</sup> Le Département des Finances peut déléguer certaines de ses attributions à la Trésorerie générale ou à un autre service.[^art_65-2]
+
+[^art_65-1]: Nouvelle teneur selon le ch. I de la loi du 1er septembre 2010, en vigueur depuis le
+[^art_65-2]: Nouvelle teneur selon le ch. I de la loi du 1er septembre 2010, en vigueur depuis le
 
 ### Départements et services
 
@@ -755,7 +801,7 @@ Le Parlement :
 <sup>1</sup> Les départements, services et offices sont chargés de :
 
 - a) faire un usage efficace, efficient et rentable des moyens financiers et des éléments de patrimoine mis à leur disposition;
-- b)<sup>4)</sup> défendre de manière adéquate les intérêts pécuniaires de l'Etat, notamment en conduisant des procès, au besoin avec l'appui du Service juridique;
+- b)[^art_66-1] défendre de manière adéquate les intérêts pécuniaires de l'Etat, notamment en conduisant des procès, au besoin avec l'appui du Service juridique;
 - c) contrôler le respect des crédits et des allocations budgétaires;
 - d) tenir de manière conforme les livres et les inventaires;
 - e) préparer les documents requis par la gestion financière;
@@ -764,6 +810,8 @@ Le Parlement :
 <sup>2</sup> Un délai de paiement n'est accordé pour une créance que s'il ne la met pas davantage en péril; un intérêt et, dans la mesure du possible, des garanties sont exigés.
 
 <sup>3</sup> Un dégrèvement n'est accordé que s'il est établi que la poursuite n'a pas de chance de succès ou que les frais sont en disproportion évidente avec la créance à récupérer.
+
+[^art_66-1]: Nouvelle teneur selon le ch. I de la loi du 1er septembre 2010, en vigueur depuis le
 
 ## Chapitre VIII : Surveillance
 
@@ -797,11 +845,13 @@ Le Département des Finances assure la surveillance directe des activités de ge
 
 Fonction et statut Art. 70  <sup>1</sup> Le Contrôle des finances est l'organe administratif supérieur chargé du contrôle financier et administratif.
 
-<sup>2</sup> Il est dirigé par le contrôleur général des finances, élu par le Parlement pour la législature; le contrôleur général des finances est rééligible.<sup>3)</sup>
+<sup>2</sup> Il est dirigé par le contrôleur général des finances, élu par le Parlement pour la législature; le contrôleur général des finances est rééligible.[^chapitre_ix_contrôle_des_finances-1]
 
 <sup>3</sup> Le Contrôle des finances exerce son activité de manière autonome et indépendante. Il est à disposition du Parlement, par l'intermédiaire de la commission de gestion et des finances, et du Gouvernement. Il est rattaché administrativement au Département des Finances.
 
 <sup>4</sup> Le Contrôle des finances peut s'adjoindre des spécialistes lorsqu'un contrôle nécessite des connaissances particulières.
+
+[^chapitre_ix_contrôle_des_finances-1]: Nouvelle teneur selon le ch. XX de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
 
 ### Critères et étendue du contrôle
 
@@ -940,9 +990,11 @@ La surveillance du Contrôle des finances s'étend, sous réserve de disposition
 
 <sup>1</sup> Le Gouvernement règle par voie d'ordonnance les dispositions d'application de la présente loi.
 
-<sup>1bis</sup> En particulier, il peut confier, par voie d'ordonnance, la gestion centralisée du suivi des débiteurs ainsi que celle des actes de défaut de biens à une unité administrative et prévoir la transmission et l'échange des données nécessaire à l'accomplissement de ces tâches, y compris les données sensibles, telles que celles relatives à des condamnations pénales ou à l'octroi de l'aide sociale.<sup>10)</sup>
+<sup>1bis</sup> En particulier, il peut confier, par voie d'ordonnance, la gestion centralisée du suivi des débiteurs ainsi que celle des actes de défaut de biens à une unité administrative et prévoir la transmission et l'échange des données nécessaire à l'accomplissement de ces tâches, y compris les données sensibles, telles que celles relatives à des condamnations pénales ou à l'octroi de l'aide sociale.[^art_82-1]
 
 <sup>2</sup> Il gère l'introduction progressive du contrôle de gestion et des tableaux de bord, selon les priorités qu'il a fixées et les ressources dont il dispose.
+
+[^art_82-1]: Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1er janvier
 
 ### Clause abrogatoire
 
@@ -950,30 +1002,16 @@ La surveillance du Contrôle des finances s'étend, sous réserve de disposition
 
 La présente loi abroge la loi du 26 octobre 1978 sur les finances de la République et Canton du Jura et des communes.
 
-### Clause référendaire et entrée en vigueur
-
 #### Art. 84 <a id="art-84"></a>
 
 <sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-<sup>2</sup> Le Gouvernement en fixe l'entrée en vigueur<sup>2)</sup>.
+<sup>2</sup> Le Gouvernement en fixe l'entrée en vigueur[^art_84-1].
 
 Delémont, le 18 octobre 2000
 
 AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA
 
-La présidente : Elisabeth Baume-Schneider Le vice-chancelier : Jean-Claude Montavon RSJU 101 1)
+La présidente : Elisabeth Baume-Schneider Le vice-chancelier : Jean-Claude Montavon
 
-2\)  <sup>1</sup><sup>er</sup><sup>janvier 2001</sup> 3)  <sup>Nouvelle teneur selon le ch. XX de la loi du 1</sup><sup>er</sup><sup>septembre 2010 modifiant les actes</sup> législatifs liés à la prolongation de la législature, en vigueur depuis le 1<sup>er</sup><sup>décembre</sup>
-
-<sup>2010</sup> 4)<sup>Nouvelle teneur selon le ch. I de la loi du 1</sup><sup>er</sup><sup>septembre 2010, en vigueur depuis le</sup>
-
-<sup>1</sup> <sup>er</sup><sup>janvier 2011</sup> 5)  <sup>Abrogé par le ch. I de la loi du 1</sup><sup>er</sup><sup>septembre 2010, en vigueur depuis le 1</sup><sup>er</sup><sup>janvier</sup>
-
-<sup>2011</sup> 6)  <sup>Introduit par le ch. I de la loi du 1</sup><sup>er</sup><sup>septembre 2010, en vigueur depuis le 1</sup><sup>er</sup><sup>janvier</sup>
-
-<sup>2011</sup> 7) <sup>RS 220</sup> Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1<sup>er</sup><sup>août</sup> 8)
-
-<sup>2013</sup> 9)  <sup>Introduit par le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1</sup><sup>er</sup><sup>août 2013</sup> 10) <sup>Introduit par le ch. I de la loi du 17 décembre 2014, en vigueur depuis le 1</sup><sup>er</sup><sup>janvier</sup>
-
-<sup>2017</sup> 11) <sup>Introduit par le ch. I de la loi du 22 juin 2016, en vigueur depuis le 1</sup><sup>er</sup><sup>janvier 2017</sup>
+[^art_84-1]: 
