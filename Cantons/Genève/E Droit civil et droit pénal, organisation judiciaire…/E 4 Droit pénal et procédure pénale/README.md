@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -19,13 +19,11 @@
 | [E 4 50.15](E%204%2050.15%20R%C3%A8glement%20sur%20le%20service%20de%20probation%20et%20d%27insertion%20%28RSPI%29.md) | Règlement sur le service de probation et d'insertion | RSPI | 1994-01-01 | 2018-01-01 |
 | [E 4 55](E%204%2055%20Concordat%20sur%20l%27ex%C3%A9cution%20des%20peines%20privatives%20de%20libert%C3%A9%20et%20des%20mesures%20concernant%E2%80%A6%20%28CLDPA%29.md) | Concordat sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (concordat latin sur la détention pénale des adultes) | CLDPA | 1989-01-01 | 2007-11-01 |
 | [E 4 55.0](E%204%2055.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20au%20concordat%20sur%20l%27ex%C3%A9cution%20des%20peines%20privatives%E2%80%A6%20%28L-CLDPA%29.md) | Loi autorisant le Conseil d'Etat à adhérer au concordat sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (concordat latin sur la détention pénale des adultes) | L-CLDPA | 1994-06-25 | 2015-03-21 |
-| [E 4 55.03](E%204%2055.03%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20progressif%20de%20l%27ex%C3%A9cution%20des%20peines%20et%20de%20l%27internement%E2%80%A6%20%28RRPEP%29.md) | Règlement sur le régime progressif de l'exécution des peines et de l'internement des délinquants d'habitude | RRPEP | 1989-01-01 | 2005-11-24 |
 | [E 4 55.04](E%204%2055.04%20R%C3%A8glement%20concernant%20la%20liste%20des%20%C3%A9tablissements%20pour%20l%27ex%C3%A9cution%20des%20privations%20de%20libert%C3%A9%E2%80%A6%20%28RLEPLP%29.md) | Règlement concernant la liste des établissements pour l'exécution des privations de liberté à caractère pénal (détention avant jugement, peines et mesures, respectivement sanctions pénales en force ou subies à titre anticipé) | RLEPLP | 2018-01-01 | 2018-01-01 |
 | [E 4 55.05](E%204%2055.05%20R%C3%A8glement%20sur%20l%E2%80%99ex%C3%A9cution%20des%20peines%20et%20mesures%20%28REPM%29.md) | Règlement sur l’exécution des peines et mesures | REPM | 2014-03-26 | 2018-01-01 |
 | [E 4 55.07](E%204%2055.07%20R%C3%A8glement%20sur%20l%27ex%C3%A9cution%20des%20peines%20sous%20la%20forme%20de%20la%20semi-d%C3%A9tention%20%28RSD%29.md) | Règlement sur l'exécution des peines sous la forme de la semi-détention | RSD | 2018-01-01 | 2018-01-01 |
 | [E 4 55.09](E%204%2055.09%20R%C3%A8glement%20sur%20l%27ex%C3%A9cution%20des%20peines%20sous%20la%20forme%20du%20travail%20d%27int%C3%A9r%C3%AAt%20g%C3%A9n%C3%A9ral%20%28RTIG%29.md) | Règlement sur l'exécution des peines sous la forme du travail d'intérêt général | RTIG | 2018-01-01 | 2018-01-01 |
 | [E 4 55.11](E%204%2055.11%20R%C3%A8glement%20sur%20l%27ex%C3%A9cution%20des%20peines%20privatives%20de%20libert%C3%A9%20sous%20surveillance%20%C3%A9lectronique%20%28RSE%29.md) | Règlement sur l'exécution des peines privatives de liberté sous surveillance électronique | RSE | 2018-01-01 | 2018-01-01 |
-| [E 4 55.12](E%204%2055.12%20R%C3%A8glement%20concernant%20l%27octroi%20d%27autorisations%20de%20sortie%20aux%20personnes%20condamn%C3%A9es%20adultes%E2%80%A6%20%28RASPC%29.md) | Règlement concernant l'octroi d'autorisations de sortie aux personnes condamnées adultes, primaires et récidivistes | RASPC | 2005-11-24 | 2005-11-24 |
 | [E 4 55.13](E%204%2055.13%20R%C3%A8glement%20sur%20les%20formes%20alternatives%20d%27ex%C3%A9cution%20des%20peines%20%28RFAEP%29.md) | Règlement sur les formes alternatives d'exécution des peines | RFAEP | 2018-01-01 | 2018-01-01 |
 | [E 4 55.15](E%204%2055.15%20R%C3%A8glement%20concernant%20les%20sorties%20%28RCS%29.md) | Règlement concernant les sorties | RCS | 2014-04-16 | 2014-04-16 |
 | [E 4 58](E%204%2058%20Concordat%20sur%20l%27ex%C3%A9cution%20de%20la%20d%C3%A9tention%20p%C3%A9nale%20des%20personnes%E2%80%A6%20%28et%20partiellement%20du%20Tessin%2C%20CEDPM%29.md) | Concordat sur l'exécution de la détention pénale des personnes mineures des cantons romands (et partiellement du Tessin) | CEDPM | 2007-01-01 | 2007-01-01 |
