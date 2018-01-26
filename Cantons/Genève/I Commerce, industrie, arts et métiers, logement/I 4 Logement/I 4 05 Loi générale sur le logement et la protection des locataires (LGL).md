@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2016-03-05"
+version_date: "2018-01-27"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -253,9 +253,9 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 
 La durée des engagements de l’Etat, au titre du cautionnement, ne peut excéder 20 ans. Toutefois, dans le cas d’application de l’article 17, alinéa 3, elle peut être prolongée au maximum 10 années supplémentaires.
 
-### Art. 19 Crédits de construction <a id="art-19"></a>
+### Art. 19(46) Crédits de construction <a id="art-19"></a>
 
-1 Le Conseil d’Etat peut également se porter caution simple de crédits de construction consentis sur des immeubles admis au bénéfice de la présente loi. Les crédits ainsi garantis ne doivent toutefois pas dépasser 80% du prix de revient total, tel qu’il ressort des plans financiers agréés par le Conseil d’Etat. 2 Cette proportion peut être portée à 95% dans les cas d’application de l’article 17, alinéa 3. (25)
+1 Le Conseil d’Etat peut également se porter caution simple de crédits de construction consentis sur des immeubles admis au bénéfice de la présente loi ou sur des immeubles de coopératives remplissant les conditions de l’article 17, alinéa 1, lettre b. Les crédits ainsi garantis ne doivent toutefois pas dépasser 80% du prix de revient total, tel qu’il ressort des plans financiers agréés par le Conseil d’Etat. 2 Cette proportion peut être portée à 95% dans les cas d’application de l’article 17, alinéa 3, lettres a et b. 3 Cette proportion peut être portée à 90% dans les cas d’application de l’article 17, alinéa 3, lettre c.
 
 ### § 2 Prêts hypothécaires <a id="art-2"></a>
 
@@ -267,9 +267,7 @@ La durée des engagements de l’Etat, au titre du cautionnement, ne peut excéd
 
 - a) une corporation ou un établissement de droit public, ou une personne morale dépendant d’une telle institution;
 - b) une association ou une fondation ne poursuivant pas de but lucratif;
-- c) une société coopérative d’habitation dont les membres représentent au moins 2/<sup>3</sup> de l’ensemble des titulaires d’appartements, dont les fonds propres n’ont pas un rendement
-
-supérieur à 5%, après amortissement, et qui ne distribuent pas de dividende aux coopérateurs. 2 Ces prêts ne peuvent dépasser 15% ni, ajoutés aux prêts hypothécaires de rang préférable, excéder au total 95% de la valeur de gage de l’immeuble, à dire d’expert. Ils doivent être remboursés à partir de la 10e année d’exploitation de l’immeuble, en 15 ans au maximum.
+- c) une société coopérative d’habitation dont les membres représentent au moins ⅔ de l’ensemble des titulaires d’appartements, dont les fonds propres n’ont pas un rendement supérieur à 5%, après amortissement, et qui ne distribuent pas de dividende aux coopérateurs. 2 Ces prêts ne peuvent dépasser 15% ni, ajoutés aux prêts hypothécaires de rang préférable, excéder au total 95% de la valeur de gage de l’immeuble, à dire d’expert. Ils doivent être remboursés à partir de la 10e année d’exploitation de l’immeuble, en 15 ans au maximum.
 
 ### Art. 22 Droits d’enregistrement <a id="art-22"></a>
 
@@ -283,15 +281,8 @@ Les prêts de l’Etat en 2e et 3e rangs sont exempts de tous droits d’enregis
 
 1 Le Conseil d’Etat peut verser, à titre de subvention, des annuités dégressives conformément aux modalités suivantes :
 
-- a) pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette annuité est ensuite réduite de 1/<sup>9</sup> tous les 2 ans, pour disparaître totalement dès la 21 e année; sur demande du propriétaire, l’annuité peut être réduite de 1/<sup>11</sup>, tous les 2 ans,
-
-pour disparaître totalement dès la 25e année. Sur demande du propriétaire, la subvention peut aussi atteindre pendant une première période de 4 ans 6% de 80% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/<sup>14</sup> tous les 2 ans pour disparaître totalement dès la 31 e année;
-
-- b) dans les cas prévus à l’article 17, alinéa 3, le taux de la subvention peut être porté à 5,5% de 95% de la valeur de l’immeuble, à dire d’expert, pendant une première période de 4 ans. Dès la 5e année, la subvention est réduite à raison de 1/<sup>11</sup> tous les 2 ans, pour disparaître totalement dès la 25 e année.
-
-Sur demande du propriétaire, la subvention peut atteindre pendant une première période de 4 ans 6% de 95% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/<sup>16</sup> tous les 2 ans pour disparaître totalement dès la 35 e année;
-
-2 Le Conseil d’Etat peut, avec l’accord du propriétaire, prolonger au-delà des échéances prévues la subvention consentie, en vertu de l’alinéa 1, durant 5 ans, la dégressivité de la subvention étant modifiée en conséquence. 3 Dans la fixation du taux de la subvention, il peut être tenu compte des autres prestations éventuelles de l’Etat, telles que mise à disposition de terrains à des conditions favorables ou octroi de prêts à intérêt réduit ou sans intérêt.
+- a) pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette annuité est ensuite réduite de 1/9 tous les 2 ans, pour disparaître totalement dès la 21e année; sur demande du propriétaire, l’annuité peut être réduite de 1/11, tous les 2 ans, pour disparaître totalement dès la 25e année. Sur demande du propriétaire, la subvention peut aussi atteindre pendant une première période de 4 ans 6% de 80% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/14 tous les 2 ans pour disparaître totalement dès la 31e année;
+- b) dans les cas prévus à l’article 17, alinéa 3, le taux de la subvention peut être porté à 5,5% de 95% de la valeur de l’immeuble, à dire d’expert, pendant une première période de 4 ans. Dès la 5e année, la subvention est réduite à raison de 1/11 tous les 2 ans, pour disparaître totalement dès la 25 e année. Sur demande du propriétaire, la subvention peut atteindre pendant une première période de 4 ans 6% de 95% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/16 tous les 2 ans pour disparaître totalement dès la 35e année; 2 Le Conseil d’Etat peut, avec l’accord du propriétaire, prolonger au-delà des échéances prévues la subvention consentie, en vertu de l’alinéa 1, durant 5 ans, la dégressivité de la subvention étant modifiée en conséquence. 3 Dans la fixation du taux de la subvention, il peut être tenu compte des autres prestations éventuelles de l’Etat, telles que mise à disposition de terrains à des conditions favorables ou octroi de prêts à intérêt réduit ou sans intérêt.
 
 ### Art. 23A(17) Dégressivité des subventions <a id="art-23a"></a>
 
@@ -641,3 +632,5 @@ c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vig
 44\. n.t. : 14B/3 23.01.2015 21.03.2015
 
 45\. n. : 17/3c; n.t. : 17/1, 17/3a 18.12.2015 05.03.2016
+
+46\. n.t. : 19 24.11.2017 27.01.2018

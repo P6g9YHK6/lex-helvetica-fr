@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2016-06-18"
+version_date: "2018-01-27"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -227,8 +227,8 @@ Compétences générales 1 Les crédits supplémentaires sont autorisés par le 
 
 1 Les seuils de matérialité prévus par l'article 33 sont fixés par les alinéas suivants. 2 En matière de crédits de fonctionnement, le seuil de matérialité s'applique aux crédits :
 
-- a) d'un montant inférieur ou égal à 200 000 F; ou
-- b) d'un montant se situant entre 200 000 F et 1 000 000 F, mais n'excédant pas 0,5% du crédit initial voté dans le cadre du budget. 3 En matière de crédits d'investissement, le seuil de matérialité s'applique aux crédits d'un montant inférieur à 20% du crédit initial voté, mais qui dans tous les cas n'excèdent pas 2 000 000 F. 4 Le Conseil d'Etat peut indexer ces montants tous les 5 ans, par voie réglementaire.
+- a) d'un montant inférieur ou égal à 200 000 francs; ou
+- b) d'un montant se situant entre 200 000 francs et 1 000 000 de francs, mais n'excédant pas 0,5% du crédit initial voté dans le cadre du budget. 3 En matière de crédits d'investissement, le seuil de matérialité s'applique aux crédits d'un montant inférieur à 20% du crédit initial voté, mais qui dans tous les cas n'excèdent pas 2 000 000 de francs. 4 Le Conseil d'Etat peut indexer ces montants tous les 5 ans, par voie réglementaire.
 
 ### Art. 35 Crédits urgents <a id="art-35"></a>
 
@@ -266,7 +266,7 @@ A titre exceptionnel, si des circonstances particulières empêchent absolument 
 
 ### Art. 42 Absence de vote de la loi budgétaire <a id="art-42"></a>
 
-1 En l'absence de vote de la loi budgétaire au 1 er janvier, le Conseil d'Etat est autorisé à engager les moyens financiers nécessaires aux activités ordinaires de l'Etat. 2 Les charges de fonctionnement sont engagées sur la base et en proportion des montants figurant au budget de l'année précédente, selon le principe des douzièmes provisoires. 3 Les dépenses d'investissement sont engagées conformément aux bases légales qui les ont autorisées.
+1 En l'absence de vote de la loi budgétaire au 1 er janvier, le Conseil d'Etat est autorisé à engager les moyens financiers nécessaires aux activités ordinaires de l'Etat. 2 Les charges de fonctionnement sont engagées sur la base et en proportion des montants figurant au budget de l'année précédente, selon le principe des douzièmes provisoires. 3 Les dépenses d'investissement sont engagées conformément aux bases légales qui les ont autorisées. 4 Le Conseil d’Etat communique au Grand Conseil les autorisations de dépenses et les estimations de revenus résultant de l’application des douzièmes provisoires, avant le 31 janvier.(2)
 
 ## Chapitre V Financements spéciaux et fonds affectés
 
@@ -386,7 +386,7 @@ Le Conseil d'Etat a notamment les compétences suivantes :
 - e) soumettre au Grand Conseil les états financiers et les rapports de gestion des entités du périmètre de consolidation;
 - f) autoriser les aliénations du patrimoine financier, sous réserve de l'article 98 de la constitution de la République et canton de Genève, du 14 octobre 2012;
 - g) décider des changements d'affectation du patrimoine administratif, pour autant qu'ils n'entraînent pas de dépenses;
-- h) autoriser les abandons de créances concernant la gestion des créances et des actifs résiduels repris de la Fondation de valorisation des actifs de la Banque cantonale de Genève. Au-delà de 500 000 F, ils sont au surplus soumis à l'approbation de la commission des finances du Grand Conseil;
+- h) autoriser les abandons de créances concernant la gestion des créances et des actifs résiduels repris de la Fondation de valorisation des actifs de la Banque cantonale de Genève. Au-delà de 500 000 francs, ils sont au surplus soumis à l'approbation de la commission des finances du Grand Conseil;
 - i) exercer les compétences qui lui sont attribuées par la présente loi en matière de crédits supplémentaires;
 - j) exercer les compétences octroyées par la loi sur l'administration des communes, du 13 avril 1984, concernant le budget de fonctionnement de la Ville de Genève.
 
@@ -448,3 +448,4 @@ Modifications :
 
 | 1. n.t. : 58/h, 58/i | 22.04.2016 | 18.06.2016 |
 |---|---|---|
+| 2. n. : 42/4 | 24.11.2017 | 27.01.2018 |
