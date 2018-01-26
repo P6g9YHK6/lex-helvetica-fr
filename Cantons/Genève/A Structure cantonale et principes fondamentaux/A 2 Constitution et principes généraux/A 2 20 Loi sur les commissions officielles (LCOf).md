@@ -4,19 +4,17 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2018-01-01"
+version_date: "2018-01-27"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
 ---
 
-# Loi sur les commissions officielles (LCOf)
-
-Tableau historique
+# Loi sur les commissions officielles (LCOf) 
 
 du 18 septembre 2009
 
-(Entrée en vigueur : 1er décembre 2009)
+(Entrée en vigueur : 1<sup>er</sup> décembre 2009)
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
@@ -24,65 +22,89 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Champ d’application <a id="art-1"></a>
 
-1 La présente loi s’applique aux commissions officielles (ci-après : commissions) dépendant du Conseil d’Etat, de la chancellerie d’Etat ou d’un département, qui sont instituées par une loi, un règlement ou un arrêté, et dont l’activité revêt un caractère consultatif, de préavis ou décisionnel, à l’exception de l’activité juridictionnelle. 2 Elle ne s’applique pas :
+<sup>1</sup> La présente loi s’applique aux commissions officielles (ci-après : commissions) dépendant du Conseil d’Etat, de la chancellerie d’Etat ou d’un département, qui sont instituées par une loi, un règlement ou un arrêté, et dont l’activité revêt un caractère consultatif, de préavis ou décisionnel, à l’exception de l’activité juridictionnelle.
 
-- a) aux délégations du Conseil d’Etat ou du collège des secrétaires généraux;
-- b) aux commissions internes à l’administration entièrement composées de membres de la fonction publique;
-- c) aux structures ou groupes de travail dépendant de l’administration non institués par une loi, un règlement ou un arrêté;
-- d) aux corporations et établissements de droit public ainsi qu’aux commissions dépendant de ceux-ci, qui font l’objet d’une législation distincte.
+<sup>2</sup> Elle ne s’applique pas :
+
+- a)  aux délégations du Conseil d’Etat ou du collège des secrétaires généraux;
+- b)  aux commissions internes à l’administration entièrement composées de membres de la fonction publique;
+- c)  aux structures ou groupes de travail dépendant de l’administration non institués par une loi, un règlement ou un arrêté;
+- d)  aux corporations et établissements de droit public ainsi qu’aux commissions dépendant de ceux-ci, qui font l’objet d’une législation distincte.
 
 ### Art. 2 Durée du mandat <a id="art-2"></a>
 
-1 La durée du mandat des membres des commissions est de 5 ans. (9) 2 Le mandat commence au 1er décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat.(9) 3 Les commissaires désignés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue de celui-ci.
+<sup>1</sup> La durée du mandat des membres des commissions est de 5 ans.<sup>(9)</sup>
+
+<sup>2</sup> Le mandat commence au 1<sup>er</sup> décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat.<sup>(9)</sup>
+
+<sup>3</sup> Les commissaires désignés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue de celui-ci.
 
 ### Art. 3 Renouvellement en cours de mandat <a id="art-3"></a>
 
 Il n’est procédé à des désignations complémentaires en raison de vacances en cours de mandat (décès, incapacité, révocation, démission) qu’à défaut de suppléants désignés au préalable, et lorsque le fonctionnement de la commission officielle (ci-après : la commission) l’impose.
 
-### Art. 4 Procédure de nomination <a id="art-4"></a>
+### Art. 4 Procédure de nomination Autorités compétentes  <a id="art-4"></a>
 
-Autorités compétentes 1 Les autorités chargées de la nomination des membres sont celles mentionnées dans les lois ou les règlements qui instituent les commissions concernées; à défaut d’une telle indication, l’autorité compétente à ces fins est le Conseil d’Etat. Publicité 2 L’arrêté désignant les membres choisis est rendu public sous une forme appropriée, ainsi que la composition de la commission. 3 Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions en matière de nomination des membres de commissions ne sont pas sujettes à recours cantonal. 4 Le Conseil d’Etat fixe par voie règlementaire les détails de la procédure de nomination.
+<sup>1</sup> Les autorités chargées de la nomination des membres sont celles mentionnées dans les lois ou les règlements qui instituent les commissions concernées; à défaut d’une telle indication, l’autorité compétente à ces fins est le Conseil d’Etat.
+
+### Publicité
+
+<sup>2</sup> L’arrêté désignant les membres choisis est rendu public sous une forme appropriée, ainsi que la composition de la commission.
+
+<sup>3</sup> Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi fédérale sur le Tribunal fédéral, du 17 juin 2005, les décisions en matière de nomination des membres de commissions ne sont pas sujettes à recours cantonal.
+
+<sup>4</sup> Le Conseil d’Etat fixe par voie règlementaire les détails de la procédure de nomination.
 
 ## Chapitre II Composition des commissions
 
 ### Art. 5 Critères de composition <a id="art-5"></a>
 
-1 La composition des commissions se détermine d’abord par la législation spéciale qui les institue et les critères spécifiques qu’elle pose; ceux-ci ne peuvent toutefois contenir des discriminations liées au sexe, à l’âge ou à la nationalité des candidats. 2 Les autorités de nomination s’assurent pour le surplus du respect des conditions posées à l’article 7. 3 En fonction de l’activité des commissions, elles veillent à une équitable représentation des sexes, des générations, des sensibilités politiques, et de la vie associative du canton.
+<sup>1</sup> La composition des commissions se détermine d’abord par la législation spéciale qui les institue et les critères spécifiques qu’elle pose; ceux-ci ne peuvent toutefois contenir des discriminations liées au sexe, à l’âge ou à la nationalité des candidats.
+
+<sup>2</sup> Les autorités de nomination s’assurent pour le surplus du respect des conditions posées à l’article 7.
+
+<sup>3</sup> En fonction de l’activité des commissions, elles veillent à une équitable représentation des sexes, des générations, des sensibilités politiques, et de la vie associative du canton.
 
 ### Art. 6 Nombre maximal de membres <a id="art-6"></a>
 
-1 Les commissions entrant dans le champ d’application de la présente loi ne doivent pas comporter plus de 20 membres titulaires. 2 Font exception les commissions suivantes : (8)
+<sup>1</sup> Les commissions entrant dans le champ d’application de la présente loi ne doivent pas comporter plus de 20 membres titulaires.
 
-- a) le conseil interprofessionnel pour la formation, ainsi que les commissions de formation professionnelle, institués par la loi sur la formation professionnelle, du 15 juin 2007;
-- b) la commission consultative cantonale pour l’aménagement du territoire, instituée par la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987; (8)
-- c) la commission cantonale d'éthique de la recherche, instituée par la loi sur la santé, du 7 avril 2006; (11)
-- d) l’inspection paritaire des entreprises, instituée par la loi sur l’inspection et les relations du travail, du 12 mars 2004. (10)
+<sup>2</sup> Font exception les commissions suivantes :
 
-### Art. 7 Conditions de nomination <a id="art-7"></a>
+- a)  le conseil interprofessionnel pour la formation, ainsi que les commissions de formation professionnelle, institués par la loi sur la formation professionnelle, du 15 juin 2007;<sup>(8)</sup>
+- b)  la commission consultative cantonale pour l’aménagement du territoire, instituée par la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;<sup>(8)</sup>
+- c)  la commission cantonale d'éthique de la recherche, instituée par la loi sur la santé, du 7 avril 2006;<sup>(11)</sup>
+- d)  l’inspection paritaire des entreprises, instituée par la loi sur l’inspection et les relations du travail, du 12 mars 2004.<sup>(10)</sup>
 
-Conditions et qualités 1 Pour être susceptible d’être nommée en tant que membre d’une commission, la personne candidate à ces fins doit remplir au minimum les conditions suivantes :
+### Art. 7 Conditions de nomination Conditions et qualités  <a id="art-7"></a>
 
-- a) être majeure, sauf si la composition de la commission, telle que prévue dans une loi ou un règlement, implique nécessairement que tout ou partie de ses membres titulaires soient mineurs;
-- b) jouir de la capacité de discernement;
-- c) disposer de compétences susceptibles de contribuer effectivement au bon fonctionnement des entités concernées;
-- d) n'être l'objet d'aucune inscription au casier judiciaire relative à une condamnation à une peine privative de liberté ou à une peine pécuniaire de plus de 180 jours-amende.
+<sup>1</sup> Pour être susceptible d’être nommée en tant que membre d’une commission, la personne candidate à ces fins doit remplir au minimum les conditions suivantes :
 
-2 Les conditions ci-dessus doivent être remplies durant toute la durée du mandat; à défaut, le membre perd de plein droit cette qualité avec effet au jour de la disparition de l’une des conditions précitées.
+- a)  être majeure, sauf si la composition de la commission, telle que prévue dans une loi ou un règlement, implique nécessairement que tout ou partie de ses membres titulaires soient mineurs;
+- b)  jouir de la capacité de discernement;
+- c)  disposer de compétences susceptibles de contribuer effectivement au bon fonctionnement des entités concernées;
+- d)  n'être l'objet d'aucune inscription au casier judiciaire relative à une condamnation à une peine privative de liberté ou à une peine pécuniaire de plus de 180 jours-amende.
+
+<sup>2</sup> Les conditions ci-dessus doivent être remplies durant toute la durée du mandat; à défaut, le membre perd de plein droit cette qualité avec effet au jour de la disparition de l’une des conditions précitées.
 
 ### Art. 8 Incompatibilités <a id="art-8"></a>
 
-1 La qualité de membre d’une commission est incompatible avec celles :
+<sup>1</sup> La qualité de membre d’une commission est incompatible avec celles :
 
-- a) de magistrat du pouvoir judiciaire ou de la Cour des comptes, sauf lorsque la loi prévoit que l’un d’eux est membre de droit d’une commission. Cette règle ne s’applique pas aux juges assesseurs, ni aux juges prud’hommes, aux juges conciliateurs et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes;(12)
-- b) du personnel administratif ou technique hiérarchiquement subordonné aux personnes visées à la lettre a.
+- a)  de magistrat du pouvoir judiciaire ou de la Cour des comptes, sauf lorsque la loi prévoit que l’un d’eux est membre de droit d’une commission. Cette règle ne s’applique pas aux juges assesseurs, ni aux juges prud’hommes, aux juges conciliateurs et aux juges conciliateurs-assesseurs du Tribunal des prud’hommes;<sup>(12)</sup>
+- b)  du personnel administratif ou technique hiérarchiquement subordonné aux personnes visées à la lettre a.
 
-2 Tout membre du personnel de l’administration cantonale peut être membre d’une commission officielle, après autorisation préalable du Conseil d’Etat ou sur désignation de celui-ci. 3 Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre de la commission avec effet au jour de la survenance du cas d’incompatibilité.
+<sup>2</sup> Tout membre du personnel de l’administration cantonale peut être membre d’une commission officielle, après autorisation préalable du Conseil d’Etat ou sur désignation de celui-ci.
+
+<sup>3</sup> Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre de la commission avec effet au jour de la survenance du cas d’incompatibilité.
 
 ## Chapitre III Obligations des commissaires
 
 ### Art. 9 Devoirs généraux <a id="art-9"></a>
 
-1 Les commissaires sont tenus en toutes circonstances au respect de l'intérêt de l'Etat et doivent s'abstenir de tout ce qui peut lui porter préjudice, tant dans l’activité qu’ils déploient au sein de la commission que par leur comportement général. 2 Ils se doivent de remplir tous les devoirs de leur fonction consciencieusement et avec diligence, en vue du bon accomplissement des tâches et missions de la commission.
+<sup>1</sup> Les commissaires sont tenus en toutes circonstances au respect de l'intérêt de l'Etat et doivent s'abstenir de tout ce qui peut lui porter préjudice, tant dans l’activité qu’ils déploient au sein de la commission que par leur comportement général.
+
+<sup>2</sup> Ils se doivent de remplir tous les devoirs de leur fonction consciencieusement et avec diligence, en vue du bon accomplissement des tâches et missions de la commission.
 
 ### Art. 10 Assiduité aux séances <a id="art-10"></a>
 
@@ -90,7 +112,17 @@ Les commissaires doivent veiller à assister assidûment aux travaux de la commi
 
 ### Art. 11 Secret de fonction <a id="art-11"></a>
 
-1 Les commissaires sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leur mandat. 2 Cette obligation est rappelée dans l’arrêté de nomination, avec la précision que sa violation est sanctionnée par l’article 320 du code pénal. 3 A moins qu’une disposition légale n’en dispose autrement, l’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, qui peut déléguer cette compétence à l’un de ses membres. 4 Les dispositions légales relatives au secret fiscal et à ses exceptions sont réservées. 5 L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé. (3) 6 Les alinéas 1 et 3 s’appliquent également à toute personne participant aux travaux de la commission, de ses sous-commissions ou des groupes de travail en dépendant, y compris les personnes auditionnées qui doivent en être informées au préalable.
+<sup>1</sup> Les commissaires sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice de leur mandat.
+
+<sup>2</sup> Cette obligation est rappelée dans l’arrêté de nomination, avec la précision que sa violation est sanctionnée par l’article 320 du code pénal suisse, du 21 décembre 1937.
+
+<sup>3</sup> A moins qu’une disposition légale n’en dispose autrement, l’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal suisse, du 21 décembre 1937, est le Conseil d’Etat, qui peut déléguer cette compétence à l’un de ses membres.
+
+<sup>4</sup> Les dispositions légales relatives au secret fiscal et à ses exceptions sont réservées.
+
+<sup>5</sup> L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé.<sup>(3)</sup>
+
+<sup>6</sup> Les alinéas 1 et 3 s’appliquent également à toute personne participant aux travaux de la commission, de ses sous-commissions ou des groupes de travail en dépendant, y compris les personnes auditionnées qui doivent en être informées au préalable.
 
 ### Art. 12 Récusation <a id="art-12"></a>
 
@@ -100,33 +132,49 @@ L’article 15 de la loi sur la procédure administrative, du 12 septembre 1985,
 
 Lors de l’entrée en fonction des commissaires, le président de la commission doit attirer expressément leur attention sur les obligations mentionnées dans le présent chapitre et sur le fait qu’ils s’exposent à des sanctions en cas de violation de ces devoirs.
 
-### Art. 13A(9) Convocation des membres <a id="art-13a"></a>
+### Art. 13A<sup>(9)</sup> Convocation des membres <a id="art-13a"></a>
 
-1 Les commissions se réunissent selon les rythmes définis par les lois spéciales. 2 Elles sont convoquées par leur président, ou à la demande d’un quart de leurs membres.
+<sup>1</sup> Les commissions se réunissent selon les rythmes définis par les lois spéciales.
+
+<sup>2</sup> Elles sont convoquées par leur président, ou à la demande d’un quart de leurs membres.
 
 ## Chapitre IV Fonctionnement de la commission et rémunération de ses membres
 
 ### Art. 14 Publicité <a id="art-14"></a>
 
-1 Les séances des commissions entrant dans le champ d’application de la présente loi, ainsi que celles des sous-commissions ou groupes de travail en dépendant, ne sont pas publiques; elles ne se déroulent à huis clos que si la loi le prévoit. 2 La commission établit chaque année avant le 31 juillet un rapport annuel d’activité, qu’elle remet au Conseil d’Etat, qui le rend public. 3 Ni la commission, ni les sous-commissions ou groupes de travail en dépendant, ni les personnes mentionnées à l’article 11, alinéa 6, ne doivent communiquer spontanément au public des informations sur leurs travaux, sauf disposition légale ou réglementaire contraire, ou accord préalable du Conseil d’Etat. 4 Les requêtes individuelles d’accès à des documents susceptibles d’être communiqués au sens de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles(1), du 5 octobre 2001, doivent être adressées au président de la commission, qui statue.
+<sup>1</sup> Les séances des commissions entrant dans le champ d’application de la présente loi, ainsi que celles des sous-commissions ou groupes de travail en dépendant, ne sont pas publiques; elles ne se déroulent à huis clos que si la loi le prévoit.
+
+<sup>2</sup> La commission établit chaque année avant le 31 juillet un rapport annuel d’activité, qu’elle remet au Conseil d’Etat, qui le rend public.
+
+<sup>3</sup> Ni la commission, ni les sous-commissions ou groupes de travail en dépendant, ni les personnes mentionnées à l’article 11, alinéa 6, ne doivent communiquer spontanément au public des informations sur leurs travaux, sauf disposition légale ou réglementaire contraire, ou accord préalable du Conseil d’Etat.
+
+<sup>4</sup> Les requêtes individuelles d’accès à des documents susceptibles d’être communiqués au sens de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles<sup>(1)</sup>, du 5 octobre 2001, doivent être adressées au président de la commission, qui statue.
 
 ### Art. 15 Procès-verbaux <a id="art-15"></a>
 
-1 Toutes les séances de commission et de sous-commissions font l’objet de procès-verbaux, qui ne sont pas publics. 2 Le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département concerné, en reçoit systématiquement copie. 3 Sont réservées les dispositions en matière de secret professionnel.(7)
+<sup>1</sup> Toutes les séances de commission et de sous-commissions font l’objet de procès-verbaux, qui ne sont pas publics.
+
+<sup>2</sup> Le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département concerné, en reçoit systématiquement copie.
+
+<sup>3</sup> Sont réservées les dispositions en matière de secret professionnel.<sup>(7)</sup>
 
 ### Art. 16 Rémunération <a id="art-16"></a>
 
-1 L’activité déployée par les commissaires au sein de la commission est rétribuée d’office pour les commissions instaurées par une loi, sauf si celle-ci dispose du contraire. 2 Pour les commissions instaurées par un règlement, le droit à la rétribution n’existe que s’il est expressément prévu. 3 En dérogation aux alinéas précédents, n’ont pas droit à une rémunération pour l’activité déployée dans ce cadre :
+<sup>1</sup> L’activité déployée par les commissaires au sein de la commission est rétribuée d’office pour les commissions instaurées par une loi, sauf si celle-ci dispose du contraire.
 
-- a) les membres du personnel de l’administration cantonale siégeant en qualité de représentants de l’Etat, de représentants du personnel, de membres d’une organisation syndicale ou professionnelle;
-- b) les membres du personnel d’une institution subventionnée par l’Etat et siégeant en qualité de représentant de ladite institution au sein de la commission;
-- c) les magistrats du pouvoir judiciaire, lorsqu’ils sont membres de droit d’une commission;
-- d) les membres du Conseil d’Etat.
+<sup>2</sup> Pour les commissions instaurées par un règlement, le droit à la rétribution n’existe que s’il est expressément prévu.
 
-4 Le Conseil d’Etat détermine par voie réglementaire :
+<sup>3</sup> En dérogation aux alinéas précédents, n’ont pas droit à une rémunération pour l’activité déployée dans ce cadre :
 
-- a) en application de l’alinéa 2, quelles sont, parmi les commissions instaurées par règlement, celles dont l’activité donne droit à une rémunération;
-- b) le taux horaire et les modalités précises de la rémunération, notamment l’étendue de l’activité donnant droit à rémunération, pour l’ensemble des commissions au sein desquelles le principe de la rétribution des commissaires est acquis.
+- a)  les membres du personnel de l’administration cantonale siégeant en qualité de représentants de l’Etat, de représentants du personnel, de membres d’une organisation syndicale ou professionnelle;
+- b)  les membres du personnel d’une institution subventionnée par l’Etat et siégeant en qualité de représentant de ladite institution au sein de la commission;
+- c)  les magistrats du pouvoir judiciaire, lorsqu’ils sont membres de droit d’une commission;
+- d)  les membres du Conseil d’Etat.
+
+<sup>4</sup> Le Conseil d’Etat détermine par voie réglementaire :
+
+- a)  en application de l’alinéa 2, quelles sont, parmi les commissions instaurées par règlement, celles dont l’activité donne droit à une rémunération;
+- b)  le taux horaire et les modalités précises de la rémunération, notamment l’étendue de l’activité donnant droit à rémunération, pour l’ensemble des commissions au sein desquelles le principe de la rétribution des commissaires est acquis.
 
 ## Chapitre V Surveillance
 
@@ -140,7 +188,7 @@ Le Conseil d’Etat peut en particulier, après avoir respecté son droit d’ê
 
 ### Art. 19 Voies de recours <a id="art-19"></a>
 
-(2). La décision du Conseil d’Etat prise en application de l’article 18 est susceptible de recours dans les 30 jours auprès de la chambre administrative de la Cour de justice
+La décision du Conseil d’Etat prise en application de l’article 18 est susceptible de recours dans les 30 jours auprès de la chambre administrative de la Cour de justice<sup>(2)</sup>.
 
 ## Chapitre VI Dispositions finales et transitoires
 
@@ -158,30 +206,47 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Art. 23 Dispositions transitoires <a id="art-23"></a>
 
-1 Les commissions soumises à la loi concernant les membres des commissions officielles, du 24 septembre 1965, demeurent régies par l’ancien droit jusqu’au terme du mandat en cours au moment de l’entrée en vigueur de la présente loi. 2 Si le renouvellement des membres des commissions n’a pu avoir lieu au moment de l’expiration du mandat accompli en vertu de l’ancien droit, ledit mandat est prorogé de plein droit jusqu’à la désignation opérée en vertu de la présente loi. 3 Les commissions visées à l’alinéa 1 qui sortent du champ d’application de la présente loi se voient reconduites dans leur composition, sans nouvelle élection, jusqu’à l’entrée en vigueur de dispositions spéciales, avec effet rétroactif à l’échéance de leur mandat précédent, mais au plus pour une durée de 2 ans dès l’entrée en vigueur de la présente loi. Modification du 23 septembre 2011 4 Le délai de 2 ans visé à l’alinéa 3 est prorogé au 28 février 2012 pour les entités visées par cette disposition légale. (4) Modification du 24 février 2012 5 Le délai visé à l’alinéa 4 est prorogé à l’entrée en vigueur de la loi 10679, mais au plus tard au 30 septembre 2012. (5) Modification du 13 septembre 2012 6 Les organes des entités dont le mandat a été prorogé en application des alinéas 3 à 5 sont renouvelés. Le mandat issu de ce renouvellement dure du 1 er octobre 2012 au 31 mai 2014. Le mandat du conseil de la Fondation genevoise pour l'animation socioculturelle (FASe) et du conseil de la Fondation en faveur de la formation professionnelle et continue dure jusqu'au 31 mai 2014.(6) 7 L'alinéa 6 prime toute disposition légale contraire. (6) Modification du 15 octobre 2015 8 Les mandats des entités visées à l’alinéa 6, ainsi que ceux des commissions soumises à la présente loi, renouvelés dès le 1 er juin 2014, prennent fin le 30 novembre 2018. (9) 9 L’alinéa 8 prime toute disposition légale contraire. (9)
+<sup>1</sup> Les commissions soumises à la loi concernant les membres des commissions officielles, du 24 septembre 1965, demeurent régies par l’ancien droit jusqu’au terme du mandat en cours au moment de l’entrée en vigueur de la présente loi.
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+<sup>2</sup> Si le renouvellement des membres des commissions n’a pu avoir lieu au moment de l’expiration du mandat accompli en vertu de l’ancien droit, ledit mandat est prorogé de plein droit jusqu’à la désignation opérée en vertu de la présente loi.
 
-18.09.2009 01.12.2009
+<sup>3</sup> Les commissions visées à l’alinéa 1 qui sortent du champ d’application de la présente loi se voient reconduites dans leur composition, sans nouvelle élection, jusqu’à l’entrée en vigueur de dispositions spéciales, avec effet rétroactif à l’échéance de leur mandat précédent, mais au plus pour une durée de 2 ans dès l’entrée en vigueur de la présente loi.
 
-### Lsur les commissions officielles
+### Modification du 23 septembre 2011
+
+<sup>4</sup> Le délai de 2 ans visé à l’alinéa 3 est prorogé au 28 février 2012 pour les entités visées par cette disposition légale.<sup>(4)</sup>
+
+### Modification du 24 février 2012
+
+<sup>5</sup> Le délai visé à l’alinéa 4 est prorogé à l’entrée en vigueur de la loi 10679, mais au plus tard au 30 septembre 2012.<sup>(5)</sup>
+
+### Modification du 13 septembre 2012
+
+<sup>6</sup> Les organes des entités dont le mandat a été prorogé en application des alinéas 3 à 5 sont renouvelés. Le mandat issu de ce renouvellement dure du 1<sup>er</sup> octobre 2012 au 31 mai 2014. Le mandat du conseil de la Fondation genevoise pour l'animation socioculturelle (FASe) et du conseil de la Fondation en faveur de la formation professionnelle et continue dure jusqu'au 31 mai 2014.<sup>(6)</sup>
+
+<sup>7</sup> L'alinéa 6 prime toute disposition légale contraire.<sup>(6)</sup>
+
+### Modification du 15 octobre 2015
+
+<sup>8</sup> Les mandats des entités visées à l’alinéa 6, ainsi que ceux des commissions soumises à la présente loi, renouvelés dès le 1<sup>er</sup> juin 2014, prennent fin le 30 novembre 2018. Il en va de même pour la commission du barreau.<sup>(13)</sup>
+
+<sup>9</sup> L’alinéa 8 prime toute disposition légale contraire.<sup>(9)</sup>
+
+### Date Entrée en RSG Intitulé d'adoption vigueur A 2 20 L sur les commissions officielles 18.09.2009 01.12.2009 
 
 Modifications :
 
-| 1. n.t. : rectification selon 7C/1, B 2 05 (14/4) | 31.08.2010 | 31.08.2010 |
-|---|---|---|
-| 2. n.t. : rectification selon 7C/1, B 2 05 (19) | 01.01.2011 | 01.01.2011 |
-| 3. n.t. : 8/1a, 11/5 | 27.05.2011 | 27.09.2011 |
-| 4. n. : 23/4 | 23.09.2011 | 22.11.2011 |
-| 5. n. : 23/5 | 24.02.2012 | 29.02.2012 |
-| 6. n. : 23/6, 23/7 | 13.09.2012 | 01.10.2012 |
-| 7. n. : 15/3 | 12.10.2012 | 01.01.2013 |
-| 8. a. : 6/2a, 6/2b | 17.09.2015 | 01.01.2016 |
-| 9. n. : 13A, 23/8, 23/9; | 15.10.2015 | 19.12.2015 |
-
-n.t. : 2/1, 2/2; a. : 6/2a, 6/2b (d. : 6/2c-d >> 6/2a-b)
-
-| 10. n. : 6/2d | 13.11.2015 | 01.05.2016 |
-|---|---|---|
-| 11. n. : 6/2c | 29.01.2016 | 30.03.2016 |
-| 12. n.t. : 8/1a | 25.11.2016 | 01.01.2018 |
+- 1. n.t. : rectification selon 7C/1, B 2 05 31.08.2010 31.08.2010 (14/4)
+- 2. n.t. : rectification selon 7C/1, B 2 05 (19) 01.01.2011 01.01.2011
+- 3. n.t. : 8/1a, 11/5 27.05.2011 27.09.2011
+- 4. n. : 23/4 23.09.2011 22.11.2011
+- 5. n. : 23/5 24.02.2012 29.02.2012
+- 6. n. : 23/6, 23/7 13.09.2012 01.10.2012
+- 7. n. : 15/3 12.10.2012 01.01.2013
+- 8. a. : 6/2a, 6/2b 17.09.2015 01.01.2016
+- 9. n. : 13A, 23/8, 23/9; 15.10.2015 19.12.2015 n.t. : 2/1, 2/2;
+- a. : 6/2a, 6/2b (d. : 6/2c-d >> 6/2a-b)
+- 10. n. : 6/2d 13.11.2015 01.05.2016
+- 11. n. : 6/2c 29.01.2016 30.03.2016
+- 12. n.t. : 8/1a 25.11.2016 01.01.2018
+- 13. n.t. : 23/8 24.11.2017 27.01.2018
