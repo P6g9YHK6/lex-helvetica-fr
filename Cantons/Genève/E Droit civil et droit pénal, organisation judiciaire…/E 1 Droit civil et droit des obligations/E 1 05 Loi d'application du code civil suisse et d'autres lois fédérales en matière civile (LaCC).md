@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2017-04-15"
+version_date: "2018-02-01"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -138,40 +138,42 @@ Le Tribunal de protection de l'adulte et de l'enfant (ci-après : Tribunal de pr
 
 1 La compétence de la Cour de justice en matière d’adoption s’étend aux adoptions devant être prononcées en Suisse conformément à la Convention de La Haye sur la protection des enfants et la coopération en matière d’adoption internationale, du 29 mai 1993. 2 De même, la Cour de justice est le tribunal compétent au sens de la loi fédérale sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes, du 21 décembre 2007.
 
-##### Sous-section 4 Ministère public
+###### [Art. 7, 8](10) <a id="art-7"></a> <a id="art-8"></a>
 
-###### Art. 7 Ministère public <a id="art-7"></a>
+###### Section 2(10) Autres lois fédérales
 
-1 Le Ministère public est l’autorité compétente pour intenter action dans les cas suivants :
-
-- a) demande en dissolution d’une association (art. 78 CC);
-- b) action en annulation de mariage (art. 106 CC).
-
-2 Le Ministère public transmet d’office les avis de reconnaissance d’un enfant qu’il reçoit de l’état civil aux communes du canton compétentes pour attaquer la reconnaissance (art. 259, al. 2, ch. 3, et 260a CC). 3 Le Ministère public est l’autorité compétente pour défendre à l’action en paternité (art. 261, al. 2, CC).
-
-#### Section 2 Code des obligations
-
-##### Art. 8 Ministère public <a id="art-8"></a>
-
-Le Ministère public est l’autorité compétente pour intenter l’action en exécution d’une charge imposée dans l’intérêt public (art. 246, al. 2, CO).
-
-#### Section 3 Autres lois fédérales
-
-##### Art. 9 Accès aux données personnelles <a id="art-9"></a>
+###### Art. 9 Accès aux données personnelles <a id="art-9"></a>
 
 Le Tribunal de première instance, siégeant à huis clos, statue sur les actions en exécution du droit d’accès aux données personnelles (art. 15, al. 4, de la loi fédérale sur la protection des données, du 19 juin 1992).
 
-##### Art. 10 Partenariat enregistré <a id="art-10"></a>
+###### Art. 10 Partenariat enregistré <a id="art-10"></a>
 
-1 Le Tribunal de protection est l’autorité compétente pour accorder à un partenaire enregistré le droit d’entretenir des relations personnelles avec l’enfant d’un autre partenaire (art. 27, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004). 2 Le Ministère public est l’autorité compétente pour intenter l’action en annulation du partenariat enregistré (art. 9, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004). 3 L’expression « partenariat enregistré » ou « partenaire enregistré » s’entend dans l’ensemble de la législation cantonale comme se rapportant à la loi fédérale, sauf si le texte légal en dispose autrement. 4 Dans tous les domaines où le droit fédéral impose le traitement identique des partenaires enregistrés et des conjoints, les dispositions de la législation cantonale relatives aux personnes mariées s’appliquent par analogie aux partenaires enregistrés.
+1 Le Tribunal de protection est l’autorité compétente pour accorder à un partenaire enregistré le droit d’entretenir des relations personnelles avec l’enfant d’un autre partenaire (art. 27, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004). 2 L’expression « partenariat enregistré » ou « partenaire enregistré » s’entend dans l’ensemble de la législation cantonale comme se rapportant à la loi fédérale, sauf si le texte légal en dispose autrement.(10) 3 Dans tous les domaines où le droit fédéral impose le traitement identique des partenaires enregistrés et des conjoints, les dispositions de la législation cantonale relatives aux personnes mariées s’appliquent par analogie aux partenaires enregistrés.(10)
 
-##### Art. 11 Egalité entre femmes et hommes – Voies de droit <a id="art-11"></a>
+###### Art. 11 Egalité entre femmes et hommes – Voies de droit <a id="art-11"></a>
 
 Les litiges en matière d’égalité au sens de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, sont régis par la loi sur le Tribunal des prud’hommes, du 11 février 2010.
 
-##### Art. 12 Egalité entre femmes et hommes – Conciliation hors procédure <a id="art-12"></a>
+###### Art. 12 Egalité entre femmes et hommes – Conciliation hors procédure <a id="art-12"></a>
 
 1 Indépendamment de toute procédure, toute personne qui subit ou risque de subir une discrimination au sens des articles 3 et 4 de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, peut saisir l’autorité de conciliation instaurée par l’article 11, alinéa 3, de la loi sur le Tribunal des prud’hommes, du 11 février 2010. 2 Les parties comparaissent en personne. Elles peuvent se faire assister par un avocat, un mandataire professionnellement qualifié ou une personne de confiance. 3 L’autorité de conciliation s’efforce d’amener les parties à un accord. Elle peut proposer toute solution propre à prévenir ou à régler un litige. 4 Lorsque la tentative de conciliation aboutit, l’autorité de conciliation consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des parties. Chaque partie en reçoit une copie. La transaction a les effets d’une décision entrée en force. 5 La procédure est gratuite.
+
+###### Chapitre III(10) Autorités administratives
+
+###### Art. 12A(10) Autorités administratives <a id="art-12a"></a>
+
+1 Le département chargé de la sécurité est l’autorité compétente dans les cas suivants :
+
+- a) intenter l’action en dissolution d’une association (art. 78 CC);
+- b) intenter l’action en exécution d’une charge imposée dans l’intérêt public (art. 246, al. 2, du code des obligations).
+
+2 Le département chargé de la population est l’autorité compétente dans les cas suivants :
+
+- a) intenter l’action en annulation de mariage (art. 106 CC);
+- b) défendre à l’action en paternité (art. 261, al. 2, CC);
+- c) intenter l’action en annulation de partenariat enregistré (art. 9, al. 2, de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004).
+
+3 Le département compétent désigne l’office ou le service habilité à le représenter dans les procédures.
 
 ## Titre II Application du code de procédure civile
 
@@ -617,12 +619,10 @@ Les inventaires, rapports et comptes de curatelle sont conservés par le Tribuna
 
 ##### Art. 96 Intervention d'office <a id="art-96"></a>
 
-1 Les scellés peuvent être apposés d'office :
+Les scellés peuvent être apposés d'office :
 
 - a) s'il y a, parmi les créanciers ou prétendants à un droit dans la succession, des mineurs ou des interdits non représentés légalement ou dont le représentant légal est absent;
 - b) en cas d'absence du conjoint, du partenaire enregistré, ou d’un autre héritier.
-
-2 Ils doivent être apposés si le Ministère public le requiert.
 
 ##### Art. 97 Procès-verbal <a id="art-97"></a>
 
@@ -1130,7 +1130,7 @@ Tout propriétaire est tenu de supporter sur son fonds les points fixes et les s
 
 ###### Art. 185(3) Accès aux immeubles <a id="art-185"></a>
 
-1 Les personnes chargées de la mensuration officielle doivent pouvoir accéder aux biens-fonds, pénétrer dans les bâtiments, déplacer temporairement ou enlever des plantes et autres objets, dans la mesure nécessaire à l'exécution de leur activité. 2 Le propriétaire, le locataire ou l'occupant est avisé préalablement lorsque la mensuration est de nature à le gêner d'une manière notable, notamment lorsqu'il est nécessaire de pénétrer dans des immeubles ou d'enlever des choses. 3 Au besoin, à la demande de la direction (5), le Ministère public requiert l'assistance de la force publique.
+1 Les personnes chargées de la mensuration officielle doivent pouvoir accéder aux biens-fonds, pénétrer dans les bâtiments, déplacer temporairement ou enlever des plantes et autres objets, dans la mesure nécessaire à l'exécution de leur activité. 2 Le propriétaire, le locataire ou l'occupant est avisé préalablement lorsque la mensuration est de nature à le gêner d'une manière notable, notamment lorsqu'il est nécessaire de pénétrer dans des immeubles ou d'enlever des choses. 3 Au besoin, si le propriétaire, le locataire ou l’occupant n’obtempère pas malgré une mise en demeure, la direction de la mensuration officielle peut requérir l’assistance de la force publique.(10)
 
 ###### [Art. 186, 187, 188, 189, 190](3) <a id="art-186"></a> <a id="art-187"></a> <a id="art-188"></a> <a id="art-189"></a> <a id="art-190"></a>
 
@@ -1393,9 +1393,9 @@ Sont abrogées :
 - c) la loi sur les repères de la mensuration cadastrale, du 16 mars 1912; (3)
 - d) la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979. (3)
 
-### Art. 252(6) Disposition transitoire <a id="art-252"></a>
+### Art. 252(6) Dispositions transitoires(10) <a id="art-252"></a>
 
-Les articles 15, 22, alinéa 1, et 30 de la présente loi succèdent et correspondent, inchangés, aux articles de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, mentionnés à l’article 230, alinéa 2, lettre f, de la constitution de la République et canton de Genève, du 14 octobre 2012. Toute modification de ceux-ci est soumise à référendum en application de l’article 67, alinéa 2, lettre b, de la constitution de la République et canton de Genève, du 14 octobre 2012.
+1 Les articles 15, 22, alinéa 1, et 30 de la présente loi succèdent et correspondent, inchangés, aux articles de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, mentionnés à l’article 230, alinéa 2, lettre f, de la constitution de la République et canton de Genève, du 14 octobre 2012. Toute modification de ceux-ci est soumise à référendum en application de l’article 67, alinéa 2, lettre b, de la constitution de la République et canton de Genève, du 14 octobre 2012. Modifications du 3 novembre 2017 2 Le Ministère public reste compétent, jusqu’au jugement définitif et exécutoire, pour les procédures fondées sur les articles 7, 8 et 10, alinéa 2, encore pendantes à l’entrée en vigueur de la modification du 3 novembre 2017.(10)
 
 ### Art. 253 Entrée en vigueur <a id="art-253"></a>
 
@@ -1426,3 +1426,5 @@ Modifications :
 8\. n. : 22/5 24.11.2016 28.01.2017
 
 9\. n.t. : rectification selon 7C/1, B 2 05 (34/3, 94/2) 15.04.2017 15.04.2017
+
+10\. n. : chap. III du titre I, 12A, 252/2; 03.11.2017 01.02.2018 n.t. : 185/3, 252 (note); a. : sous-section 4 de la section 1 du chap. II du titre I, 7, section 2 du chap. II du titre I ( d. : section 3 du chap. II du titre I >> section 2 du chap. II du titre I), 8, 10/2 ( d. : 10/3-4 >> 10/2-3), 96/2
