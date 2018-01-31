@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -31,10 +31,9 @@
 | [414.110.18](414.110.18%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20d%27assistante%20et%20assistant%20en%20gestion.md) | Règlement concernant la filière d'assistante et assistant en gestion |  | 2007-08-01 | 2015-08-17 |
 | [414.110.21](414.110.21%20R%C3%A8glement%20des%20%C3%A9tudes%20pour%20la%20formation%20%C3%A0%20plein%20temps%20%28trois%20ans%2C%20voie%20CFC%2C%20cr%C3%A9ateur-cr%C3%A9atrice%E2%80%A6.md) | Règlement des études pour la formation à plein temps (trois ans, voie CFC, créateur-créatrice de vêtements) de l'Ecole d'arts appliqués du Centre interrégional de formation des Montagnes neuchâteloises |  | 2006-08-01 | 2013-08-01 |
 | [414.110.22](414.110.22%20R%C3%A8glement%20des%20%C3%A9tudes%20pour%20les%20formations%20%C3%A0%20plein%20temps%20%28quatre%20ans%2C%20voie%20CFC%29%20de%20l%27Ecole%20d%27arts%E2%80%A6.md) | Règlement des études pour les formations à plein temps (quatre ans, voie CFC) de l'Ecole d'arts appliqués du Centre interrégional de formation des Montagnes neuchâteloises |  | 2006-08-01 | 2013-08-01 |
-| [414.110.23](414.110.23%20R%C3%A8glement%20des%20%C3%A9tudes%20des%20personnes%20en%20formation%20au%20CIFOM-ET%20%28admission%2C%20promotion%2C%20proc%C3%A9dure%E2%80%A6.md) | Règlement des études des personnes en formation au CIFOM-ET (admission, promotion, procédure de qualification) |  | 2009-08-01 | 2015-08-17 |
+| [414.110.23](414.110.23%20R%C3%A8glement%20des%20fili%C3%A8res%20de%20formation%20initiale%20des%20%C3%A9coles%20techniques.md) | Règlement des filières de formation initiale des écoles techniques |  | 2009-08-01 | 2018-02-01 |
 | [414.110.24](414.110.24%20R%C3%A8glement%20concernant%20la%20formation%20de%20Designer%20dipl.%20ES%2C%20orientation%20Design%20de%20produit%E2%80%A6.md) | Règlement concernant la formation de Designer dipl. ES, orientation Design de produit, spécialisation Objets horlogers |  | 2009-08-01 | 2013-08-01 |
 | [414.110.26](414.110.26%20R%C3%A8glement%20organique%20du%20Centre%20cantonal%20de%20formation%20professionnelle%20du%20Littoral%20neuch%C3%A2telois%20%28CPLN%29.md) | Règlement organique du Centre cantonal de formation professionnelle du Littoral neuchâtelois (CPLN) |  | 2007-08-20 | 2007-08-20 |
-| [414.110.260](414.110.260%20R%C3%A8glement%20de%20l%27Ecole%20technique%20du%20CPLN%2C%20fili%C3%A8re%20de%20formation%20initiale%20en%20%C3%A9cole%20%C3%A0%20plein%20temps.md) | Règlement de l'Ecole technique du CPLN, filière de formation initiale en école à plein temps |  | 2009-08-01 | 2016-02-01 |
 | [414.111](414.111%20Loi%20sur%20le%20fonds%20pour%20la%20formation%20et%20le%20perfectionnement%20professionnels%20%28LFFPP%29.md) | Loi sur le fonds pour la formation et le perfectionnement professionnels | LFFPP | 2005-08-15 | 2016-01-01 |
 | [414.111.0](414.111.0%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20fonds%20pour%20la%20formation%E2%80%A6%20%28RFAPP%29.md) | Règlement d'exécution de la loi concernant la création d'un fonds pour la formation et le perfectionnement professionnels | RFAPP | 2005-01-01 | 2016-01-01 |
 | [414.111.1](414.111.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20la%20contribution%20au%20fonds%20pour%20la%20formation%20et%20le%20perfectionnement%E2%80%A6.md) | Arrêté fixant le montant de la contribution au fonds pour la formation et le perfectionnement professionnels |  | 2006-01-01 | 2016-01-01 |
