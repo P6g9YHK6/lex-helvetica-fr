@@ -4,7 +4,7 @@ nr: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 short: "LaLP"
 link: "https://www.lexfind.ch/fe/de/tol/31399"
-version_date: "2014-06-01"
+version_date: "2018-02-01"
 type: "Loi"
 in_force_since: "2002-06-19"
 source_format: "pdf"
@@ -115,7 +115,7 @@ Le préposé ou l'administration de la masse dressent des procès-verbaux consta
 
 ### Art. 18 Sanctions en cas de non comparution <a id="art-18"></a>
 
-1 Les offices et l’autorité de surveillance peuvent contraindre le débiteur ou le failli à se présenter devant eux lorsqu'ils estiment sa présence nécessaire. Ils peuvent le menacer de la peine prévue à l'article 292 du code pénal. 2 Si le débiteur ou le failli n'obtempère pas, les offices et l’autorité de surveillance peuvent requérir le Ministère public de le contraindre à se présenter. 3 Le Ministère public, sur cette réquisition, prend les mesures nécessaires. Il poursuit s'il y a lieu devant les tribunaux compétents ceux qui ne se sont pas conformés aux décisions des offices et de l’autorité de surveillance.
+1 Les offices et l’autorité de surveillance peuvent contraindre le débiteur ou le failli à se présenter devant eux lorsqu'ils estiment sa présence nécessaire. Ils peuvent le menacer de la peine prévue à l'article 292 du code pénal. 2 Si le débiteur ou le failli n’obtempère pas malgré une mise en demeure, les offices et l’autorité de surveillance peuvent requérir l’assistance de la force publique pour le contraindre à se présenter.(4)
 
 ## Chapitre V Dispositions finales et transitoires
 
@@ -143,3 +143,4 @@ Modifications :
 |---|---|---|
 | 2. n.t. : 5 | 04.10.2013 | 01.01.2014 |
 | 3. n.t. : 2/3 | 13.03.2014 | 01.06.2014 |
+| 4. n.t. : 18/2; a. : 18/3 | 03.11.2017 | 01.02.2018 |

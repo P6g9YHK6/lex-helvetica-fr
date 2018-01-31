@@ -4,7 +4,7 @@ nr: "K 1 65"
 title: "Loi sur les cimetières"
 short: "LCim"
 link: "https://www.lexfind.ch/fe/de/tol/31386"
-version_date: "2017-02-01"
+version_date: "2018-02-01"
 type: "Loi"
 in_force_since: "1999-03-20"
 source_format: "pdf"
@@ -67,7 +67,7 @@ Aucune inhumation ne peut être faite hors des lieux ordinaires de sépulture sa
 
 ## Art. 6(9) Incinérations(9) <a id="art-6"></a>
 
-1 L'incinération ne peut avoir lieu que dans un crématoire officiel. 2 L'incinération d'un corps exhumé avant l'échéance du délai légal prévu à l'article 4, alinéa 4, ne peut avoir lieu sans l'autorisation du Ministère public.
+L'incinération ne peut avoir lieu que dans un crématoire officiel.
 
 ## Art. 7 Cérémonies, offices et discours(9) <a id="art-7"></a>
 
@@ -133,7 +133,7 @@ Modifications :
 | 1. n.t. : 8/2b | 15.11.1958 | 01.04.1959 |
 |---|---|---|
 
-Création du RSG
+Création du rs/GE
 
 | 2. n.t. : dénomination du département (2) | 28.04.1994 | 25.06.1994 |
 |---|---|---|
@@ -150,3 +150,4 @@ Création du RSG
 | 10. n.t. : rectification selon 7C/1, B 2 05 (2) | 15.05.2014 | 15.05.2014 |
 |---|---|---|
 | 11. n. : 12; n.t. : 9A | 04.11.2016 | 01.02.2017 |
+| 12. a. : 6/2 | 03.11.2017 | 01.02.2018 |
