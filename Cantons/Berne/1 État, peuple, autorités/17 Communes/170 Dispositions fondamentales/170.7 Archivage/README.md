@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [170.711](170.711%20Ordonnance%20de%20Direction%20sur%20la%20gestion%20et%20l%27archivage%20des%20documents%20des%20collectivit%C3%A9s%E2%80%A6%20%28ODArch%20communes%29.md) | Ordonnance de Direction sur la gestion et l'archivage des documents des collectivités de droit public au sens de la loi sur les communes et de leurs établissements | ODArch communes | 2015-01-01 | 2016-07-01 ([BE 16-040](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2863/pdf_file)) |
+| [170.711](170.711%20Ordonnance%20de%20Direction%20sur%20la%20gestion%20et%20l%27archivage%20des%20documents%20des%20collectivit%C3%A9s%E2%80%A6%20%28ODArch%20communes%29.md) | Ordonnance de Direction sur la gestion et l'archivage des documents des collectivités de droit public au sens de la loi sur les communes et de leurs établissements | ODArch communes | 2015-01-01 | 2018-02-01 ([BE 18-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3131/pdf_file)) |
