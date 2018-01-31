@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 126](https://img.shields.io/badge/Actes-126-A3261F)
+![Actes: 127](https://img.shields.io/badge/Actes-127-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [21](21%20Code%20civil/) | Code civil | <details><summary>28 actes, voir le contenu</summary>📂 <a href="21%20Code%20civil/211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%20civil/">211</a> Dispositions complémentaires et d&#x27;exécution du code civil (27)<br>📄 <a href="21%20Code%20civil/210%20Code%20civil%20suisse%20%28CC%29.md">210</a> Code civil suisse du 10 décembre 1907</details> |
+| [21](21%20Code%20civil/) | Code civil | <details><summary>29 actes, voir le contenu</summary>📂 <a href="21%20Code%20civil/211%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%20civil/">211</a> Dispositions complémentaires et d&#x27;exécution du code civil (28)<br>📄 <a href="21%20Code%20civil/210%20Code%20civil%20suisse%20%28CC%29.md">210</a> Code civil suisse du 10 décembre 1907</details> |
 | [22](22%20Code%20des%20obligations/) | Code des obligations | <details><summary>38 actes, voir le contenu</summary>📂 <a href="22%20Code%20des%20obligations/221%20Dispositions%20compl%C3%A9mentaires%20et%20d%27ex%C3%A9cution%20du%20code%E2%80%A6/">221</a> Dispositions complémentaires et d&#x27;exécution du code des obligations (37)<br>📄 <a href="22%20Code%20des%20obligations/220%20Loi%20f%C3%A9d%C3%A9rale%20compl%C3%A9tant%20le%20Code%20civil%20suisse%20%28Livre%20cinqui%C3%A8me%20-%20Droit%20des%20obligations%29.md">220</a> Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)</details> |
 | [23](23%20Propri%C3%A9t%C3%A9%20intellectuelle%20et%20protection%20des%20donn%C3%A9es/) | Propriété intellectuelle et protection des données | <details><summary>33 actes, voir le contenu</summary>📂 <a href="23%20Propri%C3%A9t%C3%A9%20intellectuelle%20et%20protection%20des%20donn%C3%A9es/231%20Droit%20d%27auteur/">231</a> Droit d&#x27;auteur (5)<br>📂 <a href="23%20Propri%C3%A9t%C3%A9%20intellectuelle%20et%20protection%20des%20donn%C3%A9es/232%20Propri%C3%A9t%C3%A9%20industrielle/">232</a> Propriété industrielle (20)<br>📂 <a href="23%20Propri%C3%A9t%C3%A9%20intellectuelle%20et%20protection%20des%20donn%C3%A9es/235%20Protection%20des%20donn%C3%A9es/">235</a> Protection des données (8)</details> |
 | [24](24%20Concurrence%20d%C3%A9loyale/) | Concurrence déloyale | <details><summary>2 actes, voir le contenu</summary>📄 <a href="24%20Concurrence%20d%C3%A9loyale/241%20Loi%20f%C3%A9d%C3%A9rale%20contre%20la%20concurrence%20d%C3%A9loyale%20%28LCD%29.md">241</a> Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)<br>📄 <a href="24%20Concurrence%20d%C3%A9loyale/241.3%20Ordonnance%20concernant%20le%20droit%20de%20la%20Conf%C3%A9d%C3%A9ration%20d%27intenter%20une%20action%20dans%20le%20cadre%20de%20la%20loi%E2%80%A6.md">241.3</a> Ordonnance du 12 octobre 2011 concernant le droit de la Confédération d&#x27;intenter une action dans le cadre de la loi contre la concurrence déloyale</details> |
