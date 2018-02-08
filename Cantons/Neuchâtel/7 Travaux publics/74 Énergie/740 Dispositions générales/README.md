@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [740.1](740.1%20Loi%20sur%20l%27%C3%A9nergie%20%28LCEn%29.md) | Loi sur l'énergie | LCEn | 2002-01-01 | 2017-01-01 |
 | [740.10](740.10%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20l%27%C3%A9nergie%20%28RELCEn%29.md) | Règlement d'exécution de la loi cantonale sur l'énergie | RELCEn | 2003-01-01 | 2017-03-27 |
-| [740.10.01](740.10.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20l%E2%80%99approvisionnement%20en%20%C3%A9lectricit%C3%A9%20%28RELAEL%29.md) | Règlement d’exécution de la loi sur l’approvisionnement en électricité | RELAEL | 2018-01-01 | 2018-01-01 |
 | [740.100](740.100%20Arr%C3%AAt%C3%A9%20relatif%20aux%20subventions%20dans%20le%20domaine%20de%20l%E2%80%99%C3%A9nergie%20%28ASUBEn%29.md) | Arrêté relatif aux subventions dans le domaine de l’énergie | ASUBEn | 2006-01-01 | 2018-01-01 |
 | [740.101](740.101%20Loi%20sur%20l%E2%80%99approvisionnement%20en%20%C3%A9lectricit%C3%A9%20%28LAEL%29.md) | Loi sur l’approvisionnement en électricité | LAEL | 2018-01-01 | 2018-01-01 |
 | [740.101.0](740.101.0%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20l%E2%80%99approvisionnement%20en%20%C3%A9lectricit%C3%A9%20%28RELAEL%29.md) | Règlement d’exécution de la loi sur l’approvisionnement en électricité | RELAEL | 2018-01-01 | 2018-01-01 |
