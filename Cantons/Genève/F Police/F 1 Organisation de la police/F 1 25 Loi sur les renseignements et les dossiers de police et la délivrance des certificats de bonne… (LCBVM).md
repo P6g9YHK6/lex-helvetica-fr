@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2017-04-15"
+version_date: "2018-02-20"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1(2) Constitution des dossiers de police <a id="art-1"></a>
 
-Principe 1 La police organise et gère les dossiers et fichiers en rapport avec l’exécution des tâches lui incombant aux termes de l’article 1 de la loi sur la police, du 9 septembre 2014. (27) Données personnelles 2 Les dossiers et fichiers de police peuvent comporter des données personnelles en conformité avec la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(14) 3 La police peut traiter des données personnelles sensibles et établir des profils de personnalité dans la mesure où la prévention des crimes et délits ou la répression des infractions l’imposent.(14) 4 Sur demande motivée d'une des autorités citées à l'alinéa 1, le service de police compétent en matière de renseignements (28) fournit un rapport portant sur les affaires mentionnées dans une fiche de renseignements, indiquant notamment les suites judiciaires qui leur ont le cas échéant été données.(14)
+Principe 1 La police organise et gère les dossiers et fichiers en rapport avec l’exécution des tâches lui incombant aux termes de l’article 1 de la loi sur la police, du 9 septembre 2014. (27) Données personnelles 2 Les dossiers et fichiers de police peuvent comporter des données personnelles en conformité avec la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(14) 3 La police peut traiter des données personnelles sensibles et établir des profils de personnalité dans la mesure où la prévention des crimes et délits ou la répression des infractions l’imposent.(14) 4 Sur demande motivée d'une des autorités citées à l'article 4, alinéa 1, (31) le service de police compétent en matière de renseignements (28) fournit un rapport portant sur les affaires mentionnées dans une fiche de renseignements, indiquant notamment les suites judiciaires qui leur ont le cas échéant été données.(14)
 
 ### Art. 1A(2) Secret <a id="art-1a"></a>
 
@@ -67,7 +67,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 - g) l’office cantonal de la protection de la population et des affaires militaires (24) en exécution des prescriptions légales fédérales;
 - h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des institutions publiques;
 - i) les communes genevoises pour les naturalisations;
-- j) le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse (25) et le service de protection de l’adulte (25), en vue de l’application du code civil, de la loi sur l’office de l’enfance et de la jeunesse(25), du 28 juin 1958, de la loi sur l’accueil et le placement d’enfants hors du foyer familial, du 27 janvier 1989, et de la loi sur les violences domestiques, du 16 septembre 2005;(23)
+- j) le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse et le service de protection de l’adulte, en vue de l’application du code civil suisse, de la loi sur l’enfance et la jeunesse, du 1er mars 2018, et de la loi sur les violences domestiques, du 16 septembre 2005; (32)
 - k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005; (17)
 - l) le service de la consommation et des affaires vétérinaires. (20)
 
@@ -192,3 +192,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 | 28. n.t. : rectification selon 7C/1, B 2 05 (1/4, 4/1 phr. 1) | 15.11.2014 | 15.11.2014 |
 | 29. n.t. : rectification selon 7C/1, B 2 05 (7/2) | 01.01.2017 | 01.01.2017 |
 | 30. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 3A/3, 3B/1, 3B/2, 3B/4, 3C/1, 5/1, 6/1, 15) | 15.04.2017 | 15.04.2017 |
+| 31. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 20.02.2018 | 20.02.2018 |
