@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [531.215.11](531.215.11%20Ordonnance%20sur%20le%20stockage%20obligatoire%20d%27aliments%20et%20de%20fourrages.md) | Ordonnance du 10 mai 2017 sur le stockage obligatoire d'aliments et de fourrages |  | 2017-06-01 | 2017-06-01 ([RO 2017 3135](https://fedlex.data.admin.ch/eli/oc/2017/310)) |
+| [531.215.11](531.215.11%20Ordonnance%20sur%20le%20stockage%20obligatoire%20d%27aliments%20et%20de%20fourrages.md) | Ordonnance du 10 mai 2017 sur le stockage obligatoire d'aliments et de fourrages |  | 2017-06-01 | 2018-03-01 ([RO 2018 697](https://fedlex.data.admin.ch/eli/oc/2018/83)) |
