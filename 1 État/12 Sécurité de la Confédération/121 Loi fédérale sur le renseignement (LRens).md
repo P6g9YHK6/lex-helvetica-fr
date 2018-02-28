@@ -3,8 +3,8 @@ sr: "121"
 title: "Loi fédérale du 25 septembre 2015 sur le renseignement (LRens)"
 short: "LRens"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20170901/fr"
-version_date: "2017-09-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20180301/fr"
+version_date: "2018-03-01"
 type: "Loi fédérale"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
@@ -15,7 +15,7 @@ source_format: "doc"
 
 (LRens)
 
-du 25 septembre 2015 (Etat le 1er septembre 2017)
+du 25 septembre 2015 (Etat le 1er mars 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -349,9 +349,10 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 - a. aux personnes physiques ou morales qui effectuent des transports à titre professionnel, qui mettent des moyens de transport à la disposition de tiers ou qui servent d’intermédiaire: des informations au sujet des prestations qu’elles ont fournies;
 - b. aux exploitants privés d’infrastructures de sécurité telles que des appareils permettant d’enregistrer et de transmettre des images: des enregistrements, y compris de l’espace public.
 
-<sup>2</sup> Le SRC peut au surplus obtenir les données visées à l’art. 14 de la loi fédérale du 6 octobre 2000 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^art_25obligations-1].
+<sup>2</sup> Le SRC peut au surplus obtenir les données visées à l’art. 15 de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^art_25obligations-1].[^art_25obligations-2]
 
 [^art_25obligations-1]: RS 780.1
+[^art_25obligations-2]: Nouvelle teneur selon l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 
 ### Section 4 Mesures de recherche soumises à autorisation
 
@@ -359,7 +360,8 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 
 <sup>1</sup> Les mesures suivantes sont soumises à autorisation:
 
-- a. la surveillance de la correspondance par poste et la correspondance par télécommunication conformément à la LSCPT[^art_26types-1];
+- a. [^art_26types-1] faire surveiller la correspondance par poste et la correspondance par télécommunication et exiger les données secondaires issues de la correspondance par poste et télécommunication conformément à la LSCPT[^art_26types-2];
+- abis. [^art_26types-3]utiliser des appareils techniques particuliers pour surveiller la correspondance par télécommunication, pour saisir des communications, identifier une personne ou une chose ou encore déterminer leur emplacement, lorsque les mesures de surveillance prévues à la let. a sont restées vaines, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles et que les autorisations nécessaires ressortissant au droit sur les télécommunications sont disponibles pour lesdits appareils;
 - b. l’utilisation des appareils de localisation pour déterminer la position et les déplacements de personnes ou d’objets;
 - c. l’utilisation des appareils de surveillance pour écouter ou enregistrer des propos non publics ou pour observer ou enregistrer des événements se produisant dans des lieux non publics ou dans des lieux qui ne sont pas librement accessibles;
 - d. l’infiltration dans des systèmes et des réseaux informatiques dans les buts suivants:
@@ -369,7 +371,9 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 
 <sup>2</sup> Ces mesures sont exécutées secrètement et à l’insu des personnes concernées.
 
-[^art_26types-1]: RS 780.1
+[^art_26types-1]: Nouvelle teneur selon l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^art_26types-2]: RS 780.1
+[^art_26types-3]: Introduite par l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
 
 #### Art. 27 Principe <a id="art-27"></a>
 
