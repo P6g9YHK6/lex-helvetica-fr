@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [152.040.1](152.040.1%20Ordonnance%20cantonale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28OCPD%29.md) | Ordonnance cantonale sur la protection des données | OCPD | 2009-01-01 | 2009-01-01 |
 | [152.040.2](152.040.2%20Ordonnance%20de%20Direction%20concernant%20la%20s%C3%BBret%C3%A9%20de%20l%E2%80%99information%20et%20la%20protection%20des%20donn%C3%A9es%20%28OD%20SIPD%29.md) | Ordonnance de Direction concernant la sûreté de l’information et la protection des données | OD SIPD | 2011-04-01 | 2011-04-01 |
 | [152.041.1](152.041.1%20Ordonnance%20sur%20la%20communication%20de%20donn%C3%A9es%20personnelles%20%28OCDP%29.md) | Ordonnance sur la communication de données personnelles | OCDP | 2006-02-01 | 2015-01-01 |
+| [152.042](152.042%20Ordonnance%20sur%20les%20technologies%20de%20l%E2%80%99information%20et%20de%20la%20communication%20de%20l%E2%80%99administration%E2%80%A6%20%28OTIC%29.md) | Ordonnance sur les technologies de l’information et de la communication de l’administration cantonale | OTIC | 2018-03-01 | 2018-03-01 |
 | [152.05](152.05%20Loi%20sur%20les%20fichiers%20centralis%C3%A9s%20de%20donn%C3%A9es%20personnelles%20%28LFDP%29.md) | Loi sur les fichiers centralisés de données personnelles | LFDP | 2007-07-01 | 2013-01-01 |
 | [152.051](152.051%20Ordonnance%20sur%20la%20plate-forme%20des%20syst%C3%A8mes%20des%20registres%20communaux%20%28O%20GERES%29.md) | Ordonnance sur la plate-forme des systèmes des registres communaux | O GERES | 2008-06-01 | 2016-08-01 ([BE 16-042](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2867/pdf_file)) |
 | [152.061](152.061%20Ordonnance%20sur%20le%20cr%C3%A9dit%20de%20repr%C3%A9sentation%20du%20Conseil-ex%C3%A9cutif.md) | Ordonnance sur le crédit de représentation du Conseil-exécutif |  | 1998-01-01 | 2010-01-01 |
