@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -25,4 +25,5 @@
 | [211.613](211.613%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20par%20%C3%A9tages.md) | Arrêté relatif à la propriété par étages |  | 1966-11-01 | 1966-11-01 |
 | [211.620](211.620%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20vigueur%20du%20registre%20foncier%20dans%20la%20commune%20de%20Bister%2C%20lot%201%20%283R%29%E2%80%A6.md) | Arrêté concernant la mise en vigueur du registre foncier dans la commune de Bister, lot 1 (3R) et lot 2 (SAU), plans 1-9 de la mensuration officielle |  | 2014-06-01 | 2014-06-01 |
 | [211.621](211.621%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20vigueur%20du%20registre%20foncier%20dans%20la%20commune%20de%20Eggerberg%2C%20lots%201%20%285R%29%20%E2%80%A6.md) | Arrêté concernant la mise en vigueur du registre foncier dans la commune de Eggerberg, lots 1 (5R) - 2 - 3 - 4, plans 1-21 de la mensuration officielle, sauf la parcelle no. 309 fol. 3 |  | 2016-03-01 | 2016-03-01 |
+| [211.622](211.622%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20en%20vigueur%20du%20registre%20foncier%20dans%20la%20commune%20de%20Fieschertal%2C%20lots%201%20%284R%29%E2%80%A6.md) | Arrêté concernant la mise en vigueur du registre foncier dans la commune de Fieschertal, lots 1 (4R) - 2 - 3, plans 1-21 de la mensuration officielle |  | 2018-03-01 | 2018-03-01 |
 | [211.7](211.7%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20g%C3%A9oinformation%20%28LcG%C3%A9o%29.md) | Loi d'application de la loi fédérale sur la géoinformation | LcGéo | 2016-07-01 | 2016-07-01 |
