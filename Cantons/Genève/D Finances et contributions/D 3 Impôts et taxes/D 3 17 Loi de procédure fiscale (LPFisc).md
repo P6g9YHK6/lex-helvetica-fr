@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2017-01-01"
+version_date: "2018-03-24"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -88,7 +88,7 @@ L’inventaire est établi et les scellés apposés par l’autorité compétent
 
 ##### Art. 12(2) Exceptions au secret fiscal <a id="art-12"></a>
 
-En faveur des autorités cantonales 1 Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur les bourses et prêts d'études, du 17 décembre 2009; de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 24 janvier 2014(29); du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1er mars 1996; de la loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale, du 28 juillet 2010; de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; de la loi sur le revenu déterminant unifié, du 19 mai 2005(31); de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(27) a) au personnel du service des bourses et prêts d'études; (16)
+En faveur des autorités cantonales 1 Le département est autorisé à communiquer les renseignements nécessaires à l'application de la loi sur les bourses et prêts d'études, du 17 décembre 2009; de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012; de la loi sur la statistique publique cantonale, du 24 janvier 2014(29); du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1er mars 1996; de la loi sur l’administration des communes, du 13 avril 1984(34); de la loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale, du 28 juillet 2010; de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; de la loi sur le revenu déterminant unifié, du 19 mai 2005(31); de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(27) a) au personnel du service des bourses et prêts d'études; (16)
 
 - b) au personnel du service de l’assurance-maladie;
 - c) à la commission des allocations spéciales, à la chambre des assurances sociales et à la chambre administrative de la Cour de justice pour l'instruction des cas dont ils sont saisis;(20)
@@ -99,10 +99,10 @@ En faveur des autorités cantonales 1 Le département est autorisé à communiqu
 - h) au Tribunal administratif de première instance(21) pour l'instruction des cas en matière fiscale dont il est saisi; (12)
 - i) au personnel de l'Hospice général chargé de l'application de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007; (22)
 - j) au personnel des caisses d’allocations familiales;
-- k) aux magistrats communaux qui ont accès au rôle des contribuables domiciliés ou exerçant une activité sur le territoire de leur commune ainsi qu’au personnel désigné par eux;
+- k) aux magistrats communaux qui ont accès au rôle des contribuables et sont informés sur demande du montant des centimes additionnels communaux dus par chaque contribuable de leur commune pour une période fiscale donnée;(34)
 - l) (8)
 - m) au personnel de la caisse cantonale genevoise de compensation;
-- n) au personnel du service des prestations complémentaires chargé d'appliquer la législation sur les prestations fédérales et cantonales complémentaires à l'AVS-AI, ainsi que sur les prestations complémentaires familiales;(23)
+- n) au personnel du service des prestations complémentaires chargé d'appliquer la législation sur les prestations fédérales et cantonales complémentaires à l'AVS/AI, ainsi que sur les prestations complémentaires familiales;(23)
 - o) au personnel de l’office cantonal de l’assurance-invalidité chargé d’appliquer la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;
 - p) à l’office cantonal de l’inspection et des relations du travail (5);
 - q) au personnel de l’autorité compétente chargée de l’application de la loi sur l’énergie, du 18 septembre 1986;
@@ -669,3 +669,5 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 32\. n.t. : 34/3 29.01.2016 30.03.2016
 
 33\. n.: 34/1e; n.t. : 34/2; a. : 34/4 04.11.2016 01.01.2017
+
+34\. n.t. : Adjonction de « de la loi sur l'administration des communes, du 13 avril 1984 » : 12/1 phr. 1; 25.01.2018 24.03.2018 n.t. : 12/1k
