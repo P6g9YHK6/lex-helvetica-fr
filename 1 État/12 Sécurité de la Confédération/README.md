@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -23,7 +23,6 @@
 | [121.1](121.1%20Ordonnance%20sur%20le%20service%20de%20renseignement%20%28Ordonnance%20sur%20le%20renseignement%2C%20ORens%29.md) | Ordonnance du 16 août 2017 sur le service de renseignement (Ordonnance sur le renseignement, ORens) | ORens | 2017-09-01 | 2017-09-01 ([RO 2017 4151](https://fedlex.data.admin.ch/eli/oc/2017/495)) |
 | [121.2](121.2%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%27information%20et%20les%20syst%C3%A8mes%20de%20stockage%20de%20donn%C3%A9es%20du%20Service%E2%80%A6%20%28OSIS-SRC%29.md) | Ordonnance du 16 août 2017 sur les systèmes d'information et les systèmes de stockage de données du Service de renseignement de la Confédération (OSIS-SRC) | OSIS-SRC | 2017-09-01 | 2017-09-01 ([RO 2017 4193](https://fedlex.data.admin.ch/eli/oc/2017/496)) |
 | [121.3](121.3%20Ordonnance%20sur%20la%20surveillance%20des%20activit%C3%A9s%20de%20renseignement%20%28OSRens%29.md) | Ordonnance du 16 août 2017 sur la surveillance des activités de renseignement (OSRens) | OSRens | 2017-09-01 | 2017-09-01 ([RO 2017 4231](https://fedlex.data.admin.ch/eli/oc/2017/497)) |
-| [121.31](121.31%20R%C3%A8glement%20interne%20de%20l%27Autorit%C3%A9%20de%20surveillance%20ind%C3%A9pendante%20des%20activit%C3%A9s%20de%20renseignement.md) | Règlement interne du 26 février 2018 de l'Autorité de surveillance indépendante des activités de renseignement |  | 2018-03-15 | 2018-03-15 ([RO 2018 953](https://fedlex.data.admin.ch/eli/oc/2018/133)) |
 | [122](122%20Loi%20f%C3%A9d%C3%A9rale%20interdisant%20les%20groupes%20%C2%ABAl-Qa%C3%AFda%C2%BB%20et%20%C2%ABEtat%20islamique%C2%BB%20et%20les%20organisations%20apparent%C3%A9es.md) | Loi fédérale du 12 décembre 2014 interdisant les groupes «Al-Qaïda» et «Etat islamique» et les organisations apparentées |  | 2015-01-01 | 2015-01-01 ([RO 2014 4565](https://fedlex.data.admin.ch/eli/oc/2014/764)) |
 | [124](124%20Ordonnance%20sur%20l%27engagement%20d%27entreprises%20de%20s%C3%A9curit%C3%A9%20priv%C3%A9es%20par%20des%20autorit%C3%A9s%20f%C3%A9d%C3%A9rales%20pour%E2%80%A6.md) | Ordonnance du 24 juin 2015 sur l'engagement d'entreprises de sécurité privées par des autorités fédérales pour l'exécution de tâches en matière de protection (Ordonnance sur l'engagement d'entreprises de sécurité, OESS) | OESS | 2015-09-01 | 2015-10-20 ([RO 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
 | [125](125%20Ordonnance%20concernant%20le%20port%20d%27uniformes%20%C3%A9trangers%20en%20Suisse%20et%20de%20l%27uniforme%20militaire%20suisse%E2%80%A6.md) | Ordonnance du 4 novembre 1970 concernant le port d'uniformes étrangers en Suisse et de l'uniforme militaire suisse à l'étranger |  | 1971-01-01 | 2001-10-01 ([RO 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
