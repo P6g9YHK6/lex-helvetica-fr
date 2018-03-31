@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [0.311.32](0.311.32%20Convention%20internationale%20relative%20%C3%A0%20la%20r%C3%A9pression%20de%20la%20traite%20des%20blanches%20%28avec%20prot.%20de%20cl%C3%B4ture%29.md) | Convention internationale du 4 mai 1910 relative à la répression de la traite des blanches (avec prot. de clôture) |  | 1926-02-01 | 2017-04-05 ([RO 2004 3711](https://fedlex.data.admin.ch/eli/oc/2004/517)) |
 | [0.311.33](0.311.33%20Convention%20internationale%20pour%20la%20suppression%20de%20la%20traite%20des%20femmes%20et%20des%20enfants%20%28avec%20acte%20final%29.md) | Convention internationale du 30 septembre 1921 pour la suppression de la traite des femmes et des enfants (avec acte final) |  | 1926-02-01 | 2016-06-23 ([RO 2016 2369](https://fedlex.data.admin.ch/eli/oc/2016/384)) |
 | [0.311.34](0.311.34%20Convention%20relative%20%C3%A0%20la%20r%C3%A9pression%20de%20la%20traite%20des%20femmes%20majeures%20%281933%29.md) | Convention du 11 octobre 1933 relative à la répression de la traite des femmes majeures |  | 1934-09-15 | 2016-11-04 ([RO 2016 3857](https://fedlex.data.admin.ch/eli/oc/2016/649)) |
+| [0.311.35](0.311.35%20Convention%20du%20Conseil%20de%20l%27Europe%20sur%20la%20pr%C3%A9vention%20et%20la%20lutte%20contre%E2%80%A6%20%28Convention%20d%27Istanbul%29.md) | Convention du Conseil de l'Europe du 11 mai 2011 sur la prévention et la lutte contre la violence à l'égard des femmes et la violence domestique (Convention d'Istanbul) (avec annexe) |  | 2018-04-01 | 2018-04-01 ([RO 2018 1119](https://fedlex.data.admin.ch/eli/oc/2018/168)) |
 | [0.311.37](0.311.37%20Convention%20relative%20%C3%A0%20l%27esclavage%20%281926%29.md) | Convention du 25 septembre 1926 relative à l'esclavage |  | 1930-11-01 | 2017-03-31 ([RO 1954 323](https://fedlex.data.admin.ch/eli/oc/1954/315_323_208)) |
 | [0.311.371](0.311.371%20Convention%20compl%C3%A9mentaire%20relative%20%C3%A0%20l%27abolition%20de%20l%27esclavage%2C%20de%20la%20traite%20des%20esclaves%E2%80%A6%20%281956%29.md) | Convention complémentaire du 7 septembre 1956 relative à l'abolition de l'esclavage, de la traite des esclaves et des institutions et pratiques analogues à l'esclavage |  | 1964-07-28 | 2017-04-04 ([RO 1965 137](https://fedlex.data.admin.ch/eli/oc/1965/133_137_137)) |
 | [0.311.40](0.311.40%20Convention%20du%20Conseil%20de%20l%27Europe%20sur%20la%20protection%20des%20enfants%20contre%20l%27exploitation%E2%80%A6%20%282007%29.md) | Convention du Conseil de l'Europe du 25 octobre 2007 sur la protection des enfants contre l'exploitation et les abus sexuels |  | 2014-07-01 | 2016-07-28 ([RO 2016 2893](https://fedlex.data.admin.ch/eli/oc/2016/479)) |
