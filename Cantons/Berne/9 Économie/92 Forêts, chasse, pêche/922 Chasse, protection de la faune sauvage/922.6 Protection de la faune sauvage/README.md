@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [922.63](922.63%20Ordonnance%20sur%20la%20protection%20de%20la%20faune%20sauvage%20%28OPFS%29.md) | Ordonnance sur la protection de la faune sauvage | OPFS | 2004-01-01 | 2010-01-01 |
+| [922.63](922.63%20Ordonnance%20sur%20la%20protection%20de%20la%20faune%20sauvage%20%28OPFS%29.md) | Ordonnance sur la protection de la faune sauvage | OPFS | 2004-01-01 | 2018-04-01 ([BE 18-011](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3137/pdf_file)) |
