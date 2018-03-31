@@ -4,7 +4,7 @@ nr: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 short: "LAMat"
 link: "https://www.lexfind.ch/fe/de/tol/31290"
-version_date: "2014-06-01"
+version_date: "2018-04-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -73,20 +73,20 @@ Dans la mesure où la présente loi ne contient pas de dispositions expresses, l
 
 ## Chapitre III Allocation d'adoption
 
-### Art. 7 Conditions de l'allocation d'adoption <a id="art-7"></a>
+### Art. 7(8) Conditions de l'allocation d'adoption <a id="art-7"></a>
 
 1 En cas de placement d’un enfant en vue de son adoption, les prestations sont accordées aux futurs parents adoptifs si, à la date du placement :
 
-- a) l’enfant a moins de huit ans révolus;
-- b) l’enfant n’est pas celui du conjoint selon l’article 264a, alinéa 3, du Code civil;
+- a) l’enfant a moins de 8 ans révolus;
+- b) l’enfant n’est pas celui du conjoint, du partenaire enregistré ou de la personne avec laquelle il mène de fait une vie de couple au sens de l’article 264c, alinéa 1, du code civil suisse;
 - c) la personne assurée est en possession de l’autorisation, le cas échéant provisoire, d’accueillir un enfant;
 - d) le parent qui demande l’allocation cesse effectivement le travail pendant le congé d’adoption.
 
-2 En cas d’adoption conjointe ou d’adoption simultanée de plusieurs enfants, les futurs parents adoptifs ne peuvent prétendre qu’une seule fois aux prestations. Celles-ci doivent être versées à la même personne. Les époux choisissent lequel d’entre eux en sera le bénéficiaire.
+2 En cas d’adoption conjointe ou d’adoption simultanée de plusieurs enfants, les futurs parents adoptifs ne peuvent prétendre qu’une seule fois aux prestations. Celles-ci doivent être versées à la même personne. Les parents adoptifschoisissent lequel d’entre eux en est le bénéficiaire.
 
 ### Art. 8 Durée du droit et montant maximal <a id="art-8"></a>
 
-1 Lorsqu’un enfant est placé en vue de son adoption, la future mère ou le futur père adoptif a droit à une allocation pendant 112 jours, à concurrence du gain maximal assuré défini à l'article 10, alinéa 3, de la présente loi. 2 Sont réservées les prestations plus étendues prévues par le droit cantonal, par les conventions collectives de travail ou le contrat individuel de travail.
+1 Lorsqu’un enfant est placé en vue de son adoption, le futur parent adoptif a droit à une allocation pendant 112 jours, à concurrence du gain maximal assuré défini à l’article 10, alinéa 3, de la présente loi.(8) 2 Sont réservées les prestations plus étendues prévues par le droit cantonal, par les conventions collectives de travail ou le contrat individuel de travail.
 
 ### Art. 9 Primauté des indemnités fédérales et d'autres indemnités sur les allocations d'adoption <a id="art-9"></a>
 
@@ -222,3 +222,4 @@ Modifications :
 | 5. n.t. : 20, 23/3 | 26.09.2010 | 01.01.2011 |
 | 6. a. : 13/6 | 13.03.2014 | 01.06.2014 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (17/2) | 15.05.2014 | 15.05.2014 |
+| 8. n.t. : 7, 8/1 | 26.01.2018 | 01.04.2018 |
