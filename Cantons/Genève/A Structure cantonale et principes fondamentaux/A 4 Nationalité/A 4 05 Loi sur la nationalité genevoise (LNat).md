@@ -4,7 +4,7 @@ nr: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 short: "LNat"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2017-06-01"
+version_date: "2018-04-04"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
@@ -27,7 +27,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 1 La nationalité genevoise et le droit de cité communal s’acquièrent et se perdent :
 
 - a) par un Confédéré ou un Genevois aux conditions fixées par la présente loi;
-- b) par un étranger aux conditions fixées par le droit fédéral, plus particulièrement par la loi fédérale, du 29 septembre 1952, sur l’acquisition et la perte de la nationalité (ci-après : loi fédérale) et le code civil suisse, de même qu’à celles qui sont fixées dans la présente loi. Modes d’acquisition
+- b) par un étranger aux conditions fixées par le droit fédéral, plus particulièrement par la loi fédérale sur la nationalité suisse, du 20 juin 2014 (ci-après : la loi fédérale), et le code civil suisse, de même qu’à celles qui sont fixées dans la présente loi.(13) Modes d’acquisition
 
 2 Ces droits s’acquièrent et se perdent selon les cas :
 
@@ -39,22 +39,15 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Chapitre I Acquisition par le seul effet de la loi
 
-#### Art. 2 Enfant <a id="art-2"></a>
+#### Art. 2(13) Enfant <a id="art-2"></a>
 
-1 Est Genevois dès sa naissance :
+L’acquisition de la nationalité genevoise et de la nationalité suisse par le seul effet de la loi est régie par la loi fédérale et le code civil suisse, sous réserve de l’article 4 de la présente loi.
 
-- a) l’enfant de conjoints dont l’un au moins est Genevois, sous réserve des articles 4 et 57a de la loi fédérale;
-- b) l’enfant d’une citoyenne genevoise qui n’est pas mariée avec le père de cet enfant.
-
-2 Un enfant étranger ou confédéré mineur acquiert la nationalité genevoise comme si l’acquisition était intervenue dès sa naissance lorsque le père est citoyen genevois et épouse la mère ultérieurement.
-
-#### Art. 3 Enfant adopté <a id="art-3"></a>
-
-Le mineur confédéré ou étranger adopté par un Genevois acquiert la nationalité genevoise, sous réserve de l’article 57a de la loi fédérale.
+#### Art. 3(13) <a id="art-3"></a>
 
 #### Art. 4 Enfant trouvé <a id="art-4"></a>
 
-1 L’enfant de filiation inconnue trouvé sur le territoire du canton acquiert la nationalité genevoise et le droit de cité de la commune dans laquelle il a été abandonné. 2 Après avis du conseil administratif ou du maire, le Conseil d’Etat constate, par arrêté, la nationalité genevoise de l’enfant et son droit de cité communal.
+1 L’enfant de filiation inconnue trouvé sur le territoire du canton acquiert la nationalité genevoise et le droit de cité de la commune dans laquelle il a été trouvé. (13) 2 Après avis du conseil administratif ou du maire, le Conseil d’Etat constate, par arrêté, la nationalité genevoise de l’enfant et son droit de cité communal.
 
 ### Chapitre II Acquisition par décision de l’autorité cantonale
 
@@ -91,14 +84,14 @@ L’acquisition de la nationalité genevoise prend effet :
 
 ##### Art. 11 Conditions <a id="art-11"></a>
 
-1 L’étranger qui remplit les conditions du droit fédéral peut demander la nationalité genevoise s’il a résidé 2 ans dans le canton d’une manière effective, dont les 12 mois précédant l’introduction de sa demande. 2 Il peut présenter une demande de naturalisation quel que soit le titre de séjour dont il bénéficie. (6) 3 Il doit en outre résider effectivement en Suisse et être au bénéfice d’un titre de séjour valable pendant toute la durée de la procédure. Le Conseil d’Etat détermine les cas dans lesquels des exceptions à l’exigence du titre de séjour valable peuvent être admises.(9) 4 Il doit s’acquitter de l’émolument prévu à l’article 22 de la présente loi.
+1 L’étranger qui remplit les conditions du droit fédéral peut demander la nationalité genevoise s’il a résidé 2 ans dans le canton d’une manière effective, dont les 12 mois précédant l’introduction de sa demande. 2 Il peut présenter une demande de naturalisation s’il est titulaire d’une autorisation d’établissement. (13) 3 Il doit en outre résider effectivement en Suisse et être au bénéfice de l’autorisation d’établissement en cours de validité pendant toute la durée de la procédure. (13) 4 Il doit s’acquitter de l’émolument prévu à l’article 22 de la présente loi.
 
 ##### Art. 12 Aptitudes <a id="art-12"></a>
 
 Le candidat étranger doit en outre remplir les conditions suivantes :
 
 - a) avoir avec le canton des attaches qui témoignent de son adaptation au mode de vie genevois;
-- b) ne pas avoir été l’objet d’une ou de plusieurs condamnations révélant un réel mépris de nos lois;
+- b) respecter la sécurité et l’ordre publics;(13)
 - c) jouir d’une bonne réputation;
 - d) avoir une situation permettant de subvenir à ses besoins et à ceux des membres de sa famille dont il a la charge;
 - e) ne pas être, par sa faute ou par abus, à la charge des organismes responsables de l’assistance publique;
@@ -124,7 +117,7 @@ L'étranger âgé de moins de 25 ans doit obtenir, sous forme de préavis, le co
 
 ##### Art. 18 Décision du Conseil d’Etat <a id="art-18"></a>
 
-1 Dans tous les cas, le Conseil d'Etat examine le préavis du conseil administratif ou du maire, ou la délibération du conseil municipal. Il statue par arrêté; sa décision, communiquée également à la commune concernée, est motivée en cas de refus.(8) 2 (12) 3 S’il admet la demande d’un étranger, âgé de moins de 25 ans, qui satisfait aux conditions légales, sa décision est définitive. 4 S’il admet la demande d’un étranger, âgé de plus de 25 ans, sa décision est définitive. (12)
+1 Dans tous les cas, le Conseil d'Etat examine le préavis du conseil administratif ou du maire, ou la délibération du conseil municipal. Il statue par arrêté; sa décision, communiquée également à la commune concernée, est motivée en cas de refus.(8) 2 L’arrêté du Conseil d’Etat doit intervenir, au plus tard, dans un délai d’un an à compter de l’octroi de l’autorisation fédérale. En cas de dépassement du délai, le Conseil d’Etat rend un nouvel arrêté conformément à l’alinéa 1. Il est tenu compte, le cas échéant, des faits survenus après le prononcé de l’arrêté initial.(13) 3 S’il admet la demande d’un étranger, âgé de moins de 25 ans, qui satisfait aux conditions légales, sa décision est définitive. 4 S’il admet la demande d’un étranger, âgé de plus de 25 ans, sa décision est définitive. (12)
 
 ##### Art. 19(8) Recours de la commune <a id="art-19"></a>
 
@@ -165,7 +158,7 @@ La réintégration dans la nationalité genevoise est accordée gratuitement en 
 
 ##### Art. 29 Effets de la réintégration <a id="art-29"></a>
 
-Confédéré 1 La réintégration dans la nationalité genevoise d’un Confédéré s’étend à ses enfants mineurs suisses s’ils sont soumis à son autorité parentale. 2 La réintégration dans la nationalité genevoise d’un étranger s’étend aux membres de sa famille compris dans l’acte de réintégration établi par l’autorité fédérale. 3 L’acquisition de la nationalité genevoise prend effet :
+Confédéré 1 La réintégration dans la nationalité genevoise d’un Confédéré s’étend à ses enfants mineurs suisses s’ils sont soumis à son autorité parentale. Etranger 2 La réintégration dans la nationalité genevoise d’un étranger s’étend aux membres de sa famille compris dans l’acte de réintégration établi par l’autorité fédérale. 3 L’acquisition de la nationalité genevoise prend effet :
 
 - a) à la date de l’arrêté du Conseil d’Etat pour les Confédérés réintégrés dans la nationalité genevoise;
 - b) à la date de la décision d’admission de l’autorité fédérale pour les étrangers réintégrés selon la loi fédérale;
@@ -217,19 +210,19 @@ Confédéré 1 La réintégration dans la nationalité genevoise d’un Conféd�
 
 #### Section 2 Annulation et retrait par décision de l’autorité cantonale
 
-##### Art. 35 Annulation par l’autorité <a id="art-35"></a>
+##### Art. 35(13) Annulation par l’autorité <a id="art-35"></a>
 
-Le Conseil d’Etat peut, dans les 5 ans à partir de la date d’acquisition de la nationalité genevoise, annuler la naturalisation ou la réintégration accordée en vertu de la présente loi, si elle a été obtenue par des déclarations mensongères ou par la dissimulation de faits essentiels.
+1 Le Conseil d’Etat peut annuler la naturalisation genevoise ou la réintégration dans la nationalité genevoise obtenue par des déclarations mensongères ou par la dissimulation de faits essentiels. 2 La naturalisation ou la réintégration peut être annulée dans un délai de 2 ans après que le Conseil d’Etat a eu connaissance de l’état de fait juridiquement pertinent, mais au plus tard 8 ans après l’octroi de la nationalité genevoise. Un nouveau délai de prescription de 2 ans commence à courir après tout acte d’instruction signalé à la personne naturalisée ou réintégrée. Les délais de prescription sont suspendus pendant la procédure de recours.
 
 ##### Art. 36 Procédure <a id="art-36"></a>
 
-1 Le citoyen genevois qui fait l’objet d’une procédure d’annulation ou de retrait de la nationalité genevoise doit en être informé par le Conseil d’Etat et être invité à faire valoir ses moyens. Les membres de la famille également concernés par cette procédure sont avisés individuellement. 2 Si le lieu de résidence de l’intéressé est inconnu, l’avis est publié dans la Feuille d’avis officielle. Personnes comprises dans le retrait de la nationalité 3 Les membres de la famille du Genevois auquel la nationalité genevoise est retirée en vertu des articles 35, 37 ou 38 de la présente loi, perdent avec lui la nationalité genevoise, s’ils l’ont acquise en même temps que lui, à moins qu’ils ne démontrent leur bonne foi. Publication 4 Le Conseil d’Etat fait publier dans la Feuille d’avis officielle le nom des personnes à qui la nationalité genevoise a été retirée.
+1 Le citoyen genevois qui fait l’objet d’une procédure d’annulation ou de retrait de la nationalité genevoise doit en être informé par le Conseil d’Etat et être invité à faire valoir ses moyens. Les membres de la famille également concernés par cette procédure sont avisés individuellement. 2 Si le lieu de résidence de l’intéressé est inconnu, l’avis est publié dans la Feuille d’avis officielle. Personnes comprises dans l’annulation de la nationalité 3 L’annulation fait perdre la nationalité genevoise aux membres de la famille qui l’ont acquise en vertu de la décision annulée. Font exception les enfants qui, au moment où la décision d’annulation est prise, ont atteint l’âge de 16 ans et remplissent les conditions prévues aux articles 11 et 12.(13) Publication 4 Le Conseil d’Etat fait publier dans la Feuille d’avis officielle le nom des personnes à qui la nationalité genevoise a été retirée.
 
 #### Section 3 Annulation et retrait par décision de l’autorité fédérale
 
-##### Art. 37 Annulation <a id="art-37"></a>
+##### Art. 37(13) Annulation <a id="art-37"></a>
 
-La naturalisation ou la réintégration accordée en application de la loi fédérale peut être annulée par l’autorité fédérale, avec l’assentiment du Conseil d’Etat, dans les 5 ans à partir de la date d’acquisition de la nationalité genevoise si elle a été obtenue par des déclarations mensongères ou par la dissimulation de faits essentiels.
+La naturalisation ou la réintégration accordée en application de la loi fédérale peut être annulée par l’autorité fédérale dans un délai de 2 ans après que le Conseil d’Etat a eu connaissance de l’état de fait juridiquement pertinent, mais au plus tard 8 ans après l’octroi de la nationalité genevoise. Un nouveau délai de prescription de 2 ans commence à courir après tout acte d’instruction signalé à la personne naturalisée ou réintégrée. Les délais de prescription sont suspendus pendant la procédure de recours.
 
 ##### Art. 38 Doubles nationaux <a id="art-38"></a>
 
@@ -271,7 +264,7 @@ Le conseil administratif ou le maire examine si le candidat remplit les conditio
 
 #### Art. 44 Emolument <a id="art-44"></a>
 
-1 Un émolument n’excédant pas 100 F peut être perçu. 2 Toutefois, aucun émolument ne peut être exigé du citoyen genevois qui est domicilié sur le territoire de la commune et y a vécu pendant au moins 10 ans.
+1 Un émolument n’excédant pas 100 francs peut être perçu. 2 Toutefois, aucun émolument ne peut être exigé du citoyen genevois qui est domicilié sur le territoire de la commune et y a vécu pendant au moins 10 ans.
 
 #### Art. 45 Communication <a id="art-45"></a>
 
@@ -378,3 +371,6 @@ a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
 | 10. n.t. : rectification selon 7C/1, B 2 05 (45, 52) | 15.05.2014 | 15.05.2014 |
 | 11. n.t. : 12/f | 23.01.2015 | 21.03.2015 |
 | 12. n.t. : 18/4, 22; a. : 18/2 | 27.01.2017 | 01.06.2017 |
+| 13. n. : 18/2; | 24.11.2017 | 04.04.2018 |
+
+n.t. : 1/1b, 2, 4/1, 11/2, 11/3, 12/b, 35, 36/3, 37; a. : 3
