@@ -4,7 +4,7 @@ nr: "A 2 06"
 title: "Loi sur la répartition des tâches entre les communes et le canton en matière de culture (2e train)"
 short: "LRT-2"
 link: "https://www.lexfind.ch/fe/de/tol/32020"
-version_date: "2017-01-01"
+version_date: "2018-04-21"
 type: "Loi"
 in_force_since: "2017-01-01"
 source_format: "pdf"
@@ -49,7 +49,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 - a) le canton assure le financement et la mise en œuvre des mesures d'accès à la culture destinées au niveau cantonal;
 - b) les communes assurent le financement et la mise en œuvre des mesures d'accès à la culture destinées au niveau communal;
 - c) le canton et les communes développent ces mesures d'accès selon les principes d'équité et d'égalité de traitement. Ils veillent à ce que les organismes subventionnés pratiquent des tarifications différenciées et élaborent lesdites mesures d’accès;
-- d) le canton crée une commission cantonale consultative d'accès à la culture à des fins de coordination. 4 Le subventionnement annuel de la Fondation de droit public du musée d'art moderne et contemporain – Fondamco est une tâche conjointe.
+- d) le canton crée une commission cantonale consultative d'accès à la culture à des fins de coordination. 4 Le subventionnement annuel de la Fondation de droit public du musée d'art moderne et contemporain – Fondamco est une tâche conjointe. 5 Le subventionnement annuel de la Fondation de droit privé de l’Orchestre de la Suisse Romande est une tâche conjointe. (1)
 
 ### Art. 5 Compétences complémentaires <a id="art-5"></a>
 
@@ -79,4 +79,7 @@ La présente loi entre en vigueur le 1 er janvier 2017.
 
 ## L sur la répartition des tâches entre les communes et le canton en matière de culture (2e train)
 
-Modification : néant
+Modification :
+
+| 1. n. : 4/5 | 23.02.2018 | 21.04.2018 |
+|---|---|---|
