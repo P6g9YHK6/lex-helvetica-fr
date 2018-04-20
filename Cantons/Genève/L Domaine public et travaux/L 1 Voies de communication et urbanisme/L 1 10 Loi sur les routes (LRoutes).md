@@ -4,7 +4,7 @@ nr: "L 1 10"
 title: "Loi sur les routes"
 short: "LRoutes"
 link: "https://www.lexfind.ch/fe/de/tol/31163"
-version_date: "2018-01-01"
+version_date: "2018-04-21"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -342,22 +342,22 @@ Chacun peut, dans les limites des lois et règlements, utiliser les voies publiq
 
 #### Art. 59(16) Emoluments, redevances et taxes <a id="art-59"></a>
 
-1 Les permissions ne sont délivrées que contre paiement d’un émolument administratif et d’une taxe fixe ou d’une redevance annuelle. 2 Les taxes fixes ne sont perçues qu’une fois, lors de la délivrance de la permission. Elles sont, toutefois, exigibles à nouveau lorsque les objets donnant lieu à taxation sont remplacés, reconstruits ou modifiés; elles ne se fractionnent pas. 3 Les redevances annuelles sont dues chaque année pendant toute la durée d’occupation de la voie publique. Elles se fractionnent par trimestre de l’année civile pour la première année. Pour les années suivantes, elles restent dues pour l’année entière, même si cette occupation n’a subsisté qu’une partie de l’année. 4 Le montant de l’émolument administratif varie de 10 F à 500 F en fonction de la complexité ou de la durée d’examen du dossier. Il n’est, toutefois, pas prélevé d’émolument pour des permissions concernant des projets d’intérêt général présentés par le canton, les communes ou la Confédération, ou par des établissements publics qui en dépendent. 5 Les montants des taxes fixes et des redevances annuelles varient entre 10 F et 1000 F au m 2 ou ml pour les empiétements ou occupations temporaires ou permanents du domaine public au sens de l’article 56, tels que les travaux sur ou sous les voies publiques, notamment les fouilles, les saillies et écriteaux, les dépôts, les tentes mobiles, les marquises, les expositions de marchandises, les terrasses d’établissements publics, les garages pour cycles, tremplins et attributs de commerces divers, les distributeurs d’essence, les ancrages, les parois moulées, l’usage d’accessoires du domaine public. Ces montants peuvent être augmentés pour des fouilles dans une chaussée neuve exécutée depuis moins de 5 ans, selon la nature de la chaussée.(24) 6 Le règlement d’application fixe le détail des taxes et redevances pour empiétement sur la voie publique dans le cadre des montants prévus à l’alinéa 5; celles-ci sont différenciées en fonction de trois tarifs maximums correspondant aux trois secteurs suivants, délimités par l’autorité communale d’entente avec l’Etat :
+1 Les permissions ne sont délivrées que contre paiement d’un émolument administratif et d’une taxe fixe, d’une redevance annuelle ou d’une redevance périodique. (47) 2 Les taxes fixes ne sont perçues qu’une fois, lors de la délivrance de la permission. Elles sont, toutefois, exigibles à nouveau lorsque les objets donnant lieu à taxation sont remplacés, reconstruits ou modifiés; elles ne se fractionnent pas. 3 Les redevances annuelles sont dues chaque année pendant toute la durée d’occupation de la voie publique. Elles se fractionnent par trimestre de l’année civile pour la première année. Pour les années suivantes, elles restent dues pour l’année entière, même si cette occupation n’a subsisté qu’une partie de l’année. 4 Les redevances périodiques sont dues pendant toute la durée d’occupation de la voie publique. Le règlement d’exécution fixe les unités de fractionnement. (47) 5 Le montant de l’émolument administratif varie de 10 F à 500 F en fonction de la complexité ou de la durée d’examen du dossier. Il n’est, toutefois, pas prélevé d’émolument pour des permissions concernant des projets d’intérêt général présentés par le canton, les communes ou la Confédération, ou par des établissements publics qui en dépendent.(47) 6 Les montants des taxes fixes, des redevances annuelles et des redevances périodiques varient entre 1 F et 1 000 F au m 2 ou ml pour les empiétements ou occupations temporaires ou permanents du domaine public au sens de l’article 56, tels que les travaux sur ou sous les voies publiques, notamment les fouilles, les saillies et écriteaux, les dépôts, les tentes mobiles, les marquises, les expositions de marchandises, les terrasses d’établissements publics, les garages pour cycles, tremplins et attributs de commerces divers, les distributeurs d’essence, les ancrages, les parois moulées, l’usage d’accessoires du domaine public. Ces montants peuvent être augmentés pour des fouilles dans une chaussée neuve exécutée depuis moins de 5 ans, selon la nature de la chaussée.(47) 7 Une majoration pro rata temporis des taxes et redevances pour les empiétements et occupations temporaires peut être appliquée pour justes motifs en vue de limiter la durée d’utilisation du domaine public dans les limites du montant maximum fixé.(47) 8 Le montant des taxes fixes mensuelles pour les chantiers ne peut excéder 20 F au m 2.(47) 9 Le règlement d’application fixe le détail des taxes et redevances pour empiétement sur la voie publique dans le cadre des montants prévus à l’alinéa 5; celles-ci sont différenciées en fonction de trois tarifs maximums correspondant aux trois secteurs suivants, délimités par l’autorité communale d’entente avec l’Etat :
 
 - a) le secteur 1 correspondant au centre urbain communal;
 - b) le secteur 2 correspondant aux quartiers adjacents;
 - c) le secteur 3 correspondant aux autres quartiers.
 
-Sur leur domaine public respectif, l’Etat et les communes déterminent librement les modalités d’application de la taxation. 7 Les aménagements suivants sont toutefois exonérés de toute taxe fixe ou redevance :
+Sur leur domaine public respectif, l’Etat et les communes déterminent librement les modalités d’application de la taxation, notamment la majoration prévue à l’alinéa 7. (47) 10 Les aménagements suivants sont toutefois exonérés de toute taxe fixe ou redevance :
 
 - a) empiétements pour faciliter l’accès aux personnes handicapées, aux voitures d’enfants et aux personnes âgées;
 - b) empiétements mineurs (n’excédant pas 10 centimètres);
 - c) empiétements visant à améliorer l’esthétique des bâtiments (tels que fresques, pilastres, colonnes, bow-windows, etc.);
 - d) décorations florales et végétales, drapeaux et oriflammes;
 - e) tout aménagement imposé par la loi (tels que : sorties de secours exigées par la protection civile);
-- f) autres cas d’exonération prévus par les communes.
+- f) autres cas d’exonération prévus par les communes. (47)
 
-8 Le produit des émoluments, des taxes et redevances provenant des permissions appartient aux communes s’il s’agit de voies communales et à l’Etat dans tous les autres cas. 9 Le requérant et le propriétaire de l’ouvrage empiétant sur le domaine public ou l’utilisateur de ce dernier sont responsables solidairement du paiement des émoluments, taxes et redevances.
+11 Le produit des émoluments, des taxes et redevances provenant des permissions appartient aux communes s’il s’agit de voies communales et à l’Etat dans tous les autres cas. (47) 12 Le requérant et le propriétaire de l’ouvrage empiétant sur le domaine public ou l’utilisateur de ce dernier sont responsables solidairement du paiement des émoluments, taxes et redevances.(47)
 
 #### Art. 60(16) Caducité de l’autorisation <a id="art-60"></a>
 
@@ -631,3 +631,6 @@ c. ad 4/2, 96/2 : pour consultation, s’adresser au département des constructi
 | 44. n.t. : 30 | 01.09.2016 | 01.01.2017 |
 | 45. n.t. : section 2 du chap. I, 2, 3B/2 | 23.09.2016 | 19.11.2016 |
 | 46. n. : 8A | 12.05.2017 | 29.07.2017 |
+| 47. n. : (d. : 59/4-9 >> 59/5-10) 59/4, | 23.02.2018 | 21.04.2018 |
+
+(d. : 59/7-10 >> 59/9-12) 59/7, 59/8; n.t. : 59/1, 59/6, 59/9 phr. 2
