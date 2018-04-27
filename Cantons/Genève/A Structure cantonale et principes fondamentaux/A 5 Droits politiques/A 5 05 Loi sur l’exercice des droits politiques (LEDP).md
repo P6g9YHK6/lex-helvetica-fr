@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2017-01-28"
+version_date: "2018-04-28"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -570,7 +570,7 @@ Les auteurs de l’initiative ou du référendum peuvent remettre des listes de 
 
 ### Art. 89(53) Dépôt des listes <a id="art-89"></a>
 
-1 Le dépôt des listes doit être effectué en une seule fois par le mandataire ou son remplaçant, le cas échéant par un groupement auteur d’une initiative ou d’un référendum, au service des votations et élections, avant la fermeture des bureaux dans le délai fixé par la constitution de la République et canton de Genève, du 14 octobre 2012. 2 Pour une initiative populaire cantonale, le délai court dès la publication du lancement dans la Feuille d’avis officielle. 3 Pour un référendum cantonal, le délai court dès la publication de l’acte dans la Feuille d’avis officielle. 4 Pour une initiative populaire communale, le délai court dès la publication du lancement dans la Feuille d’avis officielle. (72) 5 Pour un référendum communal, le délai court dès l’affichage de la délibération dans la commune, selon l’article 28 de la loi sur l’administration des communes, du 13 avril 1984. 6 Si le délai expire un samedi, un dimanche ou un jour férié, l’échéance est reportée au prochain jour ouvrable.
+1 Le dépôt des listes peut être effectué au service des votations et élections en trois fois pour les initiatives populaires et en deux fois pour les demandes de référendum, par le mandataire ou son remplaçant.(74) 2 Le service des votations et élections procède à un comptage intermédiaire des signatures valides après le dépôt partiel. Il communique ensuite le résultat au mandataire ou à son remplaçant.(74) 3 Le service des votations et élections peut facturer au mandataire ou à son remplaçant les frais effectifs découlant de l'organisation du comptage intermédiaire prévu lorsqu'il n'est pas procédé au dépôt partiel convenu ou lorsque celui-ci a lieu avec retard.(74) 4 Le dernier dépôt des listes doit être effectué avant la fermeture des bureaux dans le délai fixé par la constitution de la République et canton de Genève, du 14 octobre 2012. (74) 5 Pour une initiative populaire cantonale, le délai court dès la publication du lancement dans la Feuille d’avis officielle. (74) 6 Pour un référendum cantonal, le délai court dès la publication de l’acte dans la Feuille d’avis officielle. (74) 7 Pour une initiative populaire communale, le délai court dès la publication du lancement dans la Feuille d’avis officielle. (74) 8 Pour un référendum communal, le délai court dès l’affichage de la délibération dans la commune, selon l’article 28 de la loi sur l’administration des communes, du 13 avril 1984. (74) 9 Si le délai expire un samedi, un dimanche ou un jour férié, l’échéance est reportée au prochain jour ouvrable. (74)
 
 ### Art. 90 Nullité <a id="art-90"></a>
 
@@ -839,7 +839,7 @@ Chaque liste admise à la répartition reçoit autant de sièges que le nombre �
 
 ### Art. 164(9) Sièges non pourvus lors d’élections générales <a id="art-164"></a>
 
-1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. Election tacite 2 Les candidats sont déclarés élus sans scrutin. Election complémentaire 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt dans les 3 mois qui suivent la demande de remplacement, ils perdent leur droit prioritaire et un scrutin a lieu.(66) 4 Lorsque plusieurs sièges sont vacants, les dispositions réglant l’élection selon le système de la représentation proportionnelle sont applicables; si un seul siège est vacant, l’élection a lieu selon le système majoritaire.(66) 5 Une élection complémentaire n'est toutefois pas organisée dans les 6 mois qui précèdent la date de l'élection générale. (72)
+1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. 2 Les candidats sont déclarés élus sans scrutin. Election complémentaire 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt dans les 3 mois qui suivent la demande de remplacement, ils perdent leur droit prioritaire et un scrutin a lieu.(66) 4 Lorsque plusieurs sièges sont vacants, les dispositions réglant l’élection selon le système de la représentation proportionnelle sont applicables; si un seul siège est vacant, l’élection a lieu selon le système majoritaire.(66) 5 Une élection complémentaire n'est toutefois pas organisée dans les 6 mois qui précèdent la date de l'élection générale. (72)
 
 ### Art. 165 Ordre de remplacement <a id="art-165"></a>
 
@@ -1132,3 +1132,5 @@ Modifications :
 72\. n. : 14, 56/d, 60A, 60B, 60C, 60D, 164/5, 193/6; 04.11.2016 14.01.2017 n.t. : 3°cons., 4°cons., 4/2, 4/3, 13/2, 17/2, 24/4 phr. 1, 24/5 phr. 1, 52, 54, 60, 62/4, 89/4, 100A/2, 192; a. :188/2 (d. : 188/3 >> 188/2)
 
 73\. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 123/4, 127A, 193/7, 193/8; 25.11.2016 28.01.2017 n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140; a. :sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
+
+74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 89/4; 01.03.2018 28.04.2018 n.t. : 89/1
