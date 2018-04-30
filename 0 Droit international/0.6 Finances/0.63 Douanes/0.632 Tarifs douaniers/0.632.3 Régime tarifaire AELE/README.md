@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
+![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
 
 ## Actes
 
@@ -28,6 +28,7 @@
 | [0.632.312.851](0.632.312.851%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20les%20%C3%89tats%20d%27Am%C3%A9rique%20centrale%20%282013%29.md) | Accord de libre-échange du 24 juin 2013 entre les États de l'AELE et les États d'Amérique centrale (avec annexes) |  | 2014-08-29 | 2014-08-29 ([RO 2014 2533](https://fedlex.data.admin.ch/eli/oc/2014/451)) |
 | [0.632.313.211](0.632.313.211%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20la%20R%C3%A9publique%20arabe%20d%27%C3%89gypte%20%282007%29.md) | Accord de libre-échange du 27 janvier 2007 entre les États de l'AELE et la République arabe d'Égypte (avec annexes et prot.) |  | 2007-08-01 | 2014-08-01 ([RO 2008 5255](https://fedlex.data.admin.ch/eli/oc/2008/737)) |
 | [0.632.313.211.1](0.632.313.211.1%20Arrangement%20sur%20le%20commerce%20de%20produits%20agricoles%20avec%20l%27%C3%89gypte%20%282007%29.md) | Arrangement du 27 janvier 2007 sur le commerce de produits agricoles entre la Suisse et l'Égypte (avec annexes) |  | 2007-08-01 | 2007-08-01 ([RO 2007 4579](https://fedlex.data.admin.ch/eli/oc/2007/645)) |
+| [0.632.313.601](0.632.313.601%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20la%20G%C3%A9orgie%20%282016%29.md) | Accord de libre-échange du 27 juin 2016 entre les États de l'AELE et la Géorgie (avec annexes) |  | 2018-05-01 | 2018-05-01 ([RO 2018 1587](https://fedlex.data.admin.ch/eli/oc/2018/239)) |
 | [0.632.314.161](0.632.314.161%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20Hong%20Kong%2C%20Chine%20%282011%29.md) | Accord du 21 juin 2011 de libre-échange entre les États de l'AELE et Hong Kong, Chine (avec annexes) |  | 2012-10-01 | 2017-10-31 ([RO 2021 448](https://fedlex.data.admin.ch/eli/oc/2021/448)) |
 | [0.632.314.161.1](0.632.314.161.1%20Accord%20agricole%20avec%20Hong%20Kong%2C%20Chine%20%282011%29.md) | Accord agricole du 21 juin 2011 entre la Confédération suisse et Hong Kong, Chine (avec annexes) |  | 2012-10-01 | 2012-10-01 ([RO 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
 | [0.632.314.161.2](0.632.314.161.2%20Accord%20sur%20les%20standards%20de%20travail%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20Hong%20Kong%2C%20Chine%20%282011%29.md) | Accord du 21 juin 2011 sur les standards de travail entre les États de l'AELE et Hong Kong, Chine |  | 2012-10-01 | 2012-10-01 ([RO 2012 5189](https://fedlex.data.admin.ch/eli/oc/2012/596)) |
