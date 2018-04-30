@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2017-12-09"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -67,7 +67,7 @@ Les membres du Grand Conseil exercent leur droit d’initiative en présentant :
 
 ### Chapitre II Séances
 
-#### Art. 4(127) <a id="art-4"></a>
+#### Art. 4(128) <a id="art-4"></a>
 
 #### Art. 5 Début de la législature et sessions (47) <a id="art-5"></a>
 
@@ -730,7 +730,7 @@ Le président rappelle à l’ordre le député, le conseiller d’Etat ou le fo
 
 2 Le bureau du Grand Conseil fixe l’ordre dans lequel les départements doivent être examinés lors de chaque session. (47) Séance des extraits 3 Lors de chaque session, le bureau peut convoquer pour le deuxième jour une séance exclusivement consacrée à certains objets traités en débat organisé, en débat accéléré et en procédure sans débat. L'ordre du jour ne peut faire l'objet d'aucune adjonction, en dérogation de l'article 97, alinéas 1 et 2.(89)
 
-#### Art. 96(127) Publication dans la Feuille d’avis officielle <a id="art-96"></a>
+#### Art. 96(128) Publication dans la Feuille d’avis officielle <a id="art-96"></a>
 
 Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 3 jours au moins avant la session du Grand Conseil.
 
@@ -784,7 +784,7 @@ Les élections ont lieu au scrutin secret.
 
 #### Art. 106(19) Inscription <a id="art-106"></a>
 
-1 Pour les offices dont la nomination appartient au Grand Conseil, une inscription est ouverte au secrétariat 20 jours avant la séance au cours de laquelle a lieu l’élection. 2 L’élection est annoncée par une publication dans la Feuille d’avis officielle, au plus tard dès l’ouverture de l’inscription, avec mention des documents que doivent présenter les candidats. Elle est également publiée sur le site Internet du Grand Conseil.(127) 3 L’inscription est close le mercredi à midi précédant la semaine de l’élection. 4 Les candidats s’inscrivent eux-mêmes ou par l’intermédiaire d’un groupe parlementaire. 5 En cas d’élection au pouvoir judiciaire, la publication mentionne 2 périodes d’inscription :
+1 Pour les offices dont la nomination appartient au Grand Conseil, une inscription est ouverte au secrétariat 20 jours avant la séance au cours de laquelle a lieu l’élection. 2 L’élection est annoncée par une publication dans la Feuille d’avis officielle, au plus tard dès l’ouverture de l’inscription, avec mention des documents que doivent présenter les candidats. Elle est également publiée sur le site Internet du Grand Conseil.(128) 3 L’inscription est close le mercredi à midi précédant la semaine de l’élection. 4 Les candidats s’inscrivent eux-mêmes ou par l’intermédiaire d’un groupe parlementaire. 5 En cas d’élection au pouvoir judiciaire, la publication mentionne 2 périodes d’inscription :
 
 - a) la première est réservée aux candidats magistrats titulaires du pouvoir judiciaire, dont les noms sont immédiatement rendus publics sur le site Internet du Grand Conseil et communiqués à un représentant par parti siégeant au Grand Conseil après clôture de l’inscription;
 - b) la seconde est réservée aux candidats qui ne sont pas magistrats titulaires de ce pouvoir. (114)
@@ -797,7 +797,7 @@ Les élections ont lieu au scrutin secret.
 - c) une attestation de l’office des faillites;(98)
 - d) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite. (114)
 
-4 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter son dossier.(114) 5 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (114)
+4 L’article 16, alinéa 3, de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, demeure en outre réservé. (127) 5 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter son dossier.(127) 6 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (127)
 
 #### Art. 107A(19) Cas particuliers <a id="art-107a"></a>
 
@@ -808,6 +808,10 @@ Les élections ont lieu au scrutin secret.
 - c) àl'échéance du délai d'inscription, le bureau vérifie que les candidatures répondent aux conditions d'éligibilitéet de compatibilitéprévues aux articles 6 et 7 de la loi sur la médiation administrative dans le canton de Genève, du 17 avril 2015. Si les conditions ne sont pas remplies, le bureau déclare la candidature irrecevable;
 - d) le bureau communique au Conseil d'Etat, pour consultation, les candidatures recevables accompagnées de leur curriculum vitae et fixe un délai pour une réponse écrite. Dans le même temps, la commission législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
 - e) les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etat et de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l'élection.(122)
+
+#### Art. 107B(127) Elections des représentants du Grand Conseil dans les institutions de droit public <a id="art-107b"></a>
+
+Le bureau du Grand Conseil veille au respect des articles 16 à 21 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017.
 
 #### Art. 108(19) Renvoi d’une élection <a id="art-108"></a>
 
@@ -862,7 +866,7 @@ Lorsqu’il y a égalité de suffrages entre deux candidats, le plus âgé est �
 
 2 Le président proclame les élus et donne la répartition des suffrages entre les candidats.
 
-#### Art. 118(127) Destruction des bulletins <a id="art-118"></a>
+#### Art. 118(128) Destruction des bulletins <a id="art-118"></a>
 
 En l’absence de recours, les bulletins sont détruits.
 
@@ -936,7 +940,7 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 ##### Art. 134 Troisième débat <a id="art-134"></a>
 
-1 Le troisième débat porte sur le texte résultant du deuxième débat. 2 Il est porté à l’ordre du jour d’une session ultérieure. (47) 3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé immédiatement au troisième débat, sauf décision contraire de l'assemblée.(65) 4 Les éventuels amendements sont traités dans l’ordre des articles qu’ils concernent, puis il est procédé au vote sur l’ensemble. (127) 5 Le Grand Conseil peut décider de soumettre une loi au corps électoral. Cette décision requiert la majorité des deux tiers des voix exprimées, les abstentions n’étant pas prises en considération, mais au moins à la majorité des membres du Grand Conseil.(113)
+1 Le troisième débat porte sur le texte résultant du deuxième débat. 2 Il est porté à l’ordre du jour d’une session ultérieure. (47) 3 Toutefois, à la demande du Conseil d'Etat, du bureau unanime ou d'une commission unanime, il est passé immédiatement au troisième débat, sauf décision contraire de l'assemblée.(65) 4 Les éventuels amendements sont traités dans l’ordre des articles qu’ils concernent, puis il est procédé au vote sur l’ensemble. (128) 5 Le Grand Conseil peut décider de soumettre une loi au corps électoral. Cette décision requiert la majorité des deux tiers des voix exprimées, les abstentions n’étant pas prises en considération, mais au moins à la majorité des membres du Grand Conseil.(113)
 
 ##### Art. 135 Renvoi du vote sur l’ensemble <a id="art-135"></a>
 
@@ -944,13 +948,13 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 #### Section 1 Loi comportant une annexe
 
-##### Art. 136(127) Annexe <a id="art-136"></a>
+##### Art. 136(128) Annexe <a id="art-136"></a>
 
 Lorsqu’un projet de loi comprend une annexe, l’assemblée vote exclusivement les articles du projet de loi.
 
 ##### Section 2(101) Budget
 
-###### Art. 137(127) Débat sur le budget <a id="art-137"></a>
+###### Art. 137(128) Débat sur le budget <a id="art-137"></a>
 
 Premier débat 1 Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève. Deuxième débat 2 Lors du deuxième débat, les articles relatifs aux budgets de fonctionnement et d’investissement font l’objet d’un examen pour chaque politique publique. Les amendements sont discutés dans l’ordre des programmes qu’ils concernent, puis chaque politique publique est mise aux voix. Troisième débat 3 Lors du troisième débat, les amendements sont examinés dans l’ordre des politiques publiques qu’ils concernent en dissociant le budget de fonctionnement du budget d’investissement. 4 Le Grand Conseil vote la loi établissant le budget de l’Etat de Genève dans son ensemble. Si le projet de budget de fonctionnement est déficitaire, l’adoption de la loi requiert la majorité absolue des membres composant le Grand Conseil.
 
@@ -1563,7 +1567,7 @@ Dès le début de la législature, le Grand Conseil nomme une commission de 15 m
 
 ##### Art. 225 Composition <a id="art-225"></a>
 
-1 Dès le début de la législature, le Grand Conseil nomme une commission des visiteurs officiels du Grand Conseil de 9 membres. (34) 2 Si aucun membre de la commission ne fait partie du bureau du Grand Conseil, celui-ci peut se faire représenter par l’un de ses membres, avec voix consultative, aux réunions de la commission.(34) 3 Le secrétariat général du Grand Conseil assure le secrétariat de la commission. (127)
+1 Dès le début de la législature, le Grand Conseil nomme une commission des visiteurs officiels du Grand Conseil de 9 membres. (34) 2 Si aucun membre de la commission ne fait partie du bureau du Grand Conseil, celui-ci peut se faire représenter par l’un de ses membres, avec voix consultative, aux réunions de la commission.(34) 3 Le secrétariat général du Grand Conseil assure le secrétariat de la commission. (128)
 
 ##### Art. 226 Organisation <a id="art-226"></a>
 
@@ -1585,7 +1589,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 - b) pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;(71)
 - c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91)
 
-4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (125) de la police ou, à défaut, le commissaire(125) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (125) de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
+4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (125) de la police ou, à défaut, le commissaire(125) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (125) de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
 
 ##### Art. 228B(34) Experts <a id="art-228b"></a>
 
@@ -1947,4 +1951,8 @@ Modifications :
 
 126\. a. : 173/2f (d. : 173/2g-h >> 173/2f-g) 22.09.2017 18.11.2017
 
-127\. n.t. : 96, 106/2, 118, 134/4, 136, 137, 225/3; 13.10.2017 09.12.2017 a. : 4
+127\. n. : (d. : 107/4-5 >> 107/5-6) 107/4, 107B 22.09.2017 01.05.2018
+
+128\. n.t. : 96, 106/2, 118, 134/4, 136, 137, 225/3; 13.10.2017 09.12.2017 a. : 4
+
+Postes et autres locaux de police
