@@ -4,7 +4,7 @@ nr: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 short: "LSIG"
 link: "https://www.lexfind.ch/fe/de/tol/31448"
-version_date: "2015-03-21"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2005-02-22"
 source_format: "pdf"
@@ -18,13 +18,13 @@ du 5 octobre 1973
 
 (Entrée en vigueur : 1er janvier 1974)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 158 à 160 de la constitution de la République et canton de Genève, du 24 mai 1847, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 167 et 168 de la constitution de la République et canton de Genève, du 14 octobre 2012, (23) décrète ce qui suit :
 
 ## Titre I Généralités
 
 ### Art. 1 But <a id="art-1"></a>
 
-1 Les Services industriels de Genève (ci-après : Services industriels), établissement de droit public genevois fondé sur les articles 158 à 160 de la constitution de la République et canton de Genève, du 24 mai 1847, ont pour but de fournir dans le canton de Genève l’eau, le gaz, l’électricité, de l’énergie thermique, ainsi que de traiter des déchets. Les Services industriels ont également pour tâche d’évacuer et de traiter les eaux polluées dans le cadre fixé par la loi; cette activité ne peut pas être sous-traitée à des tiers. Ils peuvent en outre développer des activités dans des domaines liés au but décrit ci-dessus, exercer leurs activités à l’extérieur du canton et fournir des prestations et des services en matière de télécommunications.(9) 2 Les prestations et services fournis par les Services industriels, en matière de télécommunications sont strictement limités à la fourniture de l’infrastructure et à la gestion de bandes passantes, ainsi qu'aux services y associés, à l’exclusion de toute activité liée à la création de contenu.(12) 3 Les Services industriels exercent leurs activités dans le respect de la législation applicable en matière d’énergie et conformément aux principes de la conservation de l’énergie, du développement prioritaire des énergies renouvelables et du respect de l’environnement, énoncés à l’article 160E(13) de la constitution de la République et canton de Genève, du 24 mai 1847.(5) 4 Les Services industriels de Genève assurent l’exploitation de l’usine d’incinération des ordures ménagères et centre de traitement des déchets spéciaux des Cheneviers, ainsi que des installations accessoires de cette usine conformément aux dispositions de la loi sur la gestion des déchets, du 20 mai 1999.(7) 5 Les Services industriels assurent l’exploitation du réseau primaire au sens de la loi sur les eaux, du 5 juillet 1961, conformément à ladite loi. Cette activité qui leur est déléguée ne peut être supprimée sans l’accord du Grand Conseil.(9) 6 Les Services industriels peuvent créer, acquérir, louer, exploiter tout moyen de production, de transport, de distribution et de vente, assurer tout service se rapportant à la réalisation de leur but. Ils peuvent de même participer à toute entreprise suisse ou étrangère de fourniture d’eau, de gaz, d’électricité, d’énergie thermique, de télécommunications, et passer toute convention destinée à faciliter et garantir l’approvisionnement en eau et en énergie et proposer au Conseil d’Etat tout contrat concernant le traitement des déchets ou des eaux polluées provenant de l’extérieur du canton de Genève ou devant être traitées à l’extérieur de celui-ci.(9) Zone de desserte 7 La zone de desserte des Services industriels comprend l'ensemble du territoire du canton de Genève. (16) Siège 8 Les Services industriels ont leur siège à Genève. (9) Surveillance 9 Ils sont placés sous la surveillance du Conseil d’Etat. (9)
+1 Les Services industriels de Genève (ci-après : Services industriels), établissement de droit public genevois fondé sur l'article 168 de la constitution de la République et canton de Genève, du 14 octobre 2012, ont pour but de fournir dans le canton de Genève l’eau, le gaz, l’électricité, de l’énergie thermique, ainsi que de traiter des déchets.(23) Les Services industriels ont également pour tâche d’évacuer et de traiter les eaux polluées dans le cadre fixé par la loi; cette activité ne peut pas être sous-traitée à des tiers. Ils peuvent en outre développer des activités dans des domaines liés au but décrit ci-dessus, exercer leurs activités à l’extérieur du canton et fournir des prestations et des services en matière de télécommunications.(9) 2 Les prestations et services fournis par les Services industriels, en matière de télécommunications sont strictement limités à la fourniture de l’infrastructure et à la gestion de bandes passantes, ainsi qu'aux services y associés, à l’exclusion de toute activité liée à la création de contenu.(12) 3 Les Services industriels exercent leurs activités dans le respect de la législation applicable en matière d’énergie et conformément aux principes de la conservation de l’énergie, du développement prioritaire des énergies renouvelables et du respect de l’environnement, énoncés à l'article 167 de la constitution de la République et canton de Genève, du 14 octobre 2012.(23) 4 Les Services industriels de Genève assurent l’exploitation de l’usine d’incinération des ordures ménagères et centre de traitement des déchets spéciaux des Cheneviers, ainsi que des installations accessoires de cette usine conformément aux dispositions de la loi sur la gestion des déchets, du 20 mai 1999.(7) 5 Les Services industriels assurent l’exploitation du réseau primaire au sens de la loi sur les eaux, du 5 juillet 1961, conformément à ladite loi. Cette activité qui leur est déléguée ne peut être supprimée sans l’accord du Grand Conseil.(9) 6 Les Services industriels peuvent créer, acquérir, louer, exploiter tout moyen de production, de transport, de distribution et de vente, assurer tout service se rapportant à la réalisation de leur but. Ils peuvent de même participer à toute entreprise suisse ou étrangère de fourniture d’eau, de gaz, d’électricité, d’énergie thermique, de télécommunications, et passer toute convention destinée à faciliter et garantir l’approvisionnement en eau et en énergie et proposer au Conseil d’Etat tout contrat concernant le traitement des déchets ou des eaux polluées provenant de l’extérieur du canton de Genève ou devant être traitées à l’extérieur de celui-ci.(9) Zone de desserte 7 La zone de desserte des Services industriels comprend l'ensemble du territoire du canton de Genève. (16)
 
 ### Art. 1A(16) Rétribution de l'électricité provenant d'énergies renouvelables <a id="art-1a"></a>
 
@@ -58,12 +58,7 @@ Les Services industriels sont exempts des impôts cantonaux et communaux.
 
 ### Chapitre I Organes administratifs
 
-#### Art. 5A Conseils <a id="art-5a"></a>
-
-Les organes administratifs des Services industriels sont :
-
-- a) le conseil d’administration;
-- b) le conseil de direction.
+#### Art. 5A(23) <a id="art-5a"></a>
 
 ### Chapitre II Conseil d’administration
 
@@ -72,80 +67,32 @@ Les organes administratifs des Services industriels sont :
 L’administration des Services industriels est confiée à un conseil d’administration dont les membres sont nommés à raison de :
 
 - a) 1 membre de chaque parti représenté au Grand Conseil, désigné par ce dernier;
-- b) 4 membres, dont un conseiller d’Etat, par le Conseil d’Etat;
+- b) 4 membres par le Conseil d’Etat;(23)
 - c) 4 membres par le Conseil municipal de la Ville de Genève;
 - d) 1 membre choisi en son sein par le Conseil administratif de la Ville de Genève;
 - e) 3 membres par les conseillers municipaux des autres communes, choisis au sein d’exécutifs communaux, dont un par ceux de la rive droite, un par ceux des communes entre Arve et lac et un par ceux des communes entre Arve et Rhône. Leur mode d’élection est déterminé par un règlement du Conseil d’Etat;
-- f) 4 membres faisant partie du personnel des Services industriels, élus par l’ensemble de ce personnel au bulletin secret et selon le système proportionnel appliqué à l’élection du Conseil national, à l’exception de la disposition concernant le cumul. Seuls ont le droit de vote et d’éligibilité les employés et ouvriers engagés à titre régulier, qui sont assurés ou déposants auprès de la caisse d’assurance. Aucun autre employé ou ouvrier des Services industriels ne peut faire partie du conseil d’administration.
+- f) 4 membres faisant partie du personnel des Services industriels, élus par l’ensemble de ce personnel selon les dispositions prévues par la loi sur l’organisation des institutions de droit public, du 22 septembre 2017.(23)
 
-#### Art. 7 Qualification <a id="art-7"></a>
+#### [Art. 7, 8, 9, 10, 11, 12, 13, 14, 15] (23)
 
-Les membres du conseil d’administration doivent être de nationalité suisse et doivent avoir leur domicile effectif dans le canton de Genève.
+##### Art. 16(23) Attributions <a id="art-16"></a>
 
-#### Art. 8 Incompatibilité <a id="art-8"></a>
+En plus des attributions confiées par la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, le conseil d’administration a les compétences suivantes :
 
-1 Les membres du conseil d’administration, quel que soit leur mode de nomination, ne doivent être ni directement, ni indirectement, fournisseurs des Services industriels. 2 Ils ne doivent pas être chargés directement ou indirectement de travaux pour le compte des Services industriels.
+- a) il adopte les prescriptions autonomes y compris les tarifs, dans la limite du but défini à l'article 1, notamment dans les domaines suivants : 1° l'utilisation du réseau, les droits de raccordement et la fourniture de l'électricité, du gaz naturel et de l'eau potable, 2° le traitement des déchets conformément aux dispositions de la loi sur la gestion des déchets, du 20 mai 1999, 3° le traitement et l'évacuation des eaux polluées conformément à la loi sur les eaux, du 5 juillet 1961;
+- b) il établit le statut du personnel et fixe les traitements en respectant les limites correspondant au minimum de la classe inférieure et au maximum de la classe supérieure de l’échelle des traitements appliquée au personnel de l’Etat de Genève;
+- c) il nomme et révoque les directeurs;
+- d) il décide de tous les appels de fonds destinés au financement des Services industriels;
+- e) il se prononce sur les conventions avec des entreprises suisses ou étrangères destinées à faciliter ou garantir l’approvisionnement dans le canton de Genève, en eau, en gaz, en électricité et en énergie thermique, ainsi que le traitement et la valorisation des déchets et des eaux polluées;
+- f) d’une manière générale, il ordonne toutes les études, tous les actes et prend toutes les mesures utiles à la bonne marche des Services industriels et aux prévisions de développement que comportent l’évolution démographique et les progrès de la technique.
 
-#### Art. 9 Magistrats délégués <a id="art-9"></a>
-
-1 Le conseiller d’Etat et le conseiller administratif de la Ville de Genève membres du conseil d’administration sont notamment chargés de faire rapport à leurs autorités cantonale ou municipale sur la gestion des Services industriels et l’activité du conseil d’administration. 2 Aucun autre conseiller d’Etat et aucun autre conseiller administratif de la Ville de Genève ne peut faire partie du conseil d’administration.
-
-#### Art. 10 Durée des fonctions <a id="art-10"></a>
-
-1 Quel que soit leur mode de nomination, les membres du conseil d’administration sont nommés pour 4 ans et sont rééligibles deux fois de suite. (3) 2 Le mandat du conseiller d’Etat et celui du conseiller administratif de la Ville de Genève prennent fin de plein droit à l’expiration de leur charge publique.
-
-#### Art. 11 Responsabilité <a id="art-11"></a>
-
-Les administrateurs sont personnellement responsables envers les Services industriels ainsi qu’envers les tiers des dommages qu’ils causent en manquant intentionnellement ou par négligence aux devoirs de leurs fonctions.
-
-#### Art. 12 Absence <a id="art-12"></a>
-
-L’administrateur qui n’assiste pas aux séances du conseil d’administration au cours d’un exercice est réputé démissionnaire de plein droit, sauf motif valable accepté par le Conseil d’Etat.
-
-#### Art. 13 Révocation <a id="art-13"></a>
-
-Quel que soit le mode de nomination, le Conseil d’Etat peut en tout temps révoquer l’administrateur pour de justes motifs. Est notamment considéré comme tel le fait que, pendant la durée de sa fonction, l’administrateur s’est rendu coupable d’un acte grave, a manqué à ses devoirs ou est devenu incapable de bien gérer.
-
-#### Art. 14 Remplacement <a id="art-14"></a>
-
-Il est pourvu, pour la durée de la période administrative restant à courir, au remplacement des administrateurs décédés, démissionnaires ou révoqués avant la fin de leur mandat. Les administrateurs révoqués ne sont pas immédiatement rééligibles.
-
-#### Art. 15 Présidence, vice-présidence, rémunération, secrétariat <a id="art-15"></a>
-
-1 Le Conseil d’Etat désigne le président du conseil d’administration, lequel ne peut être ni un conseiller d’Etat ni un conseiller administratif. Il le choisit, pour la durée de 4 ans, parmi les membres de ce conseil. Il peut le reconduire deux fois.(3) 2 Le conseil d’administration élit, pour la durée de 4 ans, son vice-président qu’il choisit parmi ses membres. Il est rééligible deux fois de suite. (3) 3 Les membres du conseil d’administration représentant le personnel ne sont pas éligibles à ces fonctions. 4 La rémunération du président, du vice-président, des autres membres du conseil d’administration et du conseil de direction est déterminée par le Conseil d’Etat. 5 Le conseil d’administration nomme son secrétaire qu’il choisit en dehors de ses membres.
-
-#### Art. 16 Attributions <a id="art-16"></a>
-
-1 Le conseil d’administration est l’autorité supérieure des Services industriels. 2 Sous réserve des compétences du Grand Conseil et du Conseil d’Etat, le conseil d’administration est investi des pouvoirs les plus étendus pour la gestion des Services industriels et a notamment les attributions suivantes :
-
-- a) il ordonne par règlement son mode de fonctionnement et l’exercice de sa surveillance générale sur l’établissement;
-- b) il fixe les compétences du bureau du conseil d’administration et, sous réserve du président et du vice-président, élit les 3 autres membres appelés à en faire partie. Il fixe également les compétences du comité de direction;(3)
-- c) il organise les services d’administration générale, les services techniques et commerciaux;
-- d) il détermine les attributions des directions et des chefs de service;
-- e) il veille à la tenue régulière de la comptabilité et à son contrôle permanent;
-- f) il propose les augmentations du capital de dotation;
-- g) il établit chaque année : 1° le budget d’exploitation et le budget d’investissement; 2° les comptes de clôture, soit bilan et compte de profits et pertes; 3° le rapport de gestion;
-- h) il se prononce sur le rapport annuel du service de contrôle financier;
-- i) il établit les conditions des contrats d’abonnement, les tarifs de vente et, fixe le tarif des taxes d’élimination des déchets conformément aux dispositions de la loi sur la gestion des déchets, du 20 mai 1999, et le tarif de la taxe annuelle d’épuration conformément à la loi sur les eaux, du 5 juillet 1961;(9)
-- j) il arrête les programmes de travaux et contrôle l’emploi des sommes prévues pour leur exécution;
-- k) il décide des opérations d’acquisition ou d’aliénation d’immeubles;
-- l) il décide des opérations d’acquisition ou d’aliénation d’actions, parts sociales, participations ou obligations;
-- m) il établit le statut du personnel, procède au classement des fonctions et fixe les traitements en respectant les limites correspondant au minimum de la classe inférieure et au maximum de la classe supérieure de l’échelle des traitements appliquée au personnel de l’Etat de Genève;(1)
-- n) il nomme et révoque le directeur général, les directeurs, ainsi que le personnel, sous réserve des attributions du comité de direction et des dispositions du statut du personnel concernant le droit de recours;(10)
-- o) il arrête les conditions générales, d’engagement des ouvriers et employés temporaires et fixe leur rémunération en conformité de la loi;
-- p) il décide de tous les appels de fonds destinés au financement des Services industriels;
-- q) il se prononce sur les conventions avec des entreprises suisses ou étrangères destinées à faciliter ou garantir l’approvisionnement dans le canton de Genève, en eau, en gaz, en électricité et en énergie thermique, ainsi que le traitement et la valorisation des déchets et des eaux polluées;(9)
-- r) d’une manière générale, il ordonne toutes les études, tous les actes et prend toutes les mesures utiles à la bonne marche des Services industriels et aux prévisions de développement que comportent l’évolution démographique et les progrès de la technique.
-
-#### Art. 17 Séances <a id="art-17"></a>
-
-1 Le conseil d’administration se réunit aussi souvent que l’exige l’intérêt des Services industriels. 2 Il est convoqué par le président ou, à son défaut, par le vice-président. 3 Il doit aussi être convoqué en tout temps à la demande de 4 administrateurs, ou du Conseil d’Etat. 4 La présence de la majorité des administrateurs est nécessaire pour la validité des délibérations. A défaut, une nouvelle séance est convoquée. Le conseil d’administration peut alors délibérer valablement, quel que soit le nombre des administrateurs présents. 5 Les décisions sont prises à la majorité des administrateurs présents, le président ne prenant pas part au vote. En cas d’égalité, le président départage. 6 Les délibérations du conseil d’administration sont constatées par des procès-verbaux, avec mention des membres présents. 7 Le directeur général assiste aux séances du conseil d’administration. (3)
+##### Art. 17(23) <a id="art-17"></a>
 
 #### Chapitre III(3) Bureau du conseil d’administration
 
 ##### Art. 18(3) Composition et mode de nomination <a id="art-18"></a>
 
-1 Le bureau du conseil d’administration (ci-après : bureau) se compose de 7 membres, soit du président et du vice-président du conseil d’administration qui en font partie de droit et de 5 autres membres. Ces derniers sont désignés pour une période de 4 ans par ce conseil. Ils sont rééligibles deux fois de suite.(10) 2 Le bureau est présidé par le président ou, à défaut, par le vice-président du conseil d’administration. 3 Le directeur général assiste aux séances du bureau. 4 Le secrétariat du bureau est assumé par le secrétaire du conseil d’administration.
+1 Le bureau du conseil d’administration (ci-après : bureau) se compose de 7 membres, soit du président et du vice-président du conseil d’administration qui en font partie de droit et de 5 autres membres. Ces derniers sont désignés pour une période de 5 ans par ce conseil. Ils sont rééligibles deux fois de suite.(23) 2 Le bureau est présidé par le président ou, à défaut, par le vice-président du conseil d’administration. 3 Le directeur général assiste aux séances du bureau.
 
 ##### Art. 19 Séances <a id="art-19"></a>
 
@@ -153,32 +100,29 @@ Il est pourvu, pour la durée de la période administrative restant à courir, a
 
 ##### Art. 20(3) Attributions <a id="art-20"></a>
 
-1 Les attributions du bureau sont définies par le conseil d’administration, conformément à l’article 16, alinéa 2, lettre b. 2 Le bureau a notamment pour attribution d’examiner les questions de gestion courante des affaires et de préparer les délibérations du conseil d’administration, les rapports, propositions et suggestions à lui présenter.
+1 Les attributions du bureau sont définies par le conseil d’administration. (23) 2 Le bureau a notamment pour attribution d’examiner les questions de gestion courante des affaires et de préparer les délibérations du conseil d’administration, les rapports, propositions et suggestions à lui présenter.
 
-#### Chapitre IIIA(3) Comité de direction
+#### Chapitre IIIA(23) Direction générale
 
 ##### Art. 20A(3) Composition et mode de nomination <a id="art-20a"></a>
 
-1 Sous l’autorité du conseil d’administration et de son bureau, les Services industriels sont dirigés par un comité de direction, présidé par le directeur général et dont la composition est définie par le conseil d’administration. 2 Les membres du comité de direction sont nommés et révoqués par le conseil d’administration. 3 En cas de besoin, ils assistent aux séances du bureau, du conseil d’administration et des commissions mises en place par celui-ci.
+1 Sous l’autorité du conseil d’administration et de son bureau, les Services industriels sont dirigés par une direction générale, présidée par le directeur général et dont la composition est définie par le conseil d’administration.(23) 2 Les membres de la direction générale sont nommés et révoqués par le conseil d’administration. (23) 3 En cas de besoin, ils assistent aux séances du bureau, du conseil d’administration et des commissions mises en place par celui-ci.
 
 ##### Art. 20B(3) Attributions <a id="art-20b"></a>
 
-Le comité de direction a les attributions suivantes :
+La direction générale a les attributions suivantes : (23) a) il pourvoit à l’exécution des décisions du conseil d’administration et veille à la bonne marche des Services industriels dont il suit la gestion courante;
 
-- a) il pourvoit à l’exécution des décisions du conseil d’administration et veille à la bonne marche des Services industriels dont il suit la gestion courante;
 - b) il exerce les pouvoirs qui lui sont délégués par le conseil d’administration;
 - c) il procède aux nominations du personnel que le conseil d’administration place dans sa compétence;
 - d) il propose au conseil d’administration les études techniques, économiques et financières sur toutes les questions intéressant les Services industriels et lui fournit toutes informations, notamment sur les possibilités nouvelles d’exploitation qu’offrent les progrès scientifiques et techniques.
 
 ### Chapitre IV Contrôle financier et contrôle de gestion
 
-#### Art. 21 Contrôle financier – Compétences <a id="art-21"></a>
-
-1 Le contrôle financier des Services industriels est chargé du contrôle permanent de la comptabilité. 2 Il s’assure de l’exactitude arithmétique de la comptabilité, de la concordance des écritures avec les pièces justificatives et de l’authenticité de ces dernières. 3 Il s’assure que les recettes et dépenses sont portées en compte, conformément aux dispositions des budgets, des lois, des règlements et des normes en vigueur, et exécute toutes les tâches de contrôle qui lui sont confiées par le conseil d’administration ou le conseil de direction.(5) 4 Il vérifie à l’improviste les disponibilités de la trésorerie. 5 Il s’assure de la régularité des inventaires ainsi que de celle des comptes de clôture. 6 Il est indépendant de tout autre service et dispose des plus larges facilités d’investigation. Tous les livres, fiches comptables, pièces justificatives, documents et dossiers sont mis à sa disposition. Contrôle externe 7 Les comptes des Services industriels font l’objet d’un contrôle externe annuel effectué par une fiduciaire privée, dont le rapport est adressé à tous les membres du conseil d’administration et du Conseil d’Etat.(3)
+#### Art. 21(23) <a id="art-21"></a>
 
 #### Art. 22 Rapports <a id="art-22"></a>
 
-1 Le contrôle financier fait régulièrement rapport sur son activité et ses constatations au bureau et au comité de direction. (3) 2 Le contrôle financier adresse au conseil d’administration un rapport résumé sur son activité de contrôle durant l’exercice écoulé; il se prononce sur les comptes de l’exercice, ainsi que sur le bilan et le compte de profits et pertes, et donne son préavis quant à leur approbation.
+1 Le contrôle financier fait régulièrement rapport sur son activité et ses constatations au bureau et à la direction générale. (23) 2 Le contrôle financier adresse au conseil d’administration un rapport résumé sur son activité de contrôle durant l’exercice écoulé; il se prononce sur les comptes de l’exercice, ainsi que sur le bilan et le compte de profits et pertes, et donne son préavis quant à leur approbation.
 
 #### Art. 23 Contrôle de gestion <a id="art-23"></a>
 
@@ -188,13 +132,13 @@ Le Conseil d’Etat peut en tout temps faire contrôler la comptabilité des Ser
 
 #### Art. 24(21) Etats financiers <a id="art-24"></a>
 
-1 Le référentiel comptable des Services industriels est déterminé en application de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, et de ses dispositions d'exécution. 2 Les Services industriels tiennent et publient des comptes de résultat et de bilan distincts pour chacun de leurs domaines d'activité, notamment celui de l'usine des Cheneviers et celui du réseau primaire.
+1 Le référentiel comptable des Services industriels est déterminé en application de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, et de ses dispositions d'exécution. 2 En dérogation à la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, les Services industriels appliquent également les normes comptables internationales (IFRS).(23) 3 Les Services industriels tiennent et publient des comptes de résultat et de bilan distincts pour chacun de leurs domaines d'activité, notamment celui de l'usine des Cheneviers et celui du réseau primaire.(23)
 
 #### Art. 25(21) <a id="art-25"></a>
 
 #### Art. 26 Budgets <a id="art-26"></a>
 
-1 Les budgets annuels d’exploitation et d’investissement des Services industriels doivent être établis et transmis par le conseil d’administration avant le 15 septembre au Conseil d’Etat. Ils sont accompagnés d’un rapport explicatif. 2 La présentation de ces budgets au Grand Conseil fait l’objet d’un projet de la loi proposé par le Conseil d’Etat. 3 Le Grand Conseil doit se prononcer sur ces budgets le 30 novembre au plus tard.
+Les budgets annuels d’exploitation et d’investissement des Services industriels doivent être établis et transmis par le conseil d’administration avant le 15 septembre au Conseil d’Etat. Ils sont accompagnés d’un rapport explicatif.
 
 #### Art. 27 Opérations hors budget <a id="art-27"></a>
 
@@ -209,14 +153,10 @@ Les Services industriels ne peuvent, sans l’accord du Conseil d’Etat, engage
 - c) les dépenses de renouvellement;
 - d) les charges financières;
 - e) les redevances dues à l’Etat, à la Ville de Genève et autres communes genevoises pour l’utilisation du domaine public;
-- f) les amortissements effectués en conformité de l’article 25, alinéas 1 et 2;
+- f) les amortissements;(23)
 - g) les intérêts sur les participations au capital de dotation, prévus par l’article 3, alinéa 6.
 
-2 Le solde éventuel est attribué :
-
-- a) aux dépenses d’aménagements, constructions et installations, à concurrence de 30% des investissements nouveaux de l’exercice considéré;
-- b) au fonds d’assurance à concurrence de 15% du solde restant jusqu’à ce qu’il atteigne 10% de la valeur comptable des immobilisations portées au bilan;
-- c) le solde restant à un fonds général de réserve.
+2 Le solde éventuel est attribué conformément à la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, en tenant compte équitablement des participations de l’Etat de Genève, de la Ville de Genève et des autres communes genevoises au capital de dotation.(23)
 
 #### Art. 29 Crédit <a id="art-29"></a>
 
@@ -238,21 +178,9 @@ Les Services industriels ne peuvent, sans l’accord du Conseil d’Etat, engage
 
 1 En cas d’établissement, de déplacement, de correction ou d’élargissement de routes ou d’autres ouvrages du domaine public, les Services industriels supportent les frais de transfert ou de modification de leurs constructions, installations et aménagements. 2 Si ces derniers existent depuis moins de 10 ans et que leur transfert ou leur modification ne peuvent être évités du fait du changement apporté à l’état des choses par l’autorité publique, celle-ci en supporte les frais, cette charge étant diminuée de 10% par année d’existence de ces constructions, installations et aménagements.
 
-### Chapitre VI Signature, représentation et publications
+#### [Art. 34, 35, 36](23)
 
-#### Art. 34 Signature <a id="art-34"></a>
-
-1 Les procès-verbaux des conseils d’administration et de direction sont signés par le président, le cas échéant par le vice-président ou l’administrateur ayant présidé la séance et par le secrétaire, éventuellement son remplaçant. 2 Le conseil d’administration détermine et confère le mode de signature, soit qu’il s’agisse des documents émanant de la présidence, ou des conseils, soit qu’il s’agisse des documents de gestion courante. Il précise le contenu du pouvoir ainsi délégué.
-
-#### Art. 35 Représentation <a id="art-35"></a>
-
-1 Les Services industriels sont représentés auprès des autorités publiques ainsi qu’en matière judiciaire par le président du conseil d’administration. 2 Le président peut, suivant les cas et sous sa responsabilité, déléguer l’exercice de ce pouvoir au vice-président ou, à son défaut, à un autre administrateur, ou encore agir par mandataire.
-
-#### Art. 36 Publications <a id="art-36"></a>
-
-Les publications concernant les Services industriels sont faites dans la Feuille officielle suisse du commerce ou dans la Feuille d’avis officielle de la République et canton de Genève.
-
-#### Chapitre VII(6) Voies de recours
+#### Chapitre VI(23) Voies de recours
 
 ##### Art. 36A(6) Voies de recours <a id="art-36a"></a>
 
@@ -264,22 +192,21 @@ Le conseil d’administration peut, par règlement, instituer des procédures de
 
 Sont soumis à l’approbation du Grand Conseil :
 
-- a) les budgets annuels d’exploitation et d’investissement. Le référendum ne peut s’exercer contre la loi y relative, ni prise dans son ensemble, ni dans l’une ou l’autre de ses rubriques;
-- b) les états financiers et le rapport annuel de gestion, conformément à la procédure prévue par l'article 66, lettre b, chiffre 4, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985;(21)
-- c) les modifications du capital de dotation.
+- a) les états financiers et le rapport annuel de gestion, conformément à la procédure prévue par l'article 66, lettre b, chiffre 4, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985;(23)
+- b) les modifications du capital de dotation.(23)
 
 ### Art. 38 Conseil d’Etat <a id="art-38"></a>
 
 Sont soumis à l’approbation du Conseil d’Etat :
 
-- a) les conditions des contrats d'abonnement, la taxe annuelle d'épuration des eaux, les tarifs de vente et les tarifs des taxes d'élimination des déchets spéciaux, sous réserve des dispositions de l'article 32E, alinéa 2, de la loi sur la gestion des déchets, du 20 mai 1999;(14)
+- a) les tarifs pour l’utilisation du réseau, les droits de raccordement et la fourniture de l’électricité, du gaz naturel et de l’eau potable, les tarifs des taxes d’élimination des déchets, selon la loi sur la gestion des déchets, du 20 mai 1999, ainsi que les tarifs de la taxe annuelle d’épuration des eaux selon la loi sur les eaux, du 5 juillet 1961;(23)
 - b) (5)
 - c) les dépenses d’investissement hors budget ou les engagements ayant de tels effets prévus à l’article 27;
 - d) les emprunts excédant en montant ou en durée les normes fixées à l’article 29, alinéa 2;
 - e) l’aliénation des biens immobiliers, y compris par vente d’actions;
 - f) les conventions générales avec les communes;
 - g) le statut du personnel;
-- h) les nominations aux fonctions supérieures de l’administration désignées par le statut du personnel.
+- h) les nominations du directeur général et des membres de la direction générale. (23)
 
 ### Art. 39 Justification de la gestion <a id="art-39"></a>
 
@@ -287,7 +214,9 @@ Sont soumis à l’approbation du Conseil d’Etat :
 
 - a) les comptes de clôture;
 - b) le rapport de gestion;
-- c) le rapport du service de contrôle financier et, éventuellement, tout autre rapport de contrôle. (15) 2 Tous dossiers et pièces justificatives peuvent être requis par le Conseil d’Etat.
+- c) le rapport du service de contrôle financier et, éventuellement, tout autre rapport de contrôle. (15)
+
+2 Tous dossiers et pièces justificatives peuvent être requis par le Conseil d’Etat.
 
 ### Art. 40 Clause abrogatoire <a id="art-40"></a>
 
@@ -301,7 +230,7 @@ La présente loi entre en vigueur le 1 er janvier 1974.
 
 1 A la date de l’entrée en vigueur de la présente loi, les Services industriels de Genève reprennent à leur compte propre les services des eaux, du gaz et de l’électricité appartenant à la Ville de Genève, qu’ils ont gérés jusqu’alors pour le compte de celle-ci. Cette reprise comporte la propriété civile sur tous les biens, la titularité de tous les droits et avantages, la responsabilité personnelle exclusive des dettes et engagements dont l’ensemble constitue le patrimoine affecté à leur but. 2 L’Etat, la Ville de Genève et les autres communes libèrent leur participation respective au capital de dotation par compensation à due concurrence avec la créance de la Ville de Genève sur les Services industriels. 3 La Ville de Genève cède à l’Etat et aux autres communes, sur sa créance, les montants nécessaires à cette compensation. 4 Le Conseil d’Etat est autorisé à garantir à la Ville de Genève le remboursement des avances consenties par elle aux communes. 5 L’arrêté du Conseil municipal de la Ville de Genève, du 17 mai 1973, relatif aux modalités de transfert du patrimoine prévu à l’alinéa 1, ainsi qu’aux conditions de cession et de remboursement des montants nécessaires à la compensation prévue aux alinéas 2 et 3 est approuvé. 6 En dérogation à l’article 5 de la présente loi, les Services industriels paient à la commune de Vernier une taxe professionnelle communale exceptionnelle et dégressive conformément à l’article 3, alinéa 3, de la loi du 26 septembre 1969. 7 Le statut du personnel approuvé par arrêté du Conseil municipal de la Ville de Genève, du 25 avril 1972, et par arrêté du Conseil d’Etat, du 31 mai 1972, et sa modification approuvée par lesdites autorités, respectivement les 20 mars et 25 avril 1973, demeure en vigueur tant qu’il n’est pas abrogé et remplacé par de nouvelles dispositions légales ou réglementaires mais au plus pour une durée de 2 ans à dater de l’entrée en vigueur de cette loi. Les nouvelles dispositions ne peuvent porter préjudice aux droits que le personnel en fonction à l’entrée en vigueur des nouvelles dispositions tient de ce statut en matière de traitement, ni aux droits que lui confèrent les statuts de la caisse de prévoyance à laquelle il est affilié. 8 En dérogation à l’article 32, alinéa 2, le pourcentage mentionné dans ce même article et ce même alinéa est porté à 5% pour l’année 2005. (11) (a)
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+## Historique
 
 05.10.1973 01.01.1974
 
@@ -355,3 +284,6 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 | 21. n.t. : 24, 37/b; a. : 25 | 04.10.2013 | 01.01.2014 |
 |---|---|---|
 | 22. n.t. : 30/1 | 23.01.2015 | 21.03.2015 |
+| 23. n. : (d. : 24/2 >> 24/3) 24/2; | 22.09.2017 | 01.05.2018 |
+
+n.t. : cons., 1/1 phr. 1, 1/3, 6/b, 6/f, 16, 18/1, 20/1, chap. IIIA, 20A/1, 20A/2, 20B phr. 1, 22/1, 28/1f, 28/2, 38/a, 38/h; a. : 1/8, 1/9, 5A, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18/4, 21, 26/2, 26/3, chap. VI du titre II ( d. : chap. VII du titre II >> chap. VI du titre II), 34, 35, 36, 37/a ( d. : 37/b-c >> 37/a-b)

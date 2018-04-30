@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2018-01-27"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -44,7 +44,7 @@ L'Etat et les communes, dans le cadre de leur politique générale d'acquisition
 
 #### Art. 2A(38) Fonds propre affecté pour la construction de logements d'utilité publique <a id="art-2a"></a>
 
-1 Un montant de 35 000 000 F est attribué chaque année à un Fonds propre affecté pour la construction de logements d'utilité publique (ci-après : Fonds), institué par la présente loi et par la loi pour la construction de logements d'utilité publique, du 24 mai 2007. 2 Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse. Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du financement sera assuré par un autre financement. 3 Le montant annuel de 35 000 000 F est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton. 4 Les ressources financières du Fonds sont utilisées par l'Etat ou, au moyen de dotations, par des fondations immobilières de droit public et des communes pour acquérir des terrains, construire et acquérir des logements d'utilité publique et pour financer toute opération destinée à concourir à la réalisation du parc de logements d'utilité publique. 5 L'attribution des ressources financières du Fonds est décidée par le département après consultation d'une commission d'attribution composée d'un représentant de l'office cantonal du logement et de la planification foncière(42), qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du logement bon marché et de l'habitat coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux de défense des locataires et d'un représentant désigné par l'Association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du département. 6 Les ressources financières du Fonds sont affectées à concurrence de 70% au moins à l'acquisition de terrains constructibles et la réalisation de logements d'utilité publique neufs. 7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants. 8 En cas de situation particulière : – le Conseil d'Etat peut temporairement s'écarter de cette proportion; – le Fonds peut bénéficier d'attributions financières supplémentaires au montant annuel de 35 000 000 F, pour autant qu'il soit compensé sur une durée de 5 ans. Le montant annuel inscrit au budget d'investissements ne peut toutefois dépasser deux fois le montant annuel prévu.
+1 Un montant de 35 000 000 de francs est attribué chaque année à un Fonds propre affecté pour la construction de logements d'utilité publique (ci-après : Fonds), institué par la présente loi et par la loi pour la construction de logements d'utilité publique, du 24 mai 2007. 2 Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse. Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du financement sera assuré par un autre financement. 3 Le montant annuel de 35 000 000 de francs est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton. 4 Les ressources financières du Fonds sont utilisées par l'Etat ou, au moyen de dotations, par des fondations immobilières de droit public et des communes pour acquérir des terrains, construire et acquérir des logements d'utilité publique et pour financer toute opération destinée à concourir à la réalisation du parc de logements d'utilité publique. 5 L'attribution des ressources financières du Fonds est décidée par le département après consultation d'une commission d'attribution composée d'un représentant de l'office cantonal du logement et de la planification foncière(42), qui la préside, d'un représentant d'une fondation immobilière de droit public, d'un représentant de la Fondation pour la promotion du logement bon marché et de l'habitat coopératif, d'un représentant des associations professionnelles représentatives de l'immobilier et de la construction, d'un représentant des milieux de défense des locataires et d'un représentant désigné par l'Association des communes genevoises. La composition de la commission d'attribution fait l'objet d'un arrêté du département. 6 Les ressources financières du Fonds sont affectées à concurrence de 70% au moins à l'acquisition de terrains constructibles et la réalisation de logements d'utilité publique neufs. 7 Le solde des ressources financières du Fonds peut être affecté à l'acquisition d'immeubles de logements existants. 8 En cas de situation particulière : – le Conseil d'Etat peut temporairement s'écarter de cette proportion; – le Fonds peut bénéficier d'attributions financières supplémentaires au montant annuel de 35 000 000 de francs, pour autant qu'il soit compensé sur une durée de 5 ans. Le montant annuel inscrit au budget d'investissements ne peut toutefois dépasser deux fois le montant annuel prévu.
 
 ### Section 2 Droit de préemption
 
@@ -72,7 +72,7 @@ L'Etat et les communes, dans le cadre de leur politique générale d'acquisition
 - c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle; (25)
 - d) à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, si elle maintient sa volonté d’acquérir le bien-fonds et si les conditions légales sont réunies, à la procédure d’expropriation conformément à l’article 6.(25)
 
-3 Dans les communes de moins de 3000 habitants, la procédure ci-dessus est suivie par l’autorité communale en vertu de l’article 3, alinéa 3. Remboursement des frais 4 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si l’équité l’exige. Intérêts courus 5 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé et le paiement effectif du prix de vente par le préempteur, au taux usuel d’une hypothèque en premier rang.
+3 Dans les communes de moins de 3 000 habitants, la procédure ci-dessus est suivie par l’autorité communale en vertu de l’article 3, alinéa 3. Remboursement des frais 4 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si l’équité l’exige. Intérêts courus 5 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé et le paiement effectif du prix de vente par le préempteur, au taux usuel d’une hypothèque en premier rang.
 
 #### Art. 6 Expropriation <a id="art-6"></a>
 
@@ -115,7 +115,7 @@ Dans le cas d’expropriation prévu à l’article 7, l’Etat et les communes 
 
 ##### Art. 11(26) Fortune <a id="art-11"></a>
 
-1 La fortune de la Fondation est constituée notamment par des dotations de l’Etat ou des communes; elle est indépendante de celle de la collectivité publique qui l’a dotée. 2 La dotation peut consister en crédits ou en cession à titre gratuit de terrains ou d’immeubles. 3 Le capital initial de dotation de la Fondation, attribué par le Conseil d’Etat, s’élève à 30 000 000 F, dont la moitié au minimum en espèces. 4 Un capital de dotation supplémentaire de 10 000 000 F est attribué à la Fondation pour permettre la réalisation d’un programme de création de logements pour les personnes en formation au sens de l’article 10, alinéa 2, lettre h.(29)
+1 La fortune de la Fondation est constituée notamment par des dotations de l’Etat ou des communes; elle est indépendante de celle de la collectivité publique qui l’a dotée. 2 La dotation peut consister en crédits ou en cession à titre gratuit de terrains ou d’immeubles. 3 Le capital initial de dotation de la Fondation, attribué par le Conseil d’Etat, s’élève à 30 000 000 de francs dont la moitié au minimum en espèces. 4 Un capital de dotation supplémentaire de 10 000 000 de francs est attribué à la Fondation pour permettre la réalisation d’un programme de création de logements pour les personnes en formation au sens de l’article 10, alinéa 2, lettre h.(29)
 
 ##### Art. 11A(26) Garantie des emprunts <a id="art-11a"></a>
 
@@ -134,7 +134,10 @@ Les ressources de la Fondation sont constituées par :
 
 ##### Art. 13(26) Administration <a id="art-13"></a>
 
-1 La Fondation est administrée pour une durée de 4 ans, par un conseil désigné comme suit par le Conseil d’Etat : un membre par parti représenté au Grand Conseil, choisis pour leurs compétences dans le domaine d’activité de la fondation ainsi que trois membres représentant respectivement les Fondations immobilières de droit public (HBM), le Groupement des coopératives d’habitation genevoises et les milieux de la construction de logements estudiantins.(29) 2 Le Conseil d’Etat peut désigner des représentants de services de l’Etat avec voix consultative pour siéger aux séances du conseil de fondation.
+1 La Fondation est administrée pour une durée de 5 ans, par un conseil désigné comme suit par le Conseil d’Etat : un membre par parti représenté au Grand Conseil, choisis pour leurs compétences dans le domaine d’activité de la fondation ainsi que trois membres représentant respectivement les Fondations immobilières de droit public (HBM), le Groupement des coopératives d’habitation genevoises et les milieux de la construction de logements estudiantins.(46) 2 Le Conseil d’Etat peut désigner des représentants de services de l’Etat avec voix consultative pour siéger aux séances du conseil de fondation. 3 En plus des attributions confiées par la loi sur l'organisation des institutions de droit public, du 22 septembre 2017, le conseil de fondation a les compétences suivantes :
+
+- a) il établit le statut du personnel et fixe les traitements en respectant les limites correspondant au minimum de la classe inférieure et au maximum de la classe supérieure de l'échelle des traitements appliquée au personnel de l'Etat de Genève;
+- b) il nomme et révoque les membres du personnel, sous réserve des décisions en la matière, qu'il délègue à la direction. (46)
 
 ##### Art. 13A(26) Mise à disposition des terrains et immeubles <a id="art-13a"></a>
 
@@ -185,9 +188,8 @@ Les ressources des fondations immobilières sont constituées notamment par :
 
 ##### Art. 14D(28) Administration <a id="art-14d"></a>
 
-1 Les fondations immobilières sont administrées pour une durée de 4 ans par un conseil désigné comme suit :
+1 Les fondations immobilières sont administrées pour une durée de 5 ans par un conseil désigné comme suit : (46) a) 1 membre par parti représenté au Grand Conseil, choisis pour leurs compétences dans le domaine d’activité de la fondation et élus par le Grand Conseil;
 
-- a) 1 membre par parti représenté au Grand Conseil, choisis pour leurs compétences dans le domaine d’activité de la fondation et élus par le Grand Conseil;
 - b) un nombre de membres équivalent à celui prévu sous lettre a, nommés par le Conseil d’Etat pour leurs compétences dans le domaine d’activité de la fondation;
 - c) 1 représentant de l'office cantonal du logement et de la planification foncière (42) avec voix consultative.
 
@@ -217,14 +219,16 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 2 Le Conseil d’Etat nomme le président de la commission administrative. 3 La commission administrative se réunit au moins une fois par mois. Elle a notamment pour tâche de définir les critères communs en matière de construction, rénovation, financement et gestion d’immeubles. Elle gère et organise le secrétariat et les services qui en dépendent. Elle établit le budget de fonctionnement du secrétariat commun et son cahier des charges, qui sont soumis à l’approbation du Conseil d’Etat, autorité de surveillance du secrétariat. 4 Par ailleurs, la commission administrative a notamment les attributions et les compétences suivantes :
 
 - a) le financement des projets, la gestion des crédits hypothécaires et les relations bancaires;
-- b) l’analyse des projets d’acquisition d’immeubles ainsi que des projets de construction et de rénovation;
-- c) l’application de l’accord intercantonal sur les marchés publics et de toute règle fédérale ou internationale applicable;
-- d) les contrats d’assurance ainsi que tout contrat de mandat relatifs aux immeubles (notamment la conciergerie et l’entretien);
-- e) la fixation et le contrôle des règles de déontologie applicable, selon lesquelles les membres des conseils de fondations immobilières ne peuvent notamment recevoir aucun mandat des fondations immobilières à l’exception des contrats d’entreprise soumis à appel d’offres publiques émanant d’une autre fondation. Aucun membre des conseils des fondations ou de la commission administrative ne peut accepter un mandat allant à l’encontre des intérêts de celles-ci;
-- f) l’inscription et la gestion des demandes de logements ainsi que la fixation des règles générales d’attribution des logements;
-- g) la gestion et l’archivage des dossiers techniques, administratifs et financiers des immeubles;
-- h) l’observation, l’analyse et la diffusion de l’évolution des techniques et des normes dans le domaine de la construction et de la gestion immobilière;
-- i) engager des études sur les sujets intéressant l’ensemble des fondations.
+- b) la définition du statut du personnel et la fixation des traitements en respectant les limites correspondant au minimum de la classe inférieure et au maximum de la classe supérieure de l'échelle des traitements appliquée au personnel de l'Etat de Genève;(46)
+- c) la nomination et la révocation des membres du personnel; (46)
+- d) l’analyse des projets d’acquisition d’immeubles ainsi que des projets de construction et de rénovation; (46)
+- e) l’application de l’accord intercantonal sur les marchés publics et de toute règle fédérale ou internationale applicable; (46)
+- f) les contrats d’assurance ainsi que tout contrat de mandat relatifs aux immeubles (notamment la conciergerie et l’entretien); (46)
+- g) la fixation et le contrôle des règles de déontologie applicable, selon lesquelles les membres des conseils de fondations immobilières ne peuvent notamment recevoir aucun mandat des fondations immobilières à l’exception des contrats d’entreprise soumis à appel d’offres publiques émanant d’une autre fondation. Aucun membre des conseils des fondations ou de la commission administrative ne peut accepter un mandat allant à l’encontre des intérêts de celles-ci;(46)
+- h) l’inscription et la gestion des demandes de logements ainsi que la fixation des règles générales d’attribution des logements; (46)
+- i) la gestion et l’archivage des dossiers techniques, administratifs et financiers des immeubles; (46)
+- j) l’observation, l’analyse et la diffusion de l’évolution des techniques et des normes dans le domaine de la construction et de la gestion immobilière; (46)
+- k) engager des études sur les sujets intéressant l’ensemble des fondations. (46)
 
 5 Les frais de fonctionnement de la commission administrative et du secrétariat commun sont répartis proportionnellement entre les fondations immobilières, selon des modalités définies entre elles. 6 La commission administrative désigne des commissions formées par des membres des conseils des fondations immobilières afin d’étudier les question générales liées à l’activité des fondations immobilières. 7 Les fondations doivent respecter les décisions de la commission administrative prises en vertu du présent article. 8 La commission administrative présente un rapport annuel au Grand Conseil.
 
@@ -281,7 +285,7 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 
 La durée des engagements de l’Etat, au titre du cautionnement, ne peut excéder 20 ans. Toutefois, dans le cas d’application de l’article 17, alinéa 3, elle peut être prolongée au maximum 10 années supplémentaires.
 
-#### Art. 19(46) Crédits de construction <a id="art-19"></a>
+#### Art. 19(47) Crédits de construction <a id="art-19"></a>
 
 1 Le Conseil d’Etat peut également se porter caution simple de crédits de construction consentis sur des immeubles admis au bénéfice de la présente loi ou sur des immeubles de coopératives remplissant les conditions de l’article 17, alinéa 1, lettre b. Les crédits ainsi garantis ne doivent toutefois pas dépasser 80% du prix de revient total, tel qu’il ressort des plans financiers agréés par le Conseil d’Etat. 2 Cette proportion peut être portée à 95% dans les cas d’application de l’article 17, alinéa 3, lettres a et b. 3 Cette proportion peut être portée à 90% dans les cas d’application de l’article 17, alinéa 3, lettre c.
 
@@ -311,8 +315,8 @@ Les prêts de l’Etat en 2e et 3e rangs sont exempts de tous droits d’enregis
 
 1 Le Conseil d’Etat peut verser, à titre de subvention, des annuités dégressives conformément aux modalités suivantes :
 
-- a) pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette annuité est ensuite réduite de 1/9 tous les 2 ans, pour disparaître totalement dès la 21e année; sur demande du propriétaire, l’annuité peut être réduite de 1/11, tous les 2 ans, pour disparaître totalement dès la 25e année. Sur demande du propriétaire, la subvention peut aussi atteindre pendant une première période de 4 ans 6% de 80% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/14 tous les 2 ans pour disparaître totalement dès la 31e année;
-- b) dans les cas prévus à l’article 17, alinéa 3, le taux de la subvention peut être porté à 5,5% de 95% de la valeur de l’immeuble, à dire d’expert, pendant une première période de 4 ans. Dès la 5e année, la subvention est réduite à raison de 1/11 tous les 2 ans, pour disparaître totalement dès la 25 e année. Sur demande du propriétaire, la subvention peut atteindre pendant une première période de 4 ans 6% de 95% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/16 tous les 2 ans pour disparaître totalement dès la 35e année;
+- a) pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette annuité est ensuite réduite de 1/9 tous les 2 ans, pour disparaître totalement dès la 21 e année; sur demande du propriétaire, l’annuité peut être réduite de 1/11, tous les 2 ans, pour disparaître totalement dès la 25e année. Sur demande du propriétaire, la subvention peut aussi atteindre pendant une première période de 4 ans 6% de 80% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/14 tous les 2 ans pour disparaître totalement dès la 31 e année;
+- b) dans les cas prévus à l’article 17, alinéa 3, le taux de la subvention peut être porté à 5,5% de 95% de la valeur de l’immeuble, à dire d’expert, pendant une première période de 4 ans. Dès la 5e année, la subvention est réduite à raison de 1/11 tous les 2 ans, pour disparaître totalement dès la 25 e année. Sur demande du propriétaire, la subvention peut atteindre pendant une première période de 4 ans 6% de 95% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de 1/16 tous les 2 ans pour disparaître totalement dès la 35 e année;
 
 2 Le Conseil d’Etat peut, avec l’accord du propriétaire, prolonger au-delà des échéances prévues la subvention consentie, en vertu de l’alinéa 1, durant 5 ans, la dégressivité de la subvention étant modifiée en conséquence. 3 Dans la fixation du taux de la subvention, il peut être tenu compte des autres prestations éventuelles de l’Etat, telles que mise à disposition de terrains à des conditions favorables ou octroi de prêts à intérêt réduit ou sans intérêt.
 
@@ -322,7 +326,7 @@ Exceptions 1 Le Conseil d’Etat est autorisé à renoncer, totalement ou partie
 
 #### Art. 23B(25) Catégories d’immeubles <a id="art-23b"></a>
 
-1 Le Conseil d’Etat autorise, pour les immeubles de la catégorie 4, une subvention personnalisée au logement aux locataires respectant les conditions fixées à l’article 30 , pour une durée ne pouvant excéder 25 ans, à compter de la mise en exploitation de l’immeuble. 2 Cette subvention personnalisée s’élève au maximum à 1 700 F la pièce par an, pendant une période de 20 ans à compter de la mise en exploitation de l’immeuble. Ce montant maximum est ensuite réduit chaque année de 100 F par pièce, de la 21e à la 25e année. Dès la 26 e année, la subvention personnalisée est supprimée.(43) 3 Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu. 4 Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité est exclu. (33)
+1 Le Conseil d’Etat autorise, pour les immeubles de la catégorie 4, une subvention personnalisée au logement aux locataires respectant les conditions fixées à l’article 30, pour une durée ne pouvant excéder 25 ans, à compter de la mise en exploitation de l’immeuble. 2 Cette subvention personnalisée s’élève au maximum à 1 700 francs la pièce par an, pendant une période de 20 ans à compter de la mise en exploitation de l’immeuble. Ce montant maximum est ensuite réduit chaque année de 100 francs par pièce, de la 21e à la 25e année. Dès la 26 e année, la subvention personnalisée est supprimée.(43) 3 Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu. 4 Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité est exclu. (33)
 
 #### § 2 Régime fiscal(25) <a id="art-2-3"></a>
 
@@ -413,7 +417,7 @@ Congé 1 Le propriétaire de l’immeuble peut être requis par le service comp�
 
 1 Au sens de la présente loi, les termes ci-après ont la signification suivante :
 
-- a) revenu : par revenu, il faut entendre le revenu déterminant résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, du titulaire du bail, additionné à celui des autres personnes occupant le logement, dont à déduire une somme de 10 000 F pour la première personne, de 7 500 F pour la deuxième personne et de 5 000 F par personne dès la troisième personne occupant le logement;(33)
+- a) revenu : par revenu, il faut entendre le revenu déterminant résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005, du titulaire du bail, additionné à celui des autres personnes occupant le logement, dont à déduire une somme de 10 000 francs pour la première personne, de 7 500 francs pour la deuxième personne et de 5 000 francs par personne dès la troisième personne occupant le logement;(33)
 - b) loyer effectif : le loyer effectif du logement équivaut au loyer autorisé, au sens des articles 27 et 42, à l’exclusion des frais de chauffage et d’eau chaude et du loyer du garage. Lorsque le loyer perçu est inférieur au loyer autorisé, il est tenu compte de celui-là;
 - c) loyer théorique :le loyer théorique du logement s’obtient en multipliant le revenu par le taux d’effort visé à l’article 30;
 - d) taux d’effort : le taux d’effort est le pourcentage minimum du revenu déterminant à consacrer au loyer; (18) (25)
@@ -676,4 +680,6 @@ c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vig
 
 45\. n. : 17/3c; n.t. : 17/1, 17/3a 18.12.2015 05.03.2016
 
-46\. n.t. : 19 24.11.2017 27.01.2018
+46\. n. : 13/3, (d. : 14F/4b-i >> 14F/4d-k) 14F/4b, 14F/4c; 22.09.2017 01.05.2018 n.t. : 13/1, 14D/1 phr. 1
+
+47\. n.t. : 19 24.11.2017 27.01.2018
