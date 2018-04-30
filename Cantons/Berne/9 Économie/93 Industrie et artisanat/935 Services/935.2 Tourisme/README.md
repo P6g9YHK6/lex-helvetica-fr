@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [935.211](935.211%20Loi%20sur%20le%20d%C3%A9veloppement%20du%20tourisme%20%28LDT%29.md) | Loi sur le développement du tourisme | LDT | 2006-01-01 | 2012-07-01 |
+| [935.211](935.211%20Loi%20sur%20le%20d%C3%A9veloppement%20du%20tourisme%20%28LDT%29.md) | Loi sur le développement du tourisme | LDT | 2006-01-01 | 2018-05-01 ([BE 18-031](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3177/pdf_file)) |
 | [935.211.1](935.211.1%20Ordonnance%20sur%20le%20d%C3%A9veloppement%20du%20tourisme%20%28ODT%29.md) | Ordonnance sur le développement du tourisme | ODT | 2006-01-01 | 2018-05-01 ([BE 18-030](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3175/pdf_file)) |
