@@ -4,7 +4,7 @@ nr: "J 6 11"
 title: "Loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle"
 short: "LCLFASe"
 link: "https://www.lexfind.ch/fe/de/tol/31640"
-version_date: "2015-03-21"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2002-08-24"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 15 mai 1998
 
 (Entrée en vigueur : 11 juillet 1998)
 
-Le GRAND CONSEIL de la République et canton de Genève vu la loi sur les fondations de droit public, du 15 novembre 1958; vu l’article 1 de la loi sur l’office de l’enfance et de la jeunesse (5), du 28 juin 1958, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi sur l’organisation des institutions de droit public, du 22 septembre 2017; (7) vu l’article 1 de la loi sur l’office de l’enfance et de la jeunesse (5), du 28 juin 1958, décrète ce qui suit :
 
 ## Chapitre I Principes
 
@@ -57,7 +57,7 @@ Dans le cadre des centres et du travail social « hors murs », le canton veille
 
 ### Art. 7 Création, dénomination, autonomie <a id="art-7"></a>
 
-1 Sous la dénomination de « Fondation genevoise pour l’animation socioculturelle », il est créé une fondation de droit public dotée de la personnalité juridique. 2 Autonome dans les limites de la loi, elle est placée sous l’autorité du Conseil d’Etat.
+1 Sous la dénomination de « Fondation genevoise pour l’animation socioculturelle », il est créé une fondation de droit public dotée de la personnalité juridique. 2 Autonome dans les limites de la loi, elle est placée sous l’autorité du Conseil d’Etat. 3 Les articles 10 à 12, 14 à 17, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables. (7)
 
 ### Art. 7A(4) Approbation des statuts <a id="art-7a"></a>
 
@@ -89,7 +89,7 @@ Les organes de la Fondation sont :
 1 Le conseil de fondation est constitué de 17 membres au plus. 2 Il compte un nombre égal de représentants du canton et des communes, dont au moins un représentant du département de l'instruction publique, de la culture et du sport (3) et un représentant de la Ville de Genève, qui, ensemble, forment la majorité du conseil.(2) 3 Sont également représentés au conseil de fondation :
 
 - a) les centres, par des membres des associations de centres, agréés par leur comité et désignés par leur fédération;
-- b) le personnel des centres, de la fédération et le personnel propre de la Fondation régi par la convention collective de travail, par des représentants élus. 4 Les membres du conseil sont nommés par le Conseil d’Etat pour 4 ans renouvelables. Leur mandat est limité à 12 ans. 5 Le conseil est l'organe stratégique de la Fondation. Ses compétences sont fixées dans les statuts de la Fondation. (2)
+- b) le personnel des centres, de la fédération et le personnel propre de la Fondation régi par la convention collective de travail, par des représentants élus. 4 Les membres du conseil de fondation sont nommés par le Conseil d’Etat. (7) 5 Le conseil est l'organe stratégique de la Fondation. Ses compétences sont fixées dans les statuts de la Fondation. (2)
 
 ### Art. 12 Composition du bureau et rôle <a id="art-12"></a>
 
@@ -101,9 +101,7 @@ Les organes de la Fondation sont :
 - d) 1 membre représentant le personnel;
 - e) le secrétaire général ou la secrétaire générale de la Fondation. 2 Le bureau est l'organe opérationnel de la Fondation. Ses compétences sont fixées par les statuts de la Fondation. (2)
 
-### Art. 13 Révocation <a id="art-13"></a>
-
-Le Conseil d’Etat peut, en tout temps, révoquer un membre du conseil de fondation pour de justes motifs. Est notamment considéré comme tel le fait que, pendant la durée de ses fonctions, le membre du conseil s’est rendu coupable d’un acte grave, a manqué à ses devoirs ou est dans l’incapacité d’assumer sa fonction.
+### Art. 13(7) <a id="art-13"></a>
 
 ### Art. 14 Convention collective de travail pour le personnel <a id="art-14"></a>
 
@@ -132,3 +130,4 @@ n.t. : 1, 4, 6/4, 14/2
 | 4. n. : 7A | 23.09.2011 | 22.11.2011 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (3°cons.) | 03.06.2013 | 03.06.2013 |
 | 6. a. : 1°cons. | 23.01.2015 | 21.03.2015 |
+| 7. n. : 7/3; n.t. : 1°cons., 11/4; a. : 13 | 22.09.2017 | 01.05.2018 |

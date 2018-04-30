@@ -4,7 +4,7 @@ nr: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 short: "LAMat"
 link: "https://www.lexfind.ch/fe/de/tol/31290"
-version_date: "2018-04-01"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -69,7 +69,7 @@ Dans la mesure où la présente loi ne contient pas de dispositions expresses, l
 
 ## Chapitre III Allocation d'adoption
 
-### Art. 7(8) Conditions de l'allocation d'adoption <a id="art-7"></a>
+### Art. 7(9) Conditions de l'allocation d'adoption <a id="art-7"></a>
 
 1 En cas de placement d’un enfant en vue de son adoption, les prestations sont accordées aux futurs parents adoptifs si, à la date du placement :
 
@@ -80,7 +80,7 @@ Dans la mesure où la présente loi ne contient pas de dispositions expresses, l
 
 ### Art. 8 Durée du droit et montant maximal <a id="art-8"></a>
 
-1 Lorsqu’un enfant est placé en vue de son adoption, le futur parent adoptif a droit à une allocation pendant 112 jours, à concurrence du gain maximal assuré défini à l’article 10, alinéa 3, de la présente loi.(8) 2 Sont réservées les prestations plus étendues prévues par le droit cantonal, par les conventions collectives de travail ou le contrat individuel de travail.
+1 Lorsqu’un enfant est placé en vue de son adoption, le futur parent adoptif a droit à une allocation pendant 112 jours, à concurrence du gain maximal assuré défini à l’article 10, alinéa 3, de la présente loi.(9) 2 Sont réservées les prestations plus étendues prévues par le droit cantonal, par les conventions collectives de travail ou le contrat individuel de travail.
 
 ### Art. 9 Primauté des indemnités fédérales et d'autres indemnités sur les allocations d'adoption <a id="art-9"></a>
 
@@ -118,7 +118,7 @@ Les frais d’administration des caisses de compensation liés à l’encaisseme
 
 - a) un président désigné par le Conseil d’Etat;
 - b) 1 membre par parti politique représenté au Grand Conseil et élu par celui-ci;
-- c) 4 membres représentant paritairement les employés et les employeurs, désignés par le Conseil d’Etat sur proposition des partenaires sociaux. 4 Les avoirs du fonds ne doivent pas, en règle générale, être inférieurs au tiers des dépenses annuelles de celui-ci. 5 Le fonds est exonéré des impôts cantonaux et communaux.
+- c) 4 membres représentant paritairement les employés et les employeurs, désignés par le Conseil d’Etat sur proposition des partenaires sociaux. 4 Les avoirs du fonds ne doivent pas, en règle générale, être inférieurs au tiers des dépenses annuelles de celui-ci. 5 Le fonds est exonéré des impôts cantonaux et communaux. 6 Les articles 10, 11, 14 à l'exception de l'alinéa 4, 15 à 17, 19 à 24, 25 à l’exception de l’alinéa 3, 27 à 29 et 51 à l’exception de l’alinéa 1, de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, s’appliquent.(8)
 
 ## Chapitre VI Organisation, exercice du droit, compensation et sanctions
 
@@ -210,4 +210,5 @@ Modifications :
 | 5. n.t. : 20, 23/3 | 26.09.2010 | 01.01.2011 |
 | 6. a. : 13/6 | 13.03.2014 | 01.06.2014 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (17/2) | 15.05.2014 | 15.05.2014 |
-| 8. n.t. : 7, 8/1 | 26.01.2018 | 01.04.2018 |
+| 8. n. : 13/6 | 22.09.2017 | 01.05.2018 |
+| 9. n.t. : 7, 8/1 | 26.01.2018 | 01.04.2018 |

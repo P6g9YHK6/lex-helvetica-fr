@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2017-05-01"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -436,7 +436,7 @@ L’employeur ou l'employeuse doit fournir tous les renseignements nécessaires 
 
 ### Art. 69 Direction de la fondation(5) <a id="art-69"></a>
 
-1 La fondation(5) est gérée par un organe tripartite formé de personnes représentant l’Etat, les associations professionnelles d’employeurs et d'employeuses ainsi que de travailleurs et de travailleuses. 2 Un règlement fixe les conditions de constitution et de fonctionnement de cet organe.
+1 La fondation(5) est gérée par un organe tripartite formé de personnes représentant l’Etat, les associations professionnelles d’employeurs et d'employeuses ainsi que de travailleurs et de travailleuses. 2 Un règlement fixe les conditions de constitution et de fonctionnement de cet organe. 3 Les articles 10 à 12, 14 à 17, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables. (18)
 
 ### Art. 70 Conditions de prise en charge des mesures <a id="art-70"></a>
 
@@ -621,3 +621,4 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 | 15. n.t. : 71A | 27.08.2015 | 01.09.2013 |
 | 16. n.t. : 74/3 phr. 1, 75/1, 75/2 | 15.10.2015 | 19.12.2015 |
 | 17. n. : (d. : 17/4 >> 17/6) 17/4, 17/5; n.t. : 18 | 24.02.2017 | 01.05.2017 |
+| 18. n. : 69/3 | 22.09.2017 | 01.05.2018 |

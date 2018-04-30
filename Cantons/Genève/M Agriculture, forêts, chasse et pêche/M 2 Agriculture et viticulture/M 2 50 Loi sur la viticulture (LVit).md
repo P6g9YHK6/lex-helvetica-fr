@@ -4,7 +4,7 @@ nr: "M 2 50"
 title: "Loi sur la viticulture"
 short: "LVit"
 link: "https://www.lexfind.ch/fe/de/tol/31692"
-version_date: "2016-05-17"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -114,7 +114,7 @@ Le Conseil d’Etat fixe par voie réglementaire la liste des cépages et porte-
 
 ### Art. 17 Mise à ban du vignoble <a id="art-17"></a>
 
-1 Le Conseil d’Etat décrète, chaque année, par voie d’arrêté, avant les vendanges, la mise à ban des vignes. 2 La durée de la mise à ban est fixée en accord avec l’Interprofession.
+1 Le département décrète, chaque année, par voie d’arrêté, avant les vendanges, la mise à ban des vignes. (9) 2 La durée de la mise à ban est fixée en accord avec l’Interprofession.
 
 ### Art. 18 Nuisances, parasites et maladies de la vigne <a id="art-18"></a>
 
@@ -234,3 +234,4 @@ n.t. : 2/1, 23/1, 24/1, 25, 27; a. : 5
 | 6. n.t. : 6/2 | 15.10.2015 | 19.12.2015 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (2/2) | 19.12.2015 | 19.12.2015 |
 | 8. n.t. : 3/d | 18.03.2016 | 17.05.2016 |
+| 9. n.t. : 17/1 | 31.08.2017 | 01.05.2018 |
