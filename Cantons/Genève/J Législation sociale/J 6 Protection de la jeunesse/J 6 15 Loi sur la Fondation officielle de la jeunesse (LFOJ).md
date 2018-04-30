@@ -4,15 +4,13 @@ nr: "J 6 15"
 title: "Loi sur la Fondation officielle de la jeunesse"
 short: "LFOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31357"
-version_date: "2016-08-27"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "1994-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur la Fondation officielle de la jeunesse (LFOJ)
-
-Tableau historique
+# Loi sur la Fondation officielle de la jeunesse (LFOJ) 
 
 du 3 juin 2016
 
@@ -22,22 +20,30 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 Dénomination et statuts <a id="art-1"></a>
 
-1 La Fondation officielle de la jeunesse (ci-après : la fondation) est constituée en une fondation de droit public dotée de la personnalité juridique. 2 Elle a son siège à Genève; sa durée est indéterminée. 3 Elle est gérée par un conseil de fondation et placée sous la surveillance du Conseil d’Etat.
+<sup>1</sup> La Fondation officielle de la jeunesse (ci-après : la fondation) est constituée en une fondation de droit public dotée de la personnalité juridique.
+
+<sup>2</sup> Elle a son siège à Genève; sa durée est indéterminée.
+
+<sup>3</sup> Elle est gérée par un conseil de fondation et placée sous la surveillance du Conseil d’Etat.
+
+<sup>4</sup> Les articles 10 à 12, 14 à 17, à l’exception de l’alinéa 1, lettre b, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables.<sup>(1)</sup>
 
 ## Art. 2 Mission <a id="art-2"></a>
 
-1 La fondation a pour but d’assurer l’accueil d’enfants, d’adolescents et accessoirement de jeunes adultes, tout spécialement de ceux qui, pour des raisons d’ordre éducatif, ne peuvent être élevés dans leur famille. 2 Elle peut également offrir aide et soutien à la parentalité au sein des foyers éducatifs ou au domicile des parents. Ces soutiens ont pour objectifs d’augmenter les compétences et les capacités parentales en favorisant, autant que faire se peut, le maintien de l'enfant et de l'adolescent en difficultés dans son environnement naturel d'appartenance.
+<sup>1</sup> La fondation a pour but d’assurer l’accueil d’enfants, d’adolescents et accessoirement de jeunes adultes, tout spécialement de ceux qui, pour des raisons d’ordre éducatif, ne peuvent être élevés dans leur famille.
+
+<sup>2</sup> Elle peut également offrir aide et soutien à la parentalité au sein des foyers éducatifs ou au domicile des parents. Ces soutiens ont pour objectifs d’augmenter les compétences et les capacités parentales en favorisant, autant que faire se peut, le maintien de l'enfant et de l'adolescent en difficultés dans son environnement naturel d'appartenance.
 
 ## Art. 3 Moyens <a id="art-3"></a>
 
-1 La fondation met à la disposition des autorités cantonales les établissements suivants :
+<sup>1</sup> La fondation met à la disposition des autorités cantonales les établissements suivants :
 
-- a) des foyers;
-- b) des résidences;
-- c) des ateliers;
-- d) des lieux de rencontre parents/enfants surveillés.
+- a)  des foyers;
+- b)  des résidences;
+- c)  des ateliers;
+- d)  des lieux de rencontre parents/enfants surveillés.
 
-2 Ces établissements tendent, par leur organisation et leurs concepts pédagogiques, à l’observation de l'enfant et de l'adolescent et à leur réintégration au sein du milieu familial, qui reste, dans toute la mesure du possible et dans le respect des dispositifs décidés par les tribunaux compétents, un partenaire actif durant le placement. Toutes les actions éducatives doivent conduire l'enfant, l'adolescent et, cas échéant, le jeune adulte vers un maximum d’autonomie.
+<sup>2</sup> Ces établissements tendent, par leur organisation et leurs concepts pédagogiques, à l’observation de l'enfant et de l'adolescent et à leur réintégration au sein du milieu familial, qui reste, dans toute la mesure du possible et dans le respect des dispositifs décidés par les tribunaux compétents, un partenaire actif durant le placement. Toutes les actions éducatives doivent conduire l'enfant, l'adolescent et, cas échéant, le jeune adulte vers un maximum d’autonomie.
 
 ## Art. 4 Actions éducatives <a id="art-4"></a>
 
@@ -45,43 +51,61 @@ Dans la mesure de ses moyens et conformément aux règles d'utilisation des subv
 
 ## Art. 5 Conseil de fondation <a id="art-5"></a>
 
-1 Le conseil de fondation de la fondation est composé comme suit :
+<sup>1</sup> Le conseil de fondation de la fondation est composé comme suit :
 
-- a) 1 membre par parti représenté au Grand Conseil et élu par lui;
-- b) 4 membres nommés par le Conseil d’Etat;
-- c) le Conseil d’Etat veille à maintenir une représentation équilibrée des hommes et des femmes au sein du conseil de fondation.
+- a)  1 membre par parti représenté au Grand Conseil et élu par lui;
+- b)  4 membres nommés par le Conseil d’Etat;
+- c)  le Conseil d’Etat veille à maintenir une représentation équilibrée des hommes et des femmes au sein du conseil de fondation.
 
-2 Assistent de droit aux séances avec voix consultative un directeur de l’office de l’enfance et de la jeunesse, un représentant de l’office pour l’orientation, la formation professionnelle et continue, le président du Tribunal des mineurs ainsi qu’un juge du Tribunal de la protection de l'adulte et de l’enfant. 3 Le secrétaire général de la fondation assiste aux séances avec voix consultative, de même qu’un membre du personnel.
+<sup>2</sup> Assistent de droit aux séances avec voix consultative un directeur de l’office de l’enfance et de la jeunesse, un représentant de l’office pour l’orientation, la formation professionnelle et continue, le président du Tribunal des mineurs ainsi qu’un juge du Tribunal de la protection de l'adulte et de l’enfant.
+
+<sup>3</sup> Le secrétaire général de la fondation assiste aux séances avec voix consultative, de même qu’un membre du personnel.
 
 ## Art. 6 Organisation <a id="art-6"></a>
 
-1 Le conseil de fondation élit pour toute la législature son bureau composé au maximum de 5 personnes dont un président, un vice-président et un secrétaire. Le secrétaire général assiste aux séances du bureau avec voix consultative. 2 Le bureau est l’organe opérationnel du conseil de fondation. Ses compétences sont les suivantes :
+<sup>1</sup> Le conseil de fondation élit pour toute la législature son bureau composé au maximum de 5 personnes dont un président, un vice-président et un secrétaire. Le secrétaire général assiste aux séances du bureau avec voix consultative.
 
-- a) proposer, à l’attention du conseil de fondation, les documents nécessaires pour la prise de décisions;
-- b) veiller à la coordination des activités ainsi qu'aux travaux de la fondation;
-- c) veiller à l'exécution des décisions du conseil de fondation;
-- d) contrôler la réalisation des objectifs stratégiques et le respect du budget;
-- e) intervenir dans les cas de dysfonctionnement;
-- f) faire toute proposition utile au conseil de fondation.
+<sup>2</sup> Le bureau est l’organe opérationnel du conseil de fondation. Ses compétences sont les suivantes :
 
-3 Il est tenu un procès-verbal des délibérations du bureau. 4 Des sous-commissions peuvent être désignées pour l’exécution de tâches spécifiques.
+- a)  proposer, à l’attention du conseil de fondation, les documents nécessaires pour la prise de décisions;
+- b)  veiller à la coordination des activités ainsi qu'aux travaux de la fondation;
+- c)  veiller à l'exécution des décisions du conseil de fondation;
+- d)  contrôler la réalisation des objectifs stratégiques et le respect du budget;
+- e)  intervenir dans les cas de dysfonctionnement;
+- f)   faire toute proposition utile au conseil de fondation.
+
+<sup>3</sup> Il est tenu un procès-verbal des délibérations du bureau.
+
+<sup>4</sup> Des sous-commissions peuvent être désignées pour l’exécution de tâches spécifiques.
 
 ## Art. 7 Séances <a id="art-7"></a>
 
-1 Le conseil de fondation se réunit sur convocation du président ou à la demande de plus de la moitié de ses membres. 2 Six membres au moins doivent être présents pour que ses délibérations soient valables. Si ce quorum n’est pas atteint, une nouvelle séance est convoquée et les décisions sont valables quel que soit le nombre des membres présents. 3 Le conseil de fondation statue à la majorité pour toutes les décisions et tous les votes. En cas d'égalité des voix, la voix du président est prépondérante. Un règlement définit les modalités de l’élection du bureau. 4 Il est tenu un procès-verbal des délibérations du conseil de fondation.
+<sup>1</sup> Le conseil de fondation se réunit sur convocation du président ou à la demande de plus de la moitié de ses membres.
+
+<sup>2</sup> Six membres au moins doivent être présents pour que ses délibérations soient valables. Si ce quorum n’est pas atteint, une nouvelle séance est convoquée et les décisions sont valables quel que soit le nombre des membres présents.
+
+<sup>3</sup> Le conseil de fondation statue à la majorité pour toutes les décisions et tous les votes. En cas d'égalité des voix, la voix du président est prépondérante. Un règlement définit les modalités de l’élection du bureau.
+
+<sup>4</sup> Il est tenu un procès-verbal des délibérations du conseil de fondation.
 
 ## Art. 8 Compétences du conseil de fondation <a id="art-8"></a>
 
-1 Le conseil de fondation a les compétences suivantes :
+<sup>1</sup> Le conseil de fondation a les compétences suivantes :
 
-- a) adopter le budget de la fondation;
-- b) accomplir et autoriser tous les actes conformes au but de la fondation.
+- a)  adopter le budget de la fondation;
+- b)  accomplir et autoriser tous les actes conformes au but de la fondation.
 
-2 Le conseil de fondation fonctionne et transige librement; toutefois, il ne peut pas acquérir ou aliéner d’immeubles sans l’autorisation du Conseil d’Etat.
+<sup>2</sup> Le conseil de fondation fonctionne et transige librement; toutefois, il ne peut pas acquérir ou aliéner d’immeubles sans l’autorisation du Conseil d’Etat.
 
 ## Art. 9 Personnel <a id="art-9"></a>
 
-1 Le conseil de fondation nomme et révoque le secrétaire général. 2 Sur proposition du secrétaire général ou du bureau, le conseil de fondation nomme et révoque les cadres supérieurs. 3 Tout le personnel est affilié à la Caisse de prévoyance de l’Etat de Genève. 4 Le personnel est engagé sous contrat individuel de droit privé. Une convention collective de travail règle les questions relatives aux rapports de travail.
+<sup>1</sup> Le conseil de fondation nomme et révoque le secrétaire général.
+
+<sup>2</sup> Sur proposition du secrétaire général ou du bureau, le conseil de fondation nomme et révoque les cadres supérieurs.
+
+<sup>3</sup> Tout le personnel est affilié à la Caisse de prévoyance de l’Etat de Genève.
+
+<sup>4</sup> Le personnel est engagé sous contrat individuel de droit privé. Une convention collective de travail règle les questions relatives aux rapports de travail.
 
 ## Art. 10 Représentation <a id="art-10"></a>
 
@@ -89,34 +113,42 @@ La fondation est valablement représentée et engagée vis-à-vis des tiers par 
 
 ## Art. 11 Biens <a id="art-11"></a>
 
-1 Les biens de la fondation sont indépendants de ceux de l’Etat. 2 Les biens de la fondation comprennent :
+<sup>1</sup> Les biens de la fondation sont indépendants de ceux de l’Etat.
 
-- a) les immeubles;
-- b) les titres;
-- c) le numéraire;
-- d) les créances;
-- e) des dons et legs;
-- f) des acquisitions que la fondation peut faire en vue de développer son action.
+<sup>2</sup> Les biens de la fondation comprennent :
+
+- a)  les immeubles;
+- b)  les titres;
+- c)  le numéraire;
+- d)  les créances;
+- e)  des dons et legs;
+- f)   des acquisitions que la fondation peut faire en vue de développer son action.
 
 ## Art. 12 Dons et legs <a id="art-12"></a>
 
-1 La fondation doit respecter les conditions posées par les donateurs et testateurs pour les biens donnés et légués. 2 Elle en assume les charges légales ou conventionnelles. 3 Sauf destination spéciale des dons et legs, il ne peut être disposé que des intérêts du capital, à moins d’une autorisation expresse du Conseil d’Etat.
+<sup>1</sup> La fondation doit respecter les conditions posées par les donateurs et testateurs pour les biens donnés et légués.
+
+<sup>2</sup> Elle en assume les charges légales ou conventionnelles.
+
+<sup>3</sup> Sauf destination spéciale des dons et legs, il ne peut être disposé que des intérêts du capital, à moins d’une autorisation expresse du Conseil d’Etat.
 
 ## Art. 13 Ressources <a id="art-13"></a>
 
 Les charges de la fondation sont adaptées pour être couvertes :
 
-- a) par une subvention annuelle portée au budget de l’Etat;
-- b) par les subventions fédérales, telles que la dîme de l'alcool, la subvention de l'Office fédéral de la justice;
-- c) par des subventions communales;
-- d) par des subventions associatives et de fondations;
-- e) par des dons et des legs faits à la fondation;
-- f) par l'utilisation des fonds;
-- g) par les revenus de ses biens et autres revenus liés à des prestations.
+- a)  par une subvention annuelle portée au budget de l’Etat;
+- b)  par les subventions fédérales, telles que la dîme de l'alcool, la subvention de l'Office fédéral de la justice;
+- c)  par des subventions communales;
+- d)  par des subventions associatives et de fondations;
+- e)  par des dons et des legs faits à la fondation;
+- f)   par l'utilisation des fonds;
+- g)  par les revenus de ses biens et autres revenus liés à des prestations.
 
 ## Art. 14 Etats financiers <a id="art-14"></a>
 
-1 Les états financiers sont établis conformément à la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013. 2 Les états financiers sont soumis à l’adoption du conseil de fondation.
+<sup>1</sup> Les états financiers sont établis conformément à la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.
+
+<sup>2</sup> Les états financiers sont soumis à l’adoption du conseil de fondation.
 
 ## Art. 15 Exemption fiscale <a id="art-15"></a>
 
@@ -142,10 +174,4 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 La commission administrative nommée sous l’égide de la loi sur la fondation officielle de la jeunesse, du 28 juin 1958, constitue le conseil de fondation au sens de l’article 5. Son mandat prend fin le 30 novembre 2018.
 
-## RSG Intitulé Date d'adoption Entrée en vigueur
-
-03.06.2016 27.08.2016
-
-## Lsur la Fondation officielle de la jeunesse
-
-Modification : néant
+J 6 15 L sur la Fondation officielle de la
