@@ -11,7 +11,7 @@
 | [173.01](173.01%20LOI%20d%27organisation%20judiciaire%20%28LOJV%29.md) | LOI d'organisation judiciaire | LOJV | 2005-05-01 | 2017-07-01 |
 | [173.01.1](173.01.1%20R%C3%88GLEMENT%20sur%20les%20offices%20judiciaires%20%28ROJ%29.md) | RÈGLEMENT sur les offices judiciaires | ROJ | 2004-03-10 | 2008-01-01 |
 | [173.01.2](173.01.2%20ARR%C3%8AT%C3%89%20sur%20les%20arrondissements%20judiciaires%20et%20le%20si%C3%A8ge%20des%20tribunaux%20d%27arrondissement%20%28AAJTJ%29.md) | ARRÊTÉ sur les arrondissements judiciaires et le siège des tribunaux d'arrondissement | AAJTJ | 2000-10-01 | 2008-09-01 |
-| [173.01.3](173.01.3%20R%C3%88GLEMENT%20d%27administration%20de%20l%27ordre%20judiciaire%20%28RAOJ%29.md) | RÈGLEMENT d'administration de l'ordre judiciaire | RAOJ | 2004-10-01 | 2018-01-01 |
+| [173.01.3](173.01.3%20R%C3%88GLEMENT%20d%27administration%20de%20l%27ordre%20judiciaire%20%28RAOJ%29.md) | RÈGLEMENT d'administration de l'ordre judiciaire | RAOJ | 2004-10-01 | 2018-05-01 |
 | [173.01.4](173.01.4%20R%C3%88GLEMENT%20sur%20les%20autres%20activit%C3%A9s%20lucratives%20des%20magistrats%20professionnels%20de%20l%27ordre%E2%80%A6%20%28RAMOJ%29.md) | RÈGLEMENT sur les autres activités lucratives des magistrats professionnels de l'ordre judiciaire | RAMOJ | 1999-04-01 | 2008-07-01 |
 | [173.01.6](173.01.6%20R%C3%88GLEMENT%20sur%20la%20promesse%20solennelle%20des%20magistrats%20et%20collaborateurs%20de%20l%27ordre%20judiciaire%20%28RProOJ%29.md) | RÈGLEMENT sur la promesse solennelle des magistrats et collaborateurs de l'ordre judiciaire | RProOJ | 2005-10-01 | 2011-01-01 |
 | [173.01.7](173.01.7%20R%C3%88GLEMENT%20sur%20le%20port%20de%20la%20robe%20judiciaire%20%28RPR%29.md) | RÈGLEMENT sur le port de la robe judiciaire | RPR | 2005-02-01 | 2012-04-01 |
