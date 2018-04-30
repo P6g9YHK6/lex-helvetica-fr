@@ -4,7 +4,7 @@ nr: "J 5 10"
 title: "Loi sur les allocations familiales"
 short: "LAF"
 link: "https://www.lexfind.ch/fe/de/tol/30966"
-version_date: "2014-06-01"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2004-10-01"
 source_format: "pdf"
@@ -283,7 +283,7 @@ Dans la mesure où l’article 24 n’en dispose pas autrement, le changement de
 - b) 4 membres désignés par les partenaires sociaux en fonction de leurs compétences en matière d’assurances sociales et de gestion financières, à raison de deux pour l’Union des associations patronales genevoises et 2 pour la Communauté genevoise d’action syndicale;
 - c) 1 représentant du département(21).
 
-5 Le fonds est exonéré des impôts cantonaux et communaux.
+5 Le fonds est exonéré des impôts cantonaux et communaux. 6 Les articles 10, 11, 14 à l'exception de l'alinéa 4, 15 à 17, 19 à 24, 25 à l’exception de l’alinéa 3, 27 à 29 et 51 à l’exception de l’alinéa 1 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, s’appliquent.(22)
 
 #### Art. 32(13) Compétences et fonctionnement du conseil d'administration du fonds cantonal de compensation <a id="art-32"></a>
 
@@ -432,3 +432,4 @@ n.t. : 2, 3, 5, 6, 7, 8, 10, 12, 12A, 16, 18, 21, 22/1, 22/3, 23, 24/1, 24/2, 26
 | 19. n.t. : 2/c, 2/d, 27/2 | 16.11.2012 | 01.01.2013 |
 | 20. a. : 31/6 | 13.03.2014 | 01.06.2014 |
 | 21. n.t. : rectification selon 7C/1, B 2 05 (15/1, 31/4c) | 15.05.2014 | 15.05.2014 |
+| 22. n. : 31/6 | 22.09.2017 | 01.05.2018 |

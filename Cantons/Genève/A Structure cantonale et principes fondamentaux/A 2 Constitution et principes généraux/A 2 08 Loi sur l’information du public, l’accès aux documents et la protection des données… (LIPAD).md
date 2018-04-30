@@ -4,7 +4,7 @@ nr: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 short: "LIPAD"
 link: "https://www.lexfind.ch/fe/de/tol/31380"
-version_date: "2015-03-21"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -44,7 +44,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 - a) les pouvoirs exécutif, législatif et judiciaire cantonaux, ainsi que leurs administrations et les commissions qui en dépendent;
 - b) les communes, ainsi que leurs administrations et les commissions qui en dépendent;
-- c) les établissements et corporations de droit public cantonaux et communaux, ainsi que leurs administrations et les commissions qui en dépendent;
+- c) les institutions, établissements et corporations de droit public cantonaux et communaux, ainsi que leurs administrations et les commissions qui en dépendent; (13)
 - d) les groupements formés d’institutions visées aux lettres a à c.
 
 2 Elle s’applique également, sous réserve des alinéas 4 et 5 :
@@ -524,7 +524,7 @@ Le préposé cantonal établit un rapport annuel sur ses activités, à l’inte
 - a) le Grand Conseil élit un membre par parti représenté en son sein;
 - b) les autres membres sont nommés par le Conseil d’Etat pour leurs compétences en matière de protection des données, de transparence ou d’archives.
 
-2 Les membres de la commission consultative sont désignés pour 4 ans au début de chaque législature. Ils sont rééligibles deux fois. 3 La commission consultative désigne son président en son sein. 4 Elle délibère valablement en présence d’au moins 8 de ses membres. 5 Le préposé cantonal et l'archiviste d’Etat assistent de droit aux séances de la commission consultative, au sein de laquelle ils disposent tous deux d’une voix consultative. 6 Le secrétariat de la commission consultative est assuré par celui du préposé cantonal.
+2 Les membres de la commission consultative sont rééligibles deux fois. (13) 3 La commission consultative désigne son président en son sein. 4 Elle délibère valablement en présence d’au moins 8 de ses membres. 5 Le préposé cantonal et l'archiviste d’Etat assistent de droit aux séances de la commission consultative, au sein de laquelle ils disposent tous deux d’une voix consultative. 6 Le secrétariat de la commission consultative est assuré par celui du préposé cantonal.
 
 #### Art. 59(2) Attributions <a id="art-59"></a>
 
@@ -653,3 +653,5 @@ Modifications :
 11\. n.t. : 41/2, 55/2 13.03.2014 01.06.2014
 
 12\. n.t. : 54/2, 69/3 phr. 1, 69/3a 23.01.2015 21.03.2015
+
+13\. n.t. : 3/1c, 58/2 22.09.2017 01.05.2018

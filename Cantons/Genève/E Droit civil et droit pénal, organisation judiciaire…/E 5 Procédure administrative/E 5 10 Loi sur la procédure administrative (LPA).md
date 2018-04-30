@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2018-01-01"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -69,7 +69,7 @@ Sont réputées autorités administratives au sens de l’article 1 :
 - b) la chancellerie d’Etat;
 - c) les départements;
 - d) les services de l’administration cantonale;
-- e) les corporations et établissements de droit public;
+- e) les institutions, corporations et établissements de droit public;(28)
 - f) les autorités communales, les services et les institutions qui en dépendent;
 - g) les personnes, institutions et organismes investis du pouvoir de décision par le droit fédéral ou cantonal.
 
@@ -96,7 +96,7 @@ Ont qualité de partie les personnes dont les droits ou les obligations pourraie
 
 ### Art. 9 Représentation et assistance <a id="art-9"></a>
 
-1 Les parties, à moins qu’elles ne doivent agir personnellement ou que l’urgence ne le permette pas, peuvent se faire représenter par un conjoint, un partenaire enregistré, un ascendant ou un descendant majeur, respectivement par un avocat ou par un autre mandataire professionnellement qualifié pour la cause dont il s’agit.(14) 2 Sur demande, le représentant doit justifier ses pouvoirs par une procuration écrite. 3 Les collectivités et autres personnes de droit public peuvent en outre se faire représenter par les membres de leurs autorités ou organes ainsi que par les membres de leur personnel. 4 Les parties peuvent également se faire assister dans toutes les phases de la procédure par 3 personnes au plus.
+1 Les parties, à moins qu’elles ne doivent agir personnellement ou que l’urgence ne le permette pas, peuvent se faire représenter par un conjoint, un partenaire enregistré, un ascendant ou un descendant majeur, respectivement par un avocat ou par un autre mandataire professionnellement qualifié pour la cause dont il s’agit.(14) 2 Sur demande, le représentant doit justifier ses pouvoirs par une procuration écrite. 3 Les collectivités, institutions et autres personnes de droit public peuvent en outre se faire représenter par les membres de leurs autorités ou organes ainsi que par les membres de leur personnel.(28) 4 Les parties peuvent également se faire assister dans toutes les phases de la procédure par 3 personnes au plus.
 
 ### Art. 10 Assistance juridique <a id="art-10"></a>
 
@@ -118,7 +118,7 @@ Toute personne peut porter à la connaissance des autorités des faits susceptib
 
 #### Art. 12 Pouvoir de décision <a id="art-12"></a>
 
-1 En l’absence de dispositions légales leur attribuant spécialement la compétence de statuer, les services des départements agissent sur délégation et prennent leurs décisions en tant qu’organes au nom et pour le compte du département auquel ils sont rattachés. 2 Il en va de même pour les décisions émanant des services de la chancellerie et ceux des établissements et corporations publics. Dans les cas des communes, les décisions prises par les services de l’administration communale sont assimilées à des décisions du conseil administratif ou du maire. 3 L’autorité administrative hiérarchiquement supérieure ne peut évoquer une affaire traitée par une autorité subordonnée si cela a pour effet de priver les parties d’une possibilité de recours à une juridiction administrative.
+1 En l’absence de dispositions légales leur attribuant spécialement la compétence de statuer, les services des départements agissent sur délégation et prennent leurs décisions en tant qu’organes au nom et pour le compte du département auquel ils sont rattachés. 2 Il en va de même pour les décisions émanant des services de la chancellerie d’Etat et celles des institutions, établissements et corporations publics. Dans les cas des communes, les décisions prises par les services de l’administration communale sont assimilées à des décisions du conseil administratif ou du maire.(28) 3 L’autorité administrative hiérarchiquement supérieure ne peut évoquer une affaire traitée par une autorité subordonnée si cela a pour effet de priver les parties d’une possibilité de recours à une juridiction administrative.
 
 #### Art. 12A(7) Coordination <a id="art-12a"></a>
 
@@ -267,7 +267,7 @@ Les parties dont l’interrogatoire a été ordonné comparaissent personnelleme
 
 ##### Art. 29 Défaut des témoins <a id="art-29"></a>
 
-1 Le témoin cité qui, sans justifier de son absence, ne paraît pas à l’audience à laquelle il a été convoqué, peut être condamné à une amende n’excédant pas 1 000 F. 2 Si cité à nouveau il est encore défaillant, il est condamné à une amende n’excédant pas 3 000 F, ainsi qu’en procédure contentieuse aux frais et dépens causés par ses absences et, le cas échéant, à des dommages-intérêts envers les parties. 3 L’autorité dont émane la citation peut en outre ordonner que le témoin soit amené par la force publique. 4 Si le témoin comparant refuse sans juste motif de déposer, il est condamné à une amende n’excédant pas 3 000 F, ainsi qu’en procédure contentieuse aux frais et dépens et, le cas échéant, à des dommages-intérêts envers les parties.
+1 Le témoin cité qui, sans justifier de son absence, ne paraît pas à l’audience à laquelle il a été convoqué, peut être condamné à une amende n’excédant pas 1 000 francs. 2 Si cité à nouveau il est encore défaillant, il est condamné à une amende n’excédant pas 3 000 francs, ainsi qu’en procédure contentieuse aux frais et dépens causés par ses absences et, le cas échéant, à des dommages-intérêts envers les parties. 3 L’autorité dont émane la citation peut en outre ordonner que le témoin soit amené par la force publique. 4 Si le témoin comparant refuse sans juste motif de déposer, il est condamné à une amende n’excédant pas 3 000 francs, ainsi qu’en procédure contentieuse aux frais et dépens et, le cas échéant, à des dommages-intérêts envers les parties.
 
 ##### Art. 30 Opposition du témoin condamné <a id="art-30"></a>
 
@@ -333,7 +333,7 @@ Afin de constater un fait par elle-même, l’autorité peut ordonner :
 
 ##### Art. 40 Sanctions <a id="art-40"></a>
 
-1 L’expert qui fait preuve de négligence dans l’exécution de sa mission, qui tarde sans justes motifs à l’accomplir, peut être relevé de son mandat et être condamné à une amende de 10 000 F au plus sans préjudice des dommages-intérêts éventuels dus aux parties. 2 Il peut en outre être privé de tout ou partie des honoraires auxquels il pourrait prétendre.
+1 L’expert qui fait preuve de négligence dans l’exécution de sa mission, qui tarde sans justes motifs à l’accomplir, peut être relevé de son mandat et être condamné à une amende de 10 000 francs au plus sans préjudice des dommages-intérêts éventuels dus aux parties. 2 Il peut en outre être privé de tout ou partie des honoraires auxquels il pourrait prétendre.
 
 ### Chapitre IV Droit d’être entendu
 
@@ -649,7 +649,7 @@ La juridiction qui a statué peut rectifier, en tout temps, les fautes de rédac
 
 #### Art. 88 Emploi abusif des procédures <a id="art-88"></a>
 
-1 La juridiction administrative peut prononcer une amende à l’égard de celui dont le recours, l’action, la demande en interprétation ou en révision est jugée téméraire ou constitutive d’un emploi abusif des procédures prévues par la loi. 2 L’amende n’excède pas 5 000 F. 3 Le droit des parties d’obtenir la réparation du dommage causé par l’emploi abusif des procédures aux fins d’obtenir l’effet suspensif est réservé.
+1 La juridiction administrative peut prononcer une amende à l’égard de celui dont le recours, l’action, la demande en interprétation ou en révision est jugée téméraire ou constitutive d’un emploi abusif des procédures prévues par la loi. 2 L’amende n’excède pas 5 000 francs. 3 Le droit des parties d’obtenir la réparation du dommage causé par l’emploi abusif des procédures aux fins d’obtenir l’effet suspensif est réservé.
 
 #### Art. 89 Retrait <a id="art-89"></a>
 
@@ -781,3 +781,4 @@ n.t. : 60/1b, 62/3, 65/3
 
 | 27. n.t. : 65B/4 | 25.11.2016 | 01.01.2018 |
 |---|---|---|
+| 28. n.t. : 5/e, 9/3, 12/2 | 22.09.2017 | 01.05.2018 |
