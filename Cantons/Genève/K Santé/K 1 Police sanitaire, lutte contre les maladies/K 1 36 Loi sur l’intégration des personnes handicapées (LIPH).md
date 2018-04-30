@@ -4,7 +4,7 @@ nr: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 short: "LIPH"
 link: "https://www.lexfind.ch/fe/de/tol/31374"
-version_date: "2017-06-03"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -282,71 +282,28 @@ Sous l’appellation Etablissements publics pour l’intégration, il est instit
 
 1 Les EPI sont soumis à la haute surveillance du Conseil d’Etat, exercée pour lui par le département. 2 Elle porte sur le respect des lois par les EPI, ainsi que sur l’accomplissement de ses activités de manière conforme à ses buts.
 
-##### Art. 33(4) Organes <a id="art-33"></a>
+##### Art. 33(19) Organes <a id="art-33"></a>
 
-Les organes des EPI sont :
-
-- a) le conseil d’administration;
-- b) la direction;
-- c) l’organe de révision.
+Les organes des EPI sont définis par la loi sur l’organisation des institutions de droit public, du 22 septembre 2017.
 
 ##### Art. 34(4) Composition du conseil d’administration <a id="art-34"></a>
 
 1 Le conseil d’administration se compose de :
 
 - a) un président, nommé par le Conseil d’Etat, qui ne peut être ni un conseiller d’Etat, ni un fonctionnaire de l’Etat;
-- b) 2 membres désignés par le Grand Conseil;
+- b) un membre de chaque parti représenté au Grand Conseil, désigné par ce dernier; (19)
 - c) 6 membres désignés par le Conseil d’Etat, dont 2 au moins représentent : 1° les associations réunissant les personnes handicapées, les parents ou les proches des personnes handicapées accueillies, 2° la section genevoise de l’association des institutions sociales suisses pour personnes handicapées;
 - d) 1 membre élu par le personnel des EPI.
 
-2 Le membre du conseil d’administration désigné par le personnel est élu au scrutin majoritaire. Il doit être choisi au sein du personnel ayant le droit de vote, conformément à l’alinéa 3. 3 Ont le droit de vote, pour élire le membre désigné par le personnel, les membres du personnel nommés ou qui ont, au 31 décembre de l’année qui précède l’élection, accompli sans discontinuer leur période probatoire et qui consacrent au moins la moitié de leur temps à leur fonction. 4 Les membres du conseil d’administration peuvent être révoqués par le Conseil d’Etat en cas de violation de leurs devoirs de fonction. 5 Le directeur général assiste aux séances avec voix consultative.
+2 Le directeur général assiste aux séances avec voix consultative.(19)
 
-##### Art. 35(4) Représentant du département <a id="art-35"></a>
+#### [Art. 35, 36, 37, 38](19) <a id="art-35"></a> <a id="art-36"></a> <a id="art-37"></a> <a id="art-38"></a>
 
-1 Un représentant du département participe aux séances du conseil d’administration avec voix consultative. 2 Il obtient l’ensemble des documents remis au conseil d’administration. 3 Il assure notamment la communication entre le conseil d’administration et le département.
+##### Art. 39(19) Attributions du conseil d’administration <a id="art-39"></a>
 
-##### Art. 36(4) Statut des membres du conseil d’administration <a id="art-36"></a>
+En plus des attributions confiées par la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, le conseil d’administration nomme et révoque les fonctionnaires et les collaborateurs des EPI.
 
-1 Les membres du conseil d’administration sont nommés pour une durée de 4 ans, renouvelable deux fois. 2 Toute vacance doit être repourvue à bref délai. 3 Les membres du conseil d’administration ne peuvent se faire remplacer. 4 Ils reçoivent une indemnité dont les principes sont fixés par le Conseil d’Etat.
-
-##### Art. 37(4) Qualifications et responsabilités des membres du conseil d’administration <a id="art-37"></a>
-
-1 Le conseil d’administration comprend des membres disposant des compétences spécifiques dans les différents domaines d’activité de l’intégration des personnes handicapées et des structures publiques qui leur sont destinées, ainsi qu’en matière de gestion. 2 Les membres doivent exercer leur mandat de manière indépendante. 3 Les membres du conseil d’administration sont personnellement responsables, envers les EPI, des dommages qu’ils causent en manquant consciemment ou par négligence aux devoirs de leur fonction.
-
-##### Art. 38(4) Incompatibilités <a id="art-38"></a>
-
-Les membres du conseil d’administration, quel que soit le mode de leur nomination, ne doivent être ni directement, ni indirectement fournisseurs des EPI ou chargés de travaux pour leur compte.
-
-##### Art. 39(4) Attributions du conseil d’administration <a id="art-39"></a>
-
-1 Le conseil d’administration est l’organe suprême des EPI. Il est investi des pouvoirs de gestion les plus étendus. Il a notamment les attributions suivantes :
-
-- a) il gère les EPI et administre ses biens conformément aux buts poursuivis;
-- b) il veille au respect des conditions relatives aux autorisations d’exploitation et de subventionnement prévues par la présente loi;
-- c) il organise et contrôle les activités nécessaires aux buts poursuivis;
-- d) il nomme et révoque le directeur général et les cadres principaux et détermine leurs attributions, leur pouvoir de signature et de représentation;
-- e) il nomme et révoque les fonctionnaires et les collaborateurs des EPI;
-- f) il désigne l’organe de révision externe, établit des directives à son intention, définit son cahier des charges et se prononce sur son rapport annuel;
-- g) il veille à l’élaboration d’une planification financière et adopte, chaque année : 1° un budget d’exploitation et un budget d’investissement, 2° un compte de clôture, soit le bilan et le compte de profits et pertes, 3° un rapport de gestion;
-- h) il élabore les règlements internes.
-
-2 Les documents mentionnés à l’alinéa 1, lettre g, ainsi que la nomination du directeur général, sont soumis à l’approbation du Conseil d’Etat. 3 Dans le cadre de ses attributions, le conseil d’administration initie toutes les synergies et regroupements de forces existant au sein des EPI, susceptibles de leur permettre de travailler plus efficacement et à meilleur coût.
-
-##### Art. 40(4) Séances du conseil d’administration <a id="art-40"></a>
-
-1 Le conseil d’administration se réunit aussi souvent que l’exige l’intérêt des EPI, mais au moins quatre fois par année. 2 Il est convoqué par le président ou si quatre membres le demandent. 3 La majorité des membres est nécessaire pour la validité des délibérations. A défaut, une nouvelle séance est convoquée. Le conseil d’administration peut alors délibérer valablement, quel que soit le nombre des membres présents. 4 Les décisions sont prises à la majorité des membres présents. En cas d’égalité de voix, le président départage. 5 Les délibérations du conseil d’administration font l’objet d’un procès-verbal.
-
-##### Art. 41(4) Direction <a id="art-41"></a>
-
-1 Les EPI sont dirigés par un directeur général nommé par le conseil d’administration. 2 Le conseil d’administration choisit les membres de la direction sur proposition du directeur général. 3 La direction est l’organe dirigeant et exécutif suprême au niveau opérationnel. 4 Le directeur général engage et représente les EPI vis-à-vis des tiers, dans les limites fixées par le conseil d’administration. 5 Il prend part à toutes les séances du conseil d’administration avec voix consultative. 6 Le directeur général a notamment les tâches suivantes :
-
-- a) il prépare les dossiers et met en œuvre les décisions du conseil d’administration;
-- b) il prend les décisions relatives à toutes les questions et mesures qu’exigent la poursuite des buts des EPI et la gestion de leurs affaires, sous réserve des attributions du conseil d’administration;
-- c) il informe le conseil d’administration de tout fait qui relève des attributions de ce dernier.
-
-##### Art. 42(4) Organe de révision <a id="art-42"></a>
-
-1 L’organe de révision est nommé, en principe, pour une période initiale de 2 ans, renouvelable deux fois. 2 Il révise annuellement les comptes des EPI. 3 Il s’acquitte des tâches que la loi lui attribue, selon les directives et le cahier des charges édictés à son intention par le conseil d’administration. 4 Ses rapports sont communiqués au conseil d’administration et au Conseil d’Etat.
+#### [Art. 40, 41, 42](19) <a id="art-40"></a> <a id="art-41"></a> <a id="art-42"></a>
 
 ##### Art. 43(4) Statut du personnel <a id="art-43"></a>
 
@@ -528,3 +485,6 @@ n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1,
 | 16. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 15.02.2014 | 15.02.2014 |
 | 17. n.t. : 8/2 | 17.09.2015 | 01.01.2016 |
 | 18. n. : 7A | 07.04.2017 | 03.06.2017 |
+| 19. n.t. : 33, 34/1b, 39; | 22.09.2017 | 01.05.2018 |
+
+a. : 34/2, 34/3, 34/4 (d. : 34/5 >> 34/2), 35, 36, 37, 38, 40, 41, 42
