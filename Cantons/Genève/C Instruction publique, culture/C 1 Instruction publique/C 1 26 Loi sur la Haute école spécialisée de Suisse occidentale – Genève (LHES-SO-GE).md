@@ -4,7 +4,7 @@ nr: "C 1 26"
 title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 short: "LHES-SO-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31032"
-version_date: "2016-01-01"
+version_date: "2018-05-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -115,7 +115,7 @@ La communauté de la HES-SO Genève est composée :
 
 ### Art. 18 Statut des membres du conseil de direction <a id="art-18"></a>
 
-1 Les conditions d’engagement, les droits et les devoirs, les conditions de fin de mandat et, le cas échéant, de retour à leur activité antérieure de la directrice générale ou du directeur général et des autres membres du conseil de direction ainsi que les conditions de leur révocation sont fixées par règlement du Conseil d’Etat. Pour le surplus, les membres du conseil de direction sont soumis aux dispositions de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973. 2 Le Conseil d’Etat fixe le traitement des membres du conseil de direction par voie d’arrêté.
+1 Les conditions d’engagement, les droits et les devoirs, les conditions de fin de mandat et, le cas échéant, de retour à leur activité antérieure de la directrice générale ou du directeur général et des autres membres du conseil de direction ainsi que les conditions de leur révocation sont fixées par règlement du Conseil d’Etat. Pour le surplus, les membres du conseil de direction sont soumis aux dispositions de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973. 2 Le Conseil d’Etat fixe le traitement des membres du conseil de direction par voie réglementaire. (2)
 
 ### Art. 19 Statut des enseignantes et enseignants, des collaboratrices et collaborateurs de l’enseignement et de la recherche et statut du personnel administratif et technique <a id="art-19"></a>
 
@@ -150,6 +150,8 @@ La communauté de la HES-SO Genève est composée :
 - a) la direction;
 - b) le conseil académique;
 - c) la commission mixte.
+
+4 Les articles 16, alinéa 1, 17, alinéas 1 et 2, 19, 20, 22, alinéa 1, 24, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux membres du conseil de direction, les articles 16, alinéa 3, et 23 étant applicables uniquement à la directrice générale ou au directeur général.(2) 5 Les articles 15 à 17, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables au conseil d’orientation stratégique et au comité d’éthique et de déontologie.(2) 6 Les articles 20, 22, 24, 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux conseils académiques; les articles 15 à 17, 19, 21 et 23 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux représentantes et aux représentants externes des conseils académiques.(2)
 
 ### Section 2 Conseil de direction
 
@@ -323,7 +325,7 @@ Les droits sur les biens immatériels acquis sous l’ancien droit sont garantis
 
 ### Art. 38 Fondation « Haute école de musique – Conservatoire supérieur de musique de Genève » <a id="art-38"></a>
 
-1 La Fondation « Haute école de musique – Conservatoire supérieur de musique de Genève » (ci-après : HEM-CSMG), fondation de droit public créée par la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, est intégrée à la HES-SO Genève. 2 La fondation a pour but l’exploitation d’une Haute école de musique, conformément à la législation fédérale, intercantonale et cantonale relative aux Hautes écoles spécialisées, ainsi qu’à la réglementation intercantonale de la HES-SO. 3 Elle peut exploiter un site de formation HEM dans un autre canton de la HES‑SO. Dans ce cas, le Conseil d’Etat fixe les conditions d’exploitation spécifiques, en liaison avec le canton du site. 4 Les statuts tels qu’approuvés par le Grand Conseil le 22 mai 2008 restent en vigueur jusqu’à l’entrée en vigueur de nouveaux statuts. 5 La fondation HEM-CSMG adapte ses statuts aux dispositions de la HES-SO Genève et de la convention intercantonale en matière de gestion et de ressources financières, ainsi qu’en ce qui concerne sa participation dans les organes de la HES-SO Genève. 6 La Fondation HEM-CSMG conclut avec le Conseil d’Etat une convention portant sur l’intégration progressive en son sein de la Haute école d’art et de design. 7 Le Conseil de fondation de la HEM-CSMG exerce les compétences du conseil académique.
+1 La Fondation « Haute école de musique – Conservatoire supérieur de musique de Genève » (ci-après : HEM-CSMG), fondation de droit public créée par la loi cantonale sur les Hautes écoles spécialisées, du 19 mars 1998, est intégrée à la HES-SO Genève. 2 La fondation a pour but l’exploitation d’une Haute école de musique, conformément à la législation fédérale, intercantonale et cantonale relative aux Hautes écoles spécialisées, ainsi qu’à la réglementation intercantonale de la HES-SO. 3 Elle peut exploiter un site de formation HEM dans un autre canton de la HES‑SO. Dans ce cas, le Conseil d’Etat fixe les conditions d’exploitation spécifiques, en liaison avec le canton du site. 4 Les statuts tels qu’approuvés par le Grand Conseil le 22 mai 2008 restent en vigueur jusqu’à l’entrée en vigueur de nouveaux statuts. 5 La fondation HEM-CSMG adapte ses statuts aux dispositions de la HES-SO Genève et de la convention intercantonale en matière de gestion et de ressources financières, ainsi qu’en ce qui concerne sa participation dans les organes de la HES-SO Genève. 6 La Fondation HEM-CSMG conclut avec le Conseil d’Etat une convention portant sur l’intégration progressive en son sein de la Haute école d’art et de design. 7 Le Conseil de fondation de la HEM-CSMG exerce les compétences du conseil académique. 8 L’article 12 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, est applicable à la fondation HEM-CSMG. (2) 9 Les articles 20, 22, 24, 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables au conseil de fondation de la HEM-CSMG. Les articles 15 à 17, 19, 21 et 23 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux représentantes et aux représentants externes du conseil de fondation de la HEM-CSMG.(2)
 
 ### Art. 39 Régime transitoire <a id="art-39"></a>
 
@@ -355,3 +357,4 @@ Modifications :
 
 | 1. n.t. : 19/1, 19/3 | 17.09.2015 | 01.01.2016 |
 |---|---|---|
+| 2. n. : 23/4, 23/5, 23/6, 38/8, 38/9; n.t. : 18/2 | 22.09.2017 | 01.05.2018 |
