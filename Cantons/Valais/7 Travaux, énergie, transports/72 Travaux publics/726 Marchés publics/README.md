@@ -9,6 +9,6 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [726.1](726.1%20Loi%20concernant%20l%27adh%C3%A9sion%20du%20canton%20du%20Valais%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20march%C3%A9s%20publics%20%28LcAIMP%29.md) | Loi concernant l'adhésion du canton du Valais à l'accord intercantonal sur les marchés publics | LcAIMP | 2003-06-01 | 2012-01-01 |
-| [726.100](726.100%20Ordonnance%20sur%20les%20march%C3%A9s%20publics%20%28OcMP%29.md) | Ordonnance sur les marchés publics | OcMP | 2005-08-01 | 2012-01-01 |
+| [726.100](726.100%20Ordonnance%20sur%20les%20march%C3%A9s%20publics%20%28OcMP%29.md) | Ordonnance sur les marchés publics | OcMP | 2005-08-01 | 2018-05-04 ([VS 2018-030](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/434/pdf_file)) |
 | [726.101](726.101%20Ordonnance%20concernant%20la%20tenue%20de%20listes%20permanentes%20%28OLPA%29.md) | Ordonnance concernant la tenue de listes permanentes | OLPA | 2003-06-01 | 2003-06-01 |
 | [726.1-1](726.1-1%20Accord%20intercantonal%20sur%20les%20march%C3%A9s%20publics%20%28AIMP%29.md) | Accord intercantonal sur les marchés publics | AIMP | 2010-07-01 | 2010-07-01 |
