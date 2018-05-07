@@ -2,14 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [822.30](822.30%20R%C3%A8glement%20de%20la%20Caisse%20cantonale%20de%20compensation.md) | Règlement de la Caisse cantonale de compensation |  | 1980-06-27 | 2013-08-01 |
-| [822.301](822.301%20R%C3%A8glement%20fixant%20l%27organisation%20et%20les%20attributions%20de%20la%20commission%20de%20gestion%20de%20la%20Caisse%E2%80%A6.md) | Règlement fixant l'organisation et les attributions de la commission de gestion de la Caisse cantonale de compensation |  | 2009-01-01 | 2013-08-01 |
 | [822.31](822.31%20R%C3%A8glement%20de%20la%20Caisse%20cantonale%20de%20compensation%20pour%20allocations%20familiales.md) | Règlement de la Caisse cantonale de compensation pour allocations familiales |  | 1988-12-21 | 2013-08-01 |
 | [822.312](822.312%20Arr%C3%AAt%C3%A9%20fixant%20le%20taux%20de%20cotisation%20de%20la%20Caisse%20cantonale%20de%20compensation%20pour%20allocations%E2%80%A6.md) | Arrêté fixant le taux de cotisation de la Caisse cantonale de compensation pour allocations familiales |  | 2001-07-01 | 2013-01-01 |
 | [822.313](822.313%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20de%20surveillance%20des%20caisses%20de%20compensation%20pour%20allocations%20familiales.md) | Arrêté fixant les émoluments de surveillance des caisses de compensation pour allocations familiales |  | 2013-01-01 | 2018-05-05 |
