@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 183](https://img.shields.io/badge/Actes-183-A3261F)
+![Actes: 184](https://img.shields.io/badge/Actes-184-A3261F)
 
 ## Actes
 
@@ -150,6 +150,7 @@
 | [0.748.127.197.58](0.748.127.197.58%20Accord%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20la%20Tunisie%20%281960%29.md) | Accord du 21 mai 1960 relatif aux transports aériens entre la Suisse et la Tunisie |  | 1962-11-22 | 1962-11-22 ([RO 1961 899](https://fedlex.data.admin.ch/eli/oc/1961/885_899_919)) |
 | [0.748.127.197.63](0.748.127.197.63%20Accord%20provisoire%20relatif%20aux%20lignes%20a%C3%A9riennes%20avec%20la%20Turquie%20%281949%29.md) | Accord provisoire du 16 février 1949 relatif aux lignes aériennes entre la Suisse et la Turquie (avec annexe) |  | 1949-06-16 | 1998-02-04 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.197.67](0.748.127.197.67%20Accord%20avec%20l%27Ukraine%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281993%29.md) | Accord du 21 juillet 1993 entre la Confédération suisse et l'Ukraine relatif au trafic aérien de lignes (avec annexe) |  | 1997-03-25 | 1997-03-25 ([RO 2001 2455](https://fedlex.data.admin.ch/eli/oc/2001/361)) |
+| [0.748.127.197.76](0.748.127.197.76%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20Orientale%20d%27Uruguay%20relatif%20aux%20services%20a%C3%A9riens%E2%80%A6%20%282014%29.md) | Accord du 6 juin 2014 entre le Conseil fédéral suisse et le Gouvernement de la République Orientale d'Uruguay relatif aux services aériens réguliers (avec annexe) |  | 2018-05-10 | 2018-05-10 ([RO 2018 2295](https://fedlex.data.admin.ch/eli/oc/2018/326)) |
 | [0.748.127.197.85](0.748.127.197.85%20Accord%20avec%20la%20R%C3%A9publique%20du%20Venezuela%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281991%29.md) | Accord du 9 août 1991 entre la Confédération suisse et la République du Venezuela relatif au trafic aérien de lignes (avec annexe) |  | 1993-03-10 | 1993-03-10 ([RO 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
 | [0.748.127.197.89](0.748.127.197.89%20Accord%20avec%20la%20R%C3%A9publique%20socialiste%20du%20Vietnam%20relatif%20aux%20transports%20a%C3%A9riens%20%281979%29.md) | Accord du 6 décembre 1979 entre la Confédération suisse et la République socialiste du Vietnam relatif aux transports aériens (avec annexe) |  | 1981-11-20 | 1999-04-30 ([RO 1981 1830](https://fedlex.data.admin.ch/eli/oc/1981/1830_1830_1830)) |
 | [0.748.127.197.98](0.748.127.197.98%20Accord%20avec%20la%20R%C3%A9publique%20du%20Y%C3%A9men%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281991%29.md) | Accord du 19 décembre 1991 entre la Confédération suisse et la République du Yémen relatif au trafic aérien de lignes |  | 2000-05-31 | 2000-05-31 ([RO 1993 1512](https://fedlex.data.admin.ch/eli/oc/1993/1512_1512_1512)) |
