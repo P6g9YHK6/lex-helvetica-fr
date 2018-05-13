@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [416.320](416.320%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20de%20la%20Facult%C3%A9%20des%20sciences.md) | Règlement d’études et d’examens de la Faculté des sciences |  | 2004-10-01 | 2015-09-14 |
+| [416.321](416.321%20R%C3%A8glement%20du%20doctorat%20%C3%A8s%20sciences%20de%20la%20Facult%C3%A9%20des%20sciences.md) | Règlement du doctorat ès sciences de la Faculté des sciences |  | 2018-05-14 | 2018-05-14 |
 | [416.322](416.322%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20de%20la%201%C3%A8re%20ann%C3%A9e%20du%20Bachelor%20en%20sciences%20pharmaceutiques.md) | Règlement d’études et d’examens de la 1ère année du Bachelor en sciences pharmaceutiques |  | 2010-09-01 | 2010-09-01 |
 | [416.323](416.323%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20de%20la%201%C3%A8re%20ann%C3%A9e%20du%20Bachelor%20of%20Medecine%20de%20la%20Facult%C3%A9%20des%20sciences.md) | Règlement d’études et d’examens de la 1ère année du Bachelor of Medecine de la Faculté des sciences |  | 2010-09-21 | 2014-09-15 |
 | [416.324.1](416.324.1%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27inscription%20pr%C3%A9alable%20obligatoire%20pour%20les%20candidats%E2%80%A6%20%28premier%20prop%C3%A9deutique%29.md) | Arrêté relatif à l'inscription préalable obligatoire pour les candidats aux disciplines médicales à l'Université de Neuchâtel (premier propédeutique) |  | 1975-04-29 | 1975-04-29 |
