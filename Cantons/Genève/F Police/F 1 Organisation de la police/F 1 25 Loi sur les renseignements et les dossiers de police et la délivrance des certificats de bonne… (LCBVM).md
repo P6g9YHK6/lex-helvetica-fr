@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2018-02-20"
+version_date: "2018-05-19"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -189,3 +189,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 | 29. n.t. : rectification selon 7C/1, B 2 05 (7/2) | 01.01.2017 | 01.01.2017 |
 | 30. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 3A/3, 3B/1, 3B/2, 3B/4, 3C/1, 5/1, 6/1, 15) | 15.04.2017 | 15.04.2017 |
 | 31. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 20.02.2018 | 20.02.2018 |
+| 32. n.t. : 4/1j | 01.03.2018 | 19.05.2018 |

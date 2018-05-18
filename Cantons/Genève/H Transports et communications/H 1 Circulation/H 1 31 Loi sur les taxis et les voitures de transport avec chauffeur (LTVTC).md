@@ -4,7 +4,7 @@ nr: "H 1 31"
 title: "Loi sur les taxis et les voitures de transport avec chauffeur"
 short: "LTVTC"
 link: "https://www.lexfind.ch/fe/de/tol/32030"
-version_date: "2017-07-01"
+version_date: "2018-05-19"
 type: "Loi"
 in_force_since: "2017-07-01"
 source_format: "pdf"
@@ -102,7 +102,7 @@ Le département est chargé de l'organisation des examens. Il peut déléguer, s
 
 ### Art. 11A(1) Taxe annuelle <a id="art-11a"></a>
 
-1 En contrepartie du droit d’usage accru du domaine public, chaque détenteur d'une ou plusieurs autorisations paie une taxe annuelle ne dépassant pas 1 400 F par autorisation. 2 Le produit de cette taxe est affecté aux mesures nécessaires pour garantir le respect et la bonne application de la présente loi. 3 Le Conseil d’Etat fixe le montant de la taxe et détermine les modalités de sa perception ainsi que de la gestion de son produit. 4 Le Conseil d’Etat prévoit une réduction de la taxe annuelle pour un détenteur d’autorisation ayant installé dans son véhicule un dispositif de prise en charge d’une personne handicapée.
+1 En contrepartie du droit d’usage accru du domaine public, chaque détenteur d'une ou plusieurs autorisations paie une taxe annuelle ne dépassant pas 1 400 francs par autorisation. 2 Le produit de cette taxe est affecté aux mesures nécessaires pour garantir le respect et la bonne application de la présente loi. 3 Le Conseil d’Etat fixe le montant de la taxe et détermine les modalités de sa perception ainsi que de la gestion de son produit. 4 Le Conseil d’Etat prévoit une réduction de la taxe annuelle pour un détenteur d’autorisation ayant installé dans son véhicule un dispositif de prise en charge d’une personne handicapée.
 
 ### Art. 12 Durée de l'autorisation <a id="art-12"></a>
 
@@ -150,11 +150,10 @@ Tout titulaire d'une carte professionnelle de chauffeur et tout titulaire d'une 
 
 ### Art. 19 Utilisation du domaine public <a id="art-19"></a>
 
-1 Tout taxi bénéficiant d'une autorisation conformément à la présente loi dispose d'un droit d'usage accru du domaine public lui permettant, aux endroits où la mention « Taxi » ou « Taxis exceptés » est spécifiquement indiquée :
+1 Tout taxi bénéficiant d’une autorisation conformément à la présente loi et en service dispose d’un droit d’usage accru du domaine public lui permettant, aux endroits où la mention « Taxi » ou « Taxis exceptés » est spécifiquement indiquée :(2) a) de s'arrêter aux stations de taxis dans l'attente de clients;
 
-- a) de s'arrêter aux stations de taxis dans l'attente de clients;
-- b) d'utiliser les voies réservées aux transports en commun, s'il transporte des passagers;
-- c) d'emprunter les zones ou les rues dans lesquelles la circulation est restreinte, s'il transporte des clients ou répond à une commande. 2 Les stations de taxis sont aménagées de telle sorte à être utilisables par toute personne en situation de handicap. Le Conseil d’Etat définit les modalités techniques. 3 Tout taxi bénéficiant d'une autorisation conformément à la présente loi, qui circule à l'allure normale du trafic et qui se fait héler par un client, peut prendre celui-ci en charge, à condition de ne pas entraver la circulation. Il lui est toutefois interdit de circuler dans le dessein de rechercher des clients.
+- b) d’utiliser les voies réservées au transport en commun;(2)
+- c) d’emprunter les zones ou les rues dans lesquelles la circulation est restreinte. (2) 2 Les stations de taxis sont aménagées de telle sorte à être utilisables par toute personne en situation de handicap. Le Conseil d’Etat définit les modalités techniques. 3 Tout taxi bénéficiant d'une autorisation conformément à la présente loi, qui circule à l'allure normale du trafic et qui se fait héler par un client, peut prendre celui-ci en charge, à condition de ne pas entraver la circulation. Il lui est toutefois interdit de circuler dans le dessein de rechercher des clients.
 
 ### Art. 20 Exigences relatives aux voitures de taxis <a id="art-20"></a>
 
@@ -272,7 +271,7 @@ Les diffuseurs de courses respectent les dispositions relatives à la protection
 
 ### Art. 38 Dispositions pénales <a id="art-38"></a>
 
-1 Indépendamment du prononcé d'une mesure administrative, celui qui viole les prescriptions de la loi ou ses dispositions d'exécution sera puni d'une amende de 200 F à 20 000 F. 2 Si dans les 3 ans qui précèdent l'acte ou l'omission le contrevenant a déjà été condamné par une amende devenue exécutoire en raison d'une violation des prescriptions de la loi ou de ses dispositions d'exécution, l'amende sera d'au moins 500 F. S'il a fait l'objet de plusieurs condamnations devenues exécutoires, elle sera d'au moins 1 000 F. 3 L'acte ou l'omission commis au sein d'une entreprise dans l'exercice d'activités commerciales conformes à ses buts est imputé à l'entreprise s'il ne peut être imputé à aucune personne physique déterminée en raison du manque d'organisation de l'entreprise. Dans ce cas, l'amende sera d'au moins 1 000 F et pourra être portée à 200 000 F. 4 Lorsque la violation de la loi ou de ses dispositions d'exécution a permis au contrevenant de réaliser indûment une part de chiffre d'affaires, le montant de l'amende prononcée à l'encontre du bénéficiaire correspond au moins à cette part. En dérogation à l'alinéa 3, la personne morale est sanctionnée lorsqu'elle est le bénéficiaire final de ces montants, sans préjudice de l'amende qui peut être prononcée contre la personne physique à laquelle le manquement peut être imputé. Les limites maximales fixées aux alinéas 1 et 3 ne sont pas applicables. 5 Pour fixer la quotité de l'amende, outre les seuils prévus par le présent article, l'autorité tient compte notamment de la gravité de la faute, des antécédents et de leur gravité, ainsi que des gains ou des économies réalisés grâce au comportement incriminé. 6 L’action pénale et la peine se prescrivent par 5 ans. Les dispositions du code pénal sur le point de départ de la prescription sont applicables à titre de droit cantonal supplétif.
+1 Indépendamment du prononcé d'une mesure administrative, celui qui viole les prescriptions de la loi ou ses dispositions d'exécution sera puni d'une amende de 200 francs à 20 000 francs. 2 Si dans les 3 ans qui précèdent l'acte ou l'omission le contrevenant a déjà été condamné par une amende devenue exécutoire en raison d'une violation des prescriptions de la loi ou de ses dispositions d'exécution, l'amende sera d'au moins 500 francs. S'il a fait l'objet de plusieurs condamnations devenues exécutoires, elle sera d'au moins 1 000 francs. 3 L'acte ou l'omission commis au sein d'une entreprise dans l'exercice d'activités commerciales conformes à ses buts est imputé à l'entreprise s'il ne peut être imputé à aucune personne physique déterminée en raison du manque d'organisation de l'entreprise. Dans ce cas, l'amende sera d'au moins 1 000 francs et pourra être portée à 200 000 francs. 4 Lorsque la violation de la loi ou de ses dispositions d'exécution a permis au contrevenant de réaliser indûment une part de chiffre d'affaires, le montant de l'amende prononcée à l'encontre du bénéficiaire correspond au moins à cette part. En dérogation à l'alinéa 3, la personne morale est sanctionnée lorsqu'elle est le bénéficiaire final de ces montants, sans préjudice de l'amende qui peut être prononcée contre la personne physique à laquelle le manquement peut être imputé. Les limites maximales fixées aux alinéas 1 et 3 ne sont pas applicables. 5 Pour fixer la quotité de l'amende, outre les seuils prévus par le présent article, l'autorité tient compte notamment de la gravité de la faute, des antécédents et de leur gravité, ainsi que des gains ou des économies réalisés grâce au comportement incriminé. 6 L’action pénale et la peine se prescrivent par 5 ans. Les dispositions du code pénal sur le point de départ de la prescription sont applicables à titre de droit cantonal supplétif.
 
 ## Chapitre VII Dispositions finales et transitoires
 
@@ -326,3 +325,4 @@ Modifications :
 
 | 1. n. : 11A, 46/1 (phr. 2), 46/2 (phr. 2) | 13.10.2016 | 01.07.2017 |
 |---|---|---|
+| 2. n.t. : 19/1 phr. 1, 19/1b, 19/1c | 23.03.2018 | 19.05.2018 |

@@ -4,7 +4,7 @@ nr: "J 6 11"
 title: "Loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle"
 short: "LCLFASe"
 link: "https://www.lexfind.ch/fe/de/tol/31640"
-version_date: "2018-05-01"
+version_date: "2018-05-19"
 type: "Loi"
 in_force_since: "2002-08-24"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 15 mai 1998
 
 (Entrée en vigueur : 11 juillet 1998)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi sur l’organisation des institutions de droit public, du 22 septembre 2017; (7) vu l’article 1 de la loi sur l’office de l’enfance et de la jeunesse (5), du 28 juin 1958, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, (7) décrète ce qui suit :
 
 ## Chapitre I Principes
 
@@ -131,3 +131,4 @@ n.t. : 1, 4, 6/4, 14/2
 | 5. n.t. : rectification selon 7C/1, B 2 05 (3°cons.) | 03.06.2013 | 03.06.2013 |
 | 6. a. : 1°cons. | 23.01.2015 | 21.03.2015 |
 | 7. n. : 7/3; n.t. : 1°cons., 11/4; a. : 13 | 22.09.2017 | 01.05.2018 |
+| 8. a. : 2°cons. | 01.03.2018 | 19.05.2018 |

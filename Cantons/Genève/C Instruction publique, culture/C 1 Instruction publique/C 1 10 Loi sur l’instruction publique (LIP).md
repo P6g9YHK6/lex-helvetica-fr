@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2018-01-01"
+version_date: "2018-05-19"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -78,7 +78,7 @@ Les députés peuvent visiter un établissement scolaire après autorisation du 
 
 ### Art. 8 Compétences des communes concernant le degré primaire <a id="art-8"></a>
 
-1 Chaque commune doit avoir au moins une école du degré primaire, le Conseil d’Etat pouvant autoriser plusieurs communes à s’associer pour cela. 2 Les communes fournissent les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement régulier et spécialisé, y compris celui de l’éducation physique et du sport, pour tous les élèves du degré primaire. 3 L’emplacement, les plans et le mobilier doivent être approuvés par le département. 4 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des bâtiments. 5 Les frais d’entretien de l’immeuble et du mobilier, la conciergerie, les travaux de nettoyage, le chauffage et l’éclairage des écoles sont à la charge des communes où se trouvent les bâtiments. 6 Les locaux scolaires sont réservés aux prestations mentionnées ci-après et selon l’ordre de priorité suivant :
+1 Chaque commune doit avoir au moins une école du degré primaire, le Conseil d’Etat pouvant autoriser plusieurs communes à s’associer pour cela. 2 Les communes fournissent les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement régulier et spécialisé, y compris celui de l’éducation physique et du sport, pour tous les élèves du degré primaire. Sur demande du département, et après concertation, les communes ou groupements de communes mettent également à disposition des locaux pour le service dentaire scolaire.(5) 3 L’emplacement, les plans et le mobilier doivent être approuvés par le département. 4 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des bâtiments. 5 Les frais d’entretien de l’immeuble et du mobilier, la conciergerie, les travaux de nettoyage, le chauffage et l’éclairage des écoles sont à la charge des communes où se trouvent les bâtiments. 6 Les locaux scolaires sont réservés aux prestations mentionnées ci-après et selon l’ordre de priorité suivant :
 
 - a) à l’enseignement officiel, régulier et spécialisé;
 - b) aux activités organisées dans le cadre de l’accueil parascolaire, au sens des articles 108 et suivants de la présente loi;
@@ -212,7 +212,7 @@ De la naissance à l’âge de 20 ans révolus, les enfants et les jeunes qui on
 
 - a) le conseil, le soutien, l’éducation précoce spécialisée, la logopédie et la psychomotricité;
 - b) des mesures de pédagogie spécialisée dans un établissement d’enseignement régulier ou spécialisé;
-- c) la prise en charge en structure de jour ou à caractère résidentiel dans une institution de pédagogie spécialisée. 2 Les transports nécessaires et les frais correspondants sont pris en charge pour les enfants et les jeunes qui, du fait de leur handicap, ne peuvent se déplacer par leurs propres moyens entre leur domicile et l’établissement scolaire et/ou le lieu de thérapie. 3 Le catalogue des mesures de pédagogie spécialisée est fixé par règlement. Ce catalogue est soumis annuellement à la commission consultative compétente.
+- c) la prise en charge en structure de jour ou à caractère résidentiel dans une institution de pédagogie spécialisée. 2 Les transports nécessaires et les frais correspondants sont pris en charge pour les enfants et les jeunes qui, du fait de leur handicap, ne peuvent se déplacer par leurs propres moyens entre leur domicile et l’établissement scolaire et/ou le lieu de thérapie. 3 Le catalogue des mesures de pédagogie spécialisée est fixé par règlement. Ce catalogue est soumis annuellement à la commission consultative compétente. 4 Le Conseil d’Etat fixe les conditions d’accréditation des logopédistes et des thérapeutes en psychomotricité exerçant à titre indépendant en tant que prestataires. (5)
 
 ### Art. 34 Signalement précoce et information <a id="art-34"></a>
 
@@ -848,3 +848,4 @@ Modifications :
 | 2. n. : 111/4; n.t. : 111/1, 113 | 18.03.2016 | 01.01.2017 |
 | 3. n.t. : 112/4 | 03.06.2016 | 01.01.2018 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (131/1) | 15.11.2017 | 15.11.2017 |
+| 5. n. : 33/4; n.t. : 8/2 | 01.03.2018 | 19.05.2018 |
