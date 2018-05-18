@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [E 4 05](E%204%2005%20Loi%20p%C3%A9nale%20genevoise%20%28LPG%29.md) | Loi pénale genevoise | LPG | 2005-01-01 | 2018-01-01 |
+| [E 4 05](E%204%2005%20Loi%20p%C3%A9nale%20genevoise%20%28LPG%29.md) | Loi pénale genevoise | LPG | 2005-01-01 | 2018-05-19 |
 | [E 4 05.03](E%204%2005.03%20R%C3%A8glement%20sur%20la%20salubrit%C3%A9%20et%20la%20tranquillit%C3%A9%20publiques%20%28RSTP%29.md) | Règlement sur la salubrité et la tranquillité publiques | RSTP | 2018-01-01 | 2018-05-09 |
 | [E 4 10](E%204%2010%20Loi%20d%E2%80%99application%20du%20code%20p%C3%A9nal%20suisse%20et%20d%E2%80%99autres%20lois%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20p%C3%A9nale%20%28LaCP%29.md) | Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale | LaCP | 2003-07-12 | 2018-01-01 |
 | [E 4 10.03](E%204%2010.03%20R%C3%A8glement%20fixant%20le%20tarif%20des%20frais%20en%20mati%C3%A8re%20p%C3%A9nale%20%28RTFMP%29.md) | Règlement fixant le tarif des frais en matière pénale | RTFMP | 2011-01-01 | 2017-01-01 |
