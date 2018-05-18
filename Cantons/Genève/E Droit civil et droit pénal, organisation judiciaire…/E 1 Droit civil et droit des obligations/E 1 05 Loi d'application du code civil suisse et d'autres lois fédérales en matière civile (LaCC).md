@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2018-02-01"
+version_date: "2018-05-19"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -91,7 +91,8 @@ Le Tribunal de protection de l'adulte et de l'enfant (ci-après : Tribunal de pr
 - t) statuer en matière d’interprétation et de rectification des décisions (art. 334 CPC);
 - u) proroger le délai de dépôt d’une expertise (art. 49, al. 2, de la présente loi);
 - v) autoriser les sorties temporaires (art. 69, al. 2, de la présente loi);
-- w) fixer la rémunération du curateur ou du tuteur (art. 404, al. 2, CC). (7)
+- w) fixer la rémunération du curateur ou du tuteur (art. 404, al. 2, CC); (7)
+- x) établir sur demande les certificats prévus à l’article 40, alinéa 3, de la convention de La Haye concernant la compétence, la loi applicable, la reconnaissance, l’exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants, du 19 octobre 1996, et à l’article 38, alinéa 3, de la convention de La Haye sur la protection internationale des adultes, du 13 janvier 2000.(11)
 
 2 Dans les cas concernant des adultes, le juge est compétent pour :
 
@@ -112,23 +113,25 @@ Le Tribunal de protection de l'adulte et de l'enfant (ci-après : Tribunal de pr
 
 - a) déposer une requête en modification de l'attribution de l'autorité parentale auprès du juge matrimonial (art. 134, al. 1, CC);
 - b) enregistrer le consentement donné à l'adoption par les père et mère de l'enfant (art. 265a, al. 2, CC) ou faire abstraction du consentement d’un des parents (art. 265d, al. 1, CC);
-- c) rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs et leur donner des instructions (art. 273, al. 2, CC);
-- d) prendre les mesures nécessaires concernant les relations personnelles (art. 275, al. 1, CC); (7)
-- e) approuver les conventions des parents relatives à l'entretien de l'enfant (art. 287, al. 1 et 2, 288, al. 2, ch. 1, et 134, al. 3, CC) ou à l'autorité parentale (art. 134, al. 3, CC);
-- f) prendre les mesures nécessaires ou désigner un curateur de représentation à l'enfant lorsque ses père et mère sont empêchés d'agir ou si leurs intérêts entrent en conflit avec ceux de l'enfant (art. 306, al. 2, CC);(7)
-- g) rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs et leur donner des instructions, désigner une personne ou un office qualifié qui aura un droit de regard et d’information (art. 307, al. 3, CC);
-- h) désigner un curateur pour faire valoir la créance alimentaire de l'enfant ou d'autres droits, effectuer les démarches nécessaires à l'obtention de documents officiels, gérer son assurance-maladie et ses frais médicaux, ainsi que, en cas d'accord des parties, pour surveiller les relations personnelles (art. 308, al. 2, CC);(7)
-- i) (7)
-- j) modifier le lieu de placement d’un enfant (art. 310, al. 1, CC);
-- k) exhorter les parents à tenter une médiation (art. 314, al. 2, CC);
-- l) désigner un curateur à l’enfant, au sens de l’article 314a bis CC;
-- m) désigner un curateur ou un surveillant, en exécution des décisions du juge civil (art. 315a, al. 1, CC); (7)
-- n) intervenir pour assurer la sauvegarde des biens de l'enfant (art. 318, 320, 322, 324 et 325 CC);
-- o) donner ou refuser le consentement aux actes du tuteur (art. 416 et 417 CC);
-- p) désigner un curateur à l’enfant conçu, si la sauvegarde de ses intérêts l’exige (art. 544, al. 1bis, CC);
-- q) déclarer à l'office de l'état civil un enfant trouvé (art. 34, lettre d, et 38 de l’ordonnance fédérale sur l’état civil, du 28 avril 2004);
-- r) désigner un curateur ou un tuteur aux enfants déplacés vers la Suisse en vue d’une adoption internationale (art. 17 et 18 de la loi fédérale relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, du 22 juin 2001);
-- s) requérir la désignation d'un curateur à l'enfant dans le cadre d’une procédure matrimoniale (art. 299, al. 2, lettre b, CPC).
+- c) approuver et modifier la convention conclue entre les parents adoptifs et les parents biologiques sur le droit d’entretenir des relations personnelles indiquées par les circonstances;(11)
+- d) entendre l’enfant et recueillir son consentement s’il est capable de discernement; (11)
+- e) statuer en cas de divergence et si le bien de l’enfant est menacé; (11)
+- f) rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs et leur donner des instructions (art. 273, al. 2, CC); (11)
+- g) prendre les mesures nécessaires concernant les relations personnelles (art. 275, al. 1, CC); (11) (11)
+- h) approuver les conventions des parents relatives à l'entretien de l'enfant (art. 287, al. 1 et 2, 288, al. 2, ch. 1, et 134, al. 3, CC) ou à l'autorité parentale (art. 134, al. 3, CC);
+- i) prendre les mesures nécessaires ou désigner un curateur de représentation à l'enfant lorsque ses père et mère sont empêchés d'agir ou si leurs intérêts entrent en conflit avec ceux de l'enfant (art. 306, al. 2, CC);(11)
+- j) rappeler les père et mère, les parents nourriciers ou l’enfant à leurs devoirs et leur donner des instructions, désigner une personne ou un office qualifié qui aura un droit de regard et d’information (art. 307, al. 3, CC);(11)
+- k) désigner un curateur pour faire valoir la créance alimentaire de l'enfant ou d'autres droits, effectuer les démarches nécessaires à l'obtention de documents officiels, gérer son assurance-maladie et ses frais médicaux, ainsi que, en cas d'accord des parties, pour surveiller les relations personnelles (art. 308, al. 2, CC);(11)
+- l) modifier le lieu de placement d’un enfant (art. 310, al. 1, CC); (11)
+- m) exhorter les parents à tenter une médiation (art. 314, al. 2, CC); (11)
+- n) désigner un curateur à l’enfant, au sens de l’article 314a bis CC; (11)
+- o) désigner un curateur ou un surveillant, en exécution des décisions du juge civil (art. 315a, al. 1, CC); (11)
+- p) intervenir pour assurer la sauvegarde des biens de l'enfant (art. 318, 320, 322, 324 et 325 CC); (11)
+- q) donner ou refuser le consentement aux actes du tuteur (art. 416 et 417 CC); (11)
+- r) désigner un curateur à l’enfant conçu, si la sauvegarde de ses intérêts l’exige (art. 544, al. 1bis, CC); (11)
+- s) déclarer à l'office de l'état civil un enfant trouvé (art. 34, lettre d, et 38 de l’ordonnance fédérale sur l’état civil, du 28 avril 2004); (11)
+- t) désigner un curateur ou un tuteur aux enfants déplacés vers la Suisse en vue d’une adoption internationale (art. 17 et 18 de la loi fédérale relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, du 22 juin 2001);(11)
+- u) requérir la désignation d'un curateur à l'enfant dans le cadre d’une procédure matrimoniale (art. 299, al. 2, lettre b, CPC). (11)
 
 4 Le juge peut renoncer à sa compétence exclusive au profit du tribunal.
 
@@ -329,7 +332,7 @@ Dans les procédures concernant les mineurs, le Tribunal de protection :
 
 - a) entend personnellement et de manière appropriée l’enfant concerné, conformément aux dispositions de l’article 314a CC, à moins que son âge ou d’autres motifs importants ne s’opposent à son audition. Il peut confier l’audition de l’enfant à une personne qu’il nomme à cet effet;
 - b) entend les père et mère de l’enfant; s'ils ne comparaissent pas, bien que régulièrement convoqués, ils peuvent être amenés par la force publique;
-- c) peut également charger le service de protection des mineurs d'établir un rapport d'évaluation comprenant les solutions envisagées par les parents à l'égard de l'enfant, ainsi que l'opinion de ce dernier à ce sujet;
+- c) peut également charger le service d’évaluation et d’accompagnement de la séparation parentale d’établir un rapport d’évaluation comprenant les solutions envisagées par les parents à l’égard de l’enfant, ainsi que l’opinion de ce dernier à ce sujet;(11)
 - d) ordonne si nécessaire les mesures utiles à l’observation éducative ou clinique de l’enfant, même si celle-ci doit comporter son hospitalisation ou son placement provisoire.
 
 ##### Art. 39 Organisation de l’audition et obligation de collaborer <a id="art-39"></a>
@@ -1282,9 +1285,9 @@ Lorsque la créance résultant du contrat d'assurance est exigible, l'assureur, 
 
 L'autorité compétente en matière de surveillance des fondations et des institutions de prévoyance est désignée par la loi sur la surveillance des fondations de droit civil et des institutions de prévoyance, du 14 octobre 2011.
 
-### Art. 231 Office de l’enfance et de la jeunesse (2) <a id="art-231"></a>
+### Art. 231(11) Protection des mineurs <a id="art-231"></a>
 
-Le service compétent pour prendre les mesures de protection des mineurs est désigné par la loi sur l'office de l’enfance et de la jeunesse (2), du 28 juin 1958.
+Le service compétent pour prendre les mesures de protection des mineurs est désigné par le règlement d’application de la loi sur l’enfance et la jeunesse.
 
 ### Art. 232 Service cantonal d'avance et de recouvrement des pensions alimentaires <a id="art-232"></a>
 
@@ -1428,3 +1431,5 @@ Modifications :
 9\. n.t. : rectification selon 7C/1, B 2 05 (34/3, 94/2) 15.04.2017 15.04.2017
 
 10\. n. : chap. III du titre I, 12A, 252/2; 03.11.2017 01.02.2018 n.t. : 185/3, 252 (note); a. : sous-section 4 de la section 1 du chap. II du titre I, 7, section 2 du chap. II du titre I ( d. : section 3 du chap. II du titre I >> section 2 du chap. II du titre I), 8, 10/2 ( d. : 10/3-4 >> 10/2-3), 96/2
+
+11\. n. : 5/1x, (d. : 5/3c-s >> 5/3f-u) 5/3c, 5/3d, 5/3e; 01.03.2018 19.05.2018 n.t. : 38/c, 231

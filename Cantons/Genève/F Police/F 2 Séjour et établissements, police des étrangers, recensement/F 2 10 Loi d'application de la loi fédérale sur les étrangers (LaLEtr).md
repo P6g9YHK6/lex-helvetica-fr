@@ -4,7 +4,7 @@ nr: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 short: "LaLEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31431"
-version_date: "2016-05-01"
+version_date: "2018-05-19"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -207,3 +207,4 @@ n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/
 | 23. n.t. : 7/2d, 7/3, 7B, 8/4, 9/4; a. : 4 | 28.03.2014 | 24.05.2014 |
 | 24. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3 phr. 1, 2/1, 2/2, 3/1, 3/2, 5/3, 7/1 phr. 1, 7A/1, 8/2, 9/2, 12B, 12D/1, 12D/3) | 01.09.2014 | 01.09.2014 |
 | 25. n.t. : Remplacement de « officier de police » par « commissaire de police » : 7/1a, 7/1c, 7/2 phr. 1, 7A (note), 7A/1, 7A/3, 7A/4, 7B/1, 8/3, 9/1, 9/3 | 09.09.2014 | 01.05.2016 |
+| 26. n. : 7/1g | 01.03.2018 | 19.05.2018 |
