@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2016-01-01"
+version_date: "2018-05-19"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -31,7 +31,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 1 Les activités visées à l’article 1 ne sont pas soumises à la présente loi si la législation fédérale les en exempte, de même que lorsqu’elles sont exercées à la seule destination des personnes bénéficiaires des prestations spécifiques et du personnel des établissements suivants :
 
 - a) les établissements scolaires ou éducatifs;
-- b) les maisons et foyers d'accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989, à la loi sur les structures d’accueil de la petite enfance et sur l’accueil familial de jour, du 14 novembre 2003, à la loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes, du 16 juin 1994, ou encore à la loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle, du 15 mai 1998;
+- b) les maisons et foyers d’accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur l’enfance et la jeunesse, du 1 er mars 2018, à la loi sur les structures d’accueil de la petite enfance et sur l’accueil familial de jour, du 14 novembre 2003, ou encore à la loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle, du 15 mai 1998;(2)
 - c) les établissements de détention préventive et d’exécution de peines et mesures;
 - d) les établissements médicaux privés et publics ou autres établissements analogues soumis à la loi sur les établissements publics médicaux, du 19 septembre 1980, ou à la loi sur la santé, du 7 avril 2006;
 - e) les établissements pour personnes handicapées soumis à la loi sur l’intégration des personnes handicapées, du 16 mai 2003;
@@ -372,10 +372,10 @@ Le Conseil d'Etat fixe par règlement l'âge d'admission des mineurs dans les sa
 
 1 Le montant des émoluments est fixé par le règlement d’exécution de la présente loi dans les limites suivantes :
 
-- a) autorisation d’exploiter et traitement des demandes de changements y relatifs (articles 8, 47 et 57) 50 à 1 000 F
-- b) autorisation d’animation (article 36) 50 à 150 F
-- c) diplôme (article 16) 200 à 600 F
-- d) réclamation, opposition ou demande en reconsidération en rapport avec les examens du diplôme 200 à 400 F
+- a) autorisation d’exploiter et traitement des demandes de changements y relatifs (articles 8, 47 et 57) 50 à 1 000 fr.
+- b) autorisation d’animation (article 36) 50 à 150 fr.
+- c) diplôme (article 16) 200 à 600 fr.
+- d) réclamation, opposition ou demande en reconsidération en rapport avec les examens du diplôme 200 à 400 fr.
 
 2 Les montants prévus à l’alinéa 1 sont adaptés tous les 4 ans à l’évolution du coût de la vie selon l’indice genevois des prix à la consommation, calculée à partir de la date d’entrée en vigueur de la présente loi, puis à partir de la dernière adaptation. Lors des adaptations, les montants sont arrondis à la dizaine. 3 Le règlement d'exécution fixe les émoluments pouvant être perçus pour des actes administratifs simples, tels la levée de copies à la demande des administrés ou l'envoi de rappels en cas de non-paiement d'émoluments ou de taxes.
 
@@ -403,14 +403,14 @@ Le présent titre a pour but de régler le principe et le montant de la taxe ann
 
 – en fonction de la surface utile des entreprises :
 
-- a) cafés-restaurants et bars 250 à 6 000 F
-- b) dancings et cabarets-dancings 1 500 à 8 000 F
-- c) buvettes permanentes 250 à 3 000 F
-- d) buvettes permanentes de service restreint 125 à 1 500 F
+- a) cafés-restaurants et bars 250 à 6 000 fr.
+- b) dancings et cabarets-dancings 1 500 à 8 000 fr.
+- c) buvettes permanentes 250 à 3 000 fr.
+- d) buvettes permanentes de service restreint 125 à 1 500 fr.
 
 – en fonction de la capacité d'hébergement :
 
-- e) hôtels et autres établissements voués à l’hébergement 300 à 5 000 F
+- e) hôtels et autres établissements voués à l’hébergement 300 à 5 000 fr.
 
 2 Les buvettes d'événements et les buvettes associatives ne sont pas soumises à la taxe d'exploitation.
 
@@ -450,7 +450,7 @@ Le présent titre a pour but de régler le principe et le montant de la taxe ann
 
 ### Art. 65 Amendes administratives <a id="art-65"></a>
 
-1 En cas d’infraction à la présente loi et à ses dispositions d’exécution, ainsi qu’aux conditions des autorisations, le département peut infliger une amende administrative de 300 F à 60 000 F en sus du prononcé de l’une des mesures prévues aux articles 61, 62 et 64, respectivement à la place ou en sus du prononcé de l’une des mesures prévues à l'article 63. 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise en raison individuelle, la sanction de l’amende est applicable aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l’entreprise individuelle répondent solidairement des amendes. La sanction est applicable directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables.
+1 En cas d’infraction à la présente loi et à ses dispositions d’exécution, ainsi qu’aux conditions des autorisations, le département peut infliger une amende administrative de 300 francs à 60 000 francs en sus du prononcé de l’une des mesures prévues aux articles 61, 62 et 64, respectivement à la place ou en sus du prononcé de l’une des mesures prévues à l'article 63. 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise en raison individuelle, la sanction de l’amende est applicable aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l’entreprise individuelle répondent solidairement des amendes. La sanction est applicable directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables.
 
 ## Titre VI Voies de recours
 
@@ -491,3 +491,6 @@ Modifications :
 |---|---|---|
 
 n.t. : 14
+
+| 2. n.t. : 2/1b | 01.03.2018 | 19.05.2018 |
+|---|---|---|
