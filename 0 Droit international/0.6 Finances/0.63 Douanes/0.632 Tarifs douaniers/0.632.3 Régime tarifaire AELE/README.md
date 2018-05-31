@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
+![Actes: 58](https://img.shields.io/badge/Actes-58-A3261F)
 
 ## Actes
 
@@ -55,6 +55,7 @@
 | [0.632.316.251.1](0.632.316.251.1%20Arrangement%20sous%20la%20forme%20d%27un%20%C3%A9change%20de%20lettres%20avec%20l%27Autorit%C3%A9%20palestinienne%20relatif%E2%80%A6%20%281998%29.md) | Arrangement sous la forme d'un échange de lettres du 30 novembre 1998 entre la Confédération suisse et l'Autorité palestinienne relatif au commerce des produits agricoles (avec annexes) |  | 1999-07-01 | 1999-07-01 ([RO 2004 3729](https://fedlex.data.admin.ch/eli/oc/2004/524)) |
 | [0.632.316.411](0.632.316.411%20Accord%20de%20libre-%C3%A9change%20entre%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20et%20les%20%C3%89tats%20de%20l%27AELE%20%282010%29.md) | Accord de libre-échange du 14 juillet 2010 entre la République du Pérou et les États de l'AELE (avec annexes) |  | 2011-07-01 | 2014-11-01 ([RO 2020 829](https://fedlex.data.admin.ch/eli/oc/2020/153)) |
 | [0.632.316.411.1](0.632.316.411.1%20Accord%20agricole%20avec%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20%282010%29.md) | Accord agricole du 14 juillet 2010 entre la Confédération suisse et la République du Pérou (avec annexes) |  | 2011-07-01 | 2011-07-01 ([RO 2011 2987](https://fedlex.data.admin.ch/eli/oc/2011/391)) |
+| [0.632.316.451](0.632.316.451%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20les%20Philippines%20%282016%29.md) | Accord de libre-échange du 28 avril 2016 entre les États de l'AELE et les Philippines (avec annexes) |  | 2018-06-01 | 2018-06-01 ([RO 2018 2175](https://fedlex.data.admin.ch/eli/oc/2018/310)) |
 | [0.632.316.821](0.632.316.821%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20la%20R%C3%A9publique%20de%20Serbie%20%282009%29.md) | Accord de libre-échange du 17 décembre 2009 entre les États de l'AELE et la République de Serbie (avec annexes, prot. et décl.) |  | 2010-10-01 | 2017-02-01 ([RO 2017 455](https://fedlex.data.admin.ch/eli/oc/2017/72)) |
 | [0.632.316.821.1](0.632.316.821.1%20Accord%20agricole%20avec%20la%20R%C3%A9publique%20de%20Serbie%20%282009%29.md) | Accord agricole du 17 décembre 2009 entre la Confédération suisse et la République de Serbie (avec annexes) |  | 2010-10-01 | 2017-02-01 ([RO 2010 4135](https://fedlex.data.admin.ch/eli/oc/2010/604)) |
 | [0.632.316.891.1](0.632.316.891.1%20Accord%20de%20libre-%C3%A9change%20entre%20les%20%C3%89tats%20de%20l%27AELE%20et%20la%20R%C3%A9publique%E2%80%A6%20%28avec%20prot.%20d%27entente%20et%20annexes%29.md) | Accord de libre-échange du 26 juin 2002 entre les États de l'AELE et la République de Singapour (avec prot. d'entente et annexes) |  | 2003-01-01 | 2011-11-01 ([RO 2003 2018](https://fedlex.data.admin.ch/eli/oc/2003/307)) |
