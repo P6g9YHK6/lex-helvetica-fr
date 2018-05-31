@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -24,8 +24,7 @@
 | [L 2 30.08](L%202%2030.08%20R%C3%A8glement%20de%20la%20commission%20consultative%20sur%20les%20questions%20%C3%A9nerg%C3%A9tiques%20%28RCCQE%29.md) | Règlement de la commission consultative sur les questions énergétiques | RCCQE | 2002-06-20 | 2014-06-04 |
 | [L 2 30.09](L%202%2030.09%20R%C3%A8glement%20relatif%20%C3%A0%20la%20commission%20consultative%20du%20r%C3%A9seau%20de%20distribution%20de%20chaleur%20%C3%A0%20partir%E2%80%A6%20%28RCadiom%29.md) | Règlement relatif à la commission consultative du réseau de distribution de chaleur à partir de l’usine des Cheneviers | RCadiom | 2014-06-01 | 2014-06-01 |
 | [L 2 35](L%202%2035%20Loi%20sur%20l%E2%80%99organisation%20des%20Services%20industriels%20de%20Gen%C3%A8ve%20%28LSIG%29.md) | Loi sur l’organisation des Services industriels de Genève | LSIG | 2005-02-22 | 2018-05-01 |
-| [L 2 35.03](L%202%2035.03%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9lection%20de%204%20membres%20du%20conseil%20d%E2%80%99administration%20des%20Services%E2%80%A6%20%28RCASIP%29.md) | Règlement concernant l’élection de 4 membres du conseil d’administration des Services industriels de Genève par le personnel de cet établissement | RCASIP | 1998-10-22 | 2014-01-22 |
-| [L 2 35.06](L%202%2035.06%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9lection%20de%203%20membres%20du%20conseil%20d%E2%80%99administration%20des%20Services%E2%80%A6%20%28RCASIM%29.md) | Règlement concernant l’élection de 3 membres du conseil d’administration des Services industriels de Genève par les membres des conseils municipaux du canton, à l’exception de ceux de la Ville de Genève | RCASIM | 1998-10-22 | 2011-01-01 |
+| [L 2 35.06](L%202%2035.06%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9lection%20de%203%20membres%20du%20conseil%20d%E2%80%99administration%20des%20Services%E2%80%A6%20%28RCASIM%29.md) | Règlement concernant l’élection de 3 membres du conseil d’administration des Services industriels de Genève par les membres des conseils municipaux du canton, à l’exception de ceux de la Ville de Genève | RCASIM | 1998-10-22 | 2018-06-01 |
 | [L 2 35.10](L%202%2035.10%20R%C3%A8glement%20d%27application%20de%20l%27article%201A%20de%20la%20loi%20sur%20l%27organisation%20des%20Services%20industriels%E2%80%A6%20%28RSIG-1A%29.md) | Règlement d'application de l'article 1A de la loi sur l'organisation des Services industriels de Genève | RSIG-1A | 2009-01-01 | 2011-01-01 |
 | [L 2 40](L%202%2040%20Loi%20instituant%202%20fonds%20pour%20le%20d%C3%A9veloppement%20des%20%C3%A9nergies%20renouvelables%20et%20les%20%C3%A9conomies%E2%80%A6%20%28LFDER%29.md) | Loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie | LFDER | 2000-01-01 | 2015-03-21 |
 | [L 2 40.01](L%202%2040.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%202%20fonds%20pour%20le%20d%C3%A9veloppement%20des%20%C3%A9nergies%E2%80%A6%20%28RFDER%29.md) | Règlement d’application de la loi instituant 2 fonds pour le développement des énergies renouvelables et les économies d’énergie | RFDER | 2001-07-01 | 2017-03-08 |
