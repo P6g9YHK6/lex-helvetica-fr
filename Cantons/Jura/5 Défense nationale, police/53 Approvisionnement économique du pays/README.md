@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [531.1](531.1%20Ordonnance%20sur%20l%27approvisionnement%20%C3%A9conomique%20du%20pays.md) | Ordonnance sur l'approvisionnement économique du pays |  | 1979-01-01 | 2009-07-01 |
+| [531.1](531.1%20Ordonnance%20sur%20l%27approvisionnement%20%C3%A9conomique%20du%20pays.md) | Ordonnance sur l'approvisionnement économique du pays |  | 1979-01-01 | 2018-06-01 |
