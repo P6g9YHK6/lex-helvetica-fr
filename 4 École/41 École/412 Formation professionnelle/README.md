@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 242](https://img.shields.io/badge/Actes-242-A3261F)
+![Actes: 243](https://img.shields.io/badge/Actes-243-A3261F)
 
 ## Actes
 
@@ -236,6 +236,7 @@
 | [412.101.222.28](412.101.222.28%20Ordonnance%20sur%20l%27abrogation%20des%20r%C3%A8glements%20concernant%20la%20formation%20d%27apprentis%20et%20les%20conditions%E2%80%A6.md) | Ordonnance du 12 décembre 2016 sur l'abrogation des règlements concernant la formation d'apprentis et les conditions minimales de l'examen de fin d'apprentissage dans le domaine de la confection d'archets |  | 2017-01-01 | 2017-01-01 ([RO 2016 5123](https://fedlex.data.admin.ch/eli/oc/2016/814)) |
 | [412.101.222.29](412.101.222.29%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20maquettiste%20d%27architecture%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 27 juillet 2016 sur la formation professionnelle initiale de maquettiste d'architecture avec certificat fédéral de capacité (CFC) |  | 2017-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.30](412.101.222.30%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technologue%20en%20dispositifs%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 3 octobre 2017 sur la formation professionnelle initiale de technologue en dispositifs médicaux avec certificat fédéral de capacité (CFC) |  | 2018-01-01 | 2018-01-01 ([RO 2017 5891](https://fedlex.data.admin.ch/eli/oc/2017/643)) |
+| [412.101.222.31](412.101.222.31%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27agente-agent%20en%20production%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 27 avril 2018 sur la formation professionnelle initiale d'agente/agent en production chimique et pharmaceutique avec attestation fédérale de formation professionnelle (AFP) |  | 2018-06-01 | 2018-06-01 ([RO 2018 1799](https://fedlex.data.admin.ch/eli/oc/2018/270)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6%20%282006%29.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2014-03-04 ([RO 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20pour%20les%20%C3%A9coles%20sup%C3%A9rieures%20%28OCM%20ES%29.md) | Ordonnance du DEFR du 11 septembre 2017 concernant les conditions minimales pour les écoles supérieures  (OCM ES) | OCM ES | 2017-11-01 | 2017-11-01 ([RO 2017 5261](https://fedlex.data.admin.ch/eli/oc/2017/586)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29%20%282009%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2016-08-23 ([RO 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
