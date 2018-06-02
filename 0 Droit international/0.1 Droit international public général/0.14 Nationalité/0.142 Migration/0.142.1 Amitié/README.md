@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 232](https://img.shields.io/badge/Actes-232-A3261F)
+![Actes: 233](https://img.shields.io/badge/Actes-233-A3261F)
 
 ## Domaines
 
@@ -96,6 +96,7 @@
 | [0.142.113.182](0.142.113.182%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20dominicaine%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282016%29.md) | Accord du 14 janvier 2016 entre le Conseil fédéral suisse et le Gouvernement de la République dominicaine sur la suppression réciproque de l'obligation du visa pour les titulaires de passeports diplomatiques, officiels, spéciaux ou de service |  | 2016-01-14 | 2018-04-08 ([RO 2018 1255](https://fedlex.data.admin.ch/eli/oc/2018/204)) |
 | [0.142.113.211](0.142.113.211%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20l%27%C3%89gypte%20%281934%29.md) | Traité d'amitié du 7 juin 1934 entre la Suisse et l'Égypte |  | 1935-03-10 | 1935-03-10 ([RO 51 250](https://fedlex.data.admin.ch/eli/oc/51/243_250_281)) |
 | [0.142.113.252](0.142.113.252%20M%C3%A9morandum%20d%27entente%20avec%20le%20Gouvernement%20des%20%C3%89mirats%20arabes%20unis%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282010%29.md) | Mémorandum d'entente du 6 juin 2010 entre le Conseil fédéral suisse et le Gouvernement des Émirats arabes unis sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique ou spécial/de service |  | 2010-07-15 | 2010-07-15 ([RO 2010 3115](https://fedlex.data.admin.ch/eli/oc/2010/416)) |
+| [0.142.113.253](0.142.113.253%20Accord%20avec%20les%20%C3%89mirats%20arabes%20unis%20relatif%20%C3%A0%20l%27exemption%20de%20visa%20de%20court%20s%C3%A9jour%20pour%E2%80%A6%20%282017%29.md) | Accord du 31 octobre 2017 entre la Confédération suisse et les Émirats arabes unis relatif à l'exemption de visa de court séjour pour les titulaires de passeports ordinaires |  | 2018-06-03 | 2018-06-03 ([RO 2018 2119](https://fedlex.data.admin.ch/eli/oc/2018/297)) |
 | [0.142.113.271](0.142.113.271%20Trait%C3%A9%20d%27amiti%C3%A9%2C%20d%27%C3%A9tablissement%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20%281888%29.md) | Traité d'amitié, d'établissement et de commerce du 22 juin 1888 entre la Suisse et la République de l'Équateur |  | 1889-10-21 | 1889-10-21 ([RO 11 195](https://fedlex.data.admin.ch/eli/oc/11/210_195_210)) |
 | [0.142.113.272](0.142.113.272%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20l%27%C3%89quateur%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282016%29.md) | Accord du 1<sup>er</sup> avril 2016 entre le Conseil fédéral suisse et le Gouvernement de la République de l'Équateur sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, officiel, spécial ou de service |  | 2016-04-01 | 2018-01-17 ([RO 2018 285](https://fedlex.data.admin.ch/eli/oc/2018/47)) |
 | [0.142.113.321](0.142.113.321%20Convention%20d%27%C3%A9tablissement%20avec%20l%27Espagne%20%281879%29.md) | Convention d'établissement du 14 novembre 1879 entre la Suisse et l'Espagne |  | 1880-05-25 | 1880-05-25 ([RO 5 86](https://fedlex.data.admin.ch/eli/oc/5/97_86_97)) |
