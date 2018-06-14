@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [152.130](152.130%20Loi%20sur%20la%20proc%C3%A9dure%20administrative%20%28LPA%29.md) | Loi sur la procédure administrative | LPA | 2006-01-01 | 2017-01-01 |
+| [152.130](152.130%20Loi%20sur%20la%20proc%C3%A9dure%20administrative%20%28LPA%29.md) | Loi sur la procédure administrative | LPA | 2006-01-01 | 2018-06-15 |
