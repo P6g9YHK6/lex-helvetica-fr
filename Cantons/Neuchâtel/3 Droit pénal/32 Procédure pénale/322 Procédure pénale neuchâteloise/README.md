@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [322.0](322.0%20Loi%20d%E2%80%99introduction%20du%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20suisse%20%28LI-CPP%29.md) | Loi d’introduction du Code de procédure pénale suisse | LI-CPP | 2006-01-01 | 2017-01-01 |
+| [322.0](322.0%20Loi%20d%E2%80%99introduction%20du%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20suisse%20%28LI-CPP%29.md) | Loi d’introduction du Code de procédure pénale suisse | LI-CPP | 2006-01-01 | 2018-06-15 |
 | [322.00](322.00%20Arr%C3%AAt%C3%A9%20concernant%20les%20infractions%20pouvant%20%C3%AAtre%20sanctionn%C3%A9es%20selon%20un%20tarif.md) | Arrêté concernant les infractions pouvant être sanctionnées selon un tarif |  | 2005-01-01 | 2018-01-01 |
 | [322.000](322.000%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20poursuite%20des%20contraventions%20par%20les%20services%20de%20l%27administration%20cantonale.md) | Arrêté relatif à la poursuite des contraventions par les services de l'administration cantonale |  | 2011-01-01 | 2011-01-01 |
 | [322.001](322.001%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20le%20service%20de%20l%27administration%20charg%C3%A9%20de%20r%C3%A9primer%20les%20infractions%20%C3%A0%20la%20LAO.md) | Arrêté désignant le service de l'administration chargé de réprimer les infractions à la LAO |  | 2004-11-01 | 2011-01-01 |
