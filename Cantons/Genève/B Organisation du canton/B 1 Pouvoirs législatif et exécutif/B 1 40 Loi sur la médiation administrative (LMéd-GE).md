@@ -1,16 +1,16 @@
 ---
 canton: "GE"
 nr: "B 1 40"
-title: "Loi sur la médiation administrative dans le canton de Genève"
+title: "Loi sur la médiation administrative"
 short: "LMéd-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31987"
-version_date: "2015-06-13"
+version_date: "2018-06-30"
 type: "Loi"
 in_force_since: "2015-06-13"
 source_format: "pdf"
 ---
 
-# Loi sur la médiation administrative dans le canton de Genève (LMéd-GE)
+# Loi sur la médiation administrative(1) (LMéd-GE)
 
 Tableau historique
 
@@ -50,11 +50,11 @@ Il est institué un bureau de médiation administrative (ci-après : bureau) aya
 
 ### Art. 4 Composition <a id="art-4"></a>
 
-1 Le bureau se compose d’un médiateur administratif titulaire (ci-après : médiateur), d’un juriste et d’un préposé au secrétariat. 2 En outre, il lui est affecté un médiateur administratif suppléant (ci-après : suppléant), lequel n’intervient qu’en cas d’empêchement du médiateur.
+1 Le bureau se compose d’un médiateur administratif titulaire (ci-après : médiateur), ainsi que du personnel nécessaire à son fonctionnement. (1) 2 En outre, il lui est affecté un médiateur administratif suppléant (ci-après : suppléant), lequel n’intervient qu’en cas d’empêchement du médiateur.
 
 ### Art. 5 Election <a id="art-5"></a>
 
-1 Le médiateur et son suppléant sont élus au système majoritaire pour une durée de 5 ans par le Grand Conseil après consultation du Conseil d'Etat. 2 L’article 107A et les dispositions relatives aux élections de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, sont applicables. 3 Le médiateur et son suppléant entrent en fonction le 1 er janvier de l'année suivant le renouvellement du Grand Conseil. 4 En cas de vacance, une élection complémentaire est organisée dans les plus brefs délais pour la fin de la période de 5 ans.
+1 Le médiateur et son suppléant sont élus au système majoritaire pour une durée de 5 ans par le Grand Conseil après consultation du Conseil d'Etat. 2 L’article 107A et les dispositions relatives aux élections de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, sont applicables. 3 Le médiateur et son suppléant entrent en fonction le 1 er décembre de l’année du renouvellement du Grand Conseil.(1) 4 En cas de vacance, une élection complémentaire est organisée dans les plus brefs délais pour la fin de la période de 5 ans.
 
 ### Art. 6 Eligibilité <a id="art-6"></a>
 
@@ -63,7 +63,7 @@ Est éligible toute personne qui, cumulativement :
 - a) a l’exercice des droits civils;
 - b) est de nationalité suisse;
 - c) est domiciliée dans le canton de Genève;
-- d) dispose d’une expérience professionnelle en matière de prévention et de règlement des conflits et d’une formation certifiée en médiation généraliste;
+- d) dispose d’une connaissance approfondie de l’administration publique, d’une formation certifiée en médiation généraliste et d’une expérience professionnelle en matière de prévention et de règlement des conflits;(1)
 - e) ne fait l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
 
 ### Art. 7 Incompatibilités <a id="art-7"></a>
@@ -82,7 +82,7 @@ Avant d'entrer en fonction, le médiateur et son suppléant prêtent le serment 
 
 ### Art. 9 Statut <a id="art-9"></a>
 
-1 L'indépendance du bureau est garantie. 2 Le bureau est rattaché administrativement au département présidentiel qui lui attribue un budget de fonctionnement. 3 Le Conseil d’Etat fixe la rémunération du médiateur et de son suppléant. 4 Le médiateur et son suppléant sont soumis au statut des magistrats du pouvoir judiciaire. Les collaborateurs et collaboratrices du bureau sont soumis au statut de la fonction publique. 5 Le médiateur a la compétence d'engager le personnel du bureau.
+1 L'indépendance du bureau est garantie. 2 Le bureau est rattaché administrativement au département présidentiel qui lui attribue un budget de fonctionnement. 3 Le Conseil d’Etat fixe la rémunération du médiateur et de son suppléant. 4 Le médiateur est soumis au statut de la fonction publique.(1) 5 Le médiateur a la compétence d’engager le personnel du bureau, lequel est soumis au statut de la fonction publique. (1)
 
 ### Art. 10 Tâches du médiateur <a id="art-10"></a>
 
@@ -92,7 +92,7 @@ Avant d'entrer en fonction, le médiateur et son suppléant prêtent le serment 
 
 ### Art. 11 Saisine <a id="art-11"></a>
 
-1 Le médiateur agit sur requête ou de sa propre initiative. 2 Toute personne physique ou morale peut saisir le médiateur d'une requête orale ou écrite faisant apparaître son objet et l'identité de son auteur. 3 L’administration peut saisir le médiateur lorsqu'elle n'arrive pas à régler un conflit avec un administré. 4 Les requêtes anonymes ne sont pas traitées. 5 Les requêtes n'ont pas d'effet suspensif sur les délais légaux.
+1 Le médiateur agit sur requête.(1) 2 Toute personne physique ou morale peut saisir le médiateur d'une requête orale ou écrite faisant apparaître son objet et l'identité de son auteur. 3 L’administration peut saisir le médiateur lorsqu'elle n'arrive pas à régler un conflit avec un administré. 4 Les requêtes anonymes ne sont pas traitées. 5 Les requêtes n'ont pas d'effet suspensif sur les délais légaux.
 
 ### Art. 12 Récusation <a id="art-12"></a>
 
@@ -139,14 +139,15 @@ Les actes émanant du bureau ne sont pas sujets à recours.
 
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
 
-### Art. 21 Disposition transitoire <a id="art-21"></a>
-
-La première élection du médiateur intervient sans délai après l'entrée en vigueur de la présente loi pour une durée allant jusqu'au 31 décembre 2018.
-
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
 17.04.2015 13.06.2015
 
-### Lsur la médiation administrative dans le canton de Genève
+### Lsur la médiation administrative
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : intitulé de la loi, 4/1, 5/3, 6/d, 9/4, 9/5, 11/1; | 27.04.2018 | 30.06.2018 |
+|---|---|---|
+
+a. : 21
