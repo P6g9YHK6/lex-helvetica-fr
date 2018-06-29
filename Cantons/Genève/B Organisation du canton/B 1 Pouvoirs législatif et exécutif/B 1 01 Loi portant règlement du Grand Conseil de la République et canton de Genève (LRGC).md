@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2018-05-01"
+version_date: "2018-06-30"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -805,7 +805,7 @@ Les élections ont lieu au scrutin secret.
 
 - a) l'inscription est ouverte au moins 90 jours avant la session du Grand Conseil prévue pour l'élection et fait l'objet de deux publications dans la Feuille d'avis officielle. Les inscriptions sont closes 30 jours après leur ouverture;
 - b) le bureau établit la liste des documents qui doivent être déposés par les candidats, dont un curriculum vitae;
-- c) àl'échéance du délai d'inscription, le bureau vérifie que les candidatures répondent aux conditions d'éligibilitéet de compatibilitéprévues aux articles 6 et 7 de la loi sur la médiation administrative dans le canton de Genève, du 17 avril 2015. Si les conditions ne sont pas remplies, le bureau déclare la candidature irrecevable;
+- c) à l'échéance du délai d'inscription, le bureau vérifie que les candidatures répondent aux conditions d'éligibilité et de compatibilité prévues aux articles 6 et 7 de la loi sur la médiation administrative, du 17 avril 2015. Si les conditions ne sont pas remplies, le bureau déclare la candidature irrecevable;(129)
 - d) le bureau communique au Conseil d'Etat, pour consultation, les candidatures recevables accompagnées de leur curriculum vitae et fixe un délai pour une réponse écrite. Dans le même temps, la commission législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
 - e) les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etat et de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l'élection.(122)
 
@@ -1954,5 +1954,7 @@ Modifications :
 127\. n. : (d. : 107/4-5 >> 107/5-6) 107/4, 107B 22.09.2017 01.05.2018
 
 128\. n.t. : 96, 106/2, 118, 134/4, 136, 137, 225/3; 13.10.2017 09.12.2017 a. : 4
+
+129\. n.t. : 107A/5c 27.04.2018 30.06.2018
 
 Postes et autres locaux de police
