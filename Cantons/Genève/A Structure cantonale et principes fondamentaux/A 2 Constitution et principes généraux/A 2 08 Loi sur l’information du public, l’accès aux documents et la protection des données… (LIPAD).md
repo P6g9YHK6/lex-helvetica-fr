@@ -4,7 +4,7 @@ nr: "A 2 08"
 title: "Loi sur l’information du public, l’accès aux documents et la protection des données personnelles"
 short: "LIPAD"
 link: "https://www.lexfind.ch/fe/de/tol/31380"
-version_date: "2018-05-01"
+version_date: "2018-06-30"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -49,7 +49,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 2 Elle s’applique également, sous réserve des alinéas 4 et 5 :
 
-- a) aux personnes morales et autres organismes de droit privé sur lesquels une ou plusieurs des institutions visées à l’alinéa 1 exercent une maîtrise effective par le biais, alternativement : 1° d’une participation majoritaire à leur capital social, 2° d’un subventionnement à hauteur d’un montant égal ou supérieur à 50% de leur budget de fonctionnement, mais au minimum de 50 000 F, 3° de la délégation en leur sein de représentants en position d’exercer un rôle décisif sur la formation de leur volonté ou la marche de leurs affaires;
+- a) aux personnes morales et autres organismes de droit privé sur lesquels une ou plusieurs des institutions visées à l’alinéa 1 exercent une maîtrise effective par le biais, alternativement : 1° d’une participation majoritaire à leur capital social, 2° d’un subventionnement à hauteur d’un montant égal ou supérieur à 50% de leur budget de fonctionnement, mais au minimum de 50 000 francs, 3° de la délégation en leur sein de représentants en position d’exercer un rôle décisif sur la formation de leur volonté ou la marche de leurs affaires;
 - b) aux personnes physiques ou morales et organismes chargés de remplir des tâches de droit public cantonal ou communal, dans les limites de l’accomplissement desdites tâches.
 
 3 Le traitement de données personnelles par les institutions publiques n'est pas soumis à la présente loi lorsqu'il :
@@ -411,7 +411,7 @@ La communication de ces données et informations doit être faite sous une forme
 
 #### Art. 49(2) Phases non contentieuses <a id="art-49"></a>
 
-1 Toute requête fondée sur les articles 44, 47 ou 48 doit être adressée par écrit au responsable en charge de la surveillance de l’organe dont relève le traitement considéré. 2 Le responsable saisi traite la requête avec célérité. S’il y a lieu, il la transmet au responsable compétent au regard des procédures adoptées au sein de son institution en application de l’article 50. 3 S’il fait intégralement droit aux prétentions du requérant, il l’en informe. 4 S’il n’entend pas faire droit intégralement aux prétentions du requérant ou en cas de doute sur le bien-fondé de celles-ci, il transmet la requête au préposé cantonal avec ses observations et les pièces utiles. 5 Le préposé cantonal instruit la requête de manière informelle, puis il formule, à l’adresse de l’institution concernée et du requérant, une recommandation écrite sur la suite à donner à la requête. 6 L’institution concernée statue alors par voie de décision dans les 10 jours sur les prétentions du requérant. Elle notifie aussi sa décision au préposé cantonal.
+1 Toute requête fondée sur les articles 44, 47 ou 48 doit être adressée par écrit au responsable chargé de la surveillance de l’organe dont relève le traitement considéré. 2 Le responsable saisi traite la requête avec célérité. S’il y a lieu, il la transmet au responsable compétent au regard des procédures adoptées au sein de son institution en application de l’article 50. 3 S’il fait intégralement droit aux prétentions du requérant, il l’en informe. 4 S’il n’entend pas faire droit intégralement aux prétentions du requérant ou en cas de doute sur le bien-fondé de celles-ci, il transmet la requête au préposé cantonal avec ses observations et les pièces utiles. 5 Le préposé cantonal instruit la requête de manière informelle, puis il formule, à l’adresse de l’institution concernée et du requérant, une recommandation écrite sur la suite à donner à la requête. 6 L’institution concernée statue alors par voie de décision dans les 10 jours sur les prétentions du requérant. Elle notifie aussi sa décision au préposé cantonal.
 
 ### Titre IV(2) Organisation
 
@@ -472,7 +472,7 @@ Afin de garantir une application coordonnée des principes applicables en matiè
 - a) sa formation professionnelle et son activité actuelle;
 - b) la liste exhaustive des conseils d’administration, conseils de fondation ou autres organes de personnes morales auxquels il appartient ou dont il est le contrôleur ou le réviseur;
 - c) la liste des entreprises dont il est propriétaire ou dans lesquelles il exerce, soit directement, soit par personne interposée, une influence prépondérante;
-- d) l’existence de dettes supérieures à 50 000 F, à l’exclusion de dettes hypothécaires;
+- d) l’existence de dettes supérieures à 50 000 francs, à l’exclusion de dettes hypothécaires;
 - e) s’il est à jour avec le paiement de ses impôts;
 - f) l’existence de condamnations pénales inscrites au casier judiciaire;
 - g) s’il fait l’objet d’une procédure en cours de nature civile, à l’exclusion de celles concernant le droit de la famille, pénale ou administrative.
@@ -495,7 +495,7 @@ Budget spécifique 1 Les ressources mises à la disposition du préposé cantona
 - b) d’informer d’office ou sur demande sur les modalités d’accès aux documents;
 - c) de centraliser les normes et directives que les institutions édictent pour assurer l’application de l’article 50;
 - d) de collecter les données utiles pour évaluer l’effectivité et l’efficacité de la mise en œuvre de la présente loi;
-- e) d’exprimer son avis sur les projets d’actes législatifs ayant un impact en matière de transparence. En matière de protection des données personnelles
+- e) d’exprimer son avis sur les projets d’actes législatifs ayant un impact en matière de transparence.
 
 3 Il est chargé, en vertu du titre III de la présente loi :
 
@@ -589,11 +589,11 @@ La loi sur les informations traitées automatiquement par ordinateur, du 17 déc
 
 #### Art. 68(2) Dispositions transitoires <a id="art-68"></a>
 
-1 Les institutions disposent d’un délai de 2 ans à compter de l’entrée en vigueur de la présente loi pour adopter et mettre en œuvre des systèmes de classement de l’information et des documents qu’elles détiennent qui soient adaptés aux exigences de la présente loi. 2 Sous réserve d’exceptions définies par les organes désignés à l’article 50, alinéa 2, il n’est pas obligatoire que ces systèmes de classement concernent aussi les informations et documents antérieurs à leur mise en œuvre.(2) 3 Sans préjudice de l’application de l’article 26, alinéa 5, un émolument peut être perçu pour la recherche d’informations ou de documents ne devant pas être répertoriés obligatoirement dans les systèmes de classement prévus par la présente loi. 4 Le pouvoir judiciaire dispose d’un délai de 2 ans à compter de l’entrée en vigueur de la présente loi pour adopter et mettre en œuvre les mesures de publication des arrêts et décisions des juridictions, du conseil supérieur de la magistrature et des autres autorités judiciaires prévues à l’article 20, alinéas 4 et 5. Il n’est pas obligatoire que ces mesures s’appliquent aussi aux arrêts et décisions antérieurs à leur mise en œuvre. Modifications du 9 octobre 2008 5 Les institutions publiques disposent d’un délai de 2 ans à compter de l’entrée en vigueur de la loi 9870, du 9 octobre 2008, pour répertorier leurs fichiers et en communiquer la liste au préposé cantonal avec les mentions requises par l’article 43, alinéa 1.(2) Modifications du 20 septembre 2013 6 En dérogation à l’article 53, alinéa 1, la première période de fonction du préposé cantonal et du préposé adjoint après l’entrée en vigueur de la loi 11036, du 20 septembre 2013, s’étendra du 1er janvier 2014 au 30 juin 2018.(8)
+1 Les institutions disposent d’un délai de 2 ans à compter de l’entrée en vigueur de la présente loi pour adopter et mettre en œuvre des systèmes de classement de l’information et des documents qu’elles détiennent qui soient adaptés aux exigences de la présente loi. 2 Sous réserve d’exceptions définies par les organes désignés à l’article 50, alinéa 2, il n’est pas obligatoire que ces systèmes de classement concernent aussi les informations et documents antérieurs à leur mise en œuvre.(2) 3 Sans préjudice de l’application de l’article 26, alinéa 5, un émolument peut être perçu pour la recherche d’informations ou de documents ne devant pas être répertoriés obligatoirement dans les systèmes de classement prévus par la présente loi. 4 Le pouvoir judiciaire dispose d’un délai de 2 ans à compter de l’entrée en vigueur de la présente loi pour adopter et mettre en œuvre les mesures de publication des arrêts et décisions des juridictions, du conseil supérieur de la magistrature et des autres autorités judiciaires prévues à l’article 20, alinéas 4 et 5. Il n’est pas obligatoire que ces mesures s’appliquent aussi aux arrêts et décisions antérieurs à leur mise en œuvre. Modifications du 9 octobre 2008 5 Les institutions publiques disposent d’un délai de 2 ans à compter de l’entrée en vigueur de la loi 9870, du 9 octobre 2008, pour répertorier leurs fichiers et en communiquer la liste au préposé cantonal avec les mentions requises par l’article 43, alinéa 1.(2) Modifications du 20 septembre 2013 6 En dérogation à l’article 53, alinéa 1, la première période de fonction du préposé cantonal et du préposé adjoint après l’entrée en vigueur de la loi 11036, du 20 septembre 2013, s’étendra du 1er janvier 2014 au 30 juin 2018.(8) Modification du 27 avril 2018 7 En dérogation à l’article 53, alinéa 1, la deuxième période de fonction du préposé cantonal et du préposé adjoint après l’entrée en vigueur de la loi 11036, du 20 septembre 2013, est prolongée jusqu'au 30 novembre 2023.(14)
 
 #### Art. 69(3) Disposition expérimentale relative à l’administration en ligne <a id="art-69"></a>
 
-Dérogations 1 Les institutions publiques sont autorisées à déroger à titre exceptionnel aux articles 35, 36, 38, 39, 40 et 41, dans les limites des alinéas 2 et 3 et dans la mesure nécessaire à la mise en œuvre, à l’exploitation et au développement des 10 prestations d’impulsion prioritaires du programme d’administration en ligne ayant fait l’objet de la loi ouvrant un crédit d'investissement de 26 350 000 F pour le développement de l'administration en ligne, du 26 juin 2008. 2 La dérogation visée à l’alinéa 1 concerne :
+Dérogations 1 Les institutions publiques sont autorisées à déroger à titre exceptionnel aux articles 35, 36, 38, 39, 40 et 41, dans les limites des alinéas 2 et 3 et dans la mesure nécessaire à la mise en œuvre, à l’exploitation et au développement des 10 prestations d’impulsion prioritaires du programme d’administration en ligne ayant fait l’objet de la loi ouvrant un crédit d'investissement de 26 350 000 francs pour le développement de l'administration en ligne, du 26 juin 2008. 2 La dérogation visée à l’alinéa 1 concerne :
 
 - a) l’exigence de tâches « légales », en application de l’article 35, alinéa 1 in fine;
 - b) le caractère « nécessaire » du traitement en vue de l’accomplissement des tâches légales, au sens des articles 35, alinéas 1 et 2, 36, alinéa 1, lettre a, et 41, alinéa 1, lettre a;
@@ -608,13 +608,13 @@ Dérogations 1 Les institutions publiques sont autorisées à déroger à titre 
 
 - b) à ne pas appliquer la procédure prévue aux articles 39, alinéas 1, 2, 3, 10 et 11.
 
-4 Les compétences du préposé cantonal selon l’article 56 sont réservées. But 5 La présente disposition a un caractère expérimental, au sens de la loi concernant la législation expérimentale, du 14 décembre 1995. Elle a pour but d’évaluer la pertinence des options retenues en matière de traitement et de communication des données personnelles par les institutions publiques en charge de la mise en œuvre du programme d’administration en ligne, ainsi que la justification des dérogations consenties aux alinéas 2 et 3, compte tenu notamment :
+4 Les compétences du préposé cantonal selon l’article 56 sont réservées. But 5 La présente disposition a un caractère expérimental, au sens de la loi concernant la législation expérimentale, du 14 décembre 1995. Elle a pour but d’évaluer la pertinence des options retenues en matière de traitement et de communication des données personnelles par les institutions publiques chargées de la mise en œuvre du programme d’administration en ligne, ainsi que la justification des dérogations consenties aux alinéas 2 et 3, compte tenu notamment :
 
 - a) des contraintes techniques et opérationnelles de l’administration;
 - b) des buts de la présente loi;
 - c) des besoins des utilisateurs, de l’utilité et de la fréquence du recours aux solutions offertes au public. Information
 
-6 Les utilisateurs sont informés de la présente dérogation. Durée de validité 7 La présente disposition est valable pour toute la période postérieure à la loi ouvrant un crédit d'investissement de 26 350 000 F pour le développement de l'administration en ligne, du 26 juin 2008, jusqu’au 31 décembre 2015. Rapports d’évaluation 8 Un an au plus tard avant l’expiration de la validité de la présente disposition, doivent être remis au bureau du Grand Conseil :
+6 Les utilisateurs sont informés de la présente dérogation. Durée de validité 7 La présente disposition est valable pour toute la période postérieure à la loi ouvrant un crédit d'investissement de 26 350 000 francs pour le développement de l'administration en ligne, du 26 juin 2008, jusqu’au 31 décembre 2015. Rapports d’évaluation 8 Un an au plus tard avant l’expiration de la validité de la présente disposition, doivent être remis au bureau du Grand Conseil :
 
 - a) un rapport du Conseil d’Etat détaillant pour chacune des 10 prestations visées à l’alinéa 1, si, dans quelle mesure et pourquoi leur développement, leur exploitation ou leur évolution ont impliqué un recours à la présente disposition dérogatoire, ainsi qu’une évaluation des effets de l’expérience conduite en considération des critères visés à l’alinéa 5, accompagné cas échéant d’un projet de loi visant à ancrer durablement dans la législation tout ou partie des éventuelles dérogations qui s’imposent;
 - b) un rapport du préposé cantonal évaluant l’impact des prestations en ligne offertes sous l’angle des prescriptions exigées à la présente loi, avec des recommandations quant à l’opportunité de modifier ou non la législation pour permettre d’autoriser de manière durable les éventuelles dérogations expérimentées dans le cadre du programme d’administration en ligne;
@@ -655,3 +655,7 @@ Modifications :
 12\. n.t. : 54/2, 69/3 phr. 1, 69/3a 23.01.2015 21.03.2015
 
 13\. n.t. : 3/1c, 58/2 22.09.2017 01.05.2018
+
+14\. n. : 68/7 27.04.2018 30.06.2018
+
+En matière de protection des données personnelles
