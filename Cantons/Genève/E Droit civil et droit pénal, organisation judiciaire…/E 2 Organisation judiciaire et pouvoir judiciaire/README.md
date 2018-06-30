@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -27,6 +27,7 @@
 | [E 2 05.46](E%202%2005.46%20R%C3%A8glement%20du%20Tribunal%20administratif%20de%20premi%C3%A8re%20instance%20%28RTAPI%29.md) | Règlement du Tribunal administratif de première instance | RTAPI | 2014-08-22 | 2014-08-22 |
 | [E 2 05.47](E%202%2005.47%20R%C3%A8glement%20de%20la%20Cour%20de%20justice%20%28RCJ%29.md) | Règlement de la Cour de justice | RCJ | 2014-08-22 | 2015-01-30 |
 | [E 2 05.48](E%202%2005.48%20R%C3%A8glement%20de%20la%20Cour%20d%E2%80%99appel%20du%20pouvoir%20judiciaire%20%28RCAPJ%29.md) | Règlement de la Cour d’appel du pouvoir judiciaire | RCAPJ | 2014-09-26 | 2014-09-26 |
+| [E 2 05.52](E%202%2005.52%20R%C3%A8glement%20du%20pouvoir%20judiciaire%20sur%20l%27acc%C3%A8s%20aux%20documents%20et%20aux%20donn%C3%A9es%20personnelles%20%28RADPJ%29.md) | Règlement du pouvoir judiciaire sur l'accès aux documents et aux données personnelles | RADPJ | 2018-07-01 | 2018-07-01 |
 | [E 2 05.53](E%202%2005.53%20R%C3%A8glement%20sur%20la%20communication%20du%20pouvoir%20judiciaire%20%28RComPJ%29.md) | Règlement sur la communication du pouvoir judiciaire | RComPJ | 2017-02-01 | 2017-02-01 |
 | [E 2 05.60](E%202%2005.60%20R%C3%A8glement%20relatif%20aux%20interpr%C3%A8tes%20et%20traducteurs%20mis%20en%20%C5%93uvre%20par%20le%20pouvoir%20judiciaire%20%28RITPJ%29.md) | Règlement relatif aux interprètes et traducteurs mis en œuvre par le pouvoir judiciaire | RITPJ | 2016-01-01 | 2016-01-01 |
 | [E 2 20.03](E%202%2020.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99%C3%A9lection%20de%20certains%20membres%20du%20conseil%20sup%C3%A9rieur%20de%20la%20magistrature%20%28REMCSM%29.md) | Règlement relatif à l’élection de certains membres du conseil supérieur de la magistrature | REMCSM | 1998-06-27 | 2011-01-01 |
