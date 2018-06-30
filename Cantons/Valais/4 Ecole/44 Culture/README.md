@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [440.1](440.1%20Loi%20sur%20la%20promotion%20de%20la%20culture%20%28LPrC%29.md) | Loi sur la promotion de la culture | LPrC | 1997-07-01 | 2015-01-01 |
+| [440.1](440.1%20Loi%20sur%20la%20promotion%20de%20la%20culture%20%28LPrC%29.md) | Loi sur la promotion de la culture | LPrC | 1997-07-01 | 2018-07-01 |
 | [440.100](440.100%20R%C3%A8glement%20sur%20la%20promotion%20de%20la%20culture%20%28RPrC%29.md) | Règlement sur la promotion de la culture | RPrC | 1999-07-07 | 2010-11-19 |
 | [440.101](440.101%20R%C3%A8glement%20sur%20les%20%C3%A9coles%20de%20musique%20--%20440.104.md) | Règlement sur les écoles de musique --> 440.104 |  | 2018-01-01 | 2018-01-01 |
 | [440.102](440.102%20R%C3%A8glement%20concernant%20les%20archives%20des%20organismes%20de%20l%27Etat%20--%20440.106%20%281982%29.md) | Règlement concernant les archives des organismes de l'Etat --> 440.106 |  | 1982-12-03 | 1982-12-03 |
