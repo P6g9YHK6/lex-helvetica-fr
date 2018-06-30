@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -10,11 +10,9 @@
 |---|---|---|---|---|
 | [416.10](416.10%20Loi%20sur%20l%27Universit%C3%A9%20%28LU%29.md) | Loi sur l'Université | LU | 2005-05-31 | 2015-01-01 |
 | [416.100](416.100%20Loi%20sur%20l%E2%80%99Universit%C3%A9%20de%20Neuch%C3%A2tel%20%28LUNE%29.md) | Loi sur l’Université de Neuchâtel | LUNE | 2017-01-01 | 2017-01-01 |
-| [416.101](416.101%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Universit%C3%A9%20%28RGU%29.md) | Règlement général de l'Université | RGU | 2005-10-01 | 2013-08-01 |
+| [416.101](416.101%20R%C3%A8glement%20concernant%20l%E2%80%99octroi%20du%20titre%20de%20professeur-e%20titulaire.md) | Règlement concernant l’octroi du titre de professeur-e titulaire |  | 2018-07-01 | 2018-07-01 |
 | [416.101.0](416.101.0%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20nomination%20des%20professeur-e-s%20ordinaires%20et%20professeur-e-s%E2%80%A6.md) | Règlement concernant la procédure de nomination des professeur-e-s ordinaires et professeur-e-s assistant-e-s |  | 2005-07-01 | 2017-08-01 |
-| [416.101.00](416.101.00%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20confirmation%20de%20l%27engagement%20des%20professeurs%20ordinaires%E2%80%A6.md) | Règlement concernant la procédure de confirmation de l'engagement des professeurs ordinaires, extraordinaires et des directeurs de recherche |  | 2008-08-01 | 2008-08-01 |
-| [416.101.001](416.101.001%20R%C3%A8glement%20concernant%20le%20renouvellement%20de%20l%E2%80%99engagement%20des%20professeurs%20assistants%E2%80%A6.md) | Règlement concernant le renouvellement de l’engagement des professeurs assistants et des professeures assistantes |  | 2009-11-30 | 2009-11-30 |
-| [416.101.01](416.101.01%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27organisation%20de%20l%27Universit%C3%A9%20%28RGOU%29.md) | Règlement général d'organisation de l'Université | RGOU | 2005-10-01 | 2013-08-01 |
+| [416.101.01](416.101.01%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9valuation%20des%20professeur-e-s%20ordinaires%2C%20des%20professeur-e-s%E2%80%A6%20%28RGOU%29.md) | Règlement concernant l’évaluation des professeur-e-s ordinaires, des professeur-e-s assistant-e-s et des chargé-e-s de cours | RGOU | 2005-10-01 | 2018-07-01 |
 | [416.101.010](416.101.010%20R%C3%A8glement%20concernant%20les%20pouvoirs%20de%20repr%C3%A9sentation%20de%20l%E2%80%99Universit%C3%A9%E2%80%A6%20%28r%C3%A8glement%20sur%20les%20signatures%29.md) | Règlement concernant les pouvoirs de représentation de l’Université de Neuchâtel | règlement sur les signatures | 2006-09-11 | 2012-05-14 |
 | [416.101.011](416.101.011%20R%C3%A8glement%20concernant%20les%20cong%C3%A9s%20scientifiques.md) | Règlement concernant les congés scientifiques |  | 2009-11-30 | 2011-09-26 |
 | [416.101.012](416.101.012%20R%C3%A8glement%20concernant%20les%20d%C3%A9charges%20temporaires%20et%20partielles%20d%27enseignement%20des%20professeurs%E2%80%A6.md) | Règlement concernant les décharges temporaires et partielles d'enseignement des professeurs et professeures ordinaires et extraordinaires |  | 2011-09-26 | 2011-09-26 |
