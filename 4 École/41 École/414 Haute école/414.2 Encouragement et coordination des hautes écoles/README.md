@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [414.205.3](414.205.3%20Ordonnance%20du%20Conseil%20des%20hautes%20%C3%A9coles%20pour%20l%27accr%C3%A9ditation%20dans%E2%80%A6%20%28Ordonnance%20d%27accr%C3%A9ditation%20LEHE%29.md) | Ordonnance du Conseil des hautes écoles du 28 mai 2015 pour l'accréditation dans le domaine des hautes écoles (Ordonnance d'accréditation LEHE) |  | 2015-07-01 | 2018-01-01 ([RO 2017 7375](https://fedlex.data.admin.ch/eli/oc/2017/801)) |
 | [414.205.4](414.205.4%20Directives%20du%20Conseil%20des%20hautes%20%C3%A9coles%20pour%20la%20mise%20en%20%C5%93uvre%E2%80%A6%20%28Directives%20de%20Bologne%20HES%20et%20HEP%29.md) | Directives du Conseil des hautes écoles du 28 mai 2015 pour la mise en uvre de la déclaration de Bologne dans les hautes écoles spécialisées et pédagogiques (Directives de Bologne HES et HEP) |  | 2015-01-01 | 2015-01-01 ([RO 2015 1631](https://fedlex.data.admin.ch/eli/oc/2015/323)) |
 | [414.205.5](414.205.5%20Ordonnance%20du%20Conseil%20des%20hautes%20%C3%A9coles%20relative%20%C3%A0%20l%27octroi%20de%20contributions%20fixes%E2%80%A6.md) | Ordonnance du Conseil des hautes écoles du 25 février 2016 relative à l'octroi de contributions fixes à des institutions du domaine des hautes écoles |  | 2017-01-01 | 2017-01-01 ([RO 2016 4857](https://fedlex.data.admin.ch/eli/oc/2016/779)) |
+| [414.205.6](414.205.6%20Ordonnance%20du%20Conseil%20suisse%20d%27accr%C3%A9ditation%20sur%20les%20%C3%A9moluments%20pour%20les%20proc%C3%A9dures%20d%27accr%C3%A9ditation%E2%80%A6.md) | Ordonnance du 23 mars 2018 du Conseil suisse d'accréditation sur les émoluments pour les procédures d'accréditation et les prestations fournies pour le compte de tiers (Ordonnance sur les émoluments du CSA, OÉmol-CSA) | OÉmol-CSA | 2018-07-01 | 2018-07-01 ([RO 2018 2349](https://fedlex.data.admin.ch/eli/oc/2018/336)) |
