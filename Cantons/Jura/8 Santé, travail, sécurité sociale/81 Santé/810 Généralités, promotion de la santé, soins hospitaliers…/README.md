@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -19,13 +19,12 @@
 | [810.05](810.05%20Ordonnance%20concernant%20les%20recherches%20sur%20l%27%C3%AAtre%20humain.md) | Ordonnance concernant les recherches sur l'être humain |  | 1996-02-01 | 1996-02-01 |
 | [810.06](810.06%20Loi%20sur%20l%27acquisition%2C%20la%20mise%20en%20service%2C%20l%27utilisation%20et%20le%20renouvellement%20de%20certains%E2%80%A6.md) | Loi sur l'acquisition, la mise en service, l'utilisation et le renouvellement de certains équipements médicaux |  | 2005-04-01 | 2005-04-01 |
 | [810.11](810.11%20Loi%20sur%20les%20%C3%A9tablissements%20hospitaliers.md) | Loi sur les établissements hospitaliers |  | 2005-01-01 | 2012-01-01 |
-| [810.111.1](810.111.1%20Ordonnance%20sur%20les%20%C3%A9tablissements%20hospitaliers.md) | Ordonnance sur les établissements hospitaliers |  | 2012-05-01 | 2012-05-01 |
+| [810.111.1](810.111.1%20Ordonnance%20sur%20les%20%C3%A9tablissements%20hospitaliers.md) | Ordonnance sur les établissements hospitaliers |  | 2012-05-01 | 2018-07-01 |
 | [810.23](810.23%20Arr%C3%AAt%C3%A9%20concernant%20le%20service%20de%20pathologie%20de%20I%E2%80%99H%C3%B4pital%20r%C3%A9gional%20de%20Del%C3%A9mont.md) | Arrêté concernant le service de pathologie de I’Hôpital régional de Delémont |  | 1979-01-01 | 1979-01-01 |
 | [810.31](810.31%20Ordonnance%20concernant%20la%20Fondation%20pour%20l%27Aide%20et%20les%20Soins%20%C3%A0%20domicile.md) | Ordonnance concernant la Fondation pour l'Aide et les Soins à domicile |  | 2005-01-01 | 2011-01-01 |
 | [810.41](810.41%20Loi%20sur%20l%27organisation%20g%C3%A9rontologique.md) | Loi sur l'organisation gérontologique |  | 1995-01-01 | 2011-01-01 |
 | [810.411](810.411%20Ordonnance%20sur%20l%27organisation%20g%C3%A9rontologique.md) | Ordonnance sur l'organisation gérontologique |  | 2011-01-01 | 2018-01-01 |
 | [810.411.1](810.411.1%20Directives%20en%20mati%C3%A8re%20de%20conception%20architecturale%20pour%20la%20construction%20ou%20r%C3%A9novation%20d%E2%80%99appartements%E2%80%A6.md) | Directives en matière de conception architecturale pour la construction ou rénovation d’appartements protégés |  | 2017-03-01 | 2017-03-01 |
-| [810.420](810.420%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20R%C3%A9sidence%20les%20Cerisiers%20%C3%A0%20Miserez-Charmoille.md) | Ordonnance concernant le statut du personnel de la Résidence les Cerisiers à Miserez-Charmoille |  | 2006-01-01 | 2010-01-01 |
 | [810.511.1](810.511.1%20Ordonnance%20concernant%20les%20unit%C3%A9s%20de%20soins%20psychiatriques.md) | Ordonnance concernant les unités de soins psychiatriques |  | 2006-01-01 | 2013-01-01 |
 | [810.512](810.512%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20et%20l%27organisation%20de%20l%27Unit%C3%A9%20d%27accueil%20psycho%C3%A9ducative%20de%20Saint-Ursanne.md) | Arrêté fixant le statut et l'organisation de l'Unité d'accueil psychoéducative de Saint-Ursanne |  | 1998-01-01 | 1998-01-01 |
 | [810.98](810.98%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20m%C3%A9decine%20hautement%20sp%C3%A9cialis%C3%A9e%20%28CIMHS%29.md) | Arrêté portant adhésion de la République et Canton du Jura à la médecine hautement spécialisée (CIMHS) |  | 2009-01-01 | 2009-01-01 |
