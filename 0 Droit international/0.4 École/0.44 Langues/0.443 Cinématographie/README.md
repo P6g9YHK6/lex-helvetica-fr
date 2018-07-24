@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [0.443.934.9](0.443.934.9%20Accord%20cin%C3%A9matographique%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20fran%C3%A7aise%20%282004%29.md) | Accord cinématographique du 7 décembre 2004 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République française (avec annexes) |  | 2005-10-01 | 2005-10-01 ([RO 2005 4671](https://fedlex.data.admin.ch/eli/oc/2005/613)) |
 | [0.443.945.4](0.443.945.4%20Accord%20de%20coproduction%20cin%C3%A9matographique%20avec%20l%27Italie%20%281990%29.md) | Accord de coproduction cinématographique du 15 mai 1990 entre la Suisse et l'Italie |  | 1993-12-23 | 2007-07-10 ([RO 2007 4109](https://fedlex.data.admin.ch/eli/oc/2007/546)) |
 | [0.443.951.8](0.443.951.8%20Accord%20avec%20le%20Gouvernement%20du%20Grand-Duch%C3%A9%20de%20Luxembourg%20dans%20le%20domaine%20du%20cin%C3%A9ma%20%28Accord%E2%80%A6%20%282011%29.md) | Accord du 15 mai 2011 entre le Conseil fédéral suisse et le Gouvernement du Grand-Duché de Luxembourg dans le domaine du cinéma (Accord de coproduction entre la Suisse et le Luxembourg) (avec annexes) |  | 2013-08-01 | 2013-08-01 ([RO 2013 2655](https://fedlex.data.admin.ch/eli/oc/2013/539)) |
+| [0.443.956.3](0.443.956.3%20Accord%20de%20coproduction%20cin%C3%A9matographique%20avec%20les%20%C3%89tats-Unis%20mexicains%20%282017%29.md) | Accord du 24 août 2017 de coproduction cinématographique entre la Confédération suisse et les États-Unis mexicains (avec annexe) |  | 2018-07-25 | 2018-07-25 ([RO 2018 2703](https://fedlex.data.admin.ch/eli/oc/2018/398)) |
