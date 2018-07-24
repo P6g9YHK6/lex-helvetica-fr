@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,4 +15,5 @@
 | [0.444.132.11](0.444.132.11%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20arabe%20d%27%C3%89gypte%20concernant%20l%27importation%E2%80%A6%20%282010%29.md) | Accord du 14 avril 2010 entre le Conseil fédéral suisse et le Gouvernement de la République arabe d'Égypte concernant l'importation et le transit illicites ainsi que le retour d'antiquités à leur lieu d'origine (avec annexe) |  | 2011-02-20 | 2011-02-20 ([RO 2011 1711](https://fedlex.data.admin.ch/eli/oc/2011/257)) |
 | [0.444.137.21](0.444.137.21%20Accord%20entre%20le%20Conseil%20f%C3%A9d%C3%A9ral%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20et%20le%20Gouvernement%20de%20la%20R%C3%A9publique%E2%80%A6%20%282007%29.md) | Accord du 15 mai 2007 entre le Conseil fédéral de la Confédération suisse et le Gouvernement de la République hellénique concernant l'importation, le transit et le retour de biens culturels (avec annexes) |  | 2011-04-13 | 2011-04-13 ([RO 2011 1537](https://fedlex.data.admin.ch/eli/oc/2011/223)) |
 | [0.444.145.41](0.444.145.41%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20italienne%20concernant%20l%27importation%20et%20le%20retour%E2%80%A6%20%282006%29.md) | Accord du 20 octobre 2006 entre le Conseil fédéral suisse et le Gouvernement de la République italienne concernant l'importation et le retour de biens culturels (avec annexe) |  | 2008-04-27 | 2008-04-27 ([RO 2008 2023](https://fedlex.data.admin.ch/eli/oc/2008/287)) |
+| [0.444.156.31](0.444.156.31%20Accord%20avec%20le%20Gouvernement%20des%20%C3%89tats-Unis%20mexicains%20portant%20sur%20l%27importation%20et%20le%20retour%E2%80%A6%20%282017%29.md) | Accord du 24 août 2017 entre le Conseil fédéral suisse et le Gouvernement des États-Unis mexicains portant sur l'importation et le retour de biens culturels (avec annexes) |  | 2018-07-25 | 2018-07-25 ([RO 2018 2713](https://fedlex.data.admin.ch/eli/oc/2018/399)) |
 | [0.444.164.11](0.444.164.11%20Accord%20de%20coop%C3%A9ration%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20pour%20emp%C3%AAcher%20le%20trafic%E2%80%A6%20%282016%29.md) | Accord de coopération du 12 juillet 2016 entre le Conseil fédéral suisse et le Gouvernement de la République du Pérou pour empêcher le trafic illicite de biens culturels (avec annexes) |  | 2016-10-19 | 2016-10-19 ([RO 2016 3503](https://fedlex.data.admin.ch/eli/oc/2016/590)) |
