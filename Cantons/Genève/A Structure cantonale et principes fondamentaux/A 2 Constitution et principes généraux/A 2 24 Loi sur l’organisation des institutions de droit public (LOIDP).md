@@ -4,7 +4,7 @@ nr: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 short: "LOIDP"
 link: "https://www.lexfind.ch/fe/de/tol/32050"
-version_date: "2018-05-01"
+version_date: "2018-07-28"
 type: "Loi"
 in_force_since: "2018-05-01"
 source_format: "pdf"
@@ -150,8 +150,9 @@ Durée 1 La durée du mandat des membres des conseils est de 5 ans. 2 Le mandat 
 De par la loi 1 La qualité de membre d’un conseil est incompatible avec celles :
 
 - a) de membre du Conseil d’Etat, de chancelier d’Etat ou de vice-chancelier d’Etat;
-- b) de magistrat du pouvoir judiciaire, sauf pour les juges prud’hommes et les juges assesseurs;
-- c) de magistrat et de membre du personnel subordonné à la Cour des comptes et au service d’audit interne de l’Etat. 2 Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre du conseil avec effet au jour de la survenance du cas d’incompatibilité. Autorisation préalable 3 Tout membre du personnel de l’administration cantonale peut être membre d’un conseil, après autorisation préalable du Conseil d’Etat ou sur désignation de celui-ci. 4 Le Conseil d’Etat peut refuser cette autorisation, notamment :
+- b) de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public principaux définis à l’article 3, alinéa 1 de la présente loi; (2)
+- c) de magistrat du pouvoir judiciaire, sauf pour les juges prud’hommes et les juges assesseurs; (2)
+- d) de magistrat et de membre du personnel subordonné à la Cour des comptes et au service d’audit interne de l’Etat. (2) 2 Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre du conseil avec effet au jour de la survenance du cas d’incompatibilité. Autorisation préalable 3 Tout membre du personnel de l’administration cantonale peut être membre d’un conseil, après autorisation préalable du Conseil d’Etat ou sur désignation de celui-ci. 4 Le Conseil d’Etat peut refuser cette autorisation, notamment :
 - a) en cas de conflit potentiel d’intérêts;
 - b) lorsque la disponibilité requise pour l’exercice de la fonction assurée par l’intéressé au sein de l’administration ne le permet pas;
 - c) lorsque la réduction du taux d’activité n’est pas possible de par la loi ou compromet la bonne marche du service;
@@ -373,7 +374,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Art. 55 Dispositions transitoires <a id="art-55"></a>
 
-1 Dans un délai de 6 mois après l’entrée en vigueur de la présente loi, les institutions non encore inscrites au registre du commerce effectuent les démarches nécessaires. 2 Dans un délai de 6 mois après l’entrée en vigueur de la présente loi, toutes les institutions communiquent au service de la législation de la chancellerie d’Etat leurs statuts et autres prescriptions autonomes. 3 Les articles 14, alinéa 4 (cumul de mandats), 16 (conditions de nomination) et 17 (incompatibilités) ne s’appliquent pas aux membres des conseils déjà nommés lors de l’entrée en vigueur de la présente loi. 4 Les membres d’un conseil, en fonction lors de l’entrée en vigueur de la présente loi, et qui ont atteint la limite prévue à l’article 14, alinéa 5, ou l’atteindront d’ici au renouvellement suivant peuvent poursuivre leur mandat jusqu’à ce prochain renouvellement. Ils ne peuvent plus être élus au sein du même conseil par la suite. 5 Dans un délai de 6 mois après l'entrée en vigueur de la présente loi, les membres des conseils transmettent à la chancellerie d'Etat la liste des liens d'intérêts conformément à l'article 18. 6 Le montant de la rémunération des membres des conseils fixé pour la période 2014-2018 reste en vigueur jusqu'au premier renouvellement intégral suivant l'entrée en vigueur de la présente loi. 7 Pour les institutions au bénéfice d’un contrat de prestations, l’article 35, alinéa 1, ne prend effet qu’au 1 er janvier de l’année suivant le renouvellement d’un éventuel contrat de prestations; pour les autres institutions, si la présente loi n’entre pas en vigueur un 1er janvier, l’article 35, alinéa 1, prend effet au 1 er janvier de l’année qui suit l’entrée en vigueur de la présente loi. 8 L’article 33 s’applique dès l’exercice comptable suivant l’année de l’entrée en vigueur de la présente loi.
+1 Dans un délai de 6 mois après l’entrée en vigueur de la présente loi, les institutions non encore inscrites au registre du commerce effectuent les démarches nécessaires. 2 Dans un délai de 6 mois après l’entrée en vigueur de la présente loi, toutes les institutions communiquent au service de la législation de la chancellerie d’Etat leurs statuts et autres prescriptions autonomes. 3 Les articles 14, alinéa 4 (cumul de mandats), 16 (conditions de nomination) et 17 (incompatibilités) ne s’appliquent pas aux membres des conseils déjà nommés lors de l’entrée en vigueur de la présente loi. 4 Les membres d’un conseil, en fonction lors de l’entrée en vigueur de la présente loi, et qui ont atteint la limite prévue à l’article 14, alinéa 5, ou l’atteindront d’ici au renouvellement suivant peuvent poursuivre leur mandat jusqu’à ce prochain renouvellement. Ils ne peuvent plus être élus au sein du même conseil par la suite. 5 Dans un délai de 6 mois après l'entrée en vigueur de la présente loi, les membres des conseils transmettent à la chancellerie d'Etat la liste des liens d'intérêts conformément à l'article 18. 6 Le montant de la rémunération des membres des conseils fixé pour la période 2014-2018 reste en vigueur jusqu'au premier renouvellement intégral suivant l'entrée en vigueur de la présente loi. 7 Pour les institutions au bénéfice d’un contrat de prestations, l’article 35, alinéa 1, ne prend effet qu’au 1 er janvier de l’année suivant le renouvellement d’un éventuel contrat de prestations; pour les autres institutions, si la présente loi n’entre pas en vigueur un 1er janvier, l’article 35, alinéa 2, prend effet au 1 er janvier de l’année qui suit l’entrée en vigueur de la présente loi.(1) 8 L’article 33 s’applique dès l’exercice comptable suivant l’année de l’entrée en vigueur de la présente loi.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -381,4 +382,8 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ## L sur l’organisation des institutions de droit public
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : rectification selon 216A/3a, B 1 01 (55/7) | 27.04.2018 | 27.04.2018 |
+|---|---|---|
+| 2. n. : (d. : 17/1b-c >> 17/1c-d) 17/1b | 24.05.2018 | 28.07.2018 |

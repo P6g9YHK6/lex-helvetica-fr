@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2017-03-01 |
+| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2018-07-28 |
 | [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20de%20la%20police%20%28ROPol%29.md) | Règlement sur l’organisation de la police | ROPol | 2008-10-01 | 2016-12-28 |
 | [F 1 05.07](F%201%2005.07%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20sur%20le%20personnel%20de%20la%20police%20%28RGPPol%29.md) | Règlement général sur le personnel de la police | RGPPol | 2016-05-01 | 2018-05-23 |
 | [F 1 05.08](F%201%2005.08%20R%C3%A8glement%20sur%20l%27organe%20de%20m%C3%A9diation%20ind%C3%A9pendante%20entre%20la%20population%20et%20la%20police%20%28RMIPP%29.md) | Règlement sur l'organe de médiation indépendante entre la population et la police | RMIPP | 2016-05-01 | 2017-07-01 |
@@ -29,7 +29,7 @@
 | [F 1 25.01](F%201%2025.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20renseignements%20et%20les%20dossiers%20de%20police%E2%80%A6%20%28RCBVM%29.md) | Règlement d’application de la loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs | RCBVM | 2000-07-13 | 2017-04-15 |
 | [F 1 30](F%201%2030%20Loi%20sur%20les%20violences%20domestiques%20%28LVD%29.md) | Loi sur les violences domestiques | LVD | 2005-11-22 | 2017-04-15 |
 | [F 1 30.03](F%201%2030.03%20R%C3%A8glement%20concernant%20la%20commission%20consultative%20sur%20les%20violences%20domestiques%20%28RComVD%29.md) | Règlement concernant la commission consultative sur les violences domestiques | RComVD | 2007-06-07 | 2015-09-01 |
-| [F 1 50](F%201%2050%20Loi%20sur%20l%E2%80%99organisation%20des%20%C3%A9tablissements%20et%20le%20statut%20du%20personnel%20p%C3%A9nitentiaires%20%28LOPP%29.md) | Loi sur l’organisation des établissements et le statut du personnel pénitentiaires | LOPP | 2001-12-22 | 2017-03-01 |
+| [F 1 50](F%201%2050%20Loi%20sur%20l%E2%80%99organisation%20des%20%C3%A9tablissements%20et%20le%20statut%20du%20personnel%20p%C3%A9nitentiaires%20%28LOPP%29.md) | Loi sur l’organisation des établissements et le statut du personnel pénitentiaires | LOPP | 2001-12-22 | 2018-07-28 |
 | [F 1 50.01](F%201%2050.01%20R%C3%A8glement%20sur%20l%27organisation%20des%20%C3%A9tablissements%20et%20le%20statut%20du%20personnel%20p%C3%A9nitentiaires%20%28ROPP%29.md) | Règlement sur l'organisation des établissements et le statut du personnel pénitentiaires | ROPP | 2002-05-09 | 2018-05-23 |
 | [F 1 50.04](F%201%2050.04%20R%C3%A8glement%20sur%20le%20r%C3%A9gime%20int%C3%A9rieur%20de%20la%20prison%20et%20le%20statut%20des%20personnes%20incarc%C3%A9r%C3%A9es%20%28RRIP%29.md) | Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées | RRIP | 2005-08-06 | 2018-01-01 |
 | [F 1 50.06](F%201%2050.06%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99identification%20des%20d%C3%A9tenus%20%28RID%29.md) | Règlement relatif à l’identification des détenus | RID | 1994-01-01 | 2014-05-15 |

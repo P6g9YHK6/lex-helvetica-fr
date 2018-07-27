@@ -4,7 +4,7 @@ nr: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 short: "LEPM"
 link: "https://www.lexfind.ch/fe/de/tol/31598"
-version_date: "2018-05-01"
+version_date: "2018-07-28"
 type: "Loi"
 in_force_since: "2006-02-14"
 source_format: "pdf"
@@ -49,7 +49,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2A(37) Contrats de prestations <a id="art-2a"></a>
 
-1 Les établissements concluent avec l’Etat un contrat de prestations d’une durée de 4 ans. (41) 2 Ce contrat leur confère une autonomie de gestion accrue et assure des prestations de qualité au meilleur prix. Il contient notamment les prestations fournies par les établissements, le plan financier pluriannuel et le montant des indemnités annuelles de fonctionnement et d’investissement de l’Etat.(41) 3 L’indemnité annuelle d’investissement comprend le renouvellement et les nouveaux objets en matière d’équipements, d’équipements médicaux, d’équipements informatiques et d’entretien des bâtiments, à l’exclusion des nouvelles constructions immobilières qui font l’objet de projets de loi spécifiques. 4 Un projet de loi de financement pluriannuel, auquel est annexé le contrat de prestations entre l’Etat et les établissements, y compris le montant des contributions financières de l’Etat qui sont fixées par tranche annuelle pour la durée totale du contrat, est soumis au Grand Conseil. L’adoption de la loi par le Grand Conseil porte ratification du contrat de prestations.(41)
+1 Les établissements concluent avec l’Etat un contrat de prestations d’une durée de 4 ans. (41) 2 Ce contrat leur confère une autonomie de gestion accrue et assure des prestations de qualité au meilleur prix. Il contient notamment les prestations fournies par les établissements, le plan financier pluriannuel et le montant des indemnités annuelles de fonctionnement de l’Etat.(43) 3 Un projet de loi de financement pluriannuel, auquel est annexé le contrat de prestations entre l’Etat et les établissements, y compris le montant des contributions financières de l’Etat qui sont fixées par tranche annuelle pour la durée totale du contrat, est soumis au Grand Conseil. L’adoption de la loi par le Grand Conseil porte ratification du contrat de prestations.(43)
 
 ### Art. 3(8) Fonctionnement des établissements <a id="art-3"></a>
 
@@ -131,7 +131,8 @@ Les établissements appliquent les dispositions de la loi sur la santé, du 7 av
 - b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (34);
 - c) des sommes versées pour la mise en œuvre de programmes de santé publique par le département chargé de la santé; (42)
 - d) des revenus du patrimoine;(42)
-- e) d’une indemnité de fonctionnement et d’une indemnité d’investissement déterminées par les contrats de prestations et octroyées par le Grand Conseil dans le cadre du vote du budget annuel.(42)
+- e) d’une indemnité de fonctionnement déterminée par les contrats de prestations et octroyée par le Grand Conseil dans le cadre du vote du budget annuel; (43)
+- f) d’indemnités d’investissement faisant l’objet de projets de loi spécifiques. (43)
 
 ## Chapitre V Facturation et contentieux
 
@@ -339,3 +340,5 @@ Modifications :
 41\. n. : 18/g, 41; 21.04.2016 01.07.2016 n.t. : 1, 2A/1, 2A/2, 2A/4, 5/1, 6 (note), 6/1, 6/2, 6/4, 6/5, 7/1, 7/2 phr. 1, 7/2a, 7/2e, 7/2h, 7/2l, 7/2m, 7/2n, 7A/1, 8, 9/1, 9/5, 9/9, 10, 10A, 11/2, 11A/1, 11A/2, 11B/1, 11B/2, 12/1 phr. 1, 17, 18 phr. 1, 19/2, 20/1 phr. 1, 20/1a, 20/1d, 20/2, 20A/1, 21B; a. : 2A/5, 15, chap. I du titre II, chap. V du titre II, 33, 34, 35, 35A
 
 42\. n. : (d. : 12/2c-d >> 12/2d-e) 12/2c; 22.09.2017 01.05.2018 n.t. : 5/2, 6, 7, 19/1; a. : 5/2, 5/3, 5/5 ( d. : 5/4 >> 5/2), 7A, 8, 20/1a ( d. : 20/1b-g >> 20/1a-e), 20/2, 20/3, 20/4, 20/5, 20/6, 20/7
+
+43\. n. : 12/2f; 23.03.2018 28.07.2018 n.t. : 2A/2, 12/2e; a. : 2A/3 (d. : 2A/4 >> 2A/3)
