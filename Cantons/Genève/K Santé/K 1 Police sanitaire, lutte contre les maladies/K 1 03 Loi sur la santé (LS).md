@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2016-05-14"
+version_date: "2018-07-28"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -88,6 +88,10 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 ### Art. 12 Autorité supérieure de levée du secret professionnel <a id="art-12"></a>
 
 1 Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ci-après : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse. 2 Elle est composée de 3 membres dont un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé et un représentant d’organisations se vouant statutairement à la défense des droits des patients.(12) 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux. 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président peut statuer à titre provisionnel. 5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès de la chambre administrative de la Cour de justice(8). 6 Cette commission du secret professionnel est rattachée administrativement au département. 7 Elle exerce en toute indépendance les compétences que la présente loi lui confère.
+
+### Art. 12A(18) Commission de surveillance en matière d’assistance au suicide <a id="art-12a"></a>
+
+1 Il est institué une commission chargée de surveiller la pratique de l’assistance au suicide (ci-après : la commission). 2 En sa qualité de commission officielle, la commission est placée sous la surveillance du Conseil d’Etat. Elle est rattachée administrativement au département chargé de la santé. 3 Le Conseil d’Etat nomme les membres de la commission ainsi que des suppléants, lui attribue les ressources nécessaires à l’accomplissement de sa tâche et fixe ses règles de fonctionnement par voie réglementaire. 4 La commission exerce en toute indépendance les compétences que le présent article lui confère. 5 Les membres de la commission, y compris le personnel auxiliaire, sont soumis au secret professionnel au sens de l’article 321 du code pénal suisse. 6 La commission est composée de 5 membres soit un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé, un spécialiste de bioéthique, un avocat et un représentant d’organisations se vouant statutairement à la défense des droits des patients. 7 La commission peut être saisie par toute personne qui, connaissant l’existence d’un projet d’assistance au suicide, aurait des raisons sérieuses de penser que la personne suicidante est sous influence ou incapable de discernement et n’est donc pas libre d’exprimer ses doutes, cas échéant de changer son projet de suicide. 8 L’identité de la personne qui signale le cas reste confidentielle. Toute personne qui renseigne la commission en passant outre un secret de fonction ou un secret professionnel n’est pas punissable. 9 Dans les cas qui le justifient, la commission alerte immédiatement le Ministère public.
 
 ### Art. 13 Communes <a id="art-13"></a>
 
@@ -221,6 +225,15 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 #### Art. 39 Accompagnement des patients en fin de vie <a id="art-39"></a>
 
 1 Les patients en fin de vie ont droit aux soins, au soulagement et au réconfort appropriés. Leurs proches doivent bénéficier d’une assistance et des conseils nécessaires. 2 Les patients en fin de vie bénéficient d’un accompagnement adéquat et peuvent se faire entourer de leurs proches sans restriction horaire.
+
+#### Art. 39A(18) Assistance au suicide en EMPP et EMS <a id="art-39a"></a>
+
+1 Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée par un patient ou un résidant, si les conditions suivantes sont remplies :
+
+- a) le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider, 2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
+- b) des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résidant.
+
+2 Le médecin directement en charge du patient hospitalisé ou le médecin-traitant du résidant en EMS peut, en cas de doute sur les conditions énoncées à l’alinéa 1, solliciter l’avis d’un autre médecin autorisé à pratiquer dans le canton de Genève ou, si une telle commission existe, l’avis d’une commission d’évaluation interne à l’établissement ou représentative des établissements. Les mêmes prérogatives peuvent aussi être exercées par le médecin responsable de l’établissement. 3 Cas échéant, le médecin mandaté, ou la commission d’évaluation, se détermine par écrit sur la demande d’assistance au suicide dans un délai raisonnable. Il en informe les instances de direction de l’établissement. 4 Si le patient dispose d’un logement extérieur et lorsque l’établissement n’a pas une mission d’hébergement médico-social, le médecin responsable peut refuser que l’assistance au suicide se déroule au sein de l’établissement, à la condition que le retour du patient dans son logement soit raisonnablement exigible. 5 Le personnel des établissements et les médecins (médecin directement en charge du patient, médecin responsable hospitalier, médecin-traitant, ou médecin-répondant des résidants en EMS) ne peuvent être contraints de participer à la procédure de mise en œuvre d’une assistance au suicide. 6 Le moyen employé pour la mise en œuvre de l’assistance au suicide est soumis à prescription médicale. 7 Le département précise les conditions d’application de cet article, après consultation des partenaires concernés.
 
 #### Art. 40 Devoirs des patients <a id="art-40"></a>
 
@@ -686,7 +699,7 @@ Professionnels de la santé 1 Les autorités compétentes pour prononcer des san
 2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a ou d. Institutions de santé 3 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des institutions de santé sont les suivantes : (15) a) la commission de surveillance, s’agissant des avertissements, des blâmes et des amendes jusqu’à 50 000 F;
 
 - b) le département, s’agissant de la limitation ou du retrait de l’autorisation d’exploitation, de la limitation ou du retrait des autorisations en matière de produits thérapeutiques;
-- c) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 10 000 F.
+- c) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 10 000 F. Pratiques complémentaires
 
 4 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des personnes exerçant des pratiques complémentaires sont les suivantes : (15) a) le département, s’agissant des avertissements, des blâmes, des amendes jusqu’à 20 000 F et de la limitation ou de l’interdiction de recourir à une pratique complémentaire;
 
@@ -829,3 +842,4 @@ n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr
 | 16. n.t. : 61, 62, 63, 64 | 29.01.2016 | 30.03.2016 |
 |---|---|---|
 | 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 | 18.03.2016 | 14.05.2016 |
+| 18. n. : 12A, 39A | 24.05.2018 | 28.07.2018 |
