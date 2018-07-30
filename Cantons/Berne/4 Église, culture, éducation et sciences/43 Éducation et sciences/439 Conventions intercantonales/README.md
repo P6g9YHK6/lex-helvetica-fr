@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
+![Actes: 69](https://img.shields.io/badge/Actes-69-A3261F)
 
 ## Domaines
 
@@ -46,7 +46,6 @@
 | [439.38](439.38%20Loi%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20les%20%C3%A9coles%20offrant%20des%20formations%20sp%C3%A9cifiques%E2%80%A6.md) | Loi concernant l'adhésion à l'accord intercantonal sur les écoles offrant des formations spécifiques aux élèves surdoués |  | 2008-08-01 | 2013-08-01 |
 | [439.51](439.51%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20Convention%20entre%20le%20canton%20de%20Berne%E2%80%A6%20%28CIFPAEF%29.md) | Arrêté du Conseil-exécutif concernant l’adhésion à la Convention entre le canton de Berne et la République et Canton du Jura instituant la Commission interjurassienne de la formation professionnelle en agriculture et en économie familiale (CIFPAEF) |  | 2007-01-01 | 2007-01-01 |
 | [439.52](439.52%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20le%20contrat%20entre%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20et%20le%20Canton%E2%80%A6.md) | Arrêté du Conseil-exécutif concernant le contrat entre la République et Canton du Jura et le Canton de Berne concernant le Centre MITIC interjurassien |  | 2007-03-01 | 2007-03-01 |
-| [439.53](439.53%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27accord%20intercantonal%20sur%20l%27introduction%E2%80%A6%20%28ADEL%29.md) | Arrêté du Grand Conseil concernant l'adhésion à l'accord intercantonal sur l'introduction de l'enseignement du français à partir de la 3e et de l'anglais à partir de la 5e année scolaire ainsi que le développement commun de l'enseignement des langues étrangères (ADEL) |  | 2006-08-01 | 2006-08-01 |
 | [439.12-1](439.12-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20concernant%20l%27Ecole%20secondaire%E2%80%A6.md) | Convention entre le canton de Berne et la République et Canton du Jura concernant l'Ecole secondaire de La Courtine sise à Bellelay |  | 2002-01-01 | 2002-01-01 |
 | [439.121-1](439.121-1%20Convention%20entre%20le%20Canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20concernant%20les%20%C3%A9colages%20li%C3%A9s%E2%80%A6.md) | Convention entre le Canton de Berne et la République et Canton du Jura concernant les écolages liés aux fréquentations scolaires transfrontalières dans le cadre de la scolarité obligatoire |  | 2016-08-01 | 2016-08-01 |
 | [439.13-1](439.13-1%20Concordat%20sur%20la%20coordination%20scolaire.md) | Concordat sur la coordination scolaire |  | 1988-11-22 | 1988-11-22 |
@@ -73,4 +72,3 @@
 | [439.38-1](439.38-1%20Accord%20intercantonal%20sur%20les%20%C3%A9coles%20offrant%20des%20formations%20sp%C3%A9cifiques%20aux%20%C3%A9l%C3%A8ves%20surdou%C3%A9s.md) | Accord intercantonal sur les écoles offrant des formations spécifiques aux élèves surdoués |  | 2015-08-01 | 2015-08-01 |
 | [439.51-1](439.51-1%20Convention%20entre%20le%20canton%20de%20Berne%20et%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20instituant%E2%80%A6%20%28CIFPAEF%29.md) | Convention entre le canton de Berne et la République et Canton du Jura instituant la Commission interjurassienne de la formation professionnelle en agriculture et en économie familiale (CIFPAEF) |  | 2007-01-01 | 2007-01-01 |
 | [439.52-1](439.52-1%20Contrat%20entre%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20et%20le%20Canton%20de%20Berne%20concernant%20le%20Centre%20MITIC%E2%80%A6.md) | Contrat entre la République et Canton du Jura et le Canton de Berne concernant le Centre MITIC interjurassien |  | 2007-03-01 | 2007-03-01 |
-| [439.53-1](439.53-1%20Accord%20intercantonal%20sur%20l%27introduction%20de%20l%27enseignement%20du%20fran%C3%A7ais%20%C3%A0%20partir%20de%20la%203e%E2%80%A6%20%28ADEL%29.md) | Accord intercantonal sur l'introduction de l'enseignement du français à partir de la 3e et de l'anglais à partir de la 5e année scolaire ainsi que le développement commun de l'enseignement des langues étrangères | ADEL | 2014-08-01 | 2014-08-01 |
