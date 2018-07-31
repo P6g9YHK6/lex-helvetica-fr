@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [172.010](172.010%20Ordonnance%20sur%20les%20attributions%20de%20la%20pr%C3%A9sidence%20et%20des%20d%C3%A9partements.md) | Ordonnance sur les attributions de la présidence et des départements |  | 2006-04-01 | 2017-05-01 |
 | [172.011](172.011%20R%C3%A8glement%20sur%20le%20Conseil%20d%27Etat.md) | Règlement sur le Conseil d'Etat |  | 1997-05-01 | 2016-09-09 |
-| [172.050](172.050%20R%C3%A8glement%20sur%20l%27organisation%20de%20l%27Administration%20cantonale.md) | Règlement sur l'organisation de l'Administration cantonale |  | 2004-01-01 | 2014-10-24 |
+| [172.050](172.050%20R%C3%A8glement%20sur%20l%27organisation%20de%20l%27Administration%20cantonale.md) | Règlement sur l'organisation de l'Administration cantonale |  | 2004-01-01 | 2018-08-01 ([VS 2018-039](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/460/pdf_file)) |
 | [172.12](172.12%20Loi%20concernant%20les%20traitements%20des%20magistrats%20de%20l%27ordre%20ex%C3%A9cutif.md) | Loi concernant les traitements des magistrats de l'ordre exécutif |  | 1996-01-01 | 2015-01-01 |
 | [172.13](172.13%20Loi%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats.md) | Loi sur la prévoyance professionnelle des magistrats |  | 2000-01-01 | 2015-01-01 |
 | [172.130](172.130%20Ordonnance%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats.md) | Ordonnance sur la prévoyance professionnelle des magistrats |  | 2000-01-01 | 2015-01-01 |
