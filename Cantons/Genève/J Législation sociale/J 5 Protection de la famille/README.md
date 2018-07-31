@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [J 5 03.06](J%205%2003.06%20R%C3%A8glement%20instituant%20une%20commission%20cantonale%20de%20la%20famille%20%28RComFam%29.md) | Règlement instituant une commission cantonale de la famille | RComFam | 2000-09-01 | 2015-09-01 |
+| [J 5 03.06](J%205%2003.06%20R%C3%A8glement%20instituant%20une%20commission%20cantonale%20de%20la%20famille%20%28RComFam%29.md) | Règlement instituant une commission cantonale de la famille | RComFam | 2000-09-01 | 2018-08-01 |
 | [J 5 07](J%205%2007%20Loi%20instituant%20une%20assurance%20en%20cas%20de%20maternit%C3%A9%20et%20d%E2%80%99adoption%20%28LAMat%29.md) | Loi instituant une assurance en cas de maternité et d’adoption | LAMat | 2005-07-01 | 2018-05-01 |
 | [J 5 07.01](J%205%2007.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%20une%20assurance%20en%20cas%20de%20maternit%C3%A9%20et%20d%E2%80%99adoption%20%28RAMat%29.md) | Règlement d’application de la loi instituant une assurance en cas de maternité et d’adoption | RAMat | 2005-07-01 | 2018-01-01 |
 | [J 5 07.03](J%205%2007.03%20R%C3%A8glement%20du%20conseil%20d%E2%80%99administration%20du%20fonds%20de%20compensation%20de%20l%E2%80%99assurance-maternit%C3%A9%20%28RCAFCAM%29.md) | Règlement du conseil d’administration du fonds de compensation de l’assurance-maternité | RCAFCAM | 2005-07-01 | 2009-01-01 |
