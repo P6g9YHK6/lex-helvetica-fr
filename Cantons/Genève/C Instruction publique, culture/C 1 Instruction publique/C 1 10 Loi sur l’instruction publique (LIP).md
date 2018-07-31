@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2018-05-19"
+version_date: "2018-08-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -78,7 +78,7 @@ Les députés peuvent visiter un établissement scolaire après autorisation du 
 
 ### Art. 8 Compétences des communes concernant le degré primaire <a id="art-8"></a>
 
-1 Chaque commune doit avoir au moins une école du degré primaire, le Conseil d’Etat pouvant autoriser plusieurs communes à s’associer pour cela. 2 Les communes fournissent les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement régulier et spécialisé, y compris celui de l’éducation physique et du sport, pour tous les élèves du degré primaire. Sur demande du département, et après concertation, les communes ou groupements de communes mettent également à disposition des locaux pour le service dentaire scolaire.(5) 3 L’emplacement, les plans et le mobilier doivent être approuvés par le département. 4 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des bâtiments. 5 Les frais d’entretien de l’immeuble et du mobilier, la conciergerie, les travaux de nettoyage, le chauffage et l’éclairage des écoles sont à la charge des communes où se trouvent les bâtiments. 6 Les locaux scolaires sont réservés aux prestations mentionnées ci-après et selon l’ordre de priorité suivant :
+1 Chaque commune doit avoir au moins une école du degré primaire, le Conseil d’Etat pouvant autoriser plusieurs communes à s’associer pour cela. 2 Les communes fournissent les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement régulier et spécialisé, y compris celui de l’éducation physique et du sport, pour tous les élèves du degré primaire. Sur demande du département, et après concertation, les communes ou groupements de communes mettent également à disposition des locaux pour le service dentaire scolaire.(6) 3 L’emplacement, les plans et le mobilier doivent être approuvés par le département. 4 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des bâtiments. 5 Les frais d’entretien de l’immeuble et du mobilier, la conciergerie, les travaux de nettoyage, le chauffage et l’éclairage des écoles sont à la charge des communes où se trouvent les bâtiments. 6 Les locaux scolaires sont réservés aux prestations mentionnées ci-après et selon l’ordre de priorité suivant :
 
 - a) à l’enseignement officiel, régulier et spécialisé;
 - b) aux activités organisées dans le cadre de l’accueil parascolaire, au sens des articles 108 et suivants de la présente loi;
@@ -212,7 +212,7 @@ De la naissance à l’âge de 20 ans révolus, les enfants et les jeunes qui on
 
 - a) le conseil, le soutien, l’éducation précoce spécialisée, la logopédie et la psychomotricité;
 - b) des mesures de pédagogie spécialisée dans un établissement d’enseignement régulier ou spécialisé;
-- c) la prise en charge en structure de jour ou à caractère résidentiel dans une institution de pédagogie spécialisée. 2 Les transports nécessaires et les frais correspondants sont pris en charge pour les enfants et les jeunes qui, du fait de leur handicap, ne peuvent se déplacer par leurs propres moyens entre leur domicile et l’établissement scolaire et/ou le lieu de thérapie. 3 Le catalogue des mesures de pédagogie spécialisée est fixé par règlement. Ce catalogue est soumis annuellement à la commission consultative compétente. 4 Le Conseil d’Etat fixe les conditions d’accréditation des logopédistes et des thérapeutes en psychomotricité exerçant à titre indépendant en tant que prestataires. (5)
+- c) la prise en charge en structure de jour ou à caractère résidentiel dans une institution de pédagogie spécialisée. 2 Les transports nécessaires et les frais correspondants sont pris en charge pour les enfants et les jeunes qui, du fait de leur handicap, ne peuvent se déplacer par leurs propres moyens entre leur domicile et l’établissement scolaire et/ou le lieu de thérapie. 3 Le catalogue des mesures de pédagogie spécialisée est fixé par règlement. Ce catalogue est soumis annuellement à la commission consultative compétente. 4 Le Conseil d’Etat fixe les conditions d’accréditation des logopédistes et des thérapeutes en psychomotricité exerçant à titre indépendant en tant que prestataires. (6)
 
 ### Art. 34 Signalement précoce et information <a id="art-34"></a>
 
@@ -438,7 +438,7 @@ Les connaissances et compétences scolaires de chaque élève font l’objet d�
 
 ### Art. 79 Orientation scolaire et professionnelle <a id="art-79"></a>
 
-1 L’office pour l’orientation, la formation professionnelle et continue assure, par la mise à disposition de conseillers en orientation en nombre suffisant, des permanences à destination des élèves pour toutes les questions relatives à leur projet d’études ou de formation. 2 Il sollicite également la collaboration et la participation des associations professionnelles, notamment pour la présentation aux élèves des professions et des débouchés.
+1 L’office pour l’orientation, la formation professionnelle et continue assure, par la mise à disposition de conseillers en orientation en nombre suffisant, des permanences à destination des élèves pour toutes les questions relatives à leur projet d’études ou de formation. 2 Il participe à la délivrance des prestations de préparation au choix scolaire et professionnel, telles que définies à l’article 11 de la loi sur l’information et l’orientation scolaires et professionnelles, du 15 juin 2007, en collaboration avec le maître d’information et orientation scolaires et professionnelles (IOSP).(4) 3 Il sollicite également la collaboration et la participation des associations professionnelles, notamment pour la présentation aux élèves des professions et des débouchés. (4) 4 Le bureau du conseil interprofessionnel pour la formation garantit la mise en œuvre de cette prestation. Il rend un rapport annuel sur l’atteinte des objectifs à la commission de l’enseignement, de l’éducation, de la culture et du sport du Grand Conseil.(4)
 
 ## Section 4 Promotion et redoublement
 
@@ -740,7 +740,7 @@ Généralités 1 Le Conseil d’Etat est l’autorité de nomination. Il peut d�
 
 ### Art. 131 Engagement <a id="art-131"></a>
 
-1 Le Conseil d’Etat engage les membres du corps enseignant et fixe leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B(4), du 12 juin 2002. Il peut déléguer cette compétence aux directions générales. 2 Le Conseil d’Etat fixe les conditions d’engagement.
+1 Le Conseil d’Etat engage les membres du corps enseignant et fixe leur rétribution compte tenu des normes énoncées dans la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973, et le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B(5), du 12 juin 2002. Il peut déléguer cette compétence aux directions générales. 2 Le Conseil d’Etat fixe les conditions d’engagement.
 
 ### Art. 132 Stages dans l’enseignement primaire et dans l’enseignement spécialisé <a id="art-132"></a>
 
@@ -847,5 +847,6 @@ Modifications :
 |---|---|---|
 | 2. n. : 111/4; n.t. : 111/1, 113 | 18.03.2016 | 01.01.2017 |
 | 3. n.t. : 112/4 | 03.06.2016 | 01.01.2018 |
-| 4. n.t. : rectification selon 7C/1, B 2 05 (131/1) | 15.11.2017 | 15.11.2017 |
-| 5. n. : 33/4; n.t. : 8/2 | 01.03.2018 | 19.05.2018 |
+| 4. n. : (d. : 79/2 >> 79/3) 79/2, 79/4 | 24.02.2017 | 01.08.2018 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (131/1) | 15.11.2017 | 15.11.2017 |
+| 6. n. : 33/4; n.t. : 8/2 | 01.03.2018 | 19.05.2018 |

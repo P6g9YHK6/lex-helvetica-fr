@@ -4,7 +4,7 @@ nr: "C 2 10"
 title: "Loi sur l'information et l'orientation scolaires et professionnelles"
 short: "LIOSP"
 link: "https://www.lexfind.ch/fe/de/tol/31772"
-version_date: "2011-09-27"
+version_date: "2018-08-01"
 type: "Loi"
 in_force_since: "2008-01-01"
 source_format: "pdf"
@@ -69,8 +69,7 @@ L’office collabore notamment avec :
 
 - a) coordonne les activités en matière d’information et d’orientation offertes dans le canton;
 - b) garantit l’accès des prestations d’information et d’orientation à tous les publics et s’assure de l’adéquation de son offre;
-- c) peut proposer des prestations adaptées à des publics cibles et, notamment, à ceux qui sont en difficulté scolaire ou professionnelle;
-- d) est associé à la conception et à l'évaluation des prestations d'information scolaire et professionnelle délivrées par les maîtres et maîtresses d'information scolaire et professionnelle (ISP) ainsi que les maîtres et maîtresses d'information sur les études et professions (IEP).
+- c) peut proposer des prestations adaptées à des publics cibles et, notamment, à ceux qui sont en difficulté scolaire ou professionnelle.
 
 ### Art. 7 Qualifications du personnel chargé de l’information et de l’orientation <a id="art-7"></a>
 
@@ -142,3 +141,4 @@ Modifications :
 | 1. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 18.05.2010 | 18.05.2010 |
 |---|---|---|
 | 2. n.t. : 8/5 | 27.05.2011 | 27.09.2011 |
+| 3. a. : 6/2d | 24.02.2017 | 01.08.2018 |
