@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [411.5.1](411.5.1%20Loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28LES%29.md) | Loi sur l'enseignement spécialisé | LES | 1996-07-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
+| [411.5.1](411.5.1%20Loi%20sur%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20%28LPS%29.md) | Loi sur la pédagogie spécialisée | LPS | 1996-07-01 | 2018-08-01 ([FR 2017_084](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4995/pdf_file)) |
 | [411.5.11](411.5.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28RES%29.md) | Règlement d'exécution de la loi sur l'enseignement spécialisé | RES | 1997-08-01 | 2010-05-01 ([FR 2010_044](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/279/pdf_file)) |
