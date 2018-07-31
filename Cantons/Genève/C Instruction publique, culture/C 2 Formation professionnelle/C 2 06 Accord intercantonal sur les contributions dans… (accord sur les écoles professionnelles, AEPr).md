@@ -4,7 +4,7 @@ nr: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 short: "AEPr"
 link: "https://www.lexfind.ch/fe/de/tol/31791"
-version_date: "2017-08-01"
+version_date: "2018-08-01"
 type: "Concordat"
 in_force_since: "2007-08-01"
 source_format: "pdf"
@@ -110,27 +110,31 @@ Lorsqu'un canton dénonce le présent accord, les obligations qu'il avait contra
 
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations que les cantons signataires.
 
-## Annexe pour l’année scolaire 2017/2018(4)
+## Annexe pour l’année scolaire 2018/2019(5)
 
 ### 1. Offres et tarifs
 
 ## Offres Volume Remarques Tarif1 annuel
 
-| Passerelles | 1 à 2,5 jours d'école par semaine | 7 700 F | |
+| Formations transitoires | 1 à 2,5 jours d'école par semaine | 7 700 francs | |
 |---|---|---|---|
-| 3 à 5 jours d'école par semaine | 14 700 F |
-| Ecole professionnelle2 | Leçons hebdomadaires par an, à l'unité 3 | 1 à 7 leçon(s) | 950 F la leçon |
-| Temps partiel4 | Apprentissage dual (1 à 2 jours) ou formation de rattrapage relevant de | 7 700 F |
+| 3 à 5 jours d'école par semaine | 14 500 francs |
+| Ecole professionnelle2 | Leçons hebdomadaires par an, à l'unité 3 | 1 à 7 leçon(s) | 950 francs |
 
-l’art. 32 OFPr
+la leçon
 
-| Plein temps | Ecoles de métiers, ESC, année d'apprentissage de base | 14 700 F |
+| Temps partiel4 | Apprentissage dual (1 à 2 jours) ou formation de rattrapage relevant de l’art. 32 | 7 700 francs |
 |---|---|---|
-| Maturité professionnelle post Plein temps sur 1 an5 | 14 700 F |
+
+OFPr
+
+| Plein temps | Ecoles de métiers, ESC, année d'apprentissage de base | 14 500 francs |
+|---|---|---|
+| Maturité professionnelle post | Plein temps sur un an5 | 14 500 francs |
 
 CFC
 
-En emploi, sur 2 ans5 7 700 F
+En emploi, sur 2 ans5 7 700 francs
 
 | Cours interentreprises (CIE) | Forfait par jour et par participant au CIE6 | Règlement du 16 septembre 2010 sur le subventionnement des cours | http://www. |
 |---|---|---|---|
@@ -144,15 +148,19 @@ En emploi, sur 2 ans5 7 700 F
 
 20866.php
 
-| Procédures de qualification7 Forfait pour dépenses administratives | Procédure de qualification ordinaire relevant de l'art. 30 OFPr | 150 F par procédure |
-|---|---|---|
-| Forfaits partiels par phase8 | Procédure de validation des acquis relevant de l'art. 31 OFPr | max. 7 700 F par |
+| Procédures de qualification7 | Forfait pour dépenses administratives | Procédure de qualification ordinaire relevant de l'art. 30 OFPr | 150 francs |
+|---|---|---|---|
 
-procédure
+par procédure
+
+| Forfaits partiels par phase8 | Procédure de validation des acquis relevant de l'art. 31 OFPr | max. |
+|---|---|---|
+
+7 700 francs par procédure
 
 ### 2. Date de référence
 
-La date de référence pour la détermination du nombre d'élèves est fixée au 15 novembre.
+La date de référence pour la détermination du nombre de personnes en formation est fixée au 15 novembre. Les personnes en formation qui, en cas de rupture de leur contrat d'apprentissage avant la date de référence, font usage de la possibilité de continuer à suivre les cours de l'école professionnelle durant une période déterminée par le canton siège, ne sont pas prises en compte dans le calcul des contributions intercantonales.
 
 __________________
 
@@ -169,6 +177,7 @@ Modifications :
 | 2. n.t. : annexe pour l’année scolaire 2015/2016 | 25.10.2013 | 01.08.2015 |
 | 3. n.t. : annexe pour l’année scolaire 2016/2017 | 30.10.2014 | 01.08.2016 |
 | 4. n.t. : annexe pour l’année scolaire 2017/2018 | 30.10.2015 | 01.08.2017 |
+| 5. n.t. : annexe pour l’année scolaire 2018/2019 | 28.10.2016 | 01.08.2018 |
 | 1.  Zoug | 26.09.2006 | voir art. 10 |
 | 2.  Neuchâtel | 08.11.2006 | voir art. 10 |
 | 3.  Appenzell Rhodes-Intérieures | 20.11.2006 | voir art. 10 |
@@ -212,10 +221,10 @@ montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b
 
 ordinaire. Les cantons concernés règlent la répartition des contributions.
 
-5 Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 14 700 F).
+5 Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 14 500 francs).
 
 6 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2007.
 
-7 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2012, entrée en vigueur au 1 er août 2013.
+7 Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2012, entrée en vigueur le 1 er août 2013.
 
-8 Conformément à la recommandation du Comité de la CSFP concernant l'indemnisation intercantonale des procédures de validation des acquis du 15 mars 2012.
+8 Conformément à la recommandation du Comité de la CSFP du 15 mars 2012 concernant l'indemnisation intercantonale des procédures de validation des acquis.
