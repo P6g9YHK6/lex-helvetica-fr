@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [J 4 04](J%204%2004%20Loi%20sur%20l%E2%80%99insertion%20et%20l%27aide%20sociale%20individuelle%20%28LIASI%29.md) | Loi sur l’insertion et l'aide sociale individuelle | LIASI | 2007-06-19 | 2017-05-10 |
 | [J 4 04.01](J%204%2004.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27insertion%20et%20l%27aide%20sociale%20individuelle%20%28RIASI%29.md) | Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle | RIASI | 2007-08-01 | 2017-01-01 |
-| [J 4 04.04](J%204%2004.04%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20de%20la%20politique%20d%27asile%20%28RComAsi%29.md) | Règlement instituant une commission consultative de la politique d'asile | RComAsi | 2010-06-01 | 2014-07-02 |
+| [J 4 04.04](J%204%2004.04%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20de%20la%20politique%20d%27asile%20%28RComAsi%29.md) | Règlement instituant une commission consultative de la politique d'asile | RComAsi | 2010-06-01 | 2018-08-01 |
 | [J 4 06](J%204%2006%20Loi%20sur%20le%20revenu%20d%C3%A9terminant%20unifi%C3%A9%20%28LRDU%29.md) | Loi sur le revenu déterminant unifié | LRDU | 2007-01-01 | 2017-05-10 |
 | [J 4 06.01](J%204%2006.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20revenu%20d%C3%A9terminant%20unifi%C3%A9%20%28RRDU%29.md) | Règlement d'exécution de la loi sur le revenu déterminant unifié | RRDU | 2007-01-01 | 2017-05-10 |
 | [J 4 07](J%204%2007%20Loi%20sur%20l%27Hospice%20g%C3%A9n%C3%A9ral%20%28LHG%29.md) | Loi sur l'Hospice général | LHG | 2006-05-16 | 2018-05-01 |
