@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [432.213.11](432.213.11%20Ordonnance%20de%20Direction%20concernant%20l%E2%80%99%C3%A9valuation%20et%20les%20d%C3%A9cisions%20d%E2%80%99orientation%20%C3%A0%20l%E2%80%99%C3%A9cole%E2%80%A6%20%28ODED%29.md) | Ordonnance de Direction concernant l’évaluation et les décisions d’orientation à l’école obligatoire | ODED | 2004-08-01 | 2017-08-01 ([BE 17-033](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3033/pdf_file)) |
 | [432.213.12](432.213.12%20Ordonnance%20de%20Direction%20sur%20les%20absences%20et%20les%20dispenses%20%C3%A0%20l%27%C3%A9cole%20obligatoire%20%28ODAD%29.md) | Ordonnance de Direction sur les absences et les dispenses à l'école obligatoire | ODAD | 2007-08-01 | 2008-08-01 |
 | [432.213.15](432.213.15%20Ordonnance%20de%20Direction%20concernant%20le%20Plan%20d%27%C3%A9tudes%20romand%20%28PER%29%20et%20les%20dispositions%E2%80%A6%20%28PER%2C%20OD%20PER%29.md) | Ordonnance de Direction concernant le Plan d'études romand (PER) et les dispositions générales complétant le Plan d'études romand (PER) | OD PER | 2013-08-01 | 2013-08-01 |
+| [432.213.16](432.213.16%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%2021%20des%20Kantons%20Bern%20%28DVLP%2021%29.md) | Direktionsverordnung über den Lehrplan 21 des Kantons Bern | DVLP 21 | 2018-08-01 | 2018-08-01 ([BE 16-047](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2875/pdf_file)) |
