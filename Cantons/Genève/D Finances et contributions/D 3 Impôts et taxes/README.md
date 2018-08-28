@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
+![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
 
 ## Actes
 
@@ -18,7 +18,8 @@
 | [D 3 08](D%203%2008%20Loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28LIPP%29.md) | Loi sur l'imposition des personnes physiques | LIPP | 2010-01-01 | 2017-01-01 |
 | [D 3 08.01](D%203%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28RIPP%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques | RIPP | 2010-01-21 | 2017-11-22 |
 | [D 3 08.03](D%203%2008.03%20R%C3%A8glement%20transitoire%20relatif%20%C3%A0%20la%20d%C3%A9duction%20des%20imp%C3%B4ts%20fonciers%20pour%20l%27imp%C3%B4t%20sur%20le%20revenu%E2%80%A6%20%28RTDIF%29.md) | Règlement transitoire relatif à la déduction des impôts fonciers pour l'impôt sur le revenu des personnes physiques | RTDIF | 2010-11-11 | 2010-11-11 |
-| [D 3 08.05](D%203%2008.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20compensation%20des%20effets%20de%20la%20progression%20%C3%A0%20froid%20%28RCEPF%29.md) | Règlement relatif à la compensation des effets de la progression à froid | RCEPF | 2010-01-01 | 2018-01-01 |
+| [D 3 08.05](D%203%2008.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20compensation%20des%20effets%20de%20la%20progression%20%C3%A0%20froid%20%28RCEPF%29.md) | Règlement relatif à la compensation des effets de la progression à froid | RCEPF | 2010-01-01 | 2018-08-29 |
+| [D 3 08.06](D%203%2008.06%20R%C3%A8glement%20fixant%20le%20montant%20maximal%20de%20la%20d%C3%A9duction%20pour%20les%20frais%20de%20d%C3%A9placement%20%28RDFD%29.md) | Règlement fixant le montant maximal de la déduction pour les frais de déplacement | RDFD | 2018-08-29 | 2018-08-29 |
 | [D 3 08.07](D%203%2008.07%20R%C3%A8glement%20concernant%20la%20d%C3%A9duction%20en%20cas%20d%27activit%C3%A9%20%C3%A0%202009%20%28RDAC%20%E2%80%93%202001-2009%29.md) | Règlement concernant la déduction en cas d'activité des 2 conjoints pour les périodes fiscales 2001 à 2009 | RDAC – 2001-2009 | 2010-12-09 | 2010-12-09 |
 | [D 3 08.10](D%203%2008.10%20R%C3%A8glement%20provisoire%20relatif%20%C3%A0%20l%27imposition%20d%27apr%C3%A8s%20la%20d%C3%A9pense%20selon%20le%20droit%20f%C3%A9d%C3%A9ral%20harmonis%C3%A9%20%28RPLDD%29.md) | Règlement provisoire relatif à l'imposition d'après la dépense selon le droit fédéral harmonisé | RPLDD | 2016-01-01 | 2016-01-01 |
 | [D 3 10](D%203%2010%20Loi%20sur%20les%20estimations%20fiscales%20de%20certains%20immeubles%20%28LEFI%29.md) | Loi sur les estimations fiscales de certains immeubles | LEFI | 2005-01-01 | 2015-01-01 |
