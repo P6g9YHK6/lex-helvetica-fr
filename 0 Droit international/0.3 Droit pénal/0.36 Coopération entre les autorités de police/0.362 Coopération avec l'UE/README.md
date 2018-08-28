@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 80](https://img.shields.io/badge/Actes-80-A3261F)
+![Actes: 81](https://img.shields.io/badge/Actes-81-A3261F)
 
 ## Actes
 
@@ -88,3 +88,4 @@
 | [0.362.380.074](0.362.380.074%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 17 août 2017 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2017/1370 modifiant le règlement (CE) n<sup>o</sup> 1683/95 établissant un modèle type de visa (Développement de l'acquis de Schengen) |  | 2017-08-17 | 2017-08-17 ([RO 2017 4851](https://fedlex.data.admin.ch/eli/oc/2017/523)) |
 | [0.362.380.075](0.362.380.075%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 13 décembre 2017 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2017/1954 modifiant le règlement (CE) n<sup>o</sup> 1030/2002 établissant un titre de séjour uniforme pour les ressortissants de pays tiers (Développement de l'acquis de Schengen) |  | 2017-12-13 | 2017-12-13 ([RO 2018 23](https://fedlex.data.admin.ch/eli/oc/2018/10)) |
 | [0.362.380.076](0.362.380.076%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 19 septembre 2017 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) n<sup>o</sup> 514/2014 portant dispositions générales applicables au Fonds «Asile, migration et intégration» (Développement de l'acquis de Schengen) |  | 2018-07-17 | 2018-07-17 ([RO 2018 2817](https://fedlex.data.admin.ch/eli/oc/2018/429)) |
+| [0.362.380.077](0.362.380.077%20Echange%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Echange de notes du 14 octobre 2016 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes (Développement de l'acquis de Schengen) |  | 2018-08-29 | 2018-08-29 ([RO 2018 3161](https://fedlex.data.admin.ch/eli/oc/2018/507)) |
