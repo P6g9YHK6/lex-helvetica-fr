@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2018-04-28"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -153,7 +153,7 @@ Les rôles électoraux sont clos le cinquième jour qui précède le dernier jou
 5 Pour l’élection du Conseil d’Etat, de la Cour des comptes, du Conseil des Etats et pour celle du Conseil administratif des communes de plus de 10 000 habitants, le candidat doit en outre indiquer au moment de sa candidature, avec le cas échéant des explications y relatives :(72) a) la liste exhaustive des conseils d’administration, conseils de fondation ou autres organes de personnes morales auxquels il appartient ou dont il est le contrôleur;
 
 - b) la liste des entreprises dont il est propriétaire ou dans lesquelles il exerce, soit directement, soit par personne interposée, une influence prépondérante;
-- c) s’il a des dettes supérieures à 50 000 F, à l’exclusion de dettes hypothécaires;
+- c) s’il a des dettes supérieures à 50 000 francs, à l’exclusion de dettes hypothécaires;
 - d) s’il est à jour avec le paiement de ses impôts;
 - e) s’il fait l’objet d’une procédure civile, à l’exclusion de celles concernant le droit de la famille, ou d’une procédure pénale ou administrative.
 
@@ -188,7 +188,7 @@ La chancellerie d'Etat vérifie si les prises de position et les listes de candi
 
 #### Art. 29A(45) Transparence <a id="art-29a"></a>
 
-Obligations en cas de dépôt de listes de candidats 1 Tout parti politique, association ou groupement qui dépose des listes de candidats pour des élections cantonales ou communales – dans les communes dépassant 10 000 habitants – soumet chaque année à l’autorité compétente, le 30 juin au plus tard, ses comptes annuels, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Des dépenses totales de l'année écoulée inférieures à 15 000 F entraînent une dispense de la vérification au sens des alinéas 9 et 10.(66) 2 A défaut, la prise en charge par l'Etat, au sens des articles 30 et 82, n’est pas versée ou doit être restituée. (66) 3 L’autorité compétente transmet un modèle de comptes qui est adressé, au début de chaque année, aux partis politiques, associations ou groupements concernés en leur rappelant leurs obligations et les délais à respecter. 4 Les dons anonymes ou sous pseudonymes sont interdits. Ils doivent être remboursés ou versés par le parti politique, l’association ou le groupement concerné à une association ou une fondation d’utilité publique poursuivant un but caritatif. Obligations en cas de prise de position pour les votations 5 Tout groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou communale soumet dans les 60 jours à l’autorité compétente les comptes relatifs à l’opération de vote concernée, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Si ses dépenses totales pour toutes les opérations électorales d’une même date sont inférieures à 10 000 F, il est dispensé de la vérification au sens des alinéas 9 et 10.(66) 6 A défaut, la prise en charge par l'Etat des frais du parti politique, association ou groupement, relatifs à la votation, au sens de l’article 30, n’est pas versée. 7 L’autorité compétente transmet un modèle de comptes qui est adressé aux groupements concernés en leur rappelant leurs obligations et les délais à respecter. Vérification et consultation publique 8 Les comptes et les listes de donateurs peuvent être consultés auprès de l’autorité compétente par toute personne domiciliée ou exerçant ses droits politiques dans le canton. 9 Ils sont vérifiés systématiquement par un organe de contrôle indépendant choisi par le parti, l’association ou le groupement parmi les fiduciaires reconnues par l’autorité compétente. L’organe de contrôle au sens de la présente loi peut également fonctionner comme organe de contrôle ordinaire des comptes du parti, de l’association ou du groupement. 10 Au terme de ses vérifications, l’organe de contrôle délivre une attestation de conformité à l’attention de l’autorité compétente.
+Obligations en cas de dépôt de listes de candidats 1 Tout parti politique, association ou groupement qui dépose des listes de candidats pour des élections cantonales ou communales – dans les communes dépassant 10 000 habitants – soumet chaque année à l’autorité compétente, le 30 juin au plus tard, ses comptes annuels, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Des dépenses totales de l'année écoulée inférieures à 15 000 francs entraînent une dispense de la vérification au sens des alinéas 9 et 10.(66) 2 A défaut, la prise en charge par l'Etat, au sens des articles 30 et 82, n’est pas versée ou doit être restituée. (66) 3 L’autorité compétente transmet un modèle de comptes qui est adressé, au début de chaque année, aux partis politiques, associations ou groupements concernés en leur rappelant leurs obligations et les délais à respecter. 4 Les dons anonymes ou sous pseudonymes sont interdits. Ils doivent être remboursés ou versés par le parti politique, l’association ou le groupement concerné à une association ou une fondation d’utilité publique poursuivant un but caritatif. Obligations en cas de prise de position pour les votations 5 Tout groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou communale soumet dans les 60 jours à l’autorité compétente les comptes relatifs à l’opération de vote concernée, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Si ses dépenses totales pour toutes les opérations électorales d’une même date sont inférieures à 10 000 francs, il est dispensé de la vérification au sens des alinéas 9 et 10.(66) 6 A défaut, la prise en charge par l'Etat des frais du parti politique, association ou groupement, relatifs à la votation, au sens de l’article 30, n’est pas versée. 7 L’autorité compétente transmet un modèle de comptes qui est adressé aux groupements concernés en leur rappelant leurs obligations et les délais à respecter. Vérification et consultation publique 8 Les comptes et les listes de donateurs peuvent être consultés auprès de l’autorité compétente par toute personne domiciliée ou exerçant ses droits politiques dans le canton. 9 Ils sont vérifiés systématiquement par un organe de contrôle indépendant choisi par le parti, l’association ou le groupement parmi les fiduciaires reconnues par l’autorité compétente. L’organe de contrôle au sens de la présente loi peut également fonctionner comme organe de contrôle ordinaire des comptes du parti, de l’association ou du groupement. 10 Au terme de ses vérifications, l’organe de contrôle délivre une attestation de conformité à l’attention de l’autorité compétente.
 
 ### Chapitre VI Affichage et propagande
 
@@ -288,7 +288,7 @@ Les jurés sont chargés du contrôle de l’identité des électeurs et de la s
 
 #### Art. 45 Police du local <a id="art-45"></a>
 
-1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité et de l’économie (61).
+1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité (75).
 
 #### [Art. 46, 47](9) <a id="art-46"></a> <a id="art-47"></a>
 
@@ -538,7 +538,7 @@ Votations(66) 1 Pour les votations fédérales et cantonales, les frais d’impr
 
 #### Art. 82(9) Participation aux frais électoraux <a id="art-82"></a>
 
-1 L’Etat participe pour un montant variant selon l’importance du scrutin, mais ne pouvant pas dépasser un maximum de 10 000 F par liste, aux frais électoraux des partis politiques, autres associations ou groupements prenant part à une élection, à l’exception de l’élection du Conseil national et des élections avec dépouillement par lecture électronique.(66) 2 Cette participation est versée si :
+1 L’Etat participe pour un montant variant selon l’importance du scrutin, mais ne pouvant pas dépasser un maximum de 10 000 francs par liste, aux frais électoraux des partis politiques, autres associations ou groupements prenant part à une élection, à l’exception de l’élection du Conseil national et des élections avec dépouillement par lecture électronique.(66) 2 Cette participation est versée si :
 
 - a) dans un scrutin proportionnel la liste obtient 5% au minimum des suffrages;
 - b) dans un scrutin majoritaire, un candidat de la liste obtient au moins 20% des bulletins valables. (64)
@@ -605,7 +605,7 @@ Objet du référendum en général 1 Sous réserve des articles 69 et 78 de la c
 1 Les formules destinées à recevoir les signatures doivent :
 
 - a) être établies sous forme de listes ou de cartes pouvant contenir un minimum de 5 signatures;
-- b) porter en tête, de manière précise et apparente, l’objet du référendum ou de l’initiative, ainsi que l’avis stipulant que celui qui appose une autre signature que la sienne ou plus d’une signature est passible d’une amende administrative pouvant s’élever à 100 F et que les signatures obtenues par un procédé réprimé par la loi doivent être annulées;
+- b) porter en tête, de manière précise et apparente, l’objet du référendum ou de l’initiative, ainsi que l’avis stipulant que celui qui appose une autre signature que la sienne ou plus d’une signature est passible d’une amende administrative pouvant s’élever à 100 francs et que les signatures obtenues par un procédé réprimé par la loi doivent être annulées;
 - c) permettre à chaque signataire d’inscrire : 1° son nom, 2° son prénom usuel, 3° sa date de naissance complète, 4° son canton d’origine, ou sa nationalité, 5° son adresse complète (rue, numéro, numéro postal et localité), 6° sa signature.(46)
 
 2 Les mentions stipulées à l’alinéa 1, lettre c, doivent être apposées personnellement et à la main par l’intéressé. (46) 3 L’alinéa 2 ne s’applique pas à la personne incapable de le faire par elle-même pour cause d’infirmité. (46)
@@ -985,7 +985,7 @@ Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du
 
 ##### Art. 184 Jurés électoraux <a id="art-184"></a>
 
-1 Les présidents, les vice-présidents et les jurés qui, sans justification, ne se présentent pas ou arrivent en retard et ceux qui, pendant le cours des opérations, s’éloignent sans autorisation de la présidence sont passibles d’une amende de 100 à 1 000 F.(66) Affichage 2 Les dispositions de l’alinéa 1 sont affichées dans les locaux de vote et reproduites dans les citations adressées aux intéressés.
+1 Les présidents, les vice-présidents et les jurés qui, sans justification, ne se présentent pas ou arrivent en retard et ceux qui, pendant le cours des opérations, s’éloignent sans autorisation de la présidence sont passibles d’une amende de 100 à 1 000 francs.(66) Affichage 2 Les dispositions de l’alinéa 1 sont affichées dans les locaux de vote et reproduites dans les citations adressées aux intéressés.
 
 ##### Art. 185(46) Contrevenant à l’article 31, alinéas 1 et 2 <a id="art-185"></a>
 
@@ -999,7 +999,7 @@ La complicité est punissable.(33)
 
 ##### Art. 187(46) Utilisation illicite des armoiries publiques – amende administrative <a id="art-187"></a>
 
-1 Tout contrevenant aux dispositions de l’article 31, alinéa 3, est passible d’une amende administrative d’au maximum 60 000 F. 2 En cas de récidive, l’amende est au minimum de 5 000 F. 3 De plus, si l’infraction émane d’un parti politique, association ou groupement, la participation de l’Etat aux frais électoraux n’est pas due. 4 Les décisions définitives infligeant une amende administrative en application de la présente loi sont assimilées à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+1 Tout contrevenant aux dispositions de l’article 31, alinéa 3, est passible d’une amende administrative d’au maximum 60 000 francs. 2 En cas de récidive, l’amende est au minimum de 5 000 francs. 3 De plus, si l’infraction émane d’un parti politique, association ou groupement, la participation de l’Etat aux frais électoraux n’est pas due. 4 Les décisions définitives infligeant une amende administrative en application de la présente loi sont assimilées à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
 #### Titre IV(46) Dispositions finales et transitoires
 
@@ -1186,3 +1186,5 @@ Modifications :
 73\. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 123/4, 127A, 193/7, 193/8; 25.11.2016 28.01.2017 n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140; a. :sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
 
 74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 89/4; 01.03.2018 28.04.2018 n.t. : 89/1
+
+75\. n.t. : rectification selon 7C/1, B 2 05 (45/3) 04.09.2018 04.09.2018
