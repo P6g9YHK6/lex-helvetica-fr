@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2018-05-19"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -34,7 +34,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 
 ### Art. 2 Consultation des dossiers <a id="art-2"></a>
 
-1 Les dossiers de police ne peuvent être remis en communication qu’aux policiers (30), qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département de la sécurité et de l’économie(26), au secrétaire général et aux secrétaires adjoints de ce département. (14) 2 Ils peuvent aussi être communiqués au Ministère public, au juge du Tribunal des mineurs ainsi qu’au président de la chambre pénale de recours de la Cour de justice dans le cas prévu à l’article 3C.(18) 3 Le département de la sécurité et de l’économie (26), sur préavis du commandant(30) de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
+1 Les dossiers de police ne peuvent être remis en communication qu’aux policiers (30), qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département de la sécurité(33), au secrétaire général et aux secrétaires adjoints de ce département. (14) 2 Ils peuvent aussi être communiqués au Ministère public, au juge du Tribunal des mineurs ainsi qu’au président de la chambre pénale de recours de la Cour de justice dans le cas prévu à l’article 3C.(18) 3 Le département de la sécurité(33), sur préavis du commandant(30) de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
 
 ### Art. 3 Formalités <a id="art-3"></a>
 
@@ -79,7 +79,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 
 ### Art. 6 Communication à d’autres autorités <a id="art-6"></a>
 
-1 Est réservé au commandant(30) de la police et au chef de la police judiciaire (30) le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires pénales d’un autre canton ou d’un Etat étranger. 2 Le conseiller d’Etat chargé du département de la sécurité et de l’économie (26) examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire. 3 La transmission à l’étranger de données personnelles en vue de prévenir des infractions n’est autorisée que si, au vu des circonstances réelles, la commission d’un crime ou d’un délit est très probable.(2) 4 Des renseignements ne peuvent être transmis à des Etats étrangers que s’ils respectent les prescriptions d’Interpol en matière de protection des données, notamment quant à l’inexactitude et à l’actualité des données obtenues et la faculté des personnes concernées de faire détruire ou corriger les données inexactes.(2)
+1 Est réservé au commandant(30) de la police et au chef de la police judiciaire (30) le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires pénales d’un autre canton ou d’un Etat étranger. 2 Le conseiller d’Etat chargé du département de la sécurité (33) examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire. 3 La transmission à l’étranger de données personnelles en vue de prévenir des infractions n’est autorisée que si, au vu des circonstances réelles, la commission d’un crime ou d’un délit est très probable.(2) 4 Des renseignements ne peuvent être transmis à des Etats étrangers que s’ils respectent les prescriptions d’Interpol en matière de protection des données, notamment quant à l’inexactitude et à l’actualité des données obtenues et la faculté des personnes concernées de faire détruire ou corriger les données inexactes.(2)
 
 ## Chapitre III Fiches de contravention
 
@@ -194,3 +194,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 | 30. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 3A/3, 3B/1, 3B/2, 3B/4, 3C/1, 5/1, 6/1, 15) | 15.04.2017 | 15.04.2017 |
 | 31. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 20.02.2018 | 20.02.2018 |
 | 32. n.t. : 4/1j | 01.03.2018 | 19.05.2018 |
+| 33. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 04.09.2018 | 04.09.2018 |
