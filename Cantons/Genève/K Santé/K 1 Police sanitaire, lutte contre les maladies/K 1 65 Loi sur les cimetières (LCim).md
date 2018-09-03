@@ -4,7 +4,7 @@ nr: "K 1 65"
 title: "Loi sur les cimetières"
 short: "LCim"
 link: "https://www.lexfind.ch/fe/de/tol/31386"
-version_date: "2018-02-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "1999-03-20"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 2 Surveillance(9) <a id="art-2"></a>
 
-Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité et de l’économie (10) (ci-après : département), pour tout ce qui concerne la police des inhumations.
+Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité (13) (ci-après : département), pour tout ce qui concerne la police des inhumations.
 
 ## Art. 3 Sépultures extraordinaires(9) <a id="art-3"></a>
 
@@ -83,9 +83,7 @@ Toute personne, et notamment les ministres des cultes, sont libres de faire, dan
 
 - a) les dispositions adoptées pour séparer les adultes des enfants et respecter les concessions accordées par l’autorité municipale;
 - b) les systèmes de sépulture, tels que caveaux, monuments ou tombeaux, (1) qui peuvent être autorisés par le Conseil d’Etat;
-- c) les systèmes de sépulture nécessitant une orientation ou un aménagement des fosses différent, qui peuvent être autorisés par le Conseil d’Etat, à l’initiative de la commune concernée, dans un ou plusieurs quartiers réservés aux concessions.(6)
-
-3 Les cimetières, y compris les quartiers visés à l’alinéa 2, lettre c, sont aménagés sans aucune délimitation particulière entre les différents quartiers qui doivent rester libres d’accès à tous les visiteurs et ne comporter aucune construction ou signe distinctif autre que les décorations usuellement admises par l’autorité municipale.(6) 4 Les concessions ne peuvent être octroyées pour une durée excédant 99 ans. Les concessions du cimetière de Plainpalais sont réservées. (9)
+- c) les systèmes de sépulture nécessitant une orientation ou un aménagement des fosses différent, qui peuvent être autorisés par le Conseil d’Etat, à l’initiative de la commune concernée, dans un ou plusieurs quartiers réservés aux concessions.(6) 3 Les cimetières, y compris les quartiers visés à l’alinéa 2, lettre c, sont aménagés sans aucune délimitation particulière entre les différents quartiers qui doivent rester libres d’accès à tous les visiteurs et ne comporter aucune construction ou signe distinctif autre que les décorations usuellement admises par l’autorité municipale.(6) 4 Les concessions ne peuvent être octroyées pour une durée excédant 99 ans. Les concessions du cimetière de Plainpalais sont réservées. (9)
 
 ## Art. 8A(9) Exhumations <a id="art-8a"></a>
 
@@ -121,7 +119,7 @@ Les communes sont tenues d’avoir pour leurs cimetières un règlement établi 
 - b) aux règlements édictés en vertu de la présente loi;
 - c) aux ordres et autorisations donnés par la commune dans les limites de la présente loi et de ses règlements d'application.
 
-2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction. Le montant maximal de l'amende est de 60 000 F.
+2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction. Le montant maximal de l'amende est de 60 000 francs.
 
 ## Art. 10 Clause abrogatoire(9) <a id="art-10"></a>
 
@@ -164,3 +162,4 @@ Création du rs/GE
 |---|---|---|
 | 11. n. : 12; n.t. : 9A | 04.11.2016 | 01.02.2017 |
 | 12. a. : 6/2 | 03.11.2017 | 01.02.2018 |
+| 13. n.t. : rectification selon 7C/1, B 2 05 (2) | 04.09.2018 | 04.09.2018 |

@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2018-01-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -28,18 +28,18 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 | Ville de Genève | Collex-Bossy | Onex |
 |---|---|---|
-| Aire-la-Ville | Collonge-Bellerive Perly-Certoux |
+| Aire-la-Ville | Collonge-Bellerive | Perly-Certoux |
 | Anières | Cologny | Plan-les-Ouates |
 | Avully | Confignon | Pregny-Chambésy |
 | Avusy | Corsier | Presinge |
 | Bardonnex | Dardagny | Puplinge |
 | Bellevue | Genthod | Russin |
-| Bernex | Grand-Saconnex Satigny |
+| Bernex | Grand-Saconnex | Satigny |
 | Carouge | Gy | Soral |
 | Cartigny | Hermance | Thônex |
 | Céligny | Jussy | Troinex |
 | Chancy | Laconnex | Vandœuvres |
-| Chêne-Bougeries Lancy | Vernier |
+| Chêne-Bougeries | Lancy | Vernier |
 | Chêne-Bourg | Meinier | Versoix |
 | Choulex | Meyrin | Veyrier |
 
@@ -407,7 +407,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 
 #### Art. 49 Compétences de police <a id="art-49"></a>
 
-Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité et de l’économie(43).
+Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité(53).
 
 #### Art. 50 Représentation <a id="art-50"></a>
 
@@ -642,7 +642,7 @@ Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 - f) les projets de construction, de transformation ou de démolition d’immeubles communaux et de travaux publics;
 - g) l’ouverture, la suppression ainsi que les changements d’assiettes de voies publiques communales;
 - h) la garantie financière accordée à des entreprises privées;
-- i) les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède : 1° 50 000 F dans les communes jusqu’à 3 000 habitants, 2° 300 000 F dans les communes de plus de 3 000 habitants, 3° 1 000 000 F en Ville de Genève;
+- i) les crédits supplémentaires et les crédits d’engagement et complémentaires dont le montant excède : 1° 50 000 francs dans les communes jusqu’à 3 000 habitants, 2° 300 000 francs dans les communes de plus de 3 000 habitants, 3° 1 000 000 de francs en Ville de Genève;
 - j) la création de fonds;
 - k) les baux d’une durée qui excède 12 ans;
 - l) les donations ou legs faits à la commune avec ou sans destination, mais avec charge ou condition.
@@ -702,7 +702,7 @@ Si les autorités d’une commune ne peuvent pas être régulièrement constitu�
 1 Le Conseil d’Etat est compétent pour prendre les sanctions disciplinaires suivantes :
 
 - a) le blâme;
-- b) l’amende, proportionnée au traitement, jusqu’à 10 000 F;
+- b) l’amende, proportionnée au traitement, jusqu’à 10 000 francs;
 - c) la suspension des fonctions de 1 à 6 mois assortie de la suppression du traitement;
 - d) la révocation dans les cas prévus à l’article 99. (49)
 
@@ -789,11 +789,11 @@ Le budget et les comptes sont régis par les principes suivants :
 
 #### Art. 109(49) Informations des départements <a id="art-109"></a>
 
-Le département des finances, de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au bouclement des comptes.
+Le département des finances et des ressources humaines(53), de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au bouclement des comptes.
 
-#### Art. 110(49) Comptes tenus par le département des finances <a id="art-110"></a>
+#### Art. 110(49) Comptes tenus par le département des finances et des ressources humaines (53) <a id="art-110"></a>
 
-1 Le département des finances tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève. 2 En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
+1 Le département des finances et des ressources humaines(53) tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève. 2 En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
 
 #### Art. 111(49) Transmission au département <a id="art-111"></a>
 
@@ -823,7 +823,7 @@ Le département des finances, de même que les autres départements concernés, 
 
 #### Art. 117(49) Informations aux communes <a id="art-117"></a>
 
-1 Le département des finances transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux. 2 Le département et le département des finances coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
+1 Le département des finances et des ressources humaines(53) transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux. 2 Le département et le département des finances et des ressources humaines (53) coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
 
 #### Art. 118(49) Evaluation des recettes fiscales <a id="art-118"></a>
 
@@ -1028,3 +1028,5 @@ n.t. : titre IV
 51\. n. : 30/1aa, 91/1i 23.09.2016 19.11.2016
 
 52\. n. : 30/4, 30/5, 33/3, 110/3 17.03.2017 13.05.2017
+
+53\. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2) 04.09.2018 04.09.2018
