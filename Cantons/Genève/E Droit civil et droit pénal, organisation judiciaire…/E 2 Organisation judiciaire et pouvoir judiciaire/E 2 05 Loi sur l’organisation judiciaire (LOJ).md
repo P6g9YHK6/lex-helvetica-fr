@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2018-01-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -235,7 +235,7 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 ###### Art. 19(27) Procédure devant le conseil <a id="art-19"></a>
 
-1 La loi sur la procédure administrative, du 12 septembre 1985, s’applique. 2 Le président peut classer les dénonciations qui lui apparaissent manifestement mal fondées et en informe alors les membres du conseil. Ce dernier doit se réunir si le dénonciateur persiste. Si le conseil estime que la dénonciation est téméraire, il peut prononcer un avertissement et, en cas de récidive, infliger au dénonciateur une amende de 1 000 F au plus. 3 Le conseil peut déléguer l’instruction d’un dossier à un ou plusieurs de ses membres. 4 Le conseil ne peut prononcer une sanction disciplinaire sans avoir auparavant entendu le magistrat mis en cause, ainsi que le plaignant, lesquels peuvent se faire assister d’un avocat. 5 Les décisions sont communiquées au dénonciateur, pour information.
+1 La loi sur la procédure administrative, du 12 septembre 1985, s’applique. 2 Le président peut classer les dénonciations qui lui apparaissent manifestement mal fondées et en informe alors les membres du conseil. Ce dernier doit se réunir si le dénonciateur persiste. Si le conseil estime que la dénonciation est téméraire, il peut prononcer un avertissement et, en cas de récidive, infliger au dénonciateur une amende de 1 000 francs au plus. 3 Le conseil peut déléguer l’instruction d’un dossier à un ou plusieurs de ses membres. 4 Le conseil ne peut prononcer une sanction disciplinaire sans avoir auparavant entendu le magistrat mis en cause, ainsi que le plaignant, lesquels peuvent se faire assister d’un avocat. 5 Les décisions sont communiquées au dénonciateur, pour information.
 
 ###### Art. 20 Sanctions disciplinaires <a id="art-20"></a>
 
@@ -243,7 +243,7 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 - a) l’avertissement;
 - b) le blâme;
-- c) l’amende jusqu’à 40 000 F;
+- c) l’amende jusqu’à 40 000 francs;
 - d) la destitution. 2 Ces sanctions peuvent être combinées.
 
 3 La poursuite et la sanction disciplinaires se prescrivent par 7 ans. 4 Le conseil prononce les sanctions précitées et pourvoit à leur exécution.
@@ -493,7 +493,7 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 #### Art. 56 Procédure <a id="art-56"></a>
 
-1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité et de l’économie (19). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité (31). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
 #### Titre VA(20) Contrôle interne et surveillance
 
@@ -610,7 +610,7 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 
-- a) d’un représentant du département de la sécurité et de l’économie (19), désigné par le Conseil d’Etat;
+- a) d’un représentant du département de la sécurité (31), désigné par le Conseil d’Etat;
 - b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 - c) de 4 médiateurs, désignés par le Conseil d’Etat.
 
@@ -640,8 +640,8 @@ Avant d’entrer en fonction, les médiateurs font devant le Conseil d’Etat le
 
 - a) un avertissement;
 - b) un blâme;
-- c) une amende jusqu’à 10 000 F;
-- d) une radiation provisoire pour un an ou plus;
+- c) une amende jusqu’à 10 000 francs;
+- d) une radiation provisoire pour 1 an ou plus;
 - e) une radiation définitive.
 
 3 Ces sanctions peuvent être combinées. 4 La poursuite et la sanction disciplinaires se prescrivent par 7 ans.
@@ -1203,7 +1203,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 - l) les juges titulaires, les juges assesseurs et les juges suppléants du Tribunal cantonal des assurances sociales sont transférés de plein droit à la chambre des assurances sociales de la Cour de justice;
 - m) les juges titulaires et les juges suppléants de la Cour d’appel de la magistrature sont transférés de plein droit à la Cour d’appel du pouvoir judiciaire.
 
-3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la présente loi. Toutefois, les juges d’instruction dont la fonction immédiatement précédente était celle de magistrat du Ministère public retrouvent le rang qui était le leur dans cette dernière juridiction. De même, les magistrats de la Cour de justice dont la fonction immédiatement précédente était celle de juge au Tribunal administratif, au Tribunal cantonal des assurances sociales ou à la commission de surveillance des offices des poursuites et faillites conservent le rang qui était le leur au sein de ces dernières juridictions.(11) 4 A l'entrée en vigueur de la présente loi, les présidents et vice-présidents des tribunaux sont maintenus de plein droit dans leurs précédentes fonctions. Par exception, le président et les vice-présidents de la Cour de justice sont ceux qui ont été désignés conformément à l'article 162, alinéas 19 à 24, de la loi sur l'organisation judiciaire, du 22 novembre 1941.(5) 5 Les alinéas 1 à 4 ne s’appliquent pas aux magistrats démissionnaires avec effet la veille de l’entrée en vigueur de la présente loi. 6 Les postes à pourvoir le sont par le Grand Conseil. Il n’y a pas d’élection par le Conseil général. (a) 7 Les juges d’instruction transférés de plein droit au Ministère public prêtent devant le Grand Conseil le serment visé à l’article 11. 8 Les magistrats déjà en fonction au moment de l’entrée en vigueur de la présente loi et ne remplissant pas la condition à l’article 5, alinéa 1, lettre c, n’y sont pas soumis. Modification du 29 juin 2012 9 A l’entrée en vigueur de la loi modifiant la loi sur l’organisation judiciaire, du 29 juin 2012, les juges titulaires et les juges suppléants du Tribunal tutélaire sont transférés de plein droit au Tribunal de protection de l’adulte et de l’enfant.(12) Modification du 25 novembre 2016 10 Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs découlant de la loi 11958 du 25 novembre 2016 ne sont pas applicables aux conciliateurs et aux conciliateurs-assesseurs du Tribunal des prud’hommes en activité lors de son entrée en vigueur.(28)
+3 Les magistrats visés aux alinéas 1 et 2 conservent le rang qui était le leur la veille de l’entrée en vigueur de la présente loi. Toutefois, les juges d’instruction dont la fonction immédiatement précédente était celle de magistrat du Ministère public retrouvent le rang qui était le leur dans cette dernière juridiction. De même, les magistrats de la Cour de justice dont la fonction immédiatement précédente était celle de juge au Tribunal administratif, au Tribunal cantonal des assurances sociales ou à la commission de surveillance des offices des poursuites et des faillites conservent le rang qui était le leur au sein de ces dernières juridictions.(11) 4 A l'entrée en vigueur de la présente loi, les présidents et vice-présidents des tribunaux sont maintenus de plein droit dans leurs précédentes fonctions. Par exception, le président et les vice-présidents de la Cour de justice sont ceux qui ont été désignés conformément à l'article 162, alinéas 19 à 24, de la loi sur l'organisation judiciaire, du 22 novembre 1941.(5) 5 Les alinéas 1 à 4 ne s’appliquent pas aux magistrats démissionnaires avec effet la veille de l’entrée en vigueur de la présente loi. 6 Les postes à pourvoir le sont par le Grand Conseil. Il n’y a pas d’élection par le Conseil général. (a) 7 Les juges d’instruction transférés de plein droit au Ministère public prêtent devant le Grand Conseil le serment visé à l’article 11. 8 Les magistrats déjà en fonction au moment de l’entrée en vigueur de la présente loi et ne remplissant pas la condition à l’article 5, alinéa 1, lettre c, n’y sont pas soumis. Modification du 29 juin 2012 9 A l’entrée en vigueur de la loi modifiant la loi sur l’organisation judiciaire, du 29 juin 2012, les juges titulaires et les juges suppléants du Tribunal tutélaire sont transférés de plein droit au Tribunal de protection de l’adulte et de l’enfant.(12) Modification du 25 novembre 2016 10 Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs découlant de la loi 11958 du 25 novembre 2016 ne sont pas applicables aux conciliateurs et aux conciliateurs-assesseurs du Tribunal des prud’hommes en activité lors de son entrée en vigueur.(28)
 
 ### Art. 145 Autres dispositions transitoires <a id="art-145"></a>
 
@@ -1286,3 +1286,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 29\. n.t. : rectification selon 7C/1, B 2 05 (55/2) 17.05.2017 17.05.2017
 
 30\. n.t. : 91/1 02.06.2017 01.09.2017
+
+31\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 04.09.2018 04.09.2018

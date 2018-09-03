@@ -4,7 +4,7 @@ nr: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 short: "LEPM"
 link: "https://www.lexfind.ch/fe/de/tol/31598"
-version_date: "2018-07-28"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2006-02-14"
 source_format: "pdf"
@@ -122,7 +122,7 @@ Les établissements appliquent les dispositions de la loi sur la santé, du 7 av
 
 #### Art. 11B(22) Répartition des honoraires <a id="art-11b"></a>
 
-1 Les bénéficiaires de la pratique privée participent aux charges d’exploitation des établissements à raison d’un montant s’élevant à 40% au plus des honoraires encaissés. (41) 2 Du solde des honoraires encaissés, les établissements peuvent prélever un montant supplémentaire, affecté au soutien et au développement de leurs activités médicales et de recherche, ainsi qu’à la rétribution d’activités cliniques particulières. Ils peuvent constituer à cette fin des fonds gérés de façon décentralisée dans leurs départements ou leurs services.(41) 3 L’affectation d’une partie des recettes de la pratique privée aux activités visées à l’alinéa 2 s’effectue pour chaque période annuelle selon un taux progressif calculé par tranche d’honoraires encaissés. Ce taux, qui s’élève au départ à 10%, peut atteindre, par tranche de 100 000 F, 80% au maximum pour la tranche d’honoraires supérieure à 700 000 F.
+1 Les bénéficiaires de la pratique privée participent aux charges d’exploitation des établissements à raison d’un montant s’élevant à 40% au plus des honoraires encaissés. (41) 2 Du solde des honoraires encaissés, les établissements peuvent prélever un montant supplémentaire, affecté au soutien et au développement de leurs activités médicales et de recherche, ainsi qu’à la rétribution d’activités cliniques particulières. Ils peuvent constituer à cette fin des fonds gérés de façon décentralisée dans leurs départements ou leurs services.(41) 3 L’affectation d’une partie des recettes de la pratique privée aux activités visées à l’alinéa 2 s’effectue pour chaque période annuelle selon un taux progressif calculé par tranche d’honoraires encaissés. Ce taux, qui s’élève au départ à 10%, peut atteindre, par tranche de 100 000 francs, 80% au maximum pour la tranche d’honoraires supérieure à 700 000 francs.
 
 #### Chapitre IV(8) Patrimoine et ressources des établissements
 
@@ -135,7 +135,7 @@ Les établissements appliquent les dispositions de la loi sur la santé, du 7 av
 2 Les ressources des établissements se composent :
 
 - a) du produit de la facturation des frais relatifs aux services dispensés;
-- b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la culture et du sport (34);
+- b) des sommes versées pour l’enseignement et la recherche par le département de l’instruction publique, de la formation et de la jeunesse (44);
 - c) des sommes versées pour la mise en œuvre de programmes de santé publique par le département chargé de la santé; (42)
 - d) des revenus du patrimoine;(42)
 - e) d’une indemnité de fonctionnement déterminée par les contrats de prestations et octroyée par le Grand Conseil dans le cadre du vote du budget annuel; (43)
@@ -349,3 +349,5 @@ Modifications :
 42\. n. : (d. : 12/2c-d >> 12/2d-e) 12/2c; 22.09.2017 01.05.2018 n.t. : 5/2, 6, 7, 19/1; a. : 5/2, 5/3, 5/5 ( d. : 5/4 >> 5/2), 7A, 8, 20/1a ( d. : 20/1b-g >> 20/1a-e), 20/2, 20/3, 20/4, 20/5, 20/6, 20/7
 
 43\. n. : 12/2f; 23.03.2018 28.07.2018 n.t. : 2A/2, 12/2e; a. : 2A/3 (d. : 2A/4 >> 2A/3)
+
+44\. n.t. : rectification selon 7C/1, B 2 05 (12/2b) 04.09.2018 04.09.2018

@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2017-05-15"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l'arrêté fédéral
 
 ### Art. 1 But et champ d'application <a id="art-1"></a>
 
-1 La présente loi définit le rôle et les compétences respectives du département de la sécurité et de l’économie (ci-après : département) et de l’inspection paritaire des entreprises (ciaprès : l’inspection paritaire) dans les domaines suivants :
+1 La présente loi définit le rôle et les compétences respectives du département de l'emploi et de la santé (18) (ci-après : département) et de l’inspection paritaire des entreprises (ciaprès : l’inspection paritaire) dans les domaines suivants :
 
 - a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 - b) les relations du travail et le maintien de la paix sociale;
@@ -180,7 +180,7 @@ L’office est l’autorité compétente pour l’exécution de la loi fédéral
 
 - a) d'une personne représentant l'office;
 - b) d'une personne représentant l'office cantonal de la statistique;
-- c) d'une personne représentant l'institut de recherche appliquée en économie et gestion(17).
+- c) d'une personne représentant l’institut de recherche appliquée en économie et gestion(17).
 
 2 Les membres de l'observatoire peuvent être assistés ou remplacés par des collaborateurs ou collaboratrices. 3 Au besoin, l'observatoire peut également avoir recours à des experts externes. 4 L’inspection paritaire collabore avec l’observatoire dans la détection de l’existence, dans une branche économique ou une profession, d’une sous‑enchère salariale abusive et répétée.(16) 5 L'observatoire a pour mission, en particulier :
 
@@ -199,7 +199,7 @@ L’office est l’autorité compétente pour l’exécution de la loi fédéral
 1 Les compétences se répartissent de la manière suivante au sein de l'observatoire :
 
 - a) l'office cantonal de la statistique recueille et exploite les données statistiques utiles;
-- b) l'institut de recherche appliquée en économie et gestion(17) effectue des analyses ponctuelles sur la base des données statistiques recueillies;
+- b) l’institut de recherche appliquée en économie et gestion(17) effectue des analyses ponctuelles sur la base des données statistiques recueillies;
 - c) l'office procède aux investigations directes auprès des entreprises.
 
 2 L'observatoire bénéficie de l'assistance du conseil de la statistique cantonale, avec lequel il coordonne ses activités.
@@ -396,14 +396,14 @@ Recours à des tiers 1 En cas de nécessité, l'office peut mandater des tiers, 
 1 Lorsqu'une entreprise visée par l'article 25 ne respecte pas les conditions minimales de travail et de prestations sociales en usage, l'office peut prononcer :
 
 - a) une décision de refus de délivrance de l'attestation visée à l’article 25 pour une durée de 3 mois à 5 ans. La décision est immédiatement exécutoire;
-- b) une amende administrative de 60 000 F au plus;
+- b) une amende administrative de 60 000 francs au plus;
 - c) l’exclusion de tous marchés publics pour une période de 5 ans au plus.
 
 2 Les mesures et sanctions visées à l’alinéa 1 sont infligées en tenant compte de la gravité et de la fréquence de l’infraction ainsi que des circonstances dans lesquelles elle a été commise. Elles peuvent être cumulées. 3 L'office établit et met à jour une liste des entreprises faisant l’objet d’une décision exécutoire. Cette liste est accessible au public.
 
 #### Art. 46(2) Amendes d’ordre(12) <a id="art-46"></a>
 
-1 Les contraventions aux dispositions d’ordre de la présente loi sont sanctionnées par une amende administrative de 100 F à 5 000 F. (12) 2 L'office prononce l'amende.
+1 Les contraventions aux dispositions d’ordre de la présente loi sont sanctionnées par une amende administrative de 100 francs à 5 000 francs. (12) 2 L'office prononce l'amende.
 
 #### Art. 47 Recours <a id="art-47"></a>
 
@@ -459,9 +459,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 01.06.2004
 
-(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999
-
-(b) Modification à la loi sur le service de l’emploi et la location de services, du 18 septembre 1992
+(a) Modification à la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999 (b) Modification à la loi sur le service de l’emploi et la location de services, du 18 septembre 1992
 
 Modifications :
 
@@ -498,3 +496,5 @@ Modifications :
 16\. n. : 2/4, 2/5, 2A, 2B, 2C, ( d. : 4/4 >> 4/5) 4/4, 4/6, ( d. : 18/3-4 >> 18/4-5) 18/3, 13.11.2015 01.05.2016 (d. : 19/4 >> 19/5) 19/4, 27/2, 27/3, 39B/2, 39F/2, ( d. : 44/4-5 >> 44/5-6) 44/4; n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2, 26/1, 34A/1, 35/1, 35/2, 36/3, 38/1, 44/5, 44/6
 
 17\. n.t. : rectification selon 7C/1, B 2 05 (19/1c, 21/1b) 15.05.2017 15.05.2017
+
+18\. n.t. : rectification selon 7C/1, B 2 05 (1/1) 04.09.2018 04.09.2018

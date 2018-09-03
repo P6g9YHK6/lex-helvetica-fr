@@ -4,7 +4,7 @@ nr: "C 3 09"
 title: "Loi relative au Fonds cantonal d'art contemporain"
 short: "LFCAC"
 link: "https://www.lexfind.ch/fe/de/tol/31858"
-version_date: "2017-01-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2010-07-06"
 source_format: "pdf"
@@ -22,7 +22,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 1 Buts <a id="art-1"></a>
 
-Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds propre affecté de l'Etat, rattaché au service de la culture (2) du département de l’instruction publique, de la culture et du sport (ci-après : département), et qui a pour buts :
+Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds propre affecté de l'Etat, rattaché au service de la culture (2) du département de la cohésion sociale(3) (ciaprès : département), et qui a pour buts :
 
 - a) de promouvoir et soutenir la création actuelle dans les domaines de l’art contemporain et du design dans le canton de Genève et sa région;
 - b) de contribuer à la qualité artistique des édifices et espaces publics ainsi qu'à la mise en valeur des sites et paysages;
@@ -31,7 +31,7 @@ Le Fonds cantonal d'art contemporain (ci-après : Fonds) constitue un fonds prop
 
 ## Art. 2 Financement <a id="art-2"></a>
 
-1 Le montant de l'attribution budgétaire annuelle pour les activités décrites à l'article 3 est inscrit au budget de la politique publique concernée. Le montant de l'attribution est dans la règle de 1 500 000 F; il n'est accordé qu'à la condition et dans la mesure de l'autorisation de dépense octroyée par le Grand Conseil au Conseil d'Etat dans le cadre du vote du budget annuel.(1) 2 Le service de la culture (2) gère les crédits alloués au Fonds pour les activités décrites à l'article 3 conformément aux dispositions de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.(1) 3 La répartition de l'attribution budgétaire entre les différentes rubriques relève de la compétence du service de la culture (2).
+1 Le montant de l'attribution budgétaire annuelle pour les activités décrites à l'article 3 est inscrit au budget de la politique publique concernée. Le montant de l'attribution est dans la règle de 1 500 000 francs; il n'est accordé qu'à la condition et dans la mesure de l'autorisation de dépense octroyée par le Grand Conseil au Conseil d'Etat dans le cadre du vote du budget annuel.(1) 2 Le service de la culture (2) gère les crédits alloués au Fonds pour les activités décrites à l'article 3 conformément aux dispositions de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013.(1) 3 La répartition de l'attribution budgétaire entre les différentes rubriques relève de la compétence du service de la culture (2).
 
 ## Art. 3 Utilisation des crédits alloués <a id="art-3"></a>
 
@@ -95,3 +95,4 @@ Modifications :
 | 1. n.t. : 2/1, 2/2 | 04.10.2013 | 01.01.2014 |
 |---|---|---|
 | 2. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1, 2/2, 2/3, 3/1, 4/3, 6, 7/1, 7/2 phr. 1, 8/1, 8/2) | 01.01.2017 | 01.01.2017 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (1 phr. 1) | 04.09.2018 | 04.09.2018 |

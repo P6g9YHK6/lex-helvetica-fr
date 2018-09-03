@@ -4,7 +4,7 @@ nr: "J 6 29"
 title: "Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 short: "LSAPE"
 link: "https://www.lexfind.ch/fe/de/tol/31676"
-version_date: "2015-12-19"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2004-01-10"
 source_format: "pdf"
@@ -50,7 +50,7 @@ La présente loi a pour but de :
 
 ## Art. 7 Autorisation d'ouverture et surveillance des structures d'accueil <a id="art-7"></a>
 
-1 Le département de l'instruction publique, de la culture et du sport (ci-après : département) autorise et surveille les structures d'accueil et les structures de coordination d'accueil familial de jour sur tout le territoire cantonal en application des dispositions fédérales et cantonales relatives aux mineurs placés hors du foyer familial.(6) 2 Le département peut déléguer l'instruction des requêtes d'ouverture d'une nouvelle institution aux communes. La délivrance de l'autorisation reste du ressort du département. 3 Le règlement détermine la procédure. 4 La délivrance et le maintien de l'autorisation d'ouvrir une structure d'accueil sont subordonnés au respect des normes réglementaires relatives :
+1 Le département de l'instruction publique, de la formation et de la jeunesse (8) (ci-après : département) autorise et surveille les structures d'accueil et les structures de coordination d'accueil familial de jour sur tout le territoire cantonal en application des dispositions fédérales et cantonales relatives aux mineurs placés hors du foyer familial.(6) 2 Le département peut déléguer l'instruction des requêtes d'ouverture d'une nouvelle institution aux communes. La délivrance de l'autorisation reste du ressort du département. 3 Le règlement détermine la procédure. 4 La délivrance et le maintien de l'autorisation d'ouvrir une structure d'accueil sont subordonnés au respect des normes réglementaires relatives :
 
 - a) à la sécurité des bâtiments et des installations destinées à recevoir des jeunes enfants;
 - b) aux normes d'encadrement des enfants;
@@ -129,3 +129,4 @@ n.t. : intitulé de la loi, 1/a, 2/2, 3/1, 4, 7/1, 9, 10, 12/3, 12/4
 
 | 7. n.t. : 18 | 15.10.2015 | 19.12.2015 |
 |---|---|---|
+| 8. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 04.09.2018 | 04.09.2018 |

@@ -4,7 +4,7 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2013-01-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -392,7 +392,7 @@ L'exemption prévue à l'article 42, alinéas 1 et 3, est applicable aux actes �
 
 ### Art. 54 Ventes volontaires aux enchères publiques de biens mobiliers <a id="art-54"></a>
 
-1 Les ventes volontaires aux enchères publiques de biens mobiliers sont soumises au droit de 5%. 2 Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du département des finances(27), 10 jours au moins avant le début de la vente. 3 Ces droits sont perçus sur le produit brut des ventes. 4 Le conseiller d’Etat chargé du département des finances (27) a la faculté d’exonérer les intéressés de tout ou partie des droits indiqués ci-dessus. 5 Le quart des droits est attribué à la commune où les ventes ont eu lieu; la répartition est faite à la fin de chaque année. (29) 6 Sont exemptes des droits les ventes volontaires aux enchères publiques des produits des biens-fonds communaux et des récoltes sur pied, ainsi que celles que fait un particulier de son bétail ou de son matériel de ferme, à la condition qu’il en soit le réel propriétaire et que la vente ait lieu dans les locaux de ferme dont il est propriétaire ou fermier.
+1 Les ventes volontaires aux enchères publiques de biens mobiliers sont soumises au droit de 5%. 2 Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du département des finances et des ressources humaines(61), 10 jours au moins avant le début de la vente. 3 Ces droits sont perçus sur le produit brut des ventes. 4 Le conseiller d’Etat chargé du département des finances et des ressources humaines (61) a la faculté d’exonérer les intéressés de tout ou partie des droits indiqués ci-dessus. 5 Le quart des droits est attribué à la commune où les ventes ont eu lieu; la répartition est faite à la fin de chaque année. (29) 6 Sont exemptes des droits les ventes volontaires aux enchères publiques des produits des biens-fonds communaux et des récoltes sur pied, ainsi que celles que fait un particulier de son bétail ou de son matériel de ferme, à la condition qu’il en soit le réel propriétaire et que la vente ait lieu dans les locaux de ferme dont il est propriétaire ou fermier.
 
 ### Art. 55(60) Ventes aux enchères ordonnées par autorité de justice <a id="art-55"></a>
 
@@ -994,7 +994,7 @@ tout renseignement utile à leurs services, à condition qu’une disposition l�
 
 ### Art. 151 Attributions de l’administration de l’enregistrement et du timbre <a id="art-151"></a>
 
-Toutes les décisions et opérations incombant à l’administration de l’enregistrement et du timbre en vertu de la présente loi sont prises et exécutées sous la signature de son directeur ou du remplaçant de celui-ci et sous l’autorité du conseiller d’Etat chargé du département des finances(27).
+Toutes les décisions et opérations incombant à l’administration de l’enregistrement et du timbre en vertu de la présente loi sont prises et exécutées sous la signature de son directeur ou du remplaçant de celui-ci et sous l’autorité du conseiller d’Etat chargé du département des finances et des ressources humaines(61).
 
 ### Art. 152 Dispositions relatives au préposé à l’enregistrement <a id="art-152"></a>
 
@@ -1098,7 +1098,7 @@ En général 1 Les droits afférents à tous actes et opérations comportant tra
 
 ### Art. 169 Recouvrement <a id="art-169"></a>
 
-1 Si les droits, intérêts, amendes, pénalités, frais et débours ne sont pas payés à l’expiration du délai imparti dans la sommation, l’administration de l’enregistrement et du timbre procède à leur recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. 2 Les poursuites en matière de droits d’enregistrement sont faites à la requête du conseiller d’Etat chargé du département des finances (27), au nom de l’Etat.
+1 Si les droits, intérêts, amendes, pénalités, frais et débours ne sont pas payés à l’expiration du délai imparti dans la sommation, l’administration de l’enregistrement et du timbre procède à leur recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. 2 Les poursuites en matière de droits d’enregistrement sont faites à la requête du conseiller d’Etat chargé du département des finances et des ressources humaines (61), au nom de l’Etat.
 
 ### Art. 170 Taxation d’office <a id="art-170"></a>
 
@@ -1161,17 +1161,17 @@ En général 1 Les droits afférents à tous actes et opérations comportant tra
 
 ### Art. 177 Poursuite pénale <a id="art-177"></a>
 
-1 Celui qui, au sens des dispositions de l'article 175, frustre l'Etat des droits d'enregistrement peut en outre être puni de l'amende. (47) 2 (47) 3 (47) 4 (47) 5 La complicité est punissable.(47) 6 Ces dispositions s’appliquent également aux représentants des parties à l’acte ou à l’opération. 7 (47) 8 Le département des finances dénonce les faits au Ministère public, qui décide de la poursuite pénale. (54) 9 Lorsque la décision relative aux faits reprochés peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais de recours sont expirés.(52) 10 La prescription de l’action pénale ne court pas pendant la procédure de recours.
+1 Celui qui, au sens des dispositions de l'article 175, frustre l'Etat des droits d'enregistrement peut en outre être puni de l'amende. (47) 2 (47) 3 (47) 4 (47) 5 La complicité est punissable.(47) 6 Ces dispositions s’appliquent également aux représentants des parties à l’acte ou à l’opération. 7 (47) 8 Le département des finances et des ressources humaines(61) dénonce les faits au Ministère public, qui décide de la poursuite pénale. (54) 9 Lorsque la décision relative aux faits reprochés peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais de recours sont expirés.(52) 10 La prescription de l’action pénale ne court pas pendant la procédure de recours.
 
 ## Titre XXIV Réclamation et recours
 
 ### Art. 178 Réclamation <a id="art-178"></a>
 
-1 Tout débiteur de droits d’enregistrement peut réclamer contre la taxation de l’administration de l’enregistrement et du timbre. Délai 2 Le délai de réclamation est de 30 jours à compter de l’enregistrement de l’acte ou de l’opération, ou de la notification du bordereau dans les cas prévus à l’article 165. Procédure 3 La réclamation motivée est adressée au département des finances, (27) par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu. Paiement partiel 4 Le montant non contesté des droits doit être versé à la caisse de l’Etat, au plus tard dans le délai légal de paiement des droits. 5 (23) Notification de la décision 6 La décision motivée du département des finances (27) est notifiée au débiteur par lettre recommandée. 7 Cette décision mentionne qu'elle peut être l'objet d'un recours dans les 30 jours et en application des dispositions des articles 179 et 180, sans préjudice des possibilités de recours prévues par le droit fédéral.(52)
+1 Tout débiteur de droits d’enregistrement peut réclamer contre la taxation de l’administration de l’enregistrement et du timbre. Délai 2 Le délai de réclamation est de 30 jours à compter de l’enregistrement de l’acte ou de l’opération, ou de la notification du bordereau dans les cas prévus à l’article 165. Procédure 3 La réclamation motivée est adressée au département des finances et des ressources humaines (61), par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu. Paiement partiel 4 Le montant non contesté des droits doit être versé à la caisse de l’Etat, au plus tard dans le délai légal de paiement des droits. 5 (23) Notification de la décision 6 La décision motivée du département des finances et des ressources humaines (61) est notifiée au débiteur par lettre recommandée. 7 Cette décision mentionne qu'elle peut être l'objet d'un recours dans les 30 jours et en application des dispositions des articles 179 et 180, sans préjudice des possibilités de recours prévues par le droit fédéral.(52)
 
 ### Art. 179 Recours ordinaire au Tribunal administratif de première instance (56) <a id="art-179"></a>
 
-1 Le débiteur, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des finances au Tribunal administratif de première instance (56), dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.(52) Procédure 2 Le recours est adressé au Tribunal administratif de première instance (56).(52) Paiement partiel 3 Le montant non contesté des droits d'enregistrement doit être versé à la caisse de l'Etat, au plus tard dans le délai légal de paiement des droits; à l'expiration de ce délai, le Tribunal administratif de première instance(56) peut ordonner le recouvrement de cette somme conformément aux articles 168 et 169. (52) 4 (23) Notification de la décision 5 La décision du Tribunal administratif de première instance (56) est notifiée aux deux parties, en copie certifiée conforme, par lettre recommandée, avec accusé de réception. (52)
+1 Le débiteur, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des finances et des ressources humaines (61) au Tribunal administratif de première instance(56), dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001. (52) Procédure 2 Le recours est adressé au Tribunal administratif de première instance (56).(52) Paiement partiel 3 Le montant non contesté des droits d'enregistrement doit être versé à la caisse de l'Etat, au plus tard dans le délai légal de paiement des droits; à l'expiration de ce délai, le Tribunal administratif de première instance(56) peut ordonner le recouvrement de cette somme conformément aux articles 168 et 169. (52) 4 (23) Notification de la décision 5 La décision du Tribunal administratif de première instance (56) est notifiée aux deux parties, en copie certifiée conforme, par lettre recommandée, avec accusé de réception. (52)
 
 ### Art. 180 Recours à la chambre administrative de la Cour de justice (56) <a id="art-180"></a>
 
@@ -1179,7 +1179,7 @@ En général 1 Les droits afférents à tous actes et opérations comportant tra
 
 ### Art. 181 Remise exceptionnelle <a id="art-181"></a>
 
-1 Dans des cas exceptionnels, une remise partielle des droits d'enregistrement peut être accordée par le département des finances au débiteur qui se trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.(51) Procédure 2 La demande de remise partielle des droits doit être présentée dans le délai de réclamation; toutefois, en cas de réclamation ou de recours, le débiteur peut encore formuler cette demande dans les 30 jours de la date où la taxation est devenue définitive. 3 Elle est adressée au département des finances, par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives. (51) 4 Les décisions du département des finances ouvrent les mêmes voies de droit que les décisions de taxation. (51)
+1 Dans des cas exceptionnels, une remise partielle des droits d'enregistrement peut être accordée par le département des finances et des ressources humaines (61) au débiteur qui se trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.(51) Procédure 2 La demande de remise partielle des droits doit être présentée dans le délai de réclamation; toutefois, en cas de réclamation ou de recours, le débiteur peut encore formuler cette demande dans les 30 jours de la date où la taxation est devenue définitive. 3 Elle est adressée au département des finances et des ressources humaines(61), par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives.(51) 4 Les décisions du département des finances et des ressources humaines (61) ouvrent les mêmes voies de droit que les décisions de taxation. (51)
 
 ### Art. 182 Restitution des droits <a id="art-182"></a>
 
@@ -1188,7 +1188,7 @@ En général 1 Les droits afférents à tous actes et opérations comportant tra
 - b) qu’une erreur de calcul ou de taux a été commise par l’administration de l’enregistrement et du timbre concernant la taxation de l’acte ou de l’opération;
 - c) que tout ou partie de la taxation constitue manifestement un déni de justice.
 
-2 La demande motivée est adressée au département des finances, (27) par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu. 3 La décision du département des finances(27) est susceptible des recours prévus aux articles 179 et 180.
+2 La demande motivée est adressée au département des finances et des ressources humaines (61), par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu. 3 La décision du département des finances et des ressources humaines (61) est susceptible des recours prévus aux articles 179 et 180.
 
 ## Titre XXV Computation des délais et prescription
 
@@ -1198,7 +1198,7 @@ En général 1 Les droits afférents à tous actes et opérations comportant tra
 
 ### Art. 184 Prolongation de délais <a id="art-184"></a>
 
-1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement. 2 (52) 3 Le conseiller d’Etat chargé du département des finances (27) statue sur la prolongation du délai en matière de réclamation tardive. 4 Le Tribunal administratif de première instance(56) statue sur la prolongation de délai en matière de recours tardif. (52) 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 179 et 180.
+1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement. 2 (52) 3 Le conseiller d’Etat chargé du département des finances et des ressources humaines (61) statue sur la prolongation du délai en matière de réclamation tardive. 4 Le Tribunal administratif de première instance(56) statue sur la prolongation de délai en matière de recours tardif. (52) 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 179 et 180.
 
 ### Art. 185 Prescription en matière fiscale <a id="art-185"></a>
 
@@ -1358,3 +1358,5 @@ n.t. : 168, 174/1, 174/2b-c, 182/1 phr. 1; a. : 167/2, 174/3-4, 174/6-7, 178/5, 
 59\. n. : 90A; n.t. : 128/e 27.11.2011 28.01.2012
 
 60\. n.t. : 6/h, 55, 90/b, 116/g, chap. II du titre XIX, 118/b, 118/f, 121/c, 121/h, 121/i, 121/l, 134/1, 149/5b, 156/2c, 163/5, 173/1 11.10.2012 01.01.2013
+
+61\. n.t. : rectification selon 7C/1, B 2 05 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) 04.09.2018 04.09.2018

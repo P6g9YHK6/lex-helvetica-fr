@@ -4,7 +4,7 @@ nr: "L 4 16"
 title: "Loi sur la protection générale et l’aménagement des rives de l’Arve"
 short: "LPRArve"
 link: "https://www.lexfind.ch/fe/de/tol/31479"
-version_date: "2017-11-18"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -58,7 +58,7 @@ Les restrictions du droit de propriété résultant de l’application de la pr�
 
 ## Art. 10 Recours <a id="art-10"></a>
 
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département de l’aménagement, du logement et de l’énergie(6) prises en application de la présente loi et de ses dispositions d’exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département de l’aménagement, du logement et de l’énergie (6). Ont également qualité pour recourir les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude des questions relatives à l’aménagement du territoire et à la protection de l’environnement, des monuments, de la nature et des sites.
+1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours contre les décisions du département du territoire(9) prises en application de la présente loi et de ses dispositions d’exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département du territoire (9). Ont également qualité pour recourir les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude des questions relatives à l’aménagement du territoire et à la protection de l’environnement, des monuments, de la nature et des sites.
 
 ## Art. 11 Oppositions <a id="art-11"></a>
 
@@ -85,3 +85,4 @@ Modifications :
 | 6. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2) | 15.05.2014 | 15.05.2014 |
 | 7. n.t. : 5, 7 | 18.03.2016 | 17.05.2016 |
 | 8. n.t. : 5 | 22.09.2017 | 18.11.2017 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (10/1, 10/2) | 04.09.2018 | 04.09.2018 |

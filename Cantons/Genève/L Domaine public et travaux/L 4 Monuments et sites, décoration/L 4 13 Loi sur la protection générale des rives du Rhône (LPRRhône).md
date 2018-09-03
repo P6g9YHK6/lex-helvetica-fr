@@ -4,19 +4,17 @@ nr: "L 4 13"
 title: "Loi sur la protection générale des rives du Rhône"
 short: "LPRRhône"
 link: "https://www.lexfind.ch/fe/de/tol/31315"
-version_date: "2014-05-15"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur la protection générale des rives du Rhône (LPRRhône)
-
-Tableau historique
+# Loi sur la protection générale des rives du Rhône (LPRRhône) 
 
 du 27 janvier 1989
 
-(Entrée en vigueur : 1er avril 1989)
+(Entrée en vigueur : 1<sup>er</sup> avril 1989)
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
@@ -26,17 +24,25 @@ La présente loi a pour but de protéger le site du Rhône, de ses rives et de l
 
 ## Art. 2 Périmètre <a id="art-2"></a>
 
-1 Le périmètre du territoire protégé, délimité par les plans n os 27850-600 et 27851-600 ci-annexés, est régi par les dispositions des articles 3 à 6 ci-après. Il constitue une zone à protéger au sens de l’article 17 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et de l’article 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. 2 Un exemplaire des plans susvisés, certifié conforme par le président du Grand Conseil, est déposé en annexe aux Archives d’Etat de Genève (6).
+<sup>1</sup> Le périmètre du territoire protégé, délimité par les plans n<sup>os</sup> 27850-600 et 27851-600 ci-annexés, est régi par les dispositions des articles 3 à 6 ci-après. Il constitue une zone à protéger au sens de l’article 17 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et de l’article 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
+
+<sup>2</sup> Un exemplaire des plans susvisés, certifié conforme par le président du Grand Conseil, est déposé en annexe aux Archives d’Etat de Genève<sup>(6)</sup>.
 
 ## Art. 3 Restriction de bâtir <a id="art-3"></a>
 
-1 Aucune construction nouvelle, sous réserve de constructions d’utilité publique imposées par leur destination, ne peut être érigée à l’intérieur du périmètre délimité par les plans visés à l’article 2. L’agrandissement de peu d’importance, l’adaptation, la transformation, voire la reconstruction de bâtiments et d’installations existants, demeurent réservés. 2 Les constructions indispensables à l’activité agricole et horticole peuvent être autorisées pour autant qu’elles n’entrent pas en contradiction avec le but de la présente loi et ne portent pas atteinte au site. L’article 20 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, est applicable pour le surplus.
+<sup>1</sup> Aucune construction nouvelle, sous réserve de constructions d’utilité publique imposées par leur destination, ne peut être érigée à l’intérieur du périmètre délimité par les plans visés à l’article 2. L’agrandissement de peu d’importance, l’adaptation, la transformation, voire la reconstruction de bâtiments et d’installations existants, demeurent réservés.
+
+<sup>2</sup> Les constructions indispensables à l’activité agricole et horticole peuvent être autorisées pour autant qu’elles n’entrent pas en contradiction avec le but de la présente loi et ne portent pas atteinte au site. L’article 20 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, est applicable pour le surplus.
 
 ## Art. 4 Routes, chemins et autres aménagements <a id="art-4"></a>
 
-1 Sous réserve de besoins d’utilité publique, aucune route ou chemin carrossable, aucune modification du relief du terrain existant, aucun parc de stationnement, aucune clôture ne peuvent être réalisés à l’intérieur du périmètre précité. Les aménagements résultant de besoins de l’agriculture ou d’une opération d’amélioration foncière peuvent toutefois être autorisés. 2 L’aménagement de chemins pédestres et d’emplacements pour les promeneurs peut, sur préavis de la commune intéressée, de la commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique être réalisé en dehors des réserves naturelles.(2) 3 La réalisation de certains ouvrages utiles à la protection contre l’érosion demeure réservée. Il en est de même pour l’extraction de gravier dans des périmètres agréés par le Conseil d’Etat ou pour l’extension des secteurs boisés, mais pour autant que celles-ci n’entrent pas en contradiction avec le but de la présente loi et qu’elles ne portent pas une atteinte permanente au site.
+<sup>1</sup> Sous réserve de besoins d’utilité publique, aucune route ou chemin carrossable, aucune modification du relief du terrain existant, aucun parc de stationnement, aucune clôture ne peuvent être réalisés à l’intérieur du périmètre précité. Les aménagements résultant de besoins de l’agriculture ou d’une opération d’amélioration foncière peuvent toutefois être autorisés.
 
-## Art. 5(3) Navigation <a id="art-5"></a>
+<sup>2</sup> L’aménagement de chemins pédestres et d’emplacements pour les promeneurs peut, sur préavis de la commune intéressée, de la commission des monuments, de la nature et des sites et de la commission consultative de la diversité biologique être réalisé en dehors des réserves naturelles.<sup>(2)</sup>
+
+<sup>3</sup> La réalisation de certains ouvrages utiles à la protection contre l’érosion demeure réservée. Il en est de même pour l’extraction de gravier dans des périmètres agréés par le Conseil d’Etat ou pour l’extension des secteurs boisés, mais pour autant que celles-ci n’entrent pas en contradiction avec le but de la présente loi et qu’elles ne portent pas une atteinte permanente au site.
+
+## Art. 5<sup>(3)</sup> Navigation <a id="art-5"></a>
 
 Le Conseil d’Etat peut prendre des mesures de restriction concernant la navigation à moteur sur le Rhône en complément à celles prévues par la loi sur la navigation dans les eaux genevoises, du 17 mars 2006.
 
@@ -46,21 +52,19 @@ Les mesures sectorielles de protection, telles que plans de site ou règlements 
 
 ## Art. 7 Recours <a id="art-7"></a>
 
-1 Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours dirigés contre les décisions du département de l’aménagement, du logement et de l’énergie(7) (ci-après : département) prises en application de la présente loi et de ses dispositions d’exécution. 2 Quiconque a un intérêt digne de protection peut recourir contre les décisions du département (4). Ont également qualité pour recourir les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire et à la protection de l’environnement, des monuments, de la nature et des sites.
+<sup>1</sup> Les modalités de recours instituées par la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux recours dirigés contre les décisions du département du territoire<sup>(8)</sup> (ci-après : département) prises en application de la présente loi et de ses dispositions d’exécution.
 
-## RSG Intitulé Date d'adoption Entrée en vigueur
+<sup>2</sup> Quiconque a un intérêt digne de protection peut recourir contre les décisions du département<sup>(4)</sup>. Ont également qualité pour recourir les communes et les associations d’importance cantonale qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à l’aménagement du territoire et à la protection de l’environnement, des monuments, de la nature et des sites.
 
-27.01.1989 01.04.1989
-
-## Lsur la protection générale des rives du Rhône
+## Date Entrée en RSG Intitulé d'adoption vigueur L 4 13 L sur la protection générale des 27.01.1989 01.04.1989 rives du Rhône 
 
 Modifications :
 
-| 1. n.t. : dénomination du département (7/1-2) | 28.04.1994 | 25.06.1994 |
-|---|---|---|
-| 2. n.t. : 4/2 | 20.05.1999 | 01.01.2000 |
-| 3. n.t. : 5 | 17.03.2006 | 16.05.2006 |
-| 4. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2) | 30.05.2006 | 30.05.2006 |
-| 5. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 03.09.2012 | 03.09.2012 |
-| 6. n.t. : rectification selon 7C/1, B 2 05 (2/2) | 04.03.2013 | 04.03.2013 |
-| 7. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 15.05.2014 | 15.05.2014 |
+- 1. n.t. : dénomination du département (7/1- 28.04.1994 25.06.1994 2)
+- 2. n.t. : 4/2 20.05.1999 01.01.2000
+- 3. n.t. : 5 17.03.2006 16.05.2006
+- 4. n.t. : rectification selon 7C/1, B 2 05 (7/1, 30.05.2006 30.05.2006 7/2)
+- 5. n.t. : rectification selon 7C/1, B 2 05 (7/1) 03.09.2012 03.09.2012
+- 6. n.t. : rectification selon 7C/1, B 2 05 (2/2) 04.03.2013 04.03.2013
+- 7. n.t. : rectification selon 7C/1, B 2 05 (7/1) 15.05.2014 15.05.2014
+- 8. n.t. : rectification selon 7C/1, B 2 05 (7/1) 04.09.2018 04.09.2018

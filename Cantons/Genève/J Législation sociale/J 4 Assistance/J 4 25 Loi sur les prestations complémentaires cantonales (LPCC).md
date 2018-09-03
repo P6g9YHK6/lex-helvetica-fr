@@ -4,7 +4,7 @@ nr: "J 4 25"
 title: "Loi sur les prestations complémentaires cantonales"
 short: "LPCC"
 link: "https://www.lexfind.ch/fe/de/tol/31908"
-version_date: "2014-09-06"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2012-11-01"
 source_format: "pdf"
@@ -65,7 +65,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 #### Art. 3 Bénéficiaires vivant à domicile(43) <a id="art-3"></a>
 
-1 Pour les personnes vivant à domicile, le revenu minimum cantonal d’aide sociale garanti s’élève, au 1 er janvier 1998, à 21 727 F par année s’il s’agit d’une personne célibataire, veuve, divorcée, dont le partenariat enregistré a été dissous ou qui vit séparée de son conjoint ou de son partenaire enregistré.(44) 2 Le revenu minimum cantonal d’aide sociale est fixé :
+1 Pour les personnes vivant à domicile, le revenu minimum cantonal d’aide sociale garanti s’élève, au 1 er janvier 1998, à 21 727 francs par année s’il s’agit d’une personne célibataire, veuve, divorcée, dont le partenariat enregistré a été dissous ou qui vit séparée de son conjoint ou de son partenaire enregistré.(44) 2 Le revenu minimum cantonal d’aide sociale est fixé :
 
 - a) à 150% de ce montant s’il s’agit d’un couple dont l’un des conjoints ou partenaires enregistrés a atteint l’âge de la retraite; (44)
 - b) à 50% de ce montant s’il s’agit d’un orphelin; (44)
@@ -156,7 +156,7 @@ La prestation est modifiée selon les règles prévues en matière de prestation
 
 #### Art. 20 Modalités de calcul; prestations minimales <a id="art-20"></a>
 
-1 A chaque stade des calculs prévus par la présente loi, les fractions de franc sont arrondies au franc supérieur pour la fixation des prestations. 2 Les prestations mensuelles minimales s’élèvent à 50 F. 3 Lorsque leur montant est inférieur à 50 F, les prestations mensuelles et les remboursements uniques de frais de maladie ou de moyens auxiliaires sont portés en compte et font l’objet d’un versement annuel unique.
+1 A chaque stade des calculs prévus par la présente loi, les fractions de franc sont arrondies au franc supérieur pour la fixation des prestations. 2 Les prestations mensuelles minimales s’élèvent à 50 francs. 3 Lorsque leur montant est inférieur à 50 francs, les prestations mensuelles et les remboursements uniques de frais de maladie ou de moyens auxiliaires sont portés en compte et font l’objet d’un versement annuel unique.
 
 #### Art. 21 Incessibilité et insaisissabilité <a id="art-21"></a>
 
@@ -293,7 +293,7 @@ Les dépenses reconnues sont celles énumérées par l'article 10 de la loi féd
 - a) la garde des enfants âgés de moins de 13 ans;
 - b) les frais de soutien scolaire des enfants âgés de moins de 16 ans, dans la mesure où ils supportent eux-mêmes ces frais.
 
-2 Les frais de garde d'enfants et de soutien scolaire sont des prestations en nature au sens de la LPGA. 3 Les personnes qui, en raison de revenus excédentaires, n'ont pas droit à des prestations complémentaires familiales, ont droit au remboursement des frais de garde des enfants et de soutien scolaire qui dépassent la part des revenus excédentaires. 4 Le remboursement s'élève, pour chaque enfant, à 6 300 F par année au maximum. 5 Le Conseil d'Etat précise par règlement les frais qui peuvent être remboursés en vertu de l'alinéa 1, définit les tarifs pris en compte ainsi que le délai de présentation des factures.
+2 Les frais de garde d'enfants et de soutien scolaire sont des prestations en nature au sens de la LPGA. 3 Les personnes qui, en raison de revenus excédentaires, n'ont pas droit à des prestations complémentaires familiales, ont droit au remboursement des frais de garde des enfants et de soutien scolaire qui dépassent la part des revenus excédentaires. 4 Le remboursement s'élève, pour chaque enfant, à 6 300 francs par année au maximum. 5 Le Conseil d'Etat précise par règlement les frais qui peuvent être remboursés en vertu de l'alinéa 1, définit les tarifs pris en compte ainsi que le délai de présentation des factures.
 
 #### Art. 36H(48) Demande, début et fin, insaisissabilité des prestations <a id="art-36h"></a>
 
@@ -325,7 +325,7 @@ Conformément à l'article 32 LPGA, les autorités administratives et judiciaire
 
 #### Art. 39B(48) Contrôle périodique des dossiers <a id="art-39b"></a>
 
-Le département des finances est autorisé à communiquer au personnel du service chargé du contrôle périodique des dossiers les renseignements nécessaires pour effectuer ce contrôle, soit en particulier les éléments composant le revenu soumis à l'impôt et la fortune imposable, selon la législation genevoise sur l'imposition des personnes physiques. Il peut être procédé par échange informatique de données.
+Le département des finances et des ressources humaines(50) est autorisé à communiquer au personnel du service chargé du contrôle périodique des dossiers les renseignements nécessaires pour effectuer ce contrôle, soit en particulier les éléments composant le revenu soumis à l'impôt et la fortune imposable, selon la législation genevoise sur l'imposition des personnes physiques. Il peut être procédé par échange informatique de données.
 
 #### Art. 40 Secret <a id="art-40"></a>
 
@@ -488,3 +488,5 @@ a. ad 81 : (autre date d’entrée en vigueur) 25.10.1968 01.01.1970
 b. changement de la référence de la loi (anc. J 7 15) 01.11.2012 01.11.2012
 
 49\. n. : 37/4 05.06.2014 06.09.2014
+
+50\. n.t. : rectification selon 7C/1, B 2 05 (39B) 04.09.2018 04.09.2018
