@@ -4,7 +4,7 @@ nr: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 short: "LaLP"
 link: "https://www.lexfind.ch/fe/de/tol/31399"
-version_date: "2018-02-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2002-06-19"
 source_format: "pdf"
@@ -102,9 +102,9 @@ En cas de renvoi de la vente, les nouvelles enchères doivent être précédées
 
 Les préposés sont tenus, pour les ventes effectuées sous leur autorité, de se conformer aux obligations imposées aux notaires, en ce qui concerne les inscriptions au registre foncier.
 
-### Art. 14 Département des finances <a id="art-14"></a>
+### Art. 14 Département des finances et des ressources humaines (5) <a id="art-14"></a>
 
-Le département des finances est l'autorité cantonale compétente au sens de l'article 230a, alinéas 3 et 4, de la loi fédérale.
+Le département des finances et des ressources humaines(5) est l'autorité cantonale compétente au sens de l'article 230a, alinéas 3 et 4, de la loi fédérale.
 
 ### Art. 15 Consignations <a id="art-15"></a>
 
@@ -151,3 +151,4 @@ Modifications :
 | 2. n.t. : 5 | 04.10.2013 | 01.01.2014 |
 | 3. n.t. : 2/3 | 13.03.2014 | 01.06.2014 |
 | 4. n.t. : 18/2; a. : 18/3 | 03.11.2017 | 01.02.2018 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (14 (note), 14) | 04.09.2018 | 04.09.2018 |

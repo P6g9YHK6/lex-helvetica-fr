@@ -4,7 +4,7 @@ nr: "I 2 24"
 title: "Loi sur la vente à l’emporter des boissons alcooliques"
 short: "LVEBA"
 link: "https://www.lexfind.ch/fe/de/tol/31564"
-version_date: "2016-01-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2005-02-01"
 source_format: "pdf"
@@ -47,7 +47,7 @@ Sont expressément réservées :
 
 ## Art. 5 Autorisation <a id="art-5"></a>
 
-1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de la sécurité et de l'économie (6) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
+1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département de l'emploi et de la santé (8) (ci-après : département). 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
 
 ## Art. 5A(5) Exception <a id="art-5a"></a>
 
@@ -126,7 +126,7 @@ Les contrevenants à la présente loi sont passibles de l’amende.
 
 ## Art. 16 Emoluments <a id="art-16"></a>
 
-1 L'examen des demandes d'autorisation prévues par la présente loi donne lieu à la perception d'un émolument. 2 Le montant de l'émolument, compris entre 20 F et 500 F, est fixé par le règlement d'exécution. 3 La limite maximale fixée à l'alinéa 2 est adaptée à l'évolution du coût de la vie, calculée à partir de l'entrée en vigueur de la présente loi, selon l'indice genevois des prix à la consommation. 4 Le département est habilité à percevoir les émoluments dès le dépôt de la requête et à différer l'examen de celle-ci en cas de non-paiement. 5 Les émoluments restent acquis ou dus en cas de refus de l'autorisation ou de retrait de la requête.
+1 L'examen des demandes d'autorisation prévues par la présente loi donne lieu à la perception d'un émolument. 2 Le montant de l'émolument, compris entre 20 francs et 500 francs, est fixé par le règlement d'exécution. 3 La limite maximale fixée à l'alinéa 2 est adaptée à l'évolution du coût de la vie, calculée à partir de l'entrée en vigueur de la présente loi, selon l'indice genevois des prix à la consommation. 4 Le département est habilité à percevoir les émoluments dès le dépôt de la requête et à différer l'examen de celle-ci en cas de non-paiement. 5 Les émoluments restent acquis ou dus en cas de refus de l'autorisation ou de retrait de la requête.
 
 ## Art. 17 Dispositions d'application <a id="art-17"></a>
 
@@ -156,3 +156,4 @@ Modifications :
 | 5. n. : 5A | 10.06.2011 | 30.08.2011 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (5/1) | 15.05.2014 | 15.05.2014 |
 | 7. n. : 12A; n.t. : 11, 12/2, 14 | 19.03.2015 | 01.01.2016 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (5/1) | 04.09.2018 | 04.09.2018 |
