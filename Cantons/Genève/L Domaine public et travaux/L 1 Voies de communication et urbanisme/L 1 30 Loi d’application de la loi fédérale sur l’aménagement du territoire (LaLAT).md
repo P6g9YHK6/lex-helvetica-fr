@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2017-07-29"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -31,7 +31,7 @@ La présente loi règle la procédure d’élaboration :
 
 ### Art. 2 Compétence <a id="art-2"></a>
 
-1 Les autorités cantonales et communales veillent, dans les limites de leurs compétences, à coordonner leurs efforts pour atteindre les buts fixés par la législation fédérale et cantonale sur l’aménagement du territoire. 2 Elles tiennent compte, d’une part, des données naturelles et géographiques propres au canton de Genève, ainsi que des besoins spécifiques de sa population et de son économie et, d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions fédérales et les besoins du canton, il en est également tenu compte. 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale. 4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département de l’aménagement, du logement et de l’énergie (66) (ci-après : département) est chargé de l’application de la présente loi.
+1 Les autorités cantonales et communales veillent, dans les limites de leurs compétences, à coordonner leurs efforts pour atteindre les buts fixés par la législation fédérale et cantonale sur l’aménagement du territoire. 2 Elles tiennent compte, d’une part, des données naturelles et géographiques propres au canton de Genève, ainsi que des besoins spécifiques de sa population et de son économie et, d’autre part, des conceptions et plans de la Confédération et du canton de Vaud. Dans la mesure où les solutions adoptées par la France sont compatibles avec les conceptions fédérales et les besoins du canton, il en est également tenu compte. 3 Leurs actions se fondent sur les principes énoncés à l’article 3 de la loi fédérale. 4 Dans la mesure où une autre autorité n’est pas expressément désignée, le département du territoire (73) (ci-après : département) est chargé de l’application de la présente loi.
 
 ### Titre II(35) Planification directrice
 
@@ -100,9 +100,9 @@ Objet 1 Le plan directeur localisé fixe les orientations futures de l’aménag
 
 - a) les zones ordinaires;
 - b) les zones de développement;
-- c) les zones protégées. Zones ordinaires 3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent. Zones de développement
+- c) les zones protégées. Zones ordinaires
 
-4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. Le Grand Conseil peut créer des zones de développement vouées à des affectations spécifiques qui précisent celles visées aux articles 19, 30 et 30A ou au besoin s’en écartent. A l’intérieur de ces périmètres, le Conseil d’Etat peut, en vue de la délivrance d’une autorisation de construire, autoriser le département à faire application des normes résultant de la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue.(60) Zones protégées 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du caractère architectural des quartiers et localités considérés.
+3 Les zones ordinaires ont pour objet de définir l’affectation générale des terrains qu’elles englobent. Zones de développement 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. Le Grand Conseil peut créer des zones de développement vouées à des affectations spécifiques qui précisent celles visées aux articles 19, 30 et 30A ou au besoin s’en écartent. A l’intérieur de ces périmètres, le Conseil d’Etat peut, en vue de la délivrance d’une autorisation de construire, autoriser le département à faire application des normes résultant de la zone de développement, en lieu et place de celles de la zone à laquelle elle se substitue.(60) Zones protégées 5 Les zones protégées constituent des périmètres délimités à l’intérieur d’une zone à bâtir ordinaire ou de développement et qui ont pour but la protection de l’aménagement et du caractère architectural des quartiers et localités considérés.
 
 #### Art. 13(24) Autres plans d’affectation <a id="art-13"></a>
 
@@ -361,7 +361,7 @@ Les avantages et les inconvénients décrits aux articles 30E et 30F résultant 
 
 ##### Art. 30E(51) Avantage <a id="art-30e"></a>
 
-1 L'augmentation de valeur d'un bien-fonds consécutive à une mesure d’aménagement est réputée avantage majeur constituant une plus-value lorsque celle-ci représente un montant total égal ou supérieur à 100 000 F. 2 Par mesure d’aménagement, on entend la création d’une zone à bâtir ou d’une zone de développement en lieu et place d’une zone inconstructible.
+1 L'augmentation de valeur d'un bien-fonds consécutive à une mesure d’aménagement est réputée avantage majeur constituant une plus-value lorsque celle-ci représente un montant total égal ou supérieur à 100 000 francs. 2 Par mesure d’aménagement, on entend la création d’une zone à bâtir ou d’une zone de développement en lieu et place d’une zone inconstructible.
 
 ##### Art. 30F(51) Indemnisation <a id="art-30f"></a>
 
@@ -373,7 +373,7 @@ Les avantages et les inconvénients décrits aux articles 30E et 30F résultant 
 
 ##### Art. 30H(51) Calcul de la plus-value <a id="art-30h"></a>
 
-1 La plus-value équivaut à la différence de la valeur du bien-fonds, considérée avant et après l’adoption de la mesure d’aménagement au sens de l’article 30E. Elle est calculée sur la base des éléments déterminants existant au moment où la mesure d’aménagement est adoptée. 2 Avant le déclassement, la valeur du bien-fonds est égale au prix payé pour l'acquisition du bien augmenté des impenses ou, à défaut de prix, à sa valeur vénale. 3 Après le déclassement, la valeur du bien-fonds pour les zones à bâtir ordinaires tient notamment compte de l’affectation et de l’indice d’utilisation du sol. Pour les zones de développement, elle tient compte des normes généralement appliquées dans les plans financiers, au titre des conditions particulières applicables aux projets de construction au sens de l’article 2, alinéa 1, lettre b, de la loi générale sur les zones de développement, du 29 juin 1957. 4 Dans le calcul final de la plus-value, une somme de 30 F par m 2 est forfaitairement portée en déduction. 5 Il est tenu compte, cas échéant, des mesures de compensation simultanées consenties par le débiteur de la taxe sur la plus-value.
+1 La plus-value équivaut à la différence de la valeur du bien-fonds, considérée avant et après l’adoption de la mesure d’aménagement au sens de l’article 30E. Elle est calculée sur la base des éléments déterminants existant au moment où la mesure d’aménagement est adoptée. 2 Avant le déclassement, la valeur du bien-fonds est égale au prix payé pour l'acquisition du bien augmenté des impenses ou, à défaut de prix, à sa valeur vénale. 3 Après le déclassement, la valeur du bien-fonds pour les zones à bâtir ordinaires tient notamment compte de l’affectation et de l’indice d’utilisation du sol. Pour les zones de développement, elle tient compte des normes généralement appliquées dans les plans financiers, au titre des conditions particulières applicables aux projets de construction au sens de l’article 2, alinéa 1, lettre b, de la loi générale sur les zones de développement, du 29 juin 1957. 4 Dans le calcul final de la plus-value, une somme de 30 francs par m 2 est forfaitairement portée en déduction. 5 Il est tenu compte, cas échéant, des mesures de compensation simultanées consenties par le débiteur de la taxe sur la plus-value.
 
 ##### Art. 30I(51) Taux de la taxe <a id="art-30i"></a>
 

@@ -4,7 +4,7 @@ nr: "K 1 21"
 title: "Loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents"
 short: "LTSU"
 link: "https://www.lexfind.ch/fe/de/tol/31627"
-version_date: "2014-05-15"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2001-09-01"
 source_format: "pdf"
@@ -111,11 +111,11 @@ En cas d’infraction aux dispositions de la présente loi et de ses disposition
 
 ## Art. 14 Sanctions administratives pour les entreprises privées <a id="art-14"></a>
 
-1 En cas d’infraction aux dispositions de la présente loi et de ses dispositions d’application, les sanctions suivantes sont infligées par le département de l'emploi, des affaires sociales et de la santé(8) aux entreprises privées d’ambulances et à leur personnel :
+1 En cas d’infraction aux dispositions de la présente loi et de ses dispositions d’application, les sanctions suivantes sont infligées par le département de l'emploi et de la santé (9) aux entreprises privées d’ambulances et à leur personnel :
 
 - a) l’avertissement;
 - b) le blâme;
-- c) l’amende jusqu’à 50 000 F.
+- c) l’amende jusqu’à 50 000 francs.
 
 2 L’amende peut être cumulée avec l’avertissement et le blâme. 3 Dans les cas graves, le Conseil d’Etat peut prononcer à l’égard des entreprises privées d’ambulances la suspension temporaire, respectivement la révocation de l’autorisation d’exploitation.
 
@@ -161,5 +161,10 @@ Modifications :
 |---|---|---|
 | 7. n.t. : rectification selon 7C/1, B 2 05 (15/2) | 01.01.2011 | 01.01.2011 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 | 15.05.2014 | 15.05.2014 |
+
+(14/1 phr. 1)
+
+| 9. n.t. : rectification selon 7C/1, B 2 05 | 04.09.2018 | 04.09.2018 |
+|---|---|---|
 
 (14/1 phr. 1)

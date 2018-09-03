@@ -4,7 +4,7 @@ nr: "L 1 45"
 title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 short: "LZIAM"
 link: "https://www.lexfind.ch/fe/de/tol/31675"
-version_date: "2017-06-03"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2001-06-02"
 source_format: "pdf"
@@ -71,11 +71,11 @@ Le règlement directeur des zones de développement industriel ou d’activités
 
 - b) des conditions particulières applicables au projet présenté, notamment : 1°(16) 2° les loyers et les prix des locaux industriels ou artisanaux répondant à un besoin d’intérêt général, qui doivent respecter les montants maximums fixés pour chaque zone de développement d’activités mixtes par le Conseil d’Etat, 3° les loyers et les prix des locaux destinés à des activités tertiaires dans les zones de développement d’activités mixtes, dont les montants doivent être comparables aux prix du marché.(12) Constructions et installations de peu d’importance
 
-2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’aménagement, du logement et de l’énergie (15) (ci-après : département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6) 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
+2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département du territoire (17) (ci-après : département) peut délivrer d’emblée l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6) 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
 
 - a) dans les secteurs de développement déjà fortement bâtis;
 - b) pour des projets de constructions ou installations conformes à des plans directeurs de quartier indiquant l’aménagement souhaité;
-- c) pour des projets de constructions ou installations conformes au 1 er prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la base d’un cahier des charges accepté par le département chargé de l’aménagement.(9)
+- c) pour des projets de constructions ou installations conformes au 1 er prix d’un concours d’urbanisme et d’architecture réalisé en application de la norme SIA applicable, sur la base d’un cahier des charges accepté par le département(17).
 
 4 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent notamment fixer les emprises qui doivent être cédées gratuitement au domaine public.(9)
 
@@ -85,7 +85,7 @@ Le règlement directeur des zones de développement industriel ou d’activités
 
 ### Art. 5A(16) Réalisation de l’équipement public <a id="art-5a"></a>
 
-1 Sous réserve de compétences légales, réglementaires ou conventionnelles d’autres entités, la fondation est chargée de la réalisation des équipements publics selon les programmes fixés par les plans directeurs et dans les limites de la convention d’objectifs conclue au début de chaque législature entre la fondation et le canton de Genève. 2 La fondation planifie et réalise les équipements publics en coordination avec le département chargé de l’aménagement et les communes concernées. 3 Est réservée l’exécution des équipements publics par des tiers, moyennant convention avec la fondation.
+1 Sous réserve de compétences légales, réglementaires ou conventionnelles d’autres entités, la fondation est chargée de la réalisation des équipements publics selon les programmes fixés par les plans directeurs et dans les limites de la convention d’objectifs conclue au début de chaque législature entre la fondation et le canton de Genève. 2 La fondation planifie et réalise les équipements publics en coordination avec le département (17) et les communes concernées. 3 Est réservée l’exécution des équipements publics par des tiers, moyennant convention avec la fondation.
 
 ### Art. 6(16) Taxe d’équipement <a id="art-6"></a>
 
@@ -227,3 +227,6 @@ n.t. : intitulé de la loi, 1, 2/1 phr. 1, 2/1a, 2/1d, 2/1e, 2/1f, 3 phr. 1, 3/a
 | 16. n. : 3A, 3B, (d. : 5/2 >> 5/3) 5/2, 5A, 7A, 7B, 10/2, 12/8, 20/4, 20/5, 20/6; | 06.04.2017 | 03.06.2017 |
 
 n.t. : 2/1l, 2/2, 6, 7, 12/3, 12/4b, 12/4c, 17; a. : 4/1b 1°
+
+| 17. n.t. : rectification selon 7C/1, B 2 05 (4/2, 4/3c, 5A/2) | 04.09.2018 | 04.09.2018 |
+|---|---|---|

@@ -4,7 +4,7 @@ nr: "M 5 05"
 title: "Loi sur la faune"
 short: "LFaune"
 link: "https://www.lexfind.ch/fe/de/tol/31577"
-version_date: "2016-11-20"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -51,7 +51,7 @@ Demeurent réservées les dispositions en matière de police des épizooties.
 
 ### Art. 5 Autorité compétente <a id="art-5"></a>
 
-1 La haute surveillance appartient au Conseil d’Etat. 2 Le département de l’environnement, des transports et de l’agriculture(12) (ci‑après : département) est l’autorité compétente pour l’application de la présente loi. (2)
+1 La haute surveillance appartient au Conseil d’Etat. 2 Le département du territoire(16) (ci-après : département) est l’autorité compétente pour l’application de la présente loi. (2)
 
 ## Chapitre II Protection des espèces animales
 
@@ -117,11 +117,11 @@ Le département fixe les restrictions liées à la fréquentation des emplacemen
 
 ### Art. 20 Prélèvements <a id="art-20"></a>
 
-Le ramassage d’œufs d’espèces de la faune indigène est prohibé. Demeurent réservés les prélèvements à but scientifique préalablement autorisés.
+Le ramassage d’oeufs d’espèces de la faune indigène est prohibé. Demeurent réservés les prélèvements à but scientifique préalablement autorisés.
 
 ### Art. 21(14) Animaux blessés ou tués <a id="art-21"></a>
 
-Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la police (15), à la direction générale de l'agriculture et de la nature ou au service de la consommation et des affaires vétérinaires.
+Les animaux sauvages trouvés blessés, morts ou tués accidentellement doivent être laissés sur place et annoncés à la gendarmerie, à la direction générale de l'agriculture et de la nature ou au service de la consommation et des affaires vétérinaires.
 
 ## Chapitre V Dégâts à la propriété
 
@@ -268,3 +268,4 @@ Modifications :
 | 13. n.t. : 8, 16 (note), 16/1, 37 (note), 37/1 | 23.01.2015 | 21.03.2015 |
 | 14. n.t. : 21, 28/1, 37/3 | 18.03.2016 | 17.05.2016 |
 | 15. n.t. : rectification selon 7C/1, B 2 05 (21) | 20.11.2016 | 20.11.2016 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (5/2) | 04.09.2018 | 04.09.2018 |
