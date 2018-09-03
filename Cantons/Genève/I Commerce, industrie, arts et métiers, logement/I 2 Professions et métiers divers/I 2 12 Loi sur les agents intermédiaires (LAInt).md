@@ -4,7 +4,7 @@ nr: "I 2 12"
 title: "Loi sur les agents intermédiaires"
 short: "LAInt"
 link: "https://www.lexfind.ch/fe/de/tol/31476"
-version_date: "2014-05-15"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -29,7 +29,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a) agents en fonds de commerce;
 - b) agents de renseignements (agents de renseignements commerciaux et détectives privés).
 
-2 Le département de la sécurité et de l’économie (15) (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque année.(10)
+2 Le département de la sécurité(16) (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque année.(10)
 
 ### Art. 2 Principe de l’autorisation <a id="art-2"></a>
 
@@ -42,7 +42,7 @@ L’autorisation est refusée :
 - a) à celui qui est privé de l’exercice des droits civils;
 - b) au failli non réhabilité, ainsi qu’à celui qui a suspendu ses paiements pour cause d’insolvabilité générale et durable;
 - c) à celui dont le casier judiciaire contient une condamnation pénale en raison d’actes contraires à la probité;
-- d) à celui dont l’honorabilité n’a pu être attestée par un certificat de bonne vie et moeurs;
+- d) à celui dont l’honorabilité n’a pu être attestée par un certificat de bonne vie et mœurs;
 - e) à celui qui a été l’objet, depuis moins de dix ans, du retrait d’autorisation prévu à l’article 4.
 
 ### Art. 4 Retrait de l’autorisation <a id="art-4"></a>
@@ -57,7 +57,7 @@ L’autorisation est refusée :
 - b) exerce en fait ou fait croire qu’il exerce l’une de ces professions;
 - c) emploie, notamment dans des annonces, circulaires, en-têtes de lettres, enseignes ou de toute autre façon, des termes tendant à faire croire qu’il exerce l’une de ces professions,
 
-est passible de l’amende jusqu’à 20 000 F. (8) 2 Le juge peut ordonner la publication du jugement aux frais du condamné, dans la Feuille d’avis officielle. 3 La tentative et la complicité sont également punissables. 4 Si l’infraction a été commise dans la gestion d’une personne morale, celle-ci répond solidairement du paiement de l’amende et des frais. 5 Les organisations professionnelles intéressées peuvent se porter partie civile.
+est passible de l’amende jusqu’à 20 000 francs. (8) 2 Le juge peut ordonner la publication du jugement aux frais du condamné, dans la Feuille d’avis officielle. 3 La tentative et la complicité sont également punissables. 4 Si l’infraction a été commise dans la gestion d’une personne morale, celle-ci répond solidairement du paiement de l’amende et des frais. 5 Les organisations professionnelles intéressées peuvent se porter partie civile.
 
 ### Art. 6 Sanctions disciplinaires <a id="art-6"></a>
 
@@ -75,7 +75,7 @@ L’agent intermédiaire en fonds de commerce est celui qui fait profession de s
 
 ### Art. 8 Garanties <a id="art-8"></a>
 
-1 L'agent intermédiaire en fonds de commerce ne peut exercer sa profession sans fournir une garantie de 10 000 F, constituée soit en espèces, soit sous forme d'un cautionnement solidaire souscrit par une banque agréée par le département, soit sous forme d'une assurance-cautionnement contractée auprès d'une compagnie d'assurance ou d'une société professionnelle ou mutuelle agréée par le département; dans ces deux derniers cas, l'assuré doit justifier en tout temps du paiement de la prime pour l'année en cours et pour l'année suivante.(10) 2 La garantie couvre la responsabilité professionnelle de l’agent intermédiaire en fonds de commerce. Elle n’est libérée qu’à l’expiration d’un délai de deux ans à dater du jour de la radiation du registre de sa profession.
+1 L'agent intermédiaire en fonds de commerce ne peut exercer sa profession sans fournir une garantie de 10 000 francs, constituée soit en espèces, soit sous forme d'un cautionnement solidaire souscrit par une banque agréée par le département, soit sous forme d'une assurance-cautionnement contractée auprès d'une compagnie d'assurance ou d'une société professionnelle ou mutuelle agréée par le département; dans ces deux derniers cas, l'assuré doit justifier en tout temps du paiement de la prime pour l'année en cours et pour l'année suivante.(10) 2 La garantie couvre la responsabilité professionnelle de l’agent intermédiaire en fonds de commerce. Elle n’est libérée qu’à l’expiration d’un délai de deux ans à dater du jour de la radiation du registre de sa profession.
 
 ### Art. 9(10) Agent d’affaires <a id="art-9"></a>
 
@@ -169,3 +169,4 @@ n.t. : 10/3; a. : 11/2 (d. : 11/3 >> 11/2)
 | 13. n.t. : rectification selon 7C/1, B 2 05 (6A, 10/1b, 17/2) | 01.01.2011 | 01.01.2011 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 03.09.2012 | 03.09.2012 |
 | 15. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 15.05.2014 | 15.05.2014 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 04.09.2018 | 04.09.2018 |
