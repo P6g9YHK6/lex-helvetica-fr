@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2017-01-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -59,7 +59,7 @@ Demeure réservée la loi sur l'imposition à la source des personnes physiques 
 
 ### Art. 5 Etendue de l’assujettissement <a id="art-5"></a>
 
-1 L'assujettissement fondé sur un rattachement personnel est illimité; il ne s'étend toutefois pas aux entreprises, aux établissements stables et aux immeubles situés hors du canton. 2 L'assujettissement fondé sur un rattachement économique est limité aux parties du revenu et de la fortune, ainsi qu'aux gains immobiliers qui sont imposables dans le canton. 3 L'étendue de l'assujettissement pour une entreprise, un établissement stable ou un immeuble est définie, dans les relations intercantonales et internationales, conformément aux règles du droit fédéral concernant l'interdiction de la double imposition. 4 Si une entreprise ayant son siège ou son administration effective dans le canton compense, sur la base du droit interne, les pertes subies à l'étranger par un établissement stable avec des revenus obtenus dans le canton et que cet établissement stable enregistre des bénéfices au cours des 7 années qui suivent, le département des finances (ci-après : département) doit procéder à une révision de la taxation initiale, à concurrence du montant des bénéfices compensés auprès de l'établissement stable; dans ce cas, la perte subie par l'établissement stable à l'étranger ne devra être prise en considération, a posteriori, que pour déterminer le taux de l'impôt dans le canton. Dans toutes les autres hypothèses, les pertes subies à l'étranger ne doivent être prises en considération dans le canton que lors de la détermination du taux de l'impôt.
+1 L'assujettissement fondé sur un rattachement personnel est illimité; il ne s'étend toutefois pas aux entreprises, aux établissements stables et aux immeubles situés hors du canton. 2 L'assujettissement fondé sur un rattachement économique est limité aux parties du revenu et de la fortune, ainsi qu'aux gains immobiliers qui sont imposables dans le canton. 3 L'étendue de l'assujettissement pour une entreprise, un établissement stable ou un immeuble est définie, dans les relations intercantonales et internationales, conformément aux règles du droit fédéral concernant l'interdiction de la double imposition. 4 Si une entreprise ayant son siège ou son administration effective dans le canton compense, sur la base du droit interne, les pertes subies à l'étranger par un établissement stable avec des revenus obtenus dans le canton et que cet établissement stable enregistre des bénéfices au cours des 7 années qui suivent, le département des finances et des ressources humaines(11) (ci-après : département) doit procéder à une révision de la taxation initiale, à concurrence du montant des bénéfices compensés auprès de l'établissement stable; dans ce cas, la perte subie par l'établissement stable à l'étranger ne devra être prise en considération, a posteriori, que pour déterminer le taux de l'impôt dans le canton. Dans toutes les autres hypothèses, les pertes subies à l'étranger ne doivent être prises en considération dans le canton que lors de la détermination du taux de l'impôt.
 
 ### Art. 6 Taux de l’impôt <a id="art-6"></a>
 
@@ -109,7 +109,7 @@ La personne inscrite comme propriétaire d'un immeuble au registre foncier est r
 - a) ne pas avoir la nationalité suisse;
 - b) être assujetties à titre illimité (art. 2) pour la première fois ou après une absence d’au moins 10 ans;
 - c) ne pas exercer d’activité lucrative en Suisse. 2 Les époux vivant en ménage commun doivent remplir l’un et l’autre les conditions de l’alinéa 1. 3 L’impôt qui remplace l’impôt sur le revenu est calculé sur la base des dépenses annuelles du contribuable et des personnes dont il a la charge effectuées durant la période de calcul en Suisse et à l’étranger pour assurer leur train de vie, mais au minimum d’après le plus élevé des montants suivants :
-- a) 400 000 F;
+- a) 400 000 francs;
 - b) pour les contribuables chefs de ménage : 7 fois le loyer annuel ou la valeur locative au sens de l’article 24, alinéa 1, lettre b; dans le calcul de la valeur locative, la pondération pour occupation continue et la limite correspondant au taux d’effort prévues à l’article 24, alinéa 2, ne sont pas applicables;
 - c) pour les autres contribuables : 3 fois le prix de la pension annuelle pour le logement et la nourriture au lieu du domicile au sens de l’article 2. 4 Il est en outre tenu compte de l’imposition sur la fortune par une majoration de 10% du montant de la dépense déterminé d’après l’alinéa 3. 5 L’impôt est perçu d’après le barème de l’impôt ordinaire (art. 41). 6 Le montant de l’impôt d’après la dépense doit être au moins égal à la somme des impôts sur le revenu et sur la fortune calculés selon les barèmes ordinaires sur le montant total des éléments bruts suivants :
 - a) la fortune immobilière sise en Suisse et son rendement;
@@ -223,7 +223,7 @@ Sont également imposables :
 - b) les sommes uniques ou périodiques obtenues ensuite de décès, de dommages corporels permanents ou d'atteinte durable dans la santé;
 - c) les indemnités obtenues lors de la cessation d'une activité ou de la renonciation à celle-ci;
 - d) les indemnités obtenues lors de la renonciation à l'exercice d'un droit;
-- e) les gains de loterie ou d’opérations analogues de plus de 1 000 F;(4)
+- e) les gains de loterie ou d’opérations analogues de plus de 1 000 francs;(4)
 - f) la pension alimentaire obtenue pour lui-même par le contribuable divorcé ou séparé judiciairement ou de fait, ainsi que les contributions d'entretien obtenues par l'un des parents pour les enfants sur lesquels il a l'autorité parentale.
 
 ## Section 2 Revenus exonérés
@@ -243,8 +243,8 @@ Sont seuls exonérés de l'impôt :
 - i) les revenus perçus en vertu des législations fédérale et cantonale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité;
 - j) les gains en capital réalisés lors de l’aliénation d’éléments de la fortune privée; l’imposition distincte des gains immobiliers demeure réservée;
 - k) les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale sur les jeux de hasard et les maisons de jeu, du 18 décembre 1998;
-- l) les gains de loterie ou d’opérations analogues jusqu’à concurrence de 1 000 F; (4)
-- m) la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 F, pour les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées.(5)
+- l) les gains de loterie ou d’opérations analogues jusqu’à concurrence de 1 000 francs; (4)
+- m) la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 francs, pour les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées.(5)
 
 ## Section 3 Détermination du revenu net
 
@@ -256,9 +256,9 @@ Le revenu net se calcule en défalquant du total des revenus imposables les déd
 
 1 Sont déduits du revenu :
 
-- a) les frais de déplacement nécessaires entre le domicile et le lieu de travail jusqu’à concurrence de 500 F; (10)
+- a) les frais de déplacement nécessaires entre le domicile et le lieu de travail jusqu’à concurrence de 500 francs; (10)
 - b) les frais supplémentaires résultant des repas pris hors du domicile et du travail par équipe;
-- c) les autres frais indispensables à l'exercice de la profession; l'article 36B est réservé. 2 La totalité des frais professionnels mentionnés à l’alinéa 1, lettres a à c, est fixée forfaitairement à 3% du revenu de chaque contribuable, correspondant au revenu brut après les déductions prévues à l’article 31, lettres a et b (avant déduction des rachats), à concurrence d'un montant minimum de 600 F et d'un maximum de 1 700 F. La justification de frais effectifs plus élevés demeure réservée.
+- c) les autres frais indispensables à l'exercice de la profession; l'article 36B est réservé. 2 La totalité des frais professionnels mentionnés à l’alinéa 1, lettres a à c, est fixée forfaitairement à 3% du revenu de chaque contribuable, correspondant au revenu brut après les déductions prévues à l’article 31, lettres a et b (avant déduction des rachats), à concurrence d'un montant minimum de 600 francs et d'un maximum de 1 700 francs. La justification de frais effectifs plus élevés demeure réservée.
 
 ### Art. 30 Déductions liées à l’exercice d’une activité lucrative indépendante <a id="art-30"></a>
 
@@ -268,7 +268,7 @@ Sont déduits du revenu les frais qui sont justifiés par l'usage commercial ou 
 - b) le loyer des locaux et des immeubles qui sont affectés à l'exercice d'un commerce, d'une industrie, d'une profession ou d'un métier, le prix du fermage des biens ruraux exploités par le contribuable, sauf la valeur du loyer afférent à l'habitation;
 - c) les traitements et salaires des employés et ouvriers, autres que ceux des employés de maison attachés au ménage, ainsi que les prestations en nature qui leur sont faites sous forme de nourriture, de logement, d'entretien ou de toute autre manière et les primes d'assurance que le contribuable est tenu de payer pour ses employés et ouvriers
 - d) les amortissements justifiés par l'usage commercial à la condition qu'ils soient comptabilisés ou, à défaut de comptabilité tenue en bonne et due forme, qu'ils apparaissent dans un plan spécial d'amortissement;
-- e) les provisions constituées à la charge du compte de résultat pour : 1° les engagements de l'exercice, dont le montant est encore indéterminé, 2° les risques de pertes sur des actifs, notamment sur les marchandises et les débiteurs, 3° les autres risques de pertes imminentes durant l’exercice; les provisions qui ne se justifient plus sont ajoutées au revenu commercial imposable, 4° les futurs mandats de recherche et de développement confiés à des tiers, jusqu'à 10% au plus du bénéfice commercial imposable, mais au total jusqu'à 1 000 000 F au maximum;
+- e) les provisions constituées à la charge du compte de résultat pour : 1° les engagements de l'exercice, dont le montant est encore indéterminé, 2° les risques de pertes sur des actifs, notamment sur les marchandises et les débiteurs, 3° les autres risques de pertes imminentes durant l’exercice; les provisions qui ne se justifient plus sont ajoutées au revenu commercial imposable, 4° les futurs mandats de recherche et de développement confiés à des tiers, jusqu'à 10% au plus du bénéfice commercial imposable, mais au total jusqu'à 1 000 000 de francs au maximum;
 - f) les pertes subies durant les 7 exercices ayant précédé la période fiscale, pour la part qui n'a pas pu être prise en considération lors du calcul du revenu imposable des années antérieures. Les pertes des exercices antérieurs qui n’ont pas encore pu être déduites du revenu peuvent être soustraites des prestations de tiers destinées à équilibrer un bilan déficitaire dans le cadre d’un assainissement. Ces principes sont aussi applicables en cas de transfert de domicile au regard du droit fiscal ou du lieu d’exploitation de l’entreprise à l’intérieur de la Suisse;
 - g) les versements légaux, les cotisations et les primes aux caisses de compensation, en vertu de la réglementation sur les assurances-vieillesse et survivants, invalidité, perte de gain, maternité, et aux caisses d'assurance contre le chômage;
 - h) les contributions légales, statutaires ou réglementaires, uniques et périodiques, versées à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que toute utilisation contraire à leur but soit exclue;
@@ -283,7 +283,7 @@ Sont déduits du revenu les versements dans un but de prévoyance et les revenus
 - a) les cotisations versées par le contribuable aux caisses de compensation en vertu de la réglementation sur les assurances-vieillesse et survivants, invalidité, perte de gain, maternité, et aux caisses d'assurances contre le chômage, ainsi que celles versées en vertu des dispositions sur l’assurance-accidents obligatoire, en totalité;
 - b) les versements du contribuable à une institution de prévoyance professionnelle, au sens et dans les limites du droit fédéral;
 - c) les versements du contribuable en vue d'acquérir des droits contractuels dans une institution reconnue de prévoyance individuelle liée, au sens et dans les limites du droit fédéral;
-- d) 1° les primes d'assurances sur la vie et les intérêts échus des capitaux d'épargne, à concurrence de 3 300 F pour les époux vivant en ménage commun, respectivement 2 200 F pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait. Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour les époux est portée à une fois et demie; 2° cette déduction est augmentée de 900 F pour chaque charge de famille au sens de l'article 39, alinéa 2. Lorsque le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait et qui tient ménage indépendant avec ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l'article 39, alinéa 2, n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle institution, cette déduction est doublée. La déduction pour charge de famille est portée à 1 350 F lorsque, au sein du couple, un seul des deux conjoints est affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée.
+- d) 1° les primes d'assurances sur la vie et les intérêts échus des capitaux d'épargne, à concurrence de 3 300 francs pour les époux vivant en ménage commun, respectivement 2 200 francs pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait. Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour les époux est portée à une fois et demie; 2° cette déduction est augmentée de 900 francs pour chaque charge de famille au sens de l'article 39, alinéa 2. Lorsque le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait et qui tient ménage indépendant avec ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l'article 39, alinéa 2, n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle institution, cette déduction est doublée. La déduction pour charge de famille est portée à 1 350 francs lorsque, au sein du couple, un seul des deux conjoints est affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée.
 
 ### Art. 32 Déductions de santé <a id="art-32"></a>
 
@@ -301,7 +301,7 @@ Sont déduites du revenu la pension alimentaire versée au conjoint divorcé, s�
 
 Sont déduits du revenu :
 
-- a) les intérêts des dettes échus pendant la période déterminante à concurrence du rendement de la fortune augmenté de 50 000 F, à l'exclusion des intérêts des prêts qu'une société de capitaux accorde à une personne physique la touchant de près ou ayant une participation déterminante à son capital et dont les conditions diffèrent de façon importante des clauses habituellement convenues dans les relations d'affaires entre tiers; dans ce cas, seule la part excédentaire n’est pas déductible. L'article 30, lettre j, demeure réservé;
+- a) les intérêts des dettes échus pendant la période déterminante à concurrence du rendement de la fortune augmenté de 50 000 francs, à l'exclusion des intérêts des prêts qu'une société de capitaux accorde à une personne physique la touchant de près ou ayant une participation déterminante à son capital et dont les conditions diffèrent de façon importante des clauses habituellement convenues dans les relations d'affaires entre tiers; dans ce cas, seule la part excédentaire n’est pas déductible. L'article 30, lettre j, demeure réservé;
 - b) les charges durables et 40% des rentes viagères versées par le débirentier;
 - c) les frais effectifs d'administration de la fortune mobilière imposable ainsi que les impôts à la source étrangers qui ne peuvent être ni remboursés ni imputés;
 - d) les frais nécessaires à l'entretien des immeubles privés que possède le contribuable, les frais de remise en état d’immeubles acquis récemment, les primes d'assurances relatives à ces immeubles, les frais d'administration par des tiers, ainsi que les investissements destinés à économiser l'énergie et à ménager l'environnement concernant les bâtiments existants. Pour son propre logement, le contribuable peut faire valoir une déduction forfaitaire au lieu du montant effectif de ces frais et primes. Le Conseil d'Etat arrête ces déductions forfaitaires;(1)
@@ -309,26 +309,26 @@ Sont déduits du revenu :
 
 ### Art. 35(7) Déduction pour frais de garde des enfants <a id="art-35"></a>
 
-Un montant de 4 000 F au plus par enfant dont la garde est assurée par un tiers est déduit du revenu si l’enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l’activité lucrative, la formation ou l’incapacité de gain du contribuable.
+Un montant de 4 000 francs au plus par enfant dont la garde est assurée par un tiers est déduit du revenu si l’enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l’activité lucrative, la formation ou l’incapacité de gain du contribuable.
 
 ### Art. 36 Déduction en cas d’activité lucrative des deux conjoints <a id="art-36"></a>
 
-Lorsque les époux vivent en ménage commun, un montant de 500 F est déduit du produit du travail le plus bas qu'obtient l'un des conjoints pour une activité indépendante de la profession, du commerce ou de l'entreprise de l'autre; une déduction analogue est accordée lorsque l'un des conjoints fournit un travail important pour seconder l'autre dans sa profession, son commerce ou son entreprise.
+Lorsque les époux vivent en ménage commun, un montant de 500 francs est déduit du produit du travail le plus bas qu'obtient l'un des conjoints pour une activité indépendante de la profession, du commerce ou de l'entreprise de l'autre; une déduction analogue est accordée lorsque l'un des conjoints fournit un travail important pour seconder l'autre dans sa profession, son commerce ou son entreprise.
 
 ### Art. 36A(4) Gains de loterie <a id="art-36a"></a>
 
-Sont déduits des gains de loterie ou d’opérations analogues (art. 26, lettre e) 5% à titre de mise, mais au plus 5 000 F.
+Sont déduits des gains de loterie ou d’opérations analogues (art. 26, lettre e) 5% à titre de mise, mais au plus 5 000 francs.
 
 ### Art. 36B(8) Frais de formation et de perfectionnement à des fins professionnelles <a id="art-36b"></a>
 
-Sont déduits du revenu les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, jusqu’à concurrence de 12 000 F pour autant que le contribuable remplisse l’une des conditions suivantes :
+Sont déduits du revenu les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, jusqu’à concurrence de 12 000 francs pour autant que le contribuable remplisse l’une des conditions suivantes :
 
 - a) il est titulaire d’un diplôme du degré secondaire II;
 - b) il a atteint l’âge de 20 ans et suit une formation visant à l’obtention d’un diplôme autre qu’un premier diplôme du degré secondaire II.
 
 ### Art. 37 Déduction des dons <a id="art-37"></a>
 
-1 Sont déduits du revenu les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% des revenus diminués des déductions prévues aux articles 29 à 36B. Les dons en faveur de la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure.(8) 2 Sont déduits du revenu les cotisations et les versements à concurrence d’un montant de 10 000 F en faveur d’un parti politique, pour autant alternativement que ce parti :
+1 Sont déduits du revenu les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% des revenus diminués des déductions prévues aux articles 29 à 36B. Les dons en faveur de la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure.(8) 2 Sont déduits du revenu les cotisations et les versements à concurrence d’un montant de 10 000 francs en faveur d’un parti politique, pour autant alternativement que ce parti :
 
 - a) soit inscrit au registre des partis conformément à l’article 76a de la loi fédérale sur les droits politiques, du 17 décembre 1976;
 - b) soit représenté au Grand Conseil;
@@ -352,11 +352,11 @@ Ne peuvent pas être déduits les autres frais et dépenses, en particulier :
 
 1 Est déduit du revenu net annuel :
 
-- a) 9 000 F pour chaque charge de famille; dès la période fiscale 2011, ce montant est porté à 10 000 F;
-- b) 4 500 F pour chaque demi-charge de famille; dès la période fiscale 2011, ce montant est porté à 5 000 F. Lorsqu’une personne est à charge de plusieurs contribuables, la déduction est répartie entre ceux-ci. 2 Constituent des charges de famille : Enfants mineurs
-- a) chaque enfant mineur sans activité lucrative ou dont le gain annuel ne dépasse pas 15 333 F (charge entière) ou 23 000 F (demi-charge), pour celui des parents qui en assure l’entretien; Enfants majeurs
-- b) chaque enfant majeur, jusqu'à l’âge de 25 ans révolus, qui est apprenti au bénéfice d’un contrat d’apprentissage ou étudiant régulièrement inscrit dans un établissement d’enseignement secondaire ou supérieur, et dont la fortune ne dépasse pas 87 500 F, lorsqu’il n’a pas un revenu supérieur à 15 333 F (charge entière) ou 23 000 F (demicharge), pour celui des parents qui pourvoit à son entretien; Proches incapables de subvenir entièrement à leurs besoins
-- c) les ascendants et descendants (dans les autres cas que ceux visés aux lettres a et b du présent alinéa), frères, sœurs, oncles, tantes, neveux et nièces, incapables de subvenir entièrement à leurs besoins, qui n'ont pas une fortune supérieure à 87 500 F ni un revenu annuel supérieur à 15 333 F (charge entière) ou à 23 000 F (demi-charge), pour celui de leur proche qui pourvoit à leur entretien.
+- a) 9 000 francs pour chaque charge de famille; dès la période fiscale 2011, ce montant est porté à 10 000 francs;
+- b) 4 500 francs pour chaque demi-charge de famille; dès la période fiscale 2011, ce montant est porté à 5 000 francs. Lorsqu’une personne est à charge de plusieurs contribuables, la déduction est répartie entre ceux-ci. 2 Constituent des charges de famille : Enfants mineurs
+- a) chaque enfant mineur sans activité lucrative ou dont le gain annuel ne dépasse pas 15 333 francs (charge entière) ou 23 000 francs (demi-charge), pour celui des parents qui en assure l’entretien; Enfants majeurs
+- b) chaque enfant majeur, jusqu'à l’âge de 25 ans révolus, qui est apprenti au bénéfice d’un contrat d’apprentissage ou étudiant régulièrement inscrit dans un établissement d’enseignement secondaire ou supérieur, et dont la fortune ne dépasse pas 87 500 francs, lorsqu’il n’a pas un revenu supérieur à 15 333 francs (charge entière) ou 23 000 francs (demi-charge), pour celui des parents qui pourvoit à son entretien; Proches incapables de subvenir entièrement à leurs besoins
+- c) les ascendants et descendants (dans les autres cas que ceux visés aux lettres a et b du présent alinéa), frères, sœurs, oncles, tantes, neveux et nièces, incapables de subvenir entièrement à leurs besoins, qui n'ont pas une fortune supérieure à 87 500 francs ni un revenu annuel supérieur à 15 333 francs (charge entière) ou à 23 000 francs (demicharge), pour celui de leur proche qui pourvoit à leur entretien.
 
 ### Art. 40 Déduction pour bénéficiaires de rentes de l’assurance-vieillesse et survivants ou de l’assurance-invalidité <a id="art-40"></a>
 
@@ -457,7 +457,7 @@ Sont notamment soumis à l’impôt sur la fortune :
 - e) les créances hypothécaires et chirographaires;
 - f) les éléments composant la fortune commerciale;
 - g) les assurances-vie et vieillesse pour leur valeur de rachat;
-- h) les bijoux et l'argenterie, lorsque leur valeur dépasse 2 000 F;
+- h) les bijoux et l'argenterie, lorsque leur valeur dépasse 2 000 francs;
 - i) le cheptel, tant mort que vif.
 
 ### Art. 48 Fortune soumise à usufruit <a id="art-48"></a>
@@ -528,8 +528,8 @@ Les personnes qui, outre les biens soumis à l'impôt dans le canton, possèdent
 
 1 De l’ensemble de la fortune nette déclarée par les contribuables assujettis à l’impôt dans le canton, le département déduit :
 
-- a) 82 200 F pour le contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé; 164 400 F pour les époux vivant en ménage commun et les contribuables célibataires, veufs, séparés de corps ou de fait ou divorcés qui tiennent ménage indépendant avec leur(s) enfant(s) mineur(s) considéré(s) comme charge(s) de famille au sens de la lettre b;
-- b) 41 100 F pour chaque charge de famille au sens des dispositions qui traitent de l’impôt sur le revenu, la fortune personnelle de l’apprenti ou de l’étudiant étant cependant soustraite de cette somme de 41 100 F. 2 Il est en outre accordé une déduction égale à la moitié des éléments de fortune investis dans l’exploitation commerciale, artisanale ou industrielle du contribuable, au prorata de sa participation, mais au maximum 500 000 F. 3 Pour les contribuables qui, indépendamment des biens soumis à l'impôt dans le canton, possèdent hors du canton des biens non soumis à l'impôt cantonal, le département répartit ces déductions proportionnellement à l'actif soumis à l'impôt cantonal par rapport à l'actif total.
+- a) 82 200 francs pour le contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé; 164 400 francs pour les époux vivant en ménage commun et les contribuables célibataires, veufs, séparés de corps ou de fait ou divorcés qui tiennent ménage indépendant avec leur(s) enfant(s) mineur(s) considéré(s) comme charge(s) de famille au sens de la lettre b;
+- b) 41 100 francs pour chaque charge de famille au sens des dispositions qui traitent de l’impôt sur le revenu, la fortune personnelle de l’apprenti ou de l’étudiant étant cependant soustraite de cette somme de 41 100 francs. 2 Il est en outre accordé une déduction égale à la moitié des éléments de fortune investis dans l’exploitation commerciale, artisanale ou industrielle du contribuable, au prorata de sa participation, mais au maximum 500 000 francs. 3 Pour les contribuables qui, indépendamment des biens soumis à l'impôt dans le canton, possèdent hors du canton des biens non soumis à l'impôt cantonal, le département répartit ces déductions proportionnellement à l'actif soumis à l'impôt cantonal par rapport à l'actif total.
 
 ## Section 5 Calcul de l’impôt
 
@@ -671,3 +671,5 @@ Impôts pour les périodes fiscales antérieures à 2010 1 La présente loi s’
 ## 9. n. : 72/11, 72/12; n.t. : 14, 67/2 15.10.2015 01.01.2016
 
 ## 10. n. : 72/13; n.t. : 29/1a, 67/2 17.12.2015 01.01.2017 Entrée en vigueur de la loi 11685 le 1er janvier 2017 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/13/2017 du 03.08.2017, confirmé par Arrêt TF 2C_735/2017, du 06.02.2018)
+
+## 11. n.t. : rectification selon 7C/1, B 2 05 (5/4) 04.09.2018 04.09.2018

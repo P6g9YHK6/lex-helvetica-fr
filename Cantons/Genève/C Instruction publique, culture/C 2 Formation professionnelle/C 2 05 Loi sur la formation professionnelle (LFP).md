@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2018-05-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -54,7 +54,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ### Art. 4 Autorités compétentes <a id="art-4"></a>
 
-1 Le Conseil d’Etat est l’autorité responsable de l’application de la présente loi. Il désigne le département de l’instruction publique, de la culture et du sport (8) (ci-après : département) comme département compétent chargé de l’exécution de la loi fédérale et des dispositions d’application. 2 Sont réservées les compétences dévolues par la loi à d’autres autorités ou aux organisations du monde du travail.
+1 Le Conseil d’Etat est l’autorité responsable de l’application de la présente loi. Il désigne le département de l’instruction publique, de la formation et de la jeunesse (19) (ci-après : département) comme département compétent chargé de l’exécution de la loi fédérale et des dispositions d’application. 2 Sont réservées les compétences dévolues par la loi à d’autres autorités ou aux organisations du monde du travail.
 
 ### Art. 5 Organe d’application <a id="art-5"></a>
 
@@ -389,7 +389,7 @@ La participation financière du canton en matière de contributions intercantona
 - f) mesures d’aide à la formation continue à des fins professionnelles ou à la préparation d’examens supérieurs n’étant pas pris en charge par les subventions cantonales ou fédérales;
 - g) information paritaire donnée aux personnes en formation;
 - h) actions de promotion pour la formation professionnelle et continue;
-- i) mesures incitatives visant à une qualification professionnelle. 5 Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité et de l’économie(14).(2)
+- i) mesures incitatives visant à une qualification professionnelle. 5 Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l'emploi et de la santé(19).
 
 ### Art. 61 Ressources de la fondation(5) <a id="art-61"></a>
 
@@ -622,3 +622,4 @@ a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 | 16. n.t. : 74/3 phr. 1, 75/1, 75/2 | 15.10.2015 | 19.12.2015 |
 | 17. n. : (d. : 17/4 >> 17/6) 17/4, 17/5; n.t. : 18 | 24.02.2017 | 01.05.2017 |
 | 18. n. : 69/3 | 22.09.2017 | 01.05.2018 |
+| 19. n.t. : rectification selon 7C/1, B 2 05 (4/1, 60/5) | 04.09.2018 | 04.09.2018 |

@@ -4,7 +4,7 @@ nr: "L 1 60"
 title: "Loi sur l’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 short: "LaLCPR"
 link: "https://www.lexfind.ch/fe/de/tol/31136"
-version_date: "2017-02-21"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2004-05-29"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ### Art. 2 Autorité compétente <a id="art-2"></a>
 
-Le département de l’environnement, des transports et de l’agriculture(7) (ci‑après : département) est chargé de l’application de la présente loi.
+Le département du territoire(9) (ci-après : département) est chargé de l’application de la présente loi.
 
 ### Art. 3 Définitions <a id="art-3"></a>
 
@@ -88,7 +88,7 @@ Le département de l’environnement, des transports et de l’agriculture(7) (c
 
 ### Art. 14 Effets juridiques <a id="art-14"></a>
 
-1 Les plans localisés de chemin pédestre, fixant le tracé d’un chemin pour piétons ou de randonnée pédestre, ont force obligatoire pour chacun. 2 Les chemins pour piétons ou de randonnée pédestre, à créer ou dont l’accès n’est pas garanti au public, figurant dans un plan localisé de chemin pédestre ou un autre plan d’affectation au sens de l’article 13 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont déclarés d’utilité publique et leur établissement, maintien et remplacement peuvent être assurés par voie d’expropriation selon la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. Lorsque la commune concernée entend exercer son droit d’expropriation, elle soumet le projet d’expropriation au département de l’aménagement, du logement et de l’énergie(7) qui procède conformément aux articles 32 et suivants de cette loi. 3 L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, est applicable. (1) 4 Les restrictions à la propriété foncière en faveur du public peuvent faire l’objet de mentions au registre foncier à la demande du département de l’aménagement, du logement et de l’énergie(7).
+1 Les plans localisés de chemin pédestre, fixant le tracé d’un chemin pour piétons ou de randonnée pédestre, ont force obligatoire pour chacun. 2 Les chemins pour piétons ou de randonnée pédestre, à créer ou dont l’accès n’est pas garanti au public, figurant dans un plan localisé de chemin pédestre ou un autre plan d’affectation au sens de l’article 13 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont déclarés d’utilité publique et leur établissement, maintien et remplacement peuvent être assurés par voie d’expropriation selon la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. Lorsque la commune concernée entend exercer son droit d’expropriation, elle soumet le projet d’expropriation au département(9) qui procède conformément aux articles 32 et suivants de cette loi. 3 L’article 13B de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, est applicable. (1) 4 Les restrictions à la propriété foncière en faveur du public peuvent faire l’objet de mentions au registre foncier à la demande du département (9).
 
 ## Titre III Réalisation, entretien, signalisation des chemins, coordination avec les mesures de circulation et remplacement
 
@@ -131,3 +131,4 @@ Modifications :
 | 6. n.t. : 18 | 04.10.2013 | 01.01.2014 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (2, 14/2, 14/4) | 15.02.2014 | 15.02.2014 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (8/1, 9/1, 13/2) | 21.02.2017 | 21.02.2017 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (2, 14/2, 14/4) | 04.09.2018 | 04.09.2018 |

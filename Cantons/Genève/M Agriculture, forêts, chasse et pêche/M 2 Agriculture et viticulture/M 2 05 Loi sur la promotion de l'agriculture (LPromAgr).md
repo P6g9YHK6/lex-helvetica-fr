@@ -4,7 +4,7 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2016-03-30"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -184,7 +184,7 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 
 ### Art. 31 Contributions des exploitants et perception <a id="art-31"></a>
 
-1 Les contributions visées à l'article 30, alinéa 1, lettre a, sont fixées en fonction de la surface agricole utile et du type de production. Elles s'échelonnent entre 5 et 100 F par hectare. Elles sont affectées au financement d'installations destinées à la promotion ou à la commercialisation de produits agricoles et de services en faveur des exploitants. 2 Les contributions relatives aux produits viti-vinicoles sont fixées dans la loi sur la viticulture, du 17 mars 2000. 3 Ces contributions sont perçues au moyen de bordereaux notifiés par le département et peuvent faire l'objet d'une réclamation auprès du département, dans les 30 jours à compter de leur notification. 4 Elles sont échues dès la notification du bordereau et doivent être acquittées dans les 30 jours suivant l'échéance. 5 Les taxes impayées font l'objet d'une sommation valant titre exécutoire, conformément à l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
+1 Les contributions visées à l'article 30, alinéa 1, lettre a, sont fixées en fonction de la surface agricole utile et du type de production. Elles s'échelonnent entre 5 et 100 francs par hectare. Elles sont affectées au financement d'installations destinées à la promotion ou à la commercialisation de produits agricoles et de services en faveur des exploitants. 2 Les contributions relatives aux produits viti-vinicoles sont fixées dans la loi sur la viticulture, du 17 mars 2000. 3 Ces contributions sont perçues au moyen de bordereaux notifiés par le département et peuvent faire l'objet d'une réclamation auprès du département, dans les 30 jours à compter de leur notification. 4 Elles sont échues dès la notification du bordereau et doivent être acquittées dans les 30 jours suivant l'échéance. 5 Les taxes impayées font l'objet d'une sommation valant titre exécutoire, conformément à l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
 
 ### Art. 32 Commission d'attribution <a id="art-32"></a>
 
@@ -198,7 +198,7 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 
 ### Art. 34 Octroi des prestations <a id="art-34"></a>
 
-1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton. 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire. 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité et de l’économie(4).
+1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton. 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire. 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l'emploi et de la santé(6).
 
 ### Art. 35 Délégation de compétences <a id="art-35"></a>
 
@@ -212,7 +212,7 @@ En cas de non-respect des obligations découlant de la présente loi, le départ
 
 ### Art. 37 Amende administrative <a id="art-37"></a>
 
-1 Les infractions à la présente loi, à ses dispositions d'application et aux mesures ordonnées en vertu de cette législation, sont passibles d'une amende administrative de 100 F à 60 000 F. 2 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. Les sanctions sont applicables directement aux sociétés ou entreprises précitées, lorsqu'il n'apparaît pas, de prime abord, quelles sont les personnes responsables. 3 La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans.
+1 Les infractions à la présente loi, à ses dispositions d'application et aux mesures ordonnées en vertu de cette législation, sont passibles d'une amende administrative de 100 francs à 60 000 francs. 2 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. Les sanctions sont applicables directement aux sociétés ou entreprises précitées, lorsqu'il n'apparaît pas, de prime abord, quelles sont les personnes responsables. 3 La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans.
 
 ### Art. 38 Dispositions pénales <a id="art-38"></a>
 
@@ -261,3 +261,4 @@ Modifications :
 | 3. n.t. : 30/1b | 04.10.2013 | 01.01.2014 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 15.02.2014 | 15.02.2014 |
 | 5. n. : 6A | 29.01.2016 | 30.03.2016 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 04.09.2018 | 04.09.2018 |

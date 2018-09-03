@@ -4,7 +4,7 @@ nr: "I 2 09"
 title: "Loi sur le commerce d’objets usagés ou de seconde main"
 short: "LCOU"
 link: "https://www.lexfind.ch/fe/de/tol/31152"
-version_date: "2014-05-15"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -37,7 +37,7 @@ Les dispositions de la législation sur les armes et les métaux précieux sont 
 
 ## Art. 4 Autorisation préalable <a id="art-4"></a>
 
-1 Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département de la sécurité et de l'économie(7) (ci-après : département). Conditions et délivrance 2 L’autorisation est délivrée à condition que le requérant :
+1 Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département de l'emploi et de la santé (8) (ciaprès : département). Conditions et délivrance 2 L’autorisation est délivrée à condition que le requérant :
 
 - a) soit de nationalité suisse ou titulaire d’un permis d’établissement;
 - b) offre, par ses antécédents et son comportement, des garanties suffisantes pour l’exercice de son commerce;
@@ -80,7 +80,7 @@ Le registre, ainsi que la marchandise, doivent être présentés aux services de
 1 Le département est habilité à percevoir un émolument :
 
 - a) dès le dépôt de la demande d’autorisation et à différer son examen en cas de non-paiement;
-- b) lors du renouvellement de l’autorisation. 2 Le montant de l’émolument est compris entre 50 F et 300 F. 3 La limite maximale de l’émolument est adaptée à l’évolution du coût de la vie, calculée à partir de la date d’entrée en vigueur de la loi, selon l’indice genevois des prix à la consommation.
+- b) lors du renouvellement de l’autorisation. 2 Le montant de l’émolument est compris entre 50 francs et 300 francs. 3 La limite maximale de l’émolument est adaptée à l’évolution du coût de la vie, calculée à partir de la date d’entrée en vigueur de la loi, selon l’indice genevois des prix à la consommation.
 
 ## Art. 13 Sanctions administratives <a id="art-13"></a>
 
@@ -88,7 +88,7 @@ Le registre, ainsi que la marchandise, doivent être présentés aux services de
 
 - a) l’avertissement;
 - b) la suspension de l’autorisation pour 1 à 6 mois;
-- c) le retrait de l’autorisation. 2 Indépendamment du prononcé de telles sanctions, le département peut infliger une amende administrative de 100 F à 20 000 F à toute personne qui enfreint la loi ou ses dispositions d’application. 3 (5) 4 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l’entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables.(1)
+- c) le retrait de l’autorisation. 2 Indépendamment du prononcé de telles sanctions, le département peut infliger une amende administrative de 100 francs à 20 000 francs à toute personne qui enfreint la loi ou ses dispositions d’application. 3 (5) 4 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. La personne morale, la société ou le propriétaire de l’entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables.(1)
 
 ## Art. 14(3) <a id="art-14"></a>
 
@@ -120,3 +120,4 @@ Modifications :
 | 5. a. : 13/3 | 17.11.2006 | 27.01.2007 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 18.05.2010 | 18.05.2010 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 15.05.2014 | 15.05.2014 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 04.09.2018 | 04.09.2018 |

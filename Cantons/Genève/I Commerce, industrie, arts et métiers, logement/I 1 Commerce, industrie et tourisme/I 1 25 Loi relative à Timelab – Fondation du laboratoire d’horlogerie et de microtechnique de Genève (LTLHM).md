@@ -4,7 +4,7 @@ nr: "I 1 25"
 title: "Loi relative à Timelab – Fondation du laboratoire d’horlogerie et de microtechnique de Genève"
 short: "LTLHM"
 link: "https://www.lexfind.ch/fe/de/tol/31628"
-version_date: "2016-01-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "1959-10-23"
 source_format: "pdf"
@@ -36,10 +36,10 @@ Afin de répondre aux besoins avérés depuis 1886 de certification de haute qua
 
 1 Le Laboratoire estconstitué en une fondation de droit privé. 2 Le conseil de fondation compte 9 membres désignés par le Conseil d'Etat, dont :
 
-- a) 3 représentants proposés par le département de l'instruction publique, de la culture et du sport (1), dont au moins 1 proposé par l'école d'horlogerie du centre de formation professionnelle technique et 1 proposé par la Haute école de Genève;
-- b) 2 représentants proposés par le département de la sécurité et de l’économie (3);
-- c) 1 représentant proposé par le département des finances;
-- d) 3 représentants des milieux horlogers genevois proposés par l'Union des fabricants d'horlogerie de Genève, Vaud et Valais. 3 Le siège est dans le canton de Genève. 4 La présidence est assurée par l'un des représentants proposés par le département de l'instruction publique, de la culture et du sport (1). 5 Le conseil de fondation soumet le règlement d'organisation ainsi que les conditions générales de travail du personnel assermenté pour approbation au Conseil d'Etat. 6 Le directeur ou la directrice du Laboratoire de même que les présidents ou présidentes des commissions techniques et scientifique peuvent être appelés à participer aux séances avec voix consultative.
+- a) 3 représentants proposés par le département de l'instruction publique, de la formation et de la jeunesse (6), dont au moins 1 proposé par l'école d'horlogerie du centre de formation professionnelle technique et 1 proposé par la Haute école de Genève;
+- b) 2 représentants proposés par le département de l'emploi et de la santé (6);
+- c) 1 représentant proposé par le département des finances et des ressources humaines (6);
+- d) 3 représentants des milieux horlogers genevois proposés par l'Union des fabricants d'horlogerie de Genève, Vaud et Valais. 3 Le siège est dans le canton de Genève. 4 La présidence est assurée par l'un des représentants proposés par le département de l'instruction publique, de la formation et de la jeunesse (6). 5 Le conseil de fondation soumet le règlement d'organisation ainsi que les conditions générales de travail du personnel assermenté pour approbation au Conseil d'Etat. 6 Le directeur ou la directrice du Laboratoire de même que les présidents ou présidentes des commissions techniques et scientifique peuvent être appelés à participer aux séances avec voix consultative.
 
 ## Art. 4 Principes de rémunération <a id="art-4"></a>
 
@@ -83,7 +83,7 @@ L'activité de l'unité de compétences en horlogerie et en microtechnique est p
 
 ## Art. 13 Exécution <a id="art-13"></a>
 
-Le département de l'instruction publique, de la culture et du sport (1) est chargé de l'exécution de la présente loi.
+Le département de l'instruction publique, de la formation et de la jeunesse (6) est chargé de l'exécution de la présente loi.
 
 ## Art. 14 Clause abrogatoire <a id="art-14"></a>
 
@@ -107,3 +107,4 @@ Modifications :
 | 3. n.t. : rectification selon 7C/1, B 2 05 (3/2b) | 15.05.201415.05.2014 |
 | 4. n.t. : 3°cons. | 17.09.2015 | 01.01.2016 |
 | 5. n.t. : 6/1, 8 | 15.10.2015 | 19.12.2015 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (3/2a, 3/2b, 3/2c, 3/4, 13) | 04.09.2018 | 04.09.2018 |

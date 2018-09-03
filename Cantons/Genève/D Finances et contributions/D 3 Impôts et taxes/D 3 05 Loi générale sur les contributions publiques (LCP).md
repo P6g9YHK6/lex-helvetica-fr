@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2017-07-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -129,7 +129,7 @@ Imposition prorogée 1 L’imposition est prorogée en cas d’aliénation en ra
 
 #### Art. 82(187) Calcul du bénéfice <a id="art-82"></a>
 
-1 Le bénéfice ou gain imposable est constitué par la différence entre la valeur d’aliénation et la valeur d’acquisition. Valeur d’acquisition 2 La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut de prix, à sa valeur vénale. 3 Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée de possession. 4 Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits. 5 Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit considérée comme valeur d'acquisition la valeur fiscale 5 ans avant l'aliénation s'il s'agit d'un immeuble locatif au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la valeur fiscale 10 ans avant l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.(231) Valeur d’aliénation 6 La valeur d’aliénation est égale au prix de vente diminué des impenses que l’aliénateur a supportées à cette occasion. 7 Le prix de vente comprend l’ensemble des prestations de tout genre auxquelles l’acquéreur s’oblige à l’égard de l’aliénateur. Impenses 8 Sont considérés comme impenses les frais liés à l’acquisition ou à l’aliénation de l’immeuble et les dépenses qui en ont augmenté la valeur. Immeuble figurant dans les comptes 9 Lorsque l’immeuble appartient à une personne morale ou à une personne physique astreinte à tenir des livres dans les comptes de laquelle il figure, le bénéfice ou gain imposable correspond à la différence entre la valeur d’aliénation et le montant pour lequel l’immeuble figure dans les comptes. Les alinéas 2 à 5 et 8 de la présente disposition ne s’appliquent pas.(199)
+1 Le bénéfice ou gain imposable est constitué par la différence entre la valeur d’aliénation et la valeur d’acquisition. Valeur d’acquisition 2 La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut de prix, à sa valeur vénale. 3 Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée de possession. 4 Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances et des ressources humaines(248) (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits. 5 Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit considérée comme valeur d'acquisition la valeur fiscale 5 ans avant l'aliénation s'il s'agit d'un immeuble locatif au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la valeur fiscale 10 ans avant l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.(231) Valeur d’aliénation 6 La valeur d’aliénation est égale au prix de vente diminué des impenses que l’aliénateur a supportées à cette occasion. 7 Le prix de vente comprend l’ensemble des prestations de tout genre auxquelles l’acquéreur s’oblige à l’égard de l’aliénateur. Impenses 8 Sont considérés comme impenses les frais liés à l’acquisition ou à l’aliénation de l’immeuble et les dépenses qui en ont augmenté la valeur. Immeuble figurant dans les comptes 9 Lorsque l’immeuble appartient à une personne morale ou à une personne physique astreinte à tenir des livres dans les comptes de laquelle il figure, le bénéfice ou gain imposable correspond à la différence entre la valeur d’aliénation et le montant pour lequel l’immeuble figure dans les comptes. Les alinéas 2 à 5 et 8 de la présente disposition ne s’appliquent pas.(199)
 
 #### Art. 83(187) Autres gains <a id="art-83"></a>
 
@@ -1071,7 +1071,7 @@ Tout retard donne lieu à une amende de 10 F, laquelle est triplée s’il se pr
 
 #### Art. 253 Obligation de communiquer <a id="art-253"></a>
 
-1 Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux poursuites, l’office des faillites et le directeur du registre foncier ne peuvent refuser de communiquer au directeur de l’enregistrement leurs répertoires et minutes, toutefois sans déplacement et en présence des dépositaires. Dispositions à cause de mort 2 Sont exceptés de cette communication, les testaments et autres actes de dispositions de biens pour cause de mort, du vivant des testateurs.
+1 Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux poursuites, l’office des faillites et le directeur de l'office du registre foncier (248) ne peuvent refuser de communiquer au directeur de l’enregistrement leurs répertoires et minutes, toutefois sans déplacement et en présence des dépositaires. Dispositions à cause de mort 2 Sont exceptés de cette communication, les testaments et autres actes de dispositions de biens pour cause de mort, du vivant des testateurs.
 
 #### Art. 254 Déclaration préalable des ventes aux enchères <a id="art-254"></a>
 
@@ -1145,7 +1145,7 @@ Le débiteur des droits de succession et d’enregistrement peut recourir au Tri
 
 #### Art. 266 Avance des frais <a id="art-266"></a>
 
-Le département de la sécurité et de l’économie (243) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité(248) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 
 #### Art. 267 Recouvrement <a id="art-267"></a>
 
@@ -1640,7 +1640,7 @@ La taxe est recouvrée par l'administration fiscale.
 
 #### Art. 391(237) Autorité de taxation et de perception <a id="art-391"></a>
 
-L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département des finances, soit pour lui l'administration fiscale cantonale.
+L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département des finances et des ressources humaines (248), soit pour lui l'administration fiscale cantonale.
 
 #### Art. 392(237) Principes <a id="art-392"></a>
 
@@ -1664,7 +1664,7 @@ L'impôt sur les chiens s'élève à :
 
 #### Art. 395(237) Collaboration entre autorités <a id="art-395"></a>
 
-1 Le département chargé du service de la consommation et des affaires vétérinaires transmet au département des finances les données nécessaires à la taxation et à la perception de l'impôt. 2 Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données visée à l'article 34 de la loi sur les chiens, du 18 mars 2011. 3 Les départements concernés se communiquent toute information nécessaire à la mise à jour du fichier mentionné à l'alinéa 2 et au prélèvement correct de l'impôt.
+1 Le département chargé du service de la consommation et des affaires vétérinaires transmet au département des finances et des ressources humaines (248) les données nécessaires à la taxation et à la perception de l'impôt. 2 Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données visée à l'article 34 de la loi sur les chiens, du 18 mars 2011. 3 Les départements concernés se communiquent toute information nécessaire à la mise à jour du fichier mentionné à l'alinéa 2 et au prélèvement correct de l'impôt.
 
 #### Art. 396(237) Autres dispositions applicables <a id="art-396"></a>
 
@@ -1690,7 +1690,7 @@ Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présen
 
 #### Art. 404(166) Perception <a id="art-404"></a>
 
-L’impôt est perçu par le département de l’environnement, des transports et de l’agriculture(243) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département des infrastructures(248) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 
 #### Art. 405(166) Montant <a id="art-405"></a>
 
@@ -1961,7 +1961,7 @@ Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du 
 
 #### Art. 456(167) Obligation des compagnies d’assurance <a id="art-456"></a>
 
-Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances (184), le montant de la somme assurée l’année précédente.
+Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances et des ressources humaines (248), le montant de la somme assurée l’année précédente.
 
 #### Art. 457(81) Répartition <a id="art-457"></a>
 
@@ -2477,3 +2477,5 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 246\. n. : (d. : 295A/4 >> 295A/5) 295A/4 23.09.2016 19.11.2016
 
 247\. n.t. : 421 13.10.2016 01.07.2017
+
+248\. n.t. : rectification selon 7C/1, B 2 05 (82/4, 253/1, 266, 391, 395/1, 404, 456) 04.09.2018 04.09.2018

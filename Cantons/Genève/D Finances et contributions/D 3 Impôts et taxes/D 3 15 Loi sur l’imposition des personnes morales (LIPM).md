@@ -4,7 +4,7 @@ nr: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 short: "LIPM"
 link: "https://www.lexfind.ch/fe/de/tol/31293"
-version_date: "2016-03-30"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2004-12-16"
 source_format: "pdf"
@@ -89,7 +89,7 @@ Les personnes morales sont assujetties à l’impôt à raison de leur rattachem
 - g) les personnes morales qui visent des buts cultuels dans le canton ou sur le plan suisse, sur le bénéfice et le capital exclusivement et irrévocablement affectés à ces buts;
 - h) les Etats étrangers, sur leurs immeubles suisses affectés exclusivement à l’usage direct de leurs représentations diplomatiques et consulaires, ainsi que les bénéficiaires institutionnels d’exemptions fiscales visés à l’article 2, alinéa 1, de la loi fédérale sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu’Etat hôte, du 22 juin 2007, pour les immeubles dont ils sont propriétaires et qui sont occupés par leurs services;(12)
 - i) les placements collectifs qui possèdent des immeubles en propriété directe, dans la mesure où les investisseurs sont exclusivement des institutions de prévoyance professionnelle au sens de la lettre e ou des caisses indigènes d’assurance sociale et de compensation au sens de la lettre d, exonérées de l’impôt;(12)
-- j) les entreprises de transport et d’infrastructure titulaires d’une concession de la Confédération qui reçoivent des indemnités pour cette activité ou qui doivent, du fait de leur concession, maintenir toute l’année un service d’importance nationale; les gains qui sont issus d’une activité soumise à concession et sont disponibles librement sont également exonérés de l’impôt; les exploitations annexes et les biens fonciers qui n’ont pas de relation nécessaire avec l’activité soumise à concession sont cependant exclus de cette exonération.(12) 2 Les personnes morales mentionnées à l’alinéa 1, lettres d à g et i, sont toutefois soumises dans tous les cas à l’impôt sur les gains immobiliers. Les dispositions relatives aux biens acquis en remploi, aux amortissements, aux provisions et à la déduction des pertes s’appliquent par analogie.(12) 3 Le département des finances statue sur l’exonération des personnes morales visées à l’alinéa 1, lettres d à i. Les décisions fondées sur le présent alinéa peuvent être contestées immédiatement. Les titres IV à VI de la 2e partie de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie. (12)
+- j) les entreprises de transport et d’infrastructure titulaires d’une concession de la Confédération qui reçoivent des indemnités pour cette activité ou qui doivent, du fait de leur concession, maintenir toute l’année un service d’importance nationale; les gains qui sont issus d’une activité soumise à concession et sont disponibles librement sont également exonérés de l’impôt; les exploitations annexes et les biens fonciers qui n’ont pas de relation nécessaire avec l’activité soumise à concession sont cependant exclus de cette exonération.(12) 2 Les personnes morales mentionnées à l’alinéa 1, lettres d à g et i, sont toutefois soumises dans tous les cas à l’impôt sur les gains immobiliers. Les dispositions relatives aux biens acquis en remploi, aux amortissements, aux provisions et à la déduction des pertes s’appliquent par analogie.(12) 3 Le département des finances et des ressources humaines(13) statue sur l’exonération des personnes morales visées à l’alinéa 1, lettres d à i. Les décisions fondées sur le présent alinéa peuvent être contestées immédiatement. Les titres IV à VI de la 2e partie de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie. (12)
 
 ## Section 6 Allégements fiscaux
 
@@ -210,7 +210,7 @@ L’impôt dû par les associations, fondations, placements collectifs de capita
 
 Taux de la tranche Impôt maximum de la tranche Impôt total Bénéfice (tranches)
 
-| F | % | F | F |
+| francs | % | francs | francs |
 |---|---|---|---|
 | 1 à 40 000 | 5 | 2 000 | 2 000 |
 | 40 001 à 70 000 | 5,5 | 1 650 | 3 650 |
@@ -260,7 +260,7 @@ L’impôt sur le capital propre est de 1,8‰. Pour les sociétés et coopérat
 
 ### Art. 34 Holding <a id="art-34"></a>
 
-Les sociétés holdings sont soumises à l’impôt annuel de 0,3‰ sur leur capital propre.
+Les sociétés holdings sont soumises à l’impôt annuel de 0,3‰sur leur capital propre.
 
 ### Art. 35 Sociétés auxiliaires <a id="art-35"></a>
 
@@ -272,7 +272,7 @@ Le capital propre des associations, fondations, placements collectifs de capitau
 
 Taux de la tranche Impôt maximum de la tranche Impôt total Tranches
 
-| F | ‰ | F | F |
+| francs | ‰ | francs | francs |
 |---|---|---|---|
 | à | 50 000 | 0,75 | 37,50 | 37,50 |
 | 50 001 à | 150 000 | 100,00 | 137,50 |
@@ -286,7 +286,7 @@ Taux de la tranche Impôt maximum de la tranche Impôt total Tranches
 
 ### Art. 36A(10) Réduction de l’impôt sur le capital <a id="art-36a"></a>
 
-L’impôt sur le capital, calculé selon les dispositions des articles 33 à 36, est réduit du montant de l’impôt sur le bénéfice calculé selon les articles 20 à 25. La réduction ne peut toutefois excéder 8 500 F.
+L’impôt sur le capital, calculé selon les dispositions des articles 33 à 36, est réduit du montant de l’impôt sur le bénéfice calculé selon les articles 20 à 25. La réduction ne peut toutefois excéder 8 500 francs.
 
 ## Chapitre IV Imposition dans le temps
 
@@ -363,3 +363,6 @@ n.t. : 21/2, 21/3c, 23/1 phr. 1, 23/1c; a. : 21/3a
 | 12. n. : 9/1i, 9/1j, 12/2, 12/3, 13/2, 16A, 16B, 17/3, 17/4, 19/3; | 29.01.2016 | 30.03.2016 |
 
 n.t. : 1/3, 2, 4/5, 6/3, 7, 8/1, 9/1f, 9/1h, 9/2, 9/3, 12/1 phr. 1, 12/1d, 12/1h, 13/1c, 14, 16, 18 (note), 18/3, 37/3; Remplacement de « fonds de placement » par « placements collectifs de capitaux » : 25 (note), 25, 32 (note), 32/1, 32/2, 36 (note), 36 phr. 1; a. : 12/1c, 13/1e, 15
+
+| 13. n.t. : rectification selon 7C/1, B 2 05 (9/3) | 04.09.2018 | 04.09.2018 |
+|---|---|---|

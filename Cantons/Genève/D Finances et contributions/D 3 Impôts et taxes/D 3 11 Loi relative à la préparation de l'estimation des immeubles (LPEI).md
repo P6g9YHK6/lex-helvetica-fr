@@ -4,7 +4,7 @@ nr: "D 3 11"
 title: "Loi relative à la préparation de l'estimation des immeubles"
 short: "LPEI"
 link: "https://www.lexfind.ch/fe/de/tol/31698"
-version_date: "2014-06-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 But et champ d'application <a id="art-1"></a>
 
-1 La présente loi a pour but de préparer l'estimation des immeubles selon les principes prévus par la loi fédérale sur l'harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990. 2 A cette fin, le département des finances (ci-après : département) est autorisé à collecter auprès des propriétaires et usufruitiers d'immeubles les données nécessaires à leur estimation. 3 La collecte de données visée à l'alinéa 2 concerne :
+1 La présente loi a pour but de préparer l'estimation des immeubles selon les principes prévus par la loi fédérale sur l'harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990. 2 A cette fin, le département des finances et des ressources humaines(1) (ci-après : département) est autorisé à collecter auprès des propriétaires et usufruitiers d'immeubles les données nécessaires à leur estimation. 3 La collecte de données visée à l'alinéa 2 concerne :
 
 - a) les immeubles non locatifs – dits estimés – au sens de l'article 52, alinéa 2, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009;
 - b) les immeubles agricoles au sens de l'article 50, lettre c, de cette même loi. 4 La présente loi ne déploie aucun effet sur les valeurs fiscales des immeubles visés à l'alinéa 3 du présent article, qui demeurent régies par les articles 50 et suivants de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, ainsi que par la loi sur les estimations fiscales de certains immeubles, du 29 novembre 2012.
@@ -35,7 +35,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 3 Sanctions administratives – Violation de l'obligation de collaborer <a id="art-3"></a>
 
-Celui qui, malgré sommation, aura manqué intentionnellement ou par négligence aux obligations qui lui incombaient en vertu de l'article 2 sera puni d'une amende de 1 000 F au plus; dans les cas graves ou en cas de récidive, l'amende sera de 10 000 F au plus.
+Celui qui, malgré sommation, aura manqué intentionnellement ou par négligence aux obligations qui lui incombaient en vertu de l'article 2 sera puni d'une amende de 1 000 francs au plus; dans les cas graves ou en cas de récidive, l'amende sera de 10 000 francs au plus.
 
 ### Art. 4 Procédures de réclamation et de recours <a id="art-4"></a>
 
@@ -57,4 +57,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ## L relative à la préparation de l’estimation des immeubles
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (1/2) | 04.09.2018 | 04.09.2018 |
+|---|---|---|

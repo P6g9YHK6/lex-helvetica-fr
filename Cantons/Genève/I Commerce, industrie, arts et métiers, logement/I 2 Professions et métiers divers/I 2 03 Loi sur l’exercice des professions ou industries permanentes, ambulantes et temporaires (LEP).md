@@ -4,7 +4,7 @@ nr: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 short: "LEP"
 link: "https://www.lexfind.ch/fe/de/tol/31330"
-version_date: "2014-05-15"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 <a id="art-1"></a>
 
-1 Toute personne qui, pour la première fois, exerce à domicile une profession libérale, commerciale ou industrielle, ou qui la reprend après l’avoir précédemment exercée, doit, au préalable, se faire inscrire au département des finances(10). Les étrangers doivent, en outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un permis d’établissement. 2 C’est sous réserve des dispositions spéciales régissant certaines professions, ainsi que de l’inscription au registre du commerce dans les cas prévus par la loi.
+1 Toute personne qui, pour la première fois, exerce à domicile une profession libérale, commerciale ou industrielle, ou qui la reprend après l’avoir précédemment exercée, doit, au préalable, se faire inscrire au département des finances et des ressources humaines(17). Les étrangers doivent, en outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un permis d’établissement. 2 C’est sous réserve des dispositions spéciales régissant certaines professions, ainsi que de l’inscription au registre du commerce dans les cas prévus par la loi.
 
 ## Section 1 Conditions
 
@@ -42,7 +42,7 @@ Les formalités qui précèdent doivent être accomplies avant l’ouverture du 
 
 ### Art. 4(11) <a id="art-4"></a>
 
-L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de la sécurité et de l'économie (16) (ci-après : département).
+L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de l'emploi et de la santé (17) (ci-après : département).
 
 ## Section 1 Professions ambulantes
 
@@ -101,7 +101,7 @@ Lorsqu’un liquidateur, déballeur ou étalagiste occupe dans le canton plusieu
 
 ### Art. 13(4) <a id="art-13"></a>
 
-1 Par arrêté spécial, le département peut, en cas de fête, accorder des patentes temporaires de colportage, d’étalage et de déballage à prix réduit et fixer les conditions de celles-ci. 2 Cette taxe est proportionnée à l’importance du commerce à imposer; elle ne peut en aucun cas être inférieure à 5 F (sous réserve d’une réduction de 50% pour les personnes domiciliées dans le canton depuis 3 ans au moins).
+1 Par arrêté spécial, le département peut, en cas de fête, accorder des patentes temporaires de colportage, d’étalage et de déballage à prix réduit et fixer les conditions de celles-ci. 2 Cette taxe est proportionnée à l’importance du commerce à imposer; elle ne peut en aucun cas être inférieure à 5 francs (sous réserve d’une réduction de 50% pour les personnes domiciliées dans le canton depuis 3 ans au moins).
 
 ## Section 7 Refus et retrait de la patente
 
@@ -149,9 +149,9 @@ Ire classe : par mois 400 F
 
 pour 3 mois 1 000 F
 
-IIe classe : par mois 100 F
+IIe classe : par mois 100 F pour 3 mois 250 F
 
-pour 3 mois 250 F pour 1 semestre 400 F
+pour 1 semestre 400 F
 
 pour 1 année 700 F
 
@@ -278,19 +278,19 @@ Par mois 25 à 375 F
 
 ### Art. 26(4) <a id="art-26"></a>
 
-1 Le prix des patentes pour la vente des spiritueux est fixé à 150 F. 2 Toutefois, ces patentes peuvent être délivrées à prix réduit ou gratuitement aux négociants non établis dans le canton de Genève qui prouvent, par une déclaration officielle, qu’ils possèdent une patente de vente au détail des spiritueux dans leur canton de domicile et que ce canton accorde la même faveur dans des cas analogues aux négociants genevois. 3 Elles sont, d’autre part, toujours délivrées gratuitement aux négociants, établis dans le canton de Genève, qui justifient par une déclaration de l’autorité cantonale ou communale compétente qu’ils sont déjà soumis au droit d’inscription cantonal ou à une taxe municipale d’industrie. (Cette justification doit être mentionnée sur la patente avec l’indication du montant de ce droit ou de cette taxe). 4 Dans le cas où la patente est délivrée gratuitement, il est perçu un émolument fixe de 5 F.
+1 Le prix des patentes pour la vente des spiritueux est fixé à 150 francs. 2 Toutefois, ces patentes peuvent être délivrées à prix réduit ou gratuitement aux négociants non établis dans le canton de Genève qui prouvent, par une déclaration officielle, qu’ils possèdent une patente de vente au détail des spiritueux dans leur canton de domicile et que ce canton accorde la même faveur dans des cas analogues aux négociants genevois. 3 Elles sont, d’autre part, toujours délivrées gratuitement aux négociants, établis dans le canton de Genève, qui justifient par une déclaration de l’autorité cantonale ou communale compétente qu’ils sont déjà soumis au droit d’inscription cantonal ou à une taxe municipale d’industrie. (Cette justification doit être mentionnée sur la patente avec l’indication du montant de ce droit ou de cette taxe). 4 Dans le cas où la patente est délivrée gratuitement, il est perçu un émolument fixe de 5 francs.
 
 ## Section 5 Appareils et distributeurs automatiques
 
 ### Art. 27(9) <a id="art-27"></a>
 
-La taxe annuelle, non fractionnable, est de 30 à 100 F; toutefois, pour les distributeurs automatiques basés sur le jeu d’argent autorisé en vertu de l’article 14, alinéa 1, lettre e, de la présente loi, la taxe est de 500 à 1 500 F.
+La taxe annuelle, non fractionnable, est de 30 à 100 francs; toutefois, pour les distributeurs automatiques basés sur le jeu d’argent autorisé en vertu de l’article 14, alinéa 1, lettre e, de la présente loi, la taxe est de 500 à 1 500 francs.
 
 ## Section 6 Patentes pour marchandises énumérées à l’article 6, alinéa 2, lettre b
 
 ### Art. 28(4) <a id="art-28"></a>
 
-1 La taxe est annuelle. Elle est délivrée au nom du tenancier du commerce principal, alors même que le commerce accessoire est exercé par une tierce personne. 2 Taxe : 15 à 300 F, suivant l’importance du commerce principal. 3 Son paiement ne peut être fractionné.
+1 La taxe est annuelle. Elle est délivrée au nom du tenancier du commerce principal, alors même que le commerce accessoire est exercé par une tierce personne. 2 Taxe : 15 à 300 francs, suivant l’importance du commerce principal. 3 Son paiement ne peut être fractionné.
 
 ## Section 7 Exonération partielle
 
@@ -357,3 +357,4 @@ Création du rs/GE
 | 14. n.t. : rectification selon 7C/1, B 2 05 (4) | 18.05.2010 | 18.05.2010 |
 | 15. a. : 12/2 phr. 2 | 27.11.2011 | 01.01.2013 |
 | 16. n.t. : rectification selon 7C/1, B 2 05 (4) | 15.05.2014 | 15.05.2014 |
+| 17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4) | 04.09.2018 | 04.09.2018 |

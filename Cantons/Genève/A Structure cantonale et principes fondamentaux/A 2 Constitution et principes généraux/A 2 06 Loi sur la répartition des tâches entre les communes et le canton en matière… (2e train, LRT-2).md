@@ -4,7 +4,7 @@ nr: "A 2 06"
 title: "Loi sur la répartition des tâches entre les communes et le canton en matière de culture (2e train)"
 short: "LRT-2"
 link: "https://www.lexfind.ch/fe/de/tol/32020"
-version_date: "2018-04-21"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2017-01-01"
 source_format: "pdf"
@@ -39,7 +39,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 - a) l'aide à la diffusion et au rayonnement aux plans intercantonal et international, sous réserve des soutiens prévus à l'article 4, alinéa 1, de la présente loi;
 - b) le soutien au domaine du livre, à savoir l'aide ponctuelle ainsi que l'aide aux institutions du livre et de l'édition, à l'exception des prix et des bourses visés à l'article 4, alinéa 2, de la présente loi;
-- c) l'approbation des mesures d'accès à la culture proposées aux élèves du département de l'instruction publique, de la culture et du sport au sens de l'article 10 de la loi sur l'instruction publique, du 17 septembre 2015;
+- c) l'approbation des mesures d'accès à la culture proposées aux élèves du département de l’instruction publique, de la formation et de la jeunesse (2) au sens de l'article 10 de la loi sur l'instruction publique, du 17 septembre 2015;
 - d) le maintien et le développement des formations artistiques de base et professionnelles au sens de l'article 106 de la loi sur l'instruction publique, du 17 septembre 2015, de la loi sur l'université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013. 2 Le canton est exclusivement compétent pour le subventionnement des institutions et manifestations suivantes : – le Concours international de Genève; – la Fédération Mondiale des Concours Internationaux de Musique; – le Musée international de la Croix-Rouge et du Croissant-Rouge; – la Fondation Martin Bodmer; – la Fondation romande pour le cinéma (Cinéforom); – les Rencontres internationales de Genève; – l’Association pour le patrimoine industriel. 3 Le canton peut, de manière exceptionnelle, soutenir d'autres initiatives en matière culturelle, à l'exception des domaines relevant des compétencesexclusives des communes selon la présente loi.
 
 ### Art. 4 Compétences conjointes du canton et des communes <a id="art-4"></a>
@@ -79,7 +79,8 @@ La présente loi entre en vigueur le 1 er janvier 2017.
 
 ## L sur la répartition des tâches entre les communes et le canton en matière de culture (2e train)
 
-Modification :
+Modifications :
 
 | 1. n. : 4/5 | 23.02.2018 | 21.04.2018 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (3/1c) | 04.09.2018 | 04.09.2018 |

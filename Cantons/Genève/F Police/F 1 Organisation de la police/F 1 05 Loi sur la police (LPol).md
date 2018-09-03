@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2018-07-28"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -39,7 +39,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Subordination de la police <a id="art-2"></a>
 
-1 La police est placée sous l’autorité du Conseil d’Etat, soit pour lui le chef du département de la sécurité et de l’économie (ci-après : département). 2 Elle est soumise à la surveillance et aux instructions du Ministère public dans l’exercice des activités de police judiciaire, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : code de procédure pénale; CPP).
+1 La police est placée sous l’autorité du Conseil d’Etat, soit pour lui le chef du département de la sécurité (4) (ci-après : département). 2 Elle est soumise à la surveillance et aux instructions du Ministère public dans l’exercice des activités de police judiciaire, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : code de procédure pénale; CPP).
 
 ### Art. 3 Conseil consultatif de sécurité <a id="art-3"></a>
 
@@ -401,7 +401,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 1 Jusqu’à l’entrée en vigueur d’une nouvelle grille salariale ayant fait l’objet d’une négociation avec les organisations représentatives du personnel, les éléments suivants, tels que prévus en faveur des policiers par les articles 47 et 52 de la loi sur la police, du 26 octobre 1957, sont maintenus :
 
 - a) indemnité pour risques inhérents à la fonction;
-- b) assurance-maladie. Modifications du 25 mai 2018 2 La prise en charge de l’assurance-maladie, au sens de l’alinéa 1, lettre b, est remplacée, dès le 1 er janvier 2019, par le paiement d’une indemnité forfaitaire mensuelle de 583,30 F, pour les collaborateurs qui remplissent l’une des conditions suivantes :
+- b) assurance-maladie. Modifications du 25 mai 2018 2 La prise en charge de l’assurance-maladie, au sens de l’alinéa 1, lettre b, est remplacée, dès le 1 er janvier 2019, par le paiement d’une indemnité forfaitaire mensuelle de 583,30 francs, pour les collaborateurs qui remplissent l’une des conditions suivantes :
 - a) policiers au bénéfice d’une lettre d’engagement au 1er janvier 2018;
 - b) assistants de sécurité publique de niveau 4 au bénéfice d’une lettre d’engagement au 1 er janvier 2018;
 - c) policiers ayant terminé au plus tard le 31 décembre 2018 l’école de police commencée en 2017;
@@ -409,18 +409,16 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
-09.09.2014 01.05.2016
+## F 1 05 L sur la police 09.09.2014 01.05.2016
 
-## L sur la police
+## Modifications et commentaire :
 
-Modifications et commentaire :
+## a. ad 56, 57, 58 : (autre date d​entrée en vigueur) 09.09.2014 01.03.2017
 
-| a. ad 56, 57, 58 : (autre date d’entrée en vigueur) | 09.09.2014 | 01.03.2017 |
-|---|---|---|
-| 1. a. : 44 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/11/2016) | 17.11.2016 | 17.11.2016 |
-| 2. n. : 56/4, 56/5, 57/2, 57/3, 57/4; | 24.11.2016 | 01.03.2017 |
+## 1. a. : 44 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/11/2016) 17.11.2016 17.11.2016
 
-n.t. : 56/1a, 56/3, 57/1 phr. 1, 57/1a, 58/1 phr. 1, 58/1a, 58/2, 58/3, 58/4, 58/5; a. : 67/2
+## 2. n. : 56/4, 56/5, 57/2, 57/3, 57/4; 24.11.2016 01.03.2017 n.t. : 56/1a, 56/3, 57/1 phr. 1, 57/1a, 58/1 phr. 1, 58/1a, 58/2, 58/3, 58/4, 58/5; a. : 67/2
 
-| 3. n. : 67/2, 67/3, 67/4 | 25.05.2018 | 28.07.2018 |
-|---|---|---|
+## 3. n. : 67/2, 67/3, 67/4 25.05.2018 28.07.2018
+
+## 4. n.t. : rectification selon 7C/1, B 2 05 (2/1) 04.09.2018 04.09.2018

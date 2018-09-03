@@ -4,7 +4,7 @@ nr: "E 6 10"
 title: "Loi sur la profession d’avocat"
 short: "LPAv"
 link: "https://www.lexfind.ch/fe/de/tol/31362"
-version_date: "2018-01-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
@@ -132,7 +132,7 @@ En cas d’empêchement, de demande de récusation ou de récusation admise, les
 
 ### Art. 23 Avocats étrangers non membres de l’UE ou de l’AELE <a id="art-23"></a>
 
-1 Le département de la sécurité et de l’économie (12) (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise. 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
+1 Le département de la sécurité(16) (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie devant les tribunaux du canton.(4) L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise. 2 L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
 
 ## Chapitre IV(2) Obtention du brevet d'avocat
 
@@ -187,7 +187,7 @@ Avant de requérir son inscription au registre des avocats stagiaires, la person
 
 ### Art. 30A(2) Ecole d'avocature <a id="art-30a"></a>
 
-1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté de droit de l'Université de Genève. 2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la culture et du sport (9), du département de la sécurité et de l’économie(12), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal. 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 F par semestre et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole. 4 L’Ecole d’avocature peut accorder un prêt ou une exonération de taxe, totale ou partielle, aux étudiants en situation financière particulièrement difficile qui poursuivent normalement leurs études. Le règlement d’application de la présente loi fixe les conditions et modalités d’exonération. 5 L’organisation de l'Ecole d'avocature et les modalités d’examen sont fixées par le règlement d’application de la présente loi.
+1 La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté de droit de l'Université de Genève. 2 Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la formation et de la jeunesse (16), du département de la sécurité(16), du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal. 3 La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 francs par semestre et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole. 4 L’Ecole d’avocature peut accorder un prêt ou une exonération de taxe, totale ou partielle, aux étudiants en situation financière particulièrement difficile qui poursuivent normalement leurs études. Le règlement d’application de la présente loi fixe les conditions et modalités d’exonération. 5 L’organisation de l'Ecole d'avocature et les modalités d’examen sont fixées par le règlement d’application de la présente loi.
 
 ### Art. 31(2) Stage <a id="art-31"></a>
 
@@ -207,7 +207,7 @@ L’avocat stagiaire ne peut faire des actes de procédure et d’instruction, s
 
 - a) avoir obtenu une licence en droit ou un master en droit délivré par une université suisse ou un diplôme équivalent délivré par une université d’un Etat qui a conclu avec la Suisse un accord de reconnaissance mutuelle des diplômes;
 - b) avoir réussi l'examen validant la formation approfondie;
-- c) avoir accompli le stage. 2 L’examen final est subi devant une commission d’examens désignée par l'Ecole d'avocature. Les membres de la commission doivent être titulaires du brevet d'avocat. 3 L'examen final est un examen professionnel vérifiant la maîtrise des compétences juridiques théoriques et pratiques des avocats stagiaires. 4 Le candidat à l'examen final peut se représenter deux fois en cas d'échec. 5 La taxe d'inscription à l'examen final s'élève à 500 F par tentative. 6 L’organisation de la commission d'examens et les modalités d’examen sont fixées par le règlement d’application de la présente loi.
+- c) avoir accompli le stage. 2 L’examen final est subi devant une commission d’examens désignée par l'Ecole d'avocature. Les membres de la commission doivent être titulaires du brevet d'avocat. 3 L'examen final est un examen professionnel vérifiant la maîtrise des compétences juridiques théoriques et pratiques des avocats stagiaires. 4 Le candidat à l'examen final peut se représenter deux fois en cas d'échec. 5 La taxe d'inscription à l'examen final s'élève à 500 francs par tentative. 6 L’organisation de la commission d'examens et les modalités d’examen sont fixées par le règlement d’application de la présente loi.
 
 ### Art. 33B(2) Délai pour réussir l'examen final <a id="art-33b"></a>
 
@@ -237,7 +237,7 @@ Il est interdit à l’avocat de devenir cessionnaire des droits litigieux ou de
 
 ### Art. 37(8) Procédure <a id="art-37"></a>
 
-1 La commission prévue à l'article 36 est saisie par simple lettre. 2 Les travaux ont lieu à huis clos, après convocation de l’avocat et de son client. Ce dernier peut être assisté d’un conseil. 3 La commission peut demander des observations écrites aux magistrats qui ont connu l’affaire. Elle peut exceptionnellement proposer des mesures probatoires. 4 La procédure est gratuite. Dans les cas où les intérêts en jeu, la complexité de la cause, l’ampleur de la procédure ou la quantité du travail qu’elle implique sont importants, la commission peut toutefois prélever un émolument n’excédant pas 5 000 F. Elle peut exiger que la partie requérante en fasse l’avance.
+1 La commission prévue à l'article 36 est saisie par simple lettre. 2 Les travaux ont lieu à huis clos, après convocation de l’avocat et de son client. Ce dernier peut être assisté d’un conseil. 3 La commission peut demander des observations écrites aux magistrats qui ont connu l’affaire. Elle peut exceptionnellement proposer des mesures probatoires. 4 La procédure est gratuite. Dans les cas où les intérêts en jeu, la complexité de la cause, l’ampleur de la procédure ou la quantité du travail qu’elle implique sont importants, la commission peut toutefois prélever un émolument n’excédant pas 5 000 francs. Elle peut exiger que la partie requérante en fasse l’avance.
 
 ### Art. 38(8) <a id="art-38"></a>
 
@@ -571,3 +571,4 @@ n.t. : 41A
 | 13. n.t. : 16/1 | 15.10.2015 | 19.12.2015 |
 | 14. n.t. : 7/a | 25.11.2016 | 01.01.2018 |
 | 15. n.t. : liste des infractions | 09.01.2017 | 09.01.2017 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (23/1, 30A/2) | 04.09.2018 | 04.09.2018 |

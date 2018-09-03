@@ -4,7 +4,7 @@ nr: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 short: "LComPS"
 link: "https://www.lexfind.ch/fe/de/tol/31732"
-version_date: "2015-12-19"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -31,7 +31,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Rattachement <a id="art-2"></a>
 
-1 La commission de surveillance est rattachée administrativement au département de l’emploi, des affaires sociales et de la santé (8) (ci-après : département). 2 Elle exerce en toute indépendance les compétences consultatives et décisionnaires que la présente loi lui confère.
+1 La commission de surveillance est rattachée administrativement au département de l’emploi et de la santé (10) (ci-après : département). 2 Elle exerce en toute indépendance les compétences consultatives et décisionnaires que la présente loi lui confère.
 
 ## Titre II Organisation et compétences
 
@@ -144,7 +144,7 @@ La commission de surveillance émet un préavis à l’intention du département
 
 ### Art. 20 Décision <a id="art-20"></a>
 
-1 En cas de violation des droits des patients, la commission de surveillance peut émettre une injonction impérative au praticien concerné sous menace des peines prévues à l'article 292 du code pénal ou une décision constatatoire. 2 En cas de violation des dispositions de la loi sur la santé, du 7 avril 2006, la commission de surveillance est également compétente pour prononcer un avertissement, un blâme et/ou une amende jusqu'à 20 000 F.(6) 3 Si aucune violation n’est constatée, elle procède au classement de la procédure.
+1 En cas de violation des droits des patients, la commission de surveillance peut émettre une injonction impérative au praticien concerné sous menace des peines prévues à l'article 292 du code pénal ou une décision constatatoire. 2 En cas de violation des dispositions de la loi sur la santé, du 7 avril 2006, la commission de surveillance est également compétente pour prononcer un avertissement, un blâme et/ou une amende jusqu'à 20 000 francs.(6) 3 Si aucune violation n’est constatée, elle procède au classement de la procédure.
 
 ### Art. 21 Notification de la décision <a id="art-21"></a>
 
@@ -200,3 +200,4 @@ n.t. : 1/2b, 3, 4/1, 4/2, 4/3, 7/1a, 7/1c, 7/2, 7/4, 12, 16/5, 18/1, 18/4, 20/2;
 |---|---|---|
 | 8. n.t. : rectification selon 7C/1, B 2 05 (2/1) | 15.05.2014 | 15.05.2014 |
 | 9. a. : 4/1 (d. : 4/2-4 >> 4/1-3) | 15.10.2015 | 19.12.2015 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (2/1) | 04.09.2018 | 04.09.2018 |

@@ -4,7 +4,7 @@ nr: "L 7 05"
 title: "Loi sur l’expropriation pour cause d’utilité publique"
 short: "LEx-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31630"
-version_date: "2015-03-21"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2003-01-25"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 34 de la
 
 ### Art. 2 Objet <a id="art-2"></a>
 
-1 Peuvent faire l'objet de l'expropriation : les droits réels immobiliers (propriété et droits réels restreints), les droits immobiliers résultant des dispositions légales en matière de rapports de voisinage, les droits personnels portant sur des immeubles, qu'ils appartiennent à des communes, à des établissements publics ou à des particuliers, ainsi que les droits à bâtir résultant des schémas de répartition et de localisation de tels droits figurant dans les plans localisés de quartier ou résultant de l'accord du département de l’aménagement, du logement et de l’énergie et de tous les propriétaires concernés qui pourrait s'y substituer et qui doivent être exercés sur une autre surface que celles correspondant aux parcelles auxquelles ils sont attachés.(29) 2 L’expropriation peut être totale ou partielle, définitive ou temporaire.
+1 Peuvent faire l'objet de l'expropriation : les droits réels immobiliers (propriété et droits réels restreints), les droits immobiliers résultant des dispositions légales en matière de rapports de voisinage, les droits personnels portant sur des immeubles, qu'ils appartiennent à des communes, à des établissements publics ou à des particuliers, ainsi que les droits à bâtir résultant des schémas de répartition et de localisation de tels droits figurant dans les plans localisés de quartier ou résultant de l'accord du département du territoire(31) et de tous les propriétaires concernés qui pourrait s'y substituer et qui doivent être exercés sur une autre surface que celles correspondant aux parcelles auxquelles ils sont attachés.(29) 2 L’expropriation peut être totale ou partielle, définitive ou temporaire.
 
 ### Art. 3(15) Constatation de l’utilité publique <a id="art-3"></a>
 
@@ -156,7 +156,7 @@ Est déterminante la valeur au jour de l’arrêté d’expropriation.
 
 1 Le projet est soumis au Conseil d’Etat :
 
-- a) par le département de l’aménagement, du logement et de l’énergie (28) (ci‑après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt de l’Etat;
+- a) par le département du territoire (31) (ci-après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt de l’Etat;
 - b) par le département, en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt d’une commune, à la requête de la commune intéressée, à moins qu’une loi n’en dispose autrement;
 - c) par le cessionnaire, dans le cas prévu par l’article 5. 2 Le Conseil d’Etat ordonne que le dossier soit complété, si celui-ci ne contient pas les indications exigées par l’article 24.
 
@@ -454,3 +454,4 @@ n.t. : 36/1; Remplacement de « commission cantonale de conciliation et d’esti
 | 28. n.t. : rectification selon 7C/1, B 2 05 (25/1a) | 15.05.2014 | 15.05.2014 |
 | 29. n.t. : 2/1 | 23.01.2015 | 21.03.2015 |
 | 30. n.t. : cons. | 23.01.2015 | 21.03.2015 |
+| 31. n.t. : rectification selon 7C/1, B 2 05 (2/1, 25/1a) | 04.09.2018 | 04.09.2018 |

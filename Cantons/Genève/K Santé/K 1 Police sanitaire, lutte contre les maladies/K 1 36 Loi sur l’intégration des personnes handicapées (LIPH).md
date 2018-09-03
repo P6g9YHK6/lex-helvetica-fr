@@ -4,7 +4,7 @@ nr: "K 1 36"
 title: "Loi sur l’intégration des personnes handicapées"
 short: "LIPH"
 link: "https://www.lexfind.ch/fe/de/tol/31374"
-version_date: "2018-05-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -58,7 +58,7 @@ Chaque année, sur proposition du Conseil d'Etat, le Grand Conseil fixe, lors du
 
 ### Art. 7 Affectation et utilisation <a id="art-7"></a>
 
-1 Le département de l’emploi, des affaires sociales et de la santé (16) (ci-après : département) est chargé de la coordination de la mise en œuvre de ces mesures. 2 Le Conseil d'Etat fixe la procédure d'attribution.
+1 Le département de la cohésion sociale(20) (ci-après : département) est chargé de la coordination de la mise en œuvre de ces mesures. 2 Le Conseil d'Etat fixe la procédure d'attribution.
 
 ### Art. 7A(18) Marchés publics <a id="art-7a"></a>
 
@@ -199,7 +199,7 @@ Afin d'encourager toute forme d'investissement en faveur des personnes handicap�
 
 - a) une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses servant au remplacement ou au renouvellement d'un objet déjà existant sans en modifier la fonctionnalité et la nature;
 - b) une enveloppe pluriannuelle d'une durée maximale de 4 ans est inscrite dans le budget d'investissement de l'Etat pour les dépenses qui ont pour but l'acquisition ou la construction d'actifs nouveaux;
-- c) une loi d'investissement est nécessaire pour chaque projet qui n'est pas visé par les lettres a ou b. 2 Le montant versé à titre de subventions pour les dépenses mentionnées aux lettres a et b ci-dessus ne peut pas dépasser 60 000 F par demande de subvention. 3 Le montant des enveloppes pluriannuelles visées à l'alinéa 1 est fixé de façon globale pour l'ensemble des établissements soumis à la présente loi.
+- c) une loi d'investissement est nécessaire pour chaque projet qui n'est pas visé par les lettres a ou b. 2 Le montant versé à titre de subventions pour les dépenses mentionnées aux lettres a et b ci-dessus ne peut pas dépasser 60 000 francs par demande de subvention. 3 Le montant des enveloppes pluriannuelles visées à l'alinéa 1 est fixé de façon globale pour l'ensemble des établissements soumis à la présente loi.
 
 ### Art. 24 Déductions et restitutions <a id="art-24"></a>
 
@@ -362,7 +362,7 @@ Le département peut prendre toute mesure propre à prévenir ou faire cesser un
 - a) les représentants des organes responsables de l'établissement;
 - b) les directeurs des établissements. 2 L'amende est cumulable avec les autres sanctions. 3 Les sanctions administratives suivantes peuvent être prononcées par le département :
 - a) l'avertissement;
-- b) l'amende jusqu'à 60 000 F;
+- b) l'amende jusqu'à 60 000 francs;
 - c) la limitation de l'autorisation d'exploiter;
 - d) le retrait temporaire ou définitif de l'autorisation.
 
@@ -458,3 +458,6 @@ n.t. : 3/f, 9, section 2 du chap. IV, 13/1a, 21/c, 21/d, 23, 47/3, 48, 49, 52/1,
 | 19. n.t. : 33, 34/1b, 39; | 22.09.2017 | 01.05.2018 |
 
 a. : 34/2, 34/3, 34/4 (d. : 34/5 >> 34/2), 35, 36, 37, 38, 40, 41, 42
+
+| 20. n.t. : rectification selon 7C/1, B 2 05 (7/1) | 04.09.2018 | 04.09.2018 |
+|---|---|---|

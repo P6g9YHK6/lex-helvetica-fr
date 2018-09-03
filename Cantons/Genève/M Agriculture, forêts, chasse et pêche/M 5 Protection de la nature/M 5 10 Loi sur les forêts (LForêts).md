@@ -4,7 +4,7 @@ nr: "M 5 10"
 title: "Loi sur les forêts"
 short: "LForêts"
 link: "https://www.lexfind.ch/fe/de/tol/31258"
-version_date: "2017-11-18"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -65,7 +65,7 @@ La politique forestière genevoise repose sur les principes suivants :
 
 ### Art. 4 Constatation de la nature forestière et délimitation des forêts <a id="art-4"></a>
 
-1 Quiconque prouve un intérêt digne d'être protégé peut demander à l'inspecteur cantonal des forêts (ci-après : l'inspecteur) de décider si un bien-fonds doit être considéré comme forêt ou non. Les communes et les associations d'importance cantonale, qui, aux termes de leurs statuts, se vouent par pur idéal à la protection des monuments, de la nature et des sites, ainsi qu'à la protection de l'environnement, ont également qualité pour déposer une telle demande. 2 Il appartient à l'inspecteur rattaché au département compétent (ci-après : département) de procéder à la constatation de la nature forestière des terrains, de façon :
+1 Quiconque prouve un intérêt digne d'être protégé peut demander à l'inspecteur cantonal des forêts (ci-après : l'inspecteur) de décider si un bien-fonds doit être considéré comme forêt ou non. Les communes et les associations d'importance cantonale, qui, aux termes de leurs statuts, se vouent par pur idéal à la protection des monuments, de la nature et des sites, ainsi qu'à la protection de l'environnement, ont également qualité pour déposer une telle demande. 2 Il appartient à l'inspecteur rattaché au département du territoire (17) (ci-après : département) de procéder à la constatation de la nature forestière des terrains, de façon :
 
 - a) à déterminer si un bien-fonds doit être considéré comme forêt;
 - b) à dresser le cadastre des forêts;
@@ -102,7 +102,7 @@ A la suite de la constatation de la nature forestière de terrains, la modificat
 
 ### Art. 11 Constructions à proximité de la forêt <a id="art-11"></a>
 
-1 L’implantation de constructions à moins de 20 mètres de la lisière de la forêt, telle que constatée au sens de l’article 4 de la présente loi, est interdite. (15) 2 Le département de l’aménagement, du logement et de l’énergie peut accorder des dérogations pour : (16) a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
+1 L’implantation de constructions à moins de 20 mètres de la lisière de la forêt, telle que constatée au sens de l’article 4 de la présente loi, est interdite. (15) 2 Le département(17) peut accorder des dérogations pour :(16) a) des constructions ou installations d'intérêt général dont l'emplacement est imposé par leur destination;
 
 - b) des constructions de peu d'importance contiguës au bâtiment principal ou des rénovations, reconstructions, transformations, ainsi que pour un léger agrandissement de constructions existantes;
 - c) des constructions respectant l’alignement fixé par un plan d’affectation du sol, un plan d’alignement, ou s’inscrivant dans un alignement de constructions existantes, pour autant que la construction nouvelle soit réalisée sur un terrain en zone à bâtir et située à 10 mètres au moins de la lisière de la forêt et qu’elle ne porte pas atteinte à la valeur biologique de la lisière.(3) 3 Sont consultés préalablement, hormis pour les requêtes en autorisation de construire instruites en procédure accélérée, le département, la commune, la commission consultative de la diversité biologique et la commission des monuments, de la nature et des sites.(16) 4 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, au département, à la commune concernée, à la commission consultative de la diversité biologique ainsi qu’à l’office du patrimoine et des sites.(16) 5 L'octroi de dérogations est subordonné aux intérêts de la conservation de la forêt et de sa gestion, au bien-être des habitants, ainsi qu'à la sécurité de ces derniers et des installations; ces dérogations peuvent être assorties de conditions relatives à l'entretien de la lisière et de compensations, au sens des articles 8 et 9 de la présente loi.(16) 6 Les surfaces sur lesquelles il n’est pas possible d’implanter des constructions, en vertu de l’alinéa 1, entrent dans le calcul de l’indice de l’utilisation du sol pour autant qu’elles soient situées dans une zone à bâtir adoptée conformément aux buts, principes et procédures prévues par la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, ou à des secteurs déjà largement bâtis.(16)
@@ -369,7 +369,7 @@ Les gardes assermentés de chaque secteur forestier, les agents de la force publ
 
 ### Art. 62 Infractions <a id="art-62"></a>
 
-1 Celui qui contrevient aux dispositions de la présente loi et de son règlement d'application sera puni de l'amende jusqu'à 60 000 F. 2 La tentative et la complicité sont punissables. 3 Un avertissement peut être donné dans les cas mineurs. 4 L'action pénale se prescrit par 7 ans. (5)
+1 Celui qui contrevient aux dispositions de la présente loi et de son règlement d'application sera puni de l'amende jusqu'à 60 000 francs. 2 La tentative et la complicité sont punissables. 3 Un avertissement peut être donné dans les cas mineurs. 4 L'action pénale se prescrit par 7 ans. (5)
 
 ### Art. 63 Recours au Tribunal administratif de première instance (9) <a id="art-63"></a>
 
@@ -436,3 +436,6 @@ n.t. : 4/5, 5 (note), 11/1
 |---|---|---|
 
 n.t. : 11/2 phr. 1
+
+| 17. n.t. : rectification selon 7C/1, B 2 05 (4/2, 11/2 phr. 1) | 04.09.2018 | 04.09.2018 |
+|---|---|---|

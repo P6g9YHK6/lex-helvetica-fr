@@ -4,7 +4,7 @@ nr: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 short: "LPRLac"
 link: "https://www.lexfind.ch/fe/de/tol/31689"
-version_date: "2017-11-18"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -34,7 +34,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Art. 3 Rapport de surface <a id="art-3"></a>
 
-1 A l’intérieur du périmètre à protéger, la surface des constructions exprimée en m 2 de plancher ne doit pas excéder 20% de la surface des terrains situés en 5 e zone. L’article 59, alinéa 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988, n’est donc pas applicable. 2 L’octroi d’une autorisation de construire portant sur un bâtiment nouveau projeté à l’intérieur du périmètre à protéger peut être subordonné à l’accord du propriétaire que la partie de sa parcelle bordant le lac fasse l’objet d’aménagements permettant de restituer le milieu naturel lorsque celui-ci a disparu au profit d’enrochements ou de murs dont le maintien dans leur état actuel ne se justifie pas et dont la suppression ou la modification n’entraîne pas un coût disproportionné. Le département de l’aménagement, du logement et de l’énergie(10) (ciaprès : département) peut, toutefois, renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n’est pas applicable à l’octroi d’une autorisation portant sur une construction de peu d’importance.
+1 A l’intérieur du périmètre à protéger, la surface des constructions exprimée en m 2 de plancher ne doit pas excéder 20% de la surface des terrains situés en 5 e zone. L’article 59, alinéa 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988, n’est donc pas applicable. 2 L’octroi d’une autorisation de construire portant sur un bâtiment nouveau projeté à l’intérieur du périmètre à protéger peut être subordonné à l’accord du propriétaire que la partie de sa parcelle bordant le lac fasse l’objet d’aménagements permettant de restituer le milieu naturel lorsque celui-ci a disparu au profit d’enrochements ou de murs dont le maintien dans leur état actuel ne se justifie pas et dont la suppression ou la modification n’entraîne pas un coût disproportionné. Le département du territoire(15) (ci-après : département) peut, toutefois, renoncer à cette condition, si elle se révèle inappropriée. Le présent alinéa n’est pas applicable à l’octroi d’une autorisation portant sur une construction de peu d’importance.
 
 ## Art. 4 Plans de site <a id="art-4"></a>
 
@@ -46,7 +46,7 @@ Les dispositions de l’article 15 de la loi sur les eaux, du 5 juillet 1961, so
 
 ## Art. 6 Constructions lacustres <a id="art-6"></a>
 
-1 Aucune construction lacustre, telle que mur, digue, remblai, hangar, ne peut être édifiée sur les parties immergées des parcelles riveraines du lac. 2 S’il n’en résulte pas d’atteinte au site, le département peut cependant autoriser des installations en rapport avec l’utilisation du lac ou des ouvrages de protection contre l’érosion. 3 En outre, dans les secteurs de port et de baignade accessibles au public, le département peut autoriser des constructions lacustres, telles que murs, remblais, digues et installations, pour autant qu’elles soient nécessaires aux aménagements prévus par les plans annexés à la présente loi.(13) 4 La législation sur le domaine public, ainsi que l’application de la loi fédérale sur la pêche, du 21 juin 1991, sont réservées. A ce titre, le département de l’environnement, des transports et de l’agriculture, assisté de la commission consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même qu’à celle des lieux propices au frai.(13)
+1 Aucune construction lacustre, telle que mur, digue, remblai, hangar, ne peut être édifiée sur les parties immergées des parcelles riveraines du lac. 2 S’il n’en résulte pas d’atteinte au site, le département peut cependant autoriser des installations en rapport avec l’utilisation du lac ou des ouvrages de protection contre l’érosion. 3 En outre, dans les secteurs de port et de baignade accessibles au public, le département (15) peut autoriser des constructions lacustres, telles que murs, remblais, digues et installations, pour autant qu’elles soient nécessaires aux aménagements prévus par les plans annexés à la présente loi.(13) 4 La législation sur le domaine public, ainsi que l’application de la loi fédérale sur la pêche, du 21 juin 1991, sont réservées. A ce titre, le département, assisté de la commission consultative de la diversité biologique, veille plus particulièrement à la protection des grèves et des roselières, de même qu’à celle des lieux propices au frai.(13)
 
 ## Art. 7 Normes de construction <a id="art-7"></a>
 
@@ -119,3 +119,4 @@ n.t. : 2, 5, 6/4
 
 | 14. n.t. : 13 | 22.09.2017 | 18.11.2017 |
 |---|---|---|
+| 15. n.t. : rectification selon 7C/1, B 2 05 (3/2, 6/4) | 04.09.2018 | 04.09.2018 |

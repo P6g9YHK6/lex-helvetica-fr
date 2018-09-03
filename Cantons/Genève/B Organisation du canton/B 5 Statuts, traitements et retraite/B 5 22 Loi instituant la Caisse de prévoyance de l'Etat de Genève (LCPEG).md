@@ -4,7 +4,7 @@ nr: "B 5 22"
 title: "Loi instituant la Caisse de prévoyance de l'Etat de Genève"
 short: "LCPEG"
 link: "https://www.lexfind.ch/fe/de/tol/31923"
-version_date: "2014-02-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2013-03-23"
 source_format: "pdf"
@@ -365,7 +365,7 @@ L'expert exécute les tâches qui lui sont dévolues par la loi. Il est notammen
 
 ### Art. 55 Secret de fonction <a id="art-55"></a>
 
-1 Les membres du comité, des commissions et de l'administration, ainsi que l'organe de contrôle et l'expert en prévoyance professionnelle sont soumis au secret de fonction, sous réserve de devoirs de communication et d'information imposés par la présente loi ou la législation fédérale. 2 L'autorité supérieure habilitée à lever le secret de fonction est le Conseil d'Etat, soit pour lui le conseiller d'Etat chargé du département des finances. 3 Les membres du comité, les personnes chargées de la gestion et de l'administration, ainsi que l'organe de révision et l'expert en prévoyance professionnelle répondent du dommage qu'ils causent à la Caisse intentionnellement ou par négligence.
+1 Les membres du comité, des commissions et de l'administration, ainsi que l'organe de contrôle et l'expert en prévoyance professionnelle sont soumis au secret de fonction, sous réserve de devoirs de communication et d'information imposés par la présente loi ou la législation fédérale. 2 L'autorité supérieure habilitée à lever le secret de fonction est le Conseil d'Etat, soit pour lui le conseiller d'Etat chargé du département des finances et des ressources humaines (2). 3 Les membres du comité, les personnes chargées de la gestion et de l'administration, ainsi que l'organe de révision et l'expert en prévoyance professionnelle répondent du dommage qu'ils causent à la Caisse intentionnellement ou par négligence.
 
 ## Chapitre XI Contentieux
 
@@ -561,3 +561,4 @@ Modifications :
 
 | 1. n. : (d. : 23/2-4 >> 23/3-5) 23/2 | 29.11.2013 | 01.02.2014 |
 |---|---|---|
+| 2. n.t. : rectification selon 7C/1, B 2 05 (55/2) | 04.09.2018 | 04.09.2018 |

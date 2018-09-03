@@ -4,7 +4,7 @@ nr: "I 1 05"
 title: "Loi sur les heures d’ouverture des magasins"
 short: "LHOM"
 link: "https://www.lexfind.ch/fe/de/tol/30868"
-version_date: "2017-01-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2002-12-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ La présente loi s’applique à tous les magasins sis sur le territoire du cant
 
 ### Art. 2 Autorité compétente <a id="art-2"></a>
 
-Le département de la sécurité et de l’économie (19) (ci-après : département) est chargé de l’application de la présente loi.
+Le département de l'emploi et de la santé(22) (ci-après : département) est chargé de l’application de la présente loi.
 
 ### Art. 3(7) Définitions <a id="art-3"></a>
 
@@ -101,7 +101,7 @@ Les boulangeries, pâtisseries et confiseries peuvent être ouvertes le samedi e
 
 ### Art. 12(5) Pharmacies <a id="art-12"></a>
 
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales et de la santé(19).
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l'emploi et de la santé (22).
 
 ### Art. 13(12) <a id="art-13"></a>
 
@@ -143,7 +143,7 @@ Le 31 décembre, les commerces sont autorisés à ouvrir au public jusqu’à 17
 
 ### Art. 19(5) Pharmacies <a id="art-19"></a>
 
-Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l’emploi, des affaires sociales et de la santé(19).
+Les pharmacies assurant le service de garde ou de nuit sont mises au bénéfice d’un statut spécial et sont placées sous la surveillance du département de l'emploi et de la santé (22).
 
 ### Art. 20(7) Magasins sis dans le voisinage d’un établissement hospitalier <a id="art-20"></a>
 
@@ -209,7 +209,7 @@ Demeurent réservées les dispositions de la loi fédérale sur le travail dans 
 
 ### Art. 33(21) Amendes administratives <a id="art-33"></a>
 
-En cas d'infraction à la présente loi ou à ses dispositions d'exécution, le département peut infliger une amende administrative de 300 F à 60 000 F en sus du prononcé des mesures prévues à l'article 32, respectivement à la place de celles-ci.
+En cas d'infraction à la présente loi ou à ses dispositions d'exécution, le département peut infliger une amende administrative de 300 francs à 60 000 francs en sus du prononcé des mesures prévues à l'article 32, respectivement à la place de celles-ci.
 
 ### Art. 34(21) <a id="art-34"></a>
 
@@ -279,3 +279,4 @@ n.t. : 4/a, 9, 14, 14A, 15, 16/1, 18; a. : 13
 | 19. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 15.05.2014 | 15.05.2014 |
 | 20. n.t. : 4/c phr. 1 | 19.03.2015 | 01.01.2016 |
 | 21. n. : 18A, 33; n.t. : 18, 32; a. : 34 | 27.11.2016 | 01.01.2017 |
+| 22. n.t. : rectification selon 7C/1, B 2 05 (2, 12, 19) | 04.09.2018 | 04.09.2018 |

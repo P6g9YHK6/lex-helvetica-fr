@@ -4,7 +4,7 @@ nr: "I 1 10"
 title: "Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires"
 short: "LCDIPJ"
 link: "https://www.lexfind.ch/fe/de/tol/31390"
-version_date: "2014-05-15"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale co
 
 ### Art. 4 Autorité compétente <a id="art-4"></a>
 
-Le département de la sécurité et de l'économie(6) est l'autorité cantonale compétente pour :
+Le département de l'emploi et de la santé(7) est l'autorité cantonale compétente pour :
 
 - a) appliquer le droit fédéral régissant l'indication et la surveillance des prix;
 - b) collaborer avec les autorités fédérales prévues par ce droit. (2)
@@ -39,13 +39,13 @@ Le département de la sécurité et de l'économie(6) est l'autorité cantonale 
 
 ### Art. 13 Interdiction de jeux-concours publicitaires fallacieux <a id="art-13"></a>
 
-1 L’organisation ou la diffusion de jeux-concours publicitaires présentés sous une forme pouvant induire en erreur le public, notamment quant aux chances de gain ou aux prix offerts, sont interdites. 2 Les contrevenants seront punis de l'amende jusqu'à 20 000 F. (2)
+1 L’organisation ou la diffusion de jeux-concours publicitaires présentés sous une forme pouvant induire en erreur le public, notamment quant aux chances de gain ou aux prix offerts, sont interdites. 2 Les contrevenants seront punis de l'amende jusqu'à 20 000 francs. (2)
 
 ## Chapitre IV Poursuite pénale
 
 ### Art. 14(2) Autorité compétente <a id="art-14"></a>
 
-1 Le département de la sécurité et de l'économie(6) prononce l'amende prévue par :
+1 Le département de l'emploi et de la santé (7) prononce l'amende prévue par :
 
 - a) l'article 24 de la loi fédérale contre la concurrence déloyale;
 - b) l'article 13 de la présente loi. 2 Il peut déléguer ces compétences à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (3)
@@ -76,6 +76,7 @@ a. : 5, 6, 7, 8, 9, 10, 11, 12
 
 | 3. n.t. : 14/3 | 27.08.2009 | 01.01.2011 |
 |---|---|---|
-| 4. n.t. : rectification selon 7C/1, B 2 05 (4, 14/1) | 18.05.2010 | 18.05.2010 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (4 phr. 1, 14/1 phr. 1) | 18.05.2010 | 18.05.2010 |
 | 5. a. : chap. I, 1, 2, 3 | 28.11.2010 | 01.01.2011 |
-| 6. n.t. : rectification selon 7C/1, B 2 05 (4, 14/1) | 15.05.2014 | 15.05.2014 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (4 phr. 1, 14/1 phr. 1) | 15.05.2014 | 15.05.2014 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (4 phr. 1, 14/1 phr. 1) | 04.09.2018 | 04.09.2018 |
