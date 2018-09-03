@@ -4,19 +4,17 @@ nr: "B 2 10"
 title: "Loi sur la Feuille d’avis officielle de la République et canton de Genève"
 short: "LFAO"
 link: "https://www.lexfind.ch/fe/de/tol/31117"
-version_date: "2017-01-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "1943-11-03"
 source_format: "pdf"
 ---
 
-# Loi sur la Feuille d’avis officielle de la République et canton de Genève (LFAO)
-
-Tableau historique
+# Loi sur la Feuille d’avis officielle de la République et canton de Genève (LFAO) 
 
 du 29 novembre 2013
 
-(Entrée en vigueur : 1er février 2014)
+(Entrée en vigueur : 1<sup>er</sup> février 2014)
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
@@ -30,7 +28,7 @@ La feuille périodique destinée à publier les actes et avis officiels, législ
 
 La Feuille d’avis officielle a pour but la diffusion des actes et avis officiels, législatifs, administratifs et judiciaires, ainsi que l’information du public.
 
-### Art. 3(1) Editeur <a id="art-3"></a>
+### Art. 3<sup>(1)</sup> Editeur <a id="art-3"></a>
 
 La Feuille d’avis officielle est éditée par l’Etat de Genève.
 
@@ -38,20 +36,24 @@ La Feuille d’avis officielle est éditée par l’Etat de Genève.
 
 ### Art. 4 Contenu <a id="art-4"></a>
 
-1 La Feuille d’avis officielle contient tous les avis et actes officiels dont la publication est prévue par la loi, soit notamment :
+<sup>1</sup> La Feuille d’avis officielle contient tous les avis et actes officiels dont la publication est prévue par la loi, soit notamment :
 
-- a) les lois, les règlements et les arrêtés;
-- b) les communications des autorités.
+- a)  les lois, les règlements et les arrêtés;
+- b)  les communications des autorités.
 
-2 Elle contient aussi tous les autres avis et actes officiels que les autorités souhaitent publier.
+<sup>2</sup> Elle contient aussi tous les autres avis et actes officiels que les autorités souhaitent publier.
 
-### Art. 5(1) Mode de diffusion <a id="art-5"></a>
+### Art. 5<sup>(1)</sup> Mode de diffusion <a id="art-5"></a>
 
 La Feuille d’avis officielle est éditée par voie électronique.
 
-### Art. 6(1) Accessibilité <a id="art-6"></a>
+### Art. 6<sup>(1)</sup> Accessibilité <a id="art-6"></a>
 
-1 La Feuille d’avis officielle est disponible gratuitement sur Internet pendant une durée de 2 ans. 2 Le département présidentiel, soit pour lui les Archives d’Etat de Genève, est chargé d’archiver les anciennes éditions. 3 Le Conseil d’Etat prend les mesures nécessaires pour assurer l’accès aux documents et la protection des données personnelles, conformément à la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.
+<sup>1</sup> La Feuille d’avis officielle est disponible gratuitement sur Internet pendant une durée de 2 ans.
+
+<sup>2</sup> La chancellerie d'Etat<sup>(2)</sup>, soit pour elle les Archives d’Etat de Genève, est chargée d’archiver les anciennes éditions.
+
+<sup>3</sup> Le Conseil d’Etat prend les mesures nécessaires pour assurer l’accès aux documents et la protection des données personnelles, conformément à la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.
 
 ## Chapitre III Dispositions d’exécution et entrée en vigueur
 
@@ -67,14 +69,10 @@ La loi sur la Feuille d’avis officielle de la République et canton de Genève
 
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d’avis officielle.
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
-
-29.11.2013 01.02.2014
-
-### Lsur la Feuille d’avis officielle de la République et canton de Genève
+### Date Entrée en RSG Intitulé d'adoption vigueur B 2 10 L sur la Feuille d’avis officielle 29.11.2013 01.02.2014 de la République et canton de Genève 
 
 Modifications et commentaire :
 
-| a. ad 6 : (autre date d’entrée en vigueur) | 29.11.2013 | 01.01.2017 |
-|---|---|---|
-| 1. n.t. : 3, 5, 6; a. : 9/2 | 22.04.2016 | 01.01.2017 |
+- a. ad 6 : (autre date d’entrée en vigueur) 29.11.2013 01.01.2017
+- 1. n.t. : 3, 5, 6; a. : 9/2 22.04.2016 01.01.2017
+- 2. n.t. : rectification selon 7C/1, B 2 05 (6/2) 04.09.2018 04.09.2018

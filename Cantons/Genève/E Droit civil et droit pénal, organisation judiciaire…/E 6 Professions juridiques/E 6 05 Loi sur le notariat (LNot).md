@@ -4,7 +4,7 @@ nr: "E 6 05"
 title: "Loi sur le notariat"
 short: "LNot"
 link: "https://www.lexfind.ch/fe/de/tol/31674"
-version_date: "2014-05-15"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -36,7 +36,7 @@ Les notaires doivent être domiciliés dans le canton de Genève; ils exercent l
 
 ### Art. 4 Incompatibilités <a id="art-4"></a>
 
-1 Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires, d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire (sauf avec celles de juge de paix suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le département de la sécurité et de l’économie(17) (ci-après : département).(10) 2 Il est interdit aux notaires :
+1 Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires, d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire (sauf avec celles de juge de paix suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le département de la sécurité(18) (ci‑après : département).(10) 2 Il est interdit aux notaires :
 
 - a) d’exercer soit par eux-mêmes, soit par personnes interposées, aucun commerce ou industrie et aucun emploi salarié (sauf le cas de collaborateurs d’autres notaires), à l’exception de l’enseignement juridique;
 - b) de se livrer à aucune spéculation de bourse, de commerce ou sur immeubles, créances ou droits successifs, de se constituer garants et cautions, à quelque titre que ce soit, des prêts faits par leur intermédiaire ou qu’ils sont chargés de constater par acte public ou privé.
@@ -248,7 +248,7 @@ Le notaire doit, avant d’entrer en fonction, faire devant le Conseil d’Etat 
 
 ### Art. 50 Sanctions disciplinaires <a id="art-50"></a>
 
-1 En cas de manquement à leurs obligations, les notaires peuvent être frappés d’une sanction disciplinaire pouvant consister, selon la gravité de l’infraction, dans l’avertissement, le blâme, la suspension pour un an au plus ou la destitution. L’amende jusqu’à 20 000 F peut aussi être prononcée; elle peut être cumulée avec une autre sanction. 2 C’est sans préjudice des sanctions encourues en cas d’infractions pénales ou fiscales. (7) 3 Les sanctions disciplinaires peuvent être encourues en raison d’un comportement extérieur à l’exercice de la profession, dans la mesure où il affecte l’honorabilité ou la dignité de l’intéressé. 4 Le dispositif de toute sanction disciplinaire entrée en force peut faire l’objet d’une publication dans la Feuille d’avis officielle; dans tous les cas, la destitution est publiée. (10)
+1 En cas de manquement à leurs obligations, les notaires peuvent être frappés d’une sanction disciplinaire pouvant consister, selon la gravité de l’infraction, dans l’avertissement, le blâme, la suspension pour un an au plus ou la destitution. L’amende jusqu’à 20 000 francs peut aussi être prononcée; elle peut être cumulée avec une autre sanction. 2 C’est sans préjudice des sanctions encourues en cas d’infractions pénales ou fiscales. (7) 3 Les sanctions disciplinaires peuvent être encourues en raison d’un comportement extérieur à l’exercice de la profession, dans la mesure où il affecte l’honorabilité ou la dignité de l’intéressé. 4 Le dispositif de toute sanction disciplinaire entrée en force peut faire l’objet d’une publication dans la Feuille d’avis officielle; dans tous les cas, la destitution est publiée. (10)
 
 ### Art. 51(10) Autorités de surveillance <a id="art-51"></a>
 
@@ -336,3 +336,4 @@ n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
 | 15. n.t. : 40 | 11.10.2012 | 01.01.2013 |
 | 16. n.t. : rectification selon 7C/1, B 2 05 (30) | 04.03.2013 | 04.03.2013 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 15.05.2014 | 15.05.2014 |
+| 18. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 04.09.2018 | 04.09.2018 |
