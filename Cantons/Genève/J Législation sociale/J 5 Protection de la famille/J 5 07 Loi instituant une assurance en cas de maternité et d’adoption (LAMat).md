@@ -4,7 +4,7 @@ nr: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 short: "LAMat"
 link: "https://www.lexfind.ch/fe/de/tol/31290"
-version_date: "2018-05-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -150,7 +150,7 @@ Peuvent être compensées avec les allocations échues :
 
 ### Art. 17(2) Sanctions <a id="art-17"></a>
 
-1 A moins d'encourir une peine plus sévère en vertu du droit fédéral, tout contrevenant à la présente loi ou ses règlements ou arrêtés d’exécution sera puni d'une amende de 100 à 60 000 F. 2 Le département de l'emploi, des affaires sociales et de la santé (7) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
+1 A moins d'encourir une peine plus sévère en vertu du droit fédéral, tout contrevenant à la présente loi ou ses règlements ou arrêtés d’exécution sera puni d'une amende de 100 à 60 000 francs. 2 Le département de la cohésion sociale(10) prononce l'amende; il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
 
 ## Chapitre VII Voies de droit
 
@@ -200,9 +200,9 @@ La présente loi entre en vigueur le 1 er juillet 2005.
 
 Fonds cantonal de compensation de l'assurance-maternité 1 Le fonds cantonal de compensation de l'assurance-maternité est crédité ou débité de toutes les ressources et prestations prévues par la loi sur l'assurance-maternité, du 14 décembre 2000, qui ne sont pas prescrites au moment de l'abrogation de ladite loi. Allocations non prescrites 2 Le fonds cantonal de compensation de l'assurance-maternité garantit les allocations encore dues en vertu de la loi sur l'assurance-maternité, du 14 décembre 2000, dans la mesure où elles ne sont pas prescrites. Cotisations non prescrites 3 Les cotisations encore dues en vertu de la loi sur l'assurance-maternité, du 14 décembre 2000, peuvent être réclamées dans la mesure où elles ne sont pas prescrites. Taux de cotisation 4 En dérogation à l’article 3, alinéa 2 de la présente loi et jusqu’au 31 décembre 2005, le taux de cotisation est maintenu à 0,26%. Cotisations des salariés dont l'employeur n'est pas tenu de payer des cotisations et cotisations des indépendants 5 En dérogation à l'article 3, alinéa 4, de la présente loi et jusqu'au 31 décembre 2005, les cotisations des salariés dont l’employeur n’est pas tenu de payer des cotisations et les cotisations des indépendants sont :
 
-- a) égales à la part du salarié lorsque le revenu de l’activité lucrative est inférieur à 60 000 F par année;
-- b) égales à la part du salarié augmentée du 66% de la part de l’employeur lorsque le revenu de l’activité lucrative se situe entre 60 000 F et 100 000 F par année;
-- c) égales à la part du salarié augmentée du 75% de la part de l’employeur lorsque le revenu de l’activité lucrative est supérieur à 100 000 F par année. Allocations de maternité
+- a) égales à la part du salarié lorsque le revenu de l’activité lucrative est inférieur à 60 000 francs par année;
+- b) égales à la part du salarié augmentée du 66% de la part de l’employeur lorsque le revenu de l’activité lucrative se situe entre 60 000 francs et 100 000 francs par année;
+- c) égales à la part du salarié augmentée du 75% de la part de l’employeur lorsque le revenu de l’activité lucrative est supérieur à 100 000 francs par année. Allocations de maternité
 
 6 La présente loi s'applique lorsque l'accouchement est intervenu après son entrée en vigueur. 7 Si l'accouchement est intervenu dès le 98e jour avant l'entrée en vigueur de la présente loi, l'allocation de maternité cantonale est versée, dès l'entrée en vigueur de la présente loi, conformément à son article 5, sous déduction des allocations versées en application de la LAPG et de la loi sur l'assurance-maternité, du 14 décembre 2000. 8 Si l'accouchement est intervenu entre le 112 e et le 99e jour avant l'entrée en vigueur de la présente loi, les allocations continuent à être versées sur la base de la loi sur l'assurance-maternité, du 14 décembre 2000, jusqu'à épuisement de 112 indemnités journalières. Allocations d'adoption 9 La présente loi s'applique lorsque le placement de l'enfant en vue de son adoption est intervenu après son entrée en vigueur. 10 Lorsque le placement de l'enfant en vue de son adoption est intervenu avant l'entrée en vigueur de la présente loi, l'allocation d'adoption continue à être versée sur la base de la loi sur l'assurance-maternité, du 14 décembre 2000, jusqu'à épuisement de 112 indemnités journalières.
 
@@ -224,3 +224,4 @@ Modifications :
 | 7. n.t. : rectification selon 7C/1, B 2 05 (17/2) | 15.05.2014 | 15.05.2014 |
 | 8. n. : 13/6 | 22.09.2017 | 01.05.2018 |
 | 9. n.t. : 7, 8/1 | 26.01.2018 | 01.04.2018 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (17/2) | 04.09.2018 | 04.09.2018 |
