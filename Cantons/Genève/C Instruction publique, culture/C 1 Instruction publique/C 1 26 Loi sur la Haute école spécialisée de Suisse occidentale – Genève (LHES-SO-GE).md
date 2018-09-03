@@ -4,7 +4,7 @@ nr: "C 1 26"
 title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 short: "LHES-SO-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31032"
-version_date: "2018-05-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Nature juridique et autonomie <a id="art-1"></a>
 
-1 La Haute école spécialisée de Suisse occidentale – Genève (ci-après : la HES‑SO Genève) fait partie intégrante de la Haute école spécialisée de Suisse occidentale (ci-après : la HES-SO). 2 La HES-SO Genève constitue une haute école au sens de la convention intercantonale sur la Haute école spécialisée de Suisse occidentale, du 26 mai 2011 (ci-après : la convention intercantonale). 3 La HES-SO Genève est un établissement autonome de droit public doté de la personnalité morale placé sous la surveillance du Conseil d’Etat qui l’exerce par l’intermédiaire du département de l’instruction publique, de la culture et du sport. 4 La HES-SO Genève s’organise elle-même, fixe ses priorités et ses modalités d’action et est responsable de sa gestion dans le cadre des orientations, principes et règles stipulés par la présente loi, dans le respect des dispositions pertinentes du droit fédéral, de la convention intercantonale, et du cadre normatif fixé par la HES‑SO.
+1 La Haute école spécialisée de Suisse occidentale – Genève (ci-après : la HES‑SO Genève) fait partie intégrante de la Haute école spécialisée de Suisse occidentale (ci-après : la HES-SO). 2 La HES-SO Genève constitue une haute école au sens de la convention intercantonale sur la Haute école spécialisée de Suisse occidentale, du 26 mai 2011 (ci-après : la convention intercantonale). 3 La HES-SO Genève est un établissement autonome de droit public doté de la personnalité morale placé sous la surveillance du Conseil d’Etat qui l’exerce par l’intermédiaire du département de l’instruction publique, de la formation et de la jeunesse(3). 4 La HES-SO Genève s’organise elle-même, fixe ses priorités et ses modalités d’action et est responsable de sa gestion dans le cadre des orientations, principes et règles stipulés par la présente loi, dans le respect des dispositions pertinentes du droit fédéral, de la convention intercantonale, et du cadre normatif fixé par la HES-SO.
 
 ### Art. 2 Missions <a id="art-2"></a>
 
@@ -358,3 +358,4 @@ Modifications :
 | 1. n.t. : 19/1, 19/3 | 17.09.2015 | 01.01.2016 |
 |---|---|---|
 | 2. n. : 23/4, 23/5, 23/6, 38/8, 38/9; n.t. : 18/2 | 22.09.2017 | 01.05.2018 |
+| 3. n.t. : rectification selon 7C/1, B 2 05 (1/3) | 04.09.2018 | 04.09.2018 |

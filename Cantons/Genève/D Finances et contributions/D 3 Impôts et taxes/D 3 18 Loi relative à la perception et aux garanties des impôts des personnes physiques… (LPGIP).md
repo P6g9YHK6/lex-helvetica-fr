@@ -4,7 +4,7 @@ nr: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 short: "LPGIP"
 link: "https://www.lexfind.ch/fe/de/tol/31808"
-version_date: "2013-01-01"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2009-01-01"
 source_format: "pdf"
@@ -37,7 +37,7 @@ La présente loi est applicable à la perception des impôts, rappels d'impôt, 
 
 ### Art. 3 Autorité compétente <a id="art-3"></a>
 
-Le département des finances (ci-après : département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des intérêts régis par celle-ci.
+Le département des finances et des ressources humaines(8) (ci-après : département) est l'autorité compétente de perception des impôts, rappels d'impôt, amendes et frais auxquels la présente loi s'applique et des intérêts régis par celle-ci.
 
 ## Titre II Perception des impôts périodiques
 
@@ -210,7 +210,7 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 ##### Art. 32 Restitution : montants payés par erreur <a id="art-32"></a>
 
-1 Le contribuable peut demander la restitution d'un montant payé par erreur, s'il ne le devait pas ou ne le devait qu'en partie. 2 La demande en restitution doit être adressée au département des finances, dans les 5 ans à compter de la connaissance par le contribuable du motif de la restitution. Le droit à la restitution s'éteint 10 ans après la fin de l'année au cours de laquelle a eu lieu le paiement. 3 L'article 22, alinéas 2 et 3, de la loi de procédure fiscale est applicable par analogie à la suspension et l'interruption de la prescription. 4 La restitution a lieu pour autant qu'aucune dette susceptible de compensation n'existe. Demeure réservé l’article 29. 5 Le rejet de la demande de restitution ouvre les mêmes voies de droit qu'une décision de taxation. 6 Les montants restitués portent intérêt rémunératoire s'ils ne sont pas remboursés dans les 30 jours dès la date du paiement fait par erreur.
+1 Le contribuable peut demander la restitution d'un montant payé par erreur, s'il ne le devait pas ou ne le devait qu'en partie. 2 La demande en restitution doit être adressée au département (8), dans les 5 ans à compter de la connaissance par le contribuable du motif de la restitution. Le droit à la restitution s'éteint 10 ans après la fin de l'année au cours de laquelle a eu lieu le paiement. 3 L'article 22, alinéas 2 et 3, de la loi de procédure fiscale est applicable par analogie à la suspension et l'interruption de la prescription. 4 La restitution a lieu pour autant qu'aucune dette susceptible de compensation n'existe. Demeure réservé l’article 29. 5 Le rejet de la demande de restitution ouvre les mêmes voies de droit qu'une décision de taxation. 6 Les montants restitués portent intérêt rémunératoire s'ils ne sont pas remboursés dans les 30 jours dès la date du paiement fait par erreur.
 
 ### Chapitre III Compensation
 
@@ -302,3 +302,4 @@ a. : 1/c-e, 1/g (d. : 1/f-h >> 1/c-d)
 | 5. n.t. : rectification selon 7C/1, B 2 05 (38/4) | 21.02.2012 | 21.02.2012 |
 | 6. n.t. : 41/1 | 11.10.2012 | 01.01.2013 |
 | 7. n.t. : chap. I du titre IV, 28 | 12.10.2012 | 01.01.2013 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (3, 32/2) | 04.09.2018 | 04.09.2018 |

@@ -4,7 +4,7 @@ nr: "F 3 10"
 title: "Loi sur les manifestations sur le domaine public"
 short: "LMDPu"
 link: "https://www.lexfind.ch/fe/de/tol/31796"
-version_date: "2014-05-15"
+version_date: "2018-09-04"
 type: "Loi"
 in_force_since: "2008-11-01"
 source_format: "pdf"
@@ -30,7 +30,7 @@ On entend par manifestation au sens de la présente loi tout rassemblement, cort
 
 ## Art. 3 Principe de l'autorisation <a id="art-3"></a>
 
-L'organisation d'une manifestation sur le domaine public est soumise à une autorisation délivrée par le département de la sécurité et de l’économie (5) (ci‑après : département).
+L'organisation d'une manifestation sur le domaine public est soumise à une autorisation délivrée par le département de la sécurité (6) (ci-après : département).
 
 ## Art. 4 Procédure d'autorisation <a id="art-4"></a>
 
@@ -64,7 +64,7 @@ L'organisation d'une manifestation sur le domaine public est soumise à une auto
 
 ## Art. 10(2) Dispositions pénales <a id="art-10"></a>
 
-Celui qui a omis de requérir une autorisation de manifester, ne s’est pas conformé à sa teneur, a violé l’interdiction édictée à l’article 6, alinéa 1, ou ne s’est pas conformé aux injonctions de la police est puni de l’amende jusqu’à 100 000 F.
+Celui qui a omis de requérir une autorisation de manifester, ne s’est pas conformé à sa teneur, a violé l’interdiction édictée à l’article 6, alinéa 1, ou ne s’est pas conformé aux injonctions de la police est puni de l’amende jusqu’à 100 000 francs.
 
 ## Art. 10A(4) <a id="art-10a"></a>
 
@@ -94,3 +94,4 @@ Modifications :
 |---|---|---|
 | 4. a. : 10A (Arrêt TF 1C_225/2012) | 10.07.2013 | 10.07.2013 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (3) | 15.05.2014 | 15.05.2014 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (3) | 04.09.2018 | 04.09.2018 |
