@@ -3,8 +3,8 @@ sr: "360"
 title: "Loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération et les centres communs de coopération policière et douanière avec d'autres États (LOC)"
 short: "LOC"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20140801/fr"
-version_date: "2014-08-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1995/875_875_875/20180915/fr"
+version_date: "2018-09-15"
 type: "Loi fédérale"
 adopted: "1994-10-07"
 in_force_since: "1995-03-15"
@@ -17,7 +17,7 @@ source_format: "pdf-a"
 
 ## (LOC)[^loc_2-1]
 
-du 7 octobre 1994 (Etat le 1<sup>er</sup> août 2014)
+du 7 octobre 1994 (Etat le 15    septembre 2018)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -90,11 +90,15 @@ Agents de liaison
 
 <sup>1</sup> Les agents de liaison détachés auprès de certaines représentations suisses à l’étranger ou d’organisations internationales apportent leur soutien aux autorités chargées de la poursuite pénale des infractions qui sont de la compétence des offices centraux. Ils collaborent directement, en tant que membres de l’office central et dans les limites des dispositions suivantes, avec les autorités compétentes de l’Etat de résidence et de certains Etats tiers.
 
+<sup>1bis</sup> L’Office fédéral de la police (fedpol) peut, en accord avec l’Administration fédérale des douanes (AFD), déléguer des tâches de ses propres agents de liaison aux agents de liaison de l’AFD. Dans le cadre des tâches déléguées par fedpol, les agents de liaison de l’AFD sont assimilés aux agents de liaison de fedpol en ce qui concerne l’accès aux systèmes d’information et le droit de traiter les données pour autant que cela soit nécessaire à l’accomplissement des tâches.[^art_5-1]
+
 <sup>2</sup> Les agents de liaison peuvent aussi être engagés dans des investigations et des enquêtes concernant des crimes et des délits pour lesquels la Suisse peut accorder l’entraide judiciaire.
 
 <sup>3</sup> Le Conseil fédéral définit la mission des agents de liaison d’entente avec l’Etat de résidence.
 
 <sup>4</sup> Le Conseil fédéral est habilité à convenir avec les autorités étrangères compétentes de l’établissement d’agents de liaison étrangers en Suisse.
+
+[^art_5-1]: Introduit par le ch. 2 de l’annexe à l’AF du 15 déc. 2017 (Reprise du règlement [UE] 2016/1624 relatif au corps européen de garde-frontières et de garde-côtes), en vigueur depuis le 15 sept. 2018 (RO 2018 3161; FF 2017 3891). 
 
 ### Art. 6 <a id="art-6"></a>
 
@@ -146,7 +150,7 @@ Obligation d’informer
 [^art_8-3]: Nouvelle teneur selon le ch. II 15 de l’annexe 1 au CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057). 
 [^art_8-4]: Nouvelle teneur selon le ch. II 2 de la LF du 22 déc. 1999 (Nouvelles compétences de procédure en faveur de la Confédération dans les domaines du crime organisé et de la criminalité économique), en vigueur depuis le 1er janv. 2002 (RO 2001 3071 3076; FF 1998 1253). 
 
-## Section 3: Office central de lutte contre le trafic illicite des stupéfiants 
+## Section 3 Office central de lutte contre le trafic illicite des stupéfiants 
 
 ### Art. 9 <a id="art-9"></a>
 
