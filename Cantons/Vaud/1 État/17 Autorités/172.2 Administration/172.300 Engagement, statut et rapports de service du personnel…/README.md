@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [172.31](172.31%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20de%20Vaud%20%28LPers-VD%29.md) | Loi sur le personnel de l'Etat de Vaud | LPers-VD | 2004-06-01 | 2018-02-01 |
 | [172.31.1](172.31.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20personnel%20de%20l%27Etat%20de%20Vaud%20%28RLPers-VD%29.md) | Règlement d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud | RLPers-VD | 2005-07-01 | 2018-08-01 |
-| [172.31.2](172.31.2%20R%C3%A8glement%20sur%20la%20formation%20continue%20%28RForm%29.md) | Règlement sur la formation continue | RForm | 2003-01-01 | 2003-01-01 |
+| [172.31.2](172.31.2%20R%C3%A8glement%20sur%20la%20formation%20continue%20%28RForm%29.md) | Règlement sur la formation continue | RForm | 2003-01-01 | 2018-10-01 |
 | [172.31.3](172.31.3%20R%C3%A8glement%20sur%20la%20Commission%20paritaire%20%28RCPar%29.md) | Règlement sur la Commission paritaire | RCPar | 2003-01-01 | 2003-01-01 |
 | [172.31.4](172.31.4%20R%C3%A8glement%20sur%20les%20commissions%20du%20personnel%20%28RCPers%29.md) | Règlement sur les commissions du personnel | RCPers | 2003-01-01 | 2003-01-01 |
 | [172.31.5](172.31.5%20R%C3%A8glement%20sur%20l%27organe%20de%20conciliation%20et%20d%27arbitrage%20%28ROCA%29.md) | Règlement sur l'organe de conciliation et d'arbitrage | ROCA | 2003-01-01 | 2003-01-01 |
