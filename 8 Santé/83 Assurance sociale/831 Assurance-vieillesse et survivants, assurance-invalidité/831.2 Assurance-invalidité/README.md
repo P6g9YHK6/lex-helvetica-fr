@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -12,7 +12,6 @@
 | [831.201](831.201%20R%C3%A8glement%20sur%20l%27assurance-invalidit%C3%A9%20%28RAI%29.md) | Règlement du 17 janvier 1961 sur l'assurance-invalidité (RAI) | RAI | 1961-01-01 | 2018-01-01 ([RO 2017 7581](https://fedlex.data.admin.ch/eli/oc/2017/822)) |
 | [831.201.26](831.201.26%20Ordonnance%20du%20DFI%20concernant%20l%27habilitation%20des%20audioproth%C3%A9sistes%20p%C3%A9diatriques.md) | Ordonnance du DFI du 25 mai 2011 concernant l'habilitation des audioprothésistes pédiatriques |  | 2011-07-01 | 2011-07-01 ([RO 2011 2661](https://fedlex.data.admin.ch/eli/oc/2011/368)) |
 | [831.201.7](831.201.7%20Ordonnance%20de%20l%27OFAS%20sur%20les%20projets%20pilotes%20au%20sens%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-invalidit%C3%A9.md) | Ordonnance de l'OFAS du 9 juin 2008 sur les projets pilotes au sens de la loi fédérale sur l'assurance-invalidité |  | 2008-07-01 | 2008-07-01 ([RO 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
-| [831.201.71](831.201.71%20Ordonnance%20de%20l%27OFAS%20sur%20le%20projet%20pilote%20%C2%ABCapital%20de%20d%C3%A9part%C2%BB.md) | Ordonnance de l'OFAS du 16 août 2010 sur le projet pilote «Capital de départ» |  | 2010-09-01 | 2010-09-01 ([RO 2010 3555](https://fedlex.data.admin.ch/eli/oc/2010/512)) |
 | [831.201.72](831.201.72%20Ordonnance%20de%20l%27OFAS%20sur%20le%20projet%20pilote%20%C2%ABGuichet%20unique%20march%C3%A9%20du%20travail%C2%BB.md) | Ordonnance de l'OFAS du 9 février 2012 sur le projet pilote «Guichet unique marché du travail» |  | 2012-04-01 | 2015-04-01 ([RO 2015 785](https://fedlex.data.admin.ch/eli/oc/2015/144)) |
 | [831.232.21](831.232.21%20Ordonnance%20concernant%20les%20infirmit%C3%A9s%20cong%C3%A9nitales%20%28OIC%29.md) | Ordonnance du 9 décembre 1985 concernant les infirmités congénitales (OIC) | OIC | 1986-01-01 | 2016-03-01 ([RO 2016 605](https://fedlex.data.admin.ch/eli/oc/2016/112)) |
 | [831.232.51](831.232.51%20Ordonnance%20du%20DFI%20concernant%20la%20remise%20de%20moyens%20auxiliaires%20par%20l%27assurance-invalidit%C3%A9%20%28OMAI%29.md) | Ordonnance du DFI du 29 novembre 1976 concernant la remise de moyens auxiliaires par l'assurance-invalidité (OMAI) | OMAI | 1977-01-01 | 2017-01-01 ([RO 2016 4343](https://fedlex.data.admin.ch/eli/oc/2016/720)) |
