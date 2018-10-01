@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [215.326.2](215.326.2%20Loi%20r%C3%A9glant%20les%20droits%20de%20mutation%20et%20les%20droits%20per%C3%A7us%20pour%20la%20constitution%20de%20gages.md) | Loi réglant les droits de mutation et les droits perçus pour la constitution de gages |  | 2006-01-01 | 2012-06-01 |
 | [215.341](215.341%20Loi%20sur%20la%20g%C3%A9oinformation%20%28LG%C3%A9o%29.md) | Loi sur la géoinformation | LGéo | 1979-01-01 | 2015-08-01 |
 | [215.341.1](215.341.1%20Ordonnance%20concernant%20la%20proc%C3%A9dure%20d%27introduction%20du%20cadastre%20des%20restrictions%20de%20droit%E2%80%A6%20%28OCRDPPF%29.md) | Ordonnance concernant la procédure d'introduction du cadastre des restrictions de droit public à la propriété foncière | OCRDPPF | 2013-07-01 | 2013-07-01 |
+| [215.341.90](215.341.90%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%E2%80%A6.md) | Arrêté portant adhésion de la République et Canton du Jura à la convention entre la Confédération et les cantons sur l'indemnisation et les modalités de l'échange entre autorités de géodonnées de base relevant du droit fédéral |  | 2018-10-02 | 2018-10-02 |
 | [215.342.6](215.342.6%20Ordonnance%20sur%20le%20tarif%20des%20honoraires%20pour%20la%20conservation%20des%20documents%20cadastraux.md) | Ordonnance sur le tarif des honoraires pour la conservation des documents cadastraux |  | 1989-06-01 | 1989-06-01 |
