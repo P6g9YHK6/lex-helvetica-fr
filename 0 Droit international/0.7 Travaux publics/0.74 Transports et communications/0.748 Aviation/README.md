@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 186](https://img.shields.io/badge/Actes-186-A3261F)
+![Actes: 187](https://img.shields.io/badge/Actes-187-A3261F)
 
 ## Actes
 
@@ -58,6 +58,7 @@
 | [0.748.127.192.73](0.748.127.192.73%20Accord%20avec%20la%20R%C3%A9publique%20D%C3%A9mocratique%20du%20Congo%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281970%29.md) | Accord du 21 janvier 1970 entre la Suisse et la République Démocratique du Congo relatif aux transports aériens réguliers |  | 1971-09-13 | 1975-02-03 ([RO 1975 549](https://fedlex.data.admin.ch/eli/oc/1975/549_549_549)) |
 | [0.748.127.192.76](0.748.127.192.76%20Accord%20avec%20la%20R%C3%A9publique%20populaire%20d%C3%A9mocratique%20de%20Cor%C3%A9e%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281995%29.md) | Accord du 16 juin 1995 entre la Confédération suisse et la République populaire démocratique de Corée relatif au trafic aérien de lignes (avec annexe) |  | 1997-03-20 | 2003-10-30 ([RO 2004 1301](https://fedlex.data.admin.ch/eli/oc/2004/155)) |
 | [0.748.127.192.81](0.748.127.192.81%20Accord%20avec%20la%20R%C3%A9publique%20de%20Cor%C3%A9e%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%281975%29.md) | Accord du 15 décembre 1975 entre la Confédération Suisse et la République de Corée relatif aux transports aériens réguliers |  | 1976-11-20 | 1990-08-20 ([RO 1976 2745](https://fedlex.data.admin.ch/eli/oc/1976/2745_2745_2745)) |
+| [0.748.127.192.89](0.748.127.192.89%20Accord%20avec%20la%20R%C3%A9publique%20de%20C%C3%B4te%20d%27Ivoire%20relatif%20aux%20services%20a%C3%A9riens%20r%C3%A9guliers%20%282017%29.md) | Accord du 24 février 2017 entre la Confédération suisse et la République de Côte d'Ivoire relatif aux services aériens réguliers (avec annexe) |  | 2018-10-08 | 2018-10-08 ([RO 2018 3777](https://fedlex.data.admin.ch/eli/oc/2018/598)) |
 | [0.748.127.192.91](0.748.127.192.91%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Croatie%20relatif%20aux%20services%20a%C3%A9riens%20r%C3%A9guliers%20%282010%29.md) | Accord du 21 janvier 2010 entre le Conseil fédéral suisse et le Gouvernement de la République de Croatie relatif aux services aériens réguliers (avec annexe) |  | 2010-05-25 | 2010-05-25 ([RO 2010 3151](https://fedlex.data.admin.ch/eli/oc/2010/422)) |
 | [0.748.127.192.94](0.748.127.192.94%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Cuba%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20%282000%29.md) | Accord du 19 octobre 2000 entre le Conseil fédéral suisse et le Gouvernement de la République de Cuba relatif aux transports aériens réguliers (avec annexe) |  | 2005-11-14 | 2005-11-14 ([RO 2006 2139](https://fedlex.data.admin.ch/eli/oc/2006/346)) |
 | [0.748.127.193.14](0.748.127.193.14%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20le%20Danemark%20%281950%29.md) | Accord du 22 juin 1950 relatif aux services aériens entre la Suisse et le Danemark |  | 1951-05-11 | 1997-02-12 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
