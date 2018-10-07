@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [122.96.11](122.96.11%20Ordonnance%20sur%20la%20gouvernance%20de%20la%20digitalisation%20et%20des%20syst%C3%A8mes%20d%27information%20de%20l%27Etat%20%28OGDSI%29.md) | Ordonnance sur la gouvernance de la digitalisation et des systèmes d'information de l'Etat | OGDSI | 1988-01-01 | 2017-10-01 ([FR 2017_072](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4969/pdf_file)) |
+| [122.96.11](122.96.11%20Ordonnance%20sur%20la%20gouvernance%20de%20la%20digitalisation%20et%20des%20syst%C3%A8mes%20d%27information%20de%20l%27Etat%20%28OGDSI%29.md) | Ordonnance sur la gouvernance de la digitalisation et des systèmes d'information de l'Etat | OGDSI | 1988-01-01 | 2018-10-08 ([FR 2018_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5265/pdf_file)) |
