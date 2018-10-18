@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [172.31.6](172.31.6%20R%C3%A8glement%20sur%20le%20Tribunal%20de%20prud%27hommes%20de%20l%27Administration%20cantonale%20%28RTRIPAC%29.md) | Règlement sur le Tribunal de prud'hommes de l'Administration cantonale | RTRIPAC | 2004-07-01 | 2004-07-01 |
 | [172.31.7](172.31.7%20R%C3%A8glement%20relatif%20%C3%A0%20la%20gestion%20des%20conflits%20au%20travail%20et%20%C3%A0%20la%20lutte%20contre%20le%20harc%C3%A8lement%20%28RCTH%29.md) | Règlement relatif à la gestion des conflits au travail et à la lutte contre le harcèlement | RCTH | 2006-01-01 | 2010-07-01 |
 | [172.31.8](172.31.8%20R%C3%A8glement%20relatif%20%C3%A0%20la%20protection%20de%20la%20sant%C3%A9%20et%20de%20la%20s%C3%A9curit%C3%A9%20des%20collaborateurs%20au%20travail%E2%80%A6%20%28RSST%29.md) | Règlement relatif à la protection de la santé et de la sécurité des collaborateurs au travail de l'Administration cantonale | RSST | 2017-01-01 | 2017-01-01 |
+| [172.31.9](172.31.9%20R%C3%A8glement%20sur%20la%20promesse%20solennelle%20des%20collaborateurs%20du%20Minist%C3%A8re%20public.md) | Règlement sur la promesse solennelle des collaborateurs du Ministère public |  | 2018-10-19 | 2018-10-19 |
 | [172.315.1](172.315.1%20R%C3%A8glement%20relatif%20%C3%A0%20la%20classification%20des%20fonctions%20%28RCF%29.md) | Règlement relatif à la classification des fonctions | RCF | 2008-12-01 | 2018-07-01 |
 | [172.315.2](172.315.2%20R%C3%A8glement%20relatif%20au%20syst%C3%A8me%20de%20r%C3%A9tribution%20des%20collaborateurs%20de%20l%27Etat%20de%20Vaud%20%28RSRC%29.md) | Règlement relatif au système de rétribution des collaborateurs de l'Etat de Vaud | RSRC | 2008-12-01 | 2012-01-01 |
 | [172.315.3](172.315.3%20R%C3%A8glement%20relatif%20%C3%A0%20la%20r%C3%A9mun%C3%A9ration%20de%20certains%20collaborateurs%20et%20magistrats%20de%20l%27Etat%20de%20Vaud%20%28RRCM%29.md) | Règlement relatif à la rémunération de certains collaborateurs et magistrats de l'Etat de Vaud | RRCM | 2008-12-01 | 2017-06-01 |
