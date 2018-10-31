@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [311.15](311.15%20LOI%20p%C3%A9nale%20vaudoise%20%28LP%C3%A9n%29.md) | LOI pénale vaudoise | LPén | 2005-05-01 | 2009-09-01 |
+| [311.15](311.15%20LOI%20p%C3%A9nale%20vaudoise%20%28LP%C3%A9n%29.md) | LOI pénale vaudoise | LPén | 2005-05-01 | 2018-11-01 |
