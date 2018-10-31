@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [461.30](461.30%20Loi%20sur%20la%20sauvegarde%20du%20patrimoine%20culturel%20%28LSPC%29.md) | Loi sur la sauvegarde du patrimoine culturel | LSPC | 2004-01-06 | 2013-02-01 |
+| [461.30](461.30%20Loi%20sur%20la%20sauvegarde%20du%20patrimoine%20culturel%20%28LSPC%29.md) | Loi sur la sauvegarde du patrimoine culturel | LSPC | 2004-01-06 | 2018-11-01 |
 | [461.301](461.301%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20sauvegarde%20du%20patrimoine%20culturel%20%28RLSPC%29.md) | Règlement d’application de la loi sur la sauvegarde du patrimoine culturel | RLSPC | 1995-09-01 | 2014-12-01 |
 | [461.301.2](461.301.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20conditions%20d%27octroi%20des%20subventions%20cantonales%20au%20titre%20de%20la%20conservation%E2%80%A6%20%281994%29.md) | Arrêté concernant les conditions d'octroi des subventions cantonales au titre de la conservation et de la restauration des objets figurant aux inventaires et pour l'établissement du recensement architectural du canton de Neuchâtel |  | 1994-05-25 | 2013-08-01 |
 | [461.303](461.303%20D%C3%A9cret%20concernant%20la%20protection%20des%20sites%20naturels%20du%20canton.md) | Décret concernant la protection des sites naturels du canton |  | 1997-01-01 | 2017-01-01 |
