@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2018-09-04"
+version_date: "2018-11-15"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -62,7 +62,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 - b) le service des passeports et de la nationalité lors de perte de passeport;
 - c) le service chargé des naturalisations;
 - d) la direction de l’office cantonal de la population et des migrations (26);
-- e) la direction générale des véhicules(26);
+- e) l’office cantonal des véhicules(34);
 - f) l’office cantonal de la détention(24);
 - g) l’office cantonal de la protection de la population et des affaires militaires (24) en exécution des prescriptions légales fédérales;
 - h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des institutions publiques;
@@ -191,3 +191,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 | 31. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 20.02.2018 | 20.02.2018 |
 | 32. n.t. : 4/1j | 01.03.2018 | 19.05.2018 |
 | 33. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 04.09.2018 | 04.09.2018 |
+| 34. n.t. : rectification selon 7C/1, B 2 05 (4/1e) | 15.11.2018 | 15.11.2018 |

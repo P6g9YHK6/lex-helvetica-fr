@@ -4,7 +4,7 @@ nr: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 short: "LAE"
 link: "https://www.lexfind.ch/fe/de/tol/31458"
-version_date: "2016-02-06"
+version_date: "2018-11-15"
 type: "Loi"
 in_force_since: "2003-05-08"
 source_format: "pdf"
@@ -68,11 +68,11 @@ La fondation peut prendre des participations dans les entreprises qu'elle soutie
 
 ### Art. 7A(3) Avances de liquidités(8) <a id="art-7a"></a>
 
-1 L'Etat met à disposition de la fondation une ligne de crédit de 10 millions de francs afin de lui permettre de répondre aux besoins de trésorerie des entreprises se trouvant en situation passagère de manque de liquidités.(8) 2 Les liquidités avancées par la fondation, à hauteur d'un montant maximum de 250 000 F par entreprise, doivent être immédiatement remboursées à la fondation si les problèmes de trésorerie de l'entreprise bénéficiaire prennent fin. Elles ne pourront en tous les cas être accordées que pour une durée maximale d’un an, exceptionnellement prolongeable d’un an au plus, aux conditions fixées par la fondation dans son règlement. 3 Les liquidités avancées atteignent, par débiteur de l'entreprise bénéficiaire, au maximum 80% du montant de la dette totale du débiteur. Elles ne dépassent pas 100 000 F par débiteur. 4 Les liquidités sont accordées à l'entreprise bénéficiaire contre la cession de la totalité des créances pour lesquelles la fondation assure l’avance. 5 Lorsque la fondation recouvre tout ou partie des créances que l'entreprise bénéficiaire lui a cédées, elle garde pour elle les montants recouvrés en vue de couvrir la totalité des montants avancés à cette entreprise. Si les montants recouvrés, additionnés aux montants remboursés en application de l'alinéa 2, dépassent le montant total des liquidités avancées à l'entreprise, la fondation lui restitue la différence ainsi que les éventuelles créances non recouvrées. 6 Les montants qui doivent être restitués à l'entreprise en application de l'alinéa 5 ne portent pas intérêts. L'avance de liquidités fait l'objet d'une rémunération conforme au marché, versée par l'entreprise bénéficiaire. 7 Une pénalité pour non respect des conditions contractuelles relatives à l'avance de liquidités peut être prévue contractuellement, selon des modalités fixées dans le règlement de la fondation. Les sanctions prévues à l’article 12 sont réservées. 8 Lorsque la condition conjoncturelle décrite à l’alinéa 1 n’est plus réalisée, la fondation affecte le solde de la ligne de crédit aux autres formes d’aides financières.
+1 L'Etat met à disposition de la fondation une ligne de crédit de 10 millions de francs afin de lui permettre de répondre aux besoins de trésorerie des entreprises se trouvant en situation passagère de manque de liquidités.(8) 2 Les liquidités avancées par la fondation, à hauteur d'un montant maximum de 250 000 francs par entreprise, doivent être immédiatement remboursées à la fondation si les problèmes de trésorerie de l'entreprise bénéficiaire prennent fin. Elles ne pourront en tous les cas être accordées que pour une durée maximale d’un an, exceptionnellement prolongeable d’un an au plus, aux conditions fixées par la fondation dans son règlement. 3 Les liquidités avancées atteignent, par débiteur de l'entreprise bénéficiaire, au maximum 80% du montant de la dette totale du débiteur. Elles ne dépassent pas 100 000 francs par débiteur. 4 Les liquidités sont accordées à l'entreprise bénéficiaire contre la cession de la totalité des créances pour lesquelles la fondation assure l’avance. 5 Lorsque la fondation recouvre tout ou partie des créances que l'entreprise bénéficiaire lui a cédées, elle garde pour elle les montants recouvrés en vue de couvrir la totalité des montants avancés à cette entreprise. Si les montants recouvrés, additionnés aux montants remboursés en application de l'alinéa 2, dépassent le montant total des liquidités avancées à l'entreprise, la fondation lui restitue la différence ainsi que les éventuelles créances non recouvrées. 6 Les montants qui doivent être restitués à l'entreprise en application de l'alinéa 5 ne portent pas intérêts. L'avance de liquidités fait l'objet d'une rémunération conforme au marché, versée par l'entreprise bénéficiaire. 7 Une pénalité pour non respect des conditions contractuelles relatives à l'avance de liquidités peut être prévue contractuellement, selon des modalités fixées dans le règlement de la fondation. Les sanctions prévues à l’article 12 sont réservées. 8 Lorsque la condition conjoncturelle décrite à l’alinéa 1 n’est plus réalisée, la fondation affecte le solde de la ligne de crédit aux autres formes d’aides financières.
 
 ### Art. 7B(8) Contribution aux risques de change en faveur du secteur industriel – Mesure temporaire <a id="art-7b"></a>
 
-1 La ligne de crédit mentionnée à l'article 7A, alinéa 1, peut également permettre à la fondation de contribuer, sous forme de prêt sans intérêt, au financement de la part de taux de change entre 1,20 F et 1,10 F contre 1 €, afin de permettre aux entreprises industrielles de faire face aux difficultés engendrées par la décision de la Banque nationale suisse d'abandonner le cours plancher du franc par rapport à l'euro, correspondant à 1,20 F contre 1 €, avant le 15 janvier 2015. 2 Le montant maximal du prêt avancé par la fondation, est de 100 000 F par entreprise et par an. Il est octroyé pour une durée de 2 ans maximum. 3 Les entreprises bénéficiaires sont cumulativement :
+1 La ligne de crédit mentionnée à l'article 7A, alinéa 1, peut également permettre à la fondation de contribuer, sous forme de prêt sans intérêt, au financement de la part de taux de change entre 1,20 franc et 1,10 franc contre 1 euro, afin de permettre aux entreprises industrielles de faire face aux difficultés engendrées par la décision de la Banque nationale suisse d'abandonner le cours plancher du franc par rapport à l'euro, correspondant à 1,20 franc contre 1 euro, avant le 15 janvier 2015. 2 Le montant maximal du prêt avancé par la fondation, est de 100 000 francs par entreprise et par an. Il est octroyé pour une durée de 2 ans maximum. 3 Les entreprises bénéficiaires sont cumulativement :
 
 - a) des petites et moyennes entreprises industriellesou productrices du secteur secondaire;
 - b) exportatrices et/ou sous-traitantes d'entreprises exportatrices;
@@ -81,7 +81,7 @@ La fondation peut prendre des participations dans les entreprises qu'elle soutie
 
 ### Art. 7C(8) Prise en charge partielle d'intérêts <a id="art-7c"></a>
 
-1 Afin de permettre aux entreprises de faire face aux difficultés engendrées par la variation du cours de change du franc par rapport à l'euro mentionnée à l'article 7B, alinéa 1, la fondation peut contribuer sous forme de prêt à la prise en charge d'intérêts. 2 Le prêt mentionné à l'alinéa 1, à hauteur d'un montant maximal de 100 000 F par entreprise et par an, est octroyé pour une durée maximale de 2 ans. 3 Les dispositions de l'article 7B, alinéas 3 et 4, sont applicables par analogie.
+1 Afin de permettre aux entreprises de faire face aux difficultés engendrées par la variation du cours de change du franc par rapport à l'euro mentionnée à l'article 7B, alinéa 1, la fondation peut contribuer sous forme de prêt à la prise en charge d'intérêts. 2 Le prêt mentionné à l'alinéa 1, à hauteur d'un montant maximal de 100 000 francs par entreprise et par an, est octroyé pour une durée maximale de 2 ans. 3 Les dispositions de l'article 7B, alinéas 3 et 4, sont applicables par analogie.
 
 ### Art. 8 Cumul des aides <a id="art-8"></a>
 
@@ -105,7 +105,7 @@ L’entreprise qui sollicite une aide au titre de la présente loi doit déclare
 
 ### Art. 12 Sanctions <a id="art-12"></a>
 
-1 En cas de refus de renseigner, d’infraction aux obligations découlant de la présente loi ou des charges et conditions assorties à la décision d’aide, la fondation dénonce le cas au département de la sécurité et de l'économie(7), qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative d’un montant maximal de 50 000 F ou toute autre sanction jugée nécessaire. 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
+1 En cas de refus de renseigner, d’infraction aux obligations découlant de la présente loi ou des charges et conditions assorties à la décision d’aide, la fondation dénonce le cas au département de la sécurité(9), qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative d’un montant maximal de 50 000 francs ou toute autre sanction jugée nécessaire. 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
 
 ### Art. 13 Voies de recours <a id="art-13"></a>
 
@@ -133,7 +133,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 
 ### Art. 18 Compétence <a id="art-18"></a>
 
-Le département de la sécurité et de l'économie(7) est chargé de la mise en œuvre de la présente loi.
+Le département de la sécurité(9) est chargé de la mise en œuvre de la présente loi.
 
 ### Art. 19 Clause d’évaluation <a id="art-19"></a>
 
@@ -168,3 +168,4 @@ n.t. : 4/1, 6, 7 (note), 7/1, 7/3, 9, 14/1, 16/2, 19/1
 | 6. n.t. : 4°cons., 16/1; a. : 16/3 | 04.10.2013 | 01.01.2014 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18) | 15.02.2014 | 15.02.2014 |
 | 8. n. : 7B, 7C; n.t. : 4/1, 7A (note), 7A/1 | 04.12.2015 | 06.02.2016 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18) | 15.11.2018 | 15.11.2018 |
