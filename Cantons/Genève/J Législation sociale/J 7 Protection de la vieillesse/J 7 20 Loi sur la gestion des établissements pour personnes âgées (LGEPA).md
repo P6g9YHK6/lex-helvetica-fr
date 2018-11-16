@@ -4,7 +4,7 @@ nr: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 short: "LGEPA"
 link: "https://www.lexfind.ch/fe/de/tol/30983"
-version_date: "2018-09-04"
+version_date: "2018-11-17"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -107,7 +107,7 @@ Chaque établissement au bénéfice d'une autorisation d'exploitation est tenu n
 
 ### Art. 14 Médecin répondant <a id="art-14"></a>
 
-1 Le médecin répondant de l'établissement doit être au bénéfice d'un droit de pratique dans le canton et posséder une formation en gérontologie et/ou en soins palliatifs et/ou une expérience équivalente 2 Il est responsable de la bonne organisation des activités médicales et des soins. En particulier, il doit :
+1 Le médecin répondant de l’établissement doit être au bénéfice d’un droit de pratiquer dans le canton et posséder une formation en gérontologie et/ou en soins palliatifs et/ou une expérience équivalente.(6) 2 Il est responsable de la bonne organisation des activités médicales et des soins. En particulier, il doit :
 
 - a) organiser, en collaboration directe avec le directeur de l'établissement et l'infirmier-chef, le service médical, les mesures préventives et les soins, y compris les soins palliatifs;
 - b) s'assurer que les résidants bénéficient en tout temps de la prise en charge que leur état de santé requiert et exercent librement le droit de faire appel au médecin de leur choix. 3 Le médecin répondant se rend dans l'établissement aussi souvent que nécessaire. Il est tenu au courant de tout fait relevant de sa responsabilité. 4 Le médecin répondant s'entretient librement avec les résidants, leur entourage et le personnel. 5 Sa fonction fait l'objet d'un cahier des charges dont les points essentiels sont fixés par le département compétent.
@@ -289,3 +289,4 @@ Modifications :
 | 3. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 15.05.2014 | 15.05.2014 |
 | 4. n. : 42/8; a. : 17/3 (d. : 17/4 >> 17/3) | 18.03.2016 | 14.05.2016 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 04.09.2018 | 04.09.2018 |
+| 6. n.t. : 14/1 | 21.09.2018 | 17.11.2018 |
