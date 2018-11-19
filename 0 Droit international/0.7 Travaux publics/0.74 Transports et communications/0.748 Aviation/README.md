@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 187](https://img.shields.io/badge/Actes-187-A3261F)
+![Actes: 188](https://img.shields.io/badge/Actes-188-A3261F)
 
 ## Actes
 
@@ -130,6 +130,7 @@
 | [0.748.127.196.32](0.748.127.196.32%20Accord%20avec%20la%20R%C3%A9publique%20du%20Paraguay%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281985%29.md) | Accord du 5 juin 1985 entre la Confédération suisse et la République du Paraguay relatif au trafic aérien de lignes (avec annexe) |  | 1987-11-06 | 1987-11-06 ([RO 1987 1626](https://fedlex.data.admin.ch/eli/oc/1987/1626_1626_1626)) |
 | [0.748.127.196.36](0.748.127.196.36%20Accord%20provisoire%20relatif%20aux%20lignes%20a%C3%A9riennes%20avec%20les%20Pays-Bas%20%281949%29.md) | Accord provisoire du 7 mars 1949 relatif aux lignes aériennes entre la Suisse et les Pays-Bas |  | 1949-03-07 | 1962-11-01 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.41](0.748.127.196.41%20Accord%20le%20Conseil%20f%C3%A9d%C3%A9ral%20suisse%20et%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20relatif%20au%20trafic%E2%80%A6%20%282000%29.md) | Accord du 24 janvier 2000 le Conseil fédéral suisse et le Gouvernement de la République du Pérou relatif au trafic aérien de lignes (avec annexe) |  | 2001-03-23 | 2001-03-23 ([RO 2003 2555](https://fedlex.data.admin.ch/eli/oc/2003/391)) |
+| [0.748.127.196.45](0.748.127.196.45%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20des%20Philippines%20relatif%20aux%20services%20a%C3%A9riens%E2%80%A6%20%282018%29.md) | Accord du 20 novembre 2018 entre le Conseil fédéral suisse et le Gouvernement de la République des Philippines relatif aux services aériens réguliers |  | 2018-11-20 | 2018-11-20 ([RO 2019 479](https://fedlex.data.admin.ch/eli/oc/2019/86)) |
 | [0.748.127.196.49](0.748.127.196.49%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20populaire%20de%20Pologne%20relatif%20aux%20transports%20a%C3%A9riens%E2%80%A6%20%281961%29.md) | Accord du 18 mai 1961 entre le Conseil fédéral suisse et le Gouvernement de la République populaire de Pologne relatif aux transports aériens civils |  | 1963-05-13 | 1970-07-27 ([RO 1963 407](https://fedlex.data.admin.ch/eli/oc/1963/411_407_427)) |
 | [0.748.127.196.54](0.748.127.196.54%20Accord%20provisoire%20relatif%20aux%20transports%20a%C3%A9riens%20avec%20le%20Portugal%20%28avec%20%C3%A9change%20de%20notes%29.md) | Accord provisoire du 9 décembre 1946 relatif aux transports aériens entre la Suisse et le Portugal (avec échange de notes) |  | 1946-12-09 | 1975-08-30 ([RO 1951 571](https://fedlex.data.admin.ch/eli/oc/1951/573_571_585)) |
 | [0.748.127.196.56](0.748.127.196.56%20Accord%20avec%20l%27%C3%89tat%20du%20Qatar%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281995%29.md) | Accord du 11 juillet 1995 entre la Confédération suisse et l'État du Qatar relatif au trafic aérien de lignes (avec annexe) |  | 2002-05-30 | 2006-11-01 ([RO 2012 4889](https://fedlex.data.admin.ch/eli/oc/2012/581)) |
