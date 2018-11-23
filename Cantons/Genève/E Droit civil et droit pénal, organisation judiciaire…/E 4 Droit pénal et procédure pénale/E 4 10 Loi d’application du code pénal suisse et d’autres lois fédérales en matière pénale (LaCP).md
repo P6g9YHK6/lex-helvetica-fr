@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2018-09-04"
+version_date: "2018-11-24"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -134,9 +134,7 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 - a) de la compétence prévue à l’alinéa 1, lettre d;
 - b) de la compétence pour statuer sur le placement dans un établissement d’exécution ouvert ou sur l’octroi d’allégements dans l’exécution, impose à l’autorité désignée d’obtenir l’approbation de l’entité administrative immédiatement supérieure. (11) 6 Les dispositions concordataires en matière d’exécution des peines et des mesures demeurent réservées.
 
-### Art. 5A(10) Devoir d’information <a id="art-5a"></a>
-
-Coopération 1 Les médecins, les psychologues et tout autre intervenant thérapeutique, d’une part, le département de la sécurité (13) et la direction de l’établissement d’exécution de la peine ou de la mesure, d’autre part, se tiennent réciproquement et spontanément informés de tout élément nécessaire à l’accomplissement de leurs missions respectives. Etat de nécessité 2 Les médecins, les psychologues et tout autre intervenant thérapeutique informent sans délai le département de la sécurité (13) ou la direction de l’établissement d’exécution de la peine ou de la mesure de tout fait dont ils ont connaissance et qui serait de nature à faire craindre pour la sécurité de la personne détenue, celle de l’établissement, du personnel, des intervenants et des codétenus ou celle de la collectivité, pour autant que le danger soit imminent et impossible à détourner autrement d’une part, et que les intérêts sauvegardés par une telle information l’emportent sur l’intérêt au maintien du secret professionnel d’autre part (art. 17 CP). Evaluation de la dangerosité 3 Les médecins, les psychologues et tout autre intervenant thérapeutique peuvent communiquer aux autorités compétentes, au sens des articles 3 et 5 de la présente loi ou à tout expert mandaté par elles, tout fait pertinent de nature à influencer la peine ou la mesure en cours, permettant d’évaluer le caractère dangereux d’une personne condamnée à une peine ou à une mesure, ou de se prononcer sur un éventuel allègement dans l’exécution de celle-ci. Ils doivent le faire sur requête spécifique et motivée desdites autorités. Levée du secret professionnel 4 Lorsqu’une information est couverte par le secret professionnel et sous réserve de l’alinéa 2, la personne condamnée est consultée et doit préalablement donner son accord à sa transmission. En cas de refus, les médecins, les psychologues et tout autre intervenant thérapeutique saisissent la commission du secret professionnel instituée par la loi sur la santé, du 7 avril 2006.
+### Art. 5A(13) <a id="art-5a"></a>
 
 ### Art. 6 Conseil d’Etat <a id="art-6"></a>
 
@@ -788,4 +786,6 @@ Modifications :
 
 12\. n.t. : rectification selon 7C/1, B 2 05 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66/phr. 1, 70, 73, 85/2, 85/3) 15.04.2017 15.04.2017
 
-13\. n.t. : rectification selon 7C/1, B 2 05 (5A/1, 5A/2) 04.09.2018 04.09.2018
+13\. a. : 5A 30.08.2018 24.11.2018
+
+14\. n.t. : rectification selon 7C/1, B 2 05 (5A/1, 5A/2) 04.09.2018 04.09.2018
