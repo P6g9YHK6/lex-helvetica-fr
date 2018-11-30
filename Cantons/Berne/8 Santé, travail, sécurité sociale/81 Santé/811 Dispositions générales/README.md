@@ -17,7 +17,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [811.01](811.01%20Loi%20sur%20la%20sant%C3%A9%20publique%20%28LSP%29.md) | Loi sur la santé publique | LSP | 2006-01-01 | 2017-01-01 ([BE 16-079](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2951/pdf_file)) |
+| [811.01](811.01%20Loi%20sur%20la%20sant%C3%A9%20publique%20%28LSP%29.md) | Loi sur la santé publique | LSP | 2006-01-01 | 2018-12-01 ([BE 18-074](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3263/pdf_file)) |
 | [811.011](811.011%20Ordonnance%20sur%20les%20droits%E2%80%A6%20%28Ordonnance%20sur%20les%20patients%20et%20les%20professionnels%20de%20la%20sant%C3%A9%2C%20OPat%29.md) | Ordonnance sur les droits et les devoirs des patients et patientes et des professionnels et professionnelles de la santé | Ordonnance sur les patients et les professionnels de la santé, OPat | 2003-01-01 | 2013-01-01 |
 | [811.05](811.05%20Ordonnance%20sur%20la%20Commission%20cantonale%20d%E2%80%99%C3%A9thique%20de%20la%20recherche%20%28OCCER%29.md) | Ordonnance sur la Commission cantonale d’éthique de la recherche | OCCER | 2003-08-01 | 2016-01-01 ([BE 15-090](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2753/pdf_file)) |
 | [811.08](811.08%20Arr%C3%AAt%C3%A9%20du%20Grand%20Conseil%20concernant%20l%E2%80%99adh%C3%A9sion%20%C3%A0%20la%20Convention%20intercantonale%20relative%E2%80%A6%20%28CIMHS%29.md) | Arrêté du Grand Conseil concernant l’adhésion à la Convention intercantonale relative à la médecine hautement spécialisée (CIMHS) |  | 2009-01-01 | 2009-01-01 |
