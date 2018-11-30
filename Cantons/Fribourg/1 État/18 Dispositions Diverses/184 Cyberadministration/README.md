@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [184.1](184.1%20Loi%20sur%20le%20guichet%20de%20cyberadministration%20de%20l%27Etat%20%28LGCyb%29.md) | Loi sur le guichet de cyberadministration de l'Etat | LGCyb | 2017-01-01 | 2017-01-01 ([FR 2016_138](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4741/pdf_file)) |
 | [184.13](184.13%20Ordonnance%20sur%20le%20guichet%20de%20cyberadministration%20de%20l%27Etat%20%28OGCyb%29.md) | Ordonnance sur le guichet de cyberadministration de l'Etat | OGCyb | 2017-06-01 | 2017-06-01 ([FR 2017_041](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4903/pdf_file)) |
+| [184.15](184.15%20Ordonnance%20autorisant%20le%20Service%20de%20l%27informatique%20et%20des%20t%C3%A9l%C3%A9communications%E2%80%A6%20%28projets%20pilotes%29.md) | Ordonnance autorisant le Service de l'informatique et des télécommunications à externaliser le traitement de certaines données dans le «Cloud» (projets pilotes) |  | 2018-12-01 | 2018-12-01 |
