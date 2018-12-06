@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -17,7 +17,6 @@
 | [946.231.123.6](946.231.123.6%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20centrafricaine.md) | Ordonnance du 14 mars 2014 instituant des mesures à l'encontre de la République centrafricaine |  | 2014-03-15 | 2016-03-04 ([RO 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.127.6](946.231.127.6%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20populaire%20d%C3%A9mocratique%20de%20Cor%C3%A9e.md) | Ordonnance du 18 mai 2016 instituant des mesures à l'encontre de la République populaire démocratique de Corée |  | 2016-05-18 | 2018-05-23 ([RO 2018 2137](https://fedlex.data.admin.ch/eli/oc/2018/302)) |
 | [946.231.128.9](946.231.128.9%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20certaines%20personnes%20originaires%20de%20la%20C%C3%B4te%E2%80%A6.md) | Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de certaines personnes originaires de la Côte d'Ivoire |  | 2011-01-19 | 2013-01-22 ([RO 2013 331](https://fedlex.data.admin.ch/eli/oc/2013/56)) |
-| [946.231.132.9](946.231.132.9%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20l%27Erythr%C3%A9e.md) | Ordonnance du 3 février 2010 instituant des mesures à l'encontre de l'Erythrée |  | 2010-02-04 | 2016-03-04 ([RO 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.138.1](946.231.138.1%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Guin%C3%A9e.md) | Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée |  | 2010-02-25 | 2018-11-08 ([RO 2018 3907](https://fedlex.data.admin.ch/eli/oc/2018/623)) |
 | [946.231.138.3](946.231.138.3%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Guin%C3%A9e-Bissau.md) | Ordonnance du 1<sup>er</sup> juin 2012 instituant des mesures à l'encontre de la Guinée-Bissau |  | 2012-06-02 | 2016-03-04 ([RO 2016 671](https://fedlex.data.admin.ch/eli/oc/2016/131)) |
 | [946.231.143.6](946.231.143.6%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20islamique%20d%27Iran%20%282015%29.md) | Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran |  | 2016-01-17 | 2018-06-20 ([RO 2018 2421](https://fedlex.data.admin.ch/eli/oc/2018/349)) |
