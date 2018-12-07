@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2018-09-04"
+version_date: "2018-12-08"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -263,7 +263,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 
 2 Le conseil municipal statue, sous forme de résolution, sur le projet de concept de l’aménagement cantonal, le projet de schéma directeur cantonal ainsi que sur les plans directeurs localisés.(30) 3 Il se prononce, sauf en Ville de Genève, en vote consultatif, notamment pour :
 
-- a) les nominations et mutations d’officiers, de sapeurs-pompiers volontaires;
+- a) les nominations des chefs de corps de sapeurs-pompiers volontaires;(54)
 - b) la nomination des inspecteurs de bétail.(25)
 
 #### Art. 31 Ouverture de crédits extraordinaires <a id="art-31"></a>
@@ -1030,3 +1030,5 @@ n.t. : titre IV
 52\. n. : 30/4, 30/5, 33/3, 110/3 17.03.2017 13.05.2017
 
 53\. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2) 04.09.2018 04.09.2018
+
+54\. n.t. : 30A/3a 12.10.2018 08.12.2018
