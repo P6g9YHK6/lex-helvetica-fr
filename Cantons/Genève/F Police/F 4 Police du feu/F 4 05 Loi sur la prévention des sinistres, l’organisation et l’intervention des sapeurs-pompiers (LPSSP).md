@@ -4,7 +4,7 @@ nr: "F 4 05"
 title: "Loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 short: "LPSSP"
 link: "https://www.lexfind.ch/fe/de/tol/31224"
-version_date: "2017-04-15"
+version_date: "2018-12-08"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -67,7 +67,7 @@ Le Conseil d’Etat peut conclure des conventions spécifiques avec les différe
 
 ### Art. 8 Nomination <a id="art-8"></a>
 
-1 Le Conseil d’Etat nomme les officiers professionnels et non professionnels et désigne leur fonction sur préavis de l’autorité communale, conformément à l’article 30A, alinéa 3, de la loi sur l’administration des communes, du 13 avril 1984. 2 Il nomme également les instructeurs sapeurs-pompiers, sur préavis de la fédération. 3 Le maire ou le conseil administratif nomme les sapeurs-pompiers et les sous-officiers.
+1 Le Conseil d’Etat nomme les officiers professionnels et non professionnels. L’autorité communale préavise, conformément à l’article 30A, alinéa 3, de la loi sur l’administration des communes, du 13 avril 1984, les nominations des chefs de corps de sapeurs-pompiers volontaires.(8) 2 Il nomme également les instructeurs sapeurs-pompiers, sur préavis de la fédération. 3 Le maire ou le conseil administratif nomme les sapeurs-pompiers et les sous-officiers.
 
 ## Chapitre II Organisation de la prévention
 
@@ -263,7 +263,7 @@ Le délai d’exécution ne libère pas l’intéressé de sa responsabilité po
 
 ### Art. 41 Amende <a id="art-41"></a>
 
-1 Est passible d’une amende administrative de 100 F à 20 000 F quiconque a contrevenu intentionnellement ou par négligence :
+1 Est passible d’une amende administrative de 100 francs à 20 000 francs quiconque a contrevenu intentionnellement ou par négligence :
 
 - a) à la présente loi;
 - b) aux règlements édictés en vertu de la présente loi;
@@ -305,3 +305,4 @@ Modifications :
 | 5. n. : 14A, 14B | 25.04.2008 | 24.06.2008 |
 | 6. n. : 5A; n.t. : 5 (note); a. : 19 | 15.10.2015 | 19.12.2015 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (4/2e) | 15.04.2017 | 15.04.2017 |
+| 8. n.t. : 8/1 | 12.10.2018 | 08.12.2018 |

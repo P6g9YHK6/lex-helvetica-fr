@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2018-09-04"
+version_date: "2018-12-08"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -796,7 +796,7 @@ Le Tribunal d’application des peines et des mesures exerce les compétences qu
 
 #### Art. 103(12) Dotation <a id="art-103"></a>
 
-1 Le Tribunal de protection de l’adulte et de l’enfant est doté de 8 postes de juge titulaire. 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal de protection de l’adulte et de l’enfant. 3 Des juges assesseurs sont rattachés au Tribunal de protection de l'adulte et de l'enfant. Ils sont :
+1 Le Tribunal de protection de l’adulte et de l’enfant est doté de 9 postes de juge titulaire. (32) 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal de protection de l’adulte et de l’enfant. 3 Des juges assesseurs sont rattachés au Tribunal de protection de l'adulte et de l'enfant. Ils sont :
 
 - a) psychiatres;
 - b) psychologues;
@@ -1185,3 +1185,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 30\. n.t. : 91/1 02.06.2017 01.09.2017
 
 31\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 04.09.2018 04.09.2018
+
+32\. n.t. : 103/1 12.10.2018 08.12.2018
