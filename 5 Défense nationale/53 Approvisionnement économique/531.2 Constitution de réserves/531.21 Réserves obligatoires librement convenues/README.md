@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Domaines
 
@@ -15,3 +15,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [531.211.31](531.211.31%20Ordonnance%20du%20DEFR%20sur%20la%20lib%C3%A9ration%20de%20r%C3%A9serves%20obligatoires%20d%27antibiotiques%20%282017%29.md) | Ordonnance du DEFR du 1<sup>er</sup> mars 2017 sur la libération de réserves obligatoires d'antibiotiques |  | 2017-03-20 | 2017-03-20 ([RO 2017 711](https://fedlex.data.admin.ch/eli/oc/2017/135)) |
+| [531.211.32](531.211.32%20Ordonnance%20du%20DEFR%20sur%20la%20lib%C3%A9ration%20des%20r%C3%A9serves%20obligatoires%20d%27engrais%20%282018%29.md) | Ordonnance du DEFR du 26 novembre 2018 sur la libération des réserves obligatoires d'engrais |  | 2018-12-10 | 2018-12-10 ([RO 2018 4325](https://fedlex.data.admin.ch/eli/oc/2018/697)) |
