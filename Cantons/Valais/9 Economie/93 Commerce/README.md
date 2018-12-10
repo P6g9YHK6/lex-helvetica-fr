@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -29,6 +29,7 @@
 | [935.505](935.505%20Ordonnance%20concernant%20l%27attribution%20des%20b%C3%A9n%C3%A9fices%20r%C3%A9sultant%20des%20loteries%20%28OBL%29.md) | Ordonnance concernant l'attribution des bénéfices résultant des loteries | OBL | 2001-07-01 | 2001-07-01 |
 | [935.506](935.506%20R%C3%A8glement%20concernant%20l%E2%80%99attribution%20annuelle%20des%20b%C3%A9n%C3%A9fices%20r%C3%A9sultant%20de%20la%20Loterie%20romande%20au%20fonds%E2%80%A6.md) | Règlement concernant l’attribution annuelle des bénéfices résultant de la Loterie romande au fonds de secours du Conseil d’Etat |  | 2010-07-01 | 2012-10-01 |
 | [935.51](935.51%20Convention%20intercantonale%20sur%20la%20surveillance%2C%20l%27autorisation%20et%20la%20r%C3%A9partition%20du%20b%C3%A9n%C3%A9fice%E2%80%A6.md) | Convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse |  | 2006-07-01 | 2006-07-01 |
+| [935.510](935.510%20D%C3%A9cret%20d%27adh%C3%A9sion%20%C3%A0%20l%27accord%20compl%C3%A9mentaire%20%C3%A0%20la%20convention%20intercantonale%20sur%20la%20surveillance%E2%80%A6.md) | Décret d'adhésion à l'accord complémentaire à la convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse |  | 2018-12-11 | 2018-12-11 ([VS 2019-045](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/628/pdf_file)) |
 | [935.52](935.52%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20jeux%20de%20hasard%20et%20les%20maisons%20de%20jeu%20%28LALMJ%29.md) | Loi d'application de la loi fédérale sur les jeux de hasard et les maisons de jeu | LALMJ | 2001-04-01 | 2001-04-01 |
 | [935.520](935.520%20Ordonnance%20concernant%20la%20r%C3%A9partition%20de%20la%20part%20du%20produit%20des%20jeux%20r%C3%A9sultant%20de%20l%27exploitation%E2%80%A6.md) | Ordonnance concernant la répartition de la part du produit des jeux résultant de l'exploitation des maisons de jeu |  | 2003-05-01 | 2003-05-01 |
 | [935.700](935.700%20R%C3%A8glement%20sur%20le%20Fonds%20du%20sport%20%28RFdS%29.md) | Règlement sur le Fonds du sport | RFdS | 1998-06-10 | 2018-12-01 ([VS 2018-073](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/526/pdf_file)) |
