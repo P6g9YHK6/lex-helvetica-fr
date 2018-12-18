@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [K 3 02.01](K%203%2002.01%20R%C3%A8glement%20sur%20les%20professions%20de%20la%20sant%C3%A9%20%28RPS%29.md) | Règlement sur les professions de la santé | RPS | 2006-09-01 | 2018-06-06 |
+| [K 3 02.01](K%203%2002.01%20R%C3%A8glement%20sur%20les%20professions%20de%20la%20sant%C3%A9%20%28RPS%29.md) | Règlement sur les professions de la santé | RPS | 2006-09-01 | 2018-12-19 |
 | [K 3 02.03](K%203%2002.03%20R%C3%A8glement%20sur%20les%20pratiques%20compl%C3%A9mentaires%20%28RPrC%29.md) | Règlement sur les pratiques complémentaires | RPrC | 2006-09-01 | 2018-06-06 |
 | [K 3 02.05](K%203%2002.05%20R%C3%A8glement%20sur%20les%20techniciens-dentistes%20%28RTD%29.md) | Règlement sur les techniciens-dentistes | RTD | 2007-07-05 | 2018-09-04 |
 | [K 3 03](K%203%2003%20Loi%20sur%20la%20commission%20de%20surveillance%20des%20professions%20de%20la%20sant%C3%A9%20et%20des%20droits%20des%20patients%20%28LComPS%29.md) | Loi sur la commission de surveillance des professions de la santé et des droits des patients | LComPS | 2006-09-01 | 2018-11-17 |
