@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [411.200](411.200%20Ordonnance%20concernant%20les%20structures%20suprar%C3%A9gionales%20du%20cycle%20d%27orientation.md) | Ordonnance concernant les structures suprarégionales du cycle d'orientation |  | 2004-09-03 | 2012-09-01 |
 | [411.3](411.3%20Loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28LES%29.md) | Loi sur l'enseignement spécialisé | LES | 2001-06-01 | 2016-12-01 |
 | [411.300](411.300%20Ordonnance%20concernant%20la%20loi%20sur%20l%27enseignement%20sp%C3%A9cialis%C3%A9%20%28OLES%29.md) | Ordonnance concernant la loi sur l'enseignement spécialisé | OLES | 2001-06-01 | 2017-09-01 |
+| [411.320](411.320%20R%C3%A8glement%20fixant%20l%27organisation%20et%20les%20attributions%20de%20la%20commission%20strat%C3%A9gique%20cantonale%E2%80%A6.md) | Règlement fixant l'organisation et les attributions de la commission stratégique cantonale de la pédagogie spécialisée |  | 2019-01-01 | 2019-01-01 ([VS 2019-012](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/564/pdf_file)) |
 | [411.35](411.35%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20%5B1%5D.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée [1] |  | 2009-04-01 | 2009-04-01 |
 | [411.350](411.350%20Arr%C3%AAt%C3%A9%20concernant%20la%20limitation%20provisoire%20de%20la%20reconnaissance%20par%20le%20Service%20cantonal%E2%80%A6.md) | Arrêté concernant la limitation provisoire de la reconnaissance par le Service cantonal de la jeunesse de nouveaux prestataires pour fournir des mesures pédago-thérapeutiques en logopédie envers des enfants et des jeunes de la naissance à l'âge de 20 ans révolus |  | 2014-04-11 | 2014-04-11 |
 | [411.354](411.354%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20la%20liste%20des%20organes%20sp%C3%A9cialis%C3%A9s%20reconnus%20par%20l%27Office%20de%20l%27enseignement%E2%80%A6.md) | Arrêté définissant la liste des organes spécialisés reconnus par l'Office de l'enseignement spécialisé pour la procédure d'évaluation standardisée dans le cadre de l'octroi de mesures scolaires d'enseignement spécialisé |  | 2017-09-01 | 2017-09-01 |
