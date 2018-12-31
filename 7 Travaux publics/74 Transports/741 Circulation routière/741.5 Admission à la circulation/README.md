@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -12,6 +12,5 @@
 | [741.511](741.511%20Ordonnance%20sur%20la%20r%C3%A9ception%20par%20type%20des%20v%C3%A9hicules%20routiers%20%28ORT%29.md) | Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT) | ORT | 1995-10-01 | 2019-01-01 |
 | [741.521](741.521%20Ordonnance%20r%C3%A9glant%20l%27admission%20des%20conducteurs%20au%20transport%20de%20personnes%20et%20de%20marchandises%20par%E2%80%A6.md) | Ordonnance du 15 juin 2007 réglant l'admission des conducteurs au transport de personnes et de marchandises par route (Ordonnance réglant l'admission des chauffeurs, OACP) | OACP | 2008-01-01 | 2009-09-01 ([RO 2007 3539](https://fedlex.data.admin.ch/eli/oc/2007/437)) |
 | [741.522](741.522%20Ordonnance%20sur%20l%27admission%20des%20moniteurs%20de%20conduite%20et%20sur%20l%27exercice%20de%20leur%20profession%E2%80%A6.md) | Ordonnance du 28 septembre 2007 sur l'admission des moniteurs de conduite et sur l'exercice de leur profession (Ordonnance sur les moniteurs de conduite, OMCo) | OMCo | 2008-01-01 | 2016-11-22 ([RO 2016 4143](https://fedlex.data.admin.ch/eli/oc/2016/684)) |
-| [741.57](741.57%20Ordonnance%20sur%20le%20registre%20des%20accidents%20de%20la%20route%20%28ORAR%29%20%282010%29.md) | Ordonnance du 14 avril 2010 sur le registre des accidents de la route (ORAR) | ORAR | 2010-06-01 | - |
 | [741.57](741.57%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20relatif%20aux%20accidents%20de%20la%20route%20%28OSAR%29.md) | Ordonnance du 30 novembre 2018 sur le système d'information relatif aux accidents de la route (OSAR) | OSAR | 2019-01-01 | 2019-01-01 ([RO 2018 4987](https://fedlex.data.admin.ch/eli/oc/2018/782)) |
 | [741.58](741.58%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20relatif%20%C3%A0%20l%27admission%20%C3%A0%20la%20circulation%20%28OSIAC%29.md) | Ordonnance du 30 novembre 2018 sur le système d'information relatif à l'admission à la circulation (OSIAC) | OSIAC | 2019-01-01 | 2019-01-01 ([RO 2018 4997](https://fedlex.data.admin.ch/eli/oc/2018/783)) |
