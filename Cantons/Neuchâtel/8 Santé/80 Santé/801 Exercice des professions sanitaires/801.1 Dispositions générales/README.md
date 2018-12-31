@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [801.100](801.100%20R%C3%A8glement%20concernant%20l%E2%80%99exercice%20des%20professions%20du%20domaine%20de%20la%20sant%C3%A9%20%28REPS%29.md) | Règlement concernant l’exercice des professions du domaine de la santé | REPS | 1998-03-02 | 2013-08-01 |
+| [801.100](801.100%20R%C3%A8glement%20concernant%20l%E2%80%99exercice%20des%20professions%20du%20domaine%20de%20la%20sant%C3%A9%20%28REPS%29.md) | Règlement concernant l’exercice des professions du domaine de la santé | REPS | 1998-03-02 | 2019-01-01 |
 | [801.101](801.101%20Arr%C3%AAt%C3%A9%20sur%20le%20service%20de%20garde%20des%20m%C3%A9decins%20du%20canton.md) | Arrêté sur le service de garde des médecins du canton |  | 2015-03-11 | 2016-04-25 |
