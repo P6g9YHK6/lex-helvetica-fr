@@ -3,8 +3,8 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20170401/fr"
-version_date: "2017-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20190101/fr"
+version_date: "2019-01-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
@@ -15,7 +15,7 @@ source_format: "pdf-a"
 
 ## (LDIP)
 
-du 18 décembre 1987 (Etat le 1<sup>er</sup> avril 2017)
+du 18 décembre 1987 (Etat le 1<sup>er</sup> janvier 2019)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -674,6 +674,8 @@ Le divorce et la séparation de corps sont régis par le droit suisse.
 
 [^art_61-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341). 
 
+#### III. Mesures provisoires
+
 ##### Art. 62 <a id="art-62"></a>
 
 <sup>1</sup> Le tribunal suisse saisi d’une action en divorce ou en séparation de corps est compétent pour ordonner des mesures provisoires, sauf si son incompétence pour statuer au fond est manifeste ou a été constatée par une décision ayant force de chose jugée.
@@ -937,7 +939,7 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 <sup>4</sup> Les mesures ordonnées dans un Etat qui n’est pas partie aux conventions mentionnées aux al. 1 et 2 sont reconnues si elles ont été ordonnées ou si elles sont reconnues dans l’Etat de la résidence habituelle de l’enfant ou de l’adulte.[^art_85-4]
 
-[^art_85-1]: Nouvelle teneur selon l’art. 15 de la LF du 21 déc. 2007 sur l’enlèvement international d’enfants et les Conv. de la Haye sur la protection des enfants et des adultes, en vigueur depuis le 1er juil. 2009 (RO 2009 3078; FF 2007 2433). 
+[^art_85-1]: Nouvelle teneur selon l’art. 15 de la LF du 21 déc. 2007 sur l’enlèvement international d’enfants et les Conv. de la Haye sur la protection des enfants et des adultes, en vigueur depuis le 1er juil. 2009 (RO 2009 3077; FF 2007 2433). 
 [^art_85-2]: RS 0.211.231.011 
 [^art_85-3]: RS 0.211.232.1 
 [^art_85-4]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 
@@ -1803,7 +1805,7 @@ La société ne peut pas invoquer des restrictions du pouvoir de représentation
 
 Lorsque les activités d’une société créée en vertu du droit étranger sont exercées en Suisse ou à partir de la Suisse, la responsabilité des personnes qui agissent au nom de cette société est régie par le droit suisse.
 
-### V. Succursales en Suisse de
+### V. Succursales en Suisse de sociétés étrangères
 
 #### Art. 160 <a id="art-160"></a>
 
@@ -1854,7 +1856,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 [^art_163-1]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995). 
 [^art_163-2]: RS 221.301 
-[^art_163-3]: RS 531 
+[^art_163-3]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1,  
 
 #### 3. Fusion
 
@@ -1962,17 +1964,21 @@ La soumission d’une société étrangère à un autre ordre juridique étrange
 
 ### I. Reconnaissance
 
-#### Art. 166 <a id="art-166"></a>
+#### Art. 166[^art_166-1] <a id="art-166"></a>
 
-<sup>1</sup> Une décision de faillite étrangère rendue dans l’Etat du domicile du débiteur est reconnue en Suisse à la réquisition de l’administration de la faillite ou d’un créancier:
+<sup>1</sup> Une décision de faillite étrangère est reconnue en Suisse à la requête de l’administration de la faillite étrangère, du débiteur ou d’un créancier:
 
 - a. si la décision est exécutoire dans l’Etat où elle a été rendue;
 - b. s’il n’y a pas de motif de refus au sens de l’art. 27, et
-- c. si la réciprocité est accordée dans l’Etat où la décision a été rendue.
+- c. si la décision a été rendue: 1. dans l’Etat du domicile du débiteur, ou
+- 2. dans l’Etat où est situé le centre des intérêts principaux du débiteur, si celui-ci n’était pas domicilié en Suisse au moment de l’ouverture de la procédure étrangère.
 
-<sup>2</sup> Si le débiteur a une succursale en Suisse, la procédure prévue à l’art. 50, al. 1, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_166-1] est admissible jusqu’au moment où l’état de collocation au sens de l’art. 172 de la présente loi est définitif.
+<sup>2</sup> Si le débiteur a une succursale en Suisse, la procédure prévue à l’art. 50, al. 1, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^art_166-2] est admissible jusqu’à la publication de la décision de reconnaissance au sens de l’art. 169 de la présente loi.
 
-[^art_166-1]: RS 281.1 
+<sup>3</sup> Si une procédure au sens de l’art. 50, al. 1, LP est déjà ouverte et que le délai prévu à l’art. 250 LP n’est pas écoulé, la procédure est suspendue après la reconnaissance de la décision de faillite étrangère. Les créances qui ont déjà été produites sont admises à l’état de collocation de la procédure de faillite ancillaire conformément à l’art. 172. Les frais de procédure sont reportés sur la procédure de faillite ancillaire.
+
+[^art_166-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le  
+[^art_166-2]: RS 281.1 
 
 ### II. Procédure
 
@@ -1980,19 +1986,22 @@ La soumission d’une société étrangère à un autre ordre juridique étrange
 
 ##### Art. 167 <a id="art-167"></a>
 
-<sup>1</sup> La requête en reconnaissance de la décision de faillite rendue à l’étranger est portée devant le tribunal du lieu de situation des biens en Suisse. L’art. 29 est applicable par analogie.
+<sup>1</sup> Si le débiteur a en Suisse une succursale inscrite au registre du commerce, la requête en reconnaissance de la décision de faillite rendue à l’étranger est portée devant le tribunal du lieu où la succursale a son siège. Dans tous les autres cas, la requête est portée devant le tribunal du lieu de situation des biens en Suisse. L’art. 29 est applicable par analogie.[^art_167-1]
 
-<sup>2</sup> S’il y a des biens dans plusieurs lieux, le tribunal saisi le premier est seul compétent.
+<sup>2</sup> Si le débiteur a plusieurs succursales ou des biens dans plusieurs lieux, le tribunal saisi le premier est seul compétent.[^art_167-2]
 
 <sup>3</sup> Les créances du débiteur failli sont réputées sises au domicile du débiteur du failli.
+
+[^art_167-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le  
+[^art_167-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le  
 
 #### 2. Mesures conservatoires
 
 ##### Art. 168 <a id="art-168"></a>
 
-Dès le dépôt de la requête en reconnaissance de la décision de faillite rendue à l’étranger, le tribunal peut, à la demande de la partie requérante, ordonner les mesures conservatoires prévues aux art. 162 à 165 et 170 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_168-1].
+Dès le dépôt de la requête en reconnaissance de la décision de faillite rendue à l’étranger, le tribunal peut, à la demande de la partie requérante, ordonner les mesures conservatoires prévues aux art. 162 à 165 et 170 LP[^art_168-1].
 
-[^art_168-1]: RS 281.1 
+[^art_168-1]: RS 281.1. Nouvelle expression selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863). Il a été tenu compte de cette mod. dans tout le texte. 
 
 #### 3. Publication
 
@@ -2000,9 +2009,10 @@ Dès le dépôt de la requête en reconnaissance de la décision de faillite ren
 
 <sup>1</sup> La décision reconnaissant la faillite prononcée à l’étranger est publiée.
 
-<sup>2</sup> Cette décision est communiquée à l’office des poursuites et des faillites, au conservateur du registre foncier, au préposé au registre du commerce du lieu de situation des biens et, le cas échéant, à l’Institut fédéral de la Propriété intellectuelle[^art_169-1]. Il en va de même de la clôture et de la suspension de la procédure de faillite ainsi que de la révocation de la faillite.
+<sup>2</sup> Cette décision est communiquée à l’office des poursuites et des faillites, au conservateur du registre foncier, au préposé au registre du commerce du lieu de situation des biens et, le cas échéant, à l’Institut fédéral de la Propriété intellectuelle[^art_169-1]. Il en va de même de la clôture et de la suspension de la procédure de faillite ancillaire, de la révocation de la faillite ainsi que de la renonciation à la procédure de faillite ancillaire.[^art_169-2]
 
 [^art_169-1]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). 
+[^art_169-2]: Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le  
 
 ### III. Effets juridiques
 
@@ -2014,31 +2024,38 @@ Dès le dépôt de la requête en reconnaissance de la décision de faillite ren
 
 <sup>2</sup> Les délais fixés par le droit suisse commencent à courir dès la publication de la décision de la reconnaissance.
 
-<sup>3</sup> Il n’y a ni assemblée de créanciers ni commissions de surveillance.
+<sup>3</sup> Il est procédé à la liquidation sommaire de la faillite, à moins que l’administration de la faillite étrangère ou un créancier au sens de l’art. 172, al. 1, ne demande à l’office des faillites, avant la distribution des deniers et en fournissant une sûreté suffisante pour les frais qui ne seront probablement pas couverts, que la liquidation ait lieu en la forme ordinaire.[^art_170-1]
+
+[^art_170-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le  
 
 #### 2. Action révocatoire
 
 ##### Art. 171 <a id="art-171"></a>
 
-L’action révocatoire est régie par les art. 285 à 292 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_171-1]. Elle peut également être intentée par l’administration de la faillite étrangère ou par l’un des créanciers qui en ont le droit.
+<sup>1</sup> L’action révocatoire est régie par les art. 285 à 292 LP[^art_171-1]. Elle peut également être intentée par l’administration de la faillite étrangère ou par l’un des créanciers qui en ont le droit.
+
+<sup>2</sup> L’ouverture de la faillite à l’étranger est déterminante pour le calcul des délais visés aux art. 285 à 288a et 292 LP.[^art_171-2]
 
 [^art_171-1]: RS 281.1 
+[^art_171-2]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863). 
 
 #### 3. Collocation
 
 ##### Art. 172 <a id="art-172"></a>
 
-<sup>1</sup> Seuls sont admis à l’état de collocation:
+<sup>1</sup> Seules sont admises à l’état de collocation:
 
-- a. les créanciers gagistes désignés à l’art. 219 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_172-1] et
-- b.[^art_172-2] les créanciers non-gagistes privilégiés qui ont leur domicile en Suisse.
+- a. les créances garanties par gage désignées à l’art. 219 LP[^art_172-1];
+- b. les créances non garanties par gage de créanciers privilégiés ayant leur domicile en Suisse, et
+- c. les créances liées à une succursale du débiteur inscrite au registre du commerce.[^art_172-2]
 
-<sup>2</sup> Seuls les créanciers mentionnés à l’al. 1 peuvent intenter l’action en contestation de l’état de collocation prévue à l’art. 250 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite.
+<sup>2</sup> Seuls les créanciers au sens de l’al. 1 et l’administration de la faillite étrangère peuvent intenter une action en contestation de l’état de collocation au sens de l’art. 250 LP.[^art_172-3]
 
 <sup>3</sup> Lorsqu’un créancier a déjà été partiellement désintéressé dans une procédure étrangère liée à la faillite, le montant qu’il a obtenu est imputé, après déduction des frais encourus, sur le dividende qui lui revient dans la procédure suisse.
 
 [^art_172-1]: RS 281.1 
-[^art_172-2]: Nouvelle teneur selon le ch. 22 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le 
+[^art_172-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le  
+[^art_172-3]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le
 
 #### 4. Distribution
 
@@ -2056,12 +2073,42 @@ L’action révocatoire est régie par les art. 285 à 292 de la loi fédérale 
 
 ###### Art. 174 <a id="art-174"></a>
 
-<sup>1</sup> Lorsque l’état de collocation étranger ne peut pas être reconnu, le solde est réparti entre les créanciers de la troisième classe[^art_174-1], selon l’art. 219, al. 4, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_174-2], s’ils sont domiciliés en Suisse.
+<sup>1</sup> Lorsque l’état de collocation étranger ne peut pas être reconnu, le solde est réparti entre les créanciers de la troisième classe[^art_174-1], selon l’art. 219, al. 4, LP[^art_174-2], s’ils sont domiciliés en Suisse.
 
 <sup>2</sup> Il en va de même lorsque l’état de collocation n’est pas déposé aux fins de reconnaissance dans le délai fixé par le juge.
 
 [^art_174-1]: Nouvelle classe selon le ch. 22 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le 
 [^art_174-2]: RS 281.1 
+
+#### 5. Renonciation à la procédure de faillite ancillaire
+
+##### Art. 174a[^art_174a-1] <a id="art-174a"></a>
+
+<sup>1</sup> A la demande de l’administration de la faillite étrangère, il est possible de renoncer à la procédure de faillite ancillaire si aucune créance au sens de l’art. 172, al. 1, n’a été produite.
+
+<sup>2</sup> Si des créanciers domiciliés en Suisse produisent des créances autres que celles désignées à l’art. 172, al. 1, le tribunal peut renoncer à la procédure de faillite ancillaire à condition que la procédure étrangère prenne dûment en compte leurs créances. Les créanciers concernés sont entendus.
+
+<sup>3</sup> Le tribunal peut assortir la renonciation de conditions et de charges.
+
+<sup>4</sup> Si le tribunal a renoncé à la procédure de faillite ancillaire, l’administration de la faillite étrangère peut, dans les limites du droit suisse, exercer l’ensemble des pouvoirs que lui confère le droit de l’Etat où la faillite est ouverte; elle peut notamment transférer les biens à l’étranger et intenter des procès. Ces pouvoirs n’incluent pas l’accomplissement d’actes de souveraineté, l’emploi de moyens de contrainte, ni le règlement de litiges.
+
+[^art_174a-1]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863). 
+
+### IIIbis. Coordination
+
+#### Art. 174b[^art_174b-1] <a id="art-174b"></a>
+
+Dans les procédures présentant un lien de connexité, les autorités et les organes impliqués peuvent coordonner leurs actions entre eux et avec les autorités et les organes étrangers.
+
+[^art_174b-1]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863). 
+
+### IIIter. Reconnaissance de décisions étrangères concernant des actions révocatoires et d’autres décisions similaires
+
+#### Art. 174c[^art_174c-1] <a id="art-174c"></a>
+
+Les décisions étrangères étroitement liées à une décision de faillite reconnue en Suisse qui concernent des actions révocatoires et d’autres actes préjudiciables aux créanciers sont reconnues en vertu des art. 25 à 27 si elles ont été rendues ou reconnues dans l’Etat dont émane la décision de faillite et que le défendeur n’avait pas son domicile en Suisse.
+
+[^art_174c-1]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863). 
 
 ### IV. Concordat et procédure
 
@@ -2069,7 +2116,9 @@ L’action révocatoire est régie par les art. 285 à 292 de la loi fédérale 
 
 ##### Art. 175 <a id="art-175"></a>
 
-Un concordat ou une procédure analogue homologué par une juridiction étrangère est reconnu en Suisse. Les art. 166 à 170 sont applicables par analogie. Les créanciers domiciliés en Suisse sont entendus.
+Un concordat ou une procédure analogue homologué par une juridiction étrangère est reconnu en Suisse. Les art. 166 à 170 et 174a à 174c sont applicables par analogie.[^art_175-1] Les créanciers domiciliés en Suisse sont entendus.
+
+[^art_175-1]: Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le
 
 ## Chapitre 12 Arbitrage international
 
@@ -2083,7 +2132,7 @@ Un concordat ou une procédure analogue homologué par une juridiction étrangè
 
 <sup>3</sup> Les parties en cause ou l’institution d’arbitrage désignée par elles ou, à défaut, les arbitres déterminent le siège du tribunal arbitral.
 
-[^art_176-1]: RS 272 
+[^art_176-1]: RS 272
 [^art_176-2]: Nouvelle teneur selon le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
 
 ### II. Arbitrabilité
@@ -2116,7 +2165,7 @@ Un concordat ou une procédure analogue homologué par une juridiction étrangè
 
 <sup>3</sup> Lorsqu’un juge est appelé à nommer un arbitre, il donne suite à la demande de nomination qui lui est adressée, à moins qu’un examen sommaire ne démontre qu’il n’existe entre les parties aucune convention d’arbitrage.
 
-[^art_179-1]: RS 272 
+[^art_179-1]: RS 272
 [^art_179-2]: Nouvelle teneur selon le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
 
 #### 2. Récusation des arbitres
@@ -2175,9 +2224,7 @@ L’instance arbitrale est pendante dès le moment où l’une des parties saisi
 
 Si l’aide de l’autorité judiciaire est nécessaire dans d’autres cas, on requerra le concours du juge du siège du tribunal arbitral.
 
-### VII. Compétence
-
-#### Art. 186 <a id="art-186"></a>
+##### Art. 186 <a id="art-186"></a>
 
 <sup>1</sup> Le tribunal arbitral statue sur sa propre compétence.
 
@@ -2244,7 +2291,7 @@ Le recours n’est ouvert que devant le Tribunal fédéral. La procédure est r�
 
 #### Art. 192 <a id="art-192"></a>
 
-<sup>1</sup> Si deux parties n’ont ni domicile, ni résidence habituelle, ni établissement en Suisse, elles peuvent, par une déclaration expresse dans la convention d’arbitrage ou un accord écrit ultérieur, exclure tout recours contre les sentences du tribunal arbitral; elles peuvent aussi n’exclure le recours que pour l’un ou l’autre des motifs énumérés à l’art. 190, al. 2.
+<sup>1</sup> Si les deux parties n’ont ni domicile, ni résidence habituelle, ni établissement en Suisse, elles peuvent, par une déclaration expresse dans la convention d’arbitrage ou un accord écrit ultérieur, exclure tout recours contre les sentences du tribunal arbitral; elles peuvent aussi n’exclure le recours que pour l’un ou l’autre des motifs énumérés à l’art. 190, al. 2.
 
 <sup>2</sup> Lorsque les parties ont exclu tout recours contre les sentences et que celles-ci doivent être exécutées en Suisse, la convention de New York du 10 juin 1958 pour la reconnaissance et l’exécution des sentences arbitrales étrangères[^art_192-1] s’applique par analogie.
 
@@ -2322,31 +2369,31 @@ Les requêtes en reconnaissance ou en exécution d’une décision étrangère q
 
 Sont abrogées dès l’entrée en vigueur de la présente loi:
 
-- a. la loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour<sup>106</sup>;
-- b. l’art. 418b, al. 2, du code des obligations<sup>107</sup>;
-- c. l’art. 14 des dispositions finales et transitoires du code des obligations<sup>108</sup>;
-- d. l’art. 85 de la loi fédérale du 19 décembre 1958 sur la circulation routière<sup>109</sup>;
-- e. l’art. 30 de la loi fédérale du 26 septembre 1890 concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles<sup>110</sup>;
-- f. l’art. 14, al. 3, de la loi fédérale du 30 mars 1900 sur les dessins et modèles industriels<sup>111</sup>;
-- g. l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales<sup>112</sup>.
+- a. la loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour<sup>117</sup>;
+- b. l’art. 418b, al. 2, du code des obligations<sup>118</sup>;
+- c. l’art. 14 des dispositions finales et transitoires du code des obligations<sup>119</sup>;
+- d. l’art. 85 de la loi fédérale du 19 décembre 1958 sur la circulation routière<sup>120</sup>;
+- e. l’art. 30 de la loi fédérale du 26 septembre 1890 concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles<sup>121</sup>;
+- f. l’art. 14, al. 3, de la loi fédérale du 30 mars 1900 sur les dessins et modèles industriels<sup>122</sup>;
+- g. l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales<sup>123</sup>.
 
 #### II. Modifications du droit en vigueur
 
 …[^ii_modifications_du_droit_en_vigueur-1]
 
-<sup>106</sup> [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1]
+<sup>117</sup> [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1]
 
-<sup>107</sup> RS 220
+<sup>118</sup> RS 220
 
-<sup>108</sup> RS 220
+<sup>119</sup> RS 220
 
-<sup>109</sup> RS 741.01
+<sup>120</sup> RS 741.01
 
-<sup>110</sup> [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1992 288 annexe ch. 8. RO 1993 274 art. 74]
+<sup>121</sup> [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1992 288 annexe ch. 8. RO 1993 274 art. 74]
 
-<sup>111</sup> [RS 2 866; RO 1956 861 art. 1, 1962 479, 1988 1776 annexe ch. 1 let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3. RO 2002 1456 annexe ch. I]
+<sup>122</sup> [RS 2 866; RO 1956 861 art. 1, 1962 479, 1988 1776 annexe ch. 1 let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3. RO 2002 1456 annexe ch. I]
 
-<sup>112</sup> RS 232.16
+<sup>123</sup> RS 232.16
 
 [^ii_modifications_du_droit_en_vigueur-1]: Les mod. peuvent être consultées au RO 1988 1776.
 
@@ -2362,14 +2409,14 @@ Sont abrogées dès l’entrée en vigueur de la présente loi:
 
 <sup>1</sup> er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
-<sup>1</sup> er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+<sup>2001</sup> 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15. RO 2017 3097 annexe 2 ch. I]. Voir actuellement la Loi du 17 juin 2016 (RS 531). 
 
-<sup>1</sup> er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+<sup>1</sup> er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
 <sup>1</sup> er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 
 <sup>1</sup> er mars 2007 (RO 2007 387; FF 2006 4469 4481).
 
-Date de l’entrée en vigueur: 1er janvier 1989105
+Date de l’entrée en vigueur: 1er janvier 1989116
 
-<sup>105</sup> ACF du 27 oct. 1988 
+<sup>116</sup> ACF du 27 oct. 1988 
