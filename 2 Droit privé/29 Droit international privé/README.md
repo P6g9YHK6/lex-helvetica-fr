@@ -14,4 +14,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [291](291%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20droit%20international%20priv%C3%A9%20%28LDIP%29.md) | Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP) | LDIP | 1989-01-01 | 2017-04-01 ([RO 2017 1687](https://fedlex.data.admin.ch/eli/oc/2017/179)) |
+| [291](291%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20droit%20international%20priv%C3%A9%20%28LDIP%29.md) | Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP) | LDIP | 1989-01-01 | 2019-01-01 ([RO 2018 3263](https://fedlex.data.admin.ch/eli/oc/2018/527)) |
