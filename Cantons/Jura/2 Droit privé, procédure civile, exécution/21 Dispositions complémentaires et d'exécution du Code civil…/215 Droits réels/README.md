@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -21,3 +21,4 @@
 | [215.341.1](215.341.1%20Ordonnance%20concernant%20la%20proc%C3%A9dure%20d%27introduction%20du%20cadastre%20des%20restrictions%20de%20droit%E2%80%A6%20%28OCRDPPF%29.md) | Ordonnance concernant la procédure d'introduction du cadastre des restrictions de droit public à la propriété foncière | OCRDPPF | 2013-07-01 | 2013-07-01 |
 | [215.341.90](215.341.90%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%E2%80%A6.md) | Arrêté portant adhésion de la République et Canton du Jura à la convention entre la Confédération et les cantons sur l'indemnisation et les modalités de l'échange entre autorités de géodonnées de base relevant du droit fédéral |  | 2018-10-02 | 2018-10-02 |
 | [215.342.6](215.342.6%20Ordonnance%20sur%20le%20tarif%20des%20honoraires%20pour%20la%20conservation%20des%20documents%20cadastraux.md) | Ordonnance sur le tarif des honoraires pour la conservation des documents cadastraux |  | 1989-06-01 | 1989-06-01 |
+| [215.343](215.343%20Ordonnance%20portant%20ex%C3%A9cution%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20le%20Registre%20f%C3%A9d%C3%A9ral%20des%20b%C3%A2timents%E2%80%A6.md) | Ordonnance portant exécution de l'ordonnance fédérale du 9 juin 2017 sur le Registre fédéral des bâtiments et des logements |  | 2019-01-01 | 2019-01-01 |
