@@ -11,4 +11,4 @@
 | [822.01.1](822.01.1%20R%C3%88GLEMENT%20sur%20le%20logement%20du%20personnel%20par%20les%20employeurs%20%28RLPE%29.md) | RÈGLEMENT sur le logement du personnel par les employeurs | RLPE | 2006-01-01 | 2006-01-01 |
 | [822.05.1](822.05.1%20R%C3%88GLEMENT%20concernant%20la%20construction%2C%20l%27am%C3%A9nagement%20et%20l%27exploitation%20des%20baraques%20de%20chantiers%20%28RABC%29.md) | RÈGLEMENT concernant la construction, l'aménagement et l'exploitation des baraques de chantiers | RABC | 1991-07-01 | 1991-07-01 |
 | [822.11](822.11%20LOI%20sur%20l%27emploi%20%28LEmp%29.md) | LOI sur l'emploi | LEmp | 2006-01-01 | 2012-04-01 |
-| [822.11.1](822.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27emploi%20%28RLEmp%29.md) | RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi | RLEmp | 2006-01-01 | 2017-04-01 |
+| [822.11.1](822.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27emploi%20%28RLEmp%29.md) | RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi | RLEmp | 2006-01-01 | 2019-01-01 |

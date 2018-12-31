@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [419.11](419.11%20LOI%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20%28LHEP%29.md) | LOI sur la Haute école pédagogique | LHEP | 2008-09-01 | 2018-08-01 |
-| [419.11.1](419.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20%28RLHEP%29.md) | RÈGLEMENT d'application de la loi du 12 décembre 2007 sur la Haute école pédagogique | RLHEP | 2009-08-01 | 2018-08-01 |
+| [419.11.1](419.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20%28RLHEP%29.md) | RÈGLEMENT d'application de la loi du 12 décembre 2007 sur la Haute école pédagogique | RLHEP | 2009-08-01 | 2019-01-01 |
 | [419.11.2](419.11.2%20R%C3%88GLEMENT%20d%27application%20des%20dispositions%20financi%C3%A8res%20de%20la%20loi%20sur%20la%20Haute%20%C3%A9cole%E2%80%A6%20%28RFin-LHEP%29.md) | RÈGLEMENT d'application des dispositions financières de la loi du 12 décembre 2007 sur la Haute école pédagogique | RFin-LHEP | 2009-08-01 | 2018-12-01 |
 | [419.11.3](419.11.3%20R%C3%88GLEMENT%20sur%20les%20assistants%20%C3%A0%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20%28RA-HEP%29.md) | RÈGLEMENT sur les assistants à la Haute école pédagogique | RA-HEP | 2010-08-01 | 2018-08-01 |
 | [419.11.4](419.11.4%20R%C3%88GLEMENT%20sur%20la%20participation%20aux%20b%C3%A9n%C3%A9fices%20g%C3%A9n%C3%A9r%C3%A9s%20par%20la%20valorisation%20des%20r%C3%A9sultats%E2%80%A6%20%28RPB-HEP%29.md) | RÈGLEMENT sur la participation aux bénéfices générés par la valorisation des résultats de la recherche appliquée au sein de la Haute école pédagogique | RPB-HEP | 2018-08-01 | 2018-08-01 |
