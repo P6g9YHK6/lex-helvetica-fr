@@ -4,7 +4,7 @@ nr: "L 1 50"
 title: "Loi sur le remembrement foncier urbain"
 short: "LRFU"
 link: "https://www.lexfind.ch/fe/de/tol/31562"
-version_date: "2018-09-04"
+version_date: "2019-01-01"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -78,7 +78,7 @@ Dès l’ouverture de l’enquête publique ou, si elle n’a pas lieu, dès la 
 
 #### Art. 10 Mesure de sauvegarde <a id="art-10"></a>
 
-1 Lorsqu’une opération de remembrement foncier se révèle désirable, le département du territoire (17) (ci-après : département) peut refuser toute autorisation tant qu’un projet de remembrement foncier n’a pas été approuvé. 2 Dans ce cas, les intéressés peuvent eux-mêmes soumettre un projet de remembrement foncier au département, conformément aux dispositions de l’article 28.
+1 Lorsqu’une opération de remembrement foncier se révèle désirable, le département du territoire (18) (ci-après : département) peut refuser toute autorisation tant qu’un projet de remembrement foncier n’a pas été approuvé. 2 Dans ce cas, les intéressés peuvent eux-mêmes soumettre un projet de remembrement foncier au département, conformément aux dispositions de l’article 28.
 
 #### Art. 11 Actes préparatoires <a id="art-11"></a>
 
@@ -287,7 +287,7 @@ Après l’homologation prévue à l’article 44, le département notifie à ch
 
 ##### Art. 52 Inscription <a id="art-52"></a>
 
-1 L’hypothèque légale est inscrite, à titre déclaratif, sur les nouvelles parcelles au vu du bordereau définitif prévu à l’article 45. 2 Cette inscription peut avoir lieu dès le dépôt à l'office du registre foncier (17) de la réquisition prévue à l’article 59.
+1 L’hypothèque légale est inscrite, à titre déclaratif, sur les nouvelles parcelles au vu du bordereau définitif prévu à l’article 45. 2 Cette inscription peut avoir lieu dès le dépôt à l'office du registre foncier (18) de la réquisition prévue à l’article 59.
 
 ##### Art. 53 Intérêt <a id="art-53"></a>
 
@@ -301,7 +301,7 @@ Les mentions et inscriptions au registre foncier prévues à la présente sectio
 
 ##### Art. 55 Paiement <a id="art-55"></a>
 
-à l'office du registre foncier (17) 1 Les indemnités d’éviction et les soultes sont versées entre les mains du conservateur du registre foncier qui est chargé de leur répartition conformément aux dispositions des articles 82 à 84 de la loi sur l’expropriation. aux ayants droit 2 Le paiement des indemnités aux ayants droit ne peut être effectué avant la fin des procédures d’estimation.
+à l'office du registre foncier (18) 1 Les indemnités d’éviction et les soultes sont versées entre les mains du conservateur du registre foncier qui est chargé de leur répartition conformément aux dispositions des articles 82 à 84 de la loi sur l’expropriation. aux ayants droit 2 Le paiement des indemnités aux ayants droit ne peut être effectué avant la fin des procédures d’estimation.
 
 ##### Art. 56 Domaine public <a id="art-56"></a>
 
@@ -313,7 +313,7 @@ Les mentions et inscriptions au registre foncier prévues à la présente sectio
 
 ##### Art. 57 Mention <a id="art-57"></a>
 
-1 Les restrictions au droit de propriété découlant de la présente loi existent sans inscription au registre foncier; toutefois, il en est fait mention à titre déclaratif. 2 Cette mention est inscrite dès l’ouverture de l’enquête publique ou, si celle-ci n’a pas lieu, dès la notification prévue à l’article 30 sur la réquisition du département. 3 Simultanément, l'office du registre foncier(17) donne avis de cette mention à tous les notaires du canton.
+1 Les restrictions au droit de propriété découlant de la présente loi existent sans inscription au registre foncier; toutefois, il en est fait mention à titre déclaratif. 2 Cette mention est inscrite dès l’ouverture de l’enquête publique ou, si celle-ci n’a pas lieu, dès la notification prévue à l’article 30 sur la réquisition du département. 3 Simultanément, l'office du registre foncier(18) donne avis de cette mention à tous les notaires du canton.
 
 ##### Art. 58 Responsabilité des notaires <a id="art-58"></a>
 
@@ -323,7 +323,7 @@ Les mentions et inscriptions au registre foncier prévues à la présente sectio
 
 ##### Art. 59 Réquisition <a id="art-59"></a>
 
-1 Dès l’approbation du projet de remembrement par le Conseil d’Etat, le département peut requérir l'office du registre foncier (17) de procéder à l’immatriculation du nouvel état de propriété et à toutes les opérations résultant des tableaux des échanges et de révision des droits. 2 Cette réquisition doit être déposée au plus tard dans les 90 jours à compter de la fin des procédures d’estimation. 3 A l’appui de sa réquisition, le département produit :
+1 Dès l’approbation du projet de remembrement par le Conseil d’Etat, le département peut requérir l'office du registre foncier (18) de procéder à l’immatriculation du nouvel état de propriété et à toutes les opérations résultant des tableaux des échanges et de révision des droits. 2 Cette réquisition doit être déposée au plus tard dans les 90 jours à compter de la fin des procédures d’estimation. 3 A l’appui de sa réquisition, le département produit :
 
 - a) le plan de remembrement foncier;
 - b) le tableau définitif des échanges, indemnités, soultes et participations;
@@ -562,7 +562,7 @@ Demeure réservée la réparation du dommage causé à l’exproprié par l’ex
 
 ##### Art. 103 Mention <a id="art-103"></a>
 
-1 Les restrictions au droit de propriété découlant de la présente loi existent sans inscription au registre foncier; toutefois, il en est fait mention à titre déclaratif. 2 Cette mention est inscrite sur la réquisition du département dès l’ouverture de l’enquête publique. 3 Simultanément, l'office du registre foncier(17) donne avis de cette mention à tous les notaires du canton.
+1 Les restrictions au droit de propriété découlant de la présente loi existent sans inscription au registre foncier; toutefois, il en est fait mention à titre déclaratif. 2 Cette mention est inscrite sur la réquisition du département dès l’ouverture de l’enquête publique. 3 Simultanément, l'office du registre foncier(18) donne avis de cette mention à tous les notaires du canton.
 
 ##### Art. 104 Responsabilité des notaires <a id="art-104"></a>
 
@@ -590,7 +590,7 @@ L’hypothèque légale sur les nouveaux immeubles est inscrite au registre fonc
 
 ##### Art. 109 Réquisitions <a id="art-109"></a>
 
-1 Le département peut, dès l’approbation du projet d’expropriation par le Conseil d’Etat, requérir l'office du registre foncier (17) de procéder à l’immatriculation du nouvel état de la propriété et des charges et à toutes les opérations résultant des plans de réunion et division parcellaires et du tableau de révision des droits. 2 Cette réquisition doit être déposée au plus tard dans les 60 jours à compter de la fin des procédures d’estimation. 3 A l’appui de sa réquisition, le département produit :
+1 Le département peut, dès l’approbation du projet d’expropriation par le Conseil d’Etat, requérir l'office du registre foncier (18) de procéder à l’immatriculation du nouvel état de la propriété et des charges et à toutes les opérations résultant des plans de réunion et division parcellaires et du tableau de révision des droits. 2 Cette réquisition doit être déposée au plus tard dans les 60 jours à compter de la fin des procédures d’estimation. 3 A l’appui de sa réquisition, le département produit :
 
 - a) un projet de réunion des anciens immeubles et un plan de division parcellaire du périmètre;
 - b) un tableau de révision des droits réels ou personnels inscrits au registre foncier;
@@ -611,7 +611,7 @@ L’hypothèque légale sur les nouveaux immeubles est inscrite au registre fonc
 
 ##### Art. 112 Paiement <a id="art-112"></a>
 
-à l'office du registre foncier (17) 1 A moins que la majorité des propriétaires n’en décide autrement, le paiement des indemnités en mains du conservateur du registre foncier doit intervenir avant la mise en vigueur du nouvel état de propriété et des charges. aux ayants droit 2 Le versement des indemnités aux ayants droit ne peut être effectué avant l’échéance du délai de renonciation prévu à l’article 100, alinéa 2.
+à l'office du registre foncier (18) 1 A moins que la majorité des propriétaires n’en décide autrement, le paiement des indemnités en mains du conservateur du registre foncier doit intervenir avant la mise en vigueur du nouvel état de propriété et des charges. aux ayants droit 2 Le versement des indemnités aux ayants droit ne peut être effectué avant l’échéance du délai de renonciation prévu à l’article 100, alinéa 2.
 
 #### Section 5 Entrée en possession
 
@@ -666,7 +666,7 @@ L’entreprise de remembrement foncier peut être constituée :
 
 1 Si l’entreprise n’accomplit pas en temps voulu les opérations prévues par la loi, le département peut lui impartir un seul délai supplémentaire de 30 jours au maximum. 2 Si, à l’expiration du délai fixé par le département, l’entreprise n’a pas fait le nécessaire, le département peut agir à sa place; il est tenu de le faire si l’un des propriétaires le demande.
 
-## Titre VI Droits d’enregistrement et de timbre – Emoluments de l'office du registre foncier(17)
+## Titre VI Droits d’enregistrement et de timbre – Emoluments de l'office du registre foncier(18)
 
 ### Art. 124 Actes et opérations soumis <a id="art-124"></a>
 
@@ -677,9 +677,9 @@ Aux droits d’enregistrement Sont obligatoirement soumis à l’enregistrement 
 - c) la vente aux enchères publiques et la vente de gré à gré d’immeubles, prévues aux articles 93 et 94. Un droit de 3% est perçu sur la valeur vénale brute de ces ventes;
 - d) tous les actes et opérations non exonérés par la présente loi; les dispositions de la loi sur les droits d’enregistrement sont applicables. (2)
 
-### Art. 125 Aux émoluments de l'office du registre foncier (17) <a id="art-125"></a>
+### Art. 125 Aux émoluments de l'office du registre foncier (18) <a id="art-125"></a>
 
-Sont obligatoirement soumis aux émoluments de l'office du registre foncier (17) :
+Sont obligatoirement soumis aux émoluments de l'office du registre foncier (18) :
 
 - a) la plus-value, au sens de l’article 20, dont bénéficie chacun des propriétaires participant à l’opération de remembrement; un émolument de 1‰ est prélevé sur ces sommes;
 - b) la vente aux enchères publiques et la vente de gré à gré d’immeubles, prévues aux articles 93 et 94. Un émolument de 2‰ est perçu sur la valeur vénale brute de ces ventes;
@@ -698,18 +698,16 @@ Des droits d’enregistrement Sont exonérés des droits d’enregistrement :
 - g) les actes nécessaires à l’application de la loi qui sont soumis à des droits fixes en conformité des dispositions de la loi sur les droits d’enregistrement; (2)
 - h) tous les actes nécessaires à la réalisation d’une opération de rectification de limites, au sens de la présente loi.
 
-### Art. 127 Des émoluments de l'office du registre foncier (17) <a id="art-127"></a>
+### Art. 127 Des émoluments de l'office du registre foncier (18) <a id="art-127"></a>
 
-Sont exonérés des émoluments de l'office du registre foncier(17) :
+Sont exonérés des émoluments de l'office du registre foncier(18) :
 
 - a) les actes énumérés à l’article 126, lettres a à e et h;
 - b) les ventes aux enchères privées prévues à l’article 92;
 - c) les documents et actes administratifs et judiciaires nécessaires à l’application de la loi, autres que ceux qui donnent lieu à la perception des droits prévus à l’article 125;
 - d) les actes nécessaires à l’application de la loi qui seraient soumis à des droits fixes en conformité des dispositions du règlement fixant le tarif des émoluments du registre foncier.
 
-### Art. 128 Des droits de timbre <a id="art-128"></a>
-
-Sont exonérés des droits de timbre tous les écrits nécessaires à l’application de la présente loi qui sont exonérés des droits d’enregistrement.
+### Art. 128(17) <a id="art-128"></a>
 
 ### Art. 129 Mesures conservatoires <a id="art-129"></a>
 
@@ -767,4 +765,6 @@ Modifications :
 
 16\. n.t. : rectification selon 7C/1, B 2 05 (10/1) 15.05.2014 15.05.2014
 
-17\. n.t. : rectification selon 7C/1, B 2 05 (10/1, 52/2, 55/1 (sous-note), 57/3, 59/1, 103/3, 109/1, 112/1 (sous-note), titre VI, 125 (note), 125 phr. 1, 127 (note), 127 phr. 1) 04.09.2018 04.09.2018
+17\. a. : 128 27.04.2018 01.01.2019
+
+18\. n.t. : rectification selon 7C/1, B 2 05 (10/1, 52/2, 55/1 (sous-note), 57/3, 59/1, 103/3, 109/1, 112/1 (sous-note), titre VI, 125 (note), 125 phr. 1, 127 (note), 127 phr. 1) 04.09.2018 04.09.2018

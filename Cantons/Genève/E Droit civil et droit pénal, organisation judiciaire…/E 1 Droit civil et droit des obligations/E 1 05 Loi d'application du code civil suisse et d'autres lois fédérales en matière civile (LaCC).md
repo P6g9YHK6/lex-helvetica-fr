@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2018-05-19"
+version_date: "2019-01-01"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -915,7 +915,7 @@ Il en est de même des relais que forme l'eau courante qui se retire insensiblem
 1 Sont au bénéfice d'une hypothèque légale au sens de l'article 836 CC :
 
 - a) les impôts désignés à l'article 41 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008;
-- b) les droits de timbre et d'enregistrement;
+- b) les droits d’enregistrement;(12)
 - c) les droits de succession;
 - d) les créances résultant, au profit de l'Etat, des communes et des particuliers : 1° de la loi sur les routes, du 28 avril 1967 (art. 91), 2° de la loi sur le remembrement foncier urbain, du 11 juin 1965 (art. 49 à 54, 59, 105 à 108, 122 et 126), 3° de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929 (art. 21), 4° de la loi générale sur les zones de développement, du 29 juin 1957 (art. 8), 5° de la loi sur les eaux, du 5 juillet 1961 (art. 129), 6° de la loi sur les constructions et les installations diverses, du 14 avril 1988 (art. 142), 7° de la loi sur l'expropriation pour cause d'utilité publique, du 10 juin 1933 (art. 22A), 8° de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (art. 21 et 61), 9° de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82), 10° de la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979, 11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25), 12° de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6), 13° de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994 (art. 25), 14° de la loi sur la gestion des déchets, du 20 mai 1999, 15° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003, 16° de la loi sur l'intégration des personnes handicapées, du 16 mai 2003 (art. 24);
 - e) les émoluments et débours du registre foncier et de la direction de la mensuration officielle (5);
@@ -1433,3 +1433,5 @@ Modifications :
 10\. n. : chap. III du titre I, 12A, 252/2; 03.11.2017 01.02.2018 n.t. : 185/3, 252 (note); a. : sous-section 4 de la section 1 du chap. II du titre I, 7, section 2 du chap. II du titre I ( d. : section 3 du chap. II du titre I >> section 2 du chap. II du titre I), 8, 10/2 ( d. : 10/3-4 >> 10/2-3), 96/2
 
 11\. n. : 5/1x, (d. : 5/3c-s >> 5/3f-u) 5/3c, 5/3d, 5/3e; 01.03.2018 19.05.2018 n.t. : 38/c, 231
+
+12\. n.t. : 147/1b 27.04.2018 01.01.2019
