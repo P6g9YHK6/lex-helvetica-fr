@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [512.21](512.21%20Ordonnance%20sur%20les%20obligations%20militaires%20%28OMi%29.md) | Ordonnance du 22 novembre 2017 sur les obligations militaires (OMi) | OMi | 2018-01-01 | 2018-01-01 ([RO 2017 7405](https://fedlex.data.admin.ch/eli/oc/2017/810)) |
+| [512.21](512.21%20Ordonnance%20sur%20les%20obligations%20militaires%20%28OMi%29.md) | Ordonnance du 22 novembre 2017 sur les obligations militaires (OMi) | OMi | 2018-01-01 | 2019-01-01 ([RO 2018 4925](https://fedlex.data.admin.ch/eli/oc/2018/773)) |
 | [512.26](512.26%20Ordonnance%20concernant%20l%E2%80%99instruction%20de%20la%20troupe%20en%20cas%20d%E2%80%99engagements%20de%20police%20%28OITEP%29.md) | Ordonnance du 14 avril 1999 concernant l’instruction de la troupe en cas d’engagements de police (OITEP) | OITEP | 1999-05-01 | 1999-05-01 ([RO 1999 1511](https://fedlex.data.admin.ch/eli/oc/1999/225)) |
 | [512.271](512.271%20Ordonnance%20sur%20le%20service%20de%20vol%20militaire%20%28OSV%29.md) | Ordonnance du 19 novembre 2003 sur le service de vol militaire (OSV) | OSV | 2004-01-01 | 2011-05-01 ([RO 2011 1385](https://fedlex.data.admin.ch/eli/oc/2011/211)) |
 | [512.271.1](512.271.1%20Ordonnance%20du%20DDPS%20sur%20les%20membres%20du%20service%20de%20vol%20militaire%20%28OMSVM%29.md) | Ordonnance du DDPS du 4 décembre 2003 sur les membres du service de vol militaire(OMSVM) | OMSVM | 2004-01-01 | 2017-01-01 ([RO 2016 2835](https://fedlex.data.admin.ch/eli/oc/2016/461)) |
