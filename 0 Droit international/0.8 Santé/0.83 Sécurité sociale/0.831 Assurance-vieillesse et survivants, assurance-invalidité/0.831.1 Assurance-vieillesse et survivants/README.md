@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 108](https://img.shields.io/badge/Actes-108-A3261F)
+![Actes: 109](https://img.shields.io/badge/Actes-109-A3261F)
 
 ## Actes
 
@@ -102,6 +102,7 @@
 | [0.831.109.654.1](0.831.109.654.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Portugal%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 11 septembre 1975 entre la Suisse et le Portugal (avec protocole final) |  | 1977-03-01 | 1995-11-01 ([RO 1977 290](https://fedlex.data.admin.ch/eli/oc/1977/290_290_290)) |
 | [0.831.109.654.12](0.831.109.654.12%20Arrangement%20administratif%20fixant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281976%29.md) | Arrangement administratif du 24 septembre 1976 fixant les modalités d'application de la Convention  de sécurité sociale du 11 septembre 1975 entre la Suisse et le Portugal (avec annexes) |  | 1977-03-01 | 1979-07-12 ([RO 1980 215](https://fedlex.data.admin.ch/eli/oc/1980/215_215_215)) |
 | [0.831.109.672.1](0.831.109.672.1%20%C3%89change%20de%20lettres%20en%20mati%C3%A8re%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20de%20Saint%20Marin%20%281981%29.md) | Échange de lettres du 16 décembre 1981 en matière de sécurité sociale entre la Suisse et la République de Saint Marin |  | 1983-03-01 | 1983-03-01 ([RO 1983 219](https://fedlex.data.admin.ch/eli/oc/1983/219_219_219)) |
+| [0.831.109.682.1](0.831.109.682.1%20Convention%20avec%20la%20R%C3%A9publique%20de%20Serbie%20relative%20%C3%A0%20la%20s%C3%A9curit%C3%A9%20sociale%20%282010%29.md) | Convention du 11 octobre 2010 entre la Confédération suisse et la République de Serbie relative à la sécurité sociale |  | 2019-01-01 | 2019-01-01 ([RO 2019 105](https://fedlex.data.admin.ch/eli/oc/2019/18)) |
 | [0.831.109.690.1](0.831.109.690.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20slovaque%20%281996%29.md) | Convention de sécurité sociale du 7 juin 1996 entre la Confédération suisse et la République slovaque |  | 1997-12-01 | 1997-12-01 ([RO 1998 2181](https://fedlex.data.admin.ch/eli/oc/1998/2181_2181_2181)) |
 | [0.831.109.690.12](0.831.109.690.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281997%29.md) | Arrangement administratif du 11 décembre 1997 concernant les modalités d'application de la Convention de sécurité sociale du 7 juin 1996 entre la Confédération suisse et la République slovaque |  | 1997-12-01 | 1997-12-01 ([RO 1998 2195](https://fedlex.data.admin.ch/eli/oc/1998/2195_2195_2195)) |
 | [0.831.109.691.1](0.831.109.691.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20de%20Slov%C3%A9nie%20%281996%29.md) | Convention de sécurité sociale du 10 avril 1996 entre la Confédération suisse et la République de Slovénie |  | 1997-08-01 | 1997-08-01 ([RO 1998 2236](https://fedlex.data.admin.ch/eli/oc/1998/2236_2236_2236)) |
