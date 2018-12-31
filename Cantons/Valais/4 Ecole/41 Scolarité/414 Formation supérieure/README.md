@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -11,7 +11,6 @@
 | [414.1](414.1%20Accord%20intercantonal%20sur%20les%20contributions%20dans%20le%20domaine%20des%20%C3%A9coles%20sup%C3%A9rieures%20%28AES%29.md) | Accord intercantonal sur les contributions dans le domaine des écoles supérieures | AES | 2014-01-01 | 2014-01-01 |
 | [414.2](414.2%20Accord%20intercantonal%20sur%20le%20domaine%20suisse%20des%20hautes%20%C3%A9coles%20%28Concordat%20sur%20les%20hautes%20%C3%A9coles%29.md) | Accord intercantonal sur le domaine suisse des hautes écoles | Concordat sur les hautes écoles | 2015-01-01 | 2015-01-01 |
 | [414.3](414.3%20Accord%20intercantonal%20universitaire.md) | Accord intercantonal universitaire |  | 1999-03-01 | 2011-12-01 |
-| [414.30](414.30%20Accord%20intercantonal%20sur%20les%20%C3%A9coles%20sup%C3%A9rieures%20%28AESS%29.md) | Accord intercantonal sur les écoles supérieures | AESS | 2002-10-21 | 2002-10-21 |
 | [414.300](414.300%20R%C3%A8glement%20d%27%C3%A9tudes%20concernant%20les%20fili%C3%A8res%20%C3%A9cole%20sup%C3%A9rieure%20%28ES%29%20du%20social%20Valais%20%28R%C3%A8glement%20ES%20Social%29.md) | Règlement d'études concernant les filières école supérieure (ES) du social Valais | Règlement ES Social | 2013-09-01 | 2013-09-01 |
 | [414.305](414.305%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20concernant%20la%20fili%C3%A8re%20ES%20%28%C3%A9cole%20sup%C3%A9rieure%29%20en%20soins%20infirmiers%20de%20langue%E2%80%A6.md) | Règlement d’études concernant la filière ES (école supérieure) en soins infirmiers de langue allemande |  | 2018-09-01 | 2018-09-01 ([VS 2019-025](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/590/pdf_file)) |
 | [414.310](414.310%20Arr%C3%AAt%C3%A9%20concernant%20les%20taxes%20et%20contributions%20%C3%A0%20charge%20des%20%C3%A9tudiants%20des%20fili%C3%A8res%20ES%20%28%C3%A9cole%E2%80%A6.md) | Arrêté concernant les taxes et contributions à charge des étudiants des filières ES (école supérieure) du social Valais |  | 2013-09-01 | 2013-09-01 |
