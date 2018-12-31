@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [831.26](831.26%20Ordonnance%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20institutions%20destin%C3%A9es%20%C3%A0%20promouvoir%E2%80%A6.md) | Ordonnance portant introduction de la loi fédérale du 6 octobre 2006 sur les institutions destinées à promouvoir l'intégration des personnes invalides |  | 2012-01-01 | 2012-01-01 |
 | [831.30](831.30%20Loi%20portant%20introduction%20%C3%A0%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20prestations%20compl%C3%A9mentaires%E2%80%A6%20%28LiLPC%29.md) | Loi portant introduction à la loi fédérale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité | LiLPC | 2005-01-01 | 2017-01-01 |
 | [831.301](831.301%20Ordonnance%20sur%20les%20prestations%20compl%C3%A9mentaires%20%C3%A0%20l%27assurance-vieillesse%2C%20survivants%20et%20invalidit%C3%A9.md) | Ordonnance sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité |  | 2005-01-01 | 2018-01-01 |
+| [831.301.1](831.301.1%20Directives%20concernant%20les%20prestations%20comprises%20dans%20le%20suppl%C3%A9ment%20de%20loyer%20en%20faveur%E2%80%A6.md) | Directives concernant les prestations comprises dans le supplément de loyer en faveur des bénéficiaires de prestations complémentaires résidant dans un appartement protégé |  | 2019-01-01 | 2019-01-01 |
