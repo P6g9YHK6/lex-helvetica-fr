@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -20,4 +20,5 @@
 | [812.214.11](812.214.11%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20concernant%20l%27%C3%A9diction%20de%20la%20pharmacop%C3%A9e%E2%80%A6.md) | Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées |  | 2002-01-01 | 2019-01-01 ([RO 2018 3233](https://fedlex.data.admin.ch/eli/oc/2018/519)) |
 | [812.214.5](812.214.5%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20sur%20ses%20%C3%A9moluments%20%28OE-Swissmedic%29.md) | Ordonnance du 14 septembre 2018 de l'Institut suisse des produits thérapeutiques sur ses émoluments (OE-Swissmedic) |  | 2019-01-01 | 2019-01-01 ([RO 2018 3719](https://fedlex.data.admin.ch/eli/oc/2018/593)) |
 | [812.214.6](812.214.6%20Ordonnance%20sur%20la%20taxe%20de%20surveillance%20vers%C3%A9e%20%C3%A0%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%E2%80%A6.md) | Ordonnance du 21 septembre 2018 sur la taxe de surveillance versée à l'Institut suisse des produits thérapeutiques (Ordonnance sur la taxe de surveillance des produits thérapeutiques) |  | 2019-01-01 | 2019-01-01 ([RO 2018 3729](https://fedlex.data.admin.ch/eli/oc/2018/594)) |
+| [812.215.4](812.215.4%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20sur%20son%20personnel%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 4 mai 2018 de l'Institut suisse des produits thérapeutiques sur son personnel (Ordonnance sur le personnel de Swissmedic) |  | 2019-01-01 | 2019-01-01 ([RO 2018 3733](https://fedlex.data.admin.ch/eli/oc/2018/595)) |
 | [812.216.2](812.216.2%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%E2%80%A6%20%28Ordonnance%20sur%20les%20allerg%C3%A8nes%2C%20OAllerg%29.md) | Ordonnance de l'Institut suisse des produits thérapeutiques du 11 décembre 2009 sur l'autorisation simplifiée des préparations à base d'allergènes (Ordonnance sur les allergènes, OAllerg) | OAllerg | 2010-03-01 | 2019-01-01 ([RO 2018 3657](https://fedlex.data.admin.ch/eli/oc/2018/590)) |
