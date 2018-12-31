@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
+![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
 
 ## Actes
 
@@ -52,6 +52,7 @@
 | [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202016%20permettant%E2%80%A6%20%282015%29.md) | Ordonnance du DFI du 24 novembre 2015 sur les indices du niveau des prix et sur les primes moyennes 2016 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2016-01-01 | 2016-01-01 ([RO 2015 5133](https://fedlex.data.admin.ch/eli/oc/2015/838)) |
 | [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202017%20permettant%E2%80%A6%20%282016%29.md) | Ordonnance du DFI du 30 novembre 2016 sur les indices du niveau des prix et sur les primes moyennes 2017 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2017-01-01 | 2017-01-01 ([RO 2016 4937](https://fedlex.data.admin.ch/eli/oc/2016/794)) |
 | [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202018%20permettant%E2%80%A6%20%282017%29.md) | Ordonnance du DFI du 28 novembre 2017 sur les indices du niveau des prix et sur les primes moyennes 2018 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2018-01-01 | 2018-01-01 ([RO 2017 7583](https://fedlex.data.admin.ch/eli/oc/2017/823)) |
+| [832.112.51](832.112.51%20Ordonnance%20du%20DFI%20sur%20les%20indices%20du%20niveau%20des%20prix%20et%20sur%20les%20primes%20moyennes%202019%20permettant%E2%80%A6%20%282018%29.md) | Ordonnance du DFI du 30 novembre 2018 sur les indices du niveau des prix et sur les primes moyennes 2019 permettant de calculer la réduction de primes dans l'Union européenne, en Islande et en Norvège |  | 2019-01-01 | 2019-01-01 ([RO 2018 4685](https://fedlex.data.admin.ch/eli/oc/2018/740)) |
 | [832.12](832.12%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20surveillance%20de%20l%27assurance-maladie%20sociale%20%28Loi%20sur%20la%20surveillance%E2%80%A6.md) | Loi fédérale du 26 septembre 2014 sur la surveillance de l'assurance-maladie sociale (Loi sur la surveillance de l'assurance-maladie, LSAMal) | LSAMal | 2016-01-01 | 2017-01-01 ([RO 2015 5137](https://fedlex.data.admin.ch/eli/oc/2015/839)) |
 | [832.121](832.121%20Ordonnance%20sur%20la%20surveillance%20de%20l%27assurance-maladie%20sociale%20%28Ordonnance%20sur%20la%20surveillance%E2%80%A6.md) | Ordonnance du 18 novembre 2015 sur la surveillance de l'assurance-maladie sociale (Ordonnance sur la surveillance de l'assurance-maladie, OSAMal) | OSAMal | 2016-01-01 | 2016-01-01 ([RO 2015 5165](https://fedlex.data.admin.ch/eli/oc/2015/840)) |
 | [832.121.1](832.121.1%20Ordonnance%20de%20l%27OFSP%20sur%20l%27%C3%A9tablissement%20des%20comptes%20et%20la%20pr%C3%A9sentation%20des%20rapports%20dans%20le%20domaine%E2%80%A6.md) | Ordonnance de l'OFSP du 25 novembre 2015 sur l'établissement des comptes et la présentation des rapports dans le domaine de l'assurance-maladie sociale |  | 2016-01-01 | 2017-01-01 ([RO 2016 4649](https://fedlex.data.admin.ch/eli/oc/2016/751)) |
