@@ -9,6 +9,6 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [551.1](551.1%20Loi%20sur%20la%20police%20cantonale%20%28LPol%29.md) | Loi sur la police cantonale | LPol | 2005-01-01 | 2016-01-01 |
-| [551.11](551.11%20Ordonnance%20sur%20l%27organisation%20de%20la%20police%20cantonale%20%28OPol%29.md) | Ordonnance sur l'organisation de la police cantonale | OPol | 1988-11-01 | 2016-12-01 |
+| [551.11](551.11%20Ordonnance%20sur%20l%27organisation%20de%20la%20police%20cantonale%20%28OPol%29.md) | Ordonnance sur l'organisation de la police cantonale | OPol | 1988-11-01 | 2019-01-01 |
 | [551.12](551.12%20Ordonnance%20sur%20la%20collaboration%20entre%20la%20police%20cantonale%20et%20les%20communes.md) | Ordonnance sur la collaboration entre la police cantonale et les communes |  | 2017-03-01 | 2017-03-01 |
 | [551.21](551.21%20Ordonnance%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tences%20du%20Gouvernement%20au%20d%C3%A9partement%20auquel%20est%20rattach%C3%A9e%E2%80%A6.md) | Ordonnance portant délégation de compétences du Gouvernement au département auquel est rattachée la police cantonale pour accorder l’entraide concordataire et pour autoriser l’engagement de la police cantonale hors du canton |  | 2018-08-01 | 2018-08-01 |
