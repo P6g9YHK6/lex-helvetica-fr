@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -16,4 +16,3 @@
 | [559.7](559.7%20Loi%20portant%20adh%C3%A9sion%20du%20canton%20de%20Fribourg%20au%20concordat%20instituant%20des%20mesures%20contre%20la%20violence%E2%80%A6.md) | Loi portant adhésion du canton de Fribourg au concordat instituant des mesures contre la violence lors de manifestations sportives |  | 2010-01-01 | 2014-04-01 ([FR 2013_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3879/pdf_file)) |
 | [559.71](559.71%20Concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%20de%20manifestations%20sportives.md) | Concordat instituant des mesures contre la violence lors de manifestations sportives |  | 2010-01-01 | 2014-04-01 ([FR 2013_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3879/pdf_file)) |
 | [559.72](559.72%20Ordonnance%20organisant%20les%20mesures%20pour%20lutter%20contre%20la%20violence%20lors%20de%20manifestations%20sportives.md) | Ordonnance organisant les mesures pour lutter contre la violence lors de manifestations sportives |  | 2010-05-01 | 2014-05-01 ([FR 2014_031](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3951/pdf_file)) |
-| [559.8](559.8%20Accord%20%28respectivement%20concordat%29%20intercantonal%20de%20la%20coop%C3%A9ration%20assist%C3%A9e%20par%E2%80%A6%20%28concordat%20ViCLAS%29.md) | Accord (respectivement concordat) intercantonal de la coopération assistée par ordinateur des cantons lors de l'élucidation des délits de violence | concordat ViCLAS | 2010-12-01 | 2010-12-01 |
