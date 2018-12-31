@@ -4,7 +4,7 @@ nr: "L 1 15"
 title: "Loi d'application de la loi fédérale sur les routes nationales"
 short: "LaLRN"
 link: "https://www.lexfind.ch/fe/de/tol/31468"
-version_date: "2016-11-19"
+version_date: "2019-01-01"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
@@ -70,7 +70,7 @@ Le réseau des routes nationales est délimité par l'arrêté fédéral sur le 
 
 ### Art. 7 Compétences <a id="art-7"></a>
 
-1 L'entretien et l'exploitation des routes nationales relèvent de la compétence de la Confédération. 2 Le Conseil d'Etat est cependant compétent pour conclure avec la Confédération des accords sur les prestations relatifs à l'exécution de l'entretien courant des routes nationales et des travaux d'entretien ne faisant pas l'objet d'un projet. Il peut conclure des conventions de collaboration avec d'autres cantons pour l'exécution en commun de cette tâche.
+1 L'entretien et l'exploitation des routes nationales relèvent de la compétence de la Confédération. 2 Le Conseil d’Etat est cependant compétent pour conclure avec la Confédération des accords sur les prestations relatifs à l’exécution de l’entretien courant des routes nationales et des travaux d’entretien ne faisant pas l’objet d’un projet. Il peut conclure des conventions de collaboration avec d’autres cantons et avec des établissements intercantonaux de droit public pour l’exécution en commun de cette tâche.(3)
 
 ## Chapitre IV Dispositions finales et transitoires
 
@@ -93,3 +93,4 @@ Modifications :
 | 1. n.t. : rectification selon 7C/1, B 2 05 (3/1) | 03.09.2012 | 03.09.2012 |
 |---|---|---|
 | 2. n.t. : 3/2 | 23.09.2016 | 19.11.2016 |
+| 3. n.t. : 7/2 | 10.04.2019 | 01.01.2019 |
