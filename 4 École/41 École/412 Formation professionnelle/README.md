@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 228](https://img.shields.io/badge/Actes-228-A3261F)
+![Actes: 227](https://img.shields.io/badge/Actes-227-A3261F)
 
 ## Actes
 
@@ -74,7 +74,6 @@
 | [412.101.220.72](412.101.220.72%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20ferblanti%C3%A8re-ferblantier%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale de ferblantière/ferblantier avec certificat fédéral de capacité (CFC) |  | 2008-02-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.73](412.101.220.73%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27installatrice%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale d'installatrice sanitaire/installateur sanitaire avec certificat fédéral de capacité (CFC) |  | 2008-02-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.74](412.101.220.74%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27installatrice%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale d'installatrice en chauffage/installateur en chauffage avec certificat fédéral de capacité (CFC) |  | 2008-02-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
-| [412.101.220.75](412.101.220.75%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20constructrice-constructeur%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale de constructrice/constructeur d'installations de ventilation avec certificat fédéral de capacité (CFC) |  | 2008-02-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.76](412.101.220.76%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide%20en%20technique%20du%20b%C3%A2timent%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 12 décembre 2007 sur la formation professionnelle initiale d'aide en technique du bâtiment avec attestation fédérale de formation professionnelle (AFP) |  | 2008-02-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.77](412.101.220.77%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20professionnelle%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 4 novembre 2013 sur la formation professionnelle initiale professionnelle du cheval/professionnel du cheval avec certificat fédéral de capacité (CFC) |  | 2014-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.220.78](412.101.220.78%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20gardienne%20de%20chevaux-gardien%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 4 novembre 2013 sur la formation professionnelle initiale de gardienne de chevaux/gardien de chevaux avec attestation fédérale de formation professionnelle (AFP) |  | 2014-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
