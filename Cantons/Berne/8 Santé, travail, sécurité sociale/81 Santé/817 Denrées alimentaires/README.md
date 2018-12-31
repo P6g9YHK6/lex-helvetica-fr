@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [817.191](817.191%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20viandes%20%28OCoV%29.md) | Ordonnance sur le contrôle des viandes | OCoV | 2004-01-01 | 2014-01-01 |
+| [817.191](817.191%20Ordonnance%20sur%20le%20contr%C3%B4le%20des%20viandes%20%28OCoV%29.md) | Ordonnance sur le contrôle des viandes | OCoV | 2004-01-01 | 2019-01-01 |
