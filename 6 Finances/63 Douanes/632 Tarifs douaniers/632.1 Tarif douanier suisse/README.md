@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -14,7 +14,6 @@
 | [632.111.72](632.111.72%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27importation%20de%20produits%20agricoles%20transform%C3%A9s.md) | Loi fédérale du 15 décembre 2017 sur l'importation de produits agricoles transformés |  | 2019-01-01 | 2019-01-01 ([RO 2018 3933](https://fedlex.data.admin.ch/eli/oc/2018/629)) |
 | [632.111.722](632.111.722%20Ordonnance%20concernant%20les%20%C3%A9l%C3%A9ments%20de%20protection%20industrielle%20et%20les%20%C3%A9l%C3%A9ments%20mobiles%20applicables%E2%80%A6.md) | Ordonnance du 23 novembre 2011 concernant les éléments de protection industrielle et les éléments mobiles applicables à l'importation de produits agricoles transformés |  | 2012-02-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [632.111.722.1](632.111.722.1%20Ordonnance%20du%20DFF%20concernant%20les%20%C3%A9l%C3%A9ments%20mobiles%20applicables%20%C3%A0%20l%27importation%20de%20produits%20agricoles%E2%80%A6.md) | Ordonnance du DFF du 27 janvier 2005 concernant les éléments mobiles applicables à l'importation de produits agricoles transformés |  | 2005-02-01 | 2018-05-01 ([RO 2018 1401](https://fedlex.data.admin.ch/eli/oc/2018/226)) |
-| [632.111.723](632.111.723%20Ordonnance%20r%C3%A9glant%20les%20contributions%20%C3%A0%20l%27exportation%20de%20produits%20agricoles%20transform%C3%A9s%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 23 novembre 2011 réglant les contributions à l'exportation de produits agricoles transformés (Ordonnance sur les contributions à l'exportation) |  | 2012-01-01 | 2018-12-01 ([RO 2018 3935](https://fedlex.data.admin.ch/eli/oc/2018/630)) |
 | [632.111.723.1](632.111.723.1%20Ordonnance%20du%20DFF%20sur%20les%20taux%20des%20contributions%20%C3%A0%20l%27exportation%20de%20produits%20agricoles%20de%20base.md) | Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base |  | 2012-01-01 | 2018-12-01 ([RO 2019 231](https://fedlex.data.admin.ch/eli/oc/2019/38)) |
 | [632.115.01](632.115.01%20Ordonnance%20sur%20l%27importation%20en%20franchise%20douani%C3%A8re%20de%20tissus%20produits%20sur%20des%20m%C3%A9tiers%20%C3%A0%20main.md) | Ordonnance du 17 février 1982 sur l'importation en franchise douanière de tissus produits sur des métiers à main |  | 1982-03-01 | 2016-01-01 ([RO 2015 4935](https://fedlex.data.admin.ch/eli/oc/2015/807)) |
 | [632.13](632.13%20Ordonnance%20sur%20la%20tare.md) | Ordonnance du 4 novembre 1987 sur la tare |  | 1988-01-01 | 2017-01-01 ([RO 2016 2445](https://fedlex.data.admin.ch/eli/oc/2016/393)) |
