@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [812.21](812.21%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20m%C3%A9dicaments%20et%20les%20dispositifs%20m%C3%A9dicaux%20%28Loi%20sur%20les%20produits%20th%C3%A9rapeutiques%E2%80%A6.md) | Loi fédérale du 15 décembre 2000 sur les médicaments et les dispositifs médicaux (Loi sur les produits thérapeutiques, LPTh) | LPTh | 2002-01-01 | 2018-01-01 ([RO 2017 2745](https://fedlex.data.admin.ch/eli/oc/2017/280)) |
 | [812.211](812.211%20Ordonnance%20sur%20la%20pharmacop%C3%A9e%20%28OPha%29.md) | Ordonnance du 17 octobre 2001 sur la pharmacopée (OPha) | OPha | 2002-01-01 | 2010-10-01 ([RO 2010 4029](https://fedlex.data.admin.ch/eli/oc/2010/583)) |
 | [812.212.1](812.212.1%20Ordonnance%20sur%20les%20autorisations%20dans%20le%20domaine%20des%20m%C3%A9dicaments%20%28OAM%C3%A9d%29.md) | Ordonnance du 17 octobre 2001 sur les autorisations dans le domaine des médicaments (OAMéd) | OAMéd | 2002-01-01 | 2018-01-01 ([RO 2017 2785](https://fedlex.data.admin.ch/eli/oc/2017/281)) |
+| [812.212.21](812.212.21%20Ordonnance%20sur%20les%20m%C3%A9dicaments%20%28OM%C3%A9d%29.md) | Ordonnance du 21 septembre 2018 sur les médicaments (OMéd) | OMéd | 2019-01-01 | 2019-01-01 ([RO 2018 3577](https://fedlex.data.admin.ch/eli/oc/2018/588)) |
 | [812.212.22](812.212.22%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20sur%20les%20exigences%20relatives%E2%80%A6.md) | Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd) | OEMéd | 2002-01-01 | 2013-01-01 ([RO 2012 5651](https://fedlex.data.admin.ch/eli/oc/2012/659)) |
 | [812.212.23](812.212.23%20Ordonnance%20de%20l%E2%80%99Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20sur%20l%E2%80%99autorisation%20simplifi%C3%A9e%E2%80%A6%20%28OASM%C3%A9d%29.md) | Ordonnance de l’Institut suisse des produits thérapeutiques sur l’autorisation simplifiée de médicaments et l’autorisation de médicaments sur annonce (OASMéd) | OASMéd | 2006-10-01 | 2013-01-01 ([RO 2012 5677](https://fedlex.data.admin.ch/eli/oc/2012/660)) |
 | [812.212.24](812.212.24%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20sur%20l%27autorisation%20simplifi%C3%A9e%E2%80%A6.md) | Ordonnance du 7 septembre 2018 de l'Institut suisse des produits thérapeutiques sur l'autorisation simplifiée et la procédure de déclaration des médicaments complémentaires et des phytomédicaments (Ordonnance sur les médicaments complémentaires et les phytomédicaments, OAMédcophy) | OAMédcophy | 2019-01-01 | 2019-01-01 ([RO 2018 3675](https://fedlex.data.admin.ch/eli/oc/2018/591)) |
