@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.632.20](0.632.20%20Accord%20instituant%20l%27Organisation%20mondiale%20du%20commerce%20%281994%29.md) | Accord du 15 avril 1994 instituant l'Organisation mondiale du commerce (avec annexes) |  | 1995-07-01 | 2018-08-02 ([RO 2019 599](https://fedlex.data.admin.ch/eli/oc/2019/101)) |
+| [0.632.20](0.632.20%20Accord%20instituant%20l%27Organisation%20mondiale%20du%20commerce%20%281994%29.md) | Accord du 15 avril 1994 instituant l'Organisation mondiale du commerce (avec annexes) |  | 1995-07-01 | 2019-01-01 ([RO 2018 3939](https://fedlex.data.admin.ch/eli/oc/2018/632)) |
 | [0.632.205](0.632.205%20Cinqui%C3%A8me%20prot.%20annex%C3%A9%20%C3%A0%20l%27Accord%20g%C3%A9n%C3%A9ral%20sur%20le%20commerce%20des%20services%20%281998%29.md) | Cinquième prot. du 27 février 1998 annexé à l'Accord général sur le commerce des services |  | 1999-03-01 | 1999-03-01 ([RO 1999 3457](https://fedlex.data.admin.ch/eli/oc/1999/484)) |
 | [0.632.209](0.632.209%20Accord%20instituant%20le%20Centre%20consultatif%20sur%20la%20l%C3%A9gislation%20de%20l%27OMC%20%281999%29.md) | Accord du 30 novembre 1999 instituant le Centre consultatif sur la législation de l'OMC (avec annexes) |  | 2004-12-05 | 2014-05-05 ([RO 2014 1195](https://fedlex.data.admin.ch/eli/oc/2014/251)) |
 | [0.632.21](0.632.21%20Accord%20g%C3%A9n%C3%A9ral%20sur%20les%20tarifs%20douaniers%20et%20le%20commerce%20%28GATT%29%20e%29%20%281947%29.md) | Accord général du 30 octobre 1947 sur les tarifs douaniers et le commerce (GATT) (avec annexes et protocole) | GATT | 1966-08-01 | 2003-08-12 ([RO 1959 1801](https://fedlex.data.admin.ch/eli/oc/1959/1739_1801_1805)) |
