@@ -2,13 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
-| [514.1](514.1%20Armement/) | Armement. Équipement personnel. Inspection | <details><summary>2 actes, voir le contenu</summary>📄 <a href="514.1%20Armement/514.10%20Ordonnance%20concernant%20l%27%C3%A9quipement%20personnel%20des%20militaires%20%28OEPM%29.md">514.10</a> Ordonnance du 5 décembre 2003 concernant l&#x27;équipement personnel des militaires (OEPM)<br>📄 <a href="514.1%20Armement/514.101%20Ordonnance%20du%20DDPS%20concernant%20l%27%C3%A9quipement%20personnel%20des%20militaires%20%28OEPM-DDPS%29.md">514.101</a> Ordonnance du DDPS du 9 décembre 2003 concernant l&#x27;équipement personnel des militaires (OEPM-DDPS)</details> |
+| [514.1](514.1%20Armement/) | Armement. Équipement personnel. Inspection | <details><summary>1 actes, voir le contenu</summary>📄 <a href="514.1%20Armement/514.10%20Ordonnance%20concernant%20l%27%C3%A9quipement%20personnel%20des%20militaires%20%28OEPM%29.md">514.10</a> Ordonnance du 21 novembre 2018 concernant l&#x27;équipement personnel des militaires (OEPM)</details> |
 | [514.2](514.2%20Mat%C3%A9riel%20d%27arm%C3%A9e/) | Matériel d'armée | <details><summary>2 actes, voir le contenu</summary>📄 <a href="514.2%20Mat%C3%A9riel%20d%27arm%C3%A9e/514.20%20Ordonnance%20du%20DDPS%20sur%20l%27acquisition%2C%20l%27utilisation%E2%80%A6%20%28Ordonnance%20du%20DDPS%20sur%20le%20mat%C3%A9riel%2C%20OMat%29.md">514.20</a> Ordonnance du DDPS du 26 mars 2018 sur l&#x27;acquisition, l&#x27;utilisation et la mise hors service du matériel (Ordonnance du DDPS sur le matériel, OMat)<br>📄 <a href="514.2%20Mat%C3%A9riel%20d%27arm%C3%A9e/514.28%20Ordonnance%20concernant%20les%20drapeaux%20et%20les%20%C3%A9tendards%20de%20l%27arm%C3%A9e.md">514.28</a> Ordonnance du 10 septembre 2003 concernant les drapeaux et les étendards de l&#x27;armée</details> |
 | [514.3](514.3%20V%C3%A9hicules/) | Véhicules | <details><summary>1 actes, voir le contenu</summary>📄 <a href="514.3%20V%C3%A9hicules/514.31%20Ordonnance%20concernant%20les%20v%C3%A9hicules%20automobiles%20de%20la%20Conf%C3%A9d%C3%A9ration%20et%20leurs%20conducteurs%20%28OVCC%29.md">514.31</a> Ordonnance du 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs conducteurs (OVCC)</details> |
 | [514.4](514.4%20Animaux/) | Animaux | <details><summary>2 actes, voir le contenu</summary>📄 <a href="514.4%20Animaux/514.42%20Ordonnance%20concernant%20les%20animaux%20de%20l%27arm%C3%A9e.md">514.42</a> Ordonnance du 26 mars 2014 concernant les animaux de l&#x27;armée<br>📄 <a href="514.4%20Animaux/514.421%20Ordonnance%20du%20DDPS%20concernant%20les%20animaux%20de%20l%27arm%C3%A9e.md">514.421</a> Ordonnance du DDPS du 27 mars 2014 concernant les animaux de l&#x27;armée</details> |
