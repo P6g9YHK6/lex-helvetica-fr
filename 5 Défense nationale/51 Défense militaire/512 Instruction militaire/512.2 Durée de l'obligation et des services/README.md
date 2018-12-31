@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [512.21](512.21%20Ordonnance%20sur%20les%20obligations%20militaires%20%28OMi%29.md) | Ordonnance du 22 novembre 2017 sur les obligations militaires (OMi) | OMi | 2018-01-01 | 2018-01-01 ([RO 2017 7405](https://fedlex.data.admin.ch/eli/oc/2017/810)) |
+| [512.21](512.21%20Ordonnance%20sur%20les%20obligations%20militaires%20%28OMi%29.md) | Ordonnance du 22 novembre 2017 sur les obligations militaires (OMi) | OMi | 2018-01-01 | 2019-01-01 ([RO 2018 4925](https://fedlex.data.admin.ch/eli/oc/2018/773)) |
 | [512.22](512.22%20Ordonnance%20concernant%20le%20service%20militaire%20durant%20le%20passage%20de%20l%27Arm%C3%A9e%2095%20%C3%A0%20l%27Arm%C3%A9e%20XXI%20%28OSMPA%29.md) | Ordonnance du 26 février 2003 concernant le service militaire durant le passage de l'Armée 95 à l'Armée XXI (OSMPA) | OSMPA | 2003-03-15 | 2003-03-15 ([RO 2003 387](https://fedlex.data.admin.ch/eli/oc/2003/90)) |
 | [512.26](512.26%20Ordonnance%20concernant%20l%E2%80%99instruction%20de%20la%20troupe%20en%20cas%20d%E2%80%99engagements%20de%20police%20%28OITEP%29.md) | Ordonnance du 14 avril 1999 concernant l’instruction de la troupe en cas d’engagements de police (OITEP) | OITEP | 1999-05-01 | 1999-05-01 ([RO 1999 1511](https://fedlex.data.admin.ch/eli/oc/1999/225)) |
 | [512.271](512.271%20Ordonnance%20sur%20le%20service%20de%20vol%20militaire%20%28OSV%29%20%282003-682%29.md) | Ordonnance du 19 novembre 2003 sur le service de vol militaire (OSV) | OSV | 2004-01-01 | 2011-05-01 ([RO 2011 1385](https://fedlex.data.admin.ch/eli/oc/2011/211)) |
