@@ -4,7 +4,7 @@ nr: "D 3 25"
 title: "Loi sur les droits de succession"
 short: "LDS"
 link: "https://www.lexfind.ch/fe/de/tol/31275"
-version_date: "2018-09-04"
+version_date: "2019-01-01"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Définition <a id="art-1"></a>
 
-1 Les droits de succession sont un impôt perçu par l’administration de l’enregistrement, des droits de succession et du timbre, ci-après dénommée : administration de l’enregistrement et du timbre. 2 Cet impôt frappe :
+1 Les droits de succession sont un impôt perçu par l’administration de l’enregistrement et des droits de succession, ci-après dénommée : administration de l’enregistrement. (40) 2 Cet impôt frappe :
 
 - a) toute transmission de biens résultant d’un décès ou d’une déclaration d’absence, à quelque titre que cette transmission ait lieu;
 - b) toute attribution de biens résultant de dispositions matrimoniales contractuelles déployant leur effet au moment du décès ou de la déclaration d’absence, et ayant pour conséquence d’accorder au conjoint survivant une quotité de biens supérieure à celle à laquelle il aurait eu droit si le partage s’était effectué en application des normes légales de liquidation du régime matrimonial adopté;
@@ -87,7 +87,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 9 Meubles <a id="art-9"></a>
 
-1 Les meubles meublants, collections, objets d’art, tableaux et généralement tous objets et effets mobiliers sont estimés à leur valeur vénale. 2 Il en est de même des cheptels, matériels et approvisionnements de ferme et de tous produits agricoles. 3 Exceptionnellement, pour les meubles meublants, objets et effets mobiliers, l’estimation peut être remplacée d’entente avec l’administration de l’enregistrement et du timbre, par une évaluation globale. 4 La présentation des polices d’assurance-incendie peut être exigée. 5 Les fonds de commerce, les industries, les bureaux et autres établissements sont estimés en déterminant la valeur de l’agencement, du mobilier, du matériel, des marchandises et de tous autres éléments incorporels, tels que bail et clientèle, qui font partie intégrante du fonds, le tout en tenant compte des usages locaux existants. 6 La production des pièces justificatives du passif commercial peut être exigée.
+1 Les meubles meublants, collections, objets d’art, tableaux et généralement tous objets et effets mobiliers sont estimés à leur valeur vénale. 2 Il en est de même des cheptels, matériels et approvisionnements de ferme et de tous produits agricoles. 3 Exceptionnellement, pour les meubles meublants, objets et effets mobiliers, l’estimation peut être remplacée d’entente avec l’administration de l’enregistrement (40), par une évaluation globale. 4 La présentation des polices d’assurance-incendie peut être exigée. 5 Les fonds de commerce, les industries, les bureaux et autres établissements sont estimés en déterminant la valeur de l’agencement, du mobilier, du matériel, des marchandises et de tous autres éléments incorporels, tels que bail et clientèle, qui font partie intégrante du fonds, le tout en tenant compte des usages locaux existants. 6 La production des pièces justificatives du passif commercial peut être exigée.
 
 ### Art. 10(13) Immeubles <a id="art-10"></a>
 
@@ -95,7 +95,7 @@ Principe Les immeubles et droits immobiliers sont estimés à leur valeur vénal
 
 ### Art. 10A(13)Exception <a id="art-10a"></a>
 
-1 Les immeubles et droits immobiliers ruraux sont estimés à leur valeur de rendement au jour du décès pour autant que l’héritier ou les héritiers continuent à les exploiter ou à les faire exploiter à des fins exclusivement agricoles durant dix ans, au moins, dès la date du décès. 2 Si, dans cette période, l’héritier ou les héritiers cessent partiellement ou totalement l’exploitation, sauf pour cause de décès, l’administration perçoit les droits de succession tels qu’ils auraient été dus si les immeubles et droits immobiliers, ainsi désaffectés de leur vocation agricole, avaient été estimés à leur valeur vénale lors de la succession. La reprise est calculée sur la différence entre la valeur de rendement retenue pour la perception des droits de succession et la valeur vénale qui doit être déclarée, pour mémoire, au jour du décès. 3 Le Conseil d’Etat fixe le mode d’estimation de la valeur de rendement en fonction des dispositions fédérales en la matière. 4 Une mention au registre foncier est prise par l’administration lorsque la valeur de rendement est retenue pour la taxation. 5 L’estimation fiscale de l’administration des contributions publiques est communiquée, à titre indicatif, à l’administration de l’enregistrement et du timbre.
+1 Les immeubles et droits immobiliers ruraux sont estimés à leur valeur de rendement au jour du décès pour autant que l’héritier ou les héritiers continuent à les exploiter ou à les faire exploiter à des fins exclusivement agricoles durant dix ans, au moins, dès la date du décès. 2 Si, dans cette période, l’héritier ou les héritiers cessent partiellement ou totalement l’exploitation, sauf pour cause de décès, l’administration perçoit les droits de succession tels qu’ils auraient été dus si les immeubles et droits immobiliers, ainsi désaffectés de leur vocation agricole, avaient été estimés à leur valeur vénale lors de la succession. La reprise est calculée sur la différence entre la valeur de rendement retenue pour la perception des droits de succession et la valeur vénale qui doit être déclarée, pour mémoire, au jour du décès. 3 Le Conseil d’Etat fixe le mode d’estimation de la valeur de rendement en fonction des dispositions fédérales en la matière. 4 Une mention au registre foncier est prise par l’administration lorsque la valeur de rendement est retenue pour la taxation. 5 L’estimation fiscale de l’administration des contributions publiques est communiquée, à titre indicatif, à l’administration de l’enregistrement (40).
 
 ### Art. 11 Titres et créances <a id="art-11"></a>
 
@@ -108,7 +108,7 @@ Principe Les immeubles et droits immobiliers sont estimés à leur valeur vénal
 - a) les rentes qui deviennent exigibles ensuite d’un décès;
 - b) les rentes sur la tête du survivant des époux mariés sous le régime de la participation aux acquêts, de l’union de biens, de la communauté de biens ou sous tout autre régime analogue;(16)
 - c) les rentes sur la tête du survivant des époux mariés sous le régime de la séparation de biens ou sous tout autre régime analogue, lorsque le capital constitutif de la rente a été payé des deniers du défunt;
-- d) les rentes réversibles en tout ou partie sur la tête de tout bénéficiaire. 7 Les dispositions ci-dessus s’appliquent également aux rentes non réductibles ou partiellement réductibles, constituées sur deux ou plusieurs têtes. 8 Les primes payées par le bénéficiaire, de ses propres deniers, sont déduites à concurrence de la valeur capitalisée de la rente qui lui échoit. Conversion en capital 9 Pour le calcul des droits, la rente est convertie en capital, calculé d’après l’âge du ou des rentiers au moment de l’ouverture de leur droit, conformément au tableau de l’alinéa 12 du présent article. Réversibilité de l’exercice de l’usufruit – Cas analogues 10 Ces dispositions sont applicables au cas où l’exercice de l’usufruit est réversible et à toute autre transmission analogue, notamment aux institutions de fidéicommis et aux trusts. Assurances et rentes différées 11 Les assurances et rentes différées sont estimées à leur valeur de rachat. Capitalisation des rentes viagères et des pensions 12 Dans les constitutions de rentes viagères, pensions et autres prestations périodiques, le capital est évalué à raison de :
+- d) les rentes réversibles en tout ou partie sur la tête de tout bénéficiaire. 7 Les dispositions ci-dessus s’appliquent également aux rentes non réductibles ou partiellement réductibles, constituées sur deux ou plusieurs têtes. 8 Les primes payées par le bénéficiaire, de ses propres deniers, sont déduites à concurrence de la valeur capitalisée de la rente qui lui échoit. Conversion en capital 9 Pour le calcul des droits, la rente est convertie en capital, calculé d’après l’âge du ou des rentiers au moment de l’ouverture de leur droit, conformément au tableau de l’alinéa 12 du présent article. Réversibilité de l’exercice de l’usufruit – Cas analogues 10 Ces dispositions sont applicables au cas où l’exercice de l’usufruit est réversible et à toute autre transmission analogue, notamment aux institutions de fidéicommis et aux trusts. Assurances et rentes différées 11 Les assurances et rentes différées sont estimées à leur valeur de rachat. 12 Dans les constitutions de rentes viagères, pensions et autres prestations périodiques, le capital est évalué à raison de :
 
 17 jusqu’à l’âge de 39 ans,
 
@@ -140,11 +140,11 @@ Cas d’exonération 13 Ne sont soumises à aucun droit de succession :
 
 ### Art. 14 Passif <a id="art-14"></a>
 
-Principe 1 Il est distrait de toute succession ouverte dans le canton de Genève les dettes non prescrites dont elle est grevée et dont il est justifié, notamment par la production d’actes réguliers, de jugements, de reconnaissances, de factures et de quittances. Cautionnements 2 Les cautionnements ne peuvent être déduits qu’en cas d’insolvabilité constatée du débiteur principal. Dettes hypothécaires au porteur 3 Les dettes hypothécaires constituées sous forme de titres au porteur ne peuvent être déduites que si les porteurs sont indiqués par l’ayant droit à la succession et déterminés d’une façon certaine. L’administration de l’enregistrement et du timbre peut en outre exiger que l’ayant droit apporte la preuve par une attestation fiscale que la créance ou les intérêts en dérivant ont été effectivement déclarés antérieurement au décès à l’administration fiscale du domicile du porteur. Reconnaissances de dette 4 Les reconnaissances de dette qui se trouvent insérées dans un testament sont en principe considérées comme des legs à moins que les intéressés ne prouvent par des titres déjà entre leurs mains ou par d’autres moyens de preuve qu’ils sont réellement créanciers et que la mention insérée dans le testament n’est que la confirmation de sa dette par le testateur. Passif déductible : En matière intercantonale 5 Lorsqu’il existe dans un autre canton un actif non imposable dans le canton de Genève, les dettes grevant la succession sont réparties proportionnellement à l’actif existant dans chacun des cantons intéressés, conformément aux principes du droit fédéral en matière de double imposition. En matière internationale 6 Lorsqu’une succession ouverte dans le canton de Genève comprend des immeubles situés à l’étranger, la distraction des dettes n’est admise, à défaut de convention internationale en matière de double imposition, que pour ce qui excède la valeur de ces immeubles. 7 Lorsqu’une succession ouverte dans le canton de Genève comprend des biens situés à l’étranger soumis à la législation fiscale étrangère en application d’une convention internationale en matière de double imposition, la distraction des dettes n’est admise que pour ce qui excède la valeur de ces biens, à moins que cette convention ne prévoie d’autres règles en matière de défalcation des dettes.
+Principe 1 Il est distrait de toute succession ouverte dans le canton de Genève les dettes non prescrites dont elle est grevée et dont il est justifié, notamment par la production d’actes réguliers, de jugements, de reconnaissances, de factures et de quittances. Cautionnements 2 Les cautionnements ne peuvent être déduits qu’en cas d’insolvabilité constatée du débiteur principal. Dettes hypothécaires au porteur 3 Les dettes hypothécaires constituées sous forme de titres au porteur ne peuvent être déduites que si les porteurs sont indiqués par l’ayant droit à la succession et déterminés d’une façon certaine. L’administration de l’enregistrement(40) peut en outre exiger que l’ayant droit apporte la preuve par une attestation fiscale que la créance ou les intérêts en dérivant ont été effectivement déclarés antérieurement au décès à l’administration fiscale du domicile du porteur. Reconnaissances de dette 4 Les reconnaissances de dette qui se trouvent insérées dans un testament sont en principe considérées comme des legs à moins que les intéressés ne prouvent par des titres déjà entre leurs mains ou par d’autres moyens de preuve qu’ils sont réellement créanciers et que la mention insérée dans le testament n’est que la confirmation de sa dette par le testateur. Passif déductible : En matière intercantonale 5 Lorsqu’il existe dans un autre canton un actif non imposable dans le canton de Genève, les dettes grevant la succession sont réparties proportionnellement à l’actif existant dans chacun des cantons intéressés, conformément aux principes du droit fédéral en matière de double imposition. En matière internationale 6 Lorsqu’une succession ouverte dans le canton de Genève comprend des immeubles situés à l’étranger, la distraction des dettes n’est admise, à défaut de convention internationale en matière de double imposition, que pour ce qui excède la valeur de ces immeubles. 7 Lorsqu’une succession ouverte dans le canton de Genève comprend des biens situés à l’étranger soumis à la législation fiscale étrangère en application d’une convention internationale en matière de double imposition, la distraction des dettes n’est admise que pour ce qui excède la valeur de ces biens, à moins que cette convention ne prévoie d’autres règles en matière de défalcation des dettes.
 
 ### Art. 15 Expertise <a id="art-15"></a>
 
-Principe 1 Si le capital, la valeur ou le prix, énoncé dans une déclaration de succession, paraît inférieur au prix réel ou à la valeur vénale, le directeur de l’administration de l’enregistrement et du timbre peut ordonner une estimation par expert. Le droit de faire procéder à une expertise appartient également à la personne chargée de la liquidation, visée à l’article 29, alinéa 3, lettre i. 2 L’administration de l’enregistrement et du timbre peut demander l’expertise dans le délai d’un an et le liquidateur dans le délai de trente jours à compter du jour du dépôt de la déclaration de succession; l’absence de réponse dans le délai de trente jours, à partir de la réception de la demande d’expertise, équivaut à un refus de l’expertise amiable. Procédure amiable 3 Le directeur de l’administration de l’enregistrement et du timbre peut convenir avec le liquidateur que l’estimation sera faite par un ou des experts désignés d’un commun accord. Expertise judiciaire 4 Dans le cas où le directeur de l’administration de l’enregistrement et du timbre et le liquidateur ne peuvent convenir d’une expertise amiable, le président du Tribunal de première instance nomme un ou trois experts, sur requête adressée par la partie la plus diligente dans les dix jours et en double exemplaire; si les parties y consentent, il n’est désigné qu’un seul expert. 5 Le président du tribunal, après avoir convoqué les parties dans les dix jours, sans frais, par lettre recommandée, et les avoir entendues si elles se présentent, décide souverainement du choix des experts. 6 Le président du tribunal établit la mission d’expertise et la communique aux experts avec l’indication du délai fixé pour le dépôt du rapport; les experts ne procèdent que parties entendues ou dûment appelées. Rapport d’expertise 7 Le rapport est remis par les experts en deux exemplaires à l’administration de l’enregistrement et du timbre; il énonce l’avis motivé des experts et, en cas de diversité d’opinions, celle de chacun d’eux; il est daté et muni de la signature des experts. Communication 8 L’administration de l’enregistrement et du timbre communique sans retard au liquidateur un exemplaire du rapport d’expertise. 9 Le directeur de l’administration de l’enregistrement et du timbre et le liquidateur sont liés par un avis unanime des experts ou par l’avis de la majorité d’entre eux; en l’absence d’avis unanime ou majoritaire, le directeur de l’administration de l’enregistrement et du timbre décide. Dans ce dernier cas, le liquidateur peut utiliser les voies de recours prévues au titre X. Frais et honoraires d’expertise 10 Quand l’expertise a été demandée par l’administration de l’enregistrement et du timbre, les frais et honoraires résultant soit de la procédure amiable, soit de la procédure judiciaire, sont à la charge des ayants droit, si l’expertise donne un résultat supérieur au prix indiqué dans la déclaration de succession; dans les autres cas, l’Etat prend à sa charge les frais et honoraires d’expertise. 11 Quand l’expertise a été demandée par le liquidateur, les frais sont, dans tous les cas, à la charge des ayants droit.
+Principe 1 Si le capital, la valeur ou le prix, énoncé dans une déclaration de succession, paraît inférieur au prix réel ou à la valeur vénale, le directeur de l’administration de l’enregistrement (40) peut ordonner une estimation par expert. Le droit de faire procéder à une expertise appartient également à la personne chargée de la liquidation, visée à l’article 29, alinéa 3, lettre i. 2 L’administration de l’enregistrement(40) peut demander l’expertise dans le délai d’un an et le liquidateur dans le délai de 30 jours à compter du jour du dépôt de la déclaration de succession; l’absence de réponse dans le délai de trente jours, à partir de la réception de la demande d’expertise, équivaut à un refus de l’expertise amiable. Procédure amiable 3 Le directeur de l’administration de l’enregistrement (40) peut convenir avec le liquidateur que l’estimation sera faite par un ou des experts désignés d’un commun accord. Expertise judiciaire 4 Dans le cas où le directeur de l’administration de l’enregistrement (40) et le liquidateur ne peuvent convenir d’une expertise amiable, le président du Tribunal de première instance nomme un ou trois experts, sur requête adressée par la partie la plus diligente dans les 10 jours et en double exemplaire; si les parties y consentent, il n’est désigné qu’un seul expert. 5 Le président du tribunal, après avoir convoqué les parties dans les 10 jours, sans frais, par lettre recommandée, et les avoir entendues si elles se présentent, décide souverainement du choix des experts. 6 Le président du tribunal établit la mission d’expertise et la communique aux experts avec l’indication du délai fixé pour le dépôt du rapport; les experts ne procèdent que parties entendues ou dûment appelées. Rapport d’expertise 7 Le rapport est remis par les experts en deux exemplaires à l’administration de l’enregistrement (40); il énonce l’avis motivé des experts et, en cas de diversité d’opinions, celle de chacun d’eux; il est daté et muni de la signature des experts. Communication 8 L’administration de l’enregistrement(40) communique sans retard au liquidateur un exemplaire du rapport d’expertise. 9 Le directeur de l’administration de l’enregistrement (40) et le liquidateur sont liés par un avis unanime des experts ou par l’avis de la majorité d’entre eux; en l’absence d’avis unanime ou majoritaire, le directeur de l’administration de l’enregistrement(40) décide. Dans ce dernier cas, le liquidateur peut utiliser les voies de recours prévues au titre X. Frais et honoraires d’expertise 10 Quand l’expertise a été demandée par l’administration de l’enregistrement (40), les frais et honoraires résultant soit de la procédure amiable, soit de la procédure judiciaire, sont à la charge des ayants droit, si l’expertise donne un résultat supérieur au prix indiqué dans la déclaration de succession; dans les autres cas, l’Etat prend à sa charge les frais et honoraires d’expertise. 11 Quand l’expertise a été demandée par le liquidateur, les frais sont, dans tous les cas, à la charge des ayants droit.
 
 ## Titre IV Calcul des droits
 
@@ -162,16 +162,16 @@ Les droits de succession sont calculés :
 
 1 La présente disposition est applicable pour les personnes appartenant à la première catégorie qui ne bénéficient pas de l'exemption des droits prévue à l'article 6A, alinéa 1. (27) 2 Le tarif des droits de succession pour les enfants, pour les père et mère, et entre époux est fixé à : (27)
 
-| 2% | de | 5 001 à 10 000 F |
+| 2% | de | 5 001 à 10 000 fr. |
 |---|---|---|
-| 3% | de | 10 001 à 50 000 F |
-| 3,5% | de | 50 001 à 100 000 F |
-| 4% | de | 100 001 à 200 000 F |
-| 4,5% | de | 200 001 à 300 000 F |
-| 5% | de | 300 001 à 500 000 F |
-| 6% | au-dessus de | 500 000 F |
+| 3% | de | 10 001 à 50 000 fr. |
+| 3,5% | de | 50 001 à 100 000 fr. |
+| 4% | de | 100 001 à 200 000 fr. |
+| 4,5% | de | 200 001 à 300 000 fr. |
+| 5% | de | 300 001 à 500 000 fr. |
+| 6% | au-dessus de | 500 000 fr. |
 
-3 Les donations, les libéralités résultant de legs, d’assurances, de rentes et d’institutions d’héritiers, en faveur de bénéficiaires de la présente catégorie, qui n’ont pas la qualité d’héritiers légaux, sont, dans tous les cas, taxées au taux de 2% sur la tranche de 2 501 à 5 000 F.(27) 4 Les droits prévus aux alinéas 2 et 3 ci-dessus sont applicables aux petits-enfants et aux grands-parents avec une majoration de 20%. (27) 5 Pour les autres descendants et ascendants, les droits prévus à l’alinéa 2 sont majorés de 30%. (27) 6 Pour les conjoints des descendants du défunt jusqu’aux petits-enfants inclus, pour les conjoints de ses ascendants jusqu’aux grands-parents inclus, pour ses beaux-fils et belles-filles ainsi que pour le père et la mère du conjoint, le droit est doublé.(27) 7 L’enfant adopté au sens du code civil suisse a le statut d’un enfant de l’adoptant, même si l’adoption n’est prononcée qu’après le décès de celui‑ci. (27) 8 L’enfant d’un des époux que l’autre a adopté, ou l’enfant qu’ils ont adopté tous les deux est réputé issu de leur mariage. (27) 9 L’enfant mineur placé en vue d’une future adoption peut bénéficier, sur demande, du même statut que l’enfant adopté; il doit établir par une attestation du Tribunal de protection de l’adulte et de l’enfant que le placement était effectivement fait en vue d’adoption future au sens du code civil suisse et conformément à la procédure prévue par les dispositions d’application.(39)
+3 Les donations, les libéralités résultant de legs, d’assurances, de rentes et d’institutions d’héritiers, en faveur de bénéficiaires de la présente catégorie, qui n’ont pas la qualité d’héritiers légaux, sont, dans tous les cas, taxées au taux de 2% sur la tranche de 2 501 à 5 000 francs.(27) 4 Les droits prévus aux alinéas 2 et 3 ci-dessus sont applicables aux petits-enfants et aux grands-parents avec une majoration de 20%. (27) 5 Pour les autres descendants et ascendants, les droits prévus à l’alinéa 2 sont majorés de 30%. (27) 6 Pour les conjoints des descendants du défunt jusqu’aux petits-enfants inclus, pour les conjoints de ses ascendants jusqu’aux grands-parents inclus, pour ses beaux-fils et belles-filles ainsi que pour le père et la mère du conjoint, le droit est doublé.(27) 7 L’enfant adopté au sens du code civil suisse a le statut d’un enfant de l’adoptant, même si l’adoption n’est prononcée qu’après le décès de celui‑ci. (27) 8 L’enfant d’un des époux que l’autre a adopté, ou l’enfant qu’ils ont adopté tous les deux est réputé issu de leur mariage. (27) 9 L’enfant mineur placé en vue d’une future adoption peut bénéficier, sur demande, du même statut que l’enfant adopté; il doit établir par une attestation du Tribunal de protection de l’adulte et de l’enfant que le placement était effectivement fait en vue d’adoption future au sens du code civil suisse et conformément à la procédure prévue par les dispositions d’application.(39)
 
 ### Art. 18(27) <a id="art-18"></a>
 
@@ -179,12 +179,12 @@ Les droits de succession sont calculés :
 
 1 Le tarif des droits de succession entre frères et soeurs est fixé à :
 
-| 6% | de | 501 à 2 000 F |
+| 6% | de | 501 à 2 000 fr. |
 |---|---|---|
-| 7,5% | de | 2 001 à 5 000 F |
-| 8,5% | de | 5 001 à 100 000 F |
-| 10% | de | 100 001 à 200 000 F |
-| 11% | au-dessus de | 200 000 F |
+| 7,5% | de | 2 001 à 5 000 fr. |
+| 8,5% | de | 5 001 à 100 000 fr. |
+| 10% | de | 100 001 à 200 000 fr. |
+| 11% | au-dessus de | 200 000 fr. |
 
 2 Pour les conjoints des frères et soeurs du défunt et pour les frères et soeurs du conjoint du défunt, les droits sont doublés.
 
@@ -192,22 +192,22 @@ Les droits de succession sont calculés :
 
 Le tarif des droits de succession entre oncles ou tantes, grands-oncles ou grand-tantes, et neveux ou nièces, petits-neveux ou petites-nièces est fixé à :
 
-| 8% | de | 501 à 2 000 F |
+| 8% | de | 501 à 2 000 fr. |
 |---|---|---|
-| 9,5% | de | 2 001 à 5 000 F |
-| 10,5% | de | 5 001 à 100 000 F |
-| 12% | de | 100 001 à 200 000 F |
-| 13% | au-dessus de | 200 000 F |
+| 9,5% | de | 2 001 à 5 000 fr. |
+| 10,5% | de | 5 001 à 100 000 fr. |
+| 12% | de | 100 001 à 200 000 fr. |
+| 13% | au-dessus de | 200 000 fr. |
 
 ### Art. 21 5e catégorie : autres cas <a id="art-21"></a>
 
 Pour tous les cas non prévus aux articles 17 à 20, le tarif est fixé à :
 
-| 20% | de | 501 à 2 000 F |
+| 20% | de | 501 à 2 000 fr. |
 |---|---|---|
-| 22% | de | 2 001 à 5 000 F |
-| 24% | de | 5 001 à 100 000 F |
-| 26% | au-dessus de | 100 000 F |
+| 22% | de | 2 001 à 5 000 fr. |
+| 24% | de | 5 001 à 100 000 fr. |
+| 26% | au-dessus de | 100 000 fr. |
 
 ### Art. 22(27) Exemption des centimes additionnels <a id="art-22"></a>
 
@@ -219,7 +219,7 @@ Il n'est perçu aucun centime additionnel sur les droits de succession de la pre
 
 ### Art. 24 Donations antérieures au décès <a id="art-24"></a>
 
-Lorsqu’un donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le legs. Toutefois, pour le calcul des droits sur la part héréditaire ou le legs, il n’est pas tenu compte des donations dont l’enregistrement remonte à plus de dix ans avant le décès.
+Lorsqu’un donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le legs. Toutefois, pour le calcul des droits sur la part héréditaire ou le legs, il n’est pas tenu compte des donations dont l’enregistrement remonte à plus de 10 ans avant le décès.
 
 ### Art. 25 Rentes conclues dans les 90 jours avant le décès <a id="art-25"></a>
 
@@ -227,7 +227,7 @@ Lorsqu’un donataire devient plus tard héritier ou légataire du donateur, il 
 
 ### Art. 26(4) Répudiation et renonciation <a id="art-26"></a>
 
-En cas de répudiation d’une succession, de renonciation à celle-ci, à un legs ou à une donation, le droit de mutation par décès exigible sur les biens qui, par l’effet de la répudiation ou de la renonciation, adviennent aux héritiers, donataires ou légataires acceptants, ne peut pas être inférieur à celui qui aurait été dû par l’auteur de la répudiation ou de la renonciation s’il avait accepté, lorsque l’administration de l’enregistrement et du timbre apporte la preuve que la répudiation ou la renonciation a eu pour but de frustrer l’Etat des droits qui lui sont dus. Sont réservées les dispositions de l’article 12, alinéa 3.
+En cas de répudiation d’une succession, de renonciation à celle-ci, à un legs ou à une donation, le droit de mutation par décès exigible sur les biens qui, par l’effet de la répudiation ou de la renonciation, adviennent aux héritiers, donataires ou légataires acceptants, ne peut pas être inférieur à celui qui aurait été dû par l’auteur de la répudiation ou de la renonciation s’il avait accepté, lorsque l’administration de l’enregistrement(40) apporte la preuve que la répudiation ou la renonciation a eu pour but de frustrer l’Etat des droits qui lui sont dus. Sont réservées les dispositions de l’article 12, alinéa 3.
 
 ### Art. 27 Usufruit <a id="art-27"></a>
 
@@ -243,7 +243,7 @@ Lorsque la transmission a pour objet des biens grevés d’usufruit, a) l’usuf
 
 ### Art. 29 Principe <a id="art-29"></a>
 
-1 La déclaration de succession est l’énonciation des biens délaissés par le défunt. Forme 2 Cette déclaration est rédigée sur une formule délivrée par l’administration de l’enregistrement et du timbre. Contenu 3 Elle contient :
+1 La déclaration de succession est l’énonciation des biens délaissés par le défunt. Forme 2 Cette déclaration est rédigée sur une formule délivrée par l’administration de l’enregistrement (40). Contenu 3 Elle contient :
 
 - a) l’intitulé, soit les noms, prénoms du défunt (la femme figure également sous son nom de naissance), sa filiation, son âge, sa profession, sa nationalité, son domicile, le lieu et la date de son décès, ainsi que l’état civil complet du conjoint survivant ou prédécédé;
 - b) le détail des biens composant l’avoir brut du défunt; l’avoir des deux époux doit être déclaré intégralement, sauf en cas de séparation de biens;
@@ -257,14 +257,14 @@ Lorsque la transmission a pour objet des biens grevés d’usufruit, a) l’usuf
 
 ### Art. 30 Justifications <a id="art-30"></a>
 
-1 Le directeur de l’administration de l’enregistrement et du timbre est en droit d’exiger la production des pièces justificatives de l’actif, du passif, des reprises matrimoniales, de la dévolution, ainsi que de toute pièce et de tout document utiles au contrôle de la succession. 2 Si ces justifications ne sont pas fournies dans les délais impartis, le directeur de l’administration de l’enregistrement et du timbre peut taxer la succession d’après les indications et renseignements dont il dispose. Le droit de réclamation et le droit de recours demeurent réservés. 3 La production de toute pièce ou de tout document au cours de la procédure d’inventaire, au sens des articles 62 à 67 de la loi de procédure fiscale, du 4 octobre 2001, ne dispense pas les ayants droit ou les liquidateurs des obligations résultant du présent article.(26) 4 En cas de nécessité, le directeur de l’administration de l’enregistrement et du timbre peut également :
+1 Le directeur de l’administration de l’enregistrement (40) est en droit d’exiger la production des pièces justificatives de l’actif, du passif, des reprises matrimoniales, de la dévolution, ainsi que de toute pièce et de tout document utiles au contrôle de la succession. 2 Si ces justifications ne sont pas fournies dans les délais impartis, le directeur de l’administration de l’enregistrement (40) peut taxer la succession d’après les indications et renseignements dont il dispose. Le droit de réclamation et le droit de recours demeurent réservés. 3 La production de toute pièce ou de tout document au cours de la procédure d’inventaire, au sens des articles 62 à 67 de la loi de procédure fiscale, du 4 octobre 2001, ne dispense pas les ayants droit ou les liquidateurs des obligations résultant du présent article.(26) 4 En cas de nécessité, le directeur de l’administration de l’enregistrement (40) peut également :
 
 - a) demander la comparution personnelle de tout intéressé à la succession;
 - b) exiger du ou des signataires de la déclaration qu’ils en confirment l’exactitude, si cette formalité n’a pas été accomplie lors de la procédure d’inventaire, au sens des articles 62 à 67 de la loi de procédure fiscale, du 4 octobre 2001.(26)
 
 ### Art. 31 Déclarant <a id="art-31"></a>
 
-1 Doit déposer la formule de déclaration de succession à l’administration de l’enregistrement et du timbre :
+1 Doit déposer la formule de déclaration de succession à l’administration de l’enregistrement (40) :
 
 - a) tout héritier légal ou institué, tout attributaire de biens, tout héritier grevé ou appelé, tout usufruitier;
 - b) tout héritier présomptif d’une personne déclarée absente;
@@ -276,26 +276,26 @@ Lorsque la transmission a pour objet des biens grevés d’usufruit, a) l’usuf
 
 ### Art. 32 Délais <a id="art-32"></a>
 
-1 Le délai pour la remise des déclarations de succession est de 3 mois, à dater du décès, pour les successions ouvertes dans le canton de Genève et de 6 mois pour les successions ouvertes hors du canton. 2 Pour les déclarations d’absence, le délai est de 3 mois à partir du jour où le jugement déclaratif d’absence est devenu définitif. 3 L’accomplissement de la formalité de remise de la déclaration n’emporte pas renonciation au droit d’accepter la succession sous bénéfice d’inventaire, de demander la liquidation officielle, de répudier la succession, de discuter ou d’attaquer la validité d’un testament ou d’un legs. 4 Dans des cas exceptionnels, le directeur de l’administration de l’enregistrement et du timbre est autorisé à prolonger les délais fixés pour le dépôt de la déclaration de succession.
+1 Le délai pour la remise des déclarations de succession est de 3 mois, à dater du décès, pour les successions ouvertes dans le canton de Genève et de 6 mois pour les successions ouvertes hors du canton. 2 Pour les déclarations d’absence, le délai est de 3 mois à partir du jour où le jugement déclaratif d’absence est devenu définitif. 3 L’accomplissement de la formalité de remise de la déclaration n’emporte pas renonciation au droit d’accepter la succession sous bénéfice d’inventaire, de demander la liquidation officielle, de répudier la succession, de discuter ou d’attaquer la validité d’un testament ou d’un legs. 4 Dans des cas exceptionnels, le directeur de l’administration de l’enregistrement (40) est autorisé à prolonger les délais fixés pour le dépôt de la déclaration de succession.
 
 ## Titre VI Attributions et compétences administratives
 
 ### Art. 33 Serment et secret professionnel <a id="art-33"></a>
 
-1 Le personnel de l’administration de l’enregistrement et du timbre prête le serment de remplir ses fonctions avec ponctualité et impartialité et de garder le secret le plus absolu sur tout ce dont il a connaissance dans l’exercice de ses fonctions. Ce personnel reste tenu au secret fiscal lors même qu’il n’exerce plus ses fonctions.(1) 2 Tout employé ou fonctionnaire qui, sans autorisation, révèle à un tiers un renseignement dont il a eu connaissance dans l’exercice de ses fonctions est passible de la révocation, sans préjudice des peines prévues par le code pénal. Exceptions 3 Par exception, les fonctionnaires de l’administration de l’enregistrement et du timbre communiquent :
+1 Le personnel de l’administration de l’enregistrement (40) prête le serment de remplir ses fonctions avec ponctualité et impartialité et de garder le secret le plus absolu sur tout ce dont il a connaissance dans l’exercice de ses fonctions. Ce personnel reste tenu au secret fiscal lors même qu’il n’exerce plus ses fonctions.(1) 2 Tout employé ou fonctionnaire qui, sans autorisation, révèle à un tiers un renseignement dont il a eu connaissance dans l’exercice de ses fonctions est passible de la révocation, sans préjudice des peines prévues par le code pénal. Exceptions 3 Par exception, les fonctionnaires de l’administration de l’enregistrement(40) communiquent :
 
 - a) aux administrations fiscales fédérales;
-- b) aux divers départements de l’administration cantonale genevoise, tout renseignement utile à leurs services, à condition qu’une disposition légale oblige les fonctionnaires de l’administration de l’enregistrement et du timbre à cette communication. 4 Les requérants doivent produire le texte légal applicable et justifier de leurs qualités et pouvoirs. 5 Le directeur de l’administration de l’enregistrement et du timbre communique tout renseignement ou extrait concernant les successions :
+- b) aux divers départements de l’administration cantonale genevoise, tout renseignement utile à leurs services, à condition qu’une disposition légale oblige les fonctionnaires de l’administration de l’enregistrement (40) à cette communication. 4 Les requérants doivent produire le texte légal applicable et justifier de leurs qualités et pouvoirs. 5 Le directeur de l’administration de l’enregistrement (40) communique tout renseignement ou extrait concernant les successions :
 - a) sur leur demande, aux ayants droit qui justifient de leurs qualités;
 - b) en vertu d’une ordonnance motivée, aux juges du Tribunal de protection de l’adulte et de l’enfant, du Tribunal de première instance et de la Cour de justice du canton de Genève, pour les causes portées devant eux.(39)
 
 ### Art. 34 Obligations de l’état civil <a id="art-34"></a>
 
-1 L’officier de l’état civil est tenu, dès qu’il a connaissance du décès d’une personne habitant le canton de Genève, d’en aviser immédiatement l’administration de l’enregistrement et du timbre ainsi que le juge de paix, même si l’acte de décès n’a pas encore été dressé. 2 Si les circonstances l’exigent, cette communication écrite doit être précédée d’un avis téléphonique. 3 L’officier de l’état civil mentionne dans l’avis de décès l’indication précise du domicile du défunt, ainsi que les noms, prénoms et adresses de ses plus proches parents. 4 S’il est notoire que le défunt était sans fortune, l’avis en fait mention. 5 L’officier de l’état civil ne peut réclamer ni émolument ni remboursement de frais pour cette communication.
+1 L’officier de l’état civil est tenu, dès qu’il a connaissance du décès d’une personne habitant le canton de Genève, d’en aviser immédiatement l’administration de l’enregistrement (40) ainsi que le juge de paix, même si l’acte de décès n’a pas encore été dressé. 2 Si les circonstances l’exigent, cette communication écrite doit être précédée d’un avis téléphonique. 3 L’officier de l’état civil mentionne dans l’avis de décès l’indication précise du domicile du défunt, ainsi que les noms, prénoms et adresses de ses plus proches parents. 4 S’il est notoire que le défunt était sans fortune, l’avis en fait mention. 5 L’officier de l’état civil ne peut réclamer ni émolument ni remboursement de frais pour cette communication.
 
 ### Art. 35 Obligations de la Justice de paix <a id="art-35"></a>
 
-1 Le greffier de la Justice de paix adresse d’office et sans frais à l’administration de l’enregistrement et du timbre :
+1 Le greffier de la Justice de paix adresse d’office et sans frais à l’administration de l’enregistrement (40) :
 
 - a) une copie certifiée conforme aux dispositions de dernière volonté; cette communication a lieu en même temps que celle faite aux ayants droit, conformément à l’article 558, alinéa 1, du code civil, et au plus tard dans les trente jours de l’ouverture des dispositions testamentaires;
 - b) les noms et qualités des héritiers des successions répudiées;
@@ -303,40 +303,38 @@ Lorsque la transmission a pour objet des biens grevés d’usufruit, a) l’usuf
 
 ### Art. 36 Renseignements à fournir par les administrations et par les autorités judiciaires <a id="art-36"></a>
 
-1 Les administrations publiques cantonales et communales, les institutions dépendant de l’Etat, les greffes des tribunaux et, sur demande, les autorités judiciaires, sont tenus de fournir gratuitement à l’administration de l’enregistrement et du timbre tous les renseignements dont ils disposent, utiles au contrôle des successions.(4) 2 Il en est de même des administrations fédérales, dans la mesure où elles sont tenues elles-mêmes de fournir ces renseignements.
+1 Les administrations publiques cantonales et communales, les institutions dépendant de l’Etat, les greffes des tribunaux et, sur demande, les autorités judiciaires, sont tenus de fournir gratuitement à l’administration de l’enregistrement(40) tous les renseignements dont ils disposent, utiles au contrôle des successions.(4) 2 Il en est de même des administrations fédérales, dans la mesure où elles sont tenues elles-mêmes de fournir ces renseignements.
 
 ### Art. 37 Avertissement <a id="art-37"></a>
 
-1 L’administration de l’enregistrement et du timbre adresse un avertissement, soit aux ayants droit ou à leurs mandataires, soit au déclarant du décès à l’état civil, les invitant à lui remettre la déclaration de succession dans les délais prévus à l’article 32. 2 Le fait de n’avoir pas reçu l’avertissement ne dispense pas les personnes visées à l’article 31 de faire la déclaration de succession.
+1 L’administration de l’enregistrement(40) adresse un avertissement, soit aux ayants droit ou à leurs mandataires, soit au déclarant du décès à l’état civil, les invitant à lui remettre la déclaration de succession dans les délais prévus à l’article 32. 2 Le fait de n’avoir pas reçu l’avertissement ne dispense pas les personnes visées à l’article 31 de faire la déclaration de succession.
 
-### Art. 38 Attributions de l’administration de l’enregistrement et du timbre <a id="art-38"></a>
+### Art. 38 Attributions de l’administration de l’enregistrement(40) <a id="art-38"></a>
 
-Toutes les décisions et opérations incombant à l’administration de l’enregistrement et du timbre en vertu de la présente loi sont prises et exécutées sous la signature de son directeur ou de son remplaçant et sous l’autorité du conseiller d’Etat chargé du département des finances et des ressources humaines(40).
+Toutes les décisions et opérations incombant à l’administration de l’enregistrement (40) en vertu de la présente loi sont prises et exécutées sous la signature de son directeur ou de son remplaçant et sous l’autorité du conseiller d’Etat chargé du département des finances et des ressources humaines(41).
 
-### Art. 39 Timbre <a id="art-39"></a>
-
-Les documents produits lors du dépôt de la déclaration de succession sont soumis à la législation sur le timbre, dans la mesure où celle-ci les y assujettit.
+### Art. 39(40) <a id="art-39"></a>
 
 ## Titre VII Contrôle et taxation
 
 ### Art. 40 Détermination des droits <a id="art-40"></a>
 
-Lorsque la déclaration de succession a été remise ou que les délais impartis à cet effet sont expirés, l’administration de l’enregistrement et du timbre procède au contrôle des éléments de la succession et détermine le montant des droits.
+Lorsque la déclaration de succession a été remise ou que les délais impartis à cet effet sont expirés, l’administration de l’enregistrement (40) procède au contrôle des éléments de la succession et détermine le montant des droits.
 
 ### Art. 41 Audition de l’héritier <a id="art-41"></a>
 
 1 Tout héritier et tout mandataire d’un héritier peut :
 
-- a) demander à être entendu par l’administration de l’enregistrement et du timbre;
+- a) demander à être entendu par l’administration de l’enregistrement (40);
 - b) produire toute pièce utile. 2 Il doit être fait droit à sa demande.
 
 ### Art. 42 Taxation d’office <a id="art-42"></a>
 
-1 L’administration de l’enregistrement et du timbre peut taxer d’office la succession si l’ayant droit ou son mandataire, après en avoir reçu la demande par avis recommandé, ne remet pas sa déclaration dans le délai imparti. 2 (32) 3 L’administration de l’enregistrement et du timbre procède à la taxation d’office d’après les renseignements et indications dont elle dispose.
+1 L’administration de l’enregistrement(40) peut taxer d’office la succession si l’ayant droit ou son mandataire, après en avoir reçu la demande par avis recommandé, ne remet pas sa déclaration dans le délai imparti. 2 (32) 3 L’administration de l’enregistrement(40) procède à la taxation d’office d’après les renseignements et indications dont elle dispose.
 
 ### Art. 43 Bordereau <a id="art-43"></a>
 
-1 L’administration de l’enregistrement et du timbre notifie un bordereau au liquidateur de la succession, au déclarant ou à tout autre redevable. 2 Le bordereau mentionne le montant des droits à payer et le délai dans lequel le paiement doit être effectué. 3 Il indique les modalités et les délais de réclamation et de recours.
+1 L’administration de l’enregistrement(40) notifie un bordereau au liquidateur de la succession, au déclarant ou à tout autre redevable. 2 Le bordereau mentionne le montant des droits à payer et le délai dans lequel le paiement doit être effectué. 3 Il indique les modalités et les délais de réclamation et de recours.
 
 ### Art. 44 Mesures de sûreté <a id="art-44"></a>
 
@@ -345,21 +343,21 @@ Lorsque la déclaration de succession a été remise ou que les délais impartis
 - a) la mise sous scellés;
 - b) l’inventaire au décès, au sens des articles 62 à 67 de la loi de procédure fiscale, du 4 octobre 2001; (26)
 - c) la mainmise;
-- d) l’hypothèque légale. 2 Ces mesures sont requises par le directeur de l’administration de l’enregistrement et du timbre et levées par lui dès qu’il ne les juge plus nécessaires.
+- d) l’hypothèque légale. 2 Ces mesures sont requises par le directeur de l’administration de l’enregistrement (40) et levées par lui dès qu’il ne les juge plus nécessaires.
 
 ### Art. 45 Mise sous scellés <a id="art-45"></a>
 
-1 Le directeur de l’administration de l’enregistrement et du timbre peut, s’il y a lieu de craindre la disparition d’éléments de la succession, faire procéder à la mise sous scellés immédiate des biens à inventorier. 2 Les scellés sont apposés conformément aux dispositions des articles 94 à 104 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(39)
+1 Le directeur de l’administration de l’enregistrement (40) peut, s’il y a lieu de craindre la disparition d’éléments de la succession, faire procéder à la mise sous scellés immédiate des biens à inventorier. 2 Les scellés sont apposés conformément aux dispositions des articles 94 à 104 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.(39)
 
 ### Art. 46(26) <a id="art-46"></a>
 
 ### Art. 47 Mainmise <a id="art-47"></a>
 
-1 Indépendamment des mesures conservatoires prévues aux articles 45 et 46, le directeur de l’administration de l’enregistrement et du timbre peut, dans toute succession dont les héritiers sont domiciliés soit dans le canton de Genève, soit hors du canton, bloquer par écrit en mains de toutes personnes, de tous établissements et de toutes administrations publiques, les fonds, valeurs et tous autres biens meubles appartenant ou ayant appartenu au défunt ou à son conjoint :
+1 Indépendamment des mesures conservatoires prévues aux articles 45 et 46, le directeur de l’administration de l’enregistrement (40) peut, dans toute succession dont les héritiers sont domiciliés soit dans le canton de Genève, soit hors du canton, bloquer par écrit en mains de toutes personnes, de tous établissements et de toutes administrations publiques, les fonds, valeurs et tous autres biens meubles appartenant ou ayant appartenu au défunt ou à son conjoint :
 
 - a) lorsqu’il y a lieu de craindre le non-paiement des droits;
 - b) en cas de silence de l’ayant droit ou de son mandataire;
-- c) en cas de refus de l’ayant droit ou de son mandataire de fournir les justifications requises. 2 Les dispositions du présent article sont également applicables aux assurances et rentes passibles de droits en vertu de la présente loi. 3 Tout paiement fait au mépris de cette défense n’est pas opposable à l’administration de l’enregistrement et du timbre et rend ceux qui l’ont fait solidairement responsables des droits, intérêts, amendes, frais et émoluments dont le recouvrement s’opère comme à l’égard de tout débiteur de droits de succession.(4)
+- c) en cas de refus de l’ayant droit ou de son mandataire de fournir les justifications requises. 2 Les dispositions du présent article sont également applicables aux assurances et rentes passibles de droits en vertu de la présente loi. 3 Tout paiement fait au mépris de cette défense n’est pas opposable à l’administration de l’enregistrement (40) et rend ceux qui l’ont fait solidairement responsables des droits, intérêts, amendes, frais et émoluments dont le recouvrement s’opère comme à l’égard de tout débiteur de droits de succession.(4)
 
 ### Art. 48(37) Hypothèque légale <a id="art-48"></a>
 
@@ -384,11 +382,11 @@ Celui qui, tenu par la présente loi de déposer une déclaration de succession,
 
 ### Art. 51 Dispositions diverses <a id="art-51"></a>
 
-1 Les pénalités prévues en cas d’inobservation des délais et en cas de fraude peuvent être cumulées. 2 Le directeur de l’administration de l’enregistrement et du timbre fixe la quotité de ces amendes. 3 Le recouvrement des amendes a lieu de la même manière que celui des droits de succession.
+1 Les pénalités prévues en cas d’inobservation des délais et en cas de fraude peuvent être cumulées. 2 Le directeur de l’administration de l’enregistrement (40) fixe la quotité de ces amendes. 3 Le recouvrement des amendes a lieu de la même manière que celui des droits de succession.
 
 ### Art. 52 Poursuite pénale <a id="art-52"></a>
 
-1 Celui qui, au sens des dispositions de l'article 50, frustre l'Etat des droits de succession peut en outre être puni de l'amende. (28) 2 (28) 3 (28) 4 (28) 5 La complicité est punissable.(28) 6 Ces dispositions s’appliquent également aux représentants mentionnés à l’article 53, alinéa 2. 7 (28) 8 Le département des finances et des ressources humaines(40) dénonce les faits au Ministère public, qui décide de la poursuite pénale. (34) 9 Lorsque la décision relative aux faits reprochés à l'ayant droit peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais légaux de recours sont expirés.(32) 10 La prescription de l’action pénale ne court pas pendant la procédure de recours.
+1 Celui qui, au sens des dispositions de l'article 50, frustre l'Etat des droits de succession peut en outre être puni de l'amende. (28) 2 (28) 3 (28) 4 (28) 5 La complicité est punissable.(28) 6 Ces dispositions s’appliquent également aux représentants mentionnés à l’article 53, alinéa 2. 7 (28) 8 Le département des finances et des ressources humaines(41) dénonce les faits au Ministère public, qui décide de la poursuite pénale. (34) 9 Lorsque la décision relative aux faits reprochés à l'ayant droit peut être l'objet d'un recours cantonal, la poursuite pénale ne peut avoir lieu que lorsque les instances de recours ont été épuisées ou lorsque les délais légaux de recours sont expirés.(32) 10 La prescription de l’action pénale ne court pas pendant la procédure de recours.
 
 ## Titre IX Paiement et recouvrement
 
@@ -414,11 +412,11 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 ### Art. 58 Liquidation officielle d’une succession <a id="art-58"></a>
 
-1 Dans le cas de liquidation officielle d’une succession (art. 593, 594, 595 et 596 du code civil), le liquidateur et les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs des droits, à concurrence toutefois du montant dont ils entrent en possession. L’actif successoral est déterminé par application des dispositions de la présente loi, sans déduction des droits et des frais de liquidation dont les ayants droit peuvent être tenus à quelque titre que ce soit. 2 Dès la clôture de la liquidation officielle, le juge de paix est tenu de communiquer sans retard à l’administration de l’enregistrement et du timbre le montant mis à la disposition des ayants droit.
+1 Dans le cas de liquidation officielle d’une succession (art. 593, 594, 595 et 596 du code civil), le liquidateur et les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs des droits, à concurrence toutefois du montant dont ils entrent en possession. L’actif successoral est déterminé par application des dispositions de la présente loi, sans déduction des droits et des frais de liquidation dont les ayants droit peuvent être tenus à quelque titre que ce soit. 2 Dès la clôture de la liquidation officielle, le juge de paix est tenu de communiquer sans retard à l’administration de l’enregistrement (40) le montant mis à la disposition des ayants droit.
 
 ### Art. 59 Liquidation d’une succession par l’office des faillites <a id="art-59"></a>
 
-1 Dans le cas de liquidation d’une succession par l’office des faillites (art. 597 du code civil), les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs des droits, mais seulement à concurrence du solde actif de la liquidation, qui seul est taxable (art. 573, al. 2, du code civil). 2 Dès la clôture de la liquidation, le préposé à l’office des faillites est tenu de communiquer sans retard à l’administration de l’enregistrement et du timbre le montant du solde actif mis à la disposition des ayants droit.
+1 Dans le cas de liquidation d’une succession par l’office des faillites (art. 597 du code civil), les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs des droits, mais seulement à concurrence du solde actif de la liquidation, qui seul est taxable (art. 573, al. 2, du code civil). 2 Dès la clôture de la liquidation, le préposé à l’office des faillites est tenu de communiquer sans retard à l’administration de l’enregistrement (40) le montant du solde actif mis à la disposition des ayants droit.
 
 ### Art. 60 Délais <a id="art-60"></a>
 
@@ -426,11 +424,11 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 - a) de quatre mois, dès la date du décès, pour les successions ouvertes dans le canton de Genève;
 - b) de sept mois, dès la date du décès, pour les successions ouvertes hors du canton de Genève;
-- c) de quatre mois, à partir du jour où le jugement qui a déclaré l’absence est passé en force de chose jugée. 2 Toutefois, ces délais sont prolongés du temps nécessaire pour que le paiement des droits ne soit pas exigible moins de trente jours après la notification du bordereau. 3 Si, au cours d’une liquidation officielle, des biens sont délivrés aux ayants droit, les droits afférents à ces biens sont immédiatement exigibles. 4 Les délais ci-dessus sont maintenus, quelles que soient les modifications apportées au contenu du bordereau. 5 Dans des cas exceptionnels, le directeur de l’administration de l’enregistrement et du timbre est autorisé à prolonger les délais fixés pour le paiement des droits.
+- c) de quatre mois, à partir du jour où le jugement qui a déclaré l’absence est passé en force de chose jugée. 2 Toutefois, ces délais sont prolongés du temps nécessaire pour que le paiement des droits ne soit pas exigible moins de trente jours après la notification du bordereau. 3 Si, au cours d’une liquidation officielle, des biens sont délivrés aux ayants droit, les droits afférents à ces biens sont immédiatement exigibles. 4 Les délais ci-dessus sont maintenus, quelles que soient les modifications apportées au contenu du bordereau. 5 Dans des cas exceptionnels, le directeur de l’administration de l’enregistrement (40) est autorisé à prolonger les délais fixés pour le paiement des droits.
 
 ### Art. 61 Paiement <a id="art-61"></a>
 
-Lieu 1 Les droits de succession sont payables à la caisse de l’Etat de Genève. 2 (19) 3 Le fait, par l’administration de l’enregistrement et du timbre, de recevoir en paiement tout ou partie des droits contestés n’emporte pas renonciation par l’Etat au droit de recourir aux instances compétentes.
+Lieu 1 Les droits de succession sont payables à la caisse de l’Etat de Genève. 2 (19) 3 Le fait, par l’administration de l’enregistrement(40), de recevoir en paiement tout ou partie des droits contestés n’emporte pas renonciation par l’Etat au droit de recourir aux instances compétentes.
 
 ### Art. 61A(19) Intérêts <a id="art-61a"></a>
 
@@ -438,11 +436,11 @@ Lieu 1 Les droits de succession sont payables à la caisse de l’Etat de Genèv
 
 ### Art. 62(19) Sommation de payer avec surtaxe <a id="art-62"></a>
 
-1 Les débiteurs qui ne se sont pas acquittés de leurs droits (y compris les centimes additionnels), intérêts, amendes, pénalités, frais, débours et émoluments selon décision entrée en force dans le délai de paiement imparti sont astreints à une surtaxe d’un vingtième du montant dû, sans qu’il soit besoin d’un rappel préalable. 2 Le directeur de l’administration de l’enregistrement et du timbre leur adresse une sommation de payer les montants dus, y compris la surtaxe, dans un délai de 10 jours, précisant qu’à défaut de paiement l’administration de l’enregistrement et du timbre procède au recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite. 3 Cette sommation est assimilée à un jugement exécutoire selon ladite loi fédérale.
+1 Les débiteurs qui ne se sont pas acquittés de leurs droits (y compris les centimes additionnels), intérêts, amendes, pénalités, frais, débours et émoluments selon décision entrée en force dans le délai de paiement imparti sont astreints à une surtaxe d’un vingtième du montant dû, sans qu’il soit besoin d’un rappel préalable. 2 Le directeur de l’administration de l’enregistrement (40) leur adresse une sommation de payer les montants dus, y compris la surtaxe, dans un délai de 10 jours, précisant qu’à défaut de paiement l’administration de l’enregistrement(40) procède au recouvrement conformément à la loi fédérale sur la poursuite pour dettes et la faillite. 3 Cette sommation est assimilée à un jugement exécutoire selon ladite loi fédérale.
 
 ### Art. 63 Recouvrement <a id="art-63"></a>
 
-1 Si les droits, amendes, intérêts, pénalités, frais, débours et émoluments ne sont pas payés à l’expiration du délai de sommation, l’administration de l’enregistrement et du timbre procède à leur recouvrement, conformément à la loi fédérale sur la poursuite pour dettes et la faillite. 2 Les poursuites en matière de droits de succession sont faites à la requête du conseiller d’Etat chargé du département des finances et des ressources humaines (40), au nom de l’Etat.
+1 Si les droits, amendes, intérêts, pénalités, frais, débours et émoluments ne sont pas payés à l’expiration du délai de sommation, l’administration de l’enregistrement (40) procède à leur recouvrement, conformément à la loi fédérale sur la poursuite pour dettes et la faillite. 2 Les poursuites en matière de droits de succession sont faites à la requête du conseiller d’Etat chargé du département des finances et des ressources humaines (41), au nom de l’Etat.
 
 ### Art. 64 Obligations et responsabilités des notaires, exécuteurs testamentaires, liquidateurs et administrateurs <a id="art-64"></a>
 
@@ -452,15 +450,15 @@ Lieu 1 Les droits de succession sont payables à la caisse de l’Etat de Genèv
 
 ### Art. 65 Réclamation <a id="art-65"></a>
 
-1 Tout débiteur de droits de succession auquel a été notifié un bordereau de droits de succession peut réclamer contre la taxation de l’administration de l’enregistrement et du timbre. Délai 2 Le délai de réclamation est de trente jours dès la notification du bordereau. Procédure 3 La réclamation motivée est adressée au département des finances et des ressources humaines (40), par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu. Paiement partiel 4 Le montant non contesté des droits doit être versé à la caisse de l’Etat, au plus tard dans le délai fixé par le bordereau. 5 (19) Notification de la décision 6 La décision motivée du département des finances et des ressources humaines (40) est notifiée au débiteur par lettre recommandée. 7 Elle doit rappeler que les modalités et le délai de recours figurent au verso du bordereau antérieurement notifié.
+1 Tout débiteur de droits de succession auquel a été notifié un bordereau de droits de succession peut réclamer contre la taxation de l’administration de l’enregistrement (40). Délai 2 Le délai de réclamation est de trente jours dès la notification du bordereau. Procédure 3 La réclamation motivée est adressée au département des finances et des ressources humaines (41), par écrit, sur papier libre, avec pièces justificatives à l’appui s’il y a lieu. Paiement partiel 4 Le montant non contesté des droits doit être versé à la caisse de l’Etat, au plus tard dans le délai fixé par le bordereau. 5 (19) Notification de la décision 6 La décision motivée du département des finances et des ressources humaines (41) est notifiée au débiteur par lettre recommandée. 7 Elle doit rappeler que les modalités et le délai de recours figurent au verso du bordereau antérieurement notifié.
 
 ### Art. 66 Contestation en matière d’assujettissement <a id="art-66"></a>
 
-1 En cas de contestation en matière d’assujettissement, l’administration de l’enregistrement et du timbre peut, même avant l’expiration du délai prévu pour le dépôt de la déclaration de succession, notifier sa décision aux ayants droit; celle-ci a force exécutoire. 2 Cette notification mentionne qu’elle peut être l’objet d’une réclamation ou d’un recours en application du droit cantonal, fédéral ou international.
+1 En cas de contestation en matière d’assujettissement, l’administration de l’enregistrement (40) peut, même avant l’expiration du délai prévu pour le dépôt de la déclaration de succession, notifier sa décision aux ayants droit; celle-ci a force exécutoire. 2 Cette notification mentionne qu’elle peut être l’objet d’une réclamation ou d’un recours en application du droit cantonal, fédéral ou international.
 
 ### Art. 67(5) Recours ordinaire au Tribunal administratif de première instance (36) <a id="art-67"></a>
 
-1 Le débiteur ou l'ayant droit, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des financeset des ressources humaines (40) auprès du Tribunal administratif de première instance(36), dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001. (32) Paiement partiel 2 Le montant non contesté des droits de succession doit être versé à la caisse de l’Etat, au plus tard dans le délai fixé par le bordereau.
+1 Le débiteur ou l'ayant droit, dont la réclamation n'a pas été intégralement admise, peut recourir contre la décision du département des financeset des ressources humaines (41) auprès du Tribunal administratif de première instance(36), dans sa composition prévue par l’article 44 de la loi de procédure fiscale, du 4 octobre 2001. (32) Paiement partiel 2 Le montant non contesté des droits de succession doit être versé à la caisse de l’Etat, au plus tard dans le délai fixé par le bordereau.
 
 ### Art. 68 Recours à la chambre administrative de la Cour de justice (36) <a id="art-68"></a>
 
@@ -468,15 +466,15 @@ Lieu 1 Les droits de succession sont payables à la caisse de l’Etat de Genèv
 
 ### Art. 69 Remise exceptionnelle <a id="art-69"></a>
 
-1 Dans des cas exceptionnels, une remise partielle des droits de succession peut être accordée par le département des finances et des ressources humaines (40) au débiteur qui se trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.(31) Procédure 2 La demande de remise partielle des droits de succession doit être présentée dans le délai de paiement fixé par le bordereau; toutefois, en cas de réclamation ou de recours, le débiteur peut encore formuler cette demande dans les 30 jours de la date où le bordereau est devenu définitif. 3 Elle est adressée au département des finances et des ressources humaines(40), par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives.(31) 4 Les décisions du département des finances et des ressources humaines (40) ouvrent les mêmes voies de droit que les décisions de taxation. (31)
+1 Dans des cas exceptionnels, une remise partielle des droits de succession peut être accordée par le département des finances et des ressources humaines (41) au débiteur qui se trouve, par suite de circonstances indépendantes de sa volonté, dans une situation telle que le paiement intégral de la somme due aurait pour lui des conséquences particulièrement dures.(31) Procédure 2 La demande de remise partielle des droits de succession doit être présentée dans le délai de paiement fixé par le bordereau; toutefois, en cas de réclamation ou de recours, le débiteur peut encore formuler cette demande dans les 30 jours de la date où le bordereau est devenu définitif. 3 Elle est adressée au département des finances et des ressources humaines(41), par écrit, sur papier libre, avec justification des motifs et, s'il y a lieu, production des pièces justificatives.(31) 4 Les décisions du département des finances et des ressources humaines (41) ouvrent les mêmes voies de droit que les décisions de taxation. (31)
 
 ### Art. 70 Restitution des droits <a id="art-70"></a>
 
 1 Le débiteur ou l’ayant droit peut demander, dans le délai d’une année à compter de la notification du bordereau, restitution de l’indu, avec intérêts au taux fixé selon les dispositions de l’article 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, s’il établit :(31) a) qu’il a payé par suite d’une erreur essentielle, dont il lui était manifestement impossible de se rendre compte au moment du dépôt de la déclaration de succession;
 
 - b) qu’il a payé une somme supérieure au montant qui lui était réclamé;
-- c) qu’une erreur de calcul ou de taux a été commise par l’administration de l’enregistrement et du timbre concernant la taxation de la succession;
-- d) que tout ou partie de la taxation constitue manifestement un déni de justice. Procédure 2 La demande motivée est adressée au département des finances et des ressources humaines (40), sur papier libre, avec pièces justificatives à l’appui s’il y a lieu. 3 La décision du département des finances et des ressources humaines (40) est susceptible des recours prévus aux articles 67 et 68.
+- c) qu’une erreur de calcul ou de taux a été commise par l’administration de l’enregistrement (40) concernant la taxation de la succession;
+- d) que tout ou partie de la taxation constitue manifestement un déni de justice. Procédure 2 La demande motivée est adressée au département des finances et des ressources humaines (41), sur papier libre, avec pièces justificatives à l’appui s’il y a lieu. 3 La décision du département des finances et des ressources humaines (41) est susceptible des recours prévus aux articles 67 et 68.
 
 ## Titre XI Computation des délais et prescription
 
@@ -486,16 +484,16 @@ Lieu 1 Les droits de succession sont payables à la caisse de l’Etat de Genèv
 
 ### Art. 72 Prolongation de délais <a id="art-72"></a>
 
-1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur ou l’ayant droit établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement. 2 (32) 3 Le conseiller d’Etat chargé du département des finances et des ressources humaines (40) statue sur la prolongation du délai en matière de réclamation tardive. 4 Le Tribunal administratif de première instance(38) statue sur la prolongation du délai en matière de recours tardif. (32) 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 67 et 68.
+1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur ou l’ayant droit établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement. 2 (32) 3 Le conseiller d’Etat chargé du département des finances et des ressources humaines (41) statue sur la prolongation du délai en matière de réclamation tardive. 4 Le Tribunal administratif de première instance(38) statue sur la prolongation du délai en matière de recours tardif. (32) 5 Les décisions visées aux alinéas 3 et 4 sont susceptibles des recours prévus aux articles 67 et 68.
 
 ### Art. 73 Prescription en matière fiscale <a id="art-73"></a>
 
 1 Les droits de l’Etat résultant de l’assujettissement aux droits de succession se prescrivent par :
 
 - a) 2 ans et 3 mois à compter du jour du décès, en cas de perception insuffisante à la suite d’une estimation erronée d’un élément de la succession, d’une erreur de calcul ou de taxation ou de fausse indication sur les qualités et degrés de parenté des ayants droit;(14)
-- b) 2 ans à compter du jour de la cessation d’exploitation en cas de reprise conformément à l’article 10A, alinéa 2; (13) (13)
-- c) 5 ans à compter du jour du dépôt de la déclaration de succession à l’administration de l’enregistrement et du timbre, en cas d’omission ou de fausse déclaration des biens;
-- d) 10 ans à compter de la première présentation à l’administration de l’enregistrement et du timbre d’un acte constatant le décès, pour les successions non déclarées. (13) 2 Sans préjudice des dispositions ci-dessus, les droits de succession, intérêts, amendes, frais, débours et émoluments se prescrivent par 5 ans à compter de l’envoi du bordereau. (4) 3 Les articles 129 à 142 du code des obligations sont applicables par analogie. (4)
+- b) 2 ans à compter du jour de la cessation d’exploitation en cas de reprise conformément à l’article 10A, alinéa 2; (13)
+- c) 5 ans à compter du jour du dépôt de la déclaration de succession à l’administration de l’enregistrement (40), en cas d’omission ou de fausse déclaration des biens; (13)
+- d) 10 ans à compter de la première présentation à l’administration de l’enregistrement (40) d’un acte constatant le décès, pour les successions non déclarées. (13) 2 Sans préjudice des dispositions ci-dessus, les droits de succession, intérêts, amendes, frais, débours et émoluments se prescrivent par 5 ans à compter de l’envoi du bordereau. (4) 3 Les articles 129 à 142 du code des obligations sont applicables par analogie. (4)
 
 ## Titre XII Dispositions finales et transitoires
 
@@ -602,4 +600,6 @@ a. ad 6/1e : nouvelle teneur selon statuts approuvés par le Conseil d’Etat 20
 
 39\. n.t. : 6A/1b, 17/9, 31/1d, 33/5b, 45/2, 48/1, 54/2 11.10.2012 01.01.2013
 
-40\. n.t. : rectification selon 7C/1, B 2 05 (38, 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 04.09.2018 04.09.2018
+40\. n.t. : 1/1; 27.04.2018 01.01.2019 n.t. : Remplacement de « administration de l’enregistrement et du timbre » par « administration de l’enregistrement » : 9/3, 10/5, 14/3, 15/1, 15/2, 15/3, 15/4, 15/7, 15/8, 15/9, 15/10, 26, 29/2, 30/1, 30/2, 30/4 phr. 1, 31/1 phr. 1, 32/4, 33/1, 33/3 phr. 1, 33/3 in fine, 33/5 phr. 1, 34/1, 35/1 phr. 1, 36/1, 37/1, 38 (note), 38, 40, 41/1a, 42/1, 42/3, 43/1, 44/2, 45/1, 47/1 phr. 1, 47/3, 51/2, 58/2, 59/2, 60/5, 61/3, 62/2, 63/1, 65/1, 66/1, 70/1c, 73/1c, 73/1d; a. : 39
+
+41\. n.t. : rectification selon 7C/1, B 2 05 (38, 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 04.09.2018 04.09.2018

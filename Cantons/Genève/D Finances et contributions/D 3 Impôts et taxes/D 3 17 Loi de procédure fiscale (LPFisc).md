@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2018-03-24"
+version_date: "2019-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -254,7 +254,7 @@ Les associés, les copropriétaires et les propriétaires communs doivent donner
 - b) les institutions de prévoyance professionnelle et de la prévoyance individuelle liée, sur les prestations en capital fournies à leurs preneurs de prévoyance ou bénéficiaires, au plus tard trente jours avant le paiement;
 - c) les sociétés simples et les sociétés de personnes, sur tous les éléments qui revêtent de l’importance pour la taxation de leurs associés, notamment sur les parts de ces derniers au revenu et à la fortune de la société;
 - d) les employeurs qui accordent des participations de collaborateur à leurs employés, sur toutes les données nécessaires à la taxation. Les dispositions arrêtées par le Conseil fédéral sur la base de l’article 129, alinéa 1, lettre d, de la loi fédérale sur l’impôt fédéral direct, du 14 décembre 1990, s’appliquent par analogie;(28)
-- e) les employeurs, sur leurs prestations aux travailleurs au moyen de copies des certificats de salaire. (33) 2 Un double de l’attestation doit être adressé au contribuable pour les lettres a à d de l’alinéa 1. (33) 3 Les placements collectifs de capitaux qui possèdent des immeubles en propriété directe doivent remettre au département, pour chaque période fiscale, une attestation portant sur tous les éléments déterminants pour l’imposition de ces immeubles.(32)
+- e) (a) 2 Un double de l’attestation doit être adressé au contribuable. (a) 3 Les placements collectifs de capitaux qui possèdent des immeubles en propriété directe doivent remettre au département, pour chaque période fiscale, une attestation portant sur tous les éléments déterminants pour l’imposition de ces immeubles.(32) 4 Toutes les personnes physiques et morales qui occupent des salariés sont tenues de déclarer, lorsque la demande leur en est faite, les noms et adresses des personnes qu’elles emploient, ainsi que le montant des salaires et autres prestations versées à ces personnes.(a)
 
 ### Chapitre IV Contestation de l’assujettissement et taxation
 
@@ -393,7 +393,7 @@ La demande de révision doit être déposée dans les 90 jours qui suivent la d�
 
 #### Art. 62 <a id="art-62"></a>
 
-1 Un inventaire officiel est établi dans les 2 semaines qui suivent le décès du contribuable. Le département peut prolonger ce délai. 2 Aucun inventaire n’est établi lorsque les circonstances permettent de présumer que le défunt, de même que son conjoint et les enfants mineurs sous son autorité parentale, sont sans fortune. 3 Les successions exonérées partiellement ou totalement des droits de succession sont néanmoins soumises à l’inventaire au décès. 4 Le département procède à l’inventaire de la succession ou y fait procéder en demandant à la Justice de paix de commettre un notaire à cette fin. Les héritiers connus sont convoqués au moins 48 heures à l’avance. La convocation précise que les héritiers ont le droit de se faire assister par un mandataire professionnellement qualifié. 5 Les héritiers peuvent proposer au juge de paix la désignation d’un notaire de leur choix. 6 Le département ou le notaire procède conformément aux articles 106 à 109 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, et consigne toutes observations faites par les héritiers ou l'Etat.(27) 7 L’inventaire est dressé sous le contrôle du département. 8 L’inventaire peut être complété et corrigé en tout temps. 9 L’inventaire est signé par les personnes ayant assisté à l’opération, le notaire et le fonctionnaire membre du département. Les héritiers doivent déclarer, avant la signature, que l’inventaire est sincère, exact et complet. La signature de l’inventaire officiel par les héritiers n’emporte pas pour eux acceptation de la succession. 10 L’inventaire dressé par le département est conservé auprès de celui-ci. Une expédition timbrée de l’inventaire dressé par le notaire est remise au département, si celui-ci le demande. 11 Les frais, débours, émoluments et vacations, soit pour les inventaires dressés par le département, soit pour les inventaires dressés par le notaire, sont supportés par la succession. 12 L’inventaire doit être clos dans les 30 jours qui suivent le décès; ce délai peut être prolongé par le département.
+1 Un inventaire officiel est établi dans les 2 semaines qui suivent le décès du contribuable. Le département peut prolonger ce délai. 2 Aucun inventaire n’est établi lorsque les circonstances permettent de présumer que le défunt, de même que son conjoint et les enfants mineurs sous son autorité parentale, sont sans fortune. 3 Les successions exonérées partiellement ou totalement des droits de succession sont néanmoins soumises à l’inventaire au décès. 4 Le département procède à l’inventaire de la succession ou y fait procéder en demandant à la Justice de paix de commettre un notaire à cette fin. Les héritiers connus sont convoqués au moins 48 heures à l’avance. La convocation précise que les héritiers ont le droit de se faire assister par un mandataire professionnellement qualifié. 5 Les héritiers peuvent proposer au juge de paix la désignation d’un notaire de leur choix. 6 Le département ou le notaire procède conformément aux articles 106 à 109 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, et consigne toutes observations faites par les héritiers ou l'Etat.(27) 7 L’inventaire est dressé sous le contrôle du département. 8 L’inventaire peut être complété et corrigé en tout temps. 9 L’inventaire est signé par les personnes ayant assisté à l’opération, le notaire et le fonctionnaire membre du département. Les héritiers doivent déclarer, avant la signature, que l’inventaire est sincère, exact et complet. La signature de l’inventaire officiel par les héritiers n’emporte pas pour eux acceptation de la succession. 10 L’inventaire dressé par le département est conservé auprès de celui-ci. Une expédition de l’inventaire dressé par le notaire est remise au département, si celui-ci le demande. (35) 11 Les frais, débours, émoluments et vacations, soit pour les inventaires dressés par le département, soit pour les inventaires dressés par le notaire, sont supportés par la succession. 12 L’inventaire doit être clos dans les 30 jours qui suivent le décès; ce délai peut être prolongé par le département.
 
 ### Chapitre II Objet de l’inventaire
 
@@ -438,7 +438,7 @@ La demande de révision doit être déposée dans les 90 jours qui suivent la d�
 
 - a) en ne déposant pas une déclaration d’impôt ou les annexes qui doivent l’accompagner;
 - b) en ne fournissant pas les attestations, renseignements ou informations qu’il est tenu de donner;
-- c) en ne s’acquittant pas des obligations qui lui incombent dans une procédure d’inventaire, en sa qualité d’héritier ou de tiers. 2 L’amende est de 1 000 F au plus; elle est de 10 000 F au plus dans les cas graves ou en cas de récidive.
+- c) en ne s’acquittant pas des obligations qui lui incombent dans une procédure d’inventaire, en sa qualité d’héritier ou de tiers. 2 L’amende est de 1 000 francs au plus; elle est de 10 000 francs au plus dans les cas graves ou en cas de récidive.
 
 ### Chapitre II Soustraction d’impôt
 
@@ -456,11 +456,11 @@ La demande de révision doit être déposée dans les 90 jours qui suivent la d�
 
 #### Art. 71 Instigation, complicité, participation <a id="art-71"></a>
 
-1 Celui qui incite à une soustraction d’impôt, y prête son assistance, la commet intentionnellement en qualité de représentant du contribuable ou y participe sera puni d’une amende fixée indépendamment de la peine encourue par le contribuable. 2 L’amende se monte à 10 000 F au plus; dans les cas graves et en cas de récidive, elle est de 50 000 F au plus. En outre, le département peut exiger de lui le paiement solidaire de l’impôt soustrait. 3 Lorsqu’une personne visée à l’alinéa 1 se dénonce spontanément et pour la première fois et que les conditions prévues à l’article 69, alinéa 3, lettres a et b, sont remplies, il est renoncé à la poursuite pénale et la responsabilité solidaire est supprimée.(18)
+1 Celui qui incite à une soustraction d’impôt, y prête son assistance, la commet intentionnellement en qualité de représentant du contribuable ou y participe sera puni d’une amende fixée indépendamment de la peine encourue par le contribuable. 2 L’amende se monte à 10 000 francs au plus; dans les cas graves et en cas de récidive, elle est de 50 000 francs au plus. En outre, le département peut exiger de lui le paiement solidaire de l’impôt soustrait. 3 Lorsqu’une personne visée à l’alinéa 1 se dénonce spontanément et pour la première fois et que les conditions prévues à l’article 69, alinéa 3, lettres a et b, sont remplies, il est renoncé à la poursuite pénale et la responsabilité solidaire est supprimée.(18)
 
 #### Art. 72 Dissimulation ou distraction de biens successoraux dans la procédure d’inventaire <a id="art-72"></a>
 
-1 Celui qui, en sa qualité d’héritier, de représentant des héritiers, d’exécuteur testamentaire ou de tiers dissimule ou distrait des biens successoraux dont il est tenu d’annoncer l’existence dans la procédure d’inventaire, dans le dessein de les soustraire à l’inventaire, celui qui incite à un tel acte, y prête son assistance ou le favorise, sera puni d’une amende. 2 L’amende est de 10 000 F au plus, fixée indépendamment de la peine encourue par le contribuable; dans les cas graves ou en cas de récidive, l’amende est de 50 000 F au plus. 3 La tentative de dissimuler ou de distraire des biens successoraux est également punissable. Une peine plus légère que celle encourue en cas d’infraction consommée peut être prononcée. 4 Lorsqu’une personne visée à l’alinéa 1 se dénonce spontanément et pour la première fois, il est renoncé à la poursuite pénale pour dissimulation ou distraction de biens successoraux dans la procédure d’inventaire et pour les autres infractions commises dans le cadre de cette procédure (dénonciation spontanée non punissable), à condition :
+1 Celui qui, en sa qualité d’héritier, de représentant des héritiers, d’exécuteur testamentaire ou de tiers dissimule ou distrait des biens successoraux dont il est tenu d’annoncer l’existence dans la procédure d’inventaire, dans le dessein de les soustraire à l’inventaire, celui qui incite à un tel acte, y prête son assistance ou le favorise, sera puni d’une amende. 2 L’amende est de 10 000 francs au plus, fixée indépendamment de la peine encourue par le contribuable; dans les cas graves ou en cas de récidive, l’amende est de 50 000 francs au plus. 3 La tentative de dissimuler ou de distraire des biens successoraux est également punissable. Une peine plus légère que celle encourue en cas d’infraction consommée peut être prononcée. 4 Lorsqu’une personne visée à l’alinéa 1 se dénonce spontanément et pour la première fois, il est renoncé à la poursuite pénale pour dissimulation ou distraction de biens successoraux dans la procédure d’inventaire et pour les autres infractions commises dans le cadre de cette procédure (dénonciation spontanée non punissable), à condition :
 
 - a) qu’aucune autorité fiscale n’ait connaissance de l’infraction;
 - b) que la personne concernée collabore sans réserve avec l’administration pour corriger l’inventaire. (18)
@@ -559,78 +559,78 @@ Modification du 23 septembre 2010 Les dispositions de l’article 61A s’appliq
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur
 
-04.10.2001 01.01.2002
+### D 3 17 L de procédure fiscale 04.10.2001 01.01.2002
 
-### L de procédure fiscale
+### Modifications et commentaire :
 
-Modifications :
+### 1. n. : 12/1r; n.t. : 12/1, 12/1c 19.05.2005 01.01.2007
 
-1\. n. : 12/1r; n.t. : 12/1, 12/1c 19.05.2005 01.01.2007
+### 2. n.t. : rectification selon 7C/1, B 2 05 (12) 30.05.2006 30.05.2006
 
-2\. n.t. : rectification selon 7C/1, B 2 05 (12) 30.05.2006 30.05.2006
+### 3. n. : 29A 23.06.2006 29.08.2006
 
-3\. n. : 29A 23.06.2006 29.08.2006
+### 4. n.t. : 79/1, 80, 81 17.11.2006 27.01.2007
 
-4\. n.t. : 79/1, 80, 81 17.11.2006 27.01.2007
+### 5. n.t. : rectification selon 7C/1, B 2 05 (12/1p) 20.02.2007 20.02.2007
 
-5\. n.t. : rectification selon 7C/1, B 2 05 (12/1p) 20.02.2007 20.02.2007
+### 6. n.t. : 12/1 phr. 1, 12/1i 22.03.2007 19.06.2007
 
-6\. n.t. : 12/1 phr. 1, 12/1i 22.03.2007 19.06.2007
+### 7. n.t. : 12/1 phr. 1 15.06.2007 01.01.2008
 
-7\. n.t. : 12/1 phr. 1 15.06.2007 01.01.2008
+### 8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l 25.01.2008 08.04.2008
 
-8\. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l 25.01.2008 08.04.2008
+### 9. n.t. : 12/1 phr. 1 25.04.2008 24.06.2008
 
-9\. n.t. : 12/1 phr. 1 25.04.2008 24.06.2008
+### 10. n.t. : 78; a. : 23 26.06.2008 01.01.2009
 
-10\. n.t. : 78; a. : 23 26.06.2008 01.01.2009
+### 11. n.: 12/1t; n.t. : 12/1 phr. 1 26.06.2008 01.02.2010
 
-11\. n.: 12/1t; n.t. : 12/1 phr. 1 26.06.2008 01.02.2010
+### 12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54; 18.09.2008 01.01.2009 a. : 45, 46, 47, 48, 52/4
 
-12\. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54; 18.09.2008 01.01.2009 a. : 45, 46, 47, 48, 52/4
+### 13. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n) 11.11.2008 11.11.2008
 
-13\. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n) 11.11.2008 11.11.2008
+### 14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1 18.09.2009 24.11.2009
 
-14\. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1 18.09.2009 24.11.2009
+### 15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A; 27.09.2009 01.01.2010 n.t. : 1/a, 10/1b, chap. IV du titre I de la 2e partie
 
-15\. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A; 27.09.2009 01.01.2010 n.t. : 1/a, 10/1b, chap. IV du titre I de la 2 e partie
+### 16. n.t. : 12/1 phr. 1, 12/1a 17.12.2009 01.06.2012
 
-16\. n.t. : 12/1 phr. 1, 12/1a 17.12.2009 01.06.2012
+### 17. n.t. : rectification selon 7C/1, B 2 05 (12/1a) 18.05.2010 18.05.2010
 
-17\. n.t. : rectification selon 7C/1, B 2 05 (12/1a) 18.05.2010 18.05.2010
+### 18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2 >> 76/3) 76/2, 23.09.2010 07.12.2010 79/3, 88; n.t. : 59 (note), 69/3, 73, 75/2, 76/1
 
-18\. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 69/4, 71/3, 72/4, 74 (note), 74A, ( d. : 76/2 >> 76/3) 76/2, 79/3, 88; 23.09.2010 07.12.2010 n.t. : 59 (note), 69/3, 73, 75/2, 76/1
+### 19. n.t. : 12/1c, 44, 80/1 26.09.2010 01.01.2011
 
-19\. n.t. : 12/1c, 44, 80/1 26.09.2010 01.01.2011
+### 20. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi d​application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d​application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 » : 12/1 phr. 1
 
-20\. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 » : 12/1 phr. 1
+### 21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2e partie, 53 (note), 53, 54 (note), 54)
 
-21\. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2 e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V 01.01.2011 01.01.2011
+### 22. n.t. : 12/1 phr. 1, 12/1i 11.02.2011 01.02.2012
 
-de la 2e partie, 53 (note), 53, 54 (note), 54)
+### 23. n.t. : 12/1 phr. 1, 12/1n 11.02.2011 01.11.2012
 
-22\. n.t. : 12/1 phr. 1, 12/1i 11.02.2011 01.02.2012
+### 24. n.t. : 12/1t 18.03.2011 01.01.2012
 
-23\. n.t. : 12/1 phr. 1, 12/1n 11.02.2011 01.11.2012
+### 25. n.t. : 80/2 27.05.2011 27.09.2011
 
-24\. n.t. : 12/1t 18.03.2011 01.01.2012
+### 26. n.t. : rectification selon 7C/1, B 2 05 (12/1 phr. 1) 21.02.2012 21.02.2012
 
-25\. n.t. : 80/2 27.05.2011 27.09.2011
+### 27. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2 11.10.2012 01.01.2013
 
-26\. n.t. : rectification selon 7C/1, B 2 05 (12/1 phr. 1) 21.02.2012 21.02.2012
+### 28. n.: 34/1d 20.09.2013 01.01.2014
 
-27\. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2 11.10.2012 01.01.2013
+### 29. n.t. : Remplacement de « de la loi sur la statistique publique cantonale, du 11 mars 1993 » par 24.01.2014 26.11.2014 « de la loi sur la statistique publique cantonale, du 24 janvier 2014 » : 12/1 phr. 1; n.t. : 12/1g
 
-28\. n.: 34/1d 20.09.2013 01.01.2014
+### 30. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u) 15.02.2014 15.02.2014
 
-29\. n.t. : Remplacement de « de la loi sur la statistique publique cantonale, du 11 mars 1993 » par « de la loi sur la statistique publique cantonale, du 24 janvier 2014 » : 24.01.2014 26.11.2014 12/1 phr. 1; n.t. : 12/1g
+### 31. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r; 05.06.2014 06.09.2014 n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1; n.t. : 12/1s
 
-30\. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u) 15.02.2014 15.02.2014
+### 32. n.t. : 34/3 29.01.2016 30.03.2016
 
-31\. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r; 05.06.2014 06.09.2014 n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1; n.t. : 12/1s
+### 33. n.: 34/1e; n.t. : 34/2; a. : 34/4 04.11.2016 01.01.2017
 
-32\. n.t. : 34/3 29.01.2016 30.03.2016
+### 34. n.t. : Adjonction de « de la loi sur l'administration des communes, du 13 avril 1984 » : 12/1 phr. 25.01.2018 24.03.2018 1; n.t. : 12/1k
 
-33\. n.: 34/1e; n.t. : 34/2; a. : 34/4 04.11.2016 01.01.2017
+### 35. n.t. : 62/10 27.04.2018 01.01.2019
 
-34\. n.t. : Adjonction de « de la loi sur l'administration des communes, du 13 avril 1984 » : 12/1 phr. 1; 25.01.2018 24.03.2018 n.t. : 12/1k
+### a. annulation de la loi 11803 (ad 34/1e, 34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018)

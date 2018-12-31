@@ -4,7 +4,7 @@ nr: "E 6 05"
 title: "Loi sur le notariat"
 short: "LNot"
 link: "https://www.lexfind.ch/fe/de/tol/31674"
-version_date: "2018-09-04"
+version_date: "2019-01-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -36,7 +36,7 @@ Les notaires doivent être domiciliés dans le canton de Genève; ils exercent l
 
 ### Art. 4 Incompatibilités <a id="art-4"></a>
 
-1 Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires, d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire (sauf avec celles de juge de paix suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le département de la sécurité(18) (ci‑après : département).(10) 2 Il est interdit aux notaires :
+1 Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires, d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire (sauf avec celles de juge de paix suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le département de la sécurité(19) (ci‑après : département).(10) 2 Il est interdit aux notaires :
 
 - a) d’exercer soit par eux-mêmes, soit par personnes interposées, aucun commerce ou industrie et aucun emploi salarié (sauf le cas de collaborateurs d’autres notaires), à l’exception de l’enseignement juridique;
 - b) de se livrer à aucune spéculation de bourse, de commerce ou sur immeubles, créances ou droits successifs, de se constituer garants et cautions, à quelque titre que ce soit, des prêts faits par leur intermédiaire ou qu’ils sont chargés de constater par acte public ou privé. 3 Un notaire ne peut être administrateur, associé, gérant ou représentant d’une personne morale à but lucratif, sauf lorsqu’il s’agit d’une entité de droit public ou poursuivant un intérêt public, ou lorsqu’il assume la gestion de son patrimoine privé.
@@ -155,9 +155,7 @@ Chaque notaire doit avoir un répertoire alphabétique constamment tenu à jour 
 
 ## Chapitre IV Dispositions fiscales
 
-### Art. 32 Timbre <a id="art-32"></a>
-
-Les actes notariés doivent être écrits sur papier timbré ou timbrés à l’extraordinaire dans les 3 jours de leur date, exception faite pour les testaments et les pactes successoraux, qui peuvent ne l’être qu’au moment de leur enregistrement, et pour les actes que la loi dispense du timbre.
+### Art. 32(18) <a id="art-32"></a>
 
 ### Art. 33 Présentation à l’enregistrement <a id="art-33"></a>
 
@@ -332,4 +330,5 @@ n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
 | 15. n.t. : 40 | 11.10.2012 | 01.01.2013 |
 | 16. n.t. : rectification selon 7C/1, B 2 05 (30) | 04.03.2013 | 04.03.2013 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 15.05.2014 | 15.05.2014 |
-| 18. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 04.09.2018 | 04.09.2018 |
+| 18. a. : 32 | 27.04.2018 | 01.01.2019 |
+| 19. n.t. : rectification selon 7C/1, B 2 05 (4/1) | 04.09.2018 | 04.09.2018 |

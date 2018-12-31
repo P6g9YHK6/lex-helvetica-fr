@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2018-12-08"
+version_date: "2019-01-01"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -233,7 +233,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - s) l’accord à donner lors d’une autorisation pour un projet de construction en ordre contigu ou sous forme d’habitat groupé en cinquième zone dont la surface de plancher habitable excède 48% de la surface du terrain, en application de l’article 59, alinéa 4, lettre b, de la loi sur les constructions et les installations diverses, du 14 avril 1988;(39)
 - t) la création de fondations d’intérêt public communal, de fondations de droit privé ou de sociétés au capital desquelles la commune veut participer;
 - u) la création et la dissolution de groupements intercommunaux, l’adhésion de la commune et son retrait, ainsi que ses statuts et leur modification; (46)
-- v) les traitements, les indemnités allouées aux conseillers administratifs, maires et adjoints, ainsi que les jetons de présence et indemnités alloués aux conseillers municipaux;
+- v) les traitements, les indemnités alloués aux conseillers administratifs, maires et adjoints, dans le respect des dispositions adoptées par le Conseil d’Etat, ainsi que les jetons de présence et indemnités alloués aux conseillers municipaux;(53)
 - w) le statut du personnel communal et l’échelle des traitements et des salaires;
 - x) les demandes de naturalisation d’étrangers âgés de plus de 25 ans; toutefois le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de préaviser sur ces demandes;(10)
 - y) le préavis à donner sur les plans localisés de chemin pédestre; (46)
@@ -250,7 +250,7 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - d) le projet de règlement spécial élaboré par la commune en vertu de l’article 10, alinéa 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988;
 - e) le projet de plan de site élaboré par la commune en vertu de l’article 39A, alinéas 2 et 3, de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
 - f) les projets de plans directeurs des chemins pour piétons et de randonnée pédestre en vertu des articles 8, alinéa 2, et 9, alinéa 1, de la loi d’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 4 décembre 1998.(13) 2 Le conseil municipal statue, sous forme de résolution, sur le projet de concept de l’aménagement cantonal, le projet de schéma directeur cantonal ainsi que sur les plans directeurs localisés.(30) 3 Il se prononce, sauf en Ville de Genève, en vote consultatif, notamment pour :
-- a) les nominations des chefs de corps de sapeurs-pompiers volontaires;(54)
+- a) les nominations des chefs de corps de sapeurs-pompiers volontaires;(55)
 - b) la nomination des inspecteurs de bétail.(25)
 
 ### Art. 31 Ouverture de crédits extraordinaires <a id="art-31"></a>
@@ -358,6 +358,18 @@ Le Conseil d’Etat révoque, par décision motivée, les conseillers administra
 
 1 Les incompatibilités sont régies par l’article 142 de la constitution de la République et canton de Genève, du 14 octobre 2012. (40) 2 Les conseillers administratifs, maires et adjoints ne doivent être, notamment par l’entreprise dont ils sont propriétaires ou dans laquelle ils exercent une influence sensible, ni fournisseurs de la commune ou chargés de travaux ou de mandats pour le compte de cette dernière et des institutions qui en dépendent.(40) 3 Un employé de l’administration communale ne peut revêtir la charge de conseiller administratif, de maire ou d’adjoint, sauf si le statut du personnel n’en dispose autrement.
 
+### Art. 47A(53) Traitement et indemnités alloués aux magistrats communaux <a id="art-47a"></a>
+
+1 Le Conseil d’Etat fixe par voie réglementaire les bases de calcul du montant minimal impératif du traitement et des indemnités alloués aux magistrats communaux en distinguant :
+
+- a) les maires des communes de moins de 3 000 habitants;
+- b) les adjoints;
+- c) les conseillers administratifs;
+- d) les conseillers administratifs des communes de plus de 50 000 habitants;
+- e) les conseillers administratifs de la Ville de Genève. 2 Il édicte les règles impératives minimales relatives à :
+- a) l’affiliation à un système de prévoyance professionnelle;
+- b) les indemnités journalières consécutives à une incapacité de travail pour cause de maladie, de grossesse ou d’accident.
+
 ## Chapitre II Attributions
 
 ### Art. 48 Compétences du conseil administratif, du maire et des adjoints <a id="art-48"></a>
@@ -392,7 +404,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 
 ### Art. 49 Compétences de police <a id="art-49"></a>
 
-Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité(53).
+Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité(54).
 
 ### Art. 50 Représentation <a id="art-50"></a>
 
@@ -757,11 +769,11 @@ Le budget et les comptes sont régis par les principes suivants :
 
 ### Art. 109(49) Informations des départements <a id="art-109"></a>
 
-Le département des finances et des ressources humaines(53), de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au bouclement des comptes.
+Le département des finances et des ressources humaines(54), de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au bouclement des comptes.
 
-### Art. 110(49) Comptes tenus par le département des finances et des ressources humaines (53) <a id="art-110"></a>
+### Art. 110(49) Comptes tenus par le département des finances et des ressources humaines (54) <a id="art-110"></a>
 
-1 Le département des finances et des ressources humaines(53) tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève. 2 En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
+1 Le département des finances et des ressources humaines(54) tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève. 2 En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
 
 ### Art. 111(49) Transmission au département <a id="art-111"></a>
 
@@ -791,7 +803,7 @@ Le département des finances et des ressources humaines(53), de même que les au
 
 ### Art. 117(49) Informations aux communes <a id="art-117"></a>
 
-1 Le département des finances et des ressources humaines(53) transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux. 2 Le département et le département des finances et des ressources humaines (53) coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
+1 Le département des finances et des ressources humaines(54) transmet au conseil administratif, au maire et à ses adjoints les informations de nature fiscale nécessaires à l’établissement du budget. Le conseil administratif, le maire et ses adjoints peuvent transmettre ces informations aux conseils municipaux. 2 Le département et le département des finances et des ressources humaines (54) coordonnent leurs actions d'information aux communes dans le cadre d'un centre de compétences.
 
 ### Art. 118(49) Evaluation des recettes fiscales <a id="art-118"></a>
 
@@ -989,6 +1001,8 @@ n.t. : titre IV
 
 52\. n. : 30/4, 30/5, 33/3, 110/3 17.03.2017 13.05.2017
 
-53\. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2) 04.09.2018 04.09.2018
+53\. n. : 47A; n.t. : 30/1v 25.01.2018 01.01.2019
 
-54\. n.t. : 30A/3a 12.10.2018 08.12.2018
+54\. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2) 04.09.2018 04.09.2018
+
+55\. n.t. : 30A/3a 12.10.2018 08.12.2018
