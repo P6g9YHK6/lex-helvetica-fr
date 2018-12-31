@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [831.201.7](831.201.7%20Ordonnance%20de%20l%27OFAS%20sur%20les%20projets%20pilotes%20au%20sens%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-invalidit%C3%A9.md) | Ordonnance de l'OFAS du 9 juin 2008 sur les projets pilotes au sens de la loi fédérale sur l'assurance-invalidité |  | 2008-07-01 | 2008-07-01 ([RO 2008 2905](https://fedlex.data.admin.ch/eli/oc/2008/399)) |
 | [831.201.72](831.201.72%20Ordonnance%20de%20l%27OFAS%20sur%20le%20projet%20pilote%20%C2%ABGuichet%20unique%20march%C3%A9%20du%20travail%C2%BB.md) | Ordonnance de l'OFAS du 9 février 2012 sur le projet pilote «Guichet unique marché du travail» |  | 2012-04-01 | 2015-04-01 ([RO 2015 785](https://fedlex.data.admin.ch/eli/oc/2015/144)) |
 | [831.201.73](831.201.73%20Ordonnance%20de%20l%27OFAS%20sur%20le%20projet%20pilote%20%C2%ABOptima%C2%BB.md) | Ordonnance de l'OFAS du 7 août 2018 sur le projet pilote «Optima» |  | 2018-10-01 | 2018-10-01 ([RO 2018 3147](https://fedlex.data.admin.ch/eli/oc/2018/501)) |
+| [831.201.74](831.201.74%20Ordonnance%20de%20l%27OFAS%20sur%20le%20projet%20pilote%20%C2%ABIntervention%20pr%C3%A9coce%20intensive%20aupr%C3%A8s%20des%20enfants%E2%80%A6.md) | Ordonnance de l'OFAS du 17 octobre 2018 sur le projet pilote «Intervention précoce intensive auprès des enfants atteints d'autisme infantile» |  | 2019-01-01 | 2019-01-01 ([RO 2018 3885](https://fedlex.data.admin.ch/eli/oc/2018/615)) |
 | [831.203](831.203%20Ordonnance%20sur%20le%20projet%20pilote%20%C2%ABBudget%20d%27assistance%C2%BB.md) | Ordonnance du 10 juin 2005 sur le projet pilote «Budget d'assistance» |  | 2005-08-01 | 2010-01-01 ([RO 2009 3171](https://fedlex.data.admin.ch/eli/oc/2009/400)) |
 | [831.22](831.22%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20le%20transfert%20de%20capitaux%20du%20Fonds%20de%20compensation%20du%20r%C3%A9gime%20des%20allocations%E2%80%A6.md) | Loi fédérale du 4 octobre 2002 concernant le transfert de capitaux du Fonds de compensation du régime des allocations pour perte de gain en faveur de l'assurance-invalidité |  | 2003-02-01 | 2003-02-01 ([RO 2003 256](https://fedlex.data.admin.ch/eli/oc/2003/44)) |
 | [831.232.21](831.232.21%20Ordonnance%20concernant%20les%20infirmit%C3%A9s%20cong%C3%A9nitales%20%28OIC%29.md) | Ordonnance du 9 décembre 1985 concernant les infirmités congénitales (OIC) | OIC | 1986-01-01 | 2016-03-01 ([RO 2016 605](https://fedlex.data.admin.ch/eli/oc/2016/112)) |
