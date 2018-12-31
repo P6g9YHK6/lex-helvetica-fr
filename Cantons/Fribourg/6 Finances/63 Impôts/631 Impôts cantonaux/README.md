@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [631.1](631.1%20Loi%20sur%20les%20imp%C3%B4ts%20cantonaux%20directs%20%28LICD%29.md) | Loi sur les impôts cantonaux directs | LICD | 2001-01-01 | 2018-01-01 ([FR 2016_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4555/pdf_file)) |
+| [631.1](631.1%20Loi%20sur%20les%20imp%C3%B4ts%20cantonaux%20directs%20%28LICD%29.md) | Loi sur les impôts cantonaux directs | LICD | 2001-01-01 | 2019-01-01 ([FR 2018_099](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5293/pdf_file)) |
 | [631.12](631.12%20Loi%20fixant%20le%20coefficient%20annuel%20des%20imp%C3%B4ts%20cantonaux%20directs%20de%20la%20p%C3%A9riode%20fiscale%202026.md) | Loi fixant le coefficient annuel des impôts cantonaux directs de la période fiscale 2026 |  | 2006-01-01 | 2018-01-01 ([FR 2017_096](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5019/pdf_file)) |
 | [631.13](631.13%20Ordonnance%20concernant%20l%27%C3%A9ch%C3%A9ance%20et%20la%20perception%20des%20cr%C3%A9ances%20fiscales.md) | Ordonnance concernant l'échéance et la perception des créances fiscales |  | 2001-01-01 | 2016-01-01 ([FR 2015_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4239/pdf_file)) |
 | [631.131](631.131%20Ordonnance%20DFIN%20relative%20%C3%A0%20la%20perception%20des%20cr%C3%A9ances%20fiscales.md) | Ordonnance DFIN relative à la perception des créances fiscales |  | 2006-01-01 | 2018-01-01 ([FR 2017_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5071/pdf_file)) |
