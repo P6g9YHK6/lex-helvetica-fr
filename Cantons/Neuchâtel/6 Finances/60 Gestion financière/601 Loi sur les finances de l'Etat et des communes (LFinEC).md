@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2017-01-01"
+version_date: "2019-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -20,7 +20,7 @@ décrète:
 
 ## Titre premier Dispositions générales 
 
-### 1er janvier 2017
+### 1er janvier 2019
 
 ### Objet et but
 
@@ -72,7 +72,7 @@ Le Conseil d’Etat collabore avec les entités concernées et les accompagne po
 
 #### Patrimoine administratif et patrimoine financier
 
-##### Art. 5 <a id="art-5"></a>
+##### Art. 5[^art_5-1] <a id="art-5"></a>
 
 <sup>1</sup> Le patrimoine administratif est constitué par l’ensemble des biens immobiliers et mobiliers affectés aux tâches publiques. Il peut se composer de biens d’investissement, de prêts, de subventions aux investissements, ainsi que de participations permanentes ou de dotations.
 
@@ -80,7 +80,9 @@ Le Conseil d’Etat collabore avec les entités concernées et les accompagne po
 
 <sup>3</sup> Tout bien n'entrant pas dans la définition du patrimoine administratif appartient au patrimoine financier.
 
-<sup>4</sup> Les terrains et leur équipement destinés à être revendus ultérieurement, en particulier dans le cadre de la promotion économique, appartiennent au patrimoine financier.
+<sup>4</sup> Les terrains et leur équipement destinés à être cédés ultérieurement, en particulier dans le cadre de l’appui au développement économique et de la politique du logement, appartiennent au patrimoine financier.
+
+[^art_5-1]: Teneur selon L du 7 novembre 2018 (FO 2018 N° 47) avec effet au 1er janvier 2019
 
 #### Dépenses, recettes, placements
 
@@ -664,17 +666,19 @@ La présentation des comptes repose sur le principe du produit brut, de la compt
 
 <sup>3</sup> Si une diminution durable de la valeur est prévisible sur une position du patrimoine financier, la valeur portée au bilan sera réévaluée.
 
-#### Évaluation et amortissement du patrimoine administratif
+#### Evaluation et amortissement du patrimoine administratif
 
-##### Art. 56 <a id="art-56"></a>
+##### Art. 56[^art_56-1] <a id="art-56"></a>
 
-<sup>1</sup> Les immobilisations dans le patrimoine administratif sont inscrites au bilan au coût d'acquisition ou de production. En l’absence de coûts ou si aucun prix n’a été payé, la valeur vénale est portée au bilan à titre de coût d'acquisition.
+<sup>1</sup> Les immobilisations dans le patrimoine administratif sont inscrites au bilan au coût d'acquisition ou de production. En l’absence de coûts ou si aucun prix n’a été payé, la valeur vénale est portée au bilan à titre de coût d'acquisition. Les participations détenues dans les institutions visées par l'article 2, alinéa 3, et inscrites au patrimoine administratif sont évaluées à la valeur nominale.
 
 <sup>2</sup> Les immobilisations du patrimoine administratif dont la valeur diminue en raison de l'utilisation sont amorties par catégorie de placements en fonction de leur durée d’utilité. Les amortissements sont linéaires et prennent effet dès la mise en exploitation de l’investissement. La tenue d’une comptabilité des immobilisations est obligatoire. Le Conseil d’Etat en règle les modalités.
 
 <sup>3</sup> Les amortissements supplémentaires sont prohibés.
 
 <sup>4</sup> Si une diminution durable de la valeur est prévisible sur un poste du patrimoine administratif, sa valeur nominale sera réévaluée.
+
+[^art_56-1]: Teneur selon L du 6 novembre 2018 (FO 2018 N° 47) avec effet au 1er janvier 2019
 
 ### Chapitre 3 Consolidation 
 
@@ -975,13 +979,17 @@ Le département cantonal ou le dicastère communal en charge des finances a nota
 
 <sup>2</sup> Le découvert d'une commune selon l'alinéa 1 est amorti linéairement à raison d'au moins 20% par année à compter du second exercice budgétaire qui suit le passage aux normes du MCH2, selon l'article 77. En cas de découvert important d'une commune, le Conseil d'Etat peut autoriser de l'amortir à un taux inférieur, mais de 10% au moins.
 
-### Équilibre budgétaire et degré d'autofinancement
+### Equilibre budgétaire et degré d'autofinancement
 
-#### Art. 80 <a id="art-80"></a>
+#### Art. 80[^art_80-1] <a id="art-80"></a>
 
-Pour les exercices budgétaires 2016 à 2019 et en dérogation à l'article 30, alinéas 1, 3 et 4, le budget d'une année ne peut présenter un excédent de charges supérieur à 1% des revenus hors subventions à redistribuer et imputations internes; il ne peut pas non plus présenter un degré d'autofinancement des investissements inférieur à 70%.
+<sup>1</sup> Pour les exercices budgétaires 2016 à 2019 et en dérogation à l'article 30, alinéas 1, 3 et 4, le budget d'une année ne peut présenter un excédent de charges supérieur à 1% des revenus hors subventions à redistribuer et imputations internes; il ne peut pas non plus présenter un degré d'autofinancement des investissements inférieur à 70%.
 
-### Établissement des comptes consolidés
+<sup>2</sup> Pour l’exercice budgétaire 2019 et en dérogation à l’article 31, alinéa 2, les augmentations du découvert résultant des déficits antérieurs liés au non-respect du mécanisme du frein à l’endettement ne sont pas amorties.
+
+[^art_80-1]: Teneur selon L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
+
+### Etablissement des comptes consolidés
 
 #### Art. 81[^art_81-1] <a id="art-81"></a>
 
@@ -1008,7 +1016,12 @@ Le Conseil d'Etat, sur préavis de la commission des finances, peut reporter au 
 Les actes législatifs suivants sont abrogés:
 
 - a) loi sur les finances, du 21 octobre 1980[^art_83-1];
-- b) loi concernant l'affectation des crédits inscrits au budget des investissements, du 8 décembre 2010[^art_83-2];
+
+| b) loi | concernant | l'affectation | crédits | inscrits | au | budget |
+|---|---|---|---|---|---|---|
+
+investissements, du 8 décembre 2010[^art_83-2];
+
 - c) décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes, du 23 mars 1971[^art_83-3].
 
 [^art_83-1]: RLN VII 843

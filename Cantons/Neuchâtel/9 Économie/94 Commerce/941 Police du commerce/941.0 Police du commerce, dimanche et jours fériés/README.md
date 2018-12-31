@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [941.01](941.01%20Loi%20sur%20la%20police%20du%20commerce%20%28LPCom%29.md) | Loi sur la police du commerce | LPCom | 2004-01-01 | 2017-01-01 |
+| [941.01](941.01%20Loi%20sur%20la%20police%20du%20commerce%20%28LPCom%29.md) | Loi sur la police du commerce | LPCom | 2004-01-01 | 2019-01-01 |
 | [941.010](941.010%20R%C3%A8glement%20d%27ex%C3%A9cution%20des%20lois%20sur%20la%20police%20du%20commerce%20et%20sur%20les%20%C3%A9tablissements%20publics%20%28RELPComEP%29.md) | Règlement d'exécution des lois sur la police du commerce et sur les établissements publics | RELPComEP | 2004-01-01 | 2017-01-01 |
 | [941.011](941.011%20Loi%20sur%20les%20heures%20d%27ouverture%20des%20commerces%20%28LHOCom%29.md) | Loi sur les heures d'ouverture des commerces | LHOCom | 2014-04-01 | 2014-04-01 |
 | [941.011.1](941.011.1%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20heures%20d%27ouverture%20des%20commerces%20%28RELHOCom%29.md) | Règlement d'exécution de la loi sur les heures d'ouverture des commerces | RELHOCom | 2014-12-10 | 2017-01-01 |
