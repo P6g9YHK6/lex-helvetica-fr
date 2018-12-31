@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2018-09-04"
+version_date: "2019-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -89,7 +89,7 @@ Il est perçu, chaque année, dans le canton de Genève :
 - a) des immeubles propriété du canton, des communes et de leurs établissements; toutefois, les communes et les fondations de droit public doivent l'impôt sur les immeubles locatifs ou loués qu'elles possèdent;
 - b) des immeubles des personnes morales exonérées selon l'article 9, alinéa 1, lettres f et g, de la loi sur l'imposition des personnes morales, du 23 septembre 1994, qui sont directement affectés à leur but de service public, d'utilité publique ou cultuel.(224)
 
-2 Cet impôt est perçu sur la valeur des immeubles, telle qu'elle résulte des estimations faites conformément à l'article 50 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, sans la diminution fixée à la lettre e de cet article et sans défalcation d'aucune dette.(231) 3 L’impôt est réduit à ½‰ pour les propriétés exclusivement agricoles appartenant à un propriétaire dont la fortune immobilière ne dépasse pas 25 000 F. 4 Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité pour le canton ou peut être considéré d’intérêt général. Débiteur de l’impôt 5 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier au registre foncier à la date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article 656, alinéa 2, du code civil suisse.(225) 6 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (203) 7 Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale, le dernier état locatif annuel connu sera retenu. (203)
+2 Cet impôt est perçu sur la valeur des immeubles, telle qu'elle résulte des estimations faites conformément à l'article 50 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, sans la diminution fixée à la lettre e de cet article et sans défalcation d'aucune dette.(231) 3 L’impôt est réduit à ½‰ pour les propriétés exclusivement agricoles appartenant à un propriétaire dont la fortune immobilière ne dépasse pas 25 000 francs. 4 Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité pour le canton ou peut être considéré d’intérêt général. Débiteur de l’impôt 5 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier au registre foncier à la date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article 656, alinéa 2, du code civil suisse.(225) 6 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (203) 7 Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale, le dernier état locatif annuel connu sera retenu. (203)
 
 ##### Art. 77 Immeubles appartenant à des personnes morales <a id="art-77"></a>
 
@@ -138,7 +138,7 @@ Imposition prorogée 1 L’imposition est prorogée en cas d’aliénation en ra
 
 ###### Art. 82(187) Calcul du bénéfice <a id="art-82"></a>
 
-1 Le bénéfice ou gain imposable est constitué par la différence entre la valeur d’aliénation et la valeur d’acquisition. Valeur d’acquisition 2 La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut de prix, à sa valeur vénale. 3 Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée de possession. 4 Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances et des ressources humaines(248) (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits. 5 Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit considérée comme valeur d'acquisition la valeur fiscale 5 ans avant l'aliénation s'il s'agit d'un immeuble locatif au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la valeur fiscale 10 ans avant l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.(231) Valeur d’aliénation 6 La valeur d’aliénation est égale au prix de vente diminué des impenses que l’aliénateur a supportées à cette occasion. 7 Le prix de vente comprend l’ensemble des prestations de tout genre auxquelles l’acquéreur s’oblige à l’égard de l’aliénateur. Impenses 8 Sont considérés comme impenses les frais liés à l’acquisition ou à l’aliénation de l’immeuble et les dépenses qui en ont augmenté la valeur. Immeuble figurant dans les comptes 9 Lorsque l’immeuble appartient à une personne morale ou à une personne physique astreinte à tenir des livres dans les comptes de laquelle il figure, le bénéfice ou gain imposable correspond à la différence entre la valeur d’aliénation et le montant pour lequel l’immeuble figure dans les comptes. Les alinéas 2 à 5 et 8 de la présente disposition ne s’appliquent pas.(199)
+1 Le bénéfice ou gain imposable est constitué par la différence entre la valeur d’aliénation et la valeur d’acquisition. Valeur d’acquisition 2 La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut de prix, à sa valeur vénale. 3 Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée de possession. 4 Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances et des ressources humaines(249) (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits. 5 Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit considérée comme valeur d'acquisition la valeur fiscale 5 ans avant l'aliénation s'il s'agit d'un immeuble locatif au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la valeur fiscale 10 ans avant l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.(231) Valeur d’aliénation 6 La valeur d’aliénation est égale au prix de vente diminué des impenses que l’aliénateur a supportées à cette occasion. 7 Le prix de vente comprend l’ensemble des prestations de tout genre auxquelles l’acquéreur s’oblige à l’égard de l’aliénateur. Impenses 8 Sont considérés comme impenses les frais liés à l’acquisition ou à l’aliénation de l’immeuble et les dépenses qui en ont augmenté la valeur. Immeuble figurant dans les comptes 9 Lorsque l’immeuble appartient à une personne morale ou à une personne physique astreinte à tenir des livres dans les comptes de laquelle il figure, le bénéfice ou gain imposable correspond à la différence entre la valeur d’aliénation et le montant pour lequel l’immeuble figure dans les comptes. Les alinéas 2 à 5 et 8 de la présente disposition ne s’appliquent pas.(199)
 
 ###### Art. 83(187) Autres gains <a id="art-83"></a>
 
@@ -199,7 +199,7 @@ Il n'est pas perçu de centimes additionnels.
 
 ##### [Art. 88, 89, 90, 91](207)
 
-##### Titre III(b) Droits de succession, d’enregistrement et de timbre
+##### Titre III(248) Droits de succession et d’enregistrement
 
 #### Chapitre I Droits de succession et d’enregistrement
 
@@ -219,7 +219,7 @@ Les droits sont proportionnels ou fixes, suivant la nature des actes.
 
 ###### Art. 94 Mode de calcul <a id="art-94"></a>
 
-La perception du droit proportionnel suit les sommes et valeurs de 10 en 10 F inclusivement et sans fraction, sans que, dans aucun cas, ce droit puisse être inférieur à 1 F.
+La perception du droit proportionnel suit les sommes et valeurs de 10 en 10 francs inclusivement et sans fraction, sans que, dans aucun cas, ce droit puisse être inférieur à 1 franc.
 
 ###### Art. 95 Valeur pour la perception <a id="art-95"></a>
 
@@ -303,58 +303,58 @@ Les droits de mutation sont dus sur tous les biens et sommes donnés de son viva
 
 - a) entre parents en ligne directe au premier degré, entre époux lorsqu’il existe à l’ouverture de la succession des enfants ou descendants provenant de leur mariage :
 
-| à 1,50% de | 501 à | 2 000 F |
+| à 1,50% de | 501 fr. à | 2 000 fr. |
 |---|---|---|
-| à 2,50% de | 2 001 à | 5 000 F |
-| à 3,00% de | 5 001 à | 50 000 F |
-| à 3,50% de | 50 001 à | 100 000 F |
-| à 4,00% de | 100 001 à | 200 000 F |
-| à 4,50% de | 200 001 à | 500 000 F |
-| à 5,00% de | 500 001 à 1 000 000 F |
+| à 2,50% de | 2 001 fr. à | 5 000 fr. |
+| à 3,00% de | 5 001 fr. à | 50 000 fr. |
+| à 3,50% de | 50 001 fr. à | 100 000 fr. |
+| à 4,00% de | 100 001 fr. à | 200 000 fr. |
+| à 4,50% de | 200 001 fr. à | 500 000 fr. |
+| à 5,00% de | 500 001 fr. à 1 000 000 fr. |
 
-à 6,00% de 1 000 001à et au-dessus
+à 6,00% de 1 000 001 fr. et au-dessus
 
 Pour les héritiers en ligne directe descendante et ascendante au deuxième degré, les droits sont majorés de 20%. Pour les héritiers en ligne directe au-delà du deuxième degré, les droits sont majorés de 30%; Epoux sans enfants
 
 - b) entre époux, lorsqu’il n’existe à l’ouverture de la succession aucun enfant ou descendant provenant du mariage :
 
-| à 5,00% de | 501 à | 2 000 F |
+| à 5,00% de | 501 fr. à | 2 000 fr. |
 |---|---|---|
-| à 6,00% de | 2 001 à | 5 000 F |
-| à 8,00% de | 5 001 à 100 000 F |
+| à 6,00% de | 2 001 fr. à | 5 000 fr. |
+| à 8,00% de | 5 001 fr. à 100 000 fr. |
 
-à 9,00% de 100 001 et au-dessus c) entre frères et soeurs :
+à 9,00% de 100 001 fr. et au-dessus c) entre frères et soeurs :
 
-| à 6,00% de | 501 à | 2 000 F |
+| à 6,00% de | 501 fr. à | 2 000 fr. |
 |---|---|---|
-| à 7,50% de | 2 001 à | 5 000 F |
-| à 8,50% de | 5 001 à 100 000 F |
+| à 7,50% de | 2 001 fr. à | 5 000 fr. |
+| à 8,50% de | 5 001 fr. à 100 000 fr. |
 
-à 10,00% de 100 001 et au-dessus
+à 10,00% de 100 001 fr. et au-dessus
 
 Oncles, tantes, grands-oncles, grands-tantes, neveux, nièces, petits-neveux, petites-nièces
 
 - d) entre oncle et tante, grands-oncles ou grands-tantes et neveux ou nièces ou petits-neveux ou petites-nièces :
 
-| à 8,00% de | 501 à | 2 000 F |
+| à 8,00% de | 501 fr. à | 2 000 fr. |
 |---|---|---|
-| à 9,50% de | 2 001 à | 5 000 F |
-| à 10,50% de | 5 001 à 100 000 F |
+| à 9,50% de | 2 001 fr. à | 5 000 fr. |
+| à 10,50% de | 5 001 fr. à 100 000 fr. |
 
-à 12,00% de 100 001 et au-dessus
+à 12,00% de 100 001 fr. et au-dessus
 
 Autres cas
 
 - e) dans tous les autres cas :
 
-| à 18,00% de | 501 à | 2 000 F |
+| à 18,00% de | 501 fr. à | 2 000 fr. |
 |---|---|---|
-| à 20,00% de | 2 001 à | 5 000 F |
-| à 22,00% de | 5 001 à 100 000 F |
+| à 20,00% de | 2 001 fr. à | 5 000 fr. |
+| à 22,00% de | 5 001 fr. à 100 000 fr. |
 
-à 24,00% de 100 001 et au-dessus
+à 24,00% de 100 001 fr. et au-dessus
 
-2 Pour les successibles des première, troisième et quatrième catégories (lettres a, c et d), les alliés sont assimilés aux parents du sang, mais le droit est doublé. 3 Le droit est perçu sur les parts nettes ou legs. 4 Les parts nettes ou legs supérieurs à 2 000 F bénéficient du taux des catégories inférieures pour la part afférente à ces dernières. 5 Ainsi qu’il est dit à l’article 110, les legs et les parts héréditaires d’une valeur n’excédant pas 500 F sont exempts de tous droits. 6 Il n’est perçu, au profit exclusif de l’Etat, aucun centime additionnel sur les droits de succession en ligne directe.
+2 Pour les successibles des première, troisième et quatrième catégories (lettres a, c et d), les alliés sont assimilés aux parents du sang, mais le droit est doublé. 3 Le droit est perçu sur les parts nettes ou legs. 4 Les parts nettes ou legs supérieurs à 2 000 francs bénéficient du taux des catégories inférieures pour la part afférente à ces dernières. 5 Ainsi qu’il est dit à l’article 110, les legs et les parts héréditaires d’une valeur n’excédant pas 500 francs sont exempts de tous droits. 6 Il n’est perçu, au profit exclusif de l’Etat, aucun centime additionnel sur les droits de succession en ligne directe.
 
 ###### Art. 108 Biens grevés d’usufruit <a id="art-108"></a>
 
@@ -368,10 +368,10 @@ Autres cas
 
 Sont exempts de tous droits pour les successions ouvertes dans le canton :
 
-- a) la part héréditaire dévolue en ligne directe à un mineur, lorsque cette portion ne dépasse pas 3 000 F;
-- b) le legs d’une pension alimentaire n’excédant pas 300 F par année;
-- c) les legs et parts héréditaires d’une valeur n’excédant pas 500 F;
-- d) le legs fait par un maître à son domestique, à concurrence de 1 000 F.
+- a) la part héréditaire dévolue en ligne directe à un mineur, lorsque cette portion ne dépasse pas 3 000 francs;
+- b) le legs d’une pension alimentaire n’excédant pas 300 francs par année;
+- c) les legs et parts héréditaires d’une valeur n’excédant pas 500 francs;
+- d) le legs fait par un maître à son domestique, à concurrence de 1 000 francs.
 
 ###### Art. 110A(19) Exonération de certaines successions d’étrangers <a id="art-110a"></a>
 
@@ -399,7 +399,7 @@ Dans toute donation faite en cas de survie du donataire, le droit n’est exigib
 
 ###### Art. 116 Droit fixe <a id="art-116"></a>
 
-Il n’est dû qu’un droit fixe de 5 F pour l’acte qui constate la rentrée de biens immeubles dans le patrimoine de l’ancien propriétaire, ou de ses ayants cause, lorsqu’elle résulte :
+Il n’est dû qu’un droit fixe de 5 francs pour l’acte qui constate la rentrée de biens immeubles dans le patrimoine de l’ancien propriétaire, ou de ses ayants cause, lorsqu’elle résulte :
 
 - a) de la révocation d’une donation occasionnée par survenance d’enfants ou par une condamnation judiciaire;
 - b) du retour légal ou conventionnel effectué au profit du donateur, par le décès du donataire et de ses descendants.
@@ -434,7 +434,7 @@ Les adjudications résultant de folle-enchère ou de surenchère de biens immeub
 
 ###### Art. 124 Immeubles situés hors du canton <a id="art-124"></a>
 
-Il n’est perçu qu’un droit fixe de 5 F sur les actes de vente de biens immeubles situés hors du canton.
+Il n’est perçu qu’un droit fixe de 5 francs sur les actes de vente de biens immeubles situés hors du canton.
 
 ###### Art. 125 Annulation de vente ensuite de réméré <a id="art-125"></a>
 
@@ -454,11 +454,11 @@ Dans le cas de rescision d’une vente pour cause de nullité ou de lésion, les
 
 ###### Art. 129 Ventes <a id="art-129"></a>
 
-1 Les ventes de terrains bâtis destinés à l’agriculture sont soumises à un droit de 1% du prix des parcelles vendues lorsqu’il s’agit de parcelles contiguës à d’autres terrains agricoles appartenant à l’acquéreur et si le prix de chaque parcelle vendue n’excède pas 6 000 F, bâtiments compris. 2 Les ventes de terrains non bâtis destinés à l’agriculture sont soumises à un droit de 1% du prix des parcelles vendues lorsqu’il s’agit de parcelles contiguës à d’autres terrains agricoles appartenant à l’acquéreur et si le prix de chaque parcelle vendue n’excède pas 5 000 F.
+1 Les ventes de terrains bâtis destinés à l’agriculture sont soumises à un droit de 1% du prix des parcelles vendues lorsqu’il s’agit de parcelles contiguës à d’autres terrains agricoles appartenant à l’acquéreur et si le prix de chaque parcelle vendue n’excède pas 6 000 francs, bâtiments compris. 2 Les ventes de terrains non bâtis destinés à l’agriculture sont soumises à un droit de 1% du prix des parcelles vendues lorsqu’il s’agit de parcelles contiguës à d’autres terrains agricoles appartenant à l’acquéreur et si le prix de chaque parcelle vendue n’excède pas 5 000 francs.
 
 ###### Art. 130 Echanges <a id="art-130"></a>
 
-1 Les échanges de terrains bâtis destinés à l’agriculture sont soumis à un droit de 1‰ de la valeur totale des parcelles échangées et à un droit de 1% sur la soulte lorsqu’il s’agit de parcelles contiguës à d’autres terrains agricoles appartenant à l’acquéreur et si la valeur de chaque parcelle échangée n’excède pas 6 000 F, bâtiments compris. 2 Les échanges de terrains non bâtis destinés à l’agriculture sont soumis à un droit de 1‰ de la valeur totale des parcelles échangées et à un droit de 1% sur la soulte lorsqu’il s’agit de parcelles contiguës à d’autres terrains agricoles appartenant à l’acquéreur et si la valeur de chaque parcelle échangée n’excède pas 5 000 F.
+1 Les échanges de terrains bâtis destinés à l’agriculture sont soumis à un droit de 1‰ de la valeur totale des parcelles échangées et à un droit de 1% sur la soulte lorsqu’il s’agit de parcelles contiguës à d’autres terrains agricoles appartenant à l’acquéreur et si la valeur de chaque parcelle échangée n’excède pas 6 000 francs, bâtiments compris. 2 Les échanges de terrains non bâtis destinés à l’agriculture sont soumis à un droit de 1‰ de la valeur totale des parcelles échangées et à un droit de 1% sur la soulte lorsqu’il s’agit de parcelles contiguës à d’autres terrains agricoles appartenant à l’acquéreur et si la valeur de chaque parcelle échangée n’excède pas 5 000 francs.
 
 ###### Art. 131 Rectifications de limites <a id="art-131"></a>
 
@@ -474,7 +474,7 @@ Les terrains séparés par un chemin ou une route sont considérés comme contig
 
 ###### Art. 134 Fraude fiscale <a id="art-134"></a>
 
-1 Quiconque, dans les ventes et échanges de terrains destinés à favoriser la concentration des exploitations agricoles, a dissimulé le prix des parcelles vendues ou la valeur des parcelles échangées, ou qui a divisé une parcelle pour en vendre successivement les différents lots au bénéfice des dispositions précitées, est passible d’une amende égale au double des droits éludés; dans tous les cas, l’amende s’élève au minimum à 20 F. 2 Il doit, en outre, payer le double des droits dont le fisc a été frustré.
+1 Quiconque, dans les ventes et échanges de terrains destinés à favoriser la concentration des exploitations agricoles, a dissimulé le prix des parcelles vendues ou la valeur des parcelles échangées, ou qui a divisé une parcelle pour en vendre successivement les différents lots au bénéfice des dispositions précitées, est passible d’une amende égale au double des droits éludés; dans tous les cas, l’amende s’élève au minimum à 20 francs. 2 Il doit, en outre, payer le double des droits dont le fisc a été frustré.
 
 ###### 2. Ventes de biens meubles
 
@@ -498,21 +498,21 @@ Il n’est perçu aucun droit particulier sur la quittance donnée par le vendeu
 
 ###### Art. 139 Cessions de biens entre époux séparés judiciairement <a id="art-139"></a>
 
-Il n’est perçu qu’un droit fixe de 1 F sur l’acte par lequel un des époux, séparé judiciairement d’avec l’autre, lui cède des biens en paiement, et jusqu’à concurrence de ses droits.
+Il n’est perçu qu’un droit fixe de 1 franc sur l’acte par lequel un des époux, séparé judiciairement d’avec l’autre, lui cède des biens en paiement, et jusqu’à concurrence de ses droits.
 
 ###### Art. 140 Cession de biens par un débiteur à ses créanciers <a id="art-140"></a>
 
-Il n’est dû qu’un droit fixe de 1 F sur l’acte par lequel un débiteur fait cession de tous ses biens à la masse de ses créanciers.
+Il n’est dû qu’un droit fixe de 1 franc sur l’acte par lequel un débiteur fait cession de tous ses biens à la masse de ses créanciers.
 
 ###### § 5 Partages <a id="art-5"></a>
 
 ###### Art. 141 Partage entre cohéritiers et époux communs en biens <a id="art-141"></a>
 
-1 L’acte de partage des biens transmis par décès entre héritiers, en pleine propriété ou en nue-propriété, ainsi qu’entre époux communs en biens, est soumis à un droit de 1‰ de la valeur des biens compris au partage, et au minimum de 10 F. 2 Lorsque l’un des copartageants est désintéressé de ses droits au moyen d’une rente viagère, le droit de constitution de rente est dû sur le capital abandonné en contrepartie de la rente, sans préjudice au droit de donation, si cet abandon constitue une donation indirecte.
+1 L’acte de partage des biens transmis par décès entre héritiers, en pleine propriété ou en nue-propriété, ainsi qu’entre époux communs en biens, est soumis à un droit de 1‰ de la valeur des biens compris au partage, et au minimum de 10 francs. 2 Lorsque l’un des copartageants est désintéressé de ses droits au moyen d’une rente viagère, le droit de constitution de rente est dû sur le capital abandonné en contrepartie de la rente, sans préjudice au droit de donation, si cet abandon constitue une donation indirecte.
 
 ###### Art. 142 Autres cas <a id="art-142"></a>
 
-Dans les actes de partage de biens autres que ceux mentionnés dans l’article 141, le droit de vente est perçu sur les soultes et retours. Il est perçu en outre un droit de 1‰ sur le surplus de la valeur des biens compris au partage, et au minimum un droit de 10 F.
+Dans les actes de partage de biens autres que ceux mentionnés dans l’article 141, le droit de vente est perçu sur les soultes et retours. Il est perçu en outre un droit de 1‰ sur le surplus de la valeur des biens compris au partage, et au minimum un droit de 10 francs.
 
 ###### § 6 Echanges <a id="art-6"></a>
 
@@ -528,7 +528,7 @@ Si l’objet donné en contre-échange d’un immeuble situé dans le canton est
 
 ###### Art. 146 Immeubles hors du canton <a id="art-146"></a>
 
-Il n’est perçu qu’un droit fixe de 5 F si l’échange ne porte que sur des immeubles situés hors du canton.
+Il n’est perçu qu’un droit fixe de 5 francs si l’échange ne porte que sur des immeubles situés hors du canton.
 
 ###### Art. 147 Echange de biens mobiliers <a id="art-147"></a>
 
@@ -550,17 +550,17 @@ Ces droits sont perçus sur le prix cumulé des années du bail ou de la convent
 
 ###### Art. 151 Durée illimitée <a id="art-151"></a>
 
-Si la durée des baux est illimitée, le droit est perçu sur dix annuités.
+Si la durée des baux est illimitée, le droit est perçu sur 10 annuités.
 
 ###### § 8 Obligations <a id="art-8"></a>
 
 ###### Art. 152 En général <a id="art-152"></a>
 
-1 Tout acte emportant obligation de payer une somme, reconnaissance de devoir ou promesse de payer est soumis au droit de ¾4%. Obligations avec affectation hypothécaire 2 Lorsque l’acte renferme la constitution d’une hypothèque ou requiert la création d’une cédule hypothécaire ou d’une lettre de rente, même au nom du propriétaire de l’immeuble, il est soumis au droit de 85 centimes pour 100 F.
+1 Tout acte emportant obligation de payer une somme, reconnaissance de devoir ou promesse de payer est soumis au droit de ¾4%. Obligations avec affectation hypothécaire 2 Lorsque l’acte renferme la constitution d’une hypothèque ou requiert la création d’une cédule hypothécaire ou d’une lettre de rente, même au nom du propriétaire de l’immeuble, il est soumis au droit de 85 centimes pour 100 francs.
 
 ###### Art. 153 Titre nouvel <a id="art-153"></a>
 
-S’il existe un acte enregistré qui constate la même dette et qui ait été soumis à un droit inférieur à celui fixé par l’article 152, il n’est perçu que le complément des droits prévus à l’article précédent. Si l’acte primitif a été enregistré aux droits ci-dessus, il n’est perçu qu’un droit fixe de 1 F.
+S’il existe un acte enregistré qui constate la même dette et qui ait été soumis à un droit inférieur à celui fixé par l’article 152, il n’est perçu que le complément des droits prévus à l’article précédent. Si l’acte primitif a été enregistré aux droits ci-dessus, il n’est perçu qu’un droit fixe de 1 franc.
 
 ###### Art. 154 Droits sur titres hypothécaires <a id="art-154"></a>
 
@@ -568,11 +568,11 @@ Les titres hypothécaires au porteur et les titres hypothécaires nominatifs tra
 
 ###### Art. 155 Reconnaissances par les maris, les parents et les tuteurs <a id="art-155"></a>
 
-Ne sont soumises qu’à un droit fixe de 1 F :
+Ne sont soumises qu’à un droit fixe de 1 franc :
 
 - a) les reconnaissances faites par les maris, en faveur de leurs femmes, des sommes appartenant à celles-ci;
-- b) celles, faites par les parents et les tuteurs, de sommes appartenant à leurs enfants et pupilles, dont ils restent redevables à raison de leur administration; Pensions alimentaires inférieures à 1 200 F
-- c) les constitutions de pensions alimentaires résultant d’obligations naturelles et inférieures à 1 200 F par année.
+- b) celles, faites par les parents et les tuteurs, de sommes appartenant à leurs enfants et pupilles, dont ils restent redevables à raison de leur administration; Pensions alimentaires inférieures à 1 200 francs
+- c) les constitutions de pensions alimentaires résultant d’obligations naturelles et inférieures à 1 200 francs par année.
 
 ###### § 9 Cessions et transports <a id="art-9"></a>
 
@@ -582,7 +582,7 @@ Toute acte de cession, transport ou subrogation de créance est soumis au droit 
 
 ###### Art. 157 Subrogation de plein droit <a id="art-157"></a>
 
-Il n’est perçu qu’un droit fixe de 1 F, lorsque la subrogation a lieu de plein droit et sans stipulation au profit :
+Il n’est perçu qu’un droit fixe de 1 franc, lorsque la subrogation a lieu de plein droit et sans stipulation au profit :
 
 - a) de l’acquéreur d’un immeuble qui emploie le prix de son acquisition au paiement des créanciers auxquels cet immeuble était hypothéqué;
 - b) de celui qui, étant tenu avec d’autres et pour d’autres au paiement de la dette, avait intérêt de l’acquitter;
@@ -596,7 +596,7 @@ Il n’est perçu qu’un droit fixe de 1 F, lorsque la subrogation a lieu de pl
 
 ###### Art. 159 Taux <a id="art-159"></a>
 
-Les constitutions de rentes, soit perpétuelles, soit viagères et de pensions créées à titre onéreux, sont soumises au droit de ¾% du capital aliéné et de 85 centimes pour 100 F lorsque la rente est garantie par une inscription de gage immobilier (art. 195).
+Les constitutions de rentes, soit perpétuelles, soit viagères et de pensions créées à titre onéreux, sont soumises au droit de ¾% du capital aliéné et de 85 centimes pour 100 francs lorsque la rente est garantie par une inscription de gage immobilier (art. 195).
 
 ###### Art. 160 Exemptions <a id="art-160"></a>
 
@@ -610,7 +610,7 @@ Quelle que soit l’énonciation de l’acte constitutif d’une rente perpétue
 
 ###### Art. 162 Droit fixe <a id="art-162"></a>
 
-Tout cautionnement, même garanti par une constitution d’hypothèque, est soumis à un droit fixe de 1 F lorsque l’obligation principale résulte d’un titre enregistré. Dans le cas contraire, le droit afférent au titre constitutif de la dette est perçu en sus du droit de 1 F.
+Tout cautionnement, même garanti par une constitution d’hypothèque, est soumis à un droit fixe de 1 franc lorsque l’obligation principale résulte d’un titre enregistré. Dans le cas contraire, le droit afférent au titre constitutif de la dette est perçu en sus du droit de 1 franc.
 
 ###### § 12 Actes portant ouverture de crédit <a id="art-12-2"></a>
 
@@ -642,13 +642,13 @@ La délégation par laquelle le débiteur est libéré est soumise au droit de �
 
 ###### Art. 169 Délégation sans libération <a id="art-169"></a>
 
-La délégation pure et simple, qui ne décharge pas le débiteur primitif, est soumis au droit de 1‰ sur le capital délégué. Si l’acte contient une reconnaissance de devoir, il est perçu le droit d’obligation et un droit fixe de 1 F pour la délégation.
+La délégation pure et simple, qui ne décharge pas le débiteur primitif, est soumis au droit de 1‰ sur le capital délégué. Si l’acte contient une reconnaissance de devoir, il est perçu le droit d’obligation et un droit fixe de 1 franc pour la délégation.
 
 ###### § 14 Nantissements et constitutions d’hypothèques <a id="art-14"></a>
 
 ###### Art. 170 Principe <a id="art-170"></a>
 
-1 Tout acte de constitution de nantissement est soumis au droit fixe de 1 F. Gage immobilier 2 Les actes en vertu desquels il est constitué un gage immobilier emportant une nouvelle inscription au registre foncier sont soumis au droit de 1‰ de la somme à inscrire. 3 Si la créance en garantie de laquelle ce gage est constitué ne résulte pas d’un titre déjà enregistré, le droit prévu par la présente loi, pour cette créance, est exigible en sus des droits ci-dessus.
+1 Tout acte de constitution de nantissement est soumis au droit fixe de 1 franc. Gage immobilier 2 Les actes en vertu desquels il est constitué un gage immobilier emportant une nouvelle inscription au registre foncier sont soumis au droit de 1‰ de la somme à inscrire. 3 Si la créance en garantie de laquelle ce gage est constitué ne résulte pas d’un titre déjà enregistré, le droit prévu par la présente loi, pour cette créance, est exigible en sus des droits ci-dessus.
 
 ###### Art. 171 Gage mobilier <a id="art-171"></a>
 
@@ -662,29 +662,29 @@ Les quittances, les remboursements et tous les autres actes et écrits portant l
 
 ###### Art. 173 Décharges et récépissés <a id="art-173"></a>
 
-Pour les décharges pures et simples et les récépissés de pièces, il n’est perçu qu’un droit fixe de 1 F.
+Pour les décharges pures et simples et les récépissés de pièces, il n’est perçu qu’un droit fixe de 1 franc.
 
 ###### § 16 Actes et contrats divers <a id="art-16-2"></a>
 
-###### Art. 174 Droit fixe de 10 F <a id="art-174"></a>
+###### Art. 174 Droit fixe de 10 francs <a id="art-174"></a>
 
-1 Sont soumis au droit fixe de 10 F :
+1 Sont soumis au droit fixe de 10 francs :
 
 - a) les testaments;
 - b) les pactes successoraux et pactes de renonciation, sans préjudice aux droits proportionnels de donation ou autres auxquels peuvent donner lieu les stipulations qui y sont contenues;
 - c) les contrats de mariage non soumis à l’inscription au registre des régimes matrimoniaux en Suisse, sans préjudice au droit proportionnel auquel peuvent donner lieu les stipulations qui y sont contenues. La reconnaissance y énoncée, de la part de l’époux, d’avoir reçu la dot n’est soumise à aucun droit;
-- d) les pactes de réméré.(57) Droit fixe de 5 F
+- d) les pactes de réméré.(57) Droit fixe de 5 francs
 
-2 Sont soumis au droit fixe de 5 F :
+2 Sont soumis au droit fixe de 5 francs :
 
 - a) les actes de constitution et de dissolution de sociétés, d’associations et de fondations et ceux par lesquels elles modifient leurs statuts;
 - b) les actes de réquisition de mutation au registre foncier;
 - c) les contrats d’assurance sur la vie non autrement tarifés par la présente loi;
 - d) les codicilles.
 
-###### Art. 175 Droit fixe de 1 F <a id="art-175"></a>
+###### Art. 175 Droit fixe de 1 franc <a id="art-175"></a>
 
-Sont soumis au droit fixe de 1 F :
+Sont soumis au droit fixe de 1 franc :
 
 - a) les contrats de mariage soumis à l’inscription dans un registre des régimes matrimoniaux suisses;
 - b) les inventaires faits par les notaires et le Tribunal de protection de l’adulte et de l’enfant (art. 197, lettre h). Le droit est perçu sur chaque vacation; (241)
@@ -709,27 +709,27 @@ Si le jugement est rendu sur un titre enregistré qui ait été soumis à un dro
 Les jugements non compris dans les dispositions des deux articles précédents ne sont soumis qu’à un droit fixe, savoir :
 
 - a) à un droit de 50 centimes : les jugements rendus par les tribunaux des justices de paix et les conciliations exécutoires intervenues par-devant les juges de paix;
-- b) à un droit de 1 F : 1° les jugements portant rectification d’actes de l’état civil ou suppléant à leur absence; 2° ceux qui ordonnent l’admission d’un créancier au passif d’une faillite; 3° ceux qui prononcent sur la validité d’une saisie de sommes ou d’objets mobiliers, lorsqu’ils ne portent pas condamnation en paiement de sommes excédant 1 200 F; 4° ceux qui ordonnent à un locataire ou fermier d’évacuer les emplacements qu’il occupe, soit qu’ils portent ou non condamnation en paiement de sommes pour loyers et fermages;
-- c) à un droit de 5 F, tous les autres jugements.
+- b) à un droit de 1 franc : 1° les jugements portant rectification d’actes de l’état civil ou suppléant à leur absence; 2° ceux qui ordonnent l’admission d’un créancier au passif d’une faillite; 3° ceux qui prononcent sur la validité d’une saisie de sommes ou d’objets mobiliers, lorsqu’ils ne portent pas condamnation en paiement de sommes excédant 1 200 francs; 4° ceux qui ordonnent à un locataire ou fermier d’évacuer les emplacements qu’il occupe, soit qu’ils portent ou non condamnation en paiement de sommes pour loyers et fermages;
+- c) à un droit de 5 francs, tous les autres jugements.
 
 ###### Art. 179 Jugements sur appel <a id="art-179"></a>
 
 Les jugements sur appel non compris dans les dispositions de l’article 176 sont soumis aux droits suivants, savoir :
 
-- a) à un droit de 5 F : 1° ceux sur requête en matière civile; 2° ceux sur les jugements en dernier ressort des tribunaux civils et des justices de paix dans les cas où la loi en permet l’appel; 3° ceux sur les jugements compris sous la lettre b de l’article 178; 4° ceux sur les jugements de justice de paix pénale;
-- b) à un droit de 15 F, tous les autres jugements.
+- a) à un droit de 5 francs : 1° ceux sur requête en matière civile; 2° ceux sur les jugements en dernier ressort des tribunaux civils et des justices de paix dans les cas où la loi en permet l’appel; 3° ceux sur les jugements compris sous la lettre b de l’article 178; 4° ceux sur les jugements de justice de paix pénale;
+- b) à un droit de 15 francs, tous les autres jugements.
 
 ###### Art. 180 Rescision d’une vente <a id="art-180"></a>
 
-Tout jugement portant rescision d’une vente prononcée pour cause de nullité, lésion ou non-paiement du prix est soumis à un droit fixe de 5 F.
+Tout jugement portant rescision d’une vente prononcée pour cause de nullité, lésion ou non-paiement du prix est soumis à un droit fixe de 5 francs.
 
-###### Art. 181 Pensions alimentaires inférieures à 1 200 F <a id="art-181"></a>
+###### Art. 181 Pensions alimentaires inférieures à 1 200 francs <a id="art-181"></a>
 
-Les jugements constitutifs de pensions alimentaires inférieures à 1 200 F par année et résultant d’obligations naturelles ne sont soumis qu’à un droit fixe de 1 F.
+Les jugements constitutifs de pensions alimentaires inférieures à 1 200 francs par année et résultant d’obligations naturelles ne sont soumis qu’à un droit fixe de 1 franc.
 
 ###### Art. 182 Séparation de biens <a id="art-182"></a>
 
-Tout jugement qui prononce la séparation de biens entre époux, lors même qu’il emporte condamnation de sommes, n’est soumis qu’à un droit fixe de 1 F.
+Tout jugement qui prononce la séparation de biens entre époux, lors même qu’il emporte condamnation de sommes, n’est soumis qu’à un droit fixe de 1 franc.
 
 ###### Art. 183 Cas de restitution de droit <a id="art-183"></a>
 
@@ -737,11 +737,11 @@ Dans le cas où le jugement par défaut ou celui de première instance est réfo
 
 ###### Art. 184 Expédition des jugements <a id="art-184"></a>
 
-Les expéditions des jugements non soumis à l’enregistrement sur minute, en vertu de l’article 204, sont enregistrées, savoir : la première au droit fixé par les articles ci-dessus et chacune des autres au droit fixe de 1 F.
+Les expéditions des jugements non soumis à l’enregistrement sur minute, en vertu de l’article 204, sont enregistrées, savoir : la première au droit fixé par les articles ci-dessus et chacune des autres au droit fixe de 1 franc.
 
 ###### Art. 185 Extraits <a id="art-185"></a>
 
-Les extraits de ces mêmes jugements, que les greffiers sont autorisés à délivrer, sont assujettis au droit fixe de 1 F.
+Les extraits de ces mêmes jugements, que les greffiers sont autorisés à délivrer, sont assujettis au droit fixe de 1 franc.
 
 ###### Art. 186 Résolution de vente <a id="art-186"></a>
 
@@ -753,7 +753,7 @@ Lorsque le droit proportionnel a été acquitté sur un jugement rendu par défa
 
 ###### Art. 188 Droit fixe <a id="art-188"></a>
 
-Lorsque l’expédition d’un jugement sur défaut rendu en première instance ou en appel a été soumis à un droit fixe d’enregistrement, le jugement contradictoire qui intervient dans l’espèce, par voie d’opposition, est enregistré au droit de 1 F.
+Lorsque l’expédition d’un jugement sur défaut rendu en première instance ou en appel a été soumis à un droit fixe d’enregistrement, le jugement contradictoire qui intervient dans l’espèce, par voie d’opposition, est enregistré au droit de 1 franc.
 
 ###### § 18 Actes judiciaires <a id="art-18"></a>
 
@@ -765,7 +765,7 @@ Sont soumises à un droit fixe de 50 centimes, les ordonnances rendues sur requ�
 
 ###### Art. 191 Actes d’huissiers <a id="art-191"></a>
 
-Sont soumis au même droit les exploits, assignations et procès-verbaux faits par les huissiers, y compris les permis et les visas des présidents portés sur les originaux, sauf l’acte d’appel d’un jugement de première instance ou d’une sentence arbitrale, lequel est soumis à un droit fixe de 5 F.
+Sont soumis au même droit les exploits, assignations et procès-verbaux faits par les huissiers, y compris les permis et les visas des présidents portés sur les originaux, sauf l’acte d’appel d’un jugement de première instance ou d’une sentence arbitrale, lequel est soumis à un droit fixe de 5 francs.
 
 ###### Art. 192 Signification par la justice de paix <a id="art-192"></a>
 
@@ -773,19 +773,19 @@ Il n’est perçu qu’un droit fixe de 25 centimes sur les significations des j
 
 ###### Art. 193 Emancipation <a id="art-193"></a>
 
-L’acte d’émancipation est soumis à un droit fixe de 5 F.
+L’acte d’émancipation est soumis à un droit fixe de 5 francs.
 
 ###### Art. 194 Successions <a id="art-194"></a>
 
 Les actes de renonciation à succession, legs, communauté et ceux d’acceptation sous bénéfice d’inventaire sont, dans tous les cas, soumis à un droit fixe de 50 centimes.
 
-###### Art. 195 Sommes inférieures à 1 200 F <a id="art-195"></a>
+###### Art. 195 Sommes inférieures à 1 200 francs <a id="art-195"></a>
 
-Les actes civils ou judiciaires portant obligation, subrogation ou condamnation pour des sommes inférieures à 1 200 F sont enregistrés au droit fixe de 1 F.
+Les actes civils ou judiciaires portant obligation, subrogation ou condamnation pour des sommes inférieures à 1 200 francs sont enregistrés au droit fixe de 1 franc.
 
 ###### Art. 196 Autres actes <a id="art-196"></a>
 
-Tous autres actes judiciaires ou extrajudiciaires qui, par une disposition spéciale, ne sont pas soumis à un droit ou exemptés de tout droit sont soumis à un droit fixe de 1 F.
+Tous autres actes judiciaires ou extrajudiciaires qui, par une disposition spéciale, ne sont pas soumis à un droit ou exemptés de tout droit sont soumis à un droit fixe de 1 franc.
 
 ###### Sous-section 2 Actes à enregistrer gratis
 
@@ -800,7 +800,7 @@ Sont soumis à l’enregistrement gratuit :
 - e) les contrats d’apprentissage donnés par les établissements de bienfaisance;
 - f) les exploits, ordonnances, jugements et procès-verbaux pour arriver à l’expropriation forcée pour cause d’utilité publique;
 - g) les procès-verbaux d’apposition et de levée de scellés;
-- h) les inventaires des biens de mineurs ou de personnes sous curatelle de portée générale, lorsque l’actif net est inférieur à 1 000 F; (241)
+- h) les inventaires des biens de mineurs ou de personnes sous curatelle de portée générale, lorsque l’actif net est inférieur à 1 000 francs; (241)
 - i) les actes mentionnés sous lettres b, c, d, f, g, i, j et k de l’article 198, lorsque leur enregistrement est requis.
 
 ###### Sous-section 3 Actes exemptés de l’enregistrement
@@ -870,7 +870,7 @@ Le droit d’enregistrement n’est point dû pour les extraits, copies ou expé
 
 ###### Art. 206 Copies pour interjeter appel <a id="art-206"></a>
 
-Les copies de jugements non revêtues de la formule exécutoire et délivrées par les greffiers avec la mention « pour interjeter appel » ne sont soumises qu’au droit de 5 F.
+Les copies de jugements non revêtues de la formule exécutoire et délivrées par les greffiers avec la mention « pour interjeter appel » ne sont soumises qu’au droit de 5 francs.
 
 ###### Art. 207 Dispositions indépendantes <a id="art-207"></a>
 
@@ -878,7 +878,7 @@ Lorsque, dans un acte quelconque, il existe plusieurs dispositions indépendante
 
 ###### Art. 208 Confirmation d’acte <a id="art-208"></a>
 
-1 Tout acte qui ne contient que l’exécution, le complément ou la consommation d’actes antérieurement enregistrés ne supporte qu’un droit fixe de 1 F. Actes refaits 2 Il en est de même des actes refaits pour cause de nullité ou pour d’autres motifs, sans aucun changement qui ajouterait aux convention ou à la valeur des objets.
+1 Tout acte qui ne contient que l’exécution, le complément ou la consommation d’actes antérieurement enregistrés ne supporte qu’un droit fixe de 1 franc. Actes refaits 2 Il en est de même des actes refaits pour cause de nullité ou pour d’autres motifs, sans aucun changement qui ajouterait aux convention ou à la valeur des objets.
 
 ###### Art. 209 Personnes ayant un intérêt distinct <a id="art-209"></a>
 
@@ -918,7 +918,7 @@ Le délai pour effectuer le paiement des droits est d’un mois en sus des déla
 
 ###### Art. 217 Obligation de déposer la déclaration <a id="art-217"></a>
 
-1 Lors même qu’il résulte de l’état d’une succession qu’elle n’est passible d’aucun droit, la déclaration ne doit pas moins en être faite dans les délais prescrits par l’article 214, sous peine d’une amende de 5 F. 2 Les liquidateurs de successions liquidées d’office et les curateurs chargés d’administrer des successions sont tenus de déposer les déclarations, même s’il n’y a aucun excédent d’actif. 3 Dans le cas de liquidation officielle d’une succession (art. 593 et suivants du code civil), les ayants droit qui entrent en possession de l’actif sont, avec le liquidateur, solidairement débiteurs des droits, à concurrence toutefois du montant dont ils entrent en possession, évalué en application des dispositions de la présente loi, sans déduction des droits dont ils peuvent être grevés à quelque titre que ce soit. 4 Dans le cas de liquidation d’une succession insolvable (art. 597 du code civil) par l’office des faillites, les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs des droits, à concurrence toutefois du solde actif de la liquidation, seul taxable (art. 573, al. 2, du code civil). 5 Le préposé à l’office des faillites est tenu de communiquer immédiatement à l’administration de l’enregistrement et du timbre le montant du solde actif revenant aux ayants droit.
+1 Lors même qu’il résulte de l’état d’une succession qu’elle n’est passible d’aucun droit, la déclaration ne doit pas moins en être faite dans les délais prescrits par l’article 214, sous peine d’une amende de 5 francs. 2 Les liquidateurs de successions liquidées d’office et les curateurs chargés d’administrer des successions sont tenus de déposer les déclarations, même s’il n’y a aucun excédent d’actif. 3 Dans le cas de liquidation officielle d’une succession (art. 593 et suivants du code civil), les ayants droit qui entrent en possession de l’actif sont, avec le liquidateur, solidairement débiteurs des droits, à concurrence toutefois du montant dont ils entrent en possession, évalué en application des dispositions de la présente loi, sans déduction des droits dont ils peuvent être grevés à quelque titre que ce soit. 4 Dans le cas de liquidation d’une succession insolvable (art. 597 du code civil) par l’office des faillites, les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs des droits, à concurrence toutefois du solde actif de la liquidation, seul taxable (art. 573, al. 2, du code civil). 5 Le préposé à l’office des faillites est tenu de communiquer immédiatement à l’administration de l’enregistrement le montant du solde actif revenant aux ayants droit. (248)
 
 ###### Art. 218 Poursuites <a id="art-218"></a>
 
@@ -926,7 +926,7 @@ Le délai pour effectuer le paiement des droits est d’un mois en sus des déla
 
 ###### Art. 219 Taxation d’office <a id="art-219"></a>
 
-1 L’administration de l’enregistrement et du timbre peut procéder à la taxation d’office de la succession si l’ayant droit ou son mandataire, après avoir reçu la demande par avis recommandé, ne remet pas sa déclaration dans le délai imparti. 2 (226) 3 L’administration de l’enregistrement et du timbre procède à la taxation d’office d’après les renseignements et indications dont elle dispose.
+1 L’administration de l’enregistrement peut procéder à la taxation d’office de la succession si l’ayant droit ou son mandataire, après avoir reçu la demande par avis recommandé, ne remet pas sa déclaration dans le délai imparti.(248) 2 (226) 3 L’administration de l’enregistrement procède à la taxation d’office d’après les renseignements et indications dont elle dispose. (248)
 
 ###### Art. 220 Mesures conservatoires <a id="art-220"></a>
 
@@ -1003,9 +1003,9 @@ Les délais courent à partir de chaque vacation pour les inventaires, les vente
 
 ###### Sous-section 4 Peines pour défaut ou retard de paiement
 
-###### Art. 235 Amende de 10 F <a id="art-235"></a>
+###### Art. 235 Amende de 10 francs <a id="art-235"></a>
 
-Les notaires, greffiers et huissiers, en cas de contravention à l’article 231 pour les actes sujets au droit fixe, sont soumis à une amende de 10 F.
+Les notaires, greffiers et huissiers, en cas de contravention à l’article 231 pour les actes sujets au droit fixe, sont soumis à une amende de 10 francs.
 
 ###### Art. 236 Amende égale aux droits proportionnels <a id="art-236"></a>
 
@@ -1021,7 +1021,7 @@ Les exploits et les procès-verbaux d’huissiers qui n’ont pas été enregist
 
 ###### Art. 239 Communication à l’enregistrement <a id="art-239"></a>
 
-A cet effet, les greffiers doivent fournir au directeur de l’enregistrement, dans la huitaine qui suit l’expiration du délai, les extraits des actes et des jugements dont les droits ne leur ont pas été remis par les parties, et ce sous peine de 10 F d’amende par chaque acte et jugement.
+A cet effet, les greffiers doivent fournir au directeur de l’enregistrement, dans la huitaine qui suit l’expiration du délai, les extraits des actes et des jugements dont les droits ne leur ont pas été remis par les parties, et ce sous peine de 10 francs d’amende par chaque acte et jugement.
 
 ###### Sous-section 5 Règles générales concernant les officiers publics, les fonctionnaires et les parties
 
@@ -1029,7 +1029,7 @@ A cet effet, les greffiers doivent fournir au directeur de l’enregistrement, d
 
 ###### Art. 240 Obligations en matière d’enregistrement <a id="art-240"></a>
 
-1 Les notaires, greffiers, huissiers, les préposés aux poursuites et l’office des faillites ne peuvent délivrer en brevet, copie, extrait ou expédition aucun acte ou jugement soumis à l’enregistrement, ni en faire aucun autre en conséquence, sans qu’ils aient été préalablement enregistrés. 2 Il en est de même des actes sous signature privée qu’ils ne peuvent ni annexer, ni recevoir en dépôt dans leurs minutes, ni mentionner dans les actes de leur ministère, s’ils n’ont été soumis à l’enregistrement, à moins qu’ils ne soient spécialement exemptés de cette formalité. 3 Le tout sous peine d’une amende qui peut s’élever à 40 F, sans préjudice des droits dont l’acte est passible.
+1 Les notaires, greffiers, huissiers, les préposés aux poursuites et l’office des faillites ne peuvent délivrer en brevet, copie, extrait ou expédition aucun acte ou jugement soumis à l’enregistrement, ni en faire aucun autre en conséquence, sans qu’ils aient été préalablement enregistrés. 2 Il en est de même des actes sous signature privée qu’ils ne peuvent ni annexer, ni recevoir en dépôt dans leurs minutes, ni mentionner dans les actes de leur ministère, s’ils n’ont été soumis à l’enregistrement, à moins qu’ils ne soient spécialement exemptés de cette formalité. 3 Le tout sous peine d’une amende qui peut s’élever à 40 francs, sans préjudice des droits dont l’acte est passible.
 
 ###### Art. 241 Actes mentionnés dans jugement <a id="art-241"></a>
 
@@ -1057,7 +1057,7 @@ Elle est faite aussi sur les secondes et les subséquentes expéditions, délivr
 
 ###### Art. 247 Contraventions <a id="art-247"></a>
 
-Chaque contravention à l’un des deux articles précédents est soumise à une amende de 10 F.
+Chaque contravention à l’un des deux articles précédents est soumise à une amende de 10 francs.
 
 ###### Art. 248 Condamnation rendue sur acte enregistré <a id="art-248"></a>
 
@@ -1071,7 +1071,7 @@ Lorsqu’une condamnation est rendue sur un acte enregistré, le jugement doit �
 - b) les greffiers, les actes et jugements sujets à l’enregistrement sur minute;
 - c) les huissiers, les exploits et les autres actes de leur ministère.
 
-2 Le tout à peine d’une amende de 10 F pour chaque omission.
+2 Le tout à peine d’une amende de 10 francs pour chaque omission.
 
 ###### Art. 250 Contenu <a id="art-250"></a>
 
@@ -1089,15 +1089,15 @@ Ces répertoires sont présentés dans la première quinzaine des mois de janvie
 
 ###### Art. 252 Retard <a id="art-252"></a>
 
-Tout retard donne lieu à une amende de 10 F, laquelle est triplée s’il se prolonge au-delà du mois dans lequel le visa devait avoir lieu.
+Tout retard donne lieu à une amende de 10 francs, laquelle est triplée s’il se prolonge au-delà du mois dans lequel le visa devait avoir lieu.
 
 ###### Art. 253 Obligation de communiquer <a id="art-253"></a>
 
-1 Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux poursuites, l’office des faillites et le directeur de l'office du registre foncier (248) ne peuvent refuser de communiquer au directeur de l’enregistrement leurs répertoires et minutes, toutefois sans déplacement et en présence des dépositaires. Dispositions à cause de mort 2 Sont exceptés de cette communication, les testaments et autres actes de dispositions de biens pour cause de mort, du vivant des testateurs.
+1 Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux poursuites, l’office des faillites et le directeur de l'office du registre foncier (249) ne peuvent refuser de communiquer au directeur de l’enregistrement leurs répertoires et minutes, toutefois sans déplacement et en présence des dépositaires. Dispositions à cause de mort 2 Sont exceptés de cette communication, les testaments et autres actes de dispositions de biens pour cause de mort, du vivant des testateurs.
 
 ###### Art. 254 Déclaration préalable des ventes aux enchères <a id="art-254"></a>
 
-L’officier judiciaire chargé de la vente aux enchères de biens meubles doit préalablement en faire la déclaration au bureau de l’enregistrement, sous peine de 40 F d’amende.
+L’officier judiciaire chargé de la vente aux enchères de biens meubles doit préalablement en faire la déclaration au bureau de l’enregistrement, sous peine de 40 francs d’amende.
 
 ###### Art. 255 Responsabilité des notaires en cas de mutation immobilière <a id="art-255"></a>
 
@@ -1107,7 +1107,7 @@ L’officier judiciaire chargé de la vente aux enchères de biens meubles doit 
 
 ###### Art. 256 Communication obligatoire des décès <a id="art-256"></a>
 
-Les fonctionnaires chargés de la tenue des registres de l’état civil doivent transmettre dès leur communication, à l’administration de l’enregistrement ainsi qu’à la justice de paix, un état des décès survenus dans leur commune. En cas de retard ou d’omission, ils encourent une amende de 10 F.
+Les fonctionnaires chargés de la tenue des registres de l’état civil doivent transmettre dès leur communication, à l’administration de l’enregistrement ainsi qu’à la justice de paix, un état des décès survenus dans leur commune. En cas de retard ou d’omission, ils encourent une amende de 10 francs.
 
 ###### § 3 Dispositions relatives au receveur <a id="art-3-2"></a>
 
@@ -1152,7 +1152,7 @@ La même prescription a lieu :
 - b) qu’il paie ce qu’il reconnaît devoir;
 - c) que, pour le surplus, il fournisse une caution agréée par le département.
 
-2 Aucun droit d’enregistrement et de timbre n’est perçu sur ce cautionnement. 3 Les mesures prévues aux articles 218, 219 et 220 de la présente loi sont applicables par analogie au recouvrement des droits d’enregistrement et de timbre.
+2 Aucun droit d’enregistrement n’est perçu sur ce cautionnement.(248) 3 Les mesures prévues aux articles 218, 219 et 220 de la présente loi sont applicables par analogie au recouvrement du droit d’enregistrement. (248)
 
 ###### Art. 264 Réclamations <a id="art-264"></a>
 
@@ -1171,7 +1171,7 @@ Le débiteur des droits de succession et d’enregistrement peut recourir au Tri
 
 ###### Art. 266 Avance des frais <a id="art-266"></a>
 
-Le département de la sécurité(248) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité(249) fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 
 ###### Art. 267 Recouvrement <a id="art-267"></a>
 
@@ -1181,127 +1181,9 @@ Il est chargé du recouvrement de ces mêmes frais, ainsi que de celui des confi
 
 En cas de retard ou de refus de paiement, il en poursuit la rentrée, soit par les moyens employés pour celle des contributions publiques, soit par les autres voies autorisées pour l’exécution des jugements.
 
-#### Chapitre II Droit de timbre
+###### Chapitre II(248)
 
-##### Section 1 Principe
-
-###### Art. 269 Pièces assujetties <a id="art-269"></a>
-
-La contribution du timbre est établie sur les papiers destinés aux actes civils et judiciaires, et les écritures qui peuvent être produites en justice et y faire foi.
-
-##### Section 2 Timbre fixe et de dimension
-
-###### Art. 270 Timbrage <a id="art-270"></a>
-
-1 Tous les papiers employés pour les écritures et actes, soit publics, soit sous signature privée doivent être frappés d’un timbre dit de dimension, au plus tard dans les 3 jours qui suivent leur rédaction. 2 Le timbrage peut être effectué au moyen d’estampilles mobiles apposées ou remises par le bureau du timbre. Les estampilles apposées doivent être oblitérées au moyen d’un timbre à date ou par la signature avec date manuscrite de la personne qui l’a apposée.
-
-###### Art. 271(132) Dimensions du papier <a id="art-271"></a>
-
-Les droits sur le timbre fixe sont, en règle générale, déterminés d’après les diverses dimensions du papier, comme suit :
-
-Droit du timbre Désignation du papier Hauteur Largeur Superficie
-
-| 1,50 F | Petit papier (la demi-feuille) | 24 cm | 18 cm | 432 cm2 |
-|---|---|---|---|---|
-| 2,50 F | Moyen papier (la demi-feuille) 29,7 cm 21 cm | 623,7 cm2 |
-| 3,00 F | Petit papier (la feuille) | 24 cm | 36 cm | 864 cm2 |
-| 4,50 F | Moyen papier (la feuille) | 30 cm | 42 cm | 1260 cm2 |
-| 6,00 F | Grand papier (la feuille) | 36 cm | 48 cm | 1728 cm2 |
-
-###### Art. 272(132) Droit maximum <a id="art-272"></a>
-
-Il n’y a pas de droit fixe supérieur à 6 F, quelle que soit la dimension du papier.
-
-###### Art. 273(132) Format minimum <a id="art-273"></a>
-
-Les expéditions et extraits des jugements, des actes retenus en minute par les notaires, et de ceux déposés ou annexés ne peuvent être faits sur du papier timbré d’un format inférieur à celui du moyen papier, du prix de 4,50 F ou de 2,50 F selon qu’il s’agit de la feuille ou de la demi-feuille.
-
-###### Art. 274(132) Timbrage à 1,50 F <a id="art-274"></a>
-
-Sont soumis au droit fixe de 1,50 F :
-
-- a) les expéditions et extraits des actes de l’état civil;
-- b) les actes de signification, actes d’ajournement et d’appel, citations et assignations faits par le ministère d’un huissier ou par voie postale.
-
-###### Art. 275(132) Timbrage à 3 F <a id="art-275"></a>
-
-Sont soumis au droit fixe de 3 F :
-
-- a) les originaux des protêts;
-- b) les originaux des procès-verbaux de saisie provisionnelle, ainsi que ceux d’apposition de placards, de récolement et de vente dans lesdites saisies.
-
-###### Art. 276 Exemptions <a id="art-276"></a>
-
-Sont exemptés du droit et de la formalité du timbre prescrits par le présent chapitre :
-
-- a) les pétitions adressées au Grand Conseil;
-- b) les actes et registres des tribunaux, des juges et du Ministère public, en matière criminelle et de police;
-- c) les registres des arrêts et jugements rendus par les tribunaux du canton;
-- d) les pièces officielles concernant la poursuite pour dettes et la faillite;
-- e) les divers registres employés dans le bureau du registre foncier et les extraits relatifs à la propriété des immeubles;
-- f) les conclusions, écritures et mémoires produits par les avocats;
-- g) les registres destinés à l’inscription des actes de l’état civil;
-- h) les registres originaux des transactions conciliatoires tenus par les tribunaux; (235)
-- i) les divers livres et les factures des commerçants, les carnets des agents de change, des courtiers de commerce et du vérificateur des poids et mesures;
-- j) les quittances pour paiement de contributions;
-- k) les requêtes pour secours et charité, et celles pour dégrèvement en matière de contribution ou pour objets militaires;
-- l) les quittances et reçus de sommes inférieures à 500 F;
-- m) les déclarations de succession faites en vertu de l’article 213 de la présente loi;
-- n) les quittances, bons, reconnaissances et effets souscrits pour le compte du gouvernement;
-- o) toutes les opérations de la caisse publique de prêts sur gages;
-- p) les actes et pièces de la commission administrative de la fondation officielle de la jeunesse;
-- q) les procès-verbaux d’apposition, de reconnaissance et levée de scellés;
-- r) les actes, titres et pièces mentionnés aux lettres a, b et c de l’article 197, relatif aux actes à enregistrer gratis, et aux lettres b, c, f, i, j, o, p, q et t de l’article 198 relatif aux actes exemptés de l’enregistrement;
-- s) les autres cas spécialement prévus par les lois et règlements.
-
-##### Section 3 Dispositions générales
-
-###### Art. 277 Timbrage de la caisse de l’Etat <a id="art-277"></a>
-
-Toute personne qui veut faire usage de papiers autres que ceux débités par l’administration peut les faire timbrer au bureau du timbre (caisse de l’Etat).
-
-###### Art. 278 Papier timbré utilisé <a id="art-278"></a>
-
-Le papier timbré qui a été employé à un acte quelconque ne peut plus servir pour un acte, lors même que le premier n’a pas été achevé.
-
-###### Art. 279 Exceptions <a id="art-279"></a>
-
-Il ne peut être fait ni expédié deux actes à la suite l’un de l’autre sur la même feuille de papier timbré, sauf dans les cas mentionnés ci-après :
-
-- a) les ratifications des actes;
-- b) les quittances des prix de vente et celles de remboursements de créances, qui peuvent être faites sur les originaux des actes sous signature privée, et les expéditions des actes authentiques;
-- c) les quittances, soit annotations du paiement des intérêts annuels d’une obligation et des divers termes de fermages ou de loyers, lesquelles peuvent être écrites à la suite les unes des autres, sur l’obligation et le bail, ou sur une même feuille de papier timbré;
-- d) les révocations de testaments et de procurations, qui peuvent être écrites sur les minutes ou sur les expéditions de ces actes;
-- e) les significations des huissiers, qui peuvent être faites à la suite des actes dont il est donné copie;
-- f) les autres cas spécialement prévus par des lois.
-
-###### Art. 280 Interdiction d’agir <a id="art-280"></a>
-
-Il est défendu à tous les fonctionnaires publics, juges et arbitres, de prononcer aucun jugement, et à tous notaires, greffiers et huissiers, aux préposés aux poursuites et à l’office des faillites, d’agir sur des actes qui ne sont pas revêtus d’un timbre régulier ou qui n’en sont pas exemptés par le présent titre.
-
-###### Art. 281 Interdiction d’enregistrer <a id="art-281"></a>
-
-Il est défendu à tous fonctionnaires publics d’enregistrer ou d’inscrire aucun acte ou écrit assujetti au timbre, s’il n’est pas timbré.
-
-###### Art. 282 Production en justice <a id="art-282"></a>
-
-Les écritures sous signature privée, qui ont été faites sur du papier non timbré, ne peuvent être produites en justice sans avoir été préalablement timbrées ou visées pour timbre.
-
-###### Art. 283(218) Contraventions <a id="art-283"></a>
-
-Tout contrevenant aux dispositions des articles 270 à 282 sera puni d'une amende de 1 000 F au plus, outre le droit timbre.
-
-###### Art. 284 Droit de rétention <a id="art-284"></a>
-
-Le receveur doit retenir les actes et pièces en contravention au présent titre qui lui sont présentés, à moins que les contrevenants n’acquittent de suite l’amende encourue, ou qu’ils ne donnent une caution solvable et ne lui laissent une copie certifiée des pièces retenues.
-
-###### Art. 285 Poursuites et instances <a id="art-285"></a>
-
-Le mode établi pour les poursuites et instances en matière de succession et d’enregistrement est applicable à l’impôt du timbre.
-
-###### Art. 286 Fraudes <a id="art-286"></a>
-
-Ceux qui abusent des timbres ou estampilles pour timbrer et vendre frauduleusement du papier timbré sont poursuivis criminellement comme coupables de faux.
+###### [Art. 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286](248)
 
 #### Chapitre III Dispositions générales
 
@@ -1309,12 +1191,12 @@ Ceux qui abusent des timbres ou estampilles pour timbrer et vendre frauduleuseme
 
 Le Conseil d’Etat fixe :
 
-- a) l’organisation des bureaux de l’enregistrement et du timbre; Emoluments du registre foncier
+- a) l’organisation des bureaux de l’enregistrement;(248) Emoluments du registre foncier
 - b) les émoluments perçus par le registre foncier pour les divers actes et formalités de son ressort.
 
-##### Art. 288 Conseil d’Etat, pouvoir de transiger <a id="art-288"></a>
+##### Art. 288(248) Conseil d’Etat, pouvoir de transiger <a id="art-288"></a>
 
-Le Conseil d’Etat est autorisé à transiger sur la quotité des amendes encourues pour droits d’enregistrement, de succession et de timbre.
+Le Conseil d’Etat est autorisé à transiger sur la quotité des amendes encourues pour droits d’enregistrement et de succession.
 
 ### Titre IV Centimes additionnels cantonaux
 
@@ -1471,23 +1353,23 @@ Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une
 - b) 3‰ sur le chiffre des affaires du commerce de détail;
 - c) 6‰ sur les commissions, les rémunérations de service et les honoraires.
 
-2 Le coefficient de taxation du loyer est de 5‰. (160) 3 Le coefficient de taxation de l’effectif du personnel correspond à 10 F par personne.
+2 Le coefficient de taxation du loyer est de 5‰. (160) 3 Le coefficient de taxation de l’effectif du personnel correspond à 10 francs par personne.
 
 ##### Art. 307B(150) Calcul des coefficients sur le chiffre des affaires <a id="art-307b"></a>
 
-Principes 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. Règlement 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
+1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. Règlement 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
 
 ##### Art. 308(150) Arrondi <a id="art-308"></a>
 
-Le montant de la taxe professionnelle communale déterminé conformément aux articles 304 à 306 et 310 à 310D est arrondi au multiple inférieur de 10 F.
+Le montant de la taxe professionnelle communale déterminé conformément aux articles 304 à 306 et 310 à 310D est arrondi au multiple inférieur de 10 francs.
 
 ##### Art. 308A(150) Déduction <a id="art-308a"></a>
 
-Après fixation du montant annuel arrondi, il est procédé sur chaque taxe à une déduction de 170 F ou jusqu’à concurrence du montant annuel arrondi, s’il est inférieur à 170 F.
+Après fixation du montant annuel arrondi, il est procédé sur chaque taxe à une déduction de 170 francs ou jusqu’à concurrence du montant annuel arrondi, s’il est inférieur à 170 francs.
 
 ##### Art. 308B(150) Taxe minimum <a id="art-308b"></a>
 
-1 Lorsque le montant fixé en application des articles 308 et 308A est inférieur à 30 F, une taxe annuelle minimum allant jusqu’à ce montant peut être perçue. 2 Le montant de la taxe minimum doit être le même pour tous les contribuables de la commune. Il doit être soumis à l’approbation du Conseil d’Etat.
+1 Lorsque le montant fixé en application des articles 308 et 308A est inférieur à 30 francs, une taxe annuelle minimum allant jusqu’à ce montant peut être perçue. 2 Le montant de la taxe minimum doit être le même pour tous les contribuables de la commune. Il doit être soumis à l’approbation du Conseil d’Etat.
 
 ##### Art. 308C(150) Dégrèvement linéaire <a id="art-308c"></a>
 
@@ -1652,7 +1534,7 @@ et généralement toutes dispositions contraires à la présente loi.
 
 #### Art. 375(162) Quotité <a id="art-375"></a>
 
-Cette taxe, perçue annuellement, est de 25 F.
+Cette taxe, perçue annuellement, est de 25 francs.
 
 #### Art. 376 Destination <a id="art-376"></a>
 
@@ -1664,7 +1546,7 @@ Sont exemptés du paiement de la taxe personnelle :
 
 - a) les enfants mineurs;
 - b) (161)
-- c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 F ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 F;(231)
+- c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 francs ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 francs;(231)
 - d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (239);
 - e) (103)
 - f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
@@ -1686,7 +1568,7 @@ La taxe est recouvrée par l'administration fiscale.
 
 ##### Art. 391(237) Autorité de taxation et de perception <a id="art-391"></a>
 
-L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département des finances et des ressources humaines (248), soit pour lui l'administration fiscale cantonale.
+L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département des finances et des ressources humaines (249), soit pour lui l'administration fiscale cantonale.
 
 ##### Art. 392(237) Principes <a id="art-392"></a>
 
@@ -1696,9 +1578,9 @@ L'autorité compétente pour procéder à la taxation et à la perception de l'i
 
 L'impôt sur les chiens s'élève à :
 
-- a) 50 F pour le premier chien;
-- b) 70 F pour le deuxième chien;
-- c) 100 F pour le troisième chien et les suivants.
+- a) 50 francs pour le premier chien;
+- b) 70 francs pour le deuxième chien;
+- c) 100 francs pour le troisième chien et les suivants.
 
 ##### Art. 394(237) Exonérations <a id="art-394"></a>
 
@@ -1712,7 +1594,7 @@ L'impôt sur les chiens s'élève à :
 
 ##### Art. 395(237) Collaboration entre autorités <a id="art-395"></a>
 
-1 Le département chargé du service de la consommation et des affaires vétérinaires transmet au département des finances et des ressources humaines (248) les données nécessaires à la taxation et à la perception de l'impôt. 2 Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données visée à l'article 34 de la loi sur les chiens, du 18 mars 2011. 3 Les départements concernés se communiquent toute information nécessaire à la mise à jour du fichier mentionné à l'alinéa 2 et au prélèvement correct de l'impôt.
+1 Le département chargé du service de la consommation et des affaires vétérinaires transmet au département des finances et des ressources humaines (249) les données nécessaires à la taxation et à la perception de l'impôt. 2 Ces données, de nature fiscale, sont consignées dans un fichier constitué sur la base de la banque de données visée à l'article 34 de la loi sur les chiens, du 18 mars 2011. 3 Les départements concernés se communiquent toute information nécessaire à la mise à jour du fichier mentionné à l'alinéa 2 et au prélèvement correct de l'impôt.
 
 ##### Art. 396(237) Autres dispositions applicables <a id="art-396"></a>
 
@@ -1738,11 +1620,11 @@ Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présen
 
 ##### Art. 404(166) Perception <a id="art-404"></a>
 
-L’impôt est perçu par le département des infrastructures(248) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département des infrastructures(249) à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 
 ##### Art. 405(166) Montant <a id="art-405"></a>
 
-Le montant de l’impôt est de 10 F.
+Le montant de l’impôt est de 10 francs.
 
 ##### Art. 406(166) Dégrèvement <a id="art-406"></a>
 
@@ -1790,11 +1672,11 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d'après la puissance effective de leur moteur calculée en kilowatts (kW) et d'après leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230) 2 Le barème est le suivant :
 
-- a) jusqu’à 31 kW 165 F
-- b) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW 5 F
-- c) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW 20 F
-- d) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW 30 F
-- e) en sus, par tranche ou fraction de tranche de 5 kW 40 F
+- a) jusqu’à 31 kW 165 fr.
+- b) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW 5 fr.
+- c) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW 20 fr.
+- d) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW 30 fr.
+- e) en sus, par tranche ou fraction de tranche de 5 kW 40 fr.
 
 3 Pour les voitures de tourisme dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant. 4 Au montant calculé selon le barème susmentionné s'applique – pour les voitures dont la date de première mise en circulation est postérieure à l'entrée en vigueur du présent alinéa – un coefficient multiplicateur selon le barème suivant : émissions de CO2 coefficient-multiplicateur bonus/malus
 
@@ -1809,52 +1691,52 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 1 Les véhicules automobiles destinés au transport de choses sont taxés d’après leur poids total. (209) 2 Le barème est le suivant :
 
-- a) jusqu'à 600 kg 180 F
-- b) de 601 à 1 500 kg 220 F
-- c) de 1 501 à 2 000 kg 260 F
-- d) de 2 001 à 2 500 kg 300 F
-- e) de 2 501 à 3 000 kg 320 F
-- f) de 3 001 à 3 500 kg 340 F
-- g) de 3 501 à 4 000 kg 631 F
-- h) en sus, par tranche ou fraction de tranche de 500 kg 63 F(222)
+- a) jusqu'à 600 kg 180 fr.
+- b) de 601 à 1 500 kg 220 fr.
+- c) de 1 501 à 2 000 kg 260 fr.
+- d) de 2 001 à 2 500 kg 300 fr.
+- e) de 2 501 à 3 000 kg 320 fr.
+- f) de 3 001 à 3 500 kg 340 fr.
+- g) de 3 501 à 4 000 kg 631 fr.
+- h) en sus, par tranche ou fraction de tranche de 500 kg 63 fr.(222)
 
-3 Toutefois, l'impôt ne peut pas excéder 1 780 F. (222)
+3 Toutefois, l'impôt ne peut pas excéder 1 780 francs. (222)
 
 ##### Art. 417(95) Autocars <a id="art-417"></a>
 
-Les véhicules automobiles destinés au transport des personnes et comportant 10 places et plus (y compris celle du conducteur) sont frappés d’un impôt de 28 F par place (non compris celle du conducteur).
+Les véhicules automobiles destinés au transport des personnes et comportant 10 places et plus (y compris celle du conducteur) sont frappés d’un impôt de 28 francs par place (non compris celle du conducteur).
 
 ##### Art. 418(209) Motocyclettes, tricycles, quadricycles <a id="art-418"></a>
 
 1 Les motocycles, tricycles et quadricycles sont taxés d’après la puissance effective de leur moteur calculée en kW. 2 Le barème est le suivant :
 
-- a) jusqu’à 2 kW 25 F
-- b) en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW 4 F
-- c) en sus, par tranche ou fraction de tranche de 5 kW 4 F
+- a) jusqu’à 2 kW 25 fr.
+- b) en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW 4 fr.
+- c) en sus, par tranche ou fraction de tranche de 5 kW 4 fr.
 
 3 Pour les motocycles, tricycles et quadricycles dont la puissance en kW n’est pas répertoriée, le Conseil d’Etat établit un coefficient de conversion entre la cylindrée et la puissance, charge au détenteur du véhicule d’amener la preuve de la puissance inférieure de son véhicule, cas échéant.
 
 ##### Art. 419(209) Tracteurs <a id="art-419"></a>
 
-1 L’impôt sur les tracteurs et les véhicules automobiles agricoles ainsi que les monoaxes est de 96 F. 2 L’impôt sur les tracteurs industriels et les tracteurs à sellette est de :
+1 L’impôt sur les tracteurs et les véhicules automobiles agricoles ainsi que les monoaxes est de 96 francs. 2 L’impôt sur les tracteurs industriels et les tracteurs à sellette est de :
 
-- a) pour un poids total jusqu’à 3 500 kg 300 F
-- b) pour un poids total supérieur à 3 500 kg 750 F
+- a) pour un poids total jusqu’à 3 500 kg 300 fr.
+- b) pour un poids total supérieur à 3 500 kg 750 fr.
 
 ##### Art. 420 Chariots et machines de travail <a id="art-420"></a>
 
 1 Les chariots et machines de travail sont taxés d’après leur poids total. (209) 2 Le barème est le suivant :
 
-- a) jusqu’à 3 500 kg 77 F
-- b) plus de 3 500 kg 153 F(95)
+- a) jusqu’à 3 500 kg 77 fr.
+- b) plus de 3 500 kg 153 fr.(95)
 
 ##### Art. 421(247) Ambulances <a id="art-421"></a>
 
-L'impôt sur les ambulances est de 128 F.
+L'impôt sur les ambulances est de 128 francs.
 
 ##### Art. 422(95) Remorques <a id="art-422"></a>
 
-1 Les remorques et semi-remorques destinées au transport de choses sont taxées d’après leur poids total, à raison de 35 F par tranche ou fraction de tranche de 500 kg. (209) 2 Les remorques et semi-remorques de travail et les remorques agricoles sont taxées d’après leur poids total à raison de 10 F par tranche ou fraction de tranche de 500 kg. (209) 3 L’impôt frappant une remorque ne peut excéder 640 F; l’impôt frappant une semi-remorque ne peut excéder 960 F. (209) 4 Les remorques et semi-remorques destinées au transport des personnes sont frappées d’un impôt de 20 F par place. 5 Les caravanes et semi-remorques caravanes sont frappées d’un impôt de 40 F si leur poids total n’excède pas 600 kg et de 71 F si ce poids excède 600 kg. (209) 6 Les remorques attelées à un motocycle sont frappées d’un impôt de 15 F. (209)
+1 Les remorques et semi-remorques destinées au transport de choses sont taxées d’après leur poids total, à raison de 35 francs par tranche ou fraction de tranche de 500 kg. (209) 2 Les remorques et semi-remorques de travail et les remorques agricoles sont taxées d’après leur poids total à raison de 10 francs par tranche ou fraction de tranche de 500 kg. (209) 3 L’impôt frappant une remorque ne peut excéder 640 francs; l’impôt frappant une semi-remorque ne peut excéder 960 francs. (209) 4 Les remorques et semi-remorques destinées au transport des personnes sont frappées d’un impôt de 20 francs par place. 5 Les caravanes et semi-remorques caravanes sont frappées d’un impôt de 40 francs si leur poids total n’excède pas 600 kg et de 71 francs si ce poids excède 600 kg. (209) 6 Les remorques attelées à un motocycle sont frappées d’un impôt de 15 francs. (209)
 
 #### Chapitre III Dispositions communes
 
@@ -1864,7 +1746,7 @@ L'impôt sur les ambulances est de 128 F.
 
 ##### Art. 424 Dégrèvement <a id="art-424"></a>
 
-Dès que les plaques de contrôle sont déposées en mains de la direction générale des véhicules (243), l’impôt cesse d’être dû et le montant correspondant à la période non courue est restitué au détenteur.
+Dès que les plaques de contrôle sont déposées en mains de l’office cantonal des véhicules (250), l’impôt cesse d’être dû et le montant correspondant à la période non courue est restitué au détenteur.
 
 ##### Art. 425 Divisibilité <a id="art-425"></a>
 
@@ -1888,7 +1770,7 @@ Pour les véhicules au bénéfice d’un permis de circulation à court terme, l
 
 ##### Art. 429(209) Non-paiement de l’impôt <a id="art-429"></a>
 
-1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, la direction générale des véhicules (243) prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules (250) prononce le retrait des plaques et, au besoin, les fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
 ##### Art. 430(209) Réclamation – Recours <a id="art-430"></a>
 
@@ -1916,7 +1798,7 @@ L’impôt est dû par le détenteur du bateau.
 
 ###### Art. 433A(115) Paiement de l’impôt <a id="art-433a"></a>
 
-1 L’impôt est payable en une fois par période annuelle, avant le 31 mars. (228) 2 Si le permis de navigation est délivré en cours d’année fiscale, l’impôt est dû dès le premier jour du mois où l’immatriculation a lieu et est calculé jusqu’au 31 mars de l’année suivante.(228) 3 Lorsque le permis de navigation est remis à l’autorité émettrice, l’impôt cesse d’être dû et le montant correspondant à la période non courue est restitué au détenteur. Le montant remboursé est calculé dès le premier jour du mois où la restitution du permis est intervenue. Cependant, l’impôt perçu ne peut être inférieur au montant dû pour 30 jours. Les montants inférieurs à 10 F ne sont pas remboursés.(228) 4 Reste réservé l’article 61, alinéas 2 et 3, de la loi fédérale sur la navigation intérieure, du 3 octobre 1975.
+1 L’impôt est payable en une fois par période annuelle, avant le 31 mars. (228) 2 Si le permis de navigation est délivré en cours d’année fiscale, l’impôt est dû dès le premier jour du mois où l’immatriculation a lieu et est calculé jusqu’au 31 mars de l’année suivante.(228) 3 Lorsque le permis de navigation est remis à l’autorité émettrice, l’impôt cesse d’être dû et le montant correspondant à la période non courue est restitué au détenteur. Le montant remboursé est calculé dès le premier jour du mois où la restitution du permis est intervenue. Cependant, l’impôt perçu ne peut être inférieur au montant dû pour 30 jours. Les montants inférieurs à 10 francs ne sont pas remboursés.(228) 4 Reste réservé l’article 61, alinéas 2 et 3, de la loi fédérale sur la navigation intérieure, du 3 octobre 1975.
 
 ###### Art. 433B(209) Perception <a id="art-433b"></a>
 
@@ -1928,32 +1810,32 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 Le barème est le suivant :
 
-- a) bateau à rames et embarcations assimilées 20 F
+- a) bateau à rames et embarcations assimilées 20 fr.
 - b) bateau à moteur (hors-bord ou fixe) :
 
-1° jusqu’à 6 kW de puissance effective 35 F
+1° jusqu’à 6 kW de puissance effective 35 fr.
 
-2° en sus par kW ou fraction de kW 6 F
+2° en sus par kW ou fraction de kW 6 fr.
 
-c) bateau à voile jusqu’à 15 m 2 de surface vélique 35 F
+c) bateau à voile jusqu’à 15 m 2 de surface vélique 35 fr.
 
 d) bateau à voile de plus de 15 m 2 de surface vélique :
 
-1° jusqu’à 5 mètres de longueur 50 F
+1° jusqu’à 5 mètres de longueur 50 fr.
 
-2° plus de 5 mètres et jusqu’à 8,5 mètres 85 F
+2° plus de 5 mètres et jusqu’à 8,5 mètres 85 fr.
 
-3° plus de 8,5 mètres et jusqu’à 10,5 mètres 125 F
+3° plus de 8,5 mètres et jusqu’à 10,5 mètres 125 fr.
 
-4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre 35 F
+4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre 35 fr.
 
 e) chaland, barques à marchandises, engins de travail et assimilés :
 
-1° jusqu’à 10 tonnes 95 F
+1° jusqu’à 10 tonnes 95 fr.
 
-2° en sus par tonne ou fraction de tonne 5 F
+2° en sus par tonne ou fraction de tonne 5 fr.
 
-f) plaque professionnelle 150 F
+f) plaque professionnelle 150 fr.
 
 ###### Art. 435(115) Exemption, réduction de l’impôt <a id="art-435"></a>
 
@@ -1961,7 +1843,7 @@ f) plaque professionnelle 150 F
 
 ###### Art. 436(209) Non-paiement de l’impôt <a id="art-436"></a>
 
-1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, la direction générale des véhicules (243) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+1 Lorsqu’à l’échéance, l’impôt n’est pas acquitté, un rappel est expédié. Un supplément pour les frais de rappel, fixé par le Conseil d’Etat, peut être exigé. De plus, un intérêt annuel de 5% est dû dès l’échéance du rappel. 2 Lorsqu’à l’échéance du rappel, l’impôt n’a pas été payé, l’office cantonal des véhicules (250) prononce le retrait du permis de navigation et, au besoin, le fait saisir par la police, sans préjudice des sanctions pénales prévues par la loi. 3 Demeure réservée la voie de la poursuite. Le rappel d’impôt est assimilé à un jugement exécutoire au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
 ###### Art. 437(228) <a id="art-437"></a>
 
@@ -2005,11 +1887,11 @@ Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du 
 
 #### Art. 455(167) Principe <a id="art-455"></a>
 
-1 Les compagnies d’assurance privées contre l’incendie qui opèrent dans le canton sont soumises, à titre de contribution aux frais nécessités par le service de prévention et de lutte contre les incendies, à une taxe annuelle minimale de 5 centimes pour 1 000 F de la somme assurée par elles l’année précédente. 2 Un taux supérieur de cette taxe annuelle peut être fixé conventionnellement.
+1 Les compagnies d’assurance privées contre l’incendie qui opèrent dans le canton sont soumises, à titre de contribution aux frais nécessités par le service de prévention et de lutte contre les incendies, à une taxe annuelle minimale de 5 centimes pour 1 000 francs de la somme assurée par elles l’année précédente. 2 Un taux supérieur de cette taxe annuelle peut être fixé conventionnellement.
 
 #### Art. 456(167) Obligation des compagnies d’assurance <a id="art-456"></a>
 
-Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances et des ressources humaines (248), le montant de la somme assurée l’année précédente.
+Les compagnies d’assurance doivent indiquer chaque année, avant la fin avril, au département des finances et des ressources humaines (249), le montant de la somme assurée l’année précédente.
 
 #### Art. 457(81) Répartition <a id="art-457"></a>
 
@@ -2526,4 +2408,6 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 
 247\. n.t. : 421 13.10.2016 01.07.2017
 
-248\. n.t. : rectification selon 7C/1, B 2 05 (82/4, 253/1, 266, 391, 395/1, 404, 456) 04.09.2018 04.09.2018
+248\. n.t. : titre III de la 1 re partie, 217/5, 219/1, 219/3, 263/2, 263/3, 287/a, 288; 27.04.2018 01.01.2019 a. : chap. II du titre III de la 1 re partie, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286
+
+249\. n.t. : rectification selon 7C/1, B 2 05 (82/4, 253/1, 266, 391, 395/1, 404, 456) 04.09.2018 04.09.2018
