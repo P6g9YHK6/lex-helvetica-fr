@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2018-03-05"
+version_date: "2019-01-19"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -713,21 +713,22 @@ Dans la mesure où il n’y est pas dérogé par l’article 106, les dispositio
 
 1 L’édification et l’exploitation de garages collectifs, en élévation ou en excavation, sont autorisées si une telle réalisation est conforme aux exigences de la stratégie multimodale à long terme, prévue dans la loi sur la mobilité, du 23 septembre 2016, et s’il n’en résulte pas d’inconvénients graves pour l’environnement, le voisinage ou la circulation. Elles doivent en outre ne pas nuire au bon fonctionnement des transports publics.(64) 2 Le département peut demander au requérant de produire un rapport d’impact établissant que le projet répond aux exigences précitées. 3 L’édification d’un garage collectif en excavation peut être imposée par le département à l’occasion de la construction d’un immeuble d’habitation ou d’activités professionnelles, notamment s’il en résulte une amélioration sensible de l’environnement ou de la circulation.
 
-#### Art. 109(9) Accessibilité des constructions et installations(49) <a id="art-109"></a>
+#### Art. 109(9) Accessibilité des constructions et installations et adaptabilité des logements(70) <a id="art-109"></a>
 
-1 Les constructions et installations, de même que leurs abords, doivent être conçus et aménagés de manière à en permettre l’accès et l’utilisation par tous les usagers, y compris ceux qui éprouvent des difficultés à s’orienter, à se mouvoir ou à communiquer.(49) 2 L’alinéa 1 s’applique à la construction et aux transformations importantes des constructions et installations permanentes ou provisoires suivantes :
+1 Les constructions et installations, de même que leurs abords, doivent être conçus et aménagés de manière à en permettre l’accès et l’utilisation par tous les usagers, y compris ceux qui éprouvent des difficultés à s’orienter, à se mouvoir ou à communiquer.(49) 2 L’alinéa 1 s’applique aux nouvelles constructions permanentes ou provisoires et aux transformations et rénovations importantes des constructions et installations existantes suivantes :
 
-- a) constructions et installations accessibles au public;
+- a) constructions et installations ouvertes au public;
 - b) bâtiments offrant des places de travail;
-- c) habitations collectives de logements subventionnées ou non.(49)
+- c) bâtiments comprenant des logements.(70)
 
-3 Le règlement d'application détermine à partir de quel nombre de places de travail et de logements l'alinéa 2 s'applique ainsi que les mesures à prendre. Lors de son élaboration, le département consulte les milieux intéressés, notamment les associations actives depuis plus de 3 ans dans le secteur du handicap ou de la personne âgée.(49) 4 En outre, le département peut ordonner l’adaptation de bâtiments ou d’installations existants, plus particulièrement ceux accessibles au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût et à leur utilité. 5 Dans les nouveaux immeubles d’habitation bénéficiant de l’aide des pouvoirs publics ou situés en zone de développement, le département peut exiger qu’un nombre suffisant de logements soient adaptés ou du moins facilement adaptables à des personnes en situation de handicap ou à mobilité réduite.(49) 6 Le département peut déroger aux dispositions du présent article si sa stricte application :
+3 Le règlement d’application détermine les mesures à prendre dans les différentes catégories ci-dessus. Lors de son élaboration, le département consulte le département chargé de la politique du handicap et les milieux intéressés, notamment les associations actives depuis plus de 3 ans dans la défense des intérêts des personnes en situation de handicap et des personnes âgées.(70) 4 Les nouveaux logements doivent être adaptables aux personnes en situation de handicap et doivent permettre leur utilisation par tous les visiteurs, cas échéant avec l'aide de tiers.(70) 5 En outre, le département peut ordonner l’adaptation de bâtiments ou d’installations existants, plus particulièrement ceux ouverts au public, lorsque les mesures ordonnées ne sont pas disproportionnées par rapport à leur coût ainsi que leur utilité et pour autant qu'elles n'altèrent pas de manière importante la qualité des espaces bâtis.(70) 6 Le département peut déroger aux prescriptions du présent article si leur stricte application alternativement :
 
-- a) entraîne des mesures disproportionnées par rapport à leur coût ou à leur utilité;
-- b) se heurte à des difficultés techniques majeures; ou
-- c) est incompatible avec des impératifs liés à la protection de l’environnement, de la nature ou du patrimoine bâti.
+- a) entraîne des mesures disproportionnées en fonction de leur coût ou de leur utilité;
+- b) se heurte à des obstacles techniques trop importants;
+- c) est incompatible avec des impératifs liés à la protection de l’environnement, de la nature ou du patrimoine bâti;
+- d) est de nature à compromettre les qualités d'usage ou spatiale d'un logement, alors que son utilisation par des personnes en situation de handicap demeure possible.
 
-Dans ce dernier cas, le département statue sur préavis de la commission d’architecture ou, pour les objets qui sont de son ressort, de la commission des monuments, de la nature et des sites.(49)
+Les demandes de dérogation doivent être motivées.(70)
 
 #### Art. 110 Exploitations rurales <a id="art-110"></a>
 
@@ -956,7 +957,7 @@ La loi sur les constructions et les installations diverses, du 25 mars 1961, est
 
 ### Art. 156(49) Dispositions transitoires <a id="art-156"></a>
 
-1 Les articles 109 et 145 dans leur teneur du 28 janvier 2011 s'appliquent aux demandes d'autorisation déposées après leur entrée en vigueur. Modifications du 24 janvier 2014 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24 janvier 2014, s'appliquent à toutes les demandes d'autorisation déposées après son entrée en vigueur.(57)
+Modification du 28 janvier 2011 1 Les articles 109 et 145 dans leur teneur du 28 janvier 2011 s'appliquent aux demandes d'autorisation déposées après leur entrée en vigueur. Modifications du 24 janvier 2014 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24 janvier 2014, s'appliquent à toutes les demandes d'autorisation déposées après son entrée en vigueur.(57) Modifications du 1er novembre 2018 3 L'article 109 dans sa teneur du 1er novembre 2018 s'applique aux demandes d'autorisation déposées après son entrée en vigueur.(70)
 
 ## Historique
 
@@ -1096,3 +1097,8 @@ n.t. : 85, 93, 93A/3, 96, 106
 |---|---|---|
 
 69\. a. : 1/8 (Arrêts de la chambre constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018)
+
+| 70. n. : 156/3; | 01.11.2018 | 19.01.2019 |
+|---|---|---|
+
+n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6
