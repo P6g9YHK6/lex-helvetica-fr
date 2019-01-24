@@ -9,8 +9,8 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [410.23](410.23%20Loi%20concernant%20les%20autorit%C3%A9s%20scolaires%20%28LAS%29.md) | Loi concernant les autorités scolaires | LAS | 2005-08-15 | 2014-08-01 |
-| [410.240](410.240%20Arr%C3%AAt%C3%A9%20concernant%20la%20fr%C3%A9quentation%20de%20l%27%C3%A9cole%20obligatoire.md) | Arrêté concernant la fréquentation de l'école obligatoire |  | 1986-02-19 | 2013-08-01 |
-| [410.241](410.241%20Arr%C3%AAt%C3%A9%20concernant%20le%20contr%C3%B4le%20de%20l%27enseignement%20priv%C3%A9.md) | Arrêté concernant le contrôle de l'enseignement privé |  | 1986-02-19 | 2013-08-01 |
+| [410.240](410.240%20Arr%C3%AAt%C3%A9%20concernant%20la%20fr%C3%A9quentation%20de%20l%27%C3%A9cole%20obligatoire.md) | Arrêté concernant la fréquentation de l'école obligatoire |  | 1986-02-19 | 2019-01-25 |
+| [410.241](410.241%20Arr%C3%AAt%C3%A9%20concernant%20le%20contr%C3%B4le%20de%20l%27enseignement%20priv%C3%A9.md) | Arrêté concernant le contrôle de l'enseignement privé |  | 1986-02-19 | 2019-01-25 |
 | [410.245](410.245%20Arr%C3%AAt%C3%A9%20r%C3%A9glementant%20l%27option%20accord%C3%A9e%20aux%20%C3%A9l%C3%A8ves%20de%203e%20et%204e%20ann%C3%A9es%20de%20l%27enseignement%20secondaire%E2%80%A6.md) | Arrêté réglementant l'option accordée aux élèves de 3e et 4e années de l'enseignement secondaire inférieur relative aux travaux manuels |  | 1989-08-01 | 1989-08-01 |
 | [410.246](410.246%20R%C3%A8glement%20de%20l%27informatique%20scolaire%20dans%20l%27enseignement%20obligatoire%20et%20postobligatoire%20%28RISE%29.md) | Règlement de l'informatique scolaire dans l'enseignement obligatoire et postobligatoire | RISE | 2003-07-07 | 2016-06-20 |
 | [410.247](410.247%20Arr%C3%AAt%C3%A9%20relatif%20au%20programme%20Sport-Arts-Etudes%20dans%20l%27enseignement%20obligatoire%20%28SAE-EO%29.md) | Arrêté relatif au programme Sport-Arts-Etudes dans l'enseignement obligatoire | SAE-EO | 2004-03-17 | 2015-08-17 |
