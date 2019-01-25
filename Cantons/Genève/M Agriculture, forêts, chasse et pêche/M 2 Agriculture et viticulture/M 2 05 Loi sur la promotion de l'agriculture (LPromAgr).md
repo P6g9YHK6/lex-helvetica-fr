@@ -4,7 +4,7 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2018-09-04"
+version_date: "2019-01-26"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -69,7 +69,7 @@ La culture et l’utilisation locale de matières premières renouvelables issue
 
 ### Art. 8 Modes de production <a id="art-8"></a>
 
-1 Le canton soutient les modes de production particulièrement respectueux de l'environnement et des espèces animales. 2 Il soutient également la production animale, le développement de l'élevage et les abattoirs de proximité, notamment en application de la législation fédérale en la matière.
+1 Le canton soutient les modes de production particulièrement respectueux de l'environnement et des espèces animales. 2 Sont en particulier favorisées les reconversions d’exploitations à l’agriculture biologique. (7) 3 Il soutient également la production animale, le développement de l'élevage et les abattoirs de proximité, notamment en application de la législation fédérale en la matière. (7)
 
 ## Chapitre III Promotion et commercialisation
 
@@ -268,3 +268,4 @@ Modifications :
 | 4. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 15.02.2014 | 15.02.2014 |
 | 5. n. : 6A | 29.01.2016 | 30.03.2016 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 04.09.2018 | 04.09.2018 |
+| 7. n. : (d. : 8/2 >> 8/3) 8/2 | 23.11.2018 | 26.01.2019 |
