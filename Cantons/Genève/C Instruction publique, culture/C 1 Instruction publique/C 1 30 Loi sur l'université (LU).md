@@ -4,7 +4,7 @@ nr: "C 1 30"
 title: "Loi sur l'université"
 short: "LU"
 link: "https://www.lexfind.ch/fe/de/tol/30877"
-version_date: "2018-05-01"
+version_date: "2019-01-26"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -181,7 +181,7 @@ L’université se dote d’un plan d’assurance qualité de l’enseignement, 
 
 #### Art. 27 Composition et mode de désignation <a id="art-27"></a>
 
-1 Le rectorat est composé d’une rectrice ou d’un recteur et de trois à cinq vice-rectrices ou vice-recteurs. 2 La rectrice ou le recteur est désigné par l’assemblée de l’université après consultation du conseil d’orientation stratégique et nommé par le Conseil d’Etat. Son mandat est de quatre ans, renouvelable. En cas de vacance anticipée, le mandat de la nouvelle rectrice ou du nouveau recteur court jusqu’à la fin de la période suivante. 3 Le Conseil d’Etat peut révoquer la rectrice ou le recteur. 4 Le Conseil d’Etat fixe dans un règlement les droits et les devoirs, les conditions d’engagement, de fin de mandat, et de retour, le cas échéant, à leur activité antérieure des membres du rectorat, et les conditions de la révocation de la rectrice ou du recteur.(6) 5 Les articles 16, alinéa 1, 17, alinéas 1 et 2, 19 à 20, 22, alinéa 1, 24, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux membres du rectorat. Les articles 16, alinéa 3, et 23 ne sont applicables qu'au recteur.(7)
+1 Le rectorat est composé d’une rectrice ou d’un recteur et de trois à cinq vice-rectrices ou vice-recteurs. 2 La rectrice ou le recteur est désigné par l’assemblée de l’université après consultation du conseil d’orientation stratégique et nommé par le Conseil d’Etat. Son mandat est de quatre ans, renouvelable. En cas de vacance anticipée, le mandat de la nouvelle rectrice ou du nouveau recteur court jusqu’à la fin de la période suivante. 3 Le Conseil d’Etat peut révoquer la rectrice ou le recteur. 4 Le Conseil d’Etat fixe dans un règlement les droits et les devoirs, les conditions d’engagement, de fin de mandat, et de retour, le cas échéant, à leur activité antérieure des membres du rectorat, et les conditions de la révocation de la rectrice ou du recteur.(6) 5 Les articles 16, alinéa 1, 17, alinéas 1 et 2, 19, 20, 24, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux membres du rectorat. Les articles 16, alinéa 3, et 23 ne sont applicables qu’au recteur.(8)
 
 #### Art. 28 Attributions de la rectrice ou du recteur <a id="art-28"></a>
 
@@ -307,9 +307,9 @@ Sous la direction de la rectrice ou du recteur, le rectorat assure le pilotage s
 
 3 Le comité d’audit peut être saisi par le Conseil d’Etat de questions relevant de son expérience et de son expertise. 4 Le comité d’audit rend semestriellement un rapport au Conseil d’Etat et au rectorat.
 
-#### Art. 36A(7) Loi sur l’organisation des institutions de droit public <a id="art-36a"></a>
+#### Art. 36A(8) Loi sur l’organisation des institutions de droit public <a id="art-36a"></a>
 
-Les articles 15 à 17, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables au conseil d’orientation stratégique, au comité d’éthique et de déontologie et au comité d’audit, à l'exception de l'article 21, alinéa 2, qui n'est pas applicable au conseil d'orientation stratégique.
+Les articles 15 à 17, 19 à 21, 23 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables au conseil d’orientation stratégique, au comité d’éthique et de déontologie et au comité d’audit, à l’exception de l’article 21, alinéa 2, qui n’est pas applicable au conseil d’orientation stratégique.
 
 ### Section 7 Unités principales d’enseignement et de recherche
 
@@ -421,3 +421,4 @@ n.t. : 12/1, 12/2, 13/2, 18/2, 20/1 phr. 1, 21/1, 21/2, 22, 23/2, 23/4, 24/5, 25
 
 | 7. n. : 27/5, 36A | 22.09.2017 | 01.05.2018 |
 |---|---|---|
+| 8. n.t. : 27/5, 36A | 23.11.2018 | 26.01.2019 |
