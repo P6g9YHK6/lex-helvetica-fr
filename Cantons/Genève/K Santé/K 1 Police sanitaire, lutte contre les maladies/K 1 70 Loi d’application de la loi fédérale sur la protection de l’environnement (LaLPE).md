@@ -4,7 +4,7 @@ nr: "K 1 70"
 title: "Loi d’application de la loi fédérale sur la protection de l’environnement"
 short: "LaLPE"
 link: "https://www.lexfind.ch/fe/de/tol/31197"
-version_date: "2015-03-21"
+version_date: "2019-01-26"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 2 octobre 1997
 
 (Entrée en vigueur : 1er janvier 1998)
 
-Le GRAND CONSEIL de la République et canton de Genève vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et ses ordonnances d’exécution; vu l’article 157 de la constitution de la République et canton de Genève, du 14 octobre 2012, (11) décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur la protection de l’environnement, du 7 octobre 1983, et ses ordonnances d’exécution; vu l’article 157 de la constitution de la République et canton de Genève, du 14 octobre 2012, (11) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -120,6 +120,49 @@ Dans les limites de ses compétences, le canton met en œuvre des instruments é
 
 Le département est habilité à effectuer les visites, les prélèvements et les enquêtes nécessaires dans les limites de la présente loi et de ses règlements d'exécution, sur l'ensemble du territoire cantonal.
 
+## Chapitre VIA(12) Dispositif d’urgence en cas de pics de pollution atmosphérique
+
+### Art. 15C(12) Disposition générale <a id="art-15c"></a>
+
+1 En cas de pics de pollution atmosphérique, le Conseil d’Etat prend les mesures d’urgence pour réduire les concentrations dans l’air du polluant concerné. Ces mesures sont progressives en fonction du niveau de pollution, dont les seuils sont fixés dans le règlement d’application. Elles sont regroupées en 3 niveaux d’alerte. 2 Le Conseil d’Etat préconise également, à titre préventif, d’autres mesures permettant de limiter la pollution. 3 Le Conseil d’Etat informe régulièrement la population de la situation de pollution de l’air. 4 L’annonce des niveaux d’alerte et des mesures mises en place est faite notamment par le biais des médias, des panneaux de signalisation, des publications en ligne et des réseaux sociaux.
+
+### Art. 15D(12) Circulation différenciée <a id="art-15d"></a>
+
+1 En cas de pics de pollution aux particules fines, à l’ozone ou aux oxydes d’azote, le Conseil d’Etat applique des restrictions temporaires de circulation des véhicules en fonction de leurs performances environnementales. Des exceptions à cette restriction de circulation sont prévues dans le règlement d’application. 2 Ces restrictions temporaires s’appliquent à l’intérieur du périmètre de la moyenne ceinture routière, telle que définie par l’article 6, alinéa 2, de la loi pour une mobilité cohérente et équilibrée, du 5 juin 2016. 3 Ces restrictions temporaires s’appliquent à tous les véhicules motorisés circulant dans les zones visées à l’alinéa 2, y compris aux véhicules qui ne sont pas immatriculés dans le canton de Genève. 4 La définition des classes de véhicules motorisés en fonction de leurs performances environnementales se fait sur la base des normes Euro. Le règlement d’application définit au minimum 5 classes, le système d’identification des véhicules par le biais de macarons, ainsi que les modalités de mise en œuvre de ce dispositif de macarons. 5 Les véhicules sans macaron ont interdiction de circuler dans les zones définies à l’alinéa 2. Ils peuvent emprunter le réseau autoroutier.
+
+### Art. 15E(12) Niveau d’alerte 1 <a id="art-15e"></a>
+
+Lorsque le premier niveau d’alerte est activé (niveau 1), le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
+
+- a) la limitation de la vitesse sur l’autoroute de contournement à 80 km/h;
+- b) la circulation différenciée de la classe 1 des véhicules définie dans le règlement d’application.
+
+### Art. 15F(12) Niveau d’alerte 2 <a id="art-15f"></a>
+
+Lorsque le deuxième niveau d’alerte est activé (niveau 2), outre les mesures définies à l’article 15E, le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
+
+- a) la gratuité de tous les billets de l’offre de transport Unireso dès le lendemain de l’annonce du niveau d’alerte. Les titulaires d’abonnement ne peuvent prétendre ni à un remboursement ni à un dédommagement;
+- b) la communication d’un avis intercantonal de pollution aux médias;
+- c) la circulation différenciée de la classe 2 des véhicules polluants définie dans le règlement d’application.
+
+### Art. 15G(12) Niveau d’alerte 3 <a id="art-15g"></a>
+
+Lorsque le troisième niveau d’alerte est activé (niveau 3), outre les mesures prévues aux articles 15E et 15F, le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
+
+- a) l’interdiction des feux en plein air et des feux de confort;
+- b) la circulation différenciée de la classe 3 des véhicules définie dans le règlement d’application.
+
+### Art. 15H(12) Exécution <a id="art-15h"></a>
+
+1 Sont chargés de veiller à l’application des mesures d’urgence ordonnées par le Conseil d’Etat en cas de pics de pollution :
+
+- a) les fonctionnaires de la police cantonale appartenant à un service de gendarmerie au sens de l’article 15 de la loi sur la police, du 9 septembre 2014;
+- b) les agents de la police municipale. 2 Tout contrevenant est passible d’une contravention de 500 francs au plus. 3 Le Conseil d’Etat fixe dans un règlement d’application les modalités nécessaires à l’exécution de ces restrictions temporaires de la circulation motorisée en cas de pics de pollution de l’air.
+
+### Art. 15I(12) Coordination <a id="art-15i"></a>
+
+Le Conseil d’Etat coordonne l’application des mesures avec les autorités vaudoises et françaises du Grand Genève et a pour objectif d’harmoniser les mesures et les niveaux d’alerte avec les autorités précitées.
+
 ## Chapitre VII(6) Mesures administratives, sanctions, émoluments, frais et voies de recours
 
 ## Section 1(6) Mesures administratives
@@ -142,7 +185,7 @@ A moins que des lois spéciales n'en disposent autrement, le département peut o
 
 ### Art. 18(6) Amendes administratives <a id="art-18"></a>
 
-1 A moins que des lois spéciales n'en disposent autrement, est passible d'une amende administrative de 200 F à 400 000 F tout contrevenant :
+1 A moins que des lois spéciales n'en disposent autrement, est passible d'une amende administrative de 200 francs à 400 000 francs tout contrevenant :
 
 - a) à la présente loi;
 - b) aux règlements et arrêtés édictés en vertu de la présente loi;
@@ -218,3 +261,4 @@ Modifications :
 | 9. n.t. : rectification selon 7C/1, B 2 05 (25) | 01.01.2011 | 01.01.2011 |
 | 10. n. : 18/2, 18/3 | 13.10.2011 | 07.11.2012 |
 | 11. n.t. : 2°cons. | 23.01.2015 | 21.03.2015 |
+| 12. n. : chap. VIA, 15C, 15D, 15E, 15F, 15G, 15H, 15I | 23.11.2018 | 26.01.2019 |

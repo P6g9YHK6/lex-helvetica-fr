@@ -4,7 +4,7 @@ nr: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 short: "LOIDP"
 link: "https://www.lexfind.ch/fe/de/tol/32050"
-version_date: "2018-07-28"
+version_date: "2019-01-26"
 type: "Loi"
 in_force_since: "2018-05-01"
 source_format: "pdf"
@@ -240,7 +240,7 @@ Les institutions sont soumises aux dispositions de :
 
 ### Art. 32 Projet de budget <a id="art-32"></a>
 
-1 Le projet de budget des institutions est soumis à l’approbation du Conseil d’Etat. 2 Le Conseil d’Etat peut fixer des exigences de forme relatives à l’élaboration du projet de budget. Ces exigences peuvent être différentes selon les institutions.
+1 Le projet de budget des institutions est soumis à l’approbation du Conseil d’Etat sauf dans le cas où la loi spéciale prévoit une approbation par le Grand Conseil. (3) 2 Le Conseil d’Etat peut fixer des exigences de forme relatives à l’élaboration du projet de budget. Ces exigences peuvent être différentes selon les institutions.
 
 ### Art. 33 Etats financiers <a id="art-33"></a>
 
@@ -387,3 +387,4 @@ Modifications :
 | 1. n.t. : rectification selon 216A/3a, B 1 01 (55/7) | 27.04.2018 | 27.04.2018 |
 |---|---|---|
 | 2. n. : (d. : 17/1b-c >> 17/1c-d) 17/1b | 24.05.2018 | 28.07.2018 |
+| 3. n.t. : 32/1 | 23.11.2018 | 26.01.2019 |

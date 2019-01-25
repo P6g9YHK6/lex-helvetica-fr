@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2018-11-15"
+version_date: "2019-01-26"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -161,7 +161,7 @@ Séance d’ouverture de la législature L’ordre du jour de la séance d’ouv
 - b) appel nominal des députés;
 - c) prestation de serment des députés;
 - d) discours du président du Grand Conseil;
-- e) prestation de serment des conseillers d’Etat, selon la formule suivante : « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève, d’observer et de faire observer scrupuleusement la constitution et les lois, sans jamais perdre de vue que mes fonctions ne sont qu’une délégation de la suprême autorité du peuple; de maintenir l’indépendance et l’honneur de la République, de même que la sûreté et la liberté de tous les citoyens; d’être assidu aux séances du Conseil et d’y donner mon avis impartialement et sans aucune acception de personnes; d’observer tous les devoirs que nous impose notre union à la Confédération suisse et d’en maintenir, de tout mon pouvoir, l’honneur, l’indépendance et la prospérité. »; (105)
+- e) prestation de serment des conseillers d’Etat, selon la formule suivante : « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève, d’observer et de faire observer scrupuleusement la constitution et les lois, sans jamais perdre de vue que mes fonctions ne sont qu’une délégation de la suprême autorité du peuple; de maintenir l’indépendance et l’honneur de la République, de même que la sûreté et la liberté de tous les citoyens; d’être assidu aux séances du Conseil et d’y donner mon avis impartialement et sans aucune acception de personnes; d’observer tous les devoirs que nous impose notre union à la Confédération suisse et d’en maintenir, de tout mon pouvoir, l’honneur, l’indépendance et la prospérité; de ne solliciter, ni d’accepter, pour moi ou pour autrui, ni directement, ni indirectement, aucun don, avantage ou promesse en raison de ma fonction et de ma situation officielle. »;(131)
 - f) discours du président du Conseil d’Etat. 2 La séance est levée aussitôt après.
 
 ## Chapitre IV Députés
@@ -1876,3 +1876,5 @@ Modifications :
 129\. n.t. : 107A/5c 27.04.2018 30.06.2018
 
 130\. n.t. : rectification selon 7C/1, B 2 05 (107/3b, 107/3c) 15.11.2018 15.11.2018
+
+131\. n.t. : 19/1e 22.11.2018 26.01.2019
