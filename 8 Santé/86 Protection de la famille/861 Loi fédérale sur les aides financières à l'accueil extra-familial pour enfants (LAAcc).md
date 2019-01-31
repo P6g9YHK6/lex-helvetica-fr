@@ -2,34 +2,35 @@
 sr: "861"
 title: "Loi fédérale du 4 octobre 2002 sur les aides financières à l'accueil extra-familial pour enfants (LAAcc)"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/31"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20180701/fr"
-version_date: "2018-07-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2003/31/20190201/fr"
+version_date: "2019-02-01"
 type: "Loi fédérale"
 adopted: "2002-10-04"
 in_force_since: "2003-02-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Loi fédérale sur les aides financières à l’accueil extra-familial pour enfants 
+# Loi fédérale sur les aides financières à l’accueil extra-familial pour enfants
 
-## (LAAcc)[^laacc_1-1]
+(LAAcc)**[^preface-1]**
 
-du 4 octobre 2002 (Etat le 1<sup>er</sup> juillet 2018)
+du 4 octobre 2002 (Etat le 1<sup>er</sup> février 2019)
+
+[^preface-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 116, al. 1, de la Constitution[^laacc_1-2], vu le rapport de la Commission de la sécurité sociale et de la santé publique du Conseil national du 22 février 2002[^laacc_1-3], vu l’avis du Conseil fédéral du 27 mars 2002[^laacc_1-4],
+vu l’art. 116, al. 1, de la Constitution[^preamble-1],<br>vu le rapport de la Commission de la sécurité sociale et de la santé publique <br>du Conseil national du 22 février 2002[^preamble-2],<br>vu l’avis du Conseil fédéral du 27 mars 2002[^preamble-3],
 
 arrête:
 
-[^laacc_1-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
-[^laacc_1-2]: RS 101 
-[^laacc_1-3]: FF 2002 3925 
-[^laacc_1-4]: FF 2002 3970 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2002** 3925](https://fedlex.data.admin.ch/eli/fga/2002/624)
+[^preamble-3]: [FF **2002** 3970](https://fedlex.data.admin.ch/eli/fga/2002/627)
 
-## Section 1[^section_15_but_et_mesures-1] But et mesures
+## Section 1**[^section_1_but_et_mesures-1]** But et mesures
 
-[^section_15_but_et_mesures-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+[^section_1_but_et_mesures-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er </sup>juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
 ### Art. 1 <a id="art-1"></a>
 
@@ -41,13 +42,11 @@ arrête:
 - b. à l’augmentation des subventions cantonales et communales à l’accueil extra-familial pour enfants, à condition que les frais à la charge des parents pour la garde des enfants par des tiers puissent ainsi être réduits;
 - c. aux projets visant une meilleure adéquation de l’offre d’accueil extra-familial aux besoins des parents.
 
-## Section 2 Aides financières à la création de places d’accueil extra-familial pour enfants et aux projets à caractère novateur[^section_2-1] 
+## Section 2 Aides financières à la création de places d’accueil extra-familial pour enfants et aux projets à caractère novateur**[^section_2_aides_financières_à_la_créatio-1]**
 
-[^section_2-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+[^section_2_aides_financières_à_la_créatio-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-### Art. 2 <a id="art-2"></a>
-
-Bénéficiaires
+### Art. 2 Bénéficiaires <a id="art-2"></a>
 
 <sup>1</sup> Les aides financières peuvent être allouées:
 
@@ -58,11 +57,9 @@ Bénéficiaires
 
 <sup>2</sup> Les aides financières sont destinées en priorité aux structures nouvelles. Elles peuvent être allouées également aux structures existantes qui augmentent leur offre de façon significative.
 
-[^art_2-1]: Introduite par le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011 (RO 2011 307; FF 2010 1483). 
+[^art_2-1]: Introduite par le ch. I de la LF du 1<sup>er</sup> oct. 2010, en vigueur depuis 1<sup>er</sup> fév. 2011 ([RO **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [FF **2010** 1483](https://fedlex.data.admin.ch/eli/fga/2010/288)).
 
-### Art. 3 <a id="art-3"></a>
-
-Conditions
+### Art. 3 Conditions <a id="art-3"></a>
 
 <sup>1</sup> Les aides financières peuvent être octroyées aux structures d’accueil collectif de jour et d’accueil parascolaire aux conditions suivantes:
 
@@ -77,24 +74,21 @@ Conditions
 
 <sup>3</sup> Les aides financières aux projets à caractère novateur peuvent être octroyées aux conditions suivantes:
 
-- a. le projet a valeur de modèle pour le développement de l’accueil extrafamilial pour enfants d’âge préscolaire et contribue à la création de places d’accueil; b. le projet bénéficie d’un soutien financier des cantons ou des communes où il sera réalisé;
+- a. le projet a valeur de modèle pour le développement de l’accueil extra-familial pour enfants d’âge préscolaire et contribue à la création de places d’accueil;
+- b. le projet bénéficie d’un soutien financier des cantons ou des communes où il sera réalisé;
 - c. les cantons ou les communes qui déposent une demande d’aides financières ou soutiennent financièrement le projet réalisé par un tiers, fournissent au total une participation financière à l’accueil extra-familial pour enfants d’âge préscolaire au moins aussi élevée que pendant l’année civile précédant le début du projet.[^art_3-2]
 
 <sup>4</sup> Les aides financières ne sont allouées que si les cantons, les collectivités locales de droit public, les employeurs ou d’autres tiers fournissent une participation financière appropriée.[^art_3-3]
 
-[^art_3-1]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011 (RO 2011 307; FF 2010 1483). 
-[^art_3-2]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011 (RO 2011 307; FF 2010 1483). 
-[^art_3-3]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+[^art_3-1]: Nouvelle teneur selon le ch. I de la LF du 1<sup>er</sup> oct. 2010, en vigueur depuis 1<sup>er</sup> fév. 2011 ([RO **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [FF **2010** 1483](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_3-2]: Introduit par le ch. I de la LF du 1<sup>er</sup> oct. 2010, en vigueur depuis 1<sup>er</sup> fév. 2011 ([RO **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [FF **2010** 1483](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_3-3]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-## Section 2a[^section_2a11-1]
+## Section 2*a***[^section_2a_aides_financières_à_l_augment-1]** Aides financières à l’augmentation des subventions et aux projets visant une meilleure adéquation de l’offre d’accueil extra-familial aux besoins des parents
 
-[^section_2a11-1]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+[^section_2a_aides_financières_à_l_augment-1]: Introduite par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-## Aides financières à l’augmentation des subventions et aux projets visant une meilleure adéquation de l’offre d’accueil extra-familial aux besoins des parents 
-
-### Art. 3a <a id="art-3a"></a>
-
-Aides financières à l’augmentation des subventions cantonales et communales à l’accueil extra-familial pour enfants
+### Art. 3*a* Aides financières à l’augmentation des subventions cantonales et communales à l’accueil extra-familial pour enfants <a id="art-3a"></a>
 
 <sup>1</sup> Les aides financières à l’augmentation des subventions cantonales et communales à l’accueil extra-familial pour enfants peuvent être octroyées aux cantons qui garantissent l’augmentation de la somme des subventions versées par le canton et les communes à l’accueil extra-familial pour enfants dans le but de réduire les frais à la charge des parents pour la garde des enfants par des tiers. L’année civile précédant l’octroi des aides financières sert de référence pour la comparaison. Les contributions des employeurs à l’augmentation des subventions sont prises en compte si elles sont prescrites légalement par les cantons ou les communes.
 
@@ -102,9 +96,7 @@ Aides financières à l’augmentation des subventions cantonales et communales 
 
 <sup>3</sup> Elles ne peuvent être octroyées à un canton donné qu’une fois pendant la durée de validité de la présente loi.
 
-### Art. 3b <a id="art-3b"></a>
-
-Aides financières aux projets visant une meilleure adéquation de l’offre d’accueil extra-familial aux besoins des parents
+### Art. 3*b* Aides financières aux projets visant une meilleure adéquation de l’offre d’accueil extra-familial aux besoins des parents <a id="art-3b"></a>
 
 <sup>1</sup> Les aides financières aux projets visant une meilleure adéquation de l’offre d’accueil extra-familial aux besoins des parents peuvent être octroyées aux cantons, aux communes, à d’autres personnes morales et aux personnes physiques.
 
@@ -116,15 +108,13 @@ Aides financières aux projets visant une meilleure adéquation de l’offre d�
 
 <sup>3</sup> Les projets doivent satisfaire aux exigences cantonales de qualité.
 
-## Section 2b Moyens à disposition, calcul et durée des aides financières[^section_2b_moyens_à_disposition_calcul_e-1] 
+## Section 2*b* Moyens à disposition, calcul et durée des aides financières**[^section_2b_moyens_à_disposition_calcul_e-1]**
 
-[^section_2b_moyens_à_disposition_calcul_e-1]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+[^section_2b_moyens_à_disposition_calcul_e-1]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-### Art. 4 <a id="art-4"></a>
+### Art. 4 Moyens à disposition <a id="art-4"></a>
 
-Moyens à disposition
-
-<sup>1</sup> L’Assemblée fédérale vote deux crédits d’engagement pluriannuels distincts pour les aides financières visées aux sections 2 (art. 2 et 3) et 2a (art. 3a et 3b).[^art_4-1]
+<sup>1</sup> L’Assemblée fédérale vote deux crédits d’engagement pluriannuels distincts pour les aides financières visées aux sections 2 (art. 2 et 3) et 2*a* (art. 3*a* et 3*b*).[^art_4-1]
 
 <sup>2</sup> …[^art_4-2]
 
@@ -132,13 +122,11 @@ Moyens à disposition
 
 <sup>3</sup> Si les aides demandées excèdent les moyens à disposition, le Département fédéral de l’intérieur édicte un ordre de priorité en s’efforçant de répartir ces derniers de manière équilibrée entre les régions.
 
-[^art_4-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
-[^art_4-2]: Abrogé par le ch. I de la LF du 16 juin 2017, avec effet au 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
-[^art_4-3]: Introduit par le ch. I de la LF du 1er oct. 2010 (RO 2011 307; FF 2010 1483). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+[^art_4-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_4-2]: Abrogé par le ch. I de la LF du 16 juin 2017, avec effet au 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_4-3]: Introduit par le ch. I de la LF du 1<sup>er</sup> oct. 2010 ([RO **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [FF **2010** 1483](https://fedlex.data.admin.ch/eli/fga/2010/288)). Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-### Art. 5[^art_5-1] <a id="art-5"></a>
-
-Calcul et durée des aides financières
+### Art. 5[^art_5-1] Calcul et durée des aides financières <a id="art-5"></a>
 
 <sup>1</sup> Les aides financières allouées aux structures d’accueil collectif de jour et d’accueil parascolaire couvrent un tiers au plus des frais d’investissement et d’exploitation. Elles ne peuvent excéder 5000 francs par place et par an.
 
@@ -146,23 +134,21 @@ Calcul et durée des aides financières
 
 <sup>3</sup> Les aides financières aux projets à caractère novateur couvrent un tiers au plus des coûts du projet, y compris les coûts relatifs à son évaluation.
 
-<sup>3bis</sup> Les aides financières selon l’art. 3a sont octroyées pendant les trois premières années de l’augmentation des subventions. Elles couvrent 65 % de l’augmentation des subventions au cours de la première année, 35 % au cours de la deuxième année et 10 % au cours de la troisième année.[^art_5-2]
+<sup>3bis</sup> Les aides financières selon l’art. 3*a* sont octroyées pendant les trois premières années de l’augmentation des subventions. Elles couvrent 65 % de l’augmentation des subventions au cours de la première année, 35 % au cours de la deuxième année et 10 % au cours de la troisième année.[^art_5-2]
 
-<sup>3ter</sup> Les aides financières selon l’art. 3b couvrent la moitié au plus des coûts du projet, y compris les coûts relatifs à son évaluation.[^art_5-3]
+<sup>3ter</sup> Les aides financières selon l’art. 3*b* couvrent la moitié au plus des coûts du projet, y compris les coûts relatifs à son évaluation.[^art_5-3]
 
 <sup>4</sup> Les aides financières sont accordées pendant trois ans au plus.
 
-[^art_5-1]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011 (RO 2011 307; FF 2010 1483). 
-[^art_5-2]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
-[^art_5-3]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+[^art_5-1]: Nouvelle teneur selon le ch. I de la LF du 1<sup>er</sup> oct. 2010, en vigueur depuis 1<sup>er</sup> fév. 2011 ([RO **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [FF **2010** 1483](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_5-2]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_5-3]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-## Section 3 Procédure[^section_3_procédure19-1]
+## Section 3 Procédure**[^section_3_procédure-1]**
 
-[^section_3_procédure19-1]: Nouvelle teneur selon le ch. 121 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000). 
+[^section_3_procédure-1]: Nouvelle teneur selon le ch. 121 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
-### Art. 6[^art_6-1] <a id="art-6"></a>
-
-Demandes d’aides financières
+### Art. 6[^art_6-1] Demandes d’aides financières <a id="art-6"></a>
 
 <sup>1</sup> Les demandes d’aides financières doivent être adressées à l’Office fédéral des assurances sociales (OFAS).
 
@@ -172,17 +158,15 @@ Demandes d’aides financières
 
 <sup>4</sup> Les personnes physiques, les cantons, les communes et les autres personnes morales doivent déposer leur demande avant le début du projet à caractère novateur.
 
-<sup>5</sup> Les cantons doivent déposer leur demande d’aide financière au sens de l’art. 3a avant l’augmentation des subventions cantonales et communales à l’accueil extrafamilial pour enfants.[^art_6-2]
+<sup>5</sup> Les cantons doivent déposer leur demande d’aide financière au sens de l’art. 3*a* avant l’augmentation des subventions cantonales et communales à l’accueil extra-familial pour enfants.[^art_6-2]
 
-<sup>6</sup> Les cantons, les communes, les autres personnes morales et les personnes physiques doivent déposer leur demande d’aide financière au sens de l’art. 3b avant le début du projet. Un avis des cantons concernés est joint à la demande lorsque celleci n’émane pas d’un canton.[^art_6-3]
+<sup>6</sup> Les cantons, les communes, les autres personnes morales et les personnes physiques doivent déposer leur demande d’aide financière au sens de l’art. 3*b* avant le début du projet. Un avis des cantons concernés est joint à la demande lorsque celle-ci n’émane pas d’un canton.[^art_6-3]
 
-[^art_6-1]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011 (RO 2011 307; FF 2010 1483). 
-[^art_6-2]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
-[^art_6-3]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+[^art_6-1]: Nouvelle teneur selon le ch. I de la LF du 1<sup>er</sup> oct. 2010, en vigueur depuis 1<sup>er</sup> fév. 2011 ([RO **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [FF **2010** 1483](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_6-2]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_6-3]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-### Art. 7[^art_7-1] <a id="art-7"></a>
-
-Décision et contrat de prestations[^art_7-2]
+### Art. 7[^art_7-1] Décision et contrat de prestations[^art_7-2] <a id="art-7"></a>
 
 <sup>1</sup> L’OFAS statue par voie de décision sur les demandes déposées par les structures d’accueil collectif de jour, les structures d’accueil parascolaire et les structures coordonnant l’accueil familial de jour; il consulte au préalable l’autorité cantonale compétente.
 
@@ -190,9 +174,9 @@ Décision et contrat de prestations[^art_7-2]
 
 <sup>3</sup> L’OFAS statue par voie de décision sur les demandes d’aides financières à l’augmentation des subventions à l’accueil extra-familial pour enfants et aux projets visant une meilleure adéquation de l’offre d’accueil extra-familial aux besoins des parents.[^art_7-3]
 
-[^art_7-1]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2010, en vigueur depuis 1er fév. 2011 (RO 2011 307; FF 2010 1483). 
-[^art_7-2]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
-[^art_7-3]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+[^art_7-1]: Nouvelle teneur selon le ch. I de la LF du 1<sup>er</sup> oct. 2010, en vigueur depuis 1<sup>er</sup> fév. 2011 ([RO **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [FF **2010** 1483](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_7-2]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_7-3]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
 ## Section 4 Evaluation
 
@@ -202,25 +186,25 @@ Les effets de la présente loi font l’objet d’une évaluation régulière.
 
 ## Section 5 Dispositions finales
 
-### Art. 9[^art_9-1] <a id="art-9"></a>
-
-Dispositions d’exécution
+### Art. 9[^art_9-1] Dispositions d’exécution <a id="art-9"></a>
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 
-[^art_9-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+[^art_9-1]: Nouvelle teneur selon le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-### Art. 9a[^art_9a-1] <a id="art-9a"></a>
-
-Disposition transitoire de la modification du 16 juin 2017
+### Art. 9*a*[^art_9a-1] Disposition transitoire de la modification du 16 juin 2017 <a id="art-9a"></a>
 
 L’OFAS octroie des aides financières au sens de la section 2 (art. 2 et 3) jusqu’au 31 janvier 2019 au plus tard.
 
-[^art_9a-1]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+[^art_9a-1]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
 
-### Art. 10 <a id="art-10"></a>
+### Art. 9b[^art_9b-1] Prolongation du délai prévu à l’art. 9*a* <a id="art-9b"></a>
 
-Référendum, durée de validité et entrée en vigueur
+Le délai prévu à l’art. 9*a* est prolongé jusqu’au 31 janvier 2023.
+
+[^art_9b-1]: Introduit par le ch. I de la LF du 28 sept. 2018, en vigueur depuis le 1<sup>er</sup> fév. 2019 ([RO **2019** 349](https://fedlex.data.admin.ch/eli/oc/2019/58); [FF **2018** 3453](https://fedlex.data.admin.ch/eli/fga/2018/1271)[3479](https://fedlex.data.admin.ch/eli/fga/2018/1274)).
+
+### Art. 10 Référendum, durée de validité et entrée en vigueur <a id="art-10"></a>
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
@@ -234,6 +218,9 @@ Référendum, durée de validité et entrée en vigueur
 
 <sup>6</sup> La durée de validité de la présente loi est prolongée de cinq ans à compter de l’entrée en vigueur de la modification du 16 juin 2017.[^art_10-3]
 
-[^art_10-1]: Introduit par le ch. I de la LF du 1er oct. 2010, en vigueur depuis le 1er fév. 2011 (RO 2011 307; FF 2010 1483). 
-[^art_10-2]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er fév. 2015 (RO 2015 513; FF 2014 6369 6393). 
-[^art_10-3]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1er juil. 2018 (RO 2018 2247; FF 2016 6161). 
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2003[^art_10-4]
+
+[^art_10-1]: Introduit par le ch. I de la LF du 1<sup>er</sup> oct. 2010, en vigueur depuis le 1<sup>er</sup> fév. 2011 ([RO **2011** 307](https://fedlex.data.admin.ch/eli/oc/2011/47); [FF **2010** 1483](https://fedlex.data.admin.ch/eli/fga/2010/288)).
+[^art_10-2]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1<sup>er</sup> fév. 2015 ([RO **2015** 513](https://fedlex.data.admin.ch/eli/oc/2015/70); [FF **2014** 6369](https://fedlex.data.admin.ch/eli/fga/2014/1496)[6393](https://fedlex.data.admin.ch/eli/fga/2014/1499)).
+[^art_10-3]: Introduit par le ch. I de la LF du 16 juin 2017, en vigueur depuis le 1<sup>er</sup> juil. 2018 ([RO **2018** 2247](https://fedlex.data.admin.ch/eli/oc/2018/315); [FF **2016** 6161](https://fedlex.data.admin.ch/eli/fga/2016/1225)).
+[^art_10-4]: ACF du 9 déc. 2002
