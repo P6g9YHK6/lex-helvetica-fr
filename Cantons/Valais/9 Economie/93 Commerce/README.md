@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -35,3 +35,4 @@
 | [935.700](935.700%20R%C3%A8glement%20sur%20le%20Fonds%20du%20sport%20%28RFdS%29.md) | Règlement sur le Fonds du sport | RFdS | 1998-06-10 | 2018-12-01 ([VS 2018-073](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/526/pdf_file)) |
 | [935.701](935.701%20R%C3%A8glement%20concernant%20l%27utilisation%20des%20fonds%20mis%20%C3%A0%20disposition%20par%20la%20Loterie%20de%20la%20Suisse%E2%80%A6%20%28RFdna%29.md) | Règlement concernant l'utilisation des fonds mis à disposition par la Loterie de la Suisse romande en vue de venir en aide aux victimes de dommages non assurables causés par les forces de la nature | RFdna | 2006-04-28 | 2018-01-24 ([VS 2018-012](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/388/pdf_file)) |
 | [935.703](935.703%20R%C3%A8glement%20fixant%20les%20modalit%C3%A9s%20d%27attribution%20d%27aides%20financi%C3%A8re%20du%20fonds%20du%20sport%20aux%20centres%E2%80%A6.md) | Règlement fixant les modalités d'attribution d'aides financière du fonds du sport aux centres de sports à caractère national |  | 2009-01-01 | 2009-01-01 |
+| [935.51-1](935.51-1%20Accord%20compl%C3%A9mentaire%20%C3%A0%20la%20convention%20intercantonale%20sur%20la%20surveillance%2C%20l%27autorisation%E2%80%A6.md) | Accord complémentaire à la convention intercantonale du 7 janvier 2005 sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse |  | 2019-02-01 | 2019-02-01 ([VS 2019-046](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/630/pdf_file)) |
