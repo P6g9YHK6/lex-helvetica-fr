@@ -10,5 +10,5 @@
 |---|---|---|---|---|
 | [700.11](700.11%20LOI%20sur%20l%27am%C3%A9nagement%20du%20territoire%20et%20les%20constructions%20%28LATC%29.md) | LOI sur l'aménagement du territoire et les constructions | LATC | 2004-12-01 | 2018-09-01 |
 | [700.11.1](700.11.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27am%C3%A9nagement%20du%20territoire%20et%20les%20constructions%20%28RLATC%29.md) | RÈGLEMENT d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions | RLATC | 2004-12-01 | 2018-09-01 |
-| [700.11.2](700.11.2%20R%C3%88GLEMENT%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28RLAT%29.md) | RÈGLEMENT sur l'aménagement du territoire | RLAT | 2018-09-01 | 2018-09-01 |
+| [700.11.2](700.11.2%20R%C3%88GLEMENT%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28RLAT%29.md) | RÈGLEMENT sur l'aménagement du territoire | RLAT | 2018-09-01 | 2019-02-01 |
 | [700.93](700.93%20CONVENTION%20instituant%20le%20Groupement%20local%20de%20coop%C3%A9ration%20transfrontali%C3%A8re%20Projet%E2%80%A6%20%28C-Agglo%29.md) | CONVENTION instituant le Groupement local de coopération transfrontalière "Projet d'agglomération franco-valdo-genevois", en vue d'en assurer la gouvernance | C-Agglo | 2012-10-01 | 2012-10-01 |
