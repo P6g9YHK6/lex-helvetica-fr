@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [153.01](153.01%20Loi%20sur%20le%20personnel%20%28LPers%29.md) | Loi sur le personnel | LPers | 2005-07-01 | 2017-01-01 ([BE 16-048](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2879/pdf_file)) |
+| [153.01](153.01%20Loi%20sur%20le%20personnel%20%28LPers%29.md) | Loi sur le personnel | LPers | 2005-07-01 | 2019-02-01 ([BE 19-003](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3325/pdf_file)) |
 | [153.011.1](153.011.1%20Ordonnance%20sur%20le%20personnel%20%28OPers%29.md) | Ordonnance sur le personnel | OPers | 2006-08-01 | 2019-01-01 ([BE 18-073](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3261/pdf_file)) |
 | [153.011.2](153.011.2%20Ordonnance%20sur%20le%20placement%20du%20personnel%20%28OPlac%29.md) | Ordonnance sur le placement du personnel | OPlac | 2006-09-01 | 2014-08-01 |
 | [153.011.4](153.011.4%20Ordonnance%20sur%20le%20statut%20des%20agents%20et%20agentes%20infiltr%C3%A9s.md) | Ordonnance sur le statut des agents et agentes infiltrés |  | 2011-01-01 | 2011-01-01 |
