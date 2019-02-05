@@ -22,7 +22,7 @@
 | [A 2 20](A%202%2020%20Loi%20sur%20les%20commissions%20officielles%20%28LCOf%29.md) | Loi sur les commissions officielles | LCOf | 2002-03-01 | 2018-01-27 |
 | [A 2 20.01](A%202%2020.01%20R%C3%A8glement%20sur%20les%20commissions%20officielles%20%28RCOf%29.md) | Règlement sur les commissions officielles | RCOf | 2010-06-01 | 2018-12-05 |
 | [A 2 24](A%202%2024%20Loi%20sur%20l%E2%80%99organisation%20des%20institutions%20de%20droit%20public%20%28LOIDP%29.md) | Loi sur l’organisation des institutions de droit public | LOIDP | 2018-05-01 | 2019-01-26 |
-| [A 2 24.01](A%202%2024.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20des%20institutions%20de%20droit%20public%20%28ROIDP%29.md) | Règlement sur l’organisation des institutions de droit public | ROIDP | 2018-06-01 | 2019-01-01 |
+| [A 2 24.01](A%202%2024.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20des%20institutions%20de%20droit%20public%20%28ROIDP%29.md) | Règlement sur l’organisation des institutions de droit public | ROIDP | 2018-06-01 | 2019-02-06 |
 | [A 2 30](A%202%2030%20Loi%20sur%20la%20computation%20des%20d%C3%A9lais%20%C3%A9ch%C3%A9ant%20un%20samedi%20%28LD%C3%A9lais%29.md) | Loi sur la computation des délais échéant un samedi | LDélais | 1963-08-02 | 1963-08-02 |
 | [A 2 35](A%202%2035%20Loi%20concernant%20la%20l%C3%A9gislation%20exp%C3%A9rimentale%20%28LLExp%29.md) | Loi concernant la législation expérimentale | LLExp | 1996-02-10 | 1996-02-10 |
 | [A 2 40](A%202%2040%20Loi%20sur%20la%20responsabilit%C3%A9%20de%20l%E2%80%99Etat%20et%20des%20communes%20%28LREC%29.md) | Loi sur la responsabilité de l’Etat et des communes | LREC | 1997-01-01 | 2018-05-01 |
