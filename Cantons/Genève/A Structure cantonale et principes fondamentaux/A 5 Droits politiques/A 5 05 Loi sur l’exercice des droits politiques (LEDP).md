@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2018-09-04"
+version_date: "2019-02-09"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -368,7 +368,7 @@ Le vote ne peut être exercé que par l’utilisation :
 
 #### Art. 57(38) Manière d’exprimer sa volonté <a id="art-57"></a>
 
-1 Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune des questions posées. 2 Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée. Assainissement financier 3 Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 66 de la constitution de la République et canton de Genève, du 14 octobre 2012, l’électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée.(67)
+1 Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune des questions posées. 2 Lorsque deux lois de contenu incompatible modifiant la même loi sont votées par le Grand Conseil lors de la même session, qu’elles font toutes deux l’objet d’un référendum et qu’elles sont soumises en votation lors de la même opération électorale, l’électeur doit au surplus indiquer sa préférence pour l’une ou l’autre des deux lois en répondant à la question subsidiaire. Pour ce faire, il doit cocher, sur le bulletin ou le bulletin électronique, la case correspondant à la loi qu’il choisit.(76) 3 Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée.(76) Assainissement financier 4 Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 66 de la constitution de la République et canton de Genève, du 14 octobre 2012, l’électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée.(76)
 
 #### Art. 58 Choix des candidats <a id="art-58"></a>
 
@@ -652,7 +652,7 @@ L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 
 
 ##### Art. 94 Acceptation <a id="art-94"></a>
 
-Référendum 1 La loi ou la délibération soumise à référendum est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre des voix immédiatement supérieur à la moitié du total des votes valables.(38) Initiative 2 L'initiative est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre immédiatement supérieur à la moitié du total des votes valables. (38) 3 Dans le cas d’une votation où un contre-projet est opposé à une initiative, le projet qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est accepté pour autant que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages est accepté.(7)
+Référendum 1 La loi ou la délibération soumise à référendum est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre des voix immédiatement supérieur à la moitié du total des votes valables.(38) 2 Dans le cas d’une votation où deux lois de contenu incompatible modifiant la même loi au sens de l’article 57, alinéa 2, obtiennent la majorité absolue des suffrages, la loi qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est acceptée. En cas d’égalité à la question subsidiaire, la loi qui a obtenu le plus grand nombre de suffrages est acceptée.(76) Initiative 3 L'initiative est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre immédiatement supérieur à la moitié du total des votes valables. (76) 4 Dans le cas d’une votation où un contre-projet est opposé à une initiative, le projet qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est accepté pour autant que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages est accepté.(76)
 
 ### Chapitre II Elections majoritaires
 
@@ -891,7 +891,7 @@ Chaque liste admise à la répartition reçoit autant de sièges que le nombre �
 
 ##### Art. 164(9) Sièges non pourvus lors d’élections générales <a id="art-164"></a>
 
-1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. 2 Les candidats sont déclarés élus sans scrutin. Election complémentaire 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt dans les 3 mois qui suivent la demande de remplacement, ils perdent leur droit prioritaire et un scrutin a lieu.(66) 4 Lorsque plusieurs sièges sont vacants, les dispositions réglant l’élection selon le système de la représentation proportionnelle sont applicables; si un seul siège est vacant, l’élection a lieu selon le système majoritaire.(66) 5 Une élection complémentaire n'est toutefois pas organisée dans les 6 mois qui précèdent la date de l'élection générale. (72)
+1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale. Election tacite 2 Les candidats sont déclarés élus sans scrutin. Election complémentaire 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt dans les 3 mois qui suivent la demande de remplacement, ils perdent leur droit prioritaire et un scrutin a lieu.(66) 4 Lorsque plusieurs sièges sont vacants, les dispositions réglant l’élection selon le système de la représentation proportionnelle sont applicables; si un seul siège est vacant, l’élection a lieu selon le système majoritaire.(66) 5 Une élection complémentaire n'est toutefois pas organisée dans les 6 mois qui précèdent la date de l'élection générale. (72)
 
 ##### Art. 165 Ordre de remplacement <a id="art-165"></a>
 
@@ -1188,3 +1188,5 @@ Modifications :
 74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 89/4; 01.03.2018 28.04.2018 n.t. : 89/1
 
 75\. n.t. : rectification selon 7C/1, B 2 05 (45/3) 04.09.2018 04.09.2018
+
+76\. n. : (d. : 57/2-3 >> 57/3-4) 57/2, ( d. : 94/2-3 >> 94/3-4) 94/2 31.01.2019 09.02.2019
