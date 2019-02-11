@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [122.96.11](122.96.11%20Ordonnance%20sur%20la%20gestion%20de%20l%27informatique%20et%20des%20t%C3%A9l%C3%A9communications%20dans%20l%27administration%E2%80%A6%20%28OGDSI%29.md) | Ordonnance sur la gestion de l'informatique et des télécommunications dans l'administration cantonale | OGDSI | 1988-01-01 | 2018-10-08 ([FR 2018_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5265/pdf_file)) |
+| [122.96.11](122.96.11%20Ordonnance%20sur%20la%20gestion%20de%20l%27informatique%20et%20des%20t%C3%A9l%C3%A9communications%20dans%20l%27administration%E2%80%A6%20%28OGDSI%29.md) | Ordonnance sur la gestion de l'informatique et des télécommunications dans l'administration cantonale | OGDSI | 1988-01-01 | 2019-02-12 ([FR 2019_012](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5403/pdf_file)) |
