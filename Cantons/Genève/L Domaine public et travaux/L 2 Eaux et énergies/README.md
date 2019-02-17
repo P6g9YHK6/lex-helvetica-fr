@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [L 2 05](L%202%2005%20Loi%20sur%20les%20eaux%20%28LEaux-GE%29.md) | Loi sur les eaux | LEaux-GE | 2004-01-31 | 2018-09-04 |
-| [L 2 05.01](L%202%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20eaux%20%28REaux-GE%29.md) | Règlement d’exécution de la loi sur les eaux | REaux-GE | 2004-12-28 | 2018-09-04 |
+| [L 2 05.01](L%202%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20eaux%20%28REaux-GE%29.md) | Règlement d’exécution de la loi sur les eaux | REaux-GE | 2004-12-28 | 2019-02-18 |
 | [L 2 05.04](L%202%2005.04%20R%C3%A8glement%20sur%20l%27utilisation%20des%20eaux%20superficielles%20et%20souterraines%20%28RUESS%29.md) | Règlement sur l'utilisation des eaux superficielles et souterraines | RUESS | 2003-03-13 | 2018-09-04 |
 | [L 2 05.21](L%202%2005.21%20R%C3%A8glement%20relatif%20aux%20taxes%20d%27assainissement%20des%20eaux%20%28RTAss%29.md) | Règlement relatif aux taxes d'assainissement des eaux | RTAss | 2005-01-01 | 2018-09-04 |
 | [L 2 05.27](L%202%2005.27%20R%C3%A8glement%20relatif%20%C3%A0%20la%20renaturation%20des%20cours%20d%E2%80%99eau%20et%20des%20rives%20%28RRCER%29.md) | Règlement relatif à la renaturation des cours d’eau et des rives | RRCER | 2005-04-14 | 2018-09-04 |
