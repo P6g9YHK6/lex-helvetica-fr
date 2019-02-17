@@ -4,7 +4,7 @@ nr: "C 1 30"
 title: "Loi sur l'université"
 short: "LU"
 link: "https://www.lexfind.ch/fe/de/tol/30877"
-version_date: "2019-01-26"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -391,7 +391,7 @@ Le rectorat organise, dans les 3 mois suivant l’entrée en vigueur de la prés
 
 ### Art. 48 Taxes universitaires <a id="art-48"></a>
 
-Lors de l’entrée en vigueur de la présente loi, l’article 63, alinéa 1, de la loi sur l’université, du 26 mai 1973, est maintenu jusqu’à l’adoption de la loi prévue par l’article 16, alinéa 2.
+(9). Lors de l’entrée en vigueur de la présente loi, l’article 63, alinéa 1, de la loi sur l’université, du 26 mai 1973, est maintenu jusqu’à l’adoption de la loi prévue par l’article 16, alinéa 3
 
 ### Art. 49 Clause abrogatoire <a id="art-49"></a>
 
@@ -422,3 +422,4 @@ n.t. : 12/1, 12/2, 13/2, 18/2, 20/1 phr. 1, 21/1, 21/2, 22, 23/2, 23/4, 24/5, 25
 | 7. n. : 27/5, 36A | 22.09.2017 | 01.05.2018 |
 |---|---|---|
 | 8. n.t. : 27/5, 36A | 23.11.2018 | 26.01.2019 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (48) | 18.02.2019 | 18.02.2019 |
