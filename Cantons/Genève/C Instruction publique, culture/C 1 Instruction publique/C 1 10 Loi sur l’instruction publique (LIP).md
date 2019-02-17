@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2018-08-01"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -63,7 +63,7 @@ La présente loi a pour objet de définir les objectifs généraux de l’instru
 
 ### Art. 5 Compétences du Grand Conseil <a id="art-5"></a>
 
-Les députés peuvent visiter un établissement scolaire après autorisation du département de l’instruction publique, de la culture et du sport (ci-après : département).
+Les députés peuvent visiter un établissement scolaire après autorisation du département de l’instruction publique, de la formation et de la jeunesse (7) (ci‑après : département).
 
 ### Art. 6 Compétences du Conseil d’Etat <a id="art-6"></a>
 
@@ -299,7 +299,7 @@ Les écoles privées délivrant une formation qualifiante ou pré-qualifiante du
 
 ### Art. 52 Taxes scolaires <a id="art-52"></a>
 
-Les élèves des degrés secondaire II et tertiaire B peuvent être soumis au paiement d’une taxe scolaire annuelle forfaitaire de 1 000 F correspondant aux frais administratifs liés à leur inscription dans une filière. Les catégories d’élèves astreints au paiement de la taxe scolaire sont fixées par voie réglementaire.
+Les élèves des degrés secondaire II et tertiaire B peuvent être soumis au paiement d’une taxe scolaire annuelle forfaitaire de 1 000 francs correspondant aux frais administratifs liés à leur inscription dans une filière. Les catégories d’élèves astreints au paiement de la taxe scolaire sont fixées par voie réglementaire.
 
 ### Art. 53 Frais à la charge des élèves <a id="art-53"></a>
 
@@ -591,7 +591,7 @@ Les filières de formation du degré tertiaire B sont confiées aux centres de f
 
 ### Art. 104 Rôle du département et d’autres départements <a id="art-104"></a>
 
-1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000. 2 Demeurent réservées les compétences dévolues au département de la sécurité et de l’économie, en application de la loi sur la formation professionnelle, du 15 juin 2007.
+1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000. 2 Demeurent réservées les compétences dévolues au département de l’emploi et de la santé (7), en application de la loi sur la formation professionnelle, du 15 juin 2007.
 
 ### Art. 105 Financement <a id="art-105"></a>
 
@@ -666,7 +666,7 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 - e) mesures liées au comportement de l’élève, en particulier les absences et les arrivées tardives;
 - f) sanctions disciplinaires;
 - g) besoins particuliers de l’élève, notamment en matière d’enseignement spécialisé;
-- h) données relatives à la santé de l’élève. 3 Le département, soit pour lui l’entité chargée de la recherche en éducation, la direction des systèmes d’information et l’office pour l’orientation, la formation professionnelle et continue, est habilité à récolter et utiliser le numéro d’assuré au sens de l’article 50c de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, dans l’accomplissement de ses tâches légales.
+- h) données relatives à la santé de l’élève. 3 Le département, soit pour lui l’entité chargée de la recherche en éducation, la direction de l’organisation et de la sécurité de l’information (7) et l’office pour l’orientation, la formation professionnelle et continue, est habilité à récolter et utiliser le numéro d’assuré au sens de l’article 50c de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, dans l’accomplissement de ses tâches légales.
 
 ### Art. 117 Assurance-accidents <a id="art-117"></a>
 
@@ -850,3 +850,4 @@ Modifications :
 | 4. n. : (d. : 79/2 >> 79/3) 79/2, 79/4 | 24.02.2017 | 01.08.2018 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (131/1) | 15.11.2017 | 15.11.2017 |
 | 6. n. : 33/4; n.t. : 8/2 | 01.03.2018 | 19.05.2018 |
+| 7. n.t. : rectification selon 7C/1, B 2 05 (5, 104/2, 116/3) | 18.02.2019 | 18.02.2019 |

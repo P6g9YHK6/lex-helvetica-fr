@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2019-01-19"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -34,7 +34,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a) les cabanes amovibles de dimension modeste, soit de l'ordre de 5 m2 au sol et 2 m de hauteur;
 - b) les pergolas non couvertes;
 - c) les antennes paraboliques dont le diamètre n'excède pas 90 cm pour les installations individuelles et 130 cm pour les installations collectives;
-- d) en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m2.(61) 6 Dès que les conditions légales sont réunies, le département de l’aménagement, du logement et de l’énergie(58) (ciaprès : département) est tenu de délivrer l'autorisation de construire.(61) 7 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(61)
+- d) en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m2.(61) 6 Dès que les conditions légales sont réunies, le département du territoire(71) (ci-après : département) est tenu de délivrer l'autorisation de construire.(61) 7 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(61)
 
 ## 8 (69)
 
@@ -57,11 +57,11 @@ Publication 1 Toutes les demandes d’autorisation sont rendues publiques par un
 
 ### Art. 4 Délais de réponse <a id="art-4"></a>
 
-1 Le délai de réponse à toute demande d’autorisation est de 60 jours à compter de la date d’enregistrement de la demande. Dans le cadre d'une autorisation en procédure accélérée, le délai de réponse est de 30 jours.(57) 2 Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d’application des dispositions régissant les zones de développement, si l’importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l’échéance. Le requérant en est avisé par écrit. 3 Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. 4 Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux. Caducité 5 L’autorisation est caduque si les travaux ne sont pas entrepris dans les deux ans qui suivent sa publication dans la Feuille d’avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale. 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le département en relation avec l’autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de démolir ou de transformer, est prolongée jusqu’à l’échéance de validité reportée de l’autorisation de construire. Le présent alinéa s’applique par analogie aux autorisations énergétiques et aux autorisations d’abattage d’arbres délivrées par le département de l’environnement, des transports et de l’agriculture(58) en relation avec une autorisation de construire.(30) Prolongation 7 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa précédent, le département peut prolonger d’une année la validité de l’autorisation de construire; dans ce cas, la présentation des pièces prévues à l’article 2, alinéa 2, n’est pas exigible.(7) 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois.(42) 9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
+1 Le délai de réponse à toute demande d’autorisation est de 60 jours à compter de la date d’enregistrement de la demande. Dans le cadre d'une autorisation en procédure accélérée, le délai de réponse est de 30 jours.(57) 2 Toutefois, en cas de demande de dérogation, de requête portant sur un bâtiment protégé, d’application des dispositions régissant les zones de développement, si l’importance du projet le justifie ou encore pour les entreprises soumises à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964, le département peut prolonger le délai et en fixer l’échéance. Le requérant en est avisé par écrit. 3 Lorsque le département demande des pièces ou renseignements complémentaires nécessaires, le délai est suspendu jusqu’à réception des documents. Le requérant en est avisé par écrit. 4 Si le requérant n’a pas reçu de réponse dans le délai, il peut aviser le département, par lettre recommandée, qu’il va procéder à l’exécution de ses plans. A défaut de notification de la décision dans un nouveau délai de 10 jours à compter de la réception de cet avis, le requérant est en droit de commencer les travaux. Caducité 5 L’autorisation est caduque si les travaux ne sont pas entrepris dans les deux ans qui suivent sa publication dans la Feuille d’avis officielle.(24) En cas de recours, le délai est suspendu pendant la durée comprise entre cette publication et la fin de la procédure, y compris une éventuelle instance devant une juridiction fédérale. 6 En cas de recours contre une autorisation de construire, la durée de validité des autres autorisations délivrées par le département en relation avec l’autorisation principale et nécessaires à la réalisation du projet, telles les autorisations de démolir ou de transformer, est prolongée jusqu’à l’échéance de validité reportée de l’autorisation de construire. Le présent alinéa s’applique par analogie aux autorisations énergétiques et aux autorisations d’abattage d’arbres délivrées(71) en relation avec une autorisation de construire.(30) Prolongation 7 Lorsque la demande en est présentée un mois au moins avant l’échéance du délai fixé à l’alinéa précédent, le département peut prolonger d’une année la validité de l’autorisation de construire; dans ce cas, la présentation des pièces prévues à l’article 2, alinéa 2, n’est pas exigible.(7) 8 Sous réserve de circonstances exceptionnelles, l'autorisation ne peut être prolongée que deux fois.(42) 9 La décision accordant une prolongation est publiée dans la Feuille d'avis officielle.(42)
 
 ### Art. 5 Demande préalable <a id="art-5"></a>
 
-Objet 1 La demande préalable tend à obtenir du département une réponse sur l’implantation, la destination, le gabarit, le volume et la dévestiture du projet présenté. Conversion 2 Le département peut traiter une demande définitive comme une demande préalable si la nature ou l’importance du projet justifient cette mesure. Le requérant en est avisé par écrit. Procédure ordinaire 3 L’article 2, alinéas 1, 2 et 3, l’article 3, alinéas 1 à 5, ainsi que l’article 4, alinéas 1, 2 et 3, sont applicables, par analogie, à la demande préalable.(7) Demandes de renseignement 4 Toutefois, si le département en est requis expressément, la demande préalable n’est pas publiée, à moins qu’elle ne vise à l’élaboration d’un projet de plan d’affectation du sol. Dans ce cas, elle fait l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que le projet peut être consulté pour information pendant un délai de 30 jours à compter de la publication, en précisant que cette dernière n’ouvre pas de voie d’oppositions. La réponse à une demande non publiée ainsi qu’à une demande portant sur un périmètre soumis ou destiné à l’adoption du plan d’affectation du sol intervient dans le délai fixé par l’article 4, alinéas 1 à 3, applicable par analogie. Elle constitue un simple renseignement sans portée juridique, ce qui est mentionné dans la Feuille d’avis officielle.(34) Effets 5 La réponse à la demande préalable régulièrement publiée vaut décision et déploie les effets prévus aux articles 3, 5, alinéa 1, et 146 de la loi. Caducité 6 L’autorisation préalable est caduque si la demande définitive n’est pas présentée dans le délai de 2 ans à compter de sa publication dans la Feuille d’avis officielle. L’article 4, alinéas 7, 8 et 9, est applicable par analogie.(7)
+1 La demande préalable tend à obtenir du département une réponse sur l’implantation, la destination, le gabarit, le volume et la dévestiture du projet présenté. Conversion 2 Le département peut traiter une demande définitive comme une demande préalable si la nature ou l’importance du projet justifient cette mesure. Le requérant en est avisé par écrit. Procédure ordinaire 3 L’article 2, alinéas 1, 2 et 3, l’article 3, alinéas 1 à 5, ainsi que l’article 4, alinéas 1, 2 et 3, sont applicables, par analogie, à la demande préalable.(7) Demandes de renseignement 4 Toutefois, si le département en est requis expressément, la demande préalable n’est pas publiée, à moins qu’elle ne vise à l’élaboration d’un projet de plan d’affectation du sol. Dans ce cas, elle fait l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que le projet peut être consulté pour information pendant un délai de 30 jours à compter de la publication, en précisant que cette dernière n’ouvre pas de voie d’oppositions. La réponse à une demande non publiée ainsi qu’à une demande portant sur un périmètre soumis ou destiné à l’adoption du plan d’affectation du sol intervient dans le délai fixé par l’article 4, alinéas 1 à 3, applicable par analogie. Elle constitue un simple renseignement sans portée juridique, ce qui est mentionné dans la Feuille d’avis officielle.(34) Effets 5 La réponse à la demande préalable régulièrement publiée vaut décision et déploie les effets prévus aux articles 3, 5, alinéa 1, et 146 de la loi. Caducité 6 L’autorisation préalable est caduque si la demande définitive n’est pas présentée dans le délai de 2 ans à compter de sa publication dans la Feuille d’avis officielle. L’article 4, alinéas 7, 8 et 9, est applicable par analogie.(7)
 
 ### Art. 6 Direction des travaux <a id="art-6"></a>
 
@@ -73,7 +73,7 @@ Objet 1 La demande préalable tend à obtenir du département une réponse sur l
 
 - a) l'habitation ou au travail;
 - b) la confection, le dépôt ou la vente de denrées alimentaires;
-- c) la confection, le dépôt ou la vente de matières inflammables, explosives ou dangereuses pour toute autre cause, ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt au département d'un dossier de plans conformes à l'exécution et d'une attestation de conformité établie par un mandataire professionnellement qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2e phrase, et 6. 2 L'attestation certifie que les constructions ou installations sont conformes à l'autorisation de construire, aux conditions de celle-ci, ainsi qu'aux lois et règlements applicables au moment d'entrée en force de l'autorisation de construire. 3 Suivant la nature du dossier et si le mandataire ou le requérant l’estime nécessaire, l’un ou l’autre peut joindre à sa propre attestation celles des autres mandataires spécialisés intervenus dans le cadre de la réalisation des travaux et/ou l’attestation du propriétaire selon laquelle il n’a sollicité aucune réalisation contraire à la loi. Constructions ou installations ouvertes à un large public 4 Nul ne peut, sans y avoir été autorisé par le département, occuper, faire occuper ou utiliser à un titre quelconque des constructions ou installations neuves ou modifiées ouvertes à un large public. Dossier de cadastration 5 Pour les bâtiments neufs ou qui ont subi une transformation de leur surface ou de leur affectation, un dossier de cadastration doit être communiqué à l’office du registre foncier et de la mensuration officielle(58) du département de l’aménagement, du logement et de l’énergie(58).
+- c) la confection, le dépôt ou la vente de matières inflammables, explosives ou dangereuses pour toute autre cause, ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt au département d'un dossier de plans conformes à l'exécution et d'une attestation de conformité établie par un mandataire professionnellement qualifié, cas échéant le requérant, dans les cas prévus par les articles 2, alinéa 3, 2e phrase, et 6. 2 L'attestation certifie que les constructions ou installations sont conformes à l'autorisation de construire, aux conditions de celle-ci, ainsi qu'aux lois et règlements applicables au moment d'entrée en force de l'autorisation de construire. 3 Suivant la nature du dossier et si le mandataire ou le requérant l’estime nécessaire, l’un ou l’autre peut joindre à sa propre attestation celles des autres mandataires spécialisés intervenus dans le cadre de la réalisation des travaux et/ou l’attestation du propriétaire selon laquelle il n’a sollicité aucune réalisation contraire à la loi. Constructions ou installations ouvertes à un large public 4 Nul ne peut, sans y avoir été autorisé par le département, occuper, faire occuper ou utiliser à un titre quelconque des constructions ou installations neuves ou modifiées ouvertes à un large public. Dossier de cadastration 5 Pour les bâtiments neufs ou qui ont subi une transformation de leur surface ou de leur affectation, un dossier de cadastration doit être communiqué à la direction de l’information du territoire(71).
 
 ### Art. 8 Visite des constructions, installations et dépôts <a id="art-8"></a>
 
@@ -530,7 +530,7 @@ Sous réserve des murs de soutènement et des murets de 80 cm de hauteur au maxi
 
 ### Art. 82 Dispositions applicables <a id="art-82"></a>
 
-1 Les constructions édifiées dans la zone agricole au sens des articles 20 à 22 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont soumises à ces dispositions et à celles applicables à la 5e zone de la présente loi. 2 En cas d’application des articles 34 à 38 et 40 de l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000, le département ne peut délivrer une autorisation qu’avec l’accord, exprimé sous forme d’un préavis, du département chargé de l’agriculture; de même, sur préavis dudit département, la caducité d’une autorisation, au sens de l’article 40, alinéa 5, de cette ordonnance, pourra être constatée.(32)
+1 Les constructions édifiées dans la zone agricole au sens des articles 20 à 22 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont soumises à ces dispositions et à celles applicables à la 5e zone de la présente loi. 2 En cas d’application des articles 34 à 38 et 40 de l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000, le département ne peut délivrer une autorisation qu’avec l’accord, exprimé sous forme d’un préavis, de l’office cantonal de l’agriculture et de la nature(71); de même, sur préavis dudit office(71), la caducité d’une autorisation, au sens de l’article 40, alinéa 5, de cette ordonnance, pourra être constatée.(32)
 
 ## Chapitre IX Zones protégées
 
@@ -744,7 +744,7 @@ Les propriétaires sont responsables, dans l’application de la présente loi e
 
 ### Art. 123 Eau de puits <a id="art-123"></a>
 
-L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de l’emploi, des affaires sociales et de la santé(58).
+L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la sécurité, de l’emploi et de la santé(71).
 
 ### Art. 124 Contrôle <a id="art-124"></a>
 
@@ -814,11 +814,11 @@ Lorsqu’il a ordonné une des mesures prévues au présent titre V, le départe
 
 ### Art. 137 Amendes <a id="art-137"></a>
 
-1 Est passible d’une amende administrative de 100 F à 150 000 F tout contrevenant :
+1 Est passible d’une amende administrative de 100 francs à 150 000 francs tout contrevenant :
 
 - a) à la présente loi;
 - b) aux règlements et arrêtés édictés en vertu de la présente loi;
-- c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.(43) 2 Le montant maximum de l’amende est de 20 000 F lorsqu’une construction, une installation ou tout autre ouvrage a été entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales. 3 Il est tenu compte, dans la fixation du montant de l'amende, du degré de gravité de l'infraction. Constituent notamment des circonstances aggravantes la violation des prescriptions susmentionnées par cupidité, les cas de récidive et l'établissement, par le mandataire professionnellement qualifié ou le requérant, d'une attestation, au sens de l'article 7, non conforme à la réalité.(43) 4 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l’entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables.(43) 5 La poursuite et la sanction administrative se prescrivent par 7 ans.(43)
+- c) aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.(43) 2 Le montant maximum de l’amende est de 20 000 francs lorsqu’une construction, une installation ou tout autre ouvrage a été entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales. 3 Il est tenu compte, dans la fixation du montant de l'amende, du degré de gravité de l'infraction. Constituent notamment des circonstances aggravantes la violation des prescriptions susmentionnées par cupidité, les cas de récidive et l'établissement, par le mandataire professionnellement qualifié ou le requérant, d'une attestation, au sens de l'article 7, non conforme à la réalité.(43) 4 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l’entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables.(43) 5 La poursuite et la sanction administrative se prescrivent par 7 ans.(43)
 
 ### Art. 138 Procès-verbaux <a id="art-138"></a>
 
@@ -916,144 +916,176 @@ Modification du 28 janvier 2011 1 Les articles 109 et 145 dans leur teneur du 28
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur
 
-14.04.1988 11.06.1988
+## L sur les constructions et les 14.04.1988 11.06.1988 L 5 05 installations diverses
 
-## L 5 05 L sur les constructions et les installations diverses
+## Modifications :
 
-Modifications :
+## 1. n. : 108A 23.06.1989 19.08.1989
 
-| 1. n. : 108A | 23.06.1989 | 19.08.1989 |
-|---|---|---|
-| 2. n.t. : 117 | 15.09.1989 | 11.11.1989 |
-| 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2, | 05.10.1989 | 02.12.1989 |
+## 2. n.t. : 117 15.09.1989 11.11.1989
+
+## 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2, 05.10.1989 02.12.1989
 
 (d. : 59/8 >> 59/11) 59/8-10; n.t. : 15/2, 36, 42, 59/2, 77/2
 
-| 4. n.t. : 145/4 | 25.01.1990 | 24.03.1990 |
-|---|---|---|
-| 5. n.t. : dénomination du département (105) | 25.01.1990 | 24.03.1990 |
-| 6. n.t. : 150 | 09.04.1992 | 13.06.1992 |
-| 7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6; | 18.09.1992 | 14.11.1992 |
+## 4. n.t. : 145/4 25.01.1990 24.03.1990
+
+## 5. n.t. : dénomination du département (105) 25.01.1990 24.03.1990
+
+## 6. n.t. : 150 09.04.1992 13.06.1992
+
+## 7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6; 18.09.1992 14.11.1992
 
 n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c, 42 (note), 59/7
 
-| 8. n. : chap. I du titre III, chap. II du titre III, section 1 du chap. II du titre III (119A-119C), | 09.04.1992 | 01.01.1993 |
-|---|---|---|
+## 8. n. : chap. I du titre III, chap. II du titre III, section 1 du 09.04.1992 01.01.1993 chap. II du titre III (119A-119C), section 2 du chap. II du titre III (119D-119H),
 
-section 2 du chap. II du titre III (119D-119H), section 3 du chap. II du titre III, 119I; n.t. : 113/3, 119
+section 3 du chap. II du titre III, 119I; n.t. : 113/3, 119
 
-| 9. n.t. : 109 | 16.10.1992 | 12.12.1992 |
-|---|---|---|
-| 10. n.t. : 10/4 | 29.04.1993 | 26.06.1993 |
-| 11. n.t. : 118/1, 119B/4, 119B/7 | 27.01.1994 | 26.03.1994 |
-| 12. n.t. : dénomination du département (2/1, 4/6, 11/4 phr. 1, 105, 123) | 28.04.1994 | 25.06.1994 |
-| 13. n.t. : chap. VII du titre II, 80 | 21.10.1994 | 17.12.1994 |
-| 14. n. : section 2B du chap. IX du titre II (93A-93B) | 21.10.1994 | 01.04.1995 |
-| 15. n.t. : 59/4b, 75/1, 75/3 | 17.11.1994 | 14.01.1995 |
-| 16. n. : 3/7 | 18.11.1994 | 14.01.1995 |
-| 17. n. : (d. : 3/4-7 >> 3/5-8) 3/4; n.t. : 147 | 24.03.1995 | 20.05.1995 |
-| 18. n. : 12A-12C | 14.12.1995 | 10.02.1996 |
-| 19. n.t. : 145/4 | 25.01.1996 | 23.03.1996 |
-| 20. n. : titre IIIA, 118A | 25.04.1997 | 21.06.1997 |
-| 21. n. : 108/2, (d. : 121/2 >> 121/3) 121/2 | 12.06.1997 | 09.08.1997 |
-| 22. n. : 125A | 26.06.1997 | 30.08.1997 |
-| 23. n.t. : 5/4 | 05.11.1998 | 31.12.1998 |
-| 24. n.t. : 4/5 phr. 1, 4/8 | 30.04.1999 | 26.06.1999 |
-| 25. n.t. : 128/1 | 20.05.1999 | 05.08.1999 |
-| 26. n.t. : section 1 du chap. III du titre VI, 143/1, 145/3, 149/1 | 11.06.1999 | 01.01.2000 |
-| 27. a. : titre III A, 118A | 23.03.2001 | 19.05.2001 |
-| 28. n.t. : 118/1, 119B/4, 119/7 | 14.02.2001 | 01.07.2001 |
-| 29. n. : 3A | 17.05.2001 | 10.11.2001 |
-| 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. III du titre VI; | 05.10.2001 | 01.12.2001 |
+## 9. n.t. : 109 16.10.1992 12.12.1992
+
+## 10. n.t. : 10/4 29.04.1993 26.06.1993
+
+## 11. n.t. : 118/1, 119B/4, 119B/7 27.01.1994 26.03.1994
+
+## 12. n.t. : dénomination du département (2/1, 4/6, 11/4 phr. 1, 28.04.1994 25.06.1994 105, 123)
+
+## 13. n.t. : chap. VII du titre II, 80 21.10.1994 17.12.1994
+
+## 14. n. : section 2B du chap. IX du titre II (93A-93B) 21.10.1994 01.04.1995
+
+## 15. n.t. : 59/4b, 75/1, 75/3 17.11.1994 14.01.1995
+
+## 16. n. : 3/7 18.11.1994 14.01.1995
+
+## 17. n. : (d. : 3/4-7 >> 3/5-8) 3/4; n.t. : 147 24.03.1995 20.05.1995
+
+## 18. n. : 12A-12C 14.12.1995 10.02.1996
+
+## 19. n.t. : 145/4 25.01.1996 23.03.1996
+
+## 20. n. : titre IIIA, 118A 25.04.1997 21.06.1997
+
+## 21. n. : 108/2, (d. : 121/2 >> 121/3) 121/2 12.06.1997 09.08.1997
+
+## 22. n. : 125A 26.06.1997 30.08.1997
+
+## 23. n.t. : 5/4 05.11.1998 31.12.1998
+
+## 24. n.t. : 4/5 phr. 1, 4/8 30.04.1999 26.06.1999
+
+## 25. n.t. : 128/1 20.05.1999 05.08.1999
+
+## 26. n.t. : section 1 du chap. III du titre VI, 143/1, 145/3, 11.06.1999 01.01.2000 149/1
+
+## 27. a. : titre III A, 118A 23.03.2001 19.05.2001
+
+## 28. n.t. : 118/1, 119B/4, 119/7 14.02.2001 01.07.2001
+
+## 29. n. : 3A 17.05.2001 10.11.2001
+
+## 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. III du titre VI; 05.10.2001 01.12.2001
 
 a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III, 119I
 
-| 31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4 | 30.05.2002 | 27.07.2002 |
-|---|---|---|
-| 32. n. : 82/2 | 28.03.2003 | 24.05.2003 |
-| 33. n. : (d. : 1/5 >> 1/6) 1/5 | 02.05.2003 | 28.06.2003 |
-| 34. n.t. : 5/4 | 01.04.2004 | 29.05.2004 |
-| 35. n.t. : 59/1, 59/4 | 27.08.2004 | 26.10.2004 |
-| 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3 | 17.02.2006 | 29.04.2006 |
-| 37. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11, 105, 123) | 30.05.2006 | 30.05.2006 |
-| 38. n.t. : 137/6; a. : 137/3-4 | 17.11.2006 | 27.01.2007 |
-| 39. n.t. : 147 | 20.09.2007 | 20.11.2007 |
-| 40. n. : (d. : 113/2-3 >> 113/3-4) 113/2; | 16.12.2007 | 29.01.2008 |
+## 31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4 30.05.2002 27.07.2002
+
+## 32. n. : 82/2 28.03.2003 24.05.2003
+
+## 33. n. : (d. : 1/5 >> 1/6) 1/5 02.05.2003 28.06.2003
+
+## 34. n.t. : 5/4 01.04.2004 29.05.2004
+
+## 35. n.t. : 59/1, 59/4 27.08.2004 26.10.2004
+
+## 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3 17.02.2006 29.04.2006
+
+## 37. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11, 105, 123) 30.05.2006 30.05.2006
+
+## 38. n.t. : 137/6; a. : 137/3-4 17.11.2006 27.01.2007
+
+## 39. n.t. : 147 20.09.2007 20.11.2007
+
+## 40. n. : (d. : 113/2-3 >> 113/3-4) 113/2; 16.12.2007 29.01.2008
 
 n.t. : 113 (note)
 
-| 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7, | 22.02.2008 | 22.04.2008 |
-|---|---|---|
+## 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 25/3-5) 25/2, 22.02.2008 22.04.2008 27/4, 27/5, 27/6, 27/7,
 
 (d. : 29/2-3 >> 29/3-4) 29/2; n.t. : 23/2, 23/3, 27/2, 27/3
 
-| 42. n.t. : 4/8, 4/9, section 1 du chap. III du titre VI, 143; | 18.09.2008 | 01.01.2009 |
-|---|---|---|
+## 42. n.t. : 4/8, 4/9, section 1 du chap. III du titre VI, 143; 18.09.2008 01.01.2009
 
 a. : 150
 
-| 43. n. : (d. : 137/5-6 >> 137/4-5) 137/3; | 17.09.2009 | 01.09.2010 |
-|---|---|---|
+## 43. n. : (d. : 137/5-6 >> 137/4-5) 137/3; 17.09.2009 01.09.2010
 
 n.t. : 7, 137/1, 137/5
 
-| 44. n. : 114A; n.t. : 59/1, 59/4 | 07.03.2010 | 05.08.2010 |
-|---|---|---|
-| 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 |
+## 44. n. : 114A; n.t. : 59/1, 59/4 07.03.2010 05.08.2010
 
-46\. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123)
+## 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 19.03.2010 18.05.2010
 
-| 47. n.t. : 143 | 26.09.2010 | 01.01.2011 |
-|---|---|---|
-| 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 | 01.01.2011 | 01.01.2011 |
+## 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123) 18.05.2010 18.05.2010
 
-du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2)
+## 47. n.t. : 143 26.09.2010 01.01.2011
 
-| 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, | 28.01.2011 | 29.03.2011 |
-|---|---|---|
+## 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III 01.01.2011 01.01.2011 du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2)
+
+## 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, 28.01.2011 29.03.2011
 
 (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6
 
-| 50. a. : 144 | 27.05.2011 | 27.09.2011 |
-|---|---|---|
-| 51. n. : 17/2 | 23.06.2011 | 30.08.2011 |
-| 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5) | 03.09.2012 | 03.09.2012 |
-| 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3; | 16.11.2012 | 12.01.2013 |
+## 50. a. : 144 27.05.2011 27.09.2011
+
+## 51. n. : 17/2 23.06.2011 30.08.2011
+
+## 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5) 03.09.2012 03.09.2012
+
+## 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3-4) 90/2, (d. : 16.11.2012 12.01.2013 106/3 >> 106/4) 106/3;
 
 n.t. : 83/1, 94/1
 
-| 54. n. : 59/4bis; | 30.11.2012 | 26.01.2013 |
-|---|---|---|
+## 54. n. : 59/4bis; 30.11.2012 26.01.2013
 
 n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
 
-| 55. n.t. : 80/1 | 25.01.2013 | 23.03.2013 |
-|---|---|---|
-| 56. n.t. : 32/1, 32/2, 34/1, 34/2 | 29.11.2013 | 01.02.2014 |
-| 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 156/2; | 24.01.2014 | 04.02.2015 |
+## 55. n.t. : 80/1 25.01.2013 23.03.2013
+
+## 56. n.t. : 32/1, 32/2, 34/1, 34/2 29.11.2013 01.02.2014
+
+## 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 156/2; 24.01.2014 04.02.2015
 
 n.t. : 3A/2, 4/1
 
-| 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5, 123) | 15.02.2014 | 15.02.2014 |
-|---|---|---|
-| 59. n. : 12D | 05.12.2014 | 07.02.2015 |
-| 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 | 23.01.2015 | 21.03.2015 |
-| 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 | 17.04.2015 | 13.06.2015 |
-| 62. n.t. : 3/7 | 08.05.2015 | 25.07.2015 |
-| 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 15.11.2015 | 15.11.2015 |
-| 64. n.t. : 108A/1 | 23.09.2016 | 19.11.2016 |
-| 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) | 15.04.2017 | 15.04.2017 |
-| 66. n. : 1/8 | 12.05.2017 | 29.07.2017 |
-| 67. n. : 93A/4, 93A/5; | 22.09.2017 | 18.11.2017 |
+## 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5, 123) 15.02.2014 15.02.2014
+
+## 59. n. : 12D 05.12.2014 07.02.2015
+
+## 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 23.01.2015 21.03.2015
+
+## 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 17.04.2015 13.06.2015
+
+## 62. n.t. : 3/7 08.05.2015 25.07.2015
+
+## 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) 15.11.2015 15.11.2015
+
+## 64. n.t. : 108A/1 23.09.2016 19.11.2016
+
+## 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) 15.04.2017 15.04.2017
+
+## 66. n. : 1/8 12.05.2017 29.07.2017
+
+## 67. n. : 93A/4, 93A/5; 22.09.2017 18.11.2017
 
 n.t. : 85, 93, 93A/3, 96, 106
 
-| 68. a. : 12A, 12B, 12C | 15.11.2017 | 15.11.2017 |
-|---|---|---|
+## 68. a. : 12A, 12B, 12C 15.11.2017 15.11.2017
 
-69\. a. : 1/8 (Arrêts de la chambre constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018)
+## 69. a. : 1/8 (Arrêts de la chambre constitutionnelle de la Cour 05.03.2018 05.03.2018 de justice ACST/2/2018 et ACST/3/2018)
 
-| 70. n. : 156/3; | 01.11.2018 | 19.01.2019 |
-|---|---|---|
+## 70. n. : 156/3; 01.11.2018 19.01.2019
 
 n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6
+
+## 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 4/6, 7/5, 82/2, 18.02.2019 18.02.2019 123)

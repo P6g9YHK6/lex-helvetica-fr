@@ -4,7 +4,7 @@ nr: "J 6 01"
 title: "Loi sur l’enfance et la jeunesse"
 short: "LEJ"
 link: "https://www.lexfind.ch/fe/de/tol/32055"
-version_date: "2018-05-19"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2018-05-19"
 source_format: "pdf"
@@ -99,7 +99,7 @@ En lien avec la loi sur la formation professionnelle, du 15 juin 2007, les forma
 
 ### Art. 14 Action socio-éducative et socioculturelle <a id="art-14"></a>
 
-1 Le département veille particulièrement à l’organisation et au développement d’actions socio-éducatives et socioculturelles en faveur des enfants et des jeunes conformément à la loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle, du 15 mai 1998. 2 Il déploie une action socio-éducative au sein d’établissements scolaires publics et dans les réseaux socio-éducatifs, visant à renforcer l’intégration sociale des enfants en vue de soutenir leur participation et leur autonomie d’apprentissage, conformément à la loi sur l’instruction publique, du 17 septembre 2015.
+1 Le département de la cohésion sociale et le département (1) veillent particulièrement à l’organisation et au développement d’actions socio-éducatives et socioculturelles en faveur des enfants et des jeunes conformément à la loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle, du 15 mai 1998. 2 Le département(1) déploie une action socio-éducative au sein d’établissements scolaires publics et dans les réseaux socio-éducatifs, visant à renforcer l’intégration sociale des enfants en vue de soutenir leur participation et leur autonomie d’apprentissage, conformément à la loi sur l’instruction publique, du 17 septembre 2015.
 
 ### Art. 15 Soutien à la parentalité <a id="art-15"></a>
 
@@ -290,4 +290,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ## L sur l’enfance et la jeunesse
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (14/1, 14/2) | 18.02.2019 | 18.02.2019 |
+|---|---|---|

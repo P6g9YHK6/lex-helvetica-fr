@@ -4,7 +4,7 @@ nr: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 short: "LPRLac"
 link: "https://www.lexfind.ch/fe/de/tol/31689"
-version_date: "2018-09-04"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -69,7 +69,7 @@ La hauteur des remblayages, terrasses, talus et murs est limitée à un mètre a
 
 ## Art. 11(12) Frondaisons <a id="art-11"></a>
 
-Le cadre végétal existant doit être sauvegardé. Au besoin, la direction générale de l'agriculture et de la nature peut demander qu’il soit adapté. Les plantations nouvelles doivent s’intégrer au site tout en ménageant les vues. Un plan d’aménagements paysagers doit être joint à la requête d’autorisation de construire en cas de modification de l’état extérieur des lieux.
+Le cadre végétal existant doit être sauvegardé. Au besoin, l’office cantonal de l'agriculture et de la nature (16) peut demander qu’il soit adapté. Les plantations nouvelles doivent s’intégrer au site tout en ménageant les vues. Un plan d’aménagements paysagers doit être joint à la requête d’autorisation de construire en cas de modification de l’état extérieur des lieux.
 
 ## Art. 12 Morcellement <a id="art-12"></a>
 
@@ -82,7 +82,7 @@ Toute division parcellaire peut être subordonnée au dépôt d’une demande pr
 
 ## Art. 13(14) Dérogation <a id="art-13"></a>
 
-1 Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11. 2 Dans ce cadre, les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant de la direction générale de l’agriculture et de la nature, ainsi que de la commission consultative de la diversité biologique. 3 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à la direction générale de l’agriculture et de la nature, ainsi qu’à la commission consultative de la diversité biologique.
+1 Si les circonstances le justifient et que cette mesure ne porte pas atteinte au but général poursuivi par la présente loi, le département peut déroger aux articles 6 à 11. 2 Dans ce cadre, les requêtes en autorisation de construire, à l’exception de celles instruites en procédure accélérée, font l’objet d’un préavis de la commune concernée, de la commission des monuments, de la nature et des sites, le cas échéant de l’office cantonal de l’agriculture et de la nature(16), ainsi que de la commission consultative de la diversité biologique. 3 Les demandes d’autorisation instruites en procédure accélérée sont soumises, pour préavis, à la commune concernée, à l’office du patrimoine et des sites, le cas échéant à l’office cantonal de l’agriculture et de la nature(16), ainsi qu’à la commission consultative de la diversité biologique.
 
 ## Art. 14 Restrictions du droit de propriété <a id="art-14"></a>
 
@@ -120,3 +120,4 @@ n.t. : 2, 5, 6/4
 | 14. n.t. : 13 | 22.09.2017 | 18.11.2017 |
 |---|---|---|
 | 15. n.t. : rectification selon 7C/1, B 2 05 (3/2, 6/4) | 04.09.2018 | 04.09.2018 |
+| 16. n.t. : rectification selon 7C/1, B 2 05 (11, 13/2, 13/3) | 18.02.2019 | 18.02.2019 |

@@ -4,7 +4,7 @@ nr: "H 1 21"
 title: "Loi pour une mobilité cohérente et équilibrée"
 short: "LMCE"
 link: "https://www.lexfind.ch/fe/de/tol/32005"
-version_date: "2016-07-02"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2016-07-02"
 source_format: "pdf"
@@ -64,7 +64,7 @@ L’autorité compétente pour l’application de la présente loi est le dépar
 
 ### Art. 6 Zones <a id="art-6"></a>
 
-1 Le périmètre des zones est défini sur la base de critères objectifs d’aménagement du territoire, notamment la densité de population, d’emplois, les types d’activités, de services et de loisirs, et les paramètres environnementaux. 2 Le périmètre des zones ainsi que la moyenne ceinture routière, destinés à évoluer dans le temps, sont définis par une carte dans le plan d’actions du réseau routier tel que défini à l’article 12, alinéa 2, lettre a, de la loi sur la mobilité (H 1 20). 3 Le périmètre des zones tient compte de la multipolarité de l’agglomération. 4 La hiérarchie du réseau routier est adaptée à la définition du périmètre des zones.
+1 Le périmètre des zones est défini sur la base de critères objectifs d’aménagement du territoire, notamment la densité de population, d’emplois, les types d’activités, de services et de loisirs, et les paramètres environnementaux. 2 Le périmètre des zones ainsi que la moyenne ceinture routière, destinés à évoluer dans le temps, sont définis par une carte dans le plan d’actions du réseau routier tel que défini à l’article 12, alinéa 2, lettre a, de la loi sur la mobilité, du 23 septembre 2016(1). 3 Le périmètre des zones tient compte de la multipolarité de l’agglomération. 4 La hiérarchie du réseau routier est adaptée à la définition du périmètre des zones.
 
 ### Art. 7 Priorisation différenciée des modes de transport par zone <a id="art-7"></a>
 
@@ -102,4 +102,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ## L pour une mobilité cohérente et équilibrée
 
-Modification : néant
+Modification :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (6/2) | 18.02.2019 | 18.02.2019 |
+|---|---|---|

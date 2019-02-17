@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2019-01-01"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -2363,3 +2363,5 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 248\. n.t. : titre III de la 1 re partie, 217/5, 219/1, 219/3, 263/2, 263/3, 287/a, 288; 27.04.2018 01.01.2019 a. : chap. II du titre III de la 1 re partie, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286
 
 249\. n.t. : rectification selon 7C/1, B 2 05 (82/4, 253/1, 266, 391, 395/1, 404, 456) 04.09.2018 04.09.2018
+
+250\. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2) 18.02.2019 18.02.2019

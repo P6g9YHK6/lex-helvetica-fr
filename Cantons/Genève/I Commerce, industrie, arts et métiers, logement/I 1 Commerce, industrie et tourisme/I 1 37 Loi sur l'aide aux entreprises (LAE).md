@@ -4,7 +4,7 @@ nr: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 short: "LAE"
 link: "https://www.lexfind.ch/fe/de/tol/31458"
-version_date: "2018-11-15"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2003-05-08"
 source_format: "pdf"
@@ -105,7 +105,7 @@ L’entreprise qui sollicite une aide au titre de la présente loi doit déclare
 
 ### Art. 12 Sanctions <a id="art-12"></a>
 
-1 En cas de refus de renseigner, d’infraction aux obligations découlant de la présente loi ou des charges et conditions assorties à la décision d’aide, la fondation dénonce le cas au département de la sécurité(9), qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative d’un montant maximal de 50 000 francs ou toute autre sanction jugée nécessaire. 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
+1 En cas de refus de renseigner, d’infraction aux obligations découlant de la présente loi ou des charges et conditions assorties à la décision d’aide, la fondation dénonce le cas au département du développement économique(10), qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative d’un montant maximal de 50 000 francs ou toute autre sanction jugée nécessaire. 2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
 
 ### Art. 13 Voies de recours <a id="art-13"></a>
 
@@ -133,7 +133,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 
 ### Art. 18 Compétence <a id="art-18"></a>
 
-Le département de la sécurité(9) est chargé de la mise en œuvre de la présente loi.
+Le département du développement économique(10) est chargé de la mise en œuvre de la présente loi.
 
 ### Art. 19 Clause d’évaluation <a id="art-19"></a>
 
@@ -169,3 +169,4 @@ n.t. : 4/1, 6, 7 (note), 7/1, 7/3, 9, 14/1, 16/2, 19/1
 | 7. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18) | 15.02.2014 | 15.02.2014 |
 | 8. n. : 7B, 7C; n.t. : 4/1, 7A (note), 7A/1 | 04.12.2015 | 06.02.2016 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18) | 15.11.2018 | 15.11.2018 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18) | 18.02.2019 | 18.02.2019 |
