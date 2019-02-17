@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [J 6 01](J%206%2001%20Loi%20sur%20l%E2%80%99enfance%20et%20la%20jeunesse%20%28LEJ%29.md) | Loi sur l’enfance et la jeunesse | LEJ | 2018-05-19 | 2018-05-19 |
+| [J 6 01](J%206%2001%20Loi%20sur%20l%E2%80%99enfance%20et%20la%20jeunesse%20%28LEJ%29.md) | Loi sur l’enfance et la jeunesse | LEJ | 2018-05-19 | 2019-02-18 |
 | [J 6 11](J%206%2011%20Loi%20relative%20aux%20centres%20de%20loisirs%20et%20de%20rencontres%20et%20%C3%A0%20la%20Fondation%20genevoise%20pour%E2%80%A6%20%28LCLFASe%29.md) | Loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle | LCLFASe | 2002-08-24 | 2018-09-04 |
 | [J 6 15](J%206%2015%20Loi%20sur%20la%20Fondation%20officielle%20de%20la%20jeunesse%20%28LFOJ%29.md) | Loi sur la Fondation officielle de la jeunesse | LFOJ | 1994-01-01 | 2018-05-01 |
 | [J 6 20.04](J%206%2020.04%20R%C3%A8glement%20sur%20la%20surveillance%20des%20mineurs%20%28RSM%29.md) | Règlement sur la surveillance des mineurs | RSM | 1993-09-01 | 2016-01-01 |
