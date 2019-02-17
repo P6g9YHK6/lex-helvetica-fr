@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2019-01-01"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -56,7 +56,7 @@ Une nouvelle enquête publique n’est toutefois pas nécessaire lorsque la comm
 
 #### Art. 5 Préavis <a id="art-5"></a>
 
-1 Les projets de réglementation locale du trafic sont soumis, à titre consultatif, au préavis des communes, des divers départements cantonaux et des organismes intéressés. 2 En particulier, les interdictions ou restrictions importantes de circuler et de parquer dans des zones d’intense activité commerciale font l’objet d’un préavis du département de la sécurité et de l’économie(26). 3 Dans le cadre de l’article 2A, alinéa 1, le département doit délivrer un préavis dans un délai de 30 jours, avant toute prise de décision au sens de l’article 6 et, en cas de mise à l’enquête publique, avant celle-ci, dans les cas suivants :
+1 Les projets de réglementation locale du trafic sont soumis, à titre consultatif, au préavis des communes, des divers départements cantonaux et des organismes intéressés. 2 En particulier, les interdictions ou restrictions importantes de circuler et de parquer dans des zones d’intense activité commerciale font l’objet d’un préavis du département chargé de l’économie(39). 3 Dans le cadre de l’article 2A, alinéa 1, le département doit délivrer un préavis dans un délai de 30 jours, avant toute prise de décision au sens de l’article 6 et, en cas de mise à l’enquête publique, avant celle-ci, dans les cas suivants :
 
 - a) le changement du schéma de circulation consistant en la modification de signaux de prescription permettant ou interdisant un mouvement dans la direction indiquée;
 - b) la modification de la réglementation du stationnement, y compris la suppression ou la création de places influant sur la compensation.
@@ -73,7 +73,7 @@ Toute réglementation locale du trafic adoptée par le département ou les commu
 
 #### Art. 6A(16) Recours <a id="art-6a"></a>
 
-1 Les réglementations locales du trafic édictées pour une durée supérieure à 60 jours ou se répétant régulièrement peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance(20). La commune de site a qualité pour recourir. 2 Les autres règlementations locales du trafic ne sont pas sujettes à recours.
+1 Les réglementations locales du trafic édictées pour une durée supérieure à 60 jours ou se répétant régulièrement peuvent faire l'objet d'un recours auprès du Tribunal administratif de première instance(20). La commune de site a qualité pour recourir. 2 Les autres réglementations locales du trafic ne sont pas sujettes à recours.
 
 #### Art. 6B(38) Communication <a id="art-6b"></a>
 
@@ -137,7 +137,7 @@ Les véhicules de transport sanitaire (ambulances) d’une entreprise privée ou
 
 ### Art. 9(29) Compétence <a id="art-9"></a>
 
-Le département auquel est rattachée la direction générale des véhicules prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre autorité.
+Le département auquel est rattaché l’office cantonal des véhicules (39) prend toutes les décisions relatives aux conducteurs et aux véhicules que la législation fédérale ou le droit cantonal n'attribuent pas à une autre autorité.
 
 ### Art. 9A(8) Obligation de renseigner <a id="art-9a"></a>
 
@@ -175,7 +175,7 @@ Sont enlevés, saisis ou mis en fourrière :
 
 ### Art. 12 Gendarmerie <a id="art-12"></a>
 
-1 Les services de gendarmerie(37) sont compétents pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9) Contrôleurs du stationnement et autres agents en uniforme 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d’ordre. Il en est de même pour les autres agents du corps de police dotés de pouvoirs d’autorité et portant l’uniforme. Le Conseil d’Etat désigne dans le règlement d’exécution les catégories d’agents en uniforme habilités à infliger les amendes d’ordre; il fixe les prescriptions que ces agents ainsi que les contrôleurs du stationnement sont habilités à faire appliquer.(9) Agents de la police municipale et contrôleurs municipaux du stationnement 3 Les agents de la police municipale et les contrôleurs municipaux du stationnement sont également compétents pour infliger des amendes d'ordre, dans les limites fixées par la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, et ses dispositions d'exécution.(17) Fondation des parkings 4 Les employés de la Fondation des parkings, dûment assermentés et dans les limites fixées par convention entre le Conseil d’Etat et ladite fondation, sont également compétents pour infliger des amendes d’ordre, en matière de stationnement.(10) Coordination 5 Une commission présidée par un représentant du département de la sécurité et de l’économie (26) et composée d’un responsable de chacun des corps d’agents habilités à infliger des amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
+1 Les services de gendarmerie(37) sont compétents pour infliger les amendes d’ordre prévues par la législation fédérale sur les amendes d’ordre infligées aux usagers de la route. (9) Contrôleurs du stationnement et autres agents en uniforme 2 Les contrôleurs du stationnement rattachés à la police sont compétents pour infliger des amendes d’ordre. Il en est de même pour les autres agents du corps de police dotés de pouvoirs d’autorité et portant l’uniforme. Le Conseil d’Etat désigne dans le règlement d’exécution les catégories d’agents en uniforme habilités à infliger les amendes d’ordre; il fixe les prescriptions que ces agents ainsi que les contrôleurs du stationnement sont habilités à faire appliquer.(9) Agents de la police municipale et contrôleurs municipaux du stationnement 3 Les agents de la police municipale et les contrôleurs municipaux du stationnement sont également compétents pour infliger des amendes d'ordre, dans les limites fixées par la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, et ses dispositions d'exécution.(17) Fondation des parkings 4 Les employés de la Fondation des parkings, dûment assermentés et dans les limites fixées par convention entre le Conseil d’Etat et ladite fondation, sont également compétents pour infliger des amendes d’ordre, en matière de stationnement.(10) Coordination 5 Une commission présidée par un représentant du département chargé de la sécurité (39) et composée d’un responsable de chacun des corps d’agents habilités à infliger des amendes d’ordre en matière de stationnement, est chargée de coordonner les interventions des agents concernés.(10)
 
 ## Chapitre V Organismes consultatifs
 
@@ -213,7 +213,7 @@ Le Conseil des déplacements est associé aux travaux stratégiques liés au dom
 
 ##### Art. 17(16) Compétence <a id="art-17"></a>
 
-Le Tribunal administratif de première instance(20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par la direction générale des véhicules(26) en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
+Le Tribunal administratif de première instance(20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par l’office cantonal des véhicules (39) en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
 
 #### [Art. 18, 19](6)
 
@@ -295,3 +295,6 @@ Modifications et commentaire :
 | 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3; | 21.09.2018 | 01.01.2019 |
 
 n.t. : 2/1, 3/1, 4/1, 6; a. : 2/3
+
+| 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 9, 12/5, 17) | 18.02.2019 | 18.02.2019 |
+|---|---|---|
