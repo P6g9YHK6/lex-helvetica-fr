@@ -4,7 +4,7 @@ nr: "M 2 50"
 title: "Loi sur la viticulture"
 short: "LVit"
 link: "https://www.lexfind.ch/fe/de/tol/31692"
-version_date: "2018-05-01"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -41,7 +41,7 @@ Le département a notamment pour tâches :
 - a) de tenir à jour le cadastre viticole par commune, ainsi que les plans des appellations d’origine contrôlées (AOC), et de prendre toute mesure afin de faire respecter l’affectation des zones en fonction de la destination de la production;
 - b) de tenir à jour le registre des vignes et d’établir les droits de production en vue de la valorisation du raisin;
 - c) d’organiser le blocage-financement;
-- d) de confier toute tâche à la direction générale de l'agriculture et de la nature visant à promouvoir la qualité des vins, à donner toute information utile au sujet de la viticulture biologique et de la production intégrée et à maintenir un bon état sanitaire du vignoble et d’ordonner toute mesure appropriée dans le but de prévenir les maladies ou infestations de la vigne;(8)
+- d) de confier toute tâche à l’office cantonal de l'agriculture et de la nature (10) visant à promouvoir la qualité des vins, à donner toute information utile au sujet de la viticulture biologique et de la production intégrée et à maintenir un bon état sanitaire du vignoble et d’ordonner toute mesure appropriée dans le but de prévenir les maladies ou infestations de la vigne;(8)
 - e) d'assurer la promotion des vins genevois et de toute autre forme de valorisation du raisin et, à cet effet, de se charger de la perception, du recouvrement et, de manière plus générale, de la gestion du fonds viti-vinicole.(1)
 
 ### Art. 4 Compétences du département chargé de la santé <a id="art-4"></a>
@@ -153,7 +153,7 @@ Le fonds est alimenté :
 
 ### Art. 23 Contributions <a id="art-23"></a>
 
-1 Les contributions prévues à l'article 22, lettres a et b, sont fixées par le département, sur préavis de l'Interprofession. (1) 2 La contribution annuelle prévue à l’article 22, lettre a, est fixée sur la base des surfaces inscrites dans le registre des vignes conformément à l’article 10. Elle ne peut dépasser 500 F par hectare. 3 La contribution annuelle prévue à l’article 22, lettre b, est fixée sur la base des hectolitres encavés résultant de la déclaration d’encavage effectuée par l’encaveur et dûment contrôlée par le département chargé de la santé. Elle ne peut dépasser 5 F par hectolitre produit.
+1 Les contributions prévues à l'article 22, lettres a et b, sont fixées par le département, sur préavis de l'Interprofession. (1) 2 La contribution annuelle prévue à l’article 22, lettre a, est fixée sur la base des surfaces inscrites dans le registre des vignes conformément à l’article 10. Elle ne peut dépasser 500 francs par hectare. 3 La contribution annuelle prévue à l’article 22, lettre b, est fixée sur la base des hectolitres encavés résultant de la déclaration d’encavage effectuée par l’encaveur et dûment contrôlée par le département chargé de la santé. Elle ne peut dépasser 5 francs par hectolitre produit.
 
 ### Art. 24 Perception <a id="art-24"></a>
 
@@ -195,7 +195,7 @@ L’exécution des décisions est régie par les articles 53 à 56 de la loi sur
 
 ### Art. 32 Amende administrative <a id="art-32"></a>
 
-1 Sous réserve des infractions aux dispositions pénales fédérales, les infractions à la présente loi, à ses dispositions d’application et aux mesures ordonnées en vertu de cette législation, sont passibles d’une amende administrative de 100 à 60 000 F. 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l’entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas, de prime abord, quelles sont les personnes responsables. 3 L'action pénale se prescrit par 7 ans. (2)
+1 Sous réserve des infractions aux dispositions pénales fédérales, les infractions à la présente loi, à ses dispositions d’application et aux mesures ordonnées en vertu de cette législation, sont passibles d’une amende administrative de 100 à 60 000 francs. 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l’entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas, de prime abord, quelles sont les personnes responsables. 3 L'action pénale se prescrit par 7 ans. (2)
 
 ### Art. 33 Dispositions pénales <a id="art-33"></a>
 
@@ -237,3 +237,4 @@ n.t. : 2/1, 23/1, 24/1, 25, 27; a. : 5
 | 7. n.t. : rectification selon 7C/1, B 2 05 (2/2) | 19.12.2015 | 19.12.2015 |
 | 8. n.t. : 3/d | 18.03.2016 | 17.05.2016 |
 | 9. n.t. : 17/1 | 31.08.2017 | 01.05.2018 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (3/d) | 18.02.2019 | 18.02.2019 |
