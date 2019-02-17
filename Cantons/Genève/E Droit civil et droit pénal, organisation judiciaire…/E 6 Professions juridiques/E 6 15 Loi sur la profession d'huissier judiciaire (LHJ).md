@@ -4,7 +4,7 @@ nr: "E 6 15"
 title: "Loi sur la profession d'huissier judiciaire"
 short: "LHJ"
 link: "https://www.lexfind.ch/fe/de/tol/31871"
-version_date: "2018-09-04"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2011-01-01"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Attributions <a id="art-1"></a>
 
-1 Les huissiers judiciaires sont chargés d’instrumenter dans toute l’étendue du canton et d’assurer le service auprès des tribunaux. 2 Ils sont autorisés à dresser les protêts concurremment avec les notaires, moyennant le dépôt d’une garantie agréée par le Conseil d’Etat, dont le montant est fixé par voie règlementaire. Cette garantie ne peut être retirée, par les intéressés ou leurs ayants droit, que 3 ans après que l’autorisation de dresser les protêts a été rapportée ou est devenue caduque. 3 Les huissiers sont en outre chargés de tous les actes que la loi leur confie, en particulier des ventes aux enchères mobilières, volontaires ou ordonnées par le juge. Leur intervention peut être requise pour la notification des actes judiciaires ou l’exécution des jugements. 4 Ils peuvent être appelés à suppléer les huissiers du Ministère public ou ceux de l’office des poursuites et de l’office des faillites. 5 Ils peuvent, par ailleurs, être mandatés à titre privé, notamment pour établir des constats. 6 Pour le surplus, le Conseil d’Etat règle les obligations des huissiers judiciaires et leur service auprès des tribunaux.
+1 Les huissiers judiciaires sont chargés d’instrumenter dans toute l’étendue du canton et d’assurer le service auprès des tribunaux. 2 Ils sont autorisés à dresser les protêts concurremment avec les notaires, moyennant le dépôt d’une garantie agréée par le Conseil d’Etat, dont le montant est fixé par voie règlementaire. Cette garantie ne peut être retirée, par les intéressés ou leurs ayants droit, que 3 ans après que l’autorisation de dresser les protêts a été rapportée ou est devenue caduque. 3 Les huissiers sont en outre chargés de tous les actes que la loi leur confie, en particulier des ventes aux enchères mobilières, volontaires ou ordonnées par le juge. Leur intervention peut être requise pour la notification des actes judiciaires ou l’exécution des jugements. 4 Ils peuvent être appelés à suppléer les huissiers du Ministère public ou ceux de l’office cantonal des poursuites (5) et de l’office cantonal des faillites(5). 5 Ils peuvent, par ailleurs, être mandatés à titre privé, notamment pour établir des constats. 6 Pour le surplus, le Conseil d’Etat règle les obligations des huissiers judiciaires et leur service auprès des tribunaux.
 
 ### Art. 2 Obligation de procéder personnellement <a id="art-2"></a>
 
@@ -112,3 +112,4 @@ Modifications :
 | 2. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2) | 03.09.2012 | 03.09.2012 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2) | 15.05.2014 | 15.05.2014 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2) | 04.09.2018 | 04.09.2018 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 18.02.2019 | 18.02.2019 |
