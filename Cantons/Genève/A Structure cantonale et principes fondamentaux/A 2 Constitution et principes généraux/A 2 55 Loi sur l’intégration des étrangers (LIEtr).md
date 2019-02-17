@@ -4,7 +4,7 @@ nr: "A 2 55"
 title: "Loi sur l’intégration des étrangers"
 short: "LIEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31236"
-version_date: "2015-12-19"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2001-09-15"
 source_format: "pdf"
@@ -41,7 +41,7 @@ Pour mettre en œuvre la politique d’intégration dont il détermine les ligne
 
 ### Art. 3 Organisation et rattachement administratif <a id="art-3"></a>
 
-1 Le bureau est un service rattaché administrativement à l’office cantonal de la population et des migrations (3). 2 Il dispose, sous la direction du délégué nommé par le Conseil d’Etat, du personnel adéquat, formé à l’interculturalité, ainsi que des moyens budgétaires et matériels nécessaires à l’accomplissement de ses diverses tâches.
+1 Le bureau est un service rattaché administrativement à l’office de l’action, de l’insertion et de l’intégration sociales (5). 2 Il dispose, sous la direction du délégué nommé par le Conseil d’Etat, du personnel adéquat, formé à l’interculturalité, ainsi que des moyens budgétaires et matériels nécessaires à l’accomplissement de ses diverses tâches.
 
 ### Art. 4 Missions du bureau <a id="art-4"></a>
 
@@ -51,14 +51,14 @@ Pour mettre en œuvre la politique d’intégration dont il détermine les ligne
 - b) la connaissance et l’accès au tissu social genevois, notamment par l’apprentissage de la langue et la participation aux manifestations culturelles, sportives et de loisirs;
 - c) l’accès aux associations et institutions compétentes en matière d’assurances, d’aides sociales, de garde d’enfants, de soins, d’emploi, de logement;
 - d) l’accès aux associations d’étrangers et à celles qui ont pour but l’accueil et l’intégration des étrangers;
-- e) la connaissance de leurs droits, notamment en collaboration avec le bureau de la promotion de l’égalité entre femmes et hommes (2);
+- e) la connaissance de leurs droits, notamment en collaboration avec le bureau de la promotion de l’égalité entre femmes et hommes et de prévention des violences domestiques(5);
 - f) la connaissance et, le cas échéant, la mise en œuvre des dispositions pénales sur le racisme.
 
 3 Il apporte son soutien aux partenaires publics et privés concernés par l’intégration et favorise leurs contacts, leur collaboration et leur coordination. 4 Il cherche également à sensibiliser la population résidente du canton à la diversité culturelle et informe régulièrement sur l’ensemble des activités en cours et sur les changements réalisés.
 
 ### Art. 5 Compétences du bureau <a id="art-5"></a>
 
-1 Le bureau est chargé, de manière permanente, d’examiner la mise en oeuvre de la politique d’intégration tant dans la législation genevoise que dans la pratique administrative; il intervient au besoin auprès des chefs de département concernés. 2 Il est consulté sur les modifications légales envisagées dans les domaines concernant les étrangers. 3 Il propose des modifications législatives ou réglementaires ou toute autre solution susceptible d’harmoniser et de coordonner les procédures dans le domaine de l’intégration. 4 Il reçoit les critiques, plaintes ou autres observations qui lui sont adressées en rapport avec la politique de l’intégration ou concernant une quelconque discrimination fondée sur l’origine ou le statut, les traite avec diligence et veille à ce qu’une réponse adéquate leur soit apportée.
+1 Le bureau est chargé, de manière permanente, d’examiner la mise en œuvre de la politique d’intégration tant dans la législation genevoise que dans la pratique administrative; il intervient au besoin auprès des chefs de département concernés. 2 Il est consulté sur les modifications légales envisagées dans les domaines concernant les étrangers. 3 Il propose des modifications législatives ou réglementaires ou toute autre solution susceptible d’harmoniser et de coordonner les procédures dans le domaine de l’intégration. 4 Il reçoit les critiques, plaintes ou autres observations qui lui sont adressées en rapport avec la politique de l’intégration ou concernant une quelconque discrimination fondée sur l’origine ou le statut, les traite avec diligence et veille à ce qu’une réponse adéquate leur soit apportée.
 
 ### Art. 6 Compétences du délégué <a id="art-6"></a>
 
@@ -68,7 +68,7 @@ Pour mettre en œuvre la politique d’intégration dont il détermine les ligne
 
 ### Art. 7 Groupe interdépartemental <a id="art-7"></a>
 
-1 Le groupe est composé de hauts fonctionnaires en charge des questions d’intégration dans chacun des départements. 2 Ses membres sont désignés par les chefs de chacun des départements. 3 Il est présidé par le délégué.
+1 Le groupe est composé de hauts fonctionnaires chargés des questions d’intégration dans chacun des départements. 2 Ses membres sont désignés par les chefs de chacun des départements. 3 Il est présidé par le délégué.
 
 ### Art. 8 Réunions <a id="art-8"></a>
 
@@ -124,3 +124,4 @@ Modifications :
 | 2. n.t. : rectification selon 7C/1, B 2 05 (4/2e) | 04.03.2013 | 04.03.2013 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (3/1) | 01.09.2014 | 01.09.2014 |
 | 4. a. : 2/c, 6/6 (d. : 6/7-8 >> 6/6-7), chap. IV ( d. : chap. V-VII >> chap. IV-VI), 10, 11, 12 ( d. : 13-18 >> 10-15) | 15.10.2015 | 19.12.2015 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/2e) | 18.02.2019 | 18.02.2019 |
