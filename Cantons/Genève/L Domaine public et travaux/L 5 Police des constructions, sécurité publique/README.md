@@ -8,11 +8,11 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [L 5 05](L%205%2005%20Loi%20sur%20les%20constructions%20et%20les%20installations%20diverses%20%28LCI%29.md) | Loi sur les constructions et les installations diverses | LCI | 2004-10-26 | 2019-01-19 |
+| [L 5 05](L%205%2005%20Loi%20sur%20les%20constructions%20et%20les%20installations%20diverses%20%28LCI%29.md) | Loi sur les constructions et les installations diverses | LCI | 2004-10-26 | 2019-02-18 |
 | [L 5 05.01](L%205%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20les%20constructions%20et%20les%20installations%20diverses%20%28RCI%29.md) | Règlement d’application de la loi sur les constructions et les installations diverses | RCI | 2005-08-06 | 2018-05-05 |
 | [L 5 05.03](L%205%2005.03%20R%C3%A8glement%20sur%20les%20chantiers%20%28RChant%29.md) | Règlement sur les chantiers | RChant | 2002-09-12 | 2018-11-15 |
 | [L 5 05.06](L%205%2005.06%20R%C3%A8glement%20concernant%20les%20mesures%20en%20faveur%20des%20personnes%20handicap%C3%A9es%20dans%20le%20domaine%E2%80%A6%20%28RMPHC%29.md) | Règlement concernant les mesures en faveur des personnes handicapées dans le domaine de la construction | RMPHC | 1994-01-01 | 2018-09-04 |
-| [L 5 05.08](L%205%2005.08%20R%C3%A8glement%20concernant%20les%20ascenseurs%20et%20monte-charges%20%28RAsc%29.md) | Règlement concernant les ascenseurs et monte-charges | RAsc | 2003-05-08 | 2018-09-04 |
+| [L 5 05.08](L%205%2005.08%20R%C3%A8glement%20concernant%20les%20ascenseurs%20et%20monte-charges%20%28RAsc%29.md) | Règlement concernant les ascenseurs et monte-charges | RAsc | 2003-05-08 | 2019-02-18 |
 | [L 5 05.10](L%205%2005.10%20R%C3%A8glement%20relatif%20aux%20places%20de%20stationnement%20sur%20fonds%20priv%C3%A9s%20%28RPSFP%29.md) | Règlement relatif aux places de stationnement sur fonds privés | RPSFP | 2008-07-31 | 2015-12-23 |
 | [L 5 05.20](L%205%2005.20%20R%C3%A8glement%20sur%20les%20campings%20%28RCamp%29.md) | Règlement sur les campings | RCamp | 1988-06-30 | 2018-05-01 |
 | [L 5 05.24](L%205%2005.24%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99installation%20et%20%C3%A0%20l%E2%80%99utilisation%20d%E2%80%99appareils%20employant%20comme%20dissolvant%E2%80%A6%20%28RAHC%29.md) | Règlement relatif à l’installation et à l’utilisation d’appareils employant comme dissolvant des hydrocarbures chlorés | RAHC | 1994-01-01 | 2018-09-04 |

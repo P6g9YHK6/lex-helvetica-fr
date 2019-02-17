@@ -4,7 +4,7 @@ nr: "D 3 25"
 title: "Loi sur les droits de succession"
 short: "LDS"
 link: "https://www.lexfind.ch/fe/de/tol/31275"
-version_date: "2019-01-01"
+version_date: "2019-02-18"
 type: "Loi"
 in_force_since: "2004-06-01"
 source_format: "pdf"
@@ -88,7 +88,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 8 Principe <a id="art-8"></a>
 
-1 Quel que soit le mode de liquidation de la succession, l’estimation des biens délaissés s’établit d’après leur valeur au jour du décès ou, s’il s’agit d’une déclaration d’absence, à la date à laquelle remontent les effets de cette déclaration. 2 Cette disposition s’applique également en cas de liquidation officielle, sauf en cas de liquidation par l’office des faillites (art. 593, 594, 595 et 596 du code civil). 3 Cette estimation, sous réserve de l’expertise prévue par la présente loi, est établie :
+1 Quel que soit le mode de liquidation de la succession, l’estimation des biens délaissés s’établit d’après leur valeur au jour du décès ou, s’il s’agit d’une déclaration d’absence, à la date à laquelle remontent les effets de cette déclaration. 2 Cette disposition s’applique également en cas de liquidation officielle, sauf en cas de liquidation par l’office cantonal des faillites (42) (art. 593, 594, 595 et 596 du code civil). 3 Cette estimation, sous réserve de l’expertise prévue par la présente loi, est établie :
 
 - a) par la déclaration des parties;
 - b) par toutes pièces justificatives.
@@ -440,9 +440,9 @@ Dans le cas où un légataire établit que, par le fait des héritiers, il ne pe
 
 1 Dans le cas de liquidation officielle d’une succession (art. 593, 594, 595 et 596 du code civil), le liquidateur et les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs des droits, à concurrence toutefois du montant dont ils entrent en possession. L’actif successoral est déterminé par application des dispositions de la présente loi, sans déduction des droits et des frais de liquidation dont les ayants droit peuvent être tenus à quelque titre que ce soit. 2 Dès la clôture de la liquidation officielle, le juge de paix est tenu de communiquer sans retard à l’administration de l’enregistrement (40) le montant mis à la disposition des ayants droit.
 
-### Art. 59 Liquidation d’une succession par l’office des faillites <a id="art-59"></a>
+### Art. 59 Liquidation d’une succession par l’office cantonal des faillites (42) <a id="art-59"></a>
 
-1 Dans le cas de liquidation d’une succession par l’office des faillites (art. 597 du code civil), les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs des droits, mais seulement à concurrence du solde actif de la liquidation, qui seul est taxable (art. 573, al. 2, du code civil). 2 Dès la clôture de la liquidation, le préposé à l’office des faillites est tenu de communiquer sans retard à l’administration de l’enregistrement (40) le montant du solde actif mis à la disposition des ayants droit.
+1 Dans le cas de liquidation d’une succession par l’office cantonal des faillites (42) (art. 597 du code civil), les ayants droit qui entrent en possession de l’actif sont solidairement débiteurs des droits, mais seulement à concurrence du solde actif de la liquidation, qui seul est taxable (art. 573, al. 2, du code civil). 2 Dès la clôture de la liquidation, le préposé à l’office cantonal des faillites (42) est tenu de communiquer sans retard à l’administration de l’enregistrement (40) le montant du solde actif mis à la disposition des ayants droit.
 
 ### Art. 60 Délais <a id="art-60"></a>
 
@@ -531,10 +531,7 @@ Lieu 1 Les droits de succession sont payables à la caisse de l’Etat de Genèv
 
 ### Art. 74(4) Clause abrogatoire <a id="art-74"></a>
 
-Ne s’appliquent pas aux droits de succession :
-
-- a) les articles 92 à 265 et 285 de la loi générale sur les contributions publiques, du 9 novembre 1887; (31)
-- b) (17)
+Ne s’appliquent pas aux droits de succession les articles 92 à 265 et 285 de la loi générale sur les contributions publiques, du 9 novembre 1887. (31)
 
 ### Art. 75(4) Entrée en vigueur <a id="art-75"></a>
 
@@ -635,6 +632,8 @@ a. ad 6/1e : nouvelle teneur selon statuts approuvés par le Conseil d’Etat 20
 40\. n.t. : 1/1; 27.04.2018 01.01.2019 n.t. : Remplacement de « administration de l’enregistrement et du timbre » par « administration de l’enregistrement » : 9/3, 10/5, 14/3, 15/1, 15/2, 15/3, 15/4, 15/7, 15/8, 15/9, 15/10, 26, 29/2, 30/1, 30/2, 30/4 phr. 1, 31/1 phr. 1, 32/4, 33/1, 33/3 phr. 1, 33/3 in fine, 33/5 phr. 1, 34/1, 35/1 phr. 1, 36/1, 37/1, 38 (note), 38, 40, 41/1a, 42/1, 42/3, 43/1, 44/2, 45/1, 47/1 phr. 1, 47/3, 51/2, 58/2, 59/2, 60/5, 61/3, 62/2, 63/1, 65/1, 66/1, 70/1c, 73/1c, 73/1d; a. : 39
 
 41\. n.t. : rectification selon 7C/1, B 2 05 (38, 52/8, 63/2, 65/3, 65/6, 67/1, 69/1, 69/3, 69/4, 70/2, 70/3, 72/3) 04.09.2018 04.09.2018
+
+42\. n.t. : rectification selon 7C/1, B 2 05 (8/2, 59 (note), 59/1, 59/2) 18.02.2019 18.02.2019
 
 Capitalisation des rentes viagères et des pensions
 
