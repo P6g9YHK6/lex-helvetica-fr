@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 235](https://img.shields.io/badge/Actes-235-A3261F)
+![Actes: 236](https://img.shields.io/badge/Actes-236-A3261F)
 
 ## Domaines
 
@@ -240,6 +240,7 @@
 | [0.142.117.632](0.142.117.632%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Turquie%20%28avec%20prot.%20de%20signature%29.md) | Convention d'établissement du 13 décembre 1930 entre la Suisse et la Turquie (avec prot. de signature) |  | 1932-04-16 | 1932-04-16 ([RO 48 216](https://fedlex.data.admin.ch/eli/oc/48/216_216_236)) |
 | [0.142.117.635](0.142.117.635%20%C3%89change%20de%20lettres%20avec%20la%20Turquie%20concernant%20la%20suppression%20r%C3%A9ciproque%20du%20visa%20%281954%29.md) | Échange de lettres du 11 juin 1954 entre la Suisse et la Turquie concernant la suppression réciproque du visa |  | 1954-07-11 | 1992-04-21 ([RO 1992 918](https://fedlex.data.admin.ch/eli/oc/1992/918_918_918)) |
 | [0.142.117.672](0.142.117.672%20Accord%20avec%20le%20Cabinet%20des%20ministres%20d%27Ukraine%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%E2%80%A6%20%282003%29.md) | Accord du 11 juillet 2003 entre le Conseil fédéral suisse et le Cabinet des ministres d'Ukraine sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique, de service ou spécial |  | 2004-01-01 | 2004-01-01 ([RO 2004 2417](https://fedlex.data.admin.ch/eli/oc/2004/280)) |
+| [0.142.117.673](0.142.117.673%20Accord%20avec%20le%20Cabinet%20des%20Ministres%20de%20l%27Ukraine%20visant%20%C3%A0%20faciliter%20la%20d%C3%A9livrance%20de%20visas%20%282017%29.md) | Accord du 7 juin 2017 entre le Conseil fédéral suisse et le Cabinet des Ministres de l'Ukraine visant à faciliter la délivrance de visas |  | 2019-03-01 | 2019-03-01 ([RO 2019 721](https://fedlex.data.admin.ch/eli/oc/2019/126)) |
 | [0.142.117.677](0.142.117.677%20Accord%20avec%20le%20cabinet%20des%20Ministres%20d%27Ukraine%20relatif%20%C3%A0%20l%27%C3%A9change%20de%20stagiaires%20%282003%29.md) | Accord du 28 novembre 2003 entre le Conseil fédéral suisse et le cabinet des Ministres d'Ukraine relatif à l'échange de stagiaires |  | 2008-10-27 | 2008-10-27 ([RO 2009 189](https://fedlex.data.admin.ch/eli/oc/2009/30)) |
 | [0.142.117.679](0.142.117.679%20Accord%20avec%20le%20Cabinet%20des%20Ministres%20de%20l%27Ukraine%20relatif%20%C3%A0%20la%20r%C3%A9admission%20des%20personnes%E2%80%A6%20%282003%29.md) | Accord du 11 juillet 2003 entre le Conseil fédéral suisse et le Cabinet des Ministres de l'Ukraine relatif à la réadmission des personnes en situation irrégulière (avec annexe) |  | 2004-10-01 | 2004-10-01 ([RO 2005 93](https://fedlex.data.admin.ch/eli/oc/2005/20)) |
 | [0.142.117.855](0.142.117.855%20%C3%89change%20de%20lettres%20avec%20le%20Venezuela%20concernant%20la%20suppression%20r%C3%A9ciproque%20des%20visas%20pour%E2%80%A6%20%281988%29.md) | Échange de lettres du 14 septembre 1988 entre la Suisse et le Venezuela concernant la suppression réciproque des visas pour les titulaires de passeports diplomatiques, de service ou spéciaux |  | 1988-10-14 | 1988-10-14 ([RO 1988 2241](https://fedlex.data.admin.ch/eli/oc/1988/2241_2241_2241)) |
