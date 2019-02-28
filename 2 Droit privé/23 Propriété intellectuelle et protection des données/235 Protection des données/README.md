@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [235.1](235.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28LPD%29.md) | Loi fédérale du 19 juin 1992 sur la protection des données (LPD) | LPD | 1993-07-01 | 2014-01-01 ([RO 2013 3215](https://fedlex.data.admin.ch/eli/oc/2013/617)) |
+| [235.1](235.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28LPD%29.md) | Loi fédérale du 19 juin 1992 sur la protection des données (LPD) | LPD | 1993-07-01 | 2019-03-01 ([RO 1993 2022](https://fedlex.data.admin.ch/eli/oc/1993/2022_2022_2022)) |
 | [235.11](235.11%20Ordonnance%20relative%20%C3%A0%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20donn%C3%A9es%20%28OLPD%29.md) | Ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données (OLPD) | OLPD | 1993-07-01 | 2012-10-16 ([RO 2012 5521](https://fedlex.data.admin.ch/eli/oc/2012/635)) |
 | [235.13](235.13%20Ordonnance%20sur%20les%20certifications%20en%20mati%C3%A8re%20de%20protection%20des%20donn%C3%A9es%20%28OCPD%29.md) | Ordonnance du 28 septembre 2007 sur les certifications en matière de protection des données (OCPD) | OCPD | 2008-01-01 | 2016-11-01 ([RO 2016 3447](https://fedlex.data.admin.ch/eli/oc/2016/582)) |
 | [235.2](235.2%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20traitement%20des%20donn%C3%A9es%20personnelles%20au%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20des%20affaires%E2%80%A6.md) | Loi fédérale du 24 mars 2000 sur le traitement des données personnelles au Département fédéral des affaires étrangères |  | 2000-09-01 | 2019-01-01 ([RO 2006 4165](https://fedlex.data.admin.ch/eli/oc/2006/619)) |
