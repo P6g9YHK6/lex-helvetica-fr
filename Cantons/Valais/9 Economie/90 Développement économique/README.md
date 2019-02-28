@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,3 +14,4 @@
 | [901.1](901.1%20Loi%20sur%20la%20politique%20r%C3%A9gionale.md) | Loi sur la politique régionale |  | 2010-01-01 | 2010-01-01 |
 | [901.100](901.100%20Ordonnance%20sur%20la%20loi%20sur%20la%20politique%20r%C3%A9gionale.md) | Ordonnance sur la loi sur la politique régionale |  | 2010-01-01 | 2019-01-01 ([VS 2018-066](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/518/pdf_file)) |
 | [902.1](902.1%20Loi%20sur%20l%27encouragement%20des%20remont%C3%A9es%20m%C3%A9caniques%20%28LERM%29.md) | Loi sur l'encouragement des remontées mécaniques | LERM | 2019-03-01 | 2019-03-01 |
+| [902.100](902.100%20Ordonnance%20concernant%20la%20loi%20sur%20l%E2%80%99encouragement%20des%20remont%C3%A9es%20m%C3%A9caniques%20%28OLERM%29.md) | Ordonnance concernant la loi sur l’encouragement des remontées mécaniques | OLERM | 2019-03-01 | 2019-03-01 ([VS 2019-022](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/584/pdf_file)) |
