@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2018-05-01"
+version_date: "2019-03-09"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -43,11 +43,11 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2A(3) Principes généraux <a id="art-2a"></a>
 
-Les principes généraux suivants s'appliquent dans l'administration cantonale, les services centraux et les greffes du pouvoir judiciaire, les établissements publics médicaux ainsi qu'à l'Hospice général :(12) a) créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique personnelle, notamment l’origine, le sexe, l’orientation sexuelle, le handicap ou les particularités physiques, les convictions religieuses ou politiques;
+1 Les principes généraux suivants s'appliquent dans l'administration cantonale, les services centraux et les greffes du pouvoir judiciaire, les établissements publics médicaux ainsi qu'à l'Hospice général :(12) a) créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique personnelle, notamment l’origine, le sexe, l’orientation sexuelle, le handicap ou les particularités physiques, les convictions religieuses ou politiques;
 
 - b) veiller à réaliser l’égalité entre femmes et hommes dans les faits;
 - c) utiliser et développer le potentiel des collaboratrices et des collaborateurs en fonction de leurs aptitudes et de leurs qualifications;
-- d) prendre en considération, dans la mesure du possible et en tenant compte des impératifs des missions confiées aux services, les obligations familiales des collaboratrices et des collaborateurs en développant des moyens permettant de mieux concilier vie familiale et vie professionnelle.
+- d) prendre en considération, dans la mesure du possible et en tenant compte des impératifs des missions confiées aux services, les obligations familiales des collaboratrices et des collaborateurs en développant des moyens permettant de mieux concilier vie familiale et vie professionnelle. 2 Les agents de l’Etat, soit ceux du canton, des communes et des personnes morales de droit public, observent une neutralité religieuse dans le cadre de leurs fonctions et, lorsqu’ils sont en contact avec le public, ils s’abstiennent de signaler leur appartenance religieuse par des propos ou des signes extérieurs.(30)
 
 ### Art. 2B(9) Protection de la personnalité <a id="art-2b"></a>
 
@@ -121,9 +121,7 @@ Aux fins d’améliorer le bon fonctionnement des services et la qualité des pr
 
 1 Le Conseil d’Etat, la commission de gestion du pouvoir judiciaire ou le conseil d’administration peut exiger des membres du personnel occupant une fonction permanente et qui sont au bénéfice d’un engagement de durée indéterminée l’obligation de résidence dans le canton de Genève si l’intérêt public le commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service.(12) 2 Le Conseil d’Etat peut déléguer cette compétence aux départements et à la chancellerie d’Etat agissant d’entente avec l’office du personnel de l’Etat. 3 La commission de gestion du pouvoir judiciaire peut déléguer cette compétence au secrétaire général du pouvoir judiciaire. (12) 4 Le conseil d’administration peut déléguer cette compétence à la direction générale de l’établissement. (12)
 
-## Titre III Sanctions disciplinaires et fin des rapports de service
-
-## Chapitre I Sanctions disciplinaires
+## Titre III Sanctions disciplinaires et fin des rapports de service Chapitre I Sanctions disciplinaires
 
 ### Art. 16(12) Autorités compétentes et sanctions disciplinaires <a id="art-16"></a>
 
@@ -285,3 +283,4 @@ n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du t
 | 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 | 16.10.2015 | 19.12.2015 |
 | 28. n.t. : 1/1c | 03.11.2016 | 01.03.2017 |
 | 29. n.t. : 1/1e | 22.09.2017 | 01.05.2018 |
+| 30. n. : 2A/2 | 26.04.2018 | 09.03.2019 |
