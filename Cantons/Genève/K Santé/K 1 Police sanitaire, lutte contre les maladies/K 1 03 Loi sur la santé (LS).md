@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2018-11-24"
+version_date: "2019-03-09"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -89,7 +89,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ci-après : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse. 2 Elle est composée de 3 membres dont un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé et un représentant d’organisations se vouant statutairement à la défense des droits des patients.(12) 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux. 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président peut statuer à titre provisionnel. 5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès de la chambre administrative de la Cour de justice(8). 6 Cette commission du secret professionnel est rattachée administrativement au département. 7 Elle exerce en toute indépendance les compétences que la présente loi lui confère.
 
-### Art. 12A(18) Commission de surveillance en matière d’assistance au suicide <a id="art-12a"></a>
+### Art. 12A(19) Commission de surveillance en matière d’assistance au suicide <a id="art-12a"></a>
 
 1 Il est institué une commission chargée de surveiller la pratique de l’assistance au suicide (ci-après : la commission). 2 En sa qualité de commission officielle, la commission est placée sous la surveillance du Conseil d’Etat. Elle est rattachée administrativement au département chargé de la santé. 3 Le Conseil d’Etat nomme les membres de la commission ainsi que des suppléants, lui attribue les ressources nécessaires à l’accomplissement de sa tâche et fixe ses règles de fonctionnement par voie réglementaire. 4 La commission exerce en toute indépendance les compétences que le présent article lui confère. 5 Les membres de la commission, y compris le personnel auxiliaire, sont soumis au secret professionnel au sens de l’article 321 du code pénal suisse. 6 La commission est composée de 5 membres soit un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé, un spécialiste de bioéthique, un avocat et un représentant d’organisations se vouant statutairement à la défense des droits des patients. 7 La commission peut être saisie par toute personne qui, connaissant l’existence d’un projet d’assistance au suicide, aurait des raisons sérieuses de penser que la personne suicidante est sous influence ou incapable de discernement et n’est donc pas libre d’exprimer ses doutes, cas échéant de changer son projet de suicide. 8 L’identité de la personne qui signale le cas reste confidentielle. Toute personne qui renseigne la commission en passant outre un secret de fonction ou un secret professionnel n’est pas punissable. 9 Dans les cas qui le justifient, la commission alerte immédiatement le Ministère public.
 
@@ -172,17 +172,17 @@ L’Etat soutient l’information et les actions de promotion de la santé sexue
 
 1 L’Etat soutient les actions de prévention des addictions ainsi que les mesures de réduction des risques dans ce domaine, en particulier auprès des mineurs. 2 La publicité pour les boissons alcoolisées, les produits du tabac, les médicaments et les autres substances nuisibles à la santé est interdite dans les limites des dispositions fédérales et cantonales.
 
-#### Chapitre IIIA(19) Coopération en phase de détention et d’exécution d’une peine ou d’une mesure
+#### Chapitre IIIA(20) Coopération en phase de détention et d’exécution d’une peine ou d’une mesure
 
-##### Art. 27A(19) Echange d’informations <a id="art-27a"></a>
+##### Art. 27A(20) Echange d’informations <a id="art-27a"></a>
 
 1 Les médecins, les psychologues et tout autre intervenant thérapeutique agissant au profit d’une personne détenue avant jugement, soumise à une mesure de substitution à la détention ou exécutant une peine ou une mesure, d’une part, le département chargé de la sécurité, ses services, et ses établissements de détention avant jugement et ses établissements d’exécution des peines et mesures, d’autre part, se tiennent réciproquement et spontanément informés de tout élément nécessaire à l’accomplissement de leurs missions respectives. 2 Le secret professionnel et la saisine de la commission instituée par l’article 12 sont réservés.
 
-##### Art. 27B(19) Etat de nécessité <a id="art-27b"></a>
+##### Art. 27B(20) Etat de nécessité <a id="art-27b"></a>
 
 1 Les médecins, les psychologues et tout autre intervenant thérapeutique qui ont connaissance de faits de nature à faire craindre pour la sécurité d’une personne détenue avant jugement, soumise à une mesure de substitution à la détention ou exécutant une peine ou une mesure, la sécurité de l’établissement, du personnel, des intervenants et des codétenus ou la sécurité de la collectivité, ont la possibilité de s’affranchir du secret professionnel pour informer sans délai le département chargé de la sécurité, ses services, ou ses établissements de détention avant jugement ou ses établissements d’exécution des peines et mesures, pour autant que le danger soit imminent et impossible à détourner autrement d’une part, et que les intérêts sauvegardés par une telle information l’emportent sur l’intérêt au maintien du secret professionnel d’autre part (art. 17 CP). 2 Une saisine préalable de la commission instituée par l’article 12 n’a pas lieu.
 
-##### Art. 27C(19) Faits pertinents à l’évaluation de la dangerosité <a id="art-27c"></a>
+##### Art. 27C(20) Faits pertinents à l’évaluation de la dangerosité <a id="art-27c"></a>
 
 1 Sur requête spécifique et motivée des autorités judiciaires compétentes, du département chargé de la sécurité ou de tout expert mandaté par ces autorités, les médecins, les psychologues et tout autre intervenant thérapeutique agissant au profit d’une personne détenue avant jugement, soumise à une mesure de substitution à la détention ou exécutant une peine ou une mesure leur communiquent tout fait pertinent de nature à influencer la détention avant jugement, la mesure de substitution à la détention, la peine ou la mesure en cours, permettant d’évaluer le caractère dangereux d’une personne condamnée à une peine ou à une mesure, ou de se prononcer sur un éventuel allègement dans l’exécution de celle-ci. 2 Lorsqu’une information requise par ces autorités est couverte par le secret professionnel, la personne détenue ou exécutant une peine ou une mesure est consultée et doit préalablement donner son accord à sa transmission. En cas de refus, les médecins, les psychologues et tout autre intervenant thérapeutique agissant au profit d’une personne détenue avant jugement, soumise à une mesure de substitution à la détention ou exécutant une peine ou une mesure saisissent la commission instituée par l’article 12.
 
@@ -230,7 +230,7 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 #### Art. 37 Droit aux liens avec l'extérieur dans les institutions de santé <a id="art-37"></a>
 
-1 Le patient séjournant en institution de santé doit pouvoir maintenir le contact avec ses proches. Des restrictions ne sont autorisées que dans l’intérêt des autres patients et compte tenu des exigences des soins et du fonctionnement de l’institution de santé. 2 L’enfant hospitalisé a le droit d’entretenir des contacts avec ses parents sans contrainte d’horaires et dans un environnement approprié. 3 Le patient a le droit de recevoir en tout temps la visite de son médecin de confiance, spontanément ou sur demande. 4 Le patient a droit en tout temps aux visites de l’aumônier de l’institution de santé ainsi qu’à celle de son conseiller spirituel extérieur.
+1 Le patient séjournant en institution de santé doit pouvoir maintenir le contact avec ses proches. Des restrictions ne sont autorisées que dans l’intérêt des autres patients et compte tenu des exigences des soins et du fonctionnement de l’institution de santé. 2 L’enfant hospitalisé a le droit d’entretenir des contacts avec ses parents sans contrainte d’horaires et dans un environnement approprié. 3 Le patient a le droit de recevoir en tout temps la visite de son médecin de confiance, spontanément ou sur demande. 4 Le patient a droit en tout temps à un accompagnement philosophique, spirituel ou religieux, cultuel ou non cultuel. (18) 5 Les personnes chargées de cet accompagnement doivent recevoir l’agrément de l’autorité compétente désignée par voie réglementaire. (18)
 
 #### Art. 38 Accompagnement des patients en institution de santé <a id="art-38"></a>
 
@@ -240,7 +240,7 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 1 Les patients en fin de vie ont droit aux soins, au soulagement et au réconfort appropriés. Leurs proches doivent bénéficier d’une assistance et des conseils nécessaires. 2 Les patients en fin de vie bénéficient d’un accompagnement adéquat et peuvent se faire entourer de leurs proches sans restriction horaire.
 
-#### Art. 39A(18) Assistance au suicide en EMPP et EMS <a id="art-39a"></a>
+#### Art. 39A(19) Assistance au suicide en EMPP et EMS <a id="art-39a"></a>
 
 1 Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée par un patient ou un résidant, si les conditions suivantes sont remplies :
 
@@ -336,7 +336,7 @@ Le dossier du patient peut être tenu sous forme informatisée, pour autant que 
 
 #### Art. 57 Conservation du dossier <a id="art-57"></a>
 
-1 Les éléments du dossier doivent être conservés aussi longtemps qu’ils présentent un intérêt pour la santé du patient, mais au moins pendant dix ans dès la dernière consultation. 2 Si aucun intérêt prépondérant pour la santé du patient ou pour la santé publique ne s’y oppose, le dossier est détruit après vingt ans au plus tard. Sont réservées les dispositions de la loi sur les archives publiques, du 1er décembre 2000 imposant un délai de conservation plus long. 3 Le patient peut consentir à une prolongation de la durée de conservation de son dossier à des fins de recherche. 4 Les institutions médicales publiques conservent les dossiers médicaux de leurs patients en leur sein ou peuvent les archiver auprès des Archives d'Etat de Genève. (13)
+1 Les éléments du dossier doivent être conservés aussi longtemps qu’ils présentent un intérêt pour la santé du patient, mais au moins pendant 10 ans dès la dernière consultation. 2 Si aucun intérêt prépondérant pour la santé du patient ou pour la santé publique ne s’y oppose, le dossier est détruit après 20 ans au plus tard. Sont réservées les dispositions de la loi sur les archives publiques, du 1er décembre 2000, imposant un délai de conservation plus long. 3 Le patient peut consentir à une prolongation de la durée de conservation de son dossier à des fins de recherche. 4 Les institutions médicales publiques conservent les dossiers médicaux de leurs patients en leur sein ou peuvent les archiver auprès des Archives d'Etat de Genève. (13)
 
 #### Art. 58 Sort du dossier en cas de cessation d'activité <a id="art-58"></a>
 
@@ -402,7 +402,7 @@ Avant de procéder à toute intervention sur une personne incapable de discernem
 
 #### Art. 71 Champ d’application <a id="art-71"></a>
 
-1 Le présent chapitre s’applique aux professionnels de la santé qui fournissent des soins en étant en contact avec leurs patients ou en traitant leurs données médicales et dont l’activité doit être contrôlée pour des raisons de santé publique.(15) 2 Tout professionnel de la santé doit être au bénéfice d’une formation reconnue. (20) 3 Tout soin qui, compte tenu de la formation et de l’expérience requises pour le prodiguer, relève spécifiquement d’une profession soumise à la présente loi ne peut être fourni que par une personne au bénéfice d’une formation reconnue lui permettant d’exercer ladite profession.(20) 4 Le Conseil d’Etat établit périodiquement par voie réglementaire la liste des professions soumises au présent chapitre ainsi que les conditions spécifiques de leur droit de pratiquer, notamment le titre requis.(20)
+1 Le présent chapitre s’applique aux professionnels de la santé qui fournissent des soins en étant en contact avec leurs patients ou en traitant leurs données médicales et dont l’activité doit être contrôlée pour des raisons de santé publique.(15) 2 Tout professionnel de la santé doit être au bénéfice d’une formation reconnue. (21) 3 Tout soin qui, compte tenu de la formation et de l’expérience requises pour le prodiguer, relève spécifiquement d’une profession soumise à la présente loi ne peut être fourni que par une personne au bénéfice d’une formation reconnue lui permettant d’exercer ladite profession.(21) 4 Le Conseil d’Etat établit périodiquement par voie réglementaire la liste des professions soumises au présent chapitre ainsi que les conditions spécifiques de leur droit de pratiquer, notamment le titre requis.(21)
 
 #### Art. 71A(4) Professions médicales universitaires <a id="art-71a"></a>
 
@@ -426,15 +426,15 @@ En plus de la présente loi, les dispositions de la loi fédérale sur les profe
 
 Un professionnel de la santé ne peut porter un titre ou se référer à une formation particulière que s’il possède le titre correspondant ou si la formation en question a été reconnue par le département.
 
-#### Section 2(20) Droit de pratiquer
+#### Section 2(21) Droit de pratiquer
 
 ##### Art. 74(17) Principe <a id="art-74"></a>
 
-1 Une personne n’a le droit de pratiquer une profession de la santé que si elle est au bénéfice d’une autorisation de pratiquer délivrée par le département ou a suivi le processus d’annonce, prévu par la loi fédérale sur les professions médicales universitaires, du 23 juin 2006.(20) 2 Les personnes exerçant une profession médicale universitaire sous la surveillance professionnelle d’un professionnel de la santé autorisé à pratiquer la même discipline et qui suivent une formation postgrade n’ont pas besoin d’obtenir un droit de pratiquer.(20) 3 En vertu de la loi fédérale portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, du 14 décembre 2012, les professionnels de santé ayant acquis leurs qualifications à l’étranger et désirant fournir des prestations en Suisse pour une période maximale de 90 jours civils doivent s’annoncer.(20)
+1 Une personne n’a le droit de pratiquer une profession de la santé que si elle est au bénéfice d’une autorisation de pratiquer délivrée par le département ou a suivi le processus d’annonce, prévu par la loi fédérale sur les professions médicales universitaires, du 23 juin 2006.(21) 2 Les personnes exerçant une profession médicale universitaire sous la surveillance professionnelle d’un professionnel de la santé autorisé à pratiquer la même discipline et qui suivent une formation postgrade n’ont pas besoin d’obtenir un droit de pratiquer.(21) 3 En vertu de la loi fédérale portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, du 14 décembre 2012, les professionnels de la santé ayant acquis leurs qualifications à l’étranger et désirant fournir des prestations en Suisse pour une période maximale de 90 jours civils doivent s’annoncer.(21)
 
-##### Art. 75 Autorisation de pratiquer(20) <a id="art-75"></a>
+##### Art. 75 Autorisation de pratiquer(21) <a id="art-75"></a>
 
-1 L’autorisation de pratiquer est délivrée au professionnel de la santé :(20) a) qui possède le diplôme ou le titre requis en fonction de la profession ou un titre équivalent reconnu par le département;
+1 L’autorisation de pratiquer est délivrée au professionnel de la santé :(21) a) qui possède le diplôme ou le titre requis en fonction de la profession ou un titre équivalent reconnu par le département;
 
 - b) qui ne souffre pas d’affections physiques ou psychiques incompatibles avec l’exercice de sa profession;
 - c) qui, en Suisse ou à l’étranger, n’est pas frappé d’interdiction de pratiquer temporaire ou définitive ou ne fait pas l’objet de sanction administrative ou de condamnation pénale pour une faute professionnelle grave ou répétée ou pour un comportement indigne de sa profession;
@@ -444,7 +444,7 @@ Un professionnel de la santé ne peut porter un titre ou se référer à une for
 
 #### [Art. 76, 77](4) <a id="art-76"></a> <a id="art-77"></a>
 
-##### Art. 78(4) Durée du droit de pratiquer(20) <a id="art-78"></a>
+##### Art. 78(4) Durée du droit de pratiquer(21) <a id="art-78"></a>
 
 Un professionnel de la santé qui entend exercer son activité au-delà de 70 ans doit en faire la demande à la direction générale de la santé en présentant un certificat médical. Le droit de pratiquer peut être prolongé pour 3 ans, puis tous les 2 ans.(15)
 
@@ -454,7 +454,7 @@ Un professionnel de la santé qui entend exercer son activité au-delà de 70 an
 
 ### Section 3 Droits et devoirs
 
-#### Art. 80(20) Devoirs professionnels <a id="art-80"></a>
+#### Art. 80(21) Devoirs professionnels <a id="art-80"></a>
 
 Sauf dispositions contraires de la présente loi, les devoirs professionnels prévus à l’article 40 de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, s’appliquent à tous les professionnels de la santé.
 
@@ -476,7 +476,7 @@ Les ententes entre professionnels de la santé en vue d’obtenir un avantage fi
 
 #### Art. 84 Compétences et responsabilité <a id="art-84"></a>
 
-1 Le professionnel de la santé ne peut fournir que les soins pour lesquels il a la formation reconnue et l’expérience nécessaire. (20) 2 Il doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient ou d’un autre professionnel de la santé. 3 Il ne peut déléguer des soins à un autre professionnel de la santé que si ce dernier possède la formation et les compétences pour fournir ces soins. 4 Lorsque les soins exigés par l’état de santé du patient excèdent ses compétences, le professionnel de la santé est tenu de s’adjoindre le concours d’un autre professionnel habilité à fournir ces soins ou d’adresser le patient à un professionnel compétent.
+1 Le professionnel de la santé ne peut fournir que les soins pour lesquels il a la formation reconnue et l’expérience nécessaire. (21) 2 Il doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient ou d’un autre professionnel de la santé. 3 Il ne peut déléguer des soins à un autre professionnel de la santé que si ce dernier possède la formation et les compétences pour fournir ces soins. 4 Lorsque les soins exigés par l’état de santé du patient excèdent ses compétences, le professionnel de la santé est tenu de s’adjoindre le concours d’un autre professionnel habilité à fournir ces soins ou d’adresser le patient à un professionnel compétent.
 
 #### Art. 85(4) Assurance responsabilité civile <a id="art-85"></a>
 
@@ -504,7 +504,7 @@ Les professionnels de la santé inscrits dans les registres sont autorisés à f
 
 #### Art. 91 Lieux de pratique – Cabinets de groupe <a id="art-91"></a>
 
-1 Par cabinet de groupe, on entend le regroupement, dans des locaux communs, d’un ou de plusieurs professionnels de la santé, lesquels exercent chacun sous leur propre responsabilité.(4) 2 Tous les professionnels de la santé qui pratiquent dans un cabinet de groupe doivent être au bénéfice d’une autorisation de pratiquer. (20)
+1 Par cabinet de groupe, on entend le regroupement, dans des locaux communs, d’un ou de plusieurs professionnels de la santé, lesquels exercent chacun sous leur propre responsabilité.(4) 2 Tous les professionnels de la santé qui pratiquent dans un cabinet de groupe doivent être au bénéfice d’une autorisation de pratiquer. (21)
 
 #### Art. 92 Remplacement <a id="art-92"></a>
 
@@ -622,11 +622,11 @@ Le département peut interdire la fabrication et/ou la mise sur le marché de m�
 
 ### Art. 113 Prescription de médicaments <a id="art-113"></a>
 
-1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires peuvent prescrire des médicaments, dans les limites de leurs compétences et compte tenu de la législation en la matière.(20) Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sage-femme et à quelles conditions.(4) 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine. 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
+1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires peuvent prescrire des médicaments, dans les limites de leurs compétences et compte tenu de la législation en la matière.(21) Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sage-femme et à quelles conditions.(4) 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine. 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
 
 ### Art. 114 Professionnels de la santé autorisés à remettre des médicaments <a id="art-114"></a>
 
-1 Les professionnels de la santé habilités à remettre des médicaments le font dans la mesure fixée par le droit fédéral. (20) 2 La vente directe de médicaments par le médecin traitant (propharmacie) est interdite. Les médecins et les dentistes peuvent cependant administrer directement de manière non renouvelable des médicaments à leurs patients dans les cas d’urgence.(20) 3 Toute autre forme de remise des médicaments est interdite, dans les limites du droit fédéral. (20)
+1 Les professionnels de la santé habilités à remettre des médicaments le font dans la mesure fixée par le droit fédéral. (21) 2 La vente directe de médicaments par le médecin traitant (propharmacie) est interdite. Les médecins et les dentistes peuvent cependant administrer directement de manière non renouvelable des médicaments à leurs patients dans les cas d’urgence.(21) 3 Toute autre forme de remise des médicaments est interdite, dans les limites du droit fédéral. (21)
 
 ### Art. 115 Vente par correspondance <a id="art-115"></a>
 
@@ -686,7 +686,7 @@ Les professionnels de la santé soumis par le droit fédéral à l’obligation 
 
 Les mesures et sanctions administratives sont applicables en cas de violation de la présente loi et de ses dispositions d’exécution.
 
-#### Art. 125B(21) Autorités compétentes pour le traitement des plaintes et des dénonciations <a id="art-125b"></a>
+#### Art. 125B(22) Autorités compétentes pour le traitement des plaintes et des dénonciations <a id="art-125b"></a>
 
 1 La commission de surveillance est compétente pour traiter des plaintes et des dénonciations résultant d’une infraction à la présente loi ou à ses dispositions d’exécution dans les cas où l’infraction a été commise dans le cadre de soins prodigués à une personne déterminée par un professionnel de la santé ou une institution de santé. La procédure est dans tous les cas réglée par la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006. 2 Le médecin cantonal et le pharmacien cantonal sont compétents pour traiter des autres plaintes et dénonciations résultant d’une infraction à la présente loi ou à ses dispositions d’exécution, en fonction de leur domaine de compétence. 3 Les alinéas 1 et 2 s’appliquent par analogie aux affaires vétérinaires.
 
@@ -703,13 +703,13 @@ Les mesures et sanctions administratives sont applicables en cas de violation de
 
 #### Art. 127(4) Sanctions administratives – Dispositions générales <a id="art-127"></a>
 
-Professionnels de la santé 1 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des professionnels de la santé sont les suivantes : (15) a) la commission de surveillance, le médecin cantonal ou le pharmacien cantonal, s’agissant des avertissements, des blâmes et des amendes jusqu’à 20 000 francs; (21)
+Professionnels de la santé 1 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des professionnels de la santé sont les suivantes : (15) a) la commission de surveillance, le médecin cantonal ou le pharmacien cantonal, s’agissant des avertissements, des blâmes et des amendes jusqu’à 20 000 francs; (22)
 
 - b) le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre temporaire, pour 6 ans au plus;
 - c) le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre définitif, pour tout ou partie du champ d’activité;
-- d) le département, s’agissant de l’interdiction d’exercer une profession médicale universitaire sous la surveillance professionnelle d’un professionnel de la santé. (20)
+- d) le département, s’agissant de l’interdiction d’exercer une profession médicale universitaire sous la surveillance professionnelle d’un professionnel de la santé. (21)
 
-2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a. (21) Institutions de santé 3 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des institutions de santé sont les suivantes : (15) a) la commission de surveillance, le médecin cantonal ou le pharmacien cantonal, s’agissant des avertissements, des blâmes et des amendes jusqu’à 50 000 francs; (21)
+2 En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a. (22) Institutions de santé 3 Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des institutions de santé sont les suivantes : (15) a) la commission de surveillance, le médecin cantonal ou le pharmacien cantonal, s’agissant des avertissements, des blâmes et des amendes jusqu’à 50 000 francs; (22)
 
 - b) le département, s’agissant de la limitation ou du retrait de l’autorisation d’exploitation, de la limitation ou du retrait des autorisations en matière de produits thérapeutiques. Pratiques complémentaires
 
@@ -719,16 +719,16 @@ Professionnels de la santé 1 Les autorités compétentes pour prononcer des san
 
 5 L’amende peut être prononcée en plus de l’interdiction de pratiquer. 6 Les sanctions administratives peuvent être accompagnées de l’injonction de suivre une formation complémentaire ou de procéder aux aménagements nécessaires pour se mettre en conformité avec les conditions de pratique ou d’exploitation. 7 A titre de mesure provisionnelle, pendant toute procédure disciplinaire, le département ou, sur délégation, le médecin cantonal ou le pharmacien cantonal peuvent limiter l’autorisation de pratiquer ou d’exploiter, l’assortir de charges ou la retirer.
 
-#### Art. 128 Sanctions administratives – Limitation, retrait ou révocation du droit de pratiquer(20) <a id="art-128"></a>
+#### Art. 128 Sanctions administratives – Limitation, retrait ou révocation du droit de pratiquer(21) <a id="art-128"></a>
 
 1 Le droit de pratiquer d’un professionnel de la santé peut être limité ou retiré :
 
 - a) si une condition de son octroi n’est plus remplie;
 - b) en cas de violation grave des devoirs professionnels ou malgré des avertissements répétés. (4)
 
-2 Le retrait peut porter sur tout ou partie du droit de pratiquer et être d’une durée déterminée ou indéterminée. (20) 3 Le département peut révoquer le droit de pratiquer lorsqu’il a connaissance après coup de faits qui auraient justifié un refus de son octroi. (20) 4 Le retrait et la révocation de l’autorisation font l’objet d’une publication dans la Feuille d’avis officielle.
+2 Le retrait peut porter sur tout ou partie du droit de pratiquer et être d’une durée déterminée ou indéterminée. (21) 3 Le département peut révoquer le droit de pratiquer lorsqu’il a connaissance après coup de faits qui auraient justifié un refus de son octroi. (21) 4 Le retrait et la révocation de l’autorisation font l’objet d’une publication dans la Feuille d’avis officielle.
 
-#### Art. 128A(20) Sanctions administratives – Interdiction d’exercer <a id="art-128a"></a>
+#### Art. 128A(21) Sanctions administratives – Interdiction d’exercer <a id="art-128a"></a>
 
 1 L’exercice d’une profession médicale universitaire sous la surveillance professionnelle d’un professionnel de la santé peut être interdit en cas de violation grave des devoirs professionnels ou d’infractions répétées. 2 L’interdiction d’exercer peut être prononcée pour une durée déterminée ou indéterminée. 3 L’interdiction d’exercer fait l’objet d’une publication dans la Feuille d’avis officielle.
 
@@ -766,7 +766,7 @@ Professionnels de la santé 1 Les autorités compétentes pour prononcer des san
 
 #### Art. 132 Sanctions administratives – Notification de la décision du département <a id="art-132"></a>
 
-1 Les parties, telles que définies dans la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006, reçoivent notification de la décision du département.(20) 2 La décision est communiquée au médecin cantonal ou au pharmacien cantonal. 3 Le dénonciateur est informé de manière appropriée du traitement de sa dénonciation. Il est tenu compte à cet égard de tous les intérêts publics et privés en présence, notamment, s’il y a lieu, du secret médical protégeant des tiers. 4 Si un intérêt public le justifie, la direction de l’institution de santé concernée doit être informée de manière appropriée de l’issue de la procédure concernant l’un de ses employés.
+1 Les parties, telles que définies dans la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006, reçoivent notification de la décision du département.(21) 2 La décision est communiquée au médecin cantonal ou au pharmacien cantonal. 3 Le dénonciateur est informé de manière appropriée du traitement de sa dénonciation. Il est tenu compte à cet égard de tous les intérêts publics et privés en présence, notamment, s’il y a lieu, du secret médical protégeant des tiers. 4 Si un intérêt public le justifie, la direction de l’institution de santé concernée doit être informée de manière appropriée de l’issue de la procédure concernant l’un de ses employés.
 
 #### Art. 133(4) Sanctions administratives – Exécution <a id="art-133"></a>
 
@@ -858,13 +858,14 @@ n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr
 | 16. n.t. : 61, 62, 63, 64 | 29.01.2016 | 30.03.2016 |
 |---|---|---|
 | 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 | 18.03.2016 | 14.05.2016 |
-| 18. n. : 12A, 39A | 24.05.2018 | 28.07.2018 |
-| 19. n. : chap. IIIA, 27A, 27B, 27C | 30.08.2018 | 24.11.2018 |
-| 20. n. : (d. : 71/2-3 >> 71/3-4) 71/2, ( d. : 74/2 >> 74/3) 74/2, (d. : 127/1d >> 127/1e) 127/1d, 128A; | 21.09.2018 | 17.11.2018 |
+| 18. n. : 37/5; n.t. : 37/4 | 26.04.2018 | 09.03.2019 |
+| 19. n. : 12A, 39A | 24.05.2018 | 28.07.2018 |
+| 20. n. : chap. IIIA, 27A, 27B, 27C | 30.08.2018 | 24.11.2018 |
+| 21. n. : (d. : 71/2-3 >> 71/3-4) 71/2, ( d. : 74/2 >> 74/3) 74/2, (d. : 127/1d >> 127/1e) 127/1d, 128A; | 21.09.2018 | 17.11.2018 |
 
 n.t. : 71/3, 71/4, section 2 du chap. VI, 74/1, 75 (note), 75/1 phr. 1, 78 (note), 80, 84/1, 91/2, 113/1 phr. 1, 114/1, 128 (note), 128/2, 128/3, 132/1; a. : 114/2 (d. : 114/3-4 >> 114/2-3)
 
-| 21. n.t. : 125B, 127/1a, 127/2, 127/3a; | 21.09.2018 | 17.11.2018 |
+| 22. n.t. : 125B, 127/1a, 127/2, 127/3a; | 21.09.2018 | 17.11.2018 |
 |---|---|---|
 
 a. : 127/1e, 127/3c, 135/2
