@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [916.400](916.400%20Ordonnance%20concernant%20l%27%C3%A9limination%20des%20sous-produits%20animaux.md) | Ordonnance concernant l'élimination des sous-produits animaux |  | 2017-01-01 | 2017-01-01 |
 | [916.403](916.403%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9quipes%20d%27intervention%20en%20cas%20d%27%C3%A9pizootie%20hautement%20contagieuse.md) | Arrêté concernant les équipes d'intervention en cas d'épizootie hautement contagieuse |  | 2001-05-18 | 2016-01-01 |
 | [916.472](916.472%20R%C3%A8glement%20fixant%20les%20frais%20et%20les%20indemnit%C3%A9s%20dans%20le%20domaine%20v%C3%A9t%C3%A9rinaire.md) | Règlement fixant les frais et les indemnités dans le domaine vétérinaire | Règlement sur les frais vétérinaires, RFv | 2005-06-01 | 2016-01-01 ([VS 2020-048](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/858/pdf_file)) |
+| [916.500](916.500%20Arr%C3%AAt%C3%A9%20concernant%20l%27estivage%202019.md) | Arrêté concernant l'estivage 2019 |  | 2019-03-18 | 2019-03-18 ([VS 2019-029](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/596/pdf_file)) |
