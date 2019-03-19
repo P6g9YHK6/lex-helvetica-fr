@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -25,3 +25,4 @@
 | [561.3](561.3%20Concordat%20r%C3%A9glant%20la%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20police%20en%20Suisse%20romande.md) | Concordat réglant la coopération en matière de police en Suisse romande |  | 1989-03-20 | 2016-08-17 |
 | [561.4](561.4%20Concordat%20intercantonal%20sur%20la%20coop%C3%A9ration%20assist%C3%A9e%20par%20ordinateur%20des%20cantons%20lors%E2%80%A6%20%28concordat%20ViCLAS%29.md) | Concordat intercantonal sur la coopération assistée par ordinateur des cantons lors de l'élucidation des délits de violence | concordat ViCLAS | 2012-04-01 | 2012-04-01 |
 | [561.5](561.5%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20visant%20%C3%A0%20harmoniser%20l%E2%80%99informatique%20polici%C3%A8re%E2%80%A6%20%28HIP%29.md) | Convention entre la Confédération et les cantons visant à harmoniser l’informatique policière en Suisse | HIP | 2012-11-21 | 2012-11-21 |
+| [561.6](561.6%20Convention%20sur%20l%E2%80%99organisation%20et%20l%E2%80%99ex%C3%A9cution%20des%20recherches%20intercantonales%20sur%20la%20base%20d%E2%80%99une%20alerte%E2%80%A6.md) | Convention sur l’organisation et l’exécution des recherches intercantonales sur la base d’une alerte en cas d’infractions graves |  | 2019-03-20 | 2019-03-20 |
