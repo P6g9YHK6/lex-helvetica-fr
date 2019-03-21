@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [410.115](410.115%20Arr%C3%AAt%C3%A9%20relatif%20aux%20droits%20d%27auteurs%20factur%C3%A9s%20%C3%A0%20l%27Etat.md) | Arrêté relatif aux droits d'auteurs facturés à l'Etat |  | 2005-01-01 | 2005-01-01 |
 | [410.131](410.131%20Loi%20sur%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Loi sur l'enseignement secondaire supérieur |  | 2005-05-31 | 2014-08-01 |
 | [410.131.0](410.131.0%20D%C3%A9cret%20concernant%20la%20r%C3%A9organisation%20de%20l%27enseignement%20secondaire%20sup%C3%A9rieur.md) | Décret concernant la réorganisation de l'enseignement secondaire supérieur |  | 2005-01-01 | 2005-01-01 |
+| [410.131.3](410.131.3%20Directive%20concernant%20l%E2%80%99admission%20au%20secondaire%202%20des%20%C3%A9l%C3%A8ves%20des%20%C3%A9coles%20priv%C3%A9es%20suisses%20et%20des%20%C3%A9l%C3%A8ves%E2%80%A6.md) | Directive concernant l’admission au secondaire 2 des élèves des écoles privées suisses et des élèves scolarisés à domicile |  | 2019-03-22 | 2019-03-22 |
 | [410.131.4](410.131.4%20Directive%20concernant%20les%20conditions%20d%E2%80%99inscription%20des%20%C3%A9l%C3%A8ves%20aux%20fili%C3%A8res%20du%20postobligatoire%E2%80%A6.md) | Directive concernant les conditions d’inscription des élèves aux filières du postobligatoire dès 2018 |  | 2018-03-20 | 2018-03-20 |
 | [410.131.5](410.131.5%20Arr%C3%AAt%C3%A9%20concernant%20les%20mesures%20pour%20les%20personnes%20vivant%20avec%20un%20handicap%20dans%20la%20formation%E2%80%A6.md) | Arrêté concernant les mesures pour les personnes vivant avec un handicap dans la formation postobligatoire |  | 2008-01-01 | 2014-08-18 |
 | [410.131.6](410.131.6%20R%C3%A8glement%20transitoire%20d%27ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20concernant%20l%E2%80%99adoption%E2%80%A6%20%28REFOSCOS%29.md) | Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale | REFOSCOS | 2008-01-01 | 2017-06-01 |
