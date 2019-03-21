@@ -16,7 +16,7 @@
 | [131.216.1](131.216.1%20Constitution%20du%20canton%20d%27Obwald.md) | Constitution du canton d'Obwald, du 19 mai 1968 |  | 1969-04-27 | 2018-09-17 |
 | [131.216.2](131.216.2%20Constitution%20du%20canton%20de%20Nidwald.md) | Constitution du canton de Nidwald, du 10 octobre 1965 |  | 1965-10-10 | 2011-03-02 |
 | [131.217](131.217%20Constitution%20du%20canton%20de%20Glaris.md) | Constitution du canton de Glaris, du 1<sup>er</sup> mai 1988 |  | 1988-05-01 | 2016-03-03 |
-| [131.218](131.218%20Constitution%20du%20canton%20de%20Zoug.md) | Constitution du canton de Zoug, du 31 janvier 1894 |  | 1894-07-28 | 2014-09-24 |
+| [131.218](131.218%20Constitution%20du%20canton%20de%20Zoug.md) | Constitution du canton de Zoug, du 31 janvier 1894 |  | 1894-07-28 | 2019-03-22 |
 | [131.219](131.219%20Constitution%20du%20canton%20de%20Fribourg.md) | Constitution du canton de Fribourg, du 16 mai 2004 |  | 2005-01-01 | 2010-06-08 ([fga/2005/51](https://fedlex.data.admin.ch/eli/fga/2005/51)) |
 | [131.221](131.221%20Constitution%20du%20canton%20de%20Soleure.md) | Constitution du canton de Soleure, du 8 juin 1986 |  | 1988-01-01 | 2016-03-03 |
 | [131.222.1](131.222.1%20Constitution%20du%20canton%20de%20B%C3%A2le-Ville.md) | Constitution du canton de Bâle-Ville, du 23 mars 2005 |  | 2006-07-13 | 2017-06-12 |
