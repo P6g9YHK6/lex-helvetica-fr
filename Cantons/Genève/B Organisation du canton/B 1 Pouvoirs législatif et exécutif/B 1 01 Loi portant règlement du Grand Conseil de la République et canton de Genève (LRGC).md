@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2019-01-26"
+version_date: "2019-03-23"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -245,7 +245,7 @@ Les députés ne peuvent être liés par des mandats impératifs.
 - b) membre de la commission de grâce;
 - c) scrutateur;
 - d) membre du bureau d’une commission;
-- e) rapporteur;
+- e) rapporteur de majorité;(132)
 - f) membre d’une commission interparlementaire;
 - g) membre d’une commission d’enquête parlementaire.
 
@@ -1254,9 +1254,8 @@ La première séance de la commission est ouverte par un membre du bureau du Gra
 
 #### Art. 186 Bureau de la commission et police de la séance <a id="art-186"></a>
 
-1 La commission nomme un président et, s’il y a lieu un vice-président qui forment le bureau. Le bureau du Grand Conseil veille à une représentation équitable des groupes dans les bureaux des commissions.(28) 2 Les commissions permanentes renouvellent leur bureau au mois de novembre de chaque année à l’exception :
+1 La commission nomme un président et, s’il y a lieu un vice-président qui forment le bureau. Le bureau du Grand Conseil veille à une représentation équitable des groupes dans les bureaux des commissions.(28) 2 Les commissions permanentes renouvellent leur Bureau après le renouvellement du Bureau du Grand Conseil, à l’exception : (133) a) de la commission de grâce qui renouvelle son bureau conformément aux règles qui lui sont propres; (83)
 
-- a) de la commission de grâce qui renouvelle son bureau conformément aux règles qui lui sont propres; (83)
 - b) de la commission des finances qui renouvelle son bureau au début du processus d’examen de la loi budgétaire;
 - c) les commissions ad hoc peuvent nommer leur bureau pour la durée correspondant au traitement de l’objet pour lequel elles ont été constituées. (47)
 
@@ -1272,9 +1271,8 @@ La présence aux séances est constatée par la signature des députés sur la f
 
 #### Art. 188(47) Rapporteur <a id="art-188"></a>
 
-1 La commission nomme parmi les députés titulaires un rapporteur qui, en principe, ne peut être :
+1 La commission nomme parmi les députés un rapporteur qui, en principe, ne peut être : (132) a) l’auteur du projet ou de la proposition;
 
-- a) l’auteur du projet ou de la proposition;
 - b) le président.(105)
 
 2 Le projet ou la proposition ne peut faire l’objet que d’un seul rapport de majorité. 3 Les minorités peuvent désigner des rapporteurs. Les rapports de minorité doivent être annoncés en commission à l’issue du vote final et déposés dans le délai imparti par la commission. 4 La commission détermine l’ordre des rapports de minorité. 5 Les votes d’abstention ne peuvent donner lieu à un rapport.
@@ -1284,7 +1282,7 @@ La présence aux séances est constatée par la signature des députés sur la f
 1 Les séances des commissions font l'objet de procès-verbaux tenus par des personnes mises à disposition par le secrétariat général du Grand Conseil. (76) 2 Le procès-verbal de chaque séance est communiqué à l’état de projet présenté comme tel, pour vérification, en principe avant la séance suivante :
 
 - a) à tous les membres de la commission;
-- b) aux députés qui ont remplacé un commissaire absent;
+- b) aux députés qui ont remplacé un commissaire absent et à ceux qui vont remplacer un commissaire absent lors de la séance suivante; (133)
 - c) aux conseillers d’Etat concernés;
 - d) sauf décision contraire de la commission, aux personnes qui assistent régulièrement à ses séances et travaux;
 - e) sur décision de la commission, aux personnes auditionnées, sous la forme d’extraits comportant les passages relatant leur propos.
@@ -1589,7 +1587,7 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 - b) pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;(71)
 - c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91)
 
-4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (125) de la police ou, à défaut, le commissaire(125) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (125) de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
+4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (125) de la police ou, à défaut, le commissaire(125) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (125) de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
 
 ##### Art. 228B(34) Experts <a id="art-228b"></a>
 
@@ -1691,7 +1689,7 @@ La loi portant règlement du Grand Conseil de la République et canton de Genèv
 
 ### Art. 234(79) Dispositions transitoires(104) <a id="art-234"></a>
 
-1 L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission après son entrée en vigueur. 2 Conformément à l’article 229, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012, l’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant le 1er juin 2013.(104) 3 En dérogation aux articles 30 et 186, alinéa 2, de la présente loi, l’élection du bureau, de la présidence du Grand Conseil et des présidences des commissions s’effectue en janvier 2015, en février 2016 et en mars 2017. La date du changement de la présidence de la commission des finances est réservée.(105) Modification du 29 janvier 2016 4 Dès l’entrée en vigueur de la modification du 29 janvier 2016, le bureau, après consultation des chefs de groupes, décide des commissions auxquelles les propositions de motions figurant dans la liste des objets non traités lors de la session précédente sont renvoyées.(115) Modification du 7 avril 2017 5 Dès l’entrée en vigueur de la modification du 7 avril 2017, le bureau, après consultation des chefs de groupes, décide des commissions auxquelles les propositions de résolution figurant dans la liste des objets non traités lors de la session précédente sont renvoyées.(124)
+L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission après son entrée en vigueur.
 
 ### Date Entrée en RSG Intitulé d’adoption vigueur
 
@@ -1961,4 +1959,6 @@ Modifications :
 
 131\. n.t. : 19/1e 22.11.2018 26.01.2019
 
-Postes et autres locaux de police
+132\. n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019
+
+133\. n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5
