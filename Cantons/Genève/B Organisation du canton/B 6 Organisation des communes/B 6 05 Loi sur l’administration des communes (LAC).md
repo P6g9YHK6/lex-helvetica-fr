@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2019-01-01"
+version_date: "2019-03-23"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -28,18 +28,18 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 | Ville de Genève | Collex-Bossy | Onex |
 |---|---|---|
-| Aire-la-Ville | Collonge-Bellerive | Perly-Certoux |
+| Aire-la-Ville | Collonge-Bellerive Perly-Certoux |
 | Anières | Cologny | Plan-les-Ouates |
 | Avully | Confignon | Pregny-Chambésy |
 | Avusy | Corsier | Presinge |
 | Bardonnex | Dardagny | Puplinge |
 | Bellevue | Genthod | Russin |
-| Bernex | Grand-Saconnex | Satigny |
+| Bernex | Grand-Saconnex Satigny |
 | Carouge | Gy | Soral |
 | Cartigny | Hermance | Thônex |
 | Céligny | Jussy | Troinex |
 | Chancy | Laconnex | Vandœuvres |
-| Chêne-Bougeries | Lancy | Vernier |
+| Chêne-Bougeries Lancy | Vernier |
 | Chêne-Bourg | Meinier | Versoix |
 | Choulex | Meyrin | Veyrier |
 
@@ -438,7 +438,7 @@ Sous la dénomination de groupement intercommunal (ci-après : groupement), deux
 
 ##### Art. 52 Constitution <a id="art-52"></a>
 
-1 Le groupement est régi par les statuts élaborés par les communes intéressées. 2 Les statuts et leurs modifications sont soumis à l’approbation des conseils municipaux. 3 Les statuts ne peuvent contenir de restrictions à l’exercice du droit de référendum municipal.
+1 Le groupement est régi par les statuts élaborés par les communes intéressées. 2 Les statuts et leurs modifications sont soumis à l’approbation des conseils municipaux. Lorsque le groupement compte 30 communes ou plus, les modifications des statuts doivent être approuvées par au moins deux tiers des communes membres.(56) 3 Les statuts ne peuvent contenir de restrictions à l’exercice du droit de référendum municipal.
 
 ##### Art. 53 Personnalité juridique <a id="art-53"></a>
 
@@ -469,7 +469,7 @@ Les organes du groupement sont :
 
 ##### Art. 57 Financement <a id="art-57"></a>
 
-1 Les dépenses du groupement, y compris celles qui se rapportent au service des emprunts, doivent être couvertes par des contributions financières correspondantes des communes membres. 2 Le recours à l’emprunt doit faire l’objet d’une délibération prise par chacune des communes membres. 3 Le groupement peut percevoir des taxes pour ses prestations. 4 Les communes membres sont solidairement responsables des dettes que le groupement ne serait pas en mesure de payer.
+1 Les dépenses du groupement, y compris celles qui se rapportent au service des emprunts, doivent être couvertes par des contributions financières correspondantes des communes membres. 2 Le recours à l’emprunt doit faire l’objet d’une délibération prise par chacune des communes membres. Lorsque le groupement compte 30 communes ou plus, le recours à l’emprunt doit être approuvé par au moins deux tiers des communes membres.(56) 3 Le groupement peut percevoir des taxes pour ses prestations. 4 Les communes membres sont solidairement responsables des dettes que le groupement ne serait pas en mesure de payer.
 
 ##### Art. 58 Adhésion <a id="art-58"></a>
 
@@ -1000,7 +1000,7 @@ Modifications :
 
 30\. n.t. : 30A/2 03.04.2009 09.06.2009
 
-| a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008) | — | — |
+| a. rectification selon 7B/3, B 2 05 (ad 86A, erreur de publication dans la FAO du 03.10.2008 et du 24.11.2008) | — | — |
 |---|---|---|
 | 31. a. : 49/2 | 27.08.2009 01.01.2011 |
 | 32. n.t. : rectification selon 7C/1, B 2 05 (49/1) | 18.05.2010 18.05.2010 |
@@ -1049,3 +1049,5 @@ n.t. : titre IV
 54\. n.t. : rectification selon 7C/1, B 2 05 (49, 109, 110 (note), 110/1, 117/1, 117/2) 04.09.2018 04.09.2018
 
 55\. n.t. : 30A/3a 12.10.2018 08.12.2018
+
+56\. n.t. : 52/2, 57/2 25.01.2019 23.03.2019
