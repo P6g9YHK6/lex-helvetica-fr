@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [214.2.1](214.2.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20droit%20foncier%20rural%20%28LALDFR%29.md) | Loi d'application de la loi fédérale sur le droit foncier rural | LALDFR | 1996-07-01 | 2007-03-01 ([FR 2006_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1735/pdf_file)) |
+| [214.2.1](214.2.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20droit%20foncier%20rural%20%28LALDFR%29.md) | Loi d'application de la loi fédérale sur le droit foncier rural | LALDFR | 1996-07-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
