@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [917.1](917.1%20Loi%20sur%20les%20am%C3%A9liorations%20fonci%C3%A8res%20%28LAF%29.md) | Loi sur les améliorations foncières | LAF | 1991-01-01 | 2018-01-01 ([FR 2016_050](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4555/pdf_file)) |
-| [917.11](917.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20am%C3%A9liorations%20fonci%C3%A8res.md) | Règlement d'exécution de la loi sur les améliorations foncières |  | 1996-07-01 | 2007-03-01 ([FR 2007_044](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/817/pdf_file)) |
+| [917.1](917.1%20Loi%20sur%20les%20am%C3%A9liorations%20fonci%C3%A8res%20%28LAF%29.md) | Loi sur les améliorations foncières | LAF | 1991-01-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
+| [917.11](917.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20am%C3%A9liorations%20fonci%C3%A8res.md) | Règlement d'exécution de la loi sur les améliorations foncières |  | 1996-07-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [917.16](917.16%20Arr%C3%AAt%C3%A9%20concernant%20les%20subventions%20cantonales%20en%20faveur%20d%27am%C3%A9liorations%20fonci%C3%A8res.md) | Arrêté concernant les subventions cantonales en faveur d'améliorations foncières |  | 1996-07-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
