@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [706.111](706.111%20Ordonnance%20sur%20l%27aide%20financi%C3%A8re%20du%20canton%20aux%20mesures%20prises%20et%20aux%20indemnit%C3%A9s%20vers%C3%A9es%20dans%E2%80%A6.md) | Ordonnance sur l'aide financière du canton aux mesures prises et aux indemnités versées dans le cadre de l'aménagement du territoire | Ordonnance sur le financement de l'aménagement; OFA | 2006-01-01 | 2014-01-01 |
+| [706.111](706.111%20Ordonnance%20sur%20le%20financement%20de%20l%27am%C3%A9nagement%20%28OFA%29.md) | Ordonnance sur le financement de l'aménagement | OFA | 2006-01-01 | 2019-04-01 ([BE 19-012](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3343/pdf_file)) |
