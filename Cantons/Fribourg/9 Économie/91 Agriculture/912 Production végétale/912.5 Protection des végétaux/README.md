@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [912.5.112](912.5.112%20Ordonnance%20DIAF%20instituant%20des%20mesures%20de%20lutte%20contre%20le%20feu%20bact%C3%A9rien.md) | Ordonnance DIAF instituant des mesures de lutte contre le feu bactérien |  | 2007-04-01 | 2007-04-01 ([FR 2007_048](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/917/pdf_file)) |
+| [912.5.112](912.5.112%20Ordonnance%20DIAF%20instituant%20des%20mesures%20de%20lutte%20contre%20le%20feu%20bact%C3%A9rien.md) | Ordonnance DIAF instituant des mesures de lutte contre le feu bactérien |  | 2007-04-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [912.5.113](912.5.113%20Ordonnance%20DIAF%20instituant%20des%20mesures%20de%20lutte%20contre%20le%20chardon%20des%20champs.md) | Ordonnance DIAF instituant des mesures de lutte contre le chardon des champs |  | 2007-04-01 | 2011-01-01 ([FR 2010_100](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/391/pdf_file)) |
-| [912.5.114](912.5.114%20Ordonnance%20DIAF%20instituant%20des%20mesures%20de%20lutte%20contre%20le%20capricorne%20asiatique.md) | Ordonnance DIAF instituant des mesures de lutte contre le capricorne asiatique |  | 2015-02-01 | 2015-02-01 ([FR 2015_012](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4149/pdf_file)) |
+| [912.5.114](912.5.114%20Ordonnance%20DIAF%20instituant%20des%20mesures%20de%20lutte%20contre%20le%20capricorne%20asiatique.md) | Ordonnance DIAF instituant des mesures de lutte contre le capricorne asiatique |  | 2015-02-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |

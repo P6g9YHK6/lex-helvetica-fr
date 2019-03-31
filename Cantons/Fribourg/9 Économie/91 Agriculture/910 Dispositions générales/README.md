@@ -9,6 +9,6 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [910.1](910.1%20Loi%20sur%20l%27agriculture%20%28LAgri%29.md) | Loi sur l'agriculture | LAgri | 2007-03-01 | 2018-04-01 ([FR 2018_011](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5105/pdf_file)) |
-| [910.11](910.11%20R%C3%A8glement%20sur%20l%27agriculture%20%28RAgri%29.md) | Règlement sur l'agriculture | RAgri | 2007-03-01 | 2014-07-01 ([FR 2014_052](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3995/pdf_file)) |
+| [910.11](910.11%20R%C3%A8glement%20sur%20l%27agriculture%20%28RAgri%29.md) | Règlement sur l'agriculture | RAgri | 2007-03-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [910.311](910.311%20Ordonnance%20DIAF%20sur%20les%20pr%C3%A9pos%C3%A9s%20locaux%20%C3%A0%20l%27agriculture.md) | Ordonnance DIAF sur les préposés locaux à l'agriculture |  | 2011-01-01 | 2011-01-01 ([FR 2010_100](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/391/pdf_file)) |
 | [910.61](910.61%20Arr%C3%AAt%C3%A9%20concernant%20l%27ex%C3%A9cution%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20relative%20%C3%A0%20la%20d%C3%A9claration%20de%20produits%E2%80%A6.md) | Arrêté concernant l'exécution de l'ordonnance fédérale relative à la déclaration de produits agricoles issus de modes de production interdits en Suisse |  | 2000-10-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
