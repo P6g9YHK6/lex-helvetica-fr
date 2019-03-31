@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [951.1](951.1%20Loi%20sur%20le%20tourisme%20%28LT%29.md) | Loi sur le tourisme | LT | 2006-01-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
-| [951.11](951.11%20R%C3%A8glement%20sur%20le%20tourisme%20%28RT%29.md) | Règlement sur le tourisme | RT | 2006-01-01 | 2016-01-01 ([FR 2015_039](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4205/pdf_file)) |
+| [951.11](951.11%20R%C3%A8glement%20sur%20le%20tourisme%20%28RT%29.md) | Règlement sur le tourisme | RT | 2006-01-01 | 2019-04-01 ([FR 2019_018](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5427/pdf_file)) |
 | [951.16](951.16%20Ordonnance%20fixant%20les%20taxes%20locales%20de%20s%C3%A9jour%20%28OTLS%29.md) | Ordonnance fixant les taxes locales de séjour | OTLS | 2005-01-01 | 2007-01-01 ([FR 2006_102](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1695/pdf_file)) |
