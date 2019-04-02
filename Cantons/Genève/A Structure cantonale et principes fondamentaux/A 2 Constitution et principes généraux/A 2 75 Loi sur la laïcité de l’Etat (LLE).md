@@ -4,7 +4,7 @@ nr: "A 2 75"
 title: "Loi sur la laïcité de l’Etat"
 short: "LLE"
 link: "https://www.lexfind.ch/fe/de/tol/32060"
-version_date: "2019-03-09"
+version_date: "2019-04-03"
 type: "Loi"
 in_force_since: "2019-03-09"
 source_format: "pdf"
@@ -36,7 +36,7 @@ La présente loi a pour buts :
 
 ### Art. 3 Neutralité religieuse de l’Etat <a id="art-3"></a>
 
-1 L’Etat est laïque. Il observe une neutralité religieuse. Il ne salarie ni ne subventionne aucune activité cultuelle. 2 La neutralité religieuse de l’Etat interdit toute discrimination fondée sur les convictions religieuses, ou l’absence de celles-ci, ainsi que toute forme de prosélytisme. Elle garantit un traitement égal de tous les usagers du service public sans distinction d’appartenance religieuse ou non. 3 Les membres du Conseil d’Etat, d’un exécutif communal, ainsi que les magistrats du pouvoir judiciaire et de la Cour des comptes, observent cette neutralité religieuse dans le cadre de leurs fonctions et, lorsqu’ils sont en contact avec le public, ils s’abstiennent de signaler leur appartenance religieuse par des propos ou des signes extérieurs. 4 Lorsqu’ils siègent en séance plénière, ou lors de représentations officielles, les membres du Grand Conseil et des Conseils municipaux s’abstiennent de signaler leur appartenance religieuse par des signes extérieurs. 5 Les agents de l’Etat, soit ceux du canton, des communes et des personnes morales de droit public, observent cette neutralité religieuse dans le cadre de leurs fonctions et, lorsqu’ils sont en contact avec le public, ils s’abstiennent de signaler leur appartenance religieuse par des propos ou des signes extérieurs. 6 Les cérémonies officielles et les prestations de serment sont organisées selon des modalités respectant la neutralité religieuse .
+1 L’Etat est laïque. Il observe une neutralité religieuse. Il ne salarie ni ne subventionne aucune activité cultuelle. 2 La neutralité religieuse de l’Etat interdit toute discrimination fondée sur les convictions religieuses, ou l’absence de celles-ci, ainsi que toute forme de prosélytisme. Elle garantit un traitement égal de tous les usagers du service public sans distinction d’appartenance religieuse ou non. 3 Les membres du Conseil d’Etat, d’un exécutif communal, ainsi que les magistrats du pouvoir judiciaire et de la Cour des comptes, observent cette neutralité religieuse dans le cadre de leurs fonctions et, lorsqu’ils sont en contact avec le public, ils s’abstiennent de signaler leur appartenance religieuse par des propos ou des signes extérieurs. 4 (a) [Décision de la chambre constitutionnelle de la Cour de justice du 3 avril 2019 sur effet suspensif ACST/16/2019] 5 Les agents de l’Etat, soit ceux du canton, des communes et des personnes morales de droit public, observent cette neutralité religieuse dans le cadre de leurs fonctions et, lorsqu’ils sont en contact avec le public, ils s’abstiennent de signaler leur appartenance religieuse par des propos ou des signes extérieurs. 6 Les cérémonies officielles et les prestations de serment sont organisées selon des modalités respectant la neutralité religieuse .
 
 ## Chapitre II Relations entre autorités et organisations religieuses
 
@@ -109,4 +109,7 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ## L sur la laïcité de l’Etat
 
-Modification : néant
+Modification et commentaire :
+
+| a. Décision de la chambre constitutionnelle de la Cour de justice du 3 avril 2019 sur effet suspensif (ad 3/4) ACST/16/2019 | — | — |
+|---|---|---|
