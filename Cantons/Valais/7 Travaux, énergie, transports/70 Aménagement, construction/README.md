@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [701.1](701.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27am%C3%A9nagement%20du%20territoire%20%28LcAT%29.md) | Loi d'application de la loi fédérale sur l'aménagement du territoire | LcAT | 1999-06-01 | 2019-04-15 ([VS 2019-023](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/586/pdf_file)) |
-| [701.101](701.101%20R%C3%A8glement%20concernant%20les%20mesures%20d%27encouragement%20en%20mati%C3%A8re%20d%27am%C3%A9nagement%20du%20territoire.md) | Règlement concernant les mesures d'encouragement en matière d'aménagement du territoire |  | 1990-06-20 | 2012-01-01 |
 | [701.102](701.102%20D%C3%A9cision%20concernant%20l%27adoption%20du%20concept%20cantonal%20de%20d%C3%A9veloppement%20territorial.md) | Décision concernant l'adoption du concept cantonal de développement territorial |  | 1992-10-02 | 2015-01-01 |
 | [701.2](701.2%20Loi%20concernant%20le%20remembrement%20et%20la%20rectification%20de%20limites.md) | Loi concernant le remembrement et la rectification de limites |  | 1991-06-19 | 2007-07-01 |
 | [701.201](701.201%20R%C3%A8glement%20fixant%20le%20tarif%20des%20prestations%20cantonales%20en%20mati%C3%A8re%20de%20remembrement%20parcellaire%20urbain.md) | Règlement fixant le tarif des prestations cantonales en matière de remembrement parcellaire urbain |  | 2009-01-01 | 2009-01-01 |
