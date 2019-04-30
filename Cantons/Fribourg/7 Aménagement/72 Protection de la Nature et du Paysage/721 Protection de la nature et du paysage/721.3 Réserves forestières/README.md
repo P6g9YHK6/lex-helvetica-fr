@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -22,3 +22,4 @@
 | [721.3.23](721.3.23%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Les%20Marais-de-Courtes-Poses%2C%20sur%20le%20territoire%E2%80%A6.md) | Ordonnance concernant la réserve forestière Les Marais-de-Courtes-Poses, sur le territoire de la commune de Vuissens |  | 2013-02-19 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [721.3.24](721.3.24%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Petite-Sarine%2C%20sur%20le%20territoire%20des%20communes%E2%80%A6.md) | Ordonnance concernant la réserve forestière Petite-Sarine, sur le territoire des communes d'Arconciel, de Rossens et de Treyvaux |  | 2015-09-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [721.3.25](721.3.25%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20de%20l%27Hongrin%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière de l'Hongrin, sur le territoire de la commune de Haut-Intyamon |  | 2016-03-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
+| [721.3.26](721.3.26%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Seisefl%C3%BCe%2C%20sur%20le%20territoire%20des%20communes%20d%27Ueberstorf%E2%80%A6.md) | Ordonnance concernant la réserve forestière Seiseflüe, sur le territoire des communes d'Ueberstorf, Heitenried et St. Antoni |  | 2019-05-01 | 2019-05-01 ([FR 2019_044](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5501/pdf_file)) |
