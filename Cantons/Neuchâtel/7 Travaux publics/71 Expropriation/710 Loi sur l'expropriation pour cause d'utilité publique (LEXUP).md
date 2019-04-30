@@ -4,7 +4,7 @@ nr: "710"
 title: "Loi sur l'expropriation pour cause d'utilité publique"
 short: "LEXUP"
 link: "https://www.lexfind.ch/fe/de/tol/10209"
-version_date: "2013-02-01"
+version_date: "2019-05-01"
 type: "Loi"
 in_force_since: "1997-01-01"
 source_format: "pdf"
@@ -23,8 +23,6 @@ décrète:
 [^preamble-1]: RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
 
 ## Chapitre premier Généralités 
-
-### 1er février 2013
 
 ### Définitions
 
@@ -52,7 +50,7 @@ décrète:
 
 ### b) étendue
 
-#### Art. 4 <a id="art-4"></a>
+#### Art. 4[^art_4-1] <a id="art-4"></a>
 
 <sup>1</sup> Le droit d'exproprier ne peut être exercé que pour la réalisation d'un projet déclaré d'utilité publique.
 
@@ -61,7 +59,10 @@ décrète:
 - a) les travaux nécessaires à la construction, à la transformation, à l'entretien et à l'exploitation d'ouvrages d'intérêt général ou à leur extension future;
 - b) le transport et le dépôt du matériel de construction nécessaire pour l'exécution desdits travaux;
 - c) l'acquisition et l'exploitation de ce matériel si l'on ne peut se le procurer qu'à des conditions particulièrement onéreuses;
-- d) l'exécution des mesures nécessaires au remplacement en nature de droits expropriés ou à la sauvegarde d'intérêts publics.
+- d) l'exécution des mesures nécessaires au remplacement en nature de droits expropriés ou à la sauvegarde d'intérêts publics;
+- e) les mesures prévues par la législation sur l’aménagement du territoire relatives à la mobilisation foncière en vue de garantir la disponibilité des zones à bâtir dans les sites stratégiques.
+
+[^art_4-1]: Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
 
 ### c) objet
 
@@ -136,12 +137,15 @@ La demande d'extension oblige la commission d'estimation à fixer l'indemnité �
 
 ### Principe
 
-#### Art. 12 <a id="art-12"></a>
+#### Art. 12[^art_12-1] <a id="art-12"></a>
 
 La déclaration d'utilité publique résulte:
 
 - a) d'une loi ou d'un décret lorsque l'expropriant est l'Etat;
-- b) d'une décision du Conseil d'Etat prise à l'issue de la procédure prévue aux articles ci-après lorsque l'expropriant est une commune ou une autre personne de droit public ou privé.
+- b) d’une loi, d’un décret ou d'une décision du Conseil d'Etat prise à l'issue de la procédure prévue aux articles ci-après lorsque l’expropriant est une commune;
+- c) d'une décision du Conseil d'Etat prise à l'issue de la procédure prévue aux articles ci-après lorsque l'expropriant est une autre personne de droit public ou privé.
+
+[^art_12-1]: Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
 
 ### Demande
 
@@ -197,11 +201,19 @@ La décision du Conseil d'Etat statuant sur le caractère d'utilité publique du
 
 ### Principe
 
-#### Art. 19 <a id="art-19"></a>
+#### Art. 19[^art_19-1] <a id="art-19"></a>
 
-<sup>1</sup> Tout projet d'expropriation reconnu d'utilité publique doit, à la demande de l'expropriant, être mis à l'enquête pendant vingt jours par la commune où se trouvent les immeubles touchés par l'expropriation.
+<sup>1</sup> Tout projet d'expropriation reconnu d'utilité publique doit, à la demande de l'expropriant, être mis à l'enquête pendant 30 (trente) jours par la commune où se trouvent les immeubles touchés par l'expropriation.
 
 <sup>2</sup> Si les immeubles sont situés dans plusieurs communes, le projet est mis à l'enquête simultanément par chacune d'elles.
+
+<sup>3</sup> Pour toute mise à l'enquête entre le 7 juillet et le 25 juillet, le délai d'opposition échoit le 25 août.
+
+<sup>4</sup> Le délai n'est pas suspendu pendant les vacances judiciaires prévues à l'article 145 du code de procédure civile (CPC), du 19 décembre 2008[^art_19-2]; au surplus, la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979[^art_19-3], et ses dispositions d'exécution sont applicables par analogie.
+
+[^art_19-1]: Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
+[^art_19-2]: RS 272
+[^art_19-3]: RSN 152.130
 
 ### Procédure sommaire
 
@@ -217,8 +229,6 @@ La décision du Conseil d'Etat statuant sur le caractère d'utilité publique du
 - d) des droits de durée limitée doivent être renouvelés.
 
 [^art_20-1]: Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
-
-### Dossier d'enquête
 
 #### Art. 21 <a id="art-21"></a>
 
@@ -354,11 +364,13 @@ A défaut de conciliation ou d'entente directe, le département statue sur les o
 
 ##### Nomination
 
-###### Art. 36 <a id="art-36"></a>
+###### Art. 36[^art_36-1] <a id="art-36"></a>
 
-<sup>1</sup> Au début de chaque période administrative, le Conseil d'Etat nomme une commission cantonale d'estimation de huit membres de divers milieux et régions.
+<sup>1</sup> Au début de chaque période administrative, le Conseil d’Etat nomme une commission cantonale d’estimation de six à huit membres de divers milieux et régions.
 
-<sup>2</sup> Parmi les membres ainsi désignés, le Conseil d'Etat désigne le président et le président suppléant qui doivent être des magistrats de l'ordre judiciaire.
+<sup>2</sup> Parmi les membres ainsi désignés, le Conseil d’Etat désigne le président et le président suppléant qui doivent être des spécialistes du domaine.
+
+[^art_36-1]: Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
 
 ##### Composition
 
@@ -796,9 +808,7 @@ L'action de l'exproprié lésé par la renonciation à l'expropriation se prescr
 
 #### Droit de rétrocession
 
-##### Conditions
-
-###### Art. 86 <a id="art-86"></a>
+##### Art. 86 <a id="art-86"></a>
 
 <sup>1</sup> Quel que soit le mode d'acquisition, l'exproprié ou ses héritiers peuvent demander la rétrocession des immeubles ou autres droits cédés contre remboursement de leur valeur si l'une des conditions suivantes est réalisée:
 
@@ -880,27 +890,35 @@ Celui qui est atteint dans ses intérêts par une expropriation matérielle et q
 
 ### Prescription
 
-#### Art. 96 <a id="art-96"></a>
+#### Art. 96[^art_96-1] <a id="art-96"></a>
 
-Le droit de demander une indemnité se prescrit par 10 ans dès le jour où la restriction est entrée en vigueur.
+Le droit de demander une indemnité se prescrit par 2 ans dès le jour où la restriction est entrée en vigueur.
+
+[^art_96-1]: Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
 
 ### Demande d'indemnité
 
-#### Art. 97 <a id="art-97"></a>
+#### Art. 97[^art_97-1] <a id="art-97"></a>
 
 <sup>1</sup> La demande, déposée en deux exemplaires, doit être motivée et comporter des conclusions chiffrées.
 
-<sup>2</sup> Elle est dirigée contre l'Etat lorsque la restriction découle d'un acte législatif ou d'un plan cantonal et contre la commune lorsqu'elle résulte d'un règlement ou d'un plan communal.
+<sup>2</sup> Elle est dirigée contre le canton lorsque la restriction découle d'un acte législatif ou d'un plan cantonal et contre la commune lorsqu'elle résulte d'un règlement ou d'un plan communal.
+
+<sup>3</sup> Lorsqu’elle est dirigée contre une commune, le canton est immédiatement appelé en cause afin qu’il puisse exercer les droits qui sont conférés aux parties à la procédure.
+
+[^art_97-1]: Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
 
 ### Communication et citation en conciliation
 
-#### Art. 98 <a id="art-98"></a>
+#### Art. 98[^art_98-1] <a id="art-98"></a>
 
-<sup>1</sup> Si la demande ne lui paraît pas d'emblée irrecevable, le président la communique sans retard à la collectivité intéressée.
+<sup>1</sup> Si la demande ne lui paraît pas d'emblée irrecevable, le président la communique sans retard à la collectivité intéressée ainsi qu’au département.
 
 <sup>2</sup> Simultanément, il cite les parties à comparaître à une audience de conciliation tenue en principe sur les lieux.
 
 <sup>3</sup> Si une des parties fait défaut, la conciliation est réputée avoir échoué.
+
+[^art_98-1]: Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
 
 ### Conciliation
 
@@ -952,6 +970,8 @@ Dans sa décision, la commission fixe:
 #### Art. 104 <a id="art-104"></a>
 
 L'indemnité produit intérêt dès le jour où la prétention a été formulée par l'exproprié à la collectivité publique.
+
+### Versement de l'indemnité
 
 #### Art. 105 <a id="art-105"></a>
 
@@ -1084,7 +1104,7 @@ CHAPITRE PREMIER Article
 
 ### Section 2 Paiement des indemnités 
 
-## Chapitre 6 Mesures d'exécution et autres mesures de disposition 
+#### Mesures d'exécution et autres mesures de disposition
 
 ### Section 1 Acquisition du droit exproprié 
 
