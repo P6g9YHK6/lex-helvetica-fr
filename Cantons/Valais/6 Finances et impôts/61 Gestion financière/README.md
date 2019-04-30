@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [612.3](612.3%20Loi%20sur%20le%20Fonds%20de%20financement%20de%20l%27investissement%20et%20de%20la%20gestion%20des%20immeubles%E2%80%A6%20%28Fonds%20FIGI%29.md) | Loi sur le Fonds de financement de l'investissement et de la gestion des immeubles de l'Etat | Fonds FIGI | 2018-11-01 | 2018-11-01 ([VS 2018-060](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/506/pdf_file)) |
 | [612.5](612.5%20Loi%20concernant%20le%20financement%20des%20grands%20projets%20d%27infrastructures%20du%2021%20e%20si%C3%A8cle.md) | Loi concernant le financement des grands projets d'infrastructures du 21 e siècle |  | 2011-12-31 | 2012-02-01 |
 | [612.500](612.500%20D%C3%A9cret%20cr%C3%A9ant%20un%20fonds%20pour%20le%20financement%20du%20projet%20de%20la%203e%20correction%20du%20Rh%C3%B4ne.md) | Décret créant un fonds pour le financement du projet de la 3e correction du Rhône |  | 2014-10-03 | 2014-10-03 |
+| [612.7](612.7%20Loi%20sur%20le%20financement%20de%20la%203%20e%20correction%20du%20Rh%C3%B4ne%20%28LFinR3%29.md) | Loi sur le financement de la 3 e correction du Rhône | LFinR3 | 2019-05-01 | 2019-05-01 ([VS 2019-037](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/612/pdf_file)) |
 | [613.1](613.1%20Loi%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20intercommunale%20%28LPFI%29.md) | Loi sur la péréquation financière intercommunale | LPFI | 2012-01-01 | 2012-01-01 |
 | [613.100](613.100%20Ordonnance%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20intercommunale%20%28OPFI%29.md) | Ordonnance sur la péréquation financière intercommunale | OPFI | 2005-07-01 | 2012-01-01 |
 | [614.100](614.100%20R%C3%A8glement%20concernant%20l%27Inspection%20cantonale%20des%20finances%20%28RICF%29.md) | Règlement concernant l'Inspection cantonale des finances | RICF | 1995-09-29 | 1995-09-29 |
