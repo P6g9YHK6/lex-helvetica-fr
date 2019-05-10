@@ -4,7 +4,7 @@ nr: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 short: "LOIDP"
 link: "https://www.lexfind.ch/fe/de/tol/32050"
-version_date: "2019-01-26"
+version_date: "2019-05-11"
 type: "Loi"
 in_force_since: "2018-05-01"
 source_format: "pdf"
@@ -63,7 +63,8 @@ La présente loi a pour buts :
 - s) Fondation Eclosion;
 - t) Fondation d’aide aux entreprises;
 - u) Fondation pour les terrains industriels de Genève;
-- v) Fondation pour les zones agricoles spéciales. 2 Seuls sont applicables à des institutions non visées par l’alinéa 1 les articles de la présente loi auxquels il est expressément renvoyé dans les lois régissant ces dernières institutions.
+- v) Fondation pour les zones agricoles spéciales;
+- w) Fondation PAV (Praille-Acacias-Vernets).(4) 2 Seuls sont applicables à des institutions non visées par l’alinéa 1 les articles de la présente loi auxquels il est expressément renvoyé dans les lois régissant ces dernières institutions.
 
 ### Art. 4 Définitions <a id="art-4"></a>
 
@@ -84,9 +85,7 @@ Les institutions de droit public disposent de la personnalité juridique.
 
 La création et la dissolution d’une institution sont de la compétence du Grand Conseil.
 
-## Titre II Dispositions générales
-
-## Chapitre I Objectifs, surveillance, représentation, responsabilité et secret de fonction
+## Titre II Dispositions générales Chapitre I Objectifs, surveillance, représentation, responsabilité et secret de fonction
 
 ### Art. 7 Objectifs stratégiques <a id="art-7"></a>
 
@@ -150,7 +149,7 @@ Durée 1 La durée du mandat des membres des conseils est de 5 ans. 2 Le mandat 
 De par la loi 1 La qualité de membre d’un conseil est incompatible avec celles :
 
 - a) de membre du Conseil d’Etat, de chancelier d’Etat ou de vice-chancelier d’Etat;
-- b) de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public principaux définis à l’article 3, alinéa 1 de la présente loi; (2)
+- b) de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public principaux définis à l’article 3, alinéa 1, de la présente loi ainsi qu’à la fondation de droit public définie à l’article 3, alinéa 1, lettre w, de la présente loi;(4)
 - c) de magistrat du pouvoir judiciaire, sauf pour les juges prud’hommes et les juges assesseurs; (2)
 - d) de magistrat et de membre du personnel subordonné à la Cour des comptes et au service d’audit interne de l’Etat. (2) 2 Si le cas d’incompatibilité survient en cours de mandat, la personne concernée perd de plein droit la qualité de membre du conseil avec effet au jour de la survenance du cas d’incompatibilité. Autorisation préalable 3 Tout membre du personnel de l’administration cantonale peut être membre d’un conseil, après autorisation préalable du Conseil d’Etat ou sur désignation de celui-ci. 4 Le Conseil d’Etat peut refuser cette autorisation, notamment :
 - a) en cas de conflit potentiel d’intérêts;
@@ -254,9 +253,7 @@ Les institutions sont soumises aux dispositions de :
 
 1 Le contrat de prestations détermine les modalités de restitution de l'indemnité non utilisée et l'affectation du bénéfice des institutions soumises à la loi sur les indemnités et les aides financières, du 15 décembre 2005. 2 Pour les autres institutions, sur proposition du conseil, le Conseil d'Etat détermine l'affectation du bénéfice réalisé. Sa décision tient notamment compte des besoins de financement des investissements projetés par l'institution. En règle générale, l’affectation du bénéfice est décidée pour une période future de 4 ans au plus; elle peut aussi être décidée à l’occasion de l'approbation des comptes de l'institution. 3 Les fondations immobilières doivent réinvestir l’intégralité de leur bénéfice. 4 Le bénéfice de l’Hospice général est affecté conformément à l’article 215 de la constitution de la République et canton de Genève, du 14 octobre 2012.
 
-## Titre III Organisation – Dispositions applicables aux établissements de droit public principaux
-
-## Chapitre I Dispositions générales
+## Titre III Organisation – Dispositions applicables aux établissements de droit public principaux Chapitre I Dispositions générales
 
 ### Art. 36 Applicabilité <a id="art-36"></a>
 
@@ -316,9 +313,7 @@ Le conseil de chaque institution désigne chaque année, sous réserve de ratifi
 
 1 L’étendue du contrôle et du rapport de révision est équivalente à celle du contrôle ordinaire pour les sociétés anonymes, au sens des articles 728a et 728b du code des obligations, applicables par analogie à titre de droit cantonal supplétif. 2 Le Conseil d’Etat, respectivement le conseil, peuvent demander que le contrôle porte, de manière supplémentaire, sur certains points précis.
 
-## Titre IV Organisation – Dispositions applicables aux autres institutions
-
-## Chapitre I Dispositions générales
+## Titre IV Organisation – Dispositions applicables aux autres institutions Chapitre I Dispositions générales
 
 ### Art. 45 Applicabilité <a id="art-45"></a>
 
@@ -388,3 +383,4 @@ Modifications :
 |---|---|---|
 | 2. n. : (d. : 17/1b-c >> 17/1c-d) 17/1b | 24.05.2018 | 28.07.2018 |
 | 3. n.t. : 32/1 | 23.11.2018 | 26.01.2019 |
+| 4. n. : 3/1w; n.t. : 17/1b | 28.02.2019 | 11.05.2019 |
