@@ -4,7 +4,7 @@ nr: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 short: "LOIDP"
 link: "https://www.lexfind.ch/fe/de/tol/32050"
-version_date: "2019-01-26"
+version_date: "2019-05-11"
 type: "Loi"
 in_force_since: "2018-05-01"
 source_format: "pdf"
@@ -63,7 +63,8 @@ La présente loi a pour buts :
 - s) Fondation Eclosion;
 - t) Fondation d’aide aux entreprises;
 - u) Fondation pour les terrains industriels de Genève;
-- v) Fondation pour les zones agricoles spéciales.
+- v) Fondation pour les zones agricoles spéciales;
+- w) Fondation PAV (Praille-Acacias-Vernets).(4)
 
 2 Seuls sont applicables à des institutions non visées par l’alinéa 1 les articles de la présente loi auxquels il est expressément renvoyé dans les lois régissant ces dernières institutions.
 
@@ -158,7 +159,7 @@ Durée 1 La durée du mandat des membres des conseils est de 5 ans. 2 Le mandat 
 De par la loi 1 La qualité de membre d’un conseil est incompatible avec celles :
 
 - a) de membre du Conseil d’Etat, de chancelier d’Etat ou de vice-chancelier d’Etat;
-- b) de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public principaux définis à l’article 3, alinéa 1 de la présente loi; (2)
+- b) de député au Grand Conseil. Cette restriction s’applique uniquement aux établissements de droit public principaux définis à l’article 3, alinéa 1, de la présente loi ainsi qu’à la fondation de droit public définie à l’article 3, alinéa 1, lettre w, de la présente loi;(4)
 - c) de magistrat du pouvoir judiciaire, sauf pour les juges prud’hommes et les juges assesseurs; (2)
 - d) de magistrat et de membre du personnel subordonné à la Cour des comptes et au service d’audit interne de l’Etat. (2)
 
@@ -408,3 +409,4 @@ Modifications :
 |---|---|---|
 | 2. n. : (d. : 17/1b-c >> 17/1c-d) 17/1b | 24.05.2018 | 28.07.2018 |
 | 3. n.t. : 32/1 | 23.11.2018 | 26.01.2019 |
+| 4. n. : 3/1w; n.t. : 17/1b | 28.02.2019 | 11.05.2019 |
