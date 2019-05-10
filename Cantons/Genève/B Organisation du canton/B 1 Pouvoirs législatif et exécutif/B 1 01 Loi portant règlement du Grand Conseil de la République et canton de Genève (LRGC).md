@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2019-03-23"
+version_date: "2019-05-11"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -690,7 +690,7 @@ Le président rappelle à l’ordre le député, le conseiller d’Etat ou le fo
 
 ##### Art. 94 Huis clos <a id="art-94"></a>
 
-1 Sur proposition d’un député, le Grand Conseil peut décider, à la majorité des deux tiers des députés présents, de siéger à huis clos pour délibérer sur un objet déterminé en raison d’un intérêt prépondérant.(46) 2 Le huis clos oblige au secret toutes les personnes présentes dans la salle. 3 Tout député peut, au cours de la délibération, proposer que la discussion redevienne publique. Cette décision est prise à la majorité simple des députés présents. 4 La proposition de relever les personnes ayant assisté au débat de l’obligation de garder le secret ne peut intervenir qu’après la levée du huis-clos. (47)
+1 Sur proposition d’un député, le Grand Conseil peut décider, à la majorité des deux tiers des députés présents, de siéger à huis clos pour délibérer sur un objet déterminé en raison d’un intérêt prépondérant.(46) 2 Le huis clos oblige au secret toutes les personnes présentes dans la salle. 3 Tout député peut, au cours de la délibération, proposer que la discussion redevienne publique. Cette décision est prise à la majorité simple des députés présents. 4 La proposition de relever les personnes ayant assisté au débat de l’obligation de garder le secret ne peut intervenir qu’après la levée du huis clos. (47)
 
 ### Chapitre II Ordre du jour
 
@@ -1254,7 +1254,7 @@ La première séance de la commission est ouverte par un membre du bureau du Gra
 
 #### Art. 186 Bureau de la commission et police de la séance <a id="art-186"></a>
 
-1 La commission nomme un président et, s’il y a lieu un vice-président qui forment le bureau. Le bureau du Grand Conseil veille à une représentation équitable des groupes dans les bureaux des commissions.(28) 2 Les commissions permanentes renouvellent leur Bureau après le renouvellement du Bureau du Grand Conseil, à l’exception : (133) a) de la commission de grâce qui renouvelle son bureau conformément aux règles qui lui sont propres; (83)
+1 La commission nomme un président et, s’il y a lieu un vice-président qui forment le bureau. Le bureau du Grand Conseil veille à une représentation équitable des groupes dans les bureaux des commissions.(28) 2 Les commissions permanentes renouvellent leur bureau après le renouvellement du bureau du Grand Conseil, à l’exception : (133) a) de la commission de grâce qui renouvelle son bureau conformément aux règles qui lui sont propres; (83)
 
 - b) de la commission des finances qui renouvelle son bureau au début du processus d’examen de la loi budgétaire;
 - c) les commissions ad hoc peuvent nommer leur bureau pour la durée correspondant au traitement de l’objet pour lequel elles ont été constituées. (47)
@@ -1649,29 +1649,42 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 ##### Chapitre III(37) Commissions d’enquête parlementaire
 
-###### Art. 230E(37) Principe <a id="art-230e"></a>
+###### Art. 230E(134) Principe <a id="art-230e"></a>
 
-1 Si des faits d’une gravité particulière survenus au sein des autorités cantonales, d’un établissement ou d’une corporation de droit public cantonal ou de leurs administrations le justifient, le Grand Conseil peut nommer une commission d’enquête parlementaire, composée de 15 membres, dotée de larges pouvoirs d’investigation, aux fins de clarifier la situation et de formuler des propositions. 2 Dans le même temps qu’il désigne les membres de la commission d’enquête parlementaire, le Grand Conseil désigne un membre suppléant par groupe. 3 La commission d’enquête parlementaire est instituée par une motion, qui en précise la mission.
+1 Si des faits d’une gravité particulière survenus au sein des autorités cantonales, d’un établissement ou d’une corporation de droit public cantonal ou de leurs administrations le justifient, le Grand Conseil peut nommer une commission d’enquête parlementaire, composée d’un député par groupe représenté au Grand Conseil, dotée de larges pouvoirs d’investigation, aux fins de clarifier la situation et de formuler des propositions. 2 Dans le même temps qu’il désigne les membres de la commission d’enquête parlementaire, le Grand Conseil désigne un membre suppléant par membre titulaire, issu du même groupe. 3 La commission d’enquête parlementaire est instituée par une motion, qui précise sa mission et le périmètre de l’enquête.
 
-###### Art. 230F(37) Fonctionnement <a id="art-230f"></a>
+###### Art. 230F(134) Cahier des charges <a id="art-230f"></a>
 
-1 Une commission d’enquête parlementaire peut solliciter du Conseil d’Etat la mise à disposition du personnel nécessaire ou faire procéder à son engagement par le bureau du Grand Conseil. 2 Les autorités cantonales et communales ainsi que les établissements et corporations de droit public cantonal sont tenus de lui prêter l’assistance juridique et administrative dont elle a besoin. 3 Le personnel et les assistants d’une commission d’enquête parlementaire sont soumis au secret de fonction sur tous les faits portés à la connaissance de la commission, de même que les membres des autorités concernées et leurs agents ainsi que les personnes dont l’aide ou l’audition sont sollicitées par la commission. Ils le restent après la dissolution de la commission. 4 Tant que la commission d’enquête parlementaire n’a pas rendu son rapport final au Grand Conseil, seul son président est en droit de donner des informations sur l’accomplissement de sa mission; il ne peut s’exprimer que dans les limites tracées par la commission.
+1 Dans les 60 jours après son instauration, la commission d’enquête parlementaire présente son cahier des charges sous forme de rapport divers à l’attention du Grand Conseil. En cas de renvoi, la commission d’enquête parlementaire présente un nouveau rapport divers dans les 30 jours. 2 Le cahier des charges précise :
 
-###### Art. 230G(37) Etablissement des faits <a id="art-230g"></a>
+- a) la composition initiale du bureau : président, vice-président et rapporteur;
+- b) les faits et processus à examiner;
+- c) la liste des questions auxquelles répondre.
+
+###### Art. 230G(134) Fonctionnement <a id="art-230g"></a>
+
+1 Une commission d’enquête parlementaire peut s’entourer du personnel nécessaire, notamment d’un secrétaire scientifique et d’un corédacteur en appui du rapporteur; ces personnes sont mises à disposition par le secrétariat général du Grand Conseil ou engagées par le bureau du Grand Conseil.(134) 2 Une commission d’enquête parlementaire peut désigner un ou des experts pour la durée des travaux ou faire appel à un ou plusieurs experts au cas par cas, selon les questions qui se posent au fil des travaux; ces personnes sont engagées par le bureau du Grand Conseil.(134) 3 Les autorités cantonales et communales ainsi que les établissements et corporations de droit public cantonal sont tenus de lui prêter l’assistance juridique et administrative dont elle a besoin.(134) 4 Le personnel et les assistants d’une commission d’enquête parlementaire sont soumis au secret de fonction sur tous les faits portés à la connaissance de la commission, de même que les membres des autorités concernées et leurs agents ainsi que les personnes dont l’aide ou l’audition sont sollicitées par la commission. Ils le restent après la dissolution de la commission.(134) 5 Tant que la commission d’enquête parlementaire n’a pas rendu son rapport final au Grand Conseil, seul son président est en droit de donner des informations sur l’accomplissement de sa mission; il ne peut s’exprimer que dans les limites tracées par la commission.(134)
+
+###### Art. 230H(134) Etablissement des faits <a id="art-230h"></a>
 
 1 Sauf qu’elle ne constitue pas elle-même une autorité administrative habilitée à rendre des décisions finales sur les faits faisant l’objet de sa mission, une commission d’enquête parlementaire établit les faits et procède en appliquant par analogie la loi sur la procédure administrative, du 12 septembre 1985. 2 Elle commence ses travaux par l’audition du Conseil d’Etat. 3 Sur requête, les autorités et leurs agents sont tenus de transmettre à la commission d’enquête parlementaire les pièces en leur possession et de lui fournir tous renseignements en rapport avec sa mission, sans pouvoir lui opposer le secret de fonction. Le droit fédéral reste réservé. 4 Les tiers sont soumis aux mêmes obligations et peuvent en particulier être entendus à titre de renseignements ou comme témoins, dans la mesure où ils ne sont pas en droit de refuser de témoigner. 5 La qualité en laquelle toute personne appelée à donner suite à la requête d’une commission d’enquête parlementaire doit lui être précisée, avec l’indication de ses droits et obligations. 6 Le Conseil d’Etat est habilité à présenter en tout temps à la commission d’enquête parlementaire ses arguments et objections à propos des actes d’instruction qu’elle-même ou l’une de ses sous-commissions entend accomplir. La commission d’enquête parlementaire prend alors position à ce sujet.
 
-###### Art. 230H(37) Liens avec d’autres commissions et procédures <a id="art-230h"></a>
+###### Art. 230I(134) Liens avec d’autres commissions et procédures <a id="art-230i"></a>
 
 1 Lorsqu’une commission d’enquête parlementaire est désignée, les autres commissions parlementaires, permanentes ou non, qui s’occuperaient déjà des faits qu’elle est chargée d’établir suspendent leurs travaux à leur propos et communiquent leur dossier à la commission d’enquête parlementaire. Elles ne reprennent leurs travaux au terme de la procédure d’enquête parlementaire que dans la mesure où le Grand Conseil estime qu’ils conservent encore un objet. 2 L’institution d’une commission d’enquête parlementaire n’empêche l’engagement ou la poursuite ni de procédures civiles, ni d’enquêtes ou de procédures pénales, ni, sauf décision contraire de la commission d’enquête parlementaire elle-même, de procédures disciplinaires ou administratives.
 
-###### Art. 230I(37) Rapport de la commission d’enquête parlementaire <a id="art-230i"></a>
+###### Art. 230J(134) Rapport de la commission d’enquête parlementaire <a id="art-230j"></a>
 
-1 Au terme de ses travaux, la commission d’enquête parlementaire établit un projet de rapport, qu’elle doit soumettre avant toute diffusion au Conseil d’Etat ainsi que, dans la mesure où elles seraient mises en cause, aux autres autorités et aux personnes concernées, en leur fixant un délai raisonnable pour se déterminer oralement ou par écrit. 2 Après avoir pris connaissance de la détermination du Conseil d’Etat et, le cas échéant, des autres autorités et personnes concernées, la commission d’enquête parlementaire amende s’il y a lieu son projet de rapport, et adopte un rapport final à l’intention du Grand Conseil. 3 La commission d’enquête parlementaire y rend compte des actes accomplis pour réaliser sa mission, de la position du Conseil d’Etat ainsi que, le cas échéant, des autres autorités et personnes concernées, ainsi que des faits qu’elle a établis, et elle y formule les propositions qu’elle estime devoir faire au regard de la situation.
+1 Au terme de ses travaux, la commission d’enquête parlementaire établit un projet de rapport, qu’elle doit soumettre avant toute diffusion au Conseil d’Etat ainsi que, dans la mesure où elles seraient mises en cause, aux autres autorités et aux personnes concernées, en leur fixant un délai raisonnable pour se déterminer oralement ou par écrit. 2 Après avoir pris connaissance de la détermination du Conseil d’Etat et, le cas échéant, des autres autorités et personnes concernées, la commission d’enquête parlementaire amende s’il y a lieu son projet de rapport, et adopte un rapport final à l’intention du Grand Conseil. 3 La commission d’enquête parlementaire y rend compte de ses travaux conformément au cahier des charges, de la position du Conseil d’Etat, ainsi que, le cas échéant, des autres autorités et personnes concernées.(134) 4 En outre, le rapport de la commission d’enquête parlementaire fixe des objectifs qui consistent à :
 
-###### Art. 230J(37) Détermination du Grand Conseil <a id="art-230j"></a>
+- a) émettre des recommandations visant à résoudre les problèmes rencontrés et éviter que ceux-ci ne se reproduisent;
+- b) signaler d’autres pistes de réflexion, d’analyse et tout autre fait digne d’intérêt. (134)
 
-1 Le Grand Conseil délibère sur le rapport de la commission d’enquête parlementaire et prend position sur les propositions formulées. 2 Il peut charger la commission d’enquête parlementaire de compléter son instruction et son rapport. 3 A défaut de décision contraire, la commission d’enquête parlementaire est réputée dissoute dès le vote du Grand Conseil sur son rapport.
+5 Le rapport final est déposé au plus tard 18 mois après l’adoption du cahier des charges par le Grand Conseil. Si la période de l’enquête se situe à cheval sur deux législatures, la commission d’enquête poursuit ses travaux après les élections avec une nouvelle composition qui doit intégrer, si possible, les anciens membres réélus. Dans ces conditions, un délai additionnel de 30 jours est ajouté.(134)
+
+###### Art. 230K(134) Détermination du Grand Conseil <a id="art-230k"></a>
+
+1 Le Grand Conseil délibère sur le rapport de la commission d’enquête parlementaire et prend position sur les propositions formulées. 2 Il peut charger la commission d’enquête parlementaire de compléter son instruction et son rapport. 3 Il doit s’assurer de la mise en œuvre des recommandations formulées par la commission d’enquête parlementaire. (134) 4 A défaut de décision contraire, la commission d’enquête parlementaire est réputée dissoute dès le vote du Grand Conseil sur son rapport. (134)
 
 ## Titre V Dispositions finales et transitoires
 
@@ -1962,3 +1975,5 @@ Modifications :
 132\. n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019
 
 133\. n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5
+
+134\. n. : (d. : 230F-230J >> 230G-230K) 230F, ( d. : 230G/2-4>> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 28.02.2019 11.05.2019 n.t. : 230E, 230G/1, 230J/3
