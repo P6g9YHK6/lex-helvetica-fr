@@ -4,7 +4,7 @@ nr: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 short: "LNat"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2018-04-04"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
@@ -203,8 +203,8 @@ Confédéré 1 La réintégration dans la nationalité genevoise d’un Conféd�
 
 1 La demande de libération des liens de la nationalité genevoise est adressée au Conseil d’Etat; ce dernier en donne connaissance à la commune d’origine du candidat. 2 Si le Conseil d’Etat estime, après avoir fait procéder à une enquête, que la demande peut être acceptée, il établit un acte de libération des liens de la nationalité genevoise mentionnant toutes les personnes comprises dans sa décision. 3 Le Conseil d’Etat notifie sa décision :
 
-- a) à l’intéressé, si la demande a été présentée en vertu de l’article 33, lettre a, de la présente loi;
-- b) au département fédéral de justice et police si la demande a été présentée en vertu de l’article 33, lettre b, de la présente loi. Emolument
+- a) à l’intéressé, si la demande a été présentée en vertu de l’article 33, alinéa 1 (14), lettre a, de la présente loi;
+- b) au Département fédéral de justice et police si la demande a été présentée en vertu de l’article 33, alinéa 1 (14), lettre b, de la présente loi. Emolument
 
 4 Le Conseil d’Etat perçoit un émolument de chancellerie pour la libération.
 
@@ -268,7 +268,7 @@ Le conseil administratif ou le maire examine si le candidat remplit les conditio
 
 #### Art. 45 Communication <a id="art-45"></a>
 
-La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au service de l’état civil (10).
+La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil et légalisations (14).
 
 #### Art. 46 Refus <a id="art-46"></a>
 
@@ -298,7 +298,7 @@ Le citoyen genevois peut, s’il conserve au moins un droit de cité communal, d
 
 #### Art. 52 Communication et effets <a id="art-52"></a>
 
-La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au service de l’état civil (10) et prend effet à cette date.
+La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil et légalisations (14) et prend effet à cette date.
 
 ## Titre V Définitions(8)
 
@@ -374,3 +374,6 @@ a. : 17, 20, 21, 46/2, chap. I du titre V, 53A
 | 13. n. : 18/2; | 24.11.2017 | 04.04.2018 |
 
 n.t. : 1/1b, 2, 4/1, 11/2, 11/3, 12/b, 35, 36/3, 37; a. : 3
+
+| 14. n.t. : rectification selon 7C/1, B 2 05 (34/3a, 34/3b, 45, 52) | 14.05.2019 | 14.05.2019 |
+|---|---|---|

@@ -4,7 +4,7 @@ nr: "F 3 20"
 title: "Loi sur les procédés de réclame"
 short: "LPR"
 link: "https://www.lexfind.ch/fe/de/tol/31230"
-version_date: "2018-09-04"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2000-10-20"
 source_format: "pdf"
@@ -54,7 +54,7 @@ L’apposition, l’installation, l’utilisation ou la modification d’un proc
 
 ### Art. 6 Sécurité routière et signalisation <a id="art-6"></a>
 
-1 Tout procédé de réclame doit être placé de manière à ne pas masquer ou limiter la perception de plaques indicatrices de rue, numéros de bâtiment, signaux routiers, plaques de signalisation, et à ne pas gêner la pose éventuelle de toute nouvelle signalisation. 2 Sont réservées les dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, et ses ordonnances d’application. 3 La commune peut solliciter un préavis du département de la sécurité (14) pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la signalisation. 4 Dans tous les cas, la commune notifie sa décision au département de la sécurité (14), qui a qualité pour recourir.
+1 Tout procédé de réclame doit être placé de manière à ne pas masquer ou limiter la perception de plaques indicatrices de rue, numéros de bâtiment, signaux routiers, plaques de signalisation, et à ne pas gêner la pose éventuelle de toute nouvelle signalisation. 2 Sont réservées les dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, et ses ordonnances d’application. 3 La commune peut solliciter un préavis du département de la sécurité, de l’emploi et de la santé (15) pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la signalisation. 4 Dans tous les cas, la commune notifie sa décision au département de la sécurité, de l’emploi et de la santé (15), qui a qualité pour recourir.
 
 ### Art. 7 Protection du patrimoine et des sites <a id="art-7"></a>
 
@@ -274,3 +274,4 @@ n.t. : 23/2, 32, 34/1, 35, 36
 | 12. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2) | 15.05.2014 | 15.05.2014 |
 | 13. n.t. : 7/1 phr. 1 | 22.09.2017 | 18.11.2017 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4, 7/2) | 04.09.2018 | 04.09.2018 |
+| 15. n.t. : rectification selon 7C/1, B 2 05 (6/3, 6/4) | 14.05.2019 | 14.05.2019 |
