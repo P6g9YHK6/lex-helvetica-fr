@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2019-03-23"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -422,7 +422,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 
 #### Art. 49 Compétences de police <a id="art-49"></a>
 
-Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité(54).
+Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité, de l’emploi et de la santé(57).
 
 #### Art. 50 Représentation <a id="art-50"></a>
 
@@ -602,7 +602,7 @@ La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, es
 
 ##### Art. 81 Contrat de droit administratif <a id="art-81"></a>
 
-1 Pour déléguer à l’une d’elles l’exécution de tâches administratives ou collaborer entre elles à cet effet, les communes peuvent conclure entre elles des contrats de droit administratif. 2 En aucun cas, ces contrats ne peuvent instituer des structures dotées de la personnalité juridique. 3 Ces contrats sont portés à la connaissance des conseils municipaux pour information. Ils ne peuvent d’aucune manière porter atteinte aux compétences de ces conseils. 4 Un exemplaire de ces contrats est remis au département chargé de la surveillance des communes (ci-après : département) pour information. (49) 5 Les contrats de droit administratif sont soumis par analogie aux dispositions du code des obligations, dans la mesure compatible avec la législation afférente aux tâches administratives concernées.
+1 Pour déléguer à l’une d’elles l’exécution de tâches administratives ou collaborer entre elles à cet effet, les communes peuvent conclure entre elles des contrats de droit administratif. 2 En aucun cas, ces contrats ne peuvent instituer des structures dotées de la personnalité juridique. 3 Ces contrats sont portés à la connaissance des conseils municipaux pour information. Ils ne peuvent d’aucune manière porter atteinte aux compétences de ces conseils. 4 Un exemplaire de ces contrats est remis au département chargé des affaires communales (57) (ci-après : département) pour information.(49) 5 Les contrats de droit administratif sont soumis par analogie aux dispositions du code des obligations, dans la mesure compatible avec la législation afférente aux tâches administratives concernées.
 
 ## Titre V Surveillance de l’Etat
 
@@ -1051,3 +1051,5 @@ n.t. : titre IV
 55\. n.t. : 30A/3a 12.10.2018 08.12.2018
 
 56\. n.t. : 52/2, 57/2 25.01.2019 23.03.2019
+
+57\. n.t. : rectification selon 7C/1, B 2 05 (49, 81/4) 14.05.2019 14.05.2019

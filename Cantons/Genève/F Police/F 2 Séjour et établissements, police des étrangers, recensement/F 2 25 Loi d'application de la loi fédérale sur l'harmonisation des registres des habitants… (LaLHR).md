@@ -4,7 +4,7 @@ nr: "F 2 25"
 title: "Loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 short: "LaLHR"
 link: "https://www.lexfind.ch/fe/de/tol/31827"
-version_date: "2018-09-04"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2009-11-03"
 source_format: "pdf"
@@ -87,7 +87,7 @@ Les départements et serviceschargés des registres au sens de l'article 2 sont 
 - b) celui qui, selon l’article 6, n’annonce pas à l’office(3) les personnes présentes depuis au moins 3 mois dans son établissement;
 - c) celui qui, selon l’article 7, refuse de fournir à l’office (3) les renseignements nécessaires à l’établissement et à la tenue du registre des habitants ou qui lui fournit des renseignements inexacts ou erronés.
 
-2 Le département de la sécurité(5) prononce l'amende. Il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (1)
+2 Le département de la sécurité, de l’emploi et de la santé (6) prononce l'amende. Il peut déléguer cette compétence à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (1)
 
 ### Art. 12 Dispositions d'application <a id="art-12"></a>
 
@@ -115,3 +115,4 @@ Modifications :
 | 3. n.t. : rectification selon 7C/1, B 2 05 (2/a, 3/1, 4/2, 4/3, 5/2, 6, 7/1, 7/2, 7/3, 7/4, 8, 9, 11/1b, 11/1c, 11/2) | 03.09.2012 | 03.09.2012 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (2/a, 2/b, 11/2) | 15.05.2014 | 15.05.2014 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (2/b, 11/2) | 04.09.2018 | 04.09.2018 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (11/2) | 14.05.2019 | 14.05.2019 |
