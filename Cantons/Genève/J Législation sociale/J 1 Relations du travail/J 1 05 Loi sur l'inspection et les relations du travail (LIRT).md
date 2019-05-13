@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2018-09-04"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -24,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l'arrêté fédéral
 
 ### Art. 1 But et champ d'application <a id="art-1"></a>
 
-1 La présente loi définit le rôle et les compétences respectives du département de l'emploi et de la santé (18) (ci-après : département) et de l’inspection paritaire des entreprises (ciaprès : l’inspection paritaire) dans les domaines suivants :
+1 La présente loi définit le rôle et les compétences respectives du département de la sécurité, de l'emploi et de la santé (19) (ci-après : département) et de l’inspection paritaire des entreprises (ci-après : l’inspection paritaire) dans les domaines suivants :
 
 - a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 - b) les relations du travail et le maintien de la paix sociale;
@@ -479,3 +479,5 @@ Modifications :
 17\. n.t. : rectification selon 7C/1, B 2 05 (19/1c, 21/1b) 15.05.2017 15.05.2017
 
 18\. n.t. : rectification selon 7C/1, B 2 05 (1/1) 04.09.2018 04.09.2018
+
+19\. n.t. : rectification selon 7C/1, B 2 05 (1/1) 14.05.2019 14.05.2019

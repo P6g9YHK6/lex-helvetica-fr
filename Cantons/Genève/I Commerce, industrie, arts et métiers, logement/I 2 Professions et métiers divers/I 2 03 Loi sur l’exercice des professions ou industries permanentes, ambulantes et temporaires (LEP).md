@@ -4,7 +4,7 @@ nr: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 short: "LEP"
 link: "https://www.lexfind.ch/fe/de/tol/31330"
-version_date: "2018-09-04"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -42,7 +42,7 @@ Les formalités qui précèdent doivent être accomplies avant l’ouverture du 
 
 ### Art. 4(11) <a id="art-4"></a>
 
-L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de l'emploi et de la santé (17) (ci-après : département).
+L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de la sécurité, de l'emploi et de la santé (18) (ciaprès : département).
 
 ## Section 1 Professions ambulantes
 
@@ -145,83 +145,83 @@ Il est, d’autre part, interdit aux grands magasins et aux grandes entreprises 
 
 Première catégorie : tissus de soie, de laine, de coton, de chanvre ou de lin, dentelles, rubans, gants, articles de mode, vêtements neufs, fourrures, couvertures, meubles et articles pour meubles, tapis, maroquinerie, articles de voyage et de sport, instruments d’optique et de précision, instruments et fournitures pour la photographie, articles orthopédiques, porcelaines, cristaux, glaces, autos, motos, vélos, machines à coudre, machines agricoles et industrielles, pierres fines, bijouterie, orfèvrerie, argenterie, horlogerie (sous réserve des lois et règlements sur la vente et l’échange des matières d’or et d’argent), location de costumes et travestis, corsets, parfumerie, armes, instruments de musique, gravures d’art, estampes, objets d’art, librairie de luxe :
 
-Ire classe : par mois 400 F
+Ire classe : par mois 400 fr.
 
-pour 3 mois 1 000 F
+pour 3 mois 1 000 fr.
 
-IIe classe : par mois 100 F pour 3 mois 250 F
+IIe classe : par mois 100 fr. pour 3 mois 250 fr.
 
-pour 1 semestre 400 F
+pour 1 semestre 400 fr.
 
-pour 1 année 700 F
+pour 1 année 700 fr.
 
-IIIe classe : par mois 60 F
+IIIe classe : par mois 60 fr.
 
-pour 3 mois 150 F
+pour 3 mois 150 fr.
 
-pour 1 semestre 275 F
+pour 1 semestre 275 fr.
 
-pour 1 année 475 F
+pour 1 année 475 fr.
 
-IVe classe : par année 900 F
+IVe classe : par année 900 fr.
 
 ### Art. 19(4) <a id="art-19"></a>
 
 Deuxième catégorie : quincaillerie, ustensiles neufs, miroiterie, poterie, coutellerie, fournitures et outils d’horlogerie, outils divers, objets en fil de fer, mercerie ordinaire, lingerie, chapellerie, chaussures, parapluies, cannes et ombrelles, librairie, cartes postales, photographies, papeterie et fournitures de bureaux, lithographies communes, articles pour fumeurs, tabacs, cigares, cigarettes, brosserie, vannerie, ouvrages en paille commune, petits objets en bois sculpté, horloges en bois, bimbeloteries, jouets, bois de chauffage et de construction, charbon de bois, houille, anthracite et autres combustibles. Vieux vêtements, masques, dominos, travestis. Epicerie, droguerie, charcuterie, gibiers, volailles, cabris, lapins, fromages, beurre et oeufs, miel, glaces et rafraîchissements (à l’exclusion des vins, spiritueux et alcools) :
 
-Ire classe : par mois 250 F
+Ire classe : par mois 250 fr.
 
-pour 3 mois 600 F
+pour 3 mois 600 fr.
 
-IIe classe : par mois 50 F
+IIe classe : par mois 50 fr.
 
-pour 3 mois 130 F
+pour 3 mois 130 fr.
 
-pour 1 semestre 240 F
+pour 1 semestre 240 fr.
 
-pour 1 année 400 F
+pour 1 année 400 fr.
 
-IIIe classe : par mois 40 F
+IIIe classe : par mois 40 fr.
 
-pour 3 mois 100 F
+pour 3 mois 100 fr.
 
-pour 1 semestre 180 F
+pour 1 semestre 180 fr.
 
-pour 1 année 300 F
+pour 1 année 300 fr.
 
-IVe classe : par année 625 F
+IVe classe : par année 625 fr.
 
 ### Art. 20(4) <a id="art-20"></a>
 
 1 Troisième catégorie : poissons, fruits, légumes, fleurs, graines, semences, boulangerie, pâtisserie, bonbons, fleurs artificielles en papier, allumettes, petits jouets, ballons, décoration de fête, vieilles ferrailles, journaux, horaires, almanachs brochés, programmes et imprimés divers, autres marchandises analogues :
 
-Ire classe : par mois 90 F
+Ire classe : par mois 90 fr.
 
-pour 3 mois 200 F
+pour 3 mois 200 fr.
 
-IIe classe : par mois 40 F
+IIe classe : par mois 40 fr.
 
-pour 3 mois 100 F
+pour 3 mois 100 fr.
 
-pour 1 semestre 170 F
+pour 1 semestre 170 fr.
 
-pour 1 année 300 F
+pour 1 année 300 fr.
 
-IIIe classe : par mois 12 F
+IIIe classe : par mois 12 fr.
 
-pour 3 mois 30 F
+pour 3 mois 30 fr.
 
-pour 1 semestre 50 F
+pour 1 semestre 50 fr.
 
-pour 1 année 85 F
+pour 1 année 85 fr.
 
-IVe classe : par mois 4 F
+IVe classe : par mois 4 fr.
 
-pour 3 mois 10 F
+pour 3 mois 10 fr.
 
-pour 1 semestre 16 F
+pour 1 semestre 16 fr.
 
-pour 1 année 25 F
+pour 1 année 25 fr.
 
 2 Une réduction de moitié sur le prix de patente indiqué au tableau ci-dessus est accordée à toutes les personnes de nationalité genevoise, ainsi qu’aux étrangers au canton qui justifient, par la production de leur permis de séjour ou d’établissement, être domiciliés dans le canton depuis trois ans au moins lorsqu’ils sollicitent la patente. 3 Celle-ci ne peut être délivrée pour une durée autre que celles prévues au tableau ci-dessus.
 
@@ -233,12 +233,13 @@ La taxe de toutes les patentes des trois catégories (art. 18 à 20), délivrée
 
 ### Art. 22(4) <a id="art-22"></a>
 
-| Par jour | 1,50 à | 30 F |
-|---|---|---|
-| Par semaine | 6 à | 40 F |
-| Par mois | 10 à | 80 F |
-| Par trimestre | 20 à 150 F |
-| Par semestre | 30 à 250 F |
+Par jour 1,50 fr. à 30 fr.
+
+Par semaine 6 fr. à 40 fr. Par mois 10 fr. à 80 fr.
+
+Par trimestre 20 fr. à 150 fr.
+
+Par semestre 30 fr. à 250 fr.
 
 1 La taxe est proportionnée à l’importance de l’industrie. Le paiement de la patente ne peut être fractionné. 2 Les patentes d’artisans ambulants et d’acheteurs à domicile ne donnent pas le droit de faire un commerce de vente. Tout contrevenant à cette disposition est passible de l'amende, sans préjudice des dispositions prévues à l’article 14 (retrait de la patente).(13)
 
@@ -248,31 +249,30 @@ La taxe de toutes les patentes des trois catégories (art. 18 à 20), délivrée
 
 Première classe : troupes d’opéras, troupes lyriques, troupes dramatiques, cirques d’un diamètre de 20 mètres et plus, trottoirs roulants, carrousels à tunnel, carrousels sur rails, montagnes russes, toboggans, carrousels à aéroplanes ou à chaînettes de plus 40 places, carrousels huit, ménageries de plus de 20 mètres de façade :
 
-| Par jour | 12 à | 300 F |
+| Par jour | 12 fr. à | 300 fr. |
 |---|---|---|
-| Par semaine | 40 à | 800 F |
-| Par mois | 100 à 2 000 F |
+| Par semaine | 40 fr. à | 800 fr. |
+| Par mois | 100 fr. à 2 000 fr. |
 
 ### Art. 24(4) <a id="art-24"></a>
 
 Deuxième classe : cirques d’un diamètre inférieur à 20 mètres, carrousels à deux étages, carrousels à aéroplanes ou à chaînettes de moins de 40 places, chevaux galopants, roues élévatoires, balançoires de plus de 10 bateaux, tirs forains, musées, panoramas, jeux divers de plus de 10 mètres de façade, ménageries jusqu’à 20 mètres de façade; théâtres forains; projections lumineuses avec cinématographes ou appareils analogues :
 
-Par jour 6 à 150 F
+Par jour 6 fr. à 150 fr.
 
-Par semaine 20 à 450 F
+Par semaine 20 fr. à 450 fr.
 
-Par mois 50 à 900 F
+Par mois 50 fr. à 900 fr.
 
 ### Art. 25(4) <a id="art-25"></a>
 
 Troisième classe : musées, panoramas, théâtres guignol (marionnettes), carrousels suspendus à un étage, musiciens, chanteurs, acrobates, jongleurs, prestidigitateurs, photographes forains, dessinateurs, graphologues, exhibitions de curiosités, phonographes, gramophones, balançoires de moins de 10 bateaux, tirs forains, jeux divers jusqu’à 10 mètres de façade, jeux de paume (massacres de pantins); jeux de maillet et de boules et similaires, divertissements divers :
 
-| Par jour | 1 à | 75 F |
-|---|---|---|
+Par jour 1 fr. à 75 fr.
 
-Par semaine 10 à 225 F
+Par semaine 10 fr. à 225 fr.
 
-Par mois 25 à 375 F
+Par mois 25 fr. à 375 fr.
 
 ## Section 4 Patente pour la vente de spiritueux
 
@@ -358,3 +358,4 @@ Création du rs/GE
 | 15. a. : 12/2 phr. 2 | 27.11.2011 | 01.01.2013 |
 | 16. n.t. : rectification selon 7C/1, B 2 05 (4) | 15.05.2014 | 15.05.2014 |
 | 17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 4) | 04.09.2018 | 04.09.2018 |
+| 18. n.t. : rectification selon 7C/1, B 2 05 (4) | 14.05.2019 | 14.05.2019 |

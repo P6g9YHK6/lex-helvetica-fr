@@ -4,7 +4,7 @@ nr: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 short: "LFCA"
 link: "https://www.lexfind.ch/fe/de/tol/31105"
-version_date: "2019-02-01"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2002-07-27"
 source_format: "pdf"
@@ -81,7 +81,7 @@ L’Etat assure une information systématique à la population sur les mesures d
 - c) encourager les adultes à se former tout au long de leur vie;
 - d) offrir des formations adaptées aux besoins des publics concernés;
 - e) assurer un dispositif de qualité. 3 Il est octroyé en vue de l’acquisition d’une des 5 formations décrites ci‑dessous :
-- a) les formations qualifiantes, soit les formations continues à des fins professionnelles conduisant à l’obtention totale ou partielle des titres suivants : 1° une certification fédérale ou cantonale au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et de la loi cantonale sur la formation professionnelle, du 15 juin 2007, 2° une certification cantonale reconnue par le département de l’instruction publique, de la culture et du sport au sens des articles 39 à 51 du règlement d’application de la loi sur la formation professionnelle, du 17 mars 2008, 3° une certification concernant un diplôme de formation continue délivrée par une haute école (université, haute école spécialisée ou école polytechnique fédérale);
+- a) les formations qualifiantes, soit les formations continues à des fins professionnelles conduisant à l’obtention totale ou partielle des titres suivants : 1° une certification fédérale ou cantonale au sens de la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et de la loi cantonale sur la formation professionnelle, du 15 juin 2007, 2° une certification cantonale reconnue par le département de l’instruction publique, de la formation et de la jeunesse (15) (ci-après : département) au sens des articles 39 à 51 du règlement d’application de la loi sur la formation professionnelle, du 17 mars 2008, 3° une certification concernant un diplôme de formation continue délivrée par une haute école (université, haute école spécialisée ou école polytechnique fédérale);
 - b) les formations de base se référant à l’acquisition des compétences requises pour l’apprentissage tout au long de la vie et qui couvrent notamment des connaissances fondamentales dans les domaines suivants : communication, lecture, écriture, mathématique élémentaire, utilisation des technologies de l’information et de la communication, ainsi que la connaissance de base des principaux droits et devoirs;
 - c) les formations ciblées sur un métier se référant à tous les cours liés à une activité professionnelle identifiée; les cours d’informatique et de langue ne sont pas considérés comme formations ciblées sur un métier;
 - d) les formations transversales avec certification correspondant à des modules de cours de langue et d’informatique ponctués par un examen conforme à des standards nationaux ou internationaux de certification;
@@ -130,7 +130,7 @@ La personne au bénéfice du chèque de formation doit déclarer au service tout
 
 ### Art. 15 Prestation indûment reçue <a id="art-15"></a>
 
-1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement. 2 La décision appartient au département de l’instruction publique, de la formation et de la jeunesse (14) (ci-après : département) qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation. 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
+1 Celui qui a reçu un chèque de formation auquel il n’avait pas droit peut être obligé de le restituer ou de restituer sa contre-valeur, totalement ou partiellement. 2 La décision appartient au département(15) qui détermine l’étendue et les modalités de la restitution en tenant compte des circonstances de chaque cas, notamment de la bonne ou de la mauvaise foi de celui qui a reçu la prestation. 3 Le droit pour l’Etat d’exiger cette restitution se prescrit par une année dès la connaissance par le département des faits justifiant la restitution.
 
 ### Art. 16(2) Sanctions pénales <a id="art-16"></a>
 
@@ -171,3 +171,4 @@ n.t. : 4/1d, 9 (note), 9/1, 9/3, 11, 12/1, 13/1; a. : 3/1a, 3/2, 4/1c
 | 12. n.t. : 12/3 | 13.03.2014 | 01.06.2014 |
 | 13. n. : 9A, 11A; n.t. : 9, 11 | 01.03.2018 | 01.02.2019 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (4/1a, 5/2, 15/2) | 04.09.2018 | 04.09.2018 |
+| 15. n.t. : rectification selon 7C/1, B 2 05 (9/3a 2°, 15/2) | 14.05.2019 | 14.05.2019 |

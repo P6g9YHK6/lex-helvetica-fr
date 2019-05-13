@@ -4,31 +4,48 @@ nr: "E 6 15"
 title: "Loi sur la profession d'huissier judiciaire"
 short: "LHJ"
 link: "https://www.lexfind.ch/fe/de/tol/31871"
-version_date: "2019-02-18"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2011-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur la profession d'huissier judiciaire (LHJ)
+# Texte en vigueur
 
-Tableau historique
+## Loi sur la profession d'huissier judiciaire (LHJ) 
 
 du 19 mars 2010
 
-(Entrée en vigueur : 1er janvier 2011)
+(Entrée en vigueur : 1<sup>er</sup> janvier 2011)
 
-Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
+| Le | GRAND | CONSEIL | de | la | République | et | canton | de | Genève |
+|---|---|---|---|---|---|---|---|---|---|
+
+décrète ce qui suit :
 
 ## Chapitre I Attributions et nomination
 
 ### Art. 1 Attributions <a id="art-1"></a>
 
-1 Les huissiers judiciaires sont chargés d’instrumenter dans toute l’étendue du canton et d’assurer le service auprès des tribunaux. 2 Ils sont autorisés à dresser les protêts concurremment avec les notaires, moyennant le dépôt d’une garantie agréée par le Conseil d’Etat, dont le montant est fixé par voie règlementaire. Cette garantie ne peut être retirée, par les intéressés ou leurs ayants droit, que 3 ans après que l’autorisation de dresser les protêts a été rapportée ou est devenue caduque. 3 Les huissiers sont en outre chargés de tous les actes que la loi leur confie, en particulier des ventes aux enchères mobilières, volontaires ou ordonnées par le juge. Leur intervention peut être requise pour la notification des actes judiciaires ou l’exécution des jugements. 4 Ils peuvent être appelés à suppléer les huissiers du Ministère public ou ceux de l’office cantonal des poursuites (5) et de l’office cantonal des faillites(5). 5 Ils peuvent, par ailleurs, être mandatés à titre privé, notamment pour établir des constats. 6 Pour le surplus, le Conseil d’Etat règle les obligations des huissiers judiciaires et leur service auprès des tribunaux.
+<sup>1</sup> Les huissiers judiciaires sont chargés d’instrumenter dans toute l’étendue du canton et d’assurer le service auprès des tribunaux.
+
+<sup>2</sup> Ils sont autorisés à dresser les protêts concurremment avec les notaires, moyennant le dépôt d’une garantie agréée par le Conseil d’Etat, dont le montant est fixé par voie réglementaire. Cette garantie ne peut être retirée, par les intéressés ou leurs ayants droit, que 3 ans après que l’autorisation de dresser les protêts a été rapportée ou est devenue caduque.
+
+<sup>3</sup> Les huissiers sont en outre chargés de tous les actes que la loi leur confie, en particulier des ventes aux enchères mobilières, volontaires ou ordonnées par le juge. Leur intervention peut être requise pour la notification des actes judiciaires ou l’exécution des jugements.
+
+<sup>4</sup> Ils peuvent être appelés à suppléer les huissiers du Ministère public ou ceux de l’office cantonal des poursuites<sup>(5)</sup> et de l’office cantonal des faillites<sup>(5)</sup>.
+
+<sup>5</sup> Ils peuvent, par ailleurs, être mandatés à titre privé, notamment pour établir des constats.
+
+<sup>6</sup> Pour le surplus, le Conseil d’Etat règle les obligations des huissiers judiciaires et leur service auprès des tribunaux.
 
 ### Art. 2 Obligation de procéder personnellement <a id="art-2"></a>
 
-1 Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère. 2 Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président de la juridiction. 3 Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité (4).
+<sup>1</sup> Les huissiers judiciaires sont tenus de procéder personnellement aux divers actes de leur ministère.
+
+<sup>2</sup> Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président de la juridiction.
+
+<sup>3</sup> Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité, de l’emploi et de la santé<sup>(6)</sup>.
 
 ### Art. 3 Nomination <a id="art-3"></a>
 
@@ -38,16 +55,20 @@ Le Conseil d’Etat nomme les huissiers judiciaires et en fixe le nombre.
 
 Pour être nommé aux fonctions d’huissier judiciaire, il faut :
 
-- a) être citoyen suisse, âgé de 25 ans révolus et domicilié dans le canton;
-- b) jouir des droits civils et politiques;
-- c) justifier d’une formation et d’une expérience pratique suffisantes;
-- d) avoir subi avec succès un examen portant sur les connaissances théoriques et pratiques nécessaires à l’exercice de la profession;
-- e) n’être l’objet d’aucun acte de défaut de biens ni être en état de faillite;
-- f) ne faire l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
+- a)  être citoyen suisse, âgé de 25 ans révolus et domicilié dans le canton;
+- b)  jouir des droits civils et politiques;
+- c)  justifier d’une formation et d’une expérience pratique suffisantes;
+- d)  avoir subi avec succès un examen portant sur les connaissances théoriques et pratiques nécessaires à l’exercice de la profession;
+- e)  n’être l’objet d’aucun acte de défaut de biens ni être en état de faillite;
+- f)   ne faire l’objet d’aucune condamnation pour un crime ou un délit relatif à des faits portant atteinte à la probité et à l’honneur.
 
 ### Art. 5 Incompatibilités <a id="art-5"></a>
 
-1 Les fonctions d’huissier judiciaire sont incompatibles avec celles d’avocat et de notaire. 2 Les huissiers ne peuvent exercer une profession inconciliable avec les devoirs ou la dignité de leur charge.
+<sup>1</sup> Les fonctions d’huissier judiciaire sont incompatibles avec celles d’avocat et de notaire.
+
+<sup>2</sup> Les huissiers ne peuvent exercer une profession inconciliable avec les devoirs ou la dignité de leur charge.
+
+silgeneve, 1
 
 ### Art. 6 Serment <a id="art-6"></a>
 
@@ -57,35 +78,49 @@ Avant d’entrer en fonction, les huissiers font devant le Conseil d’Etat la p
 
 ### Art. 7 Emoluments <a id="art-7"></a>
 
-1 Les actes dont les huissiers sont chargés par la loi sont rétribués par un émolument. 2 Le tarif des émoluments est fixé par le Conseil d’Etat.
+<sup>1</sup> Les actes dont les huissiers sont chargés par la loi sont rétribués par un émolument.
+
+<sup>2</sup> Le tarif des émoluments est fixé par le Conseil d’Etat.
 
 ## Chapitre III Commission de surveillance des huissiers judiciaires
 
 ### Art. 8 Composition <a id="art-8"></a>
 
-1 La commission de surveillance des huissiers judiciaires (ci-après : la commission) se compose :
+<sup>1</sup> La commission de surveillance des huissiers judiciaires (ci-après : la commission) se compose :
 
-- a) du procureur général ou d’un magistrat du Ministère public désigné par lui;
-- b) du président de la Cour de justice ou d’un magistrat de cette juridiction désigné par lui;
-- c) du président du Tribunal civil ou d’un magistrat de cette juridiction désigné par lui;
-- d) de 2 membres et de 2 suppléants élus par les huissiers judiciaires;
-- e) de 3 membres et de 3 suppléants désignés par le Conseil d’Etat. 2 La composition de la commission est fixée par arrêté du Conseil d’Etat.
+- a)  du procureur général ou d’un magistrat du Ministère public désigné par lui;
+- b)  du président de la Cour de justice ou d’un magistrat de cette juridiction désigné par lui;
+- c)  du président du Tribunal civil ou d’un magistrat de cette juridiction désigné par lui;
+- d)  de 2 membres et de 2 suppléants élus par les huissiers judiciaires;
+- e)  de 3 membres et de 3 suppléants désignés par le Conseil d’Etat.
+
+<sup>2</sup> La composition de la commission est fixée par arrêté du Conseil d’Etat.
 
 ### Art. 9 Organisation <a id="art-9"></a>
 
-1 La commission est présidée par le procureur général ou par le magistrat désigné par lui. 2 Son secrétariat est assuré par le département de la sécurité (4).
+<sup>1</sup> La commission est présidée par le procureur général ou par le magistrat désigné par lui.
+
+<sup>2</sup> Son secrétariat est assuré par le département de la sécurité, de l’emploi et de la santé<sup>(6)</sup>.
 
 ### Art. 10 Compétences <a id="art-10"></a>
 
-1 La commission statue sur tout manquement aux devoirs professionnels. 2 Elle organise et évalue l’examen prévu à l’article 4, lettre d. 3 Tout différend relatif au montant des émoluments, honoraires et débours d’huissier judiciaire peut faire l’objet, sur requête de la partie la plus diligente, d’une tentative de règlement amiable et d’un préavis par la commission.(1)
+<sup>1</sup> La commission statue sur tout manquement aux devoirs professionnels.
+
+<sup>2</sup> Elle organise et évalue l’examen prévu à l’article 4, lettre d.
+
+<sup>3</sup> Tout différend relatif au montant des émoluments, honoraires et débours d’huissier judiciaire peut faire l’objet, sur requête de la partie la plus diligente, d’une tentative de règlement amiable et d’un préavis par la commission.<sup>(1)</sup>
 
 ### Art. 11 Sanctions <a id="art-11"></a>
 
-1 En cas de manquement aux devoirs professionnels, la commission peut, suivant la gravité de la faute, prononcer un avertissement ou un blâme, ces sanctions pouvant être cumulées avec une amende de 20 000 francs au plus. 2 Sur préavis de la commission, le Conseil d’Etat peut prononcer la suspension pour un an au plus ou la destitution.
+<sup>1</sup> En cas de manquement aux devoirs professionnels, la commission peut, suivant la gravité de la faute, prononcer un avertissement ou un blâme, ces sanctions pouvant être cumulées avec une amende de 20 000 francs au plus.
+
+<sup>2</sup> Sur préavis de la commission, le Conseil d’Etat peut prononcer la suspension pour un an au plus ou la destitution.
 
 ### Art. 12 Délibération <a id="art-12"></a>
 
-1 La commission siège à huis clos. Elle délibère valablement lorsque 5 au moins de ses membres sont présents. 2 La commission exerce les compétences visées à l’article 10, alinéa 3, en délégation de 3 membres, issus de chacune des catégories visées à l’article 8, alinéa 1, lettres b, c et d. (1)
+<sup>1</sup> La commission siège à huis clos. Elle délibère valablement lorsque 5 au moins de ses membres sont présents.
+
+<sup>2</sup> La commission exerce les compétences visées à l’article 10, alinéa 3, en délégation de 3 membres, issus de chacune des catégories visées à l’article 8, alinéa 1, lettres b, c et d.<sup>(1)</sup>
 
 ## Chapitre IV Dispositions finales et transitoires
 
@@ -97,17 +132,12 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-## RSG Intitulé Date d'adoption Entrée en vigueur
+## Date Entrée en RSG Intitulé d'adoption vigueur 
 
-19.03.2010 01.01.2011
+silgeneve, 2
 
-## L sur la profession d'huissier judiciaire
+## E 6 15 L sur la profession d'huissier 19.03.2010 01.01.2011 judiciaire 
 
-Modifications :
+Modifications : 1. n.t. : 10/3, 12/2 27.05.2011 27.09.2011 2. n.t. : rectification selon 7C/1, B 2 05 (2/3, 03.09.2012 03.09.2012 9/2) 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 15.05.2014 15.05.2014 9/2) 4. n.t. : rectification selon 7C/1, B 2 05 (2/3, 04.09.2018 04.09.2018 9/2) 5. n.t. : rectification selon 7C/1, B 2 05 (1/4) 18.02.2019 18.02.2019 6. n.t. : rectification selon 7C/1, B 2 05 (2/3, 14.05.2019 14.05.2019 9/2)
 
-| 1. n.t. : 10/3, 12/2 | 27.05.2011 | 27.09.2011 |
-|---|---|---|
-| 2. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2) | 03.09.2012 | 03.09.2012 |
-| 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2) | 15.05.2014 | 15.05.2014 |
-| 4. n.t. : rectification selon 7C/1, B 2 05 (2/3, 9/2) | 04.09.2018 | 04.09.2018 |
-| 5. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 18.02.2019 | 18.02.2019 |
+silgeneve, 3

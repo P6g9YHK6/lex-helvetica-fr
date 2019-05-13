@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2018-12-08"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -454,7 +454,7 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 #### Art. 56 Procédure <a id="art-56"></a>
 
-1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité (31). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
+1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat. 2 Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité, de l’emploi et de la santé (33). 3 Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
 ### Titre VA(20) Contrôle interne et surveillance
 
@@ -567,7 +567,7 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 
-- a) d’un représentant du département de la sécurité (31), désigné par le Conseil d’Etat;
+- a) d’un représentant du département de la sécurité, de l’emploi et de la santé (33), désigné par le Conseil d’Etat;
 - b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 - c) de 4 médiateurs, désignés par le Conseil d’Etat. 2 La commission est compétente pour donner un préavis au Conseil d’Etat sur : (4)
 - a) les inscriptions, mises à jour et radiations à effectuer au tableau des médiateurs;
@@ -655,7 +655,7 @@ Le Ministère public est doté :
 1 Les premiers procureurs sont élus parmi les procureurs par un collège composé :
 
 - a) du procureur général;
-- b) du vice-président de la Cour de justice en charge de la section pénale;
+- b) du vice-président de la Cour de justice chargé de la section pénale;
 - c) du président du Tribunal pénal;
 - d) de 2 procureurs élus par la séance plénière du Ministère public. 2 Les premiers procureurs sont élus pour 3 ans. Ils sont immédiatement rééligibles. L’article 30 s’applique par analogie.
 
@@ -932,10 +932,10 @@ La chambre des prud’hommes connaît :
 
 #### Art. 126 Compétence <a id="art-126"></a>
 
-1 La chambre de surveillance exerce la surveillance sur : (11) a) les offices des poursuites et des faillites;
+1 La chambre de surveillance exerce la surveillance sur : (11) a) les offices cantonaux des poursuites et des faillites(33);
 
 - b) le Tribunal de protection de l’adulte et de l’enfant;(12)
-- c) le registre foncier;
+- c) l’office du registre foncier(33);
 - d) le registre du commerce. 2 Elle exerce les compétences que la LP, ses ordonnances d’exécution et la LaLP attribuent à l’autorité de surveillance, notamment celles :
 - a) d’ordonner toutes les mesures imposées par les tâches d’inspection et de contrôle des offices;
 - b) de prononcer les mesures disciplinaires prévues à l’article 14, alinéa 2, LP;
@@ -1187,3 +1187,5 @@ a. ad 144/6 : (autre date d’entrée en vigueur) 26.09.2010 19.10.2010
 31\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) 04.09.2018 04.09.2018
 
 32\. n.t. : 103/1 12.10.2018 08.12.2018
+
+33\. n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a, 126/1a, 126/1c) 14.05.2019 14.05.2019

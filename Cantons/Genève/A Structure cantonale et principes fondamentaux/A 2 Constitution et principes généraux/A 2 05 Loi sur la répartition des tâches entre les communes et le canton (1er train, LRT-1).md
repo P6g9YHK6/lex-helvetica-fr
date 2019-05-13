@@ -4,7 +4,7 @@ nr: "A 2 05"
 title: "Loi sur la répartition des tâches entre les communes et le canton (1er train)"
 short: "LRT-1"
 link: "https://www.lexfind.ch/fe/de/tol/32019"
-version_date: "2017-01-01"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2017-01-01"
 source_format: "pdf"
@@ -20,7 +20,7 @@ du 18 mars 2016
 
 Le GRAND CONSEIL de la République et canton de Genève, vu l'article 148 de la constitution de la République et canton de Genève, du 14 octobre 2012; vu la loi-cadre sur la répartition des tâches entre les communes et le canton, du 24 septembre 2015, décrète ce qui suit :
 
-## Chapitre I Politique publique A (Formation)
+## Chapitre I Politique publique F (Formation)(1)
 
 ### Art. 1 Accueil parascolaire <a id="art-1"></a>
 
@@ -36,7 +36,7 @@ L'accueil parascolaire des élèves du degré primaire de l'enseignement public 
 
 1 L’Hospice général, chargé de l'aide financière et sociale individuelle, est titulaire des baux à loyer ou des droits réels ou personnels sur les locaux nécessaires à l'exercice des tâches qui lui sont attribuées. 2 Le financement desdits locaux est à la charge exclusive du canton.
 
-## Chapitre III Politique publique D (Personnes âgées)
+## Chapitre III Politique publique K (Personnes âgées)(1)
 
 ### Art. 4 Politique en faveur des personnes âgées <a id="art-4"></a>
 
@@ -68,7 +68,7 @@ L'accueil parascolaire des élèves du degré primaire de l'enseignement public 
 
 Si une tâche attribuée exclusivement aux communes n'est pas exécutée, le canton leur impartit un délai raisonnable pour y remédier.
 
-## Chapitre IV Politique publique J (Mobilité)
+## Chapitre IV Politique publique M (Mobilité)(1)
 
 ### Art. 7 Réglementations locales du trafic à caractère mineur <a id="art-7"></a>
 
@@ -90,4 +90,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ## L sur la répartition des tâches entre les communes et le canton (1er train)
 
-Modification : néant
+Modifications :
+
+| 1. n.t. : rectification selon 7C/1, B 2 05 (chap. I, chap. III, chap. IV) | 14.05.2019 | 14.05.2019 |
+|---|---|---|

@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2019-02-18"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -591,7 +591,7 @@ Les filières de formation du degré tertiaire B sont confiées aux centres de f
 
 ### Art. 104 Rôle du département et d’autres départements <a id="art-104"></a>
 
-1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000. 2 Demeurent réservées les compétences dévolues au département de l’emploi et de la santé (7), en application de la loi sur la formation professionnelle, du 15 juin 2007.
+1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000. 2 Demeurent réservées les compétences dévolues au département de la sécurité, de l’emploi et de la santé (8), en application de la loi sur la formation professionnelle, du 15 juin 2007.
 
 ### Art. 105 Financement <a id="art-105"></a>
 
@@ -851,3 +851,4 @@ Modifications :
 | 5. n.t. : rectification selon 7C/1, B 2 05 (131/1) | 15.11.2017 | 15.11.2017 |
 | 6. n. : 33/4; n.t. : 8/2 | 01.03.2018 | 19.05.2018 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (5, 104/2, 116/3) | 18.02.2019 | 18.02.2019 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (104/2) | 14.05.2019 | 14.05.2019 |

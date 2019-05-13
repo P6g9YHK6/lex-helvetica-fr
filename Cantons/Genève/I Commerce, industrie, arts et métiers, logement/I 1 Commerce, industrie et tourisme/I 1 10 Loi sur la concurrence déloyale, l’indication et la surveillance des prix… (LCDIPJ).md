@@ -4,51 +4,55 @@ nr: "I 1 10"
 title: "Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires"
 short: "LCDIPJ"
 link: "https://www.lexfind.ch/fe/de/tol/31390"
-version_date: "2018-09-04"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires(2) (LCDIPJ)
-
-Tableau historique
+# Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires<sup>(2)</sup> (LCDIPJ) 
 
 du 3 mai 1991
 
 (Entrée en vigueur : 29 juin 1991)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale contre la concurrence déloyale, du 19 décembre 1986; (2) vu la loi fédérale concernant la surveillance des prix, du 20 décembre 1985; (2) vu l’ordonnance fédérale sur l’indication des prix, du 11 décembre 1978, (2) décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale contre la concurrence déloyale, du 19 décembre 1986;<sup>(2)</sup> vu la loi fédérale concernant la surveillance des prix, du 20 décembre 1985;<sup>(2)</sup> vu l’ordonnance fédérale sur l’indication des prix, du 11 décembre 1978,<sup>(2)</sup> décrète ce qui suit :
 
-## Chapitre I(5)
+## Chapitre I<sup>(5)</sup>
 
-## [Art. 1, 2, 3](5)
+## [Art. 1, 2, 3]<sup>(5)</sup>
 
-## Chapitre II(2) Indication et surveillance des prix
+## Chapitre II<sup>(2)</sup> Indication et surveillance des prix
 
 ### Art. 4 Autorité compétente <a id="art-4"></a>
 
-Le département de l'emploi et de la santé(7) est l'autorité cantonale compétente pour :
+Le département de la sécurité, de l'emploi et de la santé<sup>(8)</sup> est l'autorité cantonale compétente pour :
 
-- a) appliquer le droit fédéral régissant l'indication et la surveillance des prix;
-- b) collaborer avec les autorités fédérales prévues par ce droit. (2)
+- a)  appliquer le droit fédéral régissant l'indication et la surveillance des prix;
+- b)  collaborer avec les autorités fédérales prévues par ce droit.<sup>(2)</sup>
 
-## [Art. 5, 6, 7, 8, 9, 10, 11, 12](2)
+## [Art. 5, 6, 7, 8, 9, 10, 11, 12]<sup>(2)</sup>
 
 ## Chapitre III Jeux-concours publicitaires
 
 ### Art. 13 Interdiction de jeux-concours publicitaires fallacieux <a id="art-13"></a>
 
-1 L’organisation ou la diffusion de jeux-concours publicitaires présentés sous une forme pouvant induire en erreur le public, notamment quant aux chances de gain ou aux prix offerts, sont interdites. 2 Les contrevenants seront punis de l'amende jusqu'à 20 000 francs. (2)
+<sup>1</sup> L’organisation ou la diffusion de jeux-concours publicitaires présentés sous une forme pouvant induire en erreur le public, notamment quant aux chances de gain ou aux prix offerts, sont interdites.
+
+<sup>2</sup> Les contrevenants seront punis de l'amende jusqu'à 20 000 francs.<sup>(2)</sup>
 
 ## Chapitre IV Poursuite pénale
 
-### Art. 14(2) Autorité compétente <a id="art-14"></a>
+### Art. 14<sup>(2)</sup> Autorité compétente <a id="art-14"></a>
 
-1 Le département de l'emploi et de la santé (7) prononce l'amende prévue par :
+<sup>1</sup> Le département de la sécurité, de l'emploi et de la santé<sup>(8)</sup> prononce l'amende prévue par :
 
-- a) l'article 24 de la loi fédérale contre la concurrence déloyale;
-- b) l'article 13 de la présente loi. 2 Il peut déléguer ces compétences à l'un de ses services. 3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (3)
+- a)  l'article 24 de la loi fédérale contre la concurrence déloyale;
+- b)  l'article 13 de la présente loi.
+
+<sup>2</sup> Il peut déléguer ces compétences à l'un de ses services.
+
+<sup>3</sup> L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.<sup>(3)</sup>
 
 ## Chapitre V Dispositions finales et transitoires
 
@@ -60,23 +64,16 @@ Le Conseil d’Etat est chargé de prendre les mesures nécessaires à l’exéc
 
 La loi sur la concurrence déloyale, les liquidations et les opérations analogues, du 2 novembre 1927, est abrogée.
 
-## RSG Intitulé Date d'adoption Entrée en vigueur
-
-03.05.1991 29.06.1991
-
-## L sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires
+## Date Entrée en RSG Intitulé d'adoption vigueur I 1 10 L sur la concurrence déloyale, 03.05.1991 29.06.1991 l’indication et la surveillance des prix et sur les jeuxconcours publicitaires 
 
 Modifications :
 
-| 1. n.t. : 4 (note); a. : 4/2 | 11.06.1999 | 01.01.2000 |
-|---|---|---|
-| 2. n.t. : intitulé de la loi, 1°-3°cons., 1, chap. II, 4/1, 13/2, 14; | 17.11.2006 | 27.01.2007 |
-
-a. : 5, 6, 7, 8, 9, 10, 11, 12
-
-| 3. n.t. : 14/3 | 27.08.2009 | 01.01.2011 |
-|---|---|---|
-| 4. n.t. : rectification selon 7C/1, B 2 05 (4 phr. 1, 14/1 phr. 1) | 18.05.2010 | 18.05.2010 |
-| 5. a. : chap. I, 1, 2, 3 | 28.11.2010 | 01.01.2011 |
-| 6. n.t. : rectification selon 7C/1, B 2 05 (4 phr. 1, 14/1 phr. 1) | 15.05.2014 | 15.05.2014 |
-| 7. n.t. : rectification selon 7C/1, B 2 05 (4 phr. 1, 14/1 phr. 1) | 04.09.2018 | 04.09.2018 |
+- 1. n.t. : 4 (note); a. : 4/2 11.06.1999 01.01.2000
+- 2. n.t. : intitulé de la loi, 1°-3°cons., 1, 17.11.2006 27.01.2007 chap. II, 4/1, 13/2, 14;
+- a. : 5, 6, 7, 8, 9, 10, 11, 12
+- 3. n.t. : 14/3 27.08.2009 01.01.2011
+- 4. n.t. : rectification selon 7C/1, B 2 05 (4 18.05.2010 18.05.2010 phr. 1, 14/1 phr. 1)
+- 5. a. : chap. I, 1, 2, 3 28.11.2010 01.01.2011
+- 6. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (4 phr. 1, 14/1 phr. 1)
+- 7. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (4 phr. 1, 14/1 phr. 1)
+- 8. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (4 phr. 1, 14/1 phr. 1)

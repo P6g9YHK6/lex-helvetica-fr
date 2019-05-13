@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2019-02-18 |
+| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2019-05-14 |
 | [D 3 05.04](D%203%2005.04%20R%C3%A8glement%20d%E2%80%99application%20de%20diverses%20dispositions%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%E2%80%A6%20%28RDLCP%29.md) | Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques | RDLCP | 2005-01-01 | 2019-01-01 |
 | [D 3 05.12](D%203%2005.12%20R%C3%A8glement%20d%27application%20de%20l%27article%20110A%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28RCP-110A%29.md) | Règlement d'application de l'article 110A de la loi générale sur les contributions publiques | RCP-110A | 1964-03-06 | 1964-03-06 |
 | [D 3 05.16](D%203%2005.16%20R%C3%A8glement%20concernant%20l%E2%80%99adaptation%20de%20certaines%20contributions%20au%20co%C3%BBt%20de%20la%20vie%20%28RACV%29.md) | Règlement concernant l’adaptation de certaines contributions au coût de la vie | RACV | 1999-11-04 | 2011-10-27 |
@@ -42,7 +42,7 @@
 | [D 3 25](D%203%2025%20Loi%20sur%20les%20droits%20de%20succession%20%28LDS%29.md) | Loi sur les droits de succession | LDS | 2004-06-01 | 2019-02-18 |
 | [D 3 25.05](D%203%2025.05%20R%C3%A8glement%20sur%20l%E2%80%99inventaire%20au%20d%C3%A9c%C3%A8s%20%28RInD%C3%A9%29.md) | Règlement sur l’inventaire au décès | RInDé | 1997-01-01 | 1997-01-01 |
 | [D 3 25.09](D%203%2025.09%20Bar%C3%A8me%20pour%20le%20calcul%20des%20droits%20de%20succession%20%28BCDS%29.md) | Barème pour le calcul des droits de succession | BCDS | 2004-06-01 | 2004-06-01 |
-| [D 3 30](D%203%2030%20Loi%20sur%20les%20droits%20d%E2%80%99enregistrement%20%28LDE%29.md) | Loi sur les droits d’enregistrement | LDE | 2005-01-01 | 2019-01-01 |
+| [D 3 30](D%203%2030%20Loi%20sur%20les%20droits%20d%E2%80%99enregistrement%20%28LDE%29.md) | Loi sur les droits d’enregistrement | LDE | 2005-01-01 | 2019-05-14 |
 | [D 3 30.03](D%203%2030.03%20R%C3%A8glement%20d%E2%80%99application%20de%20l%27article%208A%20de%20la%20loi%20sur%20les%20droits%20d%27enregistrement%20%28RDE%29.md) | Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement | RDE | 2005-03-01 | 2019-03-01 |
 | [D 3 35](D%203%2035%20Loi%20sur%20la%20dation%20en%20paiement%20%28LDatP%29.md) | Loi sur la dation en paiement | LDatP | 1996-11-01 | 2018-09-04 |
 | [D 3 35.01](D%203%2035.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20dation%20en%20paiement%20%28RDatP%29.md) | Règlement d’application de la loi sur la dation en paiement | RDatP | 2002-06-06 | 2018-09-04 |
