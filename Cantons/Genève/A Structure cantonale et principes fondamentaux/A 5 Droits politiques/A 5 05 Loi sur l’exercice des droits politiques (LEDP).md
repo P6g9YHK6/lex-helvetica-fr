@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2019-02-09"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -288,7 +288,7 @@ Les jurés sont chargés du contrôle de l’identité des électeurs et de la s
 
 #### Art. 45 Police du local <a id="art-45"></a>
 
-1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité (75).
+1 La police du local et de ses abords appartient à la présidence qui peut requérir l’aide de la force publique. 2 Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords. 3 La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité, de l’emploi et de la santé (77).
 
 #### [Art. 46, 47](9)
 
@@ -1190,3 +1190,5 @@ Modifications :
 75\. n.t. : rectification selon 7C/1, B 2 05 (45/3) 04.09.2018 04.09.2018
 
 76\. n. : (d. : 57/2-3 >> 57/3-4) 57/2, ( d. : 94/2-3 >> 94/3-4) 94/2 31.01.2019 09.02.2019
+
+77\. n.t. : rectification selon 7C/1, B 2 05 (45/3) 14.05.2019 14.05.2019

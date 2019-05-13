@@ -4,7 +4,7 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2019-01-26"
+version_date: "2019-05-14"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -204,7 +204,7 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 
 ### Art. 34 Octroi des prestations <a id="art-34"></a>
 
-1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton. 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire. 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l'emploi et de la santé(6).
+1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton. 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire. 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité, de l'emploi et de la santé(8).
 
 ### Art. 35 Délégation de compétences <a id="art-35"></a>
 
@@ -269,3 +269,4 @@ Modifications :
 | 5. n. : 6A | 29.01.2016 | 30.03.2016 |
 | 6. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 04.09.2018 | 04.09.2018 |
 | 7. n. : (d. : 8/2 >> 8/3) 8/2 | 23.11.2018 | 26.01.2019 |
+| 8. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 14.05.2019 | 14.05.2019 |
