@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -35,6 +35,4 @@
 | [416.108](416.108%20R%C3%A8glement%20concernant%20la%20valorisation%20de%20la%20recherche.md) | Règlement concernant la valorisation de la recherche |  | 2012-08-01 | 2012-08-01 |
 | [416.109](416.109%20Arr%C3%AAt%C3%A9%20fixant%20l%E2%80%99indemnisation%20des%20membres%20de%20la%20commission%20de%20l%E2%80%99Universit%C3%A9.md) | Arrêté fixant l’indemnisation des membres de la commission de l’Université |  | 2017-09-01 | 2017-09-01 |
 | [416.110](416.110%20R%C3%A8glement%20de%20la%20Commission%20de%20recours%20en%20mati%C3%A8re%20d%E2%80%99examens%20de%20l%E2%80%99Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement de la Commission de recours en matière d’examens de l’Université de Neuchâtel |  | 2017-09-01 | 2017-09-01 |
-| [416.182](416.182%20Arr%C3%AAt%C3%A9%20I%20du%20rectorat%20concernant%20les%20mesures%20transitoires%20dues%20%C3%A0%20l%27introduction%20du%20syst%C3%A8me%20de%20Bologne.md) | Arrêté I du rectorat concernant les mesures transitoires dues à l'introduction du système de Bologne |  | 2003-10-15 | 2003-10-15 |
-| [416.183](416.183%20Arr%C3%AAt%C3%A9%20II%20du%20rectorat%20concernant%20les%20mesures%20transitoires%20dues%20%C3%A0%20l%27introduction%20du%20syst%C3%A8me%E2%80%A6.md) | Arrêté II du rectorat concernant les mesures transitoires dues à l'introduction du système de Bologne (délivrance de titres de bachelor et master dès la fin de l'année académique 2003-2004) |  | 2004-07-01 | 2004-07-01 |
 | [416.192](416.192%20R%C3%A8glement%20de%20la%20Cit%C3%A9%20des%20%C3%A9tudiants.md) | Règlement de la Cité des étudiants |  | 2004-05-05 | 2013-09-02 |
