@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2019-05-14"
+version_date: "2019-05-18"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -24,9 +24,8 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l'arrêté fédéral
 
 ### Art. 1 But et champ d'application <a id="art-1"></a>
 
-1 La présente loi définit le rôle et les compétences respectives du département de la sécurité, de l'emploi et de la santé (19) (ci-après : département) et de l’inspection paritaire des entreprises (ci-après : l’inspection paritaire) dans les domaines suivants :
+1 La présente loi définit le rôle et les compétences respectives du département chargé de la surveillance du marché du travail (ci-après : département) et de l’inspection paritaire des entreprises (ci-après : l’inspection paritaire) dans les domaines suivants :(19) a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 
-- a) la prévention des risques professionnels et la promotion de la santé et de la sécurité au travail;
 - b) les relations du travail et le maintien de la paix sociale;
 - c) les conditions de travail et prestations sociales en usage à Genève;
 - d) la collecte de données relatives aux entreprises genevoises;
@@ -70,7 +69,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l'arrêté fédéral
 
 #### Art. 5 Autorités fédérales <a id="art-5"></a>
 
-Loi sur le travail 1 Le secrétariat d'Etat à l'économie est l'autorité fédérale de surveillance, au sens des articles 54, alinéa 2, de la loi sur le travail, ainsi que 75 et 78 de l'ordonnance 1 relative à la loi sur le travail, du 10 mai 2000. Loi sur l'assurance-accidents 2 Le Conseil fédéral, ainsi que la commission de coordination nommée à cet effet, sont les autorités fédérales de surveillance au sens des articles 85 de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, et 52 et suivants de l'ordonnance sur la prévention des accidents et des maladies professionnelles, du 19 décembre 1983.
+Loi sur le travail 1 Le Secrétariat d'Etat à l'économie est l'autorité fédérale de surveillance, au sens des articles 54, alinéa 2, de la loi sur le travail, ainsi que 75 et 78 de l'ordonnance 1 relative à la loi sur le travail, du 10 mai 2000. Loi sur l'assurance-accidents 2 Le Conseil fédéral, ainsi que la commission de coordination nommée à cet effet, sont les autorités fédérales de surveillance au sens des articles 85 de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, et 52 et suivants de l'ordonnance sur la prévention des accidents et des maladies professionnelles, du 19 décembre 1983.
 
 #### Section 2(12) Examen des plans et autorisation d’exploiter
 
@@ -94,7 +93,7 @@ Entreprises non industrielles 1 L’examen préalable concernant les entreprises
 
 #### Art. 8 Autorisations et dérogations <a id="art-8"></a>
 
-1 Les autorisations et dérogations de caractère temporaire, relevant de la compétence du canton selon les dispositions de la loi sur le travail et de ses ordonnances d'exécution, sont accordées par l'office. 2 Les autorisations et dérogations de caractère régulier ou périodique sont accordées par le secrétariat d'Etat à l'économie. 3 Ces décisions font l'objet d'une information régulière par un moyen approprié.
+1 Les autorisations et dérogations de caractère temporaire, relevant de la compétence du canton selon les dispositions de la loi sur le travail et de ses ordonnances d'exécution, sont accordées par l'office. 2 Les autorisations et dérogations de caractère régulier ou périodique sont accordées par le Secrétariat d'Etat à l'économie. 3 Ces décisions font l'objet d'une information régulière par un moyen approprié.
 
 #### Art. 9 Contrôle des heures de travail <a id="art-9"></a>
 
@@ -242,7 +241,7 @@ Les entreprises d'une branche économique ou d'une profession dans lesquelles un
 
 #### Art. 28 Extension des conventions collectives <a id="art-28"></a>
 
-1 Le Conseil d'Etat prononce, en vertu de l'article 7, alinéa 2, de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956, les décisions qui étendent le champ d'application d'une convention collective de travail au territoire du canton de Genève. 2 L'office assiste le Conseil d'Etat dans la procédure d'extension, notamment en conseillant les associations contractantes et en prenant les contacts nécessaires avec le secrétariat d'Etat à l'économie.
+1 Le Conseil d'Etat prononce, en vertu de l'article 7, alinéa 2, de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956, les décisions qui étendent le champ d'application d'une convention collective de travail au territoire du canton de Genève. 2 L'office assiste le Conseil d'Etat dans la procédure d'extension, notamment en conseillant les associations contractantes et en prenant les contacts nécessaires avec le Secrétariat d'Etat à l'économie.
 
 #### Art. 29 Extension facilitée des conventions collectives <a id="art-29"></a>
 
@@ -268,7 +267,7 @@ La Chambre des relations collectives de travail est l'autorité chargée d'édic
 
 #### Art. 34 Commission tripartite <a id="art-34"></a>
 
-1 Le conseil de surveillance assure la fonction de commission tripartite au sens de l'article 360b du code des obligations. 2 En cas de sous-enchère salariale abusive et répétée au sein d'une branche économique ou d'une profession, le conseil de surveillance procède conformément à l'article 360b, alinéa 3, du code des obligations et à l'article 1a de la loi du 26 septembre 1956 permettant d'étendre le champ d'application de la convention collective de travail. 3 Lorsqu'il n'existe pas de convention collective de travail contenant des dispositions relatives aux salaires minimaux pouvant être étendue et que la tentative de trouver un accord avec les employeurs concernés n'aboutit pas dans un délai de deux mois, le conseil de surveillance peut proposer à la Chambre des relations collectives de travail d'édicter un contrat-type de travail d'une durée limitée prévoyant des salaires minimaux, au sens de l'article 360a du code des obligations. 4 La Chambre des relations collectives de travail transmet au secrétariat d'Etat à l'économie tout contrat-type édicté en application de l'article 360a du code des obligations.
+1 Le conseil de surveillance assure la fonction de commission tripartite au sens de l'article 360b du code des obligations. 2 En cas de sous-enchère salariale abusive et répétée au sein d'une branche économique ou d'une profession, le conseil de surveillance procède conformément à l'article 360b, alinéa 3, du code des obligations et à l'article 1a de la loi du 26 septembre 1956 permettant d'étendre le champ d'application de la convention collective de travail. 3 Lorsqu'il n'existe pas de convention collective de travail contenant des dispositions relatives aux salaires minimaux pouvant être étendue et que la tentative de trouver un accord avec les employeurs concernés n'aboutit pas dans un délai de deux mois, le conseil de surveillance peut proposer à la Chambre des relations collectives de travail d'édicter un contrat-type de travail d'une durée limitée prévoyant des salaires minimaux, au sens de l'article 360a du code des obligations. 4 La Chambre des relations collectives de travail transmet au Secrétariat d'Etat à l'économie tout contrat-type édicté en application de l'article 360a du code des obligations.
 
 #### Art. 34A(12) Contrôle des contrats-types de travail <a id="art-34a"></a>
 
@@ -330,7 +329,7 @@ Conformément à l'accord entre la Confédération suisse, d'une part, et la Com
 
 ##### Art. 39D(4) Autorité de sanction en matière de marchés publics et d'aides financières <a id="art-39d"></a>
 
-1 Le département prononce les sanctions prévues par l'article 13 de la loi fédérale sur le travail au noir. 2 Les sanctions entrées en force sont communiquées au secrétariat d'Etat à l'économie, en vue de leur publication sur l'internet, conformément à l'article 6 de l'ordonnance sur le travail au noir. 3 Les autorités adjudicatrices de marchés publics ou octroyant des aides financières sont tenues de vérifier qu'aucune sanction entrée en force n'est en vigueur à l'encontre de l'employeur ou de l'entreprise concernés.
+1 Le département prononce les sanctions prévues par l'article 13 de la loi fédérale sur le travail au noir. 2 Les sanctions entrées en force sont communiquées au Secrétariat d'Etat à l'économie, en vue de leur publication sur l'internet, conformément à l'article 6 de l'ordonnance sur le travail au noir. 3 Les autorités adjudicatrices de marchés publics ou octroyant des aides financières sont tenues de vérifier qu'aucune sanction entrée en force n'est en vigueur à l'encontre de l'employeur ou de l'entreprise concernés.
 
 ##### Art. 39E(4) Délégation <a id="art-39e"></a>
 
@@ -407,7 +406,7 @@ Recours à des tiers 1 En cas de nécessité, l'office peut mandater des tiers, 
 
 #### Art. 47 Recours <a id="art-47"></a>
 
-1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours à la Chambre administrative de la Cour de justice (8) dans les 30 jours dès leur notification. 2 La procédure est régie par la loi sur la procédure administrative, du 12 septembre 1985.
+1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice (8) dans les 30 jours dès leur notification. 2 La procédure est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 
 ### Section 3 Sanctions pénales
 
@@ -499,4 +498,6 @@ Modifications :
 
 18\. n.t. : rectification selon 7C/1, B 2 05 (1/1) 04.09.2018 04.09.2018
 
-19\. n.t. : rectification selon 7C/1, B 2 05 (1/1) 14.05.2019 14.05.2019
+19\. n.t. : 1/1 phr. 1 22.03.2019 18.05.2019
+
+20\. n.t. : rectification selon 7C/1, B 2 05 (1/1 phr. 1) 14.05.2019 14.05.2019
