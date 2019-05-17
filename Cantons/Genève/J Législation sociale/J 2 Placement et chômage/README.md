@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [J 2 05](J%202%2005%20Loi%20sur%20le%20service%20de%20l%E2%80%99emploi%20et%20la%20location%20de%20services%20%28LSELS%29.md) | Loi sur le service de l’emploi et la location de services | LSELS | 2004-05-15 | 2017-12-20 |
+| [J 2 05](J%202%2005%20Loi%20sur%20le%20service%20de%20l%E2%80%99emploi%20et%20la%20location%20de%20services%20%28LSELS%29.md) | Loi sur le service de l’emploi et la location de services | LSELS | 2004-05-15 | 2019-05-18 |
 | [J 2 05.01](J%202%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20le%20service%20de%20l%E2%80%99emploi%20et%20la%20location%20de%20services%20%28RSELS%29.md) | Règlement d’exécution de la loi sur le service de l’emploi et la location de services | RSELS | 2005-04-02 | 2019-05-14 |
 | [J 2 20](J%202%2020%20Loi%20en%20mati%C3%A8re%20de%20ch%C3%B4mage%20%28LMC%29.md) | Loi en matière de chômage | LMC | 2005-01-01 | 2018-09-04 |
 | [J 2 20.01](J%202%2020.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20en%20mati%C3%A8re%20de%20ch%C3%B4mage%20%28RMC%29.md) | Règlement d’exécution de la loi en matière de chômage | RMC | 2005-05-19 | 2019-05-14 |
