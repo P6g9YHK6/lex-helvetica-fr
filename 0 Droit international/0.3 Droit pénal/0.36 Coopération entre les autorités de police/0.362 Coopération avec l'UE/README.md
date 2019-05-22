@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 70](https://img.shields.io/badge/Actes-70-A3261F)
+![Actes: 71](https://img.shields.io/badge/Actes-71-A3261F)
 
 ## Actes
 
@@ -78,3 +78,4 @@
 | [0.362.380.079](0.362.380.079%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 1<sup>er</sup> septembre 2016 entre la Suisse et l'Union européenne concernant la reprise de la directive (UE) 2016/680 relative à la protection des personnes physiques à l'égard du traitement des données à caractère personnel à des fins de prévention et de détection des infractions pénales, d'enquêtes et de poursuites en la matière ou d'exécution de sanctions pénales (Développement de l'acquis de Schengen) |  | 2019-01-18 | 2019-01-18 ([RO 2019 357](https://fedlex.data.admin.ch/eli/oc/2019/61)) |
 | [0.362.380.080](0.362.380.080%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 16 janvier 2019 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2018/1806 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa pour franchir les frontières extérieures (Développement de l'acquis de Schengen) |  | 2019-01-16 | 2019-01-16 ([RO 2019 575](https://fedlex.data.admin.ch/eli/oc/2019/97)) |
 | [0.362.380.081](0.362.380.081%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 29 avril 2019 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2019/592 modifiant le règlement (UE) 2018/1806 fixant la liste des pays tiers dont les ressortissants sont soumis à l'obligation de visa pour franchir les frontières extérieures (Développement de l'acquis de Schengen) |  | 2019-04-29 | 2019-04-29 ([RO 2019 1403](https://fedlex.data.admin.ch/eli/oc/2019/274)) |
+| [0.362.380.082](0.362.380.082%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 16 juin 2017 entre la Suisse et l'Union européenne concernant la reprise de la directive (UE) 2017/853 modifiant la directive 91/477/CEE relative au contrôle de l'acquisition et de la détention d'armes (Développement de l'acquis de Schengen) |  | 2019-05-23 | 2019-05-23 ([RO 2019 2415](https://fedlex.data.admin.ch/eli/oc/2019/449)) |
