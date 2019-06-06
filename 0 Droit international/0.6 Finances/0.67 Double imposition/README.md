@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 126](https://img.shields.io/badge/Actes-126-A3261F)
+![Actes: 127](https://img.shields.io/badge/Actes-127-A3261F)
 
 ## Actes
 
@@ -134,3 +134,4 @@
 | [0.672.978.51](0.672.978.51%20Convention%20avec%20la%20R%C3%A9publique%20du%20Venezuela%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 20 décembre 1996 entre la Confédération suisse et la République du Venezuela en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.) |  | 1997-12-23 | 1997-12-23 ([RO 2000 2156](https://fedlex.data.admin.ch/eli/oc/2000/335)) |
 | [0.672.978.55](0.672.978.55%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Venezuela%20en%20vue%20d%27%C3%A9viter%20la%20double%20imposition%E2%80%A6%20%281985%29.md) | Accord du 7 novembre 1985 entre le Conseil fédéral suisse et le Gouvernement de la République du Venezuela en vue d'éviter la double imposition en matière de transports aériens |  | 1986-03-17 | 1986-03-17 ([RO 1986 800](https://fedlex.data.admin.ch/eli/oc/1986/800_800_800)) |
 | [0.672.978.91](0.672.978.91%20Convention%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20socialiste%20du%20Vietnam%20en%20vue%20d%27%C3%A9viter%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 6 mai 1996 entre le Conseil fédéral suisse et le Gouvernement de la République socialiste du Vietnam en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.) |  | 1997-10-12 | 1997-10-12 ([RO 2000 2121](https://fedlex.data.admin.ch/eli/oc/2000/324)) |
+| [0.672.982.31](0.672.982.31%20Convention%20avec%20la%20R%C3%A9publique%20de%20Zambie%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%20en%20mati%C3%A8re%E2%80%A6%20%282017%29.md) | Convention du 29 août 2017 entre la Confédération suisse et la République de Zambie en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et de prévenir la fraude et l'évasion fiscales |  | 2019-06-07 | 2019-06-07 ([RO 2019 2427](https://fedlex.data.admin.ch/eli/oc/2019/451)) |
