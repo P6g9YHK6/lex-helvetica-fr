@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,5 +13,4 @@
 | [221.315](221.315%20LOI%20sur%20l%27utilisation%20d%27une%20formule%20officielle%20au%20changement%20de%20locataire%20%28LFOCL%29.md) | LOI sur l'utilisation d'une formule officielle au changement de locataire | LFOCL | 1993-08-01 | 1993-08-01 |
 | [221.315.1](221.315.1%20ARR%C3%8AT%C3%89%20sur%20l%27obligation%20de%20l%27utilisation%20de%20la%20formule%20officielle%20au%20changement%20de%20locataire%E2%80%A6%20%28ALFOCL%29.md) | ARRÊTÉ sur l'obligation de l'utilisation de la formule officielle au changement de locataire pour l'année 2023 | ALFOCL | 2001-08-01 | 2014-04-01 |
 | [221.317](221.317%20LOI%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20contrats-cadres%20de%20baux%20%C3%A0%20loyer%20et%20leur%E2%80%A6%20%28LVLCBD%29.md) | LOI d'application de la loi fédérale du 23 juin 1995 sur les contrats-cadres de baux à loyer et leur déclaration de force obligatoire générale | LVLCBD | 1997-11-21 | 1997-11-21 |
-| [221.317.1.0](221.317.1.0%20ARR%C3%8AT%C3%89%20d%C3%A9clarant%20de%20force%20obligatoire%20g%C3%A9n%C3%A9rale%20le%20contrat-cadre%20de%20baux%20%C3%A0%20loyer%20comprenant%E2%80%A6%20%28AFCBD%29.md) | ARRÊTÉ déclarant de force obligatoire générale le contrat-cadre de baux à loyer comprenant les dispositions paritaires romandes et les règles et usages locatifs du Canton de Vaud | AFCBD | 2008-07-31 | 2008-07-31 |
 | [221.317.1_2014](221.317.1_2014%20ARR%C3%8AT%C3%89%20d%C3%A9clarant%20de%20force%20obligatoire%20g%C3%A9n%C3%A9rale%20le%20contrat-cadre%20de%20baux%20%C3%A0%20loyer%20comprenant%E2%80%A6.md) | ARRÊTÉ déclarant de force obligatoire générale le contrat-cadre de baux à loyer comprenant les dispositions paritaires romandes et les règles et usages locatifs du Canton de Vaud |  | 2001-11-30 | 2014-07-31 |
