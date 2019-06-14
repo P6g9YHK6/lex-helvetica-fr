@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2017-10-21"
+version_date: "2019-06-15"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -1097,9 +1097,9 @@ L’Etat prend en compte les exigences de la solidarité intergénérationnelle 
 
 #### Section 13 Culture, patrimoine et loisirs
 
-##### Art. 216 Art et culture <a id="art-216"></a>
+##### Art. 216(5) Art et culture <a id="art-216"></a>
 
-1 L’Etat promeut la création artistique et l’activité culturelle. Il assure leur diversité et leur accessibilité. 2 A cette fin, il met à disposition des moyens, des espaces et des instruments de travail adéquats. 3 Il encourage les échanges culturels.
+1 L'Etat promeut la création artistique et l'activité culturelle. Il garantit leur diversité, leur accessibilité et leur enseignement. Il encourage les échanges culturels. 2 A cette fin, il met à disposition des moyens, des espaces et des instruments de travail adéquats. 3 Le canton coordonne une politique culturelle cohérente sur le territoire, en concertation avec les communes. Les acteurs culturels sont consultés. 4 Le canton et les communes élaborent et mettent en œuvre une stratégie de cofinancement pour la création artistique et les institutions culturelles.
 
 ##### Art. 217 Patrimoine culturel <a id="art-217"></a>
 
@@ -1219,3 +1219,5 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 ##### 3. n.t. : 55/5 25.09.2016 22.10.2016
 
 ##### 4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 24.09.2017 21.10.2017
+
+##### 5. n.t. : 216 19.05.2019 15.06.2019

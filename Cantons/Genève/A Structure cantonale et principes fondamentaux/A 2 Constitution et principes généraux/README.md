@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [A 2 00](A%202%2000%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst-GE%29.md) | Constitution de la République et canton de Genève | Cst-GE | 2005-06-02 | 2017-10-21 |
+| [A 2 00](A%202%2000%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst-GE%29.md) | Constitution de la République et canton de Genève | Cst-GE | 2005-06-02 | 2019-06-15 |
 | [A 2 04](A%202%2004%20Loi-cadre%20sur%20la%20r%C3%A9partition%20des%20t%C3%A2ches%20entre%20les%20communes%20et%20le%20canton%20%28LRT%29.md) | Loi-cadre sur la répartition des tâches entre les communes et le canton | LRT | 2015-11-21 | 2015-11-21 |
 | [A 2 04.03](A%202%2004.03%20R%C3%A8glement%20sur%20le%20fonds%20de%20r%C3%A9gulation%20dans%20le%20cadre%20de%20la%20r%C3%A9forme%20de%20la%20r%C3%A9partition%20des%20t%C3%A2ches%E2%80%A6%20%28RFRRT%29.md) | Règlement sur le fonds de régulation dans le cadre de la réforme de la répartition des tâches entre les communes et le canton | RFRRT | 2016-08-31 | 2018-09-04 |
 | [A 2 05](A%202%2005%20Loi%20sur%20la%20r%C3%A9partition%20des%20t%C3%A2ches%20entre%20les%20communes%20et%20le%20canton%20%281er%20train%2C%20LRT-1%29.md) | Loi sur la répartition des tâches entre les communes et le canton (1er train) | LRT-1 | 2017-01-01 | 2019-05-14 |
