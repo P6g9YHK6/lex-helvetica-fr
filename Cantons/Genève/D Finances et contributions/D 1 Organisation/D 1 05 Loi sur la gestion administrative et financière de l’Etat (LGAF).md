@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2018-01-27"
+version_date: "2019-06-19"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -34,7 +34,7 @@ La présente loi doit permettre aux entités relevant de son champ d'application
 
 #### Art. 2 Objet <a id="art-2"></a>
 
-La présente loi régit la gestion et la planification financières, les autorisations de dépenses, la présentation des états financiers, le contrôle interne, les compétences en matière financière et la statistique financière.
+La présente loi régit la gestion et la planification financières, les autorisations de dépenses, la présentation des états financiers, le système de contrôle interne (4), les compétences en matière financière et la statistique financière.
 
 #### Art. 3 Champ d'application <a id="art-3"></a>
 
@@ -340,16 +340,16 @@ Les subventions d'investissement sont des montants alloués par l'Etat, liés à
 
 1 Dans le but d’appliquer les principes de gestion mentionnés dans la présente loi, les entités assujetties doivent instaurer un système de contrôle interne adapté à leurs missions et à leur structure, sous réserve des dispositions particulières qui leur sont applicables. 2 L'instauration et la maintenance du système de contrôle interne, selon un référentiel généralement admis, incombent aux entités administratives elles-mêmes, soit à leurs directions.
 
-### Art. 52 Contrôle interne transversal <a id="art-52"></a>
+### Art. 52 Système de contrôle interne transversal(4) <a id="art-52"></a>
 
-1 Le système de contrôle interne de l'administration cantonale est complété par un contrôle transversal en matière de :
+1 Le système de contrôle interne de l'administration cantonale est complété par un système de contrôle interne transversal (4) en matière de :
 
 - a) flux comptables et financiers;
 - b) gestion des ressources humaines;
 - c) bâtiments et logistique;
 - d) systèmes d'information.
 
-2 Un contrôle interne transversal est institué aux fins de fixer des exigences minimales applicables à l'instauration d'un système de contrôle interne par l'administration cantonale. 3 La mise en place et la maintenance du contrôle interne transversal incombent au Conseil d'Etat, qui peut déléguer cette tâche aux 4 offices transversaux chargés de la gestion transversale des finances, des ressources humaines, des bâtiments et des systèmes d’informations.
+2 Un système de contrôle interne transversal (4) est institué aux fins de fixer des exigences minimales applicables à l'instauration d'un système de contrôle interne par l'administration cantonale. 3 La mise en place et la maintenance du système de contrôle interne transversal (4) incombent au Conseil d'Etat, qui peut déléguer cette tâche aux 4 offices transversaux chargés de la gestion transversale des finances, des ressources humaines, des bâtiments et des systèmes d’informations.
 
 ### Art. 53 Système de gestion des risques <a id="art-53"></a>
 
@@ -431,7 +431,7 @@ Les départements et entités assujetties à la présente loi ont notamment les 
 - b) garantir la bonne organisation de la comptabilité et du contrôle de gestion départementaux au sens de la présente loi et de ses dispositions d'exécution;
 - c) tenir et mettre à jour les inventaires prévus par la présente loi;
 - d) appliquer les directives transversales édictées en application de la présente loi;
-- e) instaurer, appliquer et tenir à jour le système départemental de contrôle interne;
+- e) instaurer, appliquer et tenir à jour le système de contrôle interne départemental (4);
 - f) instaurer, appliquer et tenir à jour le contrôle de gestion départemental.
 
 ## Chapitre XI Dispositions finales et transitoires
@@ -460,6 +460,16 @@ Sont abrogées :
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
+### Art. 68(3) Dispositions transitoires relatives à la mise en œuvre de la loi fédérale relative à la réforme fiscale et au financement de l’AVS (RFFA) <a id="art-68"></a>
+
+Modification du 31 janvier 2019 Afin d’accompagner la mise en œuvre de la loi fédérale relative à la réforme fiscale et au financement de l’AVS (ci-après : RFFA), les dispositions suivantes sont applicables selon les modalités définies ci-après :
+
+- a) les articles 12 et 13, alinéa 3, ne sont pas applicables aux budgets 2020 à 2027. La réserve conjoncturelle est dissoute au 1 er janvier 2020 et sa reconstitution est effectuée à partir du 1er janvier 2028;
+- b) la démonstration du retour à un excédent de revenus prescrite à l’article 12, alinéa 4, est effectuée sans tenir compte des effets induits par RFFA sur les exercices 2020 à
+- 2027. Ces effets sont toutefois calculés et présentés séparément à titre d’information sur le risque dans les plans financiers quadriennaux concernés;
+- c) l’article 14, alinéa 1, lettre a, n’est pas applicable aux budgets 2020 à 2027. Le déficit budgétaire admissible est toutefois limité à 372 millions de francs en 2020, ce montant étant graduellement réduit à raison de 23,25 millions de francs par année, jusqu’à 2027 y compris. Le budget 2028 ne présente pas d’excédent de charges. En cas d’excédent de charges au budget dépassant ces montants, la procédure de mesures d’assainissement obligatoires au sens de l’article 14, alinéa 1, lettre a, doit être initiée;
+- d) l’article 14, alinéa 1, lettre b, n’est pas applicable aux exercices consécutifs 2020 à 2022, 2021 à 2023, 2022 à 2024, 2023 à 2025, 2024 à 2026 et 2025 à 2027.
+
 ### RSG Intitulé Date d'adoption Entrée en vigueur
 
 04.10.2013 01.01.2014
@@ -471,3 +481,5 @@ Modifications :
 | 1. n.t. : 58/h, 58/i | 22.04.2016 | 18.06.2016 |
 |---|---|---|
 | 2. n. : 42/4 | 24.11.2017 | 27.01.2018 |
+| 3. n. : 68 | 31.01.2019 | 15.06.2019 |
+| 4. n.t. : rectification selon 7C/1, B 2 05 (2, 52 (note), 52/1 phr. 1, 52/2, 52/3, 62/e) | 19.06.2019 | 19.06.2019 |
