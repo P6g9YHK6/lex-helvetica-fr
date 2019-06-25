@@ -17,4 +17,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.230](0.230%20Convention%20instituant%20l%27Organisation%20Mondiale%20de%20la%20Propri%C3%A9t%C3%A9%20Intellectuelle%20%281967%29.md) | Convention du 14 juillet 1967 instituant l'Organisation Mondiale de la Propriété Intellectuelle |  | 1970-04-26 | 2016-02-24 ([RO 2016 769](https://fedlex.data.admin.ch/eli/oc/2016/147)) |
+| [0.230](0.230%20Convention%20instituant%20l%27Organisation%20Mondiale%20de%20la%20Propri%C3%A9t%C3%A9%20Intellectuelle%20%281967%29.md) | Convention du 14 juillet 1967 instituant l'Organisation Mondiale de la Propriété Intellectuelle |  | 1970-04-26 | 2019-06-26 ([RO 1970 601](https://fedlex.data.admin.ch/eli/oc/1970/600_601_601)) |
