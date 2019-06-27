@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -22,6 +22,7 @@
 | [612.7](612.7%20Loi%20sur%20le%20financement%20de%20la%203%20e%20correction%20du%20Rh%C3%B4ne%20%28LFinR3%29.md) | Loi sur le financement de la 3 e correction du Rhône | LFinR3 | 2019-05-01 | 2019-05-01 ([VS 2019-037](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/612/pdf_file)) |
 | [613.1](613.1%20Loi%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20intercommunale%20%28LPFI%29.md) | Loi sur la péréquation financière intercommunale | LPFI | 2012-01-01 | 2012-01-01 |
 | [613.100](613.100%20Ordonnance%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20intercommunale%20%28OPFI%29.md) | Ordonnance sur la péréquation financière intercommunale | OPFI | 2005-07-01 | 2012-01-01 |
+| [613.104](613.104%20Arr%C3%AAt%C3%A9%20fixant%20les%20montants%20de%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20intercommunale%202027.md) | Arrêté fixant les montants de la péréquation financière intercommunale 2027 |  | 2019-06-28 | 2019-06-28 ([VS 2019-052](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/642/pdf_file)) |
 | [614.100](614.100%20R%C3%A8glement%20concernant%20l%27Inspection%20cantonale%20des%20finances%20%28RICF%29.md) | Règlement concernant l'Inspection cantonale des finances | RICF | 1995-09-29 | 1995-09-29 |
 | [616.1](616.1%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1996-05-01 | 2011-01-01 |
 | [616.100](616.100%20Ordonnance%20sur%20les%20subventions.md) | Ordonnance sur les subventions |  | 1996-05-01 | 2015-10-09 |
