@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [751.0](751.0%20Loi%20d%27introduction%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20g%C3%A9oinformation%20%28LG%C3%A9o%29%20-%20loi%20cantonale%E2%80%A6%20%28LCG%C3%A9o%29.md) | Loi d'introduction de la législation fédérale sur la géoinformation (LGéo): loi cantonale sur la géoinformation | LCGéo | 2011-06-01 | 2011-06-01 |
-| [751.01](751.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20la%20g%C3%A9oinformation%20%28RLCG%C3%A9o%29.md) | Règlement d'exécution de la loi cantonale sur la géoinformation | RLCGéo | 2017-01-01 | 2017-01-01 |
+| [751.01](751.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20cantonale%20sur%20la%20g%C3%A9oinformation%20%28RLCG%C3%A9o%29.md) | Règlement d'exécution de la loi cantonale sur la géoinformation | RLCGéo | 2017-01-01 | 2019-07-01 |
