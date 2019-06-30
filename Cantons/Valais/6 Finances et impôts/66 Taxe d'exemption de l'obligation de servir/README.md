@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [660.1](660.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20taxe%20d%27exemption%20de%20l%27obligation%20de%20servir%20%28LALTEO%29.md) | Loi d'application de la loi fédérale sur la taxe d'exemption de l'obligation de servir | LALTEO | 2004-01-01 | 2004-01-01 |
+| [660.1](660.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20taxe%20d%27exemption%20de%20l%27obligation%20de%20servir%20%28LALTEO%29.md) | Loi d'application de la loi fédérale sur la taxe d'exemption de l'obligation de servir | LALTEO | 2004-01-01 | 2019-07-01 ([VS 2019-085](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/702/pdf_file)) |
