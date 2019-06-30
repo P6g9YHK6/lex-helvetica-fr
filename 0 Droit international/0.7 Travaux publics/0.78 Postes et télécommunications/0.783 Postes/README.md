@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.783.51](0.783.51%20Constitution%20de%20l%27Union%20postale%20universelle%20%281964%29.md) | Constitution de l'Union postale universelle du 10 juillet 1964 |  | 1966-01-01 | 2018-01-01 ([RO 2018 5401](https://fedlex.data.admin.ch/eli/oc/2018/815)) |
-| [0.783.511](0.783.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Union%20postale%20universelle%20%282012%29.md) | Règlement général du 11 octobre 2012 de l'Union postale universelle |  | 2014-01-01 | 2014-01-01 ([RO 2019 2005](https://fedlex.data.admin.ch/eli/oc/2019/366)) |
+| [0.783.511](0.783.511%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20de%20l%27Union%20postale%20universelle%20%282012%29.md) | Règlement général du 11 octobre 2012 de l'Union postale universelle |  | 2014-01-01 | 2019-07-01 ([RO 2019 2099](https://fedlex.data.admin.ch/eli/oc/2019/385)) |
 | [0.783.52](0.783.52%20Convention%20postale%20universelle%20%282016%29.md) | Convention postale universelle du 6 octobre 2016 |  | 2018-01-01 | 2018-01-01 ([RO 2018 5415](https://fedlex.data.admin.ch/eli/oc/2018/817)) |
 | [0.783.523](0.783.523%20Arrangement%20concernant%20les%20services%20postaux%20de%20paiement%20%282016%29.md) | Arrangement du 6 octobre 2016 concernant les services postaux de paiement |  | 2018-01-01 | 2018-01-01 ([RO 2018 5417](https://fedlex.data.admin.ch/eli/oc/2018/818)) |
 | [0.783.53](0.783.53%20Accord%20entre%20l%27Organisation%20des%20Nations%20Unies%20et%20l%27Union%20postale%20universelle%20%281947%29.md) | Accord du 4 juillet 1947 entre l'Organisation des Nations Unies et l'Union postale universelle |  | 1948-07-01 | 1948-07-01 ([RO 1948 613](https://fedlex.data.admin.ch/eli/oc/1948/630_613_573)) |
