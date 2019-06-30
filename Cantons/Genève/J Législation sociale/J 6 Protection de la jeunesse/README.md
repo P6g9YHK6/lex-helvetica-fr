@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -18,4 +18,5 @@
 | [J 6 29](J%206%2029%20Loi%20sur%20les%20structures%20d%27accueil%20de%20la%20petite%20enfance%20et%20sur%20l%27accueil%20familial%20de%20jour%20%28LSAPE%29.md) | Loi sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour | LSAPE | 2004-01-10 | 2018-09-04 |
 | [J 6 29.01](J%206%2029.01%20R%C3%A8glement%20sur%20les%20structures%20d%27accueil%20de%20la%20petite%20enfance%20et%20sur%20l%27accueil%20familial%20de%20jour%20%28RSAPE%29.md) | Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour | RSAPE | 2005-12-29 | 2018-09-12 |
 | [J 6 30.01](J%206%2030.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20concernant%20l%E2%80%99attribution%20de%20subventions%20aux%20institutions%E2%80%A6%20%28RASIEP%29.md) | Règlement d’application de la loi concernant l’attribution de subventions aux institutions recevant des enfants d’âge préscolaire | RASIEP | 1989-06-01 | 2013-05-01 |
+| [J 6 32](J%206%2032%20Loi%20sur%20l%E2%80%99accueil%20%C3%A0%20journ%C3%A9e%20continue%20%28LAJC%29.md) | Loi sur l’accueil à journée continue | LAJC | 2019-07-01 | 2019-07-01 |
 | [J 6 35.01](J%206%2035.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20coordination%2C%20le%20contr%C3%B4le%20et%20l%E2%80%99octroi%20de%20subventions%E2%80%A6%20%28RCSIES%29.md) | Règlement d’application de la loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes | RCSIES | 1994-11-10 | 2018-08-01 |
