@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [747.224.111](747.224.111%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin du 1<sup>er</sup> décembre 1993 |  | 1995-01-01 | 2018-12-01 ([RO 2018 963](https://fedlex.data.admin.ch/eli/oc/2018/136)) |
+| [747.224.111](747.224.111%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin du 1<sup>er</sup> décembre 1993 |  | 1995-01-01 | 2019-07-01 ([RO 2019 437](https://fedlex.data.admin.ch/eli/oc/2019/77)) |
 | [747.224.111.1](747.224.111.1%20Ordonnance%20mettant%20en%20vigueur%20le%20r%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Ordonnance du 10 juin 1994 mettant en vigueur le règlement de police pour la navigation du Rhin |  | 1995-01-01 | 2008-01-01 ([RO 2007 7069](https://fedlex.data.admin.ch/eli/oc/2007/924)) |
 | [747.224.111.2](747.224.111.2%20R%C3%A8glement%20de%20police%20pour%20la%20navigation%20du%20Rhin.md) | Règlement de police pour la navigation du Rhin |  | 1995-10-01 | 2007-01-01 ([RO 2006 3043](https://fedlex.data.admin.ch/eli/oc/2006/472)) |
 | [747.224.121](747.224.121%20Ordonnance%20du%20DETEC%20portant%20mise%20en%20vigueur%20du%20r%C3%A8glement%20relatif%20au%20personnel%20de%20la%20navigation%E2%80%A6%20%282010%29.md) | Ordonnance du DETEC du 11 juin 2010 portant mise en vigueur du règlement relatif au personnel de la navigation sur le Rhin |  | 2011-07-01 | 2018-10-07 ([RO 2018 2681](https://fedlex.data.admin.ch/eli/oc/2018/391)) |
