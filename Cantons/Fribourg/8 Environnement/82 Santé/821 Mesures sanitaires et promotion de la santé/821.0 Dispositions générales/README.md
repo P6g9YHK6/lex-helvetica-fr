@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -26,4 +26,3 @@
 | [821.0.51](821.0.51%20Ordonnance%20concernant%20la%20mise%20en%20service%20d%27%C3%A9quipements%20techniques%20lourds%20et%20d%27autres%20%C3%A9quipements%E2%80%A6.md) | Ordonnance concernant la mise en service d'équipements techniques lourds et d'autres équipements de médecine de pointe |  | 2016-03-14 | 2018-01-01 ([FR 2017_112](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5051/pdf_file)) |
 | [821.0.61](821.0.61%20Ordonnance%20fixant%20le%20tarif%20des%20%C3%A9moluments%20relatifs%20%C3%A0%20l%27application%20de%20la%20loi%20sur%20la%20sant%C3%A9.md) | Ordonnance fixant le tarif des émoluments relatifs à l'application de la loi sur la santé |  | 2011-07-01 | 2013-01-01 ([FR 2012_115](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3575/pdf_file)) |
 | [821.0.81](821.0.81%20Ordonnance%20fixant%20l%27organisation%20de%20la%20m%C3%A9decine%20scolaire%20%C3%A0%20l%27%C3%A9cole%20enfantine.md) | Ordonnance fixant l'organisation de la médecine scolaire à l'école enfantine |  | 2004-09-01 | 2008-01-01 ([FR 2007_117](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1101/pdf_file)) |
-| [821.0.82](821.0.82%20Ordonnance%20fixant%20l%27organisation%20de%20la%20m%C3%A9decine%20scolaire%20%C3%A0%20l%27%C3%A9cole%20primaire.md) | Ordonnance fixant l'organisation de la médecine scolaire à l'école primaire |  | 2005-02-01 | 2006-09-01 |
