@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2019-05-14"
+version_date: "2019-07-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -81,8 +81,8 @@ Les députés peuvent visiter un établissement scolaire après autorisation du 
 1 Chaque commune doit avoir au moins une école du degré primaire, le Conseil d’Etat pouvant autoriser plusieurs communes à s’associer pour cela. 2 Les communes fournissent les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement régulier et spécialisé, y compris celui de l’éducation physique et du sport, pour tous les élèves du degré primaire. Sur demande du département, et après concertation, les communes ou groupements de communes mettent également à disposition des locaux pour le service dentaire scolaire.(6) 3 L’emplacement, les plans et le mobilier doivent être approuvés par le département. 4 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des bâtiments. 5 Les frais d’entretien de l’immeuble et du mobilier, la conciergerie, les travaux de nettoyage, le chauffage et l’éclairage des écoles sont à la charge des communes où se trouvent les bâtiments. 6 Les locaux scolaires sont réservés aux prestations mentionnées ci-après et selon l’ordre de priorité suivant :
 
 - a) à l’enseignement officiel, régulier et spécialisé;
-- b) aux activités organisées dans le cadre de l’accueil parascolaire, au sens des articles 108 et suivants de la présente loi;
-- c) aux enseignements délégués, soit les cours d’enseignements artistiques délégués au sens de la présente loi et les cours de langues et de culture d’origine. 7 Chaque commune gère, pour le surplus, ses locaux scolaires, le cas échéant en collaboration avec le département. 8 Les autorités communales doivent tout leur concours au département, en veillant à l’observation des prescriptions relatives à l’enseignement obligatoire, au bon état des locaux et du matériel, à l’horaire scolaire, au bien-être des enfants et à la discipline extérieure des élèves. Elles doivent en particulier signaler au département toutes les infractions aux lois et règlements. 9 Les autorités communales peuvent visiter un établissement scolaire après autorisation du département.
+- b) aux activités organisées dans le cadre de l’accueil à journée continue, au sens de la loi sur l’accueil à journée continue, du 22 mars 2019; (8)
+- c) aux enseignements délégués, soit les cours d’enseignements artistiques délégués au sens de la présente loi et les cours de langues et de culture d’origine. 7 Chaque commune gère, pour le surplus, ses locaux scolaires, le cas échéant en collaboration avec le département. 8 Les autorités communales doivent tout leur concours au département, en veillant à l’observation des prescriptions relatives à l’enseignement obligatoire, au bon état des locaux et du matériel, à l’horaire scolaire, au bien-être des enfants et à la discipline extérieure des élèves. Elles doivent en particulier signaler au département toutes les infractions aux lois et règlements. 9 Les autorités communales peuvent visiter un établissement scolaire après autorisation du département. 10 L’accueil à journée continue des élèves du degré primaire de l’enseignement public est de la compétence exclusive des communes, conformément à la loi sur la répartition des tâches entre les communes et le canton (1er train), du 18 mars 2016, et à la loi sur l’accueil à journée continue, du 22 mars 2019. (8)
 
 ### Art. 9 Commissions consultatives <a id="art-9"></a>
 
@@ -591,7 +591,7 @@ Les filières de formation du degré tertiaire B sont confiées aux centres de f
 
 ### Art. 104 Rôle du département et d’autres départements <a id="art-104"></a>
 
-1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000. 2 Demeurent réservées les compétences dévolues au département de la sécurité, de l’emploi et de la santé (8), en application de la loi sur la formation professionnelle, du 15 juin 2007.
+1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000. 2 Demeurent réservées les compétences dévolues au département de la sécurité, de l’emploi et de la santé (9), en application de la loi sur la formation professionnelle, du 15 juin 2007.
 
 ### Art. 105 Financement <a id="art-105"></a>
 
@@ -610,40 +610,9 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 
 1 L’utilisation des médias, images et technologies de l’information et de la communication (MITIC) et leurs accès dans les écoles sont réglés dans des directives du département. 2 Le département prend toutes les mesures adéquates pour assurer la gestion du parc informatique et son évolution, le contrôle et la valorisation de l’utilisation des médias, images et technologies de l’information et de la communication par les élèves. 3 Dans ce but, il actualise régulièrement les directives destinées aux enseignants et aux élèves et met en place des outils pour favoriser l’utilisation pédagogique des médias, images et technologies de l’information et de la communication et pour éviter des dérives, notamment l’accès à des sites et des réseaux Internet sans rapport avec l’activité scolaire. 4 Il organise des actions d’accompagnement au changement et de formation pour les enseignants, de formation et de prévention pour les élèves, et d’information pour les parents ainsi que de prospective pour l’usage pédagogique des médias, images et technologie de l’information et de la communication.
 
-## Chapitre XVI Animation parascolaire
+## Chapitre XVI(8)
 
-### Art. 108 Groupement pour l’animation parascolaire <a id="art-108"></a>
-
-1 Le canton et les communes intéressées constituent un groupement pour l’animation parascolaire (ci-après : groupement). 2 L’arrêté du Conseil d’Etat agréant la constitution du groupement confère à ce dernier le caractère de corporation de droit public.
-
-### Art. 109 Définition <a id="art-109"></a>
-
-1 Le groupement prend en charge les élèves du degré primaire scolarisés dans les communes membres du groupement durant les jours scolaires, à midi, l’après-midi et selon les besoins du matin. 2 Les activités parascolaires de l’après-midi sont destinées aux élèves des 5 premières années au moins de l’école primaire.
-
-### Art. 110 Mission <a id="art-110"></a>
-
-1 Le groupement a une mission éducative complémentaire à celles de la famille, de l’école et des activités périscolaires. 2 Les activités parascolaires contribuent au développement harmonieux des enfants dans un cadre sécurisant. Elles jouent ainsi un rôle de prévention et d’intégration par un encadrement de qualité.
-
-### Art. 111 Organisation <a id="art-111"></a>
-
-1 Les articles 51 à 60 et 91, alinéa 1, lettre g, de la loi sur l'administration des communes, du 13 avril 1984, s'appliquent par analogie. (2) 2 Les organes du groupement sont :
-
-- a) le conseil, organe suprême du groupement, responsable de sa politique générale;
-- b) le comité, responsable de la gestion administrative et financière du groupement ainsi que du maintien de la qualité de la prise en charge sur le plan éducatif;
-- c) la direction en la personne d’un directeur général ou d’une directrice générale. 3 Les statuts du groupement précisent les principes d’admission aux activités parascolaires ainsi que ceux relatifs à l’exclusion. 4 Les statuts sont soumis à l'approbation du Conseil d'Etat. (2)
-
-### Art. 112 Dispositions relatives au statut du personnel <a id="art-112"></a>
-
-1 Le groupement constitue l’employeur unique du personnel parascolaire qui est régi par un statut qui lui est propre. 2 L’organe exécutif du groupement est notamment compétent pour prendre les décisions suivantes :
-
-- a) suspension de l’augmentation annuelle en cas de prestations insuffisantes;
-- b) suspension provisoire;
-- c) licenciement pour justes motifs et pour prestations insuffisantes;
-- d) résiliation des rapports de service pour suppression d’emploi et pour invalidité. 3 Conformément au statut de la fonction d’animateur parascolaire, toutes ces mesures sont précédées d’une enquête dont les résultats sont communiqués à l’intéressé; celui-ci a le droit d’être entendu avant toute décision. 4 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.(3)
-
-### Art. 113(2) Financement <a id="art-113"></a>
-
-1 Le budget du groupement comprend une contribution parentale, tenant compte de la situation sociale et économique des familles. Toutefois, aucun enfant ne doit être exclu des activités parascolaires en raison des ressources modestes de ses parents ou de son répondant ou sa répondante. 2 Les contributions des communes couvrent les dépenses du groupement, après déduction des différentes recettes. Ces contributions sont réparties entre les communes selon un principe de solidarité défini par le groupement.
+## [Art. 108, 109, 110, 111, 112, 113](8)
 
 ## Chapitre XVII Dispositions propres aux élèves
 
@@ -816,7 +785,11 @@ Le Conseil d’Etat peut instaurer un recours préalable hiérarchique pour les 
 
 ### Art. 147(1) Proposition de réintégration par la chambre administrative de la Cour de justice et réintégration <a id="art-147"></a>
 
-1 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration. 2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. 3 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est non nommé, l’indemnité ne peut être supérieure à 6 mois.
+1 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement ne repose pas sur un motif fondé, elle ordonne à l’autorité
+
+2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement est contraire au droit, elle peut proposer à l’autorité
+
+3 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est non nommé, l’indemnité ne peut être supérieure à 6 mois.
 
 ## Chapitre XIX Dispositions finales et transitoires
 
@@ -851,4 +824,9 @@ Modifications :
 | 5. n.t. : rectification selon 7C/1, B 2 05 (131/1) | 15.11.2017 | 15.11.2017 |
 | 6. n. : 33/4; n.t. : 8/2 | 01.03.2018 | 19.05.2018 |
 | 7. n.t. : rectification selon 7C/1, B 2 05 (5, 104/2, 116/3) | 18.02.2019 | 18.02.2019 |
-| 8. n.t. : rectification selon 7C/1, B 2 05 (104/2) | 14.05.2019 | 14.05.2019 |
+| 8. n. : 8/10; | 22.03.2019 | 01.07.2019 |
+
+n.t. : 8/6b; a. : chap. XVI, 108, 109, 110, 111, 112, 113
+
+| 9. n.t. : rectification selon 7C/1, B 2 05 (104/2) | 14.05.2019 | 14.05.2019 |
+|---|---|---|
