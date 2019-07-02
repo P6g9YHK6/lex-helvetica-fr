@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -21,7 +21,6 @@
 | [J 3 05.12](J%203%2005.12%20R%C3%A8glement%20fixant%20les%20forfaits%20journaliers%20des%20hospitalisations%20de%20jour%20aux%20H%C3%B4pitaux%E2%80%A6%20%28RFPND%29.md) | Règlement fixant les forfaits journaliers des hospitalisations de jour aux Hôpitaux universitaires de Genève pour les personnes non domiciliées dans le canton de Genève | RFPND | 2012-01-01 | 2019-03-27 |
 | [J 3 05.13](J%203%2005.13%20R%C3%A8glement%20fixant%20le%20tarif%20provisoire%20des%20prestations%20fournies%20par%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTPHUG-SP%29.md) | Règlement fixant le tarif provisoire des prestations fournies par les Hôpitaux universitaires de Genève dans le domaine des soins psychiatriques (régime sans convention) | RTPHUG-SP | 2014-01-01 | 2014-01-01 |
 | [J 3 05.14](J%203%2005.14%20R%C3%A8glement%20fixant%20les%20tarifs%20des%20prestations%20fournies%20par%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTHP-SSA-2012%29.md) | Règlement fixant les tarifs des prestations fournies par les hôpitaux privés non universitaires de Genève dans le domaine des soins somatiques aigus en 2012 (régime sans convention) | RTHP-SSA-2012 | 2012-01-01 | 2012-01-01 |
-| [J 3 05.15](J%203%2005.15%20R%C3%A8glement%20fixant%20le%20tarif%20provisoire%20des%20prestations%20fournies%20par%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTPEMS-LiMA%29.md) | Règlement fixant le tarif provisoire des prestations fournies par les établissements médico-sociaux (EMS) servant à diagnostiquer ou à traiter une maladie et ses conséquences, inscrites sur la liste des moyens et appareils (LiMA) (régime sans convention) | RTPEMS-LiMA | 2015-07-01 | 2015-07-01 |
 | [J 3 05.16](J%203%2005.16%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20actes%20professionnels%20chiropratiques%20usuels%20%C3%A0%20la%20charge%E2%80%A6%20%28RTCAC%29.md) | Règlement fixant le tarif-cadre des actes professionnels chiropratiques usuels à la charge de l’assurance obligatoire des soins | RTCAC | 1998-01-01 | 1998-01-01 |
 | [J 3 05.17](J%203%2005.17%20R%C3%A8glement%20fixant%20le%20tarif%20provisoire%20des%20prestations%20fournies%20par%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTPHUG-SSA%29.md) | Règlement fixant le tarif provisoire des prestations fournies par les Hôpitaux universitaires de Genève dans le domaine des soins somatiques aigus (régime sans convention) | RTPHUG-SSA | 2016-01-01 | 2016-01-01 |
 | [J 3 05.18](J%203%2005.18%20R%C3%A8glement%20fixant%20la%20valeur%20du%20point%20des%20prestations%20fournies%20par%20les%20physioth%C3%A9rapeutes%20%28RPPhysio%29.md) | Règlement fixant la valeur du point des prestations fournies par les physiothérapeutes | RPPhysio | 1999-01-01 | 1999-01-01 |

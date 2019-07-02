@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2018-05-01"
+version_date: "2019-07-03"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -65,7 +65,7 @@ Sont réputées autorités administratives au sens de l’article 1 :
 - b) la chancellerie d’Etat;
 - c) les départements;
 - d) les services de l’administration cantonale;
-- e) les institutions, corporations et établissements de droit public;(28)
+- e) les institutions, corporations et établissements de droit public;(29)
 - f) les autorités communales, les services et les institutions qui en dépendent;
 - g) les personnes, institutions et organismes investis du pouvoir de décision par le droit fédéral ou cantonal.
 
@@ -90,7 +90,7 @@ Ont qualité de partie les personnes dont les droits ou les obligations pourraie
 
 ### Art. 9 Représentation et assistance <a id="art-9"></a>
 
-1 Les parties, à moins qu’elles ne doivent agir personnellement ou que l’urgence ne le permette pas, peuvent se faire représenter par un conjoint, un partenaire enregistré, un ascendant ou un descendant majeur, respectivement par un avocat ou par un autre mandataire professionnellement qualifié pour la cause dont il s’agit.(14) 2 Sur demande, le représentant doit justifier ses pouvoirs par une procuration écrite. 3 Les collectivités, institutions et autres personnes de droit public peuvent en outre se faire représenter par les membres de leurs autorités ou organes ainsi que par les membres de leur personnel.(28) 4 Les parties peuvent également se faire assister dans toutes les phases de la procédure par 3 personnes au plus.
+1 Les parties, à moins qu’elles ne doivent agir personnellement ou que l’urgence ne le permette pas, peuvent se faire représenter par un conjoint, un partenaire enregistré, un ascendant ou un descendant majeur, respectivement par un avocat ou par un autre mandataire professionnellement qualifié pour la cause dont il s’agit.(14) 2 Sur demande, le représentant doit justifier ses pouvoirs par une procuration écrite. 3 Les collectivités, institutions et autres personnes de droit public peuvent en outre se faire représenter par les membres de leurs autorités ou organes ainsi que par les membres de leur personnel.(29) 4 Les parties peuvent également se faire assister dans toutes les phases de la procédure par 3 personnes au plus.
 
 ### Art. 10 Assistance juridique <a id="art-10"></a>
 
@@ -112,7 +112,7 @@ Toute personne peut porter à la connaissance des autorités des faits susceptib
 
 ### Art. 12 Pouvoir de décision <a id="art-12"></a>
 
-1 En l’absence de dispositions légales leur attribuant spécialement la compétence de statuer, les services des départements agissent sur délégation et prennent leurs décisions en tant qu’organes au nom et pour le compte du département auquel ils sont rattachés. 2 Il en va de même pour les décisions émanant des services de la chancellerie d’Etat et celles des institutions, établissements et corporations publics. Dans les cas des communes, les décisions prises par les services de l’administration communale sont assimilées à des décisions du conseil administratif ou du maire.(28) 3 L’autorité administrative hiérarchiquement supérieure ne peut évoquer une affaire traitée par une autorité subordonnée si cela a pour effet de priver les parties d’une possibilité de recours à une juridiction administrative.
+1 En l’absence de dispositions légales leur attribuant spécialement la compétence de statuer, les services des départements agissent sur délégation et prennent leurs décisions en tant qu’organes au nom et pour le compte du département auquel ils sont rattachés. 2 Il en va de même pour les décisions émanant des services de la chancellerie d’Etat et celles des institutions, établissements et corporations publics. Dans les cas des communes, les décisions prises par les services de l’administration communale sont assimilées à des décisions du conseil administratif ou du maire.(29) 3 L’autorité administrative hiérarchiquement supérieure ne peut évoquer une affaire traitée par une autorité subordonnée si cela a pour effet de priver les parties d’une possibilité de recours à une juridiction administrative.
 
 ### Art. 12A(7) Coordination <a id="art-12a"></a>
 
@@ -177,9 +177,8 @@ La procédure administrative est en principe écrite, toutefois si le règlement
 - a) la sécurité des communications;
 - b) la coordination avec les normes édictées par la Confédération;
 - c) la protection de la bonne foi. 3 L'autorité ne peut imposer la communication électronique aux parties ou aux tiers. Une partie peut renoncer en tout temps à la communication électronique. 4 Le Conseil d’Etat fixe, par voie réglementaire :
-- a) les domaines dans lesquels la communication électronique est admise;
-- b) le format de la communication électronique, qui peut être soumise à des exigences différentes selon les domaines;
-- c) les modalités d'obtention de l'accord des parties ou des tiers pour adopter la communication électronique. 5 Lorsque les parties et l’autorité utilisent la communication électronique, les exigences de la forme écrite et de la signature manuscrite posées par le droit cantonal ne s’appliquent pas. 6 La communication électronique ne s’applique pas à la procédure de recours (articles 57 à 89), ni à la procédure devant la chambre des assurances sociales de la Cour de justice (21) (articles 89A à 89I).
+- a) le format de la communication électronique, qui peut être soumise à des exigences différentes selon les domaines; (27)
+- b) les modalités d'obtention de l'accord des parties ou des tiers pour adopter la communication électronique. (27) 5 Lorsque les parties et l’autorité utilisent la communication électronique, les exigences de la forme écrite et de la signature manuscrite posées par le droit cantonal ne s’appliquent pas. 6 La communication électronique ne s’applique pas à la procédure de recours (articles 57 à 89), ni à la procédure devant la chambre des assurances sociales de la Cour de justice (21) (articles 89A à 89I).
 
 ### Art. 19 Maxime d’office <a id="art-19"></a>
 
@@ -488,7 +487,7 @@ Le recours n’est en outre pas recevable contre :
 
 ### Art. 65B(22) Conciliation en matière d’égalité <a id="art-65b"></a>
 
-1 Dans les procédures en matière d’égalité au sens de la loi fédérale en matière d’égalité entre femmes et hommes, du 24 mars 1995, il est procédé, dès réception du recours, à une tentative de conciliation, sauf si le recourant déclare d’emblée y renoncer. Les exigences de l’article 65, alinéa 2, ne sont pas applicables. 2 Si le recourant a renoncé à la tentative de conciliation prévue par l’alinéa 1, il peut, de même que toute partie si le recourant ne s’y oppose pas, demander jusqu’au terme de l’instruction du recours qu’il soit procédé à une telle tentative. 3 La conciliation est tentée par le Tribunal administratif de première instance, à qui le dossier est transmis sans délai à cet effet. 4 Le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de 2 juges assesseurs, un homme et une femme, de formation juridique. En dérogation à l’article 6, alinéa 1, lettre f, de la loi sur l’organisation judiciaire, du 26 septembre 2010, les juges assesseurs peuvent être pris parmi les juges conciliateurs-assesseurs, au sens de la loi sur le Tribunal des prud’hommes, du 11 février 2010.(27) 5 Les parties comparaissent en personne. Le Tribunal administratif de première instance s’efforce de les amener à un accord. Il peut proposer toute solution propre à régler le litige. La procédure est confidentielle. 6 Lorsque la tentative de conciliation aboutit, le Tribunal administratif de première instance consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des parties. Chaque partie en reçoit une copie. 7 La transaction a les effets d’une décision entrée en force. Sauf accord contraire, elle emporte retrait du recours. La juridiction administrative saisie du recours renonce dans la règle à condamner les parties à des frais, émoluments ou indemnités de procédure. 8 Lorsque la tentative de conciliation échoue, la juridiction administrative saisie du recours impartit au recourant un délai pour compléter son recours.
+1 Dans les procédures en matière d’égalité au sens de la loi fédérale en matière d’égalité entre femmes et hommes, du 24 mars 1995, il est procédé, dès réception du recours, à une tentative de conciliation, sauf si le recourant déclare d’emblée y renoncer. Les exigences de l’article 65, alinéa 2, ne sont pas applicables. 2 Si le recourant a renoncé à la tentative de conciliation prévue par l’alinéa 1, il peut, de même que toute partie si le recourant ne s’y oppose pas, demander jusqu’au terme de l’instruction du recours qu’il soit procédé à une telle tentative. 3 La conciliation est tentée par le Tribunal administratif de première instance, à qui le dossier est transmis sans délai à cet effet. 4 Le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de 2 juges assesseurs, un homme et une femme, de formation juridique. En dérogation à l’article 6, alinéa 1, lettre f, de la loi sur l’organisation judiciaire, du 26 septembre 2010, les juges assesseurs peuvent être pris parmi les juges conciliateurs-assesseurs, au sens de la loi sur le Tribunal des prud’hommes, du 11 février 2010.(28) 5 Les parties comparaissent en personne. Le Tribunal administratif de première instance s’efforce de les amener à un accord. Il peut proposer toute solution propre à régler le litige. La procédure est confidentielle. 6 Lorsque la tentative de conciliation aboutit, le Tribunal administratif de première instance consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des parties. Chaque partie en reçoit une copie. 7 La transaction a les effets d’une décision entrée en force. Sauf accord contraire, elle emporte retrait du recours. La juridiction administrative saisie du recours renonce dans la règle à condamner les parties à des frais, émoluments ou indemnités de procédure. 8 Lorsque la tentative de conciliation échoue, la juridiction administrative saisie du recours impartit au recourant un délai pour compléter son recours.
 
 ### Art. 65C(22) Conciliation hors procédure <a id="art-65c"></a>
 
@@ -741,6 +740,7 @@ n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3; a. : 21A, 63, 89H/5
 
 n.t. : 60/1b, 62/3, 65/3
 
-| 27. n.t. : 65B/4 | 25.11.2016 | 01.01.2018 |
+| 27. a. : 18A/4a (d. : 18A/4b-c >> 18A/4a-b) | 23.09.2016 | 03.07.2019 |
 |---|---|---|
-| 28. n.t. : 5/e, 9/3, 12/2 | 22.09.2017 | 01.05.2018 |
+| 28. n.t. : 65B/4 | 25.11.2016 | 01.01.2018 |
+| 29. n.t. : 5/e, 9/3, 12/2 | 22.09.2017 | 01.05.2018 |
