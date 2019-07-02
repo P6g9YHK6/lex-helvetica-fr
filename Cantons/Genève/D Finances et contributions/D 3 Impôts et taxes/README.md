@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
+![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
 
 ## Actes
 
@@ -27,7 +27,6 @@
 | [D 3 11](D%203%2011%20Loi%20relative%20%C3%A0%20la%20pr%C3%A9paration%20de%20l%27estimation%20des%20immeubles%20%28LPEI%29.md) | Loi relative à la préparation de l'estimation des immeubles | LPEI | 2006-01-01 | 2019-01-01 |
 | [D 3 15](D%203%2015%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20morales%20%28LIPM%29.md) | Loi sur l’imposition des personnes morales | LIPM | 2004-12-16 | 2018-09-04 |
 | [D 3 17](D%203%2017%20Loi%20de%20proc%C3%A9dure%20fiscale%20%28LPFisc%29.md) | Loi de procédure fiscale | LPFisc | 2002-01-01 | 2019-02-18 |
-| [D 3 17.03](D%203%2017.03%20R%C3%A8glement%20relatif%20aux%20d%C3%A9clarations%20d%27imp%C3%B4t%20%C3%A9tablies%20%C3%A0%20l%27aide%20d%27outils%20informatiques%20%28RDIOI%29.md) | Règlement relatif aux déclarations d'impôt établies à l'aide d'outils informatiques | RDIOI | 2006-10-05 | 2018-09-04 |
 | [D 3 17.04](D%203%2017.04%20R%C3%A8glement%20d%27application%20de%20l%27article%2034%20de%20la%20loi%20de%20proc%C3%A9dure%20fiscale%20%28RPFisc-34%29.md) | Règlement d'application de l'article 34 de la loi de procédure fiscale | RPFisc-34 | 2017-05-31 | 2018-09-04 |
 | [D 3 17.05](D%203%2017.05%20R%C3%A8glement%20d%27application%20de%20l%27article%2012%2C%20alin%C3%A9a%201%2C%20lettre%20k%2C%20de%20la%20loi%20de%20proc%C3%A9dure%20fiscale%20%28RPFisc-12%29.md) | Règlement d'application de l'article 12, alinéa 1, lettre k, de la loi de procédure fiscale | RPFisc-12 | 2018-03-24 | 2018-03-24 |
 | [D 3 18](D%203%2018%20Loi%20relative%20%C3%A0%20la%20perception%20et%20aux%20garanties%20des%20imp%C3%B4ts%20des%20personnes%20physiques%E2%80%A6%20%28LPGIP%29.md) | Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales | LPGIP | 2009-01-01 | 2018-09-04 |
@@ -36,7 +35,7 @@
 | [D 3 18.04](D%203%2018.04%20R%C3%A8glement%20d%27application%20des%20articles%207%20et%2028%20de%20la%20loi%20relative%20%C3%A0%20la%20perception%E2%80%A6%20%28RPGIP-7-28%29.md) | Règlement d'application des articles 7 et 28 de la loi relative à la perception et aux garanties des impôts des personnes phyisques et des personnes morales | RPGIP-7-28 | 2009-01-01 | 2019-01-01 |
 | [D 3 19.03](D%203%2019.03%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20de%20l%27administration%20fiscale%20cantonale%20%28REmAFC%29.md) | Règlement fixant les émoluments de l'administration fiscale cantonale | REmAFC | 2010-01-01 | 2019-01-01 |
 | [D 3 20](D%203%2020%20Loi%20sur%20l%E2%80%99imposition%20%C3%A0%20la%20source%20des%20personnes%20physiques%20et%20morales%20%28LISP%29.md) | Loi sur l’imposition à la source des personnes physiques et morales | LISP | 2002-01-01 | 2014-01-01 |
-| [D 3 20.01](D%203%2020.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99imposition%20%C3%A0%20la%20source%20des%20personnes%20physiques%E2%80%A6%20%28RISP%29.md) | Règlement d’application de la loi sur l’imposition à la source des personnes physiques et morales | RISP | 2005-01-01 | 2019-01-01 |
+| [D 3 20.01](D%203%2020.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99imposition%20%C3%A0%20la%20source%20des%20personnes%20physiques%E2%80%A6%20%28RISP%29.md) | Règlement d’application de la loi sur l’imposition à la source des personnes physiques et morales | RISP | 2005-01-01 | 2019-07-03 |
 | [D 3 20.03](D%203%2020.03%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20%C3%A0%20la%20source%20%28RCIS%29.md) | Règlement instituant une commission consultative en matière d'impôt à la source | RCIS | 2008-02-28 | 2018-11-07 |
 | [D 3 20.04](D%203%2020.04%20R%C3%A8glement%20provisoire%20fixant%20le%20taux%20d%27imposition%20%C3%A0%20la%20source%20pour%20certains%20b%C3%A9n%C3%A9ficiaires%E2%80%A6%20%28RISBPC%29.md) | Règlement provisoire fixant le taux d'imposition à la source pour certains bénéficiaires de participations de collaborateur domiciliés à l'étranger | RISBPC | 2013-01-01 | 2013-01-01 |
 | [D 3 25](D%203%2025%20Loi%20sur%20les%20droits%20de%20succession%20%28LDS%29.md) | Loi sur les droits de succession | LDS | 2004-06-01 | 2019-02-18 |
