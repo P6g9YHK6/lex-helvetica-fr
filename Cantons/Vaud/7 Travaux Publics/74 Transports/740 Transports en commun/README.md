@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [740.21.1](740.21.1%20R%C3%88GLEMENT%20sur%20la%20r%C3%A9partition%20entre%20communes%20des%20contributions%20accord%C3%A9es%20aux%20transports%20publics%20%28RRTPu%29.md) | RÈGLEMENT sur la répartition entre communes des contributions accordées aux transports publics | RRTPu | 2002-09-23 | 2002-09-23 |
 | [740.21.2](740.21.2%20ARR%C3%8AT%C3%89%20fixant%20le%20p%C3%A9rim%C3%A8tre%20des%20r%C3%A9gions%20de%20transport%20public%20%28APTPu%29.md) | ARRÊTÉ fixant le périmètre des régions de transport public | APTPu | 2002-09-23 | 2002-09-23 |
 | [740.23.1](740.23.1%20ARR%C3%8AT%C3%89%20instituant%20un%20%C2%ABFonds%20d%27entraide%20en%20faveur%20des%20entreprises%20priv%C3%A9es%20de%20chemin%20de%20fer%E2%80%A6%20%28AF-CFN%29.md) | ARRÊTÉ instituant un «Fonds d'entraide en faveur des entreprises privées de chemin de fer et de navigation du Canton de Vaud» | AF-CFN | 1938-11-22 | 1938-11-22 |
+| [740.24](740.24%20R%C3%88GLEMENT%20concernant%20l%27interdiction%20de%20survol%20de%20p%C3%A9rim%C3%A8tres%20d%C3%A9termin%C3%A9s%20par%20des%20a%C3%A9ronefs%20sans%E2%80%A6%20%28RISA%29.md) | RÈGLEMENT concernant l'interdiction de survol de périmètres déterminés par des aéronefs sans occupants de poids inférieur à 30kg | RISA | 2019-07-15 | 2019-07-15 |
