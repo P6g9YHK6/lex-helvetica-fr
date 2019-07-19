@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2019-07-01"
+version_date: "2019-07-20"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -105,9 +105,9 @@ Les députés peuvent visiter un établissement scolaire après autorisation du 
 
 1 L’enseignement public garantit le respect des convictions politiques et religieuses des élèves et des parents. 2 A cet égard, toute forme de propagande politique et religieuse est interdite auprès des élèves. 3 Les enseignants ne doivent pas porter de signe extérieur ostensible révélant une appartenance à une religion ou à un mouvement politique ou religieux.
 
-### Art. 12 Egalité <a id="art-12"></a>
+### Art. 12(10) Egalité <a id="art-12"></a>
 
-Le département sensibilise à l’égalité entre filles et garçons et la promeut, notamment en matière d’information et d’orientation scolaires et professionnelles.
+1 Le département lutte contre les discriminations, au sens de l’article 15, alinéas 2 et 3, de la constitution de la République et canton de Genève, du 14 octobre 2012. 2 Il sensibilise le personnel et les élèves en la matière, notamment par des actions de formation et de prévention dans tous les établissements scolaires. 3 Il sensibilise en particulier à l’égalité entre filles et garçons et la promeut, notamment en matière d’information et d’orientation scolaires et professionnelles.
 
 ### Art. 13 Relations avec la famille <a id="art-13"></a>
 
@@ -785,11 +785,7 @@ Le Conseil d’Etat peut instaurer un recours préalable hiérarchique pour les 
 
 ### Art. 147(1) Proposition de réintégration par la chambre administrative de la Cour de justice et réintégration <a id="art-147"></a>
 
-1 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement ne repose pas sur un motif fondé, elle ordonne à l’autorité
-
-2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement est contraire au droit, elle peut proposer à l’autorité
-
-3 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est non nommé, l’indemnité ne peut être supérieure à 6 mois.
+1 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement ne repose pas sur un motif fondé, elle ordonne à l’autorité compétente la réintégration. 2 Si la chambre administrative de la Cour de justice retient que la résiliation des rapports de service ou le non-renouvellement est contraire au droit, elle peut proposer à l’autorité compétente la réintégration. 3 En cas de décision négative de l’autorité compétente ou en cas de refus du recourant, la chambre administrative de la Cour de justice fixe une indemnité dont le montant ne peut être inférieur à 1 mois et supérieur à 24 mois du dernier traitement brut, à l’exclusion de tout autre élément de rémunération. Lorsque l’intéressé est non nommé, l’indemnité ne peut être supérieure à 6 mois.
 
 ## Chapitre XIX Dispositions finales et transitoires
 
@@ -830,3 +826,4 @@ n.t. : 8/6b; a. : chap. XVI, 108, 109, 110, 111, 112, 113
 
 | 9. n.t. : rectification selon 7C/1, B 2 05 (104/2) | 14.05.2019 | 14.05.2019 |
 |---|---|---|
+| 10. n.t. : 12 | 15.05.2019 | 20.07.2019 |
