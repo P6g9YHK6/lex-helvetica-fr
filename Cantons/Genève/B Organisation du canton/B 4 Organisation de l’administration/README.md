@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [B 4 05.10](B%204%2005.10%20R%C3%A8glement%20sur%20l%27organisation%20de%20l%27administration%20cantonale%20%28ROAC%29.md) | Règlement sur l'organisation de l'administration cantonale | ROAC | 2005-05-26 | 2019-06-19 |
+| [B 4 05.10](B%204%2005.10%20R%C3%A8glement%20sur%20l%27organisation%20de%20l%27administration%20cantonale%20%28ROAC%29.md) | Règlement sur l'organisation de l'administration cantonale | ROAC | 2005-05-26 | 2019-07-24 |
 | [B 4 05.14](B%204%2005.14%20R%C3%A8glement%20sur%20les%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux%20de%20d%C3%A9partements%20et%20le%20coll%C3%A8ge%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux%20%28RSGC%29.md) | Règlement sur les secrétaires généraux de départements et le collège des secrétaires généraux | RSGC | 2004-01-29 | 2018-11-15 |
 | [B 4 05.20](B%204%2005.20%20R%C3%A8glement%20sur%20l%27ouverture%20des%20bureaux%20de%20l%27administration%20cantonale%20%28ROBAC%29.md) | Règlement sur l'ouverture des bureaux de l'administration cantonale | ROBAC | 1988-01-01 | 1988-01-01 |
 | [B 4 05.22](B%204%2005.22%20R%C3%A8glement%20de%20l%E2%80%99office%20du%20personnel%20%28ROPE%29.md) | Règlement de l’office du personnel | ROPE | 1998-04-30 | 2019-02-18 |

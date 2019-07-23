@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [M 3 02.04](M%203%2002.04%20R%C3%A8glement%20relatif%20au%20commerce%20du%20b%C3%A9tail%20%28RCB%29.md) | Règlement relatif au commerce du bétail | RCB | 1994-01-01 | 2014-05-15 |
 | [M 3 10.03](M%203%2010.03%20R%C3%A8glement%20relatif%20%C3%A0%20l%27encouragement%20de%20la%20production%20animale%20et%20de%20l%27estivage%20de%20proximit%C3%A9%20%28REPAEP%29.md) | Règlement relatif à l'encouragement de la production animale et de l'estivage de proximité | REPAEP | 1994-01-01 | 2008-11-06 |
 | [M 3 15.06](M%203%2015.06%20R%C3%A8glement%20concernant%20l%E2%80%99estivage%20%28REstiv%29.md) | Règlement concernant l’estivage | REstiv | 1994-01-01 | 2019-05-14 |
 | [M 3 20.02](M%203%2020.02%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9pizooties%20%28RaLFE%29.md) | Règlement d’application de la loi fédérale sur les épizooties | RaLFE | 2003-01-11 | 2018-11-15 |
