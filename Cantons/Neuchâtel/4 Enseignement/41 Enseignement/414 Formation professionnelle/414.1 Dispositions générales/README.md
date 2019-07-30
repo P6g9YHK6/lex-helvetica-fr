@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -26,8 +26,6 @@
 | [414.110.15.4](414.110.15.4%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20employ%C3%A9%20de%20commerce%20CFC%20et%20maturit%C3%A9%20professionnelle%20orientation%E2%80%A6.md) | Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle 3+1 (concentré) en école à plein temps |  | 2015-08-17 | 2018-03-20 |
 | [414.110.16](414.110.16%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20menant%20au%20certificat%20d%E2%80%99%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20et%20%C3%A0%20la%20maturit%C3%A9%E2%80%A6.md) | Règlement concernant la filière menant au certificat d’école de culture générale et à la maturité spécialisée |  | 2005-08-01 | 2019-06-01 |
 | [414.110.160](414.110.160%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20EPD%20ES%20Direction%20d%E2%80%99institution%20de%20l%E2%80%99enfance%20%28DIE%29.md) | Règlement concernant la filière EPD ES Direction d’institution de l’enfance (DIE) |  | 2011-01-01 | 2013-08-01 |
-| [414.110.17](414.110.17%20Arr%C3%AAt%C3%A9%20ratifiant%20le%20r%C3%A8glement%20intercantonal%20d%27une%20fili%C3%A8re%20de%20passerelle%20de%20la%20maturit%C3%A9%E2%80%A6%20%282007%29.md) | Arrêté ratifiant le règlement intercantonal d'une filière de passerelle de la maturité professionnelle à l'université (passerelle Dubs) pour l'espace BEJUNE |  | 2007-08-01 | 2013-08-01 |
-| [414.110.170](414.110.170%20R%C3%A8glement%20intercantonal%20d%27une%20fili%C3%A8re%20de%20passerelle%20de%20la%20maturit%C3%A9%20professionnelle%20%C3%A0%20l%27universit%C3%A9%E2%80%A6.md) | Règlement intercantonal d'une filière de passerelle de la maturité professionnelle à l'université (passerelle Dubs) pour l'espace BEJUNE |  | 2007-10-17 | 2007-10-17 |
 | [414.110.171](414.110.171%20R%C3%A8glement%20portant%20sur%20le%20cours%20pr%C3%A9paratoire%20et%20l%E2%80%99examen%20compl%C3%A9mentaire%20permettant%20aux%20titulaires%E2%80%A6.md) | Règlement portant sur le cours préparatoire et l’examen complémentaire permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu au niveau suisse d’être admis aux hautes écoles universitaires |  | 2019-01-31 | 2019-01-31 |
 | [414.110.18](414.110.18%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20d%27assistante%20et%20assistant%20en%20gestion.md) | Règlement concernant la filière d'assistante et assistant en gestion |  | 2007-08-01 | 2015-08-17 |
 | [414.110.21](414.110.21%20R%C3%A8glement%20concernant%20les%20formations%20CFC%20%C3%A0%20plein%20temps%20du%20p%C3%B4le%20Arts%20Appliqu%C3%A9s%20%28CPNE-AA%29%20%E2%80%93%20%C3%89cole%E2%80%A6.md) | Règlement concernant les formations CFC à plein temps du pôle Arts Appliqués (CPNE-AA) – École d’arts appliqués et du pôle Technologies et Industrie (CPNE-TI) du Centre de formation professionnelle neuchâtelois |  | 2006-08-01 | 2013-08-01 |
