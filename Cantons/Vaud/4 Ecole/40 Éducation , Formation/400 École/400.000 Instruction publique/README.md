@@ -8,15 +8,15 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [400.01](400.01%20Loi%20scolaire%20%28LS%29.md) | Loi scolaire | LS | 2005-08-01 | 2013-08-01 |
-| [400.01.1](400.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20scolaire%20%28RLS%29.md) | Règlement d'application de la loi scolaire du 12 juin 1984 | RLS | 2005-08-01 | 2013-08-01 |
+| [400.01](400.01%20Loi%20scolaire%20%28LS%29.md) | Loi scolaire | LS | 2005-08-01 | 2019-08-01 |
+| [400.01.1](400.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20scolaire%20%28RLS%29.md) | Règlement d'application de la loi scolaire du 12 juin 1984 | RLS | 2005-08-01 | 2019-08-01 |
 | [400.01.1.2](400.01.1.2%20Arr%C3%AAt%C3%A9%20fixant%20la%20participation%20aux%20frais%20d%27enseignement%20entre%20les%20entit%C3%A9s%20scolaires%20%28APFES%29.md) | Arrêté fixant la participation aux frais d'enseignement entre les entités scolaires | APFES | 1995-03-23 | 1995-03-23 |
 | [400.01.1.3](400.01.1.3%20R%C3%A8glement%20concernant%20les%20indemnit%C3%A9s%20pour%20frais%20de%20transport%20et%20de%20pension%20des%20%C3%A9l%C3%A8ves%E2%80%A6%20%28Ri-TP%29.md) | Règlement concernant les indemnités pour frais de transport et de pension des élèves de la scolarité obligatoire | Ri-TP | 1986-08-01 | 2012-08-01 |
 | [400.01.1.4](400.01.1.4%20R%C3%A8glement%20sur%20les%20transports%20scolaires.md) | Règlement sur les transports scolaires | RTS | 2012-08-01 | 2012-08-01 |
 | [400.01.2](400.01.2%20R%C3%A8glement%20sur%20la%20promotion%20de%20la%20sant%C3%A9%20et%20la%20pr%C3%A9vention%20en%20milieu%20scolaire%20%28RPSPS%29.md) | Règlement sur la promotion de la santé et la prévention en milieu scolaire | RPSPS | 2003-11-01 | 2011-08-01 |
 | [400.01.3](400.01.3%20R%C3%A8glement%20sur%20les%20constructions%20scolaires%20primaires%20et%20secondaires%20%28RCSPS%29.md) | Règlement sur les constructions scolaires primaires et secondaires | RCSPS | 2000-08-14 | 2014-01-01 |
 | [400.02](400.02%20Loi%20sur%20l%27enseignement%20obligatoire%20%28LEO%29.md) | Loi sur l'enseignement obligatoire | LEO | 2013-08-01 | 2013-08-01 |
-| [400.02.1](400.02.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27enseignement%20obligatoire%20%28RLEO%29.md) | Règlement d'application de la loi du 7 juin 2011 sur l'enseignement obligatoire | RLEO | 2013-08-01 | 2017-08-01 |
+| [400.02.1](400.02.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27enseignement%20obligatoire%20%28RLEO%29.md) | Règlement d'application de la loi du 7 juin 2011 sur l'enseignement obligatoire | RLEO | 2013-08-01 | 2019-08-01 |
 | [400.02.1.1](400.02.1.1%20Arr%C3%AAt%C3%A9%20fixant%20l%27entr%C3%A9e%20en%20vigueur%20de%20la%20loi%20sur%20l%27enseignement%20obligatoire%20%28LEO%29%20et%20les%20mesures%E2%80%A6%20%28A-LEO%29.md) | Arrêté fixant l'entrée en vigueur de la loi du 7 juin 2011 sur l'enseignement obligatoire (LEO) et les mesures transitoires destinées à régler la continuité du parcours des élèves au sein de l'école obligatoire | A-LEO | 2012-08-01 | 2013-08-01 |
 | [400.05.1](400.05.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20Fonds%20Claude%20Renaud%20%28AF-CR%29.md) | Arrêté concernant le "Fonds Claude Renaud" | AF-CR | 1995-02-08 | 1995-02-08 |
 | [400.15.1](400.15.1%20Arr%C3%AAt%C3%A9%20r%C3%A9glant%20jusqu%27%C3%A0%20fin%202013%20l%27octroi%20et%20le%20financement%20par%20le%20Canton%20de%20Vaud%E2%80%A6%20%28ALogo%29.md) | Arrêté réglant jusqu'à fin 2013 l'octroi et le financement par le Canton de Vaud des prestations de logopédie dispensées par des logopédistes indépendants | ALogo | 2008-01-01 | 2011-12-01 |
