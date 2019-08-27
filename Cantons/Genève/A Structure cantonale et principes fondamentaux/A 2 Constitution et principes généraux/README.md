@@ -20,7 +20,7 @@
 | [A 2 10](A%202%2010%20Loi%20sur%20les%20effets%20et%20l%27application%20des%20lois%20%28LEAL%29.md) | Loi sur les effets et l'application des lois | LEAL | 1959-04-01 | 1959-04-01 |
 | [A 2 15](A%202%2015%20Loi%20sur%20la%20prestation%20des%20serments%20%28LSer%29.md) | Loi sur la prestation des serments | LSer | 2002-03-01 | 2016-05-01 |
 | [A 2 20](A%202%2020%20Loi%20sur%20les%20commissions%20officielles%20%28LCOf%29.md) | Loi sur les commissions officielles | LCOf | 2002-03-01 | 2018-01-27 |
-| [A 2 20.01](A%202%2020.01%20R%C3%A8glement%20sur%20les%20commissions%20officielles%20%28RCOf%29.md) | Règlement sur les commissions officielles | RCOf | 2010-06-01 | 2019-05-11 |
+| [A 2 20.01](A%202%2020.01%20R%C3%A8glement%20sur%20les%20commissions%20officielles%20%28RCOf%29.md) | Règlement sur les commissions officielles | RCOf | 2010-06-01 | 2019-08-28 |
 | [A 2 24](A%202%2024%20Loi%20sur%20l%E2%80%99organisation%20des%20institutions%20de%20droit%20public%20%28LOIDP%29.md) | Loi sur l’organisation des institutions de droit public | LOIDP | 2018-05-01 | 2019-05-11 |
 | [A 2 24.01](A%202%2024.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20des%20institutions%20de%20droit%20public%20%28ROIDP%29.md) | Règlement sur l’organisation des institutions de droit public | ROIDP | 2018-06-01 | 2019-06-19 |
 | [A 2 30](A%202%2030%20Loi%20sur%20la%20computation%20des%20d%C3%A9lais%20%C3%A9ch%C3%A9ant%20un%20samedi%20%28LD%C3%A9lais%29.md) | Loi sur la computation des délais échéant un samedi | LDélais | 1963-08-02 | 1963-08-02 |
