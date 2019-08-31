@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [414.701](414.701%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20Haute%20Ecole%20Sp%C3%A9cialis%C3%A9e%20de%20Suisse%E2%80%A6%20%28OSP-HES-SO%20VS%29.md) | Ordonnance concernant le statut du personnel de la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis | OSP-HES-SO VS | 2015-01-01 | 2016-09-01 |
 | [414.702](414.702%20Ordonnance%20concernant%20le%20traitement%20du%20personnel%20de%20la%20Haute%20Ecole%20Sp%C3%A9cialis%C3%A9e%E2%80%A6%20%28OTP-HES-SO%20VS%29.md) | Ordonnance concernant le traitement du personnel de la Haute Ecole Spécialisée de Suisse occidentale Valais/Wallis | OTP-HES-SO VS | 2015-01-01 | 2016-09-01 |
 | [414.703](414.703%20Ordonnance%20concernant%20la%20gestion%20et%20le%20contr%C3%B4le%20financier%20et%20des%20prestations%20de%20la%20HES-SO%E2%80%A6.md) | Ordonnance concernant la gestion et le contrôle financier et des prestations de la HES-SO Valais/Wallis |  | 2015-01-01 | 2017-12-31 ([VS 2018-014](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/398/pdf_file)) |
+| [414.705](414.705%20Ordonnance%20concernant%20l%27usage%20du%20fran%C3%A7ais%20et-ou%20de%20l%27allemand%20dans%E2%80%A6%20%28O-Langues%20HES-SO%20Vs-Ws%29.md) | Ordonnance concernant l'usage du français et/ou de l'allemand dans l'enseignement à la HES-SO Valais/Wallis et dans ses relations avec les étudiants | O-Langues HES-SO Vs/Ws | 2019-09-01 | 2019-09-01 ([VS 2019-076](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/688/pdf_file)) |
 | [414.71](414.71%20Accord%20intercantonal%20sur%20les%20hautes%20%C3%A9coles%20sp%C3%A9cialis%C3%A9es%20%C3%A0%20partir%20de%202005%20%28AHES%29.md) | Accord intercantonal sur les hautes écoles spécialisées à partir de 2005 | AHES | 2005-01-01 | 2005-01-01 |
 | [414.720](414.720%20R%C3%A8glement%20des%20modules%20compl%C3%A9mentaires%20sant%C3%A9.md) | Règlement des modules complémentaires santé |  | 2016-09-01 | 2016-09-01 |
 | [414.73](414.73%20Loi%20d%27application%20sur%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20Valais%20%28HES-Valais%29.md) | Loi d'application sur la Haute école spécialisée Valais (HES-Valais) |  | 2000-02-01 | 2015-01-01 |
