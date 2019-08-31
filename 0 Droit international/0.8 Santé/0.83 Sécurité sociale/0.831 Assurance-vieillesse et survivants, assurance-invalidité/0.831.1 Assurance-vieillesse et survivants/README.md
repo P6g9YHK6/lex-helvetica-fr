@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 110](https://img.shields.io/badge/Actes-110-A3261F)
+![Actes: 111](https://img.shields.io/badge/Actes-111-A3261F)
 
 ## Actes
 
@@ -79,6 +79,7 @@
 | [0.831.109.463.1](0.831.109.463.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20le%20Japon%20%282010%29.md) | Convention de sécurité sociale du 22 octobre 2010 entre la Confédération suisse et le Japon |  | 2012-03-01 | 2012-03-01 ([RO 2012 1577](https://fedlex.data.admin.ch/eli/oc/2012/227)) |
 | [0.831.109.463.11](0.831.109.463.11%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%E2%80%99application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%282011%29.md) | Arrangement administratif du 30 juin 2011 concernant les modalités d’application de la Convention de sécurité sociale entre la Confédération suisse et le Japon |  | 2012-03-01 | 2012-03-01 ([RO 2021 126](https://fedlex.data.admin.ch/eli/oc/2021/126)) |
 | [0.831.109.475.1](0.831.109.475.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20R%C3%A9publique%20du%20Kosovo%20%282018%29.md) | Convention de sécurité sociale du 8 juin 2018 entre la Confédération suisse et la République du Kosovo |  | 2019-09-01 | 2019-09-01 ([RO 2019 2597](https://fedlex.data.admin.ch/eli/oc/2019/484)) |
+| [0.831.109.475.11](0.831.109.475.11%20Arrangement%20administratif%20concernant%20l%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%E2%80%A6%20%282018%29.md) | Arrangement du 8 juin 2018 administratif concernant l'application de la Convention de sécurité sociale entre la Confédération suisse et la République du Kosovo |  | 2019-09-01 | 2019-09-01 ([RO 2019 2617](https://fedlex.data.admin.ch/eli/oc/2019/486)) |
 | [0.831.109.514.1](0.831.109.514.1%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20%28avec%20protocole%20final%29.md) | Convention de sécurité sociale du 8 mars 1989 entre la Confédération suisse et la Principauté de Liechtenstein (avec protocole final) |  | 1990-05-01 | 2002-08-14 ([RO 1990 637](https://fedlex.data.admin.ch/eli/oc/1990/637_637_637)) |
 | [0.831.109.514.11](0.831.109.514.11%20Premi%C3%A8re%20Convention%20compl%C3%A9mentaire%20%C3%A0%20la%20Convention%20de%20s%C3%A9curit%C3%A9%20sociale%20avec%20la%20Principaut%C3%A9%E2%80%A6%20%281996%29.md) | Première Convention complémentaire du 9 février 1996 à la Convention de sécurité sociale du 8 mars 1989 entre la Confédération suisse et la Principauté de Liechtenstein |  | 1996-11-01 | 2002-08-14 ([RO 1997 1569](https://fedlex.data.admin.ch/eli/oc/1997/1569_1569_1569)) |
 | [0.831.109.514.12](0.831.109.514.12%20Arrangement%20administratif%20concernant%20les%20modalit%C3%A9s%20d%27application%20de%20la%20Convention%20de%20s%C3%A9curit%C3%A9%E2%80%A6%20%281990%29.md) | Arrangement administratif du 16 mars 1990 concernant les modalités d'application de la Convention de sécurité sociale du 8 mars 1989 entre la Confédération suisse et la Principauté de Liechtenstein |  | 1990-05-01 | 1990-05-01 ([RO 1990 656](https://fedlex.data.admin.ch/eli/oc/1990/656_656_656)) |
