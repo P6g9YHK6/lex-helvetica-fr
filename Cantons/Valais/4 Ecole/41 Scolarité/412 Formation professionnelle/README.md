@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -15,8 +15,6 @@
 | [412.103](412.103%20Ordonnance%20sur%20l%27orientation%20scolaire%2C%20professionnelle%20et%20de%20carri%C3%A8re%20%28OOSPC%29.md) | Ordonnance sur l'orientation scolaire, professionnelle et de carrière | OOSPC | 2012-08-01 | 2012-09-01 |
 | [412.106](412.106%20Ordonnance%20sur%20l%27organisation%20de%20la%20maturit%C3%A9%20professionnelle%20%28OOMP%29.md) | Ordonnance sur l'organisation de la maturité professionnelle | OOMP | 2001-05-01 | 2014-09-01 |
 | [412.107](412.107%20Arr%C3%AAt%C3%A9%20concernant%20les%20%C3%A9moluments%20et%20les%20taxes%20et%20contributions%20%C3%A0%20charge%20des%20participants%20%C3%A0%20une%E2%80%A6.md) | Arrêté concernant les émoluments et les taxes et contributions à charge des participants à une formation continue |  | 2016-08-01 | 2017-04-01 ([VS 2017-018](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/266/pdf_file)) |
-| [412.112](412.112%20R%C3%A8glement%20concernant%20la%20formation%20de%20chef%20d%27%C3%A9quipe%20installateur%20sanitaire%20ou%20ferblantier.md) | Règlement concernant la formation de chef d'équipe installateur sanitaire ou ferblantier |  | 2004-07-01 | 2004-07-01 |
-| [412.113](412.113%20R%C3%A8glement%20concernant%20la%20formation%20de%20chef%20d%27%C3%A9quipe%20peintre%20en%20b%C3%A2timents.md) | Règlement concernant la formation de chef d'équipe peintre en bâtiments |  | 1997-03-01 | 1997-03-01 |
 | [412.309](412.309%20Ordonnance%20concernant%20le%20fonctionnement%20des%20%C3%A9coles%20cantonales%20du%20secondaire%20du%20deuxi%C3%A8me%20degr%C3%A9%E2%80%A6.md) | Ordonnance concernant le fonctionnement des écoles cantonales du secondaire du deuxième degré professionnel |  | 2013-09-01 | 2013-09-01 |
 | [412.310](412.310%20Ordonnance%20concernant%20l%27organisation%20et%20les%20directions%20des%20%C3%A9coles%20cantonales%20du%20secondaire%E2%80%A6%20%28OODESP%29.md) | Ordonnance concernant l'organisation et les directions des écoles cantonales du secondaire du deuxième degré professionnel | OODESP | 2000-09-01 | 2012-09-01 |
 | [412.5](412.5%20Loi%20sur%20le%20fonds%20cantonal%20en%20faveur%20de%20la%20formation%20professionnelle%20%28LFFP%29.md) | Loi sur le fonds cantonal en faveur de la formation professionnelle | LFFP | 2006-01-01 | 2013-01-01 |
