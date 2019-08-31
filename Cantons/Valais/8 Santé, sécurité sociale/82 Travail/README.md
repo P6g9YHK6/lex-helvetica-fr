@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -18,5 +18,3 @@
 | [822.201](822.201%20R%C3%A8glement%20concernant%20l%27ouverture%20des%20magasins%20%28RLOM%29.md) | Règlement concernant l'ouverture des magasins | RLOM | 2002-11-01 | 2002-11-01 |
 | [823.1](823.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20travailleurs%20d%C3%A9tach%C3%A9s%20et%20de%20la%20loi%20f%C3%A9d%C3%A9rale%E2%80%A6%20%28LALD%C3%A9tLTN%29.md) | Loi d'application de la loi fédérale sur les travailleurs détachés et de la loi fédérale sur le travail au noir | LALDétLTN | 2005-05-01 | 2016-10-01 |
 | [823.100](823.100%20Ordonnance%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20travailleurs%20d%C3%A9tach%C3%A9s%20et%20de%20la%20loi%E2%80%A6.md) | Ordonnance de la loi d'application de la loi fédérale sur les travailleurs détachés et de la loi fédérale sur le travail au noir |  | 2008-01-01 | 2016-10-01 |
-| [823.33](823.33%20Loi%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20b%C3%A9n%C3%A9ficiant%20d%27all%C3%A9gements%20fiscaux.md) | Loi sur la constitution de réserves de crise bénéficiant d'allégements fiscaux |  | 1989-01-01 | 1989-01-01 |
-| [823.330](823.330%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20la%20constitution%20de%20r%C3%A9serves%20de%20crise%20b%C3%A9n%C3%A9ficiant%20d%27all%C3%A9gements%E2%80%A6.md) | Règlement d'exécution de la loi sur la constitution de réserves de crise bénéficiant d'allégements fiscaux |  | 1989-11-29 | 1989-11-29 |
