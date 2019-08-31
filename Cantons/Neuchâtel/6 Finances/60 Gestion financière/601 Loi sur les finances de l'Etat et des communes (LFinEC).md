@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2019-01-01"
+version_date: "2019-09-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -19,8 +19,6 @@ sur la proposition du Conseil d'Etat du 28 août 2013,
 décrète:
 
 ## Titre premier Dispositions générales 
-
-### 1er janvier 2019
 
 ### Objet et but
 
@@ -142,11 +140,27 @@ Le Conseil d’Etat collabore avec les entités concernées et les accompagne po
 
 <sup>2</sup> Les principes de gestion financière s'appliquent en prêtant attention aux aspects du développement durable.
 
+#### Correction des pics conjoncturels importants de revenus
+
+##### Art. 11a[^art_11a-1] <a id="art-11a"></a>
+
+<sup>1</sup> Afin d’atténuer leurs effets négatifs sur la politique budgétaire, les pics conjoncturels importants auxquels sont soumis les revenus cantonaux de l’impôt des personnes morales ainsi que de l’impôt fédéral direct peuvent faire l’objet d’un correctif correspondant à la différence entre les revenus budgétés ou comptabilisés, et les revenus tendanciels déterminés par un lissage statistique des données basé sur une méthode scientifiquement reconnue.
+
+<sup>2</sup> Le Conseil d'État règle les modalités. Il définit notamment le filtre statistique et son application. La commission des finances est consultée et émet un préavis à l’attention du Conseil d’État sur la définition des modalités du filtre statistique conformément à l'article 11a, alinéa 2, et sur toute modification ultérieure.
+
+<sup>3</sup> La commission des finances se prononce au moment de l’examen du budget sur les données introduites dans le modèle statistique pour lesquelles le Conseil d’État dispose d’un pouvoir d’appréciation. Elle émet en particulier une appréciation formelle à l’attention du Grand Conseil sur les données du plan financier et des tâches prises en considération par le Conseil d’État si le correctif découlant de l’application du filtre est supérieur à 10% du montant des revenus budgétés concernés.
+
+[^art_11a-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
+
 #### Rapport
 
-##### Art. 12 <a id="art-12"></a>
+##### Art. 12[^art_12-1] <a id="art-12"></a>
 
-Tout projet de loi, de décret ou d'arrêté doit être accompagné d'un rapport intégrant une analyse de ses répercussions sur les finances, l'état du personnel et les coûts administratifs, et indiquer si les montants figurent ou non dans le budget ainsi que dans le plan financier et des tâches.
+<sup>1</sup> Tout projet de loi, de décret ou d'arrêté doit être accompagné d'un rapport intégrant une analyse de ses répercussions sur les finances, l'état du personnel et les coûts administratifs, et indiquer si les montants figurent ou non dans le budget ainsi que dans le plan financier et des tâches.
+
+<sup>2</sup> Avant de présenter tout projet de loi ou de décret entraînant des charges nouvelles, le Conseil d’État s’assure de leur financement et propose, le cas échéant, les mesures compensatoires ou fiscales nécessaires.
+
+[^art_12-1]: Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
 
 ### Chapitre 2 Plan financier et des tâches, catalogue des prestations 
 
@@ -208,17 +222,33 @@ Le plan financier et des tâches comprend notamment:
 
 Le budget sert à la gestion annuelle des finances et des prestations de l'Etat et des communes.
 
-#### Compétences et procédures
+#### Compétences et procédures a) généralités
 
-##### Art. 19 <a id="art-19"></a>
+##### Art. 19[^art_19-1] <a id="art-19"></a>
 
 <sup>1</sup> L'exécutif élabore chaque année un projet de budget qu’il présente au législatif.
 
 <sup>2</sup> Le législatif arrête le budget avant le 31 décembre de l’année qui précède le nouvel exercice.
 
-<sup>3</sup> Après avoir été adopté par le Conseil général, le budget communal doit être soumis à l’approbation du département compétent de l’Etat avant le 31 décembre qui précède le nouvel exercice.
+<sup>3</sup> Après avoir été adopté par le Conseil général, le budget communal doit être soumis à l’approbation du département compétent de l’État avant le 31 décembre qui précède le nouvel exercice.
 
-<sup>4</sup> En l’absence de budget au 1<sup>er</sup> janvier, l'exécutif n'est autorisé à engager que les dépenses absolument nécessaires à la marche de la collectivité.
+<sup>4</sup> Abrogé.
+
+[^art_19-1]: Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
+
+#### b) absence de budget
+
+##### Art. 19a[^art_19a-1] <a id="art-19a"></a>
+
+<sup>1</sup> En l’absence de budget au 1<sup>er</sup> janvier, le Conseil communal n'est autorisé à engager que les dépenses absolument nécessaires à la marche de la collectivité.
+
+<sup>2</sup> En l’absence de budget au 1<sup>er</sup> janvier et aussi longtemps qu’aucun budget n’a été adopté par le Grand Conseil, le Conseil d'État est autorisé à engager:
+
+- a) les charges de fonctionnement sur la base et en proportion des montants figurant au budget de l'année précédente, selon le principe des douzièmes provisoires, à l'exception des charges découlant directement de la législation en vigueur;
+- b) les dépenses d'investissement de l'État conformément aux bases légales qui les ont autorisées et dans la limite des crédits votés par le Grand Conseil et déjà engagés;
+- c) les dépenses motivées par des impératifs de santé, de sécurité et d'ordre publics à caractère d’urgence. Le Conseil d’État en informe immédiatement la commission des finances.
+
+[^art_19a-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
 
 #### Structure
 
@@ -347,40 +377,63 @@ Le budget est établi selon les principes de l’annualité, de la spécialité,
 
 <sup>2</sup> Le Conseil d'Etat fixe les informations minimales que doit présenter l'annexe sur les documents mentionnés aux lettres c) à h) de l'alinéa 1.
 
-### Chapitre 5 Équilibre financier pour l’Etat 
+### Chapitre 5 Equilibre financier pour l’Etat 
 
-#### Équilibre financier et limitation de l'endettement
+#### Règles de politique financière
 
-##### Art. 30 <a id="art-30"></a>
+##### Art. 30[^art_30-1] <a id="art-30"></a>
 
-<sup>1</sup> Le budget est établi de manière à ce que, en prenant en considération le résultat total du budget de l'année en cours et ceux des deux derniers exercices clôturés, la moyenne des quatre exercices soit équilibrée.
+<sup>1</sup> Le budget est établi de manière à présenter:
 
-<sup>2</sup> Pour le calcul du degré minimal d'autofinancement sont appliquées les règles suivantes:
+- a) un volume d’investissements nets compris entre 4% et 5% des revenus déterminants (totalité des revenus hors subventions à redistribuer et imputations internes), incluant un écart statistique pour soldes non utilisés de 0,5 point (%);
+- b) un compte de résultats équilibré ou positif, permettant d’atteindre un degré d’autofinancement (DA) de 70% au moins.
 
-- a) l'autofinancement correspond à la somme des amortissements du patrimoine administratif et du solde du compte de résultats;
-- b) les investissements nets pris en compte correspondent à 85% du montant net total porté au budget.
+<sup>2</sup> Le volume des investissements nets prévu par l’alinéa 1 peut être augmenté de:
 
-<sup>3</sup> Le degré minimal d’autofinancement des investissements nets est défini en fonction du taux d'endettement net du dernier exercice clôturé, selon le tableau suivant:
+- a) 1 point (%) si le DA atteint 80% au moins;
+- b) 2 points (%) si le DA atteint 90% au moins;
+- c) 3 points (%) ou plus si le DA atteint 100% au moins.
 
-Taux d’endettement net Degré minimal d'autofinancement exigé
+<sup>3</sup> Pour le calcul du degré d'autofinancement au sens des alinéas 1 et 2 sont appliquées les règles suivantes:
 
-<0% --- de 0% à <50% 50% de 50% à <100% 70% de 100% à <150% 80% de 150% à <200% 100% 200% et plus 110%
+- a) l’autofinancement correspond à la somme du solde du compte de résultats et des amortissements du patrimoine administratif, déduction faite du prélèvement à la réserve pour amortissements;
+- b) les investissements nets pris en compte correspondent au montant net total porté au budget, déduction faite d’un écart statistique représentant 0,5% des revenus déterminants;
+- c) un volume correspondant à l'écart entre le montant net constaté dans les comptes et le montant minimum selon l'alinéa 1 peut être reporté à des exercices futurs dans une limite de cinq ans sans être inclus dans le calcul du degré d’autofinancement.
 
-<sup>4</sup> Le budget d'une année ne peut présenter un excédent de charges supérieur à 1% des revenus hors subventions à redistribuer et imputations internes. Il ne peut pas non plus présenter un degré d'autofinancement des investissements inférieur à celui découlant du tableau de l'alinéa 3.
+<sup>4</sup> Ne sont pas pris en considération dans le volume défini selon les alinéas 1 et 2:
 
-<sup>5</sup> Au besoin, le Conseil d'Etat propose au Grand Conseil les mesures d'assainissement nécessaires au respect des alinéas 1 et 3 ci-dessus. Si ces mesures ne suffisent pas, le Grand Conseil relève pour une année le coefficient de l'imposition des personnes physiques dans la mesure nécessaire pour atteindre ces valeurs limites.
+- a) les investissements qui doivent entraîner des flux financiers nets positifs sur une période de dix ans;
+- b) les investissements reconnus d'intérêt cantonal majeur. La nature de l’intérêt cantonal majeur doit être reconnue au moment du vote par une décision du Grand Conseil prise à la majorité des trois cinquièmes de ses membres.
 
-<sup>6</sup> Les investissements qui doivent entraîner des flux financiers nets positifs sur une période de dix ans n'entrent pas dans la détermination des limites de l'endettement.
+<sup>4bis</sup> En sus des exigences figurant à l'alinéa 1, lettre b, le résultat budgétaire doit dégager un excédent de revenus équivalent à au moins 20% des déficits annuels constatés tant et aussi longtemps que ceux-ci n’ont pas été intégralement compensés par des excédents de revenus aux comptes, à compter du budget du deuxième exercice qui suit la clôture de l’exercice déficitaire.
+
+<sup>4ter</sup> En sus des exigences figurant à l'alinéa 1, lettre b, et à l’alinéa 4<sup>bis</sup>, le résultat budgétaire doit être augmenté d’un montant équivalent à au moins 1% du découvert du dernier bilan audité.
+
+<sup>5</sup> Le Grand Conseil adopte les mesures d'assainissement nécessaires au respect des alinéas précédents.
+
+<sup>6</sup> En cas de refus du budget par le Grand Conseil, les lois et décrets adoptés lors du débat consacré au budget deviennent caducs.
+
+[^art_30-1]: Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
 
 #### Circonstances extraordinaires
 
-##### Art. 31 <a id="art-31"></a>
+##### Art. 31[^art_31-1] <a id="art-31"></a>
 
-<sup>1</sup> Le Grand Conseil, sur proposition du Conseil d'Etat, peut, à la majorité des trois cinquièmes de ses membres, déroger aux dispositions de l’article 30 pour une durée de deux ans au plus en cas de circonstances extraordinaires.
+Le Grand Conseil peut dans le cadre du vote du budget et à la majorité des trois cinquièmes de ses membres, déroger en tout ou partie aux dispositions de l’article 30, alinéas 1, 2, 4<sup>bis</sup> et 4<sup>ter</sup>, pour une durée de deux années consécutives au plus si l’une des circonstances visées à l’article 50, alinéas 3 et 4 survient.
 
-<sup>2</sup> Toute augmentation du découvert résultant de l’application de l’alinéa premier est amorti au taux de 20% au moins, à compter du budget du deuxième exercice qui suit, pour la part dépassant la limite de 1% prévue à l'article 30, alinéa 4.
+[^art_31-1]: Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
 
-### Chapitre 6 Équilibre financier pour les communes 
+#### Augmentation du coefficient fiscal en raison d'un budget non conforme
+
+##### Art. 31a[^art_31a-1] <a id="art-31a"></a>
+
+<sup>1</sup> Si les mesures visées à l’article 30, alinéa 5 ne suffisent pas et que les conditions permettant une dérogation au sens de l'article 31 ne sont pas réunies, le Conseil d’Etat propose un relèvement pour une année du coefficient de l'impôt cantonal des personnes physiques dans la mesure nécessaire pour respecter les critères fixés à l’article 30, alinéas 1, 2, 4<sup>bis</sup> et 4<sup>ter</sup>.
+
+<sup>2</sup> Si l’augmentation du coefficient d’impôt ne recueille pas une majorité suffisante, le projet de budget est renvoyé avant le vote final à la commission des finances, avec mandat de le rendre conforme à la législation.
+
+[^art_31a-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
+
+### Chapitre 6 Equilibre financier pour les communes 
 
 #### Art. 32 <a id="art-32"></a>
 
@@ -604,17 +657,56 @@ Si un crédit d'engagement se révèle insuffisant et que l'exécutif n'est pas 
 
 #### Réserve de politique conjoncturelle
 
-##### Art. 50 <a id="art-50"></a>
+##### Art. 50[^art_50-1] <a id="art-50"></a>
 
-<sup>1</sup> Le Conseil d'Etat attribue à la réserve de politique conjoncturelle, lors de la clôture des comptes, au moins la moitié de l'excédent de revenus du compte de résultats opérationnel disponible.
+<sup>1</sup> Le Conseil d'Etat attribue à la réserve de politique conjoncturelle par le biais du compte de résultats d'exploitation:
 
-<sup>2</sup> L'exécutif communal peut décider, lors de la clôture des comptes, d'une attribution à la réserve de politique conjoncturelle.
+- a) l’entier des plus-values réalisées lors de ventes du patrimoine financier;
+- b) au moins la moitié des revenus extraordinaires de la Banque nationale suisse (BNS), excédant la part ordinaire du bénéfice allouée au canton selon convention conclue entre le Département fédéral des finances et la BNS.
 
-<sup>3</sup> L'attribution ne peut intervenir que si la réserve ne dépasse pas 5% des charges brutes du dernier exercice clôturé et si le résultat total du compte de la collectivité demeure excédentaire ou à l'équilibre après l'attribution.
+<sup>1bis</sup> Le Conseil d'Etat attribue à la réserve de politique conjoncturelle, par le biais du compte de résultat extraordinaire, la moitié au moins du résultat de l’exercice, si le bénéfice après attribution permet le respect des exigences formulées à l’article 30, alinéas 1, lettre b, 4<sup>bis</sup> et 4<sup>ter</sup>.
 
-<sup>4</sup> La réserve peut être utilisée en cas de mauvaise conjoncture. Le Conseil d'Etat fixe les critères.
+<sup>2</sup> Les attributions conformément aux alinéas 1 et 1<sup>bis</sup> ne peuvent intervenir que jusqu’à concurrence d’une dotation de la réserve ne dépassant pas 5% des charges brutes du dernier exercice clos.
 
-<sup>5</sup> Les attributions à la réserve et les prélèvements sur cette dernière interviennent par le biais du compte de résultats extraordinaire.
+<sup>3</sup> Le prélèvement à la réserve de politique conjoncturelle ne peut intervenir qu’en lien avec au moins l'une des circonstances suivantes:
+
+- a) diminution du montant cumulé des revenus fiscaux ne faisant pas l’objet d’un mécanisme de lissage au sens de l’article 11a;
+- b) diminution des revenus perçus d'une autre collectivité ou d’autres revenus non fiscaux;
+- c) augmentation d'un poste de charges.
+
+<sup>4</sup> L'incidence financière de chacune des circonstances mentionnées à l’alinéa 3, calculée au plus pour quatre exercices consécutifs, doit être due à des causes externes et représenter annuellement au minimum 20% du montant de la rubrique concernée du dernier exercice clos ou atteindre 0,5% des charges brutes, avant consolidation, du dernier exercice clos précédant la réalisation des circonstances énumérées à l'alinéa précédent.
+
+<sup>5</sup> Le prélèvement, autorisé au plus pour quatre années consécutives et de manière dégressive d’un exercice à l’autre, peut être inscrit dans le cadre de la préparation du budget ou comptabilisé lors de la clôture de l’exercice courant. Si le prélèvement est inscrit au budget, les circonstances selon alinéas 3 et 4 ci-dessus doivent être confirmées à la clôture de l'exercice pour qu'il soit comptabilisé.
+
+<sup>6</sup> Il ne peut excéder 50% du montant de la réserve inscrite au bilan, ni dépasser la somme des incidences négatives justifiant le recours à la réserve.
+
+<sup>7</sup> Les prélèvements à la réserve interviennent par le biais du compte de résultat extraordinaire.
+
+<sup>8</sup> Le Conseil général peut prévoir la création d’une telle réserve au niveau communal. Dans ce cas, les attributions ne peuvent intervenir que jusqu’à concurrence d’une dotation de la réserve ne dépassant pas 5% des charges brutes du dernier exercice clos. Le Conseil général applique par analogie les alinéas 6 et 7 et soumet son règlement au Conseil d’État, qui édicte des directives en la matière.
+
+[^art_50-1]: Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
+
+#### Réserve de lissage de revenus
+
+##### Art. 50a[^art_50a-1] <a id="art-50a"></a>
+
+<sup>1</sup> La différence entre les revenus budgétés ou comptabilisés et les revenus tendanciels selon l’article 11a est débitée ou créditée à la réserve de lissage de revenus par le biais du compte de résultat extraordinaire.
+
+<sup>2</sup> Les attributions et prélèvements à la réserve doivent s’équilibrer dans la durée.
+
+[^art_50a-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
+
+#### Réserve pour amortissements du patrimoine administratif
+
+##### Art. 50b[^art_50b-1] <a id="art-50b"></a>
+
+<sup>1</sup> Les charges annuelles d’amortissements supplémentaires du patrimoine administratif découlant de la réévaluation des immobilisations dans le cadre du MCH2 peuvent être compensées par des prélèvements de mêmes montants à la réserve pour amortissements.
+
+<sup>2</sup> La réserve pour amortissements est alimentée à titre unique par les plusvalues comptables réalisées sur la réévaluation des immobilisations lors du passage au MCH2. Des attributions ultérieures ne sont pas autorisées.
+
+<sup>3</sup> La réserve est utilisée jusqu’à son épuisement.
+
+[^art_50b-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
 
 ## Titre IV Présentation des comptes 
 
@@ -961,15 +1053,17 @@ Le département cantonal ou le dicastère communal en charge des finances a nota
 
 #### Art. 78[^art_78-1] <a id="art-78"></a>
 
-<sup>1</sup> Un retraitement du patrimoine financier, du patrimoine administratif, des provisions et des comptes de régularisation est effectué selon les dispositions de la présente loi et les normes MCH2, au plus tard avec état au 1<sup>er</sup> janvier 2018.
+<sup>1</sup> Un retraitement du patrimoine financier, du patrimoine administratif, des provisions et des comptes de régularisation est effectué selon les dispositions de la présente loi et les normes MCH2, au plus tard avec état au 1<sup>er</sup>janvier 2018.
 
-<sup>2</sup> Les bénéfices de retraitement sont portés à la réserve liée au retraitement du patrimoine financier et à la réserve liée au retraitement du patrimoine administratif dans le capital propre. Ces réserves de retraitement peuvent notamment servir à compenser d’éventuelles réévaluations ultérieures de postes du patrimoine financier, des charges d’amortissement plus élevées découlant des réévaluations, et à alimenter une réserve de politique conjoncturelle. Dans ce dernier cas, la limite de 5% mentionnée à l’article 50, alinéa 3, ne s’applique pas.
+<sup>2</sup> Les bénéfices de retraitement sont portés à la réserve liée au retraitement du patrimoine financier et à la réserve liée au retraitement du patrimoine administratif dans le capital propre. Ces réserves de retraitement peuvent notamment servir à compenser d’éventuelles réévaluations ultérieures de postes du patrimoine financier, ainsi qu’à procéder à des dotations des réserves de politique conjoncturelle, de lissage de revenus et pour amortissements du patrimoine administratif telles que définies aux articles 50 à 50b.
+
+<sup>2bis</sup> S’agissant de la réserve de politique conjoncturelle, la limite de 5% mentionnée à l’article 50, alinéa 2, ne s’applique pas lors de l’affectation des réserves de retraitement issues du passage au MCH2.
 
 <sup>3</sup> Un rapport d'information portant sur le bilan d’ouverture avec les retraitements effectués, est présenté au législatif durant l'exercice 2018.
 
 <sup>4</sup> Le Conseil d'Etat règle les modalités d'application.
 
-[^art_78-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+[^art_78-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
 
 ### Amortissement du découvert d'une commune existant au moment de l’entrée en vigueur de la loi
 
@@ -978,6 +1072,22 @@ Le département cantonal ou le dicastère communal en charge des finances a nota
 <sup>1</sup> Tout découvert d’une commune existant après retraitement des postes du bilan est enregistré dans un compte spécifique "découvert initial", devant figurer dans le bilan d’ouverture.
 
 <sup>2</sup> Le découvert d'une commune selon l'alinéa 1 est amorti linéairement à raison d'au moins 20% par année à compter du second exercice budgétaire qui suit le passage aux normes du MCH2, selon l'article 77. En cas de découvert important d'une commune, le Conseil d'Etat peut autoriser de l'amortir à un taux inférieur, mais de 10% au moins.
+
+### Amortissement d'un déficit constaté dans les comptes de l'Etat
+
+#### Art. 79a[^art_79a-1] <a id="art-79a"></a>
+
+L'article 30, alinéa 4<sup>bis</sup>, n'est applicable qu'aux déficits constatés dans les comptes des exercices 2020 et suivants.
+
+[^art_79a-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
+
+### Report du volume d’investissements
+
+#### Art. 79b[^art_79b-1] <a id="art-79b"></a>
+
+L’article 30, alinéa 3, lettre c, ne s’applique pas au volume net d’investissements comptabilisés avant les comptes 2020.
+
+[^art_79b-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
 
 ### Equilibre budgétaire et degré d'autofinancement
 
@@ -1007,6 +1117,26 @@ Le Conseil d'Etat, sur préavis de la commission des finances, peut reporter au 
 
 [^art_82-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
 
+### Mise en œuvre du mécanisme de lissage
+
+#### Art. 82a[^art_82a-1] <a id="art-82a"></a>
+
+Cinq ans après l'entrée en vigueur du mécanisme de correction des pics conjoncturels par lissage statistique, le Conseil d’Etat adresse au Grand Conseil un rapport dans lequel il dresse un bilan de la mise en œuvre de ce mécanisme.
+
+[^art_82a-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
+
+### Réserve pour investissements futurs
+
+#### Art. 82b[^art_82b-1] <a id="art-82b"></a>
+
+<sup>1</sup> Jusqu'en 2032, le Conseil d’Etat attribue à une réserve pour investissements futurs, lors de la clôture des comptes d’une année, en principe la moitié des revenus extraordinaires de la BNS, excédant la part ordinaire du bénéfice allouée au canton selon convention conclue entre le Département fédéral des finances et la BNS.
+
+<sup>2</sup> La réserve peut être utilisée pour financer des investissements dans les domaines de la mobilité, des énergies renouvelables et du développement durable.
+
+<sup>3</sup> La réserve peut être utilisée pour financer des crédits d’investissement jusqu’à concurrence de 50% de ceux-ci.
+
+[^art_82b-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
+
 ## Titre X Dispositions finales 
 
 ### Abrogation du droit en vigueur
@@ -1016,12 +1146,7 @@ Le Conseil d'Etat, sur préavis de la commission des finances, peut reporter au 
 Les actes législatifs suivants sont abrogés:
 
 - a) loi sur les finances, du 21 octobre 1980[^art_83-1];
-
-| b) loi | concernant | l'affectation | crédits | inscrits | au | budget |
-|---|---|---|---|---|---|---|
-
-investissements, du 8 décembre 2010[^art_83-2];
-
+- b) loi concernant l'affectation des crédits inscrits au budget des investissements, du 8 décembre 2010[^art_83-2];
 - c) décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes, du 23 mars 1971[^art_83-3].
 
 [^art_83-1]: RLN VII 843
