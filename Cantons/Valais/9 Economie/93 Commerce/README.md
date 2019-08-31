@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [930.1](930.1%20Loi%20sur%20la%20police%20du%20commerce.md) | Loi sur la police du commerce |  | 2002-11-01 | 2019-01-01 ([VS 2018-068](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/522/pdf_file)) |
 | [930.100](930.100%20Ordonnance%20concernant%20la%20loi%20sur%20la%20police%20du%20commerce.md) | Ordonnance concernant la loi sur la police du commerce |  | 1986-01-01 | 2016-01-01 |
-| [930.106](930.106%20Arr%C3%AAt%C3%A9%20concernant%20la%20participation%20de%20l%27Etat%20%C3%A0%20l%27aide%20des%20coop%C3%A9ratives%20de%20cautionnement%20des%20arts%E2%80%A6.md) | Arrêté concernant la participation de l'Etat à l'aide des coopératives de cautionnement des arts et métiers aux artisans et commerçants |  | 1950-12-23 | 1950-12-23 |
 | [931.1](931.1%20Loi%20sur%20les%20mines%20et%20carri%C3%A8res.md) | Loi sur les mines et carrières |  | 1997-01-01 | 1997-01-01 |
 | [932.1](932.1%20Loi%20sur%20la%20prostitution%20%28LProst%29.md) | Loi sur la prostitution | LProst | 2016-01-01 | 2016-01-01 |
 | [932.100](932.100%20Ordonnance%20sur%20la%20prostitution%20%28OProst%29.md) | Ordonnance sur la prostitution | OProst | 2016-01-01 | 2016-01-01 |
