@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [I 1 05](I%201%2005%20Loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28LHOM%29.md) | Loi sur les heures d’ouverture des magasins | LHOM | 2002-12-01 | 2019-06-15 |
+| [I 1 05](I%201%2005%20Loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28LHOM%29.md) | Loi sur les heures d’ouverture des magasins | LHOM | 2002-12-01 | 2019-09-03 |
 | [I 1 05.01](I%201%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20les%20heures%20d%E2%80%99ouverture%20des%20magasins%20%28RHOM%29.md) | Règlement d’exécution de la loi sur les heures d’ouverture des magasins | RHOM | 2002-12-01 | 2018-11-15 |
 | [I 1 10](I%201%2010%20Loi%20sur%20la%20concurrence%20d%C3%A9loyale%2C%20l%E2%80%99indication%20et%20la%20surveillance%20des%20prix%E2%80%A6%20%28LCDIPJ%29.md) | Loi sur la concurrence déloyale, l’indication et la surveillance des prix et sur les jeux-concours publicitaires | LCDIPJ | 2000-01-01 | 2019-05-14 |
 | [I 1 10.03](I%201%2010.03%20R%C3%A8glement%20d%27application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20sur%20l%27indication%20des%20prix%20%28RaPrix%29.md) | Règlement d'application des dispositions fédérales sur l'indication des prix | RaPrix | 2015-04-22 | 2019-02-18 |
