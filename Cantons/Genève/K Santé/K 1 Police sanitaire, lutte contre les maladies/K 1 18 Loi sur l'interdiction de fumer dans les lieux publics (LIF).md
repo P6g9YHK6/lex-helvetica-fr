@@ -4,7 +4,7 @@ nr: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 short: "LIF"
 link: "https://www.lexfind.ch/fe/de/tol/31826"
-version_date: "2016-01-01"
+version_date: "2019-09-03"
 type: "Loi"
 in_force_since: "2009-10-31"
 source_format: "pdf"
@@ -53,7 +53,7 @@ Lieux privatifs 1 Des exceptions à l'interdiction de fumer peuvent être prévu
 - c) les chambres d'hôtels et d’autres lieux d'hébergement;
 - d) les chambres d'hôpitaux, de cliniques et d’autres lieux de soins, dans lesquels les patients séjournent de manière prolongée et dont ils ne peuvent aisément sortir compte tenu de leur état de santé.
 
-2 L'exploitant ou le responsable de ces lieux soumet pour approbation au département chargé de l’économie (1) (ci-après : département) les modalités d'application des exceptions qu'il entend prévoir. Cercles 3 Les cercles ne sont pas soumis à l'interdiction de fumer, pour autant qu'ils remplissent les conditions du droit fédéral. Commerces spécialisés dans la vente de tabac 4 L'exploitant d'un lieu de vente spécialisé dans le domaine du tabac est autorisé à aménager un local de dégustation réservé aux clients consommateurs de tabac, à la condition qu'il soit isolé, ventilé de manière adéquate et désigné comme tel. Aéroport international de Genève 5 L'Aéroport international de Genève est autorisé à exploiter un fumoir isolé dans la zone de transit, à la condition que le local soit ventilé de manière adéquate et désigné comme tel.
+2 L'exploitant ou le responsable de ces lieux soumet pour approbation au département chargé de la régulation du commerce (6) (ci-après : département) les modalités d'application des exceptions qu'il entend prévoir. Cercles 3 Les cercles ne sont pas soumis à l'interdiction de fumer, pour autant qu'ils remplissent les conditions du droit fédéral. Commerces spécialisés dans la vente de tabac 4 L'exploitant d'un lieu de vente spécialisé dans le domaine du tabac est autorisé à aménager un local de dégustation réservé aux clients consommateurs de tabac, à la condition qu'il soit isolé, ventilé de manière adéquate et désigné comme tel. Aéroport international de Genève 5 L'Aéroport international de Genève est autorisé à exploiter un fumoir isolé dans la zone de transit, à la condition que le local soit ventilé de manière adéquate et désigné comme tel.
 
 ### Art. 5 Produits visés par l'interdiction de fumer <a id="art-5"></a>
 
@@ -113,3 +113,4 @@ Modifications :
 | 3. n. : 8A | 29.11.2013 | 01.02.2014 |
 | 4. n.t. : cons., 1/1 | 23.01.2015 | 21.03.2015 |
 | 5. n.t. : 3/i, 7/2, 8A | 19.03.2015 | 01.01.2016 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 03.09.2019 | 03.09.2019 |
