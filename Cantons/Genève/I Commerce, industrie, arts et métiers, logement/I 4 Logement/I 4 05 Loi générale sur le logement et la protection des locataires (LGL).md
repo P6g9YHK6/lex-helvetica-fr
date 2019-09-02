@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2018-05-01"
+version_date: "2019-09-03"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -54,25 +54,22 @@ L'Etat et les communes, dans le cadre de leur politique générale d'acquisition
 
 #### Art. 4 Avis <a id="art-4"></a>
 
-1 Le propriétaire qui aliène ou promet d’aliéner avec octroi d’un droit d’emption un bien-fonds soumis au droit de préemption en vertu de la présente loi est tenu d’en aviser immédiatement le Conseil d’Etat et la commune du lieu de situation, au plus tard lors du dépôt de l’acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte.(20) Droit d’être entendu 2 Lorsque le Conseil d’Etat ou la commune envisage d’exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens.(20) 3 Tout contrevenant à la présente disposition est passible de l’amende. (32)
+1 Le propriétaire qui aliène ou promet d’aliéner avec octroi d’un droit d’emption un bien-fonds soumis au droit de préemption en vertu de la présente loi est tenu d’en aviser immédiatement le Conseil d’Etat et la commune du lieu de situation, au plus tard lors du dépôt de l’acte à l'office du registre foncier(48). Il leur communique simultanément une copie certifiée conforme de cet acte.(20) Droit d’être entendu 2 Lorsque le Conseil d’Etat ou la commune envisage d’exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens.(20) 3 Tout contrevenant à la présente disposition est passible de l’amende. (32)
 
 #### Art. 5(20) Option <a id="art-5"></a>
 
-1 Dans un délai de 60 jours à compter de la date du dépôt de l’acte au registre foncier, le Conseil d’Etat notifie, de manière séparée, aux parties liées par l’acte :
+1 Dans un délai de 60 jours à compter de la date du dépôt de l’acte à l'office du registre foncier (48), le Conseil d’Etat notifie, de manière séparée, aux parties liées par l’acte :
 
 - a) soit sa décision de renoncer à l’exercice du droit de préemption;
 - b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 - c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par lui; (25)
-- d) à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, s’il maintient sa volonté d’acquérir le bien-fonds et si les conditions légales sont réunies, à la procédure d’expropriation conformément à l’article 6. Si l’avis et la copie de l’acte visés à l’article 4, alinéa 1, parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte au registre foncier, le délai de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte.(25)
-
-2 Dans le cas prévu à l’alinéa 1, lettre a, le Conseil d’Etat avise la commune en même temps que les intéressés. Celle-ci, dans le délai de 30 jours suivant cette notification, notifie à son tour, de manière séparée, aux parties liées par l’acte :
-
+- d) à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, s’il maintient sa volonté d’acquérir le bien-fonds et si les conditions légales sont réunies, à la procédure d’expropriation conformément à l’article 6. Si l’avis et la copie de l’acte visés à l’article 4, alinéa 1, parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte à l'office du registre foncier(48), le délai de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte. (25) 2 Dans le cas prévu à l’alinéa 1, lettre a, le Conseil d’Etat avise la commune en même temps que les intéressés. Celle-ci, dans le délai de 30 jours suivant cette notification, notifie à son tour, de manière séparée, aux parties liées par l’acte :
 - a) soit sa décision de renoncer à l’exercice du droit de préemption;
 - b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 - c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle; (25)
 - d) à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, si elle maintient sa volonté d’acquérir le bien-fonds et si les conditions légales sont réunies, à la procédure d’expropriation conformément à l’article 6.(25)
 
-3 Dans les communes de moins de 3 000 habitants, la procédure ci-dessus est suivie par l’autorité communale en vertu de l’article 3, alinéa 3. Remboursement des frais 4 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si l’équité l’exige. Intérêts courus 5 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé et le paiement effectif du prix de vente par le préempteur, au taux usuel d’une hypothèque en premier rang.
+3 Dans les communes de moins de 3 000 habitants, la procédure ci-dessus est suivie par l’autorité communale en vertu de l’article 3, alinéa 3. Remboursement des frais 4 Les droits d’enregistrement de l’acte, les émoluments de l'office du registre foncier(48), les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par suite de l’exercice du droit de préemption, lui sont remboursés par le préempteur. A titre exceptionnel, le remboursement d’autres frais peut être pris en considération si l’équité l’exige. Intérêts courus 5 Les intérêts courus sont calculés pour la période comprise entre le versement des fonds par l’acquéreur évincé et le paiement effectif du prix de vente par le préempteur, au taux usuel d’une hypothèque en premier rang.
 
 #### Art. 6 Expropriation <a id="art-6"></a>
 
@@ -683,3 +680,5 @@ c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vig
 46\. n. : 13/3, (d. : 14F/4b-i >> 14F/4d-k) 14F/4b, 14F/4c; 22.09.2017 01.05.2018 n.t. : 13/1, 14D/1 phr. 1
 
 47\. n.t. : 19 24.11.2017 27.01.2018
+
+48\. n.t. : rectification selon 7C/1, B 2 05 (4/1, 5/1 phr. 1, 5/1d, 5/4) 03.09.2019 03.09.2019
