@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2018-05-19"
+version_date: "2019-09-03"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -37,7 +37,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 - e) les établissements pour personnes handicapées soumis à la loi sur l’intégration des personnes handicapées, du 16 mai 2003;
 - f) les établissements médico-sociaux soumis à la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009, ainsi que les immeubles avec encadrement médico-social destinés aux personnes âgées.
 
-2 Les producteurs du canton qui vendent exclusivement les boissons fermentées ou non alcooliques issues de leur propre récolte ne sont pas soumis à la présente loi. 3 Les entreprises visées par le présent article doivent obtenir du département chargé de l’application de la présente loi (ci-après : département) la constatation selon laquelle elles ne sont pas soumises à son application.
+2 Les producteurs du canton qui vendent exclusivement les boissons fermentées ou non alcooliques issues de leur propre récolte ne sont pas soumis à la présente loi. 3 Les entreprises visées par le présent article doivent obtenir du département chargé de la régulation du commerce (3) (ci-après : département) la constatation selon laquelle elles ne sont pas soumises à son application.
 
 ### Art. 3 Définitions <a id="art-3"></a>
 
@@ -391,7 +391,7 @@ Le présent titre a pour but de régler le principe et le montant de la taxe ann
 
 #### Art. 59B(1) Débiteurs de la taxe <a id="art-59b"></a>
 
-1 L'exploitant propriétaire d'une entreprise figurant dans la liste contenue à l'article 5 est tenu de payer une taxe annuelle au département chargé de l’application de la présente loi (ciaprès : département). 2 Lorsque l'exploitant n'est pas le propriétaire de l’entreprise, tous deux répondent solidairement du paiement de la taxe.
+1 L'exploitant propriétaire d'une entreprise figurant dans la liste contenue à l'article 5 est tenu de payer une taxe annuelle au département (3). 2 Lorsque l'exploitant n'est pas le propriétaire de l’entreprise, tous deux répondent solidairement du paiement de la taxe.
 
 #### Art. 59C(1) Exigibilité et calcul de la taxe <a id="art-59c"></a>
 
@@ -494,3 +494,4 @@ n.t. : 14
 
 | 2. n.t. : 2/1b | 01.03.2018 | 19.05.2018 |
 |---|---|---|
+| 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 59B/1) | 03.09.2019 | 03.09.2019 |
