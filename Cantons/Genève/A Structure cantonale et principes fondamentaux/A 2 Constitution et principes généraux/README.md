@@ -26,7 +26,7 @@
 | [A 2 30](A%202%2030%20Loi%20sur%20la%20computation%20des%20d%C3%A9lais%20%C3%A9ch%C3%A9ant%20un%20samedi%20%28LD%C3%A9lais%29.md) | Loi sur la computation des délais échéant un samedi | LDélais | 1963-08-02 | 1963-08-02 |
 | [A 2 35](A%202%2035%20Loi%20concernant%20la%20l%C3%A9gislation%20exp%C3%A9rimentale%20%28LLExp%29.md) | Loi concernant la législation expérimentale | LLExp | 1996-02-10 | 1996-02-10 |
 | [A 2 40](A%202%2040%20Loi%20sur%20la%20responsabilit%C3%A9%20de%20l%E2%80%99Etat%20et%20des%20communes%20%28LREC%29.md) | Loi sur la responsabilité de l’Etat et des communes | LREC | 1997-01-01 | 2018-05-01 |
-| [A 2 55](A%202%2055%20Loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20%C3%A9trangers%20%28LIEtr%29.md) | Loi sur l’intégration des étrangers | LIEtr | 2001-09-15 | 2019-02-18 |
+| [A 2 55](A%202%2055%20Loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20%C3%A9trangers%20%28LIEtr%29.md) | Loi sur l’intégration des étrangers | LIEtr | 2001-09-15 | 2019-09-03 |
 | [A 2 55.01](A%202%2055.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20%C3%A9trangers%20%28RIEtr%29.md) | Règlement d’application de la loi sur l’intégration des étrangers | RIEtr | 2001-09-15 | 2018-09-04 |
 | [A 2 60](A%202%2060%20Loi%20sur%20l%E2%80%99action%20publique%20en%20vue%20d%E2%80%99un%20d%C3%A9veloppement%20durable%20%28Agenda%2021%2C%20LDD%29.md) | Loi sur l’action publique en vue d’un développement durable (Agenda 21) | LDD | 2003-01-11 | 2018-05-25 |
 | [A 2 65](A%202%2065%20Loi%20sur%20les%20relations%20et%20le%20d%C3%A9veloppement%20de%20la%20Gen%C3%A8ve%20internationale%20%28LGI%29.md) | Loi sur les relations et le développement de la Genève internationale | LGI | 2005-03-01 | 2017-01-01 |
