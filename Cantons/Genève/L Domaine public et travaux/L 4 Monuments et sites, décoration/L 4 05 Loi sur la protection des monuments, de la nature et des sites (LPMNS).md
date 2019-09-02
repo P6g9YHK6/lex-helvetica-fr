@@ -4,7 +4,7 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2019-03-09"
+version_date: "2019-09-03"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -142,7 +142,7 @@ Les frais engagés par l'Etat, en application des articles 19, alinéa 3, et 20,
 
 ### Art. 24(11) Droit de préemption <a id="art-24"></a>
 
-1 La commune du lieu de situation, subsidiairement le canton, bénéficie d’un droit de préemption légal sur les immeubles classés et les biens incamérés lorsque leur propriétaire entend les aliéner à titre onéreux. Mention de ce droit est faite au registre foncier.(42) 2 Le propriétaire qui aliène à titre onéreux ou promet d’aliéner avec octroi d’un droit d’emption un immeuble classé ou un bien incaméré doit en aviser immédiatement la commune du lieu de situation et le Conseil d’Etat, au plus tard dès le dépôt de l’acte au registre foncier. Il leur communique simultanément une copie certifiée conforme de cet acte.(42) Droit d’être entendu 3 Lorsque la commune ou le Conseil d’Etat envisage d’exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens. Décision 4 Dans le délai de 60 jours à compter de la date du dépôt de l’acte au registre foncier, la commune notifie, de manière séparée, aux parties liées par l’acte, sa décision soit de renoncer à l’exercice du droit de préemption, soit d’acquérir aux prix et conditions fixés dans l’acte. Elle avise simultanément le Conseil d’Etat de sa détermination. 5 Si l’avis et la copie de l’acte visés à l’alinéa 2 parviennent à la commune et au Conseil d’Etat postérieurement à la date du dépôt de l’acte au registre foncier, le délai de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte. 6 Dans l’hypothèse où la commune renonce à exercer son droit de préemption, le Conseil d’Etat, dans le délai de 30 jours, notifie à son tour, de manière séparée, aux parties liées par l’acte, sa décision, soit de renoncer à l’exercice du droit de préemption, soit d’acquérir aux prix et conditions fixés dans l’acte.
+1 La commune du lieu de situation, subsidiairement le canton, bénéficie d’un droit de préemption légal sur les immeubles classés et les biens incamérés lorsque leur propriétaire entend les aliéner à titre onéreux. Mention de ce droit est faite au registre foncier.(42) 2 Le propriétaire qui aliène à titre onéreux ou promet d’aliéner avec octroi d’un droit d’emption un immeuble classé ou un bien incaméré doit en aviser immédiatement la commune du lieu de situation et le Conseil d’Etat, au plus tard dès le dépôt de l’acte à l'office du registre foncier(43). Il leur communique simultanément une copie certifiée conforme de cet acte. (42) Droit d’être entendu 3 Lorsque la commune ou le Conseil d’Etat envisage d’exercer son droit de préemption, le préempteur doit interpeller préalablement le propriétaire et le tiers-acquéreur en leur faisant part de ses intentions et leur offrir la possibilité de faire valoir leurs moyens. Décision 4 Dans le délai de 60 jours à compter de la date du dépôt de l’acte à l'office du registre foncier (43), la commune notifie, de manière séparée, aux parties liées par l’acte, sa décision soit de renoncer à l’exercice du droit de préemption, soit d’acquérir aux prix et conditions fixés dans l’acte. Elle avise simultanément le Conseil d’Etat de sa détermination. 5 Si l’avis et la copie de l’acte visés à l’alinéa 2 parviennent à la commune et au Conseil d’Etat postérieurement à la date du dépôt de l’acte à l'office du registre foncier (43), le délai de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte. 6 Dans l’hypothèse où la commune renonce à exercer son droit de préemption, le Conseil d’Etat, dans le délai de 30 jours, notifie à son tour, de manière séparée, aux parties liées par l’acte, sa décision, soit de renoncer à l’exercice du droit de préemption, soit d’acquérir aux prix et conditions fixés dans l’acte.
 
 ### Art. 25 Expropriation <a id="art-25"></a>
 
@@ -516,3 +516,4 @@ a. : 42E, 47/4
 
 | 42. n.t. : 24/1, 24/2 | 26.04.2018 | 09.03.2019 |
 |---|---|---|
+| 43. n.t. : rectification selon 7C/1, B 2 05 (24/2, 24/4, 24/5) | 03.09.2019 | 03.09.2019 |
