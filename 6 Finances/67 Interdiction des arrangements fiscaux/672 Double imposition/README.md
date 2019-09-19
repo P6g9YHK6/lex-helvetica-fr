@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
+![Actes: 57](https://img.shields.io/badge/Actes-57-A3261F)
 
 ## Actes
 
@@ -35,6 +35,7 @@
 | [672.933.6](672.933.6%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20mise%20en%20%C2%9Cuvre%20de%20l%27accord%20FATCA%20avec%20les%20%C3%89tats-Unis%20%28Loi%20FATCA%29.md) | Loi fédérale du 27 septembre 2013 sur la mise en uvre de l'accord FATCA entre la Suisse et les États-Unis (Loi FATCA) |  | 2014-06-30 | 2014-06-30 ([RO 2014 1575](https://fedlex.data.admin.ch/eli/oc/2014/314)) |
 | [672.933.60](672.933.60%20Ordonnance%20FATCA.md) | Ordonnance FATCA du 6 juin 2014 |  | 2014-06-30 | 2014-06-30 ([RO 2014 1583](https://fedlex.data.admin.ch/eli/oc/2014/315)) |
 | [672.933.61](672.933.61%20Ordonnance%20concernant%20la%20convention%20de%20double%20imposition%20am%C3%A9ricano-suisse.md) | Ordonnance du 15 juin 1998 concernant la convention de double imposition américano-suisse du 2 octobre 1996 |  | 1998-02-01 | 2011-11-30 ([RO 2011 5259](https://fedlex.data.admin.ch/eli/oc/2011/756)) |
+| [672.933.62](672.933.62%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20du%20protocole%20modifiant%20la%20Convention%20avec%20les%20%C3%89tats-Unis%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation du protocole modifiant la Convention entre la Suisse et les États-Unis d'Amérique contre les doubles impositions |  | 2019-09-20 | 2019-09-20 ([RO 2019 3143](https://fedlex.data.admin.ch/eli/oc/2019/579)) |
 | [672.934.5](672.934.5%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20portant%20approbation%20d%27un%20protocole%20modifiant%20la%20Convention%20avec%20la%20Finlande%20contre%E2%80%A6.md) | Arrêté fédéral du 18 juin 2010 portant approbation d'un protocole modifiant la Convention entre la Suisse et la Finlande contre les doubles impositions |  | 2010-12-19 | 2010-12-19 ([RO 2010 5949](https://fedlex.data.admin.ch/eli/oc/2010/852)) |
 | [672.934.50](672.934.50%20Arr%C3%AAt%C3%A9%20f%C3%A9d%C3%A9ral%20concernant%20un%20compl%C3%A9ment%20%C3%A0%20la%20convention%20contre%20les%20doubles%20impositions%20avec%E2%80%A6.md) | Arrêté fédéral du 23 décembre 2011 concernant un complément à la convention contre les doubles impositions entre la Suisse et la Finlande |  | 2013-02-03 | 2013-02-03 ([RO 2013 341](https://fedlex.data.admin.ch/eli/oc/2013/59)) |
 | [672.934.51](672.934.51%20Ordonnance%20relative%20%C3%A0%20la%20convention%20de%20double%20imposition%20conclue%20avec%20la%20Finlande.md) | Ordonnance du 23 août 2006 relative à la convention de double imposition conclue entre la Suisse et la Finlande |  | 2007-01-01 | 2007-01-01 ([RO 2006 3931](https://fedlex.data.admin.ch/eli/oc/2006/590)) |
