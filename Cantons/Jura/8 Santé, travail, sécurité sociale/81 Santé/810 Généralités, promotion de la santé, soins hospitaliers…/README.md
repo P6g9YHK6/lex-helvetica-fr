@@ -18,7 +18,7 @@
 | [810.021](810.021%20Ordonnance%20concernant%20les%20droits%20des%20patients.md) | Ordonnance concernant les droits des patients |  | 2007-05-01 | 2017-06-01 |
 | [810.05](810.05%20Ordonnance%20concernant%20les%20recherches%20sur%20l%27%C3%AAtre%20humain.md) | Ordonnance concernant les recherches sur l'être humain |  | 1996-02-01 | 1996-02-01 |
 | [810.06](810.06%20Loi%20sur%20l%27acquisition%2C%20la%20mise%20en%20service%2C%20l%27utilisation%20et%20le%20renouvellement%20de%20certains%E2%80%A6.md) | Loi sur l'acquisition, la mise en service, l'utilisation et le renouvellement de certains équipements médicaux |  | 2005-04-01 | 2005-04-01 |
-| [810.11](810.11%20Loi%20sur%20les%20%C3%A9tablissements%20hospitaliers.md) | Loi sur les établissements hospitaliers |  | 2005-01-01 | 2012-01-01 |
+| [810.11](810.11%20Loi%20sur%20les%20%C3%A9tablissements%20hospitaliers.md) | Loi sur les établissements hospitaliers |  | 2005-01-01 | 2019-10-01 |
 | [810.111.1](810.111.1%20Ordonnance%20sur%20les%20%C3%A9tablissements%20hospitaliers.md) | Ordonnance sur les établissements hospitaliers |  | 2012-05-01 | 2018-07-01 |
 | [810.23](810.23%20Arr%C3%AAt%C3%A9%20concernant%20le%20service%20de%20pathologie%20de%20I%E2%80%99H%C3%B4pital%20r%C3%A9gional%20de%20Del%C3%A9mont.md) | Arrêté concernant le service de pathologie de I’Hôpital régional de Delémont |  | 1979-01-01 | 1979-01-01 |
 | [810.31](810.31%20Ordonnance%20concernant%20la%20Fondation%20pour%20l%27Aide%20et%20les%20Soins%20%C3%A0%20domicile.md) | Ordonnance concernant la Fondation pour l'Aide et les Soins à domicile |  | 2005-01-01 | 2011-01-01 |
