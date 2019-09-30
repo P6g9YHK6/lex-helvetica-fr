@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [652.11](652.11%20Loi%20sur%20le%20droit%20de%20timbre%20%28LTim%29.md) | Loi sur le droit de timbre | LTim | 1991-07-01 | 2014-01-01 |
+| [652.11](652.11%20Loi%20sur%20le%20droit%20de%20timbre%20%28LTim%29.md) | Loi sur le droit de timbre | LTim | 1991-07-01 | 2019-10-01 |
 | [652.31.1](652.31.1%20R%C3%A8glement%20concernant%20la%20perception%20de%20l%27imp%C3%B4t%20cantonal%20sur%20les%20chiens%20%28RICC%29.md) | Règlement concernant la perception de l'impôt cantonal sur les chiens | RICC | 2005-01-01 | 2012-01-01 |
