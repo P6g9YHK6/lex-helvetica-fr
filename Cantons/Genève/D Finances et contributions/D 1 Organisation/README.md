@@ -13,7 +13,7 @@
 | [D 1 05.06](D%201%2005.06%20R%C3%A8glement%20sur%20la%20planification%20et%20la%20gestion%20financi%C3%A8re%20des%20investissements%20%28RPGFI%29.md) | Règlement sur la planification et la gestion financière des investissements | RPGFI | 2006-11-30 | 2019-06-19 |
 | [D 1 05.10](D%201%2005.10%20R%C3%A8glement%20sur%20la%20gestion%20des%20risques%20%28RGR%29.md) | Règlement sur la gestion des risques | RGR | 2015-11-15 | 2019-09-04 |
 | [D 1 05.12](D%201%2005.12%20R%C3%A8glement%20sur%20le%20recouvrement%20des%20cr%C3%A9ances%20de%20l%27Etat%20%28RRCE%29.md) | Règlement sur le recouvrement des créances de l'Etat | RRCE | 2010-12-09 | 2019-04-27 |
-| [D 1 05.15](D%201%2005.15%20R%C3%A8glement%20sur%20l%27%C3%A9tablissement%20des%20%C3%A9tats%20financiers%20%28REEF%29.md) | Règlement sur l'établissement des états financiers | REEF | 2010-12-23 | 2019-06-19 |
+| [D 1 05.15](D%201%2005.15%20R%C3%A8glement%20sur%20l%27%C3%A9tablissement%20des%20%C3%A9tats%20financiers%20%28REEF%29.md) | Règlement sur l'établissement des états financiers | REEF | 2010-12-23 | 2019-10-01 |
 | [D 1 05.20](D%201%2005.20%20R%C3%A8glement%20sur%20la%20tr%C3%A9sorerie%20de%20l%27Etat%20%28RTE%29.md) | Règlement sur la trésorerie de l'Etat | RTE | 2014-01-01 | 2018-09-04 |
 | [D 1 06](D%201%2006%20Loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28LFSI%29.md) | Loi sur le financement de la solidarité internationale | LFSI | 2002-07-01 | 2002-07-01 |
 | [D 1 06.01](D%201%2006.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20financement%20de%20la%20solidarit%C3%A9%20internationale%20%28RFSI%29.md) | Règlement d'application de la loi sur le financement de la solidarité internationale | RFSI | 2002-07-01 | 2019-02-18 |
