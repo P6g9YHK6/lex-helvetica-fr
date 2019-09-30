@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [701.1](701.1%20Loi%20sur%20les%20constructions%20et%20l%27am%C3%A9nagement%20du%20territoire%20%28LCAT%29.md) | Loi sur les constructions et l'aménagement du territoire | LCAT | 2006-01-01 | 2019-07-01 |
+| [701.1](701.1%20Loi%20sur%20les%20constructions%20et%20l%27am%C3%A9nagement%20du%20territoire%20%28LCAT%29.md) | Loi sur les constructions et l'aménagement du territoire | LCAT | 2006-01-01 | 2019-10-01 |
 | [701.11](701.11%20Ordonnance%20sur%20les%20constructions%20et%20l%E2%80%99am%C3%A9nagement%20du%20territoire%20%28OATC%29.md) | Ordonnance sur les constructions et l’aménagement du territoire | OATC | 1990-08-01 | 1990-08-01 |
 | [701.12](701.12%20Ordonnance%20concernant%20la%20cellule%20administrative%20responsable%20de%20la%20proc%C3%A9dure%20acc%C3%A9l%C3%A9r%C3%A9e%20en%20mati%C3%A8re%E2%80%A6.md) | Ordonnance concernant la cellule administrative responsable de la procédure accélérée en matière de permis de construire dans les zones d'activités d'intérêt cantonal |  | 2012-04-01 | 2012-04-01 |
 | [701.251](701.251%20Ordonnance%20concernant%20la%20r%C3%A9clame%20ext%C3%A9rieure%20et%20sur%20la%20voie%20publique.md) | Ordonnance concernant la réclame extérieure et sur la voie publique |  | 1979-01-01 | 2007-01-01 |
