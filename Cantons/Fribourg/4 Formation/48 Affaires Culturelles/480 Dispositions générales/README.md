@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [480.1](480.1%20Loi%20sur%20les%20affaires%20culturelles%20%28LAC%29.md) | Loi sur les affaires culturelles | LAC | 1996-07-01 | 2009-01-01 ([FR 2008_118](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1265/pdf_file)) |
-| [480.11](480.11%20R%C3%A8glement%20sur%20les%20affaires%20culturelles%20%28RAC%29.md) | Règlement sur les affaires culturelles | RAC | 2003-01-01 | 2019-06-01 ([FR 2019_037](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5481/pdf_file)) |
+| [480.11](480.11%20R%C3%A8glement%20sur%20les%20affaires%20culturelles%20%28RAC%29.md) | Règlement sur les affaires culturelles | RAC | 2003-01-01 | 2019-10-01 ([FR 2019_077](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5633/pdf_file)) |
 | [480.46](480.46%20Ordonnance%20concernant%20l%27octroi%20d%27aides%20ponctuelles%20%C3%A0%20la%20cr%C3%A9ation%20en%20faveur%20des%20compagnies%20th%C3%A9%C3%A2trales%E2%80%A6.md) | Ordonnance concernant l'octroi d'aides ponctuelles à la création en faveur des compagnies théâtrales confirmées |  | 2012-09-01 | 2012-09-01 |
