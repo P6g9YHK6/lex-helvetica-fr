@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,4 +16,5 @@
 | [0.814.325](0.814.325%20Protocole%20%C3%A0%20la%20Convention%20sur%20la%20pollution%20atmosph%C3%A9rique%20transfronti%C3%A8re%20%C3%A0%20longue%20distance%E2%80%A6%20%281998%29.md) | Protocole du 24 juin 1998 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux polluants organiques persistants (avec annexes) |  | 2003-10-23 | 2015-02-25 ([RO 2003 4423](https://fedlex.data.admin.ch/eli/oc/2003/663)) |
 | [0.814.326](0.814.326%20Protocole%20%C3%A0%20la%20Convention%20sur%20la%20pollution%20atmosph%C3%A9rique%20transfronti%C3%A8re%20%C3%A0%20longue%20distance%E2%80%A6%20%281998%29.md) | Protocole du 24 juin 1998 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux métaux lourds (avec annexes) |  | 2003-12-29 | 2017-05-10 ([RO 2004 1189](https://fedlex.data.admin.ch/eli/oc/2004/140)) |
 | [0.814.327](0.814.327%20Protocole%20%C3%A0%20la%20Convention%20de%201979%20sur%20la%20pollution%20atmosph%C3%A9rique%20transfronti%C3%A8re%20%C3%A0%20longue%E2%80%A6%20%281999%29.md) | Protocole du 30 novembre 1999 à la Convention de 1979 sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique (avec annexes) |  | 2005-12-13 | 2019-10-22 ([RO 2006 257](https://fedlex.data.admin.ch/eli/oc/2006/53)) |
+| [0.814.327.1](0.814.327.1%20D%C3%A9cision%202012-2%20relative%20%C3%A0%20l%27amendement%20du%20Protocole%20de%201999%20%C3%A0%20la%20Convention%20sur%20la%20pollution%E2%80%A6%20%282012%29.md) | Décision 2012/2 du 4 mai 2012 relative à l'amendement du Protocole de 1999 à la Convention sur la pollution atmosphérique transfrontière à longue distance, relatif à la réduction de l'acidification, de l'eutrophisation et de l'ozone troposphérique (avec annexe) |  | 2019-10-22 | 2019-10-22 ([RO 2019 2709](https://fedlex.data.admin.ch/eli/oc/2019/512)) |
 | [0.814.328](0.814.328%20Protocole%20%C3%A0%20la%20Convention%20sur%20la%20pollution%20atmosph%C3%A9rique%20transfronti%C3%A8re%20%C3%A0%20longue%20distance%E2%80%A6%20%281991%29.md) | Protocole du 18 novembre 1991 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif à la lutte contre les émissions des composés organiques volatils ou leurs flux transfrontières (avec annexes) |  | 1997-09-29 | 2010-03-15 ([RO 2005 1679](https://fedlex.data.admin.ch/eli/oc/2005/271)) |
