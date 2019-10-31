@@ -4,7 +4,7 @@ nr: "710"
 title: "Loi sur l'expropriation pour cause d'utilité publique"
 short: "LEXUP"
 link: "https://www.lexfind.ch/fe/de/tol/10209"
-version_date: "2019-05-01"
+version_date: "2019-11-01"
 type: "Loi"
 in_force_since: "1997-01-01"
 source_format: "pdf"
@@ -229,6 +229,8 @@ La décision du Conseil d'Etat statuant sur le caractère d'utilité publique du
 - d) des droits de durée limitée doivent être renouvelés.
 
 [^art_20-1]: Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
+
+### Dossier d'enquête
 
 #### Art. 21 <a id="art-21"></a>
 
@@ -808,7 +810,9 @@ L'action de l'exproprié lésé par la renonciation à l'expropriation se prescr
 
 #### Droit de rétrocession
 
-##### Art. 86 <a id="art-86"></a>
+##### Conditions
+
+###### Art. 86 <a id="art-86"></a>
 
 <sup>1</sup> Quel que soit le mode d'acquisition, l'exproprié ou ses héritiers peuvent demander la rétrocession des immeubles ou autres droits cédés contre remboursement de leur valeur si l'une des conditions suivantes est réalisée:
 
@@ -892,9 +896,9 @@ Celui qui est atteint dans ses intérêts par une expropriation matérielle et q
 
 #### Art. 96[^art_96-1] <a id="art-96"></a>
 
-Le droit de demander une indemnité se prescrit par 2 ans dès le jour où la restriction est entrée en vigueur.
+Le droit de demander une indemnité se prescrit par cinq ans dès le jour où la restriction est entrée en vigueur.
 
-[^art_96-1]: Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019
+[^art_96-1]: Teneur selon L du 26 mars 2019 (RSN 701.0; FO 2019 N° 15) avec effet au 1er mai 2019 et L du 3 septembre 2019 (FO 2019 N° 38) avec effet au 1er novembre 2019 
 
 ### Demande d'indemnité
 
@@ -1072,9 +1076,7 @@ La présente loi est soumise au référendum facultatif.
 
 #### Art. 117 <a id="art-117"></a>
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.
-
-Loi promulguée par le Conseil d'Etat le 1<sup>er</sup> avril 1987.
+Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la présente loi dont il fixe la date d'entrée en vigueur. Loi promulguée par le Conseil d'Etat le 1<sup>er</sup> avril 1987.
 
 L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> avril 1987.
 
