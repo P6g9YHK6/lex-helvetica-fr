@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [J 1 20](J%201%2020%20Loi%20prot%C3%A9geant%20les%20garanties%20fournies%20par%20les%20employ%C3%A9s%20%28LPGFE%29.md) | Loi protégeant les garanties fournies par les employés | LPGFE | 1959-04-01 | 2007-01-27 |
 | [J 1 45](J%201%2045%20Loi%20sur%20les%20jours%20f%C3%A9ri%C3%A9s%20%28LJF%29.md) | Loi sur les jours fériés | LJF | 1991-01-01 | 1991-01-01 |
 | [J 1 50.03](J%201%2050.03%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20de%20l%E2%80%99%C3%A9conomie%20domestique%20%28CTT-EDom%29.md) | Contrat-type de travail avec salaires minimaux impératifs de l’économie domestique | CTT-EDom | 2005-05-03 | 2018-01-01 |
+| [J 1 50.07](J%201%2050.07%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20pour%20le%20secteur%20de%20la%20m%C3%A9catronique%20%28CTT-M%C3%A9ca%29.md) | Contrat-type de travail avec salaires minimaux impératifs pour le secteur de la mécatronique | CTT-Méca | 2019-11-01 | 2019-11-01 |
 | [J 1 50.09](J%201%2050.09%20Contrat-type%20de%20travail%20de%20l%E2%80%99agriculture%20%28CTT-Agri%29.md) | Contrat-type de travail de l’agriculture | CTT-Agri | 2004-07-01 | 2016-06-01 |
 | [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20de%20la%20floriculture%20%28CTT-Flor%29.md) | Contrat-type de travail de la floriculture | CTT-Flor | 2004-07-01 | 2016-06-01 |
 | [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20majeurs%20%28CTT-TPMaj%29.md) | Contrat-type de travail des jeunes gens au pair majeurs | CTT-TPMaj | 2004-07-01 | 2018-07-01 |
