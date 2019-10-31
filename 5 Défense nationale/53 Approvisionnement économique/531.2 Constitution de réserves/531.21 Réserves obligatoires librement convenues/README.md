@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Domaines
 
@@ -14,4 +14,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [531.211.31](531.211.31%20Ordonnance%20du%20DEFR%20sur%20la%20lib%C3%A9ration%20de%20r%C3%A9serves%20obligatoires%20d%E2%80%99antibiotiques.md) | Ordonnance du DEFR sur la libération de réserves obligatoires d’antibiotiques |  | 2019-11-01 | 2019-11-01 ([RO 2019 3211](https://fedlex.data.admin.ch/eli/oc/2019/588)) |
 | [531.211.36](531.211.36%20Ordonnance%20du%20DEFR%20sur%20la%20lib%C3%A9ration%20des%20r%C3%A9serves%20obligatoires%20de%20vaccins%20antirabiques.md) | Ordonnance du DEFR du 3 septembre 2019 sur la libération des réserves obligatoires de vaccins antirabiques |  | 2019-09-25 | 2019-09-25 ([RO 2019 2913](https://fedlex.data.admin.ch/eli/oc/2019/529)) |
