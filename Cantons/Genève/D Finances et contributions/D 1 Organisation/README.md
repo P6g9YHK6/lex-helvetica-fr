@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [D 1 05](D%201%2005%20Loi%20sur%20la%20gestion%20administrative%20et%20financi%C3%A8re%20de%20l%E2%80%99Etat%20%28LGAF%29.md) | Loi sur la gestion administrative et financière de l’Etat | LGAF | 2005-08-04 | 2019-06-19 |
+| [D 1 05](D%201%2005%20Loi%20sur%20la%20gestion%20administrative%20et%20financi%C3%A8re%20de%20l%E2%80%99Etat%20%28LGAF%29.md) | Loi sur la gestion administrative et financière de l’Etat | LGAF | 2005-08-04 | 2019-11-02 |
 | [D 1 05.04](D%201%2005.04%20R%C3%A8glement%20sur%20la%20planification%20financi%C3%A8re%20et%20le%20contr%C3%B4le%20budg%C3%A9taire%20%28RPFCB%29.md) | Règlement sur la planification financière et le contrôle budgétaire | RPFCB | 2014-08-27 | 2018-11-15 |
 | [D 1 05.06](D%201%2005.06%20R%C3%A8glement%20sur%20la%20planification%20et%20la%20gestion%20financi%C3%A8re%20des%20investissements%20%28RPGFI%29.md) | Règlement sur la planification et la gestion financière des investissements | RPGFI | 2006-11-30 | 2019-06-19 |
 | [D 1 05.10](D%201%2005.10%20R%C3%A8glement%20sur%20la%20gestion%20des%20risques%20%28RGR%29.md) | Règlement sur la gestion des risques | RGR | 2015-11-15 | 2019-09-04 |
