@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 73](https://img.shields.io/badge/Actes-73-A3261F)
+![Actes: 74](https://img.shields.io/badge/Actes-74-A3261F)
 
 ## Actes
 
@@ -81,3 +81,4 @@
 | [0.362.380.083](0.362.380.083%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 10 juillet 2019 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2019/1240 relatif à la création d'un réseau européen d'officiers de liaison «Immigration» (Développement de l'acquis de Schengen) |  | 2019-07-10 | 2019-07-10 ([RO 2019 2541](https://fedlex.data.admin.ch/eli/oc/2019/468)) |
 | [0.362.380.084](0.362.380.084%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%20du%20r%C3%A8glement%20%28UE%29%E2%80%A6%20%28code%20des%20visas%29.md) | Échange de notes du 14 août 2019 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2019/1155 portant modification du règlement (CE) n<sup>o</sup> 810/2009 établissant un code communautaire des visas (code des visas) |  | 2019-08-14 | 2019-08-14 ([RO 2019 2941](https://fedlex.data.admin.ch/eli/oc/2019/534)) |
 | [0.362.380.087](0.362.380.087%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 14 février 2018 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2017/2225 modifiant le règlement (UE) 2016/399 en ce qui concerne l'utilisation du système d'entrée et de sortie (EES) (Développement de l'acquis de Schengen) |  | 2019-11-07 | 2019-11-07 ([RO 2020 1377](https://fedlex.data.admin.ch/eli/oc/2020/265)) |
+| [0.362.380.088](0.362.380.088%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 14 février 2018 entre la Suisse et l'Union européenne concernant la reprise du Règlement (UE) 2017/2226 portant création d'un système d'entrée et de sortie (EES) et modifiant la convention d'application de l'accord de Schengen et les règlements (CE) n<sup>o</sup> 767/2008 et (UE) n<sup>o</sup> 1077/2011 (Développement de l'acquis de Schengen) |  | 2019-11-07 | 2019-11-07 ([RO 2020 1379](https://fedlex.data.admin.ch/eli/oc/2020/266)) |
