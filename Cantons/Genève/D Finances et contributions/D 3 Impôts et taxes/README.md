@@ -2,19 +2,20 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 46](https://img.shields.io/badge/Actes-46-A3261F)
+![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2019-05-14 |
+| [D 3 05](D%203%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28LCP%29.md) | Loi générale sur les contributions publiques | LCP | 2005-01-01 | 2019-11-09 |
 | [D 3 05.04](D%203%2005.04%20R%C3%A8glement%20d%E2%80%99application%20de%20diverses%20dispositions%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%E2%80%A6%20%28RDLCP%29.md) | Règlement d’application de diverses dispositions de la loi générale sur les contributions publiques | RDLCP | 2005-01-01 | 2019-01-01 |
 | [D 3 05.12](D%203%2005.12%20R%C3%A8glement%20d%27application%20de%20l%27article%20110A%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20les%20contributions%20publiques%20%28RCP-110A%29.md) | Règlement d'application de l'article 110A de la loi générale sur les contributions publiques | RCP-110A | 1964-03-06 | 1964-03-06 |
 | [D 3 05.16](D%203%2005.16%20R%C3%A8glement%20concernant%20l%E2%80%99adaptation%20de%20certaines%20contributions%20au%20co%C3%BBt%20de%20la%20vie%20%28RACV%29.md) | Règlement concernant l’adaptation de certaines contributions au coût de la vie | RACV | 1999-11-04 | 2019-09-11 |
 | [D 3 05.20](D%203%2005.20%20R%C3%A8glement%20concernant%20le%20calcul%20de%20la%20capacit%C3%A9%20financi%C3%A8re%20des%20communes%20%28RCFC%29.md) | Règlement concernant le calcul de la capacité financière des communes | RCFC | 2005-01-01 | 2019-02-18 |
 | [D 3 05.30](D%203%2005.30%20Arr%C3%AAt%C3%A9%20approuvant%20le%20nombre%20des%20centimes%20additionnels%20%C3%A0%20percevoir%20pour%20l%27ann%C3%A9e%202019%20par%E2%80%A6%20%28ArCA-2019%29.md) | Arrêté approuvant le nombre des centimes additionnels à percevoir pour l'année 2019 par les communes du canton de Genève à l'exception de la commune de Carouge | ArCA-2019 | 2005-01-01 | 2019-01-01 |
 | [D 3 06](D%203%2006%20Loi%20relative%20%C3%A0%20la%20diminution%20de%20l%27imp%C3%B4t%20sur%20le%20revenu%20des%20personnes%20physiques%20%28LDIRPP%29.md) | Loi relative à la diminution de l'impôt sur le revenu des personnes physiques | LDIRPP | 1999-10-16 | 1999-10-16 |
+| [D 3 07](D%203%2007%20Loi%20sur%20les%20centimes%20additionnels%20cantonaux%20%28LCACant%29.md) | Loi sur les centimes additionnels cantonaux | LCACant | 2019-11-09 | 2019-11-09 |
 | [D 3 08](D%203%2008%20Loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28LIPP%29.md) | Loi sur l'imposition des personnes physiques | LIPP | 2010-01-01 | 2019-01-01 |
 | [D 3 08.01](D%203%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28RIPP%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques | RIPP | 2010-01-21 | 2018-11-07 |
 | [D 3 08.03](D%203%2008.03%20R%C3%A8glement%20transitoire%20relatif%20%C3%A0%20la%20d%C3%A9duction%20des%20imp%C3%B4ts%20fonciers%20pour%20l%27imp%C3%B4t%20sur%20le%20revenu%E2%80%A6%20%28RTDIF%29.md) | Règlement transitoire relatif à la déduction des impôts fonciers pour l'impôt sur le revenu des personnes physiques | RTDIF | 2010-11-11 | 2010-11-11 |
