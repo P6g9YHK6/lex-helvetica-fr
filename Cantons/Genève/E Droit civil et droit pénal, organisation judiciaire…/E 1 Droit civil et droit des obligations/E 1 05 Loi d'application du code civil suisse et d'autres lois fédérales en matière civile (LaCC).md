@@ -4,7 +4,7 @@ nr: "E 1 05"
 title: "Loi d'application du code civil suisse et d'autres lois fédérales en matière civile"
 short: "LaCC"
 link: "https://www.lexfind.ch/fe/de/tol/31463"
-version_date: "2019-09-03"
+version_date: "2019-11-09"
 type: "Loi"
 in_force_since: "2005-01-18"
 source_format: "pdf"
@@ -230,7 +230,7 @@ Les parties procèdent en langue française.
 - a) portant sur les assurances complémentaires à l’assurance-accidents obligatoire prévue par la loi fédérale sur l’assurance-accidents, du 20 mai 1981, y compris celles servies par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004;
 - b) portant sur les assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994, y compris celles servies par les entreprises d’assurance soumises à la loi fédérale sur la surveillance des entreprises d’assurances, du 17 décembre 2004.
 
-4 Il n’est pas prélevé de frais judiciaires ni alloué de dépens en matière de placement à des fins d’assistance. Les frais d’expertises peuvent être mis à la charge des parties dans l’aisance. 5 Il n’est pas prélevé de frais pour les litiges concernant les contrats conclus avec les consommateurs (art. 32 CPC). (8)
+4 Il n’est pas prélevé de frais judiciaires ni alloué de dépens en matière de placement à des fins d’assistance. Les frais d’expertises peuvent être mis à la charge des parties dans l’aisance. 5 Il n’est pas prélevé de frais pour les litiges concernant les contrats conclus avec les consommateurs (art. 32 CPC). Cette exemption ne s’étend pas au cessionnaire en cas de cession de créance ou de dette.(15)
 
 ### Art. 23 Cas spéciaux <a id="art-23"></a>
 
@@ -1439,3 +1439,5 @@ Modifications :
 13\. n.t. : 147/1b 27.04.2018 01.01.2019
 
 14\. n.t. : rectification selon 7C/1, B 2 05 (56/1, 119, 145/2, 147/1e, 147/4, 149/2, chap. II du titre V, 151 (note), 151/2, 157/1, 157/4, 159/1, 163/1, 166/1, section 2 du chap. II du 03.09.2019 03.09.2019 titre V, 170 (note), 170/1, 170/2, 170/3, 170/4, 170/5, 170/6, 170/7, 170/8, 171/1, 174/2, 174/3, 174/4, 175/2, 175/3, 175/4, 178, 180, 181/1, 185/3, 229 (note), 229/1, 229/3, 233 (note), 233/1, 233/2, 233/3, 237 phr. 1, 237/a, 239)
+
+15\. n.t. : 22/5 13.09.2019 09.11.2019
