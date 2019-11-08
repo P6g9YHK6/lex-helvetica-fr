@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2019-05-14"
+version_date: "2019-11-09"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -1200,9 +1200,9 @@ Le Conseil d’Etat est autorisé à transiger sur la quotité des amendes encou
 
 ### Titre IV Centimes additionnels cantonaux
 
-#### Art. 289(223) Fixation annuelle <a id="art-289"></a>
+#### Art. 289(223) Fixation(252) <a id="art-289"></a>
 
-1 Chaque année, la loi budgétaire décrète s’il y a lieu de percevoir des centimes additionnels au profit de l’Etat; elle détermine sur quels impôts et sur quelles taxes ils doivent être perçus et en fixe la quotité. 2 Il n'est pas perçu de centimes additionnels cantonaux sur l'impôt sur le capital des nouvelles entreprises organisées sous forme de sociétés de capitaux, au sens de l'article 1, alinéa 2, lettre a, de la loi sur l’imposition des personnes morales, du 23 septembre 1994; la durée de l'allégement est de 3 ans. 3 Le Conseil d'Etat fixe les modalités d'application des dispositions de l'alinéa 2.
+1 La loi sur les centimes additionnels cantonaux, du 13 septembre 2019, décrète s’il y a lieu de percevoir des centimes additionnels au profit de l’Etat; elle détermine sur quels impôts et sur quelles taxes ils doivent être perçus et en fixe la quotité.(252) 2 Il n'est pas perçu de centimes additionnels cantonaux sur l'impôt sur le capital des nouvelles entreprises organisées sous forme de sociétés de capitaux, au sens de l'article 1, alinéa 2, lettre a, de la loi sur l’imposition des personnes morales, du 23 septembre 1994; la durée de l'allégement est de 3 ans. 3 Le Conseil d'Etat fixe les modalités d'application des dispositions de l'alinéa 2.
 
 ## 2e partie Impôts communaux
 
@@ -2415,3 +2415,5 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 250\. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2) 18.02.2019 18.02.2019
 
 re partie, 240/1, 244, 14.05.2019 14.05.2019 251. n.t. : rectification selon 7C/1, B 2 05 (76/5, 86A/1, 133/1, 217/4, 217/5, paragraphe 1 de la sous-section 5 de la section 2 du chap. I du titre III de la 1 253/1, 266, 287/b (sous-note), 287/b, 391, 395/1, 456)
+
+252\. n.t. : 289 (note), 289/1 13.09.2019 09.11.2019
