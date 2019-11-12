@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -13,7 +13,6 @@
 | [E 4 10](E%204%2010%20Loi%20d%E2%80%99application%20du%20code%20p%C3%A9nal%20suisse%20et%20d%E2%80%99autres%20lois%20f%C3%A9d%C3%A9rales%20en%20mati%C3%A8re%20p%C3%A9nale%20%28LaCP%29.md) | Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale | LaCP | 2003-07-12 | 2019-09-03 |
 | [E 4 10.03](E%204%2010.03%20R%C3%A8glement%20fixant%20le%20tarif%20des%20frais%20en%20mati%C3%A8re%20p%C3%A9nale%20%28RTFMP%29.md) | Règlement fixant le tarif des frais en matière pénale | RTFMP | 2011-01-01 | 2017-01-01 |
 | [E 4 10.04](E%204%2010.04%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20du%20code%20p%C3%A9nal%20suisse%20en%20mati%C3%A8re%20d%27interruption%20de%20grossesse%20non%E2%80%A6%20%28RCPIG%29.md) | Règlement d’exécution du code pénal suisse en matière d'interruption de grossesse non punissable | RCPIG | 2003-04-03 | 2019-05-14 |
-| [E 4 10.12](E%204%2010.12%20R%C3%A8glement%20de%20l%E2%80%99office%20cantonal%20du%20casier%20judiciaire%20%28ROCCJ%29.md) | Règlement de l’office cantonal du casier judiciaire | ROCCJ | 1994-01-01 | 2019-05-14 |
 | [E 4 10.15](E%204%2010.15%20R%C3%A8glement%20de%20fonctionnement%20de%20la%20commission%20d%27%C3%A9valuation%20de%20la%20dangerosit%C3%A9%20%28RComED%29.md) | Règlement de fonctionnement de la commission d'évaluation de la dangerosité | RComED | 2014-01-16 | 2016-12-22 |
 | [E 4 20.09](E%204%2020.09%20R%C3%A8glement%20sur%20le%20sort%20des%20pi%C3%A8ces%20%C3%A0%20conviction%20de%20peu%20de%20valeur%20%28RPCPV%29.md) | Règlement sur le sort des pièces à conviction de peu de valeur | RPCPV | 1994-01-01 | 2019-05-14 |
 | [E 4 50.15](E%204%2050.15%20R%C3%A8glement%20sur%20le%20service%20de%20probation%20et%20d%27insertion%20%28RSPI%29.md) | Règlement sur le service de probation et d'insertion | RSPI | 1994-01-01 | 2019-05-14 |
