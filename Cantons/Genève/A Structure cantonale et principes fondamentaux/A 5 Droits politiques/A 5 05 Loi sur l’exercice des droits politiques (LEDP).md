@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2019-07-20"
+version_date: "2019-11-19"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -14,7 +14,7 @@ source_format: "pdf"
 
 Tableau historique
 
-du 15 octobre 1982 (a)
+du 15 octobre 1982(a)
 
 (Entrée en vigueur : 1er juillet 1983)
 
@@ -102,7 +102,7 @@ Les rôles électoraux sont clos le cinquième jour qui précède le dernier jou
 
 #### Art. 17(9) Lieu où s’exerce le droit de vote <a id="art-17"></a>
 
-1 L’électeur ou l’électrice exerce son droit de vote dans l’arrondissement électoral où il a son domicile politique. Suisses de l’étranger 2 Le Suisse ou la Suissesse de l’étranger exerce son droit de vote conformément à la loi fédérale sur les personnes et les institutions suisses à l’étranger, du 26 septembre 2014. Etablissements hospitaliers ou de retraite 3 L’électeur ou l’électrice séjournant durablement dans un établissement hospitalier ou de retraite a la faculté d’exercer son droit de vote dans l’arrondissement électoral où se trouvait son dernier domicile politique dans le canton avant son entrée dans l’établissement, à condition qu’il en fasse la demande.
+1 L’électeur ou l’électrice exerce son droit de vote dans l’arrondissement électoral où il a son domicile politique. Suisses de l’étranger 2 Le Suisse ou la Suissesse de l’étranger exerce son droit de vote conformément à la loi fédérale sur les personnes et les institutions suisses à l’étranger, du 26 septembre 2014. (72) Etablissements hospitaliers ou de retraite 3 L’électeur ou l’électrice séjournant durablement dans un établissement hospitalier ou de retraite a la faculté d’exercer son droit de vote dans l’arrondissement électoral où se trouvait son dernier domicile politique dans le canton avant son entrée dans l’établissement, à condition qu’il en fasse la demande.
 
 ### Chapitre III Arrondissements électoraux et locaux de vote
 
@@ -161,7 +161,7 @@ Au cas où le service des votations et élections constate qu’une des indicati
 
 #### Art. 25(9) Présentation des candidats <a id="art-25"></a>
 
-Elections au Conseil national 1 Le droit fédéral règle le mode d’élection au Conseil national. (53) Elections au Conseil des Etats 2 Les conditions pour le dépôt des listes au Conseil national s’appliquent par analogie au dépôt des listes pour le Conseil des Etats. (53) Elections cantonales et communales 3 Les listes pour les élections cantonales, à l’exception d’un second tour, doivent être signées par 50 électeurs ou électrices au moins ayant le droit de vote en matière cantonale. (64) 4 Les listes pour les élections communales, à l’exception d’un second tour, doivent être signées par :
+1 Le droit fédéral règle le mode d’élection au Conseil national. (53) Elections au Conseil des Etats 2 Les conditions pour le dépôt des listes au Conseil national s’appliquent par analogie au dépôt des listes pour le Conseil des Etats. (53) Elections cantonales et communales 3 Les listes pour les élections cantonales, à l’exception d’un second tour, doivent être signées par 50 électeurs ou électrices au moins ayant le droit de vote en matière cantonale. (64) 4 Les listes pour les élections communales, à l’exception d’un second tour, doivent être signées par :
 
 - a) 10 électeurs ou électrices pour les communes jusqu’à 800 habitants;
 - b) 15 électeurs ou électrices pour les communes de 801 à 3 000 habitants;
@@ -188,7 +188,7 @@ La chancellerie d'Etat vérifie si les prises de position et les listes de candi
 
 #### Art. 29A(45) Transparence <a id="art-29a"></a>
 
-Obligations en cas de dépôt de listes de candidats 1 Tout parti politique, association ou groupement qui dépose des listes de candidats pour des élections cantonales ou communales – dans les communes dépassant 10 000 habitants – soumet chaque année à l’autorité compétente, le 30 juin au plus tard, ses comptes annuels, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Des dépenses totales de l'année écoulée inférieures à 15 000 francs entraînent une dispense de la vérification au sens des alinéas 9 et 10.(66) 2 A défaut, la prise en charge par l'Etat, au sens des articles 30 et 82, n’est pas versée ou doit être restituée. (66) 3 L’autorité compétente transmet un modèle de comptes qui est adressé, au début de chaque année, aux partis politiques, associations ou groupements concernés en leur rappelant leurs obligations et les délais à respecter. 4 Les dons anonymes ou sous pseudonymes sont interdits. Ils doivent être remboursés ou versés par le parti politique, l’association ou le groupement concerné à une association ou une fondation d’utilité publique poursuivant un but caritatif. Obligations en cas de prise de position pour les votations 5 Tout groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou communale soumet dans les 60 jours à l’autorité compétente les comptes relatifs à l’opération de vote concernée, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Si ses dépenses totales pour toutes les opérations électorales d’une même date sont inférieures à 10 000 francs, il est dispensé de la vérification au sens des alinéas 9 et 10.(66) 6 A défaut, la prise en charge par l'Etat des frais du parti politique, association ou groupement, relatifs à la votation, au sens de l’article 30, n’est pas versée. 7 L’autorité compétente transmet un modèle de comptes qui est adressé aux groupements concernés en leur rappelant leurs obligations et les délais à respecter. Vérification et consultation publique 8 Les comptes et les listes de donateurs peuvent être consultés auprès de l’autorité compétente par toute personne domiciliée ou exerçant ses droits politiques dans le canton. 9 Ils sont vérifiés systématiquement par un organe de contrôle indépendant choisi par le parti, l’association ou le groupement parmi les fiduciaires reconnues par l’autorité compétente. L’organe de contrôle au sens de la présente loi peut également fonctionner comme organe de contrôle ordinaire des comptes du parti, de l’association ou du groupement. 10 Au terme de ses vérifications, l’organe de contrôle délivre une attestation de conformité à l’attention de l’autorité compétente.
+Obligations en cas de dépôt de listes de candidats 1 Tout parti politique, association ou groupement qui dépose des listes de candidats pour des élections cantonales ou communales – dans les communes dépassant 10 000 habitants – soumet chaque année à l’autorité compétente, le 30 juin au plus tard, ses comptes annuels, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Des dépenses totales de l'année écoulée inférieures à 15 000 francs entraînent une dispense de la vérification au sens des alinéas 9 et 10.(66) 2 A défaut, la prise en charge par l'Etat, au sens des articles 30A (79) et 82, n’est pas versée ou doit être restituée.(66) 3 L’autorité compétente transmet un modèle de comptes qui est adressé, au début de chaque année, aux partis politiques, associations ou groupements concernés en leur rappelant leurs obligations et les délais à respecter. 4 Les dons anonymes ou sous pseudonymes sont interdits. Ils doivent être remboursés ou versés par le parti politique, l’association ou le groupement concerné à une association ou une fondation d’utilité publique poursuivant un but caritatif. Obligations en cas de prise de position pour les votations 5 Tout groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou communale soumet dans les 60 jours à l’autorité compétente les comptes relatifs à l’opération de vote concernée, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Si ses dépenses totales pour toutes les opérations électorales d’une même date sont inférieures à 10 000 francs, il est dispensé de la vérification au sens des alinéas 9 et 10.(66) 6 A défaut, la prise en charge par l'Etat des frais du parti politique, association ou groupement, relatifs à la votation, au sens de l’article 30, n’est pas versée. 7 L’autorité compétente transmet un modèle de comptes qui est adressé aux groupements concernés en leur rappelant leurs obligations et les délais à respecter. Vérification et consultation publique 8 Les comptes et les listes de donateurs peuvent être consultés auprès de l’autorité compétente par toute personne domiciliée ou exerçant ses droits politiques dans le canton. 9 Ils sont vérifiés systématiquement par un organe de contrôle indépendant choisi par le parti, l’association ou le groupement parmi les fiduciaires reconnues par l’autorité compétente. L’organe de contrôle au sens de la présente loi peut également fonctionner comme organe de contrôle ordinaire des comptes du parti, de l’association ou du groupement. 10 Au terme de ses vérifications, l’organe de contrôle délivre une attestation de conformité à l’attention de l’autorité compétente.
 
 ### Chapitre VI Affichage et propagande
 
@@ -495,7 +495,9 @@ Si une irrégularité viciant le résultat général d’une opération élector
 
 ##### Art. 75B(38) Pouvoirs de contrôle <a id="art-75b"></a>
 
-1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations électorales. 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations électorales. 3 La commission électorale centrale peut en outre procéder à des contrôles, en tout temps, indépendamment d'une opération électorale. 4 Toute irrégularité constatée par un membre de la commission électorale centrale doit être aussitôt rapportée à son président, qui transmet l'information à la chancellerie d'Etat ou, avant les opérations de dépouillement, au service des votations et élections. 5 Tout membre de la commission électorale centrale peut faire constater ses observations dans les procès-verbaux prévus aux articles 71 et 73, alinéa 2.
+1 La commission électorale centrale a accès à toutes les opérations du processus électoral. Elle reçoit sans délai tous les procès-verbaux et les documents établis durant les opérations 2 La commission électorale centrale contrôle également la régularité du vote électronique, ainsi que le fonctionnement des moyens techniques utilisés lors de l'ensemble des opérations
+
+3 La commission électorale centrale peut en outre procéder à des contrôles, en tout temps, indépendamment d'une opération électorale. 4 Toute irrégularité constatée par un membre de la commission électorale centrale doit être aussitôt rapportée à son président, qui transmet l'information à la chancellerie d'Etat ou, avant les opérations de dépouillement, au service des votations et élections. 5 Tout membre de la commission électorale centrale peut faire constater ses observations dans les procès-verbaux prévus aux articles 71 et 73, alinéa 2.
 
 ##### Art. 75C(38) Délégation législative <a id="art-75c"></a>
 
@@ -652,7 +654,7 @@ L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 
 
 ##### Art. 94 Acceptation <a id="art-94"></a>
 
-Référendum 1 La loi ou la délibération soumise à référendum est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre des voix immédiatement supérieur à la moitié du total des votes valables.(38) 2 Dans le cas d’une votation où deux lois de contenu incompatible modifiant la même loi au sens de l’article 57, alinéa 2, obtiennent la majorité absolue des suffrages, la loi qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est acceptée. En cas d’égalité à la question subsidiaire, la loi qui a obtenu le plus grand nombre de suffrages est acceptée.(76) 3 L'initiative est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre immédiatement supérieur à la moitié du total des votes valables. (76) 4 Dans le cas d’une votation où un contre-projet est opposé à une initiative, le projet qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est accepté pour autant que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages est accepté.(76)
+Référendum 1 La loi ou la délibération soumise à référendum est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre des voix immédiatement supérieur à la moitié du total des votes valables.(38) 2 Dans le cas d’une votation où deux lois de contenu incompatible modifiant la même loi au sens de l’article 57, alinéa 2, obtiennent la majorité absolue des suffrages, la loi qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est acceptée. En cas d’égalité à la question subsidiaire, la loi qui a obtenu le plus grand nombre de suffrages est acceptée.(76) Initiative 3 L'initiative est acceptée lorsqu'elle réunit la majorité absolue des suffrages, soit le nombre immédiatement supérieur à la moitié du total des votes valables. (76) 4 Dans le cas d’une votation où un contre-projet est opposé à une initiative, le projet qui a obtenu le plus grand nombre de suffrages à la question subsidiaire est accepté pour autant que la majorité requise à l’alinéa 2 ait été obtenue. En cas d’égalité à la question subsidiaire, le projet qui a obtenu le plus grand nombre de suffrages est accepté.(76)
 
 ### Chapitre II Elections majoritaires
 
@@ -1029,7 +1031,7 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 ##### Art. 193(57) Dispositions transitoires <a id="art-193"></a>
 
-Modification du 4 octobre 2013 1 L’article 116A n’est applicable qu’à partir de l’élection des magistrats du pouvoir judiciaire du printemps 2014. 2 Lors de l’élection mentionnée à l’alinéa 1, seuls les candidats à un poste de juge titulaire sont tenus de joindre à leur candidature le préavis du conseil supérieur de la magistrature. Modifications du 29 janvier 2016 3 Durant un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, sous réserve de l'article 60, alinéa 8, et de l'alinéa 4 de la présente disposition, le code source des applications permettant de faire fonctionner le vote électronique, de même que les documents liés à la sécurisation du système, ne peuvent être communiqués à des tiers sur la base de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(69) 4 Durant un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, le code source mentionné à l'article 60, alinéa 8, peut être éprouvé, sans toutefois être reproduit, par tout électeur qui justifie d'un intérêt scientifique et purement idéal et qui s'engage à en respecter la confidentialité. Le Conseil d'Etat fixe les conditions et modalités de ce test.(69) 5 A l'échéance d'un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, le Conseil d'Etat présente un rapport au Grand Conseil sur la mise en œuvre de l'article 60, alinéa 8 (publicité du code source).(69) 6 Dès l’entrée en vigueur de la loi 11841 du 4 novembre 2016, l’article 60, alinéa 8, mentionné aux alinéas 3 à 5 de la présente disposition, est remplacé par l’article 60B, alinéa 1. Modification du 25 novembre 2016 7 Les modifications découlant de la loi 11958 du 25 novembre 2016 s’appliquent pour la première fois aux élections générales organisées en 2017 pour le mandat débutant le 1 er janvier 2018 ainsi qu’à l’ensemble des opérations préalables nécessaires à leur organisation.(73) 8 Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs du Tribunal des prud’hommes apportées par la loi précitée ne sont pas applicables aux conciliateurs et aux conciliateurs-assesseurs en activité lors de son entrée en vigueur.(73)
+Modification du 4 octobre 2013 1 L’article 116A n’est applicable qu’à partir de l’élection des magistrats du pouvoir judiciaire du printemps 2014. 2 Lors de l’élection mentionnée à l’alinéa 1, seuls les candidats à un poste de juge titulaire sont tenus de joindre à leur candidature le préavis du conseil supérieur de la magistrature. Modifications du 29 janvier 2016 3 Durant un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, sous réserve de l'article 60, alinéa 8, et de l'alinéa 4 de la présente disposition, le code source des applications permettant de faire fonctionner le vote électronique, de même que les documents liés à la sécurisation du système, ne peuvent être communiqués à des tiers sur la base de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(69) 4 Durant un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, le code source mentionné à l'article 60, alinéa 8, peut être éprouvé, sans toutefois être reproduit, par tout électeur qui justifie d'un intérêt scientifique et purement idéal et qui s'engage à en respecter la confidentialité. Le Conseil d'Etat fixe les conditions et modalités de ce test.(69) 5 A l'échéance d'un délai de 3 ans à compter de l'entrée en vigueur de la loi 11701 du 29 janvier 2016, le Conseil d'Etat présente un rapport au Grand Conseil sur la mise en œuvre de l'article 60, alinéa 8 (publicité du code source).(69) Modifications du 4 novembre 2016 6 Dès l’entrée en vigueur de la loi 11841 du 4 novembre 2016, l’article 60, alinéa 8, mentionné aux alinéas 3 à 5 de la présente disposition, est remplacé par l’article 60B, alinéa 1. (72) Modification du 25 novembre 2016 7 Les modifications découlant de la loi 11958 du 25 novembre 2016 s’appliquent pour la première fois aux élections générales organisées en 2017 pour le mandat débutant le 1 er janvier 2018 ainsi qu’à l’ensemble des opérations préalables nécessaires à leur organisation.(73) 8 Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs du Tribunal des prud’hommes apportées par la loi précitée ne sont pas applicables aux conciliateurs et aux conciliateurs-assesseurs en activité lors de son entrée en vigueur.(73)
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur
 
@@ -1151,9 +1153,7 @@ Modifications :
 
 55\. n.t. : 24/6 21.03.2013 01.06.2013
 
-56\. n.t. : 66/3 28.06.2013 28.09.2013
-
-57\. n. : 116A, 193 04.10.2013 30.11.2013
+56\. n.t. : 66/3 28.06.2013 28.09.2013 57. n. : 116A, 193 04.10.2013 30.11.2013
 
 58\. n.t. : 29A/5 29.11.2013 01.02.2014
 
@@ -1161,7 +1161,9 @@ Modifications :
 
 60\. n. : 41/1e:, n.t. : 49 24.01.2014 01.05.2014
 
-61\. n.t. : rectification selon 7C/1, B 2 05 (4/1, 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3) 15.02.2014 15.02.2014 62. n.t. : 142/1 phr. 1 13.03.2014 01.06.2014
+61\. n.t. : rectification selon 7C/1, B 2 05 (4/1, 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3) 15.02.2014 15.02.2014
+
+62\. n.t. : 142/1 phr. 1 13.03.2014 01.06.2014
 
 63\. n.t. : 180 11.04.2014 14.06.2014
 
@@ -1194,3 +1196,7 @@ Modifications :
 77\. n.t. : rectification selon 7C/1, B 2 05 (45/3) 14.05.2019 14.05.2019
 
 78\. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019
+
+79\. n.t. : rectification selon 7C/1, B 2 05 (29A/2) 19.11.2019 19.11.2019
+
+Elections au Conseil national
