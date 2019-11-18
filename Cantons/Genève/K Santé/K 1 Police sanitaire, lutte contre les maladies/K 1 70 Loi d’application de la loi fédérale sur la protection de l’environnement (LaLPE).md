@@ -4,7 +4,7 @@ nr: "K 1 70"
 title: "Loi d’application de la loi fédérale sur la protection de l’environnement"
 short: "LaLPE"
 link: "https://www.lexfind.ch/fe/de/tol/31197"
-version_date: "2019-06-08"
+version_date: "2019-11-19"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -157,7 +157,7 @@ Lorsque le premier niveau d’alerte est activé (niveau 1), le Conseil d’Etat
 
 #### Art. 15G(13) Niveau d’alerte 2 <a id="art-15g"></a>
 
-Lorsque le deuxième niveau d’alerte est activé (niveau 2), outre les mesures définies à l’article 15E, le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
+Lorsque le deuxième niveau d’alerte est activé (niveau 2), outre les mesures définies à l’article 15F (14), le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
 
 - a) la gratuité de tous les billets de l’offre de transport Unireso dès le lendemain de l’annonce du niveau d’alerte. Les titulaires d’abonnement ne peuvent prétendre ni à un remboursement ni à un dédommagement;
 - b) la communication d’un avis intercantonal de pollution aux médias;
@@ -165,7 +165,7 @@ Lorsque le deuxième niveau d’alerte est activé (niveau 2), outre les mesures
 
 #### Art. 15H(13) Niveau d’alerte 3 <a id="art-15h"></a>
 
-Lorsque le troisième niveau d’alerte est activé (niveau 3), outre les mesures prévues aux articles 15E et 15F, le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
+Lorsque le troisième niveau d’alerte est activé (niveau 3), outre les mesures prévues aux articles 15F (14) et 15G(14), le Conseil d’Etat ordonne la mise en œuvre des mesures suivantes :
 
 - a) l’interdiction des feux en plein air et des feux de confort;
 - b) la circulation différenciée de la classe 3 des véhicules définie dans le règlement d’application.
@@ -285,3 +285,4 @@ Modifications :
 | 11. n.t. : 2°cons. | 23.01.2015 | 21.03.2015 |
 | 12. n. : chap. VIA, 15C, 15D, 15E, 15F, 15G, 15H, 15I | 23.11.2018 | 26.01.2019 |
 | 13. n. : (d. : 7/2-3 >> 7/3-4) 7/2, 13A, ( d. : 15A-15I >> 15B-15J) 15A | 09.04.2019 | 08.06.2019 |
+| 14. n.t. : rectification selon 7C/1, B 2 05 (15G phr. 1, 15H phr. 1) | 19.11.2019 | 19.11.2019 |
