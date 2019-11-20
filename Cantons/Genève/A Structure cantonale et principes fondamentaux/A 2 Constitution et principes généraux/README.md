@@ -32,5 +32,5 @@
 | [A 2 65](A%202%2065%20Loi%20sur%20les%20relations%20et%20le%20d%C3%A9veloppement%20de%20la%20Gen%C3%A8ve%20internationale%20%28LGI%29.md) | Loi sur les relations et le développement de la Genève internationale | LGI | 2005-03-01 | 2017-01-01 |
 | [A 2 70](A%202%2070%20Loi%20relative%20%C3%A0%20la%20politique%20de%20coh%C3%A9sion%20sociale%20en%20milieu%20urbain%20%28LCSMU%29.md) | Loi relative à la politique de cohésion sociale en milieu urbain | LCSMU | 2013-03-27 | 2015-12-19 |
 | [A 2 70.01](A%202%2070.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20relative%20%C3%A0%20la%20politique%20de%20coh%C3%A9sion%20sociale%20en%20milieu%20urbain%20%28RCSMU%29.md) | Règlement d'application de la loi relative à la politique de cohésion sociale en milieu urbain | RCSMU | 2013-03-27 | 2018-09-04 |
-| [A 2 75](A%202%2075%20Loi%20sur%20la%20la%C3%AFcit%C3%A9%20de%20l%E2%80%99Etat%20%28LLE%29.md) | Loi sur la laïcité de l’Etat | LLE | 2019-03-09 | 2019-04-03 |
+| [A 2 75](A%202%2075%20Loi%20sur%20la%20la%C3%AFcit%C3%A9%20de%20l%E2%80%99Etat%20%28LLE%29.md) | Loi sur la laïcité de l’Etat | LLE | 2019-03-09 | 2019-11-21 |
 | [A 2 80](A%202%2080%20Loi%20sur%20la%20lutte%20contre%20la%20traite%20des%20%C3%AAtres%20humains%20%28LTEH%29.md) | Loi sur la lutte contre la traite des êtres humains | LTEH | 2019-05-18 | 2019-05-18 |
