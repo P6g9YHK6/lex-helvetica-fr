@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 127](https://img.shields.io/badge/Actes-127-A3261F)
+![Actes: 128](https://img.shields.io/badge/Actes-128-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [0.671.1](0.671.1%20Convention%20multilat%C3%A9rale%20pour%20la%20mise%20en%20%C5%93uvre%20des%20mesures%20relatives%20aux%20conventions%20fiscales%E2%80%A6%20%282016%29.md) | Convention multilatérale pour la mise en uvre des mesures relatives aux conventions fiscales pour prévenir l'érosion de la base d'imposition et le transfert de bénéfices |  | 2019-12-01 | 2019-12-01 ([RO 2020 2625](https://fedlex.data.admin.ch/eli/oc/2020/485)) |
 | [0.672.911.82](0.672.911.82%20Convention%20avec%20la%20R%C3%A9publique%20d%27Afrique%20du%20Sud%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 8 mai 2007 entre la Confédération suisse et la République d'Afrique du Sud en vue d'éviter les doubles impositions en matière d'impôts sur le revenu (avec prot.) |  | 2009-01-27 | 2009-01-27 ([RO 2009 991](https://fedlex.data.admin.ch/eli/oc/2009/152)) |
 | [0.672.912.31](0.672.912.31%20Convention%20avec%20la%20R%C3%A9publique%20d%27Albanie%20en%20vue%20d%27%C3%A9viter%20les%20doubles%20impositions%20en%20mati%C3%A8re%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 12 novembre 1999 entre la Confédération suisse et la République d'Albanie en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.) |  | 2000-12-21 | 2016-12-01 ([RO 2001 2517](https://fedlex.data.admin.ch/eli/oc/2001/374)) |
 | [0.672.912.71](0.672.912.71%20Convention%20avec%20la%20R%C3%A9publique%20Alg%C3%A9rienne%20D%C3%A9mocratique%20et%20Populaire%20en%20vue%20d%27%C3%A9viter%E2%80%A6%20%28avec%20prot.%29.md) | Convention du 3 juin 2006 entre la Confédération suisse et la République Algérienne Démocratique et Populaire en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot.) |  | 2009-02-09 | 2009-02-09 ([RO 2009 1713](https://fedlex.data.admin.ch/eli/oc/2009/254)) |
