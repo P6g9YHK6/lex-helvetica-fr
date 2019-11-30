@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 239](https://img.shields.io/badge/Actes-239-A3261F)
+![Actes: 240](https://img.shields.io/badge/Actes-240-A3261F)
 
 ## Domaines
 
@@ -160,6 +160,7 @@
 | [0.142.114.872](0.142.114.872%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Lettonie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%281997%29.md) | Accord du 23 décembre 1997 entre le Conseil fédéral suisse et le Gouvernement de la République de Lettonie sur la suppression réciproque de l'obligation du visa |  | 1998-01-22 | 2002-07-01 ([RO 2003 2679](https://fedlex.data.admin.ch/eli/oc/2003/413)) |
 | [0.142.114.879](0.142.114.879%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Lettonie%20relatif%20%C3%A0%20la%20r%C3%A9admission%E2%80%A6%20%28avec%20prot.%29.md) | Accord du 23 décembre 1997 entre le Conseil fédéral suisse et le Gouvernement de la République de Lettonie relatif à la réadmission de personnes en situation irrégulière (Accord sur la réadmission) (avec prot.) |  | 1998-01-22 | 1998-01-22 ([RO 2001 406](https://fedlex.data.admin.ch/eli/oc/2001/79)) |
 | [0.142.114.891](0.142.114.891%20%C3%89change%20de%20notes%20concernant%20la%20reconnaissance%20du%20Liban%20%281945%29.md) | Échange de notes du 3 décembre 1945 concernant la reconnaissance du Liban |  | 1945-12-03 | 1945-12-03 ([RO 62 588](https://fedlex.data.admin.ch/eli/oc/62/592_588_602)) |
+| [0.142.114.892](0.142.114.892%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20Libanaise%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282018%29.md) | Accord du 27 août 2018 entre le Conseil fédéral suisse et le Gouvernement de la République Libanaise sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique |  | 2019-12-01 | 2019-12-01 ([RO 2019 3917](https://fedlex.data.admin.ch/eli/oc/2019/707)) |
 | [0.142.114.899](0.142.114.899%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20libanaise%20relatif%20%C3%A0%20la%20r%C3%A9admission%20de%20personnes%E2%80%A6%20%282004%29.md) | Accord du 16 décembre 2004 entre le Conseil fédéral suisse et le Gouvernement de la République libanaise relatif à la réadmission de personnes en situation irrégulière (avec annexe) |  | 2006-02-15 | 2006-02-15 ([RO 2006 435](https://fedlex.data.admin.ch/eli/oc/2006/66)) |
 | [0.142.114.941](0.142.114.941%20Trait%C3%A9%20d%27amiti%C3%A9%20et%20de%20commerce%20avec%20la%20R%C3%A9publique%20du%20Lib%C3%A9ria%20%281963%29.md) | Traité d'amitié et de commerce du 23 juillet 1963 entre la Confédération suisse et la République du Libéria |  | 1964-09-22 | 1964-09-22 ([RO 1965 389](https://fedlex.data.admin.ch/eli/oc/1965/381_389_383)) |
 | [0.142.115.141](0.142.115.141%20Convention%20d%27%C3%A9tablissement%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20%281874%29.md) | Convention d'établissement du 6 juillet 1874 entre la Suisse et la Principauté de Liechtenstein |  | 1875-01-29 | 1875-01-29 ([RO 1 414](https://fedlex.data.admin.ch/eli/oc/1/452_414_453)) |
