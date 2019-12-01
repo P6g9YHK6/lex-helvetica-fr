@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.431.026.81](0.431.026.81%20Accord%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20dans%20le%20domaine%20statistique%20%282004%29.md) | Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la coopération dans le domaine statistique (avec annexes et acte final) |  | 2007-01-01 | 2013-06-12 ([RO 2013 2163](https://fedlex.data.admin.ch/eli/oc/2013/462)) |
+| [0.431.026.81](0.431.026.81%20Accord%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20relatif%20%C3%A0%20la%20coop%C3%A9ration%20dans%20le%20domaine%20statistique%20%282004%29.md) | Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté européenne relatif à la coopération dans le domaine statistique (avec annexes et acte final) |  | 2007-01-01 | 2019-12-02 ([RO 2006 5931](https://fedlex.data.admin.ch/eli/oc/2006/865)) |
