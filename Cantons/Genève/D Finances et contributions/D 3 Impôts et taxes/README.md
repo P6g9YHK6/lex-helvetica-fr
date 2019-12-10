@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 47](https://img.shields.io/badge/Actes-47-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Actes
 
@@ -18,7 +18,6 @@
 | [D 3 07](D%203%2007%20Loi%20sur%20les%20centimes%20additionnels%20cantonaux%20%28LCACant%29.md) | Loi sur les centimes additionnels cantonaux | LCACant | 2019-11-09 | 2019-11-09 |
 | [D 3 08](D%203%2008%20Loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28LIPP%29.md) | Loi sur l'imposition des personnes physiques | LIPP | 2010-01-01 | 2019-01-01 |
 | [D 3 08.01](D%203%2008.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27imposition%20des%20personnes%20physiques%20%28RIPP%29.md) | Règlement d'application de la loi sur l'imposition des personnes physiques | RIPP | 2010-01-21 | 2019-11-13 |
-| [D 3 08.03](D%203%2008.03%20R%C3%A8glement%20transitoire%20relatif%20%C3%A0%20la%20d%C3%A9duction%20des%20imp%C3%B4ts%20fonciers%20pour%20l%27imp%C3%B4t%20sur%20le%20revenu%E2%80%A6%20%28RTDIF%29.md) | Règlement transitoire relatif à la déduction des impôts fonciers pour l'impôt sur le revenu des personnes physiques | RTDIF | 2010-11-11 | 2010-11-11 |
 | [D 3 08.05](D%203%2008.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20compensation%20des%20effets%20de%20la%20progression%20%C3%A0%20froid%20%28RCEPF%29.md) | Règlement relatif à la compensation des effets de la progression à froid | RCEPF | 2010-01-01 | 2019-01-01 |
 | [D 3 08.06](D%203%2008.06%20R%C3%A8glement%20fixant%20le%20montant%20maximal%20de%20la%20d%C3%A9duction%20pour%20les%20frais%20de%20d%C3%A9placement%20%28RDFD%29.md) | Règlement fixant le montant maximal de la déduction pour les frais de déplacement | RDFD | 2018-08-29 | 2018-08-29 |
 | [D 3 08.07](D%203%2008.07%20R%C3%A8glement%20concernant%20la%20d%C3%A9duction%20en%20cas%20d%27activit%C3%A9%20%C3%A0%202009%20%28RDAC%20%E2%80%93%202001-2009%29.md) | Règlement concernant la déduction en cas d'activité des 2 conjoints pour les périodes fiscales 2001 à 2009 | RDAC – 2001-2009 | 2010-12-09 | 2010-12-09 |
@@ -38,7 +37,6 @@
 | [D 3 20](D%203%2020%20Loi%20sur%20l%E2%80%99imposition%20%C3%A0%20la%20source%20des%20personnes%20physiques%20et%20morales%20%28LISP%29.md) | Loi sur l’imposition à la source des personnes physiques et morales | LISP | 2002-01-01 | 2014-01-01 |
 | [D 3 20.01](D%203%2020.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99imposition%20%C3%A0%20la%20source%20des%20personnes%20physiques%E2%80%A6%20%28RISP%29.md) | Règlement d’application de la loi sur l’imposition à la source des personnes physiques et morales | RISP | 2005-01-01 | 2019-07-03 |
 | [D 3 20.03](D%203%2020.03%20R%C3%A8glement%20instituant%20une%20commission%20consultative%20en%20mati%C3%A8re%20d%27imp%C3%B4t%20%C3%A0%20la%20source%20%28RCIS%29.md) | Règlement instituant une commission consultative en matière d'impôt à la source | RCIS | 2008-02-28 | 2018-11-07 |
-| [D 3 20.04](D%203%2020.04%20R%C3%A8glement%20provisoire%20fixant%20le%20taux%20d%27imposition%20%C3%A0%20la%20source%20pour%20certains%20b%C3%A9n%C3%A9ficiaires%E2%80%A6%20%28RISBPC%29.md) | Règlement provisoire fixant le taux d'imposition à la source pour certains bénéficiaires de participations de collaborateur domiciliés à l'étranger | RISBPC | 2013-01-01 | 2013-01-01 |
 | [D 3 25](D%203%2025%20Loi%20sur%20les%20droits%20de%20succession%20%28LDS%29.md) | Loi sur les droits de succession | LDS | 2004-06-01 | 2019-02-18 |
 | [D 3 25.05](D%203%2025.05%20R%C3%A8glement%20sur%20l%E2%80%99inventaire%20au%20d%C3%A9c%C3%A8s%20%28RInD%C3%A9%29.md) | Règlement sur l’inventaire au décès | RInDé | 1997-01-01 | 1997-01-01 |
 | [D 3 25.09](D%203%2025.09%20Bar%C3%A8me%20pour%20le%20calcul%20des%20droits%20de%20succession%20%28BCDS%29.md) | Barème pour le calcul des droits de succession | BCDS | 2004-06-01 | 2004-06-01 |
