@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [935.25.1](935.25.1%20R%C3%A8glement%20sur%20les%20sports%20de%20neige%2C%20de%20montagne%20et%20de%20randonn%C3%A9e%20%28Rsport%29.md) | Règlement sur les sports de neige, de montagne et de randonnée | Rsport | 1993-01-01 | 2014-11-01 |
 | [935.27](935.27%20Loi%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9%20%28LES%C3%A9c%29.md) | Loi sur les entreprises de sécurité | LESéc | 2004-07-01 | 2015-04-01 |
 | [935.27.1](935.27.1%20R%C3%A8glement%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9%20%28RLES%C3%A9c%29.md) | Règlement sur les entreprises de sécurité | RLESéc | 2004-07-01 | 2004-07-01 |
+| [935.27.2](935.27.2%20Arr%C3%AAt%C3%A9%20imposant%20des%20mesures%20en%20mati%C3%A8re%20de%20transport%20de%20s%C3%A9curit%C3%A9%20de%20biens%20ou%20valeurs%20%28ATs%C3%A9c%29.md) | Arrêté imposant des mesures en matière de transport de sécurité de biens ou valeurs | ATséc | 2019-12-17 | 2019-12-17 |
