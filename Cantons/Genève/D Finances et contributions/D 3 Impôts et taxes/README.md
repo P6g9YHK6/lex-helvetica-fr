@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
+![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
 
 ## Actes
 
@@ -51,5 +51,4 @@
 | [D 3 60](D%203%2060%20Concordat%20entre%20les%20cantons%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20sur%20l%E2%80%99interdiction%20des%20arrangements%E2%80%A6%20%28CIAF%29.md) | Concordat entre les cantons de la Confédération suisse sur l’interdiction des arrangements fiscaux | CIAF | 1960-01-08 | 1960-01-08 |
 | [D 3 60.0](D%203%2060.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%2C%20au%20nom%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%E2%80%A6%20%28L-CIAF%29.md) | Loi autorisant le Conseil d'Etat à adhérer, au nom de la République et canton de Genève, au concordat entre les cantons de la Confédération suisse sur l'interdiction des arrangements fiscaux | L-CIAF | 1959-11-27 | 1959-11-27 |
 | [D 3 70](D%203%2070%20Loi%20%C3%A9tablissant%20le%20budget%20administratif%20de%20l%E2%80%99Etat%20de%20Gen%C3%A8ve%20pour%20l%E2%80%99exercice%202019%20%28LBu-2019%29.md) | Loi établissant le budget administratif de l’Etat de Genève pour l’exercice 2019 | LBu-2019 | 2005-01-01 | 2019-01-01 |
-| [D 3 75.03](D%203%2075.03%20R%C3%A8glement%20relatif%20aux%20frais%20de%20perception%20de%20la%20contribution%20eccl%C3%A9siastique%20%28RFCEccl%29.md) | Règlement relatif aux frais de perception de la contribution ecclésiastique | RFCEccl | 1958-01-01 | 1958-01-01 |
 | [D 3 80.04](D%203%2080.04%20R%C3%A8glement%20d%E2%80%99application%20de%20diverses%20dispositions%20fiscales%20f%C3%A9d%C3%A9rales%20%28RDDFF%29.md) | Règlement d’application de diverses dispositions fiscales fédérales | RDDFF | 2001-01-01 | 2018-09-04 |
