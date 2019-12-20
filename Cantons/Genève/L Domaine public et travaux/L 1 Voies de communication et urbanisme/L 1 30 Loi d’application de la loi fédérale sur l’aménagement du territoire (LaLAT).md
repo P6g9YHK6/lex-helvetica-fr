@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2019-11-24"
+version_date: "2019-12-21"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -440,7 +440,7 @@ Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30
 
 ##### Art. 36(35) Dispositions transitoires <a id="art-36"></a>
 
-Modification du 29 novembre 2002 1 Les communes disposent d’un délai de 3 ans à compter de l’entrée en vigueur de l’article 11A pour établir leur plan directeur communal. Modifications du 1er juillet 2010 2 Les articles 30C à 30O, 34, alinéa 2, et 35A ne sont pas applicables aux mesures d’aménagement adoptées avant le 1 er janvier 2005.(51) 3 Pour les mesures d’aménagement adoptées entre le 1 er janvier 2005 et le 1er janvier 2011, seuls sont assujettis les propriétaires qui, à cette dernière date, n’ont pas aliéné leur terrain ou ne sont pas au bénéfice d’une autorisation définitive de construire entrée en force.(51) Modification du 4 octobre 2013 4 Le taux de 20% de la taxe sur la plus-value (art. 30I, al. 1) prévu par le nouveau droit ne s'applique qu'aux biens-fonds faisant l'objet de mesures d'aménagement du territoire adoptées dès la date de son entrée en vigueur. Le taux de 15% prévu par l'ancien droit demeure applicable aux biens-fonds ayant fait l'objet de mesures d'aménagement du territoire adoptées avant cette date.(64) 5 Le département supprime sans délai toute carte identifiant des zones réservées si celles-ci n’ont pas été adoptées selon la procédure visée à l’article 13C, alinéa 4. (72) Modification du 22 novembre 2019 6 Les modifications apportées par la loi 12492, du 22 novembre 2019, ne s’appliquent qu’aux biens-fonds faisant l’objet de mesures d’aménagement du territoire adoptées dès la date de son entrée en vigueur.(76)
+Modification du 29 novembre 2002 1 Les communes disposent d’un délai de 3 ans à compter de l’entrée en vigueur de l’article 11A pour établir leur plan directeur communal. Modifications du 1er juillet 2010 2 Les articles 30C à 30O, 34, alinéa 2, et 35A ne sont pas applicables aux mesures d’aménagement adoptées avant le 1 er janvier 2005.(51) 3 Pour les mesures d’aménagement adoptées entre le 1 er janvier 2005 et le 1er janvier 2011, seuls sont assujettis les propriétaires qui, à cette dernière date, n’ont pas aliéné leur terrain ou ne sont pas au bénéfice d’une autorisation définitive de construire entrée en force.(51) Modification du 4 octobre 2013 4 Le taux de 20% de la taxe sur la plus-value (art. 30I, al. 1) prévu par le nouveau droit ne s'applique qu'aux biens-fonds faisant l'objet de mesures d'aménagement du territoire adoptées dès la date de son entrée en vigueur. Le taux de 15% prévu par l'ancien droit demeure applicable aux biens-fonds ayant fait l'objet de mesures d'aménagement du territoire adoptées avant cette date.(64) Modification du 12 mai 2017 5 Le département supprime sans délai toute carte identifiant des zones réservées si celles-ci n’ont pas été adoptées selon la procédure visée à l’article 13C, alinéa 4. (72) Modification du 22 novembre 2019 6 Les modifications apportées par la loi 12492, du 22 novembre 2019, ne s’appliquent qu’aux biens-fonds faisant l’objet de mesures d’aménagement du territoire adoptées dès la date de son entrée en vigueur.(76)
 
 #### RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -562,12 +562,10 @@ n.t. : 16/4, 16/5, 16/7
 
 73\. n.t. : rectification selon 7C/1, B 2 05 (2/4)
 
-74\. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/5)
-
-75\. n.t. : rectification selon 7C/1, B 2 05 (30B/1, 30B/4 phr. 1, 30B/4d, 30B/6)
-
-| 76. n. : (d. : 30G/3 >> 30G/4) 30G/3, 30H/6, 30P, 36/6; | 22.11.2019 | 25.01.2020 |
+| 74. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/5) | 18.02.2019 | 18.02.2019 |
 |---|---|---|
+| 75. n.t. : rectification selon 7C/1, B 2 05 (30B/1, 30B/4 phr. 1, 30B/4d, 30B/6) | 03.09.2019 | 03.09.2019 |
+| 76. n. : (d. : 30G/3 >> 30G/4) 30G/3, 30H/6, 30P, 36/6; | 22.11.2019 | 25.01.2020 |
 
 n.t. : 30C, 30D/1 phr. 1, 30D/1 phr. 2, 30E/1, 30H/2, 30H/3, 30H/4, 30H/5, 30J, 30L, 30N/1, 34/2; a. : 30D/3 (d. : 30D/4 >> 30D/3)
 
