@@ -4,7 +4,7 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2019-11-24"
+version_date: "2019-12-21"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
@@ -533,8 +533,17 @@ Modifications et commentaire :
 | 69. n.t. : 20/3, 20/5 | 18.03.2016 | 17.05.2016 |
 | 70. n. : 19/8 | 22.04.2016 | 18.06.2016 |
 | 71. n. : (d. : 16/2-7 >> 16/3-8) 16/2; | 23.09.2016 | 19.11.2016 |
-| n.t. : 16/4, 16/5, 16/7 |  |  |
+
+n.t. : 16/4, 16/5, 16/7
+
 | 72. n. : 13C, 36/5 | 12.05.2017 | 29.07.2017 |
+|---|---|---|
+
+73\. n.t. : rectification selon 7C/1, B 2 05 (2/4)
+
+| 74. n.t. : rectification selon 7C/1, B 2 05 (20/3, 20/5) | 18.02.2019 | 18.02.2019 |
+|---|---|---|
+| 75. n.t. : rectification selon 7C/1, B 2 05 (30B/1, 30B/4 phr. 1, 30B/4d, 30B/6) | 03.09.2019 | 03.09.2019 |
 | 76. n. : (d. : 30G/3 >> 30G/4) 30G/3, 30H/6, 30P, 36/6; | 22.11.2019 | 25.01.2020 |
 
 n.t. : 30C, 30D/1 phr. 1, 30D/1 phr. 2, 30E/1, 30H/2, 30H/3, 30H/4, 30H/5, 30J, 30L, 30N/1, 34/2; a. : 30D/3 (d. : 30D/4 >> 30D/3)
