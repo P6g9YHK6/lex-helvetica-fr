@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2019-06-15"
+version_date: "2019-12-21"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -963,7 +963,7 @@ L’Etat assure la sécurité et l’ordre public.
 
 ##### Art. 187 Agriculture <a id="art-187"></a>
 
-1 L’Etat encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité. 2 Il promeut les produits agricoles du canton. 3 Il soutient la formation et l’emploi dans l’agriculture.
+1 L’Etat encourage une agriculture diversifiée de qualité, respectueuse de l’environnement et de proximité. 2 L’Etat prend des mesures afin de réduire les risques liés à l’utilisation de produits phytosanitaires. Il encourage le développement de méthodes alternatives permettant d’en limiter l’usage, notamment par un soutien économique ou technique.(6) 3 Il promeut les produits agricoles du canton. (6) 4 Il soutient la formation et l’emploi dans l’agriculture. (6)
 
 ##### Art. 188 Consommation <a id="art-188"></a>
 
@@ -982,6 +982,10 @@ L’Etat veille à l’information et à la protection des consommatrices et con
 ##### Art. 191 Transports publics <a id="art-191"></a>
 
 1 L’Etat développe le réseau des transports publics et l’offre au niveau de l’agglomération. 2 Il favorise l’utilisation de transports publics respectueux de l’environnement. 3 Il veille à ce qu’ils soient accessibles à l’ensemble de la population et couvrent ses besoins prépondérants. 4 Un établissement autonome de droit public gère les transports publics.
+
+##### Art. 191A(7) Trafic aérien <a id="art-191a"></a>
+
+1 L’Aéroport international de Genève est un établissement de droit public. 2 Dans le cadre défini par la Confédération et les limites de ses compétences, l’Etat tient compte du caractère urbain de l’aéroport et recherche un équilibre entre son importance pour la vie économique, sociale et culturelle et la limitation des nuisances pour la population et l’environnement. 3 L’Etat prend en particulier toutes les mesures adéquates pour limiter les nuisances dues au trafic aérien, notamment le bruit, les pollutions atmosphériques et les émissions de gaz à effet de serre et pour mettre en œuvre les principes d’accomplissement des tâches publiques, définies dans la présente constitution, de protection de l’environnement, d’aménagement du territoire et de promotion de la santé. 4 L’Aéroport international de Genève rend compte aux autorités cantonales et communales de la façon dont les objectifs précités sont planifiés puis mis en œuvre au regard du cadre et des limites définis par la Confédération. Il soumet en particulier régulièrement au Grand Conseil pour approbation un rapport relatif aux actions entreprises et principaux objectifs à moyen et long terme.
 
 ##### Art. 192 Infrastructures <a id="art-192"></a>
 
@@ -1221,3 +1225,7 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 ##### 4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 24.09.2017 21.10.2017
 
 ##### 5. n.t. : 216 19.05.2019 15.06.2019
+
+##### 6. n. : (d. : 187/2-3 >> 187/3-4) 187/2 24.11.2019 21.12.2019
+
+##### 7. n. : 191A 24.11.2019 21.12.2019
