@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2018-01-01"
+version_date: "2020-01-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -19,8 +19,6 @@ sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission l�
 décrète:
 
 ## TITRE PREMIER Dispositions générales 
-
-### 1er janvier 2018
 
 ### Champ d'application
 
@@ -285,13 +283,15 @@ Le matériel de vote se compose d'une enveloppe de transmission contenant les bu
 
 <sup>2</sup> La participation à ces bureaux est un devoir. Un électeur ne peut s'y soustraire sans de justes motifs.
 
+<sup>2bis</sup> Les candidats et les candidates à une élection ne peuvent participer au dépouillement du scrutin y relatif.
+
 <sup>3</sup> Les bureaux assurent le secret et la régularité du vote; ils exercent la police des opérations qui leur sont confiées. Toute propagande ou récolte de signatures est interdite dans les locaux de vote et à leurs abords immédiats.
 
 <sup>4</sup> Chaque bureau prend ses décisions immédiatement à la majorité des membres présents. En cas d'égalité, la voix du président est prépondérante.
 
 <sup>5</sup> Le public est admis dans les locaux de dépouillement dans la mesure où le déroulement des opérations le permet.
 
-[^art_12-1]: Teneur selon L du 4 novembre 2003 (FO 2003 N° 87)
+[^art_12-1]: Teneur selon L du 4 novembre 2003 (FO 2003 N° 87) et L du 26 juin 2019 (FO 2019 N° 28) avec effet dès le 1er janvier 2020 
 
 ### Vote par correspondance: travaux de dépouillement
 
@@ -321,7 +321,7 @@ Les travaux de dépouillement peuvent commencer le dimanche matin à condition q
 
 [^art_14-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
-### Indemnisation des membres des bureaux
+### Indemnisation des membres des
 
 #### Art. 15 <a id="art-15"></a>
 
@@ -396,8 +396,6 @@ Le jour officiel du scrutin est le dimanche.
 Un membre du bureau contrôle le dépôt par l'électrice ou l'électeur de l'enveloppe de vote dans l'urne.
 
 [^art_22-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-
-### Vote par correspondance
 
 #### Art. 23[^art_23-1] <a id="art-23"></a>
 
@@ -562,8 +560,6 @@ La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feui
 
 Les élus doivent être domiciliés dans leur circonscription électorale, sinon ils perdent le bénéfice de leur élection.
 
-### Incompatibilités de fonction a) généralités
-
 #### Art. 33[^art_33-1] <a id="art-33"></a>
 
 <sup>1</sup> Nul ne peut être membre simultanément du Grand Conseil, du Conseil d'Etat ou d'une autorité judiciaire. Toutefois, les membres non permanents d'une autorité judiciaire peuvent être membres du Grand Conseil.
@@ -604,7 +600,19 @@ simultanément au Conseil d’Etat.
 
 [^art_34-1]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
 
-### Membre du Conseil d'Etat à l'Assemblée fédérale
+### Membre d’un Conseil communal au Grand Conseil
+
+#### Art. 34a[^art_34a-1] <a id="art-34a"></a>
+
+<sup>1</sup> Aucun membre du Conseil communal ne peut siéger au Grand Conseil.
+
+<sup>2</sup> Lorsqu’à la suite d’une élection survient un tel cas d’incompatibilité, la personne concernée doit choisir lequel des deux mandats elle souhaite conserver.
+
+<sup>3</sup> Le délai d’option est de dix jours; en l’absence de choix, la nouvelle fonction l’emporte.
+
+[^art_34a-1]: Introduit par L du 26 juin 2019 (FO 2019 N° 28) avec effet dès l’ouverture de la législature 2021-2025 
+
+### Membre du Conseil d'Etat à
 
 #### Art. 35 <a id="art-35"></a>
 
@@ -698,13 +706,11 @@ Le Conseil communal met à disposition des panneaux d'affichage où chaque parti
 
 <sup>2</sup> Chaque région électorale a droit à un nombre de sièges garantis déterminé au sens de l’article 44b, mais au moins quatre.
 
-[^art_43-1]: Teneur selon L du 23 janvier 2001 (FO 2001 N° 9) et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
-
-### Répartition des sièges entre les districts
+[^art_43-1]: Teneur selon L du 23 janvier 2001 (FO 2001 N° 9) et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
 #### Art. 44[^art_44-1] <a id="art-44"></a>
 
-[^art_44-1]: Abrogé par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018
+[^art_44-1]: Abrogé par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
 ### Régions électorales
 
@@ -720,15 +726,13 @@ Boudry, Corcelles-Cormondrèche, Cornaux, Cortaillod, Cressier, Enges, Hauterive
 
 Brot-Plamboz, La Brévine, La Chaux-de-Fonds, La Chaux-du-Milieu, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Brenets, Les Planchettes, Les Ponts-de-Martel.
 
-<sup>3.</sup> Région du Val-de-Ruz
-
-Valangin, Val-de-Ruz.
+<sup>3.</sup> Région du Val-de-Ruz Valangin, Val-de-Ruz.
 
 <sup>4.</sup> Région du Val-de-Travers
 
 La Côte-aux-Fées, Les Verrières, Val-de-Travers.
 
-[^art_44a-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018
+[^art_44a-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
 ### Calcul du nombre de sièges garantis
 
@@ -746,7 +750,7 @@ La Côte-aux-Fées, Les Verrières, Val-de-Travers.
 
 <sup>4</sup> En cas de vacance d'un siège en cours de législature, il est repourvu conformément à l'article 64.
 
-[^art_44b-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018
+[^art_44b-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
 ### Répartition des sièges
 
@@ -766,7 +770,7 @@ La Côte-aux-Fées, Les Verrières, Val-de-Travers.
 
 <sup>4</sup> Une fois tous les sièges garantis pourvus, ou après constatation de l'impossibilité de les pourvoir conformément à l'alinéa qui précède, les élus voient leur élection confirmée.
 
-[^art_44c-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018
+[^art_44c-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
 ### Dépôt des listes des candidates et des candidats
 
@@ -776,7 +780,7 @@ La Côte-aux-Fées, Les Verrières, Val-de-Travers.
 
 <sup>2</sup> La chancellerie d'Etat publie sans délai dans la Feuille officielle et sur le site Internet de l'Etat les listes déposées.
 
-[^art_45-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
+[^art_45-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
 ### Contenu de la liste
 
@@ -788,7 +792,7 @@ La Côte-aux-Fées, Les Verrières, Val-de-Travers.
 
 <sup>3</sup> Abrogé.
 
-[^art_46-1]: Teneur selon L du 3 décembre 2001 (FO 2001 N° 94) et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
+[^art_46-1]: Teneur selon L du 3 décembre 2001 (FO 2001 N° 94) et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
 ### Signatures multiples
 
@@ -822,7 +826,7 @@ Les électeurs peuvent prendre connaissance des listes des candidats et des noms
 
 <sup>3</sup> Abrogé.
 
-[^art_50-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
+[^art_50-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
 ### Candidatures multiples
 
@@ -860,6 +864,8 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 [^art_54-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
+### Forme des bulletins électoraux
+
 #### Art. 55[^art_55-1] <a id="art-55"></a>
 
 <sup>1</sup> Les bulletins électoraux sont imprimés ou manuscrits.
@@ -880,7 +886,7 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 - b) un ou plusieurs bulletins imprimés qu'il a modifiés de sa main en biffant le nom de candidats (latoisage) ou un inscrivant le nom de candidats d'autres listes (panachage), ou;
 - c) un ou plusieurs bulletins manuscrits sur lesquels il a inscrit le nom de candidats et, le cas échéant, attribué les suffrages restants à la liste de son choix.
 
-[^art_56-1]: Teneur selon L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
+[^art_56-1]: Teneur selon L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
 ### Suffrages de liste
 
@@ -918,7 +924,7 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>3</sup> Un seul bulletin nul, en application des causes de nullité prévues à l'article 26, rend le vote nul.
 
-[^art_58a-1]: Introduit par L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
+[^art_58a-1]: Introduit par L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
 ### Procès-verbal du scrutin
 
@@ -938,7 +944,7 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>2</sup> Plusieurs bulletins valables contenus dans une enveloppe sont assimilés à un seul bulletin lors du dépouillement.
 
-[^art_59-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
+[^art_59-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
 ### Répartition des sièges entre les listes
 
@@ -957,7 +963,7 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>4</sup> La chancellerie d'Etat tient à disposition des mandataires des listes le détail des opérations.
 
-[^art_60-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 mai 2006 (FO 2006 N° 42) et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 
+[^art_60-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 mai 2006 (FO 2006 N° 42) et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
 ### Désignation des élu-e-s
 
@@ -969,7 +975,7 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>3</sup> L'article 44c de la présente loi est réservé.
 
-[^art_61-1]: Teneur selon L du 25 mai 2004 (FO 2004 N° 42) et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
+[^art_61-1]: Teneur selon L du 25 mai 2004 (FO 2004 N° 42) et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
 ### Sièges en surnombre
 
@@ -1007,7 +1013,7 @@ Si les candidats ne sont pas plus nombreux que les sièges à pourvoir, ils sont
 
 <sup>3</sup> Abrogé.
 
-[^art_63b-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42) et modifié par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
+[^art_63b-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42) et modifié par L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
 ### 3. Renonciation
 
@@ -1023,7 +1029,7 @@ Un ou une député-e suppléant-e peut renoncer à son statut, le perdant alors 
 
 Les dispositions des chapitres premier et deux du titre deuxième de la présente loi, à l’exclusion des articles 44a à 44c, sont applicables à l’élection des député-e-s suppléant-e-s.
 
-[^art_63d-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42) et modifié par L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
+[^art_63d-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42) et modifié par L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
 #### Vacance de siège pendant la législature
 
@@ -1033,7 +1039,7 @@ Les dispositions des chapitres premier et deux du titre deuxième de la présent
 
 <sup>2</sup> S'il n'y a plus de député-e suppléant-e, il est procédé à une élection complémentaire.
 
-[^art_64-1]: Teneur selon L du 25 mai 2004 (FO 2004 N° 42)
+[^art_64-1]: Teneur selon L du 25 mai 2004 (FO 2004 N° 42) et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
 #### Élection complémentaire
 
@@ -1086,6 +1092,8 @@ Les listes des candidates et des candidats doivent être déposées à la chance
 <sup>2</sup> Toute infraction à cette règle entraîne la nullité des signatures.
 
 <sup>3</sup> Toute signature annulée peut être remplacée dans les quarante-huit heures.
+
+### Retrait de signature
 
 #### Art. 71 <a id="art-71"></a>
 
@@ -1251,8 +1259,6 @@ Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à pourvoir.
 
 Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que les sièges à pourvoir, ils sont élus sans vote (élection tacite).
 
-### Vacance de siège pendant la période législative
-
 #### Art. 86 <a id="art-86"></a>
 
 <sup>1</sup> En cas de vacance de siège pendant la période législative, il est procédé à une élection complémentaire dans un délai de six mois, selon le système majoritaire à deux tours.
@@ -1317,8 +1323,6 @@ Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que le
 
 [^art_88c-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011 et modifié par L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
-### Manière de voter
-
 #### Art. 88d[^art_88d-1] <a id="art-88d"></a>
 
 <sup>1</sup> Chaque électeur ou chaque électrice dispose de deux suffrages.
@@ -1360,6 +1364,8 @@ La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle dépu
 <sup>2</sup> Il en est de même, en cas d'élection à la majorité relative, des articles 77, 78, 79, 84 et 85.
 
 [^art_88g-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
+
+### Indemnités
 
 #### Art. 89[^art_89-1] <a id="art-89"></a>
 
@@ -1448,7 +1454,9 @@ Les dispositions qui régissent l'élection du Grand Conseil sont applicables pa
 
 <sup>3</sup> Le Conseil communal publie le nom du nouveau conseiller général dans la Feuille officielle.
 
-[^art_95-1]: Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991 et L du 30 septembre 1996 (FO 1996 No 75) 
+<sup>4</sup> Dans les communes qui ont prévu dans leur règlement général un système de suppléance pour les membres du Conseil général, l’élection des membres suppléants se fait selon l’alinéa 1. Pour le surplus, les dispositions qui régissent l’élection du Grand Conseil sont applicables par analogie.
+
+[^art_95-1]: Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 30 septembre 1996 (FO 1996 No 75) et L du 26 juin 2019 (FO 2019 N° 28) avec effet dès le 1er janvier 2020 
 
 ### Élection du Conseil communal
 
@@ -1568,7 +1576,9 @@ Les dispositions communes prévues à l'article 94 de la présente loi s'appliqu
 
 ## Section 1: Initiative constitutionnelle
 
-### Art. 96 <a id="art-96"></a>
+### Révision totale
+
+#### Art. 96 <a id="art-96"></a>
 
 La révision totale de la Constitution peut être demandée par dix mille électeurs au moins.
 
@@ -1828,7 +1838,7 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 
 [^art_117-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
-## CHAPITRE 3<sup>118</sup><sup>)</sup> Motion populaire cantonale 
+## CHAPITRE 3<sup>119</sup><sup>)</sup> Motion populaire cantonale 
 
 ### Principe et objet
 
@@ -1893,7 +1903,7 @@ La motion populaire peut être retirée par sa première ou son premier signatai
 
 [^art_117f-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
-## CHAPITRE 4<sup>125</sup><sup>)</sup> Motion populaire communale 
+## CHAPITRE 4<sup>126</sup><sup>)</sup> Motion populaire communale 
 
 ### Principe et objet
 
@@ -1993,7 +2003,7 @@ Quatre mille cinq cents électrices ou électeurs peuvent demander que soient so
 - f) un décret d'approbation d'un concordat conclu avec une Eglise ou une autre communauté religieuse reconnue;
 - g) d'autres actes du Grand Conseil si trente de ses membres en ont décidé ainsi.
 
-[^art_119-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 21 février 2017 (FO 2017 N° 14) avec effet au 1er janvier 2018 
+[^art_119-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois dès l’ouverture de la législature 2021-2025 
 
 ### Annonce préalable
 
@@ -2015,7 +2025,7 @@ Si aucune demande de référendum n'a été annoncée dans le délai imparti ou 
 
 [^art_119b-1]: Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
 
-### demande de référendum
+### Délai pour la demande de référendum
 
 #### Art. 120[^art_120-1] <a id="art-120"></a>
 
@@ -2124,7 +2134,7 @@ Le Conseil communal soumet obligatoirement au vote du peuple toute contribution 
 
 [^art_129a-1]: Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017
 
-### demande de référendum
+### Délai pour la demande de référendum
 
 #### Art. 130[^art_130-1] <a id="art-130"></a>
 
@@ -2168,15 +2178,15 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 [^art_133-1]: Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 
-## TITRE IV A[^titre_iv_a143-1]
+## TITRE IV A[^titre_iv_a144-1]
 
-[^titre_iv_a143-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^titre_iv_a144-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des partis politiques, des campagnes électorales et des votations 
 
-## CHAPITRE PREMIER[^chapitre_premier144-1]
+## CHAPITRE PREMIER[^chapitre_premier145-1]
 
-[^chapitre_premier144-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_premier145-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
 
@@ -2201,8 +2211,6 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 Chaque parti représenté au Grand Conseil reçoit une indemnité de 3.000 francs par siège au Grand Conseil.
 
 [^art_133b-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-
-### 2. Versement et droit à l'indemnité
 
 #### Art. 133c[^art_133c-1] <a id="art-133c"></a>
 
@@ -2229,9 +2237,9 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 [^art_133e-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 [^art_133e-2]: RSN 601.8
 
-## CHAPITRE 2[^chapitre_2151-1]
+## CHAPITRE 2[^chapitre_2152-1]
 
-[^chapitre_2151-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_2152-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des partis politiques
 
@@ -2299,9 +2307,9 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 [^art_133j-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-## CHAPITRE 3[^chapitre_3157-1]
+## CHAPITRE 3[^chapitre_3158-1]
 
-[^chapitre_3157-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_3158-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des autres structures agissantes en matière d'élection et de votation 
 
@@ -2323,9 +2331,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_133l-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-## CHAPITRE 4[^chapitre_4160-1]
+## CHAPITRE 4[^chapitre_4161-1]
 
-[^chapitre_4160-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_4161-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ## Transparence du financement des candidates et des candidats à une élection, des comités d'initiative et des référendaires 
 
