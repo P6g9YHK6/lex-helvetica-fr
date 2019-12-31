@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -31,9 +31,7 @@
 | [172.431](172.431%20R%C3%A8glement%20sur%20les%20indemnit%C3%A9s%20de%20d%C3%A9placements.md) | Règlement sur les indemnités de déplacements |  | 2005-08-01 | 2018-05-01 ([VS 2018-019](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/406/pdf_file)) |
 | [172.432](172.432%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20diverses%20et%20de%20d%C3%A9placement%20%C3%A0%20verser%20au%20personnel%20ouvrier%E2%80%A6.md) | Règlement fixant les indemnités diverses et de déplacement à verser au personnel ouvrier et aux cantonniers du Service des routes et des cours d'eau |  | 2005-01-01 | 2017-07-01 |
 | [172.433](172.433%20Arr%C3%AAt%C3%A9%20sur%20les%20indemnit%C3%A9s%20de%20commissions.md) | Arrêté sur les indemnités de commissions |  | 1999-07-01 | 2008-01-01 |
-| [172.5](172.5%20Loi%20r%C3%A9gissant%20les%20institutions%20%C3%A9tatiques%20de%20pr%C3%A9voyance.md) | Loi régissant les institutions étatiques de prévoyance |  | 2007-01-01 | 2014-01-01 |
 | [172.51](172.51%20Loi%20r%C3%A9gissant%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20Canton%20du%20Valais%20%28CPVAL%2C%20LCPVAL%29.md) | Loi régissant la Caisse de prévoyance du Canton du Valais (CPVAL) | LCPVAL | 2020-01-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
-| [172.510](172.510%20R%C3%A8glement%20concernant%20l%27assembl%C3%A9e%20des%20d%C3%A9l%C3%A9gu%C3%A9s%20de%20CPVAL.md) | Règlement concernant l'assemblée des délégués de CPVAL |  | 2010-01-01 | 2010-01-01 |
 | [172.512](172.512%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20r%C3%A9gissant%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20Canton%20du%20Valais%20%28CPVAL%2C%20RCPVAL%29.md) | Règlement d'exécution de la loi régissant la Caisse de prévoyance du Canton du Valais (CPVAL) | RCPVAL | 2020-01-01 | 2020-01-01 ([VS 2019-107](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/746/pdf_file)) |
 | [172.514](172.514%20R%C3%A8glement%20d%27ex%C3%A9cution%20concernant%20l%E2%80%99utilisation%20de%20la%20provision%20financ%C3%A9e%20par%20le%20fonds%20CPVAL.md) | Règlement d'exécution concernant l’utilisation de la provision financée par le fonds CPVAL |  | 2020-01-01 | 2020-01-01 ([VS 2019-108](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/748/pdf_file)) |
 | [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2018-01-01 |
