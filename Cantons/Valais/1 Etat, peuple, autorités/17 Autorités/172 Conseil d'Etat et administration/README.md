@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -34,5 +34,6 @@
 | [172.5](172.5%20Loi%20r%C3%A9gissant%20les%20institutions%20%C3%A9tatiques%20de%20pr%C3%A9voyance.md) | Loi régissant les institutions étatiques de prévoyance |  | 2007-01-01 | 2014-01-01 |
 | [172.51](172.51%20Loi%20r%C3%A9gissant%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20Canton%20du%20Valais%20%28CPVAL%2C%20LCPVAL%29.md) | Loi régissant la Caisse de prévoyance du Canton du Valais (CPVAL) | LCPVAL | 2020-01-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
 | [172.510](172.510%20R%C3%A8glement%20concernant%20l%27assembl%C3%A9e%20des%20d%C3%A9l%C3%A9gu%C3%A9s%20de%20CPVAL.md) | Règlement concernant l'assemblée des délégués de CPVAL |  | 2010-01-01 | 2010-01-01 |
+| [172.512](172.512%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20r%C3%A9gissant%20la%20Caisse%20de%20pr%C3%A9voyance%20du%20Canton%20du%20Valais%20%28CPVAL%2C%20RCPVAL%29.md) | Règlement d'exécution de la loi régissant la Caisse de prévoyance du Canton du Valais (CPVAL) | RCPVAL | 2020-01-01 | 2020-01-01 ([VS 2019-107](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/746/pdf_file)) |
 | [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2018-01-01 |
 | [172.61](172.61%20Loi%20supprimant%20une%20instance%20de%20recours%20administratif.md) | Loi supprimant une instance de recours administratif |  | 1996-03-15 | 1996-03-15 |
