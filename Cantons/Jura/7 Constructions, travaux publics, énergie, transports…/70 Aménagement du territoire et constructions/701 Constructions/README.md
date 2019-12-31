@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [701.31](701.31%20D%C3%A9cret%20concernant%20le%20r%C3%A8glement-norme%20sur%20les%20constructions%20%28DRN%29.md) | Décret concernant le règlement-norme sur les constructions | DRN | 1993-03-01 | 2019-07-01 |
 | [701.51](701.51%20D%C3%A9cret%20concernant%20le%20permis%20de%20construire%20%28DPC%29.md) | Décret concernant le permis de construire | DPC | 2006-01-01 | 2019-07-01 |
 | [701.511](701.511%20D%C3%A9cision%20portant%20d%C3%A9l%C3%A9gation%20de%20comp%C3%A9tences%20du%20Service%20de%20l%E2%80%99am%C3%A9nagement%20du%20territoire%20en%20vertu%E2%80%A6.md) | Décision portant délégation de compétences du Service de l’aménagement du territoire en vertu de l’article 47 de la loi sur les constructions |  | 1979-01-01 | 1979-01-01 |
+| [701.61](701.61%20Ordonnance%20r%C3%A9glant%20les%20modalit%C3%A9s%20d%27octroi%20de%20subventions%20pour%20la%20r%C3%A9habilitation%20de%20l%27habitat%20dans%E2%80%A6.md) | Ordonnance réglant les modalités d'octroi de subventions pour la réhabilitation de l'habitat dans les centres anciens |  | 2020-01-01 | 2020-01-01 |
 | [701.71](701.71%20D%C3%A9cret%20concernant%20les%20contributions%20des%20propri%C3%A9taires%20fonciers.md) | Décret concernant les contributions des propriétaires fonciers |  | 1993-03-01 | 2019-07-01 |
 | [701.81](701.81%20D%C3%A9cret%20concernant%20le%20remembrement%20de%20terrains%20%C3%A0%20b%C3%A2tir.md) | Décret concernant le remembrement de terrains à bâtir |  | 1993-03-01 | 2019-07-01 |
 | [701.91](701.91%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20l%27accord%20intercantonal%20harmonisant%E2%80%A6%20%28AIHC%29.md) | Arrêté portant adhésion de la République et Canton du Jura à l'accord intercantonal harmonisant la terminologie dans le domaine des constructions (AIHC) |  | 2019-07-01 | 2019-07-01 |
