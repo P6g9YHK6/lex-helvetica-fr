@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [741.01](741.01%20LOI%20sur%20la%20circulation%20routi%C3%A8re%20%28LVCR%29.md) | LOI sur la circulation routière | LVCR | 1999-10-01 | 2017-01-01 |
+| [741.01](741.01%20LOI%20sur%20la%20circulation%20routi%C3%A8re%20%28LVCR%29.md) | LOI sur la circulation routière | LVCR | 1999-10-01 | 2020-01-01 |
 | [741.01.1](741.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20vaudoise%20sur%20la%20circulation%20routi%C3%A8re%20%28RLVCR%29.md) | RÈGLEMENT d'application de la loi vaudoise sur la circulation routière | RLVCR | 1994-09-28 | 2013-01-01 |
 | [741.01.2](741.01.2%20R%C3%88GLEMENT%20sur%20la%20signalisation%20routi%C3%A8re%20%28RVSR%29.md) | RÈGLEMENT sur la signalisation routière | RVSR | 1991-07-01 | 1991-07-01 |
