@@ -4,21 +4,24 @@ nr: "651"
 title: "Loi concernant la péréquation financière"
 short: "LPF"
 link: "https://www.lexfind.ch/fe/de/tol/9241"
-version_date: "2011-12-06"
+version_date: "2020-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-## Loi concernant la péréquation financière 
+## Loi concernant la péréquation financière (LPF)[^loi-1] 
 
 du 20 octobre 2004
 
 Le Parlement de la République et Canton du Jura,
 
-vu l'article 126 de la Constitution cantonale<sup>1)</sup>,
+vu l'article 126 de la Constitution cantonale[^loi-2],
 
 arrête :
+
+[^loi-1]: Nouvelle teneur du titre selon le ch. l de la loi du 4 septembre 2019, en vigueur depuis le
+[^loi-2]: er janvier 2020
 
 ## CHAPITRE PREMIER : Champ d'application
 
@@ -207,7 +210,9 @@ La compensation des charges de déneigement intervient grâce à la répartition
 
 <sup>2</sup> Sur proposition du Service des communes, le Gouvernement définit annuellement, par voie d'arrêté, les contributions de l'Etat et des communes.
 
-<sup>3</sup> La contribution de l'Etat tient compte des besoins futurs du fonds de péréquation financière, de la politique de fusion de communes et de la situation des finances cantonales et communales.<sup>28)</sup>
+<sup>3</sup> La contribution de l'Etat tient compte des besoins futurs du fonds de péréquation financière, de la politique de fusion de communes et de la situation des finances cantonales et communales.[^art_21-1]
+
+[^art_21-1]: Nouvelle teneur selon le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 6 décembre 2011 
 
 ### Allocations
 
@@ -252,7 +257,9 @@ Sur proposition du Service des communes, le Gouvernement fixe annuellement, par 
 Le fonds de soutien stratégique a pour but :
 
 - a) d'offrir un soutien financier conditionnel aux communes confrontées à des événements extraordinaires et à effets durables qui compromettent gravement leur équilibre financier;
-- b) de faciliter la transition entre l’ancien et le nouveau système de péréquation financière, en offrant une aide financière aux communes possédant un indice des ressources inférieur à la moyenne et répondant aux conditions fixées dans les dispositions transitoires de la présente loi; c)<sup>29)</sup> de compenser, en faveur des communes fusionnées et pendant deux années consécutives après l'entrée en force de la fusion, les éventuelles pertes liées à la péréquation financière directe.
+- b) de faciliter la transition entre l’ancien et le nouveau système de péréquation financière, en offrant une aide financière aux communes possédant un indice des ressources inférieur à la moyenne et répondant aux conditions fixées dans les dispositions transitoires de la présente loi; c)[^art_26-1] de compenser, en faveur des communes fusionnées et pendant deux années consécutives après l'entrée en force de la fusion, les éventuelles pertes liées à la péréquation financière directe.
+
+[^art_26-1]: Introduit(e) par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 6 décembre
 
 ### Fonctionnement et gestion
 
@@ -283,9 +290,11 @@ Le système de péréquation financière indirecte a pour principaux objectifs :
 
 ### Domaines et clés de répartition
 
-#### Art. 30<sup>27)</sup> <a id="art-3027"></a>
+#### Art. 30[^art_30-1] <a id="art-30"></a>
 
 La péréquation financière indirecte régit la répartition des charges entre l’Etat et les communes dans les domaines et selon les clés suivants :
+
+[^art_30-1]: Nouvelle teneur selon le ch. l de la loi du 20 octobre 2010, en vigueur depuis le 1er  janvier
 
 ### Critère de répartition entre communes
 
@@ -329,17 +338,23 @@ Les prestations octroyées aux communes sont publiées dans le Journal officiel.
 
 #### Art. 36 <a id="art-36"></a>
 
-<sup>1</sup> Dès l'année d'entrée en vigueur de la présente loi, et pour les trois premières années, un montant de 1 million de francs est affecté annuellement au fonds d'aide aux fusions (art. 10 du décret sur la fusion de communes<sup>3)</sup>) par le fonds de péréquation financière. Dès la quatrième année, l'alimentation passe à 0,5 million de francs jusqu'à ce que l'alimentation totale du fonds d'aide aux fusions atteigne 10 millions de francs.
+<sup>1</sup> Dès l'année d'entrée en vigueur de la présente loi, et pour les trois premières années, un montant de 1 million de francs est affecté annuellement au fonds d'aide aux fusions (art. 10 du décret sur la fusion de communes[^art_36-1]) par le fonds de péréquation financière. Dès la quatrième année, l'alimentation passe à 0,5 million de francs jusqu'à ce que l'alimentation totale du fonds d'aide aux fusions atteigne 10 millions de francs.
 
-<sup>2</sup> Si les besoins dépassent temporairement la fortune du fonds d'aide aux fusions, le Gouvernement procède à une avance, conformément à l'article 35, alinéa 4, de la loi sur les finances cantonales<sup>4)</sup>. Les futures recettes affectées au fonds d'aide aux fusions servent prioritairement à rembourser les éventuelles avances effectuées.
+<sup>2</sup> Si les besoins dépassent temporairement la fortune du fonds d'aide aux fusions, le Gouvernement procède à une avance, conformément à l'article 35, alinéa 4, de la loi sur les finances cantonales[^art_36-2]. Les futures recettes affectées au fonds d'aide aux fusions servent prioritairement à rembourser les éventuelles avances effectuées.
+
+[^art_36-1]: RSJU 190.31
+[^art_36-2]: RSJU 611
 
 ### Renvoi
 
 #### Art. 37 <a id="art-37"></a>
 
-<sup>1</sup> La loi sur les communes<sup>5)</sup> et le décret sur la fusion de communes<sup>3)</sup> règlent l’utilisation et la gestion du fonds d’aide aux fusions.
+<sup>1</sup> La loi sur les communes[^art_37-1] et le décret sur la fusion de communes[^art_37-2] règlent l’utilisation et la gestion du fonds d’aide aux fusions.
 
 <sup>2</sup> Le Service des communes évalue régulièrement le degré de réalisation des objectifs et en rapporte au Gouvernement.
+
+[^art_37-1]: RSJU 190.11
+[^art_37-2]: RSJU 190.31
 
 ## SECTION 2 : Aide de transition
 
@@ -393,11 +408,14 @@ Les prestations octroyées aux communes sont publiées dans le Journal officiel.
 
 ### Régime transitoire
 
-#### Art. 42a<sup>26)</sup> <a id="art-42a"></a>
+#### Art. 42a[^art_42a-1] <a id="art-42a"></a>
 
 <sup>1</sup> Sauf disposition légale contraire, les charges relatives aux années précédant l'entrée en vigueur d'une modification de la présente loi sont réparties entre l'Etat et les communes selon l'ancien droit.
 
-<sup>2</sup> L'article 26, lettre c, prend effet au 1<sup>er</sup> janvier 2009 et s'applique en particulier aux communes pour lesquelles la fusion est devenue effective à cette date.<sup>29)</sup>
+<sup>2</sup> L'article 26, lettre c, prend effet au 1<sup>er</sup> janvier 2009 et s'applique en particulier aux communes pour lesquelles la fusion est devenue effective à cette date.[^art_42a-2]
+
+[^art_42a-1]: Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1er janvier 2008
+[^art_42a-2]: Introduit(e) par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 6 décembre
 
 ### Domaines et clés de répartition utilisés pour les paiements 2008 Communes % 38 50
 
@@ -407,7 +425,7 @@ Les prestations octroyées aux communes sont publiées dans le Journal officiel.
 
 ### 50
 
-#### Art. 42b<sup>26)</sup> <a id="art-42b"></a>
+#### Art. 42b[^art_42b-1] <a id="art-42b"></a>
 
 La péréquation financière indirecte régit la répartition des charges entre l’Etat et les communes dans les domaines et selon les clés suivants pour les paiements 2008 :
 
@@ -415,7 +433,7 @@ Domaine Etat %
 
 | 1. | Action sociale | 62 |
 |---|---|---|
-| 1.1 | Service dentaire scolaire25) | 50 |
+| 1.1 | Service dentaire scolaire[^art_42b-2] | 50 |
 | 2. | Assurances sociales | 66,66 (deux tiers) | 33,33 (un tiers) |
 | 3. | Allocations familiales dans |
 
@@ -425,9 +443,14 @@ l'agriculture après couverture par les contributions de l'agriculture 100
 |---|---|---|
 | 5. | Enseignement (dépenses dites |
 
-générales selon les articles 152 et 153 de la loi scolaire<sup>2)</sup> et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40 de la loi scolaire)<sup>24)</sup> 36,5
+générales selon les articles 152 et 153 de la loi scolaire[^art_42b-3] et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40 de la loi scolaire)[^art_42b-4] 36,5
 
 6\. Mesures en faveur des demandeurs d'emploi 50
+
+[^art_42b-1]: Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1er janvier 2008
+[^art_42b-2]: Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1er mars
+[^art_42b-3]: RSJU 410.11
+[^art_42b-4]: Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le
 
 ### Domaines et clés de répartition utilisés pour les
 
@@ -437,7 +460,7 @@ générales selon les articles 152 et 153 de la loi scolaire<sup>2)</sup> et fra
 
 ### 50
 
-#### Art. 42c<sup>26)</sup> <a id="art-42c"></a>
+#### Art. 42c[^art_42c-1] <a id="art-42c"></a>
 
 La péréquation financière indirecte régit la répartition des charges entre l’Etat et les communes dans les domaines et selon les clés suivants pour les paiements 2009 et 2010 :
 
@@ -445,57 +468,97 @@ La péréquation financière indirecte régit la répartition des charges entre 
 |---|---|---|
 | 5. | Enseignement (dépenses dites |
 
-générales selon les articles 152 et 153 de la loi scolaire<sup>2)</sup> et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40 de la loi scolaire)<sup>24)</sup> 36,5
+générales selon les articles 152 et 153 de la loi scolaire[^art_42c-2] et frais d’exploitation et dépenses d’investissement des institutions selon l’article 40 de la loi scolaire)[^art_42c-3] 36,5
 
 6\. Mesures en faveur des demandeurs d'emploi 50
+
+[^art_42c-1]: Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1er janvier 2008
+[^art_42c-2]: RSJU 410.11
+[^art_42c-3]: Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le
+
+### Compensation appropriée aux communes (art. 196, al. 1bis, LIFD)
+
+#### Art. 42d[^art_42d-1] <a id="art-42d"></a>
+
+<sup>1</sup> Dès l'entrée en vigueur de la loi fédérale du 28 septembre 2018 relative à la réforme fiscale et au financement de l'AVS (RFFA)[^art_42d-2], l'Etat alloue aux communes une compensation appropriée au sens de l'article 196, alinéa 1bis, de la loi fédérale sur l'impôt fédéral direct[^art_42d-3] durant une période de cinq ans.
+
+<sup>2</sup> La compensation correspond aux 40 % du montant résultant de la diminution de 83 % à 78,8 % du taux fixé à l'article 196, alinéa 1, de la loi fédérale sur l'impôt fédéral direct[^art_42d-4].
+
+<sup>3</sup> Sur proposition du délégué aux affaires communales, le Gouvernement fixe annuellement, par voie d'arrêté, la répartition du montant de la compensation entre les communes proportionnellement aux pertes fiscales subies par celles-ci dans le cadre de l'imposition des personnes morales.
+
+[^art_42d-1]: Introduit par le ch. l de la loi du 4 septembre 2019, en vigueur depuis le 1er janvier 2020
+[^art_42d-2]: RO 2019 2395. Cette loi est entrée en vigueur le 1er janvier 2020 (RO 2019 2413)
+[^art_42d-3]: RS 642.11
+[^art_42d-4]: RS 642.11
 
 ### Modification du droit en vigueur
 
 #### Art. 43 <a id="art-43"></a>
 
-<sup>1</sup> La loi du 20 décembre 1990 sur l'école enfantine, l'école primaire et l'école secondaire (loi scolaire)<sup>2)</sup> est modifiée comme il suit :
+<sup>1</sup> La loi du 20 décembre 1990 sur l'école enfantine, l'école primaire et l'école secondaire (loi scolaire)[^art_43-1] est modifiée comme il suit :
+
+[^art_43-1]: RSJU 410.11
 
 #### Article 153, alinéa 2 <a id="art-153"></a>
 
-…<sup>6)</sup>
+…[^art_153-1]
+
+[^art_153-1]: Texte inséré dans ladite loi
 
 #### Article 154, alinéas 1 et 3 <a id="art-154"></a>
 
-…<sup>6)</sup>
+…[^art_154-1]
 
-<sup>2</sup> Le décret du 14 décembre 1994 fixant la répartition des dépenses scolaires<sup>7)</sup> entre les communes est modifié comme il suit :
+<sup>2</sup> Le décret du 14 décembre 1994 fixant la répartition des dépenses scolaires[^art_154-2] entre les communes est modifié comme il suit :
+
+[^art_154-1]: Texte inséré dans ladite loi
+[^art_154-2]: RSJU 410.16
 
 #### Article 2 <a id="art-2"></a>
-
-… <sup>8)</sup>
 
 ## Articles 3, 4, 8 et 9
 
 Abrogés.
 
-<sup>3</sup> Le décret du 6 décembre 1978 concernant le service dentaire scolaire<sup>9)</sup> est modifié comme il suit :
+<sup>3</sup> Le décret du 6 décembre 1978 concernant le service dentaire scolaire[^articles_3_4_8_et_9-1] est modifié comme il suit :
+
+[^articles_3_4_8_et_9-1]: RSJU 410.72
 
 ### Article 19, alinéa 4 <a id="art-19"></a>
 
-… <sup>8)</sup>
+… [^art_19-1]
 
-<sup>4</sup> La loi du 26 octobre 1978 sur la construction et l'entretien des routes<sup>10)</sup> est modifiée comme il suit :
+<sup>4</sup> La loi du 26 octobre 1978 sur la construction et l'entretien des routes[^art_19-2] est modifiée comme il suit :
+
+[^art_19-1]: Texte inséré dans ledit décret
+[^art_19-2]: RSJU 722.11
 
 ### Article 39, alinéa 4 <a id="art-39"></a>
 
-<sup>5</sup> La loi sanitaire du 14 décembre 1990<sup>11)</sup> est modifiée comme il suit :
+…[^art_39-1]
+
+<sup>5</sup> La loi sanitaire du 14 décembre 1990[^art_39-2] est modifiée comme il suit :
+
+[^art_39-1]: Texte inséré dans ladite loi
+[^art_39-2]: RSJU 810.01
 
 ### Article 13, lettre a <a id="art-13"></a>
 
-…<sup>6)</sup>
+…[^art_13-1]
+
+[^art_13-1]: Texte inséré dans ladite loi
 
 ### Article 39, lettre a <a id="art-39"></a>
 
-…<sup>6)</sup>
+…[^art_39-3]
+
+[^art_39-3]: Texte inséré dans ladite loi
 
 ### Article 64, alinéa 8 <a id="art-64"></a>
 
-…<sup>6)</sup>
+…[^art_64-1]
+
+[^art_64-1]: Texte inséré dans ladite loi
 
 ### Article 65, alinéa 6 <a id="art-65"></a>
 
@@ -503,13 +566,18 @@ Abrogé
 
 ### Article 68 <a id="art-68"></a>
 
-…<sup>6)</sup>
+…[^art_68-1]
 
-<sup>6</sup> La loi sur les hôpitaux du 22 juin 1994<sup>12)</sup> est modifiée comme il suit :
+<sup>6</sup> La loi sur les hôpitaux du 22 juin 1994[^art_68-2] est modifiée comme il suit :
+
+[^art_68-1]: Texte inséré dans ladite loi
+[^art_68-2]: RSJU 810.11
 
 ### Article 67, note marginale et alinéa 2 <a id="art-67"></a>
 
-…<sup>6)</sup>
+…[^art_67-1]
+
+[^art_67-1]: Texte inséré dans ladite loi
 
 ### Article 68 <a id="art-68"></a>
 
@@ -517,69 +585,100 @@ Abrogé
 
 ### Article 99 <a id="art-99"></a>
 
-…<sup>6)</sup>
+<sup>7</sup> L'arrêté du 31 mars 1988 portant création de l'Ecole de soins infirmiers de la République et Canton du Jura[^art_99-1] est modifié comme il suit :
 
-<sup>7</sup> L'arrêté du 31 mars 1988 portant création de l'Ecole de soins infirmiers de la République et Canton du Jura<sup>13)</sup> est modifié comme il suit :
+[^art_99-1]: RSJU 811.21
 
 ### Article 6 <a id="art-6"></a>
 
-…<sup>14)</sup>
+…[^art_6-1]
 
-<sup>8</sup> Le décret du 24 mars 1999 sur le financement de la gestion des déchets<sup>15)</sup> est modifié comme il suit :
+<sup>8</sup> Le décret du 24 mars 1999 sur le financement de la gestion des déchets[^art_6-2] est modifié comme il suit :
+
+[^art_6-1]: Texte inséré dans ledit arrêté
+[^art_6-2]: RSJU 814.015.6
 
 ### Article 9, alinéa 3 <a id="art-9"></a>
 
-<sup>9</sup> La loi du 26 octobre 1978 portant introduction de la loi fédérale du 20 décembre 1946<sup>16)</sup> sur l'assurance vieillesse et survivants est modifiée comme il suit :
+…[^art_9-1]
+
+<sup>9</sup> La loi du 26 octobre 1978 portant introduction de la loi fédérale du 20 décembre 1946[^art_9-2] sur l'assurance vieillesse et survivants est modifiée comme il suit :
+
+[^art_9-1]: Texte inséré dans ledit décret
+[^art_9-2]: RSJU 831.10
 
 ### Article 23 <a id="art-23"></a>
 
-…<sup>6)</sup>
+…[^art_23-1]
+
+[^art_23-1]: Texte inséré dans ladite loi
 
 ### Article 24 <a id="art-24"></a>
 
 Abrogé.
 
-<sup>10</sup> La loi du 26 octobre 1978 portant introduction de la loi fédérale du 19 juin 1959<sup>17)</sup> sur l'assurance invalidité est modifiée comme il suit :
+<sup>10</sup> La loi du 26 octobre 1978 portant introduction de la loi fédérale du 19 juin 1959[^art_24-1] sur l'assurance invalidité est modifiée comme il suit :
+
+[^art_24-1]: RSJU 831.20
 
 ### Article 7, alinéa 1 <a id="art-7"></a>
 
-…<sup>6)</sup>
+…[^art_7-1]
+
+[^art_7-1]: Texte inséré dans ladite loi
 
 ### Article 7, alinéa 2 <a id="art-7"></a>
 
 Abrogé.
 
-<sup>11</sup> La loi du 9 décembre 1998 portant introduction à la loi fédérale sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité<sup>18)</sup> est modifiée comme il suit :
+<sup>11</sup> La loi du 9 décembre 1998 portant introduction à la loi fédérale sur les prestations complémentaires à l'assurance vieillesse, survivants et invalidité[^art_7-2] est modifiée comme il suit :
+
+[^art_7-2]: RSJU 831.30
 
 ### Article 11, alinéa 1 <a id="art-11"></a>
 
-…<sup>6)</sup>
+<sup>12</sup> La loi du 6 décembre 2000 portant introduction de la loi fédérale sur le service de l'emploi et la location de services et de la loi fédérale sur l'assurance chômage obligatoire et l'indemnité en cas d'insolvabilité[^art_11-1] est modifiée comme il suit :
 
-<sup>12</sup> La loi du 6 décembre 2000 portant introduction de la loi fédérale sur le service de l'emploi et la location de services et de la loi fédérale sur l'assurance chômage obligatoire et l'indemnité en cas d'insolvabilité<sup>19)</sup> est modifiée comme il suit :
+[^art_11-1]: RSJU 837.0
 
 ### Article 22, alinéa 2 <a id="art-22"></a>
 
-…<sup>6)</sup>
+…[^art_22-1]
 
-<sup>13</sup> La loi du 15 décembre 2000 sur l'action sociale<sup>20)</sup> est modifiée comme il suit :
+<sup>13</sup> La loi du 15 décembre 2000 sur l'action sociale[^art_22-2] est modifiée comme il suit :
+
+[^art_22-1]: Texte inséré dans ladite loi
+[^art_22-2]: RSJU 850.1
 
 ### Article 69, alinéa 2 <a id="art-69"></a>
 
-…<sup>6)</sup>
+…[^art_69-1]
+
+[^art_69-1]: Texte inséré dans ladite loi
 
 ### Article 70, alinéa 2 <a id="art-70"></a>
 
-<sup>14</sup> Le décret du 21 novembre 2001 sur la répartition des dépenses de l'action sociale<sup>21)</sup> est modifié comme il suit :
+…[^art_70-1]
+
+<sup>14</sup> Le décret du 21 novembre 2001 sur la répartition des dépenses de l'action sociale[^art_70-2] est modifié comme il suit :
+
+[^art_70-1]: Texte inséré dans ladite loi
+[^art_70-2]: RSJU 857.1
 
 ### Article 2 <a id="art-2"></a>
 
-…<sup>8)</sup>
+…[^art_2-1]
 
-<sup>15</sup> La loi du 26 octobre 1978 sur les allocations familiales dans l'agriculture<sup>22)</sup> est modifiée comme il suit :
+<sup>15</sup> La loi du 26 octobre 1978 sur les allocations familiales dans l'agriculture[^art_2-2] est modifiée comme il suit :
+
+[^art_2-1]: Texte inséré dans ledit décret
+[^art_2-2]: RSJU 917.14
 
 ### Article 10, alinéa 1 <a id="art-10"></a>
 
-…<sup>6)</sup>
+…[^art_10-1]
+
+[^art_10-1]: Texte inséré dans ladite loi
 
 ### Article 10, alinéa 2 <a id="art-10"></a>
 
@@ -593,8 +692,6 @@ Sont abrogés :
 
  la loi du 26 octobre 1978 concernant la compensation financière en faveur des communes;  le décret du 6 décembre 1978 concernant le fonds de secours aux communes.
 
-### Référendum
-
 #### Art. 45 <a id="art-45"></a>
 
 La présente loi est soumise au référendum facultatif.
@@ -603,18 +700,12 @@ La présente loi est soumise au référendum facultatif.
 
 #### Art. 46 <a id="art-46"></a>
 
-Le Gouvernement fixe l'entrée en vigueur<sup>23)</sup> de la présente loi.
+Le Gouvernement fixe l'entrée en vigueur[^art_46-1] de la présente loi.
 
 Delémont, le 20 octobre 2004
 
 AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA
 
-Le président : Pierre-André Comte Le vice-chancelier : Jean-Claude Montavon 1) <sup>RSJU 101</sup> 2) <sup>RSJU 410.11</sup> 3) <sup>RSJU 190.31</sup> 4) <sup>RSJU 611</sup> 5) <sup>RSJU 190.11</sup> 6)<sup>Texte inséré dans ladite loi</sup> 7) <sup>RSJU 410.16</sup> 8)<sup>Texte inséré dans ledit décret</sup> 9) <sup>RSJU 410.72</sup> 10) <sup>RSJU 722.11</sup> 11) <sup>RSJU 810.01</sup> 12) <sup>RSJU 810.11</sup> 13) <sup>RSJU 811.21</sup> 14)<sup>Texte inséré dans ledit arrêté</sup> 15) <sup>RSJU 814.015.6</sup> 16) <sup>RSJU 831.10</sup> 17) <sup>RSJU 831.20</sup> 18) <sup>RSJU 831.30</sup> 19) <sup>RSJU 837.0</sup> 20) <sup>RSJU 850.1</sup> 21) <sup>RSJU 857.1</sup> 22) <sup>RSJU 917.14</sup> 23)<sup>1</sup><sup>er</sup><sup>janvier 2005</sup> 24) <sup>Nouvelle teneur selon le ch. l de la loi du 22 novembre 2006, en vigueur depuis le</sup>
+Le président : Pierre-André Comte Le vice-chancelier : Jean-Claude Montavon
 
-<sup>1</sup> <sup>er</sup><sup>février 2007</sup> 25) <sup>Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1</sup><sup>er</sup><sup>mars</sup>
-
-<sup>2007</sup> 26) <sup>Introduit par le ch. l de la loi du 26 septembre 2007, en vigueur depuis le 1</sup><sup>er</sup><sup>janvier 2008</sup> 27) <sup>Nouvelle teneur selon le ch. l de la loi du 20 octobre 2010, en vigueur depuis le 1</sup><sup>er</sup><sup>janvier</sup>
-
-<sup>2011</sup> 28) <sup>Nouvelle teneur selon le ch. l de la loi du 28 septembre 2011, en vigueur depuis le</sup> 6 décembre 2011 29) <sup>Introduit(e) par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 6 décembre</sup>
-
-<sup>2011</sup>
+[^art_46-1]: 1er janvier 2005
