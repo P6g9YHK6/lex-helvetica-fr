@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [550.1](550.1%20Loi%20sur%20la%20police%20cantonale%20%28LPol%29.md) | Loi sur la police cantonale | LPol | 2005-01-01 | 2018-01-01 ([VS 2020-007](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/772/pdf_file)) |
+| [550.1](550.1%20Loi%20sur%20la%20police%20cantonale%20%28LPol%29.md) | Loi sur la police cantonale | LPol | 2005-01-01 | 2020-01-01 ([VS 2020-008](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/774/pdf_file)) |
 | [550.100](550.100%20Ordonnance%20de%20la%20loi%20sur%20la%20police%20cantonale%20%28OPol%29.md) | Ordonnance de la loi sur la police cantonale | OPol | 2006-01-01 | 2019-01-01 ([VS 2019-040](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/618/pdf_file)) |
 | [550.101](550.101%20Ordonnance%20sur%20l%27usage%20des%20moyens%20de%20contrainte%20par%20la%20police%20cantonale%20%28OLUC%29.md) | Ordonnance sur l'usage des moyens de contrainte par la police cantonale | OLUC | 2018-01-01 | 2018-01-01 |
 | [550.102](550.102%20Ordonnance%20sur%20les%20mesures%20de%20vid%C3%A9o%20et%20d%27audio-surveillance%20par%20la%20police%20cantonale%20%28OVidPol%29.md) | Ordonnance sur les mesures de vidéo et d'audio-surveillance par la police cantonale | OVidPol | 2018-01-01 | 2018-01-01 |
