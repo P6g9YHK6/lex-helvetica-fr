@@ -4,7 +4,7 @@ nr: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 short: "LIPM"
 link: "https://www.lexfind.ch/fe/de/tol/31293"
-version_date: "2018-09-04"
+version_date: "2020-01-01"
 type: "Loi"
 in_force_since: "2004-12-16"
 source_format: "pdf"
@@ -132,6 +132,27 @@ L’impôt sur le bénéfice a pour objet le bénéfice net.
 
 2 Le bénéfice net imposable des personnes morales qui n’établissent pas de compte de résultats se détermine d’après l’alinéa 1 qui est applicable par analogie. (12) 3 Les prestations que des entreprises d’économie mixte remplissant une tâche d’intérêt public fournissent, de manière prépondérante, à des entreprises qui leur sont proches sont évaluées au prix actuel du marché, à leur coût actuel de production majoré d’une marge appropriée ou à leur prix de vente final actuel diminué d’une marge de bénéfice; le résultat de chaque entreprise est ajusté en conséquence.(12)
 
+#### Art. 12A(14) Brevets et droits comparables : définitions <a id="art-12a"></a>
+
+1 Sont réputés brevets :
+
+- a) les brevets au sens de la Convention sur le brevet européen, du 5 octobre 1973, dans sa version révisée du 29 novembre 2000 désignant la Suisse;
+- b) les brevets au sens de la loi fédérale sur les brevets d’invention, du 25 juin 1954;
+- c) les brevets étrangers correspondant aux brevets visés à la lettre a ou b.
+
+2 Sont réputés droits comparables :
+
+- a) les certificats complémentaires de protection au sens de la loi fédérale sur les brevets d’invention, du 25 juin 1954, ainsi que la prolongation de leur durée;
+- b) les topographies protégées en vertu de la loi fédérale sur la protection des topographies de produits semi-conducteurs, du 9 octobre 1992;
+- c) les variétés végétales protégées en vertu de la loi fédérale sur la protection des obtentions végétales, du 20 mars 1975;
+- d) les données protégées en vertu de la loi fédérale sur les médicaments et les dispositifs médicaux, du 15 décembre 2000;
+- e) les rapports protégés en vertu d’une disposition d’exécution de la loi fédérale sur l’agriculture, du 29 avril 1998;
+- f) les droits étrangers correspondant aux droits visés aux lettres a à e.
+
+#### Art. 12B(14) Brevets et droits comparables : imposition <a id="art-12b"></a>
+
+1 Si le contribuable en fait la demande, le bénéfice net provenant de brevets et de droits comparables est pris en compte dans le calcul du bénéfice net imposable en proportion des dépenses de recherche et de développement éligibles par rapport aux dépenses totales de recherche et de développement par brevet ou droit comparable (quotient Nexus) avec une réduction de 10%. 2 Le bénéfice net provenant de brevets et de droits comparables qui sont inclus dans les produits est déterminé en soustrayant du bénéfice net de chacun de ces produits 6% des coûts attribués à ces produits ainsi que la rémunération de la marque. 3 Lorsque le bénéfice net provenant de brevets et de droits comparables est imposé pour la première fois de façon réduite, les dépenses de recherche et de développement qui ont déjà été prises en compte lors de périodes fiscales antérieures, ainsi qu’une éventuelle déduction au sens de l’article 13A, sont ajoutées au bénéfice net imposable. Une réserve latente imposée doit être constituée dans la mesure du montant ajouté. 4 Le Conseil d’Etat édicte les dispositions complémentaires nécessaires.
+
 #### Art. 13 Charges justifiées par l’usage commercial <a id="art-13"></a>
 
 1 Les charges justifiées par l’usage commercial comprennent notamment :
@@ -144,6 +165,19 @@ L’impôt sur le bénéfice a pour objet le bénéfice net.
 - f) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (11)
 
 2 Les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou étrangers, ne font pas partie des charges justifiées par l’usage commercial. (12)
+
+#### Art. 13A(14) Déduction supplémentaire des dépenses de recherche et de développement <a id="art-13a"></a>
+
+1 Sur demande, le département chargé des finances autorise la déduction des dépenses de recherche et de développement que le contribuable a engagées en Suisse, directement ou par l’intermédiaire de tiers, à raison d’un montant dépassant de 50% les dépenses de recherche et de développement justifiées par l’usage commercial. 2 Sont réputées recherche et développement la recherche scientifique et l’innovation fondée sur la science au sens de l’article 2 de la loi fédérale sur l’encouragement de la recherche et de l’innovation, du 14 décembre 2012. 3 Une déduction augmentée est admissible pour :
+
+- a) les dépenses de personnel directement imputables à la recherche et au développement, plus un supplément équivalant à 35% de ces dépenses, mais jusqu’à concurrence des dépenses totales du contribuable;
+- b) 80% des dépenses pour les travaux de recherche et de développement facturés par des tiers.
+
+4 Si le mandant des travaux de recherche et de développement est habilité à effectuer la déduction, le mandataire n’a droit à aucune déduction à ce titre.
+
+#### Art. 13B(14) Limites de la réduction fiscale <a id="art-13b"></a>
+
+1 La réduction fiscale totale fondée sur les articles 12B, alinéas 1 et 2, et 13A ne doit pas dépasser 9% du bénéfice imposable avant compensation des pertes, à l’exclusion du rendement net des participations au sens de l’article 21, alinéas 1, 2 et 5, et avant déduction des réductions effectuées. 2 Ni les diverses réductions ni la réduction fiscale totale ne doivent entraîner de reports de pertes.
 
 #### Art. 14(12) Eléments sans influence sur le résultat <a id="art-14"></a>
 
@@ -164,7 +198,7 @@ Ne constituent pas un bénéfice imposable :
 - c) en cas d’échange de droits de participation ou de droits de sociétariat suite à une restructuration ou à une concentration équivalant économiquement à une fusion;
 - d) en cas de transfert à une société fille suisse d’exploitations ou de parties distinctes d’exploitation ainsi que d’éléments qui font partie des biens immobilisés de l’exploitation; on entend par société fille une société de capitaux ou une société coopérative dont la société de capitaux ou la société coopérative qui la transfère possède au moins 20% du capital‑actions ou du capital social.
 
-2 En cas de transfert à une société fille au sens de l’alinéa 1, lettre d, les réserves latentes transférées sont imposées ultérieurement conformément à la procédure prévue aux articles 59 à 61 de la loi de procédure fiscale, du 4 octobre 2001, dans la mesure où durant les 5 ans qui suivent la restructuration, les valeurs transférées ou les droits de participation ou les droits de sociétariat à la société fille sont aliénés; dans ce cas, la société fille peut faire valoir les réserves latentes correspondantes imposées comme bénéfice. 3 Des participations directes ou indirectes de 20% au moins du capital-actions ou du capital social d’une autre société de capitaux ou d’une société coopérative, mais aussi des exploitations ou des parties distinctes d’exploitation ainsi que des éléments qui font partie des biens immobilisés de l’exploitation, peuvent être transférées, à leur dernière valeur déterminante pour l’impôt sur le bénéfice, entre des sociétés de capitaux ou des sociétés coopératives suisses, qui, à la lumière des circonstances et du cas d’espèce et grâce à la détention de la majorité des voix ou d’une autre manière, sont réunies sous la direction unique d’une société de capitaux ou d’une société coopérative. Sont réservés le transfert à une société fille au sens de l’alinéa 1, lettre d, ainsi que le transfert d’éléments qui font partie des biens immobilisés de l’exploitation à une société qui est imposée selon les articles 22 et 23 de la présente loi. 4 Si, dans les 5 ans qui suivent un transfert selon l’alinéa 3, les éléments de patrimoine transférés sont aliénés ou si la direction unique est abandonnée durant cette période, les réserves latentes transférées sont imposées ultérieurement conformément à la procédure prévue aux articles 59 à 61 de la loi de procédure fiscale, du 4 octobre 2001. La personne morale bénéficiaire peut dans ce cas faire valoir les réserves latentes correspondantes imposées comme bénéfice. Les sociétés de capitaux et les sociétés coopératives suisses réunies sous direction unique au moment de la violation du délai de blocage répondent solidairement du rappel d’impôt.
+2 En cas de transfert à une société fille au sens de l’alinéa 1, lettre d, les réserves latentes transférées sont imposées ultérieurement conformément à la procédure prévue aux articles 59 à 61 de la loi de procédure fiscale, du 4 octobre 2001, dans la mesure où durant les 5 ans qui suivent la restructuration, les valeurs transférées ou les droits de participation ou les droits de sociétariat à la société fille sont aliénés; dans ce cas, la société fille peut faire valoir les réserves latentes correspondantes imposées comme bénéfice. 3 Des participations directes ou indirectes de 20% au moins du capital-actions ou du capital social d’une autre société de capitaux ou d’une société coopérative, mais aussi des exploitations ou des parties distinctes d’exploitation ainsi que des éléments qui font partie des biens immobilisés de l’exploitation, peuvent être transférées, à leur dernière valeur déterminante pour l’impôt sur le bénéfice, entre des sociétés de capitaux ou des sociétés coopératives suisses qui, à la lumière des circonstances et du cas d’espèce et grâce à la détention de la majorité des voix ou d’une autre manière, sont réunies sous la direction unique d’une société de capitaux ou d’une société coopérative. Le transfert à une société fille suisse au sens de l’alinéa 1, lettre d, est réservé.(14) 4 Si, dans les 5 ans qui suivent un transfert selon l’alinéa 3, les éléments de patrimoine transférés sont aliénés ou si la direction unique est abandonnée durant cette période, les réserves latentes transférées sont imposées ultérieurement conformément à la procédure prévue aux articles 59 à 61 de la loi de procédure fiscale, du 4 octobre 2001. La personne morale bénéficiaire peut dans ce cas faire valoir les réserves latentes correspondantes imposées comme bénéfice. Les sociétés de capitaux et les sociétés coopératives suisses réunies sous direction unique au moment de la violation du délai de blocage répondent solidairement du rappel d’impôt.
 
 #### Art. 16A(12) Amortissements <a id="art-16a"></a>
 
@@ -180,6 +214,14 @@ Ne constituent pas un bénéfice imposable :
 
 2 Les provisions qui ne se justifient plus sont ajoutées au bénéfice imposable.
 
+#### Art. 16C(14) Déclaration des réserves latentes au début de l’assujettissement <a id="art-16c"></a>
+
+1 Si le contribuable déclare des réserves latentes, au début de l’assujettissement, y compris la plus-value qu’il a créée lui-même, ces réserves ne sont pas soumises à l’impôt sur le bénéfice. Ne peuvent pas être déclarées les réserves latentes d’une société de capitaux ou d’une société coopérative provenant de la possession de 10% au moins du capital-actions ou du capital social d’une autre société, ou d’une participation de 10% au moins au bénéfice et aux réserves d’une autre société. 2 Sont considérés comme le début de l’assujettissement le transfert de valeurs patrimoniales, d’exploitations, de parties distinctes d’exploitation ou de fonctions de l’étranger à une entreprise ou un établissement stable situé en Suisse, la fin d’une exonération prévue à l’article 9, alinéa 1, ainsi que le transfert en Suisse du siège ou du lieu de l’administration effective. 3 Les réserves latentes déclarées doivent être amorties annuellement au taux appliqué sur le plan fiscal à l’amortissement des valeurs patrimoniales concernées. 4 La plus-value créée par le contribuable lui-même qui est déclarée doit être amortie dans un délai de 10 ans.
+
+#### Art. 16D(14) Imposition des réserves latentes à la fin de l’assujettissement <a id="art-16d"></a>
+
+1 Lorsque l’assujettissement prend fin, les réserves latentes qui n’ont pas été imposées et qui existent alors, y compris la plus-value créée par le contribuable lui-même, sont imposées. 2 Sont considérés comme fin de l’assujettissement le transfert de valeurs patrimoniales, d’exploitations, de parties distinctes d’exploitation ou de fonctions de Suisse à une entreprise ou un établissement stable situé à l’étranger, le passage à une exonération visée à l’article 9, alinéa 1, ainsi que le transfert à l’étranger du siège ou du lieu de l’administration effective.
+
 #### Art. 17(9) Remploi <a id="art-17"></a>
 
 1 Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés, les réserves latentes de ces biens peuvent être reportées, dans un délai raisonnable, sur les biens immobilisés acquis en remploi, si ces biens sont également nécessaires à l’exploitation et se trouvent en Suisse. L’imposition en cas de remplacement d’immeubles par des biens mobiliers est réservée. 2 En cas de remplacement de participations, les réserves latentes peuvent être reportées sur une nouvelle participation si la participation aliénée était égale à 10% au moins du capitalactions ou du capital social ou à 10% au moins du bénéfice et des réserves de l’autre société et si la société de capitaux ou la société coopérative a détenu cette participation pendant un an au moins. 3 Lorsque le remploi n’intervient pas pendant le même exercice, une provision correspondant aux réserves latentes peut être constituée. Cette provision doit être dissoute et utilisée pour l’amortissement de l’élément acquis en remploi ou portée au crédit du compte de résultats, dans un délai raisonnable.(12) 4 Seuls les biens immobilisés qui servent directement à l’exploitation sont considérés comme nécessaires à celle-ci; n’en font pas partie, notamment, les biens qui ne sont utiles à l’entreprise que par leur valeur de placement ou leur rendement.(12)
@@ -194,9 +236,9 @@ Ne constituent pas un bénéfice imposable :
 
 ### Section 2 Calcul de l’impôt
 
-#### Art. 20 Sociétés de capitaux et coopératives <a id="art-20"></a>
+#### Art. 20(14) Sociétés de capitaux et coopératives <a id="art-20"></a>
 
-Le taux d’impôt sur le bénéfice net est fixé à 10%. (2)
+1 Le taux de l’impôt sur le bénéfice net est fixé à 3,33%. 2 Ce taux peut être majoré dans des cas particuliers en lien avec les relations internationales.
 
 #### Art. 21 Réduction pour participations ayant une influence déterminante <a id="art-21"></a>
 
@@ -213,40 +255,13 @@ Le taux d’impôt sur le bénéfice net est fixé à 10%. (2)
 
 6 Les corrections de valeur et les amortissements effectués sur le coût d’investissement des participations qui remplissent les conditions prévues à l'alinéa 5, lettre b, sont ajoutés au bénéfice imposable dans la mesure où ils ne sont plus justifiés.(9)
 
-#### Art. 22 Holding <a id="art-22"></a>
+#### [Art. 22, 23, 24](14)
 
-1 Les sociétés de capitaux et les sociétés coopératives dont le but statutaire principal consiste à gérer durablement des participations et qui n’ont pas d’activité commerciale en Suisse ne paient pas d’impôt sur le bénéfice, sous réserve de l’alinéa 2, lorsque ces participations ou leur rendement représentent au moins deux tiers du total des actifs ou des recettes. 2 Le rendement des immeubles suisses de ces sociétés est imposable selon le barème ordinaire, compte tenu des déductions correspondant à une charge hypothécaire usuelle.
+##### Art. 25(14) Associations, fondations, placements collectifs de capitaux (12) et autres personnes morales <a id="art-25"></a>
 
-#### Art. 23 Sociétés auxiliaires <a id="art-23"></a>
+L’impôt dû par les associations, fondations, placements collectifs de capitaux et autres personnes morales est fixé à 5,144%.
 
-1 Les sociétés de capitaux, les sociétés coopératives et les fondations qui ont en Suisse une activité administrative, mais pas d’activité commerciale, de même que les sociétés de capitaux et les sociétés coopératives dont l’activité commerciale est essentiellement orientée vers l’étranger et qui n’exercent en Suisse qu’une activité subsidiaire, paient l’impôt sur le bénéfice comme suit :(5) a) le rendement des participations de l’article 21, ainsi que les bénéfices en capital et les bénéfices de réévaluation provenant de ces participations sont exonérés de l’impôt;
-
-- b) les autres recettes de source suisse sont imposées selon le barème ordinaire;
-- c) les autres recettes de source étrangère sont imposées selon le barème ordinaire, en fonction de l’importance de l’activité administrative, respectivement commerciale, exercée en Suisse.(5)
-
-2 Des comptes distincts seront tenus pour chaque catégorie de revenus à laquelle doivent être imputés les frais d’acquisition qui lui sont directement liés. 3 Si les frais ne peuvent être imputés à une catégorie particulière de revenus, les charges financières sont réparties proportionnellement à la valeur comptable des participations et des autres actifs; les frais généraux, après déduction des charges financières, sont répartis proportionnellement aux recettes de sources suisse et étrangère. 4 Les pertes subies sur des participations au sens de l’alinéa 1, lettre a, ne peuvent être compensées qu’avec les rendements mentionnés dans cette disposition.
-
-#### Art. 24 Conventions de double imposition <a id="art-24"></a>
-
-Les recettes et rendements pour lesquels un dégrèvement des impôts à la source étrangers est demandé ne bénéficient pas des réductions de l’impôt sur le bénéfice prévues aux articles 22 et 23, lorsque la convention internationale prescrit que ces recettes et rendements doivent être imposés selon le régime ordinaire en Suisse.
-
-#### Art. 25 Associations, fondations, placements collectifs de capitaux (12) et autres personnes morales <a id="art-25"></a>
-
-L’impôt dû par les associations, fondations, placements collectifs de capitaux (12) et autres personnes morales est calculé en divisant leur bénéfice imposable en tranches taxées selon le tableau suivant :
-
-Taux de la tranche Impôt maximum de la tranche Impôt total Bénéfice (tranches)
-
-| francs | % | francs | francs |
-|---|---|---|---|
-| 1 à 40 000 | 5 | 2 000 | 2 000 |
-| 40 001 à 70 000 | 5,5 | 1 650 | 3 650 |
-| 70 001 à 100 000 | 6 | 1 800 | 5 450 |
-| 100 001 à 200 000 | 7 | 7 000 | 12 450 |
-| 200 001 à 300 000 | 8 | 8 000 | 20 450 |
-| 300 001 à 400 000 | 9 | 9 000 | 29 450 |
-| au-dessus de 400 000 | 10 |
-
-#### Art. 26 Imputation de l’impôt sur les bénéfices et gains immobiliers <a id="art-26"></a>
+##### Art. 26 Imputation de l’impôt sur les bénéfices et gains immobiliers <a id="art-26"></a>
 
 Lorsque le bénéfice réalisé lors de l’aliénation d’immeubles est soumis à un impôt annuel entier sur le bénéfice net ou le revenu net, l’impôt sur les bénéfices et gains immobiliers perçus en application des articles 80 à 87 de la loi générale sur les contributions publiques, du 9 novembre 1887, est imputé sur l’impôt annuel ou remboursé pour la part qui en excède le montant.
 
@@ -260,11 +275,9 @@ L’impôt sur le capital a pour objet le capital propre.
 
 #### Art. 28 Sociétés de capitaux et coopératives <a id="art-28"></a>
 
-1 Le capital propre imposable des sociétés de capitaux et des sociétés coopératives comprend le capital-actions et le capital-participation ou le capital social libéré, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés. 2 Est imposable au moins le capital-actions et le capital-participation.
+1 Le capital propre imposable des sociétés de capitaux et des sociétés coopératives comprend le capital-actions et le capital-participation ou le capital social libéré, les réserves issues d’apports de capital au sens de l’article 22, alinéas 3 à 7, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, portées au bilan commercial, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés.(14) 2 Est imposable au moins le capital-actions et le capital-participation.
 
-#### Art. 29 Holding et sociétés auxiliaires <a id="art-29"></a>
-
-Le capital propre imposable des sociétés définies aux articles 22 et 23 comprend le capital-actions et le capital-participation ou le capital social libéré, les réserves ouvertes et la part des réserves latentes qui aurait été constituée au moyen de bénéfices imposés, si l’impôt sur le bénéfice était prélevé.
+#### Art. 29(14) <a id="art-29"></a>
 
 #### Art. 30(1) Capital propre dissimulé <a id="art-30"></a>
 
@@ -280,17 +293,15 @@ Le capital propre imposable de sociétés de capitaux et des sociétés coopéra
 
 ### Section 2 Calcul de l’impôt
 
-#### Art. 33 Sociétés de capitaux et coopératives <a id="art-33"></a>
+#### Art. 33(14) Sociétés de capitaux et coopératives <a id="art-33"></a>
 
-L’impôt sur le capital propre est de 1,8‰. Pour les sociétés et coopératives n’ayant pas de bénéfices imposables, ce taux est de 2‰. (2)
+L’impôt sur le capital propre est de 1,8‰.
 
-#### Art. 34 Holding <a id="art-34"></a>
+#### Art. 34(14) Imposition réduite <a id="art-34"></a>
 
-Les sociétés holdings sont soumises à l’impôt annuel de 0,3‰sur leur capital propre.
+Le taux de l’impôt sur le capital propre est réduit à 0,005‰ pour la partie du capital propre afférent aux droits de participations visés à l’article 21, aux droits visés à l’article 12A ainsi qu’aux prêts consentis à des sociétés du groupe.
 
-#### Art. 35 Sociétés auxiliaires <a id="art-35"></a>
-
-Le taux de l’impôt sur le capital propre des sociétés auxiliaires est réduit à 0,3‰ pour la partie de ce capital propre calculée proportionnellement à la valeur comptable des participations ayant une influence déterminante au sens de l’article 21 par rapport à la valeur comptable de l’ensemble des actifs.
+#### Art. 35(14) <a id="art-35"></a>
 
 #### Art. 36 Associations, fondations, placements collectifs de capitaux (12) et autres personnes morales <a id="art-36"></a>
 
@@ -300,19 +311,19 @@ Taux de la tranche Impôt maximum de la tranche Impôt total Tranches
 
 | francs | ‰ | francs | francs | |
 |---|---|---|---|---|
-| à | 50 000 | 0,75 | 37,50 | 37,50 |
-| 50 001 à | 150 000 | 100,00 | 137,50 |
-| 150 001 | 300 000 | 1,25 | 187,50 | 325,00 |
-| 300 001 | 500 000 | 1,5 | 300,00 | 625,00 |
-| 500 001 | 750 000 | 1,75 | 437,50 | 1 062,50 |
+| 1 à | 50 000 | 0,75 | 37,50 | 37,50 |
+| 50 001 à | 150 000 | 1 | 100,00 | 137,50 |
+| 150 001 à | 300 000 | 1,25 | 187,50 | 325,00 |
+| 300 001 à | 500 000 | 1,5 | 300,00 | 625,00 |
+| 500 001 à | 750 000 | 1,75 | 437,50 | 1 062,50 |
 | 750 001 à 1 050 000 | 2,25 | 675,00 | 1 737,50 |
 | 1 050 001 à 1 450 000 | 2,75 | 1 100,00 | 2 837,50 |
 | 1 450 001 à 2 000 000 | 3,25 | 1 787,50 | 4 625,00 |
 | au-dessus de 2 000 000 | 4,25 |
 
-#### Art. 36A(10) Réduction de l’impôt sur le capital <a id="art-36a"></a>
+#### Art. 36A(14) Réduction de l’impôt sur le capital <a id="art-36a"></a>
 
-L’impôt sur le capital, calculé selon les dispositions des articles 33 à 36, est réduit du montant de l’impôt sur le bénéfice calculé selon les articles 20 à 25. La réduction ne peut toutefois excéder 8 500 francs.
+L’impôt sur le capital, calculé selon les dispositions des articles 33 à 36, est réduit du montant de l’impôt sur le bénéfice calculé selon les articles 20, 21 et 25 à hauteur de : – 8 500 francs la première année; – 25% pour la deuxième année; – 50% pour la troisième année; – 75% pour la quatrième année; – Puis à 100%. L’année de référence correspond à l’année d’entrée en vigueur de la loi 12006 du 19 mai 2019.
 
 ## Chapitre IV Imposition dans le temps
 
@@ -322,7 +333,7 @@ L’impôt sur le capital, calculé selon les dispositions des articles 33 à 36
 
 ### Art. 38 Bénéfice net déterminant <a id="art-38"></a>
 
-1 L’impôt sur le bénéfice est calculé sur la base du bénéfice net réalisé pendant la période fiscale. 2 Lorsque l’exercice comprend plus ou moins de 12 mois, le taux de l’impôt est fixé sur la base d’un bénéfice net calculé sur 12 mois. 3 Lors de la liquidation d’une personne morale ou du transfert de son siège, de son administration, d’une entreprise ou d’un établissement stable à l’étranger, les réserves latentes sont imposées avec le bénéfice net du dernier exercice.
+1 L’impôt sur le bénéfice est calculé sur la base du bénéfice net réalisé pendant la période fiscale. 2 Lorsque l’exercice comprend plus ou moins de 12 mois, le taux de l’impôt est fixé sur la base d’un bénéfice net calculé sur 12 mois.
 
 ### Art. 39 Capital propre déterminant <a id="art-39"></a>
 
@@ -358,6 +369,10 @@ Jusqu’au 31 décembre 2000, les sociétés coopératives immobilières que la 
 
 1 Les bénéfices en capital provenant de participations ainsi que le produit de la vente de droits de souscription y relatifs n’entrent pas dans le calcul du rendement net au sens de l’article 21, alinéa 2, si la société de capitaux ou la société coopérative détenait les participations concernées avant le 1er janvier 1997 et réalise ces bénéfices avant le 1 er janvier 2007. 2 Pour les participations détenues avant le 1 er janvier 1997, les valeurs déterminantes pour l’impôt sur le bénéfice, au début de l’exercice commercial qui a été clos pendant l’année civile 1997 sont considérées comme coût d’investissement (article 21, alinéa 5, lettre a, et alinéa 6). 3 Si une société de capitaux ou une société coopérative transfère une participation qu’elle détenait avant le 1 er janvier 1997 à une société du même groupe sise à l’étranger et que cette participation est égale à 20% au moins du capital-actions ou du capital social d’une autre société, la différence entre la valeur déterminante pour l’impôt sur le bénéfice et la valeur vénale de cette participation est ajoutée au bénéfice net imposable. Dans ce cas, les participations en cause sont considérées comme ayant été acquises avant le 1er janvier 1997. Simultanément, la société de capitaux ou la société coopérative peut constituer une réserve non imposée égale à cette différence. Cette réserve sera dissoute et imposée si la participation est vendue à un tiers étranger au groupe ou si la société dont les droits de participation ont été transférés aliène une part importante de ses actifs et passifs ou encore si elle est liquidée. La société de capitaux ou la société coopérative joindra à sa déclaration d’impôt une liste des participations qui font l’objet d’une réserve non imposée au sens du présent article. La réserve non imposée est dissoute sans incidence fiscale le 31 décembre 2006.
 
+### Art. 45B(14) Disposition transitoire relative à l’entrée en vigueur de la loi fédérale relative à la réforme fiscale et au financement de l’AVS, du 28 septembre 2018 <a id="art-45b"></a>
+
+1 Si des personnes morales ont été imposées sur la base des articles 22 et 23 de l’ancien droit, les réserves latentes existant à la fin de cette imposition, y compris la plus-value créée par le contribuable lui-même, doivent, lors de leur réalisation, être imposées séparément dans les 5 ans qui suivent, dans la mesure où elles n’ont pas été imposables jusqu’alors, au taux de 2,76%. 2 Le montant des réserves latentes que le contribuable fait valoir, y compris la plus-value qu’il a créée lui-même, est fixé par une décision du département chargé des finances. 3 Les amortissements de réserves latentes, y compris la plus-value créée par le contribuable lui-même, qui ont été déclarés à la fin de l’imposition fondée sur les articles 22 et 23 de l’ancien droit sont pris en compte dans le calcul de la limitation de la réduction fiscale visée à l’article 13B.
+
 ### Art. 46 Entrée en vigueur <a id="art-46"></a>
 
 La présente loi entre en vigueur le 1 er janvier 1995.
@@ -392,3 +407,6 @@ n.t. : 1/3, 2, 4/5, 6/3, 7, 8/1, 9/1f, 9/1h, 9/2, 9/3, 12/1 phr. 1, 12/1d, 12/1h
 
 | 13. n.t. : rectification selon 7C/1, B 2 05 (9/3) | 04.09.2018 | 04.09.2018 |
 |---|---|---|
+| 14. n. : 12A, 12B, 13A, 13B, 16C, 16D, 45B; | 19.05.2019 | 01.01.2020 |
+
+n.t. : 16/3, 20, 25, 28/1, 33, 34, 36A; a. : 22, 23, 24, 29, 35, 38/3

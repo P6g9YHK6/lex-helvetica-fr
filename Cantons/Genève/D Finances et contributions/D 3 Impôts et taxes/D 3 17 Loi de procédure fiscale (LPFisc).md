@@ -4,7 +4,7 @@ nr: "D 3 17"
 title: "Loi de procédure fiscale"
 short: "LPFisc"
 link: "https://www.lexfind.ch/fe/de/tol/31450"
-version_date: "2019-02-18"
+version_date: "2020-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
@@ -229,7 +229,7 @@ Il doit signer personnellement la déclaration et la remettre au département, a
 - b) les attestations concernant les prestations que le contribuable a obtenues en sa qualité de membre du conseil d’administration ou d’un autre organe d’une personne morale;
 - c) l’état complet des titres et des créances ainsi que celui des dettes.
 
-2 Les personnes physiques dont le revenu provient d’une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale, les extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d’une comptabilité tenue conformément à l’usage commercial, un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
+2 Les personnes physiques dont le revenu provient d’une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale, les extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d’une comptabilité tenue conformément à l’usage commercial, un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés. 3 Pour la taxation de l’impôt sur le bénéfice, les sociétés de capitaux et les sociétés coopératives doivent en outre indiquer, à la fin de la période fiscale ou de l’assujettissement, le montant de leur capital propre. Ce capital propre comprend le capital-actions ou le capital social libéré, les réserves issues d’apports de capital au sens de l’article 22, alinéas 3 à 7, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, portées au bilan commercial, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés ainsi que la part des fonds étrangers qui est économiquement assimilable au capital propre.(37)
 
 ###### Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques <a id="art-29a"></a>
 
@@ -300,7 +300,7 @@ Les associés, les copropriétaires et les propriétaires communs doivent donner
 
 #### Art. 39 Conditions <a id="art-39"></a>
 
-1 Le contribuable peut adresser au département une réclamation écrite contre la décision d’assujettissement ou de taxation, dans les 30 jours qui suivent sa notification. 2 Le contribuable qui a été taxé d’office peut déposer une réclamation contre cette taxation uniquement pour le motif qu’elle est manifestement inexacte. La réclamation doit être motivée et indiquer, le cas échéant, les moyens de preuve. 3 La réclamation déposée contre une décision de taxation déjà motivée peut être considérée comme un recours et transmise au Tribunal administratif de première instance (21), si le contribuable y consent.(12)
+1 Le contribuable peut adresser au département une réclamation écrite contre la décision d’assujettissement ou de taxation, dans les 30 jours qui suivent sa notification. Il en va de même de la décision fixant le montant des réserves latentes et de la plus-value, prévue à l’article 45B, alinéa 2, de la loi sur l’imposition des personnes morales, du 23 septembre 1994.(37) 2 Le contribuable qui a été taxé d’office peut déposer une réclamation contre cette taxation uniquement pour le motif qu’elle est manifestement inexacte. La réclamation doit être motivée et indiquer, le cas échéant, les moyens de preuve. 3 La réclamation déposée contre une décision de taxation déjà motivée peut être considérée comme un recours et transmise au Tribunal administratif de première instance (21), si le contribuable y consent.(12)
 
 #### Art. 40 Reconnaissance de la somme due <a id="art-40"></a>
 
@@ -596,82 +596,89 @@ Modification du 23 septembre 2010 Les dispositions de l’article 61A s’appliq
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur
 
-### D 3 17 L de procédure fiscale 04.10.2001 01.01.2002
+04.10.2001 01.01.2002
 
-### Modifications et commentaire :
+### Lde procédure fiscale
 
-#### 1. n. : 12/1r; n.t. : 12/1, 12/1c 19.05.2005 01.01.2007
+Modifications et commentaire :
 
-#### 2. n.t. : rectification selon 7C/1, B 2 05 (12) 30.05.2006 30.05.2006
+1\. n. : 12/1r; n.t. : 12/1, 12/1c 19.05.2005 01.01.2007
 
-#### 3. n. : 29A 23.06.2006 29.08.2006
+2\. n.t. : rectification selon 7C/1, B 2 05 (12) 30.05.2006 30.05.2006
 
-#### 4. n.t. : 79/1, 80, 81 17.11.2006 27.01.2007
+3\. n. : 29A 23.06.2006 29.08.2006
 
-#### 5. n.t. : rectification selon 7C/1, B 2 05 (12/1p) 20.02.2007 20.02.2007
+4\. n.t. : 79/1, 80, 81 17.11.2006 27.01.2007
 
-#### 6. n.t. : 12/1 phr. 1, 12/1i 22.03.2007 19.06.2007
+5\. n.t. : rectification selon 7C/1, B 2 05 (12/1p) 20.02.2007 20.02.2007
 
-#### 7. n.t. : 12/1 phr. 1 15.06.2007 01.01.2008
+6\. n.t. : 12/1 phr. 1, 12/1i 22.03.2007 19.06.2007
 
-#### 8. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l 25.01.2008 08.04.2008
+7\. n.t. : 12/1 phr. 1 15.06.2007 01.01.2008
 
-#### 9. n.t. : 12/1 phr. 1 25.04.2008 24.06.2008
+8\. n.: 12/1s; n.t. : 12/1 phr. 1; a. : 12/1l 25.01.2008 08.04.2008
 
-#### 10. n.t. : 78; a. : 23 26.06.2008 01.01.2009
+9\. n.t. : 12/1 phr. 1 25.04.2008 24.06.2008
 
-#### 11. n.: 12/1t; n.t. : 12/1 phr. 1 26.06.2008 01.02.2010
+10\. n.t. : 78; a. : 23 26.06.2008 01.01.2009
 
-#### 12. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54; 18.09.2008 01.01.2009 a. : 45, 46, 47, 48, 52/4
+11\. n.: 12/1t; n.t. : 12/1 phr. 1 26.06.2008 01.02.2010
 
-#### 13. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n) 11.11.2008 11.11.2008
+12\. n.t. : 7, 12/1h, 39/3, chap. I du titre V, 44, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, 53, 54; 18.09.2008 01.01.2009 a. : 45, 46, 47, 48, 52/4
 
-#### 14. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1 18.09.2009 24.11.2009
+13\. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1n) 11.11.2008 11.11.2008
 
-#### 15. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A; 27.09.2009 01.01.2010 n.t. : 1/a, 10/1b, chap. IV du titre I de la 2e partie
+14\. n.: 12/1u; n.t. : 12/1 phr. 1, 12/4 phr. 1 18.09.2009 24.11.2009
 
-#### 16. n.t. : 12/1 phr. 1, 12/1a 17.12.2009 01.06.2012
+15\. n.: (d. : 10/1c-d >> 10/1d-e) 10/1c, 16A; 27.09.2009 01.01.2010 n.t. : 1/a, 10/1b, chap. IV du titre I de la 2 e partie
 
-#### 17. n.t. : rectification selon 7C/1, B 2 05 (12/1a) 18.05.2010 18.05.2010
+16\. n.t. : 12/1 phr. 1, 12/1a 17.12.2009 01.06.2012
 
-#### 18. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 69/4, 71/3, 72/4, 74 (note), 74A, (d. : 76/2 >> 76/3) 76/2, 23.09.2010 07.12.2010 79/3, 88; n.t. : 59 (note), 69/3, 73, 75/2, 76/1
+17\. n.t. : rectification selon 7C/1, B 2 05 (12/1a) 18.05.2010 18.05.2010
 
-#### 19. n.t. : 12/1c, 44, 80/1 26.09.2010 01.01.2011
+18\. n.: (d. : 60/2-3 >> 60/3-4) 60/2, 61A, 69/4, 71/3, 72/4, 74 (note), 74A, ( d. : 76/2 >> 76/3) 76/2, 79/3, 88; 23.09.2010 07.12.2010 n.t. : 59 (note), 69/3, 73, 75/2, 76/1
 
-#### 20. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi dapplication du code civil et du code des obligations, du 7 mai 1981 » par « de la loi dapplication du code civil suisse et autres lois fédérales en matière civile, du
+19\. n.t. : 12/1c, 44, 80/1 26.09.2010 01.01.2011
 
-#### 28 novembre 2010 » : 12/1 phr. 1
+20\. n.t. : 12/1c, 62/6; 28.11.2010 01.01.2011 Remplacement de « de la loi d’application du code civil et du code des obligations, du 7 mai 1981 » par « de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 » : 12/1 phr. 1
 
-#### 21. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V de la 2e partie, 53 (note), 53, 54 (note), 54)
+21\. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2 e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V 01.01.2011 01.01.2011
 
-#### 22. n.t. : 12/1 phr. 1, 12/1i 11.02.2011 01.02.2012
+de la 2e partie, 53 (note), 53, 54 (note), 54)
 
-#### 23. n.t. : 12/1 phr. 1, 12/1n 11.02.2011 01.11.2012
+22\. n.t. : 12/1 phr. 1, 12/1i 11.02.2011 01.02.2012
 
-#### 24. n.t. : 12/1t 18.03.2011 01.01.2012
+23\. n.t. : 12/1 phr. 1, 12/1n 11.02.2011 01.11.2012
 
-#### 25. n.t. : 80/2 27.05.2011 27.09.2011
+24\. n.t. : 12/1t 18.03.2011 01.01.2012
 
-#### 26. n.t. : rectification selon 7C/1, B 2 05 (12/1 phr. 1) 21.02.2012 21.02.2012
+25\. n.t. : 80/2 27.05.2011 27.09.2011
 
-#### 27. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2 11.10.2012 01.01.2013
+26\. n.t. : rectification selon 7C/1, B 2 05 (12/1 phr. 1) 21.02.2012 21.02.2012
 
-#### 28. n.: 34/1d 20.09.2013 01.01.2014
+27\. n.t. : 12/1 phr. 1, 62/6, 65/4, 65/5, 67/2 11.10.2012 01.01.2013
 
-#### 29. n.t. : Remplacement de « de la loi sur la statistique publique cantonale, du 11 mars 1993 » par 24.01.2014 26.11.2014 « de la loi sur la statistique publique cantonale, du 24 janvier 2014 » : 12/1 phr. 1; n.t. : 12/1g
+28\. n.: 34/1d 20.09.2013 01.01.2014
 
-#### 30. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u) 15.02.2014 15.02.2014
+29\. n.t. : Remplacement de « de la loi sur la statistique publique cantonale, du 11 mars 1993 » par « de la loi sur la statistique publique cantonale, du 24 janvier 2014 » : 24.01.2014 26.11.2014 12/1 phr. 1; n.t. : 12/1g
 
-#### 31. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r; 05.06.2014 06.09.2014 n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1; n.t. : 12/1s
+30\. n.t. : rectification selon 7C/1, B 2 05 (12/1f, 12/1u) 15.02.2014 15.02.2014
 
-#### 32. n.t. : 34/3 29.01.2016 30.03.2016
+31\. n.: (d. : 12/1r-u >> 12/1s-v) 12/1r; 05.06.2014 06.09.2014 n.t. : Remplacement de « loi sur le revenu déterminant le droit aux prestations sociales cantonales » par « loi sur le revenu déterminant unifié » : 12/1 phr. 1; n.t. : 12/1s
 
-#### 33. n.: 34/1e; n.t. : 34/2; a. : 34/4 04.11.2016 01.01.2017
+32\. n.t. : 34/3 29.01.2016 30.03.2016
 
-#### 34. n.t. : Adjonction de « de la loi sur l'administration des communes, du 13 avril 1984 » : 12/1 phr. 25.01.2018 24.03.2018 1; n.t. : 12/1k
+33\. n.: 34/1e; n.t. : 34/2; a. : 34/4 04.11.2016 01.01.2017
 
-#### 35. n.t. : 62/10 27.04.2018 01.01.2019
+34\. n.t. : Adjonction de « de la loi sur l'administration des communes, du 13 avril 1984 » : 12/1 phr. 1; 25.01.2018 24.03.2018 n.t. : 12/1k
 
-### a. annulation de la loi 11803 (ad 34/1e, 34/2, 34/4) (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018)
+35\. n.t. : 62/10s 27.04.2018 01.01.2019
 
-#### 36. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/1f) 18.02.2019 18.02.2019
+| a. annulation de la loi 11803 (ad 34/1e, 34/2, 34/4) | — | — |
+|---|---|---|
+
+(Arrêt de la chambre constitutionnelle de la Cour de justice ACST/20/2017 du 30.10.2017, confirmé par Arrêt TF 2C_1023/2017, du 21.12.2018)
+
+36\. n.t. : rectification selon 7C/1, B 2 05 (4/1, 12/1f) 18.02.2019 18.02.2019
+
+37\. n.: 29/3; n.t. : 39/1 19.05.2019 01.01.2020
