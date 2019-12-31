@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [152.01](152.01%20Loi%20sur%20l%27organisation%20du%20Conseil-ex%C3%A9cutif%20et%20de%20l%27administration%20%28Loi%20d%27organisation%2C%20LOCA%29.md) | Loi sur l'organisation du Conseil-exécutif et de l'administration | Loi d'organisation, LOCA | 2006-01-01 | 2019-01-01 ([BE 18-100](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3315/pdf_file)) |
+| [152.010](152.010%20D%C3%A9cret%20sur%20les%20t%C3%A2ches%20des%20Directions%20et%20de%20la%20Chancellerie%20d%E2%80%99Etat%20et%20sur%20la%20d%C3%A9signation%E2%80%A6%20%28DTDD%29.md) | Décret sur les tâches des Directions et de la Chancellerie d’Etat et sur la désignation des Directions | DTDD | 2020-01-01 | 2020-01-01 ([BE 19-052](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3435/pdf_file)) |
 | [152.021](152.021%20Ordonnance%20sur%20la%20l%C3%A9galisation%20de%20signatures%20%28OLeg%29.md) | Ordonnance sur la légalisation de signatures | OLeg | 2000-01-01 | 2011-01-01 |
 | [152.025](152.025%20Ordonnance%20sur%20les%20proc%C3%A9dures%20de%20consultation%20et%20de%20corapport%20%28OPC%29.md) | Ordonnance sur les procédures de consultation et de corapport | OPC | 2006-08-01 | 2015-02-01 |
 | [152.031.2](152.031.2%20Loi%20sur%20la%20soci%C3%A9t%C3%A9%20anonyme%20Bedag%20Informatique%20%28Loi%20sur%20la%20Bedag%2C%20LBI%29.md) | Loi sur la société anonyme Bedag Informatique | Loi sur la Bedag, LBI | 2003-01-01 | 2003-01-01 |
