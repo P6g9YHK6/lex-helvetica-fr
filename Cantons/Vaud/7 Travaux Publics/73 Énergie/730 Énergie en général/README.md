@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -13,6 +13,7 @@
 | [730.01.4](730.01.4%20R%C3%A8glement%20sur%20le%20certificat%20%C3%A9nerg%C3%A9tique%20cantonal%20des%20b%C3%A2timents%20%28R-CECB%29.md) | Règlement sur le certificat énergétique cantonal des bâtiments | R-CECB | 2017-01-01 | 2017-01-01 |
 | [730.01.5](730.01.5%20R%C3%A8glement%20sur%20le%20Fonds%20pour%20l%27%C3%A9nergie%20%28RF-Ene%29.md) | Règlement sur le Fonds pour l'énergie | RF-Ene | 2006-11-01 | 2018-05-01 |
 | [730.02](730.02%20Loi%20sur%20les%20ressources%20naturelles%20du%20sous-sol%20%28LRNSS%29.md) | Loi sur les ressources naturelles du sous-sol | LRNSS | 2019-04-01 | 2019-04-01 |
+| [730.02.1](730.02.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20ressources%20naturelles%20du%20sous-sol%20%28RLRNSS%29.md) | Règlement d'application de la loi du 11 décembre 2018 sur les ressources naturelles du sous-sol | RLRNSS | 2020-01-01 | 2020-01-01 |
 | [730.05.1](730.05.1%20R%C3%A8glement%20sur%20l%27utilisation%20des%20pompes%20%C3%A0%20chaleur%20%28RPCL%29.md) | Règlement sur l'utilisation des pompes à chaleur | RPCL | 1999-05-26 | 2011-09-01 |
 | [730.11](730.11%20Loi%20sur%20le%20secteur%20%C3%A9lectrique%20%28LSecEl%29.md) | Loi sur le secteur électrique | LSecEl | 2009-10-01 | 2009-10-01 |
 | [730.11.1](730.11.1%20R%C3%A8glement%20sur%20les%20zones%20de%20desserte%20et%20les%20concessions%20de%20distribution%20d%27%C3%A9lectricit%C3%A9%20%28RZDEl%29.md) | Règlement sur les zones de desserte et les concessions de distribution d'électricité | RZDEl | 2019-04-01 | 2019-04-01 |
