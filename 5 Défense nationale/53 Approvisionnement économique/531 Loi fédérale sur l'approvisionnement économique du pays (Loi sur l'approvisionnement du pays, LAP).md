@@ -3,28 +3,28 @@ sr: "531"
 title: "Loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20170601/fr"
-version_date: "2017-06-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20200101/fr"
+version_date: "2020-01-01"
 type: "Loi fédérale"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Loi fédérale sur l’approvisionnement économique du pays 
+# Loi fédérale sur l’approvisionnement économique du pays
 
-## (Loi sur l’approvisionnement du pays, LAP)
+(Loi sur l’approvisionnement du pays, LAP)
 
-du 17 juin 2016 (Etat le 1<sup>er</sup> juin 2017)
+du 17 juin 2016 (Etat le 1<sup>er</sup> janvier 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 102 de la Constitution[^loi_sur_l_approvisionnement_du_pays_lap-1], vu le message du Conseil fédéral du 3 septembre 2014[^loi_sur_l_approvisionnement_du_pays_lap-2],
+vu l’art. 102 de la Constitution[^preamble-1],<br>vu le message du Conseil fédéral du 3 septembre 2014[^preamble-2],
 
 arrête:
 
-[^loi_sur_l_approvisionnement_du_pays_lap-1]: RS 101 
-[^loi_sur_l_approvisionnement_du_pays_lap-2]: FF 2014 6859 
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2014** 6859](https://fedlex.data.admin.ch/eli/fga/2014/1571)
 
 ## Chapitre 1 Dispositions générales
 
@@ -36,10 +36,10 @@ La présente loi régit les mesures visant à garantir l’approvisionnement du 
 
 Dans la présente loi, on entend par:
 
-- a. approvisionnement économique du pays: approvisionnement du pays en biens et services vitaux;
-- b. pénurie grave: menace considérable pour l’approvisionnement économique du pays risquant de causer, de manière imminente, de graves dommages économiques ou de perturber considérablement l’approvisionnement économique du pays;
-- c. domaines: unités organisationnelles, composées de spécialistes des milieux économiques, de la Confédération, des cantons et des communes, qui sont chargées de l’exécution de la présente loi;
-- d. mise sur le marché: remise, à titre onéreux ou gratuit, de biens vitaux dont le stockage a été rendu obligatoire.
+- a*.* *approvisionnement économique du pays:* approvisionnement du pays en biens et services vitaux;
+- b. *pénurie grave:* menace considérable pour l’approvisionnement économique du pays risquant de causer, de manière imminente, de graves dommages économiques ou de perturber considérablement l’approvisionnement économique du pays;
+- c. *domaines:* unités organisationnelles, composées de spécialistes des milieux économiques, de la Confédération, des cantons et des communes, qui sont chargées de l’exécution de la présente loi;
+- d. *mise sur le marché:* remise, à titre onéreux ou gratuit, de biens vitaux dont le stockage a été rendu obligatoire.
 
 ### Art. 3 Principes <a id="art-3"></a>
 
@@ -70,9 +70,11 @@ Dans la présente loi, on entend par:
 
 <sup>4</sup> Le matériel et les ressources requis par les services vitaux sont également considérés comme des services vitaux.
 
-## Chapitre 2 Préparatifs Section 1 Dispositions générales 
+## Chapitre 2 Préparatifs
 
-### Art. 5 Mandat <a id="art-5"></a>
+### Section 1 Dispositions générales
+
+#### Art. 5 Mandat <a id="art-5"></a>
 
 <sup>1</sup> Le Conseil fédéral charge les domaines d’effectuer les préparatifs nécessaires pour garantir l’approvisionnement économique du pays en cas de pénurie grave, déclarée ou imminente.
 
@@ -84,7 +86,7 @@ Dans la présente loi, on entend par:
 
 <sup>5</sup> Les activités d’autres autorités destinées à garantir l’approvisionnement en biens et services vitaux sont réservées.
 
-### Art. 6 Accords au sein d’une branche <a id="art-6"></a>
+#### Art. 6 Accords au sein d’une branche <a id="art-6"></a>
 
 Le Conseil fédéral peut, pour faire face aux pénuries graves, déclarer de force obligatoire générale un accord conclu au sein d’une branche économique dans le but de garantir l’approvisionnement économique du pays, si les conditions suivantes sont réunies:
 
@@ -93,9 +95,9 @@ Le Conseil fédéral peut, pour faire face aux pénuries graves, déclarer de fo
 - c. l’accord garantit l’égalité devant la loi, ne contrevient pas aux dispositions impératives des droits fédéral et cantonal et ne porte pas durablement préjudice aux intérêts d’autres branches économiques;
 - d. l’accord apportera vraisemblablement un avantage considérable à l’économie dans son ensemble.
 
-## Section 2 Constitution de réserves
+### Section 2 Constitution de réserves
 
-### Art. 7 Principes <a id="art-7"></a>
+#### Art. 7 Principes <a id="art-7"></a>
 
 <sup>1</sup> Le Conseil fédéral peut rendre obligatoire le stockage de certains biens vitaux.
 
@@ -103,7 +105,7 @@ Le Conseil fédéral peut, pour faire face aux pénuries graves, déclarer de fo
 
 <sup>3</sup> Si aucun contrat n’est conclu dans un délai raisonnable, l’OFAE en impose la conclusion par voie de décision. Le Conseil fédéral peut au surplus instaurer un régime de permis d’importation pour les biens dont le stockage est obligatoire.
 
-### Art. 8 Obligation de conclure un contrat <a id="art-8"></a>
+#### Art. 8 Obligation de conclure un contrat <a id="art-8"></a>
 
 <sup>1</sup> Toute personne qui importe, fabrique ou transforme des biens vitaux ou qui les met sur le marché pour la première fois est tenue de conclure un contrat.
 
@@ -111,11 +113,11 @@ Le Conseil fédéral peut, pour faire face aux pénuries graves, déclarer de fo
 
 <sup>3</sup> L’OFAE peut exempter de la conclusion d’un contrat les entreprises qui ne contribueraient que faiblement à garantir la sécurité de l’approvisionnement.
 
-### Art. 9 Couverture des besoins, volumes et qualité <a id="art-9"></a>
+#### Art. 9 Couverture des besoins, volumes et qualité <a id="art-9"></a>
 
 Le DEFR fixe, pour chaque bien vital dont le Conseil fédéral a rendu le stockage obligatoire, les besoins à couvrir ou les volumes et la qualité nécessaires pour une période donnée.
 
-### Art. 10 Contrat de stockage obligatoire <a id="art-10"></a>
+#### Art. 10 Contrat de stockage obligatoire <a id="art-10"></a>
 
 Le contrat de stockage obligatoire règle notamment:
 
@@ -128,7 +130,7 @@ Le contrat de stockage obligatoire règle notamment:
 - g. le cas échéant, l’obligation de participer à l’alimentation du fonds de garantie (art. 16);
 - h. le cas échéant, la peine conventionnelle (art. 43).
 
-### Art. 11 Réserves obligatoires <a id="art-11"></a>
+#### Art. 11 Réserves obligatoires <a id="art-11"></a>
 
 <sup>1</sup> Les entreprises qui se sont engagées contractuellement à stocker certains biens doivent constituer des réserves.
 
@@ -136,15 +138,15 @@ Le contrat de stockage obligatoire règle notamment:
 
 <sup>3</sup> Lorsque l’utilisation des capacités existantes ou la construction d’entrepôts ou d’installations destinés aux réserves obligatoires requièrent une expropriation, le DEFR délivre les droits nécessaires. La procédure est régie par la loi fédérale du 20 juin 1930 sur l’expropriation[^art_11-1].
 
-[^art_11-1]: RS 711 
+[^art_11-1]: [RS **711**](https://fedlex.data.admin.ch/eli/cc/47/689_701_723)
 
-### Art. 12 Droit de propriété sur les réserves obligatoires <a id="art-12"></a>
+#### Art. 12 Droit de propriété sur les réserves obligatoires <a id="art-12"></a>
 
 <sup>1</sup> Les marchandises stockées doivent appartenir au propriétaire de la réserve obligatoire.
 
 <sup>2</sup> Les marchandises sur lesquelles des tiers ont des droits de propriété ne peuvent être intégrées à la réserve obligatoire que si tous les ayants droit s’obligent solidairement envers la Confédération et, le cas échéant, envers le prêteur.
 
-### Art. 13 Modification et liquidation des réserves obligatoires <a id="art-13"></a>
+#### Art. 13 Modification et liquidation des réserves obligatoires <a id="art-13"></a>
 
 <sup>1</sup> Les réserves obligatoires ne peuvent être modifiées ou liquidées qu’avec l’accord écrit de l’OFAE, sous réserve d’une libération au sens de l’art. 31, al. 2, let. f.
 
@@ -152,7 +154,7 @@ Le contrat de stockage obligatoire règle notamment:
 
 <sup>3</sup> Si le propriétaire d’une réserve obligatoire ne peut rembourser son prêt ou ne peut s’acquitter de ses obligations envers le fonds de garantie, l’OFAE peut exiger des sûretés appropriées à titre de compensation.
 
-### Art. 14 Constitution de réserves complémentaires <a id="art-14"></a>
+#### Art. 14 Constitution de réserves complémentaires <a id="art-14"></a>
 
 <sup>1</sup> Les entreprises peuvent convenir avec l’OFAE de constituer, pour des volumes et une qualité donnés, des réserves de biens vitaux dont le stockage n’a pas été rendu obligatoire par le Conseil fédéral.
 
@@ -160,13 +162,13 @@ Le contrat de stockage obligatoire règle notamment:
 
 <sup>3</sup> Si des mesures d’intervention économique sont prises, les entreprises peuvent utiliser au moins la moitié de ces réserves pour leur propre usage ou pour ravitailler leur clientèle.
 
-### Art. 15 Constitution de réserves par la Confédération <a id="art-15"></a>
+#### Art. 15 Constitution de réserves par la Confédération <a id="art-15"></a>
 
 Si les entreprises ne sont pas en mesure de constituer des réserves de biens vitaux ou ne le sont que partiellement, la Confédération peut constituer ses propres réserves.
 
-## Section 3 Fonds de garantie
+### Section 3 Fonds de garantie
 
-### Art. 16 Constitution de fonds de garantie <a id="art-16"></a>
+#### Art. 16 Constitution de fonds de garantie <a id="art-16"></a>
 
 <sup>1</sup> Lorsque les branches économiques constituent des fonds de garantie sous forme d’actifs privés à affectation spéciale pour couvrir les frais de stockage et compenser les variations des valeurs financières des stocks obligatoires, ces fonds doivent être gérés par un organisme privé, séparément de son propre patrimoine.
 
@@ -178,27 +180,27 @@ Si les entreprises ne sont pas en mesure de constituer des réserves de biens vi
 
 <sup>5</sup> Le prélèvement de contributions au fonds de garantie sur les denrées alimentaires et les fourrages indigènes ainsi que sur les semences et les plants n’est pas autorisé.
 
-### Art. 17 Surveillance <a id="art-17"></a>
+#### Art. 17 Surveillance <a id="art-17"></a>
 
 <sup>1</sup> L’OFAE surveille les fonds de garantie et les organismes chargés de leur gestion.
 
 <sup>2</sup> Il ordonne les adaptations qui s’imposent si les avoirs d’un fonds de garantie ne sont pas utilisés conformément à l’affectation prévue ou si les contributions perçues ne correspondent pas aux montants nécessaires.
 
-### Art. 18 Respect des obligations internationales <a id="art-18"></a>
+#### Art. 18 Respect des obligations internationales <a id="art-18"></a>
 
 Pour respecter les obligations internationales de la Suisse, le Conseil fédéral peut prescrire une limite maximale pour les contributions au fonds de garantie perçues à l’importation.
 
-### Art. 19 Taxes perçues à la frontière <a id="art-19"></a>
+#### Art. 19 Taxes perçues à la frontière <a id="art-19"></a>
 
 Si les taxes perçues à la frontière doivent être abaissées en raison d’accords internationaux ou des réglementations du marché en vigueur, la baisse est opérée d’abord au niveau des droits de douane, et ensuite seulement, au niveau des contributions au fonds de garantie.
 
-## Section 4 Financement des réserves, taxes et sûretés
+### Section 4 Financement des réserves, taxes et sûretés
 
-### Art. 20 Financement des marchandises <a id="art-20"></a>
+#### Art. 20 Financement des marchandises <a id="art-20"></a>
 
 La Confédération fournit des garanties aux banques qui accordent des prêts pour financer des réserves, qu’elles soient obligatoires ou complémentaires.
 
-### Art. 21 Prise en charge des frais par la Confédération <a id="art-21"></a>
+#### Art. 21 Prise en charge des frais par la Confédération <a id="art-21"></a>
 
 <sup>1</sup> Si les avoirs des fonds de garantie ne suffisent pas à couvrir les frais de stockage et les baisses de prix des stocks obligatoires, les organismes privés (art. 16) sont tenus de prendre les mesures nécessaires. Le prélèvement d’une taxe sur les denrées alimentaires et les fourrages indigènes ainsi que sur les semences et les plants n’est pas autorisé.
 
@@ -206,10 +208,11 @@ La Confédération fournit des garanties aux banques qui accordent des prêts po
 
 <sup>3</sup> Le Conseil fédéral fixe les critères d’une prise en charge des frais.
 
-### Art. 22 Impôts et autres taxes publiques <a id="art-22"></a>
+#### Art. 22 Impôts et autres taxes publiques <a id="art-22"></a>
 
-<sup>1</sup> L’assiette des impôts directs prélevés par la Confédération et les cantons sur les biens qui font l’objet d’un contrat de stockage obligatoire autorise les corrections de valeur fiscale suivantes: a. pour les réserves obligatoires (art. 11), 50 % au plus du prix de base;
+<sup>1</sup> L’assiette des impôts directs prélevés par la Confédération et les cantons sur les biens qui font l’objet d’un contrat de stockage obligatoire autorise les corrections de valeur fiscale suivantes:
 
+- a. pour les réserves obligatoires (art. 11), 50 % au plus du prix de base;
 - b. pour les réserves complémentaires (art. 14), 80 % au plus du prix d’achat ou du prix de revient; si le prix effectif de la marchandise est inférieur, il sert de base pour calculer la correction de valeur.
 
 <sup>2</sup> La taxation des réserves latentes découlant des corrections de valeur visées à l’al. 1 a lieu lors de la dissolution de celles-ci.
@@ -218,30 +221,30 @@ La Confédération fournit des garanties aux banques qui accordent des prêts po
 
 <sup>4</sup> La constitution de réserves obligatoires n’est soumise à aucun droit de timbre.
 
-### Art. 23 Sûretés <a id="art-23"></a>
+#### Art. 23 Sûretés <a id="art-23"></a>
 
 <sup>1</sup> Dès lors que la Confédération a fait une promesse de garantie pour financer une réserve obligatoire, les réserves et les indemnités versées au propriétaire lui tiennent lieu de sûretés. Si le volume de la réserve obligatoire est inférieur à celui stipulé, toutes les marchandises du même genre appartenant au propriétaire sont assimilées à cette réserve.
 
 <sup>2</sup> Les droits de tiers, de nature civile ou publique, résultant de contrats ou de dispositions légales, ne sont pas opposables si la Confédération dispose d’un droit de disjonction ou de gage. Le droit de rétention dont les entrepositaires peuvent se prévaloir pour garantir leurs créances au sens de l’art. 485 du code des obligations[^art_23-1] est réservé.
 
-[^art_23-1]: RS 220 
+[^art_23-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
 
-### Art. 24 Droit de disjonction <a id="art-24"></a>
+#### Art. 24 Droit de disjonction <a id="art-24"></a>
 
 <sup>1</sup> Lorsque la Confédération ou une entreprise tierce reprend les obligations que le propriétaire a contractées pour bénéficier d’un prêt garanti (art. 20), la propriété de la réserve obligatoire et les éventuels droits du propriétaire à des indemnités lui reviennent directement si l’une des conditions suivantes est remplie:
 
 - a. le propriétaire de la réserve obligatoire est déclaré en faillite;
-- b. la faillite visée aux art. 725a, 764, 820 ou 903 du code des obligations[^art_24-1] ou à l’art. 84a du code civil[^art_24-2] est ajournée;
+- b. la faillite visée aux art. 725*a*, 764, 820 ou 903 du code des obligations[^art_24-1] ou à l’art. 84*a* du code civil[^art_24-2] est ajournée;
 - c. le propriétaire de la réserve obligatoire est mis au bénéfice d’un sursis concordataire ou extraordinaire.
 
 <sup>2</sup> Si, à la reprise de la réserve obligatoire ou après sa réalisation, la contre-valeur de cette réserve ou des droits à une indemnisation est supérieure, après déduction de tous les frais, au montant que peut exiger la Confédération ou l’entreprise tierce pour avoir satisfait les prêteurs, la Confédération ou l’entreprise tierce assume d’abord les obligations du propriétaire de la réserve obligatoire envers le fonds de garantie. L’excédent est versé à la masse de la faillite ou, en cas d’ajournement de la faillite ou de sursis concordataire ou extraordinaire, au débiteur.
 
 <sup>3</sup> Si, après déduction de tous les frais, la Confédération ou l’entreprise tierce n’est pas entièrement dédommagée par les marchandises qu’elle a reprises ou réalisées, elle participe à la faillite ou au concordat. En cas d’ajournement de la faillite ou de sursis extraordinaire, elle obtient une créance imprescriptible et productive d’intérêts contre le débiteur.
 
-[^art_24-1]: RS 220 
-[^art_24-2]: RS 210 
+[^art_24-1]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^art_24-2]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
-### Art. 25 Droit de gage <a id="art-25"></a>
+#### Art. 25 Droit de gage <a id="art-25"></a>
 
 <sup>1</sup> Si le propriétaire d’une réserve obligatoire fait l’objet d’une poursuite par voie de saisie ou en réalisation d’un gage constitué sur sa réserve obligatoire et, le cas échéant, sur les droits à une indemnisation, la Confédération a la qualité de créancier gagiste de premier rang ne participant pas à la poursuite pour ses créances garanties.
 
@@ -249,21 +252,21 @@ La Confédération fournit des garanties aux banques qui accordent des prêts po
 
 <sup>3</sup> Les droits de tiers sur les réserves obligatoires ou sur les créances compensatrices du débiteur ne peuvent être exercés que par voie de poursuite.
 
-### Art. 26 Action révocatoire <a id="art-26"></a>
+#### Art. 26 Action révocatoire <a id="art-26"></a>
 
 Les prétentions en matière de révocation visées aux art. 285 à 292 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^art_26-1] qui découlent de décisions concernant des marchandises sur lesquelles la Confédération ou une entreprise tierce a un droit de disjonction au sens de l’art. 24 de la présente loi ou un droit de gage au sens de l’art. 25 ne peuvent être cédées à un créancier que si la Confédération ou l’entreprise tierce a renoncé à faire valoir ses prétentions.
 
-[^art_26-1]: RS 281.1 
+[^art_26-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
-## Section 5 Transports et autres prestations
+### Section 5 Transports et autres prestations
 
-### Art. 27 <a id="art-27"></a>
+#### Art. 27 <a id="art-27"></a>
 
 Afin d’affronter une pénurie grave, le Conseil fédéral prend les mesures nécessaires pour garantir un nombre suffisant de moyens de transport, d’information et de communication, maintenir ouvertes les voies de transport, d’information et de communication ainsi que garantir la disponibilité d’entrepôts.
 
-## Section 6 Exploitation des ressources suisses
+### Section 6 Exploitation des ressources suisses
 
-### Art. 28 Sylviculture <a id="art-28"></a>
+#### Art. 28 Sylviculture <a id="art-28"></a>
 
 <sup>1</sup> Le Conseil fédéral peut ordonner une exploitation plus intensive des forêts pour garantir l’approvisionnement économique du pays.
 
@@ -274,15 +277,15 @@ Afin d’affronter une pénurie grave, le Conseil fédéral prend les mesures n�
 
 <sup>3</sup> Les contributions visées à l’al. 2 ne doivent pas servir à financer l’administration du fonds.
 
-### Art. 29 Approvisionnement en eau <a id="art-29"></a>
+#### Art. 29 Approvisionnement en eau <a id="art-29"></a>
 
 Le Conseil fédéral peut édicter des prescriptions afin de garantir l’approvisionnement en eau potable lors d’une pénurie grave.
 
-### Art. 30 Zones propices à l’agriculture <a id="art-30"></a>
+#### Art. 30 Zones propices à l’agriculture <a id="art-30"></a>
 
 La Confédération veille, notamment par des mesures d’aménagement du territoire, à maintenir suffisamment de bonnes terres cultivables, en particulier les surfaces d’assolement, afin d’assurer une base d’approvisionnement suffisante dans le pays en cas de pénurie grave.
 
-## Chapitre 3 Mesures d’intervention économique pour faire face à une pénurie grave 
+## Chapitre 3 Mesures d’intervention économique pour faire face à une pénurie grave
 
 ### Art. 31 Mesures applicables aux biens vitaux <a id="art-31"></a>
 
@@ -334,9 +337,7 @@ La Confédération veille, notamment par des mesures d’aménagement du territo
 
 ## Chapitre 4 Encouragement, indemnités et couvertures d’assurance
 
-### Art. 35 Encouragement de mesures prises par des entreprises <a id="art-35"></a>
-
-de droit privé ou public
+### Art. 35 Encouragement de mesures prises par des entreprises de droit privé ou public <a id="art-35"></a>
 
 <sup>1</sup> La Confédération peut encourager, dans les limites des crédits autorisés, des mesures prises par des entreprises de droit privé ou public pour garantir l’approvisionnement économique du pays si ces mesures:
 
@@ -370,11 +371,11 @@ Le Conseil fédéral peut accorder des garanties limitées dans le temps pour ai
 <sup>1</sup> La Confédération peut accorder des indemnités aux entreprises de droit privé ou public qui doivent prendre des mesures au sens des art. 5, al. 4, ou 31 à 33 si les conditions suivantes sont réunies:
 
 - a. les mesures doivent être mises en œuvre rapidement;
-- b. les entreprises subissent de ce fait un préjudice important qu’on ne peut exiger d’elles.
+- b. les entreprises subissent de ce faitun préjudice important qu’on ne peut exiger d’elles.
 
 <sup>2</sup> Le Conseil fédéral fixe la fourchette des indemnités.
 
-<sup>3</sup> L’OFAE fixe, dans le cas d’espèce, le montant des indemnités et les conditions de leur versement. A cet effet, il tient compte en particulier de l’intérêt qu’ont les entreprises à prendre les mesures et des avantages qu’elles en tirent.
+<sup>3</sup> L’OFAE fixe, dans le cas d’espèce, le montant des indemnités et les conditions de leur versement. À cet effet, il tient compte en particulier de l’intérêt qu’ont les entreprises à prendre les mesures et des avantages qu’elles en tirent.
 
 ### Art. 39 Assurance et réassurance <a id="art-39"></a>
 
@@ -421,7 +422,7 @@ En cas de violation des dispositions de la présente loi, de ses ordonnances d�
 
 <sup>5</sup> La restitution et la dévolution au sens du présent article priment la confiscation au sens des art. 70 à 72 du code pénal[^art_41-1].
 
-[^art_41-1]: RS 311.0 
+[^art_41-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ### Art. 42 Décisions en matière de mesures administratives <a id="art-42"></a>
 
@@ -437,13 +438,15 @@ En cas de violation des dispositions de la présente loi, de ses ordonnances d�
 
 <sup>3</sup> La personne qui se voit infliger une peine conventionnelle n’est pas déliée de ses obligations contractuelles.
 
-### Art. 44 Prescription <a id="art-44"></a>
+### Art. 44[^art_44-1] Prescription <a id="art-44"></a>
 
-<sup>1</sup> Les prétentions de la Confédération fondées sur les art. 41 et 43 se prescrivent par un an à compter du jour où les autorités fédérales compétentes ont eu connaissance des faits qui ont donné naissance à ces prétentions, mais au plus tard par cinq ans à compter de la naissance des prétentions. Si la prétention découle d’une infraction pour laquelle le droit pénal prévoit une prescription plus longue, cette dernière est déterminante.
+<sup>1</sup> Les prétentions de la Confédération fondées sur les art. 41 et 43 se prescrivent par trois ans à compter du jour où les autorités fédérales compétentes en ont eu connaissance mais au plus tard par dix ans à compter de la naissance de la prétention.
 
-<sup>2</sup> Tout acte de recouvrement interrompt la prescription; cette dernière est suspendue tant que l’entreprise concernée ne peut être poursuivie en Suisse.
+<sup>2</sup> Si le fait qui donne lieu à la prétention résulte d’un acte punissable de la personne obligée, l’action se prescrit au plus tôt à l’échéance du délai de prescription de l’action pénale. Si la prescription de l’action pénale ne court plus parce qu’un jugement de première instance a été rendu, l’action civile se prescrit au plus tôt par trois ans à compter de la notification du jugement.
 
-<sup>3</sup> Les prétentions des tiers lésés au sens de l’art. 41, al. 4, se prescrivent par un an à compter du jour où ces tiers ont eu connaissance de la confiscation par la Confédération des marchandises ou avantages patrimoniaux obtenus illicitement, mais au plus tard par cinq ans à compter de la confiscation.
+<sup>3</sup> Les prétentions des tiers lésés au sens de l’art. 41, al. 4, se prescrivent par trois ans à compter du jour où ces tiers ont eu connaissance de la confiscation par la Confédération des marchandises ou avantages patrimoniaux obtenus illicitement, mais au plus tard par dix ans à compter de la confiscation.
+
+[^art_44-1]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1<sup>er</sup> janv. 2020 ([RO **2018** 5343](https://fedlex.data.admin.ch/eli/oc/2018/807); [FF **2014** 221](https://fedlex.data.admin.ch/eli/fga/2014/65)).
 
 ## Chapitre 6 Voies de droit
 
@@ -479,13 +482,11 @@ Les tribunaux civils tranchent les litiges concernant:
 
 ## Chapitre 7 Dispositions pénales
 
-### Art. 49 Infractions aux dispositions régissant les mesures <a id="art-49"></a>
-
-d’approvisionnement économique du pays
+### Art. 49 Infractions aux dispositions régissant les mesures d’approvisionnement économique du pays <a id="art-49"></a>
 
 <sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:
 
-- a. enfreint les prescriptions sur les mesures d’approvisionnement du pays édictées en vertu des art. 5, al. 4, 28, al. 1, 29, 31, al. 1, 32, al. 1, ou 33, al. 2;
+- a. enfreint les prescriptions sur les mesures d’approvisionnement du paysédictées en vertu des art. 5, al. 4, 28, al. 1, 29, 31, al. 1, 32, al. 1, ou 33, al. 2;
 - b. viole une décision qui se fonde sur la présente loi ou sur ses dispositions d’exécution bien qu’il ait été averti de la peine prévue par le présent article, ou
 - c. viole un contrat qui se fonde sur la présente loi ou sur ses dispositions d’exécution et auquel il est partie, bien qu’il ait été averti de la peine prévue par le présent article.
 
@@ -499,7 +500,7 @@ Est puni d’une peine privative de liberté d’un an au plus ou d’une peine 
 
 Les art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^art_51-1] s’appliquent à l’escroquerie en matière de prestations et de contributions, au faux dans les titres, à l’obtention frauduleuse d’une constatation fausse et à la suppression de titres. La peine est cependant une peine privative de liberté de cinq ans au plus ou une peine pécuniaire.
 
-[^art_51-1]: RS 313.0 
+[^art_51-1]: [RS **313.0**](https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857)
 
 ### Art. 52 Recel <a id="art-52"></a>
 
@@ -581,9 +582,7 @@ Dans la procédure, l’OFAE peut exercer les mêmes droits qu’une partie plai
 
 <sup>2</sup> Pour remplir ses obligations internationales, il peut prendre des mesures d’intervention économique même si aucune pénurie grave ne menace ou n’est survenue en Suisse.
 
-### Art. 62 Suivi de la situation en matière d’approvisionnement <a id="art-62"></a>
-
-et enquêtes statistiques
+### Art. 62 Suivi de la situation en matière d’approvisionnement et enquêtes statistiques <a id="art-62"></a>
 
 <sup>1</sup> Le Conseil fédéral suit en permanence la situation en matière d’approvisionnement et ordonne les enquêtes statistiques requises pour garantir l’approvisionnement économique du pays.
 
@@ -601,7 +600,7 @@ Quiconque concourt à l’exécution de la présente loi est tenu de garder le s
 
 <sup>3</sup> Indépendamment de l’obligation de garder le secret, l’AFD met les justificatifs et les données à la disposition de l’OFAE, des domaines, des organismes chargés de gérer les fonds de garantie et des organisations des milieux économiques, pour autant qu’ils soient indispensables à l’exécution la présente loi.
 
-[^art_64-1]: RS 312.0 
+[^art_64-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 ## Chapitre 9 Dispositions finales
 
@@ -613,24 +612,40 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>1</sup> La présente loi est sujette au référendum.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Annexe 1 (art. 34, al. 1 et 4)
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-## Suspension de certaines dispositions d’autres actes
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 2017[^art_66-1]
+
+[^art_66-1]: ACF du 10 mai 2017
+
+## Annexe 1
+
+(art. 34, al. 1 et 4)
+
+### Suspension de certaines dispositions d’autres actes
 
 Le Conseil fédéral peut suspendre les dispositions suivantes:
 
-- 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^suspension_de_certaines_dispositions_d_a-1]. Annexe 2 (art. 65)
+- 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^suspension_de_certaines_dispositions_d_a-1].
 
-[^suspension_de_certaines_dispositions_d_a-1]: RS 741.01 
+[^suspension_de_certaines_dispositions_d_a-1]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
 
-## Abrogation et modification d’autres actes
+## Annexe 2
+
+(art. 65)
+
+### Abrogation et modification d’autres actes
 
 I
 
 La loi du 8 octobre 1982 sur l’approvisionnement du pays[^abrogation_et_modification_d_autres_acte-1] est abrogée.
 
+[^abrogation_et_modification_d_autres_acte-1]: [[RO **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 24, [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018)[1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794), [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)annexe 2 ch. 1, [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205), [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)annexe ch. 48, [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)annexe 1 ch. II 18, [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)ch. I 15]
+
 II
 
 Les actes ci-après sont modifiés comme suit:
 
-[^abrogation_et_modification_d_autres_acte-1]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15] 
+…[^abrogation_et_modification_d_autres_acte-2]
+
+[^abrogation_et_modification_d_autres_acte-2]: Les mod. peuvent être consultées au [RO **2017** 3097](https://fedlex.data.admin.ch/eli/oc/2017/308).
