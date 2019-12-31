@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [748.0](748.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aviation%20%28LA%29.md) | Loi fédérale du 21 décembre 1948 sur l'aviation (LA) | LA | 1950-06-15 | 2019-01-01 ([RO 2018 3841](https://fedlex.data.admin.ch/eli/oc/2018/608)) |
+| [748.0](748.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aviation%20%28LA%29.md) | Loi fédérale du 21 décembre 1948 sur l'aviation (LA) | LA | 1950-06-15 | 2020-01-01 ([RO 2018 5343](https://fedlex.data.admin.ch/eli/oc/2018/807)) |
 | [748.01](748.01%20Ordonnance%20sur%20l%27aviation%20%28OSAv%29.md) | Ordonnance du 14 novembre 1973 sur l'aviation (OSAv) | OSAv | 1974-01-01 | 2019-01-01 ([RO 2001 1067](https://fedlex.data.admin.ch/eli/oc/2001/161)) |
 | [748.03](748.03%20Ordonnance%20sur%20les%20aides%20financi%C3%A8res%20%C3%A0%20la%20formation%20a%C3%A9ronautique%20%28OAFA%29.md) | Ordonnance du 31 octobre 2018 sur les aides financières à la formation aéronautique (OAFA) | OAFA | 2019-01-01 | 2019-01-01 ([RO 2018 4057](https://fedlex.data.admin.ch/eli/oc/2018/656)) |
 | [748.111.1](748.111.1%20Ordonnance%20sur%20la%20sauvegarde%20de%20la%20souverainet%C3%A9%20sur%20l%27espace%20a%C3%A9rien%20%28OSS%29.md) | Ordonnance du 23 mars 2005 sur la sauvegarde de la souveraineté sur l'espace aérien (OSS) | OSS | 2005-05-01 | 2018-01-01 ([RO 2017 7561](https://fedlex.data.admin.ch/eli/oc/2017/819)) |
