@@ -4,7 +4,7 @@ nr: "D 1 05"
 title: "Loi sur la gestion administrative et financière de l’Etat"
 short: "LGAF"
 link: "https://www.lexfind.ch/fe/de/tol/31707"
-version_date: "2019-11-02"
+version_date: "2020-01-01"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
@@ -34,7 +34,7 @@ La présente loi doit permettre aux entités relevant de son champ d'application
 
 #### Art. 2 Objet <a id="art-2"></a>
 
-La présente loi régit la gestion et la planification financières, les autorisations de dépenses, la présentation des états financiers, le système de contrôle interne (4), les compétences en matière financière et la statistique financière.
+La présente loi régit la gestion et la planification financières, les autorisations de dépenses, la présentation des états financiers, le système de contrôle interne (5), les compétences en matière financière et la statistique financière.
 
 #### Art. 3 Champ d'application <a id="art-3"></a>
 
@@ -46,7 +46,7 @@ La présente loi régit la gestion et la planification financières, les autoris
 - d) à l'administration cantonale ainsi qu'aux entités qui lui sont rattachées;
 - e) à la Cour des comptes.
 
-2 Les articles suivants sont applicables aux institutions cantonales de droit public, ainsi qu'aux entités de droit public ou privé faisant partie du périmètre de consolidation, sous réserve de dispositions légales de droit fédéral : articles 4, alinéas 3, 6 et 7, 13, alinéas 2 et 6, 17, 18, 19, 22, 50, 51, 53 et 62, lettres a, b et c. 3 Le Conseil d'Etat peut, par voie réglementaire ou par décision, déclarer les articles énumérés ci-dessus applicables à des entités bénéficiant d'apports financiers de la part de l'Etat, sous la forme de subventions et autres engagements financiers définis aux chapitres VI et VII de la présente loi. 4 Les entités au bénéfice d'indemnités ou d'aides financières sont assujetties à l'obligation d'instaurer un système de contrôle interne (art. 50, 51 et 53, al. 4).
+2 Les articles suivants sont applicables aux institutions cantonales de droit public, ainsi qu'aux entités de droit public ou privé faisant partie du périmètre de consolidation, sous réserve de dispositions légales de droit fédéral : articles 4, alinéas 3, 6 et 7, 6A, 13, alinéas 2 et 6, 17, 18, 19, 22, 50, 51, 53 et 62, lettres a, b et c.(3) 3 Le Conseil d'Etat peut, par voie réglementaire ou par décision, déclarer les articles énumérés ci-dessus applicables à des entités bénéficiant d'apports financiers de la part de l'Etat, sous la forme de subventions et autres engagements financiers définis aux chapitres VI et VII de la présente loi. 4 Les entités au bénéfice d'indemnités ou d'aides financières sont assujetties à l'obligation d'instaurer un système de contrôle interne (art. 50, 51 et 53, al. 4).
 
 ### Section 2 Principes de gestion financière
 
@@ -63,6 +63,10 @@ Le coût complet des programmes doit être évalué au moyen de la ventilation d
 #### Art. 6 Principes et méthodes comptables <a id="art-6"></a>
 
 Les principes et méthodes comptables applicables en matière de présentation du budget et des états financiers sont définis par les normes comptables internationales pour le secteur public (ci-après : normes IPSAS) publiées par l'IPSAS Board, sous réserve d'une interprétation spécifique ou d'une exception résultant de la présente loi ou de ses dispositions d'exécution.
+
+#### Art. 6A(3) Recapitalisation d'une institution de prévoyance de droit public <a id="art-6a"></a>
+
+1 Lors de la recapitalisation d'une institution de prévoyance de droit public, le passif du bilan de l'Etat ou de l'entité soumise à la présente loi conformément à l'article 3, alinéa 2 (ciaprès : l'entité), peut contenir un engagement de prévoyance en contrepartie d'une réserve budgétaire à amortir. 2 Le montant initial de l'engagement de prévoyance est égal au montant de la recapitalisation. 3 Les apports en espèces ou en nature effectués à l'institution de prévoyance par l'Etat ou l'entité viennent réduire, au fil du temps, cet engagement. Il en va de même du remboursement d'un éventuel prêt octroyé par l'institution. 4 La réserve budgétaire est amortie en charge de fonctionnement sur une durée fixée par la loi spéciale relative à la recapitalisation. 5 Dans le cas de l'application de la présente disposition, le compte de résultat comprend un résultat intermédiaire avant amortissement de la réserve budgétaire.
 
 #### Art. 7 Bilan <a id="art-7"></a>
 
@@ -340,16 +344,16 @@ Les subventions d'investissement sont des montants alloués par l'Etat, liés à
 
 1 Dans le but d’appliquer les principes de gestion mentionnés dans la présente loi, les entités assujetties doivent instaurer un système de contrôle interne adapté à leurs missions et à leur structure, sous réserve des dispositions particulières qui leur sont applicables. 2 L'instauration et la maintenance du système de contrôle interne, selon un référentiel généralement admis, incombent aux entités administratives elles-mêmes, soit à leurs directions.
 
-### Art. 52 Système de contrôle interne transversal(4) <a id="art-52"></a>
+### Art. 52 Système de contrôle interne transversal(5) <a id="art-52"></a>
 
-1 Le système de contrôle interne de l'administration cantonale est complété par un système de contrôle interne transversal (4) en matière de :
+1 Le système de contrôle interne de l'administration cantonale est complété par un système de contrôle interne transversal (5) en matière de :
 
 - a) flux comptables et financiers;
 - b) gestion des ressources humaines;
 - c) bâtiments et logistique;
 - d) systèmes d'information.
 
-2 Un système de contrôle interne transversal (4) est institué aux fins de fixer des exigences minimales applicables à l'instauration d'un système de contrôle interne par l'administration cantonale. 3 La mise en place et la maintenance du système de contrôle interne transversal (4) incombent au Conseil d'Etat, qui peut déléguer cette tâche aux 4 offices transversaux chargés de la gestion transversale des finances, des ressources humaines, des bâtiments et des systèmes d’informations.
+2 Un système de contrôle interne transversal (5) est institué aux fins de fixer des exigences minimales applicables à l'instauration d'un système de contrôle interne par l'administration cantonale. 3 La mise en place et la maintenance du système de contrôle interne transversal (5) incombent au Conseil d'Etat, qui peut déléguer cette tâche aux 4 offices transversaux chargés de la gestion transversale des finances, des ressources humaines, des bâtiments et des systèmes d’informations.
 
 ### Art. 53 Système de gestion des risques <a id="art-53"></a>
 
@@ -431,7 +435,7 @@ Les départements et entités assujetties à la présente loi ont notamment les 
 - b) garantir la bonne organisation de la comptabilité et du contrôle de gestion départementaux au sens de la présente loi et de ses dispositions d'exécution;
 - c) tenir et mettre à jour les inventaires prévus par la présente loi;
 - d) appliquer les directives transversales édictées en application de la présente loi;
-- e) instaurer, appliquer et tenir à jour le système de contrôle interne départemental (4);
+- e) instaurer, appliquer et tenir à jour le système de contrôle interne départemental (5);
 - f) instaurer, appliquer et tenir à jour le contrôle de gestion départemental.
 
 ## Chapitre XI Dispositions finales et transitoires
@@ -460,14 +464,14 @@ Sont abrogées :
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-### Art. 68(3) Dispositions transitoires relatives à la mise en œuvre de la loi fédérale relative à la réforme fiscale et au financement de l’AVS (RFFA) <a id="art-68"></a>
+### Art. 68(4) Dispositions transitoires relatives à la mise en œuvre de la loi fédérale relative à la réforme fiscale et au financement de l’AVS (RFFA) <a id="art-68"></a>
 
 Modification du 31 janvier 2019 Afin d’accompagner la mise en œuvre de la loi fédérale relative à la réforme fiscale et au financement de l’AVS (ci-après : RFFA), les dispositions suivantes sont applicables selon les modalités définies ci-après :
 
-- a) les articles 12, alinéa 2, lettre b, et alinéas 3 et 5, et 13, alinéa 3, ne sont pas applicables aux budgets 2020 à 2027; (5) abis) l’article 12, alinéa 2, lettre b, n’est pas applicable aux comptes 2020 à 2027. En cas d’exercice déficitaire, la réserve conjoncturelle est utilisée à concurrence des pertes réalisées qui excèdent la limite de déficit admissible au sens de la lettre c;(5)
+- a) les articles 12, alinéa 2, lettre b, et alinéas 3 et 5, et 13, alinéa 3, ne sont pas applicables aux budgets 2020 à 2027; (6) abis) l’article 12, alinéa 2, lettre b, n’est pas applicable aux comptes 2020 à 2027. En cas d’exercice déficitaire, la réserve conjoncturelle est utilisée à concurrence des pertes réalisées qui excèdent la limite de déficit admissible au sens de la lettre c;(6)
 - b) la démonstration du retour à un excédent de revenus prescrite à l’article 12, alinéa 4, est effectuée sans tenir compte des effets induits par RFFA sur les exercices 2020 à
 - 2027. Ces effets sont toutefois calculés et présentés séparément à titre d’information sur le risque dans les plans financiers quadriennaux concernés;
-- c) l’article 14, alinéa 1, lettre a, n’est pas applicable aux budgets 2020 à 2027. Le déficit budgétaire admissible est toutefois limité à 372 millions de francs en 2020, ce montant étant graduellement réduit à raison de 23,25 millions de francs par année, jusqu’à 2027 y compris. Ce déficit budgétaire admissible peut être dépassé à hauteur de la réserve conjoncturelle disponible. En cas d’excédent de charges au budget dépassant le déficit budgétaire admissible et la réserve conjoncturelle disponible, la procédure de mesures d’assainissement obligatoires au sens de l’article 14, alinéa 1, lettre a, doit être initiée;(5)
+- c) l’article 14, alinéa 1, lettre a, n’est pas applicable aux budgets 2020 à 2027. Le déficit budgétaire admissible est toutefois limité à 372 millions de francs en 2020, ce montant étant graduellement réduit à raison de 23,25 millions de francs par année, jusqu’à 2027 y compris. Ce déficit budgétaire admissible peut être dépassé à hauteur de la réserve conjoncturelle disponible. En cas d’excédent de charges au budget dépassant le déficit budgétaire admissible et la réserve conjoncturelle disponible, la procédure de mesures d’assainissement obligatoires au sens de l’article 14, alinéa 1, lettre a, doit être initiée;(6)
 - d) l’article 14, alinéa 1, lettre b, n’est pas applicable aux exercices consécutifs 2020 à 2022, 2021 à 2023, 2022 à 2024, 2023 à 2025, 2024 à 2026 et 2025 à 2027.
 
 ### RSG Intitulé Date d'adoption Entrée en vigueur
@@ -481,6 +485,7 @@ Modifications :
 | 1. n.t. : 58/h, 58/i | 22.04.2016 | 18.06.2016 |
 |---|---|---|
 | 2. n. : 42/4 | 24.11.2017 | 27.01.2018 |
-| 3. n. : 68 | 31.01.2019 | 15.06.2019 |
-| 4. n.t. : rectification selon 7C/1, B 2 05 (2, 52 (note), 52/1 phr. 1, 52/2, 52/3, 62/e) | 19.06.2019 | 19.06.2019 |
-| 5. n. : 68/abis; n.t. : 68/a, 68/c | 29.08.2019 | 02.11.2019 |
+| 3. n. : 6A; n.t. : 3/2 | 14.12.2018 | 01.01.2020 |
+| 4. n. : 68 | 31.01.2019 | 15.06.2019 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (2, 52 (note), 52/1 phr. 1, 52/2, 52/3, 62/e) | 19.06.2019 | 19.06.2019 |
+| 6. n. : 68/abis; n.t. : 68/a, 68/c | 29.08.2019 | 02.11.2019 |
