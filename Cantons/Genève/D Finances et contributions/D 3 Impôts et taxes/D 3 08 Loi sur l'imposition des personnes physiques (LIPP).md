@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -189,7 +189,11 @@ Si le contribuable n’était ni domicilié ni en séjour en Suisse au regard du
 
 #### Art. 19B IB. Imposition partielle des revenus produits par les participations de la fortune commerciale <a id="art-19b"></a>
 
-1 Les dividendes, les parts de bénéfice, les excédents de liquidation et les prestations appréciables en argent provenant d’actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation ainsi que les bénéfices provenant de l’aliénation de tels droits de participation sont imposables, après déduction des charges imputables, à hauteur de 50%, lorsque ces droits de participation équivalent à 10% au moins du capital-actions ou du capital social d’une société de capitaux ou d’une société coopérative. 2 L’imposition partielle n’est accordée sur les bénéfices d’aliénation que si les droits de participation sont restés propriété du contribuable ou de l’entreprise de personnes pendant un an au moins.
+1 Les dividendes, les parts de bénéfice, les excédents de liquidation et les avantages appréciables en argent provenant d’actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation ainsi que les bénéfices provenant de l’aliénation de tels droits de participation sont imposables, après déduction des charges imputables, à hauteur de 60%, lorsque ces droits de participation équivalent à 10% au moins du capital-actions ou du capital social d’une société de capitaux ou d’une société coopérative.(15) 2 L’imposition partielle n’est accordée sur les bénéfices d’aliénation que si les droits de participation sont restés propriété du contribuable ou de l’entreprise de personnes pendant un an au moins.
+
+#### Art. 19C(15) Revenus provenant de brevets et de droits comparables en cas d’activité lucrative indépendante <a id="art-19c"></a>
+
+Les articles 12A et 12B de la loi sur l’imposition des personnes morales, du 23 septembre 1994, s’appliquent par analogie aux revenus provenant de brevets et de droits comparables en cas d’activité lucrative indépendante.
 
 #### Art. 20 II. Restructurations <a id="art-20"></a>
 
@@ -216,14 +220,20 @@ Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés,
 - e) le revenu des parts de placements collectifs qui possèdent des immeubles en propriété directe, dans la mesure où l’ensemble des revenus du placement excède le rendement de ces immeubles;
 - f) les revenus des biens immatériels.
 
-2 Les dividendes, les parts de bénéfice, les excédents de liquidation et les avantages appréciables en argent provenant d’actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation (y compris les actions gratuites, les augmentations gratuites de la valeur nominale, etc.) sont imposables à hauteur de 60%, lorsque ces droits de participation équivalent à 10% au moins du capital-actions ou du capital social d’une société de capitaux ou d’une société coopérative. 3 Le remboursement d’apports, d’agios et de versements supplémentaires effectués par les détenteurs des droits de participation après le 31 décembre 1996 est traité de la même manière que le remboursement du capital-actions ou du capital social.(a)
+2 Les dividendes, les parts de bénéfice, les excédents de liquidation et les avantages appréciables en argent provenant d’actions, de parts à des sociétés à responsabilité limitée, de parts à des sociétés coopératives et de bons de participation (y compris les actions gratuites, les augmentations gratuites de la valeur nominale, etc.) sont imposables à hauteur de 70%, lorsque ces droits de participation équivalent à 10% au moins du capital-actions ou du capital social d’une société de capitaux ou d’une société coopérative.(15) 3 Le remboursement d’apports, d’agios et de versements supplémentaires (réserves issues d’apports de capital) effectués par les détenteurs des droits de participations après le 31 décembre 1996 est traité de la même manière que le remboursement du capital-actions ou du capital social. L’alinéa 4 est réservé.(15) 4 Si, lors du remboursement de réserves issues d’apports de capital conformément à l’alinéa 3, une société de capitaux ou une société coopérative cotée dans une bourse suisse ne distribue pas d’autres réserves au moins pour un montant équivalent, le remboursement est imposable à hauteur de la moitié de la différence entre le remboursement et la distribution des autres réserves, mais au plus à hauteur du montant des autres réserves pouvant être distribuées en vertu du droit commercial qui sont disponibles dans la société.(15) 5 L’alinéa 4 ne s’applique pas aux réserves issues d’apports de capital :
+
+- a) qui ont été constituées après le 24 février 2008 dans le cadre de concentrations équivalant économiquement à des fusions, par l’apport de droits de participation ou de droits de sociétariat dans une société de capitaux étrangère ou une société coopérative au sens de l’article 16, alinéa 1, lettre c, de la loi sur l’imposition des personnes morales, du 23 septembre 1994, ou lors d’un transfert transfrontalier dans une société de capitaux suisse selon l’article 16, alinéa 1, lettre d, de la loi sur l’imposition des personnes morales, du 23 septembre 1994;
+- b) qui existaient déjà au sein d’une société de capitaux ou d’une société coopérative étrangère au moment d’une fusion ou restructuration transfrontalière au sens de l’article 16, alinéa 1, lettre b et alinéa 3 de la loi sur l’imposition des personnes morales, du 23 septembre 1994 ou du déplacement du siège ou de l’administration effective après le 24 février 2008;
+- c) en cas de liquidation de la société de capitaux ou de la société coopérative. (15)
+
+6 Les alinéas 4 et 5 s’appliquent par analogie en cas d’utilisation de réserves issues d’apports de capital pour l’émission d’actions gratuites ou l’augmentation gratuite de la valeur nominale.(15) 7 Si, lors de la vente de droits de participation à une société de capitaux ou une société coopérative qui est cotée dans une bourse suisse et qui les a émis, le remboursement des réserves issues d’apports de capital ne correspond pas au moins à la moitié de l’excédent de liquidation obtenu, la part de cet excédent de liquidation imposable est réduite d’un montant correspondant à la moitié de la différence entre cette part et le remboursement, mais au plus du montant des réserves qui sont imputables à ces droits de participation et qui sont disponibles dans la société.(15)
 
 #### Art. 23 II. Cas particuliers <a id="art-23"></a>
 
 1 Sont également considérés comme rendement de la fortune mobilière au sens de l’article 22, alinéa 1, lettre c :
 
 - a) le produit de la vente d’une participation d’au moins 20% au capital-actions ou au capital social d’une société de capitaux ou d’une société coopérative représentant un transfert de la fortune privée à la fortune commerciale d’une autre personne physique ou d’une personne morale, pour autant que de la substance non nécessaire à l’exploitation, existante et susceptible d’être distribuée au sens du droit commercial au moment de la vente, soit distribuée dans les 5 ans avec la participation du vendeur; il en va de même lorsque plusieurs participants procèdent en commun à la vente d’une telle participation ou que plusieurs participations représentant ensemble au moins 20% sont vendues dans les 5 ans; si de la substance est distribuée, le vendeur est, le cas échéant, imposé ultérieurement en procédure de rappel d’impôt au sens des articles 59, alinéa 1, 60 et 61 de la loi de procédure fiscale, du 4 octobre 2001;
-- b) le produit du transfert d’une participation d’au moins 5% au capital-actions ou au capital social d’une société de capitaux ou d’une société coopérative représentant un transfert de la fortune privée à la fortune commerciale d’une entreprise de personnes ou d’une personne morale dans laquelle le vendeur ou la personne qui effectue l’apport détient une participation d’au moins 50% au capital après le transfert, dans la mesure où le total de la contre-prestation reçue est supérieur à la valeur nominale de la participation transférée; il en va de même lorsque plusieurs participants effectuent le transfert en commun.
+- b) le produit du transfert d’une participation au capital-actions ou au capital-social d’une société de capitaux ou d’une société coopérative représentant un transfert de la fortune privée à la fortune commerciale d’une entreprise de personnes ou d’une personne morale dans laquelle le vendeur ou la personne qui effectue l’apport détient une participation d’au moins 50% au capital après le transfert, dans la mesure où le total de la contre-prestation reçue est supérieur à la somme de la valeur nominale de la participation transférée et des réserves issues d’apports de capital visés à l’article 22, alinéas 3 à 7; il en va de même lorsque plusieurs participants effectuent le transfert en commun.(15)
 
 2 Il y a participation au sens de l’alinéa 1, lettre a, lorsque le vendeur sait ou devait savoir que des fonds seraient prélevés de la société pour en financer le prix d’achat et qu’ils ne lui seraient pas rendus.
 
@@ -269,7 +279,7 @@ Sont seuls exonérés de l'impôt :
 - h) les versements à titre de réparation de tort moral;
 - i) les revenus perçus en vertu des législations fédérale et cantonale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité;
 - j) les gains en capital réalisés lors de l’aliénation d’éléments de la fortune privée; l’imposition distincte des gains immobiliers demeure réservée;
-- k) les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale sur les jeux d’argent, du 29 septembre 2017; (14)
+- k) les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale sur les jeux d’argent, du 29 septembre 2017; (16)
 - l) les gains de loterie ou d’opérations analogues jusqu’à concurrence de 1 000 francs; (4)
 - m) la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 francs, pour les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées.(5)
 
@@ -305,6 +315,10 @@ Sont déduits du revenu les frais qui sont justifiés par l'usage commercial ou 
 - j) les intérêts de dettes commerciales ainsi que les intérêts versés sur le financement des participations d'au moins 20% au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative, dans la mesure où le détenteur les déclare comme fortune commerciale, au moment de leur acquisition;
 - k) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (8)
 
+#### Art. 30A(15) Déduction des dépenses de recherche et de développement en cas d’activité lucrative indépendante <a id="art-30a"></a>
+
+L’article 13A de la loi sur l’imposition des personnes morales, du 23 septembre 1994, s’applique par analogie à la déduction des dépenses de recherche et de développement en cas d’activité lucrative indépendante.
+
 #### Art. 31 Déductions de prévoyance <a id="art-31"></a>
 
 Sont déduits du revenu les versements dans un but de prévoyance et les revenus des capitaux d'épargne dans la mesure ci-après :
@@ -333,8 +347,9 @@ Sont déduits du revenu :
 - a) les intérêts des dettes échus pendant la période déterminante à concurrence du rendement de la fortune augmenté de 50 000 francs, à l'exclusion des intérêts des prêts qu'une société de capitaux accorde à une personne physique la touchant de près ou ayant une participation déterminante à son capital et dont les conditions diffèrent de façon importante des clauses habituellement convenues dans les relations d'affaires entre tiers; dans ce cas, seule la part excédentaire n’est pas déductible. L'article 30, lettre j, demeure réservé;
 - b) les charges durables et 40% des rentes viagères versées par le débirentier;
 - c) les frais effectifs d'administration de la fortune mobilière imposable ainsi que les impôts à la source étrangers qui ne peuvent être ni remboursés ni imputés;
-- d) les frais nécessaires à l'entretien des immeubles privés que possède le contribuable, les frais de remise en état d’immeubles acquis récemment, les primes d'assurances relatives à ces immeubles, les frais d'administration par des tiers, ainsi que les investissements destinés à économiser l'énergie et à ménager l'environnement concernant les bâtiments existants. Pour son propre logement, le contribuable peut faire valoir une déduction forfaitaire au lieu du montant effectif de ces frais et primes. Le Conseil d'Etat arrête ces déductions forfaitaires;(1)
-- e) les frais occasionnés par des travaux de restauration de monuments historiques, que le contribuable entreprend en vertu de dispositions légales, en accord avec les autorités ou sur leur ordre, pour autant qu'ils ne soient pas subventionnés par ailleurs.
+- d) les frais nécessaires à l’entretien des immeubles privés que possède le contribuable, les frais de remise en état d’immeubles acquis récemment, les primes d’assurances relatives à ces immeubles et les frais d’administration par des tiers. Pour son propre logement, le contribuable peut faire valoir une déduction forfaitaire au lieu du montant effectif de ces frais et primes. Le Conseil d’Etat arrête ces déductions forfaitaires;(17)
+- e) les coûts d’investissement destinés à économiser l’énergie et à ménager l’environnement concernant les bâtiments existants en tant que frais d’entretien. Il en va de même des frais de démolition en vue d’une construction de remplacement. Ces frais sont déductibles selon les conditions fixées, en collaboration avec le canton, par le Département fédéral des finances en matière d’impôt fédéral direct. Lorsque ces frais ne peuvent pas être entièrement pris en considération durant la période fiscale en cours pendant laquelle les dépenses ont été effectuées, ces coûts sont déductibles au cours des deux périodes fiscales suivantes. Pour son propre logement, le contribuable peut choisir de faire valoir, au lieu du montant effectif de ces frais, la déduction forfaitaire prévue à la lettre d;(17)
+- f) les frais occasionnés par des travaux de restauration de monuments historiques, que le contribuable entreprend en vertu de dispositions légales, en accord avec les autorités ou sur leur ordre, pour autant qu'ils ne soient pas subventionnés par ailleurs.(17)
 
 #### Art. 35(13) Déduction pour frais de garde des enfants <a id="art-35"></a>
 
@@ -386,9 +401,9 @@ Ne peuvent pas être déduits les autres frais et dépenses, en particulier :
 
 Lorsqu’une personne est à charge de plusieurs contribuables, la déduction est répartie entre ceux-ci. 2 Constituent des charges de famille : Enfants mineurs
 
-- a) chaque enfant mineur sans activité lucrative ou dont le gain annuel ne dépasse pas 15 333 francs (charge entière) ou 23 000 francs (demi-charge), pour celui des parents qui en assure l’entretien;
+- a) chaque enfant mineur sans activité lucrative ou dont le gain annuel ne dépasse pas 15 333 francs (charge entière) ou 23 000 francs (demi-charge), pour celui des parents qui en assure l’entretien; Enfants majeurs
 - b) chaque enfant majeur, jusqu’à l’âge de 25 ans révolus, qui, durant l’année civile, est apprenti au bénéfice d’un contrat d’apprentissage ou étudiant régulièrement inscrit dans un établissement d’enseignement secondaire ou supérieur, et dont la fortune ne dépasse pas 87 500 francs, lorsqu’il n’a pas un revenu supérieur à 15 333 francs (charge entière) ou 23 000 francs (demi-charge), pour celui des parents qui pourvoit à son entretien;(12) Proches incapables de subvenir entièrement à leurs besoins
-- c) les ascendants et descendants (dans les autres cas que ceux visés aux lettres a et b du présent alinéa), frères, sœurs, oncles, tantes, neveux et nièces, incapables de subvenir entièrement à leurs besoins, qui n'ont pas une fortune supérieure à 87 500 francs ni un revenu annuel supérieur à 15 333 francs (charge entière) ou à 23 000 francs (demicharge), pour celui de leur proche qui pourvoit à leur entretien.
+- c) les ascendants et descendants (dans les autres cas que ceux visés aux lettres a et b), frères, sœurs, oncles, tantes, neveux et nièces, incapables de subvenir entièrement à leurs besoins, qui n’ont pas une fortune supérieure à 87 500 francs ni un revenu annuel supérieur à 15 333 francs (charge entière) ou à 23 000 francs (demi-charge), pour celui de leur proche qui pourvoit à leur entretien. La déduction est toutefois limitée aux dépenses effectivement encourues mais au maximum aux montants figurant à l’alinéa 1.(14)
 
 #### Art. 40 Déduction pour bénéficiaires de rentes de l’assurance-vieillesse et survivants ou de l’assurance-invalidité <a id="art-40"></a>
 
@@ -398,30 +413,12 @@ Revenu déterminant Déduction
 
 simple majorée (un époux rentier) (deux époux rentiers)
 
-| 0 fr. | à | 57 500 fr. |
-|---|---|---|
-
-10 000 fr. 11 500 fr.
-
-| 57 501 fr. | à | 65 200 fr. |
-|---|---|---|
-
-8 000 fr.  9 200 fr.
-
-| 65 201 fr. | à | 73 600 fr. |
-|---|---|---|
-
-6 000 fr.  6 900 fr.
-
-| 73 601 fr. | à | 82 200 fr. |
-|---|---|---|
-
-4 000 fr.  4 600 fr.
-
-| 82 201 fr. | à | 92 000 fr. |
-|---|---|---|
-
-2 000 fr.  2 300 fr.
+| 0 fr. | à | 57 500 fr. | 10 000 fr. | 11 500 fr. |
+|---|---|---|---|---|
+| 57 501 fr. | à | 65 200 fr. | 8 000 fr. | 9 200 fr. |
+| 65 201 fr. | à | 73 600 fr. | 6 000 fr. | 6 900 fr. |
+| 73 601 fr. | à | 82 200 fr. | 4 000 fr. | 4 600 fr. |
+| 82 201 fr. | à | 92 000 fr. | 2 000 fr. | 2 300 fr. |
 
 2 Peuvent faire valoir la même déduction d'un montant maximal de 10 000 francs, telle que prévue à l’alinéa 1, les contribuables célibataires, veufs, divorcés, séparés de corps ou de fait remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un proche qui constituent des charges de famille, au sens de l’article 39, alinéa 2, et dont ils assurent pour l'essentiel l'entretien. 3 Pour les autres contribuables remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, une déduction d'un montant maximal de 10 000 francs est octroyée, pour autant que le revenu déterminant n'excède pas 80 000 francs, et décroît comme suit :
 
@@ -469,7 +466,9 @@ Taux de Revenu déterminant la tranche
 
 276 100 fr. à 388 857 fr. 18,00%
 
-388 858 fr. à 609 103 fr. 18,50% Plus de 609 103 fr. 19,00%
+388 858 fr. à 609 103 fr. 18,50%
+
+Plus de 609 103 fr. 19,00%
 
 2 Pour les époux vivant en ménage commun, le taux appliqué à leur revenu est celui qui correspond à 50% de ce dernier. 3 L’alinéa 2 est également applicable aux contribuables célibataires, veufs, divorcés, séparés de corps ou de fait, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un proche qui constituent des charges de famille, au sens de l’article 39, alinéa 2, et dont ils assurent pour l'essentiel l'entretien.
 
@@ -521,7 +520,7 @@ La fortune grevée d'usufruit est imposable auprès de l'usufruitier.
 
 #### Art. 49 Règles d’évaluation <a id="art-49"></a>
 
-1 L'état de la fortune mobilière et immobilière est établi au 31 décembre de l'année pour laquelle l'impôt est dû. 2 La fortune est estimée, en général, à la valeur vénale. 3 Les biens immatériels et la fortune mobilière qui font partie de la fortune commerciale du contribuable sont estimés à la valeur déterminante pour l’impôt sur le revenu. (a)
+1 L'état de la fortune mobilière et immobilière est établi au 31 décembre de l'année pour laquelle l'impôt est dû. 2 La fortune est estimée, en général, à la valeur vénale. 3 Les biens immatériels et la fortune mobilière qui font partie de la fortune commerciale du contribuable sont estimés à la valeur déterminante pour l’impôt sur le revenu. (a) 4 Pour la fortune nette imposable, les brevets et droits comparables entrant dans le champ d’application de l’article 19C ne sont pris en compte qu’à hauteur de 50% de leur valeur déterminante pour l’impôt sur le revenu. Seules 50% des dettes sont déductibles à hauteur du rapport entre les brevets et droits comparables, d’une part, et la fortune brute, d’autre part.(15)
 
 #### Art. 49A(6) Evaluation des participations de collaborateur <a id="art-49a"></a>
 
@@ -709,7 +708,7 @@ La présente loi entre en vigueur le 1 er janvier 2010, à l’exception des dis
 Impôts pour les périodes fiscales antérieures à 2010 1 La présente loi s’applique pour la première fois pour les impôts de la période fiscale 2010. Les impôts relatifs aux périodes fiscales antérieures demeurent régis par les dispositions de l’ancien droit, même après l’entrée en vigueur de la présente loi. Rentes provenant de la prévoyance professionnelle 2 Les rentes provenant de la prévoyance professionnelle, qui commençaient à courir avant le 1 er janvier 1987 ou qui reposaient sur un rapport de prévoyance existant déjà au 31 décembre 1986 et commençaient à courir avant le 1er janvier 2002, sont, dès l’entrée en vigueur de la présente loi, imposables comme il suit :
 
 - a) à raison de 80%, si le contribuable a versé au moins 20% des cotisations sur lesquelles se fonde sa prétention;
-- b) entièrement, dans les autres cas. Assurances de capitaux acquittées au moyen d’une prime unique conclues avant le 1 er janvier 1999
+- b) entièrement, dans les autres cas. Assurances de capitaux acquittées au moyen d’une prime unique conclues avant le 1er janvier 1999
 
 3 Les rendements des assurances de capitaux susceptibles de rachat acquittées au moyen d'une prime unique, au sens de l’article 22, alinéa 1, lettre a, et conclues avant le 1 er janvier 1999 demeurent exonérés de l'impôt sur le revenu. Adaptation au renchérissement des barèmes et des montants 4 Pour l’indexation des barèmes et l'adaptation des montants telles que prévues à l'article 67, alinéas 1 et 2, l'indice de renchérissement pour l'année de référence est celui pour l'année 2009, soit 102,9 (base décembre 2005 = 100). Cette valeur correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre 2007 à août 2008. 5 La première adaptation des montants suivant l'entrée en vigueur de la présente loi a lieu pour la période fiscale 2013. Modification du 15 mai 2011 6 La déduction prévue à l’article 37, alinéa 2, est autorisée à compter de la période fiscale 2011. (2) Modification du 29 août 2013 7 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 36A a lieu pour la période fiscale 2017. L’indice de renchérissement pour l’année de référence est celui pour l’année 2014.(4) Modification du 29 août 2013 8 La première adaptation, selon l’article 67, alinéa 2, du montant prévu à l’article 27, lettre m, a lieu pour la période fiscale 2017. L’indice de référence est celui pour l’année de l’entrée en vigueur du nouveau droit.(5) Modification du 18 septembre 2015 9 L'adaptation au renchérissement, selon l'article 67, alinéa 2, des montants prévus à l'article 29, alinéa 2, est effectuée conformément aux alinéas 4 et 5 du présent article. (8) 10 La première adaptation au renchérissement, selon l'article 67, alinéa 2, du montant prévu à l'article 36B a lieu pour la période fiscale 2017. L'indice de renchérissement pour l'année de référence est celui pour l'année 2016.(8) Modification du 15 octobre 2015 11 Pour les personnes physiques qui sont imposées d’après la dépense le 1 er janvier 2016, l’ancienne teneur de l’article 14 est encore applicable jusqu’à l’année fiscale 2020. (9) 12 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 14, alinéa 3, lettre a, a lieu pour la période fiscale 2017. L’indice de renchérissement pour l’année de référence est celui pour l’année 2016.(9) Modification du 17 décembre 2015 13 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 29, alinéa 1, lettre a, a lieu pour la période fiscale 2017. L’indice de renchérissement pour l’année de référence est celui pour l’année 2016.(10) Modification du 21 septembre 2018 14 La première adaptation au renchérissement, selon l’article 67, alinéa 2, du montant prévu à l’article 35, a lieu pour la période fiscale 2021. L’indice de renchérissement pour l’année de référence est celui pour l’année de l’entrée en vigueur du nouveau droit.(13)
 
@@ -752,4 +751,11 @@ Entrée en vigueur de la loi 11685 le 1er janvier 2017 (Arrêt de la chambre con
 |---|---|---|
 | 12. n.t. : 39/2b | 21.09.2018 | 01.01.2019 |
 | 13. n. : 72/14 ; n.t. : 35 | 21.09.2018 | 01.01.2019 |
-| 14. n.t. : 27/k | 13.09.2019 | 01.01.2019 |
+| 14. n.t. : 39/2c | 15.05.2019 | 01.01.2020 |
+| 15. n. : 19C, 22/4, 22/5, 22/6, 22/7, 30A, 49/4; | 19.05.2019 | 01.01.2020 |
+
+n.t. : 19B/1, 22/2, 22/3, 23/1b
+
+| 16. n.t. : 27/k | 13.09.2019 | 01.01.2019 |
+|---|---|---|
+| 17. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d | 16.01.2020 | 01.01.2020 |
