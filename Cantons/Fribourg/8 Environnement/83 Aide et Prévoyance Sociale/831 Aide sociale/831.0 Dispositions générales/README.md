@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [831.0.1](831.0.1%20Loi%20sur%20l%27aide%20sociale%20%28LASoc%29.md) | Loi sur l'aide sociale | LASoc | 1992-04-07 | 2013-01-01 ([FR 2012_016](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3359/pdf_file)) |
+| [831.0.1](831.0.1%20Loi%20sur%20l%27aide%20sociale%20%28LASoc%29.md) | Loi sur l'aide sociale | LASoc | 1992-04-07 | 2020-01-01 ([FR 2019_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5793/pdf_file)) |
 | [831.0.11](831.0.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27aide%20sociale%20%28RELASoc%29.md) | Règlement d'exécution de la loi sur l'aide sociale | RELASoc | 2000-01-01 | 2012-08-01 ([FR 2012_058](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3459/pdf_file)) |
 | [831.0.12](831.0.12%20Ordonnance%20fixant%20les%20normes%20de%20calcul%20de%20l%27aide%20mat%C3%A9rielle%20de%20la%20loi%20sur%20l%27aide%20sociale.md) | Ordonnance fixant les normes de calcul de l'aide matérielle de la loi sur l'aide sociale |  | 2004-01-01 | 2017-01-01 ([FR 2016_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4655/pdf_file)) |
 | [831.0.21](831.0.21%20Ordonnance%20concernant%20la%20cr%C3%A9ation%20d%27un%20Fonds%20cantonal%20de%20l%27action%20sociale.md) | Ordonnance concernant la création d'un Fonds cantonal de l'action sociale |  | 2007-01-01 | 2010-05-01 ([FR 2010_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/299/pdf_file)) |
