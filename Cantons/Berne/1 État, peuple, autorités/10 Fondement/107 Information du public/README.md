@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [107.1](107.1%20Loi%20sur%20l%27information%20et%20l%27aide%20aux%20m%C3%A9dias%20%28LIAM%29.md) | Loi sur l'information et l'aide aux médias | LIAM | 1999-01-01 | 2014-06-01 |
+| [107.1](107.1%20Loi%20sur%20l%27information%20et%20l%27aide%20aux%20m%C3%A9dias%20%28LIAM%29.md) | Loi sur l'information et l'aide aux médias | LIAM | 1999-01-01 | 2020-01-01 ([BE 18-062](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3239/pdf_file)) |
 | [107.111](107.111%20Ordonnance%20sur%20l%27information%20et%20l%27aide%20aux%20m%C3%A9dias%20%28OIAM%29.md) | Ordonnance sur l'information et l'aide aux médias | OIAM | 2005-01-01 | 2019-01-01 ([BE 18-076](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3267/pdf_file)) |
