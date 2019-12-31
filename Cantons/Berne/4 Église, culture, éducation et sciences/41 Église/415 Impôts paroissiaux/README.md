@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [415.0](415.0%20Loi%20sur%20les%20imp%C3%B4ts%20paroissiaux%20%28LIP%29.md) | Loi sur les impôts paroissiaux | LIP | 2001-01-01 | 2013-01-01 |
+| [415.0](415.0%20Loi%20sur%20les%20imp%C3%B4ts%20paroissiaux%20%28LIP%29.md) | Loi sur les impôts paroissiaux | LIP | 2001-01-01 | 2020-01-01 ([BE 18-062](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3239/pdf_file)) |
