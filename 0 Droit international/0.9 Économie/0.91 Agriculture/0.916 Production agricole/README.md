@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -11,7 +11,6 @@
 | [0.916.026.81](0.916.026.81%20Accord%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20relatif%20aux%20%C3%A9changes%20de%20produits%20agricoles%20%281999%29.md) | Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final) |  | 2002-06-01 | 2018-06-12 ([RO 2018 3013](https://fedlex.data.admin.ch/eli/oc/2018/468)) |
 | [0.916.026.811](0.916.026.811%20D%C3%A9cision%20no%203-2005%20du%20Comit%C3%A9%20mixte%20de%20l%27agriculture%20institu%C3%A9%20par%20l%27Accord%20avec%20la%20Communaut%C3%A9%E2%80%A6%20%282005%29.md) | Décision n<sup>o</sup> 3/2005 du Comité mixte de l'agriculture du 19 décembre 2005 institué par l'Accord entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles concernant l'adaptation des annexes 1 et 2 de l'Accord |  | 2006-01-01 | 2006-01-01 ([RO 2006 1893](https://fedlex.data.admin.ch/eli/oc/2006/296)) |
 | [0.916.026.812](0.916.026.812%20Accord%20additionnel%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20la%20Principaut%C3%A9%20de%20Liechtenstein%E2%80%A6%20%282007%29.md) | Accord additionnel du 27 septembre 2007 entre la Confédération suisse, la Principauté de Liechtenstein et la Communauté européenne, en vue d'étendre à la Principauté de Liechtenstein l'Accord entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexe) |  | 2007-09-27 | 2014-05-01 ([RO 2014 995](https://fedlex.data.admin.ch/eli/oc/2014/225)) |
-| [0.916.051.41](0.916.051.41%20Arrangement%20sous%20forme%20d%27%C3%A9change%20de%20notes%20avec%20la%20Principaut%C3%A9%E2%80%A6%20%28avec%20appendice%20et%20annexes%29.md) | Arrangement sous forme d'échange de notes du 31 janvier 2003 entre la Confédération suisse et la Principauté de Liechtenstein concernant les modalités de la participation du Liechtenstein aux mesures de soutien du marché et des prix prises dans le cadre de la politique agricole (avec appendice et annexes) |  | 2003-12-23 | 2019-01-01 ([RO 2004 903](https://fedlex.data.admin.ch/eli/oc/2004/102)) |
 | [0.916.111.311](0.916.111.311%20Accord%20international%20sur%20les%20c%C3%A9r%C3%A9ales%20de%201995%20%281994%29.md) | Accord international sur les céréales de 1995 |  | 1995-07-01 | 2019-07-01 ([RO 1996 2641](https://fedlex.data.admin.ch/eli/oc/1996/2641_2641_2641)) |
 | [0.916.111.312](0.916.111.312%20Convention%20relative%20%C3%A0%20l%27assistance%20alimentaire%20%282012%29.md) | Convention du 25 avril 2012 relative à l'assistance alimentaire |  | 2013-01-01 | 2017-07-04 ([RO 2017 3733](https://fedlex.data.admin.ch/eli/oc/2017/435)) |
 | [0.916.113.1](0.916.113.1%20Accord%20international%20de%201992%20sur%20le%20sucre%20%281992%29.md) | Accord international de 1992 sur le sucre, du 20 mars 1992 (avec annexe) |  | 1993-01-20 | 2020-01-01 ([RO 1994 1803](https://fedlex.data.admin.ch/eli/oc/1994/1803_1803_1803)) |
