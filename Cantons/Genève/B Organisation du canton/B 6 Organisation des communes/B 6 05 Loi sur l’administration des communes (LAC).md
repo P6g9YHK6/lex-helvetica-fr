@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2019-06-15"
+version_date: "2020-01-01"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -28,18 +28,18 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 | Ville de Genève | Collex-Bossy | Onex |
 |---|---|---|
-| Aire-la-Ville | Collonge-Bellerive Perly-Certoux |
+| Aire-la-Ville | Collonge-Bellerive | Perly-Certoux |
 | Anières | Cologny | Plan-les-Ouates |
 | Avully | Confignon | Pregny-Chambésy |
 | Avusy | Corsier | Presinge |
 | Bardonnex | Dardagny | Puplinge |
 | Bellevue | Genthod | Russin |
-| Bernex | Grand-Saconnex Satigny |
+| Bernex | Grand-Saconnex | Satigny |
 | Carouge | Gy | Soral |
 | Cartigny | Hermance | Thônex |
 | Céligny | Jussy | Troinex |
 | Chancy | Laconnex | Vandœuvres |
-| Chêne-Bougeries Lancy | Vernier |
+| Chêne-Bougeries | Lancy | Vernier |
 | Chêne-Bourg | Meinier | Versoix |
 | Choulex | Meyrin | Veyrier |
 
@@ -771,7 +771,7 @@ Le budget et les comptes sont régis par les principes suivants :
 
 Le département des finances et des ressources humaines(54), de même que les autres départements concernés, transmettent aux communes les informations de nature fiscale et financière nécessaires au bouclement des comptes.
 
-### Art. 110(49) Comptes tenus par le département des finances et des ressources humaines (54) <a id="art-110"></a>
+### Art. 110(49) Comptes tenus par le département des finances et des ressources humaines(54) <a id="art-110"></a>
 
 1 Le département des finances et des ressources humaines(54) tient les comptes relatifs aux opérations financières de nature fiscale que les communes effectuent avec le canton de Genève. 2 En fin d'exercice, un relevé des comptes communaux et des avances consenties par le canton est remis aux communes.
 
@@ -785,9 +785,9 @@ Le département des finances et des ressources humaines(54), de même que les au
 
 1 Le département fixe par voie de circulaire les règles de présentation et de contenu du budget. 2 Le département fixe par voie réglementaire les règles de présentation et de contenu du budget, des crédits budgétaires et du plan d’investissement.
 
-### Art. 113(49) Approbation du budget <a id="art-113"></a>
+### Art. 113(59) Approbation du budget <a id="art-113"></a>
 
-1 Le budget de fonctionnement doit être approuvé par le conseil municipal le 15 novembre au plus tard. Il est transmis au département. 2 Il est approuvé par décision du département avant le 31 décembre. 3 Si le budget de fonctionnement ne peut être approuvé par le département avant le 31 décembre, le conseil municipal doit voter un ou plusieurs douzièmes provisionnels. Le Conseil d'Etat fixe par voie réglementaire les règles d'application. 4 Dans les communes de plus de 50 000 habitants, le budget de fonctionnement doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est approuvé par arrêté du Conseil d’Etat le 20 février au plus tard. Dans l’intervalle, le budget tel qu’approuvé par le conseil municipal peut être mis en œuvre, à titre provisoire, sans que la commune ne doive voter un ou plusieurs douzièmes provisionnels. 5 Le Conseil d’Etat approuve par un arrêté le nombre des centimes additionnels communaux à percevoir pour l’exercice budgétisé. 6 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par le maire ou le conseil administratif, sans prévoir concurremment la couverture financière de ce dépassement. L’emprunt ne peut être considéré comme une couverture financière.
+1 Le budget de fonctionnement doit être approuvé par le conseil municipal le 31 décembre au plus tard. Il est approuvé conformément aux articles 90 et 91 le 20 février au plus tard. Dans l’intervalle, le budget tel qu’approuvé par le conseil municipal peut être mis en œuvre, à titre provisoire, sans que la commune ne doive voter un ou plusieurs douzièmes provisionnels. 2 Si le budget de fonctionnement n’est pas approuvé par le conseil municipal avant le 31 décembre, le conseil municipal doit voter un ou plusieurs douzièmes provisionnels. Le Conseil d’Etat fixe par voie réglementaire les règles d’application. 3 Le Conseil d’Etat approuve par un arrêté le nombre des centimes additionnels communaux à percevoir pour l’exercice budgétisé. 4 En approuvant le budget, le conseil municipal ne peut pas dépasser la somme totale des charges fixées par l’exécutif, sans prévoir concurremment la couverture financière de ce dépassement. L’emprunt ne peut être considéré comme une couverture financière.
 
 ### Art. 114(49) Inscription d’office <a id="art-114"></a>
 
@@ -1019,3 +1019,5 @@ n.t. : titre IV
 57\. n. : 131 31.01.2019 15.06.2019
 
 58\. n.t. : rectification selon 7C/1, B 2 05 (49, 81/4) 14.05.2019 14.05.2019
+
+59\. n.t. : 113 18.10.2019 01.01.2020

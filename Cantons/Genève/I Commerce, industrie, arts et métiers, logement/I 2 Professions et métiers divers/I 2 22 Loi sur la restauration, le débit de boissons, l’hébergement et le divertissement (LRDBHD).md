@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2019-09-03"
+version_date: "2020-01-01"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -31,7 +31,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 1 Les activités visées à l’article 1 ne sont pas soumises à la présente loi si la législation fédérale les en exempte, de même que lorsqu’elles sont exercées à la seule destination des personnes bénéficiaires des prestations spécifiques et du personnel des établissements suivants :
 
 - a) les établissements scolaires ou éducatifs;
-- b) les maisons et foyers d’accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur l’enfance et la jeunesse, du 1 er mars 2018, à la loi sur les structures d’accueil de la petite enfance et sur l’accueil familial de jour, du 14 novembre 2003, ou encore à la loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle, du 15 mai 1998;(2)
+- b) les maisons et foyers d’accueil pour enfants et adolescents ou autres établissements analogues soumis à la loi sur l’enfance et la jeunesse, du 1 er mars 2018, à la loi sur l’accueil préscolaire, du 12 septembre 2019, ou encore à la loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle, du 15 mai 1998;(4)
 - c) les établissements de détention préventive et d’exécution de peines et mesures;
 - d) les établissements médicaux privés et publics ou autres établissements analogues soumis à la loi sur les établissements publics médicaux, du 19 septembre 1980, ou à la loi sur la santé, du 7 avril 2006;
 - e) les établissements pour personnes handicapées soumis à la loi sur l’intégration des personnes handicapées, du 16 mai 2003;
@@ -482,3 +482,4 @@ n.t. : 14
 | 2. n.t. : 2/1b | 01.03.2018 | 19.05.2018 |
 |---|---|---|
 | 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 59B/1) | 03.09.2019 | 03.09.2019 |
+| 4. n.t. : 2/1b | 12.09.2019 | 01.01.2020 |

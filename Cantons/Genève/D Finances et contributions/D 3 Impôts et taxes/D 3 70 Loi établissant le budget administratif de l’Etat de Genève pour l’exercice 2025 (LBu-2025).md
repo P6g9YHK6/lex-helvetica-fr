@@ -4,77 +4,45 @@ nr: "D 3 70"
 title: "Loi établissant le budget administratif de l’Etat de Genève pour l’exercice 2025"
 short: "LBu-2025"
 link: "https://www.lexfind.ch/fe/de/tol/31305"
-version_date: "2019-01-01"
+version_date: "2020-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi établissant le budget administratif de l’Etat de Genève pour l’exercice 2019 (LBu-2019)
+# Loi établissant le budget administratif de l’Etat de Genève pour l’exercice 2020 (LBu-2020)
 
 Tableau historique
 
-du 14 décembre 2018
+du 13 décembre 2019
 
-(Entrée en vigueur : 1er janvier 2019)
+(Entrée en vigueur : 1er janvier 2020)
 
 Le GRAND CONSEIL de la République et canton de Genève, vu les articles 69, 96, 97, 108, 152, 154 et 156 de la constitution de la République et canton de Genève, du 14 octobre 2012; vu la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, décrète ce qui suit :
 
-## Chapitre I Contributions publiques
-
-### Art. 1 Perception des impôts <a id="art-1"></a>
+## Art. 1 Perception des impôts <a id="art-1"></a>
 
 Le Conseil d’Etat perçoit les impôts conformément aux lois en vigueur.
 
-### Art. 2 Perception des centimes additionnels <a id="art-2"></a>
+## Art. 2 Budget <a id="art-2"></a>
 
-Il est perçu en 2019, au profit de l’Etat, les centimes additionnels prévus au chapitre II de la présente loi.
+Le budget de l'Etat de Genève pour 2020 est annexé à la présente loi.
 
-## Chapitre II Centimes additionnels
+## Art. 3 Fonctionnement <a id="art-3"></a>
 
-### Art. 3 Personnes physiques <a id="art-3"></a>
+1 Les charges s’élèvent à 9 129 994 078 francs et les revenus à 8 545 430 043 francs hors imputations internes et subventions à redistribuer. 2 L’excédent de charges s’élève à 584 564 035 francs. 3 Le résultat net avant amortissement de la réserve budgétaire prévue par l'article 6A de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, s’élève à - 465 617 326 francs.
 
-1 Il est perçu 47,5 centimes, par franc et fraction de franc, sur le montant des impôts cantonaux sur le revenu et la fortune des personnes physiques. 2 En application de la loi accordant une indemnité annuelle de fonctionnement à l'Institution genevoise de maintien à domicile (IMAD) pour les années 2016 à 2019, du 4 novembre 2016 (loi n° 11844), il est perçu, en 2019, 1 centime additionnel supplémentaire, par franc et fraction de franc, sur le montant des impôts cantonaux sur le revenu et la fortune des personnes physiques.
+## Art. 4 Investissements <a id="art-4"></a>
 
-### Art. 4 Personnes morales <a id="art-4"></a>
+1 Les dépenses d'investissement sont arrêtées à 731 042 670 francs et les recettes à 31 977 713 francs, hors prêts ordinaires. 2 Les investissements nets s'élèvent à 699 064 957 francs. 3 Les dépenses relatives aux prêts ordinaires sont arrêtées à 37 980 000 francs et les recettes à 2 195 519 francs.
 
-Il est perçu :
+## Art. 5 Emprunts <a id="art-5"></a>
 
-- a) 88,5 centimes, par franc et fraction de franc, sur le montant de l’impôt cantonal sur le bénéfice des personnes morales;
-- b) 77,5 centimes, par franc et fraction de franc, sur le montant de l’impôt cantonal sur le capital des personnes morales.
+1 Pour assurer l’exécution du budget, le Conseil d’Etat est autorisé à émettre des emprunts en 2020, au nom de l’Etat de Genève. 2 Le Conseil d’Etat peut, en outre, renouveler en 2020 les emprunts venant à échéance ou remboursés par anticipation.
 
-### Art. 5 Successions et enregistrement <a id="art-5"></a>
+## Art. 6 Garantie de l'Etat <a id="art-6"></a>
 
-Il est perçu :
-
-- a) pour les successions ouvertes après le 31 décembre 2018, 110 centimes, par franc et fraction de franc, sur les droits prévus aux articles 19 à 21 de la loi sur les droits de succession, du 26 novembre 1960; les successions ouvertes avant le 1er janvier 2019 restent soumises aux centimes additionnels prévus par la loi budgétaire de l’année du décès;
-- b) 110 centimes, par franc et fraction de franc, sur les droits prévus dans la loi sur les droits d’enregistrement, du 9 octobre 1969, à l’exception des amendes. Les actes enregistrés avant le 1er janvier 2019 restent soumis aux centimes additionnels prévus par la loi budgétaire de l’année de leur enregistrement.
-
-## Chapitre III Budget
-
-### Art. 6 Budget <a id="art-6"></a>
-
-Le budget de l'Etat de Genève pour 2019 est annexé à la présente loi.
-
-### Art. 7 Fonctionnement <a id="art-7"></a>
-
-1 Les charges s’élèvent à 8 588 538 577 francs et les revenus à 8 616 330 466 francs hors imputations internes et subventions à redistribuer. 2 L’excédent de revenus s’élève à 27 791 889 francs et l'excédent de revenus avant dotations et dissolutions de provisions à 32 479 306 francs.
-
-### Art. 8 Investissements <a id="art-8"></a>
-
-1 Les dépenses d'investissement sont arrêtées à 784 529 668 francs et les recettes à 27 234 413 francs, hors prêts ordinaires. 2 Les investissements nets s'élèvent à 757 295 255 francs. 3 Les dépenses relatives aux prêts ordinaires sont arrêtées à 40 370 000 francs et les recettes à 3 636 354 francs.
-
-## Chapitre IV Emprunts
-
-### Art. 9 Emprunts <a id="art-9"></a>
-
-1 Pour assurer l’exécution du budget, le Conseil d’Etat est autorisé à émettre des emprunts en 2019, au nom de l’Etat de Genève. 2 Le Conseil d’Etat peut, en outre, renouveler en 2019 les emprunts venant à échéance ou remboursés par anticipation.
-
-## Chapitre V Garantie de l’Etat
-
-### Art. 10 Facturation <a id="art-10"></a>
-
-1 Le taux de rémunération des engagements de pied de bilan de l’Etat est fixé pour l'année 2019 comme suit :
+1 Le taux de rémunération des engagements de pied de bilan de l’Etat est fixé pour l'année 2020 comme suit :
 
 0,125% Transports publics genevois (TPG)
 
@@ -92,9 +60,7 @@ Le budget de l'Etat de Genève pour 2019 est annexé à la présente loi.
 
 0,125% Fondation des parkings (Genève-Plage)
 
-0,125%
-
-Palexpo SA
+0,125% Palexpo SA
 
 0,125% Fondation pour l’expression associative
 
@@ -106,46 +72,54 @@ Palexpo SA
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
-14.12.2018 01.01.2019
+13.12.2019 01.01.2020
 
-## L établissant le budget administratif de l’Etat de Genève pour l’exercice 2019
+## L établissant le budget administratif de l’Etat de Genève pour l’exercice 2020
 
 Modification : néant
 
-## Loi établissant le budget administratif de l'Etat de Genève pour l'exercice 2019 en CHF
+## Loi établissant le budget administratif de l'Etat de Genève pour l'exercice 2020 en francs
 
-## Budget 2019 Budget 2018 Compte 2017
+## Budget 2020 Budget 2019 Compte 2018
 
 ## Fonctionnement
 
-## Revenus (hors imputations
+Revenus (hors imputations
 
-## 8 616 330 466 F 8 154 511 956 F 8 214 193 964 F
+## 8 545 430 043 8 616 330 466 8 718 013 926
 
-## internes et subventions à redistribuer)
+internes et subventions à redistribuer)
 
-## Charges (hors imputations
+Charges (hors imputations
 
-## 8 588 538 577 F 8 341 040 628 F 8 145 099 913 F
+## 9 129 994 078 8 588 538 577 8 496 368 613
 
-## internes et subventions à redistribuer)
+internes et subventions à redistribuer)
 
-## Résultat net 27 791 889 F - 186 528 672 F 69 094 051 F
+## Dont amortissement de la réserve budgétaire prévue
+
+## 118 946 709
+
+## par l'art. 6A de la LGAF
+
+## Excédent de charges (art.3 al.2 LBu-2020) - 584 564 035 27 791 889 221 645 313
+
+## Résultat net avant amortissement de la - 465 617 326 27 791 889 221 645 313 réserve budgétaire (art.3 al.3 LBu-2020)
 
 ## Investissement
 
-## Recettes 27 234 413 F 23 610 474 F 29 706 003 F
+## Recettes 31 977 713 27 234 413 47 064 922 
 
-## Dépenses 784 529 668 F 750 254 344 F 629 674 746 F
+## Dépenses 731 042 670 784 529 668 519 827 966 
 
-## Investissements nets 757 295 255 F 726 643 870 F 599 968 743 F
+## Investissements nets (art.4 al.2 LBu-2020) 699 064 957 757 295 255 472 763 044
 
-## Il s’agit des investissements hors prêts ordinaires et hors location financement.
+Il s’agit des investissements hors prêts à caractère général.
 
 ## Investissement (Prêts)
 
-## Recettes 3 636 354 F 5 316 249 F 2 646 554 F
+## Recettes 2 195 519 3 636 354 4 974 594 
 
-## Dépenses 40 370 000 F 40 060 000 F 9 898 601 F
+## Dépenses 37 980 000 40 370 000 16 764 013 
 
-## Investissements nets 36 733 646 F 34 743 751 F 7 252 047 F
+## Investissements nets 35 784 481 36 733 646 11 789 419

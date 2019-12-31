@@ -4,7 +4,7 @@ nr: "I 1 60"
 title: "Loi sur le tourisme"
 short: "LTour"
 link: "https://www.lexfind.ch/fe/de/tol/31512"
-version_date: "2016-01-01"
+version_date: "2020-01-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
@@ -26,7 +26,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 1 La présente loi a pour but de favoriser la promotion et le développement du tourisme. 2 Elle vise notamment :
 
-- a) à développer un tourisme de qualité correspondant à la demande, mettant en valeur les richesses naturelles et historiques, les événements culturels et sportifs ainsi que les traditions du canton de Genève;
+- a) à développer un tourisme de qualité correspondant à la demande, mettant en valeur les richesses naturelles, culturelles, agricoles, historiques et industrielles, les événements culturels et sportifs ainsi que les traditions du canton de Genève;(16)
 - b) à stimuler la promotion du tourisme pour Genève;
 - c) à soutenir l’économie par le développement du tourisme.
 
@@ -41,7 +41,7 @@ Les organismes chargés du tourisme sont :
 
 ### Art. 3 Principes <a id="art-3"></a>
 
-1 La fondation de droit privé est organisée conformément aux articles 80 à 89 du code civil suisse, du 10 décembre 1907. Elle est déclarée d’utilité publique. (11) 2 Ses statuts sont soumis à l’approbation du Conseil d’Etat. 3 L’Etat, la Ville de Genève, l’Association des communes genevoises, les milieux du tourisme ainsi que les milieux économiques concernés sont représentés au sein des instances dirigeantes de la fondation. La représentation des milieux du tourisme est majoritaire.(11) 4 La fondation soumet chaque année un rapport de gestion au Conseil d’Etat; celui-ci est transmis au Grand Conseil pour information. (11) 5 La fondation est soumise aux contrôles institués par la loi sur la surveillance de l’Etat, du 13 mars 2014. (13) 6 La fondation veille à une utilisation rationnelle et efficace des ressources mises à sa disposition. (11) 7 L’application de l’article 84 du code civil suisse demeure réservée. (11)
+1 La fondation de droit privé est organisée conformément aux articles 80 à 89 du code civil suisse, du 10 décembre 1907. Elle est déclarée d’utilité publique. (11) 2 Ses statuts sont soumis à l’approbation du Conseil d’Etat. 3 L’Etat, la Ville de Genève, l’Association des communes genevoises, les milieux du tourisme, des experts de la promotionainsi que les milieux économiques concernés sont représentés au sein des instances dirigeantes de la fondation. La représentation des milieux du tourisme est majoritaire.(16) 4 La fondation soumet chaque année un rapport de gestion au Conseil d’Etat; celui-ci est transmis au Grand Conseil pour information. (11) 5 La fondation est soumise aux contrôles institués par la loi sur la surveillance de l’Etat, du 13 mars 2014. (13) 6 La fondation veille à une utilisation rationnelle et efficace des ressources mises à sa disposition. (11) 7 L’application de l’article 84 du code civil suisse demeure réservée. (11)
 
 ### Art. 4 Tâches <a id="art-4"></a>
 
@@ -55,7 +55,11 @@ Les organismes chargés du tourisme sont :
 - f) d’encourager toutes les actions de développement et de promotion du tourisme, qu’elles émanent d’entités publiques ou privées, et de les coordonner; (11)
 - g) de mettre en œuvre une politique active de promotion touristique de Genève, en Suisse et à l’étranger; (11)
 - h) de veiller au développement coordonné des activités et de la promotion touristique à l’échelle régionale, nationale et internationale; (11)
-- i) de décider de l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du tourisme. (11) 2 Les décisions de la fondation prises en application de l’alinéa 1, lettre i, sont définitives. (11) 3 La fondation tient compte, dans l’accomplissement de ses tâches, des exigences liées au développement durable. (11)
+- i) de décider de l’octroi d’une aide financière à des projets privés ou publics en faveur du développement du tourisme. (11) 2 Les décisions de la fondation prises en application de l’alinéa 1, lettre i, sont définitives. (11) 3 La fondation tient compte, dans l’accomplissement de ses tâches, des exigences liées au développement durable et aux nouvelles technologies. (16) 4 La fondation tient compte, dans l’établissement de son budget, des exigences posées par le Conseil d’Etat concernant l’utilisation des produits des taxes de séjour et de tourisme. Les modalités de ce contrôle peuvent être définies dans une convention conclue entre l’Etat de Genève et la fondation.(16)
+
+### Art. 4A(16) Collaboration régionale <a id="art-4a"></a>
+
+La fondation collabore avec des organismes chargés de tâches similaires ayant leur siège dans la région à condition que les projets soient cofinancés, en principe à part égale, par la fondation et l’organisme collaborant.
 
 ### Art. 5 Ressources <a id="art-5"></a>
 
@@ -88,7 +92,7 @@ La commission a notamment pour tâches :
 
 ### Art. 8 Principe <a id="art-8"></a>
 
-Il est perçu une taxe de séjour, dont le produit est affecté au financement de l'accueil, de l'information et de l'assistance touristiques, ainsi que de manifestations et d'installations directement liées au tourisme, créées pour les hôtes et utiles de manière prépondérante à ceux-ci. Une partie du produit de cette taxe de séjour est également affectée au financement d'un titre de transport valable sur Unireso pour la durée du séjour des touristes; la part en est fixée par le Conseil d'Etat.(5)
+Il est perçu une taxe de séjour, dont le produit est affecté au financement de l'accueil, de l'information et de l'assistance touristiques, ainsi que de manifestations et d'installations directement liées au tourisme, créées pour les hôtes et utiles de manière prépondérante à ceux-ci. Une partie du produit de cette taxe de séjour est également affectée au financement d’un titre de transport valable sur Unireso et à d’autres avantages et offres pour la durée du séjour des touristes; la part en est fixée par le Conseil d’Etat.(16)
 
 ### Art. 9 Assujettissement <a id="art-9"></a>
 
@@ -109,7 +113,7 @@ La taxe de séjour est perçue par personne et par nuitée ou par forfait.
 
 ### Art. 12(5) Taxe par nuitée <a id="art-12"></a>
 
-1 La taxe de séjour, par personne et par nuitée, est comprise entre 1,5 franc et 6 francs, selon la catégorie de l'établissement ou le type d'hébergement. Elle est fixée par le règlement d'application de la présente loi. 2 Le montant de la taxe est adopté par le Conseil d'Etat après consultation des organismes concernés. Il en va de même de toute modification de son montant, à l'exception de l'indexation effectuée en application de l'article 33A.
+1 La taxe de séjour, par personne et par nuitée, fait l’objet d’un tarif unique compris entre 3,5 francs et 5 francs, qui est fixé par le règlement d’application de la présente loi. (16) 2 En dérogation à l’alinéa 1, la taxe de séjour pour les nuitées dans les campings est comprise entre 2 francs et 3 francs. (16) 3 Le montant de la taxe est adopté par le Conseil d'Etat après consultation des organismes concernés. Il en va de même de toute modification de son montant, à l'exception de l'indexation effectuée en application de l'article 33A.(16)
 
 ### Art. 13 Taxes forfaitaires <a id="art-13"></a>
 
@@ -121,11 +125,11 @@ Toute personne assujettie au paiement d’une taxe de séjour forfaitaire s’ac
 
 ### Art. 15 Débiteurs de la taxe <a id="art-15"></a>
 
-1 Est débiteur de la taxe celui qui exploite un établissement hôtelier ou para-hôtelier, une place de camping, une auberge de jeunesse ou toute autre forme d’établissement d’hébergement, ou qui tire profit d’une chose louée. 2 Le débiteur de la taxe de séjour est responsable de son encaissement auprès des hôtes ou des locataires et de son versement à l’autorité de perception. 3 Est en outre débiteur de la taxe, pour lui-même ainsi que pour les membres de sa famille, le propriétaire visé à l’article 13. Il est également responsable du versement de la taxe forfaitaire annuelle à l’autorité de perception.
+1 Est débiteur de la taxe par personne et par nuitée celui qui exploite un établissement hôtelier ou para-hôtelier, une place de camping, une auberge de jeunesse ou toute autre forme d’établissement d’hébergement, ou qui tire profit d’une chose louée.(16) 2 Le débiteur de la taxe de séjour par personne et par nuitée est responsable de son encaissement auprès des hôtes ou des locataires et de son versement à l’autorité de perception.(16) 3 Le débiteur de la taxe par personne et par nuitée peut conclure un accord avec un exploitant de plateforme électronique d’hébergement portant sur l’encaissement par ce dernier de la taxe de séjour par personne et par nuitée auprès du touriste et son versement à l’autorité de perception. Cela présuppose l’existence d’un contrat de prestations entre l’exploitant de plateforme électronique d’hébergement et l’autorité compétente en matière de tourisme.(16) 4 Est en outre débiteur de la taxe, pour lui-même ainsi que pour les membres de sa famille, le propriétaire visé à l’article 13. Il est également responsable du versement de la taxe forfaitaire annuelle à l’autorité de perception.(16)
 
 ### Art. 16 Perception <a id="art-16"></a>
 
-1 Le débiteur de la taxe au sens de l’article 15, alinéa 1, doit verser une fois par trimestre à l’autorité de perception les montants correspondant au nombre de nuitées enregistrées avec un relevé de celles-ci et des taxes perçues. 2 Il établit la liste récapitulative des nuitées enregistrées et des taxes perçues durant l’année civile et la remet à l’autorité de perception jusqu’au 31 janvier de l’année suivante au plus tard. 3 L’autorité de perception contrôle la liste récapitulative. Elle rend une décision de taxation motivée lorsqu’elle s’écarte des indications fournies par le débiteur de la taxe. 4 Le débiteur de la taxe forfaitaire au sens de l’article 15, alinéa 3, remplit chaque année une formule de déclaration. Sur la base de cette formule, l’autorité de perception établit et notifie un bordereau de taxation.
+1 Le débiteur de la taxe par personne et par nuitée ou l’exploitant d’une plateforme électronique d’hébergement doit verser une fois par trimestre à l’autorité de perception les montants correspondant au nombre de nuitées enregistrées avec un relevé de celles-ci et des taxes perçues.(16) 2 Il établit la liste récapitulative des nuitées enregistrées et des taxes perçues durant l’année civile et la remet à l’autorité de perception jusqu’au 31 janvier de l’année suivante au plus tard. 3 L’autorité de perception contrôle la liste récapitulative. Elle rend une décision de taxation motivée lorsqu’elle s’écarte des indications fournies par le débiteur de la taxe. 4 Le débiteur de la taxe forfaitaire au sens de l’article 15, alinéa 4, remplit chaque année une formule de déclaration. Sur la base de cette formule, l’autorité de perception établit et notifie un bordereau de taxation.(16)
 
 ## Chapitre V(11) Taxes de tourisme
 
@@ -137,9 +141,9 @@ Toute personne assujettie au paiement d’une taxe de séjour forfaitaire s’ac
 - c)(5)
 - d) taxe de promotion du tourisme.(5)
 
-### Art. 18(11) Affectation <a id="art-18"></a>
+### Art. 18(16) Affectation <a id="art-18"></a>
 
-Le produit des taxes de tourisme est affecté au développement et à la promotion du tourisme, qui comprend notamment le renforcement de la promotion de Genève à l’étranger ainsi que le renforcement de la collaboration avec d’autres organismes chargés de tâches similaires, au sens de l’article 4, alinéa 1, lettre h.
+Le produit des taxes de tourisme est affecté au développement et à la promotion du tourisme, qui comprend notamment le renforcement de la promotion de Genève à l’étranger ainsi que le renforcement de la collaboration avec d’autres organismes chargés de tâches similaires, au sens des articles 4, alinéa 1, lettre h, et 4A.
 
 ### Art. 19(5) Assujettissement <a id="art-19"></a>
 
@@ -268,3 +272,6 @@ n.t. : 2, chap. II du titre I, 3/1, 3/3, 3/4, 4/1c, 4/1d, 4/2, chap. III du titr
 | 13. n.t. : 3/5 | 13.03.2014 | 01.06.2014 |
 | 14. n.t. : 30/2 | 19.03.2015 | 01.01.2016 |
 | 15. n.t. : 25A/1 | 19.03.2015 | 01.01.2016 |
+| 16. n. : 4/4, 4A, (d. : 12/2 >> 12/3) 12/2, (d. : 15/3 >> 15/4) 15/3; | 22.11.2019 | 01.01.2020 |
+
+n.t. : 1/2a, 3/3, 4/3, 8 phr. 2, 12/1, 15/1, 15/2, 16/1, 16/4, 18
