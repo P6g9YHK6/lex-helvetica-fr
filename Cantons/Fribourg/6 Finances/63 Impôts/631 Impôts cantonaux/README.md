@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [631.14](631.14%20Ordonnance%20concernant%20la%20consultation%20des%20registres%20de%20l%27imp%C3%B4t.md) | Ordonnance concernant la consultation des registres de l'impôt |  | 2002-07-01 | 2002-07-01 ([FR 2002_068](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1597/pdf_file)) |
 | [631.15](631.15%20Ordonnance%20concernant%20le%20d%C3%A9p%C3%B4t%20par%20voie%20%C3%A9lectronique%20de%20la%20d%C3%A9claration%20fiscale%20des%20personnes%E2%80%A6.md) | Ordonnance concernant le dépôt par voie électronique de la déclaration fiscale des personnes physiques |  | 2015-01-01 | 2015-01-01 ([FR 2014_099](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4093/pdf_file)) |
 | [631.16](631.16%20Tarif%20des%20%C3%A9moluments%20du%20Service%20cantonal%20des%20contributions.md) | Tarif des émoluments du Service cantonal des contributions |  | 2014-01-01 | 2018-01-01 ([FR 2017_113](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5053/pdf_file)) |
+| [631.2](631.2%20Loi%20sur%20la%20mise%20en%20%C5%93uvre%20de%20la%20r%C3%A9forme%20fiscale.md) | Loi sur la mise en œuvre de la réforme fiscale |  | 2020-01-01 | 2020-01-01 ([FR 2018_124](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5347/pdf_file)) |
 | [631.31](631.31%20Arr%C3%AAt%C3%A9%20sur%20l%27imposition%20d%27apr%C3%A8s%20la%20d%C3%A9pense.md) | Arrêté sur l'imposition d'après la dépense |  | 2001-01-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
 | [631.32](631.32%20Ordonnance%20relative%20%C3%A0%20la%20perception%20de%20l%27imp%C3%B4t%20%C3%A0%20la%20source.md) | Ordonnance relative à la perception de l'impôt à la source |  | 2006-01-01 | 2019-01-01 ([FR 2018_119](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5337/pdf_file)) |
 | [631.33](631.33%20Arr%C3%AAt%C3%A9%20concernant%20l%27imposition%20des%20immeubles%20non%20agricoles.md) | Arrêté concernant l'imposition des immeubles non agricoles |  | 1993-01-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
