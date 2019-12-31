@@ -8,9 +8,9 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [941.01](941.01%20Loi%20sur%20la%20police%20du%20commerce%20%28LPCom%29.md) | Loi sur la police du commerce | LPCom | 2004-01-01 | 2019-01-01 |
-| [941.010](941.010%20R%C3%A8glement%20de%20police%20du%20commerce%20%28RCom%29.md) | Règlement de police du commerce | RCom | 2004-01-01 | 2017-01-01 |
-| [941.011](941.011%20Loi%20sur%20les%20heures%20d%27ouverture%20des%20commerces%20%28LHOCom%29.md) | Loi sur les heures d'ouverture des commerces | LHOCom | 2014-04-01 | 2014-04-01 |
+| [941.01](941.01%20Loi%20sur%20la%20police%20du%20commerce%20%28LPCom%29.md) | Loi sur la police du commerce | LPCom | 2004-01-01 | 2020-01-01 |
+| [941.010](941.010%20R%C3%A8glement%20de%20police%20du%20commerce%20%28RCom%29.md) | Règlement de police du commerce | RCom | 2004-01-01 | 2020-01-01 |
+| [941.011](941.011%20Loi%20sur%20les%20heures%20d%27ouverture%20des%20commerces%20%28LHOCom%29.md) | Loi sur les heures d'ouverture des commerces | LHOCom | 2014-04-01 | 2020-01-01 |
 | [941.011.1](941.011.1%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20heures%20d%27ouverture%20des%20commerces%20%28RELHOCom%29.md) | Règlement d'exécution de la loi sur les heures d'ouverture des commerces | RELHOCom | 2014-12-10 | 2017-01-01 |
 | [941.012.1](941.012.1%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20l%27autorit%C3%A9%20comp%C3%A9tente%20en%20mati%C3%A8re%20de%20cr%C3%A9dit%20%C3%A0%20la%20consommation.md) | Arrêté désignant l'autorité compétente en matière de crédit à la consommation |  | 2004-01-01 | 2013-08-01 |
 | [941.013](941.013%20R%C3%A8glement%20concernant%20les%20distributeurs%20et%20les%20appareils%20automatiques.md) | Règlement concernant les distributeurs et les appareils automatiques |  | 1997-04-01 | 2013-08-01 |
