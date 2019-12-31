@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [411.0.1](411.0.1%20Loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28loi%20scolaire%2C%20LS%29.md) | Loi sur la scolarité obligatoire | loi scolaire, LS | 1986-08-01 | 2019-08-01 ([FR 2019_020](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5433/pdf_file)) |
+| [411.0.1](411.0.1%20Loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28loi%20scolaire%2C%20LS%29.md) | Loi sur la scolarité obligatoire | loi scolaire, LS | 1986-08-01 | 2020-01-01 ([FR 2019_020](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5433/pdf_file)) |
 | [411.0.11](411.0.11%20R%C3%A8glement%20de%20la%20loi%20sur%20la%20scolarit%C3%A9%20obligatoire%20%28RLS%29.md) | Règlement de la loi sur la scolarité obligatoire | RLS | 1987-08-01 | 2019-08-01 ([FR 2019_075](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5629/pdf_file)) |
 | [411.0.16](411.0.16%20Ordonnance%20fixant%20des%20montants%20maximaux%20factur%C3%A9s%20dans%20le%20cadre%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Ordonnance fixant des montants maximaux facturés dans le cadre de la scolarité obligatoire |  | 2016-08-01 | 2016-08-01 ([FR 2016_062](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4579/pdf_file)) |
 | [411.0.17](411.0.17%20Ordonnance%20fixant%20les%20arrondissements%20pour%20l%27inspection%20des%20%C3%A9coles%20primaires%20et%20des%20%C3%A9coles%20du%20cycle%E2%80%A6.md) | Ordonnance fixant les arrondissements pour l'inspection des écoles primaires et des écoles du cycle d'orientation |  | 2015-08-01 | 2015-08-01 ([FR 2015_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4199/pdf_file)) |
