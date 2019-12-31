@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [512.15](512.15%20Ordonnance%20concernant%20l%27instruction%20pr%C3%A9militaire%20%28OInstr%20pr%C3%A9m%29.md) | Ordonnance du 26 novembre 2003 concernant l'instruction prémilitaire (OInstr prém) | OInstr pré | 2004-01-01 | 2004-01-01 ([RO 2003 4599](https://fedlex.data.admin.ch/eli/oc/2003/678)) |
+| [512.15](512.15%20Ordonnance%20concernant%20l%27instruction%20pr%C3%A9militaire%20%28OInstr%20pr%C3%A9m%29.md) | Ordonnance du 26 novembre 2003 concernant l'instruction prémilitaire (OInstr prém) | OInstr pré | 2004-01-01 | 2020-01-01 ([RO 2019 4307](https://fedlex.data.admin.ch/eli/oc/2019/745)) |
 | [512.151](512.151%20Ordonnance%20du%20DDPS%20concernant%20l%27instruction%20pr%C3%A9militaire%20%28OInstr%20pr%C3%A9m%20DDPS%29.md) | Ordonnance du DDPS du 28 novembre 2003 concernant l'instruction prémilitaire (OInstr prém DDPS) | OInstr prém DDPS | 2004-01-01 | 2020-01-01 ([RO 2017 7403](https://fedlex.data.admin.ch/eli/oc/2017/809)) |
