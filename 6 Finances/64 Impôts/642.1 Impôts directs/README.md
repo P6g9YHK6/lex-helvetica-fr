@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -28,5 +28,6 @@
 | [642.132](642.132%20Ordonnance%20sur%20les%20mesures%20sp%C3%A9ciales%20d%27enqu%C3%AAte%20de%20l%27Administration%20f%C3%A9d%C3%A9rale%20des%20contributions.md) | Ordonnance du 31 août 1992 sur les mesures spéciales d'enquête de l'Administration fédérale des contributions |  | 1995-01-01 | 1995-01-01 ([RO 1992 1799](https://fedlex.data.admin.ch/eli/oc/1992/1799_1799_1799)) |
 | [642.14](642.14%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27harmonisation%20des%20imp%C3%B4ts%20directs%20des%20cantons%20et%20des%20communes%20%28LHID%29.md) | Loi fédérale du 14 décembre 1990 sur l'harmonisation des impôts directs des cantons et des communes (LHID) | LHID | 1993-01-01 | 2020-01-01 ([RO 2019 2413](https://fedlex.data.admin.ch/eli/oc/2019/448)) |
 | [642.141](642.141%20Ordonnance%20sur%20l%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27harmonisation%20des%20imp%C3%B4ts%20directs%20dans%E2%80%A6.md) | Ordonnance du 9 mars 2001 sur l'application de la loi fédérale sur l'harmonisation des impôts directs dans les rapports intercantonaux |  | 2001-01-01 | 2014-01-01 ([RO 2013 2773](https://fedlex.data.admin.ch/eli/oc/2013/569)) |
+| [642.142.2](642.142.2%20Ordonnance%20relative%20%C3%A0%20la%20d%C3%A9duction%20fiscale%20pour%20autofinancement%20des%20personnes%20morales.md) | Ordonnance du 13 novembre 2019 relative à la déduction fiscale pour autofinancement des personnes morales |  | 2020-01-01 | 2020-01-01 ([RO 2019 3869](https://fedlex.data.admin.ch/eli/oc/2019/700)) |
 | [642.15](642.15%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20soci%C3%A9t%C3%A9s%20de%20capital-risque.md) | Loi fédérale du 8 octobre 1999 sur les sociétés de capital-risque |  | 2000-05-01 | 2007-01-01 ([RO 2006 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)) |
 | [642.151](642.151%20Ordonnance%20sur%20les%20soci%C3%A9t%C3%A9s%20de%20capital-risque%20%28OSCR%29.md) | Ordonnance du 5 avril 2000 sur les sociétés de capital-risque (OSCR) | OSCR | 2000-05-01 | 2000-05-01 ([RO 2000 1023](https://fedlex.data.admin.ch/eli/oc/2000/158)) |
