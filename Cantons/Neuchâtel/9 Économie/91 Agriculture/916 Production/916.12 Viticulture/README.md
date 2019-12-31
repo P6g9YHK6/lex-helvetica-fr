@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -13,6 +13,5 @@
 | [916.120.1](916.120.1%20Arr%C3%AAt%C3%A9%20concernant%20l%27appellation%20d%27origine%20contr%C3%B4l%C3%A9e%20des%20vins%20de%20Neuch%C3%A2tel.md) | Arrêté concernant l'appellation d'origine contrôlée des vins de Neuchâtel |  | 2002-09-18 | 2016-06-20 |
 | [916.120.10](916.120.10%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20tenue%20du%20registre%20des%20vignes%20pour%20la%20gestion%20des%20droits%20de%20production.md) | Arrêté relatif à la tenue du registre des vignes pour la gestion des droits de production |  | 2004-09-27 | 2013-08-01 |
 | [916.120.11](916.120.11%20Arr%C3%AAt%C3%A9%20sur%20l%27organisation%20et%20le%20fonctionnement%20d%27une%20commission%20de%20d%C3%A9gustation%20des%20vins%E2%80%A6%20%28AOC%29.md) | Arrêté sur l'organisation et le fonctionnement d'une commission de dégustation des vins d'appellation d'origine contrôlée (AOC) |  | 2002-03-01 | 2013-08-01 |
-| [916.120.4](916.120.4%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20l%27inventaire%20annuel%20des%20stocks%20de%20vins%20dans%20les%20encavages%20neuch%C3%A2telois.md) | Arrêté relatif à l'inventaire annuel des stocks de vins dans les encavages neuchâtelois |  | 2003-12-17 | 2013-08-01 |
 | [916.120.5](916.120.5%20Arr%C3%AAt%C3%A9%20sur%20l%27organisation%20et%20le%20fonctionnement%20d%27une%20commission%20d%27experts%20en%20mati%C3%A8re%20de%20cadastre%E2%80%A6.md) | Arrêté sur l'organisation et le fonctionnement d'une commission d'experts en matière de cadastre viticole |  | 1999-06-21 | 2013-08-01 |
 | [916.120.6](916.120.6%20Arr%C3%AAt%C3%A9%20relatif%20au%20blocage-financement%20des%20vins%20issus%20de%20la%20r%C3%A9colte%202019.md) | Arrêté relatif au blocage-financement des vins issus de la récolte 2019 |  | 2013-11-01 | 2019-11-27 |
