@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [954.1](954.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20%C3%A9tablissements%20financiers%20%28LEFin%29.md) | Loi fédérale du 15 juin 2018 sur les établissements financiers (LEFin) | LEFin | 2020-01-01 | 2020-01-01 ([RO 2018 5247](https://fedlex.data.admin.ch/eli/oc/2018/801)) |
 | [954.11](954.11%20Ordonnance%20sur%20les%20%C3%A9tablissements%20financiers%20%28OEFin%29.md) | Ordonnance du 6 novembre 2019 sur les établissements financiers (OEFin) | OEFin | 2020-01-01 | 2020-01-01 ([RO 2019 4633](https://fedlex.data.admin.ch/eli/oc/2019/763)) |
 | [954.195.1](954.195.1%20Ordonnance%20de%20la%20Commission%20des%20OPA%20sur%20les%20offres%20publiques%E2%80%A6%20%28Ordonnance%20sur%20les%20OPA%2C%20OOPA%29.md) | Ordonnance de la Commission des OPA du 21 août 2008 sur les offres publiques d'acquisition (Ordonnance sur les OPA, OOPA) | OOPA | 2009-01-01 | 2016-01-01 ([RO 2015 5319](https://fedlex.data.admin.ch/eli/oc/2015/851)) |
 | [954.195.2](954.195.2%20R%C3%A8glement%20de%20la%20Commission%20des%20offres%20publiques%20d%27acquisition%20%28R-COPA%29.md) | Règlement de la Commission des offres publiques d'acquisition du 21 août 2008 (R-COPA) | R-COPA | 2009-01-01 | 2016-01-01 ([RO 2015 5335](https://fedlex.data.admin.ch/eli/oc/2015/852)) |
