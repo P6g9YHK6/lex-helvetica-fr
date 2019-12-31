@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [550.12](550.12%20Ordonnance%20sur%20les%20mesures%20visant%20au%20maintien%20de%20la%20s%C3%BBret%C3%A9%20int%C3%A9rieure%20et%20sur%20le%20renseignement.md) | Ordonnance sur les mesures visant au maintien de la sûreté intérieure et sur le renseignement |  | 2002-06-01 | 2012-01-01 ([FR 2012_006](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3339/pdf_file)) |
+| [550.12](550.12%20Ordonnance%20sur%20les%20mesures%20visant%20au%20maintien%20de%20la%20s%C3%BBret%C3%A9%20int%C3%A9rieure%20et%20sur%20le%20renseignement.md) | Ordonnance sur les mesures visant au maintien de la sûreté intérieure et sur le renseignement |  | 2002-06-01 | 2020-01-01 ([FR 2019_065](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5565/pdf_file)) |
 | [550.2](550.2%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20relative%20%C3%A0%20la%20mise%20en%20oeuvre%2C%20%C3%A0%20l%E2%80%99application%E2%80%A6.md) | Convention entre la Confédération et les cantons relative à la mise en oeuvre, à l’application et au développement de l’acquis de Schengen et de Dublin |  | 2009-04-01 | 2009-04-01 ([FR 2008_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/841/pdf_file)) |
