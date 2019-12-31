@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [923.1](923.1%20Loi%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | Loi sur la pêche | LPêche | 1979-11-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [923.12](923.12%20R%C3%A8glement%20concernant%20l%E2%80%99exercice%20de%20la%20p%C3%AAche%20conc%C3%A9d%C3%A9%20par%20permis%20en%202019%2C%202020%20et%202021%20%28RP%C3%AAche%29.md) | Règlement concernant l’exercice de la pêche concédé par permis en 2019, 2020 et 2021 | RPêche | 2004-01-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
+| [923.13](923.13%20Ordonnance%20sur%20l%27aide%20financi%C3%A8re%20d%27urgence%20aux%20p%C3%AAcheurs%20professionnels%20pour%20les%20ann%C3%A9es%202020%2C%202021%E2%80%A6.md) | Ordonnance sur l'aide financière d'urgence aux pêcheurs professionnels pour les années 2020, 2021 et 2022 |  | 2020-01-01 | 2020-01-01 ([FR 2020_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5999/pdf_file)) |
 | [923.15](923.15%20Ordonnance%20fixant%20les%20conditions%20de%20mise%20aux%20ench%C3%A8res%20et%20d%27affermage%20des%20lots%20de%20p%C3%AAche%20pour%E2%80%A6%20%28OAff%29.md) | Ordonnance fixant les conditions de mise aux enchères et d'affermage des lots de pêche pour la période 2016–2021 | OAff | 2004-01-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [923.17](923.17%20Ordonnance%20d%C3%A9terminant%20les%20cours%20d%27eau%20affect%C3%A9s%20%C3%A0%20l%27%C3%A9levage%20pour%20la%20p%C3%A9riode%202016%E2%80%932021%20%28OElevage%29.md) | Ordonnance déterminant les cours d'eau affectés à l'élevage pour la période 2016–2021 | OElevage | 2004-01-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [923.171](923.171%20Ordonnance%20DIAF%20concernant%20les%20cours%20d%27eau%20mis%20%C3%A0%20la%20disposition%20de%20soci%C3%A9t%C3%A9s%20de%20p%C3%AAche%20pour%20l%27%C3%A9levage%E2%80%A6.md) | Ordonnance DIAF concernant les cours d'eau mis à la disposition de sociétés de pêche pour l'élevage durant les années 2016–2021 |  | 2004-01-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
