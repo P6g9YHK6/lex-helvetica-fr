@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [770.1](770.1%20Loi%20sur%20l%27%C3%A9nergie%20%28LEn%29.md) | Loi sur l'énergie | LEn | 2000-10-01 | 2013-08-01 ([FR 2013_033](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3681/pdf_file)) |
+| [770.1](770.1%20Loi%20sur%20l%27%C3%A9nergie%20%28LEn%29.md) | Loi sur l'énergie | LEn | 2000-10-01 | 2020-01-01 ([FR 2019_059](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5539/pdf_file)) |
 | [770.11](770.11%20R%C3%A8glement%20sur%20l%27%C3%A9nergie%20%28REn%29.md) | Règlement sur l'énergie | REn | 2001-03-01 | 2017-01-01 ([FR 2016_136](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4737/pdf_file)) |
 | [770.21](770.21%20Ordonnance%20relative%20au%20plan%20sectoriel%20de%20l%27%C3%A9nergie.md) | Ordonnance relative au plan sectoriel de l'énergie |  | 2002-03-01 | 2012-01-01 ([FR 2011_135](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3281/pdf_file)) |
 | [770.32](770.32%20Ordonnance%20sur%20le%20contr%C3%B4le%20obligatoire%20des%20installations%20de%20combustion%20%28OCIC%29.md) | Ordonnance sur le contrôle obligatoire des installations de combustion | OCIC | 1986-04-01 | 2013-01-01 ([FR 2012_110](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3565/pdf_file)) |
