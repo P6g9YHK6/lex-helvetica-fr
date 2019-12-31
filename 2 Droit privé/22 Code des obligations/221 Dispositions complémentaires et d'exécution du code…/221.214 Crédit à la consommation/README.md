@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
 
 ## Actes
 
@@ -10,4 +10,5 @@
 |---|---|---|---|---|
 | [221.214.1](221.214.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20le%20cr%C3%A9dit%20%C3%A0%20la%20consommation%20%28LCC%29.md) | Loi fédérale du 23 mars 2001 sur le crédit à la consommation (LCC) | LCC | 2003-01-01 | 2019-04-01 ([RO 2017 7317](https://fedlex.data.admin.ch/eli/oc/2017/796)) |
 | [221.214.11](221.214.11%20Ordonnance%20relative%20%C3%A0%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20cr%C3%A9dit%20%C3%A0%20la%20consommation%20%28OLCC%29.md) | Ordonnance du 6 novembre 2002 relative à la loi fédérale sur le crédit à la consommation (OLCC) | OLCC | 2003-01-01 | 2019-04-01 ([RO 2018 5229](https://fedlex.data.admin.ch/eli/oc/2018/799)) |
-| [221.214.111](221.214.111%20Ordonnance%20du%20DFJP%20sur%20le%20taux%20d%27int%C3%A9r%C3%AAt%20maximal%20pour%20les%20cr%C3%A9dits%20%C3%A0%20la%20consommation.md) | Ordonnance du DFJP du 7 novembre 2018 sur le taux d'intérêt maximal pour les crédits à la consommation |  | 2019-01-01 | 2019-01-01 ([RO 2018 4581](https://fedlex.data.admin.ch/eli/oc/2018/720)) |
+| [221.214.111](221.214.111%20Ordonnance%20du%20DFJP%20sur%20le%20taux%20d%27int%C3%A9r%C3%AAt%20maximal%20pour%20les%20cr%C3%A9dits%20%C3%A0%20la%20consommation%20%282018%29.md) | Ordonnance du DFJP du 7 novembre 2018 sur le taux d'intérêt maximal pour les crédits à la consommation |  | 2019-01-01 | - |
+| [221.214.111](221.214.111%20Ordonnance%20du%20DFJP%20sur%20le%20taux%20d%27int%C3%A9r%C3%AAt%20maximal%20pour%20les%20cr%C3%A9dits%20%C3%A0%20la%20consommation.md) | Ordonnance du DFJP du 10 novembre 2019 sur le taux d'intérêt maximal pour les crédits à la consommation |  | 2020-01-01 | 2020-01-01 ([RO 2019 3697](https://fedlex.data.admin.ch/eli/oc/2019/671)) |
