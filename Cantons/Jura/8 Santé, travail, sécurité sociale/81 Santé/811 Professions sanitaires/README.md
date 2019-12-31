@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [811.111](811.111%20Ordonnance%20concernant%20l%27exercice%20des%20professions%20de%20m%C3%A9decin%2C%20de%20dentiste%2C%20de%20chiropraticien%E2%80%A6.md) | Ordonnance concernant l'exercice des professions de médecin, de dentiste, de chiropraticien et de vétérinaire |  | 1994-01-01 | 2007-12-01 |
-| [811.211](811.211%20Ordonnance%20concernant%20le%20service%20ambulancier.md) | Ordonnance concernant le service ambulancier |  | 1994-01-01 | 2011-03-01 |
+| [811.211](811.211%20Ordonnance%20concernant%20le%20service%20ambulancier.md) | Ordonnance concernant le service ambulancier |  | 1994-01-01 | 2020-01-01 |
 | [811.212](811.212%20Ordonnance%20concernant%20l%27exercice%20de%20la%20profession%20de%20chef%20de%20laboratoire%20d%27analyses%20m%C3%A9dicales.md) | Ordonnance concernant l'exercice de la profession de chef de laboratoire d'analyses médicales |  | 1997-01-01 | 1997-01-01 |
 | [811.213](811.213%20Ordonnance%20concernant%20l%27exercice%20des%20professions%20de%20la%20sant%C3%A9.md) | Ordonnance concernant l'exercice des professions de la santé |  | 1995-01-01 | 2007-12-01 |
 | [811.821](811.821%20Arr%C3%AAt%C3%A9%20portant%20cr%C3%A9ation%20de%20I%E2%80%99Ecole%20de%20soins%20infirmiers%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura.md) | Arrêté portant création de I’Ecole de soins infirmiers de la République et Canton du Jura |  | 2005-01-01 | 2006-09-01 |
