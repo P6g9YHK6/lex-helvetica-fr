@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [954.11](954.11%20Ordonnance%20sur%20les%20bourses%20et%20le%20commerce%20des%20valeurs%20mobili%C3%A8res%20%28Ordonnance%20sur%20les%20bourses%2C%20OBVM%29%20%281996%29.md) | Ordonnance du 2 décembre 1996 sur les bourses et le commerce des valeurs mobilières (Ordonnance sur les bourses, OBVM) | OBVM | 1997-02-01 | 2017-08-15 ([RO 2013 1111](https://fedlex.data.admin.ch/eli/oc/2013/251)) |
+| [954.11](954.11%20Ordonnance%20sur%20les%20%C3%A9tablissements%20financiers%20%28OEFin%29.md) | Ordonnance du 6 novembre 2019 sur les établissements financiers (OEFin) | OEFin | 2020-01-01 | 2020-01-01 ([RO 2019 4633](https://fedlex.data.admin.ch/eli/oc/2019/763)) |
 | [954.195.1](954.195.1%20Ordonnance%20de%20la%20Commission%20des%20OPA%20sur%20les%20offres%20publiques%E2%80%A6%20%28Ordonnance%20sur%20les%20OPA%2C%20OOPA%29.md) | Ordonnance de la Commission des OPA du 21 août 2008 sur les offres publiques d'acquisition (Ordonnance sur les OPA, OOPA) | OOPA | 2009-01-01 | 2016-01-01 ([RO 2015 5319](https://fedlex.data.admin.ch/eli/oc/2015/851)) |
 | [954.195.2](954.195.2%20R%C3%A8glement%20de%20la%20Commission%20des%20offres%20publiques%20d%27acquisition%20%28R-COPA%29.md) | Règlement de la Commission des offres publiques d'acquisition du 21 août 2008 (R-COPA) | R-COPA | 2009-01-01 | 2016-01-01 ([RO 2015 5335](https://fedlex.data.admin.ch/eli/oc/2015/852)) |
