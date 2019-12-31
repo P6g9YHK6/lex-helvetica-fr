@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [732.1](732.1%20Loi%20sur%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%28LENu%29.md) | Loi du 21 mars 2003 sur l'énergie nucléaire (LENu) | LENu | 2005-01-01 | 2018-01-01 ([RO 2017 6839](https://fedlex.data.admin.ch/eli/oc/2017/762)) |
+| [732.1](732.1%20Loi%20sur%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%28LENu%29.md) | Loi du 21 mars 2003 sur l'énergie nucléaire (LENu) | LENu | 2005-01-01 | 2020-01-01 ([RO 2019 4211](https://fedlex.data.admin.ch/eli/oc/2019/723)) |
 | [732.11](732.11%20Ordonnance%20sur%20l%27%C3%A9nergie%20nucl%C3%A9aire%20%28OENu%29.md) | Ordonnance du 10 décembre 2004 sur l'énergie nucléaire (OENu) | OENu | 2005-02-01 | 2019-02-01 ([RO 2019 183](https://fedlex.data.admin.ch/eli/oc/2019/27)) |
 | [732.112.1](732.112.1%20Ordonnance%20du%20DETEC%20sur%20les%20hypoth%C3%A8ses%20de%20risque%20et%20sur%20les%20mesures%20de%20s%C3%BBret%C3%A9%20pour%20les%20installations%E2%80%A6.md) | Ordonnance du DETEC du 16 avril 2008 sur les hypothèses de risque et sur les mesures de sûreté pour les installations et les matières nucléaires |  | 2008-05-01 | 2008-05-01 ([RO 2008 1813](https://fedlex.data.admin.ch/eli/oc/2008/268)) |
 | [732.112.2](732.112.2%20Ordonnance%20du%20DETEC%20sur%20les%20hypoth%C3%A8ses%20de%20risque%20et%20sur%20l%27%C3%A9valuation%20de%20la%20protection%20contre%E2%80%A6.md) | Ordonnance du DETEC du 17 juin 2009 sur les hypothèses de risque et sur l'évaluation de la protection contre les défaillances dans les installations nucléaires |  | 2009-08-01 | 2019-02-01 ([RO 2019 187](https://fedlex.data.admin.ch/eli/oc/2019/28)) |
