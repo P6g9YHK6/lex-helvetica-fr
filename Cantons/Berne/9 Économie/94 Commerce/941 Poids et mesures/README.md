@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [941.11](941.11%20Ordonnance%20sur%20les%20poids%20et%20mesures%20%28OPM%29.md) | Ordonnance sur les poids et mesures | OPM | 2003-05-01 | 2019-01-01 ([BE 18-101](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3317/pdf_file)) |
+| [941.11](941.11%20Ordonnance%20sur%20les%20poids%20et%20mesures%20%28OPM%29.md) | Ordonnance sur les poids et mesures | OPM | 2003-05-01 | 2020-01-01 ([BE 19-068](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3465/pdf_file)) |
