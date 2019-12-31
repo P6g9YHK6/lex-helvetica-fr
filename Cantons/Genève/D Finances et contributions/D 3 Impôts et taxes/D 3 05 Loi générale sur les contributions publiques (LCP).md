@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2019-11-09"
+version_date: "2020-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -14,7 +14,7 @@ source_format: "pdf"
 
 Tableau historique
 
-du 9 novembre 1887 (a)
+du 9 novembre 1887(a)
 
 (Entrée en vigueur : 14 décembre 1887)
 
@@ -89,7 +89,7 @@ Il est perçu, chaque année, dans le canton de Genève :
 - a) des immeubles propriété du canton, des communes et de leurs établissements; toutefois, les communes et les fondations de droit public doivent l'impôt sur les immeubles locatifs ou loués qu'elles possèdent;
 - b) des immeubles des personnes morales exonérées selon l'article 9, alinéa 1, lettres f et g, de la loi sur l'imposition des personnes morales, du 23 septembre 1994, qui sont directement affectés à leur but de service public, d'utilité publique ou cultuel.(224)
 
-2 Cet impôt est perçu sur la valeur des immeubles, telle qu'elle résulte des estimations faites conformément à l'article 50 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, sans la diminution fixée à la lettre e de cet article et sans défalcation d'aucune dette.(231) 3 L’impôt est réduit à ½‰ pour les propriétés exclusivement agricoles appartenant à un propriétaire dont la fortune immobilière ne dépasse pas 25 000 francs. 4 Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité pour le canton ou peut être considéré d’intérêt général. Débiteur de l’impôt 5 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier à l’office du registre foncier (251) à la date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article 656, alinéa 2, du code civil suisse.(225) 6 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (203) 7 Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale, le dernier état locatif annuel connu sera retenu. (203)
+2 Cet impôt est perçu sur la valeur des immeubles, telle qu'elle résulte des estimations faites conformément à l'article 50 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, sans la diminution fixée à la lettre e de cet article et sans défalcation d'aucune dette.(231) 3 L’impôt est réduit à ½‰ pour les propriétés exclusivement agricoles appartenant à un propriétaire dont la fortune immobilière ne dépasse pas 25 000 francs. 4 Il est également réduit à ½‰ pour les terrains improductifs dont le maintien constitue un élément de prospérité pour le canton ou peut être considéré d’intérêt général. 5 L'impôt est dû par la personne inscrite comme propriétaire ou usufruitier à l’office du registre foncier (251) à la date du 31 décembre de la période fiscale. Sont réservés les cas prévus par l'article 656, alinéa 2, du code civil suisse.(225) Valeur déterminante 6 L’impôt est calculé au 31 décembre de la période fiscale sur la valeur des immeubles à cette date. (203) 7 Pour les immeubles locatifs, en l’absence d’un état locatif annuel produit au 31 décembre de la période fiscale, le dernier état locatif annuel connu sera retenu. (203)
 
 ##### Art. 77 Immeubles appartenant à des personnes morales <a id="art-77"></a>
 
@@ -251,11 +251,11 @@ Dans les constitutions de rentes viagères et pensions créées à titre gratuit
 |---|---|---|
 | 13 | » | de 45 à 49 ans |
 | 11½ | » | de 50 à 54 ans |
-| » | de 55 à 59 ans |
-| 8½ | de 60 à 64 ans |
-| 7 | de 65 à 69 ans |
-| 5½ | de 70 à 74 ans |
-| 4 | de 75 à 79 ans |
+| 10 | » | de 55 à 59 ans |
+| 8½ | » | de 60 à 64 ans |
+| 7 | » | de 65 à 69 ans |
+| 5½ | » | de 70 à 74 ans |
+| 4 | » | de 75 à 79 ans |
 | 3 | » | de 80 à 84 ans |
 | 2 | » | dès 85 ans et au-dessus. |
 
@@ -303,8 +303,10 @@ Les droits de mutation sont dus sur tous les biens et sommes donnés de son viva
 
 - a) entre parents en ligne directe au premier degré, entre époux lorsqu’il existe à l’ouverture de la succession des enfants ou descendants provenant de leur mariage :
 
-| à 1,50% de à 2,50% de à 3,00% de | 501 fr. à 2 001 fr. à 5 001 fr. à | 2 000 fr. 5 000 fr. 50 000 fr. |
+| à 1,50% de | 501 fr. à | 2 000 fr. |
 |---|---|---|
+| à 2,50% de | 2 001 fr. à | 5 000 fr. |
+| à 3,00% de | 5 001 fr. à | 50 000 fr. |
 | à 3,50% de | 50 001 fr. à | 100 000 fr. |
 | à 4,00% de | 100 001 fr. à | 200 000 fr. |
 | à 4,50% de | 200 001 fr. à | 500 000 fr. |
@@ -321,7 +323,11 @@ Pour les héritiers en ligne directe descendante et ascendante au deuxième degr
 | à 6,00% de | 2 001 fr. à | 5 000 fr. |
 | à 8,00% de | 5 001 fr. à 100 000 fr. |
 
-à 9,00% de 100 001 fr. et au-dessus c) entre frères et soeurs :
+à 9,00% de 100 001 fr. et au-dessus
+
+Frères et soeurs
+
+- c) entre frères et soeurs :
 
 | à 6,00% de | 501 fr. à | 2 000 fr. |
 |---|---|---|
@@ -385,7 +391,7 @@ Les dispositions des articles 97, 100, 101, 102, 104, 106, 107, 108 et 110 conce
 
 ###### Art. 113 <a id="art-113"></a>
 
-1 Les droits sont perçus sur la valeur des choses données à chaque donataire, sans aucune diminution pour les charges imposées au donataire. Donations successives 2 Dans le cas où un même donateur fait plusieurs donations successives à la même personne, le droit sur les donations postérieures est calculé en tenant compte du montant des donations antérieures. Donataire héritier du donateur 3 De même, lorsque le donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le legs mais, dans ce cas, sous déduction des charges qui peuvent avoir été antérieurement imposées au donataire. 4 Toutefois, dans les cas prévus par les deux alinéas précédents, il n’est pas tenu compte des donations antérieures pour le calcul des droits, quand il s’est écoulé un délai de plus de 10 ans depuis la dernière donation.
+1 Les droits sont perçus sur la valeur des choses données à chaque donataire, sans aucune diminution pour les charges imposées au donataire. 2 Dans le cas où un même donateur fait plusieurs donations successives à la même personne, le droit sur les donations postérieures est calculé en tenant compte du montant des donations antérieures. Donataire héritier du donateur 3 De même, lorsque le donataire devient plus tard héritier ou légataire du donateur, il est tenu compte des donations antérieures pour le calcul des droits sur la part héréditaire ou le legs mais, dans ce cas, sous déduction des charges qui peuvent avoir été antérieurement imposées au donataire. 4 Toutefois, dans les cas prévus par les deux alinéas précédents, il n’est pas tenu compte des donations antérieures pour le calcul des droits, quand il s’est écoulé un délai de plus de 10 ans depuis la dernière donation.
 
 ###### Art. 114 Donation par contrat de mariage <a id="art-114"></a>
 
@@ -1023,7 +1029,7 @@ A cet effet, les greffiers doivent fournir au directeur de l’enregistrement, d
 
 ###### Sous-section 5 Règles générales concernant les officiers publics, les fonctionnaires et les parties
 
-###### § 1 Dispositions relatives aux notaires, greffiers, huissiers, préposés aux offices cantonaux des poursuites et des faillites (251) <a id="art-1-3"></a>
+###### § 1 Dispositions relatives aux notaires, greffiers, huissiers, préposés aux offices cantonaux des poursuites et des faillites(251) <a id="art-1-3"></a>
 
 ###### Art. 240 Obligations en matière d’enregistrement <a id="art-240"></a>
 
@@ -1189,7 +1195,7 @@ En cas de retard ou de refus de paiement, il en poursuit la rentrée, soit par l
 
 Le Conseil d’Etat fixe :
 
-- a) l’organisation des bureaux de l’enregistrement;(248) Emoluments de l’office du registre foncier (251)
+- a) l’organisation des bureaux de l’enregistrement;(248) Emoluments de l’office du registre foncier(251)
 - b) les émoluments perçus par l’office du registre foncier(251) pour les divers actes et formalités de son ressort.
 
 ##### Art. 288(248) Conseil d’Etat, pouvoir de transiger <a id="art-288"></a>
@@ -1198,9 +1204,9 @@ Le Conseil d’Etat est autorisé à transiger sur la quotité des amendes encou
 
 ### Titre IV Centimes additionnels cantonaux
 
-#### Art. 289(223) Fixation(252) <a id="art-289"></a>
+#### Art. 289(223) Fixation(253) <a id="art-289"></a>
 
-1 La loi sur les centimes additionnels cantonaux, du 13 septembre 2019, décrète s’il y a lieu de percevoir des centimes additionnels au profit de l’Etat; elle détermine sur quels impôts et sur quelles taxes ils doivent être perçus et en fixe la quotité.(252) 2 Il n'est pas perçu de centimes additionnels cantonaux sur l'impôt sur le capital des nouvelles entreprises organisées sous forme de sociétés de capitaux, au sens de l'article 1, alinéa 2, lettre a, de la loi sur l’imposition des personnes morales, du 23 septembre 1994; la durée de l'allégement est de 3 ans. 3 Le Conseil d'Etat fixe les modalités d'application des dispositions de l'alinéa 2.
+1 La loi sur les centimes additionnels cantonaux, du 13 septembre 2019, décrète s’il y a lieu de percevoir des centimes additionnels au profit de l’Etat; elle détermine sur quels impôts et sur quelles taxes ils doivent être perçus et en fixe la quotité.(253) 2 Il n'est pas perçu de centimes additionnels cantonaux sur l'impôt sur le capital des nouvelles entreprises organisées sous forme de sociétés de capitaux, au sens de l'article 1, alinéa 2, lettre a, de la loi sur l’imposition des personnes morales, du 23 septembre 1994; la durée de l'allégement est de 3 ans. 3 Le Conseil d'Etat fixe les modalités d'application des dispositions de l'alinéa 2.
 
 ## 2e partie Impôts communaux
 
@@ -1233,7 +1239,7 @@ Les communes peuvent percevoir des centimes additionnels : A) sur l’impôt can
 - b) sur le capital et le revenu des commerces, industries et entreprises qu’elles exploitent dans la commune et sur la partie du capital et du revenu pour laquelle elles y sont intéressées, comme associées, participantes ou commanditaires;
 - c) sur le revenu des professions, fonctions ou emplois qu’elles exercent dans la commune; Personnes morales
 
-B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital, sans qu’il soit tenu compte de la réduction de l’impôt sur le capital selon l’article 36A de la loi sur l’imposition des personnes morales, du 23 septembre 1994 :(229) 1° des personnes morales qui ont leur siège dans la commune, sur la totalité de leur bénéfice net et de leur capital, sous déduction des immeubles qu’elles possèdent dans une autre commune et sous réserve de la répartition prévue à l’article 295A, 2° des personnes morales qui ont leur siège hors de la commune, sur les succursales, agences ou entreprises qu’elles exploitent dans la commune, 3° des personnes morales qui ont leur siège hors de la commune, sur la valeur et le revenu des immeubles qu’elles possèdent dans la commune; Chiens C) sur l’impôt sur les chiens pour les personnes domiciliées ou séjournant plus de 3 mois dans la commune. (159)
+B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital : (252) 1° des personnes morales qui ont leur siège dans la commune, sur la totalité de leur bénéfice net et de leur capital, sous déduction des immeubles qu’elles possèdent dans une autre commune et sous réserve de la répartition prévue à l’article 295A, 2° des personnes morales qui ont leur siège hors de la commune, sur les succursales, agences ou entreprises qu’elles exploitent dans la commune, 3° des personnes morales qui ont leur siège hors de la commune, sur la valeur et le revenu des immeubles qu’elles possèdent dans la commune; Chiens C) sur l’impôt sur les chiens pour les personnes domiciliées ou séjournant plus de 3 mois dans la commune. (159)
 
 #### Art. 294 Uniformité d’application des centimes additionnels <a id="art-294"></a>
 
@@ -1241,7 +1247,7 @@ B) sur 80% de l’impôt cantonal sur le bénéfice net et le capital, sans qu�
 
 #### Art. 295(101) Fonds de péréquation intercommunale <a id="art-295"></a>
 
-1 Il est constitué un fonds de péréquation financière intercommunale géré par le département. 2 Ce fonds est alimenté par la perception de centimes additionnels sur 20% de l’impôt cantonal sur le bénéfice et le capital des personnes morales, sans qu’il soit tenu compte de la réduction de l’impôt sur le capital selon l’article 36A de la loi sur l’imposition des personnes morales, du 23 septembre 1994.(229) 3 Le Conseil d’Etat fixe chaque année le nombre de centimes à percevoir. Ce dernier correspond à la moyenne pondérée, arrondie au demi-centime inférieur, de l’ensemble des centimes additionnels personnes morales perçus par les communes l’année précédente. 4 Le Conseil d’Etat répartit chaque année la recette du fonds entre les communes, compte tenu des charges qu’elles doivent assumer et de leur capacité financière.
+1 Il est constitué un fonds de péréquation financière intercommunale géré par le département. 2 Ce fonds est alimenté par la perception de centimes additionnels sur 20% de l’impôt cantonal sur le bénéfice et le capital des personnes morales. (252) 3 Le Conseil d’Etat fixe chaque année le nombre de centimes à percevoir. Ce dernier correspond à la moyenne pondérée, arrondie au demi-centime inférieur, de l’ensemble des centimes additionnels personnes morales perçus par les communes l’année précédente. 4 Le Conseil d’Etat répartit chaque année la recette du fonds entre les communes, compte tenu des charges qu’elles doivent assumer et de leur capacité financière.
 
 #### Art. 295A(101) Répartition intercommunale <a id="art-295a"></a>
 
@@ -1331,6 +1337,13 @@ Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une
 - i) les indemnités d’assurances, sauf celles qui sont acquises en relation avec l’activité lucrative;
 - j) le produit de la location non meublée de biens immobiliers.
 
+4 Le chiffre des affaires des sociétés de base est constitué :
+
+- a) du chiffre des affaires réalisé en Suisse; et
+- b) des frais généraux attribuables aux activités à l’étranger majorés de 5%. (252)
+
+5 Le Conseil d’Etat définit par voie réglementaire la notion de société de base et les frais généraux admis au sens de la présente disposition. (252)
+
 ##### Art. 305(150) Loyer <a id="art-305"></a>
 
 1 Le loyer des locaux occupés professionnellement par le contribuable ne comprend pas les charges de service, ni le coût des meubles et des installations mobilières spéciales et accessoires. 2 Lorsque le contribuable est propriétaire de l’immeuble, son loyer présumé correspond à 5% de la valeur fiscale de cet immeuble. 3 Lorsque le contribuable est au bénéfice d’un droit de superficie, son loyer taxable correspond à la rente due pour ce droit. 4 Lorsqu’une partie des locaux occupés par le contribuable est utilisée pour le logement de son personnel, il n’est pas tenu compte pour le calcul de la taxe du loyer afférent à ces locaux.
@@ -1355,7 +1368,7 @@ Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une
 
 ##### Art. 307B(150) Calcul des coefficients sur le chiffre des affaires <a id="art-307b"></a>
 
-Principes 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. Règlement 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
+Principes 1 Les coefficients applicables aux chiffres des affaires des différents groupes professionnels sont fixés sur la base de l’intensité de rendement moyen des activités prises en considération. 2 Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans. 3 Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur. Intensité de rendement 4 L’intensité de rendement moyen d’un groupe professionnel est déterminée par le rapport entre sa possibilité de gain et son chiffre des affaires moyen. La possibilité de gain est la moyenne pondérée des résultats nets d’exploitation des contribuables du groupe professionnel considéré. 5 Le résultat net d’exploitation de chaque contribuable tient compte des charges ordinaires d’exploitation, notamment des factures des sous-traitants. Ne sont pas pris en considération les charges et les produits extraordinaires ainsi que ceux qui sont étrangers à l’activité du groupe professionnel du contribuable. 6 Les calculs sont effectués sur la base des deux exercices comptables précédant l’année de vérification. Echelonnement des coefficients 7 Le coefficient le plus élevé, soit 6‰, est attribué au groupe professionnel ayant l’intensité de rendement la plus forte. Les autres coefficients sont échelonnés proportionnellement, en tenant compte des maxima fixés par l’article 307A, alinéa 1. 8 Les modalités d’application des principes énoncés aux alinéas 1 à 7 et les coefficients applicables aux chiffres des affaires des groupes professionnels sont fixés par le Conseil d’Etat, par voie de règlement. Il nomme à cette fin une commission permanente.
 
 ##### Art. 308(150) Arrondi <a id="art-308"></a>
 
@@ -1422,11 +1435,11 @@ Sur demande du contribuable, le conseil administratif ou le maire peuvent étend
 
 1 Tout contribuable peut présenter une réclamation au sujet de sa taxation. 2 Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation, dans un délai de 30 jours à compter de la réception des bordereaux de taxe professionnelle communale, sous peine de forclusion.(245) 3 L’autorité de taxation se prononce sur la réclamation. Ses décisions sont immédiatement transmises au département lorsque celui-ci est chargé du recouvrement de la taxe professionnelle communale.(245)
 
-##### Art. 315(226) Recours au Tribunal administratif de première instance (236) <a id="art-315"></a>
+##### Art. 315(226) Recours au Tribunal administratif de première instance(236) <a id="art-315"></a>
 
 1 Le contribuable peut recourir au Tribunal administratif de première instance contre la décision sur réclamation de l'autorité de taxation, dans les 30 jours dès sa notification conformémentaux articles 44 à 52 de la loi de procédure fiscale, du 4 octobre 2001. (245) 2 Sur leur demande, le Tribunal administratif de première instance(236) doit entendre le contribuable ou son mandataire et les représentants de l’autorité de taxation de la commune intéressée. 3 Au cas où des renseignements ayant servi de base à la taxation d’autres contribuables sont fournis au Tribunal administratif de première instance (236), ils ne peuvent être communiqués au contribuable recourant.
 
-##### Art. 316(226) Recours à la chambre administrative de la Cour de justice (236) <a id="art-316"></a>
+##### Art. 316(226) Recours à la chambre administrative de la Cour de justice(236) <a id="art-316"></a>
 
 En cas de recours du contribuable ou de l’autorité de taxation à la chambre administrative de la Cour de justice (236) contre la décision du Tribunal administratif de première instance(236), les dispositions des articles 53 et 54 de la loi de procédure fiscale, du 4 octobre 2001, s’appliquent par analogie.
 
@@ -1813,7 +1826,8 @@ Le barème est le suivant :
 | b) bateau à moteur (hors-bord ou fixe) : 1° jusqu’à 6 kW de puissance effective 2° en sus par kW ou fraction de kW | 35 fr. 6 fr. |
 | c) bateau à voile jusqu’à 15 m 2 de surface vélique | 35 fr. |
 | d) bateau à voile de plus de 15 m 2 de surface vélique : 1° jusqu’à 5 mètres de longueur 2° plus de 5 mètres et jusqu’à 8,5 mètres 3° plus de 8,5 mètres et jusqu’à 10,5 mètres 4° plus de 10,5 mètres : en sus par mètre ou fraction de mètre | 50 fr. 85 fr. 125 fr. 35 fr. |
-| e) chaland, barques à marchandises, engins de travail et assimilés : 1° jusqu’à 10 tonnes 2° en sus par tonne ou fraction de tonne | 95 fr. 5 fr. |
+| e) chaland, barques à marchandises, engins de travail et assimilés : 1° jusqu’à 10 tonnes | 95 fr. |
+| 2° en sus par tonne ou fraction de tonne | 5 fr. |
 | f) plaque professionnelle | 150 fr. |
 
 ###### Art. 435(115) Exemption, réduction de l’impôt <a id="art-435"></a>
@@ -1995,9 +2009,7 @@ Modifications et commentaires :
 | 44. n.t. : 353/3 phr. 1 | 09.12.1957 01.12.1957 |
 | 45. n.t. : 353/3 | 16.05.1958 23.05.1958 |
 | 46. n.t. : 276/p | 28.06.1958 08.08.1958 |
-| (article de l’annexe 1958 correspondant à celui du ROLG 1958) |  |
 | 47. n.t. : 386 in fine | 15.11.1958 28.12.1958 |
-| (article de l’annexe 1958 correspondant à celui du ROLG 1958) |  |
 | 48. n. : (d. : 355/2 >> 355/3) 355/2, 372; | 15.11.1958 01.04.1959 |
 | n.t. : 111/1d |  |
 | Création du rs/GE |  |
@@ -2080,16 +2092,18 @@ Modifications et commentaires :
 | 97. n. : (d. : 30 >> 30A) 30; | 04.02.1972 01.01.1973 |
 | n.t. : 21/n-p, 21/t, 30A, 31/1, 32/2; |  |
 | a. : 426 |  |
-| b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’appliquent ni aux droits de succession selon l’article 74 de la loi sur les droits de succession (D 3 25), ni aux droits d’enregistrement selon l’article 186 de la loi sur les droits d’enregistrement (D 3 30) |  |
-| 98. a. : 111/h | 01.12.1972 01.01.1973 |
-| 99. n.t. : 21A/a, 347/2 | 25.05.1973 01.09.1973 |
-| 100. n. : 332A, 342A | 21.09.1973 03.11.1973 |
-| 101. n. : (d. : 295 >> 295A) 295; | 15.02.1974 01.01.1974 |
-| n.t. : 293/B phr.1, 295A, 296; |  |
-| d.t. : 293/B phr.1, 295/2 |  |
-| 102. n. : 10A/4, (d. : 17/3-5 >> 17/4-6) 17/3, 48A/a-b, 48A/c 2°, 48A/d; | 25.10.1974 01.01.1975 |
 
-n.t. : 17/1, 21/f, 32B/2b, 48/a-b, 48/d-e, section 1 du chap. II du titre I de la première partie, 60, 64, 66/a, 66/f, 67-68, 73, 80/2, 88/1, 415/3; a. : 19 (d. : 18A >> 19), 74; n. : 48A/c 1°; n.t. : 20, 48/c
+b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’appliquent ni aux droits de succession selon l’article 74 de la loi sur les droits de succession (D 3 25), ni aux droits d’enregistrement selon l’article 186 de la loi sur les droits d’enregistrement (D 3 30)
+
+98\. a. : 111/h 01.12.1972 01.01.1973
+
+99\. n.t. : 21A/a, 347/2 25.05.1973 01.09.1973
+
+100\. n. : 332A, 342A 21.09.1973 03.11.1973
+
+101\. n. : (d. : 295 >> 295A) 295; 15.02.1974 01.01.1974 n.t. : 293/B phr.1, 295A, 296; d.t. : 293/B phr.1, 295/2
+
+102\. n. : 10A/4, (d. : 17/3-5 >> 17/4-6) 17/3, 48A/a-b, 48A/c 2°, 48A/d; 25.10.1974 01.01.1975 n.t. : 17/1, 21/f, 32B/2b, 48/a-b, 48/d-e, section 1 du chap. II du titre I de la première partie, 60, 64, 66/a, 66/f, 67-68, 73, 80/2, 88/1, 415/3; a. : 19 (d. : 18A >> 19), 74; n. : 48A/c 1°; n.t. : 20, 48/c
 
 01.01.1976
 
@@ -2192,26 +2206,23 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 
 160\. n.t. : 307A/2 17.03.1988 01.01.1989
 
-161\. n. : 374/2; 06.05.1988 01.01.1989 n.t. : 10, 11/3, 21/h 5° phr. 1, 21/k 2° phr. 1, 31/1, 32A/1, 47/2, 50/1a premier et deuxième paragraphes, 80/3, 377/c; a. : 348/3, 377/b
-
-162\. n.t. : 32/1, 32A/1, 32B/1, 33, 375; 17.06.1988 01.01.1989 a. : 32C-32D, 33A
-
-163\. n.t. : 21A/a, 347/2 phr. 1 04.10.1989 01.09.1991
-
-164\. n.t. : 56/3 05.10.1989 02.12.1989
-
-165\. n. : 347/2h; 10.11.1989 13.01.1990 n.t. : 347/2 premier paragraphe
-
-166\. n.t. : titre V de la quatrième partie, 400, 402, 404-407, 409; 30.11.1989 01.01.1990 a. : 401, 412
-
-167\. n.t. : 455-456 25.01.1990 01.08.1990
-
-168\. n. : 300A; n.t. : 14A, 65A 13.09.1990 01.01.1991
-
-169\. n. : 17/7; n.t. : 17/3, 17/6, 89/5; a. : 89/3 09.11.1990 01.01.1991
-
-| 170. n.t. : 4, 4A | 28.11.1991 01.01.1992 |
+| 161. n. : 374/2; | 06.05.1988 01.01.1989 |
 |---|---|
+| n.t. : 10, 11/3, 21/h 5° phr. 1, |  |
+| 21/k 2° phr. 1, 31/1, 32A/1, 47/2, 50/1a premier et deuxième paragraphes, 80/3, 377/c; |  |
+| a. : 348/3, 377/b |  |
+| 162. n.t. : 32/1, 32A/1, 32B/1, 33, 375; | 17.06.1988 01.01.1989 |
+| a. : 32C-32D, 33A |  |
+| 163. n.t. : 21A/a, 347/2 phr. 1 | 04.10.1989 01.09.1991 |
+| 164. n.t. : 56/3 | 05.10.1989 02.12.1989 |
+| 165. n. : 347/2h; | 10.11.1989 13.01.1990 |
+| n.t. : 347/2 premier paragraphe |  |
+| 166. n.t. : titre V de la quatrième partie, 400, 402, 404-407, 409; | 30.11.1989 01.01.1990 |
+| a. : 401, 412 |  |
+| 167. n.t. : 455-456 | 25.01.1990 01.08.1990 |
+| 168. n. : 300A; n.t. : 14A, 65A | 13.09.1990 01.01.1991 |
+| 169. n. : 17/7; n.t. : 17/3, 17/6, 89/5; a. : 89/3 | 09.11.1990 01.01.1991 |
+| 170. n.t. : 4, 4A | 28.11.1991 01.01.1992 |
 | 171. n. : titre XI de la quatrième partie, 458 | 19.12.1991 01.01.1992 |
 | 172. n.t. : 347/2 phr. 3 | 18.09.1992 01.01.1993 |
 | 173. n.t. : 21/e | 02.10.1992 01.01.1993 |
@@ -2291,26 +2302,32 @@ n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
 | 223. n.t. : 289 | 16.12.2007 01.07.2008 |
 | 224. n.t. : 76/1 | 01.06.2008 01.01.2009 |
 | 225. n.t. : 76/5, 86A/1, 86A/4, 310/3a, 317/4 318C, titre VI de la 3 e partie, 372/2, 409; | 26.06.2008 01.01.2009 |
-| a. : 86A/5, 261/4, 265/2, 350, 360, 361, 362, 363, 363A, 364, 365, 366, 367, 367A, 371, 371A, 371B |  |
-| 226. n.t. : 303/2, 310C, 315, 316, 430/2, 437A/2; | 18.09.2008 01.01.2009 |
-| a. : 219/2 |  |
-| 227. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2) | 11.11.2008 11.11.2008 |
-| 228. n.t. : 411, 425/1 phr. 1, 432, 433A/1, 433A/2, 433A/3; | 08.02.2009 01.04.2009 |
-| a. : 425/2, 437 |  |
-| 229. n.t. : 293/B phr. 1, 295/2 | 27.09.2009 01.01.2009 |
-| 230. n. : 415/4, 415/5; n.t. : 415/1 | 27.09.2009 01.01.2010 |
-| 231. n. : 80A; | 27.09.2009 01.01.2010 |
-| n.t. : 76/2, 82/5, 310C phr. 1, 374/2, 377/c |  |
-| 232. n.t. : 78 | 07.03.2010 05.08.2010 |
-| 233. n.t. : rectification selon 7C/1, B 2 05 (266, 395/4, 404, 444/3, 448/1, 448/2, 450/1, 452) | 18.05.2010 18.05.2010 |
-| 234. n. : 5e partie, 459; | 02.07.2010 31.08.2010 |
-| n.t. : 312/6 |  |
-| 235. n.t. : 175/b, 198/r, 212/3, 220/1, 276/h; | 28.11.2010 01.01.2011 |
-| a. : 189 |  |
-| 236. n.t. : rectification selon 7C/1, B 2 05 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2) | 01.01.2011 01.01.2011 |
-| 237. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396; | 27.11.2011 01.01.2012 |
 
-a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399
+a. : 86A/5, 261/4, 265/2, 350, 360, 361, 362, 363, 363A, 364, 365, 366, 367, 367A, 371, 371A, 371B
+
+226\. n.t. : 303/2, 310C, 315, 316, 430/2, 437A/2; 18.09.2008 01.01.2009 a. : 219/2
+
+227\. n.t. : rectification selon 7C/1, B 2 05 (424, 429/2, 436/2) 11.11.2008 11.11.2008
+
+228\. n.t. : 411, 425/1 phr. 1, 432, 433A/1, 433A/2, 433A/3; 08.02.2009 01.04.2009 a. : 425/2, 437
+
+229\. n.t. : 293/B phr. 1, 295/2 27.09.2009 01.01.2009
+
+230\. n. : 415/4, 415/5; n.t. : 415/1 27.09.2009 01.01.2010
+
+231\. n. : 80A; 27.09.2009 01.01.2010 n.t. : 76/2, 82/5, 310C phr. 1, 374/2, 377/c
+
+232\. n.t. : 78 07.03.2010 05.08.2010
+
+233\. n.t. : rectification selon 7C/1, B 2 05 (266, 395/4, 404, 444/3, 448/1, 448/2, 450/1, 452) 18.05.2010 18.05.2010
+
+234\. n. : 5e partie, 459; 02.07.2010 31.08.2010 n.t. : 312/6
+
+235\. n.t. : 175/b, 198/r, 212/3, 220/1, 276/h; 28.11.2010 01.01.2011 a. : 189
+
+236\. n.t. : rectification selon 7C/1, B 2 05 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2) 01.01.2011 01.01.2011
+
+237\. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396; 27.11.2011 01.01.2012 a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399
 
 238\. n.t. : 304/3b; 27.11.2011 01.01.2013 a. : titre IX de la 4 e partie, 443, 444, 445, 448, 450, 452
 
@@ -2340,4 +2357,6 @@ a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e p
 
 re partie, 240/1, 244, 14.05.2019 14.05.2019 251. n.t. : rectification selon 7C/1, B 2 05 (76/5, 86A/1, 133/1, 217/4, 217/5, paragraphe 1 de la sous-section 5 de la section 2 du chap. I du titre III de la 1 253/1, 266, 287/b (sous-note), 287/b, 391, 395/1, 456)
 
-252\. n.t. : 289 (note), 289/1 13.09.2019 09.11.2019
+252\. n. : 304/4, 304/5; 19.05.2019 01.01.2020 n.t. : 293/B phr. 1, 295/2
+
+253\. n.t. : 289 (note), 289/1 13.09.2019 09.11.2019
