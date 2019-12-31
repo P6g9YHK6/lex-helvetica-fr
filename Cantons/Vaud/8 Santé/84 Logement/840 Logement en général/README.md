@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -14,8 +14,7 @@
 | [840.11.2.5](840.11.2.5%20R%C3%A8glement%20sur%20les%20conditions%20d%27occupation%20des%20logements%20%C3%A0%20loyers%20mod%C3%A9r%C3%A9s%20%28RCOLLM%29.md) | Règlement sur les conditions d'occupation des logements à loyers modérés | RCOLLM | 2007-03-01 | 2015-07-01 |
 | [840.11.3](840.11.3%20R%C3%A8glement%20sur%20l%27aide%20individuelle%20au%20logement%20%28RAIL%29.md) | Règlement sur l'aide individuelle au logement | RAIL | 1997-01-01 | 2013-01-01 |
 | [840.11.3.1](840.11.3.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20mod%C3%A8le%20cantonal%20pour%20l%27octroi%20de%20l%27aide%20individuelle%20au%20logement%20%28AMCAIL%29.md) | Arrêté fixant le modèle cantonal pour l'octroi de l'aide individuelle au logement | AMCAIL | 2008-01-01 | 2010-01-01 |
-| [840.11.5](840.11.5%20R%C3%A8glement%20sur%20les%20pr%C3%AAts%20au%20logement%20%28RPL%29.md) | Règlement sur les prêts au logement | RPL | 1997-04-09 | 2010-10-15 |
+| [840.11.5](840.11.5%20R%C3%A8glement%20sur%20les%20pr%C3%AAts%20et%20les%20cautionnements%20pour%20les%20logements%20%28RPCL%29.md) | Règlement sur les prêts et les cautionnements pour les logements | RPCL | 1997-04-09 | 2020-01-01 |
 | [840.11.6](840.11.6%20R%C3%A8glement%20sur%20l%27aide%20financi%C3%A8re%20accord%C3%A9e%20%C3%A0%20la%20Coop%C3%A9rative%20vaudoise%20de%20cautionnement%E2%80%A6%20%28RAFCUCH%29.md) | Règlement sur l'aide financière accordée à la Coopérative vaudoise de cautionnement hypothécaire favorisant l'accession à la propriété du logement | RAFCUCH | 2008-01-01 | 2008-01-01 |
-| [840.11.8](840.11.8%20R%C3%A8glement%20sur%20les%20pr%C3%AAts%20pour%20la%20cr%C3%A9ation%20de%20logements%20pour%20les%20%C3%A9tudiants%20%28RPCLE%29.md) | Règlement sur les prêts pour la création de logements pour les étudiants | RPCLE | 2010-01-01 | 2010-01-01 |
 | [840.15](840.15%20Loi%20sur%20la%20pr%C3%A9servation%20et%20la%20promotion%20du%20parc%20locatif%20%28LPPPL%29.md) | Loi sur la préservation et la promotion du parc locatif | LPPPL | 1991-07-01 | 2018-01-01 |
-| [840.15.1](840.15.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20pr%C3%A9servation%20et%20la%20promotion%20du%20parc%20locatif%20%28RLPPPL%29.md) | Règlement d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif | RLPPPL | 1998-12-16 | 2018-01-01 |
+| [840.15.1](840.15.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20pr%C3%A9servation%20et%20la%20promotion%20du%20parc%20locatif%20%28RLPPPL%29.md) | Règlement d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif | RLPPPL | 1998-12-16 | 2020-01-01 |
