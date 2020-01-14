@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.812.101](0.812.101%20Convention%20pour%20la%20reconnaissance%20mutuelle%20des%20inspections%20concernant%20la%20fabrication%E2%80%A6%20%281970%29.md) | Convention du 8 octobre 1970 pour la reconnaissance mutuelle des inspections concernant la fabrication des produits pharmaceutiques |  | 1973-02-28 | 2005-12-15 ([RO 1973 755](https://fedlex.data.admin.ch/eli/oc/1973/754_755_755)) |
 | [0.812.101.925.4](0.812.101.925.4%20%C3%89change%20de%20lettres%20entre%20le%20Bureau%20of%20Pharmaceutical%20Affairs%2C%20Department%20of%20Health%20%28BPA-DOH%29%E2%80%A6%20%282007%29.md) | Échange de lettres des 8 février/4 juillet 2007 entre le Bureau of Pharmaceutical Affairs, Department of Health (BPA/DOH) à Taipei et Swissmedic, Institut suisse des produits thérapeutiques rattaché au Département fédéral de l'intérieur,  concernant l'échange d'informations dans le domaine des dispositifs médicaux, plus particulièrement en ce qui concerne les exigences posées en matière de systèmes qualité et d'audits des systèmes qualité |  | 2007-07-04 | 2007-07-04 ([RO 2007 3951](https://fedlex.data.admin.ch/eli/oc/2007/527)) |
+| [0.812.101.928.1](0.812.101.928.1%20Accord%20sur%20la%20confiance%20mutuelle%20en%20mati%C3%A8re%20de%20r%C3%A9sultats%20d%27inspection%20des%20bonnes%20pratiques%E2%80%A6%20%282019%29.md) | Accord du 18 décembre 2019 sur la confiance mutuelle en matière de résultats d'inspection des bonnes pratiques de fabrication pour les médicaments (Bonnes pratiques de fabrication - BPF) entre le Conseil fédéral suisse et le Gouvernement de la République de Corée |  | 2020-01-15 | 2020-01-15 ([RO 2020 363](https://fedlex.data.admin.ch/eli/oc/2020/62)) |
 | [0.812.101.945.4](0.812.101.945.4%20Accord%20avec%20l%27Italie%20concernant%20le%20commerce%20des%20produits%20m%C3%A9dicinaux%20%281936%29.md) | Accord du 20 juin 1936 entre la Suisse et l'Italie concernant le commerce des produits médicinaux |  | 1939-05-01 | 1939-05-01 ([RO 55 540](https://fedlex.data.admin.ch/eli/oc/55/528_540_464)) |
 | [0.812.101.951.4](0.812.101.951.4%20%C3%89change%20de%20notes%20avec%20le%20Liechtenstein%20concernant%20la%20validit%C3%A9%20de%20la%20l%C3%A9gislation%20suisse%E2%80%A6%20%282001%29.md) | Échange de notes du 11 décembre 2001 entre la Suisse et le Liechtenstein concernant la validité de la législation suisse sur les produits thérapeutiques au Liechtenstein |  | 2002-01-01 | 2006-06-01 ([RO 2006 2729](https://fedlex.data.admin.ch/eli/oc/2006/421)) |
 | [0.812.101.951.41](0.812.101.951.41%20Accord%20compl%C3%A9mentaire%20%C3%A0%20l%27%C3%A9change%20de%20notes%20concernant%20la%20validit%C3%A9%20de%20la%20l%C3%A9gislation%20suisse%E2%80%A6%20%282015%29.md) | Accord complémentaire du 6 mai 2015 à l'échange de notes du 11 décembre 2001 concernant la validité de la législation suisse sur les produits thérapeutiques au Liechtenstein, relatif à l'autorisation de mise sur le marché des médicaments contenant de nouvelles substances actives |  | 2015-06-01 | 2015-06-01 ([RO 2015 1565](https://fedlex.data.admin.ch/eli/oc/2015/307)) |
