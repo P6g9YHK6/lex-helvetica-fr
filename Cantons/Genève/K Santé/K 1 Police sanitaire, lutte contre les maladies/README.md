@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 49](https://img.shields.io/badge/Actes-49-A3261F)
+![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
 
 ## Actes
 
@@ -45,13 +45,14 @@
 | [K 1 70.05](K%201%2070.05%20R%C3%A8glement%20sur%20les%20%C3%A9valuations%20environnementales%20%28REE%29.md) | Règlement sur les évaluations environnementales | REE | 2004-12-21 | 2018-11-15 |
 | [K 1 70.06](K%201%2070.06%20R%C3%A8glement%20d%E2%80%99application%20des%20dispositions%20f%C3%A9d%C3%A9rales%20relatives%20%C3%A0%20la%20protection%20contre%E2%80%A6%20%28RaPAM%29.md) | Règlement d’application des dispositions fédérales relatives à la protection contre les accidents majeurs et divers dangers pour la population et l’environnement | RaPAM | 2005-03-03 | 2019-09-03 |
 | [K 1 70.07](K%201%2070.07%20R%C3%A8glement%20sur%20la%20protection%20contre%20le%20rayonnement%20non%20ionisant%20des%20installations%20stationnaires%20%28RPRNI%29.md) | Règlement sur la protection contre le rayonnement non ionisant des installations stationnaires | RPRNI | 2000-04-13 | 2019-09-03 |
-| [K 1 70.08](K%201%2070.08%20R%C3%A8glement%20sur%20la%20protection%20de%20l%27air%20%28RPAir%29.md) | Règlement sur la protection de l'air | RPAir | 2002-08-01 | 2018-11-15 |
+| [K 1 70.08](K%201%2070.08%20R%C3%A8glement%20sur%20la%20protection%20de%20l%27air%20%28RPAir%29.md) | Règlement sur la protection de l'air | RPAir | 2002-08-01 | 2020-01-15 |
+| [K 1 70.09](K%201%2070.09%20R%C3%A8glement%20r%C3%A9gissant%20le%20dispositif%20d%27urgence%20en%20cas%20de%20pics%20de%20pollution%20atmosph%C3%A9rique%20%28RPics%29.md) | Règlement régissant le dispositif d'urgence en cas de pics de pollution atmosphérique | RPics | 2020-01-15 | 2020-01-15 |
 | [K 1 70.10](K%201%2070.10%20R%C3%A8glement%20sur%20la%20protection%20contre%20le%20bruit%20et%20les%20vibrations%20%28RPBV%29.md) | Règlement sur la protection contre le bruit et les vibrations | RPBV | 2005-05-05 | 2018-05-30 |
 | [K 1 70.11](K%201%2070.11%20R%C3%A8glement%20instituant%20une%20commission%20de%20protection%20contre%20les%20pollutions%20atmosph%C3%A9riques%E2%80%A6%20%28RComPASE%29.md) | Règlement instituant une commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog | RComPASE | 2002-08-29 | 2018-11-15 |
 | [K 1 70.12](K%201%2070.12%20R%C3%A8glement%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20la%20r%C3%A9duction%20des%20risques%20li%C3%A9s%E2%80%A6%20%28RaORRChim%29.md) | Règlement d'application de l'ordonnance fédérale sur la réduction des risques liés aux produits chimiques | RaORRChim | 2003-03-06 | 2019-02-18 |
 | [K 1 70.13](K%201%2070.13%20R%C3%A8glement%20sur%20la%20protection%20des%20sols%20%28RSol%29.md) | Règlement sur la protection des sols | RSol | 2008-01-24 | 2008-01-24 |
 | [K 1 70.14](K%201%2070.14%20R%C3%A8glement%20sur%20les%20substances%20dangereuses%20dans%20l%27environnement%20b%C3%A2ti%20%28RSDEB%29.md) | Règlement sur les substances dangereuses dans l'environnement bâti | RSDEB | 1994-04-09 | 2018-09-19 |
-| [K 1 70.20](K%201%2070.20%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20du%20service%20de%20l%27air%2C%20du%20bruit%20et%20des%20rayonnements%20non%20ionisants%E2%80%A6%20%28REmAir%29.md) | Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de protection de l'air | REmAir | 2007-05-31 | 2018-10-17 |
+| [K 1 70.20](K%201%2070.20%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20du%20service%20de%20l%27air%2C%20du%20bruit%20et%20des%20rayonnements%20non%20ionisants%E2%80%A6%20%28REmAir%29.md) | Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de protection de l'air | REmAir | 2007-05-31 | 2020-01-15 |
 | [K 1 70.21](K%201%2070.21%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20du%20service%20de%20l%27air%2C%20du%20bruit%20et%20des%20rayonnements%20non%20ionisants%E2%80%A6%20%28REmBruit%29.md) | Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de protection contre le bruit, les vibrations et les rayonnements non ionisants | REmBruit | 2007-05-31 | 2018-09-19 |
 | [K 1 70.22](K%201%2070.22%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20du%20service%20de%20l%27air%2C%20du%20bruit%20et%20des%20rayonnements%20non%20ionisants%E2%80%A6%20%28REmTox%29.md) | Règlement sur les émoluments du service de l'air, du bruit et des rayonnements non ionisants en matière de toxicologie de l'environnement bâti | REmTox | 2007-05-31 | 2018-09-19 |
 | [K 1 71](K%201%2071%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20les%20sites%20contamin%C3%A9s%20%28LaLSC%29.md) | Loi d'application de la législation fédérale sur les sites contaminés | LaLSC | 2003-03-27 | 2015-03-21 |
