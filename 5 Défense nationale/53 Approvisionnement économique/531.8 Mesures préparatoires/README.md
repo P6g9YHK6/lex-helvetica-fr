@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [531.215.32](531.215.32%20Ordonnance%20sur%20le%20bureau%20de%20notification%20pour%20les%20m%C3%A9dicaments%20vitaux%20%C3%A0%20usage%20humain.md) | Ordonnance du 12 août 2015 sur le bureau de notification pour les médicaments vitaux à usage humain |  | 2015-10-01 | 2017-12-11 ([RO 2017 6661](https://fedlex.data.admin.ch/eli/oc/2017/740)) |
+| [531.215.32](531.215.32%20Ordonnance%20sur%20le%20bureau%20de%20notification%20pour%20les%20m%C3%A9dicaments%20vitaux%20%C3%A0%20usage%20humain.md) | Ordonnance du 12 août 2015 sur le bureau de notification pour les médicaments vitaux à usage humain |  | 2015-10-01 | 2020-01-15 ([RO 2019 4763](https://fedlex.data.admin.ch/eli/oc/2019/783)) |
