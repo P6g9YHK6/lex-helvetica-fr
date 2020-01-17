@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2019-03-09"
+version_date: "2020-01-18"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 7 avril 2006
 
 (Entrée en vigueur : 1er septembre 2006)
 
-Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 117a à 119a de la Constitution fédérale, du 18 avril 1999; vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012 (ci-après : la loi fédérale sur les épidémies), et ses ordonnances d’exécution; vu la loi fédérale sur l’assurance-maladie, du 18 mars 1994; vu la loi fédérale sur la transplantation d’organes, de tissus et de cellules, du 8 octobre 2004; vu la loi fédérale relative à la recherche sur l’être humain, du 30 septembre 2011; vu la loi fédérale sur les professions médicales universitaires, du 23 juin 2006; vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014 (25); vu les articles 171 à 175 de la constitution de la République et canton de Genève, du 14 octobre 2012, (23) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -57,11 +57,12 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 - a) il coordonne la politique cantonale de la santé;
 - b) il élabore la planification sanitaire cantonale;
-- c) il nomme les membres des commissions instituées par la présente loi. 3 Il pourvoit à l’exécution de la présente loi. 4 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par la présente loi.
+- c) il régule l’offre d’équipements médico-techniques lourds, dans le domaine hospitalier ou ambulatoire public et privé; (24)
+- d) il nomme les membres des commissions instituées par la présente loi. (24) 3 Il pourvoit à l’exécution de la présente loi. 4 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par la présente loi.
 
 ### Art. 6 Département <a id="art-6"></a>
 
-1 Le département chargé de la santé (ci-après : département) met en œuvre la politique cantonale de la santé. A ce titre, il pourvoit à l’exécution des conventions internationales, du droit fédéral, des conventions intercantonales et de la législation cantonale dans le domaine de la santé. 2 Il exerce la surveillance dans le domaine de la santé. Il peut procéder et faire procéder aux inspections et contrôles nécessaires. 3 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par la présente loi ainsi que toutes celles qui ne relèvent pas d’un autre organe de l’Etat conformément aux législations fédérale et cantonale en la matière. 4 Le département dispose à cet effet de la direction générale de la santé, comprenant le médecin, le pharmacien et le chimiste cantonal. 5 Il collabore avec les départements dont les tâches et les activités peuvent avoir une influence sur la santé.
+1 Le département chargé de la santé (ci-après : département) met en œuvre la politique cantonale de la santé. A ce titre, il pourvoit à l’exécution des conventions internationales, du droit fédéral, des conventions intercantonales et de la législation cantonale dans le domaine de la santé. 2 Il exerce la surveillance dans le domaine de la santé. Il peut procéder et faire procéder aux inspections et contrôles nécessaires. 3 Il exerce en outre toutes les tâches et compétences qui lui sont attribuées par la présente loi ainsi que toutes celles qui ne relèvent pas d’un autre organe de l’Etat conformément aux législations fédérale et cantonale en la matière. 4 Le département dispose à cet effet de la direction générale de la santé, comprenant le médecin, le pharmacien, le chimiste et le vétérinaire cantonal. (23) 5 Il collabore avec les départements dont les tâches et les activités peuvent avoir une influence sur la santé.
 
 ### Art. 7 Délégation de tâches d’exécution <a id="art-7"></a>
 
@@ -142,7 +143,15 @@ L’Etat soutient et encourage les mesures de promotion de la santé et de prév
 
 ### Art. 21 Prévention des maladies non transmissibles et transmissibles <a id="art-21"></a>
 
-1 L’Etat encourage les mesures destinées à prévenir les maladies qui, en termes de morbidité et de mortalité, ont des conséquences sociales et économiques importantes ainsi que les mesures visant à limiter les effets néfastes de ces maladies sur la santé et l’autonomie des personnes concernées. 2 L’Etat prend les mesures nécessaires pour prévenir et empêcher la propagation de maladies transmissibles, y compris les zoonoses. 3 Il encourage leur prévention, notamment par des campagnes de vaccinations qu’il peut rendre obligatoires si nécessaire, conformément aux dispositions de la loi fédérale.
+1 L’Etat encourage les mesures destinées à prévenir les maladies qui, en termes de morbidité et de mortalité, ont des conséquences sociales et économiques importantes ainsi que les mesures visant à limiter les effets néfastes de ces maladies sur la santé et l’autonomie des personnes concernées. 2 L’Etat prend les mesures nécessaires pour détecter, surveiller, prévenir et combattre les maladies transmissibles, y compris les zoonoses, en application de la loi fédérale sur les épidémies.(23) 3 Il encourage leur prévention, notamment par des campagnes de vaccination. (23) 4 Il peut déclarer obligatoires des vaccinations pour des groupes à risque. (23)
+
+### Art. 21A(23) Contrôle du statut vaccinal <a id="art-21a"></a>
+
+1 Le département contrôle régulièrement le statut vaccinal des enfants et des adolescents avant et pendant la scolarité obligatoire, et ce en collaboration avec le département chargé de l’instruction publique, conformément à la loi fédérale sur les épidémies. 2 Ces départements tiennent à jour une base de données de vaccinations des enfants et des adolescents. 3 Les données sont utilisées pour le contrôle des épidémies et le monitorage de la couverture vaccinale.
+
+### Art. 21B(23) Prévention dans les structures d’accueil préscolaire, les établissements scolaires, les structures de détention et les structures d’accueil pour les requérants d’asile <a id="art-21b"></a>
+
+1 Chaque structure d’accueil préscolaire, établissement scolaire public ou privé, structure de détention et structure d’accueil pour les requérants d’asile doit disposer d’un médecin répondant. 2 Le médecin répondant doit être au bénéfice d’un droit de pratiquer et posséder une formation ou une expérience équivalente adaptée aux bénéficiaires. 3 Le médecin répondant est chargé d’appliquer au sein desdits établissements les mesures de promotion de la santé, de prévention et de contrôle des épidémies, au sens de la loi fédérale sur les épidémies.
 
 ### Art. 22 Prévention des atteintes à la santé liées à l’environnement <a id="art-22"></a>
 
@@ -184,21 +193,21 @@ L’Etat soutient l’information et les actions de promotion de la santé sexue
 
 ## Chapitre IV Planification sanitaire
 
-### Art. 28 Principe <a id="art-28"></a>
+### Art. 28(23) Principe <a id="art-28"></a>
 
-1 Sur la base d’une évaluation de la santé de la population, la planification sanitaire cantonale a pour buts de déterminer les besoins en soins compte tenu de l’évolution démographique, de définir les moyens de les satisfaire de la façon la plus rationnelle et la plus économique et de garantir des soins appropriés de qualité. 2 La planification sanitaire cantonale est évaluée tous les 4 ans. (10) 3 Le Conseil d’Etat procède à l’évaluation de la planification sanitaire cantonale tous les 4 ans. Sur cette base, il présente au Grand Conseil une planification sanitaire cantonale comportant notamment les objectifs, les activités, les organismes responsables et les modes de financement. Le Grand Conseil se prononce dans les 6 mois sous forme de résolution.(10) 4 La planification sanitaire comprend notamment le plan cantonal de promotion de la santé et de prévention ainsi que le plan cantonal d’accès aux soins. (10) 5 La réalisation, l’exécution et le financement de la planification sanitaire sont fixés dans des dispositions légales spécifiques. (10)
+1 En tenant compte, notamment, de l’évolution démographique, la planification sanitaire cantonale a pour but de déterminer les besoins en santé et de définir les moyens de les satisfaire de la façon la plus efficiente possible. 2 La planification sanitaire comprend le plan cantonal de promotion de la santé et de prévention ainsi que la planification des soins. 3 Le Conseil d’Etat procède tous les 4 ans à l’évaluation et à la mise à jour de la planification sanitaire. Sur cette base, il présente au Grand Conseil un rapport de planification des soins et un rapport des activités de promotion de la santé et de prévention. Le Grand Conseil se prononce sur ces deux rapports dans les 6 mois sous forme de résolution. 4 La réalisation, l’exécution et le financement de la planification sanitaire sont fixés dans des dispositions légales spécifiques.
 
 ### Art. 29 Plan cantonal de promotion de la santé et de prévention <a id="art-29"></a>
 
 1 Le plan cantonal de promotion de la santé et de prévention détermine les besoins en fonction des domaines concernés et définit les mesures propres à les satisfaire. Il tient compte des initiatives d’organismes privés, des projets des communes et des organismes publics cantonaux ainsi que des actions menées par les autres cantons et la Confédération. 2 Le plan cantonal accorde une attention spéciale aux populations se trouvant dans une situation sociale, sanitaire ou économique défavorable et aux différences de cultures. Il tient compte des besoins de l’individu spécifiques à chaque étape de sa vie. 3 Le département, en collaboration avec les autres départements concernés, met en œuvre le plan cantonal de promotion de la santé et de prévention. Il coordonne les projets de promotion de la santé et de prévention, s’assure de leur qualité et de leur évaluation. Il encourage la recherche en la matière.
 
-### Art. 30 Plan cantonal d’accès aux soins <a id="art-30"></a>
+### Art. 30(23) Planification des soins <a id="art-30"></a>
 
-1 Le plan cantonal d’accès aux soins comprend l’organisation du réseau de soins stationnaires et ambulatoires en veillant à une couverture des soins conforme aux besoins de la population, tant sur le plan quantitatif que qualitatif. 2 Le plan cantonal d’accès aux soins a pour but de garantir l’accès aux soins pour tous. A cet effet, il établit les bases d’une collaboration et d’une coordination des prestataires de soins publics et privés. 3 Le plan cantonal stationnaire comprend l’organisation du réseau de soins stationnaires, les mandats de prestations de chaque établissement et les collaborations intercantonales et régionales, conformément à l’article 39 de la loi fédérale sur l’assurance-maladie, du 18 mars 1994. 4 Le plan cantonal ambulatoire vise à assurer une couverture des soins ambulatoires conforme aux besoins de la population.
+1 La planification des soins comprend l’estimation des besoins en soins et de leur évolution, ainsi que l’élaboration de stratégies de réponse à ces besoins. 2 La planification des soins a pour but de maintenir ou d’améliorer l’accès de la population à des soins les plus efficients possible. A cet effet, elle établit les bases d’une collaboration et d’une coordination des prestations de soins publics et privés. 3 La planification des soins stationnaires est nécessaire à l’établissement des listes cantonales d’établissements sanitaires, des mandats de prestations de chaque établissement et des collaborations intercantonales et régionales, conformément à la loi fédérale sur l’assurance-maladie, du 18 mars 1994. 4 La planification des autres types de soins permet d’avoir une vue d’ensemble des besoins en soins et de tenir compte des interactions entre types de soins. Elle fournit le cadre nécessaire à la contractualisation avec les institutions sanitaires concernées.
 
-### Art. 31 Statistiques et autres moyens de mesures <a id="art-31"></a>
+### Art. 31(23) Statistiques et autres moyens de mesures <a id="art-31"></a>
 
-1 Le Conseil d’Etat règle, conformément aux normes reconnues en la matière, l’établissement, l’analyse et la publication des statistiques et des autres moyens de mesures nécessaires à la réalisation et à l’évaluation de la planification sanitaire cantonale. 2 Dans les limites de leurs capacités, les professionnels et les institutions de santé sont tenus de participer à l’établissement des statistiques et des autres moyens de mesure nécessaires à la réalisation et à l’évaluation de la planification sanitaire cantonale, pour autant que les données requises ne soient pas déjà disponibles auprès d’autres organismes publics.
+1 Le Conseil d’Etat règle, conformément aux normes reconnues en la matière, l’établissement, l’analyse et la publication des données et statistiques nécessaires à l’élaboration et à l’évaluation de la planification sanitaire cantonale. 2 Les professionnels et les institutions de santé sont tenus de fournir les données et statistiques nécessaires à l’élaboration et à l’évaluation de la planification sanitaire cantonale, pour autant que ces informations ne soient pas déjà disponibles auprès d’autres organismes publics. 3 En cas de non-respect de l’obligation prévue à l’alinéa 2, la direction générale de la santé peut prononcer une amende n’excédant pas 5 000 francs.
 
 ### Art. 32 Rapport sur la santé de la population <a id="art-32"></a>
 
@@ -206,7 +215,19 @@ L’Etat soutient l’information et les actions de promotion de la santé sexue
 
 ### Art. 33 Financement <a id="art-33"></a>
 
-1 Le Conseil d’Etat prévoit au budget les ressources nécessaires pour élaborer, subventionner, évaluer et contrôler le plan cantonal et les actions spécifiques de promotion de la santé et de prévention qui en découlent. 2 Le Conseil d’Etat fixe les critères et les modalités de subventionnement des actions et des institutions qui y participent.
+1 Le Conseil d’Etat prévoit au budget les ressources nécessaires pour élaborer, subventionner, évaluer et contrôler le plan cantonal et les actions spécifiques de promotion de la santé et de prévention qui en découlent ainsi que pour couvrir les coûts inhérents à l’application de la loi fédérale sur les épidémies.(23) 2 Le Conseil d’Etat fixe les critères et les modalités de subventionnement des actions et des institutions qui y participent.
+
+## Chapitre IVA(24) Régulation des équipements médico-techniques lourds
+
+### Art. 33A(24) Principes <a id="art-33a"></a>
+
+1 La régulation de l’offre d’équipements médico-techniques lourds vise à garantir des prestations de qualité, adaptées aux besoins de la population et contribuant équitablement à la maîtrise des coûts de la santé. 2 L’acquisition, la mise en service et l’utilisation de tout équipement médico-technique lourd, dans le domaine hospitalier ou ambulatoire public et privé, sont soumises à autorisation préalable du Conseil d’Etat, sur préavis d’une commission cantonale d’évaluation, laquelle est composée de 6 membres nommés par le Conseil d’Etat :
+
+- a) 1 représentant du département;
+- b) 1 représentant des établissements publics médicaux;
+- c) 1 représentant des cliniques privées;
+- d) 2 représentants des médecins privés, dont un médecin de premier recours;
+- e) 1 représentant des associations actives dans la défense des assurés. 3 Les équipements soumis à autorisation et la procédure de régulation sont fixés par voie réglementaire.
 
 ## Chapitre V Relations entre patients et professionnels de la santé
 
@@ -384,7 +405,7 @@ Avant de procéder à toute intervention sur une personne incapable de discernem
 
 ### Art. 70 Autopsie <a id="art-70"></a>
 
-1 Une autopsie ou un prélèvement sur un cadavre ne peut être pratiqué que si la personne décédée ou ses proches y ont expressément consenti, la volonté de la personne décédée devant toujours être respectée. 2 Les proches peuvent être informés des conclusions de l’autopsie par le truchement d’un médecin, à moins que la personne décédée ne s’y soit opposée. 3 Si l’intérêt de la santé publique l’exige, la direction générale de la santé peut ordonner une autopsie, même contre la volonté de la personne décédée ou de ses proches. 4 Demeurent réservées les décisions des autorités judiciaires.
+1 Une autopsie ou un prélèvement sur un cadavre ne peut être pratiqué que si la personne décédée ou ses proches y ont expressément consenti, la volonté de la personne décédée devant toujours être respectée. 2 Les proches peuvent être informés des conclusions de l’autopsie par le truchement d’un médecin, à moins que la personne décédée ne s’y soit opposée. 3 Si l’intérêt de la santé publique l’exige, le médecin cantonal peut ordonner une autopsie, même si la personne décédée s’y est opposée de son vivant ou contre la volonté de ses proches, selon la législation fédérale.(23) 4 Demeurent réservées les décisions des autorités judiciaires.
 
 ## Chapitre VI Professions de la santé
 
@@ -636,17 +657,16 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 ## Chapitre X Police sanitaire
 
-### Art. 121(4) Lutte contre les maladies transmissibles – Principes <a id="art-121"></a>
+### Art. 121(23) Lutte contre les maladies transmissibles – Principes <a id="art-121"></a>
 
-1 La direction générale de la santé exécute les tâches de lutte contre les maladies transmissibles et les zoonoses, prévues par la législation fédérale. 2 Elle a notamment les attributions suivantes :
+1 La direction générale de la santé, soit pour elle le médecin cantonal, le vétérinaire cantonal ou le chimiste cantonal, exécute les tâches de lutte contre les maladies transmissibles et les zoonoses prévues par la loi fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014(25). 2 Elle a notamment les attributions suivantes :
 
-- a) assurer la coordination entre la Confédération, les cantons et les organes concernés aux niveaux cantonal et communal;
-- b) ordonner en particulier : 1° les enquêtes épidémiologiques et la surveillance médicale, 2° le traitement, l’isolement ou le transfert des malades dans une institution de santé, 3° la mise en quarantaine des personnes concernées, 4° la désinfection des locaux publics ou privés, 5° toutes les autres mesures justifiées par les circonstances;
-- c) veiller à l’application des dispositions sur la déclaration des maladies transmissibles et des zoonoses. 3 Le Conseil d’Etat fixe les modalités d’application de la législation fédérale sur la lutte contre les maladies transmissibles et les zoonoses, notamment les compétences de la direction générale de la santé, du département, des professionnels et des institutions de santé.
+- a) ordonner en particulier : 1° les enquêtes épidémiologiques, 2° la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé, 3° les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
+- b) participer à l’exploitation du réseau de laboratoires régionaux en collaboration avec les départements concernés. 3 En cas de menace d’apparition d’organismes pouvant transmettre des agents pathogènes à l’être humain, les autorités cantonales compétentes se coordonnent pour lutter contre ces organismes ou prévenir leur apparition. 4 Les autorités compétentes s’assurent que les médecins ou les institutions de santé prennent toutes les mesures en leur pouvoir pour prévenir la transmission des maladies transmissibles, notamment par des enquêtes d’entourage. 5 Le vétérinaire cantonal exécute les tâches de lutte contre les zoonoses et annonce au médecin cantonal et au chimiste cantonal les risques de zoonoses, selon la législation fédérale.
 
-### Art. 122 Lutte contre les maladies transmissibles – Déclaration obligatoire <a id="art-122"></a>
+### Art. 122(23) Lutte contre les maladies transmissibles – Déclaration obligatoire <a id="art-122"></a>
 
-Les professionnels de la santé soumis par le droit fédéral à l’obligation de déclarer les maladies transmissibles et les zoonoses doivent, dans les délais, faire les déclarations prévues au médecin cantonal ou au vétérinaire cantonal.
+1 Les professionnels de la santé, ainsi que les institutions de santé et les autorités compétentes, soumis par la loi fédérale sur les épidémies à l’obligation de déclarer les maladies transmissibles doivent, dans les délais, faire les déclarations prévues au médecin cantonal. 2 Les organes chargés de la surveillance et de la lutte contre les épizooties et les zoonoses doivent faire les déclarations prévues au vétérinaire cantonal. 3 Les données personnelles des individus collectées dans le cadre des enquêtes épidémiologiques et des déclarations obligatoires sont traitées conformément à la loi fédérale sur les épidémies.
 
 ### Art. 123 Contrôle des stupéfiants et lutte contre leur abus <a id="art-123"></a>
 
@@ -677,7 +697,7 @@ Les mesures et sanctions administratives sont applicables en cas de violation de
 - a) soumettre à conditions, suspendre ou interdire des activités nocives à la santé;
 - b) limiter ou interdire la circulation des personnes, des animaux ou des biens;
 - c) ordonner la fermeture de locaux;
-- d) ordonner le séquestre, la confiscation ou la destruction de biens ayant servi ou pouvant servir à des activités contraires au droit ou de biens résultant de telles activités. 2 Il prend en outre toutes les mesures prévues par la présente loi qui ne sont pas attribuées à une autre autorité. 3 Les coûts de ces mesures sont à la charge des personnes responsables.
+- d) ordonner le séquestre, la confiscation ou la destruction de biens ayant servi ou pouvant servir à des activités contraires au droit ou de biens résultant de telles activités. 2 Il prend en outre toutes les mesures prévues par la présente loi qui ne sont pas attribuées à une autre autorité. 3 Dans les cas où les conditions de l’article 30 de la loi fédérale sur les épidémies sont réunies, le médecin cantonal peut requérir la force publique pour l’exécution des mesures relatives à la surveillance médicale, à la quarantaine, à l’isolement ou à l’examen médical des personnes pouvant propager une maladie transmissible.(23) 4 Les coûts de ces mesures sont à la charge des personnes responsables. La loi fédérale sur les épidémies est réservée. (23)
 
 ### Art. 127(4) Sanctions administratives – Dispositions générales <a id="art-127"></a>
 
@@ -732,13 +752,17 @@ Professionnels de la santé 1 Les autorités compétentes pour prononcer des san
 
 1 Les parties, telles que définies dans la loi sur la commission de surveillance des professions de la santé et des droits des patients, du 7 avril 2006, reçoivent notification de la décision du département.(21) 2 La décision est communiquée au médecin cantonal ou au pharmacien cantonal. 3 Le dénonciateur est informé de manière appropriée du traitement de sa dénonciation. Il est tenu compte à cet égard de tous les intérêts publics et privés en présence, notamment, s’il y a lieu, du secret médical protégeant des tiers. 4 Si un intérêt public le justifie, la direction de l’institution de santé concernée doit être informée de manière appropriée de l’issue de la procédure concernant l’un de ses employés.
 
-### Art. 133(4) Sanctions administratives – Exécution <a id="art-133"></a>
+### Art. 133(23) Sanctions administratives – Exécution <a id="art-133"></a>
 
-Les décisions définitives infligeant une amende administrative en application de la présente loi sont assimilées à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+Les décisions définitives infligeant une amende administrative en application de la présente loi et celles mettant à la charge des intéressés les frais de travaux d’office ou des émoluments sont assimilées à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
 ### Art. 133A(4) Prescription <a id="art-133a"></a>
 
 Les dispositions prévues à l’article 46 de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, en matière de prescription sont applicables aux procédures disciplinaires visées par la présente loi.
+
+### Art. 133B(23) Frais de mesures <a id="art-133b"></a>
+
+1 Les coûts liés aux expertises ordonnées par le département sont pris en charge par l’Etat. 2 Les frais engendrés par les désinfections et les désinfestations, en particulier des moyens de transport et des marchandises, sont à la charge des propriétaires.
 
 ### Art. 134 Sanctions pénales <a id="art-134"></a>
 
@@ -771,7 +795,8 @@ Sont abrogées :
 - b) la loi concernant la constatation des décès et les interventions sur les cadavres humains, du 16 septembre 1988;
 - c) la loi sur les prélèvements et les transplantations d’organes et de tissus, du 28 mars 1996; (a)
 - d) la loi concernant les rapports entre membres des professions de la santé et patients, du 6 décembre 1987;
-- e) la loi sur l’exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001.
+- e) la loi sur l’exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001;
+- f) la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les épidémies), du 14 décembre 1978. (23)
 
 ### Art. 137 Entrée en vigueur <a id="art-137"></a>
 
@@ -779,7 +804,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Art. 138 Dispositions transitoires <a id="art-138"></a>
 
-1 Les institutions de santé ainsi que les personnes souhaitant exercer une profession de la santé ou une pratique complémentaire sont assujetties aux dispositions relatives à celles-ci dès l'entrée en vigueur de la présente loi. 2 Les autorisations délivrées avant l'entrée en vigueur de la présente loi sur la base de l'ancien droit restent valables à l'exception des autorisations délivrées aux permanences et aux médecins-assistants qui y exercent, lesquels disposent d'un délai de 5 ans pour s'adapter aux nouvelles exigences et conditions légales. Dans l'intervalle, les médecins-assistants continuent à travailler sous la responsabilité et la surveillance d'un médecin inscrit au registre de sa profession. Modification du 29 novembre 2013 3 Les dossiers remis à la direction générale de la santé jusqu’à l’entrée en vigueur de l’article 58 tel que modifié par la loi 11173, du 29 novembre 2013, demeurent placés sous sa responsabilité. Elle peut déléguer cette activité à une association professionnelle.(13)
+1 Les institutions de santé ainsi que les personnes souhaitant exercer une profession de la santé ou une pratique complémentaire sont assujetties aux dispositions relatives à celles-ci dès l'entrée en vigueur de la présente loi. 2 Les autorisations délivrées avant l'entrée en vigueur de la présente loi sur la base de l'ancien droit restent valables à l'exception des autorisations délivrées aux permanences et aux médecins-assistants qui y exercent, lesquels disposent d'un délai de 5 ans pour s'adapter aux nouvelles exigences et conditions légales. Dans l'intervalle, les médecins-assistants continuent à travailler sous la responsabilité et la surveillance d'un médecin inscrit au registre de sa profession. Modification du 29 novembre 2013 3 Les dossiers remis à la direction générale de la santé jusqu’à l’entrée en vigueur de l’article 58 tel que modifié par la loi 11173, du 29 novembre 2013, demeurent placés sous sa responsabilité. Elle peut déléguer cette activité à une association professionnelle.(13) Modification du 1er novembre 2019 4 Les besoins en matière d’équipements médico-techniques lourds sont réputés couverts à compter du 31 décembre 2018. (24) 5 Toute demande d’acquisition, de mise en service ou d’utilisation de tels équipements est par conséquent examinée en fonction des équipements recensés au 31 décembre 2018. (24)
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -831,3 +856,12 @@ n.t. : 71/3, 71/4, section 2 du chap. VI, 74/1, 75 (note), 75/1 phr. 1, 78 (note
 |---|---|---|
 
 a. : 127/1e, 127/3c, 135/2
+
+| 23. n. : cons., 21/4, 21A, 21B, ( d. : 126/3 >> 126/4) 126/3, 133B, 136/f; | 01.11.2019 | 18.01.2020 |
+|---|---|---|
+
+n.t. : 6/4, 21/2, 21/3, 28, 30, 31, 33/1, 70/3, 121, 122, 126/4, 133
+
+| 24. n. : (d. : 5/2c >> 5/2d) 5/2c, chap. IVA, 33A, 138/4, 138/5 | 01.11.2019 | 18.01.2020 |
+|---|---|---|
+| 25. n.t. : rectification selon 7C/1, B 2 05 (7°cons., 121/1) | 18.01.2020 | 18.01.2020 |
