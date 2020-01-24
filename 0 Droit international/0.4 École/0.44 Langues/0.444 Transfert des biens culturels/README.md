@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -17,3 +17,4 @@
 | [0.444.145.41](0.444.145.41%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20italienne%20concernant%20l%27importation%20et%20le%20retour%E2%80%A6%20%282006%29.md) | Accord du 20 octobre 2006 entre le Conseil fédéral suisse et le Gouvernement de la République italienne concernant l'importation et le retour de biens culturels (avec annexe) |  | 2008-04-27 | 2008-04-27 ([RO 2008 2023](https://fedlex.data.admin.ch/eli/oc/2008/287)) |
 | [0.444.156.31](0.444.156.31%20Accord%20avec%20le%20Gouvernement%20des%20%C3%89tats-Unis%20mexicains%20portant%20sur%20l%27importation%20et%20le%20retour%E2%80%A6%20%282017%29.md) | Accord du 24 août 2017 entre le Conseil fédéral suisse et le Gouvernement des États-Unis mexicains portant sur l'importation et le retour de biens culturels (avec annexes) |  | 2018-07-25 | 2018-07-25 ([RO 2018 2713](https://fedlex.data.admin.ch/eli/oc/2018/399)) |
 | [0.444.164.11](0.444.164.11%20Accord%20de%20coop%C3%A9ration%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20P%C3%A9rou%20pour%20emp%C3%AAcher%20le%20trafic%E2%80%A6%20%282016%29.md) | Accord de coopération du 12 juillet 2016 entre le Conseil fédéral suisse et le Gouvernement de la République du Pérou pour empêcher le trafic illicite de biens culturels (avec annexes) |  | 2016-10-19 | 2016-10-19 ([RO 2016 3503](https://fedlex.data.admin.ch/eli/oc/2016/590)) |
+| [0.444.2](0.444.2%20Convention%20sur%20la%20protection%20du%20patrimoine%20culturel%20subaquatique%20%282001%29.md) | Convention du 2 novembre 2001 sur la protection du patrimoine culturel subaquatique |  | 2020-01-25 | 2020-01-25 ([RO 2020 539](https://fedlex.data.admin.ch/eli/oc/2020/101)) |
