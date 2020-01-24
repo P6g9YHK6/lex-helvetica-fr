@@ -4,19 +4,19 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2019-05-14"
+version_date: "2020-01-25"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur la promotion de l'agriculture (LPromAgr)
+# Texte en vigueur
 
-Tableau historique
+## Loi sur la promotion de l'agriculture (LPromAgr) 
 
 du 21 octobre 2004
 
-(Entrée en vigueur : 1er janvier 2005)
+(Entrée en vigueur : 1<sup>er</sup> janvier 2005)
 
 Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l'agriculture, du 29 avril 1998 (ci-après : la loi fédérale), décrète ce qui suit :
 
@@ -24,18 +24,20 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 ### Art. 1 But <a id="art-1"></a>
 
-1 La présente loi s'inscrit dans les principes du développement durable. Elle a pour but de promouvoir, dans le canton de Genève, une agriculture productrice, rémunératrice, concurrentielle, respectueuse de l’environnement et répondant aux normes sociales et aux besoins du marché et de la population. 2 Elle vise, en particulier, à :
+<sup>1</sup> La présente loi s'inscrit dans les principes du développement durable. Elle a pour but de promouvoir, dans le canton de Genève, une agriculture productrice, rémunératrice, concurrentielle, respectueuse de l’environnement et répondant aux normes sociales et aux besoins du marché et de la population.
 
-- a) promouvoir une production diversifiée, saine et de qualité;
-- b) améliorer les bases de production;
-- c) améliorer les conditions d’existence de la population paysanne, ainsi que les conditions de travail des ouvriers agricoles;
-- d) assurer et soutenir la promotion et l’écoulement des produits agricoles genevois;
-- e) sauvegarder la viabilité des espaces ruraux;
-- f) favoriser la préservation et l’entretien des ressources naturelles et du paysage;
-- g) garantir une formation et une vulgarisation agricoles de qualité;
-- h) favoriser les liens entre la ville et la campagne, dans une perspective de plus grande proximité.
+<sup>2</sup> Elle vise, en particulier, à :
 
-3 La présente loi complète et met en œuvre la loi fédérale.
+- a)  promouvoir une production diversifiée, saine et de qualité;
+- b)  améliorer les bases de production;
+- c)  améliorer les conditions d’existence de la population paysanne, ainsi que les conditions de travail des ouvriers agricoles;
+- d)  assurer et soutenir la promotion et l’écoulement des produits agricoles genevois;
+- e)  sauvegarder la viabilité des espaces ruraux;
+- f)   favoriser la préservation et l’entretien des ressources naturelles et du paysage;
+- g)  garantir une formation et une vulgarisation agricoles de qualité;
+- h)  favoriser les liens entre la ville et la campagne, dans une perspective de plus grande proximité.
+
+<sup>3</sup> La présente loi complète et met en œuvre la loi fédérale.
 
 ### Art. 2 Pérennité de l'agriculture <a id="art-2"></a>
 
@@ -53,13 +55,23 @@ La présente loi s’applique à tous les secteurs de l’agriculture, au sens d
 
 Le département chargé de l’agriculture (ci-après : département) est compétent pour l’application de la présente loi et de ses dispositions d’exécution.
 
+### Art. 5A[^m9] <a id="art-5a"></a>
+
+<sup>1</sup> Le département institue une commission des améliorations structurelles chargée de l’affectation des prêts et subventions prévus au chapitre IV.
+
+<sup>2</sup> Sa composition et son mode de fonctionnement sont fixés par voie réglementaire.
+
 ## Chapitre II Production
+
+silgeneve, 1
 
 ### Art. 6 Qualité de la production <a id="art-6"></a>
 
-1 La production agricole doit se réaliser dans le respect de la santé, de l’environnement, et des espèces animales. 2 Les filières agroalimentaires fournissent les indications utiles quant au mode de production et à la traçabilité des produits.
+<sup>1</sup> La production agricole doit se réaliser dans le respect de la santé, de l’environnement, et des espèces animales.
 
-### Art. 6A(5) <a id="art-6a"></a>
+<sup>2</sup> Les filières agroalimentaires fournissent les indications utiles quant au mode de production et à la traçabilité des produits.
+
+### Art. 6A[^m5] <a id="art-6a"></a>
 
 La culture de plantes génétiquement modifiées pour les productions agricoles et la détention d’animaux de rentes génétiquement modifiés sont interdites sur le territoire cantonal, dans les limites du droit fédéral.
 
@@ -69,17 +81,29 @@ La culture et l’utilisation locale de matières premières renouvelables issue
 
 ### Art. 8 Modes de production <a id="art-8"></a>
 
-1 Le canton soutient les modes de production particulièrement respectueux de l'environnement et des espèces animales. 2 Sont en particulier favorisées les reconversions d’exploitations à l’agriculture biologique. (7) 3 Il soutient également la production animale, le développement de l'élevage et les abattoirs de proximité, notamment en application de la législation fédérale en la matière. (7)
+<sup>1</sup> Le canton soutient les modes de production particulièrement respectueux de l'environnement et des espèces animales.
+
+<sup>2</sup> Sont en particulier favorisées les reconversions d’exploitations à l’agriculture biologique.[^m7]
+
+<sup>3</sup> Il soutient également la production animale, le développement de l'élevage et les abattoirs de proximité, notamment en application de la législation fédérale en la matière.[^m7]
 
 ## Chapitre III Promotion et commercialisation
 
 ### Art. 9 Communication <a id="art-9"></a>
 
-1 Les mesures visant à favoriser les connaissances et l’éducation de la population en matière d'agriculture genevoise, ainsi que ses produits et services sont soutenues. 2 Les initiatives visant à un rapprochement entre la ville et la campagne sont encouragées.
+<sup>1</sup> Les mesures visant à favoriser les connaissances et l’éducation de la population en matière d'agriculture genevoise, ainsi que ses produits et services sont soutenues.
+
+<sup>2</sup> Les initiatives visant à un rapprochement entre la ville et la campagne sont encouragées.
 
 ### Art. 10 Promotion <a id="art-10"></a>
 
-1 Le canton soutient toute initiative pertinente visant à promouvoir et faciliter la mise en valeur des produits agricoles genevois. 2 Sont en particulier favorisées les mesures promotionnelles et d’information en faveur de l’agriculture genevoise qui s’inscrivent dans une démarche collective et d’intérêt général. 3 De même, est encouragée la participation de l’agriculture genevoise à des foires et manifestations. 4 Le canton veille à ce que la consommation de produits agricoles genevois soit favorisée, notamment dans les manifestations locales.
+<sup>1</sup> Le canton soutient toute initiative pertinente visant à promouvoir et faciliter la mise en valeur des produits agricoles genevois.
+
+<sup>2</sup> Sont en particulier favorisées les mesures promotionnelles et d’information en faveur de l’agriculture genevoise qui s’inscrivent dans une démarche collective et d’intérêt général.
+
+<sup>3</sup> De même, est encouragée la participation de l’agriculture genevoise à des foires et manifestations.
+
+<sup>4</sup> Le canton veille à ce que la consommation de produits agricoles genevois soit favorisée, notamment dans les manifestations locales.
 
 ### Art. 11 Observation du marché <a id="art-11"></a>
 
@@ -91,15 +115,19 @@ Le développement de marques de garantie et d’appellations d’origine et de p
 
 ### Art. 13 Commercialisation <a id="art-13"></a>
 
-1 Le canton favorise le placement et l’écoulement des produits agricoles genevois, lesquels doivent être distinctement identifiés, notamment en vue de l'obtention de prix équitables. 2 La consommation de produits agricoles genevois dans la restauration est encouragée. Le canton veille, en particulier, à ce que ces derniers soient proposés prioritairement par les collectivités publiques, ainsi que lors de manifestations ayant bénéficié de subventions cantonales.
+<sup>1</sup> Le canton favorise le placement et l’écoulement des produits agricoles genevois, lesquels doivent être distinctement identifiés, notamment en vue de l'obtention de prix équitables.
+
+<sup>2</sup> La consommation de produits agricoles genevois dans la restauration est encouragée. Le canton veille, en particulier, à ce que ces derniers soient proposés prioritairement par les collectivités publiques, ainsi que lors de manifestations ayant bénéficié de subventions cantonales.
 
 ### Art. 14 Projets innovateurs et prestations de services <a id="art-14"></a>
 
-1 Les projets ayant pour but la culture, la fabrication, la transformation ou la commercialisation de produits agricoles et agroalimentaires innovants, ainsi que le développement de prestations de services, contribuant à la création d'une valeur ajoutée à l’agriculture, sont encouragés. 2 En particulier, doit être favorisée l’adoption de nouveaux procédés de production, de transformation et de commercialisation.
+<sup>1</sup> Les projets ayant pour but la culture, la fabrication, la transformation ou la commercialisation de produits agricoles et agroalimentaires innovants, ainsi que le développement de prestations de services, contribuant à la création d'une valeur ajoutée à l’agriculture, sont encouragés.
+
+<sup>2</sup> En particulier, doit être favorisée l’adoption de nouveaux procédés de production, de transformation et de commercialisation.
 
 ### Art. 15 Relations avec la région <a id="art-15"></a>
 
-La mise en valeur et la commercialisation des produits agricoles genevois sont assurées, notamment, par une collaboration au niveau régional.
+silgeneve, 2 La mise en valeur et la commercialisation des produits agricoles genevois sont assurées, notamment, par une collaboration au niveau régional.
 
 ### Art. 16 Collaboration avec les autres branches de l'économie <a id="art-16"></a>
 
@@ -119,13 +147,13 @@ Le canton est autorisé à recevoir de la Confédération des fonds destinés à
 
 #### Art. 19 Crédits d’investissements cantonaux <a id="art-19"></a>
 
-1 Des prêts ou des subventions destinés à soutenir des investissements peuvent être accordés en vue :
+<sup>1</sup> Des prêts ou des subventions destinés à soutenir des investissements peuvent être accordés en vue :
 
-- a) d'améliorer la structure des exploitations agricoles;
-- b) de favoriser la valorisation des productions agricoles;
-- c) d'aide à l'installation.
+- a)  d'améliorer la structure des exploitations agricoles;
+- b)  de favoriser la valorisation des productions agricoles;
+- c)  d'aide à l'installation.
 
-2 Les prêts doivent être remboursés dans un délai de 20 ans au plus.
+<sup>2</sup> Les prêts doivent être remboursés dans un délai de 20 ans au plus.
 
 ### Section 2 Mesures sociales
 
@@ -135,7 +163,9 @@ Le canton peut accorder des prêts visant à diminuer l’endettement des exploi
 
 #### Art. 21 Ouvriers agricoles <a id="art-21"></a>
 
-1 Une attention particulière est portée aux conditions de travail des ouvriers agricoles œuvrant sur le territoire genevois. 2 A cet effet, et dans les limites de ses compétences, le canton met tout en œuvre en vue de l'harmonisation des conditions de travail des ouvriers agricoles au niveau fédéral et de leur soumission à la législation fédérale sur le travail.
+<sup>1</sup> Une attention particulière est portée aux conditions de travail des ouvriers agricoles œuvrant sur le territoire genevois.
+
+<sup>2</sup> A cet effet, et dans les limites de ses compétences, le canton met tout en œuvre en vue de l'harmonisation des conditions de travail des ouvriers agricoles au niveau fédéral et de leur soumission à la législation fédérale sur le travail.
 
 ## Chapitre V Préservation de l’espace rural et des ressources naturelles
 
@@ -145,11 +175,17 @@ Les mesures d'aménagement du territoire touchant les terrains appropriés à un
 
 ### Art. 23 Protection des ressources naturelles et gestion du paysage <a id="art-23"></a>
 
-1 Les projets agricoles visant à préserver particulièrement les ressources naturelles sont soutenus. 2 Peuvent également être favorisées des activités agricoles contribuant au maintien ou à l’amélioration du paysage.
+<sup>1</sup> Les projets agricoles visant à préserver particulièrement les ressources naturelles sont soutenus.
+
+<sup>2</sup> Peuvent également être favorisées des activités agricoles contribuant au maintien ou à l’amélioration du paysage.
 
 ### Art. 24 Protection des sols <a id="art-24"></a>
 
-1 Toute mesure utile visant à garantir à long terme la fertilité des sols doit être prise. 2 Il convient, en particulier, d'encourager les méthodes d'exploitation ménageant particulièrement les sols. 3 Des règles sur les moyens destinés à lutter contre les atteintes à la fertilité des sols peuvent également être édictées, dans les limites de la législation fédérale en la matière.
+<sup>1</sup> Toute mesure utile visant à garantir à long terme la fertilité des sols doit être prise.
+
+<sup>2</sup> Il convient, en particulier, d'encourager les méthodes d'exploitation ménageant particulièrement les sols.
+
+<sup>3</sup> Des règles sur les moyens destinés à lutter contre les atteintes à la fertilité des sols peuvent également être édictées, dans les limites de la législation fédérale en la matière.
 
 ### Art. 25 Patrimoine végétal et animal <a id="art-25"></a>
 
@@ -157,7 +193,13 @@ La conservation et l'amélioration du patrimoine génétique végétal et animal
 
 ### Art. 26 Protection des cultures <a id="art-26"></a>
 
-1 Le canton veille à la surveillance de l’état sanitaire des cultures agricoles et horticoles productrices. 2 Il peut adopter des mesures de lutte contre les maladies, ravageurs et autres organismes nuisibles. 3 Il peut déléguer certaines tâches aux communes et aux organisations professionnelles reconnues.
+silgeneve, 3
+
+<sup>1</sup> Le canton veille à la surveillance de l’état sanitaire des cultures agricoles et horticoles productrices.
+
+<sup>2</sup> Il peut adopter des mesures de lutte contre les maladies, ravageurs et autres organismes nuisibles.
+
+<sup>3</sup> Il peut déléguer certaines tâches aux communes et aux organisations professionnelles reconnues.
 
 ### Art. 27 Dommages exceptionnels <a id="art-27"></a>
 
@@ -167,7 +209,13 @@ Le canton peut venir en aide aux exploitants victimes de dommages naturels non p
 
 ### Art. 28 Principes <a id="art-28"></a>
 
-1 La formation professionnelle et la formation continue dans tous les secteurs de l’agriculture sont encouragées, conformément aux dispositions fédérales et cantonales en la matière. 2 A cet effet, les institutions et associations professionnelles reconnues par le département chargé de l'instruction publique peuvent se voir confier des tâches liées aux deux types de formation visés à l'alinéa 1. 3 La vulgarisation agricole est favorisée, notamment dans les domaines techniques, de gestion d’entreprise et d’économie familiale. 4 Il en va de même des essais et études agricoles, notamment dans le cadre des structures publiques existantes.
+<sup>1</sup> La formation professionnelle et la formation continue dans tous les secteurs de l’agriculture sont encouragées, conformément aux dispositions fédérales et cantonales en la matière.
+
+<sup>2</sup> A cet effet, les institutions et associations professionnelles reconnues par le département chargé de l'instruction publique peuvent se voir confier des tâches liées aux deux types de formation visés à l'alinéa 1.
+
+<sup>3</sup> La vulgarisation agricole est favorisée, notamment dans les domaines techniques, de gestion d’entreprise et d’économie familiale.
+
+<sup>4</sup> Il en va de même des essais et études agricoles, notamment dans le cadre des structures publiques existantes.
 
 ## Chapitre VII Mesures financières
 
@@ -177,34 +225,67 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 
 ### Art. 30 Alimentation du fonds <a id="art-30"></a>
 
-1 Le fonds de promotion agricole est alimenté par :
+<sup>1</sup> Le fonds de promotion agricole est alimenté par :
 
-- a) les contributions annuelles des exploitants;
-- b) les attributions budgétaires annuelles de l'Etat;(3)
-- c) les subventions éventuelles de la Confédération;
-- d) les contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
-- e) les contributions éventuelles issues d’action de partenariat avec le secteur privé;
-- f) les dons et les legs.
+- a)  les contributions annuelles des exploitants;
+- b)  les attributions budgétaires annuelles de l'Etat;[^m3]
+- c)  les subventions éventuelles de la Confédération;
+- d)  les contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
+- e)  les contributions éventuelles issues d’action de partenariat avec le secteur privé;
+- f)   les dons et les legs.
 
-2 Le fonds de promotion agricole peut également être alimenté par les compensations financières visées à l'article 22 de la présente loi.
+<sup>2</sup> Le fonds de promotion agricole peut également être alimenté par les compensations financières visées à l'article 22 de la présente loi.
 
 ### Art. 31 Contributions des exploitants et perception <a id="art-31"></a>
 
-1 Les contributions visées à l'article 30, alinéa 1, lettre a, sont fixées en fonction de la surface agricole utile et du type de production. Elles s'échelonnent entre 5 et 100 francs par hectare. Elles sont affectées au financement d'installations destinées à la promotion ou à la commercialisation de produits agricoles et de services en faveur des exploitants. 2 Les contributions relatives aux produits viti-vinicoles sont fixées dans la loi sur la viticulture, du 17 mars 2000. 3 Ces contributions sont perçues au moyen de bordereaux notifiés par le département et peuvent faire l'objet d'une réclamation auprès du département, dans les 30 jours à compter de leur notification. 4 Elles sont échues dès la notification du bordereau et doivent être acquittées dans les 30 jours suivant l'échéance. 5 Les taxes impayées font l'objet d'une sommation valant titre exécutoire, conformément à l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
+<sup>1</sup> Les contributions visées à l'article 30, alinéa 1, lettre a, sont fixées en fonction de la surface agricole utile et du type de production. Elles s'échelonnent entre 5 et 100 francs par hectare. Elles sont affectées au financement d'installations destinées à la promotion ou à la commercialisation de produits agricoles et de services en faveur des exploitants.
+
+<sup>2</sup> Les contributions relatives aux produits viti-vinicoles sont fixées dans la loi sur la viticulture, du 17 mars 2000.
+
+<sup>3</sup> Ces contributions sont perçues au moyen de bordereaux notifiés par le département et peuvent faire l'objet d'une réclamation auprès du département, dans les 30 jours à compter de leur notification.
+
+<sup>4</sup> Elles sont échues dès la notification du bordereau et doivent être acquittées dans les 30 jours suivant l'échéance.
+
+<sup>5</sup> Les taxes impayées font l'objet d'une sommation valant titre exécutoire, conformément à l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite.
 
 ### Art. 32 Commission d'attribution <a id="art-32"></a>
 
-1 Le département institue une commission d'attribution du fonds de promotion agricole, chargée d'en définir l'affectation, dans les limites de l'article 31, alinéa 1. 2 La composition et le mode de fonctionnement de cette commission sont fixés par voie réglementaire. 3 Cette commission travaille en collaboration avec l'organisme chargé de la promotion des produits agricoles de Genève. 4 Des sous-commissions peuvent être créées par secteurs de production.
+<sup>1</sup> Le département institue une commission d'attribution du fonds de promotion agricole, chargée d'en définir l'affectation, dans les limites de l'article 31, alinéa 1.
 
-### Art. 33 Fonds de compensation agricole <a id="art-33"></a>
+<sup>2</sup> La composition et le mode de fonctionnement de cette commission sont fixés par voie réglementaire.
 
-1 Les compensations financières, visées à l'article 22 de la présente loi, servent à alimenter, en complément à des contributions de l'Etat inscrites au budget, un fonds destiné à financer les mesures prévues au chapitre IV de la présente loi. Ce fonds peut également contribuer au financement d’autres mesures en rapport avec l’agriculture.(2) 2 Le département institue une commission d'attribution du fonds de compensation agricole, chargée d'en définir l'affectation. 3 La composition et le mode de fonctionnement de cette commission sont fixés par voie réglementaire.
+<sup>3</sup> Cette commission travaille en collaboration avec l'organisme chargé de la promotion des produits agricoles de Genève.
+
+<sup>4</sup> Des sous-commissions peuvent être créées par secteurs de production.
+
+### Art. 33[^m9] Fonds de compensation agricole <a id="art-33"></a>
+
+silgeneve, 4
+
+<sup>1</sup> Sous la dénomination « fonds de compensation agricole », il est créé un fonds affecté, destiné à financer tout ou partie des mesures en faveur de l’agriculture visant à préserver la viabilité et la durabilité des terres cultivables, à savoir en particulier :
+
+- a)  les projets répondant aux conditions de la loi sur les améliorations foncières, du 5 juin 1987;
+- b)  les soutiens découlant de la loi visant à promouvoir des mesures en faveur de la biodiversité et de la qualité du paysage en agriculture, du 14 novembre 2014;
+- c)  les mesures liées à la protection des sols, en particulier celles visant à réduire l’usage des produits phytosanitaires en application de l’article 24 de la présente loi;
+- d)  la vulgarisation agricole au sens de l’article 28 de la présente loi.
+
+<sup>2</sup> Ce fonds est alimenté par :
+
+- a)  le produit des taxes issues du fonds de compensation et visé à l’article 30D, alinéa 1, lettre b, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;
+- b)  les compensations financières visées à l’article 22 de la présente loi;
+- c)  des contributions de l’Etat inscrites au budget.
+
+<sup>3</sup> Le département gère le fonds de compensation agricole.
 
 ## Chapitre VIII Procédures
 
 ### Art. 34 Octroi des prestations <a id="art-34"></a>
 
-1 Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton. 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire. 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité, de l'emploi et de la santé(8).
+<sup>1</sup> Les prestations découlant de la présente loi sont allouées dans la mesure des capacités financières du canton.
+
+<sup>2</sup> Les conditions et charges liées à ces prestations sont définies par voie réglementaire.
+
+<sup>3</sup> Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité, de l'emploi et de la santé[^m8].
 
 ### Art. 35 Délégation de compétences <a id="art-35"></a>
 
@@ -218,7 +299,11 @@ En cas de non-respect des obligations découlant de la présente loi, le départ
 
 ### Art. 37 Amende administrative <a id="art-37"></a>
 
-1 Les infractions à la présente loi, à ses dispositions d'application et aux mesures ordonnées en vertu de cette législation, sont passibles d'une amende administrative de 100 francs à 60 000 francs. 2 Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. Les sanctions sont applicables directement aux sociétés ou entreprises précitées, lorsqu'il n'apparaît pas, de prime abord, quelles sont les personnes responsables. 3 La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans.
+<sup>1</sup> Les infractions à la présente loi, à ses dispositions d'application et aux mesures ordonnées en vertu de cette législation, sont passibles d'une amende administrative de 100 francs à 60 000 francs.
+
+<sup>2</sup> Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom. Les sanctions sont applicables directement aux sociétés ou entreprises précitées, lorsqu'il n'apparaît pas, de prime abord, quelles sont les personnes responsables.
+
+<sup>3</sup> La poursuite des contraventions mentionnées à l'alinéa 1 se prescrit par 5 ans.
 
 ### Art. 38 Dispositions pénales <a id="art-38"></a>
 
@@ -228,7 +313,9 @@ Les dispositions pénales prévues aux articles 172 à 176 de la loi fédérale 
 
 ### Art. 39 Emoluments <a id="art-39"></a>
 
-1 Le département peut percevoir des émoluments pour les frais résultant de l'application de la présente loi. 2 Ces émoluments sont fixés par le Conseil d'Etat.
+<sup>1</sup> Le département peut percevoir des émoluments pour les frais résultant de l'application de la présente loi.
+
+<sup>2</sup> Ces émoluments sont fixés par le Conseil d'Etat.
 
 ### Art. 40 Dispositions d'application <a id="art-40"></a>
 
@@ -238,35 +325,51 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 
 Sont abrogées :
 
-- a) la loi autorisant le Conseil d'Etat à faire des avances aux caisses locales de crédit agricole (système Raiffeisen), du 22 février 1930;
-- b) la loi autorisant le Conseil d’Etat à recevoir de la Confédération des prêts, au titre de crédits d’investissements destinés à l’agriculture, du 16 juin 1972;
-- c) la loi concernant la protection des cultures et des fonds ruraux, du 21 mai 1913;
-- d) la loi sur les biens et usages ruraux, du 6 octobre 1791;
-- e) la loi autorisant le Conseil d'Etat à emprunter 3 500 000 F destinés à lui permettre d'octroyer des prêts aux entreprises maraîchères et horticoles sinistrées, du 7 juin 1985;
-- f) la loi sur les caisses locales d'assurance mutuelle contre les pertes de bétail bovin, du 29 juin 1921.
+silgeneve, 5
+
+- a)  la loi autorisant le Conseil d'Etat à faire des avances aux caisses locales de crédit agricole (système Raiffeisen), du 22 février 1930;
+- b)  la loi autorisant le Conseil d’Etat à recevoir de la Confédération des prêts, au titre de crédits d’investissements destinés à l’agriculture, du 16 juin 1972;
+- c)  la loi concernant la protection des cultures et des fonds ruraux, du 21 mai 1913;
+- d)  la loi sur les biens et usages ruraux, du 6 octobre 1791;
+- e)  la loi autorisant le Conseil d'Etat à emprunter 3 500 000 F destinés à lui permettre d'octroyer des prêts aux entreprises maraîchères et horticoles sinistrées, du 7 juin 1985;
+- f)   la loi sur les caisses locales d'assurance mutuelle contre les pertes de bétail bovin, du 29 juin 1921.
 
 ### Art. 42 Entrée en vigueur <a id="art-42"></a>
 
-La présente loi entre en vigueur le 1 er janvier 2005.
+La présente loi entre en vigueur le 1<sup>er</sup> janvier 2005.
 
-### Art. 43 Dispositions transitoires <a id="art-43"></a>
+### Art. 43 Dispositions transitoires Organismes génétiquement modifiés  <a id="art-43"></a>
 
-Organismes génétiquement modifiés 1 Seuls ont droit aux prestations cantonales prévues dans la présente loi les agriculteurs qui n'utilisent pas d'organismes génétiquement modifiés, ni de produits qui en sont issus. 2 Le non-usage de tels organismes est attesté par tout document prouvant que les intéressés ont requis les informations nécessaires sur les produits qu'ils utilisent et leur composition. 3 Le non-respect, par les agriculteurs, de leurs engagements, entraîne la prise des mesures et sanctions prévues dans le chapitre IX de la présente loi. 4 A intervalles réguliers, le Conseil d'Etat procède à un réexamen de cette problématique, ce en fonction de l'évolution de la recherche et des prescriptions du droit fédéral.
+<sup>1</sup> Seuls ont droit aux prestations cantonales prévues dans la présente loi les agriculteurs qui n'utilisent pas d'organismes génétiquement modifiés, ni de produits qui en sont issus.
 
-### RSG Intitulé Date d'adoption Entrée en vigueur
+<sup>2</sup> Le non-usage de tels organismes est attesté par tout document prouvant que les intéressés ont requis les informations nécessaires sur les produits qu'ils utilisent et leur composition.
 
-21.10.2004 01.01.2005
+<sup>3</sup> Le non-respect, par les agriculteurs, de leurs engagements, entraîne la prise des mesures et sanctions prévues dans le chapitre IX de la présente loi.
 
-### Lsur la promotion de l’agriculture
+<sup>4</sup> A intervalles réguliers, le Conseil d'Etat procède à un réexamen de cette problématique, ce en fonction de l'évolution de la recherche et des prescriptions du droit fédéral.
+
+Date Entrée en RSG                             Intitulé d'adoption vigueur
+
+| M 2 05        L sur la promotion de l’agriculture | 21.10.2004 | 01.01.2005 |
+|---|---|---|
 
 Modifications :
 
-| 1. n. : 34/3 | 25.01.2008 | 08.04.2008 |
+| 1.  n. : 34/3 | 25.01.2008 | 08.04.2008 |
 |---|---|---|
-| 2. n.t. : 33/1 | 01.07.2010 | 01.01.2011 |
-| 3. n.t. : 30/1b | 04.10.2013 | 01.01.2014 |
-| 4. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 15.02.2014 | 15.02.2014 |
-| 5. n. : 6A | 29.01.2016 | 30.03.2016 |
-| 6. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 04.09.2018 | 04.09.2018 |
-| 7. n. : (d. : 8/2 >> 8/3) 8/2 | 23.11.2018 | 26.01.2019 |
-| 8. n.t. : rectification selon 7C/1, B 2 05 (34/3) | 14.05.2019 | 14.05.2019 |
+| 2.  n.t. : 33/1 | 01.07.2010 | 01.01.2011 |
+| 3.  n.t. : 30/1b | 04.10.2013 | 01.01.2014 |
+| 4.  n.t. : rectification selon 7C/1, B 2 05 (34/3) | 15.02.2014 | 15.02.2014 |
+| 5.  n. : 6A | 29.01.2016 | 30.03.2016 |
+| 6.  n.t. : rectification selon 7C/1, B 2 05 (34/3) | 04.09.2018 | 04.09.2018 |
+| 7.  n. : (d. : 8/2 >> 8/3) 8/2 | 23.11.2018 | 26.01.2019 |
+| 8.  n.t. : rectification selon 7C/1, B 2 05 (34/3) | 14.05.2019 | 14.05.2019 |
+| 9.  n. : 5A; n.t. : 33 | 22.11.2019 | 25.01.2020 |
+
+silgeneve, 6
+
+[^m3]: 3. n.t. : 30/1b (04.10.2013, 01.01.2014)
+[^m5]: 5. n. : 6A (29.01.2016, 30.03.2016)
+[^m7]: 7. n. : (d. : 8/2 >> 8/3) 8/2 (23.11.2018, 26.01.2019)
+[^m8]: 8. n.t. : rectification selon 7C/1, B 2 05 (34/3) (14.05.2019, 14.05.2019)
+[^m9]: 9. n. : 5A; n.t. : 33 (22.11.2019, 25.01.2020)
