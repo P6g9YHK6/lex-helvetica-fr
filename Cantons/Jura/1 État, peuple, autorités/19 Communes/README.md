@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [190.11](190.11%20Loi%20sur%20les%20communes%20%28LCom%29.md) | Loi sur les communes | LCom | 2005-01-01 | 2020-01-01 |
 | [190.111](190.111%20D%C3%A9cret%20sur%20les%20communes.md) | Décret sur les communes |  | 1979-01-01 | 2016-03-01 |
-| [190.211](190.211%20Ordonnance%20concernant%20la%20rectification%20et%20l%E2%80%99abornement%20des%20limites%20communales.md) | Ordonnance concernant la rectification et l’abornement des limites communales |  | 1979-01-01 | 1979-01-01 |
 | [190.31](190.31%20D%C3%A9cret%20sur%20la%20fusion%20de%20communes.md) | Décret sur la fusion de communes |  | 2005-01-01 | 2016-03-01 |
 | [190.611](190.611%20D%C3%A9cret%20concernant%20l%27administration%20financi%C3%A8re%20des%20communes.md) | Décret concernant l'administration financière des communes |  | 1988-01-01 | 2019-09-01 |
 | [190.614.1](190.614.1%20Loi%20concernant%20la%20classification%20judiciaire%20des%20biens%20communaux.md) | Loi concernant la classification judiciaire des biens communaux |  | 1979-01-01 | 1979-01-01 |
