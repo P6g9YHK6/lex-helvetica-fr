@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [956.1](956.1%20Loi%20sur%20l%27Autorit%C3%A9%20f%C3%A9d%C3%A9rale%20de%20surveillance%20des%20march%C3%A9s%20financiers%20%28Loi%20sur%20la%20surveillance%E2%80%A6.md) | Loi du 22 juin 2007 sur l'Autorité fédérale de surveillance des marchés financiers (Loi sur la surveillance des marchés financiers, LFINMA) | LFINMA | 2009-01-01 | 2020-01-01 ([RO 2019 4417](https://fedlex.data.admin.ch/eli/oc/2019/758)) |
+| [956.11](956.11%20Ordonnance%20relative%20%C3%A0%20la%20loi%20sur%20la%20surveillance%20des%20march%C3%A9s%20financiers.md) | Ordonnance du 13 décembre 2019 relative à la loi sur la surveillance des marchés financiers |  | 2020-02-01 | 2020-02-01 ([RO 2020 137](https://fedlex.data.admin.ch/eli/oc/2020/23)) |
 | [956.121](956.121%20Ordonnance%20de%20la%20FINMA%20sur%20son%20personnel.md) | Ordonnance de la FINMA du 11 août 2008 sur son personnel |  | 2009-01-01 | 2015-07-01 ([RO 2015 2035](https://fedlex.data.admin.ch/eli/oc/2015/376)) |
 | [956.122](956.122%20Ordonnance%20r%C3%A9glant%20la%20perception%20d%27%C3%A9moluments%20et%20de%20taxes%20par%20l%27Autorit%C3%A9%20f%C3%A9d%C3%A9rale%20de%20surveillance%E2%80%A6.md) | Ordonnance du 15 octobre 2008 réglant la perception d'émoluments et de taxes par l'Autorité fédérale de surveillance des marchés financiers (Ordonnance sur les émoluments et les taxes de la FINMA, Oém-FINMA) | Oém-FINMA | 2009-01-01 | 2020-01-01 ([RO 2014 4295](https://fedlex.data.admin.ch/eli/oc/2014/708)) |
 | [956.124](956.124%20Ordonnance%20de%20l%27Autorit%C3%A9%20f%C3%A9d%C3%A9rale%20de%20surveillance%20des%20march%C3%A9s%E2%80%A6%20%28Ordonnance%20de%20la%20FINMA%20sur%20les%20donn%C3%A9es%29%20%282011%29.md) | Ordonnance de l'Autorité fédérale de surveillance des marchés financiers du 8 septembre 2011 sur le traitement des données (Ordonnance de la FINMA sur les données) |  | 2011-10-01 | 2019-12-01 ([RO 2019 3511](https://fedlex.data.admin.ch/eli/oc/2019/640)) |
