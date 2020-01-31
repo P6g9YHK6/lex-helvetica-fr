@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
+![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [0.122](0.122%20Accords%20bilat%C3%A9raux%20avec%20l%27UE/) | Accords bilatéraux avec l'UE | <details><summary>1 actes, voir le contenu</summary>📄 <a href="0.122%20Accords%20bilat%C3%A9raux%20avec%20l%27UE/0.122.1%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20continuation%20de%20l%27application%20des%20accords%E2%80%A6%20%282020%29.md">0.122.1</a> Échange de notes des 28/30 janvier 2020 entre la Suisse et l&#x27;Union européenne concernant la continuation de l&#x27;application des accords entre la Suisse et l&#x27;Union européenne au Royaume-Uni pendant la période de transition après son retrait de l&#x27;Union européenne au 31 janvier 2020</details> |
 
 ## Actes
 
