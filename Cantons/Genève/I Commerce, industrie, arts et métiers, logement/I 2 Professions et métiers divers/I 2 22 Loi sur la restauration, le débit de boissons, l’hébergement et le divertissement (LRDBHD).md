@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2020-01-01"
+version_date: "2020-02-13"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 19 mars 2015
 
 (Entrée en vigueur : 1er janvier 2016)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l’alcool, du 21 juin 1932; vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 9 octobre 1992, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l’alcool, du 21 juin 1932; vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014, (5) décrète ce qui suit :
 
 ## Titre I Dispositions générales
 
@@ -496,3 +496,4 @@ n.t. : 14
 |---|---|---|
 | 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 59B/1) | 03.09.2019 | 03.09.2019 |
 | 4. n.t. : 2/1b | 12.09.2019 | 01.01.2020 |
+| 5. n.t. : 2°cons. | 13.09.2019 | 13.02.2020 |
