@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
 
 ## Actes
 
@@ -42,6 +42,7 @@
 | [414.113](414.113%20Loi%20instituant%20un%20fonds%20d%27encouragement%20%C3%A0%20la%20formation%20professionnelle%20initiale%20en%20mode%20dual%20%28LFFD%29.md) | Loi instituant un fonds d'encouragement à la formation professionnelle initiale en mode dual | LFFD | 2020-01-01 | 2020-01-01 |
 | [414.113.0](414.113.0%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%20un%20fonds%20d%E2%80%99encouragement%20%C3%A0%20la%20formation%E2%80%A6%20%28RFFD%29.md) | Règlement d’application de la loi instituant un fonds d’encouragement à la formation professionnelle initiale en mode dual | RFFD | 2020-01-01 | 2020-01-01 |
 | [414.113.1](414.113.1%20Arr%C3%AAt%C3%A9%20fixant%20la%20liste%20des%20professions%20techniques%20CFC%20au%20sens%20du%20r%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%E2%80%A6.md) | Arrêté fixant la liste des professions techniques CFC au sens du règlement d’application de la loi instituant un fonds d’encouragement à la formation professionnelle initiale en mode dual, pour l’année scolaire 2019-2020 |  | 2020-01-01 | 2020-01-01 |
+| [414.113.2](414.113.2%20Arr%C3%AAt%C3%A9%20fixant%20les%20montants%20des%20prestations%20dues%20par%20le%20fonds%20d%E2%80%99encouragement%20%C3%A0%20la%20formation%E2%80%A6.md) | Arrêté fixant les montants des prestations dues par le fonds d’encouragement à la formation professionnelle initiale en mode dual pour l’année scolaire 2024-2025 |  | 2020-02-14 | 2020-02-14 |
 | [414.183](414.183%20R%C3%A8glement%20concernant%20la%20formation%20pour%20adultes%20de%20m%C3%A9capraticien-m%C3%A9capraticienne%E2%80%A6.md) | Règlement concernant la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire |  | 2003-05-01 | 2013-08-01 |
 | [414.184](414.184%20R%C3%A8glement%20concernant%20le%20programme%20d%27enseignement%20professionnel%20de%20la%20formation%20pour%20adultes%E2%80%A6.md) | Règlement concernant le programme d'enseignement professionnel de la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire |  | 2003-05-01 | 2007-08-20 |
 | [414.195](414.195%20Arr%C3%AAt%C3%A9%20concernant%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC) |  | 1997-02-19 | 2013-08-01 |
