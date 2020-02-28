@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
@@ -20,8 +20,6 @@
 | [414.110.14](414.110.14%20R%C3%A8glement%20organique%20du%20Centre%20interr%C3%A9gional%20de%20formation%20des%20Montagnes%20neuch%C3%A2teloises%20%28CIFOM%29.md) | Règlement organique du Centre interrégional de formation des Montagnes neuchâteloises (CIFOM) |  | 2007-08-01 | 2014-10-01 |
 | [414.110.14.1](414.110.14.1%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20de%20pr%C3%A9apprentissage%20de%20l%27Ecole%20du%20secteur%20tertiaire%E2%80%A6%20%28Ester-CIFOM%29.md) | Règlement concernant la filière de préapprentissage de l'Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises (Ester-CIFOM) |  | 2012-03-26 | 2013-08-01 |
 | [414.110.15](414.110.15%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20CFC%20de%20commerce%20mod%C3%A8le%20i%20%28int%C3%A9gr%C3%A9%29%20en%20%C3%A9cole%20%C3%A0%20plein%20temps.md) | Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps |  | 2005-08-01 | 2015-08-17 |
-| [414.110.15.1](414.110.15.1%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20maturit%C3%A9%20professionnelle%20CFC-MPC%20de%20commerce%20mod%C3%A8le%20i%20%28int%C3%A9gr%C3%A9%29%E2%80%A6.md) | Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle i (intégré) en école à plein temps |  | 2011-08-01 | 2014-08-18 |
-| [414.110.15.2](414.110.15.2%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20maturit%C3%A9%20professionnelle%20CFC-MPC%20de%20commerce%20mod%C3%A8le%203%20%2B%201%20en%20%C3%A9cole%E2%80%A6.md) | Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle 3 + 1 en école à plein temps |  | 2011-08-01 | 2014-08-18 |
 | [414.110.15.3](414.110.15.3%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20employ%C3%A9%20de%20commerce%20CFC%20et%20maturit%C3%A9%20professionnelle%20orientation%E2%80%A6.md) | Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle i (intégré) en école à plein temps |  | 2015-08-17 | 2018-03-20 |
 | [414.110.15.4](414.110.15.4%20R%C3%A8glement%20concernant%20la%20fili%C3%A8re%20employ%C3%A9%20de%20commerce%20CFC%20et%20maturit%C3%A9%20professionnelle%20orientation%E2%80%A6.md) | Règlement concernant la filière employé de commerce CFC et maturité professionnelle orientation Economie et services, type Economie, modèle 3+1 (concentré) en école à plein temps |  | 2015-08-17 | 2018-03-20 |
 | [414.110.16](414.110.16%20R%C3%A8glement%20de%20la%20fili%C3%A8re%20de%20culture%20g%C3%A9n%C3%A9rale%20et%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e.md) | Règlement de la filière de culture générale et maturité spécialisée |  | 2005-08-01 | 2019-06-01 |
