@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [821.32.1](821.32.1%20Loi%20sur%20l%27eau%20potable%20%28LEP%29.md) | Loi sur l'eau potable | LEP | 1996-07-01 | 2014-05-01 ([FR 2014_038](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3965/pdf_file)) |
+| [821.32.1](821.32.1%20Loi%20sur%20l%27eau%20potable%20%28LEP%29.md) | Loi sur l'eau potable | LEP | 1996-07-01 | 2020-03-01 ([FR 2020_015](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5907/pdf_file)) |
 | [821.32.11](821.32.11%20R%C3%A8glement%20sur%20l%27eau%20potable%20%28REP%29.md) | Règlement sur l'eau potable | REP | 1982-01-01 | 2014-09-01 ([FR 2014_064](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4019/pdf_file)) |
