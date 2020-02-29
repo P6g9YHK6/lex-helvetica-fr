@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [721.0](721.0%20Loi%20sur%20les%20constructions%20%28LC%29.md) | Loi sur les constructions | LC | 2006-07-01 | 2017-04-01 ([BE 17-007](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2981/pdf_file)) |
+| [721.0](721.0%20Loi%20sur%20les%20constructions%20%28LC%29.md) | Loi sur les constructions | LC | 2006-07-01 | 2020-03-01 ([BE 20-011](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3535/pdf_file)) |
 | [721.1](721.1%20Ordonnance%20sur%20les%20constructions%20%28OC%29.md) | Ordonnance sur les constructions | OC | 2006-01-01 | 2017-04-01 ([BE 17-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2979/pdf_file)) |
 | [721.2](721.2%20Arr%C3%AAt%C3%A9%20du%20Conseil-ex%C3%A9cutif%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20l%27Accord%20intercantonal%20harmonisant%E2%80%A6%20%28AIHC%29.md) | Arrêté du Conseil-exécutif concernant l'adhésion à l'Accord intercantonal harmonisant la terminologie dans le domaine des constructions (AIHC) |  | 2008-03-12 | 2015-05-01 ([BE 17-021](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3009/pdf_file)) |
 | [721.3](721.3%20Ordonnance%20sur%20les%20notions%20et%20les%20m%C3%A9thodes%20de%20mesure%20dans%20le%20domaine%20de%20la%20construction%20%28ONMC%29.md) | Ordonnance sur les notions et les méthodes de mesure dans le domaine de la construction | ONMC | 2011-08-01 | 2019-07-01 ([BE 19-031](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3393/pdf_file)) |
