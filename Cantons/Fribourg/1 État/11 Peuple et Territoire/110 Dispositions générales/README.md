@@ -2,10 +2,11 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 1](https://img.shields.io/badge/Actes-1-A3261F)
+![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [110.1](110.1%20Loi%20sur%20la%20statistique%20cantonale%20%28LStat%29.md) | Loi sur la statistique cantonale | LStat | 2006-05-01 | 2011-01-01 ([FR 2010_066](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/323/pdf_file)) |
+| [110.11](110.11%20Ordonnance%20concernant%20l%27ex%C3%A9cution%20des%20relev%C3%A9s%20statistiques%20cantonaux%20%28ORStat%29.md) | Ordonnance concernant l'exécution des relevés statistiques cantonaux | ORStat | 2020-03-03 | 2020-03-03 ([FR 2020_025](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5937/pdf_file)) |
