@@ -4,7 +4,7 @@ nr: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 short: "LAE"
 link: "https://www.lexfind.ch/fe/de/tol/31458"
-version_date: "2019-02-18"
+version_date: "2020-03-12"
 type: "Loi"
 in_force_since: "2003-05-08"
 source_format: "pdf"
@@ -52,7 +52,8 @@ Pour bénéficier des aides au sens de la présente loi, l’entreprise satisfai
 - c) de financement d'un mandat relatif à l'avenir économique et commercial d'une entreprise;
 - d) d’avance de liquidités remboursable à court terme;
 - e) de contribution sous forme d'un prêt pour la prise en charge d'un différentiel de taux de change;
-- f) de contribution sous forme de prêt pour la prise en charge partielle d'intérêts. (8) 2 La fondation s’entoure de tous les renseignements nécessaires à l’appréciation du risque et peut solliciter une analyse complémentaire du dossier par une banque ou une entité compétente. 3 La fondation peut exiger de l’entreprise sollicitant une aide ou en bénéficiant qu’elle se fasse assister d’un ou plusieurs experts externes et indépendants susceptibles d’accompagner les dirigeants de l’entreprise concernée et/ou procède à un audit.
+- f) de contribution sous forme de prêt pour la prise en charge partielle d'intérêts; (8)
+- g) de contribution exceptionnelle, sous forme de prêt, pour soutenir l'économie. (11) 2 La fondation s’entoure de tous les renseignements nécessaires à l’appréciation du risque et peut solliciter une analyse complémentaire du dossier par une banque ou une entité compétente. 3 La fondation peut exiger de l’entreprise sollicitant une aide ou en bénéficiant qu’elle se fasse assister d’un ou plusieurs experts externes et indépendants susceptibles d’accompagner les dirigeants de l’entreprise concernée et/ou procède à un audit.
 
 ### Art. 5 Cautionnement <a id="art-5"></a>
 
@@ -82,6 +83,10 @@ La fondation peut prendre des participations dans les entreprises qu'elle soutie
 ### Art. 7C(8) Prise en charge partielle d'intérêts <a id="art-7c"></a>
 
 1 Afin de permettre aux entreprises de faire face aux difficultés engendrées par la variation du cours de change du franc par rapport à l'euro mentionnée à l'article 7B, alinéa 1, la fondation peut contribuer sous forme de prêt à la prise en charge d'intérêts. 2 Le prêt mentionné à l'alinéa 1, à hauteur d'un montant maximal de 100 000 francs par entreprise et par an, est octroyé pour une durée maximale de 2 ans. 3 Les dispositions de l'article 7B, alinéas 3 et 4, sont applicables par analogie.
+
+### Art. 7D(11) Contribution exceptionnelle pour soutenir l'économie <a id="art-7d"></a>
+
+1 L’Etat met à disposition de la fondation une ligne de crédit de 50 millions de francs, que le Conseil d’Etat peut débloquer par tranches de 10 millions de francs, afin de permettre à la fondation de répondre aux besoins de trésorerie des entreprises se trouvant en situation passagère de manque de liquidités pour des raisons exceptionnelles liées notamment à des crises sanitaires ou d'autres événements entraînant une paralysie du système économique. 2 L'utilisation de cette ligne de crédit est décidée par le Conseil d'Etat sous la forme d'un arrêté. 3 Le montant maximal du prêt avancé par la fondation est proportionnel au nombre d'emplois et est fixé par voie réglementaire. 4 Les liquidités avancées par la fondation doivent être immédiatement remboursées si les problèmes de trésorerie de l'entreprise bénéficiaire prennent fin. A défaut, le prêt octroyé est remboursable sur une période maximale de 7 ans.
 
 ### Art. 8 Cumul des aides <a id="art-8"></a>
 
@@ -170,3 +175,4 @@ n.t. : 4/1, 6, 7 (note), 7/1, 7/3, 9, 14/1, 16/2, 19/1
 | 8. n. : 7B, 7C; n.t. : 4/1, 7A (note), 7A/1 | 04.12.2015 | 06.02.2016 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18) | 15.11.2018 | 15.11.2018 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18) | 18.02.2019 | 18.02.2019 |
+| 11. n. : 4/1g, 7D | 12.03.2020 | 12.03.2020 |
