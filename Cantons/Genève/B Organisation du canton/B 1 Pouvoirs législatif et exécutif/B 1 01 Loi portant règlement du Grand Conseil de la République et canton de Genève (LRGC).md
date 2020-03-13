@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2019-05-11"
+version_date: "2020-03-14"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -327,13 +327,14 @@ Si l’un des sièges du bureau devient vacant, le Grand Conseil le pourvoit d�
 1 Le président :
 
 - a) accorde la parole;
-- b) dirige la discussion mais ne délibère pas;
-- c) agit et parle comme organe du bureau et du Grand Conseil pour maintenir l’ordre et faire observer le règlement;
-- d) détient la police de l’assemblée;
-- e) signe les lois adoptées, le procès-verbal des séances plénières et la correspondance;
-- f) dispose du sceau du Grand Conseil;
-- g) veille à la conservation des archives du Grand Conseil;
-- h) peut accorder, sauf aux députés qui le font librement, l’autorisation de consulter les archives.
+- b) veille à une répartition équilibrée des temps de parole accordés aux députés, respectivement aux conseillers d’Etat; (135)
+- c) dirige la discussion mais ne délibère pas; (135)
+- d) agit et parle comme organe du bureau et du Grand Conseil pour maintenir l’ordre et faire observer le règlement; (135)
+- e) détient la police de l’assemblée;(135)
+- f) signe les lois adoptées, le procès-verbal des séances plénières et la correspondance; (135)
+- g) dispose du sceau du Grand Conseil; (135)
+- h) veille à la conservation des archives du Grand Conseil; (135)
+- i) peut accorder, sauf aux députés qui le font librement, l’autorisation de consulter les archives. (135)
 
 2 Il est aidé dans sa tâche par les vice-présidents.
 
@@ -585,9 +586,9 @@ En débat libre, les règles générales prévues aux articles 71 et 72 s’appl
 
 1 En débat organisé, le temps de parole total est limité. 2 Le président répartit équitablement le temps de parole entre les rapporteurs des commissions, les groupes, l’auteur de la proposition et le représentant du Conseil d’Etat. Dans la règle, les groupes disposent d’au moins la moitié du temps total. 3 Le président s’assure que les députés n’appartenant à aucun groupe disposent d’un temps de parole équitable.
 
-#### Art. 72D(65) Débat accéléré <a id="art-72d"></a>
+#### Art. 72D(135) Débat accéléré <a id="art-72d"></a>
 
-En débat accéléré, seuls ont droit à la parole les rapporteurs, un représentant par groupe et le représentant du Conseil d’Etat. Ils ne peuvent s'exprimer qu'une fois.
+En débat accéléré, seuls ont droit à la parole les rapporteurs, un représentant par groupe et le représentant du Conseil d’Etat. Ils ne peuvent s'exprimer qu'une fois. Leur temps de parole est limité à 3 minutes.
 
 #### Art. 72E(65) Procédure sans débat <a id="art-72e"></a>
 
@@ -736,7 +737,7 @@ Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 
 
 #### Art. 97(47) Maîtrise du Grand Conseil <a id="art-97"></a>
 
-1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député, décider en tout temps de modifier l'ordre du jour, à la majorité des deux tiers des membres présents. (99) 3 Le Grand Conseil se prononce sur les demandes visées aux alinéas 1 et 2 sans débat. (106) 4 Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes formées par un député au nom du bureau ou d'une commission unanime.(106) 5 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(106) 6 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion, les propositions de résolution, les postulats et les rapports divers à l’ordre du jour depuis plus d’une année.(119) 7 Le bureau peut fixer l’heure du débat.(106)
+1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81) 2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député membre d'un groupe parlementaire, décider en tout temps de modifier l'ordre du jour, à la majorité des deux tiers des membres présents.(135) 3 Le Grand Conseil se prononce sur les demandes visées aux alinéas 1 et 2 sans débat. (106) 4 Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes formées par un député au nom du bureau ou d'une commission unanime.(106) 5 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non controversés.(106) 6 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion, les propositions de résolution, les postulats et les rapports divers à l’ordre du jour depuis plus d’une année.(119) 7 Le bureau peut fixer l’heure du débat.(106)
 
 #### Art. 98 Regroupement <a id="art-98"></a>
 
@@ -916,7 +917,7 @@ Sans contreprojet L’initiative refusée par le Grand Conseil sans contreprojet
 
 Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit être remis au sautier qui l’enregistre, le numérote et le transmet au bureau.
 
-#### Art. 126(47) Dépôt du projet de loi (54) <a id="art-126"></a>
+#### Art. 126(47) Dépôt du projet de loi(54) <a id="art-126"></a>
 
 1 Le projet de loi est inscrit à l’ordre du jour de la première session qui suit le 16 e jour après sa réception. 2 Le projet de loi est renvoyé en commission sans débat. (54) 3 Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle le projet de loi est envoyé. (54) 4 Toutefois, un député peut proposer la discussion immédiate du projet de loi. Sa proposition est mise aux voix sans débat. (54)
 
@@ -1287,7 +1288,7 @@ La présence aux séances est constatée par la signature des députés sur la f
 - d) sauf décision contraire de la commission, aux personnes qui assistent régulièrement à ses séances et travaux;
 - e) sur décision de la commission, aux personnes auditionnées, sous la forme d’extraits comportant les passages relatant leur propos.
 
-3 Les propositions de corrections doivent être soumises à la commission lors de sa prochaine séance, sauf dérogation accordée par la commission. 4 Les corrections reconnues justifiées par la commission sont incorporées à la version définitive du procès-verbal, qui doit alors comporter une mention adéquate relative à son approbation. 5 Le procès-verbal approuvé est diffusé aux personnes mentionnées à l'alinéa 2, lettres a à d, ainsi que, sauf décision contraire de la commission, aux autres députés et autres conseillers d'Etat et aux assistants politiques qui en font la demande.(48) 6 Il ne peut être communiqué à d'autres personnes que sur décision prise souverainement par la commission ou, pour les commissions dissoutes, par le bureau. Cette décision peut être assortie de charges et conditions. Elle n'est pas sujette à recours.(48) 7 Après 10 ans, les procès-verbaux sont déposés aux Archives d’Etat de Genève (103).
+3 Les propositions de corrections doivent être soumises à la commission lors de sa prochaine séance, sauf dérogation accordée par la commission. 4 Les corrections reconnues justifiées par la commission sont incorporées à la version définitive du procès-verbal, qui doit alors comporter une mention adéquate relative à son approbation. 5 Le procès-verbal approuvé est diffusé aux personnes mentionnées à l'alinéa 2, lettres a à d. Sauf décision contraire prise par la commission au moment de l'approbation du procèsverbal, celui-ci est également diffusé aux autres députés qui en font la demande.(135) 6 Il ne peut être communiqué à d'autres personnes que sur décision prise souverainement par la commission ou, pour les commissions dissoutes, par le bureau. Cette décision peut être assortie de charges et conditions. Elle n'est pas sujette à recours.(48) 7 Après 10 ans, les procès-verbaux sont déposés aux Archives d’Etat de Genève (103).
 
 #### Art. 189A(56) Secrétaires de commissions <a id="art-189a"></a>
 
@@ -1330,7 +1331,7 @@ Si une commission ou une délégation de celle-ci doit engager une dépense lié
 
 #### Art. 194 Délais pour rapporter <a id="art-194"></a>
 
-1 Les rapports portant sur une motion, une résolution, une pétition ou un rapport divers doivent être présentés au Grand Conseil au plus tard 2 ans après leur renvoi en commission. (79) 2 Passé ce délai, la commission est automatiquement dessaisie. Les objets sont inscrits à l’ordre du jour du Grand Conseil. Le Grand Conseil les traite conformément à la procédure prévue pour chaque type d’objet. Toutefois, s’il décide d’un nouveau renvoi en commission, la commission traite l’objet toutes affaires cessantes et rend rapport dans les 6 mois.(79) 3 Le bureau du Grand Conseil peut en outre, en tout temps, impartir aux commissions un délai pour présenter leurs rapports. (79) 4 Quand une commission a terminé ses travaux, elle peut impartir un délai pour le dépôt des rapports, aussi bien de majorité que de minorité. Le bureau peut intervenir pour fixer un ultime délai.(79) 5 Les rapports doivent être remis au bureau au moins 16 jours avant la session du Grand Conseil, sauf en cas d’urgence motivée. (79)
+1 Les rapports portant sur un projet de loi, une motion, une résolution, une pétition ou un rapport divers doivent être présentés au Grand Conseil au plus tard 2 ans après leur renvoi en commission.(135) 2 Passé ce délai, la commission est automatiquement dessaisie. Les objets sont inscrits à l’ordre du jour du Grand Conseil. Le Grand Conseil les traite conformément à la procédure prévue pour chaque type d’objet. Toutefois, s’il décide d’un nouveau renvoi en commission, la commission traite l’objet toutes affaires cessantes et rend rapport dans les 6 mois.(79) 3 Le bureau du Grand Conseil peut en outre, en tout temps, impartir aux commissions un délai pour présenter leurs rapports. (79) 4 Quand une commission a terminé ses travaux, elle peut impartir un délai pour le dépôt des rapports, aussi bien de majorité que de minorité. Le bureau peut intervenir pour fixer un ultime délai.(79) 5 Les rapports doivent être remis au bureau au moins 16 jours avant la session du Grand Conseil, sauf en cas d’urgence motivée. (79)
 
 #### Art. 195(19) Information <a id="art-195"></a>
 
@@ -1585,9 +1586,9 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 - a) pour la prison, le directeur ou le membre du conseil de direction consigné;
 - b) pour les établissements d'exécution de peine de courte durée, de fin de peine et de semi-détention, pour l'établissement pour toxicomanes internés ou condamnés, ainsi que pour celui où sont placés les étrangers en application de la loi fédérale sur les étrangers, du 16 décembre 2005, le responsable de l'établissement ou son remplaçant, ainsi que le directeur ou le directeur adjoint du service de l'application des peines et mesures;(71)
-- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91)
+- c) pour l’établissement affecté à la détention des mineurs, le responsable de l’établissement ou son remplaçant, ainsi que le président du Tribunal des mineurs. (91) 4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions
 
-4 Pendant la visite, la délégation est accompagnée par l’une ou plusieurs des personnes indiquées à l’alinéa précédent. Auditions 5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (125) de la police ou, à défaut, le commissaire(125) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (125) de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
+5 Si les circonstances le permettent, la commission entend les personnes privées de liberté qui en font la demande. Rétention à l’aéroport 6 Pendant les heures d’ouverture de l’aéroport, la délégation peut se rendre dans la zone de transit pour y visiter les lieux où séjournent les personnes retenues dans le cadre d’une procédure d’asile. Postes et autres locaux de police 7 La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant (125) de la police ou, à défaut, le commissaire(125) de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.(80) 8 Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant (125) de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures. 9 Le procès-verbal est tenu par un membre de la délégation.
 
 ##### Art. 228B(34) Experts <a id="art-228b"></a>
 
@@ -1976,4 +1977,4 @@ Modifications :
 
 133\. n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5
 
-134\. n. : (d. : 230F-230J >> 230G-230K) 230F, ( d. : 230G/2-4>> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 28.02.2019 11.05.2019 n.t. : 230E, 230G/1, 230J/3
+134\. n. : (d. : 230F-230J >> 230G-230K) 230F, ( d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, ( d. : 230K/3 >> 230K/4) 230K/3 28.02.2019 11.05.2019 n.t. : 230E, 230G/1, 230J/3 135. n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1
