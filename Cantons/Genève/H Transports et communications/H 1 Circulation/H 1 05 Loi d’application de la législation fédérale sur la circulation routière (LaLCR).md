@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2019-02-18"
+version_date: "2020-03-14"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -117,9 +117,9 @@ Les communes communiquent sans délai au département les réglementations local
 
 La signalisation routière placée pour des tiers, en particulier les indicateurs de direction signalant un établissement industriel ou commercial ou un site d’intérêt touristique, est à la charge du bénéficiaire.
 
-##### Art. 8A(24) Transport professionnel de personnes handicapées <a id="art-8a"></a>
+##### Art. 8A(40) Transport professionnel de personnes en situation de handicap <a id="art-8a"></a>
 
-Les véhicules sérigraphiés et spécialement équipés, affectés au transport professionnel de personnes handicapées, au bénéfice d’une concession délivrée par le département, sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI, à condition qu’ils transportent effectivement une ou plusieurs personnes handicapées.
+1 Les véhicules sérigraphiés, affectés au transport professionnel de personnes en situation de handicap ou de personnes souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale, au bénéfice d’une concession délivrée par le département, sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI, lorsqu’ils transportent effectivement une ou plusieurs personnes en situation de handicap ou souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale. 2 Le département fixe les conditions d’octroi de la concession et sa durée.
 
 ##### Art. 8B(28) Véhicules de police <a id="art-8b"></a>
 
@@ -132,6 +132,14 @@ Les véhicules des services du feu (pompiers) sont autorisés à utiliser les vo
 ##### Art. 8D(28) Véhicules de transport sanitaire <a id="art-8d"></a>
 
 Les véhicules de transport sanitaire (ambulances) d’une entreprise privée ou d’un organisme public sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI.
+
+##### Art. 8E(40) Véhicules d’intervention des CFF <a id="art-8e"></a>
+
+Les véhicules d’intervention sérigraphiés des Chemins de fer fédéraux suisses (CFF) sont autorisés à utiliser les voies réservées aux bus pour se rendre sur les lieux d’une intervention urgente sur le réseau Léman Express.
+
+##### Art. 8F(40) Dépanneuses commandées par la police <a id="art-8f"></a>
+
+Les dépanneuses commandées par la police sont autorisées à utiliser les voies réservées aux bus pour se rendre sur les lieux de l’intervention.
 
 ## Chapitre III Conducteurs et véhicules
 
@@ -179,65 +187,53 @@ Sont enlevés, saisis ou mis en fourrière :
 
 ## Chapitre V Organismes consultatifs
 
-### Section 1 Groupe de travail interdépartemental
+### Section 1(40) Conseil des déplacements
 
-#### Art. 13 Composition <a id="art-13"></a>
-
-Le groupe de travail interdépartemental est composé de représentants désignés par les départements de l’environnement, des transports et de l’agriculture (26), de l’aménagement, du logement et de l’énergie(26) et de la sécurité et de l’économie(26), la Ville de Genève et les Transports publics genevois. Il peut s’adjoindre d’autres personnes, en particulier des représentants d’autres communes.
-
-#### Art. 14 Rôle <a id="art-14"></a>
-
-Le groupe de travail interdépartemental émet un préavis sur les projets de réglementation locale du trafic et des travaux d’aménagements routiers.
-
-#### Section 2(12) Conseil des déplacements
-
-##### Art. 15(12) Composition <a id="art-15"></a>
+#### Art. 13(40) Composition <a id="art-13"></a>
 
 Le Conseil d’Etat nomme un Conseil des déplacements formé de 12 membres, représentant de manière équilibrée les organismes faîtiers intéressés aux questions de la mobilité. Il en désigne le président.
 
-##### Art. 16(12) Rôle <a id="art-16"></a>
+#### Art. 14(40) Rôle <a id="art-14"></a>
 
 Le Conseil des déplacements est associé aux travaux stratégiques liés au domaine de la mobilité. Il émet un avis à la demande du département ou formule des propositions sur les questions importantes intéressant le domaine de la circulation.
 
-#### Section 3(27) Conseil du transport privé professionnel de marchandises
+### Section 2(40) Conseil du transport privé professionnel de marchandises
 
-##### Art. 16A(27) Composition <a id="art-16a"></a>
+#### Art. 15(40) Composition <a id="art-15"></a>
 
 1 Le Conseil d’Etat nomme une commission du transport professionnel, conseil du transport privé professionnel de marchandises, formée de 8 membres. Il en désigne le président. 2 Quatre sièges sont attribués aux représentants des secteurs du transport de choses et du transport de personnes, à l’exclusion des secteurs des taxis et des limousines. 3 Deux sièges sont attribués aux représentants du secteur de la construction et des artisans. 4 Un siège est attribué aux représentants des milieux du commerce. 5 Un siège est attribué à un représentant des milieux du tourisme.
 
-##### Art. 16B(27) Rôle <a id="art-16b"></a>
+#### Art. 16(40) Rôle <a id="art-16"></a>
 
 1 Le conseil du transport privé professionnel de marchandises est associé aux travaux stratégiques liés au domaine de la mobilité ayant des implications sur le domaine du transport privé professionnel de marchandises. Il émet un avis à la demande du département ou formule des propositions sur les questions importantes intéressant le domaine de la circulation ou du stationnement des véhicules de transport privé professionnel de marchandises. 2 La commission du transport professionnel, conseil du transport privé professionnel de marchandises, est consultée pour tout chantier d’importance touchant le réseau routier.
 
-#### Chapitre VI(16) Tribunal administratif de première instance(20)
+### Chapitre VI(16) Tribunal administratif de première instance(20)
 
-##### Art. 17(16) Compétence <a id="art-17"></a>
+#### Art. 17(16) Compétence <a id="art-17"></a>
 
 Le Tribunal administratif de première instance(20) est compétent pour statuer en première instance sur les recours portant sur les décisions prises par l’office cantonal des véhicules (39) en application de la loi fédérale sur la circulation routière, du 19 décembre 1958.
 
-#### [Art. 18, 19](6)
-
 ## Chapitre VII Disposition pénale
 
-### Art. 20 Disposition pénale <a id="art-20"></a>
+### Art. 18(40) Disposition pénale <a id="art-18"></a>
 
 1 Les contrevenants aux dispositions de la présente loi sont passibles de l'amende. (14) 2 La complicité est punissable.
 
 ## Chapitre VIII Dispositions finales et transitoires
 
-### Art. 21 Autres prescriptions <a id="art-21"></a>
+### Art. 19(40) Autres prescriptions <a id="art-19"></a>
 
 Le Conseil d’Etat est compétent pour édicter toute autre disposition d’application de la législation fédérale.
 
-### Art. 22 Exécution <a id="art-22"></a>
+### Art. 20(40) Exécution <a id="art-20"></a>
 
 Le Conseil d’Etat est chargé de l’exécution de la présente loi.
 
-### Art. 23 Entrée en vigueur <a id="art-23"></a>
+### Art. 21(40) Entrée en vigueur <a id="art-21"></a>
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
-### Art. 24(11) Dispositions transitoires <a id="art-24"></a>
+### Art. 22(40) Dispositions transitoires <a id="art-22"></a>
 
 1 Les recours interjetés avant le 1er janvier 2003 contre les réglementations locales du trafic pendants devant le Conseil d'Etat sont transmis d'office à la commission cantonale de recours en matière de constructions. Toutefois, le Conseil d'Etat reste saisi si toutes les parties en font la demande et que la cause est en état d'être jugée; l'arrêté par lequel il tranche le recours est alors sujet à recours au Tribunal administratif. Modifications du 21 septembre 2018 2 Tout projet de réglementation locale du trafic sur réseau de quartier non structurant au sens de l’article 2A ayant déjà fait l’objet d’une enquête publique avant le 1 er janvier 2019 doit suivre la procédure relative aux voies publiques cantonales.(38) 3 Pendant une période de 3 ans à compter de l’entrée en vigueur de la loi 12268, du 21 septembre 2018, le préavis du département tel que prévu à l’article 5, alinéa 3, revêt un caractère liant. A l’échéance de ces 3 ans, le Conseil d’Etat peut décider par voie de règlement et après consultation des communes, de prolonger le caractère liant du préavis pour une durée de 3 ans.(38)
 
@@ -298,3 +294,6 @@ n.t. : 2/1, 3/1, 4/1, 6; a. : 2/3
 
 | 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 9, 12/5, 17) | 18.02.2019 | 18.02.2019 |
 |---|---|---|
+| 40. n. : 8E, 8F; | 17.01.2020 | 14.03.2020 |
+
+n.t. : 8A; a. : section 1 du chap. V ( d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), 13, 14 ( d. : 15-16B >> 13 >> 16) ( d. : 20-24 >> 18 >> 22)
