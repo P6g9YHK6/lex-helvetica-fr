@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [H 1 05](H%201%2005%20Loi%20d%E2%80%99application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re%20%28LaLCR%29.md) | Loi d’application de la législation fédérale sur la circulation routière | LaLCR | 2003-10-25 | 2019-02-18 |
+| [H 1 05](H%201%2005%20Loi%20d%E2%80%99application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re%20%28LaLCR%29.md) | Loi d’application de la législation fédérale sur la circulation routière | LaLCR | 2003-10-25 | 2020-03-14 |
 | [H 1 05.01](H%201%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20d%E2%80%99application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%E2%80%A6%20%28RaLCR%29.md) | Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière | RaLCR | 2004-05-06 | 2020-01-01 |
 | [H 1 05.08](H%201%2005.08%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20de%20l%E2%80%99office%20cantonal%20des%20v%C3%A9hicules%20%28REmOCV%29.md) | Règlement sur les émoluments de l’office cantonal des véhicules | REmOCV | 2005-05-15 | 2019-01-01 |
 | [H 1 05.12](H%201%2005.12%20R%C3%A8glement%20sur%20le%20service%20cantonal%20de%20la%20fourri%C3%A8re%20des%20v%C3%A9hicules%20%28RSCFV%29.md) | Règlement sur le service cantonal de la fourrière des véhicules | RSCFV | 1986-10-09 | 2018-11-15 |
