@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2020-01-18"
+version_date: "2020-03-14"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 7 avril 2006
 
 (Entrée en vigueur : 1er septembre 2006)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 117a à 119a de la Constitution fédérale, du 18 avril 1999; vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012 (ci-après : la loi fédérale sur les épidémies), et ses ordonnances d’exécution; vu la loi fédérale sur l’assurance-maladie, du 18 mars 1994; vu la loi fédérale sur la transplantation d’organes, de tissus et de cellules, du 8 octobre 2004; vu la loi fédérale relative à la recherche sur l’être humain, du 30 septembre 2011; vu la loi fédérale sur les professions médicales universitaires, du 23 juin 2006; vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014 (25); vu les articles 171 à 175 de la constitution de la République et canton de Genève, du 14 octobre 2012, (23) décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 117a à 119a de la Constitution fédérale, du 18 avril 1999; vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012 (ci-après : la loi fédérale sur les épidémies), et ses ordonnances d’exécution; vu la loi fédérale sur l’assurance-maladie, du 18 mars 1994; vu la loi fédérale sur la transplantation d’organes, de tissus et de cellules, du 8 octobre 2004; vu la loi fédérale relative à la recherche sur l’être humain, du 30 septembre 2011; vu la loi fédérale sur les professions médicales universitaires, du 23 juin 2006; vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014 (26); vu les articles 171 à 175 de la constitution de la République et canton de Genève, du 14 octobre 2012, (23) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -373,15 +373,15 @@ Toute recherche sur l'être humain doit être conduite en respect des dispositio
 
 ### Art. 62(16) Recherche sur l'être humain – Commission d'éthique <a id="art-62"></a>
 
-1 Une commission cantonale d'éthique de la recherche est instituée (ci-après : la commission d'éthique). Elle est rattachée administrativement au département. 2 En sa qualité de commission officielle, la commission d’éthique est placée sous la surveillance du Conseil d'Etat.
+1 Une commission cantonale d'éthique de la recherche est instituée (ci-après : la commission d'éthique). Elle est rattachée administrativement au département. 2 En sa qualité de commission officielle, la commission d’éthique est placée sous la surveillance du Conseil d'Etat. 3 La commission d’éthique a pour missions d’évaluer et d’autoriser toute recherche sur l’être humain dans le canton entrant dans le champ d’application de la loi fédérale. Elle contrôle également le bon déroulement des projets de recherche en cours, notamment par le biais d’inspections.(25)
 
 ### Art. 63(16) Recherche sur l'être humain – Composition de la commission d'éthique <a id="art-63"></a>
 
 1 La commission d'éthique est composée conformément à l'article 1 de l'ordonnance fédérale d'organisation concernant la loi relative à la recherche sur l'être humain, du 20 septembre 2013. Elle comprend au maximum 40 membres. Pour le surplus, le Conseil d'Etat fixe sa composition et ses règles de fonctionnement par voie réglementaire. 2 La commission d'éthique peut constituer en son sein des sous-commissions pour évaluer les protocoles de recherche.
 
-### Art. 64(16) Recherche sur l'être humain – Emoluments <a id="art-64"></a>
+### Art. 64(25) Recherche sur l'être humain – Emoluments <a id="art-64"></a>
 
-Le département peut prélever des émoluments pour l'évaluation des dossiers traités par la commission d'éthique.
+Le département peut prélever des émoluments pour l’évaluation des dossiers traités par la commission d’éthique, ainsi que pour les inspections réalisées.
 
 ### Art. 65 Formation des professionnels de la santé <a id="art-65"></a>
 
@@ -659,7 +659,7 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 ### Art. 121(23) Lutte contre les maladies transmissibles – Principes <a id="art-121"></a>
 
-1 La direction générale de la santé, soit pour elle le médecin cantonal, le vétérinaire cantonal ou le chimiste cantonal, exécute les tâches de lutte contre les maladies transmissibles et les zoonoses prévues par la loi fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014(25). 2 Elle a notamment les attributions suivantes :
+1 La direction générale de la santé, soit pour elle le médecin cantonal, le vétérinaire cantonal ou le chimiste cantonal, exécute les tâches de lutte contre les maladies transmissibles et les zoonoses prévues par la loi fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014(26). 2 Elle a notamment les attributions suivantes :
 
 - a) ordonner en particulier : 1° les enquêtes épidémiologiques, 2° la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé, 3° les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
 - b) participer à l’exploitation du réseau de laboratoires régionaux en collaboration avec les départements concernés. 3 En cas de menace d’apparition d’organismes pouvant transmettre des agents pathogènes à l’être humain, les autorités cantonales compétentes se coordonnent pour lutter contre ces organismes ou prévenir leur apparition. 4 Les autorités compétentes s’assurent que les médecins ou les institutions de santé prennent toutes les mesures en leur pouvoir pour prévenir la transmission des maladies transmissibles, notamment par des enquêtes d’entourage. 5 Le vétérinaire cantonal exécute les tâches de lutte contre les zoonoses et annonce au médecin cantonal et au chimiste cantonal les risques de zoonoses, selon la législation fédérale.
@@ -864,4 +864,5 @@ n.t. : 6/4, 21/2, 21/3, 28, 30, 31, 33/1, 70/3, 121, 122, 126/4, 133
 
 | 24. n. : (d. : 5/2c >> 5/2d) 5/2c, chap. IVA, 33A, 138/4, 138/5 | 01.11.2019 | 18.01.2020 |
 |---|---|---|
-| 25. n.t. : rectification selon 7C/1, B 2 05 (7°cons., 121/1) | 18.01.2020 | 18.01.2020 |
+| 25. n. : 62/3; n.t. : 64 | 17.01.2020 | 14.03.2020 |
+| 26. n.t. : rectification selon 7C/1, B 2 05 (7°cons., 121/1) | 18.01.2020 | 18.01.2020 |
