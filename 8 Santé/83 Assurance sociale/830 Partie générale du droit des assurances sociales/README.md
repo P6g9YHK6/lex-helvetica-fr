@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [830.11](830.11%20Ordonnance%20sur%20la%20partie%20g%C3%A9n%C3%A9rale%20du%20droit%20des%20assurances%20sociales%20%28OPGA%29.md) | Ordonnance du 11 septembre 2002 sur la partie générale du droit des assurances sociales (OPGA) | OPGA | 2003-01-01 | 2019-10-01 ([RO 2019 2833](https://fedlex.data.admin.ch/eli/oc/2019/520)) |
 | [830.2](830.2%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9tablissement%20charg%C3%A9%20de%20l%27administration%E2%80%A6%20%28Loi%20sur%20les%20fonds%20de%20compensation%29.md) | Loi fédérale du 16 juin 2017 sur l'établissement chargé de l'administration des fonds de compensation de l'AVS, de l'AI et du régime des APG (Loi sur les fonds de compensation) |  | 2018-01-01 | 2019-01-01 ([RO 2017 7563](https://fedlex.data.admin.ch/eli/oc/2017/820)) |
 | [830.21](830.21%20Ordonnance%20sur%20la%20phase%20initiale%20d%27exploitation%20de%20l%27%C3%A9tablissement%20%C2%ABcompenswiss%20%28Fonds%E2%80%A6.md) | Ordonnance du 22 novembre 2017 sur la phase initiale d'exploitation de l'établissement «compenswiss (Fonds de compensation AVS/AI/APG)» |  | 2018-01-01 | 2018-01-01 ([RO 2017 7579](https://fedlex.data.admin.ch/eli/oc/2017/821)) |
+| [830.31](830.31%20Ordonnance%20sur%20les%20mesures%20en%20cas%20de%20pertes%20de%20gain%20en%20lien%20avec%20le%20coronavirus%20%28COVID-19%29%E2%80%A6.md) | Ordonnance du 20 mars 2020 sur les mesures en cas de pertes de gain en lien avec le coronavirus (COVID-19) (Ordonnance sur les pertes de gain COVID-19) |  | 2020-03-17 | 2020-03-17 ([RO 2020 871](https://fedlex.data.admin.ch/eli/oc/2020/167)) |
