@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -15,6 +15,7 @@
 | [837.023.211](837.023.211%20Ordonnance%20du%20DEFR%20sur%20la%20bonification%20pour%20risque%20de%20responsabilit%C3%A9%20octroy%C3%A9e%20aux%20fondateurs%E2%80%A6.md) | Ordonnance du DEFR du 26 novembre 2010 sur la bonification pour risque de responsabilité octroyée aux fondateurs des caisses de chômage |  | 2011-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [837.023.212](837.023.212%20Ordonnance%20du%20DEFR%20sur%20la%20bonification%20pour%20risque%20de%20responsabilit%C3%A9%20octroy%C3%A9e%20aux%20cantons.md) | Ordonnance du DEFR du 24 novembre 2010 sur la bonification pour risque de responsabilité octroyée aux cantons |  | 2011-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [837.023.3](837.023.3%20Ordonnance%20sur%20l%27indemnisation%20des%20cantons%20pour%20l%27ex%C3%A9cution%20de%20la%20loi%20sur%20l%27assurance-ch%C3%B4mage%E2%80%A6.md) | Ordonnance du 29 juin 2001 sur l'indemnisation des cantons pour l'exécution de la loi sur l'assurance-chômage (Ordonnance sur l'indemnisation des frais d'exécution de la LACI) |  | 2002-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [837.033](837.033%20Ordonnance%20sur%20les%20mesures%20dans%20le%20domaine%E2%80%A6%20%28Ordonnance%20COVID-19%20assurance-ch%C3%B4mage%29.md) | Ordonnance du 20 mars 2020 sur les mesures dans le domaine de l'assurance-chômage en lien avec le coronavirus (COVID-19) (Ordonnance COVID-19 assurance-chômage) |  | 2020-03-17 | 2020-03-17 ([RO 2020 877](https://fedlex.data.admin.ch/eli/oc/2020/169)) |
 | [837.051](837.051%20Ordonnance%20relative%20aux%20taux%20de%20cotisation%20%C3%A0%20l%27assurance-ch%C3%B4mage.md) | Ordonnance du 20 octobre 2010 relative aux taux de cotisation à l'assurance-chômage |  | 2011-01-01 | 2011-01-01 ([RO 2010 5247](https://fedlex.data.admin.ch/eli/oc/2010/752)) |
 | [837.056.2](837.056.2%20Ordonnance%20du%20DEFR%20concernant%20les%20tarifs%20de%20remboursement%20des%20frais%20occasionn%C3%A9s%20par%20la%20fr%C3%A9quentation%E2%80%A6.md) | Ordonnance du DEFR du 18 juin 2003 concernant les tarifs de remboursement des frais occasionnés par la fréquentation des cours organisés dans le cadre de l'assurance-chômage |  | 2003-07-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [837.063.1](837.063.1%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20pour%20le%20paiement%20de%20prestations%E2%80%A6%20%28Ordonnance%20SIPAC%29%20%282016%29.md) | Ordonnance du 26 octobre 2016 sur le système d'information pour le paiement de prestations de l'assurance-chômage (Ordonnance SIPAC) |  | 2017-01-01 | 2017-01-01 ([RO 2016 4073](https://fedlex.data.admin.ch/eli/oc/2016/675)) |
