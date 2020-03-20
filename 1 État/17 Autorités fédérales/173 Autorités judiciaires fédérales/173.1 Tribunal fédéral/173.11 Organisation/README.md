@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [173.110.210.3](173.110.210.3%20R%C3%A8glement%20sur%20les%20d%C3%A9pens%20allou%C3%A9s%20%C3%A0%20la%20partie%20adverse%20et%20sur%20l%27indemnit%C3%A9%20pour%20la%20repr%C3%A9sentation%E2%80%A6.md) | Règlement du 31 mars 2006 sur les dépens alloués à la partie adverse et sur l'indemnité pour la représentation d'office dans les causes portées devant le Tribunal fédéral |  | 2007-01-01 | 2007-01-01 ([RO 2006 5673](https://fedlex.data.admin.ch/eli/oc/2006/839)) |
 | [173.110.29](173.110.29%20R%C3%A8glement%20du%20Tribunal%20f%C3%A9d%C3%A9ral%20sur%20la%20communication%20%C3%A9lectronique%20avec%20les%20parties%E2%80%A6%20%28RCETF%29.md) | Règlement du Tribunal fédéral du 20 février 2017 sur la communication électronique avec les parties et les autorités précédentes (RCETF) | RCETF | 2017-04-01 | 2017-04-01 ([RO 2017 749](https://fedlex.data.admin.ch/eli/oc/2017/144)) |
 | [173.110.3](173.110.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20supputation%20des%20d%C3%A9lais%20comprenant%20un%20samedi.md) | Loi fédérale du 21 juin 1963 sur la supputation des délais comprenant un samedi |  | 1963-10-03 | 1963-10-03 ([RO 1963 815](https://fedlex.data.admin.ch/eli/oc/1963/819_815_843)) |
+| [173.110.4](173.110.4%20Ordonnance%20sur%20la%20suspension%20des%20d%C3%A9lais%20dans%20les%20proc%C3%A9dures%20civiles%20et%20administratives%20pour%E2%80%A6%20%28COVID-19%29.md) | Ordonnance du 20 mars 2020 sur la suspension des délais dans les procédures civiles et administratives pour assurer le maintien de la justice en lien avec le coronavirus (COVID-19) |  | 2020-03-21 | 2020-03-21 ([RO 2020 849](https://fedlex.data.admin.ch/eli/oc/2020/160)) |
 | [173.110.47](173.110.47%20Ordonnance%20concernant%20la%20notification%20des%20d%C3%A9cisions%20cantonales%20de%20derni%C3%A8re%20instance%20en%20mati%C3%A8re%E2%80%A6.md) | Ordonnance du 8 novembre 2006 concernant la notification des décisions cantonales de dernière instance en matière de droit public |  | 2007-01-01 | 2016-01-01 ([RO 2015 5669](https://fedlex.data.admin.ch/eli/oc/2015/887)) |
