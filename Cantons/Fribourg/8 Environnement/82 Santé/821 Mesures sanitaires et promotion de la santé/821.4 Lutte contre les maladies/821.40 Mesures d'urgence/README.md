@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [821.40.21](821.40.21%20Ordonnance%20d%C3%A9finissant%20les%20mesures%20pour%20la%20lutte%20contre%20le%20coronavirus%20%28COVID-19%29.md) | Ordonnance définissant les mesures pour la lutte contre le coronavirus (COVID-19) |  | 2020-03-16 | 2020-03-16 |
 | [821.40.31](821.40.31%20Ordonnance%20concernant%20la%20suspension%20de%20l%27enseignement%20pr%C3%A9sentiel%20au%20sein%20des%20%C3%A9tablissements%E2%80%A6%20%28COVID-19%29%20%282020%29.md) | Ordonnance concernant la suspension de l'enseignement présentiel au sein des établissements de formation dépendant de la DICS, de la DEE et de la DIAF, dans le cadre de la lutte contre le coronavirus (COVID-19) |  | 2020-03-16 | 2020-03-16 |
 | [821.40.41](821.40.41%20Ordonnance%20%C3%A9largissant%20les%20horaires%20d%27ouverture%20des%20magasins%20d%27alimentation.md) | Ordonnance élargissant les horaires d'ouverture des magasins d'alimentation |  | 2020-03-20 | 2020-03-20 |
+| [821.40.51](821.40.51%20Ordonnance%20suspendant%20les%20d%C3%A9lais%20en%20mati%C3%A8re%20de%20droits%20politiques.md) | Ordonnance suspendant les délais en matière de droits politiques |  | 2020-03-21 | 2020-03-21 |
 | [821.40.61](821.40.61%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20%C3%A0%20la%20suite%20du%20coronavirus%20%28OME%20COVID-19%29.md) | Ordonnance sur les mesures économiques à la suite du coronavirus | OME COVID-19 | 2020-03-13 | 2020-03-13 |
 | [821.40.71](821.40.71%20Ordonnance%20limitant%20l%27exploitation%20des%20structures%20d%27accueil%20extrafamilial%E2%80%A6%20%28COVID-19%2C%20OStE%20COVID-19%29.md) | Ordonnance limitant l'exploitation des structures d'accueil extrafamilial de jour dans le cadre de la lutte contre le coronavirus (COVID-19) | OStE COVID-19 | 2020-03-16 | 2020-03-16 |
 | [821.40.82](821.40.82%20Ordonnance%20relative%20%C3%A0%20la%20suspension%20des%20int%C3%A9r%C3%AAts%20moratoires%20sur%20les%20acomptes%20per%C3%A7us%20pour%20la%20p%C3%A9riode%E2%80%A6.md) | Ordonnance relative à la suspension des intérêts moratoires sur les acomptes perçus pour la période fiscale 2020 |  | 2020-01-01 | 2020-01-01 |
