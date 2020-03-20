@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [641.204](641.204%20Ordonnance%20de%20l%27Assembl%C3%A9e%20f%C3%A9d%C3%A9rale%20concernant%20l%27affectation%20du%20produit%20de%20la%20taxe%20sur%20la%20valeur%E2%80%A6%20%282004%29.md) | Ordonnance de l'Assemblée fédérale du 4 juin 2004 concernant l'affectation du produit de la taxe sur la valeur ajoutée à partir du 1<sup>er</sup> janvier 2004 |  | 2004-01-01 | 2004-01-01 ([RO 2004 3009](https://fedlex.data.admin.ch/eli/oc/2004/384)) |
 | [641.204](641.204%20Ordonnance%20du%20DFF%20r%C3%A9gissant%20la%20franchise%20d%27imp%C3%B4t%20%C3%A0%20l%27importation%20de%20biens%20en%20petites%20quantit%C3%A9s%E2%80%A6.md) | Ordonnance du DFF du 2 avril 2014 régissant la franchise d'impôt à l'importation de biens en petites quantités, d'une valeur minime ou pour lesquels le montant de l'impôt est insignifiant |  | 2014-07-01 | 2014-07-01 ([RO 2014 987](https://fedlex.data.admin.ch/eli/oc/2014/221)) |
 | [641.207.1](641.207.1%20Ordonnance%20du%20DFF%20sur%20les%20taux%20de%20l%27int%C3%A9r%C3%AAt%20moratoire%20et%20de%20l%27int%C3%A9r%C3%AAt%20r%C3%A9mun%C3%A9ratoire.md) | Ordonnance du DFF du 11 décembre 2009 sur les taux de l'intérêt moratoire et de l'intérêt rémunératoire |  | 2010-01-01 | 2018-05-01 ([RO 2018 1519](https://fedlex.data.admin.ch/eli/oc/2018/229)) |
+| [641.207.2](641.207.2%20Ordonnance%20sur%20la%20renonciation%20temporaire%20aux%20int%C3%A9r%C3%AAts%20moratoires%20en%20cas%20de%20paiement%20tardif%E2%80%A6.md) | Ordonnance du 20 mars 2020 sur la renonciation temporaire aux intérêts moratoires en cas de paiement tardif d'impôts, de taxes d'incitation et de droits de douane ainsi que sur la renonciation au remboursement du prêt par la Société suisse de crédit Hôtelier |  | 2020-03-21 | 2020-03-21 ([RO 2020 861](https://fedlex.data.admin.ch/eli/oc/2020/163)) |
