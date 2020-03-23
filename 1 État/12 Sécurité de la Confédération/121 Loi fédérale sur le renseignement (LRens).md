@@ -3,31 +3,32 @@ sr: "121"
 title: "Loi fédérale du 25 septembre 2015 sur le renseignement (LRens)"
 short: "LRens"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/494"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20180301/fr"
-version_date: "2018-03-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/494/20200324/fr"
+version_date: "2020-03-24"
 type: "Loi fédérale"
 adopted: "2015-09-25"
 in_force_since: "2017-09-01"
-source_format: "doc"
+source_format: "xml"
 ---
 
-# Loi fédérale <br>sur le renseignement[^preface-1]*
+# Loi fédérale sur le renseignement[^preface-1]*
 
 (LRens)
 
-du 25 septembre 2015 (Etat le 1er mars 2018)
+du 25 septembre 2015 (Etat le 24 mars 2020)
+
+[^preface-1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 54, al. 1, et 173, al. 2, de la Constitution[^preamble-1], <br>vu le message du Conseil fédéral du 19 février 2014[^preamble-2],
+vu les art. 54, al. 1, et 173, al. 2, de la Constitution[^preamble-1],<br>vu le message du Conseil fédéral du 19 février 2014[^preamble-2],
 
 arrête:
 
-[^preface-1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
-[^preamble-1]: RS 101
-[^preamble-2]: FF 2014 2029
+[^preamble-1]: [RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)
+[^preamble-2]: [FF **2014** 2029](https://fedlex.data.admin.ch/eli/fga/2014/407)
 
-## Chapitre 1 <br>Dispositions générales et principes applicables à la recherche d’informations
+## Chapitre 1 Dispositions générales et principes applicables à la recherche d’informations
 
 ### Art. 1 Objet <a id="art-1"></a>
 
@@ -41,7 +42,7 @@ La présente loi règle:
 
 Le but de la présente loi est la sauvegarde d’intérêts nationaux importants; elle vise les objectifs suivants:
 
-- a. contribuer à préserver les fondements de la démocratie et de l’Etat de droit en Suisse et à protéger les libertés individuelles de sa population;
+- a. contribuer à préserver les fondements de la démocratie et de l’État de droit en Suisse et à protéger les libertés individuelles de sa population;
 - b. augmenter la sécurité de la population suisse et des Suisses de l’étranger;
 - c. soutenir la capacité d’action de la Suisse;
 - d. contribuer à sauvegarder les intérêts internationaux en matière de sécurité.
@@ -91,17 +92,18 @@ La présente loi s’applique aux autorités et personnes suivantes:
 
 <sup>1</sup> Le SRC recherche et traite des informations dans les buts suivants:
 
-- a. déceler à temps et prévenir les menaces que représentent pour la sûreté intérieure ou extérieure:
+  déceler à temps et prévenir les menaces que représentent pour la sûreté intérieure ou extérieure:
   - 1. le terrorisme,
   - 2. l’espionnage,
   - 3. la dissémination d’armes nucléaires, biologiques ou chimiques, y compris leurs vecteurs et tous les biens et technologies à des fins civiles ou militaires qui sont nécessaires à leur fabrication (prolifération NBC) ou le commerce illégal de substances radioactives, de matériel de guerre et d’autres biens d’armement,
-  - 4. les attaques visant des infrastructures d’information, de communication, d’énergie, de transport et autres qui sont indispensables au fonctionnement de la société civile, de l’économie et de l’Etat (infrastructures critiques),
+  - 4. les attaques visant des infrastructures d’information, de communication, d’énergie, de transport et autres qui sont indispensables au fonctionnement de la société civile, de l’économie et de l’État (infrastructures critiques),
   - 5. l’extrémisme violent;
+- a.
 - b. détecter, observer et évaluer des événements importants en matière de politique de sécurité se produisant à l’étranger;
 - c. assurer la capacité d’action de la Suisse;
 - d. sauvegarder d’autres intérêts nationaux importants au sens de l’art. 3, sur mandat exprès du Conseil fédéral.
 
-<sup>2</sup> Le SRC apprécie la menace et informe au fur et à mesure les services fédéraux concernés et les autorités d’exécution cantonales des menaces et des mesures au sens de la présente loi qui ont été prises ou qu’il est prévu de prendre pour y parer. Au besoin, il alerte les services compétents de l’Etat.
+<sup>2</sup> Le SRC apprécie la menace et informe au fur et à mesure les services fédéraux concernés et les autorités d’exécution cantonales des menaces et des mesures au sens de la présente loi qui ont été prises ou qu’il est prévu de prendre pour y parer. Au besoin, il alerte les services compétents de l’État.
 
 <sup>3</sup> Il informe d’autres services fédéraux et cantonaux des événements et renseignements susceptibles d’avoir une incidence sur leurs tâches de maintien de la sûreté intérieure ou extérieure, en assurant la protection de ses sources.
 
@@ -117,17 +119,18 @@ La présente loi s’applique aux autorités et personnes suivantes:
 
 <sup>1</sup> Le SRC prend des mesures afin de garantir la protection et la sécurité de ses collaborateurs, de ses installations et des données qu’il a traitées. Il peut à cette fin:
 
-- a. fouiller les personnes ci-après et leurs effets dans les locaux du SRC:
+  fouiller les personnes ci-après et leurs effets dans les locaux du SRC:
   - 1. les collaborateurs du SRC,
   - 2. les personnes au service du SRC pour une période limitée,
   - 3. les collaborateurs d’entreprises fournissant des prestations dans les locaux du SRC;
+- a.
 - b. contrôler dans ses locaux le respect des dispositions en matière de protection des informations classifiées;
 - c. assurer la vidéosurveillance des locaux d’archivage, des chambres fortes, des entrepôts et des zones d’accès aux locaux du SRC;
-- d. exploiter dans les locaux qu’il utilise des installations perturbatrices au sens de l’art. 34, al. 1ter, de la loi du 30 avril 1997 sur les télécommunications[^art_7mesures-1].
+- d. exploiter dans les locaux qu’il utilise des installations perturbatrices au sens de l’art. 34, al. 1<sup>ter</sup>, de la loi du 30 avril 1997 sur les télécommunications[^art_7-1].
 
 <sup>2</sup> Le SRC exploite un réseau informatique sécurisé pour assurer la protection de ses systèmes d’information dont l’accès doit être particulièrement protégé contre des personnes non autorisées.
 
-[^art_7mesures-1]: RS 784.10
+[^art_7-1]: [RS **784.10**](https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187)
 
 #### Art. 8 Port d’armes <a id="art-8"></a>
 
@@ -169,10 +172,10 @@ La présente loi s’applique aux autorités et personnes suivantes:
 - a. réception ou transmission d’informations pertinentes;
 - b. discussions techniques et colloques communs;
 - c. activités communes visant à rechercher des informations, à les évaluer et à apprécier la menace;
-- d. recherche et transmission d’informations à l’Etat qui en fait la demande en vue d’apprécier si une personne peut participer à des projets classifiés étrangers dans le domaine de la sûreté intérieure ou extérieure ou avoir accès à des informations, à du matériel ou à des installations classifiés étrangers;
+- d. recherche et transmission d’informations à l’État qui en fait la demande en vue d’apprécier si une personne peut participer à des projets classifiés étrangers dans le domaine de la sûreté intérieure ou extérieure ou avoir accès à des informations, à du matériel ou à des installations classifiés étrangers;
 - e. participation, dans les limites de l’art. 70, al. 3, à des systèmes internationaux d’informations automatisés.
 
-<sup>2</sup> Il peut, en accord avec le Département fédéral des affaires étrangères (DFAE), détacher des collaborateurs dans les représentations suisses à l’étranger pour promouvoir des contacts internationaux. Ces personnes collaborent en vue de l’exécution de la présente loi directement avec les autorités compétentes de l’Etat d’accueil et des Etats tiers.
+<sup>2</sup> Il peut, en accord avec le Département fédéral des affaires étrangères (DFAE), détacher des collaborateurs dans les représentations suisses à l’étranger pour promouvoir des contacts internationaux. Ces personnes collaborent en vue de l’exécution de la présente loi directement avec les autorités compétentes de l’État d’accueil et des États tiers.
 
 <sup>3</sup> La collaboration avec des services de renseignements étrangers en vue de l’exercice d’activités de renseignement au sens de la présente loi relève de la compétence du SRC.
 
@@ -205,7 +208,7 @@ Par sources d’informations publiques, on entend notamment:
 - b. fournissent des prestations au SRC pour qu’il puisse accomplir les tâches définies par la présente loi;
 - c. soutiennent le SRC dans sa recherche d’informations.
 
-<sup>2</sup> Le SRC peut indemniser ses informateurs de manière appropriée pour leurs activités. Si la protection des sources ou la recherche d’autres informations l’exige, les indemnités que les informateurs touchent ne sont pas imposables à titre de revenu et ne constituent pas un revenu au sens de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_15informateurs-1].
+<sup>2</sup> Le SRC peut indemniser ses informateurs de manière appropriée pour leurs activités. Si la protection des sources ou la recherche d’autres informations l’exige, les indemnités que les informateurs touchent ne sont pas imposables à titre de revenu et ne constituent pas un revenu au sens de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_15-1].
 
 <sup>3</sup> Le SRC prend les mesures nécessaires pour protéger la vie ou l’intégrité corporelle de ses informateurs. Il peut également en faire bénéficier leurs proches.
 
@@ -213,11 +216,11 @@ Par sources d’informations publiques, on entend notamment:
 
 <sup>5</sup> Les mesures prévues aux al. 3 et 4 sont limitées à la durée de la menace concrète. Lorsque les risques sont particulièrement importants et qu’il faut s’attendre à ce qu’ils persistent, il est donc possible de renoncer exceptionnellement à une limitation dans le temps ou de rendre la mesure illimitée.
 
-[^art_15informateurs-1]: RS 831.10
+[^art_15-1]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
 
 #### Art. 16 Signalements pour la recherche de personnes et d’objets <a id="art-16"></a>
 
-<sup>1</sup> Le SRC peut faire rechercher des personnes et des véhicules dans le système de recherches informatisées de police visé à l’art. 15, al. 1, de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération (LSIP)[^art_16signalements-1] et dans la partie nationale du Système d’information Schengen visée à l’art. 16, al. 2 LSIP.
+<sup>1</sup> Le SRC peut faire rechercher des personnes et des véhicules dans le système de recherches informatisées de police visé à l’art. 15, al. 1, de la loi fédérale du 13 juin 2008 sur les systèmes d’information de police de la Confédération (LSIP)[^art_16-1] et dans la partie nationale du Système d’information Schengen visée à l’art. 16, al. 2 LSIP.
 
 <sup>2</sup> Il n’est autorisé à procéder à un signalement de personne ou de véhicule que si des indices fondés laissent présumer un des cas suivants:
 
@@ -226,10 +229,10 @@ Par sources d’informations publiques, on entend notamment:
 - c. le véhicule est utilisé pour une autre menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 6, al. 1, let. a;
 - d. la détermination du lieu de séjour d’une personne ou de la localisation d’un véhicule est nécessaire pour sauvegarder d’autres intérêts nationaux importants au sens de l’art. 3.
 
-<sup>3</sup> Il n’est pas autorisé à procéder à un tel signalement pour les véhicules d’un tiers appartenant à l’un des groupes professionnels visés aux art. 171 à 173 du code de procédure pénale (CPP)[^art_16signalements-2].
+<sup>3</sup> Il n’est pas autorisé à procéder à un tel signalement pour les véhicules d’un tiers appartenant à l’un des groupes professionnels visés aux art. 171 à 173 du code de procédure pénale (CPP)[^art_16-2].
 
-[^art_16signalements-1]: RS 361
-[^art_16signalements-2]: RS 312.0
+[^art_16-1]: [RS **361**](https://fedlex.data.admin.ch/eli/cc/2008/698)
+[^art_16-2]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 ### Section 2 Couverture et identité d’emprunt
 
@@ -267,29 +270,29 @@ Par sources d’informations publiques, on entend notamment:
 
 <sup>5</sup> Le SRC prend toutes les mesures nécessaires pour que les personnes dotées d’une identité d’emprunt ne soient pas démasquées.
 
-### Section 3 <br>Obligation de fournir et de communiquer des renseignements
+### Section 3 Obligation de fournir et de communiquer des renseignements
 
 #### Art. 19 Obligation de fournir des renseignements en cas de menace concrète <a id="art-19"></a>
 
 <sup>1</sup> Les autorités fédérales et cantonales et les organisations auxquelles la Confédération ou les cantons ont confié des tâches publiques sont tenues de communiquer au SRC, sur demande motivée portant sur un cas particulier, tout renseignement nécessaire pour déceler ou écarter une menace concrète pour la sûreté intérieure ou extérieure ou pour sauvegarder d’autres intérêts nationaux importants au sens de l’art. 3.
 
-<sup>2</sup> Par menace concrète pour la sûreté intérieure ou extérieure, on entend toute menace contre des biens juridiques importants, tels que l’intégrité corporelle, la vie ou la liberté de personnes ou l’existence et le fonctionnement de l’Etat, que représentent:
+<sup>2</sup> Par menace concrète pour la sûreté intérieure ou extérieure, on entend toute menace contre des biens juridiques importants, tels que l’intégrité corporelle, la vie ou la liberté de personnes ou l’existence et le fonctionnement de l’État, que représentent:
 
 - a. les activités terroristes, au sens d’actions destinées à influencer ou à modifier l’ordre étatique et susceptibles d’être réalisées ou favorisées par des infractions graves ou la menace de telles infractions ou par la propagation de la crainte;
-- b. l’espionnage au sens des art. 272 à 274 et 301 du code pénal (CP)[^art_19obligation-1] et 86 et 93 du code pénal militaire du 13 juin 1927[^art_19obligation-2];
+- b. l’espionnage au sens des art. 272 à 274 et 301 du code pénal (CP)[^art_19-1] et 86 et 93 du code pénal militaire du 13 juin 1927[^art_19-2];
 - c. la prolifération NBC ou le commerce illégal de substances radioactives, de matériel de guerre et d’autres biens d’armement;
 - d. les attaques visant des infrastructures critiques;
-- e. les activités relevant de l’extrémisme violent, au sens d’actions menées par des organisations qui rejettent les fondements de la démocratie et de l’état de droit et qui commettent, encouragent ou approuvent des actes de violence pour atteindre leurs buts.
+- e. les activités relevant de l’extrémisme violent, au sens d’actions menées par des organisations qui rejettent les fondements de la démocratie et de l’État de droit et qui commettent, encouragent ou approuvent des actes de violence pour atteindre leurs buts.
 
 <sup>3</sup> Les autorités et les organisations visées à l’al. 1 ont l’interdiction de divulguer à des tiers les demandes du SRC et les informations communiquées. Elles sont autorisées à les divulguer aux unités auxquelles elles sont subordonnées et aux organes de surveillance.
 
 <sup>4</sup> Elles peuvent communiquer spontanément des renseignements au SRC lorsqu’elles constatent une menace concrète pour la sûreté intérieure ou extérieure au sens de l’al. 2.
 
-<sup>5</sup> Le Conseil fédéral désigne dans une ordonnance les organisations tenues de fournir des renseignements, notamment les organisations de droit public ou privé externes à l’administration fédérale qui émettent des actes législatifs ou des décisions de première instance au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_19obligation-3] ou qui accomplissent des tâches d’exécution de la Confédération; les cantons sont exceptés.
+<sup>5</sup> Le Conseil fédéral désigne dans une ordonnance les organisations tenues de fournir des renseignements, notamment les organisations de droit public ou privé externes à l’administration fédérale qui émettent des actes législatifs ou des décisions de première instance au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^art_19-3] ou qui accomplissent des tâches d’exécution de la Confédération; les cantons sont exceptés.
 
-[^art_19obligation-1]: RS 311.0
-[^art_19obligation-2]: RS 321.0
-[^art_19obligation-3]: RS 172.021
+[^art_19-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
+[^art_19-2]: [RS **321.0**](https://fedlex.data.admin.ch/eli/cc/43/359_375_369)
+[^art_19-3]: [RS **172.021**](https://fedlex.data.admin.ch/eli/cc/1969/737_757_755)
 
 #### Art. 20 Obligation spécifique de fournir et de communiquer des renseignements <a id="art-20"></a>
 
@@ -304,15 +307,16 @@ Par sources d’informations publiques, on entend notamment:
 - g. les autorités compétentes en matière de relations diplomatiques et consulaires;
 - h. les autorités délivrant l’autorisation de transport de certains biens;
 - i. les autorités exploitant des systèmes informatiques;
-- j. les autorités de surveillance des marchés financiers et les autorités qui reçoivent les communications en matière de blanchiment d’argent au sens de la loi du 10 octobre 1997 sur le blanchiment d’argent[^art_20obligation-1] en cas de financement du terrorisme ou de la prolifération NBC.
+- j. les autorités de surveillance des marchés financiers et les autorités qui reçoivent les communications en matière de blanchiment d’argent au sens de la loi du 10 octobre 1997 sur le blanchiment d’argent[^art_20-1] en cas de financement du terrorisme ou de la prolifération NBC.
 
 <sup>2</sup> Les autorités visées à l’al. 1 ont l’interdiction de divulguer à des tiers les demandes du SRC et les renseignements communiqués. Elles sont autorisées à les divulguer aux unités auxquelles elles sont subordonnés et aux organes de surveillance.
 
-<sup>3</sup> Ils communiquent spontanément des renseignements au SRC lorsqu’ils constatent une grave menace concrète pour la sûreté intérieure ou extérieure.
+<sup>3</sup> Les autorités visées à l’al. 1 communiquent spontanément des renseignements au SRC lorsqu’elles constatent une grave menace concrète pour la sûreté intérieure ou extérieure.[^art_20-2]
 
 <sup>4</sup> Le Conseil fédéral détermine dans une liste non publique quels événements et constatations doivent être communiqués spontanément au SRC. Il définit l’étendue de l’obligation et règle la procédure de communication.
 
-[^art_20obligation-1]: RS 955.0
+[^art_20-1]: [RS **955.0**](https://fedlex.data.admin.ch/eli/cc/1998/892_892_892)
+[^art_20-2]: Erratum de la CdR de l’Ass. féd. du 12 mars 2020, publié le 24 mars 2020 ([RO **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 21 Secret professionnel <a id="art-21"></a>
 
@@ -322,9 +326,9 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 
 <sup>1</sup> L’autorité de surveillance commune statue définitivement sur les divergences d’opinion entre le SRC et une autre unité de la Confédération au sujet des obligations visées aux art. 19 ou 20.
 
-<sup>2</sup> Le Tribunal administratif fédéral (TAF) statue conformément à l’art. 36*a* de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^art_22proc-1] sur les divergences d’opinion entre le SRC et une organisation, un organe ou une autorité qui n’appartient pas à l’administration fédérale au sujet des obligations visées aux art. 19 ou 20.
+<sup>2</sup> Le Tribunal administratif fédéral (TAF) statue conformément à l’art. 36*a* de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^art_22-1] sur les divergences d’opinion entre le SRC et une organisation, un organe ou une autorité qui n’appartient pas à l’administration fédérale au sujet des obligations visées aux art. 19 ou 20.
 
-[^art_22proc-1]: RS 173.32
+[^art_22-1]: [RS **173.32**](https://fedlex.data.admin.ch/eli/cc/2006/352)
 
 #### Art. 23 Communications et renseignements fournis par des tiers <a id="art-23"></a>
 
@@ -344,15 +348,15 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 
 #### Art. 25 Obligations spécifiques faites aux particuliers de fournir des renseignements <a id="art-25"></a>
 
-<sup>1</sup> Pour autant que ces informations soient nécessaires pour déceler, prévenir ou écarter une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, le SRC peut demander dans un cas particulier aux personnes suivantes de lui fournir les renseignements ou de lui remettre les enregistrements ciaprès:
+<sup>1</sup> Pour autant que ces informations soient nécessaires pour déceler, prévenir ou écarter une menace concrète pour la sûreté intérieure ou extérieure au sens de l’art. 19, al. 2, le SRC peut demander dans un cas particulier aux personnes suivantes de lui fournir les renseignements ou de lui remettre les enregistrements ci‑après:
 
 - a. aux personnes physiques ou morales qui effectuent des transports à titre professionnel, qui mettent des moyens de transport à la disposition de tiers ou qui servent d’intermédiaire: des informations au sujet des prestations qu’elles ont fournies;
 - b. aux exploitants privés d’infrastructures de sécurité telles que des appareils permettant d’enregistrer et de transmettre des images: des enregistrements, y compris de l’espace public.
 
-<sup>2</sup> Le SRC peut au surplus obtenir les données visées à l’art. 15 de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^art_25obligations-1].[^art_25obligations-2]
+<sup>2</sup> Le SRC peut au surplus obtenir les données visées à l’art. 15 de la loi fédérale du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication (LSCPT)[^art_25-1].[^art_25-2]
 
-[^art_25obligations-1]: RS 780.1
-[^art_25obligations-2]: Nouvelle teneur selon l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^art_25-1]: [RS **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
+[^art_25-2]: Nouvelle teneur selon l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1<sup>er</sup> mars 2018 ([RO **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [FF **2013** 2379](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 ### Section 4 Mesures de recherche soumises à autorisation
 
@@ -360,20 +364,21 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 
 <sup>1</sup> Les mesures suivantes sont soumises à autorisation:
 
-- a. [^art_26types-1] faire surveiller la correspondance par poste et la correspondance par télécommunication et exiger les données secondaires issues de la correspondance par poste et télécommunication conformément à la LSCPT[^art_26types-2];
-- abis. [^art_26types-3]utiliser des appareils techniques particuliers pour surveiller la correspondance par télécommunication, pour saisir des communications, identifier une personne ou une chose ou encore déterminer leur emplacement, lorsque les mesures de surveillance prévues à la let. a sont restées vaines, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles et que les autorisations nécessaires ressortissant au droit sur les télécommunications sont disponibles pour lesdits appareils;
+- a.[^art_26-1] faire surveiller la correspondance par poste et la correspondance par télécommunication et exiger les données secondaires issues de la correspondance par poste et télécommunication conformément à la LSCPT[^art_26-2];
+- a<sup>bis</sup>.[^art_26-3]utiliser des appareils techniques particuliers pour surveiller la correspondance par télécommunication, pour saisir des communications, identifier une personne ou une chose ou encore déterminer leur emplacement, lorsque les mesures de surveillance prévues à la let. a sont restées vaines, n’auraient aucune chance d’aboutir ou seraient excessivement difficiles et que les autorisations nécessaires ressortissant au droit sur les télécommunications sont disponibles pour lesdits appareils;
 - b. l’utilisation des appareils de localisation pour déterminer la position et les déplacements de personnes ou d’objets;
 - c. l’utilisation des appareils de surveillance pour écouter ou enregistrer des propos non publics ou pour observer ou enregistrer des événements se produisant dans des lieux non publics ou dans des lieux qui ne sont pas librement accessibles;
-- d. l’infiltration dans des systèmes et des réseaux informatiques dans les buts suivants:
+  l’infiltration dans des systèmes et des réseaux informatiques dans les buts suivants:
   - 1. rechercher les informations qu’ils contiennent ou qui ont été transmises à partir de ces systèmes,
   - 2. perturber, empêcher ou ralentir l’accès à des informations, à condition que ces systèmes et réseaux informatiques soient utilisés dans des attaques visant des infrastructures critiques;
+- d.
 - e. les fouilles de locaux, de véhicules ou de conteneurs pour se procurer les objets et les informations qui s’y trouvent ou les informations qui ont été transmises depuis ces endroits.
 
 <sup>2</sup> Ces mesures sont exécutées secrètement et à l’insu des personnes concernées.
 
-[^art_26types-1]: Nouvelle teneur selon l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
-[^art_26types-2]: RS 780.1
-[^art_26types-3]: Introduite par l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1er mars 2018 (RO 2018 117; FF 2013 2379).
+[^art_26-1]: Nouvelle teneur selon l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1<sup>er</sup> mars 2018 ([RO **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [FF **2013** 2379](https://fedlex.data.admin.ch/eli/fga/2013/512)).
+[^art_26-2]: [RS **780.1**](https://fedlex.data.admin.ch/eli/cc/2018/31)
+[^art_26-3]: Introduite par l’art. 46 ch. 2 de la LF du du 18 mars 2016 sur la surveillance de la correspondance par poste et télécommunication, en vigueur depuis le 1<sup>er</sup> mars 2018 ([RO **2018** 117](https://fedlex.data.admin.ch/eli/oc/2018/31); [FF **2013** 2379](https://fedlex.data.admin.ch/eli/fga/2013/512)).
 
 #### Art. 27 Principe <a id="art-27"></a>
 
@@ -391,9 +396,9 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 
 <sup>1</sup> Le SRC peut également ordonner une mesure de recherche soumise à autorisation à l’encontre d’un tiers lorsque des indices fondés laissent présumer que la personne à propos de laquelle il recherche des informations utilise les locaux, les véhicules, les conteneurs ou les adresses postales, raccordements de télécommunication ou systèmes ou réseaux informatiques de ce tiers pour transmettre, recevoir ou conserver des informations.
 
-<sup>2</sup> Il ne peut ordonner une telle mesure lorsque le tiers appartient à l’un des groupes professionnels visés aux art. 171 à 173 CPP[^art_28mesures-1].
+<sup>2</sup> Il ne peut ordonner une telle mesure lorsque le tiers appartient à l’un des groupes professionnels visés aux art. 171 à 173 CPP[^art_28-1].
 
-[^art_28mesures-1]: RS 312.0
+[^art_28-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
 #### Art. 29 Procédure d’autorisation <a id="art-29"></a>
 
@@ -434,7 +439,7 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 
 <sup>3</sup> Le président de la cour compétente du TAF communique sa décision au SRC dans les trois jours ouvrables.
 
-<sup>4</sup> Une fois la mesure de recherche autorisée, le chef du DDPS décide s’il y a lieu de la poursuivre après avoir consulté le le chef du DFAE et le chef du DFJP.
+<sup>4</sup> Une fois la mesure de recherche autorisée, le chef du DDPS décide s’il y a lieu de la poursuivre après avoir consulté le chef du DFAE et le chef du DFJP.
 
 #### Art. 32 Fin de la mesure de recherche <a id="art-32"></a>
 
@@ -455,7 +460,7 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 
 #### Art. 33 Obligation d’informer les personnes surveillées <a id="art-33"></a>
 
-<sup>1</sup> A la fin d’une opération de surveillance impliquant des mesures de recherche soumises à autorisation, le SRC informe la personne surveillée dans un délai d’un mois des motifs, du type et de la durée de la surveillance à laquelle elle a été soumise.
+<sup>1</sup> À la fin d’une opération de surveillance impliquant des mesures de recherche soumises à autorisation, le SRC informe la personne surveillée dans un délai d’un mois des motifs, du type et de la durée de la surveillance à laquelle elle a été soumise.
 
 <sup>2</sup> Il peut différer l’information des personnes surveillées ou déroger à l’obligation de les informer dans les cas suivants:
 
@@ -488,7 +493,7 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 
 <sup>4</sup> En cas de litige, le Tribunal pénal fédéral statue. Les dispositions pertinentes relatives à l’entraide judiciaire sont au surplus applicables.
 
-### Section 6 <br>Recherche d’informations sur des événements se produisant à l’étranger
+### Section 6 Recherche d’informations sur des événements se produisant à l’étranger
 
 #### Art. 36 Dispositions générales <a id="art-36"></a>
 
@@ -502,11 +507,11 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 
 <sup>5</sup> Il peut enregistrer dans des systèmes d’information distincts des données provenant de l’étranger comparables à celles obtenues par des mesures de recherche d’informations soumises à autorisation lorsque l’ampleur des données, le secret ou la sécurité le requièrent.
 
-<sup>6</sup> Les collaborateurs du SRC en mission à l’étranger sont assurés pendant leur mission contre la maladie et les accidents conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire[^art_36dispositions-1].
+<sup>6</sup> Les collaborateurs du SRC en mission à l’étranger sont assurés pendant leur mission contre la maladie et les accidents conformément à la loi fédérale du 19 juin 1992 sur l’assurance militaire[^art_36-1].
 
 <sup>7</sup> Le SRC veille à la protection de ses collaborateurs en mission à l’étranger.
 
-[^art_36dispositions-1]: RS 833.1
+[^art_36-1]: [RS **833.1**](https://fedlex.data.admin.ch/eli/cc/1993/3043_3043_3043)
 
 #### Art. 37 Infiltration dans des systèmes et réseaux informatiques <a id="art-37"></a>
 
@@ -596,7 +601,7 @@ Pour les renseignements visés aux art. 19 ou 20, le secret professionnel garant
 
 ## Chapitre 4 Traitement des données et archivage
 
-### Section 1 <br>Principes, contrôle de qualité et traitement des donnés par les cantons
+### Section 1 Principes, contrôle de qualité et traitement des donnés par les cantons
 
 #### Art. 44 Principes <a id="art-44"></a>
 
@@ -772,7 +777,7 @@ Lorsqu’il reçoit des données, le SRC les verse dans l’un des systèmes d�
 
 <sup>4</sup> La durée maximale de conservation des données est de dix ans.
 
-### Section 3 <br>Données provenant de mesures de recherche soumises à autorisation
+### Section 3 Données provenant de mesures de recherche soumises à autorisation
 
 #### Art. 58 <a id="art-58"></a>
 
@@ -793,11 +798,11 @@ Lorsqu’il reçoit des données, le SRC les verse dans l’un des systèmes d�
 - c. la durée de conservation des données et de la procédure de destruction des données;
 - d. les dispositions sur la sécurité des données.
 
-[^art_58-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^art_58-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^art_58-3]: RS 312.0
+[^art_58-1]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_58-2]: Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)).
+[^art_58-3]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
 
-### Section 4 <br>Dispositions particulières relatives à la protection des données
+### Section 4 Dispositions particulières relatives à la protection des données
 
 #### Art. 59 Vérification avant la communication de données <a id="art-59"></a>
 
@@ -811,33 +816,33 @@ Le SRC s’assure avant toute communication de données personnelles ou de produ
 
 <sup>3</sup> Il communique toujours des données provenant de mesures de recherche soumises à autorisation à une autorité de poursuite pénale si ces données comportent des indices fondés relatifs à une infraction dont la poursuite peut donner lieu à une mesure de surveillance comparable en vertu du droit de procédure pénale.
 
-<sup>4</sup> Il indique la provenance des données aux autorités de poursuite pénale. La suite de la procédure est régie par le CPP[^art_60communication-1] ou par la procédure pénale militaire du 23 mars 1979[^art_60communication-2].
+<sup>4</sup> Il indique la provenance des données aux autorités de poursuite pénale. La suite de la procédure est régie par le CPP[^art_60-1] ou par la procédure pénale militaire du 23 mars 1979[^art_60-2].
 
-[^art_60communication-1]: RS 312.0
-[^art_60communication-2]: RS 322.1
+[^art_60-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
+[^art_60-2]: [RS **322.1**](https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059)
 
 #### Art. 61 Communication de données personnelles à des autorités étrangères <a id="art-61"></a>
 
 <sup>1</sup> Le SRC peut, communiquer des données personnelles ou des listes de données personnelles à l’étranger. II vérifie au préalable si les conditions juridiques de la communication sont réunies.
 
-<sup>2</sup> Si la législation de l’Etat destinataire n’assure pas un niveau de protection adéquat des données, des données personnelles peuvent lui être communiquées, en dérogation à l’art. 6, al. 2, de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^art_61communication-1], si la Suisse entretient avec l’Etat destinataire des relations diplomatiques et que l’une des conditions suivantes est remplie:
+<sup>2</sup> Si la législation de l’État destinataire n’assure pas un niveau de protection adéquat des données, des données personnelles peuvent lui être communiquées, en dérogation à l’art. 6, al. 2, de la loi fédérale du 19 juin 1992 sur la protection des données (LPD)[^art_61-1], si la Suisse entretient avec l’État destinataire des relations diplomatiques et que l’une des conditions suivantes est remplie:
 
 - a. la Suisse est tenue de lui communiquer les données personnelles en vertu d’une loi ou d’un traité international;
-- b. la communication est nécessaire à la sauvegarde d’intérêts publics prépondérants liés à la sûreté de la Suisse ou de l’Etat destinataire, tel que prévenir ou élucider une infraction grave lorsqu’elle est également punissable en Suisse;
+- b. la communication est nécessaire à la sauvegarde d’intérêts publics prépondérants liés à la sûreté de la Suisse ou de l’État destinataire, tel que prévenir ou élucider une infraction grave lorsqu’elle est également punissable en Suisse;
 - c. la communication est nécessaire pour motiver une demande d’informations faite par la Suisse;
 - d. la communication est dans l’intérêt de la personne concernée et cette dernière a donné au préalable son consentement à la communication ou les circonstances permettent de présumer de manière certaine ce consentement;
 - e. la communication est nécessaire pour protéger la vie ou l’intégrité corporelle de tiers.
 
-<sup>3</sup> Le SRC peut au surplus communiquer, dans un cas particulier, des données personnelles à des Etats avec lesquels la Suisse entretient des relations diplomatiques si l’Etat requérant assure par écrit disposer de l’accord de la personne concernée et que ces données communiquées permettent de juger si cette personne peut collaborer à des projets classifiés du pays étranger dans le domaine de la sûreté intérieure ou extérieure ou avoir accès à des informations, du matériel ou des installations classifiés du pays étranger.
+<sup>3</sup> Le SRC peut au surplus communiquer, dans un cas particulier, des données personnelles à des États avec lesquels la Suisse entretient des relations diplomatiques si l’État requérant assure par écrit disposer de l’accord de la personne concernée et que ces données communiquées permettent de juger si cette personne peut collaborer à des projets classifiés du pays étranger dans le domaine de la sûreté intérieure ou extérieure ou avoir accès à des informations, du matériel ou des installations classifiés du pays étranger.
 
-<sup>4</sup> Le SRC peut communiquer en ligne des données personnelles à des organes de sûreté étrangers dont les Etats garantissent un niveau de protection des données adéquat et avec lesquels la Suisse a conclu un traité au sens de l’art. 70, al. 3.
+<sup>4</sup> Le SRC peut communiquer en ligne des données personnelles à des organes de sûreté étrangers dont les États garantissent un niveau de protection des données adéquat et avec lesquels la Suisse a conclu un traité au sens de l’art. 70, al. 3.
 
-<sup>5</sup> Aucune donnée personnelle ne peut être communiquée à un organe de sûreté d’un Etat étranger si la personne concernée risque, par suite de la transmission de ces données, une double condamnation ou des préjudices sérieux contre sa vie, son intégrité corporelle ou sa liberté au sens de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales[^art_61communication-2] ou d’autres traités internationaux ratifiés par la Suisse.
+<sup>5</sup> Aucune donnée personnelle ne peut être communiquée à un organe de sûreté d’un État étranger si la personne concernée risque, par suite de la transmission de ces données, une double condamnation ou des préjudices sérieux contre sa vie, son intégrité corporelle ou sa liberté au sens de la Convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales[^art_61-2] ou d’autres traités internationaux ratifiés par la Suisse.
 
 <sup>6</sup> Si la communication des données personnelles est requise dans le cadre d’une procédure juridique, les dispositions pertinentes relatives à l’entraide judiciaire sont applicables.
 
-[^art_61communication-1]: RS 235.1
-[^art_61communication-2]: RS 0.101
+[^art_61-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
+[^art_61-2]: [RS **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
 
 #### Art. 62 Communication de données personnelles à des tiers <a id="art-62"></a>
 
@@ -849,13 +854,14 @@ Les données personnelles ne peuvent être communiquées à des tiers que si l�
 
 #### Art. 63 Droit d’accès <a id="art-63"></a>
 
-<sup>1</sup> Le droit d’accès aux données saisies dans les systèmes d’information PES et Quattro P, dans le portail ROSO, et dans les systèmes d’information distincts visés aux art. 36, al. 5, et 58 et aux données administratives enregistrées dans le système GEVER SRC est régi par la LPD[^art_63droit-1].
+<sup>1</sup> Le droit d’accès aux données saisies dans les systèmes d’information PES et Quattro P, dans le portail ROSO, et dans les systèmes d’information distincts visés aux art. 36, al. 5, et 58 et aux données administratives enregistrées dans le système GEVER SRC est régi par la LPD[^art_63-1].
 
 <sup>2</sup> Lorsqu’une personne demande si le SRC traite des données la concernant dans les systèmes IASA SRC, IASA-EXTR SRC, INDEX SRC ou SICO, dans le système de stockage des données résiduelles ou dans le système GEVER SRC, le SRC diffère sa réponse:
 
-- a. si et pour autant que les données traitées au sujet de cette personne sont liées à des intérêts prépondérants, dûment motivés par le SRC, qui exigent le maintien du secret pour une des raisons suivantes:
+  si et pour autant que les données traitées au sujet de cette personne sont liées à des intérêts prépondérants, dûment motivés par le SRC, qui exigent le maintien du secret pour une des raisons suivantes:
   - 1. l’accomplissement des tâches visées à l’art. 6 l’exige,
   - 2. une poursuite pénale ou une autre procédure d’instruction l’exige;
+- a.
 - b. si et pour autant que les intérêts prépondérants d’un tiers exigent le maintien du secret;
 - c. si le SRC ne traite aucune donnée concernant le requérant.
 
@@ -865,13 +871,13 @@ Les données personnelles ne peuvent être communiquées à des tiers que si l�
 
 <sup>5</sup> Le SRC informe les personnes au sujet desquelles il n’a traité aucune donnée au plus tard trois ans à compter de la réception de leur demande.
 
-[^art_63droit-1]: RS 235.1
+[^art_63-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 #### Art. 64 Vérification par le PFPDT <a id="art-64"></a>
 
-<sup>1</sup> A la demande du requérant, le PFPDT effectue la vérification visée à l’art. 63, al. 3.
+<sup>1</sup> À la demande du requérant, le PFPDT effectue la vérification visée à l’art. 63, al. 3.
 
-<sup>2</sup> Il lui indique soit qu’aucune donnée le concernant n’est traitée illégalement, soit qu’il a constaté une erreur relative au traitement des données ou au report de la réponse et qu’il a adressé au SRC la recommandation d’y remédier en vertu de l’art. 27 LPD[^art_64v-1].
+<sup>2</sup> Il lui indique soit qu’aucune donnée le concernant n’est traitée illégalement, soit qu’il a constaté une erreur relative au traitement des données ou au report de la réponse et qu’il a adressé au SRC la recommandation d’y remédier en vertu de l’art. 27 LPD[^art_64-1].
 
 <sup>3</sup> Le PFPDT informe également le requérant qu’il peut demander au TAF de vérifier sa réponse ou la mise en œuvre de la recommandation qu’il a émise.
 
@@ -879,11 +885,11 @@ Les données personnelles ne peuvent être communiquées à des tiers que si l�
 
 <sup>5</sup> Si le requérant rend vraisemblable qu’un report de la réponse le léserait gravement et de manière irréparable, le PFPDT peut recommander au SRC qu’il fournisse immédiatement à titre exceptionnel le renseignement demandé pour autant que sa communication ne constitue pas une menace pour la sûreté intérieure ou extérieure.
 
-[^art_64v-1]: RS 235.1
+[^art_64-1]: [RS **235.1**](https://fedlex.data.admin.ch/eli/cc/2022/491)
 
 #### Art. 65 Vérification par le Tribunal administratif fédéral <a id="art-65"></a>
 
-<sup>1</sup> A la demande du requérant, le TAF effectue la vérification visée à l’art. 64, al. 3, et l’en informe.
+<sup>1</sup> À la demande du requérant, le TAF effectue la vérification visée à l’art. 64, al. 3, et l’en informe.
 
 <sup>2</sup> Lorsque le TAF constate des erreurs relatives au traitement des données ou au report de la réponse, il adresse au SRC une décision lui ordonnant d’y remédier. La procédure est la même lorsque la recommandation du PFPDT n’est pas observée. Celui-ci peut recourir contre la décision devant le Tribunal fédéral.
 
@@ -895,9 +901,9 @@ Les données personnelles ne peuvent être communiquées à des tiers que si l�
 
 #### Art. 67 Exception au principe de la transparence <a id="art-67"></a>
 
-La loi du 17 décembre 2004 sur la transparence[^art_67exception-1] ne s’applique pas à l’accès aux documents officiels portant sur la recherche d’informations au sens de la présente loi.
+La loi du 17 décembre 2004 sur la transparence[^art_67-1] ne s’applique pas à l’accès aux documents officiels portant sur la recherche d’informations au sens de la présente loi.
 
-[^art_67exception-1]: RS 152.3
+[^art_67-1]: [RS **152.3**](https://fedlex.data.admin.ch/eli/cc/2006/355)
 
 ### Section 5 Archivage
 
@@ -911,7 +917,7 @@ La loi du 17 décembre 2004 sur la transparence[^art_67exception-1] ne s’appli
 
 <sup>4</sup> Il détruit les données et les dossiers que les Archives fédérales jugent sans valeur archivistique.
 
-[^art_68-1]: RS 152.1
+[^art_68-1]: [RS **152.1**](https://fedlex.data.admin.ch/eli/cc/1999/354)
 
 ## Chapitre 5 Prestations
 
@@ -972,7 +978,7 @@ La loi du 17 décembre 2004 sur la transparence[^art_67exception-1] ne s’appli
 
 <sup>1</sup> Le Conseil fédéral peut interdire à une personne physique, à une organisation ou à un groupement d’exercer une activité qui menace concrètement la sûreté intérieure ou extérieure ou qui sert directement ou indirectement à propager, soutenir ou promouvoir d’une autre manière des activités terroristes ou l’extrémisme violent.
 
-<sup>2</sup> L’interdiction peut être prononcée pour cinq ans au plus. A l’expiration de ce délai, elle peut être prolongée à plusieurs reprises de cinq nouvelles années au plus si les conditions justifiant l’interdiction continuent d’être remplies.
+<sup>2</sup> L’interdiction peut être prononcée pour cinq ans au plus. À l’expiration de ce délai, elle peut être prolongée à plusieurs reprises de cinq nouvelles années au plus si les conditions justifiant l’interdiction continuent d’être remplies.
 
 <sup>3</sup> Le département qui présente la demande d’interdiction vérifie régulièrement si les conditions justifiant l’interdiction continuent d’être remplies. Si elles ne sont plus remplies, il propose au Conseil fédéral de lever l’interdiction.
 
@@ -982,7 +988,7 @@ La loi du 17 décembre 2004 sur la transparence[^art_67exception-1] ne s’appli
 
 <sup>2</sup> L’interdiction se fonde sur une décision des Nations Unies ou de l’Organisation pour la sécurité et la coopération en Europe; le Conseil fédéral consulte les commissions compétentes en matière de politique de sécurité.
 
-<sup>3</sup> L’interdiction peut être prononcée pour cinq ans au plus. A l’expiration de ce délai, elle peut être prolongée à plusieurs reprises de cinq nouvelles années au plus si les conditions justifiant l’interdiction continuent d’être remplies.
+<sup>3</sup> L’interdiction peut être prononcée pour cinq ans au plus. À l’expiration de ce délai, elle peut être prolongée à plusieurs reprises de cinq nouvelles années au plus si les conditions justifiant l’interdiction continuent d’être remplies.
 
 <sup>4</sup> Quiconque s’associe sur le territoire suisse à une organisation ou à un groupement interdits visé à l’al. 1, met à sa disposition des ressources humaines ou matérielles, organise des actions de propagande en sa faveur ou en faveur de ses objectifs, recrute des adeptes ou encourage ses activités de toute autre manière est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire, sous réserve de dispositions pénales plus sévères.
 
@@ -992,7 +998,7 @@ La loi du 17 décembre 2004 sur la transparence[^art_67exception-1] ne s’appli
 
 <sup>7</sup> Les autorités compétentes communiquent immédiatement et sans frais au Ministère public de la Confédération, au SRC et à l’Office fédéral de la police tous les jugements, mandats de répression et ordonnances de non-lieu en version intégrale.
 
-[^art_74-1]: RS 311.0
+[^art_74-1]: [RS **311.0**](https://fedlex.data.admin.ch/eli/cc/54/757_781_799)
 
 ### Section 2 Contrôle et surveillance du SRC
 
@@ -1023,9 +1029,10 @@ Le SRC s’assure par des mesures de contrôle appropriées, qui porteront notam
 
 <sup>3</sup> Elle se constitue elle-même. Elle fixe son organisation et ses méthodes de travail dans un règlement.
 
-<sup>4</sup> Les rapports de travail du chef de l’autorité de surveillance indépendante et du personnel sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération[^art_77statut-1]. Le chef de l’autorité interne de surveillance n’est pas soumis au système d’évaluation prévu à l’art. 4, al. 3, de ladite loi.
+<sup>4</sup> Les rapports de travail du chef de l’autorité de surveillance indépendante et du personnel sont régis par la loi du 24 mars 2000 sur le personnel de la Confédéra-tion[^art_77-1]. Le chef de l’autorité de surveillance indépendante n’est pas soumis au système d’évaluation prévu à l’art. 4, al. 3, de ladite loi.[^art_77-2]
 
-[^art_77statut-1]: RS 172.220.1
+[^art_77-1]: [RS **172.220.1**](https://fedlex.data.admin.ch/eli/cc/2001/123)
+[^art_77-2]: Erratum de la CdR de l’Ass. féd. du 12 mars 2020, publié le 24 mars 2020 ([RO **2020** 1057](https://fedlex.data.admin.ch/eli/oc/2020/187)).
 
 #### Art. 78 Tâches, droit à l’information et recommandations de l’autorité de surveillance indépendante <a id="art-78"></a>
 
@@ -1047,7 +1054,7 @@ Le SRC s’assure par des mesures de contrôle appropriées, qui porteront notam
 
 <sup>1</sup> Une autorité de contrôle indépendante, interne à l’administration, vérifie la légalité de l’exploration radio et surveille l’exécution des missions d’exploration du réseau câblé autorisées et avalisées. Elle accomplit ses tâches sans être liée par des instructions. Ses membres sont désignés par le Conseil fédéral.
 
-<sup>2</sup> L’autorité de contrôle vérifie les missions attribuées au service chargé de l’exploration ainsi que le traitement et la transmission des informations que celui-ci a enregistrées. A cet effet, les services compétents lui donnent accès à toutes les informations et tous les dispositifs utiles.
+<sup>2</sup> L’autorité de contrôle vérifie les missions attribuées au service chargé de l’exploration ainsi que le traitement et la transmission des informations que celui-ci a enregistrées. À cet effet, les services compétents lui donnent accès à toutes les informations et tous les dispositifs utiles.
 
 <sup>3</sup> Elle peut émettre des recommandations sur la base de ses contrôles et demander au DDPS de mettre un terme à des missions d’exploration radio et d’effacer des informations. Ses recommandations, propositions et rapports ne sont pas publics.
 
@@ -1070,11 +1077,11 @@ Le SRC s’assure par des mesures de contrôle appropriées, qui porteront notam
 
 #### Art. 81 Haute surveillance parlementaire <a id="art-81"></a>
 
-<sup>1</sup> La haute surveillance parlementaire sur les activités du SRC et sur les activités des autorités d’exécution cantonales agissant sur mandat de la Confédération relève de la DélCdG et de la Délégation des finances dans les domaines de compétences qui leur sont propres, conformément à la loi du 13 décembre 2002 sur le Parlement[^art_81haute-1].
+<sup>1</sup> La haute surveillance parlementaire sur les activités du SRC et sur les activités des autorités d’exécution cantonales agissant sur mandat de la Confédération relève de la DélCdG et de la Délégation des finances dans les domaines de compétences qui leur sont propres, conformément à la loi du 13 décembre 2002 sur le Parlement[^art_81-1].
 
 <sup>2</sup> Les autorités de surveillance parlementaire cantonales peuvent contrôler l’exécution des mesures visées à l’art. 85, al. 1.
 
-[^art_81haute-1]: RS 171.10
+[^art_81-1]: [RS **171.10**](https://fedlex.data.admin.ch/eli/cc/2003/510)
 
 #### Art. 82 Surveillance cantonale <a id="art-82"></a>
 
@@ -1086,11 +1093,11 @@ Le SRC s’assure par des mesures de contrôle appropriées, qui porteront notam
 
 <sup>4</sup> L’autorité cantonale de surveillance peut consulter les données que le canton traite sur mandat de la Confédération. La consultation peut être refusée lorsque des intérêts cruciaux en matière de sûreté l’exigent.
 
-<sup>5</sup> Le Conseil fédéral règle la procédure de consultation. En cas de litige, il est possible d’intenter une action devant le Tribunal fédéral en application de l’art. 120, al. 1, let. b, de la loi du 17 juin 2005 sur le Tribunal fédéral[^art_82surveillance-1].
+<sup>5</sup> Le Conseil fédéral règle la procédure de consultation. En cas de litige, il est possible d’intenter une action devant le Tribunal fédéral en application de l’art. 120, al. 1, let. b, de la loi du 17 juin 2005 sur le Tribunal fédéral[^art_82-1].
 
 <sup>6</sup> Le Conseil fédéral règle l’assistance à l’autorité cantonale de surveillance par des services de la Confédération.
 
-[^art_82surveillance-1]: RS 173.110
+[^art_82-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ### Section 3 Voies de droit
 
@@ -1104,7 +1111,7 @@ Le SRC s’assure par des mesures de contrôle appropriées, qui porteront notam
 
 <sup>4</sup> Les décisions du TAF peuvent faire l’objet d’un recours devant le Tribunal fédéral. La procédure est régie par la loi du 17 juin 2005 sur le Tribunal fédéral[^art_83-1].
 
-[^art_83-1]: RS 173.110
+[^art_83-1]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ## Chapitre 7 Dispositions finales
 
@@ -1114,7 +1121,7 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 ### Art. 85 Exécution par les cantons <a id="art-85"></a>
 
-<sup>1</sup> Les cantons recherchent et traitent spontanément ou sur mandat spécifique du SRC les informations visées à l’art. 6, al. 1, let. a. A cet effet, les autorités d’exécution cantonales peuvent mettre en œuvre de manière autonome les mesures de recherche non soumises à autorisation visées aux art. 13 à 15, 19, 20, 23 et 25.
+<sup>1</sup> Les cantons recherchent et traitent spontanément ou sur mandat spécifique du SRC les informations visées à l’art. 6, al. 1, let. a. À cet effet, les autorités d’exécution cantonales peuvent mettre en œuvre de manière autonome les mesures de recherche non soumises à autorisation visées aux art. 13 à 15, 19, 20, 23 et 25.
 
 <sup>2</sup> Les autorités d’exécution cantonales informent spontanément le SRC lorsqu’elles constatent une menace concrète pour la sûreté intérieure ou extérieure.
 
@@ -1132,11 +1139,11 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 L’abrogation et la modification d’autres actes sont réglées en annexe.
 
-### Art. 87[^art_87coordination-1] Coordination avec la modification du 25 septembre 2015 de la loi fédérale sur le service civil <a id="art-87"></a>
+### Art. 87[^art_87-1] Coordination avec la modification du 25 septembre 2015 de la loi fédérale sur le service civil <a id="art-87"></a>
 
 …
 
-[^art_87coordination-1]: La disp. de coordination peut être consultée au RO 2017 4095.
+[^art_87-1]: La disp. de coordination peut être consultée au [RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494).
 
 ### Art. 88 Référendum et entrée en vigueur <a id="art-88"></a>
 
@@ -1144,24 +1151,26 @@ L’abrogation et la modification d’autres actes sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er septembre 2017[^art_88r-1]
+Date de l’entrée en vigueur: 1<sup>er</sup> septembre 2017[^art_88-1]
 
-Annexe
+[^art_88-1]: ACF du 16 août 2017
+
+## Annexe
 
 (art. 86)
 
-Abrogation et modification d’autres actes
+### Abrogation et modification d’autres actes
 
 I
 
-La loi fédérale du 3 octobre 2008 sur le renseignement civil[^art_88r-2] est abrogée.
+La loi fédérale du 3 octobre 2008 sur le renseignement civil[^abrogation_et_modification_d_autres_acte-1] est abrogée.
+
+[^abrogation_et_modification_d_autres_acte-1]: [[RO **2009** 6565](https://fedlex.data.admin.ch/eli/oc/2009/809), [**2012** 3745](https://fedlex.data.admin.ch/eli/oc/2012/428)annexe ch. 1 [5525](https://fedlex.data.admin.ch/eli/oc/2012/637), [**2014** 3223](https://fedlex.data.admin.ch/eli/oc/2014/553)]
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^art_88r-3]
+…[^abrogation_et_modification_d_autres_acte-2]
 
-[^art_88r-1]: ACF du 16 août 2017
-[^art_88r-2]: [RO 2009 6565, 2012 3745 annexe ch. 1 5525, 2014 3223]
-[^art_88r-3]: Les mod. peuvent être consultées au RO 2017 4095.
+[^abrogation_et_modification_d_autres_acte-2]: Les mod. peuvent être consultées au [RO **2017** 4095](https://fedlex.data.admin.ch/eli/oc/2017/494).
