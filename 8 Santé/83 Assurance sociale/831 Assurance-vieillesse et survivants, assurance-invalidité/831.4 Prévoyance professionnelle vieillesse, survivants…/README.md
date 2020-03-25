@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -22,3 +22,4 @@
 | [831.435.1](831.435.1%20Ordonnance%20sur%20la%20surveillance%20dans%20la%20pr%C3%A9voyance%20professionnelle%20%28OPP%201%29.md) | Ordonnance du 22 juin 2011 sur la surveillance dans la prévoyance professionnelle (OPP 1) | OPP 1 | 2012-01-01 | 2015-01-01 ([RO 2014 2317](https://fedlex.data.admin.ch/eli/oc/2014/393)) |
 | [831.441.1](831.441.1%20Ordonnance%20sur%20la%20pr%C3%A9voyance%20professionnelle%20vieillesse%2C%20survivants%20et%20invalidit%C3%A9%20%28OPP%202%29.md) | Ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2) | OPP 2 | 1985-01-01 | 2020-01-01 ([RO 2019 4633](https://fedlex.data.admin.ch/eli/oc/2019/763)) |
 | [831.461.3](831.461.3%20Ordonnance%20sur%20les%20d%C3%A9ductions%20admises%20fiscalement%20pour%20les%20cotisations%20vers%C3%A9es%20%C3%A0%20des%20formes%E2%80%A6%20%28OPP%203%29.md) | Ordonnance du 13 novembre 1985 sur les déductions admises fiscalement pour les cotisations versées à des formes reconnues de prévoyance (OPP 3) | OPP 3 | 1987-01-01 | 2009-01-01 ([RO 2008 4651](https://fedlex.data.admin.ch/eli/oc/2008/650)) |
+| [831.471](831.471%20Ordonnance%20sur%20l%27utilisation%20de%20r%C3%A9serves%20de%20cotisations%20d%27employeur%20pour%20le%20paiement%20des%20cotisations%E2%80%A6%20%282020-192%29.md) | Ordonnance du 25 mars 2020 sur l'utilisation de réserves de cotisations d'employeur pour le paiement des cotisations des salariés à la prévoyance professionnelle en relation avec le coronavirus (Ordonnance prévoyance professionnelle COVID-19) |  | 2020-03-26 | 2020-03-26 ([RO 2020 1073](https://fedlex.data.admin.ch/eli/oc/2020/192)) |
