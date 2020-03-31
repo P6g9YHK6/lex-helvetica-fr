@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -14,5 +14,6 @@
 | [821.40.42](821.40.42%20Ordonnance%20d%C3%A9l%C3%A9guant%20aux%20communes%20de%20Corminb%C5%93uf%2C%20Fribourg%2C%20Givisiez%2C%20Granges-Paccot%2C%20Marly%E2%80%A6%20%28COVID-19%29.md) | Ordonnance déléguant aux communes de Corminbœuf, Fribourg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Morat, Romont, Estavayer et Châtel-Saint-Denis la compétence d'infliger des amendes d'ordre (COVID-19) |  | 2020-03-24 | 2020-03-24 |
 | [821.40.51](821.40.51%20Ordonnance%20suspendant%20les%20d%C3%A9lais%20en%20mati%C3%A8re%20de%20droits%20politiques.md) | Ordonnance suspendant les délais en matière de droits politiques |  | 2020-03-21 | 2020-03-21 |
 | [821.40.61](821.40.61%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20%C3%A0%20la%20suite%20du%20coronavirus%20%28OME%20COVID-19%29.md) | Ordonnance sur les mesures économiques à la suite du coronavirus | OME COVID-19 | 2020-03-13 | 2020-03-13 |
-| [821.40.71](821.40.71%20Ordonnance%20limitant%20l%27exploitation%20des%20structures%20d%27accueil%20extrafamilial%E2%80%A6%20%28COVID-19%2C%20OStE%20COVID-19%29.md) | Ordonnance limitant l'exploitation des structures d'accueil extrafamilial de jour dans le cadre de la lutte contre le coronavirus (COVID-19) | OStE COVID-19 | 2020-03-16 | 2020-03-16 |
+| [821.40.62](821.40.62%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28MET%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus dans le domaine du tourisme | MET COVID-19 | 2020-04-01 | 2020-04-01 |
+| [821.40.71](821.40.71%20Ordonnance%20limitant%20l%27exploitation%20des%20structures%20d%27accueil%20extrafamilial%E2%80%A6%20%28COVID-19%2C%20OStE%20COVID-19%29.md) | Ordonnance limitant l'exploitation des structures d'accueil extrafamilial de jour dans le cadre de la lutte contre le coronavirus (COVID-19) | OStE COVID-19 | 2020-03-16 | 2020-04-01 |
 | [821.40.82](821.40.82%20Ordonnance%20relative%20%C3%A0%20la%20suspension%20des%20int%C3%A9r%C3%AAts%20moratoires%20sur%20les%20acomptes%20per%C3%A7us%20pour%20la%20p%C3%A9riode%E2%80%A6.md) | Ordonnance relative à la suspension des intérêts moratoires sur les acomptes perçus pour la période fiscale 2020 |  | 2020-01-01 | 2020-01-01 |
