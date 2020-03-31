@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -26,4 +26,5 @@
 | [152.100.1](152.100.1%20Arr%C3%AAt%C3%A9%20concernant%20la%20r%C3%A9organisation%20et%20la%20gestion%20des%20achats%20effectu%C3%A9s%20par%E2%80%A6%20%28arr%C3%AAt%C3%A9%20sur%20les%20achats%29.md) | Arrêté concernant la réorganisation et la gestion des achats effectués par les unités de l’administration cantonale et les entités autonomes | arrêté sur les achats | 2010-03-10 | 2018-03-14 |
 | [152.100.2](152.100.2%20Arr%C3%AAt%C3%A9%20concernant%20les%20impressions%20par%20les%20unit%C3%A9s%20de%20l%E2%80%99administration%20cantonale.md) | Arrêté concernant les impressions par les unités de l’administration cantonale |  | 2010-01-01 | 2014-09-01 |
 | [152.100.3](152.100.3%20Arr%C3%AAt%C3%A9%20concernant%20la%20gestion%20des%20v%C3%A9hicules%20de%20l%27Etat.md) | Arrêté concernant la gestion des véhicules de l'Etat |  | 2015-02-16 | 2017-01-01 |
+| [152.100.30](152.100.30%20Arr%C3%AAt%C3%A9%20relatif%20au%20tarif%20horaire%20des%20%C3%A9moluments%20%28ATHE%29.md) | Arrêté relatif au tarif horaire des émoluments | ATHE | 2020-04-01 | 2020-04-01 |
 | [152.105](152.105%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20coordination%20et%20la%20mise%20en%20%C5%93uvre%20de%20la%20strat%C3%A9gie%20de%20politique%20fonci%C3%A8re%E2%80%A6.md) | Arrêté relatif à la coordination et la mise en œuvre de la stratégie de politique foncière et immobilière cantonale |  | 2018-04-01 | 2018-04-01 |
