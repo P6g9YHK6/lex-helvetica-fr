@@ -2,13 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
-
-## Domaines
-
-| RS | Domaine | Actes |
-|---|---|---|
-| [281.2](281.2%20Mesures%20d%C3%A9rogatoires%20%C3%A0%20la%20LP%20en%20cas%20d%27insolvabilit%C3%A9%20pour%E2%80%A6/) | Mesures dérogatoires à la LP en cas d'insolvabilité pour faire face à l'épidémie de COVID-19 | <details><summary>1 actes, voir le contenu</summary>📄 <a href="281.2%20Mesures%20d%C3%A9rogatoires%20%C3%A0%20la%20LP%20en%20cas%20d%27insolvabilit%C3%A9%20pour%E2%80%A6/281.241%20Ordonnance%20sur%20la%20suspension%20des%20poursuites%20au%20sens%20de%20l%27art%2062%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20poursuite%E2%80%A6.md">281.241</a> Ordonnance du 18 mars 2020 sur la suspension des poursuites au sens de l&#x27;art 62 de la loi fédérale sur la poursuite pour dettes et la faillite</details> |
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
