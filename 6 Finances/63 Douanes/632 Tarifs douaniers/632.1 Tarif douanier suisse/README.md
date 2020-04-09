@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [632.10](632.10%20Loi%20sur%20le%20tarif%20des%20douanes%20%28LTaD%29.md) | Loi du 9 octobre 1986 sur le tarif des douanes (LTaD) | LTaD | 1988-01-01 | 2017-01-01 ([RO 2016 2445](https://fedlex.data.admin.ch/eli/oc/2016/393)) |
 | [632.102.1](632.102.1%20Ordonnance%20sur%20la%20suspension%20temporaire%20des%20droits%20de%20douane%20sur%20les%20mati%C3%A8res%20et%20mati%C3%A8res%E2%80%A6.md) | Ordonnance du 1<sup>er</sup> mai 2019 sur la suspension temporaire des droits de douane sur les matières et matières intermédiaires textiles |  | 2019-07-01 | 2019-07-01 ([RO 2019 1611](https://fedlex.data.admin.ch/eli/oc/2019/311)) |
+| [632.103.1](632.103.1%20Ordonnance%20sur%20la%20suspension%20temporaire%20des%20droits%20de%20douane%20sur%20les%20biens%20m%C3%A9dicaux.md) | Ordonnance sur la suspension temporaire des droits de douane sur les biens médicaux |  | 2020-04-10 | 2020-04-10 ([RO 2020 1197](https://fedlex.data.admin.ch/eli/oc/2020/224)) |
 | [632.104](632.104%20Ordonnance%20concernant%20la%20mise%20en%20vigueur%20de%20taux%20du%20droit%20de%20douane%20du%20tarif%20g%C3%A9n%C3%A9ral%20convenus%20dans%E2%80%A6.md) | Ordonnance du 7 décembre 1998 concernant la mise en vigueur de taux du droit de douane du tarif général convenus dans le cadre de l'accord OMC |  | 1999-01-01 | 2002-01-01 ([RO 2001 2409](https://fedlex.data.admin.ch/eli/oc/2001/347)) |
 | [632.110.411](632.110.411%20Ordonnance%20sur%20l%27importation%20et%20l%27exportation%20de%20fromage%20avec%20la%20Communaut%C3%A9%20europ%C3%A9enne%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 8 mars 2002 sur l'importation et l'exportation de fromage entre la suisse et la Communauté européenne (Ordonnance sur le commerce de fromage avec la CE) |  | 2002-06-01 | 2006-06-01 ([RO 2006 1131](https://fedlex.data.admin.ch/eli/oc/2006/198)) |
 | [632.111.72](632.111.72%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27importation%20de%20produits%20agricoles%20transform%C3%A9s.md) | Loi fédérale du 15 décembre 2017 sur l'importation de produits agricoles transformés |  | 2019-01-01 | 2019-01-01 ([RO 2018 3933](https://fedlex.data.admin.ch/eli/oc/2018/629)) |
