@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [821.40.21](821.40.21%20Ordonnance%20d%C3%A9finissant%20les%20mesures%20pour%20la%20lutte%20contre%20le%20coronavirus%20%28COVID-19%29.md) | Ordonnance définissant les mesures pour la lutte contre le coronavirus (COVID-19) |  | 2020-03-16 | 2020-03-16 |
 | [821.40.31](821.40.31%20Ordonnance%20concernant%20la%20suspension%20de%20l%27enseignement%20pr%C3%A9sentiel%20au%20sein%20des%20%C3%A9tablissements%E2%80%A6%20%28COVID-19%29.md) | Ordonnance concernant la suspension de l'enseignement présentiel au sein des établissements de formation dépendant de la DICS, de la DEE et de la DIAF, dans le cadre de la lutte contre le coronavirus (COVID-19) |  | 2020-03-16 | 2020-03-16 |
+| [821.40.32](821.40.32%20Ordonnance%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20l%27att%C3%A9nuation%20des%20cons%C3%A9quences%20%C3%A9conomiques%E2%80%A6.md) | Ordonnance d'application de l'ordonnance fédérale sur l'atténuation des conséquences économiques du coronavirus (COVID-19) dans le secteur de la culture |  | 2020-04-14 | 2020-04-14 |
 | [821.40.41](821.40.41%20Ordonnance%20%C3%A9largissant%20les%20horaires%20d%27ouverture%20des%20magasins%20d%27alimentation.md) | Ordonnance élargissant les horaires d'ouverture des magasins d'alimentation |  | 2020-03-20 | 2020-03-20 |
 | [821.40.42](821.40.42%20Ordonnance%20d%C3%A9l%C3%A9guant%20aux%20communes%20de%20Corminb%C5%93uf%2C%20Fribourg%2C%20Givisiez%2C%20Granges-Paccot%2C%20Marly%E2%80%A6%20%28COVID-19%29.md) | Ordonnance déléguant aux communes de Corminbœuf, Fribourg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Morat, Romont, Estavayer et Châtel-Saint-Denis la compétence d'infliger des amendes d'ordre (COVID-19) |  | 2020-03-24 | 2020-03-24 |
 | [821.40.51](821.40.51%20Ordonnance%20suspendant%20les%20d%C3%A9lais%20en%20mati%C3%A8re%20de%20droits%20politiques.md) | Ordonnance suspendant les délais en matière de droits politiques |  | 2020-03-21 | 2020-03-21 |
