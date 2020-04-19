@@ -2,7 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+
+## Domaines
+
+| RS | Domaine | Actes |
+|---|---|---|
+| [281.2](281.2%20Mesures%20d%C3%A9rogatoires%20%C3%A0%20la%20LP%20en%20cas%20d%27insolvabilit%C3%A9%20pour%E2%80%A6/) | Mesures dérogatoires à la LP en cas d'insolvabilité pour faire face à l'épidémie de COVID-19 | <details><summary>1 actes, voir le contenu</summary>📄 <a href="281.2%20Mesures%20d%C3%A9rogatoires%20%C3%A0%20la%20LP%20en%20cas%20d%27insolvabilit%C3%A9%20pour%E2%80%A6/281.242%20Ordonnance%20instaurant%20des%20mesures%20en%20cas%20d%27insolvabilit%C3%A9%20pour%E2%80%A6%20%28Ordonnance%20COVID-19%20insolvabilit%C3%A9%29.md">281.242</a> Ordonnance du 16 avril 2020 instaurant des mesures en cas d&#x27;insolvabilité pour surmonter la crise du coronavirus (Ordonnance COVID-19 insolvabilité)</details> |
 
 ## Actes
 
