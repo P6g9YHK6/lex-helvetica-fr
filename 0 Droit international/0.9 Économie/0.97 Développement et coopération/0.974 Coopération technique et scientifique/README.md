@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 59](https://img.shields.io/badge/Actes-59-A3261F)
+![Actes: 60](https://img.shields.io/badge/Actes-60-A3261F)
 
 ## Domaines
 
@@ -20,6 +20,7 @@
 | [0.974.11](0.974.11%20Acte%20constitutif%20de%20l%27Organisation%20des%20Nations%20Unies%20pour%20le%20d%C3%A9veloppement%20industriel%20%281979%29.md) | Acte constitutif de l'Organisation des Nations Unies pour le développement industriel, du 8 avril 1979 (avec annexes) |  | 1985-06-21 | 2019-02-21 ([RO 1985 1286](https://fedlex.data.admin.ch/eli/oc/1985/1286_1286_1286)) |
 | [0.974.12](0.974.12%20Convention%20de%20Tampere%20sur%20la%20mise%20%C3%A0%20disposition%20de%20ressources%20de%20t%C3%A9l%C3%A9communication%20pour%E2%80%A6%20%281998%29.md) | Convention de Tampere du 18 juin 1998 sur la mise à disposition de ressources de télécommunication pour l'atténuation des effets des catastrophes et pour les opérations de secours en cas de catastrophe |  | 2005-01-08 | 2016-08-18 ([RO 2016 3013](https://fedlex.data.admin.ch/eli/oc/2016/511)) |
 | [0.974.19](0.974.19%20Statuts%20du%20Secr%C3%A9tariat%20international%20du%20service%20volontaire%20%28ISVS%29.md) | Statuts du Secrétariat international du service volontaire (ISVS), du 19 février 1965 |  | 1968-06-01 | 1968-06-01 ([RO 1972 148](https://fedlex.data.admin.ch/eli/oc/1972/144_148_148)) |
+| [0.974.211.4](0.974.211.4%20Accord-cadre%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20islamique%20d%27Afghanistan%20concernant%E2%80%A6%20%282018%29.md) | Accord-cadre du 6 mars 2018 entre le Conseil fédéral suisse et le Gouvernement de la République islamique d'Afghanistan concernant l'assistance technique, la coopération financière et l'aide humanitaire |  | 2020-04-20 | 2020-04-20 ([RO 2020 3881](https://fedlex.data.admin.ch/eli/oc/2020/722)) |
 | [0.974.211.8](0.974.211.8%20Accord-cadre%20entre%20le%20Conseil%20f%C3%A9d%C3%A9ral%20de%20la%20Conf%C3%A9d%C3%A9ration%20suisse%20et%20le%20Gouvernement%E2%80%A6%20%282013%29.md) | Accord-cadre du 16 septembre 2013 entre le Conseil fédéral de la Confédération suisse et le Gouvernement de la République d'Afrique du Sud concernant la coopération au développement |  | 2014-03-18 | 2014-03-18 ([RO 2014 969](https://fedlex.data.admin.ch/eli/oc/2014/217)) |
 | [0.974.212.3](0.974.212.3%20Accord%20avec%20le%20Conseil%20des%20Ministres%20de%20la%20R%C3%A9publique%20d%27Albanie%20sur%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282007%29.md) | Accord du 11 mai 2007 entre le Conseil fédéral suisse et le Conseil des Ministres de la République d'Albanie sur la coopération technique, financière et humanitaire |  | 2007-10-08 | 2007-10-08 ([RO 2008 541](https://fedlex.data.admin.ch/eli/oc/2008/118)) |
 | [0.974.215.6](0.974.215.6%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Arm%C3%A9nie%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282004%29.md) | Accord du 3 avril 2004 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République d'Arménie concernant la coopération technique et financière et l'aide humanitaire |  | 2004-11-25 | 2004-11-25 ([RO 2005 2469](https://fedlex.data.admin.ch/eli/oc/2005/421)) |
