@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [221.30.170420.1](221.30.170420.1%20ARR%C3%8AT%C3%89%20sur%20l%27aide%20aux%20locataires%20et%20aux%20bailleurs%20dans%20le%20cadre%20de%20la%20lutte%20contre%E2%80%A6%20%28COVID-19%29.md) | ARRÊTÉ sur l'aide aux locataires et aux bailleurs dans le cadre de la lutte contre le coronavirus (COVID-19) |  | 2020-04-24 | 2020-04-24 |
 | [221.307](221.307%20LOI%20sur%20les%20garanties%20en%20mati%C3%A8re%20de%20baux%20%C3%A0%20loyer%20%28LGBL%29.md) | LOI sur les garanties en matière de baux à loyer | LGBL | 1984-05-15 | 2009-01-01 |
 | [221.313](221.313%20LOI%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20le%20bail%20%C3%A0%20ferme%20agricole%20%28LVLBFA%29.md) | LOI d'application de la loi fédérale du 4 octobre 1985 sur le bail à ferme agricole | LVLBFA | 2002-11-29 | 2011-01-01 |
 | [221.315](221.315%20LOI%20sur%20l%27utilisation%20d%27une%20formule%20officielle%20au%20changement%20de%20locataire%20%28LFOCL%29.md) | LOI sur l'utilisation d'une formule officielle au changement de locataire | LFOCL | 1993-08-01 | 1993-08-01 |
