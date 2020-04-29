@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 245](https://img.shields.io/badge/Actes-245-A3261F)
+![Actes: 246](https://img.shields.io/badge/Actes-246-A3261F)
 
 ## Actes
 
@@ -243,6 +243,7 @@
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20pour%20les%20%C3%A9coles%20sup%C3%A9rieures%20%28OCM%20ES%29.md) | Ordonnance du DEFR du 11 septembre 2017 concernant les conditions minimales pour les écoles supérieures  (OCM ES) | OCM ES | 2017-11-01 | 2020-01-01 ([RO 2019 4753](https://fedlex.data.admin.ch/eli/oc/2019/780)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29%20%282009%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2016-08-23 ([RO 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
 | [412.103.11](412.103.11%20Ordonnance%20du%20SEFRI%20sur%20l%27examen%20f%C3%A9d%C3%A9ral%20de%20maturit%C3%A9%20professionnelle%20%28OEFMP%29%20%282016%29.md) | Ordonnance du SEFRI du 16 novembre 2016 sur l'examen fédéral de maturité professionnelle | OEFMP | 2017-01-01 | 2017-01-01 ([RO 2016 4529](https://fedlex.data.admin.ch/eli/oc/2016/739)) |
+| [412.103.2](412.103.2%20Ordonnance%20relative%20%C3%A0%20l%27organisation%20des%20examens%20cantonaux%20de%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%E2%80%A6%20%282020%29.md) | Ordonnance du 29 avril 2020 relative à l'organisation des examens cantonaux de la maturité professionnelle fédérale et à la promotion en 2020 dans le contexte de la pandémie de coronavirus (Ordonnance COVID-19 examens cantonaux de maturité professionnelle) |  | 2020-04-30 | 2020-04-30 ([RO 2020 1395](https://fedlex.data.admin.ch/eli/oc/2020/273)) |
 | [412.105.1](412.105.1%20Ordonnance%20sur%20le%20cadre%20national%20des%20certifications%20pour%20les%20dipl%C3%B4mes%20de%20la%20formation%E2%80%A6%20%28O-CNC-FPr%29.md) | Ordonnance du 27 août 2014 sur le cadre national des certifications pour les diplômes de la formation professionnelle (O-CNC-FPr) | O-CNC-FPr | 2014-10-01 | 2014-10-01 ([RO 2014 2819](https://fedlex.data.admin.ch/eli/oc/2014/488)) |
 | [412.105.12](412.105.12%20Ordonnance%20du%20SEFRI%20sur%20le%20registre%20des%20dipl%C3%B4mes%20de%20la%20formation%20professionnelle%20class%C3%A9s%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 11 mai 2015 sur le registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes de la formation professionnelle |  | 2015-06-01 | 2020-01-01 ([RO 2019 4111](https://fedlex.data.admin.ch/eli/oc/2019/721)) |
 | [412.106.1](412.106.1%20Ordonnance%20sur%20l%27Institut%20f%C3%A9d%C3%A9ral%20des%20hautes%20%C3%A9tudes%20en%20formation%E2%80%A6%20%28Ordonnance%20sur%20l%27IFFP%29%20%282005%29.md) | Ordonnance du 14 septembre 2005 sur l'Institut fédéral des hautes études en formation professionnelle (Ordonnance sur l'IFFP) |  | 2005-09-30 | 2017-06-20 ([RO 2017 3539](https://fedlex.data.admin.ch/eli/oc/2017/390)) |
