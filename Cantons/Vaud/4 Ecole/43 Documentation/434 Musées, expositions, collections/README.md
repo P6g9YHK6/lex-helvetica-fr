@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [434.01](434.01%20Loi%20pour%20la%20cr%C3%A9ation%20d%27une%20fondation%20de%20droit%20public%20pour%20le%20Mus%C3%A9e%20cantonal%E2%80%A6%20%28mcb-a%2C%20LMCB-A%29.md) | Loi pour la création d'une fondation de droit public pour le Musée cantonal des Beaux-Arts (mcb-a) | LMCB-A | 2018-01-01 | 2018-01-01 |
 | [434.01.1](434.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20pour%20la%20cr%C3%A9ation%20d%27une%20fondation%20de%20droit%20public%E2%80%A6%20%28mcb-a%2C%20RLMCB-A%29.md) | Règlement d'application de la loi du 18 mars 2014 pour la création d'une fondation de droit public pour le Musée cantonal des Beaux-Arts (mcb-a) | RLMCB-A | 2018-01-01 | 2018-01-01 |
+| [434.02](434.02%20Loi%20sur%20la%20fondation%20de%20droit%20public%20PLATEFORME%2010%20%28LFP10%29.md) | Loi sur la fondation de droit public PLATEFORME 10 | LFP10 | 2020-05-01 | 2020-05-01 |
 | [434.11.1](434.11.1%20Arr%C3%AAt%C3%A9%20concernant%20le%20Fonds%20du%20Mus%C3%A9e%20cantonal%20d%27arch%C3%A9ologie%20et%20d%27histoire%20%28AF-PMCAH%29.md) | Arrêté concernant le "Fonds du Musée cantonal d'archéologie et d'histoire" | AF-PMCAH | 1996-12-04 | 1996-12-04 |
 | [434.11.2](434.11.2%20Arr%C3%AAt%C3%A9%20concernant%20le%20Fonds%20des%20publications%20du%20Mus%C3%A9e%20cantonal%20d%27arch%C3%A9ologie%20et%20d%27histoire%20%28AF-MCAH%29.md) | Arrêté concernant le "Fonds des publications du Musée cantonal d'archéologie et d'histoire" | AF-MCAH | 1996-12-04 | 1996-12-04 |
 | [434.21.1](434.21.1%20R%C3%A8glement%20du%20Mus%C3%A9e%20militaire%20vaudois%20%28RMV%29.md) | Règlement du Musée militaire vaudois | RMV | 1998-10-21 | 2013-01-01 |
