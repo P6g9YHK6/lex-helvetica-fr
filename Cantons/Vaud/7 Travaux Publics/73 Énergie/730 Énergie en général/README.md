@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [730.01](730.01%20LOI%20sur%20l%27%C3%A9nergie%20%28LVLEne%29.md) | LOI sur l'énergie | LVLEne | 2006-09-01 | 2018-10-01 |
+| [730.01](730.01%20LOI%20sur%20l%27%C3%A9nergie%20%28LVLEne%29.md) | LOI sur l'énergie | LVLEne | 2006-09-01 | 2020-05-01 |
 | [730.01.1](730.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9nergie%20%28RLVLEne%29.md) | RÈGLEMENT d'application de la loi du 16 mai 2006 sur l'énergie | RLVLEne | 2006-11-01 | 2020-03-31 |
 | [730.01.4](730.01.4%20R%C3%88GLEMENT%20sur%20le%20certificat%20%C3%A9nerg%C3%A9tique%20cantonal%20des%20b%C3%A2timents%20%28R-CECB%29.md) | RÈGLEMENT sur le certificat énergétique cantonal des bâtiments | R-CECB | 2017-01-01 | 2017-01-01 |
 | [730.01.5](730.01.5%20R%C3%88GLEMENT%20sur%20le%20Fonds%20pour%20l%27%C3%A9nergie%20%28RF-Ene%29.md) | RÈGLEMENT sur le Fonds pour l'énergie | RF-Ene | 2006-11-01 | 2018-05-01 |

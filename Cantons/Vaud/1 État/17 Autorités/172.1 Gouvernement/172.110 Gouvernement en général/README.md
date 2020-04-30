@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,3 +12,4 @@
 | [172.115.5](172.115.5%20ARR%C3%8AT%C3%89%20sur%20les%20commissions%20%28AComm%29.md) | ARRÊTÉ sur les commissions | AComm | 1998-10-01 | 1998-10-01 |
 | [172.117.1](172.117.1%20R%C3%88GLEMENT%20sur%20la%20Commission%20de%20prospective%20%28RCPro%29.md) | RÈGLEMENT sur la Commission de prospective | RCPro | 2008-09-01 | 2017-05-01 |
 | [172.125](172.125%20LOI%20sur%20la%20r%C3%A9mun%C3%A9ration%20et%20les%20pensions%20des%20membres%20du%20Conseil%20d%27Etat%20%28Lr-CE%29.md) | LOI sur la rémunération et les pensions des membres du Conseil d'Etat | Lr-CE | 2005-03-01 | 2019-03-01 |
+| [172.117_2020](172.117_2020%20D%C3%89CRET%20ratifiant%20la%20composition%20de%20la%20Commission%20de%20prospective%20%28DCPro%29.md) | DÉCRET ratifiant la composition de la Commission de prospective | DCPro | 2020-05-01 | 2020-05-01 |
