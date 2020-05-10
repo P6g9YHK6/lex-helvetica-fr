@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -19,4 +19,5 @@
 | [0.231.171.1](0.231.171.1%20Trait%C3%A9%20de%20l%27OMPI%20sur%20les%20interpr%C3%A9tations%20et%20ex%C3%A9cutions%20et%20les%20phonogrammes%20%28WPPT%29%20%28avec%20d%C3%A9cl.%29.md) | Traité de l'OMPI du 20 décembre 1996 sur les interprétations et exécutions et les phonogrammes (WPPT) (avec décl.) | WPPT | 2008-07-01 | 2019-06-27 ([RO 2019 2185](https://fedlex.data.admin.ch/eli/oc/2019/404)) |
 | [0.231.172](0.231.172%20Convention%20pour%20la%20protection%20des%20producteurs%20de%20phonogrammes%20contre%20la%20reproduction%20non%E2%80%A6%20%281971%29.md) | Convention du 29 octobre 1971 pour la protection des producteurs de phonogrammes contre la reproduction non autorisée de leurs phonogrammes |  | 1993-09-30 | 2020-05-06 ([RO 1993 2634](https://fedlex.data.admin.ch/eli/oc/1993/2634_2634_2634)) |
 | [0.231.173](0.231.173%20Convention%20concernant%20la%20distribution%20de%20signaux%20porteurs%20de%20programmes%20transmis%20par%20satellite%20%281974%29.md) | Convention du 21 mai 1974 concernant la distribution de signaux porteurs de programmes transmis par satellite |  | 1993-09-24 | 2017-05-31 ([RO 1993 2634](https://fedlex.data.admin.ch/eli/oc/1993/2634_2634_2634)) |
+| [0.231.174](0.231.174%20Trait%C3%A9%20de%20Beijing%20sur%20les%20interpr%C3%A9tations%20et%20ex%C3%A9cutions%20audiovisuelles%20%28avec%20D%C3%A9cl.%29.md) | Traité de Beijing du 24 juin 2012 sur les interprétations et exécutions audiovisuelles (avec Décl.) |  | 2020-05-11 | 2020-05-11 ([RO 2020 1359](https://fedlex.data.admin.ch/eli/oc/2020/262)) |
 | [0.231.175](0.231.175%20Trait%C3%A9%20de%20Marrakech%20visant%20%C3%A0%20faciliter%20l%27acc%C3%A8s%20des%20aveugles%2C%20des%20d%C3%A9ficients%E2%80%A6%20%28avec%20d%C3%A9cl.%20communes%29.md) | Traité de Marrakech du 27 juin 2013 visant à faciliter l'accès des aveugles, des déficients visuels et des personnes ayant d'autres difficultés de lecture des textes imprimés aux uvres publiées (avec décl. communes) |  | 2020-05-11 | 2020-05-11 ([RO 2020 1013](https://fedlex.data.admin.ch/eli/oc/2020/182)) |
