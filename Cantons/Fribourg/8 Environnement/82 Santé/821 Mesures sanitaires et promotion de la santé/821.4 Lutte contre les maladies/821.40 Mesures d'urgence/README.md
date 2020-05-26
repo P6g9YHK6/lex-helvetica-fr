@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [821.40.15](821.40.15%20Ordonnance%20parlementaire%20sur%20la%20participation%20%C3%A0%20distance%20aux%20d%C3%A9bats%20et%20le%20vote%20%C3%A0%20distance%20pendant%E2%80%A6.md) | Ordonnance parlementaire sur la participation à distance aux débats et le vote à distance pendant la pandémie COVID-19 |  | 2020-05-27 | 2020-05-27 |
 | [821.40.32](821.40.32%20Ordonnance%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20l%27att%C3%A9nuation%20des%20cons%C3%A9quences%20%C3%A9conomiques%E2%80%A6.md) | Ordonnance d'application de l'ordonnance fédérale sur l'atténuation des conséquences économiques du coronavirus (COVID-19) dans le secteur de la culture |  | 2020-04-14 | 2020-04-14 |
 | [821.40.33](821.40.33%20Ordonnance%20concernant%20la%20reprise%20de%20l%27enseignement%20pr%C3%A9sentiel%20au%20sein%20des%20%C3%A9tablissements%E2%80%A6%20%28COVID-19%29.md) | Ordonnance concernant la reprise de l'enseignement présentiel au sein des établissements de formation dépendant de la DICS dans le cadre de la lutte contre le coronavirus (COVID-19) |  | 2020-05-11 | 2020-05-11 |
 | [821.40.34](821.40.34%20Ordonnance%20de%20soutien%20au%20ch%C3%A2teau%20de%20Gruy%C3%A8res%20%C3%A0%20la%20suite%20du%20coronavirus%20%28COVID-19%29.md) | Ordonnance de soutien au château de Gruyères à la suite du coronavirus (COVID-19) |  | 2020-05-25 | 2020-05-25 |
