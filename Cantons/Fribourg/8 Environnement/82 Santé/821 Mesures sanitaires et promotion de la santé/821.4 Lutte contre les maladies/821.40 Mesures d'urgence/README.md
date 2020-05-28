@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [821.40.34](821.40.34%20Ordonnance%20de%20soutien%20au%20ch%C3%A2teau%20de%20Gruy%C3%A8res%20%C3%A0%20la%20suite%20du%20coronavirus%20%28COVID-19%29.md) | Ordonnance de soutien au château de Gruyères à la suite du coronavirus (COVID-19) |  | 2020-05-25 | 2020-05-25 |
 | [821.40.42](821.40.42%20Ordonnance%20d%C3%A9l%C3%A9guant%20aux%20communes%20de%20Corminb%C5%93uf%2C%20Fribourg%2C%20Givisiez%2C%20Granges-Paccot%2C%20Marly%E2%80%A6%20%28COVID-19%29.md) | Ordonnance déléguant aux communes de Corminbœuf, Fribourg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Morat, Romont, Estavayer et Châtel-Saint-Denis la compétence d'infliger des amendes d'ordre (COVID-19) |  | 2020-03-24 | 2020-03-24 |
 | [821.40.51](821.40.51%20Ordonnance%20suspendant%20les%20d%C3%A9lais%20en%20mati%C3%A8re%20de%20droits%20politiques.md) | Ordonnance suspendant les délais en matière de droits politiques |  | 2020-03-21 | 2020-03-21 |
+| [821.40.52](821.40.52%20Ordonnance%20modifiant%20temporairement%20certains%20d%C3%A9lais%20relevant%20de%20la%20l%C3%A9gislation%20sur%20les%20communes.md) | Ordonnance modifiant temporairement certains délais relevant de la législation sur les communes |  | 2020-05-29 | 2020-05-29 |
 | [821.40.61](821.40.61%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20%C3%A0%20la%20suite%20du%20coronavirus%20%28OME%20COVID-19%29.md) | Ordonnance sur les mesures économiques à la suite du coronavirus | OME COVID-19 | 2020-03-13 | 2020-03-13 |
 | [821.40.62](821.40.62%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28MET%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus dans le domaine du tourisme | MET COVID-19 | 2020-04-01 | 2020-04-01 |
 | [821.40.63](821.40.63%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEB%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien aux loyers ou fermages de locaux commerciaux | OMEB COVID-19 | 2020-04-24 | 2020-05-08 |
