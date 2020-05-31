@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [834.0.4](834.0.4%20Convention%20intercantonale%20relative%20aux%20institutions%20sociales%20%28CIIS%29.md) | Convention intercantonale relative aux institutions sociales | CIIS | 2006-01-01 | 2011-01-01 ([FR 2010_152](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1153/pdf_file)) |
+| [834.0.4](834.0.4%20Convention%20intercantonale%20relative%20aux%20institutions%20sociales%20%28CIIS%29.md) | Convention intercantonale relative aux institutions sociales | CIIS | 2006-01-01 | 2020-06-01 ([FR 2020_121](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6197/pdf_file)) |
