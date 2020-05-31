@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2020-01-01"
+version_date: "2020-06-01"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -104,9 +104,9 @@ Le Conseil d'Etat arrête avant toute élection générale le nombre des conseil
 
 ## Chapitre II Organisation
 
-### Art. 9 Présidence et bureau <a id="art-9"></a>
+### Art. 9(60) Présidence et bureau <a id="art-9"></a>
 
-1 Dans les communes jusqu’à 800 habitants, le conseil municipal est présidé par le maire ou, en cas d’absence, par un des adjoints. Il peut élire chaque année les autres membres de son bureau qui doivent être choisis parmi les conseillers municipaux. 2 Dans les autres communes, le conseil municipal élit chaque année les membres de son bureau choisis parmi les conseillers municipaux. Le président de l’assemblée porte le titre de président du conseil municipal. 3 Les fonctions de secrétaire du conseil municipal peuvent être remplies par un secrétaire du conseil administratif ou de la mairie ne faisant pas partie du conseil municipal. Dans ce cas, il assiste aux séances du conseil avec voix consultative.
+1 Le conseil municipal élit chaque année les membres de son bureau choisis parmi les conseillers municipaux. Le président de l’assemblée porte le titre de président du conseil municipal. 2 Les fonctions de secrétaire du conseil municipal peuvent être remplies par un secrétaire du conseil administratif ou de la mairie ne faisant pas partie du conseil municipal. Dans ce cas, il assiste aux séances du conseil avec voix consultative.
 
 ### Art. 10 Commissions <a id="art-10"></a>
 
@@ -1021,3 +1021,5 @@ n.t. : titre IV
 58\. n.t. : rectification selon 7C/1, B 2 05 (49, 81/4) 14.05.2019 14.05.2019
 
 59\. n.t. : 113 18.10.2019 01.01.2020
+
+60\. n.t. : 9 26.06.2020 01.06.2020
