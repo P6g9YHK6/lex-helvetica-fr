@@ -4,7 +4,7 @@ nr: "H 1 31"
 title: "Loi sur les taxis et les voitures de transport avec chauffeur"
 short: "LTVTC"
 link: "https://www.lexfind.ch/fe/de/tol/32030"
-version_date: "2018-05-19"
+version_date: "2020-06-05"
 type: "Loi"
 in_force_since: "2017-07-01"
 source_format: "pdf"
@@ -338,6 +338,10 @@ Tout exploitant d'une centrale d'ordres de courses de taxis de service public, r
 
 1 Le titulaire d'une autorisation d'usage accru du domaine public au sens de l'article 10 a la faculté, pendant une durée de 6 mois dès l'entrée en vigueur de la présente loi, de céder son autorisation à un autre titulaire d'autorisation. 2 La validité de la cession, qui ne peut intervenir qu'une seule fois par autorisation, est soumise à l'établissement d'un contrat écrit entre le cédant et le cessionnaire, dont un exemplaire original est obligatoirement remis au département, avant l'échéance du délai de 6 mois fixé à l'alinéa 1. 3 La cession ne devient effective que lorsqu'elle a été enregistrée formellement par le département, qui adapte l'autorisation en conséquence. Le service compétent pour les immatriculations est informé par le département, les démarches administratives de mise en conformité des documents officiels incombant exclusivement aux parties à la cession. 4 La cession de l'autorisation éteint définitivement toute prétention, du cédant ou du cessionnaire, au paiement du montant compensatoire de la taxe unique au sens de la loi sur les taxis et limousines, du 21 janvier 2005.
 
+#### Art. 48(3) Dérogation temporaire à l'article 11A, alinéa 1 <a id="art-48"></a>
+
+1 En raison du manque à gagner résultant de la situation sanitaire et des prescriptions en matière d'hygiène et de distance sociale en vue de contenir et d'atténuer l'épidémie du coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars 2020, la taxe annuelle 2020 prélevée en contrepartie du droit d'usage accru du domaine public est supprimée. 2 Les montants versés à ce titre sont restitués aux ayants droit concernés.
+
 #### RSG Intitulé Date d'adoption Entrée en vigueur
 
 13.10.2016 01.07.2017
@@ -349,3 +353,4 @@ Modifications :
 | 1. n. : 11A, 46/1 (phr. 2), 46/2 (phr. 2) | 13.10.2016 | 01.07.2017 |
 |---|---|---|
 | 2. n.t. : 19/1 phr. 1, 19/1b, 19/1c | 23.03.2018 | 19.05.2018 |
+| 3. n. : 48 | 05.06.2020 | 05.06.2020 |
