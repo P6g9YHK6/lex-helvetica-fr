@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [172.31](172.31%20LOI%20sur%20le%20personnel%20de%20l%27Etat%20de%20Vaud%20%28LPers-VD%29.md) | LOI sur le personnel de l'Etat de Vaud | LPers-VD | 2004-06-01 | 2018-02-01 |
-| [172.31.080420.1](172.31.080420.1%20ARR%C3%8AT%C3%89%20relatif%20aux%20conditions%20de%20travail%20du%20personnel%20de%20l%27Etat%20de%20Vaud%20durant%20l%27%C3%A9pid%C3%A9mie%E2%80%A6.md) | ARRÊTÉ relatif aux conditions de travail du personnel de l'Etat de Vaud durant l'épidémie de COVID-19 |  | 2020-04-09 | 2020-04-09 |
+| [172.31.030620.1](172.31.030620.1%20ARR%C3%8AT%C3%89%20abrogeant%20celui%20relatif%20aux%20conditions%20de%20travail%20du%20personnel%20de%20l%27Etat%20de%20Vaud%20durant%E2%80%A6.md) | ARRÊTÉ abrogeant celui du 8 avril 2020 relatif aux conditions de travail du personnel de l'Etat de Vaud durant l'épidémie de COVID-19 |  | 2020-06-08 | 2020-06-08 |
 | [172.31.1](172.31.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20le%20personnel%20de%20l%27Etat%20de%20Vaud%20%28RLPers-VD%29.md) | RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud | RLPers-VD | 2005-07-01 | 2018-08-01 |
 | [172.31.2](172.31.2%20R%C3%88GLEMENT%20sur%20la%20formation%20continue%20%28RForm%29.md) | RÈGLEMENT sur la formation continue | RForm | 2003-01-01 | 2018-10-01 |
 | [172.31.3](172.31.3%20R%C3%88GLEMENT%20sur%20la%20Commission%20paritaire%20%28RCPar%29.md) | RÈGLEMENT sur la Commission paritaire | RCPar | 2003-01-01 | 2003-01-01 |
