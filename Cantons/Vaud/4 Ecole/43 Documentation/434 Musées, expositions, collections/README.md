@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [434.01](434.01%20LOI%20pour%20la%20cr%C3%A9ation%20d%27une%20fondation%20de%20droit%20public%20pour%20le%20Mus%C3%A9e%20cantonal%E2%80%A6%20%28mcb-a%2C%20LMCB-A%29.md) | LOI pour la création d'une fondation de droit public pour le Musée cantonal des Beaux-Arts (mcb-a) | LMCB-A | 2018-01-01 | 2018-01-01 |
 | [434.01.1](434.01.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20pour%20la%20cr%C3%A9ation%20d%27une%20fondation%20de%20droit%20public%E2%80%A6%20%28mcb-a%2C%20RLMCB-A%29.md) | RÈGLEMENT d'application de la loi du 18 mars 2014 pour la création d'une fondation de droit public pour le Musée cantonal des Beaux-Arts (mcb-a) | RLMCB-A | 2018-01-01 | 2018-01-01 |
 | [434.02](434.02%20LOI%20sur%20la%20fondation%20de%20droit%20public%20PLATEFORME%2010%20%28LFP10%29.md) | LOI sur la fondation de droit public PLATEFORME 10 | LFP10 | 2020-05-01 | 2020-05-01 |
+| [434.02.1](434.02.1%20R%C3%88GLEMENT%20d%27application%20de%20la%20loi%20sur%20la%20Fondation%20de%20droit%20public%20PLATEFORME%2010%20%28RLFP10%29.md) | RÈGLEMENT d'application de la loi du 26 novembre 2019 sur la Fondation de droit public PLATEFORME 10 | RLFP10 | 2020-06-09 | 2020-06-09 |
 | [434.11.1](434.11.1%20R%C3%88GLEMENT%20concernant%20le%20Fonds%20des%20mus%C3%A9es%20cantonaux%20d%27arch%C3%A9ologie%20et%20des%20sciences%20naturelles%20%28AF-PMCAH%29.md) | RÈGLEMENT concernant le Fonds des musées cantonaux d'archéologie et des sciences naturelles | AF-PMCAH | 1996-12-04 | 1996-12-04 |
 | [434.11.2](434.11.2%20ARR%C3%8AT%C3%89%20concernant%20le%20Fonds%20des%20publications%20du%20Mus%C3%A9e%20cantonal%20d%27arch%C3%A9ologie%20et%20d%27histoire%20%28AF-MCAH%29.md) | ARRÊTÉ concernant le "Fonds des publications du Musée cantonal d'archéologie et d'histoire" | AF-MCAH | 1996-12-04 | 1996-12-04 |
 | [434.21.1](434.21.1%20R%C3%88GLEMENT%20du%20Ch%C3%A2teau%20de%20Morges%20et%20ses%20mus%C3%A9es%20%28RCMM%29.md) | RÈGLEMENT du Château de Morges et ses musées | RCMM | 1998-10-21 | 2013-01-01 |
