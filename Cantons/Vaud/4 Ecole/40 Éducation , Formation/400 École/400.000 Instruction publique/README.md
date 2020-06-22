@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [400.00.010420.1](400.00.010420.1%20Arr%C3%AAt%C3%A9%20sur%20les%20mesures%20prises%20dans%20le%20domaine%20de%20l%27enseignement%20postobligatoire%20dans%E2%80%A6%20%28COVID-19%29.md) | Arrêté sur les mesures prises dans le domaine de l'enseignement postobligatoire dans le cadre de la lutte contre le coronavirus (COVID-19) |  | 2020-04-02 | 2020-06-06 |
+| [400.00.170620.1](400.00.170620.1%20Arr%C3%AAt%C3%A9%20sur%20les%20mesures%20d%27adaptation%20concernant%20les%20enseignants%20des%20%C3%A9coles%20professionnelles%E2%80%A6.md) | Arrêté sur les mesures d'adaptation concernant les enseignants des écoles professionnelles et gymnasiales |  | 2020-06-23 | 2020-06-23 |
 | [400.00.250320.1](400.00.250320.1%20Arr%C3%AAt%C3%A9%20sur%20les%20mesures%20d%E2%80%99accompagnement%20dans%20le%20domaine%20de%20l%E2%80%99enseignement%20obligatoire%20visant%E2%80%A6%20%28COVID-19%29.md) | Arrêté sur les mesures d’accompagnement dans le domaine de l’enseignement obligatoire visant à atténuer les conséquences des mesures prises pour lutter contre le coronavirus (COVID-19) |  | 2020-04-02 | 2020-06-06 |
 | [400.01](400.01%20Loi%20scolaire%20%28LS%29.md) | Loi scolaire | LS | 2005-08-01 | 2019-08-01 |
 | [400.01.1](400.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20scolaire%20%28RLS%29.md) | Règlement d'application de la loi scolaire du 12 juin 1984 | RLS | 2005-08-01 | 2019-08-01 |
