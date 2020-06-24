@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -25,3 +25,4 @@
 | [I 1 51](I%201%2051%20Loi%20sur%20la%20vente%20du%20sel%20%28LVS%29.md) | Loi sur la vente du sel | LVS | 1978-12-23 | 2011-01-01 |
 | [I 1 60](I%201%2060%20Loi%20sur%20le%20tourisme%20%28LTour%29.md) | Loi sur le tourisme | LTour | 2001-01-01 | 2020-01-01 |
 | [I 1 60.01](I%201%2060.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20le%20tourisme%20%28RTour%29.md) | Règlement d’application de la loi sur le tourisme | RTour | 2002-01-01 | 2020-01-01 |
+| [I 1 60.04](I%201%2060.04%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20le%20soutien%20au%20secteur%20du%20tourisme%E2%80%A6%20%28COVID-19%2C%20RSTour-COVID-19%29.md) | Règlement d'application de la loi sur le soutien au secteur du tourisme dans le cadre de la crise sanitaire du coronavirus (COVID-19) | RSTour-COVID-19 | 2020-06-25 | 2020-06-25 |
