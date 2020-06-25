@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.652.1](0.652.1%20Convention%20concernant%20l%27assistance%20administrative%20mutuelle%20en%20mati%C3%A8re%20fiscale%2C%20telle%20qu%27amend%C3%A9e%E2%80%A6%20%281988%29.md) | Convention du 25 janvier 1988 concernant l'assistance administrative mutuelle en matière fiscale, telle qu'amendée par son Protocole |  | 2017-01-01 | 2019-02-25 ([RO 2019 847](https://fedlex.data.admin.ch/eli/oc/2019/146)) |
+| [0.652.1](0.652.1%20Convention%20concernant%20l%27assistance%20administrative%20mutuelle%20en%20mati%C3%A8re%20fiscale%2C%20telle%20qu%27amend%C3%A9e%E2%80%A6%20%281988%29.md) | Convention du 25 janvier 1988 concernant l'assistance administrative mutuelle en matière fiscale, telle qu'amendée par son Protocole |  | 2017-01-01 | 2020-06-26 ([RO 2020 2893](https://fedlex.data.admin.ch/eli/oc/2020/533)) |
