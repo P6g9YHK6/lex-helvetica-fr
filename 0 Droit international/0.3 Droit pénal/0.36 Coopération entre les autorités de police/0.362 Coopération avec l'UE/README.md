@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 80](https://img.shields.io/badge/Actes-80-A3261F)
+![Actes: 81](https://img.shields.io/badge/Actes-81-A3261F)
 
 ## Actes
 
@@ -88,3 +88,4 @@
 | [0.362.380.089](0.362.380.089%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 23 juin 2020 entre la Suisse et l'Union européenne concernant la reprise du règlement délégué (UE) 2020/446 modifiant l'annexe II du règlement (UE) n<sup>o</sup> 515/2014 portant création, dans le cadre du Fonds pour la sécurité intérieure, de l'instrument de soutien financier dans le domaine des frontières extérieures et des visas (Développement de l'acquis de Schengen) |  | 2020-06-23 | 2020-06-23 ([RO 2020 2879](https://fedlex.data.admin.ch/eli/oc/2020/526)) |
 | [0.362.380.090](0.362.380.090%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 26 juin 2020 entre la Suisse et l'Union européenne concernant la reprise du règlement d'exécution (UE) 2015/2403 établissant des lignes directrices communes concernant les normes et techniques de neutralisation (Développement de l'acquis de Schengen) |  | 2020-06-26 | 2020-06-26 ([RO 2020 2881](https://fedlex.data.admin.ch/eli/oc/2020/527)) |
 | [0.362.380.091](0.362.380.091%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 26 juin 2020 entre la Suisse et l'Union européenne concernant la reprise de la directive d'exécution (UE) 2019/68 établissant des spécifications techniques relatives au marquage des armes à feu et de leurs parties essentielles (Développement de l'acquis de Schengen) |  | 2020-06-26 | 2020-06-26 ([RO 2020 2883](https://fedlex.data.admin.ch/eli/oc/2020/528)) |
+| [0.362.380.092](0.362.380.092%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 26 juin 2020 entre la Suisse et l'Union européenne concernant la reprise du règlement d'exécution (UE) 2018/337 modifiant le règlement d'exécution (UE) 2015/2403 établissant des lignes directrices communes concernant les normes et techniques de neutralisation (Développement de l'acquis de Schengen) |  | 2020-06-26 | 2020-06-26 ([RO 2020 2885](https://fedlex.data.admin.ch/eli/oc/2020/529)) |
