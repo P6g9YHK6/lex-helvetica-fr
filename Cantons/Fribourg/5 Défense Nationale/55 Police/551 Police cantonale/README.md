@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [551.1](551.1%20Loi%20sur%20la%20Police%20cantonale%20%28LPol%29.md) | Loi sur la Police cantonale | LPol | 1992-01-01 | 2014-04-01 ([FR 2013_130](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3879/pdf_file)) |
+| [551.1](551.1%20Loi%20sur%20la%20Police%20cantonale%20%28LPol%29.md) | Loi sur la Police cantonale | LPol | 1992-01-01 | 2020-07-01 ([FR 2019_082](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5725/pdf_file)) |
 | [551.12](551.12%20Ordonnance%20instituant%20un%20Conseil%20cantonal%20de%20pr%C3%A9vention%20et%20de%20s%C3%A9curit%C3%A9.md) | Ordonnance instituant un Conseil cantonal de prévention et de sécurité |  | 2009-07-01 | 2012-01-01 ([FR 2010_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/511/pdf_file)) |
 | [551.13](551.13%20Ordonnance%20concernant%20l%27avancement%20et%20la%20promotion%20des%20agents%20et%20agentes%20de%20la%20Police%20cantonale.md) | Ordonnance concernant l'avancement et la promotion des agents et agentes de la Police cantonale |  | 2003-01-01 | 2017-01-01 ([FR 2017_035](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4891/pdf_file)) |
 | [551.14](551.14%20Ordonnance%20sur%20le%20statut%20des%20aspirants%20et%20aspirantes%20de%20police%20et%20des%20policiers%20et%20polici%C3%A8res%E2%80%A6.md) | Ordonnance sur le statut des aspirants et aspirantes de police et des policiers et policières en formation |  | 2020-01-01 | 2020-01-01 ([FR 2020_011](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5861/pdf_file)) |
