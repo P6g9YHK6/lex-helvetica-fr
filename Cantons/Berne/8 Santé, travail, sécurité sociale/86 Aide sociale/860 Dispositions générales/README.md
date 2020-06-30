@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -13,4 +13,3 @@
 | [860.111.1](860.111.1%20Ordonnance%20de%20Direction%20sur%20le%20calcul%20des%20prestations%20circonstancielles%20%28ODPCirc%29.md) | Ordonnance de Direction sur le calcul des prestations circonstancielles | ODPCirc | 2015-10-01 | 2016-05-01 ([BE 16-032](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2845/pdf_file)) |
 | [860.113](860.113%20Ordonnance%20sur%20les%20prestations%20d%E2%80%99insertion%20sociale%20%28OPIS%29.md) | Ordonnance sur les prestations d’insertion sociale | OPIS | 2005-08-01 | 2020-01-01 |
 | [860.113.1](860.113.1%20Ordonnance%20de%20Direction%20sur%20le%20syst%C3%A8me%20des%20bons%20de%20garde%20%28ODBG%29.md) | Ordonnance de Direction sur le système des bons de garde | ODBG | 2019-04-01 | 2019-04-01 |
-| [860.611.1](860.611.1%20Ordonnance%20de%20Direction%20sur%20le%20calcul%20de%20l%27aide%20sociale%20pour%20les%20personnes%20relevant%20du%20domaine%E2%80%A6.md) | Ordonnance de Direction sur le calcul de l'aide sociale pour les personnes relevant du domaine de l'asile |  | 2010-07-01 | 2019-01-01 |
