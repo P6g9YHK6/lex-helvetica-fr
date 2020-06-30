@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [821.0.1](821.0.1%20Loi%20sur%20la%20sant%C3%A9%20%28LSan%29.md) | Loi sur la santé | LSan | 2001-01-01 | 2020-01-01 ([FR 2017_098](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5023/pdf_file)) |
+| [821.0.1](821.0.1%20Loi%20sur%20la%20sant%C3%A9%20%28LSan%29.md) | Loi sur la santé | LSan | 2001-01-01 | 2020-07-01 ([FR 2019_082](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5725/pdf_file)) |
 | [821.0.11](821.0.11%20R%C3%A8glement%20concernant%20la%20promotion%20de%20la%20sant%C3%A9%20et%20la%20pr%C3%A9vention%20%28RPSP%29.md) | Règlement concernant la promotion de la santé et la prévention | RPSP | 2004-06-01 | 2019-07-01 ([FR 2018_025](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5137/pdf_file)) |
 | [821.0.12](821.0.12%20Ordonnance%20concernant%20les%20fournisseurs%20de%20soins%20%28OFS%29.md) | Ordonnance concernant les fournisseurs de soins | OFS | 2004-01-01 | 2010-04-01 ([FR 2010_036](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/149/pdf_file)) |
 | [821.0.13](821.0.13%20Ordonnance%20sur%20le%20Conseil%20de%20sant%C3%A9.md) | Ordonnance sur le Conseil de santé |  | 2001-01-01 | 2012-01-01 ([FR 2011_136](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3283/pdf_file)) |
