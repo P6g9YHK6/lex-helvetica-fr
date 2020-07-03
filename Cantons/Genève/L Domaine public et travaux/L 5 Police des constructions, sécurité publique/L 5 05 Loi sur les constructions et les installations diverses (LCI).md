@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2019-11-19"
+version_date: "2020-07-04"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -34,7 +34,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - d) modifier la configuration du terrain;
 - e) aménager des voies de circulation, des places de parcage ou une issue sur la voie publique;
 - f) ouvrir un nouveau puits;
-- g) abattre un arbre d’une essence protégée.
+- g) abattre un arbre d’une essence protégée;
+- h) élever, adapter ou modifier, en tout ou partie, sur le plan physique ou logiciel, des stations émettrices soumises à l’ordonnance fédérale sur la protection contre le rayonnement non ionisant, du 23 décembre 1999.(73)
 
 2 Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de construire, pour autant qu’ils ne modifient pas la surface habitable du bâtiment. Demeurent réservées les dispositions relatives à la protection du patrimoine.(31) 3 Les installations solaires situées en zone à bâtir et en zone agricole qui sont suffisamment adaptées aux toits, les installations solaires situées en zone à bâtir sur des toits plats et toutes celles qui sont situées en zone industrielle ne sont pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département. Demeurent réservées les dispositions relatives à la protection du patrimoine applicables à un immeuble ou un site.(61) 4 En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 5 (63) n’est pas soumise à autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.(61) 5 Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
 
@@ -180,7 +181,9 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ### Art. 17 Champ d’application <a id="art-17"></a>
 
-1 Les dispositions du présent titre sont applicables aux autorisations prévues à l’article 1 de la présente loi, conformément aux différentes zones instituées en vertu de l’article 19 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. 2 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci, au périmètre duquel les articles 22 à 25 et 36 à 48 de la présente loi ne sont pas applicables.(51)
+1 Les dispositions du présent titre sont applicables aux autorisations prévues à l’article 1 de la présente loi, conformément aux différentes zones instituées en vertu de l’article 19 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. Secteur « Praille-Acacias-Vernets »
+
+2 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci, au périmètre duquel les articles 22 à 25 et 36 à 48 de la présente loi ne sont pas applicables.(51)
 
 ### Chapitre I Première zone
 
@@ -237,7 +240,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 2 Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m
 
-3 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. 4 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4). 5 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus. (41)
+3 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. (41) 4 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4). (41) 5 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus. (41)
 
 ### Chapitre III Troisième zone
 
@@ -744,7 +747,7 @@ Les murs en bordure d’une voie publique ou privée, ou entre deux propriétés
 
 ### Art. 113 Principes(40) <a id="art-113"></a>
 
-1 Les constructions doivent être conçues et maintenues de manière que l’énergie nécessaire à leur fonction soit utilisée économiquement et rationnellement. 2 Les constructions de bâtiments publics doivent être conçues et maintenues de manière à satisfaire à un standard de haute performance énergétique arrêté par le Conseil d’Etat. (40) Réduction des déperditions d’énergie 3 Lors de nouvelles constructions, des mesures sont prises afin de limiter les déperditions d’énergie. (40) Isolation thermique 4 A cet effet, l’enveloppe extérieure des constructions neuves, régulièrement chauffées, doit présenter une isolation et une inertie adéquates selon des normes fixées dans le règlement d’application. Des exigences peuvent également être imposées pour les bâtiments existants, telles notamment l’isolation des embrasures et fenêtres.(40)
+1 Les constructions doivent être conçues et maintenues de manière que l’énergie nécessaire à leur fonction soit utilisée économiquement et rationnellement. 2 Les constructions de bâtiments publics doivent être conçues et maintenues de manière à satisfaire à un standard de haute performance énergétique arrêté par le Conseil d’Etat. (40) Réduction des déperditions d’énergie 3 Lors de nouvelles constructions, des mesures sont prises afin de limiter les déperditions d’énergie. (40) 4 A cet effet, l’enveloppe extérieure des constructions neuves, régulièrement chauffées, doit présenter une isolation et une inertie adéquates selon des normes fixées dans le règlement d’application. Des exigences peuvent également être imposées pour les bâtiments existants, telles notamment l’isolation des embrasures et fenêtres.(40)
 
 ### Art. 114 Transformation et rénovation d’immeubles existants <a id="art-114"></a>
 
@@ -955,162 +958,154 @@ La loi sur les constructions et les installations diverses, du 25 mars 1961, est
 
 ### Art. 156(49) Dispositions transitoires <a id="art-156"></a>
 
-Modification du 28 janvier 2011 1 Les articles 109 et 145 dans leur teneur du 28 janvier 2011 s'appliquent aux demandes d'autorisation déposées après leur entrée en vigueur. Modifications du 24 janvier 2014 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24 janvier 2014, s'appliquent à toutes les demandes d'autorisation déposées après son entrée en vigueur.(57) Modifications du 1er novembre 2018 3 L'article 109 dans sa teneur du 1er novembre 2018 s'applique aux demandes d'autorisation déposées après son entrée en vigueur.(70)
+Modification du 28 janvier 2011 1 Les articles 109 et 145 dans leur teneur du 28 janvier 2011 s'appliquent aux demandes d'autorisation déposées après leur entrée en vigueur. Modifications du 24 janvier 2014 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24 janvier 2014, s'appliquent à toutes les demandes d'autorisation déposées après son entrée en vigueur.(57) Modification du 1er novembre 2018 3 L'article 109 dans sa teneur du 1er novembre 2018 s'applique aux demandes d'autorisation déposées après son entrée en vigueur.(70) Modification du 27 février 2020 4 L’article 1, alinéa 1, lettre h, de la présente loi s’applique dès le 24 avril 2019 pour une durée de 3 ans.(73)
+
+## Historique
+
+14.04.1988 11.06.1988
+
+### Lsur les constructions et les installations diverses
 
-### Date Entrée en RSG Intitulé d'adoption vigueur
+Modifications :
+
+| 1. n. : 108A | 23.06.1989 | 19.08.1989 |
+|---|---|---|
+| 2. n.t. : 117 | 15.09.1989 | 11.11.1989 |
+| 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2, | 05.10.1989 | 02.12.1989 |
 
-### L 5 05 L sur les constructions et les installations diverses 14.04.1988 11.06.1988
+(d. : 59/8 >> 59/11) 59/8-10; n.t. : 15/2, 36, 42, 59/2, 77/2
 
-### Modifications :
+| 4. n.t. : 145/4 | 25.01.1990 | 24.03.1990 |
+|---|---|---|
+| 5. n.t. : dénomination du département (105) | 25.01.1990 | 24.03.1990 |
+| 6. n.t. : 150 | 09.04.1992 | 13.06.1992 |
+| 7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6; | 18.09.1992 | 14.11.1992 |
 
-#### 1. n. : 108A 23.06.1989 19.08.1989
+n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c, 42 (note), 59/7
 
-#### 2. n.t. : 117 15.09.1989 11.11.1989
+| 8. n. : chap. I du titre III, chap. II du titre III, section 1 du chap. II du titre III (119A-119C), section 2 du chap. II du titre III (119D-119H), | 09.04.1992 | 01.01.1993 |
+|---|---|---|
 
-#### 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2, 05.10.1989 02.12.1989 (d. : 59/8 >> 59/11) 59/8-10; n.t. : 15/2, 36, 42, 59/2, 77/2
+section 3 du chap. II du titre III, 119I; n.t. : 113/3, 119
 
-#### 4. n.t. : 145/4 25.01.1990 24.03.1990
+| 9. n.t. : 109 | 16.10.1992 | 12.12.1992 |
+|---|---|---|
+| 10. n.t. : 10/4 | 29.04.1993 | 26.06.1993 |
+| 11. n.t. : 118/1, 119B/4, 119B/7 | 27.01.1994 | 26.03.1994 |
+| 12. n.t. : dénomination du département (2/1, 4/6, 11/4 phr. 1, 105, 123) | 28.04.1994 | 25.06.1994 |
+| 13. n.t. : chap. VII du titre II, 80 | 21.10.1994 | 17.12.1994 |
+| 14. n. : section 2B du chap. IX du titre II (93A-93B) | 21.10.1994 | 01.04.1995 |
+| 15. n.t. : 59/4b, 75/1, 75/3 | 17.11.1994 | 14.01.1995 |
+| 16. n. : 3/7 | 18.11.1994 | 14.01.1995 |
+| 17. n. : (d. : 3/4-7 >> 3/5-8) 3/4; n.t. : 147 | 24.03.1995 | 20.05.1995 |
+| 18. n. : 12A-12C | 14.12.1995 | 10.02.1996 |
+| 19. n.t. : 145/4 | 25.01.1996 | 23.03.1996 |
+| 20. n. : titre IIIA, 118A | 25.04.1997 | 21.06.1997 |
+| 21. n. : 108/2, (d. : 121/2 >> 121/3) 121/2 | 12.06.1997 | 09.08.1997 |
+| 22. n. : 125A | 26.06.1997 | 30.08.1997 |
+| 23. n.t. : 5/4 | 05.11.1998 | 31.12.1998 |
+| 24. n.t. : 4/5 phr. 1, 4/8 | 30.04.1999 | 26.06.1999 |
+| 25. n.t. : 128/1 | 20.05.1999 | 05.08.1999 |
+| 26. n.t. : section 1 du chap. III du titre VI, 143/1, 145/3, 149/1 | 11.06.1999 | 01.01.2000 |
+| 27. a. : titre III A, 118A | 23.03.2001 | 19.05.2001 |
+| 28. n.t. : 118/1, 119B/4, 119/7 | 14.02.2001 | 01.07.2001 |
+| 29. n. : 3A | 17.05.2001 | 10.11.2001 |
+| 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. III du titre VI; | 05.10.2001 | 01.12.2001 |
 
-#### 5. n.t. : dénomination du département (105) 25.01.1990 24.03.1990
+a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III, 119I
 
-#### 6. n.t. : 150 09.04.1992 13.06.1992
+| 31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4 | 30.05.2002 | 27.07.2002 |
+|---|---|---|
+| 32. n. : 82/2 | 28.03.2003 | 24.05.2003 |
+| 33. n. : (d. : 1/5 >> 1/6) 1/5 | 02.05.2003 | 28.06.2003 |
+| 34. n.t. : 5/4 | 01.04.2004 | 29.05.2004 |
+| 35. n.t. : 59/1, 59/4 | 27.08.2004 | 26.10.2004 |
+| 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3 | 17.02.2006 | 29.04.2006 |
+| 37. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11, 105, 123) | 30.05.2006 | 30.05.2006 |
+| 38. n.t. : 137/6; a. : 137/3-4 | 17.11.2006 | 27.01.2007 |
+| 39. n.t. : 147 | 20.09.2007 | 20.11.2007 |
+| 40. n. : (d. : 113/2-3 >> 113/3-4) 113/2; | 16.12.2007 | 29.01.2008 |
 
-#### 7. n. : (d. : 4/6-8 >> 4/7-9) 4/6, 137/6; 18.09.1992 14.11.1992 n.t. : 3/6, 5/3, 5/6, 9, 14, 19/3, 21/3, 23/3, 25/3, 27/3, 29/2, 32/3, 34/2, 36/a, 36/c,
+n.t. : 113 (note)
 
-#### 42 (note), 59/7
+| 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7, | 22.02.2008 | 22.04.2008 |
+|---|---|---|
 
-#### 8. n. : chap. I du titre III, chap. II du titre III, section 1 du chap. II du titre III (119A-119C), section 2 09.04.1992 01.01.1993 du chap. II du titre III (119D-119H), 
+(d. : 29/2-3 >> 29/3-4) 29/2; n.t. : 23/2, 23/3, 27/2, 27/3
 
-### section 3 du chap. II du titre III, 119I; n.t. : 113/3, 119
+| 42. n.t. : 4/8, 4/9, section 1 du chap. III du titre VI, 143; | 18.09.2008 | 01.01.2009 |
+|---|---|---|
 
-#### 9. n.t. : 109 16.10.1992 12.12.1992
+a. : 150
 
-#### 10. n.t. : 10/4 29.04.1993 26.06.1993
+| 43. n. : (d. : 137/5-6 >> 137/4-5) 137/3; | 17.09.2009 | 01.09.2010 |
+|---|---|---|
 
-#### 11. n.t. : 118/1, 119B/4, 119B/7 27.01.1994 26.03.1994
+n.t. : 7, 137/1, 137/5
 
-#### 12. n.t. : dénomination du département (2/1, 4/6, 11/4 phr. 1, 105, 123) 28.04.1994 25.06.1994
+| 44. n. : 114A; n.t. : 59/1, 59/4 | 07.03.2010 | 05.08.2010 |
+|---|---|---|
+| 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 | 18.05.2010 |
+| 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123) | 18.05.2010 | 18.05.2010 |
+| 47. n.t. : 143 | 26.09.2010 | 01.01.2011 |
+| 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du 01.01.2011 | 01.01.2011 |
 
-#### 13. n.t. : chap. VII du titre II, 80 21.10.1994 17.12.1994
+titre VI, 149/1, 149/2)
 
-#### 14. n. : section 2B du chap. IX du titre II (93A-93B) 21.10.1994 01.04.1995
+| 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, | 28.01.2011 | 29.03.2011 |
+|---|---|---|
 
-#### 15. n.t. : 59/4b, 75/1, 75/3 17.11.1994 14.01.1995
+(d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6
 
-#### 16. n. : 3/7 18.11.1994 14.01.1995
+| 50. a. : 144 | 27.05.2011 | 27.09.2011 |
+|---|---|---|
+| 51. n. : 17/2 | 23.06.2011 | 30.08.2011 |
+| 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5) | 03.09.2012 | 03.09.2012 |
+| 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3‑4) 90/2, ( d. : 106/3 >> 106/4) 106/3; | 16.11.2012 | 12.01.2013 |
 
-#### 17. n. : (d. : 3/4-7 >> 3/5-8) 3/4; n.t. : 147 24.03.1995 20.05.1995
+n.t. : 83/1, 94/1
 
-#### 18. n. : 12A-12C 14.12.1995 10.02.1996
+| 54. n. : 59/4bis; | 30.11.2012 | 26.01.2013 |
+|---|---|---|
 
-#### 19. n.t. : 145/4 25.01.1996 23.03.1996
+n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
 
-#### 20. n. : titre IIIA, 118A 25.04.1997 21.06.1997
+| 55. n.t. : 80/1 | 25.01.2013 | 23.03.2013 |
+|---|---|---|
+| 56. n.t. : 32/1, 32/2, 34/1, 34/2 | 29.11.2013 | 01.02.2014 |
+| 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 156/2; | 24.01.2014 | 04.02.2015 |
 
-#### 21. n. : 108/2, (d. : 121/2 >> 121/3) 121/2 12.06.1997 09.08.1997
+n.t. : 3A/2, 4/1
 
-#### 22. n. : 125A 26.06.1997 30.08.1997
+| 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5, 123) | 15.02.2014 | 15.02.2014 |
+|---|---|---|
+| 59. n. : 12D | 05.12.2014 | 07.02.2015 |
+| 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 | 23.01.2015 | 21.03.2015 |
+| 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 | 17.04.2015 | 13.06.2015 |
+| 62. n.t. : 3/7 | 08.05.2015 | 25.07.2015 |
 
-#### 23. n.t. : 5/4 05.11.1998 31.12.1998
+63\. n.t. : rectification selon 7C/1, B 2 05 (1/4)
 
-#### 24. n.t. : 4/5 phr. 1, 4/8 30.04.1999 26.06.1999
+| 64. n.t. : 108A/1 | 23.09.2016 | 19.11.2016 |
+|---|---|---|
 
-#### 25. n.t. : 128/1 20.05.1999 05.08.1999
+65\. n.t. : rectification selon 7C/1, B 2 05 (8/3)
 
-#### 26. n.t. : section 1 du chap. III du titre VI, 143/1, 145/3, 149/1 11.06.1999 01.01.2000
+| 66. n. : 1/8 | 12.05.2017 | 29.07.2017 |
+|---|---|---|
+| 67. n. : 93A/4, 93A/5; | 22.09.2017 | 18.11.2017 |
 
-#### 27. a. : titre III A, 118A 23.03.2001 19.05.2001
+n.t. : 85, 93, 93A/3, 96, 106
 
-#### 28. n.t. : 118/1, 119B/4, 119/7 14.02.2001 01.07.2001
+68\. a. : 12A, 12B, 12C
 
-#### 29. n. : 3A 17.05.2001 10.11.2001
+| 69. a. : 1/8 (Arrêts de la chambre constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018) | 05.03.2018 | 05.03.2018 |
+|---|---|---|
+| 70. n. : 156/3; | 01.11.2018 | 19.01.2019 |
 
-#### 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. III du titre VI; 05.10.2001 01.12.2001 a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A-119C,
+n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6
 
-### section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III, 119I
-
-#### 31. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4 30.05.2002 27.07.2002
-
-#### 32. n. : 82/2 28.03.2003 24.05.2003
-
-#### 33. n. : (d. : 1/5 >> 1/6) 1/5 02.05.2003 28.06.2003
-
-#### 34. n.t. : 5/4 01.04.2004 29.05.2004
-
-#### 35. n.t. : 59/1, 59/4 27.08.2004 26.10.2004
-
-#### 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3 17.02.2006 29.04.2006
-
-#### 37. n.t. : rectification selon 7C/1, B 2 05 (2, 4, 11, 105, 123) 30.05.2006 30.05.2006
-
-#### 38. n.t. : 137/6; a. : 137/3-4 17.11.2006 27.01.2007
-
-#### 39. n.t. : 147 20.09.2007 20.11.2007
-
-#### 40. n. : (d. : 113/2-3 >> 113/3-4) 113/2; 16.12.2007 29.01.2008 n.t. : 113 (note)
-
-#### 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7, 22.02.2008 22.04.2008 (d. : 29/2-3 >> 29/3-4) 29/2; n.t. : 23/2, 23/3, 27/2, 27/3
-
-#### 42. n.t. : 4/8, 4/9, section 1 du chap. III du titre VI, 143; 18.09.2008 01.01.2009 a. : 150
-
-#### 43. n. : (d. : 137/5-6 >> 137/4-5) 137/3; 17.09.2009 01.09.2010 n.t. : 7, 137/1, 137/5
-
-#### 44. n. : 114A; n.t. : 59/1, 59/4 07.03.2010 05.08.2010
-
-#### 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 19.03.2010 18.05.2010
-
-#### 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123) 18.05.2010 18.05.2010
-
-#### 47. n.t. : 143 26.09.2010
-
-#### 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2)
-
-#### 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, 28.01.2011 29.03.2011 (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6
-
-#### 50. a. : 144 27.05.2011 27.09.2011
-
-#### 51. n. : 17/2 23.06.2011 30.08.2011
-
-#### 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5) 03.09.2012 03.09.2012
-
-#### 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3‑4) 90/2, (d. : 106/3 >> 106/4) 106/3; 16.11.2012 12.01.2013 n.t. : 83/1, 94/1
-
-#### 54. n. : 59/4bis; 30.11.2012 26.01.2013 n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2
-
-#### 55. n.t. : 80/1 25.01.2013 23.03.2013
-
-#### 56. n.t. : 32/1, 32/2, 34/1, 34/2 29.11.2013 01.02.2014
-
-#### 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 156/2; 24.01.2014 04.02.2015 n.t. : 3A/2, 4/1
-
-#### 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5, 123) 15.02.2014 15.02.2014
-
-#### 59. n. : 12D 05.12.2014 07.02.2015
-
-#### 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 23.01.2015 21.03.2015
-
-#### 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 17.04.2015 13.06.2015
-
-#### 62. n.t. : 3/7 08.05.2015 25.07.2015
-
-#### 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) 15.11.2015 15.11.2015
-
-#### 64. n.t. : 108A/1 23.09.2016 19.11.2016
-
-#### 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) 15.04.2017 15.04.2017
-
-#### 66. n. : 1/8 12.05.2017 29.07.2017
-
-#### 67. n. : 93A/4, 93A/5; 22.09.2017 18.11.2017 n.t. : 85, 93, 93A/3, 96, 106
-
-#### 68. a. : 12A, 12B, 12C 15.11.2017 15.11.2017
-
-#### 69. a. : 1/8 (Arrêts de la chambre constitutionnelle de la Cour de justice ACST/2/2018 et 05.03.2018 05.03.2018 ACST/3/2018)
-
-#### 70. n. : 156/3;
-
-##### 01.11.2018 19.01.2019 n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6
-
-#### 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 4/6, 7/5, 82/2, 123)
-
-#### 72. n.t. : rectification selon 7C/1, B 2 05 (3/11)
+| 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 4/6, 7/5, 82/2, 123) | 18.02.2019 | 18.02.2019 |
+|---|---|---|
+| 72. n.t. : rectification selon 7C/1, B 2 05 (3/11) | 19.11.2019 | 19.11.2019 |
+| 73. n. : 1/1h, 156/4 | 27.02.2020 | 04.07.2020 |
