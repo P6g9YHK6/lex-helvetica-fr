@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2020-06-05"
+version_date: "2020-07-04"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -65,9 +65,7 @@ Au sens de la présente loi, on entend par : Types d'activités en général
 
 Compétences communales 1 La commune du lieu de situation de l'entreprise est compétente pour autoriser l'exploitation d'événements de divertissement public. Lorsqu'elle autorise un événement de divertissement public, la commune est également compétente pour autoriser les buvettes d'événements exploitées durant cet événement. 2 La commune du lieu de situation de l'entreprise est compétente pour autoriser l'exploitation des terrasses. Si la terrasse est située sur domaine privé, l'accord du propriétaire du terrain est également nécessaire. Compétences cantonales 3 Le département est compétent pour autoriser l'exploitation de toutes les autres entreprises au sens de la présente loi, y compris les événements d'importance cantonale et les buvettes d'événements exploitées durant ces événements.
 
-## Titre II Entreprises vouées à la restauration, au débit de boissons et à l'hébergement
-
-## Chapitre I Catégories et horaires des entreprises vouées à la restauration, au débit de boissons et à l'hébergement 
+## Titre II Entreprises vouées à la restauration, au débit de boissons et à l'hébergement Chapitre I Catégories et horaires des entreprises vouées à la restauration, au débit de boissons et à l'hébergement 
 
 ### Art. 5 Catégories d’entreprises <a id="art-5"></a>
 
@@ -217,7 +215,7 @@ Les prix nets des mets et boissons servis par les entreprises doivent être clai
 
 ### Art. 31 Boissons alcooliques <a id="art-31"></a>
 
-1 La vente de boissons distillées à des mineurs est strictement interdite. 2 La vente de boissons fermentées à des mineurs de moins de 16 ans est strictement interdite. 3 Il est interdit de servir des boissons alcooliques aux personnes en état d’ébriété. 4 L’exploitant, ainsi que toute personne participant à l’exploitation ou à l’animation de l’entreprise, ne doivent pas inciter le personnel à consommer des boissons alcooliques. 5 Il est interdit de proposer gratuitement durant certaines heures annoncées par l'entreprise, des boissons alcooliques. Il est interdit de vendre des boissons alcooliques à un prix préférentiel ou d'octroyer tout autre avantage, à l'exception des boissons fermentées qui peuvent être vendues à des prix réduits entre 17 h et 20 h pendant 2 heures au maximum, à condition que les 3 boissons sans alcool prévues à l'article 30 le soient également pendant cette période. 6 Le débit de boissons alcooliques peut être interdit à l’occasion de manifestations afin de protéger la santé publique ou s’il y a lieu de craindre des troubles de l’ordre public. 7 En collaboration avec le département chargé de la santé, le département peut exiger l'élaboration d'un concept de prévention pour certains événements de divertissement public, afin de protéger les jeunes. Les modalités sont fixées par voie réglementaire. 8 Le département peut interdire aux établissements ouverts la nuit la vente de boissons alcooliques durant certaines heures. 9 Lorsqu'elles sont vendues par des établissements au sens de la présente loi, les boissons alcooliques doivent être consommées uniquement dans l'établissement, cas échéant dans le périmètre de la terrasse de ce dernier, sous réserve d'une autorisation au sens de l'article 5 de la loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004. 10 Le département peut organiser des achats-tests afin de vérifier le respect de la législation sur la vente d’alcool et de prévenir tout comportement délictuel. Les modalités de ces achats-tests, prévues par la loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004, sont applicables par analogie. 11 Pour le surplus, la loi sur la vente à l'emporter des boissons alcooliques, du 22 janvier 2004, s'applique.
+1 La remise à titre gratuit et la vente de boissons distillées à des mineurs sont strictement interdites. (6) 2 La remise à titre gratuit et la vente de boissons fermentées à des mineurs de moins de 16 ans sont strictement interdites. (6) 3 Il est interdit de servir des boissons alcooliques aux personnes en état d’ébriété. 4 L’exploitant, ainsi que toute personne participant à l’exploitation ou à l’animation de l’entreprise, ne doivent pas inciter le personnel à consommer des boissons alcooliques. 5 Il est interdit de proposer gratuitement durant certaines heures annoncées par l'entreprise, des boissons alcooliques. Il est interdit de vendre des boissons alcooliques à un prix préférentiel ou d'octroyer tout autre avantage, à l'exception des boissons fermentées qui peuvent être vendues à des prix réduits entre 17 h et 20 h pendant 2 heures au maximum, à condition que les 3 boissons sans alcool prévues à l'article 30 le soient également pendant cette période. 6 Le débit de boissons alcooliques peut être interdit à l’occasion de manifestations afin de protéger la santé publique ou s’il y a lieu de craindre des troubles de l’ordre public. 7 En collaboration avec le département chargé de la santé, le département peut exiger l'élaboration d'un concept de prévention pour certains événements de divertissement public, afin de protéger les jeunes. Les modalités sont fixées par voie réglementaire. 8 Le département peut interdire aux établissements ouverts la nuit la vente de boissons alcooliques durant certaines heures. 9 Lorsqu’elles sont vendues par des établissements au sens de la présente loi, les boissons alcooliques doivent être consommées uniquement dans l’établissement, cas échéant dans le périmètre de la terrasse de ce dernier, sous réserve d’une autorisation au sens de l’article 7 de la loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020.(6) 10 Le département peut organiser des achats-tests afin de vérifier le respect de la législation sur la vente d’alcool et de prévenir tout comportement délictuel. Les modalités de ces achats-tests, prévues par loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020, sont applicables par analogie.(6) 11 Pour le surplus, la loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020 , s’applique.(6)
 
 ## Section 2 Droits et obligations liées à l'exploitation d'entreprises vouées à l'hébergement
 
@@ -276,9 +274,7 @@ Dans son autorisation, le département peut fixer des conditions relatives à l�
 
 L’usage des appareils de jeux est réservé aux personnes de plus de 16 ans.
 
-## Titre III Entreprises vouées au divertissement public et buvettes d'événements
-
-## Chapitre I Dispositions générales
+## Titre III Entreprises vouées au divertissement public et buvettes d'événements Chapitre I Dispositions générales
 
 ### Art. 41 Champ d'application <a id="art-41"></a>
 
@@ -300,9 +296,9 @@ Les dispositions du présent chapitre s'appliquent à toutes les entreprises vou
 
 Le département chargé de la protection des mineurs peut fixer une limite d’âge ou d’autres conditions à l’admission de mineurs lorsqu’un événement de divertissement public est susceptible de porter atteinte à leur développement physique ou psychique.
 
-### Art. 46 Interdiction de publicité en faveur de l'alcool et du tabac <a id="art-46"></a>
+### Art. 46(6) Interdiction de publicité en faveur de l'alcool et du tabac <a id="art-46"></a>
 
-1 La projection de tout film ou diapositive publicitaire en faveur de l’alcool et du tabac est interdite dans des entreprises de divertissement public accessibles aux mineurs de moins de 16 ans. 2 Sont au surplus réservées les dispositions fédérales en ces matières.
+1 La projection de tout film ou diapositive publicitaire en faveur de l’alcool est interdite dans des entreprises de divertissement public accessibles aux mineurs de moins de 16 ans. 2 La projection de tout film ou diapositive publicitaire en faveur de produits du tabac et de produits assimilés au tabac est interdite dans des entreprises de divertissement public accessibles aux mineurs. 3 Sont au surplus réservées les dispositions fédérales en ces matières.
 
 ## Chapitre II Etablissements de divertissement public
 
@@ -402,9 +398,7 @@ Le présent titre a pour but de régler le principe et le montant de la taxe ann
 
 – en fonction de la capacité d'hébergement :
 
-- e) hôtels et autres établissements voués à l’hébergement 300 à 5 000 fr.
-
-2 Les buvettes d'événements et les buvettes associatives ne sont pas soumises à la taxe d'exploitation.
+- e) hôtels et autres établissements voués à l’hébergement 300 à 5 000 fr. 2 Les buvettes d'événements et les buvettes associatives ne sont pas soumises à la taxe d'exploitation.
 
 ## Titre V Mesures et sanctions administratives
 
@@ -466,7 +460,7 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 Etablissements non assujettis à la présente loi 1 Les établissements visés à l’article 2 de la présente loi doivent, dans un délai de 6 mois dès l’entrée en vigueur de cette dernière, solliciter du département une décision constatant leur non-assujettissement. Ils demeurent soumis au régime qui leur était applicable sous l’ancienne législation jusqu’à ce que le département ait statué. A défaut d’avoir sollicité une décision de non‑assujettissement dans le délai de 6 mois, ces établissements sont pleinement soumis à la présente loi. Nouvelles demandes 2 Dès l’entrée en vigueur de la présente loi, le département traite toute demande d'autorisation sur la base de cette dernière. Continuation de l’exploitation 3 Les personnes au bénéfice d’une autorisation d’exploiter délivrée sur la base de l’ancienne législation peuvent poursuivre l’exploitation de leur établissement et offrir les mêmes prestations, à condition qu’elles obtiennent dans les 12 mois à compter de l’entrée en vigueur de la présente loi les éventuelles autorisations complémentaires ou de remplacement nécessaires, leur permettant d’offrir lesdites prestations. Obligations relatives à l’exploitation 4 Dès l’entrée en vigueur de la présente loi, les personnes visées à l’alinéa 3 sont pour le surplus tenues de respecter les obligations relatives à l’exploitation, qui sont prévues pour leur catégorie d’entreprise. Horaires d’exploitation maximaux 5 Les cafés-restaurants et bars qui appliquaient l’horaire ordinaire prévu par l’article 18, lettre A, 1 re phrase, de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, sont soumis à l’horaire d’exploitation maximal prévu par l'article 6, alinéa 1, lettre a, de la présente loi. 6 Les cafés-restaurants et bars qui bénéficiaient d’une dérogation d’horaire en application de l’article 18, lettre A, 2 e phrase, de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, peuvent continuer à l’appliquer durant un délai de 12 mois dès l’entrée en vigueur de la présente loi. A l’issue de ce délai, ladite dérogation perd tout effet, à moins que l’exploitant propriétaire, respectivement l’exploitant et le propriétaire de l’établissement, obtiennent du département une dérogation en application de la présente loi. 7 Les dancings et les cabarets-dancings sont soumis à l’horaire d’exploitation maximal prévu par la présente loi, dès son entrée en vigueur. 8 Les buvettes permanentes, les buvettes permanentes de service restreint et les buvettes associatives demeurent soumises aux horaires préalablement fixés de cas en cas par le département en application de l’article 18, lettres H et I, de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. L’exploitant propriétaire, respectivement l’exploitant et le propriétaire, peuvent néanmoins en tout temps requérir du département une autorisation portant sur une modification de l’horaire d’exploitation. Réexamen par le département 9 Si le département constate que les conditions d’octroi de l’autorisation d’exploiter prévues par la présente loi ne sont pas remplies par un établissement autorisé en application de l’ancienne législation, il impartit un délai raisonnable à l’exploitant et, au besoin, au propriétaire de l’établissement, pour qu’il soit remédié à cette situation. Il statue à l’expiration du délai fixé, qui peut toutefois être prolongé si les circonstances le justifient. Les délais cumulés ne peuvent pas dépasser 12 mois. Diplôme 10 Le titre de formation prévu par les articles 5, alinéa 1, lettre c, et 9 et suivants de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, est reconnu comme correspondant au diplôme prévu par la présente loi,sous réserve de cours de sensibilisation en matière de nuisances sonores. Ce cours de sensibilisation est obligatoire pour les titulaires du titre de formation qui, au moment de l'entrée en vigueur de la présente loi, n'ont pas encore subi avec succès tous les modules d'examens existants sous l'égide de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987. Le Conseil d'Etat détermine par règlement les dispositions applicables pour l'organisation des cours de sensibilisation. L'article 16, alinéa 3, est applicable par analogie.
 
-### Art. 71(6) Dérogation temporaire aux articles 57, alinéa 1, et 59B <a id="art-71"></a>
+### Art. 71(7) Dérogation temporaire aux articles 57, alinéa 1, et 59B <a id="art-71"></a>
 
 1 En raison du manque à gagner résultant de la situation sanitaire et des prescriptions en matière d'hygiène et de distance sociale en vue de contenir et d'atténuer l'épidémie du coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars 2020, la taxe annuelle 2020 prélevée auprès des entreprises visées à l'article 59D est supprimée. Les montants versés à ce titre sont restitués aux ayants droit concernés. 2 Les émoluments perçus par l'administration dans le cadre des requêtes en dérogation horaire et autorisations d'animation sont entièrement restitués aux ayants droit aux conditions suivantes :
 
@@ -492,4 +486,5 @@ n.t. : 14
 | 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 59B/1) | 03.09.2019 | 03.09.2019 |
 | 4. n.t. : 2/1b | 12.09.2019 | 01.01.2020 |
 | 5. n.t. : 2°cons. | 13.09.2019 | 13.02.2020 |
-| 6. n. : 71 | 05.06.2020 | 05.06.2020 |
+| 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46 | 17.01.2020 | 04.07.2020 |
+| 7. n. : 71 | 05.06.2020 | 05.06.2020 |

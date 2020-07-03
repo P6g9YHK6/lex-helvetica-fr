@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2020-03-14"
+version_date: "2020-07-04"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -250,7 +250,7 @@ La démission d’un député devient effective au moment où le Grand Conseil e
 
 1 Le bureau du Grand Conseil établit un registre des liens d’intérêts des députés, registre que chacun peut consulter sur les fiches signalétiques des députés publiées sur le site Internet du Grand Conseil.(93) 2 Au début de chaque législature, le bureau du Grand Conseil porte pour chaque député, dans un registre, la liste de ses intérêts établie selon les indications suivantes :
 
-- a) sa formation professionnelle et son activité actuelle;
+- a) sa formation professionnelle, son activité actuelle et l’identité de son employeur actuel; (136)
 - b) les fonctions permanentes qu’il assume au sein d’organes de direction et de surveillance de fondations, de sociétés, d’établissements, de syndicats, d’associations, de groupes de pression ou de groupes d’intérêts importants, suisses ou étrangers, de droit privé ou de droit public;(29)
 - c) les fonctions qu’il occupe au sein de commissions extraparlementaires ou d’autres organes de la Confédération, du canton et des communes. 3 Les indications contenues dans le registre sont publiées dans le Mémorial du Grand Conseil la première année de la législature. 4 Les modifications intervenues sont indiquées par chaque député en tout temps, mais au plus tard au début de chaque année civile. Ces modifications sont portées par le bureau du Grand Conseil dans le registre, sur Internet, et sont publiées annuellement dans le Mémorial.(93) 5 Le bureau du Grand Conseil veille au respect de ces dispositions. Il peut sommer les députés de faire inscrire ou de mettre à jour leurs liens d’intérêts. (93)
 
@@ -365,9 +365,7 @@ Si l’un des sièges du bureau devient vacant, le Grand Conseil le pourvoit d�
 
 Publication 1 Le bureau du Grand Conseil est chargé de faire publier le « Mémorial des séances du Grand Conseil ». 2 La convention passée par le bureau avec l’imprimerie est établie pour la durée de la législature. 3 Le public peut s’abonner au Mémorial. 4 Le Mémorial est reproduit sur le site Internet du Grand Conseil. (93)
 
-### Art. 43 Contenu <a id="art-43"></a>
-
-Le Mémorial contient notamment :
+Art. 43 Contenu Le Mémorial contient notamment :
 
 - a) le compte rendu intégral des propos tenus par les députés et les conseillers d’Etat;
 - b) les projets de lois, les exposés des motifs et les lois votées;
@@ -1751,9 +1749,7 @@ Modifications :
 
 61\. n.t. : 203/4, 203/6-7 16.09.2005 22.11.2005
 
-62\. n.t. : 200A/2 07.04.2006 01.09.2006
-
-63\. n.t. : 21/1e 19.05.2006 23.11.2006
+62\. n.t. : 200A/2 07.04.2006 01.09.2006 63. n.t. : 21/1e 19.05.2006 23.11.2006
 
 64\. n.t. : section 7 du chap. II du titre IV, 212 22.09.2006 28.11.2006
 
@@ -1761,7 +1757,9 @@ Modifications :
 
 66\. n.t. : 206/1 17.11.2006 27.01.2007
 
-67\. n.t. : 200B/2b 22.03.2007 19.06.2007 68. n. : (d. : 119B >> 120A) 120A; 14.06.2007 28.08.2007 n.t. : 119; a. : 119A, 119B
+67\. n.t. : 200B/2b 22.03.2007 19.06.2007
+
+68\. n. : (d. : 119B >> 120A) 120A; 14.06.2007 28.08.2007 n.t. : 119; a. : 119A, 119B
 
 69\. n. : 230A/2c, 230A/4, 230A/5; 12.10.2007 11.12.2007 n.t. : 230A/3
 
@@ -1871,9 +1869,7 @@ Modifications :
 
 122\. n. : (d. : 107A/2-4 >> 107A/3-5) 107A/2; 25.11.2016 28.01.2017 n.t. : 107A/3
 
-123\. n. : 45B/3; n.t. : 45 17.03.2017 13.05.2017
-
-124\. n. : 152/2, 152/3, 152/4, 152/5, 234/5; 07.04.2017 03.06.2017 n.t. : 152 (note)
+123\. n. : 45B/3; n.t. : 45 17.03.2017 13.05.2017 124. n. : 152/2, 152/3, 152/4, 152/5, 234/5; 07.04.2017 03.06.2017 n.t. : 152 (note)
 
 125\. n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8) 15.04.2017 15.04.2017
 
@@ -1893,4 +1889,8 @@ Modifications :
 
 133\. n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5
 
-134\. n. : (d. : 230F-230J >> 230G-230K) 230F, ( d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, ( d. : 230K/3 >> 230K/4) 230K/3 28.02.2019 11.05.2019 n.t. : 230E, 230G/1, 230J/3 135. n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1
+134\. n. : (d. : 230F-230J >> 230G-230K) 230F, ( d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, ( d. : 230K/3 >> 230K/4) 230K/3 28.02.2019 11.05.2019 n.t. : 230E, 230G/1, 230J/3
+
+135\. n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1
+
+136\. n.t. : 29A/2a 27.02.2020 04.07.2020
