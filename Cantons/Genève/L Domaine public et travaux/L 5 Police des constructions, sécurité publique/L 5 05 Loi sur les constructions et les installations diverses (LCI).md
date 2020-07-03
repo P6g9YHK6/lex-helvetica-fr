@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2019-11-19"
+version_date: "2020-07-04"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -34,7 +34,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - d) modifier la configuration du terrain;
 - e) aménager des voies de circulation, des places de parcage ou une issue sur la voie publique;
 - f) ouvrir un nouveau puits;
-- g) abattre un arbre d’une essence protégée.
+- g) abattre un arbre d’une essence protégée;
+- h) élever, adapter ou modifier, en tout ou partie, sur le plan physique ou logiciel, des stations émettrices soumises à l’ordonnance fédérale sur la protection contre le rayonnement non ionisant, du 23 décembre 1999.(73)
 
 2 Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de construire, pour autant qu’ils ne modifient pas la surface habitable du bâtiment. Demeurent réservées les dispositions relatives à la protection du patrimoine.(31) 3 Les installations solaires situées en zone à bâtir et en zone agricole qui sont suffisamment adaptées aux toits, les installations solaires situées en zone à bâtir sur des toits plats et toutes celles qui sont situées en zone industrielle ne sont pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département. Demeurent réservées les dispositions relatives à la protection du patrimoine applicables à un immeuble ou un site.(61) 4 En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 5 (63) n’est pas soumise à autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.(61) 5 Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
 
@@ -180,7 +181,9 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ### Art. 17 Champ d’application <a id="art-17"></a>
 
-1 Les dispositions du présent titre sont applicables aux autorisations prévues à l’article 1 de la présente loi, conformément aux différentes zones instituées en vertu de l’article 19 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. Secteur « Praille-Acacias-Vernets » 2 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci, au périmètre duquel les articles 22 à 25 et 36 à 48 de la présente loi ne sont pas applicables.(51)
+1 Les dispositions du présent titre sont applicables aux autorisations prévues à l’article 1 de la présente loi, conformément aux différentes zones instituées en vertu de l’article 19 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. Secteur « Praille-Acacias-Vernets »
+
+2 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci, au périmètre duquel les articles 22 à 25 et 36 à 48 de la présente loi ne sont pas applicables.(51)
 
 ### Chapitre I Première zone
 
@@ -237,7 +240,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 2 Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m
 
-3 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. 4 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4). 5 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus. (41)
+3 Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade. (41) 4 Sous réserve des dispositions des articles 24, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 4 m (D ≥ 4). (41) 5 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus. (41)
 
 ### Chapitre III Troisième zone
 
@@ -955,14 +958,18 @@ La loi sur les constructions et les installations diverses, du 25 mars 1961, est
 
 ### Art. 156(49) Dispositions transitoires <a id="art-156"></a>
 
-Modification du 28 janvier 2011 1 Les articles 109 et 145 dans leur teneur du 28 janvier 2011 s'appliquent aux demandes d'autorisation déposées après leur entrée en vigueur. Modifications du 24 janvier 2014 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24 janvier 2014, s'appliquent à toutes les demandes d'autorisation déposées après son entrée en vigueur.(57) Modifications du 1er novembre 2018 3 L'article 109 dans sa teneur du 1er novembre 2018 s'applique aux demandes d'autorisation déposées après son entrée en vigueur.(70)
+Modification du 28 janvier 2011 1 Les articles 109 et 145 dans leur teneur du 28 janvier 2011 s'appliquent aux demandes d'autorisation déposées après leur entrée en vigueur. Modifications du 24 janvier 2014 2 Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24 janvier 2014, s'appliquent à toutes les demandes d'autorisation déposées après son entrée en vigueur.(57) Modification du 1er novembre 2018 3 L'article 109 dans sa teneur du 1er novembre 2018 s'applique aux demandes d'autorisation déposées après son entrée en vigueur.(70) Modification du 27 février 2020 4 L’article 1, alinéa 1, lettre h, de la présente loi s’applique dès le 24 avril 2019 pour une durée de 3 ans.(73)
 
-|  | Date | Entrée en |
-|---|---|---|
-| RSG Intitulé | d'adoption | vigueur |
-| L 5 05 L sur les constructions et les installations diverses | 14.04.1988 | 11.06.1988 |
-| Modifications : |  |  |
+## Historique
+
+14.04.1988 11.06.1988
+
+### Lsur les constructions et les installations diverses
+
+Modifications :
+
 | 1. n. : 108A | 23.06.1989 | 19.08.1989 |
+|---|---|---|
 | 2. n.t. : 117 | 15.09.1989 | 11.11.1989 |
 | 3. n. : 11/6, (d. : 49/2-4 >> 49/3-5) 49/2, | 05.10.1989 | 02.12.1989 |
 | (d. : 59/8 >> 59/11) 59/8-10; |  |  |
@@ -1019,15 +1026,15 @@ Modification du 28 janvier 2011 1 Les articles 109 et 145 dans leur teneur du 28
 | 44. n. : 114A; n.t. : 59/1, 59/4 | 07.03.2010 | 05.08.2010 |
 | 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 | 19.03.2010 | 18.05.2010 |
 | 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 105, 123) | 18.05.2010 | 18.05.2010 |
-| 47. n.t. : 143 | 26.09.2010 |  |
-| 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) |  |  |
+| 47. n.t. : 143 | 26.09.2010 | 01.01.2011 |
+| 48. n.t. : rectification selon 7C/1, B 2 05 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) | 01.01.2011 | 01.01.2011 |
 | 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, | 28.01.2011 | 29.03.2011 |
 | (d. : 145/4 >> 145/5) 145/4, 156; |  |  |
 | n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6 |  |  |
 | 50. a. : 144 | 27.05.2011 | 27.09.2011 |
 | 51. n. : 17/2 | 23.06.2011 | 30.08.2011 |
 | 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 4/6, 7/5) | 03.09.2012 | 03.09.2012 |
-| 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3‑4) 90/2, (d. : 106/3 >> 106/4) 106/3; | 16.11.2012 | 12.01.2013 |
+| 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 90/3‑4) 90/2, ( d. : 106/3 >> 106/4) 106/3; | 16.11.2012 | 12.01.2013 |
 | n.t. : 83/1, 94/1 |  |  |
 | 54. n. : 59/4bis; | 30.11.2012 | 26.01.2013 |
 | n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2 |  |  |
@@ -1040,17 +1047,21 @@ Modification du 28 janvier 2011 1 Les articles 109 et 145 dans leur teneur du 28
 | 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 | 23.01.2015 | 21.03.2015 |
 | 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 | 17.04.2015 | 13.06.2015 |
 | 62. n.t. : 3/7 | 08.05.2015 | 25.07.2015 |
-| 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) | 15.11.2015 | 15.11.2015 |
 | 64. n.t. : 108A/1 | 23.09.2016 | 19.11.2016 |
-| 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) | 15.04.2017 | 15.04.2017 |
 | 66. n. : 1/8 | 12.05.2017 | 29.07.2017 |
 | 67. n. : 93A/4, 93A/5; | 22.09.2017 | 18.11.2017 |
-| n.t. : 85, 93, 93A/3, 96, 106 |  |  |
-| 68. a. : 12A, 12B, 12C | 15.11.2017 | 15.11.2017 |
+
+n.t. : 85, 93, 93A/3, 96, 106
+
+68\. a. : 12A, 12B, 12C
+
 | 69. a. : 1/8 (Arrêts de la chambre constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018) | 05.03.2018 | 05.03.2018 |
+|---|---|---|
 | 70. n. : 156/3; | 01.11.2018 | 19.01.2019 |
-| n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6 |  |  |
 
-### 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 4/6, 7/5, 82/2, 123)
+n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6
 
-### 72. n.t. : rectification selon 7C/1, B 2 05 (3/11)
+| 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 4/6, 7/5, 82/2, 123) | 18.02.2019 | 18.02.2019 |
+|---|---|---|
+| 72. n.t. : rectification selon 7C/1, B 2 05 (3/11) | 19.11.2019 | 19.11.2019 |
+| 73. n. : 1/1h, 156/4 | 27.02.2020 | 04.07.2020 |
