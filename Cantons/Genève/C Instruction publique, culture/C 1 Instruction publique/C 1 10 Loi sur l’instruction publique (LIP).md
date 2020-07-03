@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2019-07-20"
+version_date: "2020-07-04"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -346,11 +346,9 @@ Les élèves des degrés secondaire II et tertiaire B peuvent être soumis au pa
 
 ## Chapitre X Degré primaire
 
-### Section 1 Direction d’établissement scolaire
+### Section 1
 
-#### Art. 59 Directeurs d’établissement <a id="art-59"></a>
-
-Les directeurs d’établissement consacrent une partie de leur temps de travail à l’enseignement.
+#### Art. 59(11) <a id="art-59"></a>
 
 ### Section 2 Organisation
 
@@ -373,7 +371,7 @@ Le degré primaire dure 8 ans et comprend 2 cycles d’une durée de 4 ans chacu
 
 #### Art. 63 Epreuves communes <a id="art-63"></a>
 
-1 Des épreuves communes cantonales ou intercantonales sont organisées par le département à la fin de la 4 e année, de la 6 e année et de la 8 e année primaire. 2 Les modalités sont fixées par voie réglementaire.
+1 Des épreuves communes cantonales ou intercantonales sont organisées par le département. (12) 2 Les modalités sont fixées par voie réglementaire.
 
 ### Section 4 Soutien
 
@@ -877,3 +875,5 @@ n.t. : 8/6b; a. : chap. XVI, 108, 109, 110, 111, 112, 113
 | 9. n.t. : rectification selon 7C/1, B 2 05 (104/2) | 14.05.2019 | 14.05.2019 |
 |---|---|---|
 | 10. n.t. : 12 | 15.05.2019 | 20.07.2019 |
+| 11. a. : 59 | 27.02.2020 | 04.07.2020 |
+| 12. n.t. : 63/1 | 28.02.2020 | 04.07.2020 |

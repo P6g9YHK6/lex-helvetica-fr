@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2020-03-14"
+version_date: "2020-07-04"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -18,7 +18,7 @@ du 7 avril 2006
 
 (Entrée en vigueur : 1er septembre 2006)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu les articles 117a à 119a de la Constitution fédérale, du 18 avril 1999; vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012 (ci-après : la loi fédérale sur les épidémies), et ses ordonnances d’exécution; vu la loi fédérale sur l’assurance-maladie, du 18 mars 1994; vu la loi fédérale sur la transplantation d’organes, de tissus et de cellules, du 8 octobre 2004; vu la loi fédérale relative à la recherche sur l’être humain, du 30 septembre 2011; vu la loi fédérale sur les professions médicales universitaires, du 23 juin 2006; vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014 (26); vu les articles 171 à 175 de la constitution de la République et canton de Genève, du 14 octobre 2012, (23) décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 117a à 119a de la Constitution fédérale, du 18 avril 1999; vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012 (ci-après : la loi fédérale sur les épidémies), et ses ordonnances d’exécution; vu la loi fédérale sur l’assurance-maladie, du 18 mars 1994; vu la loi fédérale sur la transplantation d’organes, de tissus et de cellules, du 8 octobre 2004; vu la loi fédérale relative à la recherche sur l’être humain, du 30 septembre 2011; vu la loi fédérale sur les professions médicales universitaires, du 23 juin 2006; vu la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014 (27); vu les articles 171 à 175 de la constitution de la République et canton de Genève, du 14 octobre 2012, (23) décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -179,7 +179,7 @@ L’Etat soutient l’information et les actions de promotion de la santé sexue
 
 #### Art. 27 Prévention des dépendances <a id="art-27"></a>
 
-1 L’Etat soutient les actions de prévention des addictions ainsi que les mesures de réduction des risques dans ce domaine, en particulier auprès des mineurs. 2 La publicité pour les boissons alcoolisées, les produits du tabac, les médicaments et les autres substances nuisibles à la santé est interdite dans les limites des dispositions fédérales et cantonales.
+1 L’Etat soutient les actions de prévention des addictions ainsi que les mesures de réduction des risques dans ce domaine, en particulier auprès des mineurs. 2 La publicité pour les boissons alcoolisées, les produits du tabac et les produits assimilés au tabac, les médicaments et les autres substances nuisibles à la santé est interdite dans les limites des dispositions fédérales et cantonales.(26)
 
 #### Chapitre IIIA(20) Coopération en phase de détention et d’exécution d’une peine ou d’une mesure
 
@@ -679,7 +679,7 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 ### Art. 121(23) Lutte contre les maladies transmissibles – Principes <a id="art-121"></a>
 
-1 La direction générale de la santé, soit pour elle le médecin cantonal, le vétérinaire cantonal ou le chimiste cantonal, exécute les tâches de lutte contre les maladies transmissibles et les zoonoses prévues par la loi fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014(26). 2 Elle a notamment les attributions suivantes :
+1 La direction générale de la santé, soit pour elle le médecin cantonal, le vétérinaire cantonal ou le chimiste cantonal, exécute les tâches de lutte contre les maladies transmissibles et les zoonoses prévues par la loi fédérale sur les épidémies et la loi fédérale sur les denrées alimentaires et les objets usuels, du 20 juin 2014(27). 2 Elle a notamment les attributions suivantes :
 
 - a) ordonner en particulier : 1° les enquêtes épidémiologiques, 2° la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé, 3° les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
 - b) participer à l’exploitation du réseau de laboratoires régionaux en collaboration avec les départements concernés.
@@ -905,4 +905,5 @@ n.t. : 6/4, 21/2, 21/3, 28, 30, 31, 33/1, 70/3, 121, 122, 126/4, 133
 | 24. n. : (d. : 5/2c >> 5/2d) 5/2c, chap. IVA, 33A, 138/4, 138/5 | 01.11.2019 | 18.01.2020 |
 |---|---|---|
 | 25. n. : 62/3; n.t. : 64 | 17.01.2020 | 14.03.2020 |
-| 26. n.t. : rectification selon 7C/1, B 2 05 (7°cons., 121/1) | 18.01.2020 | 18.01.2020 |
+| 26. n.t. : 27/2 | 17.01.2020 | 04.07.2020 |
+| 27. n.t. : rectification selon 7C/1, B 2 05 (7°cons., 121/1) | 18.01.2020 | 18.01.2020 |
