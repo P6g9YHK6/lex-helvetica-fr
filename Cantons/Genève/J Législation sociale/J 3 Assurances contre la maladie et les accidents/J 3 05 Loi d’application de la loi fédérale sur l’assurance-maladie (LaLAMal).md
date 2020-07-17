@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2020-01-01"
+version_date: "2020-07-18"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -258,7 +258,7 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 N’ont pas droit aux subsides :
 
 - a) les assurés et leur conjoint ou leur partenaire enregistré, ainsi que ceux qui sont à leur charge, lorsqu'ils sont totalement ou partiellement exemptés d'impôt, en vertu des exemptions fiscales en matière internationale visées à l'article 16 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009;(20)
-- b) les assurés qui font l'objet d'une taxation d'office;(17)
+- b) les assurés qui font l’objet d’une taxation d’office, à moins que ceux-ci puissent justifier de démarches en vue de la régularisation de leur situation fiscale ou qu’ils soient taxés d’office en raison d’une participation à une succession dont la valeur n’est pas encore déterminée;(35)
 - c) les assurés volontaires;(17)
 - d) les ressortissants des Etats membres de l’Union européenne qui reçoivent un titre de séjour conformément à l’article 24, paragraphe 1 ou 4, de l’annexe I de l’Accord entre la Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur la libre circulation des personnes ainsi que les ressortissants des pays membres de l'Association européenne de libre-échange qui reçoivent un titre de séjour conformément à l'article 23, paragraphe 1 ou 4, de l'annexe K – appendice 1 – de la convention instituant l'Association européenne de libre-échange.(17)
 
@@ -478,3 +478,4 @@ n.t. : section 5 du chap. III, 10, 11, 31; a. : 23A/5
 | 32. n.t. : 21, 22 | 23.11.2017 | 27.01.2018 |
 | 33. n.t. : rectification selon 7C/1, B 2 05 (25/2) | 04.09.2018 | 04.09.2018 |
 | 34. n.t. : 21, 22, 24A/2 | 19.05.2019 | 01.01.2020 |
+| 35. n.t. : 27/b | 13.03.2020 | 18.07.2020 |
