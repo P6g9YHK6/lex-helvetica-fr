@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -22,5 +22,6 @@
 | [821.40.66](821.40.66%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEF%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien à l'orientation et à la formation professionnelle | OMEF COVID-19 | 2020-06-03 | 2020-06-03 |
 | [821.40.67](821.40.67%20Ordonnance%20compl%C3%A9tant%20provisoirement%20le%20r%C3%A8glement%20de%20formation%20ETC%20%28Ordonnance%20provisoire%20ETC%29.md) | Ordonnance complétant provisoirement le règlement de formation ETC | Ordonnance provisoire ETC | 2020-06-03 | 2020-06-03 |
 | [821.40.72](821.40.72%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEP%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien aux personnes nouvellement précarisées et à risque de pauvreté | OMEP COVID-19 | 2020-06-01 | 2020-06-01 |
+| [821.40.73](821.40.73%20Ordonnance%20relative%20aux%20mesures%20cantonales%20pour%20freiner%20la%20propagation%20du%20coronavirus.md) | Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus |  | 2020-07-20 | 2020-07-20 |
 | [821.40.81](821.40.81%20Ordonnance%20sur%20les%20mesures%20urgentes%20et%20temporaires%20en%20mati%C3%A8re%20fiscale%20pour%20ma%C3%AEtriser%20la%20crise%E2%80%A6.md) | Ordonnance sur les mesures urgentes et temporaires en matière fiscale pour maîtriser la crise du coronavirus |  | 2020-04-06 | 2020-04-06 |
 | [821.40.82](821.40.82%20Ordonnance%20relative%20%C3%A0%20la%20suspension%20des%20int%C3%A9r%C3%AAts%20moratoires%20sur%20les%20acomptes%20per%C3%A7us%20pour%20la%20p%C3%A9riode%E2%80%A6.md) | Ordonnance relative à la suspension des intérêts moratoires sur les acomptes perçus pour la période fiscale 2020 |  | 2020-01-01 | 2020-01-01 |
