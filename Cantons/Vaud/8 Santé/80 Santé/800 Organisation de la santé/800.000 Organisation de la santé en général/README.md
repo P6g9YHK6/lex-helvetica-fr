@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [800.00.010420.1](800.00.010420.1%20ARR%C3%8AT%C3%89%20sur%20l%27organisation%20du%20syst%C3%A8me%20de%20soins%20pendant%20la%20phase%20de%20lutte%20contre%E2%80%A6%20%28COVID-19%29.md) | ARRÊTÉ sur l'organisation du système de soins pendant la phase de lutte contre le coronavirus (COVID-19) |  | 2020-04-02 | 2020-06-22 |
+| [800.00.300620.1](800.00.300620.1%20D%C3%89CRET%20sur%20l%27organisation%20du%20syst%C3%A8me%20de%20soins%20pendant%20la%20phase%20de%20lutte%20contre%E2%80%A6%20%28COVID-19%29.md) | DÉCRET sur l'organisation du système de soins pendant la phase de lutte contre le coronavirus (COVID-19) |  | 2020-08-01 | 2020-08-01 |
 | [800.01](800.01%20LOI%20sur%20la%20sant%C3%A9%20publique%20%28LSP%29.md) | LOI sur la santé publique | LSP | 2005-07-01 | 2019-09-01 |
 | [800.01.5](800.01.5%20R%C3%88GLEMENT%20sur%20le%20fonds%20pour%20le%20d%C3%A9veloppement%20de%20la%20pr%C3%A9vention%20et%20de%20la%20promotion%20de%20la%20sant%C3%A9%20%28RF-DPS%29.md) | RÈGLEMENT sur le fonds pour le développement de la prévention et de la promotion de la santé | RF-DPS | 1999-11-24 | 2018-05-01 |
 | [800.01.6](800.01.6%20ARR%C3%8AT%C3%89%20relatif%20au%20plan%20d%27action%20cantonal%20en%20cas%20de%20concentrations%20excessives%E2%80%A6%20%28PM-10%2C%20ACEP%29.md) | ARRÊTÉ relatif au plan d'action cantonal en cas de concentrations excessives de poussières fines (PM-10) | ACEP | 2006-12-29 | 2018-01-01 |
