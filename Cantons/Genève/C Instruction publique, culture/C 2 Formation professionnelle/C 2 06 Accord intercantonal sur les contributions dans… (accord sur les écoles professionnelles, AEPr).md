@@ -4,15 +4,13 @@ nr: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 short: "AEPr"
 link: "https://www.lexfind.ch/fe/de/tol/31791"
-version_date: "2019-08-01"
+version_date: "2020-08-01"
 type: "Concordat"
 in_force_since: "2007-08-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles) (AEPr) 
+# Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles) (AEPr) 
 
 du 22 juin 2006
 
@@ -50,11 +48,8 @@ du 22 juin 2006
 
 <sup>2</sup> S'agissant des formations suivies dans des écoles à plein temps ou dans des écoles de maturité professionnelle, suite à un apprentissage, le canton débiteur est le canton de domicile au moment où la formation est entamée, pour autant qu'il ait autorisé la fréquentation d'un établissement de formation hors canton. L'autorisation qu'il délivre doit accompagner le formulaire d'inscription.
 
-<sup>3</sup> Est réputé canton de domicile :
+<sup>3</sup> Est réputé canton de domicile : a.  le canton d'origine pour les apprenantes et apprenants de nationalité suisse dont les parents résident à l'étranger ou qui, orphelins de père et de mère, vivent à l'étranger ou, lorsqu'il y a plusieurs cantons d'origine, celui de la citoyenneté la plus récente; la lettre d demeure réservée;
 
-silgeneve, 1
-
-- a.  le canton d'origine pour les apprenantes et apprenants de nationalité suisse dont les parents résident à l'étranger ou qui, orphelins de père et de mère, vivent à l'étranger ou, lorsqu'il y a plusieurs cantons d'origine, celui de la citoyenneté la plus récente; la lettre d demeure réservée;
 - b.  le canton d'assignation pour les réfugiées ou réfugiés et les apatrides qui ont atteint l'âge de la majorité et qui sont orphelins de père et de mère ou dont les parents résident à l'étranger; la lettre d demeure réservée;
 - c.  le canton dans lequel se trouve le domicile civil pour les étrangères et étrangers qui ont atteint l'âge de la majorité et qui sont orphelins de père et de mère ou dont les parents résident à l'étranger; la lettre d demeure réservée;
 - d.  le canton dans lequel les apprenantes et apprenants majeurs ont résidé en permanence pendant deux ans au moins et où ils ont exercé – sans être simultanément en formation – une activité lucrative qui leur a permis d'être financièrement indépendants; la gestion d'un ménage familial et l'accomplissement du service militaire sont également considérés comme activités lucratives, et,
@@ -102,8 +97,6 @@ silgeneve, 1
 <sup>2</sup> Il incombe à la Conférence des cantons signataires : a.  de fixer le montant des contributions selon l’article 5, et,
 
 - b.  de définir les règles et de fixer le montant des contributions versées pour les prestations citées à l'article 6, alinéa 2.
-
-silgeneve, 2
 
 <sup>3</sup> Pour les décisions visées par l'alinéa 2, lettres a et b, la majorité des deux tiers des membres de la Conférence est exigée.
 
@@ -156,33 +149,31 @@ Lorsqu'un canton dénonce le présent accord, les obligations qu'il avait contra
 
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations que les cantons signataires.
 
-## Annexe pour l’année scolaire 2019/2020<sup>(6)</sup> 1. Offres et tarifs 
+## Annexe pour l’année scolaire 2020/2021<sup>(7)</sup>
+
+## 1. Offres et tarifs
 
 | Offres | Volume | Remarques | Tarif[1] |
 |---|---|---|---|
 
-annuel 7 800 francs Formations <sup>1 à 2,5 jours d'école</sup> transitoires <sup>par semaine</sup> 14 600 francs 3 à 5 jours d'école par semaine silgeneve, 3 1 à 7 leçon(s)
+annuel 1 à 7 leçon(s)
 
 | Ecole | Leçons | 970 francs |
 |---|---|---|
 | professionnelle[2] | la leçon |
 
-hebdomadaires par an, à l'unité<sup>[3]</sup> Temps partiel<sup>[4]</sup> <sup>7 800 francs</sup> Apprentissage dual (1 à 2 jours) ou formation de rattrapage relevant de l’art. 32 OFPr Plein temps <sup>14 600 francs</sup> Ecoles de métiers, ESC, année d'apprentissage de base 14 600 francs Maturité <sup>Plein temps sur 1</sup> an<sup>[5]</sup> professionnelle post CFC 7 800 francs En emploi, sur 2 ans<sup>5</sup>
+hebdomadaires par an, à l'unité<sup>[3]</sup> Temps partiel<sup>[4]</sup> <sup>7 800 francs</sup> Apprentissage dual (1 à 2 jours) ou formation de rattrapage relevant de l’art. 32 OFPr Plein temps <sup>14 300 francs</sup> Ecoles de métiers, ESC, année d'apprentissage de base 14 300 francs Maturité <sup>Plein temps sur 1</sup> an<sup>[5]</sup> professionnelle post CFC 7 800 francs En emploi, sur 2 ans<sup>5</sup>
 
-| Cours | Forfait par jour et | Règlement du | www.sbbk.ch/ |
-|---|---|---|---|
-
-dyn/21128.php
-
-| interentreprises | par participant au | 16 septembre 2010 sur |
+| Cours | Forfait par jour et | Règlement du |
 |---|---|---|
-| (CIE) | CIE[6] |
+| interentreprises | par participant au | 16 septembre 2010 sur |
+| (CIE) | CIE[6] | www.csfp.ch |
 
 le subventionnement des cours interentreprises
 
-| Cours spécialisés | Tarif fixé sur la base | Contrats de prestation | www.sbbk.ch/ |
-|---|---|---|---|
-| intercantonaux | dyn/20866.php |
+| Cours spécialisés | Tarif fixé sur la base | Contrats de prestation |
+|---|---|---|
+| intercantonaux | www.csfp.ch |
 | des comptes de | entre les prestataires et |
 | l'année précédente | la CSFP |
 | Procédures de | Forfait pour | Procédure de | 150 francs |
@@ -200,47 +191,40 @@ phase<sup>[8]</sup> des acquis relevant de <sup>7 800 francs</sup> l'art. 31 OFP
 
 La date de référence pour la détermination du nombre d’élèves est fixée au 15 novembre. Les personnes en formation qui, en cas de rupture de leur contrat d'apprentissage avant la date de référence, font usage de la possibilité de continuer à suivre les cours de l'école professionnelle durant une période déterminée par le canton siège, ne sont pas prises en compte dans le calcul des contributions intercantonales.
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
+## 3. Canton débiteur en cas de formation professionnelle non formelle (sans contrat d’apprentissage)<sup>[9]</sup> 
 
-22.06.2006 voir art. 10 C 2 06        Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles) Modifications :
+Si la voie menant à la procédure de qualification est suivie dans le cadre d'une « formation professionnelle non formelle » telle que définie à l'article 17, alinéa 5, LFPr, c'est-à-dire « dans un autre cadre que celui d'une filière de formation réglementée »<sup>[10]</sup> ainsi que le prévoit l'article 32 OFPr (à savoir sans contrat d'apprentissage), le canton débiteur pour les offres et les tarifs définis à la section 1 de la présente annexe est celui du domicile civil de la personne concernée. Le jour de référence est le jour de l'admission à la procédure de qualification.
 
-| 1.  n.t. : annexes | 13.03.2008 | 01.08.2009 |
+## Date Entrée en RSG Intitulé d'adoption vigueur C 2 06 Accord intercantonal sur les 22.06.2006 voir art. 10 contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles) 
+
+Modifications :
+
+- 1. n.t. : annexes 13.03.2008 01.08.2009
+- 2. n.t. : annexe pour l’année scolaire 25.10.2013 01.08.2015 2015/2016
+- 3. n.t. : annexe pour l’année scolaire 30.10.2014 01.08.2016 2016/2017 4. n.t. : annexe pour l’année scolaire 30.10.2015 01.08.2017 2017/2018 5. n.t. : annexe pour l’année scolaire 28.10.2016 01.08.2018 2018/2019 6. n.t. : annexe pour l’année scolaire 27.10.2017 01.08.2019 2019/2020 7. n.t. : annexe pour l’année scolaire 26.10.2018 01.08.2020 2020/2021
+
+| 1. Zoug | 26.09.2006 | voir art. 10 |
 |---|---|---|
-| 2.  n.t. : annexe pour l’année scolaire 2015/2016 | 25.10.2013 | 01.08.2015 |
-| 3.  n.t. : annexe pour l’année scolaire 2016/2017 | 30.10.2014 | 01.08.2016 |
-| 4.  n.t. : annexe pour l’année scolaire 2017/2018 | 30.10.2015 | 01.08.2017 |
-| 5.  n.t. : annexe pour l’année scolaire 2018/2019 | 28.10.2016 | 01.08.2018 |
-| 6.  n.t. : annexe pour l’année scolaire 2019/2020 | 27.10.2017 | 01.08.2019 |
-| 1.  Zoug | 26.09.2006 | voir art. 10 |
-| 2.  Neuchâtel | 08.11.2006 | voir art. 10 |
-| 3.  Appenzell Rhodes-Intérieures | 20.11.2006 | voir art. 10 |
-| 4.  Bâle-Campagne | 23.01.2007 | voir art. 10 |
-| 5.  Tessin | 30.01.2007 | voir art. 10 |
-| 6.  Schwyz | 13.03.2007 | voir art. 10 |
-| 7.  Lucerne | 20.03.2007 | voir art. 10 |
-| 8.  Bâle-Ville | 21.03.2007 | voir art. 10 |
-| 9.  Obwald | 27.04.2007 | voir art. 10 |
-| 10.  Nidwald | 09.05.2007 | voir art. 10 |
-| 11.  Valais | 10.05.2007 | voir art. 10 |
-| 12.  Uri | 29.05.2007 | voir art. 10 |
-
-silgeneve, 4
-
-- 13.  Genève 30.05.2007
-- 14.  Fribourg 14.06.2007
-
-| 15.  Grisons | 26.06.2007 | voir art. 10 |
-|---|---|---|
-| 16.  Berne | 04.07.2007 | voir art. 10 |
-| 17.  Thurgovie | 06.08.2007 | voir art. 10 |
-| 18.  Glaris | 28.08.2007 | voir art. 10 |
-| 19.  Schaffhouse | 28.08.2007 | voir art. 10 |
-| 20.  Appenzell Rhodes-Extérieures | 04.09.2007 | voir art. 10 |
-| 21.  Soleure | 18.09.2007 | voir art. 10 |
-| 22.  Jura | 23.10.2007 | voir art. 10 |
-| 23.  Vaud | 23.01.2008 | voir art. 10 |
-| 24.  Argovie | 27.02.2008 | voir art. 10 |
-
-[1]<sup>Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour les années 2013 à 2015. Ces contributions incluent pour les frais</sup> d'infrastructure un forfait correspondant à 10% du montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b). [2]<sup>Les tarifs couvrent l’intégralité de l’offre scolaire de base de la formation professionnelle initiale. Les prestations suivantes sont inclues et doivent donc</sup> être fournies gracieusement aux personnes en formation : – maturité professionnelle intégrée; – encadrement individuel (pour les formations AFP); – CIE (pour les formations à plein temps). [3]<sup>Si le nombre de périodes hebdomadaires est inférieur à 8, c'est le tarif à l'unité qui s'applique.</sup> [4]<sup>Dans les cas où l'enseignement professionnel et l'enseignement de la culture générale ont lieu dans deux endroits différents, en dehors des frontières</sup> cantonales, est exigible tout au plus le tarif ordinaire. Les cantons concernés règlent la répartition des contributions. [5]<sup>Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 14 600 francs).</sup> [6]<sup>Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2007.</sup> [7]<sup>Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2012, entrée en vigueur le 1</sup><sup>er</sup><sup>août 2013.</sup> [8]<sup>Conformément à la recommandation du Comité de la CSFP du 15 mars 2012 concernant l'indemnisation intercantonale des procédures de validation</sup> des acquis.
-
-silgeneve, 5
+| 2. Neuchâtel | 08.11.2006 | voir art. 10 |
+| 3. Appenzell Rhodes-Intérieures | 20.11.2006 | voir art. 10 |
+| 4. Bâle-Campagne | 23.01.2007 | voir art. 10 |
+| 5. Tessin | 30.01.2007 | voir art. 10 |
+| 6. Schwyz | 13.03.2007 | voir art. 10 |
+| 7. Lucerne | 20.03.2007 | voir art. 10 |
+| 8. Bâle-Ville | 21.03.2007 | voir art. 10 |
+| 9. Obwald | 27.04.2007 | voir art. 10 |
+| 10. Nidwald | 09.05.2007 | voir art. 10 |
+| 11. Valais | 10.05.2007 | voir art. 10 |
+| 12. Uri | 29.05.2007 | voir art. 10 |
+| 13. Genève | 30.05.2007 | voir art. 10 |
+| 14. Fribourg | 14.06.2007 | voir art. 10 |
+| 15. Grisons | 26.06.2007 | voir art. 10 |
+| 16. Berne | 04.07.2007 | voir art. 10 |
+| 17. Thurgovie | 06.08.2007 | voir art. 10 |
+| 18. Glaris | 28.08.2007 | voir art. 10 |
+| 19. Schaffhouse | 28.08.2007 | voir art. 10 |
+| 20. Appenzell Rhodes-Extérieures | 04.09.2007 | voir art. 10 |
+| 21. Soleure | 18.09.2007 | voir art. 10 |
+| 22. Jura | 23.10.2007 | voir art. 10 |
+| 23. Vaud | 23.01.2008 | voir art. 10 |
+| 24. Argovie | 27.02.2008 | voir art. 10 |
