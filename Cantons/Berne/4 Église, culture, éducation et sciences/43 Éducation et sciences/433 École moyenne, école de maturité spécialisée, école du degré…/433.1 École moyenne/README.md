@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [433.121.3](433.121.3%20Ordonnance%20de%20Direction%20concernant%20le%20plan%20d%27%C3%A9tudes%20pour%20la%20formation%20gymnasiale%20bilingue%E2%80%A6.md) | Ordonnance de Direction concernant le plan d'études pour la formation gymnasiale bilingue français-allemand des gymnases des régions Bienne-Seeland et Bienne-Jura bernois |  | 2017-08-01 | 2017-08-01 ([BE 17-040](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3047/pdf_file)) |
 | [433.121.4](433.121.4%20Direktionsverordnung%20%C3%BCber%20den%20Lehrplan%20f%C3%BCr%20Fachmittelschulen%20und%20Fachmaturit%C3%A4t%202015.md) | Direktionsverordnung über den Lehrplan für Fachmittelschulen und Fachmaturität 2015 |  | 2018-08-01 | 2018-08-01 |
 | [433.121.5](433.121.5%20Ordonnance%20de%20Direction%20concernant%20le%20plan%20d%27%C3%A9tudes%202015%20pour%20la%20maturit%C3%A9%20sp%C3%A9cialis%C3%A9e%20orientation%E2%80%A6.md) | Ordonnance de Direction concernant le plan d'études 2015 pour la maturité spécialisée orientation pédagogie |  | 2018-08-01 | 2018-08-01 |
+| [433.121.6](433.121.6%20Ordonnance%20de%20Direction%20concernant%20le%20plan%20d%27%C3%A9tudes%20cantonal%20francophone%20pour%20la%20formation%E2%80%A6.md) | Ordonnance de Direction concernant le plan d'études cantonal francophone pour la formation gymnasiale |  | 2020-08-01 | 2020-08-01 ([BE 20-068](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3643/pdf_file)) |
