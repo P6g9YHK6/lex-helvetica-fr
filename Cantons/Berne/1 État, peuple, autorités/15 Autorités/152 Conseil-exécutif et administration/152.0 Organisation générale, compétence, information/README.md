@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [152.051](152.051%20Ordonnance%20sur%20l%27harmonisation%20des%20registres%20officiels%20%28OReg%29.md) | Ordonnance sur l'harmonisation des registres officiels | OReg | 2008-06-01 | 2020-05-01 ([BE 20-036](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3577/pdf_file)) |
 | [152.061](152.061%20Ordonnance%20sur%20le%20cr%C3%A9dit%20de%20repr%C3%A9sentation%20du%20Conseil-ex%C3%A9cutif.md) | Ordonnance sur le crédit de représentation du Conseil-exécutif |  | 1998-01-01 | 2010-01-01 |
 | [152.072](152.072%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9galit%C3%A9%20entre%20femmes%20et%20hommes%20%28LiLEg%29.md) | Loi portant introduction de la loi fédérale sur l'égalité entre femmes et hommes | LiLEg | 2005-07-01 | 2013-06-01 |
+| [152.081](152.081%20Ordonnance%20exploratoire%20sur%20la%20gestion%20des%20donn%C3%A9es%20dans%20le%20projet%20ERP%2C%20%C3%A9tape%201%20%28OE%20donn%C3%A9es%20ERP%29.md) | Ordonnance exploratoire sur la gestion des données dans le projet ERP, étape 1 | OE données ERP | 2020-08-01 | 2020-08-01 |
