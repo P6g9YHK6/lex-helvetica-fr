@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [411.0](411.0%20Loi%20sur%20l%27enseignement%20primaire%20%28LEP%29.md) | Loi sur l'enseignement primaire | LEP | 2015-08-01 | 2016-12-01 |
-| [411.001](411.001%20Ordonnance%20concernant%20la%20loi%20sur%20l%27enseignement%20primaire%20%28OLEP%29.md) | Ordonnance concernant la loi sur l'enseignement primaire | OLEP | 2015-08-01 | 2015-08-01 |
+| [411.001](411.001%20Ordonnance%20concernant%20la%20loi%20sur%20l%27enseignement%20primaire%20%28OLEP%29.md) | Ordonnance concernant la loi sur l'enseignement primaire | OLEP | 2015-08-01 | 2020-08-01 ([VS 2020-025](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/808/pdf_file)) |
 | [411.100](411.100%20Ordonnance%20fixant%20le%20statut%20de%20la%20commission%20scolaire.md) | Ordonnance fixant le statut de la commission scolaire |  | 2013-01-01 | 2013-01-01 |
 | [411.101](411.101%20R%C3%A8glement%20concernant%20les%20cong%C3%A9s%20et%20les%20mesures%20disciplinaires%20applicables%20dans%20les%20limites%E2%80%A6.md) | Règlement concernant les congés et les mesures disciplinaires applicables dans les limites de la scolarité obligatoire |  | 2004-08-01 | 2015-08-01 |
 | [411.102](411.102%20R%C3%A8glement%20fixant%20l%27organisation%20et%20les%20attributions%20de%20la%20commission%20cantonale%20de%20l%27enseignement%E2%80%A6.md) | Règlement fixant l'organisation et les attributions de la commission cantonale de l'enseignement secondaire |  | 1989-10-11 | 1989-10-11 |
