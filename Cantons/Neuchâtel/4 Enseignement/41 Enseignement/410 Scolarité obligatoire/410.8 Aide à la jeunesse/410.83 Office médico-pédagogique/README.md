@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [410.830](410.830%20Arr%C3%AAt%C3%A9%20concernant%20l%27office%20m%C3%A9dico-p%C3%A9dagogique.md) | Arrêté concernant l'office médico-pédagogique |  | 1986-06-02 | 2013-08-01 |
-| [410.831](410.831%20Arr%C3%AAt%C3%A9%20concernant%20la%20prise%20en%20charge%20par%20les%20b%C3%A9n%C3%A9ficiaires%20de%20prestations%20dans%20le%20domaine%E2%80%A6.md) | Arrêté concernant la prise en charge par les bénéficiaires de prestations dans le domaine de la psychomotricité |  | 1998-01-01 | 2014-01-01 |
+| [410.831](410.831%20Arr%C3%AAt%C3%A9%20concernant%20la%20reconnaissance%20par%20l%E2%80%99%C3%89tat%20des%20prestataires%20en%20psychomotricit%C3%A9.md) | Arrêté concernant la reconnaissance par l’État des prestataires en psychomotricité |  | 1998-01-01 | 2020-08-17 |
