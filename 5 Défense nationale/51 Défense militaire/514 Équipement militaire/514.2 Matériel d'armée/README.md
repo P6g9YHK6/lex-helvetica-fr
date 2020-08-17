@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [514.20](514.20%20Ordonnance%20du%20DDPS%20sur%20l%27acquisition%2C%20l%27utilisation%E2%80%A6%20%28Ordonnance%20du%20DDPS%20sur%20le%20mat%C3%A9riel%2C%20OMat%29.md) | Ordonnance du DDPS du 26 mars 2018 sur l'acquisition, l'utilisation et la mise hors service du matériel (Ordonnance du DDPS sur le matériel, OMat) | OMat | 2018-05-01 | 2018-11-20 ([RO 2018 4091](https://fedlex.data.admin.ch/eli/oc/2018/664)) |
+| [514.20](514.20%20Ordonnance%20du%20DDPS%20sur%20l%27acquisition%2C%20l%27utilisation%E2%80%A6%20%28Ordonnance%20du%20DDPS%20sur%20le%20mat%C3%A9riel%2C%20OMat%29.md) | Ordonnance du DDPS du 26 mars 2018 sur l'acquisition, l'utilisation et la mise hors service du matériel (Ordonnance du DDPS sur le matériel, OMat) | OMat | 2018-05-01 | 2020-08-18 ([RO 2020 3583](https://fedlex.data.admin.ch/eli/oc/2020/640)) |
