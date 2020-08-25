@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 43](https://img.shields.io/badge/Actes-43-A3261F)
 
 ## Actes
 
@@ -27,7 +27,6 @@
 | [D 3 11](D%203%2011%20Loi%20relative%20%C3%A0%20la%20pr%C3%A9paration%20de%20l%27estimation%20des%20immeubles%20%28LPEI%29.md) | Loi relative à la préparation de l'estimation des immeubles | LPEI | 2006-01-01 | 2019-01-01 |
 | [D 3 15](D%203%2015%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20morales%20%28LIPM%29.md) | Loi sur l’imposition des personnes morales | LIPM | 2004-12-16 | 2020-01-01 |
 | [D 3 17](D%203%2017%20Loi%20de%20proc%C3%A9dure%20fiscale%20%28LPFisc%29.md) | Loi de procédure fiscale | LPFisc | 2002-01-01 | 2020-01-01 |
-| [D 3 17.04](D%203%2017.04%20R%C3%A8glement%20d%27application%20de%20l%27article%2034%20de%20la%20loi%20de%20proc%C3%A9dure%20fiscale%20%28RPFisc-34%29.md) | Règlement d'application de l'article 34 de la loi de procédure fiscale | RPFisc-34 | 2017-05-31 | 2018-09-04 |
 | [D 3 17.05](D%203%2017.05%20R%C3%A8glement%20d%27application%20de%20l%27article%2012%2C%20alin%C3%A9a%201%2C%20lettre%20k%2C%20de%20la%20loi%20de%20proc%C3%A9dure%20fiscale%20%28RPFisc-12%29.md) | Règlement d'application de l'article 12, alinéa 1, lettre k, de la loi de procédure fiscale | RPFisc-12 | 2018-03-24 | 2018-03-24 |
 | [D 3 18](D%203%2018%20Loi%20relative%20%C3%A0%20la%20perception%20et%20aux%20garanties%20des%20imp%C3%B4ts%20des%20personnes%20physiques%E2%80%A6%20%28LPGIP%29.md) | Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales | LPGIP | 2009-01-01 | 2018-09-04 |
 | [D 3 18.01](D%203%2018.01%20R%C3%A8glement%20relatif%20%C3%A0%20la%20perception%20et%20aux%20garanties%20des%20imp%C3%B4ts%20des%20personnes%20physiques%E2%80%A6%20%28RPGIP%29.md) | Règlement relatif à la perception et aux garanties des impôts des personnes physiques et des personnes morales | RPGIP | 2009-01-01 | 2018-09-04 |
