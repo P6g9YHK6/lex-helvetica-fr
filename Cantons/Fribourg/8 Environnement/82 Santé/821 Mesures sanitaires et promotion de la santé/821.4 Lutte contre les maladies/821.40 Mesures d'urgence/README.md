@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [821.40.15](821.40.15%20Loi%20autorisant%20la%20participation%20%C3%A0%20distance%20aux%20travaux%20du%20Grand%20Conseil%20pendant%20la%20pand%C3%A9mie%E2%80%A6.md) | Loi autorisant la participation à distance aux travaux du Grand Conseil pendant la pandémie de COVID-19 |  | 2020-05-27 | 2020-05-27 |
 | [821.40.32](821.40.32%20Ordonnance%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20l%27att%C3%A9nuation%20des%20cons%C3%A9quences%20%C3%A9conomiques%E2%80%A6.md) | Ordonnance d'application de l'ordonnance fédérale sur l'atténuation des conséquences économiques du coronavirus (COVID-19) dans le secteur de la culture |  | 2020-04-14 | 2020-06-03 |
-| [821.40.33](821.40.33%20Ordonnance%20concernant%20la%20reprise%20de%20l%27enseignement%20pr%C3%A9sentiel%20au%20sein%20des%20%C3%A9tablissements%E2%80%A6%20%28COVID-19%29%20%282020%29.md) | Ordonnance concernant la reprise de l'enseignement présentiel au sein des établissements de formation dépendant de la DICS dans le cadre de la lutte contre le coronavirus (COVID-19) |  | 2020-05-11 | 2020-05-11 |
 | [821.40.34](821.40.34%20Ordonnance%20de%20soutien%20au%20ch%C3%A2teau%20de%20Gruy%C3%A8res%20%C3%A0%20la%20suite%20du%20coronavirus%20%28COVID-19%29.md) | Ordonnance de soutien au château de Gruyères à la suite du coronavirus (COVID-19) |  | 2020-05-25 | 2020-05-25 |
 | [821.40.52](821.40.52%20Ordonnance%20modifiant%20temporairement%20certains%20d%C3%A9lais%20relevant%20de%20la%20l%C3%A9gislation%20sur%20les%20communes.md) | Ordonnance modifiant temporairement certains délais relevant de la législation sur les communes |  | 2020-05-29 | 2020-05-29 |
 | [821.40.53](821.40.53%20Ordonnance%20pour%20le%20soutien%20%C3%A0%20la%20relance%20du%20commerce%20local.md) | Ordonnance pour le soutien à la relance du commerce local |  | 2020-06-03 | 2020-06-03 |
