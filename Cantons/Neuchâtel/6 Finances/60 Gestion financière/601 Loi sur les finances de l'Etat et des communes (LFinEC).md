@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2019-09-01"
+version_date: "2020-09-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -1114,11 +1114,11 @@ L’article 30, alinéa 3, lettre c, ne s’applique pas au volume net d’inves
 
 #### Art. 81[^art_81-1] <a id="art-81"></a>
 
-<sup>1</sup> Les comptes des entités correspondant aux critères de l'article 57 font l’objet d’une consolidation au plus tard avec les comptes 2021.
+<sup>1</sup> Les comptes des entités correspondant aux critères de l'article 57 font l’objet d’une consolidation au plus tard avec les comptes 2022.
 
 <sup>2</sup> Dès l'entrée en vigueur de la présente loi et jusqu'à leur consolidation, les comptes des entités répondant aux critères de consolidation sont joints en annexe des comptes de la collectivité.
 
-[^art_81-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017
+[^art_81-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 23 juin 2020 (FO 2020 N° 28) avec effet au 1er septembre 2020 
 
 ### Autres dispositions pouvant être différées
 
@@ -1192,6 +1192,12 @@ La présente loi est soumise au référendum facultatif.
 <sup>2</sup> Le Conseil d’Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
 Loi promulguée par le Conseil d'Etat le 20 août 2014.
+
+### Modification temporaire du 26 mai 2020[^modification_temporaire_du_26_mai_202028-1]
+
+En vue de mettre en œuvre au niveau cantonal les mesures prises par la Confédération dans le cadre de la gestion de la crise liée au Covid-19, il est dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’État soumet les dépenses engagées selon l’alinéa 1, entre le 26 mai 2020 à 13h30 et le 10 août 2020 à l’accord du Grand Conseil, au cours de la session des 29 et 30 septembre 2020.
+
+[^modification_temporaire_du_26_mai_202028-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre 2020  
 
 ### ANNEXE
 
