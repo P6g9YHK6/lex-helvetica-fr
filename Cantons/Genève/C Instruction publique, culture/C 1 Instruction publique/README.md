@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 67](https://img.shields.io/badge/Actes-67-A3261F)
+![Actes: 68](https://img.shields.io/badge/Actes-68-A3261F)
 
 ## Actes
 
@@ -16,18 +16,19 @@
 | [C 1 07.0](C%201%2007.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20la%20convention%20scolaire%20romande%20%28L-CSR%29.md) | Loi autorisant le Conseil d'Etat à adhérer à la convention scolaire romande | L-CSR | 2009-02-24 | 2015-03-21 |
 | [C 1 08](C%201%2008%20Accord%20intercantonal%20sur%20la%20collaboration%20dans%20le%20domaine%20de%20la%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20%28AICPS%29.md) | Accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée | AICPS | 2011-01-01 | 2011-01-01 |
 | [C 1 08.0](C%201%2008.0%20Loi%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20adh%C3%A9rer%20%C3%A0%20l%27accord%20intercantonal%20sur%20la%20collaboration%20dans%E2%80%A6%20%28L-AICPS%29.md) | Loi autorisant le Conseil d'Etat à adhérer à l'accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée | L-AICPS | 2009-02-24 | 2015-03-21 |
-| [C 1 10](C%201%2010%20Loi%20sur%20l%E2%80%99instruction%20publique%20%28LIP%29.md) | Loi sur l’instruction publique | LIP | 2005-05-20 | 2020-07-04 |
+| [C 1 10](C%201%2010%20Loi%20sur%20l%E2%80%99instruction%20publique%20%28LIP%29.md) | Loi sur l’instruction publique | LIP | 2005-05-20 | 2020-09-02 |
 | [C 1 10.03](C%201%2010.03%20R%C3%A8glement%20d%E2%80%99application%20de%20certaines%20dispositions%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP%29.md) | Règlement d’application de certaines dispositions de la loi sur l’instruction publique | RIP | 2001-04-05 | 2020-01-01 |
 | [C 1 10.04](C%201%2010.04%20R%C3%A8glement%20d%E2%80%99application%20de%20l%E2%80%99article%20106%20de%20la%20loi%20sur%20l%E2%80%99instruction%20publique%20%28RIP-106%29.md) | Règlement d’application de l’article 106 de la loi sur l’instruction publique | RIP-106 | 2004-10-01 | 2019-11-19 |
 | [C 1 10.11](C%201%2010.11%20R%C3%A8glement%20relatif%20%C3%A0%20la%20construction%2C%20%C3%A0%20la%20r%C3%A9novation%20et%20%C3%A0%20la%20transformation%20des%20locaux%E2%80%A6%20%28RCLEP%29.md) | Règlement relatif à la construction, à la rénovation et à la transformation des locaux de l’enseignement primaire régulier et spécialisé | RCLEP | 1994-01-01 | 2018-11-07 |
 | [C 1 10.18](C%201%2010.18%20R%C3%A8glement%20relatif%20aux%20dispenses%20d%E2%80%99%C3%A2ge%20%28RDAge%29.md) | Règlement relatif aux dispenses d’âge | RDAge | 2005-08-22 | 2019-08-26 |
 | [C 1 10.21](C%201%2010.21%20R%C3%A8glement%20de%20l%E2%80%99enseignement%20primaire%20%28REP%29.md) | Règlement de l’enseignement primaire | REP | 2005-08-22 | 2019-08-26 |
-| [C 1 10.26](C%201%2010.26%20R%C3%A8glement%20du%20cycle%20d%27orientation%20%28RCO%29.md) | Règlement du cycle d'orientation | RCO | 2010-08-30 | 2018-09-04 |
-| [C 1 10.31](C%201%2010.31%20R%C3%A8glement%20de%20l%27enseignement%20secondaire%20II%20et%20tertiaire%20B%20%28REST%29.md) | Règlement de l'enseignement secondaire II et tertiaire B | REST | 2016-08-29 | 2018-08-27 |
-| [C 1 10.34](C%201%2010.34%20R%C3%A8glement%20relatif%20au%20service%20de%20l%27accueil%20de%20l%27enseignement%20secondaire%20II%20%28RSAES-II%29.md) | Règlement relatif au service de l'accueil de l'enseignement secondaire II | RSAES-II | 2016-08-29 | 2016-08-29 |
+| [C 1 10.26](C%201%2010.26%20R%C3%A8glement%20du%20cycle%20d%27orientation%20%28RCO%29.md) | Règlement du cycle d'orientation | RCO | 2010-08-30 | 2020-09-02 |
+| [C 1 10.31](C%201%2010.31%20R%C3%A8glement%20de%20l%27enseignement%20secondaire%20II%20et%20tertiaire%20B%20%28REST%29.md) | Règlement de l'enseignement secondaire II et tertiaire B | REST | 2016-08-29 | 2020-09-02 |
+| [C 1 10.32](C%201%2010.32%20R%C3%A8glement%20sur%20le%20dispositif%20sport-art-%C3%A9tudes%20%28RDSAE%29.md) | Règlement sur le dispositif sport-art-études | RDSAE | 2020-09-02 | 2020-09-02 |
+| [C 1 10.34](C%201%2010.34%20R%C3%A8glement%20relatif%20au%20service%20de%20l%27accueil%20de%20l%27enseignement%20secondaire%20II%20%28RSAES-II%29.md) | Règlement relatif au service de l'accueil de l'enseignement secondaire II | RSAES-II | 2016-08-29 | 2020-09-02 |
 | [C 1 10.35](C%201%2010.35%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20compl%C3%A9mentaire%20%C3%A0%20un%20titre%20du%20degr%C3%A9%20secondaire%20II%20dans%E2%80%A6%20%28RFCSS%29.md) | Règlement relatif à la formation complémentaire à un titre du degré secondaire II dans le domaine de la santé | RFCSS | 2017-12-20 | 2018-09-04 |
 | [C 1 10.40](C%201%2010.40%20R%C3%A8glement%20concernant%20les%20prestations%20fournies%20%C3%A0%20des%20tiers%2C%20les%20ventes%20et%20l%27octroi%20de%20dons%20par%E2%80%A6%20%28RPTEP%29.md) | Règlement concernant les prestations fournies à des tiers, les ventes et l'octroi de dons par les écoles professionnelles | RPTEP | 2005-08-06 | 2018-09-04 |
-| [C 1 10.49](C%201%2010.49%20R%C3%A8glement%20du%20centre%20de%20la%20transition%20professionnelle%20%28RCTP%29.md) | Règlement du centre de la transition professionnelle | RCTP | 2016-08-29 | 2016-08-29 |
+| [C 1 10.49](C%201%2010.49%20R%C3%A8glement%20du%20centre%20de%20formation%20pr%C3%A9-professionnelle%20%28RCFPP%29.md) | Règlement du centre de formation pré-professionnelle | RCFPP | 2016-08-29 | 2020-09-02 |
 | [C 1 10.50](C%201%2010.50%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20sant%C3%A9%20et%20social%20%28RCFPS%29.md) | Règlement du centre de formation professionnelle santé et social | RCFPS | 2005-05-26 | 2017-08-28 |
 | [C 1 10.51](C%201%2010.51%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20construction%20%28RCFPC%29.md) | Règlement du centre de formation professionnelle construction | RCFPC | 2016-08-29 | 2018-09-04 |
 | [C 1 10.52](C%201%2010.52%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20technique%20%28RCFPT%29.md) | Règlement du centre de formation professionnelle technique | RCFPT | 2016-08-29 | 2018-09-04 |
@@ -35,7 +36,7 @@
 | [C 1 10.54](C%201%2010.54%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20services%20et%20h%C3%B4tellerie-restauration%20%28RCFPSHR%29.md) | Règlement du centre de formation professionnelle services et hôtellerie / restauration | RCFPSHR | 2016-08-29 | 2016-08-29 |
 | [C 1 10.55](C%201%2010.55%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20nature%20et%20environnement%20%28RCFPNE%29.md) | Règlement du centre de formation professionnelle nature et environnement | RCFPNE | 2016-08-29 | 2017-08-28 |
 | [C 1 10.57](C%201%2010.57%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20arts%20%28RCFPA%29.md) | Règlement du centre de formation professionnelle arts | RCFPA | 2017-08-28 | 2018-09-04 |
-| [C 1 10.58](C%201%2010.58%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20commerce%20%28RCFPCom%29.md) | Règlement du centre de formation professionnelle commerce | RCFPCom | 2017-08-28 | 2018-08-27 |
+| [C 1 10.58](C%201%2010.58%20R%C3%A8glement%20du%20centre%20de%20formation%20professionnelle%20commerce%20%28RCFPCom%29.md) | Règlement du centre de formation professionnelle commerce | RCFPCom | 2017-08-28 | 2020-09-02 |
 | [C 1 10.69](C%201%2010.69%20R%C3%A8glement%20relatif%20%C3%A0%20l%27%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20pour%20adultes%20%28RECGAd%29.md) | Règlement relatif à l'école de culture générale pour adultes | RECGAd | 2016-08-29 | 2016-08-29 |
 | [C 1 10.70](C%201%2010.70%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99%C3%A9cole%20de%20culture%20g%C3%A9n%C3%A9rale%20%28RECG%29.md) | Règlement relatif à l’école de culture générale | RECG | 2005-04-02 | 2019-06-05 |
 | [C 1 10.71](C%201%2010.71%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20gymnasiale%20au%20coll%C3%A8ge%20de%20Gen%C3%A8ve%20%28RGymCG%29.md) | Règlement relatif à la formation gymnasiale au collège de Genève | RGymCG | 2005-04-02 | 2017-08-28 |
