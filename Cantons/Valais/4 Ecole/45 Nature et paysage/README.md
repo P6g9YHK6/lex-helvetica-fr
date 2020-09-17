@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 55](https://img.shields.io/badge/Actes-55-A3261F)
+![Actes: 56](https://img.shields.io/badge/Actes-56-A3261F)
 
 ## Actes
 
@@ -59,6 +59,7 @@
 | [451.351](451.351%20D%C3%A9cision%2C%20concernant%20la%20protection%20des%20biotopes%20de%20compensation%20Cleuson-Dixence%20sur%20les%20territoires%E2%80%A6.md) | Décision, concernant la protection des biotopes de compensation Cleuson-Dixence sur les territoires des communes d'Hérémence et de Nendaz deuxième série |  | 2014-04-11 | 2014-04-11 |
 | [451.352](451.352%20D%C3%A9cision%20concernant%20la%20protection%20du%20site%20mar%C3%A9cageux%20val%20de%20R%C3%A9chy%20et%20son%20bas-marais%20Ar%20du%20Tsan%E2%80%A6.md) | Décision concernant la protection du site marécageux val de Réchy et son bas-marais Ar du Tsan, commune de Mont-Noble |  | 2015-12-18 | 2015-12-18 |
 | [451.353](451.353%20D%C3%A9cision%20concernant%20la%20protection%20de%20la%20zone%20alluviale%20d%27importance%20nationale%20Feegletscher%20Nord%E2%80%A6.md) | Décision concernant la protection de la zone alluviale d'importance nationale "Feegletscher Nord", commune de Saas-Fee |  | 2018-08-31 | 2020-09-11 ([VS 2020-064](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/892/pdf_file)) |
+| [451.354](451.354%20D%C3%A9cision%20concernant%20la%20protection%20du%20site%20de%20reproduction%20des%20batraciens%20d%27importance%20nationale%E2%80%A6.md) | Décision concernant la protection du site de reproduction des batraciens d'importance nationale du Lac Noir, sur le territoire des communes de Nendaz et d’Isérables |  | 2020-09-18 | 2020-09-18 ([VS 2020-068](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/900/pdf_file)) |
 | [452.100](452.100%20D%C3%A9cision%20concernant%20la%20protection%20des%20papillons%20dans%20les%20vall%C3%A9es%20de%20Laggin.md) | Décision concernant la protection des papillons dans les vallées de Laggin |  | 1985-07-03 | 1985-07-03 |
 | [452.102](452.102%20Arr%C3%AAt%C3%A9%20concernant%20le%20ramassage%20des%20escargots.md) | Arrêté concernant le ramassage des escargots |  | 1985-04-10 | 1985-04-10 |
 | [455.1](455.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20animaux%20%28LALPA%29.md) | Loi d'application de la loi fédérale sur la protection des animaux | LALPA | 2004-01-01 | 2020-01-01 ([VS 2020-016](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/784/pdf_file)) |
