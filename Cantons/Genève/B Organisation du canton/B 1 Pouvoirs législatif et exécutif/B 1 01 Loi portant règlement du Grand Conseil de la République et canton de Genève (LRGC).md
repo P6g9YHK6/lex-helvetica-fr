@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2020-07-04"
+version_date: "2020-09-19"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -24,9 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 Toute désignation de personne, de statut ou de fonction dans la présente loi vise indifféremment l’homme ou la femme.
 
-## Titre I Organisation du Grand Conseil
-
-## Chapitre I Grand Conseil
+## Titre I Organisation du Grand Conseil Chapitre I Grand Conseil
 
 ### Art. 1 Définition <a id="art-1"></a>
 
@@ -518,9 +516,7 @@ Avant que le Grand Conseil en ait été formellement saisi, le Conseil d’Etat 
 
 ### Art. 68(65) <a id="art-68"></a>
 
-## Titre III Procédure
-
-## Chapitre I Règles générales de délibération
+## Titre III Procédure Chapitre I Règles générales de délibération
 
 ### Art. 69(87) Poursuites à raison de propos tenus devant le Grand Conseil <a id="art-69"></a>
 
@@ -893,7 +889,7 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 ### Art. 133 Deuxième débat <a id="art-133"></a>
 
-1 Le deuxième débat consiste à examiner le projet article par article. 2 Chaque article est mis aux voix. Le président peut le déclarer adopté si aucune opposition n’a été formulée. 3 Si un article modifie le texte de divers articles, l’assemblée vote séparément sur chacun de ces derniers, puis sur l’ensemble de l’article.
+1 Le deuxième débat consiste à examiner le projet article par article. 2 Chaque article est mis aux voix. Le président le déclare adopté si aucune opposition n’a été formulée sous la forme d’un amendement. (137) 3 Si un article modifie le texte de divers articles, l’assemblée vote séparément sur chacun de ces derniers, puis sur l’ensemble de l’article.
 
 ### Art. 134 Troisième débat <a id="art-134"></a>
 
@@ -1155,9 +1151,7 @@ Le Grand Conseil publie sur son site Internet les décisions de l’autorité ju
 - a) par les originaux des textes adoptés par le Grand Conseil;
 - b) par toutes autres pièces dignes d’être conservées. 2 Après 10 ans, ces registres sont déposés aux Archives d’Etat de Genève (103).
 
-## Titre IV Commissions
-
-## Chapitre I Règles générales
+## Titre IV Commissions Chapitre I Règles générales
 
 ### Art. 179 Nomination <a id="art-179"></a>
 
@@ -1894,3 +1888,5 @@ Modifications :
 135\. n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1
 
 136\. n.t. : 29A/2a 27.02.2020 04.07.2020
+
+137\. n.t. : 133/2 26.06.2020 19.09.2020
