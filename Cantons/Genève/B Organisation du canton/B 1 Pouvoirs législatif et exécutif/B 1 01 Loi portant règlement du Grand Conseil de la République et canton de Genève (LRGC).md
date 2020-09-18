@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2020-07-04"
+version_date: "2020-09-19"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -935,7 +935,7 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 ##### Art. 133 Deuxième débat <a id="art-133"></a>
 
-1 Le deuxième débat consiste à examiner le projet article par article. 2 Chaque article est mis aux voix. Le président peut le déclarer adopté si aucune opposition n’a été formulée. 3 Si un article modifie le texte de divers articles, l’assemblée vote séparément sur chacun de ces derniers, puis sur l’ensemble de l’article.
+1 Le deuxième débat consiste à examiner le projet article par article. 2 Chaque article est mis aux voix. Le président le déclare adopté si aucune opposition n’a été formulée sous la forme d’un amendement. (137) 3 Si un article modifie le texte de divers articles, l’assemblée vote séparément sur chacun de ces derniers, puis sur l’ensemble de l’article.
 
 ##### Art. 134 Troisième débat <a id="art-134"></a>
 
@@ -1978,3 +1978,5 @@ Modifications :
 135\. n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1
 
 136\. n.t. : 29A/2a 27.02.2020 04.07.2020
+
+137\. n.t. : 133/2 26.06.2020 19.09.2020
