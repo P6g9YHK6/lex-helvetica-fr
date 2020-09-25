@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [442.132.1](442.132.1%20R%C3%A8glement%20d%27organisation%20de%20la%20fondation%20Pro%20Helvetia.md) | Règlement d'organisation du 23 novembre 2011 de la fondation Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RO 2011 5875](https://fedlex.data.admin.ch/eli/oc/2011/814)) |
 | [442.132.2](442.132.2%20Ordonnance%20sur%20les%20subventions%20de%20la%20fondation%20Pro%20Helvetia.md) | Ordonnance du 23 novembre 2011 sur les subventions de la fondation Pro Helvetia |  | 2012-01-01 | 2012-01-01 ([RO 2011 5883](https://fedlex.data.admin.ch/eli/oc/2011/815)) |
 | [442.132.3](442.132.3%20Ordonnance%20du%20Conseil%20de%20fondation%20sur%20le%20personnel%20de%20la%20fondation%20Pro%20Helvetia%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 27 octobre 2011 du Conseil de fondation sur le personnel de la fondation Pro Helvetia (Ordonnance sur le personnel de Pro Helvetia) |  | 2012-01-01 | 2012-01-01 ([RO 2011 5629](https://fedlex.data.admin.ch/eli/oc/2011/790)) |
+| [442.15](442.15%20Ordonnance%20sur%20les%20mesures%20dans%20le%20domaine%20de%20la%20culture%20pr%C3%A9vues%20par%E2%80%A6%20%28Ordonnance%20COVID-19%20culture%29.md) | Ordonnance du 14 octobre 2020 sur les mesures dans le domaine de la culture prévues par la loi COVID-19 (Ordonnance COVID-19 culture) |  | 2020-09-26 | 2020-09-26 ([RO 2020 4147](https://fedlex.data.admin.ch/eli/oc/2020/759)) |
