@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2019-12-21"
+version_date: "2020-10-17"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -526,11 +526,11 @@ Les membres du Conseil d’Etat exercent librement leur mandat. Ils rendent publ
 
 ### Art. 105 Collégialité et présidence <a id="art-105"></a>
 
-1 Le Conseil d’Etat est une autorité collégiale. 2 Il désigne parmi ses membres une présidente ou un président pour la durée de la législature.
+1 Le Conseil d’Etat est une autorité collégiale. 2 Il nomme chaque année parmi ses membres sa présidente ou son président et sa vice-présidente ou son vice-président. (9) 3 Ces mandats ne sont pas renouvelables l’année suivante. La présidente ou le président sortant n’est pas éligible à la vice-présidence l’année suivante. (9)
 
 ### Art. 106 Départements <a id="art-106"></a>
 
-1 Le Conseil d’Etat organise l’administration cantonale en départements et la dirige. 2 Toute modification de la composition des départements est soumise pour approbation au Grand Conseil. Ce dernier se détermine par voie de résolution à la séance qui suit la proposition du Conseil d’Etat. 3 La présidente ou le président du Conseil d’Etat dirige le département présidentiel. Ce département est chargé notamment des relations extérieures, des relations avec la Genève internationale et de la cohérence de l’action gouvernementale.
+1 Le Conseil d’Etat organise l’administration cantonale en départements et la dirige. 2 Toute modification de la composition des départements est soumise pour approbation au Grand Conseil. Ce dernier se détermine par voie de résolution à la séance qui suit la proposition du Conseil d’Etat.
 
 ## Section 4 Compétences
 
@@ -782,7 +782,11 @@ L’Etat administre, conserve, protège et développe le patrimoine public.
 
 ### Art. 155 Fiscalité <a id="art-155"></a>
 
-1 Les principes régissant le régime fiscal sont la légalité, l’universalité, l’égalité et la capacité économique. 2 Les impôts des personnes physiques sont conçus de manière à ménager les personnes économiquement faibles, à maintenir la volonté d’exercer une activité lucrative et à encourager la prévoyance individuelle. 3 Les impôts des personnes morales sont conçus de manière à préserver leur compétitivité, en prenant en considération les efforts qu’elles entreprennent pour maintenir et développer le plein emploi. 4 L’Etat lutte contre la fraude, la soustraction et l’escroquerie fiscales.
+1 Les principes régissant le régime fiscal sont la légalité, l’universalité, l’égalité et la capacité économique. 2 Les impôts des personnes physiques sont conçus de manière à ménager les personnes économiquement faibles, à maintenir la volonté d’exercer une activité lucrative et à encourager la prévoyance individuelle. 3 Les impôts des personnes morales sont conçus de manière à préserver leur compétitivité, en prenant en considération les efforts qu’elles entreprennent pour maintenir et développer le plein emploi. 4 L'Etat agit en faveur de la réduction de la concurrence fiscale intercantonale. (10) 5 L’Etat lutte contre la fraude, la soustraction et l’escroquerie fiscales. (10) 6 La mise en œuvre cantonale des réformes fédérales de la fiscalité obéit aux principes suivants :
+
+- a) préservation du financement des services publics et des prestations à la population;
+- b) maintien du niveau des recettes fiscales cantonales et communales;
+- c) renforcement de la progressivité de l'impôt.(10)
 
 ### Art. 156 Frein à l’endettement <a id="art-156"></a>
 
@@ -875,6 +879,10 @@ Les autorités cantonales s’opposent par tous les moyens à leur disposition e
 ### Art. 174 Etablissements publics médicaux <a id="art-174"></a>
 
 1 Les établissements médicaux de droit public fournissent, selon leurs spécificités, des prestations de soins, d’enseignement et de recherche. 2 Le déficit d’exploitation des établissements médicaux de droit public est couvert par une subvention portée chaque année au budget de l’Etat.
+
+### Art. 174A(8) Institution de maintien, d’aide et de soins à domicile (IMAD) <a id="art-174a"></a>
+
+1 L’Institution de maintien, d’aide et de soins à domicile (IMAD), de droit public, assure des prestations pour le maintien à domicile et l’autonomie des personnes. 2 Le déficit d’exploitation de l’IMAD est couvert par une subvention portée chaque année au budget de l’Etat.
 
 ### Art. 175 Libre choix <a id="art-175"></a>
 
@@ -1149,7 +1157,9 @@ L’article 131 s’applique par analogie au contrôle et à l’audit internes,
 
 Au plus tard 30 jours avant l’entrée en vigueur de la présente constitution, le Conseil d’Etat arrête le nombre de signatures requis pour l’aboutissement d’une initiative ou d’une demande de référendum conformément aux articles 56, alinéa 1, 57, alinéa 1, 67, alinéa 1, 71, alinéa 1, et 77, alinéa 1.
 
-### Art. 232 Disposition transitoire ad art. 81, al. 2, et art. 102, al. 2 (date des élections cantonales) <a id="art-232"></a>
+### Art. 232 Disposition transitoire ad art. 81, al. 2, et art. 102, al. 2 <a id="art-232"></a>
+
+## (date des élections cantonales)
 
 1 L’élection du Grand Conseil et le premier tour de l’élection du Conseil d’Etat ont lieu en octobre 2013, à l’issue de la législature en cours. 2 Les élections suivantes ont lieu entre le mois de mars et le mois de mai 2018.
 
@@ -1183,4 +1193,4 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
 ## Modifications et commentaire :
 
-## a. ad 229/2, 231 : (autre date d’entrée en vigueur) 14.10.2012 14.10.2012 1. n.t. : 222/2 28.02.2016 30.03.2016 2. n. : 192A 05.06.2016 02.07.2016 3. n.t. : 55/5 25.09.2016 22.10.2016 4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 24.09.2017 21.10.2017 5. n.t. : 216 19.05.2019 15.06.2019 6. n. : (d. : 187/2-3 >> 187/3-4) 187/2 24.11.2019 21.12.2019 7. n. : 191A 24.11.2019 21.12.2019
+## a. ad 229/2, 231 : (autre date d’entrée en vigueur) 14.10.2012 14.10.2012 1. n.t. : 222/2 28.02.2016 30.03.2016 2. n. : 192A 05.06.2016 02.07.2016 3. n.t. : 55/5 25.09.2016 22.10.2016 4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 24.09.2017 21.10.2017 5. n.t. : 216 19.05.2019 15.06.2019 6. n. : (d. : 187/2-3 >> 187/3-4) 187/2 24.11.2019 21.12.2019 7. n. : 191A 24.11.2019 21.12.2019 8. n. : 174A 27.09.2020 17.10.2020 9. n. : 105/3; n.t. : 105/2; a. : 106/3 27.09.2020 17.10.2020 10. n. : (d. : 155/4 >> 155/5) 155/4, 155/6 27.09.2020 17.10.2020
