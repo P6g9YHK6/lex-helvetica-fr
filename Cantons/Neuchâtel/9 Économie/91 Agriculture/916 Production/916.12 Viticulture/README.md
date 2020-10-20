@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [916.120.11](916.120.11%20Arr%C3%AAt%C3%A9%20sur%20l%27organisation%20et%20le%20fonctionnement%20d%27une%20commission%20de%20d%C3%A9gustation%20des%20vins%E2%80%A6%20%28AOC%29.md) | Arrêté sur l'organisation et le fonctionnement d'une commission de dégustation des vins d'appellation d'origine contrôlée (AOC) |  | 2002-03-01 | 2013-08-01 |
 | [916.120.5](916.120.5%20Arr%C3%AAt%C3%A9%20sur%20l%27organisation%20et%20le%20fonctionnement%20d%27une%20commission%20d%27experts%20en%20mati%C3%A8re%20de%20cadastre%E2%80%A6.md) | Arrêté sur l'organisation et le fonctionnement d'une commission d'experts en matière de cadastre viticole |  | 1999-06-21 | 2013-08-01 |
 | [916.120.6](916.120.6%20Arr%C3%AAt%C3%A9%20relatif%20au%20blocage-financement%20des%20vins%20issus%20de%20la%20r%C3%A9colte%202019.md) | Arrêté relatif au blocage-financement des vins issus de la récolte 2019 |  | 2013-11-01 | 2020-04-08 |
+| [916.120.60](916.120.60%20Arr%C3%AAt%C3%A9%20relatif%20au%20blocage%20financement%20des%20vins%20issus%20de%20la%20r%C3%A9colte%202020.md) | Arrêté relatif au blocage financement des vins issus de la récolte 2020 |  | 2020-10-21 | 2020-10-21 |
