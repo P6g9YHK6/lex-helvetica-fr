@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2020-07-18"
+version_date: "2020-10-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -139,7 +139,7 @@ Les fournisseurs de prestations et leurs associations ont l’obligation de comm
 
 #### Art. 16B(26) Liste hospitalière <a id="art-16b"></a>
 
-1 Le Conseil d'Etat établit la liste hospitalière conformément à la législation fédérale et cantonale. 2 Tout établissement hospitalier, qu’il soit public ou privé, y compris les maisons de naissance, remplissant les exigences posées par l’article 39, alinéa 1, lettres a à c, LAMal, est susceptible d’être pris en considération lors de l’établissement de la liste hospitalière. 3 La liste hospitalière garantit une offre suffisante de prestations par rapport aux besoins des habitants du canton en matière d'hospitalisation. Elle tient compte :
+1 Le Conseil d'Etat établit la liste hospitalière conformément à la législation fédérale et cantonale. 2 Tout établissement hospitalier, qu’il soit public ou privé, y compris les maisons de naissance, remplissant les exigences posées par l’article 39, alinéa 1, lettres a à c et f, LAMal, est susceptible d’être pris en considération lors de l’établissement de la liste hospitalière.(37) 3 La liste hospitalière garantit une offre suffisante de prestations par rapport aux besoins des habitants du canton en matière d'hospitalisation. Elle tient compte :
 
 - a) des besoins couverts par l'offre des hôpitaux ne figurant pas sur la liste;
 - b) des besoins couverts par l'offre des hôpitaux hors canton;
@@ -152,17 +152,19 @@ Les fournisseurs de prestations et leurs associations ont l’obligation de comm
 - c) garantir une qualité dans la fourniture de ses prestations et répondre aux recommandations en la matière, notamment traiter un nombre suffisant de cas par discipline médicale;
 - d) assurer le caractère économique et l'efficience des prestations qu'il fournit;
 - e) assurer la sécurité des patients;
-- f) conclure avec l'Etat un mandat de prestations.
+- f) conclure avec l'Etat un mandat de prestations;
+- g) admettre, dans le cadre des prestations pour lesquelles le cofinancement de l’Etat est demandé en vertu de la planification hospitalière cantonale, au minimum 50% de patients au bénéfice de la seule assurance obligatoire des soins. Les modalités sont précisées dans les mandats de prestations;(37)
+- h) s’affilier à la communauté de référence prévue par la législation fédérale sur le dossier électronique du patient désignée par le canton. (37)
 
 #### Art. 16C(26) Mandats de prestations <a id="art-16c"></a>
 
-1 Le Conseil d'Etat conclut des mandats de prestations avec les établissements sélectionnés pour figurer sur la liste hospitalière. 2 Ces mandats fixent les engagements de l'Etat et ceux des établissements répertoriés. Ils mentionnent notamment le nombre de cas par établissement et les modalités de révision des mandats. 3 Pour pouvoir conclure un mandat de prestations, un établissement doit s'engager à remplir les exigences suivantes :
+1 Le Conseil d'Etat conclut des mandats de prestations avec les établissements sélectionnés pour figurer sur la liste hospitalière. 2 Ces mandats fixent les engagements de l'Etat et ceux des établissements répertoriés. Ils mentionnent notamment les missions médicales attribuées par établissement et les modalités de révision des mandats.(36) 3 Pour pouvoir conclure un mandat de prestations, un établissement doit s'engager à remplir les exigences suivantes :
 
 - a) assurer l'accès des patients au traitement dans un délai utile;
 - b) garantir une couverture des besoins prioritaires de la population, notamment en cas d'épidémies et de catastrophes;
-- c) accepter tout malade en fonction des volumes planifiés et attribués;
+- c) accepter tout malade dans les missions médicales attribuées, en fonction des disponibilités de l’établissement; (36)
 - d) transmettre au département chargé de la santé les statistiques et autres instruments de mesure de son activité médicale dans le domaine de la LAMal;
-- e) fournir, annuellement, pour la part définie par le mandat de prestations, et conformément aux exigences des organismes financeurs, un décompte détaillé des recettes et dépenses d’exploitation et les états financiers y relatifs;
+- e) fournir, annuellement, l’intégralité de sa comptabilité analytique, certifiée selon les exigences de la faîtière des établissements hospitaliers; (36)
 - f) disposer d'un service d'urgence et/ou d'une permanence médicale, selon la planification des besoins le cas échéant, et appliquer la charte du réseau des urgences genevois (RUG);
 - g) respecter les conditions de travail telles que prévues dans les lois, les règlements et/ou les conventions collectives de travail applicables en la matière, s'agissant notamment du salaire, de l'horaire de travail ou des prestations sociales;
 - h) former du personnel de santé en fonction de ses capacités;
@@ -176,13 +178,13 @@ Les fournisseurs de prestations et leurs associations ont l’obligation de comm
 - b) l'établissement ne remplit pas ou remplit incorrectement son mandat;
 - c) la participation financière a été indûment versée notamment sur la base d'un état de fait inexact ou incomplet.
 
-#### Art. 16E(26) Coûts d'utilisation des immobilisations et investissements <a id="art-16e"></a>
+#### Art. 16E(26) Investissements(36) <a id="art-16e"></a>
 
-1 La part des forfaits dévolue au financement des coûts d'utilisation des immobilisations doit faire l'objet d'un décompte détaillé. 2 Les éventuels montants mis en réserve en vue de l'acquisition d'investissements futurs doivent apparaître séparément au bilan. Ils ne peuvent être utilisés par l'établissement que pour financer des équipements conformes au but et aux objectifs visés par le mandat de prestations. 3 Tout investissement structurel et/ou lié à l’acquisition de grands appareils, projeté et qui est en rapport avec l'activité définie par les mandats de prestations, doit préalablement faire l'objet d’un rapport soumis au département chargé de la santé pour approbation de la prise en compte de cet investissement dans le calcul du coût de la prestation.
+1 Les éventuels montants mis en réserve en vue de l'acquisition d'investissements futurs doivent apparaître séparément au bilan. Ils ne peuvent être utilisés par l'établissement que pour financer des équipements conformes au but et aux objectifs visés par le mandat de prestations.(36) 2 Tout investissement structurel et/ou lié à l’acquisition de grands appareils, projeté et qui est en rapport avec l'activité définie par les mandats de prestations, doit préalablement faire l'objet d’un rapport soumis au département chargé de la santé pour approbation de la prise en compte de cet investissement dans le calcul du coût de la prestation.(36)
 
 #### Art. 16F(26) Prise en charge des coûts <a id="art-16f"></a>
 
-1 Les prestations hospitalières faisant l'objet d'un mandat de prestations sont rémunérées selon les structures tarifaires uniformes instaurées à l'échelon national. 2 Le canton cofinance les prestations réalisées. A cette fin, le Conseil d'Etat fixe, au plus tard 9 mois avant le début de l'année civile, la part cantonale de financement au sens de l'article 49a LAMal.
+1 Les prestations hospitalières faisant l'objet d'un mandat de prestations sont rémunérées selon les structures tarifaires uniformes instaurées à l'échelon national. 2 Le canton cofinance les prestations réalisées. A cette fin, le Conseil d’Etat fixe, au plus tard 9 mois avant le début de l’année civile, la part cantonale de financement au sens de l’article 49a LAMal. Il ne cofinance toutefois les prestations en faveur des assurés disposant d’une couverture d’assurance complémentaire privée que lorsque l’obligation d’admettre de l’article 16B, alinéa 5, lettre g, de la présente loi est respectée.(37)
 
 #### Art. 16G(26) Prestations d'intérêt général <a id="art-16g"></a>
 
@@ -495,9 +497,15 @@ n.t. : section 5 du chap. III, 10, 11, 31; a. : 23A/5
 | 28. n. : 40/1s, 40/1t, 40/1u; n.t. : 39/1 | 12.10.2012 | 08.12.2012 |
 |---|---|---|
 | 29. n.t. : 21/2 | 05.06.2014 | 06.09.2014 |
-| 30. n. : 22/9; n.t. : 22/6 | 18.12.2014 | 01.07.2015 |
+| 30. n. : 22/9; n.t. : 22/6 | 18.12.2014 | 01.07.2016 |
 | 31. n.t. : 39/1 | 15.10.2015 | 19.12.2015 |
 | 32. n.t. : 21, 22 | 23.11.2017 | 27.01.2018 |
 | 33. n.t. : rectification selon 7C/1, B 2 05 (25/2) | 04.09.2018 | 04.09.2018 |
 | 34. n.t. : 21, 22, 24A/2 | 19.05.2019 | 01.01.2020 |
 | 35. n.t. : 27/b | 13.03.2020 | 18.07.2020 |
+| 36. n.t. : 16C/2 phr. 2, 16C/3c, 16C/3e, 16E (note); | 28.08.2020 | 31.10.2020 |
+
+a. : 16E/1 (d. : 16E/2-3 >> 16E/1-2)
+
+| 37. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2 | 28.08.2020 | 31.10.2020 |
+|---|---|---|
