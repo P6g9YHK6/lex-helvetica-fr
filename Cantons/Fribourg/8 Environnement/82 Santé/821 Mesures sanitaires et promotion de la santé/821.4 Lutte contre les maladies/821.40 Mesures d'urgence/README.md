@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [821.40.22](821.40.22%20Ordonnance%20d%C3%A9clarant%20la%20situation%20extraordinaire%20%C3%A0%20l%27%C3%A9chelon%20cantonal.md) | Ordonnance déclarant la situation extraordinaire à l'échelon cantonal |  | 2020-10-30 | 2020-10-30 |
 | [821.40.32](821.40.32%20Ordonnance%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20l%27att%C3%A9nuation%20des%20cons%C3%A9quences%20%C3%A9conomiques%E2%80%A6.md) | Ordonnance d'application de l'ordonnance fédérale sur l'atténuation des conséquences économiques du coronavirus (COVID-19) dans le secteur de la culture |  | 2020-04-14 | 2020-09-11 |
 | [821.40.34](821.40.34%20Ordonnance%20de%20soutien%20au%20ch%C3%A2teau%20de%20Gruy%C3%A8res%20%C3%A0%20la%20suite%20du%20coronavirus%20%28COVID-19%29.md) | Ordonnance de soutien au château de Gruyères à la suite du coronavirus (COVID-19) |  | 2020-05-25 | 2020-05-25 |
+| [821.40.35](821.40.35%20Ordonnance%20relative%20aux%20mesures%20du%20plan%20de%20relance%20pour%20contrer%20les%20effets%20du%20coronavirus%20relevant%E2%80%A6.md) | Ordonnance relative aux mesures du plan de relance pour contrer les effets du coronavirus relevant de la Direction de l'instruction publique, de la culture et du sport |  | 2020-11-01 | 2020-11-01 |
 | [821.40.52](821.40.52%20Ordonnance%20modifiant%20temporairement%20certains%20d%C3%A9lais%20relevant%20de%20la%20l%C3%A9gislation%20sur%20les%20communes.md) | Ordonnance modifiant temporairement certains délais relevant de la législation sur les communes |  | 2020-05-29 | 2020-09-11 |
 | [821.40.53](821.40.53%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEL%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien à l'économie locale et de proximité | OMEL COVID-19 | 2020-06-03 | 2020-09-11 |
 | [821.40.61](821.40.61%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20%C3%A0%20la%20suite%20du%20coronavirus%20%28OME%20COVID-19%29.md) | Ordonnance sur les mesures économiques à la suite du coronavirus | OME COVID-19 | 2020-03-13 | 2020-09-11 |
