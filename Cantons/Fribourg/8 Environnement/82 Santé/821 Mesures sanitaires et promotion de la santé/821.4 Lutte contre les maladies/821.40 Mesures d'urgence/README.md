@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [821.40.11](821.40.11%20Loi%20approuvant%20les%20mesures%20urgentes%20du%20Conseil%20d%27Etat%20visant%20%C3%A0%20surmonter%20l%27%C3%A9pid%C3%A9mie%20de%20COVID-19.md) | Loi approuvant les mesures urgentes du Conseil d'Etat visant à surmonter l'épidémie de COVID-19 |  | 2020-11-06 | 2020-11-06 ([FR 2020_138](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6245/pdf_file)) |
 | [821.40.12](821.40.12%20Loi%20compl%C3%A9tant%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28LMEI%20COVID-19%29.md) | Loi complétant les mesures économiques destinées à lutter contre les effets du coronavirus pour les entrepreneurs et entrepreneuses et les indépendants et indépendantes | LMEI COVID-19 | 2020-11-06 | 2020-11-06 |
 | [821.40.15](821.40.15%20Ordonnance%20parlementaire%20sur%20la%20participation%20%C3%A0%20distance%20aux%20d%C3%A9bats%20et%20le%20vote%20%C3%A0%20distance%20pendant%E2%80%A6.md) | Ordonnance parlementaire sur la participation à distance aux débats et le vote à distance pendant la pandémie COVID-19 |  | 2020-05-27 | 2020-05-27 |
 | [821.40.22](821.40.22%20Ordonnance%20d%C3%A9clarant%20la%20situation%20extraordinaire%20%C3%A0%20l%27%C3%A9chelon%20cantonal.md) | Ordonnance déclarant la situation extraordinaire à l'échelon cantonal |  | 2020-10-30 | 2020-10-30 |
