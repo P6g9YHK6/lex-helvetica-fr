@@ -2,12 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [821.40.12](821.40.12%20Loi%20compl%C3%A9tant%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28LMEI%20COVID-19%29.md) | Loi complétant les mesures économiques destinées à lutter contre les effets du coronavirus pour les entrepreneurs et entrepreneuses et les indépendants et indépendantes | LMEI COVID-19 | 2020-11-06 | 2020-11-06 |
 | [821.40.15](821.40.15%20Ordonnance%20parlementaire%20sur%20la%20participation%20%C3%A0%20distance%20aux%20d%C3%A9bats%20et%20le%20vote%20%C3%A0%20distance%20pendant%E2%80%A6.md) | Ordonnance parlementaire sur la participation à distance aux débats et le vote à distance pendant la pandémie COVID-19 |  | 2020-05-27 | 2020-05-27 |
 | [821.40.22](821.40.22%20Ordonnance%20d%C3%A9clarant%20la%20situation%20extraordinaire%20%C3%A0%20l%27%C3%A9chelon%20cantonal.md) | Ordonnance déclarant la situation extraordinaire à l'échelon cantonal |  | 2020-10-30 | 2020-10-30 |
 | [821.40.32](821.40.32%20Ordonnance%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20l%27att%C3%A9nuation%20des%20cons%C3%A9quences%20%C3%A9conomiques%E2%80%A6.md) | Ordonnance d'application de l'ordonnance fédérale sur l'atténuation des conséquences économiques du coronavirus (COVID-19) dans le secteur de la culture |  | 2020-04-14 | 2020-09-11 |
@@ -22,6 +23,7 @@
 | [821.40.65](821.40.65%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28MEM%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus dans le domaine des médias | MEM COVID-19 | 2020-05-08 | 2020-09-11 |
 | [821.40.66](821.40.66%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEF%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien à l'orientation et à la formation professionnelle | OMEF COVID-19 | 2020-06-03 | 2020-09-11 |
 | [821.40.67](821.40.67%20Ordonnance%20compl%C3%A9tant%20provisoirement%20le%20r%C3%A8glement%20de%20formation%20ETC%20%28Ordonnance%20provisoire%20ETC%29.md) | Ordonnance complétant provisoirement le règlement de formation ETC | Ordonnance provisoire ETC | 2020-06-03 | 2020-06-03 |
+| [821.40.68](821.40.68%20Ordonnance%20relative%20aux%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEI%20COVID-19%29.md) | Ordonnance relative aux mesures économiques destinées à lutter contre les effets du coronavirus pour les entrepreneurs et entrepreneuses et les indépendants et indépendantes | OMEI COVID-19 | 2020-11-06 | 2020-11-06 |
 | [821.40.72](821.40.72%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEP%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien aux personnes nouvellement précarisées et à risque de pauvreté | OMEP COVID-19 | 2020-06-01 | 2020-09-11 |
 | [821.40.73](821.40.73%20Ordonnance%20relative%20aux%20mesures%20cantonales%20destin%C3%A9es%20%C3%A0%20lutter%E2%80%A6%20%28OE%20COVID-19%20situation%20particuli%C3%A8re%29.md) | Ordonnance relative aux mesures cantonales destinées à lutter contre l'épidémie de COVID-19 en situation particulière | OE COVID-19 situation particulière | 2020-07-20 | 2020-10-17 |
 | [821.40.74](821.40.74%20Ordonnance%20relative%20aux%20mesures%20de%20pr%C3%A9servation%20de%20la%20capacit%C3%A9%20sanitaire%20dans%20le%20cadre%E2%80%A6%20%28OMPCS%29.md) | Ordonnance relative aux mesures de préservation de la capacité sanitaire dans le cadre de la lutte contre le coronavirus | OMPCS | 2020-10-29 | 2020-10-29 |
