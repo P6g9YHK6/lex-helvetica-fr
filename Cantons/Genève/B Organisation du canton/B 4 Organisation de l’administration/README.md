@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -16,7 +16,7 @@
 | [B 4 20.03](B%204%2020.03%20R%C3%A8glement%20de%20la%20centrale%20commune%20d%27achats%20%28RCCA%29.md) | Règlement de la centrale commune d'achats | RCCA | 2004-01-29 | 2020-10-06 |
 | [B 4 23](B%204%2023%20Loi%20sur%20l%E2%80%99administration%20en%20ligne%20%28LAeL%29.md) | Loi sur l’administration en ligne | LAeL | 2019-07-03 | 2019-07-03 |
 | [B 4 23.01](B%204%2023.01%20R%C3%A8glement%20sur%20l%E2%80%99administration%20en%20ligne%20%28RAeL%29.md) | Règlement sur l’administration en ligne | RAeL | 2019-07-03 | 2019-07-03 |
-| [B 4 23.03](B%204%2023.03%20R%C3%A8glement%20sur%20l%27organisation%20et%20la%20gouvernance%20des%20syst%C3%A8mes%20d%27information%20et%20de%20communication%20%28ROGSIC%29.md) | Règlement sur l'organisation et la gouvernance des systèmes d'information et de communication | ROGSIC | 2011-04-14 | 2019-09-04 |
+| [B 4 23.03](B%204%2023.03%20R%C3%A8glement%20sur%20l%27organisation%20et%20la%20gouvernance%20des%20syst%C3%A8mes%20d%27information%20et%20de%20communication%20%28ROGSIC%29.md) | Règlement sur l'organisation et la gouvernance des systèmes d'information et de communication | ROGSIC | 2011-04-14 | 2020-11-11 |
 | [B 4 25.04](B%204%2025.04%20R%C3%A8glement%20concernant%20les%20inventaires%20et%20l%E2%80%99assurance-incendie%20des%20biens%20de%20l%E2%80%99Etat%20%28RInv%29.md) | Règlement concernant les inventaires et l’assurance-incendie des biens de l’Etat | RInv | 2004-01-29 | 2018-11-15 |
 | [B 4 30.08](B%204%2030.08%20R%C3%A8glement%20concernant%20la%20protection%20de%20la%20sant%C3%A9%20et%20la%20s%C3%A9curit%C3%A9%20du%20travail%20au%20sein%E2%80%A6%20%28RPST%29.md) | Règlement concernant la protection de la santé et la sécurité du travail au sein de l'administration cantonale | RPST | 1999-08-05 | 2018-09-04 |
 | [B 4 36](B%204%2036%20Loi%20relative%20au%20syst%C3%A8me%20d%E2%80%99information%20du%20territoire%20%C3%A0%20Gen%C3%A8ve%20%28LSITG%29.md) | Loi relative au système d’information du territoire à Genève | LSITG | 2001-09-01 | 2014-02-01 |
@@ -24,4 +24,5 @@
 | [B 4 38](B%204%2038%20Loi%20sur%20la%20publicit%C3%A9%20relative%20aux%20biens%20immobiliers%20des%20personnes%20morales%20de%20droit%20public%20%28LPBI%29.md) | Loi sur la publicité relative aux biens immobiliers des personnes morales de droit public | LPBI | 2002-03-01 | 2010-08-31 |
 | [B 4 40](B%204%2040%20Loi%20sur%20la%20statistique%20publique%20cantonale%20%28LStat%29.md) | Loi sur la statistique publique cantonale | LStat | 2001-08-16 | 2018-05-01 |
 | [B 4 40.01](B%204%2040.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20sur%20la%20statistique%20publique%20cantonale%20%28RStat%29.md) | Règlement d’exécution de la loi sur la statistique publique cantonale | RStat | 2002-03-01 | 2018-03-07 |
+| [B 4 40.03](B%204%2040.03%20R%C3%A8glement%20relatif%20%C3%A0%20la%20mise%20en%20%C5%93uvre%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20le%20registre%20f%C3%A9d%C3%A9ral%E2%80%A6%20%28RRegBL%29.md) | Règlement relatif à la mise en œuvre de la législation fédérale sur le registre fédéral des bâtiments et des logements | RRegBL | 2020-11-11 | 2020-11-11 |
 | [B 4 40.05](B%204%2040.05%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20requis%20pour%20les%20prestations%20de%20l%E2%80%99office%20cantonal%E2%80%A6%20%28REmStat%29.md) | Règlement sur les émoluments requis pour les prestations de l’office cantonal de la statistique | REmStat | 1993-07-01 | 2018-09-04 |
