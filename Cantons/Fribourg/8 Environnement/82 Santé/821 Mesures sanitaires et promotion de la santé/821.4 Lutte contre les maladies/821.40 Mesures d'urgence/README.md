@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -19,7 +19,7 @@
 | [821.40.53](821.40.53%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEL%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien à l'économie locale et de proximité | OMEL COVID-19 | 2020-06-03 | 2020-09-11 |
 | [821.40.61](821.40.61%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20%C3%A0%20la%20suite%20du%20coronavirus%20%28OME%20COVID-19%29.md) | Ordonnance sur les mesures économiques à la suite du coronavirus | OME COVID-19 | 2020-03-13 | 2020-09-11 |
 | [821.40.62](821.40.62%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28MET%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus dans le domaine du tourisme | MET COVID-19 | 2020-04-01 | 2020-09-11 |
-| [821.40.63](821.40.63%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEB%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien aux loyers ou fermages de locaux commerciaux | OMEB COVID-19 | 2020-04-24 | 2020-09-11 |
+| [821.40.63](821.40.63%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMECR%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien aux cas de rigueur | OMECR COVID-19 | 2020-04-24 | 2020-11-16 |
 | [821.40.64](821.40.64%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OME-entreprises%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien et du conseil aux entreprises | OME-entreprises COVID-19 | 2020-04-24 | 2020-09-11 |
 | [821.40.65](821.40.65%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28MEM%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus dans le domaine des médias | MEM COVID-19 | 2020-05-08 | 2020-09-11 |
 | [821.40.66](821.40.66%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEF%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien à l'orientation et à la formation professionnelle | OMEF COVID-19 | 2020-06-03 | 2020-09-11 |
@@ -30,3 +30,5 @@
 | [821.40.74](821.40.74%20Ordonnance%20relative%20aux%20mesures%20de%20pr%C3%A9servation%20de%20la%20capacit%C3%A9%20sanitaire%20dans%20le%20cadre%E2%80%A6%20%28OMPCS%29.md) | Ordonnance relative aux mesures de préservation de la capacité sanitaire dans le cadre de la lutte contre le coronavirus | OMPCS | 2020-10-29 | 2020-10-29 |
 | [821.40.81](821.40.81%20Ordonnance%20sur%20les%20mesures%20urgentes%20et%20temporaires%20en%20mati%C3%A8re%20fiscale%20pour%20ma%C3%AEtriser%20la%20crise%E2%80%A6.md) | Ordonnance sur les mesures urgentes et temporaires en matière fiscale pour maîtriser la crise du coronavirus |  | 2020-04-06 | 2020-04-06 |
 | [821.40.82](821.40.82%20Ordonnance%20relative%20%C3%A0%20la%20suspension%20des%20int%C3%A9r%C3%AAts%20moratoires%20sur%20les%20acomptes%20per%C3%A7us%20pour%20la%20p%C3%A9riode%E2%80%A6.md) | Ordonnance relative à la suspension des intérêts moratoires sur les acomptes perçus pour la période fiscale 2020 |  | 2020-01-01 | 2020-01-01 |
+| [821.40.91](821.40.91%20Ordonnance%20sur%20les%20mesures%20d%27accompagnement%20pour%20les%20%C3%A9tablissements%20contraints%E2%80%A6%20%28OMAF%20COVID-19%29.md) | Ordonnance sur les mesures d'accompagnement pour les établissements contraints à la fermeture lors de la deuxième vague de coronavirus | OMAF COVID-19 | 2020-11-16 | 2020-11-16 |
+| [821.40.92](821.40.92%20Ordonnance%20sur%20les%20mesures%20d%27accompagnement%20pour%20les%20employ%C3%A9-e-s%20des%20%C3%A9tablissements%E2%80%A6%20%28OMAE%20COVID-19%29.md) | Ordonnance sur les mesures d'accompagnement pour les employé-e-s des établissements contraints à la fermeture lors de la deuxième vague de coronavirus | OMAE COVID-19 | 2020-11-16 | 2020-11-16 |
