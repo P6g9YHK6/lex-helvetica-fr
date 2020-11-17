@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2020-09-01"
+version_date: "2020-11-18"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -1198,6 +1198,12 @@ Loi promulguée par le Conseil d'Etat le 20 août 2014.
 En vue de mettre en œuvre au niveau cantonal les mesures prises par la Confédération dans le cadre de la gestion de la crise liée au Covid-19, il est dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’État soumet les dépenses engagées selon l’alinéa 1, entre le 26 mai 2020 à 13h30 et le 10 août 2020 à l’accord du Grand Conseil, au cours de la session des 29 et 30 septembre 2020.
 
 [^modification_temporaire_du_26_mai_202028-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre 2020  
+
+### Modification temporaire du 29 septembre 2020[^modification_temporaire_du_29_septembre_-1]
+
+En vue de mettre en œuvre des mesures urgentes dans le cadre de la gestion de la crise liée au Covid-19, il est dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’Etat soumet les dépenses engagées selon l’alinéa 1, entre le 11 août 2020 et le 15 novembre 2020, à l’accord du Grand Conseil, dans le cadre d’un rapport financier Covid-19 en décembre 2020.
+
+[^modification_temporaire_du_29_septembre_-1]: Teneur selon L du 29 septembre 2020 (FO 2020 N° 43) avec effet immédiat et jusqu’au 31 décembre 2020  
 
 ### ANNEXE
 
