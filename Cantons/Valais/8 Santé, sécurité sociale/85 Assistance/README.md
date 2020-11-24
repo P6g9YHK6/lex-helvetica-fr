@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -25,6 +25,5 @@
 | [850.601](850.601%20Arr%C3%AAt%C3%A9%20sur%20les%20aides%20financi%C3%A8res%20pour%20la%20suppression%20des%20barri%C3%A8res%20architecturales%20dans%E2%80%A6.md) | Arrêté sur les aides financières pour la suppression des barrières architecturales dans les constructions et installations existantes |  | 1994-01-01 | 1994-01-01 |
 | [850.610](850.610%20Ordonnance%20sur%20l%27organisation%20et%20le%20fonctionnement%20de%20La%20Castalie.md) | Ordonnance sur l'organisation et le fonctionnement de La Castalie |  | 2012-01-01 | 2013-02-15 |
 | [850.9](850.9%20Convention%20intercantonale%20relative%20aux%20institutions%20sociales%20%28CIIS%29.md) | Convention intercantonale relative aux institutions sociales | CIIS | 2006-01-01 | 2020-07-01 ([VS 2020-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/984/pdf_file)) |
-| [850.910](850.910%20Loi%20concernant%20l%27adh%C3%A9sion%20%C3%A0%20la%20modification%20de%20la%20convention%20intercantonale%20relative%E2%80%A6%20%28CIIS%29.md) | Loi concernant l'adhésion à la modification du 23 novembre 2018 de la convention intercantonale relative aux institutions sociales | CIIS | 2020-07-01 | 2020-07-01 |
 | [857.1](857.1%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20centres%20de%20consultation%20en%20mati%C3%A8re%20de%20grossesse.md) | Loi d'application de la loi fédérale sur les centres de consultation en matière de grossesse |  | 1996-05-01 | 1996-05-01 |
 | [857.100](857.100%20R%C3%A8glement%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20et%20cantonale%20sur%20les%20centres%20de%20consultation%20en%20mati%C3%A8re%E2%80%A6.md) | Règlement de la législation fédérale et cantonale sur les centres de consultation en matière de grossesse |  | 2001-10-01 | 2001-10-01 |
