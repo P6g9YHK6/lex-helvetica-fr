@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2018-09-04"
+version_date: "2020-11-28"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -29,7 +29,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 1 La délivrance d’autorisations de construire selon les normes d’une zone de développement est subordonnée, sous réserve des demandes portant sur des objets de peu d’importance ou provisoires, à l’approbation préalable par le Conseil d’Etat :
 
 - a) d’un plan localisé de quartier au sens de l’article 3, assorti d’un règlement;
-- b) des conditions particulières applicables au projet, conformément aux articles 3A, 4 et 5, sauf pour des demandes portant sur des objets à édifier dans les périmètres de développement de la 5e zone résidentielle.(43)
+- b) des conditions particulières applicables au projet, conformément aux articles 3A, 4 et 5, sauf pour des demandes portant sur des objets à édifier dans les périmètres de développement de la 5e zone résidentielle. L’article 59, alinéas 4 et 5, de la loi sur les constructions et les installations diverses, du 14 avril 1988, est toutefois réservé. (50)
 
 2 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan localisé de quartier :
 
@@ -177,7 +177,7 @@ Le Conseil d’Etat édicte, par voie réglementaire, les dispositions d’exéc
 
 ## Art. 12(20) Disposition transitoire(a) <a id="art-12"></a>
 
-1 (40) 2 L’article 3, alinéa 8, de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(40) 3 Dans les zones de développement 2 et 3, la surélévation d’immeubles en vue de permettre la construction de logements supplémentaires, en application des normes introduites le 22 février 2008 dans la loi sur les constructions et les installations diverses, du 14 avril 1988, est également constitutive d’un motif d’intérêt général justifiant que le projet de construction s'écarte d’un plan localisé de quartier adopté avant le 24 novembre 2009.(27) 4 (a) Modifications du 23 janvier 2015 5 La teneur de l’article 3, alinéa 1, qui prévalait avant le 21 mars 2015 reste applicable aux plans localisés de quartier adoptés ou aux projets de plans localisés de quartier mis à l’enquête publique avant cette date.(40) Modifications du 1er septembre 2016 6 Les modifications apportées par la loi 11783 modifiant la loi générale sur les zones de développement, du 1 er septembre 2016, s’appliquent à toutes les autorisations de construire délivrées après leur entrée en vigueur, ainsi qu’aux autorisations déjà délivrées et dont la taxe demeure due, sous réserve du montant de ladite taxe.(43) 7 Les montants perçus au titre de la taxe d’équipement avant l’entrée en vigueur de la modification du 1 er septembre 2016 sont versés au Fonds s’ils n’ont pas fait l’objet d’une demande d’allocation dans un délai de 5 ans à compter de leur perception. Sont déterminantes à cet effet les demandes de rétrocession assorties de toutes les pièces justificatives requises.(43)
+1 (40) 2 L’article 3, alinéa 8, de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(40) 3 Dans les zones de développement 2 et 3, la surélévation d’immeubles en vue de permettre la construction de logements supplémentaires, en application des normes introduites le 22 février 2008 dans la loi sur les constructions et les installations diverses, du 14 avril 1988, est également constitutive d’un motif d’intérêt général justifiant que le projet de construction s'écarte d’un plan localisé de quartier adopté avant le 24 novembre 2009.(27) 4 (a) Modifications du 23 janvier 2015 5 La teneur de l’article 3, alinéa 1, qui prévalait avant le 21 mars 2015 reste applicable aux plans localisés de quartier adoptés ou aux projets de plans localisés de quartier mis à l’enquête publique avant cette date.(40) Modifications du 1er septembre 2016 6 Les modifications apportées par la loi 11783 modifiant la loi générale sur les zones de développement, du 1 er septembre 2016, s’appliquent à toutes les autorisations de construire délivrées après leur entrée en vigueur, ainsi qu’aux autorisations déjà délivrées et dont la taxe demeure due, sous réserve du montant de ladite taxe.(43) 7 Les montants perçus au titre de la taxe d’équipement avant l’entrée en vigueur de la modification du 1 er septembre 2016 sont versés au Fonds s’ils n’ont pas fait l’objet d’une demande d’allocation dans un délai de 5 ans à compter de leur perception. Sont déterminantes à cet effet les demandes de rétrocession assorties de toutes les pièces justificatives requises.(43) Modification du 1er octobre 2020 8 L’article 2, alinéa 1, lettre b, dans sa teneur du 1 er octobre 2020 s’applique aux demandes d’autorisation déposées après son entrée en vigueur. (50)
 
 ## RSG Intitulé Date d'adoption Entrée en vigueur
 
@@ -270,3 +270,4 @@ n.t. : 6/4, 6/5, 6/6, 6/11
 | 47. n.t. : 4A/4 | 12.05.2017 | 29.07.2017 |
 | 48. n.t. : 4B | 10.06.2018 | 30.06.2018 |
 | 49. n.t. : rectification selon 7C/1, B 2 05 (2/2e, 3/1g, 3/5, 3C/2, 4A/5, 5/2, 5A (note), 5A/1, 5A/2, 5A/3, 6/3, 6/4, 6/5, 6/6, 6/13, 7) | 04.09.2018 | 04.09.2018 |
+| 50. n. : 12/8; n.t. : 2/1b | 01.10.2020 | 28.11.2020 |
