@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -12,10 +12,9 @@
 | [916.401](916.401%20Ordonnance%20sur%20les%20%C3%A9pizooties%20%28OFE%29.md) | Ordonnance du 27 juin 1995 sur les épizooties (OFE) | OFE | 1995-09-01 | 2020-07-28 ([RO 2020 3443](https://fedlex.data.admin.ch/eli/oc/2020/592)) |
 | [916.401.348.2](916.401.348.2%20Ordonnance%20de%20l%27OSAV%20instituant%20des%20mesures%20destin%C3%A9es%20%C3%A0%20pr%C3%A9venir%20la%20propagation%20de%20la%20fi%C3%A8vre%E2%80%A6.md) | Ordonnance de l'OSAV du 10 novembre 2017 instituant des mesures destinées à prévenir la propagation de la fièvre catarrhale du mouton |  | 2017-11-11 | 2017-11-11 ([RO 2017 5881](https://fedlex.data.admin.ch/eli/oc/2017/640)) |
 | [916.402](916.402%20Ordonnance%20concernant%20la%20formation%20de%20base%2C%20la%20formation%20qualifiante%20et%20la%20formation%20continue%E2%80%A6.md) | Ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public |  | 2012-01-01 | 2012-06-01 ([RO 2012 2853](https://fedlex.data.admin.ch/eli/oc/2012/333)) |
-| [916.403.2](916.403.2%20Ordonnance%20sur%20l%27aide%20au%20Service%20sanitaire%20apicole%20%28OSSA%29.md) | Ordonnance du 23 mai 2012 sur l'aide au Service sanitaire apicole (OSSA) | OSSA | 2013-01-01 | 2013-01-01 ([RO 2012 3143](https://fedlex.data.admin.ch/eli/oc/2012/363)) |
+| [916.403](916.403%20Ordonnance%20sur%20l%27aide%20aux%20services%20de%20sant%C3%A9%20animale%20%28OSSAn%29.md) | Ordonnance du 7 octobre 2020 sur l'aide aux services de santé animale | OSSAn | 2020-12-01 | 2020-12-01 ([RO 2020 4547](https://fedlex.data.admin.ch/eli/oc/2020/802)) |
 | [916.404.1](916.404.1%20Ordonnance%20relative%20%C3%A0%20la%20banque%20de%20donn%C3%A9es%20sur%20le%20trafic%20des%20animaux%20%28Ordonnance%20sur%20la%20BDTA%29.md) | Ordonnance du 26 octobre 2011 relative à la banque de données sur le trafic des animaux (Ordonnance sur la BDTA) |  | 2012-01-01 | 2020-07-01 ([RO 2015 4255](https://fedlex.data.admin.ch/eli/oc/2015/716)) |
 | [916.404.2](916.404.2%20Ordonnance%20relative%20aux%20%C3%A9moluments%20li%C3%A9s%20au%20trafic%20des%20animaux%20%28OEmol-TA%29.md) | Ordonnance du 28 octobre 2015 relative aux émoluments liés au trafic des animaux (OEmol-TA) | OEmol-TA | 2016-01-01 | 2020-01-01 ([RO 2018 2091](https://fedlex.data.admin.ch/eli/oc/2018/294)) |
-| [916.405.4](916.405.4%20Ordonnance%20sur%20l%27aide%20au%20Service%20consultatif%20et%20sanitaire%20en%20mati%C3%A8re%20d%27%C3%A9levage%20de%20petits%E2%80%A6%20%28OSSPR%29.md) | Ordonnance du 13 janvier 1999 sur l'aide au Service consultatif et sanitaire en matière d'élevage de petits ruminants (OSSPR) | OSSPR | 1999-02-01 | 2008-01-01 ([RO 2007 4525](https://fedlex.data.admin.ch/eli/oc/2007/637)) |
 | [916.407](916.407%20Ordonnance%20concernant%20l%27allocation%20de%20contributions%20pour%20payer%20les%20frais%20d%27%C3%A9limination%E2%80%A6.md) | Ordonnance du 10 novembre 2004 concernant l'allocation de contributions pour payer les frais d'élimination des sous-produits animaux |  | 2005-01-01 | 2020-01-01 ([RO 2018 2095](https://fedlex.data.admin.ch/eli/oc/2018/295)) |
 | [916.408](916.408%20Ordonnance%20concernant%20les%20syst%C3%A8mes%20d%27information%20du%20service%20v%C3%A9t%C3%A9rinaire%20public%20%28OSIV%C3%A9t%29.md) | Ordonnance du 6 juin 2014 concernant les systèmes d'information du service vétérinaire public (OSIVét) | OSIVét | 2014-07-01 | 2020-07-01 ([RO 2020 2521](https://fedlex.data.admin.ch/eli/oc/2020/461)) |
 | [916.441.22](916.441.22%20Ordonnance%20concernant%20les%20sous-produits%20animaux%20%28OSPA%29.md) | Ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA) | OSPA | 2011-07-01 | 2018-06-01 ([RO 2018 2097](https://fedlex.data.admin.ch/eli/oc/2018/296)) |
