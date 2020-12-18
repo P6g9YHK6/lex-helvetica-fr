@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2020-10-17"
+version_date: "2020-12-19"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -200,9 +200,7 @@ La réalisation des droits fondamentaux fait l’objet d’une évaluation péri
 
 1 Toute restriction d’un droit fondamental doit être fondée sur une base légale. Les restrictions graves doivent être prévues par une loi. Les cas de danger sérieux, direct et imminent sont réservés. 2 Toute restriction d’un droit fondamental doit être justifiée par un intérêt public ou par la protection d’un droit fondamental d’autrui. 3 Elle doit être proportionnée au but visé. 4 L’essence des droits fondamentaux est inviolable.
 
-## Titre III Droits politiques
-
-## Chapitre I Dispositions générales
+## Titre III Droits politiques Chapitre I Dispositions générales
 
 ### Art. 44 Garantie <a id="art-44"></a>
 
@@ -227,7 +225,7 @@ Le droit d’utiliser le domaine public gratuitement afin de récolter des signa
 
 ### Art. 48 Titularité <a id="art-48"></a>
 
-1 Sont titulaires des droits politiques sur le plan cantonal les personnes de nationalité suisse âgées de 18 ans révolus domiciliées dans le canton, ainsi que les personnes domiciliées à l’étranger qui exercent leurs droits politiques fédéraux dans le canton. 2 Sont titulaires des droits politiques sur le plan communal les personnes de nationalité suisse âgées de 18 ans révolus domiciliées dans la commune. 3 Sont titulaires du droit d’élire, de voter et de signer des initiatives et des demandes de référendum sur le plan communal les personnes de nationalité étrangère âgées de 18 ans révolus qui ont leur domicile légal en Suisse depuis 8 ans au moins. 4 Les droits politiques des personnes durablement incapables de discernement peuvent être suspendus par décision d’une autorité judiciaire.
+1 Sont titulaires des droits politiques sur le plan cantonal les personnes de nationalité suisse âgées de 18 ans révolus domiciliées dans le canton, ainsi que les personnes domiciliées à l’étranger qui exercent leurs droits politiques fédéraux dans le canton. 2 Sont titulaires des droits politiques sur le plan communal les personnes de nationalité suisse âgées de 18 ans révolus domiciliées dans la commune. 3 Sont titulaires du droit d’élire, de voter et de signer des initiatives et des demandes de référendum sur le plan communal les personnes de nationalité étrangère âgées de 18 ans révolus qui ont leur domicile légal en Suisse depuis 8 ans au moins.
 
 ### Art. 49 Préparation à la citoyenneté <a id="art-49"></a>
 
@@ -391,9 +389,7 @@ Si le corps électoral accepte une initiative ou un contreprojet non formulé, l
 
 1 Les délibérations dont l’exécution ne souffre aucun retard peuvent être déclarées urgentes par décision du conseil municipal à la majorité des deux tiers des voix exprimées, les abstentions n’étant pas prises en considération, mais au moins à la majorité de ses membres. 2 Si le référendum est demandé contre une délibération portant sur un règlement ou un arrêté de portée générale, la délibération devient caduque un an après son entrée en vigueur, à moins qu’elle n’ait été dans l’intervalle acceptée par le corps électoral. La délibération caduque ne peut être renouvelée selon la procédure d’urgence. Le référendum est exclu contre les autres délibérations déclarées urgentes.
 
-## Titre IV Autorités
-
-## Chapitre I Grand Conseil
+## Titre IV Autorités Chapitre I Grand Conseil
 
 ## Section 1 Principe
 
@@ -653,9 +649,7 @@ La Cour des comptes établit chaque année son budget de fonctionnement inscrit 
 
 1 Nul ne peut opposer le secret de fonction à la Cour des comptes. Le secret fiscal et les autres secrets institués par la loi sont réservés. 2 La Cour des comptes peut solliciter la levée des secrets prévus par la loi par une requête motivée qui fixe les limites et les finalités de l’investigation.
 
-## Titre V Organisation territoriale et relations extérieures
-
-## Chapitre I Communes
+## Titre V Organisation territoriale et relations extérieures Chapitre I Communes
 
 ## Section 1 Dispositions générales
 
@@ -738,9 +732,7 @@ Les communes sont soumises à la surveillance du Conseil d’Etat, qui veille à
 
 1 L’Etat offre des conditions d’accueil favorables aux acteurs de la coopération internationale. 2 Il facilite le développement de pôles de compétence et favorise les interactions, la recherche et la formation. 3 Il soutient les mesures d’hospitalité, de concertation, de sensibilisation et d’éducation permettant d’assurer une bonne entente au sein de la population.
 
-## Titre VI Tâches et finances publiques
-
-## Chapitre I Dispositions générales
+## Titre VI Tâches et finances publiques Chapitre I Dispositions générales
 
 ### Art. 148 Principes <a id="art-148"></a>
 
@@ -1112,9 +1104,7 @@ L’Etat prend en compte les exigences de la solidarité intergénérationnelle 
 
 L’article 131 s’applique par analogie au contrôle et à l’audit internes, ainsi qu’à la révision des comptes de l’Etat.
 
-## Titre VII Dispositions finales et transitoires
-
-## Chapitre I Dispositions générales
+## Titre VII Dispositions finales et transitoires Chapitre I Dispositions générales
 
 ### Art. 224 Entrée en vigueur <a id="art-224"></a>
 
@@ -1136,7 +1126,7 @@ L’article 131 s’applique par analogie au contrôle et à l’audit internes,
 
 ### Art. 228 Disposition transitoire ad art. 48, al. 4 (titularité) <a id="art-228"></a>
 
-1 Dans l’attente d’une loi d’application, l’autorité judiciaire compétente en matière de protection de l’adulte peut suspendre les droits politiques en vertu de l’article 48, alinéa 4. Elle statue sur l’étendue de la suspension. 2 Les personnes privées des droits politiques à l’entrée en vigueur de la présente constitution le restent jusqu’à décision d’une autorité judiciaire, mais au plus tard durant 3 ans. Elles peuvent s’adresser en tout temps à l’autorité visée à l’alinéa précédent ou à l’autorité judiciaire désignée par la loi d’application, qui statuera sur la suspension ou non des droits politiques et le cas échéant sur son étendue.
+1 Dans l’attente d’une loi d’application, l’autorité judiciaire compétente en matière de protection de l’adulte peut suspendre les droits politiques en vertu de l’article 48, alinéa 4. Elle statue sur l’étendue de la suspension. 2 Les personnes privées des droits politiques à l’entrée en vigueur de la présente constitution le restent jusqu’à décision d’une autorité judiciaire, mais au plus tard durant 3 ans. Elles peuvent s’adresser en tout temps à l’autorité visée à l’alinéa précédent ou à l’autorité judiciaire désignée par la loi d’application, qui statuera sur la suspension ou non des droits politiques et le cas échéant sur son étendue. 3 Les personnes privées des droits politiques à l’entrée en vigueur de la loi constitutionnelle du 29 novembre 2020 recouvrent immédiatement ces droits. (11)
 
 ### Art. 229 Disposition transitoire ad art. 56 à 64 et 71 à 76 (initiatives populaires) <a id="art-229"></a>
 
@@ -1157,9 +1147,7 @@ L’article 131 s’applique par analogie au contrôle et à l’audit internes,
 
 Au plus tard 30 jours avant l’entrée en vigueur de la présente constitution, le Conseil d’Etat arrête le nombre de signatures requis pour l’aboutissement d’une initiative ou d’une demande de référendum conformément aux articles 56, alinéa 1, 57, alinéa 1, 67, alinéa 1, 71, alinéa 1, et 77, alinéa 1.
 
-### Art. 232 Disposition transitoire ad art. 81, al. 2, et art. 102, al. 2 <a id="art-232"></a>
-
-## (date des élections cantonales)
+### Art. 232 Disposition transitoire ad art. 81, al. 2, et art. 102, al. 2 (date des élections cantonales) <a id="art-232"></a>
 
 1 L’élection du Grand Conseil et le premier tour de l’élection du Conseil d’Etat ont lieu en octobre 2013, à l’issue de la législature en cours. 2 Les élections suivantes ont lieu entre le mois de mars et le mois de mai 2018.
 
@@ -1193,4 +1181,4 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
 ## Modifications et commentaire :
 
-## a. ad 229/2, 231 : (autre date d’entrée en vigueur) 14.10.2012 14.10.2012 1. n.t. : 222/2 28.02.2016 30.03.2016 2. n. : 192A 05.06.2016 02.07.2016 3. n.t. : 55/5 25.09.2016 22.10.2016 4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 24.09.2017 21.10.2017 5. n.t. : 216 19.05.2019 15.06.2019 6. n. : (d. : 187/2-3 >> 187/3-4) 187/2 24.11.2019 21.12.2019 7. n. : 191A 24.11.2019 21.12.2019 8. n. : 174A 27.09.2020 17.10.2020 9. n. : 105/3; n.t. : 105/2; a. : 106/3 27.09.2020 17.10.2020 10. n. : (d. : 155/4 >> 155/5) 155/4, 155/6 27.09.2020 17.10.2020
+## a. ad 229/2, 231 : (autre date d’entrée en vigueur) 14.10.2012 14.10.2012 1. n.t. : 222/2 28.02.2016 30.03.2016 2. n. : 192A 05.06.2016 02.07.2016 3. n.t. : 55/5 25.09.2016 22.10.2016 4. n.t. : 56/1, 57/1, 67/1, 71/1, 77/1 24.09.2017 21.10.2017 5. n.t. : 216 19.05.2019 15.06.2019 6. n. : (d. : 187/2-3 >> 187/3-4) 187/2 24.11.2019 21.12.2019 7. n. : 191A 24.11.2019 21.12.2019 8. n. : 174A 27.09.2020 17.10.2020 9. n. : 105/3; n.t. : 105/2; a. : 106/3 27.09.2020 17.10.2020 10. n. : (d. : 155/4 >> 155/5) 155/4, 155/6 27.09.2020 17.10.2020 11. n. : 228/3; a. : 48/4 29.11.2020 19.12.2020
