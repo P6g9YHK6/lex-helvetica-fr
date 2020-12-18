@@ -4,7 +4,7 @@ nr: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 short: "LIPM"
 link: "https://www.lexfind.ch/fe/de/tol/31293"
-version_date: "2020-01-01"
+version_date: "2020-12-19"
 type: "Loi"
 in_force_since: "2004-12-16"
 source_format: "pdf"
@@ -41,16 +41,16 @@ Les personnes morales sont assujetties à l’impôt à raison de leur rattachem
 
 #### Art. 3 Rattachement économique <a id="art-3"></a>
 
-1 Les personnes morales qui n’ont ni leur siège, ni leur administration effective dans le canton sont assujetties à l’impôt à raison de leur rattachement économique, lorsque :
+1 Les personnes morales qui n’ont ni leur siège ni leur administration effective dans le canton sont assujetties à l’impôt à raison de leur rattachement économique, lorsque : (15) a) elles sont associées à une entreprise établie dans le canton;
 
-- a) elles sont associées à une entreprise établie dans le canton;
 - b) elles exploitent un établissement stable dans le canton;
-- c) elles sont propriétaires d’un immeuble sis dans le canton ou qu’elles ont sur un tel immeuble des droits de jouissance réels ou des droits personnels assimilables économiquement à des droits de jouissance réels.
+- c) elles sont propriétaires d’un immeuble sis dans le canton ou qu’elles ont sur un tel immeuble des droits de jouissance réels ou des droits personnels assimilables économiquement à des droits de jouissance réels;
+- d) elles font le commerce d’immeubles sis dans le canton. (15)
 
 2 Les personnes morales qui ont leur siège ou leur administration effective à l’étranger sont assujetties à l’impôt, lorsque :
 
 - a) elles sont titulaires ou usufruitières de créances garanties par un gage immobilier ou un nantissement de titres hypothécaires grevant un immeuble sis dans le canton;
-- b) elles font le commerce d’immeubles sis dans le canton ou servent d’intermédiaires dans des opérations immobilières.
+- b) elles servent d’intermédiaires dans des opérations de commerce portant sur des immeubles sis dans le canton. (15)
 
 3 On entend par établissement stable toute installation fixe dans laquelle s’exerce tout ou partie de l’activité de l’entreprise. Sont notamment considérés comme établissements stables les sièges de direction, succursales, usines, ateliers, comptoirs de vente, représentations permanentes, mines et autres lieux d’exploitation de ressources naturelles, ainsi que les chantiers de construction ou de montage d’une durée d’au moins 12 mois.
 
@@ -162,7 +162,7 @@ L’impôt sur le bénéfice a pour objet le bénéfice net.
 - c) les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% du bénéfice net. Les dons en faveur de la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure;(12)
 - d) les rabais, escomptes, bonifications et ristournes accordés sur la contre-valeur de livraisons et de prestations ainsi que les parts de bénéfice des compagnies d’assurances destinées à être réparties entre les assurés;
 - e) (12)
-- f) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (11)
+- f) les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (15)
 
 2 Les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou étrangers, ne font pas partie des charges justifiées par l’usage commercial. (12)
 
@@ -410,3 +410,6 @@ n.t. : 1/3, 2, 4/5, 6/3, 7, 8/1, 9/1f, 9/1h, 9/2, 9/3, 12/1 phr. 1, 12/1d, 12/1h
 | 14. n. : 12A, 12B, 13A, 13B, 16C, 16D, 45B; | 19.05.2019 | 01.01.2020 |
 
 n.t. : 16/3, 20, 25, 28/1, 33, 34, 36A; a. : 22, 23, 24, 29, 35, 38/3
+
+| 15. n. : 3/1d; n.t. : 3/1 phr. 1, 3/2b, 13/1f | 30.10.2020 | 19.12.2020 |
+|---|---|---|
