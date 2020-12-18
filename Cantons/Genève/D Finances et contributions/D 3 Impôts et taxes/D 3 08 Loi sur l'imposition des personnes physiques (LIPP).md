@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2020-01-01"
+version_date: "2020-12-19"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -41,22 +41,21 @@ Au titre de la présente loi, le canton perçoit un impôt sur le revenu et un i
 
 #### Art. 3 Rattachement économique <a id="art-3"></a>
 
-1 Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées, ni en séjour dans le canton sont assujetties à l'impôt à raison du rattachement économique lorsque :
+1 Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées ni en séjour dans le canton sont assujetties à l’impôt à raison du rattachement économique lorsque : (18) a) elles sont propriétaires ou usufruitières d'une entreprise dans le canton ou y sont intéressées comme associées;
 
-- a) elles sont propriétaires ou usufruitières d'une entreprise dans le canton ou y sont intéressées comme associées;
 - b) elles exploitent un établissement stable dans le canton;
 - c) elles possèdent un ou plusieurs immeubles sis dans le canton, en ont la jouissance ou sont titulaires de droits réels portant sur un immeuble sis dans le canton;
-- d) elles font commerce d'immeubles sis dans le canton ou servent d'intermédiaires dans des opérations immobilières;
+- d) elles font commerce d’immeubles sis dans le canton; (18)
 - e) elles exercent une activité lucrative dans le canton; les règles du droit fiscal intercantonal sont réservées.
 
-2 Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées, ni en séjour en Suisse sont assujetties à l'impôt à raison du rattachement économique lorsque :
+2 Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées ni en séjour en Suisse sont assujetties à l’impôt à raison du rattachement économique lorsque : (18) a) elles exercent une activité lucrative dans le canton;
 
-- a) elles exercent une activité lucrative dans le canton;
 - b) en leur qualité de membres de l’administration ou de la direction d’une personne morale qui a son siège ou un établissement stable dans le canton, elles reçoivent des tantièmes, jetons de présence, indemnités fixes, participations de collaborateur ou autres rémunérations;(6)
 - c) elles sont titulaires ou usufruitières de créances garanties par un gage sur des immeubles sis dans le canton;
 - d) ensuite d'une activité pour le compte d'autrui régie par le droit public, elles reçoivent des pensions, des retraites ou d'autres prestations d'un employeur ou d'une caisse de prévoyance qui a son siège dans le canton;
 - e) elles perçoivent des revenus de la prévoyance professionnelle ou d'autres formes reconnues de prévoyance individuelle liée provenant d'institutions de droit privé ayant leur siège ou leur établissement stable dans le canton;
-- f) en raison de leur activité dans le trafic international à bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers, elles reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège ou son établissement stable dans le canton.
+- f) en raison de leur activité dans le trafic international à bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers, elles reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège ou son établissement stable dans le canton;
+- g) elles servent d’intermédiaires dans des opérations de commerce portant sur des immeubles sis dans le canton. (18)
 
 3 On entend par établissement stable toute installation fixe dans laquelle s'exerce tout ou partie de l'activité d'une entreprise, d'une personne exerçant une activité lucrative indépendante ou une profession libérale. Sont notamment considérés comme établissements stables les succursales, usines, ateliers, comptoirs de vente, représentations permanentes, mines et autres lieux d'exploitation de ressources naturelles, ainsi que les chantiers de construction ou de montage ouverts pendant 12 mois au moins.
 
@@ -156,7 +155,7 @@ L'impôt sur le revenu a pour objet tous les revenus, prestations et avantages d
 
 #### Art. 18 Produit de l’activité lucrative dépendante I. Principe(6) <a id="art-18"></a>
 
-1 Sont imposables tous les revenus provenant d’une activité exercée dans le cadre de rapports de travail, qu’elle soit régie par le droit privé ou par le droit public, y compris les revenus accessoires, tels que les indemnités pour prestations spéciales, les commissions, les allocations, les primes pour ancienneté de service, les gratifications, les pourboires, les tantièmes, les avantages appréciables en argent dérivant de participations de collaborateur et les autres avantages appréciables en argent.(6) 2 Quel que soit leur montant, les frais de formation et de perfectionnement à des fins professionnelles assumés par l’employeur, frais de reconversion compris, ne constituent pas des avantages appréciables en argent au sens de l’alinéa 1.(8) 3 Les versements de capitaux provenant d'une institution de prévoyance en relation avec une activité dépendante et les versements de capitaux analogues versés par l'employeur sont imposables d'après les dispositions de l’article 45.(8)
+1 Sont imposables tous les revenus provenant d’une activité exercée dans le cadre de rapports de travail, qu’elle soit régie par le droit privé ou par le droit public, y compris les revenus accessoires, tels que les indemnités pour prestations spéciales, les commissions, les allocations, les primes pour ancienneté de service, les gratifications, les pourboires, les tantièmes, les avantages appréciables en argent dérivant de participations de collaborateur et les autres avantages appréciables en argent.(6) 2 Quel que soit leur montant, les frais de formation et de formation continue à des fins professionnelles assumés par l’employeur, frais de reconversion compris, ne constituent pas des avantages appréciables en argent au sens de l’alinéa 1.(18) 3 Les versements de capitaux provenant d'une institution de prévoyance en relation avec une activité dépendante et les versements de capitaux analogues versés par l'employeur sont imposables d'après les dispositions de l’article 45.(8)
 
 #### Art. 18A(6) IA. Participations de collaborateur <a id="art-18a"></a>
 
@@ -313,7 +312,7 @@ Sont déduits du revenu les frais qui sont justifiés par l'usage commercial ou 
 - h) les contributions légales, statutaires ou réglementaires, uniques et périodiques, versées à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que toute utilisation contraire à leur but soit exclue;
 - i) la taxe professionnelle communale;
 - j) les intérêts de dettes commerciales ainsi que les intérêts versés sur le financement des participations d'au moins 20% au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative, dans la mesure où le détenteur les déclare comme fortune commerciale, au moment de leur acquisition;
-- k) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (8)
+- k) les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (18)
 
 #### Art. 30A(15) Déduction des dépenses de recherche et de développement en cas d’activité lucrative indépendante <a id="art-30a"></a>
 
@@ -363,11 +362,10 @@ Lorsque les époux vivent en ménage commun, un montant de 500 francs est dédui
 
 Sont déduits des gains de loterie ou d’opérations analogues (art. 26, lettre e) 5% à titre de mise, mais au plus 5 000 francs.
 
-#### Art. 36B(8) Frais de formation et de perfectionnement à des fins professionnelles <a id="art-36b"></a>
+#### Art. 36B(8) Frais de formation et de formation continue à des fins professionnelles(18) <a id="art-36b"></a>
 
-Sont déduits du revenu les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, jusqu’à concurrence de 12 000 francs pour autant que le contribuable remplisse l’une des conditions suivantes :
+Sont déduits du revenu les frais de formation et de formation continue à des fins professionnelles, frais de reconversion compris, jusqu’à concurrence de 12 000 francs pour autant que le contribuable remplisse l’une des conditions suivantes :(18) a) il est titulaire d’un diplôme du degré secondaire II;
 
-- a) il est titulaire d’un diplôme du degré secondaire II;
 - b) il a atteint l’âge de 20 ans et suit une formation visant à l’obtention d’un diplôme autre qu’un premier diplôme du degré secondaire II.
 
 #### Art. 37 Déduction des dons <a id="art-37"></a>
@@ -411,13 +409,20 @@ Lorsqu’une personne est à charge de plusieurs contribuables, la déduction es
 
 Revenu déterminant Déduction
 
-|  |  |  | simple (un époux rentier) | majorée (deux époux rentiers) |
-|---|---|---|---|---|
-| 0 fr. | à | 57 500 fr. | 10 000 fr. | 11 500 fr. |
-| 57 501 fr. | à | 65 200 fr. | 8 000 fr. | 9 200 fr. |
-| 65 201 fr. | à | 73 600 fr. | 6 000 fr. | 6 900 fr. |
-| 73 601 fr. | à | 82 200 fr. | 4 000 fr. | 4 600 fr. |
-| 82 201 fr. | à | 92 000 fr. | 2 000 fr. | 2 300 fr. |
+simple majorée (un époux rentier) (deux époux rentiers)
+
+| 0 fr. | à | 57 500 fr. |
+|---|---|---|
+
+10 000 fr. 11 500 fr.
+
+| 57 501 fr. | à | 65 200 fr. 8 000 fr. | 9 200 fr. |
+|---|---|---|---|
+| 65 201 fr. | à | 73 600 fr. 6 000 fr. | 6 900 fr. |
+| 73 601 fr. | à | 82 200 fr. 4 000 fr. | 4 600 fr. |
+| 82 201 fr. | à | 92 000 fr. |
+
+2 000 fr.  2 300 fr.
 
 2 Peuvent faire valoir la même déduction d'un montant maximal de 10 000 francs, telle que prévue à l’alinéa 1, les contribuables célibataires, veufs, divorcés, séparés de corps ou de fait remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un proche qui constituent des charges de famille, au sens de l’article 39, alinéa 2, et dont ils assurent pour l'essentiel l'entretien. 3 Pour les autres contribuables remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, ou de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, une déduction d'un montant maximal de 10 000 francs est octroyée, pour autant que le revenu déterminant n'excède pas 80 000 francs, et décroît comme suit :
 
@@ -596,20 +601,19 @@ Tranches Taux de la tranche Impôt maximum de la tranche Impôt total
 | 333 177 fr. à | 444 234 fr. | 3,00‰ | 333,15 fr. | 1 082,80 fr. |
 | 444 235 fr. à | 666 352 fr. | 3,25‰ | 721,90 fr. | 1 804,70 fr. |
 | 666 353 fr. à | 888 469 fr. | 3,50‰ | 777,40 fr. | 2 582,10 fr. |
-| 888 470 fr. à 1 110 586 fr. | 3,75‰ | 832,95 fr. | 3 415,05 fr. |
-| 1 110 587 fr. à 1 332 703 fr. | 4,00‰ | 888,45 fr. | 4 303,50 fr. |
-| 1 332 704 fr. à 1 665 879 fr. | 4,25‰ | 1 416,00 fr. | 5 719,50 fr. |
-| plus de 1 665 879 fr. | 4,50‰ |
+| 888 470 fr. à 1 | 110 586 fr. | 3,75‰ | 832,95 fr. | 3 415,05 fr. |
+| 1 110 587 fr. à 1 | 332 703 fr. | 4,00‰ | 888,45 fr. | 4 303,50 fr. |
+| 1 332 704 fr. à 1 665 879 fr. plus de 1 665 879 fr. |  | 4,25‰ 4,50‰ | 1 416,00 fr. | 5 719,50 fr. |
 
 2 La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
 
-Taux Impôt maximum réel du Impôt
-
-| Tranches | de la | Taux de chaque tranche | maximum | | |
+|  |  |  |  | Taux | |
 |---|---|---|---|---|---|
-|  |  | tranche | total | de la tranche |
-| 1 fr. à | 111 059 fr. | 0,00 fr. | 0,00 fr. 0,0000‰ | 0,0000‰ |
-| 111 060 fr. à | 222 117 fr. | 12,50 fr. | 12,50 fr. | 0,1125‰ | 0,0563‰ |
+|  | Impôt | maximum | Impôt | réel du |
+| Tranches |  | de la tranche | Taux de chaque tranche total | maximum de la |
+|  |  |  |  | tranche |
+| 1 fr. à | 111 059 fr. |
+| 111 060 fr. à | 222 117 fr. | 0,1125‰ | 0,0563‰ |
 | 222 118 fr. à | 333 176 fr. | 15,25 fr. | 27,75 fr. | 0,1375‰ | 0,0833‰ |
 | 333 177 fr. à | 444 234 fr. | 33,30 fr. | 61,05 fr. | 0,3000‰ | 0,1374‰ |
 | 444 235 fr. à | 666 352 fr. | 72,20 fr. | 133,25 fr. | 0,3250‰ | 0,2000‰ |
@@ -733,3 +737,5 @@ Modifications et commentaires :
 | n.t. : 19B/1, 22/2, 22/3, 23/1b |  |  |
 | 16. n.t. : 27/k | 13.09.2019 | 01.01.2019 |
 | 17. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d | 16.01.2020 | 01.01.2020 |
+| 18. n. : 3/2g; | 30.10.2020 | 19.12.2020 |
+| n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2, 30/k, 36B (note), 36B phr. 1 |  |  |

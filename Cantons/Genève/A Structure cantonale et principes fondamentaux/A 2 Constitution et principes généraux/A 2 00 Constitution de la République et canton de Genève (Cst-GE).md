@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2020-10-17"
+version_date: "2020-12-19"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -227,7 +227,7 @@ Le droit d’utiliser le domaine public gratuitement afin de récolter des signa
 
 #### Art. 48 Titularité <a id="art-48"></a>
 
-1 Sont titulaires des droits politiques sur le plan cantonal les personnes de nationalité suisse âgées de 18 ans révolus domiciliées dans le canton, ainsi que les personnes domiciliées à l’étranger qui exercent leurs droits politiques fédéraux dans le canton. 2 Sont titulaires des droits politiques sur le plan communal les personnes de nationalité suisse âgées de 18 ans révolus domiciliées dans la commune. 3 Sont titulaires du droit d’élire, de voter et de signer des initiatives et des demandes de référendum sur le plan communal les personnes de nationalité étrangère âgées de 18 ans révolus qui ont leur domicile légal en Suisse depuis 8 ans au moins. 4 Les droits politiques des personnes durablement incapables de discernement peuvent être suspendus par décision d’une autorité judiciaire.
+1 Sont titulaires des droits politiques sur le plan cantonal les personnes de nationalité suisse âgées de 18 ans révolus domiciliées dans le canton, ainsi que les personnes domiciliées à l’étranger qui exercent leurs droits politiques fédéraux dans le canton. 2 Sont titulaires des droits politiques sur le plan communal les personnes de nationalité suisse âgées de 18 ans révolus domiciliées dans la commune. 3 Sont titulaires du droit d’élire, de voter et de signer des initiatives et des demandes de référendum sur le plan communal les personnes de nationalité étrangère âgées de 18 ans révolus qui ont leur domicile légal en Suisse depuis 8 ans au moins.
 
 #### Art. 49 Préparation à la citoyenneté <a id="art-49"></a>
 
@@ -1167,7 +1167,7 @@ L’article 131 s’applique par analogie au contrôle et à l’audit internes,
 
 #### Art. 228 Disposition transitoire ad art. 48, al. 4 (titularité) <a id="art-228"></a>
 
-1 Dans l’attente d’une loi d’application, l’autorité judiciaire compétente en matière de protection de l’adulte peut suspendre les droits politiques en vertu de l’article 48, alinéa 4. Elle statue sur l’étendue de la suspension. 2 Les personnes privées des droits politiques à l’entrée en vigueur de la présente constitution le restent jusqu’à décision d’une autorité judiciaire, mais au plus tard durant 3 ans. Elles peuvent s’adresser en tout temps à l’autorité visée à l’alinéa précédent ou à l’autorité judiciaire désignée par la loi d’application, qui statuera sur la suspension ou non des droits politiques et le cas échéant sur son étendue.
+1 Dans l’attente d’une loi d’application, l’autorité judiciaire compétente en matière de protection de l’adulte peut suspendre les droits politiques en vertu de l’article 48, alinéa 4. Elle statue sur l’étendue de la suspension. 2 Les personnes privées des droits politiques à l’entrée en vigueur de la présente constitution le restent jusqu’à décision d’une autorité judiciaire, mais au plus tard durant 3 ans. Elles peuvent s’adresser en tout temps à l’autorité visée à l’alinéa précédent ou à l’autorité judiciaire désignée par la loi d’application, qui statuera sur la suspension ou non des droits politiques et le cas échéant sur son étendue. 3 Les personnes privées des droits politiques à l’entrée en vigueur de la loi constitutionnelle du 29 novembre 2020 recouvrent immédiatement ces droits. (11)
 
 #### Art. 229 Disposition transitoire ad art. 56 à 64 et 71 à 76 (initiatives populaires) <a id="art-229"></a>
 
@@ -1188,13 +1188,11 @@ L’article 131 s’applique par analogie au contrôle et à l’audit internes,
 
 Au plus tard 30 jours avant l’entrée en vigueur de la présente constitution, le Conseil d’Etat arrête le nombre de signatures requis pour l’aboutissement d’une initiative ou d’une demande de référendum conformément aux articles 56, alinéa 1, 57, alinéa 1, 67, alinéa 1, 71, alinéa 1, et 77, alinéa 1.
 
-#### Art. 232 Disposition transitoire ad art. 81, al. 2, et art. 102, al. 2 <a id="art-232"></a>
-
-#### (date des élections cantonales)
+#### Art. 232 Disposition transitoire ad art. 81, al. 2, et art. 102, al. 2 (date des élections cantonales) <a id="art-232"></a>
 
 1 L’élection du Grand Conseil et le premier tour de l’élection du Conseil d’Etat ont lieu en octobre 2013, à l’issue de la législature en cours. 2 Les élections suivantes ont lieu entre le mois de mars et le mois de mai 2018.
 
-##### Art. 233 Disposition transitoire ad art. 82 (suppléance) <a id="art-233"></a>
+#### Art. 233 Disposition transitoire ad art. 82 (suppléance) <a id="art-233"></a>
 
 Tant qu’une législation d’application n’aura pas été adoptée, les députées et députés suppléants sont élus conformément aux principes suivants :
 
@@ -1202,19 +1200,19 @@ Tant qu’une législation d’application n’aura pas été adoptée, les dép
 - b) sont députées ou députés suppléants les candidates et candidats ayant obtenu le plus de suffrages après le dernier élu de la liste;
 - c) en cas d’absence lors d’une séance plénière ou de commission, un membre du Grand Conseil peut se faire remplacer par une députée ou un député suppléant.
 
-##### Art. 234 Disposition transitoire ad art. 126 (désignation du Conseil supérieur de la magistrature) <a id="art-234"></a>
+#### Art. 234 Disposition transitoire ad art. 126 (désignation du Conseil supérieur de la magistrature) <a id="art-234"></a>
 
 Le premier renouvellement du Conseil supérieur de la magistrature intervenant après l’entrée en vigueur de la présente constitution est soumis à l’ancien droit si la législation d’application n’a pas été adoptée dans l’intervalle.
 
-##### Art. 235 Disposition transitoire ad art. 138 et 139 (fusion de communes) <a id="art-235"></a>
+#### Art. 235 Disposition transitoire ad art. 138 et 139 (fusion de communes) <a id="art-235"></a>
 
 Le Grand Conseil adopte les dispositions d’application des articles 138 et 139 dans un délai de 3 ans dès l’entrée en vigueur de la présente constitution.
 
-##### Art. 236 Disposition transitoire ad art. 200 à 203 (accueil préscolaire)  <a id="art-236"></a>
+#### Art. 236 Disposition transitoire ad art. 200 à 203 (accueil préscolaire)  <a id="art-236"></a>
 
 L’offre de places d’accueil de jour est adaptée aux besoins dans un délai de 4 ans dès l’entrée en vigueur de la présente constitution.
 
-##### Art. 237 Publicité des débats de l’Assemblée constituante <a id="art-237"></a>
+#### Art. 237 Publicité des débats de l’Assemblée constituante <a id="art-237"></a>
 
 Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
@@ -1245,3 +1243,5 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 ##### 9. n. : 105/3; n.t. : 105/2; a. : 106/3 27.09.2020 17.10.2020
 
 ##### 10. n. : (d. : 155/4 >> 155/5) 155/4, 155/6 27.09.2020 17.10.2020
+
+##### 11. n. : 228/3; a. : 48/4 29.11.2020 19.12.2020
