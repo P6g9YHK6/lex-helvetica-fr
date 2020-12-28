@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [800.00.010420.1](800.00.010420.1%20Arr%C3%AAt%C3%A9%20sur%20l%27organisation%20du%20syst%C3%A8me%20de%20soins%20pendant%20la%20phase%20de%20lutte%20contre%E2%80%A6%20%28COVID-19%29.md) | Arrêté sur l'organisation du système de soins pendant la phase de lutte contre le coronavirus (COVID-19) |  | 2020-04-02 | 2020-06-22 |
+| [800.00.161220.1](800.00.161220.1%20Arr%C3%AAt%C3%A9%20d%27application%20du%20d%C3%A9cret%20sur%20l%27organisation%20du%20syst%C3%A8me%20de%20soins%20pendant%20la%20phase%E2%80%A6%20%28COVID-19%29.md) | Arrêté d'application du décret du 30 juin 2020 sur l'organisation du système de soins pendant la phase de lutte contre le coronavirus (COVID-19) |  | 2020-12-29 | 2020-12-29 |
 | [800.00.300620.1](800.00.300620.1%20D%C3%A9cret%20sur%20l%27organisation%20du%20syst%C3%A8me%20de%20soins%20pendant%20la%20phase%20de%20lutte%20contre%E2%80%A6%20%28COVID-19%29.md) | Décret sur l'organisation du système de soins pendant la phase de lutte contre le coronavirus (COVID-19) |  | 2020-08-01 | 2020-08-01 |
 | [800.01](800.01%20Loi%20sur%20la%20sant%C3%A9%20publique%20%28LSP%29.md) | Loi sur la santé publique | LSP | 2005-07-01 | 2019-09-01 |
 | [800.01.5](800.01.5%20R%C3%A8glement%20sur%20le%20fonds%20pour%20le%20d%C3%A9veloppement%20de%20la%20pr%C3%A9vention%20et%20de%20la%20promotion%20de%20la%20sant%C3%A9%20%28RF-DPS%29.md) | Règlement sur le fonds pour le développement de la prévention et de la promotion de la santé | RF-DPS | 1999-11-24 | 2018-05-01 |
