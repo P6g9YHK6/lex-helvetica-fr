@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2020-11-18"
+version_date: "2020-12-31"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -258,8 +258,6 @@ Le budget sert à la gestion annuelle des finances et des prestations de l'Etat 
 
 <sup>2</sup> Dans le rapport à l'appui du budget, l'exécutif présente un aperçu des diverses positions budgétaires qu'il a introduites, supprimées, séparées ou réunies depuis l'année précédente.
 
-#### Principes
-
 ##### Art. 21 <a id="art-21"></a>
 
 Le budget est établi selon les principes de l’annualité, de la spécialité, de l’exhaustivité, de la comparabilité et du produit brut.
@@ -455,12 +453,7 @@ Le Grand Conseil peut dans le cadre du vote du budget et à la majorité des tro
 
 <sup>1</sup> Un crédit est une autorisation de contracter, dans un but déterminé, des engagements financiers jusqu'à un montant déterminé.
 
-<sup>2</sup> Les crédits doivent être demandés sous forme de crédits d'engagement, de
-
-| crédits | complémentaires, | de | crédits | budgétaires | ou | de | crédits |
-|---|---|---|---|---|---|---|---|
-
-supplémentaires.
+<sup>2</sup> Les crédits doivent être demandés sous forme de crédits d'engagement, de crédits complémentaires, de crédits budgétaires ou de crédits supplémentaires.
 
 <sup>3</sup> Les crédits doivent être utilisés dans le but pour lequel ils ont été votés.
 
@@ -504,10 +497,7 @@ Les charges et dépenses prévisibles découlant de crédits budgétaires pour l
 
 ##### Art. 37 <a id="art-37"></a>
 
-| Le | crédit | d'engagement | est | l'autorisation | de | prendre | des |
-|---|---|---|---|---|---|---|---|
-
-engagements financiers pouvant aller au-delà de l'exercice budgétaire dans un but déterminé.
+Le crédit d'engagement est l'autorisation de prendre des engagements financiers pouvant aller au-delà de l'exercice budgétaire dans un but déterminé.
 
 #### Champ d'application
 
@@ -710,7 +700,7 @@ Si un crédit d'engagement se révèle insuffisant et que l'exécutif n'est pas 
 
 <sup>1</sup> Les charges annuelles d’amortissements supplémentaires du patrimoine administratif découlant de la réévaluation des immobilisations dans le cadre du MCH2 peuvent être compensées par des prélèvements de mêmes montants à la réserve pour amortissements.
 
-<sup>2</sup> La réserve pour amortissements est alimentée à titre unique par les plusvalues comptables réalisées sur la réévaluation des immobilisations lors du passage au MCH2. Des attributions ultérieures ne sont pas autorisées.
+<sup>2</sup> La réserve pour amortissements est alimentée à titre unique par les plus-values comptables réalisées sur la réévaluation des immobilisations lors du passage au MCH2. Des attributions ultérieures ne sont pas autorisées.
 
 <sup>3</sup> La réserve est utilisée jusqu’à son épuisement.
 
@@ -735,8 +725,6 @@ La présentation des comptes doit fournir une image de la situation financière 
 <sup>2</sup> Les comptes des institutions consolidées doivent respecter les principes de la valeur réelle en adoptant soit les normes de droit public, soit les règles équivalentes de droit privé, soit celles prescrites au niveau suisse pour un domaine particulier.
 
 <sup>3</sup> L'exécutif indique quel dispositif normatif doit être appliqué. Toute dérogation doit être précisée dans l’annexe des comptes.
-
-#### Principes
 
 ##### Art. 53 <a id="art-53"></a>
 
@@ -1061,10 +1049,7 @@ Le département cantonal ou le dicastère communal en charge des finances a nota
 
 #### Art. 78[^art_78-1] <a id="art-78"></a>
 
-| 1Un | retraitement | du | patrimoine | financier, | du | patrimoine |
-|---|---|---|---|---|---|---|
-
-administratif, des provisions et des comptes de régularisation est effectué selon les dispositions de la présente loi et les normes MCH2, au plus tard avec état au 1<sup>er</sup>janvier 2018.
+<sup>1</sup> Un retraitement du patrimoine financier, du patrimoine administratif, des provisions et des comptes de régularisation est effectué selon les dispositions de la présente loi et les normes MCH2, au plus tard avec état au 1<sup>er</sup> janvier 2018.
 
 <sup>2</sup> Les bénéfices de retraitement sont portés à la réserve liée au retraitement du patrimoine financier et à la réserve liée au retraitement du patrimoine administratif dans le capital propre. Ces réserves de retraitement peuvent notamment servir à compenser d’éventuelles réévaluations ultérieures de postes du patrimoine financier, ainsi qu’à procéder à des dotations des réserves de politique conjoncturelle, de lissage de revenus et pour amortissements du patrimoine administratif telles que définies aux articles 50 à 50b.
 
@@ -1148,6 +1133,12 @@ Cinq ans après l'entrée en vigueur du mécanisme de correction des pics conjon
 
 [^art_82b-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
 
+#### Art. 82c[^art_82c-1] <a id="art-82c"></a>
+
+Pour les exercices 2020 et 2021, en dérogation à l’article 50, alinéa1, lettre b, et à l’article 82a, alinéa1, les revenus extraordinaires de la Banque nationale suisse (BNS), excédant la part ordinaire du bénéfice allouée au canton selon convention conclue entre le Département fédéral des finances et la BNS, ne sont attribués à aucune réserve.
+
+[^art_82c-1]: Introduit par L du 1er décembre 2020 (FO 2020 N° 51) avec effet rétroactif au 31 décembre
+
 ## Titre X Dispositions finales 
 
 ### Abrogation du droit en vigueur
@@ -1157,12 +1148,7 @@ Cinq ans après l'entrée en vigueur du mécanisme de correction des pics conjon
 Les actes législatifs suivants sont abrogés:
 
 - a) loi sur les finances, du 21 octobre 1980[^art_83-1];
-
-| b) loi | concernant | l'affectation | des | crédits | inscrits | au | budget | des |
-|---|---|---|---|---|---|---|---|---|
-
-investissements, du 8 décembre 2010[^art_83-2];
-
+- b) loi concernant l'affectation des crédits inscrits au budget des investissements, du 8 décembre 2010[^art_83-2];
 - c) décret concernant l'amortissement des différents postes de l'actif des bilans de l'Etat et des communes, du 23 mars 1971[^art_83-3].
 
 [^art_83-1]: RLN VII 843
@@ -1193,11 +1179,11 @@ La présente loi est soumise au référendum facultatif.
 
 Loi promulguée par le Conseil d'Etat le 20 août 2014.
 
-### Modification temporaire du 26 mai 2020[^modification_temporaire_du_26_mai_202028-1]
+### Modification temporaire du 26 mai 2020[^modification_temporaire_du_26_mai_202029-1]
 
 En vue de mettre en œuvre au niveau cantonal les mesures prises par la Confédération dans le cadre de la gestion de la crise liée au Covid-19, il est dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’État soumet les dépenses engagées selon l’alinéa 1, entre le 26 mai 2020 à 13h30 et le 10 août 2020 à l’accord du Grand Conseil, au cours de la session des 29 et 30 septembre 2020.
 
-[^modification_temporaire_du_26_mai_202028-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre 2020  
+[^modification_temporaire_du_26_mai_202029-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
 
 ### Modification temporaire du 29 septembre 2020[^modification_temporaire_du_29_septembre_-1]
 
