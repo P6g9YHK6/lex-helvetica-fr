@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 190](https://img.shields.io/badge/Actes-190-A3261F)
+![Actes: 191](https://img.shields.io/badge/Actes-191-A3261F)
 
 ## Actes
 
@@ -78,6 +78,7 @@
 | [0.748.127.193.58](0.748.127.193.58%20Accord%20avec%20la%20R%C3%A9publique%20de%20Gambie%20relatif%20au%20trafic%20a%C3%A9rien%20de%20lignes%20%281994%29.md) | Accord du 26 janvier 1994 entre la Confédération suisse et la République de Gambie relatif au trafic aérien de lignes (avec annexe) |  | 2009-10-26 | 2009-10-26 ([RO 2007 1347](https://fedlex.data.admin.ch/eli/oc/2007/225)) |
 | [0.748.127.193.60](0.748.127.193.60%20Accord%20avec%20le%20Gouvernement%20de%20la%20G%C3%A9orgie%20relatif%20aux%20services%20a%C3%A9riens%20r%C3%A9guliers%20%282008%29.md) | Accord du 22 juillet 2008 entre le Conseil fédéral suisse et le Gouvernement de la Géorgie relatif aux services aériens réguliers (avec annexe) |  | 2010-11-16 | 2010-11-16 ([RO 2010 5699](https://fedlex.data.admin.ch/eli/oc/2010/808)) |
 | [0.748.127.193.63](0.748.127.193.63%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Ghana%20relatif%20aux%20services%20a%C3%A9riens%20r%C3%A9guliers%20%282010%29.md) | Accord du 30 août 2010 entre le Conseil fédéral suisse et le Gouvernement de la République du Ghana relatif aux services aériens réguliers (avec annexe) |  | 2010-08-30 | 2010-08-30 ([RO 2011 3619](https://fedlex.data.admin.ch/eli/oc/2011/502)) |
+| [0.748.127.193.67](0.748.127.193.67%20Accord%20avec%20le%20Royaume-Uni%20de%20Grande-Bretagne%20et%20de%20l%27Irlande%20du%20Nord%20relatif%20aux%20services%E2%80%A6%20%282018%29.md) | Accord du 17 décembre 2018 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et de l'Irlande du Nord relatif aux services aériens réguliers (avec annexe) |  | 2021-01-01 | 2021-01-01 ([RO 2020 6545](https://fedlex.data.admin.ch/eli/oc/2020/1065)) |
 | [0.748.127.193.72](0.748.127.193.72%20Accord%20provisoire%20relatif%20aux%20lignes%20a%C3%A9riennes%20avec%20la%20Gr%C3%A8ce%20%281948%29.md) | Accord provisoire du 26 mai 1948 relatif aux lignes aériennes entre la Suisse et la Grèce |  | 1948-05-26 | 1948-05-26 ([RO 1949 523](https://fedlex.data.admin.ch/eli/oc/1949/521_523_525)) |
 | [0.748.127.193.76](0.748.127.193.76%20Accord%20avec%20la%20R%C3%A9publique%20du%20Guatemala%20relatif%20aux%20transports%20a%C3%A9riens%20r%C3%A9guliers%20internationaux%20%281974%29.md) | Accord du 27 février 1974 entre la Confédération Suisse et la République du Guatemala relatif aux transports aériens réguliers internationaux |  | 1975-04-08 | 1975-04-08 ([RO 1975 565](https://fedlex.data.admin.ch/eli/oc/1975/565_565_565)) |
 | [0.748.127.193.81](0.748.127.193.81%20Accord%20relatif%20aux%20services%20a%C3%A9riens%20avec%20la%20R%C3%A9publique%20de%20Guin%C3%A9e%20%281963%29.md) | Accord du 1<sup>er</sup> février 1963 relatif aux services aériens entre la Confédération Suisse et la République de Guinée |  | 1964-01-18 | 1964-01-18 ([RO 1963 1135](https://fedlex.data.admin.ch/eli/oc/1963/1126_1135_1176)) |
