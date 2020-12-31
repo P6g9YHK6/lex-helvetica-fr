@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -25,4 +25,5 @@
 | [721.3.26](721.3.26%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Seisefl%C3%BCe%2C%20sur%20le%20territoire%20des%20communes%20d%27Ueberstorf%E2%80%A6.md) | Ordonnance concernant la réserve forestière Seiseflüe, sur le territoire des communes d'Ueberstorf, Heitenried et St. Antoni |  | 2019-05-01 | 2019-05-01 ([FR 2019_044](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5501/pdf_file)) |
 | [721.3.27](721.3.27%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Naturwaud%20Seisefl%C3%BCe%202%2C%20sur%20le%20territoire%20des%20communes%E2%80%A6.md) | Ordonnance concernant la réserve forestière Naturwaud Seiseflüe 2, sur le territoire des communes d'Alterswil et St. Antoni |  | 2020-05-01 | 2020-05-01 ([FR 2020_055](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6025/pdf_file)) |
 | [721.3.28](721.3.28%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Le%20Pralet%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière Le Pralet, sur le territoire de la commune de Val-de-Charmey |  | 2020-05-01 | 2020-05-01 ([FR 2020_056](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6027/pdf_file)) |
+| [721.3.29](721.3.29%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20sp%C3%A9ciale%20Joux%20de%20Laisse%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière spéciale Joux de Laisse, sur le territoire de la commune de Val-de-Charmey |  | 2021-01-01 | 2021-01-01 ([FR 2021_166](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7093/pdf_file)) |
 | [721.3.30](721.3.30%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Paccot-Caquerette%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière Paccot-Caquerette, sur le territoire de la commune de Châtel-Saint-Denis |  | 2021-01-01 | 2021-01-01 ([FR 2021_165](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7091/pdf_file)) |
