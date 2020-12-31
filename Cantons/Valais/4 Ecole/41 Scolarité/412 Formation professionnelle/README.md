@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [412.309](412.309%20Ordonnance%20concernant%20le%20fonctionnement%20des%20%C3%A9coles%20cantonales%20du%20secondaire%20du%20deuxi%C3%A8me%20degr%C3%A9%E2%80%A6.md) | Ordonnance concernant le fonctionnement des écoles cantonales du secondaire du deuxième degré professionnel |  | 2013-09-01 | 2013-09-01 |
 | [412.310](412.310%20Ordonnance%20concernant%20l%27organisation%20et%20les%20directions%20des%20%C3%A9coles%20cantonales%20du%20secondaire%E2%80%A6%20%28OODESP%29.md) | Ordonnance concernant l'organisation et les directions des écoles cantonales du secondaire du deuxième degré professionnel | OODESP | 2000-09-01 | 2012-09-01 |
 | [412.5](412.5%20Loi%20sur%20le%20fonds%20cantonal%20en%20faveur%20de%20la%20formation%20professionnelle%20%28LFFP%29.md) | Loi sur le fonds cantonal en faveur de la formation professionnelle | LFFP | 2006-01-01 | 2013-01-01 |
-| [412.500](412.500%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20fonds%20cantonal%20en%20faveur%20de%20la%20formation%20professionnelle.md) | Règlement d'exécution de la loi sur le fonds cantonal en faveur de la formation professionnelle |  | 2006-01-01 | 2013-01-01 |
+| [412.500](412.500%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20le%20fonds%20cantonal%20en%20faveur%20de%20la%20formation%20professionnelle.md) | Règlement d'exécution de la loi sur le fonds cantonal en faveur de la formation professionnelle |  | 2006-01-01 | 2021-01-01 ([VS 2020-100](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/992/pdf_file)) |
+| [412.510](412.510%20R%C3%A8glement%20concernant%20le%20fonds%20cantonal%20de%20la%20formation%20continue%20des%20adultes%20%28RFCFCA%29.md) | Règlement concernant le fonds cantonal de la formation continue des adultes | RFCFCA | 2021-01-01 | 2021-01-01 ([VS 2020-100](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/992/pdf_file)) |
 | [412.550](412.550%20R%C3%A8glement%20concernant%20le%20compte%20de%20financement%20sp%C3%A9cial%20Formation%20professionnelle.md) | Règlement concernant le compte de financement spécial "Formation professionnelle" |  | 2010-10-27 | 2010-10-27 |
 | [412.6](412.6%20Accord%20intercantonal%20sur%20les%20contributions%20dans%20le%20domaine%20de%20la%20formation%20professionnelle%20initiale.md) | Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale | Accord sur les écoles professionnelles, AEPr | 2007-09-01 | 2007-09-01 |
