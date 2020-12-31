@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -21,3 +21,4 @@
 | [419.20](419.20%20Loi%20cr%C3%A9ant%20la%20Haute%20%C3%A9cole%20sp%C3%A9cialis%C3%A9e%20sant%C3%A9-social%20Valais%20%28HEVs2%29.md) | Loi créant la Haute école spécialisée santé-social Valais (HEVs2) |  | 2002-10-01 | 2015-01-01 |
 | [419.200](419.200%20Ordonnance%20concernant%20le%20statut%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20du%20Valais%20%28OSP-HEP-VS%29.md) | Ordonnance concernant le statut du personnel de la Haute école pédagogique du Valais | OSP-HEP-VS | 2021-01-01 | 2021-01-01 ([VS 2020-095](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/966/pdf_file)) |
 | [419.202](419.202%20Ordonnance%20concernant%20le%20traitement%20du%20personnel%20de%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%20du%20Valais%20%28OTP-HEP-VS%29.md) | Ordonnance concernant le traitement du personnel de la Haute école pédagogique du Valais | OTP-HEP-VS | 2021-01-01 | 2021-01-01 ([VS 2020-096](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/968/pdf_file)) |
+| [419.204](419.204%20Ordonnance%20concernant%20la%20gestion%20et%20le%20contr%C3%B4le%20financiers%20de%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%E2%80%A6%20%28OGCF-HEP-VS%29.md) | Ordonnance concernant la gestion et le contrôle financiers de la Haute école pédagogique du Valais | OGCF-HEP-VS | 2021-01-01 | 2021-01-01 ([VS 2020-097](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/970/pdf_file)) |
