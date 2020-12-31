@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -17,4 +17,5 @@
 | [419.01.4](419.01.4%20R%C3%A8glement%20sur%20la%20participation%20aux%20b%C3%A9n%C3%A9fices%20g%C3%A9n%C3%A9r%C3%A9s%20par%20la%20valorisation%20des%20r%C3%A9sultats%E2%80%A6%20%28RParVal%29.md) | Règlement sur la participation aux bénéfices générés par la valorisation des résultats de la recherche appliquée au sein des hautes écoles cantonales de type HES | RParVal | 2015-01-01 | 2015-01-01 |
 | [419.01.5](419.01.5%20R%C3%A8glement%20sur%20les%20assistants%20des%20hautes%20%C3%A9coles%20cantonales%20vaudoises%20de%20type%20HES%20%28RA-HEV%29.md) | Règlement sur les assistants des hautes écoles cantonales vaudoises de type HES | RA-HEV | 2015-09-01 | 2015-09-01 |
 | [419.01.6](419.01.6%20R%C3%A8glement%20sur%20les%20cours%20pr%C3%A9paratoires%20organis%C3%A9s%20par%20les%20hautes%20%C3%A9coles%20vaudoises%20de%20type%20HES%20%28RCP-HEV%29.md) | Règlement sur les cours préparatoires organisés par les hautes écoles vaudoises de type HES | RCP-HEV | 2015-09-01 | 2018-11-01 |
+| [419.011](419.011%20D%C3%A9cret%20sur%20le%20Plan%20d%27intentions%20cantonal%202021-2024%20des%20Hautes%20%C3%A9coles%20vaudoises%20de%20type%20HES%20%28D-HES%29.md) | Décret sur le Plan d'intentions cantonal 2021-2024 des Hautes écoles vaudoises de type HES | D-HES | 2021-01-01 | 2021-01-01 |
 | [419.11.230620.1](419.11.230620.1%20D%C3%A9cret%20sur%20les%20mesures%20prises%20dans%20le%20domaine%20de%20l%27enseignement%20%C3%A0%20la%20Haute%20%C3%A9cole%20p%C3%A9dagogique%E2%80%A6%20%28COVID-19%29.md) | Décret sur les mesures prises dans le domaine de l'enseignement à la Haute école pédagogique dans le cadre de la lutte contre le coronavirus (COVID-19) |  | 2020-09-01 | 2020-09-01 |
