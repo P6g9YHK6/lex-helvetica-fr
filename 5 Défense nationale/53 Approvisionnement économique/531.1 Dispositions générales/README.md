@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [531.11](531.11%20Ordonnance%20sur%20l%27approvisionnement%20%C3%A9conomique%20du%20pays%20%28OAEP%29.md) | Ordonnance du 10 mai 2017 sur l'approvisionnement économique du pays (OAEP) | OAEP | 2017-06-01 | 2017-06-01 ([RO 2017 3121](https://fedlex.data.admin.ch/eli/oc/2017/309)) |
+| [531.11](531.11%20Ordonnance%20sur%20l%27approvisionnement%20%C3%A9conomique%20du%20pays%20%28OAEP%29.md) | Ordonnance du 10 mai 2017 sur l'approvisionnement économique du pays (OAEP) | OAEP | 2017-06-01 | 2021-01-01 ([RO 2020 5871](https://fedlex.data.admin.ch/eli/oc/2020/988)) |
