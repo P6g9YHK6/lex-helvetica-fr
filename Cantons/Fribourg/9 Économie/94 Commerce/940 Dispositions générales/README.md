@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [940.1](940.1%20Loi%20sur%20l%27exercice%20du%20commerce%20%28LCom%29.md) | Loi sur l'exercice du commerce | LCom | 1999-01-01 | 2021-01-01 ([FR 2020_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6195/pdf_file)) |
-| [940.11](940.11%20R%C3%A8glement%20sur%20l%27exercice%20du%20commerce%20%28RCom%29.md) | Règlement sur l'exercice du commerce | RCom | 1999-01-01 | 2018-10-01 ([FR 2018_072](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5235/pdf_file)) |
+| [940.11](940.11%20R%C3%A8glement%20sur%20l%27exercice%20du%20commerce%20%28RCom%29.md) | Règlement sur l'exercice du commerce | RCom | 1999-01-01 | 2021-01-01 ([FR 2021_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6461/pdf_file)) |
 | [940.15](940.15%20Ordonnance%20permettant%20%C3%A0%20certains%20types%20de%20commerces%20d%27employer%20du%20personnel%20sans%20autorisation%20durant%E2%80%A6.md) | Ordonnance permettant à certains types de commerces d'employer du personnel sans autorisation durant deux dimanches ou jours fériés par année |  | 2012-10-01 | 2012-10-01 ([FR 2012_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3525/pdf_file)) |
 | [940.2](940.2%20Loi%20sur%20l%27exercice%20de%20la%20prostitution.md) | Loi sur l'exercice de la prostitution |  | 2011-01-01 | 2015-07-01 ([FR 2014_103](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4101/pdf_file)) |
 | [940.21](940.21%20Ordonnance%20sur%20l%27exercice%20de%20la%20prostitution.md) | Ordonnance sur l'exercice de la prostitution |  | 2011-01-01 | 2015-07-01 ([FR 2015_057](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4245/pdf_file)) |
