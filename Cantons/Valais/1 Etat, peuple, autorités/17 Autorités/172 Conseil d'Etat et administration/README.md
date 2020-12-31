@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -37,3 +37,4 @@
 | [172.6](172.6%20Loi%20sur%20la%20proc%C3%A9dure%20et%20la%20juridiction%20administratives%20%28LPJA%29.md) | Loi sur la procédure et la juridiction administratives | LPJA | 2001-01-01 | 2018-01-01 |
 | [172.61](172.61%20Loi%20supprimant%20une%20instance%20de%20recours%20administratif.md) | Loi supprimant une instance de recours administratif |  | 1996-03-15 | 1996-03-15 |
 | [172.8](172.8%20Loi%20sur%20les%20bases%20de%20donn%C3%A9es%20r%C3%A9f%C3%A9rentielles%20et%20sur%20l%27harmonisation%20des%20registres%20des%20personnes%E2%80%A6%20%28LBDR%29.md) | Loi sur les bases de données référentielles et sur l'harmonisation des registres des personnes, des entreprises et établissements ainsi que des bâtiments et logements | LBDR | 2020-05-01 | 2020-05-01 ([VS 2020-026](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/810/pdf_file)) |
+| [172.810](172.810%20Ordonnance%20d%E2%80%99application%20g%C3%A9n%C3%A9rale%20de%20la%20loi%20sur%20les%20bases%20de%20donn%C3%A9es%20r%C3%A9f%C3%A9rentielles%E2%80%A6%20%28OgBDR%29.md) | Ordonnance d’application générale de la loi sur les bases de données référentielles et sur l’harmonisation des registres | OgBDR | 2021-01-01 | 2021-01-01 ([VS 2021-012](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1070/pdf_file)) |
