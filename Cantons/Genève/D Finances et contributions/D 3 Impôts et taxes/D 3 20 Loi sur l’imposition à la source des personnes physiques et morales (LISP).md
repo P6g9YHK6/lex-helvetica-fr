@@ -4,221 +4,208 @@ nr: "D 3 20"
 title: "Loi sur l’imposition à la source des personnes physiques et morales"
 short: "LISP"
 link: "https://www.lexfind.ch/fe/de/tol/31309"
-version_date: "2014-01-01"
+version_date: "2021-01-01"
 type: "Loi"
 in_force_since: "2002-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur l’imposition à la source des personnes physiques et morales (LISP)
+# Refonte
 
-Tableau historique
+## Loi sur l’imposition à la source des personnes physiques et morales (LISP) 
 
-du 23 septembre 1994
+du 16 janvier 2020
 
-(Entrée en vigueur : 1er janvier 1995)
+(Entrée en vigueur : 1<sup>er</sup> janvier 2021)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990, décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur la révision de l’imposition à la source du revenu de l’activité lucrative, du 16 décembre 2016, décrète ce qui suit :
 
-## Chapitre I Personnes physiques domiciliées ou en séjour dans le canton
+## Chapitre I Personnes physiques domiciliées ou en séjour dans le canton au regard du droit fiscal 
 
 ### Art. 1 Personnes soumises à l’impôt à la source <a id="art-1"></a>
 
-1 Les travailleurs étrangers qui, sans être au bénéfice d’un permis d’établissement, sont domiciliés ou en séjour dans le canton, et les enfants mineurs quelle que soit leur nationalité, sont assujettis à un impôt perçu à la source sur le revenu de leur activité lucrative dépendante. En sont exclus les revenus soumis à l’imposition selon l’article 44 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.(6) 2 Les époux qui vivent en ménage commun sont imposés selon la procédure ordinaire si l’un d’eux a la nationalité suisse ou est au bénéfice d’un permis d’établissement. 3 Ne sont pas assujettis à la perception de l’impôt à la source :
+<sup>1</sup> Les travailleurs étrangers sans autorisation d’établissement qui sont domiciliés ou en séjour dans le canton au regard du droit fiscal et les enfants mineurs, quelle que soit leur nationalité, sont assujettis à un impôt perçu à la source sur le revenu de leur activité lucrative dépendante. En sont exclus les revenus soumis à l’imposition selon la procédure simplifiée de l’article 44 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.
 
-- a) les propriétaires d’immeubles sis dans le canton de Genève;
-- b) les contribuables qui acquittent l’impôt sur la fortune dans le canton;
-- c) les contribuables rémunérés directement par un employeur domicilié à l’étranger, à l’exception des personnes visées à l’article 8.
+<sup>2</sup> Les époux qui vivent en ménage commun ne sont pas imposés à la source si l’un d’eux a la nationalité suisse ou est au bénéfice d’une autorisation d’établissement.
 
 ### Art. 2 Prestations imposables <a id="art-2"></a>
 
-1 L’impôt est calculé sur le revenu brut. 2 Tous les revenus provenant d’une activité pour le compte d’autrui sont imposables, y compris les revenus accessoires tels que les indemnités pour prestations spéciales, les commissions, les allocations, les primes pour ancienneté de service, les gratifications, les pourboires, les tantièmes, les participations de collaborateur et tout autre avantage appréciable en argent, de même que les revenus acquis en compensation tels que les indemnités journalières d’assurance-maladie, d’assurances contre les accidents ou de l’assurance-chômage.(9) 3 Les prestations en nature et les pourboires sont évalués, en règle générale, selon les normes de l’assurance-vieillesse et survivants fédérale.
+<sup>1</sup> L’impôt est calculé sur le revenu brut.
 
-### Art. 3 Principe régissant l’établissement des barèmes <a id="art-3"></a>
+<sup>2</sup> Sont soumis à l’impôt :
 
-1 Le barème des retenues est établi d’après les taux de l’impôt sur le revenu des personnes physiques. 2 Les retenues comprennent les impôts fédéral, cantonal et communal, ce dernier correspondant à la charge fiscale moyenne des communes du canton. 3 Les taux de l’impôt fédéral sont fixés par la législation fédérale. 4 Le même barème s’applique dans tout le canton.
+- a)  les revenus provenant d’une activité lucrative dépendante au sens de l’article 1, alinéa 1, de la présente loi, les revenus accessoires, tels que les avantages appréciables en argent dérivant de participations de collaborateur, ainsi que les prestations en nature, exception faite des frais de formation et de formation continue à des fins professionnelles assumés par l’employeur au sens de l’article 18, alinéa 2, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009;
+- b)  les revenus acquis en compensation, et
+- c)  les prestations au sens de l’article 18, alinéa 3, de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946.
 
-### Art. 4 Structure du barème <a id="art-4"></a>
+<sup>3</sup> Les prestations en nature et les pourboires sont évalués, en règle générale, selon les normes de l’assurance-vieillesse et survivants fédérale.
 
-1 Le barème tient compte des frais professionnels, des primes et des cotisations d’assurance sous forme de forfait, ainsi que des charges de famille. 2 L’impôt concernant les époux vivant en ménage commun et qui exercent tous deux une activité lucrative est calculé selon des barèmes qui tiennent compte du cumul des revenus des conjoints, des déductions prévues à l’alinéa 1 et de la déduction accordée en cas d’activité des 2 conjoints. 3 L’alinéa 2 s’applique par analogie aux partenaires enregistrés au sens de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004. Dans la présente loi, les partenaires enregistrés ont le même statut que des époux.(6)
+### Art. 3 Structure des barèmes et calcul des retenues d’impôt <a id="art-3"></a>
 
-### Art. 5 Taxation complémentaire <a id="art-5"></a>
+<sup>1</sup> Les retenues d’impôt à la source sont fixées sur la base des barèmes de l’impôt sur le revenu des personnes physiques et comprennent les impôts fédéral, cantonal et communal, y compris les centimes additionnels cantonaux et communaux, les centimes additionnels communaux étant calculés forfaitairement.
 
-1 Les personnes assujetties à l’impôt à la source sont soumises à un impôt complémentaire sur les revenus qui n’ont pas été l’objet d’une retenue. L’impôt complémentaire est calculé au taux du revenu brut global d’après les barèmes visés à l’article 3. 2 Font toutefois l’objet d’une imposition séparée selon la procédure ordinaire les capitaux provenant de la prévoyance professionnelle et de formes reconnues de prévoyance individuelle liée.
+<sup>2</sup> Les dépenses professionnelles, les primes d’assurance et les déductions pour charges de famille sont prises en considération forfaitairement et sont intégrées dans les barèmes.
 
-### Art. 6 Procédure ordinaire <a id="art-6"></a>
+<sup>3</sup> L’impôt concernant les époux vivant en ménage commun et qui exercent tous deux une activité lucrative est calculé selon des barèmes qui tiennent compte du cumul des revenus des conjoints, des déductions prévues à l’alinéa 2 et de la déduction accordée en cas d’activité des deux conjoints.
 
-Si le revenu brut soumis à l’impôt à la source du contribuable ou de son conjoint qui vit en ménage commun avec lui excède le montant annuel de 500 000 francs, une taxation est faite ultérieurement selon la procédure ordinaire; l’impôt retenu à la source est imputé, sans intérêt, sur l’impôt perçu selon la procédure ordinaire.
+<sup>4</sup> L’administration fédérale des contributions fixe avec les cantons de manière uniforme, d’une part, comment notamment le 13<sup>e</sup> salaire, les gratifications, les horaires variables, le travail rémunéré à l’heure, le travail à temps partiel ou l’activité lucrative accessoire ainsi que les prestations au sens de l’article 18, alinéa 3, de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, doivent être pris en compte et, d’autre part, quels sont les éléments déterminants pour le calcul du taux de l’impôt. Elle fixe aussi avec les cantons la procédure à suivre en cas de changement de barème, d’adaptation ou de correction rétroactive des salaires ainsi que de prestations fournies avant ou après l’engagement.
 
-## Chapitre II Personnes physiques et morales qui ne sont ni domiciliées, ni en séjour en Suisse
+<sup>5</sup> En accord avec l’autorité cantonale, elle fixe les taux qui doivent être incorporés dans le barème cantonal au titre de l’impôt fédéral direct.
 
-### Art. 7 Travailleurs <a id="art-7"></a>
+<sup>6</sup> Les dispositions de la présente loi relatives aux époux vivant en ménage commun s’appliquent par analogie aux partenaires enregistrés au sens de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004. Dans la présente loi, les partenaires enregistrés ont le même statut que les époux.
 
-Les travailleurs, y compris les enfants mineurs, qui, sans être domiciliés ni en séjour en Suisse, exercent une activité lucrative dépendante, sont soumis à l’impôt à la source sur le revenu de leur activité conformément aux articles 2 à 4. En sont exclus les revenus soumis à l’imposition selon l’article 44 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.(6)
+### Art. 4 Taxation ordinaire ultérieure obligatoire <a id="art-4"></a>
 
-### Art. 8 Artistes, sportifs et conférenciers <a id="art-8"></a>
+<sup>1</sup> Les personnes imposées à la source en vertu de l’article 1, alinéa 1, sont soumises à une taxation ordinaire ultérieure si, alternativement :
 
-1 S’ils sont domiciliés à l’étranger, les artistes, les sportifs et les conférenciers doivent l’impôt sur le revenu de leur activité professionnelle dans le canton, y compris les indemnités qui y sont liées. Il en va de même pour les revenus et indemnités qui ne sont pas versées à l’artiste, au sportif ou au conférencier lui-même, mais au tiers qui a organisé ses activités. 2 Le taux de l’impôt cantonal et communal s’élève :
+- a)  leurs revenus bruts atteignent ou dépassent un certain montant durant une année fiscale;
+- b)  les revenus dont elles disposent ne sont pas soumis à l’impôt à la source;
+- c)  elles disposent d’une fortune imposable.
 
-9,2% pour des recettes journalières jusqu’à 200 fr.
+<sup>2</sup> Le Département fédéral des finances fixe le montant visé à l’alinéa 1, lettre a, en collaboration avec les cantons.
 
-| 9,6% pour des recettes journalières de | 201 fr. à | 500 fr. |
+<sup>3</sup> Sont également soumis à la taxation ordinaire ultérieure les conjoints des personnes définies à l’alinéa 1 dans la mesure où les époux vivent en ménage commun.
+
+<sup>4</sup> Les personnes qui disposent d’une fortune et de revenus visés à l’alinéa 1, lettres b et c, ont jusqu’au 31 mars de l’année suivant l’année fiscale concernée pour demander le formulaire de déclaration d’impôt à l’autorité fiscale.
+
+<sup>5</sup> La taxation ordinaire ultérieure s’applique jusqu’à la fin de l’assujettissement à la source.
+
+<sup>6</sup> Le montant de l’impôt perçu à la source est imputé sans intérêts.
+
+### Art. 5 Taxation ordinaire ultérieure sur demande <a id="art-5"></a>
+
+<sup>1</sup> Les personnes imposées à la source en vertu de l’article 1, alinéa 1, qui ne remplissent aucune des conditions fixées à l’article 4, alinéa 1, peuvent, si elles en font la demande, être soumises à une taxation ultérieure selon la procédure ordinaire.
+
+<sup>2</sup> La demande s’étend également au conjoint qui vit en ménage commun avec la personne qui a demandé une taxation ordinaire ultérieure.
+
+<sup>3</sup> La demande doit avoir été déposée au plus tard le 31 mars de l’année suivant l’année fiscale concernée. Les personnes qui quittent la Suisse doivent avoir demandé la taxation ordinaire ultérieure au moment du dépôt de la formule d’annonce de départ.
+
+<sup>4</sup> A défaut d’une taxation ordinaire ultérieure sur demande, l’impôt à la source se substitue aux impôts fédéral, cantonal et communal sur le revenu de l’activité lucrative perçus selon la procédure ordinaire. Aucune déduction ultérieure supplémentaire n’est accordée.
+
+<sup>5</sup> L’article 4, alinéas 5 et 6, est applicable.
+
+## Chapitre II Personnes physiques qui ne sont ni domiciliées ni en séjour en Suisse au regard du droit fiscal et personnes morales qui n’ont ni leur siège ni leur administration effective en Suisse 
+
+### Art. 6 Travailleurs <a id="art-6"></a>
+
+<sup>1</sup> Les frontaliers, les résidents à la semaine et les résidents de courte durée domiciliés à l’étranger, qui exercent une activité lucrative dépendante en Suisse, sont soumis à l’impôt à la source sur le revenu de leur activité en Suisse, conformément aux articles 2 et 3 de la présente loi. En sont exclus les revenus soumis à l’imposition selon la procédure simplifiée de l’article 44 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.
+
+<sup>2</sup> Sont également soumises à l’impôt à la source selon les articles 2 et 3 de la présente loi les personnes domiciliées à l’étranger qui travaillent dans le trafic international, à bord d’un bateau, d’un aéronef ou d’un véhicule de transports routiers et reçoivent un salaire ou d’autres rémunérations d’un employeur ayant son siège ou un établissement stable dans le canton; les marins travaillant à bord de navires de haute mer sont exemptés de cet impôt.
+
+### Art. 7 Artistes, sportifs et conférenciers <a id="art-7"></a>
+
+<sup>1</sup> S’ils sont domiciliés à l’étranger, les artistes tels que les artistes de théâtre, de cinéma, de radio, de télévision, de spectacles de variétés et les musiciens, ainsi que les sportifs et les conférenciers, doivent l’impôt sur le revenu de leur activité personnelle dans le canton, y compris les indemnités qui y sont liées. Il en va de même pour les revenus et indemnités qui ne sont pas versés à l’artiste, au sportif ou au conférencier lui-même, mais au tiers qui a organisé ses activités.
+
+<sup>2</sup> Le taux de l’impôt cantonal et communal, y compris les centimes additionnels cantonaux et communaux, les centimes additionnels communaux étant calculés forfaitairement, s’élève à :
+
+| 9,2% | pour des recettes journalières jusqu’à | 200 fr. |
 |---|---|---|
-| 12,6% pour des recettes journalières de | 501 fr. à 1 000 fr. |
-| 15% | pour des recettes journalières de | 1 001 fr. à 3 000 fr. |
-| 18% | pour des recettes journalières supérieures à 3 000 fr. |
+| 9,6% | pour des recettes journalières de | 201 à 500 fr. |
+| 12,6% | pour des recettes journalières de | 501 à 1 000 fr. |
+| 15% | pour des recettes journalières de | 1 001 à 3 000 fr. |
+| 18% | pour des recettes journalières supérieures | 3 000 fr. |
 
-3 Les recettes journalières comprennent les recettes brutes, y compris tous les revenus accessoires et les indemnités, déduction faite des frais d’acquisition. 4 L’organisateur du spectacle dans le canton est solidairement responsable du paiement de l’impôt.
+à
 
-### Art. 9(9) Administrateurs <a id="art-9"></a>
+<sup>3</sup> Les recettes journalières comprennent les recettes brutes y compris tous les revenus accessoires et les indemnités, déduction faite des frais d’acquisition. Ces derniers s’élèvent à :
 
-1 Les personnes domiciliées à l’étranger qui sont membres de l’administration ou de la direction de personnes morales ayant leur siège ou leur administration effective dans le canton, doivent l’impôt sur les tantièmes, les jetons de présence, les indemnités fixes, les participations de collaborateur et autres rémunérations qui leur sont versés. 2 Les personnes domiciliées à l’étranger qui sont membres de l’administration ou de la direction d’entreprises étrangères ayant un établissement stable dans le canton, doivent l’impôt sur les tantièmes, les jetons de présence, les indemnités fixes, les participations de collaborateur et autres rémunérations qui leur sont versés par l’intermédiaire de l’établissement stable. 3 Le taux de l’impôt cantonal et communal est fixé à 20% du revenu brut.
+- a)  50% des revenus bruts pour les artistes;
+- b)  20% des revenus bruts pour les sportifs et les conférenciers.
 
-### Art. 10 Bénéficiaires de prestations ayant exercé une activité pour le compte d’autrui régie par le droit public <a id="art-10"></a>
+<sup>4</sup> L’organisateur du spectacle dans le canton est solidairement responsable du paiement de l’impôt.
 
-1 Si elles sont domiciliées à l’étranger, les personnes qui, en suite d’une activité pour le compte d’autrui régie par le droit public, reçoivent des rentes de vieillesse, d’invalidité ou de survivants ou d’autres prestations périodiques ou en capital d’un employeur ou d’une caisse de prévoyance ayant son siège dans le canton doivent l’impôt sur le montant brut de ces prestations. 2 Le taux de l’impôt cantonal et communal sur les rentes est fixé à 9%. 3 Le taux de l'impôt sur les prestations en capital correspond au 1/5 des taux prévus à l'article 41 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, y compris les centimes additionnels cantonaux et communaux calculés forfaitairement.(6)
+<sup>5</sup> Le montant des revenus bruts à partir duquel l’impôt est retenu est fixé d’entente avec le Département fédéral des finances.
 
-### Art. 11 Bénéficiaires de prestations provenant d’institutions de prévoyance de droit privé <a id="art-11"></a>
+### Art. 8 Administrateurs <a id="art-8"></a>
 
-1 S’ils sont domiciliés à l’étranger, les bénéficiaires de prestations provenant d’institutions de droit privé de prévoyance professionnelle ayant leur siège ou un établissement stable dans le canton ou fournies selon des formes reconnues de prévoyance individuelle liée doivent l’impôt sur le montant brut de ces prestations. 2 Le taux de l’impôt cantonal et communal sur les rentes est fixé à 9%. 3 Le taux de l'impôt sur les prestations en capital correspond au 1/5 des taux prévus à l'article 41 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, y compris les centimes additionnels cantonaux et communaux calculés forfaitairement.(6)
+<sup>1</sup> Les personnes domiciliées à l’étranger qui sont membres de l’administration ou de la direction de personnes morales ayant leur siège ou leur administration effective dans le canton doivent l’impôt sur les tantièmes, les jetons de présence, les indemnités fixes, les participations de collaborateur et les autres rémunérations qui leur sont versées. Il en va de même si ces rémunérations sont versées à un tiers.
 
-### Art. 12 Travailleurs dans une entreprise de transports internationaux <a id="art-12"></a>
+<sup>2</sup> Les personnes domiciliées à l’étranger qui sont membres de l’administration ou de la direction d’entreprises étrangères ayant un établissement stable dans le canton doivent l’impôt sur les tantièmes, les jetons de présence, les indemnités fixes, les participations de collaborateur et les autres rémunérations qui leur sont versées par l’intermédiaire de l’établissement stable.
 
-Les personnes domiciliées à l’étranger qui, travaillant dans le trafic international, à bord d’un bateau, d’un aéronef ou d’un véhicule de transports routiers, reçoivent un salaire ou d’autres rémunérations d’un employeur ayant son siège ou un établissement stable dans le canton doivent l’impôt sur ces prestations conformément aux articles 2 à 4.
+<sup>3</sup> Le taux de l’impôt cantonal et communal est fixé à 20% du revenu brut, y compris les centimes additionnels cantonaux et communaux, les centimes additionnels communaux étant calculés forfaitairement.
 
-### Art. 13 Créanciers hypothécaires <a id="art-13"></a>
+### Art. 9 Créanciers hypothécaires <a id="art-9"></a>
 
-1 Si elles sont domiciliées à l’étranger, les personnes qui sont titulaires ou usufruitières de créances garanties par un gage immobilier ou un nantissement de titres hypothécaires grevant un immeuble sis dans le canton doivent l’impôt sur les intérêts qui leur sont versés. 2 Le taux de l’impôt cantonal et communal est fixé à 17% du revenu brut.
+<sup>1</sup> Si elles sont domiciliées à l’étranger, les personnes qui sont titulaires ou usufruitières de créances garanties par un gage immobilier ou un nantissement sur des immeubles sis dans le canton doivent l’impôt sur les intérêts qui leur sont versés.
 
-### Art. 13A(9) Bénéficiaires de participations de collaborateur <a id="art-13a"></a>
+<sup>2</sup> Le taux de l’impôt cantonal et communal est fixé à 17% du revenu brut, y compris les centimes additionnels cantonaux et communaux, les centimes additionnels communaux étant calculés forfaitairement.
 
-1 Les personnes qui sont domiciliées à l’étranger lorsqu’elles perçoivent des avantages appréciables en argent dérivant d’options de collaborateur non négociables (art. 18B, al. 3, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009) sont imposées proportionnellement sur cet avantage conformément à l’article 18D de la loi précitée. 2 Le taux de l’impôt cantonal et communal est fixé à 20% de l’avantage appréciable en argent.
+### Art. 10 Bénéficiaires de remboursements de cotisations AVS <a id="art-10"></a>
 
-## Chapitre III Perception de l’impôt à la source dans les relations intercantonales
+<sup>1</sup> Les bénéficiaires de prestations au sens de l’article 18, alinéa 3, de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, doivent l’impôt à la source sur ces prestations.
 
-### Art. 14 Assistance entre cantons <a id="art-14"></a>
+<sup>2</sup> Le taux de l’impôt cantonal et communal, y compris les centimes additionnels cantonaux et communaux, les centimes additionnels communaux étant calculés forfaitairement, est calculé selon l’article 45, alinéa 2, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009.
 
-1 Le canton prête gratuitement aux autres cantons son assistance administrative et juridique pour le prélèvement de l’impôt à la source. 2 Lorsque le contribuable n’est pas assujetti à l’impôt dans le canton, l’autorité compétente vire les impôts encaissés à l’autorité fiscale du canton auquel appartient le droit d’imposer.
+### Art. 11 Bénéficiaires de prestations de prévoyance découlant de rapports de travail de droit public <a id="art-11"></a>
 
-### Art. 15 For d’imposition <a id="art-15"></a>
+<sup>1</sup> Les personnes domiciliées à l’étranger qui reçoivent d’un employeur ou d’une institution de prévoyance sis dans le canton des pensions, des retraites ou d’autres prestations découlant de rapports de travail de droit public doivent l’impôt sur le montant brut de ces prestations.
 
-1 Les contribuables mentionnés aux articles 7 et 8 sont imposables dans le canton où s’exerce leur activité. 2 Les contribuables mentionnés aux articles 9, 11 et 12 sont imposables dans le canton du siège, de l’administration effective ou de l’établissement stable de l’entreprise ou de l’institution qui leur verse les prestations. 3 Les contribuables mentionnés à l’article 13 sont imposables dans le canton de situation de l’immeuble. 4 Les contribuables mentionnés à l’article 10 sont imposables dans le canton du siège de l’institution qui leur verse les prestations.
+<sup>2</sup> Le taux de l’impôt cantonal et communal est fixé pour les rentes à 9%, y compris les centimes additionnels cantonaux et communaux, les centimes additionnels communaux étant calculés forfaitairement; pour les prestations en capital, l’impôt est calculé selon l’article 45, alinéa 2, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, y compris les centimes additionnels cantonaux et communaux, les centimes additionnels communaux étant calculés forfaitairement.
 
-### Art. 16 Droit cantonal applicable <a id="art-16"></a>
+### Art. 12 Bénéficiaires de prestations provenant d’institutions de prévoyance de droit privé <a id="art-12"></a>
 
-1 L’obligation du débiteur de retenir l’impôt à la source est régie par le droit du canton dans lequel il a son siège ou son établissement stable. 2 Le contribuable est imposé conformément au droit du canton auquel appartient le droit d’imposer. Les impôts retenus et versés par le débiteur hors du canton sont déduits des impôts dus; les impôts perçus en trop sont restitués au contribuable sans intérêt; si les impôts perçus sont insuffisants, la différence est exigée du contribuable sans intérêt.
+<sup>1</sup> S’ils sont domiciliés à l’étranger, les bénéficiaires de prestations provenant d’institutions de droit privé de prévoyance professionnelle ou de prévoyance individuelle liée ayant leur siège ou un établissement stable dans le canton doivent l’impôt sur le montant brut de ces prestations.
 
-## Chapitre IV Procédure et dispositions pénales
+<sup>2</sup> Le taux de l’impôt cantonal et communal est fixé pour les rentes à 9%, y compris les centimes additionnels cantonaux et communaux, les centimes additionnels communaux étant calculés forfaitairement; pour les prestations en capital, l’impôt est calculé selon l’article 45, alinéa 2, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, y compris les centimes additionnels cantonaux et communaux, les centimes additionnels communaux étant calculés forfaitairement.
 
-### Art. 17 Impôts pris en considération <a id="art-17"></a>
+### Art. 13 Bénéficiaires de participations de collaborateur <a id="art-13"></a>
 
-L’impôt à la source se substitue aux impôts fédéral, cantonal et communal perçus selon la procédure ordinaire.
+<sup>1</sup> Les personnes qui sont domiciliées à l’étranger lorsqu’elles perçoivent des avantages appréciables en argent dérivant d’options de collaborateur non négociables au sens de l’article 18B, alinéa 3, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, sont imposées proportionnellement sur cet avantage conformément à l’article 18D de la loi précitée.
 
-### Art. 18 Collaboration du débiteur de la prestation imposable <a id="art-18"></a>
+<sup>2</sup> Le taux de l’impôt cantonal et communal est fixé à 20% de l’avantage appréciable en argent, y compris les centimes additionnels cantonaux et communaux, les centimes additionnels communaux étant calculés forfaitairement.
 
-1 Le débiteur de la prestation imposable a l’obligation :
+### Art. 14 Impôts pris en considération <a id="art-14"></a>
 
-- a) de retenir l’impôt dû à l’échéance des prestations en espèces et de prélever auprès du contribuable l’impôt dû sur les autres prestations (notamment les prestations en nature et en pourboires);
-- b) de remettre au contribuable un relevé ou une attestation indiquant le montant de l’impôt retenu;
-- c) de verser périodiquement les impôts à l’autorité fiscale compétente, d’établir à son intention les relevés y relatifs et de lui permettre de consulter tous les documents utiles au contrôle de la perception de l’impôt;
-- d) de verser la part proportionnelle de l’impôt sur les options de collaborateur exercées à l’étranger; l’employeur doit la part proportionnelle de l’impôt même si l’avantage appréciable en argent est versé par une société du groupe à l’étranger.(9)
+A défaut d’une taxation ordinaire ultérieure, l’impôt à la source se substitue aux impôts fédéral, cantonal et communal sur le revenu de l’activité lucrative perçus selon la procédure ordinaire. Aucune déduction ultérieure supplémentaire n’est accordée.
 
-2 L’impôt doit également être retenu lorsque le contribuable est assujetti à l’impôt dans un autre canton. 3 Le débiteur de la prestation imposable est responsable du paiement de l’impôt à la source. 4 Il reçoit une commission de perception calculée, par liste récapitulative annuelle au sens de l’article 18A, sur les montants perçus pour l’impôt fédéral, cantonal et communal. La commission s’élève à 2%.(8)
+### Art. 15 Taxation ordinaire ultérieure sur demande <a id="art-15"></a>
 
-### Art. 18A(5) Facture sur listes récapitulatives <a id="art-18a"></a>
+<sup>1</sup> Les personnes imposées à la source en vertu de l’article 6 peuvent demander, au plus tard le 31 mars de l’année suivant l’année fiscale concernée, une taxation ordinaire ultérieure pour chaque période fiscale dans l’un des cas suivants :
 
-Les listes récapitulatives établies par les débiteurs de prestations imposables, conformément à l'article 18, alinéa 1, lettre c, font l’objet de factures établies par le département. Ces factures sont assimilées à des décisions de taxation.
+- a)  une part prépondérante de leurs revenus mondiaux, y compris les revenus de leur conjoint, est imposable en Suisse;
+- b)  leur situation est comparable à celle d’un contribuable domicilié en Suisse;
+- c)  une taxation ordinaire ultérieure est nécessaire pour faire valoir leur droit à des déductions prévues par une convention contre les doubles impositions.
 
-### Art. 19 Dispositions d’exécution <a id="art-19"></a>
+<sup>2</sup> Le montant perçu à la source est imputé sans intérêts.
 
-Les barèmes et taux, les modalités et la procédure pour la perception de l’impôt à la source sont fixés par règlement du Conseil d’Etat.
+<sup>3</sup> Le Département fédéral des finances précise, en collaboration avec les cantons, les conditions fixées à l’alinéa 1 et règle la procédure y relative.
 
-### Art. 20 Décompte <a id="art-20"></a>
+### Art. 16 Taxation ordinaire ultérieure d’office <a id="art-16"></a>
 
-L’autorité fiscale cantonale établit chaque année le décompte des parts respectives de la Confédération, des cantons et des communes.
+<sup>1</sup> En cas de situation problématique manifeste, notamment en ce qui concerne les déductions forfaitaires calculées dans le taux d’imposition, l’autorité fiscale cantonale peut demander d’office une taxation ordinaire ultérieure en faveur ou en défaveur du contribuable.
 
-### Art. 21 Paiement complémentaire et restitution de l’impôt <a id="art-21"></a>
+<sup>2</sup> Le Département fédéral des finances définit les conditions en collaboration avec les cantons.
 
-1 Lorsque le débiteur de la prestation imposable a effectué une retenue insuffisante ou n’en a pas effectuée, le département l’oblige à s’acquitter de l’impôt qui n’a pas été retenu. Le débiteur est subrogé dans les droits de l’autorité fiscale envers le contribuable. 2 Le contribuable peut être contraint par le département de verser ultérieurement l’impôt dû lorsqu’il n’a pas été prélevé sur la prestation imposable, ou l’a été de manière insuffisante. 3 Lorsque le débiteur de la prestation imposable a effectué une retenue trop élevée, le département peut l’obliger à restituer l’excédent au contribuable. 4 Si la retenue a été versée ou si les relevés prévus à l’article 18, alinéa 1, lettre c, ont déjà été établis, le département restitue l’excédent au contribuable.
+## Chapitre III Dispositions finales et transitoires
 
-### Art. 21A(5) Intérêts moratoires <a id="art-21a"></a>
+### Art. 17 Dispositions procédurales <a id="art-17"></a>
 
-Débiteur de prestations imposables 1 Des intérêts moratoires sont dus par les débiteurs de prestations imposables en cas de non-paiement et de paiement tardif ou insuffisant de l'impôt à la source, ou en cas de taxation d'office. 2 L'intérêt fixé selon les dispositions de l’article 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, court dès l'expiration du délai de 30 jours à compter du début de la période fiscale qui suit celle pour laquelle l'impôt est dû, jusqu'à la date du paiement. Contribuable 3 En cas de supplément ou de taxation d'office notifiés au contribuable, l'intérêt moratoire, fixé selon l’article 28 de la loi visée à l’alinéa 2, court dès le 31 e jour à compter de la notification de la décision de taxation. Demeure réservé l'article 16, alinéa 2, de la présente loi.
+<sup>1</sup> La loi de procédure fiscale, du 4 octobre 2001, dispose des règles de procédure pour l’application de la présente loi.
 
-### Art. 21B(5) Intérêts rémunératoires <a id="art-21b"></a>
+<sup>2</sup> Dans la mesure où la loi de procédure fiscale, du 4 octobre 2001, ne contient pas de dispositions spéciales, ses dispositions sont applicables directement ou par analogie au contribuable soumis à l’impôt à la source et au débiteur de la prestation imposable.
 
-1 Les montants perçus en trop sont restitués au contribuable avec un intérêt rémunératoire. Demeurent réservés les articles 6 et 16, alinéa 2, de la présente loi. 2 L’intérêt fixé selon les dispositions de l’article 28 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008,court, au plus tôt, à partir du 1 er janvier de l'année qui suit celle pour laquelle l'impôt est dû, jusqu'à la restitution.
+### Art. 18 Dispositions en matière de perception <a id="art-18"></a>
 
-### Art. 21C(5) Restitution de l'indu <a id="art-21c"></a>
+<sup>1</sup> La loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, dispose des règles de perception et de garanties pour l’application de la présente loi.
 
-En matière de restitution d'un impôt payé par erreur, conformément à l'article 32 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, le droit à la restitution appartient au contribuable et au débiteur de la prestation imposable.
+<sup>2</sup> Dans la mesure où la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, ne contient pas de dispositions spéciales, ses dispositions sont applicables directement ou par analogie au contribuable soumis à l’impôt à la source et au débiteur de la prestation imposable.
 
-### Art. 21D(5) Exécution forcée <a id="art-21d"></a>
+### Art. 19 Règlement d’exécution <a id="art-19"></a>
 
-L'article 36 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, est applicable aux contribuables et aux débiteurs de prestations imposables.
+Les barèmes visés à l’article 3 ainsi que les dispositions d’exécution de la présente loi sont fixés par un règlement du Conseil d’Etat.
 
-### Art. 22(3) Taxation d’office <a id="art-22"></a>
+### Art. 20 Clause abrogatoire <a id="art-20"></a>
 
-Le débiteur de la prestation imposable ou le contribuable qui n’a pas répondu à une demande de renseignements ou de justification que le département lui a adressée est taxé d’office après notification, à ses frais, d’un rappel recommandé avec fixation d’un délai. L’article 37 de la loi de procédure fiscale, du 4 octobre 2001, est applicable.
+La loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994, est abrogée.
 
-### Art. 23 Réclamation <a id="art-23"></a>
+### Art. 21 Entrée en vigueur <a id="art-21"></a>
 
-1 Lorsque l’assujettissement même à l’impôt est contesté, le contribuable ou le débiteur des prestations imposables peut, jusqu’au 31 mars de l’année qui suit l’échéance de la prestation, exiger une décision. 2 Le contribuable qui conteste le montant de la retenue à la source qui lui est faite peut déposer une réclamation écrite et motivée auprès du département :
+La présente loi entre en vigueur le 1<sup>er</sup> janvier 2021.
 
-- a) si l’attestation tenant lieu de quittance a été remise avant le dernier jour du mois de février de l’année qui suit celle pour laquelle l’impôt a été retenu : jusqu’au 31 mars de cette même année;
-- b) si l’attestation a été remise ultérieurement : dans les 30 jours qui suivent cette remise, mais au plus tard le 31 décembre de l’année qui suit celle pour laquelle l’impôt a été retenu.
+### Art. 22 Disposition transitoire <a id="art-22"></a>
 
-3 Lorsque le contribuable a reçu plusieurs attestations pour l’impôt d’une même année, le délai de réclamation court à compter de la date à laquelle la dernière attestation lui a été remise. 4 Le débiteur de la prestation imposable est tenu d’opérer la retenue jusqu’à l’entrée en force de la décision.
+L’impôt à la source pour les prestations échues jusqu’au 31 décembre 2020 est régi par l’ancien droit.
 
-### Art. 24(3) Recours <a id="art-24"></a>
+### Date Entrée en RSG Intitulé d'adoption vigueur D 3 20 L sur l’imposition à la source 16.01.2020 01.01.2021 des personnes physiques et morales 
 
-La procédure de recours est régie par les dispositions des articles 49 et 53 de la loi de procédure fiscale, du 4 octobre 2001.
-
-### Art. 25 Violation des obligations de procédure <a id="art-25"></a>
-
-Celui qui, malgré sommation, manque intentionnellement ou par négligence à une obligation qui lui incombe est puni d’une amende de 1 000 francs au plus; dans les cas graves ou de récidive, l’amende est de 10 000 francs au plus.
-
-### Art. 26(3) Soustraction d’impôt <a id="art-26"></a>
-
-1 Celui qui, tenu de percevoir l’impôt à la source, ne le retient pas ou ne retient qu’un montant insuffisant, que ce soit intentionnellement ou par négligence, est puni d’une amende. 2 En règle générale, l’amende est fixée au montant de l’impôt soustrait. Si la faute est légère, l’amende peut être réduite jusqu’au tiers de ce montant; si la faute est grave, elle peut au plus être triplée.
-
-### Art. 27(4) Détournement de l’impôt à la source <a id="art-27"></a>
-
-Celui qui, tenu de percevoir l’impôt à la source, détourne à son profit ou à celui d’un tiers les montants perçus sera puni d'une peine privative de liberté de 3 ans au plus ou d'une peine pécuniaire.
-
-### Art. 27A(5) Droit subsidiaire <a id="art-27a"></a>
-
-1 Dans la mesure où la présente loi ne contient pas de dispositions spéciales, les dispositions pertinentes de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, et de la loi de procédure fiscale, du 4 octobre 2001, sont applicables directement ou par analogie. 2 Tel est notamment le cas des articles 69, alinéa 3, 71, alinéa 3, et 74A (dénonciation spontanée non punissable) de la loi de procédure fiscale, du 4 octobre 2001. En cas de dénonciation spontanée non punissable d’un détournement de l’impôt à la source, il est renoncé à la poursuite pénale pour toutes les autres infractions commises dans le but de détourner des impôts à la source.(7)
-
-## Chapitre V Dispositions finales et transitoires
-
-### Art. 28 Règlement d’exécution <a id="art-28"></a>
-
-Le barème prévu à l’article 3 ainsi que les dispositions d’exécution de la présente loi font l’objet d’un règlement d’exécution, promulgué par le Conseil d’Etat.
-
-### Art. 29 Entrée en vigueur <a id="art-29"></a>
-
-La présente loi entre en vigueur le 1 er janvier 1995.
-
-### RSG Intitulé Date d'adoption Entrée en vigueur
-
-23.09.1994 01.01.1995
-
-### Lsur l’imposition à la source des personnes physiques et morales
-
-Modifications :
-
-| 1. n. : 27/2 | 23.10.1998 | 19.12.1998 |
-|---|---|---|
-| 2. n.t. : 10/3, 11/3 | 22.09.2000 | 01.01.2001 |
-| 3. n. : 27A; n.t. : 22, 24, 26 | 04.10.2001 | 01.01.2002 |
-| 4. n.t. : 27 | 17.11.2006 | 27.01.2007 |
-| 5. n. : 18A, 21A, 21B, 21C, 21D; n.t. : 27A | 26.06.2008 | 01.01.2009 |
-| 6. n. : 1/1 phr. 2, 4/3, 7 phr. 2; | 27.09.2009 | 01.01.2010 |
-
-n.t. : 10/3, 11/3
-
-| 7. n. : 27A/2 | 23.09.2010 | 07.12.2010 |
-|---|---|---|
-| 8. n.t. : 18/4 | 15.09.2012 | 01.01.2013 |
-| 9. n. : 13A, 18/1d; n.t. : 2/2, 9 | 20.09.2013 | 01.01.2014 |
+Modification :  néant
