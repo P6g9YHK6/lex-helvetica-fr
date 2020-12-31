@@ -2,20 +2,17 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [520.1](520.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20la%20population%20et%20sur%20la%20protection%20civile%20%28LPPCi%29.md) | Loi fédérale du 20 décembre 2019 sur la protection de la population et sur la protection civile (LPPCi) | LPPCi | 2021-01-01 | 2021-01-01 ([RO 2020 4995](https://fedlex.data.admin.ch/eli/oc/2020/887)) |
-| [520.11](520.11%20Ordonnance%20sur%20la%20protection%20civile%20%28OPCi%29.md) | Ordonnance du 5 décembre 2003 sur la protection civile (OPCi) | OPCi | 2004-01-01 | 2018-03-01 ([RO 2015 195](https://fedlex.data.admin.ch/eli/oc/2015/25)) |
-| [520.112](520.112%20Ordonnance%20du%20DDPS%20sur%20les%20fonctions%2C%20les%20grades%20et%20la%20solde%20dans%20la%20protection%20civile%20%28OFGS%29.md) | Ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile (OFGS) | OFGS | 2004-01-01 | 2015-11-01 ([RO 2015 3933](https://fedlex.data.admin.ch/eli/oc/2015/660)) |
+| [520.11](520.11%20Ordonnance%20sur%20la%20protection%20civile%20%28OPCi%29.md) | Ordonnance du 11 novembre 2020 sur la protection civile (OPCi) | OPCi | 2021-01-01 | 2021-01-01 ([RO 2020 5031](https://fedlex.data.admin.ch/eli/oc/2020/888)) |
 | [520.12](520.12%20Ordonnance%20sur%20l%27alerte%2C%20l%27alarme%20et%20le%20r%C3%A9seau%20radio%20national%20de%20s%C3%A9curit%C3%A9%20%28Ordonnance%E2%80%A6%20%28OAIRRS%29.md) | Ordonnance du 18 août 2010 sur l'alerte, l'alarme et le réseau radio national de sécurité (Ordonnance sur l'alarme et le réseau radio de sécurité, OAlRRS) | OAIRRS | 2011-01-01 | 2019-01-01 |
 | [520.126](520.126%20Ordonnance%20du%20DDPS%20sur%20l%27ex%C3%A9cution%20des%20tests%20des%20syst%C3%A8mes%20de%20transmission%20de%20l%27alarme%E2%80%A6%20%28OTSA%29.md) | Ordonnance du DDPS du 27 janvier 2017 sur l'exécution des tests des systèmes de transmission de l'alarme à la population (OTSA) | OTSA | 2017-03-01 | 2017-03-01 ([RO 2017 609](https://fedlex.data.admin.ch/eli/oc/2017/104)) |
 | [520.13](520.13%20Ordonnance%20r%C3%A9glant%20la%20coordination%20du%20service%20m%C3%A9t%C3%A9orologique.md) | Ordonnance du 21 août 2013 réglant la coordination du service météorologique |  | 2013-10-01 | 2013-10-01 ([RO 2013 3167](https://fedlex.data.admin.ch/eli/oc/2013/603)) |
-| [520.14](520.14%20Ordonnance%20sur%20les%20interventions%20de%20la%20protection%20civile%20en%20faveur%20de%20la%20collectivit%C3%A9%20%28OIPCC%29.md) | Ordonnance du 6 juin 2008 sur les interventions de la protection civile en faveur de la collectivité (OIPCC) | OIPCC | 2008-07-01 | 2015-02-01 ([RO 2015 195](https://fedlex.data.admin.ch/eli/oc/2015/25)) |
-| [520.15](520.15%20Ordonnance%20concernant%20l%27appr%C3%A9ciation%20m%C3%A9dicale%20de%20l%27aptitude%20au%20service%20de%20protection%20civile%E2%80%A6%20%28OAMP%29.md) | Ordonnance du 5 décembre 2003 concernant l'appréciation médicale de l'aptitude au service de protection civile et de l'aptitude à faire du service de protection civile (OAMP) | AMP | 2004-01-01 | 2013-01-01 ([RO 2012 6493](https://fedlex.data.admin.ch/eli/oc/2012/777)) |
 | [520.16](520.16%20Ordonnance%20sur%20la%20coordination%20des%20transports%20dans%20l%27%C3%A9ventualit%C3%A9%20d%27%C3%A9v%C3%A9nements%20%28OCTE%29.md) | Ordonnance du 18 mai 2016 sur la coordination des transports dans l'éventualité d'événements (OCTE) | OCTE | 2016-07-01 | 2016-07-01 ([RO 2016 1667](https://fedlex.data.admin.ch/eli/oc/2016/305)) |
 | [520.17](520.17%20Ordonnance%20sur%20l%27%C3%89tat-major%20f%C3%A9d%C3%A9ral%20Protection%20de%20la%20population%20%28OEMFP%29.md) | Ordonnance du 2 mars 2018 sur l'État-major fédéral Protection de la population (OEMFP) | OEMFP | 2018-04-01 | 2018-04-01 ([RO 2018 1093](https://fedlex.data.admin.ch/eli/oc/2018/162)) |
 | [520.18](520.18%20Ordonnance%20sur%20la%20Centrale%20nationale%20d%27alarme%20%28OCENAL%29.md) | Ordonnance du 17 octobre 2007 sur la Centrale nationale d'alarme (OCENAL) | OCENAL | 2007-11-01 | 2019-01-01 |
