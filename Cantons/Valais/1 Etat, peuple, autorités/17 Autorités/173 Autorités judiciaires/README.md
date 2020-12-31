@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -18,4 +18,5 @@
 | [173.122](173.122%20R%C3%A8glement%20concernant%20la%20r%C3%A9vision%20du%20concept%20salarial%20des%20greffiers.md) | Règlement concernant la révision du concept salarial des greffiers |  | 1996-01-01 | 1996-01-01 |
 | [173.400](173.400%20R%C3%A8glement%20r%C3%A9gissant%20la%20proc%C3%A9dure%20devant%20le%20Tribunal%20cantonal%20des%20assurances.md) | Règlement régissant la procédure devant le Tribunal cantonal des assurances |  | 2002-02-01 | 2002-02-01 |
 | [173.7](173.7%20Loi%20sur%20le%20Conseil%20de%20la%20magistrature%20%28LCDM%29.md) | Loi sur le Conseil de la magistrature | LCDM | 2020-09-01 | 2020-09-01 ([VS 2020-054](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/870/pdf_file)) |
+| [173.700](173.700%20R%C3%A8glement%20du%20Conseil%20de%20la%20magistrature%20%28RCDM%29.md) | Règlement du Conseil de la magistrature | RCDM | 2021-01-01 | 2021-01-01 |
 | [173.8](173.8%20Loi%20fixant%20le%20tarif%20des%20frais%20et%20d%C3%A9pens%20devant%20les%20autorit%C3%A9s%20judiciaires%20ou%20administratives%20%28LTar%29.md) | Loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives | LTar | 1999-01-01 | 2018-01-01 |
