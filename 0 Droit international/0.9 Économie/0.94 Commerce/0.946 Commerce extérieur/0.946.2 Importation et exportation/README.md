@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 123](https://img.shields.io/badge/Actes-123-A3261F)
+![Actes: 124](https://img.shields.io/badge/Actes-124-A3261F)
 
 ## Actes
 
@@ -60,6 +60,7 @@
 | [0.946.293.492.1](0.946.293.492.1%20Protocole%20franco-suisse%20concernant%20la%20gestion%20du%20contingent%20de%20vins%20fran%C3%A7ais%20destin%C3%A9s%E2%80%A6%20%281965%29.md) | Protocole franco-suisse du 11 juin 1965 concernant la gestion du contingent de vins français destinés à la clientèle particulière suisse |  | 1965-10-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [0.946.293.601](0.946.293.601%20Accord%20de%20commerce%20et%20de%20coop%C3%A9ration%20%C3%A9conomique%20avec%20la%20G%C3%A9orgie%20%281999%29.md) | Accord du 11 mars 1999 de commerce et de coopération économique entre la Confédération suisse et la Géorgie |  | 2001-01-01 | 2001-01-01 ([RO 2005 2681](https://fedlex.data.admin.ch/eli/oc/2005/461)) |
 | [0.946.293.671.1](0.946.293.671.1%20Accord%20additionnel%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20le%20Royaume-Uni%20de%20Grande-Bretagne%20et%20d%27Irlande%E2%80%A6%20%282019%29.md) | Accord additionnel du 11 février 2019 entre la Confédération suisse, le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord et la Principauté de Liechtenstein en vue d'étendre à la Principauté de Liechtenstein certaines dispositions de l'Accord commercial entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec annexe) |  | 2021-01-01 | 2021-01-01 ([RO 2020 6603](https://fedlex.data.admin.ch/eli/oc/2020/1070)) |
+| [0.946.293.671.2](0.946.293.671.2%20Accord%20temporaire%20avec%20le%20Royaume-Uni%20de%20Grande-Bretagne%20et%20d%27Irlande%20du%20Nord%20sur%20la%20mobilit%C3%A9%E2%80%A6%20%28AMFS%29.md) | Accord temporaire du 14 décembre 2020 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord sur la mobilité des fournisseurs de services (avec annexes et échange de lettres) | AMFS | 2021-01-01 | 2021-01-01 ([RO 2020 6675](https://fedlex.data.admin.ch/eli/oc/2020/1073)) |
 | [0.946.293.721](0.946.293.721%20Convention%20provisoire%20avec%20la%20Gr%C3%A8ce%20%28avec%20protocole%20add.%29.md) | Convention provisoire du 29 novembre 1926 entre la Suisse et la Grèce (avec protocole add.) |  | 1926-11-30 | 1960-01-01 ([RO 1961 15](https://fedlex.data.admin.ch/eli/oc/1961/15_15_15)) |
 | [0.946.293.721.1](0.946.293.721.1%20%C3%89change%20de%20notes%20avec%20la%20Gr%C3%A8ce%20concernant%20la%20convention%20provisoire%20de%20commerce%20%281947%29.md) | Échange de notes du 1<sup>er</sup> avril 1947 entre la Suisse et la Grèce concernant la convention provisoire de commerce du 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RO 63 371](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.761](0.946.293.761%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20du%20Guatemala%20%281955%29.md) | Accord commercial du 1<sup>er</sup> avril 1955 entre la Confédération Suisse et la République du Guatemala |  | 1955-04-11 | 1955-04-11 ([RO 1955 407](https://fedlex.data.admin.ch/eli/oc/1955/393_407_415)) |
