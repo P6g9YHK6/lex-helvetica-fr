@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [170.31](170.31%20Loi%20sur%20la%20m%C3%A9diation%20administrative%20%28LMA%29.md) | Loi sur la médiation administrative | LMA | 2009-09-01 | 2009-09-01 |
+| [170.31](170.31%20Loi%20sur%20la%20m%C3%A9diation%20administrative%20%28LMA%29.md) | Loi sur la médiation administrative | LMA | 2009-09-01 | 2021-01-01 |

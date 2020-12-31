@@ -9,6 +9,6 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [741.11](741.11%20Loi%20sur%20la%20taxe%20des%20v%C3%A9hicules%20automobiles%20et%20des%20bateaux%20%28LTVB%29.md) | Loi sur la taxe des véhicules automobiles et des bateaux | LTVB | 2006-01-01 | 2007-01-01 |
-| [741.11.1](741.11.1%20R%C3%A8glement%20fixant%20la%20taxe%20des%20v%C3%A9hicules%20automobiles%20et%20des%20bateaux%20%28RTVB%29.md) | Règlement fixant la taxe des véhicules automobiles et des bateaux | RTVB | 2006-01-01 | 2020-01-01 |
+| [741.11.1](741.11.1%20R%C3%A8glement%20fixant%20la%20taxe%20des%20v%C3%A9hicules%20automobiles%20et%20des%20bateaux%20%28RTVB%29.md) | Règlement fixant la taxe des véhicules automobiles et des bateaux | RTVB | 2006-01-01 | 2021-01-01 |
 | [741.15.1](741.15.1%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20Service%20des%20automobiles%20et%20de%20la%20navigation%20%28RE-SAN%29.md) | Règlement sur les émoluments perçus par le Service des automobiles et de la navigation | RE-SAN | 2006-01-01 | 2020-03-01 |
 | [741.17.1](741.17.1%20R%C3%A8glement%20pour%20la%20perception%20des%20redevances%20f%C3%A9d%C3%A9rales%20sur%20le%20trafic%20des%20poids%20lourds%E2%80%A6%20%28RRPL%29.md) | Règlement pour la perception des redevances fédérales sur le trafic des poids lourds et l'utilisation des routes nationales | RRPL | 1984-10-24 | 1984-10-24 |
