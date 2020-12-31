@@ -4,130 +4,76 @@ nr: "D 3 70"
 title: "Loi établissant le budget administratif de l’Etat de Genève pour l’exercice 2025"
 short: "LBu-2025"
 link: "https://www.lexfind.ch/fe/de/tol/31305"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Loi établissant le budget administratif de l’Etat de Genève pour l’exercice 2020 (LBu-2020)
+# Refonte
 
-Tableau historique
+## Loi établissant le budget administratif de l’Etat de Genève pour l’exercice 2021 (LBu-2021) 
 
-du 13 décembre 2019
+du 4 décembre 2020
 
-(Entrée en vigueur : 1er janvier 2020)
+(Entrée en vigueur : 1<sup>er</sup> janvier 2021)
 
 Le GRAND CONSEIL de la République et canton de Genève, vu les articles 69, 96, 97, 108, 152, 154 et 156 de la constitution de la République et canton de Genève, du 14 octobre 2012; vu la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, décrète ce qui suit :
 
-## Art. 1 Perception des impôts <a id="art-1"></a>
+### Art. 1 Perception des impôts <a id="art-1"></a>
 
 Le Conseil d’Etat perçoit les impôts conformément aux lois en vigueur.
 
-## Art. 2 Budget <a id="art-2"></a>
+### Art. 2 Budget <a id="art-2"></a>
 
-Le budget de l'Etat de Genève pour 2020 est annexé à la présente loi.
+Le budget de l'Etat de Genève pour 2021 est annexé à la présente loi.
 
-## Art. 3 Fonctionnement <a id="art-3"></a>
+### Art. 3 Fonctionnement <a id="art-3"></a>
 
-1 Les charges s’élèvent à 9 129 994 078 francs et les revenus à 8 545 430 043 francs hors imputations internes et subventions à redistribuer. 2 L’excédent de charges s’élève à 584 564 035 francs. 3 Le résultat net avant amortissement de la réserve budgétaire prévue par l'article 6A de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, s’élève à - 465 617 326 francs.
+<sup>1</sup> Les charges s’élèvent à 9 363 222 540 francs et les revenus à 8 516 316 025 francs hors imputations internes et subventions à redistribuer.
 
-## Art. 4 Investissements <a id="art-4"></a>
+<sup>2</sup> L’excédent de charges s’élève à 846 906 515 francs.
 
-1 Les dépenses d'investissement sont arrêtées à 731 042 670 francs et les recettes à 31 977 713 francs, hors prêts ordinaires. 2 Les investissements nets s'élèvent à 699 064 957 francs. 3 Les dépenses relatives aux prêts ordinaires sont arrêtées à 37 980 000 francs et les recettes à 2 195 519 francs.
+<sup>3</sup> Le résultat net avant amortissement de la réserve budgétaire prévue par l'article 6A de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, s’élève à - 726 647 262 francs.
 
-## Art. 5 Emprunts <a id="art-5"></a>
+### Art. 4 Investissements <a id="art-4"></a>
 
-1 Pour assurer l’exécution du budget, le Conseil d’Etat est autorisé à émettre des emprunts en 2020, au nom de l’Etat de Genève. 2 Le Conseil d’Etat peut, en outre, renouveler en 2020 les emprunts venant à échéance ou remboursés par anticipation.
+<sup>1</sup> Les dépenses d'investissement sont arrêtées à 769 543 369 francs et les recettes à 55 017 455 francs, hors prêts ordinaires.
 
-## Art. 6 Garantie de l'Etat <a id="art-6"></a>
+<sup>2</sup> Les investissements nets s'élèvent à 714 525 914 francs.
 
-1 Le taux de rémunération des engagements de pied de bilan de l’Etat est fixé pour l'année 2020 comme suit :
+<sup>3</sup> Les dépenses relatives aux prêts ordinaires sont arrêtées à 34 474 290 francs et les recettes à 4 891 718 francs.
 
-0,125% Transports publics genevois (TPG)
+### Art. 5 Emprunts <a id="art-5"></a>
 
-0,125% Fondation de l’Ecole internationale de Genève
+<sup>1</sup> Pour assurer l’exécution du budget, le Conseil d’Etat est autorisé à émettre des emprunts en 2021, au nom de l’Etat de Genève.
 
-0,125% Institut de hautes études internationales et du développement (IHEID)
+<sup>2</sup> Le Conseil d’Etat peut, en outre, renouveler en 2021 les emprunts venant à échéance ou remboursés par anticipation.
 
-0,125% Fondation Cité universitaire
+### Art. 6 Garantie de l'Etat <a id="art-6"></a>
 
-0,125% Haute école de travail social (HETS)
+<sup>1</sup> Le taux de rémunération des engagements de pied de bilan de l’Etat est fixé pour l'année 2021 comme suit :
 
-0,125% Fondation d'aide aux entreprises
+Transports publics genevois (TPG) 0,125%
 
-0,081% Rentes genevoises
+Haute école de travail social (HETS) 0,125%
 
-0,125% Fondation des parkings (Genève-Plage)
+Fondation d'aide aux entreprises 0,125%
 
-0,125% Palexpo SA
+Rentes genevoises 0,081%
 
-0,125% Fondation pour l’expression associative
+Palexpo SA 0,125% Fondation pour l’expression associative 0,125%
 
-0,125% Groupement local de coopération transfrontalière pour l’exploitation du téléphérique du Salève
+Groupement local de coopération transfrontalière pour l’exploitation du téléphérique du Salève 0,125% Maison de retraite du Petit-Saconnex 0,125%
 
-2 La liste des engagements ci-dessus peut évoluer en cours d'exercice en fonction des engagements décidés par le Conseil d'Etat et/ou le Grand Conseil.
+Caisse publique de prêts sur gages 0,125%
 
-## Annexe
+SI Rue de Saint-Jean 45 SA 0,125%
 
-## RSG Intitulé Date d'adoption Entrée en vigueur
+<sup>2</sup> La liste des engagements ci-dessus peut évoluer en cours d'exercice en fonction des engagements décidés par le Conseil d'Etat et/ou le Grand Conseil.
 
-13.12.2019 01.01.2020
+Annexe : Budget
 
-## L établissant le budget administratif de l’Etat de Genève pour l’exercice 2020
+## Date Entrée en RSG Intitulé d'adoption vigueur D 3 70 L établissant le budget 04.12.2020 01.01.2021 administratif de l’Etat de Genève pour l’exercice 2021 
 
-Modification : néant
-
-## Loi établissant le budget administratif de l'Etat de Genève pour l'exercice 2020 en francs
-
-## Budget 2020 Budget 2019 Compte 2018
-
-## Fonctionnement
-
-Revenus (hors imputations
-
-### 8 545 430 043 8 616 330 466 8 718 013 926
-
-internes et subventions à redistribuer)
-
-Charges (hors imputations
-
-### 9 129 994 078 8 588 538 577 8 496 368 613
-
-internes et subventions à redistribuer)
-
-## Dont amortissement de la réserve budgétaire prévue
-
-### 118 946 709
-
-## par l'art. 6A de la LGAF
-
-## Excédent de charges (art.3 al.2 LBu-2020) - 584 564 035 27 791 889 221 645 313
-
-## Résultat net avant amortissement de la - 465 617 326 27 791 889 221 645 313 réserve budgétaire (art.3 al.3 LBu-2020)
-
-## Investissement
-
-## Recettes
-
-### 31 977 713 27 234 413 47 064 922
-
-## Dépenses
-
-### 731 042 670 784 529 668 519 827 966
-
-## Investissements nets (art.4 al.2 LBu-2020) 699 064 957 757 295 255 472 763 044
-
-Il s’agit des investissements hors prêts à caractère général.
-
-## Investissement (Prêts)
-
-## Recettes
-
-### 2 195 519 3 636 354 4 974 594
-
-## Dépenses
-
-### 37 980 000 40 370 000 16 764 013
-
-## Investissements nets 35 784 481 36 733 646 11 789 419
+Modification :  néant
