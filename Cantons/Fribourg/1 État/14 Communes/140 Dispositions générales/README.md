@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [140.1](140.1%20Loi%20sur%20les%20communes%20%28LCo%29.md) | Loi sur les communes | LCo | 1982-01-01 | 2020-07-01 ([FR 2020_086](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6113/pdf_file)) |
-| [140.11](140.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20communes%20%28RELCo%29.md) | Règlement d'exécution de la loi sur les communes | RELCo | 1982-03-01 | 2020-07-01 ([FR 2020_077](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6079/pdf_file)) |
+| [140.11](140.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20communes%20%28RELCo%29.md) | Règlement d'exécution de la loi sur les communes | RELCo | 1982-03-01 | 2021-01-01 ([FR 2019_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5717/pdf_file)) |
 | [140.13](140.13%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20les%20pr%C3%A9fets%20suppl%C3%A9ants%20charg%C3%A9s%20de%20la%20surveillance%20des%20associations%20de%20communes.md) | Arrêté désignant les préfets suppléants chargés de la surveillance des associations de communes |  | 2012-11-01 | 2018-01-01 ([FR 2017_121](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5075/pdf_file)) |
 | [140.2](140.2%20Loi%20sur%20les%20agglom%C3%A9rations%20%28LAgg%29.md) | Loi sur les agglomérations | LAgg | 1997-01-01 | 2017-01-01 ([FR 2016_143](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4751/pdf_file)) |
 | [140.6](140.6%20Loi%20sur%20les%20finances%20communales%20%28LFCo%29.md) | Loi sur les finances communales | LFCo | 2021-01-01 | 2021-01-01 ([FR 2018_021](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5127/pdf_file)) |
