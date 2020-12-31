@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -10,13 +10,10 @@
 |---|---|---|---|---|
 | [520.1](520.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20la%20population%20et%20sur%20la%20protection%20civile%20%28LPPCi%29.md) | Loi fédérale du 20 décembre 2019 sur la protection de la population et sur la protection civile (LPPCi) | LPPCi | 2021-01-01 | 2021-01-01 ([RO 2020 4995](https://fedlex.data.admin.ch/eli/oc/2020/887)) |
 | [520.11](520.11%20Ordonnance%20sur%20la%20protection%20civile%20%28OPCi%29.md) | Ordonnance du 11 novembre 2020 sur la protection civile (OPCi) | OPCi | 2021-01-01 | 2021-01-01 ([RO 2020 5031](https://fedlex.data.admin.ch/eli/oc/2020/888)) |
-| [520.12](520.12%20Ordonnance%20sur%20l%27alerte%2C%20l%27alarme%20et%20le%20r%C3%A9seau%20radio%20national%20de%20s%C3%A9curit%C3%A9%20%28Ordonnance%E2%80%A6%20%28OAIRRS%29%20%282010%29.md) | Ordonnance du 18 août 2010 sur l'alerte, l'alarme et le réseau radio national de sécurité (Ordonnance sur l'alarme et le réseau radio de sécurité, OAlRRS) | OAIRRS | 2011-01-01 | 2019-01-01 |
-| [520.126](520.126%20Ordonnance%20du%20DDPS%20sur%20l%27ex%C3%A9cution%20des%20tests%20des%20syst%C3%A8mes%20de%20transmission%20de%20l%27alarme%E2%80%A6%20%28OTSA%29.md) | Ordonnance du DDPS du 27 janvier 2017 sur l'exécution des tests des systèmes de transmission de l'alarme à la population (OTSA) | OTSA | 2017-03-01 | 2017-03-01 ([RO 2017 609](https://fedlex.data.admin.ch/eli/oc/2017/104)) |
+| [520.12](520.12%20Ordonnance%20sur%20la%20protection%20de%20la%20population%20%28OProP%29.md) | Ordonnance du 11 novembre 2020 sur la protection de la population (OProP) | OProP | 2021-01-01 | 2021-01-01 ([RO 2020 5087](https://fedlex.data.admin.ch/eli/oc/2020/889)) |
 | [520.13](520.13%20Ordonnance%20r%C3%A9glant%20la%20coordination%20du%20service%20m%C3%A9t%C3%A9orologique.md) | Ordonnance du 21 août 2013 réglant la coordination du service météorologique |  | 2013-10-01 | 2013-10-01 ([RO 2013 3167](https://fedlex.data.admin.ch/eli/oc/2013/603)) |
 | [520.16](520.16%20Ordonnance%20sur%20la%20coordination%20des%20transports%20dans%20l%27%C3%A9ventualit%C3%A9%20d%27%C3%A9v%C3%A9nements%20%28OCTE%29%20%282016%29.md) | Ordonnance du 18 mai 2016 sur la coordination des transports dans l'éventualité d'événements (OCTE) | OCTE | 2016-07-01 | 2016-07-01 ([RO 2016 1667](https://fedlex.data.admin.ch/eli/oc/2016/305)) |
 | [520.17](520.17%20Ordonnance%20sur%20l%27%C3%89tat-major%20f%C3%A9d%C3%A9ral%20Protection%20de%20la%20population%20%28OEMFP%29.md) | Ordonnance du 2 mars 2018 sur l'État-major fédéral Protection de la population (OEMFP) | OEMFP | 2018-04-01 | 2018-04-01 ([RO 2018 1093](https://fedlex.data.admin.ch/eli/oc/2018/162)) |
-| [520.18](520.18%20Ordonnance%20sur%20la%20Centrale%20nationale%20d%27alarme%20%28OCENAL%29.md) | Ordonnance du 17 octobre 2007 sur la Centrale nationale d'alarme (OCENAL) | OCENAL | 2007-11-01 | 2019-01-01 |
-| [520.19](520.19%20Ordonnance%20sur%20la%20coordination%20de%20la%20t%C3%A9l%C3%A9matique%20des%20autorit%C3%A9s%20et%20organisations%20charg%C3%A9es%E2%80%A6%20%28OCoT%C3%A9l%29.md) | Ordonnance du 9 novembre 2011 sur la coordination de la télématique des autorités et organisations chargées du sauvetage et de la sécurité (OCoTél) | OCoTél | 2012-01-01 | 2012-01-01 ([RO 2011 5247](https://fedlex.data.admin.ch/eli/oc/2011/754)) |
 | [520.20](520.20%20Ordonnance%20sur%20la%20r%C3%A9quisition%20de%20constructions%20prot%C3%A9g%C3%A9es%20et%20de%20lits%20pour%20la%20ma%C3%AEtrise%E2%80%A6%20%28ORCPL%29.md) | Ordonnance du 11 mars 2016 sur la réquisition de constructions protégées et de lits pour la maîtrise de situations d'urgence en matière d'asile (ORCPL) | ORCPL | 2016-04-01 | 2019-04-01 ([RO 2019 887](https://fedlex.data.admin.ch/eli/oc/2019/154)) |
 | [520.3](520.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20biens%20culturels%20en%20cas%20de%20conflit%20arm%C3%A9%2C%20de%20catastrophe%E2%80%A6%20%28LPBC%29.md) | Loi fédérale du 20 juin 2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d'urgence (LPBC) | LPBC | 2015-01-01 | 2016-01-01 ([RO 2015 4747](https://fedlex.data.admin.ch/eli/oc/2015/779)) |
 | [520.31](520.31%20Ordonnance%20sur%20la%20protection%20des%20biens%20culturels%20en%20cas%20de%20conflit%20arm%C3%A9%2C%20de%20catastrophe%E2%80%A6%20%28OPBC%29.md) | Ordonnance du 29 octobre 2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d'urgence (OPBC) | OPBC | 2015-01-01 | 2016-01-01 ([RO 2015 4751](https://fedlex.data.admin.ch/eli/oc/2015/780)) |
