@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [600.00.250320.1](600.00.250320.1%20Arr%C3%AAt%C3%A9%20relatif%20au%20rel%C3%A8vement%20du%20montant%20limite%20de%20l%27avance%20de%20tr%C3%A9sorerie%20que%20l%27Etat%20de%20Vaud%E2%80%A6%20%28COVID-19%29.md) | Arrêté relatif au relèvement du montant limite de l'avance de trésorerie que l'Etat de Vaud peut accorder en 2020 à la Centrale d'encaissement des établissements sanitaires vaudois (CEESV) dans le cadre de la lutte contre le coronavirus (COVID-19) |  | 2020-04-01 | 2020-04-01 |
 | [610.11](610.11%20Loi%20sur%20les%20finances%20%28LFin%29.md) | Loi sur les finances | LFin | 2006-01-01 | 2014-01-01 |
 | [610.15](610.15%20Loi%20sur%20les%20subventions%20%28Lsubv%29.md) | Loi sur les subventions | Lsubv | 2006-01-01 | 2018-02-01 |
 | [610.15.1](610.15.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20subventions%20%28RLSubv%29.md) | Règlement d'application de la loi du 22 février 2005 sur les subventions | RLSubv | 2007-01-01 | 2020-01-01 |
