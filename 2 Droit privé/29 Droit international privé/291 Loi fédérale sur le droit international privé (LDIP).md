@@ -3,30 +3,32 @@ sr: "291"
 title: "Loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)"
 short: "LDIP"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20200401/fr"
-version_date: "2020-04-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1988/1776_1776_1776/20210101/fr"
+version_date: "2021-01-01"
 type: "Loi fédérale"
 adopted: "1987-12-18"
 in_force_since: "1989-01-01"
-source_format: "pdf-a"
+source_format: "xml"
 ---
 
-# Loi fédérale sur le droit international privé 
+# Loi fédérale sur le droit international privé
 
-## (LDIP)
+(LDIP)
 
-du 18 décembre 1987 (Etat le 1<sup>er</sup> avril 2020)
+du 18 décembre 1987 (Etat le 1<sup>er</sup> janvier 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu la compétence de la Confédération en matière de relations extérieures[^ldip-1], vu l’art. 64 de la constitution[^ldip-2], vu le message du Conseil fédéral du 10 novembre 1982[^ldip-3],[^ldip-4]
+vu la compétence de la Confédération en matière de relations extérieures[^preamble-1], vu l’art. 64 de la constitution[^preamble-2],
+
+vu le message du Conseil fédéral du 10 novembre 1982[^preamble-3],[^preamble-4]
 
 arrête:
 
-[^ldip-1]: Cette compétence se fonde sur l’art. 54, al. 1, de la Cst. du 18 avr. 1999 (RS 101). 
-[^ldip-2]: [RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 122 de la Cst. du 18 avr. 1999 (RS 101). 
-[^ldip-3]: FF 1983 I 255 
-[^ldip-4]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440). 
+[^preamble-1]: Cette compétence se fonde sur l’art. 54, al. 1, de la Cst. du 18 avr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-2]: [RS **1** 3]. A la disp. mentionnée correspond actuellement l’art. 122 de la Cst. du 18 avr. 1999 ([RS **101**](https://fedlex.data.admin.ch/eli/cc/1999/404)).
+[^preamble-3]: [FF **1983** I 255](https://fedlex.data.admin.ch/eli/fga/1983/1_263_255_239)
+[^preamble-4]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1<sup>er</sup> juin 2004 ([RO **2003** 1370](https://fedlex.data.admin.ch/eli/oc/2003/231); [FF **1999** 5440](https://fedlex.data.admin.ch/eli/fga/1999/1_6128_5440_5092)).
 
 ## Chapitre 1 Dispositions communes
 
@@ -46,9 +48,11 @@ arrête:
 
 ### Section 2 Compétence
 
-#### Art. 2 <a id="art-2"></a>
+#### I. En général
 
-I. En général Sauf dispositions spéciales de la présente loi, les autorités judiciaires ou administratives suisses du domicile du défendeur sont compétentes.
+##### Art. 2 <a id="art-2"></a>
+
+Sauf dispositions spéciales de la présente loi, les autorités judiciaires ou administratives suisses du domicile du défendeur sont compétentes.
 
 #### II. For de nécessité
 
@@ -99,33 +103,33 @@ Le tribunal saisi de la demande principale connaît aussi de la demande reconven
 
 #### VIII. Consorité et cumul d’actions
 
-##### Art. 8a[^art_8a-1] <a id="art-8a"></a>
+##### Art. 8*a*[^art_8a-1] <a id="art-8a"></a>
 
 <sup>1</sup> Lorsque l’action est intentée contre des consorts pouvant être poursuivis en Suisse en vertu de la présente loi, le tribunal suisse compétent à l’égard d’un défendeur l’est à l’égard des autres.
 
 <sup>2</sup> Lorsque des prétentions présentant un lien de connexité entre elles peuvent être élevées en Suisse en vertu de la présente loi contre un même défendeur, chaque tribunal suisse compétent pour connaître de l’une d’elles l’est pour l’ensemble.
 
-[^art_8a-1]: Introduit par l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_8a-1]: Introduit par l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 #### IX. Appel en cause
 
-##### Art. 8b[^art_8b-1] <a id="art-8b"></a>
+##### Art. 8*b*[^art_8b-1] <a id="art-8b"></a>
 
 Le tribunal suisse compétent pour connaître de l’action principale connaît aussi de l’appel en cause pour autant qu’un tribunal soit compétent en Suisse pour l’appelé en cause en vertu de la présente loi.
 
-[^art_8b-1]: Introduit par l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_8b-1]: Introduit par l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 #### X. Conclusions civiles
 
-##### Art. 8c[^art_8c-1] <a id="art-8c"></a>
+##### Art. 8*c*[^art_8c-1] <a id="art-8c"></a>
 
 Lorsque il est possible de faire valoir des prétentions civiles par adhésion à une procédure pénale, le tribunal suisse saisi de la procédure pénale est également compétent pour l’action civile pour autant qu’un for existe en Suisse pour cette action en vertu de la présente loi.
 
-[^art_8c-1]: Introduit par l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_8c-1]: Introduit par l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 #### XI. Litispendance[^xi_litispendance-1]
 
-[^xi_litispendance-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^xi_litispendance-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ##### Art. 9 <a id="art-9"></a>
 
@@ -137,7 +141,7 @@ Lorsque il est possible de faire valoir des prétentions civiles par adhésion �
 
 #### XII. Mesures provisoires[^xii_mesures_provisoires-1]
 
-[^xii_mesures_provisoires-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^xii_mesures_provisoires-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ##### Art. 10[^art_10-1] <a id="art-10"></a>
 
@@ -146,23 +150,23 @@ Sont compétents pour prononcer des mesures provisoires:
 - a. soit les tribunaux ou les autorités suisses qui sont compétents au fond;
 - b. soit les tribunaux ou les autorités suisses du lieu de l’exécution de la mesure.
 
-[^art_10-1]: Nouvelle teneur selon le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
+[^art_10-1]: Nouvelle teneur selon le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 #### XIII. Actes d’entraide judiciaire
 
 ##### 1. Transmission[^1_transmission-1]
 
-[^1_transmission-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^1_transmission-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ###### Art. 11[^art_11-1] <a id="art-11"></a>
 
 Les demandes d’entraide judiciaire émanant de la Suisse ou adressées à elle sont traitées par l’Office fédéral de la justice.
 
-[^art_11-1]: Nouvelle teneur selon le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
+[^art_11-1]: Nouvelle teneur selon le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ##### 2. Droit applicable
 
-###### Art. 11a[^art_11a-1] <a id="art-11a"></a>
+###### Art. 11*a*[^art_11a-1] <a id="art-11a"></a>
 
 <sup>1</sup> Les actes d’entraide judiciaire qui doivent être exécutés en Suisse le sont conformément au droit suisse.
 
@@ -172,29 +176,29 @@ Les demandes d’entraide judiciaire émanant de la Suisse ou adressées à elle
 
 <sup>4</sup> La convention de La Haye du 1<sup>er</sup> mars 1954 relative à la procédure civile[^art_11a-2] s’applique aux demandes d’entraide concernant la notification ou l’obtention de preuves émanant de Suisse ou adressées à elle.
 
-[^art_11a-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 
-[^art_11a-2]: RS 0.274.12 
+[^art_11a-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_11a-2]: [RS **0.274.12**](https://fedlex.data.admin.ch/eli/cc/1957/467_467_485)
 
 ##### 3. Avance de frais et sûretés en garantie des dépens
 
-###### Art. 11b[^art_11b-1] <a id="art-11b"></a>
+###### Art. 11*b*[^art_11b-1] <a id="art-11b"></a>
 
 L’avance de frais et les sûretés en garantie des dépens sont régies par le code de procédure civile du 19 décembre 2008 (CPC)[^art_11b-2].
 
-[^art_11b-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 
-[^art_11b-2]: RS 272 
+[^art_11b-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
+[^art_11b-2]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
 
 ##### 4. Assistance judiciaire
 
-###### Art. 11c[^art_11c-1] <a id="art-11c"></a>
+###### Art. 11*c*[^art_11c-1] <a id="art-11c"></a>
 
 L’assistance judiciaire est accordée aux personnes domiciliées à l’étranger aux mêmes conditions qu’aux personnes domiciliées en Suisse.
 
-[^art_11c-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 
+[^art_11c-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ###### Art. 12[^art_12-1] <a id="art-12"></a>
 
-[^art_12-1]: Abrogé par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
+[^art_12-1]: Abrogé par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)).
 
 ### Section 3 Droit applicable
 
@@ -262,13 +266,13 @@ Sont réservées les dispositions impératives du droit suisse qui, en raison de
 
 <sup>2</sup> Nul ne peut avoir en même temps plusieurs domiciles. Si une personne n’a nulle part de domicile, la résidence habituelle est déterminante. Les dispositions du code civil suisse[^art_20-1] relatives au domicile et à la résidence ne sont pas applicables.
 
-[^art_20-1]: RS 210 
+[^art_20-1]: [RS **210**](https://fedlex.data.admin.ch/eli/cc/24/233_245_233)
 
 #### II. Siège et établissement des sociétés et des trusts
 
 ##### Art. 21[^art_21-1] <a id="art-21"></a>
 
-<sup>1</sup> Pour les sociétés et pour les trusts au sens de l’art. 149a, le siège vaut domicile.
+<sup>1</sup> Pour les sociétés et pour les trusts au sens de l’art. 149*a*, le siège vaut domicile.
 
 <sup>2</sup> Le siège d’une société est réputé se trouver au lieu désigné dans les statuts ou dans le contrat de société. À défaut de désignation, le siège d’une société se trouve au lieu où la société est administrée en fait.
 
@@ -276,7 +280,7 @@ Sont réservées les dispositions impératives du droit suisse qui, en raison de
 
 <sup>4</sup> L’établissement d’une société ou d’un trust se trouve dans l’État dans lequel se trouve son siège ou dans un État dans lequel se trouve une de ses succursales.
 
-[^art_21-1]: Nouvelle teneur selon l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la Conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juil. 2007 (RO 2007 2849; FF 2006 561). 
+[^art_21-1]: Nouvelle teneur selon l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la Conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1<sup>er</sup> juil. 2007 ([RO **2007** 2849](https://fedlex.data.admin.ch/eli/oc/2007/374); [FF **2006** 561](https://fedlex.data.admin.ch/eli/fga/2006/54)).
 
 #### III. Nationalité
 
@@ -304,10 +308,10 @@ La nationalité d’une personne physique se détermine d’après le droit de l
 
 <sup>3</sup> Lorsque la présente loi s’applique aux apatrides et aux réfugiés, le domicile remplace la nationalité.
 
-[^art_24-1]: RS 0.142.40 
-[^art_24-2]: [RO 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 al. 1, 1994 1634 ch. I 8.1 2876, 1995 146 ch. II 1126 ch. II 1 4356, 1997 2372 2394, 1998 1582. RO 1999 2262 art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 (RS 142.31). 
+[^art_24-1]: [RS **0.142.40**](https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150)
+[^art_24-2]: [[RO **1980** 1718](https://fedlex.data.admin.ch/eli/oc/1980/1718_1718_1718), [**1986** 2062](https://fedlex.data.admin.ch/eli/oc/1986/2062_2062_2062), [**1987** 1674](https://fedlex.data.admin.ch/eli/oc/1987/1674_1674_1674), [**1990** 938](https://fedlex.data.admin.ch/eli/oc/1990/938_938_938)[1587](https://fedlex.data.admin.ch/eli/oc/1990/1587_1587_1587)art. 3 al. 1, [**1994** 1634](https://fedlex.data.admin.ch/eli/oc/1994/1634_1634_1634)ch. I 8.1 [2876](https://fedlex.data.admin.ch/eli/oc/1994/2876_2876_2876), [**1995** 146](https://fedlex.data.admin.ch/eli/oc/1995/146_146_146)ch. II [1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126)ch. II 1 [4356](https://fedlex.data.admin.ch/eli/oc/1995/4356_4356_4356), [**1997** 2372](https://fedlex.data.admin.ch/eli/oc/1997/2372_2372_2372)[2394](https://fedlex.data.admin.ch/eli/oc/1997/2394_2394_2394), [**1998** 1582](https://fedlex.data.admin.ch/eli/oc/1998/1582_1582_1582). [RO **1999** 2262](https://fedlex.data.admin.ch/eli/oc/1999/358)art. 120 let. a]. Voir actuellement la loi du 26 juin 1998 ([RS **142.31**](https://fedlex.data.admin.ch/eli/cc/1999/358)).
 
-### Section 5 Reconnaissance et exécution des décisions étrangères 
+### Section 5 Reconnaissance et exécution des décisions étrangères
 
 #### I. Reconnaissance
 
@@ -364,7 +368,7 @@ Une décision reconnue en vertu des art. 25 à 27 est déclarée exécutoire à 
 
 <sup>2</sup> La partie qui s’oppose à la reconnaissance et à l’exécution est entendue dans la procédure; elle peut y faire valoir ses moyens.
 
-<sup>3</sup> Lorsqu’une décision étrangère est invoquée à titre préalable, l’auto-rité saisie peut statuer elle-même sur la reconnaissance.
+<sup>3</sup> Lorsqu’une décision étrangère est invoquée à titre préalable, l’autorité saisie peut statuer elle-même sur la reconnaissance.
 
 #### IV. Transaction judiciaire
 
@@ -466,7 +470,7 @@ La transcription du nom dans les registres de l’état civil a lieu conforméme
 
 <sup>3</sup> Les conditions et les effets de la déclaration d’absence sont régis par le droit suisse.
 
-#### 2. Déclaration d’absence et de décès intervenue
+#### 2. Déclaration d’absence et de décès intervenue à l’étranger
 
 ##### Art. 42 <a id="art-42"></a>
 
@@ -492,7 +496,7 @@ Une déclaration d’absence ou de décès prononcée à l’étranger est recon
 
 La célébration du mariage en Suisse est régie par le droit suisse.
 
-[^art_44-1]: Nouvelle teneur selon le ch. I 5 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045). 
+[^art_44-1]: Nouvelle teneur selon le ch. I 5 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
 
 #### III. Mariage célébré à l’étranger
 
@@ -504,12 +508,12 @@ La célébration du mariage en Suisse est régie par le droit suisse.
 
 <sup>3</sup> Un mariage valablement célébré à l’étranger entre personnes du même sexe est reconnu en Suisse en tant que partenariat enregistré.[^art_45-2]
 
-[^art_45-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 26 juin 1998, en vigueur depuis le 
-[^art_45-2]: Introduit par le ch. 17 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192). 
+[^art_45-1]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 26 juin 1998, en vigueur depuis le 1<sup>er</sup> janv. 2000 ([RO **1999** 1118](https://fedlex.data.admin.ch/eli/oc/1999/149); [FF **1996** I 1](https://fedlex.data.admin.ch/eli/fga/1996/1_1_1_1)).
+[^art_45-2]: Introduit par l’annexe ch. 17 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
 #### IV. Annulation du mariage
 
-##### Art. 45a[^art_45a-1] <a id="art-45a"></a>
+##### Art. 45*a*[^art_45a-1] <a id="art-45a"></a>
 
 <sup>1</sup> Les tribunaux suisses du domicile d’un époux ou, à défaut de domicile, ceux du lieu de conclusion du mariage ou du lieu d’origine d’un des époux sont compétents pour connaître d’une demande d’annulation du mariage.
 
@@ -519,7 +523,7 @@ La célébration du mariage en Suisse est régie par le droit suisse.
 
 <sup>4</sup> Les décisions étrangères d’annulation d’un mariage sont reconnues en Suisse lorsqu’elles ont été rendues dans l’État où le mariage a été conclu. L’art. 65 s’applique par analogie si le demandeur est l’un des époux.
 
-[^art_45a-1]: Introduit par le ch. II 2 de la LF du 7 oct. 1994 (RO 1995 1126; FF 1993 I 1093). Nouvelle teneur selon le ch. I 5 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045). 
+[^art_45a-1]: Introduit par le ch. II 2 de la LF du 7 oct. 1994 ([RO **1995** 1126](https://fedlex.data.admin.ch/eli/oc/1995/1126_1126_1126); [FF **1993** I 1093](https://fedlex.data.admin.ch/eli/fga/1993/1_1169_1093_921)). Nouvelle teneur selon le ch. I 5 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
 
 ### Section 2 Effets généraux du mariage
 
@@ -555,7 +559,7 @@ Lorsque les époux n’ont ni domicile ni résidence habituelle en Suisse et que
 
 L’obligation alimentaire entre époux est régie par la convention de La Haye du 2 octobre 1973 sur la loi applicable aux obligations alimentaires[^art_49-1].
 
-[^art_49-1]: RS 0.211.213.01 
+[^art_49-1]: [RS **0.211.213.01**](https://fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620)
 
 #### III. Décisions ou mesures étrangères
 
@@ -645,7 +649,7 @@ Le contrat de mariage est valable quant à la forme s’il satisfait aux conditi
 - c. lorsqu’elles ont été rendues ou qu’elles sont reconnues dans l’État dont, en vertu de la présente loi, le droit s’applique au régime matrimonial, ou
 - d. dans la mesure où elles concernent des immeubles, lorsqu’elles ont été rendues ou qu’elles sont reconnues dans l’État dans lequel ces immeubles sont situés.
 
-<sup>2</sup> La reconnaissance de décisions relatives au régime matrimonial prises dans le cadre de mesures protectrices de l’union conjugale ou à la suite d’un décès, d’une déclaration de nullité du mariage, d’un divorce ou d’une séparation de corps est régie par les dispositions de la pré-sente loi relatives aux effets généraux du mariage, au divorce ou aux successions (art. 50, 65 et 96).
+<sup>2</sup> La reconnaissance de décisions relatives au régime matrimonial prises dans le cadre de mesures protectrices de l’union conjugale ou à la suite d’un décès, d’une déclaration de nullité du mariage, d’un divorce ou d’une séparation de corps est régie par les dispositions de la présente loi relatives aux effets généraux du mariage, au divorce ou aux successions (art. 50, 65 et 96).
 
 ### Section 4 Divorce et séparation de corps
 
@@ -672,7 +676,7 @@ Lorsque les époux ne sont pas domiciliés en Suisse et que l’un d’eux est s
 
 Le divorce et la séparation de corps sont régis par le droit suisse.
 
-[^art_61-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341). 
+[^art_61-1]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 #### III. Mesures provisoires
 
@@ -694,22 +698,22 @@ Le divorce et la séparation de corps sont régis par le droit suisse.
 
 <sup>2</sup> Le droit suisse régit les effets accessoires du divorce et de la séparation de corps.[^art_63-3] Sont réservées les dispositions de la présente loi relatives au nom (art. 37 à 40), à l’obligation alimentaire entre époux (art. 49), au régime matrimonial (art. 52 à 57), aux effets de la filiation (art. 82 et 83) et à la protection des mineurs (art. 85).
 
-[^art_63-1]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1er juil. 2014 (RO 2014 357; FF 2011 8315). 
-[^art_63-2]: Introduit par le ch. 3 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341). 
-[^art_63-3]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341). 
+[^art_63-1]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 21 juin 2013 (Autorité parentale), en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
+[^art_63-2]: Introduit par l’annexe ch. 3 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_63-3]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 #### V. Complément ou modification d’une décision
 
 ##### Art. 64 <a id="art-64"></a>
 
-<sup>1</sup> Les tribunaux suisses sont compétents pour connaître d’une action en complément ou en modification d’un jugement de divorce ou de séparation de corps s’ils ont prononcé ce jugement ou s’ils sont compétents en vertu des art. 59 ou 60. Sont réservées les dispositions de la pré-sente loi sur la protection des mineurs (art. 85).
+<sup>1</sup> Les tribunaux suisses sont compétents pour connaître d’une action en complément ou en modification d’un jugement de divorce ou de séparation de corps s’ils ont prononcé ce jugement ou s’ils sont compétents en vertu des art. 59 ou 60. Sont réservées les dispositions de la présente loi sur la protection des mineurs (art. 85).
 
 <sup>1bis</sup> Pour connaître du partage de prétentions de prévoyance professionnelle envers une institution suisse de prévoyance professionnelle, la compétence des tribunaux suisses est exclusive. En l’absence de compétence au sens de l’al. 1, les tribunaux suisses du siège de l’institution de prévoyance sont compétents.[^art_64-1]
 
 <sup>2</sup> Le droit suisse régit l’action en complément ou en modification du divorce ou de la séparation de corps.[^art_64-2] Sont réservées les dispositions de la présente loi relatives au nom (art. 37 à 40), à l’obligation alimentaire entre époux (art. 49), au régime matrimonial (art. 52 à 57), aux effets de la filiation (art. 82 et 83) et à la protection des mineurs (art. 85).
 
-[^art_64-1]: Introduit par le ch. 3 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341). 
-[^art_64-2]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1er janv. 2017 (RO 2016 2313; FF 2013 4341). 
+[^art_64-1]: Introduit par l’annexe ch. 3 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
+[^art_64-2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 juin 2015 (Partage de la prévoyance professionnelle en cas de divorce), en vigueur depuis le 1<sup>er</sup> janv. 2017 ([RO **2016** 2313](https://fedlex.data.admin.ch/eli/oc/2016/379); [FF **2013** 4341](https://fedlex.data.admin.ch/eli/fga/2013/942)).
 
 #### VI. Décisions étrangères
 
@@ -723,35 +727,35 @@ Le divorce et la séparation de corps sont régis par le droit suisse.
 - b. lorsque l’époux défendeur s’est soumis sans faire de réserve à la compétence du tribunal étranger, ou
 - c. lorsque l’époux défendeur a expressément consenti à la reconnaissance de la décision en Suisse.
 
-#### Chapitre 3a[^chapitre_3a34_partenariat_enregistré-1] Partenariat enregistré
+## Chapitre 3*a***[^chapitre_3a_partenariat_enregistré-1]** Partenariat enregistré
 
-[^chapitre_3a34_partenariat_enregistré-1]: Introduit par le ch. 17 de l’annexe à la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192). 
+[^chapitre_3a_partenariat_enregistré-1]: Introduit par l’annexe ch. 17 de la LF du 18 juin 2004 sur le partenariat, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2005** 5685](https://fedlex.data.admin.ch/eli/oc/2005/782); [FF **2003** 1192](https://fedlex.data.admin.ch/eli/fga/2003/194)).
 
-##### I. Application du chap. 3
+### I. Application du chap. 3
 
-###### Art. 65a[^art_65a-1] <a id="art-65a"></a>
+#### Art. 65*a*[^art_65a-1] <a id="art-65a"></a>
 
 Les dispositions du chap. 3 s’appliquent par analogie au partenariat enregistré, à l’exception de l’art. 43, al. 2.
 
-[^art_65a-1]: Nouvelle teneur selon le ch. I 5 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1er juil. 2013 (RO 2013 1035; FF 2011 2045). 
+[^art_65a-1]: Nouvelle teneur selon le ch. I 5 de la LF du 15 juin 2012 concernant les mesures de lutte contre les mariages forcés, en vigueur depuis le 1<sup>er</sup> juil. 2013 ([RO **2013** 1035](https://fedlex.data.admin.ch/eli/oc/2013/226); [FF **2011** 2045](https://fedlex.data.admin.ch/eli/fga/2011/292)).
 
-##### II. For en cas de dissolution du partenariat enregistré
+### II. For en cas de dissolution du partenariat enregistré
 
-###### Art. 65b <a id="art-65b"></a>
+#### Art. 65*b* <a id="art-65b"></a>
 
 Lorsque les partenaires ne sont pas domiciliés en Suisse et qu’aucun d’eux n’est Suisse, les tribunaux suisses du lieu d’enregistrement sont compétents pour connaître des actions ou des requêtes relatives à la dissolution du partenariat enregistré, si l’action ne peut être intentée ou la requête déposée devant le tribunal du domicile de l’un des partenaires, ou si l’on ne peut raisonnablement exiger qu’elles le soient.
 
-##### III. Droit applicable
+### III. Droit applicable
 
-###### Art. 65c <a id="art-65c"></a>
+#### Art. 65*c* <a id="art-65c"></a>
 
 <sup>1</sup> Lorsque le droit applicable en vertu du chap. 3 ne connaît pas de dispositions applicables au partenariat enregistré, le droit suisse est applicable, sous réserve de l’art. 49.
 
 <sup>2</sup> En sus des droits désignés par l’art. 52, al. 2, les partenaires peuvent choisir le droit de l’État dans lequel le partenariat a été enregistré.
 
-##### IV. Décisions ou mesures de l’État d’enregistrement
+### IV. Décisions ou mesures de l’État d’enregistrement
 
-###### Art. 65d <a id="art-65d"></a>
+#### Art. 65*d* <a id="art-65d"></a>
 
 Les décisions ou mesures étrangères sont reconnues en Suisse:
 
@@ -778,7 +782,9 @@ Lorsque les parents ne sont pas domiciliés en Suisse et que l’enfant n’y a 
 
 #### II. Droit applicable
 
-##### Art. 68 <a id="art-68"></a>
+##### 1. Principe
+
+###### Art. 68 <a id="art-68"></a>
 
 <sup>1</sup> L’établissement, la constatation et la contestation de la filiation sont régis par le droit de l’État de la résidence habituelle de l’enfant.
 
@@ -899,7 +905,9 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 #### II. Droit applicable
 
-##### Art. 82 <a id="art-82"></a>
+##### 1. Principe
+
+###### Art. 82 <a id="art-82"></a>
 
 <sup>1</sup> Les relations entre parents et enfant sont régies par le droit de l’État de la résidence habituelle de l’enfant.
 
@@ -915,7 +923,7 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 <sup>2</sup> Dans la mesure où les droits à l’entretien de la mère et le remboursement des dépenses occasionnées par la naissance ne sont pas réglés par ladite convention, ses dispositions s’appliquent par analogie.
 
-[^art_83-1]: RS 0.211.213.01 
+[^art_83-1]: [RS **0.211.213.01**](https://fedlex.data.admin.ch/eli/cc/1977/1620_1620_1620)
 
 #### III. Décisions étrangères
 
@@ -925,9 +933,9 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 <sup>2</sup> Les dispositions de la présente loi relatives au nom (art. 39), à la protection des mineurs (art. 85) et aux successions (art. 96) sont réservées.
 
-## Chapitre 5 Tutelle, protection de l’adulte et autres mesures protectrices[^chapitre_5-1] 
+## Chapitre 5 Tutelle, protection de l’adulte et autres mesures protectrices**[^chapitre_5_tutelle_protection_de_l_adult-1]**
 
-[^chapitre_5-1]: Nouvelle teneur selon le ch. 13 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635). 
+[^chapitre_5_tutelle_protection_de_l_adult-1]: Nouvelle teneur selon l’annexe ch. 13 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2011** 725](https://fedlex.data.admin.ch/eli/oc/2011/114); [FF **2006** 6635](https://fedlex.data.admin.ch/eli/fga/2006/899)).
 
 ### Art. 85[^art_85-1] <a id="art-85"></a>
 
@@ -939,10 +947,10 @@ Les tribunaux suisses désignés aux art. 79 et 80 sont aussi compétents pour c
 
 <sup>4</sup> Les mesures ordonnées dans un État qui n’est pas partie aux conventions mentionnées aux al. 1 et 2 sont reconnues si elles ont été ordonnées ou si elles sont reconnues dans l’État de la résidence habituelle de l’enfant ou de l’adulte.[^art_85-4]
 
-[^art_85-1]: Nouvelle teneur selon l’art. 15 de la LF du 21 déc. 2007 sur l’enlèvement international d’enfants et les Conv. de la Haye sur la protection des enfants et des adultes, en vigueur depuis le 1er juil. 2009 (RO 2009 3077; FF 2007 2433). 
-[^art_85-2]: RS 0.211.231.011 
-[^art_85-3]: RS 0.211.232.1 
-[^art_85-4]: Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 21 juin 2013, en vigueur depuis le 
+[^art_85-1]: Nouvelle teneur selon l’art. 15 de la LF du 21 déc. 2007 sur l’enlèvement international d’enfants et les Conv. de la Haye sur la protection des enfants et des adultes, en vigueur depuis le 1<sup>er</sup> juil. 2009 ([RO **2009** 3077](https://fedlex.data.admin.ch/eli/oc/2009/379); [FF **2007** 2433](https://fedlex.data.admin.ch/eli/fga/2007/421)).
+[^art_85-2]: [RS **0.211.231.011**](https://fedlex.data.admin.ch/eli/cc/2009/380)
+[^art_85-3]: [RS **0.211.232.1**](https://fedlex.data.admin.ch/eli/cc/2009/381)
+[^art_85-4]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 21 juin 2013, en vigueur depuis le 1<sup>er</sup> juil. 2014 ([RO **2014** 357](https://fedlex.data.admin.ch/eli/oc/2014/53); [FF **2011** 8315](https://fedlex.data.admin.ch/eli/fga/2011/1580)).
 
 ## Chapitre 6 Successions
 
@@ -1012,7 +1020,7 @@ Si le défunt avait son dernier domicile à l’étranger et laisse des biens en
 
 <sup>2</sup> Cette convention s’applique par analogie à la forme d’autres dispositions pour cause de mort.
 
-[^art_93-1]: RS 0.211.312.1 
+[^art_93-1]: [RS **0.211.312.1**](https://fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366)
 
 #### 5. Capacité de disposer
 
@@ -1063,16 +1071,16 @@ Les tribunaux du lieu de situation des immeubles en Suisse sont exclusivement co
 
 <sup>2</sup> Les tribunaux suisses du lieu où se trouvent les biens sont en outre compétents.[^art_98-1]
 
-[^art_98-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_98-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 #### 3. Biens culturels
 
-##### Art. 98a[^art_98a-1] <a id="art-98a"></a>
+##### Art. 98*a*[^art_98a-1] <a id="art-98a"></a>
 
 Le tribunal du domicile ou du siège du défendeur ou le tribunal du lieu où se trouve le bien culturel est compétent pour connaître des actions en retour au sens de l’art. 9 de la loi du 20 juin 2003 sur le transfert des biens culturels[^art_98a-2].
 
-[^art_98a-1]: Introduit par l’art. 32 ch. 3 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1er juin 2005 (RO 2005 1869; FF 2002 505). 
-[^art_98a-2]: RS 444.1 
+[^art_98a-1]: Introduit par l’art. 32 ch. 3 de la LF du 20 juin 2003 sur le transfert des biens culturels, en vigueur depuis le 1<sup>er</sup> juin 2005 ([RO **2005** 1869](https://fedlex.data.admin.ch/eli/oc/2005/317); [FF **2002** 505](https://fedlex.data.admin.ch/eli/fga/2002/93)).
+[^art_98a-2]: [RS **444.1**](https://fedlex.data.admin.ch/eli/cc/2005/317)
 
 ### II. Droit applicable
 
@@ -1144,7 +1152,7 @@ La réserve de propriété constituée sur une chose mobilière destinée à l�
 
 <sup>2</sup> Lorsque le titre représente la marchandise, les droits réels relatifs au titre et à la marchandise sont régis par le droit applicable au titre en tant que bien mobilier.
 
-<sup>3</sup> Lorsque plusieurs personnes font valoir des droits réels sur la marchandise, les unes directement, les autres en vertu d’un titre, le droit applicable à la marchandise même détermine lequel de ces droits pré-vaut.
+<sup>3</sup> Lorsque plusieurs personnes font valoir des droits réels sur la marchandise, les unes directement, les autres en vertu d’un titre, le droit applicable à la marchandise même détermine lequel de ces droits prévaut.
 
 ##### c. Moyens de transport
 
@@ -1164,39 +1172,39 @@ Sont réservées celles des dispositions d’autres lois qui sont relatives aux 
 - b. lorsqu’elles ont été rendues dans l’État dans lequel les biens sont situés, pour autant que le défendeur y ait eu sa résidence habituelle.
 - c.[^art_108-1] ...
 
-[^art_108-1]: Abrogée par l’art. 2 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre de la Conv. de La Haye sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire, avec effet au 1er janv. 2010 (RO 2009 6579; FF 2006 8817). 
+[^art_108-1]: Abrogée par l’art. 2 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre de la Conv. de La Haye sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire, avec effet au 1<sup>er</sup> janv. 2010 ([RO **2009** 6579](https://fedlex.data.admin.ch/eli/oc/2009/814); [FF **2006** 8817](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
-### Chapitre 7a[^chapitre_7a47_titres_intermédiés-1] Titres intermédiés
+## Chapitre 7*a***[^chapitre_7a_titres_intermédiés-1]** Titres intermédiés
 
-[^chapitre_7a47_titres_intermédiés-1]: Introduit par l’art. 2 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre de la Conv. de La Haye sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire, en vigueur depuis le 1er janv. 2010 (RO 2009 6579; FF 2006 8817). 
+[^chapitre_7a_titres_intermédiés-1]: Introduit par l’art. 2 de l’AF du 3 oct. 2008 portant approbation et mise en œuvre de la Conv. de La Haye sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire, en vigueur depuis le 1<sup>er</sup> janv. 2010 ([RO **2009** 6579](https://fedlex.data.admin.ch/eli/oc/2009/814); [FF **2006** 8817](https://fedlex.data.admin.ch/eli/fga/2006/1228)).
 
-#### I. Définition
+### I. Définition
 
-##### Art. 108a <a id="art-108a"></a>
+#### Art. 108*a* <a id="art-108a"></a>
 
 On entend par titres intermédiés les titres détenus auprès d’un intermédiaire au sens de la Convention de La Haye du 5 juillet 2006 sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire[^art_108a-1].
 
-[^art_108a-1]: RS 0.221.556.1 
+[^art_108a-1]: [RS **0.221.556.1**](https://fedlex.data.admin.ch/eli/cc/2017/185)
 
-#### II. Compétence
+### II. Compétence
 
-##### Art. 108b <a id="art-108b"></a>
+#### Art. 108*b* <a id="art-108b"></a>
 
 <sup>1</sup> Les tribunaux suisses du domicile ou, à défaut de domicile, ceux de la résidence habituelle du défendeur sont compétents pour connaître des actions relatives à des titres intermédiés.
 
 <sup>2</sup> Les tribunaux suisses du lieu où le défendeur a son établissement sont aussi compétents pour connaître des actions relatives à des titres intermédiés découlant de l’exploitation de cet établissement.
 
-#### III. Droit applicable
+### III. Droit applicable
 
-##### Art. 108c <a id="art-108c"></a>
+#### Art. 108*c* <a id="art-108c"></a>
 
 Le droit applicable aux titres intermédiés est régi par la Convention de La Haye du 5 juillet 2006 sur la loi applicable à certains droits sur des titres détenus auprès d’un intermédiaire[^art_108c-1].
 
-[^art_108c-1]: RS 0.221.556.1 
+[^art_108c-1]: [RS **0.221.556.1**](https://fedlex.data.admin.ch/eli/cc/2017/185)
 
-#### IV. Décisions étrangères
+### IV. Décisions étrangères
 
-##### Art. 108d <a id="art-108d"></a>
+#### Art. 108*d* <a id="art-108d"></a>
 
 Les décisions étrangères rendues en relation avec une action relative à des titres intermédiés sont reconnues en Suisse:
 
@@ -1217,9 +1225,9 @@ Les décisions étrangères rendues en relation avec une action relative à des 
 
 <sup>3</sup> …[^art_109-3]
 
-[^art_109-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 
-[^art_109-2]: Introduit par l’annexe ch. 2 de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559). 
-[^art_109-3]: Abrogé par l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), avec effet au 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_109-1]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 22 juin 2007, en vigueur depuis le 1<sup>er</sup> juil. 2008 ([RO **2008** 2551](https://fedlex.data.admin.ch/eli/oc/2008/366); [FF **2006** 1](https://fedlex.data.admin.ch/eli/fga/2006/1)).
+[^art_109-2]: Introduit par l’annexe ch. 2 de la LF du 27 sept. 2019, en vigueur depuis le 1<sup>er</sup> avr. 2020 ([RO **2020** 1003](https://fedlex.data.admin.ch/eli/oc/2020/181); [FF **2018** 559](https://fedlex.data.admin.ch/eli/fga/2018/184)).
+[^art_109-3]: Abrogé par l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ### II. Droit applicable
 
@@ -1240,9 +1248,9 @@ Les décisions étrangères rendues en relation avec une action relative à des 
 - a. lorsque la décision a été rendue dans l’État du domicile du défendeur, ou
 - b. lorsque la décision a été rendue au lieu de l’acte ou du résultat et que le défendeur n’était pas domicilié en Suisse.[^art_111-1]
 
-<sup>2</sup> Les décisions étrangères portant sur l’existence, la validité ou l’inscription de droits de propriété intellectuelle ne sont reconnues que si elles ont été rendues dans un État pour lequel la protection de la pro-priété intellectuelle est revendiquée ou si elles y sont reconnues.
+<sup>2</sup> Les décisions étrangères portant sur l’existence, la validité ou l’inscription de droits de propriété intellectuelle ne sont reconnues que si elles ont été rendues dans un État pour lequel la protection de la propriété intellectuelle est revendiquée ou si elles y sont reconnues.
 
-[^art_111-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 
+[^art_111-1]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 22 juin 2007, en vigueur depuis le 1<sup>er</sup> juil. 2008 ([RO **2008** 2551](https://fedlex.data.admin.ch/eli/oc/2008/366); [FF **2006** 1](https://fedlex.data.admin.ch/eli/fga/2006/1)).
 
 ## Chapitre 9 Droit des obligations
 
@@ -1252,7 +1260,7 @@ Les décisions étrangères rendues en relation avec une action relative à des 
 
 ##### 1. Domicile et établissement[^1_domicile_et_établissement-1]
 
-[^1_domicile_et_établissement-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^1_domicile_et_établissement-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ###### Art. 112 <a id="art-112"></a>
 
@@ -1266,7 +1274,7 @@ Les décisions étrangères rendues en relation avec une action relative à des 
 
 Lorsque la prestation caractéristique du contrat doit être exécutée en Suisse, l’action peut aussi être portée devant le tribunal suisse du lieu où elle doit être exécutée.
 
-[^art_113-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_113-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ##### 3. Contrats conclus avec des consommateurs
 
@@ -1289,7 +1297,7 @@ Lorsque la prestation caractéristique du contrat doit être exécutée en Suiss
 
 <sup>3</sup> Les tribunaux suisses du lieu dans lequel un travailleur en provenance de l’étranger est détaché, pour une période limitée et pour y exécuter tout ou partie de sa prestation de travail, sont également compétents pour connaître des actions relatives aux conditions de travail et de salaire devant s’appliquer à cette prestation.[^art_115-1]
 
-[^art_115-1]: Introduit par le ch. 1 de l’annexe à la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440). 
+[^art_115-1]: Introduit par l’annexe ch. 1 de la LF du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1<sup>er</sup> juin 2004 ([RO **2003** 1370](https://fedlex.data.admin.ch/eli/oc/2003/231); [FF **1999** 5440](https://fedlex.data.admin.ch/eli/fga/1999/1_6128_5440_5092)).
 
 #### II. Droit applicable
 
@@ -1331,7 +1339,7 @@ Lorsque la prestation caractéristique du contrat doit être exécutée en Suiss
 
 <sup>2</sup> L’art. 120 est réservé.
 
-[^art_118-1]: RS 0.221.211.4 
+[^art_118-1]: [RS **0.221.211.4**](https://fedlex.data.admin.ch/eli/cc/1972/1882_1906_2087)
 
 ###### b. Immeubles
 
@@ -1377,7 +1385,7 @@ Lorsque la prestation caractéristique du contrat doit être exécutée en Suiss
 
 ##### 3. Dispositions communes
 
-###### a. Silence après
+###### a. Silence après réception d’une offre
 
 ###### Art. 123 <a id="art-123"></a>
 
@@ -1419,7 +1427,7 @@ Les modalités d’exécution ou de vérification sont régies par le droit de l
 
 Les tribunaux suisses du domicile ou, à défaut de domicile, ceux de la résidence habituelle du défendeur sont compétents pour connaître des actions pour cause d’enrichissement illégitime. En outre, les tribunaux du lieu de l’établissement en Suisse sont compétents pour connaître des actions relatives à l’activité de l’établissement.
 
-[^art_127-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 
+[^art_127-1]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 22 juin 2007, en vigueur depuis le 1<sup>er</sup> juil. 2008 ([RO **2008** 2551](https://fedlex.data.admin.ch/eli/oc/2008/366); [FF **2006** 1](https://fedlex.data.admin.ch/eli/fga/2006/1)).
 
 #### II. Droit applicable
 
@@ -1441,14 +1449,14 @@ Les tribunaux suisses du domicile ou, à défaut de domicile, ceux de la réside
 
 <sup>2</sup> …[^art_129-2]
 
-[^art_129-1]: Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le 
-[^art_129-2]: Abrogé par l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), avec effet au 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_129-1]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 22 juin 2007, en vigueur depuis le 1<sup>er</sup> juil. 2008 ([RO **2008** 2551](https://fedlex.data.admin.ch/eli/oc/2008/366); [FF **2006** 1](https://fedlex.data.admin.ch/eli/fga/2006/1)).
+[^art_129-2]: Abrogé par l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
 ##### 2. En particulier
 
 ###### Art. 130 <a id="art-130"></a>
 
-<sup>1</sup> Les tribunaux suisses du lieu où l’événement dommageable s’est pro-duit sont compétents pour connaître des actions relatives aux dommages causés par une installation nucléaire ou le transport de substances nucléaires.
+<sup>1</sup> Les tribunaux suisses du lieu où l’événement dommageable s’est produit sont compétents pour connaître des actions relatives aux dommages causés par une installation nucléaire ou le transport de substances nucléaires.
 
 <sup>2</sup> Lorsque ce lieu ne peut pas être déterminé, l’action peut être portée:
 
@@ -1457,7 +1465,7 @@ Les tribunaux suisses du domicile ou, à défaut de domicile, ceux de la réside
 
 <sup>3</sup> Les actions en exécution du droit d’accès dirigées contre le maître du fichier peuvent être intentées devant les tribunaux mentionnés à l’art. 129 ou devant les tribunaux suisses du lieu où le fichier est géré ou utilisé.[^art_130-1]
 
-[^art_130-1]: Introduit par le ch. 3 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421). 
+[^art_130-1]: Introduit par l’annexe ch. 3 de la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1<sup>er</sup> juil. 1993 ([RO **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [FF **1988** II 421](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 
 ##### 3. Action directe contre l’assureur
 
@@ -1469,13 +1477,11 @@ L’action directe contre l’assureur de la responsabilité civile peut être p
 
 ##### 1. En général
 
-###### a. Élection
+###### a. Élection de droit
 
 ###### Art. 132 <a id="art-132"></a>
 
 Les parties peuvent, après l’événement dommageable, convenir à tout moment de l’application du droit du for.
-
-###### de droit
 
 ###### b. À défaut d’élection de droit
 
@@ -1483,7 +1489,7 @@ Les parties peuvent, après l’événement dommageable, convenir à tout moment
 
 <sup>1</sup> Lorsque l’auteur et le lésé ont leur résidence habituelle dans le même État, les prétentions fondées sur un acte illicite sont régies par le droit de cet État.
 
-<sup>2</sup> Lorsque l’auteur et le lésé n’ont pas de résidence habituelle dans le même État, ces prétentions sont régies par le droit de l’État dans lequel l’acte illicite a été commis. Toutefois, si le résultat s’est produit dans un autre État, le droit de cet État est applicable si l’auteur devait pré-voir que le résultat s’y produirait.
+<sup>2</sup> Lorsque l’auteur et le lésé n’ont pas de résidence habituelle dans le même État, ces prétentions sont régies par le droit de l’État dans lequel l’acte illicite a été commis. Toutefois, si le résultat s’est produit dans un autre État, le droit de cet État est applicable si l’auteur devait prévoir que le résultat s’y produirait.
 
 <sup>3</sup> Nonobstant les alinéas précédents, lorsqu’un acte illicite viole un rapport juridique existant entre auteur et lésé, les prétentions fondées sur cet acte sont régies par le droit applicable à ce rapport juridique.
 
@@ -1495,7 +1501,7 @@ Les parties peuvent, après l’événement dommageable, convenir à tout moment
 
 Les prétentions résultant d’accidents de la circulation routière sont régies par la convention de La Haye du 4 mai 1971 sur la loi applicable en matière d’accidents de la circulation routière[^art_134-1].
 
-[^art_134-1]: RS 0.741.31 
+[^art_134-1]: [RS **0.741.31**](https://fedlex.data.admin.ch/eli/cc/1986/2253_2253_2253)
 
 ###### b. Responsabilité du fait d’un produit
 
@@ -1512,7 +1518,7 @@ Les prétentions résultant d’accidents de la circulation routière sont régi
 
 ###### Art. 136 <a id="art-136"></a>
 
-<sup>1</sup> Les prétentions fondées sur un acte de concurrence déloyale sont régies par le droit de l’État sur le marché duquel le résultat s’est pro-duit.
+<sup>1</sup> Les prétentions fondées sur un acte de concurrence déloyale sont régies par le droit de l’État sur le marché duquel le résultat s’est produit.
 
 <sup>2</sup> Si l’acte affecte exclusivement les intérêts d’entreprise d’un concurrent déterminé, le droit applicable sera celui du siège de l’établissement lésé.
 
@@ -1540,13 +1546,13 @@ Les prétentions résultant des immissions dommageables provenant d’un immeubl
 
 - a. par le droit de l’État dans lequel le lésé a sa résidence habituelle, pour autant que l’auteur du dommage ait dû s’attendre à ce que le résultat se produise dans cet État;
 - b. par le droit de l’État dans lequel l’auteur de l’atteinte a son établissement ou sa résidence habituelle, ou
-- c. par le droit de l’État dans lequel le résultat de l’atteinte se pro-duit, pour autant que l’auteur du dommage ait dû s’attendre à ce que le résultat se produise dans cet État.
+- c. par le droit de l’État dans lequel le résultat de l’atteinte se produit, pour autant que l’auteur du dommage ait dû s’attendre à ce que le résultat se produise dans cet État.
 
 <sup>2</sup> Le droit de réponse à l’encontre de médias à caractère périodique est exclusivement régi par le droit de l’État dans lequel la publication a paru ou l’émission a été diffusée.
 
 <sup>3</sup> L’al. 1 s’applique également aux atteintes à la personnalité résultant du traitement de données personnelles ainsi qu’aux entraves mises à l’exercice du droit d’accès aux données personnelles.[^art_139-1]
 
-[^art_139-1]: Introduit par le ch. 3 de l’annexe à la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1er juil. 1993 (RO 1993 1945; FF 1988 II 421). 
+[^art_139-1]: Introduit par l’annexe ch. 3 de la LF du 19 juin 1992 sur la protection des données, en vigueur depuis le 1<sup>er</sup> juil. 1993 ([RO **1993** 1945](https://fedlex.data.admin.ch/eli/oc/1993/1945_1945_1945); [FF **1988** II 421](https://fedlex.data.admin.ch/eli/fga/1988/2_413_421_353)).
 
 ##### 3. Règles spéciales
 
@@ -1646,27 +1652,27 @@ Lorsque le créancier peut faire valoir sa créance contre plusieurs débiteurs,
 - a.[^art_149-1] lorsque la décision porte sur une obligation contractuelle, qu’elle a été rendue dans l’État de l’exécution de la prestation caractéristique et que le défendeur n’était pas domicilié en Suisse;
 - b. lorsque la décision porte sur une prétention relative à un contrat conclu avec un consommateur, qu’elle a été rendue au domicile ou à la résidence habituelle du consommateur et que les conditions prévues à l’art. 120, al. 1, sont remplies;
 - c. lorsque la décision porte sur une prétention relevant d’un contrat de travail et qu’elle a été rendue, soit au lieu de l’exploitation, soit au lieu de travail, et que le travailleur n’était pas domicilié en Suisse;
-- d. lorsque la décision porte sur une prétention résultant de l’ex-ploitation d’un établissement et qu’elle a été rendue au siège de l’établissement;
+- d. lorsque la décision porte sur une prétention résultant de l’exploitation d’un établissement et qu’elle a été rendue au siège de l’établissement;
 - e. lorsque la décision porte sur un enrichissement illégitime, qu’elle a été rendue au lieu de l’acte ou au lieu du résultat et que le défendeur n’était pas domicilié en Suisse, ou
 - f. lorsque la décision porte sur une obligation délictuelle, qu’elle a été rendue au lieu de l’acte ou au lieu du résultat et que le défendeur n’était pas domicilié en Suisse.
 
-[^art_149-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1er janv. 2011 (RO 2010 5601; FF 2009 1497). 
+[^art_149-1]: Nouvelle teneur selon l’art. 3 ch. 3 de l’AF du 11 déc. 2009 (Approbation et mise en oeuvre de la Conv. de Lugano), en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 5601](https://fedlex.data.admin.ch/eli/oc/2010/800); [FF **2009** 1497](https://fedlex.data.admin.ch/eli/fga/2009/402)).
 
-#### Chapitre 9a[^chapitre_9a65_trusts-1] Trusts
+## Chapitre 9*a***[^chapitre_9a_trusts-1]** Trusts
 
-[^chapitre_9a65_trusts-1]: Introduit par l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la Conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1er juil. 2007 (RO 2007 2849; FF 2006 561). 
+[^chapitre_9a_trusts-1]: Introduit par l’art. 2 de l’AF du 20 déc. 2006 portant approbation et mise en oeuvre de la Conv. de la Haye relative à la loi applicable au trust et à sa reconnaissance, en vigueur depuis le 1<sup>er</sup> juil. 2007 ([RO **2007** 2849](https://fedlex.data.admin.ch/eli/oc/2007/374); [FF **2006** 561](https://fedlex.data.admin.ch/eli/fga/2006/54)).
 
-##### I. Définition
+### I. Définition
 
-###### Art. 149a <a id="art-149a"></a>
+#### Art. 149*a* <a id="art-149a"></a>
 
 On entend par trusts les trusts constitués par acte juridique au sens de la Convention de La Haye du 1<sup>er</sup> juillet 1985 relative à la loi applicable au trust et à sa reconnaissance[^art_149a-1], indépendamment du fait que la preuve de ces trusts est apportée ou non par écrit au sens de l’art. 3 de ladite convention.
 
-[^art_149a-1]: RS 0.221.371 
+[^art_149a-1]: [RS **0.221.371**](https://fedlex.data.admin.ch/eli/cc/2007/375)
 
-##### II. Compétence
+### II. Compétence
 
-###### Art. 149b <a id="art-149b"></a>
+#### Art. 149b <a id="art-149b"></a>
 
 <sup>1</sup> Dans les affaires relevant du droit des trusts, l’élection de for selon les termes du trust est déterminante. L’élection de for ou l’autorisation d’élire le for prévue dans les termes du trust ne doit être observée que si elle a eu lieu par écrit ou sous une autre forme qui permet d’en établir la preuve par un texte. Sauf stipulation contraire, l’élection de for est exclusive. L’art. 5, al. 2, s’applique par analogie.
 
@@ -1683,19 +1689,19 @@ On entend par trusts les trusts constitués par acte juridique au sens de la Con
 
 <sup>4</sup> En cas de litige portant sur la responsabilité suite à l’émission publique de titres de participation et d’emprunts, une action peut en outre être intentée devant les tribunaux suisses du lieu d’émission. Cette compétence ne peut être exclue par une élection de for.
 
-##### III. Droit applicable
+### III. Droit applicable
 
-###### Art. 149c <a id="art-149c"></a>
+#### Art. 149*c* <a id="art-149c"></a>
 
 <sup>1</sup> Le droit applicable aux trusts est régi par la Convention de La Haye du 1<sup>er</sup> juillet 1985 relative à la loi applicable au trust et à sa reconnaissance[^art_149c-1].
 
 <sup>2</sup> Le droit désigné par ladite convention est également déterminant dans les cas où, conformément à son art. 5, elle n’est pas applicable, et où, conformément à son art. 13, l’État n’est pas tenu de reconnaître un trust.
 
-[^art_149c-1]: RS 0.221.371 
+[^art_149c-1]: [RS **0.221.371**](https://fedlex.data.admin.ch/eli/cc/2007/375)
 
-##### IV. Dispositions spéciales concernant la publicité
+### IV. Dispositions spéciales concernant la publicité
 
-###### Art. 149d <a id="art-149d"></a>
+#### Art. 149*d* <a id="art-149d"></a>
 
 <sup>1</sup> Lorsque les biens d’un trust sont inscrits au nom d’un trustee dans le registre foncier, le registre des bateaux ou le registre des aéronefs, le lien avec un trust peut faire l’objet d’une mention.
 
@@ -1703,13 +1709,13 @@ On entend par trusts les trusts constitués par acte juridique au sens de la Con
 
 <sup>3</sup> Le lien avec un trust qui n’a pas fait l’objet d’une mention ou qui n’a pas été inscrit n’est pas opposable aux tiers de bonne foi.
 
-##### V. Décisions étrangères
+### V. Décisions étrangères
 
-###### Art. 149e <a id="art-149e"></a>
+#### Art. 149*e* <a id="art-149e"></a>
 
 <sup>1</sup> Les décisions étrangères dans des affaires relevant du droit des trusts sont reconnues en Suisse lorsque:
 
-- a. elles ont été rendues par un tribunal valablement désigné selon l’art. 149b, al. 1;
+- a. elles ont été rendues par un tribunal valablement désigné selon l’art. 149*b*, al. 1;
 - b. elles ont été rendues dans l’État du domicile, de la résidence habituelle ou de l’établissement de la partie défenderesse;
 - c. elles ont été rendues dans l’État du siège du trust;
 - d. elles ont été rendues dans l’État dont le droit régit le trust, ou
@@ -1741,7 +1747,7 @@ On entend par trusts les trusts constitués par acte juridique au sens de la Con
 
 <sup>4</sup> …[^art_151-1]
 
-[^art_151-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008 (RO 2010 1739; FF 2006 6841). Abrogé par le ch. II 2 de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103; FF 2011 6329). 
+[^art_151-1]: Introduit par le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008 ([RO **2010** 1739](https://fedlex.data.admin.ch/eli/oc/2010/262); [FF **2006** 6841](https://fedlex.data.admin.ch/eli/fga/2006/914)). Abrogé par le ch. II 2 de la LF du 28 sept. 2012, avec effet au 1<sup>er</sup> mai 2013 ([RO **2013** 1103](https://fedlex.data.admin.ch/eli/oc/2013/250); [FF **2011** 6329](https://fedlex.data.admin.ch/eli/fga/2011/1111)).
 
 #### 2. Responsabilité pour une société étrangère
 
@@ -1828,7 +1834,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 ##### a. Principe[^a_principe-1]
 
-[^a_principe-1]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995). 
+[^a_principe-1]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 ###### Art. 161 <a id="art-161"></a>
 
@@ -1838,7 +1844,7 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 ##### b. Moment déterminant[^b_moment_déterminant-1]
 
-[^b_moment_déterminant-1]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995). 
+[^b_moment_déterminant-1]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 ###### Art. 162 <a id="art-162"></a>
 
@@ -1848,8 +1854,8 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 <sup>3</sup> Avant de s’inscrire, une société de capitaux est tenue de prouver, en produisant un rapport délivré par un expert-réviseur agréé au sens de la loi du 16 décembre 2005 sur la surveillance de la révision[^art_162-1], que son capital est couvert conformément au droit suisse.[^art_162-2]
 
-[^art_162-1]: RS 221.302 
-[^art_162-2]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 
+[^art_162-1]: [RS **221.302**](https://fedlex.data.admin.ch/eli/cc/2007/533)
+[^art_162-2]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 #### 2. Transfert d’une société de la Suisse à l’étranger
 
@@ -1861,25 +1867,25 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 <sup>3</sup> Sont réservées les dispositions relatives aux mesures conservatoires en cas de conflits internationaux au sens de l’art. 61 de la loi fédérale du 8 octobre 1982 sur l’approvisionnement du pays[^art_163-3].
 
-[^art_163-1]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995). 
-[^art_163-2]: RS 221.301 
-[^art_163-3]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1,  
+[^art_163-1]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
+[^art_163-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_163-3]: [[RO **1983** 931](https://fedlex.data.admin.ch/eli/oc/1983/931_931_931), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 24, [**1995** 1018](https://fedlex.data.admin.ch/eli/oc/1995/1018_1018_1018)[1794](https://fedlex.data.admin.ch/eli/oc/1995/1794_1794_1794), [**1996** 3371](https://fedlex.data.admin.ch/eli/oc/1996/3371_3371_3371)annexe 2 ch. 1, [**2001** 1439](https://fedlex.data.admin.ch/eli/oc/2001/205), [**2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)annexe ch. 48, [**2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267)annexe 1 ch. II 18, [**2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)ch. I 15. [RO **2017** 3097](https://fedlex.data.admin.ch/eli/oc/2017/308)annexe 2 ch. I]. Voir actuellement la Loi du 17 juin 2016 ([RS **531**](https://fedlex.data.admin.ch/eli/cc/2017/308)).
 
 #### 3. Fusion
 
 ##### a. Fusion de l’étranger vers la Suisse
 
-###### Art. 163a[^art_163a-1] <a id="art-163a"></a>
+###### Art. 163*a*[^art_163a-1] <a id="art-163a"></a>
 
 <sup>1</sup> Une société suisse peut reprendre une société étrangère (absorption par immigration) ou s’unir à elle pour fonder une nouvelle société suisse (combinaison par immigration) si le droit applicable à la société étrangère l’autorise et si les conditions fixées par ce droit sont réunies.
 
 <sup>2</sup> Pour le reste, la fusion est régie par le droit suisse.
 
-[^art_163a-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 
+[^art_163a-1]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 ##### b. Fusion de la Suisse vers l’étranger
 
-###### Art. 163b[^art_163b-1] <a id="art-163b"></a>
+###### Art. 163*b*[^art_163b-1] <a id="art-163b"></a>
 
 <sup>1</sup> Une société étrangère peut reprendre une société suisse (absorption par émigration) ou s’unir à elle pour fonder une nouvelle société étrangère (combinaison par émigration) si la société suisse prouve:
 
@@ -1892,30 +1898,30 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 
 <sup>4</sup> Pour le reste, la fusion est régie par le droit applicable à la société étrangère reprenante.
 
-[^art_163b-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 
-[^art_163b-2]: RS 221.301 
+[^art_163b-1]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
+[^art_163b-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
 
 ##### c. Contrat de fusion
 
-###### Art. 163c[^art_163c-1] <a id="art-163c"></a>
+###### Art. 163*c*[^art_163c-1] <a id="art-163c"></a>
 
 <sup>1</sup> Le contrat de fusion doit respecter les dispositions impératives des droits des sociétés applicables aux sociétés qui fusionnent, y compris les règles de forme.
 
 <sup>2</sup> Pour le reste, le contrat de fusion est régi par le droit choisi par les parties. À défaut d’élection de droit, le contrat de fusion est régi par le droit de l’État avec lequel il présente les liens les plus étroits. Ces liens sont présumés exister avec l’État dont l’ordre juridique régit la société reprenante.
 
-[^art_163c-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 
+[^art_163c-1]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 #### 4. Scission et transfert de patrimoine
 
-##### Art. 163d[^art_163d-1] <a id="art-163d"></a>
+##### Art. 163*d*[^art_163d-1] <a id="art-163d"></a>
 
-<sup>1</sup> Les dispositions de la présente loi concernant la fusion s’appliquent par analogie à la scission et au transfert de patrimoine auxquels sont parties une société suisse et une société étrangère. L’art. 163b, al. 3, ne s’applique pas au transfert de patrimoine.
+<sup>1</sup> Les dispositions de la présente loi concernant la fusion s’appliquent par analogie à la scission et au transfert de patrimoine auxquels sont parties une société suisse et une société étrangère. L’art. 163*b*, al. 3, ne s’applique pas au transfert de patrimoine.
 
 <sup>2</sup> Pour le reste, la scission et le transfert de patrimoine sont régis par le droit applicable à la société qui se scinde ou qui transfère son patrimoine à un autre sujet.
 
-<sup>3</sup> Le droit applicable à la société qui se scinde est présumé s’appliquer au contrat de scission si les conditions fixées à l’art. 163c, al. 2, sont réunies. Ces règles valent par analogie pour le contrat de transfert.
+<sup>3</sup> Le droit applicable à la société qui se scinde est présumé s’appliquer au contrat de scission si les conditions fixées à l’art. 163*c*, al. 2, sont réunies. Ces règles valent par analogie pour le contrat de transfert.
 
-[^art_163d-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 
+[^art_163d-1]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 #### 5. Dispositions communes
 
@@ -1930,33 +1936,33 @@ Lorsque les activités d’une société créée en vertu du droit étranger son
 - a. de prouver que la fusion ou la scission est devenue juridiquement valable en vertu du droit applicable à la société étrangère;
 - b.[^art_164-4] qu’un expert-réviseur agréé atteste que la société étrangère a attribué aux associés de la société suisse les parts sociales ou les droits de sociétariat auxquels ils ont droit, ou qu’elle a versé ou garanti une éventuelle soulte ou un éventuel dédommagement.
 
-[^art_164-1]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995). 
-[^art_164-2]: RS 221.301 
-[^art_164-3]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 
-[^art_164-4]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 
+[^art_164-1]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
+[^art_164-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
+[^art_164-3]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
+[^art_164-4]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le 1<sup>er</sup> janv. 2008 ([RO **2007** 4791](https://fedlex.data.admin.ch/eli/oc/2007/685); [FF **2002** 2949](https://fedlex.data.admin.ch/eli/fga/2002/443), [**2004** 3745](https://fedlex.data.admin.ch/eli/fga/2004/680)).
 
 ##### b. Lieu de la poursuite et for
 
-###### Art. 164a[^art_164a-1] <a id="art-164a"></a>
+###### Art. 164*a*[^art_164a-1] <a id="art-164a"></a>
 
 <sup>1</sup> Lorsqu’une société étrangère reprend une société suisse, qu’elle s’unit à elle pour fonder une nouvelle société étrangère ou qu’une société suisse se scinde au profit de sociétés étrangères, l’action demandant l’examen des parts sociales ou des droits de sociétariat conformément à l’art. 105 de la loi du 3 octobre 2003 sur la fusion[^art_164a-2] peut également être introduite au siège suisse du sujet transférant.
 
 <sup>2</sup> Le lieu de la poursuite et le for en Suisse subsistent aussi longtemps que les créanciers ou les titulaires de parts n’ont pas été désintéressés ou que leurs créances n’ont pas été garanties.
 
-[^art_164a-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 
-[^art_164a-2]: RS 221.301 
+[^art_164a-1]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
+[^art_164a-2]: [RS **221.301**](https://fedlex.data.admin.ch/eli/cc/2004/320)
 
 ##### c. Transfert, fusion, scission et transfert de patrimoine à l’étranger
 
-###### Art. 164b[^art_164b-1] <a id="art-164b"></a>
+###### Art. 164*b*[^art_164b-1] <a id="art-164b"></a>
 
 La soumission d’une société étrangère à un autre ordre juridique étranger ainsi que la fusion, la scission et le transfert de patrimoine entre sociétés étrangères sont reconnues comme valables en Suisse si elles sont valables en vertu des ordres juridiques concernés.
 
-[^art_164b-1]: Introduit par le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 
+[^art_164b-1]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 ### VII. Décisions étrangères[^vii_décisions_étrangères-1]
 
-[^vii_décisions_étrangères-1]: Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995). 
+[^vii_décisions_étrangères-1]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 3 oct. 2003 sur la fusion, en vigueur depuis le 1<sup>er</sup> juil. 2004 ([RO **2004** 2617](https://fedlex.data.admin.ch/eli/oc/2004/320); [FF **2000** 3995](https://fedlex.data.admin.ch/eli/fga/2000/921)).
 
 #### Art. 165 <a id="art-165"></a>
 
@@ -1977,15 +1983,17 @@ La soumission d’une société étrangère à un autre ordre juridique étrange
 
 - a. si la décision est exécutoire dans l’État où elle a été rendue;
 - b. s’il n’y a pas de motif de refus au sens de l’art. 27, et
-- c. si la décision a été rendue: 1. dans l’État du domicile du débiteur, ou
-- 2. dans l’État où est situé le centre des intérêts principaux du débiteur, si celui-ci n’était pas domicilié en Suisse au moment de l’ouverture de la procédure étrangère.
+  si la décision a été rendue:
+  - 1. dans l’État du domicile du débiteur, ou
+  - 2. dans l’État où est situé le centre des intérêts principaux du débiteur, si celui-ci n’était pas domicilié en Suisse au moment de l’ouverture de la procédure étrangère.
+- c.
 
 <sup>2</sup> Si le débiteur a une succursale en Suisse, la procédure prévue à l’art. 50, al. 1, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^art_166-2] est admissible jusqu’à la publication de la décision de reconnaissance au sens de l’art. 169 de la présente loi.
 
 <sup>3</sup> Si une procédure au sens de l’art. 50, al. 1, LP est déjà ouverte et que le délai prévu à l’art. 250 LP n’est pas écoulé, la procédure est suspendue après la reconnaissance de la décision de faillite étrangère. Les créances qui ont déjà été produites sont admises à l’état de collocation de la procédure de faillite ancillaire conformément à l’art. 172. Les frais de procédure sont reportés sur la procédure de faillite ancillaire.
 
-[^art_166-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le  
-[^art_166-2]: RS 281.1 
+[^art_166-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
+[^art_166-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 ### II. Procédure
 
@@ -1999,8 +2007,8 @@ La soumission d’une société étrangère à un autre ordre juridique étrange
 
 <sup>3</sup> Les créances du débiteur failli sont réputées sises au domicile du débiteur du failli.
 
-[^art_167-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le  
-[^art_167-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le  
+[^art_167-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
+[^art_167-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 #### 2. Mesures conservatoires
 
@@ -2008,7 +2016,7 @@ La soumission d’une société étrangère à un autre ordre juridique étrange
 
 Dès le dépôt de la requête en reconnaissance de la décision de faillite rendue à l’étranger, le tribunal peut, à la demande de la partie requérante, ordonner les mesures conservatoires prévues aux art. 162 à 165 et 170 LP[^art_168-1].
 
-[^art_168-1]: RS 281.1. Nouvelle expression selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863). Il a été tenu compte de cette mod. dans tout le texte. 
+[^art_168-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)**.** Nouvelle expression selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)). Il a été tenu compte de cette mod. dans tout le texte.
 
 #### 3. Publication
 
@@ -2018,8 +2026,8 @@ Dès le dépôt de la requête en reconnaissance de la décision de faillite ren
 
 <sup>2</sup> Cette décision est communiquée à l’office des poursuites et des faillites, au conservateur du registre foncier, au préposé au registre du commerce du lieu de situation des biens et, le cas échéant, à l’Institut fédéral de la Propriété intellectuelle[^art_169-1]. Il en va de même de la clôture et de la suspension de la procédure de faillite ancillaire, de la révocation de la faillite ainsi que de la renonciation à la procédure de faillite ancillaire.[^art_169-2]
 
-[^art_169-1]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). 
-[^art_169-2]: Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le  
+[^art_169-1]: Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+[^art_169-2]: Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 ### III. Effets juridiques
 
@@ -2033,7 +2041,7 @@ Dès le dépôt de la requête en reconnaissance de la décision de faillite ren
 
 <sup>3</sup> Il est procédé à la liquidation sommaire de la faillite, à moins que l’administration de la faillite étrangère ou un créancier au sens de l’art. 172, al. 1, ne demande à l’office des faillites, avant la distribution des deniers et en fournissant une sûreté suffisante pour les frais qui ne seront probablement pas couverts, que la liquidation ait lieu en la forme ordinaire.[^art_170-1]
 
-[^art_170-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le  
+[^art_170-1]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 #### 2. Action révocatoire
 
@@ -2041,10 +2049,10 @@ Dès le dépôt de la requête en reconnaissance de la décision de faillite ren
 
 <sup>1</sup> L’action révocatoire est régie par les art. 285 à 292 LP[^art_171-1]. Elle peut également être intentée par l’administration de la faillite étrangère ou par l’un des créanciers qui en ont le droit.
 
-<sup>2</sup> L’ouverture de la faillite à l’étranger est déterminante pour le calcul des délais visés aux art. 285 à 288a et 292 LP.[^art_171-2]
+<sup>2</sup> L’ouverture de la faillite à l’étranger est déterminante pour le calcul des délais visés aux art. 285 à 288*a* et 292 LP.[^art_171-2]
 
-[^art_171-1]: RS 281.1 
-[^art_171-2]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863). 
+[^art_171-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_171-2]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 #### 3. Collocation
 
@@ -2060,9 +2068,9 @@ Dès le dépôt de la requête en reconnaissance de la décision de faillite ren
 
 <sup>3</sup> Lorsqu’un créancier a déjà été partiellement désintéressé dans une procédure étrangère liée à la faillite, le montant qu’il a obtenu est imputé, après déduction des frais encourus, sur le dividende qui lui revient dans la procédure suisse.
 
-[^art_172-1]: RS 281.1 
-[^art_172-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le
-[^art_172-3]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le
+[^art_172-1]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
+[^art_172-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
+[^art_172-3]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 #### 4. Distribution
 
@@ -2084,12 +2092,12 @@ Dès le dépôt de la requête en reconnaissance de la décision de faillite ren
 
 <sup>2</sup> Il en va de même lorsque l’état de collocation n’est pas déposé aux fins de reconnaissance dans le délai fixé par le juge.
 
-[^art_174-1]: Nouvelle classe selon le ch. 22 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le 
-[^art_174-2]: RS 281.1 
+[^art_174-1]: Nouvelle classe selon l’annexe ch. 22 de la LF du 16 déc. 1994, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1995** 1227](https://fedlex.data.admin.ch/eli/oc/1995/1227_1227_1227); [FF **1991** III 1](https://fedlex.data.admin.ch/eli/fga/1991/3_1_1_1)).
+[^art_174-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
 
 #### 5. Renonciation à la procédure de faillite ancillaire
 
-##### Art. 174a[^art_174a-1] <a id="art-174a"></a>
+##### Art. 174*a*[^art_174a-1] <a id="art-174a"></a>
 
 <sup>1</sup> À la demande de l’administration de la faillite étrangère, il est possible de renoncer à la procédure de faillite ancillaire si aucune créance au sens de l’art. 172, al. 1, n’a été produite.
 
@@ -2099,33 +2107,31 @@ Dès le dépôt de la requête en reconnaissance de la décision de faillite ren
 
 <sup>4</sup> Si le tribunal a renoncé à la procédure de faillite ancillaire, l’administration de la faillite étrangère peut, dans les limites du droit suisse, exercer l’ensemble des pouvoirs que lui confère le droit de l’État où la faillite est ouverte; elle peut notamment transférer les biens à l’étranger et intenter des procès. Ces pouvoirs n’incluent pas l’accomplissement d’actes de souveraineté, l’emploi de moyens de contrainte, ni le règlement de litiges.
 
-[^art_174a-1]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863). 
+[^art_174a-1]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
-### IIIbis. Coordination
+### III<sup>bis</sup>. Coordination
 
-#### Art. 174b[^art_174b-1] <a id="art-174b"></a>
+#### Art. 174*b*[^art_174b-1] <a id="art-174b"></a>
 
 Dans les procédures présentant un lien de connexité, les autorités et les organes impliqués peuvent coordonner leurs actions entre eux et avec les autorités et les organes étrangers.
 
-[^art_174b-1]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863). 
+[^art_174b-1]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
-### IIIter. Reconnaissance de décisions étrangères concernant des actions révocatoires et d’autres décisions similaires
+### III<sup>ter</sup>. Reconnaissance de décisions étrangères concernant des actions révocatoires et d’autres décisions similaires
 
-#### Art. 174c[^art_174c-1] <a id="art-174c"></a>
+#### Art. 174*c*[^art_174c-1] <a id="art-174c"></a>
 
 Les décisions étrangères étroitement liées à une décision de faillite reconnue en Suisse qui concernent des actions révocatoires et d’autres actes préjudiciables aux créanciers sont reconnues en vertu des art. 25 à 27 si elles ont été rendues ou reconnues dans l’État dont émane la décision de faillite et que le défendeur n’avait pas son domicile en Suisse.
 
-[^art_174c-1]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 3263; FF 2017 3863). 
+[^art_174c-1]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
-### IV. Concordat et procédure
+### IV. Concordat et procédure analogue. Reconnaissance
 
-#### analogue. Reconnaissance
+#### Art. 175 <a id="art-175"></a>
 
-##### Art. 175 <a id="art-175"></a>
+Un concordat ou une procédure analogue homologué par une juridiction étrangère est reconnu en Suisse. Les art. 166 à 170 et 174*a* à 174*c* sont applicables par analogie.[^art_175-1] Les créanciers domiciliés en Suisse sont entendus.
 
-Un concordat ou une procédure analogue homologué par une juridiction étrangère est reconnu en Suisse. Les art. 166 à 170 et 174a à 174c sont applicables par analogie.[^art_175-1] Les créanciers domiciliés en Suisse sont entendus.
-
-[^art_175-1]: Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le
+[^art_175-1]: Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3263](https://fedlex.data.admin.ch/eli/oc/2018/527); [FF **2017** 3863](https://fedlex.data.admin.ch/eli/fga/2017/1054)).
 
 ## Chapitre 12 Arbitrage international
 
@@ -2133,14 +2139,15 @@ Un concordat ou une procédure analogue homologué par une juridiction étrangè
 
 #### Art. 176 <a id="art-176"></a>
 
-<sup>1</sup> Les dispositions du présent chapitre s’appliquent à tout arbitrage si le siège du tribunal arbitral se trouve en Suisse et si au moins l’une des parties n’avait, au moment de la conclusion de la convention d’arbitrage, ni son domicile, ni sa résidence habituelle en Suisse.
+<sup>1</sup> Les dispositions du présent chapitre s’appliquent à tout arbitrage si le siège du tribunal arbitral se trouve en Suisse et si au moins l’une des parties à la convention d’arbitrage n’avait, au moment de la conclusion de celle-ci, ni son domicile, ni sa résidence habituelle, ni son siège en Suisse.[^art_176-1]
 
-<sup>2</sup> Les parties peuvent, par une déclaration expresse dans la convention d’arbitrage ou dans une convention ultérieure, exclure l’application du présent chapitre et convenir de l’application de la troisième partie du CPC[^art_176-1].[^art_176-2]
+<sup>2</sup> Les parties peuvent, par une déclaration dans la convention d’arbitrage ou dans une convention ultérieure, exclure l’application du présent chapitre et convenir de l’application de la troisième partie du CPC[^art_176-2]. La déclaration doit satisfaire aux conditions de forme de l’art. 178, al. 1.[^art_176-3]
 
 <sup>3</sup> Les parties en cause ou l’institution d’arbitrage désignée par elles ou, à défaut, les arbitres déterminent le siège du tribunal arbitral.
 
-[^art_176-1]: RS 272
-[^art_176-2]: Nouvelle teneur selon le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
+[^art_176-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_176-2]: [RS **272**](https://fedlex.data.admin.ch/eli/cc/2010/262)
+[^art_176-3]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### II. Arbitrabilité
 
@@ -2150,50 +2157,93 @@ Un concordat ou une procédure analogue homologué par une juridiction étrangè
 
 <sup>2</sup> Si une partie à la convention d’arbitrage est un État, une entreprise dominée ou une organisation contrôlée par lui, cette partie ne peut invoquer son propre droit pour contester l’arbitrabilité d’un litige ou sa capacité d’être partie à un arbitrage.
 
-### III. Convention d’arbitrage
+### III. Convention et clause d’arbitrage[^iii_convention_et_clause_d_arbitrage-1]
+
+[^iii_convention_et_clause_d_arbitrage-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### Art. 178 <a id="art-178"></a>
 
-<sup>1</sup> Quant à la forme, la convention d’arbitrage est valable si elle est passée par écrit, télégramme, télex, télécopieur ou tout autre moyen de communication qui permet d’en établir la preuve par un texte.
+<sup>1</sup> La convention d’arbitrage est valable si elle est passée en la forme écrite ou par tout autre moyen permettant d’en établir la preuve par un texte.[^art_178-1]
 
 <sup>2</sup> Quant au fond, elle est valable si elle répond aux conditions que pose soit le droit choisi par les parties, soit le droit régissant l’objet du litige et notamment le droit applicable au contrat principal, soit encore le droit suisse.
 
 <sup>3</sup> La validité d’une convention d’arbitrage ne peut pas être contestée pour le motif que le contrat principal ne serait pas valable ou que la convention d’arbitrage concernerait un litige non encore né.
 
-### IV. Tribunal arbitral
+<sup>4</sup> Les dispositions du présent chapitre s’appliquent par analogie à une clause d’arbitrage prévue dans un acte juridique unilatéral ou des statuts.[^art_178-2]
 
-#### 1. Constitution
+[^art_178-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_178-2]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
-##### Art. 179 <a id="art-179"></a>
+### IV. Arbitres
 
-<sup>1</sup> Les arbitres sont nommés, révoqués ou remplacés conformément à la convention des parties.
+#### 1. Nomination et remplacement
 
-<sup>2</sup> À défaut d’une telle convention, le juge du siège du tribunal arbitral peut être saisi; il applique par analogie les dispositions du CPC[^art_179-1] sur la nomination, la révocation ou le remplacement des arbitres.[^art_179-2]
+##### Art. 179[^art_179-1] <a id="art-179"></a>
 
-<sup>3</sup> Lorsqu’un juge est appelé à nommer un arbitre, il donne suite à la demande de nomination qui lui est adressée, à moins qu’un examen sommaire ne démontre qu’il n’existe entre les parties aucune convention d’arbitrage.
+<sup>1</sup> Les arbitres sont nommés ou remplacés conformément à la convention des parties. Sauf convention contraire, les arbitres sont au nombre de trois, dont deux sont désignés par chacune des parties et le troisième est choisi à l’unanimité par les deux premiers en qualité de président.
 
-[^art_179-1]: RS 272
-[^art_179-2]: Nouvelle teneur selon le ch. II 18 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841). 
+<sup>2</sup> À défaut de convention ou si, pour d’autres raisons, les arbitres ne peuvent être nommés ou remplacés, le juge du siège du tribunal arbitral peut être saisi. Si les parties n’ont pas déterminé de siège ou si elles ont seulement convenu que le siège du tribunal arbitral est en Suisse, le premier juge saisi est compétent.
 
-#### 2. Récusation des arbitres
+<sup>3</sup> Lorsqu’un juge est appelé à nommer ou à remplacer un arbitre, il donne suite à la demande qui lui est adressée, à moins qu’un examen sommaire ne démontre qu’il n’existe entre les parties aucune convention d’arbitrage.
+
+<sup>4</sup> À la demande d’une partie, le juge prend les mesures nécessaires à la constitution du tribunal arbitral si les parties ou les arbitres ne s’acquittent pas de leurs obligations dans les 30 jours à compter de celui où ils ont été appelés à le faire.
+
+<sup>5</sup> Le juge peut nommer tous les arbitres en cas d’arbitrage multipartite.
+
+<sup>6</sup> Toute personne à laquelle est proposé un mandat d’arbitre doit révéler sans retard l’existence des faits qui pourraient éveiller des doutes légitimes sur son indépendance ou son impartialité. Cette obligation perdure jusqu’à la clôture de la procédure arbitrale.
+
+[^art_179-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+#### 2. Récusation
+
+#### a. Motifs[^a_motifs-1]
+
+[^a_motifs-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ##### Art. 180 <a id="art-180"></a>
 
 <sup>1</sup> Un arbitre peut être récusé:
 
 - a. lorsqu’il ne répond pas aux qualifications convenues par les parties;
-- b. lorsqu’existe une cause de récusation prévue par le règlement d’arbitrage adopté par les parties, ou
-- c. lorsque les circonstances permettent de douter légitimement de son indépendance.
+- b.[^art_180-1] lorsqu’existe un motif de récusation prévu par le règlement d’arbitrage adopté par les parties, ou
+- c.[^art_180-2] lorsque les circonstances permettent de douter légitimement de son indépendance ou de son impartialité.
 
-<sup>2</sup> Une partie ne peut récuser un arbitre qu’elle a nommé ou qu’elle a contribué à nommer que pour une cause dont elle a eu connaissance après cette nomination. Le tribunal arbitral et l’autre partie doivent être informés sans délai de la cause de récusation.
+<sup>2</sup> Une partie ne peut récuser un arbitre qu’elle a nommé ou qu’elle a contribué à nommer que pour un motif dont, bien qu’ayant fait preuve de la diligence requise, elle n’a pas eu connaissance avant cette nomination.[^art_180-3]
 
-<sup>3</sup> En cas de litige et si les parties n’ont pas réglé la procédure de récusation, le juge compétent du siège du tribunal arbitral statue définitivement.
+<sup>3</sup> …[^art_180-4]
+
+[^art_180-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180-2]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180-3]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_180-4]: Abrogé par le ch. I de la LF du 19 juin 2020, avec effet au 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+##### b. Procédure
+
+###### Art. 180*a*[^art_180a-1] <a id="art-180a"></a>
+
+<sup>1</sup> Si aucune procédure n’a été convenue et que la procédure arbitrale n’est pas encore terminée, la demande de récusation, écrite et motivée, doit être adressée à l’arbitre dont la récusation est demandée dans les 30 jours qui suivent celui où la partie requérante a pris connaissance du motif de récusation ou aurait pu en prendre connaissance si elle avait fait preuve de la diligence requise; la demande est communiquée aux autres arbitres dans le même délai.
+
+<sup>2</sup> La partie requérante peut, dans les 30 jours qui suivent le dépôt de la demande de récusation, demander au juge de récuser l’arbitre. Le juge statue définitivement.
+
+<sup>3</sup> Sauf convention contraire des parties, le tribunal arbitral peut, pendant la procédure de récusation, continuer la procédure et rendre une sentence avec la participation de l’arbitre visé par la récusation.
+
+[^art_180a-1]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+#### 3. Révocation
+
+##### Art. 180*b*[^art_180b-1] <a id="art-180b"></a>
+
+<sup>1</sup> Tout arbitre peut être révoqué par convention des parties.
+
+<sup>2</sup> Sauf convention contraire des parties, lorsqu’un arbitre n’est pas en mesure d’accomplir ses tâches en temps utile ou ne s’en acquitte pas avec la diligence requise, une partie peut demander au juge sa révocation par demande écrite et motivée. Le juge statue définitivement.
+
+[^art_180b-1]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### V. Litispendance
 
 #### Art. 181 <a id="art-181"></a>
 
-L’instance arbitrale est pendante dès le moment où l’une des parties saisit le ou les arbitres désignés dans la convention d’arbitrage ou, à défaut d’une telle désignation, dès que l’une des parties engage la pro-cédure de constitution du tribunal arbitral.
+L’instance arbitrale est pendante dès le moment où l’une des parties saisit le ou les arbitres désignés dans la convention d’arbitrage ou, à défaut d’une telle désignation, dès que l’une des parties engage la procédure de constitution du tribunal arbitral.
 
 ### VI. Procédure
 
@@ -2207,15 +2257,21 @@ L’instance arbitrale est pendante dès le moment où l’une des parties saisi
 
 <sup>3</sup> Quelle que soit la procédure choisie, le tribunal arbitral doit garantir l’égalité entre les parties et leur droit d’être entendues en procédure contradictoire.
 
+<sup>4</sup> Une partie qui poursuit la procédure d’arbitrage sans faire valoir immédiatement une violation des règles de procédure qu’elle a constatée ou qu’elle aurait pu constater en faisant preuve de la diligence requise ne peut plus se prévaloir de cette violation ultérieurement.[^art_182-1]
+
+[^art_182-1]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
 #### 2. Mesures provisionnelles et mesures conservatoires
 
 ##### Art. 183 <a id="art-183"></a>
 
 <sup>1</sup> Sauf convention contraire, le tribunal arbitral peut ordonner des mesures provisionnelles ou des mesures conservatoires à la demande d’une partie.
 
-<sup>2</sup> Si la partie concernée ne s’y soumet pas volontairement, le tribunal arbitral peut requérir le concours du juge compétent. Celui-ci applique son propre droit.
+<sup>2</sup> Si la partie concernée ne s’y soumet pas volontairement, le tribunal arbitral ou une partie peut requérir le concours du juge; celui-ci applique son propre droit.[^art_183-1]
 
-<sup>3</sup> Le tribunal arbitral ou le juge peuvent subordonner les mesures pro-visionnelles ou les mesures conservatoires qu’ils ont été requis d’ordonner à la fourniture de sûretés appropriées.
+<sup>3</sup> Le tribunal arbitral ou le juge peuvent subordonner les mesures provisionnelles ou les mesures conservatoires qu’ils ont été requis d’ordonner à la fourniture de sûretés appropriées.
+
+[^art_183-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### 3. Administration des preuves
 
@@ -2223,13 +2279,28 @@ L’instance arbitrale est pendante dès le moment où l’une des parties saisi
 
 <sup>1</sup> Le tribunal arbitral procède lui-même à l’administration des preuves.
 
-<sup>2</sup> Si l’aide des autorités judiciaires de l’État est nécessaire à l’administration de la preuve, le tribunal arbitral, ou les parties d’entente avec lui, peuvent requérir le concours du juge du siège du tribunal arbitral; ce juge applique son propre droit.
+<sup>2</sup> Si l’aide des autorités judiciaires de l’État est nécessaire à l’administration des preuves, le tribunal arbitral, ou une partie d’entente avec lui, peut requérir le concours du juge du siège du tribunal arbitral.[^art_184-1]
+
+<sup>3</sup> Le juge applique son propre droit. Sur demande, il peut observer ou prendre en considération d’autres formes de procédures.[^art_184-2]
+
+[^art_184-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_184-2]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 #### 4. Autres cas du concours du juge
 
 ##### Art. 185 <a id="art-185"></a>
 
 Si l’aide de l’autorité judiciaire est nécessaire dans d’autres cas, on requerra le concours du juge du siège du tribunal arbitral.
+
+#### 5. Concours du juge à des procédures arbitrales étrangères
+
+##### Art. 185*a*[^art_185a-1] <a id="art-185a"></a>
+
+<sup>1</sup> Un tribunal arbitral siégeant à l’étranger ou une partie à une procédure arbitrale étrangère peut requérir le concours du juge du lieu où est exécutée une mesure provisionnelle ou une mesure conservatoire. L’art. 183, al. 2 et 3, s’applique par analogie.
+
+<sup>2</sup> Un tribunal arbitral siégeant à l’étranger, ou une partie à une procédure arbitrale étrangère d’entente avec lui, peut requérir le concours du juge du lieu de l’administration des preuves. L’art. 184, al. 2 et 3, s’applique par analogie.
+
+[^art_185a-1]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### VII. Compétence
 
@@ -2243,11 +2314,13 @@ Si l’aide de l’autorité judiciaire est nécessaire dans d’autres cas, on 
 
 <sup>3</sup> En général, le tribunal arbitral statue sur sa compétence par une décision incidente.
 
-[^art_186-1]: Introduit par le ch. I de la LF du 6 oct. 2006 (Arbitrage. Compétence), en vigueur depuis le
+[^art_186-1]: Introduit par le ch. I de la LF du 6 oct. 2006 (Arbitrage. Compétence), en vigueur depuis le 1<sup>er</sup> mars 2007 ([RO **2007** 387](https://fedlex.data.admin.ch/eli/oc/2007/75); [FF **2006** 4469](https://fedlex.data.admin.ch/eli/fga/2006/551)[4481](https://fedlex.data.admin.ch/eli/fga/2006/553)).
 
-### VIII. Décision au fond
+### VIII. Sentence arbitrale
 
-#### 1. Droit applicable
+#### 1. Droit applicable[^1_droit_applicable-1]
+
+[^1_droit_applicable-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ##### Art. 187 <a id="art-187"></a>
 
@@ -2261,15 +2334,31 @@ Si l’aide de l’autorité judiciaire est nécessaire dans d’autres cas, on 
 
 Sauf convention contraire, le tribunal arbitral peut rendre des sentences partielles.
 
+#### 3. Procédure et forme[^3_procédure_et_forme-1]
+
+[^3_procédure_et_forme-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
 ##### Art. 189 <a id="art-189"></a>
 
 <sup>1</sup> La sentence arbitrale est rendue dans la procédure et selon la forme convenues par les parties.
 
 <sup>2</sup> À défaut d’une telle convention, la sentence est rendue à la majorité ou, à défaut de majorité, par le président seul. Elle est écrite, motivée, datée et signée. La signature du président suffit.
 
-### IX. Caractère définitif. Recours
+#### 4. Rectification et interprétation de la sentence; sentence additionnelle
 
-#### 1. Principe
+##### Art. 189*a*[^art_189a-1] <a id="art-189a"></a>
+
+<sup>1</sup> Sauf convention contraire, toute partie peut demander au tribunal arbitral dans les 30 jours qui suivent la communication de la sentence de rectifier toute erreur de calcul ou erreur rédactionnelle entachant la sentence, d’interpréter certains passages de la sentence ou de rendre une sentence additionnelle sur des prétentions exposées au cours de la procédure arbitrale, mais omises dans la sentence. Le tribunal arbitral peut, de son propre chef et dans le même délai, rectifier ou interpréter la sentence ou rendre une sentence additionnelle.
+
+<sup>2</sup> La demande ne suspend pas les délais de recours. Un nouveau délai de recours commence à courir pour le passage de la sentence qui a été rectifié ou interprété et pour la sentence additionnelle.
+
+[^art_189a-1]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+### IX. Caractère définitif; recours; révision
+
+#### 1. Recours[^1_recours-1]
+
+[^1_recours-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ##### Art. 190 <a id="art-190"></a>
 
@@ -2285,34 +2374,56 @@ Sauf convention contraire, le tribunal arbitral peut rendre des sentences partie
 
 <sup>3</sup> En cas de décision incidente, seul le recours pour les motifs prévus à l’al. 2, let. a et b, est ouvert; le délai court dès la communication de la décision.
 
-#### 2. Autorité de recours
+<sup>4</sup> Le délai de recours est de 30 jours à compter de la communication de la sentence.[^art_190-1]
+
+[^art_190-1]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+#### 2. Révision
+
+##### Art. 190*a*[^art_190a-1] <a id="art-190a"></a>
+
+<sup>1</sup> Une partie peut demander la révision d’une sentence:
+
+- a. si elle découvre après coup des faits pertinents ou des moyens de preuve concluants qu’elle n’a pu invoquer dans la procédure précédente bien qu’elle ait fait preuve de la diligence requise; les faits ou moyens de preuve postérieurs à la sentence sont exclus;
+- b. si une procédure pénale établit que la sentence a été influencée au préjudice du recourant par un crime ou un délit, même si aucune condamnation n’est intervenue; si l’action pénale n’est pas possible, la preuve peut être administrée d’une autre manière;
+- c. si, bien que les parties aient fait preuve de la diligence requise, un motif de récusation au sens de l’art. 180, al. 1, let. c, n’est découvert qu’après la clôture de la procédure arbitrale et qu’aucune autre voie de droit n’est ouverte.
+
+<sup>2</sup> La demande de révision est déposée dans les 90 jours à compter de la découverte du motif de révision. Le droit de demander la révision se périme par dix ans à compter de l’entrée en force de la sentence, à l’exception des cas prévus à l’al. 1, let. b.
+
+[^art_190a-1]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+
+#### 3. Autorité de recours et de révision
 
 ##### Art. 191[^art_191-1] <a id="art-191"></a>
 
-Le recours n’est ouvert que devant le Tribunal fédéral. La procédure est régie par l’art. 77 de la loi du 17 juin 2005 sur le Tribunal fédéral[^art_191-2].
+L’unique instance de recours et de révision est le Tribunal fédéral. Les procédures sont régies par les art. 77 et 119*a* de la loi du 17 juin 2005 sur le Tribunal fédéral[^art_191-2].
 
-[^art_191-1]: Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000). 
-[^art_191-2]: RS 173.110
+[^art_191-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_191-2]: [RS **173.110**](https://fedlex.data.admin.ch/eli/cc/2006/218)
 
 ### X. Renonciation au recours
 
 #### Art. 192 <a id="art-192"></a>
 
-<sup>1</sup> Si les deux parties n’ont ni domicile, ni résidence habituelle, ni établissement en Suisse, elles peuvent, par une déclaration expresse dans la convention d’arbitrage ou un accord écrit ultérieur, exclure tout recours contre les sentences du tribunal arbitral; elles peuvent aussi n’exclure le recours que pour l’un ou l’autre des motifs énumérés à l’art. 190, al. 2.
+<sup>1</sup> Si les parties n’ont ni domicile, ni résidence habituelle, ni siège en Suisse, elles peuvent, par une déclaration dans la convention d’arbitrage ou dans une convention ultérieure, exclure tout ou partie des voies de droit contre les sentences du tribunal arbitral; elles ne peuvent exclure la révision au sens de l’art. 190*a*, al. 1, let. b. La convention doit satisfaire aux conditions de forme de l’art. 178, al. 1.[^art_192-1]
 
-<sup>2</sup> Lorsque les parties ont exclu tout recours contre les sentences et que celles-ci doivent être exécutées en Suisse, la convention de New York du 10 juin 1958 pour la reconnaissance et l’exécution des sentences arbitrales étrangères[^art_192-1] s’applique par analogie.
+<sup>2</sup> Lorsque les parties ont exclu tout recours contre les sentences et que celles-ci doivent être exécutées en Suisse, la convention de New York du 10 juin 1958 pour la reconnaissance et l’exécution des sentences arbitrales étrangères[^art_192-2] s’applique par analogie.
 
-[^art_192-1]: RS 0.277.12 
+[^art_192-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_192-2]: [RS **0.277.12**](https://fedlex.data.admin.ch/eli/cc/1965/795_799_793)
 
 ### XI. Dépôt et certificat de force exécutoire
 
 #### Art. 193 <a id="art-193"></a>
 
-<sup>1</sup> Chaque partie peut déposer, à ses frais, une expédition de la sentence auprès du tribunal suisse du siège du tribunal arbitral.
+<sup>1</sup> Chaque partie peut déposer, à ses frais, une expédition de la sentence auprès du juge du siège du tribunal arbitral.[^art_193-1]
 
-<sup>2</sup> Le tribunal suisse certifie, sur requête d’une partie, que la sentence est exécutoire.
+<sup>2</sup> Le juge du siège du tribunal arbitral certifie, sur requête d’une partie, que la sentence est exécutoire.[^art_193-2]
 
 <sup>3</sup> À la requête d’une partie, le tribunal arbitral certifie que la sentence a été rendue conformément aux dispositions de la présente loi; un tel certificat vaut dépôt.
+
+[^art_193-1]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
+[^art_193-2]: Nouvelle teneur selon le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 
 ### XII. Sentences arbitrales étrangères
 
@@ -2320,11 +2431,11 @@ Le recours n’est ouvert que devant le Tribunal fédéral. La procédure est r�
 
 La reconnaissance et l’exécution des sentences arbitrales étrangères sont régies par la convention de New York du 10 juin 1958 pour la reconnaissance et l’exécution des sentences arbitrales étrangères[^art_194-1].
 
-[^art_194-1]: RS 0.277.12 
+[^art_194-1]: [RS **0.277.12**](https://fedlex.data.admin.ch/eli/cc/1965/795_799_793)
 
 ## Chapitre 13 Dispositions finales
 
-### Section 1 Abrogation et modification du droit en vigueur 
+### Section 1 Abrogation et modification du droit en vigueur
 
 #### Art. 195 <a id="art-195"></a>
 
@@ -2368,38 +2479,38 @@ Les requêtes en reconnaissance ou en exécution d’une décision étrangère q
 
 <sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur. Annexe
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-#### Abrogation et modification du droit en vigueur
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1989[^art_200-1]
+
+[^art_200-1]: ACF du 27 oct. 1988
+
+## Annexe
+
+### Abrogation et modification du droit en vigueur
 
 #### I. Abrogation du droit en vigueur
 
 Sont abrogées dès l’entrée en vigueur de la présente loi:
 
-- a. la loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour<sup>118</sup>;
-- b. l’art. 418b, al. 2, du code des obligations<sup>119</sup>;
-- c. l’art. 14 des dispositions finales et transitoires du code des obligations<sup>120</sup>;
-- d. l’art. 85 de la loi fédérale du 19 décembre 1958 sur la circulation routière<sup>121</sup>;
-- e. l’art. 30 de la loi fédérale du 26 septembre 1890 concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles<sup>122</sup>;
-- f. l’art. 14, al. 3, de la loi fédérale du 30 mars 1900 sur les dessins et modèles industriels<sup>123</sup>;
-- g. l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales<sup>124</sup>.
+- a. la loi fédérale du 25 juin 1891 sur les rapports de droit civil des citoyens établis ou en séjour[^i_abrogation_du_droit_en_vigueur-1];
+- b. l’art. 418*b*, al. 2, du code des obligations[^i_abrogation_du_droit_en_vigueur-2];
+- c. l’art. 14 des dispositions finales et transitoires du code des obligations[^i_abrogation_du_droit_en_vigueur-3];
+- d. l’art. 85 de la loi fédérale du 19 décembre 1958 sur la circulation routière[^i_abrogation_du_droit_en_vigueur-4];
+- e. l’art. 30 de la loi fédérale du 26 septembre 1890 concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles[^i_abrogation_du_droit_en_vigueur-5];
+- f. l’art. 14, al. 3, de la loi fédérale du 30 mars 1900 sur les dessins et modèles industriels[^i_abrogation_du_droit_en_vigueur-6];
+- g. l’art. 41, al. 2, de la loi fédérale du 20 mars 1975 sur la protection des obtentions végétales[^i_abrogation_du_droit_en_vigueur-7].
+
+[^i_abrogation_du_droit_en_vigueur-1]: [RS **2** 727; [RO **1972** 2873](https://fedlex.data.admin.ch/eli/oc/1972/2819_2873_2653)ch. II 1, [**1977** 237](https://fedlex.data.admin.ch/eli/oc/1977/237_237_237)ch. II 1, [**1986** 122](https://fedlex.data.admin.ch/eli/oc/1986/122_122_122)ch. II 1]
+[^i_abrogation_du_droit_en_vigueur-2]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^i_abrogation_du_droit_en_vigueur-3]: [RS **220**](https://fedlex.data.admin.ch/eli/cc/27/317_321_377)
+[^i_abrogation_du_droit_en_vigueur-4]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+[^i_abrogation_du_droit_en_vigueur-5]: [RS **2** 837; [RO **1951** 906](https://fedlex.data.admin.ch/eli/oc/1951/903_906_931)art. 1, [**1971** 1617](https://fedlex.data.admin.ch/eli/oc/1971/1617_1617_1617), [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 8. [RO **1993** 274](https://fedlex.data.admin.ch/eli/oc/1993/274_274_274)art. 74]
+[^i_abrogation_du_droit_en_vigueur-6]: [RS **2** 866; [RO **1956** 861](https://fedlex.data.admin.ch/eli/oc/1956/805_861_872)art. 1, **1962** 479, [**1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776)annexe ch. 1 let. f, [**1992** 288](https://fedlex.data.admin.ch/eli/oc/1992/288_288_288)annexe ch. 9, [**1995** 1784](https://fedlex.data.admin.ch/eli/oc/1995/1784_1784_1784)[5050](https://fedlex.data.admin.ch/eli/oc/1995/5050_5050_5050)annexe ch. 3. [RO **2002** 1456](https://fedlex.data.admin.ch/eli/oc/2002/226)annexe ch. I]
+[^i_abrogation_du_droit_en_vigueur-7]: [RS **232.16**](https://fedlex.data.admin.ch/eli/cc/1977/862_862_862)
 
 #### II. Modifications du droit en vigueur
 
 …[^ii_modifications_du_droit_en_vigueur-1]
 
-<sup>118</sup> [RS 2 727; RO 1972 2873 ch. II 1, 1977 237 ch. II 1, 1986 122 ch. II 1]
-
-<sup>119</sup> RS 220
-
-<sup>120</sup> RS 220
-
-<sup>121</sup> RS 741.01
-
-<sup>122</sup> [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1992 288 annexe ch. 8. RO 1993 274 art. 74]
-
-<sup>123</sup> [RS 2 866; RO 1956 861 art. 1, 1962 479, 1988 1776 annexe ch. 1 let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3. RO 2002 1456 annexe ch. I]
-
-<sup>124</sup> RS 232.16
-
-[^ii_modifications_du_droit_en_vigueur-1]: Les mod. peuvent être consultées au RO 1988 1776.
+[^ii_modifications_du_droit_en_vigueur-1]: Les mod. peuvent être consultées au [RO **1988** 1776](https://fedlex.data.admin.ch/eli/oc/1988/1776_1776_1776).
