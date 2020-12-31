@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -27,3 +27,4 @@
 | [364](364%20Loi%20sur%20l%27usage%20de%20la%20contrainte%20et%20de%20mesures%20polici%C3%A8res%20dans%E2%80%A6%20%28Loi%20sur%20l%27usage%20de%20la%20contrainte%2C%20LUsC%29.md) | Loi du 20 mars 2008 sur l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Loi sur l'usage de la contrainte, LUsC) | LUsC | 2009-01-01 | 2018-01-01 ([RO 2017 2297](https://fedlex.data.admin.ch/eli/oc/2017/215)) |
 | [364.3](364.3%20Ordonnance%20relative%20%C3%A0%20l%27usage%20de%20la%20contrainte%20et%20de%20mesures%20polici%C3%A8res%20dans%20les%20domaines%20relevant%E2%80%A6.md) | Ordonnance du 12 novembre 2008 relative à l'usage de la contrainte et de mesures policières dans les domaines relevant de la compétence de la Confédération (Ordonnance sur l'usage de la contrainte, OLUsC) | OLUsC | 2009-01-01 | 2017-03-01 ([RO 2017 563](https://fedlex.data.admin.ch/eli/oc/2017/100)) |
 | [366.1](366.1%20Ordonnance%20concernant%20le%20Bureau%20central%20national%20Interpol%20Bern%20%28Ordonnance%20Interpol%29.md) | Ordonnance du 21 juin 2013 concernant le Bureau central national Interpol Bern (Ordonnance Interpol) |  | 2013-08-01 | 2019-01-01 |
+| [367.1](367.1%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20sur%20l%27harmonisation%20et%20la%20mise%E2%80%A6%20%28Convention%20TIP%29.md) | Convention du 2 septembre 2020 entre la Confédération et les cantons sur l'harmonisation et la mise à disposition commune de la technique et de l'informatique policières en Suisse (Convention TIP) |  | 2021-01-01 | 2021-01-01 ([RO 2020 6417](https://fedlex.data.admin.ch/eli/oc/2020/1053)) |
