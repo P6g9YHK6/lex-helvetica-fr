@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [221.214.111](221.214.111%20Ordonnance%20du%20DFJP%20sur%20le%20taux%20d%27int%C3%A9r%C3%AAt%20maximal%20pour%20les%20cr%C3%A9dits%20%C3%A0%20la%20consommation%20%282017-79%29.md) | Ordonnance du DFJP du 22 décembre 2016 sur le taux d'intérêt maximal pour les crédits à la consommation |  | 2017-01-01 | 2017-01-01 ([RO 2017 477](https://fedlex.data.admin.ch/eli/oc/2017/79)) |
 | [221.214.111](221.214.111%20Ordonnance%20du%20DFJP%20sur%20le%20taux%20d%27int%C3%A9r%C3%AAt%20maximal%20pour%20les%20cr%C3%A9dits%20%C3%A0%20la%20consommation%20%282018%29.md) | Ordonnance du DFJP du 7 novembre 2018 sur le taux d'intérêt maximal pour les crédits à la consommation |  | 2019-01-01 | 2019-01-01 ([RO 2018 4581](https://fedlex.data.admin.ch/eli/oc/2018/720)) |
 | [221.214.111](221.214.111%20Ordonnance%20du%20DFJP%20sur%20le%20taux%20d%27int%C3%A9r%C3%AAt%20maximal%20pour%20les%20cr%C3%A9dits%20%C3%A0%20la%20consommation%20%282019%29.md) | Ordonnance du DFJP du 10 novembre 2019 sur le taux d'intérêt maximal pour les crédits à la consommation |  | 2020-01-01 | 2020-01-01 ([RO 2019 3697](https://fedlex.data.admin.ch/eli/oc/2019/671)) |
+| [221.214.111](221.214.111%20Ordonnance%20du%20DFJP%20sur%20le%20taux%20d%27int%C3%A9r%C3%AAt%20maximal%20pour%20les%20cr%C3%A9dits%20%C3%A0%20la%20consommation%20%282020%29.md) | Ordonnance du DFJP du 3 novembre 2020 sur le taux d'intérêt maximal pour les crédits à la consommation |  | 2021-01-01 | 2021-01-01 ([RO 2020 5409](https://fedlex.data.admin.ch/eli/oc/2020/940)) |
