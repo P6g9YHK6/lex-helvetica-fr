@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 230](https://img.shields.io/badge/Actes-230-A3261F)
+![Actes: 229](https://img.shields.io/badge/Actes-229-A3261F)
 
 ## Actes
 
@@ -207,7 +207,6 @@
 | [412.101.222.10](412.101.222.10%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-pl%C3%A2tri%C3%A8re-aide-pl%C3%A2trier%20avec%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 22 juillet 2014 sur la formation professionnelle initiale d'aide-plâtrière/aide-plâtrier avec attestation fédérale de formation professionnelle (AFP) |  | 2015-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.12](412.101.222.12%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27employ%C3%A9e%20d%27exploitation-employ%C3%A9%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 8 septembre 2014 sur la formation professionnelle initiale d'employée d'exploitation/employé d'exploitation avec attestation fédérale de formation professionnelle (AFP) |  | 2015-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.13](412.101.222.13%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27agente-agent%20de%20transports%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 10 septembre 2014 sur la formation professionnelle initiale d'agente/agent de transports publics avec certificat fédéral de capacité (CFC) |  | 2015-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
-| [412.101.222.15](412.101.222.15%20Ordonnance%20du%20SEFRI%20portant%20abrogation%20du%20r%C3%A8glement%20d%27apprentissage%20et%20d%27examen%20de%20fin%E2%80%A6.md) | Ordonnance du SEFRI du 11 novembre 2014 portant abrogation du règlement d'apprentissage et d'examen de fin d'apprentissage de repousseur-emboutisseur et du programme d'enseignement professionnel correspondant |  | 2015-01-01 | 2015-01-01 ([RO 2014 4097](https://fedlex.data.admin.ch/eli/oc/2014/688)) |
 | [412.101.222.17](412.101.222.17%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27horlog%C3%A8re%20de%20production-horloger%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 19 décembre 2014 sur la formation professionnelle initiale d'horlogère de production/horloger de production avec certificat fédéral de capacité (CFC) |  | 2015-03-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.18](412.101.222.18%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27horlog%C3%A8re-horloger%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 19 décembre 2014 sur la formation professionnelle initiale d'horlogère/horloger avec certificat fédéral de capacité (CFC) |  | 2015-03-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.222.20](412.101.222.20%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20constructrice%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 6 août 2015 sur la formation professionnelle initiale de constructrice de bateaux/constructeur de bateaux avec certificat fédéral de capacité (CFC) |  | 2016-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
