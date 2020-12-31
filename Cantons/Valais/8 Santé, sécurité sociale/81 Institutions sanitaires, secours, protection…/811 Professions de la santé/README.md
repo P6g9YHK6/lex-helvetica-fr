@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [811.100](811.100%20Ordonnance%20sur%20l%27exercice%20des%20professions%20de%20la%20sant%C3%A9%20et%20leur%20surveillance%20%28OEx%29.md) | Ordonnance sur l'exercice des professions de la santé et leur surveillance | OEx | 2009-07-01 | 2020-03-01 ([VS 2019-104](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/742/pdf_file)) |
+| [811.100](811.100%20Ordonnance%20sur%20l%27exercice%20des%20professions%20de%20la%20sant%C3%A9%20%28OEx%29.md) | Ordonnance sur l'exercice des professions de la santé | OEx | 2009-07-01 | 2021-01-01 ([VS 2020-046](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/854/pdf_file)) |
 | [811.104](811.104%20R%C3%A8glement%20sur%20la%20formation%20continue%20obligatoire%20pour%20les%20professionnels%20de%20la%20sant%C3%A9.md) | Règlement sur la formation continue obligatoire pour les professionnels de la santé |  | 2020-01-01 | 2020-01-01 ([VS 2020-020](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/798/pdf_file)) |
 | [811.110](811.110%20Arr%C3%AAt%C3%A9%20concernant%20les%20attributions%20des%20m%C3%A9decins%20de%20district.md) | Arrêté concernant les attributions des médecins de district |  | 2014-09-05 | 2019-10-01 ([VS 2019-075](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/686/pdf_file)) |
 | [811.200](811.200%20Ordonnance%20sur%20les%20activit%C3%A9s%20de%20sant%C3%A9%20publique%20d%C3%A9l%C3%A9gu%C3%A9es%20par%20l%27Etat.md) | Ordonnance sur les activités de santé publique déléguées par l'Etat |  | 2009-07-01 | 2015-01-01 |
