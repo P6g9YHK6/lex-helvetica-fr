@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -15,3 +15,4 @@
 | [767.22](767.22%20Ordonnance%20sur%20les%20places%20d%E2%80%99amarrage%20%28OPA%29.md) | Ordonnance sur les places d’amarrage | OPA | 1998-05-01 | 2013-09-01 |
 | [767.25](767.25%20Ordonnance%20sur%20la%20perception%20de%20redevances%20pour%20l%27usage%20commun%20accru%20ou%20l%27usage%20particulier%E2%80%A6%20%28ORUVE%29.md) | Ordonnance sur la perception de redevances pour l'usage commun accru ou l'usage particulier des voies d'eau publiques | ORUVE | 2005-01-01 | 2020-08-01 ([BE 20-065](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3639/pdf_file)) |
 | [767.31](767.31%20Ordonnance%20sur%20l%27allocation%20de%20subventions%20%C3%A0%20la%20navigation%20%28OSN%29.md) | Ordonnance sur l'allocation de subventions à la navigation | OSN | 1993-01-01 | 1993-01-01 |
+| [767.32](767.32%20Ordonnance%20concernant%20les%20services%20de%20secours%20sur%20l%27eau%20%28OSSE%29.md) | Ordonnance concernant les services de secours sur l'eau | OSSE | 2021-01-01 | 2021-01-01 ([BE 20-072](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3653/pdf_file)) |
