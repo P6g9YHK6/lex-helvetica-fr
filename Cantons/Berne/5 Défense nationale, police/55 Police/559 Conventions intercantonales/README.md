@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [559.14-1](559.14-1%20Concordat%20instituant%20des%20mesures%20contre%20la%20violence%20lors%20de%20manifestations%20sportives.md) | Concordat instituant des mesures contre la violence lors de manifestations sportives |  | 2014-03-12 | 2014-03-12 |
 | [559.15-1](559.15-1%20Accord%20intercantonal%20sur%20la%20coop%C3%A9ration%20assist%C3%A9e%20par%20ordinateur%20des%20cantons%20lors%E2%80%A6%20%28Concordat%20ViCLAS%29.md) | Accord intercantonal du 2 avril 2009 sur la coopération assistée par ordinateur des cantons lors de l'élucidation des délits de violence | Concordat ViCLAS | 2010-05-01 | 2010-05-01 |
 | [559.16-1](559.16-1%20Convention%20intercantonale%20et%20inter-autorit%C3%A9s%20relative%20%C3%A0%20l%27%C3%A9change%20de%20donn%C3%A9es%20pour%20exploiter%E2%80%A6.md) | Convention intercantonale et inter-autorités relative à l'échange de données pour exploiter des systèmes de suivi et d'analyse de la situation dans le domaine de la délinquance sérielle |  | 2020-09-01 | 2020-09-01 ([BE 20-083](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3675/pdf_file)) |
+| [559.17-1](559.17-1%20Convention%20entre%20la%20Conf%C3%A9d%C3%A9ration%20et%20les%20cantons%20sur%20l%27harmonisation%20et%20la%20mise%20%C3%A0%20disposition%E2%80%A6%20%28CTIP%29.md) | Convention entre la Confédération et les cantons sur l'harmonisation et la mise à disposition commune de la technique et de l'informatique policières en Suisse | CTIP | 2021-01-01 | 2021-01-01 ([BE 21-037](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3871/pdf_file)) |
