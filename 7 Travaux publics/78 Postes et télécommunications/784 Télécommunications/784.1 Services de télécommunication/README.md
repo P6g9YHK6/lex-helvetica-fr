@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -20,6 +20,5 @@
 | [784.104](784.104%20Ordonnance%20sur%20les%20ressources%20d%27adressage%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications%20%28ORAT%29.md) | Ordonnance du 6 octobre 1997 sur les ressources d'adressage dans le domaine des télécommunications (ORAT) | ORAT | 1998-01-01 | 2021-01-01 ([RO 2020 6243](https://fedlex.data.admin.ch/eli/oc/2020/1025)) |
 | [784.104.2](784.104.2%20Ordonnance%20sur%20les%20domaines%20Internet%20%28ODI%29.md) | Ordonnance du 5 novembre 2014 sur les domaines Internet (ODI) | ODI | 2015-01-01 | 2021-01-01 ([RO 2020 6251](https://fedlex.data.admin.ch/eli/oc/2020/1026)) |
 | [784.105.11](784.105.11%20Ordonnance%20du%20DETEC%20sur%20la%20d%C3%A9l%C3%A9gation%20de%20la%20comp%C3%A9tence%20de%20punir%20les%20infractions%20%C3%A0%20la%20loi%E2%80%A6.md) | Ordonnance du DETEC du 18 novembre 2020 sur la délégation de la compétence de punir les infractions à la loi sur les télécommunications |  | 2021-01-01 | 2021-01-01 ([RO 2020 6261](https://fedlex.data.admin.ch/eli/oc/2020/1027)) |
-| [784.106](784.106%20Ordonnance%20sur%20les%20redevances%20et%20%C3%A9moluments%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications%20%28OREDT%29.md) | Ordonnance du 7 décembre 2007 sur les redevances et émoluments dans le domaine des télécommunications (OREDT) | OREDT | 2008-01-01 | 2018-01-01 ([RO 2017 6333](https://fedlex.data.admin.ch/eli/oc/2017/700)) |
-| [784.106.12](784.106.12%20Ordonnance%20du%20DETEC%20sur%20les%20tarifs%20des%20%C3%A9moluments%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications.md) | Ordonnance du DETEC du 7 décembre 2007 sur les tarifs des émoluments dans le domaine des télécommunications |  | 2008-01-01 | 2018-01-01 ([RO 2017 6335](https://fedlex.data.admin.ch/eli/oc/2017/701)) |
+| [784.106](784.106%20Ordonnance%20sur%20les%20redevances%20et%20%C3%A9moluments%20dans%20le%20domaine%20des%20t%C3%A9l%C3%A9communications%20%28OREDT%29.md) | Ordonnance du 18 novembre 2020 sur les redevances et émoluments dans le domaine des télécommunications (OREDT) | OREDT | 2021-01-01 | 2021-01-01 ([RO 2020 6263](https://fedlex.data.admin.ch/eli/oc/2020/1028)) |
 | [784.11](784.11%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27organisation%20de%20l%27entreprise%20f%C3%A9d%C3%A9rale%20de%20t%C3%A9l%C3%A9communications%20%28Loi%20sur%20l%27entreprise%E2%80%A6.md) | Loi fédérale du 30 avril 1997 sur l'organisation de l'entreprise fédérale de télécommunications (Loi sur l'entreprise de télécommunications, LET) | LET | 1998-01-01 | 2021-01-01 ([RO 2020 6159](https://fedlex.data.admin.ch/eli/oc/2020/1019)) |
