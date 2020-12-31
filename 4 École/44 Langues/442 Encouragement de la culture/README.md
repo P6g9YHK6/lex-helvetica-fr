@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -20,7 +20,8 @@
 | [442.129](442.129%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20des%20maisons%20d%27%C3%A9dition.md) | Ordonnance du DFI du 13 mars 2020 instituant un régime d'encouragement des maisons d'édition |  | 2020-04-15 | 2020-04-15 ([RO 2020 1171](https://fedlex.data.admin.ch/eli/oc/2020/215)) |
 | [442.130](442.130%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20%C3%A0%20la%20participation%20culturelle%20pour%E2%80%A6%20%282015%29.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement relatif à la participation culturelle pour les années 2016 à 2020 |  | 2016-01-01 | - |
 | [442.130](442.130%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20%C3%A0%20la%20participation%20culturelle.md) | Ordonnance du DFI du 29 octobre 2020 instituant un régime d'encouragement relatif à la participation culturelle |  | 2021-01-01 | 2021-01-01 ([RO 2020 5937](https://fedlex.data.admin.ch/eli/oc/2020/998)) |
-| [442.131](442.131%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20au%20programme%20%C2%ABjeunesse%20et%20musique%C2%BB%E2%80%A6.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement relatif au programme «jeunesse et musique» pour les années 2016 à 2020 |  | 2016-01-01 | 2016-01-01 ([RO 2015 5631](https://fedlex.data.admin.ch/eli/oc/2015/881)) |
+| [442.131](442.131%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20au%20programme%20%C2%ABJeunesse%20et%20Musique%C2%BB.md) | Ordonnance du DFI du 29 octobre 2020 instituant un régime d'encouragement relatif au programme «Jeunesse et Musique» |  | 2021-01-01 | 2021-01-01 ([RO 2020 5943](https://fedlex.data.admin.ch/eli/oc/2020/999)) |
+| [442.131](442.131%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%27encouragement%20relatif%20au%20programme%20%C2%ABjeunesse%20et%20musique%C2%BB%E2%80%A6%20%282015%29.md) | Ordonnance du DFI du 25 novembre 2015 instituant un régime d'encouragement relatif au programme «jeunesse et musique» pour les années 2016 à 2020 |  | 2016-01-01 | - |
 | [442.132.1](442.132.1%20R%C3%A8glement%20d%27organisation%20de%20la%20Fondation%20Pro%20Helvetia.md) | Règlement d'organisation de la Fondation Pro Helvetia du 22 octobre 2020 |  | 2020-12-01 | 2020-12-01 ([RO 2020 4751](https://fedlex.data.admin.ch/eli/oc/2020/858)) |
 | [442.132.2](442.132.2%20Ordonnance%20du%20Conseil%20de%20fondation%20de%20la%20Fondation%20Pro%20Helvetia%20sur%20les%20subventions%20de%20la%20Fondation%E2%80%A6.md) | Ordonnance du Conseil de fondation de la Fondation Pro Helvetia du 22 octobre 2020 sur les subventions de la Fondation (Ordonnance sur les subventions de Pro Helvetia) |  | 2020-12-01 | 2020-12-01 ([RO 2020 4759](https://fedlex.data.admin.ch/eli/oc/2020/859)) |
 | [442.132.3](442.132.3%20Ordonnance%20du%20Conseil%20de%20fondation%20sur%20le%20personnel%20de%20la%20fondation%20Pro%20Helvetia%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 27 octobre 2011 du Conseil de fondation sur le personnel de la fondation Pro Helvetia (Ordonnance sur le personnel de Pro Helvetia) |  | 2012-01-01 | 2020-12-01 ([RO 2020 4585](https://fedlex.data.admin.ch/eli/oc/2020/815)) |
