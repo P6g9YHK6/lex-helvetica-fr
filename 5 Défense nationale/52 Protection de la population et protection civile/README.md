@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -15,7 +15,6 @@
 | [520.13](520.13%20Ordonnance%20r%C3%A9glant%20la%20coordination%20du%20service%20m%C3%A9t%C3%A9orologique.md) | Ordonnance du 21 août 2013 réglant la coordination du service météorologique |  | 2013-10-01 | 2013-10-01 ([RO 2013 3167](https://fedlex.data.admin.ch/eli/oc/2013/603)) |
 | [520.16](520.16%20Ordonnance%20sur%20la%20coordination%20des%20transports%20dans%20l%27%C3%A9ventualit%C3%A9%20d%27%C3%A9v%C3%A9nements%20%28OCTE%29.md) | Ordonnance du 18 mai 2016 sur la coordination des transports dans l'éventualité d'événements (OCTE) | OCTE | 2016-07-01 | 2016-07-01 ([RO 2016 1667](https://fedlex.data.admin.ch/eli/oc/2016/305)) |
 | [520.17](520.17%20Ordonnance%20sur%20l%27%C3%89tat-major%20f%C3%A9d%C3%A9ral%20Protection%20de%20la%20population%20%28OEMFP%29.md) | Ordonnance du 2 mars 2018 sur l'État-major fédéral Protection de la population (OEMFP) | OEMFP | 2018-04-01 | 2021-01-01 ([RO 2020 5871](https://fedlex.data.admin.ch/eli/oc/2020/988)) |
-| [520.19](520.19%20Ordonnance%20sur%20la%20coordination%20de%20la%20t%C3%A9l%C3%A9matique%20des%20autorit%C3%A9s%20et%20organisations%20charg%C3%A9es%E2%80%A6%20%28OCoT%C3%A9l%29.md) | Ordonnance du 9 novembre 2011 sur la coordination de la télématique des autorités et organisations chargées du sauvetage et de la sécurité (OCoTél) | OCoTél | 2012-01-01 | 2012-01-01 ([RO 2011 5247](https://fedlex.data.admin.ch/eli/oc/2011/754)) |
 | [520.20](520.20%20Ordonnance%20sur%20la%20r%C3%A9quisition%20de%20constructions%20prot%C3%A9g%C3%A9es%20et%20de%20lits%20pour%20la%20ma%C3%AEtrise%E2%80%A6%20%28ORCPL%29.md) | Ordonnance du 11 mars 2016 sur la réquisition de constructions protégées et de lits pour la maîtrise de situations d'urgence en matière d'asile (ORCPL) | ORCPL | 2016-04-01 | 2019-04-01 ([RO 2019 887](https://fedlex.data.admin.ch/eli/oc/2019/154)) |
 | [520.3](520.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20biens%20culturels%20en%20cas%20de%20conflit%20arm%C3%A9%2C%20de%20catastrophe%E2%80%A6%20%28LPBC%29.md) | Loi fédérale du 20 juin 2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d'urgence (LPBC) | LPBC | 2015-01-01 | 2016-01-01 ([RO 2015 4747](https://fedlex.data.admin.ch/eli/oc/2015/779)) |
 | [520.31](520.31%20Ordonnance%20sur%20la%20protection%20des%20biens%20culturels%20en%20cas%20de%20conflit%20arm%C3%A9%2C%20de%20catastrophe%E2%80%A6%20%28OPBC%29.md) | Ordonnance du 29 octobre 2014 sur la protection des biens culturels en cas de conflit armé, de catastrophe ou de situation d'urgence (OPBC) | OPBC | 2015-01-01 | 2016-01-01 ([RO 2015 4751](https://fedlex.data.admin.ch/eli/oc/2015/780)) |
