@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [417.10](417.10%20Loi%20sur%20le%20sport%20%28LSport%29.md) | Loi sur le sport | LSport | 2005-05-31 | 2013-12-01 |
+| [417.10](417.10%20Loi%20sur%20le%20sport%20%28LSport%29.md) | Loi sur le sport | LSport | 2005-05-31 | 2021-01-01 |
 | [417.102](417.102%20Arr%C3%AAt%C3%A9%20concernant%20l%27introduction%20de%20l%27enseignement%20de%20l%27%C3%A9ducation%20physique%20et%20du%20sport%20dans%E2%80%A6.md) | Arrêté concernant l'introduction de l'enseignement de l'éducation physique et du sport dans les écoles techniques et professionnelles |  | 1975-10-28 | 2013-08-01 |
 | [417.103](417.103%20Arr%C3%AAt%C3%A9%20relatif%20aux%20programmes%20Sports-Arts-Etudes%20et%20Sport-Elite%20dans%20l%27enseignement%E2%80%A6%20%28SAE-PO%29.md) | Arrêté relatif aux programmes Sports-Arts-Etudes et Sport-Elite dans l'enseignement postobligatoire (SAE-PO) |  | 2015-08-17 | 2015-08-17 |
 | [417.105](417.105%20R%C3%A8glement%20du%20sport%20scolaire%20facultatif.md) | Règlement du sport scolaire facultatif |  | 1988-01-01 | 2019-01-25 |
