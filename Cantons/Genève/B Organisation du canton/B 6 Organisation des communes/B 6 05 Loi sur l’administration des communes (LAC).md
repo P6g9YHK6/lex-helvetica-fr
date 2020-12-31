@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2020-06-01"
+version_date: "2021-01-01"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -428,9 +428,7 @@ Le conseil administratif, le maire ou les adjoints sont chargés, sous la survei
 
 1 Le conseil administratif ou le maire représente la commune envers les tiers. 2 Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les signatures du maire et d’un conseiller administratif délégué. 3 Le conseil administratif délègue ceux de ses membres qui sont chargés de représenter la commune dans la passation des actes prévus à l’article 30, alinéa 1, lettre k. 4 Dans les communes jusqu’à 3 000 habitants, le conseil municipal peut déléguer un ou deux de ses membres pour assister le maire dans la passation des actes prévus à l’article 30, alinéa 1, lettre k. 5 Le conseil administratif peut, pour des cas précis, déléguer ses compétences de représentation. Cette délégation est en tout temps révocable.
 
-#### Titre IV(35) Intercommunalité
-
-#### Chapitre I(35) Groupements intercommunaux
+#### Titre IV(35) Intercommunalité Chapitre I(35) Groupements intercommunaux
 
 ##### Art. 51 Définition <a id="art-51"></a>
 
@@ -482,6 +480,10 @@ La commune qui entend se retirer du groupement doit faire approuver sa décision
 ##### Art. 60 Dissolution <a id="art-60"></a>
 
 1 La dissolution du groupement s’opère par décisions des conseils municipaux des communes membres, approuvées par le Conseil d’Etat. 2 La liquidation est faite par les organes du groupement.
+
+##### Art. 60A(61) Groupements imposés par une loi <a id="art-60a"></a>
+
+1 Lorsque l’exécution de tâches communales s’impose à une échelle régionale, l’adhésion à un groupement peut être déclarée obligatoire par une loi spéciale. 2 Les projets de loi prévoyant une telle adhésion obligatoire doivent être présentés par le Conseil d’Etat, sur proposition de l’assemblée générale de l’Association des communes genevoises. 3 Si un tel groupement regroupe plus de 30 communes, l’adoption initiale de ses statuts est du ressort de l’assemblée générale de l’Association des communes genevoises. Seules les communes concernées par l’adhésion audit groupement prennent part au vote. L’adoption requiert au moins deux tiers de leurs voix, exprimées conformément aux règles statutaires de l’Association précitée. 4 Les statuts initiaux ainsi adoptés sont soumis à l’approbation constitutive du Conseil d’Etat. 5 La révision des statuts se fait conformément aux règles propres du groupement. 6 Le conseil intercommunal délibère sur les objets qui lui sont attribués par les statuts, par analogie avec les compétences délibératives confiées aux conseils municipaux par l’article 30, alinéa 1, de la présente loi. 7 Les délibérations du conseil intercommunal sont soumises au corps électoral de l’ensemble des communes membres, réuni en une circonscription unique, si le référendum est demandé par 4% des titulaires des droits politiques communaux de ce corps électoral. 8 Le référendum dirigé contre le budget du groupement, qui doit détailler la contribution financière mise à la charge de chaque commune membre, est ouvert aux conditions fixées par l’article 78, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, appliqué par analogie. 9 La procédure référendaire est régie par application analogique de l’article 68 de la constitution de la République et canton de Genève, du 14 octobre 2012, et des articles 85 à 94 de la loi sur l’exercice des droits politiques, du 15 octobre 1982. Les prérogatives des conseils municipaux sont assumées par l’organe délibératif du groupement, celles des exécutifs municipaux par son organe exécutif et celles qui relèvent des maires par son président. 10 Les coûts liés à l’exercice des droits politiques qui sont mis à la charge des communes dans la législation sur les droits politiques relèvent de celles‑ci.
 
 #### Chapitre II(46) Communautés de communes
 
@@ -746,9 +748,7 @@ Si les autorités d’une commune ne peuvent pas être régulièrement constitu�
 
 1 En cas de recours contre une résiliation des rapports de service, le statut du personnel peut prévoir une réglementation analogue à celle de l’article 31 de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux(34), du 4 décembre 1997.(29) 2 Le statut du personnel peut également instituer une instance de recours spéciale pour connaître des litiges relatifs à son application. (29)
 
-### Titre VII(49) Finances communales
-
-### Chapitre I(49) Principes généraux
+### Titre VII(49) Finances communales Chapitre I(49) Principes généraux
 
 #### Art. 102(49) Buts <a id="art-102"></a>
 
@@ -1068,3 +1068,5 @@ n.t. : titre IV
 59\. n.t. : 113 18.10.2019 01.01.2020
 
 60\. n.t. : 9 26.06.2020 01.06.2020
+
+61\. n. : 60A 30.10.2020 01.01.2021

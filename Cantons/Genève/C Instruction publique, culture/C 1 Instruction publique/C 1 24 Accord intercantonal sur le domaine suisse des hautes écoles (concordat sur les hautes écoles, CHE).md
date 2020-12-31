@@ -4,15 +4,13 @@ nr: "C 1 24"
 title: "Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes écoles)"
 short: "CHE"
 link: "https://www.lexfind.ch/fe/de/tol/31983"
-version_date: "2019-01-01"
+version_date: "2021-01-01"
 type: "Concordat"
 in_force_since: "2015-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes écoles) (CHE) 
+# Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes écoles) (CHE) 
 
 du 20 juin 2013
 
@@ -55,8 +53,6 @@ L’accord s’applique aux : a.  universités cantonales et intercantonales;
 ## II. Organes communs
 
 ### Art. 5 Principe <a id="art-5"></a>
-
-silgeneve, 1
 
 <sup>1</sup> Par leur convention de coopération, les cantons concordataires et la Confédération créent les organes prévus par la LEHE pour la coordination qu’ils exercent ensemble dans le domaine suisse des hautes écoles.
 
@@ -108,8 +104,6 @@ Afin de pondérer les voix pour les décisions du Conseil des hautes écoles con
 
 ### Art. 10 Tâches et compétences <a id="art-10"></a>
 
-silgeneve, 2
-
 <sup>1</sup> La Conférence des cantons concordataires est responsable de l’exécution de l’accord. Elle a en particulier compétence pour conclure des conventions au sens de l’article 4, alinéas 1 et 2, pour décider des mesures à prendre au sens de l’article 4, alinéa 3, et pour fixer tous les 2 ans les points servant à la pondération des voix au sein du Conseil des hautes écoles conformément à l’article 7.
 
 <sup>2</sup> Elle propose à la Conférence plénière 2 directeurs ou directrices de l’instruction publique pour l’élection à la vice-présidence de la Conférence suisse des hautes écoles.
@@ -160,69 +154,135 @@ L’adhésion au présent accord se fait par déclaration au Comité de la Conf�
 
 <sup>2</sup> La Confédération est informée de cette entrée en vigueur.
 
-Berne, le 20 juin 2013
-
-silgeneve, 3 Au nom de la Conférence suisse des directeurs cantonaux de l’instruction publique
+Berne, le 20 juin 2013 Au nom de la Conférence suisse des directeurs cantonaux de l’instruction publique
 
 La présidente :                                   Le secrétaire général :
 
 Isabelle Chassot                                Hans Ambühl
 
-## ANNEXE[^m3]
+## ANNEXE<sup>(4)</sup>
 
-## Représentation au Conseil des hautes écoles conformément à l’article 6 et attribution des points servant à pondérer les voix pour les décisions dudit Conseil conformément à l’article 7 
+I.      Représentation au Conseil des hautes écoles conformément à l’article 6
 
-Les points sont calculés tous les 2 ans sur la base des moyennes des années précédentes. La Conférence des cantons concordataires publie le résultat de ce calcul en actualisant la présente annexe. Les points figurant ci-après sont basés sur la moyenne des effectifs estudiantins 2016/2017 et 2017/2018 (source : Office fédéral de la statistique) et sur les indications fournies par les cantons.
+## Représentation des cantons universitaires au Conseil Nombre des hautes écoles d’étudiants 
 
-Représentation au Conseil des hautes écoles et attribution des points
-
-### 1. Représentation des cantons universitaires Points
-
-Zurich : Université de Zurich, Haute école spécialisée zurichoise, Haute école pédagogique de Zurich, Haute école intercantonale de pédagogie spécialisée 47
-
-Berne : Université de Berne, Haute école spécialisée bernoise, Haute école pédagogique de Berne (alémanique), sites de la Haute école pédagogique BEJUNE et de la Haute école spécialisée de Suisse occidentale sis dans le canton de Berne 27
-
-Vaud : Université de Lausanne, Haute école pédagogique du canton de Vaud, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Vaud 24
-
-Genève : Université de Genève, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Genève 23
-
-Bâle-Ville : Université de Bâle, sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Bâle-Ville 17
-
-| Fribourg : | Université | de | Fribourg, | Haute | école |
+| Zurich : | Université | de | Zurich, | Haute | école |
 |---|---|---|---|---|---|
 
-pédagogique fribourgeoise, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Fribourg 14
+spécialisée zurichoise, Haute école intercantonale de pédagogie spécialisée 47 702,50
 
-| Saint-Gall : | Université | de | Saint-Gall, | Haute | école |
-|---|---|---|---|---|---|
+Berne : Université de Berne, Haute école spécialisée bernoise, Haute école pédagogique de Berne (alémanique), sites de la Haute école pédagogique BEJUNE et de la Haute école spécialisée de Suisse occidentale sis dans le canton de Berne 25 359,50
 
-pédagogique de Saint-Gall, Haute école suisse de logopédie, Rorschach, sites de la Haute école spécialisée de Suisse orientale sis dans le canton de Saint-Gall 14
+Vaud : Université de Lausanne, Haute école pédagogique du canton de Vaud, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Vaud 24 895,00
 
-Lucerne : Université de Lucerne, sites de la Haute école spécialisée de Suisse centrale sis dans le canton de
+Genève : Université de Genève, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Genève 22 492,00
 
-| Lucerne | (Haute | école | de | Lucerne), | Haute | école |
-|---|---|---|---|---|---|---|
-| pédagogique de Lucerne | 11 |
+Bâle-Ville : Université de Bâle, sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Bâle-Ville 15 477,50
 
-Tessin : Université de la Suisse italienne, Haute école spécialisée de la Suisse italienne 8
+Fribourg : Université de Fribourg, Haute école pédagogique fribourgeoise, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Fribourg 13 333,50
 
-silgeneve, 4 Neuchâtel : Université de Neuchâtel, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Neuchâtel, sites de la Haute école pédagogique BEJUNE sis dans le canton de Neuchâtel 6
+Saint-Gall : Université de Saint-Gall, Haute école pédagogique de Saint-Gall, Haute école suisse de logopédie de Rorschach, sites de la Haute école spécialisée de Suisse orientale sis dans le canton de Saint-Gall 13 683,00
 
-### 2. Autres représentations conformément à l’article 6, alinéa 3
+Lucerne : Université de Lucerne, sites de la Haute école spécialisée de Suisse centrale sis dans le canton de Lucerne (Haute école de Lucerne), Haute école pédagogique de Lucerne 11 039,00
 
-L’article 6, alinéa 3, prévoit que la Conférence des cantons concordataires élit pour 4 ans, parmi les autres cantons responsables d’une haute école, les 4 cantons représentés également au Conseil. Conformément à cette disposition, peuvent être élus au Conseil les cantons coresponsables des hautes écoles citées au point 1 et les cantons responsables des hautes écoles suivantes : –   Haute école pédagogique du Valais –   Haute école pédagogique des Grisons –   Haute école pédagogique de Thurgovie –   Haute école pédagogique de Schaffhouse –   Haute école pédagogique de Schwyz –   Haute école pédagogique de Zoug –   Sites de la Haute école pédagogique BEJUNE sis dans le canton du Jura –   Sites de la Haute école spécialisée de Suisse nord-occidentale sis dans les cantons d’Argovie, de Bâle- Campagne et de Soleure –   Sites de la Haute école spécialisée de Suisse occidentale sis dans les cantons du Valais et du Jura –   Sites de la Haute école spécialisée de Suisse orientale sis dans le canton des Grisons.
+Tessin : Université de la Suisse italienne, Haute école spécialisée de la Suisse italienne 8 116,50
 
-Le nombre des étudiantes et étudiants de l’ensemble des hautes écoles correspond à un total de 209 points, dont 18 reviennent aux hautes écoles mentionnées au chiffre 2 de l’annexe.
+Neuchâtel : Université de Neuchâtel, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton de Neuchâtel, sites de la Haute école pédagogique BEJUNE sis dans le canton de Neuchâtel 5 954,00
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
+## Autres représentations conformément à l’article 6, alinéa 3, du concordat sur les hautes Nombre écoles d’étudiants 
 
-20.06.2013 01.01.2015 C 1 24        Accord intercantonal sur le domaine suisse des hautes écoles (concordat sur les hautes écoles) Modifications :
+Valais : Haute école pédagogique du Valais, sites de la Haute école spécialisée de Suisse occidentale sis dans le canton du Valais, Unidistance Suisse 4 725,50
 
-| 1.  n.t. : annexe | 26.02.2015 | 26.02.2015 |
+Argovie : sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton d’Argovie 3 541,00
+
+Grisons : Haute école pédagogique des Grisons, Haute école spécialisée des Grisons 2 155,00
+
+Schwyz : Haute école pédagogique de Schwyz 352,00
+
+## Cantons non représentés au Conseil des hautes Nombre écoles d’étudiants 
+
+Soleure : sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Soleure 3 358,50
+
+Bâle-Campagne : sites de la Haute école spécialisée de Suisse nord-occidentale sis dans le canton de Bâle-Campagne 3 368,00
+
+Thurgovie : Haute école pédagogique de Thurgovie 680,00
+
+Zoug : Haute école pédagogique de Zoug, sites de la Haute école spécialisée de Suisse centrale sis dans le canton de Zoug (Haute école de Lucerne) 1 342,00
+
+Jura : sites de la Haute école spécialisée de Suisse occidentale et de la Haute école pédagogique BEJUNE sis dans le canton du Jura 414,00
+
+| Schaffhouse : | Haute | école | pédagogique | de |
+|---|---|---|---|---|
+| Schaffhouse | 180,00 |
+
+## Nidwald 0,00
+
+Obwald 0,00
+
+Uri 0,00
+
+## Appenzell Rhodes-Extérieures 0,00
+
+## Appenzell Rhodes-Intérieures 0,00
+
+Glaris 0,00
+
+II.     Attribution des points servant à pondérer les voix pour les décisions du Conseil des hautes écoles conformément à l’article 7
+
+Les points sont calculés tous les 2 ans sur la base des moyennes des années précédentes. La Conférence des cantons concordataires publie le résultat de ce calcul en actualisant la présente annexe. Les points figurant ci-après sont basés sur la moyenne des effectifs estudiantins 2018/2019 et 2019/2020 (source : Office fédéral de la statistique) et sur les indications fournies par les cantons. Selon le commentaire du concordat sur les hautes écoles (art. 7), les points servant à pondérer les voix pour les décisions du Conseil des hautes écoles sont répartis proportionnellement à l’effectif estudiantin que représente chaque canton. Les cantons reçoivent un point pour 1 000 étudiantes et étudiants (valeurs ≤ 499 arrondies au millier inférieur, ≥ 500 au millier supérieur). Ceux qui sont dotés de moins de 500 étudiants et qui sont représentés au Conseil des hautes écoles reçoivent un point.
+
+Selon la décision de la Conférence des cantons concordataires le 26 février 2015, les cantons responsables d’une haute école qui ne sont pas représentés au Conseil des hautes écoles cèdent pour une période de 4 ans les points qui leur reviennent à un membre élu avec lequel ils partagent la responsabilité d’une haute école intercantonale. Selon la décision du 30 octobre 2020, 4 cantons disposant de points et non représentés au Conseil des hautes écoles ont cédé ceux-ci à un membre dudit Conseil.
+
+canton de Bâle-Campagne : 3 points cédés au canton de Bâle- Ville canton de Soleure : 3 points cédés au canton d’Argovie canton de Thurgovie : 1 point cédé au canton de Saint-Gall canton de Zoug : 1 point cédé au canton de Lucerne
+
+La répartition des points servant à pondérer les voix pour les décisions du Conseil des hautes écoles est donc la suivante pour la période 2021/2022 :
+
+## Représentation des cantons universitaires au Points Total des Points Conseil des hautes cédés points écoles 
+
+| Zurich | 48 | 48 |
 |---|---|---|
-| 2.  n.t. : annexe | 23.06.2016 | 01.01.2017 |
-| 3.  n.t. : annexe | 26.10.2018 | 01.01.2019 |
+| Berne | 25 | 25 |
+| Vaud | 25 | 25 |
+| Genève | 22 | 22 |
+| Bâle-Ville | 15 | 3 (BL) | 18 |
+
+## Fribourg 13 13
+
+| Saint-Gall | 14 | 1 (TG) | 15 |
+|---|---|---|---|
+| Lucerne | 11 | 1 (ZG) | 12 |
+
+## Tessin 8 8
+
+## Neuchâtel 6 6
+
+## Autres représentations conformément à l’article 6, alinéa 3, du concordat sur les hautes écoles 
+
+## Valais 5 5
+
+| Argovie | 4 | 3 (SO) | 7 |
+|---|---|---|---|
+
+## Grisons 2 2
+
+## Schwyz 1 1
+
+## Total des points
+
+| Total | 199 | 8 | 207 |
+|---|---|---|---|
+
+## Date Entrée en RSG Intitulé d'adoption vigueur C 1 24 Accord intercantonal sur le 20.06.2013 01.01.2015 domaine suisse des hautes écoles (concordat sur les hautes écoles) 
+
+Modifications :
+
+- 1. n.t. : annexe 26.02.2015 26.02.2015
+- 2. n.t. : annexe 23.06.2016 01.01.2017
+- 3. n.t. : annexe 26.10.2018 01.01.2019
+- 4. n.t. : annexe 30.10.2020 01.01.2021
+
 | 1.  Argovie | — | 01.01.2015 |
+|---|---|---|
 | 2.  Bâle-Ville | — | 01.01.2015 |
 | 3.  Berne | — | 01.01.2015 |
 | 4.  Fribourg | — | 01.01.2015 |
@@ -231,24 +291,18 @@ Date Entrée en RSG                             Intitulé d'adoption vigueur
 | 7.  Grisons | — | 01.01.2015 |
 | 8.  Jura | — | 01.01.2015 |
 | 9.  Lucerne | — | 01.01.2015 |
-| 10.  Neuchâtel | — | 01.01.2015 |
-| 11.  Obwald | — | 01.01.2015 |
-| 12.  Saint-Gall | — | 01.01.2015 |
-| 13.  Schaffhouse | — | 01.01.2015 |
-| 14.  Schwyz | — | 01.01.2015 |
-| 15.  Soleure | — | 01.01.2015 |
-| 16.  Tessin | — | 01.01.2015 |
-| 17.  Thurgovie | — | 01.01.2015 |
-| 18.  Valais | — | 01.01.2015 |
-| 19.  Vaud | — | 01.01.2015 |
-| 20.  Zoug | — | 01.01.2015 |
-| 21.  Zurich | — | 01.01.2015 |
-| 22.  Nidwald | — | 03.02.2015 |
-| 23.  Appenzell Rhodes-Extérieures | — | 01.06.2015 |
-| 24.  Appenzell Rhodes-Intérieures | — | 22.06.2015 |
-
-silgeneve, 5 [1] Loi fédérale du 30 septembre 2011 sur l’encouragement des hautes écoles et la coordination dans le domaine suisse des hautes écoles. [2] Recueil des bases légales de la CDIP, chiffre 3.1. [3] Recueil des bases légales de la CDIP, chiffre 3.3. [4] Loi du 17 juin 2005 sur le Tribunal fédéral (LTF); RS 173.110.
-
-silgeneve, 6
-
-[^m3]: 3. n.t. : annexe (26.10.2018, 01.01.2019)
+| 10. Neuchâtel | — | 01.01.2015 |
+| 11. Obwald | — | 01.01.2015 |
+| 12. Saint-Gall | — | 01.01.2015 |
+| 13. Schaffhouse | — | 01.01.2015 |
+| 14. Schwyz | — | 01.01.2015 |
+| 15. Soleure | — | 01.01.2015 |
+| 16. Tessin | — | 01.01.2015 |
+| 17. Thurgovie | — | 01.01.2015 |
+| 18. Valais | — | 01.01.2015 |
+| 19. Vaud | — | 01.01.2015 |
+| 20. Zoug | — | 01.01.2015 |
+| 21. Zurich | — | 01.01.2015 |
+| 22. Nidwald | — | 03.02.2015 |
+| 23. Appenzell Rhodes-Extérieures | — | 01.06.2015 |
+| 24. Appenzell Rhodes-Intérieures | — | 22.06.2015 |
