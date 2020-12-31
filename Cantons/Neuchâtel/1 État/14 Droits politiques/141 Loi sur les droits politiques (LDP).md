@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2020-01-01"
+version_date: "2021-01-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -152,9 +152,7 @@ C. Pour les élections au Conseil général et au Conseil communal et les votati
 
 [^art_6c-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
-##### Délai d'envoi
-
-###### Art. 6d[^art_6d-1] <a id="art-6d"></a>
+##### Art. 6d[^art_6d-1] <a id="art-6d"></a>
 
 <sup>1</sup> Le registre électoral doit être envoyé via le Nœud cantonal par la commune à la chancellerie d'Etat trente jours ouvrables avant la date fixée pour le scrutin.
 
@@ -216,8 +214,6 @@ La commune qui veut organiser une votation communale en même temps qu'une votat
 
 [^art_8-1]: Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003  
 
-#### Matériel de vote
-
 ##### Art. 9[^art_9-1] <a id="art-9"></a>
 
 Le matériel de vote se compose d'une enveloppe de transmission contenant les bulletins électoraux ou de vote, les enveloppes de vote, la documentation relative au scrutin ainsi qu'une carte de vote indiquant les noms et prénoms de l'électrice ou de l'électeur, son adresse, la date du scrutin et les emplacements nécessaires pour l'apposition de sa signature et l'indication de sa date de naissance.
@@ -241,7 +237,7 @@ Le matériel de vote se compose d'une enveloppe de transmission contenant les bu
 
 <sup>5</sup> Les bulletins électoraux ou de vote fournis par la chancellerie d'Etat sont également mis à disposition des électrices et des électeurs par les communes dans les administrations communales et les locaux de vote.
 
-[^art_9a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, modifié par L du 4 septembre 2007 (FO 2007 N° 68) et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
+[^art_9a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, modifié par L du 4 septembre 2007 (FO 2007 N° 68) et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 
 
 #### Frais du scrutin
 
@@ -326,8 +322,6 @@ Les travaux de dépouillement peuvent commencer le dimanche matin à condition q
 ##### Art. 15 <a id="art-15"></a>
 
 La commune peut verser aux membres des bureaux une indemnité dont elle arrête le montant.
-
-#### Locaux de vote et de dépouillement
 
 ##### Art. 16 <a id="art-16"></a>
 
@@ -468,13 +462,7 @@ Ne sont pas prises en compte:
 
 - a) les enveloppes de vote qui ne sont pas accompagnées d'une carte de vote;
 - b) les enveloppes de vote accompagnées d'une carte de vote ne contenant pas la signature et/ou la date de naissance;
-- c) les enveloppes de vote contenues dans une enveloppe de transmission contenant un nombre de cartes de vote dûment complétées (signature et
-
-| date | de | naissance) | inférieur | au | nombre | d'enveloppes | de | vote |
-|---|---|---|---|---|---|---|---|---|
-
-correspondantes;
-
+- c) les enveloppes de vote contenues dans une enveloppe de transmission contenant un nombre de cartes de vote dûment complétées (signature et date de naissance) inférieur au nombre d'enveloppes de vote correspondantes;
 - d) les enveloppes de transmission qui parviennent au bureau communal après l'ouverture du bureau de vote.
 
 [^art_26b-1]: Introduit par L du 4 septembre 2007 (FO 2007 N° 68)
@@ -560,6 +548,8 @@ La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feui
 
 Les élus doivent être domiciliés dans leur circonscription électorale, sinon ils perdent le bénéfice de leur élection.
 
+#### Incompatibilités de fonction a) généralités
+
 ##### Art. 33[^art_33-1] <a id="art-33"></a>
 
 <sup>1</sup> Nul ne peut être membre simultanément du Grand Conseil, du Conseil d'Etat ou d'une autorité judiciaire. Toutefois, les membres non permanents d'une autorité judiciaire peuvent être membres du Grand Conseil.
@@ -584,12 +574,7 @@ Le traitement des cas d'incompatibilités de fonction propres au Grand Conseil r
 
 ##### Art. 34[^art_34-1] <a id="art-34"></a>
 
-<sup>1</sup> Les époux, partenaires enregistrés au sens de la loi fédérale ou cantonale sur le partenariat, personnes menant de fait une vie de couple,
-
-| parents | ou | alliés | jusqu’au | troisième | degré | ne | peuvent | appartenir |
-|---|---|---|---|---|---|---|---|---|
-
-simultanément au Conseil d’Etat.
+<sup>1</sup> Les époux, partenaires enregistrés au sens de la loi fédérale ou cantonale sur le partenariat, personnes menant de fait une vie de couple, parents ou alliés jusqu’au troisième degré ne peuvent appartenir simultanément au Conseil d’Etat.
 
 <sup>2</sup> Sauf accord différent intervenu dans les dix jours entre les élus, reste seul au bénéfice de son élection dans l'ordre des critères suivants:
 
@@ -612,7 +597,7 @@ simultanément au Conseil d’Etat.
 
 [^art_34a-1]: Introduit par L du 26 juin 2019 (FO 2019 N° 28) avec effet dès l’ouverture de la législature 2021-2025 
 
-#### Membre du Conseil d'Etat à
+#### Membre du Conseil d'Etat à l'Assemblée fédérale
 
 ##### Art. 35 <a id="art-35"></a>
 
@@ -720,21 +705,21 @@ Les communes du canton sont réunies en régions électorales comme suit:
 
 <sup>1.</sup> Région du Littoral
 
-Boudry, Corcelles-Cormondrèche, Cornaux, Cortaillod, Cressier, Enges, Hauterive, La Grande-Béroche, La Tène, Le Landeron, Lignières, Milvignes, Neuchâtel, Peseux, Rochefort, Saint-Blaise.
+Boudry, Cornaux, Cortaillod, Cressier, Enges, Hauterive, La Grande Béroche, La Tène, Le Landeron, Lignières, Milvignes, Neuchâtel, Rochefort, Saint-Blaise.
 
 <sup>2.</sup> Région des Montagnes
 
-Brot-Plamboz, La Brévine, La Chaux-de-Fonds, La Chaux-du-Milieu, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Brenets, Les Planchettes, Les Ponts-de-Martel.
+Brot-Plamboz, La Brévine, La Chaux-de-Fonds, La Chaux-du-Milieu, La Sagne, Le Cerneux-Péquignot, Le Locle, Les Planchettes, Les Ponts-de-Martel.
 
-<sup>3.</sup> Région du Val-de-Ruz Valangin, Val-de-Ruz.
+<sup>3.</sup> Région du Val-de-Ruz
+
+Val-de-Ruz.
 
 <sup>4.</sup> Région du Val-de-Travers
 
 La Côte-aux-Fées, Les Verrières, Val-de-Travers.
 
-[^art_44a-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
-
-#### Calcul du nombre de sièges garantis
+[^art_44a-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 et modifié par L du 1er décembre 2020 (FO 2020 N° 51) avec effet au 1er janvier 2021 
 
 ##### Art. 44b[^art_44b-1] <a id="art-44b"></a>
 
@@ -770,9 +755,9 @@ La Côte-aux-Fées, Les Verrières, Val-de-Travers.
 
 <sup>4</sup> Une fois tous les sièges garantis pourvus, ou après constatation de l'impossibilité de les pourvoir conformément à l'alinéa qui précède, les élus voient leur élection confirmée.
 
-[^art_44c-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
+[^art_44c-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 
 
-#### Dépôt des listes des candidates et des candidats
+#### des candidates et des candidats
 
 ##### Art. 45[^art_45-1] <a id="art-45"></a>
 
@@ -1007,13 +992,15 @@ Si les candidats ne sont pas plus nombreux que les sièges à pourvoir, ils sont
 
 ##### Art. 63b[^art_63b-1] <a id="art-63b"></a>
 
-<sup>1</sup> Les listes ont droit à un-e député-e suppléant-e par tranche de cinq député-e-s, mais au maximum cinq.
+Les listes ont droit à des député-e-s suppléant-e-s selon la répartition suivante:
 
-<sup>2</sup> Les listes qui ont moins de cinq député-e-s ont droit à un-e député-e suppléant-e.
+- a) de un à cinq sièges: un-e suppléant-e;
+- b) de six à dix sièges: deux suppléant-e-s;
+- c) de onze à quinze sièges: trois suppléant-e-s;
+- d) de seize à vingt sièges: quatre suppléant-e-s;
+- e) au-delà de vingt sièges: cinq suppléant-e-s.
 
-<sup>3</sup> Abrogé.
-
-[^art_63b-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42) et modifié par L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
+[^art_63b-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42), modifié par L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 et par L du 3 novembre 2020 (FO 2020 N° 47) avec effet au 16 décembre 2020 
 
 #### 3. Renonciation
 
@@ -1059,13 +1046,13 @@ La chancellerie d'Etat publie le nom du nouveau député dans la Feuille officie
 
 ### Chapitre 3 Election du Conseil d'Etat 
 
-#### Système majoritaire à deux tours
+#### Système majoritaire à deux
 
 ##### Art. 67 <a id="art-67"></a>
 
 Le Conseil d'Etat est composé de cinq membres élus par le peuple au premier tour à la majorité absolue, au second à la majorité relative.
 
-#### Dépôt des listes de candidats
+#### de candidats
 
 ##### Art. 68[^art_68-1] <a id="art-68"></a>
 
@@ -1259,6 +1246,8 @@ Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à pourvoir.
 
 Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que les sièges à pourvoir, ils sont élus sans vote (élection tacite).
 
+#### Vacance de siège pendant la période législative
+
 ##### Art. 86 <a id="art-86"></a>
 
 <sup>1</sup> En cas de vacance de siège pendant la période législative, il est procédé à une élection complémentaire dans un délai de six mois, selon le système majoritaire à deux tours.
@@ -1323,6 +1312,8 @@ Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que le
 
 [^art_88c-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011 et modifié par L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
+#### Manière de voter
+
 ##### Art. 88d[^art_88d-1] <a id="art-88d"></a>
 
 <sup>1</sup> Chaque électeur ou chaque électrice dispose de deux suffrages.
@@ -1330,8 +1321,6 @@ Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que le
 <sup>2</sup> Le cumul des suffrages n'est pas admis.
 
 [^art_88d-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
-
-#### Vacance de siège pendant la législature:
 
 ##### Art. 88e[^art_88e-1] <a id="art-88e"></a>
 
@@ -1873,8 +1862,6 @@ Les dispositions relatives à l'initiative populaire et concernant la manière d
 
 [^art_117c-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 
-##### Dépôt et validation
-
 ###### Art. 117d[^art_117d-1] <a id="art-117d"></a>
 
 <sup>1</sup> Les listes de signatures attestées par le Conseil communal sont déposées au secrétariat général du Grand Conseil.
@@ -1934,8 +1921,6 @@ Les listes de signatures de la motion populaire doivent indiquer:
 Les dispositions relatives à l'initiative populaire en matière cantonale concernant la manière de signer, prévues à l'article 101 de la présente loi, sont applicables par analogie à la motion populaire.
 
 [^art_117i-1]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
-
-##### Dépôt et validation
 
 ###### Art. 117j[^art_117j-1] <a id="art-117j"></a>
 
@@ -2212,6 +2197,8 @@ Chaque parti représenté au Grand Conseil reçoit une indemnité de 3.000 franc
 
 [^art_133b-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
+#### 2. Versement et droit à l'indemnité
+
 ##### Art. 133c[^art_133c-1] <a id="art-133c"></a>
 
 <sup>1</sup> L'indemnité est due pour chaque année de législature.
@@ -2220,7 +2207,7 @@ Chaque parti représenté au Grand Conseil reçoit une indemnité de 3.000 franc
 
 [^art_133c-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-#### 3. Conditions de versement de l'indemnité
+#### 3. Conditions de versement de
 
 ##### Art. 133d[^art_133d-1] <a id="art-133d"></a>
 
@@ -2275,7 +2262,7 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 <sup>1</sup> Un parti politique qui agit comme dit à l'article 133f, alinéas 1 et 2, doit annoncer à la chancellerie d'Etat les dons ou les promesses de dons de 5.000 francs et plus qu'il reçoit.
 
-<sup>2</sup> Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et adresses des donateurs et donatrices ainsi que les montants donnés ou promis-donnés.
+<sup>2</sup> Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et adresses des donateurs et donatrices ainsi que les montants donnés ou promisdonnés.
 
 <sup>3</sup> Le parti politique peut renoncer à indiquer nominativement sur cette liste la somme donnée ou promise-donnée par chaque donateur et donatrice.
 
@@ -2580,6 +2567,14 @@ Pour l'année de législature 2013-2014, l'indemnité annuelle prévue à l'arti
 Les modifications du 21 février 2017 s’appliquent pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection générale des conseils généraux de 2020.
 
 [^disposition_transitoire_à_la_modificatio-2]: FO 2017 N° 14
+
+#### Dispositions transitoires à la modification du 1er décembre 2020[^dispositions_transitoires_à_la_modificat-1]
+
+La modification de l’article 44a s’applique pour la première fois à l’élection générale du Grand Conseil de 2021.
+
+Les causes pendantes devant le Tribunal régional des Montagnes et du Val-de- Ruz au 1<sup>er</sup> janvier 2021 restent de sa compétence à raison du lieu, et ce jusqu’à la clôture de l’instance.
+
+[^dispositions_transitoires_à_la_modificat-1]: FO 2020 N° 51
 
 #### Annexe
 
