@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 83](https://img.shields.io/badge/Actes-83-A3261F)
+![Actes: 84](https://img.shields.io/badge/Actes-84-A3261F)
 
 ## Actes
 
@@ -91,3 +91,4 @@
 | [0.362.380.092](0.362.380.092%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 26 juin 2020 entre la Suisse et l'Union européenne concernant la reprise du règlement d'exécution (UE) 2018/337 modifiant le règlement d'exécution (UE) 2015/2403 établissant des lignes directrices communes concernant les normes et techniques de neutralisation (Développement de l'acquis de Schengen) |  | 2020-06-26 | 2020-06-26 ([RO 2020 2885](https://fedlex.data.admin.ch/eli/oc/2020/529)) |
 | [0.362.380.093](0.362.380.093%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 26 juin 2020 entre la Suisse et l'Union européenne concernant la reprise de la directive d'exécution (UE) 2019/69 établissant des spécifications techniques relatives aux armes d'alarme et de signalisation (Développement de l'acquis de Schengen) |  | 2020-06-26 | 2020-06-26 ([RO 2020 2887](https://fedlex.data.admin.ch/eli/oc/2020/530)) |
 | [0.362.380.094](0.362.380.094%20%C3%89change%20de%20notes%20avec%20l%27Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%27acquis%20de%20Schengen%29.md) | Échange de notes du 19 novembre 2020 entre la Suisse et l'Union européenne concernant la reprise du règlement (UE) 2020/1543 modifiant le règlement (UE) n<sup>o</sup> 514/2014 en ce qui concerne la procédure de dégagement (Développement de l'acquis de Schengen) |  | 2020-11-19 | 2020-11-19 ([RO 2020 5177](https://fedlex.data.admin.ch/eli/oc/2020/898)) |
+| [0.362.380.096](0.362.380.096%20%C3%89change%20de%20notes%20avec%20l%E2%80%99Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%E2%80%99acquis%20de%20Schengen%29.md) | Échange de notes du 11 octobre 2018 entre la Suisse et l’Union européenne concernant la reprise du règlement (UE) 2018/1240 portant création d’un système européen d’information et d’autorisation concernant les voyages (ETIAS) et modifiant les règlements (UE) n° 1077/2011, (UE) n° 515/2014, (UE) 2016/399, (UE) 2016/1624 et (UE) 2017/2226 (Développement de l’acquis de Schengen) |  | 2021-01-15 | 2021-01-15 ([RO 2023 497](https://fedlex.data.admin.ch/eli/oc/2023/497)) |
