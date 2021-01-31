@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -19,6 +19,7 @@
 | [J 1 50.07](J%201%2050.07%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20pour%20le%20secteur%20de%20la%20m%C3%A9catronique%20%28CTT-M%C3%A9ca%29.md) | Contrat-type de travail avec salaires minimaux impératifs pour le secteur de la mécatronique | CTT-Méca | 2019-11-01 | 2021-01-01 |
 | [J 1 50.09](J%201%2050.09%20Contrat-type%20de%20travail%20de%20l%E2%80%99agriculture%20%28CTT-Agri%29.md) | Contrat-type de travail de l’agriculture | CTT-Agri | 2004-07-01 | 2021-01-01 |
 | [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20de%20la%20floriculture%20%28CTT-Flor%29.md) | Contrat-type de travail de la floriculture | CTT-Flor | 2004-07-01 | 2021-01-01 |
+| [J 1 50.11](J%201%2050.11%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20pour%20le%20secteur%20des%20parcs%E2%80%A6%20%28CTT-PJ%29.md) | Contrat-type de travail avec salaires minimaux impératifs pour le secteur des parcs et jardins, des pépinières et de l'arboriculture | CTT-PJ | 2021-02-01 | 2021-02-01 |
 | [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20majeurs%20%28CTT-TPMaj%29.md) | Contrat-type de travail des jeunes gens au pair majeurs | CTT-TPMaj | 2004-07-01 | 2018-07-01 |
 | [J 1 50.15](J%201%2050.15%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20mineurs%20%28CTT-TPMin%29.md) | Contrat-type de travail des jeunes gens au pair mineurs | CTT-TPMin | 2004-07-01 | 2018-07-01 |
 | [J 1 50.16](J%201%2050.16%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20des%20esth%C3%A9ticiennes%20%28CTT-Esth%C3%A9%29.md) | Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes | CTT-Esthé | 2007-10-01 | 2021-01-01 |
@@ -34,5 +35,3 @@
 | [J 1 50.26](J%201%2050.26%20Convention%20collective%20de%20travail%20pour%20les%20m%C3%A9tiers%20techniques%20de%20la%20m%C3%A9tallurgie%20du%20b%C3%A2timent%E2%80%A6%20%28CCT-MTMB%29.md) | Convention collective de travail pour les métiers techniques de la métallurgie du bâtiment dans le canton de Genève | CCT-MTMB | 2005-01-01 | 2019-12-01 |
 | [J 1 50.45](J%201%2050.45%20Arr%C3%AAt%C3%A9%20%C3%A0%20fin%20d%E2%80%99extension%20du%20champ%20d%E2%80%99application%20de%20la%20convention%20collective%20de%20travail%20pour%E2%80%A6%20%28ArCCT-IG%29.md) | Arrêté à fin d’extension du champ d’application de la convention collective de travail pour les travailleurs de l’industrie des garages conclue à Genève le 10 avril 2014 | ArCCT-IG | 2007-03-01 | 2019-09-01 |
 | [J 1 50.46](J%201%2050.46%20Convention%20collective%20de%20travail%20pour%20les%20travailleurs%20de%20l%E2%80%99industrie%20des%20garages%20du%20canton%E2%80%A6%20%28CCT-IG%29.md) | Convention collective de travail pour les travailleurs de l’industrie des garages du canton de Genève | CCT-IG | 2006-01-01 | 2019-09-01 |
-| [J 1 50.60](J%201%2050.60%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20selon%20l%E2%80%99article%201a%20LECCT%20le%20champ%20d%E2%80%99application%20de%20la%20convention%20collective%E2%80%A6%20%28ArCCT-PJ%29.md) | Arrêté étendant selon l’article 1a LECCT le champ d’application de la convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue à Genève le 1er janvier 2008 | ArCCT-PJ | 2008-01-01 | 2018-05-01 |
-| [J 1 50.61](J%201%2050.61%20Convention%20collective%20de%20travail%20du%20secteur%20des%20parcs%20et%20jardins%2C%20des%20p%C3%A9pini%C3%A8res%E2%80%A6%20%28CCT-PJ%29.md) | Convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture du canton de Genève | CCT-PJ | 2008-01-01 | 2018-05-01 |
