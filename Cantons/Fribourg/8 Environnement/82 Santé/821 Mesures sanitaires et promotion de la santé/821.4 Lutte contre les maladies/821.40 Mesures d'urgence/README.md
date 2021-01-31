@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -31,7 +31,6 @@
 | [821.40.73](821.40.73%20Ordonnance%20relative%20aux%20mesures%20cantonales%20pour%20freiner%E2%80%A6%20%28OE%20COVID-19%20situation%20particuli%C3%A8re%29.md) | Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus | OE COVID-19 situation particulière | 2020-07-20 | 2021-01-19 |
 | [821.40.74](821.40.74%20Ordonnance%20relative%20aux%20mesures%20de%20pr%C3%A9servation%20de%20la%20capacit%C3%A9%20sanitaire%20dans%20le%20cadre%E2%80%A6%20%28OMPCS%29.md) | Ordonnance relative aux mesures de préservation de la capacité sanitaire dans le cadre de la lutte contre le coronavirus | OMPCS | 2020-10-29 | 2021-01-19 |
 | [821.40.75](821.40.75%20Ordonnance%20relative%20aux%20bons%20de%20consommation%20pour%20les%20b%C3%A9n%C3%A9ficiaires%20des%20r%C3%A9ductions%20de%20primes%20du%20plan%E2%80%A6.md) | Ordonnance relative aux bons de consommation pour les bénéficiaires des réductions de primes du plan cantonal de relance en vue de contrer les effets du coronavirus |  | 2020-12-01 | 2020-12-01 |
-| [821.40.91](821.40.91%20Ordonnance%20sur%20les%20mesures%20d%27accompagnement%20pour%20les%20%C3%A9tablissements%20contraints%E2%80%A6%20%28OMAF%20COVID-19%29.md) | Ordonnance sur les mesures d'accompagnement pour les établissements contraints à la fermeture lors de la deuxième vague de coronavirus | OMAF COVID-19 | 2020-11-16 | 2021-01-13 |
 | [821.40.92](821.40.92%20Ordonnance%20sur%20les%20mesures%20d%27accompagnement%20pour%20les%20employ%C3%A9-e-s%20des%20%C3%A9tablissements%E2%80%A6%20%28OMAE%20COVID-19%29.md) | Ordonnance sur les mesures d'accompagnement pour les employé-e-s des établissements contraints à la fermeture lors de la deuxième vague de coronavirus | OMAE COVID-19 | 2020-11-16 | 2020-12-01 |
 | [821.40.93](821.40.93%20Ordonnance%20relative%20%C3%A0%20une%20augmentation%20temporaire%20des%20taux%20des%20aides%20financi%C3%A8res%20destin%C3%A9es%E2%80%A6.md) | Ordonnance relative à une augmentation temporaire des taux des aides financières destinées aux mesures d'encouragement dans le domaine de l'énergie |  | 2020-12-01 | 2020-12-01 |
 | [821.40.94](821.40.94%20Ordonnance%20d%27ex%C3%A9cution%20du%20plan%20cantonal%E2%80%A6%20%28%C2%ABBars%2C%20discoth%C3%A8ques%20et%20restaurants%C2%BB%2C%20OPCR-Gastro%20COVID-19%29.md) | Ordonnance d'exécution du plan cantonal de relance en vue de contrer les effets de la crise sanitaire et économique due au coronavirus («Bars, discothèques et restaurants») | OPCR-Gastro COVID-19 | 2020-11-24 | 2021-01-13 |
