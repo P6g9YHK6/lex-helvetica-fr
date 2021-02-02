@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -20,8 +20,9 @@
 | [I 1 36](I%201%2036%20Loi%20en%20faveur%20du%20d%C3%A9veloppement%20de%20l%E2%80%99%C3%A9conomie%20et%20de%20l%E2%80%99emploi%20%28LD%C3%A9vEco%29.md) | Loi en faveur du développement de l’économie et de l’emploi | LDévEco | 2005-03-01 | 2019-02-18 |
 | [I 1 36.05](I%201%2036.05%20R%C3%A8glement%20sur%20l%27aide%20financi%C3%A8re%20extraordinaire%20de%20l%27Etat%20destin%C3%A9e%E2%80%A6%20%28COVID-19%2C%20RAFIE-COVID-19%29.md) | Règlement sur l'aide financière extraordinaire de l'Etat destinée aux installations et établissements accessibles au public, fermés conformément à l’arrêté du Conseil d’Etat genevois du 1er novembre 2020 dans le cadre de la crise sanitaire du coronavirus (COVID-19) | RAFIE-COVID-19 | 2020-11-27 | 2020-11-27 |
 | [I 1 36.06](I%201%2036.06%20R%C3%A8glement%20d%27application%20des%20lois%20cantonales%20sur%20l%27aide%20financi%C3%A8re%20extraordinaire%E2%80%A6%20%28RAFCR-COVID-19%29.md) | Règlement d'application des lois cantonales sur l'aide financière extraordinaire de l'Etat destinée aux cas de rigueur définis par la loi fédérale COVID-19 du 25 septembre 2020 | RAFCR-COVID-19 | 2020-12-09 | 2020-12-09 |
-| [I 1 36.07](I%201%2036.07%20R%C3%A8glement%20d%27application%20de%20la%20loi%2012810%20sur%20l%E2%80%99aide%20financi%C3%A8re%20extraordinaire%20de%20l%E2%80%99Etat%E2%80%A6%20%28RAFE-COVID-19%29.md) | Règlement d'application de la loi 12810 sur l’aide financière extraordinaire de l’Etat destinée aux entreprises visées par les lois 12802, 12803, 12807, 12808, 12809 et 12813 | RAFE-COVID-19 | 2020-12-09 | 2021-01-20 |
+| [I 1 36.07](I%201%2036.07%20R%C3%A8glement%20d%27application%20de%20la%20loi%2012810%20sur%20l%E2%80%99aide%20financi%C3%A8re%20extraordinaire%20de%20l%E2%80%99Etat%E2%80%A6%20%28RAFE-COVID-19%29.md) | Règlement d'application de la loi 12810 sur l’aide financière extraordinaire de l’Etat destinée aux entreprises visées par les lois 12802, 12803, 12807, 12808, 12809 et 12813 | RAFE-COVID-19 | 2020-12-09 | 2021-02-03 |
 | [I 1 36.08](I%201%2036.08%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27aide%20financi%C3%A8re%20extraordinaire%E2%80%A6%20%28COVID%E2%80%9119%2C%20RAFCFD-COVID-19%29.md) | Règlement d'application de la loi sur l'aide financière extraordinaire de l'Etat destinée aux cadres avec fonction dirigeante pour la période entre le 1er juin 2020 et le 16 septembre 2020 dans le cadre de la crise sanitaire du coronavirus (COVID‑19) | RAFCFD-COVID-19 | 2020-12-09 | 2020-12-09 |
+| [I 1 36.09](I%201%2036.09%20R%C3%A8glement%20d%27application%20de%20la%20loi%2012863%20relative%20aux%20aides%20financi%C3%A8res%20extraordinaires%E2%80%A6%20%28RAFE-2021%29.md) | Règlement d'application de la loi 12863 relative aux aides financières extraordinaires de l'Etat destinées aux entreprises particulièrement touchées par la crise économique ou directement par les mesures de lutte contre l'épidémie de coronavirus, pour l'année 2021 | RAFE-2021 | 2021-02-03 | 2021-02-03 |
 | [I 1 37](I%201%2037%20Loi%20sur%20l%27aide%20aux%20entreprises%20%28LAE%29.md) | Loi sur l'aide aux entreprises | LAE | 2003-05-08 | 2021-01-01 |
 | [I 1 40](I%201%2040%20Loi%20accordant%20le%20statut%20de%20%C2%AB%20JEDI%20%C2%BB%20aux%20jeunes%20entreprises%20d%C3%A9veloppant%20des%20innovations%20%28LJEDI%29.md) | Loi accordant le statut de « JEDI » aux jeunes entreprises développant des innovations | LJEDI | 2011-02-08 | 2019-02-18 |
 | [I 1 50](I%201%2050%20Convention%20intercantonale%20sur%20la%20vente%20du%20sel%20en%20Suisse%20%28CISel%29.md) | Convention intercantonale sur la vente du sel en Suisse | CISel | 1975-10-01 | 1975-10-01 |
