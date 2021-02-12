@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -27,11 +27,4 @@
 | [J 1 50.18](J%201%2050.18%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20pour%20le%20transport%20de%20choses%20pour%E2%80%A6%20%28CTT-TCCT%29.md) | Contrat-type de travail avec salaires minimaux impératifs pour le transport de choses pour compte de tiers | CTT-TCCT | 2014-01-01 | 2021-01-01 |
 | [J 1 50.19](J%201%2050.19%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20des%20monteurs%20de%20stands%20%28CTT-MStands%29.md) | Contrat-type de travail avec salaires minimaux impératifs des monteurs de stands | CTT-MStands | 2014-04-01 | 2021-01-01 |
 | [J 1 50.20](J%201%2050.20%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20pour%20le%20secteur%20du%20gros%20%C5%93uvre%20%28CTT-GO%29.md) | Contrat-type de travail avec salaires minimaux impératifs pour le secteur du gros œuvre | CTT-GO | 2016-01-01 | 2019-01-01 |
-| [J 1 50.21](J%201%2050.21%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20de%20travail%20des%20bureaux%E2%80%A6%20%28ArCCT-BIC%29.md) | Arrêté étendant le champ d'application de la convention collective de travail des bureaux d'ingénieurs de la construction et des techniques du bâtiment conclue à Genève le 28 septembre 2006 | ArCCT-BIC | 2012-01-01 | 2019-04-01 |
-| [J 1 50.22](J%201%2050.22%20Convention%20collective%20de%20travail%20des%20bureaux%20d%E2%80%99ing%C3%A9nieurs%20de%20la%20construction%E2%80%A6%20%28CCT-BIC%29.md) | Convention collective de travail des bureaux d’ingénieurs de la construction et des techniques du bâtiment conclue à Genève le 28 septembre 2006 | CCT-BIC | 2011-06-01 | 2019-04-01 |
 | [J 1 50.23](J%201%2050.23%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%27application%20de%20la%20convention%20collective%20pour%20la%20retraite%E2%80%A6%20%28ArCCRAMB%29.md) | Arrêté étendant le champ d'application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève conclue à Genève le 3 mai 2004 | ArCCRAMB | 2005-07-01 | 2017-07-01 |
-| [J 1 50.24](J%201%2050.24%20Convention%20collective%20pour%20la%20retraite%20anticip%C3%A9e%20dans%20la%20m%C3%A9tallurgie%20du%20b%C3%A2timent%20%28CCRAMB%29.md) | Convention collective pour la retraite anticipée dans la métallurgie du bâtiment | CCRAMB | 2005-07-01 | 2017-07-01 |
-| [J 1 50.25](J%201%2050.25%20Arr%C3%AAt%C3%A9%20%C3%A9tendant%20le%20champ%20d%E2%80%99application%20de%20la%20convention%20collective%20de%20travail%20pour%E2%80%A6%20%28ArCCT-MTMB%29.md) | Arrêté étendant le champ d’application de la convention collective de travail pour les métiers techniques de la métallurgie du bâtiment dans le canton de Genève conclue à Genève le 14 octobre 2014 | ArCCT-MTMB | 2005-02-01 | 2019-12-01 |
-| [J 1 50.26](J%201%2050.26%20Convention%20collective%20de%20travail%20pour%20les%20m%C3%A9tiers%20techniques%20de%20la%20m%C3%A9tallurgie%20du%20b%C3%A2timent%E2%80%A6%20%28CCT-MTMB%29.md) | Convention collective de travail pour les métiers techniques de la métallurgie du bâtiment dans le canton de Genève | CCT-MTMB | 2005-01-01 | 2019-12-01 |
-| [J 1 50.45](J%201%2050.45%20Arr%C3%AAt%C3%A9%20%C3%A0%20fin%20d%E2%80%99extension%20du%20champ%20d%E2%80%99application%20de%20la%20convention%20collective%20de%20travail%20pour%E2%80%A6%20%28ArCCT-IG%29.md) | Arrêté à fin d’extension du champ d’application de la convention collective de travail pour les travailleurs de l’industrie des garages conclue à Genève le 10 avril 2014 | ArCCT-IG | 2007-03-01 | 2019-09-01 |
-| [J 1 50.46](J%201%2050.46%20Convention%20collective%20de%20travail%20pour%20les%20travailleurs%20de%20l%E2%80%99industrie%20des%20garages%20du%20canton%E2%80%A6%20%28CCT-IG%29.md) | Convention collective de travail pour les travailleurs de l’industrie des garages du canton de Genève | CCT-IG | 2006-01-01 | 2019-09-01 |
