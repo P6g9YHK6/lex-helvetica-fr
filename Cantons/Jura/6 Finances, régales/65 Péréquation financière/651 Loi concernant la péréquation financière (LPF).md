@@ -4,7 +4,7 @@ nr: "651"
 title: "Loi concernant la péréquation financière"
 short: "LPF"
 link: "https://www.lexfind.ch/fe/de/tol/9241"
-version_date: "2020-01-01"
+version_date: "2021-03-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -339,12 +339,13 @@ Les prestations octroyées aux communes sont publiées dans le Journal officiel.
 
 ##### Art. 36 <a id="art-36"></a>
 
-<sup>1</sup> Dès l'année d'entrée en vigueur de la présente loi, et pour les trois premières années, un montant de 1 million de francs est affecté annuellement au fonds d'aide aux fusions (art. 10 du décret sur la fusion de communes[^art_36-1] par le fonds de péréquation financière. Dès la quatrième année, l'alimentation passe à 0,5 million de francs jusqu'à ce que l'alimentation totale du fonds d'aide aux fusions atteigne 10 millions de francs.
+<sup>1</sup> Dès l'année d'entrée en vigueur de la présente loi, et pour les trois premières années, un montant de 1 million de francs est affecté annuellement au fonds d'aide aux fusions (art. 10 du décret sur la fusion de communes[^art_36-1] par le fonds de péréquation financière. Dès la quatrième année, l'alimentation passe à 0,5 million de francs jusqu'à ce que l'alimentation totale du fonds d'aide aux fusions atteigne 13 millions de francs.[^art_36-2]
 
-<sup>2</sup> Si les besoins dépassent temporairement la fortune du fonds d'aide aux fusions, le Gouvernement procède à une avance, conformément à l'article 35, alinéa 4, de la loi sur les finances cantonales[^art_36-2]. Les futures recettes affectées au fonds d'aide aux fusions servent prioritairement à rembourser les éventuelles avances effectuées.
+<sup>2</sup> Si les besoins dépassent temporairement la fortune du fonds d'aide aux fusions, le Gouvernement procède à une avance, conformément à l'article 35, alinéa 4, de la loi sur les finances cantonales[^art_36-3]. Les futures recettes affectées au fonds d'aide aux fusions servent prioritairement à rembourser les éventuelles avances effectuées.
 
 [^art_36-1]: RSJU 190.31
-[^art_36-2]: RSJU 611
+[^art_36-2]: Nouvelle teneur selon le ch. l de la loi du 9 décembre 2020, en vigueur depuis le 1er mars
+[^art_36-3]: RSJU 611
 
 #### Renvoi
 
@@ -690,6 +691,8 @@ Abrogé.
 Sont abrogés :
 
 - la loi du 26 octobre 1978 concernant la compensation financière en faveur des communes; - le décret du 6 décembre 1978 concernant le fonds de secours aux communes.
+
+##### Référendum
 
 ###### Art. 45 <a id="art-45"></a>
 
