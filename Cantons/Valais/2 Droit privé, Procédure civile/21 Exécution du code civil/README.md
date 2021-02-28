@@ -21,6 +21,6 @@
 | [211.605](211.605%20Ordonnance%20sur%20l%27information%20g%C3%A9ographique.md) | Ordonnance sur l'information géographique |  | 2006-07-01 | 2006-07-01 |
 | [211.610](211.610%20Ordonnance%20concernant%20l%27introduction%20du%20registre%20foncier%20dans%20le%20canton%20du%20Valais.md) | Ordonnance concernant l'introduction du registre foncier dans le canton du Valais |  | 1966-11-01 | 2012-02-03 |
 | [211.611](211.611%20Ordonnance%20cantonale%20sur%20le%20registre%20foncier%20%28OcRF%29.md) | Ordonnance cantonale sur le registre foncier | OcRF | 2006-01-01 | 2021-03-01 ([VS 2020-130](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1040/pdf_file)) |
-| [211.612](211.612%20Ordonnance%20sur%20la%20tenue%20du%20registre%20foncier%20informatis%C3%A9.md) | Ordonnance sur la tenue du registre foncier informatisé |  | 2013-02-01 | 2014-06-27 |
+| [211.612](211.612%20Ordonnance%20sur%20la%20tenue%20du%20registre%20foncier%20informatis%C3%A9.md) | Ordonnance sur la tenue du registre foncier informatisé |  | 2013-02-01 | 2021-03-01 ([VS 2020-134](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1046/pdf_file)) |
 | [211.613](211.613%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20par%20%C3%A9tages.md) | Arrêté relatif à la propriété par étages |  | 1966-11-01 | 1966-11-01 |
 | [211.7](211.7%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20g%C3%A9oinformation%20%28LcG%C3%A9o%29.md) | Loi d'application de la loi fédérale sur la géoinformation | LcGéo | 2016-07-01 | 2016-07-01 |
