@@ -41,7 +41,7 @@
 | [D 3 25.05](D%203%2025.05%20R%C3%A8glement%20sur%20l%E2%80%99inventaire%20au%20d%C3%A9c%C3%A8s%20%28RInD%C3%A9%29.md) | Règlement sur l’inventaire au décès | RInDé | 1997-01-01 | 1997-01-01 |
 | [D 3 25.09](D%203%2025.09%20Bar%C3%A8me%20pour%20le%20calcul%20des%20droits%20de%20succession%20%28BCDS%29.md) | Barème pour le calcul des droits de succession | BCDS | 2004-06-01 | 2004-06-01 |
 | [D 3 30](D%203%2030%20Loi%20sur%20les%20droits%20d%E2%80%99enregistrement%20%28LDE%29.md) | Loi sur les droits d’enregistrement | LDE | 2005-01-01 | 2020-01-01 |
-| [D 3 30.03](D%203%2030.03%20R%C3%A8glement%20d%E2%80%99application%20de%20l%27article%208A%20de%20la%20loi%20sur%20les%20droits%20d%27enregistrement%20%28RDE%29.md) | Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement | RDE | 2005-03-01 | 2020-03-01 |
+| [D 3 30.03](D%203%2030.03%20R%C3%A8glement%20d%E2%80%99application%20de%20l%27article%208A%20de%20la%20loi%20sur%20les%20droits%20d%27enregistrement%20%28RDE%29.md) | Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement | RDE | 2005-03-01 | 2021-03-01 |
 | [D 3 35](D%203%2035%20Loi%20sur%20la%20dation%20en%20paiement%20%28LDatP%29.md) | Loi sur la dation en paiement | LDatP | 1996-11-01 | 2018-09-04 |
 | [D 3 35.01](D%203%2035.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20la%20dation%20en%20paiement%20%28RDatP%29.md) | Règlement d’application de la loi sur la dation en paiement | RDatP | 2002-06-06 | 2018-09-04 |
 | [D 3 40](D%203%2040%20Loi%20sur%20les%20mutations%20au%20registre%20foncier%20%28LMRF%29.md) | Loi sur les mutations au registre foncier | LMRF | 1959-01-04 | 2018-09-04 |
