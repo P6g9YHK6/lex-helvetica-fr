@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 50](https://img.shields.io/badge/Actes-50-A3261F)
+![Actes: 48](https://img.shields.io/badge/Actes-48-A3261F)
 
 ## Actes
 
@@ -24,10 +24,8 @@
 | [K 1 18](K%201%2018%20Loi%20sur%20l%27interdiction%20de%20fumer%20dans%20les%20lieux%20publics%20%28LIF%29.md) | Loi sur l'interdiction de fumer dans les lieux publics | LIF | 2009-10-31 | 2020-07-04 |
 | [K 1 18.01](K%201%2018.01%20R%C3%A8glement%20d%27application%20relatif%20%C3%A0%20la%20loi%20sur%20l%27interdiction%20de%20fumer%20dans%20les%20lieux%20publics%20%28RIF%29.md) | Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics | RIF | 2008-07-01 | 2019-09-03 |
 | [K 1 21](K%201%2021%20Loi%20sur%20les%20transports%20sanitaires%20urgents%20et%20l%E2%80%99aide%20sanitaire%20associ%C3%A9e%20%28LTSU%29.md) | Loi sur les transports sanitaires urgents et l’aide sanitaire associée | LTSU | 2001-09-01 | 2020-07-01 |
-| [K 1 21.01](K%201%2021.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20relative%20%C3%A0%20la%20qualit%C3%A9%2C%20la%20rapidit%C3%A9%20et%20l%E2%80%99efficacit%C3%A9%E2%80%A6%20%28RTSU%29.md) | Règlement d’application de la loi relative à la qualité, la rapidité et l’efficacité des transports sanitaires urgents | RTSU | 2001-07-01 | 2010-06-01 |
+| [K 1 21.01](K%201%2021.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20transports%20sanitaires%20urgents%20et%20l%27aide%20sanitaire%E2%80%A6%20%28RTSU%29.md) | Règlement d'application de la loi sur les transports sanitaires urgents et l'aide sanitaire associée | RTSU | 2001-07-01 | 2021-03-17 |
 | [K 1 21.03](K%201%2021.03%20R%C3%A8glement%20fixant%20le%20tarif%20relatif%20au%20renforcement%20m%C3%A9dical%20des%20services%20d%E2%80%99ambulances%20effectu%C3%A9%E2%80%A6%20%28RTRSA%29.md) | Règlement fixant le tarif relatif au renforcement médical des services d’ambulances effectué par les services mobiles d’urgence et de réanimation de la brigade sanitaire cantonale | RTRSA | 2005-01-01 | 2005-01-01 |
-| [K 1 21.05](K%201%2021.05%20R%C3%A8glement%20fixant%20le%20tarif%20des%20transports%20sanitaires%20urgents%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTTSU-2012%29.md) | Règlement fixant le tarif des transports sanitaires urgents en 2012 (régime sans convention) | RTTSU-2012 | 2012-01-01 | 2012-01-01 |
-| [K 1 21.06](K%201%2021.06%20R%C3%A8glement%20fixant%20le%20tarif%20des%20transports%20sanitaires%20urgents%20%28r%C3%A9gime%20sans%20convention%2C%20RTTSU%29.md) | Règlement fixant le tarif des transports sanitaires urgents (régime sans convention) | RTTSU | 2013-01-01 | 2013-01-01 |
 | [K 1 22](K%201%2022%20Convention%20de%20coop%C3%A9ration%20transfrontali%C3%A8re%20dans%20le%20domaine%20de%20la%20prise%20en%20charge%20des%20urgences%20%28CTPU%29.md) | Convention de coopération transfrontalière dans le domaine de la prise en charge des urgences | CTPU | 2011-01-27 | 2011-01-27 |
 | [K 1 22.0](K%201%2022.0%20Loi%20approuvant%20la%20convention%20de%20coop%C3%A9ration%20transfrontali%C3%A8re%20dans%20le%20domaine%20de%20la%20prise%E2%80%A6%20%28L-CTPU%29.md) | Loi approuvant la convention de coopération transfrontalière dans le domaine de la prise en charge des urgences | L-CTPU | 2011-08-30 | 2015-03-21 |
 | [K 1 36](K%201%2036%20Loi%20sur%20l%E2%80%99int%C3%A9gration%20des%20personnes%20handicap%C3%A9es%20%28LIPH%29.md) | Loi sur l’intégration des personnes handicapées | LIPH | 2005-01-01 | 2019-09-03 |
