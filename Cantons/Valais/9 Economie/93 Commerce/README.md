@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 26](https://img.shields.io/badge/Actes-26-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -22,7 +22,6 @@
 | [935.3](935.3%20Loi%20sur%20l%27h%C3%A9bergement%2C%20la%20restauration%20et%20le%20commerce%20de%20d%C3%A9tail%20de%20boissons%20alcoolis%C3%A9es%20%28LHR%29.md) | Loi sur l'hébergement, la restauration et le commerce de détail de boissons alcoolisées | LHR | 2005-01-01 | 2018-01-01 |
 | [935.300](935.300%20Ordonnance%20concernant%20la%20loi%20sur%20l%27h%C3%A9bergement%2C%20la%20restauration%20et%20le%20commerce%20de%20d%C3%A9tail%E2%80%A6%20%28OHR%29.md) | Ordonnance concernant la loi sur l'hébergement, la restauration et le commerce de détail de boissons alcoolisées | OHR | 2005-01-01 | 2005-01-01 |
 | [935.304](935.304%20Arr%C3%AAt%C3%A9%20fixant%20les%20finances%20des%20cours%20pr%C3%A9paratoires%20facultatifs%20et%20de%20l%27examen%20obligatoire%20dans%E2%80%A6.md) | Arrêté fixant les finances des cours préparatoires facultatifs et de l'examen obligatoire dans le domaine de l'hébergement et de la restauration |  | 2005-01-01 | 2017-01-01 |
-| [935.501](935.501%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20et%20l%27exploitation%20des%20loteries.md) | Arrêté concernant l'organisation et l'exploitation des loteries |  | 1937-10-01 | 1937-10-01 |
 | [935.505](935.505%20Ordonnance%20concernant%20l%27attribution%20des%20b%C3%A9n%C3%A9fices%20r%C3%A9sultant%20des%20loteries%20%28OBL%29.md) | Ordonnance concernant l'attribution des bénéfices résultant des loteries | OBL | 2001-07-01 | 2001-07-01 |
 | [935.506](935.506%20R%C3%A8glement%20concernant%20l%E2%80%99attribution%20annuelle%20des%20b%C3%A9n%C3%A9fices%20r%C3%A9sultant%20de%20la%20Loterie%20romande%20au%20fonds%E2%80%A6.md) | Règlement concernant l’attribution annuelle des bénéfices résultant de la Loterie romande au fonds de secours du Conseil d’Etat |  | 2010-07-01 | 2012-10-01 |
 | [935.510](935.510%20D%C3%A9cret%20d%27adh%C3%A9sion%20%C3%A0%20l%27accord%20compl%C3%A9mentaire%20%C3%A0%20la%20convention%20intercantonale%20sur%20la%20surveillance%E2%80%A6.md) | Décret d'adhésion à l'accord complémentaire à la convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse |  | 2018-12-11 | 2018-12-11 ([VS 2019-045](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/628/pdf_file)) |
