@@ -2,13 +2,12 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 4](https://img.shields.io/badge/Actes-4-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [101.1](101.1%20Constitution%20du%20canton%20de%20Berne%20%28ConstC%20%5B1%5D%29.md) | Constitution du canton de Berne | ConstC [1] | 2006-06-01 | 2013-12-11 |
-| [101.3](101.3%20Ordonnance%20sur%20les%20mesures%20destin%C3%A9es%20%C3%A0%20ma%C3%AEtriser%20la%20crise%20du%20coronavirus%20dans%20le%20secteur%E2%80%A6%20%28OCCVS%29.md) | Ordonnance sur les mesures destinées à maîtriser la crise du coronavirus dans le secteur sanitaire | OCCVS | 2020-04-01 | 2020-04-22 |
 | [101.6](101.6%20Ordonnance%20sur%20les%20mesures%20destin%C3%A9es%20%C3%A0%20ma%C3%AEtriser%20la%20crise%20du%20coronavirus%20dans%20le%20domaine%E2%80%A6%20%28OCCVAcc%29.md) | Ordonnance sur les mesures destinées à maîtriser la crise du coronavirus dans le domaine de l’accueil extrafamilial | OCCVAcc | 2020-04-23 | 2020-04-23 |
 | [101.7](101.7%20Ordonnance%20sur%20les%20mesures%20urgentes%20destin%C3%A9es%20%C3%A0%20ma%C3%AEtriser%20la%20crise%20du%20coronavirus%20dans%E2%80%A6%20%28OCCVL%29.md) | Ordonnance sur les mesures urgentes destinées à maîtriser la crise du coronavirus dans le domaine des loteries | OCCVL | 2020-04-23 | 2020-06-10 |
