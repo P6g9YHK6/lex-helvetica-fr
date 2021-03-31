@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [521.1](521.1%20Loi%20cantonale%20sur%20la%20protection%20de%20la%20population%20et%20sur%20la%20protection%20civile%20%28LCPPCi%29.md) | Loi cantonale sur la protection de la population et sur la protection civile | LCPPCi | 2005-01-01 | 2015-01-01 |
+| [521.1](521.1%20Loi%20cantonale%20sur%20la%20protection%20de%20la%20population%20et%20sur%20la%20protection%20civile%20%28LCPPCi%29.md) | Loi cantonale sur la protection de la population et sur la protection civile | LCPPCi | 2005-01-01 | 2021-04-01 ([BE 21-020](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3835/pdf_file)) |
 | [521.10](521.10%20Ordonnance%20cantonale%20sur%20la%20protection%20de%20la%20population%20%28OCPP%29.md) | Ordonnance cantonale sur la protection de la population | OCPP | 2006-01-01 | 2021-01-01 ([BE 20-129](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3771/pdf_file)) |
 | [521.11](521.11%20Ordonnance%20cantonale%20sur%20la%20protection%20civile%20%28OCPCi%29.md) | Ordonnance cantonale sur la protection civile | OCPCi | 2005-01-01 | 2021-01-01 |
 | [521.111](521.111%20Ordonnance%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20la%20population%E2%80%A6%20%28Oi%20LPPCi%29.md) | Ordonnance portant introduction de la loi fédérale sur la protection de la population et sur la protection civile | Oi LPPCi | 2021-01-01 | 2021-01-01 |
