@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2020-11-28"
+version_date: "2021-04-15"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -35,7 +35,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - e)  aménager des voies de circulation, des places de parcage ou une issue sur la voie publique;
 - f)   ouvrir un nouveau puits;
 - g)  abattre un arbre d’une essence protégée;
-- h)  [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif ACST/27/2020]
+- h)<sup>(75)</sup>
 
 <sup>2</sup> Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de construire, pour autant qu’ils ne modifient pas la surface habitable du bâtiment. Demeurent réservées les dispositions relatives à la protection du patrimoine.<sup>(31)</sup>
 
@@ -60,9 +60,9 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>1</sup> Les demandes d’autorisation sont adressées au département<sup>(37)</sup>.
 
-silgeneve, 1
-
 <sup>2</sup> Le règlement d’application détermine les pièces qui doivent être déposées par le demandeur et les indications que celui-ci doit fournir concernant les objets destinés à occuper le sous-sol de façon permanente.
+
+silgeneve, 1
 
 <sup>3</sup> Les plans et autres documents joints à toute demande d’autorisation publiée dans la Feuille d’avis officielle doivent être établis et signés par une personne inscrite au tableau des mandataires professionnellement qualifiés dans la catégorie correspondant à la nature de l’ouvrage, au sens de la loi sur l’exercice des professions d’architecte et d’ingénieur, du 17 décembre 1982. Demeurent réservés les projets de construction ou d’installation d’importance secondaire qui font l’objet de dispositions spéciales édictées par voie réglementaire.
 
@@ -109,9 +109,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 #### Procédure par annonce de travaux
 
-<sup>11</sup> Lorsque des travaux décrits à l’alinéa 7<sup>(72)</sup> ne nécessitent pas le préavis d’autres départements ou organismes intéressés, le département peut se borner à en publier l’annonce dans la Feuille d’avis officielle et ce dans un
-
-silgeneve, 2 délai de 15 jours. L’annonce vaut autorisation de construire. Si aucun recours contre cette annonce n’a été déposé dans un délai de 30 jours compté à partir de la date de la publication, le requérant peut entreprendre les travaux. Son bénéficiaire est tenu, avant d’entreprendre les travaux, d’en informer par écrit, le cas échéant, les occupants de l’immeuble concerné. Une copie de l’annonce est envoyée par le département à la commune intéressée. Lorsque le requérant est au bénéfice d’une autorisation par annonce, il s’engage implicitement à respecter la législation en vigueur.<sup>(57)</sup>
+<sup>11</sup> Lorsque des travaux décrits à l’alinéa 7<sup>(72)</sup> ne nécessitent pas le préavis d’autres départements ou organismes intéressés, le département peut se borner à en publier l’annonce dans la Feuille d’avis officielle et ce dans un délai de 15 jours. L’annonce vaut autorisation de construire. Si aucun recours contre cette annonce n’a été déposé dans un délai de 30 jours compté à partir de la date de la publication, le requérant peut entreprendre les travaux. Son bénéficiaire est tenu, avant d’entreprendre les travaux, d’en informer par écrit, le cas échéant, silgeneve, 2 les occupants de l’immeuble concerné. Une copie de l’annonce est envoyée par le département à la commune intéressée. Lorsque le requérant est au bénéfice d’une autorisation par annonce, il s’engage implicitement à respecter la législation en vigueur.<sup>(57)</sup>
 
 ##### Art. 3A<sup>(29)</sup> Coordination et procédure directrice <a id="art-3a"></a>
 
@@ -159,9 +157,9 @@ silgeneve, 2 délai de 15 jours. L’annonce vaut autorisation de construire. Si
 
 #### Demandes de renseignement
 
-silgeneve, 3
+<sup>4</sup> Toutefois, si le département en est requis expressément, la demande préalable n’est pas publiée, à moins qu’elle ne vise à l’élaboration d’un projet de plan d’affectation du sol. Dans ce cas, elle fait l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que le projet peut être consulté pour
 
-<sup>4</sup> Toutefois, si le département en est requis expressément, la demande préalable n’est pas publiée, à moins qu’elle ne vise à l’élaboration d’un projet de plan d’affectation du sol. Dans ce cas, elle fait l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que le projet peut être consulté pour information pendant un délai de 30 jours à compter de la publication, en précisant que cette dernière n’ouvre pas de voie d’oppositions. La réponse à une demande non publiée ainsi qu’à une demande portant sur un périmètre soumis ou destiné à l’adoption du plan d’affectation du sol intervient dans le délai fixé par l’article 4, alinéas 1 à 3, applicable par analogie. Elle constitue un simple renseignement sans portée juridique, ce qui est mentionné dans la Feuille d’avis officielle.<sup>(34)</sup>
+silgeneve, 3 information pendant un délai de 30 jours à compter de la publication, en précisant que cette dernière n’ouvre pas de voie d’oppositions. La réponse à une demande non publiée ainsi qu’à une demande portant sur un périmètre soumis ou destiné à l’adoption du plan d’affectation du sol intervient dans le délai fixé par l’article 4, alinéas 1 à 3, applicable par analogie. Elle constitue un simple renseignement sans portée juridique, ce qui est mentionné dans la Feuille d’avis officielle.<sup>(34)</sup>
 
 #### Effets
 
@@ -211,9 +209,9 @@ ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt
 
 <sup>4</sup> Les propriétaires ou leurs mandataires, les architectes et les entrepreneurs sont tenus de faciliter l’exercice de leur mandat aux agents chargés de l’application de la loi et de ses règlements et de répondre dans un délai convenable à toute demande de renseignements qui leur est adressée.
 
-silgeneve, 4
-
 ##### Art. 9<sup>(7)</sup> Etats étrangers et organisations intergouvernementales <a id="art-9"></a>
+
+silgeneve, 4
 
 <sup>1</sup> Les requêtes déposées par des Etats étrangers ou des organisations intergouvernementales, au bénéfice d’un accord de siège, font l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que chacun peut consulter la partie non confidentielle du dossier au département pendant un délai de 30 jours à compter de la publication et lui transmettre ses observations par une déclaration écrite. L’autorisation est également publiée sous la forme d’un avis spécial.
 
@@ -1266,7 +1264,7 @@ silgeneve, 23
 
 <sup>3</sup> Une construction, une installation et, d’une manière générale, toute chose doit être maintenue en tel état et utilisée de telle sorte que :
 
-- a)  sa présence, son exploitation ou son utilisation ne puisse, à l’égard des usagers, du voisinage ou du public : 1° ni porter atteinte aux conditions exigibles de sécurité et de salubrité, 2° ni être la cause d’inconvénients graves, 3° ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait que la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de protection;
+- a)  sa présence, son exploitation ou son utilisation ne puisse, à l’égard des usagers, du voisinage ou du public : 1°  ni porter atteinte aux conditions exigibles de sécurité et de salubrité, 2°  ni être la cause d’inconvénients graves, 3°  ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait que la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de protection;
 - b)  elle ne crée pas, par sa nature, sa situation ou le trafic que provoque sa destination ou son exploitation, un danger ou une gêne pour la circulation.<sup>(21)</sup>
 
 #### Art. 122 Responsabilité des propriétaires <a id="art-122"></a>
@@ -1552,7 +1550,7 @@ silgeneve, 28
 
 <sup>3</sup> L'article 109 dans sa teneur du 1<sup>er</sup> novembre 2018 s'applique aux demandes d'autorisation déposées après son entrée en vigueur.<sup>(70)</sup>
 
-<sup>4</sup> [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif ACST/27/2020]
+<sup>4</sup> <sup>(75)</sup>
 
 ### Modification du 1<sup>er</sup> octobre 2020
 
@@ -1589,8 +1587,7 @@ Modifications :
 | 24. n.t. : 4/5 phr. 1, 4/8 | 30.04.1999 26.06.1999 |
 | 25. n.t. : 128/1 | 20.05.1999 05.08.1999 |
 | 26. n.t. : section 1 du chap. III du titre VI, 143/1, 145/3, 149/1 | 11.06.1999 01.01.2000 |
-|  | silgeneve, 29 |
-| 27. a. : titre III A, 118A | 23.03.2001 19.05.2001 |
+| 27. a. : titre III A, 118A | 23.03.2001 19.05.2001 silgeneve, 29 |
 | 28. n.t. : 118/1, 119B/4, 119/7 | 14.02.2001 01.07.2001 |
 | 29. n. : 3A | 17.05.2001 10.11.2001 |
 | 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. III du titre VI; a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III, 119I | 05.10.2001 01.12.2001 |
@@ -1639,4 +1636,5 @@ Modifications :
 | 72. n.t. : rectification selon 7C/1, B 2 05 (3/11) | 19.11.2019 19.11.2019 |
 | 73. n. : 1/1h, 156/4 [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif (ad 1/1h, 156/4) ACST/27/2020] | 27.02.2020 04.07.2020 |
 | 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter) 59/4bis, 156/5; n.t. : 59/1, 59/4, 59/5 | 01.10.2020 28.11.2020 |
+| 75. a. : 1/1h, 156/4 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/11/2021) | 15.04.2021 15.04.2021 |
 |  | silgeneve, 31 |
