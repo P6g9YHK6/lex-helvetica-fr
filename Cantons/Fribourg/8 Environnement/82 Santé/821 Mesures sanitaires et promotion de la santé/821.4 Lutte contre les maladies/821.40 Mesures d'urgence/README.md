@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -17,9 +17,10 @@
 | [821.40.35](821.40.35%20Ordonnance%20relative%20aux%20mesures%20du%20plan%20de%20relance%20pour%20contrer%20les%20effets%20du%20coronavirus%20relevant%E2%80%A6.md) | Ordonnance relative aux mesures du plan de relance pour contrer les effets du coronavirus relevant de la Direction de l'instruction publique, de la culture et du sport |  | 2020-11-01 | 2021-01-26 |
 | [821.40.42](821.40.42%20Ordonnance%20d%C3%A9l%C3%A9guant%20aux%20communes%20de%20Corminb%C5%93uf%2C%20Fribourg%2C%20Givisiez%2C%20Granges-Paccot%2C%20Marly%E2%80%A6%20%28COVID-19%29.md) | Ordonnance déléguant aux communes de Corminbœuf, Fribourg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Morat, Romont, Estavayer et Châtel-Saint-Denis la compétence d'infliger des amendes d'ordre (COVID-19) |  | 2021-03-09 | 2021-03-09 |
 | [821.40.52](821.40.52%20Ordonnance%20modifiant%20temporairement%20certains%20d%C3%A9lais%20relevant%20de%20la%20l%C3%A9gislation%20sur%20les%20communes.md) | Ordonnance modifiant temporairement certains délais relevant de la législation sur les communes |  | 2020-05-29 | 2020-09-11 |
-| [821.40.53](821.40.53%20Ordonnance%20pour%20le%20soutien%20%C3%A0%20la%20relance%20du%20commerce%20local%20%28OMEL%20COVID-19%29.md) | Ordonnance pour le soutien à la relance du commerce local | OMEL COVID-19 | 2020-06-03 | 2020-11-24 |
+| [821.40.53](821.40.53%20Ordonnance%20pour%20le%20soutien%20%C3%A0%20la%20relance%20du%20commerce%20local%20%28OMEL%20COVID-19%29.md) | Ordonnance pour le soutien à la relance du commerce local | OMEL COVID-19 | 2020-06-03 | 2021-05-01 |
 | [821.40.54](821.40.54%20Ordonnance%20sur%20l%27octroi%20d%27une%20prime%20%C3%A0%20l%27utilisation%20du%20bois%20fribourgeois%20dans%E2%80%A6%20%28OPrimBois%29.md) | Ordonnance sur l'octroi d'une prime à l'utilisation du bois fribourgeois dans la construction | OPrimBois | 2021-01-01 | 2021-01-01 |
 | [821.40.55](821.40.55%20Ordonnance%20pour%20le%20soutien%20des%20technologies%20num%C3%A9riques%20dans%20l%27%C3%A9levage%20laitier.md) | Ordonnance pour le soutien des technologies numériques dans l'élevage laitier |  | 2021-01-01 | 2021-01-01 |
+| [821.40.56](821.40.56%20Ordonnance%20pour%20le%20soutien%20des%20installations%20de%20r%C3%A9cup%C3%A9ration%20de%20chaleur%20dans%20l%27agriculture.md) | Ordonnance pour le soutien des installations de récupération de chaleur dans l'agriculture |  | 2021-05-01 | 2021-05-01 |
 | [821.40.61](821.40.61%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20%C3%A0%20la%20suite%20du%20coronavirus%20%28OME%20COVID-19%29.md) | Ordonnance sur les mesures économiques à la suite du coronavirus | OME COVID-19 | 2020-03-13 | 2020-09-11 |
 | [821.40.62](821.40.62%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28MET%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus dans le domaine du tourisme | MET COVID-19 | 2020-04-01 | 2020-09-11 |
 | [821.40.63](821.40.63%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMECR%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien aux cas de rigueur | OMECR COVID-19 | 2020-04-24 | 2021-03-05 |
