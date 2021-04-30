@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [322.0](322.0%20Loi%20d%E2%80%99introduction%20du%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20suisse%20%28LI-CPP%29.md) | Loi d’introduction du Code de procédure pénale suisse | LI-CPP | 2006-01-01 | 2020-01-01 |
+| [322.0](322.0%20Loi%20d%E2%80%99introduction%20du%20Code%20de%20proc%C3%A9dure%20p%C3%A9nale%20suisse%20%28LI-CPP%29.md) | Loi d’introduction du Code de procédure pénale suisse | LI-CPP | 2006-01-01 | 2021-05-01 |
 | [322.00](322.00%20Directive%20du%20procureur%20g%C3%A9n%C3%A9ral%20sur%20les%20d%C3%A9nonciations%20simplifi%C3%A9es%20au%20service%20de%20la%20justice.md) | Directive du procureur général sur les dénonciations simplifiées au service de la justice |  | 2005-01-01 | 2021-02-19 |
 | [322.001](322.001%20Directive%20compl%C3%A9mentaire%20du%20procureur%20g%C3%A9n%C3%A9ral%20sur%20les%20d%C3%A9nonciations%20simplifi%C3%A9es%20au%20service%E2%80%A6.md) | Directive complémentaire du procureur général sur les dénonciations simplifiées au service de la justice en matière d’infractions aux règles relatives à l’épidémie de COVID-19 |  | 2020-11-05 | 2021-02-05 |
 | [322.002](322.002%20Arr%C3%AAt%C3%A9%20concernant%20l%27effacement%20de%20profils%20d%27ADN.md) | Arrêté concernant l'effacement de profils d'ADN |  | 2006-01-01 | 2013-08-01 |
