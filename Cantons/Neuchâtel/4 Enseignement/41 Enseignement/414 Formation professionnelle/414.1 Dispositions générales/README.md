@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
+![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
 
 ## Actes
 
@@ -38,6 +38,7 @@
 | [414.111.2](414.111.2%20D%C3%A9cret%20instituant%20des%20aides%20%C3%A0%20la%20cr%C3%A9ation%20de%20nouvelles%20fili%C3%A8res%20de%20formation%20professionnelle%20duale%E2%80%A6.md) | Décret instituant des aides à la création de nouvelles filières de formation professionnelle duale dans les domaines techniques |  | 2016-01-01 | 2019-06-01 |
 | [414.111.3](414.111.3%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20du%20d%C3%A9cret%20instituant%20des%20aides%20%C3%A0%20la%20cr%C3%A9ation%20de%20nouvelles%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Arrêté d'exécution du décret instituant des aides à la création de nouvelles filières de formation professionnelle duale dans les domaines techniques |  | 2016-01-01 | 2019-10-23 |
 | [414.112](414.112%20Loi%20sur%20l%27insertion%20des%20jeunes%20en%20formation%20professionnelle%20%28LIFP%29.md) | Loi sur l'insertion des jeunes en formation professionnelle | LIFP | 2007-01-01 | 2016-04-01 |
+| [414.112.0](414.112.0%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99insertion%20des%20jeunes%20en%20formation%20professionnelle%20%28RLIFP%29.md) | Règlement d’application de la loi sur l’insertion des jeunes en formation professionnelle | RLIFP | 2021-05-12 | 2021-05-12 |
 | [414.113](414.113%20Loi%20instituant%20un%20fonds%20d%27encouragement%20%C3%A0%20la%20formation%20professionnelle%20initiale%20en%20mode%20dual%20%28LFFD%29.md) | Loi instituant un fonds d'encouragement à la formation professionnelle initiale en mode dual | LFFD | 2020-01-01 | 2020-01-01 |
 | [414.113.0](414.113.0%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%20un%20fonds%20d%E2%80%99encouragement%20%C3%A0%20la%20formation%E2%80%A6%20%28RFFD%29.md) | Règlement d’application de la loi instituant un fonds d’encouragement à la formation professionnelle initiale en mode dual | RFFD | 2020-01-01 | 2020-01-01 |
 | [414.113.2](414.113.2%20Arr%C3%AAt%C3%A9%20fixant%20les%20montants%20des%20prestations%20dues%20par%20le%20fonds%20d%27encouragement%20%C3%A0%20la%20formation%E2%80%A6.md) | Arrêté fixant les montants des prestations dues par le fonds d'encouragement à la formation professionnelle initiale en mode dual pour l'année scolaire 2020-2021 |  | 2020-02-14 | 2020-02-14 |
