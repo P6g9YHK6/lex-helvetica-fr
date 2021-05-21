@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2020-08-01"
+version_date: "2021-05-22"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -1220,6 +1220,17 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 <sup>2</sup> Dans les cas prévus par la loi, il s’adjoint le nombre indiqué de juges assesseurs.<sup>(11)</sup>
 
+<sup>3</sup> Lorsque le Tribunal administratif de première instance siège avec des juges assesseurs, le juge qui préside la composition conduit la procédure et peut prendre seul les décisions incidentes y relatives.<sup>(35)</sup>
+
+<sup>4</sup> Il peut prendre seul les décisions finales :
+
+- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
+- b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
+
+<sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup>
+
+<sup>6</sup> Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans une décision qu’il a prise.<sup>(35)</sup>
+
 #### Art. 116 Compétence <a id="art-116"></a>
 
 <sup>1</sup> Le Tribunal administratif de première instance est l’autorité inférieure de recours dans les domaines relevant du droit public, pour lesquels la loi le prévoit.<sup>(11)</sup>
@@ -1234,6 +1245,8 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 #### Chapitre I Dispositions générales
 
+silgeneve, 19
+
 ##### Art. 117 Dotation <a id="art-117"></a>
 
 <sup>1</sup> La Cour de justice est dotée de 35 postes de juge titulaire.<sup>(21)</sup>
@@ -1243,8 +1256,6 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 <sup>3</sup> 10 juges assesseurs, soit 5 représentants des groupements de locataires et 5 représentants des milieux immobiliers, sont rattachés à la chambre des baux et loyers.
 
 <sup>4</sup> 5 juges prud’hommes employeurs et 5 juges prud’hommes salariés pour chacun des groupes professionnels visés à l’article 3 de la loi sur le Tribunal des prud’hommes, du 11 février 2010, sont rattachés à la chambre des prud’hommes. Ils sont désignés selon l’article 6 de cette loi parmi les juges prud’hommes ayant précédemment siégé au Tribunal des prud’hommes pendant 3 ans au moins.<sup>(3)</sup>
-
-silgeneve, 19
 
 <sup>5</sup> 12 juges assesseurs, dont 6 titulaires du brevet d’avocat et 6 bénéficiaires du titre d’expert-réviseur agréé au sens de la loi fédérale sur l’agrément et la surveillance des réviseurs, du 16 décembre 2005, sont rattachés à la chambre de surveillance.<sup>(11)</sup>
 
@@ -1298,6 +1309,9 @@ La chambre civile siège dans la composition de 3 juges.
 La chambre des baux et loyers connaît :
 
 - a)  des appels et des recours dirigés contre les jugements du Tribunal des baux et loyers;
+
+silgeneve, 20
+
 - b)  des recours dirigés contre les décisions au fond de la commission de conciliation en matière de baux et loyers.
 
 ##### Section 3 Chambre des prud’hommes
@@ -1307,8 +1321,6 @@ La chambre des baux et loyers connaît :
 <sup>1</sup> La chambre des prud’hommes siège dans la composition d’un juge, qui la préside, d’un juge prud’homme employeur et d’un juge prud’homme salarié.
 
 <sup>2</sup> Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, la chambre des prud’hommes comprend au moins une personne de chaque sexe.<sup>(3)</sup>
-
-silgeneve, 20
 
 <sup>3</sup> Lorsqu’elle connaît d’un appel ou d’un recours contre une décision du Tribunal des prud’hommes dans sa composition prévue à l’article 12, alinéa 5, LTPH, la chambre des prud’hommes siège dans la composition d’un juge, qui la préside, de 2 juges prud’hommes employeurs et de 2 juges prud’hommes salariés.<sup>(11)</sup>
 
@@ -1373,6 +1385,8 @@ La chambre des prud’hommes connaît :
 
 <sup>1</sup> La chambre pénale d’appel et de révision siège dans la composition de 3 juges.
 
+silgeneve, 21
+
 <sup>2</sup> Lorsqu’elle statue en appel ou en révision d’un jugement du Tribunal criminel ou connaît d’une demande de révision d’un propre arrêt rendu en appel d’un jugement du Tribunal criminel, elle s’adjoint 4 juges assesseurs.<sup>(26)</sup>
 
 <sup>3</sup> Dans la procédure pénale des mineurs, elle s’adjoint 2 juges assesseurs, soit un médecin et un spécialiste de l’éducation.<sup>(26)</sup>
@@ -1382,8 +1396,6 @@ La chambre des prud’hommes connaît :
 ###### Art. 130 Compétence <a id="art-130"></a>
 
 <sup>1</sup> La chambre pénale d’appel et de révision est la juridiction prévue par :
-
-silgeneve, 21
 
 - a)  l’article 21 CPP;
 - b)  l’article 7, alinéa 1, lettre d, PPMin.
@@ -1401,7 +1413,18 @@ silgeneve, 21
 
 ###### Art. 130A<sup>(21)</sup> Composition <a id="art-130a"></a>
 
-La chambre constitutionnelle siège dans la composition de 5 juges.
+<sup>1</sup> La chambre constitutionnelle siège dans la composition de 5 juges.
+
+<sup>2</sup> Un juge délégué conduit la procédure et peut prendre seul les décisions incidentes y relatives. Il tient les audiences et procède aux transports sur place.<sup>(35)</sup>
+
+<sup>3</sup> Il peut prendre seul les décisions finales :
+
+- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
+- b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
+
+<sup>4</sup> Le juge délégué peut réviser ses décisions.<sup>(35)</sup>
+
+<sup>5</sup> Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans une décision qu’il a prise.<sup>(35)</sup>
 
 ###### Art. 130B<sup>(21)</sup> Compétence <a id="art-130b"></a>
 
@@ -1425,6 +1448,19 @@ La chambre constitutionnelle siège dans la composition de 5 juges.
 - b)  lorsqu’elle connaît des décisions du Conseil d’Etat;<sup>(23)</sup>
 - c)  lorsqu’elle connaît des décisions du Grand Conseil;<sup>(23)</sup>
 - d)  lorsque le règlement de la juridiction le prévoit.<sup>(23)</sup>
+
+<sup>3</sup> Un juge délégué conduit la procédure et peut prendre seul les décisions incidentes y relatives. Il tient les audiences et procède aux transports sur place.<sup>(35)</sup>
+
+<sup>4</sup> Il peut prendre seul les décisions finales :
+
+- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
+- b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
+
+silgeneve, 22
+
+<sup>5</sup> Le juge délégué peut réviser ses décisions.<sup>(35)</sup>
+
+<sup>6</sup> Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans une décision qu’il a prise.<sup>(35)</sup>
 
 ###### Art. 132 Compétence <a id="art-132"></a>
 
@@ -1451,11 +1487,20 @@ La chambre constitutionnelle siège dans la composition de 5 juges.
 
 ###### Art. 133<sup>(11)</sup> Composition <a id="art-133"></a>
 
-silgeneve, 22
-
 <sup>1</sup> La chambre des assurances sociales siège dans la composition d’un juge et 2 juges assesseurs, représentant chacun l’un des partenaires sociaux.
 
 <sup>2</sup> Lorsqu’elle entend se prononcer sur une question de principe ou modifier la jurisprudence, la chambre des assurances sociales siège dans la composition de 5 juges et de 2 juges assesseurs, représentant chacun l’un des partenaires sociaux.
+
+<sup>3</sup> Le juge qui préside la composition conduit la procédure et peut prendre seul les décisions incidentes y relatives.<sup>(35)</sup>
+
+<sup>4</sup> Il peut prendre seul les décisions finales :
+
+- a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
+- b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
+
+<sup>5</sup> Le juge qui préside la composition peut réviser ses décisions.<sup>(35)</sup>
+
+<sup>6</sup> Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans une décision qu’il a prise.<sup>(35)</sup>
 
 ###### Art. 134 Compétence <a id="art-134"></a>
 
@@ -1463,7 +1508,9 @@ silgeneve, 22
 
 - a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1° la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2° la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
 
-4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile, du 25 septembre 1952, 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006;<sup>(34)</sup>
+4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile, du 25 septembre 1952,
+
+silgeneve, 23 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006;<sup>(34)</sup>
 
 - b)  des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982; art. 142 CC);
 - c)  des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
@@ -1502,8 +1549,6 @@ La Cour d’appel du pouvoir judiciaire n’est pas soumise :
 - a)  à la surveillance du conseil supérieur de la magistrature;
 - b)  à la gestion de la commission de gestion du pouvoir judiciaire.
 
-silgeneve, 23
-
 #### Art. 138 Compétence <a id="art-138"></a>
 
 La Cour d’appel du pouvoir judiciaire connaît des recours dirigés contre les décisions :
@@ -1523,6 +1568,8 @@ La Cour d’appel du pouvoir judiciaire connaît des recours dirigés contre les
 <sup>4</sup> La Cour d’appel du pouvoir judiciaire statue en dernière instance cantonale.
 
 ## 3e partie Dispositions finales et transitoires
+
+silgeneve, 24
 
 ### Art. 140 Adaptation de la dénomination des juridictions <a id="art-140"></a>
 
@@ -1566,8 +1613,6 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Modification du 29 juin 2012
 
-silgeneve, 24
-
 <sup>10</sup> Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant.<sup>(12)</sup>
 
 ### Modification du 11 avril 2014
@@ -1588,6 +1633,9 @@ silgeneve, 24
 <sup>2</sup> A l’entrée en vigueur de la présente loi :
 
 - a)  les juges d’instruction sont transférés de plein droit au Ministère public;
+
+silgeneve, 25
+
 - b)  les juges titulaires d’une chambre civile du Tribunal de première instance ou d’une chambre du Tribunal des baux et loyers sont transférés de plein droit au Tribunal civil;
 - c)  les juges suppléants du Tribunal de première instance sont transférés de plein droit au Tribunal civil;
 - d)  les juges assesseurs du Tribunal des baux et loyers y sont maintenus de plein droit;
@@ -1615,8 +1663,6 @@ silgeneve, 24
 
 ### Modification du 29 juin 2012
 
-silgeneve, 25
-
 <sup>9</sup> A l’entrée en vigueur de la loi modifiant la loi sur l’organisation judiciaire, du 29 juin 2012, les juges titulaires et les juges suppléants du Tribunal tutélaire sont transférés de plein droit au Tribunal de protection de l’adulte et de l’enfant.<sup>(12)</sup>
 
 ### Modification du 25 novembre 2016
@@ -1636,6 +1682,8 @@ silgeneve, 25
 <sup>3</sup> Les postes vacants sont pourvus au gré d’une élection ou d’une nomination complémentaires.
 
 <sup>4</sup> En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas 16 à 18, de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont maintenus de plein droit en tant que premiers procureurs.<sup>(2)</sup>
+
+silgeneve, 26
 
 <sup>5</sup> L’article 17, alinéa 1, dans sa teneur du 27 mai 2011 s’applique lors du premier renouvellement du conseil supérieur de la magistrature postérieur à son adoption.<sup>(11)</sup>
 
@@ -1660,13 +1708,14 @@ Modifications et commentaire :
 - 8.   n.t. : 114/1, 117/1 16.12.2010 15.02.2011
 - 9.   a. : 134/3d 11.02.2011 01.02.2012
 - 10.   n.t. : 134/3a 11.02.2011 01.11.2012
-- 11.   n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 27.05.2011 27.09.2011 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5,
-
-silgeneve, 26 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2<sup>e</sup> partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2<sup>e</sup> partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2<sup>e</sup> partie, 129/2, 129/3, chap. IV du titre VIII de la 2<sup>e</sup> partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3;
-
+- 11.   n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 27.05.2011 27.09.2011 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2<sup>e</sup> partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2<sup>e</sup> partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2<sup>e</sup> partie, 129/2, 129/3, chap. IV du titre VIII de la 2<sup>e</sup> partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3;
 - a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5
+- 12.   n. : 7/1g, 41/1k, 143/10, 144/9; 29.06.2012 01.01.2013 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3
+- 13.   n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a)
+- 14.   n.t. : 4/a, 41/1k 11.10.2012 01.01.2013
+- 15.   n.t. : 76/b 21.03.2013 18.05.2013
 
-12\.   n. : 7/1g, 41/1k, 143/10, 144/9; 29.06.2012 01.01.2013 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3 13.   n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a) 14.   n.t. : 4/a, 41/1k 11.10.2012 01.01.2013 15.   n.t. : 76/b 21.03.2013 18.05.2013 16.   n.t. : 83/3 22.09.2013 02.11.2013 17.   n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
+silgeneve, 27 16.   n.t. : 83/3 22.09.2013 02.11.2013 17.   n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
 
 - a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 
@@ -1674,8 +1723,6 @@ silgeneve, 26 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de 
 
 - a. : 17/5, 22/3 (d. : 22/4 >> 22/3), 134/3g
 
-28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018
-
-silgeneve, 27 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020
+28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6
 
 silgeneve, 28

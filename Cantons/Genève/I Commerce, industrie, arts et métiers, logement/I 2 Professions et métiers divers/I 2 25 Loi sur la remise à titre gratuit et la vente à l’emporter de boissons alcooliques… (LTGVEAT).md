@@ -4,15 +4,13 @@ nr: "I 2 25"
 title: "Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac"
 short: "LTGVEAT"
 link: "https://www.lexfind.ch/fe/de/tol/32713"
-version_date: "2020-07-04"
+version_date: "2021-05-22"
 type: "Loi"
 in_force_since: "2020-07-04"
 source_format: "pdf"
 ---
 
-# Texte en vigueur Nouvelle loi 
-
-## Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac (LTGVEAT) 
+# Loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac (LTGVEAT) 
 
 du 17 janvier 2020
 
@@ -46,9 +44,9 @@ Sont expressément réservées :
 
 - a)  boissons alcooliques : les boissons distillées et/ou fermentées au sens des lettres b et c;
 - b)  boissons distillées : l’éthanol et les boissons spiritueuses au sens de l’article 1, lettres a à c, de l’ordonnance fédérale sur l’alcool, du 15 septembre 2017;
-- c)  boissons fermentées :
+- c)  boissons fermentées : 1° les bières, vins, cidres, vins de fruit ou toutes autres boissons dont la teneur en alcool ne dépasse pas 15% du volume,
 
-silgeneve, 1 1° les bières, vins, cidres, vins de fruit ou toutes autres boissons dont la teneur en alcool ne dépasse pas 15% du volume, 2° les vins naturels obtenus à partir de raisins frais ou toutes autres boissons dont la teneur en alcool ne dépasse pas 18% du volume.
+2° les vins naturels obtenus à partir de raisins frais ou toutes autres boissons dont la teneur en alcool ne dépasse pas 18% du volume.
 
 <sup>2</sup> Dans la présente loi, on entend par produits du tabac :
 
@@ -101,9 +99,7 @@ silgeneve, 1 1° les bières, vins, cidres, vins de fruit ou toutes autres boiss
 
 ### Exceptions
 
-<sup>7</sup> Les producteurs de boissons fermentées du canton peuvent vendre le produit de leur récolte sans être soumis à l’obtention d’une autorisation.
-
-silgeneve, 2
+<sup>7</sup> Les producteurs de boissons fermentées du canton peuvent vendre leur production, issue de récoltes genevoises, sans être soumis à l’obtention d’une autorisation.<sup>(1)</sup>
 
 #### Art. 8 Conditions de délivrance de l’autorisation Conditions personnelles  <a id="art-8"></a>
 
@@ -165,8 +161,6 @@ silgeneve, 2
 - c)  la communication des résultats aux établissements concernés;
 - d)  les exigences de formation auxquelles sont soumis les exploitants ayant enfreint les dispositions de la présente loi sur les limites d’âge.
 
-silgeneve, 3
-
 ## Chapitre II Obligations spécifiques pour la remise à titre gratuit et la vente à l’emporter de boissons alcooliques 
 
 ### Art. 12 Horaires et obligations y relatives <a id="art-12"></a>
@@ -223,8 +217,6 @@ Les exploitants de points de vente de produits finis conditionnés de cannabis l
 
 ### Suspension et retrait de l’autorisation
 
-silgeneve, 4
-
 <sup>3</sup> En cas de violation des prescriptions de la présente loi ou de ses dispositions d’exécution, le service peut prononcer, sans préjudice de l’amende prévue à l’article 19, l’une des mesures suivantes :
 
 - a)  la suspension de l’autorisation pour une durée de 7 jours à 6 mois;
@@ -274,8 +266,6 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 ### Autorisations pour la vente à l’emporter de produits du tabac et de produits assimilés au tabac 
 
-silgeneve, 5
-
 <sup>2</sup> Les autorisations nécessaires à la vente de produits du tabac ou de produits assimilés au tabac au sens de l’article 7 de la présente loi doivent faire l’objet d’une requête déposée dans un délai d’un an à compter de l’entrée en vigueur de la présente loi.
 
 ### Obligation d’annonce des points de vente de produits finis conditionnés de cannabis légal
@@ -284,6 +274,6 @@ silgeneve, 5
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur I 2 25 L sur la remise à titre gratuit et 17.01.2020 04.07.2020 la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac 
 
-Modification :  néant
+Modification :
 
-silgeneve, 6
+- 1. n.t. : 7/7 26.03.2021 22.05.2021
