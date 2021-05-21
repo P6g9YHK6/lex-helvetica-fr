@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2021-03-04"
+version_date: "2021-05-22"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -45,7 +45,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 - e)  les établissements pour personnes handicapées soumis à la loi sur l’intégration des personnes handicapées, du 16 mai 2003;
 - f)   les établissements médico-sociaux soumis à la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009, ainsi que les immeubles avec encadrement médico-social destinés aux personnes âgées.
 
-<sup>2</sup> Les producteurs du canton qui vendent exclusivement les boissons fermentées ou non alcooliques issues de leur propre récolte ne sont pas soumis à la présente loi.
+<sup>2</sup> Les producteurs du canton qui vendent exclusivement leur production de boissons fermentées ou non alcooliques issues de récoltes genevoises ne sont pas soumis à la présente loi.<sup>(9)</sup>
 
 silgeneve, 1
 
@@ -783,6 +783,6 @@ Modifications :
 - 4. n.t. : 2/1b 12.09.2019 01.01.2020
 - 5. n.t. : 2°cons. 13.09.2019 13.02.2020
 
-silgeneve, 15 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46 17.01.2020 04.07.2020 7. n. : 71 05.06.2020 05.06.2020 8. n. : 71/3 04.03.2021 04.03.2021
+silgeneve, 15 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46 17.01.2020 04.07.2020 7. n. : 71 05.06.2020 05.06.2020 8. n. : 71/3 04.03.2021 04.03.2021 9. n.t. : 2/2 26.03.2021 22.05.2021
 
 silgeneve, 16
