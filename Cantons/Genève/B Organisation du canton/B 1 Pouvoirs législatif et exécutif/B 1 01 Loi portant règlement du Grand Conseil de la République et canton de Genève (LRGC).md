@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2021-05-01"
+version_date: "2021-05-22"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -58,7 +58,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 silgeneve, 1
 
 - q)  exercer le droit d’initiative cantonal;<sup>(47)</sup>
-- r)   se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
+- r)  se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
 - s)  saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion.<sup>(111)</sup>
 
 #### Art. 3<sup>(105)</sup> Modes d’initiatives <a id="art-3"></a>
@@ -367,7 +367,10 @@ Si l’un des sièges du bureau devient vacant, le Grand Conseil le pourvoit d�
 - d)  gérer les rubriques budgétaires propres à l’activité du Grand Conseil;
 - e)  désigner ses représentants dans les commissions à l’activité desquelles il doit participer;
 - f)   convoquer les chefs de groupe avant chaque session;<sup>(19)</sup>
-- g)  se prononcer sur les demandes de levée du secret de fonction des membres du secrétariat général du Grand Conseil, à moins que le secret ne porte sur des informations à propos desquelles le secret est imposé aux députés.<sup>(76)</sup>
+- g)  se prononcer sur les demandes de levée du secret de fonction des membres du secrétariat général du Grand Conseil, à moins que le secret ne porte sur des informations à propos desquelles le secret est imposé aux députés;<sup>(76)</sup>
+- h)  recevoir les demandes liées à l’exercice de la haute surveillance sur la Cour des comptes, le préposé cantonal à la protection des données et à la transparence et son adjoint, et le bureau de médiation administrative, et de leur donner la suite qu’il juge utile. Le bureau du Grand Conseil communique annuellement au Grand Conseil la liste complète des demandes reçues et des suites qui ont été données.<sup>(140)</sup>
+
+silgeneve, 6
 
 <sup>2</sup> Le bureau peut nommer, après consultation des chefs de groupes, des commissions formées de députés pour étudier des projets dont il entend prendre l’initiative.
 
@@ -376,8 +379,6 @@ Si l’un des sièges du bureau devient vacant, le Grand Conseil le pourvoit d�
 <sup>1</sup> Sous réserve des compétences du président, le bureau veille à l’application du règlement.
 
 <sup>2</sup> Il peut enjoindre à un député de respecter le règlement.
-
-silgeneve, 6
 
 <sup>3</sup> En cas de contestation, il statue après avoir entendu le député concerné et consulté au besoin la commission législative.
 
@@ -388,7 +389,7 @@ silgeneve, 6
 - a)  lui infliger un blâme;
 - b)  l’exclure pour 6 mois au plus des commissions dont il est membre.
 
-<sup>2</sup> Si le député s’oppose à la sanction, le Grand Conseil tranche à huis clos et sans débat, après avoir entendu un membre du bureau et le député concerné.
+<sup>2</sup> Si le député s’oppose à la sanction, le Grand Conseil tranche à huis clos et sans débat, après avoir entendu un membre du bureau et le député concerné. La séance n’est pas enregistrée, mais un procès-verbal est tenu. Ce dernier n’est pas diffusé, sauf demande particulière acceptée par le bureau.<sup>(140)</sup>
 
 ### Chapitre VI Présidence
 
@@ -443,6 +444,8 @@ silgeneve, 6
 - b)  signe les lois adoptées;
 - c)  sur demande, donne lecture de la correspondance au Grand Conseil.<sup>(77)</sup>
 
+silgeneve, 7
+
 <sup>2</sup> Le président désigne son remplaçant en cas d’empêchement provisoire.
 
 ### Chapitre VIII Scrutateurs
@@ -452,8 +455,6 @@ silgeneve, 6
 <sup>1</sup> Le Grand Conseil se donne au moins 6 scrutateurs.
 
 <sup>2</sup> Les scrutateurs sont désignés par les groupes pour une période d’une année.
-
-silgeneve, 7
 
 <sup>3</sup> Chaque groupe a droit à un scrutateur. Si le Grand Conseil comporte moins de 6 groupes, la répartition est faite proportionnellement à l’importance des groupes.
 
@@ -469,7 +470,7 @@ silgeneve, 7
 
 ##### Art. 40<sup>(26)</sup> Fonctionnement du Grand Conseil <a id="art-40"></a>
 
-<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux <sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
+<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux<sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
 
 #### Budget
 
@@ -498,15 +499,14 @@ silgeneve, 7
 - e)  de l'établissement, selon les instructions du bureau, du projet de budget et de la préparation du compte rendu administratif et financier du Grand Conseil et du secrétariat général du Grand Conseil;<sup>(76)</sup>
 - f)   de la réception et de l’acheminement (le cas échéant de la multiplication et de l’impression) des textes déposés par les députés ou par le Conseil d’Etat, ainsi que des documents nécessaires au bon fonctionnement du Grand Conseil et du Conseil d’Etat dans le cadre de leurs attributions constitutionnelles et de leurs relations parlementaires réciproques;
 - g)  de la correspondance, de la transmission des procès-verbaux et de la convocation des séances des commissions du Grand Conseil;
+
+silgeneve, 8
+
 - h)  de l’accessibilité, de la structuration, de l’enrichissement, de la mise à jour, de la pertinence et de la cohérence de la base documentaire, informatisée ou non, du Grand Conseil, qui comprend notamment un accès informatisé à la législation genevoise, au Mémorial des séances du Grand Conseil et aux documents nécessaires au bon fonctionnement du Grand Conseil et de ses commissions.
 
 ### Chapitre XI Mémorial et mémorialiste
 
-#### Art. 42 Mémorial <a id="art-42"></a>
-
-silgeneve, 8
-
-#### Publication
+#### Art. 42 Mémorial Publication  <a id="art-42"></a>
 
 <sup>1</sup> Le bureau du Grand Conseil est chargé de faire publier le « Mémorial des séances du Grand Conseil ».
 
@@ -516,7 +516,7 @@ silgeneve, 8
 
 <sup>4</sup> Le Mémorial est reproduit sur le site Internet du Grand Conseil.<sup>(93)</sup>
 
-##### Art. 43 Contenu <a id="art-43"></a>
+#### Art. 43 Contenu <a id="art-43"></a>
 
 Le Mémorial contient notamment :
 
@@ -531,7 +531,7 @@ Le Mémorial contient notamment :
 - i)   tout texte ou document que le Grand Conseil décide d’y faire figurer;
 - j)   les mouvements à l’assemblée.
 
-##### Art. 44 Mémorialiste <a id="art-44"></a>
+#### Art. 44 Mémorialiste <a id="art-44"></a>
 
 <sup>1</sup> Le mémorialiste est chargé de la rédaction du Mémorial des séances du Grand Conseil.
 
@@ -541,7 +541,7 @@ Le Mémorial contient notamment :
 
 <sup>4</sup> Il est tenu de reproduire exactement au Mémorial les idées émises dans les discours; il ne doit ni les modifier ni les interpréter, même sur demande de l’intéressé.
 
-##### Art. 45<sup>(123)</sup> Diffusion et archives <a id="art-45"></a>
+#### Art. 45<sup>(123)</sup> Diffusion et archives <a id="art-45"></a>
 
 <sup>1</sup> Les séances du Grand Conseil sont notamment retransmises, en direct et à la demande, sur le site Internet du Grand Conseil et, en direct, sur un canal propre et dédié.
 
@@ -563,13 +563,13 @@ Le Mémorial contient notamment :
 
 <sup>1</sup> Le Grand Conseil mène une politique active d’information relative à ses travaux et à ses décisions à l’égard de la population et de la presse.
 
-<sup>2</sup> A cette fin, –   le bureau du Grand Conseil peut informer la presse des objets mis en discussion; –   le Grand Conseil peut organiser des auditions publiques pour son information et celle de la population; –   le Grand Conseil peut recourir aux services de professionnels de la communication.
+<sup>2</sup> A cette fin, –   le bureau du Grand Conseil peut informer la presse des objets mis en discussion;
+
+silgeneve, 9 –   le Grand Conseil peut organiser des auditions publiques pour son information et celle de la population; –   le Grand Conseil peut recourir aux services de professionnels de la communication.
 
 <sup>3</sup> En application de l’article 16, alinéas 2 et 3, de la constitution de la République et canton de Genève, du 14 octobre 2012, le bureau prend, en concertation avec les associations représentatives, les mesures nécessaires concernant l’accessibilité des débats pour les personnes sourdes et malentendantes, notamment celles qui font usage de la langue des signes.<sup>(123)</sup>
 
 ### Chapitre XII Indemnités
-
-silgeneve, 9
 
 #### Art. 46 Fixation du montant <a id="art-46"></a>
 
@@ -632,6 +632,8 @@ Les séances du Grand Conseil sont publiques.
 
 <sup>1</sup> Les tribunes destinées au public et à la presse doivent avoir des entrées distinctes de la salle du Grand Conseil.
 
+silgeneve, 10
+
 <sup>2</sup> Si le Grand Conseil décide de siéger à huis clos, un écriteau placé à l’entrée des tribunes en interdit l’accès, et les personnes présentes doivent sortir.
 
 #### Art. 55 Public <a id="art-55"></a>
@@ -642,7 +644,7 @@ Les séances du Grand Conseil sont publiques.
 
 #### Art. 56 Presse <a id="art-56"></a>
 
-silgeneve, 10 Le bureau fixe les modalités d’accès à la tribune et à la salle réservées aux médias.<sup>(46)</sup>
+Le bureau fixe les modalités d’accès à la tribune et à la salle réservées aux médias.<sup>(46)</sup>
 
 #### Art. 57 Attitude <a id="art-57"></a>
 
@@ -707,6 +709,9 @@ Le Conseil d’Etat a notamment les compétences suivantes :
 - c)  présenter les rapports écrits prévus par les lois et règlements;
 - d)  faire des déclarations;
 - e)  prendre part aux discussions;
+
+silgeneve, 11
+
 - f)   présenter des amendements et faire toutes propositions.
 
 ### Art. 65A<sup>(113)</sup> Départements <a id="art-65a"></a>
@@ -716,8 +721,6 @@ Le Conseil d’Etat a notamment les compétences suivantes :
 <sup>2</sup> Le Grand Conseil approuve ou refuse la résolution lors de la séance qui suit la proposition du Conseil d’Etat.
 
 <sup>3</sup> En cas de refus, le Conseil d’Etat dispose de 30 jours pour présenter une nouvelle résolution. L’alinéa 2 est applicable. Dans l'intervalle, l'organisation antérieure demeure.
-
-silgeneve, 11
 
 ### Art. 66<sup>(113)</sup> Présentation Programme de législature  <a id="art-66"></a>
 
@@ -773,6 +776,8 @@ La loi d'application du code pénal suisse et d'autres lois fédérales en mati�
 
 <sup>2</sup> La durée d’une intervention ne doit pas dépasser sept minutes.
 
+silgeneve, 12
+
 #### Exceptions
 
 <sup>3</sup> L’auteur du projet ou de la proposition, les rapporteurs et les conseillers d’Etat ne sont pas soumis à l’alinéa 1.
@@ -783,8 +788,6 @@ La loi d'application du code pénal suisse et d'autres lois fédérales en mati�
 
 ##### Art. 72<sup>(65)</sup> Ordre de parole <a id="art-72"></a>
 
-silgeneve, 12
-
 <sup>1</sup> Les députés et les conseillers d’Etat parlent dans l’ordre où ils ont demandé la parole.
 
 <sup>2</sup> L’auteur de la proposition a le premier la parole. Si la proposition est signée par plusieurs députés, seul le premier signataire présent à la séance est considéré comme auteur au sens des articles 71 et 72 de la présente loi.
@@ -793,7 +796,7 @@ silgeneve, 12
 
 ##### Art. 72A<sup>(65)</sup> Mode de traitement des objets <a id="art-72a"></a>
 
-<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :   débat accéléré; IV :  procédure sans débat.
+<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :  débat accéléré; IV :  procédure sans débat.
 
 <sup>2</sup> Lorsqu’il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à délibération.
 
@@ -835,6 +838,8 @@ En débat accéléré, seuls ont droit à la parole les rapporteurs, un représe
 
 ##### Art. 78<sup>(65)</sup> Clôture de la liste des intervenants <a id="art-78"></a>
 
+silgeneve, 13
+
 <sup>1</sup> En débat libre, si le débat est particulièrement long, le président peut, après consultation du bureau, décider de clore la liste des intervenants, en précisant le nom des députés restant à intervenir.
 
 <sup>2</sup> Cette décision peut être contestée par un vote sans débat à la majorité des deux tiers.
@@ -842,8 +847,6 @@ En débat accéléré, seuls ont droit à la parole les rapporteurs, un représe
 ##### Art. 78A<sup>(65)</sup> Renvoi en commission ou ajournement <a id="art-78a"></a>
 
 <sup>1</sup> Au cours de la délibération, la proposition de renvoi en commission ou d’ajournement d'un objet peut être formulée.
-
-silgeneve, 13
 
 <sup>2</sup> Dès qu’une telle proposition est formulée, la discussion porte alors uniquement sur celle-là. Seuls les rapporteurs et le représentant du Conseil d'Etat peuvent s’exprimer. La durée de chacune des interventions ne doit pas dépasser trois minutes.<sup>(82)</sup>
 
@@ -910,6 +913,8 @@ Un député peut en tout temps interrompre le débat pour inviter le bureau à f
 
 <sup>2</sup> Le résultat du vote est affiché sur au moins un panneau électronique. Le président communique le résultat du vote.
 
+silgeneve, 14
+
 <sup>3</sup> Le vote nominal doit être demandé avant le vote et appuyé par 10 députés. En cas d’approbation, la liste nominale est publiée au Mémorial.
 
 ##### Art. 86<sup>(40)</sup> Exceptions <a id="art-86"></a>
@@ -917,8 +922,6 @@ Un député peut en tout temps interrompre le débat pour inviter le bureau à f
 <sup>1</sup> En cas de panne du système électronique, le vote a lieu à mains levées.
 
 <sup>2</sup> En cas de doute ou de contestation du résultat du vote à mains levées, il est procédé au vote par assis et levé. Dans ce cas, le sautier compte les votants et annonce immédiatement le résultat au président.
-
-silgeneve, 14
 
 ##### Art. 87<sup>(83)</sup> <a id="art-87"></a>
 
@@ -981,16 +984,15 @@ Le président rappelle à l’ordre le député, le conseiller d’Etat ou le fo
 
 #### Art. 95 Ordre des objets <a id="art-95"></a>
 
+silgeneve, 15
+
 <sup>1</sup> L’ordre des objets est, en principe, le suivant :
 
 - a)  Points initiaux 1.  Exhortation
 - 2.  Personnes excusées
 - 3.  Procès-verbal des précédentes séances
 - 4.  Discussion et approbation de l’ordre du jour
-- 5.  Démission et prestation de serment
-
-silgeneve, 15 –   de députés; –   de conseillers d’Etat; –   de magistrats ou d’autres personnes.
-
+- 5.  Démission et prestation de serment –   de députés; –   de conseillers d’Etat; –   de magistrats ou d’autres personnes.
 - 6.  Déclarations du Conseil d’Etat
 - 7.  Communications de la Présidence
 - 8.  Correspondance
@@ -1028,13 +1030,13 @@ Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 
 
 ##### Art. 97<sup>(47)</sup> Maîtrise du Grand Conseil <a id="art-97"></a>
 
+silgeneve, 16
+
 <sup>1</sup> Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session.<sup>(81)</sup>
 
 <sup>2</sup> Exceptionnellement, le Grand Conseil peut, sur proposition d'un député membre d'un groupe parlementaire, décider en tout temps de modifier l'ordre du jour, à la majorité des deux tiers des membres présents.<sup>(135)</sup>
 
 <sup>3</sup> Le Grand Conseil se prononce sur les demandes visées aux alinéas 1 et 2 sans débat.<sup>(106)</sup>
-
-silgeneve, 16
 
 <sup>4</sup> Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes formées par un député au nom du bureau ou d'une commission unanime.<sup>(106)</sup>
 
@@ -1098,13 +1100,13 @@ Après que le procès-verbal a été approuvé, la minute en est signée par le 
 
 <sup>4</sup> Si cette correspondance concerne un point précis de l’ordre du jour, elle figurera à ce point du Mémorial.
 
+silgeneve, 17
+
 <sup>5</sup> Un député, appuyé par 20 collègues, peut demander la lecture d’une lettre. Si celle-ci concerne un point précis de l’ordre du jour, elle sera lue à ce point. Aucun débat ne peut être ouvert à la suite de cette lecture.
 
 <sup>6</sup> Après 10 ans, la correspondance est déposée aux Archives d’Etat de Genève<sup>(103)</sup>.
 
 ### Chapitre V Elections
-
-silgeneve, 17
 
 #### Art. 104 Scrutin secret <a id="art-104"></a>
 
@@ -1161,12 +1163,11 @@ Les élections ont lieu au scrutin secret.
 
 <sup>5</sup> L'élection du médiateur et de son suppléant est préparée de la manière suivante :
 
+silgeneve, 18
+
 - a)  l'inscription est ouverte au moins 90 jours avant la session du Grand Conseil prévue pour l'élection et fait l'objet de deux publications dans la Feuille d'avis officielle. Les inscriptions sont closes 30 jours après leur ouverture;
 - b)  le bureau établit la liste des documents qui doivent être déposés par les candidats, dont un curriculum vitae;
 - c)  à l'échéance du délai d'inscription, le bureau vérifie que les candidatures répondent aux conditions d'éligibilité et de compatibilité prévues aux articles 6 et 7 de la loi sur la médiation administrative, du 17 avril 2015. Si les conditions ne sont pas remplies, le bureau déclare la candidature irrecevable;<sup>(129)</sup>
-
-silgeneve, 18
-
 - d)  le bureau communique au Conseil d'Etat, pour consultation, les candidatures recevables accompagnées de leur curriculum vitae et fixe un délai pour une réponse écrite. Dans le même temps, la commission législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
 - e)  les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etat et de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l'élection.<sup>(122)</sup>
 
@@ -1224,6 +1225,8 @@ Dans le cas de l’annulation du scrutin, il est procédé à un nouveau scrutin
 
 <sup>1</sup> Est élu au premier tour le candidat qui a obtenu le plus de voix, mais au moins la majorité absolue des bulletins valables, y compris les bulletins blancs.
 
+silgeneve, 19
+
 <sup>2</sup> Si un second tour est nécessaire, il a lieu à la majorité relative.
 
 #### Election tacite
@@ -1231,8 +1234,6 @@ Dans le cas de l’annulation du scrutin, il est procédé à un nouveau scrutin
 <sup>3</sup> Les candidats sont élus tacitement si leur nombre est inférieur ou égal à celui des sièges à pourvoir, sauf décision contraire du Grand Conseil.
 
 ##### Art. 115A<sup>(109)</sup> Election du préposé cantonal à la protection des données et à la transparence et du préposé adjoint  <a id="art-115a"></a>
-
-silgeneve, 19
 
 <sup>1</sup> Les fonctions de préposé cantonal à la protection des données et à la transparence et de préposé adjoint font l’objet de deux élections distinctes.
 
@@ -1291,13 +1292,15 @@ En l’absence de recours, les bulletins sont détruits.
 
 <sup>7</sup> La décision du Grand Conseil est publiée et ne peut être modifiée ultérieurement.<sup>(113)</sup>
 
-##### Art. 122<sup>(17)</sup> Acceptation Initiative non formulée  <a id="art-122"></a>
+##### Art. 122<sup>(17)</sup> Acceptation <a id="art-122"></a>
+
+silgeneve, 20
+
+#### Initiative non formulée
 
 <sup>1</sup> Lorsque le Grand Conseil accepte l’initiative non formulée, il renvoie celle-ci à une commission chargée de la formuler en un projet de loi ou de loi constitutionnelle, selon la volonté des initiants. Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 24 mois après la constatation de l’aboutissement de l’initiative.<sup>(104)</sup>
 
 <sup>2</sup> Le refus du projet de loi ou de loi constitutionnelle ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 1 a pour effet que l’initiative est soumise à la votation populaire.
-
-silgeneve, 20
 
 ##### Art. 122A<sup>(17)</sup> Initiative constitutionnelle <a id="art-122a"></a>
 
@@ -1359,6 +1362,8 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 
 <sup>1</sup> Le premier débat porte sur la prise en considération du projet.
 
+silgeneve, 21
+
 <sup>2</sup> A l’issue du premier débat, le Grand Conseil se prononce sur la prise en considération.
 
 <sup>3</sup> La question est posée de façon que les partisans du projet initial ou du texte remanié par la commission aient à se prononcer affirmativement.
@@ -1366,8 +1371,6 @@ Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit
 <sup>4</sup> Si le projet est pris en considération, l’assemblée passe immédiatement au deuxième débat.
 
 ##### Art. 133 Deuxième débat <a id="art-133"></a>
-
-silgeneve, 21
 
 <sup>1</sup> Le deuxième débat consiste à examiner le projet article par article.
 
@@ -1425,6 +1428,8 @@ Lorsqu’un projet de loi comprend une annexe, l’assemblée vote exclusivement
 
 <sup>3</sup> En deuxième débat, chaque politique publique de l’exposé des motifs est appelée. Les députés peuvent poser leurs questions touchant la gestion du Conseil d’Etat en indiquant quel programme est concerné. Ensuite, la gestion de chaque politique publique est mise aux voix.
 
+silgeneve, 22
+
 <sup>4</sup> Le Grand Conseil examine ensuite, en deuxième débat, la loi approuvant la gestion du Conseil d’Etat. L’éventuel refus de la gestion du Conseil d’Etat se fait par voie d’amendement au projet de loi.
 
 <sup>5</sup> A la fin du troisième débat, l'assemblée vote la loi sur la gestion du Conseil d’Etat.
@@ -1432,8 +1437,6 @@ Lorsqu’un projet de loi comprend une annexe, l’assemblée vote exclusivement
 ###### Art. 139<sup>(101)</sup> Débat sur les états financiers individuels et consolidés <a id="art-139"></a>
 
 <sup>1</sup> Préalablement au débat sur les états financiers de l'Etat de Genève, le Grand Conseil examine les états financiers des établissements de droit public qui, de par la loi, sont soumis à son approbation.
-
-silgeneve, 22
 
 ##### Examen et vote des états financiers individuels
 
@@ -1471,9 +1474,9 @@ Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être décl
 
 #### Art. 143 Définition <a id="art-143"></a>
 
-La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1°  présenter un projet de loi, 2°  adopter ou modifier un règlement, ou prendre un arrêté;
+La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1° présenter un projet de loi, 2° adopter ou modifier un règlement, ou prendre un arrêté;
 
-- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1°  un projet de loi, 2°  une motion, 3°  une résolution, 4°  un rapport.<sup>(37)</sup>
+- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1° un projet de loi, 2° une motion, 3° une résolution, 4° un rapport.<sup>(37)</sup>
 
 #### Art. 144<sup>(19)</sup> Forme de la proposition <a id="art-144"></a>
 
@@ -1483,6 +1486,8 @@ La proposition de motion, signée et accompagnée d’un exposé des motifs, doi
 
 <sup>1</sup> La proposition de motion est inscrite à l’ordre du jour de la première session qui suit le 16<sup>e</sup> jour après sa réception.
 
+silgeneve, 23
+
 <sup>2</sup> La proposition de motion est renvoyée en commission sans débat.<sup>(115)</sup>
 
 <sup>3</sup> Le bureau, après consultation des chefs de groupes, décide de la commission à laquelle la proposition de motion est renvoyée.<sup>(115)</sup>
@@ -1490,8 +1495,6 @@ La proposition de motion, signée et accompagnée d’un exposé des motifs, doi
 <sup>4</sup> Toutefois, un député peut proposer la discussion immédiate, couplée au traitement en urgence, de la proposition de motion. Sa proposition est mise aux voix sans débat.<sup>(115)</sup>
 
 <sup>5</sup> S’il s’agit d’une motion de commission, les alinéas 2 à 4 ne sont pas applicables.<sup>(115)</sup>
-
-silgeneve, 23
 
 #### Art. 146 Retrait <a id="art-146"></a>
 
@@ -1549,7 +1552,11 @@ A la fin du débat ou à l'issue de la procédure sans débat, le Grand Conseil 
 
 Le bureau achemine la résolution adoptée par le Grand Conseil à son destinataire.
 
-#### Art. 156 Initiative en matière fédérale Compétence  <a id="art-156"></a>
+#### Art. 156 Initiative en matière fédérale <a id="art-156"></a>
+
+silgeneve, 24
+
+#### Compétence
 
 <sup>1</sup> Le Grand Conseil exerce au nom du canton et concurremment avec le Conseil d’Etat les droits réservés par l’article 160, alinéa 1, de la Constitution fédérale, du 18 avril 1999.<sup>(39)</sup>
 
@@ -1560,8 +1567,6 @@ Le bureau achemine la résolution adoptée par le Grand Conseil à son destinata
 #### Réserve
 
 <sup>3</sup> La voie de la motion est réservée.
-
-silgeneve, 24
 
 #### Chapitre X<sup>(105)</sup> Postulat
 
@@ -1623,6 +1628,8 @@ L’auteur d’un postulat peut en tout temps le retirer.
 
 #### Art. 165<sup>(102)</sup> Dépôt <a id="art-165"></a>
 
+silgeneve, 25
+
 <sup>1</sup> La question écrite doit être déposée le premier jour de la session, avant 19 h, pour être enregistrée, numérotée et transmise au Conseil d’Etat.
 
 <sup>2</sup> Lors de la première séance du deuxième jour de la session, les questions écrites sont distribuées aux députés et annoncées par le président. Elles ne sont pas lues.
@@ -1630,8 +1637,6 @@ L’auteur d’un postulat peut en tout temps le retirer.
 <sup>3</sup> L’auteur d’une question écrite peut en tout temps la retirer.
 
 #### Art. 166<sup>(102)</sup> Réponse <a id="art-166"></a>
-
-silgeneve, 25
 
 <sup>1</sup> Le Conseil d’Etat répond par écrit à la question écrite urgente au plus tard lors de la session suivante et à la question écrite ordinaire au plus tard lors de la deuxième session qui suit son dépôt.
 
@@ -1696,6 +1701,8 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 
 #### Art. 173<sup>(110)</sup> Définition <a id="art-173"></a>
 
+silgeneve, 26
+
 <sup>1</sup> Les rapports divers sont les documents remis au Grand Conseil par le Conseil d’Etat ou des commissions en application d’articles légaux ou réglementaires.
 
 <sup>2</sup> Il s’agit notamment des rapports sur :
@@ -1704,9 +1711,6 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 - b)  les questions régionales importantes;
 - c)  le plan financier quadriennal;
 - d)  la gestion du Fonds d’équipement communal;
-
-silgeneve, 26
-
 - e)  la gestion de la Fondation pour l’aménagement du quartier des Grottes;
 - f)   l’application de la loi sur les prestations complémentaires cantonales, du 25 octobre 1968;<sup>(126)</sup>
 - g)  l'activité de la commission consultative de la diversité biologique.<sup>(126)</sup>
@@ -1763,6 +1767,8 @@ En cas de recours contre une loi ou une décision du Grand Conseil, lesdites loi
 
 Le bureau ou le mandataire qu’il a désigné ou agréé sont seuls habilités à signer toutes les écritures adressées à la juridiction concernée.
 
+silgeneve, 27
+
 #### Art. 177E<sup>(33)</sup> Frais <a id="art-177e"></a>
 
 L’autorité qui a désigné un mandataire en assume les frais.
@@ -1770,8 +1776,6 @@ L’autorité qui a désigné un mandataire en assume les frais.
 #### Art. 177F<sup>(33)</sup> Décisions ultérieures <a id="art-177f"></a>
 
 Les décisions prises ultérieurement par les autorités judiciaires au sujet de ce recours sont communiquées comme indiqué à l’article 177A.
-
-silgeneve, 27
 
 #### Art. 177G<sup>(93)</sup> Publication des décisions <a id="art-177g"></a>
 
@@ -1836,13 +1840,13 @@ le Grand Conseil peut, en tout temps, dessaisir une commission d’un objet et l
 
 #### Art. 183 Renouvellement des commissions <a id="art-183"></a>
 
+silgeneve, 28
+
 <sup>1</sup> Après le renouvellement du Grand Conseil, les commissions constituées au cours des législatures précédentes sont renouvelées et doivent être convoquées par le bureau dans un délai de 6 mois.
 
 <sup>2</sup> Dans un délai de 15 jours à compter de la date de leur réunion, ces commissions remettent au bureau un rapport succinct, pour chaque objet déposé au cours des législatures précédentes, le renseignant sur l’état de leurs travaux et l’intention des commissions.
 
 #### Art. 184 Convocation <a id="art-184"></a>
-
-silgeneve, 28
 
 <sup>1</sup> La première séance de la commission doit être convoquée par le bureau dans le délai d’un mois à compter de la date de sa constitution. Il peut déroger à cette règle pendant les vacances d’été.
 
@@ -1901,13 +1905,11 @@ La présence aux séances est constatée par la signature des députés sur la f
 
 - a)  à tous les membres de la commission;
 - b)  aux députés qui ont remplacé un commissaire absent et à ceux qui vont remplacer un commissaire absent lors de la séance suivante;<sup>(133)</sup>
-- c)  aux conseillers d’Etat concernés;
+- c)  aux conseillers d’Etat concernés; silgeneve, 29
 - d)  sauf décision contraire de la commission, aux personnes qui assistent régulièrement à ses séances et travaux;
 - e)  sur décision de la commission, aux personnes auditionnées, sous la forme d’extraits comportant les passages relatant leur propos.
 
 <sup>3</sup> Les propositions de corrections doivent être soumises à la commission lors de sa prochaine séance, sauf dérogation accordée par la commission.
-
-silgeneve, 29
 
 <sup>4</sup> Les corrections reconnues justifiées par la commission sont incorporées à la version définitive du procèsverbal, qui doit alors comporter une mention adéquate relative à son approbation.
 
@@ -1956,6 +1958,8 @@ silgeneve, 29
 
 <sup>4</sup> Au terme de ses travaux sur un objet qui lui a été soumis, la commission peut en outre adresser au Grand Conseil un projet de loi, une proposition de motion ou de résolution en complément de son rapport; dans ce cas, ces propositions comportent également le nom des députés qui les appuient.<sup>(47)</sup>
 
+silgeneve, 30
+
 #### Art. 191 Sous-commissions <a id="art-191"></a>
 
 Toute commission peut désigner dans son sein des sous-commissions.
@@ -1963,8 +1967,6 @@ Toute commission peut désigner dans son sein des sous-commissions.
 #### Art. 192 Auditions et consultations <a id="art-192"></a>
 
 <sup>1</sup> Les commissions et sous-commissions procèdent aux auditions et consultations qu’elles jugent utiles.
-
-silgeneve, 30
 
 <sup>2</sup> Lorsqu’un fonctionnaire doit être entendu, le président de la commission en informe préalablement, par écrit, le chef du département intéressé.
 
@@ -2016,10 +2018,11 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 
 - a)  les projets de loi portant sur la modification des limites de zones au sens des articles 15 et suivants de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;
 - b)  les motions demandant une modification des limites de zones en vertu de l’article 15A de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;
-- c)  les oppositions formées par les communes au sens des articles 6 de la loi générale sur les zones de développement, du 29 juin 1957, 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et 40 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
-- d)  les objets que le Grand Conseil décide de lui envoyer, touchant notamment l’urbanisme et l’aménagement du territoire.<sup>(28)</sup>
 
 silgeneve, 31
+
+- c)  les oppositions formées par les communes au sens des articles 6 de la loi générale sur les zones de développement, du 29 juin 1957, 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et 40 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
+- d)  les objets que le Grand Conseil décide de lui envoyer, touchant notamment l’urbanisme et l’aménagement du territoire.<sup>(28)</sup>
 
 #### Section 2 Commission de l’économie
 
@@ -2072,14 +2075,15 @@ silgeneve, 31
 - a)  les états financiers;
 - b)  le budget;
 - c)  le plan financier quadriennal;
+
+silgeneve, 32
+
 - d)  les rapports des organes ou entités de contrôle et de surveillance de l'Etat, qu'ils soient internes ou externes, ainsi que les rapports ponctuels en matière de surveillance de l'Etat.
 
 <sup>2</sup> Le Grand Conseil délègue par ailleurs à la commission des finances la compétence de statuer sur les objets ci-après :
 
 - a)  les demandes de crédits supplémentaires, lorsqu'elles ne sont pas de la compétence du Conseil d'Etat;
 - b)  l'approbation des abandons de créances supérieurs à 500 000 francs décidés par le Conseil d'Etat concernant la gestion des créances et des actifs résiduels repris de la Fondation de valorisation des actifs de la Banque cantonale de Genève.
-
-silgeneve, 32
 
 ##### Section 4A<sup>(31)</sup> Commission de contrôle de gestion
 
@@ -2130,6 +2134,8 @@ silgeneve, 32
 
 ##### [Art. 201D, 201E]<sup>(72)</sup> <a id="art-201d"></a>
 
+silgeneve, 33
+
 #### Section 5 Commission fiscale
 
 ##### Art. 202 Composition et attributions <a id="art-202"></a>
@@ -2139,8 +2145,6 @@ silgeneve, 32
 <sup>2</sup> Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant le domaine de la fiscalité.
 
 #### Section 6 Commission de grâce
-
-silgeneve, 33
 
 ##### Art. 203 Composition et mode de désignation <a id="art-203"></a>
 
@@ -2191,6 +2195,8 @@ silgeneve, 33
 
 <sup>9</sup> Il est dressé une liste des décisions prises, qui est soumise en fin de séance à l’approbation de la commission. Cette liste est tenue à la disposition des députés pendant la durée de la prochaine séance du Grand Conseil.<sup>(1)</sup>
 
+silgeneve, 34
+
 ##### Art. 206 Compétence de la commission <a id="art-206"></a>
 
 <sup>1</sup> La commission de grâce statue souverainement, par délégation du Grand Conseil, sauf s’il s’agit d’une nouvelle demande concernant la même condamnation, sur :
@@ -2199,8 +2205,6 @@ silgeneve, 33
 - b)  le travail d'intérêt général;
 - c)  la peine privative de liberté n’excédant pas 6 mois;
 - d)  l'amende n’excédant pas 10 000 francs.<sup>(66)</sup>
-
-silgeneve, 34
 
 <sup>2</sup> Si l’une des peines au sujet desquelles il est recouru ou l’une des peines prononcées simultanément à celle qui fait l’objet du recours n’est pas comprise dans l’alinéa précédent, le cas est de la compétence du Grand Conseil.
 
@@ -2256,13 +2260,13 @@ Un tableau indiquant le nombre, la nature des recours en grâce et les décision
 
 <sup>1</sup> Dès le début de la législature, le Grand Conseil nomme une commission législative composée de 9 membres.
 
-<sup>2</sup> Cette commission peut être chargée de vérifier la constitutionnalité d’un projet, de le faire concorder et de le coordonner avec la législation existante, de rectifier sa rédaction, d’en rédiger un sur un objet déterminé à la demande du Grand Conseil ou d’une de ses commissions. Elle peut aussi être consultée par le bureau du Grand Conseil sur l’interprétation du présent règlement.<sup>(104)</sup>
+<sup>2</sup> Cette commission peut être chargée de vérifier la constitutionnalité d’un projet, de le faire concorder et de le coordonner avec la législation existante, de rectifier sa rédaction, d’en rédiger un sur un objet déterminé à la
+
+silgeneve, 35 demande du Grand Conseil ou d’une de ses commissions. Elle peut aussi être consultée par le bureau du Grand Conseil sur l’interprétation du présent règlement.<sup>(104)</sup>
 
 <sup>3</sup> Tout objet peut lui être renvoyé par le Grand Conseil.
 
 <sup>4</sup> L’auteur du projet ou de la proposition en discussion est admis en surnombre dans la commission avec voix délibérative.
-
-silgeneve, 35
 
 <sup>5</sup> Lorsqu’une demande de levée d’immunité est adressée au Grand Conseil, elle est renvoyée par le bureau à la commission législative, sans passer par le plénum. La commission législative siège à huis clos pour examiner les demandes de levée d’immunité.<sup>(46)</sup>
 
@@ -2315,13 +2319,13 @@ Dès le début de la législature, le Grand Conseil nomme une commission de 15 m
 
 ##### Section 14<sup>(10)</sup> Commission des transports
 
+silgeneve, 36
+
 ###### Art. 222<sup>(8)</sup> Composition et attributions <a id="art-222"></a>
 
 <sup>1</sup> Dès le début de la législature, le Grand Conseil nomme une commission des transports composée de 15 membres.<sup>(10)</sup>
 
 <sup>2</sup> Cette commission examine les objets que le Grand Conseil lui renvoie touchant plus spécialement le domaine des transports.
-
-silgeneve, 36
 
 <sup>3</sup> Elle est en outre chargée d’examiner les budgets d’exploitation et d’investissement annuels de l’entreprise des Transports publics genevois, ainsi que son rapport annuel de gestion comportant le compte de profits et pertes et le bilan.<sup>(28)</sup>
 
@@ -2375,11 +2379,11 @@ La commission se réunit dans un délai de 30 jours à compter de la date de sa 
 
 ##### Art. 227<sup>(34)</sup> Compétences <a id="art-227"></a>
 
+silgeneve, 37
+
 <sup>1</sup> La commission examine les conditions de détention dans tous les lieux de privation de liberté, en vertu du droit pénal ou administratif, situés dans le canton.
 
-<sup>2</sup> Elle examine également les conditions de détention des personnes subissant leur peine dans un établissement pénitentiaire soumis au concordat sur l’exécution des peines privatives de liberté et des mesures concernant
-
-silgeneve, 37 les adultes et les jeunes adultes dans les cantons latins, du 10 avril 2006, à la suite d'un jugement pénal rendu par les tribunaux genevois.<sup>(80)</sup>
+<sup>2</sup> Elle examine également les conditions de détention des personnes subissant leur peine dans un établissement pénitentiaire soumis au concordat sur l’exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins, du 10 avril 2006, à la suite d'un jugement pénal rendu par les tribunaux genevois.<sup>(80)</sup>
 
 <sup>3</sup> La commission visite les établissements où sont placés des adolescents par une autorité pénale genevoise.
 
@@ -2425,11 +2429,11 @@ silgeneve, 37 les adultes et les jeunes adultes dans les cantons latins, du 10 a
 
 <sup>7</sup> La délégation peut se rendre en tout temps dans les postes et autres locaux de police et y visiter les lieux de privation de liberté. Elle informe le commandant<sup>(125)</sup> de la police ou, à défaut, le commissaire<sup>(125)</sup> de police de service de sa présence sur le lieu de visite. Elle est accompagnée par le chef de poste qui remet un avis de visite aux personnes privées de liberté.<sup>(80)</sup>
 
+silgeneve, 38
+
 <sup>8</sup> Les visites peuvent aussi être organisées à la demande d’un membre de la commission, du commandant<sup>(125)</sup> de la police, du directeur ou du responsable d’un établissement ou encore de la direction du service de l’application des peines et mesures.
 
 <sup>9</sup> Le procès-verbal est tenu par un membre de la délégation.
-
-silgeneve, 38
 
 ###### Art. 228B<sup>(34)</sup> Experts <a id="art-228b"></a>
 
@@ -2479,13 +2483,13 @@ silgeneve, 38
 - d)  en cas d'urgence, le Conseil d'Etat consulte la présidence de la commission qui en informe la commission;
 - e)  en cas d'impossibilité pour la commission d'assumer les tâches prévues au présent article, le bureau y supplée.<sup>(69)</sup>
 
+silgeneve, 39
+
 <sup>6</sup> La commission est régulièrement informée par le Conseil d’Etat des développements dans le domaine de la coopération transfrontalière, en particulier en ce qui concerne les organismes de coopération transfrontalière.<sup>(97)</sup>
 
 ##### Section 19<sup>(13)</sup> Commission de l’environnement et de l’agriculture
 
 ###### Art. 230B<sup>(13)</sup> Composition et attributions <a id="art-230b"></a>
-
-silgeneve, 39
 
 <sup>1</sup> Dès le début de la législature, le Grand Conseil nomme une commission de l’environnement et de l’agriculture composée de 15 membres.
 
@@ -2539,11 +2543,14 @@ silgeneve, 39
 
 - a)  la composition initiale du bureau : président, vice-président et rapporteur;
 - b)  les faits et processus à examiner;
+
+silgeneve, 40
+
 - c)  la liste des questions auxquelles répondre.
 
 ###### Art. 230G<sup>(134)</sup> Fonctionnement <a id="art-230g"></a>
 
-<sup>1</sup> Une commission d’enquête parlementaire peut s’entourer du personnel nécessaire, notamment d’un secrétaire scientifique et d’un corédacteur en appui du rapporteur; ces personnes sont mises à disposition par le secrétariat général du Grand Conseil ou engagées par le bureau du Grand Conseil.<sup>(134)</sup> silgeneve, 40
+<sup>1</sup> Une commission d’enquête parlementaire peut s’entourer du personnel nécessaire, notamment d’un secrétaire scientifique et d’un corédacteur en appui du rapporteur; ces personnes sont mises à disposition par le secrétariat général du Grand Conseil ou engagées par le bureau du Grand Conseil.<sup>(134)</sup>
 
 <sup>2</sup> Une commission d’enquête parlementaire peut désigner un ou des experts pour la durée des travaux ou faire appel à un ou plusieurs experts au cas par cas, selon les questions qui se posent au fil des travaux; ces personnes sont engagées par le bureau du Grand Conseil.<sup>(134)</sup>
 
@@ -2586,11 +2593,11 @@ silgeneve, 39
 - a)  émettre des recommandations visant à résoudre les problèmes rencontrés et éviter que ceux-ci ne se reproduisent;
 - b)  signaler d’autres pistes de réflexion, d’analyse et tout autre fait digne d’intérêt.<sup>(134)</sup>
 
+silgeneve, 41
+
 <sup>5</sup> Le rapport final est déposé au plus tard 18 mois après l’adoption du cahier des charges par le Grand Conseil. Si la période de l’enquête se situe à cheval sur deux législatures, la commission d’enquête poursuit ses travaux après les élections avec une nouvelle composition qui doit intégrer, si possible, les anciens membres réélus. Dans ces conditions, un délai additionnel de 30 jours est ajouté.<sup>(134)</sup>
 
 ###### Art. 230K<sup>(134)</sup> Détermination du Grand Conseil <a id="art-230k"></a>
-
-silgeneve, 41
 
 <sup>1</sup> Le Grand Conseil délibère sur le rapport de la commission d’enquête parlementaire et prend position sur les propositions formulées.
 
@@ -2636,9 +2643,9 @@ Modifications :
 | 11. n.t. : 107/3, 108/1 | 20.06.1991 17.08.1991 |
 | 12. n.t. : 200B/2 | 16.02.1992 10.03.1992 |
 | 13. n. : section 19 du chap. II du titre IV, 230B | 13.03.1992 09.05.1992 |
-| 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1 | 13.03.1992 21.07.1992 |
-| 15. n. : 224A; n.t. : section 16 du chap. II du titre IV, | 05.06.1992 04.11.1993 |
 |  | silgeneve, 42 |
+| 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1 | 13.03.1992 21.07.1992 |
+| 15. n. : 224A; n.t. : section 16 du chap. II du titre IV, 224 | 05.06.1992 04.11.1993 |
 | 16. n.t. : 207/1 | 12.11.1992 16.01.1993 |
 | 17. n. : 119A-119B, 122A-122B, 123A, 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 | 01.04.1993 22.05.1993 |
 | 18. n. : 179/4 | 25.06.1993 04.11.1993 |
@@ -2660,11 +2667,11 @@ Modifications :
 | 34. n. : 228A-228B, 230/3; n.t. : 203/7, 225/1-2, 227-228, 229/1, 229/3 | 21.09.2000 18.11.2000 |
 | 35. n. : section 21 du chap. II du titre IV, 230D | 21.09.2000 18.11.2000 |
 | 36. n. : section 4B du chap. II du titre IV, 201D, 201E | 26.10.2000 23.12.2000 |
+|  | silgeneve, 43 |
 | 37. n. : 143/b 4°, 182/1c, chap. III du titre IV, 230E-230J | 26.10.2000 23.12.2000 |
 | 38. n.t. : 58 | 23.03.2001 19.05.2001 |
 | 39. n.t. : 14/3b-c, 21, 26/1b, 40/1, 114/2, 156/1 | 06.04.2001 02.06.2001 |
 | 40. n.t. : 84-86 | 06.04.2001 24.01.2002 |
-|  | silgeneve, 43 |
 | 41. n.t. : 200A/2 | 11.05.2001 01.09.2001 |
 | 42. n. : 230A/3 | 14.06.2001 11.08.2001 |
 | 43. n. : 147A; n.t. : 143 phr. 1, 147 (note) | 28.06.2001 15.11.2001 |
@@ -2695,11 +2702,11 @@ Modifications :
 | 68. n. : (d. : 119B >> 120A) 120A; n.t. : 119; a. : 119A, 119B | 14.06.2007 28.08.2007 |
 | 69. n. : 230A/2c, 230A/4, 230A/5; n.t. : 230A/3 | 12.10.2007 11.12.2007 |
 | 70. n.t. : 24, 204/1 | 24.01.2008 01.07.2008 |
+|  | silgeneve, 44 |
 | 71. n.t. : 228A/3b | 25.04.2008 24.06.2008 |
 | 72. a. : section 4B du chap. II du titre IV, 201D, 201E | 29.04.2008 31.12.2009 |
 | 73. n.t. : section 3 du chap. II du titre IV, 200 | 23.05.2008 29.07.2008 |
 | 74. n.t. : 66 | 23.05.2008 29.07.2008 |
-|  | silgeneve, 44 |
 | 75. n. : (d. : 230C/3 >> 230C/4) 230C/3; n.t. : 230C/2 | 13.06.2008 17.03.2009 |
 | 76. n.t. : 9/1, 14/2, 21/1c, 32/1g, 40/1 phr. 1, 40/2 phr. 1, 40/2 phr. 2, chap. X du titre I, 41 (note), 41/1, 41/2 phr. 2, 41/3e, 47/4, 100/1, 110 phr. 2, 189/1, 189A/1, 192/4, 205/3 phr. 2, 205/4, 216A/1, 216A/5, 218/4 phr. 2, 219/4, 225/3 | 26.06.2008 02.09.2008 |
 | 77. n.t. : 29/1d, chap. VII du titre I, 37/1, 39/1, 176/1 | 26.06.2008 02.09.2008 |
@@ -2726,8 +2733,8 @@ Modifications :
 | 98. n. : (d. : 107/2c >> 107/2d) 107/2c, 107/4; n.t. : 107/2b, 107/3, 107A/1 | 27.05.2011 27.09.2011 |
 | 99. n. : (d. : 97/3-5 >> 97/4-6) 97/3; n.t. : 97/2 | 23.06.2011 30.08.2011 |
 | 100.  n.t. : rectification selon 7C/1, B 2 05 (200B/2b) | 21.02.2012 21.02.2012 |
-| 101.  n. : section 2A du chap. VII du titre III, 139; n.t. : section 2 du chap. VII du titre III, 137, 138 | 20.04.2012 16.06.2012 |
 |  | silgeneve, 45 |
+| 101.  n. : section 2A du chap. VII du titre III, 139; n.t. : section 2 du chap. VII du titre III, 137, 138 | 20.04.2012 16.06.2012 |
 | 102.  n.t. : 163, 164, 165, 166; a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E | 29.06.2012 15.09.2012 |
 | 103.  n.t. : rectification selon 7C/1, B 2 05 (41/3c, 103/6, 178/2, 189/7) | 04.03.2013 04.03.2013 |
 | 104.  n. : 234/2; n.t. : 120A, 121/1, 122/1, 123A, 216/2, 234 (note); a. : 119, 120 | 21.03.2013 01.06.2013 |
@@ -2751,10 +2758,10 @@ Modifications :
 | 122.  n. : (d. : 107A/2-4 >> 107A/3-5) 107A/2; n.t. : 107A/3 | 25.11.2016 28.01.2017 |
 | 123.  n. : 45B/3; n.t. : 45 | 17.03.2017 13.05.2017 |
 | 124.  n. : 152/2, 152/3, 152/4, 152/5, 234/5; n.t. : 152 (note) | 07.04.2017 03.06.2017 |
+|  | silgeneve, 46 |
 | 125.  n.t. : rectification selon 7C/1, B 2 05 (228A/7, 228A/8) | 15.04.2017 15.04.2017 |
 | 126.  a. : 173/2f (d. : 173/2g-h >> 173/2f-g) | 22.09.2017 18.11.2017 |
 | 127.  n. : (d. : 107/4-5 >> 107/5-6) 107/4, 107B | 22.09.2017 01.05.2018 |
-|  | silgeneve, 46 |
 | 128.  n.t. : 96, 106/2, 118, 134/4, 136, 137, 225/3; a. : 4 | 13.10.2017 09.12.2017 |
 | 129.  n.t. : 107A/5c | 27.04.2018 30.06.2018 |
 | 130.  n.t. : rectification selon 7C/1, B 2 05 (107/3b, 107/3c) | 15.11.2018 15.11.2018 |
@@ -2767,4 +2774,5 @@ Modifications :
 | 137.  n.t. : 133/2 | 26.06.2020 19.09.2020 |
 | 138.  n.t. : 200A/2c | 28.01.2021 27.03.2021 |
 | 139.  n.t. : 90 | 04.03.2021 01.05.2021 |
+| 140.  n. : 32/1h; n.t. : 32B/2 | 26.03.2021 22.05.2021 |
 |  | silgeneve, 47 |
