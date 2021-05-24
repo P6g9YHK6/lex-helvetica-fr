@@ -16,4 +16,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [213.15](213.15%20Arr%C3%AAt%C3%A9%20concernant%20les%20offices%20de%20consultation%20conjugale.md) | Arrêté concernant les offices de consultation conjugale |  | 1994-01-01 | 2013-08-01 |
+| [213.15](213.15%20Arr%C3%AAt%C3%A9%20concernant%20les%20offices%20de%20consultation%20conjugale.md) | Arrêté concernant les offices de consultation conjugale |  | 1994-01-01 | 2021-05-25 |
