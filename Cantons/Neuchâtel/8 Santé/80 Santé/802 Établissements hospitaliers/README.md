@@ -17,4 +17,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [802.4](802.4%20Loi%20sur%20le%20R%C3%A9seau%20hospitalier%20neuch%C3%A2telois%20%28LRHNe%29.md) | Loi sur le Réseau hospitalier neuchâtelois | LRHNe | 2005-08-24 | 2019-11-01 |
-| [802.6](802.6%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20surveillance%20et%20au%20financement%20des%20institutions%20prenant%20en%20charge%20des%20personnes%E2%80%A6.md) | Arrêté relatif à la surveillance et au financement des institutions prenant en charge des personnes sujettes à des conduites addictives et tributaires de soins |  | 1999-08-16 | 2017-06-01 |
+| [802.6](802.6%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20surveillance%20et%20au%20financement%20des%20institutions%20prenant%20en%20charge%20des%20personnes%E2%80%A6.md) | Arrêté relatif à la surveillance et au financement des institutions prenant en charge des personnes sujettes à des conduites addictives et tributaires de soins |  | 1999-08-16 | 2021-05-25 |
