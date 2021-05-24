@@ -9,6 +9,6 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [451.01](451.01%20Loi%20sur%20l%27encouragement%20des%20activit%C3%A9s%20culturelles%20%28LEAC%29.md) | Loi sur l'encouragement des activités culturelles | LEAC | 1996-01-01 | 2017-01-01 |
-| [451.03](451.03%20R%C3%A8glement%20du%20fonds%20pour%20l%27encouragement%20des%20activit%C3%A9s%20culturelles%20et%20artistiques.md) | Règlement du fonds pour l'encouragement des activités culturelles et artistiques |  | 1996-01-01 | 2013-11-27 |
-| [451.04](451.04%20R%C3%A8glement%20concernant%20l%27attribution%20du%20Prix%20de%20litt%C3%A9rature%20du%20canton%20de%20Neuch%C3%A2tel.md) | Règlement concernant l'attribution du Prix de littérature du canton de Neuchâtel |  | 1986-01-01 | 2013-08-01 |
+| [451.03](451.03%20R%C3%A8glement%20du%20fonds%20pour%20l%27encouragement%20des%20activit%C3%A9s%20culturelles%20et%20artistiques.md) | Règlement du fonds pour l'encouragement des activités culturelles et artistiques |  | 1996-01-01 | 2021-05-25 |
+| [451.04](451.04%20R%C3%A8glement%20concernant%20l%27attribution%20du%20Prix%20de%20litt%C3%A9rature%20du%20canton%20de%20Neuch%C3%A2tel.md) | Règlement concernant l'attribution du Prix de littérature du canton de Neuchâtel |  | 1986-01-01 | 2021-05-25 |
 | [451.07](451.07%20R%C3%A8glement%20de%20la%20sous-commission%20d%27%C3%A9valuation%20et%20de%20suivi%20des%20partenariats%20culturels.md) | Règlement de la sous-commission d'évaluation et de suivi des partenariats culturels |  | 2008-06-01 | 2013-11-20 |
