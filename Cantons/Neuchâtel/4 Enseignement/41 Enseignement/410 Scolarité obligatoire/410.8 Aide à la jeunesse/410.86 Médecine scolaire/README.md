@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [410.860](410.860%20Arr%C3%AAt%C3%A9%20concernant%20la%20m%C3%A9decine%20scolaire.md) | Arrêté concernant la médecine scolaire |  | 2005-01-01 | 2013-08-01 |
-| [410.860.14](410.860.14%20Arr%C3%AAt%C3%A9%20concernant%20la%20sant%C3%A9%20scolaire%20durant%20la%20scolarit%C3%A9.md) | Arrêté concernant la santé scolaire durant la scolarité |  | 2015-08-17 | 2015-08-17 |
+| [410.860.14](410.860.14%20Arr%C3%AAt%C3%A9%20concernant%20la%20sant%C3%A9%20scolaire%20durant%20la%20scolarit%C3%A9.md) | Arrêté concernant la santé scolaire durant la scolarité |  | 2015-08-17 | 2021-05-25 |
