@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
 
 ## Actes
 
@@ -17,7 +17,6 @@
 | [812.212.24](812.212.24%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20sur%20l%27autorisation%20simplifi%C3%A9e%E2%80%A6.md) | Ordonnance du 7 septembre 2018 de l'Institut suisse des produits thérapeutiques sur l'autorisation simplifiée et la procédure de déclaration des médicaments complémentaires et des phytomédicaments (Ordonnance sur les médicaments complémentaires et les phytomédicaments, OAMédcophy) | OAMédcophy | 2019-01-01 | 2019-01-01 ([RO 2018 3675](https://fedlex.data.admin.ch/eli/oc/2018/591)) |
 | [812.212.27](812.212.27%20Ordonnance%20sur%20les%20m%C3%A9dicaments%20v%C3%A9t%C3%A9rinaires%20%28OM%C3%A9dV%29.md) | Ordonnance du 18 août 2004 sur les médicaments vétérinaires (OMédV) | OMédv | 2004-09-01 | 2020-07-01 ([RO 2020 2441](https://fedlex.data.admin.ch/eli/oc/2020/459)) |
 | [812.212.5](812.212.5%20Ordonnance%20sur%20la%20publicit%C3%A9%20pour%20les%20m%C3%A9dicaments%20%28OPuM%29.md) | Ordonnance du 17 octobre 2001 sur la publicité pour les médicaments (OPuM) | OPuM | 2002-01-01 | 2020-01-01 ([RO 2019 1395](https://fedlex.data.admin.ch/eli/oc/2019/273)) |
-| [812.213](812.213%20Ordonnance%20sur%20les%20dispositifs%20m%C3%A9dicaux%20%28ODim%29%20%282001%29.md) | Ordonnance du 17 octobre 2001 sur les dispositifs médicaux (ODim) | ODim | 2002-01-01 | - |
 | [812.213](812.213%20Ordonnance%20sur%20les%20dispositifs%20m%C3%A9dicaux%20%28ODim%29.md) | Ordonnance du 1<sup>er</sup> juillet 2020 sur les dispositifs médicaux (ODim) | ODim | 2021-05-26 | 2021-05-26 ([RO 2021 260](https://fedlex.data.admin.ch/eli/oc/2021/260)) |
 | [812.213.6](812.213.6%20Ordonnance%20sur%20la%20liste%20des%20dispositifs%20m%C3%A9dicaux%20soumis%20%C3%A0%20ordonnance%20m%C3%A9dicale%20%28OLDimom%29.md) | Ordonnance du 22 juin 2006 sur la liste des dispositifs médicaux soumis à ordonnance médicale (OLDimom) | OLDimom | 2006-10-01 | 2006-10-01 ([RO 2006 3679](https://fedlex.data.admin.ch/eli/oc/2006/560)) |
 | [812.214.11](812.214.11%20Ordonnance%20de%20l%27Institut%20suisse%20des%20produits%20th%C3%A9rapeutiques%20concernant%20l%27%C3%A9diction%20de%20la%20pharmacop%C3%A9e%E2%80%A6.md) | Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées |  | 2002-01-01 | 2021-04-01 ([RO 2020 6447](https://fedlex.data.admin.ch/eli/oc/2020/1057)) |
