@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [913.1](913.1%20Loi%20sur%20la%20proc%C3%A9dure%20des%20am%C3%A9liorations%20fonci%C3%A8res%20et%20foresti%C3%A8res%20%28LPAF%29.md) | Loi sur la procédure des améliorations foncières et forestières | LPAF | 1998-01-01 | 2021-04-01 ([BE 21-017](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3829/pdf_file)) |
-| [913.111](913.111%20Ordonnance%20sur%20la%20proc%C3%A9dure%20des%20am%C3%A9liorations%20fonci%C3%A8res%20et%20foresti%C3%A8res%20%28OPAF%29.md) | Ordonnance sur la procédure des améliorations foncières et forestières | OPAF | 2006-01-01 | 2021-04-01 ([BE 21-017](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3829/pdf_file)) |
+| [913.111](913.111%20Ordonnance%20sur%20la%20proc%C3%A9dure%20des%20am%C3%A9liorations%20fonci%C3%A8res%20et%20foresti%C3%A8res%20%28OPAF%29.md) | Ordonnance sur la procédure des améliorations foncières et forestières | OPAF | 2006-01-01 | 2021-06-01 ([BE 21-039](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3875/pdf_file)) |
