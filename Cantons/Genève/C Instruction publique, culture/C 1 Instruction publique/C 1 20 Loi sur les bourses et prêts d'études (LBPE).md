@@ -4,15 +4,13 @@ nr: "C 1 20"
 title: "Loi sur les bourses et prêts d'études"
 short: "LBPE"
 link: "https://www.lexfind.ch/fe/de/tol/31007"
-version_date: "2020-07-04"
+version_date: "2021-06-01"
 type: "Loi"
 in_force_since: "2004-08-24"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur les bourses et prêts d'études (LBPE) 
+# Loi sur les bourses et prêts d'études (LBPE) 
 
 du 17 décembre 2009
 
@@ -62,13 +60,16 @@ L'octroi d'aides financières à la formation doit notamment :
 
 <sup>3</sup> Une personne en formation au sens de la présente loi est une personne qui suit une formation reconnue au sens de l’article 11 et est régulièrement inscrite dans un des établissements de formation reconnus selon l’article 12. Le statut de personne en formation est également reconnu à la personne qui, dans le cadre de sa formation et avec l’accord de l’établissement qu’elle fréquente, participe à un échange scolaire ou académique organisé par un autre établissement de formation reconnu.
 
+<sup>4</sup> Par établissements de formation à l’étranger, au sens de la présente loi, on entend les établissements situés dans un Etat membre de l’Union européenne ou de l’Association européenne de libre-échange ou au Royaume- Uni. Aucune limitation géographique ne s’applique :
+
+- a)  dans le cadre d’échanges scolaires ou académiques au sens de l’alinéa 3;
+- b)  aux établissements de formation reconnus par la Confédération.<sup>(9)</sup>
+
 ### Art. 5 Types d'aides financières <a id="art-5"></a>
 
 <sup>1</sup> Les aides financières sont accordées sous forme de bourses, de prêts ou de remboursement de taxes.
 
 <sup>2</sup> Demeurent réservés les cas qui, au sens de l'article 26, peuvent donner lieu à une conversion des prêts en bourses d'études.
-
-silgeneve, 1
 
 ### Art. 6 Collecte de données personnelles <a id="art-6"></a>
 
@@ -114,17 +115,18 @@ Des bourses et prêts peuvent être octroyés aux personnes qui remplissent les 
 
 2° les formations dispensées par les hautes écoles spécialisées (HES) aboutissant à un bachelor;<sup>(2)</sup>
 
-- e)  la reconversion en lien avec les évolutions structurelles du marché de l’emploi ou la conjoncture économique, ou rendue nécessaire pour des raisons de santé, pour autant qu’elle ne soit pas financée par une assurance sociale; dans un tel cas, peuvent également donner lieu à des bourses les formations visées à l’alinéa 2, lettres a, b et c.<sup>(8)</sup>
+- e)  la reconversion en lien avec les évolutions structurelles du marché de l’emploi ou la conjoncture économique, ou rendue nécessaire pour des raisons de santé, pour autant qu’elle ne soit pas financée par une assurance sociale; dans un tel cas, peuvent également donner lieu à des bourses les formations visées à l’alinéa 2, lettres a, b et c;<sup>(8)</sup>
+- f)   la deuxième formation professionnelle initiale de niveau secondaire II : 1° lorsqu’elle est d’un niveau supérieur à la première, telle que la formation menant à un certificat fédéral de capacité suite à l’obtention d’une attestation fédérale de formation professionnelle, ou
+
+2° lorsqu’elle permet, par une prolongation de la première formation professionnelle, d’obtenir un deuxième certificat fédéral de capacité dans la même filière.<sup>(9)</sup>
 
 <sup>2</sup> Peuvent donner droit à des prêts :
 
-- a)  la deuxième formation initiale de niveau secondaire II;
+- a)  la deuxième formation initiale de niveau secondaire II, à l’exception des situations visées à l’alinéa 1, lettre f, qui peuvent donner droit à des bourses;<sup>(9)</sup>
 - b)  les deuxièmes formations de niveau HES et universitaire aboutissant à un bachelor;<sup>(2)</sup>
 - c)  les études menant au premier master;<sup>(6)</sup>
 - d)  les études pour lesquelles les frais de formation dépassent largement les frais reconnus;
 - e)  les formations de niveau secondaire II ou tertiaire lorsque la personne en formation n'a pas droit à une bourse.
-
-silgeneve, 2
 
 <sup>3</sup> Ne donnent pas droit aux bourses ou aux prêts :
 
@@ -141,11 +143,9 @@ silgeneve, 2
 
 - a)  les établissements de formation publics en Suisse et à l'étranger;
 - b)  les entreprises publiques ou privées en Suisse qui sont autorisées à former des apprentis;
-- c)  les établissements de formation privés qui offrent des cours dans le cadre de professions ou de formations reconnues au plan fédéral, intercantonal ou cantonal, s'ils sont au bénéfice d'une autorisation.<sup>(1)</sup>
+- c)  les établissements de formation privés en Suisse et à l’étranger qui offrent des cours dans le cadre de professions ou de formations reconnues au plan fédéral, intercantonal ou cantonal, s’ils sont au bénéfice d’une autorisation.<sup>(9)</sup>
 
 <sup>2</sup> Les établissements de formation ne sont reconnus que s'ils délivrent un diplôme reconnu par le canton ou la Confédération.
-
-<sup>3</sup> Sur proposition du département de l'instruction publique, de la formation et de la jeunesse<sup>(7)</sup>, le Conseil d'Etat peut reconnaître d'autres établissements de formation, pour autant qu'ils puissent justifier d'une qualité de formation équivalente.
 
 ### Art. 13 Délai pour le dépôt de la demande <a id="art-13"></a>
 
@@ -161,6 +161,10 @@ Les demandes de bourses ou de prêts doivent être déposées au plus tard 6 moi
 
 <sup>4</sup> La durée des études pouvant donner droit à une aide financière est prolongée proportionnellement lorsque la formation ne peut être suivie qu'à temps partiel pour des raisons professionnelles, familiales ou de santé.
 
+<sup>5</sup> Dans le cadre de l’application de l’article 11, alinéa 1, lettre f, la durée de l’aide pour la deuxième formation professionnelle n’est pas diminuée par les années de formation financées antérieurement.<sup>(9)</sup>
+
+<sup>6</sup> La durée maximale de l’aide financière est déterminée dans le règlement d’application édicté par le Conseil d’Etat (ci-après : règlement).<sup>(9)</sup>
+
 ### Art. 15 Cercle des bénéficiaires <a id="art-15"></a>
 
 <sup>1</sup> Ont droit à des aides financières pour autant qu’elles soient domiciliées ou contribuables dans le canton de Genève :
@@ -168,7 +172,7 @@ Les demandes de bourses ou de prêts doivent être déposées au plus tard 6 moi
 - a)  les personnes de nationalité suisse;
 - b)  les personnes de nationalité suisse ou visées par l’Accord sur la libre circulation des personnes, du 21 juin 1999, et ses protocoles additionnels dont le répondant, frontalier, à savoir qui travaille à Genève et rentre quotidiennement à son domicile, est assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton de Genève;
 - c)  les personnes de nationalité suisse dont les parents vivent à l'étranger ou qui vivent à l'étranger sans leurs parents, pour des formations dispensées en Suisse, sauf si ces personnes y ont par principe droit en leur lieu de domicile étranger;
-- d)  les personnes de nationalité étrangère bénéficiaires d'un permis d'établissement (permis C) ou ayant leur domicile en Suisse depuis 5 ans et bénéficiant d'un permis de séjour (permis B);
+- d)  les personnes de nationalité étrangère bénéficiaires d’un permis d’établissement (permis C) ou ayant leur domicile légal en Suisse depuis 5 ans au moins;<sup>(9)</sup>
 - e)  les personnes réfugiées ou apatrides reconnues par la Suisse, et les citoyennes et citoyens d'Etats avec lesquels la Suisse a conclu des accords internationaux à ce sujet.
 
 <sup>2</sup> Les personnes séjournant en Suisse à des fins exclusives de formation n'ont pas droit à des aides financières.
@@ -178,10 +182,7 @@ Les demandes de bourses ou de prêts doivent être déposées au plus tard 6 moi
 <sup>1</sup> Le domicile légal est déterminé de la manière suivante :
 
 - a)  le domicile en matière d'aides à la formation se trouve dans le canton de Genève si les parents de la personne en formation y ont leur domicile légal ou si la dernière autorité tutélaire compétente y a son siège; l'alinéa 5 est réservé;
-- b)  lorsque les parents n'ont pas leur domicile civil dans le même canton, il est retenu le domicile civil de celui des deux parents qui exerce l'autorité parentale, le cas échéant le domicile du dernier détenteur de
-
-silgeneve, 3 l'autorité parentale et, lorsque celle-ci est exercée conjointement, le domicile du parent qui exerce principalement la garde de la personne en formation ou de celui qui l'a exercée en dernier;
-
+- b)  lorsque les parents n'ont pas leur domicile civil dans le même canton, il est retenu le domicile civil de celui des deux parents qui exerce l'autorité parentale, le cas échéant le domicile du dernier détenteur de l'autorité parentale et, lorsque celle-ci est exercée conjointement, le domicile du parent qui exerce principalement la garde de la personne en formation ou de celui qui l'a exercée en dernier;
 - c)  si la garde a été retirée aussi bien au père qu'à la mère, il est retenu le domicile de celui des parents qui doit pourvoir à l'entretien de la personne en formation de manière prépondérante et durable;
 - d)  en cas de séparation de fait, le canton de domicile du parent qui, dans les faits, exerce le droit de garde;
 - e)  en cas de décision judiciaire sur mesures provisoires, protectrices ou pré-protectrices de l'union conjugale, le canton de domicile du parent à qui le droit de garde a été attribué.
@@ -208,11 +209,21 @@ Une personne de moins de 25 ans ne peut pas bénéficier d’une bourse ou d’u
 
 <sup>2</sup> Le revenu déterminant est celui résultant de la loi sur le revenu déterminant unifié, du 19 mai 2005.<sup>(5)</sup>
 
-<sup>3</sup> Les revenus des parents sont pris en compte partiellement lorsque la personne en formation a atteint l'âge de 25 ans révolus et a achevé une première formation ou si la personne en formation a exercé une activité lucrative à plein temps pendant 4 ans. La part des revenus des parents est déterminée dans le règlement d'application édicté par le Conseil d'Etat (ci-après : règlement).
+<sup>3</sup> L’excédent des ressources du budget des parents est pris en compte partiellement lorsque la personne en formation a atteint l’âge de 25 ans révolus et qu’elle :
 
-<sup>4</sup> Si l’un des parents est tenu de verser à la personne en formation une pension alimentaire fixée par décision judiciaire, aucun budget n’est établi pour le parent débiteur.<sup>(1)</sup>
+- a)  a terminé une première formation donnant accès à un métier et était financièrement indépendante pendant 2 ans avant de commencer sa nouvelle formation; ou
+- b)  a exercé une activité lucrative à plein temps pendant 4 ans.<sup>(9)</sup>
 
-<sup>5</sup> L'assistance apportée à des proches faisant ménage commun avec la personne en formation est considérée comme une activité lucrative.<sup>(1)</sup>
+<sup>4</sup> Le Conseil d’Etat définit dans le règlement :
+
+- a)  la part de l’excédent des ressources du budget des parents prise en compte dans le cadre de l’application de l’alinéa 3;
+- b)  le montant du revenu que la personne en formation doit avoir réalisé dans le cadre de l’exercice d’une activité lucrative afin de remplir la condition de l’indépendance financière au sens de l’alinéa 3, lettre a.<sup>(9)</sup>
+
+<sup>5</sup> Les revenus des parents ne sont pas pris en compte lorsque la personne en formation a atteint l’âge de 30 ans révolus, qu’elle ne vit plus chez ses parents et remplit, immédiatement avant de commencer la formation pour laquelle elle demande une aide, les conditions figurant à l’alinéa 3, lettre a ou b.<sup>(9)</sup>
+
+<sup>6</sup> Si l’un des parents est tenu de verser à la personne en formation une pension alimentaire fixée par décision judiciaire, aucun budget n’est établi pour le parent débiteur.<sup>(9)</sup>
+
+<sup>7</sup> L'assistance apportée à des proches faisant ménage commun avec la personne en formation est considérée comme une activité lucrative.<sup>(9)</sup>
 
 ### Art. 19 Principes de calcul des aides financières <a id="art-19"></a>
 
@@ -222,8 +233,6 @@ Une personne de moins de 25 ans ne peut pas bénéficier d’une bourse ou d’u
 
 <sup>3</sup> Le calcul du découvert est établi à partir du budget des parents ou des personnes légalement tenues au financement de la personne en formation. Ce budget tient compte des revenus et des charges minimales pour couvrir les besoins essentiels.
 
-silgeneve, 4
-
 <sup>4</sup> Pour le calcul du budget de la personne en formation, il est pris en compte le revenu réalisé durant la formation après déduction d'une franchise dont le montant est fixé par le règlement, la pension alimentaire et les rentes versées par les assurances sociales et la fortune déclarée.
 
 ### Art. 20 Frais résultant de l'entretien et de la formation <a id="art-20"></a>
@@ -231,11 +240,11 @@ silgeneve, 4
 <sup>1</sup> Sont considérés comme frais résultant de l'entretien :
 
 - a)  un montant de base défini par le règlement;
-- b)  les frais de logement dans les limites des forfaits majorés de 20% définis par le règlement;<sup>(1)</sup>
+- b)  les frais de logement sur la base des forfaits par nombre de personnes définis dans le règlement;<sup>(9)</sup>
 - c)  les primes d'assurance-maladie obligatoire dans les limites des forfaits définis par le règlement;
 - d)  le supplément d'intégration par personne suivant une formation dans les limites des forfaits définis par le règlement;
 - e)  les impôts cantonaux tels qu'ils figurent dans les bordereaux établis par l'administration fiscale cantonale;
-- f)   les frais de déplacement et de repas tels qu'ils sont admis par l'administration fiscale cantonale.
+- f)   les frais de déplacement et de repas sur la base des forfaits définis dans le règlement.<sup>(9)</sup>
 
 <sup>2</sup> Sont considérés comme frais résultant de la formation les forfaits fixés par le règlement.
 
@@ -278,7 +287,10 @@ Le règlement fixe les conditions de paiement des intérêts et les modalités d
 
 ### Art. 26 Prêts convertibles <a id="art-26"></a>
 
-<sup>1</sup> En cas de réussite des études menant à la maîtrise, les prêts sont convertis en bourses d’études non remboursables.
+<sup>1</sup> Les prêts sont convertis en bourses d’études non remboursables :
+
+- a)  en cas de réussite des études menant à la maîtrise;
+- b)  en cas de deuxième formation de niveau secondaire II, lorsque la première formation a été achevée il y a plus de 10 ans.<sup>(9)</sup>
 
 <sup>2</sup> Le règlement peut prévoir d’autres exceptions.
 
@@ -287,8 +299,6 @@ Le règlement fixe les conditions de paiement des intérêts et les modalités d
 <sup>1</sup> La personne en formation qui bénéficie d'une aide financière à laquelle elle n'a pas droit doit la restituer sur la base d'une décision du service.
 
 <sup>2</sup> Les modalités de restitution tiennent compte des circonstances de chaque cas, notamment de la situation financière et de la bonne foi de la personne qui a reçu l'aide financière. Elles sont définies dans le règlement.
-
-silgeneve, 5
 
 <sup>3</sup> Les erreurs de calcul ou de transcription figurant dans une décision ou un prononcé entré en force peuvent, sur demande ou d'office, être corrigées dans le délai d'un an qui suit la notification par l'autorité qui les a commises.
 
@@ -306,7 +316,7 @@ silgeneve, 5
 
 ### Art. 29 Sanctions pénales <a id="art-29"></a>
 
-<sup>1</sup> A moins d'encourir une peine plus sévère en vertu du code pénal suisse, sera puni d’une amende pouvant s’élever jusqu’à 10 000 francs celui qui :
+<sup>1</sup> A moins d'encourir une peine plus sévère en vertu du code pénal suisse, du 21 décembre 1937, sera puni d’une amende pouvant s’élever jusqu’à 10 000 francs celui qui :
 
 - a)  étant astreint à donner des renseignements, en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
 - b)  par des renseignements faux ou incomplets ou de toute autre manière aura obtenu, pour lui-même ou pour autrui, une prestation indue.
@@ -346,16 +356,25 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 <sup>3</sup> Les demandes et les recours en suspens sont traités conformément au nouveau droit, sauf si l'ancien droit est plus favorable.
 
-### Art. 34<sup>(8)</sup> Evaluation <a id="art-34"></a>
+### Modifications du 29 janvier 2021
 
-La loi devra faire l’objet d’une évaluation chiffrée 5 ans après son entrée en force.
+<sup>4</sup> Les demandes d’aides financières concernant les années scolaires ayant débuté avant l’entrée en vigueur des modifications du 29 janvier 2021 et qui, au moment de l’entrée en vigueur de ces modifications, n’ont pas encore fait l’objet d’une décision définitive sont traitées en application de l’ancien droit.<sup>(9)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur 
+#### Art. 34<sup>(9)</sup> Evaluation <a id="art-34"></a>
 
-silgeneve, 6
+Les dispositions introduites par la loi 12445, du 28 février 2020, doivent faire l’objet d’une évaluation chiffrée 5 ans après leur entrée en force.
 
-### C 1 20 L sur les bourses et prêts 17.12.2009 01.06.2012 d’études 
+### Date Entrée en RSG Intitulé d'adoption vigueur C 1 20 L sur les bourses et prêts 17.12.2009 01.06.2012 d’études 
 
-Modifications : 1. n. : (d. : 18/4 >> 18/5) 18/4; 28.06.2013 05.10.2013 n.t. : 11/1b 1°, 11/2c, 12/1c, 20/1b 2. n.t. : 11/1d, 11/2b, 11/2c 29.08.2013 01.04.2014 3. n.t. : rectification selon 7C/1, B 2 05 09.09.2013 09.09.2013 (28/3, 29/3) 4. n.t. : rectification selon 7C/1, B 2 05 (6) 15.05.2014 15.05.2014 5. n.t. : 18/2 05.06.2014 06.09.2014 6. n.t. : rectification selon 216A/3a, B 1 01 23.01.2015 23.01.2015 (11/2c) 7. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (12/3, 29/2) 8. n. : 34; n.t. : 2/c, 11/1e, 17, 22/1, 22/4 28.02.2020 04.07.2020
+Modifications :
 
-silgeneve, 7
+- 1. n. : (d. : 18/4 >> 18/5) 18/4; 28.06.2013 05.10.2013 n.t. : 11/1b 1°, 11/2c, 12/1c, 20/1b
+- 2. n.t. : 11/1d, 11/2b, 11/2c 29.08.2013 01.04.2014
+- 3. n.t. : rectification selon 7C/1, B 2 05 09.09.2013 09.09.2013 (28/3, 29/3)
+- 4. n.t. : rectification selon 7C/1, B 2 05 (6) 15.05.2014 15.05.2014
+- 5. n.t. : 18/2 05.06.2014 06.09.2014
+- 6. n.t. : rectification selon 216A/3a, B 1 01 23.01.2015 23.01.2015 (11/2c)
+- 7. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (12/3, 29/2)
+- 8. n. : 34; n.t. : 2/c, 11/1e, 17, 22/1, 22/4 28.02.2020 04.07.2020
+- 9. n. : 4/4, 11/1f, 14/5, 14/6, (d. : 18/4-5 >> 29.01.2021 01.06.2021 18/6-7) 18/4, 18/5, 33/4; n.t. : 11/2a, 12/1c, 15/1d, 18/3, 20/1b, 20/1f, 26/1, 34;
+- a. : 12/3
