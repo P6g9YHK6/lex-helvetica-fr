@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [900.05.151220.3](900.05.151220.3%20D%C3%A9cret%20visant%20%C3%A0%20allouer%20un%20montant%20de%208%20millions%20de%20francs%20suisses%20au%20fonds%20de%20soutien%20%C3%A0%20l%27industrie%E2%80%A6.md) | Décret visant à allouer un montant de 8 millions de francs suisses au fonds de soutien à l'industrie en lien avec la pandémie coronavirus (COVID-19) et ses conséquences économiques |  | 2021-01-01 | 2021-01-01 |
 | [900.05.151220.4](900.05.151220.4%20D%C3%A9cret%20sur%20l%27aide%20%C3%A0%20la%20consommation%20et%20au%20commerce%20local%2C%20en%20faveur%20des%20secteurs%20%C3%A9conomiques%E2%80%A6%20%28COVID-19%29.md) | Décret sur l'aide à la consommation et au commerce local, en faveur des secteurs économiques durablement impactés par la crise économique liée au coronavirus (COVID-19) |  | 2020-12-01 | 2020-12-01 |
 | [900.05.151220.5](900.05.151220.5%20D%C3%A9cret%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%20du%20coronavirus%20%28COVID-19%29%E2%80%A6.md) | Décret sur les mesures économiques destinées à lutter contre les effets du coronavirus (COVID-19) par un soutien aux entreprises, dans des cas de rigueur |  | 2020-12-01 | 2020-12-15 |
+| [900.05.160321.1](900.05.160321.1%20D%C3%A9cret%20d%C3%A9rogeant%20aux%20d%C3%A9lais%20pr%C3%A9vus%20aux%20articles%2024%2C%20alin%C3%A9a%201bis%20et%2033%2C%20alin%C3%A9a%201%20de%20la%20loi%E2%80%A6.md) | Décret dérogeant aux délais prévus aux articles 24, alinéa 1bis et 33, alinéa 1 de la loi du 12 juin 2007 sur l'appui au développement économique et à l'article 13 du règlement sur le fonds de soutien à l'industrie du 25 novembre 2015 |  | 2021-06-01 | 2021-06-01 |
 | [900.05.2](900.05.2%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27appui%20au%20d%C3%A9veloppement%20%C3%A9conomique%20pour%20les%20aides%E2%80%A6%20%28RLADEPE%29.md) | Règlement d'application de la loi du 12 juin 2007 sur l'appui au développement économique pour les aides indirectes pour les prestations de services et les subventions aux projets d'entreprises | RLADEPE | 2017-01-01 | 2017-01-01 |
 | [900.05.230620.1](900.05.230620.1%20D%C3%A9cret%20sur%20le%20soutien%20aux%20start-up%20vaudoises%20en%20lien%20avec%20la%20pand%C3%A9mie%20du%20COVID-19%20et%20ses%E2%80%A6.md) | Décret sur le soutien aux start-up vaudoises en lien avec la pandémie du COVID-19 et ses conséquences économiques |  | 2020-09-01 | 2020-09-01 |
 | [900.05.251120.1](900.05.251120.1%20Arr%C3%AAt%C3%A9%20sur%20l%27aide%20aux%20%C3%A9tablissements%20contraints%20%C3%A0%20la%20fermeture%20au%20cours%20de%20la%20deuxi%C3%A8me%20vague%E2%80%A6%20%28COVID-19%29.md) | Arrêté sur l'aide aux établissements contraints à la fermeture au cours de la deuxième vague de coronavirus (COVID-19) |  | 2020-12-01 | 2020-12-01 |
