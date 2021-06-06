@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [818.101.28](818.101.28%20Ordonnance%20sur%20les%20mesures%20concernant%20les%20manifestations%20publiques%20d%E2%80%99importance%20supracantonale%E2%80%A6.md) | Ordonnance du 26 mai 2021 sur les mesures concernant les manifestations publiques d’importance supracantonale en lien avec l’épidémie de COVID-19 (Ordonnance COVID-19 manifestations publiques) |  | 2021-05-27 | 2021-05-27 ([RO 2021 299](https://fedlex.data.admin.ch/eli/oc/2021/299)) |
 | [818.101.32](818.101.32%20Ordonnance%20sur%20les%20laboratoires%20de%20microbiologie.md) | Ordonnance du 29 avril 2015 sur les laboratoires de microbiologie |  | 2016-01-01 | 2016-01-01 ([RO 2015 1497](https://fedlex.data.admin.ch/eli/oc/2015/299)) |
 | [818.102](818.102%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20bases%20l%C3%A9gales%20des%20ordonnances%20du%20Conseil%20f%C3%A9d%C3%A9ral%20visant%20%C3%A0%20surmonter%E2%80%A6%20%28Loi%20COVID-19%29.md) | Loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi COVID-19) |  | 2020-09-26 | 2021-04-01 ([RO 2020 5821](https://fedlex.data.admin.ch/eli/oc/2020/980)) |
+| [818.102.2](818.102.2%20Ordonnance%20sur%20les%20certificats%20attestant%20la%20vaccination%20contre%E2%80%A6%20%28Ordonnance%20COVID-19%20certificats%29.md) | Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats) |  | 2021-06-07 | 2021-06-07 ([RO 2021 325](https://fedlex.data.admin.ch/eli/oc/2021/325)) |
