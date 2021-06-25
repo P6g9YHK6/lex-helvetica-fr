@@ -4,15 +4,13 @@ nr: "F 1 50"
 title: "Loi sur l’organisation des établissements et le statut du personnel pénitentiaires"
 short: "LOPP"
 link: "https://www.lexfind.ch/fe/de/tol/31004"
-version_date: "2018-07-28"
+version_date: "2021-06-26"
 type: "Loi"
 in_force_since: "2001-12-22"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l’organisation des établissements et le statut du personnel pénitentiaires (LOPP) 
+# Loi sur l’organisation des établissements et le statut du personnel pénitentiaires (LOPP) 
 
 du 3 novembre 2016
 
@@ -65,8 +63,6 @@ Le personnel des établissements dépend hiérarchiquement de la direction gén�
 <sup>1</sup> Le directeur est chargé de la direction et de l’administration de l’établissement, conformément à la présente loi et aux instructions du département chargé de la sécurité (ci-après : département) et de la direction générale.
 
 <sup>2</sup> Il prend toutes mesures nécessaires au bon fonctionnement de l’établissement et à l’organisation du travail, selon les aptitudes et les besoins du personnel pénitentiaire.
-
-silgeneve, 1
 
 <sup>3</sup> Chaque établissement se dote d’un conseil de direction adapté à sa taille, lequel assiste le directeur dans l’accomplissement de ses tâches. Tout gardien-chef est membre de droit de ce conseil.
 
@@ -123,8 +119,6 @@ Les membres du personnel pénitentiaire doivent tout leur temps à leurs fonctio
 
 #### Art. 12 Activité hors service <a id="art-12"></a>
 
-silgeneve, 2
-
 <sup>1</sup> Les membres du personnel pénitentiaire ne peuvent exercer une activité incompatible avec la dignité de leur fonction ou qui peut porter préjudice à l’accomplissement de leurs devoirs de service.
 
 <sup>2</sup> Ils ne peuvent exercer aucune activité rémunérée sans l’autorisation du conseiller d’Etat chargé du département.
@@ -179,8 +173,6 @@ Les candidats doivent être de nationalité suisse ou titulaires d’un permis d
 <sup>7</sup> Des formations spécialisées sont dispensées en fonction des besoins du service et des souhaits de développement personnel des personnes concernées.
 
 <sup>8</sup> Les formations sont adaptées à l’accomplissement des diverses missions des agents de détention et tiennent compte de leur évolution et du contexte sécuritaire et pénitentiaire genevois.
-
-silgeneve, 3
 
 <sup>9</sup> Les alinéas 6 à 8 s’appliquent par analogie s’agissant du développement personnel des directeurs et de leurs suppléants.
 
@@ -237,8 +229,6 @@ Les agents de détention prêtent le serment suivant avant d’entrer en fonctio
 
 <sup>8</sup> La résiliation des rapports de service du directeur et de son suppléant est soumise à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, et à ses dispositions d’application.
 
-silgeneve, 4
-
 #### Art. 23 Mise à la retraite d’un membre du personnel pénitentiaire pour cause d’invalidité <a id="art-23"></a>
 
 <sup>1</sup> Tout membre du personnel pénitentiaire qui est devenu incapable en permanence de subvenir aux devoirs de sa charge ou d’une charge dans l’administration cantonale pour laquelle il est qualifié peut être mis à la retraite par le Conseil d’Etat pour cause d’invalidité. L’article 26, alinéa 3, de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997, s’applique par analogie.
@@ -290,8 +280,6 @@ silgeneve, 4
 
 <sup>2</sup> Sauf les cas de crime ou de délit, la dégradation pour une durée déterminée ou la révocation ne peut être prononcée sans qu’une enquête administrative, dont le membre du personnel pénitentiaire concerné est immédiatement informé, ait été ordonnée par le conseiller d’Etat chargé du département et sans que l’intéressé ait été entendu par ce magistrat.
 
-silgeneve, 5
-
 <sup>3</sup> Les résultats de l’enquête administrative et la sanction disciplinaire proposée sont communiqués à l’intéressé afin que ce dernier soit en mesure de présenter ses observations.
 
 <sup>4</sup> Dans les cas visés à l’alinéa 2, l’intéressé est informé dès l’ouverture de l’enquête administrative qu’il a le droit de se faire assister du conseil de son choix.
@@ -328,9 +316,9 @@ Le Conseil d’Etat détermine par règlement la nature et le montant des indemn
 
 <sup>2</sup> Sauf dispositions contraires, les agents de détention portent l’uniforme.
 
-### Art. 32 Caisse de prévoyance <a id="art-32"></a>
+### Art. 32<sup>(2)</sup> Caisse de prévoyance <a id="art-32"></a>
 
-Le personnel pénitentiaire est affilié à la Caisse de prévoyance de l’Etat de Genève (CPEG).
+Les membres du personnel pénitentiaire sont affiliés à la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires.
 
 ## Chapitre V Dispositions finales et transitoires
 
@@ -348,11 +336,9 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ### Art. 36 Dispositions transitoires <a id="art-36"></a>
 
-<sup>1</sup> La présente loi est applicable dès son entrée en vigueur au personnel pénitentiaire jusqu’alors soumis à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.
+<sup>1</sup> La loi sur l’organisation des établissements et le statut du personnel pénitentiaires, du 3 novembre 2016, est applicable dès son entrée en vigueur au personnel pénitentiaire jusqu’alors soumis à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.<sup>(2)</sup>
 
-<sup>2</sup> Le personnel pénitentiaire affilié à la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires (CP) au moment de l’entrée en vigueur de la présente loi a le libre choix de rester affilié à cette caisse ou de s’affilier à la Caisse de prévoyance de l’Etat de Genève (CPEG), tout frais de rachat ou de
-
-silgeneve, 6 rattrapage étant à la charge du membre du personnel concerné. Le Conseil d’Etat prévoit par voie réglementaire le délai dans lequel l’intéressé doit faire valoir son choix.
+<sup>2</sup> Le personnel pénitentiaire affilié à la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires (CP) au moment de l’entrée en vigueur de la présente loi a le libre choix de rester affilié à cette caisse ou de s’affilier à la Caisse de prévoyance de l’Etat de Genève (CPEG), tout frais de rachat ou de rattrapage étant à la charge du membre du personnel concerné. Le Conseil d’Etat prévoit par voie réglementaire le délai dans lequel l’intéressé doit faire valoir son choix.<sup>(2)</sup>
 
 <sup>3</sup> S’agissant de l’âge de la retraite fixé à l’article 15 de la présente loi, demeurent réservées les dispositions transitoires prévues dans la loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires, du 3 décembre 2010, ainsi que les dispositions transitoires prévues dans la loi sur la rente-pont AVS, du 3 octobre 2013.
 
@@ -374,11 +360,15 @@ silgeneve, 6 rattrapage étant à la charge du membre du personnel concerné. Le
 
 <sup>8</sup> Dès le 1<sup>er</sup> janvier 2019, à défaut de remplir les conditions posées à l’alinéa 6, les agents de détention ne bénéficient d’aucun droit à la prise en charge de l’assurance-maladie ni au versement d’une indemnité.<sup>(1)</sup>
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
+### Modification du 29 avril 2021
 
-03.11.2016 01.03.2017 F 1 50         L sur l’organisation des établissements et le statut du personnel pénitentiaires Modifications :
+<sup>9</sup> Le personnel pénitentiaire affilié à la Caisse de prévoyance de l’Etat de Genève (CPEG) au moment de l’entrée en vigueur de la loi modifiant la loi sur l'organisation des établissements et le statut du personnel pénitentiaires, du 29 avril 2021, a le libre choix de rester affilié à cette caisse ou de s’affilier à la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires (CP), tout éventuel frais de rachat ou de rattrapage prévu par la loi sur la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires (LCPFP) et la loi concernant un pont-retraite en faveur du personnel assuré par la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires (LPRCP) étant à la charge du membre du personnel concerné. Le Conseil d’Etat prévoit par voie réglementaire le délai dans lequel l’intéressé doit faire valoir son choix.<sup>(2)</sup>
 
-| 1.  n. : 36/6, 36/7, 36/8 | 25.05.2018 | 28.07.2018 |
-|---|---|---|
+<sup>10</sup> Les articles 15 et 32 de la présente loi ne sont pas applicables aux membres du personnel pénitentiaire, qui demeurent affiliés à la Caisse de prévoyance de l’Etat de Genève (CPEG), conformément à l’alinéa 9.<sup>(2)</sup>
 
-silgeneve, 7
+### Date Entrée en RSG Intitulé d'adoption vigueur F 1 50 L sur l’organisation des 03.11.2016 01.03.2017 établissements et le statut du personnel pénitentiaires 
+
+Modifications :
+
+- 1. n. : 36/6, 36/7, 36/8 25.05.2018 28.07.2018
+- 2. n. : 36/9, 36/10; n.t. : 32, 36/1, 36/2 29.04.2021 26.06.2021
