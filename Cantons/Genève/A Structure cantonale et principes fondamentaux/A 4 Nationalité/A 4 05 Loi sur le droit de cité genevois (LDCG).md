@@ -4,15 +4,13 @@ nr: "A 4 05"
 title: "Loi sur le droit de cité genevois"
 short: "LDCG"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2020-05-12"
+version_date: "2021-06-26"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la nationalité genevoise (LNat) 
+# Loi sur la nationalité genevoise (LNat) 
 
 du 13 mars 1992
 
@@ -37,9 +35,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - b)  par décision de l’autorité cantonale;
 - c)  par décision de l’autorité fédérale.
 
-## Titre II Acquisition de la nationalité genevoise
-
-## Chapitre I Acquisition par le seul effet de la loi
+## Titre II Acquisition de la nationalité genevoise Chapitre I Acquisition par le seul effet de la loi 
 
 ### Art. 2<sup>(13)</sup> Enfant <a id="art-2"></a>
 
@@ -66,8 +62,6 @@ L’acquisition de la nationalité genevoise et de la nationalité suisse par le
 <sup>3</sup> Il a le choix entre sa commune de domicile, l’une de celles où il a résidé précédemment ou la commune d’origine de son conjoint, respectivement de son partenaire enregistré, genevois.<sup>(7)</sup>
 
 ### Art. 6<sup>(6)</sup> Conjoint, partenaire enregistré et enfants<sup>(7)</sup> <a id="art-6"></a>
-
-silgeneve, 1
 
 <sup>1</sup> Lorsque la requête émane d’un Confédéré marié ou lié par un partenariat enregistré, celle-ci n’inclut le conjoint, respectivement le partenaire enregistré, que si ce dernier y consent par écrit.<sup>(7)</sup>
 
@@ -131,8 +125,6 @@ Le candidat étranger doit en outre remplir les conditions suivantes :
 
 ### Art. 14 Enquête <a id="art-14"></a>
 
-silgeneve, 2
-
 <sup>1</sup> Le Conseil d’Etat délègue au département chargé d’appliquer la présente loi la compétence de procéder à une enquête sur la personnalité du candidat et sur celle des membres de sa famille; il s’assure notamment que les conditions fixées à l’article 12 de la présente loi sont remplies.
 
 <sup>2</sup> Il peut déléguer cette tâche à la commune dans laquelle la demande de naturalisation est présentée si celleci le souhaite.
@@ -188,8 +180,6 @@ La commune dont le préavis n'a pas été suivi par le Conseil d'Etat peut recou
 <sup>2</sup> Cet émolument est exigible au moment de l’introduction de la demande et reste acquis à l’Etat quelle que soit la décision prise au sujet de la requête.
 
 <sup>3</sup> Le règlement d’application de la présente loi fixe, conformément au principe de la couverture des frais générés par les différents types de procédure, un émolument pour les candidats de moins de 25 ans (procédure allégée), un émolument pour les candidats de plus de 25 ans (procédure individuelle) et un émolument pour les couples (procédure pour couple), ainsi qu’un émolument par enfant compris dans les différents types de procédure.
-
-silgeneve, 3
 
 ### Art. 23<sup>(1)</sup> <a id="art-23"></a>
 
@@ -252,8 +242,6 @@ La réintégration dans la nationalité genevoise est accordée gratuitement en 
 
 ## Effets
 
-silgeneve, 4
-
 <sup>3</sup> L’acquisition de la bourgeoisie d’honneur prend effet à la date de l’entrée en vigueur de la loi votée par le Grand Conseil.
 
 ## Chapitre III Décision de l’autorité fédérale
@@ -268,9 +256,7 @@ silgeneve, 4
 
 <sup>2</sup> L’acquisition de la nationalité suisse et genevoise prend effet à la date de la décision d’admission de l’autorité fédérale.
 
-## Titre III Perte de la nationalité genevoise
-
-## Chapitre I Perte par le seul effet de la loi
+## Titre III Perte de la nationalité genevoise Chapitre I Perte par le seul effet de la loi 
 
 ### Art. 32 Par changement d’état <a id="art-32"></a>
 
@@ -318,8 +304,6 @@ silgeneve, 4
 ### Art. 34 Procédure <a id="art-34"></a>
 
 <sup>1</sup> La demande de libération des liens de la nationalité genevoise est adressée au Conseil d’Etat; ce dernier en donne connaissance à la commune d’origine du candidat.
-
-silgeneve, 5
 
 <sup>2</sup> Si le Conseil d’Etat estime, après avoir fait procéder à une enquête, que la demande peut être acceptée, il établit un acte de libération des liens de la nationalité genevoise mentionnant toutes les personnes comprises dans sa décision.
 
@@ -376,8 +360,6 @@ La perte de la nationalité genevoise prend effet :
 - d)  à la date de la décision de l’autorité fédérale, pour l’étranger à qui la nationalité genevoise a été retirée en vertu des articles 37 ou 38 de la présente loi.
 
 ## Titre IV Acquisition et perte du droit de cité communal
-
-silgeneve, 6
 
 ## Chapitre I Acquisition d’un nouveau droit de cité communal
 
@@ -440,8 +422,6 @@ Le citoyen genevois peut, s’il conserve au moins un droit de cité communal, d
 
 <sup>2</sup> Le citoyen genevois mineur qui présente une demande de libération de droit de cité communal doit produire l’assentiment de son représentant légal.
 
-silgeneve, 7
-
 ### Art. 51 Décision <a id="art-51"></a>
 
 <sup>1</sup> Le conseil administratif ou le maire libère le requérant, de même que ses enfants mineurs et son conjoint ou son partenaire enregistré, sous réserve de l’accord formel de celui-ci, de son droit de cité communal.<sup>(7)</sup>
@@ -496,21 +476,14 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Art. 58<sup>(15)</sup> Dérogation temporaire aux articles 24 et 25, alinéa 3 <a id="art-58"></a>
 
-<sup>1</sup> En raison de la situation sanitaire et des prescriptions en matière d’hygiène et de distance sociale en vue de contenir et d'atténuer l’épidémie du coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars 2020, il peut être dérogé, jusqu’au 30 juin 2021, à la prestation de serment publique, notamment en procédant par écrit à l’engagement solennel prévu à l’article 24.
+<sup>1</sup> En raison de la situation sanitaire et des prescriptions en matière d’hygiène et de distance sociale en vue de contenir et d’atténuer l’épidémie du coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars 2020, il peut être dérogé, jusqu’au 30 juin 2022, à la prestation de serment publique, notamment en procédant par écrit à l’engagement solennel prévu à l’article 24.<sup>(16)</sup>
 
 <sup>2</sup> En dérogation à l’article 25, alinéa 3, l’acquisition de la nationalité genevoise intervient à la date à laquelle le Conseil d’Etat prend acte de l’engagement écrit.
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur A 4 05 L sur la nationalité genevoise 13.03.1992 21.07.1992 
 
-Modifications :
-
-- 1. a. : 23 16.12.1994 11.02.1995
-- 2. n.t. : 22/3 18.12.1997 07.02.1998
-
-silgeneve, 8 3. n.t. : 6/3-4, 9/1, 15, 16/3, 18/1, 19, 20/1, 23.01.1998 21.03.1998 21, 22/1;
+Modifications : 1. a. : 23 16.12.1994 11.02.1995 2. n.t. : 22/3 18.12.1997 07.02.1998 3. n.t. : 6/3-4, 9/1, 15, 16/3, 18/1, 19, 20/1, 23.01.1998 21.03.1998 21, 22/1;
 
 - a. : 16/4 4. n. : (d. : 16/2-4 >> 16/3-5) 16/2; 14.05.1998 11.07.1998 n.t. : 16/1, 16/3 5. n. : 53A, chap. II du titre V >> titre VI; 11.06.1999 01.01.2000 n.t. : titre V 6. n. : (d. : 8 >> 9) 8; 31.08.2000 28.10.2000 n.t. : 5-7, 11/2, 22;
 - a. : 9 7. n.t. : 5/1, 5/3, 6 (note), 6/1, 9 phr. 1, 24 24.01.2008 01.07.2008 phr. 1, 40/b, 41 (note), 41/1, 51/1, 53/1 8. n.t. : 15, 18/1, 19, titre V; 18.09.2008 01.01.2009 a. : 17, 20, 21, 46/2, chap. I du titre V, 53A 9. n.t. : 11/3 21.03.2013 18.05.2013 10. n.t. : rectification selon 7C/1, B 2 05 (45, 15.05.2014 15.05.2014 52) 11. n.t. : 12/f 23.01.2015 21.03.2015 12. n.t. : 18/4, 22; a. : 18/2 27.01.2017 01.06.2017 13. n. : 18/2; 24.11.2017 04.04.2018 n.t. : 1/1b, 2, 4/1, 11/2, 11/3, 12/b, 35, 36/3, 37;
-- a. : 3 14. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (34/3a, 34/3b, 45, 52) 15. n. : 58 12.05.2020 12.05.2020
-
-silgeneve, 9
+- a. : 3 14. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (34/3a, 34/3b, 45, 52) 15. n. : 58 12.05.2020 12.05.2020 16. n.t. : 58/1 29.04.2021 26.06.2021
