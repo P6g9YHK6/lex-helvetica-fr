@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2020-12-19"
+version_date: "2021-06-26"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -970,6 +970,14 @@ silgeneve, 16
 
 <sup>9</sup> Si le délai expire un samedi, un dimanche ou un jour férié, l’échéance est reportée au prochain jour ouvrable.<sup>(74)</sup>
 
+###### Art. 89A<sup>(81)</sup> Prolongation des délais <a id="art-89a"></a>
+
+<sup>1</sup> Lorsque la situation du canton ou des mesures temporaires exceptionnelles de droit fédéral ou cantonal entravent notablement la récolte de signatures, le Conseil d’Etat peut prolonger ou suspendre les délais de récolte de signatures à l’appui de demandes de référendum ou d’initiative en matière cantonale et communale.
+
+<sup>2</sup> Les délais référendaires s’écoulent normalement pour les lois en l’absence de référendums effectivement annoncés contre elles au sens de l’article 86, alinéa 1, lettre a, de la présente loi.
+
+<sup>3</sup> La prolongation ou la suspension des délais ne peut dépasser une durée de deux mois; au-delà de ce délai une nouvelle décision doit le cas échéant être prise.
+
 ###### Art. 90 Nullité <a id="art-90"></a>
 
 L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 entraîne la nullité du référendum ou de l’initiative.
@@ -1016,6 +1024,8 @@ L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 
 
 <sup>4</sup> La décision du Conseil d’Etat est publiée dans la Feuille d’avis officielle.
 
+silgeneve, 17
+
 ###### Art. 92B<sup>(53)</sup> Examen de la validité de l’initiative populaire communale <a id="art-92b"></a>
 
 <sup>1</sup> Le Conseil d’Etat se prononce sur la validité de l’initiative populaire communale au plus tard 4 mois après la constatation de son aboutissement.
@@ -1025,8 +1035,6 @@ L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 
 <sup>3</sup> La décision du Conseil d’Etat est publiée dans la Feuille d’avis officielle.
 
 ###### Art. 93 Clause de retrait <a id="art-93"></a>
-
-silgeneve, 17
 
 <sup>1</sup> L’initiative peut être retirée en tout temps, mais au plus tard 30 jours après la publication ou l’affichage de la décision définitive du Grand Conseil ou du Conseil municipal sur sa prise en considération et l’adoption éventuellement d’un contreprojet.<sup>(12)</sup>
 
@@ -1078,6 +1086,8 @@ En cas d’égalité des suffrages, il est procédé à un tirage au sort public
 
 <sup>2</sup> Une élection complémentaire n'est pas organisée si la vacance se produit dans les 6 mois qui précèdent la date de l'élection générale. L'article 119 est réservé.<sup>(72)</sup>
 
+silgeneve, 18
+
 #### Section 2 Types d’élections majoritaires
 
 ##### § 1 Conseil des Etats <a id="art-1-3"></a>
@@ -1085,8 +1095,6 @@ En cas d’égalité des suffrages, il est procédé à un tirage au sort public
 ##### Art. 101<sup>(53)</sup> Conseil des Etats <a id="art-101"></a>
 
 L’élection des conseillers aux Etats a lieu conformément aux articles 52 et 55 de la constitution de la République et canton de Genève, du 14 octobre 2012, le même jour que l’élection au Conseil national.
-
-silgeneve, 18
 
 ##### § 2 Conseil d’Etat <a id="art-2-3"></a>
 
@@ -1140,13 +1148,13 @@ L’élection des maires et des adjoints se fait sur le même bulletin qui préc
 
 ###### Art. 116<sup>(23)</sup> Conditions <a id="art-116"></a>
 
-<sup>1</sup> Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire, du 26 septembre 2010<sup>(44)</sup>. L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des prud’hommes.
+<sup>1</sup> Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire, du 26 septembre 2010<sup>(44)</sup>. L’article 24,
+
+silgeneve, 19 alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des prud’hommes.
 
 <sup>2</sup> Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le siège vacant.
 
 ###### Art. 116A<sup>(57)</sup> Préavis <a id="art-116a"></a>
-
-silgeneve, 19
 
 <sup>1</sup> Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature, conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. Le préavis doit avoir été délivré au cours des 12 mois précédant le dépôt de la candidature.
 
@@ -1196,14 +1204,14 @@ silgeneve, 19
 
 <sup>1</sup> Sont éligibles les employeurs et salariés, désignés comme tels par les organisations professionnelles :
 
+silgeneve, 20
+
 - a)  de nationalité suisse, âgés de 18 ans révolus, exerçant depuis 1 an au moins leur activité professionnelle dans le canton ou, pour les personnes sans emploi au moment du dépôt de la candidature, ayant exercé en dernier lieu leur activité professionnelle dans le canton pendant 1 an au moins;
 - b)  de nationalité étrangère ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton.
 
 <sup>2</sup> L’exercice effectif d’une activité en tant qu’employeur ou salarié, de même que le caractère privé ou public du rapport de travail, n’ont pas d’incidence sur l’éligibilité.
 
 ###### Art. 122<sup>(73)</sup> Mode d’élection <a id="art-122"></a>
-
-silgeneve, 20
 
 <sup>1</sup> Les groupes professionnels sont composés chacun de 15 à 45 juges prud’hommes employeurs et d’un nombre égal de juges prud’hommes salariés.
 
@@ -1256,13 +1264,13 @@ Les bulletins peuvent contenir moins de noms qu’il n’y a de personnes à él
 
 <sup>2</sup> Le bulletin doit contenir le nom d’un candidat au moins.
 
+silgeneve, 21
+
 ###### Art. 127A<sup>(73)</sup> Election des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes  <a id="art-127a"></a>
 
 <sup>1</sup> Les juges conciliateurs et les juges conciliateurs-assesseurs du Tribunal des prud’hommes sont élus par le Grand Conseil, selon le même mode que les juges prud’hommes, sur la base d’une liste de candidats établie en commun par les partenaires sociaux, pour la même durée que les juges prud’hommes.
 
 <sup>2</sup> Neuf mois avant les élections générales des juges prud’hommes, la commission de gestion du pouvoir judiciaire fixe le nombre des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes à élire, après consultation de la présidence du Tribunal des prud’hommes et des partenaires sociaux. Elle en informe le Grand Conseil et le Conseil d’Etat.
-
-silgeneve, 21
 
 ###### Art. 128<sup>(17)</sup> Dépouillement <a id="art-128"></a>
 
@@ -1310,6 +1318,8 @@ Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de
 
 #### Section 1 Système proportionnel applicable aux élections cantonales et municipales
 
+silgeneve, 22
+
 ##### Art. 149 Listes <a id="art-149"></a>
 
 <sup>1</sup> Les listes doivent porter les noms de :
@@ -1322,8 +1332,6 @@ Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de
 ##### Art. 150 Option <a id="art-150"></a>
 
 <sup>1</sup> Si un candidat est proposé sur plusieurs listes, il doit opter pour l’une d’elles. Il est alors attribué à la liste qu’il a choisie et son nom est éliminé de toutes les autres listes.
-
-silgeneve, 22
 
 <sup>2</sup> L’option du candidat doit intervenir au plus tard 24 heures après l’expiration du délai de dépôt des listes. A défaut d’option, la chancellerie d’Etat tire au sort la liste sur laquelle le candidat doit figurer.
 
@@ -1373,7 +1381,9 @@ Chaque liste admise à la répartition reçoit autant de sièges que le nombre �
 
 ###### Art. 161 Deuxième répartition <a id="art-161"></a>
 
-<sup>1</sup> Lorsque la répartition des suffrages ne permet pas d’attribuer tous les sièges à pourvoir, on divise le nombre de suffrages de chaque liste par le nombre de sièges qu’elle a déjà obtenus, augmenté d’une unité; le siège est attribué à la liste qui a ainsi obtenu le quotient le plus élevé. On procède de même tant qu’il reste des sièges disponibles.
+<sup>1</sup> Lorsque la répartition des suffrages ne permet pas d’attribuer tous les sièges à pourvoir, on divise le nombre de suffrages de chaque liste par le nombre de sièges qu’elle a déjà obtenus, augmenté d’une unité; le siège est
+
+silgeneve, 23 attribué à la liste qui a ainsi obtenu le quotient le plus élevé. On procède de même tant qu’il reste des sièges disponibles.
 
 <sup>2</sup> En cas d’égalité de quotient, le siège est attribué à la liste ayant obtenu le plus grand nombre de suffrages de liste; s’il y a égalité, il est procédé à un tirage au sort par les soins de la chancellerie d’Etat.
 
@@ -1384,8 +1394,6 @@ Chaque liste admise à la répartition reçoit autant de sièges que le nombre �
 <sup>2</sup> Pour la répartition des sièges, le groupe est considéré comme une seule liste; les sièges qui lui sont attribués sont ensuite répartis entre les listes qui le composent, conformément aux articles 160 et 161.
 
 ###### Art. 163 Elus <a id="art-163"></a>
-
-silgeneve, 23
 
 <sup>1</sup> Lorsque le nombre de sièges auquel chaque liste a droit est connu, les candidats de cette liste qui ont réuni le plus grand nombre de suffrages sont proclamés élus.
 
@@ -1439,6 +1447,8 @@ Le Grand Conseil prononce d’office la démission d’un député qui se trouve
 
 ##### § 3<sup>(53)</sup> Conseillers municipaux <a id="art-3-3"></a>
 
+silgeneve, 24
+
 ##### Art. 171<sup>(53)</sup> Mode et date <a id="art-171"></a>
 
 L’élection des membres des conseils municipaux a lieu, conformément aux articles 54 et 140 de la constitution de la République et canton de Genève, du 14 octobre 2012, et à la loi sur l’administration des communes, du 13 avril 1984, au cours de la période allant du 1<sup>er</sup> mars au 30 avril.
@@ -1448,8 +1458,6 @@ L’élection des membres des conseils municipaux a lieu, conformément aux arti
 <sup>1</sup> Les conseillers municipaux doivent être choisis parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.<sup>(67)</sup>
 
 <sup>2</sup> Les conseillers d’Etat et le chancelier ne sont pas éligibles.
-
-silgeneve, 24
 
 <sup>3</sup> Les conseillers municipaux sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans la commune où ils ont été élus ou lorsqu’ils ont accepté les fonctions de conseiller administratif ou de maire.
 
@@ -1503,13 +1511,13 @@ Si l’examen du recours nécessite un nouveau dépouillement, l’ouverture des
 
 #### Chapitre II<sup>(46)</sup> Sanctions pénales et administratives
 
+silgeneve, 25
+
 #### Section 1<sup>(46)</sup> Sanctions pénales
 
 ##### Art. 183 Dispositions générales <a id="art-183"></a>
 
-Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal, quiconque :<sup>(38)</sup> a)  concernant l’exercice du droit de vote : 1° se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur, 2° biffe frauduleusement le nom d’un électeur sur les registres électoraux,<sup>(9)</sup> 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il connaît la fausseté, 4° valide sans droit un bulletin électronique,<sup>(38)</sup>
-
-silgeneve, 25 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité, 6° vote plus d’une fois dans une même opération électorale;
+Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal, quiconque :<sup>(38)</sup> a)  concernant l’exercice du droit de vote : 1° se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur, 2° biffe frauduleusement le nom d’un électeur sur les registres électoraux,<sup>(9)</sup> 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il connaît la fausseté, 4° valide sans droit un bulletin électronique,<sup>(38)</sup> 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité, 6° vote plus d’une fois dans une même opération électorale;
 
 - b) <sup>(9)</sup>
 - c)  concernant le bulletin : 1° reproduit sans droit ou contrefait un bulletin, 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait, 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne,<sup>(9)</sup> 4° distribue des bulletins de vote dans les locaux de vote, 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
@@ -1549,6 +1557,8 @@ La complicité est punissable.<sup>(33)</sup>
 
 ##### Art. 188 Dérogation <a id="art-188"></a>
 
+silgeneve, 26
+
 <sup>1</sup> En matière cantonale ou communale, le Conseil d’Etat peut, en accord avec les communes intéressées, déroger de manière limitée et à titre exceptionnel aux dispositions de la présente loi fixant les méthodes d’exercice des droits politiques et de dépouillement, afin de procéder à des tests en vue d’adapter l’exercice de ces droits aux possibilités offertes par la technique.
 
 <sup>2</sup> Les opérations électorales conduites en application de la présente disposition sont soumises au contrôle de la commission électorale centrale, en application des articles 75A à 75C.<sup>(72)</sup>
@@ -1558,8 +1568,6 @@ La complicité est punissable.<sup>(33)</sup>
 Le Conseil d’Etat est chargé d’édicter les dispositions d’exécution de la présente loi.
 
 ##### Art. 189A<sup>(38)</sup> Evaluation <a id="art-189a"></a>
-
-silgeneve, 26
 
 <sup>1</sup> Les effets de l'introduction du vote électronique sont évalués, dès l'écoulement de 3 ans à partir de l'entrée en vigueur de la loi, par une instance extérieure désignée par le Conseil d'Etat.
 
@@ -1601,19 +1609,15 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 <sup>8</sup> Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs du Tribunal des prud’hommes apportées par la loi précitée ne sont pas applicables aux conciliateurs et aux conciliateursassesseurs en activité lors de son entrée en vigueur.<sup>(73)</sup>
 
-#### Date Entrée en RSG Intitulé d'adoption vigueur A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
+#### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-- a. approuvée par le Conseil fédéral le 17.03.1993
+silgeneve, 27
 
-Modifications :
+#### A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
 
-- 1. n.t. : 2/d 16.09.1983 01.01.1984
-- 2. a. : 169 17.01.1985 16.03.1985
-- 3. n.t. : 180/2 12.09.1985 01.01.1986
-- 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146
-- 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992
+a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
 
-silgeneve, 27 6. n.t. : 123/1, 124/1-2 24.02.1993 25.05.1993 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2-3) 9. n. : 31/3, 66/3-4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1-2, 6, 8-14, 17-18, 20-21, 22/1, 23, 24/1, 24/3-4, 25, 27-29, 30/1, 30/3, 32-34, 40-43, 45/3, 48, 50/b, 51/3- 5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f-g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3-4, 82-83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111-112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
+1\. n.t. : 2/d 16.09.1983 01.01.1984 2. a. : 169 17.01.1985 16.03.1985 3. n.t. : 180/2 12.09.1985 01.01.1986 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992 6. n.t. : 123/1, 124/1-2 24.02.1993 25.05.1993 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2-3) 9. n. : 31/3, 66/3-4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1-2, 6, 8-14, 17-18, 20-21, 22/1, 23, 24/1, 24/3-4, 25, 27-29, 30/1, 30/3, 32-34, 40-43, 45/3, 48, 50/b, 51/3- 5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f-g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3-4, 82-83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111-112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
 
 - a. : 2, 4, 7, 16, 35, 44, 46-47, 49/2, 59/3, 60, 61/2-3, 68-70, 71/3, 97, 157, 174, 183/a 4°, 183/a 7°, 183/b
 
@@ -1625,9 +1629,9 @@ silgeneve, 27 6. n.t. : 123/1, 124/1-2 24.02.1993 25.05.1993 7. n.t. : 86/1d, 93
 
 - a. : 141-148
 
-18\. n.t. : 180 11.06.1999 01.01.2000 19. n. : 29A 24.06.1999 21.08.1999 20. n.t. : 52-54 14.04.2000 10.06.2000 21. n.t. : 51/2, 55; a. : 51/3-5 14.04.2000 10.06.2000 22. n. : 66/5, 67/3-4; n.t. : 57 01.12.2000 22.01.2001 23. n. : (d. : 24/5 >> 24/8) 24/5-7; 23.03.2001 19.05.2001 n.t. : 24/4, 54/4, 116 24. n. : titre V, 192, n.t. : 62/1 30.08.2001 01.01.2002 25. n.t. : 72 05.10.2001 01.03.2002 26. n. : (d. : 30/2-3 >> 30/5-6) 30/2-4; 29.11.2001 01.02.2002 n.t. : 30/1 27. n.t. : 117/1 25.01.2002 23.03.2002 28. n.t. : 103/2 26.04.2002 22.06.2002 29. n.t. : 4°cons., 119/1; 20.09.2002 16.11.2002 a. : chap. IV du titre II, 178 30. n. : (d. : 119/3 >> 119/4) 119/3 14.11.2003 30.12.2003 31. n. : § 7, 141, 142, 143 10.06.2005 26.01.2006 32. n.t. : 3 27.01.2006 25.03.2006 33. n.t. : 183 phr. 1, 184/1, 185/1, 186; 17.11.2006 27.01.2007 a. : 187 34. n.t. : rectification selon 7C/1, B 2 05 20.02.2007 20.02.2007 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e) 35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3; 14.06.2007 28.08.2007 n.t. : 53/1 36. n.t. : 119/1 30.11.2007 29.01.2008
+18\. n.t. : 180 11.06.1999 01.01.2000 19. n. : 29A 24.06.1999 21.08.1999 20. n.t. : 52-54 14.04.2000 10.06.2000 21. n.t. : 51/2, 55; a. : 51/3-5 14.04.2000 10.06.2000 22. n. : 66/5, 67/3-4; n.t. : 57 01.12.2000 22.01.2001 23. n. : (d. : 24/5 >> 24/8) 24/5-7; 23.03.2001 19.05.2001 n.t. : 24/4, 54/4, 116 24. n. : titre V, 192, n.t. : 62/1 30.08.2001 01.01.2002 25. n.t. : 72 05.10.2001 01.03.2002 26. n. : (d. : 30/2-3 >> 30/5-6) 30/2-4; 29.11.2001 01.02.2002 n.t. : 30/1 27. n.t. : 117/1 25.01.2002 23.03.2002 28. n.t. : 103/2 26.04.2002 22.06.2002 29. n.t. : 4°cons., 119/1; 20.09.2002 16.11.2002 a. : chap. IV du titre II, 178 30. n. : (d. : 119/3 >> 119/4) 119/3 14.11.2003 30.12.2003 31. n. : § 7, 141, 142, 143 10.06.2005 26.01.2006
 
-silgeneve, 28 37. n.t. : 106/1 24.01.2008 01.07.2008 38. n. : 50/2, 60, 62/3, 65A, chap. XIA du 27.08.2009 01.01.2010 titre I, 75A, 75B, 75C, 183/a 4°, 189A; n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
+silgeneve, 28 32. n.t. : 3 27.01.2006 25.03.2006 33. n.t. : 183 phr. 1, 184/1, 185/1, 186; 17.11.2006 27.01.2007 a. : 187 34. n.t. : rectification selon 7C/1, B 2 05 20.02.2007 20.02.2007 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e) 35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3; 14.06.2007 28.08.2007 n.t. : 53/1 36. n.t. : 119/1 30.11.2007 29.01.2008 37. n.t. : 106/1 24.01.2008 01.07.2008 38. n. : 50/2, 60, 62/3, 65A, chap. XIA du 27.08.2009 01.01.2010 titre I, 75A, 75B, 75C, 183/a 4°, 189A; n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
 
 - a. : 73/3
 
@@ -1637,11 +1641,9 @@ silgeneve, 28 37. n.t. : 106/1 24.01.2008 01.07.2008 38. n. : 50/2, 60, 62/3, 65
 
 47\. n.t. : 141 18.11.2011 14.01.2012 48. n.t. : 53/2 phr. 2, 53/3 phr. 2 20.04.2012 16.06.2012 49. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (45/3, 140/2, 140/3) 50. n.t. : 9 11.10.2012 01.01.2013 51. n. : 57/3, 65A/3d 13.12.2012 09.02.2013 52. n. : 30A, 30B; n.t. : 30 25.01.2013 23.03.2013 53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A; 21.03.2013 01.06.2013 n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, 65A/4, 86A, 89, 92/1, 95, 96, 101, 102, 103/1, 115, 120/1, 121/1, 121/2, 141, 168, § 3 de la section 2 du chap. III du titre II, 171;
 
-- a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 112, 113, 114, 118, 143, 173
+- a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 107, 108,
 
-54\. n.t. : 119/2 21.03.2013 18.05.2013 55. n.t. : 24/6 21.03.2013 01.06.2013 56. n.t. : 66/3 28.06.2013 28.09.2013 57. n. : 116A, 193 04.10.2013 30.11.2013 58. n.t. : 29A/5 29.11.2013 01.02.2014 59. n. : 117/5 23.01.2014 22.03.2014 60. n. : 41/1e:, n.t. : 49 24.01.2014 01.05.2014
-
-silgeneve, 29 61. n.t. : rectification selon 7C/1, B 2 05 (4/1, 15.02.2014 15.02.2014 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3) 62. n.t. : 142/1 phr. 1 13.03.2014 01.06.2014 63. n.t. : 180 11.04.2014 14.06.2014 64. n. : 24/9, (d. : 25/5 >> 25/6) 25/5, 25/7, 06.06.2014 06.09.2014 58/3; n.t. : 19/3, 23/2c, 23/2d, 24/1b, 24/8, 25/3, 25/4, 54, 58/2, 65/1b, 66/3, 82/2b, 99, 100, 106/3, 163/2, 176/2;
+silgeneve, 29 109, 110, 111, 112, 113, 114, 118, 143, 173 54. n.t. : 119/2 21.03.2013 18.05.2013 55. n.t. : 24/6 21.03.2013 01.06.2013 56. n.t. : 66/3 28.06.2013 28.09.2013 57. n. : 116A, 193 04.10.2013 30.11.2013 58. n.t. : 29A/5 29.11.2013 01.02.2014 59. n. : 117/5 23.01.2014 22.03.2014 60. n. : 41/1e:, n.t. : 49 24.01.2014 01.05.2014 61. n.t. : rectification selon 7C/1, B 2 05 (4/1, 15.02.2014 15.02.2014 10/b, 12, 13/1a, 13/1b, 13/2, 45/3, 83A/1, 132/1, 132/2, 132/3, 135/1, 135/2, 140/2, 140/3) 62. n.t. : 142/1 phr. 1 13.03.2014 01.06.2014 63. n.t. : 180 11.04.2014 14.06.2014 64. n. : 24/9, (d. : 25/5 >> 25/6) 25/5, 25/7, 06.06.2014 06.09.2014 58/3; n.t. : 19/3, 23/2c, 23/2d, 24/1b, 24/8, 25/3, 25/4, 54, 58/2, 65/1b, 66/3, 82/2b, 99, 100, 106/3, 163/2, 176/2;
 
 - a. : 106/4 (d. : 106/5 >> 106/4), 163/3, 176/3 (d. : 176/4-5 >> 176/3-4)
 
@@ -1661,6 +1663,8 @@ silgeneve, 29 61. n.t. : rectification selon 7C/1, B 2 05 (4/1, 15.02.2014 15.02
 
 - a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
 
-74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 31.01.2019 09.02.2019 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020
+74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3)
 
-silgeneve, 30
+silgeneve, 30 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 31.01.2019 09.02.2019 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021
+
+silgeneve, 31

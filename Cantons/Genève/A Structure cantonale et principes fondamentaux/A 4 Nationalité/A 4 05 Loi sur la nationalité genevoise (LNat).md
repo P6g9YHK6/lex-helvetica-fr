@@ -4,15 +4,13 @@ nr: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 short: "LNat"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2020-05-12"
+version_date: "2021-06-26"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la nationalité genevoise (LNat) 
+# Loi sur la nationalité genevoise (LNat) 
 
 du 13 mars 1992
 
@@ -66,8 +64,6 @@ L’acquisition de la nationalité genevoise et de la nationalité suisse par le
 <sup>3</sup> Il a le choix entre sa commune de domicile, l’une de celles où il a résidé précédemment ou la commune d’origine de son conjoint, respectivement de son partenaire enregistré, genevois.<sup>(7)</sup>
 
 ##### Art. 6<sup>(6)</sup> Conjoint, partenaire enregistré et enfants<sup>(7)</sup> <a id="art-6"></a>
-
-silgeneve, 1
 
 <sup>1</sup> Lorsque la requête émane d’un Confédéré marié ou lié par un partenariat enregistré, celle-ci n’inclut le conjoint, respectivement le partenaire enregistré, que si ce dernier y consent par écrit.<sup>(7)</sup>
 
@@ -131,8 +127,6 @@ Le candidat étranger doit en outre remplir les conditions suivantes :
 
 ##### Art. 14 Enquête <a id="art-14"></a>
 
-silgeneve, 2
-
 <sup>1</sup> Le Conseil d’Etat délègue au département chargé d’appliquer la présente loi la compétence de procéder à une enquête sur la personnalité du candidat et sur celle des membres de sa famille; il s’assure notamment que les conditions fixées à l’article 12 de la présente loi sont remplies.
 
 <sup>2</sup> Il peut déléguer cette tâche à la commune dans laquelle la demande de naturalisation est présentée si celleci le souhaite.
@@ -188,8 +182,6 @@ La commune dont le préavis n'a pas été suivi par le Conseil d'Etat peut recou
 <sup>2</sup> Cet émolument est exigible au moment de l’introduction de la demande et reste acquis à l’Etat quelle que soit la décision prise au sujet de la requête.
 
 <sup>3</sup> Le règlement d’application de la présente loi fixe, conformément au principe de la couverture des frais générés par les différents types de procédure, un émolument pour les candidats de moins de 25 ans (procédure allégée), un émolument pour les candidats de plus de 25 ans (procédure individuelle) et un émolument pour les couples (procédure pour couple), ainsi qu’un émolument par enfant compris dans les différents types de procédure.
-
-silgeneve, 3
 
 ###### Art. 23<sup>(1)</sup> <a id="art-23"></a>
 
@@ -251,8 +243,6 @@ La réintégration dans la nationalité genevoise est accordée gratuitement en 
 <sup>2</sup> La bourgeoisie d’honneur est personnelle et intransmissible; elle n’a pas les effets d’une naturalisation et ne confère pas le droit de cité genevois.
 
 ##### Effets
-
-silgeneve, 4
 
 <sup>3</sup> L’acquisition de la bourgeoisie d’honneur prend effet à la date de l’entrée en vigueur de la loi votée par le Grand Conseil.
 
@@ -319,8 +309,6 @@ silgeneve, 4
 
 <sup>1</sup> La demande de libération des liens de la nationalité genevoise est adressée au Conseil d’Etat; ce dernier en donne connaissance à la commune d’origine du candidat.
 
-silgeneve, 5
-
 <sup>2</sup> Si le Conseil d’Etat estime, après avoir fait procéder à une enquête, que la demande peut être acceptée, il établit un acte de libération des liens de la nationalité genevoise mentionnant toutes les personnes comprises dans sa décision.
 
 <sup>3</sup> Le Conseil d’Etat notifie sa décision :
@@ -376,8 +364,6 @@ La perte de la nationalité genevoise prend effet :
 - d)  à la date de la décision de l’autorité fédérale, pour l’étranger à qui la nationalité genevoise a été retirée en vertu des articles 37 ou 38 de la présente loi.
 
 ## Titre IV Acquisition et perte du droit de cité communal
-
-silgeneve, 6
 
 ### Chapitre I Acquisition d’un nouveau droit de cité communal
 
@@ -440,8 +426,6 @@ Le citoyen genevois peut, s’il conserve au moins un droit de cité communal, d
 
 <sup>2</sup> Le citoyen genevois mineur qui présente une demande de libération de droit de cité communal doit produire l’assentiment de son représentant légal.
 
-silgeneve, 7
-
 #### Art. 51 Décision <a id="art-51"></a>
 
 <sup>1</sup> Le conseil administratif ou le maire libère le requérant, de même que ses enfants mineurs et son conjoint ou son partenaire enregistré, sous réserve de l’accord formel de celui-ci, de son droit de cité communal.<sup>(7)</sup>
@@ -496,18 +480,13 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 #### Art. 58<sup>(15)</sup> Dérogation temporaire aux articles 24 et 25, alinéa 3 <a id="art-58"></a>
 
-<sup>1</sup> En raison de la situation sanitaire et des prescriptions en matière d’hygiène et de distance sociale en vue de contenir et d'atténuer l’épidémie du coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars 2020, il peut être dérogé, jusqu’au 30 juin 2021, à la prestation de serment publique, notamment en procédant par écrit à l’engagement solennel prévu à l’article 24.
+<sup>1</sup> En raison de la situation sanitaire et des prescriptions en matière d’hygiène et de distance sociale en vue de contenir et d’atténuer l’épidémie du coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars 2020, il peut être dérogé, jusqu’au 30 juin 2022, à la prestation de serment publique, notamment en procédant par écrit à l’engagement solennel prévu à l’article 24.<sup>(16)</sup>
 
 <sup>2</sup> En dérogation à l’article 25, alinéa 3, l’acquisition de la nationalité genevoise intervient à la date à laquelle le Conseil d’Etat prend acte de l’engagement écrit.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur A 4 05 L sur la nationalité genevoise 13.03.1992 21.07.1992 
 
-Modifications :
-
-- 1. a. : 23 16.12.1994 11.02.1995
-- 2. n.t. : 22/3 18.12.1997 07.02.1998
-
-silgeneve, 8 3. n.t. : 6/3-4, 9/1, 15, 16/3, 18/1, 19, 20/1, 23.01.1998 21.03.1998 21, 22/1;
+Modifications : 1. a. : 23 16.12.1994 11.02.1995 2. n.t. : 22/3 18.12.1997 07.02.1998 3. n.t. : 6/3-4, 9/1, 15, 16/3, 18/1, 19, 20/1, 23.01.1998 21.03.1998 21, 22/1;
 
 - a. : 16/4
 
@@ -519,6 +498,4 @@ silgeneve, 8 3. n.t. : 6/3-4, 9/1, 15, 16/3, 18/1, 19, 20/1, 23.01.1998 21.03.19
 
 - a. : 3
 
-14\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (34/3a, 34/3b, 45, 52) 15. n. : 58 12.05.2020 12.05.2020
-
-silgeneve, 9
+14\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (34/3a, 34/3b, 45, 52) 15. n. : 58 12.05.2020 12.05.2020 16. n.t. : 58/1 29.04.2021 26.06.2021
