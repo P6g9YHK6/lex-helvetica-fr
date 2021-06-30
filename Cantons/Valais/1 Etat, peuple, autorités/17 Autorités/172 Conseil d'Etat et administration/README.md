@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -24,6 +24,7 @@
 | [172.216](172.216%20R%C3%A8glement%20sur%20les%20personnes%20en%20formation%20professionnelle%20initiale%20de%20l%27Administration%20cantonale.md) | Règlement sur les personnes en formation professionnelle initiale de l'Administration cantonale |  | 1982-05-19 | 2020-01-01 ([VS 2020-011](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/776/pdf_file)) |
 | [172.218](172.218%20R%C3%A8glement%20fixant%20les%20indemnit%C3%A9s%20et%20honoraires%20servis%20dans%20le%20domaine%20agricole%20%28RIHDA%29.md) | Règlement fixant les indemnités et honoraires servis dans le domaine agricole | RIHDA | 2007-05-01 | 2011-05-01 |
 | [172.220](172.220%20R%C3%A8glement%20sur%20la%20formation%20continue%20pour%20le%20personnel%20de%20l%27Administration%20cantonale.md) | Règlement sur la formation continue pour le personnel de l'Administration cantonale | Règlement sur la formation | 2012-01-01 | 2021-01-01 ([VS 2020-061](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/886/pdf_file)) |
+| [172.224](172.224%20R%C3%A8glement%20sur%20les%20cartes%20de%20l%C3%A9gitimation%20pour%20les%20employ%C3%A9s%20d%27Etat%20exer%C3%A7ant%20une%20t%C3%A2che%20de%20police.md) | Règlement sur les cartes de légitimation pour les employés d'Etat exerçant une tâche de police |  | 2021-07-01 | 2021-07-01 ([VS 2020-078](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/924/pdf_file)) |
 | [172.230](172.230%20Ordonnance%20concernant%20la%20reconnaissance%20de%20la%20fid%C3%A9lit%C3%A9%2C%20de%20la%20formation%20de%20base%20et%20les%20d%C3%A9parts%E2%80%A6.md) | Ordonnance concernant la reconnaissance de la fidélité, de la formation de base et les départs à la retraite |  | 2012-01-01 | 2021-01-01 ([VS 2021-072](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1460/pdf_file)) |
 | [172.240](172.240%20R%C3%A8glement%20sur%20la%20politique%20de%20gestion%20des%20conflits%20et%20de%20la%20violence%20au%20travail.md) | Règlement sur la politique de gestion des conflits et de la violence au travail |  | 2013-01-01 | 2013-01-01 |
 | [172.4](172.4%20Loi%20fixant%20le%20traitement%20des%20employ%C3%A9s%20de%20l%27Etat%20du%20Valais.md) | Loi fixant le traitement des employés de l'Etat du Valais |  | 1999-01-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
