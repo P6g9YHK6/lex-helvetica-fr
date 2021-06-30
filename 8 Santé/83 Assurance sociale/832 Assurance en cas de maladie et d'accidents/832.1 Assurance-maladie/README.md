@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -20,6 +20,7 @@
 | [832.105](832.105%20Ordonnance%20sur%20la%20carte%20d%27assur%C3%A9%20pour%20l%27assurance%20obligatoire%20des%20soins%20%28OCA%29.md) | Ordonnance du 14 février 2007 sur la carte d'assuré pour l'assurance obligatoire des soins (OCA) | OCA | 2007-03-01 | 2009-01-01 ([RO 2007 497](https://fedlex.data.admin.ch/eli/oc/2007/101)) |
 | [832.105.1](832.105.1%20Ordonnance%20du%20DFI%20concernant%20les%20exigences%20techniques%20et%20graphiques%20relatives%20%C3%A0%20la%20carte%E2%80%A6%20%28OCA-DFI%29.md) | Ordonnance du DFI du 20 mars 2008 concernant les exigences techniques et graphiques relatives à la carte d'assuré pour l'assurance obligatoire des soins (OCA-DFI) | OCA-DFI | 2008-04-01 | 2008-04-01 ([RO 2008 1555](https://fedlex.data.admin.ch/eli/oc/2008/228)) |
 | [832.106](832.106%20Ordonnance%20du%20DFI%20sur%20les%20r%C3%A9gions%20de%20primes.md) | Ordonnance du DFI du 25 novembre 2015 sur les régions de primes |  | 2016-01-01 | 2021-01-01 ([RO 2020 4365](https://fedlex.data.admin.ch/eli/oc/2020/780)) |
+| [832.107](832.107%20Ordonnance%20sur%20la%20fixation%20de%20nombres%20maximaux%20de%20m%C3%A9decins%20qui%20fournissent%20des%20prestations%E2%80%A6.md) | Ordonnance du 23 juin 2021 sur la fixation de nombres maximaux de médecins qui fournissent des prestations ambulatoires |  | 2021-07-01 | 2021-07-01 ([RO 2021 391](https://fedlex.data.admin.ch/eli/oc/2021/391)) |
 | [832.108](832.108%20Ordonnance%20du%20DFI%20sur%20la%20fixation%20de%20la%20contribution%20pour%20la%20pr%C3%A9vention%20g%C3%A9n%C3%A9rale%20des%20maladies.md) | Ordonnance du DFI du 1<sup>er</sup> juillet 2016 sur la fixation de la contribution pour la prévention générale des maladies |  | 2018-01-01 | 2018-01-01 ([RO 2016 2697](https://fedlex.data.admin.ch/eli/oc/2016/431)) |
 | [832.112.1](832.112.1%20Ordonnance%20sur%20la%20compensation%20des%20risques%20dans%20l%27assurance-maladie%20%28OCoR%29.md) | Ordonnance du 19 octobre 2016 sur la compensation des risques dans l'assurance-maladie (OCoR) | OCoR | 2020-01-01 | 2021-01-01 ([RO 2020 3917](https://fedlex.data.admin.ch/eli/oc/2020/729)) |
 | [832.112.11](832.112.11%20Ordonnance%20du%20DFI%20sur%20la%20mise%20en%20%C5%93uvre%20de%20la%20compensation%20des%20risques%20dans%E2%80%A6%20%28OCoR-DFI%29.md) | Ordonnance du DFI du 14 octobre 2019 sur la mise en œuvre de la compensation des risques dans l'assurance-maladie (OCoR-DFI) | OCoR-DFI | 2020-01-01 | 2021-05-15 ([RO 2021 230](https://fedlex.data.admin.ch/eli/oc/2021/230)) |
