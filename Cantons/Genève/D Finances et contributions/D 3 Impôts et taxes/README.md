@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 44](https://img.shields.io/badge/Actes-44-A3261F)
+![Actes: 45](https://img.shields.io/badge/Actes-45-A3261F)
 
 ## Actes
 
@@ -23,6 +23,7 @@
 | [D 3 08.07](D%203%2008.07%20R%C3%A8glement%20concernant%20la%20d%C3%A9duction%20en%20cas%20d%27activit%C3%A9%20%C3%A0%202009%20%28RDAC%20%E2%80%93%202001-2009%29.md) | Règlement concernant la déduction en cas d'activité des 2 conjoints pour les périodes fiscales 2001 à 2009 | RDAC – 2001-2009 | 2010-12-09 | 2010-12-09 |
 | [D 3 08.08](D%203%2008.08%20R%C3%A8glement%20relatif%20%C3%A0%20la%20valeur%20locative%20%28RVL%29.md) | Règlement relatif à la valeur locative | RVL | 2018-11-07 | 2020-11-18 |
 | [D 3 08.10](D%203%2008.10%20R%C3%A8glement%20provisoire%20relatif%20%C3%A0%20l%27imposition%20d%27apr%C3%A8s%20la%20d%C3%A9pense%20selon%20le%20droit%20f%C3%A9d%C3%A9ral%20harmonis%C3%A9%20%28RPLDD%29.md) | Règlement provisoire relatif à l'imposition d'après la dépense selon le droit fédéral harmonisé | RPLDD | 2016-01-01 | 2016-01-01 |
+| [D 3 08.12](D%203%2008.12%20R%C3%A8glement%20provisoire%20en%20lien%20avec%20l%27entr%C3%A9e%20en%20vigueur%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20prestations%E2%80%A6%20%28RPLPtra%29.md) | Règlement provisoire en lien avec l'entrée en vigueur de la loi fédérale sur les prestations transitoires pour les chômeurs âgés | RPLPtra | 2021-07-01 | 2021-07-01 |
 | [D 3 10](D%203%2010%20Loi%20sur%20les%20estimations%20fiscales%20de%20certains%20immeubles%20%28LEFI%29.md) | Loi sur les estimations fiscales de certains immeubles | LEFI | 2005-01-01 | 2019-01-01 |
 | [D 3 11](D%203%2011%20Loi%20relative%20%C3%A0%20la%20pr%C3%A9paration%20de%20l%27estimation%20des%20immeubles%20%28LPEI%29.md) | Loi relative à la préparation de l'estimation des immeubles | LPEI | 2006-01-01 | 2019-01-01 |
 | [D 3 15](D%203%2015%20Loi%20sur%20l%E2%80%99imposition%20des%20personnes%20morales%20%28LIPM%29.md) | Loi sur l’imposition des personnes morales | LIPM | 2004-12-16 | 2021-01-01 |
