@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [141.1](141.1%20Loi%20sur%20les%20droits%20politiques%20%28LDP%29.md) | Loi sur les droits politiques | LDP | 2006-01-01 | 2021-01-01 ([BE 20-140](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3789/pdf_file)) |
+| [141.1](141.1%20Loi%20sur%20les%20droits%20politiques%20%28LDP%29.md) | Loi sur les droits politiques | LDP | 2006-01-01 | 2021-07-01 ([BE 21-033](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3859/pdf_file)) |
 | [141.111](141.111%20Ordonnance%20sur%20les%20circonscriptions%20politiques%20%28OCP%29.md) | Ordonnance sur les circonscriptions politiques | OCP | 2006-01-01 | 2021-01-01 ([BE 20-104](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3723/pdf_file)) |
 | [141.112](141.112%20Ordonnance%20sur%20les%20droits%20politiques%20%28ODP%29.md) | Ordonnance sur les droits politiques | ODP | 2006-01-01 | 2019-07-01 ([BE 19-029](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3389/pdf_file)) |
 | [141.113](141.113%20Ordonnance%20concernant%20le%20registre%20des%20%C3%A9lecteurs%20%28ORE%29.md) | Ordonnance concernant le registre des électeurs | ORE | 2003-01-01 | 2021-03-01 ([BE 21-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3813/pdf_file)) |
