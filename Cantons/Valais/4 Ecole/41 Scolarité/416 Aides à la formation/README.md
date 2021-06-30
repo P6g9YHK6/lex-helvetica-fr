@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 2](https://img.shields.io/badge/Actes-2-A3261F)
+![Actes: 3](https://img.shields.io/badge/Actes-3-A3261F)
 
 ## Actes
 
@@ -10,3 +10,4 @@
 |---|---|---|---|---|
 | [416.1](416.1%20Loi%20sur%20les%20bourses%20et%20pr%C3%AAts%20d%27%C3%A9tudes%20%28LBPE%29.md) | Loi sur les bourses et prêts d'études | LBPE | 1996-05-01 | 2021-07-01 ([VS 2021-089](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1488/pdf_file)) |
 | [416.100](416.100%20Ordonnance%20sur%20les%20bourses%20et%20pr%C3%AAts%20d%27%C3%A9tudes%20%28OBPE%29.md) | Ordonnance sur les bourses et prêts d'études | OBPE | 2005-09-01 | 2021-07-01 |
+| [416.2](416.2%20Accord%20intercantonal%20sur%20l%27harmonisation%20des%20r%C3%A9gimes%20de%20bourses%20d%27%C3%A9tudes.md) | Accord intercantonal sur l'harmonisation des régimes de bourses d'études |  | 2021-07-01 | 2021-07-01 |
