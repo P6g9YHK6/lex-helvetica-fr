@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -31,6 +31,7 @@
 | [0.311.55](0.311.55%20Convention%20p%C3%A9nale%20sur%20la%20corruption%20%281999%29.md) | Convention pénale du 27 janvier 1999 sur la corruption |  | 2006-07-01 | 2018-07-04 ([RO 2018 2699](https://fedlex.data.admin.ch/eli/oc/2018/396)) |
 | [0.311.551](0.311.551%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20p%C3%A9nale%20sur%20la%20corruption%20%282003%29.md) | Protocole additionnel du 15 mai 2003 à la Convention pénale sur la corruption |  | 2006-07-01 | 2020-07-06 ([RO 2020 3385](https://fedlex.data.admin.ch/eli/oc/2020/579)) |
 | [0.311.56](0.311.56%20Convention%20des%20Nations%20Unies%20contre%20la%20corruption%20%282003%29.md) | Convention des Nations Unies du 31 octobre 2003 contre la corruption |  | 2009-10-24 | 2018-08-03 ([RO 2009 5465](https://fedlex.data.admin.ch/eli/oc/2009/665)) |
+| [0.311.61](0.311.61%20Convention%20du%20Conseil%20de%20l%E2%80%99Europe%20pour%20la%20pr%C3%A9vention%20du%20terrorisme%20%282005%29.md) | Convention du Conseil de l’Europe du 16 mai 2005 pour la prévention du terrorisme |  | 2021-07-01 | 2021-07-01 ([RO 2021 360](https://fedlex.data.admin.ch/eli/oc/2021/360)) |
 | [0.312.1](0.312.1%20Statut%20de%20Rome%20de%20la%20Cour%20p%C3%A9nale%20internationale%20%281998%29.md) | Statut de Rome de la Cour pénale internationale du 17 juillet 1998 |  | 2002-07-01 | 2018-08-02 ([RO 2002 3741](https://fedlex.data.admin.ch/eli/oc/2002/585)) |
 | [0.312.11](0.312.11%20Amendements%20au%20Statut%20de%20Rome%20de%20la%20Cour%20p%C3%A9nale%20internationale%20relatifs%20au%20crime%20d%27agression%20%282010%29.md) | Amendements au Statut de Rome du 11 juin 2010 de la Cour pénale internationale relatifs au crime d'agression |  | 2016-09-10 | 2020-04-14 ([RO 2015 3823](https://fedlex.data.admin.ch/eli/oc/2015/643)) |
 | [0.312.12](0.312.12%20Amendements%20au%20Statut%20de%20Rome%20de%20la%20Cour%20p%C3%A9nale%20internationale%20relatifs%20aux%20crimes%20de%20guerre%20%282010%29.md) | Amendements au Statut de Rome du 10 juin 2010 de la Cour pénale internationale relatifs aux crimes de guerre |  | 2016-09-10 | 2020-06-30 ([RO 2015 3823](https://fedlex.data.admin.ch/eli/oc/2015/643)) |
