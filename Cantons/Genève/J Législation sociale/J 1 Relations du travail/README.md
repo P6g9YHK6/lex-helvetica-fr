@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -19,7 +19,6 @@
 | [J 1 50.07](J%201%2050.07%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20pour%20le%20secteur%20de%20la%20m%C3%A9catronique%20%28CTT-M%C3%A9ca%29.md) | Contrat-type de travail avec salaires minimaux impératifs pour le secteur de la mécatronique | CTT-Méca | 2019-11-01 | 2021-01-01 |
 | [J 1 50.09](J%201%2050.09%20Contrat-type%20de%20travail%20de%20l%E2%80%99agriculture%20%28CTT-Agri%29.md) | Contrat-type de travail de l’agriculture | CTT-Agri | 2004-07-01 | 2021-01-01 |
 | [J 1 50.10](J%201%2050.10%20Contrat-type%20de%20travail%20de%20la%20floriculture%20%28CTT-Flor%29.md) | Contrat-type de travail de la floriculture | CTT-Flor | 2004-07-01 | 2021-01-01 |
-| [J 1 50.11](J%201%2050.11%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20pour%20le%20secteur%20des%20parcs%E2%80%A6%20%28CTT-PJ%29.md) | Contrat-type de travail avec salaires minimaux impératifs pour le secteur des parcs et jardins, des pépinières et de l'arboriculture | CTT-PJ | 2021-02-01 | 2021-02-01 |
 | [J 1 50.12](J%201%2050.12%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20majeurs%20%28CTT-TPMaj%29.md) | Contrat-type de travail des jeunes gens au pair majeurs | CTT-TPMaj | 2004-07-01 | 2018-07-01 |
 | [J 1 50.15](J%201%2050.15%20Contrat-type%20de%20travail%20des%20jeunes%20gens%20au%20pair%20mineurs%20%28CTT-TPMin%29.md) | Contrat-type de travail des jeunes gens au pair mineurs | CTT-TPMin | 2004-07-01 | 2018-07-01 |
 | [J 1 50.16](J%201%2050.16%20Contrat-type%20de%20travail%20avec%20salaires%20minimaux%20imp%C3%A9ratifs%20des%20esth%C3%A9ticiennes%20%28CTT-Esth%C3%A9%29.md) | Contrat-type de travail avec salaires minimaux impératifs des esthéticiennes | CTT-Esthé | 2007-10-01 | 2021-01-01 |
