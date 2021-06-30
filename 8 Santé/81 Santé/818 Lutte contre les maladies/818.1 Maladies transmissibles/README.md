@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,3 +20,4 @@
 | [818.102](818.102%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20bases%20l%C3%A9gales%20des%20ordonnances%20du%20Conseil%20f%C3%A9d%C3%A9ral%20visant%20%C3%A0%20surmonter%E2%80%A6%20%28Loi%20COVID-19%29.md) | Loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi COVID-19) |  | 2020-09-26 | 2021-07-01 ([RO 2020 3835](https://fedlex.data.admin.ch/eli/oc/2020/711)) |
 | [818.102.2](818.102.2%20Ordonnance%20sur%20les%20certificats%20attestant%20la%20vaccination%20contre%E2%80%A6%20%28Ordonnance%20COVID-19%20certificats%29.md) | Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats) |  | 2021-06-07 | 2021-06-26 ([RO 2021 379](https://fedlex.data.admin.ch/eli/oc/2021/379)) |
 | [818.102.3](818.102.3%20Ordonnance%20sur%20les%20aides%20financi%C3%A8res%20pour%20les%20cantons%20ayant%20pris%20des%20mesures%20en%20faveur%E2%80%A6.md) | Ordonnance du 18 juin 2021 sur les aides financières pour les cantons ayant pris des mesures en faveur des institutions d’accueil extra-familial pour enfants gérées par les pouvoirs publics en lien avec le COVID-19 |  | 2021-07-01 | 2021-07-01 ([RO 2021 364](https://fedlex.data.admin.ch/eli/oc/2021/364)) |
+| [818.102.4](818.102.4%20Ordonnance%20sur%20un%20syst%C3%A8me%20visant%20%C3%A0%20informer%20d%E2%80%99une%20infection%20possible%20au%20coronavirus%20SARS-CoV-2%E2%80%A6%20%28OSIM%29.md) | Ordonnance du 30 juin 2021 sur un système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations (OSIM) | OSIM | 2021-07-01 | 2021-07-01 ([RO 2021 411](https://fedlex.data.admin.ch/eli/oc/2021/411)) |
