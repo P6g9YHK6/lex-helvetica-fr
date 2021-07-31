@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [412.3.11](412.3.11%20R%C3%A8glement%20sur%20l%27%C3%A9cole%20de%20commerce%20%C3%A0%20plein%20temps%20%28RECPT%29.md) | Règlement sur l'école de commerce à plein temps | RECPT | 1996-07-01 | 2016-08-01 ([FR 2016_086](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4631/pdf_file)) |
+| [412.3.11](412.3.11%20R%C3%A8glement%20sur%20l%27%C3%A9cole%20de%20commerce%20%C3%A0%20plein%20temps%20%28RECPT%29.md) | Règlement sur l'école de commerce à plein temps | RECPT | 1996-07-01 | 2021-08-01 ([FR 2021_056](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6569/pdf_file)) |
