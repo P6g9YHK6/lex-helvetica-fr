@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -15,7 +15,6 @@
 | [235.21](235.21%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20Ordipro%20%28Ordonnance%20Ordipro%29.md) | Ordonnance du 22 mars 2019 sur le système d'information Ordipro (Ordonnance Ordipro) |  | 2019-05-01 | 2019-05-01 ([RO 2019 1089](https://fedlex.data.admin.ch/eli/oc/2019/209)) |
 | [235.22](235.22%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%E2%80%99information%20E-VERA%20%28O%20E-VERA%29.md) | Ordonnance du 17 août 2016 sur le système d’information E-VERA | O E-VERA | 2016-09-01 | 2021-04-01 ([RO 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |
 | [235.23](235.23%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20CV-DFAE%20%28Ordonnance%20CV-DFAE%29.md) | Ordonnance du 26 avril 2017 sur le système d'information CV-DFAE (Ordonnance CV-DFAE) |  | 2017-06-01 | 2017-06-01 ([RO 2017 2809](https://fedlex.data.admin.ch/eli/oc/2017/289)) |
-| [235.24](235.24%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20EDAssist%2B.md) | Ordonnance du 9 décembre 2011 sur le système d'information EDAssist+ |  | 2012-02-01 | 2021-04-01 ([RO 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |
 | [235.25](235.25%20Ordonnance%20sur%20le%20syst%C3%A8me%20de%20traitement%20des%20donn%C3%A9es%20%C2%ABe-vent%C2%BB%20de%20Communication%E2%80%A6%20%28Ordonnance%20%C2%ABe-vent%C2%BB%29.md) | Ordonnance du 17 octobre 2018 sur le système de traitement des données «e-vent» de Communication DFAE (Ordonnance «e-vent») |  | 2018-12-01 | 2018-12-01 ([RO 2018 4021](https://fedlex.data.admin.ch/eli/oc/2018/650)) |
 | [235.26](235.26%20Ordonnance%20sur%20le%20syst%C3%A8me%20d%27information%20Plato%20%28Ordonnance%20Plato%29.md) | Ordonnance du 25 septembre 2020 sur le système d'information Plato (Ordonnance Plato) |  | 2020-11-01 | 2020-11-01 ([RO 2020 4077](https://fedlex.data.admin.ch/eli/oc/2020/747)) |
 | [235.3](235.3%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20des%20donn%C3%A9es%20personnelles%20dans%20le%20cadre%20de%20l%27application%20de%20l%27acquis%E2%80%A6.md) | Loi fédérale du 28 septembre 2018 sur la protection des données personnelles dans le cadre de l'application de l'acquis de Schengen dans le domaine pénal (Loi sur la protection des données Schengen, LPDS) | LPDS | 2019-03-01 | 2019-03-01 ([RO 2019 625](https://fedlex.data.admin.ch/eli/oc/2019/111)) |
