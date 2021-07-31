@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [419.00.031120.1](419.00.031120.1%20D%C3%A9cret%20autorisant%20le%20Conseil%20d%27Etat%20%C3%A0%20mettre%20en%20place%20un%20dispositif%20d%27aide%20d%27urgence%20temporaire%E2%80%A6.md) | Décret autorisant le Conseil d'Etat à mettre en place un dispositif d'aide d'urgence temporaire aux étudiants précarisés par les conséquences économiques de la pandémie COVID-19 de l'Université de Lausanne, de la Haute école pédagogique Vaud et des Hautes écoles vaudoises de type HES |  | 2020-09-01 | 2020-09-01 |
-| [419.00.270121.1](419.00.270121.1%20Arr%C3%AAt%C3%A9%20pour%20la%20mise%20en%20place%20d%27un%20dispositif%20d%27aide%20d%27urgence%20temporaire%20aux%20%C3%A9tudiants%20pr%C3%A9caris%C3%A9s%E2%80%A6.md) | Arrêté pour la mise en place d'un dispositif d'aide d'urgence temporaire aux étudiants précarisés par les conséquences économiques de la pandémie COVID-19 de l'Université de Lausanne, de la Haute école pédagogique Vaud et des Hautes écoles vaudoises de type HES |  | 2020-09-01 | 2020-09-01 |
 | [419.01](419.01%20Loi%20sur%20les%20hautes%20%C3%A9coles%20vaudoises%20de%20type%20HES%20%28LHEV%29.md) | Loi sur les hautes écoles vaudoises de type HES | LHEV | 2014-01-01 | 2015-01-01 |
 | [419.01.1.1](419.01.1.1%20Arr%C3%AAt%C3%A9%20fixant%20l%27entr%C3%A9e%20en%20vigueur%20de%20la%20loi%20sur%20les%20hautes%20%C3%A9coles%20vaudoises%20de%20type%20HES%E2%80%A6%20%28A-LHEV%29.md) | Arrêté fixant l'entrée en vigueur de la loi du 11 juin 2013 sur les hautes écoles vaudoises de type HES et les mesures destinées à régler sa mise en oeuvre | A-LHEV | 2013-11-01 | 2013-11-01 |
 | [419.01.2](419.01.2%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20les%20hautes%20%C3%A9coles%20vaudoises%20de%20type%20HES%20%28RLHEV%29.md) | Règlement d'application de la loi du 11 juin 2013 sur les hautes écoles vaudoises de type HES | RLHEV | 2014-01-01 | 2014-01-01 |
