@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [0.101.09](0.101.09%20Protocole%20no%2011%20%C3%A0%20la%20convention%20de%20sauvegarde%20des%20Droits%20de%20l%27Homme%20et%20des%20Libert%C3%A9s%E2%80%A6%20%281994%29.md) | Protocole n<sup>o</sup> 11 du 11 mai 1994 à la convention de sauvegarde des Droits de l'Homme et des Libertés fondamentales portant restructuration du mécanisme de contrôle établie par la Convention |  | 1998-11-01 | 2016-05-27 ([RO 1998 2992](https://fedlex.data.admin.ch/eli/oc/1998/2992_2992_2992)) |
 | [0.101.093](0.101.093%20Protocole%20no%2013%20%C3%A0%20la%20Convention%20de%20sauvegarde%20des%20droits%20de%20l%27homme%20et%20des%20libert%C3%A9s%E2%80%A6%20%282002%29.md) | Protocole n<sup>o</sup> 13 du 3 mai 2002 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, relatif à l'abolition de la peine de mort en toutes circonstances |  | 2003-07-01 | 2016-06-01 ([RO 2004 3577](https://fedlex.data.admin.ch/eli/oc/2004/486)) |
 | [0.101.094](0.101.094%20Protocole%20no%2014%20%C3%A0%20la%20Convention%20de%20sauvegarde%20des%20droits%20de%20l%27homme%20et%20des%20libert%C3%A9s%E2%80%A6%20%282004%29.md) | Protocole n<sup>o</sup> 14 du 13 mai 2004 à la Convention de sauvegarde des droits de l'homme et des libertés fondamentales, amendant le système de contrôle de la Convention |  | 2009-06-01 | 2012-02-23 ([RO 2009 3065](https://fedlex.data.admin.ch/eli/oc/2009/376)) |
+| [0.101.095](0.101.095%20Protocole%20n%C2%B0%2015%20portant%20amendement%20%C3%A0%20la%20Convention%20de%20sauvegarde%20des%20droits%20de%20l%E2%80%99homme%E2%80%A6%20%282013%29.md) | Protocole n° 15 du 24 juin 2013 portant amendement à la Convention de sauvegarde des droits de l’homme et des libertés fondamentales |  | 2021-08-01 | 2021-08-01 ([RO 2021 460](https://fedlex.data.admin.ch/eli/oc/2021/460)) |
 | [0.101.1](0.101.1%20Accord%20europ%C3%A9en%20concernant%20les%20personnes%20participant%20aux%20proc%C3%A9dures%20devant%20la%20Commission%E2%80%A6%20%281969%29.md) | Accord européen du 6 mai 1969 concernant les personnes participant aux procédures devant la Commission et la Cour européennes des Droits de l'Homme |  | 1974-12-29 | 2016-07-21 ([RO 1974 2148](https://fedlex.data.admin.ch/eli/oc/1974/2148_2148_2148)) |
 | [0.101.2](0.101.2%20R%C3%A8glement%20de%20la%20Cour%20europ%C3%A9enne%20des%20droits%20de%20l%27homme%20%281998%29.md) | Règlement de la Cour européenne des droits de l'homme du 4 novembre 1998 |  | 2006-07-01 | 2021-06-02 ([RO 2022 223](https://fedlex.data.admin.ch/eli/oc/2022/223)) |
 | [0.101.3](0.101.3%20Accord%20europ%C3%A9en%20concernant%20les%20personnes%20participant%20aux%20proc%C3%A9dures%20devant%20la%20Cour%20europ%C3%A9enne%E2%80%A6%20%281996%29.md) | Accord européen du 5 mars 1996 concernant les personnes participant aux procédures devant la Cour européenne des droits de l'homme |  | 1999-01-01 | 2020-07-02 ([RO 2020 3317](https://fedlex.data.admin.ch/eli/oc/2020/557)) |
