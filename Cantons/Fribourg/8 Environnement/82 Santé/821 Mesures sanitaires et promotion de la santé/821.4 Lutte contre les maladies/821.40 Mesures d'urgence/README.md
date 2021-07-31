@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
@@ -26,7 +26,6 @@
 | [821.40.64](821.40.64%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OME-entreprises%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien et du conseil aux entreprises | OME-entreprises COVID-19 | 2020-04-24 | 2020-09-11 |
 | [821.40.65](821.40.65%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28MEM%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus dans le domaine des médias | MEM COVID-19 | 2020-05-08 | 2021-03-09 |
 | [821.40.66](821.40.66%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEF%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien à l'orientation et à la formation professionnelle | OMEF COVID-19 | 2020-06-03 | 2020-09-11 |
-| [821.40.67](821.40.67%20Ordonnance%20compl%C3%A9tant%20provisoirement%20le%20r%C3%A8glement%20de%20formation%20ETC%20%28Ordonnance%20provisoire%20ETC%29.md) | Ordonnance complétant provisoirement le règlement de formation ETC | Ordonnance provisoire ETC | 2020-06-03 | 2020-06-03 |
 | [821.40.68](821.40.68%20Ordonnance%20relative%20aux%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEI%20COVID-19%29.md) | Ordonnance relative aux mesures économiques destinées à lutter contre les effets du coronavirus pour les entrepreneurs et entrepreneuses et les indépendants et indépendantes | OMEI COVID-19 | 2020-11-06 | 2020-11-06 |
 | [821.40.72](821.40.72%20Ordonnance%20sur%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28OMEP%20COVID-19%29.md) | Ordonnance sur les mesures économiques destinées à lutter contre les effets du coronavirus par un soutien aux personnes nouvellement précarisées et à risque de pauvreté | OMEP COVID-19 | 2020-06-01 | 2020-12-14 |
 | [821.40.73](821.40.73%20Ordonnance%20relative%20aux%20mesures%20cantonales%20pour%20freiner%E2%80%A6%20%28OE%20COVID-19%20situation%20particuli%C3%A8re%29.md) | Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus | OE COVID-19 situation particulière | 2020-07-20 | 2021-06-01 |
