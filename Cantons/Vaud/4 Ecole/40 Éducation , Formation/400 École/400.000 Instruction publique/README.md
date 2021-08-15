@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [400.00.130820.1](400.00.130820.1%20Arr%C3%AAt%C3%A9%20sur%20les%20mesures%20cantonales%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20l%27%C3%A9pid%C3%A9mie%20de%20COVID-19%20en%20situation%E2%80%A6.md) | Arrêté sur les mesures cantonales destinées à lutter contre l'épidémie de COVID-19 en situation particulière dans les établissements de formation |  | 2020-08-21 | 2020-08-21 |
-| [400.00.230621.1](400.00.230621.1%20Arr%C3%AAt%C3%A9%20relatif%20au%20transfert%2C%20au%20sein%20des%20gymnases%20vaudois%2C%20des%20comp%C3%A9tences%20de%20la%20conf%C3%A9rence%E2%80%A6.md) | Arrêté relatif au transfert, au sein des gymnases vaudois, des compétences de la conférence des maîtres au conseil de direction pour l'année scolaire 2020-2021 dans le cadre des mesures de lutte contre l'épidémie COVID-19 |  | 2021-06-01 | 2021-06-01 |
 | [400.01](400.01%20Loi%20scolaire%20%28LS%29.md) | Loi scolaire | LS | 2005-08-01 | 2019-08-01 |
 | [400.01.1](400.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20scolaire%20%28RLS%29.md) | Règlement d'application de la loi scolaire du 12 juin 1984 | RLS | 2005-08-01 | 2019-08-01 |
 | [400.01.1.2](400.01.1.2%20Arr%C3%AAt%C3%A9%20fixant%20la%20participation%20aux%20frais%20d%27enseignement%20entre%20les%20entit%C3%A9s%20scolaires%20%28APFES%29.md) | Arrêté fixant la participation aux frais d'enseignement entre les entités scolaires | APFES | 1995-03-23 | 1995-03-23 |
