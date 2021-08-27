@@ -4,7 +4,7 @@ nr: "J 4 06"
 title: "Loi sur le revenu déterminant unifié"
 short: "LRDU"
 link: "https://www.lexfind.ch/fe/de/tol/31752"
-version_date: "2017-05-10"
+version_date: "2021-08-28"
 type: "Loi"
 in_force_since: "2007-01-01"
 source_format: "pdf"
@@ -32,6 +32,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> Elle vise à faciliter les relations avec l’administration par la mise en place d’un système transparent et équitable, qui simplifie l’accès aux prestations sociales cantonales et allège les procédures.
 
+<sup>3</sup> Elle a également pour but de renforcer l’entraide administrative afin de prévenir les versements indus de prestations sociales cantonales et de faciliter les procédures de recouvrement.<sup>(9)</sup>
+
 ### Art. 2<sup>(7)</sup> Champ d’application <a id="art-2"></a>
 
 <sup>1</sup> La présente loi s’applique à toutes les prestations sociales sous condition de ressources qui font l’objet de l’article 13.
@@ -48,7 +50,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>1</sup> Le revenu déterminant unifié sert de base pour le calcul du droit à une prestation au sens des articles 8 à 10.
 
-<sup>2</sup> Les éléments énoncés aux articles 4 à 7 constituent le socle du revenu déterminant unifié. Ils se définissent conformément à la législation fiscale genevoise, en particulier la loi sur l'imposition des personnes physiques, du 27 septembre 2009 (ci-après : LIPP). Sont réservées les exceptions prévues par la loi sur l'insertion et l'aide sociale individuelle, du 22 mars 2007, et par la présente loi.<sup>(8)</sup>
+<sup>2</sup> Les éléments énoncés aux articles 4 à 7 constituent le socle du revenu déterminant unifié. Ils se définissent conformément à la législation fiscale genevoise, en particulier la loi sur l’imposition des personnes physiques, du 27 septembre 2009 (ci-après : LIPP). Sont réservées les exceptions prévues par la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007, par la loi d’application de la loi fédérale sur l’assurance-maladie, du 29 mai 1997, et par la présente loi.<sup>(9)</sup>
 
 <sup>3</sup> Les prestations mentionnées à l’article 13 s’ajoutent au socle du revenu déterminant unifié, selon l’article 8, alinéa 3.
 
@@ -60,9 +62,9 @@ Le département chargé des politiques sociales est l’organe d’exécution de
 
 ### Art. 3B<sup>(7)</sup> Organe responsable de l’exploitation du dispositif du revenu déterminant unifié <a id="art-3b"></a>
 
-<sup>1</sup> Le centre de compétences du revenu déterminant unifié assure la pérennité et l’évolution de son dispositif organisationnel.
-
 silgeneve, 1
+
+<sup>1</sup> Le centre de compétences du revenu déterminant unifié assure la pérennité et l’évolution de son dispositif organisationnel.
 
 <sup>2</sup> Le Conseil d’Etat adopte les dispositions réglementaires relatives aux attributions et à l’organisation du centre de compétences du revenu déterminant unifié.
 
@@ -70,26 +72,26 @@ silgeneve, 1
 
 ### Art. 4 Revenus pris en compte <a id="art-4"></a>
 
-<sup>1</sup> Le socle du revenu déterminant unifié comprend l’ensemble des revenus, notamment :<sup>(7)</sup> a)  le produit de l'activité lucrative dépendante au sens de l'article 18 LIPP;[^m1]
+<sup>1</sup> Le socle du revenu déterminant unifié comprend l’ensemble des revenus, notamment :<sup>(7)</sup> a)  le produit de l'activité lucrative dépendante au sens de l'article 18 LIPP;<sup>(1)</sup>
 
-- b)  le produit de l'activité lucrative indépendante au sens des articles 19, 20 et 21 LIPP. Les rendements sur participations sont entièrement pris en compte;[^m1]
+- b)  le produit de l'activité lucrative indépendante au sens des articles 19, 20 et 21 LIPP. Les rendements sur participations sont entièrement pris en compte;<sup>(1)</sup>
 - c)  les pensions alimentaires;<sup>(7)</sup>
-- d)  le rendement de la fortune mobilière au sens des articles 22 et 23 LIPP. Les rendements sur participations sont entièrement pris en compte;[^m1]
-- e)  le rendement de la fortune immobilière au sens de l'article 24 LIPP, sans tenir compte du taux d’effort mentionné à l’article 24, alinéa 2, LIPP;[^m1]
+- d)  le rendement de la fortune mobilière au sens des articles 22 et 23 LIPP. Les rendements sur participations sont entièrement pris en compte;<sup>(1)</sup>
+- e)  le rendement de la fortune immobilière au sens de l'article 24 LIPP, sans tenir compte du taux d’effort mentionné à l’article 24, alinéa 2, LIPP;<sup>(1)</sup>
 - f)   les prestations provenant de la prévoyance au sens de l’article 25 LIPP, à l’exclusion de l’allocation pour impotent et de la contribution d’assistance au sens des dispositions de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, et de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;<sup>(7)</sup>
-- g)  les autres revenus acquis au sens de l'article 26 LIPP;[^m1]
+- g)  les autres revenus acquis au sens de l'article 26 LIPP;<sup>(1)</sup>
 - h)  les autres prestations sociales non comprises dans l’article 13 de la présente loi;<sup>(7)</sup>
-- i)   les versements provenant de capitaux privés susceptibles de rachat, sous réserve de l'article 22, alinéa 1, lettre a, LIPP, au sens de l'article 27, lettre b, LIPP;[^m1]
-- j)   les prestations en capital versées par l'employeur ou par une institution de prévoyance professionnelle, à moins que le bénéficiaire ne les réinvestisse dans un délai d'un an dans une institution de prévoyance au sens de l'article 27, lettre c, LIPP;[^m1]
-- k)  les dévolutions de fortune ensuite d'une succession, d'un legs, d'une donation, de la liquidation du régime matrimonial ou de la liquidation des rapports patrimoniaux des partenaires enregistrés, au sens des articles 8, alinéa 2, et 27, lettre d, LIPP;[^m1]
+- i)   les versements provenant de capitaux privés susceptibles de rachat, sous réserve de l'article 22, alinéa 1, lettre a, LIPP, au sens de l'article 27, lettre b, LIPP;<sup>(1)</sup>
+- j)   les prestations en capital versées par l'employeur ou par une institution de prévoyance professionnelle, à moins que le bénéficiaire ne les réinvestisse dans un délai d'un an dans une institution de prévoyance au sens de l'article 27, lettre c, LIPP;<sup>(1)</sup>
+- k)  les dévolutions de fortune ensuite d'une succession, d'un legs, d'une donation, de la liquidation du régime matrimonial ou de la liquidation des rapports patrimoniaux des partenaires enregistrés, au sens des articles 8, alinéa 2, et 27, lettre d, LIPP;<sup>(1)</sup>
 - l) <sup>(7)</sup>
-- m) les prestations reçues en vertu d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille au sens de l'article 27, lettre f, LIPP;[^m1]
-- n)  les prestations de l’assurance militaire, de même que la solde du service militaire et l’indemnité de fonction pour service de protection civile, ainsi que l’argent de poche des personnes astreintes au service civil, au sens de l’article 27, lettre g, LIPP et la solde des sapeurs-pompiers de milice, au sens de l’article 27, lettre m, LIPP;[^m6]
-- o)  les versements pour tort moral au sens de l'article 27, lettre h, LIPP;[^m1]
+- m) les prestations reçues en vertu d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille au sens de l'article 27, lettre f, LIPP;<sup>(1)</sup>
+- n)  les prestations de l’assurance militaire, de même que la solde du service militaire et l’indemnité de fonction pour service de protection civile, ainsi que l’argent de poche des personnes astreintes au service civil, au sens de l’article 27, lettre g, LIPP et la solde des sapeurs-pompiers de milice, au sens de l’article 27, lettre m, LIPP;<sup>(6)</sup>
+- o)  les versements pour tort moral au sens de l'article 27, lettre h, LIPP;<sup>(1)</sup>
 - p) <sup>(7)</sup>
-- q)  le gain en capital réalisé lors de l'aliénation d'éléments de la fortune privée au sens de l'article 27, lettre j, LIPP;[^m1]
-- r)   les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de l'article 27, lettre k, LIPP;[^m1]
-- s)  les petites rémunérations provenant d’une activité lucrative salariée faisant l’objet de la procédure simplifiée prévue aux articles 2 et 3 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, au sens de l’article 44 LIPP.[^m1]
+- q)  le gain en capital réalisé lors de l'aliénation d'éléments de la fortune privée au sens de l'article 27, lettre j, LIPP;<sup>(1)</sup>
+- r)  les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de l'article 27, lettre k, LIPP;<sup>(1)</sup>
+- s)  les petites rémunérations provenant d’une activité lucrative salariée faisant l’objet de la procédure simplifiée prévue aux articles 2 et 3 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, au sens de l’article 44 LIPP.<sup>(1)</sup>
 
 <sup>2</sup> Le Conseil d'Etat définit par règlement les revenus pour lesquels un coefficient ou un forfait est pris en compte dans le cadre de l'actualisation d'éléments composant le socle du revenu déterminant unifié.<sup>(8)</sup>
 
@@ -98,13 +100,13 @@ silgeneve, 1
 <sup>1</sup> Les déductions suivantes sont prises en compte dans le calcul du socle du revenu déterminant unifié :<sup>(7)</sup> a)  les déductions de prévoyance au sens de l’article 31, lettre a, LIPP et les cotisations versées aux caisses de compensation AVS en vertu de la procédure simplifiée prévue aux articles 2 et 3 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, au sens de l’article 44 LIPP;<sup>(7)</sup>
 
 - b)  les cotisations pour l'assurance-accidents non professionnels;
-- c)  les cotisations, à l'exception de tout autre versement, versées en vue d'acquérir des droits dans une institution de prévoyance professionnelle au sens de l'article 31, lettre b, LIPP;[^m1]
-- d)  les frais professionnels au sens de l'article 29, alinéas 1 et 2, LIPP et les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, au sens et dans la limite de l'article 36B LIPP; les frais justifiés par l'usage commercial et professionnel au sens de l'article 30 LIPP pour les personnes exerçant une activité lucrative indépendante, à l'exception des pertes reportées et des
+- c)  les cotisations, à l'exception de tout autre versement, versées en vue d'acquérir des droits dans une institution de prévoyance professionnelle au sens de l'article 31, lettre b, LIPP;<sup>(1)</sup>
+- d)  les frais professionnels au sens de l'article 29, alinéas 1 et 2, LIPP et les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, au sens et dans la limite de l'article 36B LIPP; les frais justifiés par l'usage commercial et professionnel au sens de l'article 30 LIPP
 
-silgeneve, 2 intérêts des dettes finançant les participations d'au moins 20% au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative déclarées volontairement comme fortune commerciale;<sup>(8)</sup>
+silgeneve, 2 pour les personnes exerçant une activité lucrative indépendante, à l'exception des pertes reportées et des intérêts des dettes finançant les participations d'au moins 20% au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative déclarées volontairement comme fortune commerciale;<sup>(8)</sup>
 
-- e)  les frais de garde des enfants au sens de l'article 35 LIPP;[^m1]
-- f)   la pension alimentaire et les contributions d'entretien pour les enfants versées au conjoint divorcé, séparé judiciairement ou de fait, ainsi que les contributions d’entretien versées au partenaire ou ex-partenaire enregistré en cas de suspension de la vie commune ou de dissolution du partenariat enregistré, au sens des articles 8, alinéa 2, et 33 LIPP;[^m1]
+- e)  les frais de garde des enfants au sens de l'article 35 LIPP;<sup>(1)</sup>
+- f)   la pension alimentaire et les contributions d'entretien pour les enfants versées au conjoint divorcé, séparé judiciairement ou de fait, ainsi que les contributions d’entretien versées au partenaire ou ex-partenaire enregistré en cas de suspension de la vie commune ou de dissolution du partenariat enregistré, au sens des articles 8, alinéa 2, et 33 LIPP;<sup>(1)</sup>
 - g)  les frais liés à un handicap, au sens de l’article 32, lettre c, LIPP;<sup>(7)</sup>
 - h)  les frais médicaux et dentaires à charge, pour la part qui dépasse 5% du revenu net calculé selon les articles 4 et 5, alinéa 1, lettres a à g, de la présente loi.<sup>(8)</sup>
 
@@ -119,11 +121,11 @@ Le socle du revenu déterminant unifié comprend les éléments de fortune immob
 - d)  les créances hypothécaires et chirographaires;
 - e)  les éléments composant la fortune commerciale;
 - f)   les assurances-vie et vieillesse pour leur valeur de rachat;
-- g)  tout autre élément de fortune, à l’exclusion des meubles meublants et du capital versé à titre d’épargne à une institution de prévoyance.[^m1]
+- g)  tout autre élément de fortune, à l’exclusion des meubles meublants et du capital versé à titre d’épargne à une institution de prévoyance.<sup>(1)</sup>
 
 ### Art. 7 Déductions sur la fortune prises en compte <a id="art-7"></a>
 
-Les déductions sur la fortune suivantes sont prises en compte dans le calcul du socle du revenu déterminant unifié (art. 56 LIPP) :<sup>(7)</sup> a) [^m1]
+Les déductions sur la fortune suivantes sont prises en compte dans le calcul du socle du revenu déterminant unifié (art. 56 LIPP) :<sup>(7)</sup> a) <sup>(1)</sup>
 
 - b)  les dettes chirographaires et hypothécaires;
 - c)  les passifs et découverts commerciaux.
@@ -189,8 +191,8 @@ Au sens de la présente loi, les termes ci-après ont la signification suivante 
 
 <sup>1</sup> Les prestations catégorielles et de comblement doivent être demandées dans l’ordre suivant :
 
-- a)  les prestations catégorielles : 1°  les subsides de l’assurance-maladie, 2°  l’avance des pensions alimentaires, 3°  les allocations de logement, 4°  les subventions personnalisées habitations mixtes (HM);
-- b)  les prestations de comblement : 1°  les prestations complémentaires fédérales à l’AVS, 2°  les prestations complémentaires fédérales à l’AI, 3°  les prestations complémentaires cantonales à l’AVS, 4°  les prestations complémentaires cantonales à l’AI, 5°  les bourses d’études, 6°  les prestations complémentaires familiales, 7°  l’aide sociale, 8°  l’aide sociale aux rentiers AVS/AI.
+- a)  les prestations catégorielles : 1° les subsides de l’assurance-maladie, 2° l’avance des pensions alimentaires, 3° les allocations de logement, 4° les subventions personnalisées habitations mixtes (HM);
+- b)  les prestations de comblement : 1° les prestations complémentaires fédérales à l’AVS, 2° les prestations complémentaires fédérales à l’AI, 3° les prestations complémentaires cantonales à l’AVS, 4° les prestations complémentaires cantonales à l’AI, 5° les bourses d’études, 6° les prestations complémentaires familiales, 7° l’aide sociale, 8° l’aide sociale aux rentiers AVS/AI.
 
 silgeneve, 4
 
@@ -255,19 +257,34 @@ silgeneve, 5
 - a)  toutes les données qu’ils ont obtenues de l’intéressé dans l’examen de la demande de prestation et qui sont indispensables au calcul du revenu déterminant unifié au sens de l’article 9 de la présente loi;
 - b)  la décision de prestation établie sur la base du revenu déterminant unifié et notifiée à l’intéressé.
 
+### Art. 13F<sup>(9)</sup> Entraide administrative <a id="art-13f"></a>
+
+<sup>1</sup> Les services et institutions délivrant des prestations visées à l’article 13, l’office cantonal de la population et des migrations et l’administration fiscale cantonale en qualité de services fournisseurs de données au sens de l’article 13C, ainsi que le centre de compétences du revenu déterminant unifié en qualité d’organe responsable de l’exploitation du dispositif au sens de l’article 3B, sont autorisés à communiquer spontanément entre eux les pièces et informations nécessaires et pertinentes pour accomplir les tâches suivantes :
+
+- a)  établir le droit aux prestations;
+- b)  calculer et verser les prestations;
+- c)  prévenir les versements indus;
+- d)  demander la restitution des prestations indûment versées et faciliter les procédures de recouvrement y relatives.
+
+<sup>2</sup> Ils sont autorisés à signaler spontanément aux autres services de l’administration cantonale, qui sont amenés à rendre des décisions en matière de prestations des assurances sociales, les pièces et informations nécessaires et aptes à atteindre leur objectif de contrôle dans le cadre de la délivrance de leurs prestations.
+
+<sup>3</sup> Le département chargé des politiques sociales, soit pour lui l’office de l’action, de l’insertion et de l’intégration sociales, tient à jour un fichier des services autorisés à consulter et transmettre les pièces et informations au sens de l’alinéa 1.
+
+<sup>4</sup> Toute personne qui sollicite et perçoit des prestations sociales cantonales est informée par écrit que les services et institutions visés à l’alinéa 1 peuvent s’échanger les pièces et informations qu’elle a fournies.
+
 ## Chapitre IIIB<sup>(7)</sup> Emoluments, restitution et sanctions
 
-### Art. 13F<sup>(7)</sup> Emoluments <a id="art-13f"></a>
+### Art. 13G<sup>(9)</sup> Emoluments <a id="art-13g"></a>
 
 <sup>1</sup> La communication de données entre institutions soumises à la présente loi ne donne pas lieu à la perception d’un émolument.
 
 <sup>2</sup> Les dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, et de son règlement d’application, du 21 décembre 2011, sont applicables aux institutions non soumises à la présente loi.
 
-### Art. 13G<sup>(7)</sup> Restitution <a id="art-13g"></a>
+### Art. 13H<sup>(9)</sup> Restitution <a id="art-13h"></a>
 
 La restitution des prestations, ainsi que la remise de l’obligation de rembourser les prestations perçues indûment, sont régies par les dispositions des lois spéciales des services et institutions soumis à la présente loi.
 
-### Art. 13H<sup>(7)</sup> Sanctions <a id="art-13h"></a>
+### Art. 13I<sup>(9)</sup> Sanctions <a id="art-13i"></a>
 
 Le fait de donner sciemment des renseignements inexacts ou incomplets, de même que le manquement à l’obligation de communiquer les éléments permettant le calcul et l’actualisation du revenu déterminant unifié sont réprimés selon les dispositions prévues par la loi spéciale régissant l’octroi de la prestation.
 
@@ -293,39 +310,24 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Modification du 5 juin 2014
 
+silgeneve, 6
+
 <sup>2</sup> Les prestations versées en application de l’article 60, alinéas 3 à 8, de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007, sont exclues du champ d’application de la présente loi.<sup>(7)</sup>
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
-
-| J 4 06         L sur le revenu déterminant unifié | 19.05.2005 | 01.01.2007 |
-|---|---|---|
+### Date Entrée en RSG Intitulé d'adoption vigueur J 4 06 L sur le revenu déterminant 19.05.2005 01.01.2007 unifié 
 
 Modifications :
 
-| 1.  n. : 4/b phr. 2, 4/d phr. 2, 4/r, 4/s; | 27.09.2009 | 01.01.2010 |
-|---|---|---|
-
-n.t. : 3/1, 4/a, 4/b, 4/d, 4/e, 4/f, 4/g, 4/i, 4/j, 4/k, 4/l, 4/m, 4/n, 4/o, 4/p, 4/q, 5/a, 5/c, 5/d, 5/e, 5/f, 6 phr.1, 6/g, 7 phr. 1;
-
+- 1. n. : 4/b phr. 2, 4/d phr. 2, 4/r, 4/s; 27.09.2009 01.01.2010 n.t. : 3/1, 4/a, 4/b, 4/d, 4/e, 4/f, 4/g, 4/i, 4/j, 4/k, 4/l, 4/m, 4/n, 4/o, 4/p, 4/q, 5/a, 5/c, 5/d, 5/e, 5/f, 6 phr.1, 6/g, 7 phr. 1;
 - a. : 7/a
-
-| 2.  n. : 13/1a 4° | 17.12.2009 | 01.06.2012 |
-|---|---|---|
-| 3.  n. : (d. : 2/2b >> 2/2c) 2/2b; n.t. : 4/p | 11.02.2011 | 01.11.2012 |
-| 4.  n.t. : 13/2 | 18.03.2011 | 01.01.2012 |
-| 5.  n.t. : rectification selon 7C/1, B 2 05 (13/2) | 03.06.2013 | 03.06.2013 |
-| 6.  n.t. : 4/n | 29.08.2013 | 01.01.2014 |
-| 05.06.2014 | 06.09.2014 |
-
-- 7.  n. : 3A, 3B, 5/1h, 5/2, chap. IIA, 13A, chap. IIIA, 13B, 13C, 13D, 13E, chap. IIIB, 13F, 13G, 13H, 17/2;
-
-silgeneve, 6 n.t. : intitulé de la loi, chap. I, 1, 2, 3, chap. II, 4 phr. 1, 4/c, 4/f, 4/h, 5/1 phr. 1, 5/1a, 5/1d, 5/1g, 6 phr. 1, 7 phr. 1, 8, 9, 10, chap. III, 11/2, 12/c, 13;
-
-- a. : 4/l, 4/p, 14/2 (d. : 14/3 >> 14/2) 27.01.2017 10.05.2017
-
-8\.  n. : 4/2, (d. : 10/3-4 >> 10/5-6) 10/3, 10/4; n.t. : 2/2, 3/2, 5/1d, 5/1h, 5/2, 9, 10/1, 13A/1, 13E/1
+- 2. n. : 13/1a 4° 17.12.2009 01.06.2012
+- 3. n. : (d. : 2/2b >> 2/2c) 2/2b; n.t. : 4/p 11.02.2011 01.11.2012
+- 4. n.t. : 13/2 18.03.2011 01.01.2012
+- 5. n.t. : rectification selon 7C/1, B 2 05 03.06.2013 03.06.2013 (13/2)
+- 6. n.t. : 4/n 29.08.2013 01.01.2014
+- 7. n. : 3A, 3B, 5/1h, 5/2, chap. IIA, 13A, 05.06.2014 06.09.2014 chap. IIIA, 13B, 13C, 13D, 13E, chap. IIIB, 13F, 13G, 13H, 17/2; n.t. : intitulé de la loi, chap. I, 1, 2, 3, chap. II, 4 phr. 1, 4/c, 4/f, 4/h, 5/1 phr. 1, 5/1a, 5/1d, 5/1g, 6 phr. 1, 7 phr. 1, 8, 9, 10, chap. III, 11/2, 12/c, 13;
+- a. : 4/l, 4/p, 14/2 (d. : 14/3 >> 14/2)
+- 8. n. : 4/2, (d. : 10/3-4 >> 10/5-6) 10/3, 10/4; 27.01.2017 10.05.2017 n.t. : 2/2, 3/2, 5/1d, 5/1h, 5/2, 9, 10/1, 13A/1, 13E/1
+- 9. n. : 1/3, (d. : 13F-13H >> 13G-13I) 13F; 03.06.2021 28.08.2021 n.t. : 3/2
 
 silgeneve, 7
-
-[^m1]: 1. n. : 4/b phr. 2, 4/d phr. 2, 4/r, 4/s; (27.09.2009, 01.01.2010)
-[^m6]: 6. n.t. : 4/n (29.08.2013, 01.01.2014)
