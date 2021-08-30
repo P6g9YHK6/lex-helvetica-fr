@@ -4,15 +4,13 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2021-06-26"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l’exercice des droits politiques (LEDP) 
+# Loi sur l’exercice des droits politiques (LEDP) 
 
 du 15 octobre 1982<sup>(a)</sup>
 
@@ -20,21 +18,23 @@ du 15 octobre 1982<sup>(a)</sup>
 
 Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale sur les droits politiques, du 17 décembre 1976; vu l’ordonnance fédérale sur les droits politiques, du 24 mai 1978; vu la loi fédérale sur les personnes et les institutions suisses à l’étranger, du 26 septembre 2014;<sup>(72)</sup> vu l’ordonnance fédérale sur les personnes et les institutions suisses à l’étranger, du 7 octobre 2015;<sup>(72)</sup> vu les articles 44 à 79, 81, 102, 122 et 123, 129, 140 et 141 de la constitution de la République et canton de Genève, du 14 octobre 2012,<sup>(53)</sup> décrète ce qui suit :
 
-## Titre I Dispositions générales Chapitre I<sup>(53)</sup> Titularité des droits politiques et rôles électoraux 
+## Titre I Dispositions générales
 
-### Art. 1<sup>(53)</sup> En matière fédérale <a id="art-1"></a>
+### Chapitre I<sup>(53)</sup> Titularité des droits politiques et rôles électoraux
+
+#### Art. 1<sup>(53)</sup> En matière fédérale <a id="art-1"></a>
 
 La titularité des droits politiques en matière fédérale est définie par le droit fédéral.
 
-### Art. 2<sup>(80)</sup> En matière cantonale <a id="art-2"></a>
+#### Art. 2<sup>(80)</sup> En matière cantonale <a id="art-2"></a>
 
 La titularité des droits politiques en matière cantonale est définie par l’article 48, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012.
 
-### Art. 3<sup>(80)</sup> En matière communale <a id="art-3"></a>
+#### Art. 3<sup>(80)</sup> En matière communale <a id="art-3"></a>
 
 La titularité des droits politiques en matière communale est définie par l’article 48, alinéas 2 et 3, de la constitution de la République et canton de Genève, du 14 octobre 2012.
 
-### Art. 4<sup>(39)</sup> Rôles électoraux <a id="art-4"></a>
+#### Art. 4<sup>(39)</sup> Rôles électoraux <a id="art-4"></a>
 
 <sup>1</sup> Les électeurs et électrices, à l'exception des Suisses de l'étranger, sont inscrits d'office sur les rôles électoraux, tenus à jour par l'office cantonal de la population et des migrations<sup>(61)</sup>.
 
@@ -42,7 +42,7 @@ La titularité des droits politiques en matière communale est définie par l’
 
 <sup>3</sup> Les rôles électoraux font autorité pour chaque opération électorale.<sup>(72)</sup>
 
-### Art. 5<sup>(53)</sup> Publication du nombre d’électeurs et d’électrices <a id="art-5"></a>
+#### Art. 5<sup>(53)</sup> Publication du nombre d’électeurs et d’électrices <a id="art-5"></a>
 
 <sup>1</sup> Le Conseil d’Etat constate au début de chaque année, sur la base des rôles électoraux au 31 décembre de l’année précédente, le nombre d’électeurs et d’électrices du canton et de chaque commune.
 
@@ -52,41 +52,38 @@ La titularité des droits politiques en matière communale est définie par l’
 - b)  pour une initiative populaire législative cantonale, conformément à l’article 57, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012;
 - c)  pour un référendum cantonal, conformément à l’article 67, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012;
 - d)  pour une initiative populaire communale, conformément à l’article 71, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012;
-
-silgeneve, 1
-
 - e)  pour un référendum communal, conformément à l’article 77, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012.
 
 <sup>3</sup> Le Conseil d’Etat adopte par voie réglementaire les données précitées.
 
-### Art. 6<sup>(9)</sup> Carte de vote <a id="art-6"></a>
+#### Art. 6<sup>(9)</sup> Carte de vote <a id="art-6"></a>
 
 <sup>1</sup> Tout citoyen ou citoyenne, inscrit au rôle électoral, reçoit pour chaque opération électorale une carte de vote obligatoire.
 
 <sup>2</sup> Le règlement fixe les conditions dans lesquelles la carte de vote peut être remplacée par un autre document.
 
-### Art. 7<sup>(9)</sup> <a id="art-7"></a>
+#### Art. 7<sup>(9)</sup> <a id="art-7"></a>
 
-### Art. 8<sup>(9)</sup> Changement de domicile <a id="art-8"></a>
+#### Art. 8<sup>(9)</sup> Changement de domicile <a id="art-8"></a>
 
 En cas de changement de domicile politique, l’électeur et l’électrice sont inscrits d’office sur les rôles électoraux de l’arrondissement électoral de leur nouveau domicile. Ils sont avisés de cette inscription.
 
-### Art. 9<sup>(80)</sup> <a id="art-9"></a>
+#### Art. 9<sup>(80)</sup> <a id="art-9"></a>
 
-### Art. 10<sup>(9)</sup> Radiation d’office <a id="art-10"></a>
+#### Art. 10<sup>(9)</sup> Radiation d’office <a id="art-10"></a>
 
 Sont radiés d’office des rôles électoraux :
 
 - a)  les noms des électeurs et électrices décédés après transmission de l’avis de décès par les officiers de l’état civil;
 - b)  les noms des électeurs et électrices qui ont définitivement retiré les papiers qu’ils avaient déposés à l’office cantonal de la population et des migrations<sup>(61)</sup> ou dont les papiers ont été renvoyés à la commune d’origine.
 
-### Art. 11<sup>(46)</sup> <a id="art-11"></a>
+#### Art. 11<sup>(46)</sup> <a id="art-11"></a>
 
-### Art. 12<sup>(9)</sup> Consultation <a id="art-12"></a>
+#### Art. 12<sup>(9)</sup> Consultation <a id="art-12"></a>
 
 Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations<sup>(61)</sup>, soit auprès des mairies.
 
-### Art. 13<sup>(9)</sup> Réclamations <a id="art-13"></a>
+#### Art. 13<sup>(9)</sup> Réclamations <a id="art-13"></a>
 
 <sup>1</sup> Les réclamations concernant les rôles électoraux peuvent être adressées :
 
@@ -95,7 +92,7 @@ Les rôles électoraux peuvent être consultés soit à l’office cantonal de l
 
 <sup>2</sup> L'office cantonal de la population et des migrations se prononce sur les réclamations dans un délai de 48 heures, sous réserve d'une décision immédiate avant la clôture des rôles électoraux. Il ne rend pas de décision entre la clôture des rôles et le dernier jour du scrutin.<sup>(72)</sup>
 
-### Art. 14<sup>(72)</sup> Clôture <a id="art-14"></a>
+#### Art. 14<sup>(72)</sup> Clôture <a id="art-14"></a>
 
 Les rôles électoraux sont clos le cinquième jour qui précède le dernier jour du scrutin.
 
@@ -122,8 +119,6 @@ Les rôles électoraux sont clos le cinquième jour qui précède le dernier jou
 #### Etablissements hospitaliers ou de retraite
 
 <sup>3</sup> L’électeur ou l’électrice séjournant durablement dans un établissement hospitalier ou de retraite a la faculté d’exercer son droit de vote dans l’arrondissement électoral où se trouvait son dernier domicile politique dans le canton avant son entrée dans l’établissement, à condition qu’il en fasse la demande.
-
-silgeneve, 2
 
 ### Chapitre III Arrondissements électoraux et locaux de vote
 
@@ -185,8 +180,6 @@ silgeneve, 2
 
 <sup>3</sup> Le règlement fixe l’ordre des dépôts des listes.<sup>(9)</sup>
 
-silgeneve, 3
-
 <sup>4</sup> Pour les élections du Grand Conseil, du Conseil d’Etat, du pouvoir judiciaire, de la Cour des comptes, du Conseil des Etats et des conseils administratifs communaux, chaque candidat doit indiquer par écrit, outre son acceptation prévue par l’alinéa 2 du présent article :<sup>(72)</sup> a)  sa formation professionnelle et son activité actuelle;
 
 - b)  les conseils professionnels ou civils importants où il siège.<sup>(23)</sup>
@@ -238,8 +231,6 @@ Au cas où le service des votations et élections constate qu’une des indicati
 <sup>1</sup> Un électeur ne peut signer qu’une liste de candidats ou qu’une prise de position.
 
 <sup>2</sup> Il ne peut pas retirer sa signature après le dépôt de la liste ou de la prise de position.
-
-silgeneve, 4
 
 <sup>3</sup> Si un électeur a signé plusieurs listes de candidats ou plusieurs prises de position, seule la signature apposée sur la première liste déposée est valable; les autres sont nulles.<sup>(46)</sup>
 
@@ -294,8 +285,6 @@ La chancellerie d'Etat vérifie si les prises de position et les listes de candi
 <sup>3</sup> L’autorité compétente en matière de droits politiques (ci-après : l’autorité compétente) peut fixer les emplacements d’affichage, après consultation de la commune.
 
 <sup>4</sup> Les emplacements d’affichage sont attribués dans l’ordre suivant :
-
-silgeneve, 5
 
 - a)  les affiches des partis politiques siégeant au Grand Conseil (pour les votations fédérales et cantonales) et au Conseil municipal pour les votations communales, dans l’ordre du nombre de leurs sièges respectifs dans chacun de ces conseils. Lorsque 2 partis ont le même nombre de sièges, l’ordre alphabétique s’applique;
 - b)  les affiches des comités d’initiative et référendaire;
@@ -352,8 +341,6 @@ Lorsque les périodes d’affichage pour des votations et des élections sont, a
 #### Art. 32<sup>(9)</sup> Désignation des présidents et vice-présidents <a id="art-32"></a>
 
 Lors de la session d’automne, le Conseil municipal, sur proposition du Conseil administratif ou du maire, désigne pour l’année à venir et selon les directives du service des votations et élections<sup>(34)</sup>, les présidents et vice-présidents titulaires, ainsi que leurs suppléants, de chaque arrondissement électoral de la commune.
-
-silgeneve, 6
 
 #### Art. 33<sup>(9)</sup> Choix <a id="art-33"></a>
 
@@ -415,8 +402,6 @@ Les jurés sont chargés du contrôle de l’identité des électeurs et de la s
 
 #### Art. 43<sup>(9)</sup> Aménagement <a id="art-43"></a>
 
-silgeneve, 7
-
 <sup>1</sup> La mairie doit aménager les locaux de vote de manière à assurer l’indépendance de l’électeur, la facilité et le secret du vote. Des isoloirs sont disposés à cet effet.
 
 <sup>2</sup> Elle met à disposition des emplacements pour l’affichage.
@@ -429,7 +414,7 @@ silgeneve, 7
 
 <sup>2</sup> Toute manifestation est interdite à l’intérieur du local de vote, ainsi qu’à ses abords.
 
-<sup>3</sup> La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité, de l’emploi et de la santé<sup>(77)</sup>.
+<sup>3</sup> La récolte des signatures aux abords du local de vote est soumise à autorisation du département de la sécurité, de la population et de la santé<sup>(82)</sup>.
 
 #### [Art. 46, 47]<sup>(9)</sup> <a id="art-46"></a> <a id="art-47"></a>
 
@@ -483,8 +468,6 @@ L’urne scellée à l’issue du dépouillement, respectivement du tri, contena
 - a)  par le service des votations et élections<sup>(34)</sup> pour les élections fédérales et cantonales;
 - b)  par les communes pour les élections communales, selon les instructions du service.<sup>(21)</sup>
 
-silgeneve, 8
-
 ##### Armoiries publiques
 
 <sup>3</sup> L’utilisation des armoiries publiques est interdite sauf pour le bulletin officiel.<sup>(46)</sup>
@@ -533,8 +516,6 @@ Le droit fédéral fixe les conditions d'expédition du matériel de vote aux é
 #### Art. 56 Choix <a id="art-56"></a>
 
 Le vote ne peut être exercé que par l’utilisation :
-
-silgeneve, 9
 
 - a)  pour les votations : 1° du bulletin de vote sur lequel la réponse à la question ou aux questions posées doit être cochée à la main, pour le vote à l'urne ou par correspondance,
 
@@ -594,8 +575,6 @@ silgeneve, 9
 
 <sup>2</sup> Les membres de la commission électorale centrale ont accès en tout temps au code source mentionné à l’alinéa 1.
 
-silgeneve, 10
-
 ##### Art. 60C<sup>(72)</sup> Vote électronique : sécurité <a id="art-60c"></a>
 
 <sup>1</sup> Les applications informatiques liées au vote électronique doivent être clairement séparées des autres applications.
@@ -648,8 +627,6 @@ Le vote par procuration est interdit.
 - h)  si plusieurs bulletins ont été introduits dans une enveloppe de vote, indépendamment du contenu des bulletins.<sup>(66)</sup>
 
 <sup>2</sup> Les bulletins électroniques sont nuls s'ils ne peuvent être correctement lus.
-
-silgeneve, 11
 
 ##### Art. 65 Nullité des suffrages <a id="art-65"></a>
 
@@ -717,8 +694,6 @@ Le Conseil d’Etat détermine par voie réglementaire les conditions et les mon
 
 #### Art. 70<sup>(9)</sup> <a id="art-70"></a>
 
-silgeneve, 12
-
 #### Art. 71 Procès-verbal <a id="art-71"></a>
 
 <sup>1</sup> Un procès-verbal des opérations électorales est établi en double exemplaire.
@@ -778,8 +753,6 @@ Si une irrégularité viciant le résultat général d’une opération élector
 Le règlement d'application de la présente loi fixe pour le surplus l'organisation et le fonctionnement de la commission électorale centrale.
 
 ### Chapitre XII Publication des résultats
-
-silgeneve, 13
 
 #### Art. 76 Publication et affichage <a id="art-76"></a>
 
@@ -843,8 +816,6 @@ Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles,
 
 ##### Art. 83<sup>(9)</sup> Propagande communale <a id="art-83"></a>
 
-silgeneve, 14
-
 <sup>1</sup> Les communes ne sont pas autorisées à faire de la propagande électorale, ni à supporter les frais de celle des partis politiques, autres associations ou groupements.
 
 <sup>2</sup> Elles peuvent en revanche organiser des débats contradictoires ou y participer.
@@ -905,8 +876,6 @@ La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à 
 
 <sup>2</sup> Une loi contenant des dispositions soumises à l’article 67, alinéa 1, et à l’article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, est soumise dans son ensemble au référendum prévu par l'article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012.<sup>(71)</sup>
 
-silgeneve, 15
-
 <sup>3</sup> En dérogation aux alinéas 1 et 2, s’il n’existe pas de lien intrinsèque entre les dispositions soumises à l’article 67, alinéa 1, de la constitution de la République et canton de Genève, du 14 octobre 2012, et celles soumises à l’article 67, alinéa 2, de la constitution de la République et canton de Genève, du 14 octobre 2012, le Conseil d’Etat scinde la loi les contenant aux fins de sa publication.<sup>(71)</sup>
 
 ##### Votation subséquente au référendum
@@ -955,8 +924,6 @@ Les auteurs de l’initiative ou du référendum peuvent remettre des listes de 
 <sup>2</sup> Le service des votations et élections procède à un comptage intermédiaire des signatures valides après le dépôt partiel. Il communique ensuite le résultat au mandataire ou à son remplaçant.<sup>(74)</sup>
 
 <sup>3</sup> Le service des votations et élections peut facturer au mandataire ou à son remplaçant les frais effectifs découlant de l'organisation du comptage intermédiaire prévu lorsqu'il n'est pas procédé au dépôt partiel convenu ou lorsque celui-ci a lieu avec retard.<sup>(74)</sup>
-
-silgeneve, 16
 
 <sup>4</sup> Le dernier dépôt des listes doit être effectué avant la fermeture des bureaux dans le délai fixé par la constitution de la République et canton de Genève, du 14 octobre 2012.<sup>(74)</sup>
 
@@ -1024,8 +991,6 @@ L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 
 
 <sup>4</sup> La décision du Conseil d’Etat est publiée dans la Feuille d’avis officielle.
 
-silgeneve, 17
-
 ###### Art. 92B<sup>(53)</sup> Examen de la validité de l’initiative populaire communale <a id="art-92b"></a>
 
 <sup>1</sup> Le Conseil d’Etat se prononce sur la validité de l’initiative populaire communale au plus tard 4 mois après la constatation de son aboutissement.
@@ -1085,8 +1050,6 @@ En cas d’égalité des suffrages, il est procédé à un tirage au sort public
 <sup>1</sup> En cas de vacance en cours de mandat, le nouveau magistrat est élu jusqu’à la fin de la période administrative concernée. Le Conseil d’Etat fixe la date d’entrée en fonction.
 
 <sup>2</sup> Une élection complémentaire n'est pas organisée si la vacance se produit dans les 6 mois qui précèdent la date de l'élection générale. L'article 119 est réservé.<sup>(72)</sup>
-
-silgeneve, 18
 
 #### Section 2 Types d’élections majoritaires
 
@@ -1148,9 +1111,7 @@ L’élection des maires et des adjoints se fait sur le même bulletin qui préc
 
 ###### Art. 116<sup>(23)</sup> Conditions <a id="art-116"></a>
 
-<sup>1</sup> Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire, du 26 septembre 2010<sup>(44)</sup>. L’article 24,
-
-silgeneve, 19 alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des prud’hommes.
+<sup>1</sup> Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils remplissent les conditions prévues par la loi sur l’organisation judiciaire, du 26 septembre 2010<sup>(44)</sup>. L’article 24, alinéas 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats qui se présentent pour la première fois à une fonction de magistrat au pouvoir judiciaire, à l’exception des candidats à un poste de juge suppléant ou de juge assesseur ainsi qu’à l’élection de la juridiction des prud’hommes.
 
 <sup>2</sup> Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son élection et il est procédé à une élection complémentaire pour pourvoir le siège vacant.
 
@@ -1203,8 +1164,6 @@ silgeneve, 19 alinéas 5, 6 et 7, leur est en outre applicable à chaque électi
 ###### Art. 121<sup>(73)</sup> Eligibilité des juges prud’hommes <a id="art-121"></a>
 
 <sup>1</sup> Sont éligibles les employeurs et salariés, désignés comme tels par les organisations professionnelles :
-
-silgeneve, 20
 
 - a)  de nationalité suisse, âgés de 18 ans révolus, exerçant depuis 1 an au moins leur activité professionnelle dans le canton ou, pour les personnes sans emploi au moment du dépôt de la candidature, ayant exercé en dernier lieu leur activité professionnelle dans le canton pendant 1 an au moins;
 - b)  de nationalité étrangère ayant exercé pendant 8 ans au moins leur activité professionnelle en Suisse, dont la dernière année au moins dans le canton.
@@ -1264,8 +1223,6 @@ Les bulletins peuvent contenir moins de noms qu’il n’y a de personnes à él
 
 <sup>2</sup> Le bulletin doit contenir le nom d’un candidat au moins.
 
-silgeneve, 21
-
 ###### Art. 127A<sup>(73)</sup> Election des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud’hommes  <a id="art-127a"></a>
 
 <sup>1</sup> Les juges conciliateurs et les juges conciliateurs-assesseurs du Tribunal des prud’hommes sont élus par le Grand Conseil, selon le même mode que les juges prud’hommes, sur la base d’une liste de candidats établie en commun par les partenaires sociaux, pour la même durée que les juges prud’hommes.
@@ -1317,8 +1274,6 @@ Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de
 ### Chapitre III Elections proportionnelles
 
 #### Section 1 Système proportionnel applicable aux élections cantonales et municipales
-
-silgeneve, 22
 
 ##### Art. 149 Listes <a id="art-149"></a>
 
@@ -1381,9 +1336,7 @@ Chaque liste admise à la répartition reçoit autant de sièges que le nombre �
 
 ###### Art. 161 Deuxième répartition <a id="art-161"></a>
 
-<sup>1</sup> Lorsque la répartition des suffrages ne permet pas d’attribuer tous les sièges à pourvoir, on divise le nombre de suffrages de chaque liste par le nombre de sièges qu’elle a déjà obtenus, augmenté d’une unité; le siège est
-
-silgeneve, 23 attribué à la liste qui a ainsi obtenu le quotient le plus élevé. On procède de même tant qu’il reste des sièges disponibles.
+<sup>1</sup> Lorsque la répartition des suffrages ne permet pas d’attribuer tous les sièges à pourvoir, on divise le nombre de suffrages de chaque liste par le nombre de sièges qu’elle a déjà obtenus, augmenté d’une unité; le siège est attribué à la liste qui a ainsi obtenu le quotient le plus élevé. On procède de même tant qu’il reste des sièges disponibles.
 
 <sup>2</sup> En cas d’égalité de quotient, le siège est attribué à la liste ayant obtenu le plus grand nombre de suffrages de liste; s’il y a égalité, il est procédé à un tirage au sort par les soins de la chancellerie d’Etat.
 
@@ -1447,8 +1400,6 @@ Le Grand Conseil prononce d’office la démission d’un député qui se trouve
 
 ##### § 3<sup>(53)</sup> Conseillers municipaux <a id="art-3-3"></a>
 
-silgeneve, 24
-
 ##### Art. 171<sup>(53)</sup> Mode et date <a id="art-171"></a>
 
 L’élection des membres des conseils municipaux a lieu, conformément aux articles 54 et 140 de la constitution de la République et canton de Genève, du 14 octobre 2012, et à la loi sur l’administration des communes, du 13 avril 1984, au cours de la période allant du 1<sup>er</sup> mars au 30 avril.
@@ -1511,8 +1462,6 @@ Si l’examen du recours nécessite un nouveau dépouillement, l’ouverture des
 
 #### Chapitre II<sup>(46)</sup> Sanctions pénales et administratives
 
-silgeneve, 25
-
 #### Section 1<sup>(46)</sup> Sanctions pénales
 
 ##### Art. 183 Dispositions générales <a id="art-183"></a>
@@ -1556,8 +1505,6 @@ La complicité est punissable.<sup>(33)</sup>
 #### Titre IV<sup>(46)</sup> Dispositions finales et transitoires
 
 ##### Art. 188 Dérogation <a id="art-188"></a>
-
-silgeneve, 26
 
 <sup>1</sup> En matière cantonale ou communale, le Conseil d’Etat peut, en accord avec les communes intéressées, déroger de manière limitée et à titre exceptionnel aux dispositions de la présente loi fixant les méthodes d’exercice des droits politiques et de dépouillement, afin de procéder à des tests en vue d’adapter l’exercice de ces droits aux possibilités offertes par la technique.
 
@@ -1609,11 +1556,7 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 <sup>8</sup> Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs du Tribunal des prud’hommes apportées par la loi précitée ne sont pas applicables aux conciliateurs et aux conciliateursassesseurs en activité lors de son entrée en vigueur.<sup>(73)</sup>
 
-#### Date Entrée en RSG Intitulé d'adoption vigueur 
-
-silgeneve, 27
-
-#### A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
+#### Date Entrée en RSG Intitulé d'adoption vigueur A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
 
 a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
 
@@ -1649,7 +1592,6 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
 | 29. n.t. : 4°cons., 119/1; a. : chap. IV du titre II, 178 | 20.09.2002 16.11.2002 |
 | 30. n. : (d. : 119/3 >> 119/4) 119/3 | 14.11.2003 30.12.2003 |
 | 31. n. : § 7, 141, 142, 143 | 10.06.2005 26.01.2006 |
-|  | silgeneve, 28 |
 | 32. n.t. : 3 | 27.01.2006 25.03.2006 |
 | 33. n.t. : 183 phr. 1, 184/1, 185/1, 186; a. : 187 | 17.11.2006 27.01.2007 |
 | 34. n.t. : rectification selon 7C/1, B 2 05 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e) | 20.02.2007 20.02.2007 |
@@ -1671,10 +1613,11 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
 | 50. n.t. : 9 | 11.10.2012 01.01.2013 |
 | 51. n. : 57/3, 65A/3d | 13.12.2012 09.02.2013 |
 | 52. n. : 30A, 30B; n.t. : 30 | 25.01.2013 23.03.2013 |
-| 53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A; n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, 65A/4, 86A, 89, 92/1, 95, 96, 101, 102, 103/1, 115, 120/1, 121/1, 121/2, 141, 168, § 3 de la section 2 du chap. III du titre II, 171; a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 107, 108, | 21.03.2013 01.06.2013 |
-|  | silgeneve, 29 |
+| 53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A; n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, 65A/4, 86A, 89, 92/1, 95, 96, 101, 102, | 21.03.2013 01.06.2013 |
 
-109, 110, 111, 112, 113, 114, 118, 143, 173
+103/1, 115, 120/1, 121/1, 121/2, 141, 168, § 3 de la section 2 du chap. III du titre II, 171;
+
+- a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 112, 113, 114, 118, 143, 173
 
 | 54. n.t. : 119/2 | 21.03.2013 18.05.2013 |
 |---|---|
@@ -1699,11 +1642,10 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
 | 73. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 123/4, 127A, 193/7, 193/8; n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140; a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138 | 25.11.2016 28.01.2017 |
 | 74. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 89/4; n.t. : 89/1 | 01.03.2018 28.04.2018 |
 | 75. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 04.09.2018 04.09.2018 |
-|  | silgeneve, 30 |
 | 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 94/2-3 >> 94/3-4) 94/2 | 31.01.2019 09.02.2019 |
 | 77. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 14.05.2019 14.05.2019 |
 | 78. n. : 60D/3, 60D/4; n.t. : 60D/2 | 14.05.2019 20.07.2019 |
 | 79. n.t. : rectification selon 7C/1, B 2 05 (29A/2) | 19.11.2019 19.11.2019 |
 | 80. n.t. : 2, 3; a. : 9 | 27.02.2020 19.12.2020 |
 | 81. n. : 89A | 30.04.2021 26.06.2021 |
-|  | silgeneve, 31 |
+| 82. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 31.08.2021 31.08.2021 |
