@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [B 6 05](B%206%2005%20Loi%20sur%20l%E2%80%99administration%20des%20communes%20%28LAC%29.md) | Loi sur l’administration des communes | LAC | 2003-09-20 | 2021-03-27 |
+| [B 6 05](B%206%2005%20Loi%20sur%20l%E2%80%99administration%20des%20communes%20%28LAC%29.md) | Loi sur l’administration des communes | LAC | 2003-09-20 | 2021-08-31 |
 | [B 6 05.01](B%206%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%E2%80%99administration%20des%20communes%20%28RAC%29.md) | Règlement d’application de la loi sur l’administration des communes | RAC | 2003-03-06 | 2021-01-20 |
 | [B 6 05.06](B%206%2005.06%20R%C3%A8glement%20concernant%20l%27%C3%A9charpe%20des%20maires%2C%20conseillers%20administratifs%20et%20adjoints%20des%20communes%20%28REchM%29.md) | Règlement concernant l'écharpe des maires, conseillers administratifs et adjoints des communes | REchM | 1993-06-17 | 1993-06-17 |
 | [B 6 08](B%206%2008%20Loi%20sur%20le%20renforcement%20de%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20intercommunale%20et%20le%20d%C3%A9veloppement%E2%80%A6%20%28LRPFI%29.md) | Loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité | LRPFI | 2009-11-26 | 2020-01-01 |
