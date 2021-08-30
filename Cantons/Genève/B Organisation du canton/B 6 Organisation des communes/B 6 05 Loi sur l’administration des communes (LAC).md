@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2021-03-27"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -610,7 +610,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 
 #### Art. 49 Compétences de police <a id="art-49"></a>
 
-Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité, de l’emploi et de la santé<sup>(58)</sup>.
+Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité, de la population et de la santé<sup>(63)</sup>.
 
 #### Art. 50 Représentation <a id="art-50"></a>
 
@@ -1475,4 +1475,5 @@ n.t. : 30/1u, 91/1g;
 | 60. n.t. : 9 | 26.06.2020 01.06.2020 |
 | 61. n. : 60A | 30.10.2020 01.01.2021 |
 | 62. n.t. : 131/1 | 29.01.2021 27.03.2021 |
+| 63. n.t. : rectification selon 7C/1, B 2 05 (49) | 31.08.2021 31.08.2021 |
 |  | silgeneve, 25 |

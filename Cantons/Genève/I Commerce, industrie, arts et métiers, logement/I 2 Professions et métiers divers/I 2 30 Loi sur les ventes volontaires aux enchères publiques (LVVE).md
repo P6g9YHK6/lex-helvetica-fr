@@ -4,15 +4,13 @@ nr: "I 2 30"
 title: "Loi sur les ventes volontaires aux enchères publiques"
 short: "LVVE"
 link: "https://www.lexfind.ch/fe/de/tol/30909"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur les ventes volontaires aux enchères publiques (LVVE) 
+# Loi sur les ventes volontaires aux enchères publiques (LVVE) 
 
 du 24 juin 1983
 
@@ -26,7 +24,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 236 du c
 
 <sup>1</sup> Toute vente volontaire aux enchères publiques d’objets mobiliers doit être faite par l’intermédiaire d’un huissier judiciaire, agissant en qualité d’officier public.
 
-<sup>2</sup> L’huissier peut, sous sa responsabilité, se faire assister par un crieur autorisé par le département de la sécurité, de l'emploi et de la santé<sup>(8)</sup> (ci-après : département).
+<sup>2</sup> L’huissier peut, sous sa responsabilité, se faire assister par un crieur autorisé par le département de l’économie et de l’emploi<sup>(9)</sup> (ci-après : département).
 
 ### Art. 2 Exception <a id="art-2"></a>
 
@@ -60,8 +58,6 @@ L’huissier ne peut être mandaté aux fins d’assurer en outre l’organisati
 
 - a)  d’une publicité suffisante faite à différentes reprises, au moins 8 jours à l’avance, par affiches ou par insertion d’annonces dans les journaux, mais en tout cas une fois par la voie de la Feuille d’avis officielle;
 - b)  d’une exposition publique des objets à vendre, sauf dispense accordée par le département.
-
-silgeneve, 1
 
 <sup>2</sup> Toute annonce publicitaire doit faire apparaître clairement qu’il s’agit d’une vente volontaire aux enchères publiques, contenir le nom de l’huissier qui doit diriger la vente et indiquer les lieux, dates et heures de l’exposition publique des objets à vendre et des enchères.
 
@@ -116,8 +112,6 @@ Les armes et munitions dont le commerce est soumis au contrôle de l’autorité
 L’huissier dépose les procès-verbaux des ventes volontaires aux enchères publiques auprès des autorités fiscales compétentes, en vue de leur enregistrement, prélève les droits d’enregistrement et les acquitte, conformément à la loi sur les droits d’enregistrement, du 9 octobre 1969.
 
 ### Art. 13 Emoluments <a id="art-13"></a>
-
-silgeneve, 2
 
 <sup>1</sup> Un tarif édicté par le Conseil d’Etat fixe les émoluments dus à l’huissier pour les prestations qu’il fournit dans l’exercice de ses fonctions d’officier public.
 
@@ -185,7 +179,7 @@ Le Conseil d’Etat édicte les dispositions d’application nécessaires.
 
 ### Art. 22 Clause abrogatoire <a id="art-22"></a>
 
-silgeneve, 3 Le chapitre V de la loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires et les ventes aux enchères publiques, du 27 octobre 1923, est abrogé.
+Le chapitre V de la loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires et les ventes aux enchères publiques, du 27 octobre 1923, est abrogé.
 
 ### Art. 23 Entrée en vigueur <a id="art-23"></a>
 
@@ -203,5 +197,4 @@ Modifications :
 - 6. n.t. : rectification selon 7C/1, B 2 05 (1/2) 15.05.2014 15.05.2014
 - 7. n.t. : rectification selon 7C/1, B 2 05 (1/2) 04.09.2018 04.09.2018
 - 8. n.t. : rectification selon 7C/1, B 2 05 (1/2) 14.05.2019 14.05.2019
-
-silgeneve, 4
+- 9. n.t. : rectification selon 7C/1, B 2 05 (1/2) 31.08.2021 31.08.2021
