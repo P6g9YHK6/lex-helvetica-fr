@@ -4,7 +4,7 @@ nr: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 short: "LGEPA"
 link: "https://www.lexfind.ch/fe/de/tol/30983"
-version_date: "2021-03-27"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -47,7 +47,7 @@ La présente loi a pour but de définir :
 
 <sup>1</sup> Les établissements médico-sociaux (ci-après : établissements) sont des institutions qui accueillent, conformément à la planification cantonale, des personnes qui sont, en principe, en âge de bénéficier des prestations selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et dont l'état de santé, physique ou mentale, exige des aides et des soins sans justifier un traitement hospitalier.
 
-<sup>2</sup> Les établissements peuvent, moyennant une dérogation du département de la sécurité, de l'emploi et de la santé<sup>(7)</sup> (ci-après : département), accueillir des personnes plus jeunes, dont l'état de santé physique et psychique nécessite un encadrement médico-social.
+<sup>2</sup> Les établissements peuvent, moyennant une dérogation du département de la sécurité, de la population et de la santé<sup>(9)</sup> (ci-après : département), accueillir des personnes plus jeunes, dont l'état de santé physique et psychique nécessite un encadrement médico-social.
 
 #### Art. 5 Compétences cantonales <a id="art-5"></a>
 
@@ -434,5 +434,6 @@ Modifications :
 - 6. n.t. : 14/1 21.09.2018 17.11.2018
 - 7. n.t. : rectification selon 7C/1, B 2 05 (4/2) 14.05.2019 14.05.2019
 - 8. n. : chap. IIIA, 35A, 35B, 35C 28.01.2021 27.03.2021
+- 9. n.t. : rectification selon 7C/1, B 2 05 (4/2) 31.08.2021 31.08.2021
 
 silgeneve, 7

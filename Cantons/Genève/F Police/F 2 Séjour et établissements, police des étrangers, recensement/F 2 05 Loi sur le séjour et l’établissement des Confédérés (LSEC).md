@@ -4,15 +4,13 @@ nr: "F 2 05"
 title: "Loi sur le séjour et l’établissement des Confédérés"
 short: "LSEC"
 link: "https://www.lexfind.ch/fe/de/tol/30906"
-version_date: "2020-07-18"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur le séjour et l’établissement des Confédérés (LSEC) 
+# Loi sur le séjour et l’établissement des Confédérés (LSEC) 
 
 du 28 août 2008
 
@@ -20,7 +18,7 @@ du 28 août 2008
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-### Art. 1 Obligation de s'annoncer Principe  <a id="art-1"></a>
+## Art. 1 Obligation de s'annoncer Principe  <a id="art-1"></a>
 
 <sup>1</sup> Tout citoyen suisse a le droit de s'établir en un lieu quelconque du pays.
 
@@ -28,14 +26,14 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>3</sup> De même, celui qui entend s'établir hors du canton, mettre fin à son séjour ou cesser son activité lucrative doit l'annoncer à la commune ou à l'office avant son départ.
 
-### Art. 2<sup>(1)</sup> Exceptions <a id="art-2"></a>
+## Art. 2<sup>(1)</sup> Exceptions <a id="art-2"></a>
 
 Sont dispensés de l'obligation de s'annoncer :
 
 - a)  les personnes qui séjournent dans le canton pour une durée n'excédant pas 3 mois au cours de la même année civile;
 - b)  les salariés domiciliés dans un autre canton ou à l'étranger.
 
-### Art. 3 Tâches des communes <a id="art-3"></a>
+## Art. 3 Tâches des communes <a id="art-3"></a>
 
 <sup>1</sup> Les communes sont chargées de l'application de la loi.
 
@@ -47,9 +45,9 @@ Sont dispensés de l'obligation de s'annoncer :
 - d)  de révoquer les certificats de séjour, de domicile et professionnels, si les conditions qui y sont rattachées ne sont pas ou plus remplies;
 - e)  d'établir et de délivrer les attestations de résidence.
 
-### Art. 4 Office cantonal de la population et des migrations<sup>(5)</sup> <a id="art-4"></a>
+## Art. 4 Office cantonal de la population et des migrations<sup>(5)</sup> <a id="art-4"></a>
 
-<sup>1</sup> Le département de la sécurité, de l’emploi et de la santé<sup>(7)</sup>, par l'office cantonal de la population et des migrations<sup>(5)</sup>, est l'autorité supérieure de surveillance.
+<sup>1</sup> Le département de la sécurité, de la population et de la santé<sup>(9)</sup>, par l'office cantonal de la population et des migrations<sup>(5)</sup>, est l'autorité supérieure de surveillance.
 
 <sup>2</sup> L'office agit par voie de directives et d'instructions particulières.
 
@@ -62,11 +60,11 @@ Sont dispensés de l'obligation de s'annoncer :
 - c)  de statuer sur les contestations portant sur le domicile ou le séjour;
 - d)  de corriger d'office, si nécessaire en collaborant avec d'autres services de l'Etat, les données inscrites dans le registre cantonal de la population, s'il s'avère que les renseignements ne correspondent pas à la situation de fait.
 
-### Art. 5 Obligation de renseigner <a id="art-5"></a>
+## Art. 5 Obligation de renseigner <a id="art-5"></a>
 
-silgeneve, 1 Les personnes qui ont l'obligation de s'annoncer doivent fournir aux communes ou à l'office tous les renseignements personnels ou professionnels qui sont nécessaires pour déterminer leur statut au sens de la présente loi.
+Les personnes qui ont l'obligation de s'annoncer doivent fournir aux communes ou à l'office tous les renseignements personnels ou professionnels qui sont nécessaires pour déterminer leur statut au sens de la présente loi.
 
-### Art. 6 Définitions Domicile  <a id="art-6"></a>
+## Art. 6 Définitions Domicile  <a id="art-6"></a>
 
 <sup>1</sup> Une personne ne peut avoir qu’un domicile.
 
@@ -124,8 +122,6 @@ Les certificats de domicile, de séjour et professionnels sont personnels; un ce
 
 <sup>2</sup> Les enquêteurs de l’office sont formés à la protection des données et assermentés, au sens de l’article 4, alinéa 1, de la loi sur la prestation des serments, du 24 septembre 1965, par le chef du département dont ils relèvent.
 
-silgeneve, 2
-
 <sup>3</sup> Chaque enquêteur reçoit une carte de légitimation, qu’il est tenu de présenter d’office.
 
 <sup>4</sup> En cas de doute sur l’adresse effective d’un administré, les enquêteurs de l’office sont autorisés à requérir des renseignements nécessaires à l’accomplissement de leurs tâches légales auprès des services de l’Etat, de la Confédération, des autres cantons et des établissements de droit public autonomes. Ils peuvent également solliciter des renseignements auprès des personnes vivant dans le logement indiqué comme étant celui de la personne visée par l’enquête.
@@ -144,7 +140,7 @@ silgeneve, 2
 - d)  celui qui ne communique pas aux communes ou à l'office un changement d'adresse;
 - e)  celui qui n'annonce pas son départ du canton ou la fin de son activité lucrative indépendante.
 
-<sup>2</sup> Le département de la sécurité, de l’emploi et de la santé<sup>(7)</sup> prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
+<sup>2</sup> Le département de la sécurité, de la population et de la santé<sup>(9)</sup> prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
 
 <sup>3</sup> L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.<sup>(2)</sup>
 
@@ -174,7 +170,5 @@ Modifications :
 - 4. n.t. : rectification selon 7C/1, B 2 05 (4/1, 03.09.2012 03.09.2012 12/2)
 - 5. n.t. : rectification selon 7C/1, B 2 05 (1/2, 15.05.2014 15.05.2014 4 (note), 4/1, 12/2)
 - 6. n.t. : rectification selon 7C/1, B 2 05 (4/1, 04.09.2018 04.09.2018 12/2)
-- 7. n.t. : rectification selon 7C/1, B 2 05 (4/1, 14.05.2019 14.05.2019 12/2)
-- 8. n. : 11A 13.03.2020 18.07.2020
 
-silgeneve, 3
+7\. n.t. : rectification selon 7C/1, B 2 05 (4/1, 14.05.2019 14.05.2019 12/2) 8. n. : 11A 13.03.2020 18.07.2020 9. n.t. : rectification selon 7C/1, B 2 05 (4/1, 31.08.2021 31.08.2021 12/2)

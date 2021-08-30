@@ -4,15 +4,13 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la police (LPol) 
+# Loi sur la police (LPol) 
 
 du 9 septembre 2014
 
@@ -43,7 +41,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 #### Art. 2 Subordination de la police <a id="art-2"></a>
 
-<sup>1</sup> La police est placée sous l’autorité du Conseil d’Etat, soit pour lui le chef du département de la sécurité, de l’emploi et de la santé<sup>(5)</sup> (ci-après : département).
+<sup>1</sup> La police est placée sous l’autorité du Conseil d’Etat, soit pour lui le chef du département de la sécurité, de la population et de la santé<sup>(6)</sup> (ci-après : département).
 
 <sup>2</sup> Elle est soumise à la surveillance et aux instructions du Ministère public dans l’exercice des activités de police judiciaire, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : code de procédure pénale; CPP).
 
@@ -64,8 +62,6 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 #### Art. 4 Organisation militaire <a id="art-4"></a>
 
-silgeneve, 1
-
 <sup>1</sup> La police est organisée militairement.
 
 <sup>2</sup> Elle est dirigée par un commandant de la police (ci-après : commandant) nommé par le Conseil d’Etat.
@@ -80,8 +76,8 @@ Les membres du personnel de la police sont armés et équipés aux frais de l’
 
 La police comprend :
 
-- a)  les services d’appui que sont : 1°  la direction des services d’état-major, 2°  la direction de la stratégie, 3°  la direction des ressources humaines, 4°  la direction du support et de la logistique, 5°  la direction des finances;
-- b)  les services opérationnels que sont : 6°  la direction des opérations, 7°  police-secours, 8°  la police judiciaire, 9°  la police de proximité,
+- a)  les services d’appui que sont : 1° la direction des services d’état-major, 2° la direction de la stratégie, 3° la direction des ressources humaines, 4° la direction du support et de la logistique, 5° la direction des finances;
+- b)  les services opérationnels que sont : 6° la direction des opérations, 7° police-secours, 8° la police judiciaire, 9° la police de proximité,
 
 10° la police internationale, 11° la police routière;
 
@@ -126,8 +122,6 @@ La direction des opérations :
 <sup>3</sup> Les postes de police concrétisent l’ancrage territorial de la police de proximité.
 
 #### Art. 12 Police internationale <a id="art-12"></a>
-
-silgeneve, 2
 
 <sup>1</sup> La police internationale assure la sécurité des personnes, des biens et des lieux en lien avec les activités diplomatiques, consulaires et plus généralement internationales de Genève, ainsi que celle du site aéroportuaire.
 
@@ -187,8 +181,6 @@ Le département veille au développement de collaborations avec le réseau natio
 
 <sup>1</sup> Il est institué une commission du personnel dont les membres représentent équitablement les intérêts de l’ensemble de celui-ci.
 
-silgeneve, 3
-
 <sup>2</sup> Le Conseil d’Etat fixe le nombre des membres de la commission, les modalités de l’élection à celle-ci et son mode de fonctionnement.
 
 ### Section 2 Obligations particulières
@@ -221,7 +213,7 @@ silgeneve, 3
 
 <sup>4</sup> L’obligation de garder le secret subsiste après la cessation des rapports de service.
 
-<sup>5</sup> La violation du secret de fonction est sanctionnée par l’article 320 du code pénal suisse, sans préjudice du prononcé de sanctions disciplinaires.
+<sup>5</sup> La violation du secret de fonction est sanctionnée par l’article 320 du code pénal suisse, du 21 décembre 1937, sans préjudice du prononcé de sanctions disciplinaires.
 
 <sup>6</sup> Le chef du département est l’autorité compétente pour lever le secret de fonction.
 
@@ -250,8 +242,6 @@ Les policiers peuvent prendre leur retraite dès l’âge de 58 ans, mais pas au
 #### Art. 29 Obsèques <a id="art-29"></a>
 
 L’Etat prend en charge les frais d’obsèques des membres du personnel de la police lorsqu’ils décèdent dans l’accomplissement de leurs fonctions. L’organisation de la cérémonie est arrêtée d’un commun accord entre les proches du défunt et la police.
-
-silgeneve, 4
 
 ### Section 4 Conditions d’admission, formation, avancement
 
@@ -301,9 +291,6 @@ Lorsqu’un membre de la police a accompli un acte exceptionnel de mérite, de b
 - b)  les services hors tour;
 - c)  la réduction de traitement pour une durée déterminée;
 - d)  la dégradation pour une durée déterminée;
-
-silgeneve, 5
-
 - e)  la révocation.
 
 <sup>2</sup> La dégradation entraîne une diminution de traitement, la révocation entraîne la suppression de ce dernier et de toute prestation à la charge de l’Etat. Les dispositions en matière de prévoyance demeurent réservées.
@@ -353,8 +340,6 @@ silgeneve, 5
 #### Art. 42 Inaptitude à un service de police <a id="art-42"></a>
 
 <sup>1</sup> Si un policier, bien qu’inapte à un service de police, reste capable de remplir un autre emploi, pour lequel il est qualifié, le Conseil d’Etat peut ordonner son transfert, prioritairement au sein du corps de police ou dans un autre service de l’Etat, où il servira dans des conditions salariales égales ou adaptées. Dans cette éventualité, tout ce qui a trait à la prévoyance professionnelle est réglé conformément au règlement de la caisse de prévoyance.
-
-silgeneve, 6
 
 <sup>2</sup> Le Conseil d’Etat peut déléguer la compétence de l’alinéa 1 au chef du département agissant d’entente avec l’office du personnel de l’Etat.
 
@@ -413,8 +398,6 @@ silgeneve, 6
 - c)  lorsque des raisons de sécurité le justifient.
 
 <sup>2</sup> Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible.
-
-silgeneve, 7
 
 <sup>3</sup> Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des membres du personnel de la police du même sexe.
 
@@ -479,8 +462,6 @@ La compétence d’ordonner ou d’exécuter les mesures de contrainte qui peuve
 
 <sup>2</sup> Lors de l’observation, la police peut recourir à des enregistrements audio ou vidéo ou à d’autres moyens techniques.
 
-silgeneve, 8
-
 <sup>3</sup> La poursuite d’une observation préventive ordonnée par la police au-delà d’un mois est soumise à l’autorisation du Ministère public.<sup>(2)</sup>
 
 <sup>4</sup> La police informe le Ministère public de la fin de l’observation préventive.<sup>(2)</sup>
@@ -544,8 +525,6 @@ silgeneve, 8
 
 <sup>1</sup> L’organe de médiation de la police se compose du médiateur principal et de ses adjoints.
 
-silgeneve, 9
-
 <sup>2</sup> Il est chargé :
 
 - a)  d’entendre les justiciables qui s’estiment lésés par l’action de la police;
@@ -601,12 +580,7 @@ F 1 05      L sur la police 09.09.2014 01.05.2016 Modifications et commentaire :
 
 - a. ad 56, 57, 58 : (autre date d’entrée en 09.09.2014 01.03.2017 vigueur)
 - 1. a. : 44 (Arrêt de la chambre 17.11.2016 17.11.2016 constitutionnelle de la Cour de justice ACST/11/2016)
-- 2. n. : 56/4, 56/5, 57/2, 57/3, 57/4; 24.11.2016 01.03.2017 n.t. : 56/1a, 56/3, 57/1 phr. 1, 57/1a, 58/1
-
-silgeneve, 10 phr. 1, 58/1a, 58/2, 58/3, 58/4, 58/5;
-
+- 2. n. : 56/4, 56/5, 57/2, 57/3, 57/4; 24.11.2016 01.03.2017 n.t. : 56/1a, 56/3, 57/1 phr. 1, 57/1a, 58/1 phr. 1, 58/1a, 58/2, 58/3, 58/4, 58/5;
 - a. : 67/2
 
-3\. n. : 67/2, 67/3, 67/4 25.05.2018 28.07.2018 4. n.t. : rectification selon 7C/1, B 2 05 (2/1) 04.09.2018 04.09.2018 5. n.t. : rectification selon 7C/1, B 2 05 (2/1) 14.05.2019 14.05.2019
-
-silgeneve, 11
+3\. n. : 67/2, 67/3, 67/4 25.05.2018 28.07.2018 4. n.t. : rectification selon 7C/1, B 2 05 (2/1) 04.09.2018 04.09.2018 5. n.t. : rectification selon 7C/1, B 2 05 (2/1) 14.05.2019 14.05.2019 6. n.t. : rectification selon 7C/1, B 2 05 (2/1) 31.08.2021 31.08.2021

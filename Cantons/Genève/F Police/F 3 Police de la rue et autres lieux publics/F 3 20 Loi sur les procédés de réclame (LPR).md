@@ -4,15 +4,13 @@ nr: "F 3 20"
 title: "Loi sur les procédés de réclame"
 short: "LPR"
 link: "https://www.lexfind.ch/fe/de/tol/31230"
-version_date: "2020-07-04"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2000-10-20"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur les procédés de réclame (LPR) 
+# Loi sur les procédés de réclame (LPR) 
 
 du 9 juin 2000
 
@@ -62,11 +60,9 @@ L’apposition, l’installation, l’utilisation ou la modification d’un proc
 
 <sup>2</sup> Sont réservées les dispositions de la loi fédérale sur la circulation routière, du 19 décembre 1958, et ses ordonnances d’application.
 
-silgeneve, 1
+<sup>3</sup> La commune peut solliciter un préavis du département de la sécurité, de la population et de la santé<sup>(17)</sup> pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la signalisation.
 
-<sup>3</sup> La commune peut solliciter un préavis du département de la sécurité, de l’emploi et de la santé<sup>(15)</sup> pour tout procédé de réclame susceptible de créer une gêne pour la circulation ou une confusion avec la signalisation.
-
-<sup>4</sup> Dans tous les cas, la commune notifie sa décision au département de la sécurité, de l’emploi et de la santé<sup>(15)</sup>, qui a qualité pour recourir.
+<sup>4</sup> Dans tous les cas, la commune notifie sa décision au département de la sécurité, de la population et de la santé<sup>(17)</sup>, qui a qualité pour recourir.
 
 ### Art. 7 Protection du patrimoine et des sites <a id="art-7"></a>
 
@@ -118,8 +114,6 @@ L’autorisation est caduque après six mois à compter de la délivrance si le 
 <sup>2</sup> Le montant de l’émolument administratif varie de 10 francs à 500 francs, en fonction de la complexité et de la durée d’examen du dossier.
 
 <sup>3</sup> La limite maximale fixée à l’alinéa 2 est adaptée à l’évolution du coût de la vie, calculée à partir de la date d’entrée en vigueur de la présente loi selon l’indice genevois des prix à la consommation.
-
-silgeneve, 2
 
 ### Art. 15 Taxes et redevances <a id="art-15"></a>
 
@@ -177,7 +171,7 @@ Les procédés de réclame pour compte propre peuvent se situer dans les localit
 
 #### Art. 21 Définition <a id="art-21"></a>
 
-silgeneve, 3 Les procédés de réclame pour compte de tiers ne présentent aucun rapport de lieu et de connexité entre leur emplacement et les entreprises, les produits, les prestations de services ou les manifestations pour lesquels ils font de la réclame.
+Les procédés de réclame pour compte de tiers ne présentent aucun rapport de lieu et de connexité entre leur emplacement et les entreprises, les produits, les prestations de services ou les manifestations pour lesquels ils font de la réclame.
 
 #### Art. 22 Situation <a id="art-22"></a>
 
@@ -235,8 +229,6 @@ Celui qui fait appel à autrui pour installer ou apposer un procédé de réclam
 
 #### Art. 28 Nature des mesures <a id="art-28"></a>
 
-silgeneve, 4
-
 <sup>1</sup> En cas de violation de la présente loi ou de ses règlements d’application, la commune peut prendre les mesures suivantes :
 
 - a)  l’interdiction d’utiliser un procédé de réclame;
@@ -293,8 +285,6 @@ L’exécution des mesures prescrites par la commune ne dégage en rien la respo
 
 #### Art. 33 Procès-verbaux <a id="art-33"></a>
 
-silgeneve, 5
-
 <sup>1</sup> Les amendes sont infligées par la commune sans préjudice de plus fortes peines en cas de crimes ou de délits et de tous dommages-intérêts.
 
 <sup>2</sup> Les contraventions sont constatées par les agents de la force publique et tous autres agents ayant mandat de veiller à l’observation de la loi.
@@ -349,8 +339,6 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Art. 42 Dispositions transitoires <a id="art-42"></a>
 
-silgeneve, 6
-
 <sup>1</sup> Les procédés de réclame installés selon la législation antérieure, mais non conformes à la présente loi, doivent être supprimés dans un délai maximum de 2 ans, sous réserve de l’obtention d’une autorisation.
 
 <sup>2</sup> Les procédés de réclame non conformes à la présente loi, mais au bénéfice d’un contrat d’une durée supérieure à 2 ans au moment de l’adoption de la présente loi peuvent être maintenus jusqu’à l’échéance du contrat, mais pour 5 ans au plus.
@@ -375,5 +363,4 @@ Modifications :
 - 14. n.t. : rectification selon 7C/1, B 2 05 (6/3, 04.09.2018 04.09.2018 6/4, 7/2)
 - 15. n.t. : rectification selon 7C/1, B 2 05 (6/3, 14.05.2019 14.05.2019 6/4)
 - 16. n.t. : 9/2 17.01.2020 04.07.2020
-
-silgeneve, 7
+- 17. n.t. : rectification selon 7C/1, B 2 05 (6/3, 31.08.2021 31.08.2021 6/4)

@@ -4,7 +4,7 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2021-03-27"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
@@ -614,7 +614,7 @@ Le conseil administratif, le maire, après consultation de ses adjoints ou un ad
 
 #### Art. 49 Compétences de police <a id="art-49"></a>
 
-Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité, de l’emploi et de la santé<sup>(58)</sup>.
+Le conseil administratif, le maire ou les adjoints sont chargés, sous la surveillance du Conseil d’Etat, des services de police municipale et rurale ainsi que de l’exécution des mesures de police administratives prises par le Conseil d’Etat ou le département de la sécurité, de la population et de la santé<sup>(63)</sup>.
 
 #### Art. 50 Représentation <a id="art-50"></a>
 
@@ -1444,6 +1444,6 @@ silgeneve, 24 n.t. : 30/1u, 91/1g;
 
 - a. : chap. III du titre V (d. : chap. IV-V du titre V >> chap. III-IV du titre V), 94, 95, 96, 97, 98, 99 (d. : 100-107 >> 94-101)
 
-50\. n. : (d. : 10/4-5 >> 10/5-6) 10/4 01.09.2016 05.11.2016 51. n. : 30/1aa, 91/1i 23.09.2016 19.11.2016 52. n. : 30/4, 30/5, 33/3, 110/3 17.03.2017 13.05.2017 53. n. : 47A; n.t. : 30/1v 25.01.2018 01.01.2019 54. n.t. : rectification selon 7C/1, B 2 05 (49, 04.09.2018 04.09.2018 109, 110 (note), 110/1, 117/1, 117/2) 55. n.t. : 30A/3a 12.10.2018 08.12.2018 56. n.t. : 52/2, 57/2 25.01.2019 23.03.2019 57. n. : 131 31.01.2019 15.06.2019 58. n.t. : rectification selon 7C/1, B 2 05 (49, 14.05.2019 14.05.2019 81/4) 59. n.t. : 113 18.10.2019 01.01.2020 60. n.t. : 9 26.06.2020 01.06.2020 61. n. : 60A 30.10.2020 01.01.2021 62. n.t. : 131/1 29.01.2021 27.03.2021
+50\. n. : (d. : 10/4-5 >> 10/5-6) 10/4 01.09.2016 05.11.2016 51. n. : 30/1aa, 91/1i 23.09.2016 19.11.2016 52. n. : 30/4, 30/5, 33/3, 110/3 17.03.2017 13.05.2017 53. n. : 47A; n.t. : 30/1v 25.01.2018 01.01.2019 54. n.t. : rectification selon 7C/1, B 2 05 (49, 04.09.2018 04.09.2018 109, 110 (note), 110/1, 117/1, 117/2) 55. n.t. : 30A/3a 12.10.2018 08.12.2018 56. n.t. : 52/2, 57/2 25.01.2019 23.03.2019 57. n. : 131 31.01.2019 15.06.2019 58. n.t. : rectification selon 7C/1, B 2 05 (49, 14.05.2019 14.05.2019 81/4) 59. n.t. : 113 18.10.2019 01.01.2020 60. n.t. : 9 26.06.2020 01.06.2020 61. n. : 60A 30.10.2020 01.01.2021 62. n.t. : 131/1 29.01.2021 27.03.2021 63. n.t. : rectification selon 7C/1, B 2 05 (49) 31.08.2021 31.08.2021
 
 silgeneve, 25

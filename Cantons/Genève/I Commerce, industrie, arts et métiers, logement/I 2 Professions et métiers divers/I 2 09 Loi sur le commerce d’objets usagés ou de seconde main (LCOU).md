@@ -4,15 +4,13 @@ nr: "I 2 09"
 title: "Loi sur le commerce d’objets usagés ou de seconde main"
 short: "LCOU"
 link: "https://www.lexfind.ch/fe/de/tol/31152"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur le commerce d’objets usagés ou de seconde main (LCOU) 
+# Loi sur le commerce d’objets usagés ou de seconde main (LCOU) 
 
 du 16 juin 1988
 
@@ -20,24 +18,24 @@ du 16 juin 1988
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-### Art. 1 Champ d’application <a id="art-1"></a>
+## Art. 1 Champ d’application <a id="art-1"></a>
 
 La loi sur le commerce d’objets usagés ou de seconde main (ci-après : la loi) régit le commerce d’objets usagés ou de seconde main, soit notamment l’achat, la vente, la prise en consignation, le courtage, le commerce de gros, ainsi que la récupération.
 
-### Art. 2 Exceptions <a id="art-2"></a>
+## Art. 2 Exceptions <a id="art-2"></a>
 
 Ne sont pas soumis à la loi :
 
 - a)  le commerce d’objets acquis dans le cadre d’une reprise ou de tout autre transaction qui ne porte pas à titre principal sur un objet usagé ou de seconde main;
 - b)  la participation à des foires ou à des activités caritatives temporaires.
 
-### Art. 3 Dispositions réservées <a id="art-3"></a>
+## Art. 3 Dispositions réservées <a id="art-3"></a>
 
 Les dispositions de la législation sur les armes et les métaux précieux sont réservées.
 
-### Art. 4 Autorisation préalable <a id="art-4"></a>
+## Art. 4 Autorisation préalable <a id="art-4"></a>
 
-<sup>1</sup> Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département de la sécurité, de l'emploi et de la santé<sup>(9)</sup> (ci-après : département).
+<sup>1</sup> Le commerce professionnel, à titre principal ou accessoire, d’objets usagés ou de seconde main est soumis à l’autorisation préalable du département de l’économie et de l’emploi<sup>(10)</sup> (ci-après : département).
 
 ## Conditions et délivrance
 
@@ -65,9 +63,9 @@ Le département statue sur la demande d’autorisation dans un délai d’un moi
 
 <sup>2</sup> Le département constate, par décision, la caducité de l’autorisation.
 
-### Art. 7 Obligations du bénéficiaire Examen de la marchandise  <a id="art-7"></a>
+### Art. 7 Obligations du bénéficiaire <a id="art-7"></a>
 
-silgeneve, 1
+## Examen de la marchandise
 
 <sup>1</sup> Le marchand d’objets usagés ou de seconde main (ci-après : marchand) doit se montrer particulièrement circonspect en présence de marchandises de valeur.
 
@@ -140,8 +138,6 @@ Le Conseil d’Etat fixe la date de l’entrée en vigueur de la loi.
 
 <sup>1</sup> Les personnes soumises à la loi ont un délai de 6 mois, à compter de son entrée en vigueur, pour requérir l’autorisation prévue à l’article 4.
 
-silgeneve, 2
-
 <sup>2</sup> Elles peuvent continuer à exercer leur commerce jusqu’à ce que le département ait statué sur leur requête. Elles sont tenues de respecter les obligations imposées par la loi dès son entrée en vigueur.
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur I 2 09 L sur le commerce d’objets 16.06.1988 13.08.1988 usagés ou de seconde main 
@@ -157,5 +153,4 @@ Modifications :
 - 7. n.t. : rectification selon 7C/1, B 2 05 (4/1) 15.05.2014 15.05.2014
 - 8. n.t. : rectification selon 7C/1, B 2 05 (4/1) 04.09.2018 04.09.2018
 - 9. n.t. : rectification selon 7C/1, B 2 05 (4/1) 14.05.2019 14.05.2019
-
-silgeneve, 3
+- 10. n.t. : rectification selon 7C/1, B 2 05 (4/1) 31.08.2021 31.08.2021

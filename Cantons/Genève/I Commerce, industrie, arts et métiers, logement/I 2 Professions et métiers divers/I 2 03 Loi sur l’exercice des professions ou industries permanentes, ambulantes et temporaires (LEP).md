@@ -4,15 +4,13 @@ nr: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 short: "LEP"
 link: "https://www.lexfind.ch/fe/de/tol/31330"
-version_date: "2020-07-04"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires<sup>(7)</sup> (LEP) 
+# Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires<sup>(7)</sup> (LEP) 
 
 du 27 octobre 1923
 
@@ -46,7 +44,7 @@ Les formalités qui précèdent doivent être accomplies avant l’ouverture du 
 
 ### Art. 4<sup>(11)</sup> <a id="art-4"></a>
 
-<sup>1</sup> L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de la sécurité, de l'emploi et de la santé<sup>(18)</sup> (ci-après : département).
+<sup>1</sup> L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente délivrée par le département de l’économie et de l’emploi<sup>(20)</sup> (ci-après : département).
 
 <sup>2</sup> La vente ambulante ou temporaire d’alcool, de produits du tabac et de produits assimilés au tabac est régie par la loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de produits assimilés au tabac, du 17 janvier 2020.<sup>(19)</sup>
 
@@ -58,9 +56,6 @@ Les formalités qui précèdent doivent être accomplies avant l’ouverture du 
 
 - a)  le colportage, c’est-à-dire la profession consistant à circuler de maison en maison ou de rue en rue pour y vendre ou y offrir en vente des marchandises que le marchand transporte avec lui et dont il fait livraison immédiate;
 - b)  la profession consistant à circuler de maison en maison ou de rue en rue pour y acheter des objets;
-
-silgeneve, 1
-
 - c)  la profession d’artisan se rendant de localité en localité pour y pratiquer un métier, notamment vannier, rémouleur, vitrier, étameur, potier, de même que, entre autres, l’exploitation des machines à battre, à distiller, à corder, des tracteurs, broyeurs et scies mécaniques, les recherches de commandes d’agrandissements photographiques et reproductions de portraits;
 - d)  la profession d’artiste ambulant se rendant de localité en localité, soit pour y exercer son art, notamment chanteur, musicien, comédien, acrobate, photographe, camelot, soit pour y exploiter un spectacle, une exhibition ou un divertissement (entre autres, panorama, ménagerie, exposition de phénomènes, tir, carrousel).
 
@@ -102,7 +97,7 @@ C’est sous réserve des dispositions de la loi sur la concurrence déloyale et
 
 <sup>2</sup> Leur durée est annuelle, semestrielle, trimestrielle, mensuelle ou journalière, comme indiqué au tableau ci-après.
 
-<sup>3</sup> Les patentes annuelles, semestrielles, trimestrielles et mensuelles prennent date du 1<sup>er</sup> du mois dans lequel elles sont délivrées. silgeneve, 2
+<sup>3</sup> Les patentes annuelles, semestrielles, trimestrielles et mensuelles prennent date du 1<sup>er</sup> du mois dans lequel elles sont délivrées.
 
 <sup>4</sup> La nature de la marchandise et les numéros des catégories et classes doivent être indiqués sur la patente.
 
@@ -155,9 +150,7 @@ L’obligation préalable de prendre un permis ne peut cependant être imposée 
 
 - c)  à ceux qui ont encouru, dans les 5 ans qui précèdent leur demande, une condamnation pour crime, délit, contravention de mendicité ou de vagabondage;
 - d)  à ceux qui, majeurs, ne jouissent pas de leur capacité civile;
-- e)  lorsque l’exercice de la profession ou du métier, pour lequel la patente est demandée, est contraire à l’ordre public, aux bonnes moeurs, à l’hygiène, à la santé ou à la sécurité publique. Sont, dans tous les cas, interdites les professions de somnambule, tireur de cartes, diseur de bonne aventure et autres analogues,
-
-silgeneve, 3 le colportage des titres, valeurs à lots, bons-primes du système dit boule de neige et autres analogues, ainsi que les distributeurs automatiques basés sur le jeu d’argent. Toutefois, de tels distributeurs peuvent être autorisés, si leur exploitation est assurée par une société au bénéfice d’une autorisation d’exploiter un kursaal au sens de la loi fédérale sur les maisons de jeu, du 5 octobre 1929, et de l’ordonnance concernant l’exploitation des jeux dans les kursaals, du 1<sup>er</sup> mars 1929 (ci-après : l’ordonnance). Le Conseil d’Etat est habilité à fixer, par règlement, une limite d’âge d’admission correspondant à celle prévue par l’ordonnance.<sup>(9)</sup>
+- e)  lorsque l’exercice de la profession ou du métier, pour lequel la patente est demandée, est contraire à l’ordre public, aux bonnes moeurs, à l’hygiène, à la santé ou à la sécurité publique. Sont, dans tous les cas, interdites les professions de somnambule, tireur de cartes, diseur de bonne aventure et autres analogues, le colportage des titres, valeurs à lots, bons-primes du système dit boule de neige et autres analogues, ainsi que les distributeurs automatiques basés sur le jeu d’argent. Toutefois, de tels distributeurs peuvent être autorisés, si leur exploitation est assurée par une société au bénéfice d’une autorisation d’exploiter un kursaal au sens de la loi fédérale sur les maisons de jeu, du 5 octobre 1929, et de l’ordonnance concernant l’exploitation des jeux dans les kursaals, du 1<sup>er</sup> mars 1929 (ci-après : l’ordonnance). Le Conseil d’Etat est habilité à fixer, par règlement, une limite d’âge d’admission correspondant à celle prévue par l’ordonnance.<sup>(9)</sup>
 
 <sup>2</sup> Les patentes peuvent être retirées aussi :
 
@@ -210,9 +203,7 @@ Il est, d’autre part, interdit aux grands magasins et aux grandes entreprises 
 
 #### Art. 18<sup>(4)</sup> <a id="art-18"></a>
 
-Première catégorie : tissus de soie, de laine, de coton, de chanvre ou de lin, dentelles, rubans, gants, articles de mode, vêtements neufs, fourrures, couvertures, meubles et articles pour meubles, tapis, maroquinerie,
-
-silgeneve, 4 articles de voyage et de sport, instruments d’optique et de précision, instruments et fournitures pour la photographie, articles orthopédiques, porcelaines, cristaux, glaces, autos, motos, vélos, machines à coudre, machines agricoles et industrielles, pierres fines, bijouterie, orfèvrerie, argenterie, horlogerie (sous réserve des lois et règlements sur la vente et l’échange des matières d’or et d’argent), location de costumes et travestis, corsets, parfumerie, armes, instruments de musique, gravures d’art, estampes, objets d’art, librairie de luxe :
+Première catégorie : tissus de soie, de laine, de coton, de chanvre ou de lin, dentelles, rubans, gants, articles de mode, vêtements neufs, fourrures, couvertures, meubles et articles pour meubles, tapis, maroquinerie, articles de voyage et de sport, instruments d’optique et de précision, instruments et fournitures pour la photographie, articles orthopédiques, porcelaines, cristaux, glaces, autos, motos, vélos, machines à coudre, machines agricoles et industrielles, pierres fines, bijouterie, orfèvrerie, argenterie, horlogerie (sous réserve des lois et règlements sur la vente et l’échange des matières d’or et d’argent), location de costumes et travestis, corsets, parfumerie, armes, instruments de musique, gravures d’art, estampes, objets d’art, librairie de luxe :
 
 | Ire classe : | par mois | 400 fr. |
 |---|---|---|
@@ -263,8 +254,6 @@ Deuxième catégorie : quincaillerie, ustensiles neufs, miroiterie, poterie, cou
 | pour 3 mois | 10 fr. |
 | pour 1 semestre | 16 fr. |
 | pour 1 année | 25 fr. |
-
-silgeneve, 5
 
 <sup>2</sup> Une réduction de moitié sur le prix de patente indiqué au tableau ci-dessus est accordée à toutes les personnes de nationalité genevoise, ainsi qu’aux étrangers au canton qui justifient, par la production de leur permis de séjour ou d’établissement, être domiciliés dans le canton depuis trois ans au moins lorsqu’ils sollicitent la patente.
 
@@ -329,9 +318,7 @@ graphologues, exhibitions de curiosités, phonographes, gramophones, balançoire
 
 <sup>1</sup> Le prix des patentes pour la vente des spiritueux est fixé à 150 francs.
 
-<sup>2</sup> Toutefois, ces patentes peuvent être délivrées à prix réduit ou gratuitement aux négociants non établis dans le canton de Genève qui prouvent, par une déclaration officielle, qu’ils possèdent une patente de vente au détail
-
-silgeneve, 6 des spiritueux dans leur canton de domicile et que ce canton accorde la même faveur dans des cas analogues aux négociants genevois.
+<sup>2</sup> Toutefois, ces patentes peuvent être délivrées à prix réduit ou gratuitement aux négociants non établis dans le canton de Genève qui prouvent, par une déclaration officielle, qu’ils possèdent une patente de vente au détail des spiritueux dans leur canton de domicile et que ce canton accorde la même faveur dans des cas analogues aux négociants genevois.
 
 <sup>3</sup> Elles sont, d’autre part, toujours délivrées gratuitement aux négociants, établis dans le canton de Genève, qui justifient par une déclaration de l’autorité cantonale ou communale compétente qu’ils sont déjà soumis au droit d’inscription cantonal ou à une taxe municipale d’industrie. (Cette justification doit être mentionnée sur la patente avec l’indication du montant de ce droit ou de cette taxe).
 
@@ -379,9 +366,7 @@ Peuvent enfin être exceptionnellement dispensées d’une partie du prix de la 
 
 <sup>1</sup> Les contrevenants à la présente loi sont passibles de l'amende.<sup>(13)</sup>
 
-<sup>2</sup> En outre, toutes les fois qu’une contravention est dressée en ce qui concerne les professions ambulantes et temporaires, il peut être immédiatement procédé, s’il n’est pas fourni de garanties suffisantes par le contrevenant, au séquestre des marchandises offertes en vente, de la recette provenant des entrées, du travail ou de la vente, ainsi que des instruments ou objets d’art qui sont en la possession du contrevenant; et cela jusqu’à solution définitive de la contravention dressée. En cas de non-paiement de l’amende, des droits et des frais, arrêtés par transaction ou par jugement, les objets séquestrés peuvent être vendus, dans un délai d’une
-
-silgeneve, 7 année, aux enchères publiques, jusqu’à due concurrence, par les soins du département. Ce délai peut être abrégé quand les marchandises séquestrées sont susceptibles de détériorations.
+<sup>2</sup> En outre, toutes les fois qu’une contravention est dressée en ce qui concerne les professions ambulantes et temporaires, il peut être immédiatement procédé, s’il n’est pas fourni de garanties suffisantes par le contrevenant, au séquestre des marchandises offertes en vente, de la recette provenant des entrées, du travail ou de la vente, ainsi que des instruments ou objets d’art qui sont en la possession du contrevenant; et cela jusqu’à solution définitive de la contravention dressée. En cas de non-paiement de l’amende, des droits et des frais, arrêtés par transaction ou par jugement, les objets séquestrés peuvent être vendus, dans un délai d’une année, aux enchères publiques, jusqu’à due concurrence, par les soins du département. Ce délai peut être abrégé quand les marchandises séquestrées sont susceptibles de détériorations.
 
 ## Chapitre VII Dispositions finales et transitoires
 
@@ -416,5 +401,4 @@ Modifications :
 - 17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 04.09.2018 04.09.2018 4)
 - 18. n.t. : rectification selon 7C/1, B 2 05 (4) 14.05.2019 14.05.2019
 - 19. n. : 4/2; n.t. : 6/2b, 19 17.01.2020 04.07.2020
-
-silgeneve, 8
+- 20. n.t. : rectification selon 7C/1, B 2 05 (4/1) 31.08.2021 31.08.2021

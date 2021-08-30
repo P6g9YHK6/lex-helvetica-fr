@@ -4,15 +4,13 @@ nr: "J 2 20"
 title: "Loi en matière de chômage"
 short: "LMC"
 link: "https://www.lexfind.ch/fe/de/tol/31187"
-version_date: "2018-09-04"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi en matière de chômage (LMC) 
+# Loi en matière de chômage (LMC) 
 
 du 11 novembre 1983
 
@@ -66,8 +64,6 @@ En plus des 3 jours désignés par l’article 19 de la loi fédérale, sont con
 
 Le tribunal des prud’hommes est compétent pour statuer sur l’action intentée à l’employeur par la caisse subrogée dans les droits de l’assuré en vertu de l’article 29 de la loi fédérale.
 
-silgeneve, 1
-
 ## Titre II<sup>(12)</sup> Placement et autres mesures<sup>(12)</sup>
 
 ## Chapitre I<sup>(12)</sup> Placement des chômeurs
@@ -118,8 +114,6 @@ Sont réputées mesures d’insertion toutes les mesures destinées à favoriser
 - c)  les conseils en matière d’orientation professionnelle délivrés en application de la loi sur l’information et l’orientation scolaires et professionnelles, du 15 juin 2007;
 - d)  la reconnaissance et la validation des acquis, conformément au règlement d’application de la loi sur la formation continue des adultes, du 13 décembre 2000;
 - e)  la possibilité de suivre une formation qualifiante et certifiante, telle que définie à l’article 6F.<sup>(17)</sup>
-
-silgeneve, 2
 
 <sup>6</sup> Lorsque la situation personnelle du chômeur le justifie, le stage de requalification peut être remplacé par une autre mesure d’activation vers l’emploi.<sup>(18)</sup>
 
@@ -175,11 +169,9 @@ Les prestations complémentaires cantonales de chômage sont :
 - c)  le stage de requalification;<sup>(18)</sup>
 - d)  les emplois de solidarité sur le marché complémentaire de l’emploi.<sup>(19)</sup>
 
-### Chapitre II Prestations en cas d’incapacité passagère, totale ou partielle de travail 
+### Chapitre II Prestations en cas d’incapacité passagère, totale ou partielle de travail
 
 #### Section 1 Conditions et prestations
-
-silgeneve, 3
 
 ##### Art. 8<sup>(6)</sup> Bénéficiaires <a id="art-8"></a>
 
@@ -258,8 +250,6 @@ Pendant la grossesse, les incapacités de travail sont assimilées à la maladie
 
 <sup>1</sup> Le Conseil d'Etat édicte les prescriptions nécessaires afin de coordonner les prestations versées par d'autres assurances sociales ou privées et d'éviter qu'un cumul de prestations ne conduise à une surindemnisation de l'assuré.
 
-silgeneve, 5
-
 <sup>2</sup> L'assuré est tenu de signaler à sa caisse toutes les prestations en espèces destinées à compenser la perte de gain versées par d'autres assurances sociales ou privées.
 
 ##### Art. 18A<sup>(7)</sup> Compensation des prestations des assurances sociales <a id="art-18a"></a>
@@ -320,8 +310,6 @@ silgeneve, 5
 
 <sup>1</sup> Peuvent bénéficier d'une allocation de retour en emploi, les chômeurs domiciliés dans le canton de Genève au moment de l'ouverture du droit.
 
-silgeneve, 6
-
 <sup>2</sup> Les étrangers non visés par l'Accord sur la libre circulation des personnes ou la Convention AELE doivent justifier, en sus, d'un domicile préalable dans le canton de Genève pendant 2 ans au moins dans les 3 ans qui précèdent l'ouverture du droit et être titulaires d'un permis B, C ou F.
 
 <sup>3</sup> Le transfert du domicile hors du canton entraîne la fin de la mesure.
@@ -375,8 +363,6 @@ Le Conseil d’Etat fixe le nombre maximum de bénéficiaires de l’allocation 
 - b)  24 mois consécutifs pour les chômeurs de 50 ans et plus au moment du dépôt de la demande.
 
 <sup>2</sup> Sont réservés les cas d’interruption de mesure sans faute de l’intéressé.
-
-silgeneve, 7
 
 <sup>3</sup> Le Conseil d’Etat fixe les critères applicables pour la détermination de la durée de la mesure en veillant à respecter les principes de l’égalité de traitement et de l’interdiction de l’arbitraire.
 
@@ -432,7 +418,7 @@ La charge financière de l’allocation de retour en emploi est assumée par l�
 
 ###### Art. 41<sup>(18)</sup> Mesures considérées <a id="art-41"></a>
 
-silgeneve, 8 Le contenu du stage de requalification cantonal comprend les mêmes éléments que ceux du stage initié durant le délai-cadre d’indemnisation fédérale, ajusté si nécessaire sur la base de l’évaluation complémentaire réalisée conformément à l’article 39, alinéa 2.
+Le contenu du stage de requalification cantonal comprend les mêmes éléments que ceux du stage initié durant le délai-cadre d’indemnisation fédérale, ajusté si nécessaire sur la base de l’évaluation complémentaire réalisée conformément à l’article 39, alinéa 2.
 
 ###### Art. 42<sup>(12)</sup> Modalités et compensation financière <a id="art-42"></a>
 
@@ -494,7 +480,7 @@ Pour bénéficier d’un stage de requalification cantonal, le chômeur doit :<s
 
 ###### Art. 45F<sup>(18)</sup> Organisation <a id="art-45f"></a>
 
-<sup>1</sup> Le département de la sécurité, de l’emploi et de la santé<sup>(24)</sup> (ci-après : département) organise la mise à disposition de ces emplois auprès d’institutions privées ou associatives, à but non lucratif, poursuivant des objectifs d’intérêt collectif et déployant des activités sur le marché complémentaire de l’emploi. Ces emplois peuvent également être mis en place au sein de collectivités publiques ou d’institutions de droit public pour autant qu’ils servent au développement de prestations nouvelles en faveur de la population et n’entrent pas dans le cadre de leurs activités ordinaires.<sup>(19)</sup>
+<sup>1</sup> Le département de l’économie et de l’emploi<sup>(25)</sup> (ci-après : département) organise la mise à disposition de ces emplois auprès d’institutions privées ou associatives, à but non lucratif, poursuivant des objectifs d’intérêt collectif et déployant des activités sur le marché complémentaire de l’emploi. Ces emplois peuvent également être mis en place au sein de collectivités publiques ou d’institutions de droit public pour autant qu’ils servent au développement de prestations nouvelles en faveur de la population et n’entrent pas dans le cadre de leurs activités ordinaires.<sup>(19)</sup>
 
 <sup>2</sup> Les projets retenus doivent répondre à un besoin social et dégager des moyens financiers propres qui permettent de couvrir tout ou partie de leurs coûts.<sup>(19)</sup>
 
@@ -520,7 +506,7 @@ Pour bénéficier d’un stage de requalification cantonal, le chômeur doit :<s
 
 ###### Art. 47<sup>(11)</sup> Obtention indue de prestations <a id="art-47"></a>
 
-<sup>1</sup> Celui qui, par des déclarations inexactes ou incomplètes ou de toute autre manière, obtient ou tente d'obtenir illicitement des prestations complémentaires cantonales pour lui-même ou pour autrui, sera puni de l'amende, à moins d'encourir une peine plus sévère en vertu du code pénal suisse.
+<sup>1</sup> Celui qui, par des déclarations inexactes ou incomplètes ou de toute autre manière, obtient ou tente d'obtenir illicitement des prestations complémentaires cantonales pour lui-même ou pour autrui, sera puni de l'amende, à moins d'encourir une peine plus sévère en vertu du code pénal suisse, du 21 décembre 1937.
 
 <sup>2</sup> Les articles 6 et 7 de la loi fédérale sur le droit pénal administratif, du 22 mars 1974, s'appliquent par analogie aux infractions commises dans la gestion d'une entreprise ou d'un établissement analogue.
 
@@ -568,7 +554,7 @@ Pour bénéficier d’un stage de requalification cantonal, le chômeur doit :<s
 
 ### Art. 50<sup>(3)</sup> Force exécutoire <a id="art-50"></a>
 
-silgeneve, 11 Les décisions entrées en force sont assimilées à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+Les décisions entrées en force sont assimilées à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
 ### Art. 51<sup>(3)</sup> Obligation de renseigner <a id="art-51"></a>
 
@@ -620,8 +606,6 @@ Le Conseil d’Etat prend toutes les mesures nécessaires pour l’exécution de
 
 <sup>4</sup> Les mesures cantonales octroyées avant l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi en matière de chômage, du 11 novembre 1983, continuent à être régies, jusqu’à leur échéance, par les dispositions du droit en vigueur au moment de leur attribution.<sup>(18)</sup>
 
-silgeneve, 12
-
 <sup>5</sup> Dès l’entrée en vigueur de la loi 10821 du 11 mai 2012 modifiant la loi en matière de chômage, du 11 novembre 1983, l’octroi de nouvelles mesures cantonales est régi exclusivement par le nouveau droit.<sup>(18)</sup>
 
 ### Modifications du 18 septembre 2015
@@ -665,7 +649,7 @@ Modifications :
 - 9. n.t. : 9, 12/2 phr. 1, 23, 31, 41, 44/2, 47 04.04.2003 31.05.2003
 - 10. n. : 39/5 phr. 2 18.12.2004 01.01.2005
 - 11. n.t. : 46, 47, 48 17.11.2006 27.01.2007
-- 12. n. : 1/c, 1/d, 1/e, chap. I du titre II, 6A, 28.06.2007 01.02.2008 6B, 6C, 6D, 6E, chap. II du titre II, 6F, 6G, 6H, 6I, 45A, 45B, 45C, chap. VA du titre III, 45D, 45E, 45F, 45G, 48A, 48B, 55A/2, 55A/3; n.t. : titre I (1-6), 1/b, 3/1, 3/3, 4, titre II (note, 6A-6I), 7/b, 7/c, 7/d, 9/2a, 9/2b, silgeneve, 13 19/3, 32, 33, 34, 35/1, 35/2, 36/4, 37/2, chap. V du titre III, 39, 40, 41, 42, 43, 44, 45, titre IV (note), 54/1, 54/2, 58;
+- 12. n. : 1/c, 1/d, 1/e, chap. I du titre II, 6A, 28.06.2007 01.02.2008 6B, 6C, 6D, 6E, chap. II du titre II, 6F, 6G, 6H, 6I, 45A, 45B, 45C, chap. VA du titre III, 45D, 45E, 45F, 45G, 48A, 48B, 55A/2, 55A/3; n.t. : titre I (1-6), 1/b, 3/1, 3/3, 4, titre II (note, 6A-6I), 7/b, 7/c, 7/d, 9/2a, 9/2b, 19/3, 32, 33, 34, 35/1, 35/2, 36/4, 37/2, chap. V du titre III, 39, 40, 41, 42, 43, 44, 45, titre IV (note), 54/1, 54/2, 58;
 - a. : 7/e, chap. III du titre III, 22, 23, 24, 25, 26, 27, 28, 29, 35/3, section I du chap. V du titre III, section II du chap. V du titre III, section III du chap. V du titre III, 49/4
 
 13\. n. : 51/3 25.01.2008 08.04.2008 14. n.t. : 46/2, 48/4 27.08.2009 01.01.2011 15. n. : (d. : 30/2-4 >> 30/3-5) 30/2, 19.03.2010 18.05.2010 (d. : 45D/3 >> 45D/4) 45D/3; n.t. : 32/3a 16. n.t. : 49/3 26.09.2010 01.01.2011 17. n. : 6E/5e, (d. : 6F-6I >> 6G-6J) 6F; 11.02.2011 01.02.2012 n.t. : 33/1, 45G/1 18. n. : 6B/4, 6E/6, 14A, 15/2, 23, (d. : 39/2 11.05.2012 01.08.2012 >> 39/4) 39/2, 39/3, (d. : 45E-45G >> 45F-45H) 45E, 55A/4, 55A/5; n.t. : 6, 6B/1d, 6E (note), 6E/1, 6E/2, 6E/4, 6G, 7/c, 10A/1, 16, 17/1, 30/1, 30/3, 32/3a, 33/3, 34/4, 35/1, chap. V du titre III, 39/1, 41, 42/1, 43/1, 44 phr. 1, 45/1, 45/2, 45/4, 45A/2 phr. 1, 45B, 45C phr. 1, 45F/1, 45H/5, 48A/1 phr. 1;
@@ -676,6 +660,4 @@ Modifications :
 
 - a. : 45A/1
 
-23\. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45F/1) 24. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45F/1)
-
-silgeneve, 14
+23\. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45F/1) 24. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45F/1) 25. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45F/1)
