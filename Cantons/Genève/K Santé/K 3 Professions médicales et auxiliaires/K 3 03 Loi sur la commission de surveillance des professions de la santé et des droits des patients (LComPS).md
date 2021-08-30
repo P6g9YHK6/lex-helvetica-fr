@@ -4,15 +4,13 @@ nr: "K 3 03"
 title: "Loi sur la commission de surveillance des professions de la santé et des droits des patients"
 short: "LComPS"
 link: "https://www.lexfind.ch/fe/de/tol/31732"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la commission de surveillance des professions de la santé et des droits des patients (LComPS) 
+# Loi sur la commission de surveillance des professions de la santé et des droits des patients (LComPS) 
 
 du 7 avril 2006
 
@@ -33,7 +31,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 2 Rattachement <a id="art-2"></a>
 
-<sup>1</sup> La commission de surveillance est rattachée administrativement au département de la sécurité, de l’emploi et de la santé<sup>(12)</sup> (ci-après : département).
+<sup>1</sup> La commission de surveillance est rattachée administrativement au département de la sécurité, de la population et de la santé<sup>(13)</sup> (ci-après : département).
 
 <sup>2</sup> Elle exerce en toute indépendance les compétences consultatives et décisionnaires que la présente loi lui confère.
 
@@ -66,8 +64,6 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a)  le directeur de la direction générale de la santé;
 - b)  le médecin cantonal;
 - c)  le pharmacien cantonal.
-
-silgeneve, 1
 
 <sup>5</sup> Lorsque la nature de l'affaire le justifie, la commission de surveillance peut, de cas en cas, associer à ses travaux, avec droit de vote, tout autre praticien ou spécialiste de la branche concernée par l'affaire en cause.
 
@@ -119,8 +115,6 @@ En cas d'empêchement durable ou de récusation, les membres titulaires de la co
 Le patient qui saisit la commission de surveillance, la personne habilitée à décider des soins en son nom, le professionnel de la santé ou l'institution de santé mis en cause ont la qualité de partie.
 
 #### Art. 10 Bureau <a id="art-10"></a>
-
-silgeneve, 2
 
 <sup>1</sup> La commission de surveillance constitue en son sein un bureau de 5 membres, dont le médecin cantonal et le pharmacien cantonal, chargé de l’examen préalable des plaintes, dénonciations et dossiers dont elle s’est saisie d’office.<sup>(7)</sup>
 
@@ -178,8 +172,6 @@ Le bureau peut également classer les dénonciations manifestement mal fondées,
 
 <sup>4</sup> En cas d’accord, les parties signent un protocole qui en atteste, lequel est communiqué pour information au bureau ou à la sous-commission précédemment chargée de l’instruction. Dans le cas contraire, le médiateur informe le bureau ou la sous-commission de l’échec de la médiation.
 
-silgeneve, 3
-
 <sup>5</sup> Le médiateur est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l’exercice de la médiation. Quelle que soit l’issue de celle-ci, aucune des parties ne peut se prévaloir de ce qui a été déclaré devant le médiateur. Les autorités judiciaires et administratives ne sont pas autorisées à ordonner l’apport de son dossier.
 
 <sup>6</sup> Si un intérêt public l’exige, le bureau ou la sous-commission précédemment chargée de l’instruction peut mettre un terme à la médiation et instruire le dossier conformément au chapitre IV du titre III.
@@ -216,7 +208,7 @@ La commission de surveillance émet un préavis à l’intention du département
 
 #### Art. 20 Décision <a id="art-20"></a>
 
-<sup>1</sup> En cas de violation des droits des patients, la commission de surveillance peut émettre une injonction impérative au praticien concerné sous menace des peines prévues à l'article 292 du code pénal ou une décision constatatoire.
+<sup>1</sup> En cas de violation des droits des patients, la commission de surveillance peut émettre une injonction impérative au praticien concerné sous menace des peines prévues à l'article 292 du code pénal suisse, du 21 décembre 1937, ou une décision constatatoire.
 
 <sup>2</sup> En cas de violation des dispositions de la loi sur la santé, du 7 avril 2006, la commission de surveillance est également compétente pour prononcer un avertissement, un blâme et/ou une amende jusqu'à 20 000 francs.<sup>(6)</sup>
 
@@ -234,9 +226,7 @@ La commission de surveillance émet un préavis à l’intention du département
 
 #### Art. 22 Recours <a id="art-22"></a>
 
-<sup>1</sup> Les décisions prises en vertu de l’article 7, alinéas 1, lettres a et b, et 2, peuvent faire l’objet, dans un délai de 30 jours, d’un recours à la chambre administrative de la Cour de justice<sup>(5)</sup>, laquelle a accès au dossier médical
-
-silgeneve, 4 du patient concerné. Il lui appartient de prendre les mesures nécessaires au maintien de la confidentialité des données auxquelles elle a ainsi accès.<sup>(2)</sup>
+<sup>1</sup> Les décisions prises en vertu de l’article 7, alinéas 1, lettres a et b, et 2, peuvent faire l’objet, dans un délai de 30 jours, d’un recours à la chambre administrative de la Cour de justice<sup>(5)</sup>, laquelle a accès au dossier médical du patient concerné. Il lui appartient de prendre les mesures nécessaires au maintien de la confidentialité des données auxquelles elle a ainsi accès.<sup>(2)</sup>
 
 <sup>2</sup> Le plaignant, au sens de l’article 8, alinéa 1 de la présente loi, ne peut pas recourir contre les sanctions administratives prononcées par la commission de surveillance.
 
@@ -278,12 +268,7 @@ Modifications :
 - 7. n.t. : 10/1, 10/3 14.03.2014 10.05.2014
 - 8. n.t. : rectification selon 7C/1, B 2 05 (2/1) 15.05.2014 15.05.2014
 - 9. a. : 4/1 (d. : 4/2-4 >> 4/1-3) 15.10.2015 19.12.2015
-- 10. n.t. : rectification selon 7C/1, B 2 05 (2/1) 04.09.2018 04.09.2018
-
-silgeneve, 5 11. n. : (d. : 10/3-4 >> 10/4-5) 10/3; 21.09.2018 17.11.2018 n.t. : 10/2, 16, 32;
-
+- 10. n.t. : rectification selon 7C/1, B 2 05 (2/1) 04.09.2018 04.09.2018 11. n. : (d. : 10/3-4 >> 10/4-5) 10/3; 21.09.2018 17.11.2018 n.t. : 10/2, 16, 32;
 - a. : 7/1b (d. : 7/1c >> 7/1b)
 
-12\. n.t. : rectification selon 7C/1, B 2 05 (2/1) 14.05.2019 14.05.2019
-
-silgeneve, 6
+12\. n.t. : rectification selon 7C/1, B 2 05 (2/1) 14.05.2019 14.05.2019 13. n.t. : rectification selon 7C/1, B 2 05 (2/1) 31.08.2021 31.08.2021

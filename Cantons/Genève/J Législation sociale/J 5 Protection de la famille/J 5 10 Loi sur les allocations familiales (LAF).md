@@ -4,15 +4,13 @@ nr: "J 5 10"
 title: "Loi sur les allocations familiales"
 short: "LAF"
 link: "https://www.lexfind.ch/fe/de/tol/30966"
-version_date: "2020-08-01"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2004-10-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur les allocations familiales (LAF) 
+# Loi sur les allocations familiales (LAF) 
 
 du 1<sup>er</sup> mars 1996
 
@@ -44,7 +42,7 @@ Sont soumis à la présente loi :
 
 - a)  la personne qui n'exerce pas d'activité lucrative à titre de salarié ou d'indépendant;
 - b)  la personne qui exerce une activité lucrative à titre de salarié ou d'indépendant et qui réalise à ce titre un revenu annuel soumis à cotisation selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, inférieur à la moitié du montant annuel de la rente de vieillesse complète minimale de l'AVS;
-- c)  la mère au chômage pendant la durée de son droit à l’allocation de maternité en vertu de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du 25 septembre 1952, et de la loi instituant une assurance en cas de maternité et d’adoption, du 21 avril 2005.<sup>(24)</sup>
+- c)  la mère au chômage pendant la durée de son droit à l’allocation de maternité en vertu de la loi fédérale sur les allocations pour perte de gain<sup>(25)</sup>, du 25 septembre 1952, et de la loi instituant une assurance en cas de maternité et d’adoption, du 21 avril 2005.<sup>(24)</sup>
 
 ### Art. 2B<sup>(13)</sup> Droit applicable <a id="art-2b"></a>
 
@@ -54,8 +52,6 @@ Les prestations prévues par la présente loi sont régies par :
 - b)  la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et ses dispositions d'exécution, dans la mesure où la loi fédérale ou la présente loi y renvoie;
 - c)  la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, et ses dispositions d'exécution, dans la mesure où la loi fédérale ou la présente loi y renvoie;
 - d)  la présente loi et ses dispositions d'exécution.
-
-silgeneve, 1
 
 ## Titre II Bénéficiaires
 
@@ -72,7 +68,7 @@ silgeneve, 1
 
 <sup>3</sup> Les conditions d'octroi des allocations familiales pour les enfants à l'étranger sont fixées par la loi fédérale et ses dispositions d'exécution.
 
-<sup>4</sup> Les mères au chômage qui ont droit à l’allocation de maternité en vertu de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité, du 25 septembre 1952, et de la loi instituant une assurance en cas de maternité et d’adoption, du 21 avril 2005, ont droit aux allocations familiales versées par la caisse d’allocations familiales pour personnes sans activité (CAFNA).<sup>(24)</sup>
+<sup>4</sup> Les mères au chômage qui ont droit à l’allocation de maternité en vertu de la loi fédérale sur les allocations pour perte de gain<sup>(25)</sup>, du 25 septembre 1952, et de la loi instituant une assurance en cas de maternité et d’adoption, du 21 avril 2005, ont droit aux allocations familiales versées par la caisse d’allocations familiales pour personnes sans activité (CAFNA).<sup>(24)</sup>
 
 ### Art. 3A<sup>(13)</sup> Interdiction du cumul <a id="art-3a"></a>
 
@@ -112,8 +108,6 @@ silgeneve, 1
 <sup>1</sup> Les allocations familiales sont des prestations sociales en espèces, uniques ou périodiques, indépendantes du salaire, du revenu ou du degré d’activité, destinées à participer partiellement à la charge financière représentée par un ou plusieurs enfants.
 
 <sup>2</sup> Elles doivent être affectées exclusivement à l’entretien du ou des enfants.
-
-silgeneve, 2
 
 <sup>3</sup> Elles sont incessibles, insaisissables et soustraites à toute exécution forcée, sous réserve des articles 11 et 47.
 
@@ -178,8 +172,6 @@ L'allocation d'accueil est une prestation unique accordée pour l'enfant mineur 
 
 <sup>3</sup> La durée du droit aux allocations en cas d'incapacité de travail et d'empêchement de travailler est régie par la loi fédérale et ses dispositions d'exécution. Le Conseil d'Etat peut fixer par règlement la durée pendant laquelle, à l'échéance de ce droit, les allocations continuent à être versées par la caisse d'allocations familiales pour personnes sans activité instituée par l'article 18, alinéa 3.
 
-silgeneve, 3
-
 ### Art. 11 Paiement des allocations <a id="art-11"></a>
 
 <sup>1</sup> Les allocations familiales sont payées, en général, au bénéficiaire.
@@ -238,8 +230,6 @@ Les prestations sont identiques aux prestations définies aux articles 4 et suiv
 
 Les prestations sont versées dès le mois du dépôt de la demande et jusqu’à la fin du mois au cours duquel le droit cesse d’exister. Si l’ayant droit décède, le versement est maintenu encore pendant trois mois.
 
-silgeneve, 4
-
 ## Titre IV Organisation
 
 ### Chapitre I Principe
@@ -287,8 +277,6 @@ La loi sur les allocations familiales est appliquée par les différentes caisse
 ### Chapitre III Caisses d’allocations familiales publiques
 
 #### Art. 18<sup>(13)</sup> Création Service cantonal d’allocations familiales (SCAF)  <a id="art-18"></a>
-
-silgeneve, 5
 
 <sup>1</sup> Est créé un service cantonal d’allocations familiales, qui est un établissement autonome de droit public rattaché administrativement à l'office cantonal des assurances sociales, institué par la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002.
 
@@ -342,9 +330,7 @@ Il incombe aux caisses d'allocations familiales, en particulier :
 
 <sup>2</sup> Sont affiliées aux caisses d'allocations familiales professionnelles, interprofessionnelles ou aux caisses privées qui sont gérées par une caisse de compensation AVS les personnes exerçant une activité indépendante qui sont membres d'une association fondatrice.<sup>(13)</sup>
 
-<sup>3</sup> Sont affiliés à la caisse d’allocations familiales des administrations et institutions cantonales les administrations de l’Etat, du pouvoir judiciaire et des communes, les établissements d’instruction publique qui sont en tout ou en partie à la charge de l’Etat, les institutions publiques d’assistance, les établissements et
-
-silgeneve, 6 fondations de droit public, ainsi que les établissements et entreprises de droit privé dans lesquels l’Etat a des intérêts prépondérants.
+<sup>3</sup> Sont affiliés à la caisse d’allocations familiales des administrations et institutions cantonales les administrations de l’Etat, du pouvoir judiciaire et des communes, les établissements d’instruction publique qui sont en tout ou en partie à la charge de l’Etat, les institutions publiques d’assistance, les établissements et fondations de droit public, ainsi que les établissements et entreprises de droit privé dans lesquels l’Etat a des intérêts prépondérants.
 
 <sup>4</sup> <sup>(6)</sup>
 
@@ -394,8 +380,6 @@ Dans la mesure où l’article 24 n’en dispose pas autrement, le changement de
 #### Art. 31<sup>(6)</sup> Fonds cantonal de compensation des allocations familiales <a id="art-31"></a>
 
 <sup>1</sup> Est créé, sous la dénomination de fonds cantonal de compensation des allocations familiales, un fonds indépendant et doté de la personnalité juridique. Il est crédité ou débité de toutes les ressources et prestations prévues par la présente loi, à l'exception de celles concernant les personnes sans activité lucrative et les personnes dans le besoin.<sup>(13)</sup>
-
-silgeneve, 7
 
 <sup>2</sup> Le fonds couvre les prestations suivantes :
 
@@ -454,9 +438,7 @@ Tous les actes d’administration par lesquels une caisse d’allocations famili
 
 #### Art. 38<sup>(9)</sup> Opposition <a id="art-38"></a>
 
-<sup>1</sup> Les décisions des caisses ou du fonds cantonal de compensation des allocations familiales peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de la caisse qui les a
-
-silgeneve, 8 rendues respectivement auprès du fonds cantonal de compensation des allocations familiales, à l'exception des décisions d'ordonnancement de la procédure.
+<sup>1</sup> Les décisions des caisses ou du fonds cantonal de compensation des allocations familiales peuvent être attaquées, dans les 30 jours suivant leur notification, par la voie de l'opposition auprès de la caisse qui les a rendues respectivement auprès du fonds cantonal de compensation des allocations familiales, à l'exception des décisions d'ordonnancement de la procédure.
 
 <sup>2</sup> L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure.
 
@@ -514,7 +496,7 @@ Les délais en jours ou en mois fixés par la loi, les caisses ou le fonds canto
 
 ### Art. 43<sup>(13)</sup> Disposition pénale <a id="art-43"></a>
 
-silgeneve, 9 L'article 23 de la loi fédérale s'applique en cas d'infraction à la présente loi.
+L'article 23 de la loi fédérale s'applique en cas d'infraction à la présente loi.
 
 ## Titre VIII Dispositions finales et transitoires
 
@@ -566,20 +548,39 @@ Sont abrogés :
 
 <sup>2</sup> Est abrogée, dès le 1<sup>er</sup> janvier 2000, la loi sur les allocations familiales aux agriculteurs indépendants, du 2 juillet 1955; dans l’intervalle, les agriculteurs indépendants percevront les prestations dues en vertu de la présente loi, applicable par analogie.
 
-silgeneve, 10
+### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-### Date Entrée en RSG Intitulé d'adoption vigueur J 5 10 L sur les allocations familiales 01.03.1996 01.01.1997 
+01.03.1996 01.01.1997
+
+### J 5 10 L sur les allocations familiales
 
 Modifications et commentaire :
 
-a. ad 2/1b, 28 : (entrée en vigueur différée) 01.03.1996 01.01.2000 1. n.t. : 27/2, 28/1 (ATF du 30.10.1997) 30.10.1997 30.10.1997 2. n.t. : 32 18.12.1997 01.01.1998 3. n.t. : 12/1, 12/3, 27/2, 28/1, 45/4, 50 05.11.1998 01.01.1999 4. n.t. : 28/1 17.12.1998 01.01.1999 5. n.t. : 8/2a 14.12.2000 01.01.2001 6. n. : 12A-12E, 13, 17/4; 21.09.2001 01.01.2002 n.t. : 8/3, 16/3, 17/3, 21, 26-27, 30/1, 31;
-
-- a. : 19, 23/4, 24/4, 28-29, 30/2, 33-34
-
-7\. n.t. : 20/1 20.09.2002 01.08.2003 8. n.t. : 38; a. : 41 14.11.2002 01.08.2003 9. n. : 38A-38D; n.t. : 30/1, 38, 45/1, 45/4 24.06.2004 01.10.2004 10. n.t. : rectification selon 7C/1, B 2 05 (31) 14.11.2006 14.11.2006 11. n.t. : 43 17.11.2006 27.01.2007 12. n.t. : 35/1 24.01.2008 01.07.2008 13. n. : 2A, 2B, 3A, 3B, 3C, 4/4d, 7A, 11/3, 19.09.2008 01.01.2009 12B/5, 14/2, 49/e; n.t. : 2, 3, 5, 6, 7, 8, 10, 12, 12A, 16, 18, 21, 22/1, 22/3, 23, 24/1, 24/2, 26, 27/3, 27/4, 30/3, 31/1, 31/2, 32, 35/1, 35/2, 38C/c, titre VII, 43, 44/5, 45;
-
+- a. ad 2/1b, 28 : (entrée en vigueur différée) 01.03.1996 01.01.2000
+- 1. n.t. : 27/2, 28/1 (ATF du 30.10.1997) 30.10.1997 30.10.1997
+- 2. n.t. : 32 18.12.1997 01.01.1998
+- 3. n.t. : 12/1, 12/3, 27/2, 28/1, 45/4, 50 05.11.1998 01.01.1999
+- 4. n.t. : 28/1 17.12.1998 01.01.1999
+- 5. n.t. : 8/2a 14.12.2000 01.01.2001
+- 6. n. : 12A, 12B, 12C, 12D, 12E, 13, 17/4; 21.09.2001 01.01.2002 n.t. : 8/3, 16/3, 17/3, 21, 26, 27, 30/1, 31;
+- a. : 19, 23/4, 24/4, 28, 29, 30/2, 33, 34
+- 7. n.t. : 20/1 20.09.2002 01.08.2003
+- 8. n.t. : 38; a. : 41 14.11.2002 01.08.2003
+- 9. n. : 38A, 38B, 38C, 38D; n.t. : 30/1, 38, 24.06.2004 01.10.2004 45/1, 45/4
+- 10. n.t. : rectification selon 7C/1, B 2 05 (31) 14.11.2006 14.11.2006
+- 11. n.t. : 43 17.11.2006 27.01.2007
+- 12. n.t. : 35/1 24.01.2008 01.07.2008
+- 13. n. : 2A, 2B, 3A, 3B, 3C, 4/4d, 7A, 11/3, 19.09.2008 01.01.2009 12B/5, 14/2, 49/e; n.t. : 2, 3, 5, 6, 7, 8, 10, 12, 12A, 16, 18, 21, 22/1, 22/3, 23, 24/1, 24/2, 26, 27/3, 27/4, 30/3, 31/1, 31/2, 32, 35/1, 35/2, 38C/c, titre VII, 43, 44/5, 45;
 - a. : 9, 31/7, 42
-
-14\. n.t. : 43/3 27.08.2009 01.01.2011 15. n.t. : 15, 16/1, 16/2, 17/3 02.07.2010 31.08.2010 16. n.t. : 38A, 38D/3 26.09.2010 01.01.2011 17. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (15/2, 16/2) 18. n.t. : 8, 27/3 23.06.2011 01.01.2012 19. n.t. : 2/c, 2/d, 27/2 16.11.2012 01.01.2013 20. a. : 31/6 13.03.2014 01.06.2014 21. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (15/1, 31/4c) 22. n. : 31/6 22.09.2017 01.05.2018 23. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (15/1) 24. n. : 2A/2c; 12.05.2020 01.08.2020 n.t. : 2B/a, 3/4, 4/4d, 7, 7A, 8/2, 8/3, 11/3, 12B/2
-
-silgeneve, 11
+- 14. n.t. : 43/3 27.08.2009 01.01.2011
+- 15. n.t. : 15, 16/1, 16/2, 17/3 02.07.2010 31.08.2010
+- 16. n.t. : 38A, 38D/3 26.09.2010 01.01.2011
+- 17. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (15/2, 16/2)
+- 18. n.t. : 8, 27/3 23.06.2011 01.01.2012
+- 19. n.t. : 2/c, 2/d, 27/2 16.11.2012 01.01.2013
+- 20. a. : 31/6 13.03.2014 01.06.2014
+- 21. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (15/1, 31/4c)
+- 22. n. : 31/6 22.09.2017 01.05.2018
+- 23. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (15/1)
+- 24. n. : 2A/2c; 12.05.2020 01.08.2020 n.t. : 2B/a, 3/4, 4/4d, 7, 7A, 8/2, 8/3, 11/3, 12B/2
+- 25. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (2A/2c, 3/4)

@@ -4,15 +4,13 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2021-01-01"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi générale sur les contributions publiques (LCP) 
+# Loi générale sur les contributions publiques (LCP) 
 
 du 9 novembre 1887<sup>(a)</sup>
 
@@ -61,8 +59,6 @@ Il est perçu, chaque année, dans le canton de Genève :
 ###### [Art. 21, 22, 23]<sup>(207)</sup>
 
 ###### [Art. 24, 25, 26, 27, 28, 29]<sup>(206)</sup>
-
-silgeneve, 1
 
 ###### [Art. 30, 31, 32, 33]<sup>(207)</sup>
 
@@ -121,8 +117,6 @@ silgeneve, 1
 
 <sup>2</sup> Si une partie seulement d’un immeuble est utilisée par la personne morale pour son exploitation, le taux de 1‰ est appliqué sur une somme égale à la capitalisation au taux de 5% du loyer des locaux utilisés par le propriétaire, évalué par comparaison avec des locaux analogues; le taux de 1½‰ ou de 2‰ est appliqué au surplus de la valeur de l’immeuble.
 
-silgeneve, 2
-
 <sup>3</sup> Pour les immeubles situés dans le canton appartenant à des contribuables domiciliés ou établis dans un autre canton, cet impôt n’est perçu que dans la mesure où il n’en résulte pas une double imposition contraire au droit fédéral.
 
 ###### Art. 78<sup>(232)</sup> Exonération <a id="art-78"></a>
@@ -178,13 +172,11 @@ Dans le présent titre, les partenaires enregistrés ont le même statut que des
 
 ##### Valeur d’acquisition
 
-silgeneve, 3
-
 <sup>2</sup> La valeur d’acquisition est égale au prix payé pour l’acquisition du bien, augmentée des impenses, ou, à défaut de prix, à sa valeur vénale.
 
 <sup>3</sup> Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée de possession.
 
-<sup>4</sup> Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances et des ressources humaines <sup>(249)</sup> (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
+<sup>4</sup> Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances et des ressources humaines<sup>(249)</sup> (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
 
 <sup>5</sup> Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit considérée comme valeur d'acquisition la valeur fiscale 5 ans avant l'aliénation s'il s'agit d'un immeuble locatif au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la valeur fiscale 10 ans avant l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.<sup>(231)</sup>
 
@@ -230,8 +222,6 @@ silgeneve, 3
 ###### Art. 85<sup>(187)</sup> Remploi <a id="art-85"></a>
 
 <sup>1</sup> L’impôt est remboursé en cas de remploi du bénéfice résultant de l’aliénation :
-
-silgeneve, 4
 
 - a)  d’un logement (villa ou appartement) occupé par le propriétaire qui aliène;
 - b)  d’une propriété exclusivement agricole exploitée par le propriétaire qui aliène, son conjoint ou un membre en ligne directe de sa famille;
@@ -284,8 +274,6 @@ Il n'est pas perçu de centimes additionnels.
 #### Chapitre I Droits de succession et d’enregistrement
 
 ##### Section 1 Fixation des droits
-
-silgeneve, 5
 
 ###### Sous-section 1 Actes soumis à l’enregistrement
 
@@ -344,7 +332,7 @@ Dans les constitutions de rentes viagères et pensions créées à titre gratuit
 
 ###### Art. 98 Déclaration estimative <a id="art-98"></a>
 
-silgeneve, 6 Lorsque, dans un acte ou jugement soumis au droit proportionnel, les sommes et valeurs ne sont pas déterminées, les parties doivent y suppléer, avant l’enregistrement, par une déclaration estimative signée et mise à la suite de l’acte ou du jugement.
+Lorsque, dans un acte ou jugement soumis au droit proportionnel, les sommes et valeurs ne sont pas déterminées, les parties doivent y suppléer, avant l’enregistrement, par une déclaration estimative signée et mise à la suite de l’acte ou du jugement.
 
 ###### Art. 99 Réserve d’usufruit <a id="art-99"></a>
 
@@ -391,8 +379,6 @@ Pour les successions ouvertes hors du canton, le droit est dû sur les immeubles
 ###### Exemption des rentes
 
 <sup>4</sup> Les rentes, pensions et indemnités payables à des veuves ou à d’autres membres de la famille de fonctionnaires, employés ou ouvriers et qui deviennent exigibles par suite du décès de celui qui était titulaire d’une fonction ou d’un emploi, ne sont soumises à aucun droit de succession.
-
-silgeneve, 7
 
 ###### Art. 106 Avances d’hoirie <a id="art-106"></a>
 
@@ -466,8 +452,6 @@ Pour les héritiers en ligne directe descendante et ascendante au deuxième degr
 
 <sup>5</sup> Ainsi qu’il est dit à l’article 110, les legs et les parts héréditaires d’une valeur n’excédant pas 500 francs sont exempts de tous droits.
 
-silgeneve, 8
-
 <sup>6</sup> Il n’est perçu, au profit exclusif de l’Etat, aucun centime additionnel sur les droits de succession en ligne directe.
 
 ###### Art. 108 Biens grevés d’usufruit <a id="art-108"></a>
@@ -524,8 +508,6 @@ Les dispositions des articles 97, 100, 101, 102, 104, 106, 107, 108 et 110 conce
 ###### Art. 114 Donation par contrat de mariage <a id="art-114"></a>
 
 Dans toute donation faite par contrat de mariage aux futurs époux ou à l’un d’eux, il n’est dû que le demi-droit.
-
-silgeneve, 9
 
 ###### Art. 115 Donation en cas de survie <a id="art-115"></a>
 
@@ -588,8 +570,6 @@ Dans le cas de rescision d’une vente pour cause de nullité ou de lésion, les
 
 ###### Art. 127<sup>(244)</sup> <a id="art-127"></a>
 
-silgeneve, 10
-
 ###### Art. 128 Exemption de centimes additionnels <a id="art-128"></a>
 
 <sup>1</sup> Il ne peut être perçu au profit de l’Etat ou des communes aucun centime additionnel sur les droits de vente immobilière.
@@ -641,8 +621,6 @@ Il est perçu un droit de 1% sur les adjudications, ventes, apports et tous autr
 ###### Art. 136 Apports <a id="art-136"></a>
 
 Il n’est perçu aucun droit sur les apports de biens meubles ou mise de fonds des commerçants qui forment une société commerciale.
-
-silgeneve, 11
 
 ###### 3. Dispositions communes aux ventes
 
@@ -703,8 +681,6 @@ Il n’est perçu qu’un droit fixe de 5 francs si l’échange ne porte que su
 Tout échange de biens meubles fait par acte authentique ou sous seing privé, est assujetti au droit de ½% sur la totalité de la valeur des meubles échangés.
 
 ###### § 7 Baux <a id="art-7"></a>
-
-silgeneve, 12
 
 ###### Art. 148 Taux : immeubles <a id="art-148"></a>
 
@@ -771,8 +747,6 @@ Il n’est perçu qu’un droit fixe de 1 franc, lorsque la subrogation a lieu d
 
 ###### Transports de créances sur immeubles hors du canton
 
-silgeneve, 13
-
 <sup>2</sup> Les transports de créances exclusivement hypothéquées sur des immeubles situés hors du canton ne sont soumis qu’au même droit de 1‰.
 
 ###### § 10 Constitutions de rentes <a id="art-10-2"></a>
@@ -832,8 +806,6 @@ La délégation pure et simple, qui ne décharge pas le débiteur primitif, est 
 ###### Art. 170 Principe <a id="art-170"></a>
 
 <sup>1</sup> Tout acte de constitution de nantissement est soumis au droit fixe de 1 franc.
-
-silgeneve, 14
 
 ###### Gage immobilier
 
@@ -899,7 +871,7 @@ Si le jugement est rendu sur un titre enregistré qui ait été soumis à un dro
 
 ###### Art. 178 Autres jugements <a id="art-178"></a>
 
-silgeneve, 15 Les jugements non compris dans les dispositions des deux articles précédents ne sont soumis qu’à un droit fixe, savoir :
+Les jugements non compris dans les dispositions des deux articles précédents ne sont soumis qu’à un droit fixe, savoir :
 
 - a)  à un droit de 50 centimes : les jugements rendus par les tribunaux des justices de paix et les conciliations exécutoires intervenues par-devant les juges de paix;
 - b)  à un droit de 1 franc : 1° les jugements portant rectification d’actes de l’état civil ou suppléant à leur absence; 2° ceux qui ordonnent l’admission d’un créancier au passif d’une faillite; 3° ceux qui prononcent sur la validité d’une saisie de sommes ou d’objets mobiliers, lorsqu’ils ne portent pas condamnation en paiement de sommes excédant 1 200 francs;
@@ -952,7 +924,7 @@ Lorsque le droit proportionnel a été acquitté sur un jugement rendu par défa
 
 ###### Art. 188 Droit fixe <a id="art-188"></a>
 
-silgeneve, 16 Lorsque l’expédition d’un jugement sur défaut rendu en première instance ou en appel a été soumis à un droit fixe d’enregistrement, le jugement contradictoire qui intervient dans l’espèce, par voie d’opposition, est enregistré au droit de 1 franc.
+Lorsque l’expédition d’un jugement sur défaut rendu en première instance ou en appel a été soumis à un droit fixe d’enregistrement, le jugement contradictoire qui intervient dans l’espèce, par voie d’opposition, est enregistré au droit de 1 franc.
 
 ###### § 18 Actes judiciaires <a id="art-18"></a>
 
@@ -1009,9 +981,6 @@ Sont soumis à l’enregistrement gratuit :
 Sont exemptés de la formalité de l’enregistrement, les actes, titres et pièces dont l’énoncé suit :
 
 - a)  les sommations faites par les juges de paix, tant en matière civile qu’en matière pénale;
-
-silgeneve, 17
-
 - b)  les actes, les procès-verbaux et les citations autres que celles mentionnées à la lettre b de l’article 197, ainsi que les jugements et copies de pièces délivrées au Ministère public, en matière criminelle et de police, et toutes pièces concernant la poursuite des crimes et délits;
 - c)  les actes, procès-verbaux, autres que ceux des huissiers, les jugements, ainsi que les copies de pièces délivrées au Ministère public dans tous les cas où il poursuit d’office en matière civile;
 - d)  les expéditions des jugements déclaratifs de faillite, le concordat et la soumission de cautions, soit pour représenter le failli, soit pour garantir les engagements stipulés dans le concordat;
@@ -1061,8 +1030,6 @@ Les actes civils, judiciaires et extrajudiciaires, ainsi que les ordonnances ren
 ###### Art. 204 <a id="art-204"></a>
 
 Toutefois, les droits proportionnels ou fixes, dus sur les jugements, les ordonnances, les procès-verbaux et tous autres actes des tribunaux, des présidents, des juges, des arbitres, des greffiers et du conservateur du registre foncier sont perçus, savoir :
-
-silgeneve, 18
 
 ###### Sur minute
 
@@ -1130,8 +1097,6 @@ Il n’est perçu qu’un demi-droit pour chaque cocréancier intervenant dans u
 
 <sup>8</sup> Le Conseil d’Etat édicte par un règlement toute mesure d’exécution.
 
-silgeneve, 19
-
 ###### Art. 213 Formules de déclarations <a id="art-213"></a>
 
 <sup>1</sup> Les déclarations de succession sont remises au directeur de l’enregistrement. Elles sont faites sur des formules fournies au déclarant et doivent comprendre l’énumération et l’estimation des valeurs mobilières et immobilières de la succession au jour du décès.
@@ -1190,8 +1155,6 @@ Le délai pour effectuer le paiement des droits est d’un mois en sus des déla
 
 <sup>1</sup> L’administration de l’enregistrement peut procéder à la taxation d’office de la succession si l’ayant droit ou son mandataire, après avoir reçu la demande par avis recommandé, ne remet pas sa déclaration dans le délai imparti.<sup>(248)</sup>
 
-silgeneve, 20
-
 <sup>2</sup> <sup>(226)</sup>
 
 <sup>3</sup> L’administration de l’enregistrement procède à la taxation d’office d’après les renseignements et indications dont elle dispose.<sup>(248)</sup>
@@ -1245,8 +1208,6 @@ Lorsque le résultat de l’expertise prévue par l’article 100 donne une vale
 ###### Art. 228 Prolongation des délais <a id="art-228"></a>
 
 Dans les cas extraordinaires, le département est autorisé à prolonger les délais fixés pour la remise des déclarations et le paiement des droits.
-
-silgeneve, 21
 
 ###### Sous-section 2 Personnes qui doivent acquitter les droits d’enregistrement
 
@@ -1315,8 +1276,6 @@ Les exploits et les procès-verbaux d’huissiers qui n’ont pas été enregist
 
 <sup>1</sup> Sont exemptés néanmoins des dispositions des articles 229 et 231, les jugements soumis à l’enregistrement sur minute, lorsque les partie n’ont pas remis aux greffiers, dans les délais prescrits, le montant des droits.
 
-silgeneve, 22
-
 <sup>2</sup> Dans ce cas, le recouvrement est poursuivi, par le directeur de l’enregistrement, contre les parties qui supportent en outre une amende égale au demi-droit.
 
 ###### Art. 239 Communication à l’enregistrement <a id="art-239"></a>
@@ -1366,8 +1325,6 @@ Chaque contravention à l’un des deux articles précédents est soumise à une
 ###### Art. 248 Condamnation rendue sur acte enregistré <a id="art-248"></a>
 
 Lorsqu’une condamnation est rendue sur un acte enregistré, le jugement doit énoncer la date de l’enregistrement.
-
-silgeneve, 23
 
 ###### Art. 249 Répertoires <a id="art-249"></a>
 
@@ -1431,7 +1388,7 @@ Les fonctionnaires chargés de la tenue des registres de l’état civil doivent
 
 ###### Art. 258 Restrictions dans la délivrance d’extraits <a id="art-258"></a>
 
-silgeneve, 24 Le receveur de l’enregistrement ne peut délivrer des extraits de ses registres à d’autres qu’aux parties contractantes ou à leurs ayants cause, à moins qu’il n’y soit autorisé par une ordonnance du président du Tribunal de première instance ou des présidents des autres tribunaux pour les causes portées devant eux.
+Le receveur de l’enregistrement ne peut délivrer des extraits de ses registres à d’autres qu’aux parties contractantes ou à leurs ayants cause, à moins qu’il n’y soit autorisé par une ordonnance du président du Tribunal de première instance ou des présidents des autres tribunaux pour les causes portées devant eux.
 
 ###### § 4 Dispositions relatives aux parties <a id="art-4-2"></a>
 
@@ -1492,13 +1449,11 @@ La même prescription a lieu :
 
 Le débiteur des droits de succession et d’enregistrement peut recourir au Tribunal administratif de première instance<sup>(239)</sup> contre la décision du département dans le délai de 30 jours dès la notification qui lui en est faite par lettre ordinaire.
 
-silgeneve, 25
-
 ##### Section 4 Avances et recouvrement des frais de justice et des amendes
 
 ###### Art. 266 Avance des frais <a id="art-266"></a>
 
-Le département de la sécurité, de l’emploi et de la santé<sup>(251)</sup> fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département de la sécurité, de la population et de la santé<sup>(255)</sup> fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 
 ###### Art. 267 Recouvrement <a id="art-267"></a>
 
@@ -1558,8 +1513,6 @@ Lorsque les recettes d’une commune, provenant de ses propres biens, des alloca
 
 ##### Art. 292 Durée <a id="art-292"></a>
 
-silgeneve, 26
-
 <sup>1</sup> Ces impôts sont perçus en vertu de délibérations des conseils municipaux, qui sont soumises au référendum municipal à l’approbation du Conseil d’Etat.
 
 <sup>2</sup> L’imposition de centimes additionnels sur les impôts cantonaux et leur taux peuvent être votés pour une durée indéterminée dans les communes de Genève, Carouge, Lancy, Chêne-Bougeries, Vernier et Chêne-Bourg.
@@ -1616,8 +1569,6 @@ C) sur l’impôt sur les chiens pour les personnes domiciliées ou séjournant 
 
 ##### Art. 295A<sup>(101)</sup> Répartition intercommunale <a id="art-295a"></a>
 
-silgeneve, 27
-
 <sup>1</sup> Lorsqu’un contribuable possède des immeubles ou exploite un commerce, une industrie ou une entreprise, ou a son domicile professionnel dans une autre commune que celle où il est domicilié, les impôts cantonaux servant de base à l’application des centimes additionnels communaux sont fractionnés de la manière indiquée à l’alinéa 2.
 
 <sup>2</sup> Une part (part privilégiée) égale à 20% au moins et à 80% au plus de chacun des impôts cantonaux sur le revenu et la fortune sert de base d’application à la commune de domicile. Le solde restant après déduction de cette part sert de base d’application aux communes intéressées, y compris celle du domicile, proportionnellement au revenu et à la fortune afférents à chaque commune par rapport au revenu total et à la fortune totale.
@@ -1662,7 +1613,7 @@ Le taux des centimes additionnels imposés par les communes est fixé par elles,
 
 ##### Art. 300A<sup>(168)</sup> Informations <a id="art-300a"></a>
 
-Le département transmet chaque année aux communes des informations nécessaires à l’élaboration de leur budget prévisionnel, notamment la production de l’impôt par tranches de revenus. silgeneve, 28
+Le département transmet chaque année aux communes des informations nécessaires à l’élaboration de leur budget prévisionnel, notamment la production de l’impôt par tranches de revenus.
 
 #### Titre III<sup>(90)</sup> Taxe professionnelle communale
 
@@ -1708,8 +1659,6 @@ Lorsqu’un contribuable assujetti à la taxe professionnelle communale dans une
 - b)  la part de son chiffre d’affaires que le contribuable réalise dans un consortium ou une association temporaire;
 - c)  le fermage que le contribuable reçoit lorsqu’une activité exercée dans des locaux lui appartenant est affermée;
 - d)  lors de la cessation de l’activité du contribuable, les montants bruts provenant de la liquidation de ses stocks.
-
-silgeneve, 29
 
 <sup>3</sup> Ne sont pas compris dans le chiffre des affaires pour autant qu’ils ressortent clairement de la comptabilité :
 
@@ -1775,8 +1724,6 @@ silgeneve, 29
 
 <sup>2</sup> Ces coefficients sont vérifiés régulièrement, d’office ou à la demande des contribuables, au moins tous les 5 ans.
 
-silgeneve, 30
-
 <sup>3</sup> Un nouveau coefficient ne peut être affecté à un groupe professionnel que dans la mesure où l’on constate pour l’ensemble de ce groupe une modification sensible et durable des éléments déterminants pour la fixation du coefficient antérieur.
 
 #### Intensité de rendement
@@ -1835,9 +1782,6 @@ Sous réserve de l’approbation du Conseil d’Etat, les communes peuvent prév
 <sup>3</sup> Les bordereaux sont traités de la manière suivante :
 
 - a)  leur notification est annuelle. Ils doivent être acquittés dans le délai prévu à l'article 24 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008;<sup>(225)</sup>
-
-silgeneve, 31
-
 - b)  lorsqu’un contribuable possède dans une commune plusieurs établissements ou locaux distincts, il reçoit un bordereau unique établi sur les éléments afférents à l’ensemble de ses activités dans cette commune.
 
 ##### Art. 310A<sup>(150)</sup> Cas particuliers Début d’assujettissement  <a id="art-310a"></a>
@@ -1893,8 +1837,6 @@ Sur demande du contribuable, le conseil administratif ou le maire peuvent étend
 
 ##### Art. 314<sup>(150)</sup> Réclamation <a id="art-314"></a>
 
-silgeneve, 32
-
 <sup>1</sup> Tout contribuable peut présenter une réclamation au sujet de sa taxation.
 
 <sup>2</sup> Les réclamations doivent être motivées et adressées par écrit à l’autorité de taxation, dans un délai de 30 jours à compter de la réception des bordereaux de taxe professionnelle communale, sous peine de forclusion.<sup>(245)</sup>
@@ -1949,8 +1891,6 @@ L'article 370 de la présente loi ainsi que les dispositions pertinentes de la l
 
 ### [Art. 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329,
 
-silgeneve, 33
-
 ### 330, 331]<sup>(210)</sup>
 
 ### Titre II<sup>(210)</sup>
@@ -2003,10 +1943,7 @@ Sont abrogés :
 
 - a)  la loi du 23 septembre 1885, modifiant l’article 199 de la loi générale du 18 juin 1870, sur les contributions publiques ainsi que les articles 15 et 16 de la loi du 9 juillet 1857, sur la Bourse de Genève;
 - b)  la loi du 29 décembre 1855, autorisant le Conseil d’Etat à exempter des droits de mutation les acquisitions d’immeubles faites, par les communes ou par les fondations autorisées, dans un but d’utilité publique;
-- c)  le titre I (Droits d’enregistrement, de transcription et de timbre) de la loi générale sur les contributions publiques, du 9 novembre 1887, collationnée suivant arrêté législatif du 13 mai 1908, à l’exception des
-
-silgeneve, 34 articles 215 à 228 et de la loi du 17 juin 1941, lesquels sont maintenus sous réserve de la loi fédérale sur les droits de timbre, du 4 octobre 1917;
-
+- c)  le titre I (Droits d’enregistrement, de transcription et de timbre) de la loi générale sur les contributions publiques, du 9 novembre 1887, collationnée suivant arrêté législatif du 13 mai 1908, à l’exception des articles 215 à 228 et de la loi du 17 juin 1941, lesquels sont maintenus sous réserve de la loi fédérale sur les droits de timbre, du 4 octobre 1917;
 - d)  la loi du 15 juin 1891, modifiant la loi générale du 9 novembre 1887 sur les contributions publiques;
 - e)  la loi du 6 février 1897, favorisant la construction et la vente de maisons ouvrières;
 - f)   la loi du 28 septembre 1898, favorisant la substitution de maisons neuves à de vieux immeubles;
@@ -2061,8 +1998,6 @@ Sont exemptés du paiement de la taxe personnelle :
 #### Art. 378<sup>(213)</sup> Recouvrement <a id="art-378"></a>
 
 La taxe est recouvrée par l'administration fiscale.
-
-silgeneve, 35
 
 #### Titre II<sup>(159)</sup>
 
@@ -2122,9 +2057,7 @@ L'impôt sur les chiens s'élève à :
 
 ##### Art. 396<sup>(237)</sup> Autres dispositions applicables <a id="art-396"></a>
 
-Les articles 11, 17 à 22, 24, 39 à 57, 59 à 61, 69, 75, 77 et 78 de la loi de procédure fiscale, du 4 octobre 2001, et les articles 21 à 30, 32 et 33, 36, 38 et 39, 42 et 43 de la loi relative à la perception et aux garanties des
-
-silgeneve, 36 impôts des personnes physiques et des personnes morales, du 26 juin 2008, sont applicables directement ou par analogie à l'impôt sur les chiens, sauf dérogations prévues par le présent titre.
+Les articles 11, 17 à 22, 24, 39 à 57, 59 à 61, 69, 75, 77 et 78 de la loi de procédure fiscale, du 4 octobre 2001, et les articles 21 à 30, 32 et 33, 36, 38 et 39, 42 et 43 de la loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, sont applicables directement ou par analogie à l'impôt sur les chiens, sauf dérogations prévues par le présent titre.
 
 #### [Art. 397, 398, 399]<sup>(237)</sup>
 
@@ -2190,7 +2123,7 @@ L’impôt est dû par le détenteur du véhicule à moteur ou de la remorque.
 
 ##### Art. 414<sup>(209)</sup> Perception <a id="art-414"></a>
 
-silgeneve, 37 Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
+Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 #### Chapitre II Tarif
 
@@ -2243,8 +2176,7 @@ Le bonus décrit sous la lettre a n'est pas accordé aux voitures diesel non éq
 | f) | de 3 001 à 3 500 kg | 340 fr. |
 | g) | de 3 501 à 4 000 kg | 631 fr. |
 | h) | en sus, par tranche ou fraction de tranche de |
-
-63 fr.<sup>(222)</sup> 500 kg
+| 500 kg | 63 fr.(222) |
 
 <sup>3</sup> Toutefois, l'impôt ne peut pas excéder 1 780 francs.<sup>(222)</sup>
 
@@ -2260,13 +2192,9 @@ Les véhicules automobiles destinés au transport des personnes et comportant 10
 
 | a) | jusqu’à 2 kW | 25 fr. |
 |---|---|---|
-
-silgeneve, 38
-
-- b) en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW 4 fr.
-
+| b) | en sus, par tranche ou fraction de tranche de |
+| 1 kW, jusqu’à 20 kW | 4 fr. |
 | c) | en sus, par tranche ou fraction de tranche de | 4 fr. |
-|---|---|---|
 
 5 kW
 
@@ -2335,7 +2263,7 @@ Dès que les plaques de contrôle sont déposées en mains de l’office cantona
 
 <sup>2</sup> Le Conseil d’Etat a la faculté d’exonérer de tout ou en partie de l’impôt :
 
-- a)  les véhicules spécialement aménagés de personnes infirmes dépourvues de ressources financières suffisantes; silgeneve, 39
+- a)  les véhicules spécialement aménagés de personnes infirmes dépourvues de ressources financières suffisantes;
 - b)  les véhicules des forains;
 - c)  les véhicules de faible consommation ou peu polluants, pour une durée maximum de 3 ans depuis leur première immatriculation.
 
@@ -2401,7 +2329,7 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 
 ###### Art. 434<sup>(209)</sup> Barème <a id="art-434"></a>
 
-silgeneve, 40 Le barème est le suivant :
+Le barème est le suivant :
 
 - a) bateau à rames et embarcations assimilées 20 fr.
 - b) bateau à moteur (hors-bord ou fixe) :
@@ -2467,8 +2395,6 @@ Le Conseil d’Etat édicte les prescriptions nécessaires à l’exécution du 
 
 ##### [Art. 446, 447]<sup>(208)</sup>
 
-silgeneve, 41
-
 ###### Art. 448<sup>(238)</sup> <a id="art-448"></a>
 
 ###### Art. 449<sup>(201)</sup> <a id="art-449"></a>
@@ -2523,8 +2449,6 @@ Le produit de la taxe, sous déduction des frais de perception de l’Etat, jusq
 
 <sup>2</sup> Les commissions de réclamation en matière de taxe professionnelle communale sont dissoutes de plein droit dès l'entrée en vigueur de la loi 11458. Les réclamations pendantes devant ces commissions et formées avant son entrée en vigueur sont transmises d'office aux autorités de taxation en matière de taxe professionnelle communale.<sup>(245)</sup>
 
-silgeneve, 42
-
 ### Extrait des dispositions transitoires de la modification du 16 octobre 1986
 
 #### Art. 4 Dispositions transitoires <a id="art-4-3"></a>
@@ -2555,11 +2479,9 @@ Modifications et commentaires :
 - 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la 01.12.1928 12.01.1929 troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928)
 - 9. n.t. : 292/2 22.03.1930 19.05.1930
 - 10. n.t. : titre IX de la quatrième partie (443- 28.06.1930 15.09.1930 454) (articles de l’annexe 1958 correspondant à ceux du ROLG 1930)
-- 11. n.t. : 77/b; a. : 80-91 29.12.1932 01.01.1933
+- 11. n.t. : 77/b; a. : 80-91 29.12.1932 01.01.1933 12. n. : 270/2; 29.12.1932 11.02.1933 n.t. : 271, 272 ab initio, 273 in fine, 274-288
 
-silgeneve, 43 12. n. : 270/2; 29.12.1932 11.02.1933 n.t. : 271, 272 ab initio, 273 in fine, 274-288 13. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 14. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 15. n.t. : 302, 313-315 21.02.1934 30.03.1934 16. n.t. : 433 14.12.1934 24.01.1935 (article de l’annexe 1958 correspondant à celui du ROLG 1934) 17. n. : (d. : 316/2 >> 316/3) 316/2 01.02.1936 12.03.1936 18. n. : 300/2 21.02.1936 02.04.1936 19. n. : 110bis 06.03.1937 10.04.1937 20. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; 01.01.1938 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1937) 21. n. : 426 12.11.1938 21.12.1938 (article de l’annexe 1958 correspondant à celui du ROLG 1938) 22. n.t. : 301-302, 303, 306, 311 12.11.1938 21.12.1938 23. n.t. : 395 02.10.1941 03.10.1941 (article de l’annexe 1958 correspondant à celui du ROLG 1941) 24. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l’annexe 1958 correspondant à ceux du ROLG 1941) 25. n.t. : 111/1 27.11.1943 05.01.1944 26. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l’annexe 1958 correspondant à ceux du ROLG 1943) 27. n.t. : 457 03.02.1945 01.01.1945 (article de l’annexe 1958 correspondant à celui du ROLG 1945) 28. n.t. : 443/1 11.09.1946 01.11.1946 (article de l’annexe 1958 correspondant à celui du ROLG 1946) 29. n.t. : 35/6°, 39, 47, 97 08.11.1947 17.12.1947 30. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1948) 31. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l’annexe 1958 correspondant à ceux du ROLG 1948) 32. n.t. : 112, 214, 217-219, 221, 224, 227, 10.06.1950 01.08.1950 261, 263-265, 285 33. n. : 21/11°-13°, 32bis, 66bis; 18.10.1952 01.01.1953 n.t. : 11, 21/8°, 31-32, 33, 50 34. n.t. : 33 31.10.1953 01.01.1954 35. n. : 390; n.t. : 387 28.12.1953 06.02.1954 (articles de l’annexe 1958 correspondant à ceux du ROLG 1953)
-
-silgeneve, 44 36. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430;
+13\. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 14. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 15. n.t. : 302, 313-315 21.02.1934 30.03.1934 16. n.t. : 433 14.12.1934 24.01.1935 (article de l’annexe 1958 correspondant à celui du ROLG 1934) 17. n. : (d. : 316/2 >> 316/3) 316/2 01.02.1936 12.03.1936 18. n. : 300/2 21.02.1936 02.04.1936 19. n. : 110bis 06.03.1937 10.04.1937 20. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; 01.01.1938 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1937) 21. n. : 426 12.11.1938 21.12.1938 (article de l’annexe 1958 correspondant à celui du ROLG 1938) 22. n.t. : 301-302, 303, 306, 311 12.11.1938 21.12.1938 23. n.t. : 395 02.10.1941 03.10.1941 (article de l’annexe 1958 correspondant à celui du ROLG 1941) 24. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l’annexe 1958 correspondant à ceux du ROLG 1941) 25. n.t. : 111/1 27.11.1943 05.01.1944 26. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l’annexe 1958 correspondant à ceux du ROLG 1943) 27. n.t. : 457 03.02.1945 01.01.1945 (article de l’annexe 1958 correspondant à celui du ROLG 1945) 28. n.t. : 443/1 11.09.1946 01.11.1946 (article de l’annexe 1958 correspondant à celui du ROLG 1946) 29. n.t. : 35/6°, 39, 47, 97 08.11.1947 17.12.1947 30. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1948) 31. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l’annexe 1958 correspondant à ceux du ROLG 1948) 32. n.t. : 112, 214, 217-219, 221, 224, 227, 10.06.1950 01.08.1950 261, 263-265, 285 33. n. : 21/11°-13°, 32bis, 66bis; 18.10.1952 01.01.1953 n.t. : 11, 21/8°, 31-32, 33, 50 34. n.t. : 33 31.10.1953 01.01.1954 35. n. : 390; n.t. : 387 28.12.1953 06.02.1954 (articles de l’annexe 1958 correspondant à ceux du ROLG 1953) 36. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430;
 
 - a. : chap. II-III du titre VI de la quatrième partie, titre X de la quatrième partie (articles de l’annexe 1958 correspondant à ceux du ROLG 1954)
 
@@ -2567,9 +2489,7 @@ silgeneve, 44 36. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955
 
 - a. : 394/2
 
-41\. n.t. : 295/2, 296 in fine 14.12.1956 01.01.1957 42. n. : 45a-45l; n.t. : 45 09.03.1957 01.01.1957 43. n. : 10bis; n.t. : 10/1 26.10.1957 06.12.1957 44. n.t. : 353/3 phr. 1 09.12.1957 01.12.1957 45. n.t. : 353/3 16.05.1958 23.05.1958 46. n.t. : 276/p 28.06.1958 08.08.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958) 47. n.t. : 386 in fine 15.11.1958 28.12.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958) 48. n. : (d. : 355/2 >> 355/3) 355/2, 372; 15.11.1958 01.04.1959 n.t. : 111/1d Création du rs/GE 49. n. : 424; n.t. : 423/1 23.12.1958 01.01.1959 (articles de l’annexe 1958 correspondant à ceux du ROLG 1958) 50. n. : 21/16° 18.02.1959 01.01.1959 51. n. : titre IV de la première partie, 18.02.1959 01.04.1959 chap. II-III du titre VI de la quatrième partie, section 9 du chap. II du titre VI de la quatrième partie; n.t. : 7, 56, 75/1b, 111/1g-h, 129-131, 133-134, 143/4, 289, 302bis, 309/1, 355/2, quatrième partie, titre V de la quatrième partie, chap. III du titre V de la quatrième partie, chap. IV du titre VI de la quatrième partie, 430 52. n. : 74/2, 75/1f; 06.03.1959 01.01.1959 a. : 75/1c in fine, 75/1e in fine 53. n. : 406/a 3°; n.t. : 400/2, 406/a 1°-2° 19.12.1959 30.12.1959 54. n.t. : 117; a. : 121-123, 144 19.12.1959 01.01.1960 55. n.t. : 295/3 19.02.1960 01.01.1960 56. n.t. : 443/2 25.03.1960 06.05.1960 57. n. : 128/2; n.t. : 121-122, 174/1d 29.04.1960 12.06.1960
-
-silgeneve, 45 58. n. : 4bis-4ter; n.t. : 4 59. n.t. : restructuration du titre V de la quatrième partie (400-408) 60. n.t. : restructuration du titre VI de la 26.11.1960 01.01.1961 quatrième partie (411-431);
+41\. n.t. : 295/2, 296 in fine 14.12.1956 01.01.1957 42. n. : 45a-45l; n.t. : 45 09.03.1957 01.01.1957 43. n. : 10bis; n.t. : 10/1 26.10.1957 06.12.1957 44. n.t. : 353/3 phr. 1 09.12.1957 01.12.1957 45. n.t. : 353/3 16.05.1958 23.05.1958 46. n.t. : 276/p 28.06.1958 08.08.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958) 47. n.t. : 386 in fine 15.11.1958 28.12.1958 (article de l’annexe 1958 correspondant à celui du ROLG 1958) 48. n. : (d. : 355/2 >> 355/3) 355/2, 372; 15.11.1958 01.04.1959 n.t. : 111/1d Création du rs/GE 49. n. : 424; n.t. : 423/1 23.12.1958 01.01.1959 (articles de l’annexe 1958 correspondant à ceux du ROLG 1958) 50. n. : 21/16° 18.02.1959 01.01.1959 51. n. : titre IV de la première partie, 18.02.1959 01.04.1959 chap. II-III du titre VI de la quatrième partie, section 9 du chap. II du titre VI de la quatrième partie; n.t. : 7, 56, 75/1b, 111/1g-h, 129-131, 133-134, 143/4, 289, 302bis, 309/1, 355/2, quatrième partie, titre V de la quatrième partie, chap. III du titre V de la quatrième partie, chap. IV du titre VI de la quatrième partie, 430 52. n. : 74/2, 75/1f; 06.03.1959 01.01.1959 a. : 75/1c in fine, 75/1e in fine 53. n. : 406/a 3°; n.t. : 400/2, 406/a 1°-2° 19.12.1959 30.12.1959 54. n.t. : 117; a. : 121-123, 144 19.12.1959 01.01.1960 55. n.t. : 295/3 19.02.1960 01.01.1960 56. n.t. : 443/2 25.03.1960 06.05.1960 57. n. : 128/2; n.t. : 121-122, 174/1d 29.04.1960 12.06.1960 58. n. : 4bis-4ter; n.t. : 4 59. n.t. : restructuration du titre V de la quatrième partie (400-408) 60. n.t. : restructuration du titre VI de la 26.11.1960 01.01.1961 quatrième partie (411-431);
 
 - a. : 409-410
 
@@ -2581,9 +2501,7 @@ silgeneve, 45 58. n. : 4bis-4ter; n.t. : 4 59. n.t. : restructuration du titre V
 
 - n. : (d. : 18 >> 18A) 18; 01.01.1965 n.t. : 48/c-d, 76/2
 
-75\. n.t. : 316/2 22.05.1964 03.07.1964 76. n.t. : 386 19.06.1964 31.07.1964 77. n.t. : 321 12.12.1964 22.01.1965 78. n. : 331A, 332/2-3, 341A, 345A; 11.09.1965 23.10.1965 n.t. : 326/1, 333/2, 335, 340/3, 341, 342 79. n.t. : 347/1 24.09.1965 06.11.1965 80. n. : chap. I du titre VIII de la quatrième 10.09.1966 01.01.1967 partie, 440A, chap. II du titre VIII de la quatrième partie, 442A-442C, chap. III du titre VIII de la quatrième partie (442D- 442H), chap. IV du titre VIII de la quatrième partie (442I-442J), chap. V du titre VIII de la quatrième partie, 442K, chap. VI du titre VIII de la quatrième partie, 442L; n.t. : titre VIII de la quatrième partie, 438-440, 441-442 81. n.t. : 457 10.09.1966 01.01.1967 82. n. : 350/3 07.10.1966 19.11.1966 83. n. : titre IIA de la première partie (88-90, 12.11.1966 01.01.1967 90A, 91, 91A); n.t. : 21/g 84. n.t. : 391/1 02.12.1966 14.01.1967 85. n.t. : 2/2, 4A/2 16.12.1966 01.01.1967 86. n.t. : 11/1, 21/p, 21A/b, 31/1, 32, 32A/1, 16.03.1967 01.01.1967 32B/1, 51, 65, 73/1, 73/4, 377/e
-
-silgeneve, 46 87. a. : titre VII de la quatrième partie (432- 02.02.1968 16.03.1968 437) 88. n.t. : 58/2, 313; 06.12.1968 01.03.1969 a. : 299/3 in fine, 314/1 in fine, 314/2-5, 351/1 in fine, 351/2, 358/1, 358/3-4, 358/6 phr. 2, 358/7-8, 359/1 in fine 89. n.t. : 16/2e, 21/f, 31/1a 31.01.1969 01.01.1969 90. n.t. : 21/i, 75/1e-f, 291/b, 292/4, 26.09.1969 01.01.1970 titre III de la deuxième partie (301-318); d.t. : 310/1, 301/4d 91. n.t. : 316, 347/2c, 359/1; a. : 351/2-3 29.05.1970 21.06.1971
+75\. n.t. : 316/2 22.05.1964 03.07.1964 76. n.t. : 386 19.06.1964 31.07.1964 77. n.t. : 321 12.12.1964 22.01.1965 78. n. : 331A, 332/2-3, 341A, 345A; 11.09.1965 23.10.1965 n.t. : 326/1, 333/2, 335, 340/3, 341, 342 79. n.t. : 347/1 24.09.1965 06.11.1965 80. n. : chap. I du titre VIII de la quatrième 10.09.1966 01.01.1967 partie, 440A, chap. II du titre VIII de la quatrième partie, 442A-442C, chap. III du titre VIII de la quatrième partie (442D- 442H), chap. IV du titre VIII de la quatrième partie (442I-442J), chap. V du titre VIII de la quatrième partie, 442K, chap. VI du titre VIII de la quatrième partie, 442L; n.t. : titre VIII de la quatrième partie, 438-440, 441-442 81. n.t. : 457 10.09.1966 01.01.1967 82. n. : 350/3 07.10.1966 19.11.1966 83. n. : titre IIA de la première partie (88-90, 12.11.1966 01.01.1967 90A, 91, 91A); n.t. : 21/g 84. n.t. : 391/1 02.12.1966 14.01.1967 85. n.t. : 2/2, 4A/2 16.12.1966 01.01.1967 86. n.t. : 11/1, 21/p, 21A/b, 31/1, 32, 32A/1, 16.03.1967 01.01.1967 32B/1, 51, 65, 73/1, 73/4, 377/e 87. a. : titre VII de la quatrième partie (432- 02.02.1968 16.03.1968 437) 88. n.t. : 58/2, 313; 06.12.1968 01.03.1969 a. : 299/3 in fine, 314/1 in fine, 314/2-5, 351/1 in fine, 351/2, 358/1, 358/3-4, 358/6 phr. 2, 358/7-8, 359/1 in fine 89. n.t. : 16/2e, 21/f, 31/1a 31.01.1969 01.01.1969 90. n.t. : 21/i, 75/1e-f, 291/b, 292/4, 26.09.1969 01.01.1970 titre III de la deuxième partie (301-318); d.t. : 310/1, 301/4d 91. n.t. : 316, 347/2c, 359/1; a. : 351/2-3 29.05.1970 21.06.1971
 
 | 92. n.t. : 111/1j statuts du bureau central | 20.11.1970 | — |
 |---|---|---|
@@ -2605,14 +2523,12 @@ d’aide sociale approuvés par le Conseil d’Etat 93. n. : 21/t; n.t. : 21/h, 
 
 - a. : 426
 
-b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’appliquent ni aux droits de succession selon l’article 74 de la loi sur les droits de succession (D 3 25), ni aux droits d’enregistrement selon l’article 186 de la loi sur les droits d’enregistrement (D 3 30) 98. a. : 111/h 01.12.1972 01.01.1973 99. n.t. : 21A/a, 347/2 25.05.1973 01.09.1973 100.  n. : 332A, 342A 21.09.1973 03.11.1973 101.  n. : (d. : 295 >> 295A) 295; 15.02.1974 01.01.1974 n.t. : 293/B phr.1, 295A, 296; d.t. : 293/B phr.1, 295/2 102.  n. : 10A/4, (d. : 17/3-5 >> 17/4-6) 17/3, 25.10.1974 01.01.1975 48A/a-b, 48A/c 2°, 48A/d; n.t. : 17/1, 21/f, 32B/2b, 48/a-b, 48/d-e, section 1 du chap. II du titre I de la première partie, 60, 64, 66/a, 66/f, 67- 68, 73, 80/2, 88/1, 415/3;
+b. ad titre III de la première partie : les articles 92 à 265 et 285 ne s’appliquent ni aux droits de succession selon l’article 74 de la loi sur les droits de succession (D 3 25), ni aux droits d’enregistrement selon l’article 186 de la loi sur les droits d’enregistrement (D 3 30) 97A. n.t. : 308/3; a. : 302/3 25.02.1972 01.01.1972 98. a. : 111/h 01.12.1972 01.01.1973 99. n.t. : 21A/a, 347/2 25.05.1973 01.09.1973 100.  n. : 332A, 342A 21.09.1973 03.11.1973 101.  n. : (d. : 295 >> 295A) 295; 15.02.1974 01.01.1974 n.t. : 293/B phr.1, 295A, 296; d.t. : 293/B phr.1, 295/2 102.  n. : 10A/4, (d. : 17/3-5 >> 17/4-6) 17/3, 25.10.1974 01.01.1975 48A/a-b, 48A/c 2°, 48A/d; n.t. : 17/1, 21/f, 32B/2b, 48/a-b, 48/d-e, section 1 du chap. II du titre I de la première partie, 60, 64, 66/a, 66/f, 67- 68, 73, 80/2, 88/1, 415/3;
 
 - a. : 19 (d. : 18A >> 19), 74;
 - n. : 48A/c 1°; 01.01.1976 n.t. : 20, 48/c
 
 103\.  n.t. : 21/q, 21A/b; a. : 377/e 21.02.1975 01.01.1975 104.  n. : 360/3; n.t. : 84/a, 86/1; a. : 81/3 21.02.1975 01.03.1975 105.  n.t. : 75/1e-f 08.10.1976 20.11.1976 106.  n.t. : 326/1, 331, 332 29.09.1977 19.11.1977 107.  n.t. : 87/1, 91A 10.11.1978 01.07.1978 108.  n. : 362/4; 10.11.1978 01.01.1979 n.t. : 321 (note), 321/2-3, 331/1, 337, 360/3, 362/1, 363/1, 366, 370/2 109.  n.t. : 45; a. : 45/a-l 09.03.1979 01.01.1979
-
-silgeneve, 47
 
 | 110.  d.t. : 301/4d devenu sans objet | — | 01.01.1980 |
 |---|---|---|
@@ -2647,9 +2563,9 @@ objet (cf. modification n° 101) 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 11
 | 150.  n. : 308A; | 21.06.1985 01.01.1985 |
 | n. : 303A, 307A-307B, 308B-308C, | 01.01.1986 |
 
-310A-310D, 318A-318C, 347/2f; n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3
+310A-310D, 318A-318C, 347/2f; n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe,
 
-silgeneve, 48 151.  n.t. : 33A/1-2 20.09.1985 01.01.1986 152.  n.t. : 21/p in fine, 21/r-s, 31, 31A, 50/1a 01.11.1985 01.01.1986 153.  n.t. : 347/2 premier paragraphe, 20.06.1986 02.03.1987 347/2a-g, 347/3 154.  n. : 2A/1e, 16/2k, 21A/h, 31C; 16.10.1986 01.01.1987 n.t. : 2A/2, 16/1, 21/h, 21A/e-f, 31B, 32B/2;
+151\.  n.t. : 33A/1-2 20.09.1985 01.01.1986 152.  n.t. : 21/p in fine, 21/r-s, 31, 31A, 50/1a 01.11.1985 01.01.1986 153.  n.t. : 347/2 premier paragraphe, 20.06.1986 02.03.1987 347/2a-g, 347/3 154.  n. : 2A/1e, 16/2k, 21A/h, 31C; 16.10.1986 01.01.1987 n.t. : 2A/2, 16/1, 21/h, 21A/e-f, 31B, 32B/2;
 
 - a. : 16/2 in fine, 21/s; d.t. : 21A/e
 
@@ -2665,9 +2581,9 @@ silgeneve, 48 151.  n.t. : 33A/1-2 20.09.1985 01.01.1986 152.  n.t. : 21/p in fi
 
 - a. : 401, 412
 
-167\.  n.t. : 455-456 25.01.1990 01.08.1990 168.  n. : 300A; n.t. : 14A, 65A 13.09.1990 01.01.1991 169.  n. : 17/7; n.t. : 17/3, 17/6, 89/5; a. : 09.11.1990 01.01.1991 89/3 170.  n.t. : 4, 4A 28.11.1991 01.01.1992 171.  n. : titre XI de la quatrième partie, 458 19.12.1991 01.01.1992 172.  n.t. : 347/2 phr. 3 18.09.1992 01.01.1993 173.  n.t. : 21/e 02.10.1992 01.01.1993 174.  n.t. : 16/2e, 21/f, 31A/1 15.10.1992 01.01.1993 175.  n.t. : 353/1 15.10.1992 01.01.1994 176.  n. : 33A 18.12.1992 01.01.1993 177.  n. : 10B 14.01.1993 13.03.1993 178.  n.t. : 347/2 premier paragraphe, 347/2i, 11.03.1993 01.07.1993 347/3 179.  n.t. : 20, 48/c, 48/e phr. 1, 55/1 29.04.1993 01.01.1994
+167\.  n.t. : 455-456 25.01.1990 01.08.1990 168.  n. : 300A; n.t. : 14A, 65A 13.09.1990 01.01.1991 169.  n. : 17/7; n.t. : 17/3, 17/6, 89/5; a. : 09.11.1990 01.01.1991 89/3 170.  n.t. : 4, 4A 28.11.1991 01.01.1992 171.  n. : titre XI de la quatrième partie, 458 19.12.1991 01.01.1992 172.  n.t. : 347/2 phr. 3 18.09.1992 01.01.1993 173.  n.t. : 21/e 02.10.1992 01.01.1993 174.  n.t. : 16/2e, 21/f, 31A/1 15.10.1992 01.01.1993 175.  n.t. : 353/1 15.10.1992 01.01.1994 176.  n. : 33A 18.12.1992 01.01.1993 177.  n. : 10B 14.01.1993 13.03.1993 178.  n.t. : 347/2 premier paragraphe, 347/2i, 11.03.1993 01.07.1993
 
-silgeneve, 49 180.  n.t. : 75/1f; a. : 73/5, 75/1e 181.  n. : (d. : 313/2-3 >> 313/3-4) 313/2 182.  n.t. : 32/1, 32A/1, 32B/1, 33/2-3; 16.09.1993 01.01.1994 a. : 33A 183.  n.t. : 32/1, 32A/1, 32B/1 (ACE) 17.11.1993 01.01.1994 184.  n.t. : dénomination du département 28.04.1994 25.06.1994 (21 phr. 1, 266, 347/2c, 392/1, 395/4, 396/2, 404, 437A/2, 444/3, 446/4, 448/1-2, 449, 450/1, 452, 456) 185.  n. : 347A 17.06.1994 06.08.1994 186.  n. : section 2 du chap. II du titre I de la 23.06.1994 01.01.1995 première partie, 74 187.  n. : 33A; 23.06.1994 01.01.1995 n.t. : 74, titre II de la première partie, 80-86, 86A-86B, 371; d.t. : 85/4 in fine 188.  a. : chap. II du titre I de la première 23.09.1994 01.01.1995 partie (60-75) 189.  n.t. : 31C; a. : 2A 23.09.1994 01.01.1995 190.  n. : 363A, 367A, 371A-371B; 23.09.1994 01.01.1995 n.t. : 320, 360-363, 364-367, 368 (note), 369/1, 371 191.  n. : 30, 30B, 32C, 23.09.1994 01.01.1995 (d. : 33A >> 33C) 33A-33B, annexe A (art. 32A), annexe B (art. 32B), annexe C (art. 33); n.t. : 31A, 32, 32A-32B, 33 192.  n.t. : 347/2 premier paragraphe, 347/3, 18.11.1994 04.03.1995 354/3;
+179\.  n.t. : 20, 48/c, 48/e phr. 1, 55/1 29.04.1993 01.01.1994 180.  n.t. : 75/1f; a. : 73/5, 75/1e 24.06.1993 01.01.1994 181.  n. : (d. : 313/2-3 >> 313/3-4) 313/2 24.06.1993 01.01.1994 182.  n.t. : 32/1, 32A/1, 32B/1, 33/2-3; 16.09.1993 01.01.1994 a. : 33A 183.  n.t. : 32/1, 32A/1, 32B/1 (ACE) 17.11.1993 01.01.1994 184.  n.t. : dénomination du département 28.04.1994 25.06.1994 (21 phr. 1, 266, 347/2c, 392/1, 395/4, 396/2, 404, 437A/2, 444/3, 446/4, 448/1-2, 449, 450/1, 452, 456) 185.  n. : 347A 17.06.1994 06.08.1994 186.  n. : section 2 du chap. II du titre I de la 23.06.1994 01.01.1995 première partie, 74 187.  n. : 33A; 23.06.1994 01.01.1995 n.t. : 74, titre II de la première partie, 80-86, 86A-86B, 371; d.t. : 85/4 in fine 188.  a. : chap. II du titre I de la première 23.09.1994 01.01.1995 partie (60-75) 189.  n.t. : 31C; a. : 2A 23.09.1994 01.01.1995 190.  n. : 363A, 367A, 371A-371B; 23.09.1994 01.01.1995 n.t. : 320, 360-363, 364-367, 368 (note), 369/1, 371 191.  n. : 30, 30B, 32C, 23.09.1994 01.01.1995 (d. : 33A >> 33C) 33A-33B, annexe A (art. 32A), annexe B (art. 32B), annexe C (art. 33); n.t. : 31A, 32, 32A-32B, 33 192.  n.t. : 347/2 premier paragraphe, 347/3, 18.11.1994 04.03.1995 354/3;
 
 - n. : 347/2j-k
 
@@ -2679,9 +2595,7 @@ silgeneve, 49 180.  n.t. : 75/1f; a. : 73/5, 75/1e 181.  n. : (d. : 313/2-3 >> 3
 
 - a. : 446-447, 454
 
-209\.  n. : 414, 426, 430A, 433B, 437B-437C; 29.06.2001 01.01.2002 n.t. : 415, 416 (note), 416/1, 418-419,
-
-silgeneve, 50 420 (note), 420/1, 422/1-3, 422/5-6, 423, 429-430, 434, 436, 437A;
+209\.  n. : 414, 426, 430A, 433B, 437B-437C; 29.06.2001 01.01.2002 n.t. : 415, 416 (note), 416/1, 418-419, 420 (note), 420/1, 422/1-3, 422/5-6, 423, 429-430, 434, 436, 437A;
 
 - a. :  424/2
 
@@ -2701,9 +2615,7 @@ silgeneve, 50 420 (note), 420/1, 422/1-3, 422/5-6, 423, 429-430, 434, 436, 437A;
 
 - a. : 425/2, 437
 
-229\.  n.t. : 293/B phr. 1, 295/2 27.09.2009 01.01.2009 230.  n. : 415/4, 415/5; n.t. : 415/1 27.09.2009 01.01.2010 231.  n. : 80A; 27.09.2009 01.01.2010 n.t. : 76/2, 82/5, 310C phr. 1, 374/2, 377/c 232.  n.t. : 78 07.03.2010 05.08.2010 233.  n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (266, 395/4, 404, 444/3, 448/1, 448/2, 450/1, 452) 234.  n. : 5<sup>e</sup> partie, 459; 02.07.2010 31.08.2010 n.t. : 312/6 235.  n.t. : 175/b, 198/r, 212/3, 220/1, 276/h; 28.11.2010 01.01.2011 a. : 189 236.  n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2)
-
-silgeneve, 51 237.  n.t. : titre IV de la 4<sup>e</sup> partie, 391, 392, 27.11.2011 01.01.2012 393, 394, 395, 396;
+229\.  n.t. : 293/B phr. 1, 295/2 27.09.2009 01.01.2009 230.  n. : 415/4, 415/5; n.t. : 415/1 27.09.2009 01.01.2010 231.  n. : 80A; 27.09.2009 01.01.2010 n.t. : 76/2, 82/5, 310C phr. 1, 374/2, 377/c 232.  n.t. : 78 07.03.2010 05.08.2010 233.  n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (266, 395/4, 404, 444/3, 448/1, 448/2, 450/1, 452) 234.  n. : 5<sup>e</sup> partie, 459; 02.07.2010 31.08.2010 n.t. : 312/6 235.  n.t. : 175/b, 198/r, 212/3, 220/1, 276/h; 28.11.2010 01.01.2011 a. : 189 236.  n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2) 237.  n.t. : titre IV de la 4<sup>e</sup> partie, 391, 392, 27.11.2011 01.01.2012 393, 394, 395, 396;
 
 - a. : chap. I du titre IV de la 4<sup>e</sup> partie, 397, chap. II du titre IV de la 4<sup>e</sup> partie, 398, 399
 
@@ -2715,6 +2627,4 @@ silgeneve, 51 237.  n.t. : titre IV de la 4<sup>e</sup> partie, 391, 392, 27.11.
 
 - a. : chap. II du titre III de la 1<sup>re</sup> partie, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286
 
-249\.  n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (82/4, 253/1, 266, 391, 395/1, 404, 456) 250.  n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (424, 429/2, 436/2) 251.  n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (76/5, 86A/1, 133/1, 217/4, 217/5, paragraphe 1 de la sous-section 5 de la section 2 du chap. I du titre III de la 1<sup>re</sup> partie, 240/1, 244, 253/1, 266, 287/b (sous-note), 287/b, 391, 395/1, 456) 252.  n. : 304/4, 304/5; 19.05.2019 01.01.2020 n.t. : 293/B phr. 1, 295/2 253.  n.t. : 289 (note), 289/1 13.09.2019 09.11.2019 254.  n.t. : 457 30.10.2020 01.01.2021
-
-silgeneve, 52
+249\.  n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (82/4, 253/1, 266, 391, 395/1, 404, 456) 250.  n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (424, 429/2, 436/2) 251.  n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (76/5, 86A/1, 133/1, 217/4, 217/5, paragraphe 1 de la sous-section 5 de la section 2 du chap. I du titre III de la 1<sup>re</sup> partie, 240/1, 244, 253/1, 266, 287/b (sous-note), 287/b, 391, 395/1, 456) 252.  n. : 304/4, 304/5; 19.05.2019 01.01.2020 n.t. : 293/B phr. 1, 295/2 253.  n.t. : 289 (note), 289/1 13.09.2019 09.11.2019 254.  n.t. : 457 30.10.2020 01.01.2021 255.  n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (266)

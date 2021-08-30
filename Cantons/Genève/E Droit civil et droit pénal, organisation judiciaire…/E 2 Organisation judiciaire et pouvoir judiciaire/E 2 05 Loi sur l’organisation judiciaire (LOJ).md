@@ -4,15 +4,13 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2021-05-22"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l’organisation judiciaire (LOJ) 
+# Loi sur l’organisation judiciaire (LOJ) 
 
 du 26 septembre 2010
 
@@ -51,7 +49,7 @@ Dans la République et canton de Genève, le pouvoir judiciaire est exercé par 
 
 #### Art. 3 Droit fédéral <a id="art-3"></a>
 
-silgeneve, 1 Les abréviations utilisées dans la présente loi pour faire référence au droit fédéral ont la signification suivante :
+Les abréviations utilisées dans la présente loi pour faire référence au droit fédéral ont la signification suivante :
 
 - a)  CC : code civil suisse, du 10 décembre 1907;
 - b)  CO : code des obligations, du 30 mars 1911;
@@ -117,9 +115,6 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 <sup>3</sup> En dérogation à l’alinéa 1, lettres c et g, les juges suppléants peuvent :
 
 - a)  être membres des organes d’une commune suisse;
-
-silgeneve, 2
-
 - b)  exercer la profession d’avocat, la charge d’enseignant à l’université ou une activité lucrative indépendante.<sup>(11)</sup>
 
 <sup>4</sup> <sup>(11)</sup>
@@ -180,9 +175,7 @@ Pour autant que le fonctionnement de la juridiction à laquelle ils appartiennen
 
 ##### Art. 11 Serment des magistrats du Ministère public <a id="art-11"></a>
 
-Avant d’entrer en fonction, les magistrats du Ministère public font devant le Grand Conseil le serment ou la promesse suivant : « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève, comme citoyen et comme magistrat du Ministère public;
-
-silgeneve, 3 de constater avec exactitude les infractions, d’en rechercher activement les auteurs et de poursuivre ces derniers sans aucune acception de personne, le riche comme le pauvre, le puissant comme le faible, le Suisse comme l’étranger; de me conformer strictement aux lois; de remplir ma charge avec dignité, rigueur, assiduité, diligence et humanité; de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des parties; de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
+Avant d’entrer en fonction, les magistrats du Ministère public font devant le Grand Conseil le serment ou la promesse suivant : « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève, comme citoyen et comme magistrat du Ministère public; de constater avec exactitude les infractions, d’en rechercher activement les auteurs et de poursuivre ces derniers sans aucune acception de personne, le riche comme le pauvre, le puissant comme le faible, le Suisse comme l’étranger; de me conformer strictement aux lois; de remplir ma charge avec dignité, rigueur, assiduité, diligence et humanité; de ne point fléchir dans l’exercice de mes fonctions, ni par intérêt, ni par faiblesse, ni par espérance, ni par crainte, ni par faveur, ni par haine pour l’une ou l’autre des parties; de n’écouter, enfin, aucune sollicitation et de ne recevoir, ni directement ni indirectement, aucun présent, aucune faveur, aucune promesse à l’occasion de mes fonctions. »
 
 ##### Art. 12 Serment des juges <a id="art-12"></a>
 
@@ -234,8 +227,6 @@ Les magistrats sont soumis à la surveillance du conseil supérieur de la magist
 <sup>3</sup> Un magistrat ou un avocat ayant fait l’objet d’une sanction disciplinaire ne peut siéger au conseil pendant une période de 5 ans à compter du prononcé de la sanction.
 
 <sup>4</sup> Si le magistrat ou l’avocat sanctionné disciplinairement est membre du conseil, ses fonctions au sein de ce dernier prennent immédiatement fin et il est procédé à une élection complémentaire. Si le magistrat est membre de droit du conseil, les articles 32 et 82 s’appliquent.
-
-silgeneve, 4
 
 ###### Art. 17A<sup>(27)</sup> Suppléants <a id="art-17a"></a>
 
@@ -305,8 +296,6 @@ La liste des membres et des membres suppléants du conseil fait l’objet d’un
 
 <sup>4</sup> Le conseil prononce les sanctions précitées et pourvoit à leur exécution.
 
-silgeneve, 5
-
 ###### Art. 21 Mesures <a id="art-21"></a>
 
 <sup>1</sup> Le conseil relève de sa charge tout magistrat qui :
@@ -370,7 +359,7 @@ Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux ter
 
 <sup>1</sup> Siégeant en séance plénière, les tribunaux élisent parmi leurs membres titulaires un président et un vice-président.
 
-<sup>2</sup> La Cour de justice et le Tribunal civil élisent toutefois un vice-président par cour, respectivement par section.<sup>(11)</sup> silgeneve, 6
+<sup>2</sup> La Cour de justice et le Tribunal civil élisent toutefois un vice-président par cour, respectivement par section.<sup>(11)</sup>
 
 <sup>3</sup> Le président et le vice-président sont élus pour une période de 3 ans. Ils ne sont immédiatement rééligibles à la même fonction qu’une seule fois.
 
@@ -446,8 +435,6 @@ Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux ter
 
 <sup>4</sup> Après consultation du secrétaire général du pouvoir judiciaire, les magistrats titulaires de la juridiction concernée choisissent le greffier de juridiction et ses adjoints.<sup>(11)</sup>
 
-silgeneve, 7
-
 <sup>5</sup> Après consultation du secrétaire général du pouvoir judiciaire, le président de la juridiction arrête le cahier des charges du greffier de juridiction et de ses adjoints.<sup>(11)</sup>
 
 <sup>6</sup> Les greffiers de juridiction et leurs adjoints sont assermentés par la commission de gestion du pouvoir judiciaire.<sup>(11)</sup>
@@ -514,9 +501,6 @@ silgeneve, 7
 - e)  surveille le fonctionnement des greffes et des services centraux;
 - f)   organise le contrôle de gestion, le contrôle interne et l’audit interne;<sup>(20)</sup>
 - g)  établit le rapport annuel de gestion du pouvoir judiciaire et le transmet au Conseil d’Etat et au Grand Conseil;
-
-silgeneve, 8
-
 - h)  valide l’élection du président et du vice-président des tribunaux ainsi que celle des premiers procureurs, puis en communique le résultat au Conseil d’Etat et au Grand Conseil;
 - i)   approuve les règlements des juridictions;
 - j)   édicte les règlements nécessaires à l’exercice des compétences du pouvoir judiciaire, notamment en matière de personnel;
@@ -584,8 +568,6 @@ La conférence des présidents de juridiction :
 
 <sup>2</sup> La commission de gestion procède à son assermentation.
 
-silgeneve, 9
-
 ##### Art. 48 Compétence <a id="art-48"></a>
 
 Le secrétaire général :
@@ -642,15 +624,13 @@ Avant d’entrer en fonction, les membres du personnel du pouvoir judiciaire fon
 
 <sup>1</sup> Les moyens financiers nécessaires au fonctionnement du pouvoir judiciaire font l’objet d’une inscription annuelle au budget de l’Etat.
 
-silgeneve, 10
-
 <sup>2</sup> Cette inscription est votée par le Grand Conseil dans le cadre et selon la procédure de l’approbation du budget de l’Etat, conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013<sup>(29)</sup>.
 
 #### Art. 56 Procédure <a id="art-56"></a>
 
 <sup>1</sup> La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à l’approbation du Conseil d’Etat.
 
-<sup>2</sup> Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité, de l’emploi et de la santé<sup>(33)</sup>.
+<sup>2</sup> Elle est intégrée au projet de budget général de l’Etat, sous un chapitre séparé du projet de budget du département de la sécurité, de la population et de la santé<sup>(36)</sup>.
 
 <sup>3</sup> Si le Conseil d’Etat modifie la proposition de la commission de gestion, la proposition initiale doit figurer en marge du projet de budget.
 
@@ -699,8 +679,6 @@ L’auditeur interne peut consulter les décisions et dossiers judiciaires.
 <sup>2</sup> La commission de contrôle de gestion du Grand Conseil peut en tout temps solliciter de la Cour des comptes ou du service d’audit interne la réalisation d’un contrôle. Elle peut également, avec l’accord du pouvoir judiciaire, mandater un auditeur externe.
 
 ##### Art. 56G<sup>(20)</sup> Rapport annuel de l’audit interne <a id="art-56g"></a>
-
-silgeneve, 11
 
 <sup>1</sup> Le comité d’audit adresse à la commission de gestion, pour approbation, un rapport annuel d’activité faisant état des missions réalisées et du suivi des recommandations émises.
 
@@ -770,8 +748,6 @@ Le secret de fonction n’est levé que si la révélation est indispensable à 
 
 #### Art. 63 Conditions d’octroi <a id="art-63"></a>
 
-silgeneve, 12
-
 <sup>1</sup> Toute personne physique, domiciliée dans le canton de Genève et susceptible d’intervenir comme partie dans une procédure, dont la fortune ou les revenus ne sont pas suffisants pour lui assurer l’aide ou les conseils d’un avocat, d’un avocat stagiaire, ou d’un médiateur assermenté en dehors d’une procédure administrative ou judiciaire, peut requérir l’assistance juridique.
 
 <sup>2</sup> L’assistance juridique est octroyée si celle-ci est nécessaire et que le demandeur poursuit un intérêt digne de protection.
@@ -809,7 +785,7 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 
 <sup>1</sup> Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
 
-- a)  d’un représentant du département de la sécurité, de l’emploi et de la santé<sup>(33)</sup>, désigné par le Conseil d’Etat;
+- a)  d’un représentant du département de la sécurité, de la population et de la santé<sup>(36)</sup>, désigné par le Conseil d’Etat;
 - b)  de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du pouvoir judiciaire;
 - c)  de 4 médiateurs, désignés par le Conseil d’Etat.
 
@@ -826,8 +802,6 @@ L’exercice de la fonction de médiateur est réservée aux personnes qui :
 #### Art. 69 Serment <a id="art-69"></a>
 
 Avant d’entrer en fonction, les médiateurs font devant le Conseil d’Etat le serment ou la promesse suivant : « Je jure ou je promets solennellement : d’exercer ma mission dans le respect des lois, avec honneur, compétence et humanité; de sauvegarder l’indépendance inhérente à ma mission; de n’exercer aucune pression sur les personnes en litige afin d’obtenir leur adhésion à une entente qui ne serait pas librement négociée; de veiller à ce que les personnes en litige concluent une entente libre et réfléchie; de ne plus intervenir d’aucune manière dans la procédure une fois ma mission achevée; de préserver le caractère secret de la médiation; de respecter les règles de déontologie édictées par le Conseil d’Etat. »
-
-silgeneve, 13
 
 #### Art. 70 Indépendance, neutralité et impartialité <a id="art-70"></a>
 
@@ -905,8 +879,6 @@ Le Ministère public est doté :
 
 <sup>4</sup> La loi peut attribuer d’autres compétences au Ministère public.
 
-silgeneve, 14
-
 #### Art. 78 Sections <a id="art-78"></a>
 
 <sup>1</sup> Le Ministère public est organisé en sections.
@@ -976,8 +948,6 @@ Siégeant en séance plénière, le Tribunal civil alloue aux différents tribun
 
 #### Chapitre II Sections
 
-silgeneve, 15
-
 ##### Section 1 Tribunal de première instance
 
 ###### Art. 85 Composition <a id="art-85"></a>
@@ -1044,8 +1014,6 @@ Le Tribunal des baux et loyers siège dans la composition d’un juge, qui le pr
 ##### Art. 92 Allocation des postes <a id="art-92"></a>
 
 Siégeant en séance plénière, le Tribunal pénal alloue aux différents tribunaux qui le composent les postes de juge titulaire nécessaires à leur fonctionnement.
-
-silgeneve, 16
 
 #### Chapitre II Sections
 
@@ -1115,7 +1083,7 @@ Le Tribunal criminel connaît des infractions à propos desquelles le Ministère
 
 ###### Art. 102 Compétence <a id="art-102"></a>
 
-silgeneve, 17 Le Tribunal d’application des peines et des mesures exerce les compétences que la LaCP lui attribue.
+Le Tribunal d’application des peines et des mesures exerce les compétences que la LaCP lui attribue.
 
 ###### Titre IV<sup>(12)</sup> Tribunal de protection de l’adulte et de l’enfant
 
@@ -1173,8 +1141,6 @@ Le juge de paix exerce les compétences que lui attribue la LaCC.
 <sup>3</sup> Lorsque la tentative de conciliation aboutit, la transaction est consignée dans un procès-verbal signé du juge et des parties. La transaction a les effets d’une décision entrée en force.
 
 <sup>4</sup> Lorsque la tentative de conciliation échoue, le juge en fait le constat au procès-verbal.<sup>(11)</sup> Si, dans les 3 mois, une partie agit en justice pour faire valoir le même droit, cette tentative tient lieu de conciliation obligatoire lorsque celle-ci est prévue par le CPC.
-
-silgeneve, 18
 
 ### Titre V Tribunal des prud’hommes
 
@@ -1245,8 +1211,6 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 #### Chapitre I Dispositions générales
 
-silgeneve, 19
-
 ##### Art. 117 Dotation <a id="art-117"></a>
 
 <sup>1</sup> La Cour de justice est dotée de 35 postes de juge titulaire.<sup>(21)</sup>
@@ -1261,7 +1225,7 @@ silgeneve, 19
 
 <sup>6</sup> 22 juges assesseurs, dont 6 médecins et 6 spécialistes de l’éducation, sont rattachés à la chambre pénale d’appel et de révision.
 
-<sup>7</sup> 20 juges assesseurs, représentants paritairement les partenaires sociaux, sont rattachés à la chambre des assurances sociales. Ils doivent bénéficier d’une formation spécifique sur les questions juridiques et d’assurances sociales, dont les modalités sont fixées dans un règlement.<sup>(11)</sup>
+<sup>7</sup> 20 juges assesseurs, représentant paritairement les partenaires sociaux, sont rattachés à la chambre des assurances sociales. Ils doivent bénéficier d’une formation spécifique sur les questions juridiques et d’assurances sociales, dont les modalités sont fixées dans un règlement.<sup>(11)</sup>
 
 ##### Art. 118 Allocation des postes et répartition des juges<sup>(11)</sup> <a id="art-118"></a>
 
@@ -1309,9 +1273,6 @@ La chambre civile siège dans la composition de 3 juges.
 La chambre des baux et loyers connaît :
 
 - a)  des appels et des recours dirigés contre les jugements du Tribunal des baux et loyers;
-
-silgeneve, 20
-
 - b)  des recours dirigés contre les décisions au fond de la commission de conciliation en matière de baux et loyers.
 
 ##### Section 3 Chambre des prud’hommes
@@ -1385,8 +1346,6 @@ La chambre des prud’hommes connaît :
 
 <sup>1</sup> La chambre pénale d’appel et de révision siège dans la composition de 3 juges.
 
-silgeneve, 21
-
 <sup>2</sup> Lorsqu’elle statue en appel ou en révision d’un jugement du Tribunal criminel ou connaît d’une demande de révision d’un propre arrêt rendu en appel d’un jugement du Tribunal criminel, elle s’adjoint 4 juges assesseurs.<sup>(26)</sup>
 
 <sup>3</sup> Dans la procédure pénale des mineurs, elle s’adjoint 2 juges assesseurs, soit un médecin et un spécialiste de l’éducation.<sup>(26)</sup>
@@ -1456,8 +1415,6 @@ silgeneve, 21
 - a)  de radiation du rôle pour cause de retrait du recours, ainsi que de défaut ou de perte d’objet du recours;
 - b)  d’irrecevabilité pour défaut de paiement de l’avance de frais dans le délai imparti ou pour raison d’incompétence manifeste au sens de l’article 64, alinéa 2, de la loi sur la procédure administrative, du 12 septembre 1985.<sup>(35)</sup>
 
-silgeneve, 22
-
 <sup>5</sup> Le juge délégué peut réviser ses décisions.<sup>(35)</sup>
 
 <sup>6</sup> Il peut prendre seul les décisions sur réclamation portant sur les émoluments ou les indemnités fixés dans une décision qu’il a prise.<sup>(35)</sup>
@@ -1508,9 +1465,7 @@ silgeneve, 22
 
 - a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1° la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2° la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
 
-4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile, du 25 septembre 1952,
-
-silgeneve, 23 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006;<sup>(34)</sup>
+4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile, du 25 septembre 1952, 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006;<sup>(34)</sup>
 
 - b)  des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982; art. 142 CC);
 - c)  des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
@@ -1568,8 +1523,6 @@ La Cour d’appel du pouvoir judiciaire connaît des recours dirigés contre les
 <sup>4</sup> La Cour d’appel du pouvoir judiciaire statue en dernière instance cantonale.
 
 ## 3e partie Dispositions finales et transitoires
-
-silgeneve, 24
 
 ### Art. 140 Adaptation de la dénomination des juridictions <a id="art-140"></a>
 
@@ -1633,9 +1586,6 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 <sup>2</sup> A l’entrée en vigueur de la présente loi :
 
 - a)  les juges d’instruction sont transférés de plein droit au Ministère public;
-
-silgeneve, 25
-
 - b)  les juges titulaires d’une chambre civile du Tribunal de première instance ou d’une chambre du Tribunal des baux et loyers sont transférés de plein droit au Tribunal civil;
 - c)  les juges suppléants du Tribunal de première instance sont transférés de plein droit au Tribunal civil;
 - d)  les juges assesseurs du Tribunal des baux et loyers y sont maintenus de plein droit;
@@ -1683,8 +1633,6 @@ silgeneve, 25
 
 <sup>4</sup> En dérogation à l’article 80, alinéa 1, les premiers procureurs provisoires désignés selon l’article 162, alinéas 16 à 18, de la loi sur l’organisation judiciaire, du 22 novembre 1941, sont maintenus de plein droit en tant que premiers procureurs.<sup>(2)</sup>
 
-silgeneve, 26
-
 <sup>5</sup> L’article 17, alinéa 1, dans sa teneur du 27 mai 2011 s’applique lors du premier renouvellement du conseil supérieur de la magistrature postérieur à son adoption.<sup>(11)</sup>
 
 ### Modification du 2 juin 2016
@@ -1713,16 +1661,11 @@ Modifications et commentaire :
 - 12.   n. : 7/1g, 41/1k, 143/10, 144/9; 29.06.2012 01.01.2013 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3
 - 13.   n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a)
 - 14.   n.t. : 4/a, 41/1k 11.10.2012 01.01.2013
-- 15.   n.t. : 76/b 21.03.2013 18.05.2013
-
-silgeneve, 27 16.   n.t. : 83/3 22.09.2013 02.11.2013 17.   n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
-
+- 15.   n.t. : 76/b 21.03.2013 18.05.2013 16.   n.t. : 83/3 22.09.2013 02.11.2013 17.   n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
 - a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 
 18\.   n.t. : 91/1, 117/1 14.02.2014 26.04.2014 19.   n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (56/2, 68/1a) 20.   n. : titre VA de la 1<sup>re</sup> partie, 56A, 56B, 13.03.2014 01.06.2014 56C, 56D, 56E, 56F, 56G; n.t. : 41/1f 21.   n. : (d. : sections 1-2 du chap. IV du 11.04.2014 14.06.2014 titre VIII de la 2<sup>e</sup> partie >> sections 2-3 du chap. IV du titre VIII de la 2<sup>e</sup> partie) section 1 du chap. IV du titre VIII de la 2<sup>e</sup> partie, 130A, 130B, 143/11, 143/12; n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2 22.   n. : 116/4 09.09.2014 01.05.2016 23.   a. : rectification selon 216A/3a, B 1 01 13.11.2014 13.11.2014 (131/2b (d. : 131/2c-e >> 131/2b-d)) 24.   n.t. : 91/3 12.03.2015 09.05.2015 25.   n. : 145/6 02.06.2016 27.08.2016 26.   n. : 127/2, 129/4; 23.09.2016 01.01.2017 n.t. : 101/2, 129/2, 129/3 27.   n. : 17A, 17B, 17C; 24.11.2016 10.02.2017 n.t. : chap. III du titre III de la 1<sup>re</sup> partie, 17/1c, 17/2, 18/2, 19, 22/2, 136/2, 139/2;
 
 - a. : 17/5, 22/3 (d. : 22/4 >> 22/3), 134/3g
 
-28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6
-
-silgeneve, 28
+28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 36.   n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (56/2, 68/1a)
