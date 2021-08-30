@@ -4,15 +4,13 @@ nr: "I 1 40"
 title: "Loi accordant le statut de « JEDI » aux jeunes entreprises développant des innovations"
 short: "LJEDI"
 link: "https://www.lexfind.ch/fe/de/tol/31880"
-version_date: "2019-02-18"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2011-02-08"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi accordant le statut de « JEDI » aux jeunes entreprises développant des innovations (LJEDI) 
+# Loi accordant le statut de « JEDI » aux jeunes entreprises développant des innovations (LJEDI) 
 
 du 2 juillet 2010
 
@@ -20,13 +18,13 @@ du 2 juillet 2010
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-### Art. 1 But et champ d'application <a id="art-1"></a>
+## Art. 1 But et champ d'application <a id="art-1"></a>
 
 <sup>1</sup> La présente loi a pour objet de tirer le meilleur parti de la richesse de la recherche dans le canton, en facilitant le développement de sociétés nouvelles créatrices d'emplois et à haute valeur ajoutée.
 
 <sup>2</sup> Elle s'applique aux jeunes entreprises développant des innovations (JEDI).
 
-### Art. 2 Conditions <a id="art-2"></a>
+## Art. 2 Conditions <a id="art-2"></a>
 
 Sont considérées comme des « JEDI » les personnes morales qui, cumulativement :
 
@@ -37,15 +35,15 @@ Sont considérées comme des « JEDI » les personnes morales qui, cumulativemen
 - e)  ne sont pas cotées en bourse, leur cotation dans les bourses spécialisées pour petites et moyennes entreprises étant réservée;
 - f)   dépensent chaque année, depuis leur constitution, au moins 35% de leurs charges dans des activités de recherche, dont au moins la moitié sur le territoire suisse.
 
-### Art. 3 Autorité compétente <a id="art-3"></a>
+## Art. 3 Autorité compétente <a id="art-3"></a>
 
-Le département du développement économique<sup>(3)</sup> est compétent pour accorder le statut de « JEDI ».
+Le département de l’économie et de l’emploi<sup>(4)</sup> est compétent pour accorder le statut de « JEDI ».
 
-### Art. 4 Traitement administratif <a id="art-4"></a>
+## Art. 4 Traitement administratif <a id="art-4"></a>
 
 Le statut de « JEDI » n'entraîne aucun droit formateur. Néanmoins, et de manière générale, l'Etat met tout en œuvre pour simplifier ou alléger les demandes des « JEDI ».
 
-### Art. 5 Entrée en vigueur <a id="art-5"></a>
+## Art. 5 Entrée en vigueur <a id="art-5"></a>
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
@@ -56,5 +54,4 @@ Modifications :
 - 1. n.t. : rectification selon 7C/1, B 2 05 (3) 15.05.2014 15.05.2014
 - 2. n.t. : rectification selon 7C/1, B 2 05 (3) 04.09.2018 04.09.2018
 - 3. n.t. : rectification selon 7C/1, B 2 05 (3) 18.02.2019 18.02.2019
-
-silgeneve, 1
+- 4. n.t. : rectification selon 7C/1, B 2 05 (3) 31.08.2021 31.08.2021

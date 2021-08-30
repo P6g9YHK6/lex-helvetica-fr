@@ -4,15 +4,13 @@ nr: "L 5 15"
 title: "Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents"
 short: "LOECA"
 link: "https://www.lexfind.ch/fe/de/tol/31528"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "1994-06-25"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents<sup>(1)</sup> (LOECA) 
+# Loi sur les obligations des entrepreneurs de chantiers en cas d’accidents<sup>(1)</sup> (LOECA) 
 
 du 26 juin 1878
 
@@ -22,7 +20,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ## Article unique
 
-Tout entrepreneur est tenu d’avertir immédiatement l’autorité locale compétente de chaque accident survenu dans son chantier; cette autorité doit procéder sans délai à une enquête d’office sur les causes et les circonstances de l’accident et en informer tout de suite le département de la sécurité, de l’emploi et de la santé<sup>(8)</sup>.
+Tout entrepreneur est tenu d’avertir immédiatement l’autorité locale compétente de chaque accident survenu dans son chantier; cette autorité doit procéder sans délai à une enquête d’office sur les causes et les circonstances de l’accident et en informer tout de suite le département de la sécurité, de la population et de la santé<sup>(9)</sup>.
 
 ## Date Entrée en RSG Intitulé d'adoption vigueur L 5 15 L sur les obligations des 26.06.1878 05.07.1878 entrepreneurs de chantiers en cas d’accidents 
 
@@ -36,5 +34,4 @@ Modifications :
 - 6. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (article unique)
 - 7. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (article unique)
 - 8. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (article unique)
-
-silgeneve, 1
+- 9. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (article unique)
