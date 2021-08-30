@@ -4,15 +4,13 @@ nr: "K 3 07"
 title: "Loi sur le réseau communautaire d'informatique médicale (e-Toile)"
 short: "LRCIM"
 link: "https://www.lexfind.ch/fe/de/tol/31813"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2009-04-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM) 
+# Loi sur le réseau communautaire d'informatique médicale (e-Toile) (LRCIM) 
 
 du 14 novembre 2008
 
@@ -65,8 +63,6 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 <sup>9</sup> On entend par épisode de soins la période durant laquelle il existe une relation thérapeutique continue entre un prestataire de soins et un patient.
 
 ### Exploitant du réseau
-
-silgeneve, 1
 
 <sup>10</sup> On entend par exploitant du réseau la personne physique ou morale qui gère et est responsable de la fourniture et du bon fonctionnement du réseau.<sup>(4)</sup>
 
@@ -127,8 +123,6 @@ Les patients et les prestataires de soins qui refusent d’adhérer au réseau n
 <sup>3</sup> Toute modification est consignée, en précisant son auteur et la date de son intervention.
 
 <sup>4</sup> Pour autant qu'un intérêt prépondérant le justifie, tout intéressé peut requérir de consulter une donnée rectifiée ou bloquée ou de la rendre accessible dans la mesure nécessaire. La commission chargée de statuer sur les demandes de levée du secret professionnel, de l'article 12 de la loi sur la santé, du 7 avril 2006, est compétente pour se prononcer sur la demande de levée du secret professionnel du prestataire de soins requis.
-
-silgeneve, 2
 
 ## Chapitre II Organisation du réseau
 
@@ -196,8 +190,6 @@ silgeneve, 2
 
 <sup>1</sup> Les données concernant le patient sont réparties dans les catégories ci-dessous.
 
-silgeneve, 3
-
 ### Données administratives
 
 <sup>2</sup> Les nom, prénom, adresse et date de naissance du patient, le nom de la caisse-maladie et d’autres assurances maladie ou accidents, l’étendue de la couverture d’assurance.
@@ -260,8 +252,6 @@ silgeneve, 3
 
 <sup>15</sup> Toute consultation de données médicales effectuée dans ces circonstances est signalée automatiquement au médecin de confiance du patient qui en contrôle le bien-fondé et tient à disposition du patient le journal d’accès à ses données.<sup>(4)</sup>
 
-silgeneve, 4
-
 ## Chapitre IV Sécurité de la transmission des données
 
 ### Art. 18 Cryptage <a id="art-18"></a>
@@ -308,7 +298,7 @@ Les prestataires de soins qui contreviennent intentionnellement ou par négligen
 
 <sup>1</sup> Le réseau communautaire d’informatique médicale fait l’objet d’une phase pilote, conforme à l’article 42a de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, et à l’article 16 de l’ordonnance fédérale sur la carte d’assuré pour l’assurance obligatoire des soins, du 14 février 2007.
 
-<sup>2</sup> La phase pilote fait l’objet d’un contrat conclu entre le département de la sécurité, de l'emploi et de la santé<sup>(5)</sup> et des partenaires privés. Participent à l’essai pilote des prestataires de soins et des patients volontaires, ainsi que les Hôpitaux universitaires de Genève.
+<sup>2</sup> La phase pilote fait l’objet d’un contrat conclu entre le département de la sécurité, de la population et de la santé<sup>(6)</sup> et des partenaires privés. Participent à l’essai pilote des prestataires de soins et des patients volontaires, ainsi que les Hôpitaux universitaires de Genève.
 
 <sup>3</sup> Le but de la phase pilote est de tester d’une part la technique mise en œuvre, parallèlement à la distribution obligatoire de la carte d’assuré, d’autre part de documenter l’intérêt et les besoins des partenaires, en vue de l’exploitation durable du réseau par de la société d’économie mixte e-Toile.
 
@@ -318,15 +308,13 @@ Les prestataires de soins qui contreviennent intentionnellement ou par négligen
 
 <sup>6</sup> La phase pilote est soumise à une évaluation externe indépendante dans l’année qui suit la phase pilote.
 
-silgeneve, 5
-
 ### Art. 26A<sup>(4)</sup> Phase intermédiaire <a id="art-26a"></a>
 
 <sup>1</sup> A l'issue de la phase pilote, le réseau communautaire d’informatique médicale fait l’objet d’une phase intermédiaire.
 
 <sup>2</sup> Le but de la phase intermédiaire est d’une part de développer et consolider la phase pilote initiale sur tout le territoire cantonal, parallèlement à la distribution de la carte permettant l'accès au réseau, d’autre part de documenter l’intérêt et les besoins des partenaires, en vue de l’exploitation durable du réseau.
 
-<sup>3</sup> La direction générale de la santé est chargée de promouvoir le réseau pour le compte du département de la sécurité, de l’emploi et de la santé<sup>(5)</sup>.
+<sup>3</sup> La direction générale de la santé est chargée de promouvoir le réseau pour le compte du département de la sécurité, de la population et de la santé<sup>(6)</sup>.
 
 <sup>4</sup> A l’issue de la phase intermédiaire, une évaluation externe indépendante est effectuée et un rapport remis au Grand Conseil au plus tard dans un délai de 6 mois après la remise de l'évaluation.
 
@@ -348,5 +336,4 @@ Modifications :
 - 4. n. : 2/10, 3/3, 5/4, 15/3, 15/4, (d. : 17/12- 17.04.2015 13.06.2015 13 >> 17/14-15) 17/12, 17/13, 26A; n.t. : 2/2, 2/3, 2/8, 3/1, 5/2, 5/3, 7/5, 8/1, 8/2, 9/1, 10/2, 11/1, 11/3, 12/1, 14/3, 15 (note), 15/2, 17/1, 17/11, 19, 21/2, 22, 23/1, 24;
 - a. : 11/4, 18/2, 20
 - 5. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (26/2, 26A/3)
-
-silgeneve, 6
+- 6. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (26/2, 26A/3)

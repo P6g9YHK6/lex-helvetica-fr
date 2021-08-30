@@ -4,15 +4,13 @@ nr: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 short: "LAE"
 link: "https://www.lexfind.ch/fe/de/tol/31458"
-version_date: "2021-01-01"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2003-05-08"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l'aide aux entreprises (LAE) 
+# Loi sur l'aide aux entreprises (LAE) 
 
 du 1<sup>er</sup> décembre 2005
 
@@ -63,7 +61,7 @@ Pour bénéficier des aides au sens de la présente loi, l’entreprise satisfai
 
 ### Art. 5 Cautionnement <a id="art-5"></a>
 
-silgeneve, 1 Le cautionnement peut être contracté en général pour 7 ans.
+Le cautionnement peut être contracté en général pour 7 ans.
 
 ### Art. 6<sup>(3)</sup> Prises de participations <a id="art-6"></a>
 
@@ -111,8 +109,6 @@ La fondation peut prendre des participations dans les entreprises qu'elle soutie
 - b)  exportatrices et/ou sous-traitantes d'entreprises exportatrices;
 - c)  démontrant qu’une part significative du chiffre d'affaires généré par leurs clients et/ou les clients de leurs donneurs d'ordres est impactée par la variation de cours du franc suisse;
 - d)  démontrant une baisse de marge brute sur les contrats en cours au moment du dépôt de la demande.
-
-silgeneve, 2
 
 <sup>4</sup> Le prêt octroyé par la fondation est remboursable dès 2 ans après le début de l'aide et sur une période maximale de 7 ans.
 
@@ -172,8 +168,6 @@ L’entreprise qui sollicite une aide au titre de la présente loi doit déclare
 
 ### Art. 11 Obligation générale de renseigner <a id="art-11"></a>
 
-silgeneve, 3
-
 <sup>1</sup> Le requérant ou le bénéficiaire de l’aide collabore à l’instruction du dossier et renseigne régulièrement la fondation afin de lui présenter une image fidèle et transparente de la marche de ses affaires, conformément aux exigences de la fondation.
 
 <sup>2</sup> Il permet en tout temps le contrôle du respect des conventions collectives ou usages le cas échéant applicables.
@@ -184,7 +178,7 @@ silgeneve, 3
 
 ### Art. 12 Sanctions <a id="art-12"></a>
 
-<sup>1</sup> En cas de refus de renseigner, d’infraction aux obligations découlant de la présente loi ou des charges et conditions assorties à la décision d’aide, la fondation dénonce le cas au département du développement économique<sup>(10)</sup>, qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative d’un montant maximal de 50 000 francs ou toute autre sanction jugée nécessaire.
+<sup>1</sup> En cas de refus de renseigner, d’infraction aux obligations découlant de la présente loi ou des charges et conditions assorties à la décision d’aide, la fondation dénonce le cas au département de l’économie et de l’emploi<sup>(13)</sup>, qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative d’un montant maximal de 50 000 francs ou toute autre sanction jugée nécessaire.
 
 <sup>2</sup> L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.<sup>(5)</sup>
 
@@ -234,9 +228,7 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 
 ### Art. 18 Compétence <a id="art-18"></a>
 
-Le département du développement économique<sup>(10)</sup> est chargé de la mise en œuvre de la présente loi.
-
-silgeneve, 4
+Le département de l’économie et de l’emploi<sup>(13)</sup> est chargé de la mise en œuvre de la présente loi.
 
 ### Art. 19 Clause d’évaluation <a id="art-19"></a>
 
@@ -268,5 +260,4 @@ Modifications :
 - 10. n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (12/1, 18)
 - 11. n. : 4/1g, 7D 12.03.2020 12.03.2020
 - 12. n. : 7E; n.t. : 14/1 29.01.2021 01.01.2021
-
-silgeneve, 5
+- 13. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (12/1, 18)

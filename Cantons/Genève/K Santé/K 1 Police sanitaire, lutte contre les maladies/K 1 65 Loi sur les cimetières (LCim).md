@@ -4,15 +4,13 @@ nr: "K 1 65"
 title: "Loi sur les cimetières"
 short: "LCim"
 link: "https://www.lexfind.ch/fe/de/tol/31386"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "1999-03-20"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur les cimetières (LCim) 
+# Loi sur les cimetières (LCim) 
 
 du 20 septembre 1876
 
@@ -20,7 +18,7 @@ du 20 septembre 1876
 
 Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
-### Art. 1 Propriétés et autorités communales<sup>(9)</sup> <a id="art-1"></a>
+## Art. 1 Propriétés et autorités communales<sup>(9)</sup> <a id="art-1"></a>
 
 <sup>1</sup> Les cimetières sont des propriétés communales.
 
@@ -28,15 +26,15 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>3</sup> Les cimetières transfrontaliers déjà utilisés sur territoire étranger au jour de l’entrée en vigueur de la présente disposition peuvent bénéficier, pour leur extension sur le territoire du canton, d’une autorisation accordée par le Conseil d’Etat.<sup>(6)</sup>
 
-### Art. 2 Surveillance<sup>(9)</sup> <a id="art-2"></a>
+## Art. 2 Surveillance<sup>(9)</sup> <a id="art-2"></a>
 
-Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité, de l’emploi et de la santé<sup>(14)</sup> (ci-après : département), pour tout ce qui concerne la police des inhumations.
+Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité, de la population et de la santé<sup>(15)</sup> (ci-après : département), pour tout ce qui concerne la police des inhumations.
 
-### Art. 3 Sépultures extraordinaires<sup>(9)</sup> <a id="art-3"></a>
+## Art. 3 Sépultures extraordinaires<sup>(9)</sup> <a id="art-3"></a>
 
 Aucune inhumation ne peut être faite hors des lieux ordinaires de sépulture sans une autorisation spéciale du Conseil d’Etat.
 
-### Art. 3A<sup>(9)</sup> Autorisations d'inhumer et d'incinérer<sup>(9)</sup> <a id="art-3a"></a>
+## Art. 3A<sup>(9)</sup> Autorisations d'inhumer et d'incinérer<sup>(9)</sup> <a id="art-3a"></a>
 
 <sup>1</sup> Aucun corps ne peut être inhumé ou incinéré avant l'annonce du décès à l'arrondissement de l'état civil ou à l'autorité compétente en cas de décès survenu à l'étranger.
 
@@ -46,7 +44,7 @@ Aucune inhumation ne peut être faite hors des lieux ordinaires de sépulture sa
 
 <sup>4</sup> Aucune inhumation ni aucune incinération ne peut avoir lieu dans un délai de moins de 48 heures après le décès.
 
-### Art. 3B<sup>(9)</sup> Autorisations de transport<sup>(9)</sup> <a id="art-3b"></a>
+## Art. 3B<sup>(9)</sup> Autorisations de transport<sup>(9)</sup> <a id="art-3b"></a>
 
 <sup>1</sup> Les transports de corps hors des limites du canton ont lieu conformément aux prescriptions du canton de destination et, le cas échéant, à l'ordonnance fédérale sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l'étranger, du 17 juin 1974.
 
@@ -54,15 +52,13 @@ Aucune inhumation ne peut être faite hors des lieux ordinaires de sépulture sa
 
 <sup>3</sup> Les dispositions résultant d'accords bilatéraux, concernant notamment les transports entre régions frontalières, sont expressément réservées.
 
-### Art. 3C<sup>(9)</sup> Enfants mort-nés<sup>(9)</sup> <a id="art-3c"></a>
+## Art. 3C<sup>(9)</sup> Enfants mort-nés<sup>(9)</sup> <a id="art-3c"></a>
 
 <sup>1</sup> L'enfant mort-né dont le poids est d'au moins 500 grammes ou dont la gestation a duré au moins 22 semaines fait l'objet d'un certificat de décès établi par un médecin et est enregistré auprès de l'arrondissement de l'état civil; sur demande, le centre universitaire délivre une autorisation d'inhumer ou d'incinérer.
 
-silgeneve, 1
-
 <sup>2</sup> L'enfant mort-né de moins de 500 grammes ou dont la gestation a duré moins de 22 semaines ne fait pas l'objet d'un certificat de décès et n'est pas inscrit dans le registre de l'état civil; exceptionnellement, pour des raisons majeures, compte tenu de l'ensemble des circonstances, le centre universitaire peut également délivrer une autorisation en vue de son inhumation ou de son incinération.
 
-### Art. 4 Sépulture décente<sup>(9)</sup> <a id="art-4"></a>
+## Art. 4 Sépulture décente<sup>(9)</sup> <a id="art-4"></a>
 
 <sup>1</sup> Dans la règle, chaque commune doit avoir un ou plusieurs cimetières afin de pourvoir à la sépulture décente :
 
@@ -82,7 +78,7 @@ silgeneve, 1
 
 <sup>7</sup> L'inhumation d'un corps a lieu dans un cercueil fermé. Le règlement fixe les conditions auxquelles il peut être rouvert.<sup>(9)</sup>
 
-### Art. 4A Frais de funérailles<sup>(9)</sup> <a id="art-4a"></a>
+## Art. 4A Frais de funérailles<sup>(9)</sup> <a id="art-4a"></a>
 
 <sup>1</sup> Les frais de funérailles comprennent la fourniture d’un cercueil, la mise en bière et le transfert au cimetière ou au crématoire et, le cas échéant, la fourniture d’une urne.
 
@@ -97,7 +93,7 @@ silgeneve, 1
 
 <sup>4</sup> La commune qui a fait l’avance des frais de funérailles visés à l’alinéa 1 peut produire sa créance dans le cadre de la succession du défunt, lorsqu’il ne s’agit pas d’un cas où le règlement communal prévoit la gratuité.
 
-### Art. 5 Lieux de sépulture<sup>(9)</sup> <a id="art-5"></a>
+## Art. 5 Lieux de sépulture<sup>(9)</sup> <a id="art-5"></a>
 
 <sup>1</sup> Les lieux de sépulture doivent être établis à une distance suffisante de tout groupe important d’habitations et avoir une étendue assez considérable pour que l’ouverture des fosses, en vue de nouvelles inhumations, ne puisse avoir lieu que tous les vingt ans au moins.
 
@@ -107,24 +103,21 @@ silgeneve, 1
 
 <sup>4</sup> Le Conseil d’Etat peut ordonner la fermeture d’un cimetière dont l’existence est reconnue dangereuse pour la salubrité publique.
 
-### Art. 6<sup>(9)</sup> Incinérations<sup>(9)</sup> <a id="art-6"></a>
+## Art. 6<sup>(9)</sup> Incinérations<sup>(9)</sup> <a id="art-6"></a>
 
 L'incinération ne peut avoir lieu que dans un crématoire officiel.
 
-### Art. 7 Cérémonies, offices et discours<sup>(9)</sup> <a id="art-7"></a>
+## Art. 7 Cérémonies, offices et discours<sup>(9)</sup> <a id="art-7"></a>
 
 Toute personne, et notamment les ministres des cultes, sont libres de faire, dans l’enceinte des cimetières ou à sa proximité immédiate, lors de l’inhumation d’un corps, les cérémonies, offices ou discours qui leur sont demandés par les parents ou amis du défunt dans le cadre des prescriptions légales relatives à l’ordre public.
 
-### Art. 8 Inhumations<sup>(9)</sup> <a id="art-8"></a>
+## Art. 8 Inhumations<sup>(9)</sup> <a id="art-8"></a>
 
 <sup>1</sup> Les inhumations doivent avoir lieu dans des fosses établies à la suite les unes des autres, dans un ordre régulier et déterminé d’avance, sans aucune distinction de culte ou autre.
 
 <sup>2</sup> Ne sont pas compris dans cette règle :
 
 - a)  les dispositions adoptées pour séparer les adultes des enfants et respecter les concessions accordées par l’autorité municipale;
-
-silgeneve, 2
-
 - b)  les systèmes de sépulture, tels que caveaux, monuments ou tombeaux,<sup>(1)</sup> qui peuvent être autorisés par le Conseil d’Etat;
 - c)  les systèmes de sépulture nécessitant une orientation ou un aménagement des fosses différent, qui peuvent être autorisés par le Conseil d’Etat, à l’initiative de la commune concernée, dans un ou plusieurs quartiers réservés aux concessions.<sup>(6)</sup>
 
@@ -132,15 +125,15 @@ silgeneve, 2
 
 <sup>4</sup> Les concessions ne peuvent être octroyées pour une durée excédant 99 ans. Les concessions du cimetière de Plainpalais sont réservées.<sup>(9)</sup>
 
-### Art. 8A<sup>(9)</sup> Exhumations <a id="art-8a"></a>
+## Art. 8A<sup>(9)</sup> Exhumations <a id="art-8a"></a>
 
 Aucune exhumation d'un corps avant l'échéance du délai légal prévu à l'article 4, alinéa 4, ne peut avoir lieu sans l'approbation de la mairie et l'autorisation du département, qui s'assure préalablement qu'aucune procédure n'est en cours auprès du Ministère public.
 
-### Art. 9 Règlements communaux<sup>(9)</sup> <a id="art-9"></a>
+## Art. 9 Règlements communaux<sup>(9)</sup> <a id="art-9"></a>
 
 Les communes sont tenues d’avoir pour leurs cimetières un règlement établi par l’autorité municipale et approuvé par le Conseil d’Etat.
 
-### Art. 9A<sup>(11)</sup> Entreprises de pompes funèbres <a id="art-9a"></a>
+## Art. 9A<sup>(11)</sup> Entreprises de pompes funèbres <a id="art-9a"></a>
 
 <sup>1</sup> L'exploitation d'une entreprise de pompes funèbres est soumise à l'obtention préalable d'une autorisation du département.
 
@@ -164,7 +157,7 @@ Les communes sont tenues d’avoir pour leurs cimetières un règlement établi 
 
 <sup>6</sup> Le Conseil d'Etat est habilité à préciser, par règlement, les exigences en matière de formation et d'expérience professionnelle prévues à l'alinéa 2, lettre e, ainsi que les règles et usages professionnels visés à l'alinéa 3.
 
-### Art. 9B<sup>(9)</sup> Dispositions pénales <a id="art-9b"></a>
+## Art. 9B<sup>(9)</sup> Dispositions pénales <a id="art-9b"></a>
 
 <sup>1</sup> Est passible de l'amende tout contrevenant :
 
@@ -174,21 +167,21 @@ Les communes sont tenues d’avoir pour leurs cimetières un règlement établi 
 
 <sup>2</sup> Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction. Le montant maximal de l'amende est de 60 000 francs.
 
-### Art. 10 Clause abrogatoire<sup>(9)</sup> <a id="art-10"></a>
+## Art. 10 Clause abrogatoire<sup>(9)</sup> <a id="art-10"></a>
 
 Sont abrogées toutes les dispositions contraires à la présente loi.
 
-### Art. 11 Exécution<sup>(9)</sup> <a id="art-11"></a>
+## Art. 11 Exécution<sup>(9)</sup> <a id="art-11"></a>
 
-Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l’exécution de la présente loi. silgeneve, 3
+Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l’exécution de la présente loi.
 
-### Art. 12<sup>(11)</sup> Dispositions transitoires Modification du 4 novembre 2016  <a id="art-12"></a>
+## Art. 12<sup>(11)</sup> Dispositions transitoires Modification du 4 novembre 2016  <a id="art-12"></a>
 
 Les personnes concernées par la modification du 4 novembre 2016 ont un délai de 3 mois, dès son entrée en vigueur, pour s'y conformer.
 
-## Date Entrée en RSG Intitulé d'adoption vigueur K 1 65 L sur les cimetières 20.09.1876 27.09.1876 
+## Date Entrée en RSG Intitulé d'adoption vigueur 
 
-Modifications :
+K 1 65     L sur les cimetières 20.09.1876 27.09.1876 Modifications :
 
 - 1. n.t. : 8/2b 15.11.1958 01.04.1959 Création du rs/GE
 - 2. n.t. : dénomination du département (2) 28.04.1994 25.06.1994
@@ -204,5 +197,4 @@ Modifications :
 - 12. a. : 6/2 03.11.2017 01.02.2018
 - 13. n.t. : rectification selon 7C/1, B 2 05 (2) 04.09.2018 04.09.2018
 - 14. n.t. : rectification selon 7C/1, B 2 05 (2) 14.05.2019 14.05.2019
-
-silgeneve, 4
+- 15. n.t. : rectification selon 7C/1, B 2 05 (2) 31.08.2021 31.08.2021

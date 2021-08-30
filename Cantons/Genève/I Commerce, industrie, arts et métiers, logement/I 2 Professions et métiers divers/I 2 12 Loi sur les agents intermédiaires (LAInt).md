@@ -4,15 +4,13 @@ nr: "I 2 12"
 title: "Loi sur les agents intermédiaires"
 short: "LAInt"
 link: "https://www.lexfind.ch/fe/de/tol/31476"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur les agents intermédiaires (LAInt) 
+# Loi sur les agents intermédiaires (LAInt) 
 
 du 20 mai 1950
 
@@ -29,7 +27,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - a)  agents en fonds de commerce;
 - b)  agents de renseignements (agents de renseignements commerciaux et détectives privés).
 
-<sup>2</sup> Le département de la sécurité, de l’emploi et de la santé<sup>(17)</sup> (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque année.<sup>(10)</sup>
+<sup>2</sup> Le département de la sécurité, de la population et de la santé<sup>(18)</sup> (ci-après : département) dresse le tableau officiel de chacune de ces professions et veille à ce que celui-ci soit constamment tenu à jour et publié chaque année.<sup>(10)</sup>
 
 ### Art. 2 Principe de l’autorisation <a id="art-2"></a>
 
@@ -68,8 +66,6 @@ L’autorisation est refusée :
 est passible de l’amende jusqu’à 20 000 francs.<sup>(8)</sup>
 
 <sup>2</sup> Le juge peut ordonner la publication du jugement aux frais du condamné, dans la Feuille d’avis officielle.
-
-silgeneve, 1
 
 <sup>3</sup> La tentative et la complicité sont également punissables.
 
@@ -126,9 +122,6 @@ La commission de surveillance ne peut siéger valablement que lorsque 3 de ses m
 <sup>2</sup> Lorsqu’un agent en fonds de commerce est fautif, la commission peut, suivant la gravité du cas, prononcer les sanctions suivantes :
 
 - a)  l’avertissement, oral ou écrit;
-
-silgeneve, 2
-
 - b)  le blâme écrit;
 - c)  la suspension, c’est-à-dire le retrait temporaire de l’autorisation pour une durée de 3 mois à 3 ans;
 - d)  la destitution, c’est-à-dire le retrait définitif de l’autorisation.
@@ -195,12 +188,8 @@ Modifications :
 | 4. n. : 12A, 16A | 29.05.1970 21.06.1971 |
 | 5. n.t. : dénomination du département (1/2, | 28.04.1994 25.06.1994 |
 
-16A)
-
-silgeneve, 3 6. n.t. : 17/2; a. : 12A, 16A, 17/3 11.06.1999 01.01.2000 7. n.t. : rectification selon 7C/1, B 2 05 (1) 30.05.2006 30.05.2006 8. n.t. : 5/1 17.11.2006 27.01.2007 9. n.t. : rectification selon 7C/1, B 2 05 (1/2) 18.05.2010 18.05.2010 10. n.t. : 1/2, 2/1, 4/1, 8/1, 9, 12/4, 16/4 02.07.2010 31.08.2010 11. n. : 6A; 02.07.2010 31.08.2010 n.t. : 10/3;
+16A) 6. n.t. : 17/2; a. : 12A, 16A, 17/3 11.06.1999 01.01.2000 7. n.t. : rectification selon 7C/1, B 2 05 (1) 30.05.2006 30.05.2006 8. n.t. : 5/1 17.11.2006 27.01.2007 9. n.t. : rectification selon 7C/1, B 2 05 (1/2) 18.05.2010 18.05.2010 10. n.t. : 1/2, 2/1, 4/1, 8/1, 9, 12/4, 16/4 02.07.2010 31.08.2010 11. n. : 6A; 02.07.2010 31.08.2010 n.t. : 10/3;
 
 - a. : 11/2 (d. : 11/3 >> 11/2)
 
-12\. n.t. : 15; a. : 11/2 26.09.2010 01.01.2011 13. n.t. : rectification selon 7C/1, B 2 05 (6A, 01.01.2011 01.01.2011 10/1b, 17/2) 14. n.t. : rectification selon 7C/1, B 2 05 (1/2) 03.09.2012 03.09.2012 15. n.t. : rectification selon 7C/1, B 2 05 (1/2) 15.05.2014 15.05.2014 16. n.t. : rectification selon 7C/1, B 2 05 (1/2) 04.09.2018 04.09.2018 17. n.t. : rectification selon 7C/1, B 2 05 (1/2) 14.05.2019 14.05.2019
-
-silgeneve, 4
+12\. n.t. : 15; a. : 11/2 26.09.2010 01.01.2011 13. n.t. : rectification selon 7C/1, B 2 05 (6A, 01.01.2011 01.01.2011 10/1b, 17/2) 14. n.t. : rectification selon 7C/1, B 2 05 (1/2) 03.09.2012 03.09.2012 15. n.t. : rectification selon 7C/1, B 2 05 (1/2) 15.05.2014 15.05.2014 16. n.t. : rectification selon 7C/1, B 2 05 (1/2) 04.09.2018 04.09.2018 17. n.t. : rectification selon 7C/1, B 2 05 (1/2) 14.05.2019 14.05.2019 18. n.t. : rectification selon 7C/1, B 2 05 (1/2) 31.08.2021 31.08.2021
