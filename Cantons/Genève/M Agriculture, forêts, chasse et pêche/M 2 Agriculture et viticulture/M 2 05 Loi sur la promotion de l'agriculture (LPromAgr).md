@@ -4,7 +4,7 @@ nr: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 short: "LPromAgr"
 link: "https://www.lexfind.ch/fe/de/tol/30933"
-version_date: "2020-01-25"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -55,7 +55,7 @@ La présente loi s’applique à tous les secteurs de l’agriculture, au sens d
 
 Le département chargé de l’agriculture (ci-après : département) est compétent pour l’application de la présente loi et de ses dispositions d’exécution.
 
-### Art. 5A[^m9] <a id="art-5a"></a>
+### Art. 5A<sup>(9)</sup> <a id="art-5a"></a>
 
 <sup>1</sup> Le département institue une commission des améliorations structurelles chargée de l’affectation des prêts et subventions prévus au chapitre IV.
 
@@ -71,7 +71,7 @@ silgeneve, 1
 
 <sup>2</sup> Les filières agroalimentaires fournissent les indications utiles quant au mode de production et à la traçabilité des produits.
 
-### Art. 6A[^m5] <a id="art-6a"></a>
+### Art. 6A<sup>(5)</sup> <a id="art-6a"></a>
 
 La culture de plantes génétiquement modifiées pour les productions agricoles et la détention d’animaux de rentes génétiquement modifiés sont interdites sur le territoire cantonal, dans les limites du droit fédéral.
 
@@ -83,9 +83,9 @@ La culture et l’utilisation locale de matières premières renouvelables issue
 
 <sup>1</sup> Le canton soutient les modes de production particulièrement respectueux de l'environnement et des espèces animales.
 
-<sup>2</sup> Sont en particulier favorisées les reconversions d’exploitations à l’agriculture biologique.[^m7]
+<sup>2</sup> Sont en particulier favorisées les reconversions d’exploitations à l’agriculture biologique.<sup>(7)</sup>
 
-<sup>3</sup> Il soutient également la production animale, le développement de l'élevage et les abattoirs de proximité, notamment en application de la législation fédérale en la matière.[^m7]
+<sup>3</sup> Il soutient également la production animale, le développement de l'élevage et les abattoirs de proximité, notamment en application de la législation fédérale en la matière.<sup>(7)</sup>
 
 ## Chapitre III Promotion et commercialisation
 
@@ -228,7 +228,7 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 <sup>1</sup> Le fonds de promotion agricole est alimenté par :
 
 - a)  les contributions annuelles des exploitants;
-- b)  les attributions budgétaires annuelles de l'Etat;[^m3]
+- b)  les attributions budgétaires annuelles de l'Etat;<sup>(3)</sup>
 - c)  les subventions éventuelles de la Confédération;
 - d)  les contributions éventuelles issues d’action de partenariat avec des communes et autres collectivités publiques;
 - e)  les contributions éventuelles issues d’action de partenariat avec le secteur privé;
@@ -258,7 +258,7 @@ Afin de financer les mesures prévues au chapitre III de la présente loi, il es
 
 <sup>4</sup> Des sous-commissions peuvent être créées par secteurs de production.
 
-### Art. 33[^m9] Fonds de compensation agricole <a id="art-33"></a>
+### Art. 33<sup>(9)</sup> Fonds de compensation agricole <a id="art-33"></a>
 
 silgeneve, 4
 
@@ -285,7 +285,7 @@ silgeneve, 4
 
 <sup>2</sup> Les conditions et charges liées à ces prestations sont définies par voie réglementaire.
 
-<sup>3</sup> Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité, de l'emploi et de la santé[^m8].
+<sup>3</sup> Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l’économie et de l’emploi<sup>(10)</sup>.
 
 ### Art. 35 Délégation de compétences <a id="art-35"></a>
 
@@ -348,28 +348,19 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 2005.
 
 <sup>4</sup> A intervalles réguliers, le Conseil d'Etat procède à un réexamen de cette problématique, ce en fonction de l'évolution de la recherche et des prescriptions du droit fédéral.
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
-
-| M 2 05        L sur la promotion de l’agriculture | 21.10.2004 | 01.01.2005 |
-|---|---|---|
+### Date Entrée en RSG Intitulé d'adoption vigueur M 2 05 L sur la promotion de 21.10.2004 01.01.2005 l’agriculture 
 
 Modifications :
 
-| 1.  n. : 34/3 | 25.01.2008 | 08.04.2008 |
-|---|---|---|
-| 2.  n.t. : 33/1 | 01.07.2010 | 01.01.2011 |
-| 3.  n.t. : 30/1b | 04.10.2013 | 01.01.2014 |
-| 4.  n.t. : rectification selon 7C/1, B 2 05 (34/3) | 15.02.2014 | 15.02.2014 |
-| 5.  n. : 6A | 29.01.2016 | 30.03.2016 |
-| 6.  n.t. : rectification selon 7C/1, B 2 05 (34/3) | 04.09.2018 | 04.09.2018 |
-| 7.  n. : (d. : 8/2 >> 8/3) 8/2 | 23.11.2018 | 26.01.2019 |
-| 8.  n.t. : rectification selon 7C/1, B 2 05 (34/3) | 14.05.2019 | 14.05.2019 |
-| 9.  n. : 5A; n.t. : 33 | 22.11.2019 | 25.01.2020 |
+- 1. n. : 34/3 25.01.2008 08.04.2008
+- 2. n.t. : 33/1 01.07.2010 01.01.2011
+- 3. n.t. : 30/1b 04.10.2013 01.01.2014
+- 4. n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (34/3)
+- 5. n. : 6A 29.01.2016 30.03.2016
+- 6. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (34/3)
+- 7. n. : (d. : 8/2 >> 8/3) 8/2 23.11.2018 26.01.2019
+- 8. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (34/3)
+- 9. n. : 5A; n.t. : 33 22.11.2019 25.01.2020
+- 10. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (34/3)
 
 silgeneve, 6
-
-[^m3]: 3. n.t. : 30/1b (04.10.2013, 01.01.2014)
-[^m5]: 5. n. : 6A (29.01.2016, 30.03.2016)
-[^m7]: 7. n. : (d. : 8/2 >> 8/3) 8/2 (23.11.2018, 26.01.2019)
-[^m8]: 8. n.t. : rectification selon 7C/1, B 2 05 (34/3) (14.05.2019, 14.05.2019)
-[^m9]: 9. n. : 5A; n.t. : 33 (22.11.2019, 25.01.2020)

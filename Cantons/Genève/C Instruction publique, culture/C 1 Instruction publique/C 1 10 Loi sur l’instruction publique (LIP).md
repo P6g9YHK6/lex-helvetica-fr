@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2020-09-02"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -972,7 +972,7 @@ Les filières de formation du degré tertiaire B sont confiées aux centres de f
 
 <sup>1</sup> Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000.
 
-<sup>2</sup> Demeurent réservées les compétences dévolues au département de la sécurité, de l’emploi et de la santé<sup>(9)</sup>, en application de la loi sur la formation professionnelle, du 15 juin 2007.
+<sup>2</sup> Demeurent réservées les compétences dévolues au département de l’économie et de l’emploi<sup>(14)</sup>, en application de la loi sur la formation professionnelle, du 15 juin 2007.
 
 ### Art. 105 Financement <a id="art-105"></a>
 
@@ -1435,6 +1435,6 @@ silgeneve, 26 8. n. : 8/10; 22.03.2019 01.07.2019 n.t. : 8/6b;
 
 - a. : chap. XVI, 108, 109, 110, 111, 112, 113
 
-9\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (104/2) 10. n.t. : 12 15.05.2019 20.07.2019 11. a. : 59 27.02.2020 04.07.2020 12. n.t. : 63/1 28.02.2020 04.07.2020 13. n.t. : rectification selon 7C/1, B 2 05 02.09.2020 02.09.2020 (84/1b, 84/4, 84/5)
+9\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (104/2) 10. n.t. : 12 15.05.2019 20.07.2019 11. a. : 59 27.02.2020 04.07.2020 12. n.t. : 63/1 28.02.2020 04.07.2020 13. n.t. : rectification selon 7C/1, B 2 05 02.09.2020 02.09.2020 (84/1b, 84/4, 84/5) 14. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (104/2)
 
 silgeneve, 27

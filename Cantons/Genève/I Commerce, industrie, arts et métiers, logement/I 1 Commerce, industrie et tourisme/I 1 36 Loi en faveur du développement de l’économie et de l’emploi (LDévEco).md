@@ -4,15 +4,13 @@ nr: "I 1 36"
 title: "Loi en faveur du développement de l’économie et de l’emploi"
 short: "LDévEco"
 link: "https://www.lexfind.ch/fe/de/tol/31223"
-version_date: "2019-02-18"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2005-03-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi en faveur du développement de l’économie et de l’emploi (LDévEco) 
+# Loi en faveur du développement de l’économie et de l’emploi (LDévEco) 
 
 du 20 janvier 2000
 
@@ -58,8 +56,6 @@ La présente loi ne confère aucun droit automatique à une aide financière, à
 - b)  en contribuant au capital de la Coopérative romande de cautionnement – PME (CRC-PME), en application de la loi fédérale sur les aides financières aux organisations de cautionnement en faveur des petites et moyennes entreprises, du 6 octobre 2006;
 - c)  en accordant une aide financière à des organismes supracantonaux à but non lucratif qui effectuent des actions de promotion au niveau régional et international.<sup>(5)</sup>
 
-silgeneve, 1
-
 <sup>3</sup> Il appartient au Conseil d’Etat :
 
 - a)  d’appliquer et de coordonner les mesures instituées par la présente loi;
@@ -73,17 +69,17 @@ silgeneve, 1
 
 ### Art. 5<sup>(5)</sup> Missions Missions générales  <a id="art-5"></a>
 
-<sup>1</sup> Le Conseil d’Etat confie au département du développement économique<sup>(14)</sup> la mise en œuvre de l’ensemble des actions destinées à faire connaître et promouvoir l’économie genevoise à l’intérieur et à l’extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l’image de Genève sur le plan économique et touristique, pour ce dernier point, en concertation avec la Fondation Genève Tourisme & Congrès. Il tient compte des impératifs liés au développement durable.<sup>(9)</sup>
+<sup>1</sup> Le Conseil d’Etat confie au département de l’économie et de l’emploi<sup>(15)</sup> la mise en œuvre de l’ensemble des actions destinées à faire connaître et promouvoir l’économie genevoise à l’intérieur et à l’extérieur du canton, dans un secteur spécifique ou de manière générale, ainsi que celles visant à valoriser l’image de Genève sur le plan économique et touristique, pour ce dernier point, en concertation avec la Fondation Genève Tourisme & Congrès. Il tient compte des impératifs liés au développement durable.<sup>(9)</sup>
 
 <sup>2</sup> Ces missions générales sont notamment :
 
 - a)   de favoriser la création de nouvelles entreprises dans le canton;
 - b)   de faciliter le développement des entreprises qui y sont installées;
-- c)   d’inciter les entreprises extérieures à s'y implanter.
+- c)    d’inciter les entreprises extérieures à s'y implanter.
 
 ### Missions particulières
 
-<sup>3</sup> Le département du développement économique<sup>(14)</sup> a notamment pour missions particulières :
+<sup>3</sup> Le département de l’économie et de l’emploi<sup>(15)</sup> a notamment pour missions particulières :
 
 - a)  d'assurer la concertation avec les organismes publics et privés actifs dans le domaine de la promotion économique;
 - b)  de développer des actions de promotion de la place économique genevoise, notamment à l’étranger;
@@ -113,9 +109,7 @@ silgeneve, 1
 
 ### Périodicité
 
-<sup>4</sup> Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département du développement économique<sup>(14)</sup> ou du suppléant qu’il désigne. 5 membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.<sup>(8)</sup>
-
-silgeneve, 2
+<sup>4</sup> Le conseil se réunit au moins une fois par trimestre sur convocation et sous la présidence du conseiller d’Etat chargé du département de l’économie et de l’emploi<sup>(15)</sup> ou du suppléant qu’il désigne. 5 membres peuvent en tout temps réclamer la réunion extraordinaire du conseil sur la base d’un ordre du jour qu’ils proposent.<sup>(8)</sup>
 
 #### Art. 7 Information <a id="art-7"></a>
 
@@ -181,7 +175,7 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ### Art. 18<sup>(5)</sup> Dispositions transitoires <a id="art-18"></a>
 
-silgeneve, 3 La participation financière à l'Office genevois de cautionnement mutuel pour commerçants et artisans (OGCM) est remplacée par une participation financière de montant identique, soit 1 500 000 francs, à la Coopérative romande de cautionnement – PME (CRC-PME).
+La participation financière à l'Office genevois de cautionnement mutuel pour commerçants et artisans (OGCM) est remplacée par une participation financière de montant identique, soit 1 500 000 francs, à la Coopérative romande de cautionnement – PME (CRC-PME).
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur I 1 36 L en faveur du développement 20.01.2000 01.01.2001 de l'économie et de l'emploi 
 
@@ -202,5 +196,4 @@ Modifications :
 - 12. n.t. : rectification selon 7C/1, B 2 05 (5/1, 04.09.2018 04.09.2018 5/3 phr. 1, 6/4)
 - 13. n.t. : rectification selon 7C/1, B 2 05 (5/1, 15.11.2018 15.11.2018 5/3 phr. 1, 6/4)
 - 14. n.t. : rectification selon 7C/1, B 2 05 (5/1, 18.02.2019 18.02.2019 5/3 phr. 1, 6/4)
-
-silgeneve, 4
+- 15. n.t. : rectification selon 7C/1, B 2 05 (5/1, 31.08.2021 31.08.2021 5/3 phr. 1, 6/4)

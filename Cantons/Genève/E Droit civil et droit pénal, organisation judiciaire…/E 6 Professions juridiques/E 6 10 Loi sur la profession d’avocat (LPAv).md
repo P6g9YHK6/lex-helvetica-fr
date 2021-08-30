@@ -4,15 +4,13 @@ nr: "E 6 10"
 title: "Loi sur la profession d’avocat"
 short: "LPAv"
 link: "https://www.lexfind.ch/fe/de/tol/31362"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la profession d’avocat (LPAv) 
+# Loi sur la profession d’avocat (LPAv) 
 
 du 26 avril 2002
 
@@ -61,8 +59,6 @@ Le pouvoir de représenter une partie devant les tribunaux et de faire les actes
 ### Art. 7 Incompatibilités <a id="art-7"></a>
 
 L’exercice de la profession d’avocat est incompatible avec :
-
-silgeneve, 1
 
 - a)  la fonction de magistrat du pouvoir judiciaire, à l’exception de celle de juge prud’homme, de juge conciliateur et de juge conciliateur-assesseur du Tribunal des prud’hommes, de juge à la Cour d’appel du pouvoir judiciaire, de juge assesseur et de juge suppléant;<sup>(14)</sup>
 - b)  les fonctions de notaire et d’huissier judiciaire;
@@ -113,8 +109,6 @@ L’avocat nommé d’office ne peut refuser son ministère ou mettre unilatéra
 <sup>1</sup> L’avocat est soumis au secret professionnel pour toutes les affaires qui lui sont confiées par ses clients dans l’exercice de sa profession ou dont il a connaissance dans l’exercice de celle-ci. Cette obligation n’est pas limitée dans le temps et est applicable à l’égard des tiers. Il veille à ce que ses auxiliaires respectent le secret professionnel.
 
 <sup>2</sup> Sans en avoir l’obligation, l’avocat peut toutefois révéler un secret si l’intéressé y consent.
-
-silgeneve, 2
 
 <sup>3</sup> Il en est de même si l’avocat obtient l’autorisation écrite de la commission du barreau. Cette autorisation peut être donnée par le bureau de la commission. En cas de refus, l’avocat peut demander que sa requête soit soumise à la commission plénière qui statue par une décision non susceptible d’un recours. Dans ce dernier cas, les membres du bureau participent également à la délibération.
 
@@ -174,8 +168,6 @@ En cas d’empêchement, de demande de récusation ou de récusation admise, les
 
 <sup>1</sup> La commission est convoquée par son président.
 
-silgeneve, 3
-
 <sup>2</sup> Celui-ci est tenu de la réunir chaque fois que la demande lui en est faite par un membre de la commission, par une autorité judiciaire ou par le Conseil d’Etat. La demande doit être motivée.
 
 ## Chapitre III Admission au barreau
@@ -200,7 +192,7 @@ silgeneve, 3
 
 ### Art. 23 Avocats étrangers non membres de l’UE ou de l’AELE <a id="art-23"></a>
 
-<sup>1</sup> Le département de la sécurité, de l’emploi et de la santé<sup>(17)</sup> (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie devant les tribunaux du canton.<sup>(4)</sup> L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise.
+<sup>1</sup> Le département de la sécurité, de la population et de la santé<sup>(18)</sup> (ci-après : département) peut autoriser un avocat d'un Etat non membre de l'Union européenne ou de l'Association européenne de libre échange à assister une partie devant les tribunaux du canton.<sup>(4)</sup> L’autorisation est spéciale pour chaque cas particulier. Elle est donnée sur présentation d’une attestation délivrée par l’autorité compétente du pays dans lequel cet avocat exerce régulièrement sa profession, certifiant qu’il est autorisé à l’exercer devant les juridictions de même nature que celle devant laquelle il désire intervenir et qu’il présente des garanties d’honorabilité. L’intéressé peut, le cas échéant, être appelé à justifier de sa connaissance de la langue française. La preuve de la réciprocité peut être requise.
 
 <sup>2</sup> L’avocat autorisé ne peut se présenter en justice ou ne peut rendre visite à son client, s’il est détenu, qu’aux côtés d’un avocat inscrit à un registre cantonal. Il peut intervenir en cours de procédure et plaider, sans pouvoir représenter la partie qu’il est appelé à assister.
 
@@ -225,8 +217,6 @@ Pour être admis à la formation approfondie, il faut remplir les conditions cum
 - d)  ne pas avoir fait l'objet d'une condamnation pénale pour des faits incompatibles avec l'exercice de la profession, à moins que cette condamnation ne figure plus sur l'extrait privé du casier judiciaire;
 - e)  ne pas faire l'objet d'un acte de défaut de biens;
 - f)   être titulaire d’une licence en droit suisse, d’un bachelor en droit suisse délivré par une université suisse ou avoir obtenu 180 crédits ECTS en droit, dont 120 crédits ECTS en droit suisse, ces derniers ayant été délivrés par une université suisse et acquis dans le cadre de la formation de base.
-
-silgeneve, 4
 
 #### Art. 26<sup>(2)</sup> Conditions d'admission au stage <a id="art-26"></a>
 
@@ -276,15 +266,13 @@ Avant de requérir son inscription au registre des avocats stagiaires, la person
 
 <sup>2</sup> Cette formation est d'une durée d'un semestre universitaire et validée par un examen approfondi, comportant des épreuves écrites et orales; toutes les épreuves doivent être présentées lors de la session qui suit immédiatement la fin des enseignements.
 
-silgeneve, 5
-
 <sup>3</sup> Le candidat à l'examen approfondi peut se représenter une fois en cas d'échec, lors de la session suivant immédiatement la première tentative.
 
 #### Art. 30A<sup>(2)</sup> Ecole d'avocature <a id="art-30a"></a>
 
 <sup>1</sup> La formation approfondie et l'examen y relatif sont organisés par une Ecole d'avocature, rattachée à la faculté de droit de l'Université de Genève.
 
-<sup>2</sup> Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la formation et de la jeunesse<sup>(16)</sup>, du département de la sécurité, de l’emploi et de la santé<sup>(17)</sup>, du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
+<sup>2</sup> Le conseil de l'Ecole d'avocature est composé de représentants de la faculté de droit, du département de l'instruction publique, de la formation et de la jeunesse<sup>(16)</sup>, du département de la sécurité, de la population et de la santé<sup>(18)</sup>, du pouvoir judiciaire, ainsi que d'avocats inscrits au registre cantonal.
 
 <sup>3</sup> La taxe d'inscription à l'Ecole d'avocature, dont le montant ne peut être supérieur à 3 500 francs par semestre et par étudiant, est fixée par le Conseil d'Etat, sur proposition de l'Ecole.
 
@@ -331,8 +319,6 @@ L’avocat stagiaire ne peut faire des actes de procédure et d’instruction, s
 <sup>6</sup> L’organisation de la commission d'examens et les modalités d’examen sont fixées par le règlement d’application de la présente loi.
 
 #### Art. 33B<sup>(2)</sup> Délai pour réussir l'examen final <a id="art-33b"></a>
-
-silgeneve, 6
 
 <sup>1</sup> L'avocat stagiaire dispose d'un délai d'une durée maximale de 5 ans dès sa prestation de serment pour réussir l'examen final.
 
@@ -392,8 +378,6 @@ Si les parties en ont convenu ou le requièrent, les membres de la commission se
 
 L’Etat garantit à l’avocat intervenant dans le cadre de la permanence visée à l’article 8A une indemnité pour ses honoraires basée sur le tarif de l’assistance juridique majoré de 50%.
 
-silgeneve, 7
-
 ## Chapitre VI Discipline
 
 ### Art. 42 Compétence <a id="art-42"></a>
@@ -450,8 +434,6 @@ Le règlement d’application de la présente loi fixe les frais et émoluments 
 
 ### Art. 50<sup>(7)</sup> <a id="art-50"></a>
 
-silgeneve, 8
-
 ## Chapitre VIII Sanctions pénales
 
 ### Art. 51<sup>(1)</sup> Contraventions <a id="art-51"></a>
@@ -500,8 +482,6 @@ La présente loi entre en vigueur en même temps que la loi fédérale sur la li
 
 <sup>9</sup> L’examen final du brevet d’avocat mentionné à l’alinéa 6, lettre a, et à l’alinéa 8 ci-dessus est organisé par la commission constituée à cet effet par le Conseil d’Etat et autonome de l’Ecole d’avocature. Cette commission sera dissoute de plein droit lorsqu’il n’y aura plus de candidat. En dérogation à l’article 8, alinéa 1, lettre a, de la loi sur les commissions officielles, du 18 septembre 2009, des magistrats du pouvoir judiciaire peuvent siéger au sein de la commission d’examens; en application de l’article 16, alinéa 1, in fine, de la loi sur les commissions officielles, du 18 septembre 2009, les magistrats du pouvoir judiciaire ne sont pas rémunérés, sauf pour la préparation et la correction des examens écrits.<sup>(2)</sup>
 
-silgeneve, 9
-
 ### Liste des infractions devant être considérées comme graves au sens de l’article 8A<sup>(15)</sup>
 
 - 1. CP, art. 111 (meurtre)
@@ -529,14 +509,11 @@ silgeneve, 9
 - 23. CP, art. 140 ch. 2 (brigandage lorsque l’auteur s’est muni d’une arme à feu ou d’une autre arme dangereuse)
 - 24. CP, art. 140 ch. 3 (brigandage en bande ou auteur particulièrement dangereux)
 - 25. CP, art. 140 ch. 4 (brigandage lorsque l’auteur a mis la victime en danger de mort, lui a fait subir une lésion corporelle grave ou l’a traitée avec cruauté)
-- 26. CP, art. 144 al. 3 (dommages à la propriété)
 
-silgeneve, 10 27. CP, art. 146 al. 1 (escroquerie) en-dessous du plancher de 100 000 francs lorsque le prévenu est étranger et titulaire d'un titre de séjour 28. CP, art. 146 al. 1 (escroquerie) avec plancher de 100 000 francs 29. CP, art. 146 al. 2 (escroquerie par métier) 30. CP, art. 147 al. 1 (utilisation frauduleuse d’un ordinateur) avec plancher de 100 000 francs 31. CP, art. 147 al. 2 (utilisation frauduleuse d’un ordinateur par métier) 32. CP, art. 148 al. 2 (abus de cartes-chèques et de cartes de crédit par métier) lorsque le prévenu est étranger et titulaire d'un titre de séjour 33. CP, art. 148a al. 1 (obtention illicite de prestations d’une assurance sociale ou de l’aide sociale) lorsque le prévenu est étranger et titulaire d'un titre de séjour 34. CP, art. 156 ch. 1 (extorsion et chantage) avec plancher de 100 000 francs 35. CP, art. 156 ch. 2 (extorsion et chantage par métier) 36. CP, art. 156 ch. 3 (extorsion et chantage qualifiés) 37. CP, art. 156 ch. 4 (extorsion et chantage qualifiés) 38. CP, art. 157 ch. 2 (usure par métier) lorsque le prévenu est étranger et titulaire d'un titre de séjour 39. CP, art. 158 ch. 1 al. 3 (gestion déloyale aggravée) 40. CP, art. 158 ch. 2 (gestion déloyale par abus du pouvoir de représentation) avec plancher de 100 000 francs 41. CP, art. 160 (recel) avec plancher de 100 000 francs 42. CP, art. 160 ch. 2 (recel par métier) 43. CP, art. 163 ch. 1 (banqueroute frauduleuse et fraude dans la saisie) avec plancher de 100 000 francs 44. CP, art. 164 ch. 1 (diminution effective de l’actif au préjudice des créanciers) avec plancher de 100 000 francs 45. CP, art. 165 (gestion fautive) avec plancher de 100 000 francs 46. CP, art. 181a (mariage forcé, partenariat forcé) lorsque le prévenu est étranger et titulaire d'un titre de séjour 47. CP, art. 182 (traite d’êtres humains) 48. CP, art. 183 (séquestration et enlèvement) 49. CP, art. 184 (séquestration et enlèvement – circonstances aggravantes) 50. CP, art. 185 (prise d’otage) 51. CP, art. 187 (actes d’ordre sexuel avec des enfants) 52. CP, art. 188 (actes d’ordre sexuel avec des personnes dépendantes) 53. CP, art. 189 (contrainte sexuelle) 54. CP, art. 190 (viol) 55. CP, art. 191 (actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance) 56. CP, art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues) 57. CP, art. 193 (abus de la détresse) 58. CP, art. 195 (encouragement à la prostitution)
+26\. CP, art. 144 al. 3 (dommages à la propriété) 27. CP, art. 146 al. 1 (escroquerie) en-dessous du plancher de 100 000 francs lorsque le prévenu est étranger et titulaire d'un titre de séjour 28. CP, art. 146 al. 1 (escroquerie) avec plancher de 100 000 francs 29. CP, art. 146 al. 2 (escroquerie par métier) 30. CP, art. 147 al. 1 (utilisation frauduleuse d’un ordinateur) avec plancher de 100 000 francs 31. CP, art. 147 al. 2 (utilisation frauduleuse d’un ordinateur par métier) 32. CP, art. 148 al. 2 (abus de cartes-chèques et de cartes de crédit par métier) lorsque le prévenu est étranger et titulaire d'un titre de séjour 33. CP, art. 148a al. 1 (obtention illicite de prestations d’une assurance sociale ou de l’aide sociale) lorsque le prévenu est étranger et titulaire d'un titre de séjour 34. CP, art. 156 ch. 1 (extorsion et chantage) avec plancher de 100 000 francs 35. CP, art. 156 ch. 2 (extorsion et chantage par métier) 36. CP, art. 156 ch. 3 (extorsion et chantage qualifiés) 37. CP, art. 156 ch. 4 (extorsion et chantage qualifiés) 38. CP, art. 157 ch. 2 (usure par métier) lorsque le prévenu est étranger et titulaire d'un titre de séjour 39. CP, art. 158 ch. 1 al. 3 (gestion déloyale aggravée) 40. CP, art. 158 ch. 2 (gestion déloyale par abus du pouvoir de représentation) avec plancher de 100 000 francs 41. CP, art. 160 (recel) avec plancher de 100 000 francs 42. CP, art. 160 ch. 2 (recel par métier) 43. CP, art. 163 ch. 1 (banqueroute frauduleuse et fraude dans la saisie) avec plancher de 100 000 francs 44. CP, art. 164 ch. 1 (diminution effective de l’actif au préjudice des créanciers) avec plancher de 100 000 francs 45. CP, art. 165 (gestion fautive) avec plancher de 100 000 francs 46. CP, art. 181a (mariage forcé, partenariat forcé) lorsque le prévenu est étranger et titulaire d'un titre de séjour 47. CP, art. 182 (traite d’êtres humains) 48. CP, art. 183 (séquestration et enlèvement) 49. CP, art. 184 (séquestration et enlèvement – circonstances aggravantes) 50. CP, art. 185 (prise d’otage) 51. CP, art. 187 (actes d’ordre sexuel avec des enfants) 52. CP, art. 188 (actes d’ordre sexuel avec des personnes dépendantes) 53. CP, art. 189 (contrainte sexuelle) 54. CP, art. 190 (viol) 55. CP, art. 191 (actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance) 56. CP, art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues) 57. CP, art. 193 (abus de la détresse) 58. CP, art. 195 (encouragement à la prostitution) 59. CP, art. 197 al. 4, 2<sup>e</sup> phrase (pornographie) lorsque le prévenu est étranger et titulaire d'un titre de séjour 60. CP, art. 221 al. 1 (incendie intentionnel) 61. CP, art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes) 62. CP, art. 223 ch. 1 al. 1 (explosion) 63. CP, art. 224 al. 1 (emploi avec dessein délictueux d’explosifs ou de gaz toxiques) 64. CP, art. 225 al. 1 (emploi intentionnel d'explosifs ou de gaz toxiques sans dessein délictueux) lorsque le prévenu est étranger et titulaire d'un titre de séjour 65. CP, art. 226 (fabriquer, dissimuler et transporter des explosifs ou des gaz toxiques) lorsque le prévenu est étranger et titulaire d'un titre de séjour 66. CP, art. 226 bis (danger imputable à l’énergie nucléaire, à la radioactivité et aux rayonnements ionisants) 67. CP, art. 226 ter (actes préparatoires punissables) 68. CP, art. 227 ch. 1 al. 1 (inondation et écroulement) 69. CP, art. 228 ch. 1 al. 1 (dommages aux installations électriques, travaux hydrauliques et ouvrages de protection) 70. CP, art. 230 bis al. 1 (mise en danger par des organismes génétiquement modifiés ou pathogènes) 71. CP, art. 231 ch. 1 (propagation d’une maladie de l’homme) 72. CP, art. 232 ch. 1 al. 2 (propagation d’une épizootie) 73. CP, art. 233 ch. 1 al. 2 (propagation d’un parasite dangereux) 74. CP, art. 234 al. 1 (contamination d’eau potable) lorsque le prévenu est étranger et titulaire d'un titre de séjour 75. CP, art. 237 ch. 1 al. 2 (entrave qualifiée de la circulation publique) 76. CP, art. 238 al. 1 (entrave au service des chemins de fer) 77. CP, art. 240 al. 1 (fabrication de fausse monnaie) avec plancher de 10 000 francs 78. CP, art. 241 al. 1 (falsification de la monnaie) avec plancher de 10 000 francs 79. CP, art. 242 al. 1 (mise en circulation de fausse monnaie) avec plancher de 10 000 francs 80. CP, art. 260 bis al. 1 et 3 (actes préparatoires délictueux) 81. CP, art. 260 ter (organisation criminelle) 82. CP, art. 260 quater (mise en danger de la sécurité publique au moyen d’armes) 83. CP, art. 260 quinquies al. 1 (financement du terrorisme) 84. CP, art. 264 (génocide) 85. CP, art. 264a (crimes contre l’humanité) lorsque le prévenu est étranger et titulaire d'un titre de séjour 86. CP, art. 264c (infractions graves aux conventions de Genève) lorsque le prévenu est étranger et titulaire d'un titre de séjour
 
-silgeneve, 11 59. CP, art. 197 al. 4, 2<sup>e</sup> phrase (pornographie) lorsque le prévenu est étranger et titulaire d'un titre de séjour 60. CP, art. 221 al. 1 (incendie intentionnel) 61. CP, art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes) 62. CP, art. 223 ch. 1 al. 1 (explosion) 63. CP, art. 224 al. 1 (emploi avec dessein délictueux d’explosifs ou de gaz toxiques) 64. CP, art. 225 al. 1 (emploi intentionnel d'explosifs ou de gaz toxiques sans dessein délictueux) lorsque le prévenu est étranger et titulaire d'un titre de séjour 65. CP, art. 226 (fabriquer, dissimuler et transporter des explosifs ou des gaz toxiques) lorsque le prévenu est étranger et titulaire d'un titre de séjour 66. CP, art. 226 bis (danger imputable à l’énergie nucléaire, à la radioactivité et aux rayonnements ionisants) 67. CP, art. 226 ter (actes préparatoires punissables) 68. CP, art. 227 ch. 1 al. 1 (inondation et écroulement) 69. CP, art. 228 ch. 1 al. 1 (dommages aux installations électriques, travaux hydrauliques et ouvrages de protection) 70. CP, art. 230 bis al. 1 (mise en danger par des organismes génétiquement modifiés ou pathogènes) 71. CP, art. 231 ch. 1 (propagation d’une maladie de l’homme) 72. CP, art. 232 ch. 1 al. 2 (propagation d’une épizootie) 73. CP, art. 233 ch. 1 al. 2 (propagation d’un parasite dangereux) 74. CP, art. 234 al. 1 (contamination d’eau potable) lorsque le prévenu est étranger et titulaire d'un titre de séjour 75. CP, art. 237 ch. 1 al. 2 (entrave qualifiée de la circulation publique) 76. CP, art. 238 al. 1 (entrave au service des chemins de fer) 77. CP, art. 240 al. 1 (fabrication de fausse monnaie) avec plancher de 10 000 francs 78. CP, art. 241 al. 1 (falsification de la monnaie) avec plancher de 10 000 francs 79. CP, art. 242 al. 1 (mise en circulation de fausse monnaie) avec plancher de 10 000 francs 80. CP, art. 260 bis al. 1 et 3 (actes préparatoires délictueux) 81. CP, art. 260 ter (organisation criminelle) 82. CP, art. 260 quater (mise en danger de la sécurité publique au moyen d’armes) 83. CP, art. 260 quinquies al. 1 (financement du terrorisme) 84. CP, art. 264 (génocide) 85. CP, art. 264a (crimes contre l’humanité) lorsque le prévenu est étranger et titulaire d'un titre de séjour 86. CP, art. 264c (infractions graves aux conventions de Genève) lorsque le prévenu est étranger et titulaire d'un titre de séjour 87. CP, art. 264d à 264h (autres crimes de guerre) lorsque le prévenu est étranger et titulaire d'un titre de séjour 88. CP, art. 265 (haute trahison)
-
-silgeneve, 12
-
+- 87. CP, art. 264d à 264h (autres crimes de guerre) lorsque le prévenu est étranger et titulaire d'un titre de séjour
+- 88. CP, art. 265 (haute trahison)
 - 89. CP, art. 266 (atteinte à l’indépendance de la Confédération)
 - 90. CP, art. 266 bis (entreprises et menées de l’étranger contre la sécurité de la Suisse)
 - 91. CP, art. 267 ch. 1 (trahison diplomatique)
@@ -549,9 +526,10 @@ silgeneve, 12
 - 98. CP, art. 305 al. 1 et 2 (entrave à l’action pénale)
 - 99. CP, art. 305 bis ch. 1 (blanchiment d’argent) avec plancher de 100 000 francs
 
-100\. CP, art. 305 bis ch. 2 (blanchiment d’argent qualifié) 101. CP, art. 306 al. 1 et 2 (fausse déclaration d’une partie en justice) 102. CP, art. 307 al. 2 (faux témoignage, faux rapport, fausse traduction en justice) 103. CP, art. 312 (abus d’autorité) 104. CP, art. 314 (gestion déloyale des intêrets publics) 105. CP, art. 320 (violation du secret de fonction) 106. CP, art. 321 (violation du secret professionnel) 107. CP, art. 322 ter (corruption active) 108. CP, art. 322 quater (corruption passive) 109. CP, art. 322 septies (corruption active d’agents publics étrangers) 110. LEtr, art. 116 al. 3 (incitation à l'entrée, à la sortie ou au séjour illégaux aggravée) ou 118 al. 3 (comportement frauduleux à l'égard des autorités aggravé) lorsque le prévenu est étranger et titulaire d'un titre de séjour 111. LCD, art. 23 (concurrence déloyale) lorsque le dommage est d’au moins 100 000 francs) 112. DPA, art. 14 al. 1, 2 et 4 (escroquerie en matière de prestations et de contributions) lorsque le prévenu est étranger et titulaire d'un titre de séjour 113. LCR, art. 90 al. 3 (violation intentionnelle des règles fondamentales de la circulation) 114. LStup, art. 19 al. 2 avec moins de 70 gr pour la cocaïne, de 120 gr pour l'héroïne, de 100 kg pour le cannabis et de 1 000 pilules pour l'ecstasy lorsque le prévenu est étranger et titulaire d'un titre de séjour 115. LStup, art. 19 al. 2 avec plancher de la quantité de 70 g pour la cocaïne, de 120 g pour l’héroïne, de 100 kg pour le cannabis et de 1 000 pilules pour l’ecstasy 116. LStup, art. 20 al. 2 lorsque le prévenu est étranger et titulaire d'un titre de séjour 117. fraude fiscale, détournement de l’impôt à la source ou autre infraction en matière de contributions de droit public passible d’une peine privative de liberté maximale d’un an ou plus lorsque le prévenu est étranger et titulaire d'un titre de séjour
+100\. CP, art. 305 bis ch. 2 (blanchiment d’argent qualifié) 101. CP, art. 306 al. 1 et 2 (fausse déclaration d’une partie en justice) 102. CP, art. 307 al. 2 (faux témoignage, faux rapport, fausse traduction en justice) 103. CP, art. 312 (abus d’autorité) 104. CP, art. 314 (gestion déloyale des intêrets publics) 105. CP, art. 320 (violation du secret de fonction) 106. CP, art. 321 (violation du secret professionnel) 107. CP, art. 322 ter (corruption active) 108. CP, art. 322 quater (corruption passive) 109. CP, art. 322 septies (corruption active d’agents publics étrangers) 110. LEtr, art. 116 al. 3 (incitation à l'entrée, à la sortie ou au séjour illégaux aggravée) ou 118 al. 3 (comportement frauduleux à l'égard des autorités aggravé) lorsque le prévenu est étranger et titulaire d'un titre de séjour 111. LCD, art. 23 (concurrence déloyale) lorsque le dommage est d’au moins 100 000 francs) 112. DPA, art. 14 al. 1, 2 et 4 (escroquerie en matière de prestations et de contributions) lorsque le prévenu est étranger et titulaire d'un titre de séjour 113. LCR, art. 90 al. 3 (violation intentionnelle des règles fondamentales de la circulation) 114. LStup, art. 19 al. 2 avec moins de 70 gr pour la cocaïne, de 120 gr pour l'héroïne, de 100 kg pour le cannabis et de 1 000 pilules pour l'ecstasy lorsque le prévenu est étranger et titulaire d'un titre de séjour 115. LStup, art. 19 al. 2 avec plancher de la quantité de 70 g pour la cocaïne, de 120 g pour l’héroïne, de 100 kg pour le cannabis et de 1 000 pilules pour l’ecstasy
 
-silgeneve, 13
+- 116. LStup, art. 20 al. 2 lorsque le prévenu est étranger et titulaire d'un titre de séjour
+- 117. fraude fiscale, détournement de l’impôt à la source ou autre infraction en matière de contributions de droit public passible d’une peine privative de liberté maximale d’un an ou plus lorsque le prévenu est étranger et titulaire d'un titre de séjour
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur E 6 10 L sur la profession d’avocat 26.04.2002 01.06.2002 
 
@@ -559,6 +537,4 @@ Modifications : 1. n.t. : 42/3, 51 17.11.2006 27.01.2007 2. n. : 43/3; n.t. : 9/
 
 - a. : 33/2, 38, 41
 
-9\. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (23/1, 30A/2) 10. n. : ch. 94 (liste des infractions) 13.12.2012 01.01.2013 11. n. : (d. : 8A/2-4 >> 8A/3-5) 8A/2; 28.03.2014 01.10.2014 n.t. : 41A 12. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (23/1, 30A/2) 13. n.t. : 16/1 15.10.2015 19.12.2015 14. n.t. : 7/a 25.11.2016 01.01.2018 15. n.t. : liste des infractions 09.01.2017 09.01.2017 16. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (23/1, 30A/2) 17. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (23/1, 30A/2)
-
-silgeneve, 14
+9\. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (23/1, 30A/2) 10. n. : ch. 94 (liste des infractions) 13.12.2012 01.01.2013 11. n. : (d. : 8A/2-4 >> 8A/3-5) 8A/2; 28.03.2014 01.10.2014 n.t. : 41A 12. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (23/1, 30A/2) 13. n.t. : 16/1 15.10.2015 19.12.2015 14. n.t. : 7/a 25.11.2016 01.01.2018 15. n.t. : liste des infractions 09.01.2017 09.01.2017 16. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (23/1, 30A/2) 17. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (23/1, 30A/2) 18. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (23/1, 30A/2)

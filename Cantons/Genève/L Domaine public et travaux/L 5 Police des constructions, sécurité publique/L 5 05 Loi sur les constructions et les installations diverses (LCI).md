@@ -4,15 +4,13 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2021-04-15"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur les constructions et les installations diverses (LCI) 
+# Loi sur les constructions et les installations diverses (LCI) 
 
 du 14 avril 1988
 
@@ -62,8 +60,6 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> Le règlement d’application détermine les pièces qui doivent être déposées par le demandeur et les indications que celui-ci doit fournir concernant les objets destinés à occuper le sous-sol de façon permanente.
 
-silgeneve, 1
-
 <sup>3</sup> Les plans et autres documents joints à toute demande d’autorisation publiée dans la Feuille d’avis officielle doivent être établis et signés par une personne inscrite au tableau des mandataires professionnellement qualifiés dans la catégorie correspondant à la nature de l’ouvrage, au sens de la loi sur l’exercice des professions d’architecte et d’ingénieur, du 17 décembre 1982. Demeurent réservés les projets de construction ou d’installation d’importance secondaire qui font l’objet de dispositions spéciales édictées par voie réglementaire.
 
 <sup>4</sup> Le département peut exiger, aux frais du requérant, un piquetage sommaire de la construction ou de l’installation projetée et, dans certains cas, la pose de gabarits.
@@ -109,7 +105,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 #### Procédure par annonce de travaux
 
-<sup>11</sup> Lorsque des travaux décrits à l’alinéa 7<sup>(72)</sup> ne nécessitent pas le préavis d’autres départements ou organismes intéressés, le département peut se borner à en publier l’annonce dans la Feuille d’avis officielle et ce dans un délai de 15 jours. L’annonce vaut autorisation de construire. Si aucun recours contre cette annonce n’a été déposé dans un délai de 30 jours compté à partir de la date de la publication, le requérant peut entreprendre les travaux. Son bénéficiaire est tenu, avant d’entreprendre les travaux, d’en informer par écrit, le cas échéant, silgeneve, 2 les occupants de l’immeuble concerné. Une copie de l’annonce est envoyée par le département à la commune intéressée. Lorsque le requérant est au bénéfice d’une autorisation par annonce, il s’engage implicitement à respecter la législation en vigueur.<sup>(57)</sup>
+<sup>11</sup> Lorsque des travaux décrits à l’alinéa 7<sup>(72)</sup> ne nécessitent pas le préavis d’autres départements ou organismes intéressés, le département peut se borner à en publier l’annonce dans la Feuille d’avis officielle et ce dans un délai de 15 jours. L’annonce vaut autorisation de construire. Si aucun recours contre cette annonce n’a été déposé dans un délai de 30 jours compté à partir de la date de la publication, le requérant peut entreprendre les travaux. Son bénéficiaire est tenu, avant d’entreprendre les travaux, d’en informer par écrit, le cas échéant, les occupants de l’immeuble concerné. Une copie de l’annonce est envoyée par le département à la commune intéressée. Lorsque le requérant est au bénéfice d’une autorisation par annonce, il s’engage implicitement à respecter la législation en vigueur.<sup>(57)</sup>
 
 ##### Art. 3A<sup>(29)</sup> Coordination et procédure directrice <a id="art-3a"></a>
 
@@ -157,9 +153,7 @@ Dans ces cas, la demande n’est pas publiée dans la Feuille d’avis officiell
 
 #### Demandes de renseignement
 
-<sup>4</sup> Toutefois, si le département en est requis expressément, la demande préalable n’est pas publiée, à moins qu’elle ne vise à l’élaboration d’un projet de plan d’affectation du sol. Dans ce cas, elle fait l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que le projet peut être consulté pour
-
-silgeneve, 3 information pendant un délai de 30 jours à compter de la publication, en précisant que cette dernière n’ouvre pas de voie d’oppositions. La réponse à une demande non publiée ainsi qu’à une demande portant sur un périmètre soumis ou destiné à l’adoption du plan d’affectation du sol intervient dans le délai fixé par l’article 4, alinéas 1 à 3, applicable par analogie. Elle constitue un simple renseignement sans portée juridique, ce qui est mentionné dans la Feuille d’avis officielle.<sup>(34)</sup>
+<sup>4</sup> Toutefois, si le département en est requis expressément, la demande préalable n’est pas publiée, à moins qu’elle ne vise à l’élaboration d’un projet de plan d’affectation du sol. Dans ce cas, elle fait l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que le projet peut être consulté pour information pendant un délai de 30 jours à compter de la publication, en précisant que cette dernière n’ouvre pas de voie d’oppositions. La réponse à une demande non publiée ainsi qu’à une demande portant sur un périmètre soumis ou destiné à l’adoption du plan d’affectation du sol intervient dans le délai fixé par l’article 4, alinéas 1 à 3, applicable par analogie. Elle constitue un simple renseignement sans portée juridique, ce qui est mentionné dans la Feuille d’avis officielle.<sup>(34)</sup>
 
 #### Effets
 
@@ -211,8 +205,6 @@ ne peuvent être occupées ou utilisées à un titre quelconque avant le dépôt
 
 ##### Art. 9<sup>(7)</sup> Etats étrangers et organisations intergouvernementales <a id="art-9"></a>
 
-silgeneve, 4
-
 <sup>1</sup> Les requêtes déposées par des Etats étrangers ou des organisations intergouvernementales, au bénéfice d’un accord de siège, font l’objet d’une publication spéciale dans la Feuille d’avis officielle. L’avis mentionne que chacun peut consulter la partie non confidentielle du dossier au département pendant un délai de 30 jours à compter de la publication et lui transmettre ses observations par une déclaration écrite. L’autorisation est également publiée sous la forme d’un avis spécial.
 
 <sup>2</sup> L’autorisation délivrée à une organisation intergouvernementale au bénéfice d’un accord de siège n’est pas sujette à recours.
@@ -261,8 +253,6 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 - a)  que ce supplément de hauteur n’excède pas 1 m;
 - b)  que les distances légales soient respectées.
-
-silgeneve, 5
 
 <sup>6</sup> Afin de permettre des solutions architecturales particulières et améliorer l’insertion dans le site, le département peut, après consultation de la commission d’architecture, autoriser l’application de gabarits différents sur les faces d’une construction.<sup>(3)</sup>
 
@@ -320,8 +310,6 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 <sup>1</sup> L’autorisation de construire peut être subordonnée à :
 
-silgeneve, 6
-
 - a)  l’adoption préalable d’un projet de division parcellaire et d’un plan localisé de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929;
 - b)  l’équipement préalable des terrains, notamment à la construction de chemins et à l’établissement d’installations d’épuration des eaux usées, d’égouts et de canalisations industrielles;
 - c)  l’exécution d’un remaniement parcellaire, si ce dernier est nécessaire à la réalisation du plan localisé de quartier;
@@ -367,11 +355,9 @@ silgeneve, 6
 
 <sup>2</sup> Le département peut subordonner l’autorisation d’édifier des constructions avec mur en attente à la présentation préalable par le demandeur d’un plan d’ensemble dont l’exécution soit assurée dans un délai maximum de 10 ans.
 
-silgeneve, 7
-
 ##### Art. 21 Distances aux limites de propriétés <a id="art-21"></a>
 
-et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 5
+et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m (D ≥  H − 3 ). 5
 
 <sup>2</sup> Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.
 
@@ -422,9 +408,9 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 25 Distances aux limites de propriétés <a id="art-25"></a>
 
-silgeneve, 8 et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 2
+et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m (D ≥  H − 3 ). 2
 
-<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m (D ≥  H - 6 ).<sup>(41)</sup> 2
+<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m (D ≥  H − 6 ).<sup>(41)</sup> 2
 
 <sup>3</sup> Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.<sup>(41)</sup>
 
@@ -458,8 +444,6 @@ silgeneve, 8 et la limite doit être au moins égale à la moitié de la hauteur
 
 <sup>7</sup> Les dispositions relatives à la protection du patrimoine, notamment les articles 89 et suivants de la présente loi, restent applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.<sup>(41)</sup>
 
-silgeneve, 9
-
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
 ##### Art. 28 Constructions à la limite de propriétés <a id="art-28"></a>
@@ -475,9 +459,9 @@ silgeneve, 9
 
 ##### Art. 29 Distances aux limites de propriétés <a id="art-29"></a>
 
-<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 H - 3). (D ≥ 5
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 H − 3). (D ≥ 5
 
-<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 H - 6).<sup>(41)</sup> (D ≥ 5
+<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 H − 6).<sup>(41)</sup> (D ≥ 5
 
 <sup>3</sup> Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).<sup>(41)</sup>
 
@@ -514,8 +498,6 @@ silgeneve, 9
 ##### Art. 33 Constructions à la limite de propriétés <a id="art-33"></a>
 
 <sup>1</sup> Les constructions ne peuvent être édifiées au-dessus du sol, à la limite de propriétés privées, que sur une profondeur de 20 m mesurée :
-
-silgeneve, 10
 
 - a)  soit de l’alignement de construction fixé le long des voies publiques ou privées;
 - b)  soit de part et d’autre de l’axe des implantations fixé par les plans d’aménagement et d’extension.
@@ -572,8 +554,6 @@ Le règlement d’application fixe les dimensions et la nature des saillies dont
 
 <sup>1</sup> Les distances entre constructions séparées par une voie publique ou privée sont déterminées par les dispositions applicables dans chaque zone au gabarit de hauteur des constructions ainsi qu’aux dispositions de la présente section.
 
-silgeneve, 11
-
 <sup>2</sup> Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier adoptés conformément à la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957.
 
 #### Section 2 Constructions sur cour et constructions basses ou de peu d’importance
@@ -627,8 +607,6 @@ Pour les constructions profondes, à plusieurs étages en sous-sol ou pénétran
 Les pièces servant à l’habitation de jour ou de nuit, les cuisines et les locaux où l’on travaille en permanence doivent être pourvus de baies ouvrant directement sur l’extérieur et disposant d’un champ de vue libre dénommé vue droite.
 
 ##### Art. 48 Calcul des vues droites <a id="art-48"></a>
-
-silgeneve, 12
 
 <sup>1</sup> La longueur des vues droites se calcule de la même manière que les distances entre constructions (art. 45).
 
@@ -686,8 +664,6 @@ Les WC, les cuisines, les laboratoires, les buanderies, les salles d’eau et, e
 
 <sup>1</sup> Les canaux de fumée collectifs, desservant plusieurs appareils situés à des étages différents ou plusieurs appartements, sont interdits.
 
-silgeneve, 13
-
 <sup>2</sup> Toutefois, il peut être dérogé aux dispositions de l’alinéa précédent pour les cuisines et les buanderies, dans les conditions fixées par le règlement d’application.
 
 ##### Art. 57 Buanderies <a id="art-57"></a>
@@ -731,8 +707,6 @@ Les immeubles d’habitation doivent être pourvus d’une installation de buand
 <sup>4ter</sup> Les pourcentages visés à l’alinéa 4 sont également applicables aux constructions rénovées qui respectent l’un des standards énergétiques. Si le projet de construction est instruit sous la forme de demande préalable, l’autorisation fait expressément mention de la possibilité d’augmenter le taux d’utilisation du sol lorsque la construction est de haut ou de très haut standard énergétique.<sup>(74)</sup>
 
 <sup>5</sup> L’application de l’alinéa 4 est subordonnée aux mêmes conditions que celles prescrites ou découlant des articles 3A à 3C de la loi générale sur les zones de développement, du 29 juin 1957, applicables par analogie.<sup>(74)</sup>
-
-silgeneve, 14
 
 <sup>6</sup> Lorsque plusieurs constructions sont érigées sur la même parcelle ou lorsqu’une construction comprend plusieurs corps de bâtiments de gabarits différents, la surface de la parcelle doit être au moins égale à la somme des surfaces exigibles pour chacune de ces constructions ou pour chacun de ces corps de bâtiments.
 
@@ -785,8 +759,6 @@ Le règlement d’application fixe les dimensions et la nature des saillies dont
 ##### Art. 66 Distances sur rue <a id="art-66"></a>
 
 <sup>1</sup> Les distances entre constructions séparées par une voie publique ou privée sont déterminées par les dispositions applicables dans chaque zone au gabarit de hauteur des constructions ainsi qu’aux dispositions de la présente section.
-
-silgeneve, 15
 
 <sup>2</sup> Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier.
 
@@ -848,8 +820,6 @@ Les pièces servant à l’habitation de jour ou de nuit, les cuisines et les lo
 ##### Art. 74 Cours couvertes <a id="art-74"></a>
 
 Il est interdit de couvrir les cours au-dessus des jours des pièces habitables.
-
-silgeneve, 16
 
 #### Section 6 Dispositions intérieures des constructions
 
@@ -913,8 +883,6 @@ Sous réserve des murs de soutènement et des murets de 80 cm de hauteur au maxi
 
 <sup>1</sup> Les constructions édifiées dans la zone agricole au sens des articles 20 à 22 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, sont soumises à ces dispositions et à celles applicables à la 5<sup>e</sup> zone de la présente loi.
 
-silgeneve, 17
-
 <sup>2</sup> En cas d’application des articles 34 à 38 et 40 de l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000, le département ne peut délivrer une autorisation qu’avec l’accord, exprimé sous forme d’un préavis, de l’office cantonal de l’agriculture et de la nature<sup>(71)</sup>; de même, sur préavis dudit office<sup>(71)</sup>, la caducité d’une autorisation, au sens de l’article 40, alinéa 5, de cette ordonnance, pourra être constatée.<sup>(32)</sup>
 
 ### Chapitre IX Zones protégées
@@ -972,9 +940,6 @@ En vue d’assainir un îlot ou d’améliorer l’aménagement des cours et jar
 <sup>1</sup> L’unité architecturale et urbanistique des ensembles du XIX<sup>e</sup> siècle et du début du XX<sup>e</sup> siècle situés en dehors des périmètres de protection :
 
 - a)  de la Vieille-Ville et du secteur sud des anciennes fortifications;
-
-silgeneve, 18
-
 - b)  du vieux Carouge,
 
 doit être préservée. Les dispositions de la loi sur l’énergie, du 18 septembre 1986, demeurent réservées.<sup>(53)</sup>
@@ -1033,8 +998,6 @@ Sous réserve de l’article 93A, les dispositions des articles 18 à 21 et 35 �
 
 #### Section 3 Vieux Carouge
 
-silgeneve, 19
-
 ##### § 1 Dispositions générales <a id="art-1-2"></a>
 
 ##### Art. 94 Principes et buts <a id="art-94"></a>
@@ -1091,8 +1054,6 @@ En règle générale, les alignements sur rues ainsi que les façades sur rues d
 
 <sup>2</sup> Toutefois, le département peut, sur préavis de la commission des monuments, de la nature et des sites, accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues droites croisées). Les conditions sont fixées par voie de règlement.<sup>(45)</sup>
 
-silgeneve, 20
-
 ###### Art. 102 Vides d’étages <a id="art-102"></a>
 
 <sup>1</sup> Les vides d’étages (hauteur entre planchers et plafonds) ne peuvent être inférieurs à 2,80 m pour le rez-dechaussée et 2,50 m pour tous les autres étages éclairés au-dessous de la corniche. Dans l’étage éclairé au-dessus de la corniche, la hauteur peut être réduite à 2,30 m.
@@ -1147,8 +1108,6 @@ Dans la mesure où il n’y est pas dérogé par l’article 106, les dispositio
 
 <sup>2</sup> L’article 121, alinéa 2, est réservé.<sup>(21)</sup>
 
-silgeneve, 21
-
 #### Art. 108A<sup>(1)</sup> Edification et exploitation de garages collectifs <a id="art-108a"></a>
 
 <sup>1</sup> L’édification et l’exploitation de garages collectifs, en élévation ou en excavation, sont autorisées si une telle réalisation est conforme aux exigences de la stratégie multimodale à long terme, prévue dans la loi sur la mobilité, du 23 septembre 2016, et s’il n’en résulte pas d’inconvénients graves pour l’environnement, le voisinage ou la circulation. Elles doivent en outre ne pas nuire au bon fonctionnement des transports publics.<sup>(64)</sup>
@@ -1201,8 +1160,6 @@ Les demandes de dérogation doivent être motivées.<sup>(70)</sup>
 #### Art. 112 Murs <a id="art-112"></a>
 
 Les murs en bordure d’une voie publique ou privée, ou entre deux propriétés ne peuvent, dans la mesure où ils sont autorisés, excéder une hauteur de 2 m. Le département peut exiger que les ouvrages autorisés soient distants jusqu’à 1,20 m du bord d’une voie publique ou privée. Il peut, en outre, exiger la plantation de végétation.
-
-silgeneve, 22
 
 ## Titre III Economies d’énergie
 
@@ -1260,11 +1217,9 @@ Les dispositions du présent titre sont applicables à toutes les constructions,
 
 <sup>2</sup> Les exigences imposées pour les constructions et les installations en matière de prévention des incendies sont régies par la norme de protection incendie et les directives de l’Association des établissements cantonaux d’assurance incendie (AEAI).<sup>(21)</sup>
 
-silgeneve, 23
-
 <sup>3</sup> Une construction, une installation et, d’une manière générale, toute chose doit être maintenue en tel état et utilisée de telle sorte que :
 
-- a)  sa présence, son exploitation ou son utilisation ne puisse, à l’égard des usagers, du voisinage ou du public : 1°  ni porter atteinte aux conditions exigibles de sécurité et de salubrité, 2°  ni être la cause d’inconvénients graves, 3°  ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait que la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de protection;
+- a)  sa présence, son exploitation ou son utilisation ne puisse, à l’égard des usagers, du voisinage ou du public : 1° ni porter atteinte aux conditions exigibles de sécurité et de salubrité, 2° ni être la cause d’inconvénients graves, 3° ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait que la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de protection;
 - b)  elle ne crée pas, par sa nature, sa situation ou le trafic que provoque sa destination ou son exploitation, un danger ou une gêne pour la circulation.<sup>(21)</sup>
 
 #### Art. 122 Responsabilité des propriétaires <a id="art-122"></a>
@@ -1273,7 +1228,7 @@ Les propriétaires sont responsables, dans l’application de la présente loi e
 
 #### Art. 123 Eau de puits <a id="art-123"></a>
 
-L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la sécurité, de l’emploi et de la santé<sup>(71)</sup>.
+L’eau de puits ne peut être utilisée pour la consommation que si elle est reconnue potable par le département de la sécurité, de la population et de la santé<sup>(76)</sup>.
 
 #### Art. 124 Contrôle <a id="art-124"></a>
 
@@ -1312,8 +1267,6 @@ Le règlement d’application édicte les dispositions concernant la distributio
 <sup>1</sup> Tout immeuble destiné à l’habitation ou au travail doit être pourvu de locaux réservés à la remise de conteneurs. Ces locaux doivent en principe être dimensionnés de manière à permettre un tri et une collecte sélective des déchets.<sup>(25)</sup>
 
 <sup>2</sup> Les dimensions des locaux sont fonction de la surface habitable, de la destination de l’immeuble, du volume des conteneurs et du mode de conditionnement des résidus.
-
-silgeneve, 24
 
 <sup>3</sup> Les locaux doivent être conçus de manière à permettre un maniement aisé des conteneurs. Ils doivent disposer d’un accès satisfaisant à la voie publique.
 
@@ -1375,9 +1328,6 @@ Lorsqu’il a ordonné une des mesures prévues au présent titre V, le départe
 
 - a)  à la présente loi;
 - b)  aux règlements et arrêtés édictés en vertu de la présente loi;
-
-silgeneve, 25
-
 - c)  aux ordres donnés par le département dans les limites de la présente loi et des règlements et arrêtés édictés en vertu de celle-ci.<sup>(43)</sup>
 
 <sup>2</sup> Le montant maximum de l’amende est de 20 000 francs lorsqu’une construction, une installation ou tout autre ouvrage a été entrepris sans autorisation mais que les travaux sont conformes aux prescriptions légales.
@@ -1430,9 +1380,7 @@ silgeneve, 25
 
 ##### Art. 142 Hypothèque légale <a id="art-142"></a>
 
-<sup>1</sup> Le remboursement à l’autorité compétente des frais entraînés par l’exécution des travaux d’office, ainsi que le paiement des émoluments administratifs et des redevances prévues par la présente loi, sont garantis par une
-
-silgeneve, 26 hypothèque légale (art. 836 du code civil); il en est de même des amendes administratives infligées aux propriétaires.
+<sup>1</sup> Le remboursement à l’autorité compétente des frais entraînés par l’exécution des travaux d’office, ainsi que le paiement des émoluments administratifs et des redevances prévues par la présente loi, sont garantis par une hypothèque légale (art. 836 du code civil); il en est de même des amendes administratives infligées aux propriétaires.
 
 <sup>2</sup> L’hypothèque prend naissance, sans inscription, en même temps que la créance qu’elle garantit. Elle est en premier rang, en concours avec les autres hypothèques légales de droit public et prime tout autre gage immobilier.
 
@@ -1482,9 +1430,7 @@ Lorsqu’il est compétent pour statuer en matière de constructions, le Tribuna
 
 <sup>1</sup> Le Tribunal administratif de première instance<sup>(48)</sup> publie dans la Feuille d'avis officielle tous les recours dont il est saisi contre les autorisations délivrées par le département ou les refus.
 
-<sup>2</sup> L'avis publié par le Tribunal administratif de première instance<sup>(48)</sup> mentionne que les tiers disposent d'un délai de 30 jours pour intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront plus la
-
-silgeneve, 27 possibilité de recourir contre la décision du Tribunal administratif de première instance<sup>(48)</sup>, ni de participer aux procédures ultérieures.
+<sup>2</sup> L'avis publié par le Tribunal administratif de première instance<sup>(48)</sup> mentionne que les tiers disposent d'un délai de 30 jours pour intervenir dans la procédure et que, s'ils s'abstiennent de cette démarche, ils n'auront plus la possibilité de recourir contre la décision du Tribunal administratif de première instance<sup>(48)</sup>, ni de participer aux procédures ultérieures.
 
 ###### Art. 148 Ouvrage d’utilité publique <a id="art-148"></a>
 
@@ -1542,8 +1488,6 @@ La loi sur les constructions et les installations diverses, du 25 mars 1961, est
 
 ### Modifications du 24 janvier 2014
 
-silgeneve, 28
-
 <sup>2</sup> Les modifications apportées par la loi n° 11283 modifiant la loi sur les constructions et les installations diverses, du 24 janvier 2014, s'appliquent à toutes les demandes d'autorisation déposées après son entrée en vigueur.<sup>(57)</sup>
 
 ### Modification du 1<sup>er</sup> novembre 2018
@@ -1586,18 +1530,11 @@ Modifications :
 - 24. n.t. : 4/5 phr. 1, 4/8 30.04.1999 26.06.1999
 - 25. n.t. : 128/1 20.05.1999 05.08.1999
 - 26. n.t. : section 1 du chap. III du titre VI, 11.06.1999 01.01.2000 143/1, 145/3, 149/1
-- 27. a. : titre III A, 118A 23.03.2001 19.05.2001
-
-silgeneve, 29 28. n.t. : 118/1, 119B/4, 119/7 14.02.2001 01.07.2001 29. n. : 3A 17.05.2001 10.11.2001 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. 05.10.2001 01.12.2001 III du titre VI;
-
+- 27. a. : titre III A, 118A 23.03.2001 19.05.2001 28. n.t. : 118/1, 119B/4, 119/7 14.02.2001 01.07.2001 29. n. : 3A 17.05.2001 10.11.2001 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. 05.10.2001 01.12.2001 III du titre VI;
 - a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III, 119I
 
 31\. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4 30.05.2002 27.07.2002 32. n. : 82/2 28.03.2003 24.05.2003 33. n. : (d. : 1/5 >> 1/6) 1/5 02.05.2003 28.06.2003 34. n.t. : 5/4 01.04.2004 29.05.2004 35. n.t. : 59/1, 59/4 27.08.2004 26.10.2004 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3 17.02.2006 29.04.2006 37. n.t. : rectification selon 7C/1, B 2 05 (2, 30.05.2006 30.05.2006 4, 11, 105, 123) 38. n.t. : 137/6; a. : 137/3-4 17.11.2006 27.01.2007 39. n.t. : 147 20.09.2007 20.11.2007 40. n. : (d. : 113/2-3 >> 113/3-4) 113/2; 16.12.2007 29.01.2008 n.t. : 113 (note) 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 22.02.2008 22.04.2008 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7, (d. : 29/2-3 >> 29/3-4) 29/2; n.t. : 23/2, 23/3, 27/2, 27/3 42. n.t. : 4/8, 4/9, section 1 du chap. III du 18.09.2008 01.01.2009 titre VI, 143;
 
 - a. : 150
 
-43\. n. : (d. : 137/5-6 >> 137/4-5) 137/3; 17.09.2009 01.09.2010 n.t. : 7, 137/1, 137/5 44. n. : 114A; n.t. : 59/1, 59/4 07.03.2010 05.08.2010 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 19.03.2010 18.05.2010 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 18.05.2010 18.05.2010 105, 123) 47. n.t. : 143 26.09.2010 01.01.2011 48. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, 28.01.2011 29.03.2011 (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6 50. a. : 144 27.05.2011 27.09.2011 51. n. : 17/2 23.06.2011 30.08.2011 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 03.09.2012 03.09.2012 4/6, 7/5) 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 16.11.2012 12.01.2013 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3; n.t. : 83/1, 94/1 54. n. : 59/4bis; 30.11.2012 26.01.2013 n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2 55. n.t. : 80/1 25.01.2013 23.03.2013 56. n.t. : 32/1, 32/2, 34/1, 34/2 29.11.2013 01.02.2014
-
-silgeneve, 30 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 24.01.2014 04.02.2015 156/2; n.t. : 3A/2, 4/1 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 15.02.2014 15.02.2014 4/6, 7/5, 123) 59. n. : 12D 05.12.2014 07.02.2015 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 23.01.2015 21.03.2015 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 17.04.2015 13.06.2015 62. n.t. : 3/7 08.05.2015 25.07.2015 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) 15.11.2015 15.11.2015 64. n.t. : 108A/1 23.09.2016 19.11.2016 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) 15.04.2017 15.04.2017 66. n. : 1/8 12.05.2017 29.07.2017 67. n. : 93A/4, 93A/5; 22.09.2017 18.11.2017 n.t. : 85, 93, 93A/3, 96, 106 68. a. : 12A, 12B, 12C 15.11.2017 15.11.2017 69. a. : 1/8 (Arrêts de la chambre 05.03.2018 05.03.2018 constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018) 70. n. : 156/3; 01.11.2018 19.01.2019 n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 18.02.2019 18.02.2019 4/6, 7/5, 82/2, 123) 72. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (3/11) 73. n. : 1/1h, 156/4 27.02.2020 04.07.2020 [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif (ad 1/1h, 156/4) ACST/27/2020] 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter) 01.10.2020 28.11.2020 59/4bis, 156/5; n.t. : 59/1, 59/4, 59/5 75. a. : 1/1h, 156/4 (Arrêt de la chambre 15.04.2021 15.04.2021 constitutionnelle de la Cour de justice ACST/11/2021)
-
-silgeneve, 31
+43\. n. : (d. : 137/5-6 >> 137/4-5) 137/3; 17.09.2009 01.09.2010 n.t. : 7, 137/1, 137/5 44. n. : 114A; n.t. : 59/1, 59/4 07.03.2010 05.08.2010 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 19.03.2010 18.05.2010 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 18.05.2010 18.05.2010 105, 123) 47. n.t. : 143 26.09.2010 01.01.2011 48. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, 28.01.2011 29.03.2011 (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6 50. a. : 144 27.05.2011 27.09.2011 51. n. : 17/2 23.06.2011 30.08.2011 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 03.09.2012 03.09.2012 4/6, 7/5) 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 16.11.2012 12.01.2013 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3; n.t. : 83/1, 94/1 54. n. : 59/4bis; 30.11.2012 26.01.2013 n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2 55. n.t. : 80/1 25.01.2013 23.03.2013 56. n.t. : 32/1, 32/2, 34/1, 34/2 29.11.2013 01.02.2014 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 24.01.2014 04.02.2015 156/2; n.t. : 3A/2, 4/1 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 15.02.2014 15.02.2014 4/6, 7/5, 123) 59. n. : 12D 05.12.2014 07.02.2015 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 23.01.2015 21.03.2015 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 17.04.2015 13.06.2015 62. n.t. : 3/7 08.05.2015 25.07.2015 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) 15.11.2015 15.11.2015 64. n.t. : 108A/1 23.09.2016 19.11.2016 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) 15.04.2017 15.04.2017 66. n. : 1/8 12.05.2017 29.07.2017 67. n. : 93A/4, 93A/5; 22.09.2017 18.11.2017 n.t. : 85, 93, 93A/3, 96, 106 68. a. : 12A, 12B, 12C 15.11.2017 15.11.2017 69. a. : 1/8 (Arrêts de la chambre 05.03.2018 05.03.2018 constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018) 70. n. : 156/3; 01.11.2018 19.01.2019 n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 18.02.2019 18.02.2019 4/6, 7/5, 82/2, 123) 72. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (3/11) 73. n. : 1/1h, 156/4 27.02.2020 04.07.2020 [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif (ad 1/1h, 156/4) ACST/27/2020] 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter) 01.10.2020 28.11.2020 59/4bis, 156/5; n.t. : 59/1, 59/4, 59/5 75. a. : 1/1h, 156/4 (Arrêt de la chambre 15.04.2021 15.04.2021 constitutionnelle de la Cour de justice ACST/11/2021) 76. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (123)
