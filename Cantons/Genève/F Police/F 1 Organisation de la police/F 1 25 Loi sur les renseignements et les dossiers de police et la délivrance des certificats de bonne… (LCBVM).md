@@ -4,15 +4,13 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2019-09-03"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs (LCBVM) 
+# Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs (LCBVM) 
 
 du 29 septembre 1977
 
@@ -36,17 +34,17 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 #### Art. 1A<sup>(2)</sup> Secret <a id="art-1a"></a>
 
-Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu dans les dossiers ou fichiers de police ne peut être communiqué à des tiers, à l’exception des autorités désignées par les articles 2, 4 et 6 (art. 320 du code pénal).
+Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu dans les dossiers ou fichiers de police ne peut être communiqué à des tiers, à l’exception des autorités désignées par les articles 2, 4 et 6 (art. 320 du code pénal suisse, du 21 décembre 1937).
 
 #### Art. 1B<sup>(14)</sup> <a id="art-1b"></a>
 
 #### Art. 2 Consultation des dossiers <a id="art-2"></a>
 
-<sup>1</sup> Les dossiers de police ne peuvent être remis en communication qu’aux policiers<sup>(30)</sup>, qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département de la sécurité, de l’emploi et de la santé<sup>(35)</sup>, au secrétaire général et aux secrétaires adjoints de ce département.<sup>(14)</sup>
+<sup>1</sup> Les dossiers de police ne peuvent être remis en communication qu’aux policiers<sup>(30)</sup>, qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département de la sécurité, de la population et de la santé<sup>(37)</sup>, au secrétaire général et aux secrétaires adjoints de ce département.<sup>(14)</sup>
 
 <sup>2</sup> Ils peuvent aussi être communiqués au Ministère public, au juge du Tribunal des mineurs ainsi qu’au président de la chambre pénale de recours de la Cour de justice dans le cas prévu à l’article 3C.<sup>(18)</sup>
 
-<sup>3</sup> Le département de la sécurité, de l’emploi et de la santé<sup>(35)</sup>, sur préavis du commandant<sup>(30)</sup> de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
+<sup>3</sup> Le département de la sécurité, de la population et de la santé<sup>(37)</sup>, sur préavis du commandant<sup>(30)</sup> de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
 
 #### Art. 3 Formalités <a id="art-3"></a>
 
@@ -55,8 +53,6 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 <sup>2</sup> Aucun dossier ne quitte les locaux de la sûreté sans avoir été inventorié.
 
 #### Art. 3A<sup>(14)</sup> Droits de la personne concernée <a id="art-3a"></a>
-
-silgeneve, 1
 
 <sup>1</sup> A l’égard des données personnelles la concernant qui sont contenues dans les dossiers et fichiers de police, toute personne a le droit d’accès et les autres prétentions prévus par la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.
 
@@ -101,13 +97,11 @@ silgeneve, 1
 - g)  l’office cantonal de la protection de la population et des affaires militaires<sup>(24)</sup> en exécution des prescriptions légales fédérales;
 - h)  les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des institutions publiques;
 - i)   les communes genevoises pour les naturalisations;
-- j)   le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse et le service de protection de l’adulte, en vue de l’application du code civil suisse, de la loi sur l’enfance et la jeunesse, du 1<sup>er</sup> mars 2018, et de la loi sur les violences domestiques, du 16 septembre 2005;<sup>(32)</sup>
+- j)   le Tribunal de protection de l’adulte et de l’enfant, l’office de l’enfance et de la jeunesse et le service de protection de l’adulte, en vue de l’application du code civil suisse, du 10 décembre 1907, de la loi sur l’enfance et la jeunesse, du 1<sup>er</sup> mars 2018, et de la loi sur les violences domestiques, du 16 septembre 2005;<sup>(32)</sup>
 - k)  les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005;<sup>(17)</sup>
 - l)   le service de la consommation et des affaires vétérinaires.<sup>(20)</sup>
 
 <sup>2</sup> Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi.<sup>(2)</sup>
-
-silgeneve, 2
 
 <sup>3</sup> La fiche de renseignements doit rester au dossier ouvert par l’administration qui a sollicité la communication de renseignements.<sup>(2)</sup>
 
@@ -121,7 +115,7 @@ silgeneve, 2
 
 <sup>1</sup> Est réservé au commandant<sup>(30)</sup> de la police et au chef de la police judiciaire<sup>(30)</sup> le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires pénales d’un autre canton ou d’un Etat étranger.
 
-<sup>2</sup> Le conseiller d’Etat chargé du département de la sécurité, de l’emploi et de la santé<sup>(35)</sup> examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire.
+<sup>2</sup> Le conseiller d’Etat chargé du département de la sécurité, de la population et de la santé<sup>(37)</sup> examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire.
 
 <sup>3</sup> La transmission à l’étranger de données personnelles en vue de prévenir des infractions n’est autorisée que si, au vu des circonstances réelles, la commission d’un crime ou d’un délit est très probable.<sup>(2)</sup>
 
@@ -167,9 +161,7 @@ Le certificat de bonne vie et moeurs atteste de la bonne réputation du requéra
 
 ### Art. 11 Délai d’attente <a id="art-11"></a>
 
-silgeneve, 3
-
-<sup>1</sup> Celui qui tombe sous le coup de l’article 10, alinéa 1, lettre a, peut néanmoins recevoir un certificat de bonne vie et mœurs si la moitié de la durée déterminante pour l'élimination de l'inscription en vertu de l'article 369 du code pénal suisse est écoulée.<sup>(11)</sup>
+<sup>1</sup> Celui qui tombe sous le coup de l’article 10, alinéa 1, lettre a, peut néanmoins recevoir un certificat de bonne vie et mœurs si la moitié de la durée déterminante pour l'élimination de l'inscription en vertu de l'article 369 du code pénal suisse, du 21 décembre 1937, est écoulée.<sup>(11)</sup>
 
 <sup>2</sup> Celui qui tombe sous le coup de l’article 10, alinéa 1, lettre b, peut recevoir un certificat de bonne vie et mœurs si dans les 2 ans qui précèdent la demande, sa conduite n’a donné lieu à aucun fait pouvant porter atteinte à son honorabilité.<sup>(3)</sup>
 
@@ -220,7 +212,6 @@ Modifications :
 | 8. n.t. : 17 | 05.10.2001 01.03.2002 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (2) | 28.02.2006 28.02.2006 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (4) | 30.05.2006 30.05.2006 |
-|  | silgeneve, 4 |
 | 11. n.t. : 10/1a phr.1, 11/1, 14/1; a. : 12, 14/3 | 17.11.2006 27.01.2007 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (4/1i) | 20.02.2007 20.02.2007 |
 | 13. n.t. : 4/1a | 26.06.2008 02.09.2008 |
@@ -247,4 +238,4 @@ Modifications :
 | 34. n.t. : rectification selon 7C/1, B 2 05 (4/1e) | 15.11.2018 15.11.2018 |
 | 35. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 14.05.2019 14.05.2019 |
 | 36. n.t. : rectification selon 7C/1, B 2 05 (4/1b) | 03.09.2019 03.09.2019 |
-|  | silgeneve, 5 |
+| 37. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 6/2) | 31.08.2021 31.08.2021 |
