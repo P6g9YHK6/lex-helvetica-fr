@@ -4,15 +4,13 @@ nr: "F 2 25"
 title: "Loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes"
 short: "LaLHR"
 link: "https://www.lexfind.ch/fe/de/tol/31827"
-version_date: "2020-07-18"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2009-11-03"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes (LaLHR) 
+# Loi d'application de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes (LaLHR) 
 
 du 3 avril 2009
 
@@ -60,8 +58,6 @@ La présente loi s'applique aux registres cantonaux suivants :
 <sup>2</sup> En cas de contestation portant sur l’adresse, la commune d’établissement au sens de l’article 3, lettre b, de la loi fédérale, ou la commune de séjour au sens de l’article 3, lettre c, de la loi fédérale, l’office rend une décision écrite et motivée.
 
 <sup>3</sup> Les décisions prises en application de l’alinéa 2 peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice, dans un délai de 30 jours dès leur notification.
-
-silgeneve, 1
 
 ## Chapitre II Dispositions particulières
 
@@ -111,7 +107,7 @@ Lors du départ ou de l'arrivée d'habitants, l’office<sup>(3)</sup> met à di
 
 ### Art. 9 Mise à disposition des données à des fins statistiques <a id="art-9"></a>
 
-silgeneve, 2 L’office<sup>(3)</sup>, en collaboration avec l'office cantonal de la statistique, met gratuitement à la disposition de l'Office fédéral de la statistique les données visées à l'article 6 de la loi fédérale. Aucune autre donnée ne peut être transmise à l'Office fédéral de la statistique (art. 14 de la loi fédérale).
+L’office<sup>(3)</sup>, en collaboration avec l'office cantonal de la statistique, met gratuitement à la disposition de l'Office fédéral de la statistique les données visées à l'article 6 de la loi fédérale. Aucune autre donnée ne peut être transmise à l'Office fédéral de la statistique (art. 14 de la loi fédérale).
 
 ### Art. 10 Protection des données <a id="art-10"></a>
 
@@ -127,7 +123,7 @@ Les départements et services chargés des registres au sens de l'article 2 sont
 - b)  celui qui, selon l’article 6, n’annonce pas à l’office<sup>(3)</sup> les personnes présentes depuis au moins 3 mois dans son établissement;
 - c)  celui qui, selon l’article 7, refuse de fournir à l’office<sup>(3)</sup> les renseignements nécessaires à l’établissement et à la tenue du registre des habitants ou qui lui fournit des renseignements inexacts ou erronés.
 
-<sup>2</sup> Le département de la sécurité, de l’emploi et de la santé<sup>(6)</sup> prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
+<sup>2</sup> Le département de la sécurité, de la population et de la santé<sup>(8)</sup> prononce l'amende. Il peut déléguer cette compétence à l'un de ses services.
 
 <sup>3</sup> L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.<sup>(1)</sup>
 
@@ -154,5 +150,4 @@ Modifications :
 - 5. n.t. : rectification selon 7C/1, B 2 05 (2/b, 04.09.2018 04.09.2018 11/2)
 - 6. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (11/2)
 - 7. n. : 4A, 7A; n.t. : 7/3 13.03.2020 18.07.2020
-
-silgeneve, 3
+- 8. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (11/2)

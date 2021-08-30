@@ -4,15 +4,13 @@ nr: "E 6 15"
 title: "Loi sur la profession d'huissier judiciaire"
 short: "LHJ"
 link: "https://www.lexfind.ch/fe/de/tol/31871"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2011-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la profession d'huissier judiciaire (LHJ) 
+# Loi sur la profession d'huissier judiciaire (LHJ) 
 
 du 19 mars 2010
 
@@ -45,7 +43,7 @@ décrète ce qui suit :
 
 <sup>2</sup> Ils peuvent toutefois se faire remplacer aux audiences des tribunaux par un clerc majeur agréé par le président de la juridiction.
 
-<sup>3</sup> Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité, de l’emploi et de la santé<sup>(6)</sup>.
+<sup>3</sup> Ils peuvent également, sous leur responsabilité, faire dresser les protêts, faire notifier des actes et citer des témoins par un clerc majeur, autorisé par le département de la sécurité, de la population et de la santé<sup>(7)</sup>.
 
 ### Art. 3 Nomination <a id="art-3"></a>
 
@@ -67,8 +65,6 @@ Pour être nommé aux fonctions d’huissier judiciaire, il faut :
 <sup>1</sup> Les fonctions d’huissier judiciaire sont incompatibles avec celles d’avocat et de notaire.
 
 <sup>2</sup> Les huissiers ne peuvent exercer une profession inconciliable avec les devoirs ou la dignité de leur charge.
-
-silgeneve, 1
 
 ### Art. 6 Serment <a id="art-6"></a>
 
@@ -100,7 +96,7 @@ Avant d’entrer en fonction, les huissiers font devant le Conseil d’Etat la p
 
 <sup>1</sup> La commission est présidée par le procureur général ou par le magistrat désigné par lui.
 
-<sup>2</sup> Son secrétariat est assuré par le département de la sécurité, de l’emploi et de la santé<sup>(6)</sup>.
+<sup>2</sup> Son secrétariat est assuré par le département de la sécurité, de la population et de la santé<sup>(7)</sup>.
 
 ### Art. 10 Compétences <a id="art-10"></a>
 
@@ -132,12 +128,6 @@ Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la p
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-### Date Entrée en RSG Intitulé d'adoption vigueur 
+### Date Entrée en RSG Intitulé d'adoption vigueur E 6 15 L sur la profession d'huissier 19.03.2010 01.01.2011 judiciaire 
 
-silgeneve, 2
-
-### E 6 15 L sur la profession d'huissier 19.03.2010 01.01.2011 judiciaire 
-
-Modifications : 1. n.t. : 10/3, 12/2 27.05.2011 27.09.2011 2. n.t. : rectification selon 7C/1, B 2 05 (2/3, 03.09.2012 03.09.2012 9/2) 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 15.05.2014 15.05.2014 9/2) 4. n.t. : rectification selon 7C/1, B 2 05 (2/3, 04.09.2018 04.09.2018 9/2) 5. n.t. : rectification selon 7C/1, B 2 05 (1/4) 18.02.2019 18.02.2019 6. n.t. : rectification selon 7C/1, B 2 05 (2/3, 14.05.2019 14.05.2019 9/2)
-
-silgeneve, 3
+Modifications : 1. n.t. : 10/3, 12/2 27.05.2011 27.09.2011 2. n.t. : rectification selon 7C/1, B 2 05 (2/3, 03.09.2012 03.09.2012 9/2) 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 15.05.2014 15.05.2014 9/2) 4. n.t. : rectification selon 7C/1, B 2 05 (2/3, 04.09.2018 04.09.2018 9/2) 5. n.t. : rectification selon 7C/1, B 2 05 (1/4) 18.02.2019 18.02.2019 6. n.t. : rectification selon 7C/1, B 2 05 (2/3, 14.05.2019 14.05.2019 9/2) 7. n.t. : rectification selon 7C/1, B 2 05 (2/3, 31.08.2021 31.08.2021 9/2)

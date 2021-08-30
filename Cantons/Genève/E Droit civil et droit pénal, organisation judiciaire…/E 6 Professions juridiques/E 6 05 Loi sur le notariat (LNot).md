@@ -4,15 +4,13 @@ nr: "E 6 05"
 title: "Loi sur le notariat"
 short: "LNot"
 link: "https://www.lexfind.ch/fe/de/tol/31674"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur le notariat (LNot) 
+# Loi sur le notariat (LNot) 
 
 du 25 novembre 1988
 
@@ -42,7 +40,7 @@ Les notaires doivent être domiciliés dans le canton de Genève; ils exercent l
 
 ### Art. 4 Incompatibilités <a id="art-4"></a>
 
-<sup>1</sup> Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires, d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire (sauf avec celles de juge de paix suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le département de la sécurité, de l’emploi et de la santé<sup>(20)</sup> (ci-après : département).<sup>(10)</sup>
+<sup>1</sup> Les fonctions de notaire sont incompatibles avec celles de conseiller d’Etat, d’avocat, d’agent d’affaires, d’huissier judiciaire, de magistrat titulaire ou suppléant du pouvoir judiciaire (sauf avec celles de juge de paix suppléant) et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique. Pendant tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le département de la sécurité, de la population et de la santé<sup>(21)</sup> (ci-après : département).<sup>(10)</sup>
 
 <sup>2</sup> Il est interdit aux notaires :
 
@@ -57,7 +55,7 @@ Le notaire ne peut s’associer qu’avec un ou plusieurs autres notaires et ne 
 
 ### Art. 6 Sollicitation de clientèle et publicité <a id="art-6"></a>
 
-silgeneve, 1 Le notaire doit s’abstenir de toute sollicitation de clientèle et de toute démarche publicitaire, quelle qu’en soit la forme, sauf en ce qui concerne les annonces autorisées par l’usage, notamment en cas d’installation, de changement d’adresse ou d’association.
+Le notaire doit s’abstenir de toute sollicitation de clientèle et de toute démarche publicitaire, quelle qu’en soit la forme, sauf en ce qui concerne les annonces autorisées par l’usage, notamment en cas d’installation, de changement d’adresse ou d’association.
 
 ### Art. 7 Secret professionnel <a id="art-7"></a>
 
@@ -99,9 +97,7 @@ Tous les actes doivent énoncer : les nom et lieu de résidence du notaire qui l
 
 <sup>1</sup> L’acte reçu en minute doit être rédigé en langue française; il peut être accompagné d’une traduction approuvée par tous les participants ou certifiée par un traducteur agréé par eux.
 
-<sup>2</sup> L’acte délivré en brevet doit être rédigé dans une des langues nationales de la Suisse, sous réserve des procurations, qui peuvent être rédigées dans une langue que le notaire maîtrise; il peut être accompagné d’une
-
-silgeneve, 2 traduction mise en regard du texte original, approuvée par tous les participants ou certifiée par le traducteur. Le traducteur peut être un des témoins intervenant à l’acte.
+<sup>2</sup> L’acte délivré en brevet doit être rédigé dans une des langues nationales de la Suisse, sous réserve des procurations, qui peuvent être rédigées dans une langue que le notaire maîtrise; il peut être accompagné d’une traduction mise en regard du texte original, approuvée par tous les participants ou certifiée par le traducteur. Le traducteur peut être un des témoins intervenant à l’acte.
 
 ### Art. 14 Connaissance des parties <a id="art-14"></a>
 
@@ -153,8 +149,6 @@ Les notaires sont tenus de garder minute des actes qu’ils reçoivent; toutefoi
 
 ### Art. 24 Droit de délivrer des expéditions <a id="art-24"></a>
 
-silgeneve, 3
-
 <sup>1</sup> Le droit de délivrer des expéditions, des extraits ou copies appartient au notaire possesseur de la minute, sous réserve de l’article 2, alinéa 2; toutefois, tout notaire peut délivrer copie d’un acte qui lui a été déposé en minute.
 
 <sup>2</sup> Les expéditions peuvent être écrites ou reproduites par tout autre procédé.
@@ -202,8 +196,6 @@ Les notaires ne peuvent délivrer en brevet, copie, extrait ou expédition aucun
 ### Art. 35 Cession des droits <a id="art-35"></a>
 
 Les droits du fisc, du registre du commerce et du registre foncier sont cédés de plein droit aux notaires qui ont acquitté, pour les besoins d’un acte de leur ministère, les impôts, taxes et émoluments exigés par l’Etat.
-
-silgeneve, 4
 
 ## Chapitre V Emoluments et honoraires
 
@@ -263,7 +255,7 @@ Le département choisit, parmi les candidats remplissant les conditions requises
 
 ### Art. 45 Sûretés <a id="art-45"></a>
 
-silgeneve, 5 Le notaire doit fournir des sûretés dont le montant et les modalités, pouvant consister notamment en une assurance-responsabilité civile, un dépôt d’espèces ou un cautionnement, sont fixés par le règlement d’application; ces sûretés sont destinées à couvrir sa responsabilité résultant de son activité ministérielle et professionnelle.
+Le notaire doit fournir des sûretés dont le montant et les modalités, pouvant consister notamment en une assurance-responsabilité civile, un dépôt d’espèces ou un cautionnement, sont fixés par le règlement d’application; ces sûretés sont destinées à couvrir sa responsabilité résultant de son activité ministérielle et professionnelle.
 
 ### Art. 46 Promesse <a id="art-46"></a>
 
@@ -309,8 +301,6 @@ Le notaire doit, avant d’entrer en fonction, faire devant le Conseil d’Etat 
 <sup>3</sup> Les sanctions disciplinaires peuvent être encourues en raison d’un comportement extérieur à l’exercice de la profession, dans la mesure où il affecte l’honorabilité ou la dignité de l’intéressé.
 
 <sup>4</sup> Le dispositif de toute sanction disciplinaire entrée en force peut faire l’objet d’une publication dans la Feuille d’avis officielle; dans tous les cas, la destitution est publiée.<sup>(10)</sup>
-
-silgeneve, 6
 
 ### Art. 51<sup>(10)</sup> Autorités de surveillance <a id="art-51"></a>
 
@@ -368,8 +358,6 @@ Tout notaire convaincu d’avoir sciemment participé à une fausse déclaration
 
 ## Chapitre VIII Dispositions d’exécution et entrée en vigueur
 
-silgeneve, 7
-
 ### Art. 62 Règlement d’exécution <a id="art-62"></a>
 
 Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l’exécution de la présente loi.
@@ -406,5 +394,4 @@ E 6 05      L sur le notariat 25.11.1988 21.01.1989 Modifications :
 - 18. a. : 32 27.04.2018 01.01.2019
 - 19. n.t. : rectification selon 7C/1, B 2 05 (4/1) 04.09.2018 04.09.2018
 - 20. n.t. : rectification selon 7C/1, B 2 05 (4/1) 14.05.2019 14.05.2019
-
-silgeneve, 8
+- 21. n.t. : rectification selon 7C/1, B 2 05 (4/1) 31.08.2021 31.08.2021

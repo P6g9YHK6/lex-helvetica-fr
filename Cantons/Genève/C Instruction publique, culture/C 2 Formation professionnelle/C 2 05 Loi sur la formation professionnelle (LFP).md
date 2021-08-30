@@ -4,15 +4,13 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2019-05-14"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la formation professionnelle (LFP) 
+# Loi sur la formation professionnelle (LFP) 
 
 du 15 juin 2007
 
@@ -57,9 +55,6 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 - a)  offrir à tous les jeunes ainsi qu’aux adultes la possibilité de se former et d’accéder à une qualification professionnelle certifiée;
 - b)  promouvoir et valoriser la formation professionnelle;
 - c)  adapter la formation professionnelle à l’évolution sociale, économique et technologique afin de prendre notamment en considération la prospérité économique, la compétitivité des entreprises et l'épanouissement des travailleurs et travailleuses ainsi que l'accès à l'emploi des individus;
-
-silgeneve, 1
-
 - d)  développer les procédures de reconnaissance et de validation des acquis en vue de faciliter l’accès à la formation professionnelle ainsi qu’au monde du travail;
 - e)  faciliter la perméabilité entre les différentes filières du système de formation;
 - f)   regrouper les formations par pôles de formation;
@@ -119,8 +114,6 @@ Les mesures préparatoires permettent aux jeunes gens, libérés de la scolarit�
 
 #### Art. 10 Contenus et lieux de formation <a id="art-10"></a>
 
-silgeneve, 2
-
 <sup>1</sup> La formation professionnelle initiale comprend :
 
 - a)  une formation à la pratique professionnelle (ci-après : pratique professionnelle);
@@ -173,8 +166,6 @@ En fonction des exigences de leur formation, les personnes en formation :
 
 - a)  lorsque celle-ci s’accomplit successivement dans plusieurs entreprises formatrices qui ne font pas partie d’un réseau d’entreprises formatrices (au sens de l’article 12 de la présente loi). L’ensemble des contrats d’apprentissage qui régissent ladite formation doivent être conclus au début de la formation et couvrir la durée complète de la formation;
 - b)  lorsque la formation dans une entreprise formatrice débute par une période prolongée d’enseignement (tronc commun) dans une école de métiers (plein temps).
-
-silgeneve, 3
 
 <sup>3</sup> Sont tenues de conclure un contrat d’apprentissage avec une personne en formation les prestataires de formation suivants :
 
@@ -229,8 +220,6 @@ Le département peut mettre en place, à titre exceptionnel, des procédures de 
 
 #### Art. 22 Responsables de la formation professionnelle <a id="art-22"></a>
 
-silgeneve, 4
-
 <sup>1</sup> L’office veille à ce que les formateurs ou les formatrices à la pratique professionnelle en entreprise formatrice remplissent les exigences de formation conformément aux prescriptions fédérales et à l’article 52 de la présente loi.
 
 <sup>2</sup> Le département veille à ce que les enseignants ou les enseignantes et les formateurs ou les formatrices des écoles professionnelles et des écoles de métiers puissent se prévaloir des qualifications professionnelles exigées ainsi que d’un titre pédagogique conformément aux prescriptions fédérales. Il précise au besoin les exigences de formation en tenant compte d’éventuelles conventions intercantonales.
@@ -281,8 +270,6 @@ silgeneve, 4
 #### Art. 27 Attestation fédérale de formation <a id="art-27"></a>
 
 <sup>1</sup> La personne candidate ayant réussi l’examen final ou une procédure de qualification équivalente au sens de l’article 40 de la présente loi reçoit l’attestation fédérale de formation, munie du sceau officiel et signée par la conseillère ou le conseiller d’Etat chargé du département.
-
-silgeneve, 5
 
 <sup>2</sup> L’office tient le rôle des attestations délivrées. Les noms des personnes ayant obtenu cette attestation ainsi que les noms des prestataires de la formation sont publiés.
 
@@ -344,8 +331,6 @@ silgeneve, 5
 
 <sup>1</sup> Sont admises à l’examen final :
 
-silgeneve, 6
-
 - a)  les personnes ayant suivi une formation dispensée dans une entreprise formatrice au sens de l’article 10, alinéa 2, lettre a, de la présente loi;
 - b)  les personnes ayant suivi une formation dispensée dans une école de métiers au sens de l’article 10, alinéa 2, lettre c, de la présente loi;
 - c)  les personnes ayant suivi une formation dispensée dans une institution privée autorisée par le département et agréée par l’office;
@@ -399,7 +384,7 @@ silgeneve, 6
 
 ### Art. 39 Principe général <a id="art-39"></a>
 
-<sup>1</sup> Les qualifications professionnelles sont attestées par un examen global final, par une combinaison d’examens partiels ou par des procédures équivalentes permettant de vérifier les qualifications acquises en dehors des filières de formation réglementées. silgeneve, 7
+<sup>1</sup> Les qualifications professionnelles sont attestées par un examen global final, par une combinaison d’examens partiels ou par des procédures équivalentes permettant de vérifier les qualifications acquises en dehors des filières de formation réglementées.
 
 <sup>2</sup> Les procédures de qualification sont définies dans les ordonnances fédérales sur la formation professionnelle y relatives.
 
@@ -459,9 +444,6 @@ La personne en formation est tenue de se présenter à l’examen de fin de form
 <sup>2</sup> Les experts et expertes sont choisis parmi :
 
 - a)  les professionnels des branches considérées qui détiennent au moins un certificat fédéral de capacité dans le domaine de formation concerné ou possèdent une qualification jugée équivalente;
-
-silgeneve, 8
-
 - b)  les enseignants et enseignantes des établissements publics d’enseignement professionnel dans les domaines concernés.
 
 <sup>3</sup> Les experts et expertes doivent remplir les conditions posées à l'article 81, alinéa 1, de la présente loi.
@@ -528,8 +510,6 @@ La décision relative au résultat de la procédure de qualification peut faire 
 
 <sup>1</sup> Dans l’intérêt de la formation professionnelle, les entreprises formatrices collaborent avec l’office, les établissements publics d’enseignement professionnel et les membres des commissions de formation professionnelle.
 
-silgeneve, 9
-
 <sup>2</sup> L’entreprise formatrice informe l’office de tout fait de nature à compromettre la formation.
 
 <sup>3</sup> L’entreprise formatrice facilite l’accomplissement des tâches des membres des commissions de formation professionnelle conformément à l’article 79 de la présente loi.
@@ -594,9 +574,6 @@ La participation financière du canton en matière de contributions intercantona
 
 - a)  paritairement les associations professionnelles;
 - b)  les associations professionnelles qui font un effort particulier pour améliorer la formation professionnelle et faciliter la formation continue;
-
-silgeneve, 10
-
 - c)  l’Etat, les collectivités publiques qui en dépendent et les établissements de droit public en faveur de leur personnel;
 - d)  les entreprises privées à titre individuel, dont le secteur d’activité n’est pas couvert par une ou plusieurs associations professionnelles, pour autant qu'elles passent par une organisation paritaire.
 
@@ -614,7 +591,7 @@ silgeneve, 10
 - h)  actions de promotion pour la formation professionnelle et continue;
 - i)   mesures incitatives visant à une qualification professionnelle.
 
-<sup>5</sup> Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de la sécurité, de l'emploi et de la santé<sup>(20)</sup>.
+<sup>5</sup> Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l’économie et de l'emploi<sup>(21)</sup>.
 
 #### Art. 61 Ressources de la fondation<sup>(5)</sup> <a id="art-61"></a>
 
@@ -649,8 +626,6 @@ Sont astreints à la cotisation, au sens de l’article 61, alinéa 1, lettre a,
 <sup>3</sup> Les modalités nécessaires pour la détermination de l’effectif des salariés et des salariées occupés par les employeurs ou les employeuses astreints au paiement de la cotisation sont fixées par le règlement.
 
 #### Art. 64 Organes chargés de la perception <a id="art-64"></a>
-
-silgeneve, 11
 
 <sup>1</sup> La cotisation est perçue par les caisses d’allocations familiales regroupant les employeurs et employeuses visés à l’article 62.
 
@@ -712,8 +687,6 @@ Les décisions de la direction de la fondation<sup>(5)</sup> peuvent faire l’o
 
 ## Titre VIII Autorités administratives et consultatives
 
-silgeneve, 12
-
 ### Art. 72 Département <a id="art-72"></a>
 
 Conformément à l’article 4 de la présente loi, le département définit, dans le cadre des dispositions du droit fédéral, des conventions intercantonales et du droit cantonal, la politique de la formation professionnelle conjointement avec les organisations du monde du travail.
@@ -765,9 +738,6 @@ Conformément à l’article 5 de la présente loi, l’office en collaboration 
 
 - a)  d’étudier les problèmes généraux découlant des lois et de faire toutes propositions utiles;
 - b)  de donner son avis lors de l’élaboration des règlements d’exécution relatifs à l’orientation, à la formation professionnelle ainsi qu’à la formation continue des adultes;
-
-silgeneve, 13
-
 - c)  de donner son avis lorsqu’il est consulté;
 - d)  d’analyser l’évolution économique, technique et sociale sous l’angle de l’orientation, de la formation professionnelle ainsi que de la formation continue des adultes;
 - e)  d’étudier les propositions des associations professionnelles concernant l’orientation, la formation professionnelle ainsi que la formation continue des adultes.
@@ -818,8 +788,6 @@ Afin de promouvoir une formation professionnelle de qualité et de renforcer la 
 <sup>2</sup> L’office prend toutes les mesures nécessaires pour assurer la formation des membres des commissions.<sup>(9)</sup>
 
 ### Art. 82 Commission de validation des acquis <a id="art-82"></a>
-
-silgeneve, 14
 
 <sup>1</sup> Selon les besoins, l’office constitue pour chaque domaine de formation une commission de validation des acquis dont la composition est la suivante :
 
@@ -879,7 +847,7 @@ Demeure réservée la compétence disciplinaire des autorités scolaires et des 
 
 #### Art. 88 Règlements d’exécution <a id="art-88"></a>
 
-silgeneve, 15 Le Conseil d’Etat édicte les règlements d’exécution de la présente loi.
+Le Conseil d’Etat édicte les règlements d’exécution de la présente loi.
 
 #### Art. 89 Clause abrogatoire <a id="art-89"></a>
 
@@ -895,7 +863,7 @@ Les articles 3, alinéa 2, 75, alinéas 4 et 5, 85, alinéa 2, 86, lettres d et 
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-C 2 05      L sur la formation 15.06.2007 01.01.2008
+C 2 05     L sur la formation 15.06.2007 01.01.2008
 
 #### professionnelle
 
@@ -921,5 +889,4 @@ Modifications :
 - 18. n. : 69/3 22.09.2017 01.05.2018
 - 19. n.t. : rectification selon 7C/1, B 2 05 (4/1, 04.09.2018 04.09.2018 60/5)
 - 20. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (60/5)
-
-silgeneve, 16
+- 21. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (60/5)

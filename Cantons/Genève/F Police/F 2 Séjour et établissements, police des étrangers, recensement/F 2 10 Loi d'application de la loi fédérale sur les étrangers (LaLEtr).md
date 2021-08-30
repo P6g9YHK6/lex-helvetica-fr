@@ -4,15 +4,13 @@ nr: "F 2 10"
 title: "Loi d'application de la loi fédérale sur les étrangers"
 short: "LaLEtr"
 link: "https://www.lexfind.ch/fe/de/tol/31431"
-version_date: "2019-05-18"
+version_date: "2021-08-31"
 type: "Loi"
 in_force_since: "2002-06-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi d'application de la loi fédérale sur les étrangers<sup>(13)</sup> (LaLEtr) 
+# Loi d'application de la loi fédérale sur les étrangers<sup>(13)</sup> (LaLEtr) 
 
 du 16 juin 1988
 
@@ -32,7 +30,8 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 
 - a)  en matière de marché du travail;
 - b)  relatives au contrôle du respect de la loi fédérale et de ses ordonnances d’exécution en matière d’exercice d’une activité économique;
-- c)  relatives à l’application de la loi fédérale sur les conditions minimales de travail et de salaires applicables aux travailleurs détachés en Suisse et sur les mesures d’accompagnement, du 8 octobre 1999.
+- c)  relatives à l’application de la loi fédérale sur les mesures d’accompagnement applicables aux travailleurs détachés et aux contrôles des salaires minimaux prévus par les contrats-types de travail<sup>(28)</sup>, du 8 octobre
+- 1999.
 
 <sup>4</sup> Le département chargé de l’emploi, soit pour lui l’office cantonal de l’emploi, met en œuvre l’article 117a de la loi fédérale.
 
@@ -55,8 +54,6 @@ Dans les limites fixées à l'article 1, alinéa 2, le département peut délég
 ### Chapitre II<sup>(4)</sup> Dispositions particulières
 
 #### Art. 5<sup>(13)</sup> Mesures d’éloignement <a id="art-5"></a>
-
-silgeneve, 1
 
 <sup>1</sup> L'étranger peut être renvoyé ou expulsé aux conditions prévues à l'article 69, alinéa 1, de la loi fédérale.
 
@@ -103,8 +100,6 @@ silgeneve, 1
 - c)  soumettre un étranger à la fouille et à la saisie de ses biens au dehors de son domicile (art. 70, al. 1, de la loi fédérale; art. 9 de la loi sur l'asile);
 - d)  demander au Tribunal administratif de première instance d’ordonner la fouille, à son domicile, d’un étranger et la saisie de ses biens (art. 70, al. 1, de la loi fédérale; art. 9 de la loi sur l’asile) ou la perquisition d’un appartement ou d’autres locaux (art. 70, al. 2, de la loi fédérale).<sup>(23)</sup>
 
-silgeneve, 2
-
 <sup>3</sup> Le Tribunal administratif de première instance est compétent pour ordonner la fouille, à son domicile, d’un étranger et la saisie de ses biens (art. 70, al. 1, de la loi fédérale; art. 9 de la loi sur l’asile) ou la perquisition d’un appartement ou d’autres locaux (art. 70, al. 2, de la loi fédérale).<sup>(23)</sup>
 
 <sup>4</sup> Le Tribunal administratif de première instance<sup>(20)</sup> est compétent pour :
@@ -145,13 +140,11 @@ silgeneve, 2
 
 <sup>3</sup> Les ordres de mise ou de maintien en détention du commissaire de police<sup>(25)</sup> sont transmis sans délai au Tribunal administratif de première instance<sup>(20)</sup> pour contrôle de la légalité et de l’adéquation de la détention.
 
-<sup>4</sup> S’il entend demander la prolongation de la détention en vue de renvoi ou d’expulsion, pour insoumission ou pour non collaboration à l’obtention des documents de voyage, l’office cantonal de la population et des migrations doit saisir le Tribunal administratif de première instance d’une requête écrite et motivée, au plus tard 8 jours ouvrables avant l’expiration de la détention.<sup>(23)</sup>
+<sup>4</sup> S’il entend demander la prolongation de la détention en vue de renvoi ou d’expulsion, pour insoumission ou pour non-collaboration à l’obtention des documents de voyage, l’office cantonal de la population et des migrations doit saisir le Tribunal administratif de première instance d’une requête écrite et motivée, au plus tard 8 jours ouvrables avant l’expiration de la détention.<sup>(23)</sup>
 
 <sup>5</sup> Les demandes de levée de détention et de levée d’interdiction de quitter un territoire assigné ou de pénétrer dans une région déterminée doivent être adressées par écrit au Tribunal administratif de première instance<sup>(20)</sup>.
 
 #### Art. 9<sup>(4)</sup> Procédure devant le Tribunal administratif de première instance<sup>(20)</sup> <a id="art-9"></a>
-
-silgeneve, 3
 
 <sup>1</sup> Le Tribunal administratif de première instance<sup>(20)</sup> examine la légalité et l'adéquation de l'assignation territoriale :
 
@@ -208,8 +201,6 @@ Lorsqu'un étranger est remis en liberté, l'office cantonal de la population et
 
 <sup>1</sup> Le département prononce les sanctions pénales prévues par l’article 120, alinéa 1, lettres a, c et e, de la loi fédérale. Il peut déléguer cette compétence à l’un de ses services.
 
-silgeneve, 4
-
 <sup>2</sup> L’office cantonal de l’inspection et des relations du travail prononce les sanctions pénales prévues par l’article 120, alinéa 1, lettres b et d, de la loi fédérale.
 
 ### Chapitre IIB<sup>(27)</sup> Sanctions administratives
@@ -250,73 +241,24 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 <sup>2</sup> Les recours pendants lors de l'entrée en vigueur des modifications du 25 avril 2008 sont soumis aux dispositions de la loi dans sa nouvelle teneur et traités conformément à l'article 126 de la loi fédérale.<sup>(13)</sup>
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur F 2 10 L d’application de la loi fédérale 16.06.1988 15.08.1988 sur les étrangers 
 
-| F 2 10         L d’application de la loi fédérale sur | 16.06.1988 | 15.08.1988 |
-|---|---|---|
+Modifications :
 
-les étrangers Modifications :
+- 1. n.t. : 6/2 24.02.1993 25.05.1993
+- 2. n.t. : dénomination du département (1) 28.04.1994 25.06.1994
+- 3. n.t. : 1, 2, 3, 4; a. : 5 12.12.1996 15.02.1997
+- 4. n. : 3/2, 6A, 7A, 7B, 12A, 12B, 13A, 13B; 19.06.1997 29.09.1997 n.t. : 4/3, 4/4, 5, 6, 7, 8, 9, 10, 11, 12
+- 5. n.t. : 4/1, 4/2; a. : 4/3 20.02.1998 30.04.1998
+- 6. n. : 1/3, 3/3; n.t. : 1 (note) 11.06.1999 01.01.2000
+- 7. n. : 3/3 phr. 2; n.t. : 4/6 05.10.2001 01.12.2001 8. n. : (d. : 4/7 >> 4/9) 4/7, 4/8, 22.03.2002 18.05.2002 (d. : 7A/3-5 >> 7A/4-6) 7A/3; n.t. : 4/2, 4/6, 6/2, 6A/1, 7/1c, 7/2b, 7/2c, 7/2d, 7/3, 7/4a, 7/4d, 8/1, 9/1
 
-| 1.  n.t. : 6/2 | 24.02.1993 | 25.05.1993 |
-|---|---|---|
-| 2.  n.t. : dénomination du département (1) | 28.04.1994 | 25.06.1994 |
-| 3.  n.t. : 1-4; a. : 5 | 12.12.1996 | 15.02.1997 |
-| 19.06.1997 | 29.09.1997 |
-
-- 4.  n. : 3/2, 6A, 7A-7B, 12A-12B, 13A-13B; n.t. : 4/3-4, 5-6, 7, 8-12
-
-| 5.  n.t. : 4/1-2; a. : 4/3 | 20.02.1998 | 30.04.1998 |
-|---|---|---|
-| 6.  n. : 1/3, 3/3; n.t. : 1 (note) | 11.06.1999 | 01.01.2000 |
-| 7.  n. : 3/3 phr. 2; n.t. : 4/6 | 05.10.2001 | 01.12.2001 |
-| 8.  n. : (d. : 4/7 >> 4/9) 4/7, 4/8, | 22.03.2002 | 18.05.2002 |
-
-(d. : 7A/3-5 >> 7A/4-6) 7A/3; n.t. : 4/2, 4/6, 6/2, 6A/1, 7/1c, 7/2b, 7/2c-d, 7/3, 7/4a, 7/4d, 8/1, 9/1
-
-| 9.  n. : 16; n.t. : 1/3, 3/3 phr. 1, 4/6-7 | 29.11.2002 | 01.06.2002 |
-|---|---|---|
-| 10.  n.t. : rectification selon 7C/1, B 2 05 (1, 13B) | 28.02.2006 | 28.02.2006 |
-| 11.  n. : 2°cons., 2/2, chap. IIA, 12C, 12D; | 17.11.2006 | 27.01.2007 |
-
-n.t. : 1/3, 3/2
-
-silgeneve, 5 12.  n.t. : rectification selon 7C/1, B 2 05 (3/3, 4/7) 25.04.2008 24.06.2008 13.  n. : 16/2; n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/3, 6A/1, 6A/2, 7/1, 7/2, 7/3, 7/4, 7A/1, 7A/2, 7A/3, 7A/5, 8/1, 8/4, 9/1a, 9/2, 9/3, 12/1, 12A (note), 12A/1, 12B, 12D/1;
+9\. n. : 16; n.t. : 1/3, 3/3 phr. 1, 4/6, 4/7 29.11.2002 01.06.2002 10. n.t. : rectification selon 7C/1, B 2 05 28.02.2006 28.02.2006 (1, 13B) 11. n. : 2°cons., 2/2, chap. IIA, 12C, 12D; 17.11.2006 27.01.2007 n.t. : 1/3, 3/2 12. n.t. : rectification selon 7C/1, B 2 05 (3/3, 20.02.2007 20.02.2007 4/7) 13. n. : 16/2; 25.04.2008 24.06.2008 n.t. : intitulé de la loi, cons., 1/2, 1/3, 2/1, 3/3, 5, 6 (note), 6/1, 6/2, 6/3, 6A/1, 6A/2, 7/1, 7/2, 7/3, 7/4, 7A/1, 7A/2, 7A/3, 7A/5, 8/1, 8/4, 9/1a, 9/2, 9/3, 12/1, 12A (note), 12A/1, 12B, 12D/1;
 
 - a. : 12C, 12D/2
 
-| 14.  n.t. : 3, 4; a. : 7/5 | 18.09.2008 | 01.01.2009 |
-|---|---|---|
-| 15.  n.t. : 12D/4; a. : 6A/3 | 27.08.2009 | 01.01.2011 |
-| 16.  a. : 3/3 | 09.10.2009 | 15.12.2009 |
-| 18.05.2010 | 18.05.2010 |
-
-17\.  n.t. : rectification selon 7C/1, B 2 05 (1/1, 12D/1, 13B)
-
-| 18.  n.t. : 4, 12/3; a. : 3/3 | 26.09.2010 | 01.01.2011 |
-|---|---|---|
-| 01.01.2011 | 01.01.2011 |
-
-19\.  n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/2, 10 (note), 10/1, 10/2) 21.02.2012 21.02.2012 20.  n.t. : rectification selon 7C/1, B 2 05 (7/1b, 7/1d, 7/1e, 7/2d, 7/3, 7/4, 7A/3, 7B (note), 7B/1, 7B/2, 8 (note), 8/1, 8/2, 8/3, 8/4, 8/5, 9 (note), 9/1)
-
-| 21.  n.t. : 6/3, 7/1a, 7/2a | 10.05.2012 | 28.07.2012 |
-|---|---|---|
-| 22.  n.t. : rectification selon 7C/1, B 2 05 (1/1) | 03.09.2012 | 03.09.2012 |
-| 23.  n.t. : 7/2d, 7/3, 7B, 8/4, 9/4; a. : 4 | 28.03.2014 | 24.05.2014 |
-| 24.  n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3 | 01.09.2014 | 01.09.2014 |
-
-phr. 1, 2/1, 2/2, 3/1, 3/2, 5/3, 7/1 phr. 1, 7A/1, 8/2, 9/2, 12B, 12D/1, 12D/3)
-
-| 25.  n.t. : Remplacement de « officier de police » | 09.09.2014 | 01.05.2016 |
-|---|---|---|
-
-par « commissaire de police » : 7/1a, 7/1c, 7/2 phr. 1, 7A (note), 7A/1, 7A/3, 7A/4, 7B/1, 8/3, 9/1, 9/3
-
-| 26.  n. : 7/1g | 01.03.2018 | 19.05.2018 |
-|---|---|---|
-| 22.03.2019 | 18.05.2019 |
-
-27\.  n. : 3/3, 12C, chap. IIB; n.t. : 1, 3/2, 12D;
+14\. n.t. : 3, 4; a. : 7/5 18.09.2008 01.01.2009 15. n.t. : 12D/4; a. : 6A/3 27.08.2009 01.01.2011 16. a. : 3/3 09.10.2009 15.12.2009 17. n.t. : rectification selon 7C/1, B 2 05 (1/1, 18.05.2010 18.05.2010 12D/1, 13B) 18. n.t. : 4, 12/3; a. : 3/3 26.09.2010 01.01.2011 19. n.t. : rectification selon 7C/1, B 2 05 (3/1, 01.01.2011 01.01.2011 3/2, 10 (note), 10/1, 10/2) 20. n.t. : rectification selon 7C/1, B 2 05 21.02.2012 21.02.2012 (7/1b, 7/1d, 7/1e, 7/2d, 7/3, 7/4, 7A/3, 7B (note), 7B/1, 7B/2, 8 (note), 8/1, 8/2, 8/3, 8/4, 8/5, 9 (note), 9/1) 21. n.t. : 6/3, 7/1a, 7/2a 10.05.2012 28.07.2012 22. n.t. : rectification selon 7C/1, B 2 05 (1/1) 03.09.2012 03.09.2012 23. n.t. : 7/2d, 7/3, 7B, 8/4, 9/4; a. : 4 28.03.2014 24.05.2014 24. n.t. : rectification selon 7C/1, B 2 05 (1/1, 01.09.2014 01.09.2014 1/3 phr. 1, 2/1, 2/2, 3/1, 3/2, 5/3, 7/1 phr. 1, 7A/1, 8/2, 9/2, 12B, 12D/1, 12D/3) 25. n.t. : Remplacement de « officier de 09.09.2014 01.05.2016 police » par « commissaire de police » : 7/1a, 7/1c, 7/2 phr. 1, 7A (note), 7A/1, 7A/3, 7A/4, 7B/1, 8/3, 9/1, 9/3 26. n. : 7/1g 01.03.2018 19.05.2018 27. n. : 3/3, 12C, chap. IIB; 22.03.2019 18.05.2019 n.t. : 1, 3/2, 12D;
 
 - a. : 2/2
 
-silgeneve, 6
+28\. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (1/3c)
