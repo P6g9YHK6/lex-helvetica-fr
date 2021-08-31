@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | [173.1](173.1%20Loi%20sur%20l%27organisation%20de%20la%20Justice%20%28LOJ%29.md) | Loi sur l'organisation de la Justice | LOJ | 2001-01-01 | 2021-08-01 ([VS 2020-074](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/914/pdf_file)) |
 | [173.100](173.100%20R%C3%A8glement%20d%27organisation%20des%20tribunaux%20valaisans%20%28ROT%29.md) | Règlement d'organisation des tribunaux valaisans | ROT | 2003-06-01 | 2017-08-01 |
-| [173.101](173.101%20R%C3%A8glement%20du%20minist%C3%A8re%20public%20du%20canton%20du%20Valais.md) | Règlement du ministère public du canton du Valais |  | 2011-01-03 | 2017-06-01 |
+| [173.101](173.101%20R%C3%A8glement%20du%20minist%C3%A8re%20public%20du%20canton%20du%20Valais.md) | Règlement du ministère public du canton du Valais |  | 2011-01-03 | 2021-09-01 ([VS 2021-154](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1646/pdf_file)) |
 | [173.102](173.102%20R%C3%A8glement%20sur%20l%27archivage%20des%20dossiers%20judiciaires.md) | Règlement sur l'archivage des dossiers judiciaires |  | 2002-02-01 | 2002-02-01 |
 | [173.104](173.104%20R%C3%A8glement%20sur%20l%27accr%C3%A9ditation%20des%20journalistes%20aupr%C3%A8s%20des%20tribunaux%20valaisans.md) | Règlement sur l'accréditation des journalistes auprès des tribunaux valaisans |  | 2011-01-01 | 2011-01-01 |
 | [173.105](173.105%20R%C3%A8glement%20fixant%20la%20contribution%20des%20communes%20aux%20frais%20d%27installation%20et%20de%20fonctionnement%E2%80%A6%20%28ReCC%29.md) | Règlement fixant la contribution des communes aux frais d'installation et de fonctionnement des tribunaux et des offices du ministère public | ReCC | 1980-09-05 | 2012-01-01 |
