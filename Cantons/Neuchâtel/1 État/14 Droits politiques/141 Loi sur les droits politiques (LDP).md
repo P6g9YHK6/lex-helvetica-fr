@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2021-01-01"
+version_date: "2021-09-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -2459,21 +2459,22 @@ Sont applicables les articles 279 à 283 du code pénal suisse et 53 à 55 du co
 - a) aura accepté des dons anonymes ou sous pseudonymes;
 - b) n'aura pas annoncé à la chancellerie d'Etat les dons ou les promesses de dons;
 - c) n'aura pas respecté le délai d'annonce des dons;
-- d) ou aura, de toute autre manière, contrevenu aux dispositions du Titre IV A de la présente loi ou à ses dispositions d'exécution;
+- d) aura organisé ou fait organiser une récolte de signatures contre rémunération pour une initiative ou un référendum communal, cantonal ou fédéral;
+- e) ou aura, de n’importe quelle manière, contrevenu aux dispositions du Titre IV A de la présente loi ou à ses dispositions d'exécution;
 
 sera passible de l'amende jusqu'à 40.000 francs.
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
-[^art_138a-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^art_138a-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er septembre 2021 
 
 ### Confiscation
 
 #### Art. 138b[^art_138b-1] <a id="art-138b"></a>
 
-La confiscation au profit de l'Etat des dons qui n'auront pas été annoncés à la chancellerie d'Etat est régie par le code de procédure pénale suisse (CPP), du 5 octobre 2007[^art_138b-2].
+La confiscation au profit de l'Etat des dons qui n'auront pas été annoncés à la chancellerie d'Etat et des gains provenant de contrats visés par l’article 138a, alinéa 1, lettre d, est régie par le code de procédure pénale suisse (CPP), du 5 octobre 2007[^art_138b-2].
 
-[^art_138b-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^art_138b-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015 et modifié par L du 30 juin 2021 (FO 2021 N° 27) avec effet au 1er septembre 2021 
 [^art_138b-2]: RS 312.0
 
 ## Titre VII Dispositions finales 
