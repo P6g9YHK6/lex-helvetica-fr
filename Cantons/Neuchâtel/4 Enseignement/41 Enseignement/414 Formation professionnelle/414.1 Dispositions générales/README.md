@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 37](https://img.shields.io/badge/Actes-37-A3261F)
+![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
 
 ## Actes
 
@@ -32,9 +32,10 @@
 | [414.110.23](414.110.23%20R%C3%A8glement%20des%20fili%C3%A8res%20de%20formation%20initiale%20des%20%C3%A9coles%20techniques.md) | Règlement des filières de formation initiale des écoles techniques |  | 2009-08-01 | 2021-03-01 |
 | [414.110.24](414.110.24%20R%C3%A8glement%20concernant%20la%20formation%20de%20Designer%20dipl.%20ES%2C%20orientation%20Design%20de%20produit%E2%80%A6.md) | Règlement concernant la formation de Designer dipl. ES, orientation Design de produit, spécialisation Objets horlogers |  | 2009-08-01 | 2018-11-21 |
 | [414.110.26](414.110.26%20R%C3%A8glement%20organique%20du%20Centre%20cantonal%20de%20formation%20professionnelle%20du%20Littoral%20neuch%C3%A2telois%20%28CPLN%29.md) | Règlement organique du Centre cantonal de formation professionnelle du Littoral neuchâtelois (CPLN) |  | 2007-08-20 | 2020-04-27 |
-| [414.111](414.111%20Loi%20sur%20le%20fonds%20pour%20la%20formation%20et%20le%20perfectionnement%20professionnels%20%28LFFPP%29.md) | Loi sur le fonds pour la formation et le perfectionnement professionnels | LFFPP | 2005-08-15 | 2016-01-01 |
+| [414.111](414.111%20Loi%20sur%20le%20fonds%20pour%20la%20formation%20et%20le%20perfectionnement%20professionnels%20%28LFFPP%29.md) | Loi sur le fonds pour la formation et le perfectionnement professionnels | LFFPP | 2005-08-15 | 2021-09-01 |
 | [414.111.0](414.111.0%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20concernant%20la%20cr%C3%A9ation%20d%27un%20fonds%20pour%20la%20formation%E2%80%A6%20%28RFAPP%29.md) | Règlement d'exécution de la loi concernant la création d'un fonds pour la formation et le perfectionnement professionnels | RFAPP | 2005-01-01 | 2021-05-25 |
 | [414.111.1](414.111.1%20Arr%C3%AAt%C3%A9%20fixant%20le%20montant%20de%20la%20contribution%20au%20fonds%20pour%20la%20formation%20et%20le%20perfectionnement%E2%80%A6.md) | Arrêté fixant le montant de la contribution au fonds pour la formation et le perfectionnement professionnels |  | 2006-01-01 | 2016-01-01 |
+| [414.111.10](414.111.10%20Arr%C3%AAt%C3%A9%20instituant%20une%20aide%20financi%C3%A8re%20pour%20l%E2%80%99engagement%20d%E2%80%99apprenti-e-s%20en%20premi%C3%A8re%20ann%C3%A9e%E2%80%A6.md) | Arrêté instituant une aide financière pour l’engagement d’apprenti-e-s en première année de formation professionnelle initiale pour l’année scolaire 2021-2022 |  | 2021-09-01 | 2021-09-01 |
 | [414.111.2](414.111.2%20D%C3%A9cret%20instituant%20des%20aides%20%C3%A0%20la%20cr%C3%A9ation%20de%20nouvelles%20fili%C3%A8res%20de%20formation%20professionnelle%20duale%E2%80%A6.md) | Décret instituant des aides à la création de nouvelles filières de formation professionnelle duale dans les domaines techniques |  | 2016-01-01 | 2019-06-01 |
 | [414.111.3](414.111.3%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20du%20d%C3%A9cret%20instituant%20des%20aides%20%C3%A0%20la%20cr%C3%A9ation%20de%20nouvelles%20fili%C3%A8res%20de%20formation%E2%80%A6.md) | Arrêté d'exécution du décret instituant des aides à la création de nouvelles filières de formation professionnelle duale dans les domaines techniques |  | 2016-01-01 | 2021-05-25 |
 | [414.112](414.112%20Loi%20sur%20l%27insertion%20des%20jeunes%20en%20formation%20professionnelle%20%28LIFP%29.md) | Loi sur l'insertion des jeunes en formation professionnelle | LIFP | 2007-01-01 | 2016-04-01 |
