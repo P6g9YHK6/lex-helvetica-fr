@@ -12,7 +12,7 @@
 | [B 4 05.14](B%204%2005.14%20R%C3%A8glement%20sur%20les%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux%20de%20d%C3%A9partements%20et%20le%20coll%C3%A8ge%20des%20secr%C3%A9taires%20g%C3%A9n%C3%A9raux%20%28RSGC%29.md) | Règlement sur les secrétaires généraux de départements et le collège des secrétaires généraux | RSGC | 2004-01-29 | 2018-11-15 |
 | [B 4 05.20](B%204%2005.20%20R%C3%A8glement%20sur%20l%27ouverture%20des%20bureaux%20de%20l%27administration%20cantonale%20%28ROBAC%29.md) | Règlement sur l'ouverture des bureaux de l'administration cantonale | ROBAC | 1988-01-01 | 1988-01-01 |
 | [B 4 05.22](B%204%2005.22%20R%C3%A8glement%20de%20l%E2%80%99office%20du%20personnel%20%28ROPE%29.md) | Règlement de l’office du personnel | ROPE | 1998-04-30 | 2019-02-18 |
-| [B 4 10.03](B%204%2010.03%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20de%20l%27administration%20cantonale%20%28REmAC%29.md) | Règlement sur les émoluments de l'administration cantonale | REmAC | 2005-06-07 | 2016-07-01 |
+| [B 4 10.03](B%204%2010.03%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20de%20l%27administration%20cantonale%20%28REmAC%29.md) | Règlement sur les émoluments de l'administration cantonale | REmAC | 2005-06-07 | 2021-09-01 |
 | [B 4 20.03](B%204%2020.03%20R%C3%A8glement%20de%20la%20centrale%20commune%20d%27achats%20%28RCCA%29.md) | Règlement de la centrale commune d'achats | RCCA | 2004-01-29 | 2020-10-06 |
 | [B 4 23](B%204%2023%20Loi%20sur%20l%E2%80%99administration%20en%20ligne%20%28LAeL%29.md) | Loi sur l’administration en ligne | LAeL | 2019-07-03 | 2019-07-03 |
 | [B 4 23.01](B%204%2023.01%20R%C3%A8glement%20sur%20l%E2%80%99administration%20en%20ligne%20%28RAeL%29.md) | Règlement sur l’administration en ligne | RAeL | 2019-07-03 | 2019-07-03 |
