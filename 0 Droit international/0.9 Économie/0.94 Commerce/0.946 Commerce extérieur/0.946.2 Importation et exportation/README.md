@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 125](https://img.shields.io/badge/Actes-125-A3261F)
+![Actes: 126](https://img.shields.io/badge/Actes-126-A3261F)
 
 ## Actes
 
@@ -62,6 +62,7 @@
 | [0.946.293.671](0.946.293.671%20Accord%20commercial%20avec%20le%20Royaume-Uni%20de%20Grande-Bretagne%20et%20d%27Irlande%20du%20Nord%20%282019%29.md) | Accord commercial du 11 février 2019 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec annexes et déclarations) |  | 2021-01-01 | 2021-01-01 ([RO 2020 6603](https://fedlex.data.admin.ch/eli/oc/2020/1070)) |
 | [0.946.293.671.1](0.946.293.671.1%20Accord%20additionnel%20entre%20la%20Conf%C3%A9d%C3%A9ration%20suisse%2C%20le%20Royaume-Uni%20de%20Grande-Bretagne%20et%20d%27Irlande%E2%80%A6%20%282019%29.md) | Accord additionnel du 11 février 2019 entre la Confédération suisse, le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord et la Principauté de Liechtenstein en vue d'étendre à la Principauté de Liechtenstein certaines dispositions de l'Accord commercial entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord (avec annexe) |  | 2021-01-01 | 2021-01-01 ([RO 2020 6603](https://fedlex.data.admin.ch/eli/oc/2020/1070)) |
 | [0.946.293.671.2](0.946.293.671.2%20Accord%20temporaire%20avec%20le%20Royaume-Uni%20de%20Grande-Bretagne%20et%20d%27Irlande%20du%20Nord%20sur%20la%20mobilit%C3%A9%E2%80%A6%20%28AMFS%29.md) | Accord temporaire du 14 décembre 2020 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d'Irlande du Nord sur la mobilité des fournisseurs de services (avec annexes et échange de lettres) | AMFS | 2021-01-01 | 2021-01-01 ([RO 2020 6675](https://fedlex.data.admin.ch/eli/oc/2020/1073)) |
+| [0.946.293.671.3](0.946.293.671.3%20Accord%20avec%20le%20Royaume-Uni%20de%20Grande-Bretagne%20et%20d%E2%80%99Irlande%20du%20Nord%20sur%20la%20reconnaissance%E2%80%A6%20%282021%29.md) | Accord du 1<sup>er</sup> juin 2021 entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord sur la reconnaissance mutuelle de leurs programmes relatifs aux opérateurs économiques agréés |  | 2021-09-01 | 2021-09-01 ([RO 2021 541](https://fedlex.data.admin.ch/eli/oc/2021/541)) |
 | [0.946.293.721](0.946.293.721%20Convention%20provisoire%20avec%20la%20Gr%C3%A8ce%20%28avec%20protocole%20add.%29.md) | Convention provisoire du 29 novembre 1926 entre la Suisse et la Grèce (avec protocole add.) |  | 1926-11-30 | 1960-01-01 ([RO 1961 15](https://fedlex.data.admin.ch/eli/oc/1961/15_15_15)) |
 | [0.946.293.721.1](0.946.293.721.1%20%C3%89change%20de%20notes%20avec%20la%20Gr%C3%A8ce%20concernant%20la%20convention%20provisoire%20de%20commerce%20%281947%29.md) | Échange de notes du 1<sup>er</sup> avril 1947 entre la Suisse et la Grèce concernant la convention provisoire de commerce du 29 novembre 1926 |  | 1947-04-01 | 1947-04-01 ([RO 63 371](https://fedlex.data.admin.ch/eli/oc/63/367_371_374)) |
 | [0.946.293.761](0.946.293.761%20Accord%20commercial%20avec%20la%20R%C3%A9publique%20du%20Guatemala%20%281955%29.md) | Accord commercial du 1<sup>er</sup> avril 1955 entre la Confédération Suisse et la République du Guatemala |  | 1955-04-11 | 1955-04-11 ([RO 1955 407](https://fedlex.data.admin.ch/eli/oc/1955/393_407_415)) |
