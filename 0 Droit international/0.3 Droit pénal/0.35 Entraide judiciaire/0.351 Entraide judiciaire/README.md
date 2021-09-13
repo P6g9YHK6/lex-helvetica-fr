@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Domaines
 
@@ -38,6 +38,7 @@
 | [0.351.941.6](0.351.941.6%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9gion%20administrative%20sp%C3%A9ciale%20de%20Hong%20Kong%20de%20la%20R%C3%A9publique%E2%80%A6%20%281999%29.md) | Accord du 15 mars 1999 entre le Conseil fédéral suisse et le Gouvernement de la Région administrative spéciale de Hong Kong de la République populaire de Chine concernant l'entraide judiciaire en matière pénale |  | 2002-10-16 | 2002-10-16 ([RO 2003 649](https://fedlex.data.admin.ch/eli/oc/2003/130)) |
 | [0.351.941.8](0.351.941.8%20Trait%C3%A9%20d%27extradition%20avec%20l%27Autriche-Hongrie%20%28avec%20prot.%20fin.%29.md) | Traité d'extradition du 10 mars 1896 entre la Confédération suisse et l'Autriche-Hongrie (avec prot. fin.) |  | 1897-02-28 | 1995-06-12 ([RO 1970 344](https://fedlex.data.admin.ch/eli/oc/1970/340_344_344)) |
 | [0.351.942.3](0.351.942.3%20%C3%89change%20de%20lettres%20avec%20l%27Inde%20concernant%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20%281989%29.md) | Échange de lettres du 20 février 1989 entre la Suisse et l'Inde concernant l'entraide judiciaire en matière pénale |  | 1989-02-20 | 1989-02-20 ([RO 1989 777](https://fedlex.data.admin.ch/eli/oc/1989/777_777_777)) |
+| [0.351.942.7](0.351.942.7%20Trait%C3%A9%20d%E2%80%99entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20la%20R%C3%A9publique%20d%E2%80%99Indon%C3%A9sie%20%282019%29.md) | Traité d’entraide judiciaire en matière pénale du 4 février 2019 entre la Confédération suisse et la République d’Indonésie |  | 2021-09-14 | 2021-09-14 ([RO 2021 489](https://fedlex.data.admin.ch/eli/oc/2021/489)) |
 | [0.351.945.41](0.351.945.41%20Accord%20avec%20l%27Italie%20en%20vue%20de%20compl%C3%A9ter%20la%20Convention%20europ%C3%A9enne%20d%27entraide%20judiciaire%E2%80%A6%20%281998%29.md) | Accord du 10 septembre 1998 entre la Suisse et l'Italie en vue de compléter la Convention européenne d'entraide judiciaire en matière pénale du 20 avril 1959 et d'en faciliter l'application |  | 2003-06-01 | 2003-06-01 ([RO 2001 1524](https://fedlex.data.admin.ch/eli/oc/2001/224)) |
 | [0.351.946.3](0.351.946.3%20D%C3%A9claration%20de%20r%C3%A9ciprocit%C3%A9%20avec%20le%20Japon%20concernant%20l%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20%281937%29.md) | Déclaration de réciprocité des 16 avril/12 mai 1937 entre la Suisse et le Japon concernant l'entraide judiciaire en matière pénale |  | 1937-05-12 | 1937-05-12 ([RO 53 635](https://fedlex.data.admin.ch/eli/oc/53/639_635_651)) |
 | [0.351.956.3](0.351.956.3%20Trait%C3%A9%20d%27entraide%20judiciaire%20en%20mati%C3%A8re%20p%C3%A9nale%20avec%20les%20%C3%89tats-Unis%20du%20Mexique%20%282005%29.md) | Traité d'entraide judiciaire en matière pénale du 11 novembre 2005 entre la Confédération Suisse et les États-Unis du Mexique |  | 2008-09-15 | 2008-09-15 ([RO 2008 4103](https://fedlex.data.admin.ch/eli/oc/2008/575)) |
