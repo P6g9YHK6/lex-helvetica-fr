@@ -26,7 +26,7 @@
 | [131.224.2](131.224.2%20Constitution%20du%20canton%20d%27Appenzell%20Rhodes-Int%C3%A9rieures.md) | Constitution du canton d'Appenzell Rhodes-Intérieures, du 24 novembre 1872 |  | 1873-04-27 | 2019-03-22 |
 | [131.225](131.225%20Constitution%20du%20Canton%20de%20Saint-Gall.md) | Constitution du Canton de Saint-Gall, du 10 juin 2001 |  | 2003-01-01 | 2010-06-08 |
 | [131.226](131.226%20Constitution%20du%20Canton%20des%20Grisons.md) | Constitution du Canton des Grisons, du 14 septembre 2003 |  | 2004-01-01 | 2016-09-27 |
-| [131.227](131.227%20Constitution%20du%20canton%20d%27Argovie.md) | Constitution du canton d'Argovie, du 25 juin 1980 |  | 1982-01-01 | 2019-09-16 |
+| [131.227](131.227%20Constitution%20du%20canton%20d%27Argovie.md) | Constitution du canton d'Argovie, du 25 juin 1980 |  | 1982-01-01 | 2021-09-21 |
 | [131.228](131.228%20Constitution%20du%20canton%20de%20Thurgovie.md) | Constitution du canton de Thurgovie, du 16 mars 1987 |  | 1990-01-01 | 2020-09-17 |
 | [131.229](131.229%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20du%20Tessin.md) | Constitution de la République et canton du Tessin, du 14 décembre 1997 |  | 1998-01-01 | 2020-03-11 |
 | [131.231](131.231%20Constitution%20du%20Canton%20de%20Vaud.md) | Constitution du Canton de Vaud, du 14 avril 2003 |  | 2003-04-14 | 2020-03-11 |
