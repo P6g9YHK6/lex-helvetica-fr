@@ -21,7 +21,7 @@
 | [131.221](131.221%20Constitution%20du%20canton%20de%20Soleure.md) | Constitution du canton de Soleure, du 8 juin 1986 |  | 1988-01-01 | 2016-03-03 |
 | [131.222.1](131.222.1%20Constitution%20du%20canton%20de%20B%C3%A2le-Ville.md) | Constitution du canton de Bâle-Ville, du 23 mars 2005 |  | 2006-07-13 | 2019-03-22 |
 | [131.222.2](131.222.2%20Constitution%20du%20canton%20de%20B%C3%A2le-Campagne.md) | Constitution du canton de Bâle-Campagne, du 17 mai 1984 |  | 1987-01-01 | 2019-09-16 |
-| [131.223](131.223%20Constitution%20du%20canton%20de%20Schaffhouse.md) | Constitution du canton de Schaffhouse, du 17 juin 2002 |  | 2003-01-01 | 2011-03-02 |
+| [131.223](131.223%20Constitution%20du%20canton%20de%20Schaffhouse.md) | Constitution du canton de Schaffhouse, du 17 juin 2002 |  | 2003-01-01 | 2021-09-21 |
 | [131.224.1](131.224.1%20Constitution%20du%20canton%20d%27Appenzell%20%28Rh.-Ext.%29.md) | Constitution du canton d'Appenzell (Rh.-Ext.), du 30 avril  1995 |  | 1996-05-01 | 2015-03-11 |
 | [131.224.2](131.224.2%20Constitution%20du%20canton%20d%27Appenzell%20Rhodes-Int%C3%A9rieures.md) | Constitution du canton d'Appenzell Rhodes-Intérieures, du 24 novembre 1872 |  | 1873-04-27 | 2019-03-22 |
 | [131.225](131.225%20Constitution%20du%20Canton%20de%20Saint-Gall.md) | Constitution du Canton de Saint-Gall, du 10 juin 2001 |  | 2003-01-01 | 2010-06-08 |
