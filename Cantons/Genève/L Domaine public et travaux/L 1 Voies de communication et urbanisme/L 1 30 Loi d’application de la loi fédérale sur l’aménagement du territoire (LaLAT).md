@@ -4,15 +4,13 @@ nr: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 short: "LaLAT"
 link: "https://www.lexfind.ch/fe/de/tol/31144"
-version_date: "2020-11-28"
+version_date: "2021-09-25"
 type: "Loi"
 in_force_since: "2005-06-28"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT) 
+# Loi d’application de la loi fédérale sur l’aménagement du territoire (LaLAT) 
 
 du 4 juin 1987
 
@@ -39,9 +37,7 @@ La présente loi règle la procédure d’élaboration :
 
 <sup>4</sup> Dans la mesure où une autre autorité n’est pas expressément désignée, le département du territoire<sup>(73)</sup> (ciaprès : département) est chargé de l’application de la présente loi.
 
-### Titre II<sup>(35)</sup> Planification directrice
-
-### Chapitre I<sup>(35)</sup> Plan directeur cantonal
+### Titre II<sup>(35)</sup> Planification directrice Chapitre I<sup>(35)</sup> Plan directeur cantonal 
 
 #### Art. 3<sup>(48)</sup> Elaboration et contenu du plan directeur cantonal <a id="art-3"></a>
 
@@ -56,8 +52,6 @@ La présente loi règle la procédure d’élaboration :
 <sup>3</sup> Le département établit une première synthèse de ces études et dégage des principes qui constituent le projet de concept de l'aménagement cantonal. Le projet de concept comporte, d'une part, des principes généraux pour l'organisation future du territoire cantonal ainsi que les objectifs retenus et, d'autre part, des principes particuliers pour chaque domaine d'étude. A cet effet, il tient compte des concepts et des planifications d’importance cantonale relevant de ces autres domaines. Les principes sont accompagnés de propositions de mesures d'application.
 
 ### Projet de schéma directeur cantonal
-
-silgeneve, 1
 
 <sup>4</sup> Se fondant sur le concept de l'aménagement cantonal et les études de base, le département établit des cartes et des fiches de mesures dont l'ensemble constitue le schéma directeur cantonal.
 
@@ -114,8 +108,6 @@ silgeneve, 1
 
 <sup>3</sup> Toutefois, si la modification est mineure, le Conseil d’Etat peut statuer sans suivre la procédure visée à l’alinéa 2. Il publie la décision dans la Feuille d’avis officielle et la communique pour approbation à l’office fédéral compétent.
 
-silgeneve, 2
-
 <sup>4</sup> Les autorités concernées peuvent toutefois exiger que la procédure complète soit suivie, si elles estiment la modification importante.
 
 #### Art. 7<sup>(48)</sup> Réexamen <a id="art-7"></a>
@@ -164,8 +156,6 @@ L’office fédéral compétent est tenu au courant de l’avancement des étude
 
 <sup>8</sup> Le plan directeur localisé adopté par une commune et approuvé par le Conseil d'Etat a force obligatoire pour ces autorités. Il ne produit aucun effet juridique à l’égard des particuliers, lesquels ne peuvent former aucun recours à son encontre, ni à titre principal, ni à titre préjudiciel.<sup>(48)</sup> Pour autant que cela soit compatible avec les exigences de l'aménagement cantonal, les autorités cantonales, lors de l'adoption des plans d'affectation du sol relevant de leur compétence, veillent à ne pas s'écarter sans motifs des orientations retenues par le plan directeur localisé.<sup>(45)</sup>
 
-silgeneve, 3
-
 ### Révision
 
 <sup>9</sup> Le plan directeur localisé peut être réexaminé et, si nécessaire, adapté selon la même procédure. Le plan directeur communal doit faire l’objet d’un nouvel examen au plus tard trois ans après l’approbation d’un nouveau plan directeur cantonal par le Conseil fédéral.
@@ -201,8 +191,6 @@ silgeneve, 3
 ##### Art. 12<sup>(1)</sup> Plans de zones <a id="art-12"></a>
 
 <sup>1</sup> Pour déterminer l’affectation du sol sur l’ensemble du territoire cantonal, celui-ci est réparti en zones, dont les périmètres sont fixés par des plans annexés à la présente loi.
-
-silgeneve, 4
 
 <sup>2</sup> Les zones instituées à l’alinéa 1 sont de 3 types :
 
@@ -251,8 +239,6 @@ En période de pénurie de logements, soit lorsque le taux de logements vacants 
 
 ##### Art. 13A<sup>(40)</sup> Réexamen d’un plan d’affectation du sol <a id="art-13a"></a>
 
-silgeneve, 5
-
 <sup>1</sup> Lorsque les circonstances se sont sensiblement modifiées, les plans d'affectation sont réexaminés et, si nécessaire, adaptés.
 
 <sup>2</sup> Tout propriétaire peut demander au Conseil d’Etat le réexamen d’un plan d’affectation du sol au sens de l'article 13, alinéa 1, lettres a et b, 10 ans au moins après son entrée en vigueur, une nouvelle demande ne pouvant être présentée, cas échéant, que 10 ans après le rejet de la précédente. La demande doit être accompagnée de la réponse du département à une demande de renseignement au sens de l’article 5, alinéa 4, de la loi sur les constructions et installations diverses, du 14 avril 1988 et être contresignée par la majorité, en surface et en nombre, des propriétaires et ayants droit des terrains directement concernés.
@@ -295,11 +281,9 @@ Les dispositions résultant des plans et règlements visés aux articles 12 et 1
 
 <sup>1</sup> Toute modification des limites des zones définies à l’article 12 est soumise à l’approbation du Grand Conseil conformément aux dispositions des articles 15A et 16.
 
-silgeneve, 6
-
 #### Compétence du Conseil d’Etat
 
-<sup>2</sup> Toutefois, le Conseil d'Etat est compétent pour délimiter des zones de gravières ou de décharges contrôlées pour matériaux inertes destinées exclusivement à accueillir des matériaux d'excavation non pollués au sens des articles 21A et 21B ou des plans localisés agricoles au sens de l'article 20, alinéa 4, ou des zones portant sur des surfaces de peu d'importance, mais au maximum de 1 000 m<sup>2</sup>. Dans cette dernière hypothèse, la procédure prévue pour l'adoption des plans localisés de quartier par l'article 6 de la loi générale sur les zones de développement, du 29 juin 1957, est applicable par analogie.<sup>(57)</sup>
+<sup>2</sup> Toutefois, le Conseil d’Etat est compétent pour délimiter des zones de gravières ou de décharges contrôlées pour matériaux inertes destinées exclusivement à accueillir des matériaux d’excavation non pollués au sens des articles 21A et 21B ou des plans localisés agricoles au sens de l’article 20, alinéa 5, ou des zones portant sur des surfaces de peu d’importance, mais au maximum de 1 000 m<sup>2</sup>. Dans cette dernière hypothèse, la procédure prévue pour l’adoption des plans localisés de quartier par l’article 6 de la loi générale sur les zones de développement, du 29 juin 1957, est applicable par analogie.<sup>(79)</sup>
 
 ##### Art. 15A<sup>(12)</sup> Proposition du Conseil d’Etat <a id="art-15a"></a>
 
@@ -339,9 +323,7 @@ Les propriétaires domiciliés à l’étranger, ceux dont l’adresse est incon
 
 #### Projet de loi
 
-<sup>5</sup> Au terme de la procédure prévue aux alinéas 1 et 4 ci-dessus, le Conseil d’Etat examine, en principe dans un délai de 4 mois, s’il entend saisir le Grand Conseil du projet et s’il y a lieu d’apporter des modifications à celuici pour tenir compte des observations recueillies et du préavis communal. Si ce dernier est négatif, le Conseil d’Etat procède au préalable à l’audition du conseil administratif ou du maire de la commune. Si le projet de modification des limites de zone résulte d’une demande du Grand Conseil, le Conseil d’Etat est tenu de déposer
-
-silgeneve, 7 un projet de loi. Le dépôt du projet de loi devant le Grand Conseil est ensuite annoncé par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune.<sup>(71)</sup>
+<sup>5</sup> Au terme de la procédure prévue aux alinéas 1 et 4 ci-dessus, le Conseil d’Etat examine, en principe dans un délai de 4 mois, s’il entend saisir le Grand Conseil du projet et s’il y a lieu d’apporter des modifications à celuici pour tenir compte des observations recueillies et du préavis communal. Si ce dernier est négatif, le Conseil d’Etat procède au préalable à l’audition du conseil administratif ou du maire de la commune. Si le projet de modification des limites de zone résulte d’une demande du Grand Conseil, le Conseil d’Etat est tenu de déposer un projet de loi. Le dépôt du projet de loi devant le Grand Conseil est ensuite annoncé par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune.<sup>(71)</sup>
 
 #### Opposition
 
@@ -388,9 +370,7 @@ En conformité de l’article 12, alinéa 2, lettre a, le territoire du canton e
 
 #### Zone ferroviaire
 
-<sup>5</sup> La zone ferroviaire est destinée aux installations, voies de chemin de fer, gares et activités liées à l’exploitation ferroviaire. La construction de bâtiments et d’installations qui ne sont pas liés à l’exploitation ferroviaire, notamment ceux situés en dessus des voies de chemin de fer, est subordonnée à l’adoption préalable d’un plan localisé de quartier au sens de l’article 3 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929. Dans cette hypothèse, et pour tenir compte du régime des zones
-
-silgeneve, 8 limitrophes au périmètre du plan localisé de quartier, ce dernier peut, toutefois, soumettre les constructions qu’il prévoit à l’application d’autres normes que celles applicables à la 3<sup>e</sup> zone.<sup>(17)</sup>
+<sup>5</sup> La zone ferroviaire est destinée aux installations, voies de chemin de fer, gares et activités liées à l’exploitation ferroviaire. La construction de bâtiments et d’installations qui ne sont pas liés à l’exploitation ferroviaire, notamment ceux situés en dessus des voies de chemin de fer, est subordonnée à l’adoption préalable d’un plan localisé de quartier au sens de l’article 3 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929. Dans cette hypothèse, et pour tenir compte du régime des zones limitrophes au périmètre du plan localisé de quartier, ce dernier peut, toutefois, soumettre les constructions qu’il prévoit à l’application d’autres normes que celles applicables à la 3<sup>e</sup> zone.<sup>(17)</sup>
 
 #### Zone aéroportuaire
 
@@ -418,19 +398,19 @@ silgeneve, 8 limitrophes au périmètre du plan localisé de quartier, ce dernie
 
 <sup>2</sup> La zone viticole protégée est comprise dans la zone agricole, conformément aux dispositions de la loi sur la viticulture, du 17 mars 2000. Elle est destinée à l’exploitation de la vigne, à l’exclusion de toute autre culture pérenne, ainsi qu’aux constructions et installations nécessaires à cette exploitation.<sup>(29)</sup>
 
-<sup>3</sup> Afin de garantir les surfaces d’assolement au sens de la législation fédérale sur l’aménagement du territoire, le département veille à ce que les terres propices à l’agriculture ne soient pas affectées à un usage autre que l’exploitation agricole ou horticole et, sur préavis de l’office cantonal de l'agriculture et de la nature<sup>(74)</sup>, prend les mesures de sauvegarde à cet effet.<sup>(69)</sup>
+<sup>3</sup> Afin de garantir les surfaces d’assolement au sens de la législation fédérale sur l’aménagement du territoire, le département veille à ce que les terres propices à l’agriculture ne soient pas affectées à un usage autre que l’exploitation agricole ou horticole et, sur préavis de l’office cantonal de l’agriculture et de la nature, prend les mesures de sauvegarde à cet effet.<sup>(79)</sup>
+
+<sup>4</sup> Le canton renonce à participer à tout échange intercantonal des surfaces d’assolement.<sup>(79)</sup>
 
 #### Plans localisés agricoles
 
-<sup>4</sup> A l’intérieur des secteurs de zone agricole désignés à cet effet par le plan directeur cantonal et selon les principes fixés par ce document, la délivrance d’autorisations de construire portant sur des constructions et installations excédant les limites du développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, est subordonnée à l’adoption préalable, par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.<sup>(57)</sup>
+<sup>5</sup> A l’intérieur des secteurs de zone agricole désignés à cet effet par le plan directeur cantonal et selon les principes fixés par ce document, la délivrance d’autorisations de construire portant sur des constructions et installations excédant les limites du développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, est subordonnée à l’adoption préalable, par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'édification de telles constructions et installations.<sup>(79)</sup>
 
-<sup>5</sup> Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, le département s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de l’office cantonal de l'agriculture et de la nature<sup>(74)</sup>, le département est tenu d’élaborer, dans les meilleurs délais suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.<sup>(69)</sup>
+<sup>6</sup> Saisi d'une demande d'autorisation de construire ayant pour objet la réalisation de constructions et installations excédant les limites d’un développement interne, au sens de l’article 16a, alinéa 3, de la loi fédérale, le département s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de l’office cantonal de l'agriculture et de la nature<sup>(74)</sup>, le département est tenu d’élaborer, dans les meilleurs délais suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.<sup>(79)</sup>
 
-<sup>6</sup> Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m<sup>2</sup>, le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces constructions et installations, en dérogeant au besoin aux normes de la 5<sup>e</sup> zone.<sup>(57)</sup>
+<sup>7</sup> Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m<sup>2</sup>, le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces constructions et installations, en dérogeant au besoin aux normes de la 5<sup>e</sup> zone.<sup>(79)</sup>
 
-<sup>7</sup> L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, pour l’adoption des
-
-silgeneve, 9 plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du maire ou du conseil administratif de la commune concernée. La commune doit communiquer son préavis dans un délai de 30 jours à compter de la réception des observations qui lui sont transmises par le département dès l’issue de l’enquête publique. Le silence de la commune vaut approbation sans réserve.<sup>(57)</sup>
+<sup>8</sup> L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, pour l’adoption des plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du maire ou du conseil administratif de la commune concernée. La commune doit communiquer son préavis dans un délai de 30 jours à compter de la réception des observations qui lui sont transmises par le département dès l’issue de l’enquête publique. Le silence de la commune vaut approbation sans réserve.<sup>(79)</sup>
 
 ##### Art. 21<sup>(1)</sup> Constructions <a id="art-21"></a>
 
@@ -479,8 +459,6 @@ Les zones de décharges contrôlées pour matériaux inertes accueillant exclusi
 <sup>1</sup> La zone de verdure comprend les terrains ouverts à l’usage public et destinés au délassement, ainsi que les cimetières.
 
 <sup>2</sup> Les constructions, installations et défrichements sont interdits s’ils ne servent l’aménagement de lieux de délassement de plein air, respectivement de cimetières.
-
-silgeneve, 10
 
 <sup>3</sup> Toutefois, si la destination principale est respectée, le département<sup>(43)</sup> peut exceptionnellement, après consultation de la commission d’urbanisme, autoriser des constructions d’utilité publique dont l’emplacement est imposé par leur destination, et des exploitations agricoles.
 
@@ -541,8 +519,6 @@ Les activités accessoires non agricoles hors de la zone à bâtir sont autoris�
 
 ##### Art. 27C<sup>(36)</sup> Constructions et installations existantes sises hors de la zone à bâtir et devenues non conformes à l’affectation de la zone  <a id="art-27c"></a>
 
-silgeneve, 11
-
 <sup>1</sup> Le département<sup>(43)</sup> peut autoriser la rénovation, la transformation partielle, l’agrandissement mesuré ou la reconstruction de constructions ou installations qui ont été érigées ou transformées conformément au droit matériel en vigueur à l’époque, mais qui sont devenues contraires à l’affectation de la zone à la suite d’une modification de la législation ou des plans d’affectation du sol, dans les limites des articles 24c et 37a de la loi fédérale et 41 à 43 de l'ordonnance fédérale et aux conditions fixées par ces dispositions.
 
 <sup>2</sup> Les constructions visées à l’article 43 de l’ordonnance fédérale sont régies par les normes de la 4<sup>e</sup> zone. Les autres constructions existantes sont régies par les normes de la 5<sup>e</sup> zone.
@@ -591,7 +567,7 @@ Les zones de la Vieille-Ville et du secteur sud des anciennes fortifications, du
 
 ##### Art. 30<sup>(59)</sup> Zones de développement <a id="art-30"></a>
 
-silgeneve, 12 Les zones de développement sont régies, selon leur affectation, par la loi générale sur les zones de développement, du 29 juin 1957, et par la loi générale sur les zones de développement industriel ou d’activités mixtes, du 13 décembre 1984.
+Les zones de développement sont régies, selon leur affectation, par la loi générale sur les zones de développement, du 29 juin 1957, et par la loi générale sur les zones de développement industriel ou d’activités mixtes, du 13 décembre 1984.
 
 ##### Art. 30A<sup>(11)</sup> Zone de développement affectée à l’équipement public <a id="art-30a"></a>
 
@@ -632,8 +608,6 @@ Si l’avis et la copie de l’acte visés à l’alinéa 1 parviennent au Conse
 - b)  soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 - c)  soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle ou, à défaut, d’acceptation de cette offre;
 - d)  sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933.
-
-silgeneve, 13
 
 #### Remboursement des frais
 
@@ -692,9 +666,7 @@ Les avantages et les inconvénients décrits aux articles 30E et 30F résultant 
 
 <sup>1</sup> La plus-value équivaut à la différence de la valeur du bien-fonds, considérée avant et après l’adoption de la mesure d’aménagement au sens de l’article 30E. Elle est calculée sur la base des éléments déterminants existant au moment où la mesure d’aménagement est adoptée.
 
-<sup>2</sup> Avant la mesure d’aménagement, la valeur du bien-fonds est égale au prix payé pour l’acquisition du bien augmenté des impenses ou, à défaut de prix, à sa valeur vénale.<sup>(76)</sup>
-
-silgeneve, 14
+<sup>2</sup> Avant la mesure d’aménagement, la valeur du bien-fonds agricole est calculée en fonction du prix moyen de terrain agricole au m<sup>2</sup> pour la même région au cours des 5 dernières années.<sup>(79)</sup>
 
 <sup>3</sup> Après la mesure d’aménagement, la valeur du bien-fonds pour les zones à bâtir ordinaires tient notamment compte de l’affectation et de l’indice d’utilisation du sol. Pour les zones de développement, elle tient compte des normes généralement appliquées dans les plans financiers, au titre des conditions particulières applicables aux projets de construction au sens de l’article 2, alinéa 1, lettre b, de la loi générale sur les zones de développement, du 29 juin 1957.<sup>(76)</sup>
 
@@ -741,8 +713,6 @@ La créance découlant de la taxe est exigible lors de l’aliénation du terrai
 <sup>1</sup> Les bordereaux relatifs au paiement des taxes, établis en application de l’article 30J, sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. Le recouvrement est poursuivi à la requête du département chargé des finances, conformément aux dispositions de ladite loi.<sup>(76)</sup>
 
 <sup>2</sup> Les dispositions de l'article 86A de la loi générale sur les contributions publiques, du 9 novembre 1887, sont, le cas échéant, applicables au recouvrement de la taxe.
-
-silgeneve, 15
 
 <sup>3</sup> Le paiement de la taxe prévue au présent titre constitue, le cas échéant, une impense déductible au sens de l'article 82, alinéa 8, de la loi générale sur les contributions publiques, du 9 novembre 1887, et son acquittement ne dispense pas l’aliénateur ou ses ayants cause de tous autres impôts prévus par cette loi.
 
@@ -796,8 +766,6 @@ Le Conseil d’Etat est chargé, au fur et à mesure des besoins, d’établir e
 
 <sup>6</sup> Le recours contre les plans d’utilisation du sol et leurs règlements d’application est régi par l’article 15F de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929.
 
-silgeneve, 16
-
 ##### Art. 35A<sup>(56)</sup> Demandes d'indemnité <a id="art-35a"></a>
 
 Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées au Tribunal administratif de première instance, siégeant dans la composition prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933<sup>(61)</sup>, dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement considérée. Une transaction judiciaire peut intervenir pendant la procédure à tous les stades de celle-ci.
@@ -828,34 +796,24 @@ Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30
 
 Modifications et commentaire :
 
-- 1. n. : chap. III du titre III (18-27), 18.09.1987 26.11.1987 chap. IV du titre III, 28, chap. V du titre III, 29, chap. VI du titre III, 30, titre IV, 31, titre V (32-33); n.t. : 12
+- 1. n. : chap. III du titre III, 18, 19, 20, 21, 22, 18.09.1987 26.11.1987 23, 24, 25, 26, 27, chap. IV du titre III, 28, chap. V du titre III, 29, chap. VI du titre III, 30, titre IV, 31, titre V, 32, 33; n.t. : 12
 - 2. n.t. : 19/3 22.01.1988 19.03.1988
-- 3. n. : 34; 14.04.1988 11.06.1988 n.t. : 13/1, 14, 17/1, 19/2b, 29/c-f, 32,
-
-## titre V
-
+- 3. n. : 34; 14.04.1988 11.06.1988 n.t. : 13/1, 14, 17/1, 19/2b, 29/c, 29/d, 29/e, 29/f, 32, titre V
 - a. ad 32/1 : plans à disposition au service des plans de zones et de l’information du département de l’aménagement, de l’équipement et du logement
 - 4. n. : 29/h 27.01.1989 01.04.1989
-- 5. n. : 22/2-3 05.10.1989 02.12.1989
+- 5. n. : 22/2, 22/3 05.10.1989 02.12.1989
 - 6. n. : 26A; n.t. : 22/1; a. : 26/3 05.10.1989 02.12.1989
 - 7. n.t. : dénomination du département 25.01.1990 24.03.1990 (20/3)
-- 8. n.t. : 17/2 14.09.1990 10.11.1990
-- 9. n. : 29/i 04.12.1992 27.02.1993
-- 10. n.t. : 22/1 15.01.1993 13.03.1993
-- 11. n. : 30A-30B; a. : 19/6 11.02.1993 17.04.1993
-- 12. n. : 15A; n.t. : 15, 16/1, 16/4, 16/6 29.04.1993 26.06.1993
 
-silgeneve, 17 13. n. : 19/6; n.t. : 19/1-2 17.09.1993 13.11.1993 14. n.t. : 22/3 18.02.1994 23.04.1994 15. n.t. : dénomination du département (2/4, 28.04.1994 25.06.1994 4/2a, 34) 16. n.t. : 22/1-2 23.06.1994 13.08.1994 17. n. : (d. : 19/5-6 >> 19/6-7) 19/5; n.t. : 21.10.1994 17.12.1994 24/4 18. n.t. : 28 21.10.1994 01.04.1995 19. n.t. : 19/3 24.03.1995 20.05.1995 20. n.t. : 19/2 24.03.1995 20.05.1995 21. n.t. : 22/2 24.03.1995 20.05.1995 22. n. : 29/j 04.05.1995 01.07.1995 23. n. : 3/3; n.t. : 3/1, 13 02.10.1997 01.01.1998 24. n. : 16/7, 35; n.t. : 13, 34 23.01.1998 21.03.1998 25. n. : 13/1h, 13/2; n.t. : 13/1e 04.12.1998 06.02.1999 26. n.t. : 23/1-2; a. : 23/3-4 20.05.1999 15.11.1999 27. n.t. : 16/5, 30B/8, 35/3 11.06.1999 01.01.2000 28. n. : 13/I, 15/2, 20/4; n.t. : 35/1 28.10.1999 01.01.2000 29. n.t. : 20/2 17.03.2000 13.05.2000 30. n. : 15A/5; n.t. : 15A/1, 16/1, 16/4 31.08.2000 28.10.2000 31. n. : 13/3 30.08.2001 27.10.2001 32. n. : 13/1j 22.03.2002 18.05.2002 33. n. : 11A; a. : 13/2 30.05.2002 27.07.2002 34. n. : 13/1k, 29/2-4 15.11.2002 11.01.2003 35. n. : chap. I-II du titre II, 11bis, 36; 29.11.2002 25.01.2003 n.t. : titre II 36. n. : 2° cons., 27A-27D; 28.03.2003 24.05.2003 n.t. : 22/1, 26, 27;
+8\. n.t. : 17/2 14.09.1990 10.11.1990 9. n. : 29/i 04.12.1992 27.02.1993 10. n.t. : 22/1 15.01.1993 13.03.1993 11. n. : 30A, 30B; a. : 19/6 11.02.1993 17.04.1993 12. n. : 15A; n.t. : 15, 16/1, 16/4, 16/6 29.04.1993 26.06.1993 13. n. : 19/6; n.t. : 19/1, 19/2 17.09.1993 13.11.1993 14. n.t. : 22/3 18.02.1994 23.04.1994 15. n.t. : dénomination du département (2/4, 28.04.1994 25.06.1994 4/2a, 34) 16. n.t. : 22/1, 22/2 23.06.1994 13.08.1994 17. n. : (d. : 19/5-6 >> 19/6-7) 19/5; 21.10.1994 17.12.1994 n.t. : 24/4 18. n.t. : 28 21.10.1994 01.04.1995 19. n.t. : 19/3 24.03.1995 20.05.1995 20. n.t. : 19/2 24.03.1995 20.05.1995 21. n.t. : 22/2 24.03.1995 20.05.1995 22. n. : 29/j 04.05.1995 01.07.1995 23. n. : 3/3; n.t. : 3/1, 13 02.10.1997 01.01.1998 24. n. : 16/7, 35; n.t. : 13, 34 23.01.1998 21.03.1998 25. n. : 13/1h, 13/2; n.t. : 13/1e 04.12.1998 06.02.1999 26. n.t. : 23/1, 23/2; a. : 23/3, 23/4 20.05.1999 15.11.1999 27. n.t. : 16/5, 30B/8, 35/3 11.06.1999 01.01.2000 28. n. : 13/I, 15/2, 20/4; n.t. : 35/1 28.10.1999 01.01.2000 29. n.t. : 20/2 17.03.2000 13.05.2000 30. n. : 15A/5; n.t. : 15A/1, 16/1, 16/4 31.08.2000 28.10.2000 31. n. : 13/3 30.08.2001 27.10.2001 32. n. : 13/1j 22.03.2002 18.05.2002 33. n. : 11A; a. : 13/2 30.05.2002 27.07.2002 34. n. : 13/1k, 29/2, 29/3, 29/4 15.11.2002 11.01.2003 35. n. : chap. I du titre II, chap. II du titre II, 29.11.2002 25.01.2003 11bis, 36; n.t. : titre II 36. n. : 2°cons., 27A, 27B, 27C, 27D; 28.03.2003 24.05.2003 n.t. : 22/1, 26, 27;
 
 - a. : 26A
 
-37\. n. : 13/1l, 20/1c, 20/5-9; n.t. : 15/2 28.03.2003 24.05.2003 38. n. : (d. : section 3-5 du chap. III du titre III 27.06.2003 23.08.2003 >> section 4-6 du chap. III du titre III) section 3 du chap. III du titre III 39. n. : 29/k 05.12.2003 31.01.2004 40. n. : 13A-13B; n.t. : 34; a. : 17 01.04.2004 29.05.2004 41. a. : 27D/2d 24.09.2004 30.11.2004 42. n.t. : 13/1e 28.04.2005 28.06.2005 43. n.t. : rectification selon 7C/1, B 2 05 (2, 30.05.2006 30.05.2006 4, 11A, 12, 13B, 20, 21, 24, 26, 27C, 27D, 31, 34) 44. a. : 20/9 09.06.2006 29.08.2006 45. n.t. : 11bis/8 18.09.2008 01.01.2009 46. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (20/3, 20/6) 47. n. : (d. : 4/2-3 >> 4/3-4) 4/2, 4/5; n.t. : 4/3 20.02.2009 28.04.2009 48. n.t. : 3, 4/1, 5, 6, 7, 8, 10/8 phr. 2, 03.04.2009 09.06.2009 11/1 phr. 2;
+37\. n. : 13/1l, 20/1c, 20/5, 20/6, 20/7, 20/8, 28.03.2003 24.05.2003 20/9; n.t. : 15/2 38. n. : (d. : section 3-5 du chap. III du titre III 27.06.2003 23.08.2003 >> section 4-6 du chap. III du titre III) section 3 du chap. III du titre III 39. n. : 29/k 05.12.2003 31.01.2004 40. n. : 13A, 13B; n.t. : 34; a. : 17 01.04.2004 29.05.2004 41. a. : 27D/2d 24.09.2004 30.11.2004 42. n.t. : 13/1e 28.04.2005 28.06.2005 43. n.t. : rectification selon 7C/1, B 2 05 (2, 30.05.2006 30.05.2006 4, 11A, 12, 13B, 20, 21, 24, 26, 27C, 27D, 31, 34) 44. a. : 20/9 09.06.2006 29.08.2006 45. n.t. : 11bis/8 18.09.2008 01.01.2009 46. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (20/3, 20/6) 47. n. : (d. : 4/2-3 >> 4/3-4) 4/2, 4/5; n.t. : 4/3 20.02.2009 28.04.2009 48. n.t. : 3, 4/1, 5, 6, 7, 8, 10/8 phr. 2, 03.04.2009 09.06.2009 11/1 phr. 2;
 
 - a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 
-49\. n.t. : 15/2 18.09.2009 24.11.2009 50. n.t. : rectification selon 7C/1, B 2 05 (2/4) 18.05.2010 18.05.2010 51. n. : titre IIIA, 30C, 30D, 30E, 30F, 30G, 01.07.2010 01.01.2011 30H, 30I, 30J, 30K, 30L, 30M, 30N, 30O, 34/2, 35A, 36/2, 36/3 52. n.t. : 4/3 phr. 1 02.07.2010 31.08.2010 53. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (13A/4, 30B/8, 35/1)
-
-silgeneve, 18 54. n. : 10/11, 13/1m 23.06.2011 30.08.2011 55. n.t. : rectification selon 7C/1, B 2 05 06.09.2011 06.09.2011 (34/2) 56. n.t. : rectification selon 216A/3a, B 1 01 22.09.2011 27.09.2011 (35A) 57. n. : 13/1n, section 2A du chap. III du 13.10.2011 07.11.2012 titre III, 21A, 21B; n.t. : 15/2;
+49\. n.t. : 15/2 18.09.2009 24.11.2009 50. n.t. : rectification selon 7C/1, B 2 05 (2/4) 18.05.2010 18.05.2010 51. n. : titre IIIA, 30C, 30D, 30E, 30F, 30G, 01.07.2010 01.01.2011 30H, 30I, 30J, 30K, 30L, 30M, 30N, 30O, 34/2, 35A, 36/2, 36/3 52. n.t. : 4/3 phr. 1 02.07.2010 31.08.2010 53. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (13A/4, 30B/8, 35/1) 54. n. : 10/11, 13/1m 23.06.2011 30.08.2011 55. n.t. : rectification selon 7C/1, B 2 05 06.09.2011 06.09.2011 (34/2) 56. n.t. : rectification selon 216A/3a, B 1 01 22.09.2011 27.09.2011 (35A) 57. n. : 13/1n, section 2A du chap. III du 13.10.2011 07.11.2012 titre III, 21A, 21B; n.t. : 15/2;
 
 - a. : 20/4 (d. : 20/5-8 >> 20/4-7)
 
@@ -863,6 +821,4 @@ silgeneve, 18 54. n. : 10/11, 13/1m 23.06.2011 30.08.2011 55. n.t. : rectificati
 
 - a. : 30D/3 (d. : 30D/4 >> 30D/3)
 
-77\. n. : 12A 24.11.2019 21.12.2019 78. n.t. : 10/3 01.10.2020 28.11.2020
-
-silgeneve, 19
+77\. n. : 12A 24.11.2019 21.12.2019 78. n.t. : 10/3 01.10.2020 28.11.2020 79. n. : (d. : 20/4-7 >> 20/5-8) 20/4; 01.07.2021 25.09.2021 n.t. : 15/2, 20/3, 30H/2

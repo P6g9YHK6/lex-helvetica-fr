@@ -4,15 +4,13 @@ nr: "B 5 22"
 title: "Loi instituant la Caisse de prévoyance de l'Etat de Genève"
 short: "LCPEG"
 link: "https://www.lexfind.ch/fe/de/tol/31923"
-version_date: "2020-01-01"
+version_date: "2021-09-25"
 type: "Loi"
 in_force_since: "2013-03-23"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG) 
+# Loi instituant la Caisse de prévoyance de l'Etat de Genève (LCPEG) 
 
 du 14 septembre 2012
 
@@ -68,8 +66,6 @@ Les employeurs affiliés sont :
 - d)  la Caisse;
 - e)  les institutions externes affiliées conventionnellement ou de par la loi.
 
-silgeneve, 1
-
 ### Art. 8 Institutions externes et convention d'affiliation <a id="art-8"></a>
 
 <sup>1</sup> Les institutions externes sont les personnes morales de droit public ou de droit privé, affiliées à la Caisse par convention.
@@ -110,7 +106,7 @@ silgeneve, 1
 
 <sup>2</sup> La loi ou le règlement de la Caisse définit les catégories de personnes qui, pour des motifs particuliers, sont admises ou exclues de l'assurance, notamment en raison d'un engagement pour une durée limitée dans le temps.
 
-<sup>3</sup> La Caisse ne pratique pas l'assurance facultative prévue par la loi fédérale.
+<sup>3</sup> La Caisse ne pratique pas l’assurance facultative au sens des articles 44 à 47 de la loi fédérale. La Caisse définit les conditions du maintien d’assurance selon l’article 47a de la loi fédérale.<sup>(5)</sup>
 
 ### Art. 12 Membres pensionnés <a id="art-12"></a>
 
@@ -132,8 +128,6 @@ Les retraités et les invalides ont la qualité de membres pensionnés.
 ### Art. 14 Début et fin de l'assurance <a id="art-14"></a>
 
 <sup>1</sup> L'assurance commence en même temps que les rapports de service. La date d'entrée est fixée au premier jour du mois, même si l'entrée a lieu en cours de mois.
-
-silgeneve, 2
 
 <sup>2</sup> Les membres salariés âgés de plus de 20 ans révolus sont assurés pour la retraite et contre les risques de décès et d'invalidité. Auparavant, l'assurance s'étend uniquement à la couverture des risques de décès et d'invalidité.
 
@@ -199,8 +193,6 @@ La Caisse fixe les dispositions générales, communes et particulières s'appliq
 
 <sup>1</sup> Pour les membres salariés exerçant une activité à pénibilité physique, l’âge pivot est inférieur de 3 ans à l’âge pivot ordinaire pour la retraite.
 
-silgeneve, 3
-
 <sup>2</sup> La pénibilité physique concerne exclusivement les membres salariés de la classe 4 à la classe 17 y comprise de l'échelle des traitements selon la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973.<sup>(1)</sup>
 
 <sup>3</sup> La pénibilité physique s'apprécie en fonction des critères de sollicitation physique, d'influences environnementales et de temps de travail irrégulier. Ces critères sont mesurés selon une méthodologie reconnue d'évaluation des fonctions mise en œuvre par l'office du personnel de l'Etat.<sup>(1)</sup>
@@ -248,9 +240,7 @@ La Caisse est alimentée par :
 
 <sup>3</sup> A cette fin et dans les limites de l’alinéa 5 du présent article, l’Etat de Genève cède à la Caisse, à sa demande, des terrains constructibles ou des droits à bâtir. Les apports de terrains ou de droits à bâtir valent remboursement du prêt prévu par l’article 72 de la présente loi, à due concurrence. Les terrains situés dans le secteur Praille-Acacias-Vernets (PAV) et destinés au logement (hors HBM) sont en priorité utilisés dans ce but, une fois rendus disponibles pour la construction de logements, sous réserve des terrains et des droits à bâtir que l’Etat souhaite attribuer à des maîtres d’ouvrage d’utilité publique ou équivalents. La loi générale sur les zones de développement, du 29 juin 1957, la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, les lois de modification des limites de zone des secteurs concernés et les autres lois cantonales ainsi que le droit fédéral demeurent réservés.
 
-<sup>4</sup> Si la cession a lieu par l’intermédiaire de la Fondation PAV ou de toute entité publique, celle-ci peut transférer à la Caisse les charges, impenses et frais résultant de son activité. Dans ce cas, le transfert peut avoir lieu à
-
-silgeneve, 4 titre onéreux, à la valeur inscrite au bilan de l’Etat. Cette valeur et ces charges, impenses et frais viennent en déduction de la valeur nette valant remboursement du prêt prévu à l’article 72, alinéa 1, de la présente loi.
+<sup>4</sup> Si la cession a lieu par l’intermédiaire de la Fondation PAV ou de toute entité publique, celle-ci peut transférer à la Caisse les charges, impenses et frais résultant de son activité. Dans ce cas, le transfert peut avoir lieu à titre onéreux, à la valeur inscrite au bilan de l’Etat. Cette valeur et ces charges, impenses et frais viennent en déduction de la valeur nette valant remboursement du prêt prévu à l’article 72, alinéa 1, de la présente loi.
 
 <sup>5</sup> Tant qu’il n’existe pas suffisamment de terrains constructibles ou de droits à bâtir pour atteindre la capitalisation nécessaire selon les alinéas 1 et 2 du présent article et l’article 70 de la présente loi, ou si la part de l’immobilier dans la fortune globale de la Caisse dépasse 45%, toujours dans le respect de l’article 71, alinéa 1, de la loi fédérale, l’Etat de Genève procède à la capitalisation sous forme d’apport en espèces, dans la mesure et les modalités des articles 70 et 72 de la présente loi. Si de tels terrains ou droits à bâtir se libèrent ensuite, ils sont, en principe, proposés à la Caisse en remboursement du prêt prévu à l’article 72 de la présente loi, aux conditions de cet article et de l’alinéa 4 du présent article.
 
@@ -299,8 +289,6 @@ La Caisse est tenue d’atteindre un taux de couverture d'au minimum :
 - e)  72% d’ici au 1<sup>er</sup> janvier 2040;
 - f)   76% d’ici au 1<sup>er</sup> janvier 2045.
 
-silgeneve, 5
-
 #### Art. 29 Mesures en cas de découvert temporaire <a id="art-29"></a>
 
 <sup>1</sup> La Caisse est en découvert temporaire lorsque la fortune de prévoyance est inférieure aux provisions actuarielles devant être financées par capitalisation au sens de l’article 25, alinéa 2, lettres a et b, à l'échéance d'un exercice annuel ou lorsque les taux de couverture fixés par l'article 28A ne sont pas atteints.
@@ -348,8 +336,6 @@ silgeneve, 5
 #### Art. 32 Rappels de cotisations <a id="art-32"></a>
 
 <sup>1</sup> Les membres salariés peuvent effectuer, à leur charge, un rappel de cotisations total ou partiel en cas d’augmentation du traitement déterminant résultant d’un changement de classe ou d'une réévaluation de la fonction.
-
-silgeneve, 6
 
 <sup>2</sup> En l’absence de versement d’un rappel ou en cas d’un versement de rappel partiel, la durée d’assurance acquise est réduite proportionnellement sur la base d’un calcul actuariel.
 
@@ -401,8 +387,6 @@ silgeneve, 6
 
 La fortune de la Caisse est placée de manière à garantir la sécurité des placements, à obtenir un rendement correspondant au moins au taux technique ainsi qu'une répartition appropriée des risques et la couverture des besoins prévisibles en liquidités.
 
-silgeneve, 7
-
 #### Art. 37 Comptabilité <a id="art-37"></a>
 
 <sup>1</sup> La Caisse établit un rapport annuel de gestion, avec les comptes annuels qui se composent du bilan, du compte d'exploitation et de l'annexe, ainsi qu'avec le rapport de l'organe de révision. Ils contiennent les chiffres de l'exercice précédent.
@@ -426,14 +410,11 @@ Les membres salariés et pensionnés participent à la gestion et à l'administr
 - a)  groupe A : enseignement;
 - b)  groupe B : administration;
 - c)  groupe C : établissements publics médicaux et employeurs analogues;
-- d)  groupe D : cadres;
-- e)  groupe E : pensionnés.
+- d)  groupe D : pensionnés.<sup>(4)</sup>
 
 <sup>2</sup> Les membres salariés des institutions externes sont répartis dans les groupes en fonction de la nature de leur activité professionnelle.
 
-<sup>3</sup> Sont considérés comme cadres les cadres intermédiaires ayant une responsabilité d'encadrement du personnel et les cadres supérieurs.
-
-<sup>4</sup> La Caisse règle les modalités d'attribution à un groupe dans les cas particuliers.
+<sup>3</sup> La Caisse règle les modalités d'attribution à un groupe dans les cas particuliers.<sup>(4)</sup>
 
 ### Section 2 Organisation de la Caisse
 
@@ -451,15 +432,13 @@ Les fonctions de délégué, de membre du comité et de membre de l'administrati
 
 ### Section 3 Comité
 
-#### Art. 42 Composition <a id="art-42"></a>
+#### Art. 42<sup>(</sup><sup>4)</sup> Composition <a id="art-42"></a>
 
-<sup>1</sup> Le comité est composé de 20 membres, dont 1 pensionné.
+<sup>1</sup> Le comité est composé de 22 membres, dont 2 pensionnés ayant voix consultative.
 
 <sup>2</sup> Membres salariés et employeurs ont chacun le droit de désigner 10 représentants au comité.
 
-<sup>3</sup> L’assemblée des délégués désigne le représentant des pensionnés.
-
-<sup>4</sup> La Caisse fixe la durée du mandat de membre et les modalités de son remplacement en cas de démission.
+<sup>3</sup> La Caisse fixe la durée du mandat de membre et les modalités de son remplacement en cas de démission.
 
 #### Art. 43 Représentants des membres salariés <a id="art-43"></a>
 
@@ -473,9 +452,11 @@ Les fonctions de délégué, de membre du comité et de membre de l'administrati
 
 Le Conseil d'Etat désigne les représentants des employeurs.
 
-#### Art. 45 Présidence et vice-présidence <a id="art-45"></a>
+#### Art. 44A<sup>(</sup><sup>4)</sup> Représentant des pensionnés <a id="art-44a"></a>
 
-silgeneve, 8
+Les représentants du groupe D à l’assemblée des délégués élisent les représentants des pensionnés au comité.
+
+#### Art. 45 Présidence et vice-présidence <a id="art-45"></a>
 
 <sup>1</sup> Le comité est présidé en alternance par un membre du comité représentant l'employeur Etat de Genève ou par un membre du comité représentant les membres salariés. Le changement intervient à mi-législature.
 
@@ -506,7 +487,7 @@ silgeneve, 8
 - o)  définir les conditions applicables au rachat de prestations;
 - p)  fixer l’indemnité appropriée à verser à ses membres pour l’accomplissement de leur mandat;
 - q)  garantir la formation initiale et la formation continue de ses membres;
-- r)   désigner les personnes qui ont le pouvoir de représentation de la Caisse, avec signature collective à deux;
+- r)  désigner les personnes qui ont le pouvoir de représentation de la Caisse, avec signature collective à deux;
 - s)  procéder à l’inscription de la Caisse au registre du commerce;
 - t)   publier les rémunérations de ses organes dans son rapport annuel;
 - u)  intervenir dans les cas de détresse;
@@ -528,7 +509,7 @@ silgeneve, 8
 
 <sup>1</sup> L'assemblée des délégués est élue périodiquement, au même rythme que le comité.
 
-<sup>2</sup> Elle compte 200 membres, dont au maximum 40 représentants des pensionnés.
+<sup>2</sup> Elle compte 100 membres, dont au maximum 20 représentants des pensionnés.<sup>(4)</sup>
 
 <sup>3</sup> Les sièges sont répartis entre les groupes selon le système de la représentation proportionnelle.
 
@@ -542,8 +523,6 @@ silgeneve, 8
 
 <sup>8</sup> Les procédures électorales sont fixées par le comité.
 
-silgeneve, 9
-
 #### Art. 49 Compétence <a id="art-49"></a>
 
 <sup>1</sup> L'assemblée des délégués a les compétences suivantes :
@@ -555,7 +534,7 @@ silgeneve, 9
 - e)  débattre de la politique générale des placements;
 - f)   être informée du rapport et des comptes annuels;
 - g)  élire les représentants des membres salariés au comité, chaque groupe constituant un cercle électoral;
-- h)  élire les représentants des membres pensionnés rattachés à la délégation des membres salariés au comité.
+- h)  élire les représentants des membres pensionnés au comité, le groupe D constituant le cercle électoral, à l’exclusion des autres groupes.<sup>(4)</sup>
 
 <sup>2</sup> L'assemblée peut en tout temps nommer une commission chargée de l'étude d'un problème particulier; cette commission lui fait rapport dans un délai imparti.
 
@@ -605,8 +584,6 @@ L'expert exécute les tâches qui lui sont dévolues par la loi. Il est notammen
 
 <sup>2</sup> Les règles de récusation selon la loi sur la procédure administrative, du 12 septembre 1985, sont applicables par analogie aux membres du comité et de l'administration.
 
-silgeneve, 10
-
 <sup>3</sup> Si la Caisse passe des actes juridiques avec des personnes proches, ceux-ci doivent se conformer aux conditions usuelles du marché, garantir les intérêts de la Caisse et doivent être annoncés à l'organe de révision dans le cadre du contrôle des comptes annuels.
 
 ## Chapitre X Secret de fonction et responsabilité
@@ -654,8 +631,6 @@ La Caisse est créée avec effet au 1<sup>er</sup> mars 2013.
 <sup>3</sup> La fusion entraîne la dissolution de la CIA et de la CEH.
 
 ### Art. 61 Institutions externes et résiliation extraordinaire d'affiliation <a id="art-61"></a>
-
-silgeneve, 11
 
 <sup>1</sup> La CIA et la CEH procèdent à l'annonce préalable en vertu de l'article 53f de la loi fédérale, au plus tard le 30 juin 2013.
 
@@ -715,9 +690,6 @@ Sont abrogées au 1<sup>er</sup> janvier 2014 :
 <sup>1</sup> La cotisation prélevée sur le traitement cotisant du cercle collectif des personnes assurées antérieurement par la CIA est augmentée progressivement selon le calendrier suivant :
 
 - a)  dès le 1<sup>er</sup> janvier 2014 : 23,4%;
-
-silgeneve, 12
-
 - b)  dès le 1<sup>er</sup> janvier 2015 : 24,8%;
 - c)  dès le 1<sup>er</sup> janvier 2016 : 26%;
 - d)  dès le 1<sup>er</sup> janvier 2017 : 27%.
@@ -770,8 +742,6 @@ Le Conseil d’Etat peut, en cas de besoin, modifier par voie d’arrêté les d
 
 <sup>2</sup> Le prêt est remboursé sur une durée maximale de 40 ans, en priorité et dès que possible par des apports en nature destinés à la construction de logements, aux conditions de l’article 25A, alinéas 3 à 5. Les compétences du comité de la Caisse sont réservées. Si la part de l’immobilier dans la fortune globale de la Caisse dépasse 45% ou si le taux de vacance des logements, dans toutes les catégories de logements jusqu’à 7 pièces dans le canton est supérieur à 2%, le remboursement s’effectue par d’autres apports en nature ou des apports en espèces.
 
-silgeneve, 13
-
 <sup>3</sup> Le taux d’intérêt du prêt est fixé conformément aux exigences du droit fédéral mais au minimum au taux d’intérêt technique de la Caisse à la date d’entrée en vigueur de la loi modifiant la loi instituant la Caisse de prévoyance de l’Etat de Genève, du 14 décembre 2018.
 
 <sup>4</sup> Les intérêts sont dus dès la date d’entrée en vigueur de la loi modifiant la loi instituant la Caisse de prévoyance de l’Etat de Genève, du 14 décembre 2018.
@@ -801,35 +771,6 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 ### Annexe I (voir article 66A) : tableau de l'apport des institutions externes affiliées à la CIA
 
 Apport à charge de Statut <sup>Institutions externes affiliées à la CIA</sup> l'institution externe
-
-Université de Genève <sup>0</sup> Hospice général <sup>0</sup>
-
-Groupement intercommunal pour l’animation <sup>5 149 097</sup> parascolaire Fondation genevoise pour l’animation socioculturelle <sup>0</sup>
-
-- 1) Institutions de Fondation officielle de la jeunesse <sup>0</sup>
-
-droit public Maison de Vessy <sup>0</sup> subventionnées Fondation des parkings <sup>1 500 622</sup>
-
-EPI – Etablissements publics pour l'intégration (96 assurés CIA sur 660 collaborateurs) <sup>0</sup>
-
-Fondation des services d’aide et soins à domicile (87 assurés CIA sur 1 918 collaborateurs) 1 <sup>0</sup> TOTAL 1 : institutions de droit public subventionnées <sup>6 649 719</sup> Aéroport international de Genève <sup>20 789 616</sup> Office cantonal des assurances sociales <sup>0</sup> CIA – Caisse de prévoyance <sup>2 913 532</sup>
-
-Secrétariat des fondations immobilières de droit public
-
-| 2) Institutions | 2 | 692 953 |
-|---|---|---|
-
-de droit public Fondation pour les terrains industriels de Genève <sup>551 914</sup> non subventionnées Fondation pour la promotion du logement coopératif et de l’habitat bon marché 2 <sup>192 607</sup> Caisse publique de prêts sur gages <sup>238 512</sup>
-
-Caisse de prévoyance des fonctionnaires de police et de la prison <sup>159 679</sup> TOTAL 2  : institutions de droit public non subventionnées <sup>25 538 813</sup> TOTAL 1 + 2 = institutions de droit public <sup>32 188 532</sup>
-
-Fondation pour l’étude des relations internationales
-
-- 3) Associations, et du développement
-
-entreprises Fondation de la cité universitaire <sup>400 476</sup> et autres
-
-silgeneve, 14 Apport à charge de Statut <sup>Institutions externes affiliées à la CIA</sup> l'institution externe
 
 institutions de Centre général de consultation pour les victimes d’infractions <sup>0</sup> droit privé subventionnées Fondation romande de détention LMC (Etablissement concordataire) <sup>299 650</sup> Fédération genevoise de coopération <sup>249 645</sup> Fondation genevoise de dépistage du cancer du sein <sup>88 470</sup> Association viol-secours <sup>2 114</sup> Atelier X <sup>8 002</sup> Fondation de l’université du 3<sup>e</sup><sup>âge</sup> <sup>72 217</sup> Office de promotion des produits agricoles de Genève <sup>17 146</sup> Fondation Neptune <sup>0</sup> TOTAL 3 : institutions de droit privé subventionnées <sup>1 137 720</sup>
 
@@ -888,17 +829,10 @@ TIMELAB – Fondation du laboratoire d’horlogerie et de microtechnique de Gen�
 
 Union du corps enseignant secondaire genevois
 
-silgeneve, 15 Date Entrée en RSG                             Intitulé d'adoption vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur B 5 22 L instituant la Caisse de 14.09.2012 23.03.2013 prévoyance de l'Etat de Genève 
 
-14.09.2012 23.03.2013 B 5 22        L instituant la Caisse de prévoyance de l'Etat de Genève Modifications :
+Modifications : 1. n. : (d. : 23/2-4 >> 23/3-5) 23/2 29.11.2013 01.02.2014 2. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (55/2) 3. n. : 25A, 30/4, 30/5, 30/6, 30/7, section 1 14.12.2018 01.01.2020 du chap. XIII, section 2 du chap. XIII, (d. : 70 >> 74) 70, 71, 72, 73, section 3 du chap. XIII, annexe II 4. n. : 44A; 02.07.2021 25.09.2021 n.t. : 39/1, 42, 48/2, 49/1h;
 
-| 1.  n. : (d. : 23/2-4 >> 23/3-5) 23/2 | 29.11.2013 | 01.02.2014 |
-|---|---|---|
-| 2.  n.t. : rectification selon 7C/1, B 2 05 (55/2) | 04.09.2018 | 04.09.2018 |
-| 14.12.2018 | 01.01.2020 |
+- a. : 39/3 (d. : 39/4 >> 39/3)
 
-3\.  n. : 25A, 30/4, 30/5, 30/6, 30/7, section 1 du chap. XIII, section 2 du chap. XIII, (d. : 70 >>
-
-- 74) 70, 71, 72, 73, section 3 du chap. XIII, annexe II
-
-silgeneve, 16
+5\. n.t. : 11/3 02.07.2021 25.09.2021
