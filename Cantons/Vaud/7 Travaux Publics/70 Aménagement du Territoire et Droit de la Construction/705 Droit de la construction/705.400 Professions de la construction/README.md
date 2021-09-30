@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [705.41](705.41%20Loi%20sur%20la%20profession%20d%27architecte%20%28LPrA%29.md) | Loi sur la profession d'architecte | LPrA | 1998-04-07 | 2013-06-01 |
+| [705.41](705.41%20Loi%20sur%20la%20profession%20d%27architecte%20%28LPrA%29.md) | Loi sur la profession d'architecte | LPrA | 1998-04-07 | 2021-10-01 |
