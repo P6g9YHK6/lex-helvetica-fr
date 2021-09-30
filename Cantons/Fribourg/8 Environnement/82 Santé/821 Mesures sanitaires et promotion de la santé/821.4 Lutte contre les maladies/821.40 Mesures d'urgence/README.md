@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
+![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [821.40.11](821.40.11%20Loi%20approuvant%20les%20mesures%20urgentes%20du%20Conseil%20d%27Etat%20visant%20%C3%A0%20surmonter%20l%27%C3%A9pid%C3%A9mie%20de%20COVID-19.md) | Loi approuvant les mesures urgentes du Conseil d'Etat visant à surmonter l'épidémie de COVID-19 |  | 2020-11-06 | 2021-04-01 ([FR 2021_038](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6489/pdf_file)) |
-| [821.40.12](821.40.12%20Loi%20compl%C3%A9tant%20les%20mesures%20%C3%A9conomiques%20destin%C3%A9es%20%C3%A0%20lutter%20contre%20les%20effets%E2%80%A6%20%28LMEI%20COVID-19%29.md) | Loi complétant les mesures économiques destinées à lutter contre les effets du coronavirus pour les entrepreneurs et entrepreneuses et les indépendants et indépendantes | LMEI COVID-19 | 2020-11-06 | 2020-11-06 |
 | [821.40.13](821.40.13%20D%C3%A9cret%20relatif%20au%20plan%20cantonal%20de%20relance%20en%20vue%20de%20contrer%20les%20effets%20de%20la%20crise%20sanitaire%E2%80%A6.md) | Décret relatif au plan cantonal de relance en vue de contrer les effets de la crise sanitaire et économique due au coronavirus dans le canton de Fribourg |  | 2020-11-24 | 2020-11-24 |
 | [821.40.15](821.40.15%20Loi%20autorisant%20la%20participation%20%C3%A0%20distance%20aux%20travaux%20du%20Grand%20Conseil%20pendant%20la%20pand%C3%A9mie%E2%80%A6.md) | Loi autorisant la participation à distance aux travaux du Grand Conseil pendant la pandémie de COVID-19 |  | 2020-05-27 | 2020-11-17 |
 | [821.40.31](821.40.31%20Ordonnance%20relative%20aux%20mesures%20dans%20les%20%C3%A9coles%20pour%20freiner%20la%20propagation%20du%20coronavirus.md) | Ordonnance relative aux mesures dans les écoles pour freiner la propagation du coronavirus |  | 2021-08-17 | 2021-08-17 |
@@ -17,7 +16,6 @@
 | [821.40.33](821.40.33%20Ordonnance%20sur%20la%20restriction%20d%27acc%C3%A8s%20aux%20hautes%20%C3%A9coles%20aux%20personnes%20disposant%20d%27un%20certificat%E2%80%A6.md) | Ordonnance sur la restriction d'accès aux hautes écoles aux personnes disposant d'un certificat COVID-19 |  | 2021-09-13 | 2021-09-13 |
 | [821.40.35](821.40.35%20Ordonnance%20relative%20aux%20mesures%20du%20plan%20de%20relance%20pour%20contrer%20les%20effets%20du%20coronavirus%20relevant%E2%80%A6.md) | Ordonnance relative aux mesures du plan de relance pour contrer les effets du coronavirus relevant de la Direction de l'instruction publique, de la culture et du sport |  | 2020-11-01 | 2021-08-17 |
 | [821.40.42](821.40.42%20Ordonnance%20d%C3%A9l%C3%A9guant%20aux%20communes%20de%20Corminb%C5%93uf%2C%20Fribourg%2C%20Givisiez%2C%20Granges-Paccot%2C%20Marly%E2%80%A6%20%28COVID-19%29.md) | Ordonnance déléguant aux communes de Corminbœuf, Fribourg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Morat, Romont, Estavayer et Châtel-Saint-Denis la compétence d'infliger des amendes d'ordre (COVID-19) |  | 2021-03-09 | 2021-03-09 |
-| [821.40.52](821.40.52%20Ordonnance%20modifiant%20temporairement%20certains%20d%C3%A9lais%20relevant%20de%20la%20l%C3%A9gislation%20sur%20les%20communes.md) | Ordonnance modifiant temporairement certains délais relevant de la législation sur les communes |  | 2020-05-29 | 2020-09-11 |
 | [821.40.53](821.40.53%20Ordonnance%20pour%20le%20soutien%20%C3%A0%20la%20relance%20du%20commerce%20local%20%28OMEL%20COVID-19%29.md) | Ordonnance pour le soutien à la relance du commerce local | OMEL COVID-19 | 2020-06-03 | 2021-05-01 |
 | [821.40.54](821.40.54%20Ordonnance%20sur%20l%27octroi%20d%27une%20prime%20%C3%A0%20l%27utilisation%20du%20bois%20fribourgeois%20dans%E2%80%A6%20%28OPrimBois%29.md) | Ordonnance sur l'octroi d'une prime à l'utilisation du bois fribourgeois dans la construction | OPrimBois | 2021-01-01 | 2021-01-01 |
 | [821.40.55](821.40.55%20Ordonnance%20pour%20le%20soutien%20des%20technologies%20num%C3%A9riques%20dans%20l%27%C3%A9levage%20laitier.md) | Ordonnance pour le soutien des technologies numériques dans l'élevage laitier |  | 2021-01-01 | 2021-01-01 |
