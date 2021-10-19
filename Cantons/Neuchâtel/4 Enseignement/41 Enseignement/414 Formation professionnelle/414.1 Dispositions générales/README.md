@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 38](https://img.shields.io/badge/Actes-38-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -15,7 +15,6 @@
 | [414.110.02](414.110.02%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20des%20cours%20interentreprises%20dans%20le%20canton%20et%20hors%20du%20canton.md) | Arrêté relatif au subventionnement des cours interentreprises dans le canton et hors du canton |  | 2003-08-01 | 2021-05-25 |
 | [414.110.03](414.110.03%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20de%20la%20formation%20des%20adultes%20dans%20le%20canton%20de%20Neuch%C3%A2tel.md) | Arrêté relatif au subventionnement de la formation des adultes dans le canton de Neuchâtel |  | 2008-01-01 | 2021-05-25 |
 | [414.110.04](414.110.04%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%E2%80%99accord%20intercantonal%20sur%20les%20contributions%20dans%E2%80%A6.md) | Arrêté portant adhésion du canton de Neuchâtel à l’accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale | accord sur les écoles professionnelles; AEPr | 2007-08-01 | 2021-05-25 |
-| [414.110.05](414.110.05%20R%C3%A8glement%20r%C3%A9gissant%20les%20formations%20de%20rattrapage%20%28art.%2032%20OFPr%29.md) | Règlement régissant les formations de rattrapage (art. 32 OFPr) |  | 2015-05-06 | 2021-05-25 |
 | [414.110.1](414.110.1%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20des%20fili%C3%A8res%20de%20maturit%C3%A9%20professionnelle.md) | Règlement général des filières de maturité professionnelle |  | 1999-08-16 | 2021-05-01 |
 | [414.110.14](414.110.14%20R%C3%A8glement%20organique%20du%20Centre%20interr%C3%A9gional%20de%20formation%20des%20Montagnes%20neuch%C3%A2teloises%20%28CIFOM%29.md) | Règlement organique du Centre interrégional de formation des Montagnes neuchâteloises (CIFOM) |  | 2007-08-01 | 2021-05-25 |
 | [414.110.14.1](414.110.14.1%20R%C3%A8glement%20concernant%20les%20fili%C3%A8res%20de%20pr%C3%A9apprentissage%20et%20de%20transition.md) | Règlement concernant les filières de préapprentissage et de transition |  | 2012-03-26 | 2021-05-25 |
@@ -43,6 +42,4 @@
 | [414.113](414.113%20Loi%20instituant%20un%20fonds%20d%27encouragement%20%C3%A0%20la%20formation%20professionnelle%20initiale%20en%20mode%20dual%20%28LFFD%29.md) | Loi instituant un fonds d'encouragement à la formation professionnelle initiale en mode dual | LFFD | 2020-01-01 | 2020-01-01 |
 | [414.113.0](414.113.0%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20instituant%20un%20fonds%20d%E2%80%99encouragement%20%C3%A0%20la%20formation%E2%80%A6%20%28RFFD%29.md) | Règlement d’application de la loi instituant un fonds d’encouragement à la formation professionnelle initiale en mode dual | RFFD | 2020-01-01 | 2021-05-25 |
 | [414.113.2](414.113.2%20Arr%C3%AAt%C3%A9%20fixant%20les%20montants%20des%20prestations%20dues%20par%20le%20fonds%20d%E2%80%99encouragement%20%C3%A0%20la%20formation%E2%80%A6.md) | Arrêté fixant les montants des prestations dues par le fonds d’encouragement à la formation professionnelle initiale en mode dual pour l’année scolaire 2021-2022 |  | 2020-02-14 | 2021-08-16 |
-| [414.183](414.183%20R%C3%A8glement%20concernant%20la%20formation%20pour%20adultes%20de%20m%C3%A9capraticien-m%C3%A9capraticienne%E2%80%A6.md) | Règlement concernant la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire |  | 2003-05-01 | 2013-08-01 |
-| [414.184](414.184%20R%C3%A8glement%20concernant%20le%20programme%20d%27enseignement%20professionnel%20de%20la%20formation%20pour%20adultes%E2%80%A6.md) | Règlement concernant le programme d'enseignement professionnel de la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire |  | 2003-05-01 | 2007-08-20 |
 | [414.195](414.195%20Arr%C3%AAt%C3%A9%20concernant%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC) |  | 1997-02-19 | 2021-05-25 |
