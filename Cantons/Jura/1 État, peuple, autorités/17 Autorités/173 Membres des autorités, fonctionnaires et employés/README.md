@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -28,7 +28,6 @@
 | [173.461.551](173.461.551%20Ordonnance%20concernant%20le%20remboursement%20des%20d%C3%A9penses%20sp%C3%A9ciales%20des%20employ%C3%A9s%20de%20la%20police%20cantonale.md) | Ordonnance concernant le remboursement des dépenses spéciales des employés de la police cantonale |  | 1993-06-01 | 2016-08-01 |
 | [173.461.722](173.461.722%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20de%20repas%20vers%C3%A9es%20au%20personnel%20du%20Service%20des%20infrastructures.md) | Ordonnance concernant les indemnités de repas versées au personnel du Service des infrastructures |  | 1997-05-01 | 2019-06-01 |
 | [173.461.751](173.461.751%20Ordonnance%20concernant%20les%20indemnit%C3%A9s%20pour%20d%C3%A9penses%20sp%C3%A9ciales%20accord%C3%A9es%20aux%20gardes%20de%20l%27Office%E2%80%A6.md) | Ordonnance concernant les indemnités pour dépenses spéciales accordées aux gardes de l'Office des eaux et de la protection de la nature |  | 1989-01-01 | 2016-08-01 |
-| [173.461.916](173.461.916%20Ordonnance%20concernant%20l%E2%80%99indemnisation%20des%20membres%20de%20commissions%20et%20des%20mandataires%20ext%C3%A9rieurs%E2%80%A6.md) | Ordonnance concernant l’indemnisation des membres de commissions et des mandataires extérieurs rattachés à l’Institut agricole du Jura |  | 2005-01-01 | 2005-01-01 |
 | [173.462](173.462%20Ordonnance%20relative%20aux%20indemnit%C3%A9s%20vers%C3%A9es%20aux%20employ%C3%A9s%20de%20l%27Etat%20pour%20inconv%C3%A9nients%20particuliers.md) | Ordonnance relative aux indemnités versées aux employés de l'Etat pour inconvénients particuliers |  | 2016-08-01 | 2016-08-01 |
 | [173.471](173.471%20Ordonnance%20concernant%20le%20versement%20du%20traitement%20au%20personnel%20de%20I%E2%80%99Etat%20en%20cas%20de%20service%20militaire.md) | Ordonnance concernant le versement du traitement au personnel de I’Etat en cas de service militaire |  | 1979-01-01 | 1979-01-01 |
 | [173.51](173.51%20Loi%20sur%20la%20Caisse%20de%20pensions%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%28LCPJU%29.md) | Loi sur la Caisse de pensions de la République et Canton du Jura | LCPJU | 2004-01-01 | 2020-01-01 |
