@@ -4,15 +4,13 @@ nr: "B 6 05"
 title: "Loi sur l’administration des communes"
 short: "LAC"
 link: "https://www.lexfind.ch/fe/de/tol/31471"
-version_date: "2021-08-31"
+version_date: "2021-11-06"
 type: "Loi"
 in_force_since: "2003-09-20"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l’administration des communes (LAC) 
+# Loi sur l’administration des communes (LAC) 
 
 du 13 avril 1984
 
@@ -66,8 +64,6 @@ La commune a pour organes :
 
 ### Chapitre I Election et composition
 
-silgeneve, 1
-
 #### Art. 4<sup>(40)</sup> Election <a id="art-4"></a>
 
 Le conseil municipal est élu selon le mode et la procédure prévus par les articles 54 et 140 de la constitution de la République et canton de Genève, du 14 octobre 2012, et par la loi sur l’exercice des droits politiques, du 15 octobre 1982.
@@ -98,15 +94,22 @@ de 16. 80 membres pour la Ville de Genève.
 
 Le Conseil d'Etat arrête avant toute élection générale le nombre des conseillers municipaux à élire dans chaque commune en se fondant sur l'état de la population au 30 juin de l'année précédant l'élection.
 
-#### Art. 7<sup>(46)</sup> <a id="art-7"></a>
+#### Art. 7<sup>(64)</sup> Conseillers municipaux suppléants <a id="art-7"></a>
+
+<sup>1</sup> Le règlement mentionné à l’article 17 peut admettre des conseillers municipaux suppléants.
+
+<sup>2</sup> Il détermine le nombre de suppléants auquel a droit chaque liste ayant obtenu des sièges aux dernières élections municipales.
+
+<sup>3</sup> Il détermine leurs droits et devoirs.
+
+<sup>4</sup> Les conseillers municipaux suppléants sont les candidats ayant obtenu le plus de suffrages après le dernier élu sur sa liste.
 
 #### Art. 8 Serment <a id="art-8"></a>
 
-<sup>1</sup> Avant d’entrer en fonctions, les conseillers municipaux, en séance du conseil municipal, prêtent serment :
+<sup>1</sup> Avant d’entrer en fonctions, les conseillers municipaux et conseillers municipaux suppléants, en séance du conseil municipal, prêtent serment :
 
-- a)  entre les mains du maire s’il préside le conseil municipal;
-- b)  entre les mains du doyen d’âge dans les autres communes;
-- c)  en cours de législature, entre les mains du président du conseil municipal.
+- a)  entre les mains du doyen d’âge;
+- b)  en cours de législature, entre les mains du président du conseil municipal.<sup>(64)</sup>
 
 <sup>2</sup> La formule du serment est la suivante : « Je jure ou je promets solennellement : d’être fidèle à la République et canton de Genève; d’obéir à la constitution et aux lois et de remplir consciencieusement les devoirs de ma charge; de garder le secret de fonction sur toutes les informations que la loi ne me permet pas de divulguer. »<sup>(23)</sup>
 
@@ -125,8 +128,6 @@ Le Conseil d'Etat arrête avant toute élection générale le nombre des conseil
 <sup>2</sup> Les commissions sont présidées par un de leurs membres.<sup>(20)</sup>
 
 <sup>3</sup> Les commissions font rapport au conseil municipal sur l’objet de leurs travaux.
-
-silgeneve, 2
 
 <sup>4</sup> Le conseil municipal peut, par règlement, prévoir que les commissions sont habilitées à modifier et amender les propositions qui leur sont soumises, y compris le projet de budget. Les propositions amendées, accompagnées du projet initial, sont soumises au conseil municipal, qui peut les amender.<sup>(50)</sup>
 
@@ -197,8 +198,6 @@ Le conseil municipal tient des séances ordinaires et des séances extraordinair
 
 <sup>3</sup> Les objets proposés par le conseil administratif ou le maire doivent figurer à l’ordre du jour de la plus prochaine séance.
 
-silgeneve, 3
-
 #### Section 2 Procédure
 
 ##### Art. 17 Règlement <a id="art-17"></a>
@@ -268,9 +267,6 @@ Dans les séances du conseil municipal et des commissions, les conseillers admin
 <sup>2</sup> Il exerce notamment ce droit sous les formes suivantes :
 
 - a)  projet de délibération;
-
-silgeneve, 4
-
 - b)  question écrite ou orale.
 
 <sup>3</sup> D’autres modes d’intervention peuvent être définis dans le règlement du conseil municipal.
@@ -326,9 +322,6 @@ L’enregistrement des débats sur bande magnétique ou selon un autre procédé
 - g)  les emprunts et les cautionnements communaux, les mises en gage de biens communaux ainsi que les prêts en espèces qui n’ont pas un but social sous réserve de l’article 48, lettre j;
 - h)  la garantie financière accordée à des entreprises privées ou à des personnes morales de droit public;
 - i)   les comptes annuels des institutions dont l’administration ou la surveillance incombe à la commune;
-
-silgeneve, 5
-
 - j)   l’acceptation des donations et les legs à la commune avec ou sans destination mais avec charges et conditions sous réserve de l’article 48, lettre i;
 - k)  les achats ou ventes d’immeubles, les échanges ou partages de biens communaux, l’exercice d’un droit de préemption, la constitution de servitudes ou d’autres droits réels; toutefois, le conseil municipal peut, par délégation révocable en tout temps, charger le conseil administratif ou le maire de passer tous les actes authentiques concernant : 1° les cessions au domaine public des terrains et hors-ligne provenant des propriétés voisines, 2° les échanges et aliénations de parcelles nécessités par des corrections d’alignement, 3° les constitutions de servitudes et autres droits réels au profit de la commune ainsi que les radiations de charges grevant les immeubles de celle-ci,<sup>(21)</sup>
 
@@ -373,9 +366,6 @@ silgeneve, 5
 - a)  l’avant-projet de loi sollicitant la modification des limites de zones élaboré par la commune en vertu de l’article 15A, alinéas 3 et 4, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987;
 - b)  le projet de plan localisé de quartier élaboré par la commune en vertu de l’article 1, alinéas 2 et 3, de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929;
 - c)  le projet de plan localisé de quartier élaboré par la commune en vertu de l’article 5A, alinéas 1 et 2, de la loi générale sur les zones de développement, du 29 juin 1957;
-
-silgeneve, 6
-
 - d)  le projet de règlement spécial élaboré par la commune en vertu de l’article 10, alinéa 4, de la loi sur les constructions et les installations diverses, du 14 avril 1988;
 - e)  le projet de plan de site élaboré par la commune en vertu de l’article 39A, alinéas 2 et 3, de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976;
 - f)   les projets de plans directeurs des chemins pour piétons et de randonnée pédestre en vertu des articles 8, alinéa 2, et 9, alinéa 1, de la loi d’application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 4 décembre 1998.<sup>(13)</sup>
@@ -440,8 +430,6 @@ Le conseil municipal peut munir une délibération de la clause d’urgence, si 
 
 <sup>2</sup> L’initiative populaire communale s’exerce conformément aux articles 58, 59 et 71 à 76 de la constitution de la République et canton de Genève, du 14 octobre 2012, et à la loi sur l’exercice des droits politiques, du 15 octobre 1982.<sup>(40)</sup>
 
-silgeneve, 7
-
 #### [Art. 36A, 36B]<sup>(40)</sup> <a id="art-36a"></a>
 
 ##### Art. 36C<sup>(5)</sup> Décision sur la prise en considération <a id="art-36c"></a>
@@ -490,15 +478,15 @@ Le maire ou le conseil administratif présente au plus tard 6 mois après la vot
 
 <sup>2</sup> Pour le surplus, les dispositions de la loi sur l’exercice du droit de pétition, du 14 septembre 1979, s’appliquent.
 
-## Titre III Conseil administratif Maire et adjoints 
+## Titre III Conseil administratif
+
+### Maire et adjoints
 
 ### Chapitre I Organisation
 
 #### Art. 39<sup>(40)</sup> Composition <a id="art-39"></a>
 
 <sup>1</sup> L’exécutif municipal est organisé et composé selon l’article 141 de la constitution de la République et canton de Genève, du 14 octobre 2012.
-
-silgeneve, 8
 
 <sup>2</sup> Le Conseil d'Etat arrête avant toute élection générale le nombre de magistrats communaux à élire dans chaque commune en se fondant sur l'état de la population au 30 juin de l'année précédant l'élection.<sup>(42)</sup>
 
@@ -564,9 +552,6 @@ Le Conseil d’Etat révoque, par décision motivée, les conseillers administra
 
 - a)  les maires des communes de moins de 3 000 habitants;
 - b)  les adjoints;
-
-silgeneve, 9
-
 - c)  les conseillers administratifs;
 - d)  les conseillers administratifs des communes de plus de 50 000 habitants;
 - e)  les conseillers administratifs de la Ville de Genève.
@@ -615,8 +600,6 @@ Le conseil administratif, le maire ou les adjoints sont chargés, sous la survei
 #### Art. 50 Représentation <a id="art-50"></a>
 
 <sup>1</sup> Le conseil administratif ou le maire représente la commune envers les tiers.
-
-silgeneve, 10
 
 <sup>2</sup> Le conseil administratif est engagé par la signature du maire ou par celle d’un conseiller administratif délégué, à l’exception des cas figurant à l’alinéa 3 pour lesquels il est lié par les signatures du maire et d’un conseiller administratif délégué.
 
@@ -681,7 +664,7 @@ Les organes du groupement sont :
 
 ##### Art. 58 Adhésion <a id="art-58"></a>
 
-silgeneve, 11 La commune qui entend devenir membre du groupement doit faire approuver sa décision par le conseil municipal.
+La commune qui entend devenir membre du groupement doit faire approuver sa décision par le conseil municipal.
 
 ##### Art. 59 Retrait <a id="art-59"></a>
 
@@ -736,8 +719,6 @@ La commune qui entend se retirer du groupement doit faire approuver sa décision
 <sup>2</sup> L'adhésion d'une commune doit faire préalablement l'objet d'une délibération du conseil municipal, soumise à référendum, qui doit être approuvée par le Conseil d'Etat.
 
 <sup>3</sup> L'arrêté qui approuve la délibération créant la communauté ne peut être adopté par le Conseil d'Etat qu'après l'approbation de chacune des délibérations des communes qui adhèrent et à l'échéance du délai référendaire de chacune de celles-ci.
-
-silgeneve, 12
 
 <sup>4</sup> La communauté est régie par la présente loi et par les statuts élaborés par les communes intéressées, conformément à l'article 64.
 
@@ -798,8 +779,6 @@ Le conseil dispose des fonctions délibératives et consultatives prévues au ch
 
 <sup>3</sup> Le bureau nomme chaque année, parmi ses membres, son président et son vice-président. Le président n'est rééligible qu'après un an d'intervalle.
 
-silgeneve, 13
-
 <sup>4</sup> Le bureau édicte un règlement fixant notamment le mode de délibération, les compétences des membres et la périodicité des séances.
 
 ##### Art. 69<sup>(46)</sup> Organe de révision <a id="art-69"></a>
@@ -855,8 +834,6 @@ La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, es
 #### Chapitre III<sup>(46)</sup> Association des communes genevoises
 
 ##### Art. 77<sup>(46)</sup> Nature juridique, composition et but <a id="art-77"></a>
-
-silgeneve, 14
 
 <sup>1</sup> L’Association des communes genevoises est un groupement intercommunal spécial doté de la personnalité juridique dont sont membres toutes les communes du canton.
 
@@ -915,8 +892,6 @@ silgeneve, 14
 <sup>5</sup> Les contrats de droit administratif sont soumis par analogie aux dispositions du code des obligations, dans la mesure compatible avec la législation afférente aux tâches administratives concernées.
 
 ## Titre V Surveillance de l’Etat
-
-silgeneve, 15
 
 ### Chapitre I Dispositions générales
 
@@ -981,8 +956,6 @@ Le Conseil d’Etat annule toute délibération du conseil municipal prise :
 <sup>2</sup> Le département doit statuer dans le plus bref délai.
 
 <sup>3</sup> Lorsqu'une délibération du conseil municipal visée ci-dessus ne reçoit pas l'approbation du département, ce dernier la communique au Conseil d'Etat qui statue par voie d'arrêté.
-
-silgeneve, 16
 
 <sup>4</sup> Le conseil administratif ou le maire doit en informer le conseil municipal dans un délai de 10 jours ouvrables.
 
@@ -1050,8 +1023,6 @@ Si les autorités d’une commune ne peuvent pas être régulièrement constitu�
 
 <sup>2</sup> L’action disciplinaire est sans effet sur l’action civile et sur les poursuites pénales.
 
-silgeneve, 17
-
 ##### Art. 98<sup>(49)</sup> Sanctions disciplinaires <a id="art-98"></a>
 
 <sup>1</sup> Le Conseil d’Etat est compétent pour prendre les sanctions disciplinaires suivantes :
@@ -1118,8 +1089,6 @@ Le présent chapitre doit permettre aux entités relevant de son champ d'applica
 
 <sup>3</sup> Le budget de fonctionnement d'une commune doit être équilibré.
 
-silgeneve, 18
-
 ### Performance de l'action publique
 
 <sup>4</sup> La gestion financière doit être basée sur les principes d'efficacité, d'efficience et de qualité.
@@ -1173,8 +1142,6 @@ Le budget et les comptes sont régis par les principes suivants :
 <sup>2</sup> Ce délai est fixé au 30 septembre pour les communes de plus de 50 000 habitants.
 
 #### Art. 108<sup>(49)</sup> Présentation des comptes annuels <a id="art-108"></a>
-
-silgeneve, 19
 
 <sup>1</sup> Les comptes doivent fournir une image de la situation financière qui correspond à l'état effectif de la fortune, des finances et des revenus.
 
@@ -1231,8 +1198,6 @@ Le département des finances et des ressources humaines<sup>(54)</sup>, de même
 <sup>4</sup> Lorsqu’une commune refuse, sans raison valable, d’équilibrer son budget de fonctionnement, le Conseil d’Etat, par arrêté, prévoit la couverture, soit en réduisant lui-même les charges qui lui paraissent susceptibles de réduction, soit en proposant au Grand Conseil d’augmenter les centimes additionnels communaux.
 
 #### Art. 116<sup>(49)</sup> Recours au Grand Conseil <a id="art-116"></a>
-
-silgeneve, 20
 
 <sup>1</sup> La commune qui s’estime lésée par les décisions prises par le Conseil d’Etat en vertu des articles 114 et 115 peut recourir au Grand Conseil. Le recours doit être adressé dans les 30 jours qui suivent la notification de l’arrêté et doit être porté à l’ordre du jour d’une des prochaines séances.
 
@@ -1294,8 +1259,6 @@ Un crédit d’engagement est une autorisation d'investir dans un but précis un
 <sup>2</sup> Les financements spéciaux doivent reposer sur une base légale formelle. Ils doivent respecter les principes de non-affectation de l'impôt général et de causalité.
 
 <sup>3</sup> Les financements spéciaux sont rattachés au capital propre lorsque :
-
-silgeneve, 21
 
 - a)  la base légale peut être changée par la commune, ou
 - b)  la base légale appartient au droit supérieur, mais laisse à la commune une marge importante d'aménagement.
@@ -1362,8 +1325,6 @@ La loi sur l’administration des communes, du 3 juillet 1954, est abrogée, à 
 
 #### Art. 130<sup>(49)</sup> Dispositions transitoires <a id="art-130"></a>
 
-silgeneve, 22
-
 <sup>1</sup> Le Conseil d’Etat fixe le délai dans lequel le règlement du conseil municipal prévu à l’article 17 doit être adopté.
 
 ### Modification du 19 novembre 2010
@@ -1417,7 +1378,6 @@ Modifications :
 | 11. n. : 74/6 | 23.10.1998 19.12.1998 |
 | 12. n.t. : 48/f | 05.11.1998 01.06.1999 |
 | 13. n. : 30/1z, 30A/1f | 04.12.1998 06.02.1999 |
-|  | silgeneve, 23 |
 | 14. n.t. : 28/1-2 | 20.05.1999 10.07.1999 |
 | 15. n. : 86A; n.t. : 85-86 | 11.06.1999 01.01.2000 |
 | 16. n.t. : 30/1r, 48/w | 28.10.1999 01.01.2000 |
@@ -1451,15 +1411,8 @@ Modifications :
 | 43. n.t. : rectification selon 7C/1, B 2 05 (49) | 15.05.2014 15.05.2014 |
 | 44. n.t. : 36C/1 | 14.11.2014 17.01.2015 |
 | 45. n.t. : 20/2 | 23.01.2015 21.03.2015 |
-| 46. n. : (d. : 30/1z >> 30/1y) 30/1z, (d. : chap. II du titre IV >> chap. III du titre IV) chap. II du titre IV, (d. : 60A-60D >> 77-80) (d. : 61-89 >> 82-110) 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, chap. IV du titre IV, 81, 91/1h; | 24.09.2015 21.11.2015 |
-|  | silgeneve, 24 |
-
-n.t. : 30/1u, 91/1g;
-
-- a. : 7
-
+| 46. n. : (d. : 30/1z >> 30/1y) 30/1z, (d. : chap. II du titre IV >> chap. III du titre IV) chap. II du titre IV, (d. : 60A-60D >> 77-80) (d. : 61-89 >> 82-110) 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, chap. IV du titre IV, 81, 91/1h; n.t. : 30/1u, 91/1g; a. : 7 | 24.09.2015 21.11.2015 |
 | 47. n.t. : rectification selon 7C/1, B 2 05 (88/2, 99/1, 104/1d, 106/2, 110/2) | 27.11.2015 27.11.2015 |
-|---|---|
 | 48. n. : 2/3; n.t. : 2/2 | 22.04.2016 18.06.2016 |
 | 49. n.t. : 79/1b; n. : (d. : titre VII >> titre VIII) titre VII, chap. I du titre VII, 102, 103, 104, 105, 106, chap. II du titre VII, 107, (d. : 108- 110 >> 128-130) 108, 109, 110, 111, chap. III du titre VII, 112, 113, 114, 115, 116, 117, 118, 119, chap. IV du titre VII, 120, chap. V du titre VII, 121, 122, chap. VI du titre VII, 123, 124, chap. VII du titre VII, 125, 126, 127, 130/4, 130/5, 130/6; n.t. : 30/1f, 48/d, 81/4, 90/1a, 91/1a, 98/1d; a. : chap. III du titre V (d. : chap. IV-V du titre V >> chap. III-IV du titre V), 94, 95, 96, 97, 98, 99 (d. : 100-107 >> 94-101) | 03.06.2016 01.10.2016 01.01.2018 |
 | 50. n. : (d. : 10/4-5 >> 10/5-6) 10/4 | 01.09.2016 05.11.2016 |
@@ -1476,4 +1429,4 @@ n.t. : 30/1u, 91/1g;
 | 61. n. : 60A | 30.10.2020 01.01.2021 |
 | 62. n.t. : 131/1 | 29.01.2021 27.03.2021 |
 | 63. n.t. : rectification selon 7C/1, B 2 05 (49) | 31.08.2021 31.08.2021 |
-|  | silgeneve, 25 |
+| 64. n. : 7; n.t. : 8/1 | 03.09.2021 06.11.2021 |
