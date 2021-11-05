@@ -4,15 +4,13 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2020-10-17"
+version_date: "2021-11-06"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi d’application de la législation fédérale sur la circulation routière (LaLCR) 
+# Loi d’application de la législation fédérale sur la circulation routière (LaLCR) 
 
 du 18 décembre 1987
 
@@ -56,9 +54,6 @@ La présente loi régit l’application de la loi fédérale sur la circulation 
 
 - a)  pour les voies publiques communales, sous réserve de la lettre b, par les communes ou le département sur demande de celles-ci ou de son propre chef;
 - b)  pour les voies publiques communales appartenant au réseau de quartier non structurant au sens de l’article 2A, par les communes;
-
-silgeneve, 1
-
 - c)  pour les voies publiques cantonales, par le département.
 
 Une nouvelle enquête publique n’est toutefois pas nécessaire lorsque la commune ou le département modifie, sur le même objet, une réglementation locale du trafic édictée depuis moins d’un an par une mesure d’un contenu et d’une portée similaires.<sup>(38)</sup>
@@ -112,9 +107,7 @@ Les communes communiquent sans délai au département les réglementations local
 
 ##### Art. 7A<sup>(21)</sup> Plan d’actions du stationnement<sup>(34)</sup> <a id="art-7a"></a>
 
-<sup>1</sup> Le plan d’actions du stationnement a pour objectifs généraux l’organisation du stationnement à usage public pour une meilleure qualité de vie dans les espaces publics, le respect de l’environnement et la promotion de l’économie. Il vise à améliorer les possibilités de stationnement des habitants, à maîtriser le stationnement
-
-silgeneve, 2 pendulaire et à garantir l’accessibilité aux services, aux commerces et aux activités de loisirs pour les visiteurs, les clients et le transport professionnel.<sup>(34)</sup>
+<sup>1</sup> Le plan d’actions du stationnement a pour objectifs généraux l’organisation du stationnement à usage public pour une meilleure qualité de vie dans les espaces publics, le respect de l’environnement et la promotion de l’économie. Il vise à améliorer les possibilités de stationnement des habitants, à maîtriser le stationnement pendulaire et à garantir l’accessibilité aux services, aux commerces et aux activités de loisirs pour les visiteurs, les clients et le transport professionnel.<sup>(34)</sup>
 
 <sup>2</sup> Le plan d’actions recense l’offre à usage public, analyse la demande, évalue les besoins et contient des mesures pour y répondre. Le département assure et tient à jour le recensement de l’offre à usage public.
 
@@ -159,8 +152,6 @@ La signalisation routière placée pour des tiers, en particulier les indicateur
 
 <sup>1</sup> Les véhicules sérigraphiés, affectés au transport professionnel de personnes en situation de handicap ou de personnes souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale, au bénéfice d’une concession délivrée par le département, sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI, lorsqu’ils transportent effectivement une ou plusieurs personnes en situation de handicap ou souffrant de pathologies graves invalidantes nécessitant une prise en charge médicale.
 
-silgeneve, 3
-
 <sup>2</sup> Le département fixe les conditions d’octroi de la concession et sa durée.
 
 ##### Art. 8B<sup>(28)</sup> Véhicules de police <a id="art-8b"></a>
@@ -171,17 +162,21 @@ Les véhicules sérigraphiés de la police cantonale, des polices municipales, d
 
 Les véhicules des services du feu (pompiers) sont autorisés à utiliser les voies réservées aux bus.
 
-##### Art. 8D<sup>(28)</sup> Véhicules de transport sanitaire <a id="art-8d"></a>
+##### Art. 8D<sup>(42)</sup> Véhicules du service d’ambulances <a id="art-8d"></a>
 
-Les véhicules de transport sanitaire (ambulances) d’une entreprise privée ou d’un organisme public sont autorisés à utiliser les voies réservées aux bus munies du marquage TAXI.
+Les véhicules du service d’ambulances d’une entreprise privée ou d’un organisme public sont autorisés à utiliser les voies réservées aux bus.
 
 ##### Art. 8E<sup>(41)</sup> Véhicules d’intervention des CFF <a id="art-8e"></a>
 
 Les véhicules d’intervention sérigraphiés des Chemins de fer fédéraux suisses (CFF) sont autorisés à utiliser les voies réservées aux bus pour se rendre sur les lieux d’une intervention urgente sur le réseau Léman Express.
 
-##### Art. 8F<sup>(41)</sup> Dépanneuses commandées par la police <a id="art-8f"></a>
+##### Art. 8F<sup>(42)</sup> Dépanneuses commandées par la police et véhicules d’intervention pour feux de signalisation  <a id="art-8f"></a>
 
-Les dépanneuses commandées par la police sont autorisées à utiliser les voies réservées aux bus pour se rendre sur les lieux de l’intervention.
+Les dépanneuses commandées par la police, ainsi que les véhicules d’intervention pour la maintenance des feux de signalisation, sont autorisés à utiliser les voies réservées aux bus pour se rendre sur les lieux d’intervention.
+
+##### Art. 8G<sup>(42)</sup> Accessibilité aux voies de tramway <a id="art-8g"></a>
+
+Les véhicules mentionnés aux articles 8B à 8D de la présente loi, annoncés par des avertisseurs spéciaux, peuvent emprunter les voies de tramway.
 
 ## Chapitre III Conducteurs et véhicules
 
@@ -217,9 +212,6 @@ Sont enlevés, saisis ou mis en fourrière :
 - e)  les véhicules saisis ou séquestrés par les autorités de poursuite pénale;
 - f)   les véhicules parqués sans droit sur terrain privé suite à une plainte pénale;
 - g)  les véhicules sur la voie publique dangereux pour la sécurité ou ayant subi des déprédations;
-
-silgeneve, 4
-
 - h)  les véhicules ayant fait l’objet de l’enregistrement d’une déclaration de plainte pour vol auprès de la police par leur détenteur ou dont le vol a été constaté par la police;
 - i)   les véhicules n’étant plus autorisés à circuler en vertu du droit fédéral;
 - j)   les cycles et engins assimilés à des véhicules dont l’état est défectueux.
@@ -278,8 +270,6 @@ Le Conseil des déplacements est associé aux travaux stratégiques liés au dom
 
 <sup>3</sup> Deux sièges sont attribués aux représentants du secteur de la construction et des artisans.
 
-silgeneve, 5
-
 <sup>4</sup> Un siège est attribué aux représentants des milieux du commerce.
 
 <sup>5</sup> Un siège est attribué à un représentant des milieux du tourisme.
@@ -335,7 +325,7 @@ Modifications et commentaire :
 | a. ad 10 : (autre date d’entrée en vigueur) | 18.12.1987 16.05.1988 |
 |---|---|
 | 1. n.t. : 10/a | 28.11.1991 25.01.1992 |
-| 2. n. : 7/2 phr. 3; n.t. : 3-4 | 01.04.1993 22.05.1993 silgeneve, 6 |
+| 2. n. : 7/2 phr. 3; n.t. : 3-4 | 01.04.1993 22.05.1993 |
 | 3. n.t. : dénomination du département (2/1, 13) | 28.04.1994 25.06.1994 |
 | 4. n. : 7A | 19.06.1997 23.08.1997 |
 | 5. n.t. : 12/3 | 05.11.1998 01.06.1999 |
@@ -374,9 +364,5 @@ Modifications et commentaire :
 | 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3; n.t. : 2/1, 3/1, 4/1, 6; a. : 2/3 | 21.09.2018 01.01.2019 |
 | 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 9, 12/5, 17) | 18.02.2019 18.02.2019 |
 | 40. n.t. : 7B/2, 7B/4 | 12.09.2019 17.10.2020 |
-| 41. n. : 8E, 8F; n.t. : 8A; a. : section 1 du chap. V (d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), | 17.01.2020 14.03.2020 |
-|  | silgeneve, 7 |
-
-13, 14 (d. : 15-16B >> 13-16) (d. : 20-24 >> 18-22)
-
-silgeneve, 8
+| 41. n. : 8E, 8F; n.t. : 8A; a. : section 1 du chap. V (d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), 13, 14 (d. : 15-16B >> 13-16) (d. : 20-24 >> 18-22) | 17.01.2020 14.03.2020 |
+| 42. n. : 8G; n.t. : 8D, 8F; | 03.09.2021 06.11.2021 |

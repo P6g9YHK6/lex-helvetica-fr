@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -17,6 +17,7 @@
 | [J 4 09.04](J%204%2009.04%20R%C3%A8glement%20sur%20le%20service%20de%20protection%20de%20l%E2%80%99adulte%20%28RSPAd%29.md) | Règlement sur le service de protection de l’adulte | RSPAd | 2008-04-17 | 2018-09-04 |
 | [J 4 10](J%204%2010%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aide%20aux%20victimes%20d%27infractions%20%28LaLAVI%29.md) | Loi d'application de la loi fédérale sur l'aide aux victimes d'infractions | LaLAVI | 2011-05-01 | 2017-04-15 |
 | [J 4 10.01](J%204%2010.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27aide%20aux%20victimes%E2%80%A6%20%28RaLAVI%29.md) | Règlement d'exécution de la loi d'application de la loi fédérale sur l'aide aux victimes d'infractions | RaLAVI | 2011-05-01 | 2019-02-18 |
+| [J 4 11](J%204%2011%20Loi%20sur%20l%E2%80%99aide%20aux%20personnes%20sans%20abri%20%28LAPSA%29.md) | Loi sur l’aide aux personnes sans abri | LAPSA | 2021-11-06 | 2021-11-06 |
 | [J 4 15.04](J%204%2015.04%20R%C3%A8glement%20sur%20les%20collectes%20%28RCollectes%29.md) | Règlement sur les collectes | RCollectes | 1994-01-01 | 2021-08-31 |
 | [J 4 18](J%204%2018%20Loi%20relative%20%C3%A0%20l%27office%20cantonal%20des%20assurances%20sociales%20%28LOCAS%29.md) | Loi relative à l'office cantonal des assurances sociales | LOCAS | 2012-11-01 | 2018-05-01 |
 | [J 4 18.01](J%204%2018.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20relative%20%C3%A0%20l%27office%20cantonal%20des%20assurances%20sociales%20%28ROCAS%29.md) | Règlement d'exécution de la loi relative à l'office cantonal des assurances sociales | ROCAS | 2012-11-01 | 2018-08-29 |
