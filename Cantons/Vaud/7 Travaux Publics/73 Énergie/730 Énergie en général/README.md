@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [730.01](730.01%20Loi%20sur%20l%27%C3%A9nergie%20%28LVLEne%29.md) | Loi sur l'énergie | LVLEne | 2006-09-01 | 2021-09-01 |
-| [730.01.1](730.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9nergie%20%28RLVLEne%29.md) | Règlement d'application de la loi du 16 mai 2006 sur l'énergie | RLVLEne | 2006-11-01 | 2020-03-31 |
+| [730.01.1](730.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9nergie%20%28RLVLEne%29.md) | Règlement d'application de la loi du 16 mai 2006 sur l'énergie | RLVLEne | 2006-11-01 | 2021-11-15 |
 | [730.01.4](730.01.4%20R%C3%A8glement%20sur%20le%20certificat%20%C3%A9nerg%C3%A9tique%20cantonal%20des%20b%C3%A2timents%20%28R-CECB%29.md) | Règlement sur le certificat énergétique cantonal des bâtiments | R-CECB | 2017-01-01 | 2017-01-01 |
 | [730.01.5](730.01.5%20R%C3%A8glement%20sur%20le%20Fonds%20pour%20l%27%C3%A9nergie%20%28RF-Ene%29.md) | Règlement sur le Fonds pour l'énergie | RF-Ene | 2006-11-01 | 2021-01-01 |
 | [730.02](730.02%20Loi%20sur%20les%20ressources%20naturelles%20du%20sous-sol%20%28LRNSS%29.md) | Loi sur les ressources naturelles du sous-sol | LRNSS | 2019-04-01 | 2019-04-01 |
