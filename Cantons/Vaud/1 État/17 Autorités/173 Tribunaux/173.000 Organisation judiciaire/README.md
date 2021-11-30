@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
+![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
 
 ## Actes
 
@@ -18,3 +18,4 @@
 | [173.05](173.05%20Loi%20sur%20la%20computation%20des%20d%C3%A9lais%20comprenant%20un%20samedi%20%28LSam%29.md) | Loi sur la computation des délais comprenant un samedi | LSam | 1966-06-03 | 1966-06-03 |
 | [173.071](173.071%20D%C3%A9cret%20fixant%20les%20traitements%20de%20certains%20magistrats%20de%20l%27ordre%20judiciaire%20%28Dt-OJ%29.md) | Décret fixant les traitements de certains magistrats de l'ordre judiciaire | Dt-OJ | 2003-01-01 | 2018-01-01 |
 | [173.36.1](173.36.1%20R%C3%A8glement%20sur%20la%20communication%20par%20voie%20%C3%A9lectronique%20en%20proc%C3%A9dure%20administrative%20%28RCVEPA%29.md) | Règlement sur la communication par voie électronique en procédure administrative | RCVEPA | 2020-12-01 | 2020-12-01 |
+| [173.655.310821.1](173.655.310821.1%20D%C3%A9cret%20instaurant%20temporairement%20la%20gratuit%C3%A9%20des%20proc%C3%A9dures%20devant%20le%20Tribunal%20des%20baux%20pour%E2%80%A6.md) | Décret instaurant temporairement la gratuité des procédures devant le Tribunal des baux pour les litiges impliquant des baux commerciaux |  | 2021-12-01 | 2021-12-01 |
