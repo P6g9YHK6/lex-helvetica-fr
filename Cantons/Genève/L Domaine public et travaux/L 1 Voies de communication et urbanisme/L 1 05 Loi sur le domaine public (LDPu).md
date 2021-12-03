@@ -4,15 +4,13 @@ nr: "L 1 05"
 title: "Loi sur le domaine public"
 short: "LDPu"
 link: "https://www.lexfind.ch/fe/de/tol/30891"
-version_date: "2017-06-03"
+version_date: "2021-12-04"
 type: "Loi"
 in_force_since: "2003-01-11"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur le domaine public (LDPu) 
+# Loi sur le domaine public (LDPu) 
 
 du 24 juin 1961
 
@@ -70,8 +68,6 @@ L’état de fait prime les indications cadastrales pour délimiter le lac et le
 ## Chapitre III Incorporation et désaffectation
 
 ### Art. 10 Incorporation au domaine public <a id="art-10"></a>
-
-silgeneve, 1
 
 <sup>1</sup> Les biens-fonds acquis par les pouvoirs publics pour être affectés à l’usage commun sont incorporés au domaine public à la requête de l’Etat ou de la commune intéressée.
 
@@ -139,8 +135,6 @@ Une nouvelle permission ou concession peut être refusée à tout requérant qui
 
 <sup>1</sup> Sous réserve des conditions auxquelles elles sont soumises, les concessions ne peuvent être retirées ou restreintes avant leur expiration que par voie d’expropriation.
 
-silgeneve, 2
-
 <sup>2</sup> Elles sont toutefois révocables par l’autorité qui les a octroyées si le bénéficiaire ne se conforme pas aux dispositions légales ou aux conditions fixées.
 
 ### Art. 22 Enquête publique <a id="art-22"></a>
@@ -158,6 +152,8 @@ Les permissions et les concessions ne sont accordées ou octroyées que sous ré
 <sup>1</sup> Le Conseil d’Etat peut fixer par voie de règlement les modalités d’exécution de la présente loi.
 
 <sup>2</sup> Il peut également réglementer l’usage commun du domaine public.
+
+<sup>3</sup> Il peut déléguer à la Ville de Genève, par voie de règlement, la compétence d’édicter les prescriptions concernant les conditions d’accès et les règles d’usage de la plage publique des Eaux-Vives pour en assurer la gestion, l’exploitation et la maintenance. Est réservé l’accès gratuit à la plage qui est garanti à l’ensemble de la population. Cette délégation ne donne lieu à aucun transfert de ressources au sens des articles 7 et suivants de la loi-cadre sur la répartition des tâches entre les communes et le canton, du 24 septembre 2015.<sup>(12)</sup>
 
 ### Art. 25 Lois particulières <a id="art-25"></a>
 
@@ -185,28 +181,14 @@ En dérogation à l’article 18, les permissions ou concessions accordées ou o
 
 Les articles 120 à 128 (concessions à bien plaire) de la loi générale du 15 juin 1895 sur les routes, la voirie et les cours d’eau sont abrogés.
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
-
-| L 1 05         L sur le domaine public | 24.06.1961 | 04.08.1961 |
-|---|---|---|
+### Date Entrée en RSG Intitulé d'adoption vigueur L 1 05 L sur le domaine public 24.06.1961 04.08.1961 
 
 Modifications :
 
-| 1.  n.t. : 10/2 | 07.05.1981 | 01.01.1982 |
-|---|---|---|
-| 17.06.1988 | 13.08.1988 |
-
-- 2.  n.t. : 1, 13, 17, 18/1, 19/1, 20, 23, 26-27; a. : 14
-
-| 3.  n.t. : 11 | 02.05.1997 | 28.06.1997 |
-|---|---|---|
-| 4.  n. : 16/2 | 09.06.2000 | 20.10.2000 |
-| 5.  a. : 15/2 | 06.04.2001 | 02.06.2001 |
-| 6.  n.t. : 7, 26 | 15.11.2002 | 11.01.2003 |
-| 7.  n.t. : 26/3 | 17.03.2006 | 16.05.2006 |
-| 8.  n.t. : 13/1, 26/1; a. : 26/2, 26/3 | 19.09.2008 | 25.11.2008 |
-| 9.  n.t. : 10/2 | 28.11.2010 | 01.01.2011 |
-| 10.  n.t. : 10/2 | 11.10.2012 | 01.01.2013 |
-| 11.  n. : (d. : 1/c >> 1/d) 1/c | 07.04.2017 | 03.06.2017 |
-
-silgeneve, 3
+- 1. n.t. : 10/2 07.05.1981 01.01.1982
+- 2. n.t. : 1, 13, 17, 18/1, 19/1, 20, 23, 26-27; 17.06.1988 13.08.1988 a. : 14
+- 3. n.t. : 11 02.05.1997 28.06.1997
+- 4. n. : 16/2 09.06.2000 20.10.2000
+- 5. a. : 15/2 06.04.2001 02.06.2001
+- 6. n.t. : 7, 26 15.11.2002 11.01.2003
+- 7. n.t. : 26/3 17.03.2006 16.05.2006 8. n.t. : 13/1, 26/1; a. : 26/2, 26/3 19.09.2008 25.11.2008 9. n.t. : 10/2 28.11.2010 01.01.2011 10. n.t. : 10/2 11.10.2012 01.01.2013 11. n. : (d. : 1/c >> 1/d) 1/c 07.04.2017 03.06.2017 12. n. : 24/3 08.10.2021 04.12.2021
