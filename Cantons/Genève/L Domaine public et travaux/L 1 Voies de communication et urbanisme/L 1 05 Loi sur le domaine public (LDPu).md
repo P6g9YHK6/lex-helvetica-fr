@@ -4,15 +4,13 @@ nr: "L 1 05"
 title: "Loi sur le domaine public"
 short: "LDPu"
 link: "https://www.lexfind.ch/fe/de/tol/30891"
-version_date: "2017-06-03"
+version_date: "2021-12-04"
 type: "Loi"
 in_force_since: "2003-01-11"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur le domaine public (LDPu) 
+# Loi sur le domaine public (LDPu) 
 
 du 24 juin 1961
 
@@ -28,8 +26,8 @@ Constituent le domaine public :
 
 - a)  les voies publiques cantonales et communales dès leur affectation par l’autorité compétente à l’usage commun et dont le régime est fixé par la loi sur les routes, du 28 avril 1967;
 - b)  le lac et les cours d’eau, dont le régime est fixé par la loi sur les eaux, du 5 juillet 1961;
-- c)  les ressources du sous-sol, dont le régime est fixé par la loi sur les ressources du sous-sol, du 7 avril 2017;[^m11]
-- d)  les biens qui sont déclarés du domaine public en vertu d’autres lois.[^m11]
+- c)  les ressources du sous-sol, dont le régime est fixé par la loi sur les ressources du sous-sol, du 7 avril 2017;<sup>(11)</sup>
+- d)  les biens qui sont déclarés du domaine public en vertu d’autres lois.<sup>(11)</sup>
 
 ### Art. 2 Surveillance générale <a id="art-2"></a>
 
@@ -55,7 +53,7 @@ Les voies publiques sont délimitées par les plans cadastraux et par abornement
 
 Le lac est délimité par le niveau des hautes eaux moyennes.
 
-### Art. 7[^m6] Cours d’eau <a id="art-7"></a>
+### Art. 7<sup>(6)</sup> Cours d’eau <a id="art-7"></a>
 
 Sauf si la limite est fixée par abornement, les cours d’eau sont délimités par le niveau des hautes eaux moyennes; la limite de la végétation permanente est présumée déterminer ce niveau.
 
@@ -71,13 +69,11 @@ L’état de fait prime les indications cadastrales pour délimiter le lac et le
 
 ### Art. 10 Incorporation au domaine public <a id="art-10"></a>
 
-silgeneve, 1
-
 <sup>1</sup> Les biens-fonds acquis par les pouvoirs publics pour être affectés à l’usage commun sont incorporés au domaine public à la requête de l’Etat ou de la commune intéressée.
 
-<sup>2</sup> Les actes de mutation y relatifs sont inscrits par le conservateur du registre foncier au recueil des titres, en conformité des articles 948, alinéa 3, et 972, alinéa 3, du code civil et des articles 205, alinéa 3, lettre b, et 155 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.[^m10]
+<sup>2</sup> Les actes de mutation y relatifs sont inscrits par le conservateur du registre foncier au recueil des titres, en conformité des articles 948, alinéa 3, et 972, alinéa 3, du code civil et des articles 205, alinéa 3, lettre b, et 155 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012.<sup>(10)</sup>
 
-### Art. 11[^m3] Désaffectation <a id="art-11"></a>
+### Art. 11<sup>(3)</sup> Désaffectation <a id="art-11"></a>
 
 <sup>1</sup> Un bien-fonds ne peut, en principe, être distrait du domaine public que par le Grand Conseil.
 
@@ -97,7 +93,7 @@ Chacun peut, dans les limites des lois et des règlements, utiliser le domaine p
 
 ### Art. 13<sup>(2)</sup> Utilisation excédant l’usage commun <a id="art-13"></a>
 
-<sup>1</sup> L'établissement de constructions ou d'installations permanentes ou non permanentes sur le domaine public, son utilisation à des fins industrielles ou commerciales ou toute autre occupation de celui-ci excédant l'usage commun sont subordonnés à une permission.[^m8]
+<sup>1</sup> L'établissement de constructions ou d'installations permanentes ou non permanentes sur le domaine public, son utilisation à des fins industrielles ou commerciales ou toute autre occupation de celui-ci excédant l'usage commun sont subordonnés à une permission.<sup>(8)</sup>
 
 <sup>2</sup> Ils sont subordonnés à une concession s’ils sont assortis de dispositions contractuelles.
 
@@ -111,7 +107,7 @@ Les permissions sont accordées par l’autorité cantonale ou communale qui adm
 
 <sup>1</sup> Les concessions sont octroyées par le Conseil d’Etat ou, si leur durée est supérieure à 25 ans, par le Grand Conseil.
 
-<sup>2</sup> En matière de procédés de réclame, les concessions sont octroyées par les communes.[^m4]
+<sup>2</sup> En matière de procédés de réclame, les concessions sont octroyées par les communes.<sup>(4)</sup>
 
 ### Art. 17<sup>(2)</sup> Conditions <a id="art-17"></a>
 
@@ -139,8 +135,6 @@ Une nouvelle permission ou concession peut être refusée à tout requérant qui
 
 <sup>1</sup> Sous réserve des conditions auxquelles elles sont soumises, les concessions ne peuvent être retirées ou restreintes avant leur expiration que par voie d’expropriation.
 
-silgeneve, 2
-
 <sup>2</sup> Elles sont toutefois révocables par l’autorité qui les a octroyées si le bénéficiaire ne se conforme pas aux dispositions légales ou aux conditions fixées.
 
 ### Art. 22 Enquête publique <a id="art-22"></a>
@@ -159,17 +153,19 @@ Les permissions et les concessions ne sont accordées ou octroyées que sous ré
 
 <sup>2</sup> Il peut également réglementer l’usage commun du domaine public.
 
+<sup>3</sup> Il peut déléguer à la Ville de Genève, par voie de règlement, la compétence d’édicter les prescriptions concernant les conditions d’accès et les règles d’usage de la plage publique des Eaux-Vives pour en assurer la gestion, l’exploitation et la maintenance. Est réservé l’accès gratuit à la plage qui est garanti à l’ensemble de la population. Cette délégation ne donne lieu à aucun transfert de ressources au sens des articles 7 et suivants de la loi-cadre sur la répartition des tâches entre les communes et le canton, du 24 septembre 2015.<sup>(12)</sup>
+
 ### Art. 25 Lois particulières <a id="art-25"></a>
 
 Demeurent réservées les dispositions particulières des lois et règlements fédéraux et cantonaux.
 
-### Art. 26[^m6] Emoluments, taxes et redevances <a id="art-26"></a>
+### Art. 26<sup>(6)</sup> Emoluments, taxes et redevances <a id="art-26"></a>
 
-<sup>1</sup> Les permissions, concessions ou autorisations sont soumises au paiement des émoluments, redevances et taxes fixés par les législations spéciales.[^m8]
+<sup>1</sup> Les permissions, concessions ou autorisations sont soumises au paiement des émoluments, redevances et taxes fixés par les législations spéciales.<sup>(8)</sup>
 
-<sup>2</sup> [^m8]
+<sup>2</sup> <sup>(8)</sup>
 
-<sup>3</sup> [^m8]
+<sup>3</sup> <sup>(8)</sup>
 
 <sup>4</sup> Les règlements d’application fixent le détail des taxes et redevances dans le cadre des montants prévus ci-dessus.
 
@@ -185,35 +181,14 @@ En dérogation à l’article 18, les permissions ou concessions accordées ou o
 
 Les articles 120 à 128 (concessions à bien plaire) de la loi générale du 15 juin 1895 sur les routes, la voirie et les cours d’eau sont abrogés.
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
-
-| L 1 05         L sur le domaine public | 24.06.1961 | 04.08.1961 |
-|---|---|---|
+### Date Entrée en RSG Intitulé d'adoption vigueur L 1 05 L sur le domaine public 24.06.1961 04.08.1961 
 
 Modifications :
 
-| 1.  n.t. : 10/2 | 07.05.1981 | 01.01.1982 |
-|---|---|---|
-| 17.06.1988 | 13.08.1988 |
-
-- 2.  n.t. : 1, 13, 17, 18/1, 19/1, 20, 23, 26-27; a. : 14
-
-| 3.  n.t. : 11 | 02.05.1997 | 28.06.1997 |
-|---|---|---|
-| 4.  n. : 16/2 | 09.06.2000 | 20.10.2000 |
-| 5.  a. : 15/2 | 06.04.2001 | 02.06.2001 |
-| 6.  n.t. : 7, 26 | 15.11.2002 | 11.01.2003 |
-| 7.  n.t. : 26/3 | 17.03.2006 | 16.05.2006 |
-| 8.  n.t. : 13/1, 26/1; a. : 26/2, 26/3 | 19.09.2008 | 25.11.2008 |
-| 9.  n.t. : 10/2 | 28.11.2010 | 01.01.2011 |
-| 10.  n.t. : 10/2 | 11.10.2012 | 01.01.2013 |
-| 11.  n. : (d. : 1/c >> 1/d) 1/c | 07.04.2017 | 03.06.2017 |
-
-silgeneve, 3
-
-[^m3]: 3. n.t. : 11 (02.05.1997, 28.06.1997)
-[^m4]: 4. n. : 16/2 (09.06.2000, 20.10.2000)
-[^m6]: 6. n.t. : 7, 26 (15.11.2002, 11.01.2003)
-[^m8]: 8. n.t. : 13/1, 26/1; a. : 26/2, 26/3 (19.09.2008, 25.11.2008)
-[^m10]: 10. n.t. : 10/2 (11.10.2012, 01.01.2013)
-[^m11]: 11. n. : (d. : 1/c >> 1/d) 1/c (07.04.2017, 03.06.2017)
+- 1. n.t. : 10/2 07.05.1981 01.01.1982
+- 2. n.t. : 1, 13, 17, 18/1, 19/1, 20, 23, 26-27; 17.06.1988 13.08.1988 a. : 14
+- 3. n.t. : 11 02.05.1997 28.06.1997
+- 4. n. : 16/2 09.06.2000 20.10.2000
+- 5. a. : 15/2 06.04.2001 02.06.2001
+- 6. n.t. : 7, 26 15.11.2002 11.01.2003
+- 7. n.t. : 26/3 17.03.2006 16.05.2006 8. n.t. : 13/1, 26/1; a. : 26/2, 26/3 19.09.2008 25.11.2008 9. n.t. : 10/2 28.11.2010 01.01.2011 10. n.t. : 10/2 11.10.2012 01.01.2013 11. n. : (d. : 1/c >> 1/d) 1/c 07.04.2017 03.06.2017 12. n. : 24/3 08.10.2021 04.12.2021
