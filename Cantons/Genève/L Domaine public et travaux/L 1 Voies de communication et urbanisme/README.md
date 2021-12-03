@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [L 1 05](L%201%2005%20Loi%20sur%20le%20domaine%20public%20%28LDPu%29.md) | Loi sur le domaine public | LDPu | 2003-01-11 | 2017-06-03 |
+| [L 1 05](L%201%2005%20Loi%20sur%20le%20domaine%20public%20%28LDPu%29.md) | Loi sur le domaine public | LDPu | 2003-01-11 | 2021-12-04 |
 | [L 1 10](L%201%2010%20Loi%20sur%20les%20routes%20%28LRoutes%29.md) | Loi sur les routes | LRoutes | 2003-10-25 | 2018-09-04 |
 | [L 1 10.03](L%201%2010.03%20R%C3%A8glement%20concernant%20la%20classification%20des%20voies%20publiques%20%28RCVP%29.md) | Règlement concernant la classification des voies publiques | RCVP | 1999-11-04 | 2012-08-29 |
 | [L 1 10.04](L%201%2010.04%20R%C3%A8glement%20portant%20sur%20l%27organisation%20du%20r%C3%A9seau%20routier%20%28RORR%29.md) | Règlement portant sur l'organisation du réseau routier | RORR | 2004-10-23 | 2018-09-04 |
