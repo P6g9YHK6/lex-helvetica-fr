@@ -2,14 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 96](https://img.shields.io/badge/Actes-96-A3261F)
+![Actes: 95](https://img.shields.io/badge/Actes-95-A3261F)
 
 ## Domaines
 
 | RS | Domaine | Actes |
 |---|---|---|
 | [90](90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/) | Développement général de l'économie | <details><summary>6 actes, voir le contenu</summary>📂 <a href="90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/900%20Promotion%20de%20l%27%C3%A9conomie%20cantonale/">900</a> Promotion de l&#x27;économie cantonale (2)<br>📂 <a href="90%20D%C3%A9veloppement%20g%C3%A9n%C3%A9ral%20de%20l%27%C3%A9conomie/901%20Politique%20r%C3%A9gionale/">901</a> Politique régionale (4)</details> |
-| [91](91%20Agriculture/) | Agriculture | <details><summary>29 actes, voir le contenu</summary>📂 <a href="91%20Agriculture/910%20Dispositions%20g%C3%A9n%C3%A9rales/">910</a> Dispositions générales (3)<br>📂 <a href="91%20Agriculture/913%20Am%C3%A9liorations%20fonci%C3%A8res/">913</a> Améliorations foncières (2)<br>📂 <a href="91%20Agriculture/915%20Recherche%20agricole/">915</a> Recherche agricole (1)<br>📂 <a href="91%20Agriculture/916%20Production/">916</a> Production (23)</details> |
+| [91](91%20Agriculture/) | Agriculture | <details><summary>28 actes, voir le contenu</summary>📂 <a href="91%20Agriculture/910%20Dispositions%20g%C3%A9n%C3%A9rales/">910</a> Dispositions générales (3)<br>📂 <a href="91%20Agriculture/913%20Am%C3%A9liorations%20fonci%C3%A8res/">913</a> Améliorations foncières (2)<br>📂 <a href="91%20Agriculture/915%20Recherche%20agricole/">915</a> Recherche agricole (1)<br>📂 <a href="91%20Agriculture/916%20Production/">916</a> Production (22)</details> |
 | [92](92%20For%C3%AAts/) | Forêts – Chasse – Pêche | <details><summary>23 actes, voir le contenu</summary>📂 <a href="92%20For%C3%AAts/921%20For%C3%AAts/">921</a> Forêts (7)<br>📂 <a href="92%20For%C3%AAts/922%20Chasse/">922</a> Chasse (12)<br>📂 <a href="92%20For%C3%AAts/923%20P%C3%AAche/">923</a> Pêche (4)</details> |
 | [93](93%20Industrie%20et%20artisanat/) | Industrie et artisanat | <details><summary>17 actes, voir le contenu</summary>📂 <a href="93%20Industrie%20et%20artisanat/931%20Mines%20et%20carri%C3%A8res/">931</a> Mines et carrières (2)<br>📂 <a href="93%20Industrie%20et%20artisanat/933%20Services/">933</a> Services (15)</details> |
 | [94](94%20Commerce/) | Commerce | <details><summary>15 actes, voir le contenu</summary>📂 <a href="94%20Commerce/941%20Police%20du%20commerce/">941</a> Police du commerce (13)<br>📂 <a href="94%20Commerce/944%20Commerce%20des%20armes%20et%20des%20munitions/">944</a> Commerce des armes et des munitions (2)</details> |
