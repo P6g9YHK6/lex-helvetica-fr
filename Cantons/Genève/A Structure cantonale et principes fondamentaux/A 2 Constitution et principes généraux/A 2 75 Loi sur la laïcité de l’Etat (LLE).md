@@ -4,15 +4,13 @@ nr: "A 2 75"
 title: "Loi sur la laïcité de l’Etat"
 short: "LLE"
 link: "https://www.lexfind.ch/fe/de/tol/32060"
-version_date: "2019-11-21"
+version_date: "2021-12-23"
 type: "Loi"
 in_force_since: "2019-03-09"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la laïcité de l’Etat (LLE) 
+# Loi sur la laïcité de l’Etat (LLE) 
 
 du 26 avril 2018
 
@@ -60,8 +58,6 @@ La présente loi a pour buts :
 
 <sup>3</sup> La présente loi ne fonde pas un droit des organisations religieuses à entretenir des relations avec les autorités.
 
-silgeneve, 1
-
 ### Art. 5 Contribution religieuse volontaire <a id="art-5"></a>
 
 <sup>1</sup> Le département chargé des finances (ci-après : département) est autorisé à percevoir, pour les organisations religieuses qui en font la demande, une contribution religieuse volontaire sous forme d’un droit personnel fixe et de centimes additionnels sur les impôts cantonaux sur la fortune et sur le revenu des personnes physiques domiciliées dans le canton.
@@ -95,7 +91,7 @@ silgeneve, 1
 
 <sup>1</sup> Les manifestations religieuses cultuelles se déroulent sur le domaine privé.
 
-<sup>2</sup> A titre exceptionnel, les manifestations religieuses cultuelles peuvent être autorisées sur le domaine public. Dans ces cas-là, les dispositions de la loi sur les manifestations sur le domaine public, du 26 juin 2008, s’appliquent.
+<sup>2</sup> Les manifestations religieuses cultuelles peuvent être autorisées sur le domaine public. Dans ces cas-là, les dispositions de la loi sur les manifestations sur le domaine public, du 26 juin 2008, s’appliquent.<sup>(2)</sup>
 
 <sup>3</sup> Les manifestations religieuses non cultuelles sur le domaine public sont soumises aux dispositions de la loi sur les manifestations sur le domaine public, du 26 juin 2008.
 
@@ -106,8 +102,6 @@ silgeneve, 1
 <sup>1</sup> Afin de prévenir des troubles graves à l’ordre public, le Conseil d’Etat peut restreindre ou interdire, sur le domaine public, dans les bâtiments publics, y compris les bâtiments scolaires et universitaires, pour une période limitée, le port de signes religieux ostentatoires. En cas de recours, le tribunal compétent statue dans un délai de 15 jours.
 
 <sup>2</sup> Dans les administrations publiques, les établissements publics ou subventionnés, ainsi que dans les tribunaux, le visage doit être visible. Les exceptions sont traitées par voie réglementaire.
-
-silgeneve, 2
 
 ### Art. 8 Accompagnement philosophique, spirituel ou religieux <a id="art-8"></a>
 
@@ -169,12 +163,8 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 
 <sup>2</sup> La contribution religieuse volontaire relative à l’année civile de l’entrée en vigueur de la présente loi demeure régie par les dispositions de l’ancien droit.
 
-silgeneve, 3
-
 ### Date Entrée en RSG Intitulé d'adoption vigueur A 2 75 L sur la laïcité de l’Etat 26.04.2018 09.03.2019 
 
-Modification :
+Modifications :
 
-1\. a. : 3/4 (Arrêt de la chambre 21.11.2019 21.11.2019 constitutionnelle de la Cour de justice ACST/35/2019)
-
-silgeneve, 4
+1\. a. : 3/4 (Arrêt de la chambre 21.11.2019 21.11.2019 constitutionnelle de la Cour de justice ACST/35/2019) 2. n.t. : 6/2 (Arrêt TF 2C_1079/2019) 23.12.2021 23.12.2021
