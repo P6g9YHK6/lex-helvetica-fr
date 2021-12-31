@@ -14,4 +14,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [210](210%20Code%20civil%20suisse%20%28CC%29.md) | Code civil suisse du 10 décembre 1907 | CC | 1912-01-01 | 2021-01-01 ([RO 2006 4165](https://fedlex.data.admin.ch/eli/oc/2006/619)) |
+| [210](210%20Code%20civil%20suisse%20%28CC%29.md) | Code civil suisse du 10 décembre 1907 | CC | 1912-01-01 | 2022-01-01 ([RO 2019 2273](https://fedlex.data.admin.ch/eli/oc/2019/432)) |
