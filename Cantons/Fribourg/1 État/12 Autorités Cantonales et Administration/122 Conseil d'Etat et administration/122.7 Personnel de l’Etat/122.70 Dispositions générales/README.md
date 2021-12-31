@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [122.70.1](122.70.1%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20%28LPers%29.md) | Loi sur le personnel de l'Etat | LPers | 2003-01-01 | 2019-07-01 |
+| [122.70.1](122.70.1%20Loi%20sur%20le%20personnel%20de%20l%27Etat%20%28LPers%29.md) | Loi sur le personnel de l'Etat | LPers | 2003-01-01 | 2022-01-01 ([FR 2021_078](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6635/pdf_file)) |
 | [122.70.11](122.70.11%20R%C3%A8glement%20du%20personnel%20de%20l%27Etat%20%28RPers%29.md) | Règlement du personnel de l'Etat | RPers | 2003-01-01 | 2019-07-01 ([FR 2019_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5511/pdf_file)) |
 | [122.70.12](122.70.12%20R%C3%A8glement%20sur%20le%20temps%20de%20travail%20du%20personnel%20de%20l%27Etat.md) | Règlement sur le temps de travail du personnel de l'Etat |  | 2003-01-01 | 2010-01-01 ([FR 2009_069](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/425/pdf_file)) |
 | [122.70.13](122.70.13%20Ordonnance%20relative%20%C3%A0%20la%20formation%20continue%20du%20personnel%20de%20l%27Etat%20%28ODF%29.md) | Ordonnance relative à la formation continue du personnel de l'Etat | ODF | 2013-01-01 | 2015-06-01 ([FR 2015_076](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4285/pdf_file)) |
