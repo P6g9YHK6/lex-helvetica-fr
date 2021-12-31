@@ -9,5 +9,5 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [610.1](610.1%20Loi%20sur%20les%20finances%20de%20l%27Etat%20%28LFE%29.md) | Loi sur les finances de l'Etat | LFE | 1996-07-01 | 2020-01-01 ([FR 2019_083](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5727/pdf_file)) |
-| [610.11](610.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20finances%20de%20l%27Etat%20%28RFE%29.md) | Règlement d'exécution de la loi sur les finances de l'Etat | RFE | 1996-07-01 | 2015-01-01 ([FR 2014_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4051/pdf_file)) |
+| [610.11](610.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20finances%20de%20l%27Etat%20%28RFE%29.md) | Règlement d'exécution de la loi sur les finances de l'Etat | RFE | 1996-07-01 | 2022-01-01 ([FR 2021_186](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7135/pdf_file)) |
 | [610.16](610.16%20Arr%C3%AAt%C3%A9%20relatif%20aux%20modalit%C3%A9s%20de%20perception%20des%20cr%C3%A9ances%20de%20l%27Etat.md) | Arrêté relatif aux modalités de perception des créances de l'Etat |  | 1998-04-01 | 2003-01-01 ([FR 2003_029](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2741/pdf_file)) |
