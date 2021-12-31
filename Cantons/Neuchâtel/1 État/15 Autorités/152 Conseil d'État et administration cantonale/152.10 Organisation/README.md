@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [152.100](152.100%20Loi%20sur%20l%27organisation%20du%20Conseil%20d%27Etat%20et%20de%20l%27administration%20cantonale%20%28LCE%29.md) | Loi sur l'organisation du Conseil d'Etat et de l'administration cantonale | LCE | 2005-05-31 | 2021-09-01 |
-| [152.100.0](152.100.0%20Arr%C3%AAt%C3%A9%20fixant%20les%20attributions%20et%20l%27organisation%20des%20d%C3%A9partements%20et%20de%20la%20chancellerie%20d%27Etat.md) | Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat |  | 2006-01-01 | 2021-05-25 |
+| [152.100.0](152.100.0%20Arr%C3%AAt%C3%A9%20fixant%20les%20attributions%20et%20l%27organisation%20des%20d%C3%A9partements%20et%20de%20la%20chancellerie%20d%27Etat.md) | Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat |  | 2006-01-01 | 2022-01-01 |
 | [152.100.00](152.100.00%20R%C3%A8glement%20protocolaire%20de%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel.md) | Règlement protocolaire de la République et Canton de Neuchâtel |  | 2003-07-07 | 2011-01-01 |
 | [152.100.001](152.100.001%20R%C3%A8glement%20sur%20l%27organisation%20du%20Conseil%20d%27Etat.md) | Règlement sur l'organisation du Conseil d'Etat |  | 2005-03-16 | 2008-06-01 |
 | [152.100.002](152.100.002%20Arr%C3%AAt%C3%A9%20sur%20l%27organisation%20de%20la%20r%C3%A9forme%20de%20l%27Etat.md) | Arrêté sur l'organisation de la réforme de l'Etat |  | 2006-03-08 | 2013-11-27 |
