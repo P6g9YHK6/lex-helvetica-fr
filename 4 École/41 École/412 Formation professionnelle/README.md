@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 233](https://img.shields.io/badge/Actes-233-A3261F)
+![Actes: 232](https://img.shields.io/badge/Actes-232-A3261F)
 
 ## Actes
 
@@ -142,7 +142,6 @@
 | [412.101.221.43](412.101.221.43%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20carreleuse-carreleur%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 28 septembre 2010 sur la formation professionnelle initiale de carreleuse/carreleur avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.44](412.101.221.44%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> octobre 2010 sur la formation professionnelle initiale de bottière-orthopédiste/bottier-orthopédiste avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2018-10-15 ([RO 2018 3319](https://fedlex.data.admin.ch/eli/oc/2018/537)) |
 | [412.101.221.45](412.101.221.45%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20cordonni%C3%A8re-cordonnier%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> octobre 2010 sur la formation professionnelle initiale de cordonnière/cordonnier avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2018-10-15 ([RO 2018 3323](https://fedlex.data.admin.ch/eli/oc/2018/538)) |
-| [412.101.221.46](412.101.221.46%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20r%C3%A9paratrice%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 1<sup>er</sup> octobre 2010 sur la formation professionnelle initiale de réparatrice de chaussures/réparateur de chaussures avec attestation fédérale de formation professionnelle (AFP) |  | 2011-01-01 | 2018-01-01 ([RO 2017 4875](https://fedlex.data.admin.ch/eli/oc/2017/531)) |
 | [412.101.221.47](412.101.221.47%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 27 octobre 2010 sur la formation professionnelle initiale de boulangère-pâtissière-confiseuse/boulanger-pâtissier-confiseur avec certificat fédéral de capacité (CFC) |  | 2011-01-01 | 2018-01-01 ([RO 2017 6569](https://fedlex.data.admin.ch/eli/oc/2017/726)) |
 | [412.101.221.48](412.101.221.48%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20recycleuse-recycleur%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 23 juillet 2018 sur la formation professionnelle initiale de recycleuse/recycleur avec certificat fédéral de capacité (CFC) |  | 2019-01-01 | 2019-01-01 ([RO 2018 3219](https://fedlex.data.admin.ch/eli/oc/2018/518)) |
 | [412.101.221.49](412.101.221.49%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20c%C3%A9ramiste%20industrielle-c%C3%A9ramiste%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 19 octobre 2021 sur la formation professionnelle initiale de céramiste industrielle / céramiste industriel avec certificat fédéral de capacité (CFC) | CFC | 2022-01-01 | 2022-01-01 ([RO 2021 641](https://fedlex.data.admin.ch/eli/oc/2021/641)) |
