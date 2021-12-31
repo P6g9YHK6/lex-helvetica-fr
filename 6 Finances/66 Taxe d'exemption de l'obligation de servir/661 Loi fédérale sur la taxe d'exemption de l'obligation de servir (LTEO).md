@@ -3,8 +3,8 @@ sr: "661"
 title: "Loi fédérale du 12 juin 1959 sur la taxe d'exemption de l'obligation de servir (LTEO)"
 short: "LTEO"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20190101/fr"
-version_date: "2019-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/1959/2035_2097_2125/20220101/fr"
+version_date: "2022-01-01"
 type: "Loi fédérale"
 adopted: "1959-06-12"
 in_force_since: "1960-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LTEO)
 
-du 12 juin 1959 (Etat le 1<sup>er</sup> janvier 2019)
+du 12 juin 1959 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -33,7 +33,7 @@ arrête:
 
 Les citoyens suisses qui n’accomplissent pas ou n’accomplissent qu’en partie leur obligation de servir[^art_1-3] sous forme de service personnel (service militaire ou service civil) doivent fournir une compensation pécuniaire.
 
-[^art_1-1]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_1-1]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_1-2]: Selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1<sup>er</sup> janv. 1980 ([RO **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 933](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)), les titres marginaux ont été remplacés par des titres médians.
 [^art_1-3]: Nouvelle expression selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)). Il a été tenu compte de cette mod. dans les disp. mentionnées dans ce RO.
 
@@ -50,10 +50,10 @@ Les citoyens suisses qui n’accomplissent pas ou n’accomplissent qu’en part
 <sup>2</sup> N’est pas assujetti à la taxe celui qui, au cours de l’année d’assujettissement, a accompli effectivement son service militaire[^art_2-7], bien qu’il n’ait pas été incorporé pendant l’année entière en tant qu’homme astreint au service.
 
 [^art_2-1]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1<sup>er</sup> janv. 1980 ([RO **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 933](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)). Selon la même disposition, les titres marginaux ont été remplacés par des titres médians.
-[^art_2-2]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_2-2]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_2-3]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 [^art_2-4]: Abrogée par le ch. 8 de l’appendice à la LF du 22 juin 1990, avec effet au 1<sup>er</sup> janv. 1991 ([RO **1990** 1882](https://fedlex.data.admin.ch/eli/oc/1990/1882_1882_1882); [FF **1989** II 1078](https://fedlex.data.admin.ch/eli/fga/1989/2_1194_1078_942)).
-[^art_2-5]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_2-5]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_2-6]: Introduit par le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 [^art_2-7]: Actuellement «son service militaire ou son service civil».
 
@@ -90,15 +90,15 @@ Les citoyens suisses qui n’accomplissent pas ou n’accomplissent qu’en part
 <sup>3</sup> Si l’assujetti décède, la taxe n’est pas perçue pour l’année du décès.[^art_4-11]
 
 [^art_4-1]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1<sup>er</sup> janv. 1980 ([RO **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 933](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)).
-[^art_4-2]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 21 mars 2003 (4<sup>e</sup> révision AI), en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 3837](https://fedlex.data.admin.ch/eli/oc/2003/560); [FF **2001** 3045](https://fedlex.data.admin.ch/eli/fga/2001/617)).
-[^art_4-3]: Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 21 mars 2003 (4<sup>e</sup> révision AI), en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 3837](https://fedlex.data.admin.ch/eli/oc/2003/560); [FF **2001** 3045](https://fedlex.data.admin.ch/eli/fga/2001/617)).
+[^art_4-2]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 mars 2003 (4<sup>e</sup> révision AI), en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 3837](https://fedlex.data.admin.ch/eli/oc/2003/560); [FF **2001** 3045](https://fedlex.data.admin.ch/eli/fga/2001/617)).
+[^art_4-3]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 21 mars 2003 (4<sup>e</sup> révision AI), en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 3837](https://fedlex.data.admin.ch/eli/oc/2003/560); [FF **2001** 3045](https://fedlex.data.admin.ch/eli/fga/2001/617)).
 [^art_4-4]: Introduite par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1<sup>er</sup> janv. 1995 ([RO **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777)[2784](https://fedlex.data.admin.ch/eli/oc/1994/2784_2784_2784)art. 1; [FF **1993** II 708](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)).
 [^art_4-5]: Introduite par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1<sup>er</sup> janv. 1995 ([RO **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777)[2784](https://fedlex.data.admin.ch/eli/oc/1994/2784_2784_2784)art. 1; [FF **1993** II 708](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)).
-[^art_4-6]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_4-6]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_4-7]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 3707](https://fedlex.data.admin.ch/eli/oc/2003/527); [FF **2002** 816](https://fedlex.data.admin.ch/eli/fga/2002/118)).
-[^art_4-8]: Abrogée par le ch. 5 de l’annexe à la LF du 19 mars 2010, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
+[^art_4-8]: Abrogée par l’annexe ch. 5 de la LF du 19 mars 2010, avec effet au 1<sup>er</sup> janv. 2011 ([RO **2010** 6015](https://fedlex.data.admin.ch/eli/oc/2010/869); [FF **2009** 5331](https://fedlex.data.admin.ch/eli/fga/2009/1057)).
 [^art_4-9]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1<sup>er</sup> janv. 1980 ([RO **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 933](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)).
-[^art_4-10]: Introduit par le ch. I de la LF du 17 juin 1994 ([RO **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777); [FF **1993** II 708](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)). Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_4-10]: Introduit par le ch. I de la LF du 17 juin 1994 ([RO **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777); [FF **1993** II 708](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)). Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_4-11]: Introduit par le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1<sup>er</sup> janv. 1980 ([RO **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 933](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)).
 
 ### Art. 4*a*[^art_4a-1] Exonération des Suisses de l’étranger de la taxe militaire[^art_4a-2] <a id="art-4a"></a>
@@ -106,8 +106,8 @@ Les citoyens suisses qui n’accomplissent pas ou n’accomplissent qu’en part
 <sup>1</sup> Est exonéré de la taxe le Suisse de l’étranger qui, pendant au moins six mois au cours de l’année d’assujettissement, est domicilié à l’étranger si:[^art_4a-3]
 
 - a. au début de l’année d’assujettissement, il est domicilié à l’étranger sans interruption depuis plus de trois ans;
-- b.[^art_4a-4] au cours de l’année d’assujettissement, il doit accomplir un service militaire effectif ou un service civil dans l’Etat étranger où il est domicilié ou payer une taxe correspondant à la taxe d’exemption suisse;
-- c.[^art_4a-5] au cours de l’année d’assujettissement, en qualité de ressortissant de l’Etat étranger où il est domicilié, il est à la disposition de l’armée ou du service civil de cet Etat, après y avoir accompli les services réglementaires.
+- b.[^art_4a-4] au cours de l’année d’assujettissement, il doit accomplir un service militaire effectif ou un service civil dans l’État étranger où il est domicilié ou payer une taxe correspondant à la taxe d’exemption suisse;
+- c.[^art_4a-5] au cours de l’année d’assujettissement, en qualité de ressortissant de l’État étranger où il est domicilié, il est à la disposition de l’armée ou du service civil de cet État, après y avoir accompli les services réglementaires.
 
 <sup>2</sup> Si l’homme astreint à l’obligation de servir était domicilié antérieurement à l’étranger, ces séjours sont imputés sur la période de trois ans mentionnée à l’al. 1, let. a, pour autant que leur durée ait été à chaque fois de douze mois au moins.[^art_4a-6]
 
@@ -115,11 +115,11 @@ Les citoyens suisses qui n’accomplissent pas ou n’accomplissent qu’en part
 
 [^art_4a-1]: Introduit par le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1<sup>er</sup> janv. 1995 ([RO **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777)[2784](https://fedlex.data.admin.ch/eli/oc/1994/2784_2784_2784)art. 1; [FF **1993** II 708](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)).
 [^art_4a-2]: Actuellement «la taxe d’exemption de l’obligation de servir».
-[^art_4a-3]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
-[^art_4a-4]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
-[^art_4a-5]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_4a-3]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_4a-4]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_4a-5]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_4a-6]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 3707](https://fedlex.data.admin.ch/eli/oc/2003/527); [FF **2002** 816](https://fedlex.data.admin.ch/eli/fga/2002/118)).
-[^art_4a-7]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_4a-7]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 
 ### Art. 5[^art_5-1] <a id="art-5"></a>
 
@@ -150,11 +150,11 @@ Les citoyens suisses qui n’accomplissent pas ou n’accomplissent qu’en part
 
 <sup>4</sup> Lorsqu’un homme a subi, en participant aux activités énumérées à l’al. 3, let. a, un accident ayant porté atteinte à sa santé, l’art. 4, al. 1, let. b, est applicable.
 
-[^art_7-1]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_7-1]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_7-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
-[^art_7-3]: Introduit par le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_7-3]: Introduit par l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_7-4]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1<sup>er</sup> janv. 2004 ([RO **2003** 3707](https://fedlex.data.admin.ch/eli/oc/2003/527)3712; [FF **2002** 816](https://fedlex.data.admin.ch/eli/fga/2002/118)).
-[^art_7-5]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_7-5]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_7-6]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 [^art_7-7]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1<sup>er</sup> janv. 1995 ([RO **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777)[2784](https://fedlex.data.admin.ch/eli/oc/1994/2784_2784_2784)art. 1 ; [FF **1993** II 708](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)).
 [^art_7-8]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 3707](https://fedlex.data.admin.ch/eli/oc/2003/527); [FF **2002** 816](https://fedlex.data.admin.ch/eli/fga/2002/118)).
@@ -269,7 +269,7 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 [^art_19-1]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1<sup>er</sup> janv. 1980 ([RO **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 933](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)).
 [^art_19-2]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008, en vigueur depuis le 1<sup>er</sup> janv. 2010 ([RO **2009** 1085](https://fedlex.data.admin.ch/eli/oc/2009/170); [FF **2008** 2379](https://fedlex.data.admin.ch/eli/fga/2008/609)).
 [^art_19-3]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
-[^art_19-4]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_19-4]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 
 ### Art. 20[^art_20-1] <a id="art-20"></a>
 
@@ -282,7 +282,7 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 <sup>2</sup> Si l’Assemblée fédérale fait usage de cette faculté, les personnes astreintes mentionnées à l’art. 4, al. 2, ne paient que le supplément de la taxe d’exemption.[^art_21-2]
 
 [^art_21-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1<sup>er</sup> janv. 1995 ([RO **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777)[2784](https://fedlex.data.admin.ch/eli/oc/1994/2784_2784_2784)art. 1; [FF **1993** II 708](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)).
-[^art_21-2]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_21-2]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 
 ## Chapitre 4 Autorités
 
@@ -298,13 +298,12 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 
 <sup>5</sup> Plusieurs cantons peuvent décider de percevoir la taxe en commun. Ils règlent la procédure applicable, l’organisation de la perception ainsi que la composition de la commission de recours. Lorsqu’une telle réglementation fait défaut, la procédure du canton compétent en vertu de l’art. 23 est applicable.[^art_22-3]
 
-<sup>6</sup> Les autorités chargées d’appliquer la présente loi sont habilitées à utiliser systématiquement le numéro d’assuré AVS pour l’accomplissement de leurs tâches légales, conformément à la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^art_22-4].[^art_22-5]
+<sup>6</sup> …[^art_22-4]
 
 [^art_22-1]: Abrogé par le ch. I de la LF du 4 oct. 2002, avec effet au 1<sup>er</sup> janv. 2004 ([RO **2003** 3707](https://fedlex.data.admin.ch/eli/oc/2003/527); [FF **2002** 816](https://fedlex.data.admin.ch/eli/fga/2002/118)).
 [^art_22-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 [^art_22-3]: Introduit par le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1<sup>er</sup> janv. 2004 ([RO **2003** 3707](https://fedlex.data.admin.ch/eli/oc/2003/527); [FF **2002** 816](https://fedlex.data.admin.ch/eli/fga/2002/118)).
-[^art_22-4]: [RS **831.10**](https://fedlex.data.admin.ch/eli/cc/63/837_843_843)
-[^art_22-5]: Introduit par le ch. 7 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS), en vigueur depuis le 1<sup>er</sup> déc. 2007 ([RO **2007** 5259](https://fedlex.data.admin.ch/eli/oc/2007/747); [FF **2006** 515](https://fedlex.data.admin.ch/eli/fga/2006/52)).
+[^art_22-4]: Introduit par l’annexe ch. 7 de la LF du 23 juin 2006 (Nouveau numéro d’assuré AVS) ([RO **2007** 5259](https://fedlex.data.admin.ch/eli/oc/2007/747); [FF **2006** 515](https://fedlex.data.admin.ch/eli/fga/2006/52)). Abrogé par l’annexe ch. 22 de la LF du 18 déc. 2020 (Utilisation systématique du numéro AVS par les autorités), avec effet au 1<sup>er</sup> janv. 2022 ([RO **2021** 758](https://fedlex.data.admin.ch/eli/oc/2021/758); [FF **2019** 6955](https://fedlex.data.admin.ch/eli/fga/2019/2681)).
 
 ### Art. 23[^art_23-1] Compétence <a id="art-23"></a>
 
@@ -380,7 +379,7 @@ La taxe est perçue, selon la législation sur l’impôt fédéral direct, sur 
 <sup>4</sup> La taxe des hommes astreints aux obligations militaires domiciliés à l’étranger est fixée lors de leur retour en Suisse. L’art. 38 est applicable.
 
 [^art_25-1]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1<sup>er</sup> janv. 1995 ([RO **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777)[2784](https://fedlex.data.admin.ch/eli/oc/1994/2784_2784_2784)art. 1 ; [FF **1993** II 708](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)).
-[^art_25-2]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_25-2]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_25-3]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
 
 ### Art. 26[^art_26-1] Bases de la taxation <a id="art-26"></a>
@@ -463,7 +462,7 @@ Ne s’appliquent pas aux procédures de réclamation et de recours visées aux 
 
 ## Chapitre 6 Recouvrement de la taxe
 
-### Art. 32[^art_32-1] Echéance <a id="art-32"></a>
+### Art. 32[^art_32-1] Échéance <a id="art-32"></a>
 
 <sup>1</sup> En règle générale, la taxe est exigible[^art_32-2] le 1<sup>er</sup> mai de l’année civile qui suit l’année d’assujettissement (terme général d’échéance).
 
@@ -563,10 +562,10 @@ Lorsqu’une taxe devenue exécutoire n’a pas été payée à l’échéance, 
 
 <sup>4</sup> Le recours contre les demandes de sûretés n’a pas d’effet suspensif.[^art_36-4]
 
-[^art_36-1]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_36-1]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_36-2]: [RS **281.1**](https://fedlex.data.admin.ch/eli/cc/11/529_488_529)
-[^art_36-3]: Nouvelle teneur selon le ch. 62 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
-[^art_36-4]: Introduit par le ch. 62 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_36-3]: Nouvelle teneur selon l’annexe ch. 62 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
+[^art_36-4]: Introduit par l’annexe ch. 62 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1<sup>er</sup> janv. 2007 ([RO **2006** 2197](https://fedlex.data.admin.ch/eli/oc/2006/352)[1069](https://fedlex.data.admin.ch/eli/oc/2006/188); [FF **2001** 4000](https://fedlex.data.admin.ch/eli/fga/2001/731)).
 
 ### Art. 37[^art_37-1] Sursis et remise <a id="art-37"></a>
 
@@ -589,13 +588,13 @@ Lorsqu’une taxe devenue exécutoire n’a pas été payée à l’échéance, 
 - b. chaque fois qu’un acte officiel tendant à fixer ou à recouvrer la taxe est porté à la connaissance d’une personne tenue au paiement;
 - c. chaque fois qu’une personne tenue au paiement reconnaît expressément la créance.
 
-A chaque interruption, un nouveau délai de prescription commence à courir.
+À chaque interruption, un nouveau délai de prescription commence à courir.
 
 <sup>4</sup> La suspension et l’interruption de la prescription ne peuvent la prolonger de plus de cinq ans.
 
 [^art_38-1]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1<sup>er</sup> janv. 1980 ([RO **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 933](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)).
 [^art_38-2]: Nouvelle teneur selon le ch. I de la LF du 16 mars 2018, en vigueur depuis le 1<sup>er</sup> janv. 2019 ([RO **2018** 3269](https://fedlex.data.admin.ch/eli/oc/2018/528); [FF **2017** 5837](https://fedlex.data.admin.ch/eli/fga/2017/1770)).
-[^art_38-3]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_38-3]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 
 ## Chapitre 7**[^chapitre_7_remboursement_de_la_taxe-1]** Remboursement de la taxe
 
@@ -659,8 +658,8 @@ Celui qui, intentionnellement ou par négligence, ne se conforme pas, malgré so
 <sup>4</sup> Si le jugement d’un tribunal est demandé dans le délai légal, l’administration transmet le dossier au juge pénal. Si le jugement d’un tribunal n’est pas demandé dans le délai légal, le prononcé administratif est assimilé à un jugement passé en force.
 
 [^art_44-1]: [RS **312.0**](https://fedlex.data.admin.ch/eli/cc/2010/267)
-[^art_44-2]: Nouvelle teneur selon le ch. II 20 de l’annexe 1 au code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124)).
-[^art_44-3]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_44-2]: Nouvelle teneur selon l’annexe 1 ch. II 20 du code de procédure pénale du 5 oct. 2007, en vigueur depuis le 1<sup>er</sup> janv. 2011 ([RO **2010** 1881](https://fedlex.data.admin.ch/eli/oc/2010/267); [FF **2006** 1057](https://fedlex.data.admin.ch/eli/fga/2006/124)).
+[^art_44-3]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 
 ## Chapitre 9 Règlement de comptes avec la Confédération
 
@@ -686,13 +685,13 @@ L’emploi de documents dans une procédure concernant l’application de la pr�
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution. Il fixe en particulier les règles relatives à la taxation et à la perception de la taxe des assujettis bénéficiant d’un congé pour l’étranger, ainsi que celles qui concernent la révision des décisions passées en force.[^art_47-2]
 
-<sup>2</sup> Le Conseil fédéral peut déclarer la présente loi applicable aux ressortissants d’Etats étrangers domiciliés en Suisse, si ces Etats astreignent les ressortissants suisses à effectuer en personne un service militaire ou un service civil, ou à verser une taxe d’exemption.[^art_47-3]
+<sup>2</sup> Le Conseil fédéral peut déclarer la présente loi applicable aux ressortissants d’États étrangers domiciliés en Suisse, si ces États astreignent les ressortissants suisses à effectuer en personne un service militaire ou un service civil, ou à verser une taxe d’exemption.[^art_47-3]
 
 <sup>3</sup> …[^art_47-4]
 
 [^art_47-1]: Nouvelle teneur selon le ch. I de la LF du 22 juin 1979, en vigueur depuis le 1<sup>er</sup> janv. 1980 ([RO **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 933](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)).
 [^art_47-2]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1<sup>er</sup> janv. 1995 ([RO **1994** 2777](https://fedlex.data.admin.ch/eli/oc/1994/2777_2777_2777)[2784](https://fedlex.data.admin.ch/eli/oc/1994/2784_2784_2784)art. 1; [FF **1993** II 708](https://fedlex.data.admin.ch/eli/fga/1993/2_730_708_639)).
-[^art_47-3]: Nouvelle teneur selon le ch. 9 de l’annexe à la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
+[^art_47-3]: Nouvelle teneur selon l’annexe ch. 9 de la LF du 6 oct. 1995 sur le service civil, en vigueur depuis le 1<sup>er</sup> janv. 1997 ([RO **1996** 1445](https://fedlex.data.admin.ch/eli/oc/1996/1445_1445_1445); [FF **1994** III 1597](https://fedlex.data.admin.ch/eli/fga/1994/3__1597_)).
 [^art_47-4]: Introduit par le ch. I de la LF du 22 juin 1979 ([RO **1979** 1733](https://fedlex.data.admin.ch/eli/oc/1979/1733_1733_1733); [FF **1978** II 933](https://fedlex.data.admin.ch/eli/fga/1978/2_913_933_913)). Abrogé par le ch. I de la LF du 3 oct. 2008, avec effet au 1<sup>er</sup> janv. 2010 ([RO **2009** 1085](https://fedlex.data.admin.ch/eli/oc/2009/170); [FF **2008** 2379](https://fedlex.data.admin.ch/eli/fga/2008/609)).
 
 ### Art. 48 Abrogation du droit ancien <a id="art-48"></a>

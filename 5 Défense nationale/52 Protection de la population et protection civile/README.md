@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [520.1](520.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20la%20population%20et%20sur%20la%20protection%20civile%20%28LPPCi%29.md) | Loi fédérale du 20 décembre 2019 sur la protection de la population et sur la protection civile (LPPCi) | LPPCi | 2021-01-01 | 2021-01-01 ([RO 2020 4995](https://fedlex.data.admin.ch/eli/oc/2020/887)) |
+| [520.1](520.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20protection%20de%20la%20population%20et%20sur%20la%20protection%20civile%20%28LPPCi%29.md) | Loi fédérale du 20 décembre 2019 sur la protection de la population et sur la protection civile (LPPCi) | LPPCi | 2021-01-01 | 2022-01-01 ([RO 2021 758](https://fedlex.data.admin.ch/eli/oc/2021/758)) |
 | [520.11](520.11%20Ordonnance%20sur%20la%20protection%20civile%20%28OPCi%29.md) | Ordonnance du 11 novembre 2020 sur la protection civile (OPCi) | OPCi | 2021-01-01 | 2021-06-02 ([RO 2021 320](https://fedlex.data.admin.ch/eli/oc/2021/320)) |
 | [520.12](520.12%20Ordonnance%20sur%20la%20protection%20de%20la%20population%20%28OProP%29.md) | Ordonnance du 11 novembre 2020 sur la protection de la population (OProP) | OProP | 2021-01-01 | 2021-01-01 ([RO 2020 5087](https://fedlex.data.admin.ch/eli/oc/2020/889)) |
 | [520.13](520.13%20Ordonnance%20r%C3%A9glant%20la%20coordination%20du%20service%20m%C3%A9t%C3%A9orologique.md) | Ordonnance du 21 août 2013 réglant la coordination du service météorologique |  | 2013-10-01 | 2013-10-01 ([RO 2013 3167](https://fedlex.data.admin.ch/eli/oc/2013/603)) |
