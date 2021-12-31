@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [641.51](641.51%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imposition%20des%20v%C3%A9hicules%20automobiles%20%28Limpauto%29.md) | Loi fédérale du 21 juin 1996 sur l'imposition des véhicules automobiles (Limpauto) | Limpauto | 1997-01-01 | 2022-01-01 ([RO 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
-| [641.511](641.511%20Ordonnance%20sur%20l%27imposition%20des%20v%C3%A9hicules%20automobiles%20%28Oimpauto%29.md) | Ordonnance du 20 novembre 1996 sur l'imposition des véhicules automobiles (Oimpauto) | Oimpauto | 1997-01-01 | 2007-05-01 ([RO 2007 1469](https://fedlex.data.admin.ch/eli/oc/2007/250)) |
+| [641.511](641.511%20Ordonnance%20sur%20l%27imposition%20des%20v%C3%A9hicules%20automobiles%20%28Oimpauto%29.md) | Ordonnance du 20 novembre 1996 sur l'imposition des véhicules automobiles (Oimpauto) | Oimpauto | 1997-01-01 | 2022-01-01 ([RO 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
