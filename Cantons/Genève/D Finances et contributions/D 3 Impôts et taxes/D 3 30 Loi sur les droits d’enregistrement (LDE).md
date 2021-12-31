@@ -4,15 +4,13 @@ nr: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 short: "LDE"
 link: "https://www.lexfind.ch/fe/de/tol/31401"
-version_date: "2020-01-01"
+version_date: "2022-01-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur les droits d’enregistrement (LDE) 
+# Loi sur les droits d’enregistrement (LDE) 
 
 du 9 octobre 1969
 
@@ -55,9 +53,6 @@ Sont soumis obligatoirement à l’enregistrement, sous réserve des exceptions 
 - i)   les cessions de droits mentionnées à l’article 50, alinéa 2, quelle que soit leur forme;
 - j)   les reprises de biens visées à l’article 57 ainsi que les souscriptions d’actions de sociétés anonymes et de parts de sociétés à responsabilité limitée;
 - k)  les contrats d’entreprise mentionnés à l’article 83, alinéa 2, et autres contrats analogues;<sup>(5)</sup>
-
-silgeneve, 1
-
 - l)   les actes et opérations mentionnés dans un acte civil, un compromis ou un jugement arbitral, ou dont il est fait état dans une opération présentée à l’enregistrement, à la condition qu’ils n’aient pas été auparavant enregistrés ou ne soient pas exempts de cette formalité;<sup>(5)</sup>
 - m) les actes civils et judiciaires et toute pièce établis hors du canton de Genève, dont il est fait état dans un acte civil ou judiciaire, lui-même présenté à l’enregistrement à Genève; cette disposition s’applique même si les actes et les opérations dont il est fait état ont été effectués hors du canton de Genève, à moins qu’il n’en résulte une double imposition contraire au droit fédéral.<sup>(5)</sup>
 
@@ -101,10 +96,7 @@ Sont exempts de la formalité de l’enregistrement obligatoire :
 - q)  les certificats de vie;
 - r)  les actes, titres, pièces et documents mentionnés ou décrits dans un inventaire, un vidimus, une procuration, un acte de cautionnement, un acte portant décharge de mandat, un jugement, une ordonnance ou une expédition de jugement, à condition qu’ils ne soient pas de par leur nature soumis obligatoirement à cette formalité;
 - s)  les actes et opérations mentionnés aux articles 121, 125 et 128;
-- t)   les actes, écrits et pièces portant partage sous seing privé de biens exclusivement mobiliers dépendant de successions ouvertes dans le canton de Genève, lorsque l'actif net successoral est inférieur à
-
-silgeneve, 2 50 000 francs et à la condition que cet actif soit dévolu aux héritiers mentionnés aux articles 6A et 17 de la loi sur les droits de succession, du 26 novembre 1960;<sup>(43)</sup>
-
+- t)   les actes, écrits et pièces portant partage sous seing privé de biens exclusivement mobiliers dépendant de successions ouvertes dans le canton de Genève, lorsque l'actif net successoral est inférieur à 50 000 francs et à la condition que cet actif soit dévolu aux héritiers mentionnés aux articles 6A et 17 de la loi sur les droits de succession, du 26 novembre 1960;<sup>(43)</sup>
 - u)  les donations faites aux institutions visées à l’article 28;<sup>(50)</sup>
 - v)  les donations de biens mobiliers dont il est fait état à l’article 29, alinéa 5;
 - w) les autres actes et opérations spécialement exemptés par des dispositions légales.
@@ -169,9 +161,7 @@ silgeneve, 2 50 000 francs et à la condition que cet actif soit dévolu aux hé
 
 <sup>2</sup> Les droits d’enregistrement sur les actes hypothécaires, y compris les centimes additionnels, sont réduits de moitié pour les opérations n’excédant pas 1 million de francs au sens de l’alinéa 1.
 
-<sup>3</sup> Le bénéficiaire de la réduction doit, dans tous les cas, 2 ans au maximum après l’enregistrement de l’acte d’acquisition, remettre à l’administration la preuve de l’affectation de l’immeuble à sa résidence principale. Il
-
-silgeneve, 3 doit, en outre, dès ce moment, occuper ce dernier, conformément à l’alinéa 1, durant une période continue de 3 ans. A défaut, le solde non perçu des droits est immédiatement exigible. Fait exception le cas du décès du bénéficiaire.
+<sup>3</sup> Le bénéficiaire de la réduction doit, dans tous les cas, 2 ans au maximum après l’enregistrement de l’acte d’acquisition, remettre à l’administration la preuve de l’affectation de l’immeuble à sa résidence principale. Il doit, en outre, dès ce moment, occuper ce dernier, conformément à l’alinéa 1, durant une période continue de 3 ans. A défaut, le solde non perçu des droits est immédiatement exigible. Fait exception le cas du décès du bénéficiaire.
 
 <sup>4</sup> En cas d’aliénation de l’immeuble, le débiteur des droits au sens de l’article 161, alinéa 1, est responsable du paiement de la reprise des droits.
 
@@ -221,9 +211,7 @@ silgeneve, 3 doit, en outre, dès ce moment, occuper ce dernier, conformément �
 
 ### Art. 11 Principe <a id="art-11"></a>
 
-<sup>1</sup> Sous réserve des exceptions mentionnées aux articles 6, lettres u et v, 28 et 29, alinéa 5, toute disposition entre vifs par laquelle une personne physique ou morale cède, sans contrepartie correspondante, à une autre
-
-silgeneve, 4 personne physique ou morale, tout ou partie de ses biens ou de ses droits, en propriété, en nue-propriété ou en usufruit, est, en tant que donation, soumise obligatoirement aux droits d’enregistrement.<sup>(50)</sup>
+<sup>1</sup> Sous réserve des exceptions mentionnées aux articles 6, lettres u et v, 28 et 29, alinéa 5, toute disposition entre vifs par laquelle une personne physique ou morale cède, sans contrepartie correspondante, à une autre personne physique ou morale, tout ou partie de ses biens ou de ses droits, en propriété, en nue-propriété ou en usufruit, est, en tant que donation, soumise obligatoirement aux droits d’enregistrement.<sup>(50)</sup>
 
 <sup>2</sup> Est également réputé donation, tout abandon de biens, de droits ou d’autres avantages semblables, ainsi que toute remise de dette, concédés à titre gratuit.
 
@@ -287,8 +275,6 @@ silgeneve, 4 personne physique ou morale, tout ou partie de ses biens ou de ses 
 
 ### Assurances
 
-silgeneve, 5
-
 <sup>6</sup> Les assurances sur la vie sont taxées sur leur valeur de rachat au jour de la donation.
 
 #### Art. 16 Rentes viagères <a id="art-16"></a>
@@ -323,9 +309,7 @@ Les immeubles et droits immobiliers sont estimés à leur valeur vénale au jour
 
 <sup>3</sup> Les dettes hypothécaires constituées sous forme de titres au porteur ne peuvent être déduites que si les porteurs sont indiqués par le donateur et déterminés d’une façon certaine. Sans qu’il soit dérogé aux dispositions de l’alinéa 2, l’administration de l’enregistrement<sup>(61)</sup> peut en outre exiger que le donateur apporte la preuve, par une attestation fiscale, que la créance ou les intérêts en dérivant ont été effectivement déclarés antérieurement à la donation à l’administration fiscale du domicile du porteur.
 
-<sup>4</sup> Il n’est admis aucune déduction sur les donations d’immeubles faites par un donateur domicilié hors du canton. Toutefois, les dettes hypothécaires grevant ces immeubles au moment de l’enregistrement de la donation depuis une année au moins, sont déduites, si le créancier est domicilié en Suisse et à la condition que la
-
-silgeneve, 6 créance ait été effectivement déclarée antérieurement à la donation à l’administration fiscale du domicile du créancier ou que la créance ait été constituée par des établissements non assujettis à cette déclaration.
+<sup>4</sup> Il n’est admis aucune déduction sur les donations d’immeubles faites par un donateur domicilié hors du canton. Toutefois, les dettes hypothécaires grevant ces immeubles au moment de l’enregistrement de la donation depuis une année au moins, sont déduites, si le créancier est domicilié en Suisse et à la condition que la créance ait été effectivement déclarée antérieurement à la donation à l’administration fiscale du domicile du créancier ou que la créance ait été constituée par des établissements non assujettis à cette déclaration.
 
 <sup>5</sup> Pour la perception des droits, il n’est pas tenu compte de la réserve d’usufruit faite au profit du donateur.
 
@@ -399,8 +383,6 @@ Pour tous les cas non prévus aux articles 19 à 22, le tarif est fixé à :
 
 Il n'est perçu aucun centime additionnel sur les droits de donation de la première catégorie, visée à l'article 19.
 
-silgeneve, 7
-
 #### Art. 25<sup>(43)</sup> Calcul des droits <a id="art-25"></a>
 
 Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 19, et 21 à 23, en tenant compte des taux applicables aux tranches inférieures ainsi que de l'exonération de base.
@@ -450,8 +432,6 @@ Le calcul des droits s'effectue conformément aux barèmes prévus aux articles 
 <sup>1</sup> Le capital de dotation des fondations est soumis aux dispositions du présent titre.
 
 ### Personnes morales
-
-silgeneve, 8
 
 <sup>2</sup> Les donations subséquentes faites à ces fondations ainsi que les donations faites à toute autre personne morale sont soumises aux dispositions du présent titre.
 
@@ -508,7 +488,7 @@ Il n’est dû qu’un droit fixe de 10 francs pour l’acte qui constate la ren
 
 ### Art. 34 Transferts d’actions de sociétés immobilières <a id="art-34"></a>
 
-silgeneve, 9 Sous réserve des exceptions mentionnées à l’article 6, lettre r, les transferts d’actions de sociétés anonymes immobilières sont soumis au droit de vente prévu à l’article 33, lorsqu’ils sont constatés dans des actes présentés obligatoirement ou facultativement à l’enregistrement.
+Sous réserve des exceptions mentionnées à l’article 6, lettre r, les transferts d’actions de sociétés anonymes immobilières sont soumis au droit de vente prévu à l’article 33, lorsqu’ils sont constatés dans des actes présentés obligatoirement ou facultativement à l’enregistrement.
 
 ### Art. 35 Principes en matière d’estimation des biens immobiliers <a id="art-35"></a>
 
@@ -555,8 +535,6 @@ En cas d’exercice d’un droit de préemption légal, les droits perçus sur l
 #### Art. 41 Rescision de vente <a id="art-41"></a>
 
 <sup>1</sup> En cas de rescision de vente par décision judiciaire, les droits perçus sur cette vente sont restitués, si le jugement, qui a prononcé cette rescision, a ordonné, eu égard à la bonne foi du débiteur des droits, la restitution de ces derniers.
-
-silgeneve, 10
 
 <sup>2</sup> Les droits sont dus sur le retour de l’immeuble au propriétaire primitif, sauf si l’autorité judiciaire a constaté, lors de la rescision de la vente, la bonne foi du débiteur des nouveaux droits et ordonné cette restitution.
 
@@ -612,8 +590,6 @@ Les rectifications de limites de propriétés agricoles faites par voie de vente
 
 ### Charges foncières
 
-silgeneve, 11
-
 <sup>5</sup> La constitution de charges foncières est soumise au droit de 1‰ sur la valeur indiquée dans la réquisition d’inscription au registre foncier; toutefois, aucun droit n’est perçu si la charge foncière garantit la rente due par le bénéficiaire d’un droit de superficie.
 
 ### Obligations des parties
@@ -668,7 +644,7 @@ L'exemption prévue à l'article 42, alinéas 1 et 3, est applicable aux actes �
 
 <sup>1</sup> Les ventes volontaires aux enchères publiques de biens mobiliers sont soumises au droit de 5%.
 
-<sup>2</sup> Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du département des finances et des ressources humaines<sup>(62)</sup>, 10 jours au moins avant le début de la vente. silgeneve, 12
+<sup>2</sup> Ce droit est réduit à 2% pour les ventes de collections à caractère artistique, archéologique, historique ou littéraire, à condition que la demande d’application du taux réduit soit faite au conseiller d’Etat chargé du département des finances et des ressources humaines<sup>(62)</sup>, 10 jours au moins avant le début de la vente.
 
 <sup>3</sup> Ces droits sont perçus sur le produit brut des ventes.
 
@@ -724,8 +700,6 @@ Il n’est dû qu’un droit fixe de 5 francs sur l’acte par lequel un débite
 
 #### Art. 61A<sup>(53)</sup> Restructurations <a id="art-61a"></a>
 
-silgeneve, 13
-
 <sup>1</sup> Il n'est perçu aucun droit prévu au présent titre en cas de restructuration en franchise d’impôts au sens des articles 20, alinéa 1, de la loi sur l’imposition des personnes physiques, du 27 septembre 2009, et 24, alinéas 3 et 3<sup>quater</sup> de la loi fédérale sur l’harmonisation des impôts directs des cantons et des communes, du 14 décembre 1990.
 
 <sup>2</sup> En cas de non-respect du délai de blocage prévu par les lois mentionnées à l'alinéa précédent, les droits d’enregistrement sont perçus après coup. Le droit de procéder à la reprise des droits se prescrit par 5 ans à compter de la date du non-respect du délai de blocage.
@@ -770,8 +744,6 @@ Les biens faisant l’objet du partage successoral, du changement ou de la liqui
 #### Art. 64 1<sup>er</sup> partage <a id="art-64"></a>
 
 Le droit de partage n’est applicable qu’une seule fois sur les biens faisant l’objet des opérations prévues aux articles 62 et 63, qu’il s’agisse d’un partage total ou de partages partiels et à condition que tous les ayants droit participent à l’opération ou y soient représentés.
-
-silgeneve, 14
 
 #### Art. 65 Partage avec constitution de rente viagère <a id="art-65"></a>
 
@@ -820,8 +792,6 @@ Lorsque le changement ou la liquidation du régime matrimonial attribue à l'un 
 <sup>2</sup> Cette disposition est applicable seulement si la cession a lieu dans l’année qui suit le jour où le jugement de séparation de biens est devenu définitif.
 
 ## Titre VII Echanges
-
-silgeneve, 15
 
 ### Art. 72 Principes en matière d’estimation des biens immobiliers<sup>(24)</sup> <a id="art-72"></a>
 
@@ -875,7 +845,7 @@ Il ne peut être perçu aucun centime additionnel sur les droits proportionnels 
 
 ### Art. 79 Taux <a id="art-79"></a>
 
-Sont soumis au droit de 2‰, les baux, sous-baux et autres conventions de location ainsi que leur prorogation. silgeneve, 16
+Sont soumis au droit de 2‰, les baux, sous-baux et autres conventions de location ainsi que leur prorogation.
 
 ### Art. 80 Valeur <a id="art-80"></a>
 
@@ -931,8 +901,6 @@ Les titres régis par les articles 875 à 883 du code civil ne sont pas soumis a
 
 Les emprunts contractés par les communes du canton de Genève sont exempts des droits d’enregistrement.
 
-silgeneve, 17
-
 ### Art. 89<sup>(50)</sup> Autres institutions <a id="art-89"></a>
 
 <sup>1</sup> Les emprunts contractés exclusivement dans un but d’utilité publique par les institutions visées à l’article 28 sont exemptés des droits d’enregistrement.
@@ -958,9 +926,9 @@ Ne sont soumis qu’à un droit fixe de 5 francs :
 
 ### Titre XI<sup>(14)</sup> Cessions de créances
 
-#### Art. 91<sup>(14)</sup> Taux <a id="art-91"></a>
+#### Art. 91<sup>(65)</sup> Taux <a id="art-91"></a>
 
-Le droit exigible lors de l’enregistrement d’actes constatant une cession de créance est de 0,65% de la valeur nominale de la créance cédée.
+Le droit exigible lors de l’enregistrement d’actes constatant une cession de créance est de 0,65% de la valeur nominale de la créance cédée. Aucun droit n’est exigible lors de la cession d’une cédule hypothécaire de registre ou d’une cédule hypothécaire sur papier pour laquelle le droit a déjà été prélevé en vertu de l’article 84.
 
 #### Art. 92 Créances sur immeubles sis hors du canton <a id="art-92"></a>
 
@@ -987,8 +955,6 @@ Les cessions des créances hypothécaires grevant exclusivement des immeubles si
 ### Art. 96 Cas d’exemption <a id="art-96"></a>
 
 <sup>1</sup> Il n’est perçu aucun droit proportionnel sur la rente ou pension constituée en paiement du prix de vente ou de la soulte dans les cas visés aux articles 33, 52, 66 et 72, lorsque cette rente ou pension est constituée par l’acte même de vente ou d’échange.
-
-silgeneve, 18
 
 <sup>2</sup> La conversion d’un usufruit conventionnel en rente viagère intervenue au cours d’un acte de partage ou de donation, ainsi que la conversion de l’usufruit légal du conjoint survivant en rente viagère, n’est passible d’aucun droit, à condition que les prestations soient équivalentes en valeur.
 
@@ -1051,8 +1017,6 @@ Sont exempts de l’enregistrement :
 
 <sup>3</sup> Toutefois, il n’est dû aucun droit sur les reprises de dettes résultant d’actes enregistrés contenues dans les actes translatifs de la propriété de biens immobiliers.
 
-silgeneve, 19
-
 ### Reprises de dettes dans d’autres actes
 
 <sup>4</sup> Il n’est dû aucun droit sur les reprises de dettes, qu’elles résultent ou non d’actes enregistrés, lorsqu’elles sont contenues dans un partage, dans une donation, dans un changement ou une liquidation du régime matrimonial ou dans un acte translatif de la propriété de biens mobiliers visé à l’article 52.
@@ -1113,7 +1077,7 @@ Il est perçu un droit de 1‰ sur le montant des quittances, décharges, rembou
 
 ### Art. 111 Exemption <a id="art-111"></a>
 
-silgeneve, 20 Le droit prévu à l’article 110 n’est pas perçu lorsque l’acte ou l’opération, qui donne lieu à quittance, est luimême assujetti à un autre droit proportionnel.
+Le droit prévu à l’article 110 n’est pas perçu lorsque l’acte ou l’opération, qui donne lieu à quittance, est luimême assujetti à un autre droit proportionnel.
 
 ### Art. 112 Droit fixe <a id="art-112"></a>
 
@@ -1168,8 +1132,6 @@ Sont soumis au droit fixe de 2 francs :
 
 ### Chapitre I Principe
 
-silgeneve, 21
-
 #### Art. 117 Principe <a id="art-117"></a>
 
 Tous les actes ou opérations que la présente loi assujettit obligatoirement à l’enregistrement, mais qui n’ont pas été soumis à cette formalité, doivent être enregistrés, dès que ces actes ou opérations sont mentionnés dans un jugement ou dans un acte établi ou reçu en dépôt par une autorité judiciaire.
@@ -1221,8 +1183,6 @@ Sont exempts de la formalité de l’enregistrement :
 - n)  les certificats relatifs à la capacité civile et à l’exercice de la puissance paternelle;
 - o)  les actes de signification et les citations faits par le ministère d’un huissier ou par voie postale;<sup>(55)</sup>
 - p)  tous les autres actes et opérations spécialement exemptés par des dispositions légales.
-
-silgeneve, 22
 
 ### Chapitre III Actes judiciaires et civils du Tribunal civil<sup>(56)</sup>
 
@@ -1281,9 +1241,6 @@ Sont exempts de la formalité de l’enregistrement, les extraits, copies certif
 - h)  les jugements rendus en application de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, de la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;<sup>(33)</sup>
 - i)   les compromis et jugements arbitraux lorsqu’une des parties au moins est domiciliée dans le canton de Genève;
 - j)   les procès-verbaux de non-conciliation;
-
-silgeneve, 23
-
 - k)  tous les autres actes et opérations spécialement exemptés par des dispositions légales.
 
 ### Chapitre IV Actes judiciaires et civils de la Cour de justice
@@ -1306,11 +1263,13 @@ Sont soumis obligatoirement à l’enregistrement en matière civile :
 - b)  10 francs sur toutes les pièces mentionnées à l’article 126, sous lettres a, b et e;
 - c)  20 francs sur tout arrêt, jugement ou décision statuant sur sentence arbitrale.
 
-<sup>2</sup> Il est perçu en outre un droit proportionnel de <sup>3</sup>/<sup>4</sup>% sur toute condamnation au paiement de sommes ou à des prestations résultant d’un arrêt, d’un jugement ou d’une décision statuant sur sentence arbitrale, lorsque l’enregistrement en est obligatoire.
+<sup>2</sup> Il est perçu en outre un droit proportionnel de <sup>3</sup>/[^art_127-1]% sur toute condamnation au paiement de sommes ou à des prestations résultant d’un arrêt, d’un jugement ou d’une décision statuant sur sentence arbitrale, lorsque l’enregistrement en est obligatoire.
 
 <sup>3</sup> Sont en outre exigibles les droits prévus par la présente loi sur tous les actes et opérations cités ou mentionnés dans la minute de l’arrêt, du jugement ou de la décision statuant en matière de sentence arbitrale, à moins que lesdits actes et opérations n’aient été préalablement enregistrés.
 
 <sup>4</sup> Les droits fixes et proportionnels sont perçus sur la minute.
+
+[^art_127-1]: (23)
 
 #### Art. 128 Actes exempts de l’enregistrement <a id="art-128"></a>
 
@@ -1338,8 +1297,6 @@ Les arrêts, jugements, ordonnances et décisions au fond, les expéditions de p
 #### Art. 130 Sursis à perception <a id="art-130"></a>
 
 <sup>1</sup> Le droit proportionnel, prévu à l’article 129, lettre b, n’est perçu que lorsque l’arrêt, le jugement, la décision du tribunal ou celle d’une autorité administrative genevoise, le jugement arbitral rendu exécutoire ou le procèsverbal de conciliation, ont pris force de chose jugée.
-
-silgeneve, 24
 
 <sup>2</sup> Toutefois, ce droit peut être perçu antérieurement, si la nature de l’opération obligatoirement taxable et le montant du droit à percevoir ne sont contestés par aucune des parties à l’instance.
 
@@ -1401,8 +1358,6 @@ L’administration de l’enregistrement<sup>(61)</sup> est dispensée de déliv
 
 ### Art. 141 Délivrance d’expéditions, extraits et copies <a id="art-141"></a>
 
-silgeneve, 25
-
 <sup>1</sup> Les notaires, les huissiers judiciaires, les préposés aux offices cantonaux des poursuites et des faillites<sup>(63)</sup> et le conservateur du registre foncier ne peuvent délivrer aucune expédition, aucun extrait ou copie certifié conforme d’actes civils ou judiciaires soumis à l’enregistrement, sans que ces actes civils ou judiciaires n’aient été préalablement enregistrés.
 
 ### Actes annexés ou mentionnés
@@ -1449,7 +1404,7 @@ Les notaires et les huissiers judiciaires sont tenus de présenter leurs répert
 
 #### Art. 147 Obligations et responsabilité des notaires <a id="art-147"></a>
 
-<sup>1</sup> Les notaires ne doivent recevoir aucun acte de mutation immobilière ou de transfert d’immeubles, sans qu’ils se soient préalablement assurés du paiement des droits de succession afférents à l’immeuble dont ils requièrent la mutation ou le transfert, sous réserve des dispositions de l’article 73 de la loi sur les droits de succession, du 26 novembre 1960. silgeneve, 26
+<sup>1</sup> Les notaires ne doivent recevoir aucun acte de mutation immobilière ou de transfert d’immeubles, sans qu’ils se soient préalablement assurés du paiement des droits de succession afférents à l’immeuble dont ils requièrent la mutation ou le transfert, sous réserve des dispositions de l’article 73 de la loi sur les droits de succession, du 26 novembre 1960.
 
 <sup>2</sup> En cas d’infraction à l’alinéa 1, les notaires sont personnellement responsables des droits dus à l’Etat.
 
@@ -1461,7 +1416,7 @@ L’huissier judiciaire chargé de la vente aux enchères de biens meubles doit 
 
 <sup>1</sup> Le personnel de l’administration de l’enregistrement<sup>(61)</sup> prête le serment de remplir ses fonctions avec ponctualité et impartialité et de garder le secret le plus absolu sur tout ce dont il a connaissance dans l’exercice de ses fonctions. Ce personnel reste tenu au secret fiscal lors même qu’il n’exerce plus ses fonctions.
 
-<sup>2</sup> Tout employé ou fonctionnaire qui, sans autorisation, révèle à un tiers un renseignement dont il a eu connaissance dans l’exercice de ses fonctions, est passible de la révocation, sans préjudice des peines prévues par le code pénal.
+<sup>2</sup> Tout employé ou fonctionnaire qui, sans autorisation, révèle à un tiers un renseignement dont il a eu connaissance dans l’exercice de ses fonctions, est passible de la révocation, sans préjudice des peines prévues par le code pénal suisse, du 21 décembre 1937.
 
 ### Exceptions
 
@@ -1505,8 +1460,6 @@ Toutes les décisions et opérations incombant à l’administration de l’enre
 <sup>3</sup> Lorsque le notaire atteste l’urgence de la réquisition d’inscription au registre foncier, au registre du commerce ou au registre des régimes matrimoniaux, il peut obtenir de l’administration de l’enregistrement<sup>(61)</sup>, dès la transcription de l’acte sur le registre approprié, le numéro du volume et celui de l’acte pour les apposer sur l’expédition.
 
 <sup>4</sup> Pour les droits dont le recouvrement s’opère ensuite de l’envoi d’un bordereau, la mention de l’enregistrement n’est transcrite que lorsque la totalité des droits a été acquittée.
-
-silgeneve, 27
 
 #### Art. 153<sup>(61)</sup> <a id="art-153"></a>
 
@@ -1559,7 +1512,7 @@ Tous les autres actes et opérations obligatoirement soumis à l’enregistremen
 
 ### Art. 161 Débiteurs des droits <a id="art-161"></a>
 
-<sup>1</sup> Les droits dus sur les actes et opérations soumis obligatoirement ou facultativement à l’enregistrement doivent être payés avant cette formalité : silgeneve, 28
+<sup>1</sup> Les droits dus sur les actes et opérations soumis obligatoirement ou facultativement à l’enregistrement doivent être payés avant cette formalité :
 
 - a)  par les notaires, pour les actes de leur ministère;
 - b)  par les huissiers judiciaires, pour les actes de leur ministère;
@@ -1615,8 +1568,6 @@ Dans des cas exceptionnels, le directeur de l’administration de l’enregistre
 <sup>1</sup> L ’administration de l’enregistrement<sup>(61)</sup> envoie un bordereau dans les cas où la loi prévoit une telle notification, notamment pour le recouvrement des droits prévus aux articles 45, 57, alinéa 5, et 130, ainsi que dans le cas où cette administration le juge nécessaire.
 
 <sup>2</sup> Le délai de paiement des droits est de 30 jours au moins à compter de l’envoi du bordereau. Ce dernier indique les modalités de réclamation et de recours.
-
-silgeneve, 29
 
 <sup>3</sup> Dans les cas visés ci-dessus, la mention de l’enregistrement n’est transcrite sur l’acte ou la déclaration d’opération que lorsque la totalité des droits a été acquittée.
 
@@ -1675,9 +1626,7 @@ silgeneve, 29
 
 #### Art. 172 Mainmise <a id="art-172"></a>
 
-<sup>1</sup> Le directeur de l’administration de l’enregistrement<sup>(61)</sup> peut bloquer par écrit en mains de toutes personnes, de tous établissements et de toutes administrations publiques, les fonds, les valeurs et tous autres biens meubles
-
-silgeneve, 30 appartenant à celui qui, aux termes de l’acte enregistré ou à enregistrer, est personnellement ou solidairement débiteur des droits :
+<sup>1</sup> Le directeur de l’administration de l’enregistrement<sup>(61)</sup> peut bloquer par écrit en mains de toutes personnes, de tous établissements et de toutes administrations publiques, les fonds, les valeurs et tous autres biens meubles appartenant à celui qui, aux termes de l’acte enregistré ou à enregistrer, est personnellement ou solidairement débiteur des droits :
 
 - a)  lorsqu’il y a lieu de craindre le non-paiement des droits;
 - b)  en cas de silence du débiteur des droits ou de son mandataire;
@@ -1728,8 +1677,6 @@ silgeneve, 30 appartenant à celui qui, aux termes de l’acte enregistré ou à
 <sup>6</sup> Est passible des mêmes pénalités que l’auteur des actes et omissions mentionnés au présent article, celui qui y incite ou qui intentionnellement ou par négligence y participe ou les favorise.
 
 ### Art. 176 Dispositions diverses <a id="art-176"></a>
-
-silgeneve, 31
 
 <sup>1</sup> Les pénalités prévues en cas d’inobservation des délais et en cas de fraude peuvent être cumulées.
 
@@ -1797,13 +1744,9 @@ silgeneve, 31
 
 <sup>3</sup> Le montant non contesté des droits d'enregistrement doit être versé à la caisse de l'Etat, au plus tard dans le délai légal de paiement des droits; à l'expiration de ce délai, le Tribunal administratif de première instance<sup>(56)</sup> peut ordonner le recouvrement de cette somme conformément aux articles 168 et 169.<sup>(52)</sup>
 
-<sup>4</sup> <sup>(23)</sup>
-
 ### Notification de la décision
 
 <sup>5</sup> La décision du Tribunal administratif de première instance<sup>(56)</sup> est notifiée aux deux parties, en copie certifiée conforme, par lettre recommandée, avec accusé de réception.<sup>(52)</sup>
-
-silgeneve, 32
 
 #### Art. 180 Recours à la chambre administrative de la Cour de justice<sup>(56)</sup> <a id="art-180"></a>
 
@@ -1864,8 +1807,6 @@ silgeneve, 32
 
 <sup>1</sup> Le droit de l’Etat d’assujettir aux droits d’enregistrement se prescrit par :
 
-silgeneve, 33
-
 - a)  2 ans : 1° à compter du jour de l’enregistrement de l’acte ou de l’opération, en cas de perception insuffisante à la suite d’une estimation erronée d’un élément de l’acte ou de l’opération enregistrée, d’une erreur de calcul ou de taxation, et en outre, en cas de donation, de fausse indication sur les qualités et degrés de parenté,
 
 2° à compter du jour de l’enregistrement d’un acte constatant une dette consécutive à une ouverture de crédit, sans égard à la date à laquelle le crédit a été effectivement réalisé, 3° à compter du jour de la cessation d’exploitation en cas de reprise conformément à l’article 17A, alinéa 2,<sup>(13)</sup> 4° à compter de l'expiration du délai de 2 ans prévu aux articles 8A, alinéa 3, et 42, alinéa 2, ou du jour de la cessation d'affectation de l'immeuble, en cas de reprise conformément à ces dispositions; en cas de vente de l'immeuble selon l'article 42, alinéa 2, le droit de l'Etat se prescrit toutefois par 4 ans à compter de celle-ci;<sup>(50)</sup>
@@ -1910,14 +1851,12 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1970.
 
 Modifications et commentaire :
 
-- 1. n.t. : 180/1; a. : 179/6-7 29.05.1970 21.06.1971
+1\. n.t. : 180/1; a. : 179/6-7 29.05.1970 21.06.1971
 
 | 2. n.t. : 28/1d selon statuts approuvés par | 20.11.1970 | — |
 |---|---|---|
 
-le Conseil d’Etat
-
-silgeneve, 34 3. n.t. : 28/1o 19.02.1971 03.04.1971 4. a. : 28/1n 01.12.1972 01.01.1973 5. n. : (d. : 3/k-l >> 3/l-m) 3/k; 21.09.1973 03.11.1973 n.t. : 4/2, titre IX, 83 6. n.t. : 17/1 01.10.1975 15.11.1975 7. n.t. : 48 dérogation temporaire (du 10.11.1978 01.07.1978 01.07.1978 au 31.12.1981) au taux applicable 8. a. : 19/2 (d. : 19/3-6 >> 19/2-5); 17.05.1979 01.07.1979 n. : 19/6; n.t. : 19/7 9. n.t. : 125/d, 173 07.05.1981 01.01.1982 10. n.t. : 125/c 25.06.1981 01.01.1982 11. n.t. : 48 dérogation temporaire (du 18.03.1982 01.01.1982 01.01.1982 au 31.12.1985) au taux applicable 12. n.t. : 155/b 24.06.1983 01.01.1984 13. n. : 17A, 185/1a 3°; n.t. : 17 15.09.1983 12.11.1983 14. n.t. : 8/7, 59/3, 84, titre XI, 91, 102/1, 01.12.1983 01.01.1984 104-105;
+le Conseil d’Etat 3. n.t. : 28/1o 19.02.1971 03.04.1971 4. a. : 28/1n 01.12.1972 01.01.1973 5. n. : (d. : 3/k-l >> 3/l-m) 3/k; 21.09.1973 03.11.1973 n.t. : 4/2, titre IX, 83 6. n.t. : 17/1 01.10.1975 15.11.1975 7. n.t. : 48 dérogation temporaire (du 10.11.1978 01.07.1978 01.07.1978 au 31.12.1981) au taux applicable 8. a. : 19/2 (d. : 19/3-6 >> 19/2-5); 17.05.1979 01.07.1979 n. : 19/6; n.t. : 19/7 9. n.t. : 125/d, 173 07.05.1981 01.01.1982 10. n.t. : 125/c 25.06.1981 01.01.1982 11. n.t. : 48 dérogation temporaire (du 18.03.1982 01.01.1982 01.01.1982 au 31.12.1985) au taux applicable 12. n.t. : 155/b 24.06.1983 01.01.1984 13. n. : 17A, 185/1a 3°; n.t. : 17 15.09.1983 12.11.1983 14. n.t. : 8/7, 59/3, 84, titre XI, 91, 102/1, 01.12.1983 01.01.1984 104-105;
 
 - a. : 94
 
@@ -1934,9 +1873,7 @@ fait de la caducité de 48/2 23. n. : 167A; 12.02.1993 01.01.1995 n.t. : 168, 17
 
 - a. : 43, 63/2
 
-25\. n.t. : 28/1i 17.09.1993 13.11.1993 26. n.t. : 52/3, 57 25.03.1994 01.07.1994 27. n.t. : dénomination du département 28.04.1994 25.06.1994 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3-4, 182/2-3, 184/3) 28. n. : 189 23.06.1994 01.01.1995 29. n.t. : 54/5, 48/2 dérogation temporaire 16.12.1994 01.01.1995 (du 01.01.1995 au 31.12.1997) au taux de 48/1 30. n.t. : 48/2 dérogation temporaire (du 15.12.1995 01.01.1996 01.01.1996 au 31.12.1997) au taux de 48/1
-
-silgeneve, 35 31. n.t. : chap. II du titre XIX, 118/b, 134/1, 26.01.1996 23.03.1996 149/5b, 156/2c, 163/5 32. n. : 124/2c; n.t. : 124/2b, 124/4b 08.11.1996 11.01.1997 33. n.t. : 125/h, 128/c 29.05.1997 01.01.1998 34. n.t. : 48/2 dérogation temporaire (du 18.12.1997 01.01.1998 01.01.1998 au 31.12.1998) au taux de 48/1 35. n.t. : 28/1e, 28/3, 180/1; 11.06.1999 01.01.2000 a. : 28/1f-g, 180/2 (d. : 180/3-4 >> 180/2-
+25\. n.t. : 28/1i 17.09.1993 13.11.1993 26. n.t. : 52/3, 57 25.03.1994 01.07.1994 27. n.t. : dénomination du département 28.04.1994 25.06.1994 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3-4, 182/2-3, 184/3) 28. n. : 189 23.06.1994 01.01.1995 29. n.t. : 54/5, 48/2 dérogation temporaire 16.12.1994 01.01.1995 (du 01.01.1995 au 31.12.1997) au taux de 48/1 30. n.t. : 48/2 dérogation temporaire (du 15.12.1995 01.01.1996 01.01.1996 au 31.12.1997) au taux de 48/1 31. n.t. : chap. II du titre XIX, 118/b, 134/1, 26.01.1996 23.03.1996 149/5b, 156/2c, 163/5 32. n. : 124/2c; n.t. : 124/2b, 124/4b 08.11.1996 11.01.1997 33. n.t. : 125/h, 128/c 29.05.1997 01.01.1998 34. n.t. : 48/2 dérogation temporaire (du 18.12.1997 01.01.1998 01.01.1998 au 31.12.1998) au taux de 48/1 35. n.t. : 28/1e, 28/3, 180/1; 11.06.1999 01.01.2000 a. : 28/1f-g, 180/2 (d. : 180/3-4 >> 180/2-
 
 - 3)
 
@@ -1952,12 +1889,8 @@ silgeneve, 35 31. n.t. : chap. II du titre XIX, 118/b, 134/1, 26.01.1996 23.03.1
 
 - a. : 125/d, 180/3
 
-56\. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (chap. III du titre XIX, 134/2, 149/5b, 179 (note), 179/1, 179/2, 179/3, 179/5, 180 (note), 180/1, 184/4) 57. n.t. : 137/1 14.10.2011 01.01.2012
-
-silgeneve, 36 58. n.t. : 173 18.11.2011 01.01.2012 59. n. : 90A; n.t. : 128/e 27.11.2011 28.01.2012 60. n.t. : 6/h, 55, 90/b, 116/g, chap. II du 11.10.2012 01.01.2013 titre XIX, 118/b, 118/f, 121/c, 121/h, 121/i, 121/l, 134/1, 149/5b, 156/2c, 163/5, 173/1 61. n.t. : 1/1; 27.04.2018 01.01.2019 n.t. : Remplacement de « administration de l’enregistrement et du timbre » par « administration de l’enregistrement » : 10/1, 10/2, 10/3, 10/6, 10/7, 10/8, 17A/5, 18/3, 45/4, 90/a, 121/g, 137/1, 140, 142/1, 145, 146/1, 148, 149/1, 149/3 phr. 1, 149/3 in fine, 149/5 phr. 1, 150/1, 151 (note), 151, 152/3, 161/2, 161/4, 162, 163/3, 164/2, 165/1, 167/3, 168/2, 169/1, 170/1, 170/3, 171/2, 172/1 phr. 1, 172/2, 175/2d, 176/2, 178/1, 182/1b;
+56\. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (chap. III du titre XIX, 134/2, 149/5b, 179 (note), 179/1, 179/2, 179/3, 179/5, 180 (note), 180/1, 184/4) 57. n.t. : 137/1 14.10.2011 01.01.2012 58. n.t. : 173 18.11.2011 01.01.2012 59. n. : 90A; n.t. : 128/e 27.11.2011 28.01.2012 60. n.t. : 6/h, 55, 90/b, 116/g, chap. II du 11.10.2012 01.01.2013 titre XIX, 118/b, 118/f, 121/c, 121/h, 121/i, 121/l, 134/1, 149/5b, 156/2c, 163/5, 173/1 61. n.t. : 1/1; 27.04.2018 01.01.2019 n.t. : Remplacement de « administration de l’enregistrement et du timbre » par « administration de l’enregistrement » : 10/1, 10/2, 10/3, 10/6, 10/7, 10/8, 17A/5, 18/3, 45/4, 90/a, 121/g, 137/1, 140, 142/1, 145, 146/1, 148, 149/1, 149/3 phr. 1, 149/3 in fine, 149/5 phr. 1, 150/1, 151 (note), 151, 152/3, 161/2, 161/4, 162, 163/3, 164/2, 165/1, 167/3, 168/2, 169/1, 170/1, 170/3, 171/2, 172/1 phr. 1, 172/2, 175/2d, 176/2, 178/1, 182/1b;
 
 - a. : 153
 
-62\. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) 63. n.t. : rectification selon 7C/1, B 2 05 (3/d, 14.05.2019 14.05.2019 6/i, 6/k, 135 (note), 135, 141/1, 141/2, 143/1, 146/1, 158 (note), 158, 161/1d) 64. n.t. : 160, 174 15.05.2019 01.01.2020
-
-silgeneve, 37
+62\. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (54/2, 54/4, 151, 169/2, 177/8, 178/3, 178/6, 179/1, 181/1, 181/3, 181/4, 182/2, 182/3, 184/3) 63. n.t. : rectification selon 7C/1, B 2 05 (3/d, 14.05.2019 14.05.2019 6/i, 6/k, 135 (note), 135, 141/1, 141/2, 143/1, 146/1, 158 (note), 158, 161/1d) 64. n.t. : 160, 174 15.05.2019 01.01.2020 65. n.t. : 91 07.10.2021 01.01.2022
