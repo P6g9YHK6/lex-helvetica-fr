@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [942.11](942.11%20Arr%C3%AAt%C3%A9%20sur%20le%20contr%C3%B4le%20des%20prix.md) | Arrêté sur le contrôle des prix |  | 1997-01-01 | 2011-01-01 ([FR 2010_153](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1155/pdf_file)) |
+| [942.11](942.11%20Arr%C3%AAt%C3%A9%20sur%20le%20contr%C3%B4le%20des%20prix.md) | Arrêté sur le contrôle des prix |  | 1997-01-01 | 2022-01-01 ([FR 2021_148](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7051/pdf_file)) |
