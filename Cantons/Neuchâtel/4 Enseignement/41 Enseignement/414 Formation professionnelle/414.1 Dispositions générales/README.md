@@ -8,12 +8,12 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [414.10](414.10%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-08-15 | 2011-01-01 |
+| [414.10](414.10%20Loi%20sur%20la%20formation%20professionnelle%20%28LFP%29.md) | Loi sur la formation professionnelle | LFP | 2005-08-15 | 2022-01-01 |
 | [414.11](414.11%20D%C3%A9cret%20portant%20sur%20les%20%C3%A9tablissements%20scolaires%20de%20la%20formation%20professionnelle.md) | Décret portant sur les établissements scolaires de la formation professionnelle |  | 2005-08-15 | 2006-10-30 |
-| [414.110](414.110%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20formation%20professionnelle.md) | Règlement d'application de la loi sur la formation professionnelle |  | 2005-01-01 | 2021-05-25 |
+| [414.110](414.110%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20formation%20professionnelle.md) | Règlement d'application de la loi sur la formation professionnelle |  | 2005-01-01 | 2022-01-01 |
 | [414.110.01](414.110.01%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20des%20%C3%A9tablissements%20de%20la%20formation%20professionnelle%20%28RG-CPNE%29.md) | Règlement général des établissements de la formation professionnelle | RG-CPNE | 2007-08-20 | 2021-05-25 |
 | [414.110.02](414.110.02%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20des%20cours%20interentreprises%20dans%20le%20canton%20et%20hors%20du%20canton.md) | Arrêté relatif au subventionnement des cours interentreprises dans le canton et hors du canton |  | 2003-08-01 | 2021-05-25 |
-| [414.110.03](414.110.03%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20de%20la%20formation%20des%20adultes%20dans%20le%20canton%20de%20Neuch%C3%A2tel.md) | Arrêté relatif au subventionnement de la formation des adultes dans le canton de Neuchâtel |  | 2008-01-01 | 2021-05-25 |
+| [414.110.03](414.110.03%20Arr%C3%AAt%C3%A9%20relatif%20au%20subventionnement%20de%20la%20formation%20des%20adultes%20dans%20le%20canton%20de%20Neuch%C3%A2tel.md) | Arrêté relatif au subventionnement de la formation des adultes dans le canton de Neuchâtel |  | 2008-01-01 | 2022-01-01 |
 | [414.110.04](414.110.04%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%E2%80%99accord%20intercantonal%20sur%20les%20contributions%20dans%E2%80%A6.md) | Arrêté portant adhésion du canton de Neuchâtel à l’accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale | accord sur les écoles professionnelles; AEPr | 2007-08-01 | 2021-05-25 |
 | [414.110.06](414.110.06%20Arr%C3%AAt%C3%A9%20concernant%20le%20financement%20des%20formations%20en%20comp%C3%A9tences%20de%20base.md) | Arrêté concernant le financement des formations en compétences de base |  | 2021-11-01 | 2021-11-01 |
 | [414.110.1](414.110.1%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20des%20fili%C3%A8res%20de%20maturit%C3%A9%20professionnelle.md) | Règlement général des filières de maturité professionnelle |  | 1999-08-16 | 2021-05-01 |
