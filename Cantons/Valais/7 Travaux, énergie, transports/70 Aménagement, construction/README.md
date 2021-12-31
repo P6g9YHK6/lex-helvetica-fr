@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
+![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
 
 ## Actes
 
@@ -23,3 +23,4 @@
 | [705.102](705.102%20Arr%C3%AAt%C3%A9%20fixant%20les%20indemnit%C3%A9s%20dues%20aux%20membres%20de%20la%20Commission%20cantonale%20des%20constructions.md) | Arrêté fixant les indemnités dues aux membres de la Commission cantonale des constructions |  | 2003-01-01 | 2013-01-01 |
 | [705.104](705.104%20Arr%C3%AAt%C3%A9%20fixant%20les%20frais%20et%20%C3%A9moluments%20applicables%20aux%20demandes%20d%27autorisation%20de%20construire%20trait%C3%A9es%E2%80%A6.md) | Arrêté fixant les frais et émoluments applicables aux demandes d'autorisation de construire traitées par le secrétariat cantonal des constructions |  | 2004-08-02 | 2004-08-02 |
 | [705.105](705.105%20Arr%C3%AAt%C3%A9%20fixant%20les%20frais%20et%20%C3%A9moluments%20applicables%20aux%20demandes%20d%27autorisation%20de%20construire%20trait%C3%A9es%E2%80%A6.md) | Arrêté fixant les frais et émoluments applicables aux demandes d'autorisation de construire traitées par la commission cantonale des constructions |  | 2004-08-02 | 2004-08-02 |
+| [705.106](705.106%20R%C3%A8glement%20d%E2%80%99acc%C3%A8s%20et%20d%E2%80%99utilisation%20de%20la%20plateforme%20cantonale%E2%80%A6%20%28R%C3%A8glement%20eConstruction%2C%20ReC%29.md) | Règlement d’accès et d’utilisation de la plateforme cantonale eConstruction | Règlement eConstruction, ReC | 2022-01-01 | 2022-01-01 ([VS 2021-178](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1694/pdf_file)) |
