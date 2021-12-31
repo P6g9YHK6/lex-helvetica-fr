@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [641.31](641.31%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imposition%20du%20tabac%20%28LTab%29.md) | Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab) | LTab | 1970-01-01 | 2017-09-01 ([RO 2017 4041](https://fedlex.data.admin.ch/eli/oc/2017/478)) |
+| [641.31](641.31%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27imposition%20du%20tabac%20%28LTab%29.md) | Loi fédérale du 21 mars 1969 sur l'imposition du tabac (LTab) | LTab | 1970-01-01 | 2022-01-01 ([RO 2020 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)) |
 | [641.311](641.311%20Ordonnance%20sur%20l%27imposition%20du%20tabac%20%28OITab%29.md) | Ordonnance du 14 octobre 2009 sur l'imposition du tabac (OITab) | OITab | 2010-01-01 | 2022-01-01 ([RO 2021 445](https://fedlex.data.admin.ch/eli/oc/2021/445)) |
 | [641.316](641.316%20Ordonnance%20sur%20le%20Fonds%20de%20pr%C3%A9vention%20du%20tabagisme%20%28OFPT%29.md) | Ordonnance du 12 juin 2020 sur le Fonds de prévention du tabagisme (OFPT) | OFPT | 2020-08-01 | 2020-08-01 ([RO 2020 2759](https://fedlex.data.admin.ch/eli/oc/2020/499)) |
