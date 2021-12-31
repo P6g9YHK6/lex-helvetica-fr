@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.171](916.171%20Ordonnance%20sur%20la%20mise%20en%20circulation%20des%20engrais%20%28Ordonnance%20sur%20les%20engrais%2C%20OEng%29.md) | Ordonnance du 10 janvier 2001 sur la mise en circulation des engrais (Ordonnance sur les engrais, OEng) | OEng | 2001-03-01 | 2019-01-01 ([RO 2018 4205](https://fedlex.data.admin.ch/eli/oc/2018/681)) |
+| [916.171](916.171%20Ordonnance%20sur%20la%20mise%20en%20circulation%20des%20engrais%20%28Ordonnance%20sur%20les%20engrais%2C%20OEng%29.md) | Ordonnance du 10 janvier 2001 sur la mise en circulation des engrais (Ordonnance sur les engrais, OEng) | OEng | 2001-03-01 | 2022-01-01 ([RO 2020 5125](https://fedlex.data.admin.ch/eli/oc/2020/891)) |
 | [916.171.1](916.171.1%20Ordonnance%20du%20DEFR%20sur%20la%20mise%20en%20circulation%20des%20engrais%20%28Ordonnance%20sur%20le%20Livre%20des%20engrais%E2%80%A6.md) | Ordonnance du DEFR du 16 novembre 2007 sur la mise en circulation des engrais (Ordonnance sur le Livre des engrais, OLen) | OLen | 2008-01-01 | 2019-01-01 ([RO 2018 4435](https://fedlex.data.admin.ch/eli/oc/2018/706)) |
