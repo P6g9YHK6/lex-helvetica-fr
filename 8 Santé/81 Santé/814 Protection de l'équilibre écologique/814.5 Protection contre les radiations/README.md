@@ -14,7 +14,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [814.50](814.50%20Loi%20sur%20la%20radioprotection%20%28LRaP%29.md) | Loi du 22 mars 1991 sur la radioprotection (LRaP) | LRaP | 1994-10-01 | 2017-05-01 ([RO 2004 4719](https://fedlex.data.admin.ch/eli/oc/2004/723)) |
+| [814.50](814.50%20Loi%20sur%20la%20radioprotection%20%28LRaP%29.md) | Loi du 22 mars 1991 sur la radioprotection (LRaP) | LRaP | 1994-10-01 | 2022-01-01 ([RO 2022 43](https://fedlex.data.admin.ch/eli/oc/2022/43)) |
 | [814.501](814.501%20Ordonnance%20sur%20la%20radioprotection%20%28ORaP%29.md) | Ordonnance du 26 avril 2017 sur la radioprotection (ORaP) | ORaP | 2018-01-01 | 2022-01-01 ([RO 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [814.501.261](814.501.261%20Ordonnance%20du%20DFI%20sur%20les%20formations%2C%20les%20formations%20continues%20et%20les%20activit%C3%A9s%20autoris%C3%A9es%E2%80%A6.md) | Ordonnance du DFI du 26 avril 2017 sur les formations, les formations continues et les activités autorisées en matière de radioprotection (Ordonnance sur la formation en radioprotection) |  | 2018-01-01 | 2021-10-01 ([RO 2021 538](https://fedlex.data.admin.ch/eli/oc/2021/538)) |
 | [814.501.43](814.501.43%20Ordonnance%20du%20DFI%20sur%20la%20dosim%C3%A9trie%20individuelle%20et%20la%20dosim%C3%A9trie%E2%80%A6%20%28Ordonnance%20sur%20la%20dosim%C3%A9trie%29.md) | Ordonnance du DFI du 26 avril 2017 sur la dosimétrie individuelle et la dosimétrie de l'environnement (Ordonnance sur la dosimétrie) |  | 2018-01-01 | 2018-01-01 ([RO 2017 4553](https://fedlex.data.admin.ch/eli/oc/2017/504)) |
