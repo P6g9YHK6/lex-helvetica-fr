@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [211.1](211.1%20Loi%20concernant%20l%27introduction%20du%20code%20civil%20suisse%20%28LI-CC%29.md) | Loi concernant l'introduction du code civil suisse | LI-CC | 2005-05-31 | 2021-09-01 |
+| [211.1](211.1%20Loi%20concernant%20l%27introduction%20du%20code%20civil%20suisse%20%28LI-CC%29.md) | Loi concernant l'introduction du code civil suisse | LI-CC | 2005-05-31 | 2022-01-01 |
