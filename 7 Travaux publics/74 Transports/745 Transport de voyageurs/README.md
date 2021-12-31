@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [745.1](745.1%20Loi%20sur%20le%20transport%20de%20voyageurs%20%28LTV%29.md) | Loi du 20 mars 2009 sur le transport de voyageurs (LTV) | LTV | 2010-01-01 | 2021-01-01 ([RO 2020 641](https://fedlex.data.admin.ch/eli/oc/2020/126)) |
+| [745.1](745.1%20Loi%20sur%20le%20transport%20de%20voyageurs%20%28LTV%29.md) | Loi du 20 mars 2009 sur le transport de voyageurs (LTV) | LTV | 2010-01-01 | 2022-01-01 ([RO 2020 3825](https://fedlex.data.admin.ch/eli/oc/2020/708)) |
 | [745.11](745.11%20Ordonnance%20sur%20le%20transport%20de%20voyageurs%20%28OTV%29.md) | Ordonnance du 4 novembre 2009 sur le transport de voyageurs (OTV) | OTV | 2010-01-01 | 2021-01-01 ([RO 2020 1915](https://fedlex.data.admin.ch/eli/oc/2020/394)) |
 | [745.13](745.13%20Ordonnance%20sur%20les%20horaires%20%28OH%29.md) | Ordonnance du 4 novembre 2009 sur les horaires (OH) | OH | 2010-01-01 | 2021-01-01 ([RO 2020 1915](https://fedlex.data.admin.ch/eli/oc/2020/394)) |
 | [745.16](745.16%20Ordonnance%20sur%20l%27indemnisation%20du%20trafic%20r%C3%A9gional%20de%20voyageurs%20%28OITRV%29.md) | Ordonnance du 11 novembre 2009 sur l'indemnisation du trafic régional de voyageurs (OITRV) | OITRV | 2010-01-01 | 2019-12-15 ([RO 2019 3581](https://fedlex.data.admin.ch/eli/oc/2019/657)) |
