@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2020-12-31"
+version_date: "2022-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -772,34 +772,23 @@ La présentation des comptes repose sur le principe du produit brut, de la compt
 
 #### Périmètre de consolidation
 
-##### Art. 57 <a id="art-57"></a>
+##### Art. 57[^art_57-1] <a id="art-57"></a>
 
-<sup>1</sup> Les autorités et organes visés à l'article 2, alinéa 1, font d’office partie du périmètre de consolidation.
+<sup>1</sup> L’Etat et les communes doivent présenter en annexe de leurs comptes les bilans et comptes de résultats condensés des institutions indépendantes ainsi que des autres autorités ou organismes (ci-après: organisations) dans lesquelles ils détiennent au moins 20% du capital.
 
-<sup>2</sup> Sont par ailleurs consolidés les institutions indépendantes ainsi que les autres autorités et organismes (ci-après: organisations) dont la prise en compte permet, de manière déterminante, une meilleure compréhension de la situation financière de la collectivité, et qui présentent au moins une des caractéristiques suivantes:
+<sup>2</sup> Ils ont la possibilité de consolider dans leurs comptes ceux des organisations dans lesquelles ils détiennent au moins 20% du capital.
 
-- a) les organisations sont régies par le droit public;
-- b) la collectivité est détentrice ou détient une participation importante dans ces organisations;
-- c) la collectivité détermine le comportement financier et opérationnel de ces organisations;
-- d) la collectivité contribue de manière déterminante aux frais d'exploitation de ces organisations.
+<sup>3</sup> Sont par ailleurs mentionnées toutes les institutions indépendantes dont la prise en compte permet une meilleure évaluation de la situation financière de la collectivité.
 
-<sup>3</sup> Ne donnent pas lieu à une consolidation dans les comptes de la collectivité, les institutions intercantonales ou internationales auxquelles elle participe, ou les institutions dans lesquelles la collectivité détient moins de 20% du capital.
+<sup>4</sup> Abrogé.
 
-<sup>4</sup> Les entités consolidées transmettent leurs comptes aux services compétents de la collectivité, dans les délais qui leur sont prescrits.
+<sup>5</sup> Abrogé.
 
-<sup>5</sup> L’exécutif règle les modalités.
+[^art_57-1]: Teneur selon L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 
-#### Méthodes de consolidation
+##### Art. 58[^art_58-1] <a id="art-58"></a>
 
-##### Art. 58 <a id="art-58"></a>
-
-<sup>1</sup> Les autorités visées à l'article 2, alinéa 1, seront intégrées dans les comptes selon la méthode de la consolidation globale.
-
-<sup>2</sup> Les institutions remplissant les critères de l’article 57, alinéa 2, seront intégrées dans les comptes selon la méthode:
-
-- a) de la consolidation globale pour les participations dans des organismes de droit public ou privé pouvant juridiquement être rattachés à la collectivité ou dans lesquels la collectivité détient une participation de plus de 50% au capital, des droits de vote ou de la part aux frais d'exploitation;
-- b)  de mise en équivalence pour les participations dans des organismes de droit public ou privé dans lesquels la collectivité détient entre 20% et 50% du capital, des droits de vote ou de la part aux frais d'exploitation;
-- c) de l'intégration proportionnelle pour les organismes exploités en commun, tels que les syndicats intercommunaux.
+[^art_58-1]: Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 
 ## Titre V Règles de gestion 
 
@@ -1095,15 +1084,9 @@ L’article 30, alinéa 3, lettre c, ne s’applique pas au volume net d’inves
 
 [^art_80-1]: Teneur selon L du 4 décembre 2018 (FO 2018 N° 50) avec effet au 1er janvier 2019
 
-### Etablissement des comptes consolidés
-
 #### Art. 81[^art_81-1] <a id="art-81"></a>
 
-<sup>1</sup> Les comptes des entités correspondant aux critères de l'article 57 font l’objet d’une consolidation au plus tard avec les comptes 2022.
-
-<sup>2</sup> Dès l'entrée en vigueur de la présente loi et jusqu'à leur consolidation, les comptes des entités répondant aux critères de consolidation sont joints en annexe des comptes de la collectivité.
-
-[^art_81-1]: Teneur selon L du 6 décembre 2016 (FO 2016 N° 51) avec effet au 1er janvier 2017 et L du 23 juin 2020 (FO 2020 N° 28) avec effet au 1er septembre 2020 
+[^art_81-1]: Abrogé par L du 8 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 
 ### Autres dispositions pouvant être différées
 
@@ -1173,21 +1156,25 @@ La présente loi est soumise au référendum facultatif.
 
 <sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> janvier 2015.
 
-<sup>2</sup> Le Conseil d’Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+<sup>2</sup> Le Conseil d’Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Loi promulguée par le Conseil d'Etat le 20 août 2014.
 
-Loi promulguée par le Conseil d'Etat le 20 août 2014.
-
-### Modification temporaire du 26 mai 2020[^modification_temporaire_du_26_mai_202029-1]
+### Modification temporaire du 26 mai 2020[^modification_temporaire_du_26_mai_202031-1]
 
 En vue de mettre en œuvre au niveau cantonal les mesures prises par la Confédération dans le cadre de la gestion de la crise liée au Covid-19, il est dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’État soumet les dépenses engagées selon l’alinéa 1, entre le 26 mai 2020 à 13h30 et le 10 août 2020 à l’accord du Grand Conseil, au cours de la session des 29 et 30 septembre 2020.
 
-[^modification_temporaire_du_26_mai_202029-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
+[^modification_temporaire_du_26_mai_202031-1]: Teneur selon L du 26 mai 2020 (FO 2020 N° 24) avec effet immédiat et jusqu’au 30 septembre
 
 ### Modification temporaire du 29 septembre 2020[^modification_temporaire_du_29_septembre_-1]
 
 En vue de mettre en œuvre des mesures urgentes dans le cadre de la gestion de la crise liée au Covid-19, il est dérogé à l’article 35, alinéa 2, de la manière suivante. Le Conseil d’Etat soumet les dépenses engagées selon l’alinéa 1, entre le 11 août 2020 et le 15 novembre 2020, à l’accord du Grand Conseil, dans le cadre d’un rapport financier Covid-19 en décembre 2020.
 
 [^modification_temporaire_du_29_septembre_-1]: Teneur selon L du 29 septembre 2020 (FO 2020 N° 43) avec effet immédiat et jusqu’au 31 décembre 2020  
+
+### Modification temporaire du 7 décembre 2021[^modification_temporaire_du_7_décembre_20-1]
+
+Pour l’exercice 2022, en raison des effets (coûts et baisses de recettes) engendrés par la crise sanitaire liée à la Covid-19, le prélèvement à la réserve de politique conjoncturelle peut déroger aux règles relatives au prélèvement figurant à l’article 50. Le prélèvement ne peut servir qu’à compenser des effets identifiés comme relatifs à la Covid-19 sur l’exercice 2022.
+
+[^modification_temporaire_du_7_décembre_20-1]: Teneur selon L du 7 décembre 2021 (FO 2021 N° 51) avec effet au 1er janvier 2022
 
 ### ANNEXE
 
