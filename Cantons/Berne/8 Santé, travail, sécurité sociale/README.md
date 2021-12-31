@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 76](https://img.shields.io/badge/Actes-76-A3261F)
+![Actes: 77](https://img.shields.io/badge/Actes-77-A3261F)
 
 ## Domaines
 
@@ -13,5 +13,5 @@
 | [83](83%20Travail/) | Travail | <details><summary>7 actes, voir le contenu</summary>📂 <a href="83%20Travail/832%20Protection%20des%20travailleurs/">832</a> Protection des travailleurs (4)<br>📂 <a href="83%20Travail/833%20Litiges/">833</a> Litiges (1)<br>📂 <a href="83%20Travail/836%20March%C3%A9%20du%20travail/">836</a> Marché du travail (2)</details> |
 | [84](84%20Assurances%20sociales/) | Assurances sociales | <details><summary>9 actes, voir le contenu</summary>📂 <a href="84%20Assurances%20sociales/841%20Assurance-vieillesse%20et%20survivants%2C%20assurance-invalidit%C3%A9/">841</a> Assurance-vieillesse et survivants, assurance-invalidité (6)<br>📂 <a href="84%20Assurances%20sociales/842%20Assurance%20en%20cas%20de%20maladie%20et%20d%27accidents/">842</a> Assurance en cas de maladie et d&#x27;accidents (3)</details> |
 | [85](85%20Habitat/) | Habitat | <details><summary>4 actes, voir le contenu</summary>📂 <a href="85%20Habitat/854%20Am%C3%A9lioration%20de%20l%27offre%20de%20logements/">854</a> Amélioration de l&#x27;offre de logements (4)</details> |
-| [86](86%20Aide%20sociale/) | Aide sociale | <details><summary>16 actes, voir le contenu</summary>📂 <a href="86%20Aide%20sociale/860%20Dispositions%20g%C3%A9n%C3%A9rales/">860</a> Dispositions générales (8)<br>📂 <a href="86%20Aide%20sociale/861%20Aide%20sociale%20dans%20le%20domaine%20de%20l%E2%80%99asile%20et%20des%20r%C3%A9fugi%C3%A9s/">861</a> Aide sociale dans le domaine de l’asile et des réfugiés (4)<br>📂 <a href="86%20Aide%20sociale/862%20Homes%20et%20institutions%20de%20pr%C3%A9voyance%20et%20d%27aide%20sociale/">862</a> Homes et institutions de prévoyance et d&#x27;aide sociale (4)</details> |
+| [86](86%20Aide%20sociale/) | Aide sociale | <details><summary>17 actes, voir le contenu</summary>📂 <a href="86%20Aide%20sociale/860%20Dispositions%20g%C3%A9n%C3%A9rales/">860</a> Dispositions générales (9)<br>📂 <a href="86%20Aide%20sociale/861%20Aide%20sociale%20dans%20le%20domaine%20de%20l%E2%80%99asile%20et%20des%20r%C3%A9fugi%C3%A9s/">861</a> Aide sociale dans le domaine de l’asile et des réfugiés (4)<br>📂 <a href="86%20Aide%20sociale/862%20Homes%20et%20institutions%20de%20pr%C3%A9voyance%20et%20d%27aide%20sociale/">862</a> Homes et institutions de prévoyance et d&#x27;aide sociale (4)</details> |
 | [87](87%20Protection%20contre%20les%20incendies%20et%20les%20dommages%20dus%E2%80%A6/) | Protection contre les incendies et les dommages dus aux éléments | <details><summary>5 actes, voir le contenu</summary>📂 <a href="87%20Protection%20contre%20les%20incendies%20et%20les%20dommages%20dus%E2%80%A6/871%20Pr%C3%A9vention%20des%20incendies/">871</a> Prévention des incendies (2)<br>📂 <a href="87%20Protection%20contre%20les%20incendies%20et%20les%20dommages%20dus%E2%80%A6/873%20Assurance/">873</a> Assurance (3)</details> |
