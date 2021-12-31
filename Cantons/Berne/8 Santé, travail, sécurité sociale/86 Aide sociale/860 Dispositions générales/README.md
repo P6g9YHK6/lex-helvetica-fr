@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [860.1](860.1%20Loi%20sur%20l%27aide%20sociale%20%28LASoc%29.md) | Loi sur l'aide sociale | LASoc | 2006-01-01 | 2022-01-01 ([BE 21-121](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4053/pdf_file)) |
-| [860.111](860.111%20Ordonnance%20sur%20l%27aide%20sociale%20%28OASoc%29.md) | Ordonnance sur l'aide sociale | OASoc | 2006-01-01 | 2021-08-01 ([BE 21-057](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3923/pdf_file)) |
+| [860.111](860.111%20Ordonnance%20sur%20l%27aide%20sociale%20%28OASoc%29.md) | Ordonnance sur l'aide sociale | OASoc | 2006-01-01 | 2022-01-01 ([BE 21-061](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3933/pdf_file)) |
 | [860.111.1](860.111.1%20Ordonnance%20de%20Direction%20sur%20le%20calcul%20des%20prestations%20circonstancielles%20%28ODPCirc%29.md) | Ordonnance de Direction sur le calcul des prestations circonstancielles | ODPCirc | 2015-10-01 | 2022-01-01 ([BE 21-129](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4063/pdf_file)) |
 | [860.2](860.2%20Loi%20sur%20les%20programmes%20d%E2%80%99action%20sociale%20%28LPASoc%29.md) | Loi sur les programmes d’action sociale | LPASoc | 2022-01-01 | 2022-01-01 ([BE 21-121](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4053/pdf_file)) |
 | [860.21](860.21%20Ordonnance%20sur%20les%20programmes%20d%E2%80%99action%20sociale%20%28OPASoc%29.md) | Ordonnance sur les programmes d’action sociale | OPASoc | 2022-01-01 | 2022-01-01 ([BE 21-122](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4071/pdf_file)) |
