@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
@@ -29,6 +29,7 @@
 | [J 3 05.22](J%203%2005.22%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20infirmi%C3%A8res%20et%20infirmiers%E2%80%A6%20%28RTCISAT%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les infirmières et infirmiers indépendants de la Coopérative de soins infirmiers (CSI) et de la section genevoise de l'Association suisse des infirmières et infirmiers (ASI) en matière de soins aigus et de transition | RTCISAT | 2012-01-01 | 2021-03-27 |
 | [J 3 05.23](J%203%2005.23%20R%C3%A8glement%20fixant%20les%20montants%20destin%C3%A9s%20%C3%A0%20d%C3%A9terminer%20le%20financement%20r%C3%A9siduel%20selon%20l%E2%80%99article%E2%80%A6%20%28RFRLAMal%29.md) | Règlement fixant les montants destinés à déterminer le financement résiduel selon l’article 25a de la loi fédérale sur l’assurance-maladie | RFRLAMal | 2019-01-01 | 2021-03-27 |
 | [J 3 05.24](J%203%2005.24%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20logop%C3%A9distes-orthophonistes%E2%80%A6%20%28RTCLAO%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les logopédistes/orthophonistes à la charge de l’assurance obligatoire des soins | RTCLAO | 1999-01-01 | 1999-01-01 |
+| [J 3 05.25](J%203%2005.25%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20provisoire%20des%20prestations%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTCPEH-STReha%29.md) | Règlement fixant le tarif-cadre provisoire des prestations de réadaptation stationnaire fournies par les établissements hospitaliers non universitaires selon la structure tarifaire ST Reha (régime sans convention) | RTCPEH-STReha | 2022-01-01 | 2022-01-01 |
 | [J 3 05.28](J%203%2005.28%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20pharmacies%20d%E2%80%99hospitalisation%E2%80%A6%20%28RTCPHD%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les pharmacies d’hospitalisation à domicile | RTCPHD | 1997-04-17 | 1997-04-17 |
 | [J 3 05.32](J%203%2005.32%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20sages-femmes%20%28RTCSF%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les sages-femmes | RTCSF | 1997-01-01 | 1997-01-01 |
 | [J 3 05.36](J%203%2005.36%20R%C3%A8glement%20fixant%20le%20tarif%20des%20conditions%20relatives%20%C3%A0%20la%20prise%20en%20charge%20des%20traitements%20en%20cas%E2%80%A6%20%28RTDO%29.md) | Règlement fixant le tarif des conditions relatives à la prise en charge des traitements en cas de dépendance aux opiacés nécessitant la prescription d’héroïne | RTDO | 2003-05-01 | 2003-05-01 |
