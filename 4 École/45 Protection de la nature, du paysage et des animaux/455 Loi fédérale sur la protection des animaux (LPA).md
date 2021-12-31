@@ -3,8 +3,8 @@ sr: "455"
 title: "Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)"
 short: "LPA"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20170501/fr"
-version_date: "2017-05-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2008/414/20220101/fr"
+version_date: "2022-01-01"
 type: "Loi fédérale"
 adopted: "2005-12-16"
 in_force_since: "2008-09-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (LPA)
 
-du 16 décembre 2005 (Etat le 1<sup>er</sup> mai 2017)
+du 16 décembre 2005 (Etat le 1<sup>er</sup> janvier 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -123,9 +123,9 @@ Les bâtiments et installations destinés aux animaux de rente qui ont été aut
 
 Le Conseil fédéral peut déterminer dans quels secteurs, mis à part l’agriculture, l’emploi de gardiens d’animaux est nécessaire.
 
-### Section 2 Elevage d’animaux et modifications obtenues par génie génétique
+### Section 2 Élevage d’animaux et modifications obtenues par génie génétique
 
-#### Art. 10 Elevage et production d’animaux <a id="art-10"></a>
+#### Art. 10 Élevage et production d’animaux <a id="art-10"></a>
 
 <sup>1</sup> L’utilisation de méthodes d’élevage et de reproduction naturelles et artificielles ne doit pas causer, chez les parents et chez les descendants, des douleurs, des maux, des dommages ou des troubles du comportement qui seraient liés directement ou indirectement au but de l’élevage; les dispositions relatives à l’expérimentation animale sont réservées.
 
@@ -239,7 +239,7 @@ Les expériences qui peuvent causer aux animaux des douleurs, des maux ou des do
 
 #### Art. 20*a*[^art_20a-1] Information du public <a id="art-20a"></a>
 
-<sup>1</sup> A l’issue de toute expérience sur des animaux, l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^art_20a-2] publie les informations suivantes:
+<sup>1</sup> À l’issue de toute expérience sur des animaux, l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV)[^art_20a-2] publie les informations suivantes:
 
 - a. le titre de l’expérience et le domaine concerné;
 - b. le but de l’expérience;
@@ -284,7 +284,7 @@ Les expériences qui peuvent causer aux animaux des douleurs, des maux ou des do
 
 <sup>2</sup> Les collaborateurs des autorités cantonales chargées d’établir les autorisations et les membres des commissions cantonales peuvent consulter en ligne les données concernant les demandes d’autorisation déposées dans les autres cantons et les décisions prises en la matière, pour autant que cela soit nécessaire à l’accomplissement de leurs tâches légales.
 
-#### Art. 20*d* Emoluments <a id="art-20d"></a>
+#### Art. 20*d* Émoluments <a id="art-20d"></a>
 
 La Confédération perçoit des émoluments auprès des cantons pour l’utilisation du système d’information. Le Conseil fédéral en fixe le montant.
 
@@ -340,7 +340,7 @@ Le Conseil fédéral règle:
 
 ### Art. 24 Intervention de l’autorité <a id="art-24"></a>
 
-<sup>1</sup> L’autorité compétente intervient immédiatement lorsqu’il est constaté que des animaux sont négligés ou que leurs conditions de détention sont totalement inappropriées. Elle peut les séquestrer préventivement et leur fournir un gîte approprié, aux frais du détenteur; si nécessaire, elle fait vendre ou mettre à mort les animaux. A cet effet, elle peut faire appel aux organes de police.
+<sup>1</sup> L’autorité compétente intervient immédiatement lorsqu’il est constaté que des animaux sont négligés ou que leurs conditions de détention sont totalement inappropriées. Elle peut les séquestrer préventivement et leur fournir un gîte approprié, aux frais du détenteur; si nécessaire, elle fait vendre ou mettre à mort les animaux. À cet effet, elle peut faire appel aux organes de police.
 
 <sup>2</sup> Le produit de la vente de l’animal revient à son détenteur, après déduction des frais de procédure.
 
@@ -423,21 +423,23 @@ L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administrati
 
 <sup>1</sup> La poursuite et le jugement des infractions sont du ressort des cantons.
 
-<sup>2</sup> L’OSAV poursuit et juge les infractions visées à l’art. 27, al. 1. Il poursuit et juge les infractions visées à l’art. 27, al. 2, qui sont constatées lors de l’importation, du transit ou de l’exportation d’animaux ou de produits d’origine animale aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^art_31-2] ou à la loi du 12 juin 2009 sur la TVA[^art_31-3], l’Administration fédérale des douanes poursuit et juge les infractions.
+<sup>2</sup> L’OSAV poursuit et juge les infractions visées à l’art. 27, al. 2, qui sont constatées lors de l’importation, du transit ou de l’exportation d’animaux ou de produits d’origine animale aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes[^art_31-2] ou à la loi du 12 juin 2009 sur la TVA[^art_31-3], l’Office fédéral de la douane et de la sécurité des frontières (OFDF) poursuit et juge les infractions.[^art_31-4]
 
-<sup>3</sup> En cas d’importation, de transit ou d’exportation d’animaux ou de produits d’origine animale en dehors des postes d’inspection frontaliers agréés, l’Administration fédérale des douanes poursuit et juge les infractions s’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.
+<sup>3</sup> En cas d’importation, de transit ou d’exportation d’animaux ou de produits d’origine animale en dehors des postes d’inspection frontaliers agréés, l’OFDF poursuit et juge les infractions s’il y a simultanément infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.[^art_31-5]
 
-<sup>4</sup> Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^art_31-4], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^art_31-5], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^art_31-6], à la loi du 20 juin 1986 sur la chasse[^art_31-7] ou à la loi fédérale du 21 juin 1991 sur la pêche[^art_31-8] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^art_31-9]
+<sup>4</sup> Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la loi fédérale du 16 mars 2012 sur les espèces protégées[^art_31-6], à la loi du 18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 20 juin 2014 sur les denrées alimentaires[^art_31-7], à la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^art_31-8], à la loi du 20 juin 1986 sur la chasse[^art_31-9] ou à la loi fédérale du 21 juin 1991 sur la pêche[^art_31-10] et qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être augmentée de manière appropriée.[^art_31-11]
 
 [^art_31-1]: Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 6279](https://fedlex.data.admin.ch/eli/oc/2012/742); [FF **2011** 6505](https://fedlex.data.admin.ch/eli/fga/2011/1123)). Voir aussi l’art. 45*a*.
 [^art_31-2]: [RS **631.0**](https://fedlex.data.admin.ch/eli/cc/2007/249)
 [^art_31-3]: [RS **641.20**](https://fedlex.data.admin.ch/eli/cc/2009/615)
-[^art_31-4]: [RS **453**](https://fedlex.data.admin.ch/eli/cc/2013/600)
-[^art_31-5]: [RS **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
-[^art_31-6]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
-[^art_31-7]: [RS **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
-[^art_31-8]: [RS **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
-[^art_31-9]: Nouvelle teneur selon le ch. I 2 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 ([RO **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [FF **2011** 5181](https://fedlex.data.admin.ch/eli/fga/2011/853)).
+[^art_31-4]: Nouvelle teneur selon le ch. I 11 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2020** 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)).
+[^art_31-5]: Nouvelle teneur selon le ch. I 11 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1<sup>er</sup> janv. 2022 ([RO **2020** 2743](https://fedlex.data.admin.ch/eli/oc/2020/498)).
+[^art_31-6]: [RS **453**](https://fedlex.data.admin.ch/eli/cc/2013/600)
+[^art_31-7]: [RS **817.0**](https://fedlex.data.admin.ch/eli/cc/2017/62)
+[^art_31-8]: [RS **916.40**](https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604)
+[^art_31-9]: [RS **922.0**](https://fedlex.data.admin.ch/eli/cc/1988/506_506_506)
+[^art_31-10]: [RS **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^art_31-11]: Nouvelle teneur selon le ch. I 2 de l’annexe à la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 ([RO **2017** 249](https://fedlex.data.admin.ch/eli/oc/2017/62); [FF **2011** 5181](https://fedlex.data.admin.ch/eli/fga/2011/853)).
 
 ## Chapitre 6 Dispositions finales
 
@@ -535,7 +537,7 @@ Le Département fédéral de l’intérieur[^art_40-1] exerce la haute surveilla
 
 [^art_40-1]: Nouvelle expression selon le ch. I 14 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1<sup>er</sup> janv. 2013 ([RO **2012** 3655](https://fedlex.data.admin.ch/eli/oc/2012/419)). Il a été tenu compte de cette mod. dans tout le texte.
 
-#### Art. 41 Emoluments <a id="art-41"></a>
+#### Art. 41 Émoluments <a id="art-41"></a>
 
 <sup>1</sup> Sauf disposition contraire de la présente loi, l’exécution de cette dernière est exempte d’émoluments.
 
