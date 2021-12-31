@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [142.1](142.1%20Loi%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20intercommunale%20%28LPFI%29.md) | Loi sur la péréquation financière intercommunale | LPFI | 2003-01-01 | 2019-01-01 |
-| [142.11](142.11%20Ordonnance%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20intercommunale%20pour%20l%27ann%C3%A9e%202021%20%28OPFI%202021%29.md) | Ordonnance sur la péréquation financière intercommunale pour l'année 2021 | OPFI 2021 | 2006-01-01 | 2021-01-01 ([FR 2020_108](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6165/pdf_file)) |
+| [142.11](142.11%20Ordonnance%20sur%20la%20p%C3%A9r%C3%A9quation%20financi%C3%A8re%20intercommunale%20pour%20l%27ann%C3%A9e%202022%20%28OPFI%202022%29.md) | Ordonnance sur la péréquation financière intercommunale pour l'année 2022 | OPFI 2022 | 2006-01-01 | 2022-01-01 ([FR 2021_104](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6825/pdf_file)) |
