@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [635.1.1](635.1.1%20Loi%20sur%20les%20droits%20de%20mutation%20et%20les%20droits%20sur%20les%20gages%20immobiliers%20%28LDMG%29.md) | Loi sur les droits de mutation et les droits sur les gages immobiliers | LDMG | 1997-01-01 | 2021-01-01 ([FR 2020_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6251/pdf_file)) |
+| [635.1.1](635.1.1%20Loi%20sur%20les%20droits%20de%20mutation%20et%20les%20droits%20sur%20les%20gages%20immobiliers%20%28LDMG%29.md) | Loi sur les droits de mutation et les droits sur les gages immobiliers | LDMG | 1997-01-01 | 2022-01-01 ([FR 2021_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7039/pdf_file)) |
 | [635.1.11](635.1.11%20Arr%C3%AAt%C3%A9%20sur%20les%20droits%20de%20mutation%20et%20les%20droits%20sur%20les%20gages%20immobiliers%20%28ADMG%29.md) | Arrêté sur les droits de mutation et les droits sur les gages immobiliers | ADMG | 1997-01-01 | 1997-01-01 ([FR BL/AGS 1996 f 804 / d 815](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9937/pdf_file)) |
