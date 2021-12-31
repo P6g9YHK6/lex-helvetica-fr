@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [923.1](923.1%20Loi%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | Loi sur la pêche | LPêche | 1979-11-01 | 2020-01-01 ([FR 2020_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6115/pdf_file)) |
+| [923.1](923.1%20Loi%20sur%20la%20p%C3%AAche%20%28LP%C3%AAche%29.md) | Loi sur la pêche | LPêche | 1979-11-01 | 2022-01-01 ([FR 2021_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6889/pdf_file)) |
 | [923.12](923.12%20R%C3%A8glement%20concernant%20l%E2%80%99exercice%20de%20la%20p%C3%AAche%20conc%C3%A9d%C3%A9%20par%20permis%20en%202019%2C%202020%20et%202021%20%28RP%C3%AAche%29.md) | Règlement concernant l’exercice de la pêche concédé par permis en 2019, 2020 et 2021 | RPêche | 2004-01-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [923.13](923.13%20Ordonnance%20sur%20l%27aide%20financi%C3%A8re%20d%27urgence%20aux%20p%C3%AAcheurs%20professionnels%20pour%20les%20ann%C3%A9es%202020%2C%202021%E2%80%A6.md) | Ordonnance sur l'aide financière d'urgence aux pêcheurs professionnels pour les années 2020, 2021 et 2022 |  | 2020-01-01 | 2020-01-01 ([FR 2020_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5999/pdf_file)) |
 | [923.15](923.15%20Ordonnance%20fixant%20les%20conditions%20de%20mise%20aux%20ench%C3%A8res%20et%20d%27affermage%20des%20lots%20de%20p%C3%AAche%20pour%E2%80%A6%20%28OAff%29.md) | Ordonnance fixant les conditions de mise aux enchères et d'affermage des lots de pêche pour la période 2016–2021 | OAff | 2004-01-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
