@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [831.20](831.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-invalidit%C3%A9%20%28LAI%29.md) | Loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI) | LAI | 1959-10-15 | 2021-07-01 ([RO 2021 338](https://fedlex.data.admin.ch/eli/oc/2021/338)) |
+| [831.20](831.20%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance-invalidit%C3%A9%20%28LAI%29.md) | Loi fédérale du 19 juin 1959 sur l'assurance-invalidité (LAI) | LAI | 1959-10-15 | 2022-01-01 ([RO 2021 705](https://fedlex.data.admin.ch/eli/oc/2021/705)) |
 | [831.201](831.201%20R%C3%A8glement%20sur%20l%27assurance-invalidit%C3%A9%20%28RAI%29.md) | Règlement du 17 janvier 1961 sur l'assurance-invalidité (RAI) | RAI | 1961-01-01 | 2022-01-01 ([RO 2021 706](https://fedlex.data.admin.ch/eli/oc/2021/706)) |
 | [831.201.21](831.201.21%20Ordonnance%20du%20DFI%20sur%20les%20prestations%20de%20soins%20fournies%20sous%20forme%20ambulatoire.md) | Ordonnance du DFI du 3 novembre 2021 sur les prestations de soins fournies sous forme ambulatoire |  | 2022-01-01 | 2022-01-01 ([RO 2021 707](https://fedlex.data.admin.ch/eli/oc/2021/707)) |
 | [831.201.26](831.201.26%20Ordonnance%20du%20DFI%20concernant%20l%27habilitation%20des%20audioproth%C3%A9sistes%20p%C3%A9diatriques.md) | Ordonnance du DFI du 25 mai 2011 concernant l'habilitation des audioprothésistes pédiatriques |  | 2011-07-01 | 2011-07-01 ([RO 2011 2661](https://fedlex.data.admin.ch/eli/oc/2011/368)) |
