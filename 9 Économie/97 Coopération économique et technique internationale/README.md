@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
+![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
 
 ## Actes
 
@@ -12,5 +12,4 @@
 | [974.0](974.0%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20coop%C3%A9ration%20au%20d%C3%A9veloppement%20et%20l%27aide%20humanitaire%20internationales.md) | Loi fédérale du 19 mars 1976 sur la coopération au développement et l'aide humanitaire internationales |  | 1977-07-01 | 2022-01-01 ([RO 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
 | [974.01](974.01%20Ordonnance%20concernant%20la%20coop%C3%A9ration%20au%20d%C3%A9veloppement%20et%20l%27aide%20humanitaire%20internationales.md) | Ordonnance du 12 décembre 1977 concernant la coopération au développement et l'aide humanitaire internationales |  | 1978-01-01 | 2022-01-01 ([RO 2021 807](https://fedlex.data.admin.ch/eli/oc/2021/807)) |
 | [974.03](974.03%20Ordonnance%20sur%20l%27aide%20en%20cas%20de%20catastrophe%20%C3%A0%20l%27%C3%A9tranger%20%28OACata%29.md) | Ordonnance du 24 octobre 2001 sur l'aide en cas de catastrophe à l'étranger (OACata) | OACata | 2001-11-01 | 2018-11-01 ([RO 2018 3379](https://fedlex.data.admin.ch/eli/oc/2018/549)) |
-| [974.1](974.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20coop%C3%A9ration%20avec%20les%20Etats%20d%27Europe%20de%20l%27Est.md) | Loi fédérale du 30 septembre 2016 sur la coopération avec les Etats d'Europe de l'Est |  | 2017-06-01 | 2022-01-01 ([RO 2021 662](https://fedlex.data.admin.ch/eli/oc/2021/662)) |
 | [979.1](979.1%20Loi%20f%C3%A9d%C3%A9rale%20concernant%20la%20participation%20de%20la%20Suisse%20aux%20institutions%20de%20Bretton%20Woods.md) | Loi fédérale du 4 octobre 1991 concernant la participation de la Suisse aux institutions de Bretton Woods |  | 1992-05-29 | 2002-12-01 ([RO 2002 3680](https://fedlex.data.admin.ch/eli/oc/2002/565)) |
