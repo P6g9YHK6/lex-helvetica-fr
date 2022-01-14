@@ -4,15 +4,13 @@ nr: "K 1 37"
 title: "Convention intercantonale relative aux institutions sociales"
 short: "CIIS"
 link: "https://www.lexfind.ch/fe/de/tol/31778"
-version_date: "2008-01-01"
+version_date: "2022-01-15"
 type: "Concordat"
 in_force_since: "2008-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Convention intercantonale relative aux institutions sociales (CIIS) 
+# Convention intercantonale relative aux institutions sociales (CIIS) 
 
 du 13 décembre 2002
 
@@ -36,18 +34,15 @@ Considérant : que les institutions sociales pour enfants, adolescents et adulte
 
 #### Art. 2 Domaines <a id="art-2"></a>
 
-<sup>1</sup> La CIIS concerne les institutions des domaines suivants : A   Les institutions à caractère résidentiel qui, sur la base de la législation fédérale ou cantonale, accueillent des personnes jusqu'à l'âge de 20 ans révolus ou au plus jusqu'à la fin de leur première formation, pour autant qu'elles aient été admises ou placées dans une institution avant l’accession à la majorité. S’il s’agit de l’exécution de mesures au sens de la loi fédérale régissant la condition pénale des mineurs, la limite d'âge est de 22 ans révolus, quel que soit l'âge lors de l'admission. B   Les institutions pour adultes handicapés ou les unités de telles institutions au sens de la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides, du 6 octobre 2006 :
+<sup>1</sup> La CIIS concerne les institutions des domaines suivants : A  Les institutions à caractère résidentiel qui, sur la base de la législation fédérale ou cantonale, accueillent des personnes jusqu’à l’âge de 20 ans révolus ou au plus jusqu’à la fin de leur première formation, pour autant qu’elles aient été admises ou placées dans une institution avant l’accession à la majorité. S’il s’agit de l’exécution de mesures au sens de la loi fédérale régissant la condition pénale des mineurs, la limite d’âge est de 25 ans révolus, quel que soit l’âge lors de l’admission.<sup>(1)</sup> B  Les institutions pour adultes handicapés ou les unités de telles institutions au sens de la loi fédérale sur les institutions destinées à promouvoir l'intégration des personnes invalides, du 6 octobre 2006 :
 
 - a)  les ateliers qui occupent en permanence dans leurs locaux ou dans des lieux de travail décentralisés des personnes invalides ne pouvant exercer aucune activité lucrative dans des conditions ordinaires;
 - b)  les homes et les autres formes de logement collectif pour personnes invalides dotées d'un encadrement;
 - c)  les centres de jour dans lesquels les personnes invalides peuvent se rencontrer et participer à des programmes d'occupation ou de loisirs.
 
-Sont assimilées aux institutions décrites aux lettres a à c les unités d'institutions qui accomplissent les mêmes prestations. C   Les institutions à caractère résidentiel de thérapie et réhabilitation dans le domaine de la dépendance. D   Institutions de formation scolaire spéciale en externat :
+Sont assimilées aux institutions décrites aux lettres a à c les unités d'institutions qui accomplissent les mêmes prestations. C  Les institutions à caractère résidentiel de thérapie et réhabilitation dans le domaine de la dépendance. D  Institutions de formation scolaire spéciale en externat :
 
 - a)  les écoles spéciales pour l'enseignement, le conseil et le soutien, y compris la formation scolaire spéciale intégrative de même que pour l'encadrement de jour, pour autant que cette prestation soit fournie par l'institution;
-
-silgeneve, 1
-
 - b)  les services d'éducation précoce pour enfants en situation de handicap ou qui sont menacés de l'être;
 - c)  les services pédago-thérapeutiques pour la logopédie ou la psychomotricité, pour autant que ces prestations ne figurent pas dans les offres de l'école ordinaire.
 
@@ -85,6 +80,8 @@ silgeneve, 1
 
 <sup>1</sup> Le séjour dans une institution selon l'article 2, alinéa 1, du domaine B, lettre b, n’occasionne pas de changement au niveau de la compétence actuelle en matière de garantie de prise en charge des frais.
 
+<sup>1bis</sup> Si une personne établit son domicile civil en séjournant ou durant son séjour dans une institution en vertu de l’article 2, alinéa 1, domaine A, le canton du dernier domicile civil dérivé des parents ou d’un parent est tenu de garantir la prise en charge des frais.<sup>(1)</sup>
+
 <sup>2</sup> Le remboursement de prestations de formation scolaire spéciale en externat est garanti par le canton où l'élève séjourne.
 
 ## Chapitre II Organisation
@@ -96,8 +93,6 @@ silgeneve, 1
 <sup>1</sup> La CDAS assure la mise en place de la CIIS jusqu'à la constitution des organes.
 
 <sup>2</sup> La CC assure l'exécution de la CIIS.
-
-silgeneve, 2
 
 <sup>3</sup> Elle collabore à cet effet avec les autres conférences des directeurs concernées par le domaine des institutions sociales ainsi que la Conférence suisse des directeurs cantonaux des finances. Les autres conférences de directeurs concernées sont :
 
@@ -155,9 +150,6 @@ Chaque canton contractant désigne un office de liaison.
 <sup>1</sup> L'office de liaison est compétent pour :
 
 - a)  requérir les garanties de prise en charge des frais;
-
-silgeneve, 3
-
 - b)  la réception et le traitement des demandes de garanties de prise en charge des frais ainsi que les décisions les concernant;
 - c)  coordonner l'information et de la gestion avec des services et des institutions, ainsi que de leur représentation à l'intérieur du canton;
 - d)  échanger des informations et correspondre avec des offices de liaison d'autres cantons signataires;
@@ -219,8 +211,6 @@ La commission de vérification des comptes de la CDAS contrôle les comptes annu
 <sup>1</sup> Les frais découlant de l'application de la présente convention sont pris en charge par la CC.
 
 <sup>2</sup> Le secrétariat général de la Conférence suisse des directeurs cantonaux des affaires sociales facture ses prestations aux cantons signataires et fait l'encaissement.
-
-silgeneve, 4
 
 ## Chapitre III Compensation des coûts et garantie de prise en charge des frais
 
@@ -284,8 +274,6 @@ silgeneve, 4
 
 ### Garantie de prise en charge des frais
 
-silgeneve, 5
-
 #### Art. 26 Déroulement <a id="art-26"></a>
 
 <sup>1</sup> L'office de liaison du canton répondant demande, à l'office de liaison du canton de domicile, la garantie de prise en charge des frais avant l’entrée de la personne dans l’institution.
@@ -328,7 +316,7 @@ Le comité de la CC peut émettre une directive particulière concernant les dis
 
 #### Art. 31 Désignation des institutions <a id="art-31"></a>
 
-<sup>1</sup> Le canton répondant désigne les institutions pour lesquelles il est compétent et qu’il entend soumettre à la CIIS. Il les c lasse selon l'article 2, alinéa 1, dans les domaines respectifs, désigne la méthode de compensation appliquée conformément à l'article 23 et annonce ces données au secrétariat général de la CDAS.
+<sup>1</sup> Le canton répondant désigne les institutions pour lesquelles il est compétent et qu’il entend soumettre à la CIIS. Il les classe selon l'article 2, alinéa 1, dans les domaines respectifs, désigne la méthode de compensation appliquée conformément à l'article 23 et annonce ces données au secrétariat général de la CDAS.
 
 <sup>2</sup> Si une institution a des secteurs qui n’entrent pas dans le cadre de la CIIS, le canton répondant désigne expressément les secteurs qui sont soumis à la convention.
 
@@ -345,8 +333,6 @@ Le comité de la CC peut émettre une directive particulière concernant les dis
 <sup>1</sup> Les cantons répondants garantissent, dans les institutions soumises à la CIIS, des prestations irréprochables en matière de thérapie, de pédagogie et de gestion.
 
 <sup>2</sup> Le comité de la CC édicte des directives cadre au sujet des exigences qualité.
-
-silgeneve, 6
 
 ### Comptabilité analytique
 
@@ -404,11 +390,19 @@ Le droit du canton siège est applicable.
 
 ### Entrée en vigueur de la CIIS
 
-#### Art. 39 Entrée en vigueur de la CIIS <a id="art-39"></a>
+#### Art. 39 Entrée en vigueur de la CIIS du 13 décembre 2002<sup>(1)</sup> <a id="art-39"></a>
 
 <sup>1</sup> Dès que 2 cantons au moins ont adhéré dans 3 régions à 2 domaines au moins de la convention, la CDAS constitue les organes. Le comité de la CC fixe alors la date de l'entrée en vigueur de la convention et en informe les cantons et la Principauté du Liechtenstein.
 
 <sup>2</sup> L'entrée en vigueur doit avoir lieu au plus tard 12 mois après l'obtention du quorum.
+
+#### Art. 39A<sup>(1)</sup> Entrée en vigueur de la révision partielle de la CIIS du 23 novembre 2018 <a id="art-39a"></a>
+
+<sup>1</sup> La révision partielle du 23 novembre 2018 est applicable à tous les placements en cours et à venir dès son entrée en vigueur.
+
+<sup>2</sup> Elle entre en vigueur au plus tard 12 mois après qu’au moins 18 cantons y ont adhéré.
+
+<sup>3</sup> Le comité de la CC fixe la date d’entrée en vigueur.
 
 ### Abrogation de la CIIS
 
@@ -417,8 +411,6 @@ Le droit du canton siège est applicable.
 <sup>1</sup> Dès que le quorum selon l'article 39, alinéa 1, n'est plus atteint, la CIIS doit être abrogée.
 
 <sup>2</sup> Le comité CC en informe alors la CDAS. Cette dernière fixe la date de l’abrogation de la convention et en informe les cantons et la Principauté du Liechtenstein.
-
-silgeneve, 7
 
 <sup>3</sup> Un éventuel bénéfice au moment de la liquidation doit être versé à la CDAS.
 
@@ -446,7 +438,7 @@ La présidente : La secrétaire générale : Kathrin Hilber Margrith Hanselmann 
 
 ### Entrée en vigueur de la CIIS :
 
-A)         Confirmation que les conditions pour l’entrée en vigueur de la CIIS sont remplies : Lors de sa séance du 28 janvier 2005, le comité directeur de la CDAS a pris connaissance du fait que le quorum est atteint le 1<sup>er</sup> janvier 2006 et que la CIIS peut entrer en vigueur le 1<sup>er</sup> janvier 2006. Il approuve la marche à suivre selon le plan spécial du secrétariat central CDAS.
+A)        Confirmation que les conditions pour l’entrée en vigueur de la CIIS sont remplies : Lors de sa séance du 28 janvier 2005, le comité directeur de la CDAS a pris connaissance du fait que le quorum est atteint le 1<sup>er</sup> janvier 2006 et que la CIIS peut entrer en vigueur le 1<sup>er</sup> janvier 2006. Il approuve la marche à suivre selon le plan spécial du secrétariat central CDAS.
 
 ### Nous confirmons que les conditions pour l’entrée en vigueur de la CIIS selon l’article 39 sont remplies et que les organes peuvent être installés. 
 
@@ -456,7 +448,7 @@ Berne, le 28 janvier 2005
 
 La présidente CDAS : Le secrétaire central CDAS : Dr Ruth Lüthi Ernst Zürcher Conseillère d’Etat
 
-B)         Approbation de l'entrée en vigueur de la CIIS par le comité directeur de la CC : Lors de sa séance du 22 septembre 2005, le comité directeur de la CC a déterminé que la CIIS entre en vigueur le 1<sup>er</sup> janvier 2006.
+B)        Approbation de l'entrée en vigueur de la CIIS par le comité directeur de la CC : Lors de sa séance du 22 septembre 2005, le comité directeur de la CC a déterminé que la CIIS entre en vigueur le 1<sup>er</sup> janvier 2006.
 
 ### Ainsi, la CIIS entre en vigueur le 1<sup>er</sup> janvier 2006.
 
@@ -470,9 +462,7 @@ Kathrin Hilber
 
 Conseillère d'Etat
 
-C)         Entrée en vigueur des adaptations décidées le 14 septembre 2007 :
-
-silgeneve, 8 Lors de sa séance du 14 septembre 2007 à Lausanne, la Conférence de la convention a approuvé les adaptations de la CIIS à la RPT, avec entrée en vigueur le 1<sup>er</sup> janvier 2008.
+C)        Entrée en vigueur des adaptations décidées le 14 septembre 2007 : Lors de sa séance du 14 septembre 2007 à Lausanne, la Conférence de la convention a approuvé les adaptations de la CIIS à la RPT, avec entrée en vigueur le 1<sup>er</sup> janvier 2008.
 
 ### Ainsi, les adaptations de la CIIS entrent en vigueur le 1<sup>er</sup> janvier 2008.
 
@@ -480,25 +470,23 @@ Berne, le 14 septembre 2007
 
 La présidente de la La secrétaire générale CDAS : Conférence de la convention CIIS : Kathrin Hilber Margrith Hanselmann Conseillère d’Etat
 
-### Avenant n° 2 de la CIIS
+### Avenant n° 2 de la CIIS<sup>(1)</sup>
 
 ### Abréviations
 
-AI Assurance-invalidité CC Conférence de la convention CCDF Conférence suisse des chefs des départements cantonaux des finances CCDJP Conférence suisse des chefs des départements cantonaux de justice et police Ccoûts Compensation des coûts CCS Code civil suisse CDA Contributions des débiteurs alimentaires CDAS Conférence suisse des directeurs cantonaux des affaires sociales CDIP Conférence suisse des directeurs de l’instruction publique CDS Conférence suisse des directrices et directeurs cantonaux de la santé CII Convention intercantonale relative aux institutions CIIS Convention intercantonale relative aux institutions sociales CP Code pénal CR Conférence régionale Crép Conférence des répondants CSOL Conférence suisse des offices de liaison DNPC Dépenses nettes prises en compte FiDé Financement des institutions de la dépendance GPCF Garantie de prise en charge des frais LAI Loi sur l’assurance-invalidité LAMal Loi sur l’assurance-maladie LAS Loi fédérale sur la compétence en matière d’assistance des personnes dans le besoin LPPM Loi fédérale du 5 octobre 1984 sur les prestations de la Confédération dans le domaine de l’exécution des peines et mesures LFA Loi fédérale sur la compétence en matière d’assistance des personnes dans le besoin PDA Participation des débiteurs alimentaires RPC Revenu pris en compte
+ACI Accord-cadre du 24 juin 2005 pour la collaboration intercantonale assortie d’une compensation des charges CC Conférence de la convention CCDJP Conférence suisse des chefs des départements cantonaux de justice et police CDAS Conférence suisse des directeurs cantonaux des affaires sociales conformément aux statuts du 19 juin 2009 CDIP Conférence suisse des directeurs de l’instruction publique CDS Conférence suisse des directrices et directeurs cantonaux de la santé CII Convention intercantonale relative aux institutions CIIS Convention intercantonale relative aux institutions sociales CSOL Conférence suisse des offices de liaison LIPPI Loi fédérale sur les institutions destinées à promouvoir l’intégration des personnes invalides RPT Réforme de la péréquation financière et de la répartition des tâches
 
-### Avenant n° 3 de la CIIS
+### Avenant n° 3 de la CIIS<sup>(1)</sup>
 
-silgeneve, 9
+### Liste des cantons signataires avec les domaines, pour lesquels l’adhésion est déclarée (selon l’ordre de la date de la déclaration d’adhésion) 
 
-### Liste des cantons signataires avec les domaines, pour lesquels l’adhésion est déclarée (selon l’ordre de la date de la déclaration d’adhésion). 
-
-### Etat au 16 mars 2009 :
+### Etat au 1<sup>er</sup> janvier 2015 :
 
 ### Cantons : Décision du : Adhésion le : Domaines :
 
-| BS | 20.05.2003 | 01.01.2006 | A, B, D |
-|---|---|---|---|
-| AG | 04.11.2003 | 01.01.2006 | A, D |
+| BS | 20.05.2003 | A, B, D |
+|---|---|---|
+| AG | 04.11.2003 | A, D |
 | BE | 10.12.2003 | 01.01.2006 | A, B, C, D |
 | UR | 16.12.2003 | 01.01.2006 | A, B |
 | GL | 14.01.2004 | 01.01.2006 | A, B, D |
@@ -530,10 +518,32 @@ silgeneve, 9
 | GR | 22.10.2008 | 01.04.2009 | A, B, C, D |
 | SH | 27.10.2008 | 01.01.2009 | A, D |
 | BS | 10.03.2009 | 01.07.2009 | C |
-| Date | Entrée en |
+| FL | 10.11.2009 | 01.01.2010 | A, D |
+| SG | 08.10.2013 | 01.01.2015 | C |
+| NW | 26.11.2014 | 01.01.2015 | C |
 
-RSG                             Intitulé d'adoption vigueur
+### Avenant n° 4 de la CIIS<sup>(1)</sup>
 
-13.12.2002 01.01.2008 K 1 37        Convention intercantonale relative aux institutions sociales Modification :  néant
+### Ratification des adaptations de la CIIS à la RPT lors de l’entrée en vigueur le 1<sup>er</sup> janvier 2008
 
-silgeneve, 10
+Tous les cantons ainsi que la principauté du Liechtenstein ont ratifié la CIIS adaptée à la RPT lors de son entrée en vigueur le 1<sup>er</sup> janvier 2008 (en ordre chronologique des décisions) :
+
+### Canton : Décision du :
+
+BL 06.11.2007 AG 07.11.2007 ZH 14.11.2007 AR 11.12.2007 AI 01.01.2008 SO 01.01.2008 FL 01.01.2008 TI 01.01.2008 SH 08.01.2008 OW 15.01.2008 UR 22.01.2008 GL 23.01.2008 NE 06.02.2008 VD 20.02.2008 NW 26.02.2008 TG 15.04.2008 LU 06.05.2008 VS 07.05.2008 SZ 01.07.2008 GR 22.10.2008 ZG 16.12.2008 BS 10.03.2009 BE 25.03.2009 SG 26.01.2010 GE 15.05.2010 FR 10.12.2010 JU 23.03.2011
+
+### Avenant n° 5 de la CIIS<sup>(1)</sup>
+
+### Ratification de la modification de la CIIS : Adaptation de la réglementation des compétences du domaine A 
+
+### Etat au 14 mai 2020
+
+Les cantons suivants ont ratifié la modification de la CIIS du 23 novembre 2018 (en ordre chronologique des décisions) :
+
+### Canton : Décision :
+
+LU Arrêté du Conseil d’Etat du 22 février 2019 SO Arrêté du Conseil d’Etat du 26 février 2019 ZH Arrêté du Conseil d’Etat du 13 mars 2019 AI Arrêté du Conseil d’Etat (Standeskommission) du 19 mars 2019 TI Arrêté du Conseil d’Etat (Consiglio di Stato) du 27 mars 2019 BE Arrêté du Conseil d’Etat du 24 avril 2019 OW Arrêté du Conseil d’Etat du 30 avril 2019 BS Arrêté du Conseil d’Etat du 14 mai 2019 UR Arrêté du Conseil d’Etat du 14 mai 2019 AG Arrêté du Conseil d’Etat du 26 juin 2019 GL Arrêté du Grand Conseil (Landrat) du 28 août 2019 NW Arrêté du Grand Conseil (Landrat) du 28 août 2019 SZ Arrêté du Conseil d’Etat du 10 septembre 2019 JU Arrêté du Parlement du 2 octobre 2019 TG Arrêté du Grand Conseil (Grossen Rat) du 23 octobre 2019 SH Arrêté du Grand Conseil (Kantonsrat) du 28 octobre 2019; entrée en vigueur le 1<sup>er</sup> avril 2020 AR Arrêté du Grand Conseil (Kantonsrat) du 28 octobre 2019 GR Arrêté du Grand Conseil (Grossen Rat) du 4 décembre 2019; entrée en vigueur le 17 mars 2020 BL Arrêté du Conseil d’Etat du 28 janvier 2020 SG Arrêté du Grand Conseil (Kantonsrat) du 18 février 2020; entrée en vigueur le 21 avril 2020 ZG Arrêté du Conseil d’Etat du 25 février 2020 NE Arrêté du Conseil d’Etat du 23 mars 2020 VS Arrêté du Conseil d’Etat du 18 novembre 2020; entrée en vigueur le 1<sup>er</sup> juillet 2020 FL Arrêté du gouvernement du 20 octobre 2020
+
+### Date Entrée en RSG Intitulé d'adoption vigueur K 1 37 Convention intercantonale 13.12.2002 01.01.2008 relative aux institutions sociales 
+
+Modifications : 1. n. : 5/1bis, 39A, avenant n° 4, avenant 23.11.2018 15.01.2022 n° 5; n.t. : 2/1A, 39 (note), avenant n° 2, avenant n° 3
