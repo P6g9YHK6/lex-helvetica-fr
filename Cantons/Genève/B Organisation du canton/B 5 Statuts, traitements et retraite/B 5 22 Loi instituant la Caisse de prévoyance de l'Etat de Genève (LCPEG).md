@@ -4,7 +4,7 @@ nr: "B 5 22"
 title: "Loi instituant la Caisse de prévoyance de l'Etat de Genève"
 short: "LCPEG"
 link: "https://www.lexfind.ch/fe/de/tol/31923"
-version_date: "2021-09-25"
+version_date: "2022-01-15"
 type: "Loi"
 in_force_since: "2013-03-23"
 source_format: "pdf"
@@ -497,6 +497,16 @@ Les représentants du groupe D à l’assemblée des délégués élisent les re
 
 <sup>4</sup> Le comité est consulté par le Conseil d’Etat sur les projets de révision de la présente loi.
 
+#### Art. 46A<sup>(6)</sup> Décharge en temps et rémunération <a id="art-46a"></a>
+
+<sup>1</sup> Les employeurs affiliés en vertu des articles 7 et 8 sont tenus d’accorder aux membres du comité faisant partie de leur personnel une décharge en temps, sans retenue de traitement, dans la mesure nécessaire à préparer et à participer aux séances du comité et des commissions.
+
+<sup>2</sup> Le temps de décharge tient compte des responsabilités confiées au membre dans la planification et l’organisation des séances du comité et des commissions.
+
+<sup>3</sup> Lorsque l’activité du membre du comité a lieu durant les heures de travail dues à son employeur, le membre est tenu de rétrocéder à ce dernier l’indemnité qu’il perçoit de la caisse pour cette activité.
+
+<sup>4</sup> Lorsque l’activité du membre du comité a lieu en dehors des heures de travail dues à son employeur, le membre conserve l’indemnité qu’il perçoit de la Caisse.
+
 #### Art. 47 Représentation <a id="art-47"></a>
 
 <sup>1</sup> La Caisse est valablement représentée par la signature collective à deux du président ou du vice-président du comité ou, en leur absence, d'un membre désigné du comité et d'un membre de la direction.
@@ -517,9 +527,9 @@ Les représentants du groupe D à l’assemblée des délégués élisent les re
 
 <sup>5</sup> Les membres salariés et les pensionnés ont le droit de vote et sont éligibles.
 
-<sup>6</sup> L’assemblée des délégués est dirigée par le membre du comité, le président ou le vice-président représentant les membres salariés.
+<sup>6</sup> Au début de la législature et pour la durée de celle-ci, l’assemblée des délégués élit en son sein son président ou sa présidente.<sup>(6)</sup>
 
-<sup>7</sup> Les autres membres du comité assistent à l'assemblée.
+<sup>7</sup> Les membres du comité assistent à l’assemblée des délégués.<sup>(6)</sup>
 
 <sup>8</sup> Les procédures électorales sont fixées par le comité.
 
@@ -762,9 +772,15 @@ Le Conseil d’Etat peut, en cas de besoin, modifier par voie d’arrêté les d
 
 <sup>4</sup> Il est procédé de la même manière pour tout engagement ultérieur résultant de l’article 25A, alinéa 2.
 
-### Section 3<sup>(3)</sup> Entrée en vigueur
+### Section 3<sup>(6)</sup> Dispositions finales et transitoires du 12 novembre 2021
 
-#### Art. 74<sup>(3)</sup> Entrée en vigueur <a id="art-74"></a>
+#### Art. 74<sup>(6)</sup> Disposition transitoire Modification du 12 novembre 2021  <a id="art-74"></a>
+
+L’élection à la présidence d’un membre de l’assemblée des délégués en application de l’article 48, alinéa 6, intervient dans la mesure du possible lors de l’assemblée ordinaire des délégués qui suit l’entrée en vigueur de la loi modifiant la loi instituant la Caisse de prévoyance de l’Etat de Genève, du 12 novembre 2021. Dans l’intervalle, l’assemblée des délégués est dirigée par le président ou le vice-président du comité représentant les membres salariés.
+
+### Section 4<sup>(6)</sup> Entrée en vigueur
+
+#### Art. 75<sup>(6)</sup> Entrée en vigueur <a id="art-75"></a>
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
@@ -777,16 +793,37 @@ Apport à
 
 l'institution externe
 
-institutions de
+| EPI – Etablissements publics pour l'intégration (96 assurés CIA sur 660 collaborateurs) | 0 | | | |
+|---|---|---|---|---|
+| Fondation des services d’aide et soins à domicile (87 assurés CIA sur 1 918 collaborateurs) 1 | 0 |
+| TOTAL 1 : institutions de droit public subventionnées | 6 649 719 |
+| Aéroport international de Genève Office cantonal des assurances sociales | 20 789 616 | 0 |
+| CIA – Caisse de prévoyance | 2 913 532 |
+|  | Secrétariat des fondations immobilières de droit public |  |  |  |
+| 2) Institutions de droit public non subventionnées | 2 Fondation pour les terrains industriels de Genève Fondation pour la promotion du logement coopératif et de l’habitat bon marché 2 |  | 692 953 551 914 192 607 |  |
+|  | Caisse publique de prêts sur gages |  | 238 512 |  |
+|  | Caisse de prévoyance des fonctionnaires de police et de la prison |  | 159 679 |  |
+| TOTAL 2  : institutions | de droit public non subventionnées | 25 538 813 |  |  |
+| TOTAL 1 + 2 = institutions de droit public |  | 32 188 532 |  |  |
+|  | Fondation pour l’étude des relations internationales et du développement |  |  | 0 |
+|  | Fondation de la cité universitaire |  | 400 476 |  |
+|  | Centre général de consultation pour les victimes d’infractions |  |  | 0 |
+| 3) Associations, entreprises et autres institutions de | Fondation romande de détention LMC (Etablissement concordataire) Fédération genevoise de coopération |  | 299 650 249 645 |  |
+| Fondation genevoise de dépistage du cancer du sein | 88 470 |
 
-| droit privé subventionnées | Centre général de consultation pour les victimes d’infractions Fondation romande de détention LMC (Etablissement concordataire) Fédération genevoise de coopération Fondation genevoise de dépistage du cancer du sein Association viol-secours Atelier X Fondation de l’université du 3<sup>e</sup><sup>âge</sup> Office de promotion des produits agricoles de Genève Fondation Neptune |  | 0 299 650 249 645 88 470 2 114 8 002 72 217 17 146 <sup>0</sup> |
-|---|---|---|---|
-| TOTAL 3 : institutions | de droit privé subventionnées | 1 137 720 |  |
-|  | Fondation des immeubles pour les organisations internationales Ports francs et entrepôts de Genève | 1 973 878 1 484 192 |  |
-| 4) Associations, entreprises et autres institutions de droit privé non subventionnées | Fondation de la crèche La Cigogne Laboratoire d’horlogerie et de microtechnique de Genève Fondation Louis-Jeantet de médecine SPG – Société pédagogique genevoise Union du corps enseignant secondaire genevois |  | 259 053 50 391 263 817 11 900 13 594 |
-| TOTAL 4 : Institutions | de droit privé non subventionnées | 4 056 825 |  |
-| TOTAL 3 + 4 = Institutions de droit privé |  | 5 194 545 |  |
-| TOTAL 1 + 3 = Institutions subventionnées |  | 7 787 439 |  |
+droit privé subventionnées Association viol-secours <sup>2 114</sup> Atelier X <sup>8 002</sup> Fondation de l’université du 3<sup>e</sup><sup>âge</sup> <sup>72 217</sup> Office de promotion des produits agricoles de Genève <sup>17 146</sup> Fondation Neptune <sup>0</sup> TOTAL 3 : institutions de droit privé subventionnées <sup>1 137 720</sup>
+
+Fondation des immeubles pour les organisations internationales <sup>1 973 878</sup> Ports francs et entrepôts de Genève <sup>1 484 192</sup>
+
+- 4) Associations,
+
+| entreprises et autres institutions de droit privé non subventionnées | Fondation de la crèche La Cigogne Laboratoire d’horlogerie et de microtechnique de Genève Fondation Louis-Jeantet de médecine | 259 053 50 391 263 817 |
+|---|---|---|
+|  | SPG – Société pédagogique genevoise | 11 900 |
+|  | Union du corps enseignant secondaire genevois | 13 594 |
+| TOTAL 4 : Institutions de droit privé non subventionnées | 4 056 825 |
+| TOTAL 3 + 4 = Institutions de droit privé | 5 194 545 |
+| TOTAL 1 + 3 = Institutions subventionnées | 7 787 439 |
 | TOTAL 2 + 4 = Institutions non subventionnées | 29 595 638 |
 
 TOTAL GÉNÉRAL 1 + 2 + 3 + 4 37 383 077
@@ -805,9 +842,7 @@ Fondation de la crèche La Cigogne
 
 Fondation des immeubles pour les organisations internationales
 
-Fondation des parkings
-
-Fondation Health on the Net
+Fondation des parkings Fondation Health on the Net
 
 Fondation pour la promotion du logement bon marché et de l’habitat coopératif
 
@@ -839,7 +874,6 @@ Union du corps enseignant secondaire genevois
 | 3. n. : 25A, 30/4, 30/5, 30/6, 30/7, section 1 du chap. XIII, section 2 du chap. XIII, (d. : 70 >> 74) 70, 71, 72, 73, section 3 du chap. XIII, annexe II | 14.12.2018 01.01.2020 |
 | 4. n. : 44A; n.t. : 39/1, 42, 48/2, 49/1h; a. : 39/3 (d. : 39/4 >> 39/3) | 02.07.2021 25.09.2021 |
 | 5. n.t. : 11/3 | 02.07.2021 25.09.2021 |
+| 6. n. : 46A, (d. : section 3 du chap. XIII >> section 4 du chap. XIII) section 3 du chap. XIII, (d. : 74 >> 75) 74; n.t. : 48/6, 48/7 | 12.11.2021 15.01.2022 |
 
-<sup>0</sup> CIA – Caisse de prévoyance 2 913 532 Secrétariat des fondations immobilières de droit public 2) Institutions 
-
-<sup>2</sup> 692 953 de droit public Fondation pour les terrains industriels de Genève 551 914 non subventionnées Fondation pour la promotion du logement coopératif et de l’habitat bon marché 2 192 607 Caisse publique de prêts sur gages 238 512 Caisse de prévoyance des fonctionnaires de police et de la prison 159 679 TOTAL 2 : institutions de droit public non subventionnées 25 538 813 TOTAL 1 + 2 = institutions de droit public 32 188 532 Fondation pour l’étude des relations internationales 3) Associations, et du développement entreprises Fondation de la cité universitaire 400 476 et autres 
+<sup>0</sup> subventionnées Fondation officielle de la jeunesse Maison de Vessy Fondation des parkings 1 500 622 
