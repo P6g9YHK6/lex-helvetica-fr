@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [0.425.42](0.425.42%20Protocole%2C%20amend%C3%A9%20%C3%A0%20Paris%20le%2024%20octobre%201980%2C%20portant%20sur%20l%27exploitation%20d%27un%20satellite%E2%80%A6%20%281975%29.md) | Protocole du 17 décembre 1975, amendé à Paris le 24 octobre 1980, portant sur l'exploitation d'un satellite préopérationnel météorologique (avec annexes A et B) |  | 1982-03-16 | 1985-11-01 ([RO 1982 643](https://fedlex.data.admin.ch/eli/oc/1982/643_643_643)) |
 | [0.425.43](0.425.43%20Convention%20portant%20cr%C3%A9ation%20d%27une%20Organisation%20europ%C3%A9enne%20pour%20l%27exploitation%20de%20satellites%E2%80%A6%20%28Eumetsat%29.md) | Convention du 24 mai 1983 portant création d'une Organisation européenne pour l'exploitation de satellites météorologiques (Eumetsat) (avec annexes) |  | 1986-06-19 | 2016-04-13 ([RO 1986 1371](https://fedlex.data.admin.ch/eli/oc/1986/1371_1371_1371)) |
 | [0.425.44](0.425.44%20Accord%20portant%20cr%C3%A9ation%20du%20groupement%20d%27int%C3%A9r%C3%AAt%20%C3%A9conomique%20EUMETNET%20%282009%29.md) | Accord du 9 avril 2010 portant création du groupement d'intérêt économique EUMETNET (avec annexe) |  | 2010-04-09 | 2018-11-21 ([RO 2023 170](https://fedlex.data.admin.ch/eli/oc/2023/170)) |
+| [0.425.51](0.425.51%20Convention%20portant%20cr%C3%A9ation%20de%20la%20Square%20Kilometre%20Array%20Observatory%20%282019%29.md) | Convention du 12 mars 2019 portant création de la Square Kilometre Array Observatory |  | 2022-01-19 | 2022-01-19 ([RO 2022 54](https://fedlex.data.admin.ch/eli/oc/2022/54)) |
 | [0.425.511](0.425.511%20Accord%20avec%20Square%20Kilometre%20Array%20Observatory%20concernant%20l%E2%80%99adh%C3%A9sion%20de%20la%20Suisse%20%C3%A0%20la%20Square%E2%80%A6%20%282021%29.md) | Accord du 17 décembre 2021 entre la Suisse et Square Kilometre Array Observatory concernant l’adhésion de la Suisse à la Square Kilometre Array Observatory |  | 2022-01-19 | 2022-01-19 ([RO 2022 50](https://fedlex.data.admin.ch/eli/oc/2022/50)) |
 | [0.425.71](0.425.71%20Arrangement%20entre%20certains%20%C3%89tats%20membres%20de%20l%27Organisation%20Europ%C3%A9enne%20de%20Recherches%20Spatiales%E2%80%A6%20%281973%29.md) | Arrangement du 12 avril 1973 entre certains États membres de l'Organisation Européenne de Recherches Spatiales et l'Organisation Européenne de Recherches Spatiales concernant l'exécution d'un programme de satellite de télécommunications (avec annexes A et B) |  | 1975-04-29 | 1980-10-15 ([RO 1975 2077](https://fedlex.data.admin.ch/eli/oc/1975/2078_2077_2077)) |
 | [0.425.81](0.425.81%20Arrangement%20entre%20certains%20%C3%89tats%20membres%20de%20l%27Organisation%20Europ%C3%A9enne%20de%20Recherches%20Spatiales%E2%80%A6%20%281973%29.md) | Arrangement du 15 février 1973 entre certains États membres de l'Organisation Européenne de Recherches Spatiales et l'Organisation Européenne de Recherches Spatiales concernant l'exécution du programme Spacelab (avec annexes A et B) |  | 1975-04-29 | 1980-10-15 ([RO 1975 2095](https://fedlex.data.admin.ch/eli/oc/1975/2095_2095_2095)) |
