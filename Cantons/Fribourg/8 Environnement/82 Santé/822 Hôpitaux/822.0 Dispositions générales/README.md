@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -14,4 +14,5 @@
 | [822.0.3](822.0.3%20Loi%20concernant%20le%20financement%20des%20h%C3%B4pitaux%20et%20des%20maisons%20de%20naissance%20%28LFiH%29.md) | Loi concernant le financement des hôpitaux et des maisons de naissance | LFiH | 2012-01-01 | 2012-01-01 ([FR 2011_122](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3255/pdf_file)) |
 | [822.0.37](822.0.37%20Ordonnance%20fixant%20les%20tarifs%20de%20r%C3%A9f%C3%A9rence%20des%20h%C3%B4pitaux%20et%20des%20maisons%20de%20naissance.md) | Ordonnance fixant les tarifs de référence des hôpitaux et des maisons de naissance |  | 2012-01-01 | 2022-01-01 ([FR 2021_169](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7099/pdf_file)) |
 | [822.0.38](822.0.38%20Ordonnance%20fixant%20un%20forfait%20provisoire%20pour%20l%27utilisation%20de%20l%27infrastructure%20lors%20d%27accouchements%E2%80%A6.md) | Ordonnance fixant un forfait provisoire pour l'utilisation de l'infrastructure lors d'accouchements ambulatoires en maison de naissance |  | 2012-01-01 | 2012-01-01 ([FR 2012_041](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3411/pdf_file)) |
+| [822.0.6](822.0.6%20Convention%20sur%20les%20contributions%20des%20cantons%20aux%20h%C3%B4pitaux%20relative%20au%20financement%20de%20la%20formation%E2%80%A6.md) | Convention sur les contributions des cantons aux hôpitaux relative au financement de la formation médicale postgrade et sur la compensation intercantonale des charges | Convention sur le financement de la formation postgrade, CFFP | 2022-01-25 | 2022-01-25 ([FR 2021_138](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7027/pdf_file)) |
 | [822.0.7](822.0.7%20Convention%20intercantonale%20sur%20l%E2%80%99H%C3%B4pital%20intercantonal%20de%20la%20Broye%20%28HIB%29%20Vaud-Fribourg.md) | Convention intercantonale sur l’Hôpital intercantonal de la Broye (HIB) Vaud-Fribourg |  | 1999-04-01 | 2014-01-01 ([FR 2013_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3803/pdf_file)) |
