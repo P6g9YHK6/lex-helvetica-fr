@@ -4,15 +4,13 @@ nr: "H 1 31"
 title: "Loi sur les taxis et les voitures de transport avec chauffeur"
 short: "LTVTC"
 link: "https://www.lexfind.ch/fe/de/tol/32030"
-version_date: "2021-03-04"
+version_date: "2022-01-28"
 type: "Loi"
 in_force_since: "2017-07-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC) 
+# Loi sur les taxis et les voitures de transport avec chauffeur (LTVTC) 
 
 du 13 octobre 2016
 
@@ -48,9 +46,7 @@ La terminologie utilisée par la présente loi et ses dispositions d'application
 - a)  « taxi » : voiture automobile des catégories M1 ou M2 jusqu’à 3,5 tonnes au sens du droit fédéral, se mettant à la disposition de tout public pour effectuer le transport professionnel de personnes et de leurs effets personnels contre rémunération, offrant une complémentarité en matière de service public, bénéficiant de l'usage accru du domaine public conformément à la présente loi ainsi que du droit de faire usage de l’enseigne « Taxi »;
 - b)  « voiture de transport avec chauffeur » / « VTC » : voiture automobile des catégories M1 ou M2 jusqu’à 3,5 tonnes au sens du droit fédéral, servant au transport professionnel de personnes et de leurs effets personnels, mise à leur disposition par commande ou réservation préalable, contre rémunération, et offrant une complémentarité en matière de service public, ne bénéficiant pas de l’usage accru du domaine public ni du droit à l’enseigne « Taxi »;
 - c)  « exploitant d'entreprise de transport » : toute personne qui, en sa qualité de titulaire ou d'organe d'une entreprise, quelle que soit sa forme juridique, est liée avec un ou plusieurs chauffeurs par un contrat de travail au sens de l'article 319 du code des obligations ou de l'article 10 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, ou met une ou plusieurs voitures à la disposition d'un ou plusieurs chauffeurs employés ou indépendants;
-- d)  « diffuseur de courses » : toute personne physique ou toute entreprise, quelle que soit sa forme juridique, qui sert d’intermédiaire entre le client et le transporteur par le biais de moyens de transmission
-
-silgeneve, 1 téléphoniques, informatiques ou autres pour offrir au client l’accès au transporteur et pour transmettre au transporteur un ordre de course.
+- d)  « diffuseur de courses » : toute personne physique ou toute entreprise, quelle que soit sa forme juridique, qui sert d’intermédiaire entre le client et le transporteur par le biais de moyens de transmission téléphoniques, informatiques ou autres pour offrir au client l’accès au transporteur et pour transmettre au transporteur un ordre de course.
 
 ## Chapitre II Exercice des professions
 
@@ -109,8 +105,6 @@ Le département est chargé de l'organisation des examens. Il peut déléguer, s
 
 ### Section 4 Limitation du nombre de taxis
 
-silgeneve, 2
-
 #### Art. 10 Principe <a id="art-10"></a>
 
 <sup>1</sup> Les voitures de taxis sont au bénéfice d'une autorisation d'usage accru du domaine public. Chaque autorisation correspond à une immatriculation.
@@ -165,8 +159,6 @@ silgeneve, 2
 
 <sup>3</sup> L'exercice régulier de la profession de chauffeur de taxi dans le canton de Genève nécessite l'obtention d'une autorisation d'usage accru du domaine public, selon les modalités prévues aux articles 10 et suivants.
 
-silgeneve, 3
-
 #### Art. 14 Offreurs étrangers <a id="art-14"></a>
 
 Les offreurs de services de taxis et de voitures de transport avec chauffeur établis à l’étranger sont soumis aux dispositions des traités internationaux et législations d'application de droit suisse.
@@ -220,8 +212,6 @@ Tout titulaire d'une carte professionnelle de chauffeur et tout titulaire d'une 
 
 #### Art. 19 Utilisation du domaine public <a id="art-19"></a>
 
-silgeneve, 4
-
 <sup>1</sup> Tout taxi bénéficiant d’une autorisation conformément à la présente loi et en service dispose d’un droit d’usage accru du domaine public lui permettant, aux endroits où la mention « Taxi » ou « Taxis exceptés » est spécifiquement indiquée :<sup>(2)</sup> a)  de s'arrêter aux stations de taxis dans l'attente de clients;
 
 - b)  d’utiliser les voies réservées au transport en commun;<sup>(2)</sup>
@@ -274,8 +264,6 @@ silgeneve, 4
 <sup>3</sup> Pour des motifs de police liés à l'ordre public, le Conseil d'Etat peut provisoirement limiter le nombre de nouvelles immatriculations de voitures de transport avec chauffeur.
 
 #### Art. 24 Moyens de paiement <a id="art-24"></a>
-
-silgeneve, 5
 
 <sup>1</sup> Les chauffeurs de voitures de transport avec chauffeur et les entreprises exploitant un tel service doivent accepter tout moyen de paiement usuel, notamment les cartes de crédit et de débit et les espèces, selon le choix du client. Sont réservés les impératifs liés à la garantie de réservation par prépaiement.
 
@@ -334,9 +322,6 @@ Les diffuseurs de courses respectent les dispositions relatives à la protection
 <sup>1</sup> Tout diffuseur de courses doit tenir à jour un registre contenant les informations utiles relatives :
 
 - a)  aux chauffeurs et aux entreprises de transport avec lesquels il collabore;
-
-silgeneve, 6
-
 - b)  aux voitures dont les chauffeurs et les entreprises de transport font usage.
 
 <sup>2</sup> Le département peut consulter le registre en tout temps.
@@ -384,8 +369,6 @@ silgeneve, 6
 
 ### Art. 34 Obligation de collaborer <a id="art-34"></a>
 
-silgeneve, 7
-
 <sup>1</sup> Les personnes et entreprises régies par la présente loi sont tenues de prêter leur concours lors des contrôles réalisés par les agents autorisés aux fins de veiller à la bonne application de la loi, notamment en se légitimant, en répondant aux demandes d'informations et en fournissant toutes pièces utiles requises.
 
 <sup>2</sup> Les chauffeurs et les entreprises détentrices de voitures sont tenus de permettre en tout temps à l'autorité compétente d'inspecter les voitures pour contrôler leur conformité à la législation en vigueur.
@@ -429,13 +412,11 @@ silgeneve, 7
 
 <sup>3</sup> L'acte ou l'omission commis au sein d'une entreprise dans l'exercice d'activités commerciales conformes à ses buts est imputé à l'entreprise s'il ne peut être imputé à aucune personne physique déterminée en raison du manque d'organisation de l'entreprise. Dans ce cas, l'amende sera d'au moins 1 000 francs et pourra être portée à 200 000 francs.
 
-<sup>4</sup> Lorsque la violation de la loi ou de ses dispositions d'exécution a permis au contrevenant de réaliser indûment une part de chiffre d'affaires, le montant de l'amende prononcée à l'encontre du bénéficiaire correspond au moins à cette part. En dérogation à l'alinéa 3, la personne morale est sanctionnée lorsqu'elle est le bénéficiaire
-
-silgeneve, 8 final de ces montants, sans préjudice de l'amende qui peut être prononcée contre la personne physique à laquelle le manquement peut être imputé. Les limites maximales fixées aux alinéas 1 et 3 ne sont pas applicables.
+<sup>4</sup> Lorsque la violation de la loi ou de ses dispositions d'exécution a permis au contrevenant de réaliser indûment une part de chiffre d'affaires, le montant de l'amende prononcée à l'encontre du bénéficiaire correspond au moins à cette part. En dérogation à l'alinéa 3, la personne morale est sanctionnée lorsqu'elle est le bénéficiaire final de ces montants, sans préjudice de l'amende qui peut être prononcée contre la personne physique à laquelle le manquement peut être imputé. Les limites maximales fixées aux alinéas 1 et 3 ne sont pas applicables.
 
 <sup>5</sup> Pour fixer la quotité de l'amende, outre les seuils prévus par le présent article, l'autorité tient compte notamment de la gravité de la faute, des antécédents et de leur gravité, ainsi que des gains ou des économies réalisés grâce au comportement incriminé.
 
-<sup>6</sup> L’action pénale et la peine se prescrivent par 5 ans. Les dispositions du code pénal sur le point de départ de la prescription sont applicables à titre de droit cantonal supplétif.
+<sup>6</sup> L’action pénale et la peine se prescrivent par 5 ans. Les dispositions du code pénal suisse, du 21 décembre 1937, sur le point de départ de la prescription sont applicables à titre de droit cantonal supplétif.
 
 ## Chapitre VII Dispositions finales et transitoires
 
@@ -477,9 +458,7 @@ Tout exploitant d'une centrale d'ordres de courses de taxis de service public, r
 
 #### Art. 46 Permis de service public <a id="art-46"></a>
 
-<sup>1</sup> Les titulaires de permis de service public au sens de la loi sur les taxis et limousines, du 21 janvier 2005, se voient délivrer un nombre correspondant d'autorisations d'usage accru du domaine public au sens de la présente loi, et conservent la titularité de leurs numéros d’immatriculation, pour autant qu'ils poursuivent leur activité de chauffeur de taxi, respectivement d'entreprise proposant un service de taxis. La taxe annuelle prévue
-
-silgeneve, 9 par l'article 11A est due pro rata temporis de l'année en cours, à compter de la date d'entrée en vigueur de la loi.<sup>(1)</sup>
+<sup>1</sup> Les titulaires de permis de service public au sens de la loi sur les taxis et limousines, du 21 janvier 2005, se voient délivrer un nombre correspondant d'autorisations d'usage accru du domaine public au sens de la présente loi, et conservent la titularité de leurs numéros d’immatriculation, pour autant qu'ils poursuivent leur activité de chauffeur de taxi, respectivement d'entreprise proposant un service de taxis. La taxe annuelle prévue par l'article 11A est due pro rata temporis de l'année en cours, à compter de la date d'entrée en vigueur de la loi.<sup>(1)</sup>
 
 <sup>2</sup> Tout titulaire de la carte professionnelle de chauffeur de taxi qui exploite un taxi de service privé en qualité d’indépendant ou travaille comme employé ou fermier d’un titulaire d’une autorisation d’exploiter un taxi ou une entreprise de taxis de service public au sens de la loi sur les taxis et limousines, du 21 janvier 2005, délivrée avant le 1<sup>er</sup> juin 2015, qui, lors de l'entrée en vigueur de la présente loi, exerce de manière effective sa profession peut demander une autorisation d'usage accru du domaine public au sens de l'article 10, dans un délai de 6 mois après son entrée en vigueur. La taxe annuelle prévue par l'article 11A est due pro rata temporis de l'année en cours, à compter de la date de délivrance de l'autorisation.<sup>(1)</sup>
 
@@ -497,13 +476,17 @@ silgeneve, 9 par l'article 11A est due pro rata temporis de l'année en cours, �
 
 <sup>4</sup> La cession de l'autorisation éteint définitivement toute prétention, du cédant ou du cessionnaire, au paiement du montant compensatoire de la taxe unique au sens de la loi sur les taxis et limousines, du 21 janvier 2005.
 
-#### Art. 48<sup>(3)</sup> Dérogation temporaire à l'article 11A, alinéa 1 <a id="art-48"></a>
+#### Art. 48<sup>(3)</sup> Dérogations temporaires à l'article 11A, alinéa 1<sup>(5)</sup> <a id="art-48"></a>
 
 <sup>1</sup> En raison du manque à gagner résultant de la situation sanitaire et des prescriptions en matière d'hygiène et de distance sociale en vue de contenir et d'atténuer l'épidémie du coronavirus, à laquelle la Suisse est confrontée depuis le mois de mars 2020, la taxe annuelle 2020 prélevée en contrepartie du droit d'usage accru du domaine public est supprimée.
 
 <sup>2</sup> Les montants versés à ce titre sont restitués aux ayants droit concernés.
 
 <sup>3</sup> Vu la persistance de l'épidémie du coronavirus en 2021, la taxe annuelle 2021 prélevée en contrepartie du droit d'usage accru du domaine public est supprimée. L'alinéa 2 est applicable pour le surplus.<sup>(4)</sup>
+
+#### Modification du 28 janvier 2022
+
+<sup>4</sup> Au vu de la situation sanitaire, la taxe annuelle pour l'année 2022 est supprimée.<sup>(5)</sup>
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur H 1 31 L sur les taxis et les voitures de 13.10.2016 01.07.2017 transport avec chauffeur 
 
@@ -513,5 +496,4 @@ Modifications :
 - 2. n.t. : 19/1 phr. 1, 19/1b, 19/1c 23.03.2018 19.05.2018
 - 3. n. : 48 05.06.2020 05.06.2020
 - 4. n. : 48/3 04.03.2021 04.03.2021
-
-silgeneve, 10
+- 5. n. : 48/4; n.t. : 48 (note) 28.01.2022 28.01.2022
