@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [122.98.11](122.98.11%20Arr%C3%AAt%C3%A9%20concernant%20l%27attribution%20et%20la%20gestion%20des%20places%20de%20stationnement%20pour%20voitures.md) | Arrêté concernant l'attribution et la gestion des places de stationnement pour voitures |  | 1991-08-01 | 2014-01-01 ([FR 2013_114](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3845/pdf_file)) |
+| [122.98.11](122.98.11%20Arr%C3%AAt%C3%A9%20concernant%20l%27attribution%20et%20la%20gestion%20des%20places%20de%20stationnement%20pour%20voitures.md) | Arrêté concernant l'attribution et la gestion des places de stationnement pour voitures |  | 1991-08-01 | 2022-02-01 ([FR 2022_018](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7225/pdf_file)) |
