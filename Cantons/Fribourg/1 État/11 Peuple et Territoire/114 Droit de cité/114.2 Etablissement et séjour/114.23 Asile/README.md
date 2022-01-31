@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [114.23.11](114.23.11%20Ordonnance%20sur%20l%27asile%20%28OAs%29.md) | Ordonnance sur l'asile | OAs | 2003-01-01 | 2007-01-01 ([FR 2006_147](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2093/pdf_file)) |
+| [114.23.11](114.23.11%20Ordonnance%20sur%20l%27asile%20%28OAs%29.md) | Ordonnance sur l'asile | OAs | 2003-01-01 | 2022-02-01 ([FR 2022_018](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7225/pdf_file)) |
 | [114.23.12](114.23.12%20Ordonnance%20sur%20la%20r%C3%A9partition%20dans%20le%20canton%20des%20requ%C3%A9rants%20d%27asile%2C%20des%20personnes%20admises%20%C3%A0%20titre%E2%80%A6.md) | Ordonnance sur la répartition dans le canton des requérants d'asile, des personnes admises à titre provisoire et des personnes à protéger sans autorisation de séjour |  | 2002-05-01 | 2003-01-01 ([FR 2002_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1803/pdf_file)) |
 | [114.23.13](114.23.13%20Ordonnance%20sur%20la%20d%C3%A9signation%20de%20l%27organe%20charg%C3%A9%20de%20repr%C3%A9senter%20les%20requ%C3%A9rants%E2%80%A6%20%28personne%20de%20confiance%29.md) | Ordonnance sur la désignation de l'organe chargé de représenter les requérants d'asile mineurs non accompagnés (personne de confiance) |  | 2004-01-01 | 2013-01-01 ([FR 2012_129](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3603/pdf_file)) |
