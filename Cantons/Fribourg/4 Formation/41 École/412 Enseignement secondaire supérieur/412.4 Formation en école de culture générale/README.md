@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [412.4.21](412.4.21%20R%C3%A8glement%20concernant%20les%20%C3%A9tudes%20en%20%C3%A9coles%20de%20culture%20g%C3%A9n%C3%A9rale%20%28RECG%29.md) | Règlement concernant les études en écoles de culture générale | RECG | 2008-03-01 | 2020-08-01 ([FR 2020_003](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5841/pdf_file)) |
+| [412.4.21](412.4.21%20R%C3%A8glement%20concernant%20les%20%C3%A9tudes%20en%20%C3%A9coles%20de%20culture%20g%C3%A9n%C3%A9rale%20%28RECG%29.md) | Règlement concernant les études en écoles de culture générale | RECG | 2008-03-01 | 2022-02-01 ([FR 2022_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7307/pdf_file)) |
 | [412.4.22](412.4.22%20R%C3%A8glement%20concernant%20les%20examens%20de%20certificat%20de%20culture%20g%C3%A9n%C3%A9rale%20%28RCCG%29.md) | Règlement concernant les examens de certificat de culture générale | RCCG | 2004-01-01 | 2022-02-01 |
