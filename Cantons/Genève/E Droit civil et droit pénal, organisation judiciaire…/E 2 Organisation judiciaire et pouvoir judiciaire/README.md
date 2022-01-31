@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [E 2 05](E%202%2005%20Loi%20sur%20l%E2%80%99organisation%20judiciaire%20%28LOJ%29.md) | Loi sur l’organisation judiciaire | LOJ | 2005-07-01 | 2021-08-31 |
+| [E 2 05](E%202%2005%20Loi%20sur%20l%E2%80%99organisation%20judiciaire%20%28LOJ%29.md) | Loi sur l’organisation judiciaire | LOJ | 2005-07-01 | 2022-02-01 |
 | [E 2 05.04](E%202%2005.04%20R%C3%A8glement%20sur%20l%27assistance%20juridique%20et%20l%27indemnisation%20des%20conseils%20juridiques%20et%20d%C3%A9fenseurs%E2%80%A6%20%28RAJ%29.md) | Règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale | RAJ | 2003-03-01 | 2021-09-08 |
 | [E 2 05.05](E%202%2005.05%20R%C3%A8glement%20relatif%20%C3%A0%20la%20formation%20sp%C3%A9cifique%20des%20juges%20assesseurs%20de%20la%20chambre%20des%20assurances%E2%80%A6%20%28RFCAS%29.md) | Règlement relatif à la formation spécifique des juges assesseurs de la chambre des assurances sociales de la Cour de justice | RFCAS | 2005-02-03 | 2021-08-31 |
 | [E 2 05.06](E%202%2005.06%20R%C3%A8glement%20relatif%20aux%20m%C3%A9diateurs%20p%C3%A9naux%20et%20civils%20%28RM%C3%A9d%29.md) | Règlement relatif aux médiateurs pénaux et civils | RMéd | 2005-01-01 | 2014-03-01 |
@@ -23,7 +23,7 @@
 | [E 2 05.42](E%202%2005.42%20R%C3%A8glement%20du%20Tribunal%20p%C3%A9nal%20%28RTP%C3%A9n%29.md) | Règlement du Tribunal pénal | RTPén | 2014-08-22 | 2014-08-22 |
 | [E 2 05.43](E%202%2005.43%20R%C3%A8glement%20du%20Tribunal%20de%20protection%20de%20l%E2%80%99adulte%20et%20de%20l%E2%80%99enfant%20%28RTPAE%29.md) | Règlement du Tribunal de protection de l’adulte et de l’enfant | RTPAE | 2014-08-22 | 2014-08-22 |
 | [E 2 05.44](E%202%2005.44%20R%C3%A8glement%20du%20Tribunal%20des%20prud%E2%80%99hommes%20%28RTPH%29.md) | Règlement du Tribunal des prud’hommes | RTPH | 2014-08-22 | 2014-08-22 |
-| [E 2 05.45](E%202%2005.45%20R%C3%A8glement%20du%20Tribunal%20des%20mineurs%20%28RTMin%29.md) | Règlement du Tribunal des mineurs | RTMin | 2014-08-22 | 2014-08-22 |
+| [E 2 05.45](E%202%2005.45%20R%C3%A8glement%20du%20Tribunal%20des%20mineurs%20%28RTMin%29.md) | Règlement du Tribunal des mineurs | RTMin | 2014-08-22 | 2022-02-01 |
 | [E 2 05.46](E%202%2005.46%20R%C3%A8glement%20du%20Tribunal%20administratif%20de%20premi%C3%A8re%20instance%20%28RTAPI%29.md) | Règlement du Tribunal administratif de première instance | RTAPI | 2014-08-22 | 2014-08-22 |
 | [E 2 05.47](E%202%2005.47%20R%C3%A8glement%20de%20la%20Cour%20de%20justice%20%28RCJ%29.md) | Règlement de la Cour de justice | RCJ | 2014-08-22 | 2015-01-30 |
 | [E 2 05.48](E%202%2005.48%20R%C3%A8glement%20de%20la%20Cour%20d%E2%80%99appel%20du%20pouvoir%20judiciaire%20%28RCAPJ%29.md) | Règlement de la Cour d’appel du pouvoir judiciaire | RCAPJ | 2014-09-26 | 2019-06-05 |
