@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2021-08-31"
+version_date: "2022-02-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -1465,7 +1465,7 @@ La chambre des prud’hommes connaît :
 
 - a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1° la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2° la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
 
-4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile, du 25 septembre 1952, 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006;<sup>(34)</sup>
+4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile, du 25 septembre 1952, 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006,<sup>(34)</sup> 11°  la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;<sup>(37)</sup>
 
 - b)  des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982; art. 142 CC);
 - c)  des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
@@ -1681,3 +1681,4 @@ Modifications et commentaire :
 | 34.   n.t. : 134/1a 10° | 12.05.2020 01.08.2020 |
 | 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 | 26.03.2021 22.05.2021 |
 | 36.   n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) | 31.08.2021 31.08.2021 |
+| 37.   n. : 134/1a 11° | 12.11.2021 01.02.2022 |

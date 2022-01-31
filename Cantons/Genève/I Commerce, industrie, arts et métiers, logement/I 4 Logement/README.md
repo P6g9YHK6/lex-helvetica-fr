@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [I 4 05](I%204%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20le%20logement%20et%20la%20protection%20des%20locataires%20%28LGL%29.md) | Loi générale sur le logement et la protection des locataires | LGL | 2004-03-20 | 2020-12-19 |
+| [I 4 05](I%204%2005%20Loi%20g%C3%A9n%C3%A9rale%20sur%20le%20logement%20et%20la%20protection%20des%20locataires%20%28LGL%29.md) | Loi générale sur le logement et la protection des locataires | LGL | 2004-03-20 | 2022-02-01 |
 | [I 4 05.01](I%204%2005.01%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20sur%20le%20logement%20et%20la%20protection%20des%20locataires%20%28RGL%29.md) | Règlement d’exécution de la loi générale sur le logement et la protection des locataires | RGL | 2005-02-24 | 2020-09-02 |
 | [I 4 06](I%204%2006%20Loi%20pour%20la%20construction%20de%20logements%20d%27utilit%C3%A9%20publique%20%28LUP%29.md) | Loi pour la construction de logements d'utilité publique | LUP | 2007-07-31 | 2018-09-04 |
 | [I 4 06.01](I%204%2006.01%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20pour%20la%20construction%20de%20logements%20d%27utilit%C3%A9%20publique%20%28RUP%29.md) | Règlement d'exécution de la loi pour la construction de logements d'utilité publique | RUP | 2009-12-01 | 2020-09-16 |
