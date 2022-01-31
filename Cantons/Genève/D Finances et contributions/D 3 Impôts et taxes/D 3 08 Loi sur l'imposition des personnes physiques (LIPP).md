@@ -4,15 +4,13 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2021-01-01"
+version_date: "2022-02-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l'imposition des personnes physiques (LIPP) 
+# Loi sur l'imposition des personnes physiques (LIPP) 
 
 du 27 septembre 2009
 
@@ -56,9 +54,6 @@ Au titre de la présente loi, le canton perçoit un impôt sur le revenu et un i
 
 - b)  en leur qualité de membres de l’administration ou de la direction d’une personne morale qui a son siège ou un établissement stable dans le canton, elles reçoivent des tantièmes, jetons de présence, indemnités fixes, participations de collaborateur ou autres rémunérations;<sup>(6)</sup>
 - c)  elles sont titulaires ou usufruitières de créances garanties par un gage sur des immeubles sis dans le canton;
-
-silgeneve, 1
-
 - d)  ensuite d'une activité pour le compte d'autrui régie par le droit public, elles reçoivent des pensions, des retraites ou d'autres prestations d'un employeur ou d'une caisse de prévoyance qui a son siège dans le canton;
 - e)  elles perçoivent des revenus de la prévoyance professionnelle ou d'autres formes reconnues de prévoyance individuelle liée provenant d'institutions de droit privé ayant leur siège ou leur établissement stable dans le canton;
 - f)   en raison de leur activité dans le trafic international à bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers, elles reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège ou son établissement stable dans le canton;
@@ -102,8 +97,6 @@ Demeure réservée la loi sur l’imposition à la source des personnes physique
 
 <sup>1</sup> Le revenu et la fortune des époux vivant en ménage commun s'additionnent, quel que soit le régime matrimonial.
 
-silgeneve, 2
-
 <sup>2</sup> L’alinéa 1 s’applique par analogie aux partenaires enregistrés au sens de la loi fédérale sur le partenariat enregistré entre personnes du même sexe, du 18 juin 2004. Dans la présente loi, les partenaires enregistrés ont le même statut que des époux. Ce principe vaut également pour les contributions d’entretien durant le partenariat enregistré ainsi que pour les contributions d’entretien et la liquidation des biens découlant de la suspension de la vie commune ou de la dissolution du partenariat.
 
 <sup>3</sup> L'enfant mineur, au sens du code civil, est astreint personnellement à l'impôt sur le revenu provenant de son activité lucrative.
@@ -145,7 +138,7 @@ Les sociétés commerciales étrangères et autres communautés étrangères de 
 
 #### Art. 13 Présomption de propriété des immeubles <a id="art-13"></a>
 
-silgeneve, 3 La personne inscrite comme propriétaire d'un immeuble au registre foncier est responsable des impôts afférents à l'immeuble, respectivement solidairement responsable des impôts à percevoir auprès de l'usufruitier.
+La personne inscrite comme propriétaire d'un immeuble au registre foncier est responsable des impôts afférents à l'immeuble, respectivement solidairement responsable des impôts à percevoir auprès de l'usufruitier.
 
 #### Art. 14<sup>(9)</sup> Imposition d’après la dépense <a id="art-14"></a>
 
@@ -196,8 +189,6 @@ silgeneve, 3 La personne inscrite comme propriétaire d'un immeuble au registre 
 
 <sup>2</sup> En cas d'assujettissement partiel, l'article 6, alinéa 1, est applicable.
 
-silgeneve, 4
-
 ## Chapitre III Impôt sur le revenu
 
 ### Section 1 Revenu imposable
@@ -243,8 +234,6 @@ Si le contribuable n’était ni domicilié ni en séjour en Suisse au regard du
 
 <sup>1</sup> Sont imposables tous les revenus provenant de l'exploitation d'une entreprise commerciale, industrielle, artisanale, agricole ou sylvicole, et de l'exercice d'une profession libérale ou de toute autre activité lucrative indépendante. Sont également considérées comme une activité lucrative indépendante les opérations portant sur des éléments de la fortune, notamment sur des titres et des immeubles, dans la mesure où elles dépassent la simple administration de la fortune.
 
-silgeneve, 5
-
 <sup>2</sup> Les bénéfices en capital provenant de l'aliénation, de la réalisation, de la réévaluation comptable ou du transfert dans la fortune privée ou dans une entreprise ou un établissement stable sis à l'étranger d'éléments de la fortune commerciale font partie du produit de l'activité lucrative indépendante.
 
 <sup>3</sup> La fortune commerciale comprend tous les éléments de fortune qui servent entièrement ou de manière prépondérante à l'activité indépendante; il en va de même pour les participations d'au moins 20% au capitalactions ou au capital social d'une société de capitaux ou d'une société coopérative, dans la mesure où le détenteur les déclare comme fortune commerciale, au moment de leur acquisition.
@@ -281,8 +270,6 @@ Les articles 12A et 12B de la loi sur l’imposition des personnes morales, du 2
 
 <sup>2</sup> Lors d'une restructuration au sens de l'alinéa 1, lettre b, les réserves latentes transférées font l'objet d'un rappel d'impôt selon la procédure prévue aux articles 59 à 61 de la loi de procédure fiscale, du 4 octobre 2001, dans la mesure où, dans les 5 ans suivant la restructuration, des droits de participation ou des droits de sociétariat sont aliénés à un prix supérieur à la valeur fiscalement déterminante du capital propre transféré; la personne morale peut en ce cas faire valoir les réserves latentes correspondantes imposées comme bénéfice.
 
-silgeneve, 6
-
 <sup>3</sup> Les alinéas 1 et 2 s’appliquent par analogie aux entreprises exploitées en main commune.
 
 #### Art. 21<sup>(a)</sup> III. Remploi <a id="art-21"></a>
@@ -314,9 +301,7 @@ Lorsque des biens immobilisés nécessaires à l’exploitation sont remplacés,
 
 <sup>6</sup> Les alinéas 4 et 5 s’appliquent par analogie en cas d’utilisation de réserves issues d’apports de capital pour l’émission d’actions gratuites ou l’augmentation gratuite de la valeur nominale.<sup>(15)</sup>
 
-<sup>7</sup> Si, lors de la vente de droits de participation à une société de capitaux ou une société coopérative qui est cotée dans une bourse suisse et qui les a émis, le remboursement des réserves issues d’apports de capital ne correspond pas au moins à la moitié de l’excédent de liquidation obtenu, la part de cet excédent de liquidation
-
-silgeneve, 7 imposable est réduite d’un montant correspondant à la moitié de la différence entre cette part et le remboursement, mais au plus du montant des réserves qui sont imputables à ces droits de participation et qui sont disponibles dans la société.<sup>(15)</sup>
+<sup>7</sup> Si, lors de la vente de droits de participation à une société de capitaux ou une société coopérative qui est cotée dans une bourse suisse et qui les a émis, le remboursement des réserves issues d’apports de capital ne correspond pas au moins à la moitié de l’excédent de liquidation obtenu, la part de cet excédent de liquidation imposable est réduite d’un montant correspondant à la moitié de la différence entre cette part et le remboursement, mais au plus du montant des réserves qui sont imputables à ces droits de participation et qui sont disponibles dans la société.<sup>(15)</sup>
 
 #### Art. 23 II. Cas particuliers <a id="art-23"></a>
 
@@ -354,8 +339,6 @@ silgeneve, 7 imposable est réduite d’un montant correspondant à la moitié d
 
 Sont également imposables :
 
-silgeneve, 8
-
 - a)  tout revenu acquis en lieu et place du revenu d'une activité lucrative;
 - b)  les sommes uniques ou périodiques obtenues ensuite de décès, de dommages corporels permanents ou d'atteinte durable dans la santé;
 - c)  les indemnités obtenues lors de la cessation d'une activité ou de la renonciation à celle-ci;
@@ -381,7 +364,8 @@ Sont seuls exonérés de l'impôt :
 - j)   les gains en capital réalisés lors de l’aliénation d’éléments de la fortune privée; l’imposition distincte des gains immobiliers demeure réservée;
 - k)  les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale sur les jeux d’argent, du 29 septembre 2017;<sup>(16)</sup>
 - l)   les gains de loterie ou d’opérations analogues jusqu’à concurrence de 1 000 francs;<sup>(4)</sup>
-- m) la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 francs, pour les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées.<sup>(5)</sup>
+- m) la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 francs, pour les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées;<sup>(5)</sup>
+- n)  les revenus perçus en vertu de la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020.<sup>(21)</sup>
 
 ### Section 3 Détermination du revenu net
 
@@ -401,11 +385,11 @@ Le revenu net se calcule en défalquant du total des revenus imposables les déd
 
 #### Art. 30 Déductions liées à l’exercice d’une activité lucrative indépendante <a id="art-30"></a>
 
-silgeneve, 9 Sont déduits du revenu les frais qui sont justifiés par l'usage commercial ou professionnel. Font notamment partie de ces frais :
+Sont déduits du revenu les frais qui sont justifiés par l'usage commercial ou professionnel. Font notamment partie de ces frais :
 
 - a)  les dépenses faites pour l'exploitation d'un commerce, d'une industrie ou d'une entreprise et celles qui sont nécessaires pour l'exercice d'une profession ou d'un métier;
 - b)  le loyer des locaux et des immeubles qui sont affectés à l'exercice d'un commerce, d'une industrie, d'une profession ou d'un métier, le prix du fermage des biens ruraux exploités par le contribuable, sauf la valeur du loyer afférent à l'habitation;
-- c)  les traitements et salaires des employés et ouvriers, autres que ceux des employés de maison attachés au ménage, ainsi que les prestations en nature qui leur sont faites sous forme de nourriture, de logement, d'entretien ou de toute autre manière et les primes d'assurance que le contribuable est tenu de payer pour ses employés et ouvriers
+- c)  les traitements et salaires des employés et ouvriers, autres que ceux des employés de maison attachés au ménage, ainsi que les prestations en nature qui leur sont faites sous forme de nourriture, de logement, d'entretien ou de toute autre manière et les primes d'assurance que le contribuable est tenu de payer pour ses employés et ouvriers;
 - d)  les amortissements justifiés par l'usage commercial à la condition qu'ils soient comptabilisés ou, à défaut de comptabilité tenue en bonne et due forme, qu'ils apparaissent dans un plan spécial d'amortissement;
 - e)  les provisions constituées à la charge du compte de résultat pour : 1° les engagements de l'exercice, dont le montant est encore indéterminé, 2° les risques de pertes sur des actifs, notamment sur les marchandises et les débiteurs, 3° les autres risques de pertes imminentes durant l’exercice; les provisions qui ne se justifient plus sont ajoutées au revenu commercial imposable,
 
@@ -431,9 +415,7 @@ Sont déduits du revenu les versements dans un but de prévoyance et les revenus
 - c)  les versements du contribuable en vue d'acquérir des droits contractuels dans une institution reconnue de prévoyance individuelle liée, au sens et dans les limites du droit fédéral;
 - d)  1° les primes d'assurances sur la vie et les intérêts échus des capitaux d'épargne, à concurrence de 3 300 francs pour les époux vivant en ménage commun, respectivement 2 200 francs pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait.
 
-Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour les époux est portée à une fois et demie;
-
-silgeneve, 10 2° cette déduction est augmentée de 900 francs pour chaque charge de famille au sens de l'article 39, alinéa 2. Lorsque le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait et qui tient ménage indépendant avec ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l'article 39, alinéa 2, n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle institution, cette déduction est doublée. La déduction pour charge de famille est portée à 1 350 francs lorsque, au sein du couple, un seul des deux conjoints est affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée.
+Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour les époux est portée à une fois et demie; 2° cette déduction est augmentée de 900 francs pour chaque charge de famille au sens de l'article 39, alinéa 2. Lorsque le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait et qui tient ménage indépendant avec ses enfants mineurs ou majeurs, qui constituent des charges de famille au sens de l'article 39, alinéa 2, n'est pas affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée ou lorsque, au sein du couple, aucun des deux époux n'est affilié à une telle institution, cette déduction est doublée. La déduction pour charge de famille est portée à 1 350 francs lorsque, au sein du couple, un seul des deux conjoints est affilié à une institution de prévoyance professionnelle ou de prévoyance individuelle liée.
 
 #### Art. 32 Déductions de santé <a id="art-32"></a>
 
@@ -460,9 +442,7 @@ Sont déduits du revenu :
 
 #### Art. 35<sup>(13)</sup> Déduction pour frais de garde des enfants <a id="art-35"></a>
 
-Un montant de 25 000 francs au plus par enfant dont la garde est assurée par un tiers est déduit du revenu si l’enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais
-
-silgeneve, 11 de garde, documentés, ont un lien de causalité direct avec l’activité lucrative, la formation ou l’incapacité de gain du contribuable.
+Un montant de 25 000 francs au plus par enfant dont la garde est assurée par un tiers est déduit du revenu si l’enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l’activité lucrative, la formation ou l’incapacité de gain du contribuable.
 
 #### Art. 36<sup>(17)</sup> Déduction en cas d’activité lucrative des deux conjoints <a id="art-36"></a>
 
@@ -513,8 +493,6 @@ Lorsqu’une personne est à charge de plusieurs contribuables, la déduction es
 
 <sup>2</sup> Constituent des charges de famille :
 
-silgeneve, 12
-
 #### Enfants mineurs
 
 - a)  chaque enfant mineur sans activité lucrative ou dont le gain annuel ne dépasse pas 15 333 francs (charge entière) ou 23 000 francs (demi-charge), pour celui des parents qui en assure l’entretien;
@@ -556,8 +534,6 @@ Revenu déterminant Déduction
 | 71 501 fr. | à | 80 000 fr.           2 000 fr. |
 
 ### Section 5 Calcul de l’impôt
-
-silgeneve, 13
 
 #### Art. 41 Taux de l’impôt <a id="art-41"></a>
 
@@ -606,8 +582,6 @@ Lorsque le revenu comprend des versements de capitaux remplaçant des prestation
 <sup>3</sup> Le débiteur de la prestation imposable a l’obligation de verser périodiquement les impôts à la caisse de compensation AVS compétente.
 
 <sup>4</sup> La caisse de compensation AVS remet au contribuable un relevé ou une attestation indiquant le montant de l’impôt retenu. Elle verse à l’autorité fiscale compétente les impôts encaissés.
-
-silgeneve, 14
 
 <sup>5</sup> Le droit à une commission de perception selon l’article 18, alinéa 4, de la loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994, est transféré à la caisse de compensation AVS compétente.
 
@@ -663,8 +637,6 @@ La fortune grevée d'usufruit est imposable auprès de l'usufruitier.
 
 <sup>3</sup> Les biens immatériels et la fortune mobilière qui font partie de la fortune commerciale du contribuable sont estimés à la valeur déterminante pour l’impôt sur le revenu.<sup>(a)</sup>
 
-silgeneve, 15
-
 <sup>4</sup> Pour la fortune nette imposable, les brevets et droits comparables entrant dans le champ d’application de l’article 19C ne sont pris en compte qu’à hauteur de 50% de leur valeur déterminante pour l’impôt sur le revenu. Seules 50% des dettes sont déductibles à hauteur du rapport entre les brevets et droits comparables, d’une part, et la fortune brute, d’autre part.<sup>(15)</sup>
 
 #### Art. 49A<sup>(6)</sup> Evaluation des participations de collaborateur <a id="art-49a"></a>
@@ -702,9 +674,7 @@ Cette estimation est diminuée de 4% par année d'occupation continue par le mê
 
 <sup>2</sup> L'évaluation des autres immeubles est faite par des commissions d'experts et vaut pour une période de 10 ans appelée période décennale.
 
-<sup>3</sup> Lorsque, pendant cette période, un immeuble est aliéné à titre onéreux ou à titre gratuit, ou dévolu pour cause de mort, la valeur d'aliénation ou la valeur de succession retenue par le département pour la perception des
-
-silgeneve, 16 droits d'enregistrement et de succession se substitue à la valeur d'estimation pour le reste de la période décennale.
+<sup>3</sup> Lorsque, pendant cette période, un immeuble est aliéné à titre onéreux ou à titre gratuit, ou dévolu pour cause de mort, la valeur d'aliénation ou la valeur de succession retenue par le département pour la perception des droits d'enregistrement et de succession se substitue à la valeur d'estimation pour le reste de la période décennale.
 
 <sup>4</sup> Pour le reste de la période décennale, l'adaptation de la valeur d'estimation selon l'alinéa 3 est suspendue :
 
@@ -756,9 +726,6 @@ Les personnes qui, outre les biens soumis à l'impôt dans le canton, possèdent
 <sup>1</sup> De l’ensemble de la fortune nette déclarée par les contribuables assujettis à l’impôt dans le canton, le département déduit :
 
 - a)  82 200 francs pour le contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé; 164 400 francs pour les époux vivant en ménage commun et les contribuables célibataires, veufs, séparés de corps ou de fait ou divorcés qui tiennent ménage indépendant avec leur(s) enfant(s) mineur(s) considéré(s) comme charge(s) de famille au sens de la lettre b;
-
-silgeneve, 17
-
 - b)  41 100 francs pour chaque charge de famille au sens des dispositions qui traitent de l’impôt sur le revenu, la fortune personnelle de l’apprenti ou de l’étudiant étant cependant soustraite de cette somme de 41 100 francs.
 
 <sup>2</sup> Il est en outre accordé une déduction égale à la moitié des éléments de fortune investis dans l’exploitation commerciale, artisanale ou industrielle du contribuable, au prorata de sa participation, mais au maximum 500 000 francs.
@@ -812,8 +779,6 @@ Il n'est perçu aucun centime additionnel sur cet impôt supplémentaire sur la 
 
 <sup>1</sup> Pour les contribuables domiciliés en Suisse, les impôts sur la fortune et sur le revenu – centimes additionnels cantonaux et communaux compris – ne peuvent excéder au total 60% du revenu net imposable. Toutefois, pour ce calcul, le rendement net de la fortune est fixé au moins à 1% de la fortune nette.
 
-silgeneve, 18
-
 <sup>2</sup> Sont considérés comme rendement net de la fortune, au sens de l’alinéa 1 :
 
 - a)  les revenus provenant de la fortune mobilière et immobilière, sous déduction des frais mentionnés à l'article 34, lettres a, c, d et e; et
@@ -866,8 +831,6 @@ Les contribuables qui exercent une activité lucrative indépendante doivent cl�
 <sup>1</sup> En cas de mariage, les époux sont imposés globalement pour toute la période fiscale.
 
 <sup>2</sup> En cas de décès de l'un des époux, les conjoints sont imposés globalement jusqu'au jour du décès. Le décès entraîne la fin de l'assujettissement des deux époux et le début de l'assujettissement du conjoint survivant.
-
-silgeneve, 19
 
 <sup>3</sup> En cas de divorce ou de séparation judiciaire ou de fait, chaque époux est imposé séparément pour l'ensemble de la période fiscale.
 
@@ -924,8 +887,6 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 2010, à l’excepti
 
 ### Assurances de capitaux acquittées au moyen d’une prime unique conclues avant le 1<sup>er</sup> janvier 1999 
 
-silgeneve, 20
-
 <sup>3</sup> Les rendements des assurances de capitaux susceptibles de rachat acquittées au moyen d'une prime unique, au sens de l’article 22, alinéa 1, lettre a, et conclues avant le 1<sup>er</sup> janvier 1999 demeurent exonérés de l'impôt sur le revenu.
 
 ### Adaptation au renchérissement des barèmes et des montants
@@ -979,12 +940,10 @@ Modifications et commentaires :
 - 2. n. : 37/2, 72/6 15.05.2011 30.08.2011
 - 3. n.t. : 38/e 15.05.2011 30.08.2011
 - 4. n. : 27/l, 36A, 72/7; 29.08.2013 01.01.2014 n.t. : 26/e, 32/b, 37/1, 67/2
-- 5. n. : 27/m, 72/8; n.t. : 27/g, 67/2 29.08.2013 01.01.2014
+- 5. n. : 27/m, 72/8; n.t. : 27/g, 67/2 29.08.2013 01.01.2014 6. n. : 18A, 18B, 18C, 18D, 49A; 20.09.2013 01.01.2014 n.t. : 3/2b, 18 (note), 18/1
 
-silgeneve, 21 6. n. : 18A, 18B, 18C, 18D, 49A; 20.09.2013 01.01.2014 n.t. : 3/2b, 18 (note), 18/1 7. n.t. : 35 19.09.2014 01.01.2013 8. n. : (d. : 18/2 >> 18/3) 18/2, 30/k, 36B, 18.09.2015 01.01.2016 72/9, 72/10; n.t. : 29, 32/b, 37/1, 67/2;
+7\. n.t. : 35 19.09.2014 01.01.2013 8. n. : (d. : 18/2 >> 18/3) 18/2, 30/k, 36B, 18.09.2015 01.01.2016 72/9, 72/10; n.t. : 29, 32/b, 37/1, 67/2;
 
 - a. : 38/b
 
-9\. n. : 72/11, 72/12; n.t. : 14, 67/2 15.10.2015 01.01.2016 10. n. : 72/13; n.t. : 29/1a, 67/2 17.12.2015 01.01.2017 Entrée en vigueur de la loi 11685 le 1<sup>er</sup> janvier 2017 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/13/2017 du 03.08.2017, confirmé par Arrêt TF 2C_735/2017, du 06.02.2018) 11. n.t. : rectification selon 7C/1, B 2 05 (5/4) 04.09.2018 04.09.2018 12. n.t. : 39/2b 21.09.2018 01.01.2019 13. n. : 72/14 ; n.t. : 35 21.09.2018 01.01.2019 14. n.t. : 39/2c 15.05.2019 01.01.2020 15. n. : 19C, 22/4, 22/5, 22/6, 22/7, 30A, 19.05.2019 01.01.2020 49/4; n.t. : 19B/1, 22/2, 22/3, 23/1b 16. n.t. : 27/k 13.09.2019 01.01.2019 17. n. : 72/15; n.t. : 36, 39/1 17.10.2019 01.01.2021 18. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d 16.01.2020 01.01.2020 19. n.t. : 4, 44/2, 44/6 16.01.2020 01.01.2021 20. n. : 3/2g; 30.10.2020 19.12.2020 n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2, 30/k, 36B (note), 36B phr. 1
-
-silgeneve, 22
+9\. n. : 72/11, 72/12; n.t. : 14, 67/2 15.10.2015 01.01.2016 10. n. : 72/13; n.t. : 29/1a, 67/2 17.12.2015 01.01.2017 Entrée en vigueur de la loi 11685 le 1<sup>er</sup> janvier 2017 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/13/2017 du 03.08.2017, confirmé par Arrêt TF 2C_735/2017, du 06.02.2018) 11. n.t. : rectification selon 7C/1, B 2 05 (5/4) 04.09.2018 04.09.2018 12. n.t. : 39/2b 21.09.2018 01.01.2019 13. n. : 72/14 ; n.t. : 35 21.09.2018 01.01.2019 14. n.t. : 39/2c 15.05.2019 01.01.2020 15. n. : 19C, 22/4, 22/5, 22/6, 22/7, 30A, 19.05.2019 01.01.2020 49/4; n.t. : 19B/1, 22/2, 22/3, 23/1b 16. n.t. : 27/k 13.09.2019 01.01.2019 17. n. : 72/15; n.t. : 36, 39/1 17.10.2019 01.01.2021 18. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d 16.01.2020 01.01.2020 19. n.t. : 4, 44/2, 44/6 16.01.2020 01.01.2021 20. n. : 3/2g; 30.10.2020 19.12.2020 n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2, 30/k, 36B (note), 36B phr. 1 21. n. : 27/n 12.11.2021 01.02.2022
