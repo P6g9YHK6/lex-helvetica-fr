@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2021-08-31"
+version_date: "2022-02-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -1465,7 +1465,7 @@ La chambre des prud’hommes connaît :
 
 - a)  des contestations prévues à l’article 56 de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, et qui sont relatives à : 1° la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, 2° la loi fédérale sur l’assurance-invalidité, du 19 juin 1959, 3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6 octobre 2006,
 
-4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile, du 25 septembre 1952, 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006;<sup>(34)</sup>
+4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994, 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981, 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992, 7° la loi fédérale sur le régime des allocations pour perte de gain en faveur des personnes servant dans l’armée, dans le service civil ou dans la protection civile, du 25 septembre 1952, 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982, 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952, 10°  la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales, du 24 mars 2006,<sup>(34)</sup> 11°  la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020;<sup>(37)</sup>
 
 - b)  des contestations relatives à la prévoyance professionnelle opposant institutions de prévoyance, employeurs et ayants droit, y compris en cas de divorce ou de dissolution du partenariat enregistré, ainsi qu’aux prétentions en responsabilité (art. 331 à 331e CO; art. 52, 56a, al. 1, et 73 de la loi fédérale sur la prévoyance professionnelle, vieillesse, survivants et invalidité, du 25 juin 1982; art. 142 CC);
 - c)  des contestations relatives aux assurances complémentaires à l’assurance-maladie obligatoire prévue par la loi fédérale sur l’assurance-maladie, du 18 mars 1994.
@@ -1659,13 +1659,13 @@ Modifications et commentaire :
 - 11.   n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 27.05.2011 27.09.2011 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2<sup>e</sup> partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2<sup>e</sup> partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2<sup>e</sup> partie, 129/2, 129/3, chap. IV du titre VIII de la 2<sup>e</sup> partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3;
 - a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5
 - 12.   n. : 7/1g, 41/1k, 143/10, 144/9; 29.06.2012 01.01.2013 n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3
-- 13.   n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a)
-- 14.   n.t. : 4/a, 41/1k 11.10.2012 01.01.2013
-- 15.   n.t. : 76/b 21.03.2013 18.05.2013 16.   n.t. : 83/3 22.09.2013 02.11.2013 17.   n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
+
+13\.   n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (56/2, 68/1a) 14.   n.t. : 4/a, 41/1k 11.10.2012 01.01.2013 15.   n.t. : 76/b 21.03.2013 18.05.2013 16.   n.t. : 83/3 22.09.2013 02.11.2013 17.   n. : 16/3, 18A; 04.10.2013 30.11.2013 n.t. : 15, 22;
+
 - a. : 19/1, 19/2 (d. : 19/3-8 >> 19/1-6)
 
 18\.   n.t. : 91/1, 117/1 14.02.2014 26.04.2014 19.   n.t. : rectification selon 7C/1, B 2 05 15.02.2014 15.02.2014 (56/2, 68/1a) 20.   n. : titre VA de la 1<sup>re</sup> partie, 56A, 56B, 13.03.2014 01.06.2014 56C, 56D, 56E, 56F, 56G; n.t. : 41/1f 21.   n. : (d. : sections 1-2 du chap. IV du 11.04.2014 14.06.2014 titre VIII de la 2<sup>e</sup> partie >> sections 2-3 du chap. IV du titre VIII de la 2<sup>e</sup> partie) section 1 du chap. IV du titre VIII de la 2<sup>e</sup> partie, 130A, 130B, 143/11, 143/12; n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2 22.   n. : 116/4 09.09.2014 01.05.2016 23.   a. : rectification selon 216A/3a, B 1 01 13.11.2014 13.11.2014 (131/2b (d. : 131/2c-e >> 131/2b-d)) 24.   n.t. : 91/3 12.03.2015 09.05.2015 25.   n. : 145/6 02.06.2016 27.08.2016 26.   n. : 127/2, 129/4; 23.09.2016 01.01.2017 n.t. : 101/2, 129/2, 129/3 27.   n. : 17A, 17B, 17C; 24.11.2016 10.02.2017 n.t. : chap. III du titre III de la 1<sup>re</sup> partie, 17/1c, 17/2, 18/2, 19, 22/2, 136/2, 139/2;
 
 - a. : 17/5, 22/3 (d. : 22/4 >> 22/3), 134/3g
 
-28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 36.   n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (56/2, 68/1a)
+28\.   n. : (d. : 5/4 >> 5/5) 5/4, 144/10; 25.11.2016 28.01.2017 n.t. : 5/3, 6/2a, 10/2a, 22/1, 103/4, 114/3; 01.01.2018 n.t. : 124/b 29.   n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (55/2) 30.   n.t. : 91/1 02.06.2017 01.09.2017 31.   n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (56/2, 68/1a) 32.   n.t. : 103/1 12.10.2018 08.12.2018 33.   n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (56/2, 68/1a, 126/1a, 126/1c) 34.   n.t. : 134/1a 10° 12.05.2020 01.08.2020 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 26.03.2021 22.05.2021 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 36.   n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (56/2, 68/1a) 37.   n. : 134/1a 11° 12.11.2021 01.02.2022
