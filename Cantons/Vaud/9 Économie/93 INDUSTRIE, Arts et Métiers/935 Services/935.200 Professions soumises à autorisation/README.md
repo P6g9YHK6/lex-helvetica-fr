@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [935.27](935.27%20Loi%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9%20%28LES%C3%A9c%29.md) | Loi sur les entreprises de sécurité | LESéc | 2004-07-01 | 2015-04-01 |
 | [935.27.1](935.27.1%20R%C3%A8glement%20sur%20les%20entreprises%20de%20s%C3%A9curit%C3%A9%20%28RLES%C3%A9c%29.md) | Règlement sur les entreprises de sécurité | RLESéc | 2004-07-01 | 2004-07-01 |
 | [935.27.2](935.27.2%20Arr%C3%AAt%C3%A9%20imposant%20des%20mesures%20en%20mati%C3%A8re%20de%20transport%20de%20s%C3%A9curit%C3%A9%20de%20biens%20ou%20valeurs%20%28ATs%C3%A9c%29.md) | Arrêté imposant des mesures en matière de transport de sécurité de biens ou valeurs | ATséc | 2019-12-17 | 2019-12-17 |
+| [935.28](935.28%20Loi%20sur%20le%20transport%20de%20s%C3%A9curit%C3%A9%20de%20biens%20ou%20de%20valeurs%20%28LTS%C3%A9c%29.md) | Loi sur le transport de sécurité de biens ou de valeurs | LTSéc | 2022-02-01 | 2022-02-01 |
