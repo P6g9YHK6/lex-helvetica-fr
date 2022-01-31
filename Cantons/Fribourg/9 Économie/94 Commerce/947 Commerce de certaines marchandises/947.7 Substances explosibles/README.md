@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [947.7.11](947.7.11%20Arr%C3%AAt%C3%A9%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20substances%20explosibles.md) | Arrêté d'application de la loi fédérale du 25 mars 1977 sur les substances explosibles |  | 1982-07-01 | 2003-01-01 ([FR 2002_144](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1851/pdf_file)) |
+| [947.7.11](947.7.11%20Arr%C3%AAt%C3%A9%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20substances%20explosibles.md) | Arrêté d'application de la loi fédérale du 25 mars 1977 sur les substances explosibles |  | 1982-07-01 | 2022-02-01 ([FR 2022_046](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7479/pdf_file)) |
