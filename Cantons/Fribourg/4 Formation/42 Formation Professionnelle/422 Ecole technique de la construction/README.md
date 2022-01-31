@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [422.12](422.12%20R%C3%A8glement%20sur%20la%20formation%20de%20technicien%20ou%20technicienne%20ES%20en%20conduite%20de%20travaux.md) | Règlement sur la formation de technicien ou technicienne ES en conduite de travaux |  | 1996-07-01 | 2017-09-01 ([FR 2017_070](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4965/pdf_file)) |
+| [422.12](422.12%20R%C3%A8glement%20sur%20la%20formation%20de%20technicien%20ou%20technicienne%20ES%20en%20conduite%20de%20travaux.md) | Règlement sur la formation de technicien ou technicienne ES en conduite de travaux |  | 1996-07-01 | 2022-02-01 ([FR 2022_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7307/pdf_file)) |
 | [422.16](422.16%20Ordonnance%20sur%20les%20taxes%20per%C3%A7ues%20%C3%A0%20l%27Ecole%20technique%20de%20la%20construction.md) | Ordonnance sur les taxes perçues à l'Ecole technique de la construction |  | 2012-06-01 | 2012-06-01 ([FR 2012_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3415/pdf_file)) |
