@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [811.11](811.11%20Ordonnance%20sur%20la%20protection%20des%20sols.md) | Ordonnance sur la protection des sols |  | 2002-09-01 | 2022-01-01 ([FR 2021_186](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7135/pdf_file)) |
+| [811.11](811.11%20Ordonnance%20sur%20la%20protection%20des%20sols.md) | Ordonnance sur la protection des sols |  | 2002-09-01 | 2022-02-01 ([FR 2022_045](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7419/pdf_file)) |
