@@ -4,15 +4,13 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2020-12-19"
+version_date: "2022-02-01"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi générale sur le logement et la protection des locataires (LGL) 
+# Loi générale sur le logement et la protection des locataires (LGL) 
 
 du 4 décembre 1977
 
@@ -49,8 +47,6 @@ L'Etat et les communes, dans le cadre de leur politique générale d'acquisition
 <sup>1</sup> Un montant de 35 000 000 de francs est attribué chaque année à un Fonds propre affecté pour la construction de logements d'utilité publique (ci-après : Fonds), institué par la présente loi et par la loi pour la construction de logements d'utilité publique, du 24 mai 2007.
 
 <sup>2</sup> Cette attribution est financée en premier lieu par la part cantonale au bénéfice de la Banque nationale suisse. Dans l'hypothèse où cette part cantonale serait insuffisante, le solde du financement sera assuré par un autre financement.
-
-silgeneve, 1
 
 <sup>3</sup> Le montant annuel de 35 000 000 de francs est attribué, chaque année, au Fonds, jusqu'à ce que la part des logements d'utilité publique atteigne 20% du parc locatif du canton.
 
@@ -96,8 +92,6 @@ silgeneve, 1
 - d)  à défaut d’acceptation de l’offre visée sous lettre c, sa décision de recourir, s’il maintient sa volonté d’acquérir le bien-fonds et si les conditions légales sont réunies, à la procédure d’expropriation conformément à l’article 6.
 
 Si l’avis et la copie de l’acte visés à l’article 4, alinéa 1, parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte à l'office du registre foncier<sup>(48)</sup>, le délai de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte.<sup>(25)</sup>
-
-silgeneve, 2
 
 <sup>2</sup> Dans le cas prévu à l’alinéa 1, lettre a, le Conseil d’Etat avise la commune en même temps que les intéressés. Celle-ci, dans le délai de 30 jours suivant cette notification, notifie à son tour, de manière séparée, aux parties liées par l’acte :
 
@@ -147,8 +141,6 @@ Dans le cas d’expropriation prévu à l’article 7, l’Etat et les communes 
 ##### Art. 10<sup>(26)</sup> Constitution et buts <a id="art-10"></a>
 
 <sup>1</sup> La fondation de droit public, nommée « Fondation pour la promotion du logement bon marché et de l’habitat coopératif » (ci-après : la Fondation), est créée afin de développer le parc de logements d’utilité publique dans le canton.
-
-silgeneve, 3
 
 <sup>2</sup> La Fondation poursuit notamment les buts suivants :
 
@@ -204,8 +196,6 @@ Les ressources de la Fondation sont constituées par :
 
 - a)  il établit le statut du personnel et fixe les traitements en respectant les limites correspondant au minimum de la classe inférieure et au maximum de la classe supérieure de l'échelle des traitements appliquée au personnel de l'Etat de Genève;
 - b)  il nomme et révoque les membres du personnel, sous réserve des décisions en la matière, qu'il délègue à la direction.<sup>(46)</sup>
-
-silgeneve, 4
 
 ##### Art. 13A<sup>(26)</sup> Mise à disposition des terrains et immeubles <a id="art-13a"></a>
 
@@ -266,11 +256,8 @@ Les ressources des fondations immobilières sont constituées notamment par :
 
 ##### Art. 14D<sup>(28)</sup> Administration <a id="art-14d"></a>
 
-<sup>1</sup> Les fondations immobilières sont administrées pour une durée de 5 ans par un conseil désigné comme suit :<sup>(46)</sup>
+<sup>1</sup> Les fondations immobilières sont administrées pour une durée de 5 ans par un conseil désigné comme suit :<sup>(46)</sup> a)  1 membre par parti représenté au Grand Conseil, choisis pour leurs compétences dans le domaine d’activité de la fondation et élus par le Grand Conseil;
 
-silgeneve, 5
-
-- a)  1 membre par parti représenté au Grand Conseil, choisis pour leurs compétences dans le domaine d’activité de la fondation et élus par le Grand Conseil;
 - b)  un nombre de membres équivalent à celui prévu sous lettre a, nommés par le Conseil d’Etat pour leurs compétences dans le domaine d’activité de la fondation;
 - c)  1 représentant de l'office cantonal du logement et de la planification foncière<sup>(42)</sup> avec voix consultative.
 
@@ -314,8 +301,6 @@ La gestion des fondations immobilières est placée sous la surveillance du Cons
 - i)   la gestion et l’archivage des dossiers techniques, administratifs et financiers des immeubles;<sup>(46)</sup>
 - j)   l’observation, l’analyse et la diffusion de l’évolution des techniques et des normes dans le domaine de la construction et de la gestion immobilière;<sup>(46)</sup>
 - k)  engager des études sur les sujets intéressant l’ensemble des fondations.<sup>(46)</sup>
-
-silgeneve, 6
 
 <sup>5</sup> Les frais de fonctionnement de la commission administrative et du secrétariat commun sont répartis proportionnellement entre les fondations immobilières, selon des modalités définies entre elles.
 
@@ -373,8 +358,6 @@ silgeneve, 6
 
 #### Art. 17 Taux <a id="art-17"></a>
 
-silgeneve, 7
-
 <sup>1</sup> Le Conseil d’Etat peut, si les conditions du marché des capitaux l’exigent, se porter caution simple de prêts hypothécaires, pour autant qu’ils soient primés par des prêts de rang préférable atteignant au moins 60% de la valeur de l’immeuble, à dire d’expert, dans les cas suivants :
 
 - a)  les logements des catégories 1, 2 et 4;
@@ -426,7 +409,7 @@ Les prêts de l’Etat en 2<sup>e</sup> et 3<sup>e</sup> rangs sont exempts de t
 
 <sup>1</sup> Le Conseil d’Etat peut verser, à titre de subvention, des annuités dégressives conformément aux modalités suivantes :
 
-- a)  pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette annuité est ensuite réduite de <sup>1</sup>/<sup>9</sup> tous silgeneve, 8 les 2 ans, pour disparaître totalement dès la 21<sup>e</sup> année; sur demande du propriétaire, l’annuité peut être réduite de <sup>1</sup>/<sup>11</sup>, tous les 2 ans, pour disparaître totalement dès la 25<sup>e</sup> année.
+- a)  pour les immeubles des catégories 1 et 2, la subvention peut atteindre, pendant une première période de 4 ans, 5% de 80% de la valeur de l’immeuble, à dire d’expert. Cette annuité est ensuite réduite de <sup>1</sup>/<sup>9</sup> tous les 2 ans, pour disparaître totalement dès la 21<sup>e</sup> année; sur demande du propriétaire, l’annuité peut être réduite de <sup>1</sup>/<sup>11</sup>, tous les 2 ans, pour disparaître totalement dès la 25<sup>e</sup> année.
 
 Sur demande du propriétaire, la subvention peut aussi atteindre pendant une première période de 4 ans 6% de 80% de la valeur de l’immeuble. Dans cette hypothèse l’annuité est ensuite réduite de <sup>1</sup>/<sup>14</sup> tous les 2 ans pour disparaître totalement dès la 31<sup>e</sup> année;
 
@@ -454,7 +437,7 @@ Sur demande du propriétaire, la subvention peut atteindre pendant une première
 
 <sup>3</sup> Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu.
 
-<sup>4</sup> Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité est exclu.<sup>(33)</sup>
+<sup>4</sup> Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre la subvention personnalisée et les prestations transitoires pour les chômeurs âgés.<sup>(50)</sup>
 
 #### § 2 Régime fiscal<sup>(25)</sup> <a id="art-2-3"></a>
 
@@ -474,9 +457,7 @@ Le Conseil d’Etat peut exonérer les propriétaires d’immeubles construits a
 - c)  50% lorsque les fonds propres représentent de 51 à 75% du prix de revient des immeubles;
 - d)  30% lorsque les fonds propres représentent plus de 75% du prix de revient des immeubles.
 
-<sup>2</sup> Le pourcentage de réduction accordé initialement est fixe pendant les 10 premières années; il est ensuite réduit de moitié pendant les 10 années suivantes pour disparaître totalement dès la 21<sup>e</sup> année. Dans les cas d’application de l’article 17, alinéa 3, lettre a, et lorsque le financement par des fonds propres ne dépasse pas 5% du prix de revient des immeubles, le pourcentage de réduction accordé initialement est fixe pendant 20 ans
-
-silgeneve, 9 pour prendre fin dès la 21<sup>e</sup> année. La dégressivité ou la suppression du pourcentage de réduction accordé en vertu du présent article n’est pas prise en considération pour les modifications de l’état locatif prévues par l’article 42, alinéa 1, de la loi.
+<sup>2</sup> Le pourcentage de réduction accordé initialement est fixe pendant les 10 premières années; il est ensuite réduit de moitié pendant les 10 années suivantes pour disparaître totalement dès la 21<sup>e</sup> année. Dans les cas d’application de l’article 17, alinéa 3, lettre a, et lorsque le financement par des fonds propres ne dépasse pas 5% du prix de revient des immeubles, le pourcentage de réduction accordé initialement est fixe pendant 20 ans pour prendre fin dès la 21<sup>e</sup> année. La dégressivité ou la suppression du pourcentage de réduction accordé en vertu du présent article n’est pas prise en considération pour les modifications de l’état locatif prévues par l’article 42, alinéa 1, de la loi.
 
 <sup>3</sup> Le pourcentage de fonds propres déterminant pour la fixation de la réduction du taux d’imposition est celui figurant sur le plan financier pris en considération lors de la fixation initiale des loyers par le Conseil d’Etat. La variation du pourcentage de fonds propres résultant de l’amortissement régulier des dettes hypothécaires n’entraîne pas une modification de la réduction du taux accordée initialement. En revanche, le pourcentage de réduction du taux d’imposition peut être revu en cas de modification ultérieure du financement des immeubles, approuvée par l’Etat.
 
@@ -521,9 +502,7 @@ Les plans techniques et financiers, notamment les normes applicables à l’éta
 
 #### Art. 30<sup>(6)</sup> Limites de revenu Principe  <a id="art-30"></a>
 
-<sup>1</sup> Les logements visés à l’article 16, catégories 1 et 2, sont destinés aux personnes dont le revenu, à la conclusion du bail, n’excède pas le barème d’entrée et dont le revenu, en cours de bail, n’excède pas le barème
-
-silgeneve, 10 de sortie. Dans les immeubles de catégorie 4, les 60% au moins des logements sont destinés, lors de la première location, à des locataires pouvant bénéficier d’une subvention personnalisée au sens de l’article 30A; en cas de relocation, la priorité doit être donnée à un locataire respectant les conditions fixées à l’article 30A, si les 60% au moins des logements ne sont plus occupés par des locataires bénéficiant d’une subvention personnalisée.<sup>(25)</sup>
+<sup>1</sup> Les logements visés à l’article 16, catégories 1 et 2, sont destinés aux personnes dont le revenu, à la conclusion du bail, n’excède pas le barème d’entrée et dont le revenu, en cours de bail, n’excède pas le barème de sortie. Dans les immeubles de catégorie 4, les 60% au moins des logements sont destinés, lors de la première location, à des locataires pouvant bénéficier d’une subvention personnalisée au sens de l’article 30A; en cas de relocation, la priorité doit être donnée à un locataire respectant les conditions fixées à l’article 30A, si les 60% au moins des logements ne sont plus occupés par des locataires bénéficiant d’une subvention personnalisée.<sup>(25)</sup>
 
 <sup>2</sup> Le barème d’entrée s’obtient en divisant le loyer effectif du logement (à l’exclusion des frais de chauffage et d’eau chaude et du loyer du garage) par le taux d’effort.
 
@@ -531,11 +510,14 @@ silgeneve, 10 de sortie. Dans les immeubles de catégorie 4, les 60% au moins de
 
 <sup>3</sup> Les taux d’effort sont les suivants :
 
-- a) pour l’occupation d’un logement d’une pièce de plus que le nombre de personnes 21%
-- b) pour une occupation supérieure à celle visée à la lettre a 19%
-- c) pour une occupation inférieure à celle visée à la lettre a 23%
-- d) en cas de sous-occupation au sens de l’article 31C 29%
-- e) lorsque le barème de sortie est atteint 29%<sup>(43)</sup>
+- a) pour l’occupation d’un logement d’une pièce de plus que
+
+| le nombre de personnes | 21% |
+|---|---|
+| b) pour une occupation supérieure à celle visée à la lettre a | 19% |
+| c) pour une occupation inférieure à celle visée à la lettre a | 23% |
+| d) en cas de sous-occupation au sens de l’article 31C | 29% |
+| e) lorsque le barème de sortie est atteint | 29%<sup>(43)</sup> |
 
 #### Accès au logement
 
@@ -578,8 +560,6 @@ silgeneve, 10 de sortie. Dans les immeubles de catégorie 4, les 60% au moins de
 <sup>3</sup> Le Conseil d’Etat est autorisé à édicter des mesures exceptionnelles permettant de déroger en faveur du locataire au barème d’entrée et au barème de sortie, aux conditions d’octroi et au montant de l’allocation de logement et de la subvention personnalisée, ainsi que de réduire, voire de supprimer les surtaxes, ou de fixer un délai pour appliquer le taux d’effort prévu en cas de sous-occupation, en particulier pour des motifs sociaux.<sup>(25)</sup>
 
 ##### Art. 31B<sup>(18)</sup> Autres conditions relatives aux locataires Congé  <a id="art-31b"></a>
-
-silgeneve, 11
 
 <sup>1</sup> Le propriétaire de l’immeuble peut être requis par le service compétent de résilier le bail du locataire en cas de sous-location, de sous-occupation, de dépassement des normes de revenu (barème de sortie), de non-paiement des surtaxes ou de défaut d’une autre condition légale ou réglementaire permettant d’occuper le logement ou lorsque le locataire n’a pas constitué son domicile civil et fiscal dans le canton.
 
@@ -627,8 +607,6 @@ silgeneve, 11
 
 <sup>3</sup> Les créances de l’Etat découlant de l’application du présent article portent intérêt dès la date de mise au bénéfice de la présente loi.
 
-silgeneve, 12
-
 <sup>4</sup> Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en commandite, d'une société en nom collectif ou d'une entreprise à raison individuelle, les sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son nom, la personne morale, la société ou le propriétaire de l'entreprise individuelle répondant solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu'il n'apparaît pas de prime abord quelles sont les personnes responsables.<sup>(30)</sup>
 
 #### Art. 35 Sûretés <a id="art-35"></a>
@@ -675,15 +653,13 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 
 ##### Art. 39A<sup>(18)</sup> Principe <a id="art-39a"></a>
 
-silgeneve, 13
-
 <sup>1</sup> Si le loyer d’un immeuble admis au bénéfice de la présente loi constitue pour le locataire une charge manifestement trop lourde, eu égard à son revenu et à sa fortune, et si un échange avec un logement moins onéreux ne peut se réaliser sans inconvénients majeurs, ce locataire peut être mis au bénéfice d’une allocation de logement.<sup>(25)</sup>
 
 <sup>2</sup> Le locataire d’un immeuble non soumis à la présente loi peut également être mis au bénéfice d’une allocation de logement dans les mêmes conditions, pour autant que le logement qu’il occupe réponde aux normes fixées à l’article 39B.
 
 <sup>3</sup> Le Conseil d’Etat détermine les conditions auxquelles le locataire a droit à une allocation, ainsi que le calcul de celle-ci.<sup>(23)</sup>
 
-<sup>4</sup> Le cumul entre l'allocation de logement et les prestations complémentaires fédérales et cantonales à l'assurance-vieillesse, survivants et invalidité est exclu.<sup>(33)</sup>
+<sup>4</sup> Le cumul entre l’allocation de logement et les prestations complémentaires fédérales et cantonales à l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre l’allocation de logement et les prestations transitoires pour les chômeurs âgés.<sup>(50)</sup>
 
 #### Section 2<sup>(18)</sup> Conditions particulières dans les immeubles autres que les HBM, HLM et HCM 
 
@@ -720,8 +696,6 @@ silgeneve, 13
 <sup>1</sup> Si l’acquisition des parts sociales constitue pour un candidat locataire d’une coopérative d’habitation une charge trop lourde eu égard à son revenu et à sa fortune, l’Etat peut accorder un prêt, avec intérêt, garanti par le nantissement des parts sociales.
 
 <sup>2</sup> Ce prêt doit être remboursé dans les 5 ans au plus tard, par mensualités fixes, le taux de référence étant le taux moyen des emprunts de l’Etat.
-
-silgeneve, 14
 
 <sup>3</sup> Ce prêt peut être accordé à la coopérative pour les coopérateurs, sous la responsabilité de la coopérative pour l’encaissement et le remboursement à l’Etat.
 
@@ -769,8 +743,6 @@ silgeneve, 14
 <sup>2</sup> La réclamation est motivée par écrit et comporte, s’il y a lieu, toutes les pièces justificatives. Le service compétent informe les locataires du dépôt de la réclamation et leur impartit un délai de 10 jours pour intervenir à la procédure et faire leurs observation écrites sur la réclamation, s’ils s’y croient fondés, en précisant que la décision sur réclamation leur est opposable, qu’ils soient ou non intervenus.
 
 <sup>3</sup> Le service compétent statue sur la réclamation et notifie sa décision motivée aux parties à la procédure avec indication de la voie et du délai de recours.
-
-silgeneve, 15
 
 #### Art. 44<sup>(13)</sup> Réclamation du locataire <a id="art-44"></a>
 
@@ -825,8 +797,6 @@ Les dispositions suivantes sont abrogées :
 
 <sup>2</sup> Les immeubles visés à l’alinéa 1 sont les suivants :
 
-silgeneve, 16
-
 - a)  immeubles soumis à la loi autorisant le Conseil d’Etat à accorder des prêts hypothécaires de l’Etat, à taux réduit, et des exemptions fiscales en vue de promouvoir la création de logements à loyers modérés, du 2 avril 1955;
 - b)  immeubles soumis à la loi autorisant le Conseil d’Etat à cautionner des prêts hypothécaires et accorder des subventions en vue d’encourager la création de logements à loyers modérés et à octroyer des exemptions fiscales, du 25 janvier 1957;
 - c)  immeubles soumis à la loi autorisant le Conseil d’Etat à cautionner des prêts hypothécaires et à octroyer des exemptions fiscales en vue d’encourager la création de logements à loyers modérés, du 24 février 1961;
@@ -865,7 +835,6 @@ Modifications et commentaires:
 | 9. n. : 42/1 phr. 2; n.t. : 23/2, 24/1c, 24/2, 51/5b; a. : 24/3, 51/5c | 24.03.1983 28.05.1983 |
 | b. ad 41/1 : est fondé sur l’art. 80A Cst. pour les immeubles propriété privée de l’Etat (cf. a) | 10.03.1985 30.03.1985 |
 | 10. n. : 26/d, 32A, 37A; n.t. : 27 | 19.04.1985 01.06.1985 |
-|  | silgeneve, 17 |
 | 11. n.t. : 23/1a | 20.03.1986 24.05.1986 |
 | 12. n. : 23A | 27.11.1986 24.01.1987 |
 | c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi. |  |
@@ -890,7 +859,6 @@ Modifications et commentaires:
 | 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; n.t. : 14F/1 | 17.02.2006 29.04.2006 |
 | 32. n.t. : 4/3 | 20.05.2007 19.06.2007 |
 | 33. n. : 23B/4, 39A/4; n.t. : 30/3, 31/4, 31B/2, 31C/1a | 20.05.2007 01.04.2013 |
-|  | silgeneve, 18 |
 | 34. n.t. : 15/2 | 16.12.2007 29.01.2008 |
 | 35. n.t. : 14B/1, 27 | 14.03.2008 13.01.2009 |
 | 36. n.t. : 36 | 26.06.2008 01.01.2009 |
@@ -907,4 +875,4 @@ Modifications et commentaires:
 | 47. n.t. : 19 | 24.11.2017 27.01.2018 |
 | 48. n.t. : rectification selon 7C/1, B 2 05 (4/1, 5/1 phr. 1, 5/1d, 5/4) | 03.09.2019 03.09.2019 |
 | 49. n.t. : 31C (note), 31C/1g | 30.10.2020 19.12.2020 |
-|  | silgeneve, 19 |
+| 50. n.t. : 23B/4, 39A/4 | 12.11.2021 01.02.2022 |
