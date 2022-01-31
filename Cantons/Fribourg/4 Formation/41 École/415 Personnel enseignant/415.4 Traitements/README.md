@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [415.4.42](415.4.42%20Ordonnance%20fixant%20les%20honoraires%20pour%20l%27encadrement%20de%20stages%20dans%20les%20classes%20enfantines%E2%80%A6.md) | Ordonnance fixant les honoraires pour l'encadrement de stages dans les classes enfantines et primaires |  | 2002-09-01 | 2002-09-01 ([FR 2003_063](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/2809/pdf_file)) |
+| [415.4.42](415.4.42%20Ordonnance%20fixant%20les%20honoraires%20pour%20l%27encadrement%20de%20stages%20dans%20les%20classes%20enfantines%E2%80%A6.md) | Ordonnance fixant les honoraires pour l'encadrement de stages dans les classes enfantines et primaires |  | 2002-09-01 | 2022-02-01 ([FR 2022_026](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7307/pdf_file)) |
