@@ -4,15 +4,13 @@ nr: "J 4 06"
 title: "Loi sur le revenu déterminant unifié"
 short: "LRDU"
 link: "https://www.lexfind.ch/fe/de/tol/31752"
-version_date: "2021-08-28"
+version_date: "2022-02-01"
 type: "Loi"
 in_force_since: "2007-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur le revenu déterminant unifié<sup>(7)</sup> (LRDU) 
+# Loi sur le revenu déterminant unifié<sup>(7)</sup> (LRDU) 
 
 du 19 mai 2005
 
@@ -62,8 +60,6 @@ Le département chargé des politiques sociales est l’organe d’exécution de
 
 ### Art. 3B<sup>(7)</sup> Organe responsable de l’exploitation du dispositif du revenu déterminant unifié <a id="art-3b"></a>
 
-silgeneve, 1
-
 <sup>1</sup> Le centre de compétences du revenu déterminant unifié assure la pérennité et l’évolution de son dispositif organisationnel.
 
 <sup>2</sup> Le Conseil d’Etat adopte les dispositions réglementaires relatives aux attributions et à l’organisation du centre de compétences du revenu déterminant unifié.
@@ -101,10 +97,7 @@ silgeneve, 1
 
 - b)  les cotisations pour l'assurance-accidents non professionnels;
 - c)  les cotisations, à l'exception de tout autre versement, versées en vue d'acquérir des droits dans une institution de prévoyance professionnelle au sens de l'article 31, lettre b, LIPP;<sup>(1)</sup>
-- d)  les frais professionnels au sens de l'article 29, alinéas 1 et 2, LIPP et les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, au sens et dans la limite de l'article 36B LIPP; les frais justifiés par l'usage commercial et professionnel au sens de l'article 30 LIPP
-
-silgeneve, 2 pour les personnes exerçant une activité lucrative indépendante, à l'exception des pertes reportées et des intérêts des dettes finançant les participations d'au moins 20% au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative déclarées volontairement comme fortune commerciale;<sup>(8)</sup>
-
+- d)  les frais professionnels au sens de l'article 29, alinéas 1 et 2, LIPP et les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, au sens et dans la limite de l'article 36B LIPP; les frais justifiés par l'usage commercial et professionnel au sens de l'article 30 LIPP pour les personnes exerçant une activité lucrative indépendante, à l'exception des pertes reportées et des intérêts des dettes finançant les participations d'au moins 20% au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative déclarées volontairement comme fortune commerciale;<sup>(8)</sup>
 - e)  les frais de garde des enfants au sens de l'article 35 LIPP;<sup>(1)</sup>
 - f)   la pension alimentaire et les contributions d'entretien pour les enfants versées au conjoint divorcé, séparé judiciairement ou de fait, ainsi que les contributions d’entretien versées au partenaire ou ex-partenaire enregistré en cas de suspension de la vie commune ou de dissolution du partenariat enregistré, au sens des articles 8, alinéa 2, et 33 LIPP;<sup>(1)</sup>
 - g)  les frais liés à un handicap, au sens de l’article 32, lettre c, LIPP;<sup>(7)</sup>
@@ -154,8 +147,6 @@ Les déductions sur la fortune suivantes sont prises en compte dans le calcul du
 
 <sup>1</sup> Le revenu déterminant unifié est en principe actualisé sur la base des derniers éléments de revenus et de fortune connus de la personne; les articles 4, alinéa 2, et 5, alinéa 2, sont réservés.<sup>(8)</sup>
 
-silgeneve, 3
-
 <sup>2</sup> Le revenu déterminant unifié est actualisé sur demande d’un service et/ou lorsque la condition économique de l’intéressé s’est modifiée entre la période qui a servi de base au calcul de la prestation et le moment où il présente sa demande. Ces changements sont annoncés et justifiés par l’intéressé.
 
 <sup>3</sup> Le processus d'actualisation du revenu déterminant unifié selon l'alinéa 1 s'applique à l'examen ou au réexamen des seules demandes de prestations catégorielles et de comblement visées à l'article 13, alinéa 1. Les exceptions définies par le Conseil d'Etat sont réservées.<sup>(8)</sup>
@@ -192,9 +183,7 @@ Au sens de la présente loi, les termes ci-après ont la signification suivante 
 <sup>1</sup> Les prestations catégorielles et de comblement doivent être demandées dans l’ordre suivant :
 
 - a)  les prestations catégorielles : 1° les subsides de l’assurance-maladie, 2° l’avance des pensions alimentaires, 3° les allocations de logement, 4° les subventions personnalisées habitations mixtes (HM);
-- b)  les prestations de comblement : 1° les prestations complémentaires fédérales à l’AVS, 2° les prestations complémentaires fédérales à l’AI, 3° les prestations complémentaires cantonales à l’AVS, 4° les prestations complémentaires cantonales à l’AI, 5° les bourses d’études, 6° les prestations complémentaires familiales, 7° l’aide sociale, 8° l’aide sociale aux rentiers AVS/AI.
-
-silgeneve, 4
+- b)  les prestations de comblement : 1° les prestations transitoires pour les chômeurs âgés,<sup>(10)</sup> 2° les prestations complémentaires fédérales à l’AVS,<sup>(10)</sup> 3° les prestations complémentaires fédérales à l’AI,<sup>(10)</sup> 4° les prestations complémentaires cantonales à l’AVS,<sup>(10)</sup> 5° les prestations complémentaires cantonales à l’AI,<sup>(10)</sup> 6° les bourses d’études,<sup>(10)</sup> 7° les prestations complémentaires familiales,<sup>(10)</sup> 8° l’aide sociale,<sup>(10)</sup> 9° l’aide sociale aux rentiers AVS/AI.<sup>(10)</sup>
 
 <sup>2</sup> Les allocations de logement et les subventions personnalisées habitations mixtes (HM) sont calculées sur la base du revenu déterminant prévu pour la prestation tarifaire d’accès au logement selon l’article 13A, alinéa 1, nonobstant leur positionnement dans la hiérarchie des prestations définie à l’alinéa 1 du présent article.
 
@@ -252,8 +241,6 @@ Le traitement des données et des données personnelles sensibles s’effectue c
 
 <sup>3</sup> Les services et institutions délivrant des prestations visées au sens de l’article 13 sont tenus de transmettre à la base unique de données du revenu déterminant unifié :
 
-silgeneve, 5
-
 - a)  toutes les données qu’ils ont obtenues de l’intéressé dans l’examen de la demande de prestation et qui sont indispensables au calcul du revenu déterminant unifié au sens de l’article 9 de la présente loi;
 - b)  la décision de prestation établie sur la base du revenu déterminant unifié et notifiée à l’intéressé.
 
@@ -310,8 +297,6 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Modification du 5 juin 2014
 
-silgeneve, 6
-
 <sup>2</sup> Les prestations versées en application de l’article 60, alinéas 3 à 8, de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007, sont exclues du champ d’application de la présente loi.<sup>(7)</sup>
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur J 4 06 L sur le revenu déterminant 19.05.2005 01.01.2007 unifié 
@@ -329,5 +314,4 @@ Modifications :
 - a. : 4/l, 4/p, 14/2 (d. : 14/3 >> 14/2)
 - 8. n. : 4/2, (d. : 10/3-4 >> 10/5-6) 10/3, 10/4; 27.01.2017 10.05.2017 n.t. : 2/2, 3/2, 5/1d, 5/1h, 5/2, 9, 10/1, 13A/1, 13E/1
 - 9. n. : 1/3, (d. : 13F-13H >> 13G-13I) 13F; 03.06.2021 28.08.2021 n.t. : 3/2
-
-silgeneve, 7
+- 10. n. : (d. : 13/1b 1°-8° >> 13/1b 2°-9°) 12.11.2021 01.02.2022 13/1b 1°
