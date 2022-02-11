@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2021-08-31"
+version_date: "2022-02-12"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -1041,7 +1041,7 @@ En cas d’égalité des suffrages, il est procédé à un tirage au sort public
 
 ##### Art. 100<sup>(64)</sup> Second tour <a id="art-100"></a>
 
-<sup>1</sup> Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 3 semaines suivant le premier tour. A titre exceptionnel, si le nombre élevé de candidatures ne permet pas l’organisation du scrutin dans le délai précité, le second tour peut avoir lieu dans les 5 semaines suivant le premier tour.
+<sup>1</sup> Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 3 semaines suivant le premier tour. Si les circonstances le justifient et à titre exceptionnel, le second tour peut avoir lieu au plus tard dans les 5 semaines suivant le premier tour.<sup>(83)</sup>
 
 <sup>2</sup> Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou groupements qui ont participé au premier tour.<sup>(65)</sup>
 
@@ -1602,4 +1602,4 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications : 1. n.t. : 2
 
 - a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
 
-74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 31.01.2019 09.02.2019 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021 82. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45/3)
+74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 31.01.2019 09.02.2019 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021 82. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45/3) 83. n.t. : 100/1 phr. 2 09.12.2021 12.02.2022

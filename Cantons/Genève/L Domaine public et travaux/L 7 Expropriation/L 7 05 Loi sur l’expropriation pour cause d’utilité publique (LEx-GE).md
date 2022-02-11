@@ -4,15 +4,13 @@ nr: "L 7 05"
 title: "Loi sur l’expropriation pour cause d’utilité publique"
 short: "LEx-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31630"
-version_date: "2019-01-01"
+version_date: "2022-02-12"
 type: "Loi"
 in_force_since: "2003-01-25"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l’expropriation pour cause d’utilité publique<sup>(2)</sup> (LEx-GE) 
+# Loi sur l’expropriation pour cause d’utilité publique<sup>(2)</sup> (LEx-GE) 
 
 du 10 juin 1933
 
@@ -56,8 +54,6 @@ Lorsque l’utilité publique a été constatée, le droit d’expropriation est
 <sup>2</sup> Cette cession a lieu par une loi rendue sur la proposition du Conseil d’Etat.
 
 <sup>3</sup> Le cessionnaire a, du jour de la cession, l’exercice du droit d’expropriation.
-
-silgeneve, 1
 
 #### Art. 6 Durée de l’expropriation temporaire <a id="art-6"></a>
 
@@ -111,8 +107,6 @@ Lorsque, en cas d’expropriation partielle, l’indemnité à payer pour la dé
 
 #### Art. 13 Mesures préparatoires <a id="art-13"></a>
 
-silgeneve, 2
-
 <sup>1</sup> Tout propriétaire, locataire ou fermier est tenu de laisser procéder, moyennant production de l’autorisation du Conseil d’Etat, aux actes préparatoires nécessaires à l’exécution d’un travail pouvant donner lieu à expropriation, tels que notamment visites des lieux, levés de plans, piquetages, mesurages.
 
 <sup>2</sup> L’expropriant est tenu de réparer le dommage que peuvent occasionner ces actes préparatoires.
@@ -164,8 +158,6 @@ Ont droit à une indemnité distincte, outre le propriétaire de la chose exprop
 
 <sup>1</sup> L’estimation de la valeur vénale des immeubles doit tenir compte des servitudes existant antérieurement à la notification prévue par l’article 31, usufruits exceptés, ainsi que des baux à loyers et à ferme annotés ou non au registre foncier.
 
-silgeneve, 3
-
 <sup>2</sup> Si d’autres droits personnels, tels que des droits de préemption, d’emption et de réméré, sont annotés au registre foncier, l’indemnité accordée aux ayants droit en conformité de l’article 16, lettre a, est portée en déduction.
 
 <sup>3</sup> Les titulaires de droits de gage immobilier ou de charges foncières de rang antérieur qui subissent un dommage par suite de l’application des alinéas 1 et 2 peuvent exiger qu’il ne soit pas tenu compte, pour la fixation de la valeur vénale de l’immeuble, des droits inscrits ou annotés au registre foncier sans leur consentement.
@@ -215,10 +207,7 @@ Est déterminante la valeur au jour de l’arrêté d’expropriation.
 
 - a)  indiquer le bénéficiaire de l’expropriation;
 - b)  désigner le but et l’objet de l’expropriation;
-- c)  fournir la désignation, conforme au registre foncier, des immeubles ou des droits atteints par l’expropriation en déterminant exactement, pour chaque immeuble, les droits dont l’inscription ou l’annotation (code civil, art. 959) au registre foncier doit être radiée ou modifiée et ceux que l’expropriation laisse subsister. Cette
-
-silgeneve, 4 indication ne comprend ni les usufruits et droits d’habitation, ni les charges foncières, ni les droits de gage, ni les saisies et autres restrictions au droit d’aliéner mentionnées à l’article 960 du code civil;<sup>(3)</sup>
-
+- c)  fournir la désignation, conforme au registre foncier, des immeubles ou des droits atteints par l’expropriation en déterminant exactement, pour chaque immeuble, les droits dont l’inscription ou l’annotation (code civil, art. 959) au registre foncier doit être radiée ou modifiée et ceux que l’expropriation laisse subsister. Cette indication ne comprend ni les usufruits et droits d’habitation, ni les charges foncières, ni les droits de gage, ni les saisies et autres restrictions au droit d’aliéner mentionnées à l’article 960 du code civil;<sup>(3)</sup>
 - d)  contenir un tableau récapitulatif indiquant les noms et domicile de toutes les personnes dont les immeubles ou les droits sont atteints par l’expropriation, au sens de la lettre c ci-dessus.<sup>(3)</sup>
 
 <sup>2</sup> En outre, le Conseil d’Etat peut exiger que le projet d’expropriation soit accompagné de plans précisant la nature de l’entreprise et des travaux à exécuter, si cela est nécessaire pour procéder à l’estimation des indemnités d’expropriation, notamment lorsqu’il est procédé à une expropriation partielle.<sup>(3)</sup>
@@ -227,7 +216,7 @@ silgeneve, 4 indication ne comprend ni les usufruits et droits d’habitation, n
 
 <sup>1</sup> Le projet est soumis au Conseil d’Etat :
 
-- a)  par le département du territoire <sup>(32)</sup> (ci-après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt de l’Etat;
+- a)  par le département du territoire<sup>(32)</sup> (ci-après : département), en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt de l’Etat;
 - b)  par le département, en ce qui concerne les travaux ou opérations d’aménagement qui sont dans l’intérêt d’une commune, à la requête de la commune intéressée, à moins qu’une loi n’en dispose autrement;
 - c)  par le cessionnaire, dans le cas prévu par l’article 5.
 
@@ -272,9 +261,7 @@ Lorsque l’utilité publique a été constatée par le Grand Conseil, le Consei
 
 ### Art. 32 Publications <a id="art-32"></a>
 
-<sup>1</sup> Un extrait de l’arrêté du Conseil d’Etat est, en outre, publié deux fois, à 8 jours d’intervalle, dans la Feuille d’avis officielle, invitant toute personne dont les immeubles ou les droits sont atteints par l’expropriation et qui
-
-silgeneve, 5 n’a pas reçu d’avis personnel à intervenir dans la procédure devant le Tribunal administratif de première instance<sup>(25)</sup>.
+<sup>1</sup> Un extrait de l’arrêté du Conseil d’Etat est, en outre, publié deux fois, à 8 jours d’intervalle, dans la Feuille d’avis officielle, invitant toute personne dont les immeubles ou les droits sont atteints par l’expropriation et qui n’a pas reçu d’avis personnel à intervenir dans la procédure devant le Tribunal administratif de première instance<sup>(25)</sup>.
 
 <sup>2</sup> Ces publications mentionnent le droit de recours à la chambre administrative de la Cour de justice<sup>(24)</sup> (art. 31, al. 2, lettre a).
 
@@ -322,7 +309,7 @@ Lorsqu’il statue en application de la présente loi, le Tribunal administratif
 
 ### Art. 45<sup>(21)</sup> A la requête d’une partie <a id="art-45"></a>
 
-silgeneve, 6 L’expropriant, l’exproprié ou tout autre ayant droit peut, par requête déposée au greffe du Tribunal administratif de première instance<sup>(24)</sup>, saisir le tribunal<sup>(25)</sup> de toute réclamation ou demande non comprise dans la procédure générale, ou distincte de celle-ci.
+L’expropriant, l’exproprié ou tout autre ayant droit peut, par requête déposée au greffe du Tribunal administratif de première instance<sup>(24)</sup>, saisir le tribunal<sup>(25)</sup> de toute réclamation ou demande non comprise dans la procédure générale, ou distincte de celle-ci.
 
 ### Art. 45A<sup>(10)</sup> Parties <a id="art-45a"></a>
 
@@ -377,8 +364,6 @@ silgeneve, 6 L’expropriant, l’exproprié ou tout autre ayant droit peut, par
 <sup>1</sup> Si le tribunal<sup>(25)</sup> ne s’estime pas suffisamment éclairé, il peut, d’office ou à la demande d’une des parties, commettre des experts.
 
 <sup>2</sup> Il détermine leur mission.
-
-silgeneve, 7
 
 #### Art. 54 Audition de témoins <a id="art-54"></a>
 
@@ -440,8 +425,6 @@ Au surplus, la loi sur la procédure administrative, du 12 septembre 1985, s’a
 
 <sup>1</sup> Lorsque l’expropriation n’est pas décrétée dans l’intérêt de l’Etat, celui-ci n’est partie qu’aux recours contre les actes du Conseil d’Etat. L’Etat peut cependant assister aux audiences à titre consultatif. Le bénéficiaire du droit d’expropriation a qualité de partie opposante aux recours.
 
-silgeneve, 8
-
 <sup>2</sup> Le greffe de la chambre administrative de la Cour de justice<sup>(24)</sup> donne avis au département des procédures ouvertes et lui communique copies des décisions finales rendues.
 
 ### [Art. 64, 65, 66, 67, 68, 69, 70]<sup>(5)</sup>
@@ -490,9 +473,7 @@ Sauf convention contraire avec les intéressés, l’expropriant n’est autoris
 
 ### Art. 81 Exécution forcée <a id="art-81"></a>
 
-<sup>1</sup> Sur le vu de la décision définitive du Tribunal administratif de première instance<sup>(25)</sup> ou de la décision de la chambre administrative de la Cour de justice<sup>(24)</sup>, et sur le vu de l’attestation du conservateur du registre foncier
-
-silgeneve, 9 prévue à l’article 76, le président de la chambre administrative de la Cour de justice<sup>(24)</sup> autorise la prise de possession, laquelle est assimilée, quant à ses effets, aux jugements exécutoires rendus par les tribunaux.<sup>(8)</sup>
+<sup>1</sup> Sur le vu de la décision définitive du Tribunal administratif de première instance<sup>(25)</sup> ou de la décision de la chambre administrative de la Cour de justice<sup>(24)</sup>, et sur le vu de l’attestation du conservateur du registre foncier prévue à l’article 76, le président de la chambre administrative de la Cour de justice<sup>(24)</sup> autorise la prise de possession, laquelle est assimilée, quant à ses effets, aux jugements exécutoires rendus par les tribunaux.<sup>(8)</sup>
 
 <sup>2</sup> Elle est exécutée par les mêmes voies.
 
@@ -526,7 +507,7 @@ La prise de possession ne peut avoir lieu que lorsque :
 
 ### Art. 81E<sup>(1)</sup> Indemnités <a id="art-81e"></a>
 
-<sup>1</sup> L’indemnité définitive porte intérêt à 5% dès le jour de la prise de possession anticipée.
+<sup>1</sup> L’indemnité définitive porte intérêt au taux fixé en application de l’article 76, alinéa 5, de la loi fédérale sur l’expropriation, du 20 juin 1930, dès le jour de la prise de possession anticipée ou dès la demande d’expropriation consécutive à l’entrée en vigueur d’une mesure constitutive d’expropriation matérielle.<sup>(33)</sup>
 
 <sup>2</sup> En outre, l’exproprié a droit à la réparation de tous préjudices qui peuvent être considérés, dans le cours normal des choses, comme une conséquence de la prise de possession anticipée.
 
@@ -539,8 +520,6 @@ La prise de possession ne peut avoir lieu que lorsque :
 <sup>2</sup> L’indemnité pour expropriation de servitudes ne peut être versée aux ayants droit que du consentement des titulaires de droits de gage immobilier ou de charges foncières grevant le fonds dominant.
 
 <sup>3</sup> Les indemnités allouées à l’exproprié pour d’autres préjudices par lui subis et les indemnités aux locataires et fermiers leur sont versées par le conservateur du registre foncier sans délai.
-
-silgeneve, 10
 
 ### Art. 83 Aux autres titulaires de droits réels <a id="art-83"></a>
 
@@ -585,11 +564,9 @@ Modifications :
 - 3. n. : 24/2; 25.02.1961 07.04.1961 n.t. : 52/3;
 - a. : 24/c (d. : 24/d-e >> 24/c-d)
 - 4. n.t. : 39/2 11.06.1965 24.07.1965
-- 5. n.t. : 74/2; a. : 63-70, 72-73 06.12.1968 01.03.1969
-- 6. a. : 89 31.01.1969 15.03.1969
-- 7. n.t. : 31/2a, 32/2, 34/2, 43/2, titre VI, 71; 29.05.1970 21.06.1971 a. : 62, 74
+- 5. n.t. : 74/2; a. : 63, 64, 65, 66, 67, 68, 69, 06.12.1968 01.03.1969 70, 72, 73
 
-silgeneve, 11 8. n. : 62; 30.04.1971 22.06.1971 n.t. : 38, 39/1, 39/3, 40/1, 40/3, 42, 45, titre VI, 81/1, 81B/b, 81C/1 phr. 2, 81C/3;
+6\. a. : 89 31.01.1969 15.03.1969 7. n.t. : 31/2a, 32/2, 34/2, 43/2, titre VI, 71; 29.05.1970 21.06.1971 a. : 62, 74 8. n. : 62; 30.04.1971 22.06.1971 n.t. : 38, 39/1, 39/3, 40/1, 40/3, 42, 45, titre VI, 81/1, 81B/b, 81C/1 phr. 2, 81C/3;
 
 - a. : 43/2
 
@@ -597,6 +574,4 @@ silgeneve, 11 8. n. : 62; 30.04.1971 22.06.1971 n.t. : 38, 39/1, 39/3, 40/1, 40/
 
 - a. : 35, 36/2, 36/3, 36/4, 37, 38, 39, 40, 41, 42, 48, 49, 56, 61
 
-26\. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (25/1a) 27. n.t. : 22A/3 11.10.2012 01.01.2013 28. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (25/1a) 29. n.t. : 2/1 23.01.2015 21.03.2015 30. n.t. : cons. 23.01.2015 21.03.2015 31. a. : 88 27.04.2018 01.01.2019 32. n.t. : rectification selon 7C/1, B 2 05 (2/1, 04.09.2018 04.09.2018 25/1a)
-
-silgeneve, 12
+26\. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (25/1a) 27. n.t. : 22A/3 11.10.2012 01.01.2013 28. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (25/1a) 29. n.t. : 2/1 23.01.2015 21.03.2015 30. n.t. : cons. 23.01.2015 21.03.2015 31. a. : 88 27.04.2018 01.01.2019 32. n.t. : rectification selon 7C/1, B 2 05 (2/1, 04.09.2018 04.09.2018 25/1a) 33. n.t. : 81E/1 10.12.2021 12.02.2022
