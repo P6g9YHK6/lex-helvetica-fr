@@ -4,15 +4,13 @@ nr: "E 4 05"
 title: "Loi pénale genevoise"
 short: "LPG"
 link: "https://www.lexfind.ch/fe/de/tol/31323"
-version_date: "2018-05-19"
+version_date: "2022-02-12"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi pénale genevoise (LPG) 
+# Loi pénale genevoise (LPG) 
 
 du 17 novembre 2006
 
@@ -26,19 +24,17 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>1</sup> Sauf prescription contraire de la loi, les dispositions suivantes s'appliquent à titre de droit cantonal supplétif aux infractions prévues par la législation genevoise :
 
-- a)  les articles 1 à 110 du code pénal suisse;
-- b)  les articles 1 à 43 de la loi fédérale régissant la condition pénale des mineurs, hormis l’article 1, alinéa 2, lettres m à o.
+- a)  les articles 1 à 110 du code pénal suisse, du 21 décembre 1937;
+- b)  les articles 1 à 43 de la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003, hormis l’article 1, alinéa 2, lettres m à o.
 
-<sup>2</sup> En matière de contraventions, la tentative et la complicité sont punissables.[^m3]
-
-### Art. 1A[^m2] <a id="art-1a"></a>
+<sup>2</sup> En matière de contraventions, la tentative et la complicité sont punissables.<sup>(3)</sup>
 
 ### Art. 2 Conditions de lieu <a id="art-2"></a>
 
 La présente loi s'applique également aux infractions commises dans un autre canton suisse ou à l'étranger contre :
 
 - a)  la République et canton de Genève;
-- b)  les droits et les devoirs fixés par la constitution de la République et canton de Genève, du 14 octobre 2012;[^m4]
+- b)  les droits et les devoirs fixés par la constitution de la République et canton de Genève, du 14 octobre 2012;<sup>(4)</sup>
 - c)  l'ordre public genevois.
 
 ## Titre II Dispositions spéciales
@@ -63,7 +59,7 @@ Le membre d’une autorité et le fonctionnaire révoqué, destitué, suspendu o
 
 ### Art. 7 Négligence en cas d'évasion <a id="art-7"></a>
 
-silgeneve, 1 Le fonctionnaire qui, par négligence, aura laissé s’évader une personne arrêtée, détenue ou renvoyée dans un établissement par décision de justice sera puni d'une peine pécuniaire de 180 jours-amende au plus.
+Le fonctionnaire qui, par négligence, aura laissé s’évader une personne arrêtée, détenue ou renvoyée dans un établissement par décision de justice sera puni d'une peine pécuniaire de 180 jours-amende au plus.
 
 ### Art. 8 Falsification de sceaux officiels <a id="art-8"></a>
 
@@ -71,7 +67,7 @@ Celui qui aura contrefait le sceau de l’Etat, d’une commune ou d’une autor
 
 ### Art. 9 Suppression de pièces <a id="art-9"></a>
 
-A moins d'encourir une peine plus sévère en vertu du code pénal suisse, celui qui aura soustrait, détourné, supprimé, endommagé ou détruit un titre, une pièce ou un mémoire qui avaient été produits dans une contestation judiciaire, sera puni de l'amende.
+A moins d'encourir une peine plus sévère en vertu du code pénal suisse, du 21 décembre 1937, celui qui aura soustrait, détourné, supprimé, endommagé ou détruit un titre, une pièce ou un mémoire qui avaient été produits dans une contestation judiciaire, sera puni de l'amende.
 
 ### Art. 10 Violation d'une interdiction de circuler ou de stationner <a id="art-10"></a>
 
@@ -81,17 +77,23 @@ Celui qui aura violé une interdiction, dûment signalée, de circuler ou de sta
 
 Celui qui fait usage d'un titre universitaire dont il n'est pas titulaire, ou d'un titre propre à donner l'impression fausse qu'il détient un diplôme universitaire, sera puni de l'amende
 
-### Art. 11A[^m1] Mendicité <a id="art-11a"></a>
+### Art. 11A<sup>(7)</sup> Mendicité <a id="art-11a"></a>
 
-<sup>1</sup> Celui qui aura mendié sera puni de l'amende.
+<sup>1</sup> Sera puni de l’amende :
 
-<sup>2</sup> Si l’auteur organise la mendicité d’autrui ou s’il est accompagné d’une ou plusieurs personnes mineures ou dépendantes, l’amende sera de 2 000 francs au moins.
+- a)  quiconque aura mendié en faisant partie d'un réseau organisé dans ce but;
+- b)  quiconque aura mendié en adoptant un comportement de nature à importuner le public, notamment en utilisant des méthodes envahissantes, trompeuses ou agressives;
+- c)  quiconque aura mendié : 1°  dans une rue, un quartier ou une zone ayant une vocation commerciale ou touristique prioritaire; le Conseil d’Etat établit et publie la liste des lieux concernés,
 
-### Art. 11B[^m3] Bonneteau et jeux analogues <a id="art-11b"></a>
+2°  aux abords immédiats des entrées et sorties de tout établissement à vocation commerciale, notamment les magasins, hôtels, cafés, restaurants, bars et discothèques, 3°  aux abords immédiats des entrées et sorties de tout établissement à vocation médicale, notamment les hôpitaux, établissements médico-sociaux et cliniques, 4°  aux abords immédiats des entrées et sorties de tout établissement à vocation culturelle, notamment les musées, théâtres, salles de spectacle et cinémas, 5°  aux abords immédiats des banques, bureaux de poste, distributeurs automatiques d’argent et caisses de parking, 6°  aux abords immédiats des entrées et sorties de tout établissement à vocation éducative, notamment les crèches, écoles, cycles d’orientation et collèges, 7°  à l’intérieur et aux abords immédiats des entrées et sorties des marchés, parcs, jardins publics et cimetières, 8°  à l’intérieur et aux abords immédiats des entrées et sorties des gares, ports et aéroports, 9°  à l'intérieur des transports publics, 10° aux abords immédiats des arrêts de transport public et des amarrages de bateaux, de même que sur les quais ferroviaires, 11° aux abords immédiats des lieux cultuels.
+
+<sup>2</sup> Quiconque aura mendié en étant accompagné d’une ou plusieurs personnes mineures ou dépendantes, ou qui aura organisé la mendicité d’autrui, notamment en lui assignant un emplacement, en lui imposant un horaire ou en mettant à sa disposition un moyen de transport, sera puni d’une amende de 2 000 francs au moins.
+
+### Art. 11B<sup>(3)</sup> Bonneteau et jeux analogues <a id="art-11b"></a>
 
 Sera puni de l'amende celui qui aura organisé sur le domaine public ou en un lieu accessible au public une partie de bonneteau ou tout jeu donnant l'apparence d'offrir des chances de réaliser un gain en argent ou d'obtenir un autre avantage matériel, à moins que ce comportement ne tombe sous le coup d'une disposition de droit fédéral prévoyant une peine plus sévère.
 
-### Art. 11C[^m5] Souillure <a id="art-11c"></a>
+### Art. 11C<sup>(5)</sup> Souillure <a id="art-11c"></a>
 
 <sup>1</sup> Sera puni de l’amende :
 
@@ -108,17 +110,15 @@ Sera puni de l'amende celui qui aura organisé sur le domaine public ou en un li
 
 <sup>3</sup> Par voie de règlement, le Conseil d’Etat peut interdire, restreindre ou soumettre à des conditions l’adoption de comportements déterminés qui souillent le domaine public. La violation des dispositions ainsi édictées est punie en application du présent article.
 
-<sup>4</sup> La législation fédérale demeure réservée, notamment l’article 144 du code pénal suisse.
+<sup>4</sup> La législation fédérale demeure réservée, notamment l’article 144 du code pénal suisse, du 21 décembre 1937.
 
-### Art. 11D[^m5] Trouble à la tranquillité publique <a id="art-11d"></a>
+### Art. 11D<sup>(5)</sup> Trouble à la tranquillité publique <a id="art-11d"></a>
 
 <sup>1</sup> Celui qui, par la voix, au moyen d’un instrument ou d’un appareil produisant ou amplifiant des sons, avec un instrument ou un appareil dont le fonctionnement ou la manipulation sont bruyants, ou de quelque autre manière, aura troublé la tranquillité publique, sera puni de l’amende.
 
-silgeneve, 2
-
 <sup>2</sup> Par voie de règlement, le Conseil d’Etat peut interdire des comportements bruyants déterminés, en restreindre l’adoption à certains lieux, jours ou heures, ainsi que les soumettre à des conditions. La violation des dispositions ainsi édictées est punie en application du présent article.
 
-### Art. 11E[^m5] Outrage public à la pudeur <a id="art-11e"></a>
+### Art. 11E<sup>(5)</sup> Outrage public à la pudeur <a id="art-11e"></a>
 
 <sup>1</sup> Sera puni de l’amende celui qui :
 
@@ -127,11 +127,11 @@ silgeneve, 2
 
 <sup>2</sup> Par voie de règlement, le Conseil d’Etat peut autoriser la baignade naturiste en des lieux déterminés, dûment signalés à cette fin.
 
-### Art. 11F[^m5] Refus d’obtempérer <a id="art-11f"></a>
+### Art. 11F<sup>(5)</sup> Refus d’obtempérer <a id="art-11f"></a>
 
 Celui qui n’aura pas obtempéré à une injonction d’un membre de la police ou d’un agent de la police municipale agissant dans le cadre de ses attributions sera puni de l’amende.
 
-### Art. 11G[^m6] Dispositions pénales <a id="art-11g"></a>
+### Art. 11G<sup>(6)</sup> Dispositions pénales <a id="art-11g"></a>
 
 <sup>1</sup> Il est interdit aux mineurs de moins de 16 ans :
 
@@ -164,28 +164,16 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 Les dispositions suivantes s'appliquent à titre de droit cantonal supplétif aux infractions prévues par la législation genevoise :
 
 - a)  les chiffres 1 et 2 des dispositions transitoires de la modification du code pénal suisse du 13 décembre 2002, elle-même modifiée le 24 mars 2006;
-- b)  les articles 45 à 47 de la loi fédérale régissant la condition pénale des mineurs.
+- b)  les articles 45 à 47 de la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003.
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-| E 4 05         L pénale genevoise | 17.11.2006 | 27.01.2007 |
-|---|---|---|
+E 4 05      L pénale genevoise 17.11.2006 27.01.2007 Modifications :
 
-Modifications :
-
-| 1.  n. : 1A, 11A | 30.11.2007 | 29.01.2008 |
-|---|---|---|
-| 2.  a. : 1A | 26.09.2010 | 01.01.2011 |
-| 3.  n. : 1/2, 11B | 14.04.2011 | 16.06.2011 |
-| 4.  n.t. : 2/b | 23.01.2015 | 21.03.2015 |
-| 5.  n. : 11C, 11D, 11E, 11F | 22.09.2017 | 01.01.2018 |
-| 6.  n. : 11G | 01.03.2018 | 19.05.2018 |
-
-silgeneve, 3 silgeneve, 4
-
-[^m1]: 1. n. : 1A, 11A (30.11.2007, 29.01.2008)
-[^m2]: 2. a. : 1A (26.09.2010, 01.01.2011)
-[^m3]: 3. n. : 1/2, 11B (14.04.2011, 16.06.2011)
-[^m4]: 4. n.t. : 2/b (23.01.2015, 21.03.2015)
-[^m5]: 5. n. : 11C, 11D, 11E, 11F (22.09.2017, 01.01.2018)
-[^m6]: 6. n. : 11G (01.03.2018, 19.05.2018)
+- 1. n. : 1A, 11A 30.11.2007 29.01.2008
+- 2. a. : 1A 26.09.2010 01.01.2011
+- 3. n. : 1/2, 11B 14.04.2011 16.06.2011
+- 4. n.t. : 2/b 23.01.2015 21.03.2015
+- 5. n. : 11C, 11D, 11E, 11F 22.09.2017 01.01.2018
+- 6. n. : 11G 01.03.2018 19.05.2018
+- 7. n.t. : 11A 10.12.2021 12.02.2022
