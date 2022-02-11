@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2021-08-31"
+version_date: "2022-02-12"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -1041,7 +1041,7 @@ En cas d’égalité des suffrages, il est procédé à un tirage au sort public
 
 ##### Art. 100<sup>(64)</sup> Second tour <a id="art-100"></a>
 
-<sup>1</sup> Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 3 semaines suivant le premier tour. A titre exceptionnel, si le nombre élevé de candidatures ne permet pas l’organisation du scrutin dans le délai précité, le second tour peut avoir lieu dans les 5 semaines suivant le premier tour.
+<sup>1</sup> Si un second tour de scrutin est nécessaire pour compléter l’élection, il a lieu dans les 3 semaines suivant le premier tour. Si les circonstances le justifient et à titre exceptionnel, le second tour peut avoir lieu au plus tard dans les 5 semaines suivant le premier tour.<sup>(83)</sup>
 
 <sup>2</sup> Dans ce second tour, seuls peuvent déposer une liste les partis politiques, autres associations ou groupements qui ont participé au premier tour.<sup>(65)</sup>
 
@@ -1649,3 +1649,4 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
 | 80. n.t. : 2, 3; a. : 9 | 27.02.2020 19.12.2020 |
 | 81. n. : 89A | 30.04.2021 26.06.2021 |
 | 82. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 31.08.2021 31.08.2021 |
+| 83. n.t. : 100/1 phr. 2 | 09.12.2021 12.02.2022 |
