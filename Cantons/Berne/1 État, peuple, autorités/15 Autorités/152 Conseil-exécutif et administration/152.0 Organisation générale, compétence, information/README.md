@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -27,6 +27,7 @@
 | [152.053.3](152.053.3%20Ordonnance%20de%20Direction%20sur%20les%20droits%20d%27acc%C3%A8s%20aux%20fichiers%20centralis%C3%A9s%20de%20donn%C3%A9es%E2%80%A6%20%28FDP%20OD%20DSE%29.md) | Ordonnance de Direction sur les droits d'accès aux fichiers centralisés de données personnelles délivrés par la Direction de la sécurité | FDP OD DSE | 2022-03-01 | 2022-03-01 ([BE 22-006](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4091/pdf_file)) |
 | [152.053.4](152.053.4%20Ordonnance%20de%20Direction%20sur%20les%20droits%20d%E2%80%99acc%C3%A8s%20aux%20fichiers%20centralis%C3%A9s%20de%20donn%C3%A9es%E2%80%A6%20%28FDP%20OD%20DSSI%29.md) | Ordonnance de Direction sur les droits d’accès aux fichiers centralisés de données personnelles délivrés par la Direction de la santé, des affaires sociales et de l’intégration | FDP OD DSSI | 2022-03-01 | 2022-03-01 ([BE 22-007](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4089/pdf_file)) |
 | [152.053.5](152.053.5%20Ordonnance%20de%20Direction%20sur%20les%20droits%20d%27acc%C3%A8s%20aux%20fichiers%20centralis%C3%A9s%20de%20donn%C3%A9es%E2%80%A6%20%28FDP%20OD%20INC%29.md) | Ordonnance de Direction sur les droits d'accès aux fichiers centralisés de données personnelles délivrés par la Direction de l'instruction publique et de la culture | FDP OD INC | 2022-03-01 | 2022-03-01 ([BE 22-020](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4121/pdf_file)) |
+| [152.053.6](152.053.6%20R%C3%A8glement%20sur%20les%20droits%20d%27acc%C3%A8s%20aux%20fichiers%20centralis%C3%A9s%20de%20donn%C3%A9es%20personnelles%20d%C3%A9livr%C3%A9s%E2%80%A6%20%28FDPR%20JUS%29.md) | Règlement sur les droits d'accès aux fichiers centralisés de données personnelles délivrés par les autorités judiciaires et le Ministère public | FDPR JUS | 2022-03-01 | 2022-03-01 ([BE 22-023](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4105/pdf_file)) |
 | [152.061](152.061%20Ordonnance%20sur%20le%20cr%C3%A9dit%20de%20repr%C3%A9sentation%20du%20Conseil-ex%C3%A9cutif.md) | Ordonnance sur le crédit de représentation du Conseil-exécutif |  | 1998-01-01 | 2021-01-01 ([BE 20-133](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3777/pdf_file)) |
 | [152.072](152.072%20Loi%20portant%20introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20l%27%C3%A9galit%C3%A9%20entre%20femmes%20et%20hommes%20%28LiLEg%29.md) | Loi portant introduction de la loi fédérale sur l'égalité entre femmes et hommes | LiLEg | 2005-07-01 | 2013-06-01 |
 | [152.081](152.081%20Ordonnance%20exploratoire%20sur%20la%20gestion%20des%20donn%C3%A9es%20dans%20le%20projet%20ERP%2C%20%C3%A9tape%201%20%28OE%20donn%C3%A9es%20ERP%29.md) | Ordonnance exploratoire sur la gestion des données dans le projet ERP, étape 1 | OE données ERP | 2020-08-01 | 2021-08-01 |
