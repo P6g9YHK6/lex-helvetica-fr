@@ -3,8 +3,8 @@ sr: "453"
 title: "Loi fédérale du 16 mars 2012 sur la circulation des espèces de faune et de flore protégées (Loi sur les espèces protégées, LCITES)"
 short: "LCITES"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/600"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20220101/fr"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2013/600/20220301/fr"
+version_date: "2022-03-01"
 type: "Loi fédérale"
 adopted: "2012-03-16"
 in_force_since: "2013-10-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Loi sur les espèces protégées, LCITES)
 
-du 16 mars 2012 (Etat le 1<sup>er</sup> janvier 2022)
+du 16 mars 2012 (Etat le 1<sup>er</sup> mars 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -107,16 +107,19 @@ La Confédération veille à l’information du public sur la mise en œuvre de 
 
 ### Art. 9 Interdiction d’importer <a id="art-9"></a>
 
-<sup>1</sup> Le Conseil fédéral peut interdire l’importation de spécimens visés à l’art. 1, al. 2, let. b, s’il dispose d’informations fiables selon lesquelles:
+<sup>1</sup> Le Conseil fédéral peut interdire l’importation de spécimens visés à l’art. 1, al. 2, let. b et c, s’il dispose d’informations fiables selon lesquelles:[^art_9-1]
 
 - a. ils sont prélevés dans la nature de manière illicite ou font l’objet d’un commerce illicite;
 - b. ils sont prélevés dans la nature en des quantités telles ou font l’objet d’un commerce tel que l’espèce est menacée d’extinction.
 
-<sup>2</sup> En cas d’infraction prouvée à la CITES et sur recommandation des organes de la CITES dans lesquels la Suisse est représentée, le DFI peut interdire temporairement l’importation des spécimens suivants:
+<sup>2</sup> En cas d’infraction prouvée à la CITES et sur recommandation des organes de la CITES dans lesquels la Suisse est représentée, l’OSAV peut interdire temporairement l’importation des spécimens suivants:[^art_9-2]
 
 - a. les spécimens de certaines espèces inscrites dans les annexes I à III CITES en provenance de certains pays;
 - b. les spécimens de toutes les espèces inscrites dans les annexes I à III CITES en provenance de certains pays;
 - c. les spécimens de certaines espèces inscrites dans les annexes I à III CITES en provenance de tous les pays.
+
+[^art_9-1]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
+[^art_9-2]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
 
 ### Art. 10 Preuves <a id="art-10"></a>
 
@@ -126,13 +129,27 @@ La Confédération veille à l’information du public sur la mise en œuvre de 
 
 <sup>3</sup> Le DFI règle les modalités. Il peut prévoir des exceptions pour certaines espèces inscrites dans les annexes II et III CITES si les spécimens ont été acquis en Suisse. Les espèces dont les spécimens sont prélevés dans la nature en des quantités telles ou qui font l’objet d’un commerce tel que l’exploitation durable de leurs populations naturelles pourrait être menacée ne peuvent faire l’objet de telles exceptions.
 
-### Art. 11 Obligations des entreprises commerciales <a id="art-11"></a>
+### Art. 11 Obligations des entreprises commerciales et des établissements d’élevage[^art_11-1] <a id="art-11"></a>
 
-<sup>1</sup> Quiconque fait le commerce à titre professionnel de spécimens d’espèces inscrites dans les annexes I à III CITES doit tenir un registre de ces spécimens.
+<sup>1</sup> Quiconque fait, à titre professionnel, le commerce ou l’élevage de spécimens d’espèces inscrites aux annexes I à III CITES doit tenir un registre de ces spécimens.[^art_11-2]
 
 <sup>2</sup> Le DFI règle les modalités. Il peut prévoir des exceptions pour les matières végétales reproduites artificiellement.
 
-<sup>3</sup> Il peut prévoir que les personnes qui font le commerce à titre professionnel de spécimens de certaines espèces inscrites aux annexes I à III CITES ont l’obligation de s’enregistrer.
+<sup>3</sup> Il peut prévoir que les personnes qui font, à titre professionnel, le commerce ou l’élevage de spécimens de certaines espèces inscrites aux annexes I à III CITES ont l’obligation de s’enregistrer.[^art_11-3]
+
+[^art_11-1]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
+[^art_11-2]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
+[^art_11-3]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
+
+### Art. 11*a*[^art_11a-1] Obligation d’informer en cas de vente de spécimens d’espèces protégées <a id="art-11a"></a>
+
+<sup>1</sup> Les personnes qui proposent publiquement à la vente des spécimens d’espèces protégées doivent fournir des informations sur elles-mêmes et sur les spécimens concernés.
+
+<sup>2</sup> Le Conseil fédéral détermine les informations qui doivent être fournies.
+
+<sup>3</sup> Les exploitants de plateformes internet et les éditeurs de publications de la presse écrite veillent à ce que les données fournies soient complètes.
+
+[^art_11a-1]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
 
 ## Section 3 Exécution
 
@@ -158,12 +175,16 @@ La Confédération veille à l’information du public sur la mise en œuvre de 
 
 ### Art. 14 Mesures <a id="art-14"></a>
 
-En cas de contestation, les organes de contrôle prennent une des mesures suivantes:
+<sup>1</sup> En cas de contestation, les organes de contrôle prennent une des mesures suivantes:
 
 - a. libération sous réserve;
 - b. refoulement;
 - c. séquestre;
 - d. confiscation.
+
+<sup>2</sup> Ils peuvent renoncer à prendre une mesure lorsqu’un spécimen fait déjà l’objet d’une mesure prise en vertu de la législation sur les épizooties ou sur les denrées alimentaires.[^art_14-1]
+
+[^art_14-1]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
 
 ### Art. 15 Séquestre <a id="art-15"></a>
 
@@ -172,22 +193,32 @@ En cas de contestation, les organes de contrôle prennent une des mesures suivan
 - a. les spécimens font l’objet d’une contestation et leur libération sous réserve ou leur refoulement n’est pas possible;
 - b. les spécimens font l’objet d’une contestation et leur refoulement n’est pas conciliable avec la protection des animaux;
 - c. les organes de contrôle ont des raisons fondées de soupçonner que les spécimens ont été mis en circulation de manière illicite;
-- d. les spécimens destinés à l’importation, au transit ou à l’exportation ne sont pas accompagnés des autorisations ou certificats nécessaires;
+- d.[^art_15-1] les spécimens destinés à l’importation, au transit ou à l’exportation ne sont pas accompagnés des autorisations ou certificats nécessaires et ne font pas l’objet d’une décision de refoulement;
 - e. les spécimens déclarés ne leur sont pas présentés;
 - f. les spécimens contrôlés à l’intérieur du pays ne sont pas accompagnés des documents valables ou de la preuve qu’ils ont été mis en circulation légalement.
 
-<sup>2</sup> Le Conseil fédéral règle l’entreposage ou l’hébergement des spécimens séquestrés.
+<sup>2</sup> Le Conseil fédéral règle l’entreposage ou l’hébergement des spécimens séquestrés. Il détermine les informations qui doivent être communiquées aux personnes responsables et aux tiers sur l’entreposage ou l’hébergement des spécimens vivants séquestrés.[^art_15-2]
+
+[^art_15-1]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
+[^art_15-2]: Phrase introduite par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
 
 ### Art. 16 Confiscation <a id="art-16"></a>
 
-<sup>1</sup> Les spécimens séquestrés sont confisqués par les organes de contrôle dans les cas suivants:
+<sup>1</sup> Les spécimens d’espèces protégées séquestrés sont confisqués par les organes de contrôle dans les cas suivants:
+
+- a. les documents ou les preuves manquants ne leur sont pas présentés dans le délai imparti;
+- b. les spécimens déclarés ne leur sont pas présentés dans le délai imparti.[^art_16-1]
+
+<sup>1bis</sup> Les organes de contrôle peuvent confisquer des spécimens d’espèces protégées sans les avoir séquestrés au préalable dans les cas suivants:
 
 - a. aucune autorisation ni certificat ne peut être délivré pour l’importation, le transit ou l’exportation de ces spécimens;
-- b. les documents manquants ne sont pas remis ou les preuves manquantes ne sont pas présentées dans le délai imparti;
-- c. les spécimens déclarés ne leur sont pas présentés dans le délai imparti;
-- d. les spécimens sont sans maître.
+- b. les spécimens ont été importés sans autorisation alors que la personne responsable savait manifestement qu’une autorisation était nécessaire;
+- c. les spécimens sont sans maître.[^art_16-2]
 
 <sup>2</sup> Les spécimens confisqués peuvent être renvoyés dans le pays exportateur, conservés, détruits ou aliénés. Le Conseil fédéral règle les modalités.
+
+[^art_16-1]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
+[^art_16-2]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
 
 ### Art. 17 Organisation de l’exécution <a id="art-17"></a>
 
@@ -253,7 +284,12 @@ L’OSAV et les autres organes de contrôle se transmettent les données nécess
 
 <sup>2</sup> L’effet suspensif de l’opposition peut être retiré.
 
-<sup>3</sup> Le délai d’opposition est de 10 jours.
+<sup>3</sup> Le délai d’opposition est de 30 jours.[^art_24-1]
+
+<sup>4</sup> La procédure d’opposition est gratuite, sauf en cas d’opposition téméraire.[^art_24-2]
+
+[^art_24-1]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
+[^art_24-2]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
 
 ### Art. 25 Recours <a id="art-25"></a>
 
@@ -263,23 +299,27 @@ L’OSAV et les autres organes de contrôle se transmettent les données nécess
 
 ## Section 7 Dispositions pénales
 
-### Art. 26 Contraventions et délits <a id="art-26"></a>
+### Art. 26[^art_26-1] Infractions <a id="art-26"></a>
 
-<sup>1</sup> Est puni d’une amende de 40 000 francs au plus quiconque enfreint intentionnellement:
+<sup>1</sup> Est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire quiconque, intentionnellement:
 
-- a. les art. 6, al. 1, 7, al. 1, ou 11, al. 1;
-- b. les dispositions édictées par le Conseil fédéral ou le DFI en application des art. 7, al. 2, 9 ou 11, al. 3, et dont la violation est déclarée punissable.
+- a. enfreint les art. 6, al. 1 (déclaration), 7, al. 1 (autorisation), ou 11, al. 1 (obligation des entreprises commerciales et des établissements d’élevage de tenir un registre des spécimens);
+- b. enfreint les dispositions édictées par le Conseil fédéral, le DFI ou l’OSAV en application des art. 7, al. 2 (autorisation), 9 (interdiction d’importer) ou 11, al. 3 (obligation pour les entreprises commerciales et les établissements d’élevage de s’enregistrer);
+- c. possède, propose à la vente ou cède, à titre gratuit ou onéreux, des spécimens importés sans l’autorisation prévue à l’art. 7, al. 1.
 
-<sup>2</sup> Dans les cas graves, la peine est une peine privative de liberté de trois ans au plus ou une peine pécuniaire. Le cas est grave notamment dans les cas suivants:
+<sup>2</sup> La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire:
 
-- a. l’infraction porte sur une quantité telle de spécimens d’espèces inscrites dans l’annexe I CITES que l’espèce est menacée d’extinction;
-- b. l’infraction est commise par métier ou de manière répétée.
+- a. si l’infraction aux art. 6, al. 1, 7, al. 1 ou 2, et 9, ou celle visée à l’al. 1, let. c, porte sur un grand nombre de spécimens d’espèces inscrites aux annexes I et II CITES;
+- b. si l’infraction est commise par métier;
+- c. si l’auteur agit en qualité d’affilié à une bande formée pour commettre de façon systématique des infractions à la présente loi.
 
-<sup>3</sup> La tentative, la complicité et l’instigation sont punissables.
+<sup>3</sup> Si l’auteur agit par négligence, la peine est une amende de 20 000 francs au plus.
 
-<sup>4</sup> Si l’auteur agit par négligence, la peine est une amende de 20 000 francs au plus.
+<sup>4</sup> Dans les cas de peu de gravité au sens des al. 1 et 3, la peine est l’amende.
 
-<sup>5</sup> Est puni d’une amende quiconque enfreint d’autres dispositions d’exécution édictées par le Conseil fédéral ou le DFI dont la violation est déclarée punissable.
+<sup>5</sup> Est puni d’une amende quiconque enfreint intentionnellement ou par négligence une disposition d’exécution du Conseil fédéral ou du DFI assortie de la menace de la peine prévue au présent alinéa.
+
+[^art_26-1]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1<sup>er</sup> mars 2022 ([RO **2022** 128](https://fedlex.data.admin.ch/eli/oc/2022/128); [FF **2020** 7703](https://fedlex.data.admin.ch/eli/fga/2020/2062)).
 
 ### Art. 27 Poursuite pénale <a id="art-27"></a>
 
