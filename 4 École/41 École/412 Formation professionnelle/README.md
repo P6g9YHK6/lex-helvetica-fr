@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 232](https://img.shields.io/badge/Actes-232-A3261F)
+![Actes: 233](https://img.shields.io/badge/Actes-233-A3261F)
 
 ## Actes
 
@@ -238,5 +238,6 @@
 | [412.106.12](412.106.12%20Ordonnance%20du%20conseil%20de%20la%20HEFP%20concernant%20les%20offres%E2%80%A6%20%28Ordonnance%20sur%20les%20%C3%A9tudes%20%C3%A0%20la%20HEFP%29.md) | Ordonnance du conseil de la HEFP du 22 juin 2010 concernant les offres de formation et les diplômes à la HEFP ainsi que l’admission aux offres de formation (Ordonnance sur les études à la HEFP) |  | 2010-08-01 | 2022-03-01 ([RO 2022 82](https://fedlex.data.admin.ch/eli/oc/2022/82)) |
 | [412.106.141](412.106.141%20Ordonnance%20du%20Conseil%20de%20la%20HEFP%20sur%20le%20personnel%20de%20la%20Haute%E2%80%A6%20%28Ordonnance%20sur%20le%20personnel%20de%20la%20HEFP%29.md) | Ordonnance du Conseil de la HEFP du 29 avril 2021 sur le personnel de la Haute école fédérale en formation professionnelle (Ordonnance sur le personnel de la HEFP) |  | 2022-01-01 | 2022-01-01 ([RO 2021 561](https://fedlex.data.admin.ch/eli/oc/2021/561)) |
 | [412.106.16](412.106.16%20Ordonnance%20du%20conseil%20de%20la%20HEFP%20sur%20les%20%C3%A9moluments%E2%80%A6%20%28Ordonnance%20sur%20les%20%C3%A9moluments%20de%20la%20HEFP%29.md) | Ordonnance du conseil de la HEFP du 17 février 2011 sur les émoluments de la Haute école fédérale en formation professionnelle (Ordonnance sur les émoluments de la HEFP) |  | 2011-08-01 | 2021-08-01 ([RO 2021 406](https://fedlex.data.admin.ch/eli/oc/2021/406)) |
+| [412.106.81](412.106.81%20Ordonnance%20du%20Conseil%20de%20la%20HEFP%20sur%20les%20mesures%20disciplinaires%20%C3%A0%20la%20HEFP%20%28Ordonnance%E2%80%A6.md) | Ordonnance du Conseil de la HEFP du 18 novembre 2021 sur les mesures disciplinaires à la HEFP (Ordonnance sur les mesures disciplinaires à la HEFP) |  | 2022-03-01 | 2022-03-01 ([RO 2022 83](https://fedlex.data.admin.ch/eli/oc/2022/83)) |
 | [412.108.1](412.108.1%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%27information%20dans%20le%20domaine%20de%20la%20formation%20professionnelle%E2%80%A6%20%28OSFPrHE%29.md) | Ordonnance du 15 septembre 2017 sur les systèmes d'information dans le domaine de la formation professionnelle et des hautes écoles (OSFPrHE) | OSFPrHE | 2018-01-01 | 2021-04-01 ([RO 2021 132](https://fedlex.data.admin.ch/eli/oc/2021/132)) |
 | [412.109.3](412.109.3%20Ordonnance%20sur%20les%20%C3%A9moluments%20per%C3%A7us%20dans%20le%20domaine%20du%20Secr%C3%A9tariat%20d%27%C3%89tat%20%C3%A0%20la%20formation%E2%80%A6.md) | Ordonnance du 16 juin 2006 sur les émoluments perçus dans le domaine du Secrétariat d'État à la formation, à la recherche et à l'innovation (Ordonnance sur les émoluments du SEFRI, OEmol-SEFRI) | OEmol-SEFRI | 2006-08-01 | 2017-01-01 ([RO 2016 4569](https://fedlex.data.admin.ch/eli/oc/2016/741)) |
