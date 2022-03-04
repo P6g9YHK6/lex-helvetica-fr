@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 245](https://img.shields.io/badge/Actes-245-A3261F)
+![Actes: 246](https://img.shields.io/badge/Actes-246-A3261F)
 
 ## Domaines
 
@@ -142,6 +142,7 @@
 | [0.142.114.232](0.142.114.232%20Accord%20avec%20le%20Gouvernement%20de%20l%27Inde%20sur%20la%20suppression%20r%C3%A9ciproque%20de%20l%27obligation%20du%20visa%20pour%E2%80%A6%20%282016%29.md) | Accord du 6 octobre 2016 entre le Conseil fédéral suisse et le Gouvernement de l'Inde sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique |  | 2016-12-07 | 2016-12-07 ([RO 2016 4185](https://fedlex.data.admin.ch/eli/oc/2016/700)) |
 | [0.142.114.239](0.142.114.239%20Arrangement%20technique%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20de%20justice%20et%20police%20de%20la%20Suisse%E2%80%A6%20%282016%29.md) | Arrangement technique du 6 octobre 2016 entre le Département fédéral de justice et police de la Suisse et le Ministère des affaires extérieures de l'Inde sur l'identification et le retour des ressortissants indiens et suisses (avec annexes) |  | 2016-10-06 | 2016-10-06 ([RO 2016 4093](https://fedlex.data.admin.ch/eli/oc/2016/678)) |
 | [0.142.114.272](0.142.114.272%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Indon%C3%A9sie%20sur%20la%20suppression%20r%C3%A9ciproque%E2%80%A6%20%282010%29.md) | Accord du 7 juillet 2010 entre le Conseil fédéral suisse et le Gouvernement de la République d'Indonésie sur la suppression réciproque de l'obligation du visa pour les titulaires d'un passeport diplomatique ou de service |  | 2011-04-22 | 2011-04-22 ([RO 2011 1329](https://fedlex.data.admin.ch/eli/oc/2011/204)) |
+| [0.142.114.277](0.142.114.277%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%E2%80%99Indon%C3%A9sie%20relatif%20%C3%A0%20l%E2%80%99%C3%A9change%20de%20jeunes%E2%80%A6%20%282021%29.md) | Accord du 30 novembre 2021 entre le Conseil fédéral suisse et le Gouvernement de la République d’Indonésie relatif à l’échange de jeunes professionnels |  | 2022-03-05 | 2022-03-05 ([RO 2022 94](https://fedlex.data.admin.ch/eli/oc/2022/94)) |
 | [0.142.114.361](0.142.114.361%20Trait%C3%A9%20d%27amiti%C3%A9%20avec%20l%27Empire%20de%20Perse%20%28Iran%29%20%28avec%20prot.%20fin.%29.md) | Traité d'amitié du 25 avril 1934 entre la Confédération suisse et l'Empire de Perse (Iran) (avec prot. fin.) |  | 1935-06-01 | 1935-06-01 ([RO 51 422](https://fedlex.data.admin.ch/eli/oc/51/410_422_506)) |
 | [0.142.114.362](0.142.114.362%20Convention%20d%27%C3%A9tablissement%20avec%20l%27Empire%20de%20Perse%20%28Iran%29.md) | Convention d'établissement du 25 avril 1934 entre la Confédération suisse et l'Empire de Perse (Iran) (avec annexe) |  | 1935-07-02 | 1935-07-02 ([RO 51 427](https://fedlex.data.admin.ch/eli/oc/51/415_427_511)) |
 | [0.142.114.417](0.142.114.417%20Arrangement%20avec%20l%27Irlande%20r%C3%A9glant%20l%27%C3%A9change%20de%20stagiaires%20%281949%29.md) | Arrangement du 14 mars 1949 entre la Suisse et l'Irlande réglant l'échange de stagiaires |  | 1949-03-14 | 1949-03-14 ([RO 1985 1242](https://fedlex.data.admin.ch/eli/oc/1985/1242_1242_1242)) |
