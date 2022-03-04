@@ -4,15 +4,13 @@ nr: "L 2 30"
 title: "Loi sur l’énergie"
 short: "LEn"
 link: "https://www.lexfind.ch/fe/de/tol/31615"
-version_date: "2020-07-04"
+version_date: "2022-03-05"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l’énergie (LEn) 
+# Loi sur l’énergie (LEn) 
 
 du 18 septembre 1986
 
@@ -59,8 +57,6 @@ En collaboration avec les établissements et fondations de droit public, notamme
 <sup>2</sup> Par énergies de réseau, on entend l’énergie amenée à l’usager par les réseaux de transport de gaz, d’électricité ou d'énergie thermique des Services industriels ou d'un autre gestionnaire de réseau.
 
 ### Energie finale
-
-silgeneve, 1
 
 <sup>3</sup> Par énergie finale, on entend l'énergie destinée à la consommation finale après transformation, telle que l'essence à la pompe, les énergies de réseau, le mazout et les pellets de bois.
 
@@ -109,8 +105,6 @@ silgeneve, 1
 - d)  utiliser le potentiel énergétique local renouvelable et les rejets thermiques.
 
 ### Installation de climatisation
-
-silgeneve, 2
 
 <sup>13</sup> On entend par installation de climatisation une installation utilisée pour évacuer des charges thermiques comprenant des machines frigorifiques à compression de vapeur ou à sorption.
 
@@ -177,8 +171,6 @@ Les personnes dont l’autorité compétente s’assure la collaboration doivent
 
 <sup>4</sup> Au moins une fois par législature, la conception générale en matière d’énergie fait l’objet d’un examen et est au besoin adaptée.
 
-silgeneve, 3
-
 <sup>5</sup> A cet effet, le Conseil d’Etat présente au Grand Conseil un rapport qui comprend notamment :
 
 - a)  l’analyse de l’évolution de la situation énergétique du canton durant la période considérée;
@@ -228,7 +220,7 @@ Sur la base d'études, et à titre de recommandation, l'autorité compétente d�
 
 <sup>6</sup> Les propriétaires de bâtiments ou d'installations visés à l'alinéa 3 ainsi que les grands consommateurs visés à l'alinéa 4 sont dispensés de réaliser les mesures prévues s'ils justifient être dans l'incapacité d'établir un plan de leur financement. Cette dispense fait l'objet d'une réévaluation périodique.
 
-<sup>7</sup> L'alinéa 4 ne s'applique pas aux grands consommateurs qui s'engagent, de façon individuelle ou au sein d'un groupe, à atteindre un objectif d'évolution spécifique de leur consommation agréé par l’autorité compétente. silgeneve, 4 Cette dernière peut les dispenser du strict respect de certaines exigences prévues par la présente loi et le règlement, dont la liste figure dans ledit règlement.
+<sup>7</sup> L'alinéa 4 ne s'applique pas aux grands consommateurs qui s'engagent, de façon individuelle ou au sein d'un groupe, à atteindre un objectif d'évolution spécifique de leur consommation agréé par l’autorité compétente. Cette dernière peut les dispenser du strict respect de certaines exigences prévues par la présente loi et le règlement, dont la liste figure dans ledit règlement.
 
 <sup>8</sup> Les grands consommateurs concluent des contrats à la performance pour l'entretien des installations techniques consommatrices d'énergie ou exploitent leurs propres installations selon les principes qui régissent lesdits contrats.
 
@@ -271,8 +263,6 @@ Sur la base d'études, et à titre de recommandation, l'autorité compétente d�
 
 <sup>13</sup> Pour les loyers situés, avant travaux, au-delà des besoins prépondérants de la population, la hausse mentionnée ci-dessus n'excédera pas la baisse prévisible des charges énergétiques du locataire, à laquelle peut être rajouté, si nécessaire, un montant correspondant à la contribution énergétique du locataire qui ne pourra pas dépasser 10 francs par pièce, par mois.
 
-silgeneve, 5
-
 <sup>14</sup> Le Conseil d’Etat détermine une fois l’an le prix moyen du kilojoule, par agent énergétique, utile à la détermination du montant de la baisse prévisible des charges énergétiques dont la méthode de calcul est précisée par voie réglementaire.
 
 #### Art. 15A<sup>(10)</sup> Bonus conjoncturel à l'énergie <a id="art-15a"></a>
@@ -311,8 +301,6 @@ silgeneve, 5
 <sup>7</sup> Dans les bâtiments existants dont la consommation d'eau chaude sanitaire est importante, soit notamment les bâtiments d'habitation, le renouvellement ou la modification d'une installation électrique fixe à résistance de production d'eau chaude sanitaire respectent les prescriptions spécifiques à ce type d'installation fixées par le règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi. Le règlement peut prévoir des exceptions ou des délais de mise en conformité.
 
 <sup>8</sup> Le propriétaire d'une telle installation remet à l'autorité compétente avant le début des travaux une déclaration attestant sa conformité auxdites prescriptions.
-
-silgeneve, 6
 
 #### Art. 15C<sup>(10)</sup> Indice de dépense d'énergie et certificats énergétiques Chaleur  <a id="art-15c"></a>
 
@@ -363,8 +351,6 @@ silgeneve, 6
 
 <sup>5</sup> L'alinéa 1 n'est pas applicable aux installations de secours et aux installations non raccordées au réseau dont la durée de fonctionnement ou d'essais est inférieure à 50 heures par an.
 
-silgeneve, 7
-
 <sup>6</sup> Lorsque l'alinéa 1 n'est pas applicable, le propriétaire de l'installation remet à l'autorité compétente avant le début des travaux une déclaration attestant sa conformité aux prescriptions fixées par le règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi.
 
 #### Art. 16<sup>(10)</sup> Bâtiments et installations des collectivités publiques et des établissements et fondations de droit public, bâtiments réalisés par des tiers, en droit de superficie, sur des terrains appartenant à l’Etat ou à des entités publiques<sup>(14)</sup>  <a id="art-16"></a>
@@ -390,6 +376,30 @@ silgeneve, 7
 
 <sup>7</sup> Le présent article est applicable aux constructions bénéficiant de lois de subventionnement votées par le Grand Conseil.<sup>(14)</sup>
 
+#### Art. 16A<sup>(15)</sup> Enseignes lumineuses extérieures <a id="art-16a"></a>
+
+<sup>1</sup> L’utilisation d’enseignes lumineuses extérieures est limitée durant la nuit dans le but de diminuer la consommation électrique globale du canton.
+
+<sup>2</sup> On entend par enseignes lumineuses extérieures les objets ou panneaux en toiture ou sur des façades qui comportent une inscription à laquelle participe une source lumineuse.
+
+<sup>3</sup> Les enseignes lumineuses extérieures sont éteintes entre 1 heure et 6 heures du matin si l’activité du bâtiment a cessé.
+
+<sup>4</sup> Lorsque les activités du bâtiment se poursuivent au-delà de 1 heure du matin, l’enseigne est éteinte au plus tard une heure après l’arrêt de l’activité.
+
+<sup>5</sup> Le Conseil d’Etat peut prévoir des exceptions, notamment pour les établissements médicaux d’urgence, les services du feu et les lieux éminemment touristiques. Elles sont listées dans le règlement.
+
+#### Art. 16B<sup>(15)</sup> Eclairage nocturne des bâtiments non résidentiels <a id="art-16b"></a>
+
+<sup>1</sup> L’éclairage nocturne des bâtiments non résidentiels est limité dans le but de diminuer la consommation électrique globale du canton.
+
+<sup>2</sup> On entend par éclairage nocturne des bâtiments non résidentiels, l’éclairage électrique visible de l’extérieur et utilisé la nuit par les bâtiments ne contenant pas de logements, tels que les bureaux, établissements publics, hôpitaux, entreprises ou dépôts.
+
+<sup>3</sup> L’éclairage des bâtiments non résidentiels est éteint entre 1 heure et 6 heures du matin si l’activité du bâtiment a cessé.
+
+<sup>4</sup> Lorsque les activités du bâtiment se poursuivent au-delà de 1 heure du matin, l’éclairage est éteint au plus tard une heure après l’arrêt de l’activité.
+
+<sup>5</sup> Le Conseil d’Etat peut prévoir des exceptions, notamment pour les établissements médicaux d’urgence, les services du feu et les lieux éminemment touristiques. Elles sont listées dans le règlement.
+
 #### Art. 17 Récupération et recyclage <a id="art-17"></a>
 
 Le canton et les communes favorisent ou organisent la récupération et le recyclage des déchets en vue d’économiser de l’énergie.
@@ -407,8 +417,6 @@ Le canton et les communes encouragent une consommation d’énergie économe, ra
 <sup>1</sup> En collaboration avec les communes, le canton peut favoriser, par des subventions, des dégrèvements fiscaux ou des prêts, l'utilisation rationnelle de l'énergie et l'utilisation d'énergie renouvelable.<sup>(10)</sup>
 
 <sup>2</sup> La participation financière de l’Etat n’est accordée que si ces mesures ont été approuvées par les organes compétents selon des critères de qualité portant notamment sur les économies réalisables.
-
-silgeneve, 8
 
 #### Art. 21<sup>(10)</sup> Installation productrice de chaleur <a id="art-21"></a>
 
@@ -463,9 +471,6 @@ silgeneve, 8
 <sup>2</sup> L'autorisation peut être accordée si les conditions suivantes sont réunies :
 
 - a)  le besoin de climatisation est démontré conformément à l'alinéa 3 ci-dessous;
-
-silgeneve, 9
-
 - b)  une partie des rejets de chaleur est valorisée conformément à l'article 22C de la présente loi;
 - c)  l'eau de refroidissement est valorisée à sa sortie si l'installation est alimentée par le réseau d'eau potable;
 - d)  l'installation respecte les prescriptions énergétiques définies par le règlement dans les domaines régis par l'article 14, alinéa 1, de la présente loi.
@@ -518,8 +523,6 @@ En outre, certains locaux ne doivent pas être équipés d’un dispositif de r�
 ### Dérogations
 
 <sup>3</sup> Des dérogations à l’alinéa 1 peuvent être consenties par l’autorité compétente lorsqu’il s’agit de bâtiments voués à une démolition prochaine ou lorsque l’installation des dispositifs prévus à l’alinéa 1 heurterait des objectifs de protection du patrimoine.
-
-silgeneve, 10
 
 ### Application facultative
 
@@ -576,8 +579,6 @@ Le propriétaire a l’obligation d’informer au préalable et par écrit les l
 
 <sup>2</sup> Il est tenu compte, dans la fixation du montant de l’amende, du degré de gravité de l’infraction.
 
-silgeneve, 11
-
 <sup>3</sup> Le montant maximum de l’amende est de 20 000 francs lorsqu’une installation ou tout autre ouvrage a été entrepris sans autorisation, mais que les travaux sont conformes aux prescriptions légales.
 
 <sup>4</sup> L’autorité compétente peut faire modifier les installations non conformes à la présente loi. La loi sur les constructions et les installations diverses est réservée.
@@ -608,7 +609,7 @@ Le recours contre les décisions prises en vertu de la présente loi ou de ses d
 
 L 2 30      L sur l’énergie 18.09.1986 07.11.1987 Modifications :
 
-- 1. n.t. : 27 (concrétisation partielle de l’IN 5) 19.12.1986 07.11.1987
+1\. n.t. : 27 (concrétisation partielle de l’IN 5) 19.12.1986 07.11.1987
 
 | 2. n.t. : 4/2 | 14.04.1988 11.06.1988 |
 |---|---|
@@ -624,6 +625,4 @@ L 2 30      L sur l’énergie 18.09.1986 07.11.1987 Modifications :
 | 12. n.t. : 6A/2 | 24.01.2014 04.02.2015 |
 | 13. n.t. : 1/2, 5, 14/2, 16/4, 19 | 23.01.2015 21.03.2015 |
 | 14. n. : (d. : 16/2-6 >> 16/3-7) 16/2; n.t. : 16 (note), 16/1, 16/6 phr. 1 | 28.02.2020 04.07.2020 |
-|  | silgeneve, 12 |
-
-silgeneve, 13
+| 15. n. : 16A, 16B | 11.11.2021 05.03.2022 |
