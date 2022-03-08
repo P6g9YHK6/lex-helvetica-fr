@@ -2,14 +2,13 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [963.11](963.11%20Loi%20sur%20la%20pr%C3%A9vention%20des%20incendies%20et%20des%20dangers%20r%C3%A9sultant%20des%20%C3%A9l%C3%A9ments%20naturels%20%28LPIEN%29.md) | Loi sur la prévention des incendies et des dangers résultant des éléments naturels | LPIEN | 2000-01-01 | 2009-01-01 |
-| [963.11.010420.1](963.11.010420.1%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20suspension%20des%20standards%20de%20s%C3%A9curit%C3%A9%20cantonaux%20en%20mati%C3%A8re%20de%20d%C3%A9fense%E2%80%A6%20%28COVID-19%29.md) | Arrêté relatif à la suspension des standards de sécurité cantonaux en matière de défense contre l'incendie et de secours, de lutte ABC et de secours routier dans le cadre de la lutte contre le coronavirus (COVID-19) |  | 2020-04-02 | 2020-04-02 |
 | [963.11.1](963.11.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20pr%C3%A9vention%20des%20incendies%20et%20des%20dangers%20r%C3%A9sultant%E2%80%A6%20%28RLPIEN%29.md) | Règlement d'application de la loi du 27 mai 1970 sur la prévention des incendies et des dangers résultant des éléments naturels | RLPIEN | 2000-01-01 | 2000-01-01 |
 | [963.11.2](963.11.2%20R%C3%A8glement%20concernant%20les%20prescriptions%20sur%20la%20pr%C3%A9vention%20des%20incendies%20%28RPPI%29.md) | Règlement concernant les prescriptions sur la prévention des incendies | RPPI | 2005-07-01 | 2019-01-01 |
 | [963.11.3](963.11.3%20Arr%C3%AAt%C3%A9%20concernant%20les%20fr%C3%A9quences%20et%20le%20tarif%20des%20frais%20du%20ramonage%20obligatoire%20%28AFTRO%29.md) | Arrêté concernant les fréquences et le tarif des frais du ramonage obligatoire | AFTRO | 2004-10-01 | 2019-03-01 |
