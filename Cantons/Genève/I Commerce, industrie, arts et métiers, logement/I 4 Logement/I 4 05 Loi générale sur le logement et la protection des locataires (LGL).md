@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2022-02-01"
+version_date: "2022-03-19"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -437,7 +437,7 @@ Sur demande du propriétaire, la subvention peut atteindre pendant une première
 
 <sup>3</sup> Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu.
 
-<sup>4</sup> Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre la subvention personnalisée et les prestations transitoires pour les chômeurs âgés.<sup>(50)</sup>
+<sup>4</sup> Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre la subvention personnalisée et les prestations transitoires pour les chômeurs âgés.<sup>(51)</sup>
 
 #### § 2 Régime fiscal<sup>(25)</sup> <a id="art-2-3"></a>
 
@@ -510,14 +510,11 @@ Les plans techniques et financiers, notamment les normes applicables à l’éta
 
 <sup>3</sup> Les taux d’effort sont les suivants :
 
-- a) pour l’occupation d’un logement d’une pièce de plus que
-
-| le nombre de personnes | 21% |
-|---|---|
-| b) pour une occupation supérieure à celle visée à la lettre a | 19% |
-| c) pour une occupation inférieure à celle visée à la lettre a | 23% |
-| d) en cas de sous-occupation au sens de l’article 31C | 29% |
-| e) lorsque le barème de sortie est atteint | 29%<sup>(43)</sup> |
+- a) pour l’occupation d’un logement d’une pièce de plus que le nombre de personnes 21%
+- b) pour une occupation supérieure à celle visée à la lettre a 19%
+- c) pour une occupation inférieure à celle visée à la lettre a 23%
+- d) en cas de sous-occupation au sens de l’article 31C 29%
+- e) lorsque le barème de sortie est atteint 29%<sup>(43)</sup>
 
 #### Accès au logement
 
@@ -567,7 +564,7 @@ Les plans techniques et financiers, notamment les normes applicables à l’éta
 
 <sup>2</sup> Les logements des immeubles visés à l’article 16, catégories 1, 2 et 4, sont destinés aux personnes dont la fortune n’est pas manifestement excessive.<sup>(33)</sup>
 
-<sup>3</sup> Peuvent accéder à un logement soumis à la présente loi les personnes assujetties à l’impôt sur le revenu à Genève et ayant, en principe, résidé à Genève pendant deux années continues dans les cinq dernières années.<sup>(25)</sup>
+<sup>3</sup> Peuvent accéder à un logement soumis à la présente loi les personnes assujetties à l’impôt sur le revenu à Genève et ayant, en principe, résidé à Genève pendant quatre années continues dans les huit dernières années.<sup>(50)</sup>
 
 ##### Art. 31C<sup>(6)</sup> Définitions et cas d’application<sup>(49)</sup> <a id="art-31c"></a>
 
@@ -659,7 +656,7 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 
 <sup>3</sup> Le Conseil d’Etat détermine les conditions auxquelles le locataire a droit à une allocation, ainsi que le calcul de celle-ci.<sup>(23)</sup>
 
-<sup>4</sup> Le cumul entre l’allocation de logement et les prestations complémentaires fédérales et cantonales à l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre l’allocation de logement et les prestations transitoires pour les chômeurs âgés.<sup>(50)</sup>
+<sup>4</sup> Le cumul entre l’allocation de logement et les prestations complémentaires fédérales et cantonales à l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre l’allocation de logement et les prestations transitoires pour les chômeurs âgés.<sup>(51)</sup>
 
 #### Section 2<sup>(18)</sup> Conditions particulières dans les immeubles autres que les HBM, HLM et HCM 
 
@@ -875,4 +872,5 @@ Modifications et commentaires:
 | 47. n.t. : 19 | 24.11.2017 27.01.2018 |
 | 48. n.t. : rectification selon 7C/1, B 2 05 (4/1, 5/1 phr. 1, 5/1d, 5/4) | 03.09.2019 03.09.2019 |
 | 49. n.t. : 31C (note), 31C/1g | 30.10.2020 19.12.2020 |
-| 50. n.t. : 23B/4, 39A/4 | 12.11.2021 01.02.2022 |
+| 50. n.t. : 31B/3 | 02.07.2021 19.03.2022 |
+| 51. n.t. : 23B/4, 39A/4 | 12.11.2021 01.02.2022 |
