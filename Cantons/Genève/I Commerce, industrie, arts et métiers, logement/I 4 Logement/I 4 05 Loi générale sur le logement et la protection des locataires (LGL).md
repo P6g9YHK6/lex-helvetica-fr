@@ -4,7 +4,7 @@ nr: "I 4 05"
 title: "Loi générale sur le logement et la protection des locataires"
 short: "LGL"
 link: "https://www.lexfind.ch/fe/de/tol/31217"
-version_date: "2022-02-01"
+version_date: "2022-03-19"
 type: "Loi"
 in_force_since: "2004-03-20"
 source_format: "pdf"
@@ -437,7 +437,7 @@ Sur demande du propriétaire, la subvention peut atteindre pendant une première
 
 <sup>3</sup> Le cumul entre la subvention personnalisée au logement et l’allocation de logement est exclu.
 
-<sup>4</sup> Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre la subvention personnalisée et les prestations transitoires pour les chômeurs âgés.<sup>(50)</sup>
+<sup>4</sup> Le cumul entre la subvention personnalisée et les prestations complémentaires fédérales et cantonales à l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre la subvention personnalisée et les prestations transitoires pour les chômeurs âgés.<sup>(51)</sup>
 
 #### § 2 Régime fiscal<sup>(25)</sup> <a id="art-2-3"></a>
 
@@ -510,10 +510,7 @@ Les plans techniques et financiers, notamment les normes applicables à l’éta
 
 <sup>3</sup> Les taux d’effort sont les suivants :
 
-- a) pour l’occupation d’un logement d’une pièce de plus que 21%
-
-le nombre de personnes
-
+- a) pour l’occupation d’un logement d’une pièce de plus que le nombre de personnes 21%
 - b) pour une occupation supérieure à celle visée à la lettre a 19%
 - c) pour une occupation inférieure à celle visée à la lettre a 23%
 - d) en cas de sous-occupation au sens de l’article 31C 29%
@@ -567,7 +564,7 @@ le nombre de personnes
 
 <sup>2</sup> Les logements des immeubles visés à l’article 16, catégories 1, 2 et 4, sont destinés aux personnes dont la fortune n’est pas manifestement excessive.<sup>(33)</sup>
 
-<sup>3</sup> Peuvent accéder à un logement soumis à la présente loi les personnes assujetties à l’impôt sur le revenu à Genève et ayant, en principe, résidé à Genève pendant deux années continues dans les cinq dernières années.<sup>(25)</sup>
+<sup>3</sup> Peuvent accéder à un logement soumis à la présente loi les personnes assujetties à l’impôt sur le revenu à Genève et ayant, en principe, résidé à Genève pendant quatre années continues dans les huit dernières années.<sup>(50)</sup>
 
 ##### Art. 31C<sup>(6)</sup> Définitions et cas d’application<sup>(49)</sup> <a id="art-31c"></a>
 
@@ -659,7 +656,7 @@ Le recouvrement des impôts, subventions, créances et amendes prévus par l'art
 
 <sup>3</sup> Le Conseil d’Etat détermine les conditions auxquelles le locataire a droit à une allocation, ainsi que le calcul de celle-ci.<sup>(23)</sup>
 
-<sup>4</sup> Le cumul entre l’allocation de logement et les prestations complémentaires fédérales et cantonales à l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre l’allocation de logement et les prestations transitoires pour les chômeurs âgés.<sup>(50)</sup>
+<sup>4</sup> Le cumul entre l’allocation de logement et les prestations complémentaires fédérales et cantonales à l’assurance-vieillesse, survivants et invalidité est exclu. La même exclusion de cumul s’applique entre l’allocation de logement et les prestations transitoires pour les chômeurs âgés.<sup>(51)</sup>
 
 #### Section 2<sup>(18)</sup> Conditions particulières dans les immeubles autres que les HBM, HLM et HCM 
 
@@ -830,9 +827,9 @@ Modifications et commentaires:
 - 4. n.t. : 51 19.06.1980 01.09.1980
 - 5. n.t. : 35/2 07.05.1981 01.01.1982
 - 6. n. : 31A-31C, (d. : 42/2-7 >> 42/3-8) 25.06.1981 01.08.1981 42/2; n.t. : 16/2, 30, 31
-- 7. n.t. : 37 19.03.1982 15.05.1982
-- 8. n.t. : 29/1, 31/1, 39 24.06.1982 01.01.1983
-- 9. n. : 42/1 phr. 2; 24.03.1983 28.05.1983 n.t. : 23/2, 24/1c, 24/2, 51/5b;
+
+7\. n.t. : 37 19.03.1982 15.05.1982 8. n.t. : 29/1, 31/1, 39 24.06.1982 01.01.1983 9. n. : 42/1 phr. 2; 24.03.1983 28.05.1983 n.t. : 23/2, 24/1c, 24/2, 51/5b;
+
 - a. : 24/3, 51/5c
 
 b. ad 41/1 : est fondé sur l’art. 80A Cst. 10.03.1985 30.03.1985 pour les immeubles propriété privée de l’Etat (cf. a) 10. n. : 26/d, 32A, 37A; n.t. : 27 19.04.1985 01.06.1985 11. n.t. : 23/1a 20.03.1986 24.05.1986 12. n. : 23A 27.11.1986 24.01.1987 c. ad 23A/3 : pour les immeubles édifiés antérieurement à l’entrée en vigueur de l’article 23A, soumis à la présente loi ou à l’une des lois visées à l’article 51, alinéa 2, le Conseil d’Etat peut, sur demande du propriétaire, accorder le bénéfice des nouvelles dispositions, si les circonstances l’exigent. La durée maximum de 20 ans visée à l’article 23A, alinéa 3, se calcule dès la mise de l’immeuble au bénéfice de la loi. 13. n.t. : 42/3-7, 43-44 05.06.1987 01.08.1987 14. n.t. : 23 23.02.1989 22.04.1989 15. n.t. : 42/7 17.01.1991 01.07.1991 16. n.t. : 1/3 21.06.1991 17.08.1991 17. n.t. : 23A 13.09.1991 09.11.1991 18. n. : 31C/1d-e, 39/3, chap. IIIA, 18.06.1992 01.10.1992 section 1 du chap. IIIA, 39A, section 2 du chap. IIIA, 39B-39C; n.t. : 24/1a-b, 30/1, 30/3, 30/5, 31/1, 31/4, 31A/2, 31B, 31C/1a, 31C/2, 37/2, 39/1d, 39/2, 45, 50;
@@ -851,4 +848,4 @@ b. ad 41/1 : est fondé sur l’art. 80A Cst. 10.03.1985 30.03.1985 pour les imm
 
 - a. : section 5 du chap. II
 
-27\. n. : chap. IIIB, 39D-39E; n.t. : 37/3 30.08.2001 27.10.2001 28. n. : section 2 du chap. IIA, 14A-14G 05.10.2001 01.12.2001 29. n. : 10/2h, 11/4; n.t. : 13/1 23.01.2004 20.03.2004 30. n. : 34/4 07.10.2005 10.12.2005 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; 17.02.2006 29.04.2006 n.t. : 14F/1 32. n.t. : 4/3 20.05.2007 19.06.2007 33. n. : 23B/4, 39A/4; 20.05.2007 01.04.2013 n.t. : 30/3, 31/4, 31B/2, 31C/1a 34. n.t. : 15/2 16.12.2007 29.01.2008 35. n.t. : 14B/1, 27 14.03.2008 13.01.2009 36. n.t. : 36 26.06.2008 01.01.2009 37. a. : 51/2h, 51/3 10.10.2008 13.12.2008 38. n. : 2A; n.t. : chap. II, 2 14.05.2009 31.10.2009 39. n.t. : 31C/1a 27.09.2009 01.01.2010 40. n.t. : 35/2, 44/5, 46/1 28.11.2010 01.01.2011 41. n.t. : 35/2 11.10.2012 01.01.2013 42. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2) 43. n.t. : 23B/2, 30/3 05.12.2014 01.04.2015 44. n.t. : 14B/3 23.01.2015 21.03.2015 45. n. : 17/3c; n.t. : 17/1, 17/3a 18.12.2015 05.03.2016 46. n. : 13/3, (d. : 14F/4b-i >> 14F/4d-k) 22.09.2017 01.05.2018 14F/4b, 14F/4c; n.t. : 13/1, 14D/1 phr. 1 47. n.t. : 19 24.11.2017 27.01.2018 48. n.t. : rectification selon 7C/1, B 2 05 (4/1, 03.09.2019 03.09.2019 5/1 phr. 1, 5/1d, 5/4) 49. n.t. : 31C (note), 31C/1g 30.10.2020 19.12.2020 50. n.t. : 23B/4, 39A/4 12.11.2021 01.02.2022
+27\. n. : chap. IIIB, 39D-39E; n.t. : 37/3 30.08.2001 27.10.2001 28. n. : section 2 du chap. IIA, 14A-14G 05.10.2001 01.12.2001 29. n. : 10/2h, 11/4; n.t. : 13/1 23.01.2004 20.03.2004 30. n. : 34/4 07.10.2005 10.12.2005 31. n. : (d. : 14A/2 >> 14A/3) 14A/2, 14G/5; 17.02.2006 29.04.2006 n.t. : 14F/1 32. n.t. : 4/3 20.05.2007 19.06.2007 33. n. : 23B/4, 39A/4; 20.05.2007 01.04.2013 n.t. : 30/3, 31/4, 31B/2, 31C/1a 34. n.t. : 15/2 16.12.2007 29.01.2008 35. n.t. : 14B/1, 27 14.03.2008 13.01.2009 36. n.t. : 36 26.06.2008 01.01.2009 37. a. : 51/2h, 51/3 10.10.2008 13.12.2008 38. n. : 2A; n.t. : chap. II, 2 14.05.2009 31.10.2009 39. n.t. : 31C/1a 27.09.2009 01.01.2010 40. n.t. : 35/2, 44/5, 46/1 28.11.2010 01.01.2011 41. n.t. : 35/2 11.10.2012 01.01.2013 42. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (2A/5, 14D/1c, 14F/1b, 31C/1f, 39D/2) 43. n.t. : 23B/2, 30/3 05.12.2014 01.04.2015 44. n.t. : 14B/3 23.01.2015 21.03.2015 45. n. : 17/3c; n.t. : 17/1, 17/3a 18.12.2015 05.03.2016 46. n. : 13/3, (d. : 14F/4b-i >> 14F/4d-k) 22.09.2017 01.05.2018 14F/4b, 14F/4c; n.t. : 13/1, 14D/1 phr. 1 47. n.t. : 19 24.11.2017 27.01.2018 48. n.t. : rectification selon 7C/1, B 2 05 (4/1, 03.09.2019 03.09.2019 5/1 phr. 1, 5/1d, 5/4) 49. n.t. : 31C (note), 31C/1g 30.10.2020 19.12.2020 50. n.t. : 31B/3 02.07.2021 19.03.2022 51. n.t. : 23B/4, 39A/4 12.11.2021 01.02.2022
