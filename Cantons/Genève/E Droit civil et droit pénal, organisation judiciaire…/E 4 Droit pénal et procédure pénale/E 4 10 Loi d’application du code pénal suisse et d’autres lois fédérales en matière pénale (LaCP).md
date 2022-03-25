@@ -4,15 +4,13 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2021-05-22"
+version_date: "2022-03-26"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale (LaCP) 
+# Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale (LaCP) 
 
 du 27 août 2009
 
@@ -33,7 +31,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - e)  la loi fédérale sur le droit pénal administratif, du 22 mars 1974 (ci-après : DPA);
 - f)   la loi fédérale sur l’entraide internationale en matière pénale, du 20 mars 1981 (ci-après : EIMP);
 - g)  la loi fédérale relative au traité conclu avec les Etats-Unis d’Amérique sur l’entraide judiciaire en matière pénale, du 3 octobre 1975 (ci-après : LTEJUS);
-- h)  la loi fédérale sur la surveillance de la correspondance par poste et télécommunication, du 18 mars 2016 (ci-après : LSCPT);<sup>(16)</sup>
+- h)  la loi fédérale sur la surveillance de la correspondance par poste et télécommunication, du 18 mars 2016 (ci-après : LSCPT);<sup>(17)</sup>
 - i)   la loi fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et sur l’identification de personnes inconnues ou disparues, du 20 juin 2003 (ci-après : LPADN).
 
 <sup>2</sup> Elle complète les dispositions prévues par la loi sur l’organisation judiciaire, du 26 septembre 2010 (ci-après : LOJ).
@@ -56,9 +54,6 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - h)  requérir la prolongation de l’interdiction d’exercer une activité (art. 67, al. 6, phr. 2, CP);<sup>(11)</sup>
 - i)   requérir la prolongation de l’interdiction de contact et de l’interdiction géographique (art. 67b, al. 5, CP);<sup>(11)</sup>
 - j)   requérir l’extension, l’ajout ou le prononcé subséquent d’une interdiction d’exercer une activité, d’une interdiction de contact ou d’une interdiction géographique (art. 67d CP);<sup>(11)</sup>
-
-silgeneve, 1
-
 - k)  requérir la prolongation de l’assistance de probation, la prolongation des règles de conduite et le prononcé de nouvelles règles de conduite (art. 87, al. 3, CP).<sup>(11)</sup>
 
 <sup>2</sup> Le Ministère public est compétent pour présenter le rapport constatant :
@@ -66,7 +61,7 @@ silgeneve, 1
 - a)  l’inobservation d’une interdiction d’exercer une activité, d’une interdiction de contact ou d’une interdiction géographique, ainsi que l’inobservation, l’impossibilité d’exécuter ou l'absence de nécessité de maintenir l’assistance de probation dont ces interdictions sont assorties (art. 67c, al. 7, phr. 1, CP);
 - b)  l’inobservation de l’assistance de probation ou des règles de conduite, l’impossibilité d’exécuter ou l'absence de nécessité de maintenir l’assistance de probation ou les règles de conduite (art. 95, al. 3, CP).<sup>(11)</sup>
 
-<sup>3</sup> Le Ministère public assume les tâches du service de coordination pour le traitement des données enregistrées dans le casier judiciaire (art. 367, al. 5 CP). Il enregistre notamment les jugements et décisions ultérieures de toutes les juridictions.<sup>(16)</sup>
+<sup>3</sup> Le Ministère public assume les tâches du service de coordination pour le traitement des données enregistrées dans le casier judiciaire (art. 367, al. 5 CP). Il enregistre notamment les jugements et décisions ultérieures de toutes les juridictions.<sup>(17)</sup>
 
 #### Art. 3 Tribunal d’application des peines et des mesures <a id="art-3"></a>
 
@@ -94,9 +89,6 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 - t)   examiner si de nouvelles connaissances scientifiques pourraient permettre de traiter l’auteur interné à vie, lui proposer un traitement, lever l’internement à vie et ordonner une mesure thérapeutique institutionnelle (art. 64c, al. 1 à 3 et 5, CP);
 - u)  ordonner la libération conditionnelle de l’exécution de l’internement à vie (art. 64c, al. 4 et 5, CP);
 - v)  ordonner une mesure thérapeutique institutionnelle dont les conditions se réalisent avant ou pendant l’exécution de la peine privative de liberté ou de l’internement et prononcer la suspension de l’exécution du solde de la peine (art. 64b, al. 1, lettre b, et al. 2, et 65, al. 1, CP);
-
-silgeneve, 2
-
 - w)  prolonger l’interdiction d’exercer une activité (art. 67, al. 6, phr. 2, CP);<sup>(11)</sup>
 - wa) prolonger l’interdiction de contact et l’interdiction géographique (art. 67b, al. 5, CP);<sup>(11)</sup>
 - wb) lever l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique, ainsi qu’en limiter la durée ou le contenu (art. 67c, al. 4 à 6, CP);<sup>(11)</sup>
@@ -142,9 +134,6 @@ silgeneve, 2
 <sup>1</sup> Le département compétent (ci-après : département) est l’autorité d’exécution compétente pour :<sup>(11)</sup> a)  fixer au condamné un délai pour le paiement de la peine pécuniaire ou de l’amende, autoriser le paiement par acomptes, prolonger les délais octroyés, exiger le paiement immédiat, demander des sûretés et intenter la poursuite pour dettes (art. 35 et 106, al. 5, CP);
 
 - b) <sup>(11)</sup>
-
-silgeneve, 3
-
 - c)  exprimer son point de vue en cas d’échec de la mise à l’épreuve consécutive à la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle (art. 62a, al. 1, CP);
 - d)  s’agissant du placement dans un établissement ouvert ou de l’octroi d’allégements dans l’exécution, apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, CP, et, lorsqu’il ne peut se prononcer de manière catégorique sur cette question, saisir la commission visée à l’article 4 (art. 75a, al. 1, et art. 90, al. 4bis, CP);<sup>(11)</sup>
 - e)  statuer sur la demande de la victime, de ses proches ou d'un tiers à être informés en matière d'exécution d'une peine ou d'une mesure (art. 92a CP).<sup>(11)</sup>
@@ -152,15 +141,15 @@ silgeneve, 3
 <sup>2</sup> Le département est compétent pour :<sup>(11)</sup> a)  ordonner l’exécution de la peine privative de liberté de substitution (art. 36, al. 1 et 5, et 106, al. 5, CP);
 
 - b) <sup>(11)</sup>
-- c)  statuer sur le report de l'exécution de l'expulsion (art. 66D CP);<sup>(16)</sup>
+- c)  statuer sur le report de l'exécution de l'expulsion (art. 66D CP);<sup>(17)</sup>
 - d)  ordonner l’utilisation d’un appareil technique fixé à l’auteur pour exécuter l’interdiction de contact ou l’interdiction géographique (art. 67b, al. 3, CP);<sup>(11)</sup>
-- da)     ordonner une assistance de probation pour toute la durée de l'interdiction d'exercer une activité, de l'interdiction de contact ou de l'interdiction géographique (art. 67c, al. 7bis CP);<sup>(16)</sup>
+- da)     ordonner une assistance de probation pour toute la durée de l'interdiction d'exercer une activité, de l'interdiction de contact ou de l'interdiction géographique (art. 67c, al. 7bis CP);<sup>(17)</sup>
 - e)  prendre toutes les décisions relatives à l’exécution des peines privatives de liberté et des mesures entraînant une privation de liberté (art. 74 à 91 CP), à l’exclusion des décisions visées aux articles 75, alinéa 6, et 86 à 89 CP;<sup>(11)</sup>
 - f)   fournir l’assistance de probation et rédiger les rapports y relatifs (art. 93 et 95, al. 1, phr. 1, CP);<sup>(11)</sup>
 - g)  contrôler l’observation des règles de conduite et rédiger les rapports y relatifs (art. 94 et 95, al. 1, phr. 1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers dans le jugement ou l’ordonnance pénale;<sup>(11)</sup>
 - h)  contrôler l’exécution de l’interdiction d’exercer une activité, de l’interdiction de contact et de l’interdiction géographique, ainsi que rédiger les rapports y relatifs (art. 95, al. 1, phr. 1, CP), sous réserve de la désignation d’une autre autorité ou d’un tiers dans le jugement ou l’ordonnance pénale;<sup>(11)</sup>
 - i)   faire exécuter les peines et les mesures (art. 372 CP);<sup>(11)</sup>
-- ia) déterminer la nature et la forme du travail d'intérêt général à exécuter (art. 375, al. 2 CP);<sup>(16)</sup>
+- ia) déterminer la nature et la forme du travail d'intérêt général à exécuter (art. 375, al. 2 CP);<sup>(17)</sup>
 - j)   surveiller les associations privées chargées de l’assistance de probation (art. 376, al. 1, phr. 2, CP);<sup>(11)</sup>
 - k)  exploiter les établissements publics d’exécution des peines et des mesures (art. 377, al. 1 et 3, CP);<sup>(11)</sup>
 - l)   surveiller les établissements privés d’exécution des peines et des mesures (art. 379, al. 2, CP);<sup>(11)</sup>
@@ -192,9 +181,6 @@ impose à l’autorité désignée d’obtenir l’approbation de l’entité ad
 - e)  créer ou désigner les établissements publics d’exécution des peines et des mesures (art. 377, al. 1 à 3, CP);
 - f)   édicter les règlements des établissements publics d’exécution des peines et des mesures (art. 377, al. 4, CP);
 - g)  adhérer aux accords intercantonaux sur la création et l’exploitation conjointe d’établissements d’exécution des peines et des mesures (art. 378, al. 1, CP);
-
-silgeneve, 4
-
 - h)  désigner les établissements privés d’exécution des peines et des mesures (art. 379, al. 1, CP);
 - i)   édicter par voie de règlement les dispositions précisant les modalités de participation des condamnés aux frais d’exécution des peines et des mesures (art. 380, al. 3, CP).
 
@@ -256,7 +242,7 @@ En matière de procédure pénale, sont régies par le code de procédure pénal
 
 #### Art. 12 Jonction de procédures <a id="art-12"></a>
 
-silgeneve, 5 La jonction de plusieurs procédures pénales (art. 29 et 30 CPP) a pour effet de proroger la compétence en faveur de la juridiction de jugement habilitée à prononcer la sanction la plus grave.
+La jonction de plusieurs procédures pénales (art. 29 et 30 CPP) a pour effet de proroger la compétence en faveur de la juridiction de jugement habilitée à prononcer la sanction la plus grave.
 
 #### Art. 12A<sup>(11)</sup> Peine d’ensemble <a id="art-12a"></a>
 
@@ -317,8 +303,6 @@ L’assistance de la partie plaignante et des autres participants à la procédu
 
 #### Art. 21 Auditions par le Ministère public <a id="art-21"></a>
 
-silgeneve, 6
-
 <sup>1</sup> Les collaborateurs scientifiques du Ministère public peuvent procéder à des auditions (art. 142, al. 1, phr. 2, CPP).<sup>(11)</sup>
 
 <sup>2</sup> Les collaborateurs scientifiques du Ministère public peuvent assister et participer aux auditions exécutées par les magistrats du Ministère public.<sup>(11)</sup>
@@ -377,8 +361,6 @@ La direction de la procédure est compétente pour ordonner le placement du pré
 
 #### Art. 29 Exécution de la détention <a id="art-29"></a>
 
-silgeneve, 7
-
 <sup>1</sup> Le Conseil d'Etat énonce, par voie de règlement, les droits et les obligations des personnes détenues à titre provisoire ou pour des motifs de sûreté (art. 235, al. 5, CPP).
 
 <sup>2</sup> Il définit les mesures disciplinaires auxquelles ces personnes sont soumises et désigne l’autorité compétente pour les prononcer (art. 235, al. 5, CPP).
@@ -400,15 +382,17 @@ Sont soumis à l'obligation d'annoncer sur-le-champ à la police ou au Ministèr
 
 <sup>1</sup> En cas de surveillance d’une personne appartenant à l’une des catégories professionnelles énumérées aux articles 170 à 173 CPP, le tri des informations qui n’ont pas de rapport avec l’objet de l’enquête ni avec le motif pour lequel la personne concernée est soumise à surveillance est exécuté sous la direction du Tribunal des mesures de contrainte (art. 271, al. 1, phr. 1, et 281, al. 4, CPP).
 
-<sup>2</sup> Il en va de même en cas de surveillance d'autres personnes, dès qu'il est établi que celles-ci communiquent avec l'une des personnes mentionnées aux articles 170 à 173 CPP (art. 271, al. 3, phr. 1 et 281, al. 4 CPP).<sup>(16)</sup>
+<sup>2</sup> Il en va de même en cas de surveillance d'autres personnes, dès qu'il est établi que celles-ci communiquent avec l'une des personnes mentionnées aux articles 170 à 173 CPP (art. 271, al. 3, phr. 1 et 281, al. 4 CPP).<sup>(17)</sup>
 
 ### Chapitre VI Procédure préliminaire
 
 #### Art. 33 Obligation de dénoncer <a id="art-33"></a>
 
-<sup>1</sup> Toute autorité, tout membre d’une autorité, tout fonctionnaire au sens de l’article 110, alinéa 3, du code pénal, et tout officier public acquérant, dans l’exercice de ses fonctions, connaissance d’un crime ou d’un délit poursuivi d’office est tenu d’en aviser sur-le-champ la police ou le Ministère public (art. 302, al. 2, CPP).
+<sup>1</sup> Toute autorité, tout membre d’une autorité, tout fonctionnaire au sens de l’article 110, alinéa 3, CP, et tout officier public acquérant, dans l’exercice de ses fonctions, connaissance d’un crime ou d’un délit poursuivi d’office est tenu d’en aviser sur-le-champ la police ou le Ministère public (art. 302, al. 2, CPP).
 
 <sup>2</sup> Sont exceptées les personnes visées aux articles 168, 169 et 171 CPP, dans les limites définies par ces dispositions. L’article 31 est réservé.<sup>(11)</sup>
+
+<sup>3</sup> Un fonctionnaire est réputé avoir respecté l’obligation de l’alinéa 1 du présent article lorsqu’il a signalé les faits à sa hiérarchie ou à l’entité prévue à cet effet en application de la loi sur la protection des lanceurs d’alerte au sein de l’Etat, du 29 janvier 2021.<sup>(16)</sup>
 
 #### Art. 34 Administration des preuves par le Ministère public <a id="art-34"></a>
 
@@ -433,8 +417,6 @@ Sont soumis à l'obligation d'annoncer sur-le-champ à la police ou au Ministèr
 <sup>2</sup> Elle peut également procéder selon l’alinéa 1 lorsqu’une exemption de peine au titre de l’absence d’intérêt à punir selon l’article 52 CP entre en ligne de compte.
 
 ### Chapitre VII Procédures spéciales
-
-silgeneve, 8
 
 #### Art. 35 Procédure pénale en matière de contraventions <a id="art-35"></a>
 
@@ -495,7 +477,7 @@ Lorsqu’un prévenu irresponsable doit faire l’objet d’une mesure, le Minis
 
 <sup>2</sup> En outre, il est compétent pour :
 
-- a)  édicter l’ordre d’exécution de la peine ou de la mesure (art. 439, al. 2, CPP) : 1° d’office s’agissant de l’exécution d’une peine privative de liberté de substitution (art. 5, al. 2, lettre a), 2° sur injonction du Ministère public dans les autres cas; silgeneve, 9
+- a)  édicter l’ordre d’exécution de la peine ou de la mesure (art. 439, al. 2, CPP) : 1° d’office s’agissant de l’exécution d’une peine privative de liberté de substitution (art. 5, al. 2, lettre a), 2° sur injonction du Ministère public dans les autres cas;
 - b)  arrêter le condamné et lancer un avis de recherche à son encontre (art. 439, al. 4, CPP);
 - c)  examiner si la peine est prescrite (art. 441, al. 2, CPP);
 - d)  recouvrer les prestations financières (art. 442, al. 3, CPP).<sup>(11)</sup>
@@ -550,8 +532,6 @@ Lorsqu’un prévenu irresponsable doit faire l’objet d’une mesure, le Minis
 
 <sup>2</sup> Le juge du Tribunal des mineurs est compétent pour :
 
-silgeneve, 10
-
 - a)  restituer au lésé et remettre au tiers les objets et les valeurs patrimoniales confisqués lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou l’ordonnance de confiscation (art. 70,
 - al. 4, phr. 2, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
 - b)  allouer au lésé le montant de l’amende, les objets et les valeurs patrimoniales confisqués ou le produit de leur réalisation ainsi que les créances compensatrices lorsque ces mesures n’ont pas été ordonnées dans le jugement, l’ordonnance pénale ou l’ordonnance de confiscation (art. 73, al. 3, CP, en relation avec l’art. 1, al. 2, lettre d, DPMin);
@@ -604,8 +584,6 @@ Le Ministère public est compétent pour consentir à une jonction des causes pa
 #### Art. 52 Jugement <a id="art-52"></a>
 
 La loi sur l’organisation judiciaire, du 26 septembre 2010, détermine la juridiction de jugement compétente pour statuer :
-
-silgeneve, 11
 
 - a)  lorsque le département fédéral compétent envisage le prononcé d’une peine ou d’une mesure privative de liberté (art. 21, al. 1, phr. 2, DPA);
 - b)  lorsque la personne touchée par un prononcé pénal de l’administration demande à être jugée par un tribunal (art. 21, al. 2, DPA).
@@ -668,8 +646,6 @@ Le juge du Tribunal des mineurs est compétent pour :
 - h)  statuer sur une demande de mise en liberté provisoire, tant que le dossier n’a pas été transmis au tribunal pour jugement (art. 59, al. 3, DPA).
 
 ## Titre VII Application de la loi fédérale sur l'entraide internationale en matière pénale (EIMP) 
-
-silgeneve, 12
 
 ### Chapitre I Dispositions générales
 
@@ -735,9 +711,6 @@ Le Ministère public est compétent (art. 52, al. 1 et 2, EIMP) pour :
 - a)  notifier à la personne poursuivie le mandat d’arrêt aux fins d’extradition;
 - b)  vérifier si l’identité de la personne poursuivie correspond à celle qui est désignée dans la demande d’extradition;
 - c)  informer la personne poursuivie des conditions de l’extradition et de l’extradition simplifiée;
-
-silgeneve, 13
-
 - d)  informer la personne poursuivie de ses droits de recourir, d’obtenir l’assistance judiciaire et de se faire assister d’un mandataire;
 - e)  entendre brièvement la personne poursuivie sur sa situation personnelle, notamment sur sa nationalité et ses rapports avec l’Etat requérant, ainsi que sur ses objections éventuelles au mandat d’arrêt ou à l’extradition.
 
@@ -802,11 +775,8 @@ Le Ministère public est notamment compétent pour :
 
 La présentation à un Etat étranger d’une demande l’invitant à poursuivre une infraction relevant de la juridiction suisse est requise auprès de l’office fédéral (art. 30, al. 2, EIMP) par :
 
-silgeneve, 14
-
 - a)  le Ministère public;
-
-art. 1 PPMin).
+- b)  le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
 
 #### Section 2 Délégation à la Suisse
 
@@ -863,8 +833,6 @@ La présentation à un Etat étranger d’une demande d’exécution d’une dé
 
 <sup>4</sup> Le code de procédure pénale suisse, du 5 octobre 2007, s'applique à titre de droit cantonal supplétif. La procédure devant le Tribunal des mineurs est régie notamment par les articles 363 à 365 CPP et leurs dispositions cantonales d'application, celle devant la chambre pénale de recours de la Cour de justice, notamment par les articles 379 à 397 CPP.<sup>(11)</sup>
 
-silgeneve, 15
-
 ## Titre VIII Application de la loi fédérale relative au traité conclu avec les Etats- Unis d'Amérique sur l'entraide judiciaire en matière pénale (LTEJUS) 
 
 ### Art. 81 Demandes d’entraide judiciaire <a id="art-81"></a>
@@ -894,7 +862,7 @@ La qualité pour recourir contre le refus de l’office central de présenter un
 
 ## Titre IX Application de la loi fédérale sur la surveillance de la correspondance par poste et télécommunication (LSCPT) 
 
-### Art. 83<sup>(16)</sup> Recherche en cas d’urgence <a id="art-83"></a>
+### Art. 83<sup>(17)</sup> Recherche en cas d’urgence <a id="art-83"></a>
 
 <sup>1</sup> Le Ministère public est compétent pour ordonner une surveillance de la correspondance par poste et télécommunication en dehors d’une procédure pénale, pour retrouver une personne disparue (art. 35 LSCPT).
 
@@ -902,7 +870,7 @@ La qualité pour recourir contre le refus de l’office central de présenter un
 
 <sup>3</sup> La chambre pénale de recours de la Cour de justice connaît des recours. Les articles 379 à 397 CPP s’appliquent à titre de droit cantonal supplétif.
 
-### Art. 83A<sup>(16)</sup> Recherche de personnes condamnées <a id="art-83a"></a>
+### Art. 83A<sup>(17)</sup> Recherche de personnes condamnées <a id="art-83a"></a>
 
 <sup>1</sup> Le Ministère public est compétent pour ordonner une surveillance de la correspondance par poste et télécommunication en dehors d’une procédure pénale, pour retrouver une personne condamnée à une peine privative de liberté ou qui fait l’objet d’une mesure entraînant une privation de liberté (art. 36 LSCPT).
 
@@ -916,11 +884,8 @@ La qualité pour recourir contre le refus de l’office central de présenter un
 
 L’effacement du profil d’ADN d’une personne est approuvé (art. 17, al. 1, LPADN) par :
 
-silgeneve, 16
-
 - a)  le Tribunal des mesures de contrainte;
-
-art. 1 PPMin).
+- b)  le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
 
 ### Art. 85<sup>(1)</sup> Identification de personnes en dehors d’une procédure pénale <a id="art-85"></a>
 
@@ -967,15 +932,13 @@ Les dispositions transitoires des actes normatifs fédéraux mentionnés à l’
 
 Modifications :
 
-- 1. n. : 4/6, 34A, 79/4, 80/4, 86/d; 27.05.2011 27.09.2011 n.t. : 42, 79/3, 80/3, 83, 85;
-- a. : 3/ze, 11/5
-- 2. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69)
+1\. n. : 4/6, 34A, 79/4, 80/4, 86/d; 27.05.2011 27.09.2011 n.t. : 42, 79/3, 80/3, 83, 85;
 
-silgeneve, 17 3. n.t. : 3/j 11.10.2012 01.01.2013 4. n. : 10A 21.02.2013 01.06.2013 5. n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (4/3b, 4/4) 6. n.t. : 25/a 26.04.2013 01.10.2013 7. n.t. : rectification selon 7C/1, B 2 05 03.06.2013 03.06.2013 (49/1) 8. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) 9. n.t. : 26/2 phr. 1 09.09.2014 01.05.2016 10. n. : 5A 04.02.2016 09.04.2016 11. n. : (d. : 2/1h >> 2/1k) 2/1h, 2/1i, 2/1j, 23.09.2016 01.01.2017 3/wa, 3/wb, 3/wc, 3/wd, 5/1e, (d. : 5/2d-k >> 5/2e-l) 5/2d, (d. : 5/2h-l >> 5/2i-m) 5/2h, 12A, 24/3, 33/2, chap. VIA du titre III, 34B, 36A, 39/3, 41A, 43/3, 43/4, 85A; n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41, 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88;
+- a. : 3/ze, 11/5
+
+2\. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) 3. n.t. : 3/j 11.10.2012 01.01.2013 4. n. : 10A 21.02.2013 01.06.2013 5. n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (4/3b, 4/4) 6. n.t. : 25/a 26.04.2013 01.10.2013 7. n.t. : rectification selon 7C/1, B 2 05 03.06.2013 03.06.2013 (49/1) 8. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) 9. n.t. : 26/2 phr. 1 09.09.2014 01.05.2016 10. n. : 5A 04.02.2016 09.04.2016 11. n. : (d. : 2/1h >> 2/1k) 2/1h, 2/1i, 2/1j, 23.09.2016 01.01.2017 3/wa, 3/wb, 3/wc, 3/wd, 5/1e, (d. : 5/2d-k >> 5/2e-l) 5/2d, (d. : 5/2h-l >> 5/2i-m) 5/2h, 12A, 24/3, 33/2, chap. VIA du titre III, 34B, 36A, 39/3, 41A, 43/3, 43/4, 85A; n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41, 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88;
 
 - a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 (d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2; 01.01.2018
 - a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c
 
-12\. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66 phr. 1, 70, 73, 85/2, 85/3) 13. a. : 5A 30.08.2018 24.11.2018 14. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (5A/1, 5A/2) 15. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (63 phr. 1) 16. n. : 2/3, 5/2c, 5/2da, 5/2ia, 32/2, 83A; 26.03.2021 22.05.2021 n.t. : 1/1h, 83
-
-silgeneve, 18
+12\. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66 phr. 1, 70, 73, 85/2, 85/3) 13. a. : 5A 30.08.2018 24.11.2018 14. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (5A/1, 5A/2) 15. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (63 phr. 1) 16. n. : 33/3 29.01.2021 26.03.2022 17. n. : 2/3, 5/2c, 5/2da, 5/2ia, 32/2, 83A; 26.03.2021 22.05.2021 n.t. : 1/1h, 83
