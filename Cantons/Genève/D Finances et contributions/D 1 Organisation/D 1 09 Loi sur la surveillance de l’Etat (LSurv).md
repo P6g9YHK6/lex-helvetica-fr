@@ -4,15 +4,13 @@ nr: "D 1 09"
 title: "Loi sur la surveillance de l’Etat"
 short: "LSurv"
 link: "https://www.lexfind.ch/fe/de/tol/31959"
-version_date: "2019-06-19"
+version_date: "2022-03-26"
 type: "Loi"
 in_force_since: "2014-06-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la surveillance de l’Etat (LSurv) 
+# Loi sur la surveillance de l’Etat (LSurv) 
 
 du 13 mars 2014
 
@@ -62,8 +60,6 @@ Les entités mentionnées dans la présente loi chargées de la surveillance vei
 
 ### Art. 8 Obligation de renseigner et de collaborer <a id="art-8"></a>
 
-silgeneve, 1
-
 <sup>1</sup> Les organes de surveillance sont en droit de demander en tout temps à chaque entité dont la surveillance leur incombe la communication de tout dossier, document, donnée ou renseignement propres à l’exercice de son activité, dans la limite des secrets institués par la loi.
 
 <sup>2</sup> La législation sur la protection des données personnelles est applicable.
@@ -103,10 +99,11 @@ silgeneve, 1
 
 Le service d’audit interne a notamment les compétences suivantes :
 
-- a)  évaluer les processus de gouvernance, de management des risques et de contrôle. Cette évaluation doit porter notamment sur les aspects suivants : 1°  la fiabilité et l’intégrité des informations financières et opérationnelles, 2°  l’efficacité et l’efficience des opérations et des programmes, 3°  la protection des actifs et des informations, 4°  le respect des lois, règlements, règles, procédures et contrats;
+- a)  évaluer les processus de gouvernance, de management des risques et de contrôle. Cette évaluation doit porter notamment sur les aspects suivants : 1° la fiabilité et l’intégrité des informations financières et opérationnelles, 2° l’efficacité et l’efficience des opérations et des programmes, 3° la protection des actifs et des informations, 4° le respect des lois, règlements, règles, procédures et contrats;
 - b)  contrôler les indicateurs de performance des programmes. Dans ce cadre, il vérifie notamment la fiabilité de leur calcul et leur pertinence;
 - c)  formuler des recommandations pour améliorer l’efficacité et l’efficience des systèmes et processus mentionnés aux lettres a et b;
-- d)  rendre compte régulièrement des actions entreprises pour corriger les dysfonctionnements décelés.
+- d)  rendre compte régulièrement des actions entreprises pour corriger les dysfonctionnements décelés;
+- e)  recevoir des signalements des lanceurs d’alerte et instruire les faits au sens de la loi sur la protection des lanceurs d’alerte au sein de l’Etat, du 29 janvier 2021.<sup>(4)</sup>
 
 ### Art. 12 Recours à des experts <a id="art-12"></a>
 
@@ -115,8 +112,6 @@ Le service d’audit interne peut recourir à des collaborations extérieures en
 ### Art. 13 Plan d’audit <a id="art-13"></a>
 
 <sup>1</sup> Le service d’audit interne définit librement ses sujets d’investigation.
-
-silgeneve, 2
 
 <sup>2</sup> Le service d’audit interne doit établir une planification fondée sur les risques afin de définir des priorités cohérentes avec les objectifs de l’organisation.
 
@@ -171,7 +166,7 @@ Les rapports du service d’audit interne sont confidentiels. Ils sont communiqu
 
 ### Art. 19 Suivi des recommandations <a id="art-19"></a>
 
-silgeneve, 3 Le service d’audit interne établit une fois par année un rapport de suivi comportant la liste des rapports qu’il a rendus avec leurs conclusions et recommandations éventuelles ainsi que les suites qui leur ont été données. Les rapports de suivi sont communiqués selon les modalités de l’article 18.
+Le service d’audit interne établit une fois par année un rapport de suivi comportant la liste des rapports qu’il a rendus avec leurs conclusions et recommandations éventuelles ainsi que les suites qui leur ont été données. Les rapports de suivi sont communiqués selon les modalités de l’article 18.
 
 ### Chapitre III<sup>(2)</sup> Cour des comptes
 
@@ -217,9 +212,6 @@ silgeneve, 3 Le service d’audit interne établit une fois par année un rappor
 <sup>1</sup> Les magistrats de la Cour des comptes et les membres du personnel appelés à participer à une mission doivent se récuser :
 
 - a)  si la mission d’audit touche l’un de leurs intérêts personnels;
-
-silgeneve, 4
-
 - b)  s’ils sont parents ou alliés d’un représentant d’une entité contrôlée, en ligne directe ou jusqu’au troisième degré inclusivement en ligne collatérale ou s’ils sont unis par mariage, fiançailles, par partenariat enregistré, ou mènent de fait une vie de couple;
 - c)  s’ils ont eu à se prononcer sur l’objet de la mission d’audit ou d’évaluation en exerçant d’autres fonctions;
 - d)  s’il existe des circonstances de nature à faire suspecter leur partialité.
@@ -277,9 +269,6 @@ silgeneve, 4
 - b)  procéder à des auditions;
 - c)  faire procéder à des expertises;
 - d)  procéder à des auditions de témoins;
-
-silgeneve, 5
-
 - e)  se rendre dans les locaux de l’entité contrôlée pour procéder à des investigations, en avisant celle-ci au préalable, sauf circonstance particulière.
 
 <sup>2</sup> La Cour des comptes informe le Conseil d’Etat, en tant qu’autorité hiérarchique ou de surveillance de l’une des entités mentionnées à l’article 35, de l’ouverture d’une procédure de contrôle au sein de celle-ci. Le cas échéant, elle informe également les entités mentionnées à l’article 15, alinéa 3.
@@ -294,7 +283,7 @@ silgeneve, 5
 
 <sup>4</sup> Les magistrats et les collaborateurs de la Cour des comptes sont soumis au secret de fonction pour toutes les informations dont ils ont connaissance dans l’exercice des missions qui leur sont confiées dans le cadre de la surveillance.
 
-<sup>5</sup> L’autorité habilitée, au sens de l’article 321 du code pénal suisse, à autoriser la divulgation de faits couverts par le secret de fonction est :
+<sup>5</sup> L’autorité habilitée, au sens de l’article 321 du code pénal suisse, du 21 décembre 1937, à autoriser la divulgation de faits couverts par le secret de fonction est :
 
 - a)  pour les magistrats : le collège des magistrats titulaires et suppléants;
 - b)  pour les collaborateurs : le collège des magistrats titulaires.
@@ -337,7 +326,7 @@ La révision des états financiers a pour but d’exprimer une opinion permettan
 
 #### Art. 34<sup>(2)</sup> Rapport de révision <a id="art-34"></a>
 
-silgeneve, 6 Le rapport de révision contient l’opinion du réviseur au sens de l’article 31 et recommande l’approbation des états financiers avec ou sans réserves, ou leur renvoi au Conseil d’Etat. Il est joint aux états financiers publiés et approuvés par le Conseil d’Etat. Les communications écrites complémentaires ne sont pas publiées.
+Le rapport de révision contient l’opinion du réviseur au sens de l’article 31 et recommande l’approbation des états financiers avec ou sans réserves, ou leur renvoi au Conseil d’Etat. Il est joint aux états financiers publiés et approuvés par le Conseil d’Etat. Les communications écrites complémentaires ne sont pas publiées.
 
 ### Section 3<sup>(2)</sup> Contrôle externe et évaluation des politiques publiques
 
@@ -395,13 +384,11 @@ La Cour des comptes ne peut classer sans suite ni sans explication les demandes 
 
 <sup>1</sup> Les mandataires extérieurs et leur personnel sont soumis au secret professionnel pour toutes les informations dont ils ont connaissance dans l’exercice des missions qui leur sont confiées par la Cour des comptes. Ils ne peuvent en aucun cas, lors d’une activité étrangère à leur mandat, faire état de renseignements dont ils ont eu connaissance dans l’exercice de ce mandat.
 
-silgeneve, 7
-
 <sup>2</sup> L’obligation de garder le secret subsiste après la fin du mandat.
 
 <sup>3</sup> L’article 730b, alinéa 2, du code des obligations est applicable au titre de droit cantonal supplétif.
 
-<sup>4</sup> L’autorité supérieure habilitée, au sens de l’article 321 du code pénal suisse, à autoriser la divulgation de faits couverts par le secret professionnel est le collège des magistrats titulaires et suppléants.
+<sup>4</sup> L’autorité supérieure habilitée, au sens de l’article 321 du code pénal suisse, du 21 décembre 1937, à autoriser la divulgation de faits couverts par le secret professionnel est le collège des magistrats titulaires et suppléants.
 
 #### Art. 42 Rapports avant publication <a id="art-42"></a>
 
@@ -444,7 +431,7 @@ silgeneve, 7
 
 <sup>1</sup> L’article 41 est applicable par analogie aux mandataires extérieurs ainsi qu’à leur personnel.<sup>(2)</sup>
 
-<sup>2</sup> L’autorité supérieure habilitée, au sens de l’article 321 du code pénal, à autoriser la divulgation de faits couverts par le secret professionnel est le bureau du Grand Conseil, respectivement le Conseil d’Etat, selon que le mandat de contrôle émane du Grand Conseil ou du Conseil d’Etat.
+<sup>2</sup> L’autorité supérieure habilitée, au sens de l’article 321 du code pénal suisse, du 21 décembre 1937, à autoriser la divulgation de faits couverts par le secret professionnel est le bureau du Grand Conseil, respectivement le Conseil d’Etat, selon que le mandat de contrôle émane du Grand Conseil ou du Conseil d’Etat.
 
 ### Chapitre V<sup>(2)</sup> Comité d’audit
 
@@ -458,7 +445,7 @@ silgeneve, 7
 
 #### Art. 48 Haute surveillance <a id="art-48"></a>
 
-silgeneve, 8 Le Grand Conseil exerce la haute surveillance sur le Conseil d’Etat, l’administration et les institutions cantonales de droit public, ainsi que sur la gestion et l’administration du pouvoir judiciaire et de la Cour des comptes.
+Le Grand Conseil exerce la haute surveillance sur le Conseil d’Etat, l’administration et les institutions cantonales de droit public, ainsi que sur la gestion et l’administration du pouvoir judiciaire et de la Cour des comptes.
 
 ### Chapitre VII<sup>(2)</sup> Dispositions finales et transitoires
 
@@ -489,5 +476,4 @@ Modifications :
 - 2. n. : section 1 du chap. III, section 2 du 23.02.2017 01.05.2017 chap. III, section 3 du chap. III; n.t. : 2/3, 4, 6, 13/4, chap. III, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 45/3, 45/5, 46/1, 47;
 - a. : 10/1f, 13/5, chap. IV (d. : chap. V-VIII >> chap. IV-VII), section 1 du chap. IV, section 2 du chap. IV, 44, 51/4
 - 3. n.t. : rectification selon 7C/1, B 2 05 (2/3) 19.06.2019 19.06.2019
-
-silgeneve, 9
+- 4. n. : 11/e 29.01.2021 26.03.2022

@@ -4,15 +4,13 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2021-03-27"
+version_date: "2022-03-26"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux<sup>(12)</sup> (LPAC) 
+# Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux<sup>(12)</sup> (LPAC) 
 
 du 4 décembre 1997
 
@@ -56,9 +54,7 @@ font l’objet d’une réglementation particulière.
 
 ### Art. 2A<sup>(3)</sup> Principes généraux <a id="art-2a"></a>
 
-<sup>1</sup> Les principes généraux suivants s'appliquent dans l'administration cantonale, les services centraux et les greffes du pouvoir judiciaire, les établissements publics médicaux ainsi qu'à l'Hospice général :<sup>(12)</sup> a)  créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique
-
-silgeneve, 1 personnelle, notamment l’origine, le sexe, l’orientation sexuelle, le handicap ou les particularités physiques, les convictions religieuses ou politiques;
+<sup>1</sup> Les principes généraux suivants s'appliquent dans l'administration cantonale, les services centraux et les greffes du pouvoir judiciaire, les établissements publics médicaux ainsi qu'à l'Hospice général :<sup>(12)</sup> a)  créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique personnelle, notamment l’origine, le sexe, l’orientation sexuelle, le handicap ou les particularités physiques, les convictions religieuses ou politiques;
 
 - b)  veiller à réaliser l’égalité entre femmes et hommes dans les faits;
 - c)  utiliser et développer le potentiel des collaboratrices et des collaborateurs en fonction de leurs aptitudes et de leurs qualifications;
@@ -74,7 +70,15 @@ silgeneve, 1 personnelle, notamment l’origine, le sexe, l’orientation sexuel
 
 <sup>3</sup> Les modalités sont fixées par règlement.
 
-### Art. 2C<sup>(20)</sup> <a id="art-2c"></a>
+### Art. 2C<sup>(32)</sup> Groupe de confiance <a id="art-2c"></a>
+
+<sup>1</sup> Le Conseil d’Etat instaure un groupe de confiance. Après consultation des organisations représentatives du personnel, le Conseil d’Etat désigne son responsable.
+
+<sup>2</sup> Le groupe de confiance s’acquitte de ses tâches en toute indépendance. Il est rattaché administrativement à la chancellerie d’Etat.
+
+<sup>3</sup> Le groupe de confiance est chargé de la mise sur pied et de l’application d’un dispositif de protection de la personnalité en application de l’article 2B. Il l’applique d’office pour le personnel visé à l’article 1, alinéa 1, lettres a à c, f et g, et alinéa 2, lettre a, et peut également le faire pour le personnel d’autres autorités ou institutions qui ont adhéré conventionnellement à son dispositif.
+
+<sup>4</sup> Le groupe de confiance est également chargé de recevoir des signalements de lanceurs d’alerte, d’instruire les faits et de protéger les lanceurs d’alerte et les témoins, conformément à la loi sur la protection des lanceurs d’alerte au sein de l’Etat, du 29 janvier 2021.
 
 ### Art. 3 Fonctions permanentes et non permanentes – Rapports de service <a id="art-3"></a>
 
@@ -119,8 +123,6 @@ Est un fonctionnaire le membre du personnel régulier ainsi nommé pour une dur�
 Est un agent spécialisé le membre du personnel engagé en cette qualité, en raison de ses connaissances particulières et de son expérience, pour accomplir une mission déterminée de durée limitée.
 
 ### Art. 9 Personnel en formation <a id="art-9"></a>
-
-silgeneve, 2
 
 <sup>1</sup> Est un apprenti le membre du personnel engagé en cette qualité pour acquérir une formation professionnelle définie dans un règlement fédéral ou cantonal d’apprentissage.
 
@@ -169,8 +171,6 @@ silgeneve, 2
 <sup>2</sup> Un changement d’affectation ne peut entraîner de diminution de salaire.
 
 <sup>3</sup> Sont réservés les cas individuels de changements d’affectation intervenant comme alternative à la résiliation des rapports de service au sens de l’article 21, alinéa 3.<sup>(9)</sup>
-
-silgeneve, 3
 
 ### Art. 13 Appréciation <a id="art-13"></a>
 
@@ -221,8 +221,6 @@ Aux fins d’améliorer le bon fonctionnement des services et la qualité des pr
 <sup>3</sup> La commission de gestion du pouvoir judiciaire peut déléguer cette compétence au secrétaire général du pouvoir judiciaire.<sup>(12)</sup>
 
 <sup>4</sup> Le conseil d’administration peut déléguer cette compétence à la direction générale de l’établissement.<sup>(12)</sup>
-
-silgeneve, 4
 
 <sup>5</sup> Le Conseil d’Etat peut autoriser la sous-délégation de cette compétence en faveur des services des départements et de la chancellerie d’Etat agissant d’entente avec l’office du personnel de l’Etat pour les membres du personnel n’ayant pas la qualité de fonctionnaire.<sup>(12)</sup>
 
@@ -280,8 +278,6 @@ Il y a motif fondé lorsque la continuation des rapports de service n'est plus c
 
 <sup>5</sup> Aucune indemnité n'est due en cas de transfert du fonctionnaire dans l'administration cantonale, les services centraux et greffes du pouvoir judiciaire, une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevois ou toute autre entité qui se réfère, pour son personnel, à la présente loi.<sup>(12)</sup>
 
-silgeneve, 5
-
 #### Section 3 Autres membres du personnel
 
 ##### Art. 24 Résiliation <a id="art-24"></a>
@@ -333,8 +329,6 @@ silgeneve, 5
 <sup>1</sup> Dans l'attente du résultat d'une enquête administrative ou d'une information pénale, le Conseil d'Etat, la commission de gestion du pouvoir judiciaire ou le conseil d'administration peut, de son propre chef ou à la demande de l'intéressé, suspendre provisoirement un membre du personnel auquel il est reproché une faute de nature à compromettre la confiance ou l'autorité qu'implique l'exercice de sa fonction. Au sein de l'établissement, le président du conseil d'administration peut procéder, à titre provisionnel et sans délai, à la suspension de l'intéressé.<sup>(12)</sup>
 
 <sup>2</sup> Cette décision est notifiée par lettre motivée.
-
-silgeneve, 6
 
 <sup>3</sup> La suspension provisoire peut entraîner la suppression de toute prestation à la charge de l’Etat ou de l’établissement.
 
@@ -394,7 +388,7 @@ Tout membre du personnel peut recourir à la chambre administrative de la Cour d
 
 ### Art. 34 Clause abrogatoire <a id="art-34"></a>
 
-silgeneve, 7 La loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 15 octobre 1987, est abrogée.
+La loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux, du 15 octobre 1987, est abrogée.
 
 ### Art. 35 Entrée en vigueur <a id="art-35"></a>
 
@@ -424,13 +418,5 @@ Modifications :
 - 10. n.t. : 1/4b 13.06.2008 17.03.2009
 - 11. n. : (d. : 3/4 >> 3/6) 3/4-5 25.06.2009 25.08.2009
 - 12. n. : (d. : 1/2-4 >> 1/3-5) 1/2, (d. : 2/3-4 >> 26.06.2009 01.06.2010 2/4-5) 2/3, (d. : 9A/5b >> 9A/5c) 9A/5b, (d. : 11/3-4 >> 11/4-5) 11/3, (d. : 15/3 >> 15/4) 15/3, (d. : 17/3-5 >> 17/4-6) 17/3; n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 27/2, 27/6, 28/1
-- 13. n.t. : 9A/4 27.08.2009 01.01.2011
-- 14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d 17.12.2009 16.02.2010
-- 15. n.t. : 1 18.03.2010 01.06.2010
-- 16. n. : (d. : 25/2 >> 25/3) 25/2 07.05.2010 06.07.2010
-- 17. n.t. : rectification selon 216A/3a, B 1 01 27.05.2010 01.06.2010 (1)
-- 18. n.t. : rectification selon 7C/1, B 2 05 31.08.2010 31.08.2010 (9A/1, 11/1)
 
-silgeneve, 8 19. n.t. : rectification selon 216A/3a, B 1 01 02.09.2010 02.09.2010 (27/2) 20. a. : 2C 28.11.2010 01.01.2011 21. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) 22. n. : 1/1g 18.03.2011 01.01.2012 23. n. : 1/2c 29.08.2013 01.04.2014 24. n.t. : 1/1b 09.09.2014 01.05.2016 25. n.t. : 1/1a 23.01.2015 21.03.2015 26. n.t. : 1/2a 17.09.2015 01.01.2016 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 16.10.2015 19.12.2015 28. n.t. : 1/1c 03.11.2016 01.03.2017 29. n.t. : 1/1e 22.09.2017 01.05.2018 30. n. : 2A/2 26.04.2018 09.03.2019 31. n.t. : 1/1g 28.01.2021 27.03.2021
-
-silgeneve, 9
+13\. n.t. : 9A/4 27.08.2009 01.01.2011 14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d 17.12.2009 16.02.2010 15. n.t. : 1 18.03.2010 01.06.2010 16. n. : (d. : 25/2 >> 25/3) 25/2 07.05.2010 06.07.2010 17. n.t. : rectification selon 216A/3a, B 1 01 27.05.2010 01.06.2010 (1) 18. n.t. : rectification selon 7C/1, B 2 05 31.08.2010 31.08.2010 (9A/1, 11/1) 19. n.t. : rectification selon 216A/3a, B 1 01 02.09.2010 02.09.2010 (27/2) 20. a. : 2C 28.11.2010 01.01.2011 21. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) 22. n. : 1/1g 18.03.2011 01.01.2012 23. n. : 1/2c 29.08.2013 01.04.2014 24. n.t. : 1/1b 09.09.2014 01.05.2016 25. n.t. : 1/1a 23.01.2015 21.03.2015 26. n.t. : 1/2a 17.09.2015 01.01.2016 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 16.10.2015 19.12.2015 28. n.t. : 1/1c 03.11.2016 01.03.2017 29. n.t. : 1/1e 22.09.2017 01.05.2018 30. n. : 2A/2 26.04.2018 09.03.2019 31. n.t. : 1/1g 28.01.2021 27.03.2021 32. n. : 2C 29.01.2021 26.03.2022

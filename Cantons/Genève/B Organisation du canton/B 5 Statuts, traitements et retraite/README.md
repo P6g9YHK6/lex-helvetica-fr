@@ -2,22 +2,24 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [B 5 05](B%205%2005%20Loi%20g%C3%A9n%C3%A9rale%20relative%20au%20personnel%20de%20l%E2%80%99administration%20cantonale%2C%20du%20pouvoir%20judiciaire%E2%80%A6%20%28LPAC%29.md) | Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux | LPAC | 2003-08-01 | 2021-03-27 |
+| [B 5 05](B%205%2005%20Loi%20g%C3%A9n%C3%A9rale%20relative%20au%20personnel%20de%20l%E2%80%99administration%20cantonale%2C%20du%20pouvoir%20judiciaire%E2%80%A6%20%28LPAC%29.md) | Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux | LPAC | 2003-08-01 | 2022-03-26 |
 | [B 5 05.01](B%205%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20g%C3%A9n%C3%A9rale%20relative%20au%20personnel%20de%20l%E2%80%99administration%20cantonale%E2%80%A6%20%28RPAC%29.md) | Règlement d’application de la loi générale relative au personnel de l’administration cantonale et des établissements publics médicaux | RPAC | 2005-07-01 | 2021-10-01 |
 | [B 5 05.03](B%205%2005.03%20R%C3%A8glement%20sur%20les%20cadres%20sup%C3%A9rieurs%20de%20l%E2%80%99administration%20cantonale%20%28RCSAC%29.md) | Règlement sur les cadres supérieurs de l’administration cantonale | RCSAC | 2001-11-22 | 2019-07-24 |
 | [B 5 05.06](B%205%2005.06%20R%C3%A8glement%20sur%20les%20cadres%20interm%C3%A9diaires%20de%20l%E2%80%99administration%20cantonale%20%28RCIAC%29.md) | Règlement sur les cadres intermédiaires de l’administration cantonale | RCIAC | 1988-01-01 | 2010-08-31 |
 | [B 5 05.09](B%205%2005.09%20R%C3%A8glement%20concernant%20les%20prestations%20compl%C3%A9mentaires%20aux%20magistrats%20et%20aux%20membres%20du%20personnel%E2%80%A6%20%28RPPE%29.md) | Règlement concernant les prestations complémentaires aux magistrats et aux membres du personnel de l'Etat en cas d'accidents | RPPE | 1997-10-30 | 2019-09-03 |
-| [B 5 05.10](B%205%2005.10%20R%C3%A8glement%20relatif%20%C3%A0%20la%20protection%20de%20la%20personnalit%C3%A9%20%C3%A0%20l%27Etat%20de%20Gen%C3%A8ve%20%28RPPers%29.md) | Règlement relatif à la protection de la personnalité à l'Etat de Genève | RPPers | 2009-01-01 | 2021-03-27 |
+| [B 5 05.10](B%205%2005.10%20R%C3%A8glement%20relatif%20%C3%A0%20la%20protection%20de%20la%20personnalit%C3%A9%20%C3%A0%20l%27Etat%20de%20Gen%C3%A8ve%20%28RPPers%29.md) | Règlement relatif à la protection de la personnalité à l'Etat de Genève | RPPers | 2009-01-01 | 2022-03-26 |
 | [B 5 05.11](B%205%2005.11%20R%C3%A8glement%20pour%20l%27%C3%A9galit%C3%A9%20et%20la%20pr%C3%A9vention%20des%20discriminations%20en%20raison%20du%20sexe%E2%80%A6%20%28REgal%29.md) | Règlement pour l'égalité et la prévention des discriminations en raison du sexe, de l'orientation sexuelle et de l'identité de genre | REgal | 2017-09-20 | 2019-08-28 |
 | [B 5 05.13](B%205%2005.13%20R%C3%A8glement%20sur%20le%20t%C3%A9l%C3%A9travail%20%28RTt%29.md) | Règlement sur le télétravail | RTt | 2010-07-08 | 2019-07-24 |
 | [B 5 05.15](B%205%2005.15%20R%C3%A8glement%20concernant%20la%20responsabilit%C3%A9%20des%20caissiers%20des%20services%20de%20l%E2%80%99administration%20cantonale%20%28RRCS%29.md) | Règlement concernant la responsabilité des caissiers des services de l’administration cantonale | RRCS | 1994-01-01 | 2017-08-05 |
 | [B 5 05.18](B%205%2005.18%20R%C3%A8glement%20fixant%20le%20statut%20des%20membres%20du%20personnel%20exer%C3%A7ant%20des%20fonctions%20manuelles%20%28RStFM%29.md) | Règlement fixant le statut des membres du personnel exerçant des fonctions manuelles | RStFM | 1998-11-12 | 2018-05-01 |
+| [B 5 07](B%205%2007%20Loi%20sur%20la%20protection%20des%20lanceurs%20d%E2%80%99alerte%20au%20sein%20de%20l%E2%80%99Etat%20%28LPLA%29.md) | Loi sur la protection des lanceurs d’alerte au sein de l’Etat | LPLA | 2022-03-26 | 2022-03-26 |
+| [B 5 07.01](B%205%2007.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20protection%20des%20lanceurs%20d%27alerte%20au%20sein%20de%20l%27Etat%20%28RPLA%29.md) | Règlement d'application de la loi sur la protection des lanceurs d'alerte au sein de l'Etat | RPLA | 2022-03-26 | 2022-03-26 |
 | [B 5 10.04](B%205%2010.04%20R%C3%A8glement%20fixant%20le%20statut%20des%20membres%20du%20corps%20enseignant%20primaire%2C%20secondaire%20et%20tertiaire%20B%20%28RStCE%29.md) | Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B | RStCE | 2005-05-26 | 2021-12-15 |
 | [B 5 10.17](B%205%2010.17%20R%C3%A8glement%20fixant%20le%20statut%20du%20corps%20enseignant%20HES%20de%20l%27unit%C3%A9%20d%C3%A9centralis%C3%A9e%E2%80%A6%20%28RStCE-HES-MNE%29.md) | Règlement fixant le statut du corps enseignant HES de l'unité décentralisée de Neuchâtel de la Haute école de musique - Conservatoire supérieur de musique de Genève | RStCE-HES-MNE | 2009-06-25 | 2018-09-04 |
 | [B 5 15](B%205%2015%20Loi%20concernant%20le%20traitement%20et%20les%20diverses%20prestations%20allou%C3%A9s%20aux%20membres%20du%20personnel%E2%80%A6%20%28LTrait%29.md) | Loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat et des établissements hospitaliers | LTrait | 2005-01-01 | 2018-09-04 |
