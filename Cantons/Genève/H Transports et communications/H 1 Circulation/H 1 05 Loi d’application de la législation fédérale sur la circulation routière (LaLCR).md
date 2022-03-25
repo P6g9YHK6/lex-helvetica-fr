@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2021-11-06"
+version_date: "2022-03-26"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -177,6 +177,10 @@ Les dépanneuses commandées par la police, ainsi que les véhicules d’interve
 ##### Art. 8G<sup>(42)</sup> Accessibilité aux voies de tramway <a id="art-8g"></a>
 
 Les véhicules mentionnés aux articles 8B à 8D de la présente loi, annoncés par des avertisseurs spéciaux, peuvent emprunter les voies de tramway.
+
+##### Art. 8H<sup>(43)</sup> Convoyage et transport de détenus <a id="art-8h"></a>
+
+Les véhicules convoyant ou transportant des détenus sont autorisés à utiliser les voies réservées aux bus, à condition qu’ils transportent effectivement une ou plusieurs personnes détenues.
 
 ## Chapitre III Conducteurs et véhicules
 
@@ -365,4 +369,5 @@ Modifications et commentaire :
 | 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 9, 12/5, 17) | 18.02.2019 18.02.2019 |
 | 40. n.t. : 7B/2, 7B/4 | 12.09.2019 17.10.2020 |
 | 41. n. : 8E, 8F; n.t. : 8A; a. : section 1 du chap. V (d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), 13, 14 (d. : 15-16B >> 13-16) (d. : 20-24 >> 18-22) | 17.01.2020 14.03.2020 |
-| 42. n. : 8G; n.t. : 8D, 8F; | 03.09.2021 06.11.2021 |
+| 42. n. : 8G; n.t. : 8D, 8F | 03.09.2021 06.11.2021 |
+| 43. n. : 8H | 28.01.2022 26.03.2022 |
