@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2021-11-06"
+version_date: "2022-03-26"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -178,6 +178,10 @@ Les dépanneuses commandées par la police, ainsi que les véhicules d’interve
 
 Les véhicules mentionnés aux articles 8B à 8D de la présente loi, annoncés par des avertisseurs spéciaux, peuvent emprunter les voies de tramway.
 
+##### Art. 8H<sup>(43)</sup> Convoyage et transport de détenus <a id="art-8h"></a>
+
+Les véhicules convoyant ou transportant des détenus sont autorisés à utiliser les voies réservées aux bus, à condition qu’ils transportent effectivement une ou plusieurs personnes détenues.
+
 ## Chapitre III Conducteurs et véhicules
 
 ### Art. 9<sup>(29)</sup> Compétence <a id="art-9"></a>
@@ -322,7 +326,44 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 Modifications et commentaire :
 
-a. ad 10 : (autre date d’entrée en vigueur) 18.12.1987 16.05.1988 1. n.t. : 10/a 28.11.1991 25.01.1992 2. n. : 7/2 phr. 3; n.t. : 3-4 01.04.1993 22.05.1993 3. n.t. : dénomination du département (2/1, 28.04.1994 25.06.1994 13) 4. n. : 7A 19.06.1997 23.08.1997 5. n.t. : 12/3 05.11.1998 01.06.1999 6. n. : 6A; a. : chap. VI, 17-19 11.06.1999 01.01.2000 7. n.t. : 12/3 17.03.2000 13.05.2000 8. n. : 9A 14.04.2000 10.06.2000 9. n.t. : 12/1-2 14.04.2000 10.06.2000 10. n. : 12/4-5 17.05.2001 14.07.2001 11. n. : 24; n.t. : 6A, chap. VIII 25.10.2002 01.01.2003 12. n.t. : section 2 du chapitre V, 15-16 29.08.2003 25.10.2003 13. n.t. : rectification selon 7C/1, B 2 05 (2, 28.02.2006 28.02.2006 5, 9, 10, 12, 13) 14. n.t. : 20/1 17.11.2006 27.01.2007 15. n.t. : 4 30.11.2007 01.01.2008 16. n. : chap. VI, 17; n.t. : 6A 18.09.2008 01.01.2009 17. n.t. : 9, 12/3 20.02.2009 01.01.2010 18. n.t. : 10 27.08.2009 01.01.2011 19. n.t. : rectification selon 7C/1, B 2 05 (2/1, 18.05.2010 18.05.2010 5/2, 9, 10/c, 12/5, 13) 20. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (6A/1, chap. VI, 17) 21. n. : (d. : section 3 du chap. II >> section 4 22.03.2012 23.05.2012 du chap. II) section 3 du chap. II, (d. : 7 >> 7C) 7, (d. : 7A >> 7D) 7A, 7B 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 03.09.2012 03.09.2012 9, 12/5, 13) 23. n.t. : rectification selon 7C/1, B 2 05 (17) 04.03.2013 04.03.2013 24. n. : 8A 04.10.2013 30.11.2013 25. n. : 3/2 24.01.2014 22.03.2014 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 15.02.2014 15.02.2014 5/2, 9, 12/5, 13, 17) 27. n. : section 3 du chap. V, 16A, 16B 05.12.2014 07.02.2015 28. n. : 8B, 8C, 8D 16.04.2015 01.08.2015 29. n.t. : 9 27.08.2015 31.10.2015 30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3 28.01.2016 30.03.2016 31. n. : 2/3 18.03.2016 01.01.2017 32. n.t. : rectification selon 7C/1, B 2 05 15.05.2016 15.05.2016 (cons., 1) 33. n.t. : 7B/2, 7C/1 05.06.2016 02.07.2016 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3 23.09.2016 19.11.2016 35. n.t. : rectification selon 216A/3a, B 1 01 13.10.2016 13.10.2016 (7B/2, 7B/3) 36. n. : 11A; n.t. : 11 24.02.2017 29.04.2017 37. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10/1b, 10/2, 12/1) 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3; 21.09.2018 01.01.2019 n.t. : 2/1, 3/1, 4/1, 6;
+- a. ad 10 : (autre date d’entrée en vigueur) 18.12.1987 16.05.1988
+- 1. n.t. : 10/a 28.11.1991 25.01.1992
+- 2. n. : 7/2 phr. 3; n.t. : 3-4 01.04.1993 22.05.1993
+- 3. n.t. : dénomination du département (2/1, 28.04.1994 25.06.1994 13)
+- 4. n. : 7A 19.06.1997 23.08.1997
+- 5. n.t. : 12/3 05.11.1998 01.06.1999
+- 6. n. : 6A; a. : chap. VI, 17-19 11.06.1999 01.01.2000
+- 7. n.t. : 12/3 17.03.2000 13.05.2000
+- 8. n. : 9A 14.04.2000 10.06.2000
+- 9. n.t. : 12/1-2 14.04.2000 10.06.2000
+- 10. n. : 12/4-5 17.05.2001 14.07.2001
+- 11. n. : 24; n.t. : 6A, chap. VIII 25.10.2002 01.01.2003
+- 12. n.t. : section 2 du chapitre V, 15-16 29.08.2003 25.10.2003
+- 13. n.t. : rectification selon 7C/1, B 2 05 (2, 28.02.2006 28.02.2006 5, 9, 10, 12, 13)
+- 14. n.t. : 20/1 17.11.2006 27.01.2007
+- 15. n.t. : 4 30.11.2007 01.01.2008
+- 16. n. : chap. VI, 17; n.t. : 6A 18.09.2008 01.01.2009
+- 17. n.t. : 9, 12/3 20.02.2009 01.01.2010
+- 18. n.t. : 10 27.08.2009 01.01.2011
+- 19. n.t. : rectification selon 7C/1, B 2 05 (2/1, 18.05.2010 18.05.2010 5/2, 9, 10/c, 12/5, 13)
+- 20. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (6A/1, chap. VI, 17)
+- 21. n. : (d. : section 3 du chap. II >> section 4 22.03.2012 23.05.2012 du chap. II) section 3 du chap. II, (d. : 7 >> 7C) 7, (d. : 7A >> 7D) 7A, 7B
+- 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 03.09.2012 03.09.2012 9, 12/5, 13)
+- 23. n.t. : rectification selon 7C/1, B 2 05 (17) 04.03.2013 04.03.2013
+- 24. n. : 8A 04.10.2013 30.11.2013
+- 25. n. : 3/2 24.01.2014 22.03.2014
+- 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 15.02.2014 15.02.2014 5/2, 9, 12/5, 13, 17)
+- 27. n. : section 3 du chap. V, 16A, 16B 05.12.2014 07.02.2015
+- 28. n. : 8B, 8C, 8D 16.04.2015 01.08.2015
+- 29. n.t. : 9 27.08.2015 31.10.2015
+- 30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3 28.01.2016 30.03.2016
+- 31. n. : 2/3 18.03.2016 01.01.2017
+- 32. n.t. : rectification selon 7C/1, B 2 05 15.05.2016 15.05.2016 (cons., 1)
+- 33. n.t. : 7B/2, 7C/1 05.06.2016 02.07.2016
+- 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3 23.09.2016 19.11.2016
+- 35. n.t. : rectification selon 216A/3a, B 1 01 13.10.2016 13.10.2016 (7B/2, 7B/3)
+
+36\. n. : 11A; n.t. : 11 24.02.2017 29.04.2017 37. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10/1b, 10/2, 12/1) 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3; 21.09.2018 01.01.2019 n.t. : 2/1, 3/1, 4/1, 6;
 
 - a. : 2/3
 
@@ -330,4 +371,4 @@ a. ad 10 : (autre date d’entrée en vigueur) 18.12.1987 16.05.1988 1. n.t. : 1
 
 - a. : section 1 du chap. V (d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), 13, 14 (d. : 15-16B >> 13-16) (d. : 20-24 >> 18-22)
 
-42\. n. : 8G; n.t. : 8D, 8F; 03.09.2021 06.11.2021
+42\. n. : 8G; n.t. : 8D, 8F 03.09.2021 06.11.2021 43. n. : 8H 28.01.2022 26.03.2022

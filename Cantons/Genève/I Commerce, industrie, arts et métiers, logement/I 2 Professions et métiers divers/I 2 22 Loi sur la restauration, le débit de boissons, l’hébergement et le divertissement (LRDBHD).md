@@ -4,15 +4,13 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2021-05-22"
+version_date: "2022-03-26"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement (LRDBHD) 
+# Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement (LRDBHD) 
 
 du 19 mars 2015
 
@@ -46,8 +44,6 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi fédérale su
 - f)   les établissements médico-sociaux soumis à la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009, ainsi que les immeubles avec encadrement médico-social destinés aux personnes âgées.
 
 <sup>2</sup> Les producteurs du canton qui vendent exclusivement leur production de boissons fermentées ou non alcooliques issues de récoltes genevoises ne sont pas soumis à la présente loi.<sup>(9)</sup>
-
-silgeneve, 1
 
 <sup>3</sup> Les entreprises visées par le présent article doivent obtenir du département chargé de la régulation du commerce<sup>(3)</sup> (ci-après : département) la constatation selon laquelle elles ne sont pas soumises à son application.
 
@@ -85,8 +81,6 @@ Au sens de la présente loi, on entend par :
 
 - r)  terrasse : espace en plein air, couvert ou fermé, permettant la consommation de boissons ou d'aliments, qui est accessoire à une entreprise et qui se situe sur domaine public ou privé; la terrasse peut être saisonnière ou permanente;
 - s)  prête-nom : comportement, prohibé par la loi, d'une personne physique titulaire du diplôme prévu par la loi, qui est autorisée formellement en tant qu'exploitant d'une entreprise, mais qui n'exerce pas effectivement et à titre personnel les tâches essentielles liées à la bonne marche de l'entreprise, qui sont de fait assurées par un tiers.
-
-silgeneve, 2
 
 #### Art. 4 Compétences Compétences communales  <a id="art-4"></a>
 
@@ -141,8 +135,6 @@ silgeneve, 2
 
 #### Conditions des dérogations
 
-silgeneve, 3
-
 <sup>4</sup> Le Conseil d'Etat fixe par règlement les conditions des dérogations. Ces dérogations doivent être compatibles avec la protection de l'environnement, la tranquillité et la santé publiques, afin d'empêcher les nuisances à l'égard du voisinage. Elles doivent également être compatibles avec la protection des travailleurs.
 
 ### Chapitre II Autorisation d'exploiter une entreprise vouée à la restauration, au débit de boissons et à l'hébergement 
@@ -178,9 +170,7 @@ L’autorisation d’exploiter est délivrée à condition que les locaux de l�
 
 - a)  ne soient pas susceptibles de troubler l’ordre public, la sécurité, l'environnement et la tranquillité publique, du fait notamment de leur construction, de leur aménagement et de leur implantation manifestement inappropriés, à teneur des préavis des autorités compétentes dans les domaines visés à l'article 1, alinéa 4;
 - b)  soient conformes à la vocation de la catégorie à laquelle l’entreprise appartient et contiennent uniquement l'équipement autorisé, tel que défini par le règlement d'exécution;
-- c)  répondent, le cas échéant, aux dispositions particulières prévues par la présente loi et son règlement d’exécution pour certaines catégories d’entreprises. Le règlement peut prévoir en particulier les exigences
-
-silgeneve, 4 minimales en matière d'équipement des dancings et cabarets-dancings, telles qu'un dispositif de lutte contre le bruit et/ou un fumoir. Les exigences peuvent également porter sur la configuration des lieux, la proximité et le type de voisinage, ainsi que sur tout autre élément pertinent.
+- c)  répondent, le cas échéant, aux dispositions particulières prévues par la présente loi et son règlement d’exécution pour certaines catégories d’entreprises. Le règlement peut prévoir en particulier les exigences minimales en matière d'équipement des dancings et cabarets-dancings, telles qu'un dispositif de lutte contre le bruit et/ou un fumoir. Les exigences peuvent également porter sur la configuration des lieux, la proximité et le type de voisinage, ainsi que sur tout autre élément pertinent.
 
 ##### Art. 12 Autorisation à titre précaire <a id="art-12"></a>
 
@@ -234,8 +224,6 @@ Le département peut dispenser de tout ou partie des examens les titulaires d'un
 
 <sup>1</sup> Le département peut confier l'organisation de cours facultatifs aux groupements professionnels intéressés ou à toute autre entité intéressée qu'il juge compétente en la matière.
 
-silgeneve, 5
-
 <sup>2</sup> Il peut réexaminer périodiquement les compétences de ces groupements ou entités, afin d'assurer que les cours facultatifs répondent aux objectifs poursuivis par la présente loi.
 
 <sup>3</sup> Si les cours ne permettent pas d'atteindre ces objectifs, le département peut retirer à ces groupements ou entités le droit d'organiser des cours facultatifs.
@@ -288,8 +276,6 @@ silgeneve, 5
 
 ##### Art. 23 Identification de l'exploitant et du propriétaire de l’entreprise – Rapports entre eux <a id="art-23"></a>
 
-silgeneve, 6
-
 <sup>1</sup> Le propriétaire qui n’entend pas se charger lui-même de l’exploitation de son entreprise est tenu d’annoncer au département la personne à laquelle il la confie.
 
 <sup>2</sup> Tout propriétaire d’entreprise qui recourt à un prête-nom s'expose aux sanctions et mesures prévues par la présente loi.
@@ -340,8 +326,6 @@ Les prix nets des mets et boissons servis par les entreprises doivent être clai
 
 <sup>1</sup> L’exploitant et le personnel des entreprises ont en principe l’obligation de servir toute personne disposée à payer les mets ou boissons qu’elle commande et ayant un comportement approprié à la catégorie et au style de l’établissement.
 
-silgeneve, 7
-
 <sup>2</sup> L’exploitant est libre de limiter le service de mets à certaines heures du temps d’exploitation de son entreprise.
 
 ###### Art. 30 Boissons sans alcool <a id="art-30"></a>
@@ -389,8 +373,6 @@ silgeneve, 7
 <sup>5</sup> L’exploitant est tenu de respecter les conditions relatives à la capacité d’hébergement de son établissement et d'informer le département de toute augmentation ou diminution de cette capacité.
 
 #### Section 3 Autres obligations
-
-silgeneve, 8
 
 ##### Art. 33 Identité des sociétaires <a id="art-33"></a>
 
@@ -450,8 +432,6 @@ Dans son autorisation, le département peut fixer des conditions relatives à l�
 ##### Art. 39 Installation et nombre <a id="art-39"></a>
 
 <sup>1</sup> L’installation de tout appareil de jeux est régie par la loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires, du 27 octobre 1923.
-
-silgeneve, 9
 
 <sup>2</sup> Leur nombre est fixé par le département en fonction de la surface de l’établissement.
 
@@ -515,8 +495,6 @@ Les buvettes accessoires à un établissement de divertissement public prennent 
 
 #### Section 2 Dispositions spécifiques aux salons de jeux et aux fêtes foraines
 
-silgeneve, 10
-
 ##### Art. 50 Salons de jeux <a id="art-50"></a>
 
 Le Conseil d'Etat fixe par règlement l'âge d'admission des mineurs dans les salons de jeux, selon les types de jeux.
@@ -575,16 +553,11 @@ Le Conseil d'Etat fixe par règlement l'âge d'admission des mineurs dans les sa
 
 <sup>3</sup> Les communes peuvent prévoir des émoluments lorsqu’elles autorisent l’exploitation d’un événement de divertissement public ou d’une terrasse.
 
-silgeneve, 11
-
 ### Art. 58 Montant <a id="art-58"></a>
 
 <sup>1</sup> Le montant des émoluments est fixé par le règlement d’exécution de la présente loi dans les limites suivantes :
 
-- a) autorisation d’exploiter et traitement des demandes de changements y relatifs 50 à 1 000 fr.
-
-(articles 8, 47 et 57)
-
+- a) autorisation d’exploiter et traitement des demandes de changements y relatifs (articles 8, 47 et 57) 50 à 1 000 fr.
 - b) autorisation d’animation (article 36) 50 à 150 fr.
 - c) diplôme (article 16) 200 à 600 fr.
 - d) réclamation, opposition ou demande en reconsidération en rapport avec les examens du diplôme 200 à 400 fr.
@@ -635,9 +608,6 @@ Le présent titre a pour but de régler le principe et le montant de la taxe ann
 | restreint | 125 à 1 500 fr. |
 
 - en fonction de la capacité d'hébergement :
-
-silgeneve, 12
-
 - e) hôtels et autres établissements voués à l’hébergement 300 à 5 000 fr.
 
 <sup>2</sup> Les buvettes d'événements et les buvettes associatives ne sont pas soumises à la taxe d'exploitation.
@@ -687,8 +657,6 @@ silgeneve, 12
 ### Art. 64 Mesures en cas de violation de l'interdiction de prête-nom <a id="art-64"></a>
 
 <sup>1</sup> Le département prononce la suspension, pour une durée de 36 mois, de la validité du diplôme dont le titulaire sert de prête-nom pour l'exploitation d'une entreprise.
-
-silgeneve, 13
 
 <sup>2</sup> Le département retire l'autorisation d'exploiter et ordonne la fermeture immédiate de l’entreprise, en application de l'article 61.
 
@@ -743,8 +711,6 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 ### Horaires d’exploitation maximaux
 
-silgeneve, 14
-
 <sup>5</sup> Les cafés-restaurants et bars qui appliquaient l’horaire ordinaire prévu par l’article 18, lettre A, 1<sup>re</sup> phrase, de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, sont soumis à l’horaire d’exploitation maximal prévu par l'article 6, alinéa 1, lettre a, de la présente loi.
 
 <sup>6</sup> Les cafés-restaurants et bars qui bénéficiaient d’une dérogation d’horaire en application de l’article 18, lettre A, 2<sup>e</sup> phrase, de la loi sur la restauration, le débit de boissons et l’hébergement, du 17 décembre 1987, peuvent continuer à l’appliquer durant un délai de 12 mois dès l’entrée en vigueur de la présente loi. A l’issue de ce délai, ladite dérogation perd tout effet, à moins que l’exploitant propriétaire, respectivement l’exploitant et le propriétaire de l’établissement, obtiennent du département une dérogation en application de la présente loi.
@@ -771,18 +737,8 @@ silgeneve, 14
 - b)  requêtes trimestrielles : lorsqu'elles concernent le deuxième trimestre 2020;
 - c)  requêtes annuelles : lorsqu'elles ont été déposées avant la période d'interdiction susmentionnée.
 
-<sup>3</sup> Vu la persistance de l'épidémie du coronavirus en 2021, la taxe annuelle 2021 prélevée auprès des entreprises visées à l'article 59D est supprimée. Les montants versés à ce titre sont restitués aux ayants droit concernés.<sup>(8)</sup>
+<sup>3</sup> La taxe annuelle 2021 et 2022 prélevée auprès des entreprises visées à l’article 59D est supprimée. Les montants versés à ce titre sont restitués aux ayants droit concernés.<sup>(10)</sup>
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur I 2 22 L sur la restauration, le débit de 19.03.2015 01.01.2016 boissons, l’hébergement et le divertissement 
 
-Modifications :
-
-- 1. n. : titre IVA, 59A, 59B, 59C, 59D; 19.03.2015 01.01.2016 n.t. : 14
-- 2. n.t. : 2/1b 01.03.2018 19.05.2018
-- 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 03.09.2019 03.09.2019 59B/1)
-- 4. n.t. : 2/1b 12.09.2019 01.01.2020
-- 5. n.t. : 2°cons. 13.09.2019 13.02.2020
-
-silgeneve, 15 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46 17.01.2020 04.07.2020 7. n. : 71 05.06.2020 05.06.2020 8. n. : 71/3 04.03.2021 04.03.2021 9. n.t. : 2/2 26.03.2021 22.05.2021
-
-silgeneve, 16
+Modifications : 1. n. : titre IVA, 59A, 59B, 59C, 59D; 19.03.2015 01.01.2016 n.t. : 14 2. n.t. : 2/1b 01.03.2018 19.05.2018 3. n.t. : rectification selon 7C/1, B 2 05 (2/3, 03.09.2019 03.09.2019 59B/1) 4. n.t. : 2/1b 12.09.2019 01.01.2020 5. n.t. : 2°cons. 13.09.2019 13.02.2020 6. n.t. : 31/1, 31/2, 31/9, 31/10, 31/11, 46 17.01.2020 04.07.2020 7. n. : 71 05.06.2020 05.06.2020 8. n. : 71/3 04.03.2021 04.03.2021 9. n.t. : 2/2 26.03.2021 22.05.2021 10. n.t. : 71/3 28.01.2022 26.03.2022
