@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [J 1 05](J%201%2005%20Loi%20sur%20l%27inspection%20et%20les%20relations%20du%20travail%20%28LIRT%29.md) | Loi sur l'inspection et les relations du travail | LIRT | 2004-05-15 | 2020-10-31 |
-| [J 1 05.01](J%201%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%27inspection%20et%20les%20relations%20du%20travail%20%28RIRT%29.md) | Règlement d’application de la loi sur l'inspection et les relations du travail | RIRT | 2005-03-03 | 2021-04-23 |
+| [J 1 05.01](J%201%2005.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20sur%20l%27inspection%20et%20les%20relations%20du%20travail%20%28RIRT%29.md) | Règlement d’application de la loi sur l'inspection et les relations du travail | RIRT | 2005-03-03 | 2022-03-26 |
 | [J 1 05.03](J%201%2005.03%20Arr%C3%AAt%C3%A9%20relatif%20au%20salaire%20minimum%20cantonal%20pour%20l%E2%80%99ann%C3%A9e%202022%20%28ArSMC-2022%29.md) | Arrêté relatif au salaire minimum cantonal pour l’année 2022 | ArSMC-2022 | 2020-11-01 | 2022-01-01 |
 | [J 1 15](J%201%2015%20Loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28LCRCT%29.md) | Loi concernant la Chambre des relations collectives de travail | LCRCT | 2004-05-15 | 2016-01-16 |
 | [J 1 15.01](J%201%2015.01%20R%C3%A8glement%20d%E2%80%99application%20de%20la%20loi%20concernant%20la%20Chambre%20des%20relations%20collectives%20de%20travail%20%28RCRCT%29.md) | Règlement d’application de la loi concernant la Chambre des relations collectives de travail | RCRCT | 2005-03-03 | 2021-08-31 |
