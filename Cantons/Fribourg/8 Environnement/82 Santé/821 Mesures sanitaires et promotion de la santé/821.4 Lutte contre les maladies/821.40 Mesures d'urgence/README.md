@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
 
 ## Actes
 
@@ -11,7 +11,6 @@
 | [821.40.11](821.40.11%20Loi%20approuvant%20les%20mesures%20urgentes%20du%20Conseil%20d%27Etat%20visant%20%C3%A0%20surmonter%20l%27%C3%A9pid%C3%A9mie%20de%20COVID-19.md) | Loi approuvant les mesures urgentes du Conseil d'Etat visant à surmonter l'épidémie de COVID-19 |  | 2020-11-06 | 2021-04-01 ([FR 2021_038](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6489/pdf_file)) |
 | [821.40.13](821.40.13%20D%C3%A9cret%20relatif%20au%20plan%20cantonal%20de%20relance%20en%20vue%20de%20contrer%20les%20effets%20de%20la%20crise%20sanitaire%E2%80%A6.md) | Décret relatif au plan cantonal de relance en vue de contrer les effets de la crise sanitaire et économique due au coronavirus dans le canton de Fribourg |  | 2020-11-24 | 2020-11-24 |
 | [821.40.15](821.40.15%20Loi%20autorisant%20la%20participation%20%C3%A0%20distance%20aux%20travaux%20du%20Grand%20Conseil%20pendant%20la%20pand%C3%A9mie%E2%80%A6.md) | Loi autorisant la participation à distance aux travaux du Grand Conseil pendant la pandémie de COVID-19 |  | 2020-05-27 | 2020-11-17 |
-| [821.40.31](821.40.31%20Ordonnance%20relative%20aux%20mesures%20dans%20les%20%C3%A9coles%20pour%20freiner%20la%20propagation%20du%20coronavirus.md) | Ordonnance relative aux mesures dans les écoles pour freiner la propagation du coronavirus |  | 2021-08-17 | 2022-01-01 |
 | [821.40.32](821.40.32%20Ordonnance%20d%27application%20de%20l%27ordonnance%20f%C3%A9d%C3%A9rale%20sur%20l%27att%C3%A9nuation%20des%20cons%C3%A9quences%20%C3%A9conomiques%E2%80%A6.md) | Ordonnance d'application de l'ordonnance fédérale sur l'atténuation des conséquences économiques du coronavirus (COVID-19) dans le secteur de la culture |  | 2020-04-14 | 2022-02-01 |
 | [821.40.35](821.40.35%20Ordonnance%20relative%20aux%20mesures%20du%20plan%20de%20relance%20pour%20contrer%20les%20effets%20du%20coronavirus%20relevant%E2%80%A6.md) | Ordonnance relative aux mesures du plan de relance pour contrer les effets du coronavirus relevant de la Direction de l'instruction publique, de la culture et du sport |  | 2020-11-01 | 2022-01-01 |
 | [821.40.42](821.40.42%20Ordonnance%20d%C3%A9l%C3%A9guant%20aux%20communes%20de%20Corminb%C5%93uf%2C%20Fribourg%2C%20Givisiez%2C%20Granges-Paccot%2C%20Marly%E2%80%A6%20%28COVID-19%29.md) | Ordonnance déléguant aux communes de Corminbœuf, Fribourg, Givisiez, Granges-Paccot, Marly, Matran, Villars-sur-Glâne, Bulle, Morat, Romont, Estavayer et Châtel-Saint-Denis la compétence d'infliger des amendes d'ordre (COVID-19) |  | 2021-03-09 | 2022-02-01 |
