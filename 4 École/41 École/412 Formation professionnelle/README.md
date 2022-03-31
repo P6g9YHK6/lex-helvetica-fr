@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 236](https://img.shields.io/badge/Actes-236-A3261F)
+![Actes: 235](https://img.shields.io/badge/Actes-235-A3261F)
 
 ## Actes
 
@@ -232,7 +232,6 @@
 | [412.103.11](412.103.11%20Ordonnance%20du%20SEFRI%20sur%20l%27examen%20f%C3%A9d%C3%A9ral%20de%20maturit%C3%A9%20professionnelle%20%28OEFMP%29.md) | Ordonnance du SEFRI du 16 novembre 2016 sur l'examen fédéral de maturité professionnelle | OEFMP | 2017-01-01 | 2017-01-01 ([RO 2016 4529](https://fedlex.data.admin.ch/eli/oc/2016/739)) |
 | [412.103.12](412.103.12%20Ordonnance%20du%20SEFRI%20relative%20%C3%A0%20l%E2%80%99examen%20f%C3%A9d%C3%A9ral%20de%20maturit%C3%A9%20professionnelle%20en%202022%20dans%20le%20contexte%E2%80%A6.md) | Ordonnance du SEFRI du 18 mars 2022 relative à l’examen fédéral de maturité professionnelle en 2022 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 examen fédéral de maturité professionnelle 2022) |  | 2022-04-01 | 2022-04-01 ([RO 2022 192](https://fedlex.data.admin.ch/eli/oc/2022/192)) |
 | [412.103.12](412.103.12%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99examen%20f%C3%A9d%C3%A9ral%20de%20maturit%C3%A9%20professionnelle%20en%202021%20dans%20le%20contexte%E2%80%A6.md) | Ordonnance du 12 mars 2021 relative à l’examen fédéral de maturité professionnelle en 2021 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 examen fédéral de maturité professionnelle 2021) |  | 2021-04-01 | 2021-04-01 ([RO 2021 173](https://fedlex.data.admin.ch/eli/oc/2021/173)) |
-| [412.103.2](412.103.2%20Ordonnance%20relative%20aux%20examens%20cantonaux%20de%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20et%20%C3%A0%20la%20promotion%E2%80%A6%20%282021%29.md) | Ordonnance du 12 mars 2021 relative aux examens cantonaux de la maturité professionnelle fédérale et à la promotion en 2021 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 examens cantonaux de maturité professionnelle 2021) |  | 2021-04-01 | - |
 | [412.103.2](412.103.2%20Ordonnance%20relative%20aux%20examens%20cantonaux%20de%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20et%20%C3%A0%20la%20promotion%E2%80%A6.md) | Ordonnance du 18 mars 2022 relative aux examens cantonaux de la maturité professionnelle fédérale et à la promotion en 2022 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 examens cantonaux de maturité professionnelle 2022) |  | 2022-04-01 | 2022-04-01 ([RO 2022 193](https://fedlex.data.admin.ch/eli/oc/2022/193)) |
 | [412.105.1](412.105.1%20Ordonnance%20sur%20le%20cadre%20national%20des%20certifications%20pour%20les%20dipl%C3%B4mes%20de%20la%20formation%E2%80%A6%20%28O-CNC-FPr%29.md) | Ordonnance du 27 août 2014 sur le cadre national des certifications pour les diplômes de la formation professionnelle (O-CNC-FPr) | O-CNC-FPr | 2014-10-01 | 2014-10-01 ([RO 2014 2819](https://fedlex.data.admin.ch/eli/oc/2014/488)) |
 | [412.105.12](412.105.12%20Ordonnance%20du%20SEFRI%20sur%20le%20registre%20des%20dipl%C3%B4mes%20de%20la%20formation%20professionnelle%20class%C3%A9s%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 11 mai 2015 sur le registre des diplômes de la formation professionnelle classés dans le cadre national des certifications pour les diplômes de la formation professionnelle |  | 2015-06-01 | 2022-02-01 ([RO 2021 869](https://fedlex.data.admin.ch/eli/oc/2021/869)) |
