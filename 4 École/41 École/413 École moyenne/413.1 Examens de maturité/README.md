@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -14,5 +14,4 @@
 | [413.141](413.141%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99examen%20compl%C3%A9mentaire%202021%20permettant%20aux%20titulaires%20d%E2%80%99un%20certificat%20f%C3%A9d%C3%A9ral%E2%80%A6.md) | Ordonnance du 12 mars 2021 relative à l’examen complémentaire 2021 permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu au niveau suisse d’être admis aux hautes écoles universitaires dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 examen complémentaire Passerelle 2021) |  | 2021-04-01 | 2021-04-01 ([RO 2021 163](https://fedlex.data.admin.ch/eli/oc/2021/163)) |
 | [413.141](413.141%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99examen%20compl%C3%A9mentaire%202022%20permettant%20aux%20titulaires%20d%E2%80%99un%20certificat%20f%C3%A9d%C3%A9ral%E2%80%A6.md) | Ordonnance du 18 mars 2022 relative à l’examen complémentaire 2022 permettant aux titulaires d’un certificat fédéral de maturité professionnelle ou d’un certificat de maturité spécialisée reconnu au niveau suisse d’être admis aux hautes écoles universitaires dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 examen complémentaire Passerelle 2022) |  | 2022-04-01 | 2022-04-01 ([RO 2022 194](https://fedlex.data.admin.ch/eli/oc/2022/194)) |
 | [413.16](413.16%20Ordonnance%20relative%20aux%20examens%20cantonaux%20de%20la%20maturit%C3%A9%20gymnasiale%20en%202022%20dans%20le%20contexte%E2%80%A6.md) | Ordonnance du 18 mars 2022 relative aux examens cantonaux de la maturité gymnasiale en 2022 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 examens de maturité gymnasiale 2022) |  | 2022-04-01 | 2022-04-01 ([RO 2022 195](https://fedlex.data.admin.ch/eli/oc/2022/195)) |
-| [413.17](413.17%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99examen%20suisse%20de%20maturit%C3%A9%20en%202021%20dans%20le%20contexte%20de%20l%E2%80%99%C3%A9pid%C3%A9mie%20de%20COVID-19%E2%80%A6.md) | Ordonnance du 12 mars 2021 relative à l’examen suisse de maturité en 2021 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 examen suisse de maturité 2021) |  | 2021-04-01 | 2021-04-01 ([RO 2021 160](https://fedlex.data.admin.ch/eli/oc/2021/160)) |
 | [413.17](413.17%20Ordonnance%20relative%20%C3%A0%20l%E2%80%99examen%20suisse%20de%20maturit%C3%A9%20en%202022%20dans%20le%20contexte%20de%20l%E2%80%99%C3%A9pid%C3%A9mie%20de%20COVID-19%E2%80%A6.md) | Ordonnance du 18 mars 2022 relative à l’examen suisse de maturité en 2022 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 examen suisse de maturité 2022) |  | 2022-04-01 | 2022-04-01 ([RO 2022 196](https://fedlex.data.admin.ch/eli/oc/2022/196)) |
