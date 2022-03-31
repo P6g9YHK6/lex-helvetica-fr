@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 235](https://img.shields.io/badge/Actes-235-A3261F)
+![Actes: 234](https://img.shields.io/badge/Actes-234-A3261F)
 
 ## Actes
 
@@ -226,7 +226,6 @@
 | [412.101.222.37](412.101.222.37%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technologue%20en%20reliure%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 juillet 2021 sur la formation professionnelle initiale de technologue en reliure avec certificat fédéral de capacité (CFC) |  | 2022-01-01 | 2022-01-01 ([RO 2021 457](https://fedlex.data.admin.ch/eli/oc/2021/457)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2014-03-04 ([RO 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.243](412.101.243%20Ordonnance%20du%20SEFRI%20relative%20aux%20proc%C3%A9dures%20de%20qualification%20de%20la%20formation%20professionnelle%E2%80%A6.md) | Ordonnance du SEFRI du 18 mars 2022 relative aux procédures de qualification de la formation professionnelle initiale en 2022 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 procédures de qualification formation professionnelle initiale 2022) |  | 2022-04-01 | 2022-04-01 ([RO 2022 191](https://fedlex.data.admin.ch/eli/oc/2022/191)) |
-| [412.101.243](412.101.243%20Ordonnance%20relative%20aux%20proc%C3%A9dures%20de%20qualification%20de%20la%20formation%20professionnelle%20initiale%20en%202021%E2%80%A6.md) | Ordonnance du 12 mars 2021relative aux procédures de qualification de la formation professionnelle initiale en 2021 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 procédures de qualification formation professionnelle initiale 2021) |  | 2021-04-01 | 2021-04-19 ([RO 2021 221](https://fedlex.data.admin.ch/eli/oc/2021/221)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20pour%20les%20%C3%A9coles%20sup%C3%A9rieures%20%28OCM%20ES%29.md) | Ordonnance du DEFR du 11 septembre 2017 concernant les conditions minimales pour les écoles supérieures  (OCM ES) | OCM ES | 2017-11-01 | 2021-12-01 ([RO 2021 678](https://fedlex.data.admin.ch/eli/oc/2021/678)) |
 | [412.103.1](412.103.1%20Ordonnance%20sur%20la%20maturit%C3%A9%20professionnelle%20f%C3%A9d%C3%A9rale%20%28OMPr%29.md) | Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr) | OMPr | 2009-08-01 | 2016-08-23 ([RO 2016 2965](https://fedlex.data.admin.ch/eli/oc/2016/497)) |
 | [412.103.11](412.103.11%20Ordonnance%20du%20SEFRI%20sur%20l%27examen%20f%C3%A9d%C3%A9ral%20de%20maturit%C3%A9%20professionnelle%20%28OEFMP%29.md) | Ordonnance du SEFRI du 16 novembre 2016 sur l'examen fédéral de maturité professionnelle | OEFMP | 2017-01-01 | 2017-01-01 ([RO 2016 4529](https://fedlex.data.admin.ch/eli/oc/2016/739)) |
