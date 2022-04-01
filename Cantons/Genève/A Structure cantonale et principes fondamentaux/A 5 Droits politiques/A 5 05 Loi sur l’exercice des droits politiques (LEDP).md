@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2022-02-12"
+version_date: "2022-04-02"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -81,7 +81,7 @@ Sont radiés d’office des rôles électoraux :
 
 #### Art. 12<sup>(9)</sup> Consultation <a id="art-12"></a>
 
-Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations<sup>(61)</sup>, soit auprès des mairies.
+Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations <sup>(61)</sup>, soit auprès des mairies.
 
 #### Art. 13<sup>(9)</sup> Réclamations <a id="art-13"></a>
 
@@ -525,29 +525,45 @@ Le vote ne peut être exercé que par l’utilisation :
 - c)  du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique;<sup>(66)</sup>
 - d)  du bulletin électronique spécifique aux élections pour le vote électronique.<sup>(72)</sup>
 
-#### Art. 57<sup>(38)</sup> Manière d’exprimer sa volonté <a id="art-57"></a>
+#### Art. 57<sup>(84)</sup> Manière d’exprimer sa volonté <a id="art-57"></a>
 
-<sup>1</sup> Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune des questions posées.
+<sup>1</sup> Lors d’une votation, les titulaires des droits politiques expriment leur volonté en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune des questions posées.
 
-<sup>2</sup> Lorsque deux lois de contenu incompatible modifiant la même loi sont votées par le Grand Conseil lors de la même session, qu’elles font toutes deux l’objet d’un référendum et qu’elles sont soumises en votation lors de la même opération électorale, l’électeur doit au surplus indiquer sa préférence pour l’une ou l’autre des deux lois en répondant à la question subsidiaire. Pour ce faire, il doit cocher, sur le bulletin ou le bulletin électronique, la case correspondant à la loi qu’il choisit.<sup>(76)</sup>
+<sup>2</sup> Lorsque deux lois de contenu incompatible modifiant la même loi sont votées par le Grand Conseil lors de la même session, qu’elles font toutes deux l’objet d’un référendum et qu’elles sont soumises en votation lors de la même opération électorale, les titulaires des droits politiques indiquent au surplus leur préférence pour l’une ou l’autre des deux lois en répondant à la question subsidiaire. Pour ce faire, elles ou ils cochent, sur le bulletin ou le bulletin électronique, la case correspondant à la loi qu’elles ou ils choisissent.
 
-<sup>3</sup> Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée.<sup>(76)</sup>
+<sup>3</sup> Lors d’un vote sur une initiative et un contreprojet, les titulaires des droits politiques expriment au surplus leur volonté en cochant, sur le bulletin ou le bulletin électronique, la case « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée.
 
 #### Assainissement financier
 
-<sup>4</sup> Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 66 de la constitution de la République et canton de Genève, du 14 octobre 2012, l’électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée.<sup>(76)</sup>
+<sup>4</sup> Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 66 de la constitution de la République et canton de Genève, du 14 octobre 2012, les titulaires des droits politiques expriment leur volonté en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée.
 
-##### Art. 58 Choix des candidats <a id="art-58"></a>
+#### Vote blanc
 
-<sup>1</sup> L’électeur ne peut porter son choix que sur les candidats dont les noms figurent sur une liste régulièrement déposée.
+<sup>5</sup> Les titulaires des droits politiques peuvent également voter blanc, en cochant soit les deux cases soit aucune des cases, tel que prévu aux alinéas 1 à 4.
 
-<sup>2</sup> Lors d'une élection avec dépouillement par lecture électronique, l'électeur doit exprimer ses choix exclusivement en cochant les cases en regard du candidat choisi ou des candidats choisis.<sup>(66)</sup>
+<sup>6</sup> Les règles de l’article 65A, alinéas 3 à 5, de la présente loi s’appliquent aux cas visés à l’alinéa 5.
+
+##### Art. 58 Choix des personnes candidates<sup>(84)</sup> <a id="art-58"></a>
+
+<sup>1</sup> Les titulaires des droits politiques ne peuvent porter leur choix que sur les personnes candidates dont les noms figurent sur une liste régulièrement déposée.<sup>(84)</sup>
+
+<sup>2</sup> Lors d’une élection avec dépouillement par lecture électronique, les titulaires des droits politiques expriment leurs choix en cochant les cases en regard de la personne candidate choisie ou des personnes candidates choisies.<sup>(84)</sup>
 
 #### Absence de liste
 
 <sup>3</sup> Si aucune candidature n’a été déposée pour l’élection à une fonction, le Conseil d’Etat fixe une élection complémentaire à la majorité relative pour repourvoir les postes vacants.<sup>(66)</sup>
 
 <sup>4</sup> Si aucune candidature n’est déposée lors de cette élection complémentaire, le Conseil d’Etat fixe les modalités d’élection ou de désignation.<sup>(66)</sup>
+
+#### Vote blanc
+
+<sup>5</sup> Les titulaires des droits politiques peuvent également voter blanc :
+
+- a)  lors d’une élection proportionnelle autre que l’élection au Conseil national, en n’indiquant pas au moins le nom d’une personne candidate ou d’une liste;
+- b)  lors d’une élection majoritaire sans bulletin officiel avec dépouillement par lecture électronique, en n’indiquant pas au moins le nom d’une personne candidate;
+- c)  en cas de bulletin officiel spécifique au dépouillement par lecture électronique, en ne cochant aucune des cases, tel que prévu à l’alinéa 2.<sup>(84)</sup>
+
+<sup>6</sup> Les règles de l’article 65A, alinéas 1, 2 et 4, de la présente loi s’appliquent aux cas visés à l’alinéa 5.<sup>(84)</sup>
 
 ##### Art. 59<sup>(46)</sup> Vote au local <a id="art-59"></a>
 
@@ -1558,7 +1574,9 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
 
-a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
+- a. approuvée par le Conseil fédéral le 17.03.1993
+
+Modifications :
 
 | 1. n.t. : 2/d | 16.09.1983 01.01.1984 |
 |---|---|
@@ -1613,14 +1631,8 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
 | 50. n.t. : 9 | 11.10.2012 01.01.2013 |
 | 51. n. : 57/3, 65A/3d | 13.12.2012 09.02.2013 |
 | 52. n. : 30A, 30B; n.t. : 30 | 25.01.2013 23.03.2013 |
-| 53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A; n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, 65A/4, 86A, 89, 92/1, 95, 96, 101, 102, | 21.03.2013 01.06.2013 |
-
-103/1, 115, 120/1, 121/1, 121/2, 141, 168, § 3 de la section 2 du chap. III du titre II, 171;
-
-- a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 112, 113, 114, 118, 143, 173
-
+| 53. n. : 2, 85A, 92A, 92B, 93/3, 99/4, 100A; n.t. : 5°cons., chap. I du titre I, 1, 3, 5, 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1, 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4, 65A/4, 86A, 89, 92/1, 95, 96, 101, 102, 103/1, 115, 120/1, 121/1, 121/2, 141, 168, § 3 de la section 2 du chap. III du titre II, 171; a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la section 2 du chap. II du titre II, 107, 108, 109, 110, 111, 112, 113, 114, 118, 143, 173 | 21.03.2013 01.06.2013 |
 | 54. n.t. : 119/2 | 21.03.2013 18.05.2013 |
-|---|---|
 | 55. n.t. : 24/6 | 21.03.2013 01.06.2013 |
 | 56. n.t. : 66/3 | 28.06.2013 28.09.2013 |
 | 57. n. : 116A, 193 | 04.10.2013 30.11.2013 |
@@ -1639,8 +1651,14 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
 | 70. n. : (d. : 53/2-3 >> 53/3-4) 53/2 | 29.01.2016 30.03.2016 |
 | 71. n. : (d. : 85A/3-4 >> 85A/4-5) 85A/3; n.t. : 85A/1, 85A/2 | 01.09.2016 05.11.2016 |
 | 72. n. : 14, 56/d, 60A, 60B, 60C, 60D, 164/5, 193/6; n.t. : 3°cons., 4°cons., 4/2, 4/3, 13/2, 17/2, 24/4 phr. 1, 24/5 phr. 1, 52, 54, 60, 62/4, 89/4, 100A/2, 192; a. : 188/2 (d. : 188/3 >> 188/2) | 04.11.2016 14.01.2017 |
-| 73. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 123/4, 127A, 193/7, 193/8; n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140; a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138 | 25.11.2016 28.01.2017 |
+| 73. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 123/4, 127A, 193/7, 193/8; | 25.11.2016 28.01.2017 |
+
+n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140;
+
+- a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
+
 | 74. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 89/4; n.t. : 89/1 | 01.03.2018 28.04.2018 |
+|---|---|
 | 75. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 04.09.2018 04.09.2018 |
 | 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 94/2-3 >> 94/3-4) 94/2 | 31.01.2019 09.02.2019 |
 | 77. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 14.05.2019 14.05.2019 |
@@ -1650,3 +1668,4 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications :
 | 81. n. : 89A | 30.04.2021 26.06.2021 |
 | 82. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 31.08.2021 31.08.2021 |
 | 83. n.t. : 100/1 phr. 2 | 09.12.2021 12.02.2022 |
+| 84. n. : 58/5, 58/6; n.t. : 57, 58 (note), 58/1, 58/2 | 28.01.2022 02.04.2022 |
