@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2022-02-12"
+version_date: "2022-04-02"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -81,7 +81,7 @@ Sont radiés d’office des rôles électoraux :
 
 #### Art. 12<sup>(9)</sup> Consultation <a id="art-12"></a>
 
-Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations<sup>(61)</sup>, soit auprès des mairies.
+Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations <sup>(61)</sup>, soit auprès des mairies.
 
 #### Art. 13<sup>(9)</sup> Réclamations <a id="art-13"></a>
 
@@ -525,29 +525,45 @@ Le vote ne peut être exercé que par l’utilisation :
 - c)  du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique;<sup>(66)</sup>
 - d)  du bulletin électronique spécifique aux élections pour le vote électronique.<sup>(72)</sup>
 
-#### Art. 57<sup>(38)</sup> Manière d’exprimer sa volonté <a id="art-57"></a>
+#### Art. 57<sup>(84)</sup> Manière d’exprimer sa volonté <a id="art-57"></a>
 
-<sup>1</sup> Lors d'une votation, l'électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune des questions posées.
+<sup>1</sup> Lors d’une votation, les titulaires des droits politiques expriment leur volonté en cochant, sur le bulletin ou le bulletin électronique, la case « oui » ou la case « non » correspondant à chacune des questions posées.
 
-<sup>2</sup> Lorsque deux lois de contenu incompatible modifiant la même loi sont votées par le Grand Conseil lors de la même session, qu’elles font toutes deux l’objet d’un référendum et qu’elles sont soumises en votation lors de la même opération électorale, l’électeur doit au surplus indiquer sa préférence pour l’une ou l’autre des deux lois en répondant à la question subsidiaire. Pour ce faire, il doit cocher, sur le bulletin ou le bulletin électronique, la case correspondant à la loi qu’il choisit.<sup>(76)</sup>
+<sup>2</sup> Lorsque deux lois de contenu incompatible modifiant la même loi sont votées par le Grand Conseil lors de la même session, qu’elles font toutes deux l’objet d’un référendum et qu’elles sont soumises en votation lors de la même opération électorale, les titulaires des droits politiques indiquent au surplus leur préférence pour l’une ou l’autre des deux lois en répondant à la question subsidiaire. Pour ce faire, elles ou ils cochent, sur le bulletin ou le bulletin électronique, la case correspondant à la loi qu’elles ou ils choisissent.
 
-<sup>3</sup> Lors d'un vote sur une initiative et un contreprojet, l'électeur doit au surplus exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée.<sup>(76)</sup>
+<sup>3</sup> Lors d’un vote sur une initiative et un contreprojet, les titulaires des droits politiques expriment au surplus leur volonté en cochant, sur le bulletin ou le bulletin électronique, la case « initiative » ou la case « contreprojet » pour répondre à la question subsidiaire posée.
 
 #### Assainissement financier
 
-<sup>4</sup> Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 66 de la constitution de la République et canton de Genève, du 14 octobre 2012, l’électeur doit exprimer sa volonté exclusivement en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée.<sup>(76)</sup>
+<sup>4</sup> Lors d’un vote sur une mesure d’assainissement financier au sens de l’article 66 de la constitution de la République et canton de Genève, du 14 octobre 2012, les titulaires des droits politiques expriment leur volonté en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour répondre à la question posée.
 
-##### Art. 58 Choix des candidats <a id="art-58"></a>
+#### Vote blanc
 
-<sup>1</sup> L’électeur ne peut porter son choix que sur les candidats dont les noms figurent sur une liste régulièrement déposée.
+<sup>5</sup> Les titulaires des droits politiques peuvent également voter blanc, en cochant soit les deux cases soit aucune des cases, tel que prévu aux alinéas 1 à 4.
 
-<sup>2</sup> Lors d'une élection avec dépouillement par lecture électronique, l'électeur doit exprimer ses choix exclusivement en cochant les cases en regard du candidat choisi ou des candidats choisis.<sup>(66)</sup>
+<sup>6</sup> Les règles de l’article 65A, alinéas 3 à 5, de la présente loi s’appliquent aux cas visés à l’alinéa 5.
+
+##### Art. 58 Choix des personnes candidates<sup>(84)</sup> <a id="art-58"></a>
+
+<sup>1</sup> Les titulaires des droits politiques ne peuvent porter leur choix que sur les personnes candidates dont les noms figurent sur une liste régulièrement déposée.<sup>(84)</sup>
+
+<sup>2</sup> Lors d’une élection avec dépouillement par lecture électronique, les titulaires des droits politiques expriment leurs choix en cochant les cases en regard de la personne candidate choisie ou des personnes candidates choisies.<sup>(84)</sup>
 
 #### Absence de liste
 
 <sup>3</sup> Si aucune candidature n’a été déposée pour l’élection à une fonction, le Conseil d’Etat fixe une élection complémentaire à la majorité relative pour repourvoir les postes vacants.<sup>(66)</sup>
 
 <sup>4</sup> Si aucune candidature n’est déposée lors de cette élection complémentaire, le Conseil d’Etat fixe les modalités d’élection ou de désignation.<sup>(66)</sup>
+
+#### Vote blanc
+
+<sup>5</sup> Les titulaires des droits politiques peuvent également voter blanc :
+
+- a)  lors d’une élection proportionnelle autre que l’élection au Conseil national, en n’indiquant pas au moins le nom d’une personne candidate ou d’une liste;
+- b)  lors d’une élection majoritaire sans bulletin officiel avec dépouillement par lecture électronique, en n’indiquant pas au moins le nom d’une personne candidate;
+- c)  en cas de bulletin officiel spécifique au dépouillement par lecture électronique, en ne cochant aucune des cases, tel que prévu à l’alinéa 2.<sup>(84)</sup>
+
+<sup>6</sup> Les règles de l’article 65A, alinéas 1, 2 et 4, de la présente loi s’appliquent aux cas visés à l’alinéa 5.<sup>(84)</sup>
 
 ##### Art. 59<sup>(46)</sup> Vote au local <a id="art-59"></a>
 
@@ -1558,19 +1574,38 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 #### Date Entrée en RSG Intitulé d'adoption vigueur A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
 
-a. approuvée par le Conseil fédéral le 17.03.1993 Modifications : 1. n.t. : 2/d 16.09.1983 01.01.1984 2. a. : 169 17.01.1985 16.03.1985 3. n.t. : 180/2 12.09.1985 01.01.1986 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992 6. n.t. : 123/1, 124/1-2 24.02.1993 25.05.1993 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2-3) 9. n. : 31/3, 66/3-4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1-2, 6, 8-14, 17-18, 20-21, 22/1, 23, 24/1, 24/3-4, 25, 27-29, 30/1, 30/3, 32-34, 40-43, 45/3, 48, 50/b, 51/3- 5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f-g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3-4, 82-83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111-112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
+- a. approuvée par le Conseil fédéral le 17.03.1993
 
+Modifications :
+
+- 1. n.t. : 2/d 16.09.1983 01.01.1984
+- 2. a. : 169 17.01.1985 16.03.1985
+- 3. n.t. : 180/2 12.09.1985 01.01.1986
+- 4. n.t. : 121/2, 126/1, 130, 139, 147/1; 21.06.1990 18.08.1990 a. : 146
+- 5. n. : 64/h; n.t. : 64/e, 65/1 03.05.1991 11.01.1992
+- 6. n.t. : 123/1, 124/1-2 24.02.1993 25.05.1993
+- 7. n.t. : 86/1d, 93/1, 94/3 01.04.1993 22.05.1993
+- 8. n.t. : dénomination du département 28.04.1994 25.06.1994 (45/3, 148/2-3)
+- 9. n. : 31/3, 66/3-4, 73/3, 183/d 5°; 20.10.1994 01.01.1995 n.t. : 1, 3, 5/1-2, 6, 8-14, 17-18, 20-21, 22/1, 23, 24/1, 24/3-4, 25, 27-29, 30/1, 30/3, 32-34, 40-43, 45/3, 48, 50/b, 51/3- 5, 54/1, 55/1c, 55/2, 57, 59/2, 62, 64/f-g, 65/2, 66/1, 71/2, 73/1, 74, 80, 81/3-4, 82-83, 91/1, 91/3, 92/2, 100, 102, 103/1, 103/6, 107, 111-112, 149/1b, 164, 166, 171, 175, 180/1c, 183/a 2°, 183/c 3°;
 - a. : 2, 4, 7, 16, 35, 44, 46-47, 49/2, 59/3, 60, 61/2-3, 68-70, 71/3, 97, 157, 174, 183/a 4°, 183/a 7°, 183/b
-
-10\. n. : (d. : 24/4 >> 24/5) 24/4, 54/3 30.03.1995 01.01.1997 11. n.t. : 19/1, 22, 30/1-2 25.04.1997 01.01.1998 12. n.t. : 93/1 23.01.1998 21.03.1998 13. n.t. : 54/3 05.11.1998 31.12.1998 14. n. : titre V, 192; n.t. : 120/1 17.12.1998 27.02.1999 15. n. : (d. : 126/2 >> 126/3) 126/2; 25.02.1999 01.05.1999 n.t. : 126/1, 128, 132/2b, 147;
-
+- 10. n. : (d. : 24/4 >> 24/5) 24/4, 54/3 30.03.1995 01.01.1997
+- 11. n.t. : 19/1, 22, 30/1-2 25.04.1997 01.01.1998
+- 12. n.t. : 93/1 23.01.1998 21.03.1998
+- 13. n.t. : 54/3 05.11.1998 31.12.1998
+- 14. n. : titre V, 192; n.t. : 120/1 17.12.1998 27.02.1999
+- 15. n. : (d. : 126/2 >> 126/3) 126/2; 25.02.1999 01.05.1999 n.t. : 126/1, 128, 132/2b, 147;
 - a. : 192
-
-16\. n.t. : 86/1c, 89/1 phr. 1, 91/1-2 20.05.1999 10.07.1999 17. n. : sous-notes du paragraphe 6 de la 11.06.1999 16.10.1999 section 2 du chap. II du titre II; n.t. : 120-140;
-
+- 16. n.t. : 86/1c, 89/1 phr. 1, 91/1-2 20.05.1999 10.07.1999
+- 17. n. : sous-notes du paragraphe 6 de la 11.06.1999 16.10.1999 section 2 du chap. II du titre II; n.t. : 120-140;
 - a. : 141-148
+- 18. n.t. : 180 11.06.1999 01.01.2000
+- 19. n. : 29A 24.06.1999 21.08.1999
+- 20. n.t. : 52-54 14.04.2000 10.06.2000
+- 21. n.t. : 51/2, 55; a. : 51/3-5 14.04.2000 10.06.2000
+- 22. n. : 66/5, 67/3-4; n.t. : 57 01.12.2000 22.01.2001
+- 23. n. : (d. : 24/5 >> 24/8) 24/5-7; 23.03.2001 19.05.2001 n.t. : 24/4, 54/4, 116
 
-18\. n.t. : 180 11.06.1999 01.01.2000 19. n. : 29A 24.06.1999 21.08.1999 20. n.t. : 52-54 14.04.2000 10.06.2000 21. n.t. : 51/2, 55; a. : 51/3-5 14.04.2000 10.06.2000 22. n. : 66/5, 67/3-4; n.t. : 57 01.12.2000 22.01.2001 23. n. : (d. : 24/5 >> 24/8) 24/5-7; 23.03.2001 19.05.2001 n.t. : 24/4, 54/4, 116 24. n. : titre V, 192, n.t. : 62/1 30.08.2001 01.01.2002 25. n.t. : 72 05.10.2001 01.03.2002 26. n. : (d. : 30/2-3 >> 30/5-6) 30/2-4; 29.11.2001 01.02.2002 n.t. : 30/1 27. n.t. : 117/1 25.01.2002 23.03.2002 28. n.t. : 103/2 26.04.2002 22.06.2002 29. n.t. : 4°cons., 119/1; 20.09.2002 16.11.2002 a. : chap. IV du titre II, 178 30. n. : (d. : 119/3 >> 119/4) 119/3 14.11.2003 30.12.2003 31. n. : § 7, 141, 142, 143 10.06.2005 26.01.2006 32. n.t. : 3 27.01.2006 25.03.2006 33. n.t. : 183 phr. 1, 184/1, 185/1, 186; 17.11.2006 27.01.2007 a. : 187 34. n.t. : rectification selon 7C/1, B 2 05 20.02.2007 20.02.2007 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e) 35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3; 14.06.2007 28.08.2007 n.t. : 53/1 36. n.t. : 119/1 30.11.2007 29.01.2008 37. n.t. : 106/1 24.01.2008 01.07.2008 38. n. : 50/2, 60, 62/3, 65A, chap. XIA du 27.08.2009 01.01.2010 titre I, 75A, 75B, 75C, 183/a 4°, 189A; n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
+24\. n. : titre V, 192, n.t. : 62/1 30.08.2001 01.01.2002 25. n.t. : 72 05.10.2001 01.03.2002 26. n. : (d. : 30/2-3 >> 30/5-6) 30/2-4; 29.11.2001 01.02.2002 n.t. : 30/1 27. n.t. : 117/1 25.01.2002 23.03.2002 28. n.t. : 103/2 26.04.2002 22.06.2002 29. n.t. : 4°cons., 119/1; 20.09.2002 16.11.2002 a. : chap. IV du titre II, 178 30. n. : (d. : 119/3 >> 119/4) 119/3 14.11.2003 30.12.2003 31. n. : § 7, 141, 142, 143 10.06.2005 26.01.2006 32. n.t. : 3 27.01.2006 25.03.2006 33. n.t. : 183 phr. 1, 184/1, 185/1, 186; 17.11.2006 27.01.2007 a. : 187 34. n.t. : rectification selon 7C/1, B 2 05 20.02.2007 20.02.2007 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e) 35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3; 14.06.2007 28.08.2007 n.t. : 53/1 36. n.t. : 119/1 30.11.2007 29.01.2008 37. n.t. : 106/1 24.01.2008 01.07.2008 38. n. : 50/2, 60, 62/3, 65A, chap. XIA du 27.08.2009 01.01.2010 titre I, 75A, 75B, 75C, 183/a 4°, 189A; n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192;
 
 - a. : 73/3
 
@@ -1602,4 +1637,4 @@ a. approuvée par le Conseil fédéral le 17.03.1993 Modifications : 1. n.t. : 2
 
 - a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
 
-74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 31.01.2019 09.02.2019 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021 82. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45/3) 83. n.t. : 100/1 phr. 2 09.12.2021 12.02.2022
+74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 31.01.2019 09.02.2019 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021 82. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45/3) 83. n.t. : 100/1 phr. 2 09.12.2021 12.02.2022 84. n. : 58/5, 58/6; 28.01.2022 02.04.2022 n.t. : 57, 58 (note), 58/1, 58/2
