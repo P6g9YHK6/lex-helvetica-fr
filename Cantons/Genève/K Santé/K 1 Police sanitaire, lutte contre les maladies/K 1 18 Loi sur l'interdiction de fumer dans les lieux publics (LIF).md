@@ -4,43 +4,40 @@ nr: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 short: "LIF"
 link: "https://www.lexfind.ch/fe/de/tol/31826"
-version_date: "2020-07-04"
+version_date: "2022-04-09"
 type: "Loi"
 in_force_since: "2009-10-31"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l'interdiction de fumer dans les lieux publics (LIF) 
+# Loi sur l'interdiction de fumer dans les lieux publics (LIF) 
 
 du 22 janvier 2009
 
 (Entrée en vigueur : 31 octobre 2009)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l’article 176 de la constitution de la République et canton de Genève, du 14 octobre 2012 (ci-après : la constitution),<sup>(4)</sup> décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu l’article 4 de la loi fédérale sur la protection contre le tabagisme passif, du 3 octobre 2008;<sup>(8)</sup> vu les articles 172, alinéa 1, et 176 de la constitution de la République et canton de Genève, du 14 octobre 2012 (ci-après : la constitution),<sup>(8)</sup> décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
 ### Art. 1 But <a id="art-1"></a>
 
-<sup>1</sup> La présente loi a pour but de protéger la population contre le tabagisme passif et de mettre en œuvre l’interdiction de fumer prévue par l’article 176 de la constitution.<sup>(4)</sup>
+<sup>1</sup> La présente loi a pour but de protéger la population, et en particulier la jeunesse, contre l’exposition au tabagisme et de mettre en œuvre l’interdiction de fumer prévue par l’article 176 de la constitution.<sup>(8)</sup>
 
 <sup>2</sup> Les dispositions fédérales sur la protection contre le tabagisme passif et la protection du travailleur sont réservées.
 
 ### Art. 2 Principe <a id="art-2"></a>
 
-<sup>1</sup> Il est interdit de fumer dans les lieux publics ou accessibles au public, intérieurs ou fermés (ci-après : lieux publics).
+<sup>1</sup> Il est interdit de fumer dans les lieux publics ou accessibles au public intérieurs ou fermés, ainsi que dans les lieux publics ou accessibles au public extérieurs ou ouverts visés à l’article 3, alinéa 2, de la présente loi (ciaprès : lieux publics).<sup>(8)</sup>
 
-<sup>2</sup> On entend par accessibles au public tous les locaux dont l'accès n'est pas réservé à un cercle de personnes déterminé et délimité de manière étroite.
+<sup>2</sup> On entend par accessibles au public tous les lieux dont l’accès n’est pas réservé à un cercle de personnes déterminé et délimité de manière étroite.<sup>(8)</sup>
 
 <sup>3</sup> On entend par fermés les espaces couverts par un toit et entourés par des murs ou cloisons, permanents ou temporaires, quels que soient les types de matériaux utilisés.
 
 ### Art. 3 Champ d'application <a id="art-3"></a>
 
-L'interdiction concerne notamment :
+<sup>1</sup> L’interdiction de fumer dans les lieux intérieurs ou fermés concerne notamment :<sup>(8)</sup> a)  les bâtiments et locaux publics dépendant de l'Etat et des communes ainsi que toutes autres institutions de caractère public;
 
-- a)  les bâtiments et locaux publics dépendant de l'Etat et des communes ainsi que toutes autres institutions de caractère public;
 - b)  les hôpitaux et les autres institutions de santé, au sens de la loi sur la santé, du 7 avril 2006;
 - c)  les établissements de formation, les écoles et les garderies;
 - d)  les bâtiments ou locaux dédiés à la culture, au sport, aux loisirs, aux rencontres et aux expositions;
@@ -50,6 +47,15 @@ L'interdiction concerne notamment :
 - h)  les véhicules de transports publics et les autres transports professionnels de personnes;
 - i)   les établissements soumis à la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015.<sup>(5)</sup>
 
+<sup>2</sup> L’interdiction de fumer dans les lieux extérieurs ou ouverts concerne exclusivement :
+
+- a)  les espaces non fermés des établissements de formation, des écoles et des garderies;
+- b)  les aires de jeux destinées aux enfants et les pataugeoires;
+- c)  les terrains sportifs, y compris les aires réservées aux spectateurs;
+- d)  les patinoires et les piscines;
+- e)  les terrains des camps de jour et des camps de vacances;
+- f)   les arrêts des transports publics.<sup>(8)</sup>
+
 ### Art. 4 Exceptions Lieux privatifs  <a id="art-4"></a>
 
 <sup>1</sup> Des exceptions à l'interdiction de fumer peuvent être prévues pour les lieux à caractère privatif suivants, pour autant qu'ils soient isolés, ventilés de manière adéquate et désignés comme tels :
@@ -58,8 +64,6 @@ L'interdiction concerne notamment :
 - b)  les cellules de détention et d'internement;
 - c)  les chambres d'hôtels et d’autres lieux d'hébergement;
 - d)  les chambres d'hôpitaux, de cliniques et d’autres lieux de soins, dans lesquels les patients séjournent de manière prolongée et dont ils ne peuvent aisément sortir compte tenu de leur état de santé.
-
-silgeneve, 1
 
 <sup>2</sup> L'exploitant ou le responsable de ces lieux soumet pour approbation au département chargé de la régulation du commerce<sup>(6)</sup> (ci-après : département) les modalités d'application des exceptions qu'il entend prévoir.
 
@@ -83,7 +87,7 @@ Sont visés par l’interdiction de fumer de la présente loi les produits du ta
 
 ### Art. 6 Rôle de l'exploitant ou du responsable <a id="art-6"></a>
 
-<sup>1</sup> L'exploitant ou le responsable des lieux publics signale de façon visible l'interdiction de fumer par voie d'affichage, notamment à l'entrée.
+<sup>1</sup> L’exploitant ou le responsable des lieux publics signale de façon visible l’interdiction de fumer par voie d’affichage, notamment à l’entrée ou, dans le cas d’un lieu extérieur, aux abords directs de celui-ci.<sup>(8)</sup>
 
 <sup>2</sup> Il enjoint aux usagers de ne pas fumer.
 
@@ -123,8 +127,6 @@ Sont visés par l’interdiction de fumer de la présente loi les produits du ta
 
 Tout exploitant ou responsable d'un établissement soumis à la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement, du 19 mars 2015, est en outre soumis aux mesures et sanctions administratives prévues par cette dernière législation en cas d'infraction à la présente loi.
 
-silgeneve, 2
-
 ## Chapitre IV Dispositions finales et transitoires
 
 ### Art. 9 Dispositions d'application <a id="art-9"></a>
@@ -143,12 +145,12 @@ L'exploitant ou le responsable de lieux à caractère privatif visés à l'artic
 
 Modifications :
 
-- 1. n.t. : rectification selon 7C/1, B 2 05 (4/2) 01.05.2012 01.05.2012
-- 2. n. : 7/5 20.09.2013 16.11.2013
-- 3. n. : 8A 29.11.2013 01.02.2014
-- 4. n.t. : cons., 1/1 23.01.2015 21.03.2015
-- 5. n.t. : 3/i, 7/2, 8A 19.03.2015 01.01.2016
-- 6. n.t. : rectification selon 7C/1, B 2 05 (4/2) 03.09.2019 03.09.2019
-- 7. n.t. : 5 17.01.2020 04.07.2020
-
-silgeneve, 3
+| 1. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 01.05.2012 01.05.2012 |
+|---|---|
+| 2. n. : 7/5 | 20.09.2013 16.11.2013 |
+| 3. n. : 8A | 29.11.2013 01.02.2014 |
+| 4. n.t. : cons., 1/1 | 23.01.2015 21.03.2015 |
+| 5. n.t. : 3/i, 7/2, 8A | 19.03.2015 01.01.2016 |
+| 6. n.t. : rectification selon 7C/1, B 2 05 (4/2) | 03.09.2019 03.09.2019 |
+| 7. n.t. : 5 | 17.01.2020 04.07.2020 |
+| 8. n. : (d. : 1°cons >> 2°cons.) 1°cons., 3/2; n.t. : 2°cons., 1/1, 2/1, 2/2, 3/1 phr. 1, 6/1 | 28.01.2022 09.04.2022 |
