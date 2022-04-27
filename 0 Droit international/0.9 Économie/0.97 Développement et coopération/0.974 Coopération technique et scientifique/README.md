@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 61](https://img.shields.io/badge/Actes-61-A3261F)
+![Actes: 62](https://img.shields.io/badge/Actes-62-A3261F)
 
 ## Domaines
 
@@ -52,6 +52,7 @@
 | [0.974.247.2](0.974.247.2%20Accord%20concernant%20la%20coop%C3%A9ration%20technique%20et%20scientifique%20avec%20la%20R%C3%A9publique%20du%20Kenya%20%281970%29.md) | Accord du 5 mai 1970 concernant la coopération technique et scientifique entre la Confédération Suisse et la République du Kenya |  | 1970-05-05 | 1970-05-05 ([RO 1970 927](https://fedlex.data.admin.ch/eli/oc/1970/927_927_927)) |
 | [0.974.247.4](0.974.247.4%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20du%20Kirghizistan%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282002%29.md) | Accord du 23 octobre 2002 entre le Conseil fédéral suisse et le Gouvernement de la République du Kirghizistan concernant la coopération technique et financière et l'aide humanitaire |  | 2003-08-05 | 2003-08-05 ([RO 2004 1349](https://fedlex.data.admin.ch/eli/oc/2004/160)) |
 | [0.974.247.5](0.974.247.5%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Kosovo%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282010%29.md) | Accord du 6 octobre 2010 entre le Conseil fédéral suisse et le Gouvernement de la République de Kosovo concernant la coopération technique et financière et l'aide humanitaire |  | 2010-12-16 | 2010-12-16 ([RO 2011 625](https://fedlex.data.admin.ch/eli/oc/2011/95)) |
+| [0.974.248.1](0.974.248.1%20Accord-cadre%20avec%20le%20gouvernement%20de%20la%20R%C3%A9publique%20d%C3%A9mocratique%20populaire%20lao%20concernant%E2%80%A6%20%282021%29.md) | Accord-cadre du 4 août 2021 entre le Conseil fédéral suisse et le gouvernement de la République démocratique populaire lao concernant la coopération technique, culturelle, financière, économique et de l’aide humanitaire |  | 2022-04-28 | 2022-04-28 ([RO 2022 351](https://fedlex.data.admin.ch/eli/oc/2022/351)) |
 | [0.974.254.12](0.974.254.12%20Accord%20de%20coop%C3%A9ration%20technique%20avec%20la%20R%C3%A9publique%20du%20Mali%20%28avec%20%C3%A9change%20de%20lettres%29.md) | Accord de coopération technique du 6 octobre 1977 entre la Confédération suisse et la République du Mali (avec échange de lettres) |  | 1977-10-06 | 1977-10-06 ([RO 1978 477](https://fedlex.data.admin.ch/eli/oc/1978/477_477_477)) |
 | [0.974.254.9](0.974.254.9%20Accord%20cadre%20avec%20le%20Gouvernement%20du%20Royaume%20du%20Maroc%20concernant%20la%20coop%C3%A9ration%20technique%E2%80%A6%20%282013%29.md) | Accord cadre du 6 septembre 2013 entre le Conseil fédéral suisse et le Gouvernement du Royaume du Maroc concernant la coopération technique, financière et l'aide humanitaire |  | 2013-09-06 | 2013-09-06 ([RO 2013 3617](https://fedlex.data.admin.ch/eli/oc/2013/679)) |
 | [0.974.256.5](0.974.256.5%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Moldova%20concernant%20l%27aide%20humanitaire%E2%80%A6%20%282001%29.md) | Accord du 20 septembre 2001 entre le Gouvernement de la Confédération suisse et le Gouvernement de la République de Moldova concernant l'aide humanitaire et la coopération technique |  | 2002-01-30 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
