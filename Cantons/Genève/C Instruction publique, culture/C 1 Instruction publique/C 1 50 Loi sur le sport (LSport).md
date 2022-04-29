@@ -4,15 +4,13 @@ nr: "C 1 50"
 title: "Loi sur le sport"
 short: "LSport"
 link: "https://www.lexfind.ch/fe/de/tol/31974"
-version_date: "2018-09-04"
+version_date: "2022-04-30"
 type: "Loi"
 in_force_since: "2014-10-04"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur le sport (LSport) 
+# Loi sur le sport (LSport) 
 
 du 14 mars 2014
 
@@ -64,9 +62,6 @@ La présente loi a pour but de définir le rôle et les tâches du canton en mat
 
 - a)  soutenir les efforts des organisations sportives en matière d'activités physiques et sportives, notamment dans le domaine de la formation;
 - b)  favoriser le développement de la pratique individuelle des activités physiques et sportives;
-
-silgeneve, 1
-
 - c)  encourager la promotion de la relève et contribuer à la mise en place de conditions cadres favorables à la pratique du sport d'élite;
 - d)  favoriser l'accueil et l'organisation de manifestations sportives régionales, nationales et internationales;
 - e)  soutenir les mesures en faveur du sport handicap;
@@ -110,7 +105,7 @@ Dans le cadre du financement de projets dans le domaine du sport, le canton enco
 - b)  2 représentants désignés par la Ville de Genève;
 - c)  4 représentants désignés par l'Association des communes genevoises assurant la représentation des régions et des villes;
 - d)  1 personne désignée par le groupement local de coopération transfrontalière (GLCT) du projet d'agglomération;
-- e)  4 représentants des organisations sportives désignés par le Conseil d'Etat sur proposition de l’Association genevoise des sports;
+- e)  4 représentants des organisations sportives désignés par l’Association genevoise des sports;<sup>(4)</sup>
 - f)   3 experts dans le domaine du sport désignés par le Conseil d’Etat après consultation des collectivités publiques et de l’Association genevoise des sports.
 
 <sup>3</sup> Les règles de fonctionnement du conseil consultatif du sport sont fixées dans le règlement d'application de la présente loi.
@@ -126,8 +121,6 @@ Dans le cadre du financement de projets dans le domaine du sport, le canton enco
 <sup>3</sup> La législation scolaire est réservée.
 
 ### Art. 12 Sport associatif <a id="art-12"></a>
-
-silgeneve, 2
 
 <sup>1</sup> Le canton, en collaboration avec les communes, soutient le sport associatif.
 
@@ -181,7 +174,7 @@ Le canton et les communes s’engagent en faveur du respect des valeurs éthique
 
 ### Art. 21 Fonds de l’aide au sport <a id="art-21"></a>
 
-<sup>1</sup> Le Fonds de l’aide au sport (ci-après : fonds) est institué pour soutenir et développer les activités physiques et sportives à Genève, notamment le sport associatif, le sport pour tous, la promotion de la relève, le sport d’élite, le sport handicap, l'accueil et l'organisation de manifestations sportives et la réalisation d'infrastructures sportives. silgeneve, 3
+<sup>1</sup> Le Fonds de l’aide au sport (ci-après : fonds) est institué pour soutenir et développer les activités physiques et sportives à Genève, notamment le sport associatif, le sport pour tous, la promotion de la relève, le sport d’élite, le sport handicap, l'accueil et l'organisation de manifestations sportives et la réalisation d'infrastructures sportives.
 
 <sup>2</sup> Le fonds est alimenté notamment par la part du bénéfice attribué par la Loterie romande au canton de Genève pour le sport.
 
@@ -225,10 +218,9 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-C 1 50      L sur le sport 14.03.2014 04.10.2014 Modifications :
+C 1 50     L sur le sport 14.03.2014 04.10.2014 Modifications :
 
 - 1. n.t. : 23/2 17.09.2015 01.01.2016
 - 2. n.t. : 4/2, 5/3, 15 31.08.2017 01.01.2018
 - 3. n.t. : rectification selon 7C/1, B 2 05 (25) 04.09.2018 04.09.2018
-
-silgeneve, 4
+- 4. n.t. : 10/2e 25.02.2022 30.04.2022

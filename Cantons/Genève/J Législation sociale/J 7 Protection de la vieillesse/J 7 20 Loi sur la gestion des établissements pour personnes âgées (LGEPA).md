@@ -4,15 +4,13 @@ nr: "J 7 20"
 title: "Loi sur la gestion des établissements pour personnes âgées"
 short: "LGEPA"
 link: "https://www.lexfind.ch/fe/de/tol/30983"
-version_date: "2021-08-31"
+version_date: "2022-04-30"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la gestion des établissements pour personnes âgées (LGEPA) 
+# Loi sur la gestion des établissements pour personnes âgées (LGEPA) 
 
 du 4 décembre 2009
 
@@ -58,9 +56,6 @@ La présente loi a pour but de définir :
 - c)  fixe la procédure d'octroi des autorisations d'exploitation;
 - d)  définit les règles de fixation des prix de pension;
 - e)  propose un processus d'information et d'attribution des lits disponibles ainsi que la coordination des démarches administratives;
-
-silgeneve, 1
-
 - f)   organise la surveillance;
 - g)  prend toute mesure utile à l'amélioration de la qualité et de l'efficience des prestations fournies.
 
@@ -127,8 +122,6 @@ Chaque établissement au bénéfice d'une autorisation d'exploitation est tenu n
 
 <sup>3</sup> Une direction unique pour plusieurs établissements est admise.
 
-silgeneve, 2
-
 #### Art. 13 Directeur <a id="art-13"></a>
 
 <sup>1</sup> Le directeur de l'établissement doit posséder les compétences professionnelles et l'expérience requises et attestées pour la fonction.
@@ -193,8 +186,6 @@ Les revenus de l'établissement, dans le cadre de l'autorisation d'exploitation,
 
 <sup>2</sup> Il comprend :
 
-silgeneve, 3
-
 - a)  un forfait socio-hôtelier;
 - b)  le loyer et/ou les charges immobilières;
 - c)  les autres charges résultant d'une mission spécifique confiée par le département à l'établissement.
@@ -238,9 +229,19 @@ Les établissements subventionnés sont reconnus d'utilité publique.
 
 Le département encourage et peut fixer des mesures visant à rationaliser la gestion des établissements, notamment par une mutualisation des ressources. Il peut, si nécessaire, édicter des dispositions et en tient compte dans la fixation de la subvention et du prix de pension.
 
-#### Art. 27 Sous-traitance <a id="art-27"></a>
+#### Art. 27<sup>(10)</sup> Sous-traitance <a id="art-27"></a>
 
-La sous-traitance est interdite lorsqu'elle contourne les dispositions de la présente loi.
+<sup>1</sup> Les prestations de soins ne peuvent être externalisées ni durablement sous-traitées.
+
+<sup>2</sup> Concernant les autres prestations, le Conseil d’Etat détermine par voie réglementaire, en concertation avec les milieux concernés, celles qui peuvent être externalisées ou sous-traitées, ainsi que les modalités de contrôle.
+
+<sup>3</sup> L’externalisation et la sous-traitance sont dans tous les cas interdites lorsqu’elles contournent les dispositions de la présente loi et ne sont permises que pour autant que l’employeur certifie :
+
+- a)  qu’il est à jour avec le paiement des cotisations sociales du personnel et que la couverture de ce dernier en matière d’assurances sociales est garantie conformément à la législation en vigueur;
+- b)  qu’il est lié par la convention collective de travail de sa branche applicable à Genève ou qu’il a signé, auprès de l’office cantonal de l’inspection et des relations du travail, un engagement à respecter les usages de sa profession en vigueur à Genève, notamment en ce qui concerne la couverture du personnel en matière de retraite, de perte de gain en cas de maladie, d’assurance-accidents et d’allocations familiales;
+- c)  qu’il présente des garanties quant à sa capacité économique et financière.
+
+<sup>4</sup> Dans le cas d’une externalisation ou d’une sous-traitance des prestations visées à l’alinéa 2, l’établissement garantit qu’il n’a pas d’intérêt économique avec le fournisseur de prestations.
 
 #### Art. 28 Organe de contrôle <a id="art-28"></a>
 
@@ -257,8 +258,6 @@ La sous-traitance est interdite lorsqu'elle contourne les dispositions de la pr�
 <sup>2</sup> Toutefois, si le choix d'une entité juridique distincte n'obéit à aucun intérêt sérieusement fondé, le département peut ordonner la constitution d'une entité juridique unique ou exiger la présentation d'informations comptables consolidées.
 
 <sup>3</sup> Le contrat de bail ainsi que la description des charges immobilières imputables et conformes aux directives du département doivent être tenus à disposition.
-
-silgeneve, 4
 
 #### Art. 30 Loyers et charges immobilières <a id="art-30"></a>
 
@@ -328,8 +327,6 @@ La surveillance des résidences et l'instruction des réclamations sont assurée
 
 <sup>2</sup> Le Conseil d’Etat définit par voie réglementaire les prestations, critères d’attribution de logements et autorisation d’exploiter.
 
-silgeneve, 5
-
 #### Art. 35C<sup>(8)</sup> Financement <a id="art-35c"></a>
 
 <sup>1</sup> L’établissement autorisé à exploiter des lits d’unités d’accueil temporaire de répit ou un immeuble avec encadrement pour personnes âgées peut bénéficier d’une subvention à l’exploitation régie par la loi sur les indemnités et les aides financières, du 15 décembre 2005.
@@ -398,8 +395,6 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 - c)  le nombre de places se réduit de manière significative;
 - d)  le bien ayant fait l'objet de la subvention est vendu.
 
-silgeneve, 6
-
 <sup>2</sup> Il est tenu compte de la nature du bien concerné et de sa durée d'utilisation pour déterminer le montant à restituer.
 
 <sup>3</sup> Toute constitution, pendant la durée mentionnée à l'alinéa 1, d'un droit de gage sur un bien ayant fait l'objet d'une subvention doit être approuvée préalablement par le département.
@@ -422,6 +417,10 @@ silgeneve, 6
 
 <sup>8</sup> L'abrogation de l'article 17, alinéa 3, de la présente loi n'a pas d'incidence pour les établissements qui, au moment de l'entrée en vigueur de cette modification, sont affiliés à la Caisse de prévoyance de l'Etat de Genève en raison de leur affiliation antérieure à l'une des caisses de prévoyance ayant fusionné en application de l'article 60 de la loi instituant la Caisse de prévoyance de l'Etat de Genève, du 14 septembre 2012.<sup>(4)</sup>
 
+### Sous-traitance
+
+<sup>9</sup> Les établissements et résidences ont un délai de 2 ans à compter de l’entrée en vigueur de la modification de l’article 27, du 25 février 2022, pour s’y conformer.<sup>(10)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur J 7 20 L sur la gestion des 04.12.2009 01.04.2010 établissements pour personnes âgées 
 
 Modifications :
@@ -432,8 +431,4 @@ Modifications :
 - 4. n. : 42/8; a. : 17/3 (d. : 17/4 >> 17/3) 18.03.2016 14.05.2016
 - 5. n.t. : rectification selon 7C/1, B 2 05 (4/2) 04.09.2018 04.09.2018
 - 6. n.t. : 14/1 21.09.2018 17.11.2018
-- 7. n.t. : rectification selon 7C/1, B 2 05 (4/2) 14.05.2019 14.05.2019
-- 8. n. : chap. IIIA, 35A, 35B, 35C 28.01.2021 27.03.2021
-- 9. n.t. : rectification selon 7C/1, B 2 05 (4/2) 31.08.2021 31.08.2021
-
-silgeneve, 7
+- 7. n.t. : rectification selon 7C/1, B 2 05 (4/2) 14.05.2019 14.05.2019 8. n. : chap. IIIA, 35A, 35B, 35C 28.01.2021 27.03.2021 9. n.t. : rectification selon 7C/1, B 2 05 (4/2) 31.08.2021 31.08.2021 10. n. : 42/9; n.t. : 27 25.02.2022 30.04.2022

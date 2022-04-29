@@ -4,15 +4,13 @@ nr: "L 4 05"
 title: "Loi sur la protection des monuments, de la nature et des sites"
 short: "LPMNS"
 link: "https://www.lexfind.ch/fe/de/tol/30961"
-version_date: "2020-07-18"
+version_date: "2022-04-30"
 type: "Loi"
 in_force_since: "2005-08-04"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la protection des monuments, de la nature et des sites (LPMNS) 
+# Loi sur la protection des monuments, de la nature et des sites (LPMNS) 
 
 du 4 juin 1976
 
@@ -57,8 +55,6 @@ Sont protégés conformément à la présente loi :
 #### Art. 5 Mesures conservatoires <a id="art-5"></a>
 
 <sup>1</sup> En cas d’atteinte ou de danger imminent, l’autorité compétente prend les mesures de sauvegarde appropriées. Elle peut notamment ordonner l’arrêt immédiat des travaux et, le cas échéant, le rétablissement de l’état antérieur des lieux.
-
-silgeneve, 1
 
 <sup>2</sup> Si aucune procédure en vue de classement ou de mise à l’inventaire n’a été ouverte dans un délai de 6 mois dès la date des mesures conservatoires, celles-ci deviennent caduques. En cas de nécessité, le Conseil d’Etat peut prolonger ce délai de 6 mois au plus.<sup>(21)</sup>
 
@@ -107,8 +103,6 @@ Les représentants de l’autorité compétente peuvent visiter et examiner, moy
 <sup>3</sup> Pendant l’enquête, aucun travail ne peut être exécuté sur un immeuble porté à l’inventaire.<sup>(17)</sup>
 
 <sup>4</sup> Sous réserve de l’ouverture d’une procédure en vue de mesures de classement dans un délai de 3 mois dès la date de réception de l’annonce des travaux projetés, ceux-ci sont libérés de la restriction résultant de l’alinéa 3, à moins qu’ils ne soient soumis à autorisation.<sup>(21)</sup>
-
-silgeneve, 2
 
 <sup>5</sup> Lorsque les travaux annoncés, qui ne sont pas soumis à autorisation, n’ont pas été exécutés ou entrepris dans un délai de 15 mois dès l’échéance visée à l’alinéa 4, la levée de la restriction résultant de l’alinéa 3 devient caduque.<sup>(21)</sup>
 
@@ -162,9 +156,7 @@ Le préavis communal est requis selon les modalités prescrites à l’article 8
 
 <sup>2</sup> Sont assimilés à la démolition le déplacement et l’enlèvement de parties de l’immeuble.
 
-<sup>3</sup> Les simples travaux ordinaires d’entretien et les transformations de peu d’importance peuvent être autorisés par l’autorité compétente, pour autant qu’ils aient fait l’objet d’un préavis favorable de la part de la Commission des monuments, de la nature et des sites et d’une demande d’autorisation ordinaire au sens de l’article 3, alinéa
-
-silgeneve, 3 1, de la loi sur les constructions et installations diverses, à l’exclusion des procédures accélérées prévues à l’article 3, alinéas 7 et 8 de ladite loi.<sup>(20)</sup>
+<sup>3</sup> Les simples travaux ordinaires d’entretien et les transformations de peu d’importance peuvent être autorisés par l’autorité compétente, pour autant qu’ils aient fait l’objet d’un préavis favorable de la part de la Commission des monuments, de la nature et des sites et d’une demande d’autorisation ordinaire au sens de l’article 3, alinéa 1, de la loi sur les constructions et installations diverses, à l’exclusion des procédures accélérées prévues à l’article 3, alinéas 7 et 8 de ladite loi.<sup>(20)</sup>
 
 <sup>4</sup> Le Conseil d’Etat peut interdire de modifier les abords immédiats de l’immeuble, jusqu’à une distance déterminée dans chaque cas.<sup>(20)</sup>
 
@@ -230,8 +222,6 @@ Les frais engagés par l'Etat, en application des articles 19, alinéa 3, et 20,
 
 #### Procédure – Avis
 
-silgeneve, 4
-
 <sup>2</sup> Le propriétaire qui aliène à titre onéreux ou promet d’aliéner avec octroi d’un droit d’emption un immeuble classé ou un bien incaméré doit en aviser immédiatement la commune du lieu de situation et le Conseil d’Etat, au plus tard dès le dépôt de l’acte à l'office du registre foncier<sup>(43)</sup>. Il leur communique simultanément une copie certifiée conforme de cet acte.<sup>(42)</sup>
 
 #### Droit d’être entendu
@@ -285,8 +275,6 @@ Le Conseil d’Etat peut proposer l’expropriation d’un immeuble classé. La 
 ##### Art. 30 Droit de visite <a id="art-30"></a>
 
 Les représentants de l’autorité compétente peuvent visiter et examiner en tout temps les travaux entrepris par l’Etat, les communes ou des particuliers et qui sont susceptibles de mettre au jour des antiquités ou des curiosités naturelles.
-
-silgeneve, 5
 
 ### Section 2 Trouvailles
 
@@ -362,8 +350,6 @@ L’Etat prend les dispositions nécessaires à la conservation et à l’étude
 
 - h)  la circulation et le stationnement des véhicules;
 
-silgeneve, 6
-
 #### Aspect, caractère et accès
 
 - i)   tout acte ayant pour effet de modifier l’aspect, le caractère ou l’accessibilité d’un site, d’un point de vue ou secteur de vue.
@@ -393,6 +379,8 @@ Le Conseil d’Etat tient compte, dans l’application de la présente loi, des 
 
 <sup>4</sup> Les immeubles maintenus au sens de l’alinéa 2, lettre a, ne peuvent, sans l’autorisation du Conseil d’Etat, être démolis, transformés ou faire l’objet de réparations importantes.<sup>(17)</sup>
 
+<sup>5</sup> Les dispositions nécessaires à l’aménagement ou à la conservation des différents secteurs des rives du lac, prévues par la loi sur la protection générale des rives du lac, du 4 décembre 1992, et les plans qui y sont annexés, en particulier les plans N<sup>os</sup> 30002-198-261-516 et 30085A-506-530, sont réservées.<sup>(45)</sup>
+
 #### Art. 39<sup>(27)</sup> <a id="art-39"></a>
 
 <sup>1</sup> Le projet de plan de site est élaboré par le département de sa propre initiative ou sur demande du Conseil d’Etat, du Grand Conseil ou d’une commune; il est mis au point par le département dans le respect de la demande et en collaboration avec la commune et la commission des monuments, de la nature et des sites, sur la base d’un avant-projet étudié par le département, la commune ou des particuliers.
@@ -416,8 +404,6 @@ Le Conseil d’Etat tient compte, dans l’application de la présente loi, des 
 #### Préavis communal
 
 <sup>3</sup> Simultanément à l’ouverture de l’enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du conseil municipal. A l’issue de l’enquête, le département transmet à la commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 60 jours à compter de la réception des observations. Son silence vaut approbation sans réserve.
-
-silgeneve, 7
 
 #### Projet de décision
 
@@ -470,8 +456,6 @@ silgeneve, 7
 <sup>1</sup> Sont protégés conformément à la présente loi les ouvrages souterrains dignes de protection liés aux anciennes fortifications de Genève.
 
 <sup>2</sup> Constitue un ouvrage souterrain lié aux anciennes fortifications, au sens de l’alinéa premier, tout tunnel, toute galerie dite d’écoute ou de contre-mines, tout boyau et toute casemate construits du XVI<sup>e</sup> au XVIII<sup>e</sup> siècle dans le cadre des chantiers de fortification de la ville de Genève.
-
-silgeneve, 8
 
 ##### Art. 41B<sup>(44)</sup> Attributions <a id="art-41b"></a>
 
@@ -530,8 +514,6 @@ L’autorité compétente prend les mesures conservatoires nécessaires jusqu’
 ##### Art. 41I<sup>(44)</sup> Obligations du propriétaire <a id="art-41i"></a>
 
 Sous réserve de l’article 41J, les ouvrages ou tronçons d’ouvrages souterrains dignes de protection dont l’utilité à l’exercice de la propriété du dessus a été admise sur la base de l’article 667 du code civil suisse doivent être entretenus par le propriétaire des immeubles ou des terrains concernés.
-
-silgeneve, 9
 
 ##### Art. 41J<sup>(44)</sup> Participation financière de l’Etat <a id="art-41j"></a>
 
@@ -596,8 +578,6 @@ Le crédit est utilisé sous forme de subventions aux propriétaires d'immeubles
 
 <sup>2</sup> La subvention accordée ne pourra pas être répercutée sur les loyers.
 
-silgeneve, 10
-
 <sup>3</sup> La subvention est fixée avant les travaux; elle est payée après que le département a contrôlé la conformité des travaux réalisés avec ceux autorisés.
 
 ##### Art. 42H<sup>(41)</sup> Décision <a id="art-42h"></a>
@@ -656,7 +636,7 @@ Le rapport rédigé par la commission des monuments, de la nature et des sites c
 Les diverses mesures qui peuvent être ordonnées par l’autorité compétente sont :
 
 - a)  l’exécution de travaux;
-- b)  la suspension de travaux; silgeneve, 11
+- b)  la suspension de travaux;
 - c)  un mode particulier d’utilisation ou l’interdiction d’utiliser une installation ou une chose;
 - d)  la remise en état, la réparation, le remplacement et la modification d’une installation ou d’une chose;
 - e)  la suppression d’une installation ou d’une chose.
@@ -721,8 +701,6 @@ Les contraventions sont constatées par les agents de la force publique et tous 
 
 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées au paiement des amendes et des frais.
 
-silgeneve, 12
-
 #### Art. 60 Poursuites <a id="art-60"></a>
 
 <sup>1</sup> Conformément aux dispositions générales de la loi sur la procédure administrative, du 12 septembre 1985, les décisions définitives infligeant une amende ainsi que les bordereaux définitifs relatifs aux frais des travaux d’office sont assimilés à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.<sup>(6)</sup>
@@ -777,9 +755,7 @@ Les restrictions à la propriété foncière résultant de la présente loi peuv
 
 ### Art. 65 Concours de lois <a id="art-65"></a>
 
-Les dispositions de la présente loi et de ses règlements sont applicables aux demandes d’autorisation prescrites par la loi sur les constructions et les installations diverses. Sauf réserve expresse, elles prévalent sur les autres
-
-silgeneve, 13 dispositions de la législation genevoise régissant, aux même fins, les objets protégés conformément à la présente loi.
+Les dispositions de la présente loi et de ses règlements sont applicables aux demandes d’autorisation prescrites par la loi sur les constructions et les installations diverses. Sauf réserve expresse, elles prévalent sur les autres dispositions de la législation genevoise régissant, aux même fins, les objets protégés conformément à la présente loi.
 
 ### Art. 66 Dispositions réservées <a id="art-66"></a>
 
@@ -828,12 +804,9 @@ n.t. : 12, 13/1, 17, 62/4b, 63
 - 13. n.t. : 40 23.01.1998 21.03.1998
 - 14. n. : 56/4 05.11.1998 31.12.1998
 - 15. n.t. : 46/2c 17.12.1998 27.02.1999
-- 16. n.t. : 40/6, 62-63 11.06.1999 01.01.2000
-- 17. n. : (d. : 7/2-4 >> 7/4-6) 7/2-3, 7/7-8, 16.03.2000 13.03.2000 (d. : 9/1-4 >> 9/2-5) 9/1, (d. : 38/3 >> 38/4) 38/3, 68/2; n.t. : 1/b, 4
-- 18. n. : 39A/4; n.t. : 39A/1, 7/1 19.05.2000 20.07.2000
-- 19. a. : 36/2f 09.06.2000 20.10.2000
+- 16. n.t. : 40/6, 62-63 11.06.1999 01.01.2000 17. n. : (d. : 7/2-4 >> 7/4-6) 7/2-3, 7/7-8, 16.03.2000 13.03.2000 (d. : 9/1-4 >> 9/2-5) 9/1, (d. : 38/3 >> 38/4) 38/3, 68/2; n.t. : 1/b, 4
 
-silgeneve, 14 20. n. : 15/4; n.t. : 15/1, 15/3, 17/1 06.04.2001 02.06.2001 21. n. : 10/3, 12/5, chap. XI, 70-77; 17.05.2001 14.07.2001 n.t. : 5/2, 7/3-5, 9/4-5, 12/4, 13/1;
+18\. n. : 39A/4; n.t. : 39A/1, 7/1 19.05.2000 20.07.2000 19. a. : 36/2f 09.06.2000 20.10.2000 20. n. : 15/4; n.t. : 15/1, 15/3, 17/1 06.04.2001 02.06.2001 21. n. : 10/3, 12/5, chap. XI, 70-77; 17.05.2001 14.07.2001 n.t. : 5/2, 7/3-5, 9/4-5, 12/4, 13/1;
 
 - a. : 68
 
@@ -841,6 +814,4 @@ silgeneve, 14 20. n. : 15/4; n.t. : 15/1, 15/3, 17/1 06.04.2001 02.06.2001 21. n
 
 - a. : 39A
 
-28\. n.t. : 56/4 17.11.2006 27.01.2007 29. n.t. : 42/2b 21.09.2007 01.01.2008 30. n.t. : 22/1 13.12.2007 12.02.2008 31. n.t. : 42H/2, 62/2 18.09.2008 01.01.2009 32. n.t. : 46/2c, 49 02.07.2010 31.08.2010 33. a. : 62/1 26.09.2010 01.01.2011 34. n.t. : 21 28.11.2010 01.01.2011 35. n.t. : rectification selon 7C/1, B 2 05 (7/4, 01.01.2011 01.01.2011 12/4, 62/2, 62/3, 62/5) 36. n.t. : 21 11.10.2012 01.01.2013 37. n. : 1/f 16.11.2012 12.01.2013 38. n.t. : 42B; a. : 72, 73, 74, 75, 76, 77 04.10.2013 01.01.2014 39. n. : 47/4 24.01.2014 04.02.2015 40. n.t. : 42E, 42H/1, 46/3; a. : 42B/3 15.10.2015 19.12.2015 41. n.t. : 9/1, 38/3, 42H, 47/1, 47/3, 49; 22.09.2017 18.11.2017 a. : 42E, 47/4 42. n.t. : 24/1, 24/2 26.04.2018 09.03.2019 43. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (24/2, 24/4, 24/5) 44. n. : chap. VA, section 1 du chap. VA, 13.03.2020 18.07.2020 41A, 41B, 41C, 41D, section 2 du chap. VA, 41E, 41F, 41G, section 3 du chap. VA, 41H, 41I, 41J; n.t. : 1/a
-
-silgeneve, 15
+28\. n.t. : 56/4 17.11.2006 27.01.2007 29. n.t. : 42/2b 21.09.2007 01.01.2008 30. n.t. : 22/1 13.12.2007 12.02.2008 31. n.t. : 42H/2, 62/2 18.09.2008 01.01.2009 32. n.t. : 46/2c, 49 02.07.2010 31.08.2010 33. a. : 62/1 26.09.2010 01.01.2011 34. n.t. : 21 28.11.2010 01.01.2011 35. n.t. : rectification selon 7C/1, B 2 05 (7/4, 01.01.2011 01.01.2011 12/4, 62/2, 62/3, 62/5) 36. n.t. : 21 11.10.2012 01.01.2013 37. n. : 1/f 16.11.2012 12.01.2013 38. n.t. : 42B; a. : 72, 73, 74, 75, 76, 77 04.10.2013 01.01.2014 39. n. : 47/4 24.01.2014 04.02.2015 40. n.t. : 42E, 42H/1, 46/3; a. : 42B/3 15.10.2015 19.12.2015 41. n.t. : 9/1, 38/3, 42H, 47/1, 47/3, 49; 22.09.2017 18.11.2017 a. : 42E, 47/4 42. n.t. : 24/1, 24/2 26.04.2018 09.03.2019 43. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (24/2, 24/4, 24/5) 44. n. : chap. VA, section 1 du chap. VA, 13.03.2020 18.07.2020 41A, 41B, 41C, 41D, section 2 du chap. VA, 41E, 41F, 41G, section 3 du chap. VA, 41H, 41I, 41J; n.t. : 1/a 45. n. : 38/5 25.02.2022 30.04.2022
