@@ -4,23 +4,19 @@ nr: "J 6 01"
 title: "Loi sur l’enfance et la jeunesse"
 short: "LEJ"
 link: "https://www.lexfind.ch/fe/de/tol/32055"
-version_date: "2019-07-20"
+version_date: "2022-04-30"
 type: "Loi"
 in_force_since: "2018-05-19"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l’enfance et la jeunesse (LEJ) 
+# Loi sur l’enfance et la jeunesse (LEJ) 
 
 du 1<sup>er</sup> mars 2018
 
 (Entrée en vigueur : 19 mai 2018)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu la convention de New York relative aux droits de l’enfant, du 20 novembre 1989; vu la convention de La Haye sur la protection des enfants et la coopération en matière d’adoption internationale, du 29 mai 1993; vu la recommandation Rec(2006)19 du Comité des Ministres aux Etats membres relative aux politiques visant à soutenir une parentalité positive; vu la convention de La Haye sur les aspects civils de l’enlèvement international d’enfants, du 25 octobre 1980; vu la convention de la Haye concernant la compétence, la loi applicable, la reconnaissance, l’exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants, du 19 octobre 1996; vu le code civil suisse, du 10 décembre 1907 (ci-après : code civil suisse), notamment ses articles 268c, 296 à 317, 440, 443 et 453; vu la convention relative aux droits des personnes handicapées, du 13 décembre 2006, notamment ses articles 7, 23 à 25; vu la loi fédérale relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, du 22 juin 2001; vu la loi fédérale sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes, du 21 décembre 2007; vu le code pénal suisse, du 21 décembre 1937, notamment ses articles 320, 321 et 364; vu la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003; vu la loi fédérale sur les stupéfiants et les substances psychotropes, du 3 octobre 1951, notamment son article 3c; vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012; vu la loi fédérale sur les aides financières à l’accueil extra-familial pour enfants, du 4 octobre 2002; vu la loi fédérale sur l’encouragement des activités extrascolaires des enfants et des jeunes, du 30 septembre 2011; vu l’ordonnance fédérale sur l’adoption, du 29 juin 2011; vu l’ordonnance fédérale sur le placement d’enfants, du 19 octobre 1977; vu l’ordonnance fédérale sur des mesures de protection des enfants et des jeunes et sur le renforcement des droits de l’enfant, du 11 juin 2010; vu l’ordonnance fédérale sur l’encouragement des activités extrascolaires des enfants et des jeunes, du 17 octobre 2012; vu l’ordonnance fédérale sur la lutte contre les maladies transmissibles de l’homme, du 29 avril 2015; vu la constitution de la République et canton de Genève, du 14 octobre 2012, notamment ses articles 16, 18, 23 et 207; vu la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012; vu la loi sur l’instruction publique, du 17 septembre 2015; vu la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, notamment son article 33; vu la loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle, du 15 mai 1998; vu la loi sur la santé, du 7 avril 2006, notamment ses articles 6, 16 à 18, 21 à 23, 25 à 27 et 29; vu la loi sur les établissements publics médicaux, du 19 septembre 1980; vu la loi sur les structures d’accueil de la petite enfance et sur l’accueil familial de jour, du 14 novembre 2003,
-
-silgeneve, 1 décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu la convention de New York relative aux droits de l’enfant, du 20 novembre 1989; vu la convention de La Haye sur la protection des enfants et la coopération en matière d’adoption internationale, du 29 mai 1993; vu la recommandation Rec(2006)19 du Comité des Ministres aux Etats membres relative aux politiques visant à soutenir une parentalité positive; vu la convention de La Haye sur les aspects civils de l’enlèvement international d’enfants, du 25 octobre 1980; vu la convention de la Haye concernant la compétence, la loi applicable, la reconnaissance, l’exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants, du 19 octobre 1996; vu le code civil suisse, du 10 décembre 1907 (ci-après : code civil suisse), notamment ses articles 268c, 296 à 317, 440, 443 et 453; vu la convention relative aux droits des personnes handicapées, du 13 décembre 2006, notamment ses articles 7, 23 à 25; vu la loi fédérale relative à la Convention de La Haye sur l’adoption et aux mesures de protection de l’enfant en cas d’adoption internationale, du 22 juin 2001; vu la loi fédérale sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes, du 21 décembre 2007; vu le code pénal suisse, du 21 décembre 1937, notamment ses articles 320, 321 et 364; vu la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003; vu la loi fédérale sur les stupéfiants et les substances psychotropes, du 3 octobre 1951, notamment son article 3c; vu la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012; vu la loi fédérale sur les aides financières à l’accueil extra-familial pour enfants, du 4 octobre 2002; vu la loi fédérale sur l’encouragement des activités extrascolaires des enfants et des jeunes, du 30 septembre 2011; vu l’ordonnance fédérale sur l’adoption, du 29 juin 2011; vu l’ordonnance fédérale sur le placement d’enfants, du 19 octobre 1977; vu l’ordonnance fédérale sur des mesures de protection des enfants et des jeunes et sur le renforcement des droits de l’enfant, du 11 juin 2010; vu l’ordonnance fédérale sur l’encouragement des activités extrascolaires des enfants et des jeunes, du 17 octobre 2012; vu l’ordonnance fédérale sur la lutte contre les maladies transmissibles de l’homme, du 29 avril 2015; vu la constitution de la République et canton de Genève, du 14 octobre 2012, notamment ses articles 16, 18, 23 et 207; vu la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012; vu la loi sur l’instruction publique, du 17 septembre 2015; vu la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, notamment son article 33; vu la loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle, du 15 mai 1998; vu la loi sur la santé, du 7 avril 2006, notamment ses articles 6, 16 à 18, 21 à 23, 25 à 27 et 29; vu la loi sur les établissements publics médicaux, du 19 septembre 1980; vu la loi sur les structures d’accueil de la petite enfance et sur l’accueil familial de jour, du 14 novembre 2003, décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -82,8 +78,6 @@ Au sens de la présente loi, on entend par :
 
 L’action du canton est complémentaire à celle des communes, notamment en matière de participation et de soutien aux activités des enfants et des jeunes, prévus aux articles 10 et 11 de la présente loi.
 
-silgeneve, 2
-
 ### Art. 8 Commission de l’enfance, de la jeunesse et du soutien à la parentalité <a id="art-8"></a>
 
 <sup>1</sup> Une commission consultative de l’enfance, de la jeunesse et du soutien à la parentalité (ci-après : la commission) est constituée.
@@ -141,8 +135,6 @@ En lien avec la loi sur la formation professionnelle, du 15 juin 2007, les forma
 
 #### Art. 15 Soutien à la parentalité <a id="art-15"></a>
 
-silgeneve, 3
-
 <sup>1</sup> Le département soutient la parentalité par des actions visant notamment à favoriser la construction d’une relation harmonieuse au sein de la famille, à promouvoir l’intégration sociale des membres de la famille et à prévenir les situations de négligences parentales, de comportements à risque et de carences éducatives.
 
 <sup>2</sup> Il déploie des prestations et collabore avec des organismes délivrant des prestations socio-éducatives de soutien à la parentalité.
@@ -197,8 +189,6 @@ Sous réserve des compétences du département chargé de la santé, le départe
 <sup>3</sup> Il assure les traitements spécifiques ordonnés par le Tribunal des mineurs.
 
 #### Art. 21 Gestion des situations de crise <a id="art-21"></a>
-
-silgeneve, 4
 
 <sup>1</sup> Le département intervient à la demande des établissements scolaires publics lors d’événements exceptionnels exposant des enfants et des jeunes dans leur intégrité physique ou psychique.
 
@@ -259,9 +249,6 @@ Lorsqu’il y a lieu de prendre des mesures de protection de l’enfant ou de st
 
 - a)  en accord avec les parents;
 - b)  sur décision de justice;
-
-silgeneve, 5
-
 - c)  sur décision du département prise en cas de péril au sens de l’article 27.
 
 <sup>4</sup> Le département assure le suivi du placement des enfants en vue de vérifier si la mesure est toujours nécessaire et prend les mesures en vue de sa levée si tel n’est plus le cas. Sont réservés les articles 17 et 19 de la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003, et l’article 42 de la loi fédérale sur la procédure pénale applicable aux mineurs, du 20 mars 2009.
@@ -284,12 +271,14 @@ Le département peut être mandaté pour assurer des expertises médico-légales
 
 ### Art. 32 Accueil et placement d’enfants hors du milieu familial <a id="art-32"></a>
 
-En vertu de l’article 316, alinéa 1, du code civil suisse, de l’ordonnance fédérale sur le placement d’enfants, du 19 octobre 1977, et de l’ordonnance sur les prestations de la Confédération dans le domaine de l’exécution des peines et des mesures, du 21 novembre 2007, le département est l’autorité compétente :
+<sup>1</sup> En vertu de l’article 316, alinéa 1, du code civil suisse, de l’ordonnance fédérale sur le placement d’enfants, du 19 octobre 1977, et de l’ordonnance sur les prestations de la Confédération dans le domaine de l’exécution des peines et des mesures, du 21 novembre 2007, le département est l’autorité compétente :
 
 - a)  pour autoriser et surveiller le placement d’enfants chez des parents nourriciers, dans une institution et à la journée;
 - b)  pour les prestations fournies dans le cadre du placement chez des parents nourriciers;
 - c)  pour interdire à une personne, pour une durée déterminée ou indéterminée, l’accueil de mineurs soit à titre personnel, soit dans le cadre d’un groupe ou d’une institution et cela notamment pour les recevoir, les réunir, les héberger, leur donner un enseignement, organiser ou diriger leurs loisirs. Cette compétence s’étend également aux personnes et institutions dispensées d’autorisation ou de surveillance;
 - d)  pour désigner l’office de liaison au sens de l’article 26 de l’ordonnance sur les prestations de la Confédération dans le domaine de l’exécution des peines et des mesures, du 21 novembre 2007.
+
+<sup>2</sup> Les hospitalisations sociales d’enfants ne doivent être permises qu’en dernier recours et si aucune alternative n’a pu être trouvée.<sup>(3)</sup>
 
 ### Art. 33 Adoption <a id="art-33"></a>
 
@@ -308,8 +297,6 @@ Sous réserve des compétences de la commission nationale du film et de la prote
 Le département est l’autorité compétente pour préaviser la demande d’aide financière au sens de la loi fédérale sur les aides financières à l’accueil extra-familial pour enfants, du 4 octobre 2002.
 
 ### Art. 36 Financement parental <a id="art-36"></a>
-
-silgeneve, 6
 
 <sup>1</sup> En vertu de leur obligation d’entretien, les parents participent au financement des prestations prévues par la présente loi.
 
@@ -366,8 +353,6 @@ L’intérêt à la protection d’un enfant ou d’un jeune constitue un intér
 
 <sup>1</sup> Les autorités compétentes désignées par le règlement d’application de la présente loi peuvent, dans le cadre de l’exécution de leurs tâches et lorsque les intérêts d’un enfant sont menacés, avoir recours aux forces de police.
 
-silgeneve, 7
-
 <sup>2</sup> Les autorités scolaires et les organismes publics et privés s’occupant d’enfants sont tenus de prêter leur concours aux autorités désignées par le règlement d’application de la présente loi.
 
 ### Art. 46 Secret professionnel <a id="art-46"></a>
@@ -397,16 +382,10 @@ Sont abrogées :
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur J 6 01 L sur l’enfance et la jeunesse 01.03.2018 19.05.2018 
 
-| J 6 01         L sur l’enfance et la jeunesse | 01.03.2018 | 19.05.2018 |
-|---|---|---|
+Modifications :
 
-Modifications : 18.02.2019 18.02.2019
-
-- 1.  n.t. : rectification selon 7C/1, B 2 05 (14/1, 14/2)
-
-| 2.  n. : 10/3, 10/4, 10/5, 10/6 | 15.05.2019 | 20.07.2019 |
-|---|---|---|
-
-silgeneve, 8
+- 1. n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (14/1, 14/2)
+- 2. n. : 10/3, 10/4, 10/5, 10/6 15.05.2019 20.07.2019
+- 3. n. : 32/2 25.02.2022 30.04.2022

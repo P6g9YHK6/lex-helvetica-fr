@@ -4,15 +4,13 @@ nr: "H 1 20"
 title: "Loi sur la mobilité"
 short: "LMob"
 link: "https://www.lexfind.ch/fe/de/tol/31156"
-version_date: "2016-11-19"
+version_date: "2022-04-30"
 type: "Loi"
 in_force_since: "2016-11-19"
 source_format: "pdf"
 ---
 
-# Texte en vigueur Nouvelle loi 
-
-## Loi sur la mobilité (LMob) 
+# Loi sur la mobilité (LMob) 
 
 du 23 septembre 2016
 
@@ -56,8 +54,6 @@ La présente loi a pour objet de définir la politique globale de la mobilité e
 
 <sup>3</sup> Le Conseil d’Etat veille à donner la priorité aux investissements en faveur des infrastructures de transport coordonnées avec la mise en œuvre de projets de développement urbain.
 
-silgeneve, 1
-
 ### Art. 6 Coordination avec la politique de l’énergie <a id="art-6"></a>
 
 <sup>1</sup> La politique globale de la mobilité s’inscrit dans l’objectif fédéral et cantonal de réduction de la consommation d’énergie et d’utilisation prioritaire des énergies renouvelables.
@@ -79,6 +75,20 @@ silgeneve, 1
 <sup>2</sup> En particulier, la garantie de la sécurité de tous les modes de déplacement, telle qu’elle est prévue à l’article 3, alinéa 2, est conçue comme une partie intégrante de la sécurité routière et du trafic.
 
 <sup>3</sup> Les principes fédéraux et cantonaux qui prévalent en matière de sécurité doivent être pris en compte dans la mise en œuvre de la politique globale de la mobilité.
+
+### Art. 8A<sup>(1)</sup> Responsabilité de l’Etat <a id="art-8a"></a>
+
+<sup>1</sup> L’Etat est exemplaire en matière de mobilité. Il encourage l’administration cantonale, les administrations communales et les institutions cantonales de droit public à un report modal en faveur des transports publics et de la mobilité douce.
+
+<sup>2</sup> L’Etat diminue les aménagements de stationnement en matière de transports individuels motorisés pour le personnel de l’administration cantonale travaillant aux horaires de bureau usuels. Pour atteindre ce but, il fixe des critères sélectifs pour l’attribution des places. Des exceptions sont prévues pour les véhicules dits de service.
+
+<sup>3</sup> Les places de stationnement libérées en ouvrage sont majoritairement ouvertes à la location auprès d’habitants vivant à proximité. Les places de stationnement libérées en surface sont majoritairement ouvertes à la location auprès d’habitants vivant à proximité, sous réserve de contraintes opérationnelles, techniques ou de réaménagements. Le solde des places est converti en stationnements dévolus aux deux-roues.
+
+<sup>4</sup> Les services d’urgence sont exclus de ce report modal. Le département veille à leur conserver des aménagements suffisants. Par service d’urgence, on entend les services de police, les sapeurs-pompiers et les services de santé essentiels.
+
+<sup>5</sup> L’Etat limite le nombre de véhicules de son parc automobile. La neutralité des émissions carbone est intégrée à la politique de renouvellement des véhicules de l’Etat avec comme objectif une conversion progressive de son parc automobile et sa neutralité globale d’ici 2030. Le renouvellement des véhicules spécialisés et des poids lourds de l’Etat est évalué sur la base de critères environnementaux objectifs et mesurables. Pour ces véhicules, les objectifs de la neutralité carbone sont également considérés au regard des limites de la technique, du marché et des coûts.
+
+<sup>6</sup> Dès l’entrée en vigueur de la loi 12770, le Conseil d’Etat rend rapport tous les 2 ans au Grand Conseil sur l’évolution de son parc automobile et la réduction des émissions carbone liée.
 
 ## Chapitre III Planification en matière de mobilité
 
@@ -113,8 +123,6 @@ silgeneve, 1
 
 <sup>1</sup> Sur la base de la stratégie multimodale à long terme et du programme multimodal à moyen terme, le Conseil d’Etat établit des plans d’actions thématiques, pour une période pluriannuelle.
 
-silgeneve, 2
-
 <sup>2</sup> Les plans d’actions thématiques sont les suivants :
 
 - a)  le plan d’actions du réseau routier, soumis aux dispositions de la loi sur les routes, du 28 avril 1967;
@@ -143,11 +151,8 @@ Le Conseil d’Etat édicte les dispositions d’application de la présente loi
 
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d’avis officielle.
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-| H 1 20        L sur la mobilité | 23.09.2016 | 19.11.2016 |
-|---|---|---|
+H 1 20     L sur la mobilité 23.09.2016 19.11.2016 Modification :
 
-Modification :  néant
-
-silgeneve, 3
+1\. n. : 8A 25.02.2022 30.04.2022
