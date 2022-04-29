@@ -4,15 +4,13 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2021-08-31"
+version_date: "2022-04-30"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur l’instruction publique (LIP) 
+# Loi sur l’instruction publique (LIP) 
 
 du 17 septembre 2015
 
@@ -59,10 +57,7 @@ La présente loi a pour objet de définir les objectifs généraux de l’instru
 
 - a)  le degré primaire, composé du cycle élémentaire et du cycle moyen;
 - b)  le degré secondaire I, soit le cycle d’orientation;
-- c)  le degré secondaire II :
-
-silgeneve, 1 1° formation générale, 2° formation professionnelle;
-
+- c)  le degré secondaire II : 1° formation générale, 2° formation professionnelle;
 - d)  le degré tertiaire A, regroupant les hautes écoles genevoises régies par des dispositions spécifiques;
 - e)  le degré tertiaire B, qui est régi, outre par la présente loi, par des dispositions spécifiques;
 - f)   le degré quaternaire, qui relève de la loi sur la formation continue des adultes, du 18 mai 2000.
@@ -116,8 +111,6 @@ Les députés peuvent visiter un établissement scolaire après autorisation du 
 
 <sup>11</sup> Le département, conformément à ses besoins, confie à une institution du tertiaire A la formation initiale des enseignants.
 
-silgeneve, 2
-
 ### Art. 8 Compétences des communes concernant le degré primaire <a id="art-8"></a>
 
 <sup>1</sup> Chaque commune doit avoir au moins une école du degré primaire, le Conseil d’Etat pouvant autoriser plusieurs communes à s’associer pour cela.
@@ -168,8 +161,6 @@ silgeneve, 2
 ### Art. 11 Respect des convictions politiques et religieuses <a id="art-11"></a>
 
 <sup>1</sup> L’enseignement public garantit le respect des convictions politiques et religieuses des élèves et des parents.
-
-silgeneve, 3
 
 <sup>2</sup> A cet égard, toute forme de propagande politique et religieuse est interdite auprès des élèves.
 
@@ -222,7 +213,7 @@ En vue de favoriser la cohésion sociale, conformément à la loi relative à la
 
 #### Art. 17 Objectifs du degré tertiaire B <a id="art-17"></a>
 
-silgeneve, 4 Les objectifs du degré tertiaire B permettent aux élèves d’approfondir et de compléter des connaissances et des compétences professionnelles en vue de l’obtention d’un diplôme ES, d’un diplôme professionnel supérieur ou d’un brevet reconnus par la Confédération.
+Les objectifs du degré tertiaire B permettent aux élèves d’approfondir et de compléter des connaissances et des compétences professionnelles en vue de l’obtention d’un diplôme ES, d’un diplôme professionnel supérieur ou d’un brevet reconnus par la Confédération.
 
 #### Art. 18 Evaluation du système scolaire – Buts <a id="art-18"></a>
 
@@ -270,8 +261,6 @@ Le département, en collaboration avec les directions générales, les directeur
 
 <sup>2</sup> Tout projet ou innovation pédagogique d’envergure qui implique un établissement scolaire dans son ensemble est inscrit dans le projet d’établissement qui est soumis aux partenaires du département, tel que prévu à l’article 13 de la présente loi, ainsi qu’à une autorisation préalable et à une évaluation par le département.
 
-silgeneve, 5
-
 <sup>3</sup> Lorsqu’un projet ou une innovation pédagogique déroge aux dispositions réglementaires, l’accord préalable du Conseil d’Etat est requis.
 
 ## Chapitre IV Soutiens et aménagements scolaires
@@ -316,9 +305,7 @@ Afin de permettre aux élèves dont les performances intellectuelles, sportives 
 
 ### Art. 30 Ayants droit <a id="art-30"></a>
 
-De la naissance à l’âge de 20 ans révolus, les enfants et les jeunes qui ont leur domicile dans le canton ont droit à des prestations de pédagogie spécialisée s’il est établi qu’ils sont entravés dans leurs possibilités de
-
-silgeneve, 6 développement et de formation au point qu’ils ne pourront pas ou ne peuvent plus suivre l’enseignement régulier sans soutien spécifique, ou lorsqu’un autre besoin éducatif particulier a été constaté.
+De la naissance à l’âge de 20 ans révolus, les enfants et les jeunes qui ont leur domicile dans le canton ont droit à des prestations de pédagogie spécialisée s’il est établi qu’ils sont entravés dans leurs possibilités de développement et de formation au point qu’ils ne pourront pas ou ne peuvent plus suivre l’enseignement régulier sans soutien spécifique, ou lorsqu’un autre besoin éducatif particulier a été constaté.
 
 ### Art. 31 Autorité compétente <a id="art-31"></a>
 
@@ -374,8 +361,6 @@ Les décisions en matière de pédagogie spécialisée prises par les autorités
 ### Art. 36 Concept cantonal <a id="art-36"></a>
 
 Le département veille à l’élaboration d’un concept cantonal pour la pédagogie spécialisée, en référence à l’article 7, alinéa 1, de l’accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée, du 25 octobre 2007.
-
-silgeneve, 7
 
 ## Chapitre VI Instruction obligatoire
 
@@ -437,8 +422,6 @@ silgeneve, 7
 
 <sup>1</sup> Le département vérifie en tout temps que l’instruction obligatoire dans les écoles privées ou à domicile est conforme aux dispositions légales et réglementaires.
 
-silgeneve, 8
-
 <sup>2</sup> Les écoles privées proposant un enseignement à des élèves en âge de scolarité obligatoire doivent dispenser un nombre suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale.
 
 <sup>3</sup> Le département peut exiger de la direction de l’école privée, respectivement des parents en cas de scolarisation à domicile, les renseignements et les documents nécessaires et charger un de ses représentants de visiter les locaux, d’assister à l’enseignement et de procéder à l’évaluation des élèves.
@@ -499,8 +482,6 @@ Les écoles privées délivrant une formation qualifiante ou pré-qualifiante du
 
 <sup>2</sup> Dans les établissements des degrés secondaire II et tertiaire B, il n’y a pas de frais d’écolage, sous réserve de l’alinéa 3.
 
-silgeneve, 9
-
 <sup>3</sup> Des frais d’écolage correspondant au montant maximum prévu à titre de participation financière des cantons signataires d’une convention intercantonale pour la filière considérée, ou, à défaut, d’un montant ne dépassant pas le 80% du coût moyen annuel de la formation, peuvent être perçus auprès de l’élève majeur ou des parents de l’élève mineur par le département pour admettre, dans les limites des places disponibles, des élèves auxquels ni une loi cantonale ou fédérale, ni une convention intercantonale, voire internationale, ne reconnaît un droit à être admis. Les montants des frais d’écolage, ainsi que l’instance seule habilitée à autoriser ces admissions, sont définis par voie réglementaire.
 
 ### Art. 52 Taxes scolaires <a id="art-52"></a>
@@ -513,7 +494,7 @@ Les élèves des degrés secondaire II et tertiaire B peuvent être soumis au pa
 
 <sup>2</sup> Un émolument, dont le montant est fixé par le département en fonction du prix des fournitures du matériel considéré, peut être perçu en contrepartie de la valeur des fournitures et du matériel scolaire mis à disposition des élèves des établissements secondaires I et II ainsi que tertiaire B.
 
-<sup>3</sup> Une participation financière des élèves peut être demandée pour les frais de transport, d’hébergement et de repas, et pour le coût des billets permettant d’assister à une manifestation culturelle ou sportive, lors de sorties scolaires.
+<sup>3</sup> Une participation financière des élèves peut être demandée aux parents pour les frais liés à une sortie scolaire, comme les frais de transport, d’hébergement, de repas ou pour le coût du billet permettant d’assister à une manifestation culturelle ou sportive. A l’école obligatoire, la participation des élèves aux sorties, notamment les sorties culturelles, sportives et les camps, est obligatoire. Dans ce cas, la participation financière demandée aux élèves ne peut pas dépasser le montant des frais économisés par les parents en raison de l’absence de leur enfant. Le coût additionnel est pris en charge par le canton et les communes.<sup>(15)</sup>
 
 <sup>4</sup> Un émolument pour l’établissement d’attestations particulières et de duplicatas peut être fixé par règlement du Conseil d’Etat.
 
@@ -550,8 +531,6 @@ Les élèves des degrés secondaire II et tertiaire B peuvent être soumis au pa
 <sup>4</sup> L’autorité scolaire peut accorder à un élève, au cours de sa scolarité, l’autorisation d’être admis dans l’année de scolarité immédiatement supérieure à celle qu’il devrait suivre.
 
 ### Art. 57 Conditions d’admission <a id="art-57"></a>
-
-silgeneve, 10
 
 <sup>1</sup> Tout enfant, dès l’âge de 4 ans révolus au 31 juillet, doit être inscrit à l’école dans les 3 jours qui suivent son arrivée à Genève.
 
@@ -614,8 +593,6 @@ Le degré primaire dure 8 ans et comprend 2 cycles d’une durée de 4 ans chacu
 
 En fonction des besoins des élèves, les établissements organisent des mesures adaptées de soutien pédagogique et des études surveillées. Elles constituent des prestations complémentaires visant la réussite et le maintien de l’élève dans sa classe.
 
-silgeneve, 11
-
 ### Section 5 Promotion et redoublement
 
 #### Art. 65 Conditions <a id="art-65"></a>
@@ -672,7 +649,7 @@ Le degré secondaire I (cycle d’orientation) dure 3 ans. Il comprend les 9<sup
 
 #### Art. 71 Effectifs <a id="art-71"></a>
 
-En sus des dispositions prévues à l’article 50, les effectifs des classes doivent permettre les réorientations. silgeneve, 12
+En sus des dispositions prévues à l’article 50, les effectifs des classes doivent permettre les réorientations.
 
 #### Art. 72 Admission des élèves des écoles primaires <a id="art-72"></a>
 
@@ -730,8 +707,6 @@ Les connaissances et compétences scolaires de chaque élève font l’objet d�
 
 #### Art. 78 Aide psychologique et socio-éducative <a id="art-78"></a>
 
-silgeneve, 13
-
 <sup>1</sup> Afin de favoriser la scolarisation de tous les élèves, l’orientation continue est complétée notamment par des aides psychologique et socio-éducative assurées par des professionnels qualifiés dont l’action est coordonnée par la direction générale en collaboration avec l’office de l’enfance et de la jeunesse et l’office médicopédagogique.
 
 <sup>2</sup> Ces aides contribuent en outre à l’orientation des élèves et à la prévention en matière de difficultés liées à l’adolescence.
@@ -785,9 +760,6 @@ silgeneve, 13
 
 - a)  à la maturité gymnasiale ou à la maturité professionnelle intégrée;
 - b)  au certificat de culture générale;
-
-silgeneve, 14
-
 - c)  aux certificats fédéraux de capacité, sous réserve de la réussite du concours d’entrée aux écoles de métiers et des places disponibles.
 
 <sup>6</sup> Aux conditions fixées par le règlement du degré secondaire II, un bilan certificatif de fin de dernière année du cycle d’orientation avec des résultats supérieurs à la promotion peut donner accès directement à une filière plus exigeante du degré secondaire II.
@@ -843,8 +815,6 @@ Au terme de la scolarité obligatoire, une cérémonie est organisée dans chaqu
 
 <sup>1</sup> Les conditions d’admission, de promotion et d’obtention des titres sont fixées par voie réglementaire.
 
-silgeneve, 15
-
 <sup>2</sup> La répétition d’une année scolaire ne constitue pas un droit. Les conditions de son autorisation sont fixées par voie réglementaire.
 
 ### Art. 86 Dispositifs de suivi et d’encadrement des élèves en difficulté <a id="art-86"></a>
@@ -893,8 +863,6 @@ La coordination de l’école de culture générale est confiée à la conféren
 
 #### Art. 93 Objectif <a id="art-93"></a>
 
-silgeneve, 16
-
 <sup>1</sup> Les centres de formation professionnelle offrent :
 
 - a)  aux personnes en formation en entreprise, l’enseignement professionnel et général;
@@ -942,7 +910,7 @@ Une commission de formation professionnelle est instituée par centre conformém
 
 #### Art. 99 Principe <a id="art-99"></a>
 
-silgeneve, 17 Les classes d’accueil et les centres de transition scolaire et professionnelle sont destinés aux jeunes gens de 15 à 20 ans qui poursuivent leur formation. Elles dépendent de la direction générale du degré secondaire II.
+Les classes d’accueil et les centres de transition scolaire et professionnelle sont destinés aux jeunes gens de 15 à 20 ans qui poursuivent leur formation. Elles dépendent de la direction générale du degré secondaire II.
 
 #### Art. 100 Classes d’accueil <a id="art-100"></a>
 
@@ -993,8 +961,6 @@ Les dépenses affectées à la formation continue figurent au budget de l’Etat
 <sup>4</sup> Les écoles de musique accréditées s’associent pour constituer la Confédération des écoles genevoises de musique. Cette dernière a pour mission de piloter et de coordonner la réalisation d’une palette d’enseignements de base répondant aux exigences de qualité, de diversité, de complémentarité, d’équité et de continuité. Dans ce cadre, elle veille à corriger les inégalités de chance de réussite dans les 4 domaines considérés. En outre, elle garantit l’articulation des enseignements de base avec la formation professionnelle subséquente en hautes écoles. De plus, elle veille à l’organisation et à la gestion optimales des services et ressources mis en commun par les écoles accréditées. Par ailleurs, elle collabore étroitement avec l’école publique dans la recherche d’une articulation optimale des enseignements de base dispensés dans les écoles accréditées, d’une part, et dans les établissements scolaires publics, d’autre part. A cet effet, elle est mise au bénéfice d’une convention d’objectifs pluriannuelle.
 
 ### Enseignement professionnel en hautes écoles
-
-silgeneve, 18
 
 <sup>5</sup> Demeurent réservées :
 
@@ -1054,9 +1020,6 @@ silgeneve, 18
 - c)  attribution de l’élève à un degré et à une classe;
 - d)  évaluation du travail de l’élève et mesures de soutien pédagogique;
 - e)  mesures liées au comportement de l’élève, en particulier les absences et les arrivées tardives;
-
-silgeneve, 19
-
 - f)   sanctions disciplinaires;
 - g)  besoins particuliers de l’élève, notamment en matière d’enseignement spécialisé;
 - h)  données relatives à la santé de l’élève.
@@ -1107,8 +1070,6 @@ silgeneve, 19
 - b)  un membre représentant le corps enseignant;
 - c)  un membre représentant les élèves majeurs.
 
-silgeneve, 20
-
 <sup>5</sup> Lorsqu’une situation identique concerne au moins un élève mineur et un ou plusieurs élèves majeurs, un membre représentant les parents d’élèves fait partie du conseil.
 
 <sup>6</sup> Les membres du conseil de discipline ainsi qu’un suppléant au moins pour chacun d’eux sont désignés par le Conseil d’Etat pour 3 ans. La désignation des représentantes ou représentants du corps enseignant, des parents et des élèves majeurs intervient sur proposition des associations représentatives d’enseignants, de parents et d’élèves reconnues par le département.
@@ -1149,11 +1110,11 @@ Le Conseil d’Etat fixe la composition, les droits et devoirs ainsi que les car
 
 <sup>2</sup> L’obligation de garder le secret subsiste après la cessation des rapports de service.
 
-<sup>3</sup> La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
+<sup>3</sup> La violation du secret de fonction est sanctionnée par l’article 320 du code pénal suisse, du 21 décembre 1937, sans préjudice du prononcé de sanctions disciplinaires.
 
 <sup>4</sup> L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé.
 
-<sup>5</sup> L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département.
+<sup>5</sup> L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal suisse, du 21 décembre 1937, est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département.
 
 ### Art. 125 Protection de la personnalité <a id="art-125"></a>
 
@@ -1166,8 +1127,6 @@ Le Conseil d’Etat fixe la composition, les droits et devoirs ainsi que les car
 ### Art. 126 Domicile <a id="art-126"></a>
 
 <sup>1</sup> Le Conseil d’Etat peut exiger des membres du personnel enseignant occupant une fonction permanente l’obligation de résidence dans le canton de Genève si l’intérêt public le commande, notamment quand l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction.
-
-silgeneve, 21
 
 <sup>2</sup> Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du personnel de l’Etat.
 
@@ -1216,8 +1175,6 @@ silgeneve, 21
 <sup>6</sup> Dans l’enseignement secondaire I et II général, la nomination est subordonnée, pour les enseignants formés à Genève, à l’obtention d’une maîtrise universitaire (master) ainsi qu’à l’obtention d’un titre d’enseignement reconnu par la Conférence suisse des directeurs cantonaux de l’instruction publique. La nomination des enseignants n’ayant pas été formés à Genève est subordonnée à l’obtention d’un titre d’enseignement reconnu par la Conférence suisse des directeurs cantonaux de l’instruction publique.
 
 <sup>7</sup> Dans les centres de formation professionnelle, la nomination est subordonnée à l’obtention d’un titre d’enseignement conforme à la loi fédérale sur la formation professionnelle, du 13 décembre 2002. Une commission, dont la composition est fixée par voie réglementaire, préavise la nomination. Le département peut, même après le préavis, instituer un concours entre les candidats ou certains d’entre eux.
-
-silgeneve, 22
 
 ### Enseignement spécialisé
 
@@ -1274,8 +1231,6 @@ silgeneve, 22
 
 <sup>3</sup> Un changement d’affectation ne peut entraîner de diminution de traitement.
 
-silgeneve, 23
-
 <sup>4</sup> Sont réservés les cas individuels de changement d’affectation intervenant comme alternative à la résiliation des rapports de service au sens de l’article 141.
 
 #### Art. 135 Qualité des prestations <a id="art-135"></a>
@@ -1325,8 +1280,6 @@ Afin de conserver la collaboration d’un membre de son personnel enseignant dif
 <sup>6</sup> Aucune indemnité n’est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.
 
 #### Art. 141 Résiliation des rapports de service pour motif fondé – Corps enseignant nommé <a id="art-141"></a>
-
-silgeneve, 24
 
 <sup>1</sup> Le Conseil d’Etat peut, pour motif fondé, résilier les rapports de service d’un membre du corps enseignant. Il peut déléguer cette compétence au conseiller d’Etat chargé du département agissant d’entente avec l’office du personnel de l’Etat. La décision est motivée.
 
@@ -1380,8 +1333,6 @@ silgeneve, 24
 
 <sup>4</sup> A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre que celui qui découle de la décision finale. La révocation pour violation des devoirs de service ou de fonction peut cependant agir rétroactivement au jour d’ouverture de l’enquête administrative.
 
-silgeneve, 25
-
 #### Art. 145 Coordination avec d’autres procédures administrative, civile et pénale <a id="art-145"></a>
 
 <sup>1</sup> Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire administrative, celle-ci est saisie préalablement.
@@ -1428,13 +1379,10 @@ Modifications :
 - 3. n.t. : 112/4 03.06.2016 01.01.2018
 - 4. n. : (d. : 79/2 >> 79/3) 79/2, 79/4 24.02.2017 01.08.2018
 - 5. n.t. : rectification selon 7C/1, B 2 05 15.11.2017 15.11.2017 (131/1)
-- 6. n. : 33/4; n.t. : 8/2 01.03.2018 19.05.2018
-- 7. n.t. : rectification selon 7C/1, B 2 05 (5, 18.02.2019 18.02.2019 104/2, 116/3)
+- 6. n. : 33/4; n.t. : 8/2 01.03.2018 19.05.2018 7. n.t. : rectification selon 7C/1, B 2 05 (5, 18.02.2019 18.02.2019 104/2, 116/3)
 
-silgeneve, 26 8. n. : 8/10; 22.03.2019 01.07.2019 n.t. : 8/6b;
+8\. n. : 8/10; 22.03.2019 01.07.2019 n.t. : 8/6b;
 
 - a. : chap. XVI, 108, 109, 110, 111, 112, 113
 
-9\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (104/2) 10. n.t. : 12 15.05.2019 20.07.2019 11. a. : 59 27.02.2020 04.07.2020 12. n.t. : 63/1 28.02.2020 04.07.2020 13. n.t. : rectification selon 7C/1, B 2 05 02.09.2020 02.09.2020 (84/1b, 84/4, 84/5) 14. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (104/2)
-
-silgeneve, 27
+9\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (104/2) 10. n.t. : 12 15.05.2019 20.07.2019 11. a. : 59 27.02.2020 04.07.2020 12. n.t. : 63/1 28.02.2020 04.07.2020 13. n.t. : rectification selon 7C/1, B 2 05 02.09.2020 02.09.2020 (84/1b, 84/4, 84/5) 14. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (104/2) 15. n.t. : 53/3 25.02.2022 30.04.2022
