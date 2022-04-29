@@ -15,7 +15,7 @@
 | [H 1 05.16](H%201%2005.16%20R%C3%A8glement%20sur%20les%20patrouilleurs%20et%20patrouilleuses%20scolaires%20adultes%20%28RPSA%29.md) | Règlement sur les patrouilleurs et patrouilleuses scolaires adultes | RPSA | 1994-01-01 | 2021-08-31 |
 | [H 1 10.03](H%201%2010.03%20R%C3%A8glement%20concernant%20la%20circulation%20et%20le%20stationnement%20des%20v%C3%A9hicules%20sur%20les%20terrains%20priv%C3%A9s%20%28RCSV%29.md) | Règlement concernant la circulation et le stationnement des véhicules sur les terrains privés | RCSV | 1994-01-01 | 2018-09-04 |
 | [H 1 13](H%201%2013%20Loi%20sur%20la%20Fondation%20des%20parkings%20%28LFPark%29.md) | Loi sur la Fondation des parkings | LFPark | 2004-03-13 | 2018-05-01 |
-| [H 1 20](H%201%2020%20Loi%20sur%20la%20mobilit%C3%A9%20%28LMob%29.md) | Loi sur la mobilité | LMob | 2016-11-19 | 2016-11-19 |
+| [H 1 20](H%201%2020%20Loi%20sur%20la%20mobilit%C3%A9%20%28LMob%29.md) | Loi sur la mobilité | LMob | 2016-11-19 | 2022-04-30 |
 | [H 1 21](H%201%2021%20Loi%20pour%20une%20mobilit%C3%A9%20coh%C3%A9rente%20et%20%C3%A9quilibr%C3%A9e%20%28LMCE%29.md) | Loi pour une mobilité cohérente et équilibrée | LMCE | 2016-07-02 | 2020-10-17 |
 | [H 1 21.03](H%201%2021.03%20R%C3%A8glement%20relatif%20aux%20plans%20de%20mobilit%C3%A9%20d%27entreprises%20%28RPMob%29.md) | Règlement relatif aux plans de mobilité d'entreprises | RPMob | 2021-06-23 | 2021-06-23 |
 | [H 1 31](H%201%2031%20Loi%20sur%20les%20taxis%20et%20les%20voitures%20de%20transport%20avec%20chauffeur%20%28LTVTC%29.md) | Loi sur les taxis et les voitures de transport avec chauffeur | LTVTC | 2017-07-01 | 2022-01-28 |
