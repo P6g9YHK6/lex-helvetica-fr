@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -27,3 +27,4 @@
 | [122](122%20Loi%20f%C3%A9d%C3%A9rale%20interdisant%20les%20groupes%20%C2%ABAl-Qa%C3%AFda%C2%BB%20et%20%C2%ABEtat%20islamique%C2%BB%20et%20les%20organisations%20apparent%C3%A9es.md) | Loi fédérale du 12 décembre 2014 interdisant les groupes «Al-Qaïda» et «Etat islamique» et les organisations apparentées |  | 2015-01-01 | 2019-01-01 ([RO 2018 3345](https://fedlex.data.admin.ch/eli/oc/2018/542)) |
 | [124](124%20Ordonnance%20sur%20l%27engagement%20d%27entreprises%20de%20s%C3%A9curit%C3%A9%20priv%C3%A9es%20par%20des%20autorit%C3%A9s%20f%C3%A9d%C3%A9rales%20pour%E2%80%A6.md) | Ordonnance du 24 juin 2015 sur l'engagement d'entreprises de sécurité privées par des autorités fédérales pour l'exécution de tâches en matière de protection (Ordonnance sur l'engagement d'entreprises de sécurité, OESS) | OESS | 2015-09-01 | 2015-10-20 ([RO 2015 3975](https://fedlex.data.admin.ch/eli/oc/2015/668)) |
 | [125](125%20Ordonnance%20concernant%20le%20port%20d%27uniformes%20%C3%A9trangers%20en%20Suisse%20et%20de%20l%27uniforme%20militaire%20suisse%E2%80%A6.md) | Ordonnance du 4 novembre 1970 concernant le port d'uniformes étrangers en Suisse et de l'uniforme militaire suisse à l'étranger |  | 1971-01-01 | 2001-10-01 ([RO 2001 2323](https://fedlex.data.admin.ch/eli/oc/2001/338)) |
+| [128](128%20Loi%20f%C3%A9d%C3%A9rale%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%20%28Loi%20sur%20la%20s%C3%A9curit%C3%A9%20de%20l%E2%80%99information%2C%20LSI%29.md) | Loi fédérale du 18 décembre 2020 sur la sécurité de l’information (Loi sur la sécurité de l’information, LSI) | LSI | 2022-05-01 | 2022-05-01 ([RO 2022 232](https://fedlex.data.admin.ch/eli/oc/2022/232)) |
