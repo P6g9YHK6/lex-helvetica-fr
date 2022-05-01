@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -20,5 +20,4 @@
 | [832.122](832.122%20Arr%C3%AAt%C3%A9%20concernant%20l%27organisation%20de%20la%20Fondation%20Fran%C3%A7ois-Louis%20Borel.md) | Arrêté concernant l'organisation de la Fondation François-Louis Borel |  | 1969-10-10 | 1969-10-10 |
 | [832.141](832.141%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20collective%20neuch%C3%A2teloise%20de%20travail%20pour%20le%20personnel%20%C3%A9ducatif%E2%80%A6.md) | Arrêté approuvant la convention collective neuchâteloise de travail pour le personnel éducatif et socio-professionnel et ses avenants Nos 2, 3, 4 et 5 |  | 1992-12-07 | 2021-05-25 |
 | [832.142](832.142%20Arr%C3%AAt%C3%A9%20approuvant%20la%20convention%20collective%20de%20travail%20pour%20m%C3%A9decins-assistant-e-s%20et%20chef-fe-s%E2%80%A6.md) | Arrêté approuvant la convention collective de travail pour médecins-assistant-e-s et chef-fe-s de clinique |  | 2003-04-23 | 2003-04-23 |
-| [832.143](832.143%20Arr%C3%AAt%C3%A9%20approuvant%20les%20conventions%20collectives%20de%20travail%20%28CCT%20sant%C3%A9%2021%29%20de%20droit%20public%20et%20de%20droit%E2%80%A6.md) | Arrêté approuvant les conventions collectives de travail (CCT santé 21) de droit public et de droit privé du secteur de la santé du canton de Neuchâtel 2008-2012, leurs règlements et avenant, ainsi que la convention tripartite |  | 2004-07-01 | 2013-01-01 |
 | [832.144.0](832.144.0%20Arr%C3%AAt%C3%A9%20approuvant%20l%27annexe%203%20%28conditions%20de%20travail%20des%20stagiaires%29%20%C3%A0%20la%20convention%20collective%E2%80%A6%20%28CCT-ES%29.md) | Arrêté approuvant l'annexe 3 (conditions de travail des stagiaires) à la convention collective de travail du secteur des établissements spécialisés du canton de Neuchâtel (CCT-ES) |  | 2008-01-01 | 2008-01-01 |
