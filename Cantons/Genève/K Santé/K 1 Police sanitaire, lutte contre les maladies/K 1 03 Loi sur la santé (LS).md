@@ -4,15 +4,13 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2021-06-02"
+version_date: "2022-05-14"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
 ---
 
-# Texte en vigueur
-
-## Loi sur la santé (LS) 
+# Loi sur la santé (LS) 
 
 du 7 avril 2006
 
@@ -54,8 +52,6 @@ Le GRAND CONSEIL de la République et canton de Genève, vu les articles 117a à
 - j)   la surveillance des activités du domaine de la santé.
 
 ### Art. 4 Obligations de l'Etat et des communes <a id="art-4"></a>
-
-silgeneve, 1
 
 <sup>1</sup> L’Etat et les communes tiennent compte de la santé dans la définition et la réalisation de leurs tâches et soutiennent l’aménagement de conditions de vie favorables à la santé.
 
@@ -116,8 +112,6 @@ silgeneve, 1
 
 ### Art. 9 Médecin, pharmacien et chimiste cantonaux <a id="art-9"></a>
 
-silgeneve, 2
-
 <sup>1</sup> Le médecin cantonal est chargé des tâches que lui attribuent la présente loi, la législation cantonale ainsi que la législation fédérale, notamment la lutte contre les maladies transmissibles et les abus de stupéfiants.
 
 <sup>2</sup> Le pharmacien cantonal est chargé des tâches que lui attribuent la présente loi et la législation fédérale, notamment le contrôle des produits thérapeutiques, des stupéfiants et des toxiques.
@@ -142,7 +136,7 @@ silgeneve, 2
 
 ### Art. 12 Autorité supérieure de levée du secret professionnel <a id="art-12"></a>
 
-<sup>1</sup> Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ciaprès : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse.
+<sup>1</sup> Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ciaprès : la commission du secret professionnel) conformément à l’article 321 chiffre 2 du code pénal suisse, du 21 décembre 1937.
 
 <sup>2</sup> Elle est composée de 3 membres dont un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé et un représentant d’organisations se vouant statutairement à la défense des droits des patients.<sup>(12)</sup>
 
@@ -166,7 +160,7 @@ silgeneve, 2
 
 <sup>4</sup> La commission exerce en toute indépendance les compétences que le présent article lui confère.
 
-<sup>5</sup> Les membres de la commission, y compris le personnel auxiliaire, sont soumis au secret professionnel au sens de l’article 321 du code pénal suisse.
+<sup>5</sup> Les membres de la commission, y compris le personnel auxiliaire, sont soumis au secret professionnel au sens de l’article 321 du code pénal suisse, du 21 décembre 1937.
 
 <sup>6</sup> La commission est composée de 5 membres soit un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé, un spécialiste de bioéthique, un avocat et un représentant d’organisations se vouant statutairement à la défense des droits des patients.
 
@@ -177,8 +171,6 @@ silgeneve, 2
 <sup>9</sup> Dans les cas qui le justifient, la commission alerte immédiatement le Ministère public.
 
 ### Art. 13 Communes <a id="art-13"></a>
-
-silgeneve, 3
 
 <sup>1</sup> Les communes veillent, dans le cadre de leurs compétences, au maintien de l’hygiène générale conformément à l’article 125 de la présente loi.
 
@@ -241,8 +233,6 @@ La prévention comprend l’ensemble des mesures ayant pour but d’éviter la s
 
 <sup>2</sup> Il soutient également les mesures de prévention des maladies et accidents professionnels.
 
-silgeneve, 4
-
 #### Art. 20 Promotion de la santé des personnes âgées <a id="art-20"></a>
 
 L’Etat soutient et encourage les mesures de promotion de la santé et de prévention en faveur des personnes âgées, en particulier celles visant à maintenir et à prolonger l’autonomie des personnes âgées, si possible dans le cadre de vie de leur choix.
@@ -303,8 +293,6 @@ L’Etat soutient l’information et les actions de promotion de la santé sexue
 
 <sup>2</sup> La publicité pour les boissons alcoolisées, les produits du tabac et les produits assimilés au tabac, les médicaments et les autres substances nuisibles à la santé est interdite dans les limites des dispositions fédérales et cantonales.<sup>(26)</sup>
 
-silgeneve, 5
-
 #### Chapitre IIIA<sup>(20)</sup> Coopération en phase de détention et d’exécution d’une peine ou d’une mesure 
 
 ##### Art. 27A<sup>(20)</sup> Echange d’informations <a id="art-27a"></a>
@@ -340,8 +328,6 @@ silgeneve, 5
 ### Art. 29 Plan cantonal de promotion de la santé et de prévention <a id="art-29"></a>
 
 <sup>1</sup> Le plan cantonal de promotion de la santé et de prévention détermine les besoins en fonction des domaines concernés et définit les mesures propres à les satisfaire. Il tient compte des initiatives d’organismes privés, des projets des communes et des organismes publics cantonaux ainsi que des actions menées par les autres cantons et la Confédération.
-
-silgeneve, 6
 
 <sup>2</sup> Le plan cantonal accorde une attention spéciale aux populations se trouvant dans une situation sociale, sanitaire ou économique défavorable et aux différences de cultures. Il tient compte des besoins de l’individu spécifiques à chaque étape de sa vie.
 
@@ -395,8 +381,6 @@ silgeneve, 6
 
 ## Chapitre V Relations entre patients et professionnels de la santé
 
-silgeneve, 7
-
 ### Section 1 Dispositions générales
 
 #### Art. 34 Champ d'application <a id="art-34"></a>
@@ -405,9 +389,9 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 #### Art. 35<sup>(11)</sup> Admission des patients dans les institutions de santé <a id="art-35"></a>
 
-<sup>1</sup> Nul ne peut être admis contre son gré dans une institution de santé, sauf sur la base d'une décision de placement à des fins d'assistance ou d'une mesure thérapeutique ou d'internement selon le code pénal suisse.
+<sup>1</sup> Nul ne peut être admis contre son gré dans une institution de santé, sauf sur la base d'une décision de placement à des fins d'assistance ou d'une mesure thérapeutique ou d'internement selon le code pénal suisse, du 21 décembre 1937.
 
-<sup>2</sup> Le placement à des fins d'assistance est réglé par le code civil suisse et la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. L'admission des personnes faisant l'objet d'une mesure thérapeutique ou d'un internement est régie par le code pénal suisse et la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 27 août 2009.
+<sup>2</sup> Le placement à des fins d'assistance est réglé par le code civil suisse, du 10 décembre 1907, et la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012. L'admission des personnes faisant l'objet d'une mesure thérapeutique ou d'un internement est régie par le code pénal suisse, du 21 décembre 1937, et la loi d'application du code pénal suisse et d'autres lois fédérales en matière pénale, du 27 août 2009.
 
 #### Art. 36 Sortie d’une institution de santé <a id="art-36"></a>
 
@@ -431,7 +415,7 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 <sup>1</sup> Le patient suivi par une institution de santé a droit à une assistance et à des conseils. Il a droit en particulier au soutien de ses proches.
 
-<sup>2</sup> Le patient séjournant dans une institution de santé a le droit de demander un accompagnement par un représentant d'organisme ou une personne reconnue à cette fin par le département. Il a également droit à cet accompagnement pendant la durée de toutes les procédures découlant de la présente loi ou des dispositions du code civil suisse relatives au placement à des fins d'assistance.<sup>(11)</sup>
+<sup>2</sup> Le patient séjournant dans une institution de santé a le droit de demander un accompagnement par un représentant d'organisme ou une personne reconnue à cette fin par le département. Il a également droit à cet accompagnement pendant la durée de toutes les procédures découlant de la présente loi ou des dispositions du code civil suisse, du 10 décembre 1907, relatives au placement à des fins d'assistance.<sup>(11)</sup>
 
 <sup>3</sup> Les institutions tiennent à disposition des patients une liste des organismes et individus admis à accompagner les patients.
 
@@ -445,13 +429,8 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 <sup>1</sup> Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée par un patient ou un résidant, si les conditions suivantes sont remplies :
 
-- a)  le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider,
-
-2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
-
+- a)  le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider, 2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
 - b)  des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résidant.
-
-silgeneve, 8
 
 <sup>2</sup> Le médecin directement en charge du patient hospitalisé ou le médecin-traitant du résidant en EMS peut, en cas de doute sur les conditions énoncées à l’alinéa 1, solliciter l’avis d’un autre médecin autorisé à pratiquer dans le canton de Genève ou, si une telle commission existe, l’avis d’une commission d’évaluation interne à l’établissement ou représentative des établissements. Les mêmes prérogatives peuvent aussi être exercées par le médecin responsable de l’établissement.
 
@@ -511,8 +490,6 @@ Toute personne a droit aux soins qu’exige son état de santé à toutes les é
 
 #### Art. 46 Choix libre et éclairé – Personne capable de discernement <a id="art-46"></a>
 
-silgeneve, 9
-
 <sup>1</sup> Aucun soin ne peut être fourni sans le consentement libre et éclairé du patient capable de discernement, qu’il soit majeur ou mineur.
 
 <sup>2</sup> Le patient peut retirer son consentement en tout temps.
@@ -523,19 +500,19 @@ silgeneve, 9
 
 <sup>2</sup> Elle peut également désigner une personne physique qui sera appelée à s'entretenir avec le médecin sur les soins à lui administrer et à décider en son nom au cas où elle deviendrait incapable de discernement. Elle peut donner des instructions à cette personne.
 
-<sup>3</sup> Les dispositions du code civil suisse sur les directives anticipées du patient s'appliquent pour le surplus.
+<sup>3</sup> Les dispositions du code civil suisse, du 10 décembre 1907, sur les directives anticipées du patient s'appliquent pour le surplus.
 
 #### Art. 48<sup>(11)</sup> Représentation dans le domaine médical <a id="art-48"></a>
 
 <sup>1</sup> Lorsqu'une personne incapable de discernement doit recevoir des soins médicaux sur lesquels elle ne s'est pas déterminée dans des directives anticipées, le médecin traitant établit le traitement avec la personne habilitée à la représenter dans le domaine médical.
 
-<sup>2</sup> Les personnes habilitées à représenter la personne incapable de discernement dans le domaine médical sont celles désignées par le code civil suisse, dont les dispositions en la matière s'appliquent pour le surplus.
+<sup>2</sup> Les personnes habilitées à représenter la personne incapable de discernement dans le domaine médical sont celles désignées par le code civil suisse, du 10 décembre 1907, dont les dispositions en la matière s'appliquent pour le surplus.
 
 #### Art. 49<sup>(11)</sup> Cas d'urgence <a id="art-49"></a>
 
 <sup>1</sup> En cas d'urgence, le médecin administre les soins médicaux conformément à la volonté présumée et aux intérêts de la personne incapable de discernement.
 
-<sup>2</sup> Les dispositions du code civil suisse s'appliquent pour le surplus.
+<sup>2</sup> Les dispositions du code civil suisse, du 10 décembre 1907, s'appliquent pour le surplus.
 
 #### Art. 50 Mesures de contrainte – En général <a id="art-50"></a>
 
@@ -554,7 +531,7 @@ silgeneve, 9
 
 <sup>1</sup> La surveillance du patient est renforcée pendant toute la durée de la mesure de contrainte, dont le maintien fait l’objet d’évaluations régulières et fréquentes. Un protocole comprenant le but et le type de chaque mesure utilisée, ainsi que le nom de la personne responsable et le résultat des évaluations est inséré dans le dossier du patient.
 
-<sup>2</sup> Le patient ou la personne habilitée à le représenter peut s'adresser au Tribunal de protection de l'adulte et de l'enfant pour demander l'interdiction ou la levée des mesures de contrainte. Les dispositions du code civil suisse régissant la procédure en matière de mesures limitant la liberté de mouvement s'appliquent par analogie.<sup>(11)</sup>
+<sup>2</sup> Le patient ou la personne habilitée à le représenter peut s'adresser au Tribunal de protection de l'adulte et de l'enfant pour demander l'interdiction ou la levée des mesures de contrainte. Les dispositions du code civil suisse, du 10 décembre 1907, régissant la procédure en matière de mesures limitant la liberté de mouvement s'appliquent par analogie.<sup>(11)</sup>
 
 ### Section 3 Traitement des données relatives à la santé du patient
 
@@ -568,7 +545,7 @@ silgeneve, 9
 
 #### Art. 53 Contenu du dossier <a id="art-53"></a>
 
-silgeneve, 10 Le dossier comprend toutes les pièces concernant le patient, notamment l’anamnèse, le résultat de l’examen clinique et des analyses effectuées, l’évaluation de la situation du patient, les soins proposés et ceux effectivement prodigués, avec l’indication de l’auteur et de la date de chaque inscription.
+Le dossier comprend toutes les pièces concernant le patient, notamment l’anamnèse, le résultat de l’examen clinique et des analyses effectuées, l’évaluation de la situation du patient, les soins proposés et ceux effectivement prodigués, avec l’indication de l’auteur et de la date de chaque inscription.
 
 #### Art. 54 Dossier informatisé <a id="art-54"></a>
 
@@ -586,9 +563,9 @@ Le dossier du patient peut être tenu sous forme informatisée, pour autant que 
 
 <sup>2</sup> A cet effet, les proches désignent un médecin chargé de recueillir les données médicales nécessaires à leur information et de les leur transmettre.
 
-<sup>3</sup> Les médecins concernés doivent saisir la commission chargée de statuer sur les demandes de levée du secret professionnel, au sens de l’article 321, alinéa 2, du code pénal suisse.
+<sup>3</sup> Les médecins concernés doivent saisir la commission chargée de statuer sur les demandes de levée du secret professionnel, au sens de l’article 321, alinéa 2, du code pénal suisse, du 21 décembre 1937.
 
-<sup>4</sup> Par proches, on entend les personnes visées à l’article 378, alinéa 1, du code civil suisse.
+<sup>4</sup> Par proches, on entend les personnes visées à l’article 378, alinéa 1, du code civil suisse, du 10 décembre 1907.
 
 #### Art. 56 Traitement des données <a id="art-56"></a>
 
@@ -619,8 +596,6 @@ Le dossier du patient peut être tenu sous forme informatisée, pour autant que 
 <sup>5</sup> L’article 57 relatif à la conservation du dossier leur est applicable.<sup>(13)</sup>
 
 ### Section 4 Mesures médicales spéciales
-
-silgeneve, 11
 
 #### Art. 58A<sup>(3)</sup> Prélèvement et transplantation – Autorité compétente <a id="art-58a"></a>
 
@@ -666,13 +641,11 @@ Le département peut prélever des émoluments pour l’évaluation des dossiers
 
 #### Art. 66 Interruption de grossesse <a id="art-66"></a>
 
-Le Conseil d’Etat fixe les modalités d’application des dispositions du code pénal suisse en matière d’interruption de grossesse. Il désigne en particulier les autorités compétentes.
+Le Conseil d’Etat fixe les modalités d’application des dispositions du code pénal suisse, du 21 décembre 1937, en matière d’interruption de grossesse. Il désigne en particulier les autorités compétentes.
 
 #### Art. 67<sup>(11)</sup> Stérilisation des personnes incapables de discernement <a id="art-67"></a>
 
 Avant de procéder à toute intervention sur une personne incapable de discernement provoquant une interruption permanente de la fécondité, le médecin concerné doit le signaler au Tribunal de protection de l'adulte et de l'enfant.
-
-silgeneve, 12
 
 #### Art. 68 Constatation de la mort <a id="art-68"></a>
 
@@ -710,16 +683,12 @@ silgeneve, 12
 
 <sup>4</sup> Le Conseil d’Etat établit périodiquement par voie réglementaire la liste des professions soumises au présent chapitre ainsi que les conditions spécifiques de leur autorisation de pratiquer, notamment le titre requis.<sup>(28)</sup>
 
-#### Art. 71A<sup>(28)</sup> <a id="art-71a"></a>
-
 #### Art. 72<sup>(28)</sup> Catégories de professionnels <a id="art-72"></a>
 
 La présente loi distingue les professionnels de la santé :
 
 - a)  qui exercent sous leur propre responsabilité professionnelle;
 - b)  qui exercent sous surveillance professionnelle.
-
-#### Art. 72A<sup>(28)</sup> <a id="art-72a"></a>
 
 ### Section 2<sup>(28)</sup> Autorisation de pratiquer
 
@@ -730,8 +699,6 @@ La présente loi distingue les professionnels de la santé :
 <sup>2</sup> Le département peut renoncer à délivrer une autorisation de pratiquer aux professions médicales universitaires s'exerçant sous la surveillance professionnelle d'un professionnel de la santé autorisé à pratiquer la même discipline et qui suivent une formation postgrade.
 
 <sup>3</sup> En vertu de la loi fédérale portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, du 14 décembre 2012, les professionnels de santé ayant acquis leurs qualifications à l’étranger et désirant fournir des prestations en Suisse pour une période maximale de 90 jours civils doivent s’annoncer.
-
-silgeneve, 13
 
 #### Art. 74<sup>(28)</sup> Autorisation de pratiquer <a id="art-74"></a>
 
@@ -785,13 +752,9 @@ En plus de la présente loi, les dispositions de la loi fédérale sur les profe
 
 <sup>2</sup> Les professionnels de la santé exerçant sous leur propre responsabilité professionnelle doivent être couverts par une assurance-responsabilité civile professionnelle.
 
-#### Art. 80A<sup>(28)</sup> <a id="art-80a"></a>
-
 ### Section 5<sup>(28)</sup> Autres professions de la santé
 
 #### Art. 81<sup>(28)</sup> Devoirs professionnels <a id="art-81"></a>
-
-silgeneve, 14
 
 <sup>1</sup> Les devoirs professionnels prévus à l’article 40 de la loi fédérale sur les professions médicales s’appliquent par analogie et sauf disposition contraire aux autres professionnels de la santé.
 
@@ -835,7 +798,7 @@ silgeneve, 14
 
 #### Art. 86<sup>(28)</sup> Secret professionnel <a id="art-86"></a>
 
-<sup>1</sup> Les professionnels de la santé et leurs auxiliaires sont tenus au secret professionnel, au sens de l'article 321 du code pénal suisse.
+<sup>1</sup> Les professionnels de la santé et leurs auxiliaires sont tenus au secret professionnel, au sens de l'article 321 du code pénal suisse, du 21 décembre 1937.
 
 <sup>2</sup> Ils peuvent en être déliés par le patient ou, s’il existe de justes motifs, par l'autorité supérieure de levée du secret professionnel.
 
@@ -850,8 +813,6 @@ Les professionnels de la santé inscrits dans les registres sont autorisés à f
 #### Art. 88<sup>(28)</sup> Lieux de pratique <a id="art-88"></a>
 
 A l'exception des soins dispensés au domicile du patient, les lieux où pratiquent les professionnels de la santé doivent répondre aux exigences de leur profession et être adaptés aux soins qui s'y déroulent.
-
-silgeneve, 15
 
 #### Art. 89<sup>(28)</sup> Titre de spécialiste <a id="art-89"></a>
 
@@ -911,8 +872,6 @@ Le Conseil d’Etat règle les modalités de la formation continue en concertati
 
 ### Art. 97<sup>(28)</sup> Principes <a id="art-97"></a>
 
-silgeneve, 16
-
 <sup>1</sup> Le médecin qui effectue des prestations de médecine complémentaire prises en charge par l'assurance obligatoire des soins doit s'annoncer auprès du département.
 
 <sup>2</sup> Les autres praticiens de pratiques complémentaires exercent uniquement si :
@@ -968,9 +927,7 @@ silgeneve, 16
 
 <sup>3</sup> L’autorisation d’exploitation indique la mission de l’institution de santé. Elle peut fixer un nombre maximal de personnes que l’institution peut prendre en charge.
 
-<sup>4</sup> Le Conseil d'Etat définit, selon la nature des prestations offertes, pour chaque catégorie d'institution, les conditions spécifiques d'octroi de l'autorisation d'exploitation qui visent notamment l'aménagement des locaux,
-
-silgeneve, 17 l'effectif et la qualification du personnel, ainsi que les exigences à l'égard du ou des répondants. Il peut charger le département de régler le détail de cette matière.
+<sup>4</sup> Le Conseil d'Etat définit, selon la nature des prestations offertes, pour chaque catégorie d'institution, les conditions spécifiques d'octroi de l'autorisation d'exploitation qui visent notamment l'aménagement des locaux, l'effectif et la qualification du personnel, ainsi que les exigences à l'égard du ou des répondants. Il peut charger le département de régler le détail de cette matière.
 
 <sup>5</sup> L'autorisation d'exploitation relative aux établissements médico-sociaux mentionnés par l'article 100, alinéa 2, lettre b, est accordée par l'autorité compétente en vertu de la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009, sur la base du préavis du département attestant du respect des exigences découlant de la présente loi.<sup>(5)</sup>
 
@@ -1032,8 +989,6 @@ Le statut juridique, l’organisation et la gestion des établissements médicau
 
 ### Art. 110 Autorisation de fabrication <a id="art-110"></a>
 
-silgeneve, 18
-
 <sup>1</sup> Sous réserve des dérogations prévues par le droit fédéral, celui qui entend fabriquer des médicaments doit être au bénéfice d’une autorisation délivrée par l’Institut suisse des produits thérapeutiques ou, dans le cadre des attributions cantonales, par le département.
 
 <sup>2</sup> Les conditions d’octroi de l’autorisation cantonale sont définies par le Conseil d’Etat.
@@ -1092,8 +1047,6 @@ Les dispositions de l’article 89 concernant la publicité s’appliquent par a
 
 Le département s’assure que les conditions d’octroi des autorisations délivrées dans le cadre des attributions cantonales sont respectées, en effectuant ou en faisant effectuer des contrôles périodiques.
 
-silgeneve, 19
-
 ### Art. 120<sup>(15)</sup> Mesures et sanctions administratives <a id="art-120"></a>
 
 Les mesures et sanctions administratives prévues aux articles 126 et suivants s’appliquent aux professionnels de la santé enfreignant la législation fédérale sur les produits thérapeutiques.
@@ -1126,6 +1079,23 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 <sup>3</sup> Les données personnelles des individus collectées dans le cadre des enquêtes épidémiologiques et des déclarations obligatoires sont traitées conformément à la loi fédérale sur les épidémies.
 
+### Art. 122A<sup>(30)</sup> Lutte contre les maladies transmissibles – Masques faciaux <a id="art-122a"></a>
+
+<sup>1</sup> Dans la mesure où il est utile et nécessaire de prévenir la propagation d’une maladie lors d’une épidémie, le Conseil d’Etat peut, par voie réglementaire, rendre obligatoire le port du masque facial lors de manifestations publiques ou privées, ou dans des constructions, installations et équipements, qui sont accessibles au public, comportent des places de travail, ou encore dans lesquels des prestations sont proposées. Dans ce cas, les dérogations suivantes sont prévues :
+
+- a)  sont exemptés de l’obligation de porter le masque les enfants avant un âge déterminé par le règlement, ainsi que les personnes qui ne peuvent le porter pour des raisons particulières, notamment médicales;
+- b)  il est autorisé de retirer le masque, en gardant autant que possible une distance physique minimale permettant d’éviter la propagation de la maladie ou en ayant recours à un dispositif alternatif transparent, dans la mesure où il est nécessaire de communiquer avec une personne sourde, malentendante, ou une personne qui, pour des raisons particulières, notamment médicales, ne peut pas communiquer correctement avec une personne portant un masque;
+- c)  il est autorisé de retirer le masque pour boire ou manger, sauf dans les endroits où cela est usuellement interdit ou lorsqu’une distance physique minimale permettant d’éviter la propagation de la maladie ne peut pas être observée.
+
+<sup>2</sup> Lorsque le masque est rendu obligatoire ou fortement recommandé par les autorités cantonales ou fédérales lors de manifestations publiques ou privées, ou dans des constructions, installations et équipements, qui sont accessibles au public, comportent des places de travail, ou encore dans lesquels des prestations sont proposées, les dispositions suivantes sont applicables :
+
+- a)  le Conseil d’Etat prend les mesures nécessaires pour que des masques soient disponibles à prix coûtant pour l’ensemble de la population; pour ce faire, il peut notamment réglementer les prix de vente et/ou organiser la production et la vente de masques;
+- b)  le canton, les communes et les institutions de droit public veillent à ce que des masques soient mis à disposition gratuitement dans les services publics afin d’en garantir l’accessibilité;
+- c)  le Conseil d’Etat prend des mesures pour favoriser la vente et l’utilisation de masques lavables et de masques transparents, si une protection équivalente est possible;
+- d)  le Conseil d’Etat prend des mesures pour limiter l’impact environnemental des masques jetables et sensibilise à la bonne élimination des masques usagés; toute personne qui abandonne un masque utilisé dans l’espace public est passible de l’amende (art. 11C de la loi pénale genevoise, du 17 novembre 2006);
+- e)  quiconque emploie une personne astreinte à l’obligation de porter un masque est tenu de lui fournir gratuitement les masques nécessaires à l’accomplissement de son travail;
+- f)   le Conseil d’Etat pourvoit à la distribution régulière de masques aux bénéficiaires de prestations sociales (aide sociale, PC, bourses d’études, avances de pensions alimentaires, etc.); si une protection équivalente est possible avec des masques lavables, un nombre suffisant leur en est fourni en lieu et place.
+
 ### Art. 123 Contrôle des stupéfiants et lutte contre leur abus <a id="art-123"></a>
 
 <sup>1</sup> L’Etat adopte les mesures nécessaires afin de contrôler les stupéfiants et de lutter contre leur abus.
@@ -1151,8 +1121,6 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 <sup>2</sup> L’Etat effectue des contrôles réguliers et prend au besoin, aux frais des propriétaires, les mesures nécessaires à la protection de la santé publique.
 
 <sup>3</sup> Les dispositions concernant la salubrité des constructions demeurent réservées.
-
-silgeneve, 20
 
 <sup>4</sup> Le Conseil d’Etat fixe les prescriptions nécessaires pour assurer l’hygiène des plages et des établissements et emplacements de bains publics.
 
@@ -1203,11 +1171,8 @@ Les mesures et sanctions administratives sont applicables en cas de violation de
 
 ### Pratiques complémentaires
 
-<sup>4</sup> Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des personnes exerçant des pratiques complémentaires sont les suivantes :<sup>(15)</sup>
+<sup>4</sup> Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des personnes exerçant des pratiques complémentaires sont les suivantes :<sup>(15)</sup> a)  le département, s’agissant des avertissements, des blâmes, des amendes jusqu’à 20 000 francs et de la limitation ou de l’interdiction de recourir à une pratique complémentaire;
 
-silgeneve, 21
-
-- a)  le département, s’agissant des avertissements, des blâmes, des amendes jusqu’à 20 000 francs et de la limitation ou de l’interdiction de recourir à une pratique complémentaire;
 - b)  le médecin cantonal et le pharmacien cantonal, s’agissant des amendes n’excédant pas 5 000 francs.
 
 ### Dispositions particulières
@@ -1268,8 +1233,6 @@ silgeneve, 21
 
 <sup>1</sup> Les autorisations délivrées par le département pour la fabrication, la mise sur le marché, la vente par correspondance et le stockage des produits thérapeutiques peuvent être limitées ou retirées :
 
-silgeneve, 22
-
 - a)  si l’une des conditions d’octroi n’est plus remplie;
 - b)  si la ou les personnes responsables ne s’acquittent pas, de manière grave ou répétée, de leurs devoirs découlant de la présente loi;
 - c)  en cas de manquements graves ou répétés dans l’organisation de l’institution, qui en compromettent la mission.
@@ -1323,7 +1286,7 @@ Les dispositions prévues à l’article 46 de la loi fédérale sur les profess
 
 <sup>3</sup> Les dispositions pénales de la loi fédérale sur les professions médicales universitaires, du 23 juin 2006, sont réservées.<sup>(4)</sup>
 
-<sup>4</sup> La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale suisse, du 5 octobre 2007.<sup>(9)</sup> silgeneve, 23
+<sup>4</sup> La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale suisse, du 5 octobre 2007.<sup>(9)</sup>
 
 #### Art. 135<sup>(6)</sup> Voies de droit <a id="art-135"></a>
 
@@ -1375,9 +1338,14 @@ K 1 03     L sur la santé 07.04.2006 01.09.2006 Modifications et commentaire :
 - 5. n. : 101/5 04.12.2009 01.04.2010
 - 6. n.t. : 135 26.09.2010 01.01.2011
 - 7. n.t. : 78 phr. 2, 124/4, 135/2 19.11.2010 18.01.2011
-
-silgeneve, 24 8. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (12/5, 35/2) 9. n.t. : 134/4 27.05.2011 27.09.2011 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 23.09.2011 01.01.2012 28/3 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 12.10.2012 01.01.2013 51/2, 59, 67 12. n.t. : 12/2, 68/1, 69 26.04.2013 01.10.2013 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 29.11.2013 01.02.2014 138/3; n.t. : 58/1, 58/3 14. n. : 55A 29.11.2013 01.02.2014 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 14.03.2014 10.05.2014 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
-
+- 8. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (12/5, 35/2)
+- 9. n.t. : 134/4 27.05.2011 27.09.2011
+- 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 23.09.2011 01.01.2012 28/3
+- 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 12.10.2012 01.01.2013 51/2, 59, 67
+- 12. n.t. : 12/2, 68/1, 69 26.04.2013 01.10.2013
+- 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 29.11.2013 01.02.2014 138/3; n.t. : 58/1, 58/3
+- 14. n. : 55A 29.11.2013 01.02.2014
+- 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 14.03.2014 10.05.2014 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
 - a. : 41
 
 16\. n.t. : 61, 62, 63, 64 29.01.2016 30.03.2016 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 18.03.2016 14.05.2016 18. n. : 37/5; n.t. : 37/4 26.04.2018 09.03.2019 19. n. : 12A, 39A 24.05.2018 28.07.2018 20. n. : chap. IIIA, 27A, 27B, 27C 30.08.2018 24.11.2018 21. n. : (d. : 71/2-3 >> 71/3-4) 71/2, (d. : 74/2 21.09.2018 17.11.2018 >> 74/3) 74/2, (d. : 127/1d >> 127/1e) 127/1d, 128A; n.t. : 71/3, 71/4, section 2 du chap. VI, 74/1, 75 (note), 75/1 phr. 1, 78 (note), 80, 84/1, 91/2, 113/1 phr. 1, 114/1, 128 (note), 128/2, 128/3, 132/1;
@@ -1388,6 +1356,4 @@ silgeneve, 24 8. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (
 
 - a. : 71A, 72A, 80A, 98
 
-29\. n. : 13A 28.01.2021 27.03.2021
-
-silgeneve, 25
+29\. n. : 13A 28.01.2021 27.03.2021 30. n. : 122A 18.03.2022 14.05.2022
