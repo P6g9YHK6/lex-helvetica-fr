@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [601](601%20Loi%20sur%20les%20finances%20de%20l%27Etat%20et%20des%20communes%20%28LFinEC%29.md) | Loi sur les finances de l'Etat et des communes | LFinEC | 2005-07-01 | 2022-01-01 |
+| [601](601%20Loi%20sur%20les%20finances%20de%20l%27Etat%20et%20des%20communes%20%28LFinEC%29.md) | Loi sur les finances de l'Etat et des communes | LFinEC | 2005-07-01 | 2022-06-01 |
 | [601.0](601.0%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20finances%20de%20l%27Etat%20et%20des%20Communes%20%28RLFinEC%29.md) | Règlement général d'exécution de la loi sur les finances de l'Etat et des Communes | RLFinEC | 2015-01-01 | 2020-07-06 |
 | [601.01](601.01%20Arr%C3%AAt%C3%A9%20fixant%20des%20conditions%20pour%20le%20calcul%20des%20subsides%20d%27exploitation%20accord%C3%A9s%20par%20l%27Etat.md) | Arrêté fixant des conditions pour le calcul des subsides d'exploitation accordés par l'Etat |  | 1994-01-01 | 2013-08-01 |
 | [601.02](601.02%20Arr%C3%AAt%C3%A9%20pr%C3%A9cisant%20le%20champ%20d%27application%20de%20la%20LFinEC%20aux%20%C3%A9tablissements%20autonomes%20de%20droit%20public%E2%80%A6.md) | Arrêté précisant le champ d'application de la LFinEC aux établissements autonomes de droit public relevant de l'Etat |  | 2015-01-01 | 2020-07-06 |
@@ -28,6 +28,6 @@
 | [601.730](601.730%20Arr%C3%AAt%C3%A9%20concernant%20les%20publications%20sur%20le%20site%20Internet%20des%20collectivit%C3%A9s%20publiques%20suisses%E2%80%A6%20%28Asimap%29.md) | Arrêté concernant les publications sur le site Internet des collectivités publiques suisses consacré aux marchés publics | Asimap | 2013-08-01 | 2013-08-01 |
 | [601.74](601.74%20Arr%C3%AAt%C3%A9%20portant%20cr%C3%A9ation%20d%27une%20commission%20de%20coordination%20pour%20la%20planification%20des%20march%C3%A9s%20publics%E2%80%A6.md) | Arrêté portant création d'une commission de coordination pour la planification des marchés publics dans le secteur de la construction |  | 2010-06-28 | 2013-08-01 |
 | [601.75](601.75%20Arr%C3%AAt%C3%A9%20d%C3%A9signant%20l%27autorit%C3%A9%20comp%C3%A9tente%20pour%20prononcer%20une%20sanction%20selon%20l%27article%2013%20de%20la%20loi%E2%80%A6%20%28LTN%29.md) | Arrêté désignant l'autorité compétente pour prononcer une sanction selon l'article 13 de la loi sur le travail au noir (LTN) |  | 2016-07-01 | 2021-05-25 |
-| [601.8](601.8%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1999-04-01 | 2022-01-01 |
+| [601.8](601.8%20Loi%20sur%20les%20subventions%20%28LSub%29.md) | Loi sur les subventions | LSub | 1999-04-01 | 2022-06-01 |
 | [601.80](601.80%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20subventions%20%28RELSub%29.md) | Règlement d'exécution de la loi sur les subventions | RELSub | 2003-02-05 | 2015-01-01 |
 | [601.9](601.9%20D%C3%A9cret%20portant%20adh%C3%A9sion%20du%20canton%20de%20Neuch%C3%A2tel%20%C3%A0%20l%E2%80%99accord-cadre%20pour%20la%20collaboration%E2%80%A6%20%28ACI%29.md) | Décret portant adhésion du canton de Neuchâtel à l’accord-cadre pour la collaboration intercantonale assortie d’une compensation des charges (ACI) |  | 2006-08-23 | 2006-08-23 |
