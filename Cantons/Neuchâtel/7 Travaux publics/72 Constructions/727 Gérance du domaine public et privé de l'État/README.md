@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [727.21](727.21%20Arr%C3%AAt%C3%A9%20portant%20sur%20la%20mise%20%C3%A0%20disposition%20d%E2%80%99un%20site%20provisoire%20pour%20le%20transit%20des%20convois%20nomades.md) | Arrêté portant sur la mise à disposition d’un site provisoire pour le transit des convois nomades |  | 2018-04-01 | 2022-03-23 |
 | [727.22](727.22%20Arr%C3%AAt%C3%A9%20portant%20sur%20la%20mise%20%C3%A0%20disposition%20d%27un%20site%20provisoire%20pour%20le%20s%C3%A9jour%20des%20convois%20nomades%E2%80%A6.md) | Arrêté portant sur la mise à disposition d'un site provisoire pour le séjour des convois nomades suisses |  | 2018-06-01 | 2022-05-13 |
 | [727.3](727.3%20Arr%C3%AAt%C3%A9%20concernant%20le%20camping%20et%20le%20caravaning%20sur%20le%20domaine%20public%20ou%20priv%C3%A9%20de%20l%27Etat.md) | Arrêté concernant le camping et le caravaning sur le domaine public ou privé de l'Etat |  | 1963-05-31 | 2011-01-01 |
+| [727.4](727.4%20Arr%C3%AAt%C3%A9%20concernant%20la%20mise%20%C3%A0%20disposition%20estivale%20d%E2%80%99aires%20d%E2%80%99accueil%20pour%20les%20touristes%20pratiquants%E2%80%A6.md) | Arrêté concernant la mise à disposition estivale d’aires d’accueil pour les touristes pratiquants le camping-carisme durant l’été |  | 2022-06-01 | 2022-06-01 |
