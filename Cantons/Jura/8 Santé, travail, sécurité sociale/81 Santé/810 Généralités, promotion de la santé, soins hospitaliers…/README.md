@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -28,4 +28,5 @@
 | [810.411.1](810.411.1%20Directives%20en%20mati%C3%A8re%20de%20conception%20architecturale%20pour%20la%20construction%20ou%20r%C3%A9novation%20d%E2%80%99appartements%E2%80%A6.md) | Directives en matière de conception architecturale pour la construction ou rénovation d’appartements protégés |  | 2017-03-01 | 2019-04-01 |
 | [810.511.1](810.511.1%20Ordonnance%20concernant%20les%20unit%C3%A9s%20de%20soins%20psychiatriques.md) | Ordonnance concernant les unités de soins psychiatriques |  | 2006-01-01 | 2021-11-01 |
 | [810.512](810.512%20Arr%C3%AAt%C3%A9%20fixant%20le%20statut%20et%20l%27organisation%20de%20l%27Unit%C3%A9%20d%27accueil%20psycho%C3%A9ducative%20de%20Saint-Ursanne.md) | Arrêté fixant le statut et l'organisation de l'Unité d'accueil psychoéducative de Saint-Ursanne |  | 1998-01-01 | 1998-01-01 |
+| [810.91](810.91%20Arr%C3%AAt%C3%A9%20portant%20approbation%20de%20la%20convention%20sur%20les%20contributions%20des%20cantons%20aux%20h%C3%B4pitaux%20relative%E2%80%A6.md) | Arrêté portant approbation de la convention sur les contributions des cantons aux hôpitaux relative au financement de la formation médicale postgrade et sur la compensation intercantonale des charges (Convention sur le financement de la formation postgrade; CFFP) |  | 2022-06-01 | 2022-06-01 |
 | [810.98](810.98%20Arr%C3%AAt%C3%A9%20portant%20adh%C3%A9sion%20de%20la%20R%C3%A9publique%20et%20Canton%20du%20Jura%20%C3%A0%20la%20m%C3%A9decine%20hautement%20sp%C3%A9cialis%C3%A9e%20%28CIMHS%29.md) | Arrêté portant adhésion de la République et Canton du Jura à la médecine hautement spécialisée (CIMHS) |  | 2009-01-01 | 2009-01-01 |
