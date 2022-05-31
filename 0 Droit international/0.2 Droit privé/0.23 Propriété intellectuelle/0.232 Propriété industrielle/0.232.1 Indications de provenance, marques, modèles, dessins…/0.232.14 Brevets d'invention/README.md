@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -24,7 +24,6 @@
 | [0.232.143.1](0.232.143.1%20Arrangement%20de%20Strasbourg%20concernant%20la%20classification%20internationale%20des%20brevets%20%281971%29.md) | Arrangement de Strasbourg du 24 mars 1971 concernant la classification internationale des brevets |  | 1975-10-07 | 2013-05-03 ([RO 1975 1813](https://fedlex.data.admin.ch/eli/oc/1975/1813_1813_1813)) |
 | [0.232.145.1](0.232.145.1%20Trait%C3%A9%20de%20Budapest%20sur%20la%20reconnaissance%20internationale%20du%20d%C3%A9p%C3%B4t%20des%20micro-organismes%20aux%20fins%E2%80%A6%20%281977%29.md) | Traité de Budapest du 28 avril 1977 sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets |  | 1981-08-19 | 2021-10-06 ([RO 2021 610](https://fedlex.data.admin.ch/eli/oc/2021/610)) |
 | [0.232.145.11](0.232.145.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20Trait%C3%A9%20de%20Budapest%20sur%20la%20reconnaissance%20internationale%20du%20d%C3%A9p%C3%B4t%E2%80%A6%20%281977%29.md) | Règlement d'exécution du 28 avril 1977 du Traité de Budapest sur la reconnaissance internationale du dépôt des micro-organismes aux fins de la procédure en matière de brevets |  | 1981-01-31 | 2002-10-02 ([RO 2004 1297](https://fedlex.data.admin.ch/eli/oc/2004/153)) |
-| [0.232.149.136](0.232.149.136%20Convention%20avec%20l%27Allemagne%20concernant%20la%20protection%20r%C3%A9ciproque%20des%20brevets%2C%20dessins%2C%20mod%C3%A8les%E2%80%A6%20%281892%29.md) | Convention du 13 avril 1892 entre la Suisse et l'Allemagne concernant la protection réciproque des brevets, dessins, modèles et marques |  | 1894-08-16 | 1894-08-16 ([RO 14 335](https://fedlex.data.admin.ch/eli/oc/14/375_335_389)) |
 | [0.232.149.281](0.232.149.281%20%C3%89change%20de%20lettres%20avec%20la%20R%C3%A9publique%20de%20Cor%C3%A9e%20sur%20la%20garantie%20et%20la%20protection%20r%C3%A9ciproques%E2%80%A6%20%281977%29.md) | Échange de lettres du 12 décembre 1977 entre la Suisse et la République de Corée sur la garantie et la protection réciproques des droits des brevets d'invention et des marques |  | 1977-12-12 | 1977-12-12 ([RO 1977 2431](https://fedlex.data.admin.ch/eli/oc/1977/2431_2431_2431)) |
 | [0.232.149.514](0.232.149.514%20Trait%C3%A9%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%20sur%20la%20protection%20conf%C3%A9r%C3%A9e%20par%E2%80%A6%20%28Trait%C3%A9%20sur%20les%20brevets%29.md) | Traité du 22 décembre 1978 entre la Confédération suisse et la Principauté de Liechtenstein sur la protection conférée par les brevets d'invention (Traité sur les brevets) (avec annexes) |  | 1980-04-01 | 2022-03-22 ([RO 2022 209](https://fedlex.data.admin.ch/eli/oc/2022/209)) |
 | [0.232.149.514.0](0.232.149.514.0%20Accord%20compl%C3%A9mentaire%20au%20Trait%C3%A9%20avec%20la%20Principaut%C3%A9%20de%20Liechtenstein%E2%80%A6%20%28Trait%C3%A9%20sur%20les%20brevets%29.md) | Accord complémentaire du 2 novembre 1994 au Traité du 22 décembre 1978 entre la Confédération suisse et la Principauté de Liechtenstein sur la protection conférée par les brevets d'invention (Traité sur les brevets) |  | 1995-05-01 | 1995-05-01 ([RO 1995 3813](https://fedlex.data.admin.ch/eli/oc/1995/3813_3813_3813)) |
