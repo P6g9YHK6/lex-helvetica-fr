@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -10,6 +10,7 @@
 |---|---|---|---|---|
 | [0.514.116.31](0.514.116.31%20Accord%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20de%20la%20d%C3%A9fense%2C%20de%20la%20protection%20de%20la%20population%E2%80%A6%20%282006%29.md) | Accord du 10 novembre 2006 entre le Département fédéral de la défense, de la protection de la population et des sports, au nom du Conseil fédéral suisse et le Ministère fédéral de la Défense nationale de la République d'Autriche concernant la protection des informations militaires classifiées |  | 2007-01-01 | 2007-01-01 ([RO 2007 859](https://fedlex.data.admin.ch/eli/oc/2007/155)) |
 | [0.514.126.81](0.514.126.81%20Accord%20avec%20l%27Union%20europ%C3%A9enne%20sur%20les%20proc%C3%A9dures%20de%20s%C3%A9curit%C3%A9%20pour%20l%27%C3%A9change%20d%27informations%E2%80%A6%20%282008%29.md) | Accord du 28 avril 2008 entre la Confédération suisse et l'Union européenne sur les procédures de sécurité pour l'échange d'informations classifiées |  | 2008-06-01 | 2008-06-01 ([RO 2008 4065](https://fedlex.data.admin.ch/eli/oc/2008/563)) |
+| [0.514.126.812.1](0.514.126.812.1%20Arrangement%20de%20mise%20en%20%C5%93uvre%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20de%20la%20d%C3%A9fense%2C%20de%20la%20protection%E2%80%A6%20%282022%29.md) | Arrangement de mise en œuvre du 23 juin 2022 entre le Département fédéral de la défense, de la protection de la population et des sports de la Confédération suisse et l’Agence européenne de défense concernant la protection des informations classifiées |  | 2022-06-23 | 2022-06-23 ([RO 2022 402](https://fedlex.data.admin.ch/eli/oc/2022/402)) |
 | [0.514.131.41](0.514.131.41%20Accord%20entre%20le%20D%C3%A9partement%20f%C3%A9d%C3%A9ral%20de%20la%20d%C3%A9fense%2C%20de%20la%20protection%20de%20la%20population%E2%80%A6%20%282012%29.md) | Accord du 31 mai 2012 entre le Département fédéral de la défense, de la protection de la population et des sports et le Ministère de la Défense du Royaume du Danemark concernant la protection réciproque des informations classifiées |  | 2012-05-31 | 2012-05-31 ([RO 2012 4207](https://fedlex.data.admin.ch/eli/oc/2012/498)) |
 | [0.514.133.41](0.514.133.41%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20d%27Estonie%20concernant%20l%27%C3%A9change%20d%27informations%E2%80%A6%20%282017%29.md) | Accord du 14 novembre 2017 entre le Conseil fédéral suisse et le Gouvernement de la République d'Estonie concernant l'échange d'informations classifiées |  | 2018-02-01 | 2018-02-01 ([RO 2018 293](https://fedlex.data.admin.ch/eli/oc/2018/51)) |
 | [0.514.134.51](0.514.134.51%20Accord%20avec%20le%20Gouvernement%20de%20la%20R%C3%A9publique%20de%20Finlande%20concernant%20la%20protection%20r%C3%A9ciproque%E2%80%A6%20%282014%29.md) | Accord du 28 janvier 2014 entre le Conseil fédéral suisse et le Gouvernement de la République de Finlande concernant la protection réciproque des informations classifiées (avec annexes) |  | 2014-11-01 | 2014-11-01 ([RO 2014 3205](https://fedlex.data.admin.ch/eli/oc/2014/548)) |
