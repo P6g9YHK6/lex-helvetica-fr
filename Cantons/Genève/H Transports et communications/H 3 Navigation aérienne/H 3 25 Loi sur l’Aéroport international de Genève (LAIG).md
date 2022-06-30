@@ -4,7 +4,7 @@ nr: "H 3 25"
 title: "Loi sur l’Aéroport international de Genève"
 short: "LAIG"
 link: "https://www.lexfind.ch/fe/de/tol/31358"
-version_date: "2019-02-18"
+version_date: "2022-07-01"
 type: "Loi"
 in_force_since: "1999-07-31"
 source_format: "pdf"
@@ -22,19 +22,21 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 ### Art. 1 Principe Etablissement  <a id="art-1"></a>
 
-<sup>1</sup> La gestion et l’exploitation de l’aéroport sont confiées, dans les limites de la concession fédérale, à un établissement de droit public appelé « Aéroport international de Genève ».
+<sup>1</sup> La gestion et l’exploitation de l’aéroport sont confiées, dans les limites de la concession fédérale, à un établissement de droit public appelé « Aéroport international de Genève » (ci-après : l’établissement).<sup>(17)</sup>
 
 ### Personnalité juridique
 
 <sup>2</sup> L’établissement est autonome et jouit de la pleine personnalité juridique.
 
-#### Art. 2 Mission <a id="art-2"></a>
+#### Art. 2<sup>(17)</sup> Mission <a id="art-2"></a>
 
-<sup>1</sup> L’établissement a pour mission de gérer et d’exploiter l’aéroport et ses installations en offrant, au meilleur coût, les conditions optimales de sécurité, d’efficacité et de confort pour ses utilisateurs.
+<sup>1</sup> L’établissement a pour mission de gérer et d’exploiter l’aéroport et ses installations dans le respect du droit supérieur et notamment du Plan sectoriel de l’infrastructure aéronautique, en considérant sa situation urbaine et en offrant, de manière efficiente, les conditions optimales de sécurité, d’efficacité et de confort pour ses utilisateurs.
 
-<sup>2</sup> Dans toute son activité, qui doit concourir au développement de la vie économique, sociale et culturelle, l’établissement tient compte des intérêts généraux du pays, du canton et de la région qu’il dessert, ainsi que des objectifs de la protection de l’environnement.
+<sup>2</sup> Son activité doit concourir au développement de la vie économique, en priorité de la Genève internationale et des entreprises établies dans la région, ainsi que de la vie sociale et culturelle.
 
-<sup>3</sup> Les impératifs de l’aviation militaire suisse sont réservés.
+<sup>3</sup> Dans toute son activité, l’établissement tient compte des intérêts généraux du pays, du canton et de la région qu’il dessert, ainsi que des objectifs de la protection de l’environnement et veille à diminuer les nuisances dues au trafic aérien, en particulier le bruit, les pollutions atmosphériques et les émissions de gaz à effet de serre.
+
+<sup>4</sup> Les impératifs de l’aviation militaire suisse sont réservés.
 
 #### Art. 3 Siège <a id="art-3"></a>
 
@@ -60,9 +62,29 @@ Le siège de l’établissement est à Genève.
 
 <sup>5</sup> Sous réserve de l’accord du Conseil d'Etat, l'établissement peut constituer des droits de superficie ainsi que des droits de propriété par étage en faveur de tiers (droits au second degré).
 
-#### Art. 5<sup>(15)</sup> <a id="art-5"></a>
+#### Art. 5<sup>(17)</sup> Convention d’objectifs <a id="art-5"></a>
 
-### Chapitre II<sup>(15)</sup> Gestion
+<sup>1</sup> Dans le cadre de sa mission définie à l’article 2, le Conseil d’Etat fixe les objectifs principaux de l’établissement par le biais d’une convention d’objectifs renouvelable tous les 5 ans, dans le respect du droit supérieur.
+
+<sup>2</sup> La convention d’objectifs doit permettre à l’établissement d’adapter son infrastructure à l’évolution de l’aéronautique, en garantissant la sécurité et en respectant les objectifs des politiques publiques connexes cantonales et fédérales, notamment la protection de l’environnement et du climat, de la santé et de l’emploi ainsi que l’aménagement du territoire.
+
+<sup>3</sup> La convention d’objectifs définit toutes les mesures adéquates pour limiter les nuisances dues au trafic aérien, notamment le bruit, les pollutions atmosphériques et les émissions de gaz à effet de serre, et précise les indicateurs permettant d’évaluer l’efficacité de ces mesures et l’atteinte des objectifs.
+
+<sup>4</sup> La convention d’objectifs définit les mesures adéquates en vue de limiter après 22 h : –   les mouvements qui n’utilisent pas des avions de dernière génération aux meilleures performances acoustiques, –   les mouvements de courte distance pour lesquels existent des modes alternatifs de déplacement.
+
+<sup>5</sup> Le Conseil d’Etat veille à la mise en œuvre de ces mesures.
+
+<sup>6</sup> La convention d’objectifs fixe les modalités permettant d’assurer une collaboration étroite avec les communes.
+
+<sup>7</sup> Dans un rapport annuel au Grand Conseil, le Conseil d’Etat rend compte de la mise en œuvre de la convention d’objectifs.
+
+#### Art. 5A<sup>(17)</sup> Desserte aérienne <a id="art-5a"></a>
+
+<sup>1</sup> L’établissement fournit chaque année au Conseil d’Etat les données relatives à la desserte aérienne, permettant une classification des vols pour chaque tranche horaire pertinente incluant notamment les destinations finales, les horaires, les compagnies aériennes, les types et classes d’avions utilisés.
+
+<sup>2</sup> Dans son rapport annuel au Grand Conseil, le Conseil d’Etat analyse cette desserte aérienne et son impact compte tenu des politiques publiques connexes citées à l’article 5, alinéa 2.
+
+### Chapitre II<sup>(17)</sup> Gestion et stratégie
 
 #### Art. 6<sup>(15)</sup> Organes <a id="art-6"></a>
 
@@ -76,8 +98,9 @@ L’établissement est géré, en conformité avec la concession fédérale, par
 - c)  1 membre désigné en son sein par le Conseil administratif de la commune du Grand-Saconnex;
 - d)  1 membre désigné en son sein par le Conseil administratif de la commune de Meyrin;
 - e)  2 membres désignés par le Conseil d’Etat, sur proposition de la Conférence des chefs des départements de l’économie publique de la Suisse occidentale;<sup>(15)</sup>
-- f)   1 membre désigné par le Conseil d’Etat, sur proposition des présidents des Conseils généraux des départements français limitrophes;
-- g)  3 membres élus par le personnel de l’établissement.<sup>(14)</sup>
+- f)   1 membre désigné par le Conseil d’Etat, sur proposition des Conseils départementaux des départements français limitrophes;<sup>(17)</sup>
+- g)  3 membres élus par le personnel de l’établissement;<sup>(14)</sup>
+- h)  2 membres désignés en leur sein par les Conseils administratifs de 2 communes genevoises sur le territoire desquelles s’étendent les zones de bruit de la plateforme aéroportuaire, désignées par le Conseil d’Etat.<sup>(17)</sup>
 
 #### Art. 8<sup>(15)</sup> <a id="art-8"></a>
 
@@ -104,11 +127,10 @@ En plus des attributions confiées par la loi sur l’organisation des instituti
 - c)  il établit le statut du personnel après concertation avec les organisations représentatives du personnel;
 - d)  il nomme et révoque les cadres supérieurs;
 - e)  il fixe, sous réserve des compétences de l’autorité fédérale, les tarifs, émoluments et redevances aéroportuaires;
-- f)   il adopte, chaque année, le rapport de la commission consultative pour la lutte contre les nuisances dues au trafic aérien et le transmet au Conseil d’Etat;
-- g)  il arrête les programmes de travaux de sa compétence et contrôle l’emploi des sommes prévues pour leur exécution;
-- h)  il décide des opérations d’acquisition et d’aliénation d’actions, parts sociales, participation ou obligations;
-- i)   il décide, dans les limites de ses compétences, de tous les appels de fonds destinés au financement de l’établissement;
-- j)   d’une manière générale, il prend toutes les dispositions pour l’exécution de la mission qui lui est assignée par l’article 2, ordonne toutes études et tous actes que requièrent la bonne administration de l’établissement et le développement de son activité.
+- f)   il arrête les programmes de travaux de sa compétence et contrôle l’emploi des sommes prévues pour leur exécution;<sup>(17)</sup>
+- g)  il décide des opérations d’acquisition et d’aliénation d’actions, parts sociales, participation ou obligations;<sup>(17)</sup>
+- h)  il décide, dans les limites de ses compétences, de tous les appels de fonds destinés au financement de l’établissement;<sup>(17)</sup>
+- i)   d’une manière générale, il prend toutes les dispositions pour l’exécution de la mission qui lui est assignée par l’article 2, ordonne toutes études et tous actes que requièrent la bonne administration de l’établissement et le développement de son activité.<sup>(17)</sup>
 
 #### Art. 14<sup>(15)</sup> <a id="art-14"></a>
 
@@ -145,7 +167,17 @@ Le conseil de direction a les attributions suivantes :
 - c)  il nomme et révoque le personnel que le conseil d’administration place dans sa compétence;
 - d)  il prépare les délibérations du conseil d’administration, les rapports, propositions et suggestions à lui présenter.
 
-### [Art. 18, 19]<sup>(15)</sup> <a id="art-18"></a> <a id="art-19"></a>
+#### Art. 18<sup>(17)</sup> Stratégie de l’établissement soumise au Grand Conseil <a id="art-18"></a>
+
+<sup>1</sup> Au minimum tous les 5 ans, l’établissement établit sa stratégie ainsi que son plan d’affaires à moyen et long termes. Le Conseil d’Etat, après les avoir approuvés, les transmet sous forme d’un rapport au Grand Conseil qui se prononce par voie de résolution dans un délai de 3 mois.
+
+<sup>2</sup> Les 2 documents visés à l’alinéa 1 présentent notamment les défis et enjeux pour la période considérée, le plan de maintien des installations et des infrastructures ainsi que leur amélioration, l’éventuelle évolution des redevances aéroportuaires ainsi que celle de l’activité au sein du cadre contraignant posé par le Plan sectoriel de l’infrastructure aéronautique.
+
+<sup>3</sup> Les 2 documents visés à l’alinéa 1 explicitent en outre les mesures que prévoit l’établissement pour satisfaire les objectifs de durabilité et de diminution des nuisances induites par son activité, en prenant en compte son infrastructure au sol, le trafic aéroportuaire et le trafic routier dans les communes riveraines.
+
+<sup>4</sup> Dans son rapport annuel au Grand Conseil défini à l’article 5, le Conseil d’Etat rend compte de la mise en œuvre de la stratégie.
+
+#### Art. 19<sup>(15)</sup> <a id="art-19"></a>
 
 #### Art. 20 Ressources <a id="art-20"></a>
 
@@ -161,45 +193,65 @@ Le conseil de direction a les attributions suivantes :
 
 L’établissement est exempt des impôts cantonaux et communaux.
 
-### Chapitre III<sup>(15)</sup> Commission consultative pour la lutte contre les nuisances dues au trafic aérien 
+### Chapitre III<sup>(17)</sup> Commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire 
 
-#### Art. 22 Principe <a id="art-22"></a>
+#### Art. 22<sup>(17)</sup> Principe <a id="art-22"></a>
 
-Il est institué une commission consultative pour la lutte contre les nuisances dues au trafic aérien (ci-après : la commission consultative).
+<sup>1</sup> Il est institué une commission consultative pour l’accompagnement de l’évolution de la plateforme aéroportuaire dans le cadre de sa mission définie à l’article 2 (ci-après : la commission consultative), sous la forme d’une commission officielle dépendant du Conseil d’Etat.
 
-#### Art. 23 Buts en général <a id="art-23"></a>
+<sup>2</sup> Sauf disposition contraire de la présente loi, la loi sur les commissions officielles, du 18 septembre 2009, est applicable.
 
-<sup>1</sup> La commission consultative a pour but de permettre les échanges d’informations et la concertation nécessaires entre l’établissement, les communes riveraines, les associations de protection de l’environnement et les utilisateurs, soit en particulier les compagnies aériennes.
+#### Art. 23<sup>(17)</sup> Buts en général <a id="art-23"></a>
 
-<sup>2</sup> Elle veille à ce que l’établissement tienne compte, dans son activité, des objectifs de protection de l’environnement conformément à l’article 2, alinéa 2.
+<sup>1</sup> La commission consultative a pour but de permettre les échanges d’informations et la concertation nécessaires entre l’établissement, les communes riveraines et leur population, les associations dont l’activité est en lien avec des politiques publiques connexes à l’exploitation de la plateforme aéroportuaire et les utilisateurs, soit en particulier les compagnies aériennes, de même que les services chargés du contrôle aérien.
 
-<sup>3</sup> Elle donne son avis sur le bilan écologique de l’aéroport.
+<sup>2</sup> La commission consultative traite des questions relatives aux impacts environnementaux et territoriaux liées à l’exploitation de l’établissement, en particulier les nuisances sonores, la qualité de l’air et la desserte terrestre, et formule tout avis et proposition au Conseil d’Etat.
 
-<sup>4</sup> Elle présente chaque année au conseil d’administration un rapport sur ses activités.
+<sup>3</sup> La commission consultative assure un traitement équilibré des intérêts des parties prenantes de l’ensemble de la région franco-suisse concernée et veille à ce que l’établissement tienne compte, dans son activité, des objectifs de protection de l’environnement, conformément à l’article 2 de la présente loi et à la convention d’objectifs.
 
-#### Art. 24 Lutte contre le bruit <a id="art-24"></a>
+<sup>4</sup> La commission consultative donne son avis sur le bilan écologique de l’aéroport.
 
-La commission consultative doit en particulier donner des avis sur toutes questions concernant le bruit provoqué par les aéronefs utilisant l’Aéroport international de Genève ou survolant le canton, conformément à l’article 93 de l’ordonnance fédérale sur la navigation aérienne, du 14 novembre 1973 (ONA).
+<sup>5</sup> La commission consultative préavise la stratégie et le plan d’affaires à moyen et long termes, visé à l’article 18, avant leur transmission aux autorités cantonales et présente chaque année un rapport sur ses activités au Conseil d’Etat, qui en prend acte.
 
-#### Art. 25 Composition <a id="art-25"></a>
+#### Art. 24<sup>(17)</sup> Lutte contre le bruit <a id="art-24"></a>
+
+<sup>1</sup> La commission consultative doit en particulier donner un avis sur toute question concernant le bruit provoqué par les aéronefs utilisant la plateforme aéroportuaire ou survolant le canton.
+
+<sup>2</sup> La commission consultative est informée chaque année, au plus tard en septembre, de l’évolution des courbes de bruit de la plateforme aéroportuaire et des éventuelles mesures prises par l’établissement dans le cadre de ses obligations relevant du Plan sectoriel de l’infrastructure aéronautique et de la convention d’objectifs.
+
+<sup>3</sup> Deux fois par an, la commission consultative est informée par l’établissement du nombre de créneaux attribués par l’organisme Slot Coordination Switzerland, sous réserve de changements ultérieurs.
+
+#### Art. 24A<sup>(17)</sup> Lutte contre les pollutions atmosphériques et les émissions de gaz à effet de serre <a id="art-24a"></a>
+
+La commission consultative peut donner un avis sur toute question concernant les pollutions atmosphériques et les émissions de gaz à effet de serre générées par l’activité de la plateforme aéroportuaire et pour lesquelles l’établissement peut avoir une influence. Elle est informée d’éventuels dépassements des valeurs limites légales en matière de pollutions atmosphériques liées à la plateforme aéroportuaire et des mesures prises par l’établissement dans le cadre de la stratégie de limitation de nuisances.
+
+#### Art. 25<sup>(17)</sup> Composition <a id="art-25"></a>
 
 <sup>1</sup> La commission consultative se compose :
 
-- a)  du directeur général de l’aéroport et du chef de service chargé des questions d’environnement;
-- b)  d’un représentant du département chargé des infrastructures<sup>(16)</sup>;
-- c)  d’un représentant du département chargé de l’aménagement<sup>(16)</sup>;
-- d)  d’un représentant du département chargé de l’environnement<sup>(9)</sup>;
-- e)  de 5 représentants des communes genevoises sur le territoire desquelles s’étendent les zones de bruit de l’Aéroport international de Genève, proposés par l’Association des communes genevoises;
-- f)   d’un représentant des communes françaises concernées, proposé par la sous-préfecture de Gex;
-- g)  de 2 représentants des associations de protection de l’environnement;
-- h)  d’un représentant des riverains de l’Aéroport international de Genève;
-- i)   du représentant des services de la navigation aérienne<sup>(5)</sup>;
-- j)   d’un représentant des compagnies aériennes utilisant l'aéroport<sup>(5)</sup>;
-- k)  d’un professionnel de la navigation aérienne (pilote de ligne);
-- l)   d’un représentant de l’aviation générale;
-- m) d’un architecte ou ingénieur acousticien.
+- a)  du conseiller d’Etat chargé de l’Aéroport international de Genève, ou en son absence d’un haut fonctionnaire désigné par lui;
+- b)  de 6 représentants actifs au sein des communes genevoises sur le territoire desquelles s’étendent les zones de bruit de la plateforme aéroportuaire, proposés par l’Association des communes genevoises;
+- c)  de 2 représentants des communes françaises concernées, proposés par la sous-préfecture de Gex;
+- d)  d’un représentant du Pôle métropolitain du genevois français;
+- e)  de 2 représentants des associations de protection de l’environnement;
+- f)   de 2 représentants des associations des riverains de la plateforme aéroportuaire;
+- g)  d’un représentant des associations économiques;
+- h)  du représentant des services de la navigation aérienne;
+- i)   d’un représentant des compagnies aériennes utilisant la plateforme aéroportuaire;
+- j)   d’un professionnel de la navigation aérienne (pilote de ligne);
+- k)  d’un représentant de l’aviation générale;
+- l)   d’un architecte ou ingénieur acousticien.
 
-<sup>2</sup> Les membres indiqués sous lettres e à l sont désignés par le Conseil d’Etat sur proposition des organismes et associations intéressées.
+<sup>2</sup> Les personnes suivantes assistent aux séances de la commission avec une voix consultative :
+
+- a)  le directeur général de l’établissement et le chef de service chargé des questions d’environnement;
+- b)  un représentant du département chargé des infrastructures;
+- c)  un représentant du département chargé de l’aménagement;
+- d)  un représentant du département chargé de l’environnement.
+
+<sup>3</sup> La commission consultative est présidée par le conseiller d’Etat chargé de l’Aéroport international de Genève ou en son absence, par un haut fonctionnaire désigné par lui.
+
+<sup>4</sup> Les membres indiqués à l’alinéa 1, sous lettre b à l, sont désignés par le Conseil d’Etat sur proposition des organismes et associations intéressées.
 
 #### Art. 26<sup>(14)</sup> Nomination et durée du mandat <a id="art-26"></a>
 
@@ -302,9 +354,11 @@ En dérogation à la loi sur l’organisation des institutions de droit public, 
 
 La loi du 10 mars 1956, instituant une commission consultative de l’aéroport de Genève-Cointrin, est abrogée.
 
-### Date Entrée en RSG Intitulé d'adoption vigueur 
+#### Art. 43<sup>(17)</sup> Disposition transitoire Modification du 28 janvier 2022  <a id="art-43"></a>
 
-### H 3 25 L sur l’Aéroport international de 10.06.1993 01.01.1994 Genève 
+La stratégie et le plan d’affaires à moyen et long termes de l’établissement doivent, pour la première fois, être approuvés par le Conseil d’Etat et transmis au Grand Conseil afin qu’il se prononce par voie de résolution, lors de la législature qui suit l’entrée en vigueur de la modification du 28 janvier 2022.
+
+### Date Entrée en RSG Intitulé d'adoption vigueur H 3 25 L sur l’Aéroport international de 10.06.1993 01.01.1994 Genève 
 
 Modifications :
 
@@ -325,3 +379,4 @@ Modifications :
 | 14. n. : 10A, 10B; n.t. : 8/1, 26, 27; a. : 7/1g (d. : 7/1h >> 7/1g) | 28.03.2014 24.05.2014 |
 | 15. n.t. : 6, 7/1e, 9, 12, 13, 16/5, 20/1, 35; a. : chap. II (d. : chap. III-VIII >> chap. II- VII), 5, 7/2, 7/3, 7/4, 7/5, 8, 10, 10A, 10B, 11, 14, 18, 19, 37 | 22.09.2017 01.05.2018 |
 | 16. n.t. : rectification selon 7C/1, B 2 05 (25/1b, 25/1c) | 18.02.2019 18.02.2019 |
+| 17. n. : 5, 5A, 7/h, 18, 24A, 43; n.t. : 1/1, 2, chap. II, 7/f, chap. III, 22, 23, 24, 25; a. : 13/f (d. : 13/g-j >> 13/f-i) | 28.01.2022 01.07.2022 |
