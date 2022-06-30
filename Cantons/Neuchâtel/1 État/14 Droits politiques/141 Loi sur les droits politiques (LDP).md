@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2021-09-01"
+version_date: "2022-07-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -1713,13 +1713,13 @@ Sont nulles:
 <sup>2</sup> Saisi d'une proposition générale, le Grand Conseil peut:
 
 - a) l'approuver et y donner suite. Il rédige alors un projet qui est soumis au vote du peuple;
-- b) la soumettre directement au vote du peuple accompagnée ou non d'une proposition de rejet et, le cas échéant, d'un contre-projet. En cas d'acceptation par le peuple, il lui soumet un projet rédigé dans un délai de deux ans.
+- b) la soumettre directement au vote du peuple accompagnée ou non d'une proposition de rejet et, le cas échéant, d'un contre-projet au sens de l’article 111a. En cas d'acceptation par le peuple, il lui soumet un projet rédigé dans un délai de deux ans.
 
-<sup>3</sup> Saisi d'un projet rédigé, le Grand Conseil décide s'il l'approuve ou non. Le projet est alors soumis au vote du peuple accompagné ou non d'une proposition de rejet et, le cas échéant, d'un contre-projet.
+<sup>3</sup> Saisi d'un projet rédigé, le Grand Conseil décide s'il l'approuve ou non. Le projet est alors soumis au vote du peuple accompagné ou non d'une proposition de rejet et, le cas échéant, d'un contre-projet au sens de l’article 111a.
 
 <sup>4</sup> La partie révisée de la Constitution est soumise à la sanction populaire dans un délai maximum de six mois à partir de la décision définitive du Grand Conseil et doit, pour être acceptée, réunir la majorité absolue des électeurs ayant valablement pris part à la votation.
 
-[^art_109-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+[^art_109-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 24 mai 2022 (FO 2022 N° 21) avec effet au 1er juillet 2022 
 
 ##### Traitement de l'initiative législative
 
@@ -1730,18 +1730,18 @@ Sont nulles:
 <sup>2</sup> Saisi d'une proposition générale, le Grand Conseil peut:
 
 - a) l'approuver et y donner suite. Il rédige alors un texte qu'il adopte dans une loi ou un décret;
-- b) la soumettre directement au vote du peuple accompagnée ou non d'une proposition de rejet et, le cas échéant, d'un contre-projet. En cas d'acceptation par le peuple, il rédige dans un délai de deux ans un texte qu'il adopte dans une loi ou un décret.
+- b) la soumettre directement au vote du peuple accompagnée ou non d'une proposition de rejet et, le cas échéant, d'un contre-projet au sens de l’article 111a. En cas d'acceptation par le peuple, il rédige dans un délai de deux ans un texte qu'il adopte dans une loi ou un décret.
 
 <sup>3</sup> Saisi d'un projet rédigé, le Grand Conseil peut:
 
 - a) l'approuver par une loi ou un décret;
-- b) ne pas l'approuver. Le projet est alors soumis au vote du peuple accompagné ou non d'une proposition de rejet et, le cas échéant, d'un contre-projet.
+- b) ne pas l'approuver. Le projet est alors soumis au vote du peuple accompagné ou non d'une proposition de rejet et, le cas échéant, d'un contre-projet au sens de l’article 111a.
 
-<sup>4</sup> En cas de retrait de l'initiative, le contre-projet est soumis au référendum facultatif.
+<sup>4</sup> Abrogé.
 
-<sup>5</sup> Les projets et contre-projets soumis au vote populaire le sont au plus tard six mois après la décision du Grand Conseil.
+<sup>5</sup> Les projets et contre-projets au sens de l’article 111a soumis au vote populaire le sont au plus tard six mois après la décision du Grand Conseil.
 
-[^art_110-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+[^art_110-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 24 mai 2022 (FO 2022 N° 21) avec effet au 1er juillet 2022 
 
 ##### Retrait d'une initiative
 
@@ -1754,6 +1754,22 @@ Sont nulles:
 <sup>3</sup> La déclaration de retrait doit être signée par la majorité des membres du comité.
 
 <sup>4</sup> Elle est communiquée à la chancellerie d'Etat et fait l'objet d'une publication dans la Feuille officielle.
+
+##### Contre-projet
+
+###### Art. 111a[^art_111a-1] <a id="art-111a"></a>
+
+<sup>1</sup> Dans la présente loi, on entend par contre-projet un contre-projet direct, à savoir celui soumis au vote du peuple en même temps que l’initiative.
+
+<sup>2</sup> Le contre-projet sous forme de proposition générale ou de projet rédigé peutêtre de rang législatif, constitutionnel ou sous forme de décret.
+
+<sup>3</sup> En cas de retrait d’une initiative accompagnée:
+
+- a) d’un contre-projet sous forme de proposition générale, le Grand Conseil rédige, dans un délai de deux ans, un texte qu’il adopte dans une loi ou un décret;
+- b) d’un contre-projet sous forme de projet rédigé, le contre-projet est, cas échéant publié dans la feuille officielle et soumis aux règles habituelles concernant le référendum (art. 42 et 44 Cst.NE[^art_111a-2], mais au minimum au référendum facultatif.
+
+[^art_111a-1]: Introduit par L du 24 mai 2022 (FO 2022 N° 21) avec effet au 1er juillet 2022
+[^art_111a-2]: RSN 101
 
 ##### Mesures de publicité
 
@@ -1789,9 +1805,7 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 
 ### Chapitre 2 Initiative populaire en matière communale 
 
-#### Principe et objet
-
-##### Art. 115[^art_115-1] <a id="art-115"></a>
+#### Art. 115[^art_115-1] <a id="art-115"></a>
 
 <sup>1</sup> Dix pour-cent des électeurs ou des électrices de la commune peuvent demander l'adoption, la modification ou l'abrogation d'un règlement communal, d'une décision du Conseil général (à l'exclusion des nominations) ou d'un projet quelconque intéressant la commune.
 
@@ -1827,7 +1841,7 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 
 [^art_117-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
-#### Chapitre 3<sup>119</sup><sup>)</sup> Motion populaire cantonale 
+#### Chapitre 3<sup>121</sup><sup>)</sup> Motion populaire cantonale 
 
 ##### Principe et objet
 
@@ -1840,8 +1854,6 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 <sup>3</sup> Elle peut demander l'urgence.
 
 [^art_117a-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002; modifié par L du 28 mars 2006 (FO 2006 N° 26) et L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
-
-##### Listes de signatures
 
 ###### Art. 117b[^art_117b-1] <a id="art-117b"></a>
 
@@ -1861,6 +1873,8 @@ Les listes de signatures de la motion populaire doivent indiquer:
 Les dispositions relatives à l'initiative populaire et concernant la manière de signer, l'attestation officielle et les causes de nullité, prévues aux articles 101 à 104 et 106 de la présente loi, sont applicables par analogie à la motion populaire.
 
 [^art_117c-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+
+##### Dépôt et validation
 
 ###### Art. 117d[^art_117d-1] <a id="art-117d"></a>
 
@@ -1890,7 +1904,7 @@ La motion populaire peut être retirée par sa première ou son premier signatai
 
 [^art_117f-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
-#### Chapitre 4<sup>126</sup><sup>)</sup> Motion populaire communale 
+#### Chapitre 4<sup>128</sup><sup>)</sup> Motion populaire communale 
 
 ##### Principe et objet
 
@@ -1921,6 +1935,8 @@ Les listes de signatures de la motion populaire doivent indiquer:
 Les dispositions relatives à l'initiative populaire en matière cantonale concernant la manière de signer, prévues à l'article 101 de la présente loi, sont applicables par analogie à la motion populaire.
 
 [^art_117i-1]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
+
+##### Dépôt et validation
 
 ###### Art. 117j[^art_117j-1] <a id="art-117j"></a>
 
@@ -1964,9 +1980,7 @@ La motion populaire peut être retirée par la première personne signataire jus
 
 #### Section 1: Référendum obligatoire
 
-##### Délai
-
-###### Art. 118[^art_118-1] <a id="art-118"></a>
+##### Art. 118[^art_118-1] <a id="art-118"></a>
 
 Le Conseil d'Etat ordonne dans les six mois dès leur adoption par le Grand Conseil la votation sur les actes soumis au référendum populaire obligatoire (art. 44, al. 1, lettres a, b et c, et 104 de la Constitution).
 
@@ -2163,15 +2177,15 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 [^art_133-1]: Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 
-## Titre IV A[^titre_iv_a144-1]
+## Titre IV A[^titre_iv_a146-1]
 
-[^titre_iv_a144-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^titre_iv_a146-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des partis politiques, des campagnes électorales et des votations 
 
-### Chapitre premier[^chapitre_premier145-1]
+### Chapitre premier[^chapitre_premier147-1]
 
-[^chapitre_premier145-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_premier147-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
 
@@ -2207,7 +2221,7 @@ Chaque parti représenté au Grand Conseil reçoit une indemnité de 3.000 franc
 
 [^art_133c-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-#### 3. Conditions de versement de
+#### 3. Conditions de versement de l'indemnité
 
 ##### Art. 133d[^art_133d-1] <a id="art-133d"></a>
 
@@ -2224,9 +2238,9 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 [^art_133e-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 [^art_133e-2]: RSN 601.8
 
-### Chapitre 2[^chapitre_2152-1]
+### Chapitre 2[^chapitre_2154-1]
 
-[^chapitre_2152-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_2154-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des partis politiques
 
@@ -2294,9 +2308,9 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 [^art_133j-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-### Chapitre 3[^chapitre_3158-1]
+### Chapitre 3[^chapitre_3160-1]
 
-[^chapitre_3158-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_3160-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des autres structures agissantes en matière d'élection et de votation 
 
@@ -2318,9 +2332,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_133l-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-### Chapitre 4[^chapitre_4161-1]
+### Chapitre 4[^chapitre_4163-1]
 
-[^chapitre_4161-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_4163-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des candidates et des candidats à une élection, des comités d'initiative et des référendaires 
 
@@ -2396,9 +2410,7 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 <sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat:
 
-– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
-
-– par la voie du recours dans les autres cas.
+– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat; – par la voie du recours dans les autres cas.
 
 <sup>2</sup> Les décisions sur recours ou réclamation de la chancellerie d'Etat sont sujettes à recours au Tribunal cantonal.
 
@@ -2572,9 +2584,7 @@ Les modifications du 21 février 2017 s’appliquent pour la première fois à l
 
 #### Dispositions transitoires à la modification du 1er décembre 2020[^dispositions_transitoires_à_la_modificat-1]
 
-La modification de l’article 44a s’applique pour la première fois à l’élection générale du Grand Conseil de 2021.
-
-Les causes pendantes devant le Tribunal régional des Montagnes et du Val-de- Ruz au 1<sup>er</sup> janvier 2021 restent de sa compétence à raison du lieu, et ce jusqu’à la clôture de l’instance.
+La modification de l’article 44a s’applique pour la première fois à l’élection générale du Grand Conseil de 2021. Les causes pendantes devant le Tribunal régional des Montagnes et du Val-de- Ruz au 1<sup>er</sup> janvier 2021 restent de sa compétence à raison du lieu, et ce jusqu’à la clôture de l’instance.
 
 [^dispositions_transitoires_à_la_modificat-1]: FO 2020 N° 51
 
@@ -2670,7 +2680,7 @@ Principe 98
 
 #### Section 3: Procédure
 
-Annonce de l'initiative 99 Listes de signatures 100 Manière de signer 101 Attestation 102 Refus de l'attestation 103 Défauts de l'attestation 104 Délai pour le dépôt de l'initiative 105 Signatures nulles 106 Validation de l'initiative 107 Traitement de l'initiative tendant à la révision totale de la Constitution 108 Traitement de l'initiative tendant à la révision partielle de la Constitution 109 Traitement de l'initiative législative 110 Retrait d'une initiative 111 Mesures de publicité 112 Votation sur une initiative et un contre-projet 113 Rapport au Grand Conseil 114
+Annonce de l'initiative 99 Listes de signatures 100 Manière de signer 101 Attestation 102 Refus de l'attestation 103 Défauts de l'attestation 104 Délai pour le dépôt de l'initiative 105 Signatures nulles 106 Validation de l'initiative 107 Traitement de l'initiative tendant à la révision totale de la Constitution 108 Traitement de l'initiative tendant à la révision partielle de la Constitution 109 Traitement de l'initiative législative 110 Retrait d'une initiative 111 Contre-projet 111a Mesures de publicité 112 Votation sur une initiative et un contre-projet 113 Rapport au Grand Conseil 114
 
 ### Chapitre 2 Initiative populaire en matière communale
 
@@ -2712,7 +2722,8 @@ Principe et objet 132 Renvoi 133
 
 | Publicité des comptes | 133a |
 |---|---|
-| Financement des partis 1. Indemnité annuelle 2. Versement et droit à l'indemnité | 133b 133c |
+| Financement des partis 1. Indemnité annuelle | 133b |
+| 2. Versement et droit à l'indemnité | 133c |
 | 3. Conditions de versement de l'indemnité | 133d |
 | 4. Nature de l'indemnité | 133e |
 
@@ -2750,4 +2761,4 @@ Code pénal neuchâtelois 139 Loi sur les communes 142
 
 #### ANNEXE Liste des fonctions de l'administration cantonale incompatibles avec la qualité de député-e ou de député-e suppléant-e du Grand Conseil (art. 33, al. 3) 
 
-<sup>119</sup> Teneur selon L du 18 février 2014(FO 2014 N° 11) avec effet au 1er avril 2015
+<sup>121</sup> Teneur selon L du 18 février 2014(FO 2014 N° 11) avec effet au 1er avril 2015
