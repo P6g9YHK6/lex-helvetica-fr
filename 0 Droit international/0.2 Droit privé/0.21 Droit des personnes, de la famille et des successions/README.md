@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
+![Actes: 36](https://img.shields.io/badge/Actes-36-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [0.211.112.112](0.211.112.112%20Convention%20relative%20%C3%A0%20la%20d%C3%A9livrance%20d%27extraits%20plurilingues%20d%27actes%20de%20l%27%C3%A9tat%20civil%20%281976%29.md) | Convention du 8 septembre 1976 relative à la délivrance d'extraits plurilingues d'actes de l'état civil |  | 1990-04-18 | 2016-02-23 ([RO 2016 729](https://fedlex.data.admin.ch/eli/oc/2016/137)) |
+| [0.211.112.113](0.211.112.113%20Convention%20relative%20%C3%A0%20la%20d%C3%A9livrance%20d%E2%80%99extraits%20et%20de%20certificats%20plurilingues%E2%80%A6%20%28Convention%20CIEC%20n%C2%B0%2034%29.md) | Convention du 14 mars 2014 relative à la délivrance d’extraits et de certificats plurilingues et codés d’actes de l’État civil (Convention CIEC n° 34) |  | 2022-07-01 | 2022-07-01 ([RO 2022 354](https://fedlex.data.admin.ch/eli/oc/2022/354)) |
 | [0.211.112.12](0.211.112.12%20Convention%20relative%20%C3%A0%20la%20d%C3%A9livrance%20gratuite%20et%20%C3%A0%20la%20dispense%20de%20l%C3%A9galisation%20des%20exp%C3%A9ditions%E2%80%A6%20%281957%29.md) | Convention du 26 septembre 1957 relative à la délivrance gratuite et à la dispense de légalisation des expéditions d'actes de l'état civil (avec annexe) |  | 1960-12-01 | 2013-04-04 ([RO 2013 1073](https://fedlex.data.admin.ch/eli/oc/2013/236)) |
 | [0.211.112.13](0.211.112.13%20Convention%20portant%20extension%20de%20la%20comp%C3%A9tence%20des%20autorit%C3%A9s%20qualifi%C3%A9es%20pour%20recevoir%E2%80%A6%20%281961%29.md) | Convention du 14 septembre 1961 portant extension de la compétence des autorités qualifiées pour recevoir les reconnaissances d'enfants naturels |  | 1964-05-29 | 1990-04-01 ([RO 1990 603](https://fedlex.data.admin.ch/eli/oc/1990/603_603_603)) |
 | [0.211.112.14](0.211.112.14%20Convention%20relative%20aux%20d%C3%A9cisions%20de%20rectification%20d%27actes%20de%20l%27%C3%A9tat%20civil%20%281964%29.md) | Convention du 10 septembre 1964 relative aux décisions de rectification d'actes de l'état civil (avec annexes) |  | 1966-04-06 | 2013-04-05 ([RO 2013 1075](https://fedlex.data.admin.ch/eli/oc/2013/237)) |
