@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [172.210.10](172.210.10%20Ordonnance%20sur%20l%27organisation%20de%20la%20Chancellerie%20f%C3%A9d%C3%A9rale%20%28Org%20ChF%29.md) | Ordonnance du 29 octobre 2008 sur l'organisation de la Chancellerie fédérale (Org ChF) | Org ChF | 2009-01-01 | 2021-01-01 ([RO 2020 5893](https://fedlex.data.admin.ch/eli/oc/2020/989)) |
+| [172.210.10](172.210.10%20Ordonnance%20sur%20l%27organisation%20de%20la%20Chancellerie%20f%C3%A9d%C3%A9rale%20%28Org%20ChF%29.md) | Ordonnance du 29 octobre 2008 sur l'organisation de la Chancellerie fédérale (Org ChF) | Org ChF | 2009-01-01 | 2022-07-01 ([RO 2021 692](https://fedlex.data.admin.ch/eli/oc/2021/692)) |
