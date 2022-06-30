@@ -3,8 +3,8 @@ sr: "272"
 title: "Code de procédure civile du 19 décembre 2008 (CPC)"
 short: "CPC"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/262"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20220101/fr"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2010/262/20220701/fr"
+version_date: "2022-07-01"
 type: "Loi fédérale"
 adopted: "2008-12-19"
 in_force_since: "2011-01-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (CPC)
 
-du 19 décembre 2008 (Etat le 1<sup>er</sup> janvier 2022)
+du 19 décembre 2008 (Etat le 1<sup>er</sup> juillet 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -874,7 +874,7 @@ Les décisions relatives aux avances de frais et aux sûretés peuvent faire l�
 
 <sup>2</sup> Lorsqu’aucune des parties n’obtient entièrement gain de cause, les frais sont répartis selon le sort de la cause.
 
-<sup>3</sup> Lorsque plusieurs personnes participent au procès en tant que parties principales ou accessoires, le tribunal détermine la part de chacune au frais du procès. Il peut les tenir pour solidairement responsables.
+<sup>3</sup> Lorsque plusieurs personnes participent au procès en tant que parties principales ou accessoires, le tribunal détermine la part de chacune aux frais du procès. Il peut les tenir pour solidairement responsables.
 
 ##### Art. 107 Répartition en équité <a id="art-107"></a>
 
@@ -3067,11 +3067,12 @@ L’instance de recours peut inviter l’instance précédente à donner son avi
 
 <sup>2</sup> La révision pour violation de la convention du 4 novembre 1950 de sauvegarde des droits de l’homme et des libertés fondamentales (CEDH)[^art_328-1] peut être demandée aux conditions suivantes:
 
-- a. la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif, une violation de la CEDH ou de ses protocoles;
+- a.[^art_328-2] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
 [^art_328-1]: [RS **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_328-2]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 1<sup>er</sup> oct. 2021, en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [FF **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 329 Délais et forme <a id="art-329"></a>
 
@@ -3670,12 +3671,13 @@ Le Tribunal fédéral ou le tribunal cantonal peuvent, après audition des parti
 
 <sup>2</sup> La révision pour violation de la CEDH[^art_396-2] peut être demandée aux conditions suivantes:
 
-- a. la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif, une violation de la CEDH ou de ses protocoles;
+- a.[^art_396-3] la Cour européenne des droits de l’homme a constaté, dans un arrêt définitif (art. 44 CEDH), une violation de la CEDH ou de ses protocoles, ou a conclu le cas par un règlement amiable (art. 39 CEDH);
 - b. une indemnité n’est pas de nature à remédier aux effets de la violation;
 - c. la révision est nécessaire pour remédier aux effets de la violation.
 
 [^art_396-1]: Introduite par l’annexe ch. 2 de la LF du 19 juin 2020, en vigueur depuis le 1<sup>er</sup> janv. 2021 ([RO **2020** 4179](https://fedlex.data.admin.ch/eli/oc/2020/767); [FF **2018** 7153](https://fedlex.data.admin.ch/eli/fga/2018/2548)).
 [^art_396-2]: [RS **0.101**](https://fedlex.data.admin.ch/eli/cc/1974/2151_2151_2151)
+[^art_396-3]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 1<sup>er</sup> oct. 2021, en vigueur depuis le 1<sup>er</sup> juil. 2022 ([RO **2022** 289](https://fedlex.data.admin.ch/eli/oc/2022/289); [FF **2021** 300](https://fedlex.data.admin.ch/eli/fga/2021/300), [889](https://fedlex.data.admin.ch/eli/fga/2021/889)).
 
 ##### Art. 397 Délais <a id="art-397"></a>
 
