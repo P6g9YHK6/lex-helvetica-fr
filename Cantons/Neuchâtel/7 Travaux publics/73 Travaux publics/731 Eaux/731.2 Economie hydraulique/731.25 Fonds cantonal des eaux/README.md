@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [731.250](731.250%20Loi%20sur%20le%20fonds%20cantonal%20des%20eaux.md) | Loi sur le fonds cantonal des eaux |  | 2000-01-01 | 2017-07-01 |
+| [731.250](731.250%20Loi%20sur%20le%20fonds%20cantonal%20des%20eaux.md) | Loi sur le fonds cantonal des eaux |  | 2000-01-01 | 2022-07-01 |
 | [731.250.1](731.250.1%20R%C3%A8glement%20d%27utilisation%20du%20fonds%20cantonal%20des%20eaux%20%28RUFCE%29.md) | Règlement d'utilisation du fonds cantonal des eaux | RUFCE | 2000-09-01 | 2013-08-01 |
