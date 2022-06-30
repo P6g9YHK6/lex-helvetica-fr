@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -15,4 +15,5 @@
 | [811.200](811.200%20Ordonnance%20sur%20les%20activit%C3%A9s%20de%20sant%C3%A9%20publique%20d%C3%A9l%C3%A9gu%C3%A9es%20par%20l%27Etat.md) | Ordonnance sur les activités de santé publique déléguées par l'Etat |  | 2009-07-01 | 2022-03-01 ([VS 2022-004](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1714/pdf_file)) |
 | [811.3](811.3%20Loi%20sur%20la%20mise%20%C3%A0%20disposition%20des%20places%20de%20stage%20et%20d%E2%80%99apprentissage%20pour%20les%20professions%20non%E2%80%A6.md) | Loi sur la mise à disposition des places de stage et d’apprentissage pour les professions non universitaires de la santé |  | 2021-04-01 | 2021-04-01 ([VS 2021-036](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1118/pdf_file)) |
 | [811.300](811.300%20Ordonnance%20sur%20la%20mise%20%C3%A0%20disposition%20des%20places%20de%20stage%20et%20d%E2%80%99apprentissage%20pour%20les%20professions%20non%E2%80%A6.md) | Ordonnance sur la mise à disposition des places de stage et d’apprentissage pour les professions non universitaires de la santé |  | 2021-08-01 | 2021-08-01 ([VS 2021-080](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1506/pdf_file)) |
+| [811.5](811.5%20Convention%20sur%20les%20contributions%20des%20cantons%20aux%20h%C3%B4pitaux%20relative%20au%20financement%20de%20la%20formation%E2%80%A6.md) | Convention sur les contributions des cantons aux hôpitaux relative au financement de la formation médicale postgrade et sur la compensation intercantonale des charges | Convention sur le financement de la formation postgrade, CFFP | 2022-07-01 | 2022-07-01 ([VS 2022-049](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1806/pdf_file)) |
 | [811.900](811.900%20R%C3%A8glement%20de%20la%20Conf%C3%A9rence%20suisse%20des%20directrices%20et%20directeurs%20cantonaux%20de%20la%20sant%C3%A9%20%28CDS%29%E2%80%A6.md) | Règlement de la Conférence suisse des directrices et directeurs cantonaux de la santé (CDS) concernant les émoluments pour l'examen intercantonal des ostéopathes |  | 2014-04-10 | 2014-04-10 |
