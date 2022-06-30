@@ -9,4 +9,4 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [460.1](460.1%20Loi%20sur%20le%20sport%20%28LSport%29.md) | Loi sur le sport | LSport | 2011-01-01 | 2015-07-01 ([FR 2015_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4173/pdf_file)) |
-| [460.11](460.11%20R%C3%A8glement%20sur%20le%20sport%20%28RSport%29.md) | Règlement sur le sport | RSport | 2012-01-01 | 2015-08-01 ([FR 2015_072](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4275/pdf_file)) |
+| [460.11](460.11%20R%C3%A8glement%20sur%20le%20sport%20%28RSport%29.md) | Règlement sur le sport | RSport | 2012-01-01 | 2022-07-01 ([FR 2022_087](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8109/pdf_file)) |
