@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -24,3 +24,4 @@
 | [211.612](211.612%20Ordonnance%20sur%20la%20tenue%20du%20registre%20foncier%20informatis%C3%A9.md) | Ordonnance sur la tenue du registre foncier informatisé |  | 2013-02-01 | 2021-03-01 ([VS 2020-134](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1046/pdf_file)) |
 | [211.613](211.613%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20propri%C3%A9t%C3%A9%20par%20%C3%A9tages.md) | Arrêté relatif à la propriété par étages |  | 1966-11-01 | 1966-11-01 |
 | [211.7](211.7%20Loi%20d%27application%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20la%20g%C3%A9oinformation%20%28LcG%C3%A9o%29.md) | Loi d'application de la loi fédérale sur la géoinformation | LcGéo | 2016-07-01 | 2016-07-01 |
+| [211.700](211.700%20Ordonnance%20sur%20la%20g%C3%A9oinformation%20%28OcG%C3%A9o%29.md) | Ordonnance sur la géoinformation | OcGéo | 2022-07-01 | 2022-07-01 ([VS 2022-014](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1736/pdf_file)) |
