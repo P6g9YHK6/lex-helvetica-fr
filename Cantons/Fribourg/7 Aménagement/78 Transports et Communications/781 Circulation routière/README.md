@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 7](https://img.shields.io/badge/Actes-7-A3261F)
 
 ## Actes
 
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | [781.1](781.1%20Loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re%20%28LALCR%29.md) | Loi d'application de la législation fédérale sur la circulation routière | LALCR | 1982-09-01 | 2022-07-01 ([FR 2022_037](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7371/pdf_file)) |
 | [781.11](781.11%20Arr%C3%AAt%C3%A9%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27application%20de%20la%20l%C3%A9gislation%20f%C3%A9d%C3%A9rale%20sur%20la%20circulation%20routi%C3%A8re.md) | Arrêté d'exécution de la loi d'application de la législation fédérale sur la circulation routière |  | 1999-09-01 | 2022-07-01 ([FR 2022_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7779/pdf_file)) |
-| [781.12](781.12%20R%C3%A8glement%20concernant%20la%20Commission%20des%20mesures%20administratives%20en%20mati%C3%A8re%20de%20circulation%20routi%C3%A8re.md) | Règlement concernant la Commission des mesures administratives en matière de circulation routière |  | 2003-01-01 | 2016-01-01 |
 | [781.16](781.16%20Arr%C3%AAt%C3%A9%20fixant%20les%20%C3%A9moluments%20en%20mati%C3%A8re%20de%20circulation%20routi%C3%A8re.md) | Arrêté fixant les émoluments en matière de circulation routière |  | 1991-10-01 | 2022-07-01 ([FR 2022_049](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7779/pdf_file)) |
 | [781.31](781.31%20Arr%C3%AAt%C3%A9%20concernant%20l%27emploi%20de%20v%C3%A9hicules%20%C3%A0%20moteur%20hors%20des%20routes.md) | Arrêté concernant l'emploi de véhicules à moteur hors des routes |  | 1988-10-01 | 2019-04-01 ([FR 2019_023](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5439/pdf_file)) |
 | [781.51](781.51%20Ordonnance%20concernant%20l%27assurance%20responsabilit%C3%A9%20civile%20pour%20les%20cyclomoteurs.md) | Ordonnance concernant l'assurance responsabilité civile pour les cyclomoteurs |  | 2000-01-01 | 2013-01-01 ([FR 2012_108](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3561/pdf_file)) |
