@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
@@ -27,3 +27,4 @@
 | [701.60](701.60%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20d%27introduction%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20chemins%20pour%20pi%C3%A9tons%E2%80%A6.md) | Règlement d'exécution de la loi d'introduction de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre |  | 1989-06-19 | 2013-08-01 |
 | [701.61](701.61%20Arr%C3%AAt%C3%A9%20concernant%20les%20organisations%20priv%C3%A9es%20sp%C3%A9cialis%C3%A9es.md) | Arrêté concernant les organisations privées spécialisées |  | 1990-06-05 | 1990-06-05 |
 | [701.62](701.62%20Arr%C3%AAt%C3%A9%20concernant%20l%27adoption%20du%20plan%20directeur%20cantonal%20des%20chemins%20pour%20pi%C3%A9tons%20et%20des%20chemins%E2%80%A6.md) | Arrêté concernant l'adoption du plan directeur cantonal des chemins pour piétons et des chemins de randonnée pédestre |  | 1991-07-03 | 2013-08-01 |
+| [701.7](701.7%20R%C3%A8glement%20d%E2%80%99ex%C3%A9cution%20de%20la%20loi%20f%C3%A9d%C3%A9rale%20sur%20les%20r%C3%A9sidences%20secondaires%20%28RELRS%29.md) | Règlement d’exécution de la loi fédérale sur les résidences secondaires | RELRS | 2022-07-04 | 2022-07-04 |
