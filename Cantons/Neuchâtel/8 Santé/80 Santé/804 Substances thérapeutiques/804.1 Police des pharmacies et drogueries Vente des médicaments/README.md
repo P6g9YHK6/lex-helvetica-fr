@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [804.10](804.10%20R%C3%A8glement%20sur%20les%20produits%20th%C3%A9rapeutiques%2C%20les%20pharmacies%20et%20les%20drogueries.md) | Règlement sur les produits thérapeutiques, les pharmacies et les drogueries |  | 1984-02-15 | 2014-09-01 |
+| [804.10](804.10%20R%C3%A8glement%20sur%20les%20produits%20th%C3%A9rapeutiques%2C%20les%20pharmacies%20et%20les%20drogueries.md) | Règlement sur les produits thérapeutiques, les pharmacies et les drogueries |  | 1984-02-15 | 2022-07-04 |
