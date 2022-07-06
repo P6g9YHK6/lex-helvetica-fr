@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 88](https://img.shields.io/badge/Actes-88-A3261F)
+![Actes: 89](https://img.shields.io/badge/Actes-89-A3261F)
 
 ## Actes
 
@@ -96,3 +96,4 @@
 | [0.362.381.005](0.362.381.005%20%C3%89change%20de%20notes%20avec%20l%E2%80%99Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%E2%80%99acquis%20de%20Schengen%29.md) | Échange de notes du 13 décembre 2019 entre la Suisse et l’Union européenne concernant la reprise du règlement (UE) 2019/1896 relatif au corps européen de garde-frontières et de garde-côtes et abrogeant les règlements (UE) n° 1052/2013 et (UE) 2016/1624 (Développement de l’acquis de Schengen) |  | 2022-05-25 | 2022-05-25 ([RO 2022 462](https://fedlex.data.admin.ch/eli/oc/2022/462)) |
 | [0.362.381.006](0.362.381.006%20%C3%89change%20de%20notes%20avec%20l%E2%80%99Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%E2%80%99acquis%20de%20Schengen%29.md) | Échange de notes du 19 mai 2022 entre la Suisse et l’Union européenne concernant la reprise du règlement (UE) 2022/585 modifiant le règlement (UE) n° 514/2014 (Développement de l’acquis de Schengen) |  | 2022-05-19 | 2022-05-19 ([RO 2022 375](https://fedlex.data.admin.ch/eli/oc/2022/375)) |
 | [0.362.381.007](0.362.381.007%20%C3%89change%20de%20notes%20avec%20l%E2%80%99Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%E2%80%99acquis%20de%20Schengen%29.md) | Échange de notes du 10 juin 2022 entre la Suisse et l’Union européenne concernant la reprise du règlement d’exécution (UE) 2022/693 relatif à la suspension temporaire de l’exemption de l’obligation de visa à l’égard des ressortissants du Vanuatu (Développement de l’acquis de Schengen) |  | 2022-06-10 | 2022-06-10 ([RO 2022 376](https://fedlex.data.admin.ch/eli/oc/2022/376)) |
+| [0.362.381.008](0.362.381.008%20%C3%89change%20de%20notes%20avec%20l%E2%80%99Union%20europ%C3%A9enne%20concernant%20la%20reprise%E2%80%A6%20%28D%C3%A9veloppement%20de%20l%E2%80%99acquis%20de%20Schengen%29.md) | Échange de notes du 7 juillet 2022 entre la Suisse et l’Union européenne concernant la reprise du règlement (UE) 2022/1034 modifiant le règlement (UE) 2021/953 relatif à un cadre pour la délivrance, la vérification et l’acceptation de certificats COVID-19 interopérables de vaccination, de test et de rétablissement (certificat COVID numérique de l’UE) afin de faciliter la libre circulation pendant la pandémie de COVID-19 (Développement de l’acquis de Schengen) |  | 2022-07-07 | 2022-07-07 ([RO 2022 409](https://fedlex.data.admin.ch/eli/oc/2022/409)) |
