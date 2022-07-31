@@ -4,7 +4,7 @@ nr: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 short: "AEPr"
 link: "https://www.lexfind.ch/fe/de/tol/31791"
-version_date: "2021-08-01"
+version_date: "2022-08-01"
 type: "Concordat"
 in_force_since: "2007-08-01"
 source_format: "pdf"
@@ -149,7 +149,7 @@ Lorsqu'un canton dénonce le présent accord, les obligations qu'il avait contra
 
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations que les cantons signataires.
 
-## Annexe pour l’année scolaire 2021/2022<sup>(8)</sup>
+## Annexe pour l’année scolaire 2022/2023<sup>(9)</sup>
 
 ### 1. Offres et tarifs
 
@@ -163,10 +163,12 @@ annuel
 | Ecole professionnelle<sup>[2]</sup> | Leçons hebdomadaires par an, à l'unité<sup>[3]</sup> |  | 970 francs la leçon |
 |  | Temps partiel<sup>[4]</sup> |  | 7 800 francs |
 
-Apprentissage dual (1 à 2 jours) ou formation de rattrapage relevant de l’art. 32 OFPr Plein temps 14 400 francs Ecoles de métiers, ESC, année d'apprentissage de base 14 400 francs
+Apprentissage dual (1 à 2 jours) ou formation de rattrapage relevant de l’art. 32 OFPr Plein temps 14 700 francs Ecoles de métiers, ESC, année d'apprentissage
 
-| Maturité professionnelle post CFC | Plein temps sur 1 an<sup>[5]</sup> |  |  |
+|  |  | de base |  |
 |---|---|---|---|
+|  |  |  | 14 700 francs |
+| Maturité professionnelle post CFC | Plein temps sur 1 an<sup>[5]</sup> |  |  |
 |  | En emploi, sur 2 ans<sup>5</sup> |  | 7 800 francs |
 | Cours | Forfait par jour et | Règlement du |  |
 | interentreprises | par participant au | 16 septembre 2010 sur |
@@ -178,9 +180,8 @@ le subventionnement des cours interentreprises
 |---|---|---|---|
 | intercantonaux | www.csfp.ch |
 | des comptes de | entre les prestataires et |
-| l'année précédente | la CSFP |
-| Procédures de | Forfait pour | Procédure de | 150 francs |
-| qualification<sup>[7]</sup> | par procédure |
+|  | l'année précédente | la CSFP |  |
+| Procédures de qualification<sup>[7]</sup> | Forfait pour | Procédure de | 150 francs par procédure |
 | dépenses | qualification ordinaire |
 
 administratives relevant de l'art. 30 OFPr
@@ -206,7 +207,7 @@ Modifications :
 - 2. n.t. : annexe pour l’année scolaire 25.10.2013 01.08.2015 2015/2016
 - 3. n.t. : annexe pour l’année scolaire 30.10.2014 01.08.2016 2016/2017
 
-4\. n.t. : annexe pour l’année scolaire 30.10.2015 01.08.2017 2017/2018 5. n.t. : annexe pour l’année scolaire 28.10.2016 01.08.2018 2018/2019 6. n.t. : annexe pour l’année scolaire 27.10.2017 01.08.2019 2019/2020 7. n.t. : annexe pour l’année scolaire 26.10.2018 01.08.2020 2020/2021 8. n.t. : annexe pour l’année scolaire 25.10.2019 01.08.2021 2021/2022
+4\. n.t. : annexe pour l’année scolaire 30.10.2015 01.08.2017 2017/2018 5. n.t. : annexe pour l’année scolaire 28.10.2016 01.08.2018 2018/2019 6. n.t. : annexe pour l’année scolaire 27.10.2017 01.08.2019 2019/2020 7. n.t. : annexe pour l’année scolaire 26.10.2018 01.08.2020 2020/2021 8. n.t. : annexe pour l’année scolaire 25.10.2019 01.08.2021 2021/2022 9. n.t. : annexe pour l’année scolaire 30.10.2020 01.08.2022 2022/2023
 
 | 1. Zoug | 26.09.2006 | voir art. 10 |
 |---|---|---|
@@ -234,7 +235,7 @@ Modifications :
 | 23. Vaud | 23.01.2008 | voir art. 10 |
 | 24. Argovie | 27.02.2008 | voir art. 10 |
 
-[1] Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour les années 2015 à 2017. Ces contributions incluent
+[1] Les contributions se fondent sur les résultats du relevé du SEFRI et de l’OFS pour les années 2016 à 2018. Ces contributions incluent
 
 pour les frais d'infrastructure un forfait correspondant à 10% du montant net des frais d'exploitation (conformément à l'art. 5, al. 2, lettre b).
 
@@ -254,7 +255,7 @@ et doivent donc être fournies gracieusement aux personnes en formation :
 
 des frontières cantonales, est exigible tout au plus le tarif ordinaire. Les cantons concernés règlent la répartition des contributions.
 
-[5] Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 14 400 francs).
+[5] Autres types de formation : contribution au prorata de la durée (contribution pour toute la durée : 14 700 francs).
 
 [6] Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2007.
 
@@ -266,8 +267,8 @@ de validation des acquis.
 
 [9] Décision de la Conférence des cantons signataires de l’AEPr du 26 octobre 2018, entrée en vigueur immédiatement.
 
-[10] La « formation professionnelle non formelle », c’est-à-dire suivie « dans un autre cadre que celui d’une filière de formation réglementée »,
+[10] La « formation professionnelle non formelle », c’est-à-dire suivie « dans un autre cadre que celui d’une filière de formation
 
-englobe aussi, par définition, la formation complémentaire accomplie dans le cadre d’une procédure de validation des acquis de
+réglementée », englobe aussi, par définition, la formation complémentaire accomplie dans le cadre d’une procédure de validation des
 
-l’expérience. C’est également le cas lorsque l’école propose la formation complémentaire en recourant à des filières formelles déjà
+acquis de l’expérience. C’est également le cas lorsque l’école propose la formation complémentaire en recourant à des filières formelles
