@@ -4,7 +4,7 @@ nr: "C 2 06"
 title: "Accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale (accord sur les écoles professionnelles)"
 short: "AEPr"
 link: "https://www.lexfind.ch/fe/de/tol/31791"
-version_date: "2021-08-01"
+version_date: "2022-08-01"
 type: "Concordat"
 in_force_since: "2007-08-01"
 source_format: "pdf"
@@ -149,7 +149,7 @@ Lorsqu'un canton dénonce le présent accord, les obligations qu'il avait contra
 
 La principauté du Liechtenstein peut adhérer au présent accord sur la base de sa propre législation. Elle a alors les mêmes droits et les mêmes obligations que les cantons signataires.
 
-## Annexe pour l’année scolaire 2021/2022<sup>(8)</sup>
+## Annexe pour l’année scolaire 2022/2023<sup>(9)</sup>
 
 ### 1. Offres et tarifs
 
@@ -162,7 +162,7 @@ annuel 1 à 7 leçon(s)
 |---|---|---|
 | professionnelle[2] | la leçon |
 
-hebdomadaires par an, à l'unité<sup>[3]</sup> Temps partiel<sup>[4]</sup> <sup>7 800 francs</sup> Apprentissage dual (1 à 2 jours) ou formation de rattrapage relevant de l’art. 32 OFPr Plein temps <sup>14 400 francs</sup> Ecoles de métiers, ESC, année d'apprentissage de base 14 400 francs Maturité <sup>Plein temps sur 1</sup> an<sup>[5]</sup> professionnelle post CFC 7 800 francs En emploi, sur 2 ans<sup>5</sup>
+hebdomadaires par an, à l'unité<sup>[3]</sup> Temps partiel<sup>[4]</sup> <sup>7 800 francs</sup> Apprentissage dual (1 à 2 jours) ou formation de rattrapage relevant de l’art. 32 OFPr Plein temps <sup>14 700 francs</sup> Ecoles de métiers, ESC, année d'apprentissage de base 14 700 francs Maturité <sup>Plein temps sur 1</sup> an<sup>[5]</sup> professionnelle post CFC 7 800 francs En emploi, sur 2 ans<sup>5</sup>
 
 | Cours | Forfait par jour et | Règlement du |
 |---|---|---|
@@ -203,7 +203,7 @@ Modifications :
 - 2. n.t. : annexe pour l’année scolaire 25.10.2013 01.08.2015 2015/2016
 - 3. n.t. : annexe pour l’année scolaire 30.10.2014 01.08.2016 2016/2017
 
-4\. n.t. : annexe pour l’année scolaire 30.10.2015 01.08.2017 2017/2018 5. n.t. : annexe pour l’année scolaire 28.10.2016 01.08.2018 2018/2019 6. n.t. : annexe pour l’année scolaire 27.10.2017 01.08.2019 2019/2020 7. n.t. : annexe pour l’année scolaire 26.10.2018 01.08.2020 2020/2021 8. n.t. : annexe pour l’année scolaire 25.10.2019 01.08.2021 2021/2022
+4\. n.t. : annexe pour l’année scolaire 30.10.2015 01.08.2017 2017/2018 5. n.t. : annexe pour l’année scolaire 28.10.2016 01.08.2018 2018/2019 6. n.t. : annexe pour l’année scolaire 27.10.2017 01.08.2019 2019/2020 7. n.t. : annexe pour l’année scolaire 26.10.2018 01.08.2020 2020/2021 8. n.t. : annexe pour l’année scolaire 25.10.2019 01.08.2021 2021/2022 9. n.t. : annexe pour l’année scolaire 30.10.2020 01.08.2022 2022/2023
 
 | 1. Zoug | 26.09.2006 | voir art. 10 |
 |---|---|---|
