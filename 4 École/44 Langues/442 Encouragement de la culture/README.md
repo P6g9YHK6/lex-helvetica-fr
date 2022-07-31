@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 16](https://img.shields.io/badge/Actes-16-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -23,4 +23,5 @@
 | [442.132.1](442.132.1%20R%C3%A8glement%20d%27organisation%20de%20la%20Fondation%20Pro%20Helvetia.md) | Règlement d'organisation de la Fondation Pro Helvetia du 22 octobre 2020 |  | 2020-12-01 | 2020-12-01 ([RO 2020 4751](https://fedlex.data.admin.ch/eli/oc/2020/858)) |
 | [442.132.2](442.132.2%20Ordonnance%20du%20Conseil%20de%20fondation%20de%20la%20Fondation%20Pro%20Helvetia%20sur%20les%20subventions%20de%20la%20Fondation%E2%80%A6.md) | Ordonnance du Conseil de fondation de la Fondation Pro Helvetia du 22 octobre 2020 sur les subventions de la Fondation (Ordonnance sur les subventions de Pro Helvetia) |  | 2020-12-01 | 2020-12-01 ([RO 2020 4759](https://fedlex.data.admin.ch/eli/oc/2020/859)) |
 | [442.132.3](442.132.3%20Ordonnance%20du%20Conseil%20de%20fondation%20sur%20le%20personnel%20de%20la%20fondation%20Pro%20Helvetia%20%28Ordonnance%E2%80%A6.md) | Ordonnance du 27 octobre 2011 du Conseil de fondation sur le personnel de la fondation Pro Helvetia (Ordonnance sur le personnel de Pro Helvetia) |  | 2012-01-01 | 2020-12-01 ([RO 2020 4585](https://fedlex.data.admin.ch/eli/oc/2020/815)) |
+| [442.133](442.133%20Ordonnance%20du%20DFI%20instituant%20un%20r%C3%A9gime%20d%E2%80%99encouragement%20relatif%20au%20programme%20%C2%ABJeunes%20Talents%20Musique%C2%BB.md) | Ordonnance du DFI du 15 juin 2022 instituant un régime d’encouragement relatif au programme «Jeunes Talents Musique» |  | 2022-08-01 | 2022-08-01 ([RO 2022 411](https://fedlex.data.admin.ch/eli/oc/2022/411)) |
 | [442.15](442.15%20Ordonnance%20sur%20les%20mesures%20dans%20le%20domaine%20de%20la%20culture%20pr%C3%A9vues%20par%E2%80%A6%20%28Ordonnance%20COVID-19%20culture%29.md) | Ordonnance du 14 octobre 2020 sur les mesures dans le domaine de la culture prévues par la loi COVID-19 (Ordonnance COVID-19 culture) |  | 2020-09-26 | 2022-05-01 ([RO 2022 245](https://fedlex.data.admin.ch/eli/oc/2022/245)) |
