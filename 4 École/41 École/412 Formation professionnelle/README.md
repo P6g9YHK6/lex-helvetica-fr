@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 233](https://img.shields.io/badge/Actes-233-A3261F)
+![Actes: 234](https://img.shields.io/badge/Actes-234-A3261F)
 
 ## Actes
 
@@ -224,6 +224,7 @@
 | [412.101.222.35](412.101.222.35%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99informaticienne%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 mai 2021 sur la formation professionnelle initiale d’informaticienne d’entreprise / informaticien d’entreprise avec certificat fédéral de capacité (CFC) |  | 2021-07-01 | 2021-07-01 ([RO 2021 302](https://fedlex.data.admin.ch/eli/oc/2021/302)) |
 | [412.101.222.36](412.101.222.36%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20fa%C3%A7onneuse%20de%20produits%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 juillet 2021 sur la formation professionnelle initiale de façonneuse de produits imprimés / façonneur de produits imprimés avec certificat fédéral de capacité (CFC) |  | 2022-01-01 | 2022-01-01 ([RO 2021 456](https://fedlex.data.admin.ch/eli/oc/2021/456)) |
 | [412.101.222.37](412.101.222.37%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20technologue%20en%20reliure%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 14 juillet 2021 sur la formation professionnelle initiale de technologue en reliure avec certificat fédéral de capacité (CFC) |  | 2022-01-01 | 2022-01-01 ([RO 2021 457](https://fedlex.data.admin.ch/eli/oc/2021/457)) |
+| [412.101.222.38](412.101.222.38%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20capitaine%20de%20la%20navigation%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 15 juillet 2022 sur la formation professionnelle initiale de capitaine de la navigation intérieure avec certificat fédéral de capacité (CFC) |  | 2022-08-01 | 2022-08-01 ([RO 2022 426](https://fedlex.data.admin.ch/eli/oc/2022/426)) |
 | [412.101.241](412.101.241%20Ordonnance%20du%20SEFRI%20concernant%20les%20conditions%20minimales%20relatives%20%C3%A0%20la%20culture%20g%C3%A9n%C3%A9rale%20dans%E2%80%A6.md) | Ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale |  | 2006-05-01 | 2014-03-04 ([RO 2014 557](https://fedlex.data.admin.ch/eli/oc/2014/115)) |
 | [412.101.243](412.101.243%20Ordonnance%20du%20SEFRI%20relative%20aux%20proc%C3%A9dures%20de%20qualification%20de%20la%20formation%20professionnelle%E2%80%A6.md) | Ordonnance du SEFRI du 18 mars 2022 relative aux procédures de qualification de la formation professionnelle initiale en 2022 dans le contexte de l’épidémie de COVID-19 (Ordonnance COVID-19 procédures de qualification formation professionnelle initiale 2022) |  | 2022-04-01 | 2022-04-01 ([RO 2022 191](https://fedlex.data.admin.ch/eli/oc/2022/191)) |
 | [412.101.61](412.101.61%20Ordonnance%20du%20DEFR%20concernant%20les%20conditions%20minimales%20de%20reconnaissance%20des%20fili%C3%A8res%E2%80%A6%20%28OCM%20ES%29.md) | Ordonnance du DEFR concernant les conditions minimales de reconnaissance des filières de formation et des études postdiplômes des écoles supérieures (OCM ES) |  | 2017-11-01 | 2022-08-01 ([RO 2022 361](https://fedlex.data.admin.ch/eli/oc/2022/361)) |
