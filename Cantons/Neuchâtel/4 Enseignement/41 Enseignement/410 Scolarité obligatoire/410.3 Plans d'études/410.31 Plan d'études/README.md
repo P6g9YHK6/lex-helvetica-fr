@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [410.313.1](410.313.1%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20les%20grilles%20horaires%20de%20la%20scolarit%C3%A9%20obligatoire%20pour%20l%E2%80%99ann%C3%A9e%20scolaire%202021-2022.md) | Arrêté définissant les grilles horaires de la scolarité obligatoire pour l’année scolaire 2021-2022 |  | 2005-08-15 | 2021-08-16 |
+| [410.313.1](410.313.1%20Arr%C3%AAt%C3%A9%20d%C3%A9finissant%20les%20grilles%20horaires%20de%20la%20scolarit%C3%A9%20obligatoire%20pour%20l%E2%80%99ann%C3%A9e%20scolaire%202022-2023.md) | Arrêté définissant les grilles horaires de la scolarité obligatoire pour l’année scolaire 2022-2023 |  | 2005-08-15 | 2022-08-15 |
