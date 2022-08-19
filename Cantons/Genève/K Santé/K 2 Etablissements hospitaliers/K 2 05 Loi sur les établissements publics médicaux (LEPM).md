@@ -4,7 +4,7 @@ nr: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 short: "LEPM"
 link: "https://www.lexfind.ch/fe/de/tol/31598"
-version_date: "2020-10-31"
+version_date: "2022-08-20"
 type: "Loi"
 in_force_since: "2006-02-14"
 source_format: "pdf"
@@ -104,7 +104,7 @@ En plus des attributions générales confiées par la loi sur l’organisation d
 - e)  il établit le statut du personnel après concertation avec les organisations représentatives du personnel, et le règlement des services médicaux;
 - f)   il nomme et révoque les fonctionnaires des établissements;
 - g)  d’une manière générale, il prend toutes les dispositions pour l’exécution de la mission qui lui est assignée, ordonne toutes études et tous actes que requièrent la bonne administration des établissements et le développement de son activité;
-- h)  il négocie et adopte les conventions avec les caisses-maladie, ainsi que les autres tarifs;
+- h)  il veille à ce que la direction générale négocie et adopte les conventions avec les caisses-maladie, ainsi que les autres tarifs, au mieux des intérêts institutionnels;<sup>(46)</sup>
 - i)   il décide des opérations d’acquisition et d’aliénation d’actions, parts sociales, participations ou obligations;
 - j)   il décide, dans les limites de ses compétences, de tous les appels de fonds destinés au financement des établissements.
 
@@ -112,7 +112,7 @@ En plus des attributions générales confiées par la loi sur l’organisation d
 
 ##### Art. 9<sup>(25)</sup> Secret de fonction <a id="art-9"></a>
 
-<sup>1</sup> Le conseil d’administration, le directeur général et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au secret professionnel institué par l’article 321 du code pénal.<sup>(41)</sup>
+<sup>1</sup> Le conseil d’administration, le directeur général et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au secret professionnel institué par l’article 321 du code pénal suisse, du 21 décembre 1937.<sup>(41)</sup>
 
 <sup>2</sup> Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles<sup>(35)</sup>, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 
@@ -122,17 +122,17 @@ En plus des attributions générales confiées par la loi sur l’organisation d
 
 <sup>5</sup> Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction générale, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue.<sup>(41)</sup>
 
-<sup>6</sup> La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
+<sup>6</sup> La violation du secret de fonction est sanctionnée par l’article 320 du code pénal suisse, du 21 décembre 1937, sans préjudice du prononcé de sanctions disciplinaires.
 
 <sup>7</sup> L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé.<sup>(32)</sup>
 
-<sup>8</sup> L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le conseil d’administration des établissements, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
+<sup>8</sup> L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal suisse, du 21 décembre 1937, est le conseil d’administration des établissements, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
 
 <sup>9</sup> L’accès des personnes soignées dans les établissements aux dossiers et fichiers contenant des informations qui les concernent personnellement est régi par la loi sur la santé, du 7 avril 2006.<sup>(41)</sup>
 
 ##### Art. 9A<sup>(30)</sup> Secret professionnel <a id="art-9a"></a>
 
-Les dispositions d’application de l’article 321 du code pénal sont réglées dans la loi sur la santé, du 7 avril 2006.
+Les dispositions d’application de l’article 321 du code pénal suisse, du 21 décembre 1937, sont réglées dans la loi sur la santé, du 7 avril 2006.
 
 ### Chapitre III Personnel
 
@@ -257,6 +257,8 @@ Le conseil d’administration prévu à l’article 6 de la présente loi est co
 
 <sup>4</sup> Les membres du comité de direction assistent avec voix consultative aux séances du conseil d’administration.
 
+<sup>5</sup> En dérogation à l’alinéa 4, le conseil d’administration, sur proposition de son président, peut cependant décider que certaines séances ou parties de séances se tiennent hors la présence de tout ou partie des membres du comité de direction.<sup>(46)</sup>
+
 ### Art. 21<sup>(19)</sup> Responsabilité médicale <a id="art-21"></a>
 
 La responsabilité des questions médicales incombe, sous l’autorité du directeur médical, aux médecins chefs de services.
@@ -265,16 +267,15 @@ La responsabilité des questions médicales incombe, sous l’autorité du direc
 
 <sup>1</sup> Les départements médicaux sont dirigés par des professeurs ordinaires de la faculté de médecine, nommés par le conseil d’administration. Dans la règle, les chefs des départements médicaux sont les responsables de départements de la faculté de médecine.
 
-<sup>2</sup> <sup>(26)</sup>
-
 ### Comités de gestion
 
-<sup>3</sup> Les chefs des départements médicaux sont responsables de la bonne marche médicale, administrative et financière des services de leur département. Ils sont assistés par :
+<sup>2</sup> Les chefs des départements médicaux sont responsables de la bonne marche médicale, administrative et financière des services de leur département. Ils sont assistés par :
 
 - a)  un membre du conseil d’administration;
 - b)  le responsable des soins;
 - c)  le responsable de l’administration;
-- d)  un membre du personnel élu.
+- d)  le responsable des ressources humaines;
+- e)  un membre du personnel élu.<sup>(46)</sup>
 
 #### Art. 21B<sup>(41)</sup> Médecins chefs de service <a id="art-21b"></a>
 
@@ -334,19 +335,40 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1981.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur K 2 05 L sur les établissements publics 19.09.1980 01.01.1981 médicaux 
 
-a. loi publiée sous l’ancienne référence J 6 1,5 puis changée en K 2 1 lors de sa promulgation Modifications : 1. n. : 9/6 17.12.1981 01.02.1983 2. n.t. : 20/1d 21.01.1982 13.03.1982 3. n. : 11A; n.t. : 10 11.11.1983 01.01.1984 4. n. : chap. VIII du titre I (17A-17E) 11.11.1983 01.01.1984 5. n.t. : 1/c, 13/1, chap. III du titre II, 26, 24.05.1984 21.07.1984 28/1, 28/5, 29/1 6. n. : 35A, 35B; 14.12.1984 01.01.1985 n.t. : 1/e, chap. V du titre II, 33-35 7. n.t. : 17D/4 12.09.1985 01.01.1986 8. n. : 10/3; 10.04.1987 01.07.1987 n.t. : 3, 5/2, 5/4, chap. IV du titre I, 12, 19, 20/2, 23, 24/1-2, 25/1, 27, 28/2, 31/2, 34/2; 01.01.1988 n.t. : 13/1;
+- a. loi publiée sous l’ancienne référence J 6 1,5 puis changée en K 2 1 lors de sa promulgation
 
+Modifications :
+
+- 1. n. : 9/6 17.12.1981 01.02.1983
+- 2. n.t. : 20/1d 21.01.1982 13.03.1982
+- 3. n. : 11A; n.t. : 10 11.11.1983 01.01.1984
+- 4. n. : chap. VIII du titre I (17A-17E) 11.11.1983 01.01.1984
+- 5. n.t. : 1/c, 13/1, chap. III du titre II, 26, 24.05.1984 21.07.1984 28/1, 28/5, 29/1
+- 6. n. : 35A, 35B; 14.12.1984 01.01.1985 n.t. : 1/e, chap. V du titre II, 33-35
+- 7. n.t. : 17D/4 12.09.1985 01.01.1986
+- 8. n. : 10/3; 10.04.1987 01.07.1987 n.t. : 3, 5/2, 5/4, chap. IV du titre I, 12, 19, 20/2, 23, 24/1-2, 25/1, 27, 28/2, 31/2, 34/2; 01.01.1988 n.t. : 13/1;
 - a. : 13/3-4; 31.12.1989 n.t. : 20/4, 24/4, 28/4, 31/4, 34/4
-
-9\. n. : (d. : 35B-36 >> 39-40) 36, 37, 15.09.1988 12.11.1988 (d. : titre III >> titre IV) titre III, 38; n.t. : titre IV 10. n.t. : 9/6 16.09.1988 12.11.1988 11. n.t. : 5/2 phr. 2 24.02.1989 22.04.1989 12. a. : 10/2-3 22.06.1989 19.08.1989 13. n.t. : 1/d, chap. IV du titre II, 30, 31/5; 10.11.1989 13.01.1990 a. : 33/2 14. n.t. : 20, 24, 28, 31, 34 26.04.1990 23.06.1990 15. n.t. : 20/1d 14.02.1992 11.04.1992 16. n.t. : 13/1; a. : 13/2 07.05.1992 01.01.1992 17. n.t. : 17A/1, 20/1, 24/1, 28/1, 31/1, 34/1 15.10.1992 01.01.1994 18. n.t. : dénomination du département (17B) 28.04.1994 25.06.1994 19. n. : 7A, 10A, 17C/6, 20A, 21A-21B; 18.11.1994 05.01.1995 n.t. : 1, 6, 7, 8, 9/1, 9/3, 11A/1-2, 17A/1a, 17A/4-5, 17C/1-3, 17C/5, 17E, chap. I du titre II, 18-19, 20/1-2, 21, chap. V du titre II, 34/1a, 35/2;
-
+- 9. n. : (d. : 35B-36 >> 39-40) 36, 37, 15.09.1988 12.11.1988 (d. : titre III >> titre IV) titre III, 38; n.t. : titre IV
+- 10. n.t. : 9/6 16.09.1988 12.11.1988
+- 11. n.t. : 5/2 phr. 2 24.02.1989 22.04.1989
+- 12. a. : 10/2-3 22.06.1989 19.08.1989
+- 13. n.t. : 1/d, chap. IV du titre II, 30, 31/5; 10.11.1989 13.01.1990 a. : 33/2
+- 14. n.t. : 20, 24, 28, 31, 34 26.04.1990 23.06.1990
+- 15. n.t. : 20/1d 14.02.1992 11.04.1992
+- 16. n.t. : 13/1; a. : 13/2 07.05.1992 01.01.1992
+- 17. n.t. : 17A/1, 20/1, 24/1, 28/1, 31/1, 34/1 15.10.1992 01.01.1994
+- 18. n.t. : dénomination du département (17B) 28.04.1994 25.06.1994
+- 19. n. : 7A, 10A, 17C/6, 20A, 21A-21B; 18.11.1994 05.01.1995 n.t. : 1, 6, 7, 8, 9/1, 9/3, 11A/1-2, 17A/1a, 17A/4-5, 17C/1-3, 17C/5, 17E, chap. I du titre II, 18-19, 20/1-2, 21, chap. V du titre II, 34/1a, 35/2;
 - a. : chap. II du titre II (22-25), chap. III du titre II (26-29), chap. IV du titre II (30-32), titre III (36-37), 38-39
-
-20\. n.t. : 17A/5 23.03.1995 13.05.1995 21. n.t. : 17C/6 14.09.1995 11.11.1995 22. n. : 11B; n.t. : 11/A (note) 21.02.1997 12.04.1997 23. n. : 2/2e 21.01.2000 18.03.2000 24. n. : 17E/2; 11.05.2001 01.09.2001 n.t. : 10A, 17A/1c, 17C/1, 17C/6;
-
+- 20. n.t. : 17A/5 23.03.1995 13.05.1995
+- 21. n.t. : 17C/6 14.09.1995 11.11.1995
+- 22. n. : 11B; n.t. : 11/A (note) 21.02.1997 12.04.1997
+- 23. n. : 2/2e 21.01.2000 18.03.2000
+- 24. n. : 17E/2; 11.05.2001 01.09.2001 n.t. : 10A, 17A/1c, 17C/1, 17C/6;
 - a. : 11A/4
+- 25. n.t. : 9 05.10.2001 01.03.2002 26. n. : 21A bis; a. : 21A/2 25.10.2002 01.01.2003 27. n.t. : 6/4 18.03.2005 14.05.2005 28. n. : (d. : 20/2-6 >> 20/3-7) 20/2; 15.12.2005 14.02.2006 n.t. : 20/1a
 
-25\. n.t. : 9 05.10.2001 01.03.2002 26. n. : 21A bis; a. : 21A/2 25.10.2002 01.01.2003 27. n.t. : 6/4 18.03.2005 14.05.2005 28. n. : (d. : 20/2-6 >> 20/3-7) 20/2; 15.12.2005 14.02.2006 n.t. : 20/1a 29. n.t. : rectification selon 7C/1, B 2 05 28.02.2006 28.02.2006 (17B) 30. n. : 9A; 07.04.2006 01.09.2006 n.t. : 9/1, 9/9, 10A, 17;
+29\. n.t. : rectification selon 7C/1, B 2 05 28.02.2006 28.02.2006 (17B) 30. n. : 9A; 07.04.2006 01.09.2006 n.t. : 9/1, 9/9, 10A, 17;
 
 - a. : chap. VIII, 17A-17E
 
@@ -362,4 +384,4 @@ a. loi publiée sous l’ancienne référence J 6 1,5 puis changée en K 2 1 lor
 
 - a. : 2A/3 (d. : 2A/4 >> 2A/3)
 
-44\. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (12/2b) 45. n. : 2A/4; n.t. : 2A/2 phr. 2 28.08.2020 31.10.2020
+44\. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (12/2b) 45. n. : 2A/4; n.t. : 2A/2 phr. 2 28.08.2020 31.10.2020 46. n. : 20A/5, 21A/2; n.t. : 7/h; a. : 21A/3 19.05.2022 20.08.2022
