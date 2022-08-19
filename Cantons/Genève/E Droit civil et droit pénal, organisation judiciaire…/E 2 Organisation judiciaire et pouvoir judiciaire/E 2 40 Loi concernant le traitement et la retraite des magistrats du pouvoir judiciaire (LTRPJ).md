@@ -4,15 +4,13 @@ nr: "E 2 40"
 title: "Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire"
 short: "LTRPJ"
 link: "https://www.lexfind.ch/fe/de/tol/31475"
-version_date: "2014-06-01"
+version_date: "2022-08-20"
 type: "Loi"
 in_force_since: "2003-01-01"
 source_format: "pdf"
 ---
 
-# Refonte
-
-## Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire (LTRPJ) 
+# Loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire (LTRPJ) 
 
 du 29 novembre 2013
 
@@ -46,13 +44,14 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> L’indemnité prévue à l’alinéa 1, lettre c, est cumulée, le cas échéant, avec celles des lettres a et b.
 
-### Art. 4 Indemnités aux juges de la Cour d’appel du pouvoir judiciaire, aux juges suppléants et aux juges assesseurs  <a id="art-4"></a>
+### Art. 4 Indemnités aux juges de la Cour d’appel du pouvoir judiciaire, aux juges suppléants, aux juges assesseurs et aux procureurs extraordinaires<sup>(1)</sup>  <a id="art-4"></a>
 
 Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent :
 
 - a)  les juges de la Cour d’appel du pouvoir judiciaire;
 - b)  les juges suppléants;
-- c)  les juges assesseurs.
+- c)  les juges assesseurs;
+- d)  les procureurs extraordinaires.<sup>(1)</sup>
 
 ## Titre II Indemnité en cas de non-réelection
 
@@ -184,7 +183,7 @@ Un montant correspondant à 36 fois le montant de la rente mensuelle maximale AV
 
 <sup>2</sup> Le passif inclut les capitaux de prévoyance des pensionnés calculés selon les bases techniques de la Caisse au 31 mai 2014, les provisions techniques y afférentes, la valeur actuelle des compléments de pension fixe ainsi que les prestations de sortie pour l’effectif présent au 31 mai 2014.
 
-<sup>3</sup> Sont également inclus dans les passifs des droits à pension ouverts avant l’âge de 60 ans dont le bénéficiaire a demandé le différé des versements avant le 31 mai 2014, au plus tard jusqu’à l’âge réglementaire de la retraite auprès de la Caisse. La pension différée ne peut être servie au plus tôt qu’à partir de l’âge de 58 ans révolus, avec réduction de la pension de 1% de son montant pour chaque année ou fraction d’année de différence entre l’âge du bénéficiaire à la date d’ouverture de la pension et l’âge de 60 ans révolus
+<sup>3</sup> Sont également inclus dans les passifs des droits à pension ouverts avant l’âge de 60 ans dont le bénéficiaire a demandé le différé des versements avant le 31 mai 2014, au plus tard jusqu’à l’âge réglementaire de la retraite auprès de la Caisse. La pension différée ne peut être servie au plus tôt qu’à partir de l’âge de 58 ans révolus, avec réduction de la pension de 1% de son montant pour chaque année ou fraction d’année de différence entre l’âge du bénéficiaire à la date d’ouverture de la pension et l’âge de 60 ans révolus.
 
 #### Art. 19 Transfert d’actifs par l’Etat de Genève <a id="art-19"></a>
 
@@ -292,4 +291,6 @@ La présente loi entre en vigueur le 1<sup>er</sup> juin 2014.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur E 2 40 L concernant le traitement et la 29.11.2013 01.06.2014 retraite des magistrats du pouvoir judiciaire 
 
-Modification :  néant
+Modifications :
+
+- 1. n. : 4/d; n.t. : 4 (note) 20.05.2022 20.08.2022
