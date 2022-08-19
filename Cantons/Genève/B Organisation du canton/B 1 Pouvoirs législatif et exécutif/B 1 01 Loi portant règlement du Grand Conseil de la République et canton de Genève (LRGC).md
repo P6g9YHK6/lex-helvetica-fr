@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2022-01-01"
+version_date: "2022-08-20"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -2016,6 +2016,10 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 - a)  les demandes de crédits supplémentaires, lorsqu'elles ne sont pas de la compétence du Conseil d'Etat;
 - b)  l'approbation des abandons de créances supérieurs à 500 000 francs décidés par le Conseil d'Etat concernant la gestion des créances et des actifs résiduels repris de la Fondation de valorisation des actifs de la Banque cantonale de Genève.
 
+<sup>3</sup> Les demandes de crédits supplémentaires visées à l’alinéa 2 du présent article, de même que leurs annexes, sont publiées sur le site Internet du Grand Conseil à réception de celles-ci.<sup>(143)</sup>
+
+<sup>4</sup> Les décisions de la commission des finances relatives aux demandes de crédits supplémentaires font l’objet d’une communication publique de la commission, informant sur les votes finaux et les positions des groupes. Ce texte doit refléter brièvement l’avis de la majorité et de minorités éventuelles. Elle est publiée sur le site Internet du Grand Conseil.<sup>(143)</sup>
+
 ##### Section 4A<sup>(31)</sup> Commission de contrôle de gestion
 
 ###### Art. 201A<sup>(31)</sup> Composition et attributions <a id="art-201a"></a>
@@ -2684,3 +2688,4 @@ Modifications :
 | 140.  n.t. : 200A/2c | 28.01.2021 27.03.2021 |
 | 141.  n.t. : 90 | 04.03.2021 01.05.2021 |
 | 142.  n. : 32/1h; n.t. : 32B/2 | 26.03.2021 22.05.2021 |
+| 143.  n. : 201/3, 201/4 | 20.05.2022 20.08.2022 |

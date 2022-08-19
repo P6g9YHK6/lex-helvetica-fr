@@ -4,7 +4,7 @@ nr: "K 2 05"
 title: "Loi sur les établissements publics médicaux"
 short: "LEPM"
 link: "https://www.lexfind.ch/fe/de/tol/31598"
-version_date: "2020-10-31"
+version_date: "2022-08-20"
 type: "Loi"
 in_force_since: "2006-02-14"
 source_format: "pdf"
@@ -104,7 +104,7 @@ En plus des attributions générales confiées par la loi sur l’organisation d
 - e)  il établit le statut du personnel après concertation avec les organisations représentatives du personnel, et le règlement des services médicaux;
 - f)   il nomme et révoque les fonctionnaires des établissements;
 - g)  d’une manière générale, il prend toutes les dispositions pour l’exécution de la mission qui lui est assignée, ordonne toutes études et tous actes que requièrent la bonne administration des établissements et le développement de son activité;
-- h)  il négocie et adopte les conventions avec les caisses-maladie, ainsi que les autres tarifs;
+- h)  il veille à ce que la direction générale négocie et adopte les conventions avec les caisses-maladie, ainsi que les autres tarifs, au mieux des intérêts institutionnels;<sup>(46)</sup>
 - i)   il décide des opérations d’acquisition et d’aliénation d’actions, parts sociales, participations ou obligations;
 - j)   il décide, dans les limites de ses compétences, de tous les appels de fonds destinés au financement des établissements.
 
@@ -112,7 +112,7 @@ En plus des attributions générales confiées par la loi sur l’organisation d
 
 ##### Art. 9<sup>(25)</sup> Secret de fonction <a id="art-9"></a>
 
-<sup>1</sup> Le conseil d’administration, le directeur général et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au secret professionnel institué par l’article 321 du code pénal.<sup>(41)</sup>
+<sup>1</sup> Le conseil d’administration, le directeur général et le personnel des établissements sont soumis au secret de fonction, sans préjudice de leur soumission, pour ceux qui y sont tenus, au secret professionnel institué par l’article 321 du code pénal suisse, du 21 décembre 1937.<sup>(41)</sup>
 
 <sup>2</sup> Le secret de fonction couvre toutes les informations dont ils ont connaissance dans l’exercice de leurs fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles<sup>(35)</sup>, du 5 octobre 2001, ne leur permet pas de les communiquer à autrui.
 
@@ -122,17 +122,17 @@ En plus des attributions générales confiées par la loi sur l’organisation d
 
 <sup>5</sup> Les membres du personnel cités à comparaître dans un procès civil, pénal ou administratif pour y être entendus comme témoins sur des informations parvenues à leur connaissance dans l’exercice de leurs fonctions doivent demander sans retard au conseil d’administration, par l’intermédiaire de leur direction générale, l’autorisation écrite de témoigner. Ils ne peuvent témoigner que dans le cadre de l’autorisation reçue.<sup>(41)</sup>
 
-<sup>6</sup> La violation du secret de fonction est sanctionnée par l’article 320 du code pénal, sans préjudice du prononcé de sanctions disciplinaires.
+<sup>6</sup> La violation du secret de fonction est sanctionnée par l’article 320 du code pénal suisse, du 21 décembre 1937, sans préjudice du prononcé de sanctions disciplinaires.
 
 <sup>7</sup> L’article 33 de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, est réservé.<sup>(32)</sup>
 
-<sup>8</sup> L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal est le conseil d’administration des établissements, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
+<sup>8</sup> L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal suisse, du 21 décembre 1937, est le conseil d’administration des établissements, soit pour lui son président, et, en ce qui concerne ce dernier, le Conseil d’Etat.
 
 <sup>9</sup> L’accès des personnes soignées dans les établissements aux dossiers et fichiers contenant des informations qui les concernent personnellement est régi par la loi sur la santé, du 7 avril 2006.<sup>(41)</sup>
 
 ##### Art. 9A<sup>(30)</sup> Secret professionnel <a id="art-9a"></a>
 
-Les dispositions d’application de l’article 321 du code pénal sont réglées dans la loi sur la santé, du 7 avril 2006.
+Les dispositions d’application de l’article 321 du code pénal suisse, du 21 décembre 1937, sont réglées dans la loi sur la santé, du 7 avril 2006.
 
 ### Chapitre III Personnel
 
@@ -257,6 +257,8 @@ Le conseil d’administration prévu à l’article 6 de la présente loi est co
 
 <sup>4</sup> Les membres du comité de direction assistent avec voix consultative aux séances du conseil d’administration.
 
+<sup>5</sup> En dérogation à l’alinéa 4, le conseil d’administration, sur proposition de son président, peut cependant décider que certaines séances ou parties de séances se tiennent hors la présence de tout ou partie des membres du comité de direction.<sup>(46)</sup>
+
 ### Art. 21<sup>(19)</sup> Responsabilité médicale <a id="art-21"></a>
 
 La responsabilité des questions médicales incombe, sous l’autorité du directeur médical, aux médecins chefs de services.
@@ -265,16 +267,15 @@ La responsabilité des questions médicales incombe, sous l’autorité du direc
 
 <sup>1</sup> Les départements médicaux sont dirigés par des professeurs ordinaires de la faculté de médecine, nommés par le conseil d’administration. Dans la règle, les chefs des départements médicaux sont les responsables de départements de la faculté de médecine.
 
-<sup>2</sup> <sup>(26)</sup>
-
 ### Comités de gestion
 
-<sup>3</sup> Les chefs des départements médicaux sont responsables de la bonne marche médicale, administrative et financière des services de leur département. Ils sont assistés par :
+<sup>2</sup> Les chefs des départements médicaux sont responsables de la bonne marche médicale, administrative et financière des services de leur département. Ils sont assistés par :
 
 - a)  un membre du conseil d’administration;
 - b)  le responsable des soins;
 - c)  le responsable de l’administration;
-- d)  un membre du personnel élu.
+- d)  le responsable des ressources humaines;
+- e)  un membre du personnel élu.<sup>(46)</sup>
 
 #### Art. 21B<sup>(41)</sup> Médecins chefs de service <a id="art-21b"></a>
 
@@ -334,7 +335,9 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1981.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur K 2 05 L sur les établissements publics 19.09.1980 01.01.1981 médicaux 
 
-a. loi publiée sous l’ancienne référence J 6 1,5 puis changée en K 2 1 lors de sa promulgation Modifications :
+- a. loi publiée sous l’ancienne référence J 6 1,5 puis changée en K 2 1 lors de sa promulgation
+
+Modifications :
 
 | 1. n. : 9/6 | 17.12.1981 01.02.1983 |
 |---|---|
@@ -355,7 +358,7 @@ a. loi publiée sous l’ancienne référence J 6 1,5 puis changée en K 2 1 lor
 | 16. n.t. : 13/1; a. : 13/2 | 07.05.1992 01.01.1992 |
 | 17. n.t. : 17A/1, 20/1, 24/1, 28/1, 31/1, 34/1 | 15.10.1992 01.01.1994 |
 
-18\. n.t. : dénomination du département (17B) 28.04.1994 25.06.1994
+- 18. n.t. : dénomination du département (17B) 28.04.1994 25.06.1994
 
 | 19. n. : 7A, 10A, 17C/6, 20A, 21A-21B; n.t. : 1, 6, 7, 8, 9/1, 9/3, 11A/1-2, 17A/1a, 17A/4-5, 17C/1-3, 17C/5, 17E, chap. I du titre II, 18-19, 20/1-2, 21, chap. V du titre II, 34/1a, 35/2; a. : chap. II du titre II (22-25), chap. III du titre II (26-29), chap. IV du titre II (30-32), titre III (36-37), 38-39 | 18.11.1994 05.01.1995 |
 |---|---|
@@ -385,3 +388,4 @@ a. loi publiée sous l’ancienne référence J 6 1,5 puis changée en K 2 1 lor
 | 43. n. : 12/2f; n.t. : 2A/2, 12/2e; a. : 2A/3 (d. : 2A/4 >> 2A/3) | 23.03.2018 28.07.2018 |
 | 44. n.t. : rectification selon 7C/1, B 2 05 (12/2b) | 04.09.2018 04.09.2018 |
 | 45. n. : 2A/4; n.t. : 2A/2 phr. 2 | 28.08.2020 31.10.2020 |
+| 46. n. : 20A/5, 21A/2; n.t. : 7/h; a. : 21A/3 | 19.05.2022 20.08.2022 |
