@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2022-04-02"
+version_date: "2022-08-20"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -81,7 +81,7 @@ Sont radiés d’office des rôles électoraux :
 
 #### Art. 12<sup>(9)</sup> Consultation <a id="art-12"></a>
 
-Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations <sup>(61)</sup>, soit auprès des mairies.
+Les rôles électoraux peuvent être consultés soit à l’office cantonal de la population et des migrations<sup>(61)</sup>, soit auprès des mairies.
 
 #### Art. 13<sup>(9)</sup> Réclamations <a id="art-13"></a>
 
@@ -1139,6 +1139,8 @@ L’élection des maires et des adjoints se fait sur le même bulletin qui préc
 
 <sup>3</sup> Le Conseil d’Etat, lorsqu’il publie les délais prévus à l’article 24, alinéa 1, de la présente loi, indique également dans quel délai les candidats qui ne sont pas encore au bénéfice d’un préavis valable doivent en requérir un. Il fixe ce délai après consultation du conseil supérieur de la magistrature.<sup>(73)</sup>
 
+<sup>4</sup> La présente disposition ne s’applique pas aux procureurs extraordinaires au sens de l’article 82A de la loi sur l’organisation judiciaire, du 26 septembre 2010.<sup>(85)</sup>
+
 ###### Art. 117 Bulletin <a id="art-117"></a>
 
 <sup>1</sup> Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur l’organisation judiciaire, du 26 septembre 2010<sup>(44)</sup>. Les candidats sont regroupés par taux d’activité et leur nom et profession sont indiqués en regard de chacune de ces fonctions.<sup>(27)</sup>
@@ -1482,7 +1484,7 @@ Si l’examen du recours nécessite un nouveau dépouillement, l’ouverture des
 
 ##### Art. 183 Dispositions générales <a id="art-183"></a>
 
-Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal, quiconque :<sup>(38)</sup> a)  concernant l’exercice du droit de vote : 1° se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur, 2° biffe frauduleusement le nom d’un électeur sur les registres électoraux,<sup>(9)</sup> 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il connaît la fausseté, 4° valide sans droit un bulletin électronique,<sup>(38)</sup> 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité, 6° vote plus d’une fois dans une même opération électorale;
+Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal suisse, du 21 décembre 1937, quiconque :<sup>(38)</sup> a)  concernant l’exercice du droit de vote : 1° se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur, 2° biffe frauduleusement le nom d’un électeur sur les registres électoraux,<sup>(9)</sup> 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il connaît la fausseté, 4° valide sans droit un bulletin électronique,<sup>(38)</sup> 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité, 6° vote plus d’une fois dans une même opération électorale;
 
 - b) <sup>(9)</sup>
 - c)  concernant le bulletin : 1° reproduit sans droit ou contrefait un bulletin, 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait, 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne,<sup>(9)</sup> 4° distribue des bulletins de vote dans les locaux de vote, 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
@@ -1637,4 +1639,4 @@ Modifications :
 
 - a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
 
-74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 31.01.2019 09.02.2019 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021 82. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45/3) 83. n.t. : 100/1 phr. 2 09.12.2021 12.02.2022 84. n. : 58/5, 58/6; 28.01.2022 02.04.2022 n.t. : 57, 58 (note), 58/1, 58/2
+74\. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 01.03.2018 28.04.2018 89/4; n.t. : 89/1 75. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (45/3) 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 31.01.2019 09.02.2019 94/2-3 >> 94/3-4) 94/2 77. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (45/3) 78. n. : 60D/3, 60D/4; n.t. : 60D/2 14.05.2019 20.07.2019 79. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (29A/2) 80. n.t. : 2, 3; a. : 9 27.02.2020 19.12.2020 81. n. : 89A 30.04.2021 26.06.2021 82. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (45/3) 83. n.t. : 100/1 phr. 2 09.12.2021 12.02.2022 84. n. : 58/5, 58/6; 28.01.2022 02.04.2022 n.t. : 57, 58 (note), 58/1, 58/2 85. n. : 116A/4 20.05.2022 20.08.2022
