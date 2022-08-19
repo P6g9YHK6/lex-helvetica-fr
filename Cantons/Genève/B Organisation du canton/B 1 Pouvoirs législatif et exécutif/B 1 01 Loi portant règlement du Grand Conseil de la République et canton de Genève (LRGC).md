@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2022-01-01"
+version_date: "2022-08-20"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -2016,6 +2016,10 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 - a)  les demandes de crédits supplémentaires, lorsqu'elles ne sont pas de la compétence du Conseil d'Etat;
 - b)  l'approbation des abandons de créances supérieurs à 500 000 francs décidés par le Conseil d'Etat concernant la gestion des créances et des actifs résiduels repris de la Fondation de valorisation des actifs de la Banque cantonale de Genève.
 
+<sup>3</sup> Les demandes de crédits supplémentaires visées à l’alinéa 2 du présent article, de même que leurs annexes, sont publiées sur le site Internet du Grand Conseil à réception de celles-ci.<sup>(143)</sup>
+
+<sup>4</sup> Les décisions de la commission des finances relatives aux demandes de crédits supplémentaires font l’objet d’une communication publique de la commission, informant sur les votes finaux et les positions des groupes. Ce texte doit refléter brièvement l’avis de la majorité et de minorités éventuelles. Elle est publiée sur le site Internet du Grand Conseil.<sup>(143)</sup>
+
 ##### Section 4A<sup>(31)</sup> Commission de contrôle de gestion
 
 ###### Art. 201A<sup>(31)</sup> Composition et attributions <a id="art-201a"></a>
@@ -2546,14 +2550,8 @@ Modifications :
 - 3. n.t. : 227/2 16.03.1989 20.05.1989
 - 4. n.t. : section 13 du chap. II du titre IV, 12.05.1989 08.07.1989 221
 - 5. n. : section 18 du chap. II du titre IV, 06.10.1989 02.12.1989 230A
-- 6. n.t. : section 1 du chap. II du titre IV, 01.12.1989 27.01.1990 198/1-2
-- 7. n.t. : 214 26.01.1990 24.03.1990
-- 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 222
-- 9. n. : section 3A-3B du chap. II du titre IV, 21.06.1990 18.08.1990 200A-200B
-- 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1
-- 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B
 
-14\. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A-119B, 122A-122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158-159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
+6\. n.t. : section 1 du chap. II du titre IV, 01.12.1989 27.01.1990 198/1-2 7. n.t. : 214 26.01.1990 24.03.1990 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 222 9. n. : section 3A-3B du chap. II du titre IV, 21.06.1990 18.08.1990 200A-200B 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A-119B, 122A-122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158-159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
 
 - a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213-215
 
@@ -2602,4 +2600,4 @@ Modifications :
 
 - a. : 4
 
-129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021
+129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 201/3, 201/4 20.05.2022 20.08.2022

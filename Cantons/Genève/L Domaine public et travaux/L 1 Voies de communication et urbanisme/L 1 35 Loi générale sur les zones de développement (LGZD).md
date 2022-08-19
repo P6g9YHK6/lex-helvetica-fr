@@ -4,7 +4,7 @@ nr: "L 1 35"
 title: "Loi générale sur les zones de développement"
 short: "LGZD"
 link: "https://www.lexfind.ch/fe/de/tol/31521"
-version_date: "2021-01-01"
+version_date: "2022-08-20"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -89,7 +89,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 <sup>6</sup> Sont réputés conformes au plan localisé de quartier au sens de l’alinéa précédent les projets de construction prévoyant des implantations différentes de bâtiments, places extérieures ou garages souterrains à construire, mais respectant les aires d’implantation visées à l’alinéa 1, lettres a et e, ou prévoyant des accès aux places de parcage et aux garages souterrains différents de ceux pouvant figurer sur le plan mais situées dans les secteurs d’accès aux places de parcage et aux garages souterrains. Il en va de même des modifications des espaces libres jouxtant l’implantation des bâtiments et compris à l’intérieur de l’aire d’implantation.<sup>(40)</sup>
 
-<sup>7</sup> Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif aux places de stationnement sur fonds privés, du 16 décembre 2015 <sup>(42)</sup>, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption de ce plan.<sup>(40)</sup>
+<sup>7</sup> Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif aux places de stationnement sur fonds privés, du 16 décembre 2015<sup>(42)</sup>, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption de ce plan.<sup>(40)</sup>
 
 ## Déclaration d’utilité publique
 
@@ -160,7 +160,7 @@ Les dispositions de la présente loi fixent les conditions applicables à l’am
 
 ## Objectifs complémentaires
 
-<sup>2</sup> Dans chaque périmètre, soit, selon les cas, à l'échelle du plan localisé de quartier, du plan de zone ou de la région considérée, la moitié du programme de logements visé à l'alinéa 1, lettre a, doit en principe être constituée de logements HBM au sens de l'article 16 de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977; par ailleurs, le programme doit comporter en principe au minimum un cinquième de logements en PPE (ZD PPE).
+<sup>2</sup> Dans chaque périmètre, soit, selon les cas, à l’échelle du plan localisé de quartier, du plan de zone ou de la région considérée, la moitié du programme de logements visé à l’alinéa 1, lettre a, doit en principe être constituée de logements HBM au sens de l’article 16 de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977; par ailleurs, le programme doit comporter en principe au minimum un cinquième de logements en PPE en pleine propriété.<sup>(52)</sup>
 
 ## Dérogations
 
@@ -397,4 +397,4 @@ Modifications et commentaire :
 
 - a. : 3/9, 3/10, 3/11, 3/12, 3/13, 3/14, 4/1a, 4/1c (d. : 4/1b, 4/1d >> 4/1a-b), 4/3 (d. : 4/4-5 >> 4/3-4)
 
-44\. n. : 8A; n.t. : 5/1b, 9 22.09.2016 19.11.2016 45. n. : (d. : 6/2-15 >> 6/3-16) 6/2; 23.09.2016 19.11.2016 n.t. : 6/4, 6/5, 6/6, 6/11 46. n.t. : rectification selon 7C/1, B 2 05 21.02.2017 21.02.2017 (6/10 phr. 1, 6/10a, 6/10c) 47. n.t. : 4A/4 12.05.2017 29.07.2017 48. n.t. : 4B 10.06.2018 30.06.2018 49. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (2/2e, 3/1g, 3/5, 3C/2, 4A/5, 5/2, 5A (note), 5A/1, 5A/2, 5A/3, 6/3, 6/4, 6/5, 6/6, 6/13, 7) 50. n. : 12/8; n.t. : 4A 28.08.2020 01.01.2021 51. n. : 12/9; n.t. : 2/1b 01.10.2020 28.11.2020
+44\. n. : 8A; n.t. : 5/1b, 9 22.09.2016 19.11.2016 45. n. : (d. : 6/2-15 >> 6/3-16) 6/2; 23.09.2016 19.11.2016 n.t. : 6/4, 6/5, 6/6, 6/11 46. n.t. : rectification selon 7C/1, B 2 05 21.02.2017 21.02.2017 (6/10 phr. 1, 6/10a, 6/10c) 47. n.t. : 4A/4 12.05.2017 29.07.2017 48. n.t. : 4B 10.06.2018 30.06.2018 49. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (2/2e, 3/1g, 3/5, 3C/2, 4A/5, 5/2, 5A (note), 5A/1, 5A/2, 5A/3, 6/3, 6/4, 6/5, 6/6, 6/13, 7) 50. n. : 12/8; n.t. : 4A 28.08.2020 01.01.2021 51. n. : 12/9; n.t. : 2/1b 01.10.2020 28.11.2020 52. n.t. : 4A/2 20.05.2022 20.08.2022
