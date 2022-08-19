@@ -4,7 +4,7 @@ nr: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 short: "LOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31050"
-version_date: "2022-02-01"
+version_date: "2022-08-20"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -91,7 +91,9 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 
 <sup>4</sup> Les exigences posées à l’alinéa 1, lettres a à c, ne s’appliquent pas aux juges conciliateurs du Tribunal des prud’hommes.<sup>(28)</sup>
 
-<sup>5</sup> Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats.<sup>(28)</sup>
+<sup>5</sup> Les exigences posées à l’alinéa 1, lettres b à e, ne s’appliquent pas aux procureurs extraordinaires.<sup>(38)</sup>
+
+<sup>6</sup> Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats.<sup>(38)</sup>
 
 ##### Art. 6 Incompatibilités à raison de la fonction <a id="art-6"></a>
 
@@ -117,7 +119,7 @@ Les abréviations utilisées dans la présente loi pour faire référence au dro
 - a)  être membres des organes d’une commune suisse;
 - b)  exercer la profession d’avocat, la charge d’enseignant à l’université ou une activité lucrative indépendante.<sup>(11)</sup>
 
-<sup>4</sup> <sup>(11)</sup>
+<sup>4</sup> L’alinéa 1, lettres d, f et g, ne s’applique pas aux procureurs extraordinaires.<sup>(38)</sup>
 
 <sup>5</sup> Les magistrats du pouvoir judiciaire ne peuvent exercer quelque activité susceptible de nuire à leur indépendance, à la dignité de leur fonction ou à l’accomplissement de leur charge.
 
@@ -861,7 +863,8 @@ Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l�
 Le Ministère public est doté :
 
 - a)  d’un poste de procureur général;
-- b)  de 43 postes de procureur.<sup>(15)</sup>
+- b)  de 43 postes de procureur;<sup>(15)</sup>
+- c)  de 4 procureurs extraordinaires.<sup>(38)</sup>
 
 #### Art. 77 Compétence <a id="art-77"></a>
 
@@ -927,6 +930,18 @@ Le Ministère public est doté :
 <sup>1</sup> En cas d’empêchement ou de récusation, le procureur général est remplacé par le premier procureur qu’il a désigné.
 
 <sup>2</sup> Faute de remplaçant désigné, le rang des premiers procureurs est déterminant.
+
+#### Art. 82A<sup>(38)</sup> Procureurs extraordinaires <a id="art-82a"></a>
+
+<sup>1</sup> Seules les personnes exerçant la fonction de procureur titulaire au sein du Ministère public d’un autre canton ou de la Confédération peuvent être élues en qualité de procureur extraordinaire.
+
+<sup>2</sup> Lorsqu’un magistrat du Ministère public doit être entendu en tant que partie plaignante ou en qualité de prévenu d’un crime ou d’un délit, le procureur général ou un premier procureur informe sans délai le président du conseil supérieur de la magistrature. Celui-ci désigne un procureur extraordinaire parmi ceux visés à l’article 76, lettre c, et lui attribue la procédure. La mise en œuvre d’actes d’instruction urgents est réservée.
+
+<sup>3</sup> Lorsqu’il existe d’autres circonstances particulières, le procureur général ou un premier procureur peut demander au président du conseil supérieur de la magistrature qu’il désigne un procureur extraordinaire parmi ceux visés à l’article 76, lettre c, et lui attribue la procédure.
+
+<sup>4</sup> Les procureurs extraordinaires n’appartiennent à aucune section du Ministère public et interviennent exclusivement dans les procédures qui leur sont attribuées conformément aux alinéas 2 et 3.
+
+<sup>5</sup> Le président du conseil supérieur de la magistrature exerce à l’égard des procureurs extraordinaires les compétences visées à l’article 79, alinéa 2, lettres b et c.
 
 ### Titre II Tribunal civil
 
@@ -1005,7 +1020,7 @@ Le Tribunal des baux et loyers siège dans la composition d’un juge, qui le pr
 
 ##### Art. 91 Dotation <a id="art-91"></a>
 
-<sup>1</sup> Le Tribunal pénal est doté de 23 postes de juge titulaire.<sup>(30)</sup>
+<sup>1</sup> Le Tribunal pénal est doté de 24 postes de juge titulaire.<sup>(39)</sup>
 
 <sup>2</sup> Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal.
 
@@ -1152,7 +1167,7 @@ La dotation, la composition et la compétence du Tribunal des prud’hommes sont
 
 #### Art. 111 Dotation <a id="art-111"></a>
 
-<sup>1</sup> Le Tribunal des mineurs est doté de 6 postes de juge titulaire.
+<sup>1</sup> Le Tribunal des mineurs est doté de 7 postes de juge titulaire.<sup>(39)</sup>
 
 <sup>2</sup> Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal des mineurs.
 
@@ -1213,7 +1228,7 @@ Le Tribunal des mineurs siège dans la composition d’un juge, qui le préside,
 
 ##### Art. 117 Dotation <a id="art-117"></a>
 
-<sup>1</sup> La Cour de justice est dotée de 35 postes de juge titulaire.<sup>(21)</sup>
+<sup>1</sup> La Cour de justice est dotée de 37 postes de juge titulaire.<sup>(39)</sup>
 
 <sup>2</sup> Un nombre équivalent de juges suppléants sont en outre affectés à la Cour de justice.
 
@@ -1564,8 +1579,6 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 <sup>9</sup> La Cour de justice dispose d’un délai au 1<sup>er</sup> janvier 2013 pour respecter les articles 35, 36 et 61.
 
-### Modification du 29 juin 2012
-
 <sup>10</sup> Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant.<sup>(12)</sup>
 
 ### Modification du 11 avril 2014
@@ -1611,8 +1624,6 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 <sup>8</sup> Les magistrats déjà en fonction au moment de l’entrée en vigueur de la présente loi et ne remplissant pas la condition à l’article 5, alinéa 1, lettre c, n’y sont pas soumis.
 
-### Modification du 29 juin 2012
-
 <sup>9</sup> A l’entrée en vigueur de la loi modifiant la loi sur l’organisation judiciaire, du 29 juin 2012, les juges titulaires et les juges suppléants du Tribunal tutélaire sont transférés de plein droit au Tribunal de protection de l’adulte et de l’enfant.<sup>(12)</sup>
 
 ### Modification du 25 novembre 2016
@@ -1639,6 +1650,10 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 <sup>6</sup> Le mandat des membres du conseil supérieur de la magistrature visés à l’article 17, alinéa 1, lettres c à e, est prolongé jusqu’à l’entrée en fonction du conseil supérieur de la magistrature désigné conformément à l’article 126 de la constitution de la République et canton de Genève, du 14 octobre 2012.<sup>(25)</sup>
 
+### Modification du 20 mai 2022
+
+<sup>7</sup> Les procureurs extraordinaires à élire lors de l’entrée en vigueur de la présente modification de loi le sont par le Grand Conseil.<sup>(38)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur E 2 05 L sur l’organisation judiciaire 26.09.2010 01.01.2011 
 
 Modifications et commentaire :
@@ -1655,8 +1670,14 @@ Modifications et commentaire :
 | 8.   n.t. : 114/1, 117/1 | 16.12.2010 15.02.2011 |
 | 9.   a. : 134/3d | 11.02.2011 01.02.2012 |
 | 10.   n.t. : 134/3a | 11.02.2011 01.11.2012 |
-| 11.   n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2<sup>e</sup> partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2<sup>e</sup> partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2<sup>e</sup> partie, 129/2, 129/3, chap. IV du titre VIII de la 2<sup>e</sup> partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3; a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5 | 27.05.2011 27.09.2011 |
+| 11.   n. : 6/1i, (d. : 10/2c-e >> 10/2b-d) 10/2a, 29/5, 45/e, 58A, 116/3, 123/3, 134/1a 10°, 141/c, 141/d, 141/e, 141/f, 141/g, 145/5; | 27.05.2011 27.09.2011 |
+
+n.t. : 1/c 5°, 1/h, 5/1f, 5/1g, 6/1b, 6/2 phr. 1, 6/3b, 9/3a, 17/1d, 19/3, 29/2, 32/1, 38/1b, 38/1c, 38/1d, 41/2b, 45/d, 57/3, 89/1a, 99, 108, 109/4 phr. 1, 114/1, 114/3, 115/2, 116/1, 117/5, 117/7, 118 (note), 118/1, 118/2 phr. 1, chap. II du titre VIII de la 2<sup>e</sup> partie, 120/1a, 121/2, section 4 du chap. II du titre VIII de la 2<sup>e</sup> partie, 125, 126/1 phr. 1, chap. III du titre VIII de la 2<sup>e</sup> partie, 129/2, 129/3, chap. IV du titre VIII de la 2<sup>e</sup> partie, 132/1, 133, 135, 143/2, 144/2e, 144/2j, 144/3;
+
+- a. : 6/4, 35/2 (d. : 35/3-7 >> 35/2-6), 110/2, 139/5
+
 | 12.   n. : 7/1g, 41/1k, 143/10, 144/9; n.t. : 1/d, 43/1d, 58 (note), 58 phr. 1, 58/a, titre IV de la 2<sup>e</sup> partie, chap. I du titre IV de la 2<sup>e</sup> partie, 103, 104, 105, 106, 126/1b, 126/3 | 29.06.2012 01.01.2013 |
+|---|---|
 | 13.   n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) | 03.09.2012 03.09.2012 |
 | 14.   n.t. : 4/a, 41/1k | 11.10.2012 01.01.2013 |
 | 15.   n.t. : 76/b | 21.03.2013 18.05.2013 |
@@ -1682,3 +1703,5 @@ Modifications et commentaire :
 | 35.   n. : 115/3, 115/4, 115/5, 115/6, 130A/2, 130A/3, 130A/4, 130A/5, 131/3, 131/4, 131/5, 131/6, 133/3, 133/4, 133/5, 133/6 | 26.03.2021 22.05.2021 |
 | 36.   n.t. : rectification selon 7C/1, B 2 05 (56/2, 68/1a) | 31.08.2021 31.08.2021 |
 | 37.   n. : 134/1a 11° | 12.11.2021 01.02.2022 |
+| 38.   n. : (d. : 5/5 >> 5/6) 5/5, 6/4, 76/c, 82A, 145/7 | 20.05.2022 20.08.2022 |
+| 39.   n.t. : 91/1, 111/1, 117/1 | 20.05.2022 20.08.2022 |
