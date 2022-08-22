@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [0.232.141.1](0.232.141.1%20Trait%C3%A9%20de%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20brevets%20%28PCT%29.md) | Traité de coopération du 19 juin 1970 en matière de brevets (PCT) | PCT | 1978-01-24 | 2019-06-28 ([RO 1977 1709](https://fedlex.data.admin.ch/eli/oc/1977/1709_1709_1709)) |
+| [0.232.141.1](0.232.141.1%20Trait%C3%A9%20de%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20brevets%20%28PCT%29.md) | Traité de coopération du 19 juin 1970 en matière de brevets (PCT) | PCT | 1978-01-24 | 2022-08-23 ([RO 2022 464](https://fedlex.data.admin.ch/eli/oc/2022/464)) |
 | [0.232.141.11](0.232.141.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20Trait%C3%A9%20de%20coop%C3%A9ration%20en%20mati%C3%A8re%20de%20brevets%20%281970%29.md) | Règlement d'exécution du 19 juin 1970 du Traité de coopération en matière de brevets |  | 1978-01-24 | 2022-07-01 ([RO 2022 401](https://fedlex.data.admin.ch/eli/oc/2022/401)) |
 | [0.232.141.2](0.232.141.2%20Trait%C3%A9%20sur%20le%20droit%20des%20brevets%20%282000%29.md) | Traité du 1<sup>er</sup> juin 2000 sur le droit des brevets |  | 2008-07-01 | 2019-04-05 ([RO 2019 1221](https://fedlex.data.admin.ch/eli/oc/2019/230)) |
 | [0.232.141.21](0.232.141.21%20R%C3%A8glement%20d%27ex%C3%A9cution%20du%20trait%C3%A9%20sur%20le%20droit%20des%20brevets%20%282000%29.md) | Règlement d'exécution du 1<sup>er</sup> juin 2000 du traité sur le droit des brevets |  | 2008-07-01 | 2008-07-01 ([RO 2008 2677](https://fedlex.data.admin.ch/eli/oc/2008/374)) |
