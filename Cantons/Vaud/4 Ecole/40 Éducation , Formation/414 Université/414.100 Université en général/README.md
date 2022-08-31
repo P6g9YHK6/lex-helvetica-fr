@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [414.11.2](414.11.2%20R%C3%A8glement%20sur%20la%20valorisation%20des%20r%C3%A9sultats%20de%20recherche%20au%20sein%20de%20l%27Universit%C3%A9%20de%20Lausanne%E2%80%A6%20%28RVRR%29.md) | Règlement sur la valorisation des résultats de recherche au sein de l'Université de Lausanne et des Hospices cantonaux | RVRR | 2000-09-01 | 2009-03-01 |
 | [414.11.3](414.11.3%20R%C3%A8glement%20d%27application%20des%20dispositions%20financi%C3%A8res%20de%20la%20loi%20sur%20l%27Universit%C3%A9%20de%20Lausanne%20%28RFin-LUL%29.md) | Règlement d'application des dispositions financières de la loi du 6 juillet 2004 sur l'Université de Lausanne | RFin-LUL | 2005-01-01 | 2012-01-01 |
 | [414.11.4](414.11.4%20R%C3%A8glement%20sur%20l%27admission%20des%20candidats%20%C3%A9trangers%20aux%20%C3%A9tudes%20de%20m%C3%A9decine%20%C3%A0%20l%27Universit%C3%A9%E2%80%A6%20%28RCM-UL%29.md) | Règlement sur l'admission des candidats étrangers aux études de médecine à l'Université de Lausanne | RCM-UL | 2011-02-01 | 2021-01-01 |
+| [414.11.4.1](414.11.4.1%20Arr%C3%AAt%C3%A9%20autorisant%20l%27introduction%20d%27un%20concours%20pour%20l%27admission%20en%20deuxi%C3%A8me%20ann%C3%A9e%20du%20cursus%E2%80%A6%20%28ABM-UL%29.md) | Arrêté autorisant l'introduction d'un concours pour l'admission en deuxième année du cursus Baccalauréat universitaire en Médecine/Bachelor of Medicine (BMed) de l'Ecole de médecine de l'Université de Lausanne | ABM-UL | 2022-09-01 | 2022-09-01 |
 | [414.11.5](414.11.5%20R%C3%A8glement%20sur%20la%20construction%2C%20l%27entretien%20et%20la%20gestion%20des%20immeubles%20et%20infrastructures%20mis%E2%80%A6%20%28RCEG-UL%29.md) | Règlement sur la construction, l'entretien et la gestion des immeubles et infrastructures mis à la disposition de l'Université de Lausanne | RCEG-UL | 2014-10-17 | 2014-10-17 |
 | [414.11.6](414.11.6%20R%C3%A8glement%20concernant%20le%20Fonds%20des%20acquisitions%20pour%20l%27Universit%C3%A9%20de%20Lausanne%20%28RFA-UL%29.md) | Règlement concernant le Fonds des acquisitions pour l'Université de Lausanne | RFA-UL | 2017-07-01 | 2017-07-01 |
 | [414.115](414.115%20D%C3%A9cret%20relatif%20%C3%A0%20la%20subvention%20%C3%A0%20la%20Fondation%20Jean%20Monnet%20pour%20l%27Europe%20%28DSubMonnet%29.md) | Décret relatif à la subvention à la Fondation Jean Monnet pour l'Europe | DSubMonnet | 2015-01-01 | 2015-01-01 |
