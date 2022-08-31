@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [930.1](930.1%20Loi%20sur%20la%20police%20du%20commerce.md) | Loi sur la police du commerce |  | 2002-11-01 | 2019-01-01 ([VS 2018-068](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/522/pdf_file)) |
+| [930.1](930.1%20Loi%20sur%20la%20police%20du%20commerce.md) | Loi sur la police du commerce |  | 2002-11-01 | 2022-09-01 ([VS 2022-032](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1770/pdf_file)) |
 | [930.100](930.100%20Ordonnance%20concernant%20la%20loi%20sur%20la%20police%20du%20commerce.md) | Ordonnance concernant la loi sur la police du commerce |  | 1986-01-01 | 2016-01-01 |
 | [931.1](931.1%20Loi%20sur%20les%20mines%20et%20carri%C3%A8res.md) | Loi sur les mines et carrières |  | 1997-01-01 | 1997-01-01 |
 | [932.1](932.1%20Loi%20sur%20la%20prostitution%20%28LProst%29.md) | Loi sur la prostitution | LProst | 2016-01-01 | 2016-01-01 |
