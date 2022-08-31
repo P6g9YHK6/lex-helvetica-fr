@@ -13,7 +13,7 @@
 | [931.1](931.1%20Loi%20sur%20les%20mines%20et%20carri%C3%A8res.md) | Loi sur les mines et carrières |  | 1997-01-01 | 1997-01-01 |
 | [932.1](932.1%20Loi%20sur%20la%20prostitution%20%28LProst%29.md) | Loi sur la prostitution | LProst | 2016-01-01 | 2016-01-01 |
 | [932.100](932.100%20Ordonnance%20sur%20la%20prostitution%20%28OProst%29.md) | Ordonnance sur la prostitution | OProst | 2016-01-01 | 2016-01-01 |
-| [935.1](935.1%20Loi%20sur%20le%20tourisme.md) | Loi sur le tourisme |  | 1996-11-01 | 2015-01-01 |
+| [935.1](935.1%20Loi%20sur%20le%20tourisme.md) | Loi sur le tourisme |  | 1996-11-01 | 2022-09-01 ([VS 2022-032](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1770/pdf_file)) |
 | [935.100](935.100%20Ordonnance%20concernant%20la%20loi%20sur%20le%20tourisme.md) | Ordonnance concernant la loi sur le tourisme |  | 1996-11-01 | 2015-01-01 |
 | [935.101](935.101%20Ordonnance%20concernant%20une%20exon%C3%A9ration%20de%20la%20taxe%20de%20s%C3%A9jour.md) | Ordonnance concernant une exonération de la taxe de séjour |  | 1996-11-01 | 1996-11-01 |
 | [935.102](935.102%20R%C3%A8glement%20sur%20le%20fonds%20cantonal%20pour%20le%20tourisme.md) | Règlement sur le fonds cantonal pour le tourisme |  | 2016-01-01 | 2016-01-01 |
