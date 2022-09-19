@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [416.320](416.320%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20de%20la%20Facult%C3%A9%20des%20sciences.md) | Règlement d’études et d’examens de la Faculté des sciences |  | 2004-10-01 | 2018-09-18 |
+| [416.320](416.320%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20de%20la%20Facult%C3%A9%20des%20sciences.md) | Règlement d’études et d’examens de la Faculté des sciences |  | 2004-10-01 | 2022-09-20 |
 | [416.321](416.321%20R%C3%A8glement%20du%20doctorat%20%C3%A8s%20sciences%20de%20la%20Facult%C3%A9%20des%20sciences.md) | Règlement du doctorat ès sciences de la Faculté des sciences |  | 2018-05-14 | 2018-05-14 |
 | [416.322](416.322%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20de%20la%201%C3%A8re%20ann%C3%A9e%20du%20Bachelor%20en%20sciences%20pharmaceutiques.md) | Règlement d’études et d’examens de la 1ère année du Bachelor en sciences pharmaceutiques |  | 2010-09-01 | 2018-09-18 |
 | [416.323](416.323%20R%C3%A8glement%20d%E2%80%99%C3%A9tudes%20et%20d%E2%80%99examens%20de%20la%201%C3%A8re%20ann%C3%A9e%20du%20Bachelor%20of%20Medecine%20de%20la%20Facult%C3%A9%20des%20sciences.md) | Règlement d’études et d’examens de la 1ère année du Bachelor of Medecine de la Faculté des sciences |  | 2010-09-21 | 2018-09-18 |
