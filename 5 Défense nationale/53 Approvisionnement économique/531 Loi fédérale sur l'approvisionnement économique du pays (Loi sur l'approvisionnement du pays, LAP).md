@@ -3,8 +3,8 @@ sr: "531"
 title: "Loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20220101/fr"
-version_date: "2022-01-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20220924/fr"
+version_date: "2022-09-24"
 type: "Loi fédérale"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Loi sur l’approvisionnement du pays, LAP)
 
-du 17 juin 2016 (Etat le 1<sup>er</sup> janvier 2022)
+du 17 juin 2016 (État le 24 septembre 2022)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -624,15 +624,29 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juin 2017[^art_66-1]
 
 ## Annexe 1
 
+[^annex-278-1]
+
+[^annex-278-1]: Mise à jour par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 ([RO **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
+
 (art. 34, al. 1 et 4)
 
 ### Suspension de certaines dispositions d’autres actes
 
 Le Conseil fédéral peut suspendre les dispositions suivantes:
 
-- 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^suspension_de_certaines_dispositions_d_a-1].
+- 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^suspension_de_certaines_dispositions_d_a-1];
+- 2. les art. 2, 8, al. 2, et 22 de la loi du 22 juin 1979 sur l’aménagement du territoire[^suspension_de_certaines_dispositions_d_a-2];
+- 3. l’art. 10*a* de la loi du 7 octobre 1983 sur la protection de l’environnement[^suspension_de_certaines_dispositions_d_a-3];
+- 4. l’art. 16, al. 1, de la loi du 24 juin 1902 sur les installations électriques[^suspension_de_certaines_dispositions_d_a-4];
+- 5. les art. 7 et 8 de la loi du 13 mars 1964 sur le travail[^suspension_de_certaines_dispositions_d_a-5];
+- 6. l’art. 2, al. 1, de la loi du 4 octobre 1963 sur les installations de transport par conduites[^suspension_de_certaines_dispositions_d_a-6].
 
 [^suspension_de_certaines_dispositions_d_a-1]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
+[^suspension_de_certaines_dispositions_d_a-2]: [RS **700**](https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573)
+[^suspension_de_certaines_dispositions_d_a-3]: [RS **814.01**](https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122)
+[^suspension_de_certaines_dispositions_d_a-4]: [RS **734.0**](https://fedlex.data.admin.ch/eli/cc/19/259_252_257)
+[^suspension_de_certaines_dispositions_d_a-5]: [RS **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
+[^suspension_de_certaines_dispositions_d_a-6]: [RS **746.1**](https://fedlex.data.admin.ch/eli/cc/1964/99_95_95)
 
 ## Annexe 2
 
