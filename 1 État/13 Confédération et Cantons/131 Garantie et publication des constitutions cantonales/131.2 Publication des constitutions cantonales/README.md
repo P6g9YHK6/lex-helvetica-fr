@@ -29,7 +29,7 @@
 | [131.227](131.227%20Constitution%20du%20canton%20d%27Argovie.md) | Constitution du canton d'Argovie, du 25 juin 1980 |  | 1982-01-01 | 2021-09-21 |
 | [131.228](131.228%20Constitution%20du%20canton%20de%20Thurgovie.md) | Constitution du canton de Thurgovie, du 16 mars 1987 |  | 1990-01-01 | 2020-09-17 |
 | [131.229](131.229%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20du%20Tessin.md) | Constitution de la République et canton du Tessin, du 14 décembre 1997 |  | 1998-01-01 | 2022-09-22 |
-| [131.231](131.231%20Constitution%20du%20Canton%20de%20Vaud.md) | Constitution du Canton de Vaud, du 14 avril 2003 |  | 2003-04-14 | 2020-03-11 |
+| [131.231](131.231%20Constitution%20du%20Canton%20de%20Vaud.md) | Constitution du Canton de Vaud, du 14 avril 2003 |  | 2003-04-14 | 2022-09-25 |
 | [131.232](131.232%20Constitution%20du%20canton%20du%20Valais.md) | Constitution du canton du Valais, du 8 mars 1907 |  | 1907-06-02 | 2020-03-11 |
 | [131.233](131.233%20Constitution%20de%20la%20R%C3%A9publique%20et%20Canton%20de%20Neuch%C3%A2tel.md) | Constitution de la République et Canton de Neuchâtel, du 24 septembre 2000 |  | 2002-01-01 | 2022-09-22 |
 | [131.234](131.234%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst.-GE%2C%20Cst-GE%29.md) | Constitution de la République et canton de Genève, du 14 octobre 2012 (Cst.-GE) | Cst-GE | 2013-06-01 | 2021-09-21 |
