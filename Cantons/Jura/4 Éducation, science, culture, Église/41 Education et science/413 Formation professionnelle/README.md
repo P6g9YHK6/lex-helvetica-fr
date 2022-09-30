@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [413.12](413.12%20Loi%20concernant%20le%20fonds%20pour%20le%20soutien%20aux%20formations%20professionnelles.md) | Loi concernant le fonds pour le soutien aux formations professionnelles |  | 2008-01-01 | 2009-01-01 |
+| [413.12](413.12%20Loi%20concernant%20le%20fonds%20pour%20le%20soutien%20aux%20formations%20professionnelles.md) | Loi concernant le fonds pour le soutien aux formations professionnelles |  | 2008-01-01 | 2022-10-01 |
 | [413.121](413.121%20Ordonnance%20concernant%20le%20fonds%20pour%20le%20soutien%20aux%20formations%20professionnelles.md) | Ordonnance concernant le fonds pour le soutien aux formations professionnelles |  | 2008-01-01 | 2021-01-01 |
 | [413.124](413.124%20R%C3%A8glement%20de%20la%20commission%20pour%20la%20formation%20professionnelle%20des%20travailleurs%20et%20jeunes%20%C3%A9trangers%E2%80%A6.md) | Règlement de la commission pour la formation professionnelle des travailleurs et jeunes étrangers dans le canton du Jura |  | 1979-01-01 | 2012-07-01 |
 | [413.161.1](413.161.1%20R%C3%A8glement%20relatif%20%C3%A0%20l%E2%80%99octroi%20d%E2%80%99une%20aide%20financi%C3%A8re%20de%20I%E2%80%99Etat%20pour%20la%20pr%C3%A9sentation%20de%20travaux%E2%80%A6.md) | Règlement relatif à l’octroi d’une aide financière de I’Etat pour la présentation de travaux exécutés par des apprentis durant leur apprentissage |  | 1991-01-01 | 1991-01-01 |
