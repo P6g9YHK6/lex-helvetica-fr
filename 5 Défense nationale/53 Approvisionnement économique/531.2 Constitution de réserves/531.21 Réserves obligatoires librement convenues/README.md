@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Domaines
 
@@ -17,3 +17,4 @@
 | [531.211.31](531.211.31%20Ordonnance%20du%20DEFR%20sur%20la%20lib%C3%A9ration%20de%20de%20r%C3%A9serves%20obligatoires%20d%27anti-infectieux.md) | Ordonnance du DEFR du 7 octobre 2019 sur la libération de de réserves obligatoires d'anti-infectieux |  | 2019-11-01 | 2020-11-15 ([RO 2020 4543](https://fedlex.data.admin.ch/eli/oc/2020/800)) |
 | [531.211.32](531.211.32%20Ordonnance%20du%20DEFR%20sur%20la%20lib%C3%A9ration%20des%20r%C3%A9serves%20obligatoires%20d%27engrais.md) | Ordonnance du DEFR du 20 décembre 2021 sur la libération des réserves obligatoires d'engrais |  | 2022-01-15 | 2022-01-15 ([RO 2021 920](https://fedlex.data.admin.ch/eli/oc/2021/920)) |
 | [531.211.37](531.211.37%20Ordonnance%20du%20DEFR%20sur%20la%20lib%C3%A9ration%20des%20r%C3%A9serves%20obligatoires%20d%E2%80%99opio%C3%AFdes.md) | Ordonnance du DEFR du 14 février 2022 sur la libération des réserves obligatoires d’opioïdes |  | 2022-03-15 | 2022-03-15 ([RO 2022 146](https://fedlex.data.admin.ch/eli/oc/2022/146)) |
+| [531.211.38](531.211.38%20Ordonnance%20du%20DEFR%20sur%20la%20lib%C3%A9ration%20des%20r%C3%A9serves%20obligatoires%20de%20carburants%20et%20de%20combustibles%E2%80%A6.md) | Ordonnance du DEFR du 12 septembre 2022 sur la libération des réserves obligatoires de carburants et de combustibles liquides |  | 2022-10-03 | 2022-10-03 ([RO 2022 504](https://fedlex.data.admin.ch/eli/oc/2022/504)) |
