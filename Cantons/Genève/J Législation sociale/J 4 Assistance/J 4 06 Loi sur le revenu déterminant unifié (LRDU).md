@@ -4,7 +4,7 @@ nr: "J 4 06"
 title: "Loi sur le revenu déterminant unifié"
 short: "LRDU"
 link: "https://www.lexfind.ch/fe/de/tol/31752"
-version_date: "2022-02-01"
+version_date: "2022-11-01"
 type: "Loi"
 in_force_since: "2007-01-01"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - b)  les éléments entrant dans le calcul du revenu déterminant unifié et son processus d’actualisation;
 - c)  la hiérarchie des prestations sociales sous condition de ressources.
 
-<sup>2</sup> Elle vise à faciliter les relations avec l’administration par la mise en place d’un système transparent et équitable, qui simplifie l’accès aux prestations sociales cantonales et allège les procédures.
+<sup>2</sup> Elle vise à faciliter les relations avec l’administration par la mise en place d’un système transparent et équitable, qui simplifie l’accès aux prestations sociales cantonales, allège les procédures et renforce l’efficacité ainsi que l’efficience dans la délivrance des prestations au public.<sup>(11)</sup>
 
 <sup>3</sup> Elle a également pour but de renforcer l’entraide administrative afin de prévenir les versements indus de prestations sociales cantonales et de faciliter les procédures de recouvrement.<sup>(9)</sup>
 
@@ -40,7 +40,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 - a)  pour le calcul de prestations tarifaires, d'émoluments ou l'application de tarifs destinés à rétribuer ou défrayer des prestations fournies par les pouvoirs exécutif, législatif et judiciaire cantonaux, leurs administrations et les commissions qui en dépendent, les établissements de droit public cantonaux, ainsi que les communes;
 - b)  pour le traitement des dossiers de personnes sous mandat de protection gérés par les services compétents de l'Etat;
-- c)  pour le traitement des attributions de logement d'utilité publique par les fondations et établissements de droit public cantonaux, ainsi que les organes qui en dépendent.<sup>(8)</sup>
+- c)  pour le traitement des attributions de logement d'utilité publique par les fondations et établissements de droit public cantonaux, ainsi que les organes qui en dépendent;<sup>(8)</sup>
+- d)  pour l’instruction des dossiers de saisies, de séquestres et de faillites gérés par les offices cantonaux des poursuites et des faillites.<sup>(11)</sup>
 
 <sup>3</sup> Le Conseil d’Etat définit par règlement les institutions, les prestations tarifaires, émoluments et tarifs visés à l’alinéa 2.
 
@@ -259,19 +260,28 @@ Le traitement des données et des données personnelles sensibles s’effectue c
 
 <sup>4</sup> Toute personne qui sollicite et perçoit des prestations sociales cantonales est informée par écrit que les services et institutions visés à l’alinéa 1 peuvent s’échanger les pièces et informations qu’elle a fournies.
 
+### Art. 13G<sup>(11)</sup> Consultation des données par les offices cantonaux des poursuites et des faillites <a id="art-13g"></a>
+
+Les offices cantonaux des poursuites et des faillites peuvent accéder à la base de données du revenu déterminant unifié aux seules fins d’établir un procès-verbal de saisie valant acte de défaut de biens, un procèsverbal de saisie ou de séquestre ou un inventaire dans la faillite, pour autant que l’une des conditions alternatives suivantes soit remplie :
+
+- a)  si les actifs saisis ou inventoriés sont insuffisants pour désintéresser les créancières et créanciers en capital, intérêts et frais;
+- b)  si des indices laissent penser que la débitrice ou le débiteur, la faillie ou le failli n’a pas déclaré l’ensemble de ses revenus et éléments de son patrimoine;
+- c)  si la débitrice ou le débiteur, la faillie ou le failli a fourni des pièces ou renseignements erronés;
+- d)  si la débitrice ou le débiteur, la faillie ou le failli ne collabore pas à l’établissement de sa situation.
+
 ## Chapitre IIIB<sup>(7)</sup> Emoluments, restitution et sanctions
 
-### Art. 13G<sup>(9)</sup> Emoluments <a id="art-13g"></a>
+### Art. 13H<sup>(11)</sup> Emoluments <a id="art-13h"></a>
 
 <sup>1</sup> La communication de données entre institutions soumises à la présente loi ne donne pas lieu à la perception d’un émolument.
 
 <sup>2</sup> Les dispositions de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, et de son règlement d’application, du 21 décembre 2011, sont applicables aux institutions non soumises à la présente loi.
 
-### Art. 13H<sup>(9)</sup> Restitution <a id="art-13h"></a>
+### Art. 13I<sup>(11)</sup> Restitution <a id="art-13i"></a>
 
 La restitution des prestations, ainsi que la remise de l’obligation de rembourser les prestations perçues indûment, sont régies par les dispositions des lois spéciales des services et institutions soumis à la présente loi.
 
-### Art. 13I<sup>(9)</sup> Sanctions <a id="art-13i"></a>
+### Art. 13J<sup>(11)</sup> Sanctions <a id="art-13j"></a>
 
 Le fait de donner sciemment des renseignements inexacts ou incomplets, de même que le manquement à l’obligation de communiquer les éléments permettant le calcul et l’actualisation du revenu déterminant unifié sont réprimés selon les dispositions prévues par la loi spéciale régissant l’octroi de la prestation.
 
@@ -314,3 +324,4 @@ Modifications :
 | 8. n. : 4/2, (d. : 10/3-4 >> 10/5-6) 10/3, 10/4; n.t. : 2/2, 3/2, 5/1d, 5/1h, 5/2, 9, 10/1, 13A/1, 13E/1 | 27.01.2017 10.05.2017 |
 | 9. n. : 1/3, (d. : 13F-13H >> 13G-13I) 13F; n.t. : 3/2 | 03.06.2021 28.08.2021 |
 | 10. n. : (d. : 13/1b 1°-8° >> 13/1b 2°-9°) 13/1b 1° | 12.11.2021 01.02.2022 |
+| 11. n. : 2/2d, (d. : 13G-13I >> 13H-13J) 13G; n.t. : 1/2 | 19.05.2022 01.11.2022 |

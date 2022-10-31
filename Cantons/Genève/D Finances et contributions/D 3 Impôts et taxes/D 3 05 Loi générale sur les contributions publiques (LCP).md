@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2021-08-31"
+version_date: "2022-11-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -2273,7 +2273,8 @@ Dès que les plaques de contrôle sont déposées en mains de l’office cantona
 
 - a)  les véhicules spécialement aménagés de personnes infirmes dépourvues de ressources financières suffisantes;
 - b)  les véhicules des forains;
-- c)  les véhicules de faible consommation ou peu polluants, pour une durée maximum de 3 ans depuis leur première immatriculation.
+- c)  les véhicules de faible consommation ou peu polluants, pour une durée maximum de 3 ans depuis leur première immatriculation;
+- d)  les véhicules spécialement aménagés pour le transport professionnel de personnes en situation de handicap utilisés pour exercer les activités régies par la loi sur les taxis et les voitures de transport avec chauffeur, du 28 janvier 2022, pour une durée correspondant aux frais de transformation engagés.<sup>(256)</sup>
 
 ##### Art. 427 Plaques interchangeables <a id="art-427"></a>
 
@@ -2483,8 +2484,12 @@ Modifications et commentaires :
 | 7. n.t. : 266-268 | 17.11.1928 01.01.1929 |
 | 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928) | 01.12.1928 12.01.1929 |
 | 9. n.t. : 292/2 | 22.03.1930 19.05.1930 |
-| 10. n.t. : titre IX de la quatrième partie (443- 454) (articles de l’annexe 1958 correspondant à ceux du ROLG 1930) | 28.06.1930 15.09.1930 |
+| 10. n.t. : titre IX de la quatrième partie (443- 454) | 28.06.1930 15.09.1930 |
+
+à ceux du ROLG 1930)
+
 | 11. n.t. : 77/b; a. : 80-91 | 29.12.1932 01.01.1933 |
+|---|---|
 | 12. n. : 270/2; n.t. : 271, 272 ab initio, 273 in fine, 274-288 | 29.12.1932 11.02.1933 |
 | 13. n.t. : 400, 402-405, 409 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) | 28.01.1933 01.01.1933 |
 | 14. n. : 423, 428; n.t. : 415, 421, 427 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) | 04.03.1933 12.04.1933 |
@@ -2508,7 +2513,8 @@ Modifications et commentaires :
 | 32. n.t. : 112, 214, 217-219, 221, 224, 227, 261, 263-265, 285 | 10.06.1950 01.08.1950 |
 | 33. n. : 21/11°-13°, 32bis, 66bis; n.t. : 11, 21/8°, 31-32, 33, 50 | 18.10.1952 01.01.1953 |
 | 34. n.t. : 33 | 31.10.1953 01.01.1954 |
-| 35. n. : 390; n.t. : 387 (articles de l’annexe 1958 correspondant à ceux du ROLG 1953) | 28.12.1953 06.02.1954 |
+| 35. n. : 390; n.t. : 387 | 28.12.1953 06.02.1954 |
+| à ceux du ROLG 1953) |  |
 | 36. n.t. : titre VI de la quatrième partie, chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430; a. : chap. II-III du titre VI de la quatrième partie, titre X de la quatrième partie (articles de l’annexe 1958 correspondant à ceux du ROLG 1954) | 13.12.1954 01.01.1955 |
 | 37. n.t. : titre II de la quatrième partie, 379- 385 (articles de l’annexe 1958 correspondant à ceux du ROLG 1954) | 22.12.1954 01.01.1955 |
 | 38. n. : 21/14°-15°, 21bis/5°-7°, 32ter, 36/5°-6°; n.t. : 19, 21/8°, 21/11°, 21bis/2°, 31-32, 32bis, 50, 73, 74, 377/c (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1955) | 26.11.1955 01.01.1956 |
@@ -2531,11 +2537,9 @@ Modifications et commentaires :
 | 55. n.t. : 295/3 | 19.02.1960 01.01.1960 |
 | 56. n.t. : 443/2 | 25.03.1960 06.05.1960 |
 | 57. n. : 128/2; n.t. : 121-122, 174/1d | 29.04.1960 12.06.1960 |
-
-58\. n. : 4bis-4ter; n.t. : 4 59. n.t. : restructuration du titre V de la quatrième partie (400-408)
-
+| 58. n. : 4bis-4ter; n.t. : 4 | 26.11.1960 01.01.1961 |
+| 59. n.t. : restructuration du titre V de la quatrième partie (400-408) | 26.11.1960 01.01.1961 |
 | 60. n.t. : restructuration du titre VI de la quatrième partie (411-431); a. : 409-410 | 26.11.1960 01.01.1961 |
-|---|---|
 | 61. n.t. : 117 | 18.03.1961 01.04.1961 |
 | 62. n. : 16/3, (d. : 56/2-3 >> 56/4-5) 56/2-3, 80-87; n.t. : 368, titre II de la première partie | 13.05.1961 13.05.1961 |
 | 63. n.t. : 81/3 | 23.06.1961 13.05.1961 |
@@ -2571,8 +2575,8 @@ Modifications et commentaires :
 
 93\. n. : 21/t; n.t. : 21/h, 21/n-p, 30, 31/1, 32/2 18.12.1970 01.01.1971
 
-| 94. d.t. : 310/1 devenu sans objet (cf. modification n° 90) | — 01.01.1972 | |
-|---|---|---|
+| 94. d.t. : 310/1 devenu sans objet (cf. modification n° 90) | — 01.01.1972 |
+|---|---|
 | 95. n. : 347/3-4, 416/3; n.t. : 10A, 21/h, 21/k, 21/n-p, 21/t, 30, 31/1, 32/2, 347/2, 415/1-2, 416/2, 417, 418/2-3, 418/5, 419, 420/2, 421-422; a. : 414 | 04.02.1972 01.01.1972 |
 | 96. n. : 83/3, 86A; n.t. : 56/2, 81/1a, 85/1e, 87/1; a. : 85/2 (d. : 85/3 >> 85/2) | 04.02.1972 15.03.1972 |
 | 97. n. : (d. : 30 >> 30A) 30; n.t. : 21/n-p, 21/t, 30A, 31/1, 32/2; a. : 426 | 04.02.1972 01.01.1973 |
@@ -2588,9 +2592,12 @@ Modifications et commentaires :
 | 105.  n.t. : 75/1e-f | 08.10.1976 20.11.1976 |
 | 106.  n.t. : 326/1, 331, 332 | 29.09.1977 19.11.1977 |
 | 107.  n.t. : 87/1, 91A | 10.11.1978 01.07.1978 |
-| 108.  n. : 362/4; n.t. : 321 (note), 321/2-3, 331/1, 337, 360/3, 362/1, 363/1, 366, 370/2 | 10.11.1978 01.01.1979 |
-| 109.  n.t. : 45; a. : 45/a-l | 09.03.1979 01.01.1979 |
+| 108.  n. : 362/4; | 10.11.1978 01.01.1979 |
+
+n.t. : 321 (note), 321/2-3, 331/1, 337, 360/3, 362/1, 363/1, 366, 370/2 109.  n.t. : 45; a. : 45/a-l 09.03.1979 01.01.1979
+
 | 110.  d.t. : 301/4d devenu sans objet (cf. modification n° 90) | — | 01.01.1980 |
+|---|---|---|
 | 111.  d.t. : 293/B phr. 1, 295/2 devenus sans objet (cf. modification n° 101) | — | 01.01.1980 |
 | 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 | 11.10.1979 01.01.1980 |
 | 113.  n.t. : 21/t | 11.10.1979 01.01.1980 |
@@ -2619,13 +2626,8 @@ chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
 | 147.  n. : (d. : 31A >> 31B) 31A; n.t. : 32A/2 | 09.11.1984 01.01.1985 |
 | 148.  n. : 21/u | 14.03.1985 01.01.1986 |
 | 149.  n.t. : 21A/a, 347/2 premier paragraphe | 21.06.1985 01.09.1985 |
-| 150.  n. : 308A; | 21.06.1985 01.01.1985 |
-| n. : 303A, 307A-307B, 308B-308C, | 01.01.1986 |
-
-310A-310D, 318A-318C, 347/2f; n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe,
-
+| 150.  n. : 308A; n. : 303A, 307A-307B, 308B-308C, 310A-310D, 318A-318C, 347/2f; n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3 | 21.06.1985 01.01.1985 01.01.1986 |
 | 151.  n.t. : 33A/1-2 | 20.09.1985 01.01.1986 |
-|---|---|
 | 152.  n.t. : 21/p in fine, 21/r-s, 31, 31A, 50/1a | 01.11.1985 01.01.1986 |
 | 153.  n.t. : 347/2 premier paragraphe, 347/2a-g, 347/3 | 20.06.1986 02.03.1987 |
 | 154.  n. : 2A/1e, 16/2k, 21A/h, 31C; n.t. : 2A/2, 16/1, 21/h, 21A/e-f, 31B, 32B/2; a. : 16/2 in fine, 21/s; d.t. : 21A/e | 16.10.1986 01.01.1987 |
@@ -2652,7 +2654,7 @@ chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
 | 175.  n.t. : 353/1 | 15.10.1992 01.01.1994 |
 | 176.  n. : 33A | 18.12.1992 01.01.1993 |
 | 177.  n. : 10B | 14.01.1993 13.03.1993 |
-| 178.  n.t. : 347/2 premier paragraphe, 347/2i, | 11.03.1993 01.07.1993 |
+| 178.  n.t. : 347/2 premier paragraphe, 347/2i, 347/3 | 11.03.1993 01.07.1993 |
 | 179.  n.t. : 20, 48/c, 48/e phr. 1, 55/1 | 29.04.1993 01.01.1994 |
 | 180.  n.t. : 75/1f; a. : 73/5, 75/1e | 24.06.1993 01.01.1994 |
 | 181.  n. : (d. : 313/2-3 >> 313/3-4) 313/2 | 24.06.1993 01.01.1994 |
@@ -2730,3 +2732,4 @@ chap. I-II du titre VII de la quatrième partie (432-433, 433A, 434-437, 437A)
 | 253.  n.t. : 289 (note), 289/1 | 13.09.2019 09.11.2019 |
 | 254.  n.t. : 457 | 30.10.2020 01.01.2021 |
 | 255.  n.t. : rectification selon 7C/1, B 2 05 (266) | 31.08.2021 31.08.2021 |
+| 256.  n. : 426/2d | 28.01.2022 01.11.2022 |
