@@ -4,7 +4,7 @@ nr: "E 1 13"
 title: "Loi sur l’état civil"
 short: "LEC"
 link: "https://www.lexfind.ch/fe/de/tol/30948"
-version_date: "2021-08-31"
+version_date: "2022-11-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -72,7 +72,7 @@ Le département est l’autorité de police, au sens de l’ordonnance fédéral
 
 ### Art. 9<sup>(7)</sup> Conservation de documents <a id="art-9"></a>
 
-Le service état civil et légalisations<sup>(18)</sup>, dont l’organisation et les attributions sont fixées par un règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
+Le service état civil, naturalisations et légalisations<sup>(20)</sup>, dont l’organisation et les attributions sont fixées par un règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
 
 ### Art. 10 Règlement d’exécution <a id="art-10"></a>
 
@@ -134,3 +134,4 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1954 et abroge, dès
 | 17. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note)) | 04.09.2018 04.09.2018 |
 | 18. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note), 9) | 14.05.2019 14.05.2019 |
 | 19. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note)) | 31.08.2021 31.08.2021 |
+| 20. n.t. : rectification selon 7C/1, B 2 05 (9) | 01.11.2022 01.11.2022 |
