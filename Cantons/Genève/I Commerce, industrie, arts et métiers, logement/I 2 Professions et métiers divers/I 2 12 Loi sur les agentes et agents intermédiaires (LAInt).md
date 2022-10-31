@@ -1,16 +1,16 @@
 ---
 canton: "GE"
 nr: "I 2 12"
-title: "Loi sur les agents intermédiaires"
+title: "Loi sur les agentes et agents intermédiaires"
 short: "LAInt"
 link: "https://www.lexfind.ch/fe/de/tol/31476"
-version_date: "2021-08-31"
+version_date: "2022-11-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur les agents intermédiaires (LAInt) 
+# Loi sur les agentes et agents intermédiaires<sup>(19)</sup> (LAInt) 
 
 du 20 mai 1950
 
@@ -77,9 +77,17 @@ est passible de l’amende jusqu’à 20 000 francs.<sup>(8)</sup>
 
 Celui qui, étant inscrit au tableau officiel d’une profession d’agents intermédiaires, se rend coupable d’un manquement à ses devoirs professionnels, est passible des sanctions disciplinaires prévues par la présente loi, sans préjudice des peines qu’il peut encourir en raison d’infractions à la présente loi et à son règlement d’application.
 
-### Art. 6A<sup>(11)</sup> Commission de taxation <a id="art-6a"></a>
+### Art. 6A<sup>(19)</sup> Commission de taxation <a id="art-6a"></a>
 
-Une commission de taxation est nommée par le Conseil d'Etat. Elle se compose du président du Tribunal civil<sup>(13)</sup> qui la préside, d'un représentant du département et d'un représentant de la profession entrant en considération (agents de fonds de commerce ou agents de renseignements).
+<sup>1</sup> Le Conseil d’Etat nomme une commission de taxation de 3 membres représentant respectivement :
+
+- a)  le département qui la préside;
+- b)  les agentes et agents de fonds de commerce;
+- c)  les agentes et agents de renseignements.
+
+<sup>2</sup> Il est désigné en outre un membre suppléant par profession représentée.
+
+<sup>3</sup> Le membre représentant la profession ne siège que pour ce qui relève de la profession qu’il représente.
 
 ## Chapitre II Profession d’agent en fonds de commerce
 
@@ -93,23 +101,20 @@ L’agent intermédiaire en fonds de commerce est celui qui fait profession de s
 
 <sup>2</sup> La garantie couvre la responsabilité professionnelle de l’agent intermédiaire en fonds de commerce. Elle n’est libérée qu’à l’expiration d’un délai de deux ans à dater du jour de la radiation du registre de sa profession.
 
-### Art. 9<sup>(10)</sup> Agent d’affaires <a id="art-9"></a>
+### Art. 9<sup>(19)</sup> <a id="art-9"></a>
 
-Les agents d'affaires dûment autorisés par le département qui désirent exercer également la profession d'agent intermédiaire en fonds de commerce sont dispensés de l'obligation de solliciter une autorisation.
+### Art. 10<sup>(19)</sup> Commission de surveillance <a id="art-10"></a>
 
-### Art. 10 Commission de surveillance <a id="art-10"></a>
-
-<sup>1</sup> Les agents en fonds de commerce sont soumis, sans préjudice des règles de droit commun, à la surveillance d’une commission de 5 membres, comprenant :
+<sup>1</sup> Les agentes et agents en fonds de commerce sont soumis à la surveillance d’une commission de 3 membres, comprenant :
 
 ### Composition
 
-- a)  le conseiller d’Etat chargé du département ou son délégué, qui la préside;
-- b)  1 juge au Tribunal civil<sup>(13)</sup>, désigné par le tribunal;
-- c)  3 autres membres choisis parmi les agents en fonds de commerce et les agents d’affaires, dont 1 nommé par le Conseil d’Etat et 2 par l’ensemble des agents d’affaires et des agents en fonds de commerce.
+- a)  une présidente ou un président représentant le département et choisi par la conseillère ou le conseiller d’Etat chargé du département;
+- b)  2 autres membres choisis parmi les agentes et agents en fonds de commerce, dont 1 nommé par le Conseil d’Etat et 1 par l’ensemble des agentes et agents en fonds de commerce.
 
-<sup>2</sup> Il est désigné en outre 2 suppléants choisis parmi les agents d’affaires et les agents en fonds de commerce, dont l’un désigné par le Conseil d’Etat et l’autre par l’ensemble des agents en fonds de commerce et des agents d’affaires.
+<sup>2</sup> Il est désigné en outre 2 membres suppléants choisis parmi les agentes et agents en fonds de commerce, dont l’un désigné par le Conseil d’Etat et l’autre par l’ensemble des agentes et agents en fonds de commerce.
 
-<sup>3</sup> Le règlement d'exécution fixe la procédure relative à l'élection des 2 membres titulaires et d'un membre suppléant par l'ensemble des agents en fonds de commerce et des agents d'affaires.<sup>(11)</sup>
+<sup>3</sup> Le règlement d’exécution fixe la procédure relative à l’élection des membres.
 
 #### Art. 11 Séances <a id="art-11"></a>
 
@@ -177,7 +182,11 @@ Tout détective privé qui reçoit pour mandat de rechercher les auteurs d’un 
 
 Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi.
 
-### Date Entrée en RSG Intitulé d'adoption vigueur I 2 12 L sur les agents intermédiaires 20.05.1950 28.06.1950 
+### Art. 19<sup>(19)</sup> Dispositions transitoires <a id="art-19"></a>
+
+Les procédures en cours, à l’entrée en vigueur de la loi 13006, du 19 mai 2022, devant les commissions de taxation et de surveillance sont traitées par ces commissions dans leur nouvelle composition.
+
+### Date Entrée en RSG Intitulé d'adoption vigueur I 2 12 L sur les agentes et agents 20.05.1950 28.06.1950 intermédiaires 
 
 Modifications :
 
@@ -192,4 +201,6 @@ Modifications :
 
 - a. : 11/2 (d. : 11/3 >> 11/2)
 
-12\. n.t. : 15; a. : 11/2 26.09.2010 01.01.2011 13. n.t. : rectification selon 7C/1, B 2 05 (6A, 01.01.2011 01.01.2011 10/1b, 17/2) 14. n.t. : rectification selon 7C/1, B 2 05 (1/2) 03.09.2012 03.09.2012 15. n.t. : rectification selon 7C/1, B 2 05 (1/2) 15.05.2014 15.05.2014 16. n.t. : rectification selon 7C/1, B 2 05 (1/2) 04.09.2018 04.09.2018 17. n.t. : rectification selon 7C/1, B 2 05 (1/2) 14.05.2019 14.05.2019 18. n.t. : rectification selon 7C/1, B 2 05 (1/2) 31.08.2021 31.08.2021
+12\. n.t. : 15; a. : 11/2 26.09.2010 01.01.2011 13. n.t. : rectification selon 7C/1, B 2 05 (6A, 01.01.2011 01.01.2011 10/1b, 17/2) 14. n.t. : rectification selon 7C/1, B 2 05 (1/2) 03.09.2012 03.09.2012 15. n.t. : rectification selon 7C/1, B 2 05 (1/2) 15.05.2014 15.05.2014 16. n.t. : rectification selon 7C/1, B 2 05 (1/2) 04.09.2018 04.09.2018 17. n.t. : rectification selon 7C/1, B 2 05 (1/2) 14.05.2019 14.05.2019 18. n.t. : rectification selon 7C/1, B 2 05 (1/2) 31.08.2021 31.08.2021 19. n. : 19; 19.05.2022 01.11.2022 n.t. : intitulé de la loi, 6A, 10;
+
+- a. : 9
