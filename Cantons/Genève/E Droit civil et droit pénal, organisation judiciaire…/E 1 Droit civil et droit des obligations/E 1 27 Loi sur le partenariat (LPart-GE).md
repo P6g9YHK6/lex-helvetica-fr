@@ -4,7 +4,7 @@ nr: "E 1 27"
 title: "Loi sur le partenariat"
 short: "LPart-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31299"
-version_date: "2019-05-14"
+version_date: "2022-11-01"
 type: "Loi"
 in_force_since: "2001-05-05"
 source_format: "pdf"
@@ -55,9 +55,9 @@ Cette déclaration ne peut être faite que par des personnes :
 
 ## Art. 5 Registre cantonal du partenariat<sup>(1)</sup> <a id="art-5"></a>
 
-<sup>1</sup> Le service état civil et légalisations<sup>(4)</sup> tient un registre cantonal du partenariat. Les officiers ou collaborateurs d'état civil lui communiquent dans les 3 jours les déclarations d'enregistrement de partenariat et leur résiliation. Le registre est soumis à la législation sur la protection des données.<sup>(2)</sup>
+<sup>1</sup> Le service état civil, naturalisations et légalisations<sup>(5)</sup> tient un registre cantonal du partenariat. Les officiers ou collaborateurs d'état civil lui communiquent dans les 3 jours les déclarations d'enregistrement de partenariat et leur résiliation. Le registre est soumis à la législation sur la protection des données.<sup>(2)</sup>
 
-<sup>2</sup> Le service état civil et légalisations<sup>(4)</sup> radie d’office les partenariats qui ont pris fin en vertu d’un des motifs d’exclusion de l’article 3.<sup>(2)</sup>
+<sup>2</sup> Le service état civil, naturalisations et légalisations<sup>(5)</sup> radie d’office les partenariats qui ont pris fin en vertu d’un des motifs d’exclusion de l’article 3.<sup>(2)</sup>
 
 <sup>3</sup> Le registre cantonal du partenariat n’est pas accessible au public. Seuls les services concernés de l’Etat ou des communes y ont accès.
 
@@ -88,3 +88,4 @@ Modifications :
 | 2. n.t. : 1/1, 3/1, 4/1, 4/3, 5/1, 5/2 | 20.09.2013 23.11.2013 |
 | 3. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2) | 15.02.2014 15.02.2014 |
 | 4. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2) | 14.05.2019 14.05.2019 |
+| 5. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2) | 01.11.2022 01.11.2022 |
