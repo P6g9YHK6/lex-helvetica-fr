@@ -4,7 +4,7 @@ nr: "A 4 05"
 title: "Loi sur la nationalité genevoise"
 short: "LNat"
 link: "https://www.lexfind.ch/fe/de/tol/31246"
-version_date: "2021-06-26"
+version_date: "2022-11-01"
 type: "Loi"
 in_force_since: "2000-10-28"
 source_format: "pdf"
@@ -398,7 +398,7 @@ Le conseil administratif ou le maire examine si le candidat remplit les conditio
 
 #### Art. 45 Communication <a id="art-45"></a>
 
-La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil et légalisations<sup>(14)</sup>.
+La décision de l’octroi du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil, naturalisations et légalisations<sup>(17)</sup>.
 
 #### Art. 46 Refus <a id="art-46"></a>
 
@@ -434,7 +434,7 @@ Le citoyen genevois peut, s’il conserve au moins un droit de cité communal, d
 
 #### Art. 52 Communication et effets <a id="art-52"></a>
 
-La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil et légalisations<sup>(14)</sup> et prend effet à cette date.
+La décision de libération du droit de cité communal est communiquée par le conseil administratif ou le maire au service état civil, naturalisations et légalisations<sup>(17)</sup> et prend effet à cette date.
 
 ## Titre V Définitions<sup>(8)</sup>
 
@@ -453,8 +453,6 @@ La décision de libération du droit de cité communal est communiquée par le c
 - a)  la personne qui n’a pas la nationalité suisse mais possède une nationalité étrangère;
 - b)  la personne sans nationalité;
 - c)  la personne dont la nationalité est inconnue.
-
-#### Art. 53A<sup>(8)</sup> <a id="art-53a"></a>
 
 ### Titre VI<sup>(5)</sup> Dispositions finales et transitoires
 
@@ -486,8 +484,9 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur A 4 05 L sur la nationalité genevoise 13.03.1992 21.07.1992 
 
-Modifications : 1. a. : 23 16.12.1994 11.02.1995 2. n.t. : 22/3 18.12.1997 07.02.1998 3. n.t. : 6/3-4, 9/1, 15, 16/3, 18/1, 19, 20/1, 23.01.1998 21.03.1998 21, 22/1;
+Modifications :
 
+- 1. a. : 23 16.12.1994 11.02.1995 2. n.t. : 22/3 18.12.1997 07.02.1998 3. n.t. : 6/3-4, 9/1, 15, 16/3, 18/1, 19, 20/1, 23.01.1998 21.03.1998 21, 22/1;
 - a. : 16/4
 
 4\. n. : (d. : 16/2-4 >> 16/3-5) 16/2; 14.05.1998 11.07.1998 n.t. : 16/1, 16/3 5. n. : 53A, chap. II du titre V >> titre VI; 11.06.1999 01.01.2000 n.t. : titre V 6. n. : (d. : 8 >> 9) 8; 31.08.2000 28.10.2000 n.t. : 5-7, 11/2, 22;
@@ -498,4 +497,4 @@ Modifications : 1. a. : 23 16.12.1994 11.02.1995 2. n.t. : 22/3 18.12.1997 07.02
 
 - a. : 3
 
-14\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (34/3a, 34/3b, 45, 52) 15. n. : 58 12.05.2020 12.05.2020 16. n.t. : 58/1 29.04.2021 26.06.2021
+14\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (34/3a, 34/3b, 45, 52) 15. n. : 58 12.05.2020 12.05.2020 16. n.t. : 58/1 29.04.2021 26.06.2021 17. n.t. : rectification selon 7C/1, B 2 05 (45, 01.11.2022 01.11.2022 52)
