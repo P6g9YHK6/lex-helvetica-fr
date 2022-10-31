@@ -4,7 +4,7 @@ nr: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 short: "LaLP"
 link: "https://www.lexfind.ch/fe/de/tol/31399"
-version_date: "2019-05-14"
+version_date: "2022-11-01"
 type: "Loi"
 in_force_since: "2002-06-19"
 source_format: "pdf"
@@ -26,15 +26,19 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> L'organisation et la gestion administrative des offices cantonaux<sup>(6)</sup> dépendent du Conseil d'Etat.
 
-### Art. 2 Organisation des offices cantonaux<sup>(6)</sup> <a id="art-2"></a>
+### Art. 2<sup>(7)</sup> Organisation et surveillance des offices cantonaux <a id="art-2"></a>
 
-<sup>1</sup> Chaque office cantonal<sup>(6)</sup> est dirigé par un préposé. Il est assisté d'un ou de plusieurs substituts et du nombre de collaborateurs nécessaires au fonctionnement de l'office cantonal<sup>(6)</sup>.
+<sup>1</sup> Chaque office cantonal est dirigé par une préposée ou un préposé, qui est assisté d’un ou de plusieurs substitutes et substituts et du nombre de collaboratrices et collaborateurs nécessaires au fonctionnement de l’office cantonal.
 
-<sup>2</sup> Les préposés aux offices cantonaux<sup>(6)</sup> et les substituts, qui sont engagés à la suite d'une mise au concours publique, doivent être porteurs d'un titre universitaire adéquat ou bénéficier d'une formation jugée équivalente et disposer de bonnes connaissances théoriques et pratiques en matière d'exécution forcée. Ils doivent, en outre, justifier d'aptitudes à la gestion de personnel. Leur cahier des charges est établi par le Conseil d'Etat et leur fonction est incompatible avec toute autre fonction ou office public.
+<sup>2</sup> Les préposées ou préposés aux offices cantonaux et les substitutes et substituts, qui sont engagés à la suite d’une mise au concours publique, doivent être titulaires d’un titre universitaire adéquat ou bénéficier d’une formation jugée équivalente et disposer de bonnes connaissances théoriques et pratiques en matière d’exécution forcée. Elles et ils doivent, en outre, justifier d’aptitudes à la gestion de personnel. Leur cahier des charges est établi par le Conseil d’Etat et leur fonction est incompatible avec toute autre fonction ou office public.
 
-<sup>3</sup> Le contrôle interne et la surveillance des offices cantonaux<sup>(6)</sup> sont régis par la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, ainsi que par la loi sur la surveillance de l’Etat, du 13 mars 2014.<sup>(3)</sup>
+<sup>3</sup> Le contrôle interne et la surveillance des offices cantonaux sont régis par la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, ainsi que par la loi sur la surveillance de l’Etat, du 13 mars 2014.
 
-<sup>4</sup> Les offices cantonaux<sup>(6)</sup> sont rattachés à un département de tutelle désigné par le Conseil d'Etat. Les préposés dépendent hiérarchiquement du secrétaire général de ce département.
+<sup>4</sup> Après consultation de l’autorité de surveillance, la Cour des comptes établit les procédures de contrôle de la comptabilité des offices cantonaux.
+
+<sup>5</sup> Les offices cantonaux sont rattachés à un département de tutelle désigné par le Conseil d’Etat. Les préposées ou préposés dépendent hiérarchiquement de la secrétaire générale ou du secrétaire général de ce département.
+
+<sup>6</sup> Le Conseil d’Etat peut réunir l’office cantonal des poursuites et l’office cantonal des faillites.
 
 ### Art. 3 Fonctionnaires et employés <a id="art-3"></a>
 
@@ -90,10 +94,10 @@ Le Conseil d'Etat édicte les dispositions relatives à l'organisation des offic
 - a)  de veiller au respect de ses directives;
 - b)  de procéder à des inspections régulières des offices cantonaux<sup>(6)</sup>;
 - c)  d'analyser les rapports des organes de surveillance interne;
-- d)  d'examiner la comptabilité des offices cantonaux<sup>(6)</sup>, la légalité et l'opportunité des diverses opérations de gestion qui leur incombent;
+- d)  d’examiner la légalité et l’opportunité des diverses opérations de gestion qui incombent aux offices cantonaux;<sup>(7)</sup>
 - e)  de vérifier la régularité des procédures ainsi que l'adéquation qualitative et quantitative des ressources humaines mises à disposition des offices cantonaux<sup>(6)</sup> pour accomplir leur mission;
 - f)   d'assurer la haute surveillance sur les comptes des faillites;
-- g)  de s'entretenir régulièrement avec les préposés des offices cantonaux<sup>(6)</sup> et leurs substituts;
+- g)  de s’entretenir régulièrement avec les préposées ou préposés des offices cantonaux et leurs substitutes et substituts;<sup>(7)</sup>
 - h)  de proposer toutes mesures nécessaires pour le bon fonctionnement des offices cantonaux<sup>(6)</sup>.
 
 <sup>2</sup> L’autorité de surveillance a accès à tous les locaux, documents et registres des offices cantonaux<sup>(6)</sup>. Le personnel des offices cantonaux<sup>(6)</sup> est tenu de collaborer avec l’autorité de surveillance et de donner suite avec célérité à ses demandes. L’autorité de surveillance ordonne s'il y a lieu les mesures et rectifications propres à assurer l'application des législations fédérales et cantonales pertinentes et fixe un bref délai aux offices cantonaux<sup>(6)</sup> pour s'exécuter. Ceux-ci sont tenus de se conformer aux directives et aux décisions de l’autorité de surveillance.
@@ -136,11 +140,29 @@ Les préposés sont tenus, pour les ventes effectuées sous leur autorité, de s
 
 Le département des finances et des ressources humaines<sup>(5)</sup> est l'autorité cantonale compétente au sens de l'article 230a, alinéas 3 et 4, de la loi fédérale.
 
-### Art. 15 Consignations <a id="art-15"></a>
+### Art. 14A<sup>(7)</sup> Assistance des communes et de la force publique cantonale En général  <a id="art-14a"></a>
+
+<sup>1</sup> Les offices cantonaux peuvent requérir l’intervention de la police cantonale pour la mise en œuvre d’un moyen de contrainte dans les cas prévus par la législation fédérale.
+
+### En matière de notification des actes de poursuite
+
+<sup>2</sup> Pour la notification des actes de poursuite, l’office cantonal des poursuites peut faire appel à la commune dans laquelle doit intervenir la notification.
+
+### Nature de l’intervention
+
+<sup>3</sup> Dans l’exécution de leur mission, la police cantonale et les fonctionnaires communaux agissent en qualité d’auxiliaires des offices cantonaux, au sens de l’article 5, alinéa 1, de la loi fédérale.
+
+### Nature et montant des frais
+
+<sup>4</sup> Les frais engendrés par l’intervention de la police cantonale et des fonctionnaires communaux constituent des débours, au sens de l’ordonnance fédérale sur les émoluments perçus en application de la loi fédérale sur la poursuite pour dettes et la faillite, du 23 septembre 1996.
+
+<sup>5</sup> Le Conseil d’Etat fixe un tarif unique pour la notification des actes par les communes.
+
+#### Art. 15 Consignations <a id="art-15"></a>
 
 La caisse de l'Etat remplit les fonctions de caisse des consignations. Un règlement du Conseil d'Etat règle les rapports de la caisse avec les offices cantonaux<sup>(6)</sup>.
 
-### Art. 16 Responsabilité du canton <a id="art-16"></a>
+#### Art. 16 Responsabilité du canton <a id="art-16"></a>
 
 <sup>1</sup> L'action en responsabilité contre le canton au sens de l'article 5 de la loi fédérale est de la compétence du Tribunal de première instance. Le code de procédure civile suisse est applicable.
 
@@ -164,9 +186,12 @@ Le préposé ou l'administration de la masse dressent des procès-verbaux consta
 
 Les dispositions relatives à la composition de l’autorité de surveillance s’appliquent aux procédures en cours à l’entrée en vigueur de la présente loi.
 
-### Art. 20 Clause abrogatoire <a id="art-20"></a>
+### Art. 20<sup>(7)</sup> Clause abrogatoire <a id="art-20"></a>
 
-La loi d’application dans le canton de Genève de la loi fédérale sur la poursuite pour dettes et la faillite, du 16 mars 1912, est abrogée.
+Sont abrogées :
+
+- a)  la loi d’application dans le canton de Genève de la loi fédérale sur la poursuite pour dettes et la faillite, du 16 mars 1912;
+- b)  la loi réglementant la profession d’agent d’affaires, du 2 novembre 1927.
 
 ### Art. 21 Entrée en vigueur <a id="art-21"></a>
 
@@ -182,3 +207,4 @@ Modifications :
 - 4. n.t. : 18/2; a. : 18/3 03.11.2017 01.02.2018
 - 5. n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (14 (note), 14)
 - 6. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (chap. I, 1/1, 1/2, 2 (note), 2/1, 2/2, 2/3, 2/4, 3/1, 3/2, 4/1, 5, 6/2, 7/2a, 7/3a, 8/1b, 8/1d, 8/1e, 8/1g, 8/1h, 8/2, 15, 18/1, 18/2)
+- 7. n. : 14A; n.t. : 2, 8/1d, 8/1g, 20 19.05.2022 01.11.2022

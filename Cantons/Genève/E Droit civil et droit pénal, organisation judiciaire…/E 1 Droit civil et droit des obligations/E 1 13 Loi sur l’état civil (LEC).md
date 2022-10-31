@@ -4,7 +4,7 @@ nr: "E 1 13"
 title: "Loi sur l’état civil"
 short: "LEC"
 link: "https://www.lexfind.ch/fe/de/tol/30948"
-version_date: "2021-08-31"
+version_date: "2022-11-01"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -72,7 +72,7 @@ Le département est l’autorité de police, au sens de l’ordonnance fédéral
 
 ### Art. 9<sup>(7)</sup> Conservation de documents <a id="art-9"></a>
 
-Le service état civil et légalisations<sup>(18)</sup>, dont l’organisation et les attributions sont fixées par un règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
+Le service état civil, naturalisations et légalisations<sup>(20)</sup>, dont l’organisation et les attributions sont fixées par un règlement du Conseil d’Etat, constitue notamment l’autorité cantonale chargée de conserver certains documents étrangers, ainsi que les anciens seconds exemplaires des registres, et de prendre les mesures de sécurité nécessaires pour cette conservation (art. 31 et 57 de l’ordonnance fédérale).
 
 ### Art. 10 Règlement d’exécution <a id="art-10"></a>
 
@@ -118,6 +118,7 @@ E 1 13      L sur l’état civil 19.12.1953 01.01.1954 Modifications :
 - 2. n.t. : 9, 12-15 23.02.1973 01.04.1973
 - 3. n. : (d. : 1/2 >> 1/3) 1/2, 11/2; 04.11.1977 01.01.1978 n.t. : 2°cons., 5, 7-9, 12, 14-15;
 - a. : 3/2
-- 4. n.t. : 6 07.05.1981 01.01.1982 5. n.t. : 1, 2/3, 9, 11 15.10.1987 01.01.1988 6. n.t. : 2/3, 6, 9 08.06.1989 05.08.1989 7. n.t. : 9 13.03.1992 09.05.1992 8. n.t. : dénomination du département (5, 28.04.1994 25.06.1994 7 note)
+- 4. n.t. : 6 07.05.1981 01.01.1982
+- 5. n.t. : 1, 2/3, 9, 11 15.10.1987 01.01.1988 6. n.t. : 2/3, 6, 9 08.06.1989 05.08.1989 7. n.t. : 9 13.03.1992 09.05.1992 8. n.t. : dénomination du département (5, 28.04.1994 25.06.1994 7 note)
 
-9\. n.t. : 1/1, 3/3, 7/a, 8/a 16.12.1999 01.01.2000 10. n.t. : rectification selon 7C/1, B 2 05 (5, 28.02.2006 28.02.2006 7) 11. n.t. : rectification selon 7C/1, B 2 05 (5, 18.05.2010 18.05.2010 7 (note)) 12. n.t. : 6 28.11.2010 01.01.2011 13. n.t. : rectification selon 7C/1, B 2 05 (5, 03.09.2012 03.09.2012 7 (note)) 14. n.t. : 6 11.10.2012 01.01.2013 15. a. : 7/b (d. : 7/c >> 7/b) 26.04.2013 01.10.2013 16. n.t. : rectification selon 7C/1, B 2 05 (5, 15.05.2014 15.05.2014 7 (note), 9) 17. n.t. : rectification selon 7C/1, B 2 05 (5, 04.09.2018 04.09.2018 7 (note)) 18. n.t. : rectification selon 7C/1, B 2 05 (5, 14.05.2019 14.05.2019 7 (note), 9) 19. n.t. : rectification selon 7C/1, B 2 05 (5, 31.08.2021 31.08.2021 7 (note))
+9\. n.t. : 1/1, 3/3, 7/a, 8/a 16.12.1999 01.01.2000 10. n.t. : rectification selon 7C/1, B 2 05 (5, 28.02.2006 28.02.2006 7) 11. n.t. : rectification selon 7C/1, B 2 05 (5, 18.05.2010 18.05.2010 7 (note)) 12. n.t. : 6 28.11.2010 01.01.2011 13. n.t. : rectification selon 7C/1, B 2 05 (5, 03.09.2012 03.09.2012 7 (note)) 14. n.t. : 6 11.10.2012 01.01.2013 15. a. : 7/b (d. : 7/c >> 7/b) 26.04.2013 01.10.2013 16. n.t. : rectification selon 7C/1, B 2 05 (5, 15.05.2014 15.05.2014 7 (note), 9) 17. n.t. : rectification selon 7C/1, B 2 05 (5, 04.09.2018 04.09.2018 7 (note)) 18. n.t. : rectification selon 7C/1, B 2 05 (5, 14.05.2019 14.05.2019 7 (note), 9) 19. n.t. : rectification selon 7C/1, B 2 05 (5, 31.08.2021 31.08.2021 7 (note)) 20. n.t. : rectification selon 7C/1, B 2 05 (9) 01.11.2022 01.11.2022
