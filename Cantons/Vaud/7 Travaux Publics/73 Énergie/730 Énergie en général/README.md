@@ -2,12 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
+| [730.00.011122.1](730.00.011122.1%20D%C3%A9cret%20visant%20%C3%A0%20diminuer%20la%20consommation%20d%27%C3%A9lectricit%C3%A9%20li%C3%A9e%20%C3%A0%20l%27%C3%A9clairage%20des%20b%C3%A2timents%20non%E2%80%A6.md) | Décret visant à diminuer la consommation d'électricité liée à l'éclairage des bâtiments non résidentiels et des enseignes lumineuses |  | 2022-11-02 | 2022-11-02 |
+| [730.00.011122.2](730.00.011122.2%20D%C3%A9cret%20ordonnant%20aux%20gestionnaires%20des%20r%C3%A9seaux%20de%20distribution%20la%20transmission%20de%20donn%C3%A9es%20relatives%E2%80%A6.md) | Décret ordonnant aux gestionnaires des réseaux de distribution la transmission de données relatives aux consommateurs dont la consommation dépasse 100'000 kWh/an d'électricité ou 1'000'000 kWh/an de gaz |  | 2022-11-02 | 2022-11-02 |
 | [730.01](730.01%20Loi%20sur%20l%27%C3%A9nergie%20%28LVLEne%29.md) | Loi sur l'énergie | LVLEne | 2006-09-01 | 2022-03-01 |
 | [730.01.1](730.01.1%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20l%27%C3%A9nergie%20%28RLVLEne%29.md) | Règlement d'application de la loi du 16 mai 2006 sur l'énergie | RLVLEne | 2006-11-01 | 2022-06-03 |
 | [730.01.4](730.01.4%20R%C3%A8glement%20sur%20le%20certificat%20%C3%A9nerg%C3%A9tique%20cantonal%20des%20b%C3%A2timents%20%28R-CECB%29.md) | Règlement sur le certificat énergétique cantonal des bâtiments | R-CECB | 2017-01-01 | 2017-01-01 |
