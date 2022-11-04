@@ -4,7 +4,7 @@ nr: "J 6 01"
 title: "Loi sur l’enfance et la jeunesse"
 short: "LEJ"
 link: "https://www.lexfind.ch/fe/de/tol/32055"
-version_date: "2022-04-30"
+version_date: "2022-11-05"
 type: "Loi"
 in_force_since: "2018-05-19"
 source_format: "pdf"
@@ -170,9 +170,11 @@ Sous réserve des compétences du département chargé de la santé, le départe
 
 <sup>2</sup> Les prestations du département en matière de promotion de la santé et de prévention sont déployées auprès des enfants et des jeunes scolarisés au sein des degrés primaire, secondaires I et II des établissements publics.
 
-<sup>3</sup> Le département intervient également auprès des structures d’accueil préscolaire en contribuant à la création de conditions favorables à la santé des jeunes enfants, en repérant précocement leurs difficultés éventuelles et en guidant leurs parents et les professionnels pour la prise en charge de celles-ci.
+<sup>3</sup> Sur demande des établissements scolaires privés, au bénéfice d’une autorisation d’exploiter au sens de la loi sur l’instruction publique, du 17 septembre 2015, le département peut intervenir lors de situations de maltraitance complexes et nécessitant un constat médical urgent.<sup>(4)</sup>
 
-<sup>4</sup> Sur la base du plan cantonal de promotion de la santé et de prévention et du plan d’études romand, le service de santé du département définit ses objectifs prioritaires et les mesures pour les atteindre.
+<sup>4</sup> Le département intervient également auprès des structures d’accueil préscolaire en contribuant à la création de conditions favorables à la santé des jeunes enfants, en repérant précocement leurs difficultés éventuelles et en guidant leurs parents et les professionnels pour la prise en charge de celles˗ci.<sup>(4)</sup>
+
+<sup>5</sup> Sur la base du plan cantonal de promotion de la santé et de prévention et du plan d’études romand, le service de santé du département définit ses objectifs prioritaires et les mesures pour les atteindre.<sup>(4)</sup>
 
 #### Art. 19 Repérage et dépistage des atteintes à la santé <a id="art-19"></a>
 
@@ -389,3 +391,4 @@ Modifications :
 - 1. n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (14/1, 14/2)
 - 2. n. : 10/3, 10/4, 10/5, 10/6 15.05.2019 20.07.2019
 - 3. n. : 32/2 25.02.2022 30.04.2022
+- 4. n. : (d. : 18/3-4 >> 18/4-5) 18/3 02.09.2022 05.11.2022
