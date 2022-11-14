@@ -4,7 +4,7 @@ nr: "M 5 15"
 title: "Loi sur la biodiversité"
 short: "LBio"
 link: "https://www.lexfind.ch/fe/de/tol/31910"
-version_date: "2015-01-01"
+version_date: "2022-11-15"
 type: "Loi"
 in_force_since: "2012-11-10"
 source_format: "pdf"
@@ -136,7 +136,7 @@ Le Grand Conseil détermine, sur proposition du Conseil d'Etat, les moyens à al
 
 ### Art. 12 Cartographie <a id="art-12"></a>
 
-<sup>1</sup> Le département, en collaboration avec le département chargé de l'aménagement du territoire et avec la participation des milieux concernés, établit une cartographie, basée sur le service d’information du territoire genevois (SITG), des continuums et corridors biologiques, qui sert de référence à l'établissement d'un plan de synthèse, lequel fait partie intégrante de la stratégie cantonale de la biodiversité et donne lieu à un plan d'actions sectoriel conforme au plan directeur cantonal.
+<sup>1</sup> Le département, en collaboration avec le département chargé de l'aménagement du territoire et avec la participation des milieux concernés, établit une cartographie, basée sur le système d’information du territoire à Genève<sup>(2)</sup> (SITG), des continuums et corridors biologiques, qui sert de référence à l'établissement d'un plan de synthèse, lequel fait partie intégrante de la stratégie cantonale de la biodiversité et donne lieu à un plan d'actions sectoriel conforme au plan directeur cantonal.
 
 <sup>2</sup> Ce plan de synthèse intègre les orientations du réseau écologique national (REN), ainsi que d'autres cartographies dépassant l'échelle cantonale.
 
@@ -193,3 +193,9 @@ Le département peut également soutenir les actions qui permettent d'atteindre 
 ### Art. 21 Entrée en vigueur <a id="art-21"></a>
 
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
+
+### Date Entrée en RSG Intitulé d'adoption vigueur M 5 15 L sur la biodiversité 14.09.2012 10.11.2012 
+
+Modifications :
+
+- 1. n.t. : 13/2, 15 14.11.2014 01.01.2015 2  n.t. : rectification selon 7C/1, B 2 05 15.11.2022 15.11.2022 (12/1)
