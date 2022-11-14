@@ -4,7 +4,7 @@ nr: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 short: "LAPM"
 link: "https://www.lexfind.ch/fe/de/tol/31840"
-version_date: "2017-04-15"
+version_date: "2022-11-15"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -94,7 +94,7 @@ Lors des engagements mixtes et des engagements sous commandement cantonal, les a
 
 ### Art. 10 Compétence matérielle <a id="art-10"></a>
 
-Le Conseil d’Etat fixe, après consultation des communes :<sup>(3)</sup> a)  les prescriptions cantonales de police que les agents de la police municipale sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant notamment de : 1°  la sécurité, la propreté et la salubrité publiques, 2°  la tranquillité publique et l'exercice des libertés publiques, 3°  l'affichage public, les enseignes et les réclames, 4°  la circulation routière, 5°  la police rurale, 6°  les mesures à prendre pour combattre les épizooties, 7°  la surveillance des chiens, 8°  l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement;<sup>(7)</sup>
+Le Conseil d’Etat fixe, après consultation des communes :<sup>(3)</sup> a)  les prescriptions cantonales de police que les agents de la police municipale sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant notamment de : 1° la sécurité, la propreté et la salubrité publiques, 2° la tranquillité publique et l'exercice des libertés publiques, 3° l'affichage public, les enseignes et les réclames, 4° la circulation routière, 5° la police rurale, 6° les mesures à prendre pour combattre les épizooties, 7° la surveillance des chiens, 8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au divertissement;<sup>(7)</sup>
 
 - b)  les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer.<sup>(3)</sup>
 
@@ -139,7 +139,7 @@ Le Conseil d’Etat fixe, après consultation des communes :<sup>(3)</sup> a)  l
 
 Dans l'exercice de leurs fonctions au sens de l'article 1, les agents de la police municipale peuvent fouiller les véhicules et les contenants :
 
-- a)  aux fins d’identification de personnes retenues dans le cadre de l’article 11, alinéa 2, lettre a;
+- a)  aux fins d’identification de personnes retenues dans le cadre de l’article 11, alinéa 3<sup>(11)</sup>, lettre a;
 - b)  aux fins d’identification de personnes inconscientes, en état de détresse ou décédées;
 - c)  lorsque des raisons de sécurité le justifient.
 
@@ -215,3 +215,4 @@ Modifications :
 | 8. n.t. : 10A/4 | 23.09.2016 01.01.2017 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (3/3) | 20.11.2016 20.11.2016 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (10A/3 phr. 1) | 15.04.2017 15.04.2017 |
+| 11. n.t. : rectification selon 7C/1, B 2 05 (11A/a) | 15.11.2022 15.11.2022 |
