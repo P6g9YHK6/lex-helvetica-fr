@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2022-03-26"
+version_date: "2022-11-15"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -87,7 +87,7 @@ Toute réglementation locale du trafic adoptée par le département ou les commu
 
 ### Art. 6B<sup>(38)</sup> Communication <a id="art-6b"></a>
 
-Les communes communiquent sans délai au département les réglementations locales du trafic entrées en force et réalisées, sur support numérique permettant notamment la mise à jour des données collectées sur le système d’information du territoire genevois (SITG).
+Les communes communiquent sans délai au département les réglementations locales du trafic entrées en force et réalisées, sur support numérique permettant notamment la mise à jour des données collectées sur le système d’information du territoire à Genève<sup>(44)</sup> (SITG).
 
 ## Section 3<sup>(21)</sup> Stationnement à usage public des véhicules
 
@@ -359,4 +359,4 @@ Modifications et commentaire :
 - 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3 23.09.2016 19.11.2016
 - 35. n.t. : rectification selon 216A/3a, B 1 01 13.10.2016 13.10.2016 (7B/2, 7B/3) 36. n. : 11A; n.t. : 11 24.02.2017 29.04.2017 37. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10/1b, 10/2, 12/1) 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3; 21.09.2018 01.01.2019 n.t. : 2/1, 3/1, 4/1, 6;
 - a. : 2/3 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 18.02.2019 18.02.2019 9, 12/5, 17) 40. n.t. : 7B/2, 7B/4 12.09.2019 17.10.2020 41. n. : 8E, 8F; 17.01.2020 14.03.2020 n.t. : 8A;
-- a. : section 1 du chap. V (d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), 13, 14 (d. : 15-16B >> 13-16) (d. : 20-24 >> 18-22) 42. n. : 8G; n.t. : 8D, 8F 03.09.2021 06.11.2021 43. n. : 8H 28.01.2022 26.03.2022
+- a. : section 1 du chap. V (d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), 13, 14 (d. : 15-16B >> 13-16) (d. : 20-24 >> 18-22) 42. n. : 8G; n.t. : 8D, 8F 03.09.2021 06.11.2021 43. n. : 8H 28.01.2022 26.03.2022 44. n.t. : rectification selon 7C/1, B 2 05 (6B) 15.11.2022 15.11.2022
