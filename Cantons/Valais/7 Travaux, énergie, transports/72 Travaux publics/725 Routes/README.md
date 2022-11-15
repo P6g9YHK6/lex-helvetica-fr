@@ -9,7 +9,7 @@
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [725.1](725.1%20Loi%20sur%20les%20routes%20%28LR%29.md) | Loi sur les routes | LR | 2006-05-01 | 2018-01-01 ([VS 2017-003](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/236/pdf_file)) |
-| [725.100](725.100%20D%C3%A9cision%20concernant%20le%20d%C3%A9classement%20et%20le%20classement%20de%20routes.md) | Décision concernant le déclassement et le classement de routes |  | 1999-07-02 | 1999-07-02 |
+| [725.100](725.100%20D%C3%A9cision%20concernant%20le%20d%C3%A9classement%20et%20le%20classement%20de%20routes.md) | Décision concernant le déclassement et le classement de routes |  | 1999-07-02 | 2022-11-16 |
 | [725.101](725.101%20D%C3%A9cision%20concernant%20les%20crit%C3%A8res%20d%27%C3%A9tablissement%20des%20priorit%C3%A9s%20pour%20la%20construction%2C%20la%20correction%E2%80%A6.md) | Décision concernant les critères d'établissement des priorités pour la construction, la correction et la réfection des routes et des voies publiques |  | 1994-04-01 | 1994-04-01 |
 | [725.105](725.105%20R%C3%A8glement%20relatif%20%C3%A0%20la%20fermeture%20hivernale%20des%20routes%20et%20chemins%20cantonaux.md) | Règlement relatif à la fermeture hivernale des routes et chemins cantonaux |  | 2010-10-15 | 2010-10-15 |
 | [725.109](725.109%20R%C3%A8glement%20sur%20les%20taxes%20per%C3%A7ues%20pour%20l%27usage%20particulier%20du%20domaine%20public%20relatif%20aux%20voies%E2%80%A6.md) | Règlement sur les taxes perçues pour l'usage particulier du domaine public relatif aux voies publiques cantonales et au Léman |  | 2017-04-14 | 2017-04-14 |
