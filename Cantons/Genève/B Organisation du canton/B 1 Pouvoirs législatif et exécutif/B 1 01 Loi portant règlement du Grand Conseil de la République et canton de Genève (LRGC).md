@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2022-08-20"
+version_date: "2022-11-19"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -53,7 +53,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 - o)  se prononcer sur les pétitions;
 - p)  se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi n’attribue cette compétence au bureau ou à une commission du Grand Conseil;<sup>(46)</sup>
 - q)  exercer le droit d’initiative cantonal;<sup>(47)</sup>
-- r)  se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
+- r)   se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
 - s)  saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion.<sup>(111)</sup>
 
 #### Art. 3<sup>(105)</sup> Modes d’initiatives <a id="art-3"></a>
@@ -764,7 +764,7 @@ La loi d'application du code pénal suisse et d'autres lois fédérales en mati�
 
 ##### Art. 72A<sup>(65)</sup> Mode de traitement des objets <a id="art-72a"></a>
 
-<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :  débat accéléré; IV :  procédure sans débat.
+<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :   débat accéléré; IV :  procédure sans débat.
 
 <sup>2</sup> Lorsqu’il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à délibération.
 
@@ -1427,9 +1427,9 @@ Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être décl
 
 #### Art. 143 Définition <a id="art-143"></a>
 
-La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1° présenter un projet de loi, 2° adopter ou modifier un règlement, ou prendre un arrêté;
+La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1°  présenter un projet de loi, 2°  adopter ou modifier un règlement, ou prendre un arrêté;
 
-- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1° un projet de loi, 2° une motion, 3° une résolution, 4° un rapport.<sup>(37)</sup>
+- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1°  un projet de loi, 2°  une motion, 3°  une résolution, 4°  un rapport.<sup>(37)</sup>
 
 #### Art. 144<sup>(19)</sup> Forme de la proposition <a id="art-144"></a>
 
@@ -2201,6 +2201,10 @@ Un tableau indiquant le nombre, la nature des recours en grâce et les décision
 
 <sup>6</sup> L’alinéa 5 s’applique par analogie aux demandes de levée du secret qui sont du ressort du Grand Conseil.<sup>(46)</sup>
 
+<sup>7</sup> La commission législative examine l’application de l’article 113 de la constitution de la République et canton de Genève, du 14 octobre 2012. Elle rend rapport au Grand Conseil qui statue, en principe, par voie de résolution sur la situation extraordinaire et sur les mesures prises par le Conseil d’Etat pour protéger la population.<sup>(144)</sup>
+
+<sup>8</sup> La commission législative examine les mesures générales et abstraites prises par le Conseil d’Etat en application de l’article 40 de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012. Elle rend rapport au Grand Conseil et peut lui soumettre des propositions, en principe par voie de résolution.<sup>(144)</sup>
+
 ##### Art. 216A<sup>(59)</sup> Rectifications formelles et matérielles <a id="art-216a"></a>
 
 <sup>1</sup> La commission législative vérifie les rectifications formelles d'erreurs orthographiques, grammaticales, typographiques ou légistiques auxquelles le secrétariat général du Grand Conseil et la chancellerie procèdent en vertu de la loi sur la forme, la publication et la promulgation des actes officiels, du 8 décembre 1956.<sup>(76)</sup>
@@ -2547,11 +2551,9 @@ Modifications :
 
 - 1. n. : (d. : 205/9 >> 205/10) 205/9 18.02.1988 16.04.1988
 - 2. n. : 11/3; n.t. : 11 (note) 24.02.1989 22.04.1989
-- 3. n.t. : 227/2 16.03.1989 20.05.1989
-- 4. n.t. : section 13 du chap. II du titre IV, 12.05.1989 08.07.1989 221
-- 5. n. : section 18 du chap. II du titre IV, 06.10.1989 02.12.1989 230A
+- 3. n.t. : 227/2 16.03.1989 20.05.1989 4. n.t. : section 13 du chap. II du titre IV, 12.05.1989 08.07.1989 221
 
-6\. n.t. : section 1 du chap. II du titre IV, 01.12.1989 27.01.1990 198/1-2 7. n.t. : 214 26.01.1990 24.03.1990 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 222 9. n. : section 3A-3B du chap. II du titre IV, 21.06.1990 18.08.1990 200A-200B 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A-119B, 122A-122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158-159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
+5\. n. : section 18 du chap. II du titre IV, 06.10.1989 02.12.1989 230A 6. n.t. : section 1 du chap. II du titre IV, 01.12.1989 27.01.1990 198/1-2 7. n.t. : 214 26.01.1990 24.03.1990 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 222 9. n. : section 3A-3B du chap. II du titre IV, 21.06.1990 18.08.1990 200A-200B 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A-119B, 122A-122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158-159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
 
 - a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213-215
 
@@ -2600,4 +2602,4 @@ Modifications :
 
 - a. : 4
 
-129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 201/3, 201/4 20.05.2022 20.08.2022
+129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 201/3, 201/4 20.05.2022 20.08.2022 144.  n. : 216/7, 216/8 23.09.2022 19.11.2022
