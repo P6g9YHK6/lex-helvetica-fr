@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2022-08-20"
+version_date: "2022-11-19"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -53,7 +53,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 - o)  se prononcer sur les pétitions;
 - p)  se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi n’attribue cette compétence au bureau ou à une commission du Grand Conseil;<sup>(46)</sup>
 - q)  exercer le droit d’initiative cantonal;<sup>(47)</sup>
-- r)  se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
+- r)   se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
 - s)  saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion.<sup>(111)</sup>
 
 #### Art. 3<sup>(105)</sup> Modes d’initiatives <a id="art-3"></a>
@@ -764,7 +764,7 @@ La loi d'application du code pénal suisse et d'autres lois fédérales en mati�
 
 ##### Art. 72A<sup>(65)</sup> Mode de traitement des objets <a id="art-72a"></a>
 
-<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :  débat accéléré; IV :  procédure sans débat.
+<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :   débat accéléré; IV :  procédure sans débat.
 
 <sup>2</sup> Lorsqu’il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à délibération.
 
@@ -1427,9 +1427,9 @@ Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être décl
 
 #### Art. 143 Définition <a id="art-143"></a>
 
-La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1° présenter un projet de loi, 2° adopter ou modifier un règlement, ou prendre un arrêté;
+La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1°  présenter un projet de loi, 2°  adopter ou modifier un règlement, ou prendre un arrêté;
 
-- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1° un projet de loi, 2° une motion, 3° une résolution, 4° un rapport.<sup>(37)</sup>
+- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1°  un projet de loi, 2°  une motion, 3°  une résolution, 4°  un rapport.<sup>(37)</sup>
 
 #### Art. 144<sup>(19)</sup> Forme de la proposition <a id="art-144"></a>
 
@@ -2201,6 +2201,10 @@ Un tableau indiquant le nombre, la nature des recours en grâce et les décision
 
 <sup>6</sup> L’alinéa 5 s’applique par analogie aux demandes de levée du secret qui sont du ressort du Grand Conseil.<sup>(46)</sup>
 
+<sup>7</sup> La commission législative examine l’application de l’article 113 de la constitution de la République et canton de Genève, du 14 octobre 2012. Elle rend rapport au Grand Conseil qui statue, en principe, par voie de résolution sur la situation extraordinaire et sur les mesures prises par le Conseil d’Etat pour protéger la population.<sup>(144)</sup>
+
+<sup>8</sup> La commission législative examine les mesures générales et abstraites prises par le Conseil d’Etat en application de l’article 40 de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012. Elle rend rapport au Grand Conseil et peut lui soumettre des propositions, en principe par voie de résolution.<sup>(144)</sup>
+
 ##### Art. 216A<sup>(59)</sup> Rectifications formelles et matérielles <a id="art-216a"></a>
 
 <sup>1</sup> La commission législative vérifie les rectifications formelles d'erreurs orthographiques, grammaticales, typographiques ou légistiques auxquelles le secrétariat général du Grand Conseil et la chancellerie procèdent en vertu de la loi sur la forme, la publication et la promulgation des actes officiels, du 8 décembre 1956.<sup>(76)</sup>
@@ -2545,11 +2549,12 @@ L'article 194, alinéa 2, ne s'applique qu'aux objets renvoyés en commission ap
 
 Modifications :
 
-| 1. n. : (d. : 205/9 >> 205/10) 205/9 | 18.02.1988 16.04.1988 |
-|---|---|
-| 2. n. : 11/3; n.t. : 11 (note) | 24.02.1989 22.04.1989 |
-| 3. n.t. : 227/2 | 16.03.1989 20.05.1989 |
+- 1. n. : (d. : 205/9 >> 205/10) 205/9 18.02.1988 16.04.1988
+- 2. n. : 11/3; n.t. : 11 (note) 24.02.1989 22.04.1989
+- 3. n.t. : 227/2 16.03.1989 20.05.1989
+
 | 4. n.t. : section 13 du chap. II du titre IV, 221 | 12.05.1989 08.07.1989 |
+|---|---|
 | 5. n. : section 18 du chap. II du titre IV, 230A | 06.10.1989 02.12.1989 |
 | 6. n.t. : section 1 du chap. II du titre IV, 198/1-2 | 01.12.1989 27.01.1990 |
 | 7. n.t. : 214 | 26.01.1990 24.03.1990 |
@@ -2573,8 +2578,12 @@ Modifications :
 | 25. a. : 186/2a | 23.05.1996 20.07.1996 |
 | 26. n. : chap. XI A du titre I (45A-45B), 173A; n.t. : 29/1, chap. IX du titre I, 40-41 | 02.05.1997 06.11.1997 |
 | 27. n.t. : 223/2 | 23.04.1998 27.06.1998 |
-| 28. n. : 190/3-4, section 20 du chap. II du titre IV, 230C; n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A; a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 (d. : 222/4 >> 222/3), 230B/3 | 14.05.1998 11.07.1998 |
+| 28. n. : 190/3-4, section 20 du chap. II du titre IV, 230C; n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A; | 14.05.1998 11.07.1998 |
+
+- a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 (d. : 222/4 >> 222/3), 230B/3
+
 | 29. n.t. : 29A/2b, 29A/5 | 05.11.1998 31.12.1998 |
+|---|---|
 | 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3 | 05.11.1998 31.12.1998 |
 | 31. n. : section 4A du chap. II du titre IV (201A-201C); n.t. : 201 | 26.03.1999 22.05.1999 |
 | 32. n. : 162E; n.t. : 162A-162D | 25.06.1999 21.08.1999 |
@@ -2689,3 +2698,4 @@ Modifications :
 | 141.  n.t. : 90 | 04.03.2021 01.05.2021 |
 | 142.  n. : 32/1h; n.t. : 32B/2 | 26.03.2021 22.05.2021 |
 | 143.  n. : 201/3, 201/4 | 20.05.2022 20.08.2022 |
+| 144.  n. : 216/7, 216/8 | 23.09.2022 19.11.2022 |
