@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2022-05-14 |
+| [K 1 03](K%201%2003%20Loi%20sur%20la%20sant%C3%A9%20%28LS%29.md) | Loi sur la santé | LS | 2006-09-01 | 2022-11-19 |
 | [K 1 03.04](K%201%2003.04%20R%C3%A8glement%20fixant%20les%20%C3%A9moluments%20per%C3%A7us%20par%20le%20d%C3%A9partement%20charg%C3%A9%20de%20la%20sant%C3%A9%20%28REmSant%C3%A9%29.md) | Règlement fixant les émoluments perçus par le département chargé de la santé | REmSanté | 2006-09-01 | 2021-06-02 |
 | [K 1 03.07](K%201%2003.07%20R%C3%A8glement%20relatif%20%C3%A0%20la%20r%C3%A9gulation%20des%20%C3%A9quipements%20m%C3%A9dico-techniques%20lourds%20%28RREML%29.md) | Règlement relatif à la régulation des équipements médico-techniques lourds | RREML | 2020-01-18 | 2020-01-18 |
 | [K 1 04](K%201%2004%20Loi%20sur%20l%E2%80%99organisation%20du%20r%C3%A9seau%20de%20soins%20en%20vue%20du%20maintien%20%C3%A0%20domicile%20%28LORSDom%29.md) | Loi sur l’organisation du réseau de soins en vue du maintien à domicile | LORSDom | 2021-03-27 | 2021-03-27 |
