@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2022-05-14"
+version_date: "2022-11-19"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -429,7 +429,7 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 <sup>1</sup> Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée par un patient ou un résidant, si les conditions suivantes sont remplies :
 
-- a)  le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider, 2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
+- a)  le patient ou le résidant : 1°  est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider, 2°  souffre d’une maladie ou de séquelles d’accident, graves et incurables;
 - b)  des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résidant.
 
 <sup>2</sup> Le médecin directement en charge du patient hospitalisé ou le médecin-traitant du résidant en EMS peut, en cas de doute sur les conditions énoncées à l’alinéa 1, solliciter l’avis d’un autre médecin autorisé à pratiquer dans le canton de Genève ou, si une telle commission existe, l’avis d’une commission d’évaluation interne à l’établissement ou représentative des établissements. Les mêmes prérogatives peuvent aussi être exercées par le médecin responsable de l’établissement.
@@ -752,6 +752,8 @@ En plus de la présente loi, les dispositions de la loi fédérale sur les profe
 
 <sup>2</sup> Les professionnels de la santé exerçant sous leur propre responsabilité professionnelle doivent être couverts par une assurance-responsabilité civile professionnelle.
 
+### Art. 80A<sup>(28)</sup> <a id="art-80a"></a>
+
 ## Section 5<sup>(28)</sup> Autres professions de la santé
 
 ### Art. 81<sup>(28)</sup> Devoirs professionnels <a id="art-81"></a>
@@ -1059,14 +1061,16 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 <sup>2</sup> Elle a notamment les attributions suivantes :
 
-- a)  ordonner en particulier : 1° les enquêtes épidémiologiques, 2° la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé, 3° les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
+- a)  ordonner en particulier : 1°  les enquêtes épidémiologiques, 2°  la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé, 3°  les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
 - b)  participer à l’exploitation du réseau de laboratoires régionaux en collaboration avec les départements concernés.
 
-<sup>3</sup> En cas de menace d’apparition d’organismes pouvant transmettre des agents pathogènes à l’être humain, les autorités cantonales compétentes se coordonnent pour lutter contre ces organismes ou prévenir leur apparition.
+<sup>3</sup> Les mesures générales et abstraites prévues par l’article 40 de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012, sont prises par le Conseil d’Etat, qui en informe le Grand Conseil. L’article 216, alinéa 8, de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, est applicable.<sup>(31)</sup>
 
-<sup>4</sup> Les autorités compétentes s’assurent que les médecins ou les institutions de santé prennent toutes les mesures en leur pouvoir pour prévenir la transmission des maladies transmissibles, notamment par des enquêtes d’entourage.
+<sup>4</sup> En cas de menace d’apparition d’organismes pouvant transmettre des agents pathogènes à l’être humain, les autorités cantonales compétentes se coordonnent pour lutter contre ces organismes ou prévenir leur apparition.<sup>(31)</sup>
 
-<sup>5</sup> Le vétérinaire cantonal exécute les tâches de lutte contre les zoonoses et annonce au médecin cantonal et au chimiste cantonal les risques de zoonoses, selon la législation fédérale.
+<sup>5</sup> Les autorités compétentes s’assurent que les médecins ou les institutions de santé prennent toutes les mesures en leur pouvoir pour prévenir la transmission des maladies transmissibles, notamment par des enquêtes d’entourage.<sup>(31)</sup>
+
+<sup>6</sup> Le vétérinaire cantonal exécute les tâches de lutte contre les zoonoses et annonce au médecin cantonal et au chimiste cantonal les risques de zoonoses, selon la législation fédérale.<sup>(31)</sup>
 
 ### Art. 122<sup>(23)</sup> Lutte contre les maladies transmissibles – Déclaration obligatoire <a id="art-122"></a>
 
@@ -1345,4 +1349,4 @@ K 1 03     L sur la santé 07.04.2006 01.09.2006 Modifications et commentaire :
 - 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 14.03.2014 10.05.2014 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
 - a. : 41 16. n.t. : 61, 62, 63, 64 29.01.2016 30.03.2016 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 18.03.2016 14.05.2016 18. n. : 37/5; n.t. : 37/4 26.04.2018 09.03.2019 19. n. : 12A, 39A 24.05.2018 28.07.2018 20. n. : chap. IIIA, 27A, 27B, 27C 30.08.2018 24.11.2018 21. n. : (d. : 71/2-3 >> 71/3-4) 71/2, (d. : 74/2 21.09.2018 17.11.2018 >> 74/3) 74/2, (d. : 127/1d >> 127/1e) 127/1d, 128A; n.t. : 71/3, 71/4, section 2 du chap. VI, 74/1, 75 (note), 75/1 phr. 1, 78 (note), 80, 84/1, 91/2, 113/1 phr. 1, 114/1, 128 (note), 128/2, 128/3, 132/1;
 - a. : 114/2 (d. : 114/3-4 >> 114/2-3) 22. n.t. : 125B, 127/1a, 127/2, 127/3a; 21.09.2018 17.11.2018 a. : 127/1e, 127/3c, 135/2 23. n. : cons., 21/4, 21A, 21B, (d. : 126/3 >> 01.11.2019 18.01.2020 126/4) 126/3, 133B, 136/f; n.t. : 6/4, 21/2, 21/3, 28, 30, 31, 33/1, 70/3, 121, 122, 126/4, 133 24. n. : (d. : 5/2c >> 5/2d) 5/2c, chap. IVA, 01.11.2019 18.01.2020 33A, 138/4, 138/5 25. n. : 62/3; n.t. : 64 17.01.2020 14.03.2020 26. n.t. : 27/2 17.01.2020 04.07.2020 27. n.t. : rectification selon 7C/1, B 2 05 18.01.2020 18.01.2020 (7°cons., 121/1) 28. n. : 76, 77, section 4 du chap. VI, section 02.10.2020 02.06.2021 5 du chap. VI, section 6 du chap. VI, section 7 du chap. VI, section 8 du chap. VI; n.t. : section 1 du chap. VI, 71 (note), 71/4, 72, section 2 du chap. VI, 73, 74, 75, section 3 du chap. VI, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 99/1, 99/3, 127/7, 128 (note), 128/1, 128/2, 128/3, 129/1 phr. 1, 129/1a;
-- a. : 71A, 72A, 80A, 98 29. n. : 13A 28.01.2021 27.03.2021 30. n. : 122A 18.03.2022 14.05.2022
+- a. : 71A, 72A, 80A, 98 29. n. : 13A 28.01.2021 27.03.2021 30. n. : 122A 18.03.2022 14.05.2022 31. n. : (d. : 121/3-5 >> 121/4-6) 121/3 23.09.2022 19.11.2022
