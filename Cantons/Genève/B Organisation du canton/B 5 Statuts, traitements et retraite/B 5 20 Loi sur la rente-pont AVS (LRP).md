@@ -4,7 +4,7 @@ nr: "B 5 20"
 title: "Loi sur la rente-pont AVS"
 short: "LRP"
 link: "https://www.lexfind.ch/fe/de/tol/31392"
-version_date: "2016-01-01"
+version_date: "2022-12-10"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -34,9 +34,13 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> Elle est également applicable aux membres du personnel dont les rapports de service relèvent de la loi sur l’instruction publique, du 17 septembre 2015, de la loi sur l’université, du 13 juin 2008, et de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013.<sup>(4)</sup>
 
-### Exclusions
+### Exclusion
 
-<sup>3</sup> Les personnes affiliées aux caisses de prévoyance des fonctionnaires de police, de la prison, des magistrats du pouvoir judiciaire et de la Cour des comptes, des conseillers d’Etat et du chancelier d’Etat ne peuvent bénéficier des prestations prévues par la présente loi.
+<sup>3</sup> Les personnes affiliées à la Caisse de prévoyance des fonctionnaires de police et des établissements pénitentiaires et à la Caisse de prévoyance des conseillers d’Etat et du chancelier d’Etat ne peuvent pas bénéficier des prestations prévues par la présente loi.<sup>(5)</sup>
+
+<sup>4</sup> Les membres du Conseil d’Etat, les magistrates et magistrats de la Cour des comptes et la chancelière ou le chancelier d’Etat ne peuvent pas bénéficier des prestations prévues par la présente loi.<sup>(5)</sup>
+
+<sup>5</sup> Les magistrates et magistrats du pouvoir judiciaire bénéficient des prestations spéciales prévues par la loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire, du 29 novembre 2013.<sup>(5)</sup>
 
 ## Chapitre II Conditions et octroi de la rente-pont AVS
 
@@ -185,4 +189,12 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 2014.
 
 <sup>6</sup> Jusqu’à la mise en application de la nouvelle évaluation des fonctions résultant du projet Système COmpétences Rémunération Evaluation (SCORE), la rente-pont AVS mensuelle est au minimum égale à 20% du dernier traitement mensuel de base, à l’exclusion de toute indemnité.
 
-B 5 20 L sur la rente-pont AVS
+### Date Entrée en RSG Intitulé d'adoption vigueur B 5 20 L sur la rente-pont AVS 03.10.2013 01.01.2014 
+
+Modifications :
+
+- 1. n. : 8A 20.12.2013 01.01.2014
+- 2. n.t. : rectification selon 7C/1, B 2 05 (2/2) 01.04.2014 01.04.2014
+- 3. n.t. : 20/3 09.10.2014 01.01.2014
+- 4. n.t. : 2/2 17.09.2015 01.01.2016
+- 5. n. : 2/4, 2/5; n.t. : 2/3 13.10.2022 10.12.2022

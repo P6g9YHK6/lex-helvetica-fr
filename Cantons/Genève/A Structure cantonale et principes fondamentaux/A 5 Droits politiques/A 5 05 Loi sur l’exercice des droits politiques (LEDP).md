@@ -4,7 +4,7 @@ nr: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 short: "LEDP"
 link: "https://www.lexfind.ch/fe/de/tol/30888"
-version_date: "2022-08-20"
+version_date: "2022-12-10"
 type: "Loi"
 in_force_since: "2003-12-30"
 source_format: "pdf"
@@ -176,7 +176,7 @@ Les rôles électoraux sont clos le cinquième jour qui précède le dernier jou
 - a)  le lundi avant midi, 7 semaines avant le dernier jour du scrutin pour les élections proportionnelles et pour le premier tour des élections majoritaires;
 - b)  le mardi avant midi, 19 jours avant le dernier jour du scrutin en cas de second tour.<sup>(64)</sup>
 
-<sup>2</sup> Les listes de candidats doivent porter, sous réserve de l’article 149, alinéa 1, le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat.<sup>(53)</sup>
+<sup>2</sup> Les listes de candidats doivent porter, sous réserve de l’article 149, le nom d’un candidat au moins et être accompagnées de l’acceptation écrite de chaque candidat.<sup>(87)</sup>
 
 <sup>3</sup> Le règlement fixe l’ordre des dépôts des listes.<sup>(9)</sup>
 
@@ -238,41 +238,64 @@ Au cas où le service des votations et élections constate qu’une des indicati
 
 Les signataires de chaque liste de candidats ou chaque prise de position désignent parmi eux un mandataire ainsi qu’un remplaçant, seuls interlocuteurs reconnus par les autorités.
 
-##### Art. 28<sup>(9)</sup> Publicité des signatures <a id="art-28"></a>
+##### Art. 28<sup>(86)</sup> Publicité <a id="art-28"></a>
 
-<sup>1</sup> Les listes des signatures peuvent être consultées au service des votations et élections jusqu’à la clôture du scrutin.
+<sup>1</sup> Les indications concernant les noms, prénoms, année de naissance et commune de domicile des signataires d’une liste de candidatures ou d’une prise de position peuvent être consultées au service des votations et élections par toute personne domiciliée ou exerçant ses droits politiques dans le canton.
 
-<sup>2</sup> Après la validation du scrutin, les listes sont détruites.<sup>(46)</sup>
+<sup>2</sup> Pour une liste de candidatures, la consultation est possible jusqu’à la date de la prochaine élection générale.
+
+<sup>3</sup> Pour une prise de position, la consultation est possible durant une période de 2 ans suivant la date de la votation.
+
+<sup>4</sup> Les formulaires de signatures d’une liste de candidatures ou d’une prise de position ne peuvent être consultés et sont détruits après la validation du scrutin.
 
 ##### Art. 29<sup>(9)</sup> Vérification <a id="art-29"></a>
 
 La chancellerie d'Etat vérifie si les prises de position et les listes de candidats remplissent les conditions légales.
 
-##### Art. 29A<sup>(45)</sup> Transparence Obligations en cas de dépôt de listes de candidats  <a id="art-29a"></a>
+##### Art. 29A<sup>(86)</sup> Transparence – Dépôt de listes de candidatures pour les élections <a id="art-29a"></a>
 
-<sup>1</sup> Tout parti politique, association ou groupement qui dépose des listes de candidats pour des élections cantonales ou communales – dans les communes dépassant 10 000 habitants – soumet chaque année à l’autorité compétente, le 30 juin au plus tard, ses comptes annuels, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Des dépenses totales de l'année écoulée inférieures à 15 000 francs entraînent une dispense de la vérification au sens des alinéas 9 et 10.<sup>(66)</sup>
+<sup>1</sup> Tout parti politique représenté au Grand Conseil soumet chaque année à l’autorité compétente, le 30 juin au plus tard, ses comptes annuels, l’attestation de conformité prévue à l’article 29E, alinéa 2, la liste complète de ses donateurs et, pour tous les dons de 5 000 francs ou plus, le montant des dons associés à chaque donateur.
 
-<sup>2</sup> A défaut, la prise en charge par l'Etat, au sens des articles 30A<sup>(79)</sup> et 82, n’est pas versée ou doit être restituée.<sup>(66)</sup>
+<sup>2</sup> Tout parti politique, association ou groupement, non représenté au Grand Conseil, qui dépose une liste de candidatures lors des élections cantonales soumet à l’autorité compétente, au plus tard le 30 juin de l’année suivant l’élection, ses comptes annuels, l’attestation de conformité prévue à l’article 29E, alinéa 2, la liste complète de ses donateurs et, pour tous les dons de 5 000 francs ou plus, le montant des dons associés à chaque donateur.
 
-<sup>3</sup> L’autorité compétente transmet un modèle de comptes qui est adressé, au début de chaque année, aux partis politiques, associations ou groupements concernés en leur rappelant leurs obligations et les délais à respecter.
+<sup>3</sup> L’alinéa 2 s’applique à tout parti politique, association ou groupement qui dépose une liste de candidatures lors des élections communales, dans les communes dépassant 10 000 habitants.
 
-<sup>4</sup> Les dons anonymes ou sous pseudonymes sont interdits. Ils doivent être remboursés ou versés par le parti politique, l’association ou le groupement concerné à une association ou une fondation d’utilité publique poursuivant un but caritatif.
+<sup>4</sup> Les alinéas 2 et 3 ne s’appliquent pas en cas d’élection tacite.
 
-#### Obligations en cas de prise de position pour les votations
+##### Art. 29B<sup>(86)</sup> Transparence – Prise de position pour les votations <a id="art-29b"></a>
 
-<sup>5</sup> Tout groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou communale soumet dans les 60 jours à l’autorité compétente les comptes relatifs à l’opération de vote concernée, la liste complète de ses donateurs et l’attestation de conformité prévue à l’alinéa 10. Si ses dépenses totales pour toutes les opérations électorales d’une même date sont inférieures à 10 000 francs, il est dispensé de la vérification au sens des alinéas 9 et 10.<sup>(66)</sup>
+Pour autant qu’il ne soit pas soumis aux obligations de l’article 29A, tout parti politique, association ou groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou communale soumet dans les 60 jours à l’autorité compétente les comptes relatifs à l’opération de vote concernée, l’attestation de conformité prévue à l’article 29E, alinéa 2, la liste complète de ses donateurs et, pour tous les dons de 5 000 francs ou plus, le montant des dons associés à chaque donateur.
 
-<sup>6</sup> A défaut, la prise en charge par l'Etat des frais du parti politique, association ou groupement, relatifs à la votation, au sens de l’article 30, n’est pas versée.
+##### Art. 29C<sup>(86)</sup> Transparence – Dons anonymes et sous pseudonyme ou provenant de l’étranger <a id="art-29c"></a>
 
-<sup>7</sup> L’autorité compétente transmet un modèle de comptes qui est adressé aux groupements concernés en leur rappelant leurs obligations et les délais à respecter.
+<sup>1</sup> Les partis politiques, associations ou groupements visés aux articles 29A et 29B ne peuvent pas accepter :
 
-#### Vérification et consultation publique
+- a)  les dons anonymes ou sous pseudonymes;
+- b)  les dons provenant de l’étranger.
 
-<sup>8</sup> Les comptes et les listes de donateurs peuvent être consultés auprès de l’autorité compétente par toute personne domiciliée ou exerçant ses droits politiques dans le canton.
+<sup>2</sup> Les dons versés par des personnes de nationalité suisse domiciliées à l’étranger ne sont pas considérés comme provenant de l’étranger.
 
-<sup>9</sup> Ils sont vérifiés systématiquement par un organe de contrôle indépendant choisi par le parti, l’association ou le groupement parmi les fiduciaires reconnues par l’autorité compétente. L’organe de contrôle au sens de la présente loi peut également fonctionner comme organe de contrôle ordinaire des comptes du parti, de l’association ou du groupement.
+<sup>3</sup> Sous réserve du droit fédéral, les partis politiques, associations ou groupements visés aux articles 29A et 29B qui reçoivent un don anonyme ou sous pseudonyme, ou un don provenant de l’étranger doivent si possible le restituer à son auteur; si une restitution n’est pas possible ou ne peut pas être raisonnablement exigée, le don doit être versé à une association ou à une fondation d’utilité publique poursuivant un but caritatif.
 
-<sup>10</sup> Au terme de ses vérifications, l’organe de contrôle délivre une attestation de conformité à l’attention de l’autorité compétente.
+##### Art. 29D<sup>(86)</sup> Transparence – Modalité <a id="art-29d"></a>
+
+<sup>1</sup> L’autorité compétente transmet un modèle de comptes qui est adressé aux partis politiques, associations ou groupements concernés en leur rappelant leurs obligations et les délais à respecter. Elle leur transmet également des instructions relatives à la transparence.
+
+<sup>2</sup> La prise en charge par l’Etat, au sens des articles 30, 30A et 82, n’est pas versée ou doit être restituée si les obligations visées aux articles 29A, 29B, 29C et 29E ne sont pas respectées. Demeurent réservées les sanctions administratives prévues à l’article 187A.
+
+##### Art. 29E<sup>(86)</sup> Vérification des comptes <a id="art-29e"></a>
+
+<sup>1</sup> Les comptes et les listes des donateurs sont vérifiés systématiquement par un organe de contrôle indépendant choisi par le parti, l’association ou le groupement parmi les fiduciaires reconnues par l’autorité compétente. L’organe de contrôle au sens de la présente loi peut également fonctionner comme organe de contrôle ordinaire des comptes du parti, de l’association ou du groupement.
+
+<sup>2</sup> Au terme de ses vérifications, l’organe de contrôle délivre une attestation de conformité à l’attention de l’autorité compétente.
+
+<sup>3</sup> En matière d’élection, des dépenses totales de l’année écoulée inférieures à 15 000 francs entraînent une dispense de la vérification au sens des alinéas 1 et 2.
+
+<sup>4</sup> En matière de votation, des dépenses totales inférieures à 10 000 francs pour toutes les opérations électorales d’une même date entraînent une dispense de la vérification au sens des alinéas 1 et 2.
+
+##### Art. 29F<sup>(86)</sup> Consultation <a id="art-29f"></a>
+
+Les comptes et les listes de donateurs peuvent être consultés auprès de l’autorité compétente par toute personne domiciliée ou exerçant ses droits politiques dans le canton.
 
 ### Chapitre VI Affichage et propagande
 
@@ -435,7 +458,7 @@ L’urne scellée à l’issue du dépouillement, respectivement du tri, contena
 <sup>1</sup> Par bulletins, il faut comprendre :
 
 - a)  les bulletins de vote destinés aux votations comportant les questions posées aux électeurs;
-- b)  les bulletins électoraux, destinés aux élections sans dépouillement par lecture électronique, comprenant : 1° les bulletins officiels comptant autant de lignes blanches numérotées qu’il y a de sièges à pourvoir, 2° les bulletins de partis reproduisant la liste des candidats déposée par les partis politiques, autres associations ou groupements en vertu de l’article 24;<sup>(66)</sup>
+- b)  les bulletins électoraux, destinés aux élections sans dépouillement par lecture électronique, comprenant : 1°  les bulletins officiels comptant autant de lignes blanches numérotées qu’il y a de sièges à pourvoir, 2°  les bulletins de partis reproduisant la liste des candidats déposée par les partis politiques, autres associations ou groupements en vertu de l’article 24;<sup>(66)</sup>
 - c)  le bulletin officiel spécifique aux élections avec dépouillement par lecture électronique.<sup>(66)</sup>
 
 <sup>2</sup> Par bulletin électronique, il faut comprendre le formulaire électronique au moyen duquel l'électeur, lors d'un vote électronique, répond aux questions faisant l'objet du scrutin.<sup>(38)</sup>
@@ -517,11 +540,11 @@ Le droit fédéral fixe les conditions d'expédition du matériel de vote aux é
 
 Le vote ne peut être exercé que par l’utilisation :
 
-- a)  pour les votations : 1° du bulletin de vote sur lequel la réponse à la question ou aux questions posées doit être cochée à la main, pour le vote à l'urne ou par correspondance,
+- a)  pour les votations : 1°  du bulletin de vote sur lequel la réponse à la question ou aux questions posées doit être cochée à la main, pour le vote à l'urne ou par correspondance,
 
-2° du bulletin électronique, pour le vote électronique;<sup>(38)</sup>
+2°  du bulletin électronique, pour le vote électronique;<sup>(38)</sup>
 
-- b)  pour les élections avec bulletins des partis, associations ou groupements : 1° d’un bulletin de parti éventuellement modifié par des inscriptions uniquement manuscrites, 2° d’un bulletin officiel rempli à la main;<sup>(66)</sup>
+- b)  pour les élections avec bulletins des partis, associations ou groupements : 1°  d’un bulletin de parti éventuellement modifié par des inscriptions uniquement manuscrites, 2°  d’un bulletin officiel rempli à la main;<sup>(66)</sup>
 - c)  du bulletin officiel spécifique aux élections avec dépouillement par lecture électronique;<sup>(66)</sup>
 - d)  du bulletin électronique spécifique aux élections pour le vote électronique.<sup>(72)</sup>
 
@@ -797,7 +820,7 @@ Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles,
 <sup>1</sup> Les registres, les cartes de vote et les bulletins de vote, ainsi que les données relatives au vote électronique, sont détruits, sur décision du directeur du service des votations et élections, en présence d’un délégué du service :
 
 - a)  à l'expiration d'un délai de 50 jours à compter de la validation d'une opération électorale;
-- b)  le cas échéant : 1° après le prononcé des autorités de recours, 2° après l'achèvement des contrôles et des travaux de statistique qui peuvent être ordonnés.<sup>(46)</sup>
+- b)  le cas échéant : 1°  après le prononcé des autorités de recours, 2°  après l'achèvement des contrôles et des travaux de statistique qui peuvent être ordonnés.<sup>(46)</sup>
 
 <sup>2</sup> Cette destruction fait l’objet d’un procès-verbal.
 
@@ -852,7 +875,7 @@ Les partis politiques sont reconnus d’utilité publique.
 
 ##### Art. 83C<sup>(46)</sup> Obligations <a id="art-83c"></a>
 
-<sup>1</sup> Les partis politiques représentés au Grand Conseil sont tenus de se conformer aux exigences de transparence de l’article 29A.
+<sup>1</sup> Les partis politiques représentés au Grand Conseil sont tenus de se conformer aux exigences de transparence des articles 29A, 29C et 29E.<sup>(86)</sup>
 
 <sup>2</sup> A défaut, les montants prévus à l’alinéa 5 de l’article 47 de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985,ne sont pas versés ou doivent être remboursés.
 
@@ -907,7 +930,7 @@ La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à 
 - a)  informer par écrit le Conseil d’Etat de leur décision ou, en matière communale, le maire de leur commune;
 - b)  désigner un mandataire chargé d’agir en leur nom et auquel les communications officielles sont adressées valablement;
 - c)  soumettre à l’approbation préalable du service des votations et élections un spécimen des listes destinées à recevoir les signatures;<sup>(16)</sup>
-- d)  pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins : 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale, 2° 5 électeurs autorisés à la retirer lors d’une initiative municipale.<sup>(7)</sup>
+- d)  pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins : 1°  9 électeurs autorisés à la retirer lors d’une initiative cantonale, 2°  5 électeurs autorisés à la retirer lors d’une initiative municipale.<sup>(7)</sup>
 
 <sup>2</sup> Dans le cas d’une initiative, la liste peut contenir un bref exposé des motifs.
 
@@ -923,7 +946,7 @@ La procédure relative au référendum obligatoire ou facultatif, ainsi qu’à 
 
 - a)  être établies sous forme de listes ou de cartes pouvant contenir un minimum de 5 signatures;
 - b)  porter en tête, de manière précise et apparente, l’objet du référendum ou de l’initiative, ainsi que l’avis stipulant que celui qui appose une autre signature que la sienne ou plus d’une signature est passible d’une amende administrative pouvant s’élever à 100 francs et que les signatures obtenues par un procédé réprimé par la loi doivent être annulées;
-- c)  permettre à chaque signataire d’inscrire : 1° son nom, 2° son prénom usuel, 3° sa date de naissance complète, 4° son canton d’origine, ou sa nationalité, 5° son adresse complète (rue, numéro, numéro postal et localité), 6° sa signature.<sup>(46)</sup>
+- c)  permettre à chaque signataire d’inscrire : 1°  son nom, 2°  son prénom usuel, 3°  sa date de naissance complète, 4°  son canton d’origine, ou sa nationalité, 5°  son adresse complète (rue, numéro, numéro postal et localité), 6°  sa signature.<sup>(46)</sup>
 
 <sup>2</sup> Les mentions stipulées à l’alinéa 1, lettre c, doivent être apposées personnellement et à la main par l’intéressé.<sup>(46)</sup>
 
@@ -1295,12 +1318,10 @@ Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de
 
 ##### Art. 149 Listes <a id="art-149"></a>
 
-<sup>1</sup> Les listes doivent porter les noms de :
+Les listes doivent porter les noms de :
 
 - a)  15 candidats au moins pour l’élection du Grand Conseil;
 - b)  2 candidats au moins pour l’élection des conseillers municipaux.<sup>(9)</sup>
-
-<sup>2</sup> Elles sont pourvues d’un numéro d’ordre selon la date de leur dépôt.
 
 ##### Art. 150 Option <a id="art-150"></a>
 
@@ -1484,13 +1505,13 @@ Si l’examen du recours nécessite un nouveau dépouillement, l’ouverture des
 
 ##### Art. 183 Dispositions générales <a id="art-183"></a>
 
-Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal suisse, du 21 décembre 1937, quiconque :<sup>(38)</sup> a)  concernant l’exercice du droit de vote : 1° se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur, 2° biffe frauduleusement le nom d’un électeur sur les registres électoraux,<sup>(9)</sup> 3° obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il connaît la fausseté, 4° valide sans droit un bulletin électronique,<sup>(38)</sup> 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité, 6° vote plus d’une fois dans une même opération électorale;
+Est passible de l'amende, s'il n'y a pas lieu à application des dispositions du code pénal suisse, du 21 décembre 1937, quiconque :<sup>(38)</sup> a)  concernant l’exercice du droit de vote : 1°  se présente sous une fausse identité ou atteste faussement de l’identité d’un autre électeur, 2°  biffe frauduleusement le nom d’un électeur sur les registres électoraux,<sup>(9)</sup> 3°  obtient ou tente d’obtenir l’inscription d’un électeur sur les registres électoraux ou sa radiation de ces registres par la production de pièces ou par l’allégation de faits dont il connaît la fausseté, 4°  valide sans droit un bulletin électronique,<sup>(38)</sup> 5°  signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire lui-même pour cause d’infirmité, 6°  vote plus d’une fois dans une même opération électorale;
 
 - b) <sup>(9)</sup>
-- c)  concernant le bulletin : 1° reproduit sans droit ou contrefait un bulletin, 2° distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait, 3° détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne,<sup>(9)</sup> 4° distribue des bulletins de vote dans les locaux de vote, 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
-- d)  concernant diverses opérations : 1° renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique,<sup>(38)</sup>
+- c)  concernant le bulletin : 1°  reproduit sans droit ou contrefait un bulletin, 2°  distribue ou fait distribuer un bulletin reproduit sans droit ou contrefait, 3°  détourne ou soustrait des bulletins ou en ajoute aux bulletins extraits de l’urne,<sup>(9)</sup> 4°  distribue des bulletins de vote dans les locaux de vote, 5°  modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
+- d)  concernant diverses opérations : 1°  renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique contenant des données relatives au vote électronique,<sup>(38)</sup>
 
-2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote,<sup>(38)</sup> 3° procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative, 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords, 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une initiative.<sup>(9)</sup>
+2°  détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques, registres ou pièces destinés à établir le résultat du vote,<sup>(38)</sup> 3°  procède ou fait procéder, moyennant rétribution, à la quête de signatures en matière de référendum ou d’initiative, 4°  participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords, 5°  falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise de position, d’une liste de candidats, d’un référendum ou d’une initiative.<sup>(9)</sup>
 
 ##### Art. 184 Jurés électoraux <a id="art-184"></a>
 
@@ -1519,6 +1540,16 @@ La complicité est punissable.<sup>(33)</sup>
 <sup>3</sup> De plus, si l’infraction émane d’un parti politique, association ou groupement, la participation de l’Etat aux frais électoraux n’est pas due.
 
 <sup>4</sup> Les décisions définitives infligeant une amende administrative en application de la présente loi sont assimilées à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
+
+##### Art. 187A<sup>(86)</sup> Dossier non conforme <a id="art-187a"></a>
+
+<sup>1</sup> Tout contrevenant aux articles 29A, 29B, 29C et 29E est passible d’une amende administrative d’au maximum 60 000 francs.
+
+<sup>2</sup> En cas de récidive, l’amende est au minimum de 5 000 francs.
+
+<sup>3</sup> Les amendes peuvent être infligées tant à des personnes morales qu’à des personnes physiques.
+
+<sup>4</sup> Les décisions définitives infligeant une amende administrative en application de la présente loi sont assimilées à des jugements exécutoires au sens de l’article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889.
 
 #### Titre IV<sup>(46)</sup> Dispositions finales et transitoires
 
@@ -1574,6 +1605,12 @@ Jusqu'à l'adoption du vote électronique au niveau fédéral en tant que mode o
 
 <sup>8</sup> Les modifications relatives à la fonction des conciliateurs et des conciliateurs-assesseurs du Tribunal des prud’hommes apportées par la loi précitée ne sont pas applicables aux conciliateurs et aux conciliateursassesseurs en activité lors de son entrée en vigueur.<sup>(73)</sup>
 
+#### Modifications du 14 octobre 2022
+
+<sup>9</sup> Les modifications découlant de la loi n° 12215 du 14 octobre 2022 s’appliquent aux partis politiques, associations ou groupements visés à l’article 29A dès l’année comptable suivant celle de l’entrée en vigueur de la loi précitée.<sup>(86)</sup>
+
+<sup>10</sup> Les modifications découlant de la loi n° 12215 du 14 octobre 2022 s’appliquent aux partis politiques, associations ou groupements visés à l’article 29B dès la votation dont la date a été fixée après l’entrée en vigueur de la loi précitée.<sup>(86)</sup>
+
 #### Date Entrée en RSG Intitulé d'adoption vigueur A 5 05 L sur l’exercice des droits 15.10.1982 01.07.1983 politiques 
 
 - a. approuvée par le Conseil fédéral le 17.03.1993
@@ -1614,8 +1651,12 @@ Modifications :
 | 31. n. : § 7, 141, 142, 143 | 10.06.2005 26.01.2006 |
 | 32. n.t. : 3 | 27.01.2006 25.03.2006 |
 | 33. n.t. : 183 phr. 1, 184/1, 185/1, 186; a. : 187 | 17.11.2006 27.01.2007 |
-| 34. n.t. : rectification selon 7C/1, B 2 05 (14/2, 18/2, 20, 31/2c, 32, 34 (note), 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e) | 20.02.2007 20.02.2007 |
+| 34. n.t. : rectification selon 7C/1, B 2 05 (14/2, 18/2, 20, 31/2c, 32, 34 (note), | 20.02.2007 20.02.2007 |
+
+34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3, 79/1, 123/1, 123/5, 124/b, 126/1, 134/a, 134/e)
+
 | 35. n. : (d. : 53/2-3 >> 53/4-5) 53/2, 53/3; n.t. : 53/1 | 14.06.2007 28.08.2007 |
+|---|---|
 | 36. n.t. : 119/1 | 30.11.2007 29.01.2008 |
 | 37. n.t. : 106/1 | 24.01.2008 01.07.2008 |
 | 38. n. : 50/2, 60, 62/3, 65A, chap. XIA du titre I, 75A, 75B, 75C, 183/a 4°, 189A; n.t. : 39, 56/a, 57, 61, 62 (note), 62/2, 64, 66, 67/3, 67/4, 73/1, 74, 79/1, 94/1, 94/2, 181, 183 phr. 1, 183/d 1°, 183/d 2°, titre V, 192; a. : 73/3 | 27.08.2009 01.01.2010 |
@@ -1653,14 +1694,8 @@ Modifications :
 | 70. n. : (d. : 53/2-3 >> 53/3-4) 53/2 | 29.01.2016 30.03.2016 |
 | 71. n. : (d. : 85A/3-4 >> 85A/4-5) 85A/3; n.t. : 85A/1, 85A/2 | 01.09.2016 05.11.2016 |
 | 72. n. : 14, 56/d, 60A, 60B, 60C, 60D, 164/5, 193/6; n.t. : 3°cons., 4°cons., 4/2, 4/3, 13/2, 17/2, 24/4 phr. 1, 24/5 phr. 1, 52, 54, 60, 62/4, 89/4, 100A/2, 192; a. : 188/2 (d. : 188/3 >> 188/2) | 04.11.2016 14.01.2017 |
-| 73. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 123/4, 127A, 193/7, 193/8; | 25.11.2016 28.01.2017 |
-
-n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140;
-
-- a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138
-
+| 73. n. : 116A/3, (d. : 123/4-5 >> 123/5-6) 123/4, 127A, 193/7, 193/8; n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122, 123/2, 139, 140; a. : sous-notes du paragraphe 6 de la section 2 du chap. II du titre II, 130, 131, 132, 133, 134, 135, 136, 137, 138 | 25.11.2016 28.01.2017 |
 | 74. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3, 89/4; n.t. : 89/1 | 01.03.2018 28.04.2018 |
-|---|---|
 | 75. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 04.09.2018 04.09.2018 |
 | 76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. : 94/2-3 >> 94/3-4) 94/2 | 31.01.2019 09.02.2019 |
 | 77. n.t. : rectification selon 7C/1, B 2 05 (45/3) | 14.05.2019 14.05.2019 |
@@ -1672,3 +1707,5 @@ n.t. : 115, paragraphe 6 de la section 2 du chap. II du titre II, 120, 121, 122,
 | 83. n.t. : 100/1 phr. 2 | 09.12.2021 12.02.2022 |
 | 84. n. : 58/5, 58/6; n.t. : 57, 58 (note), 58/1, 58/2 | 28.01.2022 02.04.2022 |
 | 85. n. : 116A/4 | 20.05.2022 20.08.2022 |
+| 86. n. : 29B, 29C, 29D, 29E, 29F, 187A, 193/9, 193/10; n.t. : 28, 29A, 83C/1 | 14.10.2022 10.12.2022 |
+| 87. n.t. : 24/2; a. : 149/2 | 14.10.2022 10.12.2022 |
