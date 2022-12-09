@@ -4,7 +4,7 @@ nr: "C 1 30"
 title: "Loi sur l'université"
 short: "LU"
 link: "https://www.lexfind.ch/fe/de/tol/30877"
-version_date: "2019-06-08"
+version_date: "2022-12-10"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -159,6 +159,10 @@ L’expression des vues et intérêts des membres de la communauté universitair
 <sup>1</sup> L’enseignement est dispensé selon les modalités prévues par les règlements d’études.
 
 <sup>2</sup> L’université confère les titres de bachelor (baccalauréat universitaire), master (maîtrise universitaire) et doctorat. Elle peut créer d’autres titres, décerner des attestations ou délivrer des titres conjoints avec d’autres hautes écoles.<sup>(6)</sup>
+
+### Art. 18A<sup>(11)</sup> Egalité de traitement aux examens <a id="art-18a"></a>
+
+L’université fixe des modalités d’examens qui garantissent un traitement équitable des étudiantes et étudiants. Dans la mesure du possible, l’évaluation des examens écrits est anonymisée.
 
 ### Art. 19 Services à la communauté universitaire <a id="art-19"></a>
 
@@ -560,3 +564,20 @@ La loi sur l’université, du 26 mai 1973, est abrogée sous réserve de l’ar
 ### Art. 50 Entrée en vigueur <a id="art-50"></a>
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
+
+### Date Entrée en RSG Intitulé d'adoption vigueur 
+
+| C 1 30     L sur l’université | 13.06.2008 17.03.2009 |
+|---|---|
+| Modifications : |  |
+| 1. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 13/2, 38/2, 38/3) | 31.08.2010 31.08.2010 |
+| 2. n.t. : rectification selon 7C/1, B 2 05 (43/2) | 01.01.2011 01.01.2011 |
+| 3. n. : 23/5; n.t. : 21/3; a. : 21/4, 23/4d | 04.10.2013 01.01.2014 |
+| 4. n.t. : 12/1, 13/2, 38/2 | 17.09.2015 01.01.2016 |
+| 5. n.t. : 17 | 01.09.2016 05.11.2016 |
+| 6. n. : 6/2, (d. : 16/2-7 >> 16/3-8) 16/2, 29/t, 35/7, (d. : 40/4 >> 40/5) 40/4, 43/3, 43/4; n.t. : 12/1, 12/2, 13/2, 18/2, 20/1 phr. 1, 21/1, 21/2, 22, 23/2, 23/4, 24/5, 25, 27/4, 29/f, 29/h, 34/2, 34/3b, 35/2, 36/1, 40/2, 40/3b, 40/3c; a. : 34/3d, 34/3e (d. : 34/3f-g >> 34/3d-e), 40/3d, 40/3e | 07.04.2017 29.07.2017 |
+| 7. n. : 27/5, 36A | 22.09.2017 01.05.2018 |
+| 8. n.t. : 27/5, 36A | 23.11.2018 26.01.2019 |
+| 9. n.t. : rectification selon 7C/1, B 2 05 (48) | 18.02.2019 18.02.2019 |
+| 10. n. : 43/5, 43/6, 43/7 | 10.04.2019 08.06.2019 |
+| 11. n. : 18A | 14.10.2022 10.12.2022 |
