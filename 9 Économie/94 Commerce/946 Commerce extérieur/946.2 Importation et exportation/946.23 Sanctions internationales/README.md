@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [946.231.127.6](946.231.127.6%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20populaire%20d%C3%A9mocratique%20de%20Cor%C3%A9e.md) | Ordonnance du 18 mai 2016 instituant des mesures à l'encontre de la République populaire démocratique de Corée |  | 2016-05-18 | 2022-01-01 ([RO 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.138.1](946.231.138.1%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Guin%C3%A9e.md) | Ordonnance du 24 février 2010 instituant des mesures à l'encontre de la Guinée |  | 2010-02-25 | 2022-01-01 ([RO 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.138.3](946.231.138.3%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Guin%C3%A9e-Bissau.md) | Ordonnance du 1<sup>er</sup> juin 2012 instituant des mesures à l'encontre de la Guinée-Bissau |  | 2012-06-02 | 2022-01-01 ([RO 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
+| [946.231.139.4](946.231.139.4%20Ordonnance%20instituant%20des%20mesures%20concernant%20Ha%C3%AFti.md) | Ordonnance du 16 décembre 2022 instituant des mesures concernant Haïti |  | 2022-12-16 | 2022-12-16 ([RO 2022 823](https://fedlex.data.admin.ch/eli/oc/2022/823)) |
 | [946.231.143.6](946.231.143.6%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20R%C3%A9publique%20islamique%20d%27Iran.md) | Ordonnance du 11 novembre 2015 instituant des mesures à l'encontre de la République islamique d'Iran |  | 2016-01-17 | 2022-08-03 ([RO 2022 435](https://fedlex.data.admin.ch/eli/oc/2022/435)) |
 | [946.231.148.9](946.231.148.9%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27%C3%A9gard%20du%20Liban.md) | Ordonnance du 1<sup>er</sup> novembre 2006 instituant des mesures à l'égard du Liban |  | 2006-11-02 | 2022-01-01 ([RO 2021 589](https://fedlex.data.admin.ch/eli/oc/2021/589)) |
 | [946.231.149.82](946.231.149.82%20Ordonnance%20instituant%20des%20mesures%20%C3%A0%20l%27encontre%20de%20la%20Libye.md) | Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye |  | 2011-03-31 | 2022-01-14 ([RO 2022 6](https://fedlex.data.admin.ch/eli/oc/2022/6)) |
