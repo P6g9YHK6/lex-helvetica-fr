@@ -8,8 +8,8 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2021-08-31 |
-| [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20de%20la%20police%20%28ROPol%29.md) | Règlement sur l’organisation de la police | ROPol | 2008-10-01 | 2021-08-31 |
+| [F 1 05](F%201%2005%20Loi%20sur%20la%20police%20%28LPol%29.md) | Loi sur la police | LPol | 2005-02-05 | 2022-12-24 |
+| [F 1 05.01](F%201%2005.01%20R%C3%A8glement%20sur%20l%E2%80%99organisation%20de%20la%20police%20%28ROPol%29.md) | Règlement sur l’organisation de la police | ROPol | 2008-10-01 | 2022-12-24 |
 | [F 1 05.07](F%201%2005.07%20R%C3%A8glement%20g%C3%A9n%C3%A9ral%20sur%20le%20personnel%20de%20la%20police%20%28RGPPol%29.md) | Règlement général sur le personnel de la police | RGPPol | 2016-05-01 | 2021-08-31 |
 | [F 1 05.08](F%201%2005.08%20R%C3%A8glement%20sur%20l%27organe%20de%20m%C3%A9diation%20de%20la%20police%20%28RM%C3%A9dPol%29.md) | Règlement sur l'organe de médiation de la police | RMédPol | 2016-05-01 | 2021-08-31 |
 | [F 1 05.15](F%201%2005.15%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20et%20frais%20des%20services%20de%20police%20%28REmPol%29.md) | Règlement sur les émoluments et frais des services de police | REmPol | 2002-06-27 | 2021-08-31 |
