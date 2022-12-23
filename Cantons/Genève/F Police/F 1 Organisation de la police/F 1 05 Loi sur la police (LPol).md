@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2021-08-31"
+version_date: "2022-12-24"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -28,14 +28,16 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> En tout temps, le personnel de la police donne l’exemple de l’honneur, de l’impartialité, de la dignité et du respect des personnes et des biens. Il manifeste envers ses interlocuteurs le respect et l’écoute qu’il est également en droit d’attendre de leur part.
 
-<sup>3</sup> Sauf dispositions légales contraires, la police est chargée des missions suivantes :
+<sup>3</sup> L’action policière comprend l’activité de police administrative et de sécurité, ainsi que l’activité de police judiciaire, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : code de procédure pénale; CPP), d’autre part.<sup>(7)</sup>
+
+<sup>4</sup> Sauf dispositions légales contraires, la police est chargée des missions suivantes :
 
 - a)  assurer l’ordre, la sécurité et la tranquillité publics;
 - b)  prévenir la commission d’infractions et veiller au respect des lois, en particulier selon les priorités émises conjointement par le Conseil d’Etat et le Ministère public;
 - c)  exercer la police judiciaire;
 - d)  exécuter les décisions des autorités judiciaires et administratives;
 - e)  coordonner les préparatifs et la conduite opérationnelle en cas de situation exceptionnelle en vue de protéger la population, les infrastructures et les conditions d’existence;
-- f)   exercer les actes de police administrative qui ne sont pas dévolus à d’autres autorités.
+- f)   exercer les actes de police administrative qui ne sont pas dévolus à d’autres autorités.<sup>(7)</sup>
 
 ### Section 2 Subordination, organisation générale, équipement
 
@@ -45,101 +47,80 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> Elle est soumise à la surveillance et aux instructions du Ministère public dans l’exercice des activités de police judiciaire, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : code de procédure pénale; CPP).
 
-#### Art. 3 Conseil consultatif de sécurité <a id="art-3"></a>
+#### Art. 3<sup>(7)</sup> Priorité du service à la population <a id="art-3"></a>
 
-<sup>1</sup> Au début de chaque législature, le Conseil d’Etat nomme, sur proposition du chef du département, un conseil consultatif de sécurité composé de 11 à 15 membres reconnus pour leurs compétences et leur représentativité de la société civile.
+La police est en tout temps organisée et le personnel de police attribué de façon à assurer de façon prioritaire une présence effective et une action au service de la population.
 
-<sup>2</sup> Le conseil consultatif de sécurité est notamment investi des tâches suivantes :
+#### Art. 4<sup>(7)</sup> Organisation et hiérarchie <a id="art-4"></a>
 
-- a)  observer les évolutions sociétales et leurs conséquences sur la sécurité;
-- b)  identifier les attentes et les besoins de la population;
-- c)  contribuer, par son analyse et son engagement, au renforcement des actions de prévention de la criminalité;
-- d)  faire part de recommandations sur l’orientation stratégique de l’action de la police, sur ses développements et adaptations.
+<sup>1</sup> La hiérarchie policière est pyramidale.
 
-<sup>3</sup> Le conseil consultatif de sécurité fait rapport au Conseil d’Etat.
+<sup>2</sup> La police est dirigée par une commandante ou un commandant de la police, nommé par le Conseil d’Etat.
 
-<sup>4</sup> Le fonctionnement du conseil consultatif de sécurité et les moyens mis à sa disposition font l’objet d’un règlement du Conseil d’Etat.
+#### Art. 5<sup>(7)</sup> Equipement <a id="art-5"></a>
 
-#### Art. 4 Organisation militaire <a id="art-4"></a>
-
-<sup>1</sup> La police est organisée militairement.
-
-<sup>2</sup> Elle est dirigée par un commandant de la police (ci-après : commandant) nommé par le Conseil d’Etat.
-
-#### Art. 5 Equipement <a id="art-5"></a>
-
-Les membres du personnel de la police sont armés et équipés aux frais de l’Etat.
+Les membres du personnel de la police sont équipés et, cas échéant, armés, aux frais de l’Etat.
 
 ### Section 3 Organisation structurelle
 
-#### Art. 6 Composition de la police <a id="art-6"></a>
+#### Art. 6<sup>(7)</sup> Composition de la police <a id="art-6"></a>
 
-La police comprend :
+<sup>1</sup> La police, dirigée par une commandante ou un commandant, est formée des deux corps suivants :
 
-- a)  les services d’appui que sont : 1° la direction des services d’état-major, 2° la direction de la stratégie, 3° la direction des ressources humaines, 4° la direction du support et de la logistique, 5° la direction des finances;
-- b)  les services opérationnels que sont : 6° la direction des opérations, 7° police-secours, 8° la police judiciaire, 9° la police de proximité,
+- a)  la gendarmerie; et
+- b)  la police judiciaire.
 
-10° la police internationale, 11° la police routière;
+<sup>2</sup> Les services d’appuis, placés sous l'autorité du chef d'état-major, facilitent l’action de la police et sont composés de :
 
-- c)  les commissaires de police.
+- a)  la direction des services d'état-major;
+- b)  la direction de la stratégie;
+- c)  la direction des ressources humaines;
+- d)  la direction du support et de la logistique;
+- e)  la direction des finances.
 
-#### Art. 7 Tâches communes <a id="art-7"></a>
+<sup>3</sup> Les commissaires de police forment un service transversal.
 
-Tous les services opérationnels :
+<sup>4</sup> L’état-major appuie la commandante ou le commandant dans la conduite de l’action de la police.
+
+#### Art. 7<sup>(7)</sup> Commandement <a id="art-7"></a>
+
+La commandante ou le commandant dispose d’un état-major composé des cheffes ou des chefs de la gendarmerie et de la police judiciaire, ainsi que d’une représentante ou d’un représentant des services d’appui.
+
+#### Art. 8<sup>(7)</sup> Tâches communes <a id="art-8"></a>
+
+Toutes les policières et tous les policiers :
 
 - a)  agissent de leur propre initiative ou sur réquisition du Ministère public (art. 2, al. 2);
 - b)  interviennent en cas de flagrant délit;
 - c)  assurent le traitement judiciaire des infractions.
 
-#### Art. 8 Direction des opérations <a id="art-8"></a>
+#### Art. 9<sup>(7)</sup> Policières et policiers <a id="art-9"></a>
 
-La direction des opérations :
+Est policière ou policier au sens de la présente loi le détenteur d’un brevet fédéral de policier, habilité à assumer l’entier des prérogatives définies à l’article 1, alinéa 3, de la présente loi.
 
-- a)  collecte, exploite et diffuse le renseignement;
-- b)  planifie et dirige les opérations de police impliquant plusieurs services ou concernant les événements majeurs; elle peut à cet effet disposer de l’ensemble des services de police;
-- c)  assure des missions et interventions ponctuelles de prévention des infractions et de maintien de l’ordre et de la sécurité publics; elle engage en outre la force d’appui opérationnel des autres services de la police.
+#### Art. 10<sup>(7)</sup> Gendarmerie <a id="art-10"></a>
 
-#### Art. 9 Police-secours <a id="art-9"></a>
+<sup>1</sup> La gendarmerie assure auprès de la population une présence effective et préventive, et assume les prérogatives répressives prévues par la loi, notamment dans les domaines de la circulation, du secours d’urgence et de la proximité.
 
-<sup>1</sup> Police-secours assure en tout temps et en tout lieu les interventions d’urgence nécessaires pour garantir la sécurité publique et pourvoir à la protection des personnes et des biens.
+<sup>2</sup> Elle assure en outre la sécurité des personnes, des biens et des lieux en lien avec les activités diplomatiques, consulaires et plus généralement internationales de Genève, ainsi que celle du site aéroportuaire.
 
-<sup>2</sup> Par sa présence visible, police-secours assure en outre une action permanente de prévention des infractions.
+<sup>3</sup> Les postes de police concrétisent l’ancrage territorial de la gendarmerie.
 
-#### Art. 10 Police judiciaire <a id="art-10"></a>
+<sup>4</sup> Les gendarmes accomplissent en principe leurs missions en uniforme.
 
-<sup>1</sup> La police judiciaire élucide les crimes et délits qui, en raison de leur gravité ou de leur complexité, nécessitent un travail d’enquête approfondi.
+#### Art. 11<sup>(7)</sup> Police judiciaire <a id="art-11"></a>
+
+<sup>1</sup> La police judiciaire élucide notamment les crimes et délits qui, en raison de leur gravité, de leur récurrence ou de leur complexité, nécessitent un travail d’enquête approfondi.
 
 <sup>2</sup> A cet effet, la police judiciaire recourt notamment à la recherche et à l’analyse du renseignement opérationnel.
 
-<sup>3</sup> La police judiciaire contribue en outre au maintien de l’ordre public dans des domaines spécifiques et traite les affaires transmises par les autres services de la police.
+<sup>3</sup> Les inspectrices et inspecteurs de la police judiciaire accomplissent leurs missions en tenue civile.
 
-#### Art. 11 Police de proximité <a id="art-11"></a>
+#### Art. 12<sup>(7)</sup> Commissaires de police <a id="art-12"></a>
 
-<sup>1</sup> Par sa visibilité et ses partenariats durables avec la population et l’ensemble des institutions publiques et privées, notamment les communes, la police de proximité assure la prévention de la criminalité, selon les spécificités sociétales de chacun des secteurs dans lesquels elle est déployée.
+Les commissaires de police sont notamment chargés de la réponse d’urgence et de la prise de décisions en matière d’événements concernant la police, ainsi qu’en matière de procédure pénale et administrative. Ils exécutent des tâches de police judiciaire.
 
-<sup>2</sup> La police de proximité contribue à la cohésion sociale et procède par une approche de résolution de problèmes. Elle assure en outre la récolte du renseignement.
-
-<sup>3</sup> Les postes de police concrétisent l’ancrage territorial de la police de proximité.
-
-#### Art. 12 Police internationale <a id="art-12"></a>
-
-<sup>1</sup> La police internationale assure la sécurité des personnes, des biens et des lieux en lien avec les activités diplomatiques, consulaires et plus généralement internationales de Genève, ainsi que celle du site aéroportuaire.
-
-<sup>2</sup> La police internationale accomplit les missions qui lui sont déléguées par la Confédération dans certains domaines de spécialisation, notamment en matière de migration.
-
-#### Art. 13 Police routière <a id="art-13"></a>
-
-<sup>1</sup> La police routière assure la sécurité des usagers des voies de circulation, surveille le trafic, et contribue à la fluidité de celui-ci.
-
-<sup>2</sup> La police routière mène des actions de prévention et de dissuasion.
-
-#### Art. 14 Commissaires de police <a id="art-14"></a>
-
-Les commissaires de police sont chargés de la réponse d’urgence et de la prise de décisions en matière d’événements concernant la police, ainsi qu’en matière de procédure pénale et administrative.
-
-#### Art. 15 Personnel en uniforme <a id="art-15"></a>
-
-Police-secours, la police de proximité, la police internationale et la police routière constituent des services de gendarmerie dont le personnel, sauf dispositions contraires, porte l’uniforme.
+#### [Art. 13, 14, 15]<sup>(7)</sup>
 
 ### Section 4 Organisation territoriale
 
@@ -167,21 +148,23 @@ Le département veille au développement de collaborations avec le réseau natio
 
 <sup>1</sup> La police comprend 3 catégories de personnel :
 
-- a)  les policiers;
-- b)  les assistants de sécurité publique;
-- c)  le personnel administratif.
+- a)  les gendarmes;
+- b)  les inspectrices et inspecteurs de la police judiciaire;
+- c)  le personnel non policier, y compris les agentes et agents de sécurité publique.<sup>(7)</sup>
 
-<sup>2</sup> Le Conseil d'Etat fixe, en fonction des bassins de populations concernés, les effectifs nécessaires aux services opérationnels pour accomplir leurs missions respectives, telles qu'elles résultent de la présente loi.
+<sup>2</sup> Le Conseil d’Etat fixe, en fonction des bassins de population concernés, les effectifs policiers nécessaires pour que la police accomplisse ses missions telles qu’elles résultent de la présente loi.<sup>(7)</sup>
 
 <sup>3</sup> Le statut des assistants de sécurité publique ainsi que du personnel administratif doté de pouvoirs d’autorité fait l’objet d’un règlement du Conseil d’Etat.
 
 <sup>4</sup> A titre exceptionnel et pour une durée limitée, la police peut conclure des contrats de mandat auprès d'entreprises spécialisées pour effectuer des tâches spécifiques ou techniques.
 
-#### Art. 20 Commission du personnel <a id="art-20"></a>
+#### Art. 20 Dialogue social<sup>(7)</sup> <a id="art-20"></a>
 
 <sup>1</sup> Il est institué une commission du personnel dont les membres représentent équitablement les intérêts de l’ensemble de celui-ci.
 
 <sup>2</sup> Le Conseil d’Etat fixe le nombre des membres de la commission, les modalités de l’élection à celle-ci et son mode de fonctionnement.
+
+<sup>3</sup> Le Conseil d’Etat et les organisations représentatives des membres du personnel de la police se rencontrent au minimum chaque trimestre lors de séances paritaires.<sup>(7)</sup>
 
 ### Section 2 Obligations particulières
 
@@ -191,11 +174,7 @@ Le département veille au développement de collaborations avec le réseau natio
 
 <sup>2</sup> En cas de nécessité, le département peut momentanément suspendre tous les congés et jours de repos.
 
-#### Art. 22 Port de l’uniforme <a id="art-22"></a>
-
-<sup>1</sup> Sauf dispositions contraires, le port intégral de l’uniforme par le personnel de la police qui en est équipé (art. 15) est obligatoire dès la prise de service.
-
-<sup>2</sup> Le port abusif de l’uniforme ou d’un accessoire de l’équipement est interdit.
+#### Art. 22<sup>(7)</sup> <a id="art-22"></a>
 
 #### Art. 23 Activité hors service <a id="art-23"></a>
 
@@ -205,7 +184,7 @@ Le département veille au développement de collaborations avec le réseau natio
 
 #### Art. 24 Devoir de réserve et obligation de secret <a id="art-24"></a>
 
-<sup>1</sup> Le personnel de la police est tenu à un strict devoir de réserve.
+<sup>1</sup> Le personnel de la police est tenu au devoir de réserve.<sup>(7)</sup>
 
 <sup>2</sup> Il est tenu au secret pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions dans la mesure où la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, ou les instructions reçues ne lui permettent pas de les communiquer à autrui.
 
@@ -218,6 +197,8 @@ Le département veille au développement de collaborations avec le réseau natio
 <sup>6</sup> Le chef du département est l’autorité compétente pour lever le secret de fonction.
 
 <sup>7</sup> Dans ses rapports avec les autres autorités de poursuite pénale et avec les tribunaux, au sens des articles 12 et 13 du code de procédure pénale, le personnel de la police n’est pas tenu au secret de fonction.
+
+<sup>8</sup> Sous réserve de l’alinéa 7, le Conseil d’Etat et son administration n’ont aucun accès aux données et au contenu des dossiers en lien avec l’activité de police judiciaire.<sup>(7)</sup>
 
 #### Art. 25 Taux d’occupation minimum <a id="art-25"></a>
 
@@ -251,7 +232,7 @@ Le département fixe les conditions d’entrée dans la police.
 
 #### Art. 31 Formation et développement personnel <a id="art-31"></a>
 
-<sup>1</sup> Une école de formation est organisée pour les candidats aux fonctions de policier et d’assistant de sécurité publique.
+<sup>1</sup> Une école de formation cantonale est organisée dans le canton de Genève, par la police, pour les candidats, d’une part, aux fonctions de gendarme et, d’autre part, à la fonction d’inspectrice ou d’inspecteur de la police judiciaire. Un tronc commun de formation peut être prévu.<sup>(7)</sup>
 
 <sup>2</sup> A ses débuts, le candidat prend l’engagement écrit de servir dans la police durant 3 ans au moins dès sa nomination. S’il démissionne ou si, par sa faute, les rapports de service prennent fin avant l’expiration de ce délai, il est tenu de rembourser, sauf circonstances particulières, une partie des frais que sa formation a occasionnés à l’Etat, proportionnée à la durée du temps de service.
 
@@ -273,9 +254,11 @@ Les policiers, les assistants de sécurité publique et les membres du personnel
 
 <sup>3</sup> Pour les policiers, le premier grade correspond aux appellations respectives d’inspecteur dans la police judiciaire et de gendarme dans les autres services.
 
-#### Art. 34 Affectation du personnel <a id="art-34"></a>
+#### Art. 34<sup>(7)</sup> Affectation du personnel <a id="art-34"></a>
 
-Le commandant, après consultation de la direction des ressources humaines, décide de l’affectation des membres du personnel selon les aptitudes de ceux-ci et les besoins de la police. Il tient également compte, dans la mesure du possible, des souhaits des personnes concernées.
+<sup>1</sup> L’état-major décide de l’affectation initiale des membres du personnel selon les aptitudes de ceux-ci et les besoins de la police. Il tient également compte, dans la mesure du possible, des souhaits des personnes concernées.
+
+<sup>2</sup> L’affectation dans un autre corps au sens de l’article 6, alinéa 1, de la présente loi ne peut se faire que sur demande ou avec l’accord des personnes concernées.
 
 ### Section 5 Citation et sanctions disciplinaires
 
@@ -301,7 +284,7 @@ Lorsqu’un membre de la police a accompli un acte exceptionnel de mérite, de b
 
 #### Art. 37 Compétence <a id="art-37"></a>
 
-<sup>1</sup> Le chef du service concerné, au sens de l’article 6, prononce le blâme; le commandant inflige les services hors tour.
+<sup>1</sup> La cheffe ou le chef du corps concerné prononce le blâme; la commandante ou le commandant inflige les services hors tour.<sup>(7)</sup>
 
 <sup>2</sup> Le chef du département est compétent pour prononcer la réduction de traitement pour une durée déterminée et la dégradation pour une durée déterminée; la révocation est prononcée par le Conseil d’Etat.
 
@@ -309,7 +292,7 @@ Lorsqu’un membre de la police a accompli un acte exceptionnel de mérite, de b
 
 <sup>1</sup> Le chef du département et le commandant peuvent en tout temps ordonner l’ouverture d’une enquête administrative. La personne intéressée en est immédiatement informée.
 
-<sup>2</sup> Lors de l’enquête, la personne concernée doit être entendue par le commandant ou par un chef de service, au sens de l’article 6, désigné par lui. Elle est invitée à se déterminer sur les faits qui lui sont reprochés et peut se faire assister d’une personne de son choix.
+<sup>2</sup> Lors de l’enquête, la personne concernée doit être entendue par la commandante ou le commandant, ou par sa cheffe ou son chef de corps. Elle est invitée à se déterminer sur les faits qui lui sont reprochés et peut se faire assister par la personne de son choix.<sup>(7)</sup>
 
 <sup>3</sup> A la fin de l’enquête, les résultats de celle-ci et la sanction envisagée sont communiqués à l’intéressé afin qu’il puisse faire valoir ses observations éventuelles.
 
@@ -574,6 +557,12 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 <sup>4</sup> Dès le 1<sup>er</sup> janvier 2019, à défaut de remplir les conditions posées à l’alinéa 2, les policiers et les assistants de sécurité publique de niveau 4 ne bénéficient d’aucun droit à la prise en charge de l’assurance-maladie ni au versement d’une indemnité.<sup>(3)</sup>
 
+### Modifications du 3 novembre 2022
+
+<sup>5</sup> Les modifications emportant une réorganisation de la police, soit les articles 4, 6, 7, 10, 19, alinéas 1 et 2, ainsi que la suppression des articles 13 à 15, sont mises en œuvre avec effet au 1<sup>er</sup> juin 2023 au plus tard.<sup>(7)</sup>
+
+<sup>6</sup> La modification liée au retour de la formation dans le canton de Genève, soit l’article 31, alinéa 1, doit être effective au 1<sup>er</sup> janvier 2025 au plus tard.<sup>(7)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur 
 
 F 1 05      L sur la police 09.09.2014 01.05.2016 Modifications et commentaire :
@@ -582,5 +571,9 @@ F 1 05      L sur la police 09.09.2014 01.05.2016 Modifications et commentaire :
 - 1. a. : 44 (Arrêt de la chambre 17.11.2016 17.11.2016 constitutionnelle de la Cour de justice ACST/11/2016)
 - 2. n. : 56/4, 56/5, 57/2, 57/3, 57/4; 24.11.2016 01.03.2017 n.t. : 56/1a, 56/3, 57/1 phr. 1, 57/1a, 58/1 phr. 1, 58/1a, 58/2, 58/3, 58/4, 58/5;
 - a. : 67/2
-
-3\. n. : 67/2, 67/3, 67/4 25.05.2018 28.07.2018 4. n.t. : rectification selon 7C/1, B 2 05 (2/1) 04.09.2018 04.09.2018 5. n.t. : rectification selon 7C/1, B 2 05 (2/1) 14.05.2019 14.05.2019 6. n.t. : rectification selon 7C/1, B 2 05 (2/1) 31.08.2021 31.08.2021
+- 3. n. : 67/2, 67/3, 67/4 25.05.2018 28.07.2018
+- 4. n.t. : rectification selon 7C/1, B 2 05 (2/1) 04.09.2018 04.09.2018
+- 5. n.t. : rectification selon 7C/1, B 2 05 (2/1) 14.05.2019 14.05.2019
+- 6. n.t. : rectification selon 7C/1, B 2 05 (2/1) 31.08.2021 31.08.2021
+- 7. n. : (d. : 1/3 >> 1/4) 1/3, 20/3, 24/8, 67/5, 03.11.2022 24.12.2022 67/6; n.t. : 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 19/1, 19/2, 20 (note), 24/1, 31/1, 34, 37/1, 38/2;
+- a. : 13, 14, 15, 22
