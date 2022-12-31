@@ -2,13 +2,14 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
+![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
 
 ## Actes
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
 | [631.1](631.1%20Loi%20sur%20les%20imp%C3%B4ts%20cantonaux%20directs%20%28LICD%29.md) | Loi sur les impôts cantonaux directs | LICD | 2001-01-01 | 2023-01-01 ([FR 2021_147](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7047/pdf_file)) |
+| [631.11](631.11%20Loi%20fixant%20le%20coefficient%20annuel%20des%20imp%C3%B4ts%20cantonaux%20directs%20de%20la%20p%C3%A9riode%20fiscale%202023.md) | Loi fixant le coefficient annuel des impôts cantonaux directs de la période fiscale 2023 |  | 2023-01-01 | 2023-01-01 |
 | [631.12](631.12%20Loi%20fixant%20le%20coefficient%20annuel%20des%20imp%C3%B4ts%20cantonaux%20directs%20de%20la%20p%C3%A9riode%20fiscale%202026.md) | Loi fixant le coefficient annuel des impôts cantonaux directs de la période fiscale 2026 |  | 2006-01-01 | 2022-01-01 ([FR 2021_141](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7033/pdf_file)) |
 | [631.13](631.13%20Ordonnance%20concernant%20l%27%C3%A9ch%C3%A9ance%20et%20la%20perception%20des%20cr%C3%A9ances%20fiscales.md) | Ordonnance concernant l'échéance et la perception des créances fiscales |  | 2001-01-01 | 2023-01-01 ([FR 2022_126](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8867/pdf_file)) |
 | [631.131](631.131%20Ordonnance%20DFIN%20relative%20%C3%A0%20la%20perception%20des%20cr%C3%A9ances%20fiscales.md) | Ordonnance DFIN relative à la perception des créances fiscales |  | 2006-01-01 | 2023-01-01 ([FR 2022_127](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8871/pdf_file)) |
