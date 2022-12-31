@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 233](https://img.shields.io/badge/Actes-233-A3261F)
+![Actes: 234](https://img.shields.io/badge/Actes-234-A3261F)
 
 ## Actes
 
@@ -166,6 +166,7 @@
 | [412.101.221.70](412.101.221.70%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20m%C3%A9canicienne%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 septembre 2011 sur la formation professionnelle initiale de mécanicienne en cycles/mécanicien en cycles avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.71](412.101.221.71%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20m%C3%A9canicienne%20en%20motocycles%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 5 septembre 2011 sur la formation professionnelle initiale de mécanicienne en motocycles de petite cylindrée et cycles/mécanicien en motocycles de petite cylindrée et cycles avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2018-01-01 ([RO 2017 7331](https://fedlex.data.admin.ch/eli/oc/2017/799)) |
 | [412.101.221.72](412.101.221.72%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20peintre%20en%20d%C3%A9cors%20de%20th%C3%A9%C3%A2tre%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 20 septembre 2011 sur la formation professionnelle initiale de peintre en décors de théâtre avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
+| [412.101.221.73](412.101.221.73%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%E2%80%99employ%C3%A9e%20de%20commerce-employ%C3%A9%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 16 août 2021 sur la formation professionnelle initiale d’employée de commerce / employé de commerce avec certificat fédéral de capacité (CFC) |  | 2023-01-01 | 2023-01-01 ([RO 2021 495](https://fedlex.data.admin.ch/eli/oc/2021/495)) |
 | [412.101.221.74](412.101.221.74%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20de%20projeteuse%20frigoriste-projeteur%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 15 avril 2020 sur la formation professionnelle initiale de projeteuse frigoriste / projeteur frigoriste avec certificat fédéral de capacité (CFC) |  | 2021-01-01 | 2021-01-01 ([RO 2020 1613](https://fedlex.data.admin.ch/eli/oc/2020/330)) |
 | [412.101.221.75](412.101.221.75%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27aide-monteuse%E2%80%A6%20%28AFP%29.md) | Ordonnance du SEFRI du 15 avril 2020 sur la formation professionnelle initiale d'aide-monteuse frigoriste / aide-monteur frigoriste avec attestation fédérale de formation professionnelle (AFP) |  | 2021-01-01 | 2021-01-01 ([RO 2020 1625](https://fedlex.data.admin.ch/eli/oc/2020/331)) |
 | [412.101.221.76](412.101.221.76%20Ordonnance%20du%20SEFRI%20sur%20la%20formation%20professionnelle%20initiale%20d%27horticultrice-horticulteur%20avec%E2%80%A6%20%28CFC%29.md) | Ordonnance du SEFRI du 31 octobre 2011 sur la formation professionnelle initiale d'horticultrice/horticulteur avec certificat fédéral de capacité (CFC) |  | 2012-01-01 | 2018-08-01 ([RO 2018 2759](https://fedlex.data.admin.ch/eli/oc/2018/408)) |
