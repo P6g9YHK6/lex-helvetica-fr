@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 27](https://img.shields.io/badge/Actes-27-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -11,7 +11,8 @@
 | [A 2 00](A%202%2000%20Constitution%20de%20la%20R%C3%A9publique%20et%20canton%20de%20Gen%C3%A8ve%20%28Cst-GE%29.md) | Constitution de la République et canton de Genève | Cst-GE | 2005-06-02 | 2021-03-27 |
 | [A 2 04](A%202%2004%20Loi-cadre%20sur%20la%20r%C3%A9partition%20des%20t%C3%A2ches%20entre%20les%20communes%20et%20le%20canton%20%28LRT%29.md) | Loi-cadre sur la répartition des tâches entre les communes et le canton | LRT | 2015-11-21 | 2015-11-21 |
 | [A 2 04.03](A%202%2004.03%20R%C3%A8glement%20sur%20le%20fonds%20de%20r%C3%A9gulation%20dans%20le%20cadre%20de%20la%20r%C3%A9forme%20de%20la%20r%C3%A9partition%20des%20t%C3%A2ches%E2%80%A6%20%28RFRRT%29.md) | Règlement sur le fonds de régulation dans le cadre de la réforme de la répartition des tâches entre les communes et le canton | RFRRT | 2016-08-31 | 2018-09-04 |
-| [A 2 05](A%202%2005%20Loi%20sur%20la%20r%C3%A9partition%20des%20t%C3%A2ches%20entre%20les%20communes%20et%20le%20canton%20%281er%20train%2C%20LRT-1%29.md) | Loi sur la répartition des tâches entre les communes et le canton (1er train) | LRT-1 | 2017-01-01 | 2021-03-27 |
+| [A 2 05](A%202%2005%20Loi%20sur%20la%20r%C3%A9partition%20des%20t%C3%A2ches%20entre%20les%20communes%20et%20le%20canton%20%281er%20train%2C%20LRT-1%29.md) | Loi sur la répartition des tâches entre les communes et le canton (1er train) | LRT-1 | 2017-01-01 | 2023-01-01 |
+| [A 2 05.03](A%202%2005.03%20R%C3%A8glement%20sur%20les%20prestations%20de%20soutien%20aux%20personnes%20%C3%A2g%C3%A9es%20d%C3%A9livr%C3%A9es%20par%E2%80%A6%20%281er%20train%2C%20RPSPA-LRT-1%29.md) | Règlement sur les prestations de soutien aux personnes âgées délivrées par les communes, en application de la loi sur la répartition des tâches entre les communes et le canton (1er train) | RPSPA-LRT-1 | 2023-01-01 | 2023-01-01 |
 | [A 2 06](A%202%2006%20Loi%20sur%20la%20r%C3%A9partition%20des%20t%C3%A2ches%20entre%20les%20communes%20et%20le%20canton%20en%20mati%C3%A8re%E2%80%A6%20%282e%20train%2C%20LRT-2%29.md) | Loi sur la répartition des tâches entre les communes et le canton en matière de culture (2e train) | LRT-2 | 2017-01-01 | 2019-05-14 |
 | [A 2 07](A%202%2007%20Loi%20sur%20la%20r%C3%A9partition%20des%20t%C3%A2ches%20entre%20les%20communes%20et%20le%20canton%20en%20mati%C3%A8re%20de%20sport%20%283e%20train%2C%20LRT-3%29.md) | Loi sur la répartition des tâches entre les communes et le canton en matière de sport (3e train) | LRT-3 | 2018-01-01 | 2019-05-14 |
 | [A 2 08](A%202%2008%20Loi%20sur%20l%E2%80%99information%20du%20public%2C%20l%E2%80%99acc%C3%A8s%20aux%20documents%20et%20la%20protection%20des%20donn%C3%A9es%E2%80%A6%20%28LIPAD%29.md) | Loi sur l’information du public, l’accès aux documents et la protection des données personnelles | LIPAD | 2002-03-01 | 2020-10-17 |

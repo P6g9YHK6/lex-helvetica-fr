@@ -4,7 +4,7 @@ nr: "D 3 18"
 title: "Loi relative à la perception et aux garanties des impôts des personnes physiques et des personnes morales"
 short: "LPGIP"
 link: "https://www.lexfind.ch/fe/de/tol/31808"
-version_date: "2021-01-01"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2009-01-01"
 source_format: "pdf"
@@ -273,9 +273,7 @@ Le solde du décompte final, en faveur de l'Etat, porte intérêt moratoire, s'i
 
 L’impôt à la source retenu et versé par le débiteur de la prestation imposable est imputé sans intérêts sur les impôts dus dans le cadre d’une taxation ordinaire ultérieure. Les règles prévues aux chapitres II et III du titre II s’appliquent.
 
-## Titre III Perception des autres impôts, rappels d'impôt, amendes, intérêts et frais 
-
-## Chapitre I Principes
+## Titre III Perception des autres impôts, rappels d'impôt, amendes, intérêts et frais Chapitre I Principes 
 
 ### Art. 21 Bases de la perception <a id="art-21"></a>
 
@@ -343,9 +341,7 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 <sup>3</sup> En ce qui concerne les amendes et les frais résultant de la procédure pénale, en cas de réclamation et de recours, l'intérêt commence à courir à l'expiration du délai de 30 jours à compter de la notification d’un prononcé rectificatif ou de l'entrée en force de la décision ou du jugement.
 
-## Titre IV Dispositions générales relatives à la perception
-
-## Chapitre I<sup>(7)</sup> Taux d’intérêt et montants de peu d’importance
+## Titre IV Dispositions générales relatives à la perception Chapitre I<sup>(7)</sup> Taux d’intérêt et montants de peu d’importance 
 
 ### Art. 28<sup>(7)</sup> Taux d’intérêt <a id="art-28"></a>
 
@@ -377,7 +373,7 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 <sup>1</sup> En cas de remboursement à des époux vivant en ménage commun, chaque conjoint est habilité à recevoir valablement ces montants dans la mesure où ils concernent des impôts perçus sur la base d'une taxation conjointe.
 
-<sup>2</sup> Lorsque des montants d'impôt perçus auprès de contribuables mariés, qui faisaient ménage commun, doivent être remboursés après leur divorce ou leur séparation en droit ou de fait, le remboursement est effectué par moitié à chacun d'eux. Les époux ou ex-époux peuvent toutefois présenter au département, dans le délai fixé par celui-ci, une convention signée par chacun d'eux prévoyant une clé de répartition différente.
+<sup>2</sup> Lorsque des montants d’impôts perçus auprès de contribuables mariés, qui faisaient ménage commun, doivent être remboursés après leur divorce ou leur séparation en droit ou de fait, le remboursement est effectué selon la part respective de chacun des époux dans le montant de l’impôt global, conformément aux critères qui s’appliquent à la responsabilité pour le paiement de l’impôt prévus à l’article 12 de la loi sur l’imposition des personnes physiques, du 27 septembre 2009. Si aucun impôt n’est dû, le remboursement est effectué à la personne qui s’est acquittée des acomptes. Les époux ou ex-époux peuvent toutefois présenter au département, dans le délai fixé par celui-ci, une convention signée par chacun d’eux prévoyant une clé de répartition différente.<sup>(10)</sup>
 
 <sup>3</sup> Dans le cas de transferts de crédit ou de compensation par le département, les alinéas 1 et 2 sont applicables par analogie.
 
@@ -495,7 +491,7 @@ Les autres impôts, rappels d’impôt, amendes, intérêts et frais sont perçu
 
 <sup>3</sup> S'il n'est pas fait opposition dans les 30 jours dès l'invitation, suite est donnée à la réquisition de radiation.
 
-<sup>4</sup> En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être retirée dès que l'impôt est acquitté, que des sûretés sont fournies ou qu'une décision ou un jugement entrés en force établit que la créance fiscale contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice <sup>(3)</sup> contre le refus du département de retirer son opposition, dans les 30 jours dès la notification de la décision.
+<sup>4</sup> En cas d'opposition, la radiation ne peut être opérée. L'opposition doit être retirée dès que l'impôt est acquitté, que des sûretés sont fournies ou qu'une décision ou un jugement entrés en force établit que la créance fiscale contestée n'est pas fondée. Un recours peut être interjeté à la chambre administrative de la Cour de justice<sup>(3)</sup> contre le refus du département de retirer son opposition, dans les 30 jours dès la notification de la décision.
 
 ### Art. 41<sup>(4)</sup> Hypothèque légale <a id="art-41"></a>
 
@@ -544,3 +540,4 @@ Modifications :
 - 7. n.t. : chap. I du titre IV, 28 12.10.2012 01.01.2013
 - 8. n.t. : rectification selon 7C/1, B 2 05 (3, 04.09.2018 04.09.2018 32/2)
 - 9. n.: (d. : 1/d >> 1/e) 1/d, chap. IV du 16.01.2020 01.01.2021 titre II, section 1 du chap. IV du titre II, 20A, 20B, section 2 du chap. IV du titre II, 20C, 20D, 20E, 20F, 20G, 32/7, 36/6, (d. : 37/2-7 >> 37/3-8) 37/2
+- 10. n.t. : 31/2 12.11.2021 01.01.2023
