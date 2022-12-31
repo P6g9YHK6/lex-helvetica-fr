@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [115.1](115.1%20Loi%20sur%20l%27exercice%20des%20droits%20politiques%20%28LEDP%29.md) | Loi sur l'exercice des droits politiques | LEDP | 2001-08-01 | 2021-12-01 ([FR 2021_107](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6833/pdf_file)) |
+| [115.1](115.1%20Loi%20sur%20l%27exercice%20des%20droits%20politiques%20%28LEDP%29.md) | Loi sur l'exercice des droits politiques | LEDP | 2001-08-01 | 2023-01-01 ([FR 2022_110](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8517/pdf_file)) |
 | [115.11](115.11%20R%C3%A8glement%20sur%20l%27exercice%20des%20droits%20politiques%20%28REDP%29.md) | Règlement sur l'exercice des droits politiques | REDP | 2001-08-01 | 2019-07-01 ([FR 2019_043](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5497/pdf_file)) |
 | [115.5](115.5%20Loi%20sur%20le%20financement%20de%20la%20politique%20%28LFiPol%29.md) | Loi sur le financement de la politique | LFiPol | 2021-01-01 | 2021-01-01 ([FR 2020_193](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6379/pdf_file)) |
 | [115.6](115.6%20Loi%20sur%20la%20participation%20de%20l%27Etat%20aux%20frais%20de%20campagne%20%C3%A9lectorale%20%28LPFC%29.md) | Loi sur la participation de l'Etat aux frais de campagne électorale | LPFC | 2001-11-01 | 2015-07-01 ([FR 2014_077](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4045/pdf_file)) |
