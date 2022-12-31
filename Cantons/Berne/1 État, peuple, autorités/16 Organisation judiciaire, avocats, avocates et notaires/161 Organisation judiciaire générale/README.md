@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [161.1](161.1%20Loi%20sur%20l%27organisation%20des%20autorit%C3%A9s%20judiciaires%20et%20du%20Minist%C3%A8re%20public%20%28LOJM%29.md) | Loi sur l'organisation des autorités judiciaires et du Ministère public | LOJM | 2006-07-01 | 2021-07-01 ([BE 21-018](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/3831/pdf_file)) |
+| [161.1](161.1%20Loi%20sur%20l%27organisation%20des%20autorit%C3%A9s%20judiciaires%20et%20du%20Minist%C3%A8re%20public%20%28LOJM%29.md) | Loi sur l'organisation des autorités judiciaires et du Ministère public | LOJM | 2006-07-01 | 2023-01-01 ([BE 22-098](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4285/pdf_file)) |
 | [161.11](161.11%20D%C3%A9cret%20sur%20l%27attribution%20des%20postes%20de%20juges%20et%20de%20procureurs%20et%20procureures%20%28DPJP%29.md) | Décret sur l'attribution des postes de juges et de procureurs et procureures | DPJP | 2001-01-01 | 2020-11-01 |
 | [161.111.1](161.111.1%20R%C3%A8glement%20de%20la%20Direction%20de%20la%20magistrature%20%28RDM%29.md) | Règlement de la Direction de la magistrature | RDM | 2011-01-01 | 2017-07-01 ([BE 17-005](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/2977/pdf_file)) |
 | [161.111.2](161.111.2%20R%C3%A8glement%20sur%20le%20pilotage%20des%20finances%20et%20des%20prestations%20de%20la%20justice%20%28RFinJ%29.md) | Règlement sur le pilotage des finances et des prestations de la justice | RFinJ | 2011-01-01 | 2011-01-01 |
