@@ -33,4 +33,4 @@
 | [416.108](416.108%20R%C3%A8glement%20concernant%20la%20valorisation%20de%20la%20recherche.md) | Règlement concernant la valorisation de la recherche |  | 2012-08-01 | 2012-08-01 |
 | [416.109](416.109%20Arr%C3%AAt%C3%A9%20fixant%20l%E2%80%99indemnisation%20des%20membres%20de%20la%20commission%20de%20l%E2%80%99Universit%C3%A9.md) | Arrêté fixant l’indemnisation des membres de la commission de l’Université |  | 2017-09-01 | 2017-09-01 |
 | [416.110](416.110%20R%C3%A8glement%20de%20la%20Commission%20de%20recours%20en%20mati%C3%A8re%20d%E2%80%99examens%20de%20l%E2%80%99Universit%C3%A9%20de%20Neuch%C3%A2tel.md) | Règlement de la Commission de recours en matière d’examens de l’Université de Neuchâtel |  | 2017-09-01 | 2017-09-01 |
-| [416.192](416.192%20R%C3%A8glement%20de%20la%20Cit%C3%A9%20des%20%C3%A9tudiants.md) | Règlement de la Cité des étudiants |  | 2004-05-05 | 2013-09-02 |
+| [416.192](416.192%20R%C3%A8glement%20de%20la%20Cit%C3%A9%20des%20%C3%A9tudiants.md) | Règlement de la Cité des étudiants |  | 2004-05-05 | 2023-01-01 |
