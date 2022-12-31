@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
 
 ## Actes
 
@@ -17,7 +17,6 @@
 | [822.113](822.113%20Ordonnance%203%20relative%20%C3%A0%20la%20loi%20sur%20le%20travail%20%28OLT%203%29%20%28Protection%20de%20la%20sant%C3%A9%29.md) | Ordonnance 3 du 18 août 1993 relative à la loi sur le travail (OLT 3) (Protection de la santé) | OLT 3 | 1993-10-01 | 2015-10-01 ([RO 2015 1079](https://fedlex.data.admin.ch/eli/oc/2015/214)) |
 | [822.114](822.114%20Ordonnance%204%20relative%20%C3%A0%20la%20loi%20sur%20le%20travail%20%28OLT%204%29%20%28Entreprises%20industrielles%2C%20approbation%E2%80%A6.md) | Ordonnance 4 du 18 août 1993 relative à la loi sur le travail (OLT 4) (Entreprises industrielles, approbation des plans et autorisation d'exploiter) | OLT 4 | 1993-10-01 | 2015-05-01 ([RO 2015 1085](https://fedlex.data.admin.ch/eli/oc/2015/215)) |
 | [822.115](822.115%20Ordonnance%205%20relative%20%C3%A0%20la%20loi%20sur%20le%20travail%20%28Ordonnance%20sur%20la%20protection%20des%20jeunes%20travailleurs%E2%80%A6.md) | Ordonnance 5 du 28 septembre 2007 relative à la loi sur le travail (Ordonnance sur la protection des jeunes travailleurs, OLT 5) | OLT 5 | 2008-01-01 | 2018-07-01 ([RO 2018 1841](https://fedlex.data.admin.ch/eli/oc/2018/275)) |
-| [822.115.2](822.115.2%20Ordonnance%20du%20DEFR%20sur%20les%20travaux%20dangereux%20pour%20les%20jeunes.md) | Ordonnance du DEFR du 4 décembre 2007 sur les travaux dangereux pour les jeunes |  | 2008-01-01 | 2013-01-01 ([RO 2012 3631](https://fedlex.data.admin.ch/eli/oc/2012/418)) |
 | [822.115.4](822.115.4%20Ordonnance%20du%20DEFR%20concernant%20les%20d%C3%A9rogations%20%C3%A0%20l%27interdiction%20du%20travail%20de%20nuit%20et%20du%20dimanche%E2%80%A6.md) | Ordonnance du DEFR du 21 avril 2011 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale |  | 2011-05-15 | 2022-08-01 ([RO 2022 308](https://fedlex.data.admin.ch/eli/oc/2022/308)) |
 | [822.116](822.116%20Ordonnance%20sur%20les%20qualifications%20des%20sp%C3%A9cialistes%20de%20la%20s%C3%A9curit%C3%A9%20au%20travail.md) | Ordonnance du 25 novembre 1996 sur les qualifications des spécialistes de la sécurité au travail |  | 1997-01-01 | 2007-01-01 ([RO 2006 4705](https://fedlex.data.admin.ch/eli/oc/2006/725)) |
 | [822.117](822.117%20Ordonnance%20sur%20les%20%C3%A9moluments%20relatifs%20%C3%A0%20l%27octroi%20des%20permis%20concernant%20la%20dur%C3%A9e%20du%20travail%E2%80%A6%20%28OEmol-LTr%29.md) | Ordonnance du 16 juin 2006 sur les émoluments relatifs à l'octroi des permis concernant la durée du travail prévus par la loi sur le travail (OEmol-LTr) | OEmol-LTr | 2006-08-01 | 2018-01-01 ([RO 2017 3345](https://fedlex.data.admin.ch/eli/oc/2017/362)) |
