@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [134.11](134.11%20Ordonnance%20sur%20la%20m%C3%A9diation%20en%20mati%C3%A8re%20civile%2C%20p%C3%A9nale%20et%20p%C3%A9nale%20pour%20les%20mineurs%20%28OMed%29.md) | Ordonnance sur la médiation en matière civile, pénale et pénale pour les mineurs | OMed | 2011-01-01 | 2022-02-01 ([FR 2022_018](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7225/pdf_file)) |
+| [134.11](134.11%20Ordonnance%20sur%20la%20m%C3%A9diation%20en%20mati%C3%A8re%20civile%2C%20p%C3%A9nale%20et%20p%C3%A9nale%20pour%20les%20mineurs%20%28OMed%29.md) | Ordonnance sur la médiation en matière civile, pénale et pénale pour les mineurs | OMed | 2011-01-01 | 2023-01-01 ([FR 2022_125](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8873/pdf_file)) |
