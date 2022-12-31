@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [513.61](513.61%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20militaire%20%28OSM%29.md) | Ordonnance du 21 novembre 2018 sur la sécurité militaire (OSM) | OSM | 2019-01-01 | 2019-01-01 ([RO 2018 4629](https://fedlex.data.admin.ch/eli/oc/2018/730)) |
+| [513.61](513.61%20Ordonnance%20sur%20la%20s%C3%A9curit%C3%A9%20militaire%20%28OSM%29.md) | Ordonnance du 21 novembre 2018 sur la sécurité militaire (OSM) | OSM | 2019-01-01 | 2023-01-01 ([RO 2022 774](https://fedlex.data.admin.ch/eli/oc/2022/774)) |
