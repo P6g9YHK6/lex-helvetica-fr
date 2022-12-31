@@ -4,7 +4,7 @@ nr: "B 5 40"
 title: "Loi concernant la Fondation de prévoyance en faveur du personnel des Transports publics genevois"
 short: "LFPTPG"
 link: "https://www.lexfind.ch/fe/de/tol/31947"
-version_date: "2022-08-20"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2014-01-01"
 source_format: "pdf"
@@ -296,11 +296,11 @@ La fortune de la Fondation est placée de manière à garantir la sécurité des
 
 ## Chapitre VII Organisation et administration
 
-### Section 1 Participation des membres salariés et pensionnés
+### Section 1<sup>(4)</sup> Participation des salariés et retraités
 
-#### Art. 37 Principe <a id="art-37"></a>
+#### Art. 37<sup>(4)</sup> Principe <a id="art-37"></a>
 
-Les membres salariés et pensionnés participent à la gestion et à l’administration de la Fondation.
+Les salariés et retraités participent à la gestion et à l’administration de la Fondation.
 
 ### Section 2 Organisation de la Fondation
 
@@ -308,7 +308,7 @@ Les membres salariés et pensionnés participent à la gestion et à l’adminis
 
 Les organes de la Fondation sont :
 
-- a)  le comité;
+- a)  le comité, en tant qu’organe suprême;<sup>(4)</sup>
 - b)  l’administration.
 
 #### Art. 39 Incompatibilité <a id="art-39"></a>
@@ -317,15 +317,19 @@ Les fonctions de membre du comité et de membre de l’administration de la Fond
 
 ### Section 3 Comité
 
-#### Art. 40 Composition <a id="art-40"></a>
+#### Art. 40<sup>(4)</sup> Composition <a id="art-40"></a>
 
-<sup>1</sup> Le comité est composé de 12 membres. La Fondation fixe la durée du mandat de membre et les modalités de son remplacement en cas de démission. Le mandat des membres du comité est renouvelable.
+<sup>1</sup> Le comité est composé de 13 membres au maximum.
 
-<sup>2</sup> La gestion de la Fondation est paritaire. 6 membres du comité sont désignés par l’employeur, 6 par les membres assurés.
+<sup>2</sup> Les salariés et les employeurs désignent chacun 6 représentantes ou représentants au comité.
 
-<sup>3</sup> Les représentants des membres salariés sont élus selon le système majoritaire, à la majorité absolue au premier tour et à la majorité relative si un deuxième tour est nécessaire, par collège électoral.
+<sup>3</sup> Les retraités ont la possibilité de désigner une représentante ou un représentant avec voix consultative au comité.
 
-<sup>4</sup> Pour le surplus, la Fondation définit un règlement de représentation au sein de la Fondation.
+<sup>4</sup> Les représentantes ou représentants des salariés sont élus à la majorité simple.
+
+<sup>5</sup> La Fondation fixe la durée du mandat de membre du comité et les modalités de son remplacement en cas de démission. Le mandat des membres du comité est renouvelable.
+
+<sup>6</sup> Pour le surplus, la Fondation définit un règlement de représentation au sein de la Fondation.
 
 #### Art. 41 Présidence et vice-présidence <a id="art-41"></a>
 
@@ -340,7 +344,7 @@ Les fonctions de membre du comité et de membre de l’administration de la Fond
 <sup>2</sup> Il remplit les tâches suivantes, qui sont intransmissibles et inaliénables :
 
 - a)  définir les objectifs en matière de prestations, les plans de prévoyance et les principes relatifs à l’affectation des excédents de financement;
-- b)  décider de l’indexation des pensions;
+- b)  décider de l’indexation des rentes;<sup>(4)</sup>
 - c)  édicter et modifier les règlements;
 - d)  établir et approuver les comptes annuels;
 - e)  définir le taux technique et les autres bases techniques;
@@ -418,9 +422,9 @@ L’expert exécute les tâches qui lui sont dévolues par la loi. Il est notamm
 
 ### Art. 49 Secret de fonction <a id="art-49"></a>
 
-<sup>1</sup> Les membres du comité, des commissions et de l’administration, ainsi que l’organe de contrôle et l’expert en prévoyance professionnelle sont soumis au secret de fonction.
+<sup>1</sup> Les membres du comité, des commissions et de l’administration, ainsi que l’organe de révision et l’expert en prévoyance professionnelle, sont soumis au secret de fonction.<sup>(4)</sup>
 
-<sup>2</sup> L’autorité supérieure habilitée à lever le secret de fonction est le Conseil d’Etat, soit pour lui, soit pour le conseiller d’Etat chargé du département des finances et des ressources humaines<sup>(1)</sup>. Demeurent réservés les articles 86 et suivants de la loi fédérale.
+<sup>2</sup> L’autorité supérieure habilitée à lever le secret de fonction est le Conseil d’Etat, soit pour lui la conseillère ou le conseiller d’Etat chargé du département des finances et des ressources humaines. Demeurent réservés les articles 86 et suivants de la loi fédérale.<sup>(4)</sup>
 
 <sup>3</sup> Les membres du comité, les personnes chargées de la gestion et de l’administration, ainsi que l’organe de révision et l’expert en prévoyance professionnelle répondent du dommage qu’ils causent à la Fondation intentionnellement ou par négligence.
 
@@ -462,4 +466,4 @@ Modifications :
 
 - a. : 12, 13, 21, 26, 27/2, 27/5 (d. : 27/3-4 >> 27/2-3), 28, 31/4, 32, 33, 34
 
-3\. n.t. : 8/4, 9/1, 9/3, 10/3, 11, 14/2, 14/3, 20.05.2022 20.08.2022 14/4, 15/2, 16/1, 16/2, 17/1, 17/3, 24/2, 24/4, 25/3, 27/3, 29/2, 29/5, 30, 31/1, 36A/2, 41/1, 48/1
+3\. n.t. : 8/4, 9/1, 9/3, 10/3, 11, 14/2, 14/3, 20.05.2022 20.08.2022 14/4, 15/2, 16/1, 16/2, 17/1, 17/3, 24/2, 24/4, 25/3, 27/3, 29/2, 29/5, 30, 31/1, 36A/2, 41/1, 48/1 4. n.t. : section 1 du chap. VII, 37, 38/a, 40, 20.05.2022 01.01.2023 42/2b, 49/1, 49/2
