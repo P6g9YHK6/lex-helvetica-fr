@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [172.010.311](172.010.311%20Ordonnance%20sur%20l%27organisation%20de%20l%27Institut%20F%C3%A9d%C3%A9ral%20de%20la%20Propri%C3%A9t%C3%A9%20Intellectuelle%20%28OIPI%29.md) | Ordonnance du 25 octobre 1995 sur l'organisation de l'Institut Fédéral de la Propriété Intellectuelle (OIPI) | OIPI | 1996-01-01 | 2010-10-01 ([RO 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
 | [172.010.321](172.010.321%20Ordonnance%20sur%20le%20statut%20du%20personnel%20de%20l%27Institut%20F%C3%A9d%C3%A9ral%20de%20la%20Propri%C3%A9t%C3%A9%20Intellectuelle%20%28OPer-IPI%29.md) | Ordonnance du 30 septembre 1996 sur le statut du personnel de l'Institut Fédéral de la Propriété Intellectuelle (OPer-IPI) | Oper-IPI | 1997-01-01 | 2010-10-01 ([RO 2010 3867](https://fedlex.data.admin.ch/eli/oc/2010/559)) |
 | [172.010.331](172.010.331%20Ordonnance%20concernant%20le%20service%20de%20transport%20a%C3%A9rien%20de%20la%20Conf%C3%A9d%C3%A9ration%20%28O-STAC%29.md) | Ordonnance du 24 juin 2009 concernant le service de transport aérien de la Confédération (O-STAC) | O-STAC | 2010-01-01 | 2019-01-01 ([RO 2018 3351](https://fedlex.data.admin.ch/eli/oc/2018/544)) |
+| [172.010.422](172.010.422%20Ordonnance%20sur%20le%20Comit%C3%A9%20national%20contre%20le%20terrorisme%20%28OCNAT%29.md) | Ordonnance du 23 novembre 2022 sur le Comité national contre le terrorisme (OCNAT) | OCNAT | 2023-01-01 | 2023-01-01 ([RO 2022 765](https://fedlex.data.admin.ch/eli/oc/2022/765)) |
 | [172.010.441](172.010.441%20Ordonnance%20sur%20la%20gestion%20%C3%A9lectronique%20des%20affaires%20dans%20l%27administration%20f%C3%A9d%C3%A9rale%20%28Ordonnance%20GEVER%29.md) | Ordonnance du 3 avril 2019 sur la gestion électronique des affaires dans l'administration fédérale (Ordonnance GEVER) |  | 2020-04-01 | 2021-01-01 ([RO 2020 5871](https://fedlex.data.admin.ch/eli/oc/2020/988)) |
 | [172.010.442](172.010.442%20Ordonnance%20sur%20le%20traitement%20des%20donn%C3%A9es%20personnelles%20li%C3%A9es%20%C3%A0%20l%E2%80%99utilisation%20de%20l%E2%80%99infrastructure%E2%80%A6.md) | Ordonnance sur le traitement des données personnelles liées à l’utilisation de l’infrastructure électronique de la Confédération |  | 2012-04-01 | 2021-01-01 ([RO 2020 5871](https://fedlex.data.admin.ch/eli/oc/2020/988)) |
 | [172.010.58](172.010.58%20Ordonnance%20sur%20la%20coordination%20de%20la%20transformation%20num%C3%A9rique%20et%20la%20gouvernance%20de%20l%27informatique%E2%80%A6.md) | Ordonnance du 25 novembre 2020 sur la coordination de la transformation numérique et la gouvernance de l'informatique dans l'administration fédérale (Ordonnance sur la transformation numérique et l'informatique, OTNI) | OTNI | 2021-01-01 | 2022-01-01 ([RO 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
