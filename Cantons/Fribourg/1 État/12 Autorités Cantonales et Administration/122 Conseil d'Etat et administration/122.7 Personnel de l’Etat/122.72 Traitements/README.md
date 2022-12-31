@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 13](https://img.shields.io/badge/Actes-13-A3261F)
+![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
 
 ## Actes
 
@@ -20,4 +20,5 @@
 | [122.72.28](122.72.28%20Ordonnance%20relative%20%C3%A0%20la%20classification%20de%20la%20fonction%20de%20praticien%20formateur%20ou%20praticienne%E2%80%A6.md) | Ordonnance relative à la classification de la fonction de praticien formateur ou praticienne formatrice HES dans le domaine des soins |  | 2010-01-01 | 2010-01-01 ([FR 2010_056](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/303/pdf_file)) |
 | [122.72.31](122.72.31%20Ordonnance%20concernant%20la%20fixation%20des%20%C3%A9chelles%20de%20traitement%20du%20personnel%20de%20l%27Etat%20pour%20l%27ann%C3%A9e%E2%80%A6.md) | Ordonnance concernant la fixation des échelles de traitement du personnel de l'Etat pour l'année 2023 |  | 2006-01-01 | 2023-01-01 ([FR 2022_131](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8881/pdf_file)) |
 | [122.72.32](122.72.32%20Ordonnance%20concernant%20la%20fixation%20des%20%C3%A9chelles%20de%20traitements%20du%20personnel%20de%20l%27Etat%20pour%20l%27ann%C3%A9e%E2%80%A6.md) | Ordonnance concernant la fixation des échelles de traitements du personnel de l'Etat pour l'année 2017 |  | 2015-01-01 | 2017-01-01 |
+| [122.72.41](122.72.41%20Ordonnance%20sur%20les%20primes%20de%20reconnaissance%20pour%20le%20personnel%20de%20l%27Etat.md) | Ordonnance sur les primes de reconnaissance pour le personnel de l'Etat |  | 2023-01-01 | 2023-01-01 ([FR 2022_133](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8883/pdf_file)) |
 | [122.72.82](122.72.82%20Ordonnance%20concernant%20la%20classification%20de%20fonctions%20subventionn%C3%A9es.md) | Ordonnance concernant la classification de fonctions subventionnées |  | 2021-01-01 | 2022-02-01 ([FR 2022_018](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7225/pdf_file)) |
