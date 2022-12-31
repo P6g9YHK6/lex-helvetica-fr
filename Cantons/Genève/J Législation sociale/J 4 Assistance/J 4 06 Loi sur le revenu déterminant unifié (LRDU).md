@@ -4,7 +4,7 @@ nr: "J 4 06"
 title: "Loi sur le revenu déterminant unifié"
 short: "LRDU"
 link: "https://www.lexfind.ch/fe/de/tol/31752"
-version_date: "2022-11-01"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2007-01-01"
 source_format: "pdf"
@@ -83,7 +83,7 @@ Le département chargé des politiques sociales est l’organe d’exécution de
 - k)  les dévolutions de fortune ensuite d'une succession, d'un legs, d'une donation, de la liquidation du régime matrimonial ou de la liquidation des rapports patrimoniaux des partenaires enregistrés, au sens des articles 8, alinéa 2, et 27, lettre d, LIPP;<sup>(1)</sup>
 - l) <sup>(7)</sup>
 - m) les prestations reçues en vertu d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille au sens de l'article 27, lettre f, LIPP;<sup>(1)</sup>
-- n)  les prestations de l’assurance militaire, de même que la solde du service militaire et l’indemnité de fonction pour service de protection civile, ainsi que l’argent de poche des personnes astreintes au service civil, au sens de l’article 27, lettre g, LIPP et la solde des sapeurs-pompiers de milice, au sens de l’article 27, lettre m, LIPP;<sup>(6)</sup>
+- n)  les prestations de l'assurance militaire, de même que la solde du service militaire et l'indemnité de fonction pour service de protection civile, ainsi que l'argent de poche des personnes astreintes au service civil, au sens de l'article 27, lettre g, LIPP et la solde des sapeurs-pompiers de milice, au sens de l'article 27, lettre o, LIPP;<sup>(12)</sup>
 - o)  les versements pour tort moral au sens de l'article 27, lettre h, LIPP;<sup>(1)</sup>
 - p) <sup>(7)</sup>
 - q)  le gain en capital réalisé lors de l'aliénation d'éléments de la fortune privée au sens de l'article 27, lettre j, LIPP;<sup>(1)</sup>
@@ -325,3 +325,4 @@ Modifications :
 | 9. n. : 1/3, (d. : 13F-13H >> 13G-13I) 13F; n.t. : 3/2 | 03.06.2021 28.08.2021 |
 | 10. n. : (d. : 13/1b 1°-8° >> 13/1b 2°-9°) 13/1b 1° | 12.11.2021 01.02.2022 |
 | 11. n. : 2/2d, (d. : 13G-13I >> 13H-13J) 13G; n.t. : 1/2 | 19.05.2022 01.11.2022 |
+| 12. n.t. : 4/1n | 02.09.2022 01.01.2023 |

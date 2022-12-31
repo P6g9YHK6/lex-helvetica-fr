@@ -4,7 +4,7 @@ nr: "A 2 05"
 title: "Loi sur la répartition des tâches entre les communes et le canton (1er train)"
 short: "LRT-1"
 link: "https://www.lexfind.ch/fe/de/tol/32019"
-version_date: "2021-03-27"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2017-01-01"
 source_format: "pdf"
@@ -50,44 +50,48 @@ L'accueil parascolaire des élèves du degré primaire de l'enseignement public 
 
 ### Personnes à domicile – Tâches des communes
 
-<sup>2</sup> Les communes sont exclusivement compétentes pour les tâches de proximité, à savoir :
+<sup>2</sup> Sous réserve des alinéas 4 et 5, les communes sont exclusivement compétentes pour les tâches de proximité, à savoir :
 
 - a)  favoriser la participation des personnes âgées dans tous les domaines de la vie sociale;
 - b)  lutter contre leur isolement;
-- c)  les soutenir dans toutes les tâches de la vie quotidienne qui ne sont pas de la compétence exclusive du canton au sens de l’alinéa 5 du présent article;
-- d)  les informer, ainsi que leur entourage, sur les prestations existantes.
+- c)  les soutenir dans toutes les tâches de la vie quotidienne qui ne sont pas de la compétence exclusive du canton au sens de l’alinéa 7;
+- d)  les informer, ainsi que leur entourage, sur les prestations existantes.<sup>(3)</sup>
 
 <sup>3</sup> Les communes peuvent déléguer tout ou partie de l'exécution de ces tâches à une autre commune ou à une organisation publique ou privée.
 
+<sup>4</sup> Le Conseil d’Etat établit par voie de règlement le socle minimal des prestations visées à l’alinéa 2, après concertation avec les communes.<sup>(3)</sup>
+
+<sup>5</sup> Il fixe, par règlement, les modalités de prise en charge ou de délégation, par les communes, d’une consultation sociale pour personnes âgées. A défaut, il fixe les modalités financières de la prise en charge par les communes de la consultation sociale délivrée au sens de l’article 101bis, alinéa 1, lettre a, de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946.<sup>(3)</sup>
+
 ### Personnes à domicile – Tâches du canton
 
-<sup>4</sup> Le canton est exclusivement compétent pour les prestations de soins à domicile.
+<sup>6</sup> Le canton est exclusivement compétent pour les prestations de soins à domicile.<sup>(3)</sup>
 
-<sup>5</sup> Le canton est également exclusivement compétent pour les actions ayant pour but de préserver l'autonomie des personnes âgées, lorsque leur état de santé ou de dépendance exige des soins et une aide pratique, à savoir :
+<sup>7</sup> Le canton est également exclusivement compétent pour les actions ayant pour but de préserver l'autonomie des personnes âgées, lorsque leur état de santé ou de dépendance exige des soins et une aide pratique, à savoir :
 
 - a)  les prestations d'aide, comprenant notamment l'alimentation et la sécurité à domicile;
 - b)  les prestations d'aide au ménage à domicile, qui incluent les tâches d'économie domestique, pour autant que les besoins requis aient fait l'objet d'une évaluation;
-- c)  les prestations et mesures de soutien et d'accompagnement aux proches aidants.
+- c)  les prestations et mesures de soutien et d'accompagnement aux proches aidants.<sup>(3)</sup>
 
 ### Personnes en institution – Tâches du canton
 
-<sup>6</sup> Le canton est exclusivement compétent pour les actions ayant pour but d'assurer la prise en charge des personnes âgées dont l'état de santé ou de dépendance exige des soins et un hébergement en institution.
+<sup>8</sup> Le canton est exclusivement compétent pour les actions ayant pour but d'assurer la prise en charge des personnes âgées dont l'état de santé ou de dépendance exige des soins et un hébergement en institution.<sup>(3)</sup>
 
-<sup>7</sup> Dans ce cadre, le canton :
+<sup>9</sup> Dans ce cadre, le canton :
 
 - a)  planifie les besoins sanitaires et médico-sociaux;
 - b)  garantit l'accès aux structures d'hébergement et de soins et en définit les principes de fonctionnement;
 - c)  organise et assure la surveillance des institutions;
 - d)  définit les conditions pour l'octroi d'indemnités ou d'aides financières;
-- e)  assure le subventionnement des structures visées à la lettre b.
+- e)  assure le subventionnement des structures visées à la lettre b.<sup>(3)</sup>
 
-<sup>8</sup> Font l'objet de la planification incombant exclusivement au canton :
+<sup>10</sup> Font l'objet de la planification incombant exclusivement au canton :
 
 - a)  les établissements médico-sociaux (EMS);
 - b)  les immeubles avec encadrement pour personnes âgées (IEPA);
 - c)  les foyers de jour et de nuit;
 - d)  les unités d'accueil temporaire de répit (UATR);
-- e)  les unités d'accueil temporaire médicalisées (UATM).
+- e)  les unités d'accueil temporaire médicalisées (UATM).<sup>(3)</sup>
 
 #### Art. 5 Financement des locaux <a id="art-5"></a>
 
@@ -117,10 +121,13 @@ Les réglementations locales du trafic à caractère mineur et non prescriptives
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
-### Date Entrée en RSG Intitulé d'adoption vigueur A 2 05 L sur la répartition des tâches 18.03.2016 01.01.2017 entre les communes et le canton (1<sup>er</sup> train) 
+### Date Entrée en RSG Intitulé d'adoption vigueur 
+
+### A 2 05 L sur la répartition des tâches 18.03.2016 01.01.2017 entre les communes et le canton (1<sup>er</sup> train) 
 
 Modifications :
 
-- 1. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (chap. I, chap. III, chap. IV)
-
-2\. n.t. : 5/1 28.01.2021 27.03.2021
+| 1. n.t. : rectification selon 7C/1, B 2 05 (chap. I, chap. III, chap. IV) | 14.05.2019 14.05.2019 |
+|---|---|
+| 2. n.t. : 5/1 | 28.01.2021 27.03.2021 |
+| 3. n. : (d. : 4/4-8 >> 4/6-10) 4/4, 4/5; n.t. : 4/2 | 02.09.2022 01.01.2023 |

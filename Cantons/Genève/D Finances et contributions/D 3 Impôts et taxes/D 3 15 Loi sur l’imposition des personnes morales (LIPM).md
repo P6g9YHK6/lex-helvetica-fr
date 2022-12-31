@@ -4,7 +4,7 @@ nr: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 short: "LIPM"
 link: "https://www.lexfind.ch/fe/de/tol/31293"
-version_date: "2021-01-01"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2004-12-16"
 source_format: "pdf"
@@ -136,7 +136,7 @@ Les personnes morales sont assujetties à l’impôt à raison de leur rattachem
 
 <sup>1</sup> Le Conseil d’Etat peut, après consultation des communes concernées, accorder des allégements fiscaux à des personnes morales nouvellement créées ou en cours de restructuration, afin de faciliter leur installation et leur développement, si elles sont dans l’intérêt de l’économie du canton; ces allégements ne peuvent aller au-delà de 10 ans.
 
-<sup>2</sup> Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions du Conseil d’Etat fondées sur l’alinéa 1 ne sont pas sujettes à recours cantonal.<sup>(8)</sup>
+<sup>2</sup> Revêtant un caractère politique prépondérant au sens de l’article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions du Conseil d’Etat fondées sur l’alinéa 1 ne sont pas sujettes à recours cantonal. <sup>(8)</sup>
 
 <sup>3</sup> Le Conseil d’Etat informe les communes concernées des allégements fiscaux accordés et présente un rapport annuel au Grand Conseil, dans le cadre du compte rendu, sur sa politique en matière d’allégements fiscaux.<sup>(3)</sup>
 
@@ -193,18 +193,28 @@ L’impôt sur le bénéfice a pour objet le bénéfice net.
 
 <sup>4</sup> Le Conseil d’Etat édicte les dispositions complémentaires nécessaires.
 
-#### Art. 13 Charges justifiées par l’usage commercial <a id="art-13"></a>
+#### Art. 13<sup>(18)</sup> Charges justifiées par l’usage commercial <a id="art-13"></a>
 
 <sup>1</sup> Les charges justifiées par l’usage commercial comprennent notamment :
 
-- a)  les impôts fédéraux, cantonaux et communaux, mais non les amendes fiscales;
+- a)  les impôts fédéraux, cantonaux et communaux;
 - b)  les versements à des institutions de prévoyance en faveur du personnel de l’entreprise, à condition que toute utilisation contraire à leur but soit exclue;
-- c)  les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% du bénéfice net. Les dons en faveur de la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure;<sup>(12)</sup>
+- c)  les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% du bénéfice net. Les dons en faveur de la Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure;
 - d)  les rabais, escomptes, bonifications et ristournes accordés sur la contre-valeur de livraisons et de prestations ainsi que les parts de bénéfice des compagnies d’assurances destinées à être réparties entre les assurés;
-- e) <sup>(12)</sup>
-- f)   les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris.<sup>(16)</sup>
+- e)  les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris;
+- f)   les sanctions visant à réduire le bénéfice, dans la mesure où elles n’ont pas de caractère pénal.
 
-<sup>2</sup> Les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou étrangers, ne font pas partie des charges justifiées par l’usage commercial.<sup>(12)</sup>
+<sup>2</sup> Ne font notamment pas partie des charges justifiées par l’usage commercial :
+
+- a)  les versements de commissions occultes au sens du droit pénal suisse;
+- b)  les dépenses qui permettent la commission d’infractions ou qui constituent la contrepartie à la commission d’infractions;
+- c)  les amendes;
+- d)  les sanctions financières administratives, dans la mesure où elles ont un caractère pénal.
+
+<sup>3</sup> Si des sanctions au sens de l’alinéa 2, lettres c et d, ont été prononcées par une autorité pénale ou administrative étrangère, elles sont déductibles si :
+
+- a)  la sanction est contraire à l’ordre public suisse; ou si
+- b)  le contribuable peut démontrer de manière crédible qu’il a entrepris tout ce qui est raisonnablement exigible pour se comporter conformément au droit.
 
 #### Art. 13A<sup>(14)</sup> Déduction supplémentaire des dépenses de recherche et de développement <a id="art-13a"></a>
 
@@ -415,12 +425,9 @@ Tranches Impôt total Taux de la Impôt tranche maximum de la tranche
 | 150 001 | à | 300 000 | 1,25 | 187,50 | 325,00 |
 | 300 001 | à | 500 000 | 1,5 | 300,00 | 625,00 |
 | 500 001 | à | 750 000 | 1,75 | 437,50 | 1 062,50 |
-| 750 001 | à | 1 050 000 | 2,25 | 675,00 | 1 737,50 |
-| 1 050 001 | à | 1 450 000 | 2,75 | 1 100,00 | 2 837,50 |
-| 1 450 001 | à | 2 000 000 | 3,25 | 1 787,50 | 4 625,00 |
-| au- | de | 2 000 000 | 4,25 |
-
-dessus
+| 750 001 | 1 050 000 | 2,25 | 675,00 | 1 737,50 |
+| 1 050 001 | 1 450 000 | 2,75 | 1 100,00 | 2 837,50 |
+| 1 450 001 à au-de dessus | 2 000 000 2 000 000 | 3,25 4,25 | 1 787,50 | 4 625,00 |
 
 #### Art. 36A<sup>(14)</sup> Réduction de l’impôt sur le capital <a id="art-36a"></a>
 
@@ -508,10 +515,9 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 1995.
 
 Modifications :
 
-- 1. n. : 7/3; n.t. : 30, 45 10.11.1995 01.01.1996
-
-| 2. n.t. : 20, 33 | 18.12.1998 20.02.1999 |
+| 1. n. : 7/3; n.t. : 30, 45 | 10.11.1995 01.01.1996 |
 |---|---|
+| 2. n.t. : 20, 33 | 18.12.1998 20.02.1999 |
 | 3. n. : 9/3, (d. : 10/2 >> 10/3) 10/2 | 11.06.1999 01.01.2000 |
 | 4. n. : 42/5; n.t. : 42/2-3 | 03.12.1999 01.01.2000 |
 | 5. n. : 21/5-6, 45A; n.t. : 21/2, 21/3c, 23/1 phr. 1, 23/1c; a. : 21/3a | 28.11.2004 16.12.2004 |
@@ -527,3 +533,4 @@ Modifications :
 | 15. n. : 21/7 | 28.02.2020 01.01.2021 |
 | 16. n. : 3/1d; n.t. : 3/1 phr. 1, 3/2b, 13/1f | 30.10.2020 19.12.2020 |
 | 17. n. : 18A | 30.10.2020 01.01.2021 |
+| 18. n.t. : 13 | 23.09.2022 01.01.2023 |
