@@ -4,7 +4,7 @@ nr: "621"
 title: "Loi sur la Banque cantonale neuchâteloise"
 short: "LBCN"
 link: "https://www.lexfind.ch/fe/de/tol/10500"
-version_date: "2011-01-01"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "1999-01-01"
 source_format: "pdf"
@@ -62,13 +62,13 @@ L'Etat garantit les engagements de la banque.
 
 #### Art. 5[^art_5-1] <a id="art-5"></a>
 
-<sup>1</sup> La banque est soumise à la surveillance intégrale de la Commission fédérale des banques (ci-après: la commission).
+<sup>1</sup> La banque est soumise à la surveillance intégrale de l’autorité fédérale de surveillance des marchés financiers (ci-après: la FINMA).
 
-<sup>2</sup> Le Conseil d'Etat assiste la commission dans l'exécution de ses décisions.
+<sup>2</sup> Le Conseil d'Etat assiste la FINMA dans l'exécution de ses décisions.
 
-[^art_5-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^art_5-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023 
 
-### Féminisation des titres et des
+### Féminisation des titres et des fonctions
 
 #### Art. 6 <a id="art-6"></a>
 
@@ -78,13 +78,15 @@ Les titres et fonctions cités dans la présente loi s'entendent aussi bien au f
 
 ### Capital de dotation
 
-#### Art. 7 <a id="art-7"></a>
+#### Art. 7[^art_7-1] <a id="art-7"></a>
 
-<sup>4) 1</sup>La banque est dotée d'un capital de 100 millions de francs mis à sa disposition par l'Etat.
+<sup>1</sup> La banque est dotée d'un capital de 100 millions de francs mis à sa disposition par l'Etat.
 
 <sup>2</sup> L'augmentation du capital de dotation est du ressort du Grand Conseil.
 
 <sup>3</sup> Les modalités de calcul de la rémunération du capital de dotation en faveur de l'Etat sont fixées par le Conseil d'Etat, après consultation du Conseil d'administration.
+
+[^art_7-1]: Teneur selon L du 26 mai 2010 (FO 2010 N° 22) et L du 7 décembre 2010 (FO 2010 N° 50)
 
 ### Bons de participation
 
@@ -135,8 +137,6 @@ La banque est exonérée de l'impôt cantonal direct, y compris l'impôt complé
 
 <sup>2</sup> Elle exerce son activité en toute indépendance.
 
-### Principes
-
 #### Art. 13 <a id="art-13"></a>
 
 <sup>1</sup> La banque exerce et développe son activité en veillant à maintenir une répartition appropriée des risques.
@@ -175,9 +175,9 @@ Les organes de la banque sont:
 - b) le comité de banque;
 - c) la direction;
 - d) abrogée;
-- e) les censeurs.
+- e) abrogée.
 
-[^art_15-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^art_15-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023 
 
 #### Conseil d'administration a) composition
 
@@ -191,8 +191,6 @@ Les organes de la banque sont:
 
 [^art_16-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
-#### b) compétences
-
 ##### Art. 17[^art_17-1] <a id="art-17"></a>
 
 <sup>1</sup> Le conseil d'administration est l'organe supérieur de la banque. Il en assure la surveillance et le contrôle.
@@ -201,21 +199,21 @@ Les organes de la banque sont:
 
 <sup>3</sup> Il nomme:
 
-– son vice-président; – les membres du comité de banque; – le directeur général et les membres de la direction; – le chef de l'inspectorat; – les fondés de pouvoir.
+– son vice-président; – les membres du comité de banque; – le directeur général et les membres de la direction; – le chef de la révision interne; – les fondés de pouvoir.
 
-<sup>4</sup> Il choisit l'organe de révision externe au sens de la loi sur les banques. Lorsqu’il en change, il soumet son choix à l’approbation de la commission.
+<sup>4</sup> Il choisit l'organe de révision externe au sens de la loi sur les banques. Lorsqu’il en change, il soumet son choix à l’approbation de la FINMA.
 
 <sup>5</sup> Il détermine l'organisation de la banque et décide l'ouverture et la fermeture des succursales et des agences.
 
-<sup>6</sup> Il règle les devoirs et les attributions du comité de banque, de la direction, de l'inspectorat, des succursales et des agences. Il fixe les conditions de travail et de salaire des employés.
+<sup>6</sup> Il règle les devoirs et les attributions du comité de banque, de la direction, de la révision interne, des succursales et des agences. Il fixe les conditions de travail et de salaire des employés.
 
 <sup>7</sup> Il édicte les règlements nécessaires.
 
-<sup>8</sup> Il soumet au Conseil d’Etat le règlement général d’organisation de la banque avant de le transmettre pour ratification à la commission.
+<sup>8</sup> Il soumet au Conseil d’Etat le règlement général d’organisation de la banque avant de le transmettre pour ratification à la FINMA.
 
 <sup>9</sup> Il peut confier des tâches particulières à certains de ses membres.
 
-[^art_17-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^art_17-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023 
 
 #### c) délibérations
 
@@ -249,8 +247,6 @@ Sont soumis à la ratification du Conseil d'Etat:
 
 [^art_20-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
-#### Comité de banque
-
 ##### Art. 21[^art_21-1] <a id="art-21"></a>
 
 <sup>1</sup> Le comité de banque se compose du président, du vice-président et d'un autre membre du conseil d'administration.
@@ -271,47 +267,23 @@ Sont soumis à la ratification du Conseil d'Etat:
 
 <sup>3</sup> Le directeur général ou son remplaçant prend part aux séances du conseil d'administration et du comité de banque avec voix consultative.
 
-#### Inspectorat
+#### Révision interne
 
 ##### Art. 23[^art_23-1] <a id="art-23"></a>
 
-<sup>1</sup> L'inspectorat se compose d'un ou de plusieurs inspecteurs et du personnel nécessaire. Il est dirigé par un spécialiste de la révision.
+<sup>1</sup> La révision interne se compose d’un ou plusieurs réviseurs et du personnel nécessaire. Elle est dirigée par un-e spécialiste de la révision.
 
-<sup>2</sup> Il contrôle la gestion de la banque et en fait rapport au conseil d'administration et à l'organe de révision externe.
+<sup>2</sup> Elle contrôle la gestion de la banque et en fait rapport au conseil d'administration et à l’organe de révision externe.
 
-<sup>3</sup> Il est indépendant de la direction.
+<sup>3</sup> Elle est indépendante de la direction.
 
-<sup>4</sup> Ses attributions et son organisation sont déterminées par le conseil d'administration.
+<sup>4</sup> Ses attributions et son organisation sont déterminées par le conseil d’administration.
 
-[^art_23-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^art_23-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023 
 
-#### Censeurs a) nomination
+##### Art. 24 à 26[^art_24-1] <a id="art-24"></a>
 
-##### Art. 24[^art_24-1] <a id="art-24"></a>
-
-Le Conseil d'Etat nomme, au début de chaque période administrative, trois censeurs qui sont rééligibles. L'âge limite est fixé à 70 ans.
-
-[^art_24-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-
-#### b) tâche
-
-##### Art. 25[^art_25-1] <a id="art-25"></a>
-
-<sup>1</sup> Les censeurs ont pour tâche de veiller à l'observation des dispositions cantonales régissant l'activité de la banque. Ils s'assurent de la bonne gestion de la banque. Ils font rapport au Conseil d'Etat.
-
-<sup>2</sup> Ils ont accès aux procès-verbaux du conseil d'administration, aux rapports de l'inspectorat et de l'organe de révision externe, ainsi qu'à tous les documents de la banque qu'ils estiment nécessaires à l'accomplissement de leur tâche.
-
-<sup>3</sup> En cas de besoin, les censeurs peuvent également entendre les auteurs de ces documents.
-
-[^art_25-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-
-#### c) rétribution et organisation
-
-##### Art. 26 <a id="art-26"></a>
-
-<sup>1</sup> Le Conseil d'Etat fixe la rétribution des censeurs, qui est à la charge de la banque.
-
-<sup>2</sup> Il organise leur activité.
+[^art_24-1]: Abrogés par L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023
 
 #### Organe de révision
 
@@ -339,9 +311,7 @@ Les conditions de travail et de salaire font l'objet d'un règlement édicté pa
 
 ### Section 3: Autres dispositions
 
-#### Pouvoirs de représentation
-
-##### Art. 30 <a id="art-30"></a>
+#### Art. 30 <a id="art-30"></a>
 
 La banque est engagée à l'égard des tiers par les personnes auxquelles le conseil d'administration confère le droit de signer en son nom.
 
@@ -357,13 +327,13 @@ La banque est engagée à l'égard des tiers par les personnes auxquelles le con
 
 ##### Art. 32[^art_32-1] <a id="art-32"></a>
 
-<sup>1</sup> Les membres du conseil d'administration, du comité de banque, de la direction et de l'inspectorat ainsi que les censeurs ne peuvent faire partie des organes ou du personnel d'autres établissements actifs dans le domaine financier ou soumis à la surveillance de la commission, sans l'autorisation du conseil d'administration.
+<sup>1</sup> Les membres du conseil d'administration, du comité de banque, de la direction et de la révision interne ne peuvent faire partie des organes ou du personnel d'autres établissements actifs dans le domaine financier ou soumis à la surveillance de la FINMA, sans l'autorisation du conseil d'administration.
 
 <sup>2</sup> L'acceptation de mandats d'administrateur de sociétés doit faire l'objet d'une information au conseil d'administration.
 
 <sup>3</sup> Ce dernier saisit le Conseil d'Etat s'il estime qu'il y a un conflit d'intérêt potentiel ou avéré.
 
-[^art_32-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^art_32-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) et L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023 
 
 #### Inhabilité
 
@@ -391,9 +361,7 @@ Les membres des organes de la banque ne peuvent assister à une discussion ni pr
 
 ## Chapitre 5 Dispositions finales 
 
-### Abrogation du droit antérieur
-
-#### Art. 35 <a id="art-35"></a>
+### Art. 35 <a id="art-35"></a>
 
 Sont abrogées:
 
@@ -418,5 +386,3 @@ Sont abrogées:
 Loi promulguée le 7 décembre 1998.
 
 L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> janvier 1999.
-
-<sup>4</sup> Teneur selon L du 26 mai 2010 (FO 2010 N° 22) et L du 7 décembre 2010 (FO 2010 N° 50)
