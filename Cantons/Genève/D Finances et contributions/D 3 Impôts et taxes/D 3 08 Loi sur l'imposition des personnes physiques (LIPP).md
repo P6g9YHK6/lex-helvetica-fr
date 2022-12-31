@@ -4,7 +4,7 @@ nr: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 short: "LIPP"
 link: "https://www.lexfind.ch/fe/de/tol/31836"
-version_date: "2022-02-01"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -343,8 +343,7 @@ Sont également imposables :
 - b)  les sommes uniques ou périodiques obtenues ensuite de décès, de dommages corporels permanents ou d'atteinte durable dans la santé;
 - c)  les indemnités obtenues lors de la cessation d'une activité ou de la renonciation à celle-ci;
 - d)  les indemnités obtenues lors de la renonciation à l'exercice d'un droit;
-- e)  les gains de loterie ou d’opérations analogues de plus de 1 000 francs;<sup>(4)</sup>
-- f)   la pension alimentaire obtenue pour lui-même par le contribuable divorcé ou séparé judiciairement ou de fait, ainsi que les contributions d'entretien obtenues par l'un des parents pour les enfants sur lesquels il a l'autorité parentale.
+- e)  la pension alimentaire obtenue pour lui-même par le contribuable divorcé ou séparé judiciairement ou de fait, ainsi que les contributions d'entretien obtenues par l'un des parents pour les enfants sur lesquels il a l'autorité parentale.<sup>(23)</sup>
 
 ### Section 2 Revenus exonérés
 
@@ -357,15 +356,17 @@ Sont seuls exonérés de l'impôt :
 - c)  les prestations en capital versées par l'employeur ou par une institution de prévoyance professionnelle lors d'un changement d'emploi, lorsque le bénéficiaire les réinvestit dans le délai d'un an dans une institution de prévoyance professionnelle ou les utilise pour acquérir une police de libre-passage;
 - d)  les dévolutions de fortune ensuite d'une succession, d'un legs, d'une donation ou de la liquidation du régime matrimonial;
 - e)  les subsides provenant de fonds publics ou privés;
-- f)   les prestations versées en exécution d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille, à l'exception des pensions alimentaires et des contributions d'entretien mentionnées à l’article 26, lettre f;
+- f)   les prestations versées en exécution d’une obligation d’entretien ou d’assistance fondée sur le droit de la famille, à l’exception des pensions alimentaires et des contributions d’entretien mentionnées à l’article 26, lettre e;<sup>(23)</sup>
 - g)  la solde du service militaire et l’indemnité de fonction pour service de protection civile, ainsi que l’argent de poche des personnes astreintes au service civil;<sup>(5)</sup>
 - h)  les versements à titre de réparation de tort moral;
 - i)   les revenus perçus en vertu des législations fédérale et cantonale sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité;
 - j)   les gains en capital réalisés lors de l’aliénation d’éléments de la fortune privée; l’imposition distincte des gains immobiliers demeure réservée;
-- k)  les gains provenant des jeux de hasard exploités dans les maisons de jeu au sens de la loi fédérale sur les jeux d’argent, du 29 septembre 2017;<sup>(16)</sup>
-- l)   les gains de loterie ou d’opérations analogues jusqu’à concurrence de 1 000 francs;<sup>(4)</sup>
-- m) la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 francs, pour les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées;<sup>(5)</sup>
-- n)  les revenus perçus en vertu de la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020.<sup>(21)</sup>
+- k)  les gains provenant des jeux de casino exploités dans les maisons de jeu et autorisés par la loi fédérale sur les jeux d’argent, du 29 septembre 2017, pour autant que ces gains ne soient pas issus d’une activité lucrative indépendante;<sup>(23)</sup>
+- l)   les gains unitaires jusqu’à concurrence d’un montant d’un million de francs provenant de la participation à un jeu de grande envergure autorisé par la loi fédérale sur les jeux d’argent, du 29 septembre 2017, et de la participation en ligne à des jeux de casino autorisés par la loi fédérale sur les jeux d’argent, du 29 septembre 2017;<sup>(23)</sup>
+- m) les gains provenant d’un jeu de petite envergure autorisé par la loi fédérale sur les jeux d’argent, du 29 septembre 2017;<sup>(23)</sup>
+- n)  les gains unitaires jusqu’à concurrence de 1 000 francs provenant d’un jeu d’adresse ou d’une loterie destinés à promouvoir les ventes qui ne sont pas soumis à la loi fédérale sur les jeux d’argent, du 29 septembre 2017, selon l’article 1, alinéa 2, lettres d et e, de cette loi;<sup>(23)</sup>
+- o)  la solde des sapeurs-pompiers de milice, jusqu’à concurrence d’un montant annuel de 9 000 francs, pour les activités liées à l’accomplissement de leurs tâches essentielles (exercices, services de piquet, cours, inspections et interventions, notamment pour le sauvetage, la lutte contre le feu, la lutte contre les sinistres en général et la lutte contre les sinistres causés par les éléments naturels); les indemnités supplémentaires forfaitaires pour les cadres, les indemnités supplémentaires de fonction, les indemnités pour les travaux administratifs et les indemnités pour les prestations fournies volontairement ne sont pas exonérées;<sup>(23)</sup>
+- p)  les revenus perçus en vertu de la loi fédérale sur les prestations transitoires pour les chômeurs âgés, du 19 juin 2020.<sup>(23)</sup>
 
 ### Section 3 Détermination du revenu net
 
@@ -400,7 +401,8 @@ Sont déduits du revenu les frais qui sont justifiés par l'usage commercial ou 
 - h)  les contributions légales, statutaires ou réglementaires, uniques et périodiques, versées à des institutions de prévoyance en faveur du personnel de l'entreprise, à condition que toute utilisation contraire à leur but soit exclue;
 - i)   la taxe professionnelle communale;
 - j)   les intérêts de dettes commerciales ainsi que les intérêts versés sur le financement des participations d'au moins 20% au capital-actions ou au capital social d'une société de capitaux ou d'une société coopérative, dans la mesure où le détenteur les déclare comme fortune commerciale, au moment de leur acquisition;
-- k)  les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris.<sup>(20)</sup>
+- k)  les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris;<sup>(20)</sup>
+- l)   les sanctions visant à réduire le bénéfice, dans la mesure où elles n’ont pas de caractère pénal.<sup>(24)</sup>
 
 #### Art. 30A<sup>(15)</sup> Déduction des dépenses de recherche et de développement en cas d’activité lucrative indépendante  <a id="art-30a"></a>
 
@@ -448,9 +450,9 @@ Un montant de 25 000 francs au plus par enfant dont la garde est assurée par un
 
 Lorsque les époux vivent en ménage commun, un montant de 1 000 francs est déduit du produit du travail le plus bas qu’obtient l’un des conjoints pour une activité indépendante de la profession, du commerce ou de l’entreprise de l’autre; une déduction analogue est accordée lorsque l’un des conjoints fournit un travail important pour seconder l’autre dans sa profession, son commerce ou son entreprise.
 
-#### Art. 36A<sup>(4)</sup> Gains de loterie <a id="art-36a"></a>
+#### Art. 36A<sup>(23)</sup> Gains de loterie <a id="art-36a"></a>
 
-Sont déduits des gains de loterie ou d’opérations analogues (art. 26, lettre e) 5% à titre de mise, mais au plus 5 000 francs.
+Sont déduits des gains unitaires provenant des jeux d’argent non exonérés de l’impôt selon l’article 27, lettres l à n, 5% à titre de mise, mais au plus 5 000 francs. Sont déduites des gains unitaires provenant de la participation en ligne à des jeux de casino visés à l’article 27, lettre l, les mises prélevées du compte en ligne du joueur au cours de l’année fiscale, mais au plus 25 000 francs.
 
 #### Art. 36B<sup>(8)</sup> Frais de formation et de formation continue à des fins professionnelles<sup>(20)</sup> <a id="art-36b"></a>
 
@@ -468,17 +470,24 @@ Sont déduits du revenu les frais de formation et de formation continue à des f
 - b)  soit représenté au Grand Conseil;
 - c)  ait obtenu au moins 3% des voix lors de la dernière élection du Grand Conseil.<sup>(2)</sup>
 
-#### Art. 38 Frais et dépenses non déductibles <a id="art-38"></a>
+#### Art. 38<sup>(24)</sup> Frais et dépenses non déductibles <a id="art-38"></a>
 
-Ne peuvent pas être déduits les autres frais et dépenses, en particulier :
+<sup>1</sup> Ne peuvent pas être déduits les autres frais et dépenses, en particulier :
 
-- a)  les frais d'entretien du contribuable et de sa famille, y compris les loyers du logement et les dépenses privées résultant de sa situation professionnelle;
-- b) <sup>(8)</sup>
-- c)  les sommes affectées au remboursement des dettes;
-- d)  les frais d'acquisition, de production ou d'amélioration d'éléments de fortune, y compris les intérêts sur crédit de construction;
-- e)  les impôts de la Confédération, des cantons et des communes sur le revenu, sur les gains immobiliers et sur la fortune, ainsi que les impôts étrangers analogues;<sup>(3)</sup>
-- f)   les commissions non justifiées nominativement, qui ne sont pas conformes à l'usage commercial, ainsi que les intérêts de dettes chirographaires non justifiés;
-- g)  les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou étrangers.
+- a)  les frais d’entretien du contribuable et de sa famille, y compris les loyers du logement et les dépenses privées résultant de sa situation professionnelle;
+- b)  les sommes affectées au remboursement des dettes;
+- c)  les frais d’acquisition, de production ou d’amélioration d’éléments de fortune, y compris les intérêts sur crédit de construction;
+- d)  les impôts de la Confédération, des cantons et des communes sur le revenu, sur les gains immobiliers et sur la fortune, ainsi que les impôts étrangers analogues;
+- e)  les commissions non justifiées nominativement, qui ne sont pas conformes à l’usage commercial, ainsi que les intérêts de dettes chirographaires non justifiés;
+- f)   les versements de commissions occultes, au sens du droit pénal suisse;
+- g)  les dépenses qui permettent la commission d’infractions ou qui constituent la contrepartie à la commission d’infractions;
+- h)  les amendes et les peines pécuniaires;
+- i)   les sanctions financières administratives, dans la mesure où elles ont un caractère pénal.
+
+<sup>2</sup> Si des sanctions au sens de l’alinéa 1, lettres h et i, ont été prononcées par une autorité pénale ou administrative étrangère, elles sont déductibles si :
+
+- a)  la sanction est contraire à l’ordre public suisse; ou si
+- b)  le contribuable peut démontrer de manière crédible qu’il a entrepris tout ce qui est raisonnablement exigible pour se comporter conformément au droit.
 
 ### Section 4 Déductions sociales
 
@@ -499,7 +508,7 @@ Lorsqu’une personne est à charge de plusieurs contribuables, la déduction es
 
 #### Enfants majeurs
 
-- b)  chaque enfant majeur, jusqu’à l’âge de 25 ans révolus, qui, durant l’année civile, est apprenti au bénéfice d’un contrat d’apprentissage ou étudiant régulièrement inscrit dans un établissement d’enseignement secondaire ou supérieur, et dont la fortune ne dépasse pas 87 500 francs, lorsqu’il n’a pas un revenu supérieur à 15 333 francs (charge entière) ou 23 000 francs (demi-charge), pour celui des parents qui pourvoit à son entretien;<sup>(12)</sup>
+- b)  chaque enfant majeur, jusqu’à l’âge de 25 ans révolus, dont la fortune ne dépasse pas 87 500 francs, lorsqu’il n’a pas un revenu supérieur à 15 333 francs (charge entière) ou 23 000 francs (demi-charge), pour celui des parents qui pourvoit à son entretien;<sup>(21)</sup>
 
 #### Proches incapables de subvenir entièrement à leurs besoins
 
@@ -750,22 +759,13 @@ Taux de la <sup>Impôt maximum de</sup> Tranches <sup>Impôt total</sup> tranche
 | 888 470 fr. à | 1 110 586 fr. | 3,75‰ | 832,95 fr. | 3 415,05 fr. |
 | 1 110 587 fr. à | 1 332 703 fr. | 4,00‰ | 888,45 fr. | 4 303,50 fr. |
 | 1 332 704 fr.  à | 1 665 879 fr. | 4,25‰ | 1 416,00 fr. | 5 719,50 fr. |
-| plus de 1 665 879 fr. | 4,50‰ |
+
+4,50‰ plus de 1 665 879 fr<sup>.</sup>
 
 <sup>2</sup> La fortune de chaque contribuable célibataire, veuf, séparé de corps ou de fait ou divorcé est en outre divisée en tranches soumises à un impôt supplémentaire, conformément au tableau suivant. Il en est de même de la fortune des époux vivant en ménage commun.
 
-Taux Impôt Taux de <sup>réel du</sup> maximum <sup>Impôt</sup> Tranches chaque <sup>maximum</sup> total de la tranche de la tranche tranche
-
-| 1 fr. à | 111 059 fr. | 0,00 fr. | 0,00 fr. | 0,0000‰ | 0,0000‰ |
-|---|---|---|---|---|---|
-| 111 060 fr. à | 222 117 fr. | 12,50 fr. | 12,50 fr. | 0,1125‰ | 0,0563‰ |
-| 222 118 fr. à | 333 176 fr. | 15,25 fr. | 27,75 fr. | 0,1375‰ | 0,0833‰ |
-| 333 177 fr. à | 444 234 fr. | 33,30 fr. | 61,05 fr. | 0,3000‰ | 0,1374‰ |
-| 444 235 fr. à | 666 352 fr. | 72,20 fr. | 133,25 fr. | 0,3250‰ | 0,2000‰ |
-| 666 353 fr. à | 888 469 fr. | 116,60 fr. | 249,85 fr. | 0,5250‰ | 0,2812‰ |
-| 888 470 fr. à | 1 110 586 fr. | 124,95 fr. | 374,80 fr. | 0,5625‰ | 0,3375‰ |
-| 1 110 587 fr. à | 1 332 703 fr. | 177,70 fr. | 552,50 fr. | 0,8000‰ | 0,4146‰ |
 | 1 332 704 fr.  à | 1 665 879 fr. | 283,20 fr. | 835,70 fr. | 0,8500‰ | 0,5017‰ |
+|---|---|---|---|---|---|
 | 1 665 880 fr. à | 3 331 758 fr. 1 874,10 fr. | 2 709,80 fr. | 1,1250‰ | 0,8133‰ |
 | plus de 3 331 758 fr. | 1,3500‰ |
 
@@ -842,7 +842,7 @@ Les contribuables qui exercent une activité lucrative indépendante doivent cl�
 
 <sup>1</sup> Les barèmes prévus aux articles 41 et 59 sont adaptés, chaque année, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée.
 
-<sup>2</sup> Tous les 4 ans, le Conseil d’Etat adapte, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée, les montants en francs prévus aux articles 14, alinéa 3, lettre a, 27, lettre m, 29, alinéa 1, lettre a, et alinéa 2, 31, lettre d, 35, 36, 36A, 36B, 39, 40, 47, lettre h, et 58.<sup>(10)</sup>
+<sup>2</sup> Tous les 4 ans, le Conseil d’Etat adapte, en fonction de l’évolution de l’indice de renchérissement pour la période fiscale considérée, les montants en francs prévus aux articles 14, alinéa 3, lettre a, 27, lettre o, 29, alinéa 1, lettre a, et alinéa 2, 31, lettre d, 35, 36, 36A, 36B, 39, 40, 47, lettre h, et 58.<sup>(23)</sup>
 
 <sup>3</sup> L’indice de renchérissement pour la période fiscale considérée (année t) correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre de l’année t-2 à août de l’année t-1, arrondie à une décimale.
 
@@ -905,7 +905,7 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 2010, à l’excepti
 
 ### Modification du 29 août 2013
 
-<sup>8</sup> La première adaptation, selon l’article 67, alinéa 2, du montant prévu à l’article 27, lettre m, a lieu pour la période fiscale 2017. L’indice de référence est celui pour l’année de l’entrée en vigueur du nouveau droit.<sup>(5)</sup>
+<sup>8</sup> La première adaptation, selon l’article 67, alinéa 2, du montant prévu à l’article 27, lettre m, a lieu pour la période fiscale 2017. L’indice de référence est celui pour l’année de l’entrée en vigueur du nouveau droit.<sup>(23)</sup>
 
 ### Modification du 18 septembre 2015
 
@@ -931,6 +931,10 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 2010, à l’excepti
 
 <sup>15</sup> La première adaptation au renchérissement, selon l’article 67, alinéa 2, des montants prévus aux articles 36 et 39, alinéa 1, lettres a et b, a lieu pour la période fiscale 2021. L’indice de renchérissement pour l’année de référence est celui pour l’année de l’entrée en vigueur du nouveau droit.<sup>(17)</sup>
 
+### Modification du 2 septembre 2022
+
+<sup>16</sup> La première adaptation au renchérissement, selon l'article 67, alinéa 2, des montants prévus à l'article 36A a lieu pour la période fiscale 2025. L'indice de référence est celui pour l'année de l'entrée en vigueur du nouveau droit.<sup>(23)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur D 3 08 L sur l’imposition des personnes 27.09.2009 01.01.2010 physiques 
 
 Modifications et commentaires :
@@ -940,10 +944,25 @@ Modifications et commentaires :
 - 2. n. : 37/2, 72/6 15.05.2011 30.08.2011
 - 3. n.t. : 38/e 15.05.2011 30.08.2011
 - 4. n. : 27/l, 36A, 72/7; 29.08.2013 01.01.2014 n.t. : 26/e, 32/b, 37/1, 67/2
-- 5. n. : 27/m, 72/8; n.t. : 27/g, 67/2 29.08.2013 01.01.2014 6. n. : 18A, 18B, 18C, 18D, 49A; 20.09.2013 01.01.2014 n.t. : 3/2b, 18 (note), 18/1
-
-7\. n.t. : 35 19.09.2014 01.01.2013 8. n. : (d. : 18/2 >> 18/3) 18/2, 30/k, 36B, 18.09.2015 01.01.2016 72/9, 72/10; n.t. : 29, 32/b, 37/1, 67/2;
-
+- 5. n. : 27/m, 72/8; n.t. : 27/g, 67/2 29.08.2013 01.01.2014
+- 6. n. : 18A, 18B, 18C, 18D, 49A; 20.09.2013 01.01.2014 n.t. : 3/2b, 18 (note), 18/1
+- 7. n.t. : 35 19.09.2014 01.01.2013
+- 8. n. : (d. : 18/2 >> 18/3) 18/2, 30/k, 36B, 18.09.2015 01.01.2016 72/9, 72/10; n.t. : 29, 32/b, 37/1, 67/2;
 - a. : 38/b
-
-9\. n. : 72/11, 72/12; n.t. : 14, 67/2 15.10.2015 01.01.2016 10. n. : 72/13; n.t. : 29/1a, 67/2 17.12.2015 01.01.2017 Entrée en vigueur de la loi 11685 le 1<sup>er</sup> janvier 2017 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/13/2017 du 03.08.2017, confirmé par Arrêt TF 2C_735/2017, du 06.02.2018) 11. n.t. : rectification selon 7C/1, B 2 05 (5/4) 04.09.2018 04.09.2018 12. n.t. : 39/2b 21.09.2018 01.01.2019 13. n. : 72/14 ; n.t. : 35 21.09.2018 01.01.2019 14. n.t. : 39/2c 15.05.2019 01.01.2020 15. n. : 19C, 22/4, 22/5, 22/6, 22/7, 30A, 19.05.2019 01.01.2020 49/4; n.t. : 19B/1, 22/2, 22/3, 23/1b 16. n.t. : 27/k 13.09.2019 01.01.2019 17. n. : 72/15; n.t. : 36, 39/1 17.10.2019 01.01.2021 18. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d 16.01.2020 01.01.2020 19. n.t. : 4, 44/2, 44/6 16.01.2020 01.01.2021 20. n. : 3/2g; 30.10.2020 19.12.2020 n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2, 30/k, 36B (note), 36B phr. 1 21. n. : 27/n 12.11.2021 01.02.2022
+- 9. n. : 72/11, 72/12; n.t. : 14, 67/2 15.10.2015 01.01.2016
+- 10. n. : 72/13; n.t. : 29/1a, 67/2 17.12.2015 01.01.2017 Entrée en vigueur de la loi 11685 le 1<sup>er</sup> janvier 2017 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/13/2017 du 03.08.2017, confirmé par Arrêt TF 2C_735/2017, du 06.02.2018)
+- 11. n.t. : rectification selon 7C/1, B 2 05 (5/4) 04.09.2018 04.09.2018
+- 12. n.t. : 39/2b 21.09.2018 01.01.2019
+- 13. n. : 72/14 ; n.t. : 35 21.09.2018 01.01.2019
+- 14. n.t. : 39/2c 15.05.2019 01.01.2020
+- 15. n. : 19C, 22/4, 22/5, 22/6, 22/7, 30A, 19.05.2019 01.01.2020 49/4; n.t. : 19B/1, 22/2, 22/3, 23/1b
+- 16. n.t. : 27/k 13.09.2019 01.01.2019
+- 17. n. : 72/15; n.t. : 36, 39/1 17.10.2019 01.01.2021
+- 18. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d 16.01.2020 01.01.2020
+- 19. n.t. : 4, 44/2, 44/6 16.01.2020 01.01.2021
+- 20. n. : 3/2g; 30.10.2020 19.12.2020 n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2, 30/k, 36B (note), 36B phr. 1
+- 21. n.t. : 39/2b 30.10.2020 01.01.2023
+- 22. n. : 27/n 12.11.2021 01.02.2022
+- 23. n. : (d. : 27/l-n >> 27/n-p) 27/l, 27/m, 02.09.2022 01.01.2023 72/16; n.t. : 27/f, 27/k, 27/n, 36A, 67/2, 72/8;
+- a. : 26/e (d. : 26/f >> 26/e)
+- 24. n. : 30/l; n.t. : 38 23.09.2022 01.01.2023
