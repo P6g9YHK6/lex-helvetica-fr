@@ -4,7 +4,7 @@ nr: "601"
 title: "Loi sur les finances de l'Etat et des communes"
 short: "LFinEC"
 link: "https://www.lexfind.ch/fe/de/tol/11630"
-version_date: "2022-06-01"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -14,7 +14,7 @@ source_format: "pdf"
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 
-sur la proposition du Conseil d'Etat du 28 août 2013,
+sur la proposition du Conseil d'Etat, du 28 août 2013,
 
 décrète:
 
@@ -402,7 +402,7 @@ Le budget est établi selon les principes de l’annualité, de la spécialité,
 
 - a) l’autofinancement correspond à la somme du solde du compte de résultats et des amortissements du patrimoine administratif, déduction faite du prélèvement à la réserve pour amortissements;
 - b) les investissements nets pris en compte correspondent au montant net total porté au budget, déduction faite d’un écart statistique représentant 0,5% des revenus déterminants;
-- c) un volume correspondant à l'écart entre le montant net constaté dans les comptes et le montant minimum selon l'alinéa 1, déduction faite de l’écart statistique, peut être reporté à des exercices futurs dans une limite de cinq ans sans être inclus dans le calcul du degré d’autofinancement. Ce volume est toutefois limité au montant permettant de respecter la règle de l’autofinancement minimal. Ce volume est toutefois limité aux investissements autofinancés à 100%.
+- c) un volume correspondant à l'écart entre le montant net constaté dans les comptes et le montant minimum selon l'alinéa 1, déduction faite de l’écart statistique, peut être reporté à des exercices futurs dans une limite de cinq ans sans être inclus dans le calcul du degré d’autofinancement. Ce volume est toutefois limité aux investissements autofinancés à 100%.
 
 <sup>4</sup> Ne sont pas pris en considération dans le volume défini selon les alinéas 1 et 2:
 
@@ -417,7 +417,7 @@ Le budget est établi selon les principes de l’annualité, de la spécialité,
 
 <sup>6</sup> En cas de refus du budget par le Grand Conseil, les lois et décrets adoptés lors du débat consacré au budget deviennent caducs.
 
-[^art_30-1]: Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) et selon L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022 
+[^art_30-1]: Teneur selon L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019), L du 29 mars 2022 (FO 2022 N° 17) avec effet au 1er juin 2022 et un rectificatif du 5 mai 2023 (FO 2023 N° 18) avec effet immédiat 
 
 #### Circonstances extraordinaires
 
@@ -1163,17 +1163,19 @@ Cinq ans après l'entrée en vigueur du mécanisme de correction des pics conjon
 
 [^art_82a-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
 
-### Réserve pour investissements futurs
+### Réserve en faveur du développement durable
 
 #### Art. 82b[^art_82b-1] <a id="art-82b"></a>
 
-<sup>1</sup> Jusqu'en 2032, le Conseil d’Etat attribue à une réserve pour investissements futurs, lors de la clôture des comptes d’une année, en principe la moitié des revenus extraordinaires de la BNS, excédant la part ordinaire du bénéfice allouée au canton selon convention conclue entre le Département fédéral des finances et la BNS.
+<sup>1</sup> Jusqu’en 2032, le Conseil d’Etat attribue à une réserve en faveur du développement durable, lors de la clôture des comptes d’une année, en principe la moitié des revenus extraordinaires de la BNS, excédant la part ordinaire du bénéfice allouée au canton selon convention conclue entre le Département fédéral des finances et la BNS.
 
-<sup>2</sup> La réserve peut être utilisée pour financer des investissements dans les domaines de la mobilité, des énergies renouvelables et du développement durable.
+<sup>2</sup> La réserve peut être utilisée uniquement pour financer des charges d’exploitation et des dépenses d’investissement représentant un engagement en faveur des générations futures dans les domaines de la politique climatique et du développement durable.
 
-<sup>3</sup> La réserve peut être utilisée pour financer des crédits d’investissement jusqu’à concurrence de 50% de ceux-ci.
+<sup>3</sup> La réserve peut être utilisée pour financer les charges et les dépenses visées à l’alinéa 2 jusqu’à concurrence de 50% de celles-ci. Le détail des montants à prélever de la réserve et de leur affectation est intégré au rapport sur le budget.
 
-[^art_82b-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) 
+<sup>4</sup> Pour les exercices 2022 et 2023, la part des revenus de la BNS qui ne peut pas être attribuée à la réserve de politique conjoncturelle en raison de l’atteinte de la limite fixée à l’article 50, alinéa 2, est attribuée, le cas échéant, à la réserve en faveur du développement durable.
+
+[^art_82b-1]: Introduit par L du 25 juin 2019 (FO 2019 N° 28) avec effet au 1er septembre 2019 (ne s’applique pas aux comptes de l’exercice 2019) et modifié par L du 7 décembre 2022 (FO 2022 N° 51) avec effet au 1er janvier 2023 
 
 #### Art. 82c[^art_82c-1] <a id="art-82c"></a>
 
