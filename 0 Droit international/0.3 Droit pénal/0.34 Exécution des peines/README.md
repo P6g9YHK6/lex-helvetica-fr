@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 11](https://img.shields.io/badge/Actes-11-A3261F)
+![Actes: 12](https://img.shields.io/badge/Actes-12-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.343.1](0.343.1%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20sur%20le%20transf%C3%A8rement%20des%20personnes%20condamn%C3%A9es%20%281997%29.md) | Protocole additionnel du 18 décembre 1997 à la Convention sur le transfèrement des personnes condamnées |  | 2004-10-01 | 2020-05-05 ([RO 2020 1567](https://fedlex.data.admin.ch/eli/oc/2020/314)) |
 | [0.343.11](0.343.11%20Protocole%20portant%20amendement%20au%20Protocole%20additionnel%20%C3%A0%20la%20Convention%20sur%20le%20transf%C3%A8rement%E2%80%A6%20%282017%29.md) | Protocole du 22 novembre 2017 portant amendement au Protocole additionnel à la Convention sur le transfèrement des personnes condamnées |  | 2020-01-01 | 2020-01-01 ([RO 2019 5023](https://fedlex.data.admin.ch/eli/oc/2019/794)) |
 | [0.344.168](0.344.168%20Accord%20de%20r%C3%A9ciprocit%C3%A9%20avec%20la%20Barbade%20concernant%20la%20coop%C3%A9ration%E2%80%A6%20%28sous%20forme%20d%27un%20%C3%89change%20de%20notes%29.md) | Accord de réciprocité du 23 février 2004 entre la Suisse et la Barbade concernant la coopération en matière de transfèrement des personnes condamnées (sous forme d'un Échange de notes) |  | 2004-02-23 | 2004-02-23 ([RO 2004 3893](https://fedlex.data.admin.ch/eli/oc/2004/544)) |
+| [0.344.198](0.344.198%20Trait%C3%A9%20avec%20la%20R%C3%A9publique%20f%C3%A9d%C3%A9rative%20du%20Br%C3%A9sil%20sur%20le%20transf%C3%A8rement%20des%20personnes%20condamn%C3%A9es%20%282015%29.md) | Traité du 23 novembre 2015 entre la Confédération suisse et la République fédérative du Brésil sur le transfèrement des personnes condamnées |  | 2023-01-01 | 2023-01-01 ([RO 2022 716](https://fedlex.data.admin.ch/eli/oc/2022/716)) |
 | [0.344.294](0.344.294%20Convention%20avec%20la%20R%C3%A9publique%20de%20Cuba%20sur%20le%20transf%C3%A8rement%20des%20personnes%20condamn%C3%A9es%20%282006%29.md) | Convention du 27 juillet 2006 entre la Confédération suisse et la République de Cuba sur le transfèrement des personnes condamnées |  | 2011-07-01 | 2011-07-01 ([RO 2008 2531](https://fedlex.data.admin.ch/eli/oc/2008/360)) |
 | [0.344.318](0.344.318%20Convention%20sur%20le%20transf%C3%A8rement%20des%20personnes%20condamn%C3%A9es%20avec%20la%20R%C3%A9publique%20dominicaine%20%282013%29.md) | Convention du 16 janvier 2013 sur le transfèrement des personnes condamnées entre la Suisse et la République dominicaine |  | 2014-10-01 | 2014-10-01 ([RO 2014 3057](https://fedlex.data.admin.ch/eli/oc/2014/520)) |
 | [0.344.475](0.344.475%20Trait%C3%A9%20avec%20la%20R%C3%A9publique%20du%20Kosovo%20sur%20le%20transf%C3%A8rement%20des%20personnes%20condamn%C3%A9es%20%282012%29.md) | Traité du 14 mai 2012 entre la Confédération suisse et la République du Kosovo sur le transfèrement des personnes condamnées |  | 2014-05-11 | 2014-05-11 ([RO 2014 1005](https://fedlex.data.admin.ch/eli/oc/2014/230)) |
