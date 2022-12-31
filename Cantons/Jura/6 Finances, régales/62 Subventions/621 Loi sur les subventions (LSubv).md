@@ -4,7 +4,7 @@ nr: "621"
 title: "Loi sur les subventions"
 short: "LSubv"
 link: "https://www.lexfind.ch/fe/de/tol/9613"
-version_date: "2009-02-01"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2009-02-01"
 source_format: "pdf"
@@ -81,7 +81,7 @@ Le présent chapitre s'applique au législateur et aux autorités octroyant des 
 
 <sup>2</sup> En outre, les autorités compétentes prennent en considération les répercussions financières  conformément à l'article 8 de la loi sur les finances cantonales[^art_7-1].
 
-[^art_7-1]: 
+[^art_7-1]: RSJU 611 
 
 ### Légalité
 
@@ -121,7 +121,7 @@ Le but visé par la subvention ne doit pas pouvoir être atteint par des moyens 
 
 <sup>2</sup> La capacité financière d’une commune est définie par l’indice des ressources conformément à la loi concernant la péréquation financière[^art_12-1].
 
-[^art_12-1]: RSJU 651 RSJU 175.1 
+[^art_12-1]: RSJU 651 
 
 ### Conditions et charges
 
@@ -182,7 +182,7 @@ Les subventions accordées aux communes pour l’accomplissement de certaines t�
 
 La procédure de dépense arrêtée dans la loi sur les finances cantonales[^art_20-1] doit être respectée lors de l'octroi de subventions.
 
-[^art_20-1]: 
+[^art_20-1]: RSJU 611 
 
 #### Travaux en cours et mise en chantier
 
@@ -260,7 +260,7 @@ La procédure de dépense arrêtée dans la loi sur les finances cantonales[^art
 - d) les tâches à accomplir et leurs modalités d'exécution;
 - e) le délai imparti pour les accomplir.
 
-[^art_26-1]: 
+[^art_26-1]: RSJU 175.1 
 
 #### Contrat
 
@@ -344,13 +344,14 @@ Un dépassement du montant de la subvention fixé par décision ou contrat de dr
 
 ##### Art. 34 <a id="art-34"></a>
 
-<sup>1</sup> L'autorité compétente vérifie, avant tout versement total ou partiel, l'existence de dettes du bénéficiaire en faveur de l'Etat. Le cas échéant, elle peut compenser la subvention à verser avec lesdites dettes.
+<sup>1</sup> L'autorité compétente vérifie, avant tout versement total ou partiel, l'existence de dettes du bénéficiaire en faveur de l'Etat. A cette fin, elle obtient les informations nécessaires auprès d'autre unités administratives, y compris auprès des autorités fiscales. Le cas échéant, l'autorité compétente peut compenser la subvention à verser avec lesdites dettes.[^art_34-1]
 
-<sup>2</sup> La compensation doit respecter notamment les conditions des articles 120 et suivants du Code des obligations[^art_34-1] et les règles particulières en cas de poursuite pour dettes et faillite.
+<sup>2</sup> La compensation doit respecter notamment les conditions des articles 120 et suivants du Code des obligations[^art_34-2] et les règles particulières en cas de poursuite pour dettes et faillite.
 
 <sup>3</sup> L'autorité compétente informe sans délai le bénéficiaire concerné par la compensation et, si nécessaire, rend une décision.
 
-[^art_34-1]: RS 220 RS 281.1 
+[^art_34-1]: Nouvelle teneur selon le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier 
+[^art_34-2]: RS 220 
 
 ### Section 5 : Surveillance et révision
 
@@ -380,7 +381,7 @@ Un dépassement du montant de la subvention fixé par décision ou contrat de dr
 
 Selon les circonstances, l'autorité octroyant une subvention peut exiger que les institutions publiques et privées subventionnées fassent réviser leurs comptes par un organe compétent indépendant. Cette charge est mentionnée dans la décision d'octroi ou dans le contrat.
 
-#### Surveillance du Contrôle des
+#### Surveillance du Contrôle des finances
 
 ##### Art. 38 <a id="art-38"></a>
 
@@ -404,7 +405,7 @@ La surveillance du Contrôle des finances s’étend, sous réserve de dispositi
 
 <sup>6</sup> La décision de révocation entrée en force vaut titre de mainlevée définitive au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^art_39-1].
 
-[^art_39-1]: 
+[^art_39-1]: RS 281.1 
 
 ##### a) Changement de circonstances et faits nouveaux
 
@@ -491,7 +492,7 @@ La surveillance du Contrôle des finances s’étend, sous réserve de dispositi
 
 Les décisions rendues en vertu de la présente loi sont susceptibles d’opposition et de recours conformément au Code de procédure administrative[^art_47-1].
 
-[^art_47-1]: 
+[^art_47-1]: RSJU 175.1 
 
 ## Chapitre V : Dispositions d'exécution, transitoires et finales
 
