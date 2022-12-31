@@ -4,7 +4,7 @@ nr: "C 2 05"
 title: "Loi sur la formation professionnelle"
 short: "LFP"
 link: "https://www.lexfind.ch/fe/de/tol/31507"
-version_date: "2021-08-31"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -352,7 +352,7 @@ Le département peut mettre en place, à titre exceptionnel, des procédures de 
 
 <sup>3</sup> Le département veille à ce que les filières de maturité professionnelle puissent être suivies selon la voie duale (entreprise et école professionnelle) ou à plein temps dans une école de métiers.
 
-<sup>4</sup> Les filières de maturité professionnelle fédérale sont organisées conformément à l’ordonnance fédérale sur la maturité professionnelle et aux prescriptions cantonales en matière de maturité professionnelle.
+<sup>4</sup> Les filières de maturité professionnelle fédérale sont organisées conformément à l’ordonnance sur la maturité professionnelle fédérale, du 24 juin 2009, et aux prescriptions cantonales en matière de maturité professionnelle.<sup>(22)</sup>
 
 <sup>5</sup> L’enseignement menant à la maturité professionnelle dispensé dans un établissement public d’enseignement professionnel est gratuit.
 
@@ -575,7 +575,8 @@ La participation financière du canton en matière de contributions intercantona
 - a)  paritairement les associations professionnelles;
 - b)  les associations professionnelles qui font un effort particulier pour améliorer la formation professionnelle et faciliter la formation continue;
 - c)  l’Etat, les collectivités publiques qui en dépendent et les établissements de droit public en faveur de leur personnel;
-- d)  les entreprises privées à titre individuel, dont le secteur d’activité n’est pas couvert par une ou plusieurs associations professionnelles, pour autant qu'elles passent par une organisation paritaire.
+- d)  les entreprises privées à titre individuel, dont le secteur d’activité n’est pas couvert par une ou plusieurs associations professionnelles, pour autant qu'elles passent par une organisation paritaire;
+- e)  en matière de formation continue, les entreprises privées ou autres organisations privées domiciliées dans le canton, pour leur personnel employé dans le canton, et destinées à pallier une pénurie de qualifications constatée dans un secteur économique particulier.<sup>(22)</sup>
 
 <sup>3</sup> La participation financière prévue à l’alinéa 2, lettre d, n’intervient qu’à titre exceptionnel et sous les conditions définies par voie réglementaire, pour autant que l’entreprise privée soit astreinte au paiement de la cotisation à la fondation<sup>(5)</sup> en qualité d’employeur ou d'employeuse au sens de l’article 62 de la présente loi.
 
@@ -584,52 +585,54 @@ La participation financière du canton en matière de contributions intercantona
 - a)  frais de cours interentreprises ou de cours dispensés dans des lieux de formation comparables, tels que définis par le conseil interprofessionnel pour la formation, non couverts par les subventions fédérales et cantonales;
 - b)  organisation de stages interentreprises;
 - c)  mesures d’appui n’étant pas prises en charge par les établissements d’enseignement professionnel;
-- d)  frais de formation des membres des commissions de formation professionnelle;
-- e)  frais de matériel pour les procédures de qualification;
-- f)   mesures d’aide à la formation continue à des fins professionnelles ou à la préparation d’examens supérieurs n’étant pas pris en charge par les subventions cantonales ou fédérales;
-- g)  information paritaire donnée aux personnes en formation;
-- h)  actions de promotion pour la formation professionnelle et continue;
-- i)   mesures incitatives visant à une qualification professionnelle.
+- d)  frais de matériel pour les procédures de qualification;<sup>(22)</sup>
+- e)  mesures d’aide à la formation continue à des fins professionnelles ou à la préparation d’examens supérieurs n’étant pas pris en charge par les subventions cantonales ou fédérales;<sup>(22)</sup>
+- f)   information paritaire donnée aux personnes en formation;<sup>(22)</sup>
+- g)  actions de promotion pour la formation professionnelle et continue;<sup>(22)</sup>
+- h)  mesures incitatives visant à une qualification professionnelle.<sup>(22)</sup>
 
 <sup>5</sup> Aucune participation financière ne peut être octroyée en faveur d'un bénéficiaire qui fait l'objet, en vertu de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction en force prononcée par le département de l’économie et de l'emploi<sup>(21)</sup>.
 
 #### Art. 61 Ressources de la fondation<sup>(5)</sup> <a id="art-61"></a>
 
-<sup>1</sup> Les ressources de la fondation<sup>(5)</sup> sont constituées par :
+<sup>1</sup> Les ressources de la fondation sont constituées par :
 
-- a)  une cotisation à la charge des employeurs et des employeuses définis à l’article 62;
-- b)  des subventions annuelles de fonctionnement allouées par l'Etat.<sup>(13)</sup>
+- a)  une cotisation, fixée par le Conseil d’Etat, conformément à l’article 63, à la charge des employeuses et employeurs définis à l’article 62;
+- b)  d’éventuels dons, legs ou autres contributions.<sup>(22)</sup>
 
-<sup>2</sup> Les ressources de la fondation<sup>(5)</sup> sont fixées chaque année en fonction des besoins réels définis par la direction de la fondation<sup>(5)</sup>. Le montant des ressources ainsi arrêté ne doit pas dépasser 5‰ de la masse salariale générale.
+<sup>2</sup> Le versement à la fondation<sup>(5)</sup> libère les employeurs et les employeuses des prestations aux fonds fédéraux de branches dans le respect des dispositions de la loi fédérale.<sup>(22)</sup>
 
-<sup>3</sup> La subvention est fixée par le Conseil d’Etat selon le taux suivant :
+#### Art. 62<sup>(22)</sup> Employeuses et employeurs assujettis <a id="art-62"></a>
 
-- a)  30% lorsque le montant des ressources nécessaires pour couvrir les besoins de la fondation<sup>(5)</sup> est inférieur ou égal à 2‰ de la masse salariale générale;
-- b)  40% lorsque le montant des ressources nécessaires pour couvrir les besoins de la fondation<sup>(5)</sup> se situe entre 2 et 5‰ de la masse salariale générale.
+Sont astreints au paiement de la cotisation, au sens de l’article 61, alinéa 1, lettre a, les employeuses et employeurs tenus de s’affilier à une caisse d’allocations familiales et qui sont astreints au paiement de contributions, en application des articles 23, alinéa 1, et 27 de la loi sur les allocations familiales, du 1<sup>er</sup> mars 1996.
 
-<sup>4</sup> La cotisation est fixée par le Conseil d’Etat, conformément à l’article 63, après déduction de la subvention telle qu’elle est déterminée à l’alinéa 3.
+#### Art. 63<sup>(22)</sup> Cotisation et budget <a id="art-63"></a>
 
-<sup>5</sup> En cas d’excédent des ressources, le montant de la subvention dépassant les taux prévus à l’alinéa 3 est rétrocédé à l’Etat. Il est tenu compte du solde de cet excédent pour la fixation de la cotisation de l’exercice suivant.
+<sup>1</sup> Les employeuses et employeurs visés à l’article 62 paient la cotisation fixée en pour mille des salaires soumis à cotisations prévues dans la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, versés aux personnes dépendantes de l’établissement stable qu’ils possèdent dans le canton (ci-après : masse salariale).
 
-<sup>6</sup> Le versement à la fondation<sup>(5)</sup> libère les employeurs et les employeuses des prestations aux fonds fédéraux de branches dans le respect des dispositions de la loi fédérale.
+<sup>2</sup> Les employeuses et employeurs sont répartis en 4 catégories en fonction du volume de leur masse salariale soumise à cotisations. Les seuils définissant ces catégories sont les suivants :
 
-#### Art. 62 Affiliation <a id="art-62"></a>
+- a)  catégorie 1 : jusqu’à 2,5 millions de francs de masse salariale;
+- b)  catégorie 2 : à partir de 2,5 millions de francs jusqu’à 10 millions de francs de masse salariale;
+- c)  catégorie 3 : à partir de 10 millions de francs jusqu’à 50 millions de francs de masse salariale;
+- d)  catégorie 4 : dès 50 millions de francs de masse salariale.
 
-Sont astreints à la cotisation, au sens de l’article 61, alinéa 1, lettre a, les employeurs et les employeuses tenus de s’affilier à une caisse d’allocations familiales et astreints au paiement de contributions, conformément aux articles 23, alinéa 1, et 27 de la loi sur les allocations familiales, du 1<sup>er</sup> mars 1996 (ci-après : la loi sur les allocations familiales).
+<sup>3</sup> Le taux de cotisation, pour chaque catégorie visée à l’alinéa 2, est fixé par le Conseil d’Etat en octobre, sur proposition du conseil de fondation, de manière à couvrir les frais découlant de l’application de la présente loi. Les taux de cotisation de chacune des catégories sont au minimum de 0,3‰ et au maximum de 1,5‰. Le taux de cotisation moyen sur la masse salariale cantonale est d’au minimum 0,5‰.
 
-#### Art. 63 Fixation de la cotisation <a id="art-63"></a>
+<sup>4</sup> Les cotisations versées au titre de la présente loi sont affectées exclusivement :
 
-<sup>1</sup> La cotisation est fixée chaque année par le Conseil d’Etat en francs par salarié et salariée.
+- a)  au financement des activités prévues par la présente loi;
+- b)  à la couverture des frais de gestion des caisses pour la perception des cotisations, dont le taux est fixé par le Conseil d’Etat, sur proposition du conseil de fondation.
 
-<sup>2</sup> Sont considérées comme personnes salariées, au sens de l’alinéa 1, toutes les personnes occupées par un employeur ou une employeuse visé à l’article 62 au mois de décembre de l’année précédant la fixation de la cotisation par le Conseil d’Etat.
+<sup>5</sup> Le budget annuel de la fondation est établi chaque année par le conseil de fondation.
 
-<sup>3</sup> Les modalités nécessaires pour la détermination de l’effectif des salariés et des salariées occupés par les employeurs ou les employeuses astreints au paiement de la cotisation sont fixées par le règlement.
+<sup>6</sup> Les éventuels excédents de ressources peuvent être reportés sur les exercices suivants.
 
-#### Art. 64 Organes chargés de la perception <a id="art-64"></a>
+#### Art. 64<sup>(22)</sup> Organes chargés de la perception <a id="art-64"></a>
 
-<sup>1</sup> La cotisation est perçue par les caisses d’allocations familiales regroupant les employeurs et employeuses visés à l’article 62.
+<sup>1</sup> Les caisses d’allocations familiales regroupant les employeuses et employeurs visés à l’article 62 sont chargées de la perception de la cotisation.
 
-<sup>2</sup> Le règlement fixe les modalités de la perception et du transfert des montants prélevés à la direction de la fondation<sup>(5)</sup>.
+<sup>2</sup> Le Conseil d’Etat fixe par voie réglementaire les modalités de la perception et du transfert à la fondation des montants prélevés.
 
 #### Art. 65 Compétences relatives à la procédure <a id="art-65"></a>
 
@@ -653,31 +656,33 @@ Les caisses d’allocations familiales, fonctionnant en tant qu’organes charg�
 
 <sup>1</sup> Les frais administratifs de perception sont inclus dans la cotisation.
 
-<sup>2</sup> Les organes chargés de la perception facturent les frais effectifs à l’administration de la fondation<sup>(5)</sup>.
+<sup>2</sup> Les organes chargés de la perception au sens de l’article 64 déduisent les frais de gestion lors du transfert de la cotisation à la fondation.<sup>(22)</sup>
 
-#### Art. 68 Obligation de renseigner de l’employeur ou l'employeuse <a id="art-68"></a>
+#### Art. 68<sup>(22)</sup> Obligation de renseigner de l’employeuse ou de l’employeur <a id="art-68"></a>
 
-L’employeur ou l'employeuse doit fournir tous les renseignements nécessaires notamment à l’assujettissement, à la fixation et à la perception de la cotisation.
+L’employeuse ou l’employeur doit fournir tous les renseignements nécessaires notamment à l’assujettissement, à la fixation et à la perception de la cotisation.
 
-#### Art. 69 Direction de la fondation<sup>(5)</sup> <a id="art-69"></a>
+#### Art. 69 Conseil de la fondation<sup>(22)</sup> <a id="art-69"></a>
 
-<sup>1</sup> La fondation<sup>(5)</sup> est gérée par un organe tripartite formé de personnes représentant l’Etat, les associations professionnelles d’employeurs et d'employeuses ainsi que de travailleurs et de travailleuses.
+<sup>1</sup> La fondation est gérée par un conseil tripartite formé de personnes représentant l’Etat, les associations professionnelles d’employeuses et d’employeurs ainsi que de travailleuses et de travailleurs.<sup>(22)</sup>
 
 <sup>2</sup> Un règlement fixe les conditions de constitution et de fonctionnement de cet organe.
 
 <sup>3</sup> Les articles 10 à 12, 14 à 17, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables.<sup>(18)</sup>
 
-#### Art. 70 Conditions de prise en charge des mesures <a id="art-70"></a>
+#### Art. 70<sup>(22)</sup> Conditions de prise en charge des mesures <a id="art-70"></a>
 
-<sup>1</sup> La direction de la fondation<sup>(5)</sup> reçoit les demandes en vue des participations financières prévues à l’article 60, alinéa 2.
+<sup>1</sup> La fondation reçoit les demandes en vue des participations financières prévues à l’article 60, alinéa 2.
 
-<sup>2</sup> L’unanimité des parties est requise pour l’acceptation par la direction de la fondation<sup>(5)</sup> des requêtes présentées.
+<sup>2</sup> Les requêtes sont acceptées à l’unanimité du conseil de fondation sous réserve des éventuelles abstentions.
 
-<sup>3</sup> La direction de la fondation<sup>(5)</sup> établit chaque année un rapport de gestion destiné au Conseil d’Etat et au conseil interprofessionnel pour la formation.
+<sup>3</sup> La fondation établit chaque année un rapport de gestion destiné au Conseil d’Etat et au conseil interprofessionnel pour la formation.
 
-#### Art. 71 Recours <a id="art-71"></a>
+#### Art. 71<sup>(22)</sup> Recours <a id="art-71"></a>
 
-Les décisions de la direction de la fondation<sup>(5)</sup> peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice<sup>(11)</sup>.
+<sup>1</sup> Les décisions du conseil de fondation peuvent faire l’objet d’une réclamation auprès du conseil de fondation.
+
+<sup>2</sup> Les décisions rendues sur réclamation au sens de l’alinéa 1 peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice.
 
 #### Art. 71A<sup>(15)</sup> Approbation des statuts <a id="art-71a"></a>
 
@@ -804,7 +809,7 @@ Afin de promouvoir une formation professionnelle de qualité et de renforcer la 
 
 <sup>5</sup> Les participants aux séances de la commission de validation des acquis reçoivent un jeton de présence dont le montant est fixé par le Conseil d'Etat.
 
-<sup>6</sup> Les décisions prises par la commission de validation des acquis peuvent faire l’objet d’une opposition auprès de l’office dans un délai de 30 jours à compter de la notification de la décision. Pour le surplus, la procédure est régie par l’article 48, alinéas 2 et 3, de la présente loi.
+<sup>6</sup> Les décisions prises par la commission de validation des acquis peuvent faire l’objet d’une opposition auprès de l’office dans un délai de 30 jours à compter de la notification de la décision.<sup>(22)</sup>
 
 ## Titre IX Dispositions finales
 
@@ -890,3 +895,4 @@ Modifications :
 - 19. n.t. : rectification selon 7C/1, B 2 05 (4/1, 04.09.2018 04.09.2018 60/5)
 - 20. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (60/5)
 - 21. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (60/5)
+- 22. n. : 60/2e; 02.09.2022 01.01.2023 n.t. : 35/4, 61/1, 62, 63, 64, 67/2, 68, 69 (note), 69/1, 70, 71, 82/6; a. : 60/4d (d. : 60/4e-i >> 60/4d-h), 61/2, 61/3, 61/4, 61/5 (d. : 61/6 >> 61/2)
