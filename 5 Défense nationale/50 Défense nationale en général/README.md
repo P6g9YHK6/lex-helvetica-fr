@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [501.31](501.31%20Ordonnance%20sur%20le%20Service%20sanitaire%20coordonn%C3%A9%20%28OSSC%29.md) | Ordonnance du 27 avril 2005 sur le Service sanitaire coordonné (OSSC) | OSSC | 2005-06-01 | 2016-02-01 ([RO 2016 103](https://fedlex.data.admin.ch/eli/oc/2016/16)) |
+| [501.31](501.31%20Ordonnance%20sur%20le%20Service%20sanitaire%20coordonn%C3%A9%20%28OSSC%29.md) | Ordonnance du 27 avril 2005 sur le Service sanitaire coordonné (OSSC) | OSSC | 2005-06-01 | 2023-01-01 ([RO 2022 570](https://fedlex.data.admin.ch/eli/oc/2022/570)) |
