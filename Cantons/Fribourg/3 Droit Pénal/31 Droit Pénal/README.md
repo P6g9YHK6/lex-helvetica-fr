@@ -8,5 +8,5 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [31.1](31.1%20Loi%20d%27application%20du%20code%20p%C3%A9nal%20%28LACP%29.md) | Loi d'application du code pénal | LACP | 2003-01-01 | 2022-01-01 ([FR 2021_120](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6889/pdf_file)) |
+| [31.1](31.1%20Loi%20d%27application%20du%20code%20p%C3%A9nal%20%28LACP%29.md) | Loi d'application du code pénal | LACP | 2003-01-01 | 2023-01-01 ([FR 2022_110](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8517/pdf_file)) |
 | [31.16](31.16%20Tarif%20relatif%20%C3%A0%20la%20participation%20financi%C3%A8re%20des%20personnes%20astreintes%20%C3%A0%20un%20programme%20de%20pr%C3%A9vention%E2%80%A6.md) | Tarif relatif à la participation financière des personnes astreintes à un programme de prévention de la violence |  | 2020-09-01 | 2020-09-01 ([FR 2020_100](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/6145/pdf_file)) |
