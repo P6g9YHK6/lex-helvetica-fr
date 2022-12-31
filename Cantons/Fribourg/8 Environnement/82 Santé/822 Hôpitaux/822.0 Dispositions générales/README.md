@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [822.0.13](822.0.13%20Ordonnance%20relative%20au%20versement%20d%27une%20indemnit%C3%A9%20pour%20la%20reprise%2C%20par%20le%20R%C3%A9seau%20hospitalier%E2%80%A6.md) | Ordonnance relative au versement d'une indemnité pour la reprise, par le Réseau hospitalier fribourgeois, des biens hospitaliers |  | 2007-11-01 | 2007-11-01 |
 | [822.0.21](822.0.21%20Ordonnance%20fixant%20la%20liste%20des%20h%C3%B4pitaux%20et%20des%20maisons%20de%20naissance.md) | Ordonnance fixant la liste des hôpitaux et des maisons de naissance |  | 2005-08-01 | 2022-09-01 ([FR 2022_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8143/pdf_file)) |
 | [822.0.3](822.0.3%20Loi%20concernant%20le%20financement%20des%20h%C3%B4pitaux%20et%20des%20maisons%20de%20naissance%20%28LFiH%29.md) | Loi concernant le financement des hôpitaux et des maisons de naissance | LFiH | 2012-01-01 | 2012-01-01 ([FR 2011_122](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3255/pdf_file)) |
+| [822.0.33](822.0.33%20Ordonnance%20fixant%20la%20part%20cantonale%20%C3%A0%20la%20r%C3%A9mun%C3%A9ration%20des%20prestations%20hospitali%C3%A8res%20pour%20l%27ann%C3%A9e%E2%80%A6.md) | Ordonnance fixant la part cantonale à la rémunération des prestations hospitalières pour l'année 2023 |  | 2023-01-01 | 2023-01-01 ([FR 2022_020](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7231/pdf_file)) |
 | [822.0.37](822.0.37%20Ordonnance%20fixant%20les%20tarifs%20de%20r%C3%A9f%C3%A9rence%20des%20h%C3%B4pitaux%20et%20des%20maisons%20de%20naissance.md) | Ordonnance fixant les tarifs de référence des hôpitaux et des maisons de naissance |  | 2012-01-01 | 2022-01-01 ([FR 2021_169](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7099/pdf_file)) |
 | [822.0.38](822.0.38%20Ordonnance%20fixant%20un%20forfait%20provisoire%20pour%20l%27utilisation%20de%20l%27infrastructure%20lors%20d%27accouchements%E2%80%A6.md) | Ordonnance fixant un forfait provisoire pour l'utilisation de l'infrastructure lors d'accouchements ambulatoires en maison de naissance |  | 2012-01-01 | 2012-01-01 ([FR 2012_041](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/3411/pdf_file)) |
 | [822.0.6](822.0.6%20Convention%20sur%20les%20contributions%20des%20cantons%20aux%20h%C3%B4pitaux%20relative%20au%20financement%20de%20la%20formation%E2%80%A6.md) | Convention sur les contributions des cantons aux hôpitaux relative au financement de la formation médicale postgrade et sur la compensation intercantonale des charges | Convention sur le financement de la formation postgrade, CFFP | 2022-01-25 | 2022-01-25 ([FR 2021_138](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7027/pdf_file)) |
