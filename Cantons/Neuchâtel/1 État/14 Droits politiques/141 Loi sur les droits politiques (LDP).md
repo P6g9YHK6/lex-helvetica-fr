@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2022-07-01"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -226,6 +226,8 @@ Le matériel de vote se compose d'une enveloppe de transmission contenant les bu
 
 <sup>1</sup> La chancellerie d'Etat, pour le compte des communes et de manière individualisée, fait parvenir simultanément aux électrices et électeurs de chacune d'entre elles, le matériel de vote nécessaire pour exercer leur droit de vote au bureau de vote ou par correspondance.
 
+<sup>1bis</sup> Le matériel de vote des électrices et électeurs protégés par une mesure de protection de l’adulte est adressé directement à leur domicile.
+
 <sup>2</sup> Le matériel de vote doit parvenir aux électrices et électeurs des communes:
 
 - a) pour les élections et les votations fédérales, cantonales et communales au plus tôt quatre semaines mais au plus tard trois semaines avant le jour fixé pour l'élection ou pour la votation;
@@ -237,7 +239,7 @@ Le matériel de vote se compose d'une enveloppe de transmission contenant les bu
 
 <sup>5</sup> Les bulletins électoraux ou de vote fournis par la chancellerie d'Etat sont également mis à disposition des électrices et des électeurs par les communes dans les administrations communales et les locaux de vote.
 
-[^art_9a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, modifié par L du 4 septembre 2007 (FO 2007 N° 68) et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 
+[^art_9a-1]: Teneur selon L du 4 septembre 2007 (FO 2007 N° 68), L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 et L du 27 septembre 2022 (FO 2022 N° 42) avec effet au 1er janvier 2023 
 
 #### Frais du scrutin
 
@@ -258,8 +260,6 @@ Le matériel de vote se compose d'une enveloppe de transmission contenant les bu
 - c) du syndicat intercommunal, pour les scrutins du syndicat.
 
 [^art_10-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 mai 2006 (FO 2006 N° 42) 
-
-#### Convocation des électeurs
 
 ##### Art. 11[^art_11-1] <a id="art-11"></a>
 
@@ -317,11 +317,13 @@ Les travaux de dépouillement peuvent commencer le dimanche matin à condition q
 
 [^art_14-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
 
-#### Indemnisation des membres des
+#### Indemnisation des membres des bureaux
 
 ##### Art. 15 <a id="art-15"></a>
 
 La commune peut verser aux membres des bureaux une indemnité dont elle arrête le montant.
+
+#### Locaux de vote et de dépouillement
 
 ##### Art. 16 <a id="art-16"></a>
 
