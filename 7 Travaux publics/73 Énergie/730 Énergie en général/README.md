@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [730.0](730.0%20Loi%20sur%20l%27%C3%A9nergie%20%28LEne%29.md) | Loi du 30 septembre 2016 sur l'énergie (LEne) | LEne | 2018-01-01 | 2022-10-01 ([RO 2022 543](https://fedlex.data.admin.ch/eli/oc/2022/543)) |
+| [730.0](730.0%20Loi%20sur%20l%27%C3%A9nergie%20%28LEne%29.md) | Loi du 30 septembre 2016 sur l'énergie (LEne) | LEne | 2018-01-01 | 2023-01-01 ([RO 2022 729](https://fedlex.data.admin.ch/eli/oc/2022/729)) |
 | [730.01](730.01%20Ordonnance%20sur%20l%27%C3%A9nergie%20%28OEne%29.md) | Ordonnance du 1<sup>er</sup> novembre 2017 sur l'énergie (OEne) | OEne | 2018-01-01 | 2022-01-01 ([RO 2021 828](https://fedlex.data.admin.ch/eli/oc/2021/828)) |
 | [730.010.1](730.010.1%20Ordonnance%20du%20DETEC%20sur%20la%20garantie%20d%27origine%20et%20le%20marquage%20de%20l%27%C3%A9lectricit%C3%A9%20%28OGOM%29.md) | Ordonnance du DETEC du 1<sup>er</sup> novembre 2017 sur la garantie d'origine et le marquage de l'électricité (OGOM) | OGOM | 2018-01-01 | 2022-01-01 ([RO 2021 829](https://fedlex.data.admin.ch/eli/oc/2021/829)) |
 | [730.014.1](730.014.1%20Ordonnance%20du%20DETEC%20concernant%20le%20calcul%20des%20co%C3%BBts%20imputables%20des%20mesures%20d%27exploitation%20visant%E2%80%A6%20%28Ocach%29.md) | Ordonnance du DETEC du 11 mars 2016 concernant le calcul des coûts imputables des mesures d'exploitation visant à assainir des centrales hydroélectriques (Ocach) | Ocach | 2016-04-01 | 2018-01-01 ([RO 2017 6939](https://fedlex.data.admin.ch/eli/oc/2017/764)) |
