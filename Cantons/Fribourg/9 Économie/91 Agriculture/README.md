@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
+![Actes: 31](https://img.shields.io/badge/Actes-31-A3261F)
 
 ## Domaines
 
@@ -13,4 +13,5 @@
 | [912](912%20Production%20v%C3%A9g%C3%A9tale/) | Production végétale | <details><summary>5 actes, voir le contenu</summary>📂 <a href="912%20Production%20v%C3%A9g%C3%A9tale/912.4%20Viticulture/">912.4</a> Viticulture (2)<br>📂 <a href="912%20Production%20v%C3%A9g%C3%A9tale/912.5%20Protection%20des%20v%C3%A9g%C3%A9taux/">912.5</a> Protection des végétaux (3)</details> |
 | [913](913%20Production%20animale/) | Production animale | <details><summary>3 actes, voir le contenu</summary>📂 <a href="913%20Production%20animale/913.4%20Abeilles/">913.4</a> Abeilles (3)</details> |
 | [914](914%20Epizooties%2C%20assurance%20et%20commerce%20du%20b%C3%A9tail/) | Epizooties, assurance et commerce du bétail | <details><summary>12 actes, voir le contenu</summary>📂 <a href="914%20Epizooties%2C%20assurance%20et%20commerce%20du%20b%C3%A9tail/914.1%20Lutte%20contre%20les%20%C3%A9pizooties/">914.1</a> Lutte contre les épizooties (9)<br>📂 <a href="914%20Epizooties%2C%20assurance%20et%20commerce%20du%20b%C3%A9tail/914.2%20Assurance%20du%20b%C3%A9tail%20et%20d%27autres%20animaux/">914.2</a> Assurance du bétail et d&#x27;autres animaux (3)</details> |
+| [915](915%20Subventions/) | Subventions | <details><summary>1 actes, voir le contenu</summary>📄 <a href="915%20Subventions/915.11%20Ordonnance%20pour%20le%20soutien%20des%20installations%20de%20r%C3%A9cup%C3%A9ration%20de%20chaleur%20dans%20l%27agriculture.md">915.11</a> Ordonnance pour le soutien des installations de récupération de chaleur dans l&#x27;agriculture</details> |
 | [917](917%20Am%C3%A9liorations%20fonci%C3%A8res/) | Améliorations foncières | <details><summary>3 actes, voir le contenu</summary>📄 <a href="917%20Am%C3%A9liorations%20fonci%C3%A8res/917.1%20Loi%20sur%20les%20am%C3%A9liorations%20fonci%C3%A8res%20%28LAF%29.md">917.1</a> Loi sur les améliorations foncières<br>📄 <a href="917%20Am%C3%A9liorations%20fonci%C3%A8res/917.11%20R%C3%A8glement%20d%27ex%C3%A9cution%20de%20la%20loi%20sur%20les%20am%C3%A9liorations%20fonci%C3%A8res.md">917.11</a> Règlement d&#x27;exécution de la loi sur les améliorations foncières<br>📄 <a href="917%20Am%C3%A9liorations%20fonci%C3%A8res/917.16%20Arr%C3%AAt%C3%A9%20concernant%20les%20subventions%20cantonales%20en%20faveur%20d%27am%C3%A9liorations%20fonci%C3%A8res.md">917.16</a> Arrêté concernant les subventions cantonales en faveur d&#x27;améliorations foncières</details> |
