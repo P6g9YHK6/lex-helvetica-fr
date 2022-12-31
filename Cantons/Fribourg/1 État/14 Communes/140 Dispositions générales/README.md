@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [140.22](140.22%20R%C3%A8glement%20sur%20les%20agglom%C3%A9rations%20%28RAgg%29.md) | Règlement sur les agglomérations | RAgg | 2021-09-01 | 2023-01-01 ([FR 2022_147](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8921/pdf_file)) |
 | [140.6](140.6%20Loi%20sur%20les%20finances%20communales%20%28LFCo%29.md) | Loi sur les finances communales | LFCo | 2021-01-01 | 2021-01-01 ([FR 2018_021](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5127/pdf_file)) |
 | [140.61](140.61%20Ordonnance%20sur%20les%20finances%20communales%20%28OFCo%29.md) | Ordonnance sur les finances communales | OFCo | 2021-01-01 | 2021-01-01 ([FR 2019_080](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/5717/pdf_file)) |
+| [140.71](140.71%20Ordonnance%20r%C3%A9pertoriant%20les%20bourgeoisies%20du%20canton%20de%20Fribourg%20%28ORB%29.md) | Ordonnance répertoriant les bourgeoisies du canton de Fribourg | ORB | 2023-01-01 | 2023-01-01 ([FR 2023_022](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8985/pdf_file)) |
