@@ -4,23 +4,24 @@ nr: "611"
 title: "Loi sur les finances cantonales"
 short: "LFin"
 link: "https://www.lexfind.ch/fe/de/tol/9312"
-version_date: "2018-01-01"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2001-01-01"
 source_format: "pdf"
 ---
 
-# Loi sur les finances cantonales 
+# Loi sur les finances cantonales (LFin)[^loi-1] 
 
 du 18 octobre 2000
 
 Le Parlement de la République et Canton du Jura,
 
-vu les articles 17 à 54 définissant les tâches de l'Etat et 123 à 125 de la Constitution cantonale[^loi-1],
+vu les articles 17 à 54 définissant les tâches de l'Etat et 123 à 125 de la Constitution cantonale[^loi-2],
 
 arrête :
 
-[^loi-1]: er janvier 2011
+[^loi-1]: Nouvelle teneur du titre selon le ch. I de la loi du 31 août 2022, en vigueur depuis le
+[^loi-2]: er janvier 2023
 
 ## Chapitre premier : Objet, champ d'application
 
@@ -210,8 +211,8 @@ La gestion financière s'appuie notamment sur le plan financier, la planificatio
 - d) la dette brute est constituée des dettes à court, moyen et long terme, mais sans les prêts de la Confédération transitant dans le bilan de l'Etat en faveur de tiers; elle est arrêtée sur la base du dernier bilan publié;
 - e) les impôts cantonaux sont constitués de l'ensemble des recettes fiscales inscrites au budget de l'Etat, à l'exception des taxes sur les véhicules; ils sont arrêtés sur la base du budget en cause.
 
-[^art_17a-1]: 
-[^art_17a-2]: er janvier 2011
+[^art_17a-1]: Introduit par le ch. I de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier 
+[^art_17a-2]: er janvier 2023
 
 ### Plan financier a) Généralités
 
@@ -225,7 +226,7 @@ La gestion financière s'appuie notamment sur le plan financier, la planificatio
 
 <sup>4</sup> Le Canton encourage les efforts tendant à harmoniser et à coordonner la planification financière des collectivités publiques ainsi que celle de leurs exploitations et établissements.
 
-[^art_18-1]: Nouvelle teneur selon le ch. XX de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
+[^art_18-1]: législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
 
 ### b) Contenu
 
@@ -256,7 +257,7 @@ Le plan financier indique principalement, pour la période de planification :
 
 <sup>4</sup> Le Parlement est périodiquement informé de toute modification importante apportée à la planification.
 
-[^art_20-1]: Nouvelle teneur selon le ch. XX de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
+[^art_20-1]: législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
 
 ### Budget a) Généralités
 
@@ -669,9 +670,9 @@ objet.
 
 <sup>5</sup> Les crédits supplémentaires urgents sont intégrés dans le rapport annuel sur les comptes en vue de leur ratification par le Parlement.[^art_57-3]
 
-[^art_57-1]: Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 
-[^art_57-2]: Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 
-[^art_57-3]: Introduit par le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 2013 
+[^art_57-1]: 
+[^art_57-2]: 
+[^art_57-3]: 
 
 #### Dépassement de crédit
 
@@ -716,14 +717,23 @@ objet.
 
 ##### Art. 61a[^art_61a-1] <a id="art-61a"></a>
 
-<sup>1</sup> L'autorité compétente vérifie, avant tout versement total ou partiel, l'existence de dettes en faveur de l'Etat dues par le bénéficiaire d'une prestation pécuniaire. Le cas échéant, elle peut compenser le versement de celle-ci avec lesdites dettes.
+<sup>1</sup> L'autorité compétente vérifie, avant tout versement total ou partiel, l'existence de dettes en faveur de l'Etat dues par le bénéficiaire d'une prestation pécuniaire. A cette fin, elle obtient les informations nécessaires auprès d'autres unités administratives, y compris auprès des autorités fiscales. Le cas échéant, l'autorité compétente peut compenser le versement de la prestation pécuniaire avec lesdites dettes.[^art_61a-2]
 
-<sup>2</sup> La compensation doit respecter notamment les conditions des articles 120 et suivants du Code des obligations[^art_61a-2] et les règles particulières en cas de poursuite pour dettes et faillites.
+<sup>2</sup> La compensation doit respecter notamment les conditions des articles 120 et suivants du Code des obligations[^art_61a-3] et les règles particulières en cas de poursuite pour dettes et faillites.
 
 <sup>3</sup> L'autorité compétente informe sans délai le bénéficiaire concerné par la compensation et, si nécessaire, rend une décision.
 
-[^art_61a-1]: 
-[^art_61a-2]: RS 220
+[^art_61a-1]: Introduit par le ch. I de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier 
+[^art_61a-2]: Nouvelle teneur du titre selon le ch. I de la loi du 31 août 2022, en vigueur depuis le
+[^art_61a-3]: RS 220 Nouvelle teneur selon le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 
+
+#### Echange de données concernant le paiement
+
+##### Art. 61b[^art_61b-1] <a id="art-61b"></a>
+
+L’unité administrative chargée de procéder à la vérification, au paiement ou à la comptabilisation de factures pour le compte d’une autre unité a accès aux données, y compris celles sensibles, nécessaires à la facturation.
+
+[^art_61b-1]: Introduit par le ch. I de la loi du 31 août 2022, en vigueur depuis le 1er janvier 2023
 
 ## Chapitre VII : Autorités et compétences de gestion financière
 
@@ -821,7 +831,7 @@ Le Parlement :
 
 <sup>2</sup> Il exerce la surveillance du chef du Contrôle des finances.
 
-<sup>3</sup> Il peut confier des mandats particuliers à sa commission de gestion et des finances et au Contrôle des finances.
+<sup>3</sup> Il peut confier des mandats particuliers à sa commission de gestion et des finances et au Contrôle des finances
 
 <sup>4</sup> La commission de gestion et des finances a accès à toutes les informations ayant une incidence sur la gestion financière, y compris aux rapports de mandats que le Gouvernement ou un chef de département ont confiés au Contrôle des finances.
 
@@ -849,7 +859,7 @@ Fonction et statut Art. 70  <sup>1</sup> Le Contrôle des finances est l'organe 
 
 <sup>4</sup> Le Contrôle des finances peut s'adjoindre des spécialistes lorsqu'un contrôle nécessite des connaissances particulières.
 
-[^chapitre_ix_contrôle_des_finances-1]: Nouvelle teneur selon le ch. XX de la loi du 1er septembre 2010 modifiant les actes législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
+[^chapitre_ix_contrôle_des_finances-1]: législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 
 
 ### Critères et étendue du contrôle
 
@@ -1000,6 +1010,8 @@ La surveillance du Contrôle des finances s'étend, sous réserve de disposition
 
 La présente loi abroge la loi du 26 octobre 1978 sur les finances de la République et Canton du Jura et des communes.
 
+### Clause référendaire et entrée en vigueur
+
 #### Art. 84 <a id="art-84"></a>
 
 <sup>1</sup> La présente loi est soumise au référendum facultatif.
@@ -1013,3 +1025,5 @@ AU NOM DU PARLEMENT DE LA REPUBLIQUE ET CANTON DU JURA
 La présidente : Elisabeth Baume-Schneider Le vice-chancelier : Jean-Claude Montavon
 
 [^art_84-1]: 
+
+<sup>2013</sup> Introduit par le ch. I de la loi du 24 avril 2013, en vigueur depuis le 1er août 2013 
