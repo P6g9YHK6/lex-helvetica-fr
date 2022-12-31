@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [833.1](833.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance%20militaire%20%28LAM%29.md) | Loi fédérale du 19 juin 1992 sur l'assurance militaire (LAM) | LAM | 1994-01-01 | 2022-01-01 ([RO 2021 705](https://fedlex.data.admin.ch/eli/oc/2021/705)) |
+| [833.1](833.1%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27assurance%20militaire%20%28LAM%29.md) | Loi fédérale du 19 juin 1992 sur l'assurance militaire (LAM) | LAM | 1994-01-01 | 2023-01-01 ([RO 2021 837](https://fedlex.data.admin.ch/eli/oc/2021/837)) |
 | [833.11](833.11%20Ordonnance%20sur%20l%27assurance%20militaire%20%28OAM%29.md) | Ordonnance du 10 novembre 1993 sur l'assurance militaire (OAM) | OAM | 1994-01-01 | 2022-01-01 ([RO 2021 655](https://fedlex.data.admin.ch/eli/oc/2021/655)) |
 | [833.12](833.12%20Ordonnance%20sur%20l%E2%80%99adaptation%20des%20prestations%20de%20l%E2%80%99assurance%20militaire%E2%80%A6%20%28Ordonnance%20AM%20sur%20l%E2%80%99adaptation%29.md) | Ordonnance du 16 novembre 2022 sur l’adaptation des prestations de l’assurance militaire à l’évolution des salaires et des prix (Ordonnance AM sur l’adaptation) |  | 2023-01-01 | 2023-01-01 ([RO 2022 705](https://fedlex.data.admin.ch/eli/oc/2022/705)) |
