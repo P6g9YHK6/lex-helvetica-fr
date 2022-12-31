@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
+![Actes: 35](https://img.shields.io/badge/Actes-35-A3261F)
 
 ## Actes
 
@@ -42,3 +42,4 @@
 | [172.810](172.810%20Ordonnance%20d%E2%80%99application%20g%C3%A9n%C3%A9rale%20de%20la%20loi%20sur%20les%20bases%20de%20donn%C3%A9es%20r%C3%A9f%C3%A9rentielles%E2%80%A6%20%28OgBDR%29.md) | Ordonnance d’application générale de la loi sur les bases de données référentielles et sur l’harmonisation des registres | OgBDR | 2021-01-01 | 2022-06-01 ([VS 2022-036](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1780/pdf_file)) |
 | [172.820](172.820%20Ordonnance%20sur%20la%20base%20de%20donn%C3%A9es%20r%C3%A9f%C3%A9rentielles%20des%20personnes%20physiques%20%28OBDR-PP%29.md) | Ordonnance sur la base de données référentielles des personnes physiques | OBDR-PP | 2021-01-01 | 2022-06-01 ([VS 2022-036](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1780/pdf_file)) |
 | [172.830](172.830%20Ordonnance%20sur%20la%20base%20de%20donn%C3%A9es%20r%C3%A9f%C3%A9rentielles%20des%20entreprises%20et%20des%20%C3%A9tablissements%20%28OBDR-EE%29.md) | Ordonnance sur la base de données référentielles des entreprises et des établissements | OBDR-EE | 2021-01-01 | 2021-01-01 ([VS 2021-014](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1072/pdf_file)) |
+| [172.840](172.840%20Ordonnance%20sur%20la%20base%20de%20donn%C3%A9es%20r%C3%A9f%C3%A9rentielles%20des%20b%C3%A2timents%20et%20des%20logements%20%28OBDR-BL%29.md) | Ordonnance sur la base de données référentielles des bâtiments et des logements | OBDR-BL | 2023-01-01 | 2023-01-01 ([VS RO/AGS 2023-020](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2025/pdf_file)) |
