@@ -4,7 +4,7 @@ nr: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 short: "LFCA"
 link: "https://www.lexfind.ch/fe/de/tol/31105"
-version_date: "2019-09-03"
+version_date: "2023-01-01"
 type: "Loi"
 in_force_since: "2002-07-27"
 source_format: "pdf"
@@ -83,9 +83,7 @@ L’Etat institue un système de certification de la formation continue par unit
 
 L’Etat assure une information systématique à la population sur les mesures d’encouragement à la formation des adultes. Il fournit la documentation, ainsi que des conseils et coordonne les actions d’information sur la formation continue.
 
-### Art. 8<sup>(3)</sup> Budget extraordinaire en cas de chômage élevé <a id="art-8"></a>
-
-Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de soutien à la formation continue en allouant au budget annuel de la fondation<sup>(5)</sup> en faveur de la formation professionnelle et continue un montant extraordinaire équivalent à la somme que la fondation<sup>(5)</sup> a allouée l'année précédente à la formation des adultes.
+### Art. 8<sup>(17)</sup> <a id="art-8"></a>
 
 ## Chapitre II Chèques annuels de formation
 
@@ -211,10 +209,11 @@ La présente loi entre en vigueur le 1<sup>er</sup> janvier 2001.
 
 Modifications :
 
-| 1. n.t. : 4/2, 10/1 | 30.05.2002 27.07.2002 |
-|---|---|
-| 2. n.t. : 16 | 17.11.2006 27.01.2007 |
+- 1. n.t. : 4/2, 10/1 30.05.2002 27.07.2002
+- 2. n.t. : 16 17.11.2006 27.01.2007
+
 | 3. n.t. : 8 | 15.06.2007 01.01.2008 |
+|---|---|
 | 4. n.t. : 11/1b, 11/3a | 24.01.2008 01.07.2008 |
 | 5. n.t. : 8 | 18.12.2008 01.05.2009 |
 | 6. n.t. : 16/3 | 27.08.2009 01.01.2011 |
@@ -228,3 +227,4 @@ Modifications :
 | 14. n.t. : rectification selon 7C/1, B 2 05 (4/1a, 5/2, 15/2) | 04.09.2018 04.09.2018 |
 | 15. n.t. : rectification selon 7C/1, B 2 05 (9/3a 2°, 15/2) | 14.05.2019 14.05.2019 |
 | 16. n.t. : rectification selon 7C/1, B 2 05 (12/4, 13/1) | 03.09.2019 03.09.2019 |
+| 17. a. : 8 | 02.09.2022 01.01.2023 |
