@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
+![Actes: 34](https://img.shields.io/badge/Actes-34-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [172.010](172.010%20Ordonnance%20sur%20les%20attributions%20de%20la%20pr%C3%A9sidence%20et%20des%20d%C3%A9partements.md) | Ordonnance sur les attributions de la présidence et des départements |  | 2006-04-01 | 2021-05-01 ([VS 2021-098](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1510/pdf_file)) |
 | [172.011](172.011%20R%C3%A8glement%20sur%20le%20Conseil%20d%27Etat.md) | Règlement sur le Conseil d'Etat |  | 1997-05-01 | 2016-09-09 |
 | [172.050](172.050%20R%C3%A8glement%20sur%20l%27organisation%20de%20l%27Administration%20cantonale.md) | Règlement sur l'organisation de l'Administration cantonale |  | 2004-01-01 | 2018-08-01 ([VS 2018-039](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/460/pdf_file)) |
+| [172.10](172.10%20Loi%20sur%20la%20statistique%20publique%20cantonale%20%28LStat%29.md) | Loi sur la statistique publique cantonale | LStat | 2023-01-01 | 2023-01-01 ([VS RO/AGS 2022-065](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1846/pdf_file)) |
 | [172.12](172.12%20Loi%20concernant%20les%20traitements%20des%20magistrats%20de%20l%27ordre%20ex%C3%A9cutif.md) | Loi concernant les traitements des magistrats de l'ordre exécutif |  | 1996-01-01 | 2020-07-01 ([VS 2021-082](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1468/pdf_file)) |
 | [172.13](172.13%20Loi%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats.md) | Loi sur la prévoyance professionnelle des magistrats |  | 2000-01-01 | 2020-01-01 ([VS 2019-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/750/pdf_file)) |
 | [172.130](172.130%20Ordonnance%20sur%20la%20pr%C3%A9voyance%20professionnelle%20des%20magistrats.md) | Ordonnance sur la prévoyance professionnelle des magistrats |  | 2000-01-01 | 2015-01-01 |
