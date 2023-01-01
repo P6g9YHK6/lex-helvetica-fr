@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
 
 ## Actes
 
@@ -14,7 +14,6 @@
 | [916.402](916.402%20Ordonnance%20concernant%20la%20formation%20de%20base%2C%20la%20formation%20qualifiante%20et%20la%20formation%20continue%E2%80%A6.md) | Ordonnance du 16 novembre 2011 concernant la formation de base, la formation qualifiante et la formation continue des personnes travaillant dans le secteur vétérinaire public |  | 2012-01-01 | 2012-06-01 ([RO 2012 2853](https://fedlex.data.admin.ch/eli/oc/2012/333)) |
 | [916.403](916.403%20Ordonnance%20sur%20l%27aide%20aux%20services%20de%20sant%C3%A9%20animale%20%28OSSAn%29.md) | Ordonnance du 7 octobre 2020 sur l'aide aux services de santé animale | OSSAn | 2020-12-01 | 2020-12-01 ([RO 2020 4547](https://fedlex.data.admin.ch/eli/oc/2020/802)) |
 | [916.404.1](916.404.1%20Ordonnance%20relative%20%C3%A0%20Identitas%20SA%20et%20%C3%A0%20la%20banque%20de%20donn%C3%A9es%20sur%20le%20trafic%20des%20animaux%20%28OId-BDTA%29.md) | Ordonnance du 3 novembre 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux (OId-BDTA) | OId-BDTA | 2022-01-01 | 2023-01-01 ([RO 2021 751](https://fedlex.data.admin.ch/eli/oc/2021/751)) |
-| [916.404.2](916.404.2%20Ordonnance%20relative%20aux%20%C3%A9moluments%20li%C3%A9s%20au%20trafic%20des%20animaux%20%28OEmol-TA%29.md) | Ordonnance du 28 octobre 2015 relative aux émoluments liés au trafic des animaux (OEmol-TA) | OEmol-TA | 2016-01-01 | 2023-01-01 ([RO 2019 3673](https://fedlex.data.admin.ch/eli/oc/2019/663)) |
 | [916.407](916.407%20Ordonnance%20concernant%20l%27allocation%20de%20contributions%20pour%20payer%20les%20frais%20d%27%C3%A9limination%E2%80%A6.md) | Ordonnance du 10 novembre 2004 concernant l'allocation de contributions pour payer les frais d'élimination des sous-produits animaux |  | 2005-01-01 | 2022-01-01 ([RO 2021 751](https://fedlex.data.admin.ch/eli/oc/2021/751)) |
 | [916.408](916.408%20Ordonnance%20concernant%20les%20syst%C3%A8mes%20d%E2%80%99information%20de%20l%E2%80%99OSAV%20li%C3%A9s%20%C3%A0%20la%20cha%C3%AEne%20agroalimentaire%20%28O-SICAL%29.md) | Ordonnance du 27 avril 2022 concernant les systèmes d’information de l’OSAV liés à la chaîne agroalimentaire (O-SICAL) | O-SICAL | 2022-06-01 | 2023-01-01 ([RO 2022 272](https://fedlex.data.admin.ch/eli/oc/2022/272)) |
 | [916.441.22](916.441.22%20Ordonnance%20concernant%20les%20sous-produits%20animaux%20%28OSPA%29.md) | Ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA) | OSPA | 2011-07-01 | 2022-06-01 ([RO 2022 272](https://fedlex.data.admin.ch/eli/oc/2022/272)) |
