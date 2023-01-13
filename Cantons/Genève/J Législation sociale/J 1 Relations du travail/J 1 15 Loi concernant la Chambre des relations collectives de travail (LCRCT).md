@@ -4,7 +4,7 @@ nr: "J 1 15"
 title: "Loi concernant la Chambre des relations collectives de travail"
 short: "LCRCT"
 link: "https://www.lexfind.ch/fe/de/tol/31218"
-version_date: "2016-01-16"
+version_date: "2023-01-14"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -53,7 +53,7 @@ Les compétences de la chambre s’étendent à toutes les entreprises soumises 
 <sup>2</sup> Les juges assesseurs et leurs suppléants sont désignés de la manière suivante :
 
 - a)  dans les 30 jours qui suivent la publication de l’arrêté de validation de l’élection des juges prud’hommes, les présidents, vice-présidents de groupe et présidents de tribunal, au sens de l’article 6, alinéas 2 et 3, de la loi sur le Tribunal des prud’hommes, du 11 février 2010, sont réunis en 2 assemblées distinctes, respectivement d’employeurs et de salariés, par le greffe du Tribunal des prud’hommes;
-- b)  chacune de ces assemblées élit parmi les juges prud’hommes éligibles à la chambre des prud’hommes de la Cour de justice, après consultation des partenaires sociaux, 2 assesseurs et 8 suppléants; l’élection a lieu à la majorité relative;
+- b)  chacune de ces assemblées élit parmi les juges prud’hommes, après consultation des partenaires sociaux, 2 assesseurs et 8 suppléants; l’élection a lieu à la majorité relative;<sup>(10)</sup>
 - c)  si, dans l’intervalle des élections de prud’hommes, le nombre de postes vacants d’assesseurs et de suppléants atteint la moitié du chiffre total pour les employeurs ou pour les salariés, l’une ou l’autre des assemblées visées à la lettre a est convoquée pour pourvoir aux remplacements.<sup>(9)</sup>
 
 <sup>3</sup> Les mandats du président, des assesseurs et de leurs suppléants sont renouvelables.<sup>(7)</sup>
@@ -168,18 +168,15 @@ Sont abrogées :
 
 La loi s’applique aux requêtes dont l’office cantonal de conciliation était saisi au moment de son entrée en vigueur.
 
-| 1.  n. : 1/1f; n.t. : 1/1c, 7 | 12.03.2004 | 15.05.2004 |
-|---|---|---|
-| 2.  n. : 12/3-4; n.t. : 12/2, 18 | 17.11.2006 | 27.01.2007 |
-| 3.  n.t. : 6/1b, 6/1d, 6/1e | 24.01.2008 | 01.07.2008 |
-| 4.  n.t. : 12/4, 18/4 | 27.08.2009 | 01.01.2011 |
-| 5.  n.t. : 6/3, 7; a. : 9/4, 10/3, 10/4 | 28.11.2010 | 01.01.2011 |
-| 6.  n.t. : rectification selon 7C/1, B 2 05 (3/1a, | 01.01.2011 | 01.01.2011 |
+### Date Entrée en RSG Intitulé d'adoption vigueur J 1 15 L concernant la Chambre des 29.04.1999 26.06.1999 relations collectives de travail 
 
-4/2b, 17) 27.05.2011 27.09.2011 7.  n.t. : 1/1f, 3, 4/2d, 4/3, 5, 6/1 phr. 1, 6/2, 6/4, 6/5, 7, chap. II, 15;
+Modifications :
+
+- 1. n. : 1/1f; n.t. : 1/1c, 7 12.03.2004 15.05.2004
+- 2. n. : 12/3-4; n.t. : 12/2, 18 17.11.2006 27.01.2007 3. n.t. : 6/1b, 6/1d, 6/1e 24.01.2008 01.07.2008 4. n.t. : 12/4, 18/4 27.08.2009 01.01.2011 5. n.t. : 6/3, 7; a. : 9/4, 10/3, 10/4 28.11.2010 01.01.2011 6. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (3/1a, 4/2b, 17)
+
+7\. n.t. : 1/1f, 3, 4/2d, 4/3, 5, 6/1 phr. 1, 6/2, 27.05.2011 27.09.2011 6/4, 6/5, 7, chap. II, 15;
 
 - a. : 1/1d, 4/1 phr. 2, 6/6, 9, 17
 
-| 8.  n.t. : 3/1a, 4/1 | 29.11.2013 | 01.02.2014 |
-|---|---|---|
-| 9.  n.t. : 4/1, 4/2 | 13.11.2015 | 16.01.2016 |
+8\. n.t. : 3/1a, 4/1 29.11.2013 01.02.2014 9. n.t. : 4/1, 4/2 13.11.2015 16.01.2016 10. n.t. : 4/2b 03.11.2022 14.01.2023
