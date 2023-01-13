@@ -4,7 +4,7 @@ nr: "C 1 20"
 title: "Loi sur les bourses et prêts d'études"
 short: "LBPE"
 link: "https://www.lexfind.ch/fe/de/tol/31007"
-version_date: "2021-06-01"
+version_date: "2023-01-14"
 type: "Loi"
 in_force_since: "2004-08-24"
 source_format: "pdf"
@@ -106,25 +106,25 @@ Des bourses et prêts peuvent être octroyés aux personnes qui remplissent les 
 <sup>1</sup> Peuvent donner droit à des bourses :
 
 - a)  les classes de préparation aux études du degré secondaire II et du degré tertiaire (y compris les programmes passerelles et les solutions transitoires);
-- b)  les formations initiales (secondaire II) : 1° les formations menant à la maturité spécialisée (école de culture générale) et à la maturité gymnasiale,<sup>(1)</sup> 2° les formations professionnelles menant à l'attestation fédérale en 2 ans, au certificat fédéral de capacité, à la maturité professionnelle fédérale;
-- c)  la formation professionnelle supérieure non universitaire (tertiaire B) : 1° les formations dispensées par les écoles supérieures menant à un diplôme supérieur reconnu par la Confédération (ES),
+- b)  les formations initiales (secondaire II) : 1°  les formations menant à la maturité spécialisée (école de culture générale) et à la maturité gymnasiale,<sup>(1)</sup> 2°  les formations professionnelles menant à l'attestation fédérale en 2 ans, au certificat fédéral de capacité, à la maturité professionnelle fédérale;
+- c)  la formation professionnelle supérieure non universitaire (tertiaire B) : 1°  les formations dispensées par les écoles supérieures menant à un diplôme supérieur reconnu par la Confédération (ES),
 
-2° les formations préparant aux examens professionnels fédéraux et examens professionnels fédéraux supérieurs;
+2°  les formations préparant aux examens professionnels fédéraux et examens professionnels fédéraux supérieurs;
 
-- d)  la formation professionnelle supérieure universitaire (tertiaire A) : 1° les formations dispensées par les universités et les écoles polytechniques fédérales aboutissant à un bachelor,
+- d)  la formation professionnelle supérieure universitaire (tertiaire A) : 1°  les formations dispensées par les universités et les écoles polytechniques fédérales aboutissant à un bachelor,
 
-2° les formations dispensées par les hautes écoles spécialisées (HES) aboutissant à un bachelor;<sup>(2)</sup>
+2°  les formations dispensées par les hautes écoles spécialisées (HES) aboutissant à un bachelor;<sup>(2)</sup>
 
 - e)  la reconversion en lien avec les évolutions structurelles du marché de l’emploi ou la conjoncture économique, ou rendue nécessaire pour des raisons de santé, pour autant qu’elle ne soit pas financée par une assurance sociale; dans un tel cas, peuvent également donner lieu à des bourses les formations visées à l’alinéa 2, lettres a, b et c;<sup>(8)</sup>
-- f)   la deuxième formation professionnelle initiale de niveau secondaire II : 1° lorsqu’elle est d’un niveau supérieur à la première, telle que la formation menant à un certificat fédéral de capacité suite à l’obtention d’une attestation fédérale de formation professionnelle, ou
+- f)   la deuxième formation professionnelle initiale de niveau secondaire II : 1°  lorsqu’elle est d’un niveau supérieur à la première, telle que la formation menant à un certificat fédéral de capacité suite à l’obtention d’une attestation fédérale de formation professionnelle, ou
 
-2° lorsqu’elle permet, par une prolongation de la première formation professionnelle, d’obtenir un deuxième certificat fédéral de capacité dans la même filière.<sup>(9)</sup>
+2°  lorsqu’elle permet, par une prolongation de la première formation professionnelle, d’obtenir un deuxième certificat fédéral de capacité dans la même filière.<sup>(9)</sup>
 
 <sup>2</sup> Peuvent donner droit à des prêts :
 
 - a)  la deuxième formation initiale de niveau secondaire II, à l’exception des situations visées à l’alinéa 1, lettre f, qui peuvent donner droit à des bourses;<sup>(9)</sup>
 - b)  les deuxièmes formations de niveau HES et universitaire aboutissant à un bachelor;<sup>(2)</sup>
-- c)  les études menant au premier master;<sup>(6)</sup>
+- c)  les études menant au premier master ainsi que celles menant au deuxième master lorsque la profession visée le nécessite, notamment dans l’instruction publique;<sup>(10)</sup>
 - d)  les études pour lesquelles les frais de formation dépassent largement les frais reconnus;
 - e)  les formations de niveau secondaire II ou tertiaire lorsque la personne en formation n'a pas droit à une bourse.
 
@@ -378,3 +378,4 @@ Modifications :
 | 7. n.t. : rectification selon 7C/1, B 2 05 (12/3, 29/2) | 04.09.2018 04.09.2018 |
 | 8. n. : 34; n.t. : 2/c, 11/1e, 17, 22/1, 22/4 | 28.02.2020 04.07.2020 |
 | 9. n. : 4/4, 11/1f, 14/5, 14/6, (d. : 18/4-5 >> 18/6-7) 18/4, 18/5, 33/4; n.t. : 11/2a, 12/1c, 15/1d, 18/3, 20/1b, 20/1f, 26/1, 34; a. : 12/3 | 29.01.2021 01.06.2021 |
+| 10. n.t. : 11/2c | 04.11.2022 14.01.2023 |
