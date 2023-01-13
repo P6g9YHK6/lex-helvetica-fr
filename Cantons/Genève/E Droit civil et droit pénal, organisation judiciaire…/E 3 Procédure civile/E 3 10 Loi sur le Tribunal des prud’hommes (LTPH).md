@@ -4,7 +4,7 @@ nr: "E 3 10"
 title: "Loi sur le Tribunal des prud’hommes"
 short: "LTPH"
 link: "https://www.lexfind.ch/fe/de/tol/31369"
-version_date: "2018-01-01"
+version_date: "2023-01-14"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -29,11 +29,11 @@ Le GRAND CONSEIL de la République et canton de Genève, vu la loi sur l’organ
 - a)  les litiges découlant d'un contrat de travail, au sens du titre dixième du code des obligations;
 - b)  les litiges impliquant des caisses de compensation lorsque ces dernières sont appelées à appliquer les dispositions de conventions collectives de travail, y compris celles ayant fait l’objet d’une décision d’extension. Si la caisse n’a pas la personnalité juridique, la présente disposition s’applique aux associations dont dépend cet organisme;
 - c)  les actions en constatation de l’existence ou de l’inexistence d’un rapport de droit en une matière pour laquelle le tribunal est compétent en application du présent article;
-- d)  les litiges relatifs à l’interprétation ou à l’application d’une convention collective de travail, à la demande des parties contractantes ou de l’une d’entre elles;[^m2]
-- e)  les litiges entre les parties à une convention collective de travail et un employeur ou un travailleur, au sens de l’article 357b CO (exécution commune);[^m2]
-- f)   les litiges qui lui sont soumis par une organisation professionnelle, lorsque celle-ci a la qualité pour agir selon le droit fédéral et que le litige concerne les rapports de travail;[^m2]
-- g)  les litiges impliquant des tiers lorsque ces derniers répondent solidairement en vertu d’un contrat, d’une convention collective de travail ou de la loi, lorsque cette solidarité porte sur une matière pour laquelle le tribunal serait compétent en vertu du présent article;[^m4]
-- h)  les litiges qu’une autre loi lui attribue.[^m4]
+- d)  les litiges relatifs à l’interprétation ou à l’application d’une convention collective de travail, à la demande des parties contractantes ou de l’une d’entre elles;<sup>(2)</sup>
+- e)  les litiges entre les parties à une convention collective de travail et un employeur ou un travailleur, au sens de l’article 357b CO (exécution commune);<sup>(2)</sup>
+- f)   les litiges qui lui sont soumis par une organisation professionnelle, lorsque celle-ci a la qualité pour agir selon le droit fédéral et que le litige concerne les rapports de travail;<sup>(2)</sup>
+- g)  les litiges impliquant des tiers lorsque ces derniers répondent solidairement en vertu d’un contrat, d’une convention collective de travail ou de la loi, lorsque cette solidarité porte sur une matière pour laquelle le tribunal serait compétent en vertu du présent article;<sup>(4)</sup>
+- h)  les litiges qu’une autre loi lui attribue.<sup>(4)</sup>
 
 <sup>2</sup> Ne sont pas du ressort du tribunal :
 
@@ -65,13 +65,13 @@ L’élection des juges prud’hommes, des juges conciliateurs et des juges conc
 
 Avant d’entrer en fonction, les juges prud’hommes, les juges conciliateurs et les juges conciliateurs-assesseurs prêtent, devant le Conseil d’Etat, le serment prévu à l’article 12 de la loi sur l’organisation judiciaire.
 
-#### Art. 5[^m4] Désignation des membres de la Chambre des relations collectives de travail <a id="art-5"></a>
+#### Art. 5<sup>(4)</sup> Désignation des membres de la Chambre des relations collectives de travail <a id="art-5"></a>
 
 Les assesseurs et suppléants de la Chambre des relations collectives de travail sont élus parmi les juges prud’hommes conformément à l’article 4 de la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999.
 
 #### Art. 6 Réunion constitutive des juges prud’hommes<sup>(5)</sup> <a id="art-6"></a>
 
-<sup>1</sup> Après la prestation de serment et au plus tard dans la quinzaine qui suit, chaque groupe tient une séance constitutive.[^m4]
+<sup>1</sup> Après la prestation de serment et au plus tard dans la quinzaine qui suit, chaque groupe tient une séance constitutive.<sup>(4)</sup>
 
 <sup>2</sup> Un président et un vice-président sont élus pour une année dans chaque groupe. Si le président est employeur, le vice-président doit être salarié et réciproquement. Est élu celui qui obtient un nombre de suffrages égal aux deux tiers des voix des juges présents. Si cette majorité n’est pas atteinte lors des 2 premiers tours de scrutin, le 3<sup>e</sup> tour a lieu à la majorité absolue et le tour suivant à la majorité relative. A la demande d’un juge, il est procédé à l’élection à bulletin secret.
 
@@ -79,15 +79,13 @@ Les assesseurs et suppléants de la Chambre des relations collectives de travail
 
 <sup>4</sup> Le président et le vice-président du groupe, de même que les autres présidents de tribunal, doivent être titulaires d'un brevet d'avocat ou au bénéfice d’une formation spécifique attestée par un brevet dont les modalités sont fixées par le règlement.
 
-<sup>5</sup> Sont ensuite élus selon le même mode de scrutin, pour la durée de la législature, les juges prud’hommes rattachés à la chambre des prud’hommes de la Cour de justice. En cas de vacance en cours de législature, il est pourvu aux remplacements nécessaires selon la même procédure.[^m4]
-
 #### Art. 6A<sup>(5)</sup> Réunion constitutive des juges conciliateurs et des juges conciliateurs-assesseurs et élection annuelle du président  <a id="art-6a"></a>
 
 <sup>1</sup> Après la prestation de serment et au plus tard dans la quinzaine qui suit, les juges conciliateurs et les juges conciliateurs-assesseurs tiennent une séance constitutive. Ils élisent un président, ainsi qu’un suppléant, choisis parmi les juges conciliateurs.
 
-<sup>2</sup> Le président est élu pour une période d’un an, renouvelable.
+<sup>2</sup> Le président et son suppléant sont élus pour une période d’un an, renouvelable.<sup>(6)</sup>
 
-<sup>3</sup> A l’expiration de son mandat annuel, le président convoque les juges conciliateurs et les juges conciliateursassesseurs. Il est procédé à l’élection du président.
+<sup>3</sup> A l’expiration de son mandat annuel, le président convoque les juges conciliateurs et les juges conciliateursassesseurs. Il est procédé à l’élection du président et de son suppléant.<sup>(6)</sup>
 
 #### Art. 7<sup>(5)</sup> Collège des présidents et vice-présidents de groupe <a id="art-7"></a>
 
@@ -119,7 +117,7 @@ Les assesseurs et suppléants de la Chambre des relations collectives de travail
 
 <sup>2</sup> Un juge prud’homme ne peut ni représenter, ni assister une partie en justice lorsque la cause est portée devant son propre groupe professionnel.
 
-<sup>3</sup> Les mêmes règles s’appliquent par analogie lorsque le juge prud’homme siège à la chambre des prud’hommes de la Cour de justice.[^m4]
+<sup>3</sup> Les mêmes règles s’appliquent par analogie lorsque le juge prud’homme siège à la chambre des prud’hommes de la Cour de justice.<sup>(4)</sup>
 
 <sup>4</sup> Les fonctions de juge prud’homme, de juge conciliateur et de juge conciliateur-assesseur du Tribunal des prud’hommes sont incompatibles.<sup>(5)</sup>
 
@@ -133,7 +131,7 @@ Les assesseurs et suppléants de la Chambre des relations collectives de travail
 
 <sup>3</sup> Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, l’autorité de conciliation est composée d’un juge conciliateur qui la préside et de 2 juges conciliateursassesseurs, un homme et une femme. Lorsque l’homme est employeur, la femme doit être salariée et inversement.<sup>(5)</sup>
 
-<sup>4</sup> Lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettres d, e ou f, la Chambre des relations collectives de travail est l’autorité de conciliation. Il en va de même lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettre g, lorsque le litige présente un caractère collectif au sens des lettres d à f. Si la tentative de conciliation échoue, la Chambre des relations collectives de travail propose aux parties de s’ériger en tribunal arbitral.[^m4]
+<sup>4</sup> Lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettres d, e ou f, la Chambre des relations collectives de travail est l’autorité de conciliation. Il en va de même lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettre g, lorsque le litige présente un caractère collectif au sens des lettres d à f. Si la tentative de conciliation échoue, la Chambre des relations collectives de travail propose aux parties de s’ériger en tribunal arbitral.<sup>(4)</sup>
 
 #### Art. 12 Tribunal <a id="art-12"></a>
 
@@ -145,7 +143,7 @@ Les assesseurs et suppléants de la Chambre des relations collectives de travail
 
 <sup>4</sup> Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, le tribunal comprend au moins une personne de chaque sexe.
 
-<sup>5</sup> Lorsque sa compétence est fondée sur l’article 1, alinéa 1, lettres d, e ou f, le tribunal est composé d’un président ou vice-président de groupe, d’un juge prud’homme employeur et d’un juge prud’homme salarié. Les juges prud’hommes employeurs et salariés sont pris parmi les assesseurs et suppléants de la Chambre des relations collectives de travail, au sens de l’article 5.[^m4]
+<sup>5</sup> Lorsque sa compétence est fondée sur l’article 1, alinéa 1, lettres d, e ou f, le tribunal est composé d’un président ou vice-président de groupe, d’un juge prud’homme employeur et d’un juge prud’homme salarié. Les juges prud’hommes employeurs et salariés sont pris parmi les assesseurs et suppléants de la Chambre des relations collectives de travail, au sens de l’article 5.<sup>(4)</sup>
 
 ## Titre II Procédure
 
@@ -153,7 +151,7 @@ Les assesseurs et suppléants de la Chambre des relations collectives de travail
 
 <sup>1</sup> La procédure est soumise au code de procédure civile suisse.
 
-<sup>2</sup> Les dispositions de la loi sur l'organisation judiciaire et les articles 13 à 30 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, sont applicables dans la mesure où il n'y est pas dérogé par la présente loi.[^m3]
+<sup>2</sup> Les dispositions de la loi sur l'organisation judiciaire et les articles 13 à 30 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, sont applicables dans la mesure où il n'y est pas dérogé par la présente loi.<sup>(3)</sup>
 
 ### Art. 14<sup>(5)</sup> Demandes de récusation <a id="art-14"></a>
 
@@ -169,7 +167,7 @@ Les assesseurs et suppléants de la Chambre des relations collectives de travail
 
 <sup>2</sup> Le président du tribunal statue seul sur les mesures superprovisionnelles.
 
-### Art. 16[^m2] Ordonnances d'instruction <a id="art-16"></a>
+### Art. 16<sup>(2)</sup> Ordonnances d'instruction <a id="art-16"></a>
 
 Le président de tribunal prend seul les ordonnances nécessaires à la conduite de la procédure.
 
@@ -212,7 +210,7 @@ Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent
 
 <sup>1</sup> Le tribunal dispose d’un greffe chargé de l’autorité de conciliation et du tribunal.
 
-<sup>2</sup> Les articles 35 à 37 de la loi sur l’organisation judiciaire sont applicables.[^m2]
+<sup>2</sup> Les articles 35 à 37 de la loi sur l’organisation judiciaire sont applicables.<sup>(2)</sup>
 
 #### Art. 22 Tâches du greffe <a id="art-22"></a>
 
@@ -240,7 +238,7 @@ Un règlement du Conseil d’Etat fixe le montant des indemnités que reçoivent
 
 <sup>1</sup> La procédure de conciliation est gratuite.
 
-<sup>2</sup> L'article 19 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, règle les frais dans la procédure au fond.[^m3]
+<sup>2</sup> L'article 19 de la loi d'application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012, règle les frais dans la procédure au fond.<sup>(3)</sup>
 
 <sup>3</sup> Les parties sont dispensées de faire enregistrer les pièces produites devant le tribunal des prud’hommes.
 
@@ -262,13 +260,24 @@ Nonobstant la gratuité de la procédure, les parties sont tenues de rembourser 
 
 <sup>3</sup> L’article 6, alinéa 4, ne s’applique pas aux présidents en fonction lors de l’entrée en vigueur de la présente loi.
 
-<sup>4</sup> L’article 7, alinéa 3, ne s’applique pas aux conciliateurs en fonction lors de l’entrée en vigueur de la présente loi.[^m2]
+<sup>4</sup> L’article 7, alinéa 3, ne s’applique pas aux conciliateurs en fonction lors de l’entrée en vigueur de la présente loi.<sup>(2)</sup>
 
 ### Modification du 25 novembre 2016
 
 <sup>5</sup> La fonction des conciliateurs et conciliateurs-assesseurs en activité lors de l’entrée en vigueur de la loi 11958, du 25 novembre 2016, prend fin le 31 décembre 2017.<sup>(5)</sup>
 
 <sup>6</sup> Les modifications découlant de cette loi ne sont pas applicables aux conciliateurs et aux conciliateursassesseurs en activité lors de son entrée en vigueur.<sup>(5)</sup>
+
+### Modification du 3 novembre 2022
+
+<sup>7</sup> L’élection générale des juges prud'hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud'hommes organisées en 2023 pour le mandat débutant le 1<sup>er</sup> janvier 2024 ainsi que l'ensemble des opérations préalables nécessaires à leur organisation se feront sur la base de 4 groupes professionnels correspondant aux domaines d’activité suivants :
+
+- a)  groupe 1 : agriculture et paysagisme; conciergerie et nettoyage; bâtiment et matériaux de construction (gros œuvre, second œuvre, travaux publics, métallurgie du bâtiment, toute autre profession touchant au bâtiment, y compris le ramonage et la machinerie du bâtiment); architecture et ingénierie; industrie et artisanat non alimentaire (horlogerie, bijouterie, joaillerie et orfèvrerie); industrie métallurgique; mécanique, mécanique de précision, garages et carrosseries à l'exception de la vente; électronique; instruments d’optique; habillement et cuir; imprimerie et édition;
+- b)  groupe 2 : hôtellerie, cafés et restaurants; artisanat et industrie alimentaire; commerce et distribution; négoce; transports et voyages; coiffure et soins esthétiques;
+- c)  groupe 3 : banques, assurances et sociétés de services; sociétés financières et de sécurité; gestion immobilière et courtage immobilier; employés d’administrations publiques, d’établissements ou de fondations de droit public, dans la mesure où leur activité ne ressortit pas à un autre groupe;
+- d)  groupe 4 : professions diverses non comprises dans les autres groupes, notamment : établissements et professions médicales et paramédicales; droguerie et industrie pharmaceutique; professions juridiques; agents intermédiaires; professions artistiques; enseignement et formation; presse et autres médias; informatique; publicité; relations publiques; économie domestique et aides à domicile.
+
+Les juges prud’hommes appartiennent au groupe professionnel correspondant à leur activité, à leur formation ou à leur expérience professionnelle.<sup>(6)</sup>
 
 #### Art. 28 Clause abrogatoire <a id="art-28"></a>
 
@@ -278,17 +287,14 @@ La loi sur la juridiction des prud’hommes (juridiction du travail), du 25 fév
 
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-|  | Date | Entrée en |
-|---|---|---|
-| RSG                             Intitulé | d'adoption | vigueur |
-| E 3 10         L sur le Tribunal des prud’hommes | 11.02.2010 | 01.01.2011 |
-| Modifications : |  |  |
-| 1.  n.t. : 7, 11/1, 11/3, 21/2 | 28.11.2010 | 01.01.2011 |
-| 2.  n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f, 11/4, 12/5, 27/4; n.t. : 5, 16; a. : 21/2 (d. : 21/3 >> 21/2) | 27.05.2011 | 27.09.2011 |
-| 3.  n.t. : 13/2, 24/2 | 11.10.2012 | 01.01.2013 |
-| 4.  n. : (d. : 1/1g >> 1/1h) 1/1g, 10/3; n.t. : 5, 6/1, 6/5, 11/4, 12/5 | 13.11.2015 | 16.01.2016 |
-| 5.  n. : 6A, 10/4, 27/5, 27/6; n.t. : 2, 4, 6 (note), 7, 8/1, 9/1, 18/a, 18/d; n.t. : 11/1, 11/2, 11/3, 14 | 25.11.2016 | 28.01.2017 01.01.2018 |
+### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-[^m2]: 2. n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f, 11/4, 12/5, 27/4; n.t. : 5, 16; a. : 21/2 (d. : 21/3 >> 21/2) (27.05.2011, 27.09.2011)
-[^m3]: 3. n.t. : 13/2, 24/2 (11.10.2012, 01.01.2013)
-[^m4]: 4. n. : (d. : 1/1g >> 1/1h) 1/1g, 10/3; n.t. : 5, 6/1, 6/5, 11/4, 12/5 (13.11.2015, 16.01.2016)
+| E 3 10      L sur le Tribunal des prud’hommes | 11.02.2010 01.01.2011 |
+|---|---|
+| Modifications : |  |
+| 1. n.t. : 7, 11/1, 11/3, 21/2 | 28.11.2010 01.01.2011 |
+| 2. n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f, 11/4, 12/5, 27/4; n.t. : 5, 16; a. : 21/2 (d. : 21/3 >> 21/2) | 27.05.2011 27.09.2011 |
+| 3. n.t. : 13/2, 24/2 | 11.10.2012 01.01.2013 |
+| 4. n. : (d. : 1/1g >> 1/1h) 1/1g, 10/3; n.t. : 5, 6/1, 6/5, 11/4, 12/5 | 13.11.2015 16.01.2016 |
+| 5. n. : 6A, 10/4, 27/5, 27/6; n.t. : 2, 4, 6 (note), 7, 8/1, 9/1, 18/a, 18/d; n.t. : 11/1, 11/2, 11/3, 14 | 25.11.2016 28.01.2017 01.01.2018 |
+| 6. n. : 27/7; n.t. : 6A/2, 6A/3; a. : 6/5 | 03.11.2022 14.01.2023 |
