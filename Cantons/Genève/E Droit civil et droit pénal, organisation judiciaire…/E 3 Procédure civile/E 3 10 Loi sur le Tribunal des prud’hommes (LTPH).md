@@ -4,7 +4,7 @@ nr: "E 3 10"
 title: "Loi sur le Tribunal des prud’hommes"
 short: "LTPH"
 link: "https://www.lexfind.ch/fe/de/tol/31369"
-version_date: "2018-01-01"
+version_date: "2023-01-14"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -79,15 +79,13 @@ Les assesseurs et suppléants de la Chambre des relations collectives de travail
 
 <sup>4</sup> Le président et le vice-président du groupe, de même que les autres présidents de tribunal, doivent être titulaires d'un brevet d'avocat ou au bénéfice d’une formation spécifique attestée par un brevet dont les modalités sont fixées par le règlement.
 
-<sup>5</sup> Sont ensuite élus selon le même mode de scrutin, pour la durée de la législature, les juges prud’hommes rattachés à la chambre des prud’hommes de la Cour de justice. En cas de vacance en cours de législature, il est pourvu aux remplacements nécessaires selon la même procédure.<sup>(4)</sup>
-
 #### Art. 6A<sup>(5)</sup> Réunion constitutive des juges conciliateurs et des juges conciliateurs-assesseurs et élection annuelle du président  <a id="art-6a"></a>
 
 <sup>1</sup> Après la prestation de serment et au plus tard dans la quinzaine qui suit, les juges conciliateurs et les juges conciliateurs-assesseurs tiennent une séance constitutive. Ils élisent un président, ainsi qu’un suppléant, choisis parmi les juges conciliateurs.
 
-<sup>2</sup> Le président est élu pour une période d’un an, renouvelable.
+<sup>2</sup> Le président et son suppléant sont élus pour une période d’un an, renouvelable.<sup>(6)</sup>
 
-<sup>3</sup> A l’expiration de son mandat annuel, le président convoque les juges conciliateurs et les juges conciliateursassesseurs. Il est procédé à l’élection du président.
+<sup>3</sup> A l’expiration de son mandat annuel, le président convoque les juges conciliateurs et les juges conciliateursassesseurs. Il est procédé à l’élection du président et de son suppléant.<sup>(6)</sup>
 
 #### Art. 7<sup>(5)</sup> Collège des présidents et vice-présidents de groupe <a id="art-7"></a>
 
@@ -270,22 +268,33 @@ Nonobstant la gratuité de la procédure, les parties sont tenues de rembourser 
 
 <sup>6</sup> Les modifications découlant de cette loi ne sont pas applicables aux conciliateurs et aux conciliateursassesseurs en activité lors de son entrée en vigueur.<sup>(5)</sup>
 
+### Modification du 3 novembre 2022
+
+<sup>7</sup> L’élection générale des juges prud'hommes, des juges conciliateurs et des juges conciliateurs-assesseurs du Tribunal des prud'hommes organisées en 2023 pour le mandat débutant le 1<sup>er</sup> janvier 2024 ainsi que l'ensemble des opérations préalables nécessaires à leur organisation se feront sur la base de 4 groupes professionnels correspondant aux domaines d’activité suivants :
+
+- a)  groupe 1 : agriculture et paysagisme; conciergerie et nettoyage; bâtiment et matériaux de construction (gros œuvre, second œuvre, travaux publics, métallurgie du bâtiment, toute autre profession touchant au bâtiment, y compris le ramonage et la machinerie du bâtiment); architecture et ingénierie; industrie et artisanat non alimentaire (horlogerie, bijouterie, joaillerie et orfèvrerie); industrie métallurgique; mécanique, mécanique de précision, garages et carrosseries à l'exception de la vente; électronique; instruments d’optique; habillement et cuir; imprimerie et édition;
+- b)  groupe 2 : hôtellerie, cafés et restaurants; artisanat et industrie alimentaire; commerce et distribution; négoce; transports et voyages; coiffure et soins esthétiques;
+- c)  groupe 3 : banques, assurances et sociétés de services; sociétés financières et de sécurité; gestion immobilière et courtage immobilier; employés d’administrations publiques, d’établissements ou de fondations de droit public, dans la mesure où leur activité ne ressortit pas à un autre groupe;
+- d)  groupe 4 : professions diverses non comprises dans les autres groupes, notamment : établissements et professions médicales et paramédicales; droguerie et industrie pharmaceutique; professions juridiques; agents intermédiaires; professions artistiques; enseignement et formation; presse et autres médias; informatique; publicité; relations publiques; économie domestique et aides à domicile.
+
+Les juges prud’hommes appartiennent au groupe professionnel correspondant à leur activité, à leur formation ou à leur expérience professionnelle.<sup>(6)</sup>
+
 #### Art. 28 Clause abrogatoire <a id="art-28"></a>
 
 La loi sur la juridiction des prud’hommes (juridiction du travail), du 25 février 1999, est abrogée.
 
 #### Art. 29 Entrée en vigueur <a id="art-29"></a>
 
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. Date Entrée en RSG                             Intitulé d'adoption vigueur
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
-| E 3 10         L sur le Tribunal des prud’hommes | 11.02.2010 | 01.01.2011 |
-|---|---|---|
+### Date Entrée en RSG Intitulé d'adoption vigueur E 3 10 L sur le Tribunal des 11.02.2010 01.01.2011 prud’hommes 
 
 Modifications :
 
-| 1.  n.t. : 7, 11/1, 11/3, 21/2 28.11.2010 27.05.2011 | 01.01.2011 27.09.2011 |
+| 1. n.t. : 7, 11/1, 11/3, 21/2 | 28.11.2010 01.01.2011 |
 |---|---|
-| 2.  n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f, 11/4, 12/5, 27/4; n.t. : 5, 16; a. : 21/2 (d. : 21/3 >> 21/2) |  |
-| 3.  n.t. : 13/2, 24/2 11.10.2012 13.11.2015 | 01.01.2013 16.01.2016 |
-| 4.  n. : (d. : 1/1g >> 1/1h) 1/1g, 10/3; n.t. : 5, 6/1, 6/5, 11/4, 12/5 25.11.2016 |  |
-| 5.  n. : 6A, 10/4, 27/5, 27/6; n.t. : 2, 4, 6 (note), 7, 8/1, 9/1, 18/a, 18/d; n.t. : 11/1, 11/2, 11/3, 14 | 28.01.2017 01.01.2018 |
+| 2. n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f, 11/4, 12/5, 27/4; n.t. : 5, 16; a. : 21/2 (d. : 21/3 >> 21/2) | 27.05.2011 27.09.2011 |
+| 3. n.t. : 13/2, 24/2 | 11.10.2012 01.01.2013 |
+| 4. n. : (d. : 1/1g >> 1/1h) 1/1g, 10/3; n.t. : 5, 6/1, 6/5, 11/4, 12/5 | 13.11.2015 16.01.2016 |
+| 5. n. : 6A, 10/4, 27/5, 27/6; n.t. : 2, 4, 6 (note), 7, 8/1, 9/1, 18/a, 18/d; n.t. : 11/1, 11/2, 11/3, 14 | 25.11.2016 28.01.2017 01.01.2018 |
+| 6. n. : 27/7; n.t. : 6A/2, 6A/3; a. : 6/5 | 03.11.2022 14.01.2023 |
