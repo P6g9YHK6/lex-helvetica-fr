@@ -8,6 +8,6 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [510.91](510.91%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20syst%C3%A8mes%20d%E2%80%99information%20de%20l%E2%80%99arm%C3%A9e%20%EF%80%AA%20%28LSIA%29.md) | Loi fédérale sur les systèmes d’information de l’armée  (LSIA) | LSIA | 2010-01-01 | 2023-01-01 ([RO 2022 725](https://fedlex.data.admin.ch/eli/oc/2022/725)) |
+| [510.91](510.91%20Loi%20f%C3%A9d%C3%A9rale%20sur%20les%20syst%C3%A8mes%20d%E2%80%99information%20de%20l%E2%80%99arm%C3%A9e%20%EF%80%AA%20%28LSIA%29.md) | Loi fédérale sur les systèmes d’information de l’armée  (LSIA) | LSIA | 2010-01-01 | 2023-01-23 ([RO 2022 600](https://fedlex.data.admin.ch/eli/oc/2022/600)) |
 | [510.911](510.911%20Ordonnance%20sur%20les%20syst%C3%A8mes%20d%E2%80%99information%20de%20l%E2%80%99arm%C3%A9e%20%28OSIAr%29.md) | Ordonnance sur les systèmes d’information de l’armée (OSIAr) | OSIAr | 2010-01-01 | 2022-01-01 ([RO 2021 800](https://fedlex.data.admin.ch/eli/oc/2021/800)) |
 | [510.921](510.921%20Ordonnance%20sur%20la%20cyberd%C3%A9fense%20militaire%20%28OCMil%29.md) | Ordonnance du 30 janvier 2019 sur la cyberdéfense militaire (OCMil) | OCMil | 2019-03-01 | 2019-03-01 ([RO 2019 565](https://fedlex.data.admin.ch/eli/oc/2019/94)) |
