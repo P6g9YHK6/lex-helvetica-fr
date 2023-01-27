@@ -4,7 +4,7 @@ nr: "L 2 30"
 title: "Loi sur l’énergie"
 short: "LEn"
 link: "https://www.lexfind.ch/fe/de/tol/31615"
-version_date: "2022-03-05"
+version_date: "2023-01-28"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -404,6 +404,14 @@ Sur la base d'études, et à titre de recommandation, l'autorité compétente d�
 
 Le canton et les communes favorisent ou organisent la récupération et le recyclage des déchets en vue d’économiser de l’énergie.
 
+#### Art. 17A<sup>(16)</sup> Récupération de chaleur <a id="art-17a"></a>
+
+<sup>1</sup> Le canton encourage les actions en matière de récupération de chaleur visant à chauffer des bâtiments et locaux en réseaux, via les programmes de subventions pour la rénovation du bâti et/ou par un dégrèvement fiscal au sens de l’article 20 de la présente loi.
+
+<sup>2</sup> Sont concernées par le présent article les chaleurs émises par les serveurs informatiques, les activités industrielles et les activités artisanales.
+
+<sup>3</sup> L’Etat met en œuvre des actions en matière de récupération de chaleur dans le cadre de la stratégie d’assainissement de son parc immobilier.
+
 #### Art. 18 Informations et conseils <a id="art-18"></a>
 
 En collaboration avec les établissements de droit public, notamment avec les Services industriels et les établissements d’enseignement, ainsi qu’avec les entreprises du secteur privé, le canton et les communes mettent à la disposition de la population les informations utiles et conseils se rapportant à l’énergie et à son utilisation rationnelle et économe, afin de sensibiliser les consommateurs sur la nécessité d’économiser l’énergie.
@@ -609,7 +617,7 @@ Le recours contre les décisions prises en vertu de la présente loi ou de ses d
 
 L 2 30      L sur l’énergie 18.09.1986 07.11.1987 Modifications :
 
-1\. n.t. : 27 (concrétisation partielle de l’IN 5) 19.12.1986 07.11.1987
+- 1. n.t. : 27 (concrétisation partielle de l’IN 5) 19.12.1986 07.11.1987
 
 | 2. n.t. : 4/2 | 14.04.1988 11.06.1988 |
 |---|---|
@@ -626,3 +634,4 @@ L 2 30      L sur l’énergie 18.09.1986 07.11.1987 Modifications :
 | 13. n.t. : 1/2, 5, 14/2, 16/4, 19 | 23.01.2015 21.03.2015 |
 | 14. n. : (d. : 16/2-6 >> 16/3-7) 16/2; n.t. : 16 (note), 16/1, 16/6 phr. 1 | 28.02.2020 04.07.2020 |
 | 15. n. : 16A, 16B | 11.11.2021 05.03.2022 |
+| 16. n. : 17A | 25.11.2022 28.01.2023 |

@@ -4,7 +4,7 @@ nr: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 short: "LOIDP"
 link: "https://www.lexfind.ch/fe/de/tol/32050"
-version_date: "2021-03-27"
+version_date: "2023-01-28"
 type: "Loi"
 in_force_since: "2018-05-01"
 source_format: "pdf"
@@ -171,7 +171,7 @@ Chaque institution dispose d’un conseil d’administration, d’un conseil de 
 
 <sup>1</sup> La durée du mandat des membres des conseils est de 5 ans.
 
-<sup>2</sup> Le mandat commence au 1<sup>er</sup> décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat.
+<sup>2</sup> Le mandat commence au 1<sup>er</sup> février de l’année qui suit le renouvellement du Grand Conseil et du Conseil d’Etat.<sup>(6)</sup>
 
 <sup>3</sup> Les membres nommés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue de celui-ci.
 
@@ -554,6 +554,10 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 <sup>8</sup> L’article 33 s’applique dès l’exercice comptable suivant l’année de l’entrée en vigueur de la présente loi.
 
+### Modification du 24 novembre 2022
+
+<sup>9</sup> Les mandats des personnes nommées à partir du 1<sup>er</sup> décembre 2018 et encore en fonction lors de l’entrée en vigueur de la loi modifiant la loi sur les commissions officielles, du 24 novembre 2022, sont prolongés jusqu’au 31 janvier 2024.<sup>(6)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur A 2 24 L sur l’organisation des 22.09.2017 01.05.2018 institutions de droit public 
 
 Modifications :
@@ -564,3 +568,4 @@ Modifications :
 | 3. n.t. : 32/1 | 23.11.2018 26.01.2019 |
 | 4. n. : 3/1w; n.t. : 17/1b | 28.02.2019 11.05.2019 |
 | 5. n.t. : 3/1f | 28.01.2021 27.03.2021 |
+| 6. n. : 55/9; n.t. : 14/2 | 24.11.2022 28.01.2023 |
