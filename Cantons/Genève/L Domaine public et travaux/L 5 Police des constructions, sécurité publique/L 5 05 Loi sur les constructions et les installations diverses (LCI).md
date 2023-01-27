@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2021-08-31"
+version_date: "2023-01-28"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -357,7 +357,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ##### Art. 21 Distances aux limites de propriétés <a id="art-21"></a>
 
-et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m (D ≥  H − 3 ). 5
+et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 5
 
 <sup>2</sup> Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.
 
@@ -386,7 +386,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 <sup>1</sup> A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m la distance fixée entre alignements (H ≤ D + 3).
 
-<sup>2</sup> La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 1 (H ≤  2D + 3).<sup>(41)</sup>
+<sup>2</sup> La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 1 (H ≤ 2D + 3).<sup>(41)</sup>
 
 <sup>3</sup> Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.<sup>(41)</sup>
 
@@ -408,9 +408,9 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 25 Distances aux limites de propriétés <a id="art-25"></a>
 
-et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m (D ≥  H − 3 ). 2
+et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 2
 
-<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m (D ≥  H − 6 ).<sup>(41)</sup> 2
+<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m (D ≥  H - 6 ).<sup>(41)</sup> 2
 
 <sup>3</sup> Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.<sup>(41)</sup>
 
@@ -459,9 +459,9 @@ et la limite doit être au moins égale à la moitié de la hauteur du gabarit d
 
 ##### Art. 29 Distances aux limites de propriétés <a id="art-29"></a>
 
-<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 H − 3). (D ≥ 5
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 H - 3). (D ≥ 5
 
-<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 H − 6).<sup>(41)</sup> (D ≥ 5
+<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 H - 6).<sup>(41)</sup> (D ≥ 5
 
 <sup>3</sup> Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).<sup>(41)</sup>
 
@@ -1094,7 +1094,9 @@ Sous réserve des dispositions de l’article 15 de la loi d’application de la
 
 <sup>3</sup> Les préavis sont motivés.
 
-<sup>4</sup> La pose de panneaux solaires thermiques et photovoltaïques peut être autorisée.
+<sup>4</sup> En application de l’article 18a, alinéa 2, lettre a, de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et selon les modalités de l’article 1, alinéa 3, de la présente loi, la pose d’installations solaires n’est pas soumise à autorisation de construire, sous réserve de l’alinéa 5 et dans les limites fixées par le droit fédéral, en particulier à l’article 32a de l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000.<sup>(77)</sup>
+
+<sup>5</sup> La pose d’installations solaires sur des bâtiments au bénéfice d’une mesure de protection individuelle au sens de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ou désignés par le droit fédéral comme bien culturel d’importance nationale est soumise à autorisation de construire, sur préavis de l’office du patrimoine et des sites.<sup>(77)</sup>
 
 ##### Art. 107 Dispositions applicables <a id="art-107"></a>
 
@@ -1581,3 +1583,4 @@ Modifications :
 | 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter) 59/4bis, 156/5; n.t. : 59/1, 59/4, 59/5 | 01.10.2020 28.11.2020 |
 | 75. a. : 1/1h, 156/4 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/11/2021) | 15.04.2021 15.04.2021 |
 | 76. n.t. : rectification selon 7C/1, B 2 05 (123) | 31.08.2021 31.08.2021 |
+| 77. n. : 106/5; n.t. : 106/4 | 25.11.2022 28.01.2023 |
