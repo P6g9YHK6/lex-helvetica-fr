@@ -4,7 +4,7 @@ nr: "L 4 10"
 title: "Loi sur la protection générale des rives du lac"
 short: "LPRLac"
 link: "https://www.lexfind.ch/fe/de/tol/31689"
-version_date: "2022-04-30"
+version_date: "2023-01-28"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -23,6 +23,12 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 <sup>1</sup> La présente loi a pour but de protéger les rives du lac et les zones sensibles voisines ainsi que de faciliter des accès publics aux rives du lac en des lieux appropriés dans la mesure où il n’est pas porté atteinte à des milieux naturels dignes de protection.
 
 <sup>2</sup> Par rive du lac, on entend la partie terrestre riveraine et la partie aquatique délimitée par la zone littorale effective.
+
+## Art. 1A<sup>(19)</sup> Installations solaires <a id="art-1a"></a>
+
+<sup>1</sup> En application de l’article 18a, alinéa 2, lettre a, de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et selon les modalités de l’article 1, alinéa 3, de la loi sur les constructions et les installations diverses, du 14 avril 1988, la pose d’installations solaires n’est pas soumise à autorisation de construire, sous réserve de l’alinéa 2 et dans les limites fixées par le droit fédéral, en particulier à l’article 32a de l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000.
+
+<sup>2</sup> La pose d’installations solaires sur des bâtiments au bénéfice d’une mesure de protection individuelle au sens de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ou désignés par le droit fédéral comme bien culturel d’importance nationale, est soumise à autorisation de construire, sur préavis de l’office du patrimoine et des sites.
 
 ## Art. 2<sup>(13)</sup> Périmètres <a id="art-2"></a>
 
@@ -176,3 +182,4 @@ Modifications :
 - 16. n.t. : rectification selon 7C/1, B 2 05 (11, 18.02.2019 18.02.2019 13/2, 13/3)
 - 17. n.t. : 2/1 phr. 1 07.06.2019 07.09.2019
 - 18. n. : 2/6, 2B; n.t. : 2/1, 2/2, 2/3 25.02.2022 30.04.2022
+- 19. n. : 1A 25.11.2022 28.01.2023
