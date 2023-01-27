@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2021-08-31"
+version_date: "2023-01-28"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -357,7 +357,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ##### Art. 21 Distances aux limites de propriétés <a id="art-21"></a>
 
-et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m (D ≥  H − 3 ). 5
+et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 5
 
 <sup>2</sup> Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.
 
@@ -386,7 +386,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 <sup>1</sup> A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m la distance fixée entre alignements (H ≤ D + 3).
 
-<sup>2</sup> La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 1 (H ≤  2D + 3).<sup>(41)</sup>
+<sup>2</sup> La hauteur du gabarit est calculée, par rapport aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 1 (H ≤ 2D + 3).<sup>(41)</sup>
 
 <sup>3</sup> Afin de permettre la construction de logements supplémentaires, le département peut autoriser une augmentation de la hauteur du gabarit, à condition que celle-ci ne compromette pas l'harmonie urbanistique de la rue; il est notamment tenu compte du gabarit des immeubles voisins.<sup>(41)</sup>
 
@@ -408,9 +408,9 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 25 Distances aux limites de propriétés <a id="art-25"></a>
 
-et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m (D ≥  H − 3 ). 2
+et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 2
 
-<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m (D ≥  H − 6 ).<sup>(41)</sup> 2
+<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m (D ≥  H - 6 ).<sup>(41)</sup> 2
 
 <sup>3</sup> Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.<sup>(41)</sup>
 
@@ -459,9 +459,9 @@ et la limite doit être au moins égale à la moitié de la hauteur du gabarit d
 
 ##### Art. 29 Distances aux limites de propriétés <a id="art-29"></a>
 
-<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 H − 3). (D ≥ 5
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 H - 3). (D ≥ 5
 
-<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 H − 6).<sup>(41)</sup> (D ≥ 5
+<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 H - 6).<sup>(41)</sup> (D ≥ 5
 
 <sup>3</sup> Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).<sup>(41)</sup>
 
@@ -1094,7 +1094,9 @@ Sous réserve des dispositions de l’article 15 de la loi d’application de la
 
 <sup>3</sup> Les préavis sont motivés.
 
-<sup>4</sup> La pose de panneaux solaires thermiques et photovoltaïques peut être autorisée.
+<sup>4</sup> En application de l’article 18a, alinéa 2, lettre a, de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979, et selon les modalités de l’article 1, alinéa 3, de la présente loi, la pose d’installations solaires n’est pas soumise à autorisation de construire, sous réserve de l’alinéa 5 et dans les limites fixées par le droit fédéral, en particulier à l’article 32a de l’ordonnance fédérale sur l’aménagement du territoire, du 28 juin 2000.<sup>(77)</sup>
+
+<sup>5</sup> La pose d’installations solaires sur des bâtiments au bénéfice d’une mesure de protection individuelle au sens de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, ou désignés par le droit fédéral comme bien culturel d’importance nationale est soumise à autorisation de construire, sur préavis de l’office du patrimoine et des sites.<sup>(77)</sup>
 
 ##### Art. 107 Dispositions applicables <a id="art-107"></a>
 
@@ -1528,13 +1530,14 @@ Modifications :
 - 22. n. : 125A 26.06.1997 30.08.1997
 - 23. n.t. : 5/4 05.11.1998 31.12.1998
 - 24. n.t. : 4/5 phr. 1, 4/8 30.04.1999 26.06.1999
-- 25. n.t. : 128/1 20.05.1999 05.08.1999
-- 26. n.t. : section 1 du chap. III du titre VI, 11.06.1999 01.01.2000 143/1, 145/3, 149/1
-- 27. a. : titre III A, 118A 23.03.2001 19.05.2001 28. n.t. : 118/1, 119B/4, 119/7 14.02.2001 01.07.2001 29. n. : 3A 17.05.2001 10.11.2001 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. 05.10.2001 01.12.2001 III du titre VI;
+- 25. n.t. : 128/1 20.05.1999 05.08.1999 26. n.t. : section 1 du chap. III du titre VI, 11.06.1999 01.01.2000 143/1, 145/3, 149/1
+
+27\. a. : titre III A, 118A 23.03.2001 19.05.2001 28. n.t. : 118/1, 119B/4, 119/7 14.02.2001 01.07.2001 29. n. : 3A 17.05.2001 10.11.2001 30. n.t. : 4/6 phr. 2, 116, section 2 du chap. 05.10.2001 01.12.2001 III du titre VI;
+
 - a. : chap. I du titre III, 117-118, chap. II du titre III, section 1 du chap. II du titre III, 119, 119A-119C, section 2 du chap. II du titre III, 119D-119H, section 3 du chap. II du titre III, 119I
 
 31\. n. : (d. : 1/2 >> 1/5) 1/2, 1/3-4 30.05.2002 27.07.2002 32. n. : 82/2 28.03.2003 24.05.2003 33. n. : (d. : 1/5 >> 1/6) 1/5 02.05.2003 28.06.2003 34. n.t. : 5/4 01.04.2004 29.05.2004 35. n.t. : 59/1, 59/4 27.08.2004 26.10.2004 36. n.t. : 11/3-4, 21/5, 33/4, 85, 93, 93A/3 17.02.2006 29.04.2006 37. n.t. : rectification selon 7C/1, B 2 05 (2, 30.05.2006 30.05.2006 4, 11, 105, 123) 38. n.t. : 137/6; a. : 137/3-4 17.11.2006 27.01.2007 39. n.t. : 147 20.09.2007 20.11.2007 40. n. : (d. : 113/2-3 >> 113/3-4) 113/2; 16.12.2007 29.01.2008 n.t. : 113 (note) 41. n. : 23/4, 23/5, 23/6, 23/7, (d. : 25/2-4 >> 22.02.2008 22.04.2008 25/3-5) 25/2, 27/4, 27/5, 27/6, 27/7, (d. : 29/2-3 >> 29/3-4) 29/2; n.t. : 23/2, 23/3, 27/2, 27/3 42. n.t. : 4/8, 4/9, section 1 du chap. III du 18.09.2008 01.01.2009 titre VI, 143;
 
 - a. : 150
 
-43\. n. : (d. : 137/5-6 >> 137/4-5) 137/3; 17.09.2009 01.09.2010 n.t. : 7, 137/1, 137/5 44. n. : 114A; n.t. : 59/1, 59/4 07.03.2010 05.08.2010 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 19.03.2010 18.05.2010 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 18.05.2010 18.05.2010 105, 123) 47. n.t. : 143 26.09.2010 01.01.2011 48. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, 28.01.2011 29.03.2011 (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6 50. a. : 144 27.05.2011 27.09.2011 51. n. : 17/2 23.06.2011 30.08.2011 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 03.09.2012 03.09.2012 4/6, 7/5) 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 16.11.2012 12.01.2013 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3; n.t. : 83/1, 94/1 54. n. : 59/4bis; 30.11.2012 26.01.2013 n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2 55. n.t. : 80/1 25.01.2013 23.03.2013 56. n.t. : 32/1, 32/2, 34/1, 34/2 29.11.2013 01.02.2014 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 24.01.2014 04.02.2015 156/2; n.t. : 3A/2, 4/1 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 15.02.2014 15.02.2014 4/6, 7/5, 123) 59. n. : 12D 05.12.2014 07.02.2015 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 23.01.2015 21.03.2015 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 17.04.2015 13.06.2015 62. n.t. : 3/7 08.05.2015 25.07.2015 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) 15.11.2015 15.11.2015 64. n.t. : 108A/1 23.09.2016 19.11.2016 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) 15.04.2017 15.04.2017 66. n. : 1/8 12.05.2017 29.07.2017 67. n. : 93A/4, 93A/5; 22.09.2017 18.11.2017 n.t. : 85, 93, 93A/3, 96, 106 68. a. : 12A, 12B, 12C 15.11.2017 15.11.2017 69. a. : 1/8 (Arrêts de la chambre 05.03.2018 05.03.2018 constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018) 70. n. : 156/3; 01.11.2018 19.01.2019 n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 18.02.2019 18.02.2019 4/6, 7/5, 82/2, 123) 72. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (3/11) 73. n. : 1/1h, 156/4 27.02.2020 04.07.2020 [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif (ad 1/1h, 156/4) ACST/27/2020] 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter) 01.10.2020 28.11.2020 59/4bis, 156/5; n.t. : 59/1, 59/4, 59/5 75. a. : 1/1h, 156/4 (Arrêt de la chambre 15.04.2021 15.04.2021 constitutionnelle de la Cour de justice ACST/11/2021) 76. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (123)
+43\. n. : (d. : 137/5-6 >> 137/4-5) 137/3; 17.09.2009 01.09.2010 n.t. : 7, 137/1, 137/5 44. n. : 114A; n.t. : 59/1, 59/4 07.03.2010 05.08.2010 45. n.t. : 96, 98/2, 99/2, 101/2, 103/1 19.03.2010 18.05.2010 46. n.t. : rectification selon 7C/1, B 2 05 (4/6, 18.05.2010 18.05.2010 105, 123) 47. n.t. : 143 26.09.2010 01.01.2011 48. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (section 1 du chap. III du titre VI, 144/2, section 2 du chap. III du titre VI, 145/1, 145/4, 147/1, 147/2, section 3 du chap. III du titre VI, 149/1, 149/2) 49. n. : (d. : 109/3-5 >> 109/5-6) 109/3, 28.01.2011 29.03.2011 (d. : 145/4 >> 145/5) 145/4, 156; n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6 50. a. : 144 27.05.2011 27.09.2011 51. n. : 17/2 23.06.2011 30.08.2011 52. n.t. : rectification selon 7C/1, B 2 05 (1/5, 03.09.2012 03.09.2012 4/6, 7/5) 53. n. : 83/7, 89/1 phr. 2, (d. : 90/2-3 >> 16.11.2012 12.01.2013 90/3-4) 90/2, (d. : 106/3 >> 106/4) 106/3; n.t. : 83/1, 94/1 54. n. : 59/4bis; 30.11.2012 26.01.2013 n.t. : 59/1, 59/3a, 59/4, 61/2, 61/3, 69/1, 69/2 55. n.t. : 80/1 25.01.2013 23.03.2013 56. n.t. : 32/1, 32/2, 34/1, 34/2 29.11.2013 01.02.2014 57. n. : (d. : 3/8 >> 3/11) 3/8, 3/9, 3/10, 24.01.2014 04.02.2015 156/2; n.t. : 3A/2, 4/1 58. n.t. : rectification selon 7C/1, B 2 05 (1/5, 15.02.2014 15.02.2014 4/6, 7/5, 123) 59. n. : 12D 05.12.2014 07.02.2015 60. n.t. : 59/9, 60/1, 61/2; a. : 61/1, 62, 64/3 23.01.2015 21.03.2015 61. n. : (d. : 1/3-6 >> 1/4-7) 1/3 17.04.2015 13.06.2015 62. n.t. : 3/7 08.05.2015 25.07.2015 63. n.t. : rectification selon 7C/1, B 2 05 (1/4) 15.11.2015 15.11.2015 64. n.t. : 108A/1 23.09.2016 19.11.2016 65. n.t. : rectification selon 7C/1, B 2 05 (8/3) 15.04.2017 15.04.2017 66. n. : 1/8 12.05.2017 29.07.2017 67. n. : 93A/4, 93A/5; 22.09.2017 18.11.2017 n.t. : 85, 93, 93A/3, 96, 106 68. a. : 12A, 12B, 12C 15.11.2017 15.11.2017 69. a. : 1/8 (Arrêts de la chambre 05.03.2018 05.03.2018 constitutionnelle de la Cour de justice ACST/2/2018 et ACST/3/2018) 70. n. : 156/3; 01.11.2018 19.01.2019 n.t. : 109 (note), 109/2, 109/3, 109/4, 109/5, 109/6 71. n.t. : rectification selon 7C/1, B 2 05 (1/6, 18.02.2019 18.02.2019 4/6, 7/5, 82/2, 123) 72. n.t. : rectification selon 7C/1, B 2 05 19.11.2019 19.11.2019 (3/11) 73. n. : 1/1h, 156/4 27.02.2020 04.07.2020 [Décision de la chambre constitutionnelle de la Cour de justice du 8 septembre 2020 sur effet suspensif (ad 1/1h, 156/4) ACST/27/2020] 74. n. : 59/3bis, (d. : 59/4bis >> 59/4ter) 01.10.2020 28.11.2020 59/4bis, 156/5; n.t. : 59/1, 59/4, 59/5 75. a. : 1/1h, 156/4 (Arrêt de la chambre 15.04.2021 15.04.2021 constitutionnelle de la Cour de justice ACST/11/2021) 76. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (123) 77. n. : 106/5; n.t. : 106/4 25.11.2022 28.01.2023
