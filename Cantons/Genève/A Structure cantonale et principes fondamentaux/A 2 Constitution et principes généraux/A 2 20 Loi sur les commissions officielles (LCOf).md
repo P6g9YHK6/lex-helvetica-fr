@@ -4,7 +4,7 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2018-01-27"
+version_date: "2023-01-28"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -35,7 +35,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>1</sup> La durée du mandat des membres des commissions est de 5 ans.<sup>(9)</sup>
 
-<sup>2</sup> Le mandat commence au 1<sup>er</sup> décembre de l’année du renouvellement du Grand Conseil et du Conseil d’Etat.<sup>(9)</sup>
+<sup>2</sup> Le mandat commence au 1<sup>er</sup> février de l’année qui suit le renouvellement du Grand Conseil et du Conseil d’Etat.<sup>(14)</sup>
 
 <sup>3</sup> Les commissaires désignés en cours de mandat ne le sont que jusqu’à l’expiration de la période non révolue de celui-ci.
 
@@ -144,11 +144,13 @@ Lors de l’entrée en fonction des commissaires, le président de la commission
 
 <sup>1</sup> Les séances des commissions entrant dans le champ d’application de la présente loi, ainsi que celles des sous-commissions ou groupes de travail en dépendant, ne sont pas publiques; elles ne se déroulent à huis clos que si la loi le prévoit.
 
-<sup>2</sup> La commission établit chaque année avant le 31 juillet un rapport annuel d’activité, qu’elle remet au Conseil d’Etat, qui le rend public.
+<sup>2</sup> La commission établit chaque année avant le 31 mars un rapport annuel d’activité, qu’elle remet au département dont elle dépend, qui le rend public. Le rapport contient un chapitre spécifique relatif à sa composition au regard des exigences relatives à la parité.<sup>(14)</sup>
 
-<sup>3</sup> Ni la commission, ni les sous-commissions ou groupes de travail en dépendant, ni les personnes mentionnées à l’article 11, alinéa 6, ne doivent communiquer spontanément au public des informations sur leurs travaux, sauf disposition légale ou réglementaire contraire, ou accord préalable du Conseil d’Etat.
+<sup>3</sup> Le Conseil d’Etat tient une statistique de la composition de toutes les commissions officielles et établit un rapport chaque année.<sup>(14)</sup>
 
-<sup>4</sup> Les requêtes individuelles d’accès à des documents susceptibles d’être communiqués au sens de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles<sup>(1)</sup>, du 5 octobre 2001, doivent être adressées au président de la commission, qui statue.
+<sup>4</sup> Ni la commission, ni les sous-commissions ou groupes de travail en dépendant, ni les personnes mentionnées à l’article 11, alinéa 6, ne doivent communiquer spontanément au public des informations sur leurs travaux, sauf disposition légale ou réglementaire contraire, ou accord préalable du Conseil d’Etat.<sup>(14)</sup>
+
+<sup>5</sup> Les requêtes individuelles d’accès à des documents susceptibles d’être communiqués au sens de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles<sup>(1)</sup>, du 5 octobre 2001, doivent être adressées au président de la commission, qui statue.<sup>(14)</sup>
 
 ### Art. 15 Procès-verbaux <a id="art-15"></a>
 
@@ -232,6 +234,12 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 <sup>9</sup> L’alinéa 8 prime toute disposition légale contraire.<sup>(9)</sup>
 
+### Modification du 24 novembre 2022
+
+<sup>10</sup> Les mandats des personnes nommées à partir du 1<sup>er</sup> décembre 2018 et encore en fonction lors de l’entrée en vigueur de la loi modifiant la loi sur les commissions officielles, du 24 novembre 2022, sont prolongés jusqu’au 31 janvier 2024.<sup>(14)</sup>
+
+<sup>11</sup> Dès l’entrée en vigueur de la modification du 24 novembre 2022, les rapports annuels d’activité sont rendus avant le 31 janvier et ce jusqu’à et y compris l’année du renouvellement du Grand Conseil et du Conseil d’Etat.<sup>(14)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur A 2 20 L sur les commissions officielles 18.09.2009 01.12.2009 
 
 Modifications :
@@ -250,3 +258,4 @@ Modifications :
 - 11. n. : 6/2c 29.01.2016 30.03.2016
 - 12. n.t. : 8/1a 25.11.2016 01.01.2018
 - 13. n.t. : 23/8 24.11.2017 27.01.2018
+- 14. n. : (d. : 14/3-4 >> 14/4-5) 14/3, 23/10, 24.11.2022 28.01.2023 23/11; n.t. : 2/2, 14/2
