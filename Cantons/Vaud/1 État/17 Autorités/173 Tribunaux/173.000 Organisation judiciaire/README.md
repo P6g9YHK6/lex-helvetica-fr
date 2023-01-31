@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Actes
 
@@ -19,6 +19,9 @@
 | [173.07](173.07%20Loi%20sur%20le%20Conseil%20de%20la%20magistrature%20%28LCMag%29.md) | Loi sur le Conseil de la magistrature | LCMag | 2023-01-01 | 2023-01-01 |
 | [173.071](173.071%20D%C3%A9cret%20fixant%20les%20traitements%20de%20certains%20magistrats%20de%20l%27ordre%20judiciaire%20%28Dt-OJ%29.md) | Décret fixant les traitements de certains magistrats de l'ordre judiciaire | Dt-OJ | 2003-01-01 | 2018-01-01 |
 | [173.072](173.072%20D%C3%A9cret%20fixant%20le%20montant%20des%20indemnit%C3%A9s%20des%20membres%20du%20Conseil%20de%20la%20magistrature%20%28DI-CMag%29.md) | Décret fixant le montant des indemnités des membres du Conseil de la magistrature | DI-CMag | 2023-01-01 | 2023-01-01 |
+| [173.21.3](173.21.3%20R%C3%A8glement%20sur%20la%20promesse%20solennelle%20des%20collaborateurs%20du%20Minist%C3%A8re%20public%20%28RProMPu%29.md) | Règlement sur la promesse solennelle des collaborateurs du Ministère public | RProMPu | 2023-02-01 | 2023-02-01 |
+| [173.21.4](173.21.4%20R%C3%A8glement%20sur%20l%27indemnisation%20des%20procureurs%20extraordinaires%20et%20de%20leurs%20collaborateurs%20%28RIPEx%29.md) | Règlement sur l'indemnisation des procureurs extraordinaires et de leurs collaborateurs | RIPEx | 2023-02-01 | 2023-02-01 |
+| [173.21.6](173.21.6%20Arr%C3%AAt%C3%A9%20fixant%20le%20si%C3%A8ge%20des%20offices%20du%20Minist%C3%A8re%20public%20%28ASMP%29.md) | Arrêté fixant le siège des offices du Ministère public | ASMP | 2023-02-01 | 2023-02-01 |
 | [173.36.1](173.36.1%20R%C3%A8glement%20sur%20la%20communication%20par%20voie%20%C3%A9lectronique%20en%20proc%C3%A9dure%20administrative%20%28RCVEPA%29.md) | Règlement sur la communication par voie électronique en procédure administrative | RCVEPA | 2020-12-01 | 2020-12-01 |
 | [173.39.1.1](173.39.1.1%20Tarif%20des%20frais%20en%20mati%C3%A8re%20de%20surveillance%20%C3%A9lectronique%20civile%20%28TFSEC%29.md) | Tarif des frais en matière de surveillance électronique civile | TFSEC | 2022-01-01 | 2022-01-01 |
 | [173.655.310821.1](173.655.310821.1%20D%C3%A9cret%20instaurant%20temporairement%20la%20gratuit%C3%A9%20des%20proc%C3%A9dures%20devant%20le%20Tribunal%20des%20baux%20pour%E2%80%A6.md) | Décret instaurant temporairement la gratuité des procédures devant le Tribunal des baux pour les litiges impliquant des baux commerciaux |  | 2021-12-01 | 2021-12-01 |
