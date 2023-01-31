@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -11,6 +11,7 @@
 | [900.1](900.1%20Loi%20sur%20la%20politique%20%C3%A9conomique%20cantonale%20%28LPolEco%29.md) | Loi sur la politique économique cantonale | LPolEco | 2001-01-01 | 2013-01-01 |
 | [900.101](900.101%20Ordonnance%20sur%20la%20politique%20%C3%A9conomique%20cantonale%20%28OPolEco%29.md) | Ordonnance sur la politique économique cantonale | OPolEco | 2001-01-01 | 2001-01-01 |
 | [900.150](900.150%20Ordonnance%20sur%20la%20cr%C3%A9ation%20de%20la%20soci%C3%A9t%C3%A9%20de%20promotion%20du%20Valais.md) | Ordonnance sur la création de la société de promotion du Valais |  | 2013-01-01 | 2013-01-01 |
+| [900.2](900.2%20Loi%20sur%20la%20soci%C3%A9t%C3%A9%20de%20gestion%20et%20d%E2%80%99exploitation%20du%20parc%20de%20l%E2%80%99innovation%20du%20Campus%20Energypolis%20%28LPI%29.md) | Loi sur la société de gestion et d’exploitation du parc de l’innovation du Campus Energypolis | LPI | 2023-02-01 | 2023-02-01 ([VS RO/AGS 2023-105](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2228/pdf_file)) |
 | [901.1](901.1%20Loi%20sur%20la%20politique%20r%C3%A9gionale.md) | Loi sur la politique régionale |  | 2010-01-01 | 2010-01-01 |
 | [901.100](901.100%20Ordonnance%20sur%20la%20loi%20sur%20la%20politique%20r%C3%A9gionale.md) | Ordonnance sur la loi sur la politique régionale |  | 2010-01-01 | 2022-01-01 ([VS 2022-009](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1720/pdf_file)) |
 | [902.1](902.1%20Loi%20sur%20l%27encouragement%20des%20remont%C3%A9es%20m%C3%A9caniques%20%28LERM%29.md) | Loi sur l'encouragement des remontées mécaniques | LERM | 2019-03-01 | 2019-03-01 |
