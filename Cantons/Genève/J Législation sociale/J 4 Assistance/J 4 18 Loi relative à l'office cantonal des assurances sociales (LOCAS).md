@@ -4,7 +4,7 @@ nr: "J 4 18"
 title: "Loi relative à l'office cantonal des assurances sociales"
 short: "LOCAS"
 link: "https://www.lexfind.ch/fe/de/tol/31914"
-version_date: "2018-05-01"
+version_date: "2023-02-01"
 type: "Loi"
 in_force_since: "2012-11-01"
 source_format: "pdf"
@@ -178,7 +178,7 @@ Les articles 14, alinéas 2 et 3, 15 à 17, 19, 20, 21, alinéa 1, 22 à 24, 27 
 Indépendamment des autres tâches qui peuvent lui être confiées par les autorités fédérales ou cantonales en vertu de l’article 63, alinéas 3 et 4, LAVS, la caisse a pour attributions principales :
 
 - a)  d’appliquer l’assurance-vieillesse et survivants (art. 49 LAVS);
-- b)  d’appliquer le régime des allocations pour perte de gain en cas de service et de maternité (art. 33, loi fédérale sur les allocations pour perte de gain en cas de service et de maternité);
+- b)  d’appliquer le régime des allocations pour perte de gain (art. 33, loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952);<sup>(14)</sup>
 - c)  d'appliquer la loi fédérale sur les allocations familiales dans l'agriculture, du 20 juin 1952 (art. 13 LFA);<sup>(7)</sup>
 - d)  d’appliquer l’assurance-chômage (art. 86, loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité);<sup>(7)</sup>
 - e)  de contrôler l’affiliation des employeurs dans l’assurance-accidents et dans la prévoyance professionnelle (art. 80, loi fédérale sur l’assurance-accidents; art. 11, loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité);<sup>(7)</sup>
@@ -373,7 +373,7 @@ Modifications et commentaire :
 
 | 1. n.t. : 27 | 14.11.2002 01.08.2003 |
 |---|---|
-| 2. n. : 27A-D; n.t. : 11/1, 21, 25, 27, 29/2-3, 30/2, 31; a. : 20 | 24.06.2004 01.04.2005 |
+| 2. n. : 27A, 27B, 27C, 27D; n.t. : 11/1, 21, 25, 27, 29/2, 29/3, 30/2, 31; a. : 20 | 24.06.2004 01.04.2005 |
 | 3. n.t. : 34/1 | 17.12.2004 01.01.2005 |
 | 4. n.t. : 13/f | 21.04.2005 01.07.2005 |
 | 5. n.t. : 27/1 | 23.02.2007 01.06.2007 |
@@ -386,3 +386,4 @@ Modifications et commentaire :
 | a. changement de la référence de la loi (anc. J 7 04) | 01.11.2012 01.11.2012 |
 | 12. n.t. : 19 (note), 19/2 | 18.03.2016 01.01.2017 |
 | 13. n. : 11A | 22.09.2017 01.05.2018 |
+| 14. n.t. : 13/b | 24.11.2022 01.02.2023 |
