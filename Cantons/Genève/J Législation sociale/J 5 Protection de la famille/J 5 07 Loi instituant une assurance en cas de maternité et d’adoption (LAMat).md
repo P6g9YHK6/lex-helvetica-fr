@@ -4,7 +4,7 @@ nr: "J 5 07"
 title: "Loi instituant une assurance en cas de maternité et d’adoption"
 short: "LAMat"
 link: "https://www.lexfind.ch/fe/de/tol/31290"
-version_date: "2019-02-18"
+version_date: "2023-02-01"
 type: "Loi"
 in_force_since: "2005-07-01"
 source_format: "pdf"
@@ -16,7 +16,7 @@ du 21 avril 2005
 
 (Entrée en vigueur : 1<sup>er</sup> juillet 2005)
 
-Le GRAND CONSEIL de la République et canton de Genève, vu l’article 16h de la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité (loi sur les allocations pour perte de gain), du 25 septembre 1952 (ci-après : la loi fédérale), décrète ce qui suit :
+Le GRAND CONSEIL de la République et canton de Genève, vu les articles 16h et 16x de la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952 (ciaprès : la loi fédérale),<sup>(12)</sup> décrète ce qui suit :
 
 ## Chapitre I Dispositions générales
 
@@ -25,11 +25,11 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l’article 16h de l
 Il est institué une assurance cantonale ayant pour but de compléter les prestations prévues par la loi fédérale et de verser :
 
 - a)  une allocation pour perte de gain en cas de maternité (allocation de maternité);
-- b)  une allocation pour perte de gain en cas de placement d'un enfant en vue de son adoption (allocation d'adoption).
+- b)  une allocation pour perte de gain en cas d’accueil d’un enfant en vue de son adoption (allocation d’adoption).<sup>(12)</sup>
 
-### Art. 2 Droit applicable <a id="art-2"></a>
+### Art. 2<sup>(12)</sup> Droit applicable <a id="art-2"></a>
 
-Dans la mesure où la présente loi ne contient pas de dispositions expresses, les dispositions pertinentes de la loi fédérale, notamment ses articles 16b et suivants, sont applicables par analogie.
+Dans la mesure où la présente loi ne contient pas de dispositions expresses, les dispositions pertinentes de la loi fédérale, notamment ses articles 16b et suivants, ainsi que ses articles 16t et suivants, sont applicables par analogie.
 
 ### Art. 3 Personnes assujetties et tenues de cotiser <a id="art-3"></a>
 
@@ -52,9 +52,9 @@ Dans la mesure où la présente loi ne contient pas de dispositions expresses, l
 
 <sup>1</sup> Bénéficient des prestations de l'assurance cantonale en cas de maternité et d'adoption les personnes qui :
 
-- a)  ont été assurées obligatoirement au sens de la loi sur l’assurance-vieillesse et survivants durant les neuf mois précédant l'accouchement ou le placement de l'enfant en vue de son adoption;
+- a)  ont été assurées obligatoirement au sens de la loi sur l’assurance-vieillesse et survivants durant les 9 mois précédant l’accouchement ou l’accueil de l’enfant en vue de son adoption;<sup>(12)</sup>
 - b)  ont, au cours de cette période, exercé une activité lucrative durant cinq mois dans le canton de Genève et,
-- c)  à la date de l'accouchement ou du placement de l'enfant en vue de son adoption : 1°  sont salariées au sens de l'article 10 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA), du 6 octobre 2000, dans le canton de Genève,
+- c)  à la date de l’accouchement ou de l’accueil de l’enfant en vue de son adoption :<sup>(12)</sup> 1°  sont salariées au sens de l'article 10 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA), du 6 octobre 2000, dans le canton de Genève,
 
 2°  exercent une activité indépendante au sens de l'article 12 LPGA dans le canton de Genève, 3°  travaillent dans l’entreprise de leur conjoint ou de leur partenaire enregistré dans le canton de Genève et ont un salaire en espèces.<sup>(3)</sup>
 
@@ -89,22 +89,45 @@ Dans la mesure où la présente loi ne contient pas de dispositions expresses, l
 
 ### Art. 7<sup>(9)</sup> Conditions de l'allocation d'adoption <a id="art-7"></a>
 
-<sup>1</sup> En cas de placement d’un enfant en vue de son adoption, les prestations sont accordées aux futurs parents adoptifs si, à la date du placement :
+<sup>1</sup> En cas d’accueil d’un enfant en vue de son adoption, les prestations sont accordées aux futurs parents adoptifs si, à la date de l’accueil :<sup>(12)</sup> a)  l’enfant a moins de 8 ans révolus;
 
-- a)  l’enfant a moins de 8 ans révolus;
 - b)  l’enfant n’est pas celui du conjoint, du partenaire enregistré ou de la personne avec laquelle il mène de fait une vie de couple au sens de l’article 264c, alinéa 1, du code civil suisse;
 - c)  la personne assurée est en possession de l’autorisation, le cas échéant provisoire, d’accueillir un enfant;
 - d)  le parent qui demande l’allocation cesse effectivement le travail pendant le congé d’adoption.
 
-<sup>2</sup> En cas d’adoption conjointe ou d’adoption simultanée de plusieurs enfants, les futurs parents adoptifs ne peuvent prétendre qu’une seule fois aux prestations. Celles-ci doivent être versées à la même personne. Les parents adoptifs choisissent lequel d’entre eux en est le bénéficiaire.
+<sup>2</sup> En cas d’adoption conjointe ou d’adoption simultanée de plusieurs enfants, les futurs parents adoptifs ne peuvent prétendre qu’une seule fois aux prestations.<sup>(12)</sup>
 
-### Art. 8 Durée du droit et montant maximal <a id="art-8"></a>
+<sup>3</sup> Les futurs parents adoptifs choisissent lequel d’entre eux en est le bénéficiaire. Si les futurs parents adoptifs se partagent le congé d’adoption, chacun des parents a droit à l’allocation pendant sa part du congé. Le congé est pris sous forme de semaines consécutives ou isolées. Le bénéficiaire touche 7 indemnités journalières par semaine.<sup>(12)</sup>
 
-<sup>1</sup> Lorsqu’un enfant est placé en vue de son adoption, le futur parent adoptif a droit à une allocation pendant 112 jours, à concurrence du gain maximal assuré défini à l’article 10, alinéa 3, de la présente loi.<sup>(9)</sup>
+### Art. 8<sup>(12)</sup> Durée du droit et montant maximal Adoption d’un enfant de moins de 4 ans  <a id="art-8"></a>
 
-<sup>2</sup> Sont réservées les prestations plus étendues prévues par le droit cantonal, par les conventions collectives de travail ou le contrat individuel de travail.
+<sup>1</sup> Lorsqu’un enfant de moins de 4 ans est accueilli en vue de son adoption, le futur parent adoptif a droit à une allocation pendant 112 jours, à concurrence du gain maximal assuré défini à l’article 10, alinéa 3, de la présente loi, sous déduction des montants et indemnités journalières qu’il a touchés en vertu de la loi fédérale.
 
-### Art. 9 Primauté des indemnités fédérales et d'autres indemnités sur les allocations d'adoption <a id="art-9"></a>
+<sup>2</sup> Si, dans le cadre d’une adoption conjointe, les futurs parents adoptifs se sont partagé le congé d’adoption au sens de la loi fédérale, l’allocation d’adoption est versée pendant 112 jours au total, à concurrence du gain maximal assuré défini à l’article 10, alinéa 3, de la présente loi, sous déduction des montants et indemnités journalières que chaque parent a touchés en vertu de la loi fédérale et conformément au partage convenu au sens de l’article 7, alinéa 3, de la présente loi.
+
+<sup>3</sup> Si, dans le cadre d’une adoption conjointe, le bénéficiaire désigné conformément à l’article 7, alinéa 3, de la présente loi n’a pas perçu d’allocations en vertu de la loi fédérale, il a droit à une allocation pendant 112 jours, à concurrence du gain maximal assuré défini à l’article 10, alinéa 3, de la présente loi. En cas de partage des prestations cantonales entre les deux parents adoptifs au sens de l’article 7, alinéa 3, celles-ci sont réparties conformément au partage convenu.
+
+### Adoption d’un enfant de plus de 4 ans jusqu’à 8 ans révolus
+
+<sup>4</sup> Lorsqu’un enfant de plus de 4 ans jusqu’à 8 ans révolus est accueilli en vue de son adoption, l’allocation d’adoption est versée pendant 112 jours, à concurrence du gain maximal assuré défini à l’article 10, alinéa 3, de la présente loi.
+
+<sup>5</sup> En cas de partage des prestations cantonales entre les deux parents adoptifs au sens de l’article 7, alinéa 3, de la présente loi, celles-ci sont réparties conformément au partage convenu.
+
+### Droit réservé
+
+<sup>6</sup> Sont réservées les prestations plus étendues prévues par le droit cantonal, par les conventions collectives de travail ou par le contrat individuel de travail.
+
+#### Art. 8A<sup>(12)</sup> Début du droit et délai-cadre <a id="art-8a"></a>
+
+<sup>1</sup> L’allocation d’adoption est accordée au plus tôt dès le jour de l’accueil de l’enfant en vue de son adoption et peut être perçue dans un délai-cadre d’une année qui commence à courir le jour de l’accueil de l’enfant.
+
+<sup>2</sup> En cas d’accueil d’un enfant de moins de 4 ans en vue de son adoption, les prestations cantonales sont accordées après que, pour ce même enfant, le droit à l’allocation d’adoption en vertu de la loi fédérale a été entièrement exercé auprès de la caisse de compensation compétente.
+
+#### Art. 8B<sup>(12)</sup> Allocation d’adoption en cas de chômage ou d’incapacité de travail <a id="art-8b"></a>
+
+Les futurs parents adoptifs dont le droit aux prestations fédérales n’est pas ouvert pour cause d’incapacité de travail ou de chômage peuvent bénéficier des prestations cantonales, s’ils remplissent les conditions découlant de la réglementation en lien avec l’article 16b, alinéa 3, de la loi fédérale, applicable par analogie.
+
+#### Art. 9 Primauté des indemnités fédérales et d'autres indemnités sur les allocations d'adoption <a id="art-9"></a>
 
 <sup>1</sup> L’allocation d’adoption n’est versée, pendant la durée prévue par la présente loi, que dans la mesure où, ajoutée aux prestations énumérées ci-dessous, elle ne dépasse pas le montant défini à l'article 10, alinéa 1, de la présente loi.
 
@@ -139,6 +162,10 @@ Dans la mesure où la présente loi ne contient pas de dispositions expresses, l
 - b)  les intérêts du fonds cantonal de compensation de l’assurance-maternité<sup>(11)</sup>.
 
 <sup>2</sup> Sont soumis à l'obligation de payer des cotisations les assurés et les employeurs assujettis au sens de l'article 3 de la présente loi et visés par les articles 3 et 12 de la loi sur l’assurance-vieillesse et survivants.
+
+### Art. 11A<sup>(12)</sup> Dommage causé par l’employeur <a id="art-11a"></a>
+
+L’employeur qui, intentionnellement ou par négligence grave, n’observe pas des prescriptions et cause ainsi un dommage au fonds cantonal de compensation de l’assurance-maternité ou à la caisse de compensation AVS est tenu de le réparer. L’article 52 de la loi sur l’assurance-vieillesse et survivants s’applique par analogie.
 
 ### Art. 12 Couverture des frais d’administration <a id="art-12"></a>
 
@@ -284,15 +311,18 @@ La présente loi entre en vigueur le 1<sup>er</sup> juillet 2005.
 
 <sup>10</sup> Lorsque le placement de l'enfant en vue de son adoption est intervenu avant l'entrée en vigueur de la présente loi, l'allocation d'adoption continue à être versée sur la base de la loi sur l'assurance-maternité, du 14 décembre 2000, jusqu'à épuisement de 112 indemnités journalières.
 
+### Modification du 24 novembre 2022
+
+<sup>11</sup> Lorsque l’accueil de l’enfant en vue de son adoption est intervenu avant l’entrée en vigueur de la modification du 24 novembre 2022, l’allocation d’adoption prévue par la présente loi continue à être versée sur la base et selon les modalités de l’ancien droit, jusqu’à épuisement de 112 indemnités journalières; la prise en compte des allocations d’adoption versées en vertu de la loi fédérale est réservée.<sup>(12)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur J 5 07 L instituant une assurance en 21.04.2005 01.07.2005 cas de maternité et d’adoption 
 
 Modifications :
 
-- 1. n.t. : rectification selon 7C/1, B 2 05 (17) 28.02.2006 28.02.2006
-- 2. n.t. : 17 17.11.2006 27.01.2007
-
-| 3. n.t. : 4/1c 3° | 24.01.2008 01.07.2008 |
+| 1. n.t. : rectification selon 7C/1, B 2 05 (17) | 28.02.2006 28.02.2006 |
 |---|---|
+| 2. n.t. : 17 | 17.11.2006 27.01.2007 |
+| 3. n.t. : 4/1c 3° | 24.01.2008 01.07.2008 |
 | 4. n.t. : 17/3 | 27.08.2009 01.01.2011 |
 | 5. n.t. : 20, 23/3 | 26.09.2010 01.01.2011 |
 | 6. a. : 13/6 | 13.03.2014 01.06.2014 |
@@ -301,3 +331,6 @@ Modifications :
 | 9. n.t. : 7, 8/1 | 26.01.2018 01.04.2018 |
 | 10. n.t. : rectification selon 7C/1, B 2 05 (17/2) | 04.09.2018 04.09.2018 |
 | 11. n.t. : rectification selon 7C/1, B 2 05 (11/1b) | 18.02.2019 18.02.2019 |
+| 12. n. : 7/3, 8A, 8B, 11A, 27/11; | 24.11.2022 01.02.2023 |
+
+n.t. : cons., 1/b, 2, 4/1a, 4/1c phr. 1, 7/1 phr. 1, 7/2, 8
