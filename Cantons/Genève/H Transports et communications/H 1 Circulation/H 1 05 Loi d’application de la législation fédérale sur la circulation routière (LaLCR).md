@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2022-11-15"
+version_date: "2023-02-28"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -156,7 +156,7 @@ La signalisation routière placée pour des tiers, en particulier les indicateur
 
 ##### Art. 8B<sup>(28)</sup> Véhicules de police <a id="art-8b"></a>
 
-Les véhicules sérigraphiés de la police cantonale, des polices municipales, du corps des gardes-frontière et de la police des transports sont autorisés à utiliser les voies réservées aux bus.
+Les véhicules sérigraphiés de la police cantonale, des polices municipales, de l’Office fédéral de la douane et de la sécurité des frontières<sup>(45)</sup> et de la police des transports sont autorisés à utiliser les voies réservées aux bus.
 
 ##### Art. 8C<sup>(28)</sup> Véhicules des services du feu <a id="art-8c"></a>
 
@@ -372,3 +372,4 @@ Modifications et commentaire :
 | 42. n. : 8G; n.t. : 8D, 8F | 03.09.2021 06.11.2021 |
 | 43. n. : 8H | 28.01.2022 26.03.2022 |
 | 44. n.t. : rectification selon 7C/1, B 2 05 (6B) | 15.11.2022 15.11.2022 |
+| 45. n.t. : rectification selon 7C/1, B 2 05 (8B) | 28.02.2023 28.02.2023 |
