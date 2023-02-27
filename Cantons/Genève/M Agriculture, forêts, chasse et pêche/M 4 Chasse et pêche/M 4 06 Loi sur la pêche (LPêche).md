@@ -4,7 +4,7 @@ nr: "M 4 06"
 title: "Loi sur la pêche"
 short: "LPêche"
 link: "https://www.lexfind.ch/fe/de/tol/31307"
-version_date: "2017-04-15"
+version_date: "2023-02-28"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -283,8 +283,8 @@ Sont exclues de la pêche sans permis les personnes auxquelles le permis de pêc
 
 Les permis sont :
 
-- a)  pour la pêche en rivière : 1°  le permis annuel, 2°  le permis de 30 jours, 3°  le permis journalier;
-- b)  pour la pêche au lac : 1°  le permis de première classe pour la pêche professionnelle, 2°  le permis de deuxième classe pour la pêche à la traîne, 3°  le permis de troisième classe pour la pêche à la gambe.
+- a)  pour la pêche en rivière : 1° le permis annuel, 2° le permis de 30 jours, 3° le permis journalier;
+- b)  pour la pêche au lac : 1° le permis de première classe pour la pêche professionnelle, 2° le permis de deuxième classe pour la pêche à la traîne, 3° le permis de troisième classe pour la pêche à la gambe.
 
 #### Art. 36 Coût <a id="art-36"></a>
 
@@ -430,7 +430,7 @@ Sont chargés de surveiller l’exercice de la pêche :
 - a)  les agents du service;
 - b)  les policiers<sup>(10)</sup>;
 - c)  les agents municipaux lorsque cette compétence leur est attribuée en vertu de la convention type relative aux attributions de police des agents municipaux des communes, du 7 avril 1982;
-- d)  les gardes-frontière dans la mesure prévue dans la législation fédérale.
+- d)  les membres autorisés de l’Office fédéral de la douane et de la sécurité des frontières<sup>(11)</sup> dans la mesure prévue par la législation fédérale.
 
 ### Art. 55 Compétences générales <a id="art-55"></a>
 
@@ -473,8 +473,6 @@ Sont chargés de surveiller l’exercice de la pêche :
 
 Les décisions prises en vertu de la présente loi ou de ses dispositions d'application peuvent faire l'objet d'un recours préalable auprès du Tribunal administratif de première instance<sup>(7)</sup>, dans sa composition prévue par l'article 143 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
 
-### Art. 59A<sup>(6)</sup> <a id="art-59a"></a>
-
 ### Art. 60 Qualité pour agir des associations <a id="art-60"></a>
 
 Le droit de recourir appartient aussi aux associations cantonales qui se vouent à la protection des intérêts généraux de la pêche, de la faune et de la nature, lorsque ces intérêts sont en jeu.
@@ -495,7 +493,7 @@ Toute infraction à la présente loi ou à ses dispositions d’exécution est p
 
 Toute ordonnance de non-lieu et tout jugement prononcés par une autorité judiciaire en matière de pêche doivent être communiqués in extenso au département.
 
-## Chapitre XI Dispositions finales et abrogatoires
+## Chapitre XI Dispositions finales et transitoires
 
 ### Art. 64 Renouvellement de la commission <a id="art-64"></a>
 
@@ -515,7 +513,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 |---|---|
 | Modifications : |  |
 | 1. n. : 59A; n.t. : 59 | 02.10.1997 01.01.1998 |
-| 2. n. : 1/2-3, 7A, (d. : 18/2 >> 18/3) 18/2; n.t. : 4/a, 7/3, 10/3, 18/1, 24/1, 25, 36/2, 36/4, chap. VII, 51-52 | 18.04.1999 08.05.1999 |
+| 2. n. : 1/2, 1/3, 7A, (d. : 18/2 >> 18/3) 18/2; n.t. : 4/a, 7/3, 10/3, 18/1, 24/1, 25, 36/2, 36/4, chap. VII, 51, 52 | 18.04.1999 08.05.1999 |
 | 3. n.t. : 59, 59A | 11.06.1999 01.01.2000 |
 | 4. n.t. : 59 | 18.09.2008 01.01.2009 |
 | 5. n.t. : 51/1, 51/2a; a. : 51/2b (d. : 51/2c-f >> 51/2b-e) | 02.07.2010 31.08.2010 |
@@ -523,6 +521,7 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 | 7. n.t. : rectification selon 7C/1, B 2 05 (59) | 01.01.2011 01.01.2011 |
 | 8. n.t. : 27/a | 04.10.2013 01.01.2014 |
 | 9. n. : 52/5 | 24.01.2014 04.02.2015 |
-| 10. n.t. : rectification selon 7C/1, B 2 05 | 15.04.2017 15.04.2017 |
+| 10. n.t. : rectification selon 7C/1, B 2 05 (54/b) | 15.04.2017 15.04.2017 |
+| 11. n.t. : rectification selon 7C/1, B 2 05 | 28.02.2023 28.02.2023 |
 
-(54/b)
+(54/d)
