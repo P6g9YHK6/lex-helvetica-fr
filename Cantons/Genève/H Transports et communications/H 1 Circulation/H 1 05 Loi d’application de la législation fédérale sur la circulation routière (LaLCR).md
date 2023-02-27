@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2022-11-15"
+version_date: "2023-02-28"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -156,7 +156,7 @@ La signalisation routière placée pour des tiers, en particulier les indicateur
 
 ##### Art. 8B<sup>(28)</sup> Véhicules de police <a id="art-8b"></a>
 
-Les véhicules sérigraphiés de la police cantonale, des polices municipales, du corps des gardes-frontière et de la police des transports sont autorisés à utiliser les voies réservées aux bus.
+Les véhicules sérigraphiés de la police cantonale, des polices municipales, de l’Office fédéral de la douane et de la sécurité des frontières<sup>(45)</sup> et de la police des transports sont autorisés à utiliser les voies réservées aux bus.
 
 ##### Art. 8C<sup>(28)</sup> Véhicules des services du feu <a id="art-8c"></a>
 
@@ -357,13 +357,9 @@ Modifications et commentaire :
 - 28. n. : 8B, 8C, 8D 16.04.2015 01.08.2015
 - 29. n.t. : 9 27.08.2015 31.10.2015
 - 30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3 28.01.2016 30.03.2016
-- 31. n. : 2/3 18.03.2016 01.01.2017
-- 32. n.t. : rectification selon 7C/1, B 2 05 15.05.2016 15.05.2016 (cons., 1)
-- 33. n.t. : 7B/2, 7C/1 05.06.2016 02.07.2016
-- 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3 23.09.2016 19.11.2016
-- 35. n.t. : rectification selon 216A/3a, B 1 01 13.10.2016 13.10.2016 (7B/2, 7B/3)
+- 31. n. : 2/3 18.03.2016 01.01.2017 32. n.t. : rectification selon 7C/1, B 2 05 15.05.2016 15.05.2016 (cons., 1)
 
-36\. n. : 11A; n.t. : 11 24.02.2017 29.04.2017 37. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10/1b, 10/2, 12/1) 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3; 21.09.2018 01.01.2019 n.t. : 2/1, 3/1, 4/1, 6;
+33\. n.t. : 7B/2, 7C/1 05.06.2016 02.07.2016 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3 23.09.2016 19.11.2016 35. n.t. : rectification selon 216A/3a, B 1 01 13.10.2016 13.10.2016 (7B/2, 7B/3) 36. n. : 11A; n.t. : 11 24.02.2017 29.04.2017 37. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10/1b, 10/2, 12/1) 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3; 21.09.2018 01.01.2019 n.t. : 2/1, 3/1, 4/1, 6;
 
 - a. : 2/3
 
@@ -371,4 +367,4 @@ Modifications et commentaire :
 
 - a. : section 1 du chap. V (d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), 13, 14 (d. : 15-16B >> 13-16) (d. : 20-24 >> 18-22)
 
-42\. n. : 8G; n.t. : 8D, 8F 03.09.2021 06.11.2021 43. n. : 8H 28.01.2022 26.03.2022 44. n.t. : rectification selon 7C/1, B 2 05 (6B) 15.11.2022 15.11.2022
+42\. n. : 8G; n.t. : 8D, 8F 03.09.2021 06.11.2021 43. n. : 8H 28.01.2022 26.03.2022 44. n.t. : rectification selon 7C/1, B 2 05 (6B) 15.11.2022 15.11.2022 45. n.t. : rectification selon 7C/1, B 2 05 (8B) 28.02.2023 28.02.2023
