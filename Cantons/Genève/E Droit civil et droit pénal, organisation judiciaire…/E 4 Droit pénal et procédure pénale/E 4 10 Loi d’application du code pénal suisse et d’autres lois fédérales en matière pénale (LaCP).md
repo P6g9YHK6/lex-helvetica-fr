@@ -4,7 +4,7 @@ nr: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 short: "LaCP"
 link: "https://www.lexfind.ch/fe/de/tol/30922"
-version_date: "2022-03-26"
+version_date: "2023-02-28"
 type: "Loi"
 in_force_since: "2003-07-12"
 source_format: "pdf"
@@ -84,7 +84,7 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 - o)  statuer sur l’exécution de la peine privative de liberté suspendue pendant un traitement ambulatoire, ordonner la poursuite du traitement ambulatoire durant l’exécution de la peine privative de liberté, déterminer dans quelle mesure la durée du traitement ambulatoire est imputée sur la peine privative de liberté mise à exécution, suspendre l’exécution du reste de la peine privative de liberté et remplacer l’exécution de la peine privative de liberté par une mesure thérapeutique institutionnelle (art. 63b CP);
 - p)  fixer le moment de la libération conditionnelle de l’exécution de la peine privative de liberté lorsque l’internement a été ordonné (art. 64, al. 3, CP);
 - q)  ordonner la libération conditionnelle de l’exécution de l’internement, fixer le délai d’épreuve, ordonner une assistance de probation et imposer des règles de conduite (art. 64a, al. 1, 64b, al. 1, lettre a, et al. 2, et 64c, al. 4, phr. 2, CP);
-- r)  prolonger le délai d’épreuve fixé lors de la libération conditionnelle de l’exécution de l’internement (art. 64a, al. 2, et 64c, al. 4, phr. 2, CP);
+- r)   prolonger le délai d’épreuve fixé lors de la libération conditionnelle de l’exécution de l’internement (art. 64a, al. 2, et 64c, al. 4, phr. 2, CP);
 - s)  ordonner la réintégration de la personne libérée conditionnellement de l’exécution de l’internement (art. 64a, al. 3, et 64c, al. 4, phr. 2, CP);
 - t)   examiner si de nouvelles connaissances scientifiques pourraient permettre de traiter l’auteur interné à vie, lui proposer un traitement, lever l’internement à vie et ordonner une mesure thérapeutique institutionnelle (art. 64c, al. 1 à 3 et 5, CP);
 - u)  ordonner la libération conditionnelle de l’exécution de l’internement à vie (art. 64c, al. 4 et 5, CP);
@@ -111,9 +111,9 @@ Le Tribunal d’application des peines et des mesures est compétent pour statue
 
 - a)  exprimer son point de vue sur la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle et sur la levée d’une telle mesure (art. 62d, al. 2, CP);
 - b)  exprimer son point de vue sur la libération conditionnelle de l’exécution d’un internement et sur la réalisation des conditions d’un traitement thérapeutique institutionnel (art. 64b, al. 2, lettre c, CP);
-- c)  s’agissant du placement dans un établissement ouvert ou de l’octroi d’allégements dans l’exécution, apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, CP, lorsque : 1° l’autorité d’exécution ne peut se prononcer de manière catégorique sur cette question (art. 75a, al. 1, et art. 90, al. 4bis, CP), ou
+- c)  s’agissant du placement dans un établissement ouvert ou de l’octroi d’allégements dans l’exécution, apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, CP, lorsque : 1°  l’autorité d’exécution ne peut se prononcer de manière catégorique sur cette question (art. 75a, al. 1, et art. 90, al. 4bis, CP), ou
 
-2° le Tribunal d’application des peines et des mesures le requiert (art. 75a, al. 1, lettre a, et art. 90, al. 4bis, CP).<sup>(11)</sup>
+2°  le Tribunal d’application des peines et des mesures le requiert (art. 75a, al. 1, lettre a, et art. 90, al. 4bis, CP).<sup>(11)</sup>
 
 <sup>2</sup> La commission entend le condamné. Elle peut toutefois renoncer à son audition en motivant ce choix.
 
@@ -222,13 +222,13 @@ Les infractions prévues par la législation genevoise sont poursuivies et jugé
 
 ### Chapitre II Dispositions générales de procédure
 
-#### Art. 10A<sup>(4)</sup> Activités de la police, des agents de la police municipale et des membres du Corps des gardes-frontière  <a id="art-10a"></a>
+#### Art. 10A<sup>(4)</sup> Activités de la police, des agents de la police municipale et des membres autorisés de l’Office fédéral de la douane et de la sécurité des frontières<sup>(18)</sup>  <a id="art-10a"></a>
 
 En matière de procédure pénale, sont régies par le code de procédure pénale les activités (art. 15 CPP) :
 
 - a)  de la police, au sens de la loi sur la police, du 9 septembre 2014<sup>(12)</sup>;
 - b)  des agents de la police municipale, au sens et dans les limites de la loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009;
-- c)  des membres du Corps des gardes-frontière, dans les limites posées par un accord liant à cet effet le Conseil d'Etat, le Ministère public et l'administration fédérale des douanes.
+- c)  des membres autorisés de l’Office fédéral de la douane et de la sécurité des frontières<sup>(18)</sup>, dans les limites posées par un accord liant à cet effet le Conseil d'Etat, le Ministère public et l’office précité<sup>(18)</sup>.
 
 #### Art. 11 Autorités administratives compétentes en matière de contraventions <a id="art-11"></a>
 
@@ -477,7 +477,7 @@ Lorsqu’un prévenu irresponsable doit faire l’objet d’une mesure, le Minis
 
 <sup>2</sup> En outre, il est compétent pour :
 
-- a)  édicter l’ordre d’exécution de la peine ou de la mesure (art. 439, al. 2, CPP) : 1° d’office s’agissant de l’exécution d’une peine privative de liberté de substitution (art. 5, al. 2, lettre a), 2° sur injonction du Ministère public dans les autres cas;
+- a)  édicter l’ordre d’exécution de la peine ou de la mesure (art. 439, al. 2, CPP) : 1°  d’office s’agissant de l’exécution d’une peine privative de liberté de substitution (art. 5, al. 2, lettre a), 2°  sur injonction du Ministère public dans les autres cas;
 - b)  arrêter le condamné et lancer un avis de recherche à son encontre (art. 439, al. 4, CPP);
 - c)  examiner si la peine est prescrite (art. 441, al. 2, CPP);
 - d)  recouvrer les prestations financières (art. 442, al. 3, CPP).<sup>(11)</sup>
@@ -943,10 +943,12 @@ Modifications :
 | 8. n.t. : rectification selon 7C/1, B 2 05 (5 (note), 5/1 phr. 1, 5/2 phr. 1, 5/3, 5/5, 40 (note), 40/1, 40/3, 42/1a, 69) | 15.05.2014 15.05.2014 |
 | 9. n.t. : 26/2 phr. 1 | 09.09.2014 01.05.2016 |
 | 10. n. : 5A | 04.02.2016 09.04.2016 |
-| 11. n. : (d. : 2/1h >> 2/1k) 2/1h, 2/1i, 2/1j, 3/wa, 3/wb, 3/wc, 3/wd, 5/1e, (d. : 5/2d-k >> 5/2e-l) 5/2d, (d. : 5/2h-l >> 5/2i-m) 5/2h, 12A, 24/3, 33/2, chap. VIA du titre III, 34B, 36A, 39/3, 41A, 43/3, 43/4, 85A; n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41, 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88; a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 (d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2; a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c | 23.09.2016 01.01.2017 01.01.2018 |
+| 11. n. : (d. : 2/1h >> 2/1k) 2/1h, 2/1i, 2/1j, 3/wa, 3/wb, 3/wc, 3/wd, 5/1e, (d. : 5/2d-k >> 5/2e-l) 5/2d, (d. : 5/2h-l >> 5/2i-m) 5/2h, 12A, 24/3, 33/2, chap. VIA du titre III, 34B, 36A, 39/3, 41A, 43/3, 43/4, 85A; n.t. : 2/2, 3/w, 4/1c, 5 (note), 5/1 phr. 1, 5/1d, 5/2 phr. 1, 5/2e, 5/2f, 5/2g, 5/3, 5/5, 19/2, 21/1, 26/3, 30/2, 34/1, 34A, 36 (note), 36/1, 39/2a, 40 (note), 40/1, 40/2, 40/3, 41, 42/1a, 42/2, 44/1a, 44/1c, 44/1d, 45, 46, 69, 79/4, 80/4, 83/3, 85/5, 88; a. : 3/a, 21/2 (d. : 21/3 >> 21/2), 34/2 (d. : 34/3 >> 34/2), 39/2d, 79/2 phr. 2, 79/3 phr. 2, 80/2 phr. 2, 80/3 phr. 2; | 23.09.2016 01.01.2017 01.01.2018 |
+| a. : 3/b, 3/c, 3/d, 5/1b, 5/2b, 5/2c | 01.01.2018 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (10A/a, 23, 26/1, 26/3, 53/2, 58/2, 66 phr. 1, 70, 73, 85/2, 85/3) | 15.04.2017 15.04.2017 |
 | 13. a. : 5A | 30.08.2018 24.11.2018 |
 | 14. n.t. : rectification selon 7C/1, B 2 05 (5A/1, 5A/2) | 04.09.2018 04.09.2018 |
 | 15. n.t. : rectification selon 7C/1, B 2 05 (63 phr. 1) | 03.09.2019 03.09.2019 |
 | 16. n. : 33/3 | 29.01.2021 26.03.2022 |
 | 17. n. : 2/3, 5/2c, 5/2da, 5/2ia, 32/2, 83A; n.t. : 1/1h, 83 | 26.03.2021 22.05.2021 |
+| 18. n.t. : rectification selon 7C/1, B 2 05 (10A (note), 10A/c) | 28.02.2023 28.02.2023 |
