@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [922.51](922.51%20Ordonnance%20concernant%20la%20pr%C3%A9vention%20et%20l%27indemnisation%20des%20dommages%20caus%C3%A9s%20par%20la%20faune%20sauvage.md) | Ordonnance concernant la prévention et l'indemnisation des dommages causés par la faune sauvage | Ordonnance sur les dommages causés par la faune sauvage; ODFS | 2003-05-01 | 2022-10-01 ([BE 22-074](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4241/pdf_file)) |
+| [922.51](922.51%20Ordonnance%20concernant%20la%20pr%C3%A9vention%20et%20l%27indemnisation%20des%20dommages%20caus%C3%A9s%20par%20la%20faune%20sauvage.md) | Ordonnance concernant la prévention et l'indemnisation des dommages causés par la faune sauvage | Ordonnance sur les dommages causés par la faune sauvage; ODFS | 2003-05-01 | 2023-03-01 ([BE 22-091](https://www.belex.sites.be.ch/api/de/change_documents/file_dictionaries/4279/pdf_file)) |
