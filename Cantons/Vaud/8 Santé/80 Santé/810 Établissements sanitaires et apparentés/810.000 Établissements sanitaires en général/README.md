@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
 
 ## Actes
 
@@ -16,3 +16,4 @@
 | [810.03.1](810.03.1%20R%C3%A8glement%20sur%20les%20%C3%A9tablissements%20sanitaires%20et%20les%20%C3%A9tablissements%20apparent%C3%A9s%20de%20droit%20priv%C3%A9%20dans%E2%80%A6.md) | Règlement sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud | RES | 2004-07-01 | 2020-12-16 |
 | [810.04](810.04%20Loi%20sur%20le%20financement%20r%C3%A9siduel%20des%20soins%20de%20longue%20dur%C3%A9e%20en%20EMS%20%28LFR-EMS%29.md) | Loi sur le financement résiduel des soins de longue durée en EMS | LFR-EMS | 2012-05-01 | 2019-01-01 |
 | [810.05.1](810.05.1%20R%C3%A8glement%20fixant%20les%20normes%20relatives%20%C3%A0%20la%20comptabilit%C3%A9%2C%20au%20syst%C3%A8me%20d%27information%2C%20%C3%A0%20la%20r%C3%A9vision%E2%80%A6%20%28RCCI%29.md) | Règlement fixant les normes relatives à la comptabilité, au système d'information, à la révision du reporting annuel et au système de contrôle interne des hôpitaux reconnus d'intérêt public | RCCI | 2005-07-01 | 2019-01-01 |
+| [810.311](810.311%20D%C3%A9cret%20autorisant%20l%27acc%C3%A8s%20de%20la%20Policlinique%20m%C3%A9dicale%20universitaire%20et%20dispensaire%20central%E2%80%A6%20%28D-RVT%29.md) | Décret autorisant l'accès de la Policlinique médicale universitaire et dispensaire central de Lausanne (Unisanté) au Registre cantonal des personnes dans le cadre de la gestion du Registre vaudois des tumeurs et des programmes vaudois de dépistage du cancer | D-RVT | 2023-03-01 | 2023-03-01 |
