@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
+![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
 
 ## Actes
 
@@ -31,3 +31,4 @@
 | [805.110](805.110%20Arr%C3%AAt%C3%A9%20fixant%20les%20co%C3%BBts%20facturables%20et%20les%20contributions%20r%C3%A9siduelles%20des%20pouvoirs%20publics%20pour%E2%80%A6.md) | Arrêté fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les établissements médico-sociaux et les lits d’attente hospitaliers |  | 2018-01-01 | 2023-01-01 ([VS RO/AGS 2022-108](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1953/pdf_file)) |
 | [805.120](805.120%20Arr%C3%AAt%C3%A9%20fixant%20les%20co%C3%BBts%20facturables%20et%20les%20contributions%20r%C3%A9siduelles%20des%20pouvoirs%20publics%20pour%E2%80%A6.md) | Arrêté fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les structures de soins de jour ou de nuit |  | 2019-01-01 | 2023-01-01 ([VS RO/AGS 2022-109](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1955/pdf_file)) |
 | [805.130](805.130%20Arr%C3%AAt%C3%A9%20fixant%20les%20co%C3%BBts%20facturables%20et%20les%20contributions%20r%C3%A9siduelles%20des%20pouvoirs%20publics%20pour%E2%80%A6.md) | Arrêté fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les organisations de soins à domicile et les infirmières et infirmiers indépendants |  | 2019-01-01 | 2023-01-01 ([VS RO/AGS 2022-110](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/1957/pdf_file)) |
+| [805.2](805.2%20Loi%20sur%20les%20soins%20palliatifs%20et%20l%27encadrement%20de%20la%20pratique%20de%20l%27assistance%20au%20suicide%E2%80%A6%20%28LSPASI%29.md) | Loi sur les soins palliatifs et l'encadrement de la pratique de l'assistance au suicide en institution | LSPASI | 2023-03-01 | 2023-03-01 ([VS RO/AGS 2023-017](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2017/pdf_file)) |
