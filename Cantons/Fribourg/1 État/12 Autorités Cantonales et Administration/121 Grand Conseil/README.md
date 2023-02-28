@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [121.3](121.3%20Loi%20concernant%20les%20conventions%20intercantonales%20%28LConv%29.md) | Loi concernant les conventions intercantonales | LConv | 2010-01-01 | 2016-12-01 ([FR 2016_122](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/4707/pdf_file)) |
 | [121.4](121.4%20Convention%20relative%20%C3%A0%20la%20participation%E2%80%A6%20%28Convention%20sur%20la%20participation%20des%20Parlements%2C%20CoParl%29.md) | Convention relative à la participation des Parlements cantonaux dans le cadre de l’élaboration, de la ratification, de l’exécution et de la modification des conventions intercantonales et des traités des cantons avec l’étranger | Convention sur la participation des Parlements, CoParl | 2002-04-23 | 2011-01-01 ([FR 2010_111](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/477/pdf_file)) |
 | [121.5](121.5%20Accord-cadre%20pour%20la%20collaboration%20intercantonale%20assortie%20d%E2%80%99une%20compensation%E2%80%A6%20%28Accord-cadre%2C%20ACI%29.md) | Accord-cadre pour la collaboration intercantonale assortie d’une compensation des charges | Accord-cadre, ACI | 2007-05-11 | 2007-05-11 ([FR 2006_117](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/1755/pdf_file)) |
+| [121.6](121.6%20Ordonnance%20parlementaire%20fixant%20le%20nombre%20de%20membres%20de%20la%20Commission%20des%20finances%20et%20de%20gestion%E2%80%A6.md) | Ordonnance parlementaire fixant le nombre de membres de la Commission des finances et de gestion et de la Commission des affaires extérieures |  | 2023-03-01 | 2023-03-01 ([FR 2023_012](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8967/pdf_file)) |
