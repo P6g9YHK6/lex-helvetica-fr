@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Domaines
 
@@ -14,4 +14,4 @@
 | [105](105%20Territoire%20cantonal/) | Territoire cantonal | <details><summary>7 actes, voir le contenu</summary>📂 <a href="105%20Territoire%20cantonal/105.2%20Jura%20bernois/">105.2</a> Jura bernois (1)<br>📂 <a href="105%20Territoire%20cantonal/105.3%20Districts/">105.3</a> Districts (1)<br>📂 <a href="105%20Territoire%20cantonal/105.4%20Communes/">105.4</a> Communes (5)</details> |
 | [107](107%20Information%20du%20public/) | Information du public | <details><summary>2 actes, voir le contenu</summary>📄 <a href="107%20Information%20du%20public/107.1%20Loi%20sur%20l%27information%20du%20public%20%28Loi%20sur%20l%27information%3B%20LIn%29.md">107.1</a> Loi sur l&#x27;information du public<br>📄 <a href="107%20Information%20du%20public/107.111%20Ordonnance%20sur%20l%27information%20du%20public%20%28Ordonnance%20sur%20l%27information%3B%20OIn%29.md">107.111</a> Ordonnance sur l&#x27;information du public</details> |
 | [108](108%20Archives/) | Archives | <details><summary>2 actes, voir le contenu</summary>📄 <a href="108%20Archives/108.1%20Loi%20sur%20l%27archivage%20%28LArch%29.md">108.1</a> Loi sur l&#x27;archivage<br>📄 <a href="108%20Archives/108.111%20Ordonnance%20sur%20l%27archivage%20%28OArch%29.md">108.111</a> Ordonnance sur l&#x27;archivage</details> |
-| [109](109%20Administration%20num%C3%A9rique/) | Administration numérique | <details><summary>1 actes, voir le contenu</summary>📄 <a href="109%20Administration%20num%C3%A9rique/109.1%20Loi%20sur%20l%27administration%20num%C3%A9rique%20%28LAN%29.md">109.1</a> Loi sur l&#x27;administration numérique</details> |
+| [109](109%20Administration%20num%C3%A9rique/) | Administration numérique | <details><summary>2 actes, voir le contenu</summary>📄 <a href="109%20Administration%20num%C3%A9rique/109.1%20Loi%20sur%20l%27administration%20num%C3%A9rique%20%28LAN%29.md">109.1</a> Loi sur l&#x27;administration numérique<br>📄 <a href="109%20Administration%20num%C3%A9rique/109.111%20Ordonnance%20sur%20l%E2%80%99administration%20num%C3%A9rique%20%28OAN%29.md">109.111</a> Ordonnance sur l’administration numérique</details> |
