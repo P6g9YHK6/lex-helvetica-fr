@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -16,6 +16,7 @@
 | [611.104](611.104%20Ordonnance%20concernant%20les%20proc%C3%A9dures%20d%27encaissement%20et%20de%20recouvrement.md) | Ordonnance concernant les procédures d'encaissement et de recouvrement |  | 2006-10-01 | 2006-10-01 |
 | [611.105](611.105%20Ordonnance%20sur%20le%20controlling%20des%20finances%2C%20du%20personnel%20et%20des%20prestations.md) | Ordonnance sur le controlling des finances, du personnel et des prestations |  | 2005-08-01 | 2010-01-01 |
 | [611.5](611.5%20Accord-cadre%20pour%20la%20collaboration%20intercantonale%20assortie%20d%27une%20compensation%E2%80%A6%20%28Accord-cadre%2C%20ACI%29.md) | Accord-cadre pour la collaboration intercantonale assortie d'une compensation des charges | Accord-cadre, ACI | 2007-06-01 | 2007-06-01 |
+| [611.6](611.6%20D%C3%A9cret%20sur%20le%20plafond%20et%20l%E2%80%99alimentation%20du%20fonds%20de%20compensation%20des%20fluctuations%20de%20recettes.md) | Décret sur le plafond et l’alimentation du fonds de compensation des fluctuations de recettes |  | 2023-03-15 | 2023-03-15 ([VS RO/AGS 2023-046](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2096/pdf_file)) |
 | [612.1](612.1%20Loi%20sur%20le%20frein%20aux%20d%C3%A9penses%20et%20%C3%A0%20l%27endettement.md) | Loi sur le frein aux dépenses et à l'endettement |  | 2005-01-01 | 2005-01-01 |
 | [612.3](612.3%20Loi%20sur%20le%20Fonds%20de%20financement%20de%20l%27investissement%20et%20de%20la%20gestion%20des%20immeubles%E2%80%A6%20%28Fonds%20FIGI%29.md) | Loi sur le Fonds de financement de l'investissement et de la gestion des immeubles de l'Etat | Fonds FIGI | 2018-11-01 | 2018-11-01 ([VS 2018-060](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/506/pdf_file)) |
 | [612.5](612.5%20Loi%20concernant%20le%20financement%20des%20grands%20projets%20d%27infrastructures%20du%2021%20e%20si%C3%A8cle.md) | Loi concernant le financement des grands projets d'infrastructures du 21 e siècle |  | 2011-12-31 | 2012-02-01 |
