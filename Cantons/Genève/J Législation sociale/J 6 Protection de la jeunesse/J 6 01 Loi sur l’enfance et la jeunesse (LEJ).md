@@ -4,7 +4,7 @@ nr: "J 6 01"
 title: "Loi sur l’enfance et la jeunesse"
 short: "LEJ"
 link: "https://www.lexfind.ch/fe/de/tol/32055"
-version_date: "2022-11-05"
+version_date: "2023-03-25"
 type: "Loi"
 in_force_since: "2018-05-19"
 source_format: "pdf"
@@ -235,11 +235,17 @@ Lorsqu’il y a lieu de prendre des mesures de protection de l’enfant ou de st
 
 <sup>2</sup> Il veille au maintien de la coordination et de la collaboration des autorités et des services compétents concernés par les situations exposant les enfants à un danger dans leur développement.
 
-#### Art. 27 Clause péril <a id="art-27"></a>
+#### Art. 27<sup>(5)</sup> Clause péril <a id="art-27"></a>
 
-<sup>1</sup> Le département, soit pour lui la direction du service chargé de la protection des mineurs, ordonne en cas de péril le déplacement immédiat de l’enfant ou s’oppose à son changement de résidence.
+<sup>1</sup> En cas de péril menaçant le mineur et lorsque le Tribunal de protection de l’adulte et de l’enfant ne peut prendre à temps les mesures immédiatement nécessaires à la protection du mineur, le département, soit pour lui la direction du service chargé de la protection des mineurs, ordonne le retrait du droit de déterminer le lieu de résidence de l’enfant, le retrait de sa garde de fait ou la suspension d’un droit à des relations personnelles.
 
-<sup>2</sup> Il peut ordonner le retrait du droit de déterminer le lieu de résidence de l’enfant, le retrait de sa garde de fait ou la suspension d’un droit à des relations personnelles. Il demande alors dans les meilleurs délais au Tribunal de protection de l’adulte et de l’enfant la ratification des dispositions prises. Il reste compétent pour toute autre mesure à prendre en ce domaine jusqu’à la décision du Tribunal de protection de l’adulte et de l’enfant.
+<sup>2</sup> Le département demande alors dans les 2 jours ouvrables suivants au Tribunal de protection de l’adulte et de l’enfant de statuer sur les dispositions prises en lui remettant copie des éléments pertinents sur lesquels il s’est fondé, ainsi qu’un préavis sur les mesures urgentes à prononcer à titre accessoire.
+
+<sup>3</sup> Jusqu’à la décision du Tribunal de protection de l’adulte et de l’enfant, le département reste compétent pour toute autre mesure à prendre en ce domaine.
+
+<sup>4</sup> Dans un premier temps, le Tribunal de protection de l’adulte et de l’enfant statue en application de l’article 445, alinéa 2, du code civil suisse.
+
+<sup>5</sup> Il rend ensuite, dans un délai de 30 jours, une décision sujette à recours, après avoir donné aux parties l’occasion de s’exprimer.
 
 #### Art. 28 Placement <a id="art-28"></a>
 
@@ -393,3 +399,4 @@ Modifications :
 | 2. n. : 10/3, 10/4, 10/5, 10/6 | 15.05.2019 20.07.2019 |
 | 3. n. : 32/2 | 25.02.2022 30.04.2022 |
 | 4. n. : (d. : 18/3-4 >> 18/4-5) 18/3 | 02.09.2022 05.11.2022 |
+| 5. n.t. : 27 | 27.01.2023 25.03.2023 |
