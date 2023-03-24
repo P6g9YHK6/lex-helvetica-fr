@@ -4,7 +4,7 @@ nr: "J 6 15"
 title: "Loi sur la Fondation officielle de la jeunesse"
 short: "LFOJ"
 link: "https://www.lexfind.ch/fe/de/tol/31357"
-version_date: "2018-05-01"
+version_date: "2023-03-25"
 type: "Loi"
 in_force_since: "1994-01-01"
 source_format: "pdf"
@@ -26,13 +26,13 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>3</sup> Elle est gérée par un conseil de fondation et placée sous la surveillance du Conseil d’Etat.
 
-<sup>4</sup> Les articles 10 à 12, 14 à 17, à l’exception de l’alinéa 1, lettre b, 19 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables.<sup>(1)</sup>
+<sup>4</sup> Les articles 10 à 12, 14 à 17, à l’exception de l’alinéa 1, lettre b, 19 à 25, 27, 28 et 47, alinéa 2, de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables.<sup>(2)</sup>
 
 ## Art. 2 Mission <a id="art-2"></a>
 
 <sup>1</sup> La fondation a pour but d’assurer l’accueil d’enfants, d’adolescents et accessoirement de jeunes adultes, tout spécialement de ceux qui, pour des raisons d’ordre éducatif, ne peuvent être élevés dans leur famille.
 
-<sup>2</sup> Elle peut également offrir aide et soutien à la parentalité au sein des foyers éducatifs ou au domicile des parents. Ces soutiens ont pour objectifs d’augmenter les compétences et les capacités parentales en favorisant, autant que faire se peut, le maintien de l'enfant et de l'adolescent en difficultés dans son environnement naturel d'appartenance.
+<sup>2</sup> Elle peut également offrir aide et soutien à la parentalité au sein des foyers éducatifs ou au domicile des parents. Ces soutiens ont pour objectifs d’augmenter les compétences et les capacités parentales en favorisant, autant que faire se peut, le maintien de l'enfant et de l'adolescent en difficulté dans son environnement naturel d'appartenance.
 
 ## Art. 3 Moyens <a id="art-3"></a>
 
@@ -63,7 +63,7 @@ Dans la mesure de ses moyens et conformément aux règles d'utilisation des subv
 
 ## Art. 6 Organisation <a id="art-6"></a>
 
-<sup>1</sup> Le conseil de fondation élit pour toute la législature son bureau composé au maximum de 5 personnes dont un président, un vice-président et un secrétaire. Le secrétaire général assiste aux séances du bureau avec voix consultative.
+<sup>1</sup> Le conseil de fondation élit pour toute la législature son bureau dont une vice-présidence et une ou un secrétaire. Il est composé au maximum de 5 personnes. La présidente ou le président dirige les séances; la secrétaire générale ou le secrétaire général y participe avec voix consultative.<sup>(2)</sup>
 
 <sup>2</sup> Le bureau est l’organe opérationnel du conseil de fondation. Ses compétences sont les suivantes :
 
@@ -130,8 +130,6 @@ La fondation est valablement représentée et engagée vis-à-vis des tiers par 
 
 <sup>2</sup> Elle en assume les charges légales ou conventionnelles.
 
-<sup>3</sup> Sauf destination spéciale des dons et legs, il ne peut être disposé que des intérêts du capital, à moins d’une autorisation expresse du Conseil d’Etat.
-
 ## Art. 13 Ressources <a id="art-13"></a>
 
 Les charges de la fondation sont adaptées pour être couvertes :
@@ -173,3 +171,10 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 ## Art. 20 Disposition transitoire <a id="art-20"></a>
 
 La commission administrative nommée sous l’égide de la loi sur la fondation officielle de la jeunesse, du 28 juin 1958, constitue le conseil de fondation au sens de l’article 5. Son mandat prend fin le 30 novembre 2018.
+
+## Date Entrée en RSG Intitulé d'adoption vigueur J 6 15 L sur la Fondation officielle de la 03.06.2016 27.08.2016 jeunesse 
+
+Modifications :
+
+- 1. n. : 1/4 22.09.2017 01.05.2018
+- 2. n.t. : 1/4, 6/1; a. : 12/3 27.01.2023 25.03.2023

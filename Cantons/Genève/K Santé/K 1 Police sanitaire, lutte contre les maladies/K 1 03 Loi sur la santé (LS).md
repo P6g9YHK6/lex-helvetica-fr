@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2022-11-19"
+version_date: "2023-03-25"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -1013,25 +1013,31 @@ Le département peut interdire la fabrication et/ou la mise sur le marché de m�
 
 <sup>3</sup> Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
 
-### Art. 114 Professionnels de la santé autorisés à remettre des médicaments <a id="art-114"></a>
+### Art. 114<sup>(32)</sup> Professionnels de la santé autorisés à remettre des médicaments <a id="art-114"></a>
 
-<sup>1</sup> Les professionnels de la santé habilités à remettre des médicaments le font dans la mesure fixée par le droit fédéral.<sup>(21)</sup>
+<sup>1</sup> Les professionnels de la santé habilités à remettre des médicaments le font dans la mesure fixée par le droit fédéral.
 
-<sup>2</sup> La vente directe de médicaments par le médecin traitant (propharmacie) est interdite. Les médecins et les dentistes peuvent cependant administrer directement de manière non renouvelable des médicaments à leurs patients dans les cas d’urgence.<sup>(21)</sup>
+<sup>2</sup> La vente directe de médicaments par le médecin traitant (pro-pharmacie) est interdite. Les médecins et les dentistes peuvent cependant administrer directement de manière non renouvelable des médicaments à leurs patients dans les cas d’urgence médicale.
 
-<sup>3</sup> Toute autre forme de remise des médicaments est interdite, dans les limites du droit fédéral.<sup>(21)</sup>
+<sup>3</sup> Toute autre forme de remise des médicaments est interdite, dans les limites du droit fédéral.
+
+<sup>4</sup> Le département peut s’adresser en tout temps aux fabricants, aux fournisseurs et aux grossistes afin de vérifier que les principes de la pro-pharmacie sont respectés. Il peut également s’adresser aux assureurs-maladie afin de procéder à la même vérification par le biais de la facturation des prescripteurs.
+
+<sup>5</sup> Les fabricants, les fournisseurs, les grossistes et les assureurs-maladie sont autorisés à transmettre les coordonnées des prescripteurs au département. Le secret médical doit dans tous les cas être respecté.
+
+<sup>6</sup> La remise gratuite de médicaments aux patients précaires est admise sous conditions définies par le Conseil d’Etat.
 
 ### Art. 115 Vente par correspondance <a id="art-115"></a>
 
 Le département est compétent pour délivrer les autorisations de vente par correspondance conformément à la législation fédérale en la matière.
 
-### Art. 116 Autorisation du commerce de détail <a id="art-116"></a>
+### Art. 116<sup>(32)</sup> Autorisation du commerce de détail <a id="art-116"></a>
 
 <sup>1</sup> La remise des médicaments doit se faire en pharmacie ou dans les lieux ou par les autres personnes désignées par ordonnance du Conseil fédéral.
 
-<sup>2</sup> Les institutions de santé remettant des médicaments doivent posséder une autorisation délivrée par le département.
+<sup>2</sup> Les institutions de santé remettant des médicaments oncologiques du groupe thérapeutique IT 07.16.10 de la liste des spécialités éditée par l’Office fédéral de la santé publique pour la prise en charge de leurs patients oncologiques doivent posséder une autorisation idoine délivrée par le département à la pharmacie de l’établissement.
 
-<sup>3</sup> Cette autorisation n’est accordée qu’aux institutions disposant du personnel, des locaux et des équipements tels que fixés par le Conseil d’Etat, les compétences de l’autorité fédérale compétente étant réservées.
+<sup>3</sup> Cette autorisation n’est accordée qu’aux institutions disposant d’au moins un pharmacien clinicien, du personnel, des locaux et des équipements tels que fixés par les articles 75 et suivants du règlement sur les institutions de santé, du 9 septembre 2020, les compétences de l’autorité fédérale compétente étant réservées. Ces institutions doivent discuter et organiser dès que possible le transfert du patient vers les officines de ville.
 
 <sup>4</sup> La remise des médicaments rangés par l’Institut suisse des produits thérapeutiques dans la catégorie des médicaments en vente libre n’est pas soumise à autorisation.
 
@@ -1343,13 +1349,9 @@ K 1 03     L sur la santé 07.04.2006 01.09.2006 Modifications et commentaire :
 - 6. n.t. : 135 26.09.2010 01.01.2011
 - 7. n.t. : 78 phr. 2, 124/4, 135/2 19.11.2010 18.01.2011
 - 8. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (12/5, 35/2)
-- 9. n.t. : 134/4 27.05.2011 27.09.2011
-- 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 23.09.2011 01.01.2012 28/3
-- 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 12.10.2012 01.01.2013 51/2, 59, 67
-- 12. n.t. : 12/2, 68/1, 69 26.04.2013 01.10.2013
-- 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 29.11.2013 01.02.2014 138/3; n.t. : 58/1, 58/3
-- 14. n. : 55A 29.11.2013 01.02.2014
-- 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 14.03.2014 10.05.2014 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
+
+9\. n.t. : 134/4 27.05.2011 27.09.2011 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 23.09.2011 01.01.2012 28/3 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 12.10.2012 01.01.2013 51/2, 59, 67 12. n.t. : 12/2, 68/1, 69 26.04.2013 01.10.2013 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 29.11.2013 01.02.2014 138/3; n.t. : 58/1, 58/3 14. n. : 55A 29.11.2013 01.02.2014 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 14.03.2014 10.05.2014 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
+
 - a. : 41
 
 16\. n.t. : 61, 62, 63, 64 29.01.2016 30.03.2016 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 18.03.2016 14.05.2016 18. n. : 37/5; n.t. : 37/4 26.04.2018 09.03.2019 19. n. : 12A, 39A 24.05.2018 28.07.2018 20. n. : chap. IIIA, 27A, 27B, 27C 30.08.2018 24.11.2018 21. n. : (d. : 71/2-3 >> 71/3-4) 71/2, (d. : 74/2 21.09.2018 17.11.2018 >> 74/3) 74/2, (d. : 127/1d >> 127/1e) 127/1d, 128A; n.t. : 71/3, 71/4, section 2 du chap. VI, 74/1, 75 (note), 75/1 phr. 1, 78 (note), 80, 84/1, 91/2, 113/1 phr. 1, 114/1, 128 (note), 128/2, 128/3, 132/1;
@@ -1360,4 +1362,4 @@ K 1 03     L sur la santé 07.04.2006 01.09.2006 Modifications et commentaire :
 
 - a. : 71A, 72A, 80A, 98
 
-29\. n. : 13A 28.01.2021 27.03.2021 30. n. : 122A 18.03.2022 14.05.2022 31. n. : (d. : 121/3-5 >> 121/4-6) 121/3 23.09.2022 19.11.2022
+29\. n. : 13A 28.01.2021 27.03.2021 30. n. : 122A 18.03.2022 14.05.2022 31. n. : (d. : 121/3-5 >> 121/4-6) 121/3 23.09.2022 19.11.2022 32. n.t. : 114, 116 27.01.2023 25.03.2023
