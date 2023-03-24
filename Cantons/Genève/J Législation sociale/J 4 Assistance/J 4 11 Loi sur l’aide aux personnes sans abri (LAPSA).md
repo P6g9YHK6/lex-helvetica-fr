@@ -4,15 +4,13 @@ nr: "J 4 11"
 title: "Loi sur l’aide aux personnes sans abri"
 short: "LAPSA"
 link: "https://www.lexfind.ch/fe/de/tol/33635"
-version_date: "2021-11-06"
+version_date: "2023-03-25"
 type: "Loi"
 in_force_since: "2021-11-06"
 source_format: "pdf"
 ---
 
-# Nouvelle loi
-
-## Loi sur l’aide aux personnes sans abri (LAPSA) 
+# Loi sur l’aide aux personnes sans abri (LAPSA) 
 
 du 3 septembre 2021
 
@@ -39,11 +37,13 @@ Le canton et les communes collaborent pour la mise en œuvre de la présente loi
 - a)  l’hébergement collectif d’urgence, incluant les repas qui y sont consommés et les soins élémentaires d’hygiène qui y sont dispensés;
 - b)  l’appui social ponctuel de premier recours et la primo-orientation sociale.
 
-<sup>2</sup> Les communes peuvent déléguer tout ou partie de l’exécution de ces prestations à une autre commune, à une entité intercommunale ou à une autre organisation publique ou privée, moyennant une participation financière.
+<sup>2</sup> Elles assurent toute l’année un dispositif adapté au besoin. Celui-ci est déterminé par l’Association des communes genevoises lors de la détermination du forfait par place prévu par l’article 20A, alinéa 3, de la loi sur le renforcement de la péréquation financière intercommunale et le développement de l’intercommunalité, du 3 avril 2009, après consultation de la plateforme de coordination instituée à l’article 6 de la présente loi.<sup>(1)</sup>
 
-<sup>3</sup> Lorsqu’une personne au bénéfice de prestations sociales financières régies par la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007, ou par la loi sur les prestations complémentaires cantonales, du 25 octobre 1968, bénéficie concomitamment des prestations définies à l’alinéa 1, le canton participe au financement du dispositif. Le Conseil d’Etat fixe, par règlement, les modalités de cette participation.
+<sup>3</sup> Les communes peuvent déléguer tout ou partie de l’exécution de ces prestations à une autre commune, à une entité intercommunale ou à une autre organisation publique ou privée, moyennant une participation financière.<sup>(1)</sup>
 
-<sup>4</sup> Les communes contribuent au financement des prestations communales au sens de la présente loi.
+<sup>4</sup> Lorsqu’une personne au bénéfice de prestations sociales financières régies par la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007, ou par la loi sur les prestations complémentaires cantonales, du 25 octobre 1968, bénéficie concomitamment des prestations définies à l’alinéa 1, le canton participe au financement du dispositif. Le Conseil d’Etat fixe, par règlement, les modalités de cette participation.<sup>(1)</sup>
+
+<sup>5</sup> Les communes qui assument des prestations au sens de l’alinéa 1 bénéficient de l’indemnisation forfaitaire régie par la loi sur le renforcement de la péréquation financière intercommunale et le développement de l’intercommunalité, du 3 avril 2009.<sup>(1)</sup>
 
 ### Art. 4 Compétences du canton <a id="art-4"></a>
 
@@ -53,8 +53,6 @@ Le canton et les communes collaborent pour la mise en œuvre de la présente loi
 - b)  les consultations ambulatoires mobiles de soins communautaires.
 
 <sup>2</sup> Le canton fournit, par l’intermédiaire de l’Hospice général notamment, un accompagnement social au titre de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007, pour les personnes sans abri éligibles à des prestations sociales individuelles visées à l’article 2 de ladite loi.
-
-<sup>3</sup> Le Conseil d’Etat fixe chaque année par voie d’arrêté les modalités du financement prévu à l’article 3, alinéa 4. Il applique les modalités proposées par l’assemblée générale de l’Association des communes genevoises. A défaut de proposition des communes, le Conseil d’Etat applique les modalités en vigueur l’année précédente.
 
 ### Art. 5 Compétences complémentaires <a id="art-5"></a>
 
@@ -87,4 +85,6 @@ Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 ### Date Entrée en RSG Intitulé d'adoption vigueur J 4 11 L sur l’aide aux personnes sans 03.09.2021 06.11.2021 abri 
 
-Modification :  néant
+Modifications :
+
+- 1. n. : (d. : 3/2 >> 3/3) 3/2, 3/5; 27.01.2023 25.03.2023 a. : 3/4 (d. : 3/3 >> 3/4), 4/3
