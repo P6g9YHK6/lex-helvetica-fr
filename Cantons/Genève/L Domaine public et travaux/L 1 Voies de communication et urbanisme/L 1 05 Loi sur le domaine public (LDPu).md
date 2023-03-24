@@ -4,7 +4,7 @@ nr: "L 1 05"
 title: "Loi sur le domaine public"
 short: "LDPu"
 link: "https://www.lexfind.ch/fe/de/tol/30891"
-version_date: "2021-12-04"
+version_date: "2023-03-25"
 type: "Loi"
 in_force_since: "2003-01-11"
 source_format: "pdf"
@@ -37,11 +37,16 @@ Le Conseil d’Etat exerce la surveillance générale du domaine public.
 
 Le domaine public ne se prescrit pas.
 
-### Art. 4 Droits réels privés <a id="art-4"></a>
+### Art. 4 Droits réels<sup>(13)</sup> <a id="art-4"></a>
 
-<sup>1</sup> Aucun droit réel ne peut être constitué sur le domaine public sans l’accord du Grand Conseil.
+<sup>1</sup> Un droit réel ne peut, en principe, être constitué sur le domaine public sans l’accord du Grand Conseil.<sup>(13)</sup>
 
-<sup>2</sup> Demeurent réservés les droits valablement constitués antérieurement à l’entrée en vigueur de la présente loi.
+<sup>2</sup> Le Conseil d’Etat est cependant compétent pour approuver la constitution, par l’autorité compétente, d’une servitude qui :
+
+- a)  résulte d’un plan d’affectation du sol entré en force; ou
+- b)  porte sur des surfaces de peu d’importance, mais au maximum de 1 000 m<sup>2</sup>.<sup>(13)</sup>
+
+<sup>3</sup> Demeurent réservés les droits valablement constitués antérieurement à l’entrée en vigueur de la présente loi.<sup>(13)</sup>
 
 ## Chapitre II Limites
 
@@ -175,20 +180,18 @@ Demeurent réservées les dispositions particulières des lois et règlements f�
 
 ### Art. 27<sup>(2)</sup> Dispositions transitoires <a id="art-27"></a>
 
-En dérogation à l’article 18, les permissions ou concessions accordées ou octroyées antérieurement à la présente loi ne sont transmissibles qu’avec l’autorisation de l’autorité compétente en vertu de ladite loi, sous réserve des dispositions contractuelles en matière de concession.
+<sup>1</sup> En dérogation à l’article 18, les permissions ou concessions accordées ou octroyées antérieurement à la présente loi ne sont transmissibles qu’avec l’autorisation de l’autorité compétente en vertu de ladite loi, sous réserve des dispositions contractuelles en matière de concession.
 
-### Art. 28 Clause abrogatoire <a id="art-28"></a>
+### Modification du 27 janvier 2023
+
+<sup>2</sup> Les servitudes au sens de l’article 4, alinéa 2, approuvées par délibération d’un conseil municipal avant l’entrée en vigueur de la modification du 27 janvier 2023 nécessitent l’accord du Grand Conseil.<sup>(13)</sup>
+
+#### Art. 28 Clause abrogatoire <a id="art-28"></a>
 
 Les articles 120 à 128 (concessions à bien plaire) de la loi générale du 15 juin 1895 sur les routes, la voirie et les cours d’eau sont abrogés.
 
-### Date Entrée en RSG Intitulé d'adoption vigueur L 1 05 L sur le domaine public 24.06.1961 04.08.1961 
+### Date Entrée en RSG Intitulé d'adoption vigueur 
 
-Modifications :
+### L 1 05 L sur le domaine public 24.06.1961 04.08.1961
 
-- 1. n.t. : 10/2 07.05.1981 01.01.1982
-- 2. n.t. : 1, 13, 17, 18/1, 19/1, 20, 23, 26-27; 17.06.1988 13.08.1988 a. : 14
-- 3. n.t. : 11 02.05.1997 28.06.1997
-- 4. n. : 16/2 09.06.2000 20.10.2000
-- 5. a. : 15/2 06.04.2001 02.06.2001
-- 6. n.t. : 7, 26 15.11.2002 11.01.2003
-- 7. n.t. : 26/3 17.03.2006 16.05.2006 8. n.t. : 13/1, 26/1; a. : 26/2, 26/3 19.09.2008 25.11.2008 9. n.t. : 10/2 28.11.2010 01.01.2011 10. n.t. : 10/2 11.10.2012 01.01.2013 11. n. : (d. : 1/c >> 1/d) 1/c 07.04.2017 03.06.2017 12. n. : 24/3 08.10.2021 04.12.2021
+Modifications : 1. n.t. : 10/2 07.05.1981 01.01.1982 2. n.t. : 1, 13, 17, 18/1, 19/1, 20, 23, 26, 27; 17.06.1988 13.08.1988 a. : 14 3. n.t. : 11 02.05.1997 28.06.1997 4. n. : 16/2 09.06.2000 20.10.2000 5. a. : 15/2 06.04.2001 02.06.2001 6. n.t. : 7, 26 15.11.2002 11.01.2003 7. n.t. : 26/3 17.03.2006 16.05.2006 8. n.t. : 13/1, 26/1; a. : 26/2, 26/3 19.09.2008 25.11.2008 9. n.t. : 10/2 28.11.2010 01.01.2011 10. n.t. : 10/2 11.10.2012 01.01.2013 11. n. : (d. : 1/c >> 1/d) 1/c 07.04.2017 03.06.2017 12. n. : 24/3 08.10.2021 04.12.2021 13. n. : (d. : 4/2 >> 4/3) 4/2, 27/2; 27.01.2023 25.03.2023 n.t. : 4 (note), 4/1

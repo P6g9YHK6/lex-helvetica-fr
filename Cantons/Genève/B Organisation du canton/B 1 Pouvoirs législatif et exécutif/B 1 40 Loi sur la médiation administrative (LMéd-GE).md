@@ -4,7 +4,7 @@ nr: "B 1 40"
 title: "Loi sur la médiation administrative"
 short: "LMéd-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31987"
-version_date: "2020-10-17"
+version_date: "2023-03-25"
 type: "Loi"
 in_force_since: "2015-06-13"
 source_format: "pdf"
@@ -201,6 +201,10 @@ Les actes émanant du bureau ne sont pas sujets à recours.
 
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
 
+### Art. 21<sup>(3)</sup> Dispositions transitoires Modification du 27 janvier 2023  <a id="art-21"></a>
+
+Les mandats des personnes nommées à partir du 1<sup>er</sup> décembre 2018 sont prolongés jusqu’au 30 novembre 2024.
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur B 1 40 L sur la médiation administrative 17.04.2015 13.06.2015 
 
 Modifications :
@@ -208,3 +212,4 @@ Modifications :
 - 1. n.t. : intitulé de la loi, 4/1, 5/3, 6/d, 9/4, 27.04.2018 30.06.2018 9/5, 11/1;
 - a. : 21
 - 2. n.t. : 9/2 21.11.2019 17.10.2020
+- 3. n. : 21 27.01.2023 25.03.2023
