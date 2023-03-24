@@ -4,7 +4,7 @@ nr: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 short: "LaLAMal"
 link: "https://www.lexfind.ch/fe/de/tol/31701"
-version_date: "2021-04-01"
+version_date: "2023-03-25"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -304,14 +304,14 @@ Le département peut offrir ses bons offices aux associations de fournisseurs de
 
 <sup>1</sup> Sous réserve des assurés visés par l’article 20, alinéas 2 et 3, le droit aux subsides est ouvert lorsque le revenu déterminant ne dépasse pas les montants suivants :
 
-- a)  Groupe 1 : 1° assuré seul, sans charge légale : 30 000 francs, 2° couple, sans charge légale : 45 000 francs;
-- b)  Groupe 2 : 1° assuré seul, sans charge légale : 35 000 francs, 2° couple, sans charge légale : 55 000 francs;
-- c)  Groupe 3 : 1° assuré seul, sans charge légale : 37 500 francs, 2° couple, sans charge légale : 65 000 francs;
-- d)  Groupe 4 : 1° assuré seul, sans charge légale : 40 000 francs, 2° couple, sans charge légale : 75 000 francs;
-- e)  Groupe 5 : 1° assuré seul, sans charge légale : 42 500 francs, 2° couple, sans charge légale : 85 000 francs;
-- f)   Groupe 6 : 1° assuré seul, sans charge légale : 45 000 francs, 2° couple, sans charge légale : 95 000 francs;
-- g)  Groupe 7 : 1° assuré seul, sans charge légale : 47 500 francs, 2° couple, sans charge légale : 105 000 francs;
-- h)  Groupe 8 : 1° assuré seul, sans charge légale : 50 000 francs, 2° couple, sans charge légale : 115 000 francs.
+- a)  Groupe 1 : 1°  assuré seul, sans charge légale : 30 000 francs, 2°  couple, sans charge légale : 45 000 francs;
+- b)  Groupe 2 : 1°  assuré seul, sans charge légale : 35 000 francs, 2°  couple, sans charge légale : 55 000 francs;
+- c)  Groupe 3 : 1°  assuré seul, sans charge légale : 37 500 francs, 2°  couple, sans charge légale : 65 000 francs;
+- d)  Groupe 4 : 1°  assuré seul, sans charge légale : 40 000 francs, 2°  couple, sans charge légale : 75 000 francs;
+- e)  Groupe 5 : 1°  assuré seul, sans charge légale : 42 500 francs, 2°  couple, sans charge légale : 85 000 francs;
+- f)   Groupe 6 : 1°  assuré seul, sans charge légale : 45 000 francs, 2°  couple, sans charge légale : 95 000 francs;
+- g)  Groupe 7 : 1°  assuré seul, sans charge légale : 47 500 francs, 2°  couple, sans charge légale : 105 000 francs;
+- h)  Groupe 8 : 1°  assuré seul, sans charge légale : 50 000 francs, 2°  couple, sans charge légale : 115 000 francs.
 
 <sup>2</sup> Ces limites sont majorées de 6 000 francs par charge légale.
 
@@ -528,7 +528,7 @@ Dans le cadre de l'application des articles 4 à 11 de la présente loi, les dé
 - o)  3 représentants des autres assureurs au sens de l’article 13 LAMal et de l’article 68 de la loi fédérale sur l’assurance-accidents;
 - p)  3 représentants des organisations d’aide et de soins à domicile;
 - q)  3 représentants des organisations d’ergothérapie;
-- r)  3 représentants des logopédistes-orthophonistes;
+- r)   3 représentants des logopédistes-orthophonistes;
 - s)  3 représentants de l'assurance-invalidité;<sup>(28)</sup>
 - t)   3 représentants des techniciens ou d'autres professionnels des métiers du domaine médical en fonction des besoins de la cause;<sup>(28)</sup>
 - u)  3 représentants de l'assurance militaire.<sup>(28)</sup>
@@ -634,13 +634,44 @@ Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 <sup>8</sup> Pour les personnes qui sont au bénéfice de prestations complémentaires à l’AVS/AI au moment de l’entrée en vigueur de la modification du 22 mars 2019 de la loi fédérale sur les prestations complémentaires à l’AVS et à l’AI, du 6 octobre 2006 (Réforme des PC), le montant de la prestation complémentaire doit être calculé selon l’ancien et le nouveau droit pendant la période transitoire de 3 ans. Pour effectuer le calcul selon l’ancien droit, les dépenses reconnues comprennent le montant forfaitaire annuel pour l’assurance obligatoire des soins, à concurrence du montant de la prime moyenne cantonale.<sup>(38)</sup>
 
+### Modification du 27 janvier 2023 – Dérogation relative au montant des subsides pour l’année
+
+<sup>9</sup> En dérogation à l’article 22, alinéa 1, le montant des subsides pour l’année 2023 est de : –   Groupe 1 : 320 francs par mois; –   Groupe 2 : 270 francs par mois; –   Groupe 3 : 220 francs par mois; –   Groupe 4 : 180 francs par mois; –   Groupe 5 : 150 francs par mois; –   Groupe 6 : 110 francs par mois; –   Groupe 7 : 80 francs par mois; –   Groupe 8 : 50 francs par mois.<sup>(39)</sup>
+
+<sup>10</sup> En dérogation à l’article 22, alinéa 2, lettre a, pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides pour l’année 2023 des groupes 1 à 8 couvre le 80% du montant de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur et augmenté de 10 francs.<sup>(39)</sup>
+
+<sup>11</sup> En dérogation à l’article 22, alinéa 3, lettre a, pour les jeunes assurés majeurs visés par l’article 20, alinéa 3, lettre b, le montant des subsides pour l’année 2023 des groupes 1 à 8 couvre le 50% du montant de la prime moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur et augmenté de 15 francs.<sup>(39)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur J 3 05 L d’application de la loi fédérale 29.05.1997 01.01.1998 sur l’assurance-maladie 
 
-Modifications : 1. n. : 23A; n.t. : 29/1; a. : 29/2-3 25.09.1998 01.01.1999 2. n.t. : 21/4, 27/a 22.09.2000 01.01.2001 3. n.t. : 23/6 04.10.2001 01.01.2002 4. n.t. : 39/1 20.09.2002 01.08.2003 5. n.t. : 35-36, 40/1a, 45/1; 14.11.2002 01.08.2003 a. : section 2 du chap. VII, 37-38 6. n.t. : 7 23.01.2004 20.03.2004 7. n. : 20/2, 29/2, 51/2-3; 23.01.2004 01.07.2004 n.t. : 10/3-4, 20/1, 21/1, 22/6, 23, 23A, 29 (note), 32, 34;
+Modifications :
 
+- 1. n. : 23A; n.t. : 29/1; a. : 29/2-3 25.09.1998 01.01.1999
+- 2. n.t. : 21/4, 27/a 22.09.2000 01.01.2001
+- 3. n.t. : 23/6 04.10.2001 01.01.2002
+- 4. n.t. : 39/1 20.09.2002 01.08.2003
+- 5. n.t. : 35-36, 40/1a, 45/1; 14.11.2002 01.08.2003 a. : section 2 du chap. VII, 37-38
+- 6. n.t. : 7 23.01.2004 20.03.2004
+- 7. n. : 20/2, 29/2, 51/2-3; 23.01.2004 01.07.2004 n.t. : 10/3-4, 20/1, 21/1, 22/6, 23, 23A, 29 (note), 32, 34;
 - a. : 21/2 (d. : 21/3 >> 21/2), 21/4, 26, 30
+- 8. n. : 24A; 13.02.2004 15.04.2004 n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c
+- 9. n. : 4/4, (d. : 10/3-6 >> 10/4-7) 10/3, 24.06.2004 01.10.2004 (d. : 35/2 >> 35/4) 35/2-3, 36/2, 36A, section 2 du chap. VII, 37-38; n.t. : 4/2, section 1 du chap. VII, 51/2
+- 10. n. : 20/3, 23/7, (d. : 28/1-3 >> 28/4-6), 17.12.2004 01.01.2005 28/1-3, 51/4; n.t. : 21/1, 23/2, 23/5
+- 11. n.t. : 20/1, 22/6, 23A 19.05.2005 01.07.2006
+- 12. n.t. : 47/4 07.04.2006 01.09.2006
+- 13. n. : (d. : 21/2 >> 21/3) 21/2 19.05.2005 01.01.2007
+- 14. n.t. : 23/2, 33; a. : 28 12.10.2006 01.01.2007
+- 15. n.t. : 9/1, 19 25.05.2007 01.01.2008
+- 16. n.t. : 21/3, 27/a 24.01.2008 01.07.2008
+- 17. n. : 20/4, (d. : 27/b-c >> 27/c-d) 27/b; 25.01.2008 01.01.2009 n.t. : 20/3, 23/6, 23/7, 37/c
+- 18. n. : 21/4; n.t. : 22/4 10.10.2008 01.01.2009
+- 19. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (20/1b, 22/6, 23A (note), 23A/1, 33/2)
+- 20. n.t. : 27/a 27.09.2009 01.01.2010
+- 21. n.t. : 40/1a, 46/1 19.03.2010 18.05.2010
+- 22. a. : 3/2b 07.05.2010 06.07.2010
+- 23. a. : 40/2 phr. 2 02.07.2010 31.08.2010 24. n.t. : 36, 38/3, 40/1a, 45/1 26.09.2010 01.01.2011 25. n. : (d. : 22/7 >> 22/8) 22/7; 11.02.2011 01.11.2012 n.t. : 20/1b, 22/6, 23A
 
-8\. n. : 24A; 13.02.2004 15.04.2004 n.t. : 1/2a, 6/1, 10/2, 22/6, 24, 25/2, 27c 9. n. : 4/4, (d. : 10/3-6 >> 10/4-7) 10/3, 24.06.2004 01.10.2004 (d. : 35/2 >> 35/4) 35/2-3, 36/2, 36A, section 2 du chap. VII, 37-38; n.t. : 4/2, section 1 du chap. VII, 51/2 10. n. : 20/3, 23/7, (d. : 28/1-3 >> 28/4-6), 17.12.2004 01.01.2005 28/1-3, 51/4; n.t. : 21/1, 23/2, 23/5 11. n.t. : 20/1, 22/6, 23A 19.05.2005 01.07.2006 12. n.t. : 47/4 07.04.2006 01.09.2006 13. n. : (d. : 21/2 >> 21/3) 21/2 19.05.2005 01.01.2007 14. n.t. : 23/2, 33; a. : 28 12.10.2006 01.01.2007 15. n.t. : 9/1, 19 25.05.2007 01.01.2008 16. n.t. : 21/3, 27/a 24.01.2008 01.07.2008 17. n. : 20/4, (d. : 27/b-c >> 27/c-d) 27/b; 25.01.2008 01.01.2009 n.t. : 20/3, 23/6, 23/7, 37/c 18. n. : 21/4; n.t. : 22/4 10.10.2008 01.01.2009 19. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (20/1b, 22/6, 23A (note), 23A/1, 33/2) 20. n.t. : 27/a 27.09.2009 01.01.2010 21. n.t. : 40/1a, 46/1 19.03.2010 18.05.2010 22. a. : 3/2b 07.05.2010 06.07.2010 23. a. : 40/2 phr. 2 02.07.2010 31.08.2010 24. n.t. : 36, 38/3, 40/1a, 45/1 26.09.2010 01.01.2011 25. n. : (d. : 22/7 >> 22/8) 22/7; 11.02.2011 01.11.2012 n.t. : 20/1b, 22/6, 23A 26. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E, 23.09.2011 01.01.2012 16F, 16G, 16H, 51/5, 51/6 27. n. : 10A, 19/3, 33/3, 51/7; 15.12.2011 15.02.2012 n.t. : section 5 du chap. III, 10, 11, 31;
+26\. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E, 23.09.2011 01.01.2012 16F, 16G, 16H, 51/5, 51/6 27. n. : 10A, 19/3, 33/3, 51/7; 15.12.2011 15.02.2012 n.t. : section 5 du chap. III, 10, 11, 31;
 
 - a. : 23A/5
 
@@ -648,4 +679,4 @@ Modifications : 1. n. : 23A; n.t. : 29/1; a. : 29/2-3 25.09.1998 01.01.1999 2. n
 
 - a. : 16E/1 (d. : 16E/2-3 >> 16E/1-2)
 
-37\. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2 28.08.2020 31.10.2020 38. n. : 51/8; n.t. : 22/7, 23A/1; a. : 23A/5 29.01.2021 01.04.2021
+37\. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2 28.08.2020 31.10.2020 38. n. : 51/8; n.t. : 22/7, 23A/1; a. : 23A/5 29.01.2021 01.04.2021 39. n. : 51/9, 51/10, 51/11 27.01.2023 25.03.2023

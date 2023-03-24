@@ -4,7 +4,7 @@ nr: "B 6 08"
 title: "Loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 short: "LRPFI"
 link: "https://www.lexfind.ch/fe/de/tol/31830"
-version_date: "2020-01-01"
+version_date: "2023-03-25"
 type: "Loi"
 in_force_since: "2009-11-26"
 source_format: "pdf"
@@ -26,7 +26,8 @@ La présente loi a pour buts :
 
 - a)  de renforcer les ressources des communes à faible capacité financière;
 - b)  d’encourager le développement de l’intercommunalité;
-- c)  d’encourager le développement des politiques publiques dans le domaine de la petite enfance.
+- c)  d’encourager le développement des politiques publiques dans le domaine de la petite enfance;
+- d)  de participer au financement de l’accueil d’urgence des personnes sans abri.<sup>(6)</sup>
 
 ### Art. 2 Moyens <a id="art-2"></a>
 
@@ -34,7 +35,7 @@ Pour atteindre les buts définis à l’article 1, la présente loi a pour objet
 
 - a)  d’élargir la péréquation financière intercommunale par l’instauration : 1°  d’une contribution générale des communes à fort potentiel de ressources en faveur des communes à faible potentiel de ressources,
 
-2°  d’une contribution de « ville-centre » en faveur de la Ville de Genève et à charge des autres communes, 3°  d’une contribution destinée à la prise en charge des intérêts des dettes contractées par les communes à faible indice de capacité financière pour leurs équipements publics, 4°  d’une contribution destinée au financement partiel des frais de fonctionnement des structures d’accueil à plein temps pour la petite enfance et des places d’accueil familial de jour[^m2];
+2°  d’une contribution de « ville-centre » en faveur de la Ville de Genève et à charge des autres communes, 3°  d’une contribution destinée à la prise en charge des intérêts des dettes contractées par les communes à faible indice de capacité financière pour leurs équipements publics, 4°  d’une contribution destinée au financement partiel des frais de fonctionnement des structures d’accueil à plein temps pour la petite enfance et des places d’accueil familial de jour<sup>(2)</sup>, 5°  d’une contribution destinée au financement de l’accueil d’urgence des personnes sans abri;<sup>(6)</sup>
 
 - b)  d’instaurer un Fonds intercommunal participant, au moyen de contribution des communes, au financement de certains investissements et dépenses de fonctionnement relatifs à des prestations de caractère intercommunal assumées par une entité intercommunale, des prestations assumées par une seule commune mais bénéficiant aux habitants d’autres communes ou des prestations incombant à l’ensemble des communes.
 
@@ -62,7 +63,7 @@ Au sens de la présente loi, on entend par :
 
 ##### Art. 5 Contribution des communes à fort potentiel de ressources <a id="art-5"></a>
 
-<sup>1</sup> Les communes à fort potentiel de ressources, apprécié en regard de la moyenne des communes, versent aux communes à faible potentiel de ressources une allocation dont le montant total équivaut à 2% de la somme des potentiels de ressources de chacune des communes.[^m4]
+<sup>1</sup> Les communes à fort potentiel de ressources, apprécié en regard de la moyenne des communes, versent aux communes à faible potentiel de ressources une allocation dont le montant total équivaut à 3,5% de la somme des potentiels de ressources de chacune des communes.<sup>(6)</sup>
 
 <sup>2</sup> Dans ce cadre, la contribution à charge de chaque commune à fort potentiel de ressources est calculée pour chaque année en fonction de l’indice de ressources par habitant, par une formule mathématique exponentielle basée sur l’écart dudit indice par rapport à l’indice moyen pondéré de ressources par habitant de l’ensemble des communes.
 
@@ -130,9 +131,9 @@ Le potentiel de ressources par habitant correspond au potentiel de ressources de
 
 <sup>2</sup> Cette contribution est versée au titre des recettes générales de la Ville de Genève, sans affectation à un usage déterminé.
 
-#### Art. 13[^m4] Taux de la contribution des autres communes <a id="art-13"></a>
+#### Art. 13<sup>(6)</sup> Taux de la contribution des autres communes <a id="art-13"></a>
 
-La contribution à charge de chaque commune au sens de l’article 12 est calculée en multipliant par 0,6 la valeur du centime de la commune concernée.
+La contribution à charge de chaque commune au sens de l’article 12 est calculée en multipliant par 0,75 la valeur du centime de la commune concernée.
 
 ### Chapitre III Prise en charge des intérêts des dettes des communes à faible indice de capacité financière 
 
@@ -155,7 +156,7 @@ La contribution de chaque commune est calculée en multipliant :
 
 par b)  le quotient obtenu en divisant le montant total annuel des intérêts pris en charge en vertu des articles 14 et 15 par la somme des valeurs de centime de toutes les communes.
 
-### Chapitre IV Financement partiel des frais de fonctionnement des structures d’accueil à plein temps pour la petite enfance et des places d’accueil familial de jour[^m2] 
+### Chapitre IV Financement partiel des frais de fonctionnement des structures d’accueil à plein temps pour la petite enfance et des places d’accueil familial de jour<sup>(2)</sup> 
 
 #### Art. 17 Principe <a id="art-17"></a>
 
@@ -169,7 +170,9 @@ Une contribution spécifique est prélevée auprès de l’ensemble des communes
 - b)  réservées aux enfants de 0 à 4 ans, dans le cadre de structures d’accueil collectif extra-familial ouvertes au moins 225 jours par an à raison de 9 heures par jour, et
 - c)  au bénéfice d’autorisations d’exploiter en force et effectivement exploitées, les places occupées à temps partiel étant prises en considération en fractions correspondantes de places à plein temps.
 
-<sup>2</sup> Les financements privés, autres que les contributions des parents, alloués aux structures d’accueil sont portés en déduction par réduction proportionnelle du nombre de places d’accueil effectivement à charge de la commune concernée.
+<sup>2</sup> Les places d’accueil ouvertes ou subventionnées sur une fraction de l’année ne sont prises en considération que pro rata temporis, en fonction du nombre de mois d’ouverture. Les périodes de congés usuelles sont réservées.<sup>(6)</sup>
+
+<sup>3</sup> Les financements privés, autres que les contributions des parents, alloués aux structures d’accueil sont portés en déduction par réduction proportionnelle du nombre de places d’accueil effectivement à charge de la commune concernée.<sup>(6)</sup>
 
 #### Art. 19 Montant de la contribution des communes <a id="art-19"></a>
 
@@ -181,9 +184,35 @@ par b)  le quotient obtenu en divisant le montant total annuel des participation
 
 #### Art. 20 Places d’accueil familial de jour<sup>(2</sup><sup>)</sup> <a id="art-20"></a>
 
-<sup>1</sup> Par voie de règlement, le Conseil d’Etat, en accord avec l'Association des communes genevoises, peut assimiler les places d’accueil familial de jour[^m2] à des fractions de places d’accueil exploitées dans des structures de la petite enfance, aux fins d’étendre le financement partiel selon les articles 17 à 19.
+<sup>1</sup> Par voie de règlement, le Conseil d’Etat, en accord avec l'Association des communes genevoises, peut assimiler les places d’accueil familial de jour<sup>(2)</sup> à des fractions de places d’accueil exploitées dans des structures de la petite enfance, aux fins d’étendre le financement partiel selon les articles 17 à 19.
 
-<sup>2</sup> Seules peuvent être prises en considération les places d’accueil familial exploitées en conformité à la loi sur l’accueil préscolaire, du 12 septembre 2019.[^m5]
+<sup>2</sup> Seules peuvent être prises en considération les places d’accueil familial exploitées en conformité à la loi sur l’accueil préscolaire, du 12 septembre 2019.<sup>(5)</sup>
+
+#### Chapitre IVA<sup>(6)</sup> Financement de l’accueil d’urgence des personnes sans abri
+
+##### Art. 20A<sup>(6)</sup> Principes <a id="art-20a"></a>
+
+<sup>1</sup> Une contribution spécifique est prélevée auprès de l’ensemble des communes pour financer les prestations incombant aux communes en vertu de l’article 3 de la loi sur l’aide aux personnes sans abri, du 3 septembre 2021.
+
+<sup>2</sup> Chaque commune qui assume de telles prestations perçoit une indemnité forfaitaire (forfait) en fonction du nombre de places d’accueil d’urgence dont elle a assumé le financement.
+
+<sup>3</sup> Le montant du forfait par place est déterminé chaque année par l’Association des communes genevoises, en considération du coût réel moyen par place.
+
+##### Art. 20B<sup>(6)</sup> Prestations d’aide prises en considération <a id="art-20b"></a>
+
+<sup>1</sup> Donnent droit aux forfaits les places d’accueil et l’appui social d’urgence, au sens de l’article 3, alinéa 1, lettres a et b, de la loi sur l’aide aux personnes sans abri, du 3 septembre 2021, gérés par les communes elles-mêmes ou par des tiers au bénéfice d’un subventionnement communal.
+
+<sup>2</sup> Les forfaits sont alloués pro rata temporis pour les places ouvertes ou subventionnées sur une période restreinte, respectivement en proportion du coût moyen par place lorsque le subventionnement ne couvre qu’une partie des coûts d’exploitation.
+
+<sup>3</sup> Les communes annoncent à l’Association des communes genevoises, au plus tard le 30 avril de l’année précédente, le nombre de places d’accueil dont elles prévoient d’assumer le financement et les coûts y relatifs. Elles communiquent les chiffres définitifs, avec le détail des coûts (après imputation des participations cantonales éventuelles), au plus tard le 30 avril de l’année suivant l’exercice concerné.
+
+##### Art. 20C<sup>(6)</sup> Montant de la contribution des communes <a id="art-20c"></a>
+
+La contribution de chaque commune est calculée en multipliant :
+
+- a)  la valeur de centime de chaque commune, au titre des centimes additionnels sur l’impôt cantonal sur le revenu et la fortune des personnes physiques et des centimes additionnels sur l’impôt cantonal sur le bénéfice net et le capital des personnes morales (compte tenu également des attributions à la commune concernée en provenance du fonds de péréquation intercommunale institué par l’article 295 de la loi générale sur les contributions publiques, du 9 novembre 1887);
+
+par b)  le quotient obtenu en divisant le montant total annuel des forfaits selon l’article 20A, alinéa 2, par la somme des valeurs de centime de toutes les communes.
 
 ### Chapitre V Dispositions communes aux contributions péréquatives
 
@@ -205,6 +234,8 @@ Les communes ont droit aux allocations dans la mesure où elles remplissent les 
 - b)  les intérêts des dettes et la valeur du patrimoine administratif;
 - c)  le nombre de places d’accueil dans les structures d’accueil pour la petite enfance.
 
+<sup>3</sup> Pour le financement de l’accueil d’urgence des personnes sans abri, sont déterminants pour le calcul des contributions et forfaits le nombre de places d’accueil exploitées et les coûts desdites places et des prestations sociales y relatives durant l’année pour laquelle les forfaits doivent être versés, sous déduction des participations cantonales au sens de l’article 3, alinéa 4, de la loi sur l’aide aux personnes sans abri, du 3 septembre 2021.<sup>(6)</sup>
+
 #### Art. 23 Autorité d’exécution <a id="art-23"></a>
 
 <sup>1</sup> Le département compétent pour l’application des articles 299 et 300 de la loi générale sur les contributions publiques, du 9 novembre 1887, (ci-après : département) est chargé du calcul des contributions et allocations.
@@ -225,7 +256,9 @@ Le Conseil d’Etat règle la procédure applicable au calcul des contributions 
 
 <sup>1</sup> Les contributions sont versées et les allocations payées par le département dans le cadre du versement des acomptes relatifs aux centimes additionnels aux communes selon l’article 300, alinéa 2, de la loi générale sur les contributions publiques, du 9 novembre 1887.
 
-<sup>2</sup> L’Etat ne prélève aucun émolument.
+<sup>2</sup> Les contributions et forfaits liés aux prestations d’accueil d’urgence des personnes sans abri sont calculés et versés provisoirement durant l’année où ces prestations sont dispensées. L’année suivante, un ajustement est effectué dans les contributions votées par l’Association des communes genevoises, sur la base des données définitives communiquées par les communes avec, cas échéant, une adaptation du montant du forfait.<sup>(6)</sup>
+
+<sup>3</sup> L’Etat ne prélève aucun émolument.<sup>(6)</sup>
 
 ## Titre III Fonds intercommunal
 
@@ -237,7 +270,7 @@ Le Conseil d’Etat règle la procédure applicable au calcul des contributions 
 
 - a)  des investissements et dépenses de fonctionnement relatifs à des prestations de caractère intercommunal ou assumées par une seule commune mais bénéficiant aux habitants d’autres communes;
 - b)  des prestations incombant à l’ensemble des communes;
-- c)  des dépenses d’investissement des communes fusionnées pour une durée de 5 ans à partir de l’entrée en vigueur de la fusion.[^m3]
+- c)  des dépenses d’investissement des communes fusionnées pour une durée de 5 ans à partir de l’entrée en vigueur de la fusion.<sup>(3)</sup>
 
 <sup>2</sup> Les domaines pris en charge sont fixés d’entente entre le Fonds intercommunal et l'Association des communes genevoises.
 
@@ -259,13 +292,13 @@ Le Fonds intercommunal est déclaré d’utilité publique et exonéré de tous 
 
 <sup>1</sup> Chaque commune verse au Fonds intercommunal une contribution annuelle.
 
-<sup>2</sup> Le montant des contributions des communes est calculé de manière à ce que le Fonds intercommunal encaisse annuellement un montant total de contributions de 23 millions de francs, réduit toutefois du montant total des contributions des communes pour le financement de la prise en charge des intérêts selon le chapitre III du titre II de la présente loi.
+<sup>2</sup> Le montant des contributions des communes est calculé de manière à ce que le Fonds intercommunal encaisse annuellement un montant total de contributions de 30 millions de francs, réduit toutefois du montant total des contributions des communes pour le financement de la prise en charge des intérêts selon le chapitre III du titre II de la présente loi.<sup>(6)</sup>
 
 <sup>3</sup> A cet effet, la contribution de chaque commune est calculée en multipliant :
 
 - a)  la valeur de centime de chaque commune, au titre des centimes additionnels sur l’impôt cantonal sur le revenu et la fortune des personnes physiques et des centimes additionnels sur l’impôt cantonal sur le bénéfice net et le capital des personnes morales (compte tenu également des attributions à la commune concernée en provenance du fonds de péréquation intercommunale institué par l’article 295 de la loi générale sur les contributions publiques, du 9 novembre 1887);
 
-par b)  le quotient obtenu en divisant, par la somme des valeurs de centime de toutes les communes, le montant de 23 millions de francs réduit de la somme des contributions des communes pour le financement de la prise en charge des intérêts selon le chapitre III du titre II de la présente loi.
+par b)  le quotient obtenu en divisant, par la somme des valeurs de centime de toutes les communes, le montant de 30 millions de francs réduit de la somme des contributions des communes pour le financement de la prise en charge des intérêts selon le chapitre III du titre II de la présente loi.<sup>(6)</sup>
 
 #### Art. 31 Procédure <a id="art-31"></a>
 
@@ -303,22 +336,44 @@ Dans la mesure où un recours est recevable auprès de la chambre administrative
 
 ### Modifications du 22 septembre 2017
 
-<sup>2</sup> Pour la première année suivant l’entrée en vigueur de la modification du 22 septembre 2017, le pourcentage déterminant le calcul de la contribution des communes à fort potentiel de ressources, selon l’article 5, alinéa 1, est de 1,5%. Le facteur de multiplication déterminant le taux des contributions des autres communes en faveur de la Ville de Genève, au sens de l’article 13, est de 0,5. Les pourcentages, respectivement facteurs de multiplication introduits par la modification du 22 septembre 2017 sont pleinement applicables dès l’année suivante.[^m4]
+<sup>2</sup> Pour la première année suivant l’entrée en vigueur de la modification du 22 septembre 2017, le pourcentage déterminant le calcul de la contribution des communes à fort potentiel de ressources, selon l’article 5, alinéa 1, est de 1,5%. Le facteur de multiplication déterminant le taux des contributions des autres communes en faveur de la Ville de Genève, au sens de l’article 13, est de 0,5. Les pourcentages, respectivement facteurs de multiplication introduits par la modification du 22 septembre 2017 sont pleinement applicables dès l’année suivante.<sup>(4)</sup>
 
-### Annexe n° 1 :[^m4] formule de calcul de la contribution des communes à fort potentiel de ressources (voir article 10) 
+### Modifications du 27 janvier 2023
+
+<sup>3</sup> Pour 2023, aux fins du financement de l’accueil des personnes sans abri, le délai d’annonce à charge des communes au sens de l’article 20B, alinéa 3, première phrase, est de 3 mois à compter de l’entrée en vigueur de la modification du 27 janvier 2023.<sup>(6)</sup>
+
+<sup>4</sup> En 2023, le pourcentage déterminant le calcul de la contribution des communes à fort potentiel de ressources, selon l’article 5, alinéa 1, est de 2,5%. Le facteur de multiplication déterminant le taux des contributions des autres communes en faveur de la Ville de Genève, au sens de l’article 13, est de 0,65. En 2024, le pourcentage est porté à 3% et le facteur de multiplication à 0,7. Le pourcentage et le facteur de multiplication introduits par la modification du 27 janvier 2023 sont pleinement applicables dès 2025.<sup>(6)</sup>
+
+<sup>5</sup> L’année de l’entrée en vigueur de la modification du 27 janvier 2023, les montants versés et perçus par chaque commune sont calculés pour une année complète, quelle que soit la date d’entrée en vigueur de ladite modification.<sup>(6)</sup>
+
+<sup>6</sup> Les notifications et communications prévues aux articles 11 et 12 du règlement d’application de la présente loi, du 18 novembre 2009, sont effectuées dans les meilleurs délais après l’entrée en vigueur de la modification du 27 janvier 2023.<sup>(6)</sup>
+
+<sup>7</sup> Les versements mensuels prévus à l’article 13 du règlement d’application de la présente loi, du 18 novembre 2009, sont adaptés, dès l’entrée en vigueur de la modification du 27 janvier 2023, de manière à couvrir sur les mois restants de l’exercice budgétaire la totalité des sommes dues ou à percevoir par chaque commune.<sup>(6)</sup>
+
+<sup>8</sup> Les charges communales liées à l’entrée en vigueur de la modification du 27 janvier 2023 ne nécessitent pas de crédit budgétaire supplémentaire et seront portées aux comptes de l’exercice.<sup>(6)</sup>
+
+### Annexe n° 1 :<sup>(6)</sup> formule de calcul de la contribution des communes à fort potentiel de ressources (voir article 10) 
 
 La contribution d’une commune dont l’indice de ressource par habitant est supérieur à 100 est égale à :
 
-(IRH<sup>c.contr</sup> - 100)<sup>1+ Pcontr</sup> x Hab<sup>c.contr</sup> x 2% x SPRC divisé par : N ∑            [ (IRH<sup>c.contr</sup> - 100)<sup>1+ Pcontr</sup> x Hab<sup>c.contr</sup> ] étant entendu que :
+(IRH<sup>c.contr</sup> – 100)<sup>1 + Pcontr</sup> x Hab<sup>c.contr</sup> x 3,5% x SPRC
 
-- a)   définitions des paramètres : SPRC =              Somme des potentiels de ressources de toutes les communes Hab =                 Nombre d’habitants de toutes les communes IRH<sup>c.contr</sup> =           Indice de ressources par habitant d’une commune dont ledit indice est supérieur à 100 Hab<sup>c.contr</sup> =          Nombre d’habitants d’une commune dont l’indice de ressources est supérieur à 100 N<sup>contr</sup> =                Nombre de communes dont l’indice de ressources par habitant est supérieur à 100 P<sup>contr</sup> =                Paramètre déterminant la progressivité exponentielle du barème
-- b)   valeur P<sup>contr</sup> :
+divisé par :
 
-Pour un taux de progression P<sup>contr</sup> donné, la valeur maximale de l’indice de ressources IRH<sup>c.contr</sup> sera égale à la division de : N ∑              [ (IRH<sup>c.contr</sup> - 100)<sup>1+ Pcontr</sup> x Hab<sup>c.contr</sup> ] Ncontr = 1
+N ∑                   [(IRH<sup>c.contr</sup> – 100)<sup>1 + Pcontr</sup> x Hab<sup>c.contr</sup>] N<sup>contr = 1</sup>
+
+étant entendu que :
+
+- a)  définitions des paramètres : SPRC =              Somme des potentiels de ressources de toutes les communes Hab =                 Nombre d’habitants de toutes les communes IRH<sup>c.contr</sup> =           Indice de ressources par habitant d’une commune dont ledit indice est supérieur à 100 Hab<sup>c.contr</sup> =          Nombre d’habitants d’une commune dont l’indice de ressources est supérieur à 100 N<sup>contr</sup> =                Nombre de communes dont l’indice de ressources par habitant est supérieur à 100 P<sup>contr</sup> =                Paramètre déterminant la progressivité exponentielle du barème
+- b)  valeur P<sup>contr</sup> :
+
+Pour un taux de progression P<sup>contr</sup> donné, la valeur maximale de l’indice de ressources IRH<sup>c.contr</sup> sera égale à la division de :
+
+N ∑              [(IRH<sup>c.contr</sup> – 100)<sup>1 + Pcontr</sup> x Hab<sup>c.contr</sup>] N<sup>contr = 1</sup>
 
 par :
 
-Hab x (1+ P<sup>contr</sup>) x 2% x 100
+Hab x (1 + P<sup>contr</sup>) x 3,5% x 100
 
 le tout élevé à la puissance :
 
@@ -326,50 +381,39 @@ le tout élevé à la puissance :
 
 le tout diminué de 100.
 
-Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de P<sup>contr</sup> pour laquelle
+Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de P<sup>contr</sup> pour laquelle IRH<sup>c.contr max</sup> = IRH<sup>c.contr</sup> de la commune ayant l’indice de ressources par habitant le plus élevé
 
-IRH<sup>c.contr max</sup> = IRH<sup>c.contr</sup> de la commune ayant l’indice de ressources par habitant le plus élevé
-
-### Annexe n° 2 :[^m4] formule de calcul de l’allocation aux communes à faible potentiel de ressources (voir article 11) 
+### Annexe n° 2 :<sup>(6)</sup> formule de calcul de l’allocation aux communes à faible potentiel de ressources (voir article 11) 
 
 L’allocation à une commune dont l’indice de ressource par habitant est inférieur à 100 est égale à :
 
-(100 - IRH<sup>c.bénéf</sup>)<sup>1+ Pbénéf</sup> x Hab<sup>c.bénéf</sup> x 2% x SPRC divisé par : M ∑            [ (100 - IRH<sup>c.bénéf</sup>)<sup>1+ Pbénéf</sup> x Hab<sup>c.bénéf</sup> ] Mbénéf = 1
+(100 – IRH<sup>c.bénéf</sup>)<sup>1 + Pbénéf</sup> x Hab<sup>c.bénéf</sup> x 3,5% x SPRC
+
+divisé par :
+
+M ∑              [(100 – IRH<sup>c.bénéf</sup>)<sup>1 + Pbénéf</sup> x Hab<sup>c.bénéf</sup>] M<sup>bénéf = 1</sup>
 
 étant entendu que :
 
-- a)   définitions des paramètres : SPRC =              Somme des potentiels de ressources de toutes les communes Hab =                 Nombre d’habitants de toutes les communes IRH<sup>c.bénéf</sup> =          Indice de ressources par habitant d’une commune dont ledit indice est inférieur à 100 Hab<sup>c.bénéf</sup> =          Nombre d’habitants d’une commune dont l’indice de ressources est inférieur à 100 M<sup>bénéf</sup> =               Nombre de communes dont l’indice de ressources est inférieur à 100 P<sup>bénéf</sup> =               Paramètre déterminant la progressivité exponentielle du barème
-- b)   valeur P<sup>bénéf</sup> :
+- a)  définitions des paramètres : SPRC =              Somme des potentiels de ressources de toutes les communes Hab =                 Nombre d’habitants de toutes les communes IRH<sup>c.bénéf</sup> =          Indice de ressources par habitant d’une commune dont ledit indice est inférieur à 100 Hab<sup>c.bénéf</sup> =          Nombre d’habitants d’une commune dont l’indice de ressources est inférieur à 100 M<sup>bénéf</sup> =               Nombre de communes dont l’indice de ressources par habitant est inférieur à 100 P<sup>bénéf</sup> =               Paramètre déterminant la progressivité exponentielle du barème
+- b)  valeur P<sup>bénéf</sup> :
 
-Pour un taux de progression P<sup>bénéf</sup> donné, la valeur minimale de l’indice de ressources IRH<sup>c.bénéf</sup> sera égale à la division de : M ∑              [ (100 - IRH<sup>c.bénéf</sup>)<sup>1+ Pbénéf</sup> x Hab<sup>c.bénéf</sup> ] Mbénéf = 1
+Pour un taux de progression P<sup>bénéf</sup> donné, la valeur minimale de l’indice de ressources IRH<sup>c.bénéf</sup> sera égale à la division de :
+
+M ∑              [(100 – IRH<sup>c.bénéf</sup>)<sup>1 + Pbénéf</sup> x Hab<sup>c.bénéf</sup>] M<sup>bénéf</sup> = 1
 
 par :
 
-Hab x (1+ P<sup>bénéf</sup>) x 2% x 100
+Hab x (1 + P<sup>bénéf</sup>) x 3,5% x 100
 
 le tout élevé à la puissance :
 
 1 / P<sup>bénéf</sup>
 
-le tout venant diminuer le montant de 100. Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de P<sup>bénéf</sup> pour laquelle
+le tout venant diminuer le montant de 100.
 
-IRH<sup>c.bénéf min</sup> = IRH<sup>c.bénéf</sup> de la commune ayant l’indice de ressources par habitant le plus faible
+Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de P<sup>bénéf</sup> pour laquelle IRH<sup>c.bénéf min</sup> = IRH<sup>c.bénéf</sup> de la commune ayant l’indice de ressources par habitant le plus faible
 
-Date Entrée en RSG                             Intitulé d'adoption vigueur
+### Date Entrée en RSG Intitulé d'adoption vigueur B 6 08 L sur le renforcement de la 03.04.2009 26.11.2009 péréquation financière intercommunale et le développement de l'intercommunalité 
 
-03.04.2009 26.11.2009 B 6 08        L sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité Modifications : 01.01.2011 01.01.2011 1.  n.t. : rectification selon 7C/1, B 2 05 (32 (note), 32)
-
-| 2.  n.t. : rectification selon 7C/1, B 2 05 (2/a 4°, | 03.09.2012 | 03.09.2012 |
-|---|---|---|
-
-chap. IV du titre II, 20 (note), 20/1, 20/2)
-
-| 3.  n. : 27/1c | 23.09.2016 | 19.11.2016 |
-|---|---|---|
-| 4.  n. : 36/2; n.t. : 5/1, 13, annexe 1, annexe 2 | 22.09.2017 | 31.12.2017 |
-| 5.  n.t. : 20/2 | 12.09.2019 | 01.01.2020 |
-
-[^m2]: 2. n.t. : rectification selon 7C/1, B 2 05 (2/a 4°, (03.09.2012, 03.09.2012)
-[^m3]: 3. n. : 27/1c (23.09.2016, 19.11.2016)
-[^m4]: 4. n. : 36/2; n.t. : 5/1, 13, annexe 1, annexe 2 (22.09.2017, 31.12.2017)
-[^m5]: 5. n.t. : 20/2 (12.09.2019, 01.01.2020)
+Modifications : 1. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (32 (note), 32) 2. n.t. : rectification selon 7C/1, B 2 05 03.09.2012 03.09.2012 (2/a 4°, chap. IV du titre II, 20 (note), 20/1, 20/2) 3. n. : 27/1c 23.09.2016 19.11.2016 4. n. : 36/2; n.t. : 5/1, 13, annexe 1, annexe 22.09.2017 31.12.2017 2 5. n.t. : 20/2 12.09.2019 01.01.2020 6. n. : 1/d, 2/a 5°, (d. : 18/2 >> 18/3) 18/2, 27.01.2023 25.03.2023 chap. IVA du titre II, 20A, 20B, 20C, 22/3, (d. : 26/2 >> 26/3) 26/2, 36/3, 36/4, 36/5, 36/6, 36/7, 36/8; n.t. : 5/1, 13, 30/2, 30/3, annexe 1, annexe 2
