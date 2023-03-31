@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [916.161](916.161%20Ordonnance%20sur%20la%20mise%20en%20circulation%20des%20produits%20phytosanitaires%20%28Ordonnance%20sur%20les%20produits%E2%80%A6.md) | Ordonnance du 12 mai 2010 sur la mise en circulation des produits phytosanitaires (Ordonnance sur les produits phytosanitaires, OPPh) | OPPh | 2011-07-01 | 2023-01-18 ([RO 2023 17](https://fedlex.data.admin.ch/eli/oc/2023/17)) |
+| [916.161](916.161%20Ordonnance%20sur%20la%20mise%20en%20circulation%20des%20produits%20phytosanitaires%20%28Ordonnance%20sur%20les%20produits%E2%80%A6.md) | Ordonnance du 12 mai 2010 sur la mise en circulation des produits phytosanitaires (Ordonnance sur les produits phytosanitaires, OPPh) | OPPh | 2011-07-01 | 2023-04-01 ([RO 2022 162](https://fedlex.data.admin.ch/eli/oc/2022/162)) |
