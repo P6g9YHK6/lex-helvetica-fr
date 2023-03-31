@@ -3,8 +3,8 @@ sr: "531"
 title: "Loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
-version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20221001/fr"
-version_date: "2022-10-01"
+version_eli: "https://fedlex.data.admin.ch/eli/cc/2017/308/20230401/fr"
+version_date: "2023-04-01"
 type: "Loi fédérale"
 adopted: "2016-06-17"
 in_force_since: "2017-06-01"
@@ -15,7 +15,7 @@ source_format: "xml"
 
 (Loi sur l’approvisionnement du pays, LAP)
 
-du 17 juin 2016 (État le 1<sup>er</sup> octobre 2022)
+du 17 juin 2016 (État le 1<sup>er</sup> avril 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -637,8 +637,8 @@ Le Conseil fédéral peut suspendre les dispositions suivantes:
 - 4.[^suspension_de_certaines_dispositions_d_a-8] l’art. 16, al. 1, de la loi du 24 juin 1902 sur les installations électriques[^suspension_de_certaines_dispositions_d_a-9];
 - 5.[^suspension_de_certaines_dispositions_d_a-10] les art. 7 et 8 de la loi du 13 mars 1964 sur le travail[^suspension_de_certaines_dispositions_d_a-11];
 - 6.[^suspension_de_certaines_dispositions_d_a-12] l’art. 2, al. 1, de la loi du 4 octobre 1963 sur les installations de transport par conduites[^suspension_de_certaines_dispositions_d_a-13].
-- 7.[^suspension_de_certaines_dispositions_d_a-14] les art. 31, al. 2, et 33 de la loi fédérale du 24 janvier 1991 sur la protection des eaux[^suspension_de_certaines_dispositions_d_a-15];
-- 8.[^suspension_de_certaines_dispositions_d_a-16] l’art. 9, al. 1, let. a et b, de la loi fédérale du 21 juin 1991 sur la pêche[^suspension_de_certaines_dispositions_d_a-17].
+- 7.[^suspension_de_certaines_dispositions_d_a-14] …
+- 8.[^suspension_de_certaines_dispositions_d_a-15] …
 
 [^suspension_de_certaines_dispositions_d_a-1]: [RS **741.01**](https://fedlex.data.admin.ch/eli/cc/1959/679_705_685)
 [^suspension_de_certaines_dispositions_d_a-2]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 ([RO **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
@@ -653,10 +653,8 @@ Le Conseil fédéral peut suspendre les dispositions suivantes:
 [^suspension_de_certaines_dispositions_d_a-11]: [RS **822.11**](https://fedlex.data.admin.ch/eli/cc/1966/57_57_57)
 [^suspension_de_certaines_dispositions_d_a-12]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 ([RO **2022** 528](https://fedlex.data.admin.ch/eli/oc/2022/528)).
 [^suspension_de_certaines_dispositions_d_a-13]: [RS **746.1**](https://fedlex.data.admin.ch/eli/cc/1964/99_95_95)
-[^suspension_de_certaines_dispositions_d_a-14]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1<sup>er</sup> oct. 2022 au 30 avr. 2023 ([RO **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)).
-[^suspension_de_certaines_dispositions_d_a-15]: [RS **814.20**](https://fedlex.data.admin.ch/eli/cc/1992/1860_1860_1860)
-[^suspension_de_certaines_dispositions_d_a-16]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1<sup>er</sup> oct. 2022 au 30 avr. 2023 ([RO **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)).
-[^suspension_de_certaines_dispositions_d_a-17]: [RS **923.0**](https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259)
+[^suspension_de_certaines_dispositions_d_a-14]: Introduit par le ch. I de l’O du 30 sept. 2022 ([RO **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1<sup>er</sup> avr. 2023 ([RO **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
+[^suspension_de_certaines_dispositions_d_a-15]: Introduit par le ch. I de l’O du 30 sept. 2022 ([RO **2022** 546](https://fedlex.data.admin.ch/eli/oc/2022/546)). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1<sup>er</sup> avr. 2023 ([RO **2023** 151](https://fedlex.data.admin.ch/eli/oc/2023/151)).
 
 ## Annexe 2
 
