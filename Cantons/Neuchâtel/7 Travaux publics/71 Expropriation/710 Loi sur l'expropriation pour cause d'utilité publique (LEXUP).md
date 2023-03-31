@@ -4,7 +4,7 @@ nr: "710"
 title: "Loi sur l'expropriation pour cause d'utilité publique"
 short: "LEXUP"
 link: "https://www.lexfind.ch/fe/de/tol/10209"
-version_date: "2019-11-01"
+version_date: "2023-04-01"
 type: "Loi"
 in_force_since: "1997-01-01"
 source_format: "pdf"
@@ -235,8 +235,6 @@ agrandissements peu importants d'ouvrages existants ou par l'entretien ou l'expl
 
 [^art_20-1]: Nouvelle teneur selon L du 24 juin 1992 (RLN XVI 496)
 
-### Dossier d'enquête
-
 #### Art. 21 <a id="art-21"></a>
 
 <sup>1</sup> En plus du but et de l'objet de sa demande, l'expropriant doit indiquer son adresse, les immeubles et droits immobiliers de nature réelle ou personnelle atteints par l'expropriation, ainsi que les surfaces à exproprier.
@@ -296,8 +294,6 @@ L'opposition doit être motivée et adressée en deux exemplaires à la commune 
 <sup>1</sup> Sitôt l'enquête terminée, le Conseil communal atteste la période de mise à l'enquête et vise tous les documents déposés.
 
 <sup>2</sup> Il indique la date du dépôt des oppositions si elles n'ont pas été envoyées par courrier postal.
-
-### Transmission du dossier
 
 #### Art. 28[^art_28-1] <a id="art-28"></a>
 
@@ -807,12 +803,7 @@ L'expropriant peut renoncer à l'expropriation, sauf en cas de prise de possessi
 
 ###### Art. 84 <a id="art-84"></a>
 
-<sup>1</sup> L'expropriant supporte tous les frais de procédure et il est tenu
-
-| d'indemniser | les | intéressés | pour | le | dommage matériel | causé | par |
-|---|---|---|---|---|---|---|---|
-
-l'expropriation et les frais justifiés qui en sont résultés.
+<sup>1</sup> L'expropriant supporte tous les frais de procédure et il est tenu d'indemniser les intéressés pour le dommage matériel causé par l'expropriation et les frais justifiés qui en sont résultés.
 
 <sup>2</sup> En cas de contestation, le président de la commission statue.
 
@@ -896,9 +887,7 @@ Les contestations relatives au droit de rétrocession sont soumises à la commis
 
 ## Chapitre 7 Expropriation matérielle 
 
-### Disposition générale
-
-#### Art. 94 <a id="art-94"></a>
+### Art. 94 <a id="art-94"></a>
 
 Les dispositions de la présente loi sont applicables à l'expropriation matérielle, sous réserve de celles qui suivent.
 
@@ -965,8 +954,6 @@ Le droit de demander une indemnité se prescrit par cinq ans dès le jour où la
 <sup>1</sup> La commission instruit la cause et, d'office ou à la demande des parties, ordonne toute opération lui paraissant nécessaire à la constatation des faits, telle qu'une expertise ou l'audition de témoins.
 
 <sup>2</sup> Il est suivi à la procédure nonobstant l'absence des parties.
-
-### Contenu de la décision
 
 #### Art. 102 <a id="art-102"></a>
 
@@ -1037,9 +1024,11 @@ L'indemnité versée à la suite d'une expropriation matérielle peut faire l'ob
 
 #### Art. 109[^art_109-1] <a id="art-109"></a>
 
-Sous réserve de dispositions contraires, la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979[^art_109-2], est applicable.
+<sup>1</sup> Sous réserve de dispositions contraires, la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979[^art_109-2], est applicable.
 
-[^art_109-1]: Teneur selon L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1er janvier 2011
+<sup>2</sup> Sous réserve de dispositions contraires, les dispositions relatives à l’action de droit administratif s’appliquent en matière d’expropriation matérielle.
+
+[^art_109-1]: Teneur selon L du 2 novembre 2010 (FO 2010 N°45) avec effet au 1er janvier 2011 et L du 24 janvier 2023 (FO 2023 N° 6) avec effet au 1er avril 2023 
 [^art_109-2]: RSN 152.130
 
 ### Recours
@@ -1092,7 +1081,9 @@ La présente loi est soumise au référendum facultatif.
 
 #### Art. 117 <a id="art-117"></a>
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la présente loi dont il fixe la date d'entrée en vigueur. Loi promulguée par le Conseil d'Etat le 1<sup>er</sup> avril 1987.
+Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la présente loi dont il fixe la date d'entrée en vigueur.
+
+Loi promulguée par le Conseil d'Etat le 1<sup>er</sup> avril 1987.
 
 L'entrée en vigueur est fixée avec effet au 1<sup>er</sup> avril 1987.
 
