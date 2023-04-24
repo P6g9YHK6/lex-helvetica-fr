@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 41](https://img.shields.io/badge/Actes-41-A3261F)
+![Actes: 42](https://img.shields.io/badge/Actes-42-A3261F)
 
 ## Actes
 
@@ -44,6 +44,7 @@
 | [0.822.727.0](0.822.727.0%20Convention%20n%C2%B0%20170%20de%20l%E2%80%99Organisation%20Internationale%20du%20Travail%20sur%20les%20produits%20chimiques%E2%80%A6%20%281990%29.md) | Convention n° 170 de l’Organisation Internationale du Travail du 6 juin 1990 sur les produits chimiques au travail |  | 2023-04-25 | 2023-04-25 ([RO 2023 434](https://fedlex.data.admin.ch/eli/oc/2023/434)) |
 | [0.822.727.2](0.822.727.2%20Convention%20no%20172%20concernant%20les%20conditions%20de%20travail%20dans%20les%20h%C3%B4tels%2C%20restaurants%E2%80%A6%20%281991%29.md) | Convention n<sup>o</sup> 172 du 25 juin 1991 concernant les conditions de travail dans les hôtels, restaurants et établissements similaires |  | 1995-02-15 | 2019-06-14 ([RO 1995 4206](https://fedlex.data.admin.ch/eli/oc/1995/4206_4206_4206)) |
 | [0.822.727.3](0.822.727.3%20Convention%20no%20173%20concernant%20la%20protection%20des%20cr%C3%A9ances%20des%20travailleurs%20en%20cas%20d%27insolvabilit%C3%A9%E2%80%A6%20%281992%29.md) | Convention n<sup>o</sup> 173 du 25 juin 1992 concernant la protection des créances des travailleurs en cas d'insolvabilité de leur employeur |  | 1996-06-16 | 2012-10-24 ([RO 1996 2223](https://fedlex.data.admin.ch/eli/oc/1996/2223_2223_2223)) |
+| [0.822.727.4](0.822.727.4%20Convention%20n%C2%B0%20174%20de%20l%E2%80%99Organisation%20International%20du%20Travail%20sur%20la%20pr%C3%A9vention%20des%20accidents%E2%80%A6%20%281993%29.md) | Convention n° 174 de l’Organisation International du Travail du 2 juin 1993 sur la prévention des accidents industriels majeurs |  | 2023-04-25 | 2023-04-25 ([RO 2023 436](https://fedlex.data.admin.ch/eli/oc/2023/436)) |
 | [0.822.728.2](0.822.728.2%20Convention%20no%20182%20concernant%20l%27interdiction%20des%20pires%20formes%20de%20travail%20des%20enfants%20et%20l%27action%E2%80%A6%20%281999%29.md) | Convention n<sup>o</sup> 182 du 17 juin 1999 concernant l'interdiction des pires formes de travail des enfants et l'action immédiate en vue de leur élimination |  | 2001-06-28 | 2019-10-29 ([RO 2003 926](https://fedlex.data.admin.ch/eli/oc/2003/167)) |
 | [0.822.728.3](0.822.728.3%20Convention%20no%20183%20sur%20la%20protection%20de%20la%20maternit%C3%A9%2C%202000%20%282000%29.md) | Convention n<sup>o</sup> 183 du 15 juin 2000 sur la protection de la maternité, 2000 |  | 2015-06-04 | 2020-05-13 ([RO 2015 1231](https://fedlex.data.admin.ch/eli/oc/2015/250)) |
 | [0.822.728.9](0.822.728.9%20Convention%20no%20189%20concernant%20le%20travail%20d%C3%A9cent%20des%20travailleuses%20et%20travailleurs%E2%80%A6%20%28avec%20recommandation%29.md) | Convention n<sup>o</sup> 189 du 16 juin 2011 concernant le travail décent des travailleuses et travailleurs domestiques (avec recommandation) |  | 2015-11-12 | 2020-10-05 ([RO 2015 4073](https://fedlex.data.admin.ch/eli/oc/2015/685)) |
