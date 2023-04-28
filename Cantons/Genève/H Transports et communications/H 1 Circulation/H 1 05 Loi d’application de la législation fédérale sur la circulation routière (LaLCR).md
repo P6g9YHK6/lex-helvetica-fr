@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2023-02-28"
+version_date: "2023-04-29"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -154,9 +154,9 @@ La signalisation routière placée pour des tiers, en particulier les indicateur
 
 <sup>2</sup> Le département fixe les conditions d’octroi de la concession et sa durée.
 
-##### Art. 8B<sup>(28)</sup> Véhicules de police <a id="art-8b"></a>
+##### Art. 8B<sup>(46)</sup> Véhicules de police <a id="art-8b"></a>
 
-Les véhicules sérigraphiés de la police cantonale, des polices municipales, de l’Office fédéral de la douane et de la sécurité des frontières<sup>(45)</sup> et de la police des transports sont autorisés à utiliser les voies réservées aux bus.
+Les véhicules sérigraphiés ou banalisés de la police cantonale, des polices municipales, de l’Office fédéral de la douane et de la sécurité des frontières et de la police des transports sont autorisés à utiliser les voies réservées aux bus.
 
 ##### Art. 8C<sup>(28)</sup> Véhicules des services du feu <a id="art-8c"></a>
 
@@ -181,6 +181,10 @@ Les véhicules mentionnés aux articles 8B à 8D de la présente loi, annoncés 
 ##### Art. 8H<sup>(43)</sup> Convoyage et transport de détenus <a id="art-8h"></a>
 
 Les véhicules convoyant ou transportant des détenus sont autorisés à utiliser les voies réservées aux bus, à condition qu’ils transportent effectivement une ou plusieurs personnes détenues.
+
+##### Art. 8I<sup>(46)</sup> Véhicules de service des TPG <a id="art-8i"></a>
+
+Les véhicules de service des Transports publics genevois (TPG) et de leurs sous-traitants sont autorisés à utiliser les voies réservées aux bus pour toutes interventions en vue de la maintenance et de la bonne exploitation du réseau de transports publics.
 
 ## Chapitre III Conducteurs et véhicules
 
@@ -373,3 +377,4 @@ Modifications et commentaire :
 | 43. n. : 8H | 28.01.2022 26.03.2022 |
 | 44. n.t. : rectification selon 7C/1, B 2 05 (6B) | 15.11.2022 15.11.2022 |
 | 45. n.t. : rectification selon 7C/1, B 2 05 (8B) | 28.02.2023 28.02.2023 |
+| 46. n. : 8I; n.t. : 8B | 03.03.2023 29.04.2023 |
