@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2023-03-25"
+version_date: "2023-04-29"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -429,7 +429,7 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 <sup>1</sup> Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée par un patient ou un résidant, si les conditions suivantes sont remplies :
 
-- a)  le patient ou le résidant : 1°  est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider, 2°  souffre d’une maladie ou de séquelles d’accident, graves et incurables;
+- a)  le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider, 2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
 - b)  des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résidant.
 
 <sup>2</sup> Le médecin directement en charge du patient hospitalisé ou le médecin-traitant du résidant en EMS peut, en cas de doute sur les conditions énoncées à l’alinéa 1, solliciter l’avis d’un autre médecin autorisé à pratiquer dans le canton de Genève ou, si une telle commission existe, l’avis d’une commission d’évaluation interne à l’établissement ou représentative des établissements. Les mêmes prérogatives peuvent aussi être exercées par le médecin responsable de l’établissement.
@@ -696,9 +696,13 @@ La présente loi distingue les professionnels de la santé :
 
 <sup>1</sup> Une personne n’a le droit de pratiquer une profession de la santé que si elle est au bénéfice d’une autorisation de pratiquer délivrée par le département ou a suivi le processus d’annonce prévu par la loi fédérale sur les professions médicales universitaires, du 23 juin 2006 (ci-après : la loi fédérale sur les professions médicales).
 
-<sup>2</sup> Le département peut renoncer à délivrer une autorisation de pratiquer aux professions médicales universitaires s'exerçant sous la surveillance professionnelle d'un professionnel de la santé autorisé à pratiquer la même discipline et qui suivent une formation postgrade.
+<sup>2</sup> Le département peut renoncer à délivrer une autorisation de pratiquer aux professions médicales universitaires s’exerçant sous la surveillance professionnelle d’une professionnelle ou d’un professionnel de la santé autorisé à pratiquer la même discipline et qui suivent une formation postgrade.<sup>(33)</sup>
 
-<sup>3</sup> En vertu de la loi fédérale portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, du 14 décembre 2012, les professionnels de santé ayant acquis leurs qualifications à l’étranger et désirant fournir des prestations en Suisse pour une période maximale de 90 jours civils doivent s’annoncer.
+<sup>3</sup> Le département peut renoncer à délivrer une autorisation de pratiquer aux autres professions de la santé s’exerçant sous la surveillance professionnelle d’un pair ou d’une supérieure ou d’un supérieur hiérarchique. Dans ce cas, il appartient à l’employeuse ou à l’employeur de s’assurer que la professionnelle ou le professionnel concerné est titulaire des diplômes nécessaires. Les professions concernées sont désignées par voie de directive.<sup>(33)</sup>
+
+<sup>4</sup> Le département délivre une autorisation de pratiquer aux assistantes et assistants en soin et santé communautaire, ainsi qu’aux assistantes et assistants médicaux au bénéfice d’un certificat fédéral de capacité.<sup>(33)</sup>
+
+<sup>5</sup> En vertu de la loi fédérale portant sur l’obligation des prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des professions réglementées et sur la vérification de ces qualifications, du 14 décembre 2012, les professionnelles ou professionnels de santé ayant acquis leurs qualifications à l’étranger et désirant fournir des prestations en Suisse pour une période maximale de 90 jours civils doivent s’annoncer.<sup>(33)</sup>
 
 #### Art. 74<sup>(28)</sup> Autorisation de pratiquer <a id="art-74"></a>
 
@@ -751,8 +755,6 @@ En plus de la présente loi, les dispositions de la loi fédérale sur les profe
 <sup>1</sup> Les devoirs professionnels cités à l'article 27 de la loi fédérale sur les professions de la psychologie s'appliquent aux professionnels exerçant sous leur propre responsabilité professionnelle et sous surveillance professionnelle au sens de l'article 72 de la présente loi.
 
 <sup>2</sup> Les professionnels de la santé exerçant sous leur propre responsabilité professionnelle doivent être couverts par une assurance-responsabilité civile professionnelle.
-
-#### Art. 80A<sup>(28)</sup> <a id="art-80a"></a>
 
 ### Section 5<sup>(28)</sup> Autres professions de la santé
 
@@ -931,7 +933,7 @@ Le Conseil d’Etat règle les modalités de la formation continue en concertati
 
 <sup>4</sup> Le Conseil d'Etat définit, selon la nature des prestations offertes, pour chaque catégorie d'institution, les conditions spécifiques d'octroi de l'autorisation d'exploitation qui visent notamment l'aménagement des locaux, l'effectif et la qualification du personnel, ainsi que les exigences à l'égard du ou des répondants. Il peut charger le département de régler le détail de cette matière.
 
-<sup>5</sup> L'autorisation d'exploitation relative aux établissements médico-sociaux mentionnés par l'article 100, alinéa 2, lettre b, est accordée par l'autorité compétente en vertu de la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009, sur la base du préavis du département attestant du respect des exigences découlant de la présente loi.<sup>(5)</sup>
+<sup>5</sup> L’autorisation d’exploitation relative aux établissements médico-sociaux est accordée par l’autorité compétente en vertu de la loi sur la gestion des établissements pour personnes âgées, du 4 décembre 2009, sur la base du préavis du département attestant du respect des exigences découlant de la présente loi.<sup>(33)</sup>
 
 ### Art. 102 Autorisation d’assistance pharmaceutique <a id="art-102"></a>
 
@@ -979,9 +981,9 @@ Le département s’assure que les conditions d’octroi de l’autorisation d�
 
 <sup>6</sup> Elles peuvent être appelées, compte tenu de leur mission et de leurs dimensions, à participer aux mesures cantonales d’intervention dans des situations exceptionnelles.
 
-### Art. 108 Publicité <a id="art-108"></a>
+### Art. 108<sup>(33)</sup> Publicité <a id="art-108"></a>
 
-Les dispositions de l’article 89 concernant la publicité s’appliquent par analogie aux institutions de santé.
+Les dispositions de l’article 87 concernant la publicité s’appliquent par analogie aux institutions de santé.
 
 ### Art. 109 Etablissements publics <a id="art-109"></a>
 
@@ -1041,9 +1043,9 @@ Le département est compétent pour délivrer les autorisations de vente par cor
 
 <sup>4</sup> La remise des médicaments rangés par l’Institut suisse des produits thérapeutiques dans la catégorie des médicaments en vente libre n’est pas soumise à autorisation.
 
-### Art. 117 Publicité <a id="art-117"></a>
+### Art. 117<sup>(33)</sup> Publicité <a id="art-117"></a>
 
-Les dispositions de l’article 89 concernant la publicité s’appliquent par analogie au titulaire d’une autorisation de commerce de détail.
+Les dispositions de l’article 87 concernant la publicité s’appliquent par analogie à la ou au titulaire d’une autorisation de commerce de détail.
 
 ### Art. 118 Stockage du sang et des produits sanguins <a id="art-118"></a>
 
@@ -1067,9 +1069,9 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 
 <sup>2</sup> Elle a notamment les attributions suivantes :
 
-- a)  ordonner en particulier : 1°  les enquêtes épidémiologiques, 2°  la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé,
+- a)  ordonner en particulier : 1° les enquêtes épidémiologiques, 2° la surveillance médicale, le traitement, la quarantaine, l’isolement, le transfert des malades dans une institution de santé,
 
-3°  les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
+3° les mesures nécessaires pour empêcher la propagation de maladies transmissibles dans la population ou des groupes de personnes;
 
 - b)  participer à l’exploitation du réseau de laboratoires régionaux en collaboration avec les départements concernés.
 
@@ -1105,6 +1107,18 @@ Les mesures et sanctions administratives prévues aux articles 126 et suivants s
 - d)  le Conseil d’Etat prend des mesures pour limiter l’impact environnemental des masques jetables et sensibilise à la bonne élimination des masques usagés; toute personne qui abandonne un masque utilisé dans l’espace public est passible de l’amende (art. 11C de la loi pénale genevoise, du 17 novembre 2006);
 - e)  quiconque emploie une personne astreinte à l’obligation de porter un masque est tenu de lui fournir gratuitement les masques nécessaires à l’accomplissement de son travail;
 - f)   le Conseil d’Etat pourvoit à la distribution régulière de masques aux bénéficiaires de prestations sociales (aide sociale, PC, bourses d’études, avances de pensions alimentaires, etc.); si une protection équivalente est possible avec des masques lavables, un nombre suffisant leur en est fourni en lieu et place.
+
+### Art. 122B<sup>(34)</sup> Base de données en cas de maladie présentant un risque sanitaire pour la population <a id="art-122b"></a>
+
+<sup>1</sup> Si le canton engage une campagne de vaccination contre une maladie contagieuse présentant un risque sanitaire pour la population, ou déclare une vaccination obligatoire au sens de l’article 22 de la loi fédérale sur les épidémies, la direction générale de la santé est habilitée à constituer un fichier et à traiter les données administratives et vaccinales des personnes vaccinées, dans la mesure nécessaire à la mise en œuvre des exigences du droit fédéral en matière de lutte contre les épidémies.
+
+<sup>2</sup> Les données personnelles sensibles, au sens de l’article 35, alinéa 2, de la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, traitées dans ce cadre sont limitées à celles permettant de connaître le statut vaccinal d’une personne relatif à la maladie concernée.
+
+<sup>3</sup> Les données personnelles sont conservées par l’Etat dans un registre auquel seuls la ou le médecin cantonal, ainsi que les personnes désignées à cet effet, ont accès, dans les limites de l’alinéa 1 du présent article.
+
+<sup>4</sup> Ces données sont détruites ou anonymisées lorsque la fin de l’épidémie a été décrétée par l’autorité sanitaire, sous réserve qu’elles ne doivent être conservées plus longtemps en vertu d’une base légale.
+
+<sup>5</sup> Les données anonymisées peuvent être utilisées à des fins statistiques ou de recherche, dans le respect des règles applicables.
 
 ### Art. 123 Contrôle des stupéfiants et lutte contre leur abus <a id="art-123"></a>
 
@@ -1163,13 +1177,13 @@ Les mesures et sanctions administratives sont applicables en cas de violation de
 
 <sup>4</sup> Les coûts de ces mesures sont à la charge des personnes responsables. La loi fédérale sur les épidémies est réservée.<sup>(23)</sup>
 
-#### Art. 127<sup>(4)</sup> Sanctions administratives – Dispositions générales Professionnels de la santé  <a id="art-127"></a>
+#### Art. 127<sup>(4)</sup> Sanctions administratives – Dispositions générales Professionnelles et professionnels de la santé  <a id="art-127"></a>
 
-<sup>1</sup> Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des professionnels de la santé sont les suivantes :<sup>(15)</sup> a)  la commission de surveillance, le médecin cantonal ou le pharmacien cantonal, s’agissant des avertissements, des blâmes et des amendes jusqu’à 20 000 francs;<sup>(22)</sup>
+<sup>1</sup> Les autorités compétentes pour prononcer des sanctions administratives à l’encontre des professionnelles ou des professionnels de la santé sont les suivantes :<sup>(33)</sup> a)  la commission de surveillance, le médecin cantonal ou le pharmacien cantonal, s’agissant des avertissements, des blâmes et des amendes jusqu’à 20 000 francs;<sup>(22)</sup>
 
 - b)  le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre temporaire, pour 6 ans au plus;
 - c)  le département, s’agissant de l’interdiction de pratiquer une profession de la santé, à titre définitif, pour tout ou partie du champ d’activité;
-- d)  le département, s’agissant de l’interdiction d’exercer une profession médicale universitaire sous la surveillance professionnelle d’un professionnel de la santé.<sup>(21)</sup>
+- d)  le département, s’agissant de l’interdiction d’exercer une profession médicale universitaire sous la surveillance professionnelle d’une professionnelle ou d’un professionnel de la santé ou une profession de la santé sous la surveillance professionnelle d’un pair ou d’une supérieure ou d’un supérieur hiérarchique.<sup>(33)</sup>
 
 <sup>2</sup> En cas de violation de l’obligation de suivre une formation continue telle que prévue à l’article 86, seules peuvent être prononcées les sanctions visées à l’alinéa 1, lettre a.<sup>(22)</sup>
 
@@ -1208,7 +1222,7 @@ Les mesures et sanctions administratives sont applicables en cas de violation de
 
 #### Art. 128A<sup>(21)</sup> Sanctions administratives – Interdiction d’exercer <a id="art-128a"></a>
 
-<sup>1</sup> L’exercice d’une profession médicale universitaire sous la surveillance professionnelle d’un professionnel de la santé peut être interdit en cas de violation grave des devoirs professionnels ou d’infractions répétées.
+<sup>1</sup> L’exercice d’une profession de la santé sous surveillance professionnelle au sens de l’article 73, alinéas 2 et 3, peut être limité ou interdit en cas de violation grave des devoirs professionnels ou d’infractions répétées.<sup>(33)</sup>
 
 <sup>2</sup> L’interdiction d’exercer peut être prononcée pour une durée déterminée ou indéterminée.
 
@@ -1281,9 +1295,9 @@ Les dispositions prévues à l’article 46 de la loi fédérale sur les profess
 
 - b)  aura imposé des mesures de contrainte à un patient en violation grave des exigences de l’article 50;
 - c)  aura induit en erreur des tiers de bonne foi sur sa formation, ses compétences et sur ses activités dans le domaine des soins;
-- d)  aura, sans droit, prodigué des soins qui relèvent d’une profession soumise à la loi au sens de l’article 71, alinéa 2;
+- d)  aura, sans droit, prodigué des soins qui relèvent d’une profession soumise à la loi au sens de l’article 71, alinéa 3;<sup>(33)</sup>
 - e)  aura, sans droit, pratiqué une profession de la santé;
-- f)   aura contrevenu aux dispositions relatives à la publicité prévues aux articles 27, alinéa 2, 89, 99, alinéa 3, 108 et 117;
+- f)   aura contrevenu aux dispositions relatives à la publicité prévues aux articles 27, alinéa 2, 87, 99, alinéa 3, 108 et 117;<sup>(33)</sup>
 - g)  aura, sans droit, modifié ou détruit tout ou partie d’un dossier de patient dans le but d’empêcher ce dernier de faire valoir ses droits;
 - h)  sans droit, n’aura pas respecté le secret professionnel au sens de la présente loi;
 - i)   aura, sans droit, exploité une institution de santé;
@@ -1373,3 +1387,5 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 | 30. n. : 122A | 18.03.2022 14.05.2022 |
 | 31. n. : (d. : 121/3-5 >> 121/4-6) 121/3 | 23.09.2022 19.11.2022 |
 | 32. n.t. : 114, 116 | 27.01.2023 25.03.2023 |
+| 33. n. : (d. : 73/3 >> 73/5) 73/3, 73/4; n.t. : 73/2, 73/5, 101/5, 108, 117, 127/1 phr. 1, 127/1d, 128A/1, 134/1d, 134/1f | 02.03.2023 29.04.2023 |
+| 34. n. : 122B | 02.03.2023 29.04.2023 |
