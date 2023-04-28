@@ -4,7 +4,7 @@ nr: "H 1 05"
 title: "Loi d’application de la législation fédérale sur la circulation routière"
 short: "LaLCR"
 link: "https://www.lexfind.ch/fe/de/tol/31285"
-version_date: "2023-02-28"
+version_date: "2023-04-29"
 type: "Loi"
 in_force_since: "2003-10-25"
 source_format: "pdf"
@@ -150,9 +150,9 @@ La signalisation routière placée pour des tiers, en particulier les indicateur
 
 <sup>2</sup> Le département fixe les conditions d’octroi de la concession et sa durée.
 
-### Art. 8B<sup>(28)</sup> Véhicules de police <a id="art-8b"></a>
+### Art. 8B<sup>(46)</sup> Véhicules de police <a id="art-8b"></a>
 
-Les véhicules sérigraphiés de la police cantonale, des polices municipales, de l’Office fédéral de la douane et de la sécurité des frontières<sup>(45)</sup> et de la police des transports sont autorisés à utiliser les voies réservées aux bus.
+Les véhicules sérigraphiés ou banalisés de la police cantonale, des polices municipales, de l’Office fédéral de la douane et de la sécurité des frontières et de la police des transports sont autorisés à utiliser les voies réservées aux bus.
 
 ### Art. 8C<sup>(28)</sup> Véhicules des services du feu <a id="art-8c"></a>
 
@@ -177,6 +177,10 @@ Les véhicules mentionnés aux articles 8B à 8D de la présente loi, annoncés 
 ### Art. 8H<sup>(43)</sup> Convoyage et transport de détenus <a id="art-8h"></a>
 
 Les véhicules convoyant ou transportant des détenus sont autorisés à utiliser les voies réservées aux bus, à condition qu’ils transportent effectivement une ou plusieurs personnes détenues.
+
+### Art. 8I<sup>(46)</sup> Véhicules de service des TPG <a id="art-8i"></a>
+
+Les véhicules de service des Transports publics genevois (TPG) et de leurs sous-traitants sont autorisés à utiliser les voies réservées aux bus pour toutes interventions en vue de la maintenance et de la bonne exploitation du réseau de transports publics.
 
 ## Chapitre III Conducteurs et véhicules
 
@@ -355,4 +359,4 @@ Modifications et commentaire :
 - 30. n. : (d. : 7B/2 >> 7B/3) 7B/2; a. : 7B/3 28.01.2016 30.03.2016
 - 31. n. : 2/3 18.03.2016 01.01.2017 32. n.t. : rectification selon 7C/1, B 2 05 15.05.2016 15.05.2016 (cons., 1) 33. n.t. : 7B/2, 7C/1 05.06.2016 02.07.2016 34. n.t. : 7/2, 7/4, 7A (note), 7A/1; a. : 7/3 23.09.2016 19.11.2016 35. n.t. : rectification selon 216A/3a, B 1 01 13.10.2016 13.10.2016 (7B/2, 7B/3) 36. n. : 11A; n.t. : 11 24.02.2017 29.04.2017 37. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10/1b, 10/2, 12/1) 38. n. : 2A, 5/3, 5A, 6B, 24/2, 24/3; 21.09.2018 01.01.2019 n.t. : 2/1, 3/1, 4/1, 6;
 - a. : 2/3 39. n.t. : rectification selon 7C/1, B 2 05 (5/2, 18.02.2019 18.02.2019 9, 12/5, 17) 40. n.t. : 7B/2, 7B/4 12.09.2019 17.10.2020 41. n. : 8E, 8F; 17.01.2020 14.03.2020 n.t. : 8A;
-- a. : section 1 du chap. V (d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), 13, 14 (d. : 15-16B >> 13-16) (d. : 20-24 >> 18-22) 42. n. : 8G; n.t. : 8D, 8F 03.09.2021 06.11.2021 43. n. : 8H 28.01.2022 26.03.2022 44. n.t. : rectification selon 7C/1, B 2 05 (6B) 15.11.2022 15.11.2022 45. n.t. : rectification selon 7C/1, B 2 05 (8B) 28.02.2023 28.02.2023
+- a. : section 1 du chap. V (d. : sections 2-3 du chap. V >> sections 1-2 du chap. V), 13, 14 (d. : 15-16B >> 13-16) (d. : 20-24 >> 18-22) 42. n. : 8G; n.t. : 8D, 8F 03.09.2021 06.11.2021 43. n. : 8H 28.01.2022 26.03.2022 44. n.t. : rectification selon 7C/1, B 2 05 (6B) 15.11.2022 15.11.2022 45. n.t. : rectification selon 7C/1, B 2 05 (8B) 28.02.2023 28.02.2023 46. n. : 8I; n.t. : 8B 03.03.2023 29.04.2023
