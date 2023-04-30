@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -28,5 +28,6 @@
 | [721.3.29](721.3.29%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20sp%C3%A9ciale%20Joux%20de%20Laisse%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière spéciale Joux de Laisse, sur le territoire de la commune de Val-de-Charmey |  | 2021-01-01 | 2021-01-01 ([FR 2021_166](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7093/pdf_file)) |
 | [721.3.30](721.3.30%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Paccot-Caquerette%2C%20sur%20le%20territoire%20de%20la%20commune%E2%80%A6.md) | Ordonnance concernant la réserve forestière Paccot-Caquerette, sur le territoire de la commune de Châtel-Saint-Denis |  | 2021-01-01 | 2021-01-01 ([FR 2021_165](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7091/pdf_file)) |
 | [721.3.31](721.3.31%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20sp%C3%A9ciale%20St.%20Ursenvorschis%2C%20sur%20le%20territoire%E2%80%A6.md) | Ordonnance concernant la réserve forestière spéciale St. Ursenvorschis, sur le territoire de la commune de Planfayon |  | 2021-12-01 | 2021-12-01 ([FR 2022_004](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/7189/pdf_file)) |
+| [721.3.32](721.3.32%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20Spittel-%20und%20Ch%C3%A4nel-Gantrisch%2C%20sur%20le%20territoire%E2%80%A6.md) | Ordonnance concernant la réserve forestière Spittel- und Chänel-Gantrisch, sur le territoire de la commune de Plaffeien |  | 2023-05-01 | 2023-05-01 ([FR 2023_093](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9219/pdf_file)) |
 | [721.3.33](721.3.33%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20sp%C3%A9ciale%20Tourbi%C3%A8re%20du%20Niremont%2C%20sur%20le%20territoire%E2%80%A6.md) | Ordonnance concernant la réserve forestière spéciale Tourbière du Niremont, sur le territoire de la commune de Semsales |  | 2023-03-01 | 2023-03-01 ([FR 2023_092](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9217/pdf_file)) |
 | [721.3.34](721.3.34%20Ordonnance%20concernant%20la%20r%C3%A9serve%20foresti%C3%A8re%20sp%C3%A9ciale%20Les%20Gr%C3%A8ves%20de%20la%20Corbi%C3%A8re%2C%20sur%20le%20territoire%E2%80%A6.md) | Ordonnance concernant la réserve forestière spéciale Les Grèves de la Corbière, sur le territoire de la commune d'Estavayer |  | 2023-03-01 | 2023-03-01 ([FR 2023_091](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9215/pdf_file)) |
