@@ -15,4 +15,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [316.315.1](316.315.1%20Arr%C3%AAt%C3%A9%20relatif%20aux%20aides%20individuelles%20allou%C3%A9es%20aux%20d%C3%A9tenteurs%20d%27animaux%20de%20rente%20exer%C3%A7ant%20leur%E2%80%A6%20%28AAIGC%29.md) | Arrêté relatif aux aides individuelles allouées aux détenteurs d'animaux de rente exerçant leur activité dans les zones touchées par la présence de grands carnivores | AAIGC | 2022-06-01 | 2022-06-01 |
+| [316.315.1](316.315.1%20Arr%C3%AAt%C3%A9%20relatif%20aux%20aides%20individuelles%20allou%C3%A9es%20aux%20d%C3%A9tenteurs%20d%27animaux%20de%20rente%20exer%C3%A7ant%20leur%E2%80%A6%20%28AAIGC%29.md) | Arrêté relatif aux aides individuelles allouées aux détenteurs d'animaux de rente exerçant leur activité dans les zones touchées par la présence de grands carnivores | AAIGC | 2022-06-01 | 2023-05-01 |
