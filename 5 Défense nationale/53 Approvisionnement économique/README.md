@@ -19,4 +19,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [531](531%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27approvisionnement%20%C3%A9conomique%20du%20pays%20%28Loi%20sur%20l%27approvisionnement%20du%20pays%2C%20LAP%29.md) | Loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP) | LAP | 2017-06-01 | 2023-04-01 ([RO 2023 151](https://fedlex.data.admin.ch/eli/oc/2023/151)) |
+| [531](531%20Loi%20f%C3%A9d%C3%A9rale%20sur%20l%27approvisionnement%20%C3%A9conomique%20du%20pays%20%28Loi%20sur%20l%27approvisionnement%20du%20pays%2C%20LAP%29.md) | Loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP) | LAP | 2017-06-01 | 2023-05-01 ([RO 2022 545](https://fedlex.data.admin.ch/eli/oc/2022/545)) |
