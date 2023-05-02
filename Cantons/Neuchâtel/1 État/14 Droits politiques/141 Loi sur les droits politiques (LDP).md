@@ -4,7 +4,7 @@ nr: "141"
 title: "Loi sur les droits politiques"
 short: "LDP"
 link: "https://www.lexfind.ch/fe/de/tol/11869"
-version_date: "2023-01-01"
+version_date: "2023-05-03"
 type: "Loi"
 in_force_since: "2005-10-26"
 source_format: "pdf"
@@ -12,11 +12,7 @@ source_format: "pdf"
 
 # Loi sur les droits politiques (LDP) 
 
-Le Grand Conseil de la République et Canton de Neuchâtel,
-
-sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission législative,
-
-décrète:
+## Le Grand Conseil de la République et Canton de Neuchâtel, sur la proposition du Conseil d'Etat, du 3 novembre 1982, et de la commission législative, décrète: 
 
 ## Titre premier Dispositions générales 
 
@@ -44,7 +40,7 @@ Sont électrices et électeurs en matière cantonale, s'ils sont âgés de 18 an
 - b) les Suissesses et les Suisses de l'étranger qui sont inscrits dans le registre électoral d'une commune du canton en vertu de la législation fédérale;
 - c) les étrangères et les étrangers ainsi que les apatrides qui sont au bénéfice d'une autorisation d'établissement en vertu de la législation fédérale et qui sont domiciliés dans le canton depuis au moins cinq ans.
 
-[^art_2-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+[^art_2-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 
 
 #### En matière communale
 
@@ -87,7 +83,9 @@ Sont électrices et électeurs en matière communale, s'ils sont âgés de 18 an
 
 [^art_5-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 31 octobre 2006 (FO 2006 N° 85) et L du 6 novembre 2012 (RSN 213.32; FO 2012 N° 46) avec effet au 1er janvier 2013 
 
-#### Registre des électrices et des électeurs
+#### Registre
+
+#### des électrices et des électeurs
 
 ##### Art. 6[^art_6-1] <a id="art-6"></a>
 
@@ -99,7 +97,7 @@ Sont électrices et électeurs en matière communale, s'ils sont âgés de 18 an
 
 <sup>4</sup> Le registre peut être consulté par les électrices et électeurs.
 
-[^art_6-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_6-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
 
 #### Registre électoral communal:
 
@@ -109,9 +107,7 @@ Sont électrices et électeurs en matière communale, s'ils sont âgés de 18 an
 
 Avant chaque élection ou votation, la chancellerie d'Etat demande par écrit à chaque commune d'établir un registre électoral spécifique au scrutin par extraction du registre des électrices et des électeurs.
 
-[^art_6a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-
-#### 2. Contenu
+[^art_6a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
 
 ##### Art. 6b[^art_6b-1] <a id="art-6b"></a>
 
@@ -150,9 +146,11 @@ C. Pour les élections au Conseil général et au Conseil communal et les votati
 
 <sup>6</sup> Pour les scrutins fédéraux, les mutations au registre central des électrices et des électeurs faites par l'administration communale sont prises en compte jusqu'au mardi qui précède le scrutin à 17 heures.
 
-[^art_6c-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_6c-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
 
-##### Art. 6d[^art_6d-1] <a id="art-6d"></a>
+##### Délai d'envoi
+
+###### Art. 6d[^art_6d-1] <a id="art-6d"></a>
 
 <sup>1</sup> Le registre électoral doit être envoyé via le Nœud cantonal par la commune à la chancellerie d'Etat trente jours ouvrables avant la date fixée pour le scrutin.
 
@@ -160,15 +158,15 @@ C. Pour les élections au Conseil général et au Conseil communal et les votati
 
 [^art_6d-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
-##### Création du registre central des électrices et des électeurs
+##### Création
+
+##### du registre central des
 
 ###### Art. 6e[^art_6e-1] <a id="art-6e"></a>
 
 Les registres électoraux des communes sont fusionnés par la chancellerie d'Etat pour former le registre central des électrices et des électeurs.
 
 [^art_6e-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
-
-##### Carte de vote
 
 ###### Art. 6f[^art_6f-1] <a id="art-6f"></a>
 
@@ -200,7 +198,9 @@ La commune qui veut organiser une votation communale en même temps qu'une votat
 
 <sup>2</sup> Le Conseil d'Etat peut, à la demande d'un Conseil communal, organiser de façon occasionnelle ou permanente les scrutins d'une commune.
 
-#### Impression des bulletins
+#### Impression
+
+#### des bulletins
 
 ##### Art. 8[^art_8-1] <a id="art-8"></a>
 
@@ -213,6 +213,8 @@ La commune qui veut organiser une votation communale en même temps qu'une votat
 <sup>4</sup> Ils comportent à la suite de la liste des candidats un espace libre équivalant au cinquième de leur surface.
 
 [^art_8-1]: Teneur selon L du 19 juin 2000 (FO 2000 N° 49) et L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003  
+
+#### Matériel de vote
 
 ##### Art. 9[^art_9-1] <a id="art-9"></a>
 
@@ -261,6 +263,10 @@ Le matériel de vote se compose d'une enveloppe de transmission contenant les bu
 
 [^art_10-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 mai 2006 (FO 2006 N° 42) 
 
+#### Convocation
+
+#### des électeurs
+
 ##### Art. 11[^art_11-1] <a id="art-11"></a>
 
 <sup>1</sup> Huit semaines au moins avant chaque scrutin, l'autorité compétente convoque les électrices et électeurs par arrêté publié dans la Feuille officielle et sur le site Internet de l'Etat.
@@ -289,7 +295,9 @@ Le matériel de vote se compose d'une enveloppe de transmission contenant les bu
 
 [^art_12-1]: Teneur selon L du 4 novembre 2003 (FO 2003 N° 87) et L du 26 juin 2019 (FO 2019 N° 28) avec effet dès le 1er janvier 2020 
 
-#### Vote par correspondance: travaux de dépouillement
+#### Vote
+
+#### par correspondance: travaux de dépouillement
 
 ##### Art. 12a[^art_12a-1] <a id="art-12a"></a>
 
@@ -297,7 +305,9 @@ Les travaux de dépouillement peuvent commencer le dimanche matin à condition q
 
 [^art_12a-1]: Introduit par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
-#### Désignation des bureaux
+#### Désignation
+
+#### des bureaux
 
 ##### Art. 13 <a id="art-13"></a>
 
@@ -307,7 +317,9 @@ Les travaux de dépouillement peuvent commencer le dimanche matin à condition q
 
 <sup>3</sup> La composition des bureaux est communiquée à la chancellerie d'Etat qui la publie dans la Feuille officielle.
 
-#### Convocation des bureaux
+#### Convocation
+
+#### des bureaux
 
 ##### Art. 14[^art_14-1] <a id="art-14"></a>
 
@@ -357,7 +369,7 @@ Le jour officiel du scrutin est le dimanche.
 
 <sup>2</sup> Celui-ci est clos le dimanche à douze heures.
 
-[^art_19-1]: Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
+[^art_19-1]: Teneur selon L du 19 juin 2000 (FO 2000 N° 49)  
 
 #### Formalités du vote
 
@@ -385,13 +397,19 @@ Le jour officiel du scrutin est le dimanche.
 
 [^art_21-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 4 novembre 2003 (FO 2003 N° 87) 
 
-#### Surveillance du vote
+#### Surveillance
+
+#### du vote
 
 ##### Art. 22[^art_22-1] <a id="art-22"></a>
 
 Un membre du bureau contrôle le dépôt par l'électrice ou l'électeur de l'enveloppe de vote dans l'urne.
 
 [^art_22-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+
+#### Vote
+
+#### par correspondance
 
 ##### Art. 23[^art_23-1] <a id="art-23"></a>
 
@@ -442,11 +460,13 @@ Le secret du vote doit être assuré.
 - c) ceux qui n'expriment pas clairement la volonté de l'électeur;
 - d) ceux qui portent des signes permettant d'en reconnaître l'auteur;
 - e) ceux qui contiennent des mentions injurieuses ou étrangères au scrutin;
-- f) dans le cadre d'une votation, ceux qui, sur le même objet, figurent à plusieurs exemplaires dans une enveloppe, à moins qu'ils ne soient identiques. Dans cette dernière éventualité, un seul bulletin est considéré comme valable.
+- f) ceux qui, sur le même objet, figurent à plusieurs exemplaires dans une enveloppe, à moins qu'ils ne soient identiques. Dans cette dernière éventualité, un seul bulletin est considéré comme valable.
 
-[^art_26-1]: Teneur selon L du 19 juin 2000 (FO 2000 N° 49), L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014. 
+[^art_26-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 28 mars 2023 (FO 2023 N° 14) avec effet au 3 mai 2023. 
 
-#### Non-prise en compte d'un vote
+#### Non-prise
+
+#### en compte d'un vote
 
 #### 1. En général
 
@@ -477,7 +497,9 @@ Ne sont pas prises en compte les enveloppes de vote non timbrées découvertes d
 
 [^art_26c-1]: Introduit par L du 4 septembre 2007 (FO 2007 N° 68) et modifié par L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
-##### Procès-verbal du scrutin
+##### Procès-verbal
+
+##### du scrutin
 
 ###### Art. 27[^art_27-1] <a id="art-27"></a>
 
@@ -498,13 +520,17 @@ Ne sont pas prises en compte les enveloppes de vote non timbrées découvertes d
 
 [^art_27-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
-##### Publication du résultat des scrutins
+##### Publication
+
+##### du résultat des scrutins
 
 ###### Art. 28 <a id="art-28"></a>
 
 La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feuille officielle. Elle rappelle la teneur de l'article 136, alinéa 1.
 
-##### Validation du résultat des scrutins
+##### Validation
+
+##### du résultat des scrutins
 
 ###### Art. 29[^art_29-1] <a id="art-29"></a>
 
@@ -516,13 +542,15 @@ La chancellerie d'Etat vérifie et publie le résultat des scrutins dans la Feui
 
 <sup>4</sup> Le résultat d'un scrutin ne peut pas être validé avant l'expiration des délais de recours et de réclamation.
 
-[^art_29-1]: Teneur selon L du 19 juin 2000 (FO 2000 N° 49)
+[^art_29-1]: Teneur selon L du 19 juin 2000 (FO 2000 N° 49)  
 
 ## Titre II Elections 
 
 ### Chapitre premier Dispositions générales 
 
-#### Durée des mandats
+#### Durée
+
+#### des mandats
 
 ##### Art. 30[^art_30-1] <a id="art-30"></a>
 
@@ -564,7 +592,9 @@ Les élus doivent être domiciliés dans leur circonscription électorale, sinon
 
 [^art_33-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 25 janvier 2005 (FO 2005 N° 10) 
 
-#### b) propres au Grand Conseil
+#### b) propres
+
+#### au Grand Conseil
 
 ##### Art. 33a[^art_33a-1] <a id="art-33a"></a>
 
@@ -585,9 +615,11 @@ Le traitement des cas d'incompatibilités de fonction propres au Grand Conseil r
 - c) en cas d'égalité de suffrages ou d'élection tacite, le conseiller d'Etat désigné par le sort;
 - d) en cas d'égalité de suffrages ou d'élection tacite au second tour, le conseiller d'Etat qui a obtenu le plus de suffrages au premier tour.
 
-[^art_34-1]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85)
+[^art_34-1]: Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) 
 
-#### Membre d’un Conseil communal au Grand Conseil
+#### Membre
+
+#### d’un Conseil communal au Grand Conseil
 
 ##### Art. 34a[^art_34a-1] <a id="art-34a"></a>
 
@@ -599,7 +631,9 @@ Le traitement des cas d'incompatibilités de fonction propres au Grand Conseil r
 
 [^art_34a-1]: Introduit par L du 26 juin 2019 (FO 2019 N° 28) avec effet dès l’ouverture de la législature 2021-2025 
 
-#### Membre du Conseil d'Etat à l'Assemblée fédérale
+#### Membre
+
+#### du Conseil d'Etat à l'Assemblée fédérale
 
 ##### Art. 35 <a id="art-35"></a>
 
@@ -620,7 +654,9 @@ Le traitement des cas d'incompatibilités de fonction propres au Grand Conseil r
 
 La loi sur les communes fixe les incompatibilités en matière communale.
 
-#### Calendrier des élections
+#### Calendrier
+
+#### des élections
 
 ##### Art. 37[^art_37-1] <a id="art-37"></a>
 
@@ -649,7 +685,7 @@ La circonscription électorale est:
 - a) le canton pour l'élection du Conseil d'Etat, celle des députés au Conseil des Etats et celle du Grand Conseil;
 - b) la commune pour l'élection du Conseil général et du Conseil communal.
 
-[^art_38-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
+[^art_38-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42) 
 
 #### Dénomination des groupes politiques
 
@@ -667,7 +703,7 @@ La circonscription électorale est:
 
 ##### Art. 40[^art_40-1] <a id="art-40"></a>
 
-[^art_40-1]: Abrogé par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_40-1]: Abrogé par L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
 
 #### Tirage au sort
 
@@ -723,6 +759,8 @@ La Côte-aux-Fées, Les Verrières, Val-de-Travers.
 
 [^art_44a-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 et modifié par L du 1er décembre 2020 (FO 2020 N° 51) avec effet au 1er janvier 2021 
 
+#### Calcul du nombre de sièges garantis
+
 ##### Art. 44b[^art_44b-1] <a id="art-44b"></a>
 
 <sup>1</sup> Le nombre de sièges garantis à chaque région électorale est défini par la chancellerie d’Etat sur la base du recensement cantonal de l'avant-dernière année précédant l'élection, selon les règles suivantes:
@@ -739,27 +777,29 @@ La Côte-aux-Fées, Les Verrières, Val-de-Travers.
 
 [^art_44b-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
-#### Répartition des sièges
+#### Répartition
+
+#### des sièges
 
 ##### Art. 44c[^art_44c-1] <a id="art-44c"></a>
 
 <sup>1</sup> La répartition des sièges se fait selon le système proportionnel sur l'ensemble du canton.
 
-<sup>2</sup> Les personnes élues le sont à titre provisoire dans les régions dont le nombre d'élu-e-s est supérieur au nombre de sièges garantis.
+<sup>2</sup> Les personnes élues le sont à titre provisoire dans les régions dont le nombre d'élu-es est supérieur au nombre de sièges garantis.
 
-<sup>3</sup> Si une région électorale n'obtient pas autant d'élu-e-s qu'elle a de sièges garantis (ci-après: "région déficitaire"), les sièges garantis inoccupés sont pourvus selon les règles suivantes:
+<sup>3</sup> Si une région électorale n'obtient pas autant d'élu-e-s qu'elle a de sièges garantis (ciaprès: "région déficitaire"), les sièges garantis inoccupés sont pourvus selon les règles suivantes:
 
 - a) si plusieurs régions sont déficitaires, la plus petite voit ses sièges garantis pourvus en priorité;
 - b) il est identifié les listes comportant au moins un vient-ensuite domicilié dans la région déficitaire et au moins un élu provisoire domicilié dans une autre région;
-- c) pour chaque liste ainsi identifiée, le nombre de suffrages du premier des viennent-ensuite de la région déficitaire est divisé par le nombre de suffrages de l'élu provisoire de la même liste qui a obtenu le moins de suffrages;
+- c) pour chaque liste ainsi identifiée, le nombre de suffrages du premier des viennentensuite de la région déficitaire est divisé par le nombre de suffrages de l'élu provisoire de la même liste qui a obtenu le moins de suffrages;
 - d) le premier des viennent-ensuite de la région déficitaire qui obtient le plus fort dividende conformément à la lettre qui précède est confirmé élu en lieu et place du moins bien élu provisoire de la même liste;
 - e) si aucune liste ne comporte de vient-ensuite domicilié dans la région déficitaire ou d'élu provisoire dans une autre région, la région déficitaire perd la garantie des sièges.
 
 <sup>4</sup> Une fois tous les sièges garantis pourvus, ou après constatation de l'impossibilité de les pourvoir conformément à l'alinéa qui précède, les élus voient leur élection confirmée.
 
-[^art_44c-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 
+[^art_44c-1]: Introduit par L du 21 février 2017 (FO 2017 N° 14) et s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
-#### des candidates et des candidats
+#### Dépôt des listes des candidates et des candidats
 
 ##### Art. 45[^art_45-1] <a id="art-45"></a>
 
@@ -791,13 +831,15 @@ La Côte-aux-Fées, Les Verrières, Val-de-Travers.
 
 <sup>3</sup> Toute signature annulée peut être remplacée dans les quarante-huit heures.
 
-#### Retrait de signature
+#### Retrait signature
 
 ##### Art. 48 <a id="art-48"></a>
 
 Aucun électeur ne peut retirer sa signature après le dépôt de la liste.
 
-#### Consultation des listes
+#### Consultation
+
+#### des listes
 
 ##### Art. 49 <a id="art-49"></a>
 
@@ -843,7 +885,9 @@ Toute électrice ou tout électeur proposé comme candidate ou candidat peut dé
 
 [^art_53-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
-#### Publication des listes définitives
+#### Publication
+
+#### des listes définitives
 
 ##### Art. 54[^art_54-1] <a id="art-54"></a>
 
@@ -851,7 +895,9 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 [^art_54-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
-#### Forme des bulletins électoraux
+#### Forme
+
+#### des bulletins électoraux
 
 ##### Art. 55[^art_55-1] <a id="art-55"></a>
 
@@ -867,13 +913,13 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>1</sup> Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à pourvoir. Le cumul des suffrages n'est pas admis.
 
-<sup>2</sup> Chaque électeur vote en utilisant, à son choix:
+<sup>2</sup> Chaque électeur vote en utilisant à son choix:
 
-- a) un ou plusieurs bulletins imprimés sans les modifier, ou;
-- b) un ou plusieurs bulletins imprimés qu'il a modifiés de sa main en biffant le nom de candidats (latoisage) ou un inscrivant le nom de candidats d'autres listes (panachage), ou;
-- c) un ou plusieurs bulletins manuscrits sur lesquels il a inscrit le nom de candidats et, le cas échéant, attribué les suffrages restants à la liste de son choix.
+- a) un bulletin imprimé sans le modifier ou ;
+- b) un bulletin imprimé qu’il a modifié de sa main en biffant le nom de candidats (latoisage) ou en inscrivant le nom de candidats d’autres listes (panachage) ou ;
+- c) un bulletin manuscrit sur lequel il a inscrit le nom de candidats et, le cas échéant, attribué les suffrages restants à la liste de son choix.
 
-[^art_56-1]: Teneur selon L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
+[^art_56-1]: Teneur selon L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014, L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 et L du 28 mars 2023 (FO 2023 N°14) avec effet au 3 mai 2023 
 
 #### Suffrages de liste
 
@@ -901,19 +947,17 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>2</sup> Le nom des candidats en surnombre est biffé, à commencer par les derniers inscrits.
 
-#### Utilisation de plusieurs bulletins
+#### Utilisation
+
+#### de plusieurs bulletins
 
 ##### Art. 58a[^art_58a-1] <a id="art-58a"></a>
 
-<sup>1</sup> En cas d'utilisation de plusieurs bulletins, le nombre total des candidat-e-s pour lesquels l'électeur ou l'électrice a voté ne peut être supérieur au nombre de sièges à pourvoir. A défaut, le vote est nul.
+[^art_58a-1]: Abrogé par L du 28 mars 2023 (FO 2023 N° 14) avec effet au 3 mai 2023
 
-<sup>2</sup> Les suffrages non utilisés sont blancs.
+#### Procès-verbal
 
-<sup>3</sup> Un seul bulletin nul, en application des causes de nullité prévues à l'article 26, rend le vote nul.
-
-[^art_58a-1]: Introduit par L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
-
-#### Procès-verbal du scrutin
+#### du scrutin
 
 ##### Art. 59[^art_59-1] <a id="art-59"></a>
 
@@ -929,11 +973,13 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 - h) les causes principales d'annulation des bulletins;
 - i) l'ensemble des données statistiques requises par la chancellerie d'Etat.
 
-<sup>2</sup> Plusieurs bulletins valables contenus dans une enveloppe sont assimilés à un seul bulletin lors du dépouillement.
+<sup>2</sup> Abrogé.
 
-[^art_59-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003, L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014 et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
+[^art_59-1]: Teneur selon L du 30 avril 2014 (FO 2014 N° 20) avec effet au 1er septembre 2014, approuvée par la Chancellerie de la Confédération, le 26 juin 2014, L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 et L du 28 mars 2023 (FO 2023 N° 14) avec effet au 3 mai 2023 
 
-#### Répartition des sièges entre les listes
+#### Répartition
+
+#### des sièges entre les listes
 
 ##### Art. 60[^art_60-1] <a id="art-60"></a>
 
@@ -952,7 +998,9 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 [^art_60-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 30 mai 2006 (FO 2006 N° 42) et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
-#### Désignation des élu-e-s
+#### Désignation
+
+#### des élu-e-s
 
 ##### Art. 61[^art_61-1] <a id="art-61"></a>
 
@@ -964,7 +1012,9 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 [^art_61-1]: Teneur selon L du 25 mai 2004 (FO 2004 N° 42) et L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021, respectivement à l’élection des Conseils généraux de 2020 
 
-#### Sièges en surnombre
+#### Sièges
+
+#### en surnombre
 
 ##### Art. 62 <a id="art-62"></a>
 
@@ -976,7 +1026,9 @@ Si une liste obtient plus de sièges qu'elle n'a de candidats, il est procédé 
 
 Si les candidats ne sont pas plus nombreux que les sièges à pourvoir, ils sont élus sans vote.
 
-#### Élection des député-e-s suppléant-e-s:
+#### Élection
+
+#### des député-e-s suppléant-e-s:
 
 #### 1. Principe
 
@@ -1016,7 +1068,7 @@ Un ou une député-e suppléant-e peut renoncer à son statut, le perdant alors 
 
 ##### Art. 63d[^art_63d-1] <a id="art-63d"></a>
 
-Les dispositions des chapitres premier et deux du titre deuxième de la présente loi, à l’exclusion des articles 44a à 44c, sont applicables à l’élection des député-e-s suppléant-e-s.
+Les dispositions des chapitres premier et deux du titre deuxième de la présente loi, à l’exclusion des articles 44a à 44c, sont applicables à l’élection des députée-s suppléant-e-s.
 
 [^art_63d-1]: Introduit par L du 25 mai 2004 (FO 2004 N° 42) et modifié par L du 21 février 2017 (FO 2017 N° 14); s’applique pour la première fois à l’élection générale du Grand Conseil de 2021 
 
@@ -1024,7 +1076,7 @@ Les dispositions des chapitres premier et deux du titre deuxième de la présent
 
 ###### Art. 64[^art_64-1] <a id="art-64"></a>
 
-<sup>1</sup> En cas de vacance de siège pendant la législature, le député ou la députée qui quitte le Grand Conseil est remplacé-e par le premier ou la première des député-e-s suppléant-e-s de la même liste. Si ce dernier ou cette dernière refuse le siège, elle ou il perd définitivement son statut de député-e suppléant-e et le ou la député-e suppléant-e qui suit prend sa place.
+<sup>1</sup> En cas de vacance de siège pendant la législature, le député ou la députée qui quitte le Grand Conseil est remplacé-e par le premier ou la première des député-es suppléant-e-s de la même liste. Si ce dernier ou cette dernière refuse le siège, elle ou il perd définitivement son statut de député-e suppléant-e et le ou la député-e suppléant- e qui suit prend sa place.
 
 <sup>2</sup> S'il n'y a plus de député-e suppléant-e, il est procédé à une élection complémentaire.
 
@@ -1036,7 +1088,7 @@ Les dispositions des chapitres premier et deux du titre deuxième de la présent
 
 <sup>1</sup> Le parti politique ou le groupement d'électeurs intéressé peut désigner un candidat supplémentaire qui est élu sans vote.
 
-<sup>2</sup> Faute de désignation dans le délai de trois semaines imparti par le Conseil d'Etat, celui-ci convoque les électeurs.
+<sup>2</sup> Faute de désignation dans le délai de trois semaines imparti par le Conseil d'Etat, celuici convoque les électeurs.
 
 <sup>3</sup> L'élection se fait à la majorité relative, si un seul siège est vacant; elle se fait selon le système de la représentation proportionnelle si plusieurs sièges sont vacants. Le Conseil d'Etat peut abréger les délais qui concernent le dépôt et la publication des listes.
 
@@ -1053,8 +1105,6 @@ La chancellerie d'Etat publie le nom du nouveau député dans la Feuille officie
 ##### Art. 67 <a id="art-67"></a>
 
 Le Conseil d'Etat est composé de cinq membres élus par le peuple au premier tour à la majorité absolue, au second à la majorité relative.
-
-#### de candidats
 
 ##### Art. 68[^art_68-1] <a id="art-68"></a>
 
@@ -1082,13 +1132,17 @@ Les listes des candidates et des candidats doivent être déposées à la chance
 
 <sup>3</sup> Toute signature annulée peut être remplacée dans les quarante-huit heures.
 
-#### Retrait de signature
+#### Retrait
+
+#### de signature
 
 ##### Art. 71 <a id="art-71"></a>
 
 Un électeur ne peut retirer sa signature après le dépôt de la liste.
 
-#### Consultation des listes
+#### Consultation
+
+#### des listes
 
 ##### Art. 72 <a id="art-72"></a>
 
@@ -1122,7 +1176,9 @@ Si une candidate ou un candidat devient inéligible entre le mercredi à midi de
 
 [^art_75-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
-#### Publication des listes définitives
+#### Publication
+
+#### des listes définitives
 
 ##### Art. 76[^art_76-1] <a id="art-76"></a>
 
@@ -1140,7 +1196,9 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>3</sup> L'accord des mandataires des listes et des candidats est requis.
 
-#### Forme des bulletins électoraux
+#### Forme
+
+#### des bulletins électoraux
 
 ##### Art. 77a[^art_77a-1] <a id="art-77a"></a>
 
@@ -1152,9 +1210,9 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 #### Manière de voter
 
-##### Art. 78 <a id="art-78"></a>
+##### Art. 78<sup>78</sup> <a id="art-78"></a>
 
-<sup>1</sup> Chaque électeur dispose de cinq suffrages qu'il exprime en utilisant un ou plusieurs bulletins:
+<sup>1</sup> Chaque électeur dispose de cinq suffrages, qu’il exprime en utilisant un seul bulletin :
 
 - a) imprimé sans modification;
 - b) imprimé qu'il a modifié de sa main en:
@@ -1167,11 +1225,13 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>3</sup> Le suffrage donné à une personne qui n'est pas candidate est nul.
 
-<sup>4</sup> S'il n'y a qu'un bulletin dans l'enveloppe, le nom des candidats en surnombre est biffé à commencer par les derniers inscrits.
+<sup>4</sup> Le nom des candidats en surnombre est biffé, à commencer par les derniers inscrits.
 
-<sup>5</sup> S'il y a plusieurs bulletins dans l'enveloppe et que les candidats sont en surnombre, le vote est nul.
+<sup>5</sup> Abrogé.
 
-#### Procès-verbal du scrutin
+#### Procès-verbal
+
+#### du scrutin
 
 ##### Art. 79[^art_79-1] <a id="art-79"></a>
 
@@ -1186,9 +1246,11 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 <sup>2</sup> Plusieurs bulletins valables contenus dans une enveloppe sont assimilés à un seul bulletin lors du dépouillement.
 
-[^art_79-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
+[^art_79-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003 
 
-#### Désignation des élus
+#### Désignation
+
+#### des élus
 
 ##### Art. 80[^art_80-1] <a id="art-80"></a>
 
@@ -1199,8 +1261,6 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 <sup>3</sup> En cas de nouvelle égalité des suffrages, le sort décide.
 
 [^art_80-1]: Teneur selon L du 30 mai 2006 (FO 2006 N° 42)
-
-#### Ballottage
 
 ##### Art. 81[^art_81-1] <a id="art-81"></a>
 
@@ -1230,7 +1290,9 @@ La chancellerie d'Etat publie dans la Feuille officielle et sur le site Internet
 
 Chaque électeur dispose d'autant de suffrages qu'il y a de sièges à pourvoir.
 
-#### Désignation des élus au second tour
+#### Désignation
+
+#### des élus au second tour
 
 ##### Art. 84[^art_84-1] <a id="art-84"></a>
 
@@ -1278,8 +1340,6 @@ Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que le
 
 [^art_88-1]: Teneur selon L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011 et L du 23 juin 2015 (FO 2015 N° 27) avec effet au 1er novembre 2015 
 
-#### Contenu de la liste
-
 ##### Art. 88a[^art_88a-1] <a id="art-88a"></a>
 
 <sup>1</sup> Une liste ne peut porter plus de deux noms ni plus d'une fois le nom d'une candidate ou d'un candidat.
@@ -1324,6 +1384,8 @@ Si les candidats, au premier ou au second tour, ne sont pas plus nombreux que le
 
 [^art_88d-1]: Introduit par L du 3 novembre 2009 (FO 2009 N° 45) avec effet au 1er mai 2011
 
+#### Vacance de siège pendant la législature:
+
 ##### Art. 88e[^art_88e-1] <a id="art-88e"></a>
 
 <sup>1</sup> En cas de vacance de siège pendant la législature, la députée ou le député qui quitte le Conseil des Etats est remplacé par la candidate ou le candidat de la même liste qui n'a pas été élu lors de la dernière élection.
@@ -1364,7 +1426,9 @@ La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle dépu
 
 ### Chapitre 5 Élections communales 
 
-#### Composition du Conseil général
+#### Composition
+
+#### du Conseil général
 
 ##### Art. 90[^art_90-1] <a id="art-90"></a>
 
@@ -1376,7 +1440,7 @@ La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle dépu
 
 <sup>4</sup> Le nombre de sièges au Conseil général ne peut pas excéder quarante et un ni être inférieur à quinze.
 
-<sup>5</sup> La commune qui entend faire usage de la faculté que lui réserve l'alinéa 3 en soumet la proposition, une fois connus les résultats du recensement, au Conseil général. Celui-ci doit se prononcer. Sa décision est soumise au référendum obligatoire et la votation sur cet objet doit intervenir au plus tard jusqu'au 31 décembre de l'année précédant les élections communales.
+<sup>5</sup> La commune qui entend faire usage de la faculté que lui réserve l'alinéa 3 en soumet la proposition, une fois connus les résultats du recensement, au Conseil général. Celuici doit se prononcer. Sa décision est soumise au référendum obligatoire et la votation sur cet objet doit intervenir au plus tard jusqu'au 31 décembre de l'année précédant les élections communales.
 
 <sup>6</sup> En dérogation aux dispositions des alinéas 3 et 4, les communes de moins de 875 habitants peuvent réduire par nombre pair jusqu'à 13, celles de moins de 775 habitants jusqu'à 11, et celles de moins de trois cents habitants jusqu'à neuf, le nombre de sièges au Conseil général. La procédure prévue à l'alinéa 5 est applicable.
 
@@ -1399,7 +1463,11 @@ La chancellerie d'Etat publie le nom du nouveau député ou de la nouvelle dépu
 
 [^art_91-1]: Teneur selon L du 25 mars 1991 (RLN XVI 25) avec effet au 28 août 1991, L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 4 novembre 2003 (FO 2003 N° 87) 
 
-#### Système de la représentation proportionnelle
+#### Système
+
+#### de
+
+#### la représentation
 
 ##### Art. 92[^art_92-1] <a id="art-92"></a>
 
@@ -1461,7 +1529,11 @@ Les dispositions qui régissent l'élection du Grand Conseil sont applicables pa
 
 [^art_95a-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et teneur selon L du 4 novembre 2003 (FO 2003 N° 87) 
 
-#### Système de la représentation proportionnelle
+#### Système
+
+#### de
+
+#### la représentation proportionnelle
 
 ##### Art. 95b[^art_95b-1] <a id="art-95b"></a>
 
@@ -1503,9 +1575,11 @@ Les dispositions communes prévues à l'article 94 de la présente loi s'appliqu
 
 <sup>4</sup> Les dispositions qui régissent les élections communales sont applicables sous réserve des dispositions particulières du présent chapitre.
 
-[^art_95e-1]: Introduit par L du 30 août 2005 (FO 2005 N° 70) et modifié par L du 21 février 2007 (FO 2007 N° 18) 
+[^art_95e-1]: Introduit par L du 30 août 2005 (FO 2005 N° 70) et modifié par L du 21 février 2007 (FO 2007 N° 18)
 
-#### Garantie d'un siège aux anciennes communes
+#### Garantie
+
+#### d'un siège aux anciennes communes
 
 ##### Art. 95f[^art_95f-1] <a id="art-95f"></a>
 
@@ -1517,7 +1591,9 @@ Les dispositions communes prévues à l'article 94 de la présente loi s'appliqu
 
 [^art_95f-1]: Introduit par L du 30 août 2005 (FO 2005 N° 70)
 
-#### Attribution des sièges garantis
+#### Attribution
+
+#### des sièges garantis
 
 #### 1. Système de la représentation proportionnelle a) en général
 
@@ -1587,9 +1663,7 @@ La révision totale de la Constitution peut être demandée par dix mille élect
 
 #### Section 2: Initiative législative
 
-##### Principe
-
-###### Art. 98[^art_98-1] <a id="art-98"></a>
+##### Art. 98[^art_98-1] <a id="art-98"></a>
 
 <sup>1</sup> Quatre mille cinq cents électrices ou électeurs peuvent demander au Grand Conseil l'adoption, la modification ou l'abrogation:
 
@@ -1603,7 +1677,9 @@ La révision totale de la Constitution peut être demandée par dix mille élect
 
 #### Section 3: Procédure
 
-##### Annonce de l'initiative
+##### Annonce
+
+##### de l'initiative
 
 ###### Art. 99 <a id="art-99"></a>
 
@@ -1613,7 +1689,9 @@ La révision totale de la Constitution peut être demandée par dix mille élect
 
 <sup>3</sup> Si la liste satisfait aux conditions légales et réglementaires, la chancellerie d'Etat publie sans retard dans la Feuille officielle le titre et le texte de l'initiative, ainsi que la liste des membres du comité d'initiative.
 
-##### Listes de signatures
+##### Listes
+
+##### de signatures
 
 ###### Art. 100 <a id="art-100"></a>
 
@@ -1648,7 +1726,9 @@ Les listes de signatures de l'initiative doivent être établies par commune et 
 
 <sup>4</sup> Lorsque l'attestation des signatures ne peut intervenir avant la date du dépôt de l'initiative, le Conseil communal certifie le dépôt des listes et le nombre provisoire des signatures.
 
-##### Refus de l'attestation
+##### Refus
+
+##### de l'attestation
 
 ###### Art. 103 <a id="art-103"></a>
 
@@ -1656,11 +1736,11 @@ Les listes de signatures de l'initiative doivent être établies par commune et 
 
 <sup>2</sup> Le motif du refus doit être indiqué sur la liste de signatures.
 
-##### Défauts de l'attestation
+##### Défauts l'attestation
 
 ###### Art. 104 <a id="art-104"></a>
 
-<sup>1</sup> La chancellerie d'Etat charge le Conseil communal de remédier aux défauts affectant l'attestation, si l'aboutissement de l'initiative en dépend. Elle peut le faire elle-même s'il s'y refuse.
+<sup>1</sup> La chancellerie d'Etat charge le Conseil communal de remédier aux défauts affectant l'attestation, si l'aboutissement de l'initiative en dépend. Elle peut le faire ellemême s'il s'y refuse.
 
 <sup>2</sup> Ces défauts peuvent être éliminés même après l'échéance du délai fixé pour le dépôt de l'initiative.
 
@@ -1682,7 +1762,9 @@ Sont nulles:
 - b) les signatures qui n'ont pas été données à attester aux Conseils communaux dans le délai fixé pour le dépôt de l'initiative;
 - c) les signatures qui ont fait l'objet d'un refus d'attestation.
 
-##### Validation de l'initiative
+##### Validation
+
+##### de l'initiative
 
 ###### Art. 107 <a id="art-107"></a>
 
@@ -1694,7 +1776,9 @@ Sont nulles:
 
 <sup>4</sup> Si l'initiative est déclarée recevable par le Grand Conseil, le Conseil d'Etat la lui transmet accompagnée d'un rapport dans les deux ans qui suivent la publication des résultats.
 
-##### Traitement de l'initiative tendant à la révision totale de la Constitution
+##### Traitement
+
+##### de l'initiative tendant à la révision totale de la Constitution
 
 ###### Art. 108[^art_108-1] <a id="art-108"></a>
 
@@ -1706,7 +1790,9 @@ Sont nulles:
 
 [^art_108-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 
-##### Traitement de l'initiative tendant à la révision partielle de la Constitution
+##### Traitement
+
+##### de l'initiative tendant à la révision partielle
 
 ###### Art. 109[^art_109-1] <a id="art-109"></a>
 
@@ -1723,7 +1809,9 @@ Sont nulles:
 
 [^art_109-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 24 mai 2022 (FO 2022 N° 21) avec effet au 1er juillet 2022 
 
-##### Traitement de l'initiative législative
+##### Traitement
+
+##### de l'initiative législative
 
 ###### Art. 110[^art_110-1] <a id="art-110"></a>
 
@@ -1745,7 +1833,9 @@ Sont nulles:
 
 [^art_110-1]: Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 24 mai 2022 (FO 2022 N° 21) avec effet au 1er juillet 2022 
 
-##### Retrait d'une initiative
+##### Retrait
+
+##### d'une initiative
 
 ###### Art. 111 <a id="art-111"></a>
 
@@ -1763,7 +1853,7 @@ Sont nulles:
 
 <sup>1</sup> Dans la présente loi, on entend par contre-projet un contre-projet direct, à savoir celui soumis au vote du peuple en même temps que l’initiative.
 
-<sup>2</sup> Le contre-projet sous forme de proposition générale ou de projet rédigé peutêtre de rang législatif, constitutionnel ou sous forme de décret.
+<sup>2</sup> Le contre-projet sous forme de proposition générale ou de projet rédigé peut-être de rang législatif, constitutionnel ou sous forme de décret.
 
 <sup>3</sup> En cas de retrait d’une initiative accompagnée:
 
@@ -1773,7 +1863,9 @@ Sont nulles:
 [^art_111a-1]: Introduit par L du 24 mai 2022 (FO 2022 N° 21) avec effet au 1er juillet 2022
 [^art_111a-2]: RSN 101
 
-##### Mesures de publicité
+##### Mesures
+
+##### de publicité
 
 ###### Art. 112[^art_112-1] <a id="art-112"></a>
 
@@ -1807,7 +1899,9 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 
 ### Chapitre 2 Initiative populaire en matière communale 
 
-#### Art. 115[^art_115-1] <a id="art-115"></a>
+#### Principe et objet
+
+##### Art. 115[^art_115-1] <a id="art-115"></a>
 
 <sup>1</sup> Dix pour-cent des électeurs ou des électrices de la commune peuvent demander l'adoption, la modification ou l'abrogation d'un règlement communal, d'une décision du Conseil général (à l'exclusion des nominations) ou d'un projet quelconque intéressant la commune.
 
@@ -1843,7 +1937,7 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 
 [^art_117-1]: Teneur selon L du 4 septembre 2002 (FO 2002 N° 68) avec effet au 1er mars 2003
 
-#### Chapitre 3<sup>121</sup><sup>)</sup> Motion populaire cantonale 
+#### Chapitre 3<sup>122</sup><sup>)</sup> Motion populaire cantonale 
 
 ##### Principe et objet
 
@@ -1856,6 +1950,10 @@ Le Conseil d'Etat présente à la prochaine session du Grand Conseil un rapport 
 <sup>3</sup> Elle peut demander l'urgence.
 
 [^art_117a-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002; modifié par L du 28 mars 2006 (FO 2006 N° 26) et L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
+
+##### Listes
+
+##### de signatures
 
 ###### Art. 117b[^art_117b-1] <a id="art-117b"></a>
 
@@ -1890,8 +1988,6 @@ Les dispositions relatives à l'initiative populaire et concernant la manière d
 
 [^art_117d-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
-##### Traitement
-
 ###### Art. 117e[^art_117e-1] <a id="art-117e"></a>
 
 Le Grand Conseil traite la motion populaire conformément aux articles 248 à 253 OGC.
@@ -1906,7 +2002,7 @@ La motion populaire peut être retirée par sa première ou son premier signatai
 
 [^art_117f-1]: Introduit par L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et modifié par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013 
 
-#### Chapitre 4<sup>128</sup><sup>)</sup> Motion populaire communale 
+#### Chapitre 4<sup>129</sup><sup>)</sup> Motion populaire communale 
 
 ##### Principe et objet
 
@@ -1918,7 +2014,9 @@ La motion populaire peut être retirée par sa première ou son premier signatai
 
 [^art_117g-1]: Introduit par L du 18 février 2014 (FO 2014 N° 11) avec effet au 1er avril 2015
 
-##### Listes de signatures
+##### Listes
+
+##### de signatures
 
 ###### Art. 117h[^art_117h-1] <a id="art-117h"></a>
 
@@ -1982,7 +2080,9 @@ La motion populaire peut être retirée par la première personne signataire jus
 
 #### Section 1: Référendum obligatoire
 
-##### Art. 118[^art_118-1] <a id="art-118"></a>
+##### Délai
+
+###### Art. 118[^art_118-1] <a id="art-118"></a>
 
 Le Conseil d'Etat ordonne dans les six mois dès leur adoption par le Grand Conseil la votation sur les actes soumis au référendum populaire obligatoire (art. 44, al. 1, lettres a, b et c, et 104 de la Constitution).
 
@@ -2026,7 +2126,11 @@ Si aucune demande de référendum n'a été annoncée dans le délai imparti ou 
 
 [^art_119b-1]: Introduit par L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007
 
-##### Délai pour la demande de référendum
+##### Délai
+
+##### pour
+
+##### la demande de référendum
 
 ###### Art. 120[^art_120-1] <a id="art-120"></a>
 
@@ -2038,7 +2142,9 @@ Si aucune demande de référendum n'a été annoncée dans le délai imparti ou 
 
 [^art_120-1]: Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991 et L du 20 février 2007 (FO 2007 N° 18) avec effet au 15 août 2007 
 
-##### Listes de signatures
+##### Listes
+
+##### de signatures
 
 ###### Art. 121 <a id="art-121"></a>
 
@@ -2071,13 +2177,17 @@ La demande de référendum ne peut être retirée.
 
 <sup>3</sup> Elle communique aux communes la liste des signatures annulées qui est à la disposition des électeurs.
 
-##### Organisation du vote populaire
+##### Organisation
+
+##### du vote populaire
 
 ###### Art. 125 <a id="art-125"></a>
 
 Lorsque la demande de référendum a abouti, le Conseil d'Etat soumet l'acte contesté au vote populaire dans les six mois qui suivent l'expiration du délai référendaire.
 
-##### Mesures de publicité
+##### Mesures
+
+##### de publicité
 
 ###### Art. 126[^art_126-1] <a id="art-126"></a>
 
@@ -2135,7 +2245,11 @@ Le Conseil communal soumet obligatoirement au vote du peuple toute contribution 
 
 [^art_129a-1]: Introduit par L du 6 novembre 2012 (FO 2012 N° 46) avec effet au 1er janvier 2017
 
-##### Délai pour la demande de référendum
+##### Délai
+
+##### pour
+
+##### la demande de référendum
 
 ###### Art. 130[^art_130-1] <a id="art-130"></a>
 
@@ -2144,8 +2258,6 @@ Le Conseil communal soumet obligatoirement au vote du peuple toute contribution 
 <sup>2</sup> Lorsque le délai référendaire expire entre le 15 juillet et le 15 août ou entre le 20 décembre et le 10 janvier, il est prolongé de dix jours.
 
 [^art_130-1]: Teneur selon L du 28 mars 2006 (FO 2006 No 26)
-
-##### Renvoi
 
 ###### Art. 131 <a id="art-131"></a>
 
@@ -2179,19 +2291,21 @@ Pour le surplus, les dispositions relatives au référendum facultatif cantonal 
 
 [^art_133-1]: Teneur selon L du 24 juin 1996 (FO 1996 No 49)
 
-## Titre IV A[^titre_iv_a146-1]
+## Titre IV A[^titre_iv_a147-1]
 
-[^titre_iv_a146-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^titre_iv_a147-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des partis politiques, des campagnes électorales et des votations 
 
-### Chapitre premier[^chapitre_premier147-1]
+### Chapitre premier[^chapitre_premier148-1]
 
-[^chapitre_premier147-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_premier148-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Partis représentés au Grand Conseil – Publicité des comptes et soutien de l'Etat 
 
-#### Publicité des comptes
+#### Publicité
+
+#### des comptes
 
 ##### Art. 133a[^art_133a-1] <a id="art-133a"></a>
 
@@ -2213,9 +2327,11 @@ Chaque parti représenté au Grand Conseil reçoit une indemnité de 3.000 franc
 
 [^art_133b-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-#### 2. Versement et droit à l'indemnité
+#### 2. Versement
 
-##### Art. 133c[^art_133c-1] <a id="art-133c"></a>
+##### et droit à l'indemnité
+
+###### Art. 133c[^art_133c-1] <a id="art-133c"></a>
 
 <sup>1</sup> L'indemnité est due pour chaque année de législature.
 
@@ -2223,30 +2339,36 @@ Chaque parti représenté au Grand Conseil reçoit une indemnité de 3.000 franc
 
 [^art_133c-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-#### 3. Conditions de versement de l'indemnité
+#### 3. Conditions
 
-##### Art. 133d[^art_133d-1] <a id="art-133d"></a>
+##### de versement de l'indemnité
+
+###### Art. 133d[^art_133d-1] <a id="art-133d"></a>
 
 Le droit à l'indemnité est subordonné à la publication ou au dépôt préalable des comptes du parti pour l'année civile écoulée.
 
 [^art_133d-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-#### 4. Nature de l'indemnité
+#### 4. Nature
 
-##### Art. 133e[^art_133e-1] <a id="art-133e"></a>
+##### de l'indemnité
+
+###### Art. 133e[^art_133e-1] <a id="art-133e"></a>
 
 L'indemnité annuelle entre dans la catégorie des indemnités, telles que définies à l'article 3, alinéa 1, lettre a, de la loi sur les subventions (LSub), du 1<sup>er</sup> février 1999[^art_133e-2].
 
 [^art_133e-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 [^art_133e-2]: RSN 601.8
 
-### Chapitre 2[^chapitre_2154-1]
+### Chapitre 2[^chapitre_2155-1]
 
-[^chapitre_2154-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_2155-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des partis politiques
 
-#### Principe et définition
+#### Principe
+
+#### et définition
 
 ##### Art. 133f[^art_133f-1] <a id="art-133f"></a>
 
@@ -2278,15 +2400,13 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 <sup>1</sup> Un parti politique qui agit comme dit à l'article 133f, alinéas 1 et 2, doit annoncer à la chancellerie d'Etat les dons ou les promesses de dons de 5.000 francs et plus qu'il reçoit.
 
-<sup>2</sup> Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et adresses des donateurs et donatrices ainsi que les montants donnés ou promisdonnés.
+<sup>2</sup> Cette annonce revêt la forme d'une liste qui indique les noms, prénoms et adresses des donateurs et donatrices ainsi que les montants donnés ou promis-donnés.
 
 <sup>3</sup> Le parti politique peut renoncer à indiquer nominativement sur cette liste la somme donnée ou promise-donnée par chaque donateur et donatrice.
 
 <sup>4</sup> Il doit alors indiquer la somme globale ainsi reçue et promise.
 
 [^art_133h-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
-
-#### 2. Cumul des dons
 
 ##### Art. 133i[^art_133i-1] <a id="art-133i"></a>
 
@@ -2310,13 +2430,15 @@ L'indemnité annuelle entre dans la catégorie des indemnités, telles que défi
 
 [^art_133j-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-### Chapitre 3[^chapitre_3160-1]
+### Chapitre 3[^chapitre_3161-1]
 
-[^chapitre_3160-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_3161-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des autres structures agissantes en matière d'élection et de votation 
 
-#### Principe et définition
+#### Principe
+
+#### et définition
 
 ##### Art. 133k[^art_133k-1] <a id="art-133k"></a>
 
@@ -2334,9 +2456,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_133l-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-### Chapitre 4[^chapitre_4163-1]
+### Chapitre 4[^chapitre_4164-1]
 
-[^chapitre_4163-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
+[^chapitre_4164-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
 ### Transparence du financement des candidates et des candidats à une élection, des comités d'initiative et des référendaires 
 
@@ -2372,7 +2494,11 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_133n-1]: Introduit par L du 1er octobre 2013 (FO 2013 N° 42) avec effet au 1er janvier 2015
 
-##### Dons à des comités d'initiative et à des référendaires:
+##### Dons
+
+##### à
+
+##### des comités d'initiative et à des référendaires:
 
 #### 1. Principe de l'annonce
 
@@ -2412,7 +2538,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 <sup>1</sup> Toutes contestations relatives à l'organisation du scrutin, aux élections et votations populaires, ainsi qu'aux initiatives populaires et aux demandes de référendum dans le canton et les communes, peuvent être portées devant la chancellerie d'Etat:
 
-– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat; – par la voie du recours dans les autres cas.
+– par la voie de la réclamation lorsque les griefs invoqués concernent la chancellerie d'Etat;
+
+– par la voie du recours dans les autres cas.
 
 <sup>2</sup> Les décisions sur recours ou réclamation de la chancellerie d'Etat sont sujettes à recours au Tribunal cantonal.
 
@@ -2420,7 +2548,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_134-1]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 
-### Qualité pour recourir ou déposer une réclamation
+### Qualité
+
+### pour recourir ou déposer une réclamation
 
 #### Art. 135[^art_135-1] <a id="art-135"></a>
 
@@ -2444,7 +2574,9 @@ Les articles 133f à 133j sont applicables à ces groupements de personnes.
 
 [^art_136-1]: Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
 
-### Décision sur recours ou réclamation
+### Décision
+
+### sur recours ou réclamation
 
 #### Art. 137 <a id="art-137"></a>
 
@@ -2495,40 +2627,43 @@ La confiscation au profit de l'Etat des dons qui n'auront pas été annoncés à
 
 ### Chapitre premier Modification du droit antérieur 
 
-#### Code pénal neuchâtelois
-
-##### Art. 139 <a id="art-139"></a>
+#### Art. 139 <a id="art-139"></a>
 
 Le code pénal neuchâtelois, du 20 novembre 1940[^art_139-1], est modifié comme il suit:
 
 [^art_139-1]: RSN 312.0
 
-##### Art. 53[^art_53-2] <a id="art-53-2"></a>
+#### Art. 53[^art_53-2] <a id="art-53-2"></a>
 
 [^art_53-2]: Texte inséré dans ledit code
 
-##### Art. 140[^art_140-1] <a id="art-140"></a>
+#### Art. 140[^art_140-1] <a id="art-140"></a>
 
 [^art_140-1]: Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
 
-##### Art. 141[^art_141-1] <a id="art-141"></a>
+#### Art. 141[^art_141-1] <a id="art-141"></a>
 
 [^art_141-1]: Abrogé par L du 27 janvier 2010 (FO 2010 N°5) avec effet au 1er janvier 2011
 
-#### Loi sur les communes
+#### Loi
+
+#### sur
+
+#### les communes
 
 ##### Art. 142 <a id="art-142"></a>
 
 La loi sur les communes, du 21 décembre 1964[^art_142-1], est modifiée comme il suit:
 
-Art. 17, al. 2[^art_142-2]
-
-Art. 20 – Abrogé.
-
-Art. 21 – Abrogé.
-
 [^art_142-1]: RSN 171.1
-[^art_142-2]: Texte inséré dans ladite loi
+
+##### Art. 17, al. 2[^art_17-1] <a id="art-17-2"></a>
+
+[^art_17-1]: Texte inséré dans ladite loi
+
+##### Art. 20 – Abrogé. <a id="art-20-2"></a>
+
+##### Art. 21 – Abrogé. <a id="art-21-2"></a>
 
 ##### Art. 143[^art_143-1] <a id="art-143"></a>
 
@@ -2564,9 +2699,7 @@ Sont abrogées toutes les dispositions contraires à la présente loi, notamment
 
 <sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
-
-Loi promulguée par arrêté du 15 mai 1985.
+<sup>2</sup> Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Loi promulguée par arrêté du 15 mai 1985.
 
 L'entrée en vigueur est fixée avec effet au 1<sup>er</sup>octobre 1985.
 
@@ -2586,7 +2719,9 @@ Les modifications du 21 février 2017 s’appliquent pour la première fois à l
 
 #### Dispositions transitoires à la modification du 1er décembre 2020[^dispositions_transitoires_à_la_modificat-1]
 
-La modification de l’article 44a s’applique pour la première fois à l’élection générale du Grand Conseil de 2021. Les causes pendantes devant le Tribunal régional des Montagnes et du Val-de- Ruz au 1<sup>er</sup> janvier 2021 restent de sa compétence à raison du lieu, et ce jusqu’à la clôture de l’instance.
+La modification de l’article 44a s’applique pour la première fois à l’élection générale du Grand Conseil de 2021.
+
+Les causes pendantes devant le Tribunal régional des Montagnes et du Val-de-Ruz au 1<sup>er</sup> janvier 2021 restent de sa compétence à raison du lieu, et ce jusqu’à la clôture de l’instance.
 
 [^dispositions_transitoires_à_la_modificat-1]: FO 2020 N° 51
 
@@ -2596,7 +2731,7 @@ La modification de l’article 44a s’applique pour la première fois à l’é
 
 #### Liste des fonctions de l'administration cantonale incompatibles avec la qualité de député-e ou de député-e suppléant-e du Grand Conseil[^liste_des_fonctions_de_l_administration_-1] 
 
-1\. Les chef-fe-s de service, les chef-fe-s d'office, leurs adjoint-e-s, ainsi que les autres membres du personnel de l'administration cantonale ayant rang de chef-fe-s de service ou d'office.
+1\. Les chef-fe-s de service, les chef-fe-s d'office, leurs adjoint-e-s, ainsi que les autres membres du personnel de l'administration cantonale ayant rang de chef-fes de service ou d'office.
 
 2\. Le personnel des secrétariats généraux des départements et de la chancellerie d'Etat.
 
@@ -2652,11 +2787,32 @@ Durée des mandats 30 Éligibilité 31 Domicile des élus 32 Incompatibilités d
 
 ### Chapitre 2 Élection du Grand Conseil
 
-Système électoral 43 Abrogé 44 Régions électorales 44a Calcul du nombre de sièges garantis 44b Répartition des sièges 44c Dépôt des listes des candidates et des candidats 45 Contenu de la liste 46 Signatures multiples 47 Retrait de signature 48 Consultation des listes 49 Apparentement 50 Candidatures multiples 51 Candidature déclinée 52 Mise au point des listes 53 Publication des listes définitives 54 Forme des bulletins électoraux 55 Manière de voter 56 Suffrages de liste 57 Suffrages multiples, suffrages en surnombre 58 Utilisation de plusieurs bulletins 58a Procès-verbal du scrutin 59 Répartition des sièges entre les listes 60 Désignation des élu-e-s 61 Sièges en surnombre 62 Élection tacite 63 Élection des député-e-s suppléant-e-s 1. Principe 63a 2. Désignation des député-e-s suppléant-e-s 63b 3. Renonciation 63c 4. Renvoi 63d Vacance de siège pendant la législature 64 Election complémentaire 65 Publication 66
+Système électoral 43 Abrogé 44 Régions électorales 44a Calcul du nombre de sièges garantis 44b Répartition des sièges 44c Dépôt des listes des candidates et des candidats 45 Contenu de la liste 46 Signatures multiples 47 Retrait de signature 48 Consultation des listes 49 Apparentement 50 Candidatures multiples 51 Candidature déclinée 52 Mise au point des listes 53 Publication des listes définitives 54 Forme des bulletins électoraux 55 Manière de voter 56 Suffrages de liste 57 Suffrages multiples, suffrages en surnombre 58 Abrogé 58a Procès-verbal du scrutin 59 Répartition des sièges entre les listes 60 Désignation des élu-e-s 61 Sièges en surnombre 62 Élection tacite 63 Élection des député-e-s suppléant-e-s 1. Principe 63a 2. Désignation des député-e-s suppléant-e-s 63b 3. Renonciation 63c 4. Renvoi 63d Vacance de siège pendant la législature 64 Election complémentaire 65 Publication 66
 
 ### Chapitre 3 Élection du Conseil d'Etat
 
-Système majoritaire à deux tours 67 Dépôt des listes de candidats 68 Contenu de la liste 69 Signatures multiples 70 Retrait de signature 71 Consultation des listes 72 Candidature déclinée 73 Mise au point des listes 74 Report de l'élection 75 Publication des listes définitives 76 Bulletin 77 Forme des bulletins électoraux 77a Manière de voter 78 Procès-verbal du scrutin 79 Désignation des élus 80 Ballottage 81 Candidature pour le second tour 82 Manière de voter 83 Désignation des élus au second tour 84 Election tacite 85 Vacance de siège pendant la période législative 86
+Système majoritaire à deux tours
+
+| Dépôt des listes de candidats | 68 69 |
+|---|---|
+| Signatures multiples | 70 |
+| Retrait de signature | 71 |
+| Consultation des listes | 72 |
+| Candidature déclinée | 73 |
+| Mise au point des listes | 74 |
+| Report de l'élection | 75 |
+| Publication des listes définitives | 76 |
+| Bulletin | 77 |
+| Forme des bulletins électoraux | 77a |
+| Manière de voter | 78 |
+| Procès-verbal du scrutin | 79 |
+| Désignation des élus | 80 |
+| Ballottage | 81 |
+| Candidature pour le second tour | 82 |
+| Manière de voter | 83 |
+| Désignation des élus au second tour | 84 |
+| Election tacite | 85 |
+| Vacance de siège pendant la période législative | 86 |
 
 ### Chapitre 4 Élection des députés au Conseil des Etats
 
@@ -2724,14 +2880,16 @@ Principe et objet 132 Renvoi 133
 
 | Publicité des comptes | 133a |
 |---|---|
-| Financement des partis 1. Indemnité annuelle | 133b |
-| 2. Versement et droit à l'indemnité | 133c |
-| 3. Conditions de versement de l'indemnité | 133d |
-| 4. Nature de l'indemnité | 133e |
+| Financement des partis 1. Indemnité annuelle 2. Versement et droit à l'indemnité 3. Conditions de versement de l'indemnité 4. Nature de l'indemnité | 133b 133c 133d 133e |
 
 ### Chapitre 2 Transparence du financement des partis politiques
 
-Participe et définition 133f Don anonyme ou sous pseudonyme 133g Dons à un parti politique 1. Principe de l'annonce 133h 2. Cumul des dons 133i 3. Délai d'annonce et publication 133j
+Participe et définition 133f Don anonyme ou sous pseudonyme 133g Dons à un parti politique
+
+| 1. | Principe de l'annonce | 133h |
+|---|---|---|
+| 2. | Cumul des dons | 133i |
+| 3. | Délai d'annonce et publication | 133j |
 
 ### Chapitre 3 Transparence du financement des autres structures agissantes en matière d'élection et de votation 
 
@@ -2763,4 +2921,6 @@ Code pénal neuchâtelois 139 Loi sur les communes 142
 
 #### ANNEXE Liste des fonctions de l'administration cantonale incompatibles avec la qualité de député-e ou de député-e suppléant-e du Grand Conseil (art. 33, al. 3) 
 
-<sup>121</sup> Teneur selon L du 18 février 2014(FO 2014 N° 11) avec effet au 1er avril 2015
+<sup>78</sup> Teneur selon L du 28 mars 2023 (FO 2023 N°14) avec effet au 3 mai 2023
+
+<sup>122</sup> Teneur selon L du 18 février 2014(FO 2014 N° 11) avec effet au 1er avril 2015
