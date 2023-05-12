@@ -4,7 +4,7 @@ nr: "A 2 24"
 title: "Loi sur l’organisation des institutions de droit public"
 short: "LOIDP"
 link: "https://www.lexfind.ch/fe/de/tol/32050"
-version_date: "2023-01-28"
+version_date: "2023-05-13"
 type: "Loi"
 in_force_since: "2018-05-01"
 source_format: "pdf"
@@ -65,7 +65,7 @@ La présente loi a pour buts :
 - o)  Fondation HBM Emma Kammacher;
 - p)  Fondation HBM Jean Dutoit;
 - q)  Fondation HBM Emile Dupont;
-- r)  Fondation René et Kate Block;
+- r)   Fondation René et Kate Block;
 
 ### Autres fondations de droit public
 
@@ -183,11 +183,49 @@ Chaque institution dispose d’un conseil d’administration, d’un conseil de 
 
 <sup>5</sup> Il ne peut pas siéger plus de 15 ans dans le même conseil.
 
-###### Art. 15 Nomination <a id="art-15"></a>
+###### Art. 15<sup>(6)</sup> Nomination <a id="art-15"></a>
 
-<sup>1</sup> Le Conseil d’Etat nomme par voie d’arrêté les membres des conseils. Sous réserve du non-respect des articles 14, alinéas 4 et 5, et 16 à 21, il est lié par les propositions de candidatures formulées par le Grand Conseil, les communes, le personnel de l’institution et les autres entités disposant, de par la loi, d’un droit de proposition.
+<sup>1</sup> Le Conseil d’Etat nomme par voie d’arrêté les membres des conseils.
 
-<sup>2</sup> Cet arrêté est rendu public, ainsi que la composition du conseil.
+<sup>2</sup> L’arrêté du Conseil d’Etat est rendu public ainsi que la composition du conseil.
+
+<sup>3</sup> Le Conseil d’Etat est lié par les propositions de candidatures formulées par le Grand Conseil, sous réserve du non-respect des articles 14, alinéas 4 et 5, et 15C à 21, ainsi que par celles formulées par les communes, le personnel de l’institution et les autres entités disposant, de par la loi, d’un droit de proposition, sous réserve des articles 14, alinéas 4 et 5, ainsi que 15A à 21.
+
+###### Art. 15A<sup>(6)</sup> Parité <a id="art-15a"></a>
+
+<sup>1</sup> Le Conseil d’Etat s’assure que la parité des sexes soit atteinte au sein de chaque conseil, à raison de 40% au moins du sexe sous-représenté.
+
+<sup>2</sup> Les institutions et entités visées à l’article 15, alinéa 3, qui doivent désigner plusieurs membres présentent autant de candidatures féminines que masculines pour l’ensemble des conseils des établissements de droit public principaux visés à l’article 3, alinéa 1, lettres a à f.
+
+<sup>3</sup> Seul est admis un écart d’une personne entre les candidatures féminines et masculines.
+
+<sup>4</sup> L’écart visé à l’alinéa 3 s’applique de manière globale lorsqu’une institution ou entité doit présenter des candidatures dans plus d’un conseil.
+
+<sup>5</sup> En cas de non-respect des alinéas 2 à 4, le Conseil d’Etat impartit à l’institution ou l’entité concernée un délai de 30 jours pour se mettre en conformité. A défaut, il nomme lui-même une ou plusieurs personnes du sexe sous-représenté.
+
+###### Art. 15B<sup>(6)</sup> Candidatures <a id="art-15b"></a>
+
+<sup>1</sup> Lorsque la parité spécifique de 40% des candidatures n’est pas atteinte, le département chargé de la surveillance de l’institution invite les institutions et entités visées à l’article 15, alinéa 3, ayant désigné une ou plusieurs personnes du sexe surreprésenté à se concerter et à proposer, dans un délai de 30 jours, des candidatures respectant les exigences de parité.
+
+<sup>2</sup> Dans le cas où la parité voulue n’est pas atteinte à l’échéance du délai visé à l’alinéa 1, le département organise un tirage au sort visant à déterminer, parmi les institutions et entités ayant désigné une ou plusieurs personnes du sexe surreprésenté, celles qui seront chargées de présenter une ou plusieurs autres candidatures dans un nouveau délai de 30 jours.
+
+<sup>3</sup> Lors du renouvellement complet de la législature, une institution ou une entité tirée au sort est exemptée des deux tirages au sort suivants.
+
+<sup>4</sup> Dans le cas où la parité voulue n’est toujours pas atteinte à l’échéance du délai visé à l’alinéa 2, le Conseil d’Etat nomme lui-même une ou plusieurs personnes du sexe sous-représenté.
+
+###### Art. 15C<sup>(6)</sup> Renouvellement partiel <a id="art-15c"></a>
+
+<sup>1</sup> En cas de renouvellement partiel, les institutions et entités visées à l’article 15, alinéa 3, proposent des candidatures du sexe sous-représenté.
+
+<sup>2</sup> En cas de non-respect de l’alinéa 1, le département impartit à l’institution ou l’entité concernée un délai de 30 jours pour se mettre en conformité.
+
+<sup>3</sup> Dans le cas où la parité voulue n’est toujours pas atteinte à l’échéance du délai visé à l’alinéa 2, le Conseil d’Etat nomme lui-même une ou plusieurs personnes du sexe sous-représenté.
+
+###### Art. 15D<sup>(6)</sup> Dérogations <a id="art-15d"></a>
+
+<sup>1</sup> Les articles 15A à 15C ne s’appliquent pas concernant les membres désignés en raison de leur fonction.
+
+<sup>2</sup> Les articles 15A et 15B ne s’appliquent pas concernant des membres désignés par le Grand Conseil. L’article 107B de la loi portant règlement du Grand Conseil de la République et canton de Genève, du 13 septembre 1985, est réservé.
 
 ###### Art. 16 Conditions de nomination <a id="art-16"></a>
 
@@ -203,7 +241,9 @@ Chaque institution dispose d’un conseil d’administration, d’un conseil de 
 
 <sup>3</sup> Les candidats fournissent tout document utile au Conseil d’Etat, respectivement au Grand Conseil, afin de permettre la vérification des conditions de nomination.
 
-###### Art. 17 Incompatibilités De par la loi  <a id="art-17"></a>
+###### Art. 17 Incompatibilités <a id="art-17"></a>
+
+##### De par la loi
 
 <sup>1</sup> La qualité de membre d’un conseil est incompatible avec celles :
 
@@ -442,7 +482,7 @@ Le Conseil d’Etat fixe par voie réglementaire les modalités de l’élection
 - g)  il désigne, par règlement, les comités chargés de tâches spécifiques, ainsi que leur président, et détermine leurs attributions;
 - h)  il fixe, par règlement, les principes du contrôle interne et veille à ce que celui-ci soit adapté aux activités de l’institution;
 - i)   il désigne, sous réserve de ratification par le Conseil d’Etat, l'organe de révision, établit des directives à son intention, définit son cahier des charges et se prononce sur son rapport annuel;
-- j)   sous réserve des compétences spécifiques dévolues au Grand Conseil et au Conseil d’Etat, il veille à l'élaboration d'une planification financière et adopte chaque année les documents suivants qui sont présentés au Conseil d'Etat pour approbation : 1° le projet de budget d'exploitation et le projet de budget d'investissement, 2° les états financiers, 3° le rapport de gestion.
+- j)   sous réserve des compétences spécifiques dévolues au Grand Conseil et au Conseil d’Etat, il veille à l'élaboration d'une planification financière et adopte chaque année les documents suivants qui sont présentés au Conseil d'Etat pour approbation : 1°  le projet de budget d'exploitation et le projet de budget d'investissement, 2°  les états financiers, 3°  le rapport de gestion.
 
 ### Chapitre III Direction générale
 
@@ -558,6 +598,8 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 <sup>9</sup> Les mandats des personnes nommées à partir du 1<sup>er</sup> décembre 2018 et encore en fonction lors de l’entrée en vigueur de la loi modifiant la loi sur les commissions officielles, du 24 novembre 2022, sont prolongés jusqu’au 31 janvier 2024.<sup>(6)</sup>
 
+<sup>10</sup> L’article 15C ne s’applique qu’après le renouvellement complet des mandats au sein des conseils suivant l’entrée en vigueur de la modification du 24 novembre 2022.<sup>(6)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur A 2 24 L sur l’organisation des 22.09.2017 01.05.2018 institutions de droit public 
 
 Modifications :
@@ -568,4 +610,4 @@ Modifications :
 | 3. n.t. : 32/1 | 23.11.2018 26.01.2019 |
 | 4. n. : 3/1w; n.t. : 17/1b | 28.02.2019 11.05.2019 |
 | 5. n.t. : 3/1f | 28.01.2021 27.03.2021 |
-| 6. n. : 55/9; n.t. : 14/2 | 24.11.2022 28.01.2023 |
+| 6. n. : 55/9; n.t. : 14/2; n. : 15A, 15B, 15C, 15D, 55/10; n.t. : 15 | 24.11.2022 28.01.2023 13.05.2023 |
