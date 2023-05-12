@@ -4,7 +4,7 @@ nr: "A 2 20"
 title: "Loi sur les commissions officielles"
 short: "LCOf"
 link: "https://www.lexfind.ch/fe/de/tol/30862"
-version_date: "2023-01-28"
+version_date: "2023-05-13"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -57,13 +57,37 @@ Il n’est procédé à des désignations complémentaires en raison de vacances
 
 ## Chapitre II Composition des commissions
 
-### Art. 5 Critères de composition <a id="art-5"></a>
+### Art. 5<sup>(14)</sup> Critères généraux de composition <a id="art-5"></a>
 
-<sup>1</sup> La composition des commissions se détermine d’abord par la législation spéciale qui les institue et les critères spécifiques qu’elle pose; ceux-ci ne peuvent toutefois contenir des discriminations liées au sexe, à l’âge ou à la nationalité des candidats.
+<sup>1</sup> La composition des commissions se détermine d’abord par la législation spéciale qui les institue et les critères spécifiques qu’elle pose; ceux-ci ne peuvent toutefois contenir des discriminations liées au sexe, à l’âge ou à la nationalité des personnes candidates.
 
-<sup>2</sup> Les autorités de nomination s’assurent pour le surplus du respect des conditions posées à l’article 7.
+<sup>2</sup> Les autorités de nomination s’assurent pour le surplus du respect des conditions posées aux articles 7 et 8.
 
-<sup>3</sup> En fonction de l’activité des commissions, elles veillent à une équitable représentation des sexes, des générations, des sensibilités politiques, et de la vie associative du canton.
+<sup>3</sup> En fonction de l’activité des commissions, les autorités de nomination veillent à une équitable représentation des générations, des sensibilités politiques et de la vie associative du canton.
+
+<sup>4</sup> Elles font également en sorte que la parité des sexes soit atteinte au sein de chaque commission à raison de 40% au moins du sexe sous-représenté.
+
+### Art. 5A<sup>(14)</sup> Candidatures <a id="art-5a"></a>
+
+<sup>1</sup> Les institutions et entités chargées de désigner plusieurs membres présentent autant de candidatures féminines que masculines pour l’ensemble des commissions qui les concernent.
+
+<sup>2</sup> Seul est admis un écart d’une personne entre les candidatures féminines et masculines.
+
+<sup>3</sup> L’écart visé à l’alinéa 2 s’applique de manière globale lorsqu’une institution ou entité doit présenter des candidatures dans plus d’une commission.
+
+<sup>4</sup> En cas de non-respect des alinéas 1 à 3, le Conseil d’Etat impartit à l’institution ou l’entité concernée un délai de 30 jours pour se mettre en conformité. A défaut, il nomme lui-même une ou plusieurs personnes du sexe sous-représenté.
+
+### Art. 5B<sup>(14)</sup> Renouvellement partiel <a id="art-5b"></a>
+
+<sup>1</sup> En cas de renouvellement partiel, les institutions et entités chargées de désigner un ou plusieurs membres proposent des candidatures du sexe sous-représenté.
+
+<sup>2</sup> L’article 5A, alinéa 4, est applicable en cas de non-respect de l’alinéa 1 de la présente disposition.
+
+### Art. 5C<sup>(14)</sup> Dérogations et exceptions <a id="art-5c"></a>
+
+<sup>1</sup> En raison de circonstances exceptionnelles, le Conseil d’Etat peut autoriser des dérogations aux articles 5A et 5B pour certaines commissions.
+
+<sup>2</sup> Les articles 5A et 5B ne s’appliquent pas pour la désignation des membres en raison de leur fonction.
 
 ### Art. 6 Nombre maximal de membres <a id="art-6"></a>
 
@@ -240,6 +264,8 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 <sup>11</sup> Dès l’entrée en vigueur de la modification du 24 novembre 2022, les rapports annuels d’activité sont rendus avant le 31 janvier et ce jusqu’à et y compris l’année du renouvellement du Grand Conseil et du Conseil d’Etat.<sup>(14)</sup>
 
+<sup>12</sup> L’article 5B ne s’applique qu’après le renouvellement complet des mandats des commissions officielles suivant l’entrée en vigueur de la modification du 24 novembre 2022.<sup>(14)</sup>
+
 ### Date Entrée en RSG Intitulé d'adoption vigueur A 2 20 L sur les commissions officielles 18.09.2009 01.12.2009 
 
 Modifications :
@@ -258,4 +284,8 @@ Modifications :
 | 11. n. : 6/2c | 29.01.2016 30.03.2016 |
 | 12. n.t. : 8/1a | 25.11.2016 01.01.2018 |
 | 13. n.t. : 23/8 | 24.11.2017 27.01.2018 |
-| 14. n. : (d. : 14/3-4 >> 14/4-5) 14/3, 23/10, 23/11; n.t. : 2/2, 14/2 | 24.11.2022 28.01.2023 |
+| 14. n. : (d. : 14/3-4 >> 14/4-5) 14/3, 23/10, | 24.11.2022 28.01.2023 |
+
+23/11; n.t. : 2/2, 14/2;
+
+- n. : 5A, 5B, 5C, 23/12; n.t. : 5 13.05.2023
