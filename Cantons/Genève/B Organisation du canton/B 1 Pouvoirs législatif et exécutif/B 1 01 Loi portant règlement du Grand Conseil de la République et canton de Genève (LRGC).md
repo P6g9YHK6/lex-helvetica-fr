@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2023-04-29"
+version_date: "2023-05-13"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -53,7 +53,7 @@ Le Grand Conseil a notamment les compétences suivantes :
 - o)  se prononcer sur les pétitions;
 - p)  se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi n’attribue cette compétence au bureau ou à une commission du Grand Conseil;<sup>(46)</sup>
 - q)  exercer le droit d’initiative cantonal;<sup>(47)</sup>
-- r)  se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
+- r)   se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
 - s)  saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion.<sup>(111)</sup>
 
 #### Art. 3<sup>(105)</sup> Modes d’initiatives <a id="art-3"></a>
@@ -452,7 +452,7 @@ Si l’un des sièges du bureau devient vacant, le Grand Conseil le pourvoit d�
 
 ##### Art. 40<sup>(26)</sup> Fonctionnement du Grand Conseil <a id="art-40"></a>
 
-<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux<sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
+<sup>1</sup> Le bureau du Grand Conseil décide de l'engagement du personnel du secrétariat général du Grand Conseil et le choisit.<sup>(76)</sup> Le personnel du Grand Conseil est rattaché hiérarchiquement au bureau et ne peut recevoir de mandat que de ce dernier. Il est géré administrativement par l’office du personnel de l’Etat sur délégation du bureau. Il lui est appliqué, par analogie, le statut de la fonction publique selon la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux <sup>(90)</sup>, du 4 décembre 1997, et la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers<sup>(90)</sup>, du 21 décembre 1973. L’acte formel de nomination du personnel est effectué par le Conseil d’Etat.<sup>(39)</sup>
 
 #### Budget
 
@@ -764,7 +764,7 @@ La loi d'application du code pénal suisse et d'autres lois fédérales en mati�
 
 ##### Art. 72A<sup>(65)</sup> Mode de traitement des objets <a id="art-72a"></a>
 
-<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :  débat accéléré; IV :  procédure sans prise de parole.<sup>(145)</sup>
+<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :   débat accéléré; IV :  procédure sans prise de parole.<sup>(146)</sup>
 
 <sup>2</sup> Lorsqu’il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à délibération.
 
@@ -790,7 +790,7 @@ En débat libre, les règles générales prévues aux articles 71 et 72 s’appl
 
 En débat accéléré, seuls ont droit à la parole les rapporteurs, un représentant par groupe et le représentant du Conseil d’Etat. Ils ne peuvent s'exprimer qu'une fois. Leur temps de parole est limité à 3 minutes.
 
-##### Art. 72E<sup>(145)</sup> Procédure sans prise de parole <a id="art-72e"></a>
+##### Art. 72E<sup>(146)</sup> Procédure sans prise de parole <a id="art-72e"></a>
 
 <sup>1</sup> Dans cette procédure, il n’y a aucune prise de parole et le Grand Conseil passe au vote immédiatement. En dérogation à l’article 78A, une demande de renvoi en commission ou d’ajournement est mise aux voix immédiatement, sans autre prise de parole.
 
@@ -1009,7 +1009,7 @@ Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 
 
 <sup>4</sup> Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes formées par un député au nom du bureau ou d'une commission unanime.<sup>(106)</sup>
 
-<sup>5</sup> Les objets non controversés inscrits en catégorie III ou IV au sens de l’article 72A, alinéa 1, de la présente loi sont traités lors de la séance des extraits. Un chef de groupe peut demander la sortie des extraits ou un changement de la catégorie IV vers la catégorie III.<sup>(145)</sup>
+<sup>5</sup> Les objets non controversés inscrits en catégorie III ou IV au sens de l’article 72A, alinéa 1, de la présente loi sont traités lors de la séance des extraits. Un chef de groupe peut demander la sortie des extraits ou un changement de la catégorie IV vers la catégorie III.<sup>(146)</sup>
 
 <sup>6</sup> Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion, les propositions de résolution, les postulats et les rapports divers à l’ordre du jour depuis plus d’une année.<sup>(119)</sup>
 
@@ -1136,9 +1136,19 @@ Les élections ont lieu au scrutin secret.
 - d)  le bureau communique au Conseil d'Etat, pour consultation, les candidatures recevables accompagnées de leur curriculum vitae et fixe un délai pour une réponse écrite. Dans le même temps, la commission législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
 - e)  les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etat et de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l'élection.<sup>(122)</sup>
 
-#### Art. 107B<sup>(127)</sup> Elections des représentants du Grand Conseil dans les institutions de droit public <a id="art-107b"></a>
+#### Art. 107B<sup>(145)</sup> Elections des représentants du Grand Conseil dans les institutions de droit public <a id="art-107b"></a>
 
-Le bureau du Grand Conseil veille au respect des articles 16 à 21 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017.
+<sup>1</sup> Le bureau s’assure que les candidatures proposées au Grand Conseil respectent la parité des sexes au sein de chaque conseil d’établissement soumis à la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, à raison de 40% au moins du sexe sous-représenté.
+
+<sup>2</sup> Les groupes présentent autant de candidatures féminines que masculines pour l’ensemble des conseils visés à l’alinéa 1. Seul est admis un écart d’une personne entre les candidatures féminines et masculines.
+
+<sup>3</sup> Lorsque la parité visée aux alinéas 1 et 2 n’est pas atteinte, le bureau impartit aux groupes un délai de 30 jours pour proposer de nouvelles candidatures permettant d’atteindre la parité.
+
+<sup>4</sup> Dans le cas où la parité au sens de l’alinéa 1 n’est pas atteinte à l’échéance du délai visé à l’alinéa 3, le bureau organise un tirage au sort afin de déterminer, parmi les groupes ayant désigné une personne du sexe surreprésenté, ceux qui devront présenter une autre candidature dans un nouveau délai de 30 jours.
+
+<sup>5</sup> Un groupe tiré au sort est exempté des deux tirages au sort suivants.
+
+<sup>6</sup> Dans le cas où la parité au sens des alinéas 1 et 2 n’est toujours pas atteinte à l’échéance du délai visé à l’alinéa 4, le Grand Conseil peut demander au Conseil d’Etat de nommer une personne du sexe sous-représenté.
 
 #### Art. 108<sup>(19)</sup> Renvoi d’une élection <a id="art-108"></a>
 
@@ -1361,7 +1371,9 @@ Lorsqu’un projet de loi comprend une annexe, l’assemblée vote exclusivement
 
 ##### Section 2<sup>(101)</sup> Budget
 
-###### Art. 137<sup>(128)</sup> Débat sur le budget Premier débat  <a id="art-137"></a>
+###### Art. 137<sup>(128)</sup> Débat sur le budget <a id="art-137"></a>
+
+##### Premier débat
 
 <sup>1</sup> Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève.
 
@@ -1429,9 +1441,9 @@ Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être décl
 
 #### Art. 143 Définition <a id="art-143"></a>
 
-La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1° présenter un projet de loi, 2° adopter ou modifier un règlement, ou prendre un arrêté;
+La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1°  présenter un projet de loi, 2°  adopter ou modifier un règlement, ou prendre un arrêté;
 
-- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1° un projet de loi, 2° une motion, 3° une résolution, 4° un rapport.<sup>(37)</sup>
+- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1°  un projet de loi, 2°  une motion, 3°  une résolution, 4°  un rapport.<sup>(37)</sup>
 
 #### Art. 144<sup>(19)</sup> Forme de la proposition <a id="art-144"></a>
 
@@ -2553,10 +2565,23 @@ Modifications :
 
 - 1. n. : (d. : 205/9 >> 205/10) 205/9 18.02.1988 16.04.1988
 - 2. n. : 11/3; n.t. : 11 (note) 24.02.1989 22.04.1989
-- 3. n.t. : 227/2 16.03.1989 20.05.1989 4. n.t. : section 13 du chap. II du titre IV, 12.05.1989 08.07.1989 221
-
-5\. n. : section 18 du chap. II du titre IV, 06.10.1989 02.12.1989 230A 6. n.t. : section 1 du chap. II du titre IV, 01.12.1989 27.01.1990 198/1-2 7. n.t. : 214 26.01.1990 24.03.1990 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 222 9. n. : section 3A-3B du chap. II du titre IV, 21.06.1990 18.08.1990 200A-200B 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991 12. n.t. : 200B/2 16.02.1992 10.03.1992 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224 16. n.t. : 207/1 12.11.1992 16.01.1993 17. n. : 119A-119B, 122A-122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2 18. n. : 179/4 25.06.1993 04.11.1993 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158-159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
-
+- 3. n.t. : 227/2 16.03.1989 20.05.1989
+- 4. n.t. : section 13 du chap. II du titre IV, 12.05.1989 08.07.1989 221
+- 5. n. : section 18 du chap. II du titre IV, 06.10.1989 02.12.1989 230A
+- 6. n.t. : section 1 du chap. II du titre IV, 01.12.1989 27.01.1990 198/1-2
+- 7. n.t. : 214 26.01.1990 24.03.1990
+- 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 222
+- 9. n. : section 3A-3B du chap. II du titre IV, 21.06.1990 18.08.1990 200A-200B
+- 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1
+- 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991
+- 12. n.t. : 200B/2 16.02.1992 10.03.1992
+- 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B
+- 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1
+- 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224
+- 16. n.t. : 207/1 12.11.1992 16.01.1993
+- 17. n. : 119A-119B, 122A-122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2
+- 18. n. : 179/4 25.06.1993 04.11.1993
+- 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158-159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
 - a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213-215
 
 20\. a. : 173/2i 18.11.1994 01.01.1995 21. n.t. : 198 08.12.1994 04.02.1995 22. n. : 29A 30.03.1995 01.01.1997 23. n.t. : 13 08.06.1995 29.07.1995 24. n.t. : 8/2 15.09.1995 09.11.1995 25. a. : 186/2a 23.05.1996 20.07.1996 26. n. : chap. XI A du titre I (45A-45B), 173A; 02.05.1997 06.11.1997 n.t. : 29/1, chap. IX du titre I, 40-41 27. n.t. : 223/2 23.04.1998 27.06.1998 28. n. : 190/3-4, section 20 du chap. II du 14.05.1998 11.07.1998 titre IV, 230C; n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A;
@@ -2604,4 +2629,4 @@ Modifications :
 
 - a. : 4
 
-129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 201/3, 201/4 20.05.2022 20.08.2022 144.  n. : 216/7, 216/8 23.09.2022 19.11.2022 145.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023
+129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 201/3, 201/4 20.05.2022 20.08.2022 144.  n. : 216/7, 216/8 23.09.2022 19.11.2022 145.  n.t. : 107B 24.11.2022 13.05.2023 146.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023
