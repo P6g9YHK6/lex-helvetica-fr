@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -37,3 +37,4 @@
 | [F 1 50.24](F%201%2050.24%20R%C3%A8glement%20du%20centre%20%C3%A9ducatif%20de%20d%C3%A9tention%20et%20d%27observation%20de%20la%20Clairi%C3%A8re%20%28RClairi%C3%A8re%29.md) | Règlement du centre éducatif de détention et d'observation de la Clairière | RClairière | 2004-11-11 | 2021-06-16 |
 | [F 1 51](F%201%2051%20Loi%20sur%20le%20convoyage%20et%20la%20surveillance%20des%20d%C3%A9tenus%20hors%20des%20%C3%A9tablissements%20p%C3%A9nitentiaires%20%28LCSD%29.md) | Loi sur le convoyage et la surveillance des détenus hors des établissements pénitentiaires | LCSD | 2019-12-21 | 2019-12-21 |
 | [F 1 51.03](F%201%2051.03%20R%C3%A8glement%20sur%20la%20brigade%20de%20s%C3%A9curit%C3%A9%20et%20des%20audiences%20%28RBSA%29.md) | Règlement sur la brigade de sécurité et des audiences | RBSA | 2018-04-25 | 2021-05-05 |
+| [F 1 52](F%201%2052%20Loi%20sur%20la%20planification%20p%C3%A9nitentiaire%20%28LPP%C3%A9n%29.md) | Loi sur la planification pénitentiaire | LPPén | 2023-05-20 | 2023-05-20 |
