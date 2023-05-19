@@ -4,7 +4,7 @@ nr: "D 1 11"
 title: "Loi sur les indemnités et les aides financières"
 short: "LIAF"
 link: "https://www.lexfind.ch/fe/de/tol/31715"
-version_date: "2017-05-17"
+version_date: "2023-05-20"
 type: "Loi"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -38,7 +38,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> Sont des indemnités les prestations accordées à des tiers étrangers à l’administration cantonale pour atténuer ou compenser des charges financières découlant de tâches prescrites ou déléguées par le droit cantonal.
 
-<sup>3</sup> Les aides financières sont toujours octroyées pour une durée limitée sans toutefois dépasser quatre ans. Elles peuvent être renouvelées.
+<sup>3</sup> Les aides financières sont toujours octroyées pour une durée limitée sans toutefois dépasser 5 ans. Elles peuvent être renouvelées.<sup>(8)</sup>
 
 <sup>4</sup> Le Conseil d’Etat tient l’inventaire exhaustif des indemnités et des aides financières cantonales allouées en distinguant entre les aides financières et les indemnités.
 
@@ -77,7 +77,7 @@ La présente loi s’applique à toutes les indemnités et les aides financière
 
 <sup>1</sup> La base légale mentionne les conditions de l'octroi, notamment le but, la nature, la durée et le montant des indemnités et des aides financières cantonales.
 
-<sup>2</sup> En dérogation à l'alinéa 1, les aides financières uniques, égales ou inférieures à 200 000 francs ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas 4 ans peuvent être accordées par le Conseil d'Etat par voie d'arrêté.<sup>(5)</sup>
+<sup>2</sup> En dérogation à l’alinéa 1, les aides financières uniques, égales ou inférieures à 800 000 francs ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas 5 ans peuvent être accordées par le Conseil d’Etat par voie d’arrêté.<sup>(8)</sup>
 
 <sup>3</sup> En dérogation à l'alinéa 2, les aides financières uniques, égales ou inférieures à 20 000 francs peuvent être accordées par le département concerné par voie de décision.<sup>(5)</sup>
 
@@ -134,7 +134,7 @@ L'octroi d'une indemnité ou d'une aide financière est conditionné à l'existe
 
 <sup>2</sup> La requête doit être dûment motivée et accompagnée des pièces justificatives nécessaires.
 
-<sup>3</sup> Le requérant, au moment du dépôt de la demande, puis, pour chaque exercice annuel écoulé, doit présenter ou tenir à disposition, notamment :<sup>(1)</sup> a)  son dernier budget et les comptes révisés, établis conformément aux dispositions de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013. Les entités dont le volume des comptes ne justifie pas la soumission aux normes IPSAS, mais dont la subvention annuelle est supérieure à 200 000 francs, présentent leurs comptes conformément aux normes Swiss GAAP RPC. Dans les autres cas, le Conseil d'Etat peut fixer le référentiel comptable applicable, en application de la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013, et de ses dispositions d'application;<sup>(6)</sup>
+<sup>3</sup> Le requérant, au moment du dépôt de la demande, puis, pour chaque exercice annuel écoulé, doit présenter ou tenir à disposition, notamment :<sup>(1)</sup> a)  son dernier budget et les comptes révisés, établis conformément aux dispositions de la loi sur la gestion administrative et financière de l’Etat du 4 octobre 2013. Les entités dont le volume des comptes ne justifie pas la soumission aux normes IPSAS, mais dont la subvention annuelle est supérieure à 800 000 francs, présentent leurs comptes conformément aux normes Swiss GAAP RPC. Dans les autres cas, le Conseil d’Etat peut fixer le référentiel comptable applicable, en application de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, et de ses dispositions d’application;<sup>(8)</sup>
 
 - b)  un document énumérant toutes les indemnités et les aides financières qu’il perçoit;
 - c)  son organigramme, son système salarial et ses conditions de travail;
@@ -166,13 +166,16 @@ Des modifications génératrices de frais supplémentaires ne peuvent être appo
 
 <sup>1</sup> Les montants non dépensés après détermination du résultat comptable établi selon les dispositions et les normes visées à l’article 12, alinéa 3, lettre a, ne peuvent pas être thésaurisés par l’entité. Ils sont restituables à l’Etat selon des modalités à définir. Le Conseil d’Etat fixe, en particulier, un délai à l’entité pour la restitution des montants non dépensés. Au surplus, les articles 28, alinéa 2, et 29 sont applicables.
 
-<sup>2</sup> Restent réservées des dispositions du droit cantonal ou un accord spécifique (contrat de prestations ou analogue) visant notamment à encourager la recherche de fonds privés, une répartition du résultat entre l’entité et l’Etat, la constitution d’une réserve pour déficits futurs.
+<sup>2</sup> En dérogation à l’alinéa 1, les dispositions du droit cantonal ou un accord spécifique (contrat de prestations ou analogue) restent réservés. En particulier, l’Etat encourage la recherche de fonds privés en autorisant la thésaurisation de montants non dépensés aux conditions suivantes :
+
+- a)  cette thésaurisation résulte d’une augmentation de revenus propres ou de recettes provenant de dons privés; ou
+- b)  le requérant démontre qu’elle est nécessaire pour des besoins futurs, de nouvelles prestations ou pour constituer des réserves afin d’entretenir et/ou développer des infrastructures utiles à la délivrance des prestations.<sup>(8)</sup>
 
 ## Chapitre IV Modalités d’octroi
 
-### Art. 18 Limitation de la durée d’octroi <a id="art-18"></a>
+### Art. 18<sup>(8)</sup> Limitation de la durée d’octroi <a id="art-18"></a>
 
-Les aides financières sont octroyées pour une durée limitée qui ne peut excéder quatre ans. Elles peuvent être renouvelées.
+Les aides financières sont octroyées pour une durée limitée qui ne peut excéder 5 ans. Elles peuvent être renouvelées.
 
 ### Art. 19 Indexation et intérêts <a id="art-19"></a>
 
@@ -184,7 +187,7 @@ La validité des contrats de droit public est subordonnée au respect de la form
 
 ### Art. 21 Contenu minimum du contrat de droit public et de la décision <a id="art-21"></a>
 
-Outre les mentions prévues par la présente loi, l'autorité compétente indique notamment, dans le contrat de droit public ou la décision :
+<sup>1</sup> Outre les mentions prévues par la présente loi, l'autorité compétente indique notamment, dans le contrat de droit public ou la décision :
 
 - a)  la base légale, le but et les objectifs visés, le bénéficiaire, la catégorie, la forme, la durée et le montant de l'indemnité ou de l'aide financière;
 - b)  les prestations offertes par le bénéficiaire et les conditions des modifications éventuelles de celles-ci;
@@ -192,13 +195,15 @@ Outre les mentions prévues par la présente loi, l'autorité compétente indiqu
 - d)  le nombre et l'échéance des versements;
 - e)  le moment à partir duquel l'acte déploie ses effets, les conditions de sa révocation ou de sa résiliation et les voies de droit.
 
+<sup>2</sup> Durant la période de 5 ans visée à l’article 18, les parties peuvent négocier des avenants au contrat pour répondre aux évolutions des besoins de la population et du requérant.<sup>(8)</sup>
+
 ## Chapitre V Garantie de l’utilisation conforme à l’affectation
 
 ### Art. 22 Contrôle périodique de l’accomplissement des tâches <a id="art-22"></a>
 
 <sup>1</sup> Le département concerné s’assure que le bénéficiaire exécute la tâche conformément aux conditions légales, aux objectifs fixés et au contrat de droit public ou à la décision.
 
-<sup>2</sup> Périodiquement, mais au moins une fois tous les quatre ans, les aides financières et les indemnités sont examinées par les départements concernés sous l’angle notamment de leur nécessité, leur utilité, leur efficacité, leur efficience et de leur opportunité.
+<sup>2</sup> Périodiquement, mais au moins une fois tous les 5 ans, les aides financières et les indemnités sont examinées par les départements concernés sous l’angle notamment de leur nécessité, leur utilité, leur efficacité, leur efficience et de leur opportunité.<sup>(8)</sup>
 
 <sup>3</sup> Le Conseil d’Etat soumet sans délai au Grand Conseil les résultats des contrôles périodiques effectués par les départements; ce dernier propose, le cas échéant, l’adaptation ou la suppression des indemnités et des aides financières dans le cadre de la loi budgétaire annuelle.
 
@@ -314,3 +319,4 @@ Modifications :
 - 5. n. : 6/3; n.t. : 6/2 02.07.2010 31.08.2010
 - 6. n.t. : 12/3a; a. : 3 04.10.2013 01.01.2014
 - 7. n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (25/4)
+- 8. n. : 21/2; 24.03.2023 20.05.2023 n.t. : 2/3, 6/2, 12/3a, 17/2, 18, 22/2
