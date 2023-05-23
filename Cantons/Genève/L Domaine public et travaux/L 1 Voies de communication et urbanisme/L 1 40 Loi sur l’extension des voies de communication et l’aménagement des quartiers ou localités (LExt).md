@@ -4,7 +4,7 @@ nr: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 short: "LExt"
 link: "https://www.lexfind.ch/fe/de/tol/31245"
-version_date: "2018-09-04"
+version_date: "2023-05-24"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -68,7 +68,7 @@ Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’amé
 
 <sup>5</sup> Sont réputés conformes au plan localisé de quartier au sens de l’alinéa précédent les projets de construction prévoyant des implantations différentes de bâtiments, places extérieures ou garages souterrains à construire, mais respectant les aires d’implantation visées à l’alinéa 1, lettres a et e, ou prévoyant des accès aux places de parcage et aux garages souterrains différents de ceux pouvant figurer sur le plan mais situées dans les secteurs d’accès aux places de parcage et aux garages souterrains. Il en va de même des modifications des espaces libres jouxtant l’implantation des bâtiments et compris à l’intérieur de l’aire d’implantation.<sup>(44)</sup>
 
-<sup>6</sup> Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif aux places de stationnement sur fonds privés, du 16 décembre 2015 <sup>(47)</sup>, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption de ce plan.<sup>(44)</sup>
+<sup>6</sup> Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5, justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles modifications du règlement relatif aux places de stationnement sur fonds privés, du 17 mai 2023<sup>(52)</sup>, en particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption de ce plan.<sup>(44)</sup>
 
 ## Déclaration d’utilité publique
 
@@ -300,7 +300,7 @@ Les contributions prévues à l’article 19 sont recouvrées auprès des intér
 <sup>1</sup> Elles produisent intérêt à 4% l’an dès l’approbation par l’autorité compétente du compte de construction de la voie exécutée ou, si le sectionnement en a été décidé, de la section de voie exécutée. Elles sont exigibles, en capital et intérêts, comme suit :
 
 - a)  pour les immeubles bâtis, sitôt après cette approbation de compte;
-- b)  pour les immeubles non bâtis : 1°  au fur et à mesure et dans la proportion de la revente, 2°  dès qu’il est élevé sur le terrain une construction ayant accès à la route, 3°  en tout cas 5 ans après l’approbation du compte de construction de la voie.
+- b)  pour les immeubles non bâtis : 1° au fur et à mesure et dans la proportion de la revente, 2° dès qu’il est élevé sur le terrain une construction ayant accès à la route, 3° en tout cas 5 ans après l’approbation du compte de construction de la voie.
 
 <sup>2</sup> Le Conseil d’Etat peut, suivant le cas, étendre les délais de paiement.
 
@@ -393,30 +393,28 @@ Modifications :
 - 3. n.t. : 35 phr. 2 16.05.1958 23.05.1958
 - 4. a. : 37, 40, 42 (d. : 43 >> 42) 15.11.1958 01.04.1959 Création du rs/GE
 - 5. n.t. : 21/2 18.02.1959 01.04.1959
-- 6. a. : 35-36 24.02.1961 01.12.1961
+- 6. a. : 35, 36 24.02.1961 01.12.1961
 - 7. n.t. : 2/2 phr. 2, 20/3, 23 phr. 2 23.06.1961 07.05.1961
 - 8. a. : 30, 32 28.04.1967 24.06.1967
 - 9. n.t. : 1bis/3 21.12.1968 01.02.1969
 - 10. n.t. : 20/3, 23 phr. 2 29.05.1970 21.06.1971
-- 11. n.t. : restructuration des articles 1bis-6, 19.05.1978 01.07.1978 33/2
+- 11. n.t. : restructuration des articles 1bis à 6, 19.05.1978 01.07.1978 33/2
 - 12. n.t. : 21/2 07.05.1981 01.01.1982
 - 13. n.t. : 3, 5/4 24.02.1983 23.04.1983
-- 14. n. : chap. IIA (15A-15F) 26.06.1983 01.07.1983
-- 15. n. : 15G; 18.09.1987 26.11.1987 n.t. : chap. I, 1-6, 9, chap. IIA, 15A, 15C-15D, 15F, 16, 17/1-2, 18, 19/1, 31, 33/1, 34, 39;
-- a. : 7-8, 10
+- 14. n. : chap. IIA, 15A, 15B, 15C, 15D, 15E, 26.06.1983 01.07.1983 15F
+- 15. n. : 15G; 18.09.1987 26.11.1987 n.t. : chap. I, 1, 2, 3, 4, 5, 6, 9, chap. IIA, 15A, 15C, 15D, 15F, 16, 17/1, 17/2, 18, 19/1, 31, 33/1, 34, 39;
+- a. : 7, 8, 10
 - 16. n.t. : 2/1, 20/3, 23 14.04.1988 11.06.1988
 - 17. n.t. : 5/7 06.05.1988 02.07.1988
 - 18. n. : 7 15.09.1989 11.11.1989
 - 19. n.t. : 15F/1 09.04.1992 13.06.1992
-- 20. n.t. : 1, 5/1-4, 5/8-10, 15D 29.04.1993 26.06.1993
+- 20. n.t. : 1, 5/1, 5/2, 5/3, 5/4, 5/8, 5/9, 5/10, 29.04.1993 26.06.1993 15D
 - 21. n.t. : dénomination du département (1/2) 28.04.1994 25.06.1994
 - 22. n. : 15A/3 16.06.1994 06.08.1994
-- 23. n. : 10; n.t. : 9 01.12.1995 27.01.1996
-- 24. n. : 15F/2 phr. 2; n.t. : 2/3, 5 23.01.1998 21.03.1998
-- 25. n.t. : 15A/3 28.05.1998 18.07.1998 26. n.t. : 5/6 11.06.1999 01.01.2000 27. n. : 3/3c; n.t. : 3/3a 16.03.2000 13.05.2000 28. n. : 35; n.t. : 3; a. : 4, 6, 17-18 30.08.2001 27.10.2001 29. n. : 35/2; n.t. : 15C, 15D/a, 15D/c 29.11.2002 25.01.2003 30. n. : 1/4, 5/12; 27.06.2003 23.08.2003 n.t. : (d. : 5/11 >> 5/13), 5/4-11
+- 23. n. : 10; n.t. : 9 01.12.1995 27.01.1996 24. n. : 15F/2 phr. 2; n.t. : 2/3, 5 23.01.1998 21.03.1998 25. n.t. : 15A/3 28.05.1998 18.07.1998 26. n.t. : 5/6 11.06.1999 01.01.2000 27. n. : 3/3c; n.t. : 3/3a 16.03.2000 13.05.2000 28. n. : 35; n.t. : 3; a. : 4, 6, 17, 18 30.08.2001 27.10.2001 29. n. : 35/2; n.t. : 15C, 15D/a, 15D/c 29.11.2002 25.01.2003 30. n. : 1/4, 5/12; 27.06.2003 23.08.2003 n.t. : (d. : 5/11 >> 5/13) 5/4, 5/5, 5/6, 5/7, 5/8, 5/9, 5/10, 5/11
 
-31\. n. : 5/14; a. : 2, 33 01.04.2004 29.05.2004 32. n. : (d. : 3/5-11 >> 3/6-12) 3/5, (d. : 35/1- 27.08.2004 26.10.2004 2 >> 35/2-3) 35/1; n.t. : 3/3, 3/11-12 33. n.t. : rectification selon 7C/1, B 2 05 (1, 30.05.2006 30.05.2006 3, 12, 21, 31) 34. n. : 3/1f; n.t. : 3/5 07.03.2010 05.08.2010 35. n.t. : rectification selon 7C/1, B 2 05 (1/2) 18.05.2010 18.05.2010 36. n.t. : 21/2 28.11.2010 01.01.2011 37. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (15F/1) 38. n. : 2, 4 23.06.2011 30.08.2011 39. n.t. : rectification selon 7C/1, B 2 05 15.05.2012 15.05.2012 (3/6, 9) 40. n.t. : rectification selon 7C/1, B 2 05 (1/2 03.09.2012 03.09.2012 (sous-note)) 41. n.t. : 21/2 11.10.2012 01.01.2013 42. n.t. : rectification selon 7C/1, B 2 05 11.11.2013 11.11.2013 (35/2) 43. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (1/2 (sous-note), 1/2) 44. n. : 3/1g, (d. : 3/6-12 >> 3/7-13) 3/6, 35/4; 23.01.2015 21.03.2015 n.t. : 1/2, 1/3, 3/1a, 3/1c, 3/1e, 3/3 phr. 1, 3/4, 3/5, 3/12, 3/13;
+31\. n. : 5/14; a. : 2, 33 01.04.2004 29.05.2004 32. n. : (d. : 3/5-11 >> 3/6-12) 3/5, 27.08.2004 26.10.2004 (d. : 35/1-2 >> 35/2-3) 35/1; n.t. : 3/3, 3/11, 3/12 33. n.t. : rectification selon 7C/1, B 2 05 (1, 30.05.2006 30.05.2006 3, 12, 21, 31) 34. n. : 3/1f; n.t. : 3/5 07.03.2010 05.08.2010 35. n.t. : rectification selon 7C/1, B 2 05 (1/2) 18.05.2010 18.05.2010 36. n.t. : 21/2 28.11.2010 01.01.2011 37. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (15F/1) 38. n. : 2, 4 23.06.2011 30.08.2011 39. n.t. : rectification selon 7C/1, B 2 05 15.05.2012 15.05.2012 (3/6, 9) 40. n.t. : rectification selon 7C/1, B 2 05 (1/2 03.09.2012 03.09.2012 (sous-note)) 41. n.t. : 21/2 11.10.2012 01.01.2013 42. n.t. : rectification selon 7C/1, B 2 05 11.11.2013 11.11.2013 (35/2) 43. n.t. : rectification selon 7C/1, B 2 05 15.05.2014 15.05.2014 (1/2 (sous-note), 1/2) 44. n. : 3/1g, (d. : 3/6-12 >> 3/7-13) 3/6, 35/4; 23.01.2015 21.03.2015 n.t. : 1/2, 1/3, 3/1a, 3/1c, 3/1e, 3/3 phr. 1, 3/4, 3/5, 3/12, 3/13;
 
 - a. : 35/1
 
-45\. n.t. : 4/1 23.01.2015 21.03.2015 46. n.t. : rectification selon 7C/1, B 2 05 15.05.2015 15.05.2015 (35/2) 47. n.t. : rectification selon 7C/1, B 2 05 (3/6) 23.12.2015 23.12.2015 48. n. : (d. : 5/2-14 >> 5/3-15) 5/2; 23.09.2016 19.11.2016 n.t. : 5/4, 5/5, 5/6, 5/11 49. n.t. : rectification selon 7C/1, B 2 05 21.02.2017 21.02.2017 (5/10, 10/3, 15D/a) 50. a. : 4 10.06.2018 30.06.2018 51. n.t. : rectification selon 7C/1, B 2 05 (1/2 04.09.2018 04.09.2018 (sous-note), 1/2, 5/4, 5/5, 5/6)
+45\. n.t. : 4/1 23.01.2015 21.03.2015 46. n.t. : rectification selon 7C/1, B 2 05 15.05.2015 15.05.2015 (35/2) 47. n.t. : rectification selon 7C/1, B 2 05 (3/6) 23.12.2015 23.12.2015 48. n. : (d. : 5/2-14 >> 5/3-15) 5/2; 23.09.2016 19.11.2016 n.t. : 5/4, 5/5, 5/6, 5/11 49. n.t. : rectification selon 7C/1, B 2 05 21.02.2017 21.02.2017 (5/10, 10/3, 15D/a) 50. a. : 4 10.06.2018 30.06.2018 51. n.t. : rectification selon 7C/1, B 2 05 (1/2 04.09.2018 04.09.2018 (sous-note), 1/2, 5/4, 5/5, 5/6) 52. n.t. : rectification selon 7C/1, B 2 05 (3/6) 24.05.2023 24.05.2023
