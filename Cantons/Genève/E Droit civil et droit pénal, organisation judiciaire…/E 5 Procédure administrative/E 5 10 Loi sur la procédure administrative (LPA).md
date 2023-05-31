@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2019-09-07"
+version_date: "2023-06-01"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -701,7 +701,8 @@ Le recours n’est en outre pas recevable contre :
 - b)  les procédures en matière de marchés publics;
 - c)  les procédures de mises en détention, d’assignations territoriales, d’interdictions territoriales et de mises en rétention prévues par la loi d’application de la loi fédérale sur les étrangers, du 16 juin 1988;
 - d)  les procédures en matière de violences domestiques;
-- e)  les procédures soumises aux règles de la loi de procédure fiscale, du 4 octobre 2001.
+- e)  les procédures soumises aux règles de la loi de procédure fiscale, du 4 octobre 2001;
+- f)   les procédures en matière de destitution d’un membre du Conseil d’Etat pour incapacité durable d’exercer la fonction.<sup>(31)</sup>
 
 #### Art. 64 Acte de recours <a id="art-64"></a>
 
@@ -1055,3 +1056,4 @@ Modifications :
 | 28. n.t. : 65B/4 | 25.11.2016 01.01.2018 |
 | 29. n.t. : 5/e, 9/3, 12/2 | 22.09.2017 01.05.2018 |
 | 30. n. : 20A, 28A; n.t. : 28/3 | 06.06.2019 07.09.2019 |
+| 31. n. : 63/2f | 28.01.2022 01.06.2023 |
