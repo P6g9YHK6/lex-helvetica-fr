@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
+![Actes: 10](https://img.shields.io/badge/Actes-10-A3261F)
 
 ## Actes
 
@@ -16,3 +16,5 @@
 | [E 6 15](E%206%2015%20Loi%20sur%20la%20profession%20d%27huissier%20judiciaire%20%28LHJ%29.md) | Loi sur la profession d'huissier judiciaire | LHJ | 2011-01-01 | 2021-08-31 |
 | [E 6 15.04](E%206%2015.04%20R%C3%A8glement%20sur%20l%E2%80%99exercice%20de%20la%20profession%20d%E2%80%99huissier%20judiciaire%20%28RHJ%29.md) | Règlement sur l’exercice de la profession d’huissier judiciaire | RHJ | 2002-03-14 | 2021-08-31 |
 | [E 6 15.06](E%206%2015.06%20R%C3%A8glement%20fixant%20le%20tarif%20des%20%C3%A9moluments%20des%20huissiers%20judiciaires%20%28REmHJ%29.md) | Règlement fixant le tarif des émoluments des huissiers judiciaires | REmHJ | 1996-09-05 | 2011-04-14 |
+| [E 6 25](E%206%2025%20Loi%20sur%20la%20m%C3%A9diation%20%28LM%C3%A9diation%29.md) | Loi sur la médiation | LMédiation | 2023-06-01 | 2023-06-01 |
+| [E 6 25.03](E%206%2025.03%20R%C3%A8glement%20relatif%20aux%20m%C3%A9diatrices%20et%20m%C3%A9diateurs%20asserment%C3%A9s%20%28RMA%29.md) | Règlement relatif aux médiatrices et médiateurs assermentés | RMA | 2023-06-01 | 2023-06-01 |
