@@ -4,7 +4,7 @@ nr: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 short: "LRGC"
 link: "https://www.lexfind.ch/fe/de/tol/31350"
-version_date: "2023-05-13"
+version_date: "2023-06-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -53,8 +53,10 @@ Le Grand Conseil a notamment les compétences suivantes :
 - o)  se prononcer sur les pétitions;
 - p)  se prononcer sur les demandes de levée du secret dans les cas où la présente loi impose une obligation de secret aux députés ou à d’autres personnes, à moins que la loi n’attribue cette compétence au bureau ou à une commission du Grand Conseil;<sup>(46)</sup>
 - q)  exercer le droit d’initiative cantonal;<sup>(47)</sup>
-- r)   se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
-- s)  saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion.<sup>(111)</sup>
+- r)  se prononcer sur les demandes de levée d'immunité; revêtant un caractère politique prépondérant au sens de l'article 86, alinéa 3, de la loi du 17 juin 2005 sur le Tribunal fédéral, les décisions en matière de levée d’immunité ne sont pas sujettes à recours cantonal;<sup>(83)</sup>
+- s)  saisir la Cour des comptes. Cette compétence est exercée par la commission des finances ou la commission de contrôle de gestion;<sup>(111)</sup>
+- t)   se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance; revêtant un caractère politique prépondérant et étant adoptées par le Grand Conseil, avant d’être soumises au référendum obligatoire, les résolutions de destitution pour perte de confiance ne sont pas sujettes à recours cantonal;<sup>(143)</sup>
+- u)  se prononcer sur les propositions de résolution de destitution d’un membre du Conseil d’Etat pour incapacité durable d’exercer la fonction; les résolutions de destitution pour incapacité durable d’exercer la fonction sont sujettes à recours cantonal.<sup>(143)</sup>
 
 #### Art. 3<sup>(105)</sup> Modes d’initiatives <a id="art-3"></a>
 
@@ -113,7 +115,7 @@ Les membres du Grand Conseil exercent leur droit d’initiative en présentant :
 <sup>1</sup> Le Grand Conseil doit être convoqué en session extraordinaire par son président, dans les formes prévues à l’article 7, alinéa 1, et à l’article 8, alinéas 1 et 2 :
 
 - a)  soit après consultation du bureau;
-- b)  soit sur la demande écrite de 30 députés;
+- b)  soit sur la demande écrite de 30 de ses membres, dans la limite de la représentation proportionnelle des groupes en séance plénière;<sup>(143)</sup>
 - c)  soit sur la demande du Conseil d’Etat.
 
 <sup>2</sup> Dans les sessions extraordinaires, le Grand Conseil ne peut s’occuper que des objets pour lesquels il a été convoqué.
@@ -762,9 +764,13 @@ La loi d'application du code pénal suisse et d'autres lois fédérales en mati�
 
 <sup>3</sup> Les rapporteurs de commission prennent place à la table ad hoc pendant la discussion des rapports. Ils prennent les premiers la parole, en commençant par celui de la majorité.
 
+<sup>4</sup> Le membre du Conseil d’Etat visé par une proposition de résolution de destitution pour perte de confiance peut prendre la parole en dernier.<sup>(143)</sup>
+
+<sup>5</sup> Il en va de même du membre du Conseil d’Etat visé par une proposition de résolution de destitution pour incapacité durable d’exercer la fonction. Si cette personne n’est pas en mesure de prendre la parole, son message ou celui de la personne le représentant est lu en dernier.<sup>(143)</sup>
+
 ##### Art. 72A<sup>(65)</sup> Mode de traitement des objets <a id="art-72a"></a>
 
-<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :   débat accéléré; IV :  procédure sans prise de parole.<sup>(146)</sup>
+<sup>1</sup> Les objets donnant lieu à débat sont classés dans l’une des catégories suivantes : I :    débat libre; II :   débat organisé; III :  débat accéléré; IV :  procédure sans prise de parole.<sup>(147)</sup>
 
 <sup>2</sup> Lorsqu’il arrête le programme de la session, le bureau décide, après consultation des chefs de groupes, des catégories dans lesquelles classer les objets qui seront soumis à délibération.
 
@@ -790,7 +796,7 @@ En débat libre, les règles générales prévues aux articles 71 et 72 s’appl
 
 En débat accéléré, seuls ont droit à la parole les rapporteurs, un représentant par groupe et le représentant du Conseil d’Etat. Ils ne peuvent s'exprimer qu'une fois. Leur temps de parole est limité à 3 minutes.
 
-##### Art. 72E<sup>(146)</sup> Procédure sans prise de parole <a id="art-72e"></a>
+##### Art. 72E<sup>(147)</sup> Procédure sans prise de parole <a id="art-72e"></a>
 
 <sup>1</sup> Dans cette procédure, il n’y a aucune prise de parole et le Grand Conseil passe au vote immédiatement. En dérogation à l’article 78A, une demande de renvoi en commission ou d’ajournement est mise aux voix immédiatement, sans autre prise de parole.
 
@@ -1009,7 +1015,7 @@ Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle 
 
 <sup>4</sup> Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes formées par un député au nom du bureau ou d'une commission unanime.<sup>(106)</sup>
 
-<sup>5</sup> Les objets non controversés inscrits en catégorie III ou IV au sens de l’article 72A, alinéa 1, de la présente loi sont traités lors de la séance des extraits. Un chef de groupe peut demander la sortie des extraits ou un changement de la catégorie IV vers la catégorie III.<sup>(146)</sup>
+<sup>5</sup> Les objets non controversés inscrits en catégorie III ou IV au sens de l’article 72A, alinéa 1, de la présente loi sont traités lors de la séance des extraits. Un chef de groupe peut demander la sortie des extraits ou un changement de la catégorie IV vers la catégorie III.<sup>(147)</sup>
 
 <sup>6</sup> Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion, les propositions de résolution, les postulats et les rapports divers à l’ordre du jour depuis plus d’une année.<sup>(119)</sup>
 
@@ -1136,7 +1142,7 @@ Les élections ont lieu au scrutin secret.
 - d)  le bureau communique au Conseil d'Etat, pour consultation, les candidatures recevables accompagnées de leur curriculum vitae et fixe un délai pour une réponse écrite. Dans le même temps, la commission législative auditionne les candidats et peut émettre un préavis qui est transmis au bureau;
 - e)  les dossiers de candidatures, accompagnés de la réponse du Conseil d'Etat et de l'éventuel préavis de la commission législative, sont remis aux chefs de groupes au plus tard le lundi de la session du Grand Conseil prévue pour l'élection.<sup>(122)</sup>
 
-#### Art. 107B<sup>(145)</sup> Elections des représentants du Grand Conseil dans les institutions de droit public <a id="art-107b"></a>
+#### Art. 107B<sup>(146)</sup> Elections des représentants du Grand Conseil dans les institutions de droit public <a id="art-107b"></a>
 
 <sup>1</sup> Le bureau s’assure que les candidatures proposées au Grand Conseil respectent la parité des sexes au sein de chaque conseil d’établissement soumis à la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, à raison de 40% au moins du sexe sous-représenté.
 
@@ -1371,9 +1377,7 @@ Lorsqu’un projet de loi comprend une annexe, l’assemblée vote exclusivement
 
 ##### Section 2<sup>(101)</sup> Budget
 
-###### Art. 137<sup>(128)</sup> Débat sur le budget <a id="art-137"></a>
-
-##### Premier débat
+###### Art. 137<sup>(128)</sup> Débat sur le budget Premier débat  <a id="art-137"></a>
 
 <sup>1</sup> Le premier débat porte sur l’entrée en matière de la loi établissant le budget de l’Etat de Genève.
 
@@ -1441,9 +1445,9 @@ Les lois dont l’entrée en vigueur ne souffre aucun retard peuvent être décl
 
 #### Art. 143 Définition <a id="art-143"></a>
 
-La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1°  présenter un projet de loi, 2°  adopter ou modifier un règlement, ou prendre un arrêté;
+La motion est une proposition faite au Grand Conseil par un de ses membres. Elle a pour but :<sup>(52)</sup> a)  soit d’inviter le Conseil d’Etat à étudier une question déterminée en vue de : 1° présenter un projet de loi, 2° adopter ou modifier un règlement, ou prendre un arrêté;
 
-- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1°  un projet de loi, 2°  une motion, 3°  une résolution, 4°  un rapport.<sup>(37)</sup>
+- b)  soit de charger une commission d’élaborer, sur un objet déterminé : 1° un projet de loi, 2° une motion, 3° une résolution, 4° un rapport.<sup>(37)</sup>
 
 #### Art. 144<sup>(19)</sup> Forme de la proposition <a id="art-144"></a>
 
@@ -1680,9 +1684,91 @@ Les responsables d’une pétition peuvent en tout temps la retirer.
 
 <sup>2</sup> Les décisions spécifiques concernant certains rapports sont réservées.
 
-#### Chapitre XIV<sup>(83)</sup>
+#### Chapitre XIV<sup>(143)</sup> Destitution d’un membre du Conseil d’Etat pour perte de confiance
 
-##### Art. 175<sup>(83)</sup> <a id="art-175"></a>
+##### Art. 175<sup>(143)</sup> Principe <a id="art-175"></a>
+
+<sup>1</sup> Chaque membre du Conseil d’Etat peut être destitué par le biais d’une résolution, lorsqu’en raison de son comportement, il n’est plus en mesure de bénéficier, auprès du corps électoral, d’une confiance suffisante pour exercer ses fonctions.
+
+<sup>2</sup> Sous réserve des dispositions spéciales du présent chapitre, la procédure est régie par la présente loi.
+
+<sup>3</sup> La loi sur la procédure administrative, du 12 septembre 1985, n’est pas applicable.
+
+##### Art. 175A<sup>(143)</sup> Forme de la proposition de résolution <a id="art-175a"></a>
+
+La proposition de résolution de destitution pour perte de confiance, accompagnée d’un bref exposé des motifs, est signée par au moins 40 membres du Grand Conseil, dans la limite de la représentation proportionnelle des groupes en séance plénière.
+
+##### Art. 175B<sup>(143)</sup> Délai de carence et fin de la procédure <a id="art-175b"></a>
+
+<sup>1</sup> La proposition de résolution de destitution pour perte de confiance ne peut être déposée moins d’une année avant la fin du mandat du Conseil d’Etat.
+
+<sup>2</sup> La démission ou le décès mettent fin d’office à la procédure de destitution pour perte de confiance.
+
+##### Art. 175C<sup>(143)</sup> Commission compétente <a id="art-175c"></a>
+
+<sup>1</sup> La proposition de résolution de destitution pour perte de confiance est renvoyée à l’examen de la commission des droits politiques et du règlement du Grand Conseil.
+
+<sup>2</sup> L’article 152, alinéa 4, de la présente loi n’est pas applicable.
+
+##### Art. 175D<sup>(143)</sup> Rapport et délais de traitement <a id="art-175d"></a>
+
+<sup>1</sup> Le rapport portant sur une résolution de destitution pour perte de confiance doit être présenté au Grand Conseil lors de la session suivant le renvoi de la proposition en commission des droits politiques et du règlement du Grand Conseil.
+
+<sup>2</sup> Le rapport est examiné lors de cette même session. L’article 78A de la présente loi ne s’applique pas.
+
+##### Art. 175E<sup>(143)</sup> Acceptation et référendum obligatoire <a id="art-175e"></a>
+
+<sup>1</sup> La résolution de destitution pour perte de confiance doit être acceptée à la majorité des trois quarts des voix exprimées, les abstentions n’étant pas prises en considération, mais au moins à la majorité des membres du Grand Conseil.
+
+<sup>2</sup> En cas d’acceptation par le Grand Conseil, la résolution de destitution pour perte de confiance est soumise au référendum obligatoire.
+
+#### Chapitre XIVA<sup>(143)</sup> Destitution d’un membre du Conseil d’Etat pour incapacité durable d’exercer la fonction 
+
+##### Art. 175F<sup>(143)</sup> Principe <a id="art-175f"></a>
+
+<sup>1</sup> Un membre du Conseil d’Etat incapable durablement d’exercer sa fonction peut être destitué par le biais d’une résolution.
+
+<sup>2</sup> L’incapacité durable d’exercer la fonction est admise lorsque les conditions suivantes sont réunies :
+
+- a)  le membre du Conseil d’Etat concerné n’est manifestement plus en mesure d’exercer sa fonction, notamment en raison de graves problèmes de santé;
+- b)  cette situation est appelée à durer;
+- c)  le membre du Conseil d’Etat concerné n’a pas démissionné en bonne et due forme dans un délai raisonnable.
+
+##### Art. 175G<sup>(143)</sup> Dépôt de la proposition de résolution <a id="art-175g"></a>
+
+<sup>1</sup> La proposition de résolution de destitution pour incapacité durable d’exercer la fonction peut être déposée par le Bureau du Grand Conseil à la majorité des deux tiers ou par le Conseil d’Etat.
+
+<sup>2</sup> La démission, le décès ou la réélection mettent fin d’office à la procédure de destitution pour incapacité durable d’exercer la fonction.
+
+##### Art. 175H<sup>(143)</sup> Commission compétente <a id="art-175h"></a>
+
+<sup>1</sup> La proposition de résolution pour incapacité durable d’exercer la fonction est renvoyée à l’examen de la commission des droits politiques et du règlement du Grand Conseil.
+
+<sup>2</sup> L’article 152, alinéa 4, de la présente loi n’est pas applicable.
+
+##### Art. 175I<sup>(143)</sup> Rapport et délais de traitement <a id="art-175i"></a>
+
+<sup>1</sup> Le rapport portant sur une résolution de destitution pour incapacité durable d’exercer la fonction doit être motivé.
+
+<sup>2</sup> Il doit être présenté au Grand Conseil au plus tard lors de la seconde session suivant le renvoi de la proposition de résolution en commission.
+
+<sup>3</sup> Le rapport est examiné au cours de la session lors de laquelle il a été déposé. L’article 78A de la présente loi ne s’applique pas.
+
+##### Art. 175J<sup>(143)</sup> Acceptation <a id="art-175j"></a>
+
+<sup>1</sup> La résolution de destitution doit être acceptée à la majorité des trois quarts des voix exprimées, les abstentions n’étant pas prises en considération, mais au moins à la majorité des membres du Grand Conseil.
+
+<sup>2</sup> Le Mémorial et la résolution acceptée sont notifiés au membre du Conseil d’Etat visé par la proposition de résolution.
+
+##### Art. 175K<sup>(143)</sup> Protection des données personnelles <a id="art-175k"></a>
+
+Il est veillé au respect de la personnalité et des données personnelles sensibles du membre du Conseil d’Etat visé par la proposition de résolution notamment dans le cadre du rapport de la commission, ainsi que lors des débats en séance plénière.
+
+##### Art. 175L<sup>(143)</sup> Recours <a id="art-175l"></a>
+
+<sup>1</sup> Les résolutions prononçant la destitution pour incapacité durable d’exercer la fonction peuvent faire l’objet d’un recours auprès de la chambre administrative de la Cour de justice, conformément à la loi sur la procédure administrative, du 12 septembre 1985.
+
+<sup>2</sup> Le recours n’a pas d’effet suspensif.
 
 ### Chapitre XV Forme et communication des actes
 
@@ -2030,9 +2116,9 @@ Lors de la dissolution d’une commission, son président doit remettre au sauti
 - a)  les demandes de crédits supplémentaires, lorsqu'elles ne sont pas de la compétence du Conseil d'Etat;
 - b)  l'approbation des abandons de créances supérieurs à 500 000 francs décidés par le Conseil d'Etat concernant la gestion des créances et des actifs résiduels repris de la Fondation de valorisation des actifs de la Banque cantonale de Genève.
 
-<sup>3</sup> Les demandes de crédits supplémentaires visées à l’alinéa 2 du présent article, de même que leurs annexes, sont publiées sur le site Internet du Grand Conseil à réception de celles-ci.<sup>(143)</sup>
+<sup>3</sup> Les demandes de crédits supplémentaires visées à l’alinéa 2 du présent article, de même que leurs annexes, sont publiées sur le site Internet du Grand Conseil à réception de celles-ci.<sup>(144)</sup>
 
-<sup>4</sup> Les décisions de la commission des finances relatives aux demandes de crédits supplémentaires font l’objet d’une communication publique de la commission, informant sur les votes finaux et les positions des groupes. Ce texte doit refléter brièvement l’avis de la majorité et de minorités éventuelles. Elle est publiée sur le site Internet du Grand Conseil.<sup>(143)</sup>
+<sup>4</sup> Les décisions de la commission des finances relatives aux demandes de crédits supplémentaires font l’objet d’une communication publique de la commission, informant sur les votes finaux et les positions des groupes. Ce texte doit refléter brièvement l’avis de la majorité et de minorités éventuelles. Elle est publiée sur le site Internet du Grand Conseil.<sup>(144)</sup>
 
 ##### Section 4A<sup>(31)</sup> Commission de contrôle de gestion
 
@@ -2215,9 +2301,9 @@ Un tableau indiquant le nombre, la nature des recours en grâce et les décision
 
 <sup>6</sup> L’alinéa 5 s’applique par analogie aux demandes de levée du secret qui sont du ressort du Grand Conseil.<sup>(46)</sup>
 
-<sup>7</sup> La commission législative examine l’application de l’article 113 de la constitution de la République et canton de Genève, du 14 octobre 2012. Elle rend rapport au Grand Conseil qui statue, en principe, par voie de résolution sur la situation extraordinaire et sur les mesures prises par le Conseil d’Etat pour protéger la population.<sup>(144)</sup>
+<sup>7</sup> La commission législative examine l’application de l’article 113 de la constitution de la République et canton de Genève, du 14 octobre 2012. Elle rend rapport au Grand Conseil qui statue, en principe, par voie de résolution sur la situation extraordinaire et sur les mesures prises par le Conseil d’Etat pour protéger la population.<sup>(145)</sup>
 
-<sup>8</sup> La commission législative examine les mesures générales et abstraites prises par le Conseil d’Etat en application de l’article 40 de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012. Elle rend rapport au Grand Conseil et peut lui soumettre des propositions, en principe par voie de résolution.<sup>(144)</sup>
+<sup>8</sup> La commission législative examine les mesures générales et abstraites prises par le Conseil d’Etat en application de l’article 40 de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme, du 28 septembre 2012. Elle rend rapport au Grand Conseil et peut lui soumettre des propositions, en principe par voie de résolution.<sup>(145)</sup>
 
 ##### Art. 216A<sup>(59)</sup> Rectifications formelles et matérielles <a id="art-216a"></a>
 
@@ -2294,6 +2380,8 @@ Dès le début de la législature, le Grand Conseil nomme une commission de 15 m
 
 <sup>3</sup> De surcroît, cette commission se prononce sur les cas d’incompatibilité. A cet effet, elle reste en charge jusqu’à la première séance de la législature qui suit.
 
+<sup>4</sup> La commission est compétente pour examiner les propositions de résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance ainsi que celles pour incapacité durable d’exercer sa fonction.<sup>(143)</sup>
+
 ###### Art. 224A<sup>(105)</sup> Incompatibilités <a id="art-224a"></a>
 
 <sup>1</sup> Pour les députés nouvellement élus et les députés suppléants, la commission se détermine d’office, pour autant qu’ils aient accepté leur mandat. Dans tous les autres cas, la commission est saisie par le bureau du Grand Conseil. Le député concerné est entendu.
@@ -2307,6 +2395,28 @@ Dès le début de la législature, le Grand Conseil nomme une commission de 15 m
 <sup>5</sup> Le bureau du Grand Conseil fixe le délai dans lequel le député ou le député suppléant doit se rendre compatible.
 
 <sup>6</sup> Si le député ou le député suppléant ne s’exécute pas, le Grand Conseil le déclare d’office démissionnaire.
+
+###### Art. 224B<sup>(143)</sup> Destitution d’un membre du Conseil d’Etat pour perte de confiance <a id="art-224b"></a>
+
+<sup>1</sup> La commission auditionne le membre du Conseil d’Etat visé par la proposition de résolution de destitution pour perte de confiance et la présidence du Conseil d’Etat ou la vice-présidence lorsque la présidence est visée par la proposition de résolution.
+
+<sup>2</sup> Elle peut également procéder à d’autres auditions.
+
+###### Art. 224C<sup>(143)</sup> Destitution d’un membre du Conseil d’Etat pour incapacité durable d’exercer sa fonction – Audition  <a id="art-224c"></a>
+
+<sup>1</sup> La commission auditionne le membre du Conseil d’Etat visé par la proposition de résolution de destitution pour incapacité durable d’exercer la fonction ou une personne le représentant.
+
+<sup>2</sup> Elle auditionne la présidence du Conseil d’Etat ou la vice-présidence lorsque la présidence est visée par la proposition de résolution.
+
+<sup>3</sup> Elle peut également procéder à d’autres auditions.
+
+###### Art. 224D<sup>(143)</sup> Destitution pour incapacité durable d’exercer la fonction d’un membre du Conseil d’Etat – Procès-verbaux  <a id="art-224d"></a>
+
+<sup>1</sup> Un procès-verbal des travaux de la commission est établi. Il n’est transmis qu’aux membres de la commission et à sa ou son secrétaire scientifique.
+
+<sup>2</sup> Le procès-verbal est transmis pour d’éventuelles corrections, à leur demande, aux personnes auditionnées, pour la partie qui concerne leur audition.
+
+<sup>3</sup> Les personnes visées à l’article 224C, alinéa 1, de la présente loi peuvent accéder, à leur demande, à l’intégralité du procès-verbal des travaux et des documents de la commission en relation avec le traitement de la résolution.
 
 #### Section 17 Commission des visiteurs officiels du Grand Conseil
 
@@ -2568,31 +2678,31 @@ Modifications :
 - 3. n.t. : 227/2 16.03.1989 20.05.1989
 - 4. n.t. : section 13 du chap. II du titre IV, 12.05.1989 08.07.1989 221
 - 5. n. : section 18 du chap. II du titre IV, 06.10.1989 02.12.1989 230A
-- 6. n.t. : section 1 du chap. II du titre IV, 01.12.1989 27.01.1990 198/1-2
+- 6. n.t. : section 1 du chap. II du titre IV, 01.12.1989 27.01.1990 198/1, 198/2
 - 7. n.t. : 214 26.01.1990 24.03.1990
 - 8. n.t. : section 14 du chap. II du titre IV, 01.03.1990 28.04.1990 222
-- 9. n. : section 3A-3B du chap. II du titre IV, 21.06.1990 18.08.1990 200A-200B
+- 9. n. : section 3A du chap. II du titre IV, 21.06.1990 18.08.1990 section 3B du chap. II du titre IV, 200A, 200B
 - 10. n.t. : section 14 du chap. II du titre IV, 20.06.1991 17.08.1991 222/1
 - 11. n.t. : 107/3, 108/1 20.06.1991 17.08.1991
 - 12. n.t. : 200B/2 16.02.1992 10.03.1992
 - 13. n. : section 19 du chap. II du titre IV, 13.03.1992 09.05.1992 230B
-- 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4-5, section 11 du chap. II du titre IV, 218/1, 219/1
+- 14. n.t. : 2/n, 87, 95/1c ch. 8, chap. XIV du 13.03.1992 21.07.1992 titre III, 175/1, 175/4, 175/5, section 11 du chap. II du titre IV, 218/1, 219/1
 - 15. n. : 224A; 05.06.1992 04.11.1993 n.t. : section 16 du chap. II du titre IV, 224
 - 16. n.t. : 207/1 12.11.1992 16.01.1993
-- 17. n. : 119A-119B, 122A-122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2
+- 17. n. : 119A, 119B, 122A, 122B, 123A, 01.04.1993 22.05.1993 180/1g; n.t. : 119, 120, 121, 122, 123, 216/2
 - 18. n. : 179/4 25.06.1993 04.11.1993
-- 19. n. : 32A-32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A-162D, 216/5; n.t. : 8/1-2, 9/1-2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72-74/1, 79, 88/1, 95/1b, 95/2, 102-103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144-145, 146/2, 151-152, 153/2, 158-159, 162, 178/2, 180/1b, 180/1e, 186/2-3, 189/4, 192/3, 194/2, 195, 203/2-4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
-- a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213-215
+- 19. n. : 32A, 32B, 47/1d, 48/2, 79A, 89/2, 03.12.1993 29.01.1994 98/2, 107A, (d. : 109/1-4 >> 109/2-5) 109/1, chap. X A du titre III, 162A, 162B, 162C, 162D, 216/5; n.t. : 8/1, 8/2, 9/1, 9/2, 10/1 phr. 1, 13, 27, 32/1f, 47/2, 49/b, 72, 73, 74/1, 79, 88/1, 95/1b, 95/2, 102, 103, 105/1, 106, 107, 108, 115/5, 125, 130/1, 144, 145, 146/2, 151, 152, 153/2, 158, 159, 162, 178/2, 180/1b, 180/1e, 186/2, 186/3, 189/4, 192/3, 194/2, 195, 203/2, 203/3, 203/4, 205/2, (a. : 205/3, d. : 205/4-10 >> 205/3-9) 205/4, 225/1, section 18 du chap. II du titre IV, 230A/1;
+- a. : 9/3, 49/c, 50/2, 75, 95/1c phr. 1, 149, 203/6 (d. : 203/7-8 >> 203/6-7), 205/3 (d. : 205/4-10 >> 205/3-9), section 8 du chap. II du titre IV, 213, 214, 215
 
-20\. a. : 173/2i 18.11.1994 01.01.1995 21. n.t. : 198 08.12.1994 04.02.1995 22. n. : 29A 30.03.1995 01.01.1997 23. n.t. : 13 08.06.1995 29.07.1995 24. n.t. : 8/2 15.09.1995 09.11.1995 25. a. : 186/2a 23.05.1996 20.07.1996 26. n. : chap. XI A du titre I (45A-45B), 173A; 02.05.1997 06.11.1997 n.t. : 29/1, chap. IX du titre I, 40-41 27. n.t. : 223/2 23.04.1998 27.06.1998 28. n. : 190/3-4, section 20 du chap. II du 14.05.1998 11.07.1998 titre IV, 230C; n.t. : 186/1-2, 198/1-2, 200B/2c, section 18 du chap. II du titre IV, 230A;
+20\. a. : 173/2i 18.11.1994 01.01.1995 21. n.t. : 198 08.12.1994 04.02.1995 22. n. : 29A 30.03.1995 01.01.1997 23. n.t. : 13 08.06.1995 29.07.1995 24. n.t. : 8/2 15.09.1995 09.11.1995 25. a. : 186/2a 23.05.1996 20.07.1996 26. n. : chap. XI A du titre I (45A, 45B), 02.05.1997 06.11.1997 173A; n.t. : 29/1, chap. IX du titre I, 40, 41 27. n.t. : 223/2 23.04.1998 27.06.1998 28. n. : 190/3, 190/4, section 20 du chap. II 14.05.1998 11.07.1998 du titre IV, 230C; n.t. : 186/1, 186/2, 198/1, 198/2, 200B/2c, section 18 du chap. II du titre IV, 230A;
 
 - a. : 199/3, 200/3, 200A/3, 200B/3, 202/3, 217/3, 222/3 (d. : 222/4 >> 222/3), 230B/3
 
-29\. n.t. : 29A/2b, 29A/5 05.11.1998 31.12.1998 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3 05.11.1998 31.12.1998 31. n. : section 4A du chap. II du titre IV 26.03.1999 22.05.1999 (201A-201C); n.t. : 201 32. n. : 162E; n.t. : 162A-162D 25.06.1999 21.08.1999 33. n. : 177A-177F; n.t. : 177 25.06.1999 21.08.1999 34. n. : 228A-228B, 230/3; 21.09.2000 18.11.2000 n.t. : 203/7, 225/1-2, 227-228, 229/1, 229/3 35. n. : section 21 du chap. II du titre IV, 21.09.2000 18.11.2000 230D 36. n. : section 4B du chap. II du titre IV, 26.10.2000 23.12.2000 201D, 201E 37. n. : 143/b 4°, 182/1c, chap. III du titre IV, 26.10.2000 23.12.2000 230E-230J 38. n.t. : 58 23.03.2001 19.05.2001 39. n.t. : 14/3b-c, 21, 26/1b, 40/1, 114/2, 06.04.2001 02.06.2001 156/1 40. n.t. : 84-86 06.04.2001 24.01.2002 41. n.t. : 200A/2 11.05.2001 01.09.2001 42. n. : 230A/3 14.06.2001 11.08.2001 43. n. : 147A; n.t. : 143 phr. 1, 147 (note) 28.06.2001 15.11.2001 44. n. : 95/1a ch. 14; n.t. : 201D/2c 21.09.2001 17.11.2001 45. n. : 201A/7-11 04.10.2001 01.12.2001 46. n. : (d. : 2/p-q >> 2/q-r) 2/p, 32/1g, 205/1 05.10.2001 01.03.2002 phr. 2, 216/5 phr.2, 216/6; n.t. : 25/2 phr.3, 56, 94/1, 189, 195/1 47. n. : préambule, 2/p-q, 42/4, 78A, 162C/2, 29.11.2001 26.01.2002 162D/2, 186/2c; n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1-3, 10, 11/1, 12/1, 13 phr. 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126, 134/2, 135/1, 145, 147/2, 152/1, 159, 161/2b, 161/3, 162B, 162E, 171/2, 175/5, 179/2, 188, 190/4, 194/3;
+29\. n.t. : 29A/2b, 29A/5 05.11.1998 31.12.1998 30. n. : 179/5; n.t. : 8/2; a. : 43/g, 179/3 05.11.1998 31.12.1998 31. n. : section 4A du chap. II du titre IV 26.03.1999 22.05.1999 (201A, 201B, 201C); n.t. : 201 32. n. : 162E; n.t. : 162A, 162B, 162C, 162D 25.06.1999 21.08.1999 33. n. : 177A, 177B, 177C, 177D, 177E, 25.06.1999 21.08.1999 177F; n.t. : 177 34. n. : 228A, 228B, 230/3; 21.09.2000 18.11.2000 n.t. : 203/7, 225/1, 225/2, 227, 228, 229/1, 229/3 35. n. : section 21 du chap. II du titre IV, 21.09.2000 18.11.2000 230D 36. n. : section 4B du chap. II du titre IV, 26.10.2000 23.12.2000 201D, 201E 37. n. : 143/b 4°, 182/1c, chap. III du titre IV, 26.10.2000 23.12.2000 230E, 230F, 230G, 230H, 230I, 230J 38. n.t. : 58 23.03.2001 19.05.2001 39. n.t. : 14/3b, 14/3c, 21, 26/1b, 40/1, 114/2, 06.04.2001 02.06.2001 156/1 40. n.t. : 84, 85, 86 06.04.2001 24.01.2002 41. n.t. : 200A/2 11.05.2001 01.09.2001 42. n. : 230A/3 14.06.2001 11.08.2001 43. n. : 147A; n.t. : 143 phr. 1, 147 (note) 28.06.2001 15.11.2001 44. n. : 95/1a ch. 14; n.t. : 201D/2c 21.09.2001 17.11.2001 45. n. : 201A/7, 201A/8, 201A/9, 201A/10, 04.10.2001 01.12.2001 201A/11 46. n. : (d. : 2/p-q >> 2/q-r) 2/p, 32/1g, 205/1 05.10.2001 01.03.2002 phr. 2, 216/5 phr. 2, 216/6; n.t. : 25/2 phr. 3, 56, 94/1, 189, 195/1 47. n. : préambule, 2/p, 2/q, 42/4, 78A, 29.11.2001 26.01.2002 162C/2, 162D/2, 186/2c; n.t. : 2/f, 5 (note), 5/1, 6, 7, 8/1, 8/2, 8/3, 10, 11/1, 12/1, 13 phr. 1, 27/2, 41/2, 48/1b, 73, 74/1, 78, 81/1, 87, 94/4, 95/1a, 95/2, 97, 103, 119A, 120/1, 121/1, 122/1, 123A/2, 126, 134/2, 135/1, 145, 147/2, 152/1, 159, 161/2b, 161/3, 162B, 162E, 171/2, 175/5, 179/2, 188, 190/4, 194/3;
 
 - a. : 76, 131
 
-48\. n.t. : 189/5-6, 195/1 26.04.2002 01.03.2002 49. a. : 32B 20.09.2002 16.11.2002 50. n.t. : 206/1c 20.09.2002 16.11.2002 51. n. : 230C/3 28.02.2003 26.04.2003 52. n.t. : 143 phr. 1, 147 (note); a. : 147A 02.05.2003 20.09.2003 53. a. : 201/2b (d. : 201/2c-d >> 201/2b-c), 01.10.2003 01.01.2004 201A/5c (d. : 201A/5d >> 201A/5c) 54. n. : 126 (note), 126/2-4; a. : 130 23.10.2003 15.01.2004 55. n.t. : 162A-162B, 162D-162E; a. : 162C 24.10.2003 30.12.2003 56. n. : 189A 24.10.2003 30.12.2003 57. n. : 95/3, (d. : 97/3 >> 97/4) 97/3 03.12.2004 05.02.2005 58. n. : 2/s, 21/1f, 201/2d, 201A/5d; 10.06.2005 26.01.2006 n.t. : 2/m, 201A/7 59. n. : 216A; n.t. : 135/1 23.06.2005 30.08.2005 60. n. : 171/4, (d. : 172/2-4 >> 172/3-5) 02.09.2005 01.12.2005 172/2; n.t. : 171/3, 172/1 61. n.t. : 203/4, 203/6-7 16.09.2005 22.11.2005 62. n.t. : 200A/2 07.04.2006 01.09.2006 63. n.t. : 21/1e 19.05.2006 23.11.2006 64. n.t. : section 7 du chap. II du titre IV, 212 22.09.2006 28.11.2006 65. n. : 72A, 72B, 72C, 72D, 72E; 12.10.2006 12.12.2006 n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, 134/3, 147, 154, 174;
+48\. n.t. : 189/5, 189/6, 195/1 26.04.2002 01.03.2002 49. a. : 32B 20.09.2002 16.11.2002 50. n.t. : 206/1c 20.09.2002 16.11.2002 51. n. : 230C/3 28.02.2003 26.04.2003 52. n.t. : 143 phr. 1, 147 (note); 02.05.2003 20.09.2003 a. : 147A 53. a. : 201/2b (d. : 201/2c-d >> 201/2b-c), 01.10.2003 01.01.2004 201A/5c (d. : 201A/5d >> 201A/5c) 54. n. : 126 (note), 126/2, 126/3, 126/4; 23.10.2003 15.01.2004 a. : 130 55. n.t. : 162A, 162B, 162D, 162E; a. : 162C 24.10.2003 30.12.2003 56. n. : 189A 24.10.2003 30.12.2003 57. n. : 95/3, (d. : 97/3 >> 97/4) 97/3 03.12.2004 05.02.2005 58. n. : 2/s, 21/1f, 201/2d, 201A/5d; 10.06.2005 26.01.2006 n.t. : 2/m, 201A/7 59. n. : 216A; n.t. : 135/1 23.06.2005 30.08.2005 60. n. : 171/4, (d. : 172/2-4 >> 172/3-5) 02.09.2005 01.12.2005 172/2; n.t. : 171/3, 172/1 61. n.t. : 203/4, 203/6, 203/7 16.09.2005 22.11.2005 62. n.t. : 200A/2 07.04.2006 01.09.2006 63. n.t. : 21/1e 19.05.2006 23.11.2006 64. n.t. : section 7 du chap. II du titre IV, 212 22.09.2006 28.11.2006 65. n. : 72A, 72B, 72C, 72D, 72E; 12.10.2006 12.12.2006 n.t. : 71, 72, 78, 78A, 79, 95/3, 97/3, 134/3, 147, 154, 174;
 
 - a. : 68, 73, 74, 77
 
@@ -2608,7 +2718,7 @@ Modifications :
 
 - a. : 139
 
-89\. n. : (d. : 97/4 >> 97/5) 97/4; 19.03.2010 18.05.2010 n.t. : 95/3, 97/3 90. n.t. : rectification selon 7C/1, B 2 05 31.08.2010 31.08.2010 (40/1) 91. n.t. : 107/2 phr. 1, 210/2, 228A/3c 26.09.2010 01.01.2011 92. n.t. : 230A/3, 230A/4 15.10.2010 14.12.2010 93. n. : 177G; 19.11.2010 18.01.2011 n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45 94. n.t. : section 3 du chap. II du titre IV, 200 19.11.2010 18.01.2011 95. n. : 47/6; n.t. : 47/5 27.01.2011 29.03.2011 96. n. : 26A, 32B, 91/5; n.t. : 32A; a. : 92 10.02.2011 12.04.2011 97. n. : 2/n; n.t. : 230A/6 14.04.2011 16.06.2011 98. n. : (d. : 107/2c >> 107/2d) 107/2c, 27.05.2011 27.09.2011 107/4; n.t. : 107/2b, 107/3, 107A/1 99. n. : (d. : 97/3-5 >> 97/4-6) 97/3; n.t. : 23.06.2011 30.08.2011 97/2 100.  n.t. : rectification selon 7C/1, B 2 05 21.02.2012 21.02.2012 (200B/2b) 101.  n. : section 2A du chap. VII du titre III, 20.04.2012 16.06.2012 139; n.t. : section 2 du chap. VII du titre III, 137, 138 102.  n.t. : 163, 164, 165, 166; 29.06.2012 15.09.2012 a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E 103.  n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (41/3c, 103/6, 178/2, 189/7) 104.  n. : 234/2; 21.03.2013 01.06.2013 n.t. : 120A, 121/1, 122/1, 123A, 216/2, 234 (note);
+89\. n. : (d. : 97/4 >> 97/5) 97/4; 19.03.2010 18.05.2010 n.t. : 95/3, 97/3 90. n.t. : rectification selon 7C/1, B 2 05 31.08.2010 31.08.2010 (40/1) 91. n.t. : 107/2 phr. 1, 210/2, 228A/3c 26.09.2010 01.01.2011 92. n.t. : 230A/3, 230A/4 15.10.2010 14.12.2010 93. n. : 177G; 19.11.2010 18.01.2011 n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45 94. n.t. : section 3 du chap. II du titre IV, 200 19.11.2010 18.01.2011 95. n. : 47/6; n.t. : 47/5 27.01.2011 29.03.2011 96. n. : 26A, 32B, 91/5; n.t. : 32A; a. : 92 10.02.2011 12.04.2011 97. n. : 2/n; n.t. : 230A/6 14.04.2011 16.06.2011 98. n. : (d. : 107/2c >> 107/2d) 107/2c, 27.05.2011 27.09.2011 107/4; n.t. : 107/2b, 107/3, 107A/1 99. n. : (d. : 97/3-5 >> 97/4-6) 97/3; 23.06.2011 30.08.2011 n.t. : 97/2 100.  n.t. : rectification selon 7C/1, B 2 05 21.02.2012 21.02.2012 (200B/2b) 101.  n. : section 2A du chap. VII du titre III, 20.04.2012 16.06.2012 139; n.t. : section 2 du chap. VII du titre III, 137, 138 102.  n.t. : 163, 164, 165, 166; 29.06.2012 15.09.2012 a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E 103.  n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (41/3c, 103/6, 178/2, 189/7) 104.  n. : 234/2; 21.03.2013 01.06.2013 n.t. : 120A, 121/1, 122/1, 123A, 216/2, 234 (note);
 
 - a. : 119, 120
 
@@ -2629,4 +2739,4 @@ Modifications :
 
 - a. : 4
 
-129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 201/3, 201/4 20.05.2022 20.08.2022 144.  n. : 216/7, 216/8 23.09.2022 19.11.2022 145.  n.t. : 107B 24.11.2022 13.05.2023 146.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023
+129\.  n.t. : 107A/5c 27.04.2018 30.06.2018 130.  n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (107/3b, 107/3c) 131.  n.t. : 19/1e 22.11.2018 26.01.2019 132.  n.t. : 27B/2e, 188/1 phr. 1 25.01.2019 23.03.2019 133.  n.t. : 186/2 phr. 1, 189/2b; 25.01.2019 23.03.2019 a. : 234/2, 234/3, 234/4, 234/5 134.  n. : (d. : 230F-230J >> 230G-230K) 28.02.2019 11.05.2019 230F, (d. : 230G/2-4 >> 230G/3-5) 230G/2, 230J/4, 230J/5, (d. : 230K/3 >> 230K/4) 230K/3 n.t. : 230E, 230G/1, 230J/3 135.  n. : (d. : 34/1b-h >> 34/1c-i) 34/1b; 16.01.2020 14.03.2020 n.t. : 72D, 97/2, 189/5, 194/1 136.  n.t. : 29A/2a 27.02.2020 04.07.2020 137.  n. : 85/4; n.t. : 42, 85/3, 86/1 12.03.2020 01.01.2022 138.  n.t. : 133/2 26.06.2020 19.09.2020 139.  n. : (d. : 85/4 >> 85/5) 85/4 28.08.2020 01.01.2022 140.  n.t. : 200A/2c 28.01.2021 27.03.2021 141.  n.t. : 90 04.03.2021 01.05.2021 142.  n. : 32/1h; n.t. : 32B/2 26.03.2021 22.05.2021 143.  n. : 2/t, 2/u, 72/4, 72/5, chap. XIV du 28.01.2022 01.06.2023 titre III, 175, 175A, 175B, 175C, 175D, 175E, chap. XIVA du titre III, 175F, 175G, 175H, 175I, 175J, 175K, 175L, 224/4, 224B, 224C, 224D; n.t. : 10/1b 144.  n. : 201/3, 201/4 20.05.2022 20.08.2022 145.  n. : 216/7, 216/8 23.09.2022 19.11.2022 146.  n.t. : 107B 24.11.2022 13.05.2023 147.  n.t. : 72A/1 ch. IV, 72E, 97/5 03.03.2023 29.04.2023
