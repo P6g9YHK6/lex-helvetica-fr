@@ -4,7 +4,7 @@ nr: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 short: "LFPP"
 link: "https://www.lexfind.ch/fe/de/tol/31612"
-version_date: "2021-05-22"
+version_date: "2023-06-01"
 type: "Loi"
 in_force_since: "2005-08-30"
 source_format: "pdf"
@@ -93,6 +93,14 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 - c)  pour chacun des textes, les titulaires des droits politiques qui l’acceptent doivent voter « oui », celles et ceux qui le rejettent doivent voter « non »; les titulaires des droits politiques indiquent ensuite leur préférence en répondant à une question subsidiaire.<sup>(16)</sup>
 
 <sup>3</sup> Si l’initiative est retirée dans le délai imparti par l’article 93, alinéa 1, de la loi sur l’exercice des droits politiques, du 15 octobre 1982, le contreprojet est à nouveau publié muni de la clause référendaire.
+
+## Art. 6C<sup>(17)</sup> Résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance <a id="art-6c"></a>
+
+Si le Grand Conseil adopte une résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance, le texte en est publié suivi des précisions ci-après :
+
+- a)  le Grand Conseil, dans sa séance du…, a adopté cette résolution;
+- b)  cette résolution doit être soumise au vote du corps électoral;
+- c)  les titulaires des droits politiques qui l’acceptent doivent voter « oui », celles et ceux qui la rejettent doivent voter « non ».
 
 ## Art. 7 Dispositions générales <a id="art-7"></a>
 
@@ -255,14 +263,14 @@ Modifications :
 
 | 1. n.t. : 4/1 préambule Création du rs/GE | 15.11.1958 01.04.1959 |
 |---|---|
-| 2. n.t. : 3/1 préambule, 4/1, 11, 12/1-3, 14/1, 17/a | 25.03.1960 06.05.1960 |
+| 2. n.t. : 3/1 préambule, 4/1, 11, 12/1, 12/2, 12/3, 14/1, 17/a | 25.03.1960 06.05.1960 |
 | 3. n. : (d. : 8/3 >> 8/4) 8/3; n.t. : 13/1 | 15.07.1960 26.08.1960 |
-| 4. n.t. : 5-6, 8/1 | 12.09.1964 23.10.1964 |
+| 4. n.t. : 5, 6, 8/1 | 12.09.1964 23.10.1964 |
 | 5. n. : 14A; n.t. : 8/2; a. : 2 | 18.12.1980 31.01.1981 |
 | 6. n. : 20A | 18.09.1987 14.11.1987 |
-| 7. n. : 6A-6B; n.t. : 1, 3/2, 4/2, 5-6 | 01.04.1993 22.05.1993 |
-| 8. n. : 7A-7D, (d. : 8/4 >> 8/5) 8/4 | 23.06.2005 30.08.2005 |
-| 9. n.t. : 7A phr.1, 7B/1 phr. 1, 7B/2 phr. 1 | 26.06.2008 02.09.2008 |
+| 7. n. : 6A, 6B; n.t. : 1, 3/2, 4/2, 5, 6 | 01.04.1993 22.05.1993 |
+| 8. n. : 7A, 7B, 7C, 7D, (d. : 8/4 >> 8/5) 8/4 | 23.06.2005 30.08.2005 |
+| 9. n.t. : 7A phr. 1, 7B/1 phr. 1, 7B/2 phr. 1 | 26.06.2008 02.09.2008 |
 | 10. n.t. : 19/1 phr. 1 | 26.09.2010 01.01.2011 |
 | 11. n.t. : Remplacement de « en Conseil général » par « par le corps électoral » : 3/1, 3/2, 4/2c; n.t. : 5, 8/4, 11, 12 | 23.01.2015 21.03.2015 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (3/1, 4/1) | 21.03.2015 21.03.2015 |
@@ -270,3 +278,4 @@ Modifications :
 | 14. n.t. : 7B/1 phr. 1, 7B/2, 7B/3 phr. 1, 8 (note), 13 (note), 13/3 | 29.01.2016 01.05.2016 |
 | 15. n. : (d. : 8/3-5 >> 8/5-7) 8/3, 8/4 | 01.09.2016 05.11.2016 |
 | 16. n. : 20B, 23; n.t. : 1/1, 3/1, 3/2 phr. 1, 4/1, 4/2 phr. 1, 6/1c, 6/2c, 6A/1c, 6A/2c, 6B/1c, 6B/2c, 8/1, 20A | 26.03.2021 22.05.2021 |
+| 17. n. : 6C | 28.01.2022 01.06.2023 |
