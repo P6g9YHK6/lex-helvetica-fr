@@ -4,7 +4,7 @@ nr: "E 5 10"
 title: "Loi sur la procédure administrative"
 short: "LPA"
 link: "https://www.lexfind.ch/fe/de/tol/31296"
-version_date: "2019-09-07"
+version_date: "2023-06-01"
 type: "Loi"
 in_force_since: "2005-03-31"
 source_format: "pdf"
@@ -701,7 +701,8 @@ Le recours n’est en outre pas recevable contre :
 - b)  les procédures en matière de marchés publics;
 - c)  les procédures de mises en détention, d’assignations territoriales, d’interdictions territoriales et de mises en rétention prévues par la loi d’application de la loi fédérale sur les étrangers, du 16 juin 1988;
 - d)  les procédures en matière de violences domestiques;
-- e)  les procédures soumises aux règles de la loi de procédure fiscale, du 4 octobre 2001.
+- e)  les procédures soumises aux règles de la loi de procédure fiscale, du 4 octobre 2001;
+- f)   les procédures en matière de destitution d’un membre du Conseil d’Etat pour incapacité durable d’exercer la fonction.<sup>(31)</sup>
 
 #### Art. 64 Acte de recours <a id="art-64"></a>
 
@@ -1053,4 +1054,4 @@ Modifications :
 - 24. n.t. : rectification selon 7B/3, B 2 05 09.09.2013 09.09.2013 (26/2, 78/c, 78/d)
 - 25. n. : 63; n.t. : 51/4 phr. 2; a. : 17A 20.09.2013 16.11.2013 26. n. : (d. : 6/1b-e >> 6/1c-f) 6/1b, 57/d, 11.04.2014 14.06.2014 62/1d, 65/4, (d. : 66/2 >> 66/3) 66/2; n.t. : 60/1b, 62/3, 65/3
 
-27\. a. : 18A/4a (d. : 18A/4b-c >> 18A/4a-b) 23.09.2016 03.07.2019 28. n.t. : 65B/4 25.11.2016 01.01.2018 29. n.t. : 5/e, 9/3, 12/2 22.09.2017 01.05.2018 30. n. : 20A, 28A; n.t. : 28/3 06.06.2019 07.09.2019
+27\. a. : 18A/4a (d. : 18A/4b-c >> 18A/4a-b) 23.09.2016 03.07.2019 28. n.t. : 65B/4 25.11.2016 01.01.2018 29. n.t. : 5/e, 9/3, 12/2 22.09.2017 01.05.2018 30. n. : 20A, 28A; n.t. : 28/3 06.06.2019 07.09.2019 31. n. : 63/2f 28.01.2022 01.06.2023
