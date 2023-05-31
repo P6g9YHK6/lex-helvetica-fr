@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2021-03-27"
+version_date: "2023-06-01"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -329,7 +329,8 @@ La réalisation des droits fondamentaux fait l’objet d’une évaluation péri
 - a)  l’adoption d’une loi constitutionnelle par le Grand Conseil;
 - b)  le refus d’une initiative sans contreprojet ou l’adoption d’un contreprojet pour autant que l’initiative ne soit pas retirée;
 - c)  l’écoulement du délai imparti par la constitution pour le traitement d’une initiative;
-- d)  la constatation par le Conseil d’Etat de l’aboutissement d’une demande de référendum.
+- d)  la constatation par le Conseil d’Etat de l’aboutissement d’une demande de référendum;
+- e)  l’adoption d’une résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance par le Grand Conseil.[^m13]
 
 #### Art. 47 Droit de récolter des signatures <a id="art-47"></a>
 
@@ -468,9 +469,11 @@ Si le corps électoral accepte une initiative non formulée, le Grand Conseil es
 
 ### Chapitre IV Référendum cantonal
 
-#### Art. 65 Référendum obligatoire <a id="art-65"></a>
+#### Art. 65[^m13] Référendum obligatoire <a id="art-65"></a>
 
-Les révisions de la constitution sont soumises d’office au corps électoral.
+<sup>1</sup> Les révisions de la constitution sont soumises d’office au corps électoral.
+
+<sup>2</sup> Les résolutions de destitution d’un membre du Conseil d’Etat pour perte de confiance, adoptées par le Grand Conseil, sont également soumises d’office au corps électoral.
 
 #### Art. 66 Référendum en matière d’assainissement financier <a id="art-66"></a>
 
@@ -838,6 +841,26 @@ Les communes, les partis politiques et les milieux représentatifs sont invités
 <sup>1</sup> Une instance de médiation indépendante est compétente pour traiter de façon extrajudiciaire les différends entre l’administration et les administrés.
 
 <sup>2</sup> Le Grand Conseil élit la personne responsable de l’instance de médiation après consultation du Conseil d’Etat pour la durée de la législature.
+
+##### Section 5[^m13] Destitution
+
+###### Art. 115A[^m13] Destitution pour perte de confiance <a id="art-115a"></a>
+
+<sup>1</sup> Chaque membre du Conseil d’Etat peut être destitué par le biais d’une résolution adoptée par le Grand Conseil, lorsqu’en raison de son comportement, il n’est plus en mesure de bénéficier, auprès du corps électoral, d’une confiance suffisante pour exercer ses fonctions.
+
+<sup>2</sup> La proposition de résolution de destitution doit être signée par au moins 40 membres du Grand Conseil, dans la limite de la représentation proportionnelle des groupes en séance plénière.
+
+<sup>3</sup> La résolution de destitution doit être acceptée à la majorité des trois quarts des voix exprimées, les abstentions n’étant pas prises en considération, mais au moins à la majorité des membres du Grand Conseil.
+
+<sup>4</sup> Si la résolution de destitution est acceptée par le corps électoral, le mandat du membre du Conseil d’Etat concerné prend fin dès que le résultat de l’opération électorale est validé.
+
+<sup>5</sup> Revêtant un caractère politique prépondérant et étant adoptée par le Grand Conseil, avant d’être soumise au référendum obligatoire, la résolution de destitution n’est pas sujette à recours cantonal.
+
+###### Art. 115B[^m13] Destitution pour incapacité durable d’exercer la fonction <a id="art-115b"></a>
+
+<sup>1</sup> La loi peut prévoir un mécanisme de destitution d'un membre du Conseil d'Etat en cas d'incapacité durable d'exercer la fonction.
+
+<sup>2</sup> Dans le cas prévu à l'alinéa précédent, la destitution n'est pas soumise au corps électoral et peut faire l'objet d'un recours cantonal.
 
 ### Chapitre III Pouvoir judiciaire
 
@@ -1748,8 +1771,6 @@ Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
 ## Historique
 
-#### A 2 00 Constitution de la République 14.10.2012 01.06.2013 et canton de Genève 
-
 Modifications et commentaire :
 
 | a. ad 229/2, 231 : (autre date d’entrée en vigueur) | 14.10.2012 | 14.10.2012 |
@@ -1766,6 +1787,7 @@ Modifications et commentaire :
 | 10. n. : (d. : 155/4 >> 155/5) 155/4, 155/6 | 27.09.2020 | 17.10.2020 |
 | 11. n. : 228/3; a. : 48/4 | 29.11.2020 | 19.12.2020 |
 | 12. n.t. : rectification selon 7C/1, B 2 05 (174A (note), 174A/1) | 27.03.2021 | 27.03.2021 |
+| 13. n. : 46/2e, section 5 du chap. II du titre IV, 115A, 115B; n.t. : 65 | 28.11.2021 | 01.06.2023 |
 
 [^m1]: 1. n.t. : 222/2 (28.02.2016, 30.03.2016)
 [^m2]: 2. n. : 192A (05.06.2016, 02.07.2016)
@@ -1779,3 +1801,4 @@ Modifications et commentaire :
 [^m10]: 10. n. : (d. : 155/4 >> 155/5) 155/4, 155/6 (27.09.2020, 17.10.2020)
 [^m11]: 11. n. : 228/3; a. : 48/4 (29.11.2020, 19.12.2020)
 [^m12]: 12. n.t. : rectification selon 7C/1, B 2 05 (174A (note), 174A/1) (27.03.2021, 27.03.2021)
+[^m13]: 13. n. : 46/2e, section 5 du chap. II du titre IV, 115A, 115B; n.t. : 65 (28.11.2021, 01.06.2023)

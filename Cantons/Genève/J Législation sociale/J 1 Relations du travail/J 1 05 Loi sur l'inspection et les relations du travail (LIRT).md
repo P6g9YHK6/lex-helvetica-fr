@@ -4,7 +4,7 @@ nr: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 short: "LIRT"
 link: "https://www.lexfind.ch/fe/de/tol/31408"
-version_date: "2020-10-31"
+version_date: "2023-06-01"
 type: "Loi"
 in_force_since: "2004-05-15"
 source_format: "pdf"
@@ -365,15 +365,15 @@ L’office est l’autorité compétente pour l’exécution de la loi fédéral
 
 Les entreprises d'une branche économique ou d'une profession dans lesquelles une enquête visant à constater les usages est menée sont tenues de fournir à l'office toutes les données utiles, sous peine des sanctions prévues par l'article 46 de la présente loi. Il en va de même des partenaires sociaux signataires d'une convention collective.
 
-#### Art. 25<sup>(12)</sup> Entreprises soumises au respect des usages <a id="art-25"></a>
+#### Art. 25<sup>(22)</sup> Entreprises soumises au respect des usages <a id="art-25"></a>
 
-<sup>1</sup> Toute entreprise soumise au respect des usages, en vertu d'une disposition légale, réglementaire ou conventionnelle, doit en principe signer auprès de l'office un engagement de respecter les usages. L'office délivre à l'entreprise l'attestation correspondante, d'une durée limitée.
+<sup>1</sup> Sont soumises au respect des usages les entreprises pour lesquelles une disposition légale, réglementaire ou conventionnelle spéciale le prévoit.
 
-<sup>2</sup> L'engagement vaut pour l'ensemble du personnel concerné. Il prend effet au jour de sa signature, sous réserve de l’alinéa 3.
+<sup>2</sup> Sont également tenues au respect des usages de leur secteur d’activité les entreprises participant à l’exécution de travaux soumis à un avis d’ouverture de chantier au sens de la loi sur les constructions et les installations diverses, du 14 avril 1988, et de son règlement d’application.
 
-<sup>3</sup> L’entreprise est réputée liée par un engagement dès l’instant où son personnel est appelé à travailler sur un marché public.
+<sup>3</sup> Les entreprises soumises au respect des usages peuvent être amenées à signer auprès de l’office un engagement à respecter les usages lorsque cela est prévu par le dispositif ou lorsque l’entité concernée le demande. L’office délivre à l’entreprise l’attestation correspondante, d’une durée limitée.
 
-#### Art. 26 Contrôle du respect des usages <a id="art-26"></a>
+#### Art. 26 Organes de contrôle du respect des usages<sup>(22)</sup> <a id="art-26"></a>
 
 <sup>1</sup> Le département est compétent pour contrôler le respect des usages au sein des entreprises concernées. Cette compétence est exercée par l’office, sous réserve de l’alinéa 2. L’inspection paritaire a également la faculté d’effectuer de tels contrôles.<sup>(16)</sup>
 
@@ -381,7 +381,7 @@ Les entreprises d'une branche économique ou d'une profession dans lesquelles un
 
 #### Art. 26A<sup>(12)</sup> Non-respect et contestation des usages <a id="art-26a"></a>
 
-<sup>1</sup> Les entreprises en infraction aux usages font l’objet des sanctions prévues à l’article 45.
+<sup>1</sup> Les entreprises en infraction aux usages font l’objet des mesures et sanctions prévues aux articles 44A et 45.<sup>(22)</sup>
 
 <sup>2</sup> L’article 45, alinéa 1, lettre a, est applicable lorsqu’une entreprise conteste les usages que l’office entend lui appliquer.
 
@@ -664,6 +664,27 @@ Le département règle, par la voie du contrat de prestations, l'indemnisation d
 
 <sup>6</sup> L’office est habilité à requérir l’intervention de la police cantonale pour la mise en œuvre d’un moyen de contrainte. Dans les cas de force majeure, l’office et l’inspection paritaire peuvent requérir l’intervention de la police cantonale.<sup>(16)</sup>
 
+##### Art. 44A<sup>(22)</sup> Suspension des travaux <a id="art-44a"></a>
+
+<sup>1</sup> L’organe de contrôle chargé du respect des conditions de travail en usage peut procéder à la suspension immédiate des travaux d’une entreprise visée à l’article 25, alinéa 2, pour une durée maximale de 3 jours, lorsque l’entreprise concernée :
+
+- a)  refuse de renseigner;
+- b)  s’oppose au contrôle;
+- c)  viole gravement les conditions minimales de travail ou de prestations sociales en usage; ou
+- d)  viole gravement le salaire minimum prévu à l’article 39K.
+
+<sup>2</sup> En cas de refus de collaborer, l’organe de contrôle peut requérir l’assistance de la police cantonale.
+
+<sup>3</sup> Le constat d’infraction établi par l’organe de contrôle est communiqué sans délai à l’office avec copie à l’entreprise en cause ainsi qu’au maître d’ouvrage et à son mandataire.
+
+<sup>4</sup> L’office peut prolonger la suspension des travaux s’il s’avère que l’entreprise n’a pas rétabli une situation conforme au droit dans le délai imparti. Il transmet une copie de la décision à l’organe de contrôle ainsi qu’au maître d’ouvrage et à son mandataire.
+
+<sup>5</sup> Un recours contre la décision de l’office n’a pas d’effet suspensif.
+
+<sup>6</sup> La suspension des travaux dure jusqu’au rétablissement d’une situation conforme au droit. L’application des autres mesures ou sanctions prévues par la présente loi ou d’autres lois est réservée.
+
+<sup>7</sup> Le Conseil d’Etat définit les violations graves visées à l’alinéa 1, lettres c et d.
+
 ##### Art. 45<sup>(12)</sup> Mesures et sanctions pour non-respect des usages <a id="art-45"></a>
 
 <sup>1</sup> Lorsqu'une entreprise visée par l'article 25 ne respecte pas les conditions minimales de travail et de prestations sociales en usage ou le salaire minimum prévu à l'article 39K, l'office peut prononcer :
@@ -742,12 +763,8 @@ La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuill
 | 1. n.t. : rectification selon 7C/1, B 2 05 (1) | 30.05.2006 30.05.2006 |
 | 2. n.t. : 46, 48 | 17.11.2006 27.01.2007 |
 | 3. n. : 12A, 12B, 12C, 12D; a. : 12/3 | 15.06.2007 01.01.2008 |
-| 4. n. : 13°cons., 14°cons., 1/1f, 1/3, chap. IIIA, 17A, section 5A du chap. IV, 38A, 38B, chap. IVA, section 1 du chap. IVA, 39A, 39B, 39C, 39D, 39E, | 25.01.2008 08.04.2008 |
-
-section 2 du chap. IVA, 39F, 39G, 39H, (d. : 48/1e >> 48/1g) 48/1e, 48/1f; n.t. : 12°cons.
-
+| 4. n. : 13°cons., 14°cons., 1/1f, 1/3, chap. IIIA, 17A, section 5A du chap. IV, 38A, 38B, chap. IVA, section 1 du chap. IVA, 39A, 39B, 39C, 39D, 39E, section 2 du chap. IVA, 39F, 39G, 39H, (d. : 48/1e >> 48/1g) 48/1e, 48/1f; n.t. : 12°cons. | 25.01.2008 08.04.2008 |
 | 5. n.t. : 46/3, 48/3 | 27.08.2009 01.01.2011 |
-|---|---|
 | 6. a. : 9°cons., 1/1b (d. : 1/1c-f >> 1/1b-e), 6/4, chap. III (d. : chap. IIIA >> chap. III), 17, 48/1b (d. : 48/1c-g >> 48/1b-f) | 28.05.2010 16.12.2010 |
 | 7. a. : section 6 du chap. IV, 39 | 28.11.2010 01.01.2011 |
 | 8. n.t. : rectification selon 7C/1, B 2 05 (47/1) | 01.01.2011 01.01.2011 |
@@ -764,3 +781,4 @@ section 2 du chap. IVA, 39F, 39G, 39H, (d. : 48/1e >> 48/1g) 48/1e, 48/1f; n.t. 
 | 19. n.t. : 1/1 phr. 1 | 22.03.2019 18.05.2019 |
 | 20. n.t. : rectification selon 7C/1, B 2 05 (1/1 phr. 1) | 14.05.2019 14.05.2019 |
 | 21. n. : 1/4, 23/2bis, chap. IVB, 39I, 39J, 39K, 39L, 39M, 39N; n.t. : 2/1, 2/5, 23/3, 45/1 | 27.09.2020 31.10.2020 |
+| 22. n. : 44A; n.t. : 25, 26 (note), 26A/1 | 03.03.2023 01.06.2023 |
