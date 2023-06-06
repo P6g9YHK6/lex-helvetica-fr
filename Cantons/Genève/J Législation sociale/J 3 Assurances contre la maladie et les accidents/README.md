@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 32](https://img.shields.io/badge/Actes-32-A3261F)
+![Actes: 33](https://img.shields.io/badge/Actes-33-A3261F)
 
 ## Actes
 
@@ -32,6 +32,7 @@
 | [J 3 05.25](J%203%2005.25%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20provisoire%20des%20prestations%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTCPEH-STReha%29.md) | Règlement fixant le tarif-cadre provisoire des prestations de réadaptation stationnaire fournies par les établissements hospitaliers non universitaires selon la structure tarifaire ST Reha (régime sans convention) | RTCPEH-STReha | 2022-01-01 | 2022-01-01 |
 | [J 3 05.26](J%203%2005.26%20R%C3%A8glement%20fixant%20le%20tarif%20provisoire%20des%20prestations%20de%20psychoth%C3%A9rapie%20pratiqu%C3%A9es%20par%E2%80%A6%20%28RTPPsy%29.md) | Règlement fixant le tarif provisoire des prestations de psychothérapie pratiquées par les psychologues, dans le cadre de l'assurance obligatoire des soins, en l'absence de convention tarifaire, à compter du 1er juillet 2022 | RTPPsy | 2022-07-01 | 2022-07-01 |
 | [J 3 05.28](J%203%2005.28%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20pharmacies%20d%E2%80%99hospitalisation%E2%80%A6%20%28RTCPHD%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les pharmacies d’hospitalisation à domicile | RTCPHD | 1997-04-17 | 1997-04-17 |
+| [J 3 05.30](J%203%2005.30%20R%C3%A8glement%20fixant%20les%20tarifs-cadres%20des%20prestations%20de%20r%C3%A9adaptation%E2%80%A6%20%28r%C3%A9gime%20sans%20convention%2C%20RTCPRSH%29.md) | Règlement fixant les tarifs-cadres des prestations de réadaptation stationnaire hospitalières (régime sans convention) | RTCPRSH | 2023-06-07 | 2023-06-07 |
 | [J 3 05.32](J%203%2005.32%20R%C3%A8glement%20fixant%20le%20tarif-cadre%20des%20prestations%20fournies%20par%20les%20sages-femmes%20%28RTCSF%29.md) | Règlement fixant le tarif-cadre des prestations fournies par les sages-femmes | RTCSF | 1997-01-01 | 1997-01-01 |
 | [J 3 05.36](J%203%2005.36%20R%C3%A8glement%20fixant%20le%20tarif%20des%20conditions%20relatives%20%C3%A0%20la%20prise%20en%20charge%20des%20traitements%20en%20cas%E2%80%A6%20%28RTDO%29.md) | Règlement fixant le tarif des conditions relatives à la prise en charge des traitements en cas de dépendance aux opiacés nécessitant la prescription d’héroïne | RTDO | 2003-05-01 | 2003-05-01 |
 | [J 3 05.50](J%203%2005.50%20R%C3%A8glement%20sur%20l%27admission%20des%20fournisseurs%20de%20prestations%20%C3%A0%20pratiquer%20%C3%A0%20la%20charge%E2%80%A6%20%28RAFAOS%29.md) | Règlement sur l'admission des fournisseurs de prestations à pratiquer à la charge de l’assurance obligatoire des soins | RAFAOS | 2010-02-04 | 2022-10-01 |
