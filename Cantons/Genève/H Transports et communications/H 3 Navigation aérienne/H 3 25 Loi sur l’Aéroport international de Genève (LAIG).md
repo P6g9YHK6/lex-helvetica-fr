@@ -4,7 +4,7 @@ nr: "H 3 25"
 title: "Loi sur l’Aéroport international de Genève"
 short: "LAIG"
 link: "https://www.lexfind.ch/fe/de/tol/31358"
-version_date: "2022-07-01"
+version_date: "2023-06-09"
 type: "Loi"
 in_force_since: "1999-07-31"
 source_format: "pdf"
@@ -285,9 +285,19 @@ Les membres sont nommés par le Conseil d’Etat pour une période de 5 ans; leu
 
 L’établissement prend, sous réserve des compétences réservées au Conseil d’Etat et au Grand Conseil par la présente loi, toutes les mesures propres à remplir la mission qui lui est assignée par l’article 2 et veille au respect de la législation fédérale relative à la navigation aérienne et à l’exploitation d’aéroports ouverts au public, ainsi qu’aux dispositions spécifiques de la concession fédérale.
 
-#### Art. 31<sup>(6)</sup> Locations <a id="art-31"></a>
+#### Art. 31<sup>(18)</sup> Locations et concessions <a id="art-31"></a>
 
-L'établissement peut donner en location ou en concession les locaux techniques, administratifs et commerciaux dont il est propriétaire et dont il n'a pas lui-même l'usage.
+<sup>1</sup> L’établissement peut octroyer des concessions pour toutes les activités aéroportuaires dont l’accomplissement n’est pas réalisé par lui-même.
+
+<sup>2</sup> L’établissement peut donner en location ou en concession les locaux techniques, administratifs et commerciaux dont il est propriétaire et dont il n’a pas lui-même l’usage.
+
+<sup>3</sup> Les locataires doivent garantir à leur personnel au moins les conditions de travail et de salaire prescrites par les lois fédérales et cantonales, ordonnances du Conseil fédéral, règlements du Conseil d'Etat, conventions collectives de travail déclarées de force obligatoire et contrats-types de travail au sens de l’article 360a CO.
+
+<sup>4</sup> Les concessionnaires sont en outre tenus de respecter les conditions de travail et de prestations sociales en usage applicables à leur secteur d'activité.
+
+<sup>5</sup> En cas de violation de l'obligation visée à l'alinéa 4, l'établissement peut révoquer le contrat de concession.
+
+<sup>6</sup> Les mesures et sanctions pour non-respect des usages prévues par la loi sur l'inspection et les relations du travail, du 12 mars 2004, sont applicables pour le surplus.
 
 #### Art. 32<sup>(6)</sup> Entretien <a id="art-32"></a>
 
@@ -338,9 +348,13 @@ En dérogation à la loi sur l’organisation des institutions de droit public, 
 
 <sup>2</sup> Le produit net de la liquidation revient à l’Etat de Genève.
 
-### Chapitre VII<sup>(15)</sup> Dispositions finales et transitoires
+### Chapitre VII<sup>(18)</sup> Personnels de l’Aéroport international de Genève – conditions-cadres
 
-#### Art. 40<sup>(6)</sup> <a id="art-40"></a>
+#### Art. 40<sup>(18)</sup> Personnels et engagements <a id="art-40"></a>
+
+Le personnel travaillant pour l’Aéroport international de Genève doit être au bénéfice d’une convention collective de travail.
+
+### Chapitre VIII<sup>(18)</sup> Dispositions finales et transitoires
 
 #### Art. 41 Transfert du personnel Droits acquis du personnel  <a id="art-41"></a>
 
@@ -378,6 +392,9 @@ Modifications :
 - 14. n. : 10A, 10B; 28.03.2014 24.05.2014 n.t. : 8/1, 26, 27;
 - a. : 7/1g (d. : 7/1h >> 7/1g)
 - 15. n.t. : 6, 7/1e, 9, 12, 13, 16/5, 20/1, 35; 22.09.2017 01.05.2018 a. : chap. II (d. : chap. III-VIII >> chap. II- VII), 5, 7/2, 7/3, 7/4, 7/5, 8, 10, 10A, 10B, 11, 14, 18, 19, 37
-- 16. n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (25/1b, 25/1c)
-- 17. n. : 5, 5A, 7/h, 18, 24A, 43; 28.01.2022 01.07.2022 n.t. : 1/1, 2, chap. II, 7/f, chap. III, 22, 23, 24, 25;
+
+16\. n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (25/1b, 25/1c) 17. n. : 5, 5A, 7/h, 18, 24A, 43; 28.01.2022 01.07.2022 n.t. : 1/1, 2, chap. II, 7/f, chap. III, 22, 23, 24, 25;
+
 - a. : 13/f (d. : 13/g-j >> 13/f-i)
+
+18\. n. : (d. : chap. VII >> chap. VIII) 13.10.2022 09.06.2023 chap. VII, 40; n.t. : 31
