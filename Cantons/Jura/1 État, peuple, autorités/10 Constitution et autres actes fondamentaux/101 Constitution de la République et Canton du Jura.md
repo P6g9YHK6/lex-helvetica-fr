@@ -3,7 +3,7 @@ canton: "JU"
 nr: "101"
 title: "Constitution de la République et Canton du Jura"
 link: "https://www.lexfind.ch/fe/de/tol/8442"
-version_date: "2016-06-05"
+version_date: "2023-06-18"
 type: "Constitution"
 in_force_since: "2004-09-26"
 source_format: "pdf"
@@ -609,6 +609,14 @@ La charge de membre du Gouvernement ou de juge permanent est incompatible avec t
 
 <sup>4</sup> Les membres des autres autorités de l'Etat et des districts sont librement rééligibles.
 
+#### Destitution
+
+##### Art. 66a[^n14] <a id="art-66a"></a>
+
+<sup>1</sup> La loi peut prévoir la destitution des membres du Gouvernement, des autorités judiciaires et des conseils communaux en cas de faute grave ou d'incapacité durable à exercer la fonction. Elle en règle la procédure et les conditions.
+
+<sup>2</sup> La loi peut prévoir la dissolution du Gouvernement en cas de démission d'une majorité des membres de celui-ci à la suite d'une procédure de destitution visant l'un d'eux. Elle en règle la procédure et les conditions.
+
 #### Publicité des débats
 
 ##### Art. 67 <a id="art-67"></a>
@@ -856,7 +864,9 @@ Le Parlement se réunit, sur convocation du président :
 
 ### 4. Le Gouvernement
 
-#### Art. 89 <a id="art-89"></a>
+#### Rôle
+
+##### Art. 89 <a id="art-89"></a>
 
 <sup>1</sup> Le Gouvernement conduit la politique du Canton.
 
@@ -953,15 +963,13 @@ Le président et le vice-président du Gouvernement sont élus par le Parlement.
 
 L'Etat institue le Conseil consultatif des Jurassiens domiciliés à l'extérieur du Canton.
 
-#### Administration
-
 ##### Art. 99 <a id="art-99"></a>
 
 <sup>1</sup> Tout fonctionnaire est au service du peuple.
 
 <sup>2</sup> L'administration doit être efficace et économe.
 
-#### Etablissements ou institutions
+#### Etablissements ou institutions autonomes
 
 ##### Art. 100 <a id="art-100"></a>
 
@@ -1004,8 +1012,6 @@ Tribunal cantonal Art. 103[^n9]  La justice de deuxième instance est rendue par
 ##### Art. 105 <a id="art-105"></a>
 
 En matière pénale, la protection des mineurs relève d'une juridiction particulière.
-
-#### Ministère public
 
 ##### Art. 106[^n9] <a id="art-106"></a>
 
@@ -1053,13 +1059,11 @@ La loi règle les modalités d'élection des autorités judiciaires, leur organi
 
 <sup>2</sup> Leur existence et leur autonomie sont garanties dans les limites de la Constitution et de la loi.
 
-<sup>1</sup> Les communes sont placées sous la surveillance du
-
 ### Surveillance
 
 #### Art. 111 <a id="art-111"></a>
 
-Gouvernement.
+<sup>1</sup> Les communes sont placées sous la surveillance du Gouvernement.
 
 <sup>2</sup> Le Gouvernement surveille en particulier leur gestion financière et l'exécution des tâches qui leur sont déférées par la Confédération et le Canton.
 
@@ -1098,8 +1102,6 @@ Gouvernement.
 #### Art. 114 <a id="art-114"></a>
 
 La commune municipale assume les tâches locales qui n'incombent ni à la Confédération ni au Canton.
-
-### Organisation
 
 #### Art. 115 <a id="art-115"></a>
 
@@ -1331,7 +1333,7 @@ Revision partielle Art. 136  <sup>1</sup> La revision partielle suit la procédu
 
 #### Art. 138[^art_138-1] <a id="art-138"></a>
 
-[^art_138-1]: L'article 138 - dont la teneur était : "La République et Canton du Jura peut accueillir toute partie du territoire jurassien directement concerné par le scrutin du 23 juin 1974 si cette partie s'est régulièrement séparée au regard du droit fédéral et du droit du canton intéressé." - n'a pas obtenu la garantie fédérale. 
+[^art_138-1]: L'article 138 n'a pas obtenu la garantie fédérale. 
 
 ### Processus tendant à la création d'un nouveau canton
 
@@ -1455,3 +1457,4 @@ Garantie fédérale accordée le 3 juin / 16 septembre 1996.
 [^n11]: Modification du texte introductif, du deuxième paragraphe du préambule, introduction de la section 7bis et de l'article 44a (Introduction des principes du développement durable). Acceptée en votation populaire le 28 novembre 2010. Garantie fédérale accordée le 29 février/6 mars 2012.
 [^n12]: Introduction de l'article 139 (Processus tendant à la création d'un nouveau canton). Acceptée en votation populaire le 24 novembre 2013. Garantie fédérale accordée le 5 mars / 11 mars 2015.
 [^n13]: Modifications des articles 75, alinéa 1, et 78, phrase introductive (Droit d'initiative et de référendum des communes). Acceptée en votation populaire le 5 juin 2016. Garantie fédérale accordée le 29 mai / 12 juin 2017.
+[^n14]: Introduction de l'article 66a (Destitution). Acceptée en votation populaire le 18 juin 2023. Procédure de garantie fédérale en cours.
