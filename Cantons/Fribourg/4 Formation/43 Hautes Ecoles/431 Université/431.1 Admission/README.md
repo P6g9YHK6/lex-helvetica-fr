@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 5](https://img.shields.io/badge/Actes-5-A3261F)
+![Actes: 6](https://img.shields.io/badge/Actes-6-A3261F)
 
 ## Actes
 
@@ -13,3 +13,4 @@
 | [431.1.14](431.1.14%20Ordonnance%20concernant%20l%27admission%20des%20candidats%20et%20candidates%20%C3%A9trangers%20aux%20%C3%A9tudes%20de%20m%C3%A9decine%E2%80%A6.md) | Ordonnance concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg pour l'année académique 2018/19 |  | 2010-12-01 | 2022-12-12 ([FR 2022_136](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8889/pdf_file)) |
 | [431.1.15](431.1.15%20Ordonnance%20limitant%20le%20nombre%20de%20places%20d%27%C3%A9tudes%20au%20niveau%20bachelor%20en%20sciences%20du%20sport%E2%80%A6.md) | Ordonnance limitant le nombre de places d'études au niveau bachelor en sciences du sport et de la motricité à l'Université de Fribourg pour l'année académique 2018/19 |  | 2011-10-11 | 2022-12-12 ([FR 2022_139](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8895/pdf_file)) |
 | [431.1.16](431.1.16%20Ordonnance%20limitant%20le%20nombre%20de%20places%20d%27%C3%A9tudes%20en%20Master%20of%20Medicine%20%28MMed%29%20%C3%A0%20l%27Universit%C3%A9%E2%80%A6.md) | Ordonnance limitant le nombre de places d'études en Master of Medicine (MMed) à l'Université de Fribourg pour l'année académique 2019/20 |  | 2010-03-15 | 2022-12-12 ([FR 2022_138](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/8893/pdf_file)) |
+| [431.1.17](431.1.17%20Ordonnance%20limitant%20le%20nombre%20d%27admissions%20au%20Master%20of%20Arts%20sp%C3%A9cialis%C3%A9%20en%20p%C3%A9dagogie%20sp%C3%A9cialis%C3%A9e%20%E2%80%A6.md) | Ordonnance limitant le nombre d'admissions au Master of Arts spécialisé en pédagogie spécialisée: orientation enseignement spécialisé francophone à l'Université de Fribourg pour l'année académique 2023/24 |  | 2023-06-26 | 2023-06-26 ([FR 2023_054](https://bdlf.fr.ch/api/fr/change_documents/file_dictionaries/9091/pdf_file)) |
