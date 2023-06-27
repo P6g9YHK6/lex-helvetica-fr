@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 14](https://img.shields.io/badge/Actes-14-A3261F)
+![Actes: 15](https://img.shields.io/badge/Actes-15-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.423.12](0.423.12%20Accord%20d%27ex%C3%A9cution%20relatif%20%C3%A0%20un%20programme%20de%20recherche%20et%20de%20d%C3%A9veloppement%20commun%E2%80%A6%20%28avec%20appendice%29.md) | Accord d'exécution du 20 mai 1976 relatif à un programme de recherche et de développement commun en matière de source intense de neutrons (avec appendice) |  | 1980-02-22 | 1980-02-22 ([RO 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.131](0.423.131%20Statuts%20de%20l%27ERIC%20Source%20europ%C3%A9enne%20de%20spallation%20%28SES%29.md) | Statuts du 19 août 2015 de l'ERIC Source européenne de spallation (SES) (avec annexes) |  | 2015-09-01 | 2015-09-01 ([RO 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
 | [0.423.131.1](0.423.131.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20sa%20participation%20%C3%A0%20la%20Source%20europ%C3%A9enne%20de%20spallation%20%28SES%29%E2%80%A6%20%28ERIC%29.md) | Déclaration de la Suisse du 13 juillet 2015 sur sa participation à la Source européenne de spallation (SES), instituée en tant que Consortium pour une infrastructure européenne de recherche (ERIC) |  | 2015-09-01 | 2015-09-01 ([RO 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
+| [0.423.136.1](0.423.136.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20EPOS%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à EPOS ERIC |  | 2023-06-28 | 2023-06-28 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.14](0.423.14%20Accord%20avec%20l%27Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relatif%20%C3%A0%20la%20participation%E2%80%A6%20%282014%20%C3%A0%202018%29.md) | Accord du 7 mai 2014 entre le Conseil fédéral suisse et l'Institut Max von Laue-Paul Langevin (ILL) relatif à la participation scientifique de la Suisse (2014 à 2018) (avec annexe) |  | 2014-01-01 | 2014-01-01 ([RO 2014 2155](https://fedlex.data.admin.ch/eli/oc/2014/362)) |
 | [0.423.14](0.423.14%20Accord%20avec%20l%27Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relatif%20%C3%A0%20la%20participation%E2%80%A6%20%282019%20%C3%A0%202023%29.md) | Accord du 15 juillet 2019 entre la Confédération suisse et l'Institut Max von Laue-Paul Langevin (ILL) relatif à la participation scientifique de la Suisse (2019 à 2023) |  | 2019-01-01 | 2019-01-01 ([RO 2019 2581](https://fedlex.data.admin.ch/eli/oc/2019/480)) |
 | [0.423.31](0.423.31%20Accord%20d%27ex%C3%A9cution%20relatif%20%C3%A0%20un%20programme%20de%20d%C3%A9veloppement%20et%20de%20mise%20au%20point%20de%20syst%C3%A8mes%E2%80%A6%20%281976%29.md) | Accord d'exécution du 20 décembre 1976 relatif à un programme de développement et de mise au point de systèmes de chauffage et de climatisation solaires (avec annexes) |  | 1980-02-22 | 1980-02-22 ([RO 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
