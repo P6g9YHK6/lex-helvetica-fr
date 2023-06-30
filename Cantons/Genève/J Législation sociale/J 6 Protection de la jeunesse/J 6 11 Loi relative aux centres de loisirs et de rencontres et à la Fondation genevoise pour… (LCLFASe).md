@@ -4,7 +4,7 @@ nr: "J 6 11"
 title: "Loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle"
 short: "LCLFASe"
 link: "https://www.lexfind.ch/fe/de/tol/31640"
-version_date: "2018-09-04"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2002-08-24"
 source_format: "pdf"
@@ -38,6 +38,10 @@ Dans un objectif général de prévention et de promotion de qualité de vie, le
 <sup>1</sup> Afin d'assurer un travail de prévention et d'éducation, notamment auprès des jeunes en rupture de liens sociaux, la Fondation définit les objectifs globaux des actions de travail social « hors murs » et en assure la conduite en concertation avec le canton et les communes.
 
 <sup>2</sup> Le travail social « hors murs » privilégie l'action collective. Il peut aussi être complété par des mesures individualisées, avec les structures sociales existantes, en particulier pour empêcher que des situations dangereuses et des états de fragilité s’aggravent.
+
+### Art. 2B<sup>(10)</sup> Droits humains <a id="art-2b"></a>
+
+Dans leur mission socio-éducative, les centres intègrent la sensibilisation des jeunes aux droits humains, notamment en matière de violences, de harcèlement et de discriminations directes ou indirectes fondées sur une caractéristique personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale ou familiale, les convictions religieuses ou politiques.
 
 ### Art. 3 Organisation et rôle des associations de centres <a id="art-3"></a>
 
@@ -107,7 +111,7 @@ Les nouveaux statuts de la Fondation genevoise pour l'animation socioculturelle,
 Les organes de la Fondation sont :
 
 - a)  l’organe stratégique : –   le conseil de fondation;
-- b)  les organes opérationnels : 1°  le bureau, 2°  le secrétariat général;
+- b)  les organes opérationnels : 1° le bureau, 2° le secrétariat général;
 - c)  l’organe de contrôle.
 
 ### Art. 11 Composition et rôle du conseil de fondation <a id="art-11"></a>
@@ -153,9 +157,10 @@ Dès l'entrée en vigueur de la modification de l'article 11, alinéa 2, le Cons
 
 Modifications :
 
-| 1. n. : 2A, 5/2, (d. : 6/2-5 >> 6/3-6) 6/2, 8/2; n.t. : 1, 4, 6/4, 14/2 | 28.06.2002 24.08.2002 |
-|---|---|
+- 1. n. : 2A, 5/2, (d. : 6/2-5 >> 6/3-6) 6/2, 8/2; 28.06.2002 24.08.2002 n.t. : 1, 4, 6/4, 14/2
+
 | 2. n. : 15; n.t. : 1/1, 11/2, 11/5, 12/2 | 05.12.2008 10.02.2009 |
+|---|---|
 | 3. n.t. : rectification selon 7C/1, B 2 05 (11/2) | 18.05.2010 18.05.2010 |
 | 4. n. : 7A | 23.09.2011 22.11.2011 |
 | 5. n.t. : rectification selon 7C/1, B 2 05 (3°cons.) | 03.06.2013 03.06.2013 |
@@ -163,3 +168,4 @@ Modifications :
 | 7. n. : 7/3; n.t. : 1°cons., 11/4; a. : 13 | 22.09.2017 01.05.2018 |
 | 8. a. : 2°cons. | 01.03.2018 19.05.2018 |
 | 9. n.t. : rectification selon 7C/1, B 2 05 (11/2) | 04.09.2018 04.09.2018 |
+| 10. n. : 2B | 23.03.2023 01.07.2023 |
