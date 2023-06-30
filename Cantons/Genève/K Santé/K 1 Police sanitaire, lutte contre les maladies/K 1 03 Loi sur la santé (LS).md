@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2023-04-29"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -188,7 +188,7 @@ Un réseau de soins est créé dont les conditions de fonctionnement sont prévu
 
 <sup>1</sup> La promotion de la santé est un processus qui donne les moyens à l’individu et à la collectivité d’agir favorablement sur les facteurs déterminants de la santé et qui encourage les modes de vie sains.
 
-<sup>2</sup> Elle a pour but de maintenir et d’améliorer la santé des individus et de la population en général.
+<sup>2</sup> Elle a pour but de maintenir et d’améliorer la santé des individus et de la population en général sans discrimination. Elle tient compte des besoins spécifiques liés à une caractéristique personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale ou familiale, les convictions religieuses ou politiques.<sup>(36)</sup>
 
 #### Art. 15 Prévention <a id="art-15"></a>
 
@@ -236,6 +236,10 @@ La prévention comprend l’ensemble des mesures ayant pour but d’éviter la s
 #### Art. 20 Promotion de la santé des personnes âgées <a id="art-20"></a>
 
 L’Etat soutient et encourage les mesures de promotion de la santé et de prévention en faveur des personnes âgées, en particulier celles visant à maintenir et à prolonger l’autonomie des personnes âgées, si possible dans le cadre de vie de leur choix.
+
+#### Art. 20A<sup>(35)</sup> Promotion de la santé liée au sexe, à l’orientation affective et sexuelle et à l’identité de genre  <a id="art-20a"></a>
+
+L’Etat met en place des mesures spécifiques pour la promotion de la santé en faveur des femmes, des personnes lesbiennes, gays, bi, transgenres et intersexes, en particulier les actions visant à améliorer l’information, l’accès aux prestations de santé, ainsi que la détection et la prise en charge des atteintes à la santé.
 
 #### Art. 21 Prévention des maladies non transmissibles et transmissibles <a id="art-21"></a>
 
@@ -429,7 +433,10 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 <sup>1</sup> Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée par un patient ou un résidant, si les conditions suivantes sont remplies :
 
-- a)  le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider, 2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
+- a)  le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider,
+
+2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
+
 - b)  des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résidant.
 
 <sup>2</sup> Le médecin directement en charge du patient hospitalisé ou le médecin-traitant du résidant en EMS peut, en cas de doute sur les conditions énoncées à l’alinéa 1, solliciter l’avis d’un autre médecin autorisé à pratiquer dans le canton de Genève ou, si une telle commission existe, l’avis d’une commission d’évaluation interne à l’établissement ou représentative des établissements. Les mêmes prérogatives peuvent aussi être exercées par le médecin responsable de l’établissement.
@@ -507,6 +514,10 @@ Toute personne a droit aux soins qu’exige son état de santé à toutes les é
 <sup>1</sup> Lorsqu'une personne incapable de discernement doit recevoir des soins médicaux sur lesquels elle ne s'est pas déterminée dans des directives anticipées, le médecin traitant établit le traitement avec la personne habilitée à la représenter dans le domaine médical.
 
 <sup>2</sup> Les personnes habilitées à représenter la personne incapable de discernement dans le domaine médical sont celles désignées par le code civil suisse, du 10 décembre 1907, dont les dispositions en la matière s'appliquent pour le surplus.
+
+#### Art. 48A<sup>(35)</sup> Intersexuation <a id="art-48a"></a>
+
+Lorsqu’un enfant incapable de discernement présente des variations du développement sexuel, aucune opération visant à lui assigner un sexe ne peut être pratiquée, sauf en cas de problème de santé avéré.
 
 #### Art. 49<sup>(11)</sup> Cas d'urgence <a id="art-49"></a>
 
@@ -1353,20 +1364,31 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 K 1 03     L sur la santé 07.04.2006 01.09.2006 Modifications et commentaire :
 
-a. ad 59, 136/c : (autre date d’entrée en 07.04.2006 01.07.2007 vigueur) 1. n.t. : 16/1i 13.06.2008 17.03.2009 2. n.t. : 135/2 18.09.2008 01.01.2009 3. n. : 58A; n.t. : 59 19.09.2008 25.11.2008 4. n. : 71A, 72A, (d. : 80 >> 80A) 80, 123/3, 19.09.2008 25.11.2008 124/4, 133A; n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 133, 134/1 phr. 1, 134/2, 134/3;
-
+- a. ad 59, 136/c : (autre date d’entrée en 07.04.2006 01.07.2007 vigueur)
+- 1. n.t. : 16/1i 13.06.2008 17.03.2009
+- 2. n.t. : 135/2 18.09.2008 01.01.2009
+- 3. n. : 58A; n.t. : 59 19.09.2008 25.11.2008
+- 4. n. : 71A, 72A, (d. : 80 >> 80A) 80, 123/3, 19.09.2008 25.11.2008 124/4, 133A; n.t. : 1/1, 72, 75/2, 78, 79/4, 85, 91/1, 92/1, 113/1, 114/3, 121, 127, 128/1, 133, 134/1 phr. 1, 134/2, 134/3;
 - a. : 75/1d, 76, 77
-
-5\. n. : 101/5 04.12.2009 01.04.2010 6. n.t. : 135 26.09.2010 01.01.2011 7. n.t. : 78 phr. 2, 124/4, 135/2 19.11.2010 18.01.2011 8. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (12/5, 35/2) 9. n.t. : 134/4 27.05.2011 27.09.2011 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 23.09.2011 01.01.2012 28/3 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 12.10.2012 01.01.2013 51/2, 59, 67 12. n.t. : 12/2, 68/1, 69 26.04.2013 01.10.2013 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 29.11.2013 01.02.2014 138/3; n.t. : 58/1, 58/3 14. n. : 55A 29.11.2013 01.02.2014 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 14.03.2014 10.05.2014 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
-
+- 5. n. : 101/5 04.12.2009 01.04.2010
+- 6. n.t. : 135 26.09.2010 01.01.2011
+- 7. n.t. : 78 phr. 2, 124/4, 135/2 19.11.2010 18.01.2011
+- 8. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (12/5, 35/2)
+- 9. n.t. : 134/4 27.05.2011 27.09.2011
+- 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 23.09.2011 01.01.2012 28/3
+- 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 12.10.2012 01.01.2013 51/2, 59, 67
+- 12. n.t. : 12/2, 68/1, 69 26.04.2013 01.10.2013
+- 13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2, 29.11.2013 01.02.2014 138/3; n.t. : 58/1, 58/3
+- 14. n. : 55A 29.11.2013 01.02.2014
+- 15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a, 14.03.2014 10.05.2014 125A, 125B; n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2, 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1, 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1. 134/1 phr. 1, 135/1;
 - a. : 41
-
-16\. n.t. : 61, 62, 63, 64 29.01.2016 30.03.2016 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 18.03.2016 14.05.2016 18. n. : 37/5; n.t. : 37/4 26.04.2018 09.03.2019 19. n. : 12A, 39A 24.05.2018 28.07.2018 20. n. : chap. IIIA, 27A, 27B, 27C 30.08.2018 24.11.2018 21. n. : (d. : 71/2-3 >> 71/3-4) 71/2, (d. : 74/2 21.09.2018 17.11.2018 >> 74/3) 74/2, (d. : 127/1d >> 127/1e) 127/1d, 128A; n.t. : 71/3, 71/4, section 2 du chap. VI, 74/1, 75 (note), 75/1 phr. 1, 78 (note), 80, 84/1, 91/2, 113/1 phr. 1, 114/1, 128 (note), 128/2, 128/3, 132/1;
-
+- 16. n.t. : 61, 62, 63, 64 29.01.2016 30.03.2016
+- 17. n.t. : 74, 75/1, 79/1, 102/1, 102/3 18.03.2016 14.05.2016
+- 18. n. : 37/5; n.t. : 37/4 26.04.2018 09.03.2019 19. n. : 12A, 39A 24.05.2018 28.07.2018 20. n. : chap. IIIA, 27A, 27B, 27C 30.08.2018 24.11.2018 21. n. : (d. : 71/2-3 >> 71/3-4) 71/2, (d. : 74/2 21.09.2018 17.11.2018 >> 74/3) 74/2, (d. : 127/1d >> 127/1e) 127/1d, 128A; n.t. : 71/3, 71/4, section 2 du chap. VI, 74/1, 75 (note), 75/1 phr. 1, 78 (note), 80, 84/1, 91/2, 113/1 phr. 1, 114/1, 128 (note), 128/2, 128/3, 132/1;
 - a. : 114/2 (d. : 114/3-4 >> 114/2-3)
 
 22\. n.t. : 125B, 127/1a, 127/2, 127/3a; 21.09.2018 17.11.2018 a. : 127/1e, 127/3c, 135/2 23. n. : cons., 21/4, 21A, 21B, (d. : 126/3 >> 01.11.2019 18.01.2020 126/4) 126/3, 133B, 136/f; n.t. : 6/4, 21/2, 21/3, 28, 30, 31, 33/1, 70/3, 121, 122, 126/4, 133 24. n. : (d. : 5/2c >> 5/2d) 5/2c, chap. IVA, 01.11.2019 18.01.2020 33A, 138/4, 138/5 25. n. : 62/3; n.t. : 64 17.01.2020 14.03.2020 26. n.t. : 27/2 17.01.2020 04.07.2020 27. n.t. : rectification selon 7C/1, B 2 05 18.01.2020 18.01.2020 (7°cons., 121/1) 28. n. : 76, 77, section 4 du chap. VI, section 02.10.2020 02.06.2021 5 du chap. VI, section 6 du chap. VI, section 7 du chap. VI, section 8 du chap. VI; n.t. : section 1 du chap. VI, 71 (note), 71/4, 72, section 2 du chap. VI, 73, 74, 75, section 3 du chap. VI, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 99/1, 99/3, 127/7, 128 (note), 128/1, 128/2, 128/3, 129/1 phr. 1, 129/1a;
 
 - a. : 71A, 72A, 80A, 98
 
-29\. n. : 13A 28.01.2021 27.03.2021 30. n. : 122A 18.03.2022 14.05.2022 31. n. : (d. : 121/3-5 >> 121/4-6) 121/3 23.09.2022 19.11.2022 32. n.t. : 114, 116 27.01.2023 25.03.2023 33. n. : (d. : 73/3 >> 73/5) 73/3, 73/4; 02.03.2023 29.04.2023 n.t. : 73/2, 73/5, 101/5, 108, 117, 127/1 phr. 1, 127/1d, 128A/1, 134/1d, 134/1f 34. n. : 122B 02.03.2023 29.04.2023
+29\. n. : 13A 28.01.2021 27.03.2021 30. n. : 122A 18.03.2022 14.05.2022 31. n. : (d. : 121/3-5 >> 121/4-6) 121/3 23.09.2022 19.11.2022 32. n.t. : 114, 116 27.01.2023 25.03.2023 33. n. : (d. : 73/3 >> 73/5) 73/3, 73/4; 02.03.2023 29.04.2023 n.t. : 73/2, 73/5, 101/5, 108, 117, 127/1 phr. 1, 127/1d, 128A/1, 134/1d, 134/1f 34. n. : 122B 02.03.2023 29.04.2023 35. n. : 20A, 48A 23.03.2023 01.07.2023 36. n.t. : 14/2 23.03.2023 01.07.2023

@@ -4,7 +4,7 @@ nr: "C 1 10"
 title: "Loi sur l’instruction publique"
 short: "LIP"
 link: "https://www.lexfind.ch/fe/de/tol/31331"
-version_date: "2023-05-20"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2005-05-20"
 source_format: "pdf"
@@ -168,7 +168,7 @@ Les députés peuvent visiter un établissement scolaire après autorisation du 
 
 ### Art. 12<sup>(10)</sup> Egalité <a id="art-12"></a>
 
-<sup>1</sup> Le département lutte contre les discriminations, au sens de l’article 15, alinéas 2 et 3, de la constitution de la République et canton de Genève, du 14 octobre 2012.
+<sup>1</sup> Le département lutte contre les discriminations directes ou indirectes fondées sur une caractéristique personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale, la situation familiale, les convictions religieuses ou politiques.<sup>(16)</sup>
 
 <sup>2</sup> Il sensibilise le personnel et les élèves en la matière, notamment par des actions de formation et de prévention dans tous les établissements scolaires.
 
@@ -422,15 +422,15 @@ Le département veille à l’élaboration d’un concept cantonal pour la péda
 
 <sup>1</sup> Le département vérifie en tout temps que l’instruction obligatoire dans les écoles privées ou à domicile est conforme aux dispositions légales et réglementaires.
 
-<sup>2</sup> Les écoles privées qui délivrent des prestations d’enseignement relevant du degré primaire et équivalent au cycle élémentaire peuvent accueillir des enfants dès l’âge de 3 ans révolus au 31 décembre de l’année scolaire en cours.<sup>(16)</sup>
+<sup>2</sup> Les écoles privées qui délivrent des prestations d’enseignement relevant du degré primaire et équivalent au cycle élémentaire peuvent accueillir des enfants dès l’âge de 3 ans révolus au 31 décembre de l’année scolaire en cours.<sup>(17)</sup>
 
-<sup>3</sup> Le règlement détermine les conditions d'accueil adaptées à l'âge des enfants, en concertation avec les écoles privées.<sup>(16)</sup>
+<sup>3</sup> Le règlement détermine les conditions d'accueil adaptées à l'âge des enfants, en concertation avec les écoles privées.<sup>(17)</sup>
 
-<sup>4</sup> Les écoles privées proposant un enseignement à des élèves en âge de scolarité obligatoire doivent dispenser un nombre suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale.<sup>(16)</sup>
+<sup>4</sup> Les écoles privées proposant un enseignement à des élèves en âge de scolarité obligatoire doivent dispenser un nombre suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale.<sup>(17)</sup>
 
-<sup>5</sup> Le département peut exiger de la direction de l’école privée, respectivement des parents en cas de scolarisation à domicile, les renseignements et les documents nécessaires et charger un de ses représentants de visiter les locaux, d’assister à l’enseignement et de procéder à l’évaluation des élèves.<sup>(16)</sup>
+<sup>5</sup> Le département peut exiger de la direction de l’école privée, respectivement des parents en cas de scolarisation à domicile, les renseignements et les documents nécessaires et charger un de ses représentants de visiter les locaux, d’assister à l’enseignement et de procéder à l’évaluation des élèves.<sup>(17)</sup>
 
-<sup>6</sup> Si le département constate que l’enseignement donné dans une école privée ou à domicile est insuffisant, il prend les mesures destinées à garantir le droit à l’éducation de l’élève; il met notamment en demeure les parents de les envoyer dans une autre école, de les confier à d’autres professeurs ou de les scolariser à l’école publique.<sup>(16)</sup>
+<sup>6</sup> Si le département constate que l’enseignement donné dans une école privée ou à domicile est insuffisant, il prend les mesures destinées à garantir le droit à l’éducation de l’élève; il met notamment en demeure les parents de les envoyer dans une autre école, de les confier à d’autres professeurs ou de les scolariser à l’école publique.<sup>(17)</sup>
 
 ### Art. 44 Formation obligatoire <a id="art-44"></a>
 
@@ -1380,4 +1380,4 @@ Modifications : 1. n.t. : 147 16.10.2015 19.12.2015 2. n. : 111/4; n.t. : 111/1,
 
 - a. : chap. XVI, 108, 109, 110, 111, 112, 113
 
-9\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (104/2) 10. n.t. : 12 15.05.2019 20.07.2019 11. a. : 59 27.02.2020 04.07.2020 12. n.t. : 63/1 28.02.2020 04.07.2020 13. n.t. : rectification selon 7C/1, B 2 05 02.09.2020 02.09.2020 (84/1b, 84/4, 84/5) 14. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (104/2) 15. n.t. : 53/3 25.02.2022 30.04.2022 16. n. : (d. : 43/2-4 >> 43/4-6) 43/2, 43/3 24.03.2023 20.05.2023
+9\. n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (104/2) 10. n.t. : 12 15.05.2019 20.07.2019 11. a. : 59 27.02.2020 04.07.2020 12. n.t. : 63/1 28.02.2020 04.07.2020 13. n.t. : rectification selon 7C/1, B 2 05 02.09.2020 02.09.2020 (84/1b, 84/4, 84/5) 14. n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (104/2) 15. n.t. : 53/3 25.02.2022 30.04.2022 16. n.t. : 12/1 23.03.2023 01.07.2023 17. n. : (d. : 43/2-4 >> 43/4-6) 43/2, 43/3 24.03.2023 20.05.2023
