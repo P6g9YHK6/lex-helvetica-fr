@@ -4,7 +4,7 @@ nr: "C 1 26"
 title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 short: "LHES-SO-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31032"
-version_date: "2019-06-08"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -52,7 +52,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>1</sup> La HES-SO Genève contribue à la démocratisation du savoir et promeut l’égalité des chances.
 
-<sup>2</sup> Elle garantit l’égalité des femmes et des hommes.
+<sup>2</sup> Elle garantit l’égalité entre les personnes et interdit toutes les formes de discriminations directes ou indirectes fondées sur une caractéristique personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale ou familiale, les convictions religieuses ou politiques.<sup>(6)</sup>
 
 <sup>3</sup> Elle encourage la parité dans les fonctions représentatives et de responsabilité. A cette fin, elle prend les mesures adéquates en faveur du sexe sous-représenté et elle tend à atteindre la parité dans chaque organe de la HES-SO Genève.
 
@@ -109,7 +109,7 @@ La HES-SO Genève applique les dispositions en matière de qualité prévues par
 <sup>1</sup> La HES-SO Genève reçoit à titre de moyens nécessaires à l’accomplissement de ses missions notamment :
 
 - a)  les contributions de la HES-SO soumises au droit intercantonal;
-- b)  les indemnités allouées par l’Etat de Genève qui font l’objet du contrat de prestations défini à l’article 12. Ces indemnités sont soumises aux dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005, et comprennent : 1°  une part destinée à la couverture des charges en lien avec les conditions locales particulières, 2°  une part destinée au financement des activités de recherche et autres missions relevant de la stratégie cantonale ainsi que les autres engagements à la charge de l’Etat;
+- b)  les indemnités allouées par l’Etat de Genève qui font l’objet du contrat de prestations défini à l’article 12. Ces indemnités sont soumises aux dispositions de la loi sur les indemnités et les aides financières, du 15 décembre 2005, et comprennent : 1° une part destinée à la couverture des charges en lien avec les conditions locales particulières, 2° une part destinée au financement des activités de recherche et autres missions relevant de la stratégie cantonale ainsi que les autres engagements à la charge de l’Etat;
 - c)  les éventuelles aides financières octroyées par la Confédération;
 - d)  les taxes d’études et contributions aux frais d’études.
 
@@ -529,4 +529,13 @@ Les droits sur les biens immatériels acquis sous l’ancien droit sont garantis
 
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
-C 1 26 L sur la Haute école spécialisée de
+### Date Entrée en RSG Intitulé d'adoption vigueur C 1 26 L sur la Haute école spécialisée 29.08.2013 01.04.2014 de Suisse occidentale – Genève 
+
+Modifications :
+
+- 1. n.t. : 19/1, 19/3 17.09.2015 01.01.2016
+- 2. n. : 23/4, 23/5, 23/6, 38/8, 38/9; n.t. : 22.09.2017 01.05.2018 18/2
+- 3. n.t. : rectification selon 7C/1, B 2 05 (1/3) 04.09.2018 04.09.2018
+- 4. n.t. : 18/2, 23/4, 23/5, 23/6, 38/9 23.11.2018 26.01.2019
+- 5. n. : 22/6, 22/7; n.t. : 22/5 10.04.2019 08.06.2019
+- 6. n.t. : 3/2 23.03.2023 01.07.2023
