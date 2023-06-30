@@ -4,7 +4,7 @@ nr: "K 1 03"
 title: "Loi sur la santé"
 short: "LS"
 link: "https://www.lexfind.ch/fe/de/tol/31738"
-version_date: "2023-04-29"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2006-09-01"
 source_format: "pdf"
@@ -188,7 +188,7 @@ Un réseau de soins est créé dont les conditions de fonctionnement sont prévu
 
 <sup>1</sup> La promotion de la santé est un processus qui donne les moyens à l’individu et à la collectivité d’agir favorablement sur les facteurs déterminants de la santé et qui encourage les modes de vie sains.
 
-<sup>2</sup> Elle a pour but de maintenir et d’améliorer la santé des individus et de la population en général.
+<sup>2</sup> Elle a pour but de maintenir et d’améliorer la santé des individus et de la population en général sans discrimination. Elle tient compte des besoins spécifiques liés à une caractéristique personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale ou familiale, les convictions religieuses ou politiques.<sup>(36)</sup>
 
 #### Art. 15 Prévention <a id="art-15"></a>
 
@@ -236,6 +236,10 @@ La prévention comprend l’ensemble des mesures ayant pour but d’éviter la s
 #### Art. 20 Promotion de la santé des personnes âgées <a id="art-20"></a>
 
 L’Etat soutient et encourage les mesures de promotion de la santé et de prévention en faveur des personnes âgées, en particulier celles visant à maintenir et à prolonger l’autonomie des personnes âgées, si possible dans le cadre de vie de leur choix.
+
+#### Art. 20A<sup>(35)</sup> Promotion de la santé liée au sexe, à l’orientation affective et sexuelle et à l’identité de genre  <a id="art-20a"></a>
+
+L’Etat met en place des mesures spécifiques pour la promotion de la santé en faveur des femmes, des personnes lesbiennes, gays, bi, transgenres et intersexes, en particulier les actions visant à améliorer l’information, l’accès aux prestations de santé, ainsi que la détection et la prise en charge des atteintes à la santé.
 
 #### Art. 21 Prévention des maladies non transmissibles et transmissibles <a id="art-21"></a>
 
@@ -429,7 +433,10 @@ Le présent chapitre règle les relations entre patients, professionnels de la s
 
 <sup>1</sup> Les établissements médicaux privés et publics (EMPP) et les établissements médico-sociaux (EMS) ne peuvent refuser la tenue d’une assistance au suicide en leur sein, demandée par un patient ou un résidant, si les conditions suivantes sont remplies :
 
-- a)  le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider, 2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
+- a)  le patient ou le résidant : 1° est capable de discernement pour ce qui est de sa décision de se suicider et persiste dans sa volonté de se suicider,
+
+2° souffre d’une maladie ou de séquelles d’accident, graves et incurables;
+
 - b)  des alternatives, en particulier celles liées aux soins palliatifs, ont été discutées avec le patient ou le résidant.
 
 <sup>2</sup> Le médecin directement en charge du patient hospitalisé ou le médecin-traitant du résidant en EMS peut, en cas de doute sur les conditions énoncées à l’alinéa 1, solliciter l’avis d’un autre médecin autorisé à pratiquer dans le canton de Genève ou, si une telle commission existe, l’avis d’une commission d’évaluation interne à l’établissement ou représentative des établissements. Les mêmes prérogatives peuvent aussi être exercées par le médecin responsable de l’établissement.
@@ -507,6 +514,10 @@ Toute personne a droit aux soins qu’exige son état de santé à toutes les é
 <sup>1</sup> Lorsqu'une personne incapable de discernement doit recevoir des soins médicaux sur lesquels elle ne s'est pas déterminée dans des directives anticipées, le médecin traitant établit le traitement avec la personne habilitée à la représenter dans le domaine médical.
 
 <sup>2</sup> Les personnes habilitées à représenter la personne incapable de discernement dans le domaine médical sont celles désignées par le code civil suisse, du 10 décembre 1907, dont les dispositions en la matière s'appliquent pour le surplus.
+
+#### Art. 48A<sup>(35)</sup> Intersexuation <a id="art-48a"></a>
+
+Lorsqu’un enfant incapable de discernement présente des variations du développement sexuel, aucune opération visant à lui assigner un sexe ne peut être pratiquée, sauf en cas de problème de santé avéré.
 
 #### Art. 49<sup>(11)</sup> Cas d'urgence <a id="art-49"></a>
 
@@ -1389,3 +1400,5 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 | 32. n.t. : 114, 116 | 27.01.2023 25.03.2023 |
 | 33. n. : (d. : 73/3 >> 73/5) 73/3, 73/4; n.t. : 73/2, 73/5, 101/5, 108, 117, 127/1 phr. 1, 127/1d, 128A/1, 134/1d, 134/1f | 02.03.2023 29.04.2023 |
 | 34. n. : 122B | 02.03.2023 29.04.2023 |
+| 35. n. : 20A, 48A | 23.03.2023 01.07.2023 |
+| 36. n.t. : 14/2 | 23.03.2023 01.07.2023 |

@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
+![Actes: 30](https://img.shields.io/badge/Actes-30-A3261F)
 
 ## Actes
 
@@ -36,3 +36,5 @@
 | [A 2 75](A%202%2075%20Loi%20sur%20la%20la%C3%AFcit%C3%A9%20de%20l%E2%80%99Etat%20%28LLE%29.md) | Loi sur la laïcité de l’Etat | LLE | 2019-03-09 | 2021-12-23 |
 | [A 2 75.01](A%202%2075.01%20R%C3%A8glement%20d%27application%20de%20la%20loi%20sur%20la%20la%C3%AFcit%C3%A9%20de%20l%27Etat%20%28RLE%29.md) | Règlement d'application de la loi sur la laïcité de l'Etat | RLE | 2019-12-18 | 2020-06-24 |
 | [A 2 80](A%202%2080%20Loi%20sur%20la%20lutte%20contre%20la%20traite%20des%20%C3%AAtres%20humains%20%28LTEH%29.md) | Loi sur la lutte contre la traite des êtres humains | LTEH | 2019-05-18 | 2019-05-18 |
+| [A 2 90](A%202%2090%20Loi%20g%C3%A9n%C3%A9rale%20sur%20l%E2%80%99%C3%A9galit%C3%A9%20et%20la%20lutte%20contre%20les%20discriminations%20%28LED%29.md) | Loi générale sur l’égalité et la lutte contre les discriminations | LED | 2023-07-01 | 2023-07-01 |
+| [A 2 91](A%202%2091%20Loi%20sur%20l%E2%80%99%C3%A9galit%C3%A9%20et%20la%20lutte%20contre%20les%20discriminations%20li%C3%A9es%20au%20sexe%20et%20au%20genre%20%28LED-Genre%29.md) | Loi sur l’égalité et la lutte contre les discriminations liées au sexe et au genre | LED-Genre | 2023-07-01 | 2023-07-01 |
