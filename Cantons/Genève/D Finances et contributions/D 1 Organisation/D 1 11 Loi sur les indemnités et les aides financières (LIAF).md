@@ -4,7 +4,7 @@ nr: "D 1 11"
 title: "Loi sur les indemnités et les aides financières"
 short: "LIAF"
 link: "https://www.lexfind.ch/fe/de/tol/31715"
-version_date: "2023-05-20"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2006-01-01"
 source_format: "pdf"
@@ -38,7 +38,7 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 
 <sup>2</sup> Sont des indemnités les prestations accordées à des tiers étrangers à l’administration cantonale pour atténuer ou compenser des charges financières découlant de tâches prescrites ou déléguées par le droit cantonal.
 
-<sup>3</sup> Les aides financières sont toujours octroyées pour une durée limitée sans toutefois dépasser 5 ans. Elles peuvent être renouvelées.<sup>(8)</sup>
+<sup>3</sup> Les aides financières sont toujours octroyées pour une durée limitée sans toutefois dépasser 5 ans. Elles peuvent être renouvelées.<sup>(9)</sup>
 
 <sup>4</sup> Le Conseil d’Etat tient l’inventaire exhaustif des indemnités et des aides financières cantonales allouées en distinguant entre les aides financières et les indemnités.
 
@@ -77,7 +77,7 @@ La présente loi s’applique à toutes les indemnités et les aides financière
 
 <sup>1</sup> La base légale mentionne les conditions de l'octroi, notamment le but, la nature, la durée et le montant des indemnités et des aides financières cantonales.
 
-<sup>2</sup> En dérogation à l’alinéa 1, les aides financières uniques, égales ou inférieures à 800 000 francs ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas 5 ans peuvent être accordées par le Conseil d’Etat par voie d’arrêté.<sup>(8)</sup>
+<sup>2</sup> En dérogation à l’alinéa 1, les aides financières uniques, égales ou inférieures à 800 000 francs ou annuelles, du même montant, et dont la durée d’octroi ne dépasse pas 5 ans peuvent être accordées par le Conseil d’Etat par voie d’arrêté.<sup>(9)</sup>
 
 <sup>3</sup> En dérogation à l'alinéa 2, les aides financières uniques, égales ou inférieures à 20 000 francs peuvent être accordées par le département concerné par voie de décision.<sup>(5)</sup>
 
@@ -92,7 +92,7 @@ La présente loi s’applique à toutes les indemnités et les aides financière
 <sup>2</sup> En outre, des dispositions légales prévoyant des aides financières ne peuvent être édictées que si :
 
 - a)  la tâche ne pourrait être exécutée sans aide financière et,
-- b)  le requérant démontre qu’il fournit une prestation personnelle supportable et tire pleinement parti de ses propres ressources et des autres sources de financement à sa disposition.
+- b)  l’entité requérante démontre qu’elle fournit une prestation personnelle supportable et tire pleinement parti de ses propres ressources et des autres sources de financement à sa disposition.<sup>(8)</sup>
 
 <sup>3</sup> Des dispositions légales prévoyant des indemnités ne peuvent être édictées que si :
 
@@ -134,11 +134,11 @@ L'octroi d'une indemnité ou d'une aide financière est conditionné à l'existe
 
 <sup>2</sup> La requête doit être dûment motivée et accompagnée des pièces justificatives nécessaires.
 
-<sup>3</sup> Le requérant, au moment du dépôt de la demande, puis, pour chaque exercice annuel écoulé, doit présenter ou tenir à disposition, notamment :<sup>(1)</sup> a)  son dernier budget et les comptes révisés, établis conformément aux dispositions de la loi sur la gestion administrative et financière de l’Etat du 4 octobre 2013. Les entités dont le volume des comptes ne justifie pas la soumission aux normes IPSAS, mais dont la subvention annuelle est supérieure à 800 000 francs, présentent leurs comptes conformément aux normes Swiss GAAP RPC. Dans les autres cas, le Conseil d’Etat peut fixer le référentiel comptable applicable, en application de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, et de ses dispositions d’application;<sup>(8)</sup>
+<sup>3</sup> L’entité requérante, au moment du dépôt de la demande, puis, pour chaque exercice annuel écoulé, présente ou tient à disposition, notamment :<sup>(8)</sup> a)  son dernier budget et les comptes révisés, établis conformément aux dispositions de la loi sur la gestion administrative et financière de l’Etat du 4 octobre 2013. Les entités dont le volume des comptes ne justifie pas la soumission aux normes IPSAS, mais dont la subvention annuelle est supérieure à 800 000 francs, présentent leurs comptes conformément aux normes Swiss GAAP RPC. Dans les autres cas, le Conseil d’Etat peut fixer le référentiel comptable applicable, en application de la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013, et de ses dispositions d’application;<sup>(9)</sup>
 
 - b)  un document énumérant toutes les indemnités et les aides financières qu’il perçoit;
 - c)  son organigramme, son système salarial et ses conditions de travail;
-- d)  tous autres renseignements requis par l’autorité compétente.
+- d)  tous autres renseignements requis par l’autorité compétente, en particulier les informations permettant de démontrer le respect de l’article 14A.<sup>(8)</sup>
 
 ### Art. 13 Evaluation préalable <a id="art-13"></a>
 
@@ -146,17 +146,21 @@ Quelle que soit la forme qu’elles revêtent au sens de l’article 3, les inde
 
 ### Art. 14 Garanties de la part du bénéficiaire <a id="art-14"></a>
 
-<sup>1</sup> Le requérant doit démontrer qu’il tire pleinement parti de ses propres ressources, ainsi que des autres indemnités et aides financières déjà accordées.
+<sup>1</sup> L’entité requérante doit démontrer qu’elle tire pleinement parti de ses propres ressources, ainsi que des autres indemnités et aides financières déjà accordées.<sup>(8)</sup>
 
-<sup>2</sup> Le requérant doit démontrer que d’une part il remplit les conditions légales et que d’autre part, il offre la garantie d’accomplir correctement la tâche et d’en remplir toutes les conditions et charges.
+<sup>2</sup> L’entité requérante doit démontrer que, d’une part, elle remplit les conditions légales et que, d’autre part, elle offre la garantie d’accomplir correctement la tâche et d’en remplir toutes les conditions et charges.<sup>(8)</sup>
 
 <sup>3</sup> Il doit s’engager à être le bénéficiaire direct de l'indemnité ou de l'aide financière.
 
 <sup>4</sup> Les obligations définies à l’alinéa 2 subsistent même après l’octroi de l'indemnité ou de l'aide financière de manière à ce que le département compétent puisse opérer les contrôles nécessaires et élucider les cas de restitution.
 
-### Art. 15 Charges et conditions <a id="art-15"></a>
+### Art. 14A<sup>(8)</sup> Autres obligations <a id="art-14a"></a>
 
-L’autorité compétente détermine les charges et les conditions permettant de garantir que l’indemnité ou l’aide financière sera utilisée conformément au but visé et que la tâche sera accomplie de manière économique et efficace.
+Les indemnités et les aides financières ne peuvent être octroyées qu’aux entités respectant les principes généraux d’égalité et d’interdiction des discriminations directes ou indirectes fondées sur une caractéristique personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale ou familiale, les convictions religieuses ou politiques conformément à l’article 17 de la loi générale sur l’égalité et la lutte contre les discriminations, du 23 mars 2023.
+
+### Art. 15<sup>(8)</sup> Charges et conditions <a id="art-15"></a>
+
+L’autorité compétente détermine les charges et les conditions permettant de garantir que l’indemnité ou l’aide financière est utilisée conformément au but visé et que la tâche est accomplie de manière économique, efficace et conforme au droit.
 
 ### Art. 16 Modifications <a id="art-16"></a>
 
@@ -169,11 +173,11 @@ Des modifications génératrices de frais supplémentaires ne peuvent être appo
 <sup>2</sup> En dérogation à l’alinéa 1, les dispositions du droit cantonal ou un accord spécifique (contrat de prestations ou analogue) restent réservés. En particulier, l’Etat encourage la recherche de fonds privés en autorisant la thésaurisation de montants non dépensés aux conditions suivantes :
 
 - a)  cette thésaurisation résulte d’une augmentation de revenus propres ou de recettes provenant de dons privés; ou
-- b)  le requérant démontre qu’elle est nécessaire pour des besoins futurs, de nouvelles prestations ou pour constituer des réserves afin d’entretenir et/ou développer des infrastructures utiles à la délivrance des prestations.<sup>(8)</sup>
+- b)  le requérant démontre qu’elle est nécessaire pour des besoins futurs, de nouvelles prestations ou pour constituer des réserves afin d’entretenir et/ou développer des infrastructures utiles à la délivrance des prestations.<sup>(9)</sup>
 
 ## Chapitre IV Modalités d’octroi
 
-### Art. 18<sup>(8)</sup> Limitation de la durée d’octroi <a id="art-18"></a>
+### Art. 18<sup>(9)</sup> Limitation de la durée d’octroi <a id="art-18"></a>
 
 Les aides financières sont octroyées pour une durée limitée qui ne peut excéder 5 ans. Elles peuvent être renouvelées.
 
@@ -195,7 +199,7 @@ La validité des contrats de droit public est subordonnée au respect de la form
 - d)  le nombre et l'échéance des versements;
 - e)  le moment à partir duquel l'acte déploie ses effets, les conditions de sa révocation ou de sa résiliation et les voies de droit.
 
-<sup>2</sup> Durant la période de 5 ans visée à l’article 18, les parties peuvent négocier des avenants au contrat pour répondre aux évolutions des besoins de la population et du requérant.<sup>(8)</sup>
+<sup>2</sup> Durant la période de 5 ans visée à l’article 18, les parties peuvent négocier des avenants au contrat pour répondre aux évolutions des besoins de la population et du requérant.<sup>(9)</sup>
 
 ## Chapitre V Garantie de l’utilisation conforme à l’affectation
 
@@ -203,7 +207,7 @@ La validité des contrats de droit public est subordonnée au respect de la form
 
 <sup>1</sup> Le département concerné s’assure que le bénéficiaire exécute la tâche conformément aux conditions légales, aux objectifs fixés et au contrat de droit public ou à la décision.
 
-<sup>2</sup> Périodiquement, mais au moins une fois tous les 5 ans, les aides financières et les indemnités sont examinées par les départements concernés sous l’angle notamment de leur nécessité, leur utilité, leur efficacité, leur efficience et de leur opportunité.<sup>(8)</sup>
+<sup>2</sup> Périodiquement, mais au moins une fois tous les 5 ans, les aides financières et les indemnités sont examinées par les départements concernés sous l’angle notamment de leur nécessité, leur utilité, leur efficacité, leur efficience et de leur opportunité.<sup>(9)</sup>
 
 <sup>3</sup> Le Conseil d’Etat soumet sans délai au Grand Conseil les résultats des contrôles périodiques effectués par les départements; ce dernier propose, le cas échéant, l’adaptation ou la suppression des indemnités et des aides financières dans le cadre de la loi budgétaire annuelle.
 
@@ -213,8 +217,9 @@ La validité des contrats de droit public est subordonnée au respect de la form
 
 - a)  l'indemnité ou l'aide financière n’est pas utilisée en conformité de l’affectation prévue;
 - b)  le bénéficiaire n’accomplit pas ou accomplit incorrectement sa tâche en dépit d’une mise en demeure;
-- c)  l'indemnité ou l'aide financière a été indûment promise ou versée, soit en violation du droit, soit sur la base d’un état de fait inexact ou incomplet;
-- d)  une sanction au titre de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, est entrée en force à l'encontre du bénéficiaire.<sup>(2)</sup>
+- c)  le bénéficiaire ne respecte pas l’article 14A en dépit d’une mise en demeure;<sup>(8)</sup>
+- d)  l'indemnité ou l'aide financière a été indûment promise ou versée, soit en violation du droit, soit sur la base d’un état de fait inexact ou incomplet;<sup>(8)</sup>
+- e)  une sanction au titre de l'article 13 de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, est entrée en force à l'encontre du bénéficiaire.<sup>(8)</sup>
 
 <sup>2</sup> Lorsqu’un bien immobilier ou mobilier, affecté à une tâche faisant l'objet d'une indemnité ou d'une aide financière, est désaffecté ou aliéné, l’autorité compétente est en droit d’exiger la restitution totale ou partielle de l'indemnité ou de l'aide financière. Le montant à restituer est réduit proportionnellement à la durée de l’utilisation du bien conformément à l’affectation prévue.
 
@@ -319,4 +324,5 @@ Modifications :
 - 5. n. : 6/3; n.t. : 6/2 02.07.2010 31.08.2010
 - 6. n.t. : 12/3a; a. : 3 04.10.2013 01.01.2014
 - 7. n.t. : rectification selon 7C/1, B 2 05 17.05.2017 17.05.2017 (25/4)
-- 8. n. : 21/2; 24.03.2023 20.05.2023 n.t. : 2/3, 6/2, 12/3a, 17/2, 18, 22/2
+- 8. n. : 14A, (d. : 23/1c-d >> 23/1d-e) 23/1c; 23.03.2023 01.07.2023 n.t. : 7/2b, 12/3 phr. 1, 12/3d, 14/1, 14/2, 15
+- 9. n. : 21/2; 24.03.2023 20.05.2023 n.t. : 2/3, 6/2, 12/3a, 17/2, 18, 22/2

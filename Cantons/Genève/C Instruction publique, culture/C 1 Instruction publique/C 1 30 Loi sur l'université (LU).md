@@ -4,7 +4,7 @@ nr: "C 1 30"
 title: "Loi sur l'université"
 short: "LU"
 link: "https://www.lexfind.ch/fe/de/tol/30877"
-version_date: "2022-12-10"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -39,6 +39,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 <sup>1</sup> L’université contribue à la démocratisation du savoir et promeut l’égalité des chances.
 
 <sup>2</sup> L’université garantit l’égalité des femmes et des hommes. Elle encourage la parité dans les fonctions représentatives et de responsabilité. A cette fin, elle prend les mesures adéquates en faveur du sexe sousreprésenté.
+
+<sup>3</sup> L’université interdit toutes les formes de discriminations directes ou indirectes fondées sur une caractéristique personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale ou familiale, les convictions religieuses ou politiques.<sup>(12)</sup>
 
 ### Art. 4 Collaborations et réseaux <a id="art-4"></a>
 
@@ -309,7 +311,7 @@ Sous la direction de la rectrice ou du recteur, le rectorat assure le pilotage s
 - o)  décider la création, la transformation, la suppression et l’organisation des services et subdivisions de l’université;
 - p)  adopter des règlements cadres concernant les compétences des unités principales d’enseignement et de recherche;
 - q)  approuver les règlements des unités principales d’enseignement et de recherche et des autres unités adoptés par leur conseil participatif;
-- r)   adopter les règlements et programmes d’études, sur proposition des unités principales d’enseignement et de recherche;
+- r)  adopter les règlements et programmes d’études, sur proposition des unités principales d’enseignement et de recherche;
 - s)  décider la création et la suppression des unités principales d’enseignement et de recherche, en vue de leur ratification par le Conseil d’Etat;
 - t)   nommer et mettre fin aux rapports de service des fonctionnaires. Cette compétence ne peut pas être déléguée, sous quelque forme que ce soit.<sup>(6)</sup>
 
@@ -581,3 +583,4 @@ C 1 30     L sur l’université 13.06.2008 17.03.2009 Modifications :
 - 9. n.t. : rectification selon 7C/1, B 2 05 (48) 18.02.2019 18.02.2019
 - 10. n. : 43/5, 43/6, 43/7 10.04.2019 08.06.2019
 - 11. n. : 18A 14.10.2022 10.12.2022
+- 12. n. : 3/3 23.03.2023 01.07.2023
