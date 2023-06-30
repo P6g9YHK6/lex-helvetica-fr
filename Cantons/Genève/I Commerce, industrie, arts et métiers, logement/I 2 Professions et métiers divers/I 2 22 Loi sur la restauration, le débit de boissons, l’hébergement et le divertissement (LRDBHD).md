@@ -4,7 +4,7 @@ nr: "I 2 22"
 title: "Loi sur la restauration, le débit de boissons, l’hébergement et le divertissement"
 short: "LRDBHD"
 link: "https://www.lexfind.ch/fe/de/tol/31996"
-version_date: "2022-03-26"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2016-01-01"
 source_format: "pdf"
@@ -91,6 +91,12 @@ Au sens de la présente loi, on entend par :
 ### Compétences cantonales
 
 <sup>3</sup> Le département est compétent pour autoriser l'exploitation de toutes les autres entreprises au sens de la présente loi, y compris les événements d'importance cantonale et les buvettes d'événements exploitées durant ces événements.
+
+#### Art. 4A<sup>(11)</sup> Interdiction des discriminations <a id="art-4a"></a>
+
+<sup>1</sup> Dans l’exploitation des entreprises soumises à la présente loi, toute discrimination directe ou indirecte dans l’accès aux prestations fondée sur une caractéristique personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale ou familiale, les convictions religieuses ou politiques, et qui entraîne un refus de prester est interdite.
+
+<sup>2</sup> L’application de l’alinéa 1 tient compte des nécessités objectives d’exploitation des entreprises concernées.
 
 ## Titre II Entreprises vouées à la restauration, au débit de boissons et à l'hébergement 
 
@@ -740,7 +746,9 @@ Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 <sup>3</sup> La taxe annuelle 2021 et 2022 prélevée auprès des entreprises visées à l’article 59D est supprimée. Les montants versés à ce titre sont restitués aux ayants droit concernés.<sup>(10)</sup>
 
-### Date Entrée en RSG Intitulé d'adoption vigueur I 2 22 L sur la restauration, le débit de 19.03.2015 01.01.2016 boissons, l’hébergement et le divertissement 
+### Date Entrée en RSG Intitulé d'adoption vigueur 
+
+### I 2 22 L sur la restauration, le débit de 19.03.2015 01.01.2016 boissons, l’hébergement et le divertissement 
 
 Modifications :
 
@@ -755,3 +763,4 @@ Modifications :
 | 8. n. : 71/3 | 04.03.2021 04.03.2021 |
 | 9. n.t. : 2/2 | 26.03.2021 22.05.2021 |
 | 10. n.t. : 71/3 | 28.01.2022 26.03.2022 |
+| 11. n. : 4A | 23.03.2023 01.07.2023 |
