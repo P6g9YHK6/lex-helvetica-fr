@@ -4,7 +4,7 @@ nr: "F 3 20"
 title: "Loi sur les procédés de réclame"
 short: "LPR"
 link: "https://www.lexfind.ch/fe/de/tol/31230"
-version_date: "2021-08-31"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2000-10-20"
 source_format: "pdf"
@@ -32,9 +32,8 @@ Sont considérés comme des procédés de réclame au sens de la présente loi t
 
 <sup>1</sup> Sont soumis aux dispositions de la présente loi et à ses dispositions d’application tous les procédés de réclame, perceptibles depuis le domaine public, qu’ils soient situés sur le domaine public ou privé.
 
-<sup>2</sup> Ne sont pas soumis à la présente loi :
+<sup>2</sup> Ne sont pas soumis à la présente loi, sous réserve de l’article 9, alinéa 3 :<sup>(18)</sup> a)  les communications officielles des autorités fédérales, cantonales et communales;
 
-- a)  les communications officielles des autorités fédérales, cantonales et communales;
 - b)  les procédés de réclame dans les vitrines d’exposition des commerces, industries et entreprises agricoles, utilisés pour compte propre ou de façon temporaire;
 - c)  les procédés de réclame dans les galeries marchandes situées à l’intérieur d’un bâtiment;
 - d)  les plaques professionnelles de petites dimensions;
@@ -88,6 +87,8 @@ L’apposition, l’installation, l’utilisation ou la modification d’un proc
 <sup>1</sup> Tout procédé de réclame qui diffuse une information ou un message qui est contraire aux lois, règlements, bonnes mœurs ou à l’ordre public, est interdit.
 
 <sup>2</sup> L’affichage, sous quelque forme que ce soit, de publicité en faveur de produits du tabac, de produits assimilés au tabac et des alcools de plus de 15 volumes pour 100 sur le domaine public et sur le domaine privé, visible du domaine public, est interdit. Il en est de même à l’intérieur et aux abords des bâtiments ou lieux publics, propriétés de l’Etat, des communes, de collectivités publiques ou de fondations de droit public.<sup>(16)</sup>
+
+<sup>3</sup> Les procédés de réclame faisant appel à des représentations discriminatoires fondées sur une caractéristique personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale, la situation familiale et les convictions religieuses ou politiques, ainsi que ceux qui objectivent le corps d’une personne de manière stéréotypée sont interdits. Cette interdiction s’étend aux entités ou aux procédés de réclame visés à l’article 3, alinéa 2.<sup>(18)</sup>
 
 ### Art. 10 Approbation du propriétaire <a id="art-10"></a>
 
@@ -364,3 +365,4 @@ Modifications :
 - 15. n.t. : rectification selon 7C/1, B 2 05 (6/3, 14.05.2019 14.05.2019 6/4)
 - 16. n.t. : 9/2 17.01.2020 04.07.2020
 - 17. n.t. : rectification selon 7C/1, B 2 05 (6/3, 31.08.2021 31.08.2021 6/4)
+- 18. n. : 9/3; n.t. : 3/2 phr. 1 23.03.2023 01.07.2023
