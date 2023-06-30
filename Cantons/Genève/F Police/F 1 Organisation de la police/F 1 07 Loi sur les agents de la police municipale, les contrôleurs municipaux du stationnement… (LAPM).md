@@ -4,7 +4,7 @@ nr: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 short: "LAPM"
 link: "https://www.lexfind.ch/fe/de/tol/31840"
-version_date: "2022-11-15"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2010-01-01"
 source_format: "pdf"
@@ -129,7 +129,7 @@ Le Conseil d’Etat fixe, après consultation des communes :<sup>(3)</sup> a)  l
 
 <sup>4</sup> Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible.
 
-<sup>5</sup> Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même sexe.
+<sup>5</sup> Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même sexe ou, à leur demande et dans la mesure du possible, du genre auquel elles s’identifient.<sup>(12)</sup>
 
 <sup>6</sup> Ils peuvent prononcer une mesure d’éloignement au sens de l’article 53 de la loi sur la police, du 9 septembre 2014.<sup>(5)</sup>
 
@@ -212,4 +212,4 @@ Modifications :
 - 6. n.t. : cons. 23.01.2015 21.03.2015
 - 7. n.t. : 10/a 8°; a. : 10/a 9° 19.03.2015 01.01.2016 8. n.t. : 10A/4 23.09.2016 01.01.2017 9. n.t. : rectification selon 7C/1, B 2 05 (3/3) 20.11.2016 20.11.2016 10. n.t. : rectification selon 7C/1, B 2 05 15.04.2017 15.04.2017 (10A/3 phr. 1)
 
-11\. n.t. : rectification selon 7C/1, B 2 05 15.11.2022 15.11.2022 (11A/a)
+11\. n.t. : rectification selon 7C/1, B 2 05 15.11.2022 15.11.2022 (11A/a) 12. n.t. : 11/5 23.03.2023 01.07.2023

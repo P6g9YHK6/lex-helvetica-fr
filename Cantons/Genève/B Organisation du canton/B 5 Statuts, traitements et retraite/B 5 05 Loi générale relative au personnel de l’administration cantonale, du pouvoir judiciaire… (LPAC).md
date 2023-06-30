@@ -4,7 +4,7 @@ nr: "B 5 05"
 title: "Loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 short: "LPAC"
 link: "https://www.lexfind.ch/fe/de/tol/31310"
-version_date: "2022-04-30"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2003-08-01"
 source_format: "pdf"
@@ -54,8 +54,9 @@ font l’objet d’une réglementation particulière.
 
 ### Art. 2A<sup>(3)</sup> Principes généraux <a id="art-2a"></a>
 
-<sup>1</sup> Les principes généraux suivants s'appliquent dans l'administration cantonale, les services centraux et les greffes du pouvoir judiciaire, les établissements publics médicaux ainsi qu'à l'Hospice général :<sup>(12)</sup> a)  créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique personnelle, notamment l’origine, le sexe, l’orientation sexuelle, le handicap ou les particularités physiques, les convictions religieuses ou politiques;
+<sup>1</sup> Les principes généraux suivants s’appliquent dans l’administration cantonale, les services centraux et les greffes du pouvoir judiciaire, les établissements publics médicaux ainsi qu’à l’Hospice général :
 
+- a)  créer les conditions qui permettent aux collaboratrices et aux collaborateurs de travailler dans un climat de respect et de tolérance, exempt de toute discrimination directe ou indirecte fondée sur une caractéristique personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective ou sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale ou familiale, les convictions religieuses ou politiques;<sup>(34)</sup>
 - b)  veiller à réaliser l’égalité entre femmes et hommes dans les faits;
 - c)  utiliser et développer le potentiel des collaboratrices et des collaborateurs en fonction de leurs aptitudes et de leurs qualifications;
 - d)  prendre en considération, dans la mesure du possible et en tenant compte des impératifs des missions confiées aux services, les obligations familiales des collaboratrices et des collaborateurs en développant des moyens permettant de mieux concilier vie familiale et vie professionnelle.
@@ -412,12 +413,10 @@ Modifications :
 
 - 1. n. : 31A 11.06.1999 01.01.2000
 - 2. n. : 2A 29.06.2001 16.08.2001
-- 3. n. : 2A-2C; n.t. : 2 04.10.2001 01.12.2001
+- 3. n. : 2A, 2B, 2C; n.t. : 2 04.10.2001 01.12.2001
 - 4. n. : 9A 05.10.2001 01.03.2002
 - 5. n. : (d. : 1/3 >> 1/4) 1/3 20.09.2002 01.08.2003
 - 6. n.t. : 1/3, 2/3, 2A phr. 1, 3/1, 9A/5b 17.03.2006 16.05.2006
-- 7. n. : 36/3 09.06.2006 29.08.2006
-- 8. n.t. : 15 01.12.2006 30.01.2007
-- 9. n. : 17/4, 17/5, (d. : 20/4 >> 20/5) 20/4, 23.03.2007 31.05.2007 27/7, 33/2; n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du titre III, 27/2, 27/4, 27/5, 28/4 phr. 2, 30, 31/3
+- 7. n. : 36/3 09.06.2006 29.08.2006 8. n.t. : 15 01.12.2006 30.01.2007 9. n. : 17/4, 17/5, (d. : 20/4 >> 20/5) 20/4, 23.03.2007 31.05.2007 27/7, 33/2; n.t. : 2B, 11, 12/3, 15, 16, 17/2, 17/3, 21, 22, 23, section 1 du chap. III du titre III, 27/2, 27/4, 27/5, 28/4 phr. 2, 30, 31/3
 
-10\. n.t. : 1/4b 13.06.2008 17.03.2009 11. n. : (d. : 3/4 >> 3/6) 3/4-5 25.06.2009 25.08.2009 12. n. : (d. : 1/2-4 >> 1/3-5) 1/2, (d. : 2/3-4 >> 26.06.2009 01.06.2010 2/4-5) 2/3, (d. : 9A/5b >> 9A/5c) 9A/5b, (d. : 11/3-4 >> 11/4-5) 11/3, (d. : 15/3 >> 15/4) 15/3, (d. : 17/3-5 >> 17/4-6) 17/3; n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 27/2, 27/6, 28/1 13. n.t. : 9A/4 27.08.2009 01.01.2011 14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d 17.12.2009 16.02.2010 15. n.t. : 1 18.03.2010 01.06.2010 16. n. : (d. : 25/2 >> 25/3) 25/2 07.05.2010 06.07.2010 17. n.t. : rectification selon 216A/3a, B 1 01 27.05.2010 01.06.2010 (1) 18. n.t. : rectification selon 7C/1, B 2 05 31.08.2010 31.08.2010 (9A/1, 11/1) 19. n.t. : rectification selon 216A/3a, B 1 01 02.09.2010 02.09.2010 (27/2) 20. a. : 2C 28.11.2010 01.01.2011 21. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) 22. n. : 1/1g 18.03.2011 01.01.2012 23. n. : 1/2c 29.08.2013 01.04.2014 24. n.t. : 1/1b 09.09.2014 01.05.2016 25. n.t. : 1/1a 23.01.2015 21.03.2015 26. n.t. : 1/2a 17.09.2015 01.01.2016 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 16.10.2015 19.12.2015 28. n.t. : 1/1c 03.11.2016 01.03.2017 29. n.t. : 1/1e 22.09.2017 01.05.2018 30. n. : 2A/2 26.04.2018 09.03.2019 31. n.t. : 1/1g 28.01.2021 27.03.2021 32. n. : 2C 29.01.2021 26.03.2022 33. n. : 8A 25.02.2022 30.04.2022
+10\. n.t. : 1/4b 13.06.2008 17.03.2009 11. n. : (d. : 3/4 >> 3/6) 3/4, 3/5 25.06.2009 25.08.2009 12. n. : (d. : 1/2-4 >> 1/3-5) 1/2, (d. : 2/3-4 >> 26.06.2009 01.06.2010 2/4-5) 2/3, (d. : 9A/5b >> 9A/5c) 9A/5b, (d. : 11/3-4 >> 11/4-5) 11/3, (d. : 15/3 >> 15/4) 15/3, (d. : 17/3-5 >> 17/4-6) 17/3; n.t. : intitulé de la loi, 2A phr. 1, 6/2, 10, 15/1, 16, 17/1, 23/1, 23/5, 26, 27/2, 27/6, 28/1 13. n.t. : 9A/4 27.08.2009 01.01.2011 14. n. : (d. : 1/2-4 >> 1/3-5) 1/2; a. : 1/5d 17.12.2009 16.02.2010 15. n.t. : 1 18.03.2010 01.06.2010 16. n. : (d. : 25/2 >> 25/3) 25/2 07.05.2010 06.07.2010 17. n.t. : rectification selon 216A/3a, B 1 01 27.05.2010 01.06.2010 (1) 18. n.t. : rectification selon 7C/1, B 2 05 31.08.2010 31.08.2010 (9A/1, 11/1) 19. n.t. : rectification selon 216A/3a, B 1 01 02.09.2010 02.09.2010 (27/2) 20. a. : 2C 28.11.2010 01.01.2011 21. n.t. : rectification selon 7C/1, B 2 05 01.01.2011 01.01.2011 (30/2, 30/3, 31/1, 31/2, 31/3, 31A, 32/1, 32/3, 32/4, 32/5, 32/6) 22. n. : 1/1g 18.03.2011 01.01.2012 23. n. : 1/2c 29.08.2013 01.04.2014 24. n.t. : 1/1b 09.09.2014 01.05.2016 25. n.t. : 1/1a 23.01.2015 21.03.2015 26. n.t. : 1/2a 17.09.2015 01.01.2016 27. n. : 31/4; n.t. : 31/2, 31/3; a. : 30/3 16.10.2015 19.12.2015 28. n.t. : 1/1c 03.11.2016 01.03.2017 29. n.t. : 1/1e 22.09.2017 01.05.2018 30. n. : 2A/2 26.04.2018 09.03.2019 31. n.t. : 1/1g 28.01.2021 27.03.2021 32. n. : 2C 29.01.2021 26.03.2022 33. n. : 8A 25.02.2022 30.04.2022 34. n.t. : 2A/1a 23.03.2023 01.07.2023

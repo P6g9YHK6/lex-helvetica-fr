@@ -4,7 +4,7 @@ nr: "F 1 05"
 title: "Loi sur la police"
 short: "LPol"
 link: "https://www.lexfind.ch/fe/de/tol/31017"
-version_date: "2022-12-24"
+version_date: "2023-07-01"
 type: "Loi"
 in_force_since: "2005-02-05"
 source_format: "pdf"
@@ -382,7 +382,7 @@ Lorsqu’un membre de la police a accompli un acte exceptionnel de mérite, de b
 
 <sup>2</sup> Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible.
 
-<sup>3</sup> Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des membres du personnel de la police du même sexe.
+<sup>3</sup> Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même sexe ou, à leur demande et dans la mesure du possible, du genre auquel elles s’identifient.<sup>(8)</sup>
 
 #### Art. 50 Fouille de choses mobilières <a id="art-50"></a>
 
@@ -577,3 +577,4 @@ F 1 05      L sur la police 09.09.2014 01.05.2016 Modifications et commentaire :
 - 6. n.t. : rectification selon 7C/1, B 2 05 (2/1) 31.08.2021 31.08.2021
 - 7. n. : (d. : 1/3 >> 1/4) 1/3, 20/3, 24/8, 67/5, 03.11.2022 24.12.2022 67/6; n.t. : 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 19/1, 19/2, 20 (note), 24/1, 31/1, 34, 37/1, 38/2;
 - a. : 13, 14, 15, 22
+- 8. n.t. : 49/3 23.03.2023 01.07.2023
