@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 29](https://img.shields.io/badge/Actes-29-A3261F)
+![Actes: 28](https://img.shields.io/badge/Actes-28-A3261F)
 
 ## Actes
 
@@ -14,7 +14,6 @@
 | [F 1 05.08](F%201%2005.08%20R%C3%A8glement%20sur%20l%27organe%20de%20m%C3%A9diation%20de%20la%20police%20%28RM%C3%A9dPol%29.md) | Règlement sur l'organe de médiation de la police | RMédPol | 2016-05-01 | 2021-08-31 |
 | [F 1 05.15](F%201%2005.15%20R%C3%A8glement%20sur%20les%20%C3%A9moluments%20et%20frais%20des%20services%20de%20police%20%28REmPol%29.md) | Règlement sur les émoluments et frais des services de police | REmPol | 2002-06-27 | 2021-08-31 |
 | [F 1 05.18](F%201%2005.18%20R%C3%A8glement%20concernant%20les%20chiens%20de%20police%20%28RChPol%29.md) | Règlement concernant les chiens de police | RChPol | 1976-01-01 | 2016-07-01 |
-| [F 1 05.20](F%201%2005.20%20R%C3%A8glement%20instituant%20le%20conseil%20consultatif%20de%20s%C3%A9curit%C3%A9%20%28RCCS%29.md) | Règlement instituant le conseil consultatif de sécurité | RCCS | 2016-05-25 | 2021-08-31 |
 | [F 1 05.24](F%201%2005.24%20R%C3%A8glement%20relatif%20aux%20soins%20m%C3%A9dicaux%20des%20fonctionnaires%20de%20police%20et%20de%20la%20prison%20%28RSMPP%29.md) | Règlement relatif aux soins médicaux des fonctionnaires de police et de la prison | RSMPP | 1994-01-01 | 2021-08-31 |
 | [F 1 07](F%201%2007%20Loi%20sur%20les%20agents%20de%20la%20police%20municipale%2C%20les%20contr%C3%B4leurs%20municipaux%20du%20stationnement%E2%80%A6%20%28LAPM%29.md) | Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes | LAPM | 2010-01-01 | 2023-07-01 |
 | [F 1 07.01](F%201%2007.01%20R%C3%A8glement%20sur%20les%20agents%20de%20la%20police%20municipale%20%28RAPM%29.md) | Règlement sur les agents de la police municipale | RAPM | 2010-01-01 | 2022-03-22 |
