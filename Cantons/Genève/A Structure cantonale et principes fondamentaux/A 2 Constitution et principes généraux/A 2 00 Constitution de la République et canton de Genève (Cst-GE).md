@@ -4,7 +4,7 @@ nr: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 short: "Cst-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31535"
-version_date: "2023-06-01"
+version_date: "2023-07-08"
 type: "Constitution"
 in_force_since: "2005-06-02"
 source_format: "pdf"
@@ -152,6 +152,16 @@ Toute personne a droit à la liberté personnelle, à la sécurité ainsi qu’�
 
 <sup>2</sup> Toute personne a le droit d’être protégée contre l’emploi abusif des données qui la concernent.
 
+### Art. 21A<sup>(15)</sup> Droit à l’intégrité numérique <a id="art-21a"></a>
+
+<sup>1</sup> Toute personne a le droit à la sauvegarde de son intégrité numérique.
+
+<sup>2</sup> L’intégrité numérique inclut notamment le droit d’être protégé contre le traitement abusif des données liées à sa vie numérique, le droit à la sécurité dans l’espace numérique, le droit à une vie hors ligne ainsi que le droit à l’oubli.
+
+<sup>3</sup> Le traitement des données personnelles dont la responsabilité incombe à l’Etat ne peut s’effectuer à l’étranger que dans la mesure où un niveau de protection adéquat est assuré.
+
+<sup>4</sup> L’Etat favorise l’inclusion numérique et sensibilise la population aux enjeux du numérique. Il s’engage en faveur du développement de la souveraineté numérique de la Suisse et collabore à sa mise en œuvre.
+
 ### Art. 22 Mariage, famille et autres formes de vie <a id="art-22"></a>
 
 Toute personne a le droit de se marier, de conclure un partenariat enregistré, de fonder une famille ou de choisir une autre forme de vie, seule ou en commun.
@@ -263,6 +273,10 @@ La liberté d’association est garantie.
 ### Art. 38 Droit au logement <a id="art-38"></a>
 
 Le droit au logement est garanti. Toute personne dans le besoin a droit d’être logée de manière appropriée.
+
+### Art. 38A<sup>(14)</sup> Droit à l’alimentation <a id="art-38a"></a>
+
+Le droit à l’alimentation est garanti. Toute personne a droit à une alimentation adéquate, ainsi que d’être à l’abri de la faim.
 
 ### Art. 39 Droit à un niveau de vie suffisant <a id="art-39"></a>
 
@@ -1542,13 +1556,15 @@ L’offre de places d’accueil de jour pour les enfants en âge préscolaire es
 
 #### Section 11 Cohésion sociale
 
-##### Art. 205 Famille <a id="art-205"></a>
+##### Art. 205<sup>(16)</sup> Famille <a id="art-205"></a>
 
-<sup>1</sup> L’Etat met en œuvre une politique familiale. Il reconnaît le rôle social, éducatif et économique des familles.
+<sup>1</sup> L'Etat met en œuvre une politique familiale. Il reconnaît le rôle social, éducatif et économique des familles.
 
 <sup>2</sup> Il fixe les allocations familiales minimales.
 
-<sup>3</sup> Il garantit, en complément de la législation fédérale, une assurance de 16 semaines au moins en cas de maternité ou d’adoption.
+<sup>3</sup> Il garantit, en complément de la législation fédérale, une assurance financée à part égale par les employeurs et employés de 16 semaines au moins en cas de maternité et de 8 semaines au moins pour l'autre parent. Sur demande commune des 2 bénéficiaires de l'assurance, l'Etat garantit la possibilité pour l'un des bénéficiaires de reporter deux semaines de l'assurance en faveur de l'autre bénéficiaire.
+
+<sup>4</sup> L'alinéa 3 s'applique par analogie en cas d'adoption ou d'accueil avec hébergement à caractère permanent. Le conjoint ou partenaire enregistré du parent adoptant ou accueillant bénéficie alors de l'assurance de l'autre parent.
 
 ##### Art. 206 Solidarité intergénérationnelle <a id="art-206"></a>
 
@@ -1798,3 +1814,8 @@ vigueur)
 |---|---|---|
 
 IV, 115A, 115B; n.t. : 65
+
+| 14. n. : 38A | 18.06.2023 | 08.07.2023 |
+|---|---|---|
+| 15. n. : 21A | 18.06.2023 | 08.07.2023 |
+| 16. n.t. : 205 | 18.06.2023 | 08.07.2023 |
