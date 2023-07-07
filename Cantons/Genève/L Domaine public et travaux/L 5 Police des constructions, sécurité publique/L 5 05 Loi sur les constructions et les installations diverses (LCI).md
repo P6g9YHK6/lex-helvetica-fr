@@ -4,7 +4,7 @@ nr: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 short: "LCI"
 link: "https://www.lexfind.ch/fe/de/tol/31020"
-version_date: "2023-01-28"
+version_date: "2023-07-08"
 type: "Loi"
 in_force_since: "2004-10-26"
 source_format: "pdf"
@@ -63,6 +63,8 @@ Le GRAND CONSEIL de la République et canton de Genève décrète ce qui suit :
 <sup>3</sup> Les plans et autres documents joints à toute demande d’autorisation publiée dans la Feuille d’avis officielle doivent être établis et signés par une personne inscrite au tableau des mandataires professionnellement qualifiés dans la catégorie correspondant à la nature de l’ouvrage, au sens de la loi sur l’exercice des professions d’architecte et d’ingénieur, du 17 décembre 1982. Demeurent réservés les projets de construction ou d’installation d’importance secondaire qui font l’objet de dispositions spéciales édictées par voie réglementaire.
 
 <sup>4</sup> Le département peut exiger, aux frais du requérant, un piquetage sommaire de la construction ou de l’installation projetée et, dans certains cas, la pose de gabarits.
+
+<sup>5</sup> La modélisation des informations du bâtiment (BIM – Building Information Modeling) ne peut être imposée ni pour le dépôt des demandes d’autorisation de construire ni pour l’attestation globale de conformité ou pour le permis d’occuper.<sup>(78)</sup>
 
 #### Art. 3 Procédure d’autorisation Publication  <a id="art-3"></a>
 
@@ -345,7 +347,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 <sup>3</sup> La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 24).<sup>(7)</sup>
 
-<sup>4</sup> Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m 5 (H ≤ D + 3 ≤ 18). 3
+<sup>4</sup> Lorsqu’en bordure des voies publiques et privées la distance entre alignements est inférieure à 12 m, la hauteur du gabarit ne peut dépasser plus de 3 m les 5 tiers de cette distance; cette hauteur ne peut en aucun cas dépasser 18 m 5 (H ≤ D + 3 ≤ 18).
 
 #### Section 2 Rapport des constructions avec les limites de propriétés
 
@@ -357,7 +359,7 @@ Les conditions des dérogations quant à la destination des constructions et aux
 
 ##### Art. 21 Distances aux limites de propriétés <a id="art-21"></a>
 
-et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 5
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale au cinquième de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 5
 
 <sup>2</sup> Lorsque des constructions basses couvrent entièrement les cours, la ligne verticale du gabarit est mesurée à partir du point où la toiture de ces constructions rejoint la façade.
 
@@ -408,7 +410,7 @@ L'article 4, alinéa 1, de la loi sur les commissions d'urbanisme et d'architect
 
 ##### Art. 25 Distances aux limites de propriétés <a id="art-25"></a>
 
-et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 2
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 3 m (D ≥  H - 3 ). 2
 
 <sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 23, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale à la moitié de la hauteur du gabarit diminuée de 6 m (D ≥  H - 6 ).<sup>(41)</sup> 2
 
@@ -459,9 +461,9 @@ et la limite doit être au moins égale à la moitié de la hauteur du gabarit d
 
 ##### Art. 29 Distances aux limites de propriétés <a id="art-29"></a>
 
-<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 H - 3). (D ≥ 5
+<sup>1</sup> Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 3 m 3 (D ≥ H - 3). 5
 
-<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 H - 6).<sup>(41)</sup> (D ≥ 5
+<sup>2</sup> Afin de permettre la construction de logements supplémentaires conformément à l'article 27, alinéas 3 à 7, la distance entre la construction et la limite de propriétés privées doit être au moins égale aux trois cinquièmes de la hauteur du gabarit diminuée de 6 m 3 (D ≥ H - 6).<sup>(41)</sup> 5
 
 <sup>3</sup> Sous réserve des dispositions des articles 28, 42 et 43, la distance entre une construction et une limite de propriété ne peut en aucun cas être inférieure à 6 m (D ≥ 6).<sup>(41)</sup>
 
@@ -1221,7 +1223,7 @@ Les dispositions du présent titre sont applicables à toutes les constructions,
 
 <sup>3</sup> Une construction, une installation et, d’une manière générale, toute chose doit être maintenue en tel état et utilisée de telle sorte que :
 
-- a)  sa présence, son exploitation ou son utilisation ne puisse, à l’égard des usagers, du voisinage ou du public : 1° ni porter atteinte aux conditions exigibles de sécurité et de salubrité, 2° ni être la cause d’inconvénients graves, 3° ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait que la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de protection;
+- a)  sa présence, son exploitation ou son utilisation ne puisse, à l’égard des usagers, du voisinage ou du public : 1°  ni porter atteinte aux conditions exigibles de sécurité et de salubrité, 2°  ni être la cause d’inconvénients graves, 3°  ni offrir des dangers particuliers (notamment incendie, émanations nocives ou explosions) par le fait que la surface de la parcelle sur laquelle elle est établie est insuffisante pour constituer une zone de protection;
 - b)  elle ne crée pas, par sa nature, sa situation ou le trafic que provoque sa destination ou son exploitation, un danger ou une gêne pour la circulation.<sup>(21)</sup>
 
 #### Art. 122 Responsabilité des propriétaires <a id="art-122"></a>
@@ -1584,3 +1586,4 @@ Modifications :
 | 75. a. : 1/1h, 156/4 (Arrêt de la chambre constitutionnelle de la Cour de justice ACST/11/2021) | 15.04.2021 15.04.2021 |
 | 76. n.t. : rectification selon 7C/1, B 2 05 (123) | 31.08.2021 31.08.2021 |
 | 77. n. : 106/5; n.t. : 106/4 | 25.11.2022 28.01.2023 |
+| 78. n. : 2/5 | 12.05.2023 08.07.2023 |
