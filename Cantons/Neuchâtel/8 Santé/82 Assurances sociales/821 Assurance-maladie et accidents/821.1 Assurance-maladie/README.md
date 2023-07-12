@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 17](https://img.shields.io/badge/Actes-17-A3261F)
 
 ## Domaines
 
@@ -19,7 +19,6 @@
 | [821.102](821.102%20Arr%C3%AAt%C3%A9%20fixant%20les%20normes%20de%20classification%20et%20le%20montant%20des%20subsides%20en%20mati%C3%A8re%20d%E2%80%99assurance-maladie%E2%80%A6.md) | Arrêté fixant les normes de classification et le montant des subsides en matière d’assurance-maladie obligatoire des soins pour l’année 2022 |  | 2006-01-01 | 2023-01-01 |
 | [821.102.10](821.102.10%20Arr%C3%AAt%C3%A9%20fixant%20le%20contr%C3%B4le%20de%20l%27affiliation%20et%20le%20droit%20%C3%A0%20la%20r%C3%A9duction%20des%20subsides%20des%20assur%C3%A9s%E2%80%A6.md) | Arrêté fixant le contrôle de l'affiliation et le droit à la réduction des subsides des assurés résidant dans un Etat membre de la Communauté européenne, en Islande ou en Norvège |  | 2002-06-01 | 2002-06-01 |
 | [821.103](821.103%20D%C3%A9cret%20instituant%20des%20subsides%20extraordinaires%20pour%20soutenir%20le%20pouvoir%20d%E2%80%99achat.md) | Décret instituant des subsides extraordinaires pour soutenir le pouvoir d’achat |  | 2023-01-24 | 2023-01-24 |
-| [821.103](821.103%20R%C3%A8glement%20d%E2%80%99application%20du%20d%C3%A9cret%20instituant%20des%20subsides%20extraordinaires%20pour%20soutenir%E2%80%A6%20%28RESPA%29%20%282023%29.md) | Règlement d’application du décret instituant des subsides extraordinaires pour soutenir le pouvoir d’achat | RESPA | 2023-01-01 | - |
 | [821.103.1](821.103.1%20R%C3%A8glement%20d%E2%80%99application%20du%20d%C3%A9cret%20instituant%20des%20subsides%20extraordinaires%20pour%20soutenir%E2%80%A6%20%28RESPA%29.md) | Règlement d’application du décret instituant des subsides extraordinaires pour soutenir le pouvoir d’achat | RESPA | 2023-01-01 | 2023-01-01 |
 | [821.104](821.104%20Arr%C3%AAt%C3%A9%20relatif%20%C3%A0%20la%20fixation%20de%20limitations%20de%20quantit%C3%A9s%20de%20cas%20d%E2%80%99hospitalisations%20dans%20un%20h%C3%B4pital%E2%80%A6.md) | Arrêté relatif à la fixation de limitations de quantités de cas d’hospitalisations dans un hôpital répertorié hors canton |  | 2018-07-01 | 2018-07-01 |
 | [821.105](821.105%20Arr%C3%AAt%C3%A9%20fixant%20la%20proc%C3%A9dure%20en%20mati%C3%A8re%20de%20contestations%20relative%20%C3%A0%20l%27assurance-maladie%20sociale%E2%80%A6.md) | Arrêté fixant la procédure en matière de contestations relative à l'assurance-maladie sociale et aux assurances complémentaires |  | 2005-04-13 | 2022-01-01 |
