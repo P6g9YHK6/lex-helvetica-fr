@@ -8,4 +8,4 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [176.1](176.1%20Loi%20sur%20le%20contr%C3%B4le%20de%20l%27habitant.md) | Loi sur le contrôle de l'habitant |  | 2009-03-01 | 2009-03-01 ([VS RO/AGS 2023-084](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2184/pdf_file)) |
+| [176.1](176.1%20Loi%20sur%20le%20contr%C3%B4le%20de%20l%27habitant.md) | Loi sur le contrôle de l'habitant |  | 2009-03-01 | 2023-07-21 ([VS RO/AGS 2023-084](https://lex.vs.ch/api/fr/change_documents/file_dictionaries/2184/pdf_file)) |
