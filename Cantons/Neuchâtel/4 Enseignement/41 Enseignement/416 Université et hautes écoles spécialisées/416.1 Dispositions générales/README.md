@@ -8,7 +8,7 @@
 
 | RS | Titre | Abréviation | En vigueur depuis | Dernière modification |
 |---|---|---|---|---|
-| [416.100](416.100%20Loi%20sur%20l%E2%80%99Universit%C3%A9%20de%20Neuch%C3%A2tel%20%28LUNE%29.md) | Loi sur l’Université de Neuchâtel | LUNE | 2017-01-01 | 2017-01-01 |
+| [416.100](416.100%20Loi%20sur%20l%E2%80%99Universit%C3%A9%20de%20Neuch%C3%A2tel%20%28LUNE%29.md) | Loi sur l’Université de Neuchâtel | LUNE | 2017-01-01 | 2023-08-01 |
 | [416.101](416.101%20R%C3%A8glement%20concernant%20l%E2%80%99octroi%20du%20titre%20de%20professeur-e%20titulaire.md) | Règlement concernant l’octroi du titre de professeur-e titulaire |  | 2018-07-01 | 2018-07-01 |
 | [416.101.0](416.101.0%20R%C3%A8glement%20concernant%20la%20proc%C3%A9dure%20de%20nomination%20des%20professeur-e-s%20ordinaires%20et%20professeur-e-s%E2%80%A6.md) | Règlement concernant la procédure de nomination des professeur-e-s ordinaires et professeur-e-s assistant-e-s |  | 2005-07-01 | 2017-08-01 |
 | [416.101.01](416.101.01%20R%C3%A8glement%20concernant%20l%E2%80%99%C3%A9valuation%20des%20professeur-e-s%20ordinaires%2C%20des%20professeur-e-s%20assistant-e-s%E2%80%A6.md) | Règlement concernant l’évaluation des professeur-e-s ordinaires, des professeur-e-s assistant-e-s et des chargé-e-s de cours |  | 2005-10-01 | 2022-03-01 |
