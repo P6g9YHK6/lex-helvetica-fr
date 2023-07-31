@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 18](https://img.shields.io/badge/Actes-18-A3261F)
+![Actes: 19](https://img.shields.io/badge/Actes-19-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [0.423.131.1](0.423.131.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20sa%20participation%20%C3%A0%20la%20Source%20europ%C3%A9enne%20de%20spallation%20%28SES%29%E2%80%A6%20%28ERIC%29.md) | Déclaration de la Suisse du 13 juillet 2015 sur sa participation à la Source européenne de spallation (SES), instituée en tant que Consortium pour une infrastructure européenne de recherche (ERIC) |  | 2015-09-01 | 2015-09-01 ([RO 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
 | [0.423.134](0.423.134%20Statuts%20de%20l%E2%80%99ERIC%20DARIAH%20%282014%29.md) | Statuts de l’ERIC DARIAH du 12 août 2014 |  | 2023-07-20 | 2023-07-20 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.134.1](0.423.134.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20DARIAH%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à DARIAH ERIC |  | 2023-07-20 | 2023-07-20 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
+| [0.423.135](0.423.135%20Statuts%20du%20R%C3%A9seau%20europ%C3%A9en%20d%E2%80%99infrastructures%20de%20recherche%20clinique%20%28ERIC-ECRIN%29.md) | Statuts du Réseau européen d’infrastructures de recherche clinique du 5 décembre 2013 (ERIC-ECRIN) |  | 2023-08-01 | 2023-08-01 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.136](0.423.136%20Statuts%20du%20Consortium%20pour%20une%20infrastructure%20europ%C3%A9enne%20de%20recherche%20consacr%C3%A9e%20au%20Syst%C3%A8me%E2%80%A6%20%28ERIC%20EPOS%29.md) | Statuts du Consortium pour une infrastructure européenne de recherche consacrée au Système d’observation de la lithosphère en Europe du 23 novembre 2018 (ERIC EPOS) |  | 2023-06-28 | 2023-06-28 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.136.1](0.423.136.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20EPOS%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à EPOS ERIC |  | 2023-06-28 | 2023-06-28 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.14](0.423.14%20Accord%20avec%20l%27Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relatif%20%C3%A0%20la%20participation%E2%80%A6%20%282014%20%C3%A0%202018%29.md) | Accord du 7 mai 2014 entre le Conseil fédéral suisse et l'Institut Max von Laue-Paul Langevin (ILL) relatif à la participation scientifique de la Suisse (2014 à 2018) (avec annexe) |  | 2014-01-01 | 2014-01-01 ([RO 2014 2155](https://fedlex.data.admin.ch/eli/oc/2014/362)) |
