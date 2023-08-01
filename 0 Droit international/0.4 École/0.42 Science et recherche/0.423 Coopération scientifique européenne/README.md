@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 20](https://img.shields.io/badge/Actes-20-A3261F)
+![Actes: 21](https://img.shields.io/badge/Actes-21-A3261F)
 
 ## Actes
 
@@ -18,6 +18,7 @@
 | [0.423.135.1](0.423.135.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20ECRIN%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à ECRIN ERIC |  | 2023-08-01 | 2023-08-01 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.136](0.423.136%20Statuts%20du%20Consortium%20pour%20une%20infrastructure%20europ%C3%A9enne%20de%20recherche%20consacr%C3%A9e%20au%20Syst%C3%A8me%E2%80%A6%20%28ERIC%20EPOS%29.md) | Statuts du Consortium pour une infrastructure européenne de recherche consacrée au Système d’observation de la lithosphère en Europe du 23 novembre 2018 (ERIC EPOS) |  | 2023-06-28 | 2023-06-28 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.136.1](0.423.136.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20EPOS%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à EPOS ERIC |  | 2023-06-28 | 2023-06-28 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
+| [0.423.137.1](0.423.137.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20ICOS%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à ICOS ERIC |  | 2023-08-02 | 2023-08-02 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.14](0.423.14%20Accord%20avec%20l%27Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relatif%20%C3%A0%20la%20participation%E2%80%A6%20%282014%20%C3%A0%202018%29.md) | Accord du 7 mai 2014 entre le Conseil fédéral suisse et l'Institut Max von Laue-Paul Langevin (ILL) relatif à la participation scientifique de la Suisse (2014 à 2018) (avec annexe) |  | 2014-01-01 | 2014-01-01 ([RO 2014 2155](https://fedlex.data.admin.ch/eli/oc/2014/362)) |
 | [0.423.14](0.423.14%20Accord%20avec%20l%27Institut%20Max%20von%20Laue-Paul%20Langevin%20%28ILL%29%20relatif%20%C3%A0%20la%20participation%E2%80%A6%20%282019%20%C3%A0%202023%29.md) | Accord du 15 juillet 2019 entre la Confédération suisse et l'Institut Max von Laue-Paul Langevin (ILL) relatif à la participation scientifique de la Suisse (2019 à 2023) |  | 2019-01-01 | 2019-01-01 ([RO 2019 2581](https://fedlex.data.admin.ch/eli/oc/2019/480)) |
 | [0.423.31](0.423.31%20Accord%20d%27ex%C3%A9cution%20relatif%20%C3%A0%20un%20programme%20de%20d%C3%A9veloppement%20et%20de%20mise%20au%20point%20de%20syst%C3%A8mes%E2%80%A6%20%281976%29.md) | Accord d'exécution du 20 décembre 1976 relatif à un programme de développement et de mise au point de systèmes de chauffage et de climatisation solaires (avec annexes) |  | 1980-02-22 | 1980-02-22 ([RO 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
