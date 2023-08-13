@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 9](https://img.shields.io/badge/Actes-9-A3261F)
+![Actes: 8](https://img.shields.io/badge/Actes-8-A3261F)
 
 ## Actes
 
@@ -11,7 +11,6 @@
 | [410.210](410.210%20Arr%C3%AAt%C3%A9%20portant%20approbation%20du%20concordat%20intercantonal%20instituant%20la%20Haute%20Ecole%E2%80%A6%20%28Concordat%20HEP-BEJUNE%29.md) | Arrêté portant approbation du concordat intercantonal instituant la Haute Ecole Pédagogique commune aux cantons de Berne, Jura et Neuchâtel (Concordat HEP-BEJUNE) | Concordat HEP-BEJUNE | 2001-02-01 | 2021-08-01 |
 | [410.210.1](410.210.1%20Loi%20sur%20la%20Haute%20Ecole%20P%C3%A9dagogique%20%28HEP-BEJUNE%29.md) | Loi sur la Haute Ecole Pédagogique (HEP-BEJUNE) |  | 2001-03-01 | 2021-08-01 |
 | [410.210.15](410.210.15%20Ordonnance%20sur%20la%20reconnaissance%20des%20titres%20d%27enseignement.md) | Ordonnance sur la reconnaissance des titres d'enseignement |  | 2012-01-01 | 2016-10-01 |
-| [410.210.16](410.210.16%20Directives%20concernant%20les%20honoraires%2C%20indemnit%C3%A9s%20et%20autres%20prestations%20accord%C3%A9s%20dans%20le%20cadre%E2%80%A6.md) | Directives concernant les honoraires, indemnités et autres prestations accordés dans le cadre des cours de perfectionnement et de formation continue du corps enseignant |  | 1997-01-01 | 1997-01-01 |
 | [410.252.1](410.252.1%20Ordonnance%20concernant%20le%20programme%20horaire%20du%20personnel%20de%20la%20scolarit%C3%A9%20obligatoire.md) | Ordonnance concernant le programme horaire du personnel de la scolarité obligatoire |  | 1994-01-01 | 2022-08-01 |
 | [410.252.2](410.252.2%20Ordonnance%20sur%20la%20direction%20des%20%C3%A9coles%20obligatoires.md) | Ordonnance sur la direction des écoles obligatoires |  | 2015-08-01 | 2021-02-01 |
 | [410.252.3](410.252.3%20Ordonnance%20concernant%20les%20all%C3%A8gements%20de%20programme%20accord%C3%A9s%20aux%20enseignants%20de%20la%20scolarit%C3%A9%E2%80%A6.md) | Ordonnance concernant les allègements de programme accordés aux enseignants de la scolarité obligatoire |  | 2020-08-01 | 2021-02-01 |
