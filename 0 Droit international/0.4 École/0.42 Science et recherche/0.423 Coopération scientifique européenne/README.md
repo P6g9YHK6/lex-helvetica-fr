@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 22](https://img.shields.io/badge/Actes-22-A3261F)
+![Actes: 23](https://img.shields.io/badge/Actes-23-A3261F)
 
 ## Actes
 
@@ -12,6 +12,7 @@
 | [0.423.12](0.423.12%20Accord%20d%27ex%C3%A9cution%20relatif%20%C3%A0%20un%20programme%20de%20recherche%20et%20de%20d%C3%A9veloppement%20commun%E2%80%A6%20%28avec%20appendice%29.md) | Accord d'exécution du 20 mai 1976 relatif à un programme de recherche et de développement commun en matière de source intense de neutrons (avec appendice) |  | 1980-02-22 | 1980-02-22 ([RO 1980 1215](https://fedlex.data.admin.ch/eli/oc/1980/1215_1215_1215)) |
 | [0.423.131](0.423.131%20Statuts%20de%20l%27ERIC%20Source%20europ%C3%A9enne%20de%20spallation%20%28SES%29.md) | Statuts du 19 août 2015 de l'ERIC Source européenne de spallation (SES) (avec annexes) |  | 2015-09-01 | 2015-09-01 ([RO 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
 | [0.423.131.1](0.423.131.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20sa%20participation%20%C3%A0%20la%20Source%20europ%C3%A9enne%20de%20spallation%20%28SES%29%E2%80%A6%20%28ERIC%29.md) | Déclaration de la Suisse du 13 juillet 2015 sur sa participation à la Source européenne de spallation (SES), instituée en tant que Consortium pour une infrastructure européenne de recherche (ERIC) |  | 2015-09-01 | 2015-09-01 ([RO 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
+| [0.423.132.1](0.423.132.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20BBMRI%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 21 avril 2023 sur son adhésion à BBMRI ERIC |  | 2023-08-16 | 2023-08-16 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.134](0.423.134%20Statuts%20de%20l%E2%80%99ERIC%20DARIAH%20%282014%29.md) | Statuts de l’ERIC DARIAH du 12 août 2014 |  | 2023-07-20 | 2023-07-20 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.134.1](0.423.134.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20DARIAH%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à DARIAH ERIC |  | 2023-07-20 | 2023-07-20 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.135](0.423.135%20Statuts%20du%20R%C3%A9seau%20europ%C3%A9en%20d%E2%80%99infrastructures%20de%20recherche%20clinique%20%28ERIC-ECRIN%29.md) | Statuts du Réseau européen d’infrastructures de recherche clinique du 5 décembre 2013 (ERIC-ECRIN) |  | 2023-08-01 | 2023-08-01 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
