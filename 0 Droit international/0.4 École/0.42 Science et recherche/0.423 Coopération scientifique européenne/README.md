@@ -2,7 +2,7 @@
 
 [⬆️ Dossier parent](../README.md)
 
-![Actes: 24](https://img.shields.io/badge/Actes-24-A3261F)
+![Actes: 25](https://img.shields.io/badge/Actes-25-A3261F)
 
 ## Actes
 
@@ -14,6 +14,7 @@
 | [0.423.131.1](0.423.131.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20sa%20participation%20%C3%A0%20la%20Source%20europ%C3%A9enne%20de%20spallation%20%28SES%29%E2%80%A6%20%28ERIC%29.md) | Déclaration de la Suisse du 13 juillet 2015 sur sa participation à la Source européenne de spallation (SES), instituée en tant que Consortium pour une infrastructure européenne de recherche (ERIC) |  | 2015-09-01 | 2015-09-01 ([RO 2016 1615](https://fedlex.data.admin.ch/eli/oc/2016/297)) |
 | [0.423.132](0.423.132%20Statuts%20du%20consortium%20pour%20une%20Infrastructure%20europ%C3%A9enne%20de%20recherche%20cr%C3%A9%C3%A9%20pour%E2%80%A6%20%28ERIC%20BBMRI%29.md) | Statuts du consortium pour une Infrastructure européenne de recherche créé pour l’infrastructure de recherche consacrée aux biobanques et aux ressources biomoléculaires du 30 novembre 2013 (ERIC BBMRI) |  | 2023-08-16 | 2023-08-16 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.132.1](0.423.132.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20BBMRI%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 21 avril 2023 sur son adhésion à BBMRI ERIC |  | 2023-08-16 | 2023-08-16 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
+| [0.423.133](0.423.133%20Statuts%20de%20l%E2%80%99ERIC%20CESSDA%20%282017%29.md) | Statuts de l’ERIC CESSDA |  | 2023-08-18 | 2023-08-18 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.133.1](0.423.133.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20CESSDA%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à CESSDA ERIC |  | 2023-08-18 | 2023-08-18 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.134](0.423.134%20Statuts%20de%20l%E2%80%99ERIC%20DARIAH%20%282014%29.md) | Statuts de l’ERIC DARIAH du 12 août 2014 |  | 2023-07-20 | 2023-07-20 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
 | [0.423.134.1](0.423.134.1%20D%C3%A9claration%20de%20la%20Suisse%20sur%20son%20adh%C3%A9sion%20%C3%A0%20DARIAH%20ERIC%20%282023%29.md) | Déclaration de la Suisse du 11 avril 2023 sur son adhésion à DARIAH ERIC |  | 2023-07-20 | 2023-07-20 ([RO 2023 391](https://fedlex.data.admin.ch/eli/oc/2023/391)) |
