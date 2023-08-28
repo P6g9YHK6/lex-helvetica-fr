@@ -4,7 +4,7 @@ nr: "H 1 60"
 title: "Loi sur le développement des infrastructures ferroviaires"
 short: "LDIF-GE"
 link: "https://www.lexfind.ch/fe/de/tol/31881"
-version_date: "2018-09-04"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2011-03-29"
 source_format: "pdf"
@@ -28,7 +28,7 @@ Le GRAND CONSEIL de la République et canton de Genève, vu l'article 12, aliné
 
 ### Art. 2 Autorités compétentes <a id="art-2"></a>
 
-Le département des infrastructures<sup>(5)</sup> et le département du territoire<sup>(5)</sup> sont chargés d'exécuter la présente loi.
+Le département de la santé et des mobilités<sup>(6)</sup> et le département du territoire<sup>(5)</sup> sont chargés d'exécuter la présente loi.
 
 ## Chapitre II Mesures
 
@@ -100,3 +100,4 @@ Modifications :
 - 3. n.t. : rectification selon 7C/1, B 2 05 (2) 15.02.2014 15.02.2014
 - 4. n.t. : 1, 4, 5, 6, 7, 8, 9 22.09.2016 19.11.2016
 - 5. n.t. : rectification selon 7C/1, B 2 05 (2) 04.09.2018 04.09.2018
+- 6. n.t. : rectification selon 7C/1, B 2 05 (2) 29.08.2023 29.08.2023

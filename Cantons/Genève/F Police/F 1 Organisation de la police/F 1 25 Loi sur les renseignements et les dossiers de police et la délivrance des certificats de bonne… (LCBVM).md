@@ -4,7 +4,7 @@ nr: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 short: "LCBVM"
 link: "https://www.lexfind.ch/fe/de/tol/30984"
-version_date: "2021-08-31"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2002-03-01"
 source_format: "pdf"
@@ -40,11 +40,11 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 
 #### Art. 2 Consultation des dossiers <a id="art-2"></a>
 
-<sup>1</sup> Les dossiers de police ne peuvent être remis en communication qu’aux policiers<sup>(30)</sup>, qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département de la sécurité, de la population et de la santé<sup>(37)</sup>, au secrétaire général et aux secrétaires adjoints de ce département.<sup>(14)</sup>
+<sup>1</sup> Les dossiers de police ne peuvent être remis en communication qu’aux policiers<sup>(30)</sup>, qui doivent les consulter sur place, c’est-à-dire dans les locaux de la police judiciaire, au conseiller d’Etat chargé du département des institutions et du numérique<sup>(38)</sup>, au secrétaire général et aux secrétaires adjoints de ce département.<sup>(14)</sup>
 
 <sup>2</sup> Ils peuvent aussi être communiqués au Ministère public, au juge du Tribunal des mineurs ainsi qu’au président de la chambre pénale de recours de la Cour de justice dans le cas prévu à l’article 3C.<sup>(18)</sup>
 
-<sup>3</sup> Le département de la sécurité, de la population et de la santé<sup>(37)</sup>, sur préavis du commandant<sup>(30)</sup> de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
+<sup>3</sup> Le département des institutions et du numérique<sup>(38)</sup>, sur préavis du commandant<sup>(30)</sup> de la police, statue sur toute demande de consultation du dossier provenant du Département fédéral de justice et police ainsi que d’autorités de police ou judiciaires pénales d’autres cantons ou d’un Etat étranger.
 
 #### Art. 3 Formalités <a id="art-3"></a>
 
@@ -115,7 +115,7 @@ Les dossiers de police sont rigoureusement secrets. Aucun renseignement contenu 
 
 <sup>1</sup> Est réservé au commandant<sup>(30)</sup> de la police et au chef de la police judiciaire<sup>(30)</sup> le droit de renseigner directement le Département fédéral de justice et police ainsi que les autorités de police ou judiciaires pénales d’un autre canton ou d’un Etat étranger.
 
-<sup>2</sup> Le conseiller d’Etat chargé du département de la sécurité, de la population et de la santé<sup>(37)</sup> examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire.
+<sup>2</sup> Le conseiller d’Etat chargé du département des institutions et du numérique<sup>(38)</sup> examine toutes demandes de renseignements provenant d’autres autorités et y donne suite si nécessaire.
 
 <sup>3</sup> La transmission à l’étranger de données personnelles en vue de prévenir des infractions n’est autorisée que si, au vu des circonstances réelles, la commission d’un crime ou d’un délit est très probable.<sup>(2)</sup>
 
@@ -216,4 +216,4 @@ Modifications :
 
 - a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 
-15\. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (4/1d) 16. n.t. : rectification selon 7C/1, B 2 05 (2/1, 18.05.2010 18.05.2010 2/3, 6/2) 17. n. : 4/1k; n.t. : 4/1j 18.06.2010 31.08.2010 18. n.t. : 2/2, 3C; a. : 3A/4 26.09.2010 01.01.2011 19. n.t. : rectification selon 7C/1, B 2 05 (7/2) 01.01.2011 01.01.2011 20. n. : 4/1l 18.03.2011 30.08.2011 21. n.t. : 4/1j 27.05.2011 04.08.2011 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 03.09.2012 03.09.2012 2/3, 6/2) 23. n.t. : 4/1j 11.10.2012 01.01.2013 24. n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (4/1e, 4/1f, 4/1g) 25. n.t. : rectification selon 7C/1, B 2 05 03.06.2013 03.06.2013 (4/1j) 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 15.05.2014 15.05.2014 2/3, 4/1d, 4/1e, 6/2) 27. n.t. : 1/1 09.09.2014 01.05.2016 28. n.t. : rectification selon 7C/1, B 2 05 (1/4, 15.11.2014 15.11.2014 4/1 phr. 1) 29. n.t. : rectification selon 7C/1, B 2 05 (7/2) 01.01.2017 01.01.2017 30. n.t. : rectification selon 7C/1, B 2 05 (2/1, 15.04.2017 15.04.2017 2/3, 3A/3, 3B/1, 3B/2, 3B/4, 3C/1, 5/1, 6/1, 15) 31. n.t. : rectification selon 7C/1, B 2 05 (1/4) 20.02.2018 20.02.2018 32. n.t. : 4/1j 01.03.2018 19.05.2018 33. n.t. : rectification selon 7C/1, B 2 05 (2/1, 04.09.2018 04.09.2018 2/3, 6/2) 34. n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (4/1e) 35. n.t. : rectification selon 7C/1, B 2 05 (2/1, 14.05.2019 14.05.2019 2/3, 6/2) 36. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (4/1b) 37. n.t. : rectification selon 7C/1, B 2 05 (2/1, 31.08.2021 31.08.2021 2/3, 6/2)
+15\. n.t. : rectification selon 7C/1, B 2 05 11.11.2008 11.11.2008 (4/1d) 16. n.t. : rectification selon 7C/1, B 2 05 (2/1, 18.05.2010 18.05.2010 2/3, 6/2) 17. n. : 4/1k; n.t. : 4/1j 18.06.2010 31.08.2010 18. n.t. : 2/2, 3C; a. : 3A/4 26.09.2010 01.01.2011 19. n.t. : rectification selon 7C/1, B 2 05 (7/2) 01.01.2011 01.01.2011 20. n. : 4/1l 18.03.2011 30.08.2011 21. n.t. : 4/1j 27.05.2011 04.08.2011 22. n.t. : rectification selon 7C/1, B 2 05 (2/1, 03.09.2012 03.09.2012 2/3, 6/2) 23. n.t. : 4/1j 11.10.2012 01.01.2013 24. n.t. : rectification selon 7C/1, B 2 05 04.03.2013 04.03.2013 (4/1e, 4/1f, 4/1g) 25. n.t. : rectification selon 7C/1, B 2 05 03.06.2013 03.06.2013 (4/1j) 26. n.t. : rectification selon 7C/1, B 2 05 (2/1, 15.05.2014 15.05.2014 2/3, 4/1d, 4/1e, 6/2) 27. n.t. : 1/1 09.09.2014 01.05.2016 28. n.t. : rectification selon 7C/1, B 2 05 (1/4, 15.11.2014 15.11.2014 4/1 phr. 1) 29. n.t. : rectification selon 7C/1, B 2 05 (7/2) 01.01.2017 01.01.2017 30. n.t. : rectification selon 7C/1, B 2 05 (2/1, 15.04.2017 15.04.2017 2/3, 3A/3, 3B/1, 3B/2, 3B/4, 3C/1, 5/1, 6/1, 15) 31. n.t. : rectification selon 7C/1, B 2 05 (1/4) 20.02.2018 20.02.2018 32. n.t. : 4/1j 01.03.2018 19.05.2018 33. n.t. : rectification selon 7C/1, B 2 05 (2/1, 04.09.2018 04.09.2018 2/3, 6/2) 34. n.t. : rectification selon 7C/1, B 2 05 15.11.2018 15.11.2018 (4/1e) 35. n.t. : rectification selon 7C/1, B 2 05 (2/1, 14.05.2019 14.05.2019 2/3, 6/2) 36. n.t. : rectification selon 7C/1, B 2 05 03.09.2019 03.09.2019 (4/1b) 37. n.t. : rectification selon 7C/1, B 2 05 (2/1, 31.08.2021 31.08.2021 2/3, 6/2) 38. n.t. : rectification selon 7C/1, B 2 05 (2/1, 29.08.2023 29.08.2023 2/3, 6/2)

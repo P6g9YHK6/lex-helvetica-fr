@@ -4,7 +4,7 @@ nr: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 short: "LCP"
 link: "https://www.lexfind.ch/fe/de/tol/30988"
-version_date: "2022-11-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2005-01-01"
 source_format: "pdf"
@@ -176,7 +176,7 @@ Dans le présent titre, les partenaires enregistrés ont le même statut que des
 
 <sup>3</sup> Lors de l’aliénation d’un immeuble acquis par un transfert justifiant la prorogation de l’imposition, le prix d’acquisition est celui de la dernière aliénation soumise à l’impôt qui est aussi déterminante pour fixer la durée de possession.
 
-<sup>4</sup> Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances et des ressources humaines<sup>(249)</sup> (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
+<sup>4</sup> Lorsque le bien a été acquis par dévolution pour cause de mort ou à la suite d’une déclaration d’absence, la valeur d’acquisition est égale à la valeur fixée par le département des finances, des ressources humaines et des affaires extérieures<sup>(257)</sup> (ci-après : département) pour la perception des droits de succession ou d’enregistrement, augmentée du montant desdits droits.
 
 <sup>5</sup> Lorsque l'acquisition est intervenue plus de 10 ans avant l'aliénation, le contribuable peut demander que soit considérée comme valeur d'acquisition la valeur fiscale 5 ans avant l'aliénation s'il s'agit d'un immeuble locatif au sens de l'article 50, lettre a, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et la valeur fiscale 10 ans avant l'aliénation majorée de 30% s'il s'agit d'un autre immeuble.<sup>(231)</sup>
 
@@ -1453,7 +1453,7 @@ Le débiteur des droits de succession et d’enregistrement peut recourir au Tri
 
 ###### Art. 266 Avance des frais <a id="art-266"></a>
 
-Le département de la sécurité, de la population et de la santé<sup>(255)</sup> fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
+Le département des institutions et du numérique<sup>(257)</sup> fait l’avance des frais de justice en matière criminelle, correctionnelle et de police.
 
 ###### Art. 267 Recouvrement <a id="art-267"></a>
 
@@ -1889,9 +1889,7 @@ L'article 370 de la présente loi ainsi que les dispositions pertinentes de la l
 
 ### Titre I<sup>(210)</sup>
 
-### [Art. 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329,
-
-### 330, 331]<sup>(210)</sup>
+### [Art. 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331]<sup>(210)</sup> 
 
 ### Titre II<sup>(210)</sup>
 
@@ -1991,7 +1989,6 @@ Sont exemptés du paiement de la taxe personnelle :
 - b)  <sup>(161)</sup>
 - c)  le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne dépasse pas 3 400 francs ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 francs;<sup>(231)</sup>
 - d)  les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007<sup>(239)</sup>;
-- e)  <sup>(103)</sup>
 - f)   les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 - h)  les catégories de chômeurs désignées par le Conseil d’Etat.
 
@@ -2079,7 +2076,7 @@ Il n’est perçu aucun centime additionnel sur l’impôt prévu par le présen
 
 ##### Art. 404<sup>(166)</sup> Perception <a id="art-404"></a>
 
-L’impôt est perçu par le département des infrastructures<sup>(249)</sup> à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
+L’impôt est perçu par le département de la santé et des mobilités<sup>(257)</sup> à l’occasion de la délivrance du signe distinctif. Il peut déléguer cette compétence.
 
 ##### Art. 405<sup>(166)</sup> Montant <a id="art-405"></a>
 
@@ -2476,14 +2473,9 @@ Modifications et commentaires :
 - 1958)
 - 5. n.t. : 415-421, 427, 431 29.05.1926 11.07.1926 (articles de l’annexe 1958 correspondant à ceux du ROLG 1926)
 - 6. Collationnement et coordination de la loi 20.10.1928 28.11.1928 générale sur les contributions publiques avec les autres lois d’impôts et de taxes
-- 7. n.t. : 266-268 17.11.1928 01.01.1929
-- 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la 01.12.1928 12.01.1929 troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928)
-- 9. n.t. : 292/2 22.03.1930 19.05.1930
-- 10. n.t. : titre IX de la quatrième partie (443- 28.06.1930 15.09.1930 454) à ceux du ROLG 1930)
+- 7. n.t. : 266-268 17.11.1928 01.01.1929 8. n.t. : 54 phr. 3, 58/2, 58/4, titre I-VI de la 01.12.1928 12.01.1929 troisième partie (319-371) (articles de l’annexe 1958 correspondant à ceux du ROLG 1928)
 
-11\. n.t. : 77/b; a. : 80-91 29.12.1932 01.01.1933 12. n. : 270/2; 29.12.1932 11.02.1933 n.t. : 271, 272 ab initio, 273 in fine, 274-288 13. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 14. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 15. n.t. : 302, 313-315 21.02.1934 30.03.1934 16. n.t. : 433 14.12.1934 24.01.1935 (article de l’annexe 1958 correspondant à celui du ROLG 1934) 17. n. : (d. : 316/2 >> 316/3) 316/2 01.02.1936 12.03.1936 18. n. : 300/2 21.02.1936 02.04.1936 19. n. : 110bis 06.03.1937 10.04.1937 20. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; 01.01.1938 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1937) 21. n. : 426 12.11.1938 21.12.1938 (article de l’annexe 1958 correspondant à celui du ROLG 1938) 22. n.t. : 301-302, 303, 306, 311 12.11.1938 21.12.1938 23. n.t. : 395 02.10.1941 03.10.1941 (article de l’annexe 1958 correspondant à celui du ROLG 1941) 24. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l’annexe 1958 correspondant à ceux du ROLG 1941) 25. n.t. : 111/1 27.11.1943 05.01.1944 26. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l’annexe 1958 correspondant à ceux du ROLG 1943) 27. n.t. : 457 03.02.1945 01.01.1945 (article de l’annexe 1958 correspondant à celui du ROLG 1945) 28. n.t. : 443/1 11.09.1946 01.11.1946 (article de l’annexe 1958 correspondant à celui du ROLG 1946) 29. n.t. : 35/6°, 39, 47, 97 08.11.1947 17.12.1947 30. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1948) 31. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l’annexe 1958 correspondant à ceux du ROLG 1948) 32. n.t. : 112, 214, 217-219, 221, 224, 227, 10.06.1950 01.08.1950 261, 263-265, 285 33. n. : 21/11°-13°, 32bis, 66bis; 18.10.1952 01.01.1953 n.t. : 11, 21/8°, 31-32, 33, 50 34. n.t. : 33 31.10.1953 01.01.1954 35. n. : 390; n.t. : 387 28.12.1953 06.02.1954
-
-à ceux du ROLG 1953) 36. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430;
+9\. n.t. : 292/2 22.03.1930 19.05.1930 10. n.t. : titre IX de la quatrième partie (443- 28.06.1930 15.09.1930 454) (articles de l’annexe 1958 correspondant à ceux du ROLG 1930) 11. n.t. : 77/b; a. : 80-91 29.12.1932 01.01.1933 12. n. : 270/2; 29.12.1932 11.02.1933 n.t. : 271, 272 ab initio, 273 in fine, 274-288 13. n.t. : 400, 402-405, 409 28.01.1933 01.01.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 14. n. : 423, 428; n.t. : 415, 421, 427 04.03.1933 12.04.1933 (articles de l’annexe 1958 correspondant à ceux du ROLG 1933) 15. n.t. : 302, 313-315 21.02.1934 30.03.1934 16. n.t. : 433 14.12.1934 24.01.1935 (article de l’annexe 1958 correspondant à celui du ROLG 1934) 17. n. : (d. : 316/2 >> 316/3) 316/2 01.02.1936 12.03.1936 18. n. : 300/2 21.02.1936 02.04.1936 19. n. : 110bis 06.03.1937 10.04.1937 20. n. : 10/3; 02.07.1937 11.08.1937 n.t. : 11/3, 16/2f, 60, 68/1°, 68/4°, 73/3, 331/2, 331/4-5, 333, 338, 354/2, 358/5, 377/a, 377/c; n.t. : 33/2, 377/b; 01.01.1938 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1937) 21. n. : 426 12.11.1938 21.12.1938 (article de l’annexe 1958 correspondant à celui du ROLG 1938) 22. n.t. : 301-302, 303, 306, 311 12.11.1938 21.12.1938 23. n.t. : 395 02.10.1941 03.10.1941 (article de l’annexe 1958 correspondant à celui du ROLG 1941) 24. n. : 446; n.t. : 444 12.11.1941 01.02.1942 (articles de l’annexe 1958 correspondant à ceux du ROLG 1941) 25. n.t. : 111/1 27.11.1943 05.01.1944 26. n.t. : 400/2, 406/a 04.12.1943 05.12.1943 (articles de l’annexe 1958 correspondant à ceux du ROLG 1943) 27. n.t. : 457 03.02.1945 01.01.1945 (article de l’annexe 1958 correspondant à celui du ROLG 1945) 28. n.t. : 443/1 11.09.1946 01.11.1946 (article de l’annexe 1958 correspondant à celui du ROLG 1946) 29. n.t. : 35/6°, 39, 47, 97 08.11.1947 17.12.1947 30. n. : 21/10°, 21bis; 14.01.1948 01.01.1948 n.t. : 21/8°, 31, 33/2, 377 (l’article 377 de l’annexe 1958 correspond à celui du ROLG 1948) 31. n.t. : 421, 423 06.11.1948 14.12.1948 (articles de l’annexe 1958 correspondant à ceux du ROLG 1948) 32. n.t. : 112, 214, 217-219, 221, 224, 227, 10.06.1950 01.08.1950 261, 263-265, 285 33. n. : 21/11°-13°, 32bis, 66bis; 18.10.1952 01.01.1953 n.t. : 11, 21/8°, 31-32, 33, 50 34. n.t. : 33 31.10.1953 01.01.1954 35. n. : 390; n.t. : 387 28.12.1953 06.02.1954 (articles de l’annexe 1958 correspondant à ceux du ROLG 1953) 36. n.t. : titre VI de la quatrième partie, 13.12.1954 01.01.1955 chap. I du titre VI de la quatrième partie, 412, 413, chap. IV du titre VI de la quatrième partie, 430;
 
 - a. : chap. II-III du titre VI de la quatrième partie, titre X de la quatrième partie (articles de l’annexe 1958 correspondant à ceux du ROLG 1954)
 
@@ -2556,16 +2548,8 @@ objet (cf. modification n° 101) 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 11
 | 141.  d.t. : 21/h 2° (pour l’année 1986) | 11.11.1983 01.01.1986 |
 | 142.  d.t. : 21/h 2° devenu sans objet | — | 01.01.1987 |
 | 143.  n.t. : 21/h 2° | 11.11.1983 01.01.1987 |
-| 144.  n. : 31A | 01.12.1983 01.01.1984 |
-| 145.  n.t. : 64/1-2 | 01.12.1983 01.01.1984 |
-| 146.  n.t. : 21/q | 12.04.1984 01.01.1985 |
-| 147.  n. : (d. : 31A >> 31B) 31A; n.t. : 32A/2 | 09.11.1984 01.01.1985 |
-| 148.  n. : 21/u | 14.03.1985 01.01.1986 |
-| 149.  n.t. : 21A/a, 347/2 premier paragraphe | 21.06.1985 01.09.1985 |
-| 150.  n. : 308A; | 21.06.1985 01.01.1985 |
-| n. : 303A, 307A-307B, 308B-308C, | 01.01.1986 |
 
-310A-310D, 318A-318C, 347/2f; n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3 151.  n.t. : 33A/1-2 20.09.1985 01.01.1986 152.  n.t. : 21/p in fine, 21/r-s, 31, 31A, 50/1a 01.11.1985 01.01.1986 153.  n.t. : 347/2 premier paragraphe, 20.06.1986 02.03.1987 347/2a-g, 347/3 154.  n. : 2A/1e, 16/2k, 21A/h, 31C; 16.10.1986 01.01.1987 n.t. : 2A/2, 16/1, 21/h, 21A/e-f, 31B, 32B/2;
+144\.  n. : 31A 145.  n.t. : 64/1-2 146.  n.t. : 21/q 12.04.1984 01.01.1985 147.  n. : (d. : 31A >> 31B) 31A; n.t. : 32A/2 09.11.1984 01.01.1985 148.  n. : 21/u 14.03.1985 01.01.1986 149.  n.t. : 21A/a, 347/2 premier paragraphe 21.06.1985 01.09.1985 150.  n. : 308A; 21.06.1985 01.01.1985 n. : 303A, 307A-307B, 308B-308C, 01.01.1986 310A-310D, 318A-318C, 347/2f; n.t. : 301-303, 304-307, 308, 309-310, 311-318, 347/2 premier paragraphe, 347/3 151.  n.t. : 33A/1-2 20.09.1985 01.01.1986 152.  n.t. : 21/p in fine, 21/r-s, 31, 31A, 50/1a 01.11.1985 01.01.1986 153.  n.t. : 347/2 premier paragraphe, 20.06.1986 02.03.1987 347/2a-g, 347/3 154.  n. : 2A/1e, 16/2k, 21A/h, 31C; 16.10.1986 01.01.1987 n.t. : 2A/2, 16/1, 21/h, 21A/e-f, 31B, 32B/2;
 
 - a. : 16/2 in fine, 21/s; d.t. : 21A/e
 
@@ -2625,4 +2609,4 @@ objet (cf. modification n° 101) 112.  n. : 2A; n.t. : 2/1c 2°, 11; a. : 2/2 11
 
 - a. : chap. II du titre III de la 1<sup>re</sup> partie, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286
 
-249\.  n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (82/4, 253/1, 266, 391, 395/1, 404, 456) 250.  n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (424, 429/2, 436/2) 251.  n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (76/5, 86A/1, 133/1, 217/4, 217/5, paragraphe 1 de la sous-section 5 de la section 2 du chap. I du titre III de la 1<sup>re</sup> partie, 240/1, 244, 253/1, 266, 287/b (sous-note), 287/b, 391, 395/1, 456) 252.  n. : 304/4, 304/5; 19.05.2019 01.01.2020 n.t. : 293/B phr. 1, 295/2 253.  n.t. : 289 (note), 289/1 13.09.2019 09.11.2019 254.  n.t. : 457 30.10.2020 01.01.2021 255.  n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (266) 256.  n. : 426/2d 28.01.2022 01.11.2022
+249\.  n.t. : rectification selon 7C/1, B 2 05 04.09.2018 04.09.2018 (82/4, 253/1, 266, 391, 395/1, 404, 456) 250.  n.t. : rectification selon 7C/1, B 2 05 18.02.2019 18.02.2019 (424, 429/2, 436/2) 251.  n.t. : rectification selon 7C/1, B 2 05 14.05.2019 14.05.2019 (76/5, 86A/1, 133/1, 217/4, 217/5, paragraphe 1 de la sous-section 5 de la section 2 du chap. I du titre III de la 1<sup>re</sup> partie, 240/1, 244, 253/1, 266, 287/b (sous-note), 287/b, 391, 395/1, 456) 252.  n. : 304/4, 304/5; 19.05.2019 01.01.2020 n.t. : 293/B phr. 1, 295/2 253.  n.t. : 289 (note), 289/1 13.09.2019 09.11.2019 254.  n.t. : 457 30.10.2020 01.01.2021 255.  n.t. : rectification selon 7C/1, B 2 05 31.08.2021 31.08.2021 (266) 256.  n. : 426/2d 28.01.2022 01.11.2022 257.  n.t. : rectification selon 7C/1, B 2 05 29.08.2023 29.08.2023 (82/4, 266, 404)

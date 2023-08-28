@@ -4,7 +4,7 @@ nr: "E 6 05"
 title: "Loi sur le notariat"
 short: "LNot"
 link: "https://www.lexfind.ch/fe/de/tol/31674"
-version_date: "2022-11-01"
+version_date: "2023-08-29"
 type: "Loi"
 in_force_since: "2000-01-01"
 source_format: "pdf"
@@ -40,7 +40,7 @@ Les notaires doivent être domiciliés dans le canton de Genève; ils exercent l
 
 ### Art. 4 Incompatibilités <a id="art-4"></a>
 
-<sup>1</sup> Les fonctions de notaire sont incompatibles avec celles de conseillère ou de conseiller d’Etat, d’avocate ou d’avocat, d’huissière ou d’huissier judiciaire, de magistrate ou de magistrat titulaire ou suppléant du pouvoir judiciaire et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique.<sup>(22)</sup> Pendant tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le département de la sécurité, de la population et de la santé<sup>(21)</sup> (ci-après : département).<sup>(10)</sup>
+<sup>1</sup> Les fonctions de notaire sont incompatibles avec celles de conseillère ou de conseiller d’Etat, d’avocate ou d’avocat, d’huissière ou d’huissier judiciaire, de magistrate ou de magistrat titulaire ou suppléant du pouvoir judiciaire et de fonctionnaire public salarié, à l’exception de l’exercice de l’enseignement juridique.<sup>(22)</sup> Pendant tout le temps qu'un notaire revêt une de ces fonctions, il est privé de l'exercice du notariat jusqu'au moment où il cesse d'exercer la fonction déclarée incompatible, et la garde de ses minutes est provisoirement confiée à un autre notaire désigné par le département des institutions et du numérique<sup>(23)</sup> (ci-après : département).<sup>(10)</sup>
 
 <sup>2</sup> Il est interdit aux notaires :
 
@@ -376,10 +376,10 @@ E 6 05      L sur le notariat 25.11.1988 21.01.1989 Modifications :
 
 - 1. n.t. : dénomination du département 28.04.1994 25.06.1994 (49/1)
 - 2. n.t. : 40 phr. 2 26.01.1996 23.03.1996
-- 3. n. : 2/3-4, 49/5; n.t. : 49/1-2, 49/4, 52, 26.04.1996 22.06.1996 57/1
+- 3. n. : 2/3, 2/4, 49/5; 26.04.1996 22.06.1996 n.t. : 49/1, 49/2, 49/4, 52, 57/1
 - 4. n.t. : 12 28.06.1996 01.01.1997
 - 5. a. : 48/2, 60 11.06.1999 01.01.2000
-- 6. n.t. : rectification selon 7C/1, B 2 05 (49) 28.02.2006 28.02.2006
+- 6. n.t. : rectification selon 7C/1, B 2 05 28.02.2006 28.02.2006 (49/1)
 - 7. n. : 47/2; n.t. : 50/2, 55 17.11.2006 27.01.2007
 - 8. n.t. : 9/1 24.01.2008 01.07.2008
 - 9. n.t. : rectification selon 7C/1, B 2 05 18.05.2010 18.05.2010 (49/1)
@@ -396,3 +396,4 @@ E 6 05      L sur le notariat 25.11.1988 21.01.1989 Modifications :
 - 20. n.t. : rectification selon 7C/1, B 2 05 (4/1) 14.05.2019 14.05.2019
 - 21. n.t. : rectification selon 7C/1, B 2 05 (4/1) 31.08.2021 31.08.2021
 - 22. n.t. : 4/1 phr. 1 19.05.2022 01.11.2022
+- 23. n.t. : rectification selon 7C/1, B 2 05 (4/1) 29.08.2023 29.08.2023
